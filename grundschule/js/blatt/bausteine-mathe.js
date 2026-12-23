@@ -738,7 +738,8 @@ function strahlGen(d) {
   }
   const schritte = Math.round((d.bis - d.von) / d.schritt);
   const min = Math.max(2, Math.round(schritte / 14));
-  for (let t = 0; t < 400 && set.size < n; t++) { const v = d.von + z(1, schritte - 1) * d.schritt; if ((v - d.von) % (d.beschr * d.schritt) !== 0 && [...set].every(w => Math.abs(w - v) >= min * d.schritt)) set.add(v); }
+  /* zuerst Striche ohne Beschriftung; reicht das nicht, auch beschriftete (dort bleibt die Zahl weg) */
+  for (let t = 0; t < 800 && set.size < n; t++) { const v = d.von + z(1, schritte - 1) * d.schritt; if ((t >= 400 || (v - d.von) % (d.beschr * d.schritt) !== 0) && [...set].every(w => Math.abs(w - v) >= min * d.schritt)) set.add(v); }
   d.marken = [...set].sort((a, b) => a - b);
 }
 baustein("zahlenstrahl", {
@@ -766,6 +767,7 @@ baustein("zahlenstrahl", {
     if (!d.marken || (d.bis - d.von) / d.schritt > 150 || d.bis <= d.von) strahlGen(d);
     const n = Math.max(1, Math.round((d.bis - d.von) / d.schritt)), x0 = 4, x1 = c.w - 6, dx = (x1 - x0) / n;
     const ab = d.modus === "ablesen", marken0 = d.marken || [];
+    const gesucht = new Set(ab || d.modus === "eintragen" ? marken0 : []);   // gesuchte Zahlen nicht am Strahl verraten
     // Kästchen, die sich überlappen würden, eine Ebene höher setzen
     const ebene = []; let letzte = [-1e9, -1e9];
     marken0.forEach(v => { const xx = x0 + (v - d.von) / d.schritt * dx, bw = Math.max(9, String(v).length * 3 + 4); const e = xx - bw / 2 < letzte[0] + 1 ? 1 : 0; ebene.push(e); if (!e) letzte = [xx + bw / 2, letzte[1]]; });
@@ -775,7 +777,7 @@ baustein("zahlenstrahl", {
     for (let i = 0; i <= n; i++) {
       const xx = x0 + i * dx, gross = i % d.beschr === 0, mittel = d.beschr % 2 === 0 && i % (d.beschr / 2) === 0;
       svg += S.linie(xx, y - (gross ? 3 : mittel ? 2.2 : 1.4), xx, y + (gross ? 3 : mittel ? 2.2 : 1.4), { d: gross ? .4 : .25 });
-      if (gross) svg += txt(xx, y + 3 + fs * PT * 1.05, zahl(d.von + i * d.schritt), { fam: c.fam, size: fs, anchor: "mitte" });
+      if (gross && !gesucht.has(d.von + i * d.schritt)) svg += txt(xx, y + 3 + fs * PT * 1.05, zahl(d.von + i * d.schritt), { fam: c.fam, size: fs, anchor: "mitte" });
     }
     let h = y + 4 + fs * PT * 1.3;
     const marken = d.marken || [];
@@ -1164,15 +1166,24 @@ function zerlege(betrag, ohne = []) {
 }
 const GELD_ANW = { zaehlen: "Wie viel Geld ist es?", legen: "Lege den Betrag mit möglichst wenigen Münzen und Scheinen.", verschieden: "Lege den Betrag auf verschiedene Arten.", wechsel: "Wie viel Rückgeld gibt es?" };
 const GELD_FRAGE = { zaehlen: "Wie hast du gezählt?", legen: "Woran erkennst du, dass es weniger nicht geht?", verschieden: "Wie hast du verschiedene Möglichkeiten gefunden?", wechsel: "Wie hast du das Rückgeld gerechnet?" };
-/* verschiedene Zerlegungen: jeweils die größte vorher benutzte Münze/Schein weglassen */
+/* verschiedene Zerlegungen, die mit den wenigsten Stücken zuerst: immer wieder ein Stück in kleinere wechseln.
+   Volle Euro werden erst dann in Cent gewechselt, wenn es sonst zu wenige Möglichkeiten gibt. */
 function zerlegungen(v, anzahl) {
-  const out = [], ohne = [];
-  for (let t = 0; t < 8 && out.length < anzahl; t++) {
-    const z1 = zerlege(v, ohne); if (!z1.length || z1.reduce((a, g) => a + g[0], 0) !== v) break;
-    if (!out.some(o => o.map(g => g[0]).join() === z1.map(g => g[0]).join())) out.push(z1);
-    ohne.push(z1[0][0]);
-  }
-  return out;
+  const suche = cent => {
+    const key = a => a.map(g => g[0]).join(), start = zerlege(v), offen = [start], da = new Set([key(start)]), out = [];
+    while (offen.length && out.length < anzahl) {
+      offen.sort((a, b) => a.length - b.length); const a = offen.shift(); out.push(a);
+      a.forEach((g, i) => {
+        if (i && a[i - 1][0] === g[0] || !cent && g[0] <= 100) return;
+        const kl = zerlege(g[0], GELD.filter(x => x[0] >= g[0]).map(x => x[0])); if (!kl.length) return;
+        const neu = [...a.slice(0, i), ...a.slice(i + 1), ...kl].sort((p, q) => q[0] - p[0]), k = key(neu);
+        if (!da.has(k)) { da.add(k); offen.push(neu); }
+      });
+    }
+    return out;
+  };
+  const euroNur = v % 100 === 0 ? suche(false) : [];
+  return euroNur.length >= anzahl ? euroNur : suche(true);
 }
 function geldGen(d) {
   standards(d, GELD_ANW, GELD_FRAGE, d.modus || "zaehlen");
@@ -1284,7 +1295,7 @@ baustein("geld", {
     }
     if (d.modus === "verschieden") {
       d.items.forEach(v => {
-        const arten = zerlegungen(v, d.arten || 3), n = Math.max(2, d.arten || 3), bw = (c.w - 30 - (n - 1) * 3) / n;
+        const arten = zerlegungen(v, d.arten || 3), n = Math.max(1, Math.min(d.arten || 3, arten.length)), bw = (c.w - 30 - (n - 1) * 3) / n;
         const hoehe = Math.max(22, ...arten.map(a => { let xx = 0, zy = 0, mh = 0; for (const g of a) { const m2 = geldStueck(g, 0, 0); if (xx + m2.w > bw - 4) { zy += mh + 1; xx = 0; mh = 0; } xx += m2.w + 1; mh = Math.max(mh, m2.h); } return zy + mh + 4; }));
         svg += txt(0, y + hoehe / 2 + 2, euro(v), { fam: c.fam, size: c.size, b: true });
         for (let k2 = 0; k2 < n; k2++) {
@@ -1474,6 +1485,7 @@ function spiegelGen(d) {
   const hw = Math.floor(d.breite / 2), stufe = d.stufe || "mittel";
   if (!d.anw || ["Zeichne das Spiegelbild.", "Zeichne die Spiegelachse ein.", "Spiegle an beiden Achsen."].includes(d.anw)) d.anw = d.modus === "finden" && d.achse !== "zwei" ? "Zeichne die Spiegelachse ein." : d.achse === "zwei" ? "Spiegle an beiden Achsen." : "Zeichne das Spiegelbild.";
   d.motivName = "";
+  if (d.achse === "keine" && d.anw === "Zeichne das Spiegelbild.") d.anw = "";   // nur Raster: nichts zu spiegeln
   if (d.achse === "keine") { d.figur = []; return; }
   // welche Hälfte (bzw. welches Viertel) ist vorgegeben: ergänzt wird auf der anderen Seite
   const sw = d.seite || "zufall";

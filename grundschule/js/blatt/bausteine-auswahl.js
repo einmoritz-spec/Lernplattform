@@ -6,7 +6,7 @@
 (() => {
 "use strict";
 const { B } = AB;
-const WEG = ["geheimschrift", "buchstabensalat", "umrisse", "suchsel", "scheinwirklich"];
+const WEG = ["geheimschrift", "buchstabensalat", "umrisse", "scheinwirklich"];
 const DOPPELT = ["karte"];   // steht als „Karte und Plan“ unter „Pläne und Karten“
 const BW = ["Bilder beschriften", "Lückenwörter", "Memory-Kärtchen"], BW_SUCH = "beschriften lückenwörter memory kärtchen verbinden";
 const THEMEN = {

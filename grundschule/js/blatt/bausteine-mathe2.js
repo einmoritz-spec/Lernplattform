@@ -51,8 +51,10 @@ function rsSpruenge(it, st = it.st) {
   if (st === "ergaenzen" && minus) {
     let x = b; const ziel = a;
     if (x % 10) { const n = Math.min(10 - x % 10, ziel - x); sp.push(n); x += n; }
-    const zehner = Math.floor((ziel - x) / 10) * 10; if (zehner) { sp.push(zehner); x += zehner; }
-    if (ziel - x) sp.push(ziel - x);
+    /* stellengerecht: bis zum Zehner, bis zum Hunderter, ganze Hunderter, Zehner, Einer */
+    const spring = n => { if (n > 0) { sp.push(n); x += n; } };
+    if (x % 100 && Math.ceil(x / 100) * 100 <= ziel) spring(100 - x % 100);
+    spring(Math.floor((ziel - x) / 100) * 100); spring(Math.floor((ziel - x) / 10) * 10); spring(ziel - x);
     return { start: b, sp, ziel: a, erg: a - b, ergaenzen: true };
   }
   if (st === "hilfs") { const rund = Math.ceil(b / 10) * 10, korr = rund - b; return { start: a, sp: minus ? [-rund, korr] : [rund, -korr], ziel: minus ? a - b : a + b, erg: minus ? a - b : a + b }; }

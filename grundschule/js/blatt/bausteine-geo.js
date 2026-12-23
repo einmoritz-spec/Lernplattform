@@ -223,8 +223,8 @@ baustein("wege", {
 /* =====================================================================
    Geobrett: Figuren nachspannen, Flächen bestimmen, Figuren erfinden
    ===================================================================== */
-const GB_ANW = { nachspannen: "Spanne die Figur nach.", flaeche: "Wie viele Kästchen groß ist die Figur?", ecken: "Zähle die Ecken und Kanten.", erfinden: "Spanne Figuren mit dieser Fläche." };
-const GB_FRAGE = { nachspannen: "Wie bist du vorgegangen?", flaeche: "Wie hast du die Kästchen gezählt?", ecken: "Was fällt dir bei der Anzahl der Ecken und Kanten auf?", erfinden: "Vergleiche deine Figuren. Was fällt dir auf?" };
+const GB_ANW = { nachspannen: "Spanne die Figur nach.", flaeche: "Wie viele Kästchen groß ist die Figur?", ecken: "Zähle die Ecken und Seiten.", erfinden: "Spanne Figuren mit dieser Fläche." };
+const GB_FRAGE = { nachspannen: "Wie bist du vorgegangen?", flaeche: "Wie hast du die Kästchen gezählt?", ecken: "Was fällt dir bei der Anzahl der Ecken und Seiten auf?", erfinden: "Vergleiche deine Figuren. Was fällt dir auf?" };
 /* Umriss einer zusammenhängenden Kästchenfigur (ohne Löcher) als Eckenliste, gerade Zwischenpunkte entfernt */
 function umriss(zellen) {
   const set = new Set(zellen.map(([x, y]) => x + "," + y)), kanten = new Map();
@@ -258,7 +258,9 @@ function huelle(pts) {
 const flaeche = p => Math.abs(p.reduce((s, a, i) => { const b = p[(i + 1) % p.length]; return s + a[0] * b[1] - b[0] * a[1]; }, 0)) / 2;
 const halb = v => (Math.floor(v) ? Math.floor(v) : "") + (v % 1 ? "½" : "") || "0";
 function gbGen(d) {
-  const auf = d.aufbau || "nachspannen", n = +d.brett || 5; standards(d, GB_ANW, GB_FRAGE, auf);
+  const auf = d.aufbau || "nachspannen", n = +d.brett || 5;
+  for (const k of ["anw", "frageText"]) if (["Zähle die Ecken und Kanten.", "Was fällt dir bei der Anzahl der Ecken und Kanten auf?"].includes(d[k])) d[k] = d[k].replace("Kanten", "Seiten");   // ältere Blätter
+  standards(d, GB_ANW, GB_FRAGE, auf);
   { // kombinierte Aufgaben: Anweisung aus den gewählten Teilen zusammensetzen
     const teile = [auf === "nachspannen" ? GB_ANW.nachspannen : null, (auf === "ecken" || (d.zEcken && auf !== "erfinden")) ? GB_ANW.ecken : null, (auf === "flaeche" || (d.zFlaeche && auf !== "erfinden")) ? GB_ANW.flaeche : null].filter(Boolean);
     const komb = auf === "erfinden" ? GB_ANW.erfinden : teile.length > 1 ? teile.join(" ") : GB_ANW[auf];
@@ -292,12 +294,12 @@ baustein("geobrett", {
   ic: "M5 5h.01M12 5h.01M19 5h.01M5 12h.01M12 12h.01M19 12h.01M5 19h.01M12 19h.01M19 19h.01M5 5l7 14 7-7z",
   neu: () => ({ anw: GB_ANW.nachspannen, aufbau: "nachspannen", brett: "5", stufe: "mittel", ziel: 4, n: 4, frage: false, fz: 2 }),
   anw: GB_ANW.nachspannen,
-  f: [{ t: "wahl", k: "aufbau", l: "Aufgabe", o: [["nachspannen", "Nachspannen"], ["flaeche", "Fläche bestimmen"], ["ecken", "Ecken und Kanten zählen"], ["erfinden", "Figuren erfinden"]], gen: true },
+  f: [{ t: "wahl", k: "aufbau", l: "Aufgabe", o: [["nachspannen", "Nachspannen"], ["flaeche", "Fläche bestimmen"], ["ecken", "Ecken und Seiten zählen"], ["erfinden", "Figuren erfinden"]], gen: true },
     { t: "wahl", k: "brett", l: "Geobrett", o: [["3", "3 × 3"], ["4", "4 × 4"], ["5", "5 × 5"]], gen: true },
     { t: "an", k: "eigeneAn", l: "Eigene Figuren", gen: true, wenn: d => d.aufbau !== "erfinden" },
     { t: "eigen", k: "gbFig", l: "Figuren auf dem Geobrett", wenn: d => d.aufbau !== "erfinden" && !!d.eigeneAn, html: d => AB.figEd.html(d, "gbFig", { w: (+d.brett || 5) - 1, h: (+d.brett || 5) - 1, wort: "Figur", brett: true }) },
-    { t: "wahl", k: "stufe", l: "Figuren", o: [["leicht", "Gerade Kanten"], ["mittel", "Auch schräge Kanten"], ["knifflig", "Mit Einbuchtungen"]], gen: true, wenn: d => d.aufbau !== "erfinden" && !d.eigeneAn },
-    { t: "an", k: "zEcken", l: "Zusätzlich: Ecken und Kanten zählen", gen: true, wenn: d => d.aufbau === "nachspannen" || d.aufbau === "flaeche" },
+    { t: "wahl", k: "stufe", l: "Figuren", o: [["leicht", "Gerade Seiten"], ["mittel", "Auch schräge Seiten"], ["knifflig", "Mit Einbuchtungen"]], gen: true, wenn: d => d.aufbau !== "erfinden" && !d.eigeneAn },
+    { t: "an", k: "zEcken", l: "Zusätzlich: Ecken und Seiten zählen", gen: true, wenn: d => d.aufbau === "nachspannen" || d.aufbau === "flaeche" },
     { t: "an", k: "zFlaeche", l: "Zusätzlich: Fläche bestimmen", gen: true, wenn: d => d.aufbau === "nachspannen" || d.aufbau === "ecken" },
     { t: "an", k: "nameFrage", l: "Nach dem Namen der Figur fragen", wenn: d => d.aufbau === "ecken" || (d.zEcken && d.aufbau !== "erfinden") },
     // Differenzierung: weniger Nägel auf dem Brett, auf dem gearbeitet wird = schwieriger; Hilfen = leichter
@@ -330,6 +332,7 @@ baustein("geobrett", {
       return s;
     };
     const linie = (x, y, l, xEnde, loes) => { const tw = txtBreite(l, o); return txt(x, y, l, o) + S.linie(x + tw + 1.5, y + .8, xEnde, y + .8, { d: .3 }) + (c.loes && loes != null ? txt(x + tw + 3, y, String(loes), { ...o, farbe: L }) : ""); };
+    const kt = /Kanten/.test(d.anw || "");   // Aufgabenstellung spricht von Kanten (ältere Blätter): gleiche Beschriftung
     let svg = "";
     d.items.forEach((it, i) => {
       const p = R.pos(i), ox = p.x + (R.zw - iw) / 2, oy = p.z * (ih + gap);
@@ -338,7 +341,7 @@ baustein("geobrett", {
       if (doppelt) svg += brett(bx0, oy, it.poly, "#2d6cdf", false) + brett(bx0 + bw + 6, oy, c.loes ? it.poly : null, L, true, d.start && it.poly ? it.poly[0] : null);
       else svg += brett(bx0, oy, it.poly, "#2d6cdf", true);
       let y1 = oy + bw + 6; const W = Math.min(iw, 44), bx = ox + (iw - W) / 2;
-      if (er) { svg += linie(bx, y1, "Ecken:", bx + W, it.poly.length) + linie(bx, y1 + zh, "Kanten:", bx + W, it.poly.length); y1 += 2 * zh; if (d.nameFrage) { svg += linie(bx, y1, "Das ist ein", bx + W, eckName(it.poly)); y1 += zh; } }
+      if (er) { svg += linie(bx, y1, "Ecken:", bx + W, it.poly.length) + linie(bx, y1 + zh, kt ? "Kanten:" : "Seiten:", bx + W, it.poly.length); y1 += 2 * zh; if (d.nameFrage) { svg += linie(bx, y1, "Das ist ein", bx + W, eckName(it.poly)); y1 += zh; } }
       if (fl) svg += linie(bx, y1, "Fläche:", bx + W, halb(it.a) + " Kästchen");
     });
     return { h: R.zeilen * (ih + gap) - gap, svg, br: Array.from({ length: R.zeilen }, (_, i) => (i + 1) * (ih + gap) - gap) };

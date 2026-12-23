@@ -67,11 +67,12 @@ Maßstab: Ein Eintrag bleibt nur, wenn die Aufgabe etwas üben, erforschen oder 
 **Ganz aus der Liste** (Typ bleibt für alte Blätter und fertige Arbeitsblätter):
 | Baustein | Grund |
 |---|---|
-| Wörtersuchsel | Kinder suchen Buchstabenmuster, ohne das Wort zu verstehen oder zu schreiben. Kreuzworträtsel verlangt beides. |
 | Kästchenwörter | Wortumrisse sagen nichts über die Schreibweise. |
 | Geheimschrift | Entschlüsseln statt lesen, kein Lernziel. |
 | Buchstabensalat | Silbenrätsel übt dasselbe in sinnvollen Einheiten. |
 | Schein und Wirklichkeit | Bilder vergleichen ohne Bezug zu einem Lernziel. |
+
+**Wörtersuchsel bleibt:** Es stand auf der Streichliste, Moritz hat am 23.12.2026 entschieden, dass es drin bleibt.
 
 **Zusammengelegt:** Unterschieden sich Einträge nur durch eine Einstellung (Bildart, Aufgabe, Thema der Reihenfolge), gibt es jetzt einen Eintrag; die Fassung wählt man in den Einstellungen. „Blitzlesen: Mo im Wunderwald“ ist eine Satzauswahl in „Stolperwörter“.
 

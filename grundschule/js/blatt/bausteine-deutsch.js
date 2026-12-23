@@ -795,7 +795,7 @@ const LISTEN = {
   a_beweis: "R[äu]ber = rauben\n[ä]rmlich = arm\nt[ä]glich = Tag\n[Ä]ste = Ast\nK[ä]lte = kalt\ntr[ä]gt = tragen\nschl[ä]ft = schlafen\nL[äu]se = Laus\nN[ä]chte = Nacht\nZ[äu]ne = Zaun\nH[äu]ser = Haus\nW[ä]rme = warm",
   wortfamilie: "fahren: Fahrer, Fahrrad, Fahrt, abfahren, Fähre\nspielen: Spiel, Spieler, Spielplatz, mitspielen\nlesen: Leser, Lesebuch, vorlesen, Lesezeichen\nbacken: Bäcker, Bäckerei, Backofen, gebacken\nschreiben: Schrift, Schreibtisch, abschreiben, Schreiber",
 };
-const AUSLAUT = { d: "d/t", t: "d/t", g: "g/k", k: "g/k", b: "b/p", p: "b/p" };
+const AUSLAUT = { d: "d/t", t: "d/t", g: "g/k", k: "g/k", b: "b/p", p: "b/p", s: "s/ß", ß: "s/ß" };
 const ANW = { verlaengern: "Verlängere das Wort. Setze den richtigen Buchstaben ein.", ableiten: "Leite ab: ä oder e? äu oder eu? Schreibe das verwandte Wort dazu.", wortfamilie: "Finde Wörter aus der Wortfamilie.",
   v_nomen: "Ich überprüfe die Schreibweise der Nomen, indem ich die Mehrzahl bilde.", v_verb: "Personalformen eines Verbs verlängere ich, indem ich die Grundform bilde. Ich trage ein.", v_adjektiv: "Adjektive verlängere ich, indem ich die 1. Vergleichsstufe bilde. Ich trage sie ein.",
   a_beweis: "Ich suche zu jedem markierten Wort ein verwandtes Wort mit a oder au und schreibe es auf." };
@@ -883,7 +883,7 @@ baustein("rechtschreibung", {
       const xx = Math.floor(i / pro) * (cw + gap), y = (i % pro) * lh, bl = y + lh * .62;
       let [wort, verwandt] = z0.split("=").map(x => (x || "").trim());
       let vorne, luecke, hinten, wahl;
-      if (d.modus === "verlaengern") { vorne = wort.slice(0, -1); luecke = wort.slice(-1); hinten = ""; wahl = AUSLAUT[luecke.toLowerCase()] || ""; }
+      if (d.modus === "verlaengern") { const m = /^(.*)\[(.+?)\](.*)$/.exec(wort) || [0, wort.slice(0, -1), wort.slice(-1), ""]; [, vorne, luecke, hinten] = m; wahl = AUSLAUT[luecke.toLowerCase()] || ""; }
       else { const m = /^(.*)\[(.+?)\](.*)$/.exec(wort) || [0, wort, "", ""]; vorne = m[1]; luecke = m[2]; hinten = m[3]; wahl = /äu|eu/.test(luecke) ? "äu/eu" : "ä/e"; wort = vorne + luecke + hinten; }
       const lw = Math.max(5, txtBreite(luecke, o) + 2.5);
       let xp = xx;

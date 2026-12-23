@@ -177,8 +177,10 @@ function vorschlaege(t) {
   // 1. Rätsel mit den Wörtern des Themas
   if (themen.length) {
     add("kreuzwort", { quelle: "themen", themen, anzahl: 8, laenge: "alle" }, tName);
+    add("suchsel", { quelle: "themen", themen, anzahl: 8, laenge: "alle" }, tName);
   } else if (fach.length >= 3) {
     add("kreuzwort", { quelle: "eigen", text: fach.slice(0, 8).map(p => p.w + " = " + p.h).join("\n") }, "Fachwörter");
+    add("suchsel", { quelle: "eigen", woerter: fach.slice(0, 10).map(p => p.w).join(", ") }, "Fachwörter");
   }
   // 2. Fachspezifische Bausteine
   for (const [typ, d, unter] of SPEZIAL[key] || []) add(typ, d, unter || "");
