@@ -159,7 +159,7 @@ function tabelle(d) {
   const it = d.items || [], mit = d.wbBuch !== "ohne", sz = (kopf, zeilen) => mit ? [[...kopf, "Seitenzahl"], zeilen.map(z => [...z.slice(0, -1), z[z.length - 1] === "" ? "" : `[${z[z.length - 1]}]`])] : [kopf, zeilen.map(z => z.slice(0, -1))];
   const bau = (kopf, zeilen) => { const [k, z] = sz(kopf, zeilen); return tab(k, z); };
   if (d.modus === "abc") { const sort = [...it].sort((a, b) => vergleich(a[1], b[1]));
-    return bau(["ungeordnet", "nach dem Abc geordnet"], it.map((r, i) => [ohneKl(r[0]), `[${ohneKl(sort[i][0])}]`, r[2] ?? ""])); }
+    return bau(["ungeordnet", "nach dem Abc geordnet"], it.map((r, i) => [ohneKl(r[0]), `[${ohneKl(sort[i][0])}]`, sort[i][2] ?? ""])); }
   if (d.modus === "nachbarn") return bau(["Wort", "steht nach", "und vor"], it.map(r => [r[0], d.wbBuch === "ohne" ? "" : `[${r[1]}]`, d.wbBuch === "ohne" ? "" : `[${r[2]}]`, r[3]]));
   if (d.modus === "haupt") return bau(["Wort", "Haupteintrag"], it.map(r => [ohneKl(r[0]), `[${ohneKl(r[1])}]`, r[2]]));
   if (d.modus === "zerlegen") return tab(mit ? ["Wort", "Teile", "Seitenzahlen"] : ["Wort", "Teile"], it.map(r => [r[0], `[${r[1].join(" | ")}]`, ...(mit ? [`[${r[2].map(n => "S. " + n).join(" · ")}]`] : [])]));

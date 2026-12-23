@@ -14,7 +14,7 @@ const tropfen = (x, y, k = 1) => pf(`M${r2(x)} ${r2(y - 2.6 * k)} q${r2(2 * k)} 
 /* Nummer im Kreis mit Text daneben */
 function schritt(c, nr, text, y) {
   const t = satzT(c, text, 12, y + 1.2, c.w - 12), h = Math.max(9, t.h + 1.2);
-  return { svg: kr(5, y + 4.4, 4, { d: .6 }) + txt(5, y + 6.6, String(nr), { fam: c.fam, size: c.size, anchor: "mitte" }) + t.svg, h };
+  return { svg: (c.aufgabeNr ? txt(1.5, y + 6.6, AB.teilName(nr - 1), { fam: c.fam, size: c.size }) : kr(5, y + 4.4, 4, { d: .6 }) + txt(5, y + 6.6, String(nr), { fam: c.fam, size: c.size, anchor: "mitte" })) + t.svg, h };
 }
 
 /* =====================================================================

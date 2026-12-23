@@ -1104,11 +1104,11 @@ function bandAktion(a, el) {
   else if (a === "symbole") { const A = auswahlFelder(); if (!A) return; bandPopup(el, a, () => symRaster(A.d), pop => bindeFelder(pop, A.d, true), "ab-sympop"); }
   else if (a.startsWith("fach:")) {
     const f = themenFaecher().get(a.slice(5)); if (!f) return;
-    katPopup(el, f.themen.map(t => [t.themaName, t.eintraege.map((e, i) => [t.fach + "|" + t.thema + "|" + i, e.name])]), "", id => { const b = presetBaustein(id); if (b) einfuegen(b); }, { links: true });
+    katPopup(el, f.themen.map(t => [t.themaName, t.eintraege.map((e, i) => e.nurSammlung ? null : [t.fach + "|" + t.thema + "|" + i, e.name]).filter(Boolean)]).filter(x => x[1].length), "", id => { const b = presetBaustein(id); if (b) einfuegen(b); }, { links: true });
   }
   else if (a.startsWith("kat:")) {
     const k = a.slice(4), n = KAT.find(x => x[0] === k)?.[1] || "";
-    const ds = Object.values(B).filter(d => d.kat === k && !d.versteckt), gr = unterGruppen(k, ds);
+    const ds = Object.values(B).filter(d => d.kat === k && !d.versteckt && !d.gestrichen), gr = unterGruppen(k, ds);
     if (gr) katPopup(el, gr.map(([g, el]) => [g, el.map(d => [d.typ, d.name])]), "", typ => einfuegen(neuerBaustein(typ)), { links: true });
     else katPopup(el, [[n, ds.map(d => [d.typ, d.name])]], "", typ => einfuegen(neuerBaustein(typ)), { flach: true, links: true });
   }
@@ -1311,7 +1311,7 @@ const ansSeg = () => `<div class="ab-seg ab-bb-ans" data-bbans>${[["bausteine", 
 function bausteineIn(h) {
   if (bbAns === "buecher") return buecherIn(h);
   if (bbAns === "formate") return formateIn(h);
-  const alle = Object.values(B).filter(d => !d.versteckt && d.name), q = (bbQ || "").toLowerCase();
+  const alle = Object.values(B).filter(d => !d.versteckt && !d.gestrichen && d.name), q = (bbQ || "").toLowerCase();
   const stat = d => bbWeg(d.typ) ? "weg" : bbAus(d.typ) ? "aus" : "an", n = { an: 0, aus: 0, weg: 0 }; alle.forEach(d => n[stat(d)]++);
   const treffer = d => (bbF === "alle" ? stat(d) !== "weg" : stat(d) === bbF) && (!q || (d.name + " " + (d.such || "")).toLowerCase().includes(q));
   const karte = d => { const st = stat(d), bq = AB.typBuchAus?.(d.typ) && AB.QUELLEN.find(x => x.id === AB.quelleVonTyp(d.typ)); return `<div class="ab-bbk ${st}${bq ? " buchaus" : ""}" data-typ="${d.typ}"${bq ? ` data-tip="Buch ausgeblendet: ${esc(bq.kurz)}"` : ""}><span class="ab-bbk-ic"><svg viewBox="0 0 24 24"><path d="${d.ic || "M5 5h14v14H5z"}"/></svg></span><b>${esc(d.name)}</b>
@@ -1553,8 +1553,7 @@ function presetBaustein(id) {
 const UNTER = {
   sache: [
     ["Untersuchen und Forschen", ["forscherbogen", "beobachtung", "stromkreis"]],
-    ["Ordnen und Darstellen", ["beschriften", "kreislauf", "gruppen", "venn", "kwl", "steckbrief", "scheinwirklich"]],
-    ["Karten und Zeitleisten", ["karte", "zeitleiste"]],
+    ["Ordnen und Darstellen", ["beschriften", "kreislauf", "gruppen", "venn", "kwl", "steckbrief", "zeitleiste"]],
     ["Zusammen leben", ["meinung"]],
   ],
   mathe: [
@@ -1569,10 +1568,10 @@ const UNTER = {
   ],
   deutsch: [
     ["Sprechen und Zuhören", []],
-    ["Lesen und Schreiben lernen", ["lautelegen", "lautwo", "zauberwort", "silbenraetsel", "anlaut", "silben", "reime", "buchstabensalat"]],
+    ["Lesen und Schreiben lernen", ["lautelegen", "lautwo", "zauberwort", "silbenraetsel", "anlaut", "silben", "reime"]],
     ["Texte schreiben", ["umschreiben", "schreibplan", "bildergeschichte", "comic"]],
-    ["Rechtschreiben", ["woerterschlange", "umrisse", "rechtschreibung", "sortieren", "abc", "fehlertext", "dosendiktat", "strategien", "abschreiben", "woerterbuch"]],
-    ["Lesen", ["geheimschrift", "lesetraining", "lesetext", "lueckentext", "lesespur", "ordnen", "stolper", "lesemal", "sachtext"]],
+    ["Rechtschreiben", ["woerterschlange", "rechtschreibung", "sortieren", "abc", "fehlertext", "dosendiktat", "strategien", "abschreiben", "woerterbuch"]],
+    ["Lesen", ["lesetraining", "lesetext", "lueckentext", "lesespur", "ordnen", "stolper", "lesemal", "sachtext"]],
     ["Texte und Medien", ["maerchenraetsel"]],
     ["Sprache untersuchen", ["markieren", "wortbausteine", "wortarten", "zeitformen", "satzglieder", "satzbau", "rede", "wortfeld", "nomen", "steigern", "konjugieren", "satzzeichen"]],
   ],
@@ -1602,7 +1601,7 @@ const LERNBEREICHE = {
     ["Arbeitsweisen", ["Untersuchen und Forschen", "Ordnen und Darstellen"]],
     ["Lebewesen und Lebensräume", ["Ernährung", "Lebensraum Wald", "Am und im Wasser", "Tiere und Pflanzen am und im Wasser"]],
     ["Natur und Technik", ["Luft", "Wasser", "Schwimmen und Sinken", "Schall und Hören", "Müll trennen, vermeiden und recyceln"]],
-    ["Raum und Zeit", ["Zeit erleben und messen", "Karten und Zeitleisten"]],
+    ["Raum und Zeit", ["Zeit erleben und messen", "Pläne und Karten", "Unser Ort verändert sich"]],
     ["Individuum und Gesellschaft", ["Zusammen leben"]],
   ],
   "f:schulgarten": [

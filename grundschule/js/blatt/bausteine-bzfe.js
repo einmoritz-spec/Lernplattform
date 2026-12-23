@@ -44,7 +44,7 @@ baustein("saisonkalender", {
     const p = kalPool(d), n = Math.max(2, Math.min(p.length, +d.n || 6));
     let l = (d.items || []).filter(w => p.includes(w));
     const sig = JSON.stringify([d.art, +d.n]);
-    if (!l.length || sig === d._sig && JSON.stringify(l) === JSON.stringify(d._items)) l = mischen(p).slice(0, n);
+    if (!l.length || d._sig && JSON.parse(d._sig)[0] !== d.art || sig === d._sig && JSON.stringify(l) === JSON.stringify(d._items)) l = mischen(p).slice(0, n);
     else if (l.length > n) l = l.slice(0, n); else if (l.length < n && d._sig !== sig) l = [...l, ...mischen(p.filter(w => !l.includes(w))).slice(0, n - l.length)];
     d.items = p.filter(w => l.includes(w)); d.n = d.items.length; d._items = [...d.items]; d._sig = sig;
     if (!d.anw || Object.values(KAL_ANW).includes(d.anw)) d.anw = KAL_ANW[d.stufe] || KAL_ANW.viel;
@@ -108,7 +108,7 @@ baustein("zucker", {
       else if (c.loes && e.g != null) svg += txt(nw + gwid / 2, y + zh / 2 + K * .33, gText, { ...fit(gText, gwid), anchor: "mitte", farbe: FARBE.loes });
       if (c.loes && e.g != null) {
         const n = Math.round(e.g / gw), s = Math.min(5, (zh - 4)), proZ = Math.max(1, Math.floor((mw - 3) / (s + 1.2)));
-        svg += txt(nw + gwid + ww / 2, y + zh / 2 + K * .33, "≈ " + n, { ...o, anchor: "mitte", farbe: FARBE.loes });
+        svg += txt(nw + gwid + ww / 2, y + zh / 2 + K * .33, (n ? "≈ " + n : "0"), { ...o, anchor: "mitte", farbe: FARBE.loes });
         const zeilen = Math.ceil(n / proZ), ss = Math.min(s, (zh - 2) / Math.max(1, zeilen) - 1);
         for (let i = 0; i < n; i++) { const r = Math.floor(i / proZ), q = i % proZ; svg += S.rect(xs[3] + 2 + q * (ss + 1.2), y + 1.5 + r * (ss + 1), ss, ss, { farbe: FARBE.loes, d: .35, rx: .4 }); }
       }

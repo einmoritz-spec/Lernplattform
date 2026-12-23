@@ -163,6 +163,7 @@ baustein("gruppen", {
   },
   render(d, c) {
     kurzLin(d);
+    if (!d.items?.length && gruppeVon(d).items.length) this.gen(d);
     const G0 = gruppeVon(d), items = (d.items || []).filter(it => it[1] < G0.spalten.length), art = kurzArt(d, c), o = { fam: c.fam, size: c.size };
     let y = 0, svg = ""; const br = [];
     if (d.modus === "tabelle") {
@@ -419,12 +420,14 @@ baustein("kreislauf", {
     const hI = i => hoeheBei(amOrt(tl, i).length, s0);
     /* Farben: ruhiger Verlauf einer Farbfamilie (Rand kräftiger als die Füllung) oder schwarz/grau */
     const FV = farbVerlauf(d.farbig === false ? null : d.farbe || "salbei", n), pfeilF = FV.pfeil;
+    /* Nummerieren: Die Stationen liegen gemischt. Pfeile oder ein Farbverlauf würden eine falsche Reihenfolge vorgeben. */
+    if (nummern) { FV.fuell = FV.fuell.map(() => FV.fuell[0]); FV.rand = FV.rand.map(() => FV.rand[0]); }
     let svg = "", P;
     if (L0.typ === "kreis") {
       const kp = L0.kp, cx = c.w / 2, cy = 0;
       P = kp.P.map(p => [cx + p[0], cy + p[1]]);
       const aus = (q, i, m = 1.6) => Math.abs(q[0] - P[i][0]) > BW[i] / 2 + m || Math.abs(q[1] - P[i][1]) > hI(i) / 2 + m;
-      kp.B.forEach((b0, i) => {
+      if (!nummern) kp.B.forEach((b0, i) => {
         const j = (i + 1) % n, pt = t => [cx + kp.R * Math.cos(t), cy + kp.ry * Math.sin(t)], a1 = kp.P[i][2], a2 = a1 + 2 * Math.PI / n;
         let t1 = null, t2 = null; for (let k = 0; k <= 160; k++) { const t = a1 + (a2 - a1) * k / 160, q = pt(t); if (aus(q, i) && aus(q, j)) { if (t1 == null) t1 = t; t2 = t; } }
         if (t1 == null) return;
@@ -439,7 +442,7 @@ baustein("kreislauf", {
       }
     } else {
       P = P0;
-      for (let i = 0; i < n; i++) { const j = (i + 1) % n; svg += kastenPfeil(P[i], P[j], BW[i] / 2, hI(i) / 2, 1.4, pfeilF, BW[j] / 2, hI(j) / 2); }
+      if (!nummern) for (let i = 0; i < n; i++) { const j = (i + 1) % n; svg += kastenPfeil(P[i], P[j], BW[i] / 2, hI(i) / 2, 1.4, pfeilF, BW[j] / 2, hI(j) / 2); }
     }
     /* Kästen: abgerundet, Rand etwas kräftiger als die Füllung, darin eine (bzw. zwei) Schreibzeilen */
     for (let i = 0; i < n; i++) {
@@ -815,7 +818,7 @@ const PFLANZE = (w, h) => {
   s += `<path d="M${p(50)} ${p(52)}C${p(38)} ${p(40)} ${p(22)} ${p(40)} ${p(12)} ${p(48)}C${p(22)} ${p(62)} ${p(38)} ${p(62)} ${p(50)} ${p(52)}z" fill="${lb}" stroke="${gr}" stroke-width="${p(.9)}"/>`;
   for (let i = 0; i < 6; i++) { const a = i * Math.PI / 3; s += `<circle cx="${p(50 + 9 * Math.cos(a))}" cy="${p(26 + 9 * Math.sin(a))}" r="${p(6.5)}" fill="#f7b6c8" stroke="#c9577a" stroke-width="${p(.7)}"/>`; }
   s += `<circle cx="${p(50)}" cy="${p(26)}" r="${p(6)}" fill="#ffd23f" stroke="#b58900" stroke-width="${p(.7)}"/>`;
-  [["M50 80V112"], ["M50 88Q38 98 28 112"], ["M50 88Q62 98 72 112"], ["M50 98Q44 106 40 120"], ["M50 98Q58 106 62 120"]].forEach(([dd]) => { s += `<path d="${dd.replace(/([\d.]+) ([\d.]+)|([\d.]+)/g, (m, a, b) => b !== undefined ? `${p(+a)} ${p(+b)}` : m)}" stroke="#a0693a" stroke-width="${p(1.3)}" fill="none" stroke-linecap="round"/>`; });
+  [["M50 80V112"], ["M50 88Q38 98 28 112"], ["M50 88Q62 98 72 112"], ["M50 98Q44 106 40 120"], ["M50 98Q58 106 62 120"]].forEach(([dd]) => { s += `<path d="${dd.replace(/([\d.]+) ([\d.]+)|([\d.]+)/g, (m, a, b) => b !== undefined ? `${p(+a)} ${p(+b)}` : p(+m))}" stroke="#a0693a" stroke-width="${p(1.3)}" fill="none" stroke-linecap="round"/>`; });
   return s;
 };
 const PKTE = { pflanze: "Blüte | 50 | 21\nBlatt | 74 | 47\nStängel | 50 | 56\nWurzel | 35 | 86" };
