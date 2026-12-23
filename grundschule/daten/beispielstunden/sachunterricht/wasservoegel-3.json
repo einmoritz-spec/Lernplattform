@@ -1,0 +1,511 @@
+{
+ "thema": "sachunterricht/wasservoegel",
+ "titel": "Patsch, paddel, stakse: Wessen Füße passen zum Teich?",
+ "kurz": "Die Kinder lösen ein Spurenrätsel, spüren mit der Hand, was eine Schwimmhaut bewirkt, spielen Wasservögel nach und stempeln Spuren auf ein Teichbild.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "An Füßen und Beinen unterscheiden, wie Wasservögel schwimmen und laufen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-2",
+    "t": "verschiedene Tier- und Pflanzenarten der Schul- oder Wohnumgebung unterscheiden"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, mit welchen Füßen Wasservögel schwimmen und laufen.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an drei großen Fußspuren",
+     "mass": "durch genaues Hinsehen",
+     "inhalt": "jede Spur dem passenden Wasservogel",
+     "op": "zuordnen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "durch Legen des Vogelbildes neben die Spur",
+     "erw": "mit einem Grund, zum Beispiel „wegen der Haut zwischen den Zehen“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit der Hand in der Wasserschale",
+     "mass": "aufmerksam",
+     "inhalt": "den Unterschied mit und ohne Schwimmhaut",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den Wörtern „mehr“ und „weniger Wasser“",
+     "erw": "mit dem Zusammenhang zum Paddeln"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "im Bewegungsspiel",
+     "mass": "passend",
+     "inhalt": "die Fortbewegung von Blässhuhn, Teichhuhn und Graureiher",
+     "op": "nachahmen"
+    },
+    "th": [
+     "selbst",
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "durch Nachmachen nach Vormachen",
+     "erw": "nach nur dem Vogelnamen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "auf dem Teichbild",
+     "mass": "mit der passenden Schablone",
+     "inhalt": "die Spuren der Wasservögel",
+     "op": "stempeln"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit einer Schablone und Hilfe des Partnerkindes",
+     "erw": "mit zwei Schablonen und dem Vogel am Ende seiner Spur"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Teichbild",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum lange Zehen auf den Blättern helfen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf den Fuß und das Wasser",
+     "erw": "mit einem Satz mit „weil“"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Spurenrätsel",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt die drei großen Fußspuren wortlos in die Mitte, daneben ein blaues Tuch als Teich.\nLiest das Spurenrätsel vor.\nZeigt die Vogelbilder und lässt raten: „Welche Spur ist von wem?“\nSagt: „Wir probieren es aus. Am Ende wissen wir es.“",
+    "kinder": "Schauen, zeigen Unterschiede: „Die hat Haut“, „Die ist ganz dünn.“\nRaten und legen Bilder an die Spuren.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "3 Spuren auf Papier"
+     },
+     {
+      "typ": "frei",
+      "name": "blaues Tuch"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Vogelkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Spurenrätsel zum Vorlesen"
+     }
+    ],
+    "kommentar": "Ein Rätsel mit sichtbaren Unterschieden macht neugierig. Die Vermutung wird später geprüft."
+   },
+   {
+    "phase": "Hand im Wasser: mit und ohne Haut",
+    "min": 12,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch",
+     "Beobachten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Macht vor: Finger spreizen und langsam durch das Wasser ziehen. Dann dieselbe Hand in den Gefrierbeutel stecken, Gummiband locker darum, und wieder ziehen.\nFragt an den Tischen: „Wann drückt die Hand mehr Wasser weg?“\nVerbindet das Ergebnis mit der Ente: „Zwischen ihren Zehen ist Haut.“\nZeigt das Zeichen Waschen und Aufräumen.",
+    "kinder": "Ziehen nacheinander mit nackter Hand und mit Beutel.\nSagen: „Mit dem Beutel geht mehr Wasser mit“, „Es drückt stärker.“\nDer Partner schaut und sagt, was er sieht.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "6 Wannen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Zeichen für die Aufträge"
+     },
+     {
+      "typ": "frei",
+      "name": "12 Gefrierbeutel, 12 Haushaltsgummis, Handtücher"
+     }
+    ],
+    "kommentar": "Der eigene Körper macht den Unterschied spürbar. So wird die Schwimmhaut zu einem Werkzeug, nicht nur zu einem Wort.",
+    "auftrag": [
+     "12 Minuten",
+     "Spürt den Unterschied.",
+     "Zu zweit nacheinander",
+     "Lehrkraft macht es vor",
+     "Fertig, wenn beide mit und ohne Beutel gezogen haben.",
+     "Zeigt mit dem Arm: mehr oder weniger",
+     "Versuch „Hand mit Haut“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zieht die Hand durchs Wasser und zeigt mit dem Daumen, wann es mehr war."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Erklärt, warum die Ente mit Haut zwischen den Zehen gut paddeln kann."
+     }
+    ]
+   },
+   {
+    "phase": "Wie laufen und schwimmen sie?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Lernspiel"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Zeigt eine Bewegungskarte und macht die Bewegung vor.\nSagt: „Blässhuhn: nicken, anlaufen. Teichhuhn: leicht auf Seerosenblätter. Graureiher: hohe Knie, ganz langsam.“\nRuft zum Schluss nur noch die Namen.\nHat Zeitungsblätter als Seerosenblätter ausgelegt.",
+    "kinder": "Machen die Bewegungen mit.\nGehen vorsichtig auf die Zeitungsblätter.\nMachen beim Namen die passende Bewegung.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Bewegungskarten"
+     },
+     {
+      "typ": "frei",
+      "name": "12 Zeitungsblätter"
+     }
+    ],
+    "kommentar": "Jede Fortbewegung bekommt eine eigene Körperbewegung. Die langen Zehen verteilen den Tritt auf den Blättern, das Spiel macht es vorstellbar."
+   },
+   {
+    "phase": "Spuren auf unserem Teichbild",
+    "min": 10,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     4,
+     1
+    ],
+    "lehrer": "Legt ein großes blaues Papier mit Seerosenblättern und einem flachen Ufer auf den Boden.\nVerteilt Kartonschablonen, Stempelkissen mit ungiftiger Farbe und Lappen.\nFragt: „Wo lief der Reiher? Wo schwamm die Ente?“",
+    "kinder": "Stempeln mit ihrer Schablone eine Spur.\nSetzen das Vogelbild an das Ende der Spur.\nWaschen die Hände.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "großes Teichbild"
+     },
+     {
+      "typ": "frei",
+      "name": "Kartonschablonen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Vogelkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "Stempelkissen"
+     }
+    ],
+    "kommentar": "Die Spuren ordnen Fuß und Lebensraum am selben Bild. Die Kinder entscheiden selbst, wo ihre Spur hingehört.",
+    "auftrag": [
+     "10 Minuten",
+     "Stempelt eure Spur auf den Teich.",
+     "Zu viert, jedes Kind eine Spur",
+     "Vogelbilder und Spurenpapiere",
+     "Fertig, wenn am Ende jeder Spur ein Vogel liegt.",
+     "Partnerkind zeigt: Passt der Fuß?",
+     "Teichbild mit Spuren"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Stempelt mit der Entenschablone und legt das Entenbild dazu."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Stempelt Teichhuhn und Reiher und legt beide an passende Orte."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Das Rätsel lösen",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     5
+    ],
+    "lehrer": "Legt die drei Spuren vom Anfang neben die Vogelbilder.\nFragt: „Wem gehört welche Spur? Woran sehe ich das?“\nFragt: „Warum sinkt das Teichhuhn auf den Blättern nicht gleich ein?“\nZeigt den Graureiher: „Er watet. Wozu sind seine langen Beine gut?“\nDaumenprobe: „Ich kenne drei Wasservögel an ihren Füßen.“",
+    "kinder": "Ordnen zu und begründen: „Haut“, „Lappen“, „lange Zehen“.\nSagen: „Die langen Zehen verteilen sich auf dem Blatt.“\nSagen: „Er kann im flachen Wasser stehen.“\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "3 Spuren auf Papier"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Vogelkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "Teichbild"
+     }
+    ],
+    "kommentar": "Die Auflösung bringt Rätsel, Versuch und Spiel zusammen. Jedes Kind kann über Zeigen beitragen."
+   }
+  ],
+  "material": "3 Fußspuren auf großem Papier (Ente mit Haut zwischen drei Zehen, Blässhuhn mit Lappen an den Zehen, Teichhuhn mit sehr langen, dünnen Zehen), 1 blaues Tuch, 6 Wannen mit etwas Wasser, 12 Gefrierbeutel, 12 Haushaltsgummis, 6 Handtücher, Lappen, 12 Zeitungsblätter, 1 großes blaues Papier (Teich mit Seerosenblättern und Ufer), Kartonschablonen (Ente 6, Blässhuhn 6, Teichhuhn 6, Reiher 6), 4 Stempelkissen mit ungiftiger Farbe",
+  "notizen": "Didaktischer Schwerpunkt\n– Kern: Füße und Beine passen zur Lebensweise. Ente paddelt mit Haut, Blässhuhn hat Lappen, Teichhuhn läuft über Blätter, Reiher watet.\n– Die Schablonen sind vereinfacht: Sie zeigen nur die vorderen Zehen. Das darf offen gesagt werden.\nDifferenzierung\n– Basis: zeigen und legen statt begründen, eine Schablone, Partnerkind.\n– Erweitert: Begründung mit „weil“, zwei Schablonen, Erklärung zum Paddeln.\n– Alle ziehen die Hand durchs Wasser, spielen und stempeln.\nSicherheit\n– Wasser sofort aufwischen, rutschfeste Unterlage unter den Wannen. Beutel nur um die Hand, nie über Kopf oder Gesicht. Gummis locker, danach sofort abnehmen.\n– Wer keine nassen Hände möchte, ist Beobachter und sagt, was er sieht.\nWenn die Zeit knapp wird\n– Nur zwei Schablonen stempeln. Das Bewegungsspiel wird zur Pause zwischen den Phasen.",
+  "sachanalyse": "Schwimmfüße\n– Prachttaucher und Kormoran liegen beim Schwimmen tief im Wasser [[tpw 76–77]] [[tpw 80–81]]\n– Das Blässhuhn hat an seinen langen Zehen Hautsäume, sogenannte Schwimmlappen [[tpw 88–89]]\n– Beim Schwimmen nickt es mit dem Kopf, und es startet mit einem kurzen Lauf auf der Wasseroberfläche [[tpw 88–89]]\nLaufen und Waten\n– Das Teichhuhn hat lange Zehen ohne Schwimmhäute und läuft damit sogar über Seerosenblätter [[tpw 88–89]]\n– Der Graureiher kann schwimmen, tut es aber selten [[tpw 82–83]]\n– Lange Beine erlauben Watvögeln wie dem Stelzenläufer und dem Löffler, im flachen Wasser zu stehen [[tpw 84–85]] [[tpw 90–91]]\n– Säbelschnäbler sind Watvögel, die auch gut schwimmen [[tpw 90–91]] [[tpw 98–99]]",
+  "lernvoraussetzungen": "Die Kinder kennen Enten vom Teich oder Bild. Lesen ist nicht nötig, das Arbeiten mit Wasser und in Paaren wird mit Zeichen angeleitet.",
+  "lv": {
+   "vw": [
+    {
+     "t": "einen Bewegungsauftrag nach Vormachen ausführen",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "vorsichtig mit Wasser umgehen und nacheinander warten",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "die Wörter Ente, Fuß, Zeh und Wasser verstehen",
+     "kb": "sach",
+     "tz": [
+      1,
+      5
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Alle Wasservögel haben Schwimmhäute."
+    },
+    {
+     "t": "Alle Vögel am Teich schwimmen gleich."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Zeichen, Partnerkind und Zeigen statt Sprechen für Kinder mit wenig Deutsch",
+     "art": "diff"
+    },
+    {
+     "t": "Begründen und Zusatzschablone für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter Schwimmhaut, Lappen, lange Zehen mit Geste einführen",
+     "art": "sprache"
+    },
+    {
+     "t": "Versuch mit Beutel vorher ausprobieren und Raum für Wasser vorbereiten",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann an drei großen Fußspuren durch genaues Hinsehen jede Spur dem passenden Wasservogel zuordnen.",
+   "Der Schüler kann mit der Hand in der Wasserschale aufmerksam den Unterschied mit und ohne Schwimmhaut beschreiben.",
+   "Der Schüler kann im Bewegungsspiel passend die Fortbewegung von Blässhuhn, Teichhuhn und Graureiher nachahmen.",
+   "Der Schüler kann auf dem Teichbild mit der passenden Schablone die Spuren der Wasservögel stempeln.",
+   "Der Schüler kann am Teichbild mit eigenen Worten erklären, warum lange Zehen auf den Blättern helfen."
+  ],
+  "vorher": [
+   {
+    "t": "Drei große Fußspuren auf Papier zeichnen und Schablonen aus Karton schneiden",
+    "tage": 5
+   },
+   {
+    "t": "Selbst ausprobieren: Mit Beutel muss man deutlich mehr Widerstand im Wasser spüren als mit gespreizten Fingern",
+    "tage": 3
+   },
+   {
+    "t": "Teichbild malen, Vogelkarten und Bewegungskarten drucken",
+    "tage": 1
+   },
+   {
+    "t": "Wannen mit wenig Wasser füllen, Handtücher bereitlegen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Vogelkarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Stockente",
+      "r": "",
+      "bild": "bilder/sachunterricht/tpw/voegel/stockente-a.webp"
+     },
+     {
+      "v": "Blässhuhn",
+      "r": "",
+      "bild": "bilder/sachunterricht/tpw/voegel/blaesshuhn.webp"
+     },
+     {
+      "v": "Teichhuhn",
+      "r": "",
+      "bild": "bilder/sachunterricht/tpw/voegel/teichhuhn.webp"
+     },
+     {
+      "v": "Graureiher",
+      "r": "",
+      "bild": "bilder/sachunterricht/tpw/voegel/graureiher.webp"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Bewegungskarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Stockente: mit flachen Händen paddeln",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Blässhuhn: nicken, dann kurz anlaufen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Teichhuhn: leicht von Blatt zu Blatt treten",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Graureiher: langsam mit hohen Knien staksen",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Zeichen für die Aufträge",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Schauen",
+      "r": "",
+      "bild": "zeichen:schauen"
+     },
+     {
+      "v": "Zu zweit",
+      "r": "",
+      "bild": "zeichen:zuzweit"
+     },
+     {
+      "v": "Waschen",
+      "r": "",
+      "bild": "zeichen:waschen"
+     },
+     {
+      "v": "Aufräumen",
+      "r": "",
+      "bild": "zeichen:aufraeumen"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Spurenrätsel zum Vorlesen",
+    "art": "text",
+    "text": "Am Teich ist heute Nacht jemand gegangen. Schaut auf die Spuren.\nSpur 1 hat Haut zwischen den Zehen.\nSpur 2 hat an jedem Zeh kleine Lappen wie Flügelchen.\nSpur 3 hat ganz lange, dünne Zehen.\nWem gehört welche Spur?"
+   }
+  ]
+ },
+ "blaetter": []
+}

@@ -87,3 +87,13 @@ html.gs-dunkel .pk-b>svg g,html.gs-dunkel .pk-vk svg g,html.gs-dunkel .pk-zeiche
 .pl-pop.pk-pop{z-index:120}
 .pk-klein .kurz{font-size:20pt}.pk-mittel .kurz{font-size:32pt}.pk-gross .kurz{font-size:66pt}
 @media screen{.pk-k .pk-b:not(.leer)>svg{width:78px;height:78px}}
+.pk-malen{display:block;aspect-ratio:4/3;height:100%;max-width:100%;border:1.5px solid currentColor;border-radius:4px;box-sizing:border-box;opacity:.55}
+.pk-vk .pk-malen{height:20px;flex:none}
+.pk-druck .pk-malen{border-width:.4mm;opacity:1}
+.pk-n{position:absolute;left:6px;top:6px;border:0;border-radius:8px;background:var(--flaeche);color:var(--grau);font:700 12.5px Nunito,sans-serif;padding:3px 7px}
+button.pk-n{cursor:pointer}
+.pk-zahlen{display:grid;grid-template-columns:repeat(5,44px);gap:4px;padding:4px 8px 8px}
+.pk-zahlen button{height:40px;border:0;border-radius:10px;background:var(--flaeche);color:var(--tinte);font:700 15px Nunito,sans-serif;cursor:pointer}
+.pk-zahlen .an{background:var(--akzent);color:#fff}
+.pk-pz input{margin-left:auto;width:64px;height:34px;border:1.5px solid var(--linie);border-radius:9px;background:none;color:var(--tinte);font:700 15px Nunito,sans-serif;text-align:center}
+.pk-pop .pk-zeichen{max-height:240px;overflow:auto;grid-template-columns:repeat(7,44px)}

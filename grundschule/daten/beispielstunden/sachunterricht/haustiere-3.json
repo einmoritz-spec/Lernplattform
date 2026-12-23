@@ -1,0 +1,464 @@
+{
+ "thema": "sachunterricht/haustiere",
+ "titel": "Flocke will nicht allein wohnen",
+ "kurz": "Die Kinder bauen ein Gehege für ein Stoffmeerschweinchen, prüfen echtes Futter und üben, wie man ein Tier mit beiden Händen von unten hebt.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Am Beispiel Meerschweinchen Maßnahmen zur artgerechten Haltung ableiten",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-2",
+    "t": "Maßnahmen zur artgerechten Haltung und zum verantwortungsvollen Umgang ableiten"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, was ein Meerschweinchen zum Leben braucht.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Stofftier im Schuhkarton",
+     "mass": "mit eigenen Worten",
+     "inhalt": "fehlende Dinge für das Meerschweinchen",
+     "op": "vermuten"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen oder ein einzelnes Wort",
+     "erw": "mit einem „weil“-Satz"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Bau des Klassengeheges",
+     "mass": "gemeinsam mit der Gruppe",
+     "inhalt": "einen Teil des Geheges",
+     "op": "bauen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit dem vorbereiteten Teil und dem Bildzeichen",
+     "erw": "mit einer Idee, was noch fehlen könnte"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an fünf echten Dingen",
+     "mass": "richtig",
+     "inhalt": "geeignetes und ungeeignetes Futter",
+     "op": "unterscheiden"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Legen auf die Ja- oder Nein-Karte",
+     "erw": "mit dem Grund, warum jeden Tag oder nur ab und zu"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Stofftier",
+     "mass": "ruhig mit beiden Händen von unten",
+     "inhalt": "das Hochheben eines Meerschweinchens",
+     "op": "üben"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit der Hand der Lehrkraft als Führung",
+     "erw": "mit dem Satz, warum man nicht von oben greift"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Klassengehege",
+     "mass": "mit dem Bild oder Ding in der Hand",
+     "inhalt": "die Bedürfnisse des Meerschweinchens",
+     "op": "nennen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit Futter, Wasser und Partner",
+     "erw": "mit dem, was jeden Tag, und dem, was nur manchmal nötig ist"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Flocke allein",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Erzählen"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Stellt das Stofftier in einen kleinen Schuhkarton in die Mitte und wartet.\nErzählt Flockes Geschichte.\n„Was fehlt Flocke?“ Legt jeden Vorschlag als Gegenstand oder Skizze neben den Karton.\nSagt: „Wir bauen Flocke ein richtiges Zuhause.“",
+    "kinder": "Schauen still, dann vermuten sie: „Futter“, „Wasser“, „Einen Freund“, „Platz“.\nZeigen mit den Armen, wie groß das Zuhause sein soll.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Flockes Geschichte"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Stoffmeerschweinchen, 1 Schuhkarton"
+     }
+    ],
+    "kommentar": "Das enge Bild weckt Mitgefühl und macht den Bedarf sichtbar, bevor etwas erklärt wird."
+   },
+   {
+    "phase": "Flocke bekommt ein Zuhause",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "im Schulhaus",
+    "methoden": [
+     "Lernwerkstatt",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Legt im Bodenkreis eine Decke aus und gibt jeder Gruppe ein Auftragsbild und eine Kiste mit ihrem Material.\nZeigt: Die Kartonwände werden mit Kreppband verbunden, das Häuschen bekommt ein Dach.\nGeht herum: „Kann Flocke hier durch? Passt Krümel dazu?“\nNach 9 Minuten: Jede Gruppe stellt ihr Teil ins Gehege.",
+    "kinder": "Stellen Wände auf, kleben das Häuschen, stecken Heu in die Raufe, füllen Napf und Schale.\nLegen Zweige hin, bauen aus der Röhre einen Auslauf und setzen Krümel dazu.\nZeigen ihr Teil und sagen ein Wort, zum Beispiel „Heu“.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Bauaufträge"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe eine Kiste mit Material, Kreppband, Decke"
+     }
+    ],
+    "kommentar": "Jede Gruppe baut ein Bedürfnis. Am Ende liegt alles in einem Gehege und zeigt, dass mehrere Dinge zusammengehören.",
+    "auftrag": [
+     "12 Minuten",
+     "Baut euren Teil und stellt ihn ins Gehege.",
+     "In der Vierergruppe",
+     "Auftragsbild, Lehrkraft",
+     "Fertig, wenn euer Teil im Gehege steht.",
+     "Die Lehrkraft fragt: „Wozu ist euer Teil?“",
+     "Bauauftrag der Gruppe"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Hält, klebt und legt die Teile ins Gehege und nennt sie."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Prüft zusätzlich, ob Flocke zum Häuschen, zum Napf und zum Auslauf kommt, und stellt um."
+     }
+    ]
+   },
+   {
+    "phase": "Was darf hinein?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Beobachten"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Legt Ja und Nein neben das Gehege und zeigt nacheinander: ein Salatblatt, Heu, einen Zweig, ein Stück Schokolade, einen Keks.\n„Daumen: Darf das hinein?“ Ein Kind legt das Ding auf die Karte.\nSagt: „Salat, Heu und Zweige sind für Flocke. Schokolade und Kekse sind Menschenessen.“\nGibt Kindern, die schon weiter sind, die Reifen „jeden Tag“ und „ab und zu“ mit Wasser, Heu, Salat und Bürste.",
+    "kinder": "Zeigen den Daumen und legen die Dinge ab.\nSagen zum Beispiel: „Zweig ja, er nagt daran.“\nSortieren: Wasser, Heu und Salat in „jeden Tag“, die Bürste zum Putzen in „ab und zu“.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Ja oder Nein"
+     },
+     {
+      "typ": "frei",
+      "name": "Salatblatt, Heu, Zweig, Schokolade und Keks in Tütchen, 2 Reifen, 1 Wasserflasche, 1 Bürste"
+     }
+    ],
+    "kommentar": "Echte Dinge sind für Erstklässler eindeutiger als Bilder. Die Regel „jedes Tier braucht sein Futter“ wird an Beispielen erfahren.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt ein Ding auf Ja oder Nein und sagt seinen Namen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Legt Wasser, Heu, Salat und Bürste in die zwei Reifen „jeden Tag“ und „ab und zu“ und erzählt, warum."
+     }
+    ]
+   },
+   {
+    "phase": "Die Hochhebe-Schule",
+    "min": 9,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Vormachen",
+     "Rollenspiel"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Setzt sich auf den Boden, macht langsam vor: eine Hand von vorn unter den Bauch, die andere stützt hinten.\nLässt eine Hand wie einen Greifvogel von oben kreisen: „Flocke hat Angst. Er will weg.“\nGibt jedem Paar ein Stofftier: „Ein Kind hebt, das andere schaut auf die Hände. Dann tauschen.“\nFragt: „Warum nicht von oben?“",
+    "kinder": "Üben mit dem Stofftier im Sitzen, beide Hände unten.\nSchauen auf die Hände des Partners und sagen: „Von unten!“\nAntworten: „Sonst denkt er, der Vogel kommt.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "12 Stofftiere, gern von zu Hause, 6 als Ersatz"
+     }
+    ],
+    "kommentar": "Die Bewegung wird selbst gemacht und vom Partner geprüft. Der Greifvogel gibt den Grund.",
+    "auftrag": [
+     "9 Minuten",
+     "Hebt das Stofftier richtig hoch und schaut beim Partner zu.",
+     "Zu zweit, im Sitzen",
+     "Vormachen, Lehrkraft",
+     "Fertig, wenn jeder dreimal gehoben hat.",
+     "Partner schaut auf beide Hände",
+     "Hochhebe-Schule"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Hebt mit Hilfe der Lehrkraft, die die Hände führt."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Erklärt dem Partner, warum man nicht von oben greift."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Was braucht Flocke jeden Tag?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Blitzlicht"
+    ],
+    "tz": [
+     5,
+     3
+    ],
+    "lehrer": "Setzt Flocke und Krümel ins Gehege.\n„Jeder legt oder zeigt eins, was Flocke jeden Tag braucht.“ Ergänzt das Tafelbild.\nFragt zum Schluss: „Wohnt Flocke jetzt allein? Warum ist das gut?“",
+    "kinder": "Nennen und legen: „Wasser“, „Heu“, „Salat“, „Partner“.\nAntworten: „Er ist nicht allein, sie spielen zusammen.“\nWer nichts Neues weiß, zeigt auf ein Ding im Gehege.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "frei",
+      "name": "Gehege mit allen Teilen"
+     }
+    ],
+    "kommentar": "Das gebaute Gehege dient als Gedächtnisstütze. Alle Bedürfnisse liegen sichtbar beieinander."
+   }
+  ],
+  "material": "Lehrkraft: 1 Stoffmeerschweinchen (Flocke), 1 zweites (Krümel), 1 Schuhkarton, 1 Decke\nGehege: 8 große Kartonwände etwa 60 x 40 cm, Kreppband, 1 Karton mit vorgeschnittenem Loch und Dachstück, 1 Papprolle als Auslauf, 1 kleine Kiste als Heuraufe, Heu, 1 Napf mit Wasser, 1 Futterschale, 5 ungespritzte Obstbaumzweige\nFutterprüfung: 1 Salatblatt, Heu, 1 Zweig, 1 Stück Schokolade und 1 Keks in Tütchen, 1 Wasserflasche, 1 Bürste, 2 Reifen\nHochheben: 12 Stofftiere und 6 Ersatz",
+  "notizen": "Didaktischer Schwerpunkt\n– Ein Tier, fünf Bedürfnisse: Partner, Platz und Häuschen, Heu und Zweige, Futter, Wasser. Dazu der ruhige Griff von unten.\n– Keine Tierwahl für die Familie und keine Körpersprache von Hund und Katze.\nSprache\n– Niemand muss ein eigenes Tier haben oder davon erzählen. Alle Kinder bauen an Flocke.\nDifferenzierung\n– Basis: ein Ding legen und nennen, Hände führen lassen.\n– Erweitert: Prüfen der Wege, „jeden Tag“ und „ab und zu“, Grund für den Griff.\nSicherheit und Gesundheit\n– Vorher Allergien klären. Bei Heuschnupfen Kinder auf Abstand zum Heu setzen oder statt Heu Streifen aus gelbem Papier nehmen.\n– Schokolade und Keks bleiben im Tütchen, niemand probiert etwas. Zweige ohne spitze Enden.\n– Es kommt kein lebendes Tier. Geübt wird am Stofftier.\nWenn die Zeit knapp wird\n– Das Sortieren in die zwei Reifen entfällt, alle prüfen nur Ja oder Nein.\nWer früher fertig ist\n– Malt Flocke und Krümel im Gehege.",
+  "sachanalyse": "Bedürfnisse\n– Meerschweinchen sind gesellig und leben zu zweit oder in Gruppen [[htf 7]] [[htf 13]] [[htf 17]]\n– Die Zähne wachsen lebenslang und brauchen zum Abnutzen Heu und Zweige [[htf 7]] [[htf 13]] [[htf 17]]\n– Frisches Wasser muss jederzeit bereitstehen [[htf 40–41]]\n– Jede Tierart braucht ihr eigenes Futter [[htf 40–41]]\nUmgang\n– Wer ein Meerschweinchen von oben greift, erinnert es an einen Greifvogel, und es will fliehen [[htf 7]] [[htf 13]] [[htf 17]]\n– Richtig ist: erst eine Hand von vorn unter den Bauch, dann mit der anderen von hinten stützen [[htf 7]] [[htf 13]] [[htf 17]]\n– Käfige reinigt man mit warmem Wasser und Bürste, ab und zu mit Essigwasser [[htf 9]] [[htf 40]]\n– Kranke Tiere zeigen es oft erst spät, mehr Schlaf und weniger Fressen sind Warnzeichen [[htf 40–41]]",
+  "lernvoraussetzungen": "Die Kinder kennen Meerschweinchen aus Büchern oder vom Ansehen, wenige haben eigene Tiere. Bauen mit Karton und Kreppband gelingt mit Hilfe.",
+  "lv": {
+   "vw": [
+    {
+     "t": "eine Aufgabe in der Gruppe übernehmen",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "vorsichtig mit Gegenständen umgehen",
+     "kb": "methode",
+     "tz": [
+      4
+     ]
+    },
+    {
+     "t": "ja und nein mit dem Daumen zeigen",
+     "kb": "sach",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Ein Tier ist auch allein glücklich, wenn ein Mensch es streichelt."
+    },
+    {
+     "t": "Man darf ein Tier hochheben wie ein Stofftier."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Bildzeichen, Handführung und kurze Wörter für Kinder mit Unterstützungsbedarf",
+     "art": "diff"
+    },
+    {
+     "t": "Zusätzliche Frage nach täglicher und gelegentlicher Pflege",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter Heu, Napf, Häuschen, Partner beim Handeln sprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Material je Gruppe vorher in Kisten legen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann am Stofftier im Schuhkarton mit eigenen Worten fehlende Dinge für das Meerschweinchen vermuten.",
+   "Der Schüler kann beim Bau des Klassengeheges gemeinsam mit der Gruppe einen Teil des Geheges bauen.",
+   "Der Schüler kann an fünf echten Dingen richtig geeignetes und ungeeignetes Futter unterscheiden.",
+   "Der Schüler kann am Stofftier ruhig mit beiden Händen von unten das Hochheben eines Meerschweinchens üben.",
+   "Der Schüler kann am Klassengehege mit dem Bild oder Ding in der Hand die Bedürfnisse des Meerschweinchens nennen."
+  ],
+  "vorher": [
+   {
+    "t": "Eltern schriftlich nach Heu- und Tierhaarallergien fragen und um je ein Stofftier bitten",
+    "tage": 7
+   },
+   {
+    "t": "Kartonwände zuschneiden, Loch ins Häuschen schneiden, je Gruppe eine Kiste packen",
+    "tage": 3
+   },
+   {
+    "t": "Frischen Salat und Zweige besorgen",
+    "tage": 1
+   },
+   {
+    "t": "Bauaufträge und Ja-Nein-Karten drucken",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Flockes Geschichte",
+    "art": "text",
+    "text": "Das ist Flocke. Flocke ist ein Meerschweinchen.\nFlocke wohnt in einem Schuhkarton. Niemand ist da.\nEr kann sich kaum umdrehen. Er hat Durst und Hunger.\nWas fehlt Flocke?"
+   },
+   {
+    "id": "k2",
+    "name": "Bauaufträge mit Bildzeichen",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Gehege: große Wände aufstellen",
+      "r": "",
+      "bild": "zeichen:bauen"
+     },
+     {
+      "v": "Häuschen: Loch und Dach",
+      "r": "",
+      "bild": "zeichen:bauen"
+     },
+     {
+      "v": "Heuraufe: Heu einstecken",
+      "r": "",
+      "bild": "zeichen:holen"
+     },
+     {
+      "v": "Näpfe: Wasser und Futter",
+      "r": "",
+      "bild": "zeichen:holen"
+     },
+     {
+      "v": "Nageplatz: Zweige hinlegen",
+      "r": "",
+      "bild": "zeichen:kleben"
+     },
+     {
+      "v": "Krümel: Partner und Auslauf",
+      "r": "",
+      "bild": "bilder/sachunterricht/haustiere/meerschweinchen.webp"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Ja oder Nein",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Ja, darf hinein",
+      "r": "",
+      "bild": "zeichen:ja"
+     },
+     {
+      "v": "Nein, bleibt draußen",
+      "r": "",
+      "bild": "zeichen:nein"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Flocke braucht:\neinen Partner\nviel Platz\nein Häuschen\nHeu und Zweige\nfrisches Futter\nfrisches Wasser\n\nSo hebe ich Flocke: eine Hand unter den Bauch, eine Hand hinten."
+   }
+  ]
+ },
+ "blaetter": []
+}

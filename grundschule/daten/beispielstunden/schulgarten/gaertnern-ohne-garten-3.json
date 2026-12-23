@@ -1,0 +1,578 @@
+{
+ "thema": "schulgarten/gaertnern-ohne-garten",
+ "titel": "Unsere Eimerkartoffel will immer wieder zugedeckt werden",
+ "kurz": "Die Kinder zeichnen keimende Kartoffeln, pflanzen sie in Eimer und erproben am durchsichtigen Modell, warum man Erde nachfüllt.",
+ "klasse": "2",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Die Entwicklung der Kartoffelpflanze im Eimer beobachten, zeichnen und pflegend begleiten",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-sg-4",
+    "t": "die Pflanzenentwicklung beobachten und zeichnen"
+   }
+  },
+  "kinderziel": "Heute pflanze ich eine Kartoffel in den Eimer und finde heraus, warum wir sie wieder zudecken.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach dem Fühlen und Anschauen",
+     "mass": "mit den Wörtern Knolle und Trieb",
+     "inhalt": "eine vorgekeimte Kartoffel",
+     "op": "zeichnen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit Knolle und Trieben als zwei Bildteilen",
+     "erw": "mit Beschriftung und einem Schild mit Sorte und Datum"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Messstab und Eimer",
+     "mass": "in der richtigen Reihenfolge",
+     "inhalt": "eine Setzkartoffel in 15 cm Erde",
+     "op": "pflanzen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit dem vorbereiteten Strich am Messstab",
+     "erw": "mit selbst gemessenem Strich bei 15 cm und Kontrolle der Löcher"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am durchsichtigen Modell",
+     "mass": "an zwei Schritten richtig",
+     "inhalt": "das Auffüllen der Erde",
+     "op": "vorführen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Nachschieben der Papierknollen und Auffüllen",
+     "erw": "mit der Erklärung, warum die Blätter oben herausschauen müssen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach dem Ordnen des Bildfahrplans",
+     "mass": "mit einem Weil-Satz",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum die Eimerkartoffel immer wieder zugedeckt wird"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Wir füllen Erde nach, weil …“",
+     "erw": "zusätzlich mit der Rechnung, in welcher Woche geerntet wird"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Was steckt im Beutel?",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Brainstorming",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Gibt einen Stoffbeutel mit einer vorgekeimten Kartoffel herum: „Fühlen, nicht hineinschauen. Was ist es?“\nZeigt die Kartoffel und fragt: „Was sind die kleinen Spitzen? Was könnte daraus werden?“\nNennt die Wörter Knolle und Trieb und schreibt sie an die Tafel.\nSagt: „Wir haben kein freies Beet. Kann eine Kartoffel im Eimer wachsen?“",
+    "kinder": "Fühlen und beschreiben: „rund“, „mit kleinen Hörnern“.\nVermuten: „Da kommt eine Pflanze.“, „Die ist schlecht geworden.“\nSprechen die Wörter nach.\nVermuten zum Eimer.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Stoffbeutel mit 1 vorgekeimten Kartoffel"
+     }
+    ],
+    "kommentar": "Die Triebe sind sichtbar, aber unscheinbar. Sie widersprechen dem Bild von der Kartoffel als Essen und machen neugierig auf die Pflanze."
+   },
+   {
+    "phase": "Meine Kartoffel zeichnen",
+    "min": 13,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Beobachten",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Gibt jedem Paar eine vorgekeimte Pflanzkartoffel auf einem Teller und jedem Kind das Blatt.\nSagt: „Zeichne so, wie sie wirklich aussieht. Zähle die Triebe.“\nHilft beim Schild: Sorte (steht an der Tafel) und Datum.\nErinnert: „Vorsichtig, die Triebe brechen leicht ab.“",
+    "kinder": "Drehen die Kartoffel vorsichtig und zählen die Triebe.\nZeichnen ins Feld auf dem Blatt und vergleichen: Hat meine Zeichnung so viele Triebe wie die Kartoffel?\nSchreiben ein Schild mit Sorte und Datum.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "12 Pflanzkartoffeln auf Tellern, 6 Holzschilder, wasserfeste Stifte"
+     }
+    ],
+    "kommentar": "Genaues Zeichnen hält den Startzustand fest. Später lässt sich nur so vergleichen, was sich verändert hat.",
+    "auftrag": [
+     "10 Minuten",
+     "Zeichne deine Kartoffel mit allen Trieben.",
+     "Zu zweit an einer Kartoffel, jedes Kind zeichnet selbst",
+     "Wörter Knolle und Trieb an der Tafel",
+     "Fertig, wenn alle Triebe gezeichnet sind.",
+     "Das Partnerkind zählt die Triebe nach.",
+     "Kartoffelzeichnung und Schild"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Kartoffel und Triebe zeichnen, das Schild abschreiben."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zeichnung mit Knolle und Trieb beschriften und das Schild selbst schreiben."
+     }
+    ]
+   },
+   {
+    "phase": "Der Kartoffeleimer",
+    "min": 27,
+    "soz": [
+     "ga"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Vormachen",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Macht einen Eimer vor: Löcher im Boden zeigen und durchschauen lassen, Messstab bei 15 cm markieren, Erde einfüllen bis zum Strich, Mulde, Kartoffel mit den Trieben nach oben hinein, zudecken, gießen.\nBildet 6 Gruppen zu 4 mit Rollen: Messen, Schaufeln, Setzen, Gießen.\nGeht herum und fragt: „Warum hat der Eimer Löcher?“\nPrüft jeden Eimer: Trieb oben, Erde feucht, nicht schwimmend.\nSagt: „Fasst Triebe und grüne Stellen nicht in den Mund. Danach Hände waschen.“",
+    "kinder": "Markieren mit Lineal den Strich bei 15 cm am Messstab.\nSchaufeln Erde bis zum Strich.\nSetzen die Kartoffel vorsichtig mit den Trieben nach oben in die Mulde und decken sie zu.\nGießen langsam und schauen, ob unten Wasser herauskommt.\nStecken das Schild hinein und waschen die Hände.\nDie zweite Kartoffel der Gruppe kommt zum Vergleichen auf die Fensterbank.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "6 Eimer (10 l) mit Löchern, torffreie Pflanzerde, 6 Messstäbe, 6 Lineale, 2 Gießkannen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Rollenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Schrittfolge zum Eimer"
+     }
+    ],
+    "kommentar": "Jedes Kind hat eine klare Aufgabe. Das Messen bindet die Zahl 15 an das, was zu tun ist, und das Loch im Boden wird vor dem Gießen begründet.",
+    "auftrag": [
+     "22 Minuten",
+     "Pflanzt eure Kartoffel nach der Schrittfolge.",
+     "Zu viert mit Rollenkarten",
+     "Schrittfolge-Karten, Vormachen",
+     "Fertig, wenn Kartoffel und Schild im Eimer sind.",
+     "Die Lehrkraft prüft jeden Eimer.",
+     "Kartoffeleimer"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Schaufeln bis zum Strich, den ein anderes Kind gemessen hat."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Den Strich selbst messen und vor dem Befüllen die Löcher prüfen."
+     }
+    ]
+   },
+   {
+    "phase": "Was passiert in den nächsten Wochen?",
+    "min": 18,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Vormachen",
+     "Versuch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Stellt ein durchsichtiges Gefäß hin: unten etwas „Erde“, eine Papierkartoffel und ein Stängel aus Holzstab mit Papierblättern.\nSagt: „Nach ungefähr drei Wochen ist der Trieb etwa 10 cm hoch.“ Zeigt die 10 cm am Lineal und kürzt den Stab passend.\nLässt Gruppe 1 auffüllen, bis die obersten Blätter gerade herausschauen. Dann schiebt Gruppe 2 Papierknollen an den zugedeckten Stängel.\nLässt den Trieb weiterwachsen (Stab verlängern) und Gruppe 3 und 4 wiederholen.\nFragt: „Was wäre, wenn die Knollen Licht bekämen?“\nJede Gruppe zeigt an ihrem Gefäß auf dem Tisch, was am echten Eimer zu tun ist.",
+    "kinder": "Schauen von außen durch das Gefäß.\nFüllen auf, lassen die Blätter frei.\nSchieben Papierknollen an den Stängel.\nAntworten: „Sie werden grün.“, „Grüne Kartoffeln darf man nicht essen.“\nZeigen mit den Händen: „Zweimal Erde nachfüllen.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 großes durchsichtiges Gefäß, Holzstab mit Papierblättern, Papierknollen mit Knete, Erde"
+     },
+     {
+      "typ": "frei",
+      "name": "6 Gläser mit je 1 Stab, 2 Papierknollen und Erde"
+     }
+    ],
+    "kommentar": "Unter der Erde sieht man nichts. Das durchsichtige Modell zeigt, warum Auffüllen neue Plätze für Knollen schafft, bevor am echten Eimer Wochen vergehen.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Am Modell die Erde nachfüllen und die Knollen einsetzen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Beim Vorführen erklären, warum die Blätter herausschauen und die Knollen im Dunkeln bleiben."
+     }
+    ]
+   },
+   {
+    "phase": "Bildfahrplan für die Wochen",
+    "min": 14,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Erklärt: „Ordne die fünf Sätze. Dann schreibe deinen Weil-Satz.“\nLiest bei Bedarf die Sätze vor.\nFragt beim Rundgang: „Wann füllen wir nach?“\nSagt zur Rechnung: „Von der Pflanzung bis zur Ernte sind es etwa 90 Tage. Eine Woche hat 7 Tage.“",
+    "kinder": "Nummerieren die Sätze des Fahrplans.\nVergleichen mit dem Sitznachbarn.\nSchreiben den Weil-Satz.\nWer fertig ist, rechnet: 12 Wochen sind 84 Tage, 13 Wochen sind 91 Tage. In der 13. Woche kann geerntet werden.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Der Fahrplan verbindet Pflanzen, Modell und Pflege. Der Weil-Satz zeigt, ob das Auffüllen als Sinn verstanden ist.",
+    "auftrag": [
+     "10 Minuten",
+     "Ordne die Sätze und schreibe, warum wir auffüllen.",
+     "Allein, dann zu zweit vergleichen",
+     "Fahrplan-Sätze, Satzanfang",
+     "Fertig, wenn fünf Nummern und ein Satz stehen.",
+     "Mit dem Sitznachbarn vergleichen",
+     "Bildfahrplan und Weil-Satz"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Die fünf Sätze nummerieren und den Satzanfang mit „weil“ ergänzen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zusätzlich die Erntewoche ausrechnen und mit dem Ferienbeginn an der Tafel vergleichen."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Unser Eimer-Dienst",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Blitzlicht"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Stellt einen bepflanzten Eimer in die Mitte: „Was braucht er jetzt jede Woche?“\nTrägt mit der Klasse die Eimer-Dienste ein: gießen, schauen, Erde auffüllen, auch nach Regen.\nFragt: „Warum wird er immer wieder zugedeckt?“\nSammelt: „Was willst du in drei Wochen sehen?“",
+    "kinder": "Nennen Gießen und Auffüllen.\nTragen sich in den Dienstplan ein.\nAntworten mit dem Weil-Satz.\nSagen, worauf sie gespannt sind: „auf die Triebe“, „ob Kartoffeln kommen“.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Dienstplan Eimerkartoffel"
+     }
+    ],
+    "kommentar": "Der Dienstplan macht aus der Stunde ein Projekt. Die offene Frage nach der Ernte trägt die Kinder durch die Wartezeit."
+   }
+  ],
+  "material": "Für die Gruppen: 6 Eimer (mindestens 10 l) mit Löchern im Boden, etwa 80 l torffreie, gedüngte Pflanzerde (mit Vorrat zum Auffüllen), 6 Messstäbe, 6 Lineale, 6 Schilder, 2 Gießkannen, 4 kleine Schaufeln\n12 vorgekeimte Pflanzkartoffeln und 1 für den Fühlbeutel, 12 Teller, 1 Stoffbeutel\nModell: 1 großes durchsichtiges Gefäß, Holzstab mit Papierblättern, Papierknollen mit Knete, Erde; 6 Gläser mit Stab, 2 Papierknollen und etwas trockener Erde\nSeife zum Händewaschen",
+  "notizen": "Didaktischer Schwerpunkt\n– Kern: Aus der Knolle wächst eine neue Pflanze. Nachgefüllte Erde schafft Platz für Knollen und hält sie dunkel.\n– Das Gefäßvolumen wird heute nicht gemessen oder verglichen.\nDifferenzierung\n– Basis: vorbereiteter Strich, Papierknollen einsetzen, Satzanfang beim Weil-Satz.\n– Erweitert: selbst messen, Schild allein schreiben, Erntewoche ausrechnen.\nZahlen\n– 13 Wochen sind 91 Tage. Liegt die Ernte hinter dem Ferienbeginn, verabredet die Klasse, wer in den Ferien erntet.\nSicherheit\n– Triebe und grüne Stellen an Kartoffeln sind giftig. Nichts in den Mund, Hände nach der Arbeit waschen.\n– Volle Eimer schiebt man oder trägt man zu zweit. Löcher bohrt nur ein Erwachsener.\nWenn die Zeit knapp wird\n– Den Bildfahrplan in der nächsten Stunde ordnen, Modell und Eimer bleiben.",
+  "sachanalyse": "Kartoffel im Gefäß\n– In Gefäßen ab 10 Litern geht es: 15 cm gedüngte Erde, in die Mitte eine Setzkartoffel, die Erde feucht halten [[lkb 74]]\n– Ist der Trieb nach etwa drei Wochen rund 10 cm hoch, füllt man Erde auf, bis die obersten Blätter gerade herausschauen [[lkb 74]]\n– Wachsen die Triebe über den Rand, kommt noch einmal Erde hinein, bis fingerbreit unter den Rand [[lkb 74]]\n– Durch das Anhäufeln bilden sich mehr Knollen und kein Licht erreicht sie [[lkb 74]]\n– Licht macht die Knollen grün und giftig [[lkb 74]]\nStart im Frühjahr\n– Frühe Sorten brauchen ungefähr 90 Tage, zum Beispiel Erstling, Christa oder Gloria [[lkbm 2.2]] [[lkb 75]]\n– Pflanzkartoffeln haben oft schon kurze Triebe und treiben auf der Fensterbank bis April vor [[lkbm 2.2]] [[lkb 75]]\nDas Gefäß\n– Unten braucht es Öffnungen, damit Wasser ablaufen kann [[lkb 74]]\n– Zum Auffüllen steht der Eimer an seinem Platz mit mindestens halbem Tag Sonne [[lkb 74]]",
+  "lernvoraussetzungen": "Die Kinder kennen Kartoffeln als Essen. Sie können zeichnen, kurze Sätze lesen und mit dem Lineal Zentimeter messen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Zentimeter am Lineal ablesen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "zu viert nach Rollen arbeiten",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "wissen, dass Pflanzen Wasser brauchen",
+     "kb": "sach",
+     "tz": [
+      3,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Eine Kartoffel wächst nur als Frucht oben am Stängel."
+    },
+    {
+     "t": "Keimende Kartoffeln sind verdorben und man wirft sie weg."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Fertiger Messstrich und Satzanfang für Kinder mit Unterstützungsbedarf",
+     "art": "diff"
+    },
+    {
+     "t": "Rechnung zur Erntewoche für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Knolle, Trieb, anhäufeln an der Tafel mit Bild",
+     "art": "sprache"
+    },
+    {
+     "t": "Kartoffeln rechtzeitig vortreiben, Eimer mit Löchern bereitstellen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können nach dem Fühlen und Anschauen mit den Wörtern Knolle und Trieb eine vorgekeimte Kartoffel zeichnen.",
+   "Die Schülerinnen und Schüler können mit Messstab und Eimer in der richtigen Reihenfolge eine Setzkartoffel in 15 cm Erde pflanzen.",
+   "Die Schülerinnen und Schüler können am durchsichtigen Modell an zwei Schritten richtig das Auffüllen der Erde vorführen.",
+   "Die Schülerinnen und Schüler können nach dem Ordnen des Bildfahrplans mit einem Weil-Satz erklären, warum die Eimerkartoffel immer wieder zugedeckt wird."
+  ],
+  "vorher": [
+   {
+    "t": "Im März frühe Pflanzkartoffeln besorgen und hell zum Vortreiben auslegen",
+    "tage": 28
+   },
+   {
+    "t": "In 6 Eimer mehrere Löcher in den Boden bohren, torffreie Pflanzerde besorgen",
+    "tage": 7
+   },
+   {
+    "t": "Modell mit Stab, Papierblättern und Papierknollen bauen und einmal durchspielen",
+    "tage": 2
+   },
+   {
+    "t": "Blatt und Rollenkarten drucken, Standort mit mindestens halbem Tag Sonne festlegen",
+    "tage": 1
+   },
+   {
+    "t": "Ferienbeginn an die Tafel schreiben",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Rollenkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Messen: Strich bei 15 cm",
+      "r": "",
+      "bild": "zeichen:schauen"
+     },
+     {
+      "v": "Schaufeln bis zum Strich",
+      "r": "",
+      "bild": "zeichen:holen"
+     },
+     {
+      "v": "Setzen: Triebe nach oben",
+      "r": "",
+      "bild": "zeichen:bauen"
+     },
+     {
+      "v": "Gießen, bis es feucht ist",
+      "r": "",
+      "bild": "zeichen:waschen"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Schrittfolge zum Eimer",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "1 Schau nach den Löchern im Boden.",
+      "r": "",
+      "bild": "zeichen:schauen"
+     },
+     {
+      "v": "2 Miss 15 cm am Stab.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "3 Fülle Erde bis zum Strich.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "4 Setze die Kartoffel mit den Trieben nach oben.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "5 Decke zu und gieße.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Dienstplan Eimerkartoffel",
+    "art": "text",
+    "text": "Jede Woche: Wer schaut nach? Wer gießt?\nErde ist feucht, aber kein Wasser steht.\nAuch nach Regen nachschauen.\nTrieb etwa 10 cm hoch: Erde nachfüllen, obere Blätter frei lassen.\nTriebe über dem Rand: noch einmal nachfüllen, fingerbreit unter den Rand.\n\nWoche 1: __________   Woche 2: __________\nWoche 3: __________   Woche 4: __________\nWoche 5: __________   Woche 6: __________"
+   }
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Meine Eimerkartoffel",
+   "s": {
+    "titel": "Meine Eimerkartoffel",
+    "groesse": 15
+   },
+   "bs": [
+    {
+     "typ": "aufgabe",
+     "anw": "Zeichne deine Kartoffel mit allen Trieben.",
+     "z": 0
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       ""
+      ]
+     ],
+     "zl": 1,
+     "sp": 1,
+     "kopf": false,
+     "zh": 40
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Was passiert nacheinander? Schreibe 1 bis 5.",
+     "z": 0
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Noch einmal Erde nachfüllen.",
+       "[4]"
+      ],
+      [
+       "Die Kartoffel pflanzen.",
+       "[1]"
+      ],
+      [
+       "Kartoffeln ernten.",
+       "[5]"
+      ],
+      [
+       "Der Trieb ist 10 cm hoch.",
+       "[2]"
+      ],
+      [
+       "Erde nachfüllen, Blätter schauen heraus.",
+       "[3]"
+      ]
+     ],
+     "zl": 5,
+     "sp": 2,
+     "kopf": false,
+     "breiten": "inhalt",
+     "zh": 10
+    },
+    {
+     "typ": "umbruch"
+    },
+    {
+     "typ": "bild",
+     "src": "bilder/schulgarten/ohnegarten/kartoffel-eimer.webp",
+     "ratio": 0.3,
+     "breite": 100
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Warum füllen wir Erde nach? Schreibe mit weil.",
+     "z": 3,
+     "lin": "4",
+     "loesung": "Wir füllen Erde nach, weil so mehr Kartoffeln wachsen und sie im Dunkeln bleiben."
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "In welcher Woche können wir ernten? Es dauert etwa 90 Tage.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "4",
+     "loesung": "13 · 7 = 91 Tage. In der 13. Woche."
+    }
+   ]
+  }
+ ]
+}

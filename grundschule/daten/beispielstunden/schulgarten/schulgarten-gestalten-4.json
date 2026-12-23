@@ -1,0 +1,548 @@
+{
+ "thema": "schulgarten/schulgarten-gestalten",
+ "titel": "Höhle, Duftbank, Matschplatz: Gartenecken im Schuhkarton",
+ "kurz": "Paare bauen im Schuhkarton einen Gartenplatz zu einem eigenen Wunsch, prüfen draußen den Ort und zeigen ihn im Museumsgang.",
+ "klasse": "2",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Eigene Gestaltungsideen für Plätze im Schulgarten nach Wünschen und Bedürfnissen entwickeln und vorstellen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "selbst"
+   ],
+   "quelle": {
+    "id": "th26-sg-2",
+    "t": "Gestaltungsideen nach ihren Wünschen und Bedürfnissen entwickeln"
+   }
+  },
+  "kinderziel": "Heute baue ich einen Gartenplatz, an dem ich gern wäre, und finde dafür den richtigen Ort.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach der Fantasiereise",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "beschreiben",
+     "nach": "was sie an einem Gartenplatz tun möchten"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit einer Tun-Karte und einem Satz",
+     "erw": "mit zwei Dingen, die der Platz dafür braucht"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Karton und Naturmaterial",
+     "mass": "zum gewählten Tun passend",
+     "inhalt": "einen Gartenplatz",
+     "op": "bauen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit drei Dingen für das Tun",
+     "erw": "mit einem Zugang ohne Stufe und einem Wendeplatz für den Rollstuhl"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "bei der Ortsprobe",
+     "mass": "mit einem Grund",
+     "inhalt": "einen Standort für den eigenen Platz",
+     "op": "auswählen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit „sonnig“ oder „schattig“",
+     "erw": "mit zwei Gründen zu Sonne, Ruhe oder Wasser"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "auf dem Satzschild",
+     "mass": "in zwei Sätzen",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "wie der Platz sein soll"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit den vorgedruckten Satzanfängen",
+     "erw": "mit eigener Begründung und einem Wunsch für die anderen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Museumsgang",
+     "mass": "freundlich",
+     "inhalt": "eine Rückmeldung zum Platz eines anderen Paares",
+     "op": "geben"
+    },
+    "th": [
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit „Hier würde ich …“",
+     "erw": "mit einem Verbesserungsvorschlag, der zum Tun passt"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Eine Reise in den Garten",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Erzählen",
+     "Blitzlicht"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Liest die Fantasiereise vor, die Kinder schließen die Augen, wenn sie wollen.\nFragt danach: „Was hast du dort getan? Ausruhen, riechen, forschen oder dich bewegen?“\nLegt die vier Tun-Karten aus und lässt reihum ein Wort sagen.\nBildet 12 Paare. Jedes Paar einigt sich auf ein Tun; jede Karte reicht für höchstens drei Paare.",
+    "kinder": "Hören zu und stellen sich den Platz vor.\nErzählen: „Ich liege im Gras.“, „Ich rieche Minze.“\nStellen sich zu einer Karte und einigen sich im Paar.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Fantasiereise"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tun-Karten"
+     }
+    ],
+    "kommentar": "Die Reise lässt die Kinder bei sich selbst beginnen. Die begrenzte Zahl je Tun sorgt für Vielfalt im Museum."
+   },
+   {
+    "phase": "Die Ideen werden gebaut",
+    "min": 28,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Vormachen"
+    ],
+    "tz": [
+     2,
+     1
+    ],
+    "lehrer": "Zeigt Material: Zweige, Steine, Rinde, Stoffreste, Moosgummi, Pappfiguren.\nSagt: „Was braucht man zum Ausruhen, zum Riechen, zum Forschen, zum Bewegen?“\nGeht herum und fragt: „Was tut eure Figur hier?“\nZeigt Erweiterten das Pappquadrat: „So groß ist im Modell der Wendeplatz für einen Rollstuhl. Passt er durch euren Weg?“\nRuft nach 14 Minuten zur Halbzeit: „Passt alles zum Tun?“",
+    "kinder": "Planen kurz: Was brauchen wir?\nBauen im Karton mit Material und stellen die Spielfigur hinein.\nProbieren mit der Figur, ob der Platz passt.\nErweitert: schieben das Quadrat durch den Eingang und bessern Stufen und Engstellen aus.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "12 Schuhkartons oder Deckel, Naturmaterial, Kleber, Knete"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Material-Ideen"
+     }
+    ],
+    "kommentar": "Am räumlichen Modell merken die Kinder, ob etwas passt: Zum Ausruhen braucht man Platz zum Liegen, zum Bewegen Platz zum Rennen.",
+    "auftrag": [
+     "28 Minuten",
+     "Baut einen Gartenplatz für euer Tun.",
+     "Zu zweit",
+     "Ideenkarten, Fragen der Lehrkraft",
+     "Fertig, wenn die Figur dort tun kann, was ihr wollt.",
+     "Ein anderes Paar stellt die Figur hinein.",
+     "Schuhkarton-Gartenecke"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Aus den Tun-Karten eines wählen und drei Dinge dafür einbauen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Weg breiter als 4 cm ohne Stufe und Wendeplatz (6 cm mal 6 cm) für die Rollstuhl-Figur einbauen."
+     }
+    ]
+   },
+   {
+    "phase": "Ortsprobe: Wohin gehört euer Platz?",
+    "min": 15,
+    "soz": [
+     "pa"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Erkunden",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Sagt: „Tragt euren Karton dorthin, wo dieser Platz hingehören würde.“\nZeigt vorher die Grenzen, in denen gesucht wird.\nFragt an den Orten: „Ist hier Sonne oder Schatten? Ist es ruhig? Ist Wasser in der Nähe?“\nRuft alle nach 10 Minuten zurück.",
+    "kinder": "Gehen mit dem Karton zu zweit und vergleichen Stellen.\nSagen: „Hier ist Schatten, gut zum Ausruhen.“, „Zum Riechen brauchen die Kräuter Sonne.“\nMerken sich ihre Stelle.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "die fertigen Kartons"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Ortsfragen"
+     }
+    ],
+    "kommentar": "Draußen zeigt sich, dass ein Platz nicht nur schön, sondern auch am richtigen Ort sein muss. Die Bewegung tut nach dem Bauen gut.",
+    "auftrag": [
+     "10 Minuten",
+     "Sucht eine gute Stelle für euren Platz.",
+     "Zu zweit, in Sichtweite der Lehrkraft",
+     "Ortsfragen: Sonne, Ruhe, Wasser",
+     "Fertig, wenn ihr eine Stelle mit einem Grund gefunden habt.",
+     "Die Stelle der Lehrkraft nennen.",
+     "Ortsprobe"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Entscheiden, ob der Platz Sonne oder Schatten braucht."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zwei Gründe nennen und eine zweite mögliche Stelle vergleichen."
+     }
+    ]
+   },
+   {
+    "phase": "Satzschild schreiben",
+    "min": 12,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Zeigt die Satzanfänge auf den Karten.\nMacht ein Beispiel: „Hier kann man ausruhen. Der Platz soll schattig sein, weil die Sonne heiß ist.“\nHilft beim „weil“.",
+    "kinder": "Überlegen zuerst laut, schreiben dann.\nSchreiben zwei Sätze, abwechselnd einen.\nLegen das Schild in den Karton.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Satzschild"
+     },
+     {
+      "typ": "frei",
+      "name": "Stifte"
+     }
+    ],
+    "kommentar": "Zwei Sätze verbinden Wunsch und Grund. Das Schild hilft Besuchskindern, den Platz zu verstehen.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Die Satzanfänge abschreiben und ein Wort ergänzen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Eigene Begründung schreiben und dazu: „Ich wünsche mir, dass …“"
+     }
+    ]
+   },
+   {
+    "phase": "Museumsgang",
+    "min": 16,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Galeriegang",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     5
+    ],
+    "lehrer": "Lässt die Kartons auf die Tische stellen.\nTeilt: Zuerst bleibt Kind A am eigenen Platz, Kind B wandert. Nach 6 Minuten tauschen.\nJede Spielfigur wird in fremde Kartons gestellt: „Was würdest du hier tun?“\nAchtet auf freundliche Sätze.",
+    "kinder": "Stellen die Figur hinein und sagen: „Hier würde ich …“\nDas Kind am Platz fragt: „Passt das zu unserem Tun?“\nGeben eine Idee weiter.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "12 Pappfiguren"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Sätze für die Rückmeldung"
+     }
+    ],
+    "kommentar": "Die Besuchsfigur prüft, ob die Idee ohne Erklärung verständlich ist. Jedes Kind ist einmal Gastgeber und einmal Besucher.",
+    "auftrag": [
+     "12 Minuten",
+     "Besucht Gärten und sagt, was ihr dort tun würdet.",
+     "Einer bleibt, einer wandert, dann tauschen",
+     "Satzkarte für die Rückmeldung",
+     "Fertig, wenn du drei Plätze besucht hast.",
+     "Das Kind am Platz sagt, ob es passt.",
+     "Museumsgang"
+    ]
+   },
+   {
+    "phase": "Reflexion: Was braucht ein guter Platz?",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Fragt: „Welcher Platz hat zum Tun besonders gut gepasst? Warum?“\nFragt: „Was würdet ihr an einem Platz ändern, damit alle hinkommen?“\nDaumenprobe: „Ein guter Platz passt zum Tun und zum Ort.“",
+    "kinder": "Nennen Beispiele mit Grund.\nNennen: „kein Stein im Weg“, „Schatten“.\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "zwei ausgewählte Kartons"
+     }
+    ],
+    "kommentar": "Die zwei Prüffragen, Tun und Ort, bleiben als Werkzeug für spätere Planungen."
+   }
+  ],
+  "material": "12 Schuhkartons oder Deckel\nNaturmaterial (Zweige, Steine, Rinde, Moos, trockene Blätter), Stoffreste, Moosgummi, Knete, Kleber\n12 Pappfiguren (etwa 5 cm hoch), 6 Pappquadrate 6 cm mal 6 cm als Wendeplatz\n24 Stifte",
+  "notizen": "Didaktischer Schwerpunkt\n– Kern: Ein guter Platz passt zum Tun und zum Ort.\n– Kein Gesamtplan und keine Befragung.\nModellmaß\n– Die Figur (5 cm) steht für ein Kind. Ein Wendeplatz von 6 cm mal 6 cm und ein Weg über 4 cm entsprechen etwa 1,50 m und 1 m.\nDifferenzierung\n– Basis: Tun-Karte, drei Dinge, Satzanfänge.\n– Erweitert: stufenloser Zugang mit Wendeplatz, zwei Gründe, eigener Satz.\nFrühe Paare\n– Sie bauen ein Schild für die Besucher oder suchen eine zweite Stelle.\nSicherheit\n– Nur ungiftige Pflanzenteile, nichts essen. Keine spitzen Zweige in Gesichtshöhe, Hände waschen.\n– Draußen in Sichtweite bleiben.\nWenn die Zeit knapp wird\n– Ortsprobe nur vom Fenster aus, Museumsgang in zwei Runden zu je 5 Minuten.",
+  "sachanalyse": "Plätze mit verschiedenen Zwecken\n– Spiel- und Bewegungsräume laden zum Klettern, Balancieren und Kriechen ein [[lkb 19]]\n– Sinnesräume können ein Duft- und Tastgarten, ein Barfußpfad oder Klangelemente sein [[lkb 19]]\n– Teiche, Trockenmauern und Hecken lassen Pflanzen und Tiere entdecken [[lkb 19]]\n– Durch Bepflanzung, Mauern oder Pergolen entstehen Nischen und Teilräume [[lkb 18–19]]\nWünsche und Ort\n– Wünsche lassen sich mit Modellen eines Traumschulhofs zeigen [[lkb 19–21]]\n– Im vollen Schatten von Gebäuden tragen Pflanzen wenig Blüten und Früchte [[lkb 20–21]]\nFür alle\n– Nebenwege und Durchgänge sollen mindestens 90 cm breit sein [[fuchs22 11]]\n– Giftige Gehölze wie Goldregen gehören nicht in Spielbereiche [[lkb 22]]",
+  "lernvoraussetzungen": "Die Kinder kennen Plätze im Schulgarten oder auf dem Schulhof. Sie können mit Kleber und Knete bauen und kurze Sätze schreiben.",
+  "lv": {
+   "vw": [
+    {
+     "t": "mit einem Partnerkind eine Idee aushandeln",
+     "kb": "selbst",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "kurze Sätze abschreiben und ergänzen",
+     "kb": "methode",
+     "tz": [
+      4
+     ]
+    },
+    {
+     "t": "die Wörter Sonne und Schatten am Ort prüfen",
+     "kb": "sach",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Ein Gartenplatz ist schön, wenn viel darin steht."
+    },
+    {
+     "t": "Jeder Platz passt überall hin."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Tun-Karten und Satzanfänge für Kinder mit Unterstützungsbedarf",
+     "art": "diff"
+    },
+    {
+     "t": "Zugang und Wendeplatz für schnelle Paare",
+     "art": "diff"
+    },
+    {
+     "t": "ausruhen, riechen, forschen, bewegen mit Gesten sichern",
+     "art": "sprache"
+    },
+    {
+     "t": "Kartons und Material sammeln",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können nach der Fantasiereise mit eigenen Worten beschreiben, was sie an einem Gartenplatz tun möchten.",
+   "Die Schülerinnen und Schüler können mit Karton und Naturmaterial zum gewählten Tun passend einen Gartenplatz bauen.",
+   "Die Schülerinnen und Schüler können bei der Ortsprobe mit einem Grund einen Standort für den eigenen Platz auswählen.",
+   "Die Schülerinnen und Schüler können auf dem Satzschild in zwei Sätzen begründen, wie der Platz sein soll.",
+   "Die Schülerinnen und Schüler können beim Museumsgang freundlich eine Rückmeldung zum Platz eines anderen Paares geben."
+  ],
+  "vorher": [
+   {
+    "t": "Kinder und Eltern bitten, Schuhkartons und kleine Naturmaterialien mitzubringen",
+    "tage": 7
+   },
+   {
+    "t": "Figuren und Pappquadrate ausschneiden, Karten drucken",
+    "tage": 2
+   },
+   {
+    "t": "Draußen ein Gebiet festlegen, in dem gesucht wird, und auf Giftpflanzen prüfen",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Fantasiereise",
+    "art": "text",
+    "text": "Schließ die Augen, wenn du magst.\nDu gehst durch ein Tor in einen Garten.\nDie Sonne ist warm. Du riechst Erde und Blätter.\nDu findest einen Platz nur für dich.\nVielleicht ruhst du dort aus. Vielleicht riechst du an Kräutern.\nVielleicht forschst du oder du kletterst und hüpfst.\nWas steht um dich herum? Was liegt unter deinen Füßen?\nDu atmest einmal tief. Dann öffnest du die Augen."
+   },
+   {
+    "id": "k2",
+    "name": "Tun-Karten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Ausruhen",
+      "r": "",
+      "bild": "zeichen:leise"
+     },
+     {
+      "v": "Riechen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Forschen",
+      "r": "",
+      "bild": "zeichen:schauen"
+     },
+     {
+      "v": "Bewegen",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Material-Ideen",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 3,
+    "liste": [
+     {
+      "v": "Ausruhen: Moos, Stoff als Decke, kleine Äste als Bank",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Riechen: Blätter, Kräuter, kleine Töpfe",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Forschen: Steine, Rinde, Schale als Wasser",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Bewegen: Zweige zum Klettern, Steine zum Hüpfen",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Ortsfragen",
+    "art": "text",
+    "text": "Ist hier Sonne oder Schatten?\nIst es ruhig oder laut?\nIst Wasser in der Nähe?\nKommt man gut hin, auch mit dem Rollstuhl?"
+   },
+   {
+    "id": "k5",
+    "name": "Satzschild",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Hier kann man …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Der Platz soll … sein, weil …",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k6",
+    "name": "Sätze für die Rückmeldung",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Hier würde ich …",
+      "r": "",
+      "bild": "zeichen:sprechen"
+     },
+     {
+      "v": "Mir gefällt …",
+      "r": "",
+      "bild": "zeichen:ja"
+     },
+     {
+      "v": "Eine Idee: …",
+      "r": "",
+      "bild": "zeichen:sprechen"
+     }
+    ]
+   }
+  ]
+ },
+ "blaetter": []
+}

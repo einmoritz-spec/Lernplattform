@@ -1,0 +1,635 @@
+{
+ "thema": "werken/knoten-flechten",
+ "titel": "Allein, gedreht oder geflochten: Welche Schnur trägt am meisten?",
+ "kurz": "In einer Belastungsprobe vergleichen Gruppen Krepppapier als Einzelstreifen, lose, gedreht und geflochten und geben eine Empfehlung.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "In einem fairen Versuch prüfen, wie Drehen und Flechten die Tragfähigkeit von Strängen verändern",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th26-we-5",
+    "t": "den Aufbau eines Fadens erforschen"
+   }
+  },
+  "kinderziel": "Heute teste ich, welche Schnur am meisten trägt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "vor der Belastungsprobe",
+     "mass": "mit einem Grund",
+     "inhalt": "die Reihenfolge der vier Schnüre",
+     "op": "vermuten"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "daw": "erkunden",
+    "diff": {
+     "an": true,
+     "basis": "für Einzelstreifen und Zopf",
+     "erw": "für alle vier Schnüre"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "aus gleich langen und gleich breiten Krepppapierstreifen mit einem Partnerkind",
+     "mass": "sorgfältig",
+     "inhalt": "Prüfstücke mit Knoten, Drehung oder Zopf",
+     "op": "herstellen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "daw": "ausfuehren",
+    "diff": {
+     "an": true,
+     "basis": "als Einzelstreifen und Zopf",
+     "erw": "zusätzlich als gedrehten Strang und als lockeren und festen Zopf"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Vierergruppe",
+     "mass": "so, dass sich nur die Art der Schnur ändert,",
+     "inhalt": "die Tragfähigkeit",
+     "op": "prüfen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "III",
+    "daw": "erkundenT",
+    "diff": {
+     "an": true,
+     "basis": "nach der vorgegebenen Regel für zwei Schnüre",
+     "erw": "nach einem selbst geschriebenen Versuchsplan"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit den Zahlen aus zwei Durchgängen",
+     "mass": "mit einem Weil-Satz",
+     "inhalt": "eine Schnur für eine Tragschlaufe",
+     "op": "empfehlen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "daw": "praesentierenT",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Wir nehmen …, weil …“",
+     "erw": "mit Begründung und Nennung eines Nachteils"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Der Henkel reißt",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Hängt einen Becher an einen einzelnen Krepppapierstreifen und legt langsam Unterlegscheiben hinein, bis der Streifen reißt. Der Becher fällt nur ein kleines Stück auf ein Handtuch.\nSagt: „Daraus soll ein Henkel werden. Ihr bekommt kein anderes Material. Was könnt ihr tun?“\nSammelt Ideen an der Tafel: mehrere nehmen, drehen, flechten, knoten.",
+    "kinder": "Zählen leise mit und erschrecken beim Reißen.\nSchlagen vor: „Drei nehmen“, „Zusammendrehen“, „Einen Zopf machen“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Becher, 1 Streifen, Scheiben, Handtuch"
+     }
+    ],
+    "kommentar": "Der Riss stellt ein Problem, das die Kinder selbst lösen wollen."
+   },
+   {
+    "phase": "Vermuten und Versuch planen",
+    "min": 10,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Brainstorming",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Zeigt die vier Prüfstücke als Muster: 1 Streifen, 3 lose, 3 gedreht, 3 geflochten.\nFragt: „Wie muss der Test sein, damit er gerecht ist?“ Hält fest: nur die Art der Schnur darf sich ändern.\nLässt die Gruppen Plätze 1 bis 4 vermuten.\nZeigt den Überhandknoten zur Schlaufe an beiden Enden.",
+    "kinder": "Fühlen die Muster.\nNennen: gleiche Länge, gleiche Breite, gleiches Papier, gleich schwere Stücke.\nTragen Vermutungen ein und begründen.\nKnoten zur Probe eine Schlaufe.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "4 Musterstücke"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Versuchsregeln"
+     }
+    ],
+    "kommentar": "Die Regel für den fairen Versuch kommt von den Kindern, bevor sie bauen.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Die Gruppe vergleicht nur Einzelstreifen und Zopf und vermutet Platz 1 und 2."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Die Gruppe schreibt am Ende der Phase ihren eigenen Versuchsplan zum festen und lockeren Zopf (Sternaufgabe)."
+     }
+    ]
+   },
+   {
+    "phase": "Prüfstücke herstellen",
+    "min": 20,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Vormachen"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Verteilt je Gruppe gleich geschnittene Streifen und die Herstellkarte.\nMacht Zopf und Drehen einmal groß vor: Beim Drehen hält das Partnerkind das Knotenende fest.\nGeht herum, prüft Schlaufen und Länge der Muster mit dem Lineal.\nSorgt dafür, dass fertige Stücke in eine Schale mit Gruppennummer kommen.",
+    "kinder": "Zwei Kinder knüpfen und flechten, die Partner halten fest, dann tauschen sie.\nStellen je Schnurart zwei Stücke her.\nLegen die Stücke in die Gruppenschale.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe 30 Krepppapierstreifen, Lineal, Schale"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Herstellkarte"
+     }
+    ],
+    "kommentar": "Flechten und Drehen werden hier als Technik mit Zweck geübt, nicht als Schmuck.",
+    "auftrag": [
+     "20 Minuten",
+     "Stellt von jeder Schnur zwei Stücke her.",
+     "Zu zweit in der Vierergruppe",
+     "Herstellkarte, Vormachen",
+     "Fertig, wenn alle Stücke mit zwei Schlaufen in der Schale liegen.",
+     "Längenvergleich nebeneinander",
+     "Acht Prüfstücke"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zwei Einzelstreifen und zwei Zöpfe, die Partner halten beim Flechten fest."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Alle acht Stücke und dazu zwei Zöpfe, einen sehr locker, einen sehr fest."
+     }
+    ]
+   },
+   {
+    "phase": "Belastungsprobe",
+    "min": 24,
+    "soz": [
+     "ga"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Versuch",
+     "Beobachten"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Baut je Gruppe eine Prüfstelle: Besenstiel über zwei Stuhllehnen, darunter Kiste mit Handtuch.\nVerteilt Rollenkarten. Sagt: „Füße weg. Nach jedem Test rücken alle Rollen weiter.“\nLässt die Scheiben einzeln und ohne Werfen einlegen.\nFragt: „Wo ist es gerissen? Am Knoten oder in der Mitte?“",
+    "kinder": "Hängen das Prüfstück ein, legen Scheiben einzeln in den Becher, zählen laut in Zehnern, bis es reißt.\nTragen die Zahl ein.\nSchauen sich die Rissstelle an.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe Besenstiel, 2 Stühle, Becher mit Henkel, 1 Haken, Scheiben, Kiste, Handtuch"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Rollenkarten"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Das Zählen in Zehnern hält die Gruppe bei der Sache. Die Rissstelle liefert Ideen für Abweichungen.",
+    "auftrag": [
+     "24 Minuten",
+     "Prüft alle Stücke, bis sie reißen.",
+     "Vierergruppe mit Rollen",
+     "Versuchsregeln, Rollenkarten",
+     "Fertig, wenn alle Zahlen eingetragen sind.",
+     "Zählkind und Schreibkind vergleichen",
+     "Belastungsprobe"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Vier Tests (Einzel und Zopf, je zweimal)."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Acht Tests und dazu der Vergleich locker gegen fest."
+     }
+    ]
+   },
+   {
+    "phase": "Forscherkonferenz: Wir geben eine Empfehlung",
+    "min": 20,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Lässt die Gruppen zuerst Fragen 2 bis 4 beantworten (8 Minuten).\nLegt an der Tafel eine Tabelle mit den Zahlen aller Gruppen an, die Kinder tragen sie ins Blatt ein.\nFragt: „Warum haben Gruppen bei derselben Schnur andere Zahlen?“\nBittet je eine Gruppe, ihre Empfehlung zu zeigen.\nZeigt Seil, geflochtenen Gürtel und Korb: „Wo steckt euer Versuch darin?“",
+    "kinder": "Schreiben Vergleich und Empfehlung.\nLesen Zahlen vor und vergleichen.\nNennen Gründe: Knoten, ungleiche Streifen, ruckartiges Einlegen.\nErkennen Stränge in Seil, Gürtel und Korb.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Seil, geflochtener Gürtel, Korb"
+     }
+    ],
+    "kommentar": "Unterschiede zwischen Gruppen sind kein Fehler, sondern Anlass, Fairness zu prüfen.",
+    "auftrag": [
+     "20 Minuten",
+     "Vergleicht eure Zahlen und gebt eine Empfehlung.",
+     "In der Gruppe, dann alle",
+     "Tafeltabelle, Satzanfang „Wir nehmen …“",
+     "Fertig, wenn eure Empfehlung mit „weil“ steht.",
+     "Konferenz im Halbkreis",
+     "Fragen 2 bis 4"
+    ]
+   },
+   {
+    "phase": "Reflexion: Stark zu dritt",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Fragt: „Würdest du den Zopf auch für einen Rucksackgurt wählen? Was müsstest du noch prüfen?“\nDaumenprobe: „Ich weiß, wie ein fairer Versuch geht.“\nLässt ein Kind den ersten Streifen des Morgens neben den stärksten legen.",
+    "kinder": "Antworten: „Nur mit Stoff, Papier wird nass kaputt.“\nZeigen mit dem Daumen.\nVergleichen die Zahlen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Streifen, 1 stärkstes Stück"
+     }
+    ],
+    "kommentar": "Der Blick auf den Rucksack überträgt das Ergebnis und zeigt seine Grenzen."
+   }
+  ],
+  "material": "Je Gruppe (6 Gruppen): 30 Streifen aus Krepppapier (alle gleich breit, 60 cm lang), 1 Lineal, 1 Schale, 1 Besenstiel, 2 Stühle, 1 kleiner Eimer oder Becher mit Henkel, 1 S-Haken, etwa 150 gleiche Unterlegscheiben in Häufchen zu 10, 1 Kiste, 1 Handtuch\nLehrkraft: 4 Musterstücke, Vorführbecher, Seil, geflochtener Gürtel, Korb\nJe Kind oder Gruppe: Protokollblatt",
+  "notizen": "Didaktischer Schwerpunkt\n– Drehen und Flechten sind hier Verfahren, die Stränge zusammenhalten. Geprüft wird, nicht geschmückt.\n– Sicher ist: Drei Streifen tragen mehr als einer. Welche der drei Dreier-Varianten vorn liegt, hängt vom Papier ab und wird nicht vorweggenommen. Beide Ausgänge sind richtig.\nDifferenzierung\n– Basis: Einzelstreifen und Zopf, Satzanfang für die Empfehlung.\n– Erweitert: alle vier Varianten, fest gegen locker, eigener Versuchsplan.\n– Alle knoten, flechten oder halten und zählen.\nSicherheit\n– Prüfstücke tief über der Kiste, Füße außerhalb. Scheiben nicht werfen und nicht in den Mund nehmen.\n– Besenstiel so legen, dass er nicht abrollt. Stühle nicht besteigen.\nWenn die Zeit knapp wird\n– Jede Variante nur einmal prüfen und die Zahlen aller Gruppen gemeinsam nehmen.",
+  "sachanalyse": "Stränge verbinden\n– Flechten heißt, biegsame Stränge ineinanderzuschlingen, ohne rechtwinklige Fadenkreuzungen wie beim Weben [[fhnwfl]]\n– Beim Dreier-Zopf wandern abwechselnd linker und rechter Außenstrang in die Mitte, oben und unten wird geknotet [[webbri]]\n– Zu zweit gelingt das Flechten leichter, weil ein Kind oberhalb des Knotens festhält [[webbri]]\n– Der Überhandknoten eignet sich zum Anbinden oder Festknoten [[lpwe10 14]]\nWo Geflochtenes vorkommt\n– Seile, Schnüre, Körbe, Matten und Ledergürtel sind oft geflochten [[fhnwfl]]\n– Flechten gehört zu den ältesten Handwerken, auch Kleidung und Schuhe von Ötzi waren zum Teil geflochten [[fhnwfl]]\nIm Unterricht\n– Die österreichische Handreichung nennt für die 3. Schulstufe zum Beispiel Filzen, Knüpfen, Flechten und Maschenbilden [[oot 21]]\n– Beim Erkunden von Fäden messen, schneiden und knoten Kinder und vergleichen über Körpermaße [[oot 28]]",
+  "lernvoraussetzungen": "Die Kinder können einen Überhandknoten binden, viele kennen den Dreier-Zopf von Haaren. Sie führen einfache Versuche in Gruppen durch und lesen kurze Tabellen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "einen Überhandknoten sicher binden",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "in der Gruppe Aufgaben absprechen",
+     "kb": "selbst",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "Ergebnisse in eine Tabelle eintragen",
+     "kb": "sach",
+     "tz": [
+      3,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Wenn man die Streifen dreht oder flicht, wird jeder einzelne stärker."
+    },
+    {
+     "t": "Eine Vermutung, die nicht stimmt, ist ein Fehler."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Basisgruppen mit zwei statt vier Varianten",
+     "art": "diff"
+    },
+    {
+     "t": "Zusatzfrage fest gegen locker mit eigenem Versuchsplan",
+     "art": "diff"
+    },
+    {
+     "t": "Strang, Zopf, Schlaufe, tragen und reißen an der Tafel",
+     "art": "sprache"
+    },
+    {
+     "t": "Streifen am Vortag zählen und bündeln",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können vor der Belastungsprobe mit einem Grund die Reihenfolge der vier Schnüre vermuten.",
+   "Die Schülerinnen und Schüler können aus gleich langen und gleich breiten Krepppapierstreifen mit einem Partnerkind sorgfältig Prüfstücke mit Knoten, Drehung oder Zopf herstellen.",
+   "Die Schülerinnen und Schüler können in der Vierergruppe so, dass sich nur die Art der Schnur ändert, die Tragfähigkeit prüfen.",
+   "Die Schülerinnen und Schüler können mit den Zahlen aus zwei Durchgängen mit einem Weil-Satz eine Schnur für eine Tragschlaufe empfehlen."
+  ],
+  "vorher": [
+   {
+    "t": "Probelauf: Ein einzelner Streifen muss bei 15 bis 40 Scheiben reißen, sonst Streifen breiter oder schmaler schneiden. Auch der Zopf muss vor dem vollen Becher reißen.",
+    "tage": 5
+   },
+   {
+    "t": "Krepppapier zu 180 gleichen Streifen schneiden und je 30 bündeln (Scheiben von der Rolle abschneiden geht schnell)",
+    "tage": 2
+   },
+   {
+    "t": "Unterlegscheiben in Häufchen zu 10 abzählen",
+    "tage": 1
+   },
+   {
+    "t": "Karten drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Sechs Prüfstellen aufbauen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Versuchsregeln",
+    "art": "text",
+    "text": "Wir ändern nur eine Sache: wie die Streifen zusammen sind.\nGleiches Papier, gleiche Breite, gleiche Länge.\nAn beiden Enden eine Schlaufe mit Überhandknoten.\nScheiben einzeln und sanft einlegen.\nDas Stück, bei dem es reißt, zählt mit."
+   },
+   {
+    "id": "k2",
+    "name": "Herstellkarte",
+    "art": "text",
+    "text": "Ein Streifen: an beiden Enden eine Schlaufe knoten.\nDrei lose: drei Streifen nebeneinander, gemeinsam an beiden Enden eine Schlaufe.\nDrei gedreht: oben Schlaufe knoten. Ein Kind hält sie, das andere dreht alle drei zusammen in eine Richtung, bis sie fest aneinanderliegen. Gespannt halten, unten Schlaufe.\nDrei geflochten: oben Schlaufe. Außen links in die Mitte, außen rechts in die Mitte, immer abwechselnd. Unten Schlaufe."
+   },
+   {
+    "id": "k3",
+    "name": "Rollenkarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Halten: hängt das Prüfstück ein",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Einlegen: eine Scheibe nach der anderen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Zählen: laut in Zehnern",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Schreiben: trägt die Zahl ein",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   }
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Versuchsprotokoll Zugprobe",
+   "s": {
+    "titel": "Was trägt am meisten?",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "typ": "aufgabe",
+     "anw": "Vermutet: Welche Schnur trägt am meisten? Gebt Platz 1 bis 4.",
+     "z": 0,
+     "loesung": "",
+     "id": "b1b1"
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Schnur",
+       "Platz (vermutet)",
+       "1. Durchgang: Stücke",
+       "2. Durchgang: Stücke"
+      ],
+      [
+       "1 Streifen",
+       "",
+       "",
+       ""
+      ],
+      [
+       "3 lose Streifen",
+       "",
+       "",
+       ""
+      ],
+      [
+       "3 gedreht",
+       "",
+       "",
+       ""
+      ],
+      [
+       "3 geflochten",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 5,
+     "sp": 4,
+     "kopf": true,
+     "zh": 12,
+     "id": "b1b2"
+    },
+    {
+     "typ": "kasten",
+     "titel": "Fairer Versuch",
+     "text": "Gleiches Papier, gleiche Breite, gleiche Länge, gleicher Knoten an beiden Enden. Ein Stück nach dem anderen einlegen, bis es reißt. Das Stück, bei dem es reißt, zählt mit.",
+     "stil": "tipp",
+     "id": "b1b3"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Vergleicht: Was trug mehr, ein Streifen oder drei zusammen?",
+     "z": 2,
+     "loesung": "Drei Streifen zusammen trugen mehr als ein einzelner.",
+     "id": "b1b4"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Waren eure zwei Durchgänge gleich? Woran kann ein Unterschied liegen?",
+     "z": 3,
+     "loesung": "Meist nicht genau gleich: Knoten, ein kleiner Riss, ein ruckartig eingelegtes Stück, ungleich breit geschnitten.",
+     "id": "b1b5"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Empfehlung für eine Tragschlaufe: Wir nehmen …, weil …",
+     "z": 3,
+     "loesung": "Zum Beispiel: den Zopf, weil er viel trägt und die Streifen zusammenhält. Die Wahl muss zu den eigenen Zahlen passen.",
+     "id": "b1b6"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Stern: Trägt fest geflochten mehr als locker geflochten? Schreibt euren Versuchsplan: Was bleibt gleich, was ändert ihr, was zählt ihr?",
+     "z": 4,
+     "loesung": "Gleich: Papier, Breite, Länge, Knoten, Stücke. Geändert: nur, wie fest geflochten wird. Gezählt: Stücke bis zum Riss.",
+     "niveau": 3,
+     "id": "b1b7"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Konferenz: Tragt von jeder Gruppe die höhere Zahl ein. Kreist in jeder Zeile die größte Zahl ein.",
+     "z": 0,
+     "loesung": "",
+     "id": "b1b8"
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Gruppe",
+       "1 Streifen",
+       "3 lose",
+       "gedreht",
+       "geflochten"
+      ],
+      [
+       "1",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "2",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "3",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "4",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "5",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "6",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 7,
+     "sp": 5,
+     "kopf": true,
+     "zh": 10,
+     "id": "b1b9"
+    }
+   ]
+  }
+ ]
+}

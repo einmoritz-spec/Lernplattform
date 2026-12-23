@@ -1,0 +1,626 @@
+{
+ "thema": "sachunterricht/wald",
+ "titel": "Klingeln im Waldhaus: Wer wohnt vom Keller bis zum Dach?",
+ "kurz": "Fünf Gruppen richten in Schuhkartons je ein Waldstockwerk ein, schreiben Klingelschilder und bauen daraus ein Haus.",
+ "klasse": "2",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Sich über Lebewesen des Waldes informieren und ihren Stockwerken zuordnen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-3",
+    "t": "sich über ausgewählte Lebewesen des Waldes informieren"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, wer in welchem Stockwerk des Waldes wohnt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Kartonhaus",
+     "mass": "in der richtigen Reihenfolge",
+     "inhalt": "die fünf Stockwerke des Waldes",
+     "op": "ordnen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit der Infokarte und Farbpunkten",
+     "erw": "mit den Wörtern von unten nach oben ohne Karte"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Bildkarten und Infokarte",
+     "mass": "gemeinsam in der Gruppe",
+     "inhalt": "das eigene Stockwerk",
+     "op": "einrichten"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Zuordnen der Bildkarten mit Namen",
+     "erw": "mit eigenen Figuren aus Knete und Begründung"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "auf den Klingelschildern",
+     "mass": "lesbar",
+     "inhalt": "Bewohner des eigenen Stockwerks",
+     "op": "aufschreiben"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit abgeschriebenen Namen",
+     "erw": "mit Name und einem Satz zum Wohnort"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Klingeln",
+     "mass": "mit einem Satz",
+     "inhalt": "einen Bewohner des eigenen Stockwerks",
+     "op": "vorstellen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Hier wohnt …“",
+     "erw": "mit dem, was das Tier dort findet, und dem Stockwerk darunter oder darüber"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Wer klingelt?",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Stellt fünf verschlossene Schuhkartons nebeneinander und legt je eine Klingel davor.\nKlopft an einen Karton, liest das Rätsel vor und wartet.\nNach jeder Lösung: „Wo im Wald könnte dieser Bewohner leben? Oben oder unten?“\nSagt: „Der Wald ist wie ein Haus mit fünf Stockwerken. Wir bauen es.“",
+    "kinder": "Raten die Bewohner: Regenwurm, Igel, Hummel, Zaunkönig, Specht.\nZeigen mit der Hand oben oder unten und vermuten Orte.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Rätsel"
+     },
+     {
+      "typ": "frei",
+      "name": "5 Schuhkartons, 5 Zettel als Klingel"
+     }
+    ],
+    "kommentar": "Die Rätsel wecken Vorwissen. Die verschlossenen Kartons zeigen schon, dass es verschiedene Wohnungen gibt."
+   },
+   {
+    "phase": "Welches Stockwerk richten wir ein?",
+    "min": 15,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Gruppenpuzzle",
+     "Textarbeit"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Teilt fünf Gruppen ein (vier zu fünft, eine zu viert) und gibt jeder Infokarte, Bildkarten und Stockwerksschild.\n„Lest die Karte. Sucht eure Bewohner aus den Bildern.“\nHilft bei schwierigen Wörtern und fragt: „Woher wisst ihr, dass das hier wohnt?“",
+    "kinder": "Lesen abwechselnd die Sätze.\nLegen die passenden Bildkarten zur Infokarte.\nÜberlegen: „Der Igel ist im Moos.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Infokarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Bildkarten"
+     }
+    ],
+    "kommentar": "Jede Gruppe wird Fachgruppe für ein Stockwerk. So reicht wenig Lesen für ein vollständiges Haus.",
+    "auftrag": [
+     "15 Minuten",
+     "Lest eure Karte und sucht die Bewohner.",
+     "In der Gruppe",
+     "Infokarte, Lehrkraft",
+     "Fertig, wenn alle Bilder zugeordnet sind.",
+     "Gruppe zeigt der Lehrkraft",
+     "Infokarte lesen und Bilder suchen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt zu den Namen auf der Infokarte die passenden Bildkarten."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Liest die Karte vor und begründet, warum ein Tier gerade hier wohnt."
+     }
+    ]
+   },
+   {
+    "phase": "Die Wohnung einrichten",
+    "min": 26,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Lernwerkstatt",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Gibt jeder Gruppe ihren Schuhkarton und eine Kiste mit Material.\n„Richtet euer Stockwerk ein: Boden, Pflanzen, Tiere. Zum Schluss schreibt Klingelschilder.“\nGeht herum, erinnert an die Uhr nach 18 Minuten: Jetzt Klingelschilder.",
+    "kinder": "Füllen Erde, Moos und Zweige ein, formen Tiere aus Knete.\nSchreiben Namen auf die Schilder, zum Beispiel „Familie Regenwurm“, „Zaunkönig“, „Specht“.\nPrüfen mit der Infokarte, ob alles stimmt.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Klingelschilder"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe Karton, Erde, Moos, Zweige, Knete, Kleber, Schere"
+     }
+    ],
+    "kommentar": "Das Bauen hält die Wissensarbeit handelnd. Die Schilder sichern Schreiben auf dem Niveau der Klasse.",
+    "auftrag": [
+     "26 Minuten",
+     "Baut euer Stockwerk und schreibt die Klingelschilder.",
+     "In der Gruppe mit verteilten Aufgaben",
+     "Bildkarten, Infokarte",
+     "Fertig, wenn drei Schilder hängen und das Material im Karton ist.",
+     "Mit der Infokarte vergleichen",
+     "Stockwerk einrichten"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Baut Boden und Pflanzen und schreibt ein Schild von der Karte ab."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Formt Tiere und schreibt auf das Schild einen Satz: „Hier finde ich …“"
+     }
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Vom Keller zum Dach",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Ruft Stockwerke: Keller in die Hocke, Moos auf die Knie, Kraut gebückt, Strauch mit halb erhobenen Armen, Krone ganz groß.\nRuft die Reihenfolge durcheinander.",
+    "kinder": "Machen die passenden Bewegungen und sprechen den Namen mit.",
+    "medien": [],
+    "kommentar": "Die Körperhöhen festigen die Reihenfolge, bevor die Kartons gestapelt werden."
+   },
+   {
+    "phase": "Hausbesuche: Wir klingeln",
+    "min": 14,
+    "soz": [
+     "ga"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Galeriegang",
+     "Interview"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Lässt die Kartons auf den Tischen stehen. In jeder Gruppe bleiben zwei Kinder daheim, die anderen gehen auf Besuch.\n„Klingelt an einer Wohnung und fragt: Wer wohnt hier? Nach drei Minuten geht es zur nächsten.“\nGibt nach sechs Minuten das Zeichen zum Tausch: Die Besucher bleiben daheim, die anderen gehen los.\nHört zu und fragt nach: „Was findet er dort?“",
+    "kinder": "Klopfen an den Karton, fragen und hören zu.\nStellen als Gastgeber ihre Bewohner vor.\nFragen nach: „Habt ihr auch den Dachs?“\nTauschen die Rollen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "die fünf Kartons mit Klingelschildern, 1 Gong"
+     }
+    ],
+    "kommentar": "Im Besuch spricht jedes Kind selbst, statt 20 Minuten im Kreis zu warten.",
+    "auftrag": [
+     "14 Minuten",
+     "Stellt euer Stockwerk vor und besucht die anderen.",
+     "Halbe Gruppe daheim, halbe Gruppe zu Besuch",
+     "Schilder, Infokarte",
+     "Fertig, wenn jedes Kind zweimal zu Besuch war.",
+     "Besucher sagen, wen sie gefunden haben",
+     "Hausbesuche"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Stellt mit „Hier wohnt …“ einen Bewohner vor."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Sagt, was der Bewohner dort findet und welches Stockwerk darunter liegt."
+     }
+    ]
+   },
+   {
+    "phase": "Das Waldhaus wird gebaut",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Fragt: „Welcher Karton kommt nach unten?“ Die Gruppen stapeln vom Keller bis zum Dach, die Lehrkraft hält und klebt.\nZeigt von unten nach oben auf jedes Stockwerk und lässt den Namen sprechen.\nFragt: „Wer wohnt ganz oben, wer unter dem Moos?“",
+    "kinder": "Stellen ihren Karton an die richtige Stelle.\nSprechen die Namen: Keller, Moos, Kraut, Strauch, Krone.\nAntworten: „Der Specht oben, der Regenwurm im Keller.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Lösungen und Tafelbild"
+     },
+     {
+      "typ": "frei",
+      "name": "die fünf eingerichteten Kartons, Klebeband"
+     }
+    ],
+    "kommentar": "Erst der Stapel macht den Aufbau räumlich. Die Reihenfolge wird laut mitgesprochen."
+   },
+   {
+    "phase": "Reflexion: Die Post kommt",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Lernspiel",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Liest Postkarten an Ameise, Reh, Hummel, Igel und Specht vor.\nGibt je eine Gruppe eine Karte: „Bringt die Post ins richtige Stockwerk.“\nFragt: „Welches Stockwerk liegt ganz unten? Welches ganz oben?“\nLässt mit dem Daumen zeigen: „Ich kann drei Stockwerke nennen.“",
+    "kinder": "Besprechen kurz und legen die Karte in den Karton.\nPrüfen mit den anderen, ob sie stimmt.\nAntworten: „Wurzeln unten, Krone oben.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Postkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Lösungen und Tafelbild"
+     }
+    ],
+    "kommentar": "Die Postrunde prüft das Zuordnen an neuen Beispielen und gibt ein schnelles Bild, was sitzt."
+   }
+  ],
+  "material": "5 Schuhkartons (Deckel offen nach vorn), 5 Zettel als Klingel\nJe Gruppe eine Kiste: etwa 1 Becher Erde, Moosersatz oder gesammeltes Moos, 5 Zweige, Knete, Kleber, Schere, 1 Stift\nKlebeband, um den Stapel zu sichern",
+  "notizen": "Didaktischer Schwerpunkt\n– Der Wald hat fünf Stockwerke, in jedem leben andere Pflanzen und Tiere.\n– Nahrungsketten, Laubzersetzung und Waldpflege sind nicht Thema.\nHinweise zur Sache\n– Viele Tiere wechseln die Stockwerke, die Zuordnung zeigt ihren Schwerpunkt. Pilze sind keine Pflanzen.\nDifferenzierung\n– Basis: Bildkarten zuordnen, Schild abschreiben, „Hier wohnt …“.\n– Erweitert: begründen, Satz auf dem Schild, Nachbarstockwerk nennen.\nBauen\n– Die Kartons seitlich hinlegen, so dass die offene Seite nach vorn zeigt. Vor dem Stapeln leere Ecken mit Zeitung stützen, dann mit Klebeband verbinden.\nSicherheit\n– Kein echtes Totholz mit Tieren mitbringen. Hände waschen nach Erde und Moos. Keine Pilze sammeln.\nWenn die Zeit knapp wird\n– Nur drei Postkarten zustellen, Knettiere weglassen.\nWer früher fertig ist\n– Malt Blätter an die Außenseiten des Kartons.",
+  "sachanalyse": "Fünf Stockwerke\n– Der Wald ist in Stockwerke gegliedert: Krone, Strauch, Kraut, Moos und Wurzel [[wf 8–9]]\n– In der Kronenschicht sind die Stämme Revier von Eichhörnchen, Baummarder, Uhu und Specht [[wf 8–9]]\n– In der Strauchschicht wachsen Holunder, Haselnuss und Himbeere, hier leben Reh, Wildschwein, Zaunkönig und Maus [[wf 8–9]]\n– Gräser, Farne und Kräuter bilden die Krautschicht mit Biene, Hummel und Schmetterling [[wf 8–9]]\n– Die Moosschicht ist das Erdgeschoss mit Pilzen, Ameisen, Igel und Kröten [[wf 8–9]]\n– Im Keller liegen die Wurzeln, hier leben Regenwürmer und Tausendfüßler und der Dachs hat seinen Bau [[wf 8–9]]\nLebewesen im Wald\n– Unter den Kronen ist es kühler, feuchter und windstiller als draußen [[wb 10]]\n– Totholz gibt Käfern, Pilzen und Spechten Nahrung und Wohnung [[wb 13–16, 19, 31–33, 39–44, 56–57, 68–71, 86–87]]",
+  "lernvoraussetzungen": "Die Kinder lesen kurze Sätze und schreiben Namen ab. Einige Waldtiere kennen sie. Arbeit in Gruppen mit Material ist bekannt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "kurze Sätze lesen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "in der Gruppe Aufgaben verteilen",
+     "kb": "selbst",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "oben und unten sicher unterscheiden",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Alle Waldtiere leben auf dem Boden."
+    },
+    {
+     "t": "Pilze sind Pflanzen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Bildkarten und Abschreiben für Kinder mit Unterstützungsbedarf",
+     "art": "diff"
+    },
+    {
+     "t": "Begründen und Nachbarstockwerk für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Stockwerknamen beim Stapeln laut sprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Kisten vorher packen",
+     "art": "material"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann am Kartonhaus in der richtigen Reihenfolge die fünf Stockwerke des Waldes ordnen.",
+   "Der Schüler kann mit Bildkarten und Infokarte gemeinsam in der Gruppe das eigene Stockwerk einrichten.",
+   "Der Schüler kann auf den Klingelschildern lesbar Bewohner des eigenen Stockwerks aufschreiben.",
+   "Der Schüler kann beim Klingeln mit einem Satz einen Bewohner des eigenen Stockwerks vorstellen."
+  ],
+  "vorher": [
+   {
+    "t": "5 Schuhkartons und Knete besorgen, Moos und Zweige sammeln oder Ersatz schneiden",
+    "tage": 7
+   },
+   {
+    "t": "Rätsel, Infokarten, Bildkarten und Postkarten drucken und schneiden",
+    "tage": 2
+   },
+   {
+    "t": "Kisten für die Gruppen packen",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Rätsel für die fünf Kartons",
+    "art": "text",
+    "text": "Keller: Ich habe viele Füße oder gar keine und lebe zwischen Wurzeln in der Erde. Wer bin ich? (Regenwurm, Tausendfüßler)\nMoos: Ich habe Stacheln und schnüffle durch das weiche Moos. (Igel)\nKraut: Ich summe von Blüte zu Blüte zwischen Gräsern. (Hummel)\nStrauch: Ich bin ganz klein, singe laut und wohne im Gebüsch. (Zaunkönig)\nKrone: Ich klopfe mit dem Schnabel hoch oben am Stamm. (Specht)"
+   },
+   {
+    "id": "k2",
+    "name": "Infokarten für die Stockwerke",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Kronenschicht (das Dach)",
+      "r": "Zweige und Äste der Bäume. Hier leben Eichhörnchen, Baummarder, Uhu und Specht.",
+      "bild": ""
+     },
+     {
+      "v": "Strauchschicht",
+      "r": "Holunder, Haselnuss, Himbeere. Hier leben Reh, Wildschwein, Zaunkönig und Maus.",
+      "bild": ""
+     },
+     {
+      "v": "Krautschicht",
+      "r": "Gräser, Farne, Kräuter. Hier leben Biene, Hummel und Schmetterling.",
+      "bild": ""
+     },
+     {
+      "v": "Moosschicht (Erdgeschoss)",
+      "r": "Moose, Pilze, Blumen. Hier leben Ameisen, Spinnen, Käfer, Eidechsen, Igel und Kröten.",
+      "bild": ""
+     },
+     {
+      "v": "Wurzelschicht (Keller)",
+      "r": "Wurzeln aller Pflanzen, Regenwürmer, Tausendfüßler, Dachsbau.",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Bildkarten zu den Stockwerken",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Eichhörnchen",
+      "r": "",
+      "bild": "bilder/sachunterricht/wald/eichhoernchen.webp"
+     },
+     {
+      "v": "Buntspecht",
+      "r": "",
+      "bild": "bilder/sachunterricht/wald/buntspecht.webp"
+     },
+     {
+      "v": "Reh",
+      "r": "",
+      "bild": "bilder/sachunterricht/wald/reh.webp"
+     },
+     {
+      "v": "Wildschwein",
+      "r": "",
+      "bild": "bilder/sachunterricht/wald/wildschwein.webp"
+     },
+     {
+      "v": "Himbeere",
+      "r": "",
+      "bild": "bilder/sachunterricht/wald/himbeere.webp"
+     },
+     {
+      "v": "Holunder",
+      "r": "",
+      "bild": "bilder/sachunterricht/wald/holunderbeere.webp"
+     },
+     {
+      "v": "Adlerfarn",
+      "r": "",
+      "bild": "bilder/sachunterricht/wald/adlerfarn.webp"
+     },
+     {
+      "v": "Springkraut",
+      "r": "",
+      "bild": "bilder/sachunterricht/wald/springkraut.webp"
+     },
+     {
+      "v": "Moos",
+      "r": "",
+      "bild": "bilder/sachunterricht/wald/weissmoos.webp"
+     },
+     {
+      "v": "Fliegenpilz",
+      "r": "",
+      "bild": "bilder/sachunterricht/wald/fliegenpilz.webp"
+     },
+     {
+      "v": "Erdkröte",
+      "r": "",
+      "bild": "bilder/sachunterricht/wald/erdkroete.webp"
+     },
+     {
+      "v": "Waldameise",
+      "r": "",
+      "bild": "bilder/sachunterricht/wald/waldameise.webp"
+     },
+     {
+      "v": "Dachs",
+      "r": "",
+      "bild": "bilder/sachunterricht/wald/dachs.webp"
+     },
+     {
+      "v": "Regenwurm",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Tausendfüßler",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Hummel",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Zaunkönig",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Igel",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Klingelschilder",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 20,
+    "liste": [
+     {
+      "v": "Familie ___________",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Postkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Liebe Ameise, ich komme dich besuchen. Wo ist dein Stockwerk?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Liebes Reh, ich bringe dir Grüße. Wo wohnst du?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Liebe Hummel, hier ist Post für dich. In welchem Stockwerk?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Lieber Igel, ich habe eine Einladung. Wo klingle ich?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Lieber Specht, deine Nachbarin grüßt dich. Wo bist du?",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k6",
+    "name": "Lösungen und Tafelbild",
+    "art": "text",
+    "text": "Von oben nach unten:\nKronenschicht: Eichhörnchen, Baummarder, Uhu, Specht\nStrauchschicht: Holunder, Haselnuss, Himbeere, Reh, Wildschwein, Zaunkönig, Maus\nKrautschicht: Gräser, Farne, Kräuter, Biene, Hummel, Schmetterling\nMoosschicht: Moose, Pilze, Ameisen, Spinnen, Käfer, Eidechsen, Igel, Kröten\nWurzelschicht: Wurzeln, Regenwürmer, Tausendfüßler, Dachs im Bau\nBildkarten: Eichhörnchen und Specht zur Krone, Reh, Wildschwein, Himbeere, Holunder, Zaunkönig zum Strauch, Adlerfarn, Springkraut, Hummel zum Kraut, Moos, Fliegenpilz, Kröte, Ameise, Igel zum Moos, Dachs, Regenwurm, Tausendfüßler zum Keller.\nPostkarten: Ameise und Igel Moos, Reh Strauch, Hummel Kraut, Specht Krone."
+   }
+  ]
+ },
+ "blaetter": []
+}

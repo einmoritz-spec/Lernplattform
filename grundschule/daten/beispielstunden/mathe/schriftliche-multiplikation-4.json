@@ -1,0 +1,422 @@
+{
+ "thema": "mathe/schriftliche-multiplikation",
+ "titel": "Ein Schnitt durch die Schokolade: Aus einer Malaufgabe werden zwei",
+ "kurz": "Die Kinder zerschneiden Punktefelder, schreiben zu jedem Schnitt zwei Teilaufgaben und ordnen, bis alle Schnitte gefunden sind.",
+ "klasse": "2",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "quellenThemen": [
+  "mathe/einmaleins"
+ ],
+ "plan": {
+  "grobziel": "Eine Malaufgabe am Punktefeld in zwei Teilaufgaben zerlegen und wieder zusammensetzen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Zahl und Operation",
+   "quelle": {
+    "id": "th26-m-3",
+    "t": "Eigenschaften von Operationen wie kommutativ, assoziativ, distributiv erkennen und beim Rechnen nutzen"
+   }
+  },
+  "amk": [
+   "Mathematisch darstellen",
+   "Probleme mathematisch lösen"
+  ],
+  "kinderziel": "Ich kann eine Malaufgabe in zwei leichtere teilen.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an einem Punktefeld auf Papier",
+     "mass": "mit einem geraden Schnitt entlang einer Rille",
+     "inhalt": "zwei Teilfelder",
+     "op": "herstellen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "am Feld 3 mal 4",
+     "erw": "am Feld 6 mal 8 mit zwei Schnitten über Kreuz"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "unter jedem aufgeklebten Schnitt",
+     "mass": "richtig",
+     "inhalt": "die beiden Teilaufgaben und das Ganze",
+     "op": "notieren"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "und zur Kontrolle die Punkte zählen",
+     "erw": "als eine Gleichung wie 4 · 6 = 4 · 2 + 4 · 4"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "aus den Schnitten der Klasse",
+     "mass": "geordnet von links nach rechts",
+     "inhalt": "alle Möglichkeiten",
+     "op": "zusammenstellen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "III",
+    "pk": [
+     "Probleme mathematisch lösen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem eigenen Stapel",
+     "erw": "und prüfen, ob eine fehlt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Vergleich der Plakate",
+     "mass": "mit den Wörtern Ganzes und Teile",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "dass die Teile zusammen immer das Ganze ergeben"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Das Ganze bleibt …“",
+     "erw": "auch, was sich beim Schnitt ändert"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Eine Tafel Schokolade, zwei Kinder",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Erkunden"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Zeigt die Papp-Schokolade mit 4 mal 6 Stücken: „Wie viele Stücke sind das? Wie hast du gezählt?“\nSagt: „Zwei Kinder wollen teilen. Nur ein gerader Schnitt entlang der Rillen. Gleich oder ungleich, beides ist erlaubt.“\nLässt Kinder mit einem Lineal mögliche Schnitte anlegen.\nFragt: „Wie viele Stücke bekommt jeder? Und wie viele sind es zusammen?“",
+    "kinder": "Antworten: „24. Vier Reihen zu 6.“\nLegen das Lineal an verschiedene Rillen.\nNennen: „2 Spalten links: 8, rechts 16.“\nSagen: „Zusammen wieder 24.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Papp-Schokolade 4 mal 6 (A3), 1 Lineal"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Rahmen und Sätze"
+     }
+    ],
+    "kommentar": "Am großen Feld wird geklärt, was ein erlaubter Schnitt ist. Gezählt wird in Reihen, nicht einzeln, damit die Teilaufgaben entstehen."
+   },
+   {
+    "phase": "Schneidewerkstatt",
+    "min": 18,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Lernwerkstatt",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Macht an einem Feld vor: schneiden, beide Teile mit Lücke aufkleben, darunter schreiben: 4 · 2 = 8, 4 · 4 = 16, 8 + 16 = 24.\nTeilt Felderblatt und Plakat aus: „Jeder Schnitt soll anders sein.“\nGeht herum: „Welche Aufgabe siehst du links? Wo ist sie im Feld?“\nRuft nach 12 Minuten: „Habt ihr auch quer geschnitten?“",
+    "kinder": "Sehen beim Vormachen zu.\nEin Kind schneidet, das andere klebt und schreibt, dann Tausch.\nZeigen mit dem Finger Reihen und Spalten.\nDrehen ein Feld und probieren Querschnitte.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b3"
+     },
+     {
+      "typ": "frei",
+      "name": "Scheren, Klebestifte, je Paar 1 Blatt A3"
+     }
+    ],
+    "kommentar": "Jeder Schnitt wird sofort als zwei Malaufgaben notiert. So bleibt die Handlung mit der Schreibweise verbunden.",
+    "auftrag": [
+     "18 Minuten",
+     "Schneide jedes Feld anders durch und schreibe die Aufgaben.",
+     "Zu zweit: schneiden und kleben abwechselnd",
+     "Papp-Schokolade an der Tafel",
+     "Fertig, wenn vier verschiedene Schnitte aufgeklebt und beschriftet sind.",
+     "Punkte nachzählen",
+     "Felderblatt und Plakat"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Blatt „3 mal 4“: Schnitte suchen, aufkleben, Punkte beider Teile zählen und die zwei Aufgaben schreiben."
+     },
+     {
+      "n": "Kern",
+      "t": "Blatt „4 mal 6“: verschiedene Schnitte, je drei Rechnungen darunter."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Nach vier Schnitten ein Feld „6 mal 8“ zweimal über Kreuz schneiden und vier Teilaufgaben schreiben."
+     }
+    ]
+   },
+   {
+    "phase": "Habt ihr alle Schnitte?",
+    "min": 11,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Galeriegang",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Lässt von verschiedenen Paaren je einen Schnitt 4 mal 6 vorn an die Tafel heften.\nFragt: „Wie können wir sehen, ob einer fehlt?“\nOrdnet mit den Kindern von ganz links nach ganz rechts, dann die Querschnitte darunter von oben nach unten.\nFragt: „Was bleibt immer gleich? Was ändert sich?“",
+    "kinder": "Heften ihre Schnitte an.\nSchlagen vor: „Nach der Größe vom linken Teil.“\nSchieben die Blätter in eine Reihe und finden Lücken: 1, 2, 3, 4, 5 Spalten.\nAntworten: „Immer 24. Links wird größer, rechts kleiner.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Plakate der Paare, Magnete"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Lösungen und Tafelbild"
+     }
+    ],
+    "kommentar": "Die Ordnung macht die Vollständigkeit prüfbar. Der gleiche Gesamtwert wird an der ganzen Reihe deutlich, nicht an einem Beispiel."
+   },
+   {
+    "phase": "Reflexion: Ein Schnitt zum Rechnen",
+    "min": 8,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Exit-Ticket",
+     "Daumenprobe"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Schreibt an: 6 · 4. „Stell dir das Feld vor. Schneide nach 5 Reihen. Schreibe die zwei Aufgaben.“\nSammelt die Zettel und liest zwei vor.\nFragt: „Wofür kann so ein Schnitt helfen, wenn du eine Aufgabe nicht kannst?“\nDaumenprobe: „Ich kann eine Malaufgabe in zwei teilen.“",
+    "kinder": "Schreiben 5 · 4 = 20 und 1 · 4 = 4, zusammen 24.\nHören zu und vergleichen.\nAntworten: „Ich nehme eine leichte Aufgabe und rechne die Reihe dazu.“\nZeigen den Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Zettel"
+     }
+    ],
+    "kommentar": "Der Zettel prüft das Zerlegen ohne Schere. Die Schlussfrage zeigt den Nutzen für schwierige Aufgaben."
+   }
+  ],
+  "material": "1 Papp-Schokolade 4 mal 6 Stücke (A3), 1 Lineal\n12 Scheren, 12 Klebestifte, 12 Blätter A3, Magnete, 24 kleine Zettel",
+  "notizen": "Didaktischer Schwerpunkt\n– Kern: Ein Punktefeld lässt sich an jeder Reihenkante teilen, beide Teile zusammen sind das Ganze.\n– Das bereitet das Malkreuz vor. Stellenwerte kommen noch nicht vor.\n– Geschrieben werden drei Rechnungen. Die Gleichung in einer Zeile ist nur für Erweitert.\nDifferenzierung\n– Basis: Feld 3 mal 4, Teile zur Kontrolle zählen.\n– Erweitert: 6 mal 8 über Kreuz mit vier Teilaufgaben.\n– Alle heften einen Schnitt an die Ordnung.\nSicherheit\n– Schere nur am Platz, beim Weitergeben Griff voran.\nWenn die Zeit knapp wird\n– Nur die senkrechten Schnitte ordnen.\nFür frühe Kinder\n– Ein Feld zweimal schneiden und prüfen, ob alle Teile zusammen noch 24 ergeben.",
+  "sachanalyse": "Vom Punktefeld zum Malkreuz\n– Das Malkreuz ist eine abstrakte Form davon, Punktefelder in Teilfelder zu zerlegen [[pkbhsm 1]]\n– Beim Malkreuz wird jeder Teil des einen Faktors mit jedem Teil des anderen malgenommen [[pkbhsm 1]]\n– Sicheres Arbeiten mit dem Malkreuz ist Voraussetzung für das schriftliche Verfahren [[pkbmsk8a 153]]\n– Im schriftlichen Verfahren trifft jede Ziffer des einen Faktors auf jede des anderen [[pkbsr 5]]\nAbleiten über Teile\n– Gesprochen als Gruppen: 6 Vierer sind 5 Vierer und noch 1 Vierer [[pkarsv 46]]\n– Beim Zerlegen in Kernaufgaben entstehen Teilaufgaben, etwa 8 · 4 als 5 · 4 und 3 · 4 [[pkarsv 45]]\n– Kernaufgaben mit 1, 2, 5 und 10 merken sich Kinder vergleichsweise schnell [[pkarsv 44]]",
+  "lernvoraussetzungen": "Die Kinder kennen das Malzeichen am Punktefeld, rechnen Grundaufgaben mit 1 bis 5 und addieren bis 50.",
+  "lv": {
+   "vw": [
+    {
+     "t": "ein Punktefeld als Malaufgabe lesen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "genau an einer Linie schneiden",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "zu zweit die Arbeit teilen",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Beim Zerschneiden geht etwas vom Ganzen verloren."
+    },
+    {
+     "t": "Beide Teile müssen gleich groß sein."
+    },
+    {
+     "t": "Zwei Aufgaben für dasselbe Feld sind verschiedene Ergebnisse."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Kleines Feld und Nachzählen",
+     "art": "diff"
+    },
+    {
+     "t": "Doppelschnitt und Gleichung für sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "„Reihen“, „Spalten“, „Teile“ beim Zeigen sprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Felderblätter vorher kopieren",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann an einem Punktefeld auf Papier mit einem geraden Schnitt entlang einer Rille zwei Teilfelder herstellen.",
+   "Der Schüler kann unter jedem aufgeklebten Schnitt richtig die beiden Teilaufgaben und das Ganze notieren.",
+   "Der Schüler kann aus den Schnitten der Klasse geordnet von links nach rechts alle Möglichkeiten zusammenstellen.",
+   "Der Schüler kann am Vergleich der Plakate mit den Wörtern Ganzes und Teile erklären, dass die Teile zusammen immer das Ganze ergeben."
+  ],
+  "vorher": [
+   {
+    "t": "Felderblätter kopieren: 4 mal 6 für 8 Paare, 3 mal 4 für 4 Basis-Paare, 6 mal 8 für 4 Erweitert-Paare",
+    "tage": 1
+   },
+   {
+    "t": "Papp-Schokolade mit 24 Stücken basteln",
+    "tage": 2
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Rahmen und Sätze",
+    "art": "text",
+    "text": "Die Regel: Ein gerader Schnitt entlang einer Rille, von Rand zu Rand.\n\nSatz zum Nachsprechen:\n„Das Ganze bleibt 24. Nur die Teile ändern sich.“"
+   },
+   {
+    "id": "k2",
+    "name": "Lösungen und Tafelbild",
+    "art": "text",
+    "text": "4 mal 6, senkrecht (Spalten): 4·1+4·5, 4·2+4·4, 4·3+4·3, 4·4+4·2, 4·5+4·1.\nWaagerecht (Reihen): 1·6+3·6, 2·6+2·6, 3·6+1·6. Zusammen 8 Schnitte, immer 24.\n3 mal 4: 3·1+3·3, 3·2+3·2, 3·3+3·1, 1·4+2·4, 2·4+1·4. Immer 12.\n6 mal 8 über Kreuz, Beispiel nach 3 Reihen und 5 Spalten: 3·5=15, 3·3=9, 3·5=15, 3·3=9, zusammen 48.\n\nTafel: Das Ganze bleibt gleich. Die Teile ändern sich."
+   }
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Schokofelder 4 mal 6",
+   "s": {
+    "titel": "Schokofelder 4 mal 6",
+    "groesse": 15,
+    "lin": "3"
+   },
+   "bs": [
+    {
+     "typ": "text",
+     "text": "Schneide jedes Feld anders durch."
+    },
+    {
+     "typ": "bild",
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1NjAgNzg0IiB3aWR0aD0iNTYwIiBoZWlnaHQ9Ijc4NCIgZm9udC1mYW1pbHk9IkFyaWFsLCBzYW5zLXNlcmlmIj48ZGVmcz48ZyBpZD0iZiI+PHJlY3Qgd2lkdGg9IjI0MCIgaGVpZ2h0PSIxNjgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzU1NSIgc3Ryb2tlLXdpZHRoPSIxLjUiIHN0cm9rZS1kYXNoYXJyYXk9IjcgNSIvPjxwYXRoIGQ9Ik00OCA2VjE2MiIgc3Ryb2tlPSIjY2NjIi8+PHBhdGggZD0iTTg0IDZWMTYyIiBzdHJva2U9IiNjY2MiLz48cGF0aCBkPSJNMTIwIDZWMTYyIiBzdHJva2U9IiNjY2MiLz48cGF0aCBkPSJNMTU2IDZWMTYyIiBzdHJva2U9IiNjY2MiLz48cGF0aCBkPSJNMTkyIDZWMTYyIiBzdHJva2U9IiNjY2MiLz48cGF0aCBkPSJNNiA0OEgyMzQiIHN0cm9rZT0iI2NjYyIvPjxwYXRoIGQ9Ik02IDg0SDIzNCIgc3Ryb2tlPSIjY2NjIi8+PHBhdGggZD0iTTYgMTIwSDIzNCIgc3Ryb2tlPSIjY2NjIi8+PHBhdHRlcm4gaWQ9InAiIHg9IjEyIiB5PSIxMiIgd2lkdGg9IjM2IiBoZWlnaHQ9IjM2IiBwYXR0ZXJuVW5pdHM9InVzZXJTcGFjZU9uVXNlIj48Y2lyY2xlIGN4PSIxOC4wIiBjeT0iMTguMCIgcj0iMTAuMSIgZmlsbD0iIzQ0NCIvPjwvcGF0dGVybj48cmVjdCB4PSIxMiIgeT0iMTIiIHdpZHRoPSIyMTYiIGhlaWdodD0iMTQ0IiBmaWxsPSJ1cmwoI3ApIi8+PC9nPjwvZGVmcz48dXNlIGhyZWY9IiNmIiB4PSIyMCIgeT0iMTAiLz48dXNlIGhyZWY9IiNmIiB4PSIzMDAiIHk9IjEwIi8+PHVzZSBocmVmPSIjZiIgeD0iMjAiIHk9IjIwNiIvPjx1c2UgaHJlZj0iI2YiIHg9IjMwMCIgeT0iMjA2Ii8+PHVzZSBocmVmPSIjZiIgeD0iMjAiIHk9IjQwMiIvPjx1c2UgaHJlZj0iI2YiIHg9IjMwMCIgeT0iNDAyIi8+PHVzZSBocmVmPSIjZiIgeD0iMjAiIHk9IjU5OCIvPjx1c2UgaHJlZj0iI2YiIHg9IjMwMCIgeT0iNTk4Ii8+PC9zdmc+",
+     "ratio": 1.4,
+     "breite": 85
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Schokofelder 3 mal 4",
+   "s": {
+    "titel": "Schokofelder 3 mal 4",
+    "groesse": 15,
+    "lin": "3"
+   },
+   "bs": [
+    {
+     "typ": "text",
+     "text": "Schneide jedes Feld anders durch."
+    },
+    {
+     "typ": "bild",
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0ODAgNTUyIiB3aWR0aD0iNDgwIiBoZWlnaHQ9IjU1MiIgZm9udC1mYW1pbHk9IkFyaWFsLCBzYW5zLXNlcmlmIj48ZGVmcz48ZyBpZD0iZiI+PHJlY3Qgd2lkdGg9IjIwMCIgaGVpZ2h0PSIxNTYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzU1NSIgc3Ryb2tlLXdpZHRoPSIxLjUiIHN0cm9rZS1kYXNoYXJyYXk9IjcgNSIvPjxwYXRoIGQ9Ik01NiA2VjE1MCIgc3Ryb2tlPSIjY2NjIi8+PHBhdGggZD0iTTEwMCA2VjE1MCIgc3Ryb2tlPSIjY2NjIi8+PHBhdGggZD0iTTE0NCA2VjE1MCIgc3Ryb2tlPSIjY2NjIi8+PHBhdGggZD0iTTYgNTZIMTk0IiBzdHJva2U9IiNjY2MiLz48cGF0aCBkPSJNNiAxMDBIMTk0IiBzdHJva2U9IiNjY2MiLz48cGF0dGVybiBpZD0icCIgeD0iMTIiIHk9IjEyIiB3aWR0aD0iNDQiIGhlaWdodD0iNDQiIHBhdHRlcm5Vbml0cz0idXNlclNwYWNlT25Vc2UiPjxjaXJjbGUgY3g9IjIyLjAiIGN5PSIyMi4wIiByPSIxMi4zIiBmaWxsPSIjNDQ0Ii8+PC9wYXR0ZXJuPjxyZWN0IHg9IjEyIiB5PSIxMiIgd2lkdGg9IjE3NiIgaGVpZ2h0PSIxMzIiIGZpbGw9InVybCgjcCkiLz48L2c+PC9kZWZzPjx1c2UgaHJlZj0iI2YiIHg9IjIwIiB5PSIxMCIvPjx1c2UgaHJlZj0iI2YiIHg9IjI2MCIgeT0iMTAiLz48dXNlIGhyZWY9IiNmIiB4PSIyMCIgeT0iMTk0Ii8+PHVzZSBocmVmPSIjZiIgeD0iMjYwIiB5PSIxOTQiLz48dXNlIGhyZWY9IiNmIiB4PSIyMCIgeT0iMzc4Ii8+PHVzZSBocmVmPSIjZiIgeD0iMjYwIiB5PSIzNzgiLz48L3N2Zz4=",
+     "ratio": 1.15,
+     "breite": 85
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "name": "Schokofelder 6 mal 8",
+   "s": {
+    "titel": "Schokofelder 6 mal 8",
+    "groesse": 15,
+    "lin": "3"
+   },
+   "bs": [
+    {
+     "typ": "text",
+     "text": "Schneide einmal quer und einmal längs."
+    },
+    {
+     "typ": "bild",
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMzYgNTEyIiB3aWR0aD0iMzM2IiBoZWlnaHQ9IjUxMiIgZm9udC1mYW1pbHk9IkFyaWFsLCBzYW5zLXNlcmlmIj48ZGVmcz48ZyBpZD0iZiI+PHJlY3Qgd2lkdGg9IjI5NiIgaGVpZ2h0PSIyMjgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzU1NSIgc3Ryb2tlLXdpZHRoPSIxLjUiIHN0cm9rZS1kYXNoYXJyYXk9IjcgNSIvPjxwYXRoIGQ9Ik00NiA2VjIyMiIgc3Ryb2tlPSIjY2NjIi8+PHBhdGggZD0iTTgwIDZWMjIyIiBzdHJva2U9IiNjY2MiLz48cGF0aCBkPSJNMTE0IDZWMjIyIiBzdHJva2U9IiNjY2MiLz48cGF0aCBkPSJNMTQ4IDZWMjIyIiBzdHJva2U9IiNjY2MiLz48cGF0aCBkPSJNMTgyIDZWMjIyIiBzdHJva2U9IiNjY2MiLz48cGF0aCBkPSJNMjE2IDZWMjIyIiBzdHJva2U9IiNjY2MiLz48cGF0aCBkPSJNMjUwIDZWMjIyIiBzdHJva2U9IiNjY2MiLz48cGF0aCBkPSJNNiA0NkgyOTAiIHN0cm9rZT0iI2NjYyIvPjxwYXRoIGQ9Ik02IDgwSDI5MCIgc3Ryb2tlPSIjY2NjIi8+PHBhdGggZD0iTTYgMTE0SDI5MCIgc3Ryb2tlPSIjY2NjIi8+PHBhdGggZD0iTTYgMTQ4SDI5MCIgc3Ryb2tlPSIjY2NjIi8+PHBhdGggZD0iTTYgMTgySDI5MCIgc3Ryb2tlPSIjY2NjIi8+PHBhdHRlcm4gaWQ9InAiIHg9IjEyIiB5PSIxMiIgd2lkdGg9IjM0IiBoZWlnaHQ9IjM0IiBwYXR0ZXJuVW5pdHM9InVzZXJTcGFjZU9uVXNlIj48Y2lyY2xlIGN4PSIxNy4wIiBjeT0iMTcuMCIgcj0iOS41IiBmaWxsPSIjNDQ0Ii8+PC9wYXR0ZXJuPjxyZWN0IHg9IjEyIiB5PSIxMiIgd2lkdGg9IjI3MiIgaGVpZ2h0PSIyMDQiIGZpbGw9InVybCgjcCkiLz48L2c+PC9kZWZzPjx1c2UgaHJlZj0iI2YiIHg9IjIwIiB5PSIxMCIvPjx1c2UgaHJlZj0iI2YiIHg9IjIwIiB5PSIyNjYiLz48L3N2Zz4=",
+     "ratio": 1.5238,
+     "breite": 75
+    }
+   ]
+  }
+ ]
+}

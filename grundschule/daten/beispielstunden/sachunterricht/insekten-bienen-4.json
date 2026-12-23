@@ -1,0 +1,663 @@
+{
+ "thema": "sachunterricht/insekten-bienen",
+ "titel": "„Kauft mehr Honig, rettet die Bienen!“ Stimmt das?",
+ "kurz": "Die Kinder prüfen eine Behauptung mit Belegkarten, streiten in Rollen, erkunden den Schulhof und stellen einen Antrag für Wildbienen.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Eine Behauptung zum Bienenschutz mit Belegen prüfen und eine Maßnahme begründen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-2",
+    "t": "Lebensbedingungen ausgewählter Tiere analysieren und beurteilen"
+   }
+  },
+  "kinderziel": "Heute prüfe ich, ob mehr Honig die Bienen rettet, und sage, was Wildbienen wirklich brauchen.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit den Belegkarten der Gruppe",
+     "mass": "begründet",
+     "inhalt": "die Behauptung „Kauft mehr Honig, rettet die Bienen!“",
+     "op": "bewerten"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "durch Sortieren von drei Karten in „Honigbiene“ und „Wildbiene“ und Nennen eines Belegs",
+     "erw": "durch eine Entscheidung mit zwei Belegen und eine offene Frage, die die Karten nicht beantworten"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "im Streitgespräch in der eigenen Rolle",
+     "mass": "mit mindestens einer Belegkarte",
+     "inhalt": "einen Standpunkt zum Bienenschutz",
+     "op": "vertreten"
+    },
+    "th": [
+     "sozial",
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Ich finde …, weil auf der Karte steht …“",
+     "erw": "mit einer Antwort auf das Gegenargument einer anderen Rolle"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Geländegang in einer Skizze",
+     "mass": "genau",
+     "inhalt": "mögliche Nist- und Nahrungsplätze für Wildbienen",
+     "op": "dokumentieren"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den Zeichen für Sand, Blüte und Totholz",
+     "erw": "mit kurzen Notizen, wo genau die Stelle liegt und was ihr fehlt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "im Antrag der Gruppe",
+     "mass": "mit Begründung",
+     "inhalt": "zwei Maßnahmen für Wildbienen auf dem Schulgelände",
+     "op": "formulieren"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit einer Maßnahme aus der Auswahlliste und dem Satzanfang „Weil …“",
+     "erw": "mit zwei Maßnahmen, Ort aus der Skizze und Pflege, die jemand übernimmt"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Auf der Linie",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Blitzlicht"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Schreibt die Behauptung „Kauft mehr Honig, rettet die Bienen!“ an die Tafel und wartet.\nZieht eine Linie mit Klebeband, ein Ende „stimmt“, das andere „stimmt nicht“.\nBittet: „Stellt euch hin, wo eure Meinung liegt. Es gibt noch kein Richtig.“\nFragt drei Kinder nach ihrem Grund.",
+    "kinder": "Lesen den Satz und überlegen still.\nStellen sich auf die Linie und begründen, zum Beispiel „Honig kommt von Bienen, also hilft das“ oder „Die Bienen brauchen ihren Honig selbst“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Klebeband, zwei Schilder"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die Position am Anfang macht die eigene Meinung sichtbar. Am Ende kann man prüfen, was sie verändert hat."
+   },
+   {
+    "phase": "Belege prüfen",
+    "min": 14,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Textarbeit",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Gibt jeder Gruppe zehn Belegkarten.\nLeitet an: „Sortiert: Was sagt etwas über Honigbienen, was über Wildbienen, was über beide? Dann entscheidet: Stützt die Karte die Behauptung, widerspricht sie oder sagt sie nichts dazu?“\nGeht herum und fragt: „Was hat die Karte mit Honig zu tun?“",
+    "kinder": "Lesen die Karten reihum vor und legen sie in drei Spalten.\nStreiten über einzelne Karten, zum Beispiel Karte 10, und einigen sich.\nNotieren die zwei stärksten Karten.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Belegkarten"
+     }
+    ],
+    "kommentar": "Die Kinder trennen Fakten von der Meinung. Dass Karte 10 die Honigfrage nicht entscheidet, ist der entscheidende Denkschritt.",
+    "auftrag": [
+     "14 Minuten",
+     "Prüft die Behauptung mit den Belegkarten.",
+     "Zu viert: Vorleser, Sortierer, Zeitwächter, Schreiber",
+     "Spaltenschilder, Lehrkraft",
+     "Fertig, wenn alle Karten liegen und zwei starke Belege notiert sind.",
+     "Eine Nachbargruppe vergleicht die Spalten.",
+     "Belegkarten sortieren"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Sortiert drei Karten (1, 4, 8) in „Honigbiene“ oder „Wildbiene“ und nennt eine davon."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Sucht, was die Karten nicht beantworten, und notiert eine Frage."
+     }
+    ]
+   },
+   {
+    "phase": "Streitgespräch",
+    "min": 16,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Rollenspiel",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Teilt in jeder Gruppe die vier Rollenkarten aus und gibt drei Minuten Vorbereitungszeit.\nSetzt Regeln: Nur reden, wer die Karte zeigt. Jede Meinung braucht eine Belegkarte.\nLässt jede Gruppe sechs Minuten streiten, ruft dann eine Gruppe nach vorn zum Vorspielen.\nFragt: „Welches Argument hat euch überzeugt? Wer hatte teilweise recht?“",
+    "kinder": "Lesen ihre Rolle und suchen eine passende Belegkarte.\nSprechen nacheinander: „Ich finde … , weil auf Karte … steht.“ und antworten aufeinander.\nDie Zuschauenden nennen das beste Argument.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Rollenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Belegkarten"
+     }
+    ],
+    "kommentar": "Die Rollen geben jedem eine Meinung, die nicht die eigene sein muss. So werden auch Gegenargumente ernst genommen, ohne dass ein Kind sich rechtfertigen muss.",
+    "teile": [
+     {
+      "n": "Imkerin und Wildbienenschutz",
+      "t": "Streiten, was den Bienen wirklich hilft, mit den Karten 1, 2, 7, 8."
+     },
+     {
+      "n": "Hausmeister und Kind",
+      "t": "Fragen nach Pflege und Sicherheit und bekommen Antworten von den beiden anderen."
+     }
+    ]
+   },
+   {
+    "phase": "Geländegang: Was finden Wildbienen hier?",
+    "min": 15,
+    "soz": [
+     "ga"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Erkunden",
+     "Lerngang"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Nennt Regeln: In Sichtweite bleiben, nichts anfassen, keine Tiere fangen, bei Bienen und Wespen ruhig stehen.\nWeist jeder Gruppe einen Bereich zu und fragt unterwegs: „Wo ist der Boden offen? Wo blüht etwas? Wo könnte etwas blühen?“",
+    "kinder": "Gehen in Vierergruppen, suchen offenen Boden, Blüten, altes Holz.\nZeichnen in ihre Skizze und schreiben dazu, was fehlt.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Klemmbretter, Bleistifte"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Das Gelände macht aus allgemeinen Belegen ein Vorhaben vor Ort. Im Winter zählen Stellen, wo später etwas blühen oder genistet werden kann.",
+    "auftrag": [
+     "15 Minuten",
+     "Untersucht den Schulhof für Wildbienen.",
+     "Zu viert in eurem Bereich",
+     "Die Zeichen S, B, T",
+     "Fertig, wenn eure Skizze drei Stellen oder das Wort „fehlt“ enthält.",
+     "Gruppe zeigt sich die Skizzen.",
+     "Geländeskizze im Blatt"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Sucht offenen Boden und Holz und zeichnet Zeichen ein."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibt zu jeder Stelle, was man verbessern könnte."
+     }
+    ]
+   },
+   {
+    "phase": "Antrag schreiben",
+    "min": 18,
+    "soz": [
+     "ga",
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     4,
+     1
+    ],
+    "lehrer": "Zeigt den Aufbau: Wir wünschen … , weil … , das übernehmen wir so: …\nGibt Basiskindern die Karten mit Maßnahmen.\nGeht herum und fragt: „Wo genau? Wer gießt oder mäht? Welcher Beleg stützt das?“",
+    "kinder": "Einigen sich auf zwei Maßnahmen mit Blick auf die Skizze.\nSchreiben jede für sich den Antrag auf das Blatt.\nBeantworten die erste Aufgabe zur Behauptung.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Maßnahmen zum Auswählen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Lösungshilfe für die Lehrkraft"
+     }
+    ],
+    "kommentar": "Die Maßnahmen müssen zu den Belegen und zum eigenen Gelände passen. So wird aus Wissen eine begründete Entscheidung.",
+    "auftrag": [
+     "18 Minuten",
+     "Schreibt euren Antrag.",
+     "Planen in der Gruppe, schreiben allein",
+     "Maßnahmenkarten, Belegkarten",
+     "Fertig, wenn zwei Maßnahmen mit „weil“ auf dem Blatt stehen.",
+     "Ein Partner prüft: Passt der Beleg zur Maßnahme?",
+     "Antrag auf dem Blatt"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Wählt eine Maßnahmenkarte, legt sie auf die Skizze und schreibt einen „weil“-Satz."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibt zwei Maßnahmen mit Ort, Begründung und Pflege und dazu eine Forscherfrage."
+     }
+    ]
+   },
+   {
+    "phase": "Anträge vorstellen",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Lässt drei Gruppen je eine Maßnahme vorstellen, die anderen ergänzen nur Neues.\nSchreibt die Maßnahmen an und lässt jedes Kind eine mit einem Punkt wählen.\nSagt: „Diese geben wir an die Schulleitung weiter.“",
+    "kinder": "Stellen Maßnahme und Beleg vor.\nStimmen mit einem Klebepunkt ab.\nMelden sich, wenn sie bei der Pflege helfen wollen.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Klebepunkte"
+     }
+    ],
+    "kommentar": "Ein echter Empfänger gibt dem Schreiben Gewicht. Die Abstimmung zeigt, dass in der Schule viele mitentscheiden."
+   },
+   {
+    "phase": "Reflexion: Wo stehst du jetzt?",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Zielscheibe"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Lässt die Kinder noch einmal auf die Linie gehen.\nFragt: „Wer steht jetzt woanders? Welche Karte hat das bewirkt?“\nStellt klar: „Honig kaufen ist nicht falsch. Aber Wildbienen rettet es nicht.“\nZielscheibe: „Ich konnte meine Meinung mit einem Beleg vertreten.“",
+    "kinder": "Stellen sich neu auf und begründen.\nSagen, was sie gewundert hat.\nKleben ihren Punkt auf die Zielscheibe.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Klebeband-Linie"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "frei",
+      "name": "Zielscheibe"
+     }
+    ],
+    "kommentar": "Der Vergleich mit dem Anfang zeigt, dass Meinungen sich durch Belege ändern dürfen und sollen."
+   }
+  ],
+  "material": "Je Gruppe (6 Gruppen): 1 Klemmbrett, Bleistifte, 3 Schilder „Honigbiene“, „Wildbiene“, „beide“\nKlebeband für die Linie, Schilder „stimmt“ und „stimmt nicht“, Klebepunkte, Zielscheibe, Timer",
+  "notizen": "Didaktischer Schwerpunkt\n– Kern: Bedroht sind vor allem die Wildbienen. Ihnen helfen Nistplätze und Blüten, nicht mehr Honigbienenvölker.\n– Die Behauptung wird fair geprüft: Imkerei und Honigbienen werden nicht schlecht gemacht.\nDifferenzierung\n– Basis: drei Karten sortieren, Maßnahmenkarten zum Auswählen, Satzanfänge.\n– Erweitert: offene Frage formulieren, zwei Maßnahmen mit Pflegeplan, Gegenargumente beantworten.\n– Alle haben eine Rolle im Streitgespräch und gehen mit hinaus.\nSicherheit\n– Vorher Allergien gegen Bienen- und Wespengift bei den Eltern abfragen. Notfallmedikamente und Telefon mitnehmen.\n– Nichts anfassen, nicht nach Tieren schlagen, Totholz nicht anheben. Die Kinder bleiben in Sichtweite.\nUmgang mit Angst\n– Wer Angst vor Stichen hat, hält Abstand und übernimmt das Zeichnen. Die Rolle mit Stichangst wird als Frage ernst genommen.\nWenn die Zeit knapp wird\n– Der Geländegang dauert 10 Minuten, nur drei Gruppen stellen vor. Der Antrag bekommt eine Maßnahme.",
+  "sachanalyse": "Wer ist bedroht?\n– Ein Sterben aller Bienen gibt es nicht: Weltweit sind es sogar mehr Honigbienenvölker geworden, in Gefahr sind vor allem Wildbienen [[kater20 78]]\n– Die typische Biene lebt nicht im Staat, sondern versorgt ihre Brut allein [[kater20 78]]\n– Viele Wildbienenarten legen ihre Nester im Erdboden an [[kater20 79]]\n– Ungefähr jede zweite heimische Wildbienenart gilt als bedroht, ihnen fehlen Blühflächen und Pflanzenschutzmittel schaden [[bfp 10]]\nWarum es zählt\n– Vom Schutz der Bestäuber hängt ein großer Teil der Nahrungspflanzen ab, rund 80 von 100 Arten brauchen Insekten [[bfp 10]]\n– Außer Bienen bestäuben Hummeln, Schwebfliegen, Schmetterlinge und manche Käfer [[bfp 4]]\n– Der Rückgang gehört zum Verlust der Vielfalt von Lebensräumen, Arten und Genen [[kater20 78]]\n– In Teilen Chinas bestäuben Menschen die Blüten schon von Hand, weil Insekten fehlen [[kater20 77]]\n– Für Kinder lässt sich ein Bienenparadies planen mit Pflanzen wie Schlehe, Weißdorn und Wildrose [[kater20 86]]\nWas Kinder mitbringen\n– Viele Kinder verstehen unter „Biene“ nur die Honigbiene, in einer erprobten fünften Klasse war der Unterschied zu Wildbienen unbekannt [[kater20 80–81]]",
+  "lernvoraussetzungen": "Die Kinder wissen, dass Bienen Blüten besuchen und Honig machen. Kurze Sachtexte lesen sie selbstständig, sie haben schon in Rollen diskutiert und in Gruppen gearbeitet.",
+  "lv": {
+   "vw": [
+    {
+     "t": "kurze Sachsätze lesen und in eigenen Worten wiedergeben",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "in einer Rolle sprechen und zuhören",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "in der Gruppe Regeln im Freien einhalten",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Alle Bienen machen Honig.",
+     "b": [
+      "kater20",
+      "80–81"
+     ]
+    },
+    {
+     "t": "Mehr Honig kaufen hilft allen Bienen."
+    },
+    {
+     "t": "Eine Wiese ist nur dann ordentlich, wenn der Rasen kurz ist."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Vorgelesene Belegkarten und Maßnahmenkarten für Kinder mit Leseschwierigkeiten",
+     "art": "diff"
+    },
+    {
+     "t": "Forscherfrage und Pflegeplan für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter Wildbiene, Nistplatz, bestäuben an der Tafel",
+     "art": "sprache"
+    },
+    {
+     "t": "Allergien klären, Außengelände vorab ansehen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann mit den Belegkarten der Gruppe begründet die Behauptung „Kauft mehr Honig, rettet die Bienen!“ bewerten.",
+   "Der Schüler kann im Streitgespräch in der eigenen Rolle mit mindestens einer Belegkarte einen Standpunkt zum Bienenschutz vertreten.",
+   "Der Schüler kann beim Geländegang in einer Skizze genau mögliche Nist- und Nahrungsplätze für Wildbienen dokumentieren.",
+   "Der Schüler kann im Antrag der Gruppe mit Begründung zwei Maßnahmen für Wildbienen auf dem Schulgelände formulieren."
+  ],
+  "vorher": [
+   {
+    "t": "Eltern um Angaben zu Allergien gegen Bienen- und Wespengift bitten",
+    "tage": 28
+   },
+   {
+    "t": "Gelände ansehen: sechs Bereiche festlegen und Gefahrstellen ausschließen",
+    "tage": 5
+   },
+   {
+    "t": "Belegkarten, Rollenkarten und Maßnahmenkarten drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Mit der Schulleitung klären, ob sie den Antrag entgegennimmt und eine Antwort gibt",
+    "tage": 1
+   },
+   {
+    "t": "Klebebandlinie und Schilder auslegen, Klemmbretter bereitstellen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Belegkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "1 Weltweit gibt es heute mehr Honigbienenvölker als früher.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "2 Ein allgemeines Bienensterben gibt es nicht. Bedroht sind vor allem die Wildbienen.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "3 In Deutschland leben fast 600 Wildbienenarten.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "4 Etwa die Hälfte der heimischen Wildbienenarten ist bedroht.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "5 Die meisten Wildbienen leben allein, nicht in einem großen Volk.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "6 Viele Wildbienenarten bauen ihre Nester in der Erde.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "7 Wildbienen fehlen Flächen mit Blüten. Pflanzenschutzmittel schaden ihnen.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "8 Honigbienen machen aus Nektar Honig als Vorrat für den Winter.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "9 Auch Hummeln, Schwebfliegen, Schmetterlinge und manche Käfer bestäuben Blüten.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "10 Rund 80 von 100 Pflanzenarten, die uns Essen liefern, brauchen Insekten zum Bestäuben.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Rollenkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Imkerin: Ich halte Bienenvölker und verkaufe Honig. Ich finde: Wer Honig kauft, hilft den Bienen.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Wildbienenschützerin: Ich sorge mich um die Bienen, die allein leben. Ich frage: Wo sollen sie wohnen und was sollen sie fressen?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Hausmeister: Ich mag einen ordentlichen, kurzen Rasen. Ich frage: Wer soll das alles pflegen?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Kind mit Stichangst: Ich habe Angst vor Stichen. Ich frage: Ist es auf dem Schulhof dann noch sicher?",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Maßnahmen zum Auswählen",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "basis",
+    "saetze": 3,
+    "liste": [
+     {
+      "v": "eine Ecke mit heimischen Blumen ansäen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "eine offene Sandstelle nicht zutreten und frei lassen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Totholz liegen lassen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "einen Teil des Rasens seltener mähen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "ein Nisthilfe-Holz mit glatten Löchern aufhängen",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Lösungshilfe für die Lehrkraft",
+    "art": "text",
+    "text": "Die Behauptung hält der Prüfung nicht stand. Gekaufter Honig stützt die Imkerei mit Honigbienen. Deren Völker sind weltweit nicht weniger geworden (Karte 1). Bedroht sind vor allem Wildbienen (Karte 2 und 4). Sie brauchen Nistplätze in der Erde (Karte 6) und Blüten (Karte 7). Honig kaufen schafft weder das eine noch das andere.\nFair bleibt: Die Imkerin liegt richtig, dass auch Honigbienen bestäuben. Honig zu kaufen ist nicht falsch.\nOffene Fragen (Beispiele): Welche Wildbienen leben bei uns? Welche Blumen blühen auf unserem Schulhof? Hilft unsere Maßnahme wirklich?"
+   },
+   {
+    "id": "k5",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Behauptung: „Kauft mehr Honig, rettet die Bienen!“\nstimmt                 stimmt nicht (Linie mit Punkten vorher und nachher)\nBelege: Wer ist bedroht? Was fehlt?\nWildbienen brauchen: Nistplätze  +  Blüten  +  weniger Gift"
+   }
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Faktencheck und Antrag",
+   "s": {
+    "titel": "Faktencheck und Antrag",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "typ": "aufgabe",
+     "anw": "Stimmt „Kauft mehr Honig, rettet die Bienen!“? Begründe mit zwei Belegkarten. Nenne ihre Nummern.",
+     "loesung": "Eher nicht. Bedroht sind vor allem die Wildbienen (Karte 2). Ihnen fehlen Blüten (Karte 7). Honig kaufen schafft keine Blüten.",
+     "z": 3
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Geländegang: Zeichne den Schulhof. Markiere offenen Sand (S), Blüten (B) und Totholz (T).",
+     "loesung": "Eigene Skizze mit Zeichen.",
+     "z": 0
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       ""
+      ]
+     ],
+     "zl": 1,
+     "sp": 1,
+     "kopf": false,
+     "zh": 40
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Unser Antrag an die Schulleitung: Wir wünschen uns zwei Maßnahmen für Wildbienen, weil …",
+     "loesung": "Zum Beispiel: eine Blumenecke am Zaun, weil Blüten fehlen. Die Sandstelle frei lassen, weil viele Wildbienen in der Erde nisten.",
+     "z": 5
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Welche Frage können die Karten nicht beantworten? Schreibe eine Forscherfrage.",
+     "loesung": "Zum Beispiel: Welche Wildbienen leben auf unserem Schulhof?",
+     "z": 2,
+     "niveau": 3
+    }
+   ]
+  }
+ ]
+}

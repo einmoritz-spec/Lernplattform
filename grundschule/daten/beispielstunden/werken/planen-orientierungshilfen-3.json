@@ -1,0 +1,598 @@
+{
+ "thema": "werken/planen-orientierungshilfen",
+ "titel": "Nur einmal in den Materialladen für unseren Fangbecher",
+ "kurz": "Am fertigen Fangbecher lesen die Kinder ab, was sie brauchen, schreiben einen Packzettel und bauen nach dem Original.",
+ "klasse": "2",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Am Original ablesen, welches Material und Werkzeug ein Werkstück braucht, und es danach herstellen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-we-2",
+    "t": "Orientierungshilfen (Original, Methodische Reihe – auch digital, Piktogramme, technische Skizze) bei der Arbeitsausführung nutzen"
+   }
+  },
+  "kinderziel": "Heute finde ich am fertigen Becher heraus, was ich zum Bauen brauche.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am fertigen Fangbecher",
+     "mass": "genau",
+     "inhalt": "Material, Anzahl und Werkzeug",
+     "op": "ermitteln"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "daw": "erkunden",
+    "diff": {
+     "an": true,
+     "basis": "mit Bildern und Anzahlen auf dem Packzettel",
+     "erw": "getrennt nach Material und Werkzeug und mit der Schnurlänge"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "im Materialladen mit dem eigenen Packzettel",
+     "mass": "deutlich und vollständig",
+     "inhalt": "die benötigten Sachen",
+     "op": "nennen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "I",
+    "daw": "planen",
+    "diff": {
+     "an": true,
+     "basis": "durch Vorlesen der Bildwörter mit Anzahl",
+     "erw": "durch Vorlesen und Erklären, wozu jede Sache dient"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach dem Original",
+     "mass": "Schritt für Schritt",
+     "inhalt": "einen Fangbecher",
+     "op": "herstellen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "daw": "ausfuehren",
+    "diff": {
+     "an": true,
+     "basis": "mit Hilfe des Nachbarkindes beim Knoten",
+     "erw": "selbstständig und mit zwei festen Knoten"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach dem Bauen",
+     "mass": "mit einem Beispiel",
+     "inhalt": "den Nutzen des Originals beim Planen",
+     "op": "erklären"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "daw": "praesentieren",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satz „Am Original sehe ich …“",
+     "erw": "mit dem Grund, warum manches am Original schwer zu sehen ist"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Nur einmal in den Laden",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Spielt mit dem Fangbecher: Perle schwingen und im Becher fangen.\nSagt: „So einen baut ihr heute. Aber ihr dürft nur einmal in den Materialladen.“\nFragt: „Was passiert, wenn ihr etwas vergesst?“\nFragt: „Wie findet ihr heraus, was ihr braucht?“",
+    "kinder": "Probieren mit den Augen zu fangen und zählen mit.\nSagen: „Dann kann ich nicht fertig bauen.“\nSchlagen vor: „Genau anschauen.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Fangbecher"
+     }
+    ],
+    "kommentar": "Die Regel macht das genaue Hinsehen nötig."
+   },
+   {
+    "phase": "Das Original untersuchen und den Packzettel schreiben",
+    "min": 18,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Stellt auf jeden der sechs Tische einen Fangbecher als Original.\nSagt: „Ihr dürft anfassen und umdrehen, aber nicht auseinandernehmen.“\nFragt beim Herumgehen: „Was hält die Perle? Wie kam das Loch in den Becher? Womit ist die Schnur so kurz abgeschnitten?“\nLässt am Ende jedes Paar die Zettel vergleichen.",
+    "kinder": "Drehen den Becher, finden das Loch und den Knoten im Innern.\nFüllen jedes Kind seinen Zettel aus.\nVergleichen: „Du hast eine Unterlage, ich nicht.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "6 Originale"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     }
+    ],
+    "kommentar": "Unter dem Becher versteckt sich der Knoten, in der Perle das zweite Loch. So lohnt sich das Umdrehen.",
+    "auftrag": [
+     "18 Minuten",
+     "Schau das Original an und fülle deinen Packzettel aus.",
+     "Zu zweit, jedes Kind schreibt",
+     "Original, Bilder",
+     "Fertig, wenn jede Sache eine Anzahl hat oder durchgestrichen ist.",
+     "Vergleich mit dem Partnerkind",
+     "Packzettel"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Packzettel mit Bildern: Anzahl eintragen, Unnötiges durchstreichen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Packzettel für Profis: Material und Werkzeug selbst aufschreiben und die Schnur messen."
+     }
+    ]
+   },
+   {
+    "phase": "Im Materialladen",
+    "min": 14,
+    "soz": [
+     "ga"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Rollenspiel",
+     "Vormachen"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Macht mit einem Kind den Einkauf vor: vorlesen, herausgeben, nachzählen.\nSagt: „Der Laden gibt nur, was auf dem Zettel steht, auch wenn etwas fehlt oder unnötig ist.“\nStartet vier Läden. Erste Runde: je zwei Ladenkinder, vier Kunden. Zweite Runde: die Ladenkinder kaufen ein.",
+    "kinder": "Lesen ihren Zettel laut vor.\nDas Ladenkind zählt genau das Verlangte aufs Tablett.\nWer eingekauft hat, beginnt am Platz zu bauen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "4 Läden mit Sachen, 24 Tabletts"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Ladenschilder"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Sprechkarte Laden"
+     }
+    ],
+    "kommentar": "Lücken im Zettel werden erst beim Bauen spürbar. So lernen die Kinder ohne Belehrung.",
+    "auftrag": [
+     "14 Minuten",
+     "Lies deinen Packzettel im Laden vor.",
+     "Kundschaft und Ladenkinder",
+     "Sprechkarte",
+     "Fertig, wenn dein Tablett gepackt ist.",
+     "Ladenkind zählt nach",
+     "Einkauf"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Liest die Bildwörter und die Anzahl vor."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Sagt zu jeder Sache, wozu sie gebraucht wird, und ist in der ersten Runde Ladenkind."
+     }
+    ]
+   },
+   {
+    "phase": "Den Fangbecher bauen",
+    "min": 24,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Selbstkontrolle"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Zeigt die Prickelregel: Becher umgedreht auf die Unterlage, Hand seitlich am Becher, von oben stechen.\nSteht beim Prickeln dabei und lässt Original neben dem Kind stehen.\nWer etwas vergessen hat, schreibt es zuerst in anderer Farbe auf den Zettel und geht dann in den Laden.\nImpuls: „Schau, wie der Knoten beim Original aussieht.“",
+    "kinder": "Stechen das Loch, fädeln die Schnur, knoten innen, fädeln die Perle auf und knoten.\nVergleichen mit dem Original.\nKaufen Vergessenes nach.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tabletts, Originale"
+     }
+    ],
+    "kommentar": "Das Original steht als Orientierungshilfe griffbereit. Es ersetzt die Erklärung Schritt für Schritt.",
+    "auftrag": [
+     "24 Minuten",
+     "Baue deinen Fangbecher wie das Original.",
+     "Allein, das Partnerkind hält beim Knoten",
+     "Original, Lehrkraft beim Prickeln",
+     "Fertig, wenn die Perle beim Schütteln nicht abfällt.",
+     "Zugtest an der Perle",
+     "Fangbecher"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Bekommt beim zweiten Knoten Hilfe und zieht ihn gemeinsam fest."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Knotet selbst, hilft einem anderen Kind nur durch Zeigen am Original."
+     }
+    ]
+   },
+   {
+    "phase": "Ausprobieren und vergleichen: Was wurde vergessen?",
+    "min": 16,
+    "soz": [
+     "kl",
+     "ga"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Lernspiel",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Lässt 3 Minuten spielen: „Wie oft fängst du bei 10 Versuchen?“\nLegt die Zettel mit Nachkäufen in die Mitte und macht Striche an der Tafel.\nFragt: „Was wurde am häufigsten vergessen? Woran hätte man es am Original sehen können?“",
+    "kinder": "Spielen und zählen ihre Fänge.\nNennen: „Die Unterlage“, „Die Nadel sieht man nicht, nur das Loch.“\nZeigen die Stelle am Original.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel, Originale, Fangbecher"
+     }
+    ],
+    "kommentar": "Nicht jede Sache ist im Ergebnis sichtbar. Werkzeug verrät sich nur durch seine Spuren."
+   },
+   {
+    "phase": "Reflexion: Was verrät das Original?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Smileys"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Fragt: „Du willst eine Kette aus Perlen nachbauen. Was schaust du am Original an?“\nLässt die Kinder auf einem Zettel ein Gesicht malen: „Mein Zettel war vollständig.“",
+    "kinder": "Sagen: „Wie viele Perlen, welche Schnur.“\nMalen ihr Gesicht.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "kleine Zettel"
+     }
+    ],
+    "kommentar": "Die neue Aufgabe zeigt, ob das Vorgehen übertragen wird."
+   }
+  ],
+  "material": "Je Kind (24 und 2 Reserve): 1 Pappbecher, 1 Holzperle mit Loch, 1 Schnur 40 cm, 1 Tablett oder Deckel\nLäden (4): zusammen die Becher, Perlen und Schnüre, 24 Prickelnadeln, 24 Filzunterlagen, 24 Scheren, je ein paar Klebestifte, Pinsel und Buntpapier\nOriginale: 6 fertige Fangbecher und 1 zum Vorspielen\nJe Kind: ein Packzettel (Bilder oder Profi), 1 Lineal für Profis",
+  "notizen": "Didaktischer Schwerpunkt\n– Das Original zeigt Teile und Anzahlen direkt. Werkzeug erschließt man aus den Spuren: Loch, abgeschnittene Enden.\n– Eine Schrittfolge wird nicht geordnet, sie kommt nur beim Bauen vor.\nErwartete Lösung\n– Material: 1 Becher, 1 Perle, 1 Schnur. Werkzeug und Hilfsmittel: Prickelnadel, Unterlage, Schere. Kein Kleber, kein Pinsel, kein Papier.\nDifferenzierung\n– Basis: Bilder, Anzahl, Durchstreichen, Hilfe beim Knoten.\n– Erweitert: selbst schreiben, Werkzeug trennen, Schnur messen, Ladenkind.\nSicherheit\n– Prickelnadel nur an der Station mit Unterlage, die Hand nie unter der Nadel. Nadel nicht herumtragen, zurück in den Laden.\n– Die Schnur nicht um Hals oder Finger wickeln.\nWenn die Zeit knapp wird\n– Löcher vorstechen, dann entfällt Prickelnadel als Bauschritt, bleibt aber auf dem Zettel besprochen.",
+  "sachanalyse": "Orientierungshilfen\n– In der Schuleingangsphase nutzen Kinder beim Arbeiten Hilfen wie Original, Methodische Reihe, Piktogramme und technische Skizze [[lpwe26 11]]\n– Ausgehend vom Zweck wählen Kinder das passende Material aus und legen Werkzeuge und Hilfsmittel fest [[lpwe26 11]]\nPlanen beim Fertigen\n– Zur Vorbereitung gehört in Klasse 1/2, den Arbeitsplatz einzurichten und Werkzeuge bereitzulegen [[swk 7, 11]]\n– Eine Fertigung beginnt mit einem Bezug zur Lebenswelt, dem Benennen des Objekts und dem Besprechen der Aufgabe [[swk 37]]\n– Am Schluss wird das Werkstück getestet und nach vorher festgelegten Merkmalen besprochen [[swk 37]]\n– Wer sofort losbaut, übergeht das Prüfen und Messen des Materials vor dem Fertigen [[swk 22]]",
+  "lernvoraussetzungen": "Die Kinder kennen Becher, Perle, Schere und Klebestift, lesen kurze Wörter und zählen sicher. Ein Überhandknoten wurde geübt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Gegenstände genau ansehen und beschreiben",
+     "kb": "sach",
+     "tz": [
+      1,
+      4
+     ]
+    },
+    {
+     "t": "einen Überhandknoten binden",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "in einem Rollenspiel deutlich sprechen",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Man braucht nur, was man am fertigen Ding sieht."
+    },
+    {
+     "t": "Je mehr man einkauft, desto besser."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Bildzettel mit Kästchen für Anzahlen",
+     "art": "diff"
+    },
+    {
+     "t": "Profizettel mit Messaufgabe",
+     "art": "diff"
+    },
+    {
+     "t": "Material, Werkzeug, Hilfsmittel, Original an die Tafel",
+     "art": "sprache"
+    },
+    {
+     "t": "Vier Läden vor der Stunde bestücken",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können am fertigen Fangbecher genau Material, Anzahl und Werkzeug ermitteln.",
+   "Die Schülerinnen und Schüler können im Materialladen mit dem eigenen Packzettel deutlich und vollständig die benötigten Sachen nennen.",
+   "Die Schülerinnen und Schüler können nach dem Original Schritt für Schritt einen Fangbecher herstellen.",
+   "Die Schülerinnen und Schüler können nach dem Bauen mit einem Beispiel den Nutzen des Originals beim Planen erklären."
+  ],
+  "vorher": [
+   {
+    "t": "Einen Fangbecher selbst bauen und prüfen, ob die Knoten durch das Loch und durch die Perle rutschen",
+    "tage": 3
+   },
+   {
+    "t": "6 Originale und 1 Vorführbecher herstellen",
+    "tage": 2
+   },
+   {
+    "t": "Schnüre auf 40 cm schneiden und beide Enden fest mit Klebefilm umwickeln",
+    "tage": 1
+   },
+   {
+    "t": "Karten drucken und Packzettel kopieren",
+    "tage": 1
+   },
+   {
+    "t": "Vier Läden aufbauen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Ladenschilder",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Laden 1",
+      "r": "",
+      "bild": "zeichen:holen"
+     },
+     {
+      "v": "Laden 2",
+      "r": "",
+      "bild": "zeichen:holen"
+     },
+     {
+      "v": "Laden 3",
+      "r": "",
+      "bild": "zeichen:holen"
+     },
+     {
+      "v": "Laden 4",
+      "r": "",
+      "bild": "zeichen:holen"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Sprechkarte Laden",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 4,
+    "liste": [
+     {
+      "v": "Kundschaft: „Ich brauche … Stück …“",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ladenkind: „Hier sind … Stück. Noch etwas?“",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   }
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Packzettel mit Bildern",
+   "s": {
+    "titel": "Mein Packzettel",
+    "groesse": 14,
+    "lin": "3"
+   },
+   "bs": [
+    {
+     "typ": "aufgabe",
+     "anw": "Schau den Fangbecher an. Schreibe die Anzahl ins Kästchen. Streiche durch, was du nicht brauchst.",
+     "z": 0,
+     "loesung": "Becher 1, Perle 1, Schnur 1, Schere 1, Prickelnadel 1, Unterlage 1. Durchgestrichen: Klebestift, Pinsel, Buntpapier.",
+     "id": "b1b1"
+    },
+    {
+     "typ": "bild",
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgNjAwIDYwMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDAsMCkiPjxyZWN0IHg9IjYiIHk9IjYiIHdpZHRoPSIxODgiIGhlaWdodD0iMTg4IiByeD0iMTAiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzk5OSIgc3Ryb2tlLXdpZHRoPSIyIi8+PGcgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjMiPjxwYXRoIGQ9Ik03MCAzMCBMMTMwIDMwIEwxMTggMTEwIEw4MiAxMTAgWiIvPjwvZz48dGV4dCB4PSIxMDAiIHk9IjE0OCIgZm9udC1zaXplPSIyMiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+QmVjaGVyPC90ZXh0Pjx0ZXh0IHg9IjMwIiB5PSIxODAiIGZvbnQtc2l6ZT0iMjAiPkFuemFobDo8L3RleHQ+PHJlY3QgeD0iMTEyIiB5PSIxNTgiIHdpZHRoPSI0OCIgaGVpZ2h0PSIzMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjIiLz48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjAwLDApIj48cmVjdCB4PSI2IiB5PSI2IiB3aWR0aD0iMTg4IiBoZWlnaHQ9IjE4OCIgcng9IjEwIiBmaWxsPSIjZmZmIiBzdHJva2U9IiM5OTkiIHN0cm9rZS13aWR0aD0iMiIvPjxnIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzAwMCIgc3Ryb2tlLXdpZHRoPSIzIj48Y2lyY2xlIGN4PSIxMDAiIGN5PSI3MCIgcj0iMzAiLz48Y2lyY2xlIGN4PSIxMDAiIGN5PSI3MCIgcj0iNyIvPjwvZz48dGV4dCB4PSIxMDAiIHk9IjE0OCIgZm9udC1zaXplPSIyMiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+UGVybGU8L3RleHQ+PHRleHQgeD0iMzAiIHk9IjE4MCIgZm9udC1zaXplPSIyMCI+QW56YWhsOjwvdGV4dD48cmVjdCB4PSIxMTIiIHk9IjE1OCIgd2lkdGg9IjQ4IiBoZWlnaHQ9IjMwIiBmaWxsPSJub25lIiBzdHJva2U9IiMwMDAiIHN0cm9rZS13aWR0aD0iMiIvPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg0MDAsMCkiPjxyZWN0IHg9IjYiIHk9IjYiIHdpZHRoPSIxODgiIGhlaWdodD0iMTg4IiByeD0iMTAiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzk5OSIgc3Ryb2tlLXdpZHRoPSIyIi8+PGcgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjMiPjxwYXRoIGQ9Ik00MCA5MCBDNjAgMjAgOTAgMTMwIDExMCA2MCBTMTUwIDQwIDE2MCA4MCIgLz48L2c+PHRleHQgeD0iMTAwIiB5PSIxNDgiIGZvbnQtc2l6ZT0iMjIiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlNjaG51cjwvdGV4dD48dGV4dCB4PSIzMCIgeT0iMTgwIiBmb250LXNpemU9IjIwIj5BbnphaGw6PC90ZXh0PjxyZWN0IHg9IjExMiIgeT0iMTU4IiB3aWR0aD0iNDgiIGhlaWdodD0iMzAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzAwMCIgc3Ryb2tlLXdpZHRoPSIyIi8+PC9nPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDAsMjAwKSI+PHJlY3QgeD0iNiIgeT0iNiIgd2lkdGg9IjE4OCIgaGVpZ2h0PSIxODgiIHJ4PSIxMCIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjOTk5IiBzdHJva2Utd2lkdGg9IjIiLz48ZyBmaWxsPSJub25lIiBzdHJva2U9IiMwMDAiIHN0cm9rZS13aWR0aD0iMyI+PGNpcmNsZSBjeD0iNjUiIGN5PSI1MCIgcj0iMTQiLz48Y2lyY2xlIGN4PSI2NSIgY3k9Ijk1IiByPSIxNCIvPjxwYXRoIGQ9Ik03NyA1NyBMMTYwIDkyIE03NyA4OCBMMTYwIDUzIi8+PC9nPjx0ZXh0IHg9IjEwMCIgeT0iMTQ4IiBmb250LXNpemU9IjIyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5TY2hlcmU8L3RleHQ+PHRleHQgeD0iMzAiIHk9IjE4MCIgZm9udC1zaXplPSIyMCI+QW56YWhsOjwvdGV4dD48cmVjdCB4PSIxMTIiIHk9IjE1OCIgd2lkdGg9IjQ4IiBoZWlnaHQ9IjMwIiBmaWxsPSJub25lIiBzdHJva2U9IiMwMDAiIHN0cm9rZS13aWR0aD0iMiIvPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgyMDAsMjAwKSI+PHJlY3QgeD0iNiIgeT0iNiIgd2lkdGg9IjE4OCIgaGVpZ2h0PSIxODgiIHJ4PSIxMCIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjOTk5IiBzdHJva2Utd2lkdGg9IjIiLz48ZyBmaWxsPSJub25lIiBzdHJva2U9IiMwMDAiIHN0cm9rZS13aWR0aD0iMyI+PHJlY3QgeD0iNDUiIHk9IjU4IiB3aWR0aD0iNTUiIGhlaWdodD0iMjQiIHJ4PSIxMCIvPjxwYXRoIGQ9Ik0xMDAgNzAgTDE2NSA3MCIvPjwvZz48dGV4dCB4PSIxMDAiIHk9IjE0OCIgZm9udC1zaXplPSIyMiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+UHJpY2tlbG5hZGVsPC90ZXh0Pjx0ZXh0IHg9IjMwIiB5PSIxODAiIGZvbnQtc2l6ZT0iMjAiPkFuemFobDo8L3RleHQ+PHJlY3QgeD0iMTEyIiB5PSIxNTgiIHdpZHRoPSI0OCIgaGVpZ2h0PSIzMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjIiLz48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNDAwLDIwMCkiPjxyZWN0IHg9IjYiIHk9IjYiIHdpZHRoPSIxODgiIGhlaWdodD0iMTg4IiByeD0iMTAiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzk5OSIgc3Ryb2tlLXdpZHRoPSIyIi8+PGcgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjMiPjxwYXRoIGQ9Ik01MCA0NSBMMTcwIDQ1IEwxNDUgMTA1IEwyNSAxMDUgWiIvPjxwYXRoIGQ9Ik0yNSAxMDUgTDI1IDExNSBMMTQ1IDExNSBMMTcwIDU1Ii8+PC9nPjx0ZXh0IHg9IjEwMCIgeT0iMTQ4IiBmb250LXNpemU9IjIyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5VbnRlcmxhZ2U8L3RleHQ+PHRleHQgeD0iMzAiIHk9IjE4MCIgZm9udC1zaXplPSIyMCI+QW56YWhsOjwvdGV4dD48cmVjdCB4PSIxMTIiIHk9IjE1OCIgd2lkdGg9IjQ4IiBoZWlnaHQ9IjMwIiBmaWxsPSJub25lIiBzdHJva2U9IiMwMDAiIHN0cm9rZS13aWR0aD0iMiIvPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgwLDQwMCkiPjxyZWN0IHg9IjYiIHk9IjYiIHdpZHRoPSIxODgiIGhlaWdodD0iMTg4IiByeD0iMTAiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzk5OSIgc3Ryb2tlLXdpZHRoPSIyIi8+PGcgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjMiPjxyZWN0IHg9Ijc1IiB5PSI0NSIgd2lkdGg9IjUwIiBoZWlnaHQ9IjY4IiByeD0iNiIvPjxyZWN0IHg9IjgwIiB5PSIyNSIgd2lkdGg9IjQwIiBoZWlnaHQ9IjIwIi8+PC9nPjx0ZXh0IHg9IjEwMCIgeT0iMTQ4IiBmb250LXNpemU9IjIyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5LbGViZXN0aWZ0PC90ZXh0Pjx0ZXh0IHg9IjMwIiB5PSIxODAiIGZvbnQtc2l6ZT0iMjAiPkFuemFobDo8L3RleHQ+PHJlY3QgeD0iMTEyIiB5PSIxNTgiIHdpZHRoPSI0OCIgaGVpZ2h0PSIzMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjIiLz48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjAwLDQwMCkiPjxyZWN0IHg9IjYiIHk9IjYiIHdpZHRoPSIxODgiIGhlaWdodD0iMTg4IiByeD0iMTAiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzk5OSIgc3Ryb2tlLXdpZHRoPSIyIi8+PGcgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjMiPjxwYXRoIGQ9Ik00MCAxMDUgTDEyMCA1NSIvPjxwYXRoIGQ9Ik0xMTggNjIgTDExMiA1MCBMMTUwIDI1IEwxNTggNDAgWiIvPjwvZz48dGV4dCB4PSIxMDAiIHk9IjE0OCIgZm9udC1zaXplPSIyMiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+UGluc2VsPC90ZXh0Pjx0ZXh0IHg9IjMwIiB5PSIxODAiIGZvbnQtc2l6ZT0iMjAiPkFuemFobDo8L3RleHQ+PHJlY3QgeD0iMTEyIiB5PSIxNTgiIHdpZHRoPSI0OCIgaGVpZ2h0PSIzMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjIiLz48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNDAwLDQwMCkiPjxyZWN0IHg9IjYiIHk9IjYiIHdpZHRoPSIxODgiIGhlaWdodD0iMTg4IiByeD0iMTAiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzk5OSIgc3Ryb2tlLXdpZHRoPSIyIi8+PGcgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjMiPjxyZWN0IHg9IjYwIiB5PSIyOCIgd2lkdGg9IjcwIiBoZWlnaHQ9Ijg1Ii8+PHJlY3QgeD0iNzUiIHk9IjQwIiB3aWR0aD0iNzAiIGhlaWdodD0iODUiLz48L2c+PHRleHQgeD0iMTAwIiB5PSIxNDgiIGZvbnQtc2l6ZT0iMjIiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkJ1bnRwYXBpZXI8L3RleHQ+PHRleHQgeD0iMzAiIHk9IjE4MCIgZm9udC1zaXplPSIyMCI+QW56YWhsOjwvdGV4dD48cmVjdCB4PSIxMTIiIHk9IjE1OCIgd2lkdGg9IjQ4IiBoZWlnaHQ9IjMwIiBmaWxsPSJub25lIiBzdHJva2U9IiMwMDAiIHN0cm9rZS13aWR0aD0iMiIvPjwvZz48L3N2Zz4=",
+     "ratio": 1,
+     "breite": 82,
+     "unter": "",
+     "id": "b1b2"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Das habe ich nachgekauft:",
+     "z": 1,
+     "loesung": "",
+     "id": "b1b3"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Packzettel für Profis",
+   "s": {
+    "titel": "Mein Packzettel",
+    "groesse": 14,
+    "lin": "3"
+   },
+   "bs": [
+    {
+     "typ": "aufgabe",
+     "anw": "Schau den Fangbecher genau an. Was steckt darin? Das ist Material.",
+     "z": 0,
+     "loesung": "",
+     "id": "b2b1"
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Material",
+       "Wie viele?"
+      ],
+      [
+       "[Becher]",
+       "[1]"
+      ],
+      [
+       "[Perle]",
+       "[1]"
+      ],
+      [
+       "[Schnur]",
+       "[1]"
+      ]
+     ],
+     "zl": 4,
+     "sp": 2,
+     "kopf": true,
+     "zh": 9,
+     "id": "b2b2"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Womit hat man gebaut? Das ist Werkzeug und Hilfsmittel.",
+     "z": 0,
+     "loesung": "",
+     "id": "b2b3"
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Werkzeug und Hilfsmittel",
+       "Wie viele?"
+      ],
+      [
+       "[Schere]",
+       "[1]"
+      ],
+      [
+       "[Prickelnadel]",
+       "[1]"
+      ],
+      [
+       "[Unterlage]",
+       "[1]"
+      ]
+     ],
+     "zl": 4,
+     "sp": 2,
+     "kopf": true,
+     "zh": 9,
+     "id": "b2b4"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Miss die Schnur vom Becherboden bis zur Perle.",
+     "z": 1,
+     "loesung": "Ungefähr 34 cm, je nach Original.",
+     "id": "b2b5"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Die Schnur im Laden ist 40 cm lang. Warum ist sie länger?",
+     "z": 2,
+     "loesung": "Die beiden Knoten brauchen auch Schnur.",
+     "id": "b2b6"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Das habe ich nachgekauft:",
+     "z": 1,
+     "loesung": "",
+     "id": "b2b7"
+    }
+   ]
+  }
+ ]
+}

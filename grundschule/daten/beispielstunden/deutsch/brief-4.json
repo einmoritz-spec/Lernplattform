@@ -1,0 +1,784 @@
+{
+ "thema": "deutsch/brief",
+ "titel": "Um drei am Baum? An welchem? Einladungen im Praxistest",
+ "kurz": "Testgäste handeln genau nach der Einladung. So finden die Kinder heraus, welche Angaben fehlen, und schreiben eine Einladung, die ankommt.",
+ "klasse": "2",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Eine Einladung unter Anleitung verständlich und adressatengerecht verfassen und auf Verständlichkeit prüfen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Schreiben",
+   "quelle": {
+    "id": "th26-d-10",
+    "t": "auf Verständlichkeit prüfen"
+   }
+  },
+  "grobziel2": "Über eigene Texte und deren Wirkung sprechen und Rückmeldungen zur Überarbeitung nutzen",
+  "grobMeta2": {
+   "th": [
+    "sach",
+    "sozial"
+   ],
+   "kb": "Sprechen",
+   "quelle": {
+    "id": "th26-d-10",
+    "t": "über ihre Texte und deren Wirkung sprechen"
+   }
+  },
+  "kinderziel": "Heute schreibe ich eine Einladung, bei der niemand nachfragen muss.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an der Einladung „Komm am Freitag zum Baum!“",
+     "mass": "vollständig",
+     "inhalt": "die fehlenden Angaben",
+     "op": "nennen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "kb": "Lesen",
+    "diff": {
+     "an": true,
+     "basis": "mit den fünf Bildzeichen an der Tafel als Hilfe",
+     "erw": "mit einer Erklärung, welches Missverständnis jede Lücke auslöst"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit den Orts- und Gegenstandskarten",
+     "mass": "so genau, dass das andere Paar nicht raten muss,",
+     "inhalt": "eine Probeeinladung",
+     "op": "schreiben"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "kb": "Schreiben",
+    "diff": {
+     "an": true,
+     "basis": "mit fünf Satzanfängen",
+     "erw": "in eigenen Sätzen und mit einer Bitte um Antwort"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Testen der fremden Einladung",
+     "mass": "genau nach dem Text",
+     "inhalt": "jede Stelle zum Raten",
+     "op": "zurückmelden"
+    },
+    "th": [
+     "sozial",
+     "methode"
+    ],
+    "ab": "II",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satz „Hier musste ich raten: …“",
+     "erw": "mit einem Vorschlag, wie man die Stelle genauer schreibt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "auf dem Einladungsblatt",
+     "mass": "mit Anrede, fünf Angaben und Gruß",
+     "inhalt": "eine Einladung an ein Kind der Partnerklasse",
+     "op": "verfassen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "kb": "Schreiben",
+    "diff": {
+     "an": true,
+     "basis": "mit den Satzanfängen auf dem Blatt",
+     "erw": "mit einer Bitte um Antwort und einer Absagekarte"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Komm am Freitag zum Baum!",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Rollenspiel",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Liest eine große Einladungskarte als Gastgeberin vor: „Komm am Freitag zum Baum!“\nHolt drei Gäste nach vorn und gibt ihnen Rollenkarten, die nur sie lesen.\nSpielt die Gastgeberin und wundert sich: „Aber ich meinte doch um drei Uhr an der Kastanie!“\nFragt die Klasse: „Wer hat etwas falsch gemacht?“",
+    "kinder": "Drei Kinder kommen nacheinander herein: Eines steht um 10 Uhr an der Eiche und hat einen Ball, eines um 3 Uhr am Apfelbaum mit Kuchen, eines am Abend mit Schlafsack an der Tanne.\nDie anderen lachen und merken: Keiner hat sich geirrt, die Karte sagt zu wenig.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Große Einladungskarte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Rollenkarten für die Gäste"
+     },
+     {
+      "typ": "frei",
+      "name": "Ball, Kuchenattrappe (Schachtel), Decke als Schlafsack"
+     }
+    ],
+    "kommentar": "Die Fehler der Gäste sind logisch. So liegt die Ursache sichtbar im Text und nicht bei den Gästen.",
+    "kommentarAp": "Das Spiel ist komisch und niemand wird bloßgestellt, weil die Rollen vorgegeben sind."
+   },
+   {
+    "phase": "Was wollten die Gäste wissen?",
+    "min": 8,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Think-Pair-Share",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Sagt: „Flüstert mit dem Nachbarkind: Welche Frage hätte jeder Gast stellen müssen?“\nSammelt die Fragen und hängt zu jeder eine Bildkarte an die Tafel.\nOrdnet gemeinsam zu: Was ist los? An welchem Tag? Um wie viel Uhr? Wo genau? Was bringe ich mit?",
+    "kinder": "Flüstern und nennen Fragen: „Wann?“, „Welcher Baum?“, „Was spielen wir?“, „Soll ich etwas mitbringen?“\nLegen die Fragen zu den fünf Karten: Anlass, Tag, Uhrzeit, Treffpunkt, Mitbringen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Die fünf Angaben für die Tafel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k7",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Aus den Fehlern werden die fünf Prüffragen. Sie bleiben bis zum Ende an der Tafel hängen.",
+    "kommentarAp": "Alle haben zu zweit etwas zu sagen, bevor vorn gesammelt wird."
+   },
+   {
+    "phase": "Probeeinladung zum Geheimtreffen",
+    "min": 18,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Schreiben"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Zeigt das Material: Jedes Paar wählt geheim je eine Ortskarte und eine Gegenstandskarte, einen Tag und eine Uhrzeit auf der Spieluhr und ein Anlasswort.\nSagt: „Schreibt so, dass das andere Paar nicht einmal nachfragen muss. Verdeckt eure Karten danach.“\nGeht herum und fragt: „Gibt es im Raum noch eine Stelle, die auch Fenster heißen könnte?“",
+    "kinder": "Wählen die Karten, stellen die Spieluhr und schreiben die Probeeinladung.\nLegen die Karten verdeckt unter den Zettel.\nLesen noch einmal: „Haben wir alle fünf Angaben?“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "12 Spieluhren mit Zeigern, je Paar ein Schreibzettel A5"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Ortskarten und Gegenstandskarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Die fünf Angaben für die Tafel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Satzanfänge für die Probeeinladung"
+     }
+    ],
+    "kommentar": "Der Probetreff im Raum ist sofort prüfbar. Genauigkeit bekommt einen Sinn, weil gleich jemand danach handelt.",
+    "kommentarAp": "Das Geheimnis motiviert. Die Lehrkraft unterstützt Paare beim Schreiben, ohne Sätze vorzugeben.",
+    "auftrag": [
+     "18 Minuten",
+     "Schreibt eine Probeeinladung zu einem Treffen im Klassenraum.",
+     "Zu zweit, leise",
+     "Satzanfänge, fünf Angaben an der Tafel",
+     "Fertig, wenn alle fünf Angaben drinstehen.",
+     "Zeigt mit dem Finger auf jede Angabe.",
+     "Probeeinladung"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Schreibt mit den fünf Satzanfängen auf den Zettel. Legt die Satzanfang-Karten daneben und ergänzt jeden."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibt in eigenen Sätzen und bittet zum Schluss um eine Antwort bis zu einem Tag."
+     }
+    ]
+   },
+   {
+    "phase": "Testgäste unterwegs",
+    "min": 17,
+    "soz": [
+     "pa",
+     "ga"
+    ],
+    "ort": "im Schulhaus",
+    "methoden": [
+     "Erkunden",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Bildet aus je zwei Paaren eine Vierergruppe und lässt die Zettel tauschen.\nSagt: „Tut genau, was da steht. Nicht mehr und nicht weniger. Wo ihr raten müsst, macht einen Punkt.“\nSorgt für ruhiges Gehen, wartet, bis alle wieder an ihren Tischen sind, und lässt dann aufdecken.\nSagt: „Ergänzt eure Einladung an den Punkten.“",
+    "kinder": "Stellen die Spieluhr nach dem Text, gehen zum genannten Ort und holen den Gegenstand.\nSetzen Punkte an Stellen, die sie raten mussten.\nVergleichen mit den verdeckten Karten: „Ihr seid am falschen Fenster.“\nDie Schreiber ergänzen: „an dem Fenster neben dem Waschbecken“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Spieluhren, Gegenstände im Raum (6 Sorten je 2-mal)"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Wer nach Text handeln muss, liest jedes Wort. Die Schreiber sehen, was ihr Text auslöst, und überarbeiten an genau der Stelle.",
+    "kommentarAp": "Der Gang durch den Raum gibt Bewegung. Die Punkte sind eine Hilfe für die Schreiber und keine Bewertung.",
+    "auftrag": [
+     "17 Minuten",
+     "Macht genau, was die Einladung sagt, und markiert Stellen zum Raten.",
+     "Mit dem Partnerpaar",
+     "Spieluhr, die fünf Angaben",
+     "Fertig, wenn Ergänzungen eingetragen sind.",
+     "Vergleicht mit den verdeckten Karten.",
+     "Testgang"
+    ]
+   },
+   {
+    "phase": "Die echte Einladung entsteht",
+    "min": 27,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Zeigt an der Tafel die echten Angaben der Spielestunde und lässt jedem Kind ein Kind der Partnerklasse zulosen.\nWiederholt Anrede und Gruß: „Liebe Ela, … Viele Grüße“.\nTeilt das Blatt aus und sitzt bei den Kindern, die beim Schreiben Hilfe brauchen.\nLässt nach etwa 18 Minuten das Nachbarkind als Testgast lesen und fragen: „Wann, wo, was?“",
+    "kinder": "Schreiben Anrede, die fünf Angaben, einen Gruß und ihren Namen auf das Blatt.\nTauschen: Das Nachbarkind zeigt auf jede Angabe.\nErgänzen fehlende Angaben direkt im Text.\nSchnelle Kinder gestalten den Rand oder die Absagekarte.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Einladung (Erweitert)"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2",
+      "name": "Einladung mit Satzanfängen (Basis)"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Losschildchen mit Namen der Partnerklasse"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Die fünf Angaben für die Tafel"
+     }
+    ],
+    "kommentar": "Die fünf Fragen vom Anfang werden jetzt selbst angewandt. Der wirkliche Empfänger macht Genauigkeit und Höflichkeit nötig.",
+    "kommentarAp": "Basis und Erweitert schreiben dieselbe Art Text. Die Hilfe liegt im Blatt, nicht in einer anderen Aufgabe.",
+    "auftrag": [
+     "27 Minuten",
+     "Schreibe deine Einladung an ein Kind der Partnerklasse.",
+     "Erst allein, dann mit dem Nachbarkind",
+     "Fünf Angaben an der Tafel, Blatt mit Satzanfängen",
+     "Fertig, wenn Anrede, fünf Angaben, Gruß und Name da sind.",
+     "Das Nachbarkind findet alle Angaben.",
+     "Einladung"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Füllt Blatt 2 mit Satzanfängen aus, Anrede und Gruß stehen als Auswahl da."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibt auf Blatt 1 frei, fügt eine Bitte um Antwort bis zu einem Tag hinzu und entwirft auf der Rückseite die Absagekarte."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Hätte es nun geklappt?",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Blitzlicht"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Zeigt wieder die Karte „Komm am Freitag zum Baum!“ und fragt: „Macht sie besser. Wer sagt welche Angabe?“\nSchreibt die verbesserte Fassung an die Tafel.\nFragt: „Wo musstet ihr beim Testen raten?“\nBlitzlicht: „Beim Einladen achte ich jetzt auf …“\nSammelt die Einladungen für die Übergabe ein.",
+    "kinder": "Nennen je eine Angabe: „Zum Spielen“, „am Freitag“, „um 3 Uhr“, „unter der großen Kastanie“, „Bring einen Ball mit“.\nErzählen: „An die Tür? Wir haben zwei Türen.“\nSagen ihren Satz.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Große Einladungskarte"
+     },
+     {
+      "typ": "frei",
+      "name": "Kuvert oder Korb zum Einsammeln"
+     }
+    ],
+    "kommentar": "Die Ausgangskarte wird geheilt. Damit zeigt sich, was gelernt wurde, ohne eine neue Aufgabe.",
+    "kommentarAp": "Jeder Beitrag zählt, der Abschluss endet mit dem Gefühl: Unsere Einladung kommt an."
+   }
+  ],
+  "material": "Große Karte mit „Komm am Freitag zum Baum!“\nBall, Schachtel als Kuchen, Decke als Schlafsack\n12 Spieluhren mit beweglichen Zeigern\n24 Zettel A5\nIm Klassenraum je 2 Bücher, Stifte, Radiergummis, Lineale, Hefte und Scheren\nArbeitsblatt 1 für etwa 16 Kinder, Arbeitsblatt 2 für etwa 8 Kinder, dazu je eine Reserve\n1 Korb für die fertigen Einladungen",
+  "notizen": "Didaktischer Schwerpunkt\n– Kern: Eine Einladung muss so genau sein, dass niemand nachfragen muss.\n– Ton und Überzeugen stehen heute nicht im Mittelpunkt.\nOrganisation\n– Ortskarten nur für Orte wählen, die es im Raum wirklich gibt. Zwei Fenster oder zwei Türen sind erwünscht, weil sie die Genauigkeit herausfordern.\n– Ein Tag wird auf dem Zettel genannt, das Treffen wird sofort gespielt. Die Uhrzeit wird an der Spieluhr gezeigt.\nDifferenzierung\n– Basis: Satzanfänge, Blatt 2.\n– Erweitert: freie Sätze, Bitte um Antwort, Absagekarte.\nWas tun bei frühen Paaren\n– Zweite Probeeinladung mit neuen Karten schreiben und dem Partnerpaar geben.\nWenn die Zeit knapp wird\n– Den Testgang auf eine Richtung kürzen: Nur ein Paar testet, das andere beobachtet.",
+  "sachanalyse": "Was in eine Einladung gehört\n– Gäste müssen erfahren, wozu eingeladen wird, an welchem Tag, um wie viel Uhr, wo der Treffpunkt ist und was mitzubringen ist [[dpgrund]]\n– Wer einlädt, richtet Wortwahl und Inhalt nach Anlass und Leser [[kmkdp22 14]]\n– Mit einem Schlusssatz kann man um eine Antwort bitten [[krollg19 56]]\nAnrede und Gruß\n– Ein Kind aus der Partnerklasse bekommt eine vertraute Anrede wie „Liebe“ oder „Lieber“ und zum Schluss Grüße [[bbspr]]\n– Nach der Anrede folgt meist ein Komma, dann geht es klein weiter [[dudkom]]\n– Wählt man stattdessen ein Ausrufezeichen, beginnt man danach groß [[krollg19 56]]\n– Nach dem Gruß steht kein Satzzeichen [[wfgruss]]\n– Im Brief dürfen du und dein klein oder auch groß geschrieben werden [[idsanr]]",
+  "lernvoraussetzungen": "Die Kinder schreiben kurze Sätze und lesen volle Stunden auf der Uhr. Die Wochentage sind bekannt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "kurze Sätze schreiben",
+     "kb": "sach",
+     "tz": [
+      2,
+      4
+     ]
+    },
+    {
+     "t": "volle und halbe Stunden an der Uhr einstellen",
+     "kb": "sach",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "zu zweit nach Schritten arbeiten",
+     "kb": "selbst",
+     "tz": [
+      2,
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Manche Kinder meinen, der Gast wisse schon, welcher Baum gemeint ist."
+    },
+    {
+     "t": "Manche Kinder vergessen das Mitbringen oder den Tag, weil beides für sie selbstverständlich ist."
+    },
+    {
+     "t": "Manche Kinder setzen hinter den Gruß ein Komma."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Satzanfänge und Blatt 2 für Kinder, die noch langsam schreiben",
+     "art": "diff"
+    },
+    {
+     "t": "Bitte um Antwort und Absagekarte für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Wortfelder für Orte: neben, unter, vor, hinter",
+     "art": "sprache"
+    },
+    {
+     "t": "Orte im Raum vorher prüfen und Spieluhren bereitlegen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können an der Einladung „Komm am Freitag zum Baum!“ vollständig die fehlenden Angaben nennen.",
+   "Die Schülerinnen und Schüler können mit den Orts- und Gegenstandskarten so genau, dass das andere Paar nicht raten muss, eine Probeeinladung schreiben.",
+   "Die Schülerinnen und Schüler können beim Testen der fremden Einladung genau nach dem Text jede Stelle zum Raten zurückmelden.",
+   "Die Schülerinnen und Schüler können auf dem Einladungsblatt mit Anrede, fünf Angaben und Gruß eine Einladung an ein Kind der Partnerklasse verfassen."
+  ],
+  "vorher": [
+   {
+    "t": "Spielestunde mit Partnerklasse oder Familien absprechen: Tag, Uhrzeit, Raum und Mitbringsel",
+    "tage": 14
+   },
+   {
+    "t": "Namen der eingeladenen Kinder besorgen, je ein Name pro Kind der Klasse",
+    "tage": 7
+   },
+   {
+    "t": "12 Spieluhren ausleihen und Gegenstände für die Karten bereitstellen",
+    "tage": 2
+   },
+   {
+    "t": "Einladungs-, Rollen-, Orts- und Gegenstandskarten drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Die echten Angaben an die Tafel schreiben und verdecken",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Große Einladungskarte",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Komm am Freitag zum Baum!",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Rollenkarten für die Gäste",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Du kommst um 10 Uhr zur Eiche und bringst einen Ball mit.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Du kommst um 3 Uhr zum Apfelbaum und bringst einen Kuchen mit.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Du kommst am Abend zur Tanne und bringst deinen Schlafsack mit.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Die fünf Angaben für die Tafel",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Anlass: Was ist los?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Tag: An welchem Tag?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Uhrzeit: Um wie viel Uhr?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Treffpunkt: Wo genau?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Mitbringen: Was bringe ich mit?",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Ortskarten und Gegenstandskarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Ort: an der Tafel",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ort: an der Tür",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ort: am Fenster",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ort: am Waschbecken",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ort: am Bücherregal",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ort: am Teppich",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Bring: ein Buch",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Bring: einen Stift",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Bring: einen Radiergummi",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Bring: ein Lineal",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Bring: ein Heft",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Bring: eine Schere",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Anlass: Vorlesen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Anlass: Basteln",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Anlass: Rätseln",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Anlass: Malen",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k6",
+    "name": "Satzanfänge für die Probeeinladung",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "basis",
+    "saetze": 4,
+    "liste": [
+     {
+      "v": "Komm zum …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Wir treffen uns am …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "um … Uhr",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Der Treffpunkt ist …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Bring bitte … mit.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Losschildchen mit Namen der Partnerklasse",
+    "art": "text",
+    "text": "Auf kleine Zettel je einen Vornamen der eingeladenen Kinder schreiben und verdeckt ziehen lassen. Wer seinen eigenen Freund zieht, behält ihn."
+   },
+   {
+    "id": "k7",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Eine Einladung sagt:\n1. Was ist los?\n2. An welchem Tag?\n3. Um wie viel Uhr?\n4. Wo genau?\n5. Was bringe ich mit?"
+   }
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Einladung",
+   "s": {
+    "titel": "Meine Einladung zur Spielestunde",
+    "groesse": 15,
+    "lin": "3"
+   },
+   "bs": [
+    {
+     "typ": "kasten",
+     "titel": "Daran denkt dein Gast",
+     "stil": "info",
+     "text": "Was ist los? · An welchem Tag?\nUm wie viel Uhr? · Wo genau?\nWas bringe ich mit?"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Schreibe deine Einladung. Beginne mit der Anrede.",
+     "z": 8,
+     "lin": "3",
+     "loesung": "Liebe Ela, komm zu unserer Spielestunde. Sie ist am Freitag von 10 bis 11 Uhr in Raum 3. Bring ein Spiel und Hausschuhe mit. Viele Grüße von Tom"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Bitte um Antwort bis zu einem Tag.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "3",
+     "loesung": "Bitte antworte mir bis Montag."
+    },
+    {
+     "typ": "kasten",
+     "titel": "Absagekarte",
+     "stil": "strich",
+     "text": "Schreibe auf die Rückseite: Was soll dein Gast schreiben, wenn er nicht kommen kann?"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Einladung mit Satzanfängen",
+   "s": {
+    "titel": "Meine Einladung",
+    "groesse": 16,
+    "lin": "3"
+   },
+   "bs": [
+    {
+     "typ": "kasten",
+     "titel": "So kannst du beginnen",
+     "stil": "tipp",
+     "text": "Liebe … , oder Lieber … ,"
+    },
+    {
+     "typ": "tabelle",
+     "zl": 6,
+     "sp": 2,
+     "kopf": false,
+     "breiten": "gleich",
+     "zh": 17,
+     "zellen": [
+      [
+       "Liebe/Lieber",
+       ""
+      ],
+      [
+       "komm zu",
+       ""
+      ],
+      [
+       "am",
+       ""
+      ],
+      [
+       "um",
+       ""
+      ],
+      [
+       "Treffpunkt ist",
+       ""
+      ],
+      [
+       "Bring bitte",
+       "mit."
+      ]
+     ]
+    },
+    {
+     "typ": "kasten",
+     "titel": "Zum Schluss",
+     "stil": "tipp",
+     "text": "Viele Grüße von …"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Schreibe den Gruß und deinen Namen.",
+     "z": 2,
+     "lin": "3",
+     "loesung": "Viele Grüße von Ela"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,609 @@
+{
+ "thema": "sachunterricht/bundesland-lsa",
+ "titel": "Dieser See war früher ein Loch: Der Geiseltalsee im Sandkasten",
+ "kurz": "Die Kinder bauen ein Land mit Kohle im Boden, graben sie aus, füllen das Loch mit Wasser und erzählen, wie Menschen die Landschaft verändert haben.",
+ "klasse": "2",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Mit einem Modell darstellen, wie Menschen eine Landschaft verändern, und zur Gestaltung Stellung nehmen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-14",
+    "t": "erkennen, dass Entscheidungen in der Gegenwart Auswirkungen auf die Zukunft haben"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, wie aus einem Loch ein See werden kann.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Modell in der Wanne",
+     "mass": "sorgsam in der Gruppe",
+     "inhalt": "eine Landschaft mit Wiese, Häusern und Kohle darunter",
+     "op": "bauen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit der Aufbaukarte als Vorlage",
+     "erw": "mit einem selbst gewählten weiteren Teil, zum Beispiel Weg oder Feld"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "anhand von drei Bildern",
+     "mass": "in der richtigen Reihenfolge",
+     "inhalt": "den Weg vom Land zum See",
+     "op": "darstellen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Ordnen der drei Fotos und mündliches Erzählen",
+     "erw": "mit einem selbst geschriebenen Satz zu jedem Bild"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am eigenen Modell",
+     "mass": "mit den Wörtern Kohle, Loch und Wasser",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "wie aus einer Landschaft ein See geworden ist"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den Satzanfängen „Zuerst“, „Dann“, „Heute“",
+     "erw": "und nennen, warum man solche Seen künstlich nennt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit dem Satz „Ich wünsche mir am See …“",
+     "mass": "nachvollziehbar",
+     "inhalt": "einen eigenen Wunsch für das Ufer",
+     "op": "begründen"
+    },
+    "th": [
+     "selbst",
+     "sozial"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit einem Wunsch aus den Wunschkarten",
+     "erw": "und nennen, für wen der Wunsch gut ist und wen er stören könnte"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: War der See schon immer da?",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Brainstorming"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Zeigt groß das Foto vom Geiseltalsee. Wartet.\nSagt: „Das ist der größte See in Sachsen-Anhalt. War der schon immer da?“\nLässt tippen: beide Arme hoch für „schon immer“, Hände vor der Brust kreuzen für „früher nicht“.\nFragt: „Wie könnte ein so großer See entstehen?“ Malt Ideen als kleine Skizzen an die Tafel.\nSagt: „Heute bauen wir nach, was hier passiert ist.“",
+    "kinder": "Beschreiben: Wasser, Ufer, Bäume, vielleicht Boote.\nTippen mit den Armen.\nVermuten: „Es hat viel geregnet.“ „Ein Fluss.“ „Jemand hat ein Loch gegraben.“\nHören, dass sie es selbst herausfinden.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Foto vom Geiseltalsee, groß gezeigt"
+     }
+    ],
+    "kommentar": "Das Tippen legt jedes Kind fest. Die Vermutungen bleiben stehen und werden am Ende geprüft."
+   },
+   {
+    "phase": "Unser Land, bevor es den See gab",
+    "min": 18,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Vormachen",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Teilt sechs Gruppen zu vier Kindern ein und verteilt die Rollenkarten.\nErzählt: „Unter vielen Wiesen liegt nichts Besonderes. Hier aber lag tief in der Erde Braunkohle.“\nMacht vor: erst eine Schicht dunkle Steine, darüber dicker feuchter Sand, oben Wiese, Häuser, Bäume.\nFragt jede Gruppe: „Was liegt unter euren Häusern?“\nGibt das Zeichen „Foto 1“: Alle zeigen auf die Kohle, die man nicht sieht.",
+    "kinder": "Nehmen ihre Rollen: Schichtenbauer, Häuserbauer, Wiesengestalter, Berichter.\nFüllen Steine ein, verteilen den Sand bis zum Rand der Schicht und drücken ihn fest.\nSetzen Häuschen, Bäume und eine Wiese darauf.\nAntworten: „Die Kohle. Die sieht man nicht.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 Wanne mit Steinen, Sand, Moos, Häuschen, Zweigen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Rollenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Aufbaukarte"
+     }
+    ],
+    "kommentar": "Die verdeckte Schicht macht später begreiflich, warum überhaupt gegraben wird. Rollen sorgen dafür, dass vier Kinder an einer Wanne zu tun haben.",
+    "auftrag": [
+     "14 Minuten",
+     "Baut das Land, wie es vor dem Abbau war.",
+     "Vierergruppe mit Rollen",
+     "Aufbaukarte",
+     "Fertig, wenn keine Kohle mehr zu sehen ist und Häuser stehen.",
+     "Lehrkraft prüft mit dem Blick von oben",
+     "Modellbau"
+    ]
+   },
+   {
+    "phase": "Die Kohle wird geholt",
+    "min": 14,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Erzählt: „Man braucht die Kohle zum Heizen und für Strom. Dafür muss alles darüber weg.“\nFragt vorher: „Was passiert mit den Häusern?“ und lässt jede Gruppe für ihre Häuser einen neuen Platz am Rand suchen.\nSagt: „In Wirklichkeit mussten Menschen für solche Gruben oft umziehen.“\nLässt an einer Seite graben: Löffel, Sand auf den Haufen, Kohle auf den Lastwagen.\nStoppt nach acht Minuten: „Schaut hinein. Was ist aus der Wiese geworden?“",
+    "kinder": "Überlegen und tragen die Häuser an den Rand.\nSagen: „Die Leute müssen ausziehen.“\nGraben nacheinander, jedes Kind mit dem Löffel, laden die Steine in den Becher-Lastwagen.\nBeschreiben: „Ein großes Loch. Keine Wiese mehr.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe 2 Löffel, 1 Becher als Lastwagen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Erzähltext"
+     }
+    ],
+    "kommentar": "Das Graben kostet Mühe und hinterlässt etwas Sichtbares. So wird die Veränderung als Eingriff von Menschen erlebt.",
+    "auftrag": [
+     "8 Minuten",
+     "Holt die Kohle heraus und schaut euch das Loch an.",
+     "Vierergruppe, der Löffel wandert",
+     "Erzählung der Lehrkraft",
+     "Fertig, wenn fast alle dunklen Steine im Becher liegen.",
+     "Berichter sagt, was sich verändert hat",
+     "Kohle abbauen"
+    ]
+   },
+   {
+    "phase": "Aus dem Loch wird ein See",
+    "min": 18,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch",
+     "Beobachten"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Fragt: „Die Kohle ist weg. Was kann man mit dem Loch machen?“ Sammelt Ideen.\nZeigt: Folie ins Loch legen, Rand mit Sand festdrücken.\nLässt nun langsam gießen: „Schaut, wo das Wasser zuerst hinläuft.“\nStellt die Wunschkarten vor und fragt: „Was soll an euer Ufer?“\nSagt: „Am echten Geiseltalsee hat das Füllen viel länger gedauert als bei uns.“",
+    "kinder": "Schlagen vor: zuschütten, Wald pflanzen, mit Wasser füllen.\nLegen die Folie ein.\nGießen nacheinander aus dem Messbecher und beobachten: unten zuerst, dann steigt es.\nGestalten Strand, Weg und Schilf am Ufer und sagen dabei, für wen das ist.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 Gefrierbeutel, 1 Messbecher mit 0,5 Liter Wasser"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Wunschkarten"
+     }
+    ],
+    "kommentar": "Das langsame Steigen zeigt, dass ein See in ein Loch hineinwächst. Am Ufer wird aus der Vergangenheit eine Gestaltungsfrage.",
+    "auftrag": [
+     "12 Minuten",
+     "Füllt euren See und gestaltet das Ufer.",
+     "Vierergruppe, jedes Kind gießt einmal",
+     "Wunschkarten",
+     "Fertig, wenn Wasser steht und jedes Kind ein Uferstück gestaltet hat.",
+     "Jedes Kind nennt in der Gruppe seinen Wunsch",
+     "See füllen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Ein Uferstück nach einer Wunschkarte gestalten und dazu „Hier kann man …“ sagen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Ein Uferstück selbst erfinden und der Gruppe sagen, wen es stören könnte, zum Beispiel brütende Vögel."
+     }
+    ]
+   },
+   {
+    "phase": "Zuerst, dann, heute",
+    "min": 20,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Schreiben",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2,
+     3,
+     4
+    ],
+    "lehrer": "Lässt vorher die Wannen zur Seite stellen und die Hände waschen.\nVerteilt das Blatt und die Fotosätze.\nErklärt am Blatt: Bilder, Sätze, Wunsch. Zeigt, dass die Fotos nur beim Erinnern helfen.\nHilft einzeln und fragt: „Was war zuerst da? Was kam durch Menschen?“",
+    "kinder": "Waschen die Hände.\nLegen die Fotos in die Reihenfolge und kontrollieren mit dem Nachbarn.\nZeichnen die drei Zeiten und schreiben Sätze.\nSchreiben ihren Wunsch mit „weil“.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Vom Loch zum See"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Fotosätze"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar 3 Fotos vom Probebau"
+     }
+    ],
+    "kommentar": "Aus der Handlung wird eine geordnete Darstellung. Die Fotos entlasten das Erinnern, ohne das Ordnen abzunehmen.",
+    "auftrag": [
+     "20 Minuten",
+     "Ordne und zeichne, wie der See entstanden ist, und schreibe deinen Wunsch.",
+     "Erst allein, Reihenfolge zu zweit prüfen",
+     "Fotos, Fotosätze, Wörter an der Tafel",
+     "Fertig, wenn drei Bilder und der Wunsch mit Grund da sind.",
+     "Mit dem Nachbarkind vergleichen",
+     "Blatt „Vom Loch zum See“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Die drei Fotos ordnen, die Fotosätze dazulegen und laut lesen, dann die Bilder zeichnen und den Wunsch schreiben."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zu jedem Bild einen eigenen Satz schreiben und die Zusatzfrage beantworten, wer gewinnt und wer früher dort etwas anderes hatte."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Was wir für den See wollen",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Blitzlicht"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Holt die Tafelskizzen vom Anfang: „Welche Vermutung passt zu unserem Modell?“\nFragt: „Ist der See von allein entstanden?“\nBlitzlicht: „Ich wünsche mir am See …, weil …“\nFragt: „Passen alle Wünsche an ein Ufer?“\nSchließt: „Menschen haben das Land verändert. Menschen entscheiden auch, was jetzt am See geschieht.“",
+    "kinder": "Vergleichen: „Jemand hat ein Loch gegraben, das stimmt.“\nAntworten: „Nein, Menschen haben die Kohle geholt, dann kam Wasser.“\nSprechen reihum ihren Wunsch.\nStreiten freundlich: „Boote stören die Vögel.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafelskizzen vom Anfang"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die Stunde endet bei der Entscheidung in der Gegenwart. Dass Wünsche sich widersprechen, darf stehen bleiben."
+   }
+  ],
+  "material": "Je Gruppe (6 Gruppen): 1 wasserdichte Wanne (etwa 40 × 30 cm), 1 Becher dunkle Kiesel, etwa 3 Liter feuchter Spielsand, Moos oder grünes Papier, 4 Häuschen (Streichholzschachteln), kleine Zweige, 2 Löffel, 1 Becher als Lastwagen, 1 Gefrierbeutel (6 Liter), 1 Messbecher mit 0,5 Liter Wasser\nFür alle: Zeitungen oder Wachstuch, Lappen, 1 Eimer für nassen Sand, Buntstifte\nJe Paar: 1 Satz mit 3 Fotos vom Probebau\nFoto vom Geiseltalsee zum Zeigen",
+  "notizen": "Didaktischer Schwerpunkt\n– Kern: Menschen verändern Landschaften. Der Geiseltalsee ist künstlich und füllt ein früheres Braunkohlegebiet.\n– Das Modell vereinfacht stark: Es zeigt die Abfolge, nicht Größe, Dauer oder Technik. Das wird am Ende kurz gesagt.\nDifferenzierung\n– Basis: Fotos ordnen und dazu sprechen, Fotosätze und Wunschkarten als Hilfe.\n– Erweitert: eigene Sätze, Uferstück mit Blick auf Störungen, Zusatzfrage zu Gewinn und Verlust.\nSicherheit\n– Sand nicht werfen und nicht in die Augen reiben, danach Hände waschen. Nasse Stellen sofort wischen. Wannen stehen und werden nicht getragen.\n– Kinder, deren Familien umziehen mussten, erzählen nur, wenn sie möchten.\nWenn die Zeit knapp wird\n– Auf dem Blatt nur zwei Bilder zeichnen (zuerst und heute), den mittleren Schritt mündlich erzählen.\nWer früher fertig ist\n– Malt ein Schild für das eigene Ufer.",
+  "sachanalyse": "Der Geiseltalsee\n– Der Geiseltalsee ist der größte See in Sachsen-Anhalt [[lsageb]]\n– Er wurde künstlich angelegt, in einem früheren Braunkohlegebiet [[lsawill 32]]\n– Seen sind also nicht immer natürlich [[lsawill 32]]\nWeitere Seen im Land\n– Die Goitzsche bei Bitterfeld ist der zweitgrößte See [[lsamal 12–13]]\n– Im Norden liegt der Arendsee [[lsageb]]\n– Außerdem gibt es den Süßen See [[lsakr]]",
+  "lernvoraussetzungen": "Die Kinder haben schon an Seen oder Teichen gestanden und im Sand gegraben. Das Wort Braunkohle ist den meisten neu. Kurze Sätze mit Satzanfang schreiben sie, in Gruppen mit Rollen haben sie gearbeitet.",
+  "lv": {
+   "vw": [
+    {
+     "t": "in einer Vierergruppe eine Rolle übernehmen",
+     "kb": "selbst",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "Ereignisse mit „zuerst“ und „dann“ erzählen",
+     "kb": "sach",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "einen Wunsch mit „weil“ begründen",
+     "kb": "methode",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Seen waren schon immer da."
+    },
+    {
+     "t": "Das Loch füllt sich sofort, wenn die Kohle weg ist."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Fotos und Fotosätze für Kinder, denen das Schreiben schwerfällt",
+     "art": "diff"
+    },
+    {
+     "t": "Zusatzfrage zu verschiedenen Sichtweisen für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter Kohle, Grube, Ufer mit Gegenstand zeigen",
+     "art": "sprache"
+    },
+    {
+     "t": "Sand am Vortag anfeuchten, Wannen vorbereiten",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann am Modell in der Wanne sorgsam in der Gruppe eine Landschaft mit Wiese, Häusern und Kohle darunter bauen.",
+   "Der Schüler kann anhand von drei Bildern in der richtigen Reihenfolge den Weg vom Land zum See darstellen.",
+   "Der Schüler kann am eigenen Modell mit den Wörtern Kohle, Loch und Wasser erklären, wie aus einer Landschaft ein See geworden ist.",
+   "Der Schüler kann mit dem Satz „Ich wünsche mir am See …“ nachvollziehbar einen eigenen Wunsch für das Ufer begründen."
+  ],
+  "vorher": [
+   {
+    "t": "Foto vom Geiseltalsee zum Zeigen besorgen",
+    "tage": 7
+   },
+   {
+    "t": "Ein Modell ganz aufbauen und ausgraben: Die Folie muss das Wasser halten und der Sandrand stehen bleiben",
+    "tage": 5
+   },
+   {
+    "t": "Beim Probebau drei Fotos machen (Wiese, Grube, See) und je 12 Mal drucken",
+    "tage": 4
+   },
+   {
+    "t": "Sand, Kiesel, Wannen, Häuschen und Zweige für 6 Gruppen zusammenstellen",
+    "tage": 1
+   },
+   {
+    "t": "Sand anfeuchten, Tische abdecken, Messbecher füllen, Karten schneiden",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Rollenkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Schichtenbauer",
+      "r": "Du füllst Kohle und Sand ein.",
+      "bild": "zeichen:bauen"
+     },
+     {
+      "v": "Häuserbauer",
+      "r": "Du setzt Häuser und Bäume.",
+      "bild": "zeichen:bauen"
+     },
+     {
+      "v": "Wiesengestalter",
+      "r": "Du legst Wiese und Wege.",
+      "bild": "zeichen:malen"
+     },
+     {
+      "v": "Berichter",
+      "r": "Du sagst, was sich verändert.",
+      "bild": "zeichen:sprechen"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Aufbaukarte",
+    "art": "text",
+    "text": "So baut ihr:\n1. Kiesel als Kohle in die eine Hälfte der Wanne legen.\n2. Sand dick darüber, bis man keine Kohle mehr sieht.\n3. Wiese, Häuser und Bäume darauf.\n4. Beim Graben: Sand an den Rand, Kohle in den Becher."
+   },
+   {
+    "id": "k3",
+    "name": "Erzähltext zum Abbau",
+    "art": "text",
+    "text": "Tief unter der Wiese liegt Braunkohle. Sie ist vor sehr langer Zeit aus Pflanzen entstanden.\nMenschen haben sie gebraucht, zum Heizen und für Strom.\nUm an die Kohle zu kommen, wurde erst die Erde darüber weggeräumt. Wiesen, Felder und manchmal ganze Dörfer mussten weichen.\nAls die Kohle geholt war, blieb ein riesiges Loch."
+   },
+   {
+    "id": "k4",
+    "name": "Wunschkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "basis",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Strand zum Baden",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Weg zum Radfahren",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Schilf für Vögel",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Steg für Boote",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Platz zum Picknick",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Bäume für Schatten",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Fotosätze",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "basis",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Hier ist Land mit Häusern.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Die Kohle wird ausgegraben.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Das Loch ist voll Wasser.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k6",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Vom Loch zum See\n\nZuerst: Land, darunter Kohle\nDann: Kohle weg, ein Loch\nHeute: ein See\n\nMenschen haben das Land verändert."
+   }
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Vom Loch zum See",
+   "s": {
+    "titel": "Vom Loch zum See",
+    "groesse": 15,
+    "lin": "3"
+   },
+   "bs": [
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Zuerst",
+       "Dann",
+       "Heute"
+      ]
+     ],
+     "zl": 1,
+     "sp": 3,
+     "kopf": true,
+     "zh": 0,
+     "align": "mitte"
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 1,
+     "sp": 3,
+     "kopf": false,
+     "zh": 55
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Male in jedes Feld, wie es aussah. Schreibe dann dazu.",
+     "z": 3,
+     "lin": "3",
+     "loesung": "Zuerst war hier Land mit Häusern. Dann wurde Kohle geholt. Heute ist dort ein See."
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Ich wünsche mir am See … , weil …",
+     "z": 2,
+     "lin": "3",
+     "loesung": "Ich wünsche mir am See einen Weg, weil man dort spazieren kann."
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Wer freut sich heute über den See? Wer hatte früher dort etwas anderes?",
+     "niveau": 3,
+     "z": 2,
+     "lin": "3",
+     "loesung": "Badegäste freuen sich. Früher hatten Menschen dort Häuser oder Felder."
+    }
+   ]
+  }
+ ]
+}

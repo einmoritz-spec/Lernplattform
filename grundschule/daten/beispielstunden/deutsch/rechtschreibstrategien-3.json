@@ -1,0 +1,577 @@
+{
+ "thema": "deutsch/rechtschreibstrategien",
+ "titel": "To-ma-te auf dem Schulhof: Wer mitspricht, verliert keine Silbe",
+ "kurz": "Die Kinder springen Silben auf Kreidebögen, holen Klötze und legen lautgetreue Wörter Silbe für Silbe, ohne etwas auszulassen.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Lautgetreue Wörter beim Schreiben in Silben mitsprechen und so vollständig verschriften",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Schreiben",
+   "quelle": {
+    "id": "th26-d-11",
+    "t": "Mitsprechwörter (alphabetische Strategie)"
+   }
+  },
+  "grobziel2": "Die Strategie des Mitsprechens an gesprochenen Wörtern anwenden und Silben als Bausteine untersuchen",
+  "grobMeta2": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Sprache und Sprachgebrauch untersuchen",
+   "quelle": {
+    "id": "th26-d-einsichten",
+    "t": "Rechtschreibregeln und -strategien anwenden"
+   }
+  },
+  "kinderziel": "Heute spreche ich beim Schreiben mit, damit keine Silbe verschwindet.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "auf den Kreidebögen",
+     "mass": "passend zur Sprechweise",
+     "inhalt": "die Silben eines Wortes",
+     "op": "springen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "bei Wörtern mit zwei Silben",
+     "erw": "bei Wörtern mit vier Silben"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Buchstabenkärtchen und Anlauttabelle",
+     "mass": "lautgetreu",
+     "inhalt": "ein Wort Silbe für Silbe",
+     "op": "legen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "kb": "Schreiben",
+    "diff": {
+     "an": true,
+     "basis": "bei zwei Silben nur die Selbstlaute, mit vorgelegtem Gerüst",
+     "erw": "das ganze Wort mit allen Lauten"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "unter den Silbenbögen",
+     "mass": "langsam mitsprechend",
+     "inhalt": "das gelegte Wort mit dem Finger",
+     "op": "nachlesen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "II",
+    "kb": "Lesen",
+    "diff": {
+     "an": true,
+     "basis": "Silbe für Silbe mit Hilfe des Partnerkindes",
+     "erw": "ganz allein und mit der Entscheidung, ob eine Silbe fehlt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Vergleich mit dem gehörten Wort",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "dass beim Mitsprechen keine Silbe verloren geht"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Zeigen auf die fehlende Silbe",
+     "erw": "mit dem Satz, was beim Mitsprechen passiert ist"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Die verschwundene Silbe",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Lernspiel"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Hält eine Banane hoch und sagt mit ernstem Gesicht: „Das ist eine Ba-ne.“\nWartet, bis jemand widerspricht, und fragt: „Was fehlt?“\nMacht es noch zweimal: „To-te“ (Tomate) und „Na“ (Nase).\nSagt: „Heute retten wir Wörter, damit nichts verloren geht.“",
+    "kinder": "Lachen und rufen: „Das heißt Ba-na-ne!“\nSprechen die Wörter richtig in Silben und klatschen mit.\nSagen: „Da fehlt das na.“, „Und das se.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "eine Banane, eine Tomate"
+     }
+    ],
+    "kommentar": "Der falsche Satz macht auf Anhieb hörbar, dass ein Wort aus Teilen besteht und keiner fehlen darf.",
+    "kommentarAp": "Das Retten ist ein Spiel. Jeder Zuruf ist willkommen."
+   },
+   {
+    "phase": "Wörter springen auf dem Schulhof",
+    "min": 10,
+    "soz": [
+     "kl",
+     "ga"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Bewegungspause",
+     "Vormachen"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Führt die Klasse in zwei Reihen hinaus zu den 6 Kreidebahnen mit je 4 Bögen.\nSpringt vor: „Na-se“, ein Bogen pro Silbe, beim Sprung die Silbe sprechen.\nRuft die Wörter: Hose, Sofa, Banane, Rosine, Tomate, Limonade. Ein Kind je Bahn springt, die anderen klatschen mit.",
+    "kinder": "Stehen in Vierergruppen hinter ihrer Bahn.\nSpringen nacheinander: „Ho-se“, „So-fa“.\nZählen: „Zwei Sprünge, zwei Silben.“\nBei Limonade: „Vier!“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "6 Kreidebahnen mit je 4 Halbkreisbögen auf trockenem Boden"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Wörter zum Rufen"
+     }
+    ],
+    "kommentar": "Jede Silbe bekommt einen eigenen Sprung. Damit wird die Silbe als Einheit mit dem Körper erfahren.",
+    "kommentarAp": "Alle sind in Bewegung. Die Gruppen sind klein, damit niemand lange wartet.",
+    "auftrag": [
+     "10 Minuten",
+     "Sprecht das Wort und springt für jede Silbe einen Bogen.",
+     "In der Vierergruppe, einer nach dem anderen",
+     "Lehrkraft ruft, Gruppe klatscht",
+     "Fertig, wenn alle Kinder zweimal gesprungen sind.",
+     "Zählt die Sprünge gemeinsam.",
+     "Silbensprünge"
+    ]
+   },
+   {
+    "phase": "Bildkarte ziehen, springen, Klötze holen",
+    "min": 9,
+    "soz": [
+     "pa"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Lernspiel",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt an drei Bahnen Körbe mit zweisilbigen Karten, an drei mit drei und vier Silben, dazu je einen Eimer Bauklötze.\nSagt: „Ein Kind zieht und sagt das Wort, beide springen nacheinander. Holt so viele Klötze, wie ihr Sprünge macht.“\nGeht herum und fragt: „Wie oft bist du gesprungen? Wie viele Klötze hast du?“",
+    "kinder": "Ziehen eine Karte, sagen das Wort und springen.\nLegen die Klötze nebeneinander, für jede Silbe einen.\nNehmen Karte und Klötze mit hinein.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Bahn 1 Korb mit Bildkarten und 1 Eimer mit 16 Bauklötzen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Bildkarten"
+     }
+    ],
+    "kommentar": "Die Klötze halten die Silbenzahl fest und kommen mit ins Klassenzimmer, wo sie zum Schreiben führen.",
+    "kommentarAp": "Die Partner arbeiten nebeneinander und prüfen sich, ohne zu drängen.",
+    "auftrag": [
+     "9 Minuten",
+     "Zieh eine Karte, springe das Wort und hole die Klötze.",
+     "Zu zweit, abwechselnd",
+     "Partnerkind, Bögen am Boden",
+     "Fertig, wenn ihr zwei Karten habt und die Klötze daneben liegen.",
+     "Zählt Klötze und Sprünge.",
+     "Springen und Klötze"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zieht Karten mit zwei Silben (Nase, Hose, Sofa, Dose, Lama)."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zieht Karten mit drei oder vier Silben (Banane, Rosine, Tomate, Limonade) und denkt sich ein eigenes Wort aus."
+     }
+    ]
+   },
+   {
+    "phase": "Unter jeden Klotz eine Silbe",
+    "min": 12,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2,
+     3,
+     4
+    ],
+    "lehrer": "Zeigt an der Tafel: „Na“ unter den ersten Klotz, „se“ unter den zweiten. Legt dabei langsam mitsprechend die Buchstaben.\nSagt: „Sprich leise mit, dann leg. Fertig? Dein Partner fährt mit dem Finger die Bögen nach und liest.“\nHilft an der Anlauttabelle: „Welches Bild klingt so?“\nFotografiert fertige Wörter.",
+    "kinder": "Legen Klötze vor sich, darunter Wollbögen.\nSprechen „Na“, suchen N und a, legen sie unter den ersten Klotz.\nPartner liest: „Na … se“, merkt: „Da fehlt ein e.“\nErgänzen. Frühe Paare legen das nächste Wort.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Buchstabenkärtchen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Zweitkärtchen für doppelte Buchstaben"
+     },
+     {
+      "typ": "frei",
+      "name": "Anlauttabelle, je Paar 4 Wollfäden als Bögen, Klötze"
+     },
+     {
+      "typ": "frei",
+      "name": "Tablet oder Kamera zum Fotografieren"
+     }
+    ],
+    "kommentar": "Das Mitsprechen lenkt Silbe für Silbe durch das Wort. Die Kontrolle liest, was wirklich daliegt, und nicht, was gemeint ist.",
+    "kommentarAp": "Zu zweit ist Hilfe nah. Die Kamera würdigt die Arbeit.",
+    "auftrag": [
+     "12 Minuten",
+     "Lege dein Wort Silbe für Silbe und sprich dabei.",
+     "Zu zweit, ein Kind legt, eines kontrolliert",
+     "Anlauttabelle, Klötze",
+     "Fertig, wenn zwei Wörter fotografiert sind.",
+     "Partnerkind liest mit dem Finger.",
+     "Wörter legen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Bei zwei Silben legt die Lehrkraft zuerst die Mitlaute als Gerüst hin, zum Beispiel N und S bei Nase. Die Kinder legen die Selbstlaute dazu."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Legen alle Buchstaben selbst, auch Limonade, und kontrollieren, ob unter jedem Klotz ein Selbstlaut liegt."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Nichts verloren?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Legt in der Mitte die Karte „Banane“ und die Buchstaben „BA NE“.\nFragt: „Was ist hier passiert?“ und lässt ein Kind springen und nachlegen.\nFragt: „Was tust du beim Schreiben, damit nichts verloren geht?“\nDaumenprobe: „Ich spreche beim Schreiben mit.“\nZeigt zwei Fotos von gelegten Wörtern und lässt sie lesen.",
+    "kinder": "Sagen: „Da fehlt NA.“\nSpringen dreimal, ergänzen das NA.\nAntworten: „Langsam mitsprechen.“, „In Silben sprechen.“\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Banane, Buchstabenkärtchen B, A, N, E, A, N"
+     },
+     {
+      "typ": "frei",
+      "name": "Fotos vom Legen auf dem Tablet"
+     }
+    ],
+    "kommentar": "Am fehlerhaften Wort zeigt sich, was die Strategie leistet. Die Kinder bringen sie in eigenen Worten.",
+    "kommentarAp": "Ruhiger Abschluss im Kreis nach der Bewegung. Jeder Daumen zählt."
+   }
+  ],
+  "material": "6 Kreidebahnen mit je 4 Bögen (vorher gemalt)\n6 Körbe mit Bildkarten, 6 Eimer mit je 16 Bauklötzen\nJe Paar: 4 Wollfäden, Buchstabenkärtchen-Satz, Anlauttabelle\n1 Banane, 1 Tomate, Tablet zum Fotografieren\nBei Regen: Reifen in der Turnhalle statt Kreidebögen",
+  "notizen": "Didaktischer Schwerpunkt\n– Kern: Langsames Mitsprechen in Silben hilft, nichts auszulassen. Nur lautgetreue Wörter, keine Sonderstellen.\n– Verlängern und Ableiten kommen nicht vor.\nOrganisation\n– Natürlich sprechen. Keine übertriebene Aussprache, die Laute verfälscht.\n– Bahnen mit Abstand zeichnen, nur auf trockenem Boden.\nSicherheit\n– Springen ohne Schuhwerk mit Absatz, nicht auf nassem Boden, keine Klötze werfen.\nDifferenzierung\n– Basis: zwei Silben, Selbstlaute im Gerüst.\n– Erweitert: drei und vier Silben, alle Buchstaben, eigenes Wort.\nWenn die Zeit knapp wird\n– Draußen nur springen, das Ziehen und Legen am nächsten Tag.",
+  "sachanalyse": "Mitsprechen als erste Strategie\n– Beim Mitsprechen nutzen Kinder die alphabetische Strategie [[kmkdp22 13]]\n– Bei vielen Wörtern hört man die Schreibung, wenn man sie deutlich spricht [[gwb 202]]\n– Neben dem Mitsprechen gehört das Gliedern in Silben und Wortbausteine zu den Strategien [[lpdlsa26 17]]\nGrenzen\n– Schwierig sind meist nur einzelne Stellen: In fahren hört man fast alles, nur das h muss man sich merken [[naumann08 137]]\n– Doppelte Mitlaute macht das Silbenschwingen nicht hörbar [[betzdroll20 50–53]]\n– Auch übertrieben deutliches Sprechen führt nicht zur richtigen Schreibung [[mueller14 9]]\nWie geübt wird\n– Erst entdecken Kinder ein Muster an passenden Wörtern und üben dann, regelhafte Fälle kommen vor den Ausnahmen [[betzdroll20 17–18]]",
+  "lernvoraussetzungen": "Die Kinder kennen einige Buchstaben und die Anlauttabelle. Sie klatschen oder springen Silben nach und arbeiten zu zweit.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Anlaute mit der Anlauttabelle finden",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "Wörter in Silben klatschen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "zu zweit abwechseln",
+     "kb": "selbst",
+     "tz": [
+      2,
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Manche Kinder lassen beim Schreiben Selbstlaute oder ganze Silben aus."
+    },
+    {
+     "t": "Manche Kinder verwechseln Silben mit einzelnen Lauten."
+    },
+    {
+     "t": "Manche Kinder lesen das gemeinte Wort und nicht das gelegte."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Gerüst mit Mitlauten und nur zwei Silben für die Basis",
+     "art": "diff"
+    },
+    {
+     "t": "Lange Wörter und eigene Bildkarte für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter vorsprechen und Silben klatschen lassen",
+     "art": "sprache"
+    },
+    {
+     "t": "Kreidebahnen vor der Stunde malen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können auf den Kreidebögen passend zur Sprechweise die Silben eines Wortes springen.",
+   "Die Schülerinnen und Schüler können mit Buchstabenkärtchen und Anlauttabelle lautgetreu ein Wort Silbe für Silbe legen.",
+   "Die Schülerinnen und Schüler können unter den Silbenbögen langsam mitsprechend das gelegte Wort mit dem Finger nachlesen.",
+   "Die Schülerinnen und Schüler können beim Vergleich mit dem gehörten Wort mit eigenen Worten erklären, dass beim Mitsprechen keine Silbe verloren geht."
+  ],
+  "vorher": [
+   {
+    "t": "Bildkarten drucken, auf die Rückseite oder neben das Wort das Ding malen",
+    "tage": 2
+   },
+   {
+    "t": "Buchstabenkärtchen je Paar drucken und schneiden, Wollfäden ablängen",
+    "tage": 1
+   },
+   {
+    "t": "6 Kreidebahnen auf den Schulhof malen, Körbe und Eimer bereitstellen, bei Regen Reifen auslegen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Wörter zum Rufen",
+    "art": "text",
+    "text": "Na-se (2)\nHo-se (2)\nSo-fa (2)\nBa-na-ne (3)\nRo-si-ne (3)\nTo-ma-te (3)\nLi-mo-na-de (4)"
+   },
+   {
+    "id": "k2",
+    "name": "Bildkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 3,
+    "liste": [
+     {
+      "v": "Nase",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Hose",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Sofa",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Dose",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Lama",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Banane",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Rosine",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Tomate",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Limonade",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Buchstabenkärtchen",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "A",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "E",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "I",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "O",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "N",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "M",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "S",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "H",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "F",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "B",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "R",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "T",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "L",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "D",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Zweitkärtchen für doppelte Buchstaben",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "A",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "E",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "N",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "T",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   }
+  ]
+ },
+ "blaetter": []
+}

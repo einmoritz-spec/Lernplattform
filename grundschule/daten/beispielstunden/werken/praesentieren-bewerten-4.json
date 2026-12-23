@@ -1,0 +1,560 @@
+{
+ "thema": "werken/praesentieren-bewerten",
+ "titel": "Unsere Rassel-Prüfstelle vergibt Plaketten",
+ "kurz": "Als Prüfstelle vereinbaren die Kinder drei Fragen mit Probe, testen Rasseln, geben Tipps und bessern für eine Plakette nach.",
+ "klasse": "2",
+ "dauer": 45,
+ "funktion": "Übung",
+ "plan": {
+  "grobziel": "Eine selbst gebaute Rassel nach vorher vereinbarten Prüffragen einschätzen und gezielt verbessern",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-we-2",
+    "t": "auf der Grundlage produkt- und prozessbezogener Kriterien das gefertigte Werkprodukt und den Arbeitsprozess reflektieren"
+   }
+  },
+  "kinderziel": "Heute prüfe ich eine Rassel mit Fragen, die man ausprobieren kann.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Sammeln im Sitzkreis",
+     "mass": "als Frage mit einer Probe",
+     "inhalt": "ein Prüfmerkmal für die Rassel",
+     "op": "formulieren"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "daw": "planen",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen, was man an der Rassel ausprobieren kann",
+     "erw": "mit einer eigenen vierten Frage und der Erklärung, wie man sie ausprobiert"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit der Prüfkarte",
+     "mass": "genau und freundlich",
+     "inhalt": "die Rassel eines anderen Kindes",
+     "op": "prüfen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "daw": "praesentieren",
+    "diff": {
+     "an": true,
+     "basis": "mit zwei Fragen und Daumenbildern zum Einkreisen",
+     "erw": "mit drei Fragen, der vierten Frage und einem geschriebenen Tipp"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach dem Ergebnis der Prüfstelle",
+     "mass": "gezielt",
+     "inhalt": "die eigene Rassel",
+     "op": "verbessern"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "II",
+    "daw": "ausfuehren",
+    "diff": {
+     "an": true,
+     "basis": "mit Klebeband an der Stelle, die der Prüfer zeigt",
+     "erw": "und vorher erklären, warum diese Änderung hilft"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Schlussrunde",
+     "mass": "mit einem Grund",
+     "inhalt": "die schwerste Prüffrage",
+     "op": "nennen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "daw": "praesentieren",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf die Frage und ein Wort",
+     "erw": "und dazu sagen, was beim Bauen schwer war und wie sie es gelöst haben"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Meine ist besser!",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Rollenspiel",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Spielt mit einem Kind den Streit (Karte „Streit um die Rasseln“).\nStoppt nach dem dritten „Nein, meine!“ und fragt: „Wie können wir das herausfinden?“\nFragt nach: „Was kann man an einer Rassel wirklich ausprobieren?“\nStellt „Gefällt mir“ und „Bleibt sie beim Schütteln zu?“ nebeneinander.",
+    "kinder": "Sehen zu und lachen.\nSchlagen vor: schütteln, hören, in die Hand nehmen, anschauen.\nMerken: „Gefällt mir“ sieht jedes Kind anders, „Bleibt sie zu?“ kann man probieren.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "2 Rasseln"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Streit um die Rasseln"
+     }
+    ],
+    "kommentar": "Der Streit zeigt, dass Meinungen allein nicht entscheiden. Die Kinder suchen selbst nach einer Probe."
+   },
+   {
+    "phase": "Unsere drei Prüffragen",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Brainstorming",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Sammelt Vorschläge und fragt bei jedem: „Wie probieren wir das aus?“\nWählt mit den Kindern drei Fragen und schreibt jede mit ihrer Probe an die Tafel (Karte „Tafelbild“).\nMacht die drei Daumen vor: hoch heißt ja, quer heißt fast, runter heißt noch nicht.\nErklärt die Plakette: Nur bei drei Daumen hoch.",
+    "kinder": "Nennen Fragen und Proben.\nMachen die Proben in der Luft nach.\nZeigen die drei Daumen und sagen, was sie bedeuten.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "frei",
+      "name": "2 Rasseln"
+     }
+    ],
+    "kommentar": "Die Kriterien entstehen vor dem Prüfen und sind für alle gleich. So kann niemand während des Prüfens den Maßstab ändern."
+   },
+   {
+    "phase": "Die Prüfstelle arbeitet",
+    "min": 13,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Stationenlernen",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Bildet 12 Paare und lässt je zwei Paare die Rasseln tauschen.\nHörprobe für alle, etwa 4 Minuten: Ein Prüfer nach dem anderen schüttelt an der Tür, die Klasse sitzt mit geschlossenen Augen an der Fensterseite und hebt die Hand, wenn sie etwas hört.\nStellt danach die Prüftische auf: Schale für die Schüttelprobe, Stift, Karte.\nGeht herum: „Was hast du ausprobiert? Zeig es mir.“",
+    "kinder": "Jeder Prüfer schüttelt an der Tür und kreist oder kreuzt den Daumen nach den gehobenen Händen.\nSchütteln dann zehnmal über der Schale und prüfen, ob etwas herausfällt.\nHalten die Rassel mit einer Hand und schütteln.\nKreuzen an und schreiben den Tipp.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar 1 Schale"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Jedes Kind prüft genau eine Rassel. Die stille Hörprobe verhindert, dass 24 Rasseln durcheinander klingen.",
+    "auftrag": [
+     "9 Minuten",
+     "Prüfe die Rassel mit den Fragen.",
+     "Zu zweit, jedes Kind prüft eine Rassel",
+     "Tafelbild, Prüfkarte, Lehrkraft",
+     "Fertig, wenn alle Fragen angekreuzt sind und ein Tipp oder die Plakette da ist.",
+     "Das zweite Prüferkind schaut mit",
+     "Prüfstelle"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Prüft zwei Fragen (zu, in der Hand) und kreist auf der Karte mit Bildern den Daumen ein. Die Hörprobe machen sie mit und sagen das Ergebnis mündlich."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Prüft drei Fragen, erfindet eine vierte Frage mit Probe und schreibt einen Tipp."
+     }
+    ]
+   },
+   {
+    "phase": "Nachbessern und Plakette",
+    "min": 8,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Vormachen"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Gibt jede Prüfkarte mit der Rassel an das Besitzerkind zurück.\nLegt Klebeband, Papierstreifen und Kleber bereit und zeigt, wie man die Naht rundherum schließt.\nVergibt die Plakette nach einer erneuten Probe durch den Prüfer.\nHilft zuerst den Kindern, deren Rassel noch nicht zu ist.",
+    "kinder": "Lesen den Tipp oder lassen ihn sich vorlesen.\nKleben, befüllen nach oder umwickeln den Griff.\nBitten den Prüfer um die zweite Probe und kleben die Plakette auf.\nWer schon eine Plakette hat, verziert seine Rassel oder hilft beim Halten.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Klebeband, Papierstreifen, Klebestifte, Linsen oder Bohnen in einer Schale"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Plaketten"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die Rückmeldung wird sofort genutzt. Die Plakette kommt nach der Verbesserung, niemand bleibt ohne Chance.",
+    "auftrag": [
+     "8 Minuten",
+     "Verbessere deine Rassel und lass sie noch einmal prüfen.",
+     "Allein bauen, Prüfer prüft erneut",
+     "Tipp auf der Prüfkarte",
+     "Fertig, wenn die Probe noch einmal gemacht ist.",
+     "Der Prüfer gibt die Plakette oder einen neuen Tipp",
+     "Nachbessern"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Klebt die Stelle, die der Prüfer mit dem Finger zeigt."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Sagt vor dem Kleben, warum die Änderung helfen wird."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Was war am schwersten?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Smileys"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Fragt: „Welche Frage war am schwersten zu schaffen? Warum?“\nFragt weiter: „Was war beim Bauen schwer, und wie hast du es gelöst?“\nFragt: „Ist eine Prüfung mit Probe anders als ‚Gefällt mir‘?“\nLässt auf drei Smiley-Karten zeigen, wie gern sie Prüfstelle waren.",
+    "kinder": "Nennen die Frage und einen Grund: „Das Zubleiben, weil der Deckel so schmal war.“\nErzählen eine Schwierigkeit und eine Lösung.\nSagen: „Die Probe können alle nachmachen.“\nZeigen den Smiley.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "frei",
+      "name": "3 Smiley-Karten"
+     },
+     {
+      "typ": "frei",
+      "name": "die Rasseln"
+     }
+    ],
+    "kommentar": "Die Frage nach Bau und Lösung verbindet das Ergebnis mit dem Arbeitsweg."
+   }
+  ],
+  "material": "Je Kind: die selbst gebaute Rassel\nJe Paar: 1 Schale, Bleistifte\nLehrkraft und Materialtisch: 2 Rasseln für das Spiel, Klebeband, Papierstreifen, Klebestifte, Linsen oder Bohnen in einer Schale, 3 Smiley-Karten",
+  "notizen": "Didaktischer Schwerpunkt\n– Kern: Eine Prüffrage, die man ausprobieren kann, sagt mehr als „Gefällt mir“.\n– Geprüft wird die Rassel, nicht das Kind.\nDifferenzierung\n– Basis: Karte mit Daumenbildern, zwei Fragen.\n– Erweitert: drei Fragen, eigene vierte Frage, geschriebener Tipp.\n– Alle prüfen eine Rassel und verbessern die eigene.\nWorauf achten\n– Ton der Tipps: „Bitte …“ statt „Das ist schlecht“.\n– Fällt etwas heraus, ist das ein Befund, kein Ärger.\nSicherheit\n– Linsen und Bohnen nicht in Mund, Nase oder Ohr. Nicht direkt am Ohr schütteln. Heruntergefallenes sofort aufheben.\nWenn die Zeit knapp wird\n– Die Hörprobe nur mit sechs Rasseln vormachen, die anderen Paare prüfen die Fragen 1 und 3.\nFrühe Paare\n– Vierte Frage an der eigenen Rassel ausprobieren.",
+  "sachanalyse": "Kriterien\n– Prozessbezogene Kriterien schauen auf den Arbeitsweg, produktbezogene auf das Ergebnis [[lpwe26 21–22]]\n– Zum Arbeitsweg zählen zum Beispiel sicheres Arbeiten und Ordnung am Platz [[lpwe26 21–22]]\n– Zum Ergebnis zählen zum Beispiel Genauigkeit und Vollständigkeit [[lpwe26 21–22]]\n– Was gelten soll, wird schon vor dem Fertigen festgelegt [[swk 7, 11, 15, 20, 27]]\nVom Prüfen zum Verbessern\n– Nach dem Fertigen wird erprobt, vorgeführt und gefragt, wo es schwierig war und was geholfen hat [[swk 7, 11, 15, 20, 27]]\n– Schon beim Einstieg vereinbarte Kriterien helfen den Kindern zu ersten Wertungen ihrer Arbeit [[swk 15]]\nStufen und Ton\n– Ein Bogen kann jedes Kriterium in drei Stufen mit Smileys zeigen [[swk 19]]\n– Die Rückmeldung soll ermutigen und den eigenen Fortschritt würdigen [[lpwe26 21]]\n– Spott und Leistungsdruck hemmen Lernen und Einfälle [[oot 35]]",
+  "lernvoraussetzungen": "Die Kinder haben eine Rassel selbst gebaut. Sie lesen kurze Sätze und schreiben einfache Sätze. Sie haben schon zu zweit gearbeitet und kennen Daumenzeichen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "kurze Fragen lesen",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "eine Rassel beim Prüfen vorsichtig behandeln",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "Kleben und Klebeband sachgerecht verwenden",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Die schönste Rassel ist auch die beste."
+    },
+    {
+     "t": "Bei einer Prüfung mit Daumen runter ist man schlecht gewesen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Karte mit Daumenbildern und zwei Fragen für Kinder, denen Lesen und Schreiben schwerfallen",
+     "art": "diff"
+    },
+    {
+     "t": "Eigene Prüffrage für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Satzanfang „Bitte …“ an der Tafel",
+     "art": "sprache"
+    },
+    {
+     "t": "Rasseln vorher auf Haltbarkeit ansehen, Reparaturmaterial bereitstellen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Sicherstellen, dass jedes Kind eine gebaute Rassel hat, zum Beispiel aus zwei Pappbechern mit Linsen. Zwei Ersatzrasseln bauen, eine davon mit lockerem Deckel",
+    "tage": 7
+   },
+   {
+    "t": "Prüfkarten in zwei Fassungen kopieren und Plaketten drucken",
+    "tage": 1
+   },
+   {
+    "t": "Den Streit mit einem Kind kurz absprechen",
+    "tage": 0
+   },
+   {
+    "t": "Schalen und Reparaturmaterial auf einen Tisch stellen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Streit um die Rasseln",
+    "art": "text",
+    "text": "Lehrkraft (schüttelt ihre Rassel): Meine ist besser!\nKind (schüttelt seine Rassel): Nein, meine!\nLehrkraft: Meine ist viel schöner!\nKind: Nein, meine!\nLehrkraft: Und wer entscheidet das jetzt?"
+   },
+   {
+    "id": "k2",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Prüfstelle für Rasseln\n\nBleibt sie zu?   Probe: 10-mal über der Schale schütteln\nHört man sie?   Probe: an der Tür schütteln\nLiegt sie gut in der Hand?   Probe: mit einer Hand schütteln\n\nDaumen hoch: ja    quer: fast    runter: noch nicht\n3-mal hoch = Plakette"
+   },
+   {
+    "id": "k3",
+    "name": "Plaketten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 30,
+    "liste": [
+     {
+      "v": "Geprüft!",
+      "r": "",
+      "bild": "zeichen:ja"
+     }
+    ]
+   }
+  ],
+  "ziele": [
+   "Die Schülerinnen und Schüler können beim Sammeln im Sitzkreis als Frage mit einer Probe ein Prüfmerkmal für die Rassel formulieren.",
+   "Die Schülerinnen und Schüler können mit der Prüfkarte genau und freundlich die Rassel eines anderen Kindes prüfen.",
+   "Die Schülerinnen und Schüler können nach dem Ergebnis der Prüfstelle gezielt die eigene Rassel verbessern.",
+   "Die Schülerinnen und Schüler können in der Schlussrunde mit einem Grund die schwerste Prüffrage nennen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Prüfkarte",
+   "s": {
+    "titel": "Prüfstelle: die Rassel",
+    "groesse": 15,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "typ": "text",
+     "text": "Rassel von: …………………   Geprüft von: …………………"
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Prüffrage",
+       "hoch ↑",
+       "quer →",
+       "runter ↓"
+      ],
+      [
+       "Bleibt sie zu? (10-mal schütteln)",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Hört man sie an der Tür?",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Kann ich sie mit einer Hand schütteln?",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 4,
+     "sp": 4,
+     "kopf": true,
+     "zh": 18,
+     "breiten": "inhalt"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Unser Tipp: Bitte …",
+     "loesung": "Zum Beispiel: Bitte klebe den Deckel fester.",
+     "z": 2
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Für Schnelle: Meine vierte Frage. So probiere ich sie aus:",
+     "loesung": "Zum Beispiel: Geht sie beim Rollen kaputt? Ich rolle sie einmal über den Tisch.",
+     "niveau": 3,
+     "z": 3
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Plakette",
+       "ja",
+       "noch nicht"
+      ],
+      [
+       "Meine Rassel",
+       "",
+       ""
+      ]
+     ],
+     "zl": 2,
+     "sp": 3,
+     "kopf": true,
+     "zh": 16,
+     "breiten": "inhalt"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Prüfkarte mit Bildern",
+   "s": {
+    "titel": "Prüfstelle: die Rassel",
+    "groesse": 16,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "typ": "text",
+     "text": "Rassel von: …………………"
+    },
+    {
+     "typ": "text",
+     "text": "**1. Bleibt sie zu?** Schüttle 10-mal.",
+     "gr": "gross"
+    },
+    {
+     "typ": "bild",
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20560%20100%22%20width%3D%22560%22%20height%3D%22100%22%20font-family%3D%22Arial%2Csans-serif%22%3E%3Cg%20transform%3D%22translate%2890%2C50%29%22%3E%3Ccircle%20r%3D%2246%22%20fill%3D%22%23fff%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%223%22/%3E%3Cg%20transform%3D%22rotate%280%29%22%3E%3Cpath%20d%3D%22M-6%20-4%20L-2%20-26%20C0%20-35%2012%20-33%2011%20-23%20L9%20-6%20L22%20-6%20C29%20-6%2029%203%2023%204%20C29%206%2028%2014%2022%2015%20C27%2018%2025%2025%2019%2025%20C22%2030%2018%2033%2012%2033%20L-6%2033%20Z%22%20fill%3D%22%23ffd9a8%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.5%22%20stroke-linejoin%3D%22round%22/%3E%3Crect%20x%3D%22-22%22%20y%3D%22-4%22%20width%3D%2214%22%20height%3D%2237%22%20rx%3D%223%22%20fill%3D%22%23ffd9a8%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.5%22%20stroke-linejoin%3D%22round%22/%3E%3Cpath%20d%3D%22M9%204%20L23%204%20M9%2015%20L22%2015%20M9%2025%20L19%2025%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20fill%3D%22none%22/%3E%3C/g%3E%3C/g%3E%3Cg%20transform%3D%22translate%28280%2C50%29%22%3E%3Ccircle%20r%3D%2246%22%20fill%3D%22%23fff%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%223%22/%3E%3Cg%20transform%3D%22rotate%2890%29%22%3E%3Cpath%20d%3D%22M-6%20-4%20L-2%20-26%20C0%20-35%2012%20-33%2011%20-23%20L9%20-6%20L22%20-6%20C29%20-6%2029%203%2023%204%20C29%206%2028%2014%2022%2015%20C27%2018%2025%2025%2019%2025%20C22%2030%2018%2033%2012%2033%20L-6%2033%20Z%22%20fill%3D%22%23ffd9a8%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.5%22%20stroke-linejoin%3D%22round%22/%3E%3Crect%20x%3D%22-22%22%20y%3D%22-4%22%20width%3D%2214%22%20height%3D%2237%22%20rx%3D%223%22%20fill%3D%22%23ffd9a8%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.5%22%20stroke-linejoin%3D%22round%22/%3E%3Cpath%20d%3D%22M9%204%20L23%204%20M9%2015%20L22%2015%20M9%2025%20L19%2025%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20fill%3D%22none%22/%3E%3C/g%3E%3C/g%3E%3Cg%20transform%3D%22translate%28470%2C50%29%22%3E%3Ccircle%20r%3D%2246%22%20fill%3D%22%23fff%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%223%22/%3E%3Cg%20transform%3D%22rotate%28180%29%22%3E%3Cpath%20d%3D%22M-6%20-4%20L-2%20-26%20C0%20-35%2012%20-33%2011%20-23%20L9%20-6%20L22%20-6%20C29%20-6%2029%203%2023%204%20C29%206%2028%2014%2022%2015%20C27%2018%2025%2025%2019%2025%20C22%2030%2018%2033%2012%2033%20L-6%2033%20Z%22%20fill%3D%22%23ffd9a8%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.5%22%20stroke-linejoin%3D%22round%22/%3E%3Crect%20x%3D%22-22%22%20y%3D%22-4%22%20width%3D%2214%22%20height%3D%2237%22%20rx%3D%223%22%20fill%3D%22%23ffd9a8%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.5%22%20stroke-linejoin%3D%22round%22/%3E%3Cpath%20d%3D%22M9%204%20L23%204%20M9%2015%20L22%2015%20M9%2025%20L19%2025%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20fill%3D%22none%22/%3E%3C/g%3E%3C/g%3E%3C/svg%3E",
+     "ratio": 0.18,
+     "breite": 90
+    },
+    {
+     "typ": "text",
+     "text": "**2. Liegt sie gut in der Hand?**",
+     "gr": "gross"
+    },
+    {
+     "typ": "bild",
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20560%20100%22%20width%3D%22560%22%20height%3D%22100%22%20font-family%3D%22Arial%2Csans-serif%22%3E%3Cg%20transform%3D%22translate%2890%2C50%29%22%3E%3Ccircle%20r%3D%2246%22%20fill%3D%22%23fff%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%223%22/%3E%3Cg%20transform%3D%22rotate%280%29%22%3E%3Cpath%20d%3D%22M-6%20-4%20L-2%20-26%20C0%20-35%2012%20-33%2011%20-23%20L9%20-6%20L22%20-6%20C29%20-6%2029%203%2023%204%20C29%206%2028%2014%2022%2015%20C27%2018%2025%2025%2019%2025%20C22%2030%2018%2033%2012%2033%20L-6%2033%20Z%22%20fill%3D%22%23ffd9a8%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.5%22%20stroke-linejoin%3D%22round%22/%3E%3Crect%20x%3D%22-22%22%20y%3D%22-4%22%20width%3D%2214%22%20height%3D%2237%22%20rx%3D%223%22%20fill%3D%22%23ffd9a8%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.5%22%20stroke-linejoin%3D%22round%22/%3E%3Cpath%20d%3D%22M9%204%20L23%204%20M9%2015%20L22%2015%20M9%2025%20L19%2025%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20fill%3D%22none%22/%3E%3C/g%3E%3C/g%3E%3Cg%20transform%3D%22translate%28280%2C50%29%22%3E%3Ccircle%20r%3D%2246%22%20fill%3D%22%23fff%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%223%22/%3E%3Cg%20transform%3D%22rotate%2890%29%22%3E%3Cpath%20d%3D%22M-6%20-4%20L-2%20-26%20C0%20-35%2012%20-33%2011%20-23%20L9%20-6%20L22%20-6%20C29%20-6%2029%203%2023%204%20C29%206%2028%2014%2022%2015%20C27%2018%2025%2025%2019%2025%20C22%2030%2018%2033%2012%2033%20L-6%2033%20Z%22%20fill%3D%22%23ffd9a8%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.5%22%20stroke-linejoin%3D%22round%22/%3E%3Crect%20x%3D%22-22%22%20y%3D%22-4%22%20width%3D%2214%22%20height%3D%2237%22%20rx%3D%223%22%20fill%3D%22%23ffd9a8%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.5%22%20stroke-linejoin%3D%22round%22/%3E%3Cpath%20d%3D%22M9%204%20L23%204%20M9%2015%20L22%2015%20M9%2025%20L19%2025%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20fill%3D%22none%22/%3E%3C/g%3E%3C/g%3E%3Cg%20transform%3D%22translate%28470%2C50%29%22%3E%3Ccircle%20r%3D%2246%22%20fill%3D%22%23fff%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%223%22/%3E%3Cg%20transform%3D%22rotate%28180%29%22%3E%3Cpath%20d%3D%22M-6%20-4%20L-2%20-26%20C0%20-35%2012%20-33%2011%20-23%20L9%20-6%20L22%20-6%20C29%20-6%2029%203%2023%204%20C29%206%2028%2014%2022%2015%20C27%2018%2025%2025%2019%2025%20C22%2030%2018%2033%2012%2033%20L-6%2033%20Z%22%20fill%3D%22%23ffd9a8%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.5%22%20stroke-linejoin%3D%22round%22/%3E%3Crect%20x%3D%22-22%22%20y%3D%22-4%22%20width%3D%2214%22%20height%3D%2237%22%20rx%3D%223%22%20fill%3D%22%23ffd9a8%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.5%22%20stroke-linejoin%3D%22round%22/%3E%3Cpath%20d%3D%22M9%204%20L23%204%20M9%2015%20L22%2015%20M9%2025%20L19%2025%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20fill%3D%22none%22/%3E%3C/g%3E%3C/g%3E%3C/svg%3E",
+     "ratio": 0.18,
+     "breite": 90
+    },
+    {
+     "typ": "text",
+     "text": "Kreise einen Daumen ein: hoch heißt **ja**, quer heißt **fast**, runter heißt **noch nicht**."
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Male: Hier muss noch etwas fest werden.",
+     "loesung": "Zum Beispiel: ein Bild der Rassel mit einem Kreis um den Deckel.",
+     "z": 0
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       ""
+      ]
+     ],
+     "zl": 1,
+     "sp": 1,
+     "kopf": false,
+     "zh": 60
+    }
+   ]
+  }
+ ]
+}

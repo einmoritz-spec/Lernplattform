@@ -1,0 +1,437 @@
+{
+ "thema": "mathe/schriftliche-subtraktion",
+ "titel": "Dein Turm, mein Turm: Wie viel guckt oben über?",
+ "kurz": "Die Kinder vergleichen Würfeltürme im Spiel, stecken die fehlenden Würfel auf und malen das überstehende Stück.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "quellenThemen": [
+  "mathe/einspluseins",
+  "mathe/zahlen-bis-20"
+ ],
+ "plan": {
+  "grobziel": "Unterschiede zweier Anzahlen beim Vergleichen und Ergänzen von Türmen bestimmen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Zahl und Operation",
+   "quelle": {
+    "id": "th26-m-3",
+    "t": "in dynamischen und statischen Situationen (z. B. Hinzufügen, Vereinigen, Vergleichen, Wegnehmen, Vervielfachen und Teilen) die Grundrechenoperationen erkennen und anwenden"
+   }
+  },
+  "amk": [
+   "Mathematisch darstellen",
+   "Mathematisch kommunizieren"
+  ],
+  "kinderziel": "Heute finde ich heraus, wie viel mehr ein Turm hat und wie viele dem kleinen fehlen.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an zwei nebeneinander stehenden Türmen",
+     "mass": "sicher",
+     "inhalt": "das überstehende Stück",
+     "op": "zeigen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit Würfelzahlen bis 3",
+     "erw": "bevor die Türme gebaut sind"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "durch Aufstecken andersfarbiger Würfel",
+     "mass": "richtig",
+     "inhalt": "die fehlende Anzahl bis zur gleichen Höhe",
+     "op": "bestimmen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "Würfel für Würfel",
+     "erw": "durch Vorhersagen und Nachprüfen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "im Gespräch im Halbkreis",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "dass ganz verschiedene Türme gleich weit auseinander sein können"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "an zwei Turmpaaren mit dem Satz „Bei beiden gucken 3 drüber“",
+     "erw": "mit einem eigenen dritten Turmpaar"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "auf dem Karoblatt",
+     "mass": "sorgfältig",
+     "inhalt": "ein Turmpaar mit rot gefärbtem Überstand",
+     "op": "malen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit den echten Türmen als Vorlage",
+     "erw": "mit allen Paaren bis 10 mit dem Unterschied 4"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Zwei Türme",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Stellt wortlos zwei Türme nebeneinander auf den Boden, einen aus 8 blauen und einen aus 5 gelben Steckwürfeln. Wartet.\nFragt: „Wer hat mehr?“ und dann: „Wie viel mehr? Zeig es mit dem Finger.“\nLässt ein Kind die Würfel abdecken, die beide haben, und zeigen, was übersteht.\nSagt den Satz vor: „Der blaue Turm ist um 3 höher.“",
+    "kinder": "Zeigen auf den höheren Turm.\nZeigen am Turm das Stück, das oben übersteht, und zählen: „1, 2, 3.“\nSprechen nach: „Der blaue ist um 3 höher.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "2 Türme aus 8 blauen und 5 gelben Würfeln"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Satz an der Tafel"
+     }
+    ],
+    "kommentar": "Die Türme stehen auf derselben Höhe, deshalb sieht man den Unterschied, ohne etwas wegzunehmen. Das Zeigen geht dem Rechnen voraus."
+   },
+   {
+    "phase": "Würfelspiel: Wer guckt drüber?",
+    "min": 11,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Lernspiel"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Macht das Spiel mit einem Kind vor: beide würfeln, bauen und stellen die Türme nebeneinander.\nSagt: „Wer den höheren Turm hat, bekommt so viele Steine, wie oben überstehen.“\nGeht herum und fragt: „Wo fängt das Überstehen an? Zeig es mir.“",
+    "kinder": "Würfeln, bauen und vergleichen.\nZeigen mit dem Finger auf die überstehenden Würfel und zählen sie laut.\nDas Kind mit dem höheren Turm nimmt so viele Steine. Bei gleicher Höhe nimmt niemand etwas.\nBauen die Türme ab und würfeln neu.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Paar 20 Steckwürfel in zwei Farben, 2 Würfel, 30 Muggelsteine"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Spielregel in Zeichen"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Jede Runde stellt dieselbe Frage mit neuen Zahlen. Die Steine geben dem Unterschied eine Menge, die man anfassen kann.",
+    "auftrag": [
+     "11 Minuten",
+     "Würfelt, baut Türme und zählt, was übersteht.",
+     "Zu zweit mit zwei Würfeln",
+     "Spielregel in Zeichen, Lehrkraft",
+     "Fertig, wenn das Zeichen ertönt.",
+     "Das andere Kind zählt nach.",
+     "Türmespiel"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Würfelt mit einem Würfel, auf dem nur 1, 2 und 3 Punkte stehen, und zählt mit dem Finger."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Würfelt mit dem normalen Würfel und sagt den Unterschied, bevor die Türme gebaut sind."
+     }
+    ]
+   },
+   {
+    "phase": "Der kleine Turm will wachsen",
+    "min": 7,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Erkunden",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Zeigt an zwei Türmen (7 und 4): „Der kleine will so groß sein wie der große. Wie viele Würfel fehlen? Ratet erst.“\nLegt eine dritte Würfelfarbe bereit und lässt aufstecken.\nFragt: „Stimmt deine Zahl? Wo sind die neuen Würfel?“",
+    "kinder": "Raten leise eine Zahl und zeigen sie mit den Fingern.\nStecken die rote Farbe auf, bis beide Türme gleich hoch sind, und zählen nur die roten.\nSagen: „3 haben gefehlt.“\nSpielen noch zwei Runden mit eigenen Würfelzahlen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Paar 6 rote Steckwürfel zusätzlich"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Satz an der Tafel"
+     }
+    ],
+    "kommentar": "Das Aufstecken macht aus dem Vergleichen ein Ergänzen: Die fehlenden Würfel haben eine eigene Farbe und lassen sich zählen. Später hilft diese Sicht beim Auffüllen.",
+    "auftrag": [
+     "7 Minuten",
+     "Stecke so viele rote Würfel auf, dass beide Türme gleich hoch sind.",
+     "Zu zweit, abwechselnd raten und stecken",
+     "Satz „… haben gefehlt“",
+     "Fertig, wenn beide Türme gleich hoch sind.",
+     "Beide zählen die roten Würfel.",
+     "Turmpaare ergänzen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Baut den kleinen Turm neben den großen und steckt einen Würfel nach dem anderen auf."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Sagt die fehlende Zahl, ohne zu stecken, und prüft dann."
+     }
+    ]
+   },
+   {
+    "phase": "Mein Turmpaar malen",
+    "min": 11,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Zeigt am Karoblatt, wie ein Kästchen ein Würfel wird: zwei Türme, unten auf derselben Linie.\nSagt: „Male das Stück, das übersteht, rot an.“\nGeht herum und fragt: „Wie viel höher ist dein Turm?“\nSchreibt auf Wunsch die Zahl daneben.",
+    "kinder": "Malen zwei Türme aus Kästchen, beide beginnen auf der unteren Linie.\nMalen die überstehenden Kästchen rot an.\nSagen: „Meiner ist um 3 höher.“\nWer schon fertig ist, malt ein zweites Paar mit derselben roten Höhe.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Kind 1 Karoblatt (2 cm Kästchen), Buntstifte"
+     }
+    ],
+    "kommentar": "Beim Malen wird die Handlung zum Bild. Die gemeinsame Grundlinie ist die Bedingung dafür, dass der Unterschied richtig zu sehen ist.",
+    "auftrag": [
+     "11 Minuten",
+     "Male zwei Türme und färbe das Überstehende rot.",
+     "Allein",
+     "Eigene Türme als Vorlage stehen lassen",
+     "Fertig, wenn das Rote zu sehen ist und du den Satz sagen kannst.",
+     "Sag es deinem Nachbarkind.",
+     "Bild vom Turmpaar"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Baut zuerst die zwei Türme, legt sie aufs Papier und malt am Rand entlang Kästchen für Kästchen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Sucht alle Turmpaare bis 10 Würfel, bei denen 4 überstehen, und malt sie: 5 und 1, 6 und 2 und so weiter."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Gleich viel drüber",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Galeriegang",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Legt die Bilder in den Halbkreis und lässt kurz schauen.\nBaut zwei Paare: 7 und 4, daneben 5 und 2. Fragt: „Ganz verschiedene Türme. Was ist gleich?“\nBaut 6 und 6: „Wie viel steht hier über?“\nFragt: „Findet noch ein Paar mit 3 obendrauf.“\nDaumenprobe: „Ich kann zeigen, wie viel mehr ein Turm hat.“",
+    "kinder": "Schauen auf die Bilder und zeigen auf ein rotes Stück.\nStellen fest: „Bei beiden gucken 3 drüber.“\nSagen bei 6 und 6: „Nichts steht über, sie sind gleich.“\nNennen zum Beispiel 6 und 3.\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Kinderbilder, Steckwürfel für die zwei Turmpaare"
+     }
+    ],
+    "kommentar": "Die zwei verschiedenen Paare zeigen, dass der Unterschied nicht an der Höhe eines Turms hängt. Das gleich hohe Paar macht klar, was kein Unterschied heißt."
+   }
+  ],
+  "material": "Je Paar (12): 20 Steckwürfel in zwei Farben und 6 rote, 2 Würfel (für Basis-Paare 2 Würfel mit 1, 2, 3, 1, 2, 3), 30 Muggelsteine\nJe Kind: 1 Karoblatt mit 2 cm Kästchen, Buntstifte\nLehrkraft: 2 Türme (8 blau, 5 gelb) und Würfel für die Paare 7 und 4, 5 und 2, 6 und 6",
+  "notizen": "Didaktischer Schwerpunkt\n– Kern: Zwei Mengen bleiben liegen und werden verglichen. Das Überstehende ist der Unterschied.\n– Der Weg zum Ergänzen: Die fehlenden Würfel werden aufgesteckt und in eigener Farbe gezählt.\n– Keine Rechenzeichen und kein Fachwort. Die Kinder sprechen „um 3 höher“ und „3 fehlen“.\nDifferenzierung\n– Basis: Zahlen bis 3, Türme als Vorlage beim Malen.\n– Erweitert: vorhersagen, alle Paare mit Unterschied 4 (5 und 1 bis 10 und 6).\n– Alle würfeln, bauen, zählen und malen.\nPlan B\n– Ohne Steckwürfel werden Muggelsteine in zwei Reihen nebeneinandergelegt, Anfang an Anfang.\nBeobachten\n– Wer beide Türme ganz zählt statt nur das Überstehende, bekommt die Frage: „Wie viele haben beide?“\nWenn die Zeit knapp wird\n– Das zweite Bild entfällt, im Halbkreis reicht das Paar 7 und 4 neben 5 und 2.",
+  "sachanalyse": "Ergänzen und Abziehen\n– Abziehen und Ergänzen sollen möglichst ab Klasse 1 gleich viel Platz im Unterricht haben [[pkbbi2 5]]\n– Später wird beim Auffüllen aus einer Minusaufgabe eine Ergänzungsaufgabe [[pkbbi2 5]]\n– Manchmal ist Ergänzen der geschickte Weg, etwa von 698 bis 701 [[pkbsr 2]]\nUnterschiede bestimmen\n– Ein Unterschied kann in Bewegung (Ergänzen) oder ruhend (Vergleichen) bestimmt werden [[pkarsv 24]]\n– Anzahlen lassen sich durch Abzählen oder durch Eins-zu-eins-Zuordnung vergleichen [[pkazvh 1]]\n– Das Bestimmen des Unterschieds bereitet Ergänzungsaufgaben wie 5 + __ = 8 vor [[pkazvh 1]]\n– Manche zählen als Unterschied die Zahlen, die zwischen den beiden Zahlen liegen [[pkasvh 3]]\n– Darstellungen mit Material, Bild und Sprache werden immer wieder verbunden [[pkarsv 20]]",
+  "lernvoraussetzungen": "Die Kinder zählen bis 10 sicher ab, können Steckwürfel zu Türmen zusammenstecken und Würfelbilder lesen. Lesen und Schreiben sind nicht nötig.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Anzahlen bis 10 abzählen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "Würfelbilder erkennen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "mit einem Partnerkind abwechseln",
+     "kb": "selbst",
+     "tz": [
+      1,
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "„Mehr“ heißt: der ganze höhere Turm wird gezählt, nicht nur das Überstehende."
+    },
+    {
+     "t": "Zwei Türme lassen sich auch vergleichen, wenn sie nicht auf derselben Linie stehen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Würfel nur bis 3 und Türme als Vorlage für Kinder, die mehr Zeit brauchen",
+     "art": "diff"
+    },
+    {
+     "t": "Vorhersagen und Paare mit Unterschied 4 für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "„Höher“, „fehlen“ und „gleich“ mit Gesten begleiten",
+     "art": "sprache"
+    },
+    {
+     "t": "Eine Unterlage je Paar, damit die Türme auf derselben Höhe stehen",
+     "art": "material"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "12 Schalen mit Steckwürfeln in zwei Farben, 6 roten, 2 Würfeln und 30 Muggelsteinen packen",
+    "tage": 1
+   },
+   {
+    "t": "4 Würfel mit den Zahlen 1, 2, 3 bekleben (für die Basis-Paare)",
+    "tage": 1
+   },
+   {
+    "t": "Karoblätter mit 2 cm Kästchen kopieren",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Spielregel in Zeichen",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Beide würfeln",
+      "r": "",
+      "bild": "zeichen:zuzweit"
+     },
+     {
+      "v": "Turm bauen",
+      "r": "",
+      "bild": "zeichen:bauen"
+     },
+     {
+      "v": "Daneben stellen und schauen",
+      "r": "",
+      "bild": "zeichen:schauen"
+     },
+     {
+      "v": "Steine holen",
+      "r": "",
+      "bild": "zeichen:holen"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Satz an der Tafel",
+    "art": "text",
+    "text": "Der … Turm ist um … höher.\n… Würfel haben gefehlt."
+   }
+  ],
+  "ziele": [
+   "Der Schüler kann an zwei nebeneinander stehenden Türmen sicher das überstehende Stück zeigen.",
+   "Der Schüler kann durch Aufstecken andersfarbiger Würfel richtig die fehlende Anzahl bis zur gleichen Höhe bestimmen.",
+   "Der Schüler kann im Gespräch im Halbkreis mit eigenen Worten erklären, dass ganz verschiedene Türme gleich weit auseinander sein können.",
+   "Der Schüler kann auf dem Karoblatt sorgfältig ein Turmpaar mit rot gefärbtem Überstand malen."
+  ]
+ },
+ "blaetter": []
+}

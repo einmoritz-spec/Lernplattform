@@ -1,0 +1,767 @@
+{
+ "thema": "mathe/ebene-figuren",
+ "titel": "Kein Platz mehr! Duell mit zwölf Fünferlingen",
+ "kurz": "Die Kinder bauen die zwölf Fünferlinge, spielen ein Legeduell, sagen Lagen vor dem Anfassen voraus und erfinden Rätsellücken.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Fünferlinge aus Quadraten in der Vorstellung drehen und wenden und voraussagen, ob sie in eine Lücke passen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Raum und Form",
+   "quelle": {
+    "id": "th26-m-16",
+    "t": "mit geometrischen Objekten in der Vorstellung operieren (z. B. zerlegen, falten, bauen, spiegeln, drehen, kippen) und das Ergebnis voraussagen"
+   }
+  },
+  "amk": [
+   "Probleme mathematisch lösen",
+   "Mathematisch kommunizieren"
+  ],
+  "kinderziel": "Heute sage ich voraus, ob ein Teil in eine Lücke passt, bevor ich es anfasse.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit fünf Quadraten",
+     "mass": "nach der Regel Seite an Seite",
+     "inhalt": "verschiedene Fünferlinge",
+     "op": "legen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "pk": [
+     "Probleme mathematisch lösen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit den großen Teilen an der Tafel als Vergleich",
+     "erw": "indem er begründet, warum ein gedrehtes Teil nicht neu ist"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an einer Lücke auf dem Spielfeld",
+     "mass": "vor dem Anfassen",
+     "inhalt": "die Lage eines passenden Teils",
+     "op": "voraussagen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "III",
+    "pk": [
+     "Probleme mathematisch lösen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Teil in der Hand, das er neben die Lücke hält und dreht",
+     "erw": "ohne das Teil zu berühren, mit der Angabe, ob es umgedreht werden muss"
+    },
+    "quelle": {
+     "id": "th26-m-16",
+     "t": "mit geometrischen Objekten in der Vorstellung operieren (z. B. zerlegen, falten, bauen, spiegeln, drehen, kippen) und das Ergebnis voraussagen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "im Gespräch mit dem Spielpartner",
+     "mass": "mit „drehen“ und „umdrehen“",
+     "inhalt": "seinen Zug",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit den Wortkarten „drehen“, „umdrehen“, „verschieben“ neben dem Spielfeld",
+     "erw": "mit einer Gewinnidee, warum eine Lücke dem Gegner schadet"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "auf dem Raster der Rätselkarte",
+     "mass": "lösbar und genau auf den Linien",
+     "inhalt": "eine Lücke aus zehn Kästchen",
+     "op": "entwerfen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "III",
+    "pk": [
+     "Probleme mathematisch lösen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "indem er zwei Teile nebeneinander legt und außen umfährt",
+     "erw": "mit einer zweiten Lösung oder einer Lücke, die auf den ersten Blick anders aussieht"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Wie viele Figuren aus fünf Quadraten?",
+    "min": 12,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Präsentation",
+     "Erkunden"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Hält fünf große Quadrate hoch, legt sie Seite an Seite zu einer Stange und dann zu einem Kreuz. Nennt die Regel: „Ganze Seite an ganze Seite.“\nSagt: „Legt zu zweit drei verschiedene Figuren aus euren 15 Quadraten.“\nSammelt nach 6 Minuten: Zu jeder neuen Figur hängt ein großes Teil an die Tafel.\nHält ein Teil gedreht daneben: „Neu oder dasselbe? Beweist es.“\nFragt bei Lücken: „Wer findet eine, die hier fehlt?“ Am Ende hängen 12.",
+    "kinder": "Legen drei Figuren und kontrollieren die Regel.\nZeigen ihre Figuren und vergleichen mit der Tafel.\nDrehen oder wenden das große Teil, bis es deckungsgleich ist, und sagen „dasselbe“.\nGeben den Teilen Namen nach Buchstaben, zum Beispiel T, L, X.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Paar 15 Quadrate (Kantenlänge etwa 2 cm)"
+     },
+     {
+      "typ": "frei",
+      "name": "12 große Fünferlinge aus Karton mit Magnet"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Die zwölf Fünferlinge"
+     }
+    ],
+    "kommentar": "Drei Figuren je Paar reichen, damit die Klasse gemeinsam zwölf findet. Der Streit um gedrehte Doppelte klärt früh, was „verschieden“ heißt."
+   },
+   {
+    "phase": "Werkstatt: Unsere Spielsteine",
+    "min": 13,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Teilt jedem Paar zwei Kartonblätter mit dem Kästchenfeld aus.\nSagt: „Jedes Kind zeichnet sechs der zwölf Teile auf seine Kästchen und schneidet sie aus. Zusammen habt ihr jedes genau einmal.“\nZeigt, wie man die Liste an der Tafel abhakt: F, I, L, N, P, T für das linke Kind, U, V, W, X, Y, Z für das rechte.",
+    "kinder": "Zeichnen die Umrisse auf die Kästchenlinien.\nSchneiden aus und legen die Teile zum Vergleich auf das große Vorbild.\nPrüfen gegenseitig: Sind es fünf Kästchen? Sind alle zwölf da?",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Kind 1 Schere, 1 Buntstift, 1 Briefumschlag"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Beim Zeichnen wird jede Form noch einmal Kästchen für Kästchen nachgebaut. Die Teile passen genau auf das Spielfeld.",
+    "auftrag": [
+     "13 Minuten",
+     "Zeichne sechs Fünferlinge und schneide sie aus.",
+     "Zu zweit, jedes Kind sechs Teile",
+     "Große Teile an der Tafel, Partnerkontrolle",
+     "Fertig, wenn alle zwölf im Umschlag liegen.",
+     "Teile zählen und Kästchen nachzählen",
+     "Spielsteine"
+    ]
+   },
+   {
+    "phase": "Duell, Runde 1",
+    "min": 14,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Lernspiel"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Zeigt mit einem Kind zwei Züge und liest die Spielregeln vor.\nLegt die Wortkarten „drehen“, „umdrehen“, „verschieben“ auf jeden Tisch.\nGeht herum und fragt: „Welches Teil bekommst du hier noch unter?“",
+    "kinder": "Legen abwechselnd ein Teil auf das Feld und sagen dazu, wie sie es gedreht haben.\nWer nicht mehr legen kann, hat verloren. Sie räumen ab, das andere Kind beginnt.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Spielsteine"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Spielregeln"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Wortkarten"
+     }
+    ],
+    "kommentar": "Im Spiel sucht jedes Kind von selbst nach Lagen, die noch passen. Probieren ist in Runde 1 erlaubt.",
+    "auftrag": [
+     "14 Minuten",
+     "Spielt „Kein Platz mehr“.",
+     "Zu zweit",
+     "Spielregeln, Wortkarten",
+     "Fertig, wenn zwei Spiele gespielt sind.",
+     "Der Gegner prüft: nichts liegt übereinander",
+     "Duell auf dem 8 mal 8 Feld"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Spielt auf dem 6 mal 6 Feld (mit Stift umrandet) und darf jedes Teil probeweise auflegen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Spielt auf 8 mal 8 und sagt vor jedem Zug, wie das Teil liegen wird."
+     }
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Dreh dich wie ein Teil",
+    "min": 4,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [],
+    "lehrer": "Ruft: „Vierteldrehung nach rechts! Halbe Drehung! Ganze Drehung!“",
+    "kinder": "Stehen auf, drehen sich und prüfen, wohin sie jetzt schauen.",
+    "medien": [],
+    "kommentar": "Kurz bewegen und dabei das Wort Drehung am eigenen Körper erleben."
+   },
+   {
+    "phase": "Spielpause: Erst sagen, dann legen",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Legt an der Magnettafel eine Lücke, in die nur das T passt, wenn man es dreht.\nVerlangt: „Hände weg. Welches Teil passt? Wie muss es liegen?“\nLässt die Vorhersage aussprechen und dann prüfen.\nZeigt eine zweite Lücke für das L, das umgedreht werden muss.\nFragt: „Wann reicht Drehen nicht?“",
+    "kinder": "Stellen sich die Lage vor und sagen zum Beispiel: „Das T passt, wenn ich es drehe, sodass der Stiel nach oben zeigt.“\nPrüfen am Teil und vergleichen mit der Ansage.\nAntworten: „Beim L braucht man manchmal die Rückseite.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "große Teile, Magnettafel mit Kästchenraster"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Lücken für die Spielpause"
+     }
+    ],
+    "kommentar": "Die Ansage vor dem Anfassen zwingt zum Drehen im Kopf. Handeln bleibt als Kontrolle erhalten [[pkcpeb 1]]."
+   },
+   {
+    "phase": "Duell, Runde 2: Lücken verbauen",
+    "min": 12,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Lernspiel"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Gibt den neuen Auftrag: „Lege so, dass dein Gegner möglichst schlecht anlegen kann. Vor jedem Zug: erst sagen, wohin und wie.“\nStoppt nach 8 Minuten und fragt zwei Paare nach ihrer Idee.",
+    "kinder": "Sagen jeden Zug an, legen dann.\nSuchen Lücken, in die nur ein bestimmtes Teil passt, und berichten: „Ich lasse Lücken mit weniger als fünf Kästchen, da passt nichts mehr.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Spielsteine"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Mit dem neuen Ziel denken die Kinder einen Zug voraus. Die Idee der zu kleinen Lücke ist eine erste Strategie.",
+    "auftrag": [
+     "12 Minuten",
+     "Erst ansagen, dann legen. Verbaue deinem Gegner den Platz.",
+     "Zu zweit",
+     "Wortkarten",
+     "Fertig, wenn ein Kind nicht mehr legen kann.",
+     "Die Ansage mit dem gelegten Teil vergleichen",
+     "Duell mit Strategie"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "6 mal 6 Feld; die Ansage darf beim Halten des Teils gemacht werden."
+     },
+     {
+      "n": "Erweitert",
+      "t": "8 mal 8 Feld; erst die ganze Ansage, dann das Teil anfassen. Eine Gewinnidee erklären."
+     }
+    ]
+   },
+   {
+    "phase": "Rätselwerkstatt: Zwei Teile, eine Lücke",
+    "min": 17,
+    "soz": [
+     "pa",
+     "ea"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Zeigt Seite 2: „Legt zwei Teile nebeneinander, umfahrt nur den Außenrand. Schreibt die zwei Buchstaben auf die Rückseite.“\nLässt die Karten mit dem Nachbarpaar tauschen.\nFragt beim Herumgehen: „Gibt es noch eine zweite Lösung?“",
+    "kinder": "Legen zwei Teile, zeichnen den Umriss und notieren die Lösung verdeckt.\nLösen die Karte des Nachbarpaars: erst die Teile nennen, dann auflegen.\nMelden zurück, ob es eine weitere Lösung gibt.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Spielsteine"
+     }
+    ],
+    "kommentar": "Eine Lücke zu entwerfen heißt, zwei Formen als eine neue Form zu sehen. Beim Lösen wird die Vorhersage sofort geprüft.",
+    "auftrag": [
+     "17 Minuten",
+     "Erfinde eine Lücke aus 10 Kästchen und löse die Lücke eines anderen Paars.",
+     "Erst allein zeichnen, dann mit dem Nachbarpaar tauschen",
+     "Spielsteine, Beispiel an der Tafel",
+     "Fertig, wenn deine Karte gelöst ist und du eine fremde gelöst hast.",
+     "Teile auflegen: nichts ragt heraus, nichts bleibt frei",
+     "Rätselkarte"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt die beiden Teile direkt auf das Raster und umfährt sie. Darf beim Lösen probieren."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zeichnet die Lücke erst aus der Vorstellung, prüft dann mit den Teilen und sucht eine zweite Lösung."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Was hat beim Vorhersagen geholfen?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Zielscheibe"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Hält eine Rätselkarte hoch: „Wie hast du herausgefunden, welche Teile passen?“\nSammelt Tricks an der Tafel.\nZielscheibe: „Ich kann ein Teil im Kopf drehen.“ Jedes Kind klebt einen Punkt.",
+    "kinder": "Nennen Tricks: „Ich suche zuerst die lange Seite.“ „Ich drehe das Teil im Kopf Stück für Stück.“\nKleben ihren Punkt nah zur Mitte oder weiter außen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Rätselkarte"
+     },
+     {
+      "typ": "frei",
+      "name": "Zielscheibe an der Tafel, 24 Klebepunkte"
+     }
+    ],
+    "kommentar": "Die Tricks werden für die nächsten Spiele sichtbar gemacht."
+   }
+  ],
+  "material": "Je Paar: 15 Quadrate zum Legen, 2 Scheren, 2 Buntstifte, 1 Briefumschlag\nLehrkraft: 12 Fünferlinge aus Karton mit Kantenlänge 5 cm und Magneten, Raster mit 5 cm großen Kästchen an der Magnettafel, 24 Klebepunkte\nKopien von Blatt b1 je Paar: Seite 1 zweimal auf Karton (Spielsteine) und einmal auf Papier (Spielfeld), Seite 2 zweimal auf Papier",
+  "notizen": "Didaktischer Schwerpunkt\n– Kern: Wer ein Teil im Kopf dreht und wendet, kann vorhersagen, ob es passt. Das Handeln prüft die Vorhersage.\n– Kein Sortieren nach Ecken. Flächeninhalt wird nur nebenbei sichtbar: jedes Teil hat 5 Kästchen.\nStrategie\n– Es gibt keine einfache Siegregel. Eine tragfähige Idee ist, Lücken unter 5 Kästchen zu erzeugen und Platz für eigene Formen zu lassen.\nDifferenzierung\n– Basis: kleines Feld, Teil in der Hand, Lücke durch Umfahren.\n– Erweitert: großes Feld, Ansage ohne Anfassen, Gewinnidee, zweite Lösung.\nSchnelle Paare\n– Versuchen, alle zwölf Teile so zu legen, dass höchstens vier Kästchen frei bleiben.\nWenn die Zeit knapp wird\n– Die zweite Spielrunde auf 6 Minuten kürzen. Die Rätselkarte bleibt.",
+  "sachanalyse": "Fünferlinge\n– Pentominos sind Figuren aus fünf Quadraten, die Seite an Seite liegen, und es gibt zwölf verschiedene [[pkcgag 20]] [[pkcpeb 2]]\n– Vorausgesetzt ist, dass die Legeregeln bekannt sind: nicht über den Rand legen und nichts überlappen [[pkcpeb 1]]\n– Kinder prüfen Pentominos auf Deckungsgleichheit, indem sie sie drehen und wenden, und kontrollieren sich selbst [[pkcpeb 1–2]]\nSpielen und Rätseln\n– Zur Lernumgebung in Klasse 3 gehören Flächen aus zwei Pentominos, weitere Lösungen und eigene Rätselkarten [[pkcpab pkcpab:1]]\n– Freies Legen, Auslegen, Zeichnen und Spielen bereiten das Drehen und Spiegeln im Kopf vor [[pkcpeb 1]]\nSprechen über das Vorgehen\n– Die Frage, ob man ein Teil ablegen kann, ohne zu probieren, regt das Nachdenken an [[pkcgag 47]]\n– Probieren ohne Gespräch bringt wenig, weil sich Lösungswege dann nicht besprechen lassen [[pkcgag 42–43]]",
+  "lernvoraussetzungen": "Die Kinder können bis 10 sicher zählen, auf Kästchenlinien schneiden und die Wörter drehen und umdrehen an einem Blatt Papier zeigen. Erfahrungen mit Legeformen sind hilfreich.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Kästchen abzählen",
+     "kb": "sach",
+     "tz": [
+      1,
+      4
+     ]
+    },
+    {
+     "t": "auf Linien zeichnen und schneiden",
+     "kb": "methode",
+     "tz": [
+      1,
+      4
+     ]
+    },
+    {
+     "t": "Spielregeln einhalten und verlieren können",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Ein gedrehtes oder gespiegeltes Teil ist ein neues Teil."
+    },
+    {
+     "t": "Was auf den ersten Blick nicht passt, passt auch gedreht nicht."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Kleines Feld und Teil in der Hand für Kinder, die noch probieren müssen",
+     "art": "diff"
+    },
+    {
+     "t": "Ansage ohne Anfassen und zweite Lösung für sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "drehen, umdrehen und verschieben mit Handbewegung einführen",
+     "art": "sprache"
+    },
+    {
+     "t": "Spielsteine aus Karton, damit sie sich nicht biegen",
+     "art": "material"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "12 große Fünferlinge aus Karton mit Kantenlänge 5 cm schneiden und Magnete ankleben",
+    "tage": 3
+   },
+   {
+    "t": "Blatt b1 kopieren: Seite 1 je Paar zweimal auf dünnen Karton und einmal auf Papier, Seite 2 je Kind",
+    "tage": 2
+   },
+   {
+    "t": "15 Quadrate je Paar abzählen",
+    "tage": 1
+   },
+   {
+    "t": "Ein Spiel gegen eine zweite Person ausprobieren",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Die zwölf Fünferlinge",
+    "art": "text",
+    "text": "■ ist ein Quadrat, □ ist leer. Jede Zeile ist eine Reihe.\nF: □■■ / ■■□ / □■□\nI: ■■■■■\nL: ■□ / ■□ / ■□ / ■■\nN: □■ / □■ / ■■ / ■□\nP: ■■ / ■■ / ■□\nT: ■■■ / □■□ / □■□\nU: ■□■ / ■■■\nV: ■□□ / ■□□ / ■■■\nW: ■□□ / ■■□ / □■■\nX: □■□ / ■■■ / □■□\nY: □■ / ■■ / □■ / □■\nZ: ■■□ / □■□ / □■■"
+   },
+   {
+    "id": "k2",
+    "name": "Spielregeln",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Legt alle zwölf Teile offen neben das Feld.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Legt abwechselnd ein Teil auf freie Kästchen. Ihr dürft drehen und umdrehen.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Kein Teil liegt auf einem anderen oder ragt über den Rand.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Wer kein Teil mehr legen kann, hat verloren.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Wortkarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "drehen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "umdrehen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "verschieben",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Lücken für die Spielpause",
+    "art": "text",
+    "text": "Auf dem Tafelraster mit dicker Kreide umranden, ■ = Lücke.\nLücke 1 (T, gedreht): □■□ / □■□ / ■■■\nLücke 2 (L, umgedreht): □■ / □■ / □■ / ■■\nLücke 3 für Schnelle (W): ■■□ / □■■ / □□■"
+   }
+  ],
+  "ziele": [
+   "Der Schüler kann mit fünf Quadraten nach der Regel Seite an Seite verschiedene Fünferlinge legen.",
+   "Der Schüler kann an einer Lücke auf dem Spielfeld vor dem Anfassen die Lage eines passenden Teils voraussagen.",
+   "Der Schüler kann im Gespräch mit dem Spielpartner mit „drehen“ und „umdrehen“ seinen Zug beschreiben.",
+   "Der Schüler kann auf dem Raster der Rätselkarte lösbar und genau auf den Linien eine Lücke aus zehn Kästchen entwerfen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Spielfeld und Rätselkarte",
+   "s": {
+    "titel": "Kein Platz mehr!",
+    "groesse": 14,
+    "lin": "3"
+   },
+   "bs": [
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 8,
+     "sp": 8,
+     "kopf": false,
+     "zh": 23,
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau"
+    },
+    {
+     "typ": "umbruch"
+    },
+    {
+     "typ": "text",
+     "text": "**Unsere Rätsellücke:** Lege zwei Teile nebeneinander. Umfahre nur den Außenrand.\nSchreibe die zwei Buchstaben auf die Rückseite. Dann tauscht."
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 6,
+     "sp": 8,
+     "kopf": false,
+     "zh": 23,
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau"
+    }
+   ]
+  }
+ ]
+}

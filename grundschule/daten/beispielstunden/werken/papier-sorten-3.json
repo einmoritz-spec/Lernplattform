@@ -1,0 +1,379 @@
+{
+ "thema": "werken/papier-sorten",
+ "titel": "Wir sind Fasern! Wie aus einem Baum ein Blatt Papier wird",
+ "kurz": "Die Kinder entdecken Härchen an der Risskante, spielen den Weg der Fasern mit dem Körper und legen die Kette vom Baum zur Rolle.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "quellenThemen": [
+  "werken/kleisterpapier-schoepfen"
+ ],
+ "plan": {
+  "grobziel": "Den Weg der Papiergewinnung vom Baum zum Papier spielend nachvollziehen und mit eigenen Worten beschreiben",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-we-2",
+    "t": "den Prozess der Papiergewinnung vom Baum zum Papier nachvollziehen und beschreiben"
+   }
+  },
+  "kinderziel": "Heute spiele ich eine Faser und erfahre, wie aus einem Baum Papier wird.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an der Risskante mit der Lupe",
+     "mass": "genau",
+     "inhalt": "die feinen Fasern",
+     "op": "entdecken"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "am dicken Packpapier mit Hilfe beim Halten der Lupe",
+     "erw": "an zwei Papieren und mit einem Vergleich"
+    },
+    "daw": "erkundenT"
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Bewegungsgeschichte",
+     "mass": "aufmerksam und in der richtigen Reihenfolge",
+     "inhalt": "den Weg der Fasern vom Baum bis zum Blatt",
+     "op": "darstellen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "nach dem Vormachen der Lehrkraft",
+     "erw": "und dabei selbst sagen, was als Nächstes kommt"
+    },
+    "daw": "ausfuehren"
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "zu zweit an den gelegten Bildern",
+     "mass": "mit den Wörtern zuerst, dann, zuletzt",
+     "inhalt": "den Weg vom Baum zum Papier",
+     "op": "erzählen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den drei Bildern Baum, Brei und Papierrolle",
+     "erw": "mit allen fünf Bildern und dem Wasser auf dem Sieb"
+    },
+    "daw": "praesentieren"
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am alten Heft",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "vermuten",
+     "nach": "wie aus altem Papier wieder neues werden kann"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf das passende Bild",
+     "erw": "auch, warum man trotzdem noch Bäume braucht"
+    },
+    "daw": "erkunden"
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Reißen und schauen",
+    "min": 10,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden",
+     "Beobachten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zeigt ein Blatt und fragt: „Woraus ist Papier gemacht?“\nGibt jedem Paar Packpapier, Küchenpapier und zwei Lupen: „Reißt langsam. Schaut an die Kante.“\nMacht das Halten der Lupe vor.\nFragt an den Tischen: „Was steht da heraus?“\nSagt: „Diese kleinen Härchen heißen Fasern. Aus vielen Fasern besteht das Papier.“",
+    "kinder": "Vermuten: „Aus Holz“, „Aus Papier.“\nReißen und halten die Lupe nah an die Kante.\nRufen: „Da sind Haare!“, „Fransen!“\nSprechen das Wort Fa-ser mit Klatschen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Paar 2 Stücke Packpapier, 2 Blatt Küchenpapier, 2 Lupen"
+     }
+    ],
+    "kommentar": "Die Fasern sind erst zu sehen, dann bekommen sie ihren Namen. Sie werden zur Hauptfigur der Stunde.",
+    "auftrag": [
+     "6 Minuten",
+     "Reiße das Papier und suche die Härchen.",
+     "Zu zweit",
+     "Vormachen mit der Lupe",
+     "Fertig, wenn ihr an beiden Papieren Härchen gesehen habt.",
+     "Partnerkind zeigt die Stelle",
+     "Risskante untersuchen"
+    ]
+   },
+   {
+    "phase": "Die Fasern-Geschichte",
+    "min": 12,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Erzählen",
+     "Rollenspiel"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Legt ein blaues Tuch als Wasser und eine Decke als Sieb bereit.\nErzählt die Geschichte Satz für Satz und macht die Bewegungen mit.\nBaum: feststehen. Schnitzel: in die Hocke. Brei: langsam durcheinander über das blaue Tuch gehen. Sieb: auf der Decke an den Händen fassen.\nGeht als Walze vorbei und streicht sanft über die verbundenen Hände.\nFragt: „Wo ist das Wasser jetzt hin?“",
+    "kinder": "Stehen als Bäume mit ausgestreckten Armen.\nGehen in die Hocke und machen sich klein.\nWirbeln als Fasern langsam durcheinander.\nFassen sich auf der Decke an und halten still.\nAntworten: „Durch das Sieb ist es abgelaufen.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Die Fasern-Geschichte"
+     },
+     {
+      "typ": "frei",
+      "name": "1 blaues Tuch, 1 Decke"
+     }
+    ],
+    "kommentar": "Der Körper merkt sich die Reihenfolge. Erst beim Festhalten auf dem Sieb entsteht aus vielen Einzelnen eine Fläche."
+   },
+   {
+    "phase": "Bilder legen und erzählen",
+    "min": 10,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Gibt jedem Paar einen Umschlag mit fünf Bildern.\nSagt: „Legt sie in die Reihe, wie ihr sie gespielt habt. Erzählt: zuerst, dann, zuletzt.“\nLegt für die ersten Minuten eine Schale mit Holzschnitzeln, ein Glas Papierbrei und ein Sieb dazu.\nHört zu und fragt: „Was passiert mit dem Wasser?“",
+    "kinder": "Legen die Bilder von links nach rechts.\nErzählen abwechselnd einen Satz.\nVergleichen mit dem Nachbarpaar.\nFühlen die Holzschnitzel und schauen in das Glas.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "12 Umschläge mit Bildern, Holzschnitzel, Glas mit Papierbrei, Küchensieb"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Satzanfänge"
+     }
+    ],
+    "kommentar": "Aus dem Spiel wird eine Reihe, die man sehen und erzählen kann.",
+    "auftrag": [
+     "10 Minuten",
+     "Lege die Bilder in die richtige Reihe und erzähle.",
+     "Zu zweit, abwechselnd ein Satz",
+     "Echte Dinge zum Anschauen, Satzanfänge",
+     "Fertig, wenn ihr die Reihe einmal erzählt habt.",
+     "Nachbarpaar vergleicht",
+     "Vom Baum zum Papier"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Nur die Bilder Baum, Brei und Papierrolle legen und drei Sätze sprechen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Alle fünf Bilder legen: Baum, Holzschnitzel, Brei, Sieb, Rolle. Beim Sieb erklären, wohin das Wasser geht."
+     }
+    ]
+   },
+   {
+    "phase": "Das alte Heft",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Legt ein vollgeschriebenes Heft in die Mitte und wartet.\nFragt: „Kann daraus wieder neues Papier werden?“\nLässt sechs Kinder noch einmal Fasern sein: ohne Baum, gleich ins Wasser und auf die Decke.\nSagt: „Alte Fasern werden kürzer. Darum braucht man immer auch neue.“",
+    "kinder": "Vermuten: „Man kann es ins Wasser tun.“\nSechs spielen Brei und Sieb, die anderen sprechen die Schritte mit.\nSagen: „Der Baum fehlt, die Fasern sind schon da.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 altes Heft, blaues Tuch, Decke"
+     }
+    ],
+    "kommentar": "Dieselbe Geschichte ohne ihren Anfang zeigt, was Wiederverwerten bedeutet."
+   },
+   {
+    "phase": "Reflexion: Was bin ich?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Gibt ein Blatt Papier herum: Wer es hält, sagt einen Schritt.\nFragt: „Was steckt in diesem Blatt, was man kaum sieht?“\nDaumenprobe: „Ich kann erzählen, wie aus einem Baum Papier wird.“\nKlebt ein Bild-Beispiel mit einem Rissstück an die Tafel.",
+    "kinder": "Nennen nacheinander: „Baum“, „kleine Stücke“, „Brei“, „Sieb“, „Rolle“.\nAntworten: „Fasern.“\nZeigen mit dem Daumen.\nKleben ihr Rissstück neben die eigenen Bilder oder legen es dazu.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Blatt, 1 Bildreihe an der Tafel, Klebestifte"
+     }
+    ],
+    "kommentar": "Jeder Satz knüpft an den vorigen an. Das Rissstück erinnert daran, dass die Fasern echt sind."
+   }
+  ],
+  "material": "Je Paar (12 Paare): 2 Stücke Packpapier, 2 Blatt Küchenpapier, 2 Lupen, 1 Umschlag mit 5 Bildern, 1 Klebestift\nLehrkraft: blaues Tuch, Decke, altes Heft, Holzschnitzel in einer Schale, Glas mit Papierbrei, Küchensieb, weiches Blatt für die Tafel",
+  "notizen": "Didaktischer Schwerpunkt\n– Papier besteht aus vielen kleinen Fasern. Sie kommen aus Holz oder aus altem Papier.\n– Die Schritte Holzschliff und Zellstoff bleiben ungenannt.\nDifferenzierung\n– Basis: drei Bilder. Erweitert: fünf Bilder und die Erklärung zum Wasser. Alle spielen mit.\nSicherheit\n– Freie Fläche für die Geschichte. Langsam gehen, nicht schubsen. Niemand muss sich anfassen lassen, wer nicht will, ist Walze oder Erzählkind.\nWenn die Zeit knapp wird\n– Das alte Heft nur im Gespräch klären.\nFrühe Paare\n– Erzählen ihre Reihe rückwärts und finden heraus, wo sie anfängt.",
+  "sachanalyse": "Fasern und Rohstoff\n– Papier wird vor allem aus Holz gemacht, seltener aus Stroh [[guvpap]]\n– Auch altes Papier wird als Rohstoff verwendet [[guvpap]]\n– Beim Wiederverwerten werden die Fasern jedes Mal kürzer, deshalb braucht man auch frische [[lwfpap]]\nVom Brei zum Blatt\n– In der Papiermaschine liegt der Brei auf schnell laufenden Sieben, die Fasern ordnen sich dabei in eine Richtung [[guvpap]]\n– Schöpft man von Hand, fließt das Wasser durch das Sieb und die Fasern bleiben als Blatt liegen [[dmpapier]]\nErkunden im Unterricht\n– Kinder reißen, knüllen und schneiden verschiedene Papiere und beschreiben, was sie merken [[oot 30–31]]\n– In der ersten Schulstufe gehört „Vom Baum zum Papier“ mit einfachen Experimenten dazu [[oot 16]]\n– Als Kriterien eignen sich dort einfache Arbeiten wie Falten, Schneiden und Kleben [[oot 38]]",
+  "lernvoraussetzungen": "Die Kinder kennen Papier und Bäume aus dem Alltag. Lesen ist nicht nötig. Einer kurzen Geschichte mit Bewegungen können sie folgen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "eine Lupe nah an das Auge halten",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "einer Geschichte zuhören und Bewegungen nachmachen",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "die Wörter zuerst, dann, zuletzt verwenden",
+     "kb": "sach",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Papier ist einfach weiß und besteht nicht aus kleinen Teilen."
+    },
+    {
+     "t": "Aus einem Baum wird ein Blatt Papier geschnitten."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Drei Bilder und Hilfe mit der Lupe für Kinder, die Unterstützung brauchen",
+     "art": "diff"
+    },
+    {
+     "t": "Fünf Bilder, Erklärung und Rückwärtserzählen für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Faser, Brei und Sieb beim Spielen deutlich sprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Fläche freiräumen und Umschläge vorbereiten",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können an der Risskante mit der Lupe genau die feinen Fasern entdecken.",
+   "Die Schülerinnen und Schüler können in der Bewegungsgeschichte aufmerksam und in der richtigen Reihenfolge den Weg der Fasern vom Baum bis zum Blatt darstellen.",
+   "Die Schülerinnen und Schüler können zu zweit an den gelegten Bildern mit den Wörtern zuerst, dann, zuletzt den Weg vom Baum zum Papier erzählen.",
+   "Die Schülerinnen und Schüler können am alten Heft mit eigenen Worten vermuten, wie aus altem Papier wieder neues werden kann."
+  ],
+  "vorher": [
+   {
+    "t": "Auf ein A4-Blatt fünf Bilder nebeneinander zeichnen (Baum, Holzschnitzel, Brei, Sieb, Papierrolle), 12-mal kopieren, auseinanderschneiden und in Umschläge stecken",
+    "tage": 2
+   },
+   {
+    "t": "Etwas Papier in Stücke reißen, über Nacht einweichen und ein Glas Papierbrei anrühren",
+    "tage": 1
+   },
+   {
+    "t": "Eine Stelle mit freier Fläche klären, Decke und blaues Tuch bereitlegen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Die Fasern-Geschichte",
+    "art": "text",
+    "text": "Du bist ein Baum. Deine Füße stehen fest. Deine Arme sind Äste.\nDer Baum wird gefällt und in kleine Stücke gehackt. Mach dich klein.\nJetzt bist du eine einzelne Faser.\nDu kommst in viel Wasser. Es ist Brei. Schwimme langsam herum.\nNun kommst du auf ein großes Sieb. Das Wasser läuft weg.\nDie Fasern halten sich aneinander fest.\nEine Walze drückt alle glatt und warm.\nZum Schluss wird das Papier aufgerollt. Jetzt seid ihr eine lange Bahn."
+   },
+   {
+    "id": "k2",
+    "name": "Satzanfänge",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Zuerst …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Dann …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Zuletzt …",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   }
+  ]
+ },
+ "blaetter": []
+}

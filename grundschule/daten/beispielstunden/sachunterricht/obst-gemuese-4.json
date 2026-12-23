@@ -1,0 +1,842 @@
+{
+ "thema": "sachunterricht/obst-gemuese",
+ "titel": "Was soll in unsere Obstpause? Wir fragen nach und empfehlen",
+ "kurz": "Die Kinder befragen andere, zeichnen Säulendiagramme, prüfen Wünsche mit dem Saisonkalender und stellen einen Antrag für eine Probewoche.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Eine Empfehlung für die Obstpause mit Umfrage, Saison und Gesundheit begründen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th15-s-2",
+    "t": "Maßnahmen zur gesunden Lebensweise ableiten und nennen"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, was andere essen wollen, und mache einen begründeten Vorschlag.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in der Gruppe",
+     "mass": "eindeutig",
+     "inhalt": "eine zweite Frage für die Umfrage",
+     "op": "formulieren"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Auswählen einer vorbereiteten Frage und Vorlesen",
+     "erw": "mit zwei Antwortmöglichkeiten, die sich nicht überschneiden"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Strichliste und Säulendiagramm",
+     "mass": "genau",
+     "inhalt": "die Antworten der befragten Personen",
+     "op": "darstellen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Führen der Strichliste und Ausmalen der Säulen",
+     "erw": "mit Vergleich der Säulen in Sätzen mit „mehr als“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit dem Saisonkalender",
+     "mass": "richtig",
+     "inhalt": "die gewünschten Sorten auf ihre Saison",
+     "op": "prüfen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Markieren, ob die Sorte im Monat der Probewoche aus der Region kommt",
+     "erw": "mit einem Ersatz für eine Sorte, die gerade keine Saison hat"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in der Ratssitzung",
+     "mass": "mit Zahl, Saison und einem Gesundheitsgrund",
+     "inhalt": "einen Vorschlag für die Obstpause",
+     "op": "begründen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzbaukasten „Wir wünschen …, weil … Kinder …“",
+     "erw": "mit einer Antwort auf den Einwand „Alle wollen aber Erdbeeren“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "nach der Umfrage",
+     "mass": "kritisch",
+     "inhalt": "",
+     "op": "einschätzen",
+     "nach": "ob die Umfrage fair war und wen sie nicht erreicht hat"
+    },
+    "th": [
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "an einer Frage „Wen haben wir nicht gefragt?“",
+     "erw": "mit einem Vorschlag, wie die Umfrage fairer wird"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Der halb volle Obstteller",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Stellt einen Obstteller mit liegen gebliebenen Stücken in die Mitte und wartet.\nSagt: „Vom Obstteller bleibt immer etwas liegen. Was soll darauf?“\nFragt: „Woher wissen wir, was die anderen wollen?“\nSchreibt die Leitfrage an: „Was soll in unsere Obstpause?“",
+    "kinder": "Vermuten, warum etwas liegen bleibt, zum Beispiel „Manches mag keiner“.\nSchlagen vor, die anderen zu fragen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Teller mit Obst- und Gemüsestücken"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild und Antrag"
+     }
+    ],
+    "kommentar": "Ein echtes Problem macht die Umfrage nötig. Die Kinder erleben, dass Meinungen nicht ausreichen."
+   },
+   {
+    "phase": "Fragen planen",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1,
+     5
+    ],
+    "lehrer": "Zeigt Frage 1 an der Tafel: „Was magst du am liebsten: Apfel, Birne, Erdbeere oder Möhre?“ Alle Gruppen stellen sie.\nLässt jede Gruppe eine zweite Frage mit zwei Antworten formulieren.\nPrüft mit der Klasse: „Kann man nur eine Antwort geben? Ist die Frage nicht beeinflussend?“\nGibt Basiskindern die Fragekarten.",
+    "kinder": "Verteilen die Rollen.\nFormulieren eine Frage, testen sie an einem Gruppenmitglied und verbessern sie.\nSchreiben sie auf das Blatt.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Fertige Fragen zur Auswahl"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Rollenkarten"
+     }
+    ],
+    "kommentar": "Gleiche erste Frage macht die Ergebnisse vergleichbar. Die zweite Frage übt, eindeutig zu fragen.",
+    "auftrag": [
+     "12 Minuten",
+     "Plant die Umfrage.",
+     "In der Gruppe mit vier Rollen",
+     "Fragekarten, Rollenkarten",
+     "Fertig, wenn die zweite Frage zwei klare Antworten hat.",
+     "Probefrage an ein Gruppenmitglied",
+     "Umfrageblatt, Fragen 1 und 2"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Wählt eine der Fragekarten und übt das Vorlesen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibt selbst eine Frage mit zwei Antworten, die sich nicht überschneiden."
+     }
+    ]
+   },
+   {
+    "phase": "Befragung",
+    "min": 16,
+    "soz": [
+     "ga"
+    ],
+    "ort": "im Schulhaus",
+    "methoden": [
+     "Interview"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Bringt jede Gruppe zur zugeteilten Klasse oder zu Lehrkräften: je zwei Gruppen teilen sich eine Klasse.\nErinnert: leise klopfen, freundlich fragen, niemanden drängen.\nHat selbst alle im Blick und holt nach 14 Minuten zurück.",
+    "kinder": "Fragen je höchstens zwölf Personen, jede Person nur einmal.\nTragen Striche ein und prüfen die Summe: Anzahl der Befragten.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Klemmbretter"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die Rollen sorgen dafür, dass jedes Kind eine Aufgabe hat. Die Summenprobe findet doppelte oder vergessene Striche.",
+    "auftrag": [
+     "16 Minuten",
+     "Befragt die zugeteilten Personen.",
+     "Eure Vierergruppe",
+     "Fragekarte, Strichliste",
+     "Fertig, wenn zwölf Personen geantwortet haben oder die Zeit um ist.",
+     "Summe der Striche gleich Anzahl der Befragten",
+     "Strichliste"
+    ],
+    "teile": [
+     {
+      "n": "Fragende",
+      "t": "Liest vor und wartet auf die Antwort."
+     },
+     {
+      "n": "Strichliste",
+      "t": "Macht Striche in der richtigen Zeile."
+     },
+     {
+      "n": "Zählung",
+      "t": "Achtet auf die Zeit und zählt am Ende."
+     },
+     {
+      "n": "Sprecher",
+      "t": "Bedankt sich und zählt die befragten Personen mit."
+     }
+    ]
+   },
+   {
+    "phase": "Auswerten und Saison prüfen",
+    "min": 18,
+    "soz": [
+     "ga",
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Recherche"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Zeigt am Beispiel: fünf Striche sind eine Fünfergruppe, ein Kästchen im Diagramm steht für eine Person.\nLegt die Saisonkalender aus und sagt, in welchem Monat die Probewoche liegt.\nFragt: „Was tun, wenn alle Erdbeeren wollen, aber keine Saison ist?“",
+    "kinder": "Übertragen die Strichliste der Gruppe auf ihr Blatt.\nZählen, malen Säulen und vergleichen: „Mehr als doppelt so viele.“\nPrüfen im Kalender jede Sorte und suchen Ersatz.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Saisonkalender Obst und Gemüse"
+     }
+    ],
+    "kommentar": "Die Daten zeigen Wünsche, der Kalender zeigt Grenzen. Erst beides zusammen ergibt eine gute Empfehlung.",
+    "auftrag": [
+     "18 Minuten",
+     "Stellt eure Ergebnisse dar.",
+     "Zählen zu viert, malen allein",
+     "Kalender und Beispiel an der Tafel",
+     "Fertig, wenn Diagramm und Saisontabelle ausgefüllt sind.",
+     "Partner vergleicht Säulen mit Zahlen.",
+     "Diagramm und Saisontabelle"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Färbt die Säulen und kreuzt mit dem Kalender ja oder nein an."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Vergleicht Säulen, sucht Ersatz für Sorten ohne Saison und prüft die Fairness."
+     }
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Säulen stellen",
+    "min": 3,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Ruft eine Sorte: „Apfel!“ Wer sie mag, streckt sich hoch, die anderen hocken. Fragt kurz: „Welche Säule wäre höher?“",
+    "kinder": "Stehen oder hocken und vergleichen.",
+    "medien": [],
+    "kommentar": "Kurze Entlastung nach der konzentrierten Zählarbeit."
+   },
+   {
+    "phase": "Ratssitzung",
+    "min": 15,
+    "soz": [
+     "kl",
+     "ga"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Rollenspiel",
+     "Präsentation"
+    ],
+    "tz": [
+     4,
+     3
+    ],
+    "lehrer": "Lädt die Sprecher an den Ratstisch.\nJede Gruppe stellt in einer Minute drei Sorten und eine Form vor: Zahl, Saison, Gesundheitsgrund.\nFragt nach: „Was ist mit den Kindern, die nichts davon mögen?“\nSchreibt die Vorschläge in drei Spalten.",
+    "kinder": "Die Sprecher tragen mit dem Satzbaukasten vor.\nDie anderen stellen eine Rückfrage.\nVergleichen die Ergebnisse der Gruppen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Satzbaukasten für die Ratssitzung"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild und Antrag"
+     }
+    ],
+    "kommentar": "Vorschläge müssen drei Prüfungen bestehen. So wird aus Vorlieben eine begründete Empfehlung."
+   },
+   {
+    "phase": "Abstimmen und Antrag",
+    "min": 10,
+    "soz": [
+     "kl",
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     4,
+     5
+    ],
+    "lehrer": "Lässt jedes Kind mit Punkten drei Sorten wählen und zählt aus.\nSchreibt den gemeinsamen Antrag an die Tafel.\nFragt: „War unsere Umfrage fair?“",
+    "kinder": "Wählen und zählen mit.\nSchreiben ihren Antrag auf das Blatt.\nNennen, wen sie nicht befragt haben.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild und Antrag"
+     },
+     {
+      "typ": "frei",
+      "name": "Klebepunkte"
+     }
+    ],
+    "kommentar": "Jedes Kind entscheidet mit und schreibt selbst. Ein echter Empfänger gibt dem Antrag Sinn.",
+    "auftrag": [
+     "10 Minuten",
+     "Schreib den Antrag.",
+     "Jedes Kind für sich",
+     "Satzbaukasten, Tafelvorlage",
+     "Fertig, wenn Sorten, Zahl, Saison und Gesundheitsgrund stehen.",
+     "Partner hakt die vier Punkte ab.",
+     "Antrag auf dem Blatt"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Ergänzt die Satzanfänge mit Sorte, Zahl und Grund."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibt den Antrag frei und beantwortet die Fairnessfrage mit Verbesserung."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Was nehmen wir in die Probewoche?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     5,
+     3
+    ],
+    "lehrer": "Liest den gemeinsamen Antrag vor.\nFragt: „Was hat euch überrascht? Was würdet ihr beim nächsten Mal anders fragen?“\nBespricht, wer den Antrag übergibt und wann wieder gefragt wird.\nDaumenprobe: „Ich kann begründen, was wir vorschlagen.“",
+    "kinder": "Berichten von Ergebnissen, die sie nicht erwartet hatten.\nNennen Verbesserungen.\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild und Antrag"
+     }
+    ],
+    "kommentar": "Die Reflexion bewertet auch das eigene Vorgehen. Die Probewoche macht den Antrag prüfbar."
+   }
+  ],
+  "material": "1 Teller mit liegen gebliebenen Obst- und Gemüsestücken (nur zum Ansehen), Saisonkalender Obst und Gemüse (6 Ausdrucke), 6 Klemmbretter, Bleistifte, Buntstifte, 72 Klebepunkte, Timer",
+  "notizen": "Didaktischer Schwerpunkt\n– Kern: Eine gute Empfehlung stützt sich auf eine Umfrage und prüft, ob die Wünsche zur Jahreszeit und zur Gesundheit passen.\n– Die Umfrage ist klein. Sie zeigt Wünsche der Befragten, nicht die aller Kinder.\nDifferenzierung\n– Basis: vorbereitete Frage, Strichliste, Säulen färben, Satzanfänge.\n– Erweitert: eigene Frage, Säulen vergleichen, Ersatz für Sorten ohne Saison, Fairness prüfen.\n– Alle befragen mit, stimmen ab und schreiben.\nVielfalt\n– Familien essen verschieden. Wer etwas Unbekanntes nennt, darf es vorschlagen, ohne für ein Land zu sprechen.\nAllergien und Sicherheit\n– Es wird nichts probiert. Vor einer Probewoche Allergien abfragen und Hände waschen lassen.\n– Im Schulhaus gelten die abgesprochenen Wege. Die Kinder bleiben in ihrer Gruppe.\nWenn die Zeit knapp wird\n– Befragt wird nur die eigene Klasse. Die Fairnessfrage wird mündlich beantwortet.",
+  "sachanalyse": "Was auf den Teller gehört\n– Zwei Portionen Obst am Tag nach der Ernährungspyramide liefern Vitamine, Mineralstoffe, sekundäre Pflanzenstoffe und Ballaststoffe [[mot 1]]\n– Mundgerechte Stücke verlocken zum Zugreifen und können Süßigkeiten ersetzen [[mot 1]]\n– Viele Vitamine sitzen in oder direkt unter der Schale, darum gewaschen und ungeschält essen [[laf 69]] [[lef 25]]\nSaison und Herkunft\n– Zitrusfrüchte und Exoten wachsen bei uns nicht [[oss 3]]\n– Eine Jahreszeitenuhr hilft, passend zur Saison zu planen [[mog 5]]\nUmfrage und Familien\n– Eine Umfrage mit Strichliste kann in eine Empfehlung an die Mensaleitung münden [[mog 7]]\n– Kinder aus anderen Herkunftsländern kennen vielleicht andere Gemüsearten und Rezepte, sie sollen dafür nicht als Experten für ihr Land herhalten [[sas 13]]\n– Vor Praxisphasen mit Essen werden Allergien und Unverträglichkeiten per Elternbrief abgefragt [[mfj 8]]",
+  "lernvoraussetzungen": "Die Kinder haben schon Strichlisten geführt und einfache Säulendiagramme gelesen. Sie können höflich fragen und in Gruppen mit Rollen arbeiten.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Strichlisten führen und zählen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "Tabellen lesen, zum Beispiel einen Kalender",
+     "kb": "sach",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "höflich eine unbekannte Person ansprechen",
+     "kb": "selbst",
+     "tz": [
+      1,
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Die Sorte mit den meisten Stimmen ist automatisch die beste Wahl."
+    },
+    {
+     "t": "Alle Sorten gibt es zu jeder Zeit aus der Nähe."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Fertige Fragen, Satzbaukasten und Strichlistenrolle für Kinder mit Unterstützungsbedarf",
+     "art": "diff"
+    },
+    {
+     "t": "Fairnessprüfung und Ersatzvorschläge für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter Saison, Umfrage, Diagramm an der Tafel",
+     "art": "sprache"
+    },
+    {
+     "t": "Befragte Klassen und Zeiten vorher absprechen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann in der Gruppe eindeutig eine zweite Frage für die Umfrage formulieren.",
+   "Der Schüler kann mit Strichliste und Säulendiagramm genau die Antworten der befragten Personen darstellen.",
+   "Der Schüler kann mit dem Saisonkalender richtig die gewünschten Sorten auf ihre Saison prüfen.",
+   "Der Schüler kann in der Ratssitzung mit Zahl, Saison und einem Gesundheitsgrund einen Vorschlag für die Obstpause begründen.",
+   "Der Schüler kann nach der Umfrage kritisch einschätzen, ob die Umfrage fair war und wen sie nicht erreicht hat."
+  ],
+  "vorher": [
+   {
+    "t": "Drei Klassen oder Lehrkräfte um eine Befragungszeit von 16 Minuten bitten",
+    "tage": 14
+   },
+   {
+    "t": "Mit Schulleitung oder Essensanbieter klären, wer den Antrag bekommt und ob eine Probewoche möglich ist",
+    "tage": 14
+   },
+   {
+    "t": "Saisonkalender Obst und Gemüse ausdrucken und den Monat der Probewoche festlegen",
+    "tage": 2
+   },
+   {
+    "t": "Fragekarten, Rollenkarten und Arbeitsblätter drucken",
+    "tage": 1
+   },
+   {
+    "t": "Obstteller mit liegen gebliebenen Stücken bereitstellen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Fertige Fragen zur Auswahl",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "basis",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "Magst du Obst lieber ganz oder in Stücken?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Magst du Gemüse lieber roh oder gekocht?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Probierst du gern etwas Neues? Ja oder nein?",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Rollenkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Fragende: Du liest die Frage vor und wartest.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Strichliste: Du machst für jede Antwort einen Strich.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Zählung: Du zählst am Ende und prüfst die Summe.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Sprecher: Du stellst euer Ergebnis in der Ratssitzung vor.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Satzbaukasten für die Ratssitzung",
+    "art": "text",
+    "text": "Wir wünschen uns … , weil … Kinder das gewählt haben.\nIm Monat … passt das, weil der Saisonkalender … zeigt.\nGesund ist es, weil … .\nWenn alle … wollen, schlagen wir im Sommer … vor und im Winter … ."
+   },
+   {
+    "id": "k4",
+    "name": "Tafelbild und Antrag",
+    "art": "text",
+    "text": "Überschrift: Unser Vorschlag für die Obstpause\nDrei Spalten: Was wir wünschen  |  Passt es zur Jahreszeit?  |  Warum ist es gesund?\n\nAntrag an die Schulleitung (oder den Essensanbieter):\nLiebe …, wir haben … Personen befragt. Die meisten wählten … .\nWir wünschen uns für eine Probewoche … in Stücken (oder ganz).\nDas passt zur Jahreszeit, weil … .\nWir probieren eine Woche aus und fragen danach noch einmal.\nViele Grüße, Klasse 4"
+   }
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Umfrage und Antrag",
+   "s": {
+    "titel": "Umfrage zur Obstpause",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "typ": "aufgabe",
+     "anw": "Frage 1: Was magst du in der Pause am liebsten? Mache Striche und zähle.",
+     "loesung": "Eigene Ergebnisse.",
+     "z": 0
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Antwort",
+       "Striche",
+       "Anzahl"
+      ],
+      [
+       "Apfel",
+       "",
+       ""
+      ],
+      [
+       "Birne",
+       "",
+       ""
+      ],
+      [
+       "Erdbeere",
+       "",
+       ""
+      ],
+      [
+       "Möhre",
+       "",
+       ""
+      ]
+     ],
+     "zl": 5,
+     "sp": 3,
+     "kopf": true,
+     "zh": 8
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Unsere zweite Frage und ihre zwei Antworten:",
+     "loesung": "Zum Beispiel: Magst du Obst lieber ganz oder in Stücken?",
+     "z": 1
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Antwort",
+       "Striche",
+       "Anzahl"
+      ],
+      [
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 3,
+     "sp": 3,
+     "kopf": true,
+     "zh": 8
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Saisonkalender: Kommt die Sorte im Monat der Probewoche aus der Region?",
+     "loesung": "Je nach Monat. Im Januar: Äpfel ja, Birnen wenig, Erdbeeren nein.",
+     "z": 0
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Sorte",
+       "ja oder nein",
+       "Wenn nein: Was nehmen wir?"
+      ],
+      [
+       "Apfel",
+       "",
+       ""
+      ],
+      [
+       "Birne",
+       "",
+       ""
+      ],
+      [
+       "Erdbeere",
+       "",
+       ""
+      ],
+      [
+       "Möhre",
+       "",
+       ""
+      ]
+     ],
+     "zl": 5,
+     "sp": 3,
+     "kopf": true,
+     "zh": 8
+    },
+    {
+     "typ": "umbruch"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Male zu Frage 1 für jede Antwort ein Kästchen. So entsteht ein Säulendiagramm.",
+     "loesung": "Die Säulen sind so hoch wie die Anzahlen.",
+     "z": 0
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "12",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "11",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "10",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "9",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "8",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "7",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "6",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "5",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "4",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "3",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "2",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "1",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "Apfel",
+       "Birne",
+       "Erdbeere",
+       "Möhre"
+      ]
+     ],
+     "zl": 13,
+     "sp": 5,
+     "kopf": false,
+     "zh": 5,
+     "align": "mitte"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Unser Antrag: Drei Sorten, die Form, eine Zahl aus der Umfrage, die Saison und ein Gesundheitsgrund.",
+     "loesung": "Zum Beispiel: Wir wünschen Äpfel, Möhren und Birnen in Stücken. 7 von 12 wählten den Apfel. Er hat im Winter Saison. Obst liefert Vitamine.",
+     "z": 5
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "War unsere Umfrage fair? Wen haben wir nicht gefragt?",
+     "loesung": "Zum Beispiel: Wir haben nur eine Klasse befragt, keine Erwachsenen.",
+     "z": 2,
+     "niveau": 3
+    }
+   ]
+  }
+ ]
+}

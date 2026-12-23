@@ -1,0 +1,710 @@
+{
+ "thema": "sachunterricht/hilfe-institutionen",
+ "titel": "Laterne kaputt, Buch gesucht: Wer im Ort kümmert sich?",
+ "kurz": "Die Kinder bauen einen Modellort, bringen Anliegen an die richtige Stelle und entscheiden, was bei knapper Gemeindekasse bleiben muss.",
+ "klasse": "2",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Am Modellort erschließen, welche Einrichtungen der Gemeinde für welche Anliegen da sind und wie sie bezahlt werden",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th26-s-24",
+    "t": "am Beispiel ausgewählter Ämter und Funktionen der Klasse, der Schule und der Gemeinde deren Bedeutung für soziales Zusammenleben verstehen"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, wohin ich mit meinem Anliegen gehe und wer das bezahlt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Bauen des Hauses",
+     "mass": "zu zweit",
+     "inhalt": "eine öffentliche Einrichtung mit Schild und Zeichen",
+     "op": "darstellen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit Hilfe der Hauskarte und einem Zeichen",
+     "erw": "mit einem zusätzlichen Satz, wer diese Einrichtung bezahlt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit den Anliegenkarten im Modellort",
+     "mass": "passend",
+     "inhalt": "jedem Anliegen eine Einrichtung",
+     "op": "zuordnen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "bei Anliegen mit Bildzeichen",
+     "erw": "auch bei Anliegen, für die zwei Stellen passen, mit Begründung"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in der Geldrunde",
+     "mass": "mit einem „weil“-Satz",
+     "inhalt": "die Auswahl bei knapper Gemeindekasse",
+     "op": "begründen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Das muss bleiben, weil …“",
+     "erw": "mit einer Abwägung, wem die Entscheidung schadet"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Ende der Stunde",
+     "mass": "in einem „Wenn …, dann“-Satz",
+     "inhalt": "eine Anlaufstelle für ein eigenes Anliegen",
+     "op": "nennen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Anliegen von einer Karte",
+     "erw": "mit einem selbst erdachten Anliegen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Die Lampe ist aus",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vorlesen",
+     "Brainstorming"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Legt einen Briefumschlag in die Mitte und liest den Brief vor.\nFragt: „Wen kann Frau Kaya fragen?“ und schreibt die Ideen als Wörter an die Tafel.\nFragt: „Kennt ihr ein Haus in unserem Ort, wo man Hilfe bekommt?“ Zeigt zwei Fotos oder Zeichnungen, zum Beispiel Rathaus und Bücherei.\nSagt: „Wir bauen heute unseren eigenen Ort und bringen die Anliegen an die richtige Stelle.“",
+    "kinder": "Hören zu.\nRaten: „Die Polizei.“ „Den Hausmeister.“ „Die Stadt.“\nNennen Einrichtungen aus dem eigenen Ort.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Brief aus dem Alltag"
+     },
+     {
+      "typ": "frei",
+      "name": "2 Fotos oder Zeichnungen von Einrichtungen aus dem Ort"
+     }
+    ],
+    "kommentar": "Die kaputte Lampe ist kein Notfall. Die Frage nach der richtigen Stelle bleibt am Ende offen und wird im Modellort gelöst."
+   },
+   {
+    "phase": "Häuser bauen",
+    "min": 22,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Lernwerkstatt"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Verlost zwölf Hauskarten an zwölf Paare.\nLiest mit jedem Paar die Karte: „Was macht man in diesem Haus?“\nZeigt: Ein Karton, eine Tür, ein Namensschild, ein Zeichen aus Papier. Stellt den Timer auf 20 Minuten.\nGeht herum und fragt: „Wer arbeitet dort? Wer braucht euer Haus?“\nLegt nebenbei mit Kreppband zwei Straßen und zwölf Plätze auf den Boden.",
+    "kinder": "Lesen die Hauskarte zu zweit.\nTeilen die Arbeit: eine Person malt das Zeichen, die andere schreibt das Schild.\nKleben Tür und Schild an den Karton.\nStellen das fertige Haus auf ihren Platz am Boden.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "12 Schuhkartons, Buntpapier, Scheren, Kleber, Stifte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Hauskarten"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     },
+     {
+      "typ": "frei",
+      "name": "Kreppband"
+     }
+    ],
+    "kommentar": "Wer ein Haus baut, wird zur Fachperson für diese Stelle. Das brauchen die Kinder in der nächsten Phase.",
+    "auftrag": [
+     "20 Minuten",
+     "Baut das Haus zu eurer Karte.",
+     "Zu zweit",
+     "Die Hauskarte sagt, was das Haus macht.",
+     "Fertig, wenn das Haus ein Schild, eine Tür und ein Zeichen hat.",
+     "Ein Nachbarpaar rät, was man dort tun kann.",
+     "Ein Haus für unseren Ort"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Die Kinder malen das Zeichen von der Hauskarte ab und schreiben den Namen ab."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Die Kinder schreiben auf die Rückseite einen Satz: „Das bezahlt …“, mit der Hilfe: die Gemeinde oder das Bundesland."
+     }
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Stadtführung",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Führt die Klasse in zwei Runden langsam um den Modellort. Jedes Paar sagt beim eigenen Haus den Namen.",
+    "kinder": "Gehen um den Ort und nennen ihr Haus: „Das ist die Bücherei.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Modellort am Boden"
+     }
+    ],
+    "kommentar": "Alle kennen danach alle Häuser. Ohne diesen Rundgang findet niemand den Weg."
+   },
+   {
+    "phase": "Anliegen auf den Weg bringen",
+    "min": 22,
+    "soz": [
+     "pa"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Rollenspiel",
+     "Lernspiel"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Erklärt: Ein Kind bleibt als Amt beim Haus, das andere ist Bote. Der Bote zieht eine Karte, geht zum richtigen Haus und sagt sein Anliegen.\nDas Amt schaut auf die Hauskarte und sagt „Hier richtig“ oder „Versuch es bei …“.\nWechselt nach 10 Minuten die Rollen.\nFragt am Ende: „Welches Anliegen war schwer?“ und hält die Zwei-Stellen-Fälle an der Tafel fest.\nErklärt kurz am Polizeihaus: „Die Polizei bezahlt das Bundesland, nicht die Gemeinde.“",
+    "kinder": "Ziehen eine Karte, lesen sie leise und gehen zum Haus.\nSagen: „Guten Tag, ich brauche einen Ausweis.“\nAntworten als Amt freundlich und kurz.\nLegen erledigte Karten zurück in den Korb und ziehen eine neue.\nNennen schwere Fälle: „Die Katze auf dem Dach. Ist das Feuerwehr oder Nachbarn?“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Anliegenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Zweistellen-Karten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Lösung Anliegen"
+     },
+     {
+      "typ": "frei",
+      "name": "Modellort am Boden"
+     }
+    ],
+    "kommentar": "Jedes Kind ist in jeder Minute Amt oder Bote. Die Antwort des Amtes prüft die Zuordnung sofort.",
+    "auftrag": [
+     "20 Minuten, Wechsel nach 10",
+     "Bringt die Anliegen zur richtigen Stelle.",
+     "Amt und Bote zu zweit",
+     "Hauskarte beim Amt, Bildzeichen auf den Karten",
+     "Fertig, wenn du als Bote drei Anliegen gebracht hast. Dann ziehst du weiter.",
+     "Das Amt sagt Ja oder Nein, die Lehrkraft prüft schwere Fälle.",
+     "Anliegen-Wege"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Die Boten dürfen ungelesene Karten zurücklegen und eine mit Bildzeichen ziehen. Sie zeigen oder sagen das Anliegen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Die Boten bekommen zusätzlich eine Zweistellen-Karte und erklären, welche zwei Häuser helfen können."
+     }
+    ]
+   },
+   {
+    "phase": "Die Geldrunde",
+    "min": 21,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Lernspiel",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Gibt jeder Vierergruppe eine Kasse, vier Zahlerkarten, sechs Ausgabenkarten und 10 Chips.\nLiest die Zahlerkarten: Jedes Kind ist ein Zahler und legt seine Chips in die Kasse.\nSagt: „Jetzt bezahlt alles.“ Die Gruppe verteilt 10 Chips.\nLiest dann die Nachricht vor: „Die große Firma zieht weg.“ Es bleiben 6 Chips.\nFragt: „Was muss bleiben? Wofür reicht der Rest? Wem fehlt dann etwas?“\nSammelt die Entscheidungen an der Tafel und vergleicht sie.",
+    "kinder": "Legen als Zahler ihre Chips in die Kasse.\nBezahlen mit 10 Chips alle sechs Ausgaben.\nNehmen 4 Chips weg und entscheiden neu: Feuerwehr, Schule und Kita, Straßen müssen bleiben.\nStreiten um den letzten Chip und begründen: „Der Spielplatz, weil die Kleinen dort sind.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Zahlerkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k7",
+      "name": "Ausgabenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k8",
+      "name": "Lösung Geldrunde"
+     },
+     {
+      "typ": "frei",
+      "name": "60 Chips oder Knöpfe, 6 kleine Schachteln"
+     }
+    ],
+    "kommentar": "Die festen Pflichtausgaben lassen nur einen Chip frei. So wird aus dem Wunsch eine echte Entscheidung mit Folgen.",
+    "auftrag": [
+     "18 Minuten",
+     "Bezahlt alles. Dann entscheidet neu mit weniger Geld.",
+     "Vierergruppen",
+     "Satzanfänge an der Tafel: „Das muss bleiben, weil …“",
+     "Fertig, wenn alle 6 Chips liegen und ihr eure Wahl erklären könnt.",
+     "Jede Gruppe zeigt ihre Wahl.",
+     "Geldrunde"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Das Kind legt die Chips seines Zahlers und nennt ein Haus, das bleiben soll."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Das Kind erklärt, wem die Kürzung schadet, und schlägt einen Ersatz vor, zum Beispiel weniger Öffnungstage."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Wenn …, dann gehe ich …",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4,
+     2
+    ],
+    "lehrer": "Holt den Brief vom Anfang: „Wen fragt Frau Kaya jetzt?“\nSagt: „Jeder sagt einen Satz: Wenn …, dann gehe ich …“\nFragt: „Kostet das alles nichts?“ Daumenprobe: „Ich weiß, dass alle mitbezahlen.“",
+    "kinder": "Antworten: „Beim Rathaus oder Bauhof.“\nSagen reihum einen Satz: „Wenn ich ein Buch will, dann gehe ich in die Bücherei.“\nSagen: „Die Leute bezahlen mit Steuern.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Brief aus dem Alltag"
+     },
+     {
+      "typ": "frei",
+      "name": "Modellort am Boden"
+     }
+    ],
+    "kommentar": "Der Brief rundet die Stunde ab. Der Satz verbindet Anliegen und Stelle und bleibt leicht im Kopf."
+   }
+  ],
+  "material": "12 Schuhkartons, Buntpapier, 12 Scheren, Kleber, Filzstifte\n2 Rollen Kreppband für die Straßen\n60 Chips oder Knöpfe, 6 kleine Schachteln als Gemeindekasse, 1 Korb für die Anliegenkarten\n2 Fotos oder Zeichnungen von Einrichtungen aus dem eigenen Ort, 1 Briefumschlag",
+  "notizen": "Didaktischer Schwerpunkt\n– Kern: Für verschiedene Anliegen gibt es verschiedene Stellen. Bezahlt wird von allen mit, über Steuern und Gebühren.\n– Der Ort ist ein Modell. Die Chips und Preise sind erfunden.\n– Nicht jede Einrichtung bezahlt die Gemeinde: Die Polizei gehört zum Bundesland.\nDifferenzierung\n– Basis: Anliegen mit Bildzeichen, Zeichen abmalen, ein Haus nennen.\n– Erweitert: Zweistellen-Karten, Bezahlsatz, Folgen einer Kürzung.\nSensibel\n– Kinder mit schwierigen Erfahrungen mit Polizei oder Ämtern müssen nichts erzählen. Alle Anliegen sind erfunden.\n– Bei der Geldrunde fragt niemand, was zu Hause bezahlt werden kann.\nWenn die Zeit knapp wird\n– Statt Häusern zu bauen, malen die Paare ein Hausschild. Die Geldrunde bleibt.\nWer früher fertig ist\n– erfindet eine neue Anliegenkarte für sein Haus.",
+  "sachanalyse": "Was die Gemeinde tut\n– Zu den Gemeindeaufgaben gehören Wasser und Energie, Müllabfuhr, Straßen, Feuerwehr, Grundschulen und Kitas [[hlgem]]\n– Auch Spielplätze, Grünflächen, Schwimmbäder und der Friedhof werden von ihr unterhalten [[hlgem]]\n– In Rathaus und Ämtern arbeitet die Verwaltung, dort gibt es auch Personalausweise [[hlgem]]\n– Öffentliche Einrichtungen sind etwa Bücherei, Jugendzentrum, Bürgeramt und Museum [[lpslsa26 19]]\nWer bezahlt\n– Wichtige Einnahmen sind Grundsteuer und Gewerbesteuer, dazu ein Anteil an der Umsatzsteuer und Gebühren etwa für Wasser oder Müll [[hlgem]]\n– Bei sehr knappem Geld kann eine Gemeinde unter Umständen nur noch Pflichtaufgaben bezahlen [[hlgem]]\n– Kinder glauben leicht, was die Gemeinde anbietet, koste nichts [[hlgem]]\n– Die Polizei ist grundsätzlich Sache der Bundesländer [[hlbpol]]",
+  "lernvoraussetzungen": "Die Kinder kennen Gebäude aus dem eigenen Ort, etwa Schule und Feuerwehr. Sie lesen kurze Sätze, arbeiten zu zweit und schneiden und kleben.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Gebäude im eigenen Ort benennen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "kurze Sätze lesen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "zu zweit die Arbeit teilen und Rollen wechseln",
+     "kb": "selbst",
+     "tz": [
+      1,
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Die Polizei ist für alles zuständig, was schiefgeht."
+    },
+    {
+     "t": "Was die Gemeinde anbietet, kostet nichts."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Bildzeichen auf den Anliegenkarten für Kinder, die noch langsam lesen",
+     "art": "diff"
+    },
+    {
+     "t": "Zweistellen-Karten und Bezahlsatz für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Die Namen der Einrichtungen an der Tafel sammeln",
+     "art": "sprache"
+    },
+    {
+     "t": "Kartons früh sammeln und Platz für den Ort frei räumen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann beim Bauen des Hauses zu zweit eine öffentliche Einrichtung mit Schild und Zeichen darstellen.",
+   "Der Schüler kann mit den Anliegenkarten im Modellort passend jedem Anliegen eine Einrichtung zuordnen.",
+   "Der Schüler kann in der Geldrunde mit einem „weil“-Satz die Auswahl bei knapper Gemeindekasse begründen.",
+   "Der Schüler kann am Ende der Stunde in einem „Wenn …, dann“-Satz eine Anlaufstelle für ein eigenes Anliegen nennen."
+  ],
+  "vorher": [
+   {
+    "t": "Eltern um 12 Schuhkartons bitten",
+    "tage": 14
+   },
+   {
+    "t": "Fotos oder Zeichnungen von zwei Einrichtungen aus dem Ort besorgen",
+    "tage": 3
+   },
+   {
+    "t": "Haus-, Anliegen-, Zahler- und Ausgabenkarten drucken und schneiden, Chips abzählen",
+    "tage": 1
+   },
+   {
+    "t": "Platz für den Ort frei räumen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Brief aus dem Alltag",
+    "art": "text",
+    "text": "Liebe Klasse 2,\nvor unserem Haus ist die Straßenlampe aus. Abends ist es dort ganz dunkel.\nWen kann ich fragen?\nViele Grüße, Frau Kaya"
+   },
+   {
+    "id": "k2",
+    "name": "Hauskarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Rathaus: Hier gibt es Ausweise. Ämter helfen.",
+      "r": "",
+      "bild": "zeichen:schreiben"
+     },
+     {
+      "v": "Bücherei: Hier leihst du Bücher.",
+      "r": "",
+      "bild": "zeichen:lesen"
+     },
+     {
+      "v": "Feuerwehr: Sie löscht und rettet.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Polizei: Sie schützt Menschen.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Grundschule: Hier lernen Kinder.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Kita: Hier werden kleine Kinder betreut.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Schwimmbad: Hier schwimmst du.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Jugendzentrum: Hier triffst du andere Kinder.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Museum: Hier siehst du alte Dinge.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Müllabfuhr: Sie holt den Müll ab.",
+      "r": "",
+      "bild": "zeichen:aufraeumen"
+     },
+     {
+      "v": "Wasserwerk: Es sorgt für Trinkwasser.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Bauhof: Er repariert Straßen und Spielplätze.",
+      "r": "",
+      "bild": "zeichen:bauen"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Anliegenkarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "Ich brauche einen Ausweis.",
+      "r": "",
+      "bild": "zeichen:schreiben"
+     },
+     {
+      "v": "Ich will ein Buch leihen.",
+      "r": "",
+      "bild": "zeichen:lesen"
+     },
+     {
+      "v": "Die Schaukel ist kaputt.",
+      "r": "",
+      "bild": "zeichen:bauen"
+     },
+     {
+      "v": "Im Weg ist ein großes Loch.",
+      "r": "",
+      "bild": "zeichen:bauen"
+     },
+     {
+      "v": "Unsere Mülltonne ist noch voll.",
+      "r": "",
+      "bild": "zeichen:aufraeumen"
+     },
+     {
+      "v": "Mein Fahrrad wurde gestohlen.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ich will schwimmen lernen.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Mein Bruder soll in die Kita.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ich will in die erste Klasse.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Aus dem Wasserhahn kommt nur braunes Wasser.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ich will alte Werkzeuge ansehen.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ich suche andere Kinder zum Spielen.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Unser Keller steht voll Wasser.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ich will eine Geschichte hören.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Zweistellen-Karten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "erw",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Eine Katze sitzt auf dem Dach.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Die Straßenlampe ist aus.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ich will nach der Schule Fußball spielen.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ein fremder Hund läuft herum.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Lösung Anliegen",
+    "art": "text",
+    "text": "Ausweis: Rathaus. Buch: Bücherei. Schaukel und Loch: Bauhof oder Rathaus. Mülltonne: Müllabfuhr. Fahrrad: Polizei.\nSchwimmen: Schwimmbad. Kita: Kita oder Rathaus. Erste Klasse: Grundschule. Braunes Wasser: Wasserwerk. Werkzeuge: Museum.\nSpielen: Jugendzentrum. Keller: Feuerwehr. Geschichte: Bücherei.\nZwei Stellen: Katze: Nachbarn oder Feuerwehr. Lampe: Rathaus oder Bauhof. Fußball: Jugendzentrum oder Verein. Hund: Polizei oder Ordnungsamt im Rathaus.\nJede Lösung mit gutem Grund zählt."
+   },
+   {
+    "id": "k6",
+    "name": "Zahlerkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Große Firma: Ich zahle Gewerbesteuer. Lege 4 Chips.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Familie mit Haus: Ich zahle Grundsteuer. Lege 3 Chips.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Einkaufende: Von jedem Einkauf geht ein Teil an die Gemeinde. Lege 2 Chips.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Haushalt: Ich zahle Gebühren für Wasser und Müll. Lege 1 Chip.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k7",
+    "name": "Ausgabenkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Feuerwehr, muss sein: 2 Chips",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Grundschule und Kita, müssen sein: 2 Chips",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Straßen, müssen sein: 1 Chip",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Bücherei: 2 Chips. Halb so oft offen: 1 Chip",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Schwimmbad: 2 Chips. Halb so oft offen: 1 Chip",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Spielplatz: 1 Chip",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k8",
+    "name": "Lösung Geldrunde",
+    "art": "text",
+    "text": "Die Zahlen sind erfunden und vereinfacht.\n10 Chips: Feuerwehr 2, Schule und Kita 2, Straßen 1, Bücherei 2, Schwimmbad 2, Spielplatz 1.\n6 Chips: Pflicht sind Feuerwehr, Schule und Kita, Straßen: 5 Chips. Der letzte Chip geht an Spielplatz, Bücherei halb oder Schwimmbad halb.\nAlle drei Wahlen sind richtig, wenn die Gruppe sie begründet."
+   }
+  ]
+ },
+ "blaetter": []
+}

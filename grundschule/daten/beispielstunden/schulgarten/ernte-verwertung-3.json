@@ -1,0 +1,482 @@
+{
+ "thema": "schulgarten/ernte-verwertung",
+ "titel": "Vom Matschradieschen zum eigenen Radieschenbrot",
+ "kurz": "Die Kinder waschen Radieschen in einer Waschstraße, schneiden sie im Krallengriff und belegen ein Brot für sich und eines zum Verschenken.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Frische Speisen aus der eigenen Ernte hygienisch und sicher zubereiten",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode",
+    "selbst"
+   ],
+   "quelle": {
+    "id": "th26-sg-6",
+    "t": "frische und gesunde Speisen aus regionalem/saisonalem Obst, Gemüse, Kräutern und essbaren Blüten zubereiten (z. B. Salate, Dips, Fruchtjoghurts, Tees) und gemeinschaftlich verkosten"
+   }
+  },
+  "kinderziel": "Heute mache ich aus Radieschen mein eigenes Brot.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Waschstraße der Gruppe",
+     "mass": "gründlich",
+     "inhalt": "die Radieschen",
+     "op": "waschen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "an der ersten Schüssel mit dem Auftrag, die Erde mit den Fingern abzureiben",
+     "erw": "an der letzten Schüssel mit der Prüfung, ob noch Erde am Radieschen sitzt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "auf dem eigenen Brett",
+     "mass": "sicher im Krallengriff",
+     "inhalt": "ein Radieschen",
+     "op": "schneiden"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "in zwei Hälften, die Standfläche ist schon angeschnitten",
+     "erw": "in dünne Scheiben und zeigt dem Partnerkind den Krallengriff"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Quark oder Butter, Radieschen und Schnittlauch",
+     "mass": "sauber und mit Freude am Muster",
+     "inhalt": "zwei halbe Brote",
+     "op": "belegen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den Hälften als Augen und Nase eines Gesichts",
+     "erw": "mit einem eigenen Muster aus Scheiben, das sich wiederholt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim gemeinsamen Kosten",
+     "mass": "mit einem passenden Wort",
+     "inhalt": "den Geschmack des Radieschenbrotes",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit Zeigen auf eine Wortkarte mit Bild",
+     "erw": "mit einem ganzen Satz und einem Grund, warum es so schmeckt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Anfang und am Ende der Stunde",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum man das Radieschen vor dem Essen waschen muss"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Erst müssen wir …“",
+     "erw": "mit allen drei Schritten in der richtigen Reihenfolge"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Kann man da schon reinbeißen?",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     5
+    ],
+    "lehrer": "Stellt den Korb mit ungewaschenen Radieschen in die Mitte und hebt eines mit Erde und Kraut hoch. Wartet.\nFragt: „Kann man da schon reinbeißen?“\nLässt die Antworten zeigen: „Zeig mir die Stelle, die dich stört.“\nSagt: „Heute macht ihr daraus euer Radieschenbrot. Eines ist für dich, eines verschenkst du an dein Partnerkind.“\nLegt nacheinander drei Bildkarten hin: waschen, schneiden, essen.",
+    "kinder": "Schauen, riechen und zeigen auf Erde, Blätter und Wurzel.\nAntworten zum Beispiel: „Nein, da ist Dreck dran.“ „Erst waschen.“\nHören den Auftrag und nennen ihr Partnerkind.\nSprechen die drei Schritte mit: waschen, schneiden, essen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Korb mit etwa 60 Radieschen mit Erde und Kraut"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Schrittkarten"
+     }
+    ],
+    "kommentar": "Das schmutzige Radieschen macht den ersten Küchenschritt zum eigenen Anliegen. Die drei Bildkarten geben ein Ritual, an dem sich Kinder ohne Lesen halten."
+   },
+   {
+    "phase": "Waschstraße",
+    "min": 8,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Vormachen",
+     "Erkunden"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zeigt an einem Tisch: Kraut abdrehen, in Schüssel 1 reiben, in Schüssel 2 spülen, in Schüssel 3 nachspülen, auf das Tuch legen.\nSagt: „Jedes Kind hat einen Platz. Nach zwei Radieschen rückt ihr weiter.“\nGeht von Gruppe zu Gruppe und fragt: „Wie sieht das Wasser in Schüssel 1 aus? Und in Schüssel 3?“\nGibt das Zeichen zum Weiterrücken.",
+    "kinder": "Arbeiten zu viert als Straße: Kind 1 dreht das Kraut ab und reibt, Kind 2 spült, Kind 3 spült nach, Kind 4 trocknet und legt auf das Tuch.\nRücken nach zwei Radieschen einen Platz weiter.\nVergleichen die Schüsseln: „Die erste ist braun. Die dritte ist fast klar.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe 3 Schüsseln Wasser, 1 Geschirrtuch, 8 Radieschen"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die Straße gibt allen vier Kindern zugleich eine Aufgabe. Das braune und das klare Wasser zeigen ohne Worte, was Waschen bewirkt. Das Wasser bleibt für das Beet stehen.",
+    "auftrag": [
+     "8 Minuten",
+     "Zeigt mit den Fingern: reiben, spülen, nachspülen, trocknen.",
+     "Zu viert als Waschstraße",
+     "Vormachen der Lehrkraft, Blick ins klare Wasser",
+     "Fertig, wenn alle 8 Radieschen sauber auf dem Tuch liegen.",
+     "Das Kind am Tuch schaut jedes Radieschen an.",
+     "Die Waschstraße"
+    ]
+   },
+   {
+    "phase": "Krallengriff üben, Hände waschen",
+    "min": 8,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Vormachen"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Macht an der Knetrolle den Krallengriff vor: Fingerspitzen eingerollt, Daumen hinten, Messer sägt langsam.\nSpricht mit: „Die Kralle hält, die Finger verstecken sich.“\nSchickt nacheinander je eine Gruppe zum Händewaschen mit Seife.\nSchneidet in dieser Zeit mit dem eigenen Messer von jedem gewaschenen Radieschen unten eine dünne Scheibe ab, damit es fest steht.",
+    "kinder": "Üben mit dem Kunststoffmesser an der Knetrolle und sagen den Spruch.\nZeigen dem Nachbarkind die Kralle.\nWaschen die Hände und setzen sich an ein sauberes Brett. Die Knete bleibt in der Dose.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Kind 1 Knetrolle und 1 Kunststoffmesser, Seife, Papiertücher"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Sprüche"
+     }
+    ],
+    "kommentar": "Der Griff wird ohne Verletzungsgefahr geübt, bevor ein echtes Messer da ist. Die angeschnittene Standfläche verhindert, dass runde Radieschen wegrollen.",
+    "auftrag": [
+     "8 Minuten",
+     "Übt die Kralle an der Knete, dann wascht die Hände.",
+     "Jedes Kind für sich, Händewaschen gruppenweise",
+     "Spruch „Die Kralle hält, die Finger verstecken sich“",
+     "Fertig, wenn die Hände sauber sind und du am Brett sitzt.",
+     "Die Lehrkraft schaut die Kralle an.",
+     "Kralle üben"
+    ]
+   },
+   {
+    "phase": "Schneiden",
+    "min": 9,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Vormachen"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Zeigt: Radieschen mit der flachen Seite auf das Brett stellen, halbieren, Hälfte auf die Schnittfläche drehen.\nSagt die Messerregel: „Das Messer bleibt am Brett. Wer aufsteht, lässt es liegen.“\nGibt jedem Kind zwei Radieschen und ein Kindermesser.\nBleibt bei den Kindern, die Hilfe brauchen, und lässt erst mit richtiger Kralle schneiden.\nZeigt das Schneiden des Schnittlauchs mit der Schere.",
+    "kinder": "Halbieren ihre Radieschen auf dem eigenen Brett.\nDrehen die Hälften auf die flache Seite.\nZeigen dem Partnerkind die Kralle.\nSchneiden Schnittlauch in kleine Röllchen über einen Teller.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Kind 1 Brett und 1 Kindermesser, je Gruppe 1 Schere und 1 Bund Schnittlauch"
+     }
+    ],
+    "kommentar": "Jedes Kind hat ein eigenes Brett und schneidet selbst. Die flache Seite unten ist der eigentliche Sicherheitsschritt.",
+    "auftrag": [
+     "9 Minuten",
+     "Flache Seite nach unten, Kralle, langsam sägen.",
+     "Jedes Kind für sich, Partnerkind schaut zu",
+     "Spruch zur Kralle, Lehrkraft",
+     "Fertig, wenn zwei Radieschen geschnitten sind.",
+     "Das Partnerkind schaut auf die Finger.",
+     "Radieschen schneiden"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Jedes Radieschen einmal in zwei Hälften schneiden. Die Standfläche hat die Lehrkraft angeschnitten."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Die Hälften auf die Schnittfläche legen und in dünne Scheiben schneiden. Danach dem Partnerkind den Krallengriff zeigen."
+     }
+    ]
+   },
+   {
+    "phase": "Brote belegen",
+    "min": 6,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Verteilt je Kind zwei halbe Scheiben Brot und stellt Quark und Butter mit Löffeln hin.\nZeigt: „Streichen, dann legen. Ein Gesicht oder ein Muster.“\nFragt leise: „Welches Brot bekommt dein Partnerkind?“",
+    "kinder": "Streichen Quark oder Butter auf beide halben Brote.\nLegen Radieschen und Schnittlauch als Gesicht oder Muster.\nStellen ein Brot für sich und eines für das Partnerkind auf zwei Teller.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "24 Scheiben Vollkornbrot (halbiert), 500 g Quark, 125 g Butter, je Kind 2 Teller, Löffel und stumpfe Streichmesser"
+     }
+    ],
+    "kommentar": "Das Verschenken gibt dem sauberen Arbeiten einen Grund. Ein Muster braucht Ruhe und zeigt, dass Essen auch schön sein darf.",
+    "auftrag": [
+     "6 Minuten",
+     "Erst streichen, dann ein Gesicht oder Muster legen.",
+     "Jedes Kind für sich",
+     "Ein fertiges Beispielbrot",
+     "Fertig, wenn zwei Brote belegt sind.",
+     "Zeig dein Brot dem Nachbarkind.",
+     "Zwei Brote"
+    ]
+   },
+   {
+    "phase": "Reflexion: Schmeckt es, und warum erst waschen?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4,
+     5
+    ],
+    "lehrer": "Alle sitzen mit ihren Tellern. Sagt: „Gib dein Brot weiter.“ Wartet, bis jedes Kind eines hat, dann wird gekostet.\nFragt: „Welches Wort passt? Scharf, knackig oder frisch?“ und zeigt die Wortkarten.\nHebt noch einmal ein Radieschen mit Erde: „Was war zuerst nötig?“\nLässt zwei Kinder je Gruppe das Waschwasser ins Beet gießen und fragt: „Warum nicht in den Ausguss?“",
+    "kinder": "Überreichen das Brot: „Für dich.“\nKosten und sagen ein Wort, manche einen Satz: „Es ist scharf, weil es ein Radieschen ist.“\nAntworten: „Erst waschen, dann schneiden, dann essen.“\nTragen das Wasser zum Beet: „Dann trinkt es die Pflanze.“\nZeigen mit dem Daumen: Kann ich wieder machen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Geschmackswörter"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Schrittkarten"
+     }
+    ],
+    "kommentar": "Kosten mit einem Wort verbindet Sinne und Sprache. Das Waschwasser im Beet zeigt, dass nichts verloren geht."
+   }
+  ],
+  "material": "Je Kind: 1 Schneidebrett, 1 Kindermesser mit runder Spitze (scharf genug zum Schneiden), 1 Kunststoffmesser, 1 Knetrolle, 2 Teller, 1 stumpfes Streichmesser\nJe Gruppe (6 Gruppen zu 4): 3 Waschschüsseln, 2 Geschirrtücher, 1 Schere, 1 Bund Schnittlauch\nEtwa 60 Radieschen mit Erde und Kraut (48 und Reserve), 24 Scheiben Vollkornbrot (ergibt 48 Hälften), 500 g Quark, 125 g Butter\nLehrkraft: 1 eigenes Messer, Seife, Papiertücher, Lappen, Schüssel für Abfall",
+  "notizen": "Didaktischer Schwerpunkt\n– Frisch Geerntetes wird erst gewaschen, dann sicher geschnitten, dann wird daraus ein Essen.\n– Der Krallengriff zählt mehr als gleichmäßige Scheiben.\nDifferenzierung\n– Basis: Radieschen halbieren, ein Geschmackswort zeigen.\n– Erweitert: dünne Scheiben, dem Partnerkind den Griff zeigen, im Satz begründen.\nSicherheit\n– Allergien und Unverträglichkeiten (Milch, Getreide) vorher klären, Ersatz bereithalten, zum Beispiel Margarine ohne Milch.\n– Messer nur sitzend am Brett. Lehrkraft schneidet die Standflächen selbst. Pflaster griffbereit.\n– Quark bis zum Streichen kühl stellen, Reste nicht aufheben.\nWenn die Zeit knapp wird\n– Schnittlauch weglassen und nur ein Brot je Kind belegen, das an das Partnerkind geht.\nFrüher fertig\n– Schnittlauch für die Gruppe schneiden oder Bretter abwischen.",
+  "sachanalyse": "Das Gemüse\n– Radieschen gehören zum Wurzel- und Sprossgemüse [[lkb 47]]\n– Den Wurzeln haftet immer Erde an [[lkb 47]]\n– Das Grün wird abgerissen oder abgedreht, ohne die Knollen zu verletzen, dann ist das Gemüse küchenfertig [[lkb 47]]\n– Am besten erntet man Gemüse direkt vor der Zubereitung [[lkb 47]]\nSauber und sicher arbeiten\n– Vor dem Verarbeiten werden die Hände gründlich gewaschen und Brett und Messer bereitgelegt [[mfj 16]]\n– Gemüse liegt beim Zerkleinern immer auf dem Brett, der Krallengriff wird vorgeführt [[mfj 16]]\nZubereiten und essen\n– Kräuter lassen sich mit Quark oder streichfähiger Butter zu Aufstrichen verarbeiten [[lkb 167]]\n– Butterbrote kann man mit Radieschen und Schnittlauch belegen [[lkb 167]]\n– Beim Putzen, Schneiden und Zubereiten der eigenen Ernte üben Kinder Techniken der Nahrungszubereitung [[lkb 166]]\n– Selbst angebaut und gemeinsam zubereitet wird auch Ungeliebtes wie Salat eher gegessen [[lkb 167]]",
+  "lernvoraussetzungen": "Die Kinder kennen Brot mit Aufstrich und wissen, dass man Obst wäscht. Mit Messern haben sie sehr verschiedene Erfahrungen. Lesen ist nicht nötig.",
+  "lv": {
+   "vw": [
+    {
+     "t": "einen mündlichen Auftrag mit zwei Schritten ausführen",
+     "kb": "methode",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "die Schere benutzen und ein Messer ruhig führen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "zu viert abwechselnd arbeiten",
+     "kb": "selbst",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "Wörter für Geschmack verstehen",
+     "kb": "sach",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Was aus dem eigenen Garten kommt, ist schon sauber."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Angeschnittene Standfläche und Hälften für unsichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Dünne Scheiben und Helferrolle für geübte Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Geschmackswörter mit Zeigen und Vormachen sichern",
+     "art": "sprache"
+    },
+    {
+     "t": "Arbeitsplätze vorher vollständig decken",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können in der Waschstraße der Gruppe gründlich die Radieschen waschen.",
+   "Die Schülerinnen und Schüler können auf dem eigenen Brett sicher im Krallengriff ein Radieschen schneiden.",
+   "Die Schülerinnen und Schüler können mit Quark oder Butter, Radieschen und Schnittlauch sauber und mit Freude am Muster zwei halbe Brote belegen.",
+   "Die Schülerinnen und Schüler können beim gemeinsamen Kosten mit einem passenden Wort den Geschmack des Radieschenbrotes beschreiben.",
+   "Die Schülerinnen und Schüler können am Anfang und am Ende der Stunde mit eigenen Worten erklären, warum man das Radieschen vor dem Essen waschen muss."
+  ],
+  "vorher": [
+   {
+    "t": "Allergien und Unverträglichkeiten bei den Eltern erfragen",
+    "tage": 14
+   },
+   {
+    "t": "Wenn möglich eine zweite erwachsene Person für die Schneidephase anfragen",
+    "tage": 7
+   },
+   {
+    "t": "Radieschen mit Erde und Kraut aus dem Schulgarten ernten oder als Bund besorgen, Brot, Quark, Butter und Schnittlauch kaufen",
+    "tage": 1
+   },
+   {
+    "t": "Schrittkarten und Geschmackswörter drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Arbeitsplätze mit Brett, Tellern und Messern decken, Wasser in die Waschschüsseln füllen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Schrittkarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "waschen",
+      "r": "",
+      "bild": "zeichen:waschen"
+     },
+     {
+      "v": "schneiden",
+      "r": "",
+      "bild": "zeichen:schneiden"
+     },
+     {
+      "v": "essen und verschenken",
+      "r": "",
+      "bild": "zeichen:zuzweit"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Geschmackswörter",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "scharf",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "knackig",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "frisch",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Sätze zum Mitsprechen",
+    "art": "text",
+    "text": "Erst waschen, dann schneiden, dann essen.\nDie Kralle hält, die Finger verstecken sich.\nDas Messer bleibt am Brett.\nDieses Brot ist für dich."
+   }
+  ]
+ },
+ "blaetter": []
+}

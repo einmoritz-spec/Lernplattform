@@ -1,0 +1,655 @@
+{
+ "thema": "schulgarten/kletterpflanzen",
+ "titel": "Grüner Mantel: Hält eine bewachsene Wand wirklich kühler?",
+ "kurz": "Die Kinder planen einen fairen Vergleich, messen an zwei Kartons die Erwärmung mit und ohne Blätter und empfehlen eine Kletterpflanze.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "quellenThemen": [
+  "schulgarten/gartenjahr-klima"
+ ],
+ "plan": {
+  "grobziel": "Einen fairen Versuch zur Wirkung von Bewuchs durchführen, protokollieren und eine gärtnerische Maßnahme ableiten",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-sg-4",
+    "t": "Experimente zur Pflanzenentwicklung (z. B. Wachstumsbedingungen) durchführen und protokollieren sowie aus ihren Erkenntnissen gärtnerische Maßnahmen ableiten und umsetzen"
+   }
+  },
+  "kinderziel": "Heute messen wir, ob Blätter eine Wand kühler halten, und empfehlen eine Kletterpflanze.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "vor dem Versuch",
+     "mass": "vollständig",
+     "inhalt": "",
+     "op": "festlegen",
+     "nach": "was an beiden Messstellen gleich sein muss"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den Karten „gleich“ und „verschieden“",
+     "erw": "mit einer Begründung, warum jede Bedingung nötig ist"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Thermometer und Uhr",
+     "mass": "alle zehn Minuten genau",
+     "inhalt": "beide Temperaturen",
+     "op": "protokollieren"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "an einer Messstelle",
+     "erw": "an beiden Stellen mit dem jeweiligen Unterschied"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit den Messwerten der Gruppe",
+     "mass": "übersichtlich",
+     "inhalt": "zwei Linien in ein Diagramm",
+     "op": "zeichnen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den Werten der eigenen Messstelle in vorbereiteten Achsen",
+     "erw": "mit beiden Linien und dem größten Unterschied"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "anhand der Messwerte und der Pflanzentabelle",
+     "mass": "begründet",
+     "inhalt": "eine Kletterpflanze für eine Schulwand",
+     "op": "empfehlen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "zwischen Efeu und Jungfernrebe mit einem Grund",
+     "erw": "aus vier Pflanzen mit Kletterhilfe, Höhe, Vorteil und Bedenken"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Eine Behauptung",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Brainstorming",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zeigt das Foto von Efeu an einer Wand und schreibt an: „Efeu an der Wand ist wie eine Klimaanlage.“\nFragt: „Stimmt das? Wie könnten wir das prüfen?“\nSammelt Vermutungen und hält die Zahl der Ja- und Nein-Stimmen fest.\nSagt: „Heute messen wir selbst. Aber dafür muss der Vergleich fair sein.“",
+    "kinder": "Vermuten mit Daumen: ja, nein, weiß nicht.\nBegründen: „Die Blätter machen Schatten.“, „Im Schatten ist es kühl.“\nSchlagen Messen mit Thermometer vor.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Foto Efeu an einer Wand"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Behauptung und Tafelbild"
+     }
+    ],
+    "kommentar": "Eine pointierte Behauptung verlangt eine Prüfung statt eine Meinung. Die Abstimmung wird am Ende neu gestellt."
+   },
+   {
+    "phase": "Messplan: Was muss gleich sein?",
+    "min": 10,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Think-Pair-Share",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zeigt zwei gleiche Milchkartons, beide mit dunklem Papier umwickelt: „Das sind unsere beiden Wände. An einen kommen Blätter.“\nSagt: „Was muss gleich sein, damit nur die Blätter den Unterschied machen?“\nFragt nach: „Was passiert, wenn ein Karton mehr Wasser hat?“\nHält die Liste an der Tafel fest.",
+    "kinder": "Notieren allein, vergleichen zu zweit, dann in der Gruppe.\nSortieren die Karten in „muss gleich sein“ und „soll verschieden sein“.\nNennen: Wasser, Anfangstemperatur, Sonne, Karton, Papier, Zeit.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Karten gleich oder verschieden"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "2 Milchkartons mit dunklem Papier"
+     }
+    ],
+    "kommentar": "Die faire Bedingung ist die eigentliche Denkarbeit. Die Kinder müssen die Ursache von allem anderen trennen.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Die Karten in zwei Stapel legen und auf dem Blatt abhaken."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zu jeder gleichen Bedingung einen Grund sagen."
+     }
+    ]
+   },
+   {
+    "phase": "Aufbau und Startwert",
+    "min": 10,
+    "soz": [
+     "ga"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Vormachen",
+     "Versuch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Zeigt den Aufbau: in jeden Karton gleich viel Wasser mit dem Messbecher füllen (500 ml), Thermometer hineinstellen. Einen Karton dicht mit großen Blättern umwickeln, mit Gummiband befestigen. Beide nebeneinander in die volle Sonne.\nVergibt Rollen: Zeit, Ablesen A, Ablesen B, Protokoll.\nÜbt das Ablesen: „Auge auf Höhe des Striches, Thermometer im Wasser lassen.“\nStartet, wenn alle Gruppen aufgebaut haben.\nBei bewachsener Wand: Zwei Gruppen messen zusätzlich dort und daneben.",
+    "kinder": "Füllen und umwickeln.\nStellen die Kartons gleich ausgerichtet in die Sonne.\nLesen beide Startwerte ab und tragen sie bei 0 Minuten ein.\nStellen die Uhr auf 10 Minuten.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Messregeln und Rollen"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "6 Gruppen mit je 2 Kartons, 2 Thermometern, Wasser, Blättern und Uhr"
+     }
+    ],
+    "kommentar": "Sechs Gruppen messen dasselbe. So lassen sich später Ergebnisse vergleichen und ein Ausreißer fällt auf.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Eine Messstelle betreuen: nur Karton A oder nur Karton B ablesen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zeit führen und beide Werte sowie den Unterschied ins Protokoll schreiben."
+     }
+    ]
+   },
+   {
+    "phase": "Messen und nebenbei forschen",
+    "min": 30,
+    "soz": [
+     "ga"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Beobachten",
+     "Recherche"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Erinnert alle 10 Minuten: „Jetzt ablesen.“\nSagt: „Zwischen den Messungen: Sucht an einer bewachsenen Stelle nach Tieren und Spuren, nur schauen.“\nZeigt die Pflanzentabelle auf dem Blatt: „Welche könnte ohne Gerüst an unsere Wand?“\nFragt zwischendurch: „Was fällt euch an den Zahlen auf?“",
+    "kinder": "Lesen bei 10, 20 und 30 Minuten ab und protokollieren.\nSuchen nach Spinnennetzen, Insekten und Vogelnestern an Hecke oder bewachsenem Zaun.\nVergleichen Efeu, Jungfernrebe, Hopfen und Blauregen: Höhe und Kletterhilfe.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     },
+     {
+      "typ": "frei",
+      "name": "Becherlupen"
+     }
+    ],
+    "kommentar": "Die Wartezeit ist Teil des Versuchs. Tiere und Pflanzenmerkmale liefern Stoff für die spätere Empfehlung.",
+    "auftrag": [
+     "30 Minuten",
+     "Lest alle 10 Minuten ab und erkundet dazwischen.",
+     "In der Vierergruppe mit Rollen",
+     "Messregeln, Pflanzentabelle",
+     "Fertig, wenn drei Messungen nach dem Start eingetragen sind.",
+     "Rolle Protokoll liest die Werte der Gruppe vor.",
+     "Messprotokoll"
+    ]
+   },
+   {
+    "phase": "Zwei Linien zeichnen",
+    "min": 14,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Macht am Diagramm vor: kleinsten Wert unten an die Achse schreiben, jedes Kästchen 1 Grad.\nSagt: „Karton mit Blättern grün, ohne Blätter rot.“\nFragt: „Wann ist der Unterschied am größten?“",
+    "kinder": "Beschriften die Temperaturachse passend zu ihren Werten.\nTragen die Punkte ein und verbinden sie.\nBerechnen den größten Unterschied.\nVergleichen mit dem Partner, ob die Punkte stimmen.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Zwei Linien auf einem Feld machen den Unterschied über die Zeit sichtbar. Die eigene Achsenbeschriftung verlangt Überlegung.",
+    "auftrag": [
+     "14 Minuten",
+     "Zeichne die Messwerte als zwei Linien.",
+     "Allein, dann Partnerprüfung",
+     "Achsenvorlage, Vormachen",
+     "Fertig, wenn zwei Linien und der größte Unterschied da sind.",
+     "Partner prüft drei Punkte.",
+     "Temperaturdiagramm"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Die Linie der eigenen Messstelle zeichnen, die andere vom Gruppenkind übernehmen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Beide Linien zeichnen, den größten Unterschied berechnen und eine Fehlerquelle nennen."
+     }
+    ]
+   },
+   {
+    "phase": "Empfehlung für eine Schulwand",
+    "min": 11,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Stellt die Frage: „Unsere Wand hat kein Gerüst. Was pflanzen wir?“\nVerlangt: Pflanze, Kletterhilfe, ein Vorteil, ein Bedenken.\nErinnert: „Ein Versuch mit Kartons ist ein Modell. Was zeigt er, was nicht?“",
+    "kinder": "Schreiben ihre Empfehlung mit Grund auf.\nNennen ein Bedenken, zum Beispiel „Efeu wächst sehr hoch“, „Wir dürfen nicht allein pflanzen“.\nSagen, was der Kartonversuch nicht zeigt: echte Wände sind größer.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Lösungen für die Lehrkraft"
+     }
+    ],
+    "kommentar": "Aus Messwerten wird eine Entscheidung. Der Blick auf die Grenzen des Modells verhindert zu große Schlüsse.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Efeu oder Jungfernrebe wählen und einen Vorteil nennen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Aus vier Pflanzen wählen und Vorteil und Bedenken abwägen."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Klimaanlage oder nicht?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Stellt die Behauptung erneut: „Efeu ist wie eine Klimaanlage.“\nFragt: „Was sagen unsere Werte? Waren alle Gruppen gleich?“\nVerbessert gemeinsam den Satz: „Bewuchs kann … ausgleichen.“\nFragt: „Was müssten wir noch messen, zum Beispiel an kalten Tagen?“",
+    "kinder": "Stimmen erneut ab und begründen mit Zahlen.\nVergleichen die größten Unterschiede der Gruppen.\nFormulieren den verbesserten Satz.\nSchlagen neue Messungen vor.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Behauptung und Tafelbild"
+     }
+    ],
+    "kommentar": "Ein verbesserter Satz ist genauer als Ja oder Nein. Unterschiedliche Gruppenwerte zeigen, dass man Messungen wiederholt."
+   }
+  ],
+  "material": "Je Gruppe (6): 2 gleiche Milchkartons (oben geöffnet) mit dunklem Papier und Gummiband, 2 Thermometer (ohne Quecksilber), 1 Messbecher, 1 Uhr, große Blätter (z. B. Ahorn, Hasel), 2 Gummiringe\nWasser aus dem Hahn in einem Eimer (gleiche Wärme für alle)\nFoto von Efeu an einer Wand, Becherlupen",
+  "notizen": "Didaktischer Schwerpunkt\n– Kern: Bewuchs gleicht Temperaturen aus. Zeigen lässt sich das nur mit einem fairen Vergleich.\n– Kletterarten und Pflanzen setzen stehen nicht im Mittelpunkt.\nWetter\n– Nur an einem sonnigen Tag. Ist es bewölkt, wird die Stunde verschoben. Werte werden nie erfunden.\nWandmessung\n– Gibt es eine bewachsene und eine kahle Wand gleicher Himmelsrichtung, messen zwei Gruppen dort, Thermometer gleich hoch.\nDifferenzierung\n– Basis: eine Messstelle, eine Linie, zwei Pflanzen zur Wahl.\n– Erweitert: Unterschiede berechnen, Fehlerquellen, vier Pflanzen, Grenzen des Modells.\nSicherheit\n– Efeu und Blauregen sind giftig: nur ansehen, nichts in den Mund, Hände waschen.\n– Sonnenschutz und Trinken, nicht in die Sonne schauen. Zerbrochene Thermometer meldet man sofort.\nWenn die Zeit knapp wird\n– Nur bis 20 Minuten messen, die Pflanzentabelle gemeinsam lesen.",
+  "sachanalyse": "Was Bewuchs bewirkt\n– Die Wirkung auf das Klima an der Wand lässt sich durch Messen an bewachsener und kahler Wand untersuchen, sie gleicht aus [[lkb 108]]\n– Begrünte Wände sind auch Lebensräume für Tiere [[lkb 108]]\n– Kletterpflanzen können kahle Wände lebendig machen [[lkb 107]]\n– Gegen heiße Sommer hilft im Garten auch Schatten durch Bäume und Sträucher [[nabkg]]\nPflanzen für die Wand\n– Efeu (bis 25 m) und Jungfernrebe (bis 10 m) klettern als Haftkletterer ohne Kletterhilfe [[lkb 110]]\n– Hopfen (bis 10 m) und Blauregen (bis 30 m) winden und brauchen ein Gerüst [[lkb 110]]\n– Efeu hält mit Haftwurzeln, die Jungfernrebe mit Haftscheiben [[lkb 108]]\n– Kletterpflanzen wachsen meist sehr schnell [[lkb 107]]",
+  "lernvoraussetzungen": "Die Kinder können Thermometer ablesen, Werte in Tabellen eintragen und in einfachen Diagrammen lesen. Sie haben schon Versuche beschrieben.",
+  "lv": {
+   "vw": [
+    {
+     "t": "ein Thermometer ablesen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "Werte in ein Koordinatenfeld eintragen",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "in der Gruppe Rollen übernehmen",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Pflanzen machen Kälte."
+    },
+    {
+     "t": "Wenn zwei Werte verschieden sind, liegt es immer an den Blättern."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Eine Messstelle und vorbereitete Achsen für Kinder mit Unterstützungsbedarf",
+     "art": "diff"
+    },
+    {
+     "t": "Fehlerquellen und Modellgrenzen für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "fair, gleich, Unterschied, ausgleichen als Wörter an der Tafel",
+     "art": "sprache"
+    },
+    {
+     "t": "Sonnenplatz und Wetter vorher prüfen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können vor dem Versuch vollständig festlegen, was an beiden Messstellen gleich sein muss.",
+   "Die Schülerinnen und Schüler können mit Thermometer und Uhr alle zehn Minuten genau beide Temperaturen protokollieren.",
+   "Die Schülerinnen und Schüler können mit den Messwerten der Gruppe übersichtlich zwei Linien in ein Diagramm zeichnen.",
+   "Die Schülerinnen und Schüler können anhand der Messwerte und der Pflanzentabelle begründet eine Kletterpflanze für eine Schulwand empfehlen."
+  ],
+  "vorher": [
+   {
+    "t": "Ausprobieren: Zwei umwickelte Kartons mit 500 ml Wasser in voller Sonne. Nach 30 Minuten muss der Karton mit Blättern mindestens 2 Grad kühler sein. Sonst dichter umwickeln oder an einem sonnigeren Tag messen.",
+    "tage": 5
+   },
+   {
+    "t": "12 Kartons mit dunklem Papier bekleben, Thermometer zählen",
+    "tage": 2
+   },
+   {
+    "t": "Wetterbericht prüfen und Ausweichtermin nennen",
+    "tage": 1
+   },
+   {
+    "t": "Frische große Blätter von ungiftigen Sträuchern schneiden",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Behauptung und Tafelbild",
+    "art": "text",
+    "text": "Behauptung: Efeu an der Wand ist wie eine Klimaanlage.\nUnsere Frage: Ist es hinter Blättern in der Sonne kühler?\nGleich: …\nVerschieden: nur die Blätter\nNach dem Messen: Bewuchs kann … ausgleichen."
+   },
+   {
+    "id": "k2",
+    "name": "Karten gleich oder verschieden",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "gleich viel Wasser",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "gleiche Kartons",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "gleiches dunkles Papier",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "gleiche Sonne",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "gleiche Startwärme",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "gleiche Messzeiten",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Blätter ja oder nein",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Messregeln und Rollen",
+    "art": "text",
+    "text": "Zeit: stellt die Uhr und ruft alle 10 Minuten.\nAblesen A: Karton mit Blättern.\nAblesen B: Karton ohne Blätter.\nProtokoll: schreibt beide Werte sofort auf.\n\nThermometer bleiben im Wasser. Auge auf Höhe des Striches. Nicht schütteln, nicht verschieben."
+   },
+   {
+    "id": "k4",
+    "name": "Lösungen für die Lehrkraft",
+    "art": "text",
+    "text": "Gleich sein müssen: Kartons, Papier, Wassermenge, Startwärme, Sonne, Thermometer, Messzeiten. Verschieden: nur die Blätter.\nErwartung: Der Karton mit Blättern erwärmt sich in der Sonne langsamer.\nPflanzen: Efeu (bis 25 m) und Jungfernrebe (bis 10 m) klettern ohne Gerüst. Hopfen und Blauregen brauchen ein Gerüst.\nMögliche Bedenken der Kinder (Meinungen, keine Fakten): sehr hoch, braucht Zeit, Pflege nötig, Efeu nicht in den Mund."
+   }
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Kühle Wand?",
+   "s": {
+    "titel": "Hält eine grüne Wand kühler?",
+    "groesse": 13
+   },
+   "bs": [
+    {
+     "typ": "aufgabe",
+     "anw": "Was muss an beiden Kartons gleich sein? Schreibe auf.",
+     "z": 2,
+     "lin": "4",
+     "loesung": "Karton, Papier, Wassermenge, Startwärme, Sonne, Messzeiten. Verschieden sind nur die Blätter."
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Messprotokoll: Schreibe die Temperaturen in °C auf.",
+     "z": 0
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Minute",
+       "mit Blättern",
+       "ohne Blätter",
+       "Unterschied"
+      ],
+      [
+       "0",
+       "",
+       "",
+       ""
+      ],
+      [
+       "10",
+       "",
+       "",
+       ""
+      ],
+      [
+       "20",
+       "",
+       "",
+       ""
+      ],
+      [
+       "30",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 5,
+     "sp": 4,
+     "kopf": true,
+     "zh": 7
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Zeichne zwei Linien: mit Blättern grün, ohne rot. Ein Kästchen ist 1 Grad. Beschrifte die Striche in Viererschritten.",
+     "z": 0
+    },
+    {
+     "typ": "bild",
+     "src": "data:image/svg+xml;charset=utf-8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 365' width='600' height='365' font-family='sans-serif' font-size='14'><path d='M60 20h520M60 35h520M60 50h520M60 65h520M60 80h520M60 95h520M60 110h520M60 125h520M60 140h520M60 155h520M60 170h520M60 185h520M60 200h520M60 215h520M60 230h520M60 245h520M60 260h520M60 275h520M60 290h520M60 305h520M60 320h520M146 20v300M233 20v300M320 20v300M406 20v300M493 20v300M580 20v300' stroke='%23cfd6de' fill='none'/><path d='M60 20v300h520M14 320h34M14 260h34M14 200h34M14 140h34M14 80h34M14 20h34' stroke='%23222' stroke-width='1.5' fill='none'/><text x='60' y='338' text-anchor='middle'>0</text><text x='233' y='338' text-anchor='middle'>10</text><text x='406' y='338' text-anchor='middle'>20</text><text x='580' y='338' text-anchor='middle'>30</text><text x='320' y='358' text-anchor='middle'>Zeit in Minuten</text><text x='4' y='14'>°C</text></svg>",
+     "ratio": 0.61,
+     "breite": 82
+    },
+    {
+     "typ": "umbruch"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Welche Pflanze kann ohne Gerüst klettern? Vergleiche.",
+     "z": 0
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Pflanze",
+       "wird bis",
+       "braucht"
+      ],
+      [
+       "Efeu",
+       "25 m",
+       "kein Gerüst, Haftwurzeln"
+      ],
+      [
+       "Jungfernrebe",
+       "10 m",
+       "kein Gerüst, Haftscheiben"
+      ],
+      [
+       "Hopfen",
+       "10 m",
+       "ein Gerüst"
+      ],
+      [
+       "Blauregen",
+       "30 m",
+       "ein Gerüst"
+      ]
+     ],
+     "zl": 5,
+     "sp": 3,
+     "kopf": true,
+     "breiten": "inhalt",
+     "zh": 8
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Der größte Unterschied war bei Minute … mit … Grad.",
+     "z": 1,
+     "lin": "4",
+     "loesung": "Je nach eigener Messung."
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Empfehle eine Pflanze für unsere Wand ohne Gerüst. Nenne einen Vorteil und ein Bedenken.",
+     "z": 4,
+     "lin": "4",
+     "loesung": "Zum Beispiel Jungfernrebe: Sie haftet selbst. Bedenken: Sie wird bis 10 Meter hoch."
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Für Schnelle: Was zeigt unser Kartonversuch nicht?",
+     "niveau": 3,
+     "z": 2,
+     "lin": "4",
+     "loesung": "Zum Beispiel: ob eine echte Hauswand im Winter auch wärmer bleibt."
+    }
+   ]
+  }
+ ]
+}

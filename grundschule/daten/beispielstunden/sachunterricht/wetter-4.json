@@ -1,0 +1,743 @@
+{
+ "thema": "sachunterricht/wetter",
+ "titel": "Wandertag trotz Gewitterwarnung? Ihr seid das Planungsteam",
+ "kurz": "Die Kinder planen einen Wandertag nach einer Vorhersage, berechnen die Entfernung eines Gewitters und entscheiden bei Ereigniskarten, wann sie wohin gehen.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Übung",
+ "plan": {
+  "grobziel": "Eine Wettervorhersage für eine Planung nutzen und bei Gewitter begründet richtig handeln",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode",
+    "selbst"
+   ],
+   "quelle": {
+    "id": "th26-s-7",
+    "t": "Wettervorhersagen verstehen"
+   }
+  },
+  "kinderziel": "Heute plane ich so, dass wir bei Gewitter sicher sind.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "anhand der Vorhersage und der Wegzeiten",
+     "mass": "nachvollziehbar",
+     "inhalt": "einen Zeitplan für den Wandertag",
+     "op": "planen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit der Zeitleiste und den vorgegebenen Gehzeiten",
+     "erw": "mit einer Umkehr- oder Weitergeh-Entscheidung für jeden Ort"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "bei Blitz und Donner",
+     "mass": "richtig",
+     "inhalt": "die Entfernung des Gewitters",
+     "op": "berechnen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Dreierstreifen",
+     "erw": "durch Teilen durch 3 im Kopf, auch für die eigene Wartezeit"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "für jeden Ort der Route",
+     "mass": "mit einer Regel als Grund",
+     "inhalt": "sichere und unsichere Plätze",
+     "op": "beurteilen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit den Regelkarten",
+     "erw": "auch für die offene Schutzhütte, mit Begründung"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "auf der eigenen Regelkarte",
+     "mass": "knapp und richtig",
+     "inhalt": "drei Verhaltensregeln bei Gewitter",
+     "op": "aufschreiben"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "durch Auswählen und Abschreiben aus sechs Regelsätzen",
+     "erw": "in eigenen Sätzen mit je einem Grund"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Wandertag mit Gewitterwarnung",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Stummer Impuls",
+     "Brainstorming"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Schreibt an die Tafel: „Wandertag am Freitag. Vorhersage: Ab 13 Uhr sind Gewitter möglich.“ Wartet.\nFragt: „Sagen wir den Wandertag ab? Was müssen wir wissen?“\nSammelt Fragen an der Tafel.\nErklärt „möglich“: Es kann kommen, muss aber nicht.\nSagt: „Ihr seid das Planungsteam. Die Route ist erfunden.“",
+    "kinder": "Lesen und überlegen.\nMeinen: „Absagen!“ „Früher losgehen.“\nFragen: „Wo kann man sich unterstellen?“ „Wie lange braucht man?“\nWiederholen in eigenen Worten, was „möglich“ heißt.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Route und Vorhersage"
+     }
+    ],
+    "kommentar": "Die Kinder stehen vor einer echten Entscheidung, bei der Absagen nicht die einzige Antwort ist."
+   },
+   {
+    "phase": "Was müssen Planer wissen?",
+    "min": 15,
+    "soz": [
+     "kl",
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Lehrervortrag",
+     "Textarbeit"
+    ],
+    "tz": [
+     2,
+     3,
+     4
+    ],
+    "lehrer": "Gibt jeder Gruppe die Regelkarten.\nLiest mit den Kindern: Wolke, Blitz und Donner, sichere Orte.\nRechnet an der Tafel vor: 12 Sekunden durch 3 sind 4 Kilometer.\nLässt jedes Paar 24 und 33 Sekunden rechnen.\nSagt: „Spätestens bei unter 30 Sekunden muss man in Sicherheit sein. Donner heißt: weg vom freien Feld und von einzelnen Bäumen.“\nBetont: „Eine offene Hütte ohne Blitzableiter schützt nicht.“",
+    "kinder": "Lesen die Karten reihum.\nRechnen: 24 durch 3 sind 8 Kilometer, 33 durch 3 sind 11 Kilometer.\nSagen: „11 Kilometer ist noch etwas weiter als 10, 8 ist nah.“\nSortieren: Haus und Auto sind Schutz, Feld und Eiche nicht.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Regelkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Dreierstreifen"
+     }
+    ],
+    "kommentar": "Alle brauchen die Regeln, bevor sie planen. Die Rechnung mit 3 wird an glatten Zahlen gesichert.",
+    "auftrag": [
+     "12 Minuten",
+     "Lest die Karten und rechnet zwei Entfernungen.",
+     "Vierergruppe, Rechnen zu zweit",
+     "Regelkarten, Dreierstreifen",
+     "Fertig, wenn beide Rechnungen stimmen.",
+     "Vergleich an der Tafel",
+     "Regeln"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Mit dem Dreierstreifen ablesen: 24 Sekunden sind 8 Kilometer."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zusätzlich erklären, warum man nicht erst bei 3 Sekunden gehen darf."
+     }
+    ]
+   },
+   {
+    "phase": "Plant euren Wandertag",
+    "min": 22,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Verteilt Blatt 1 und die Route.\nSagt: „Ihr geht um 9 Uhr los. Ihr wollt 60 Minuten spielen und 30 Minuten picknicken. Plant, wo und wann.“\nFragt beim Herumgehen: „Wo seid ihr um 13 Uhr?“\nPrüft, ob die Gruppe die Gehzeiten addiert.",
+    "kinder": "Verteilen Aufgaben: Zeitwart, Rechnerin, Schreiber, Prüfer.\nTragen Zeiten ein: 9:00 los, 9:40 Wiese.\nEntscheiden, wo gespielt und gepicknickt wird.\nMarkieren sichere und unsichere Orte.\nPrüfen, ob sie um 12:30 Uhr im Gasthaus sind.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Unser Wandertag"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Route und Vorhersage"
+     },
+     {
+      "typ": "frei",
+      "name": "Buntstifte grün und rot"
+     }
+    ],
+    "kommentar": "Die Gehzeiten sind so knapp und so weit, dass es mehrere Lösungen gibt. Die Gruppe muss sich festlegen.",
+    "auftrag": [
+     "22 Minuten",
+     "Plant den Wandertag so, dass ihr sicher seid.",
+     "Vierergruppe mit Rollen",
+     "Route, Zeitstrahl an der Tafel",
+     "Fertig, wenn alle Zeiten stehen und jeder Ort grün oder rot ist.",
+     "Zeiten addieren: Kommt ihr vor 13 Uhr an?",
+     "Blatt „Unser Wandertag“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zeiten an den vorgegebenen Stellen eintragen und Orte grün oder rot markieren."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Für jeden Ort entscheiden: Bei Gewitter zurück zur Schule oder weiter zum Gasthaus? Mit Gehzeiten begründen."
+     }
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Blitz und Donner",
+    "min": 4,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Klatscht als „Blitz“, zählt stumm mit den Fingern und trommelt als „Donner“. Nennt die Zahl.\nFragt: „Wie weit?“",
+    "kinder": "Stehen auf, zählen leise mit.\nRechnen durch 3 und zeigen mit Fingern die Kilometer.",
+    "medien": [],
+    "kommentar": "Bewegung in der Mitte der langen Stunde, die das Rechnen nebenbei übt. Gezeigt werden nur Werte, die durch 3 teilbar sind."
+   },
+   {
+    "phase": "Ereigniskarten: Jetzt wird es ernst",
+    "min": 17,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Rollenspiel",
+     "Lernspiel"
+    ],
+    "tz": [
+     2,
+     3,
+     1
+    ],
+    "lehrer": "Erklärt: Jede Gruppe zieht vier Karten, liest, rechnet und entscheidet, bevor sie die nächste zieht.\nSagt: „Lest die Karte und schaut in euren Plan: Wo seid ihr gerade?“\nGeht herum und fragt: „Mit welcher Regel begründet ihr das?“",
+    "kinder": "Ziehen eine Karte.\nRechnen: „18 Sekunden, also 6 Kilometer. Sofort in Sicherheit!“\nÄndern den Plan oder gehen weiter.\nStreiten: „Zurück sind es 40 Minuten, vorwärts nur 30.“\nNotieren die Entscheidung auf dem Blatt.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Ereigniskarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Lösungen Ereigniskarten"
+     },
+     {
+      "typ": "frei",
+      "name": "Plan aus der Phase davor"
+     }
+    ],
+    "kommentar": "Die Karten zwingen zum Umplanen. Eine schnelle Antwort muss eine Regel nennen.",
+    "auftrag": [
+     "17 Minuten",
+     "Zieht Karten, rechnet und entscheidet.",
+     "Vierergruppe, Rolle Leser wandert",
+     "Regelkarten",
+     "Fertig, wenn vier Karten entschieden sind.",
+     "Lehrkraft prüft eine Entscheidung je Gruppe",
+     "Ereigniskarten"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Die Karte vorlesen, mit dem Streifen ablesen und auf die passende Regelkarte zeigen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Vor jeder Karte sagen, ob Umkehren oder Weitergehen kürzer ist, und dann entscheiden."
+     }
+    ]
+   },
+   {
+    "phase": "Pläne prüfen",
+    "min": 12,
+    "soz": [
+     "kl",
+     "ga"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Ruft zwei Gruppen auf, die Plan und eine Entscheidung vorstellen.\nBittet die anderen: „Prüft an den Regeln. Stimmt etwas nicht?“\nFragt: „Warum ist die Hütte keine sichere Lösung?“\nZeigt, dass zwei verschiedene Pläne richtig sein können.",
+    "kinder": "Stellen den Plan vor.\nPrüfen und widersprechen: „Um 13 Uhr seid ihr noch bei der Eiche.“\nAntworten: „Die Hütte ist offen und hat keinen Blitzableiter.“\nVergleichen Zeiten.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "die Blätter der Gruppen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Regelkarten"
+     }
+    ],
+    "kommentar": "Das gegenseitige Prüfen verlangt, die Regeln anzuwenden, nicht nur zu nennen."
+   },
+   {
+    "phase": "Reflexion: Meine drei Regeln",
+    "min": 10,
+    "soz": [
+     "ea",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben",
+     "Blitzlicht"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Verteilt Blatt 2.\nSagt: „Schreibt drei Regeln, die ihr auch zu Hause braucht.“\nRuft am Ende ein Blitzlicht: „Eine Regel, die mich überrascht hat.“\nFragt: „Sagen wir den Wandertag ab? Warum oder warum nicht?“",
+    "kinder": "Rechnen die vier Entfernungen.\nSchreiben ihre drei Regeln.\nNennen eine Regel im Blitzlicht.\nBegründen: „Nein, wenn wir früh zurück sind und ein Haus haben.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2",
+      "name": "Meine Gewitterkarte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Regelsätze"
+     }
+    ],
+    "kommentar": "Jedes Kind nimmt eine Karte mit. Die Schlussfrage verbindet Regeln und Entscheidung.",
+    "auftrag": [
+     "7 Minuten",
+     "Rechne und schreibe drei Regeln.",
+     "Jedes Kind für sich",
+     "Regelsätze, Dreierstreifen",
+     "Fertig, wenn vier Ergebnisse und drei Regeln stehen.",
+     "Mit dem Nachbarn vergleichen",
+     "Blatt „Meine Gewitterkarte“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Drei passende Sätze aus den Regelsätzen wählen und abschreiben."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Regeln in eigenen Worten mit Grund schreiben."
+     }
+    ]
+   }
+  ],
+  "material": "Je Gruppe (6 Gruppen): 1 Route, 4 Kopien Blatt 1, 1 Regelkartensatz, 1 Satz Ereigniskarten, 1 Dreierstreifen, grüner und roter Stift\nJe Kind: 1 Blatt 2, Bleistift\nTafel mit Zeitstrahl von 9 bis 15 Uhr, Magnete",
+  "notizen": "Didaktischer Schwerpunkt\n– Kern: Eine Vorhersage hilft beim Planen. Bei Gewitter gibt es klare Regeln, wann man wohin geht.\n– Route, Orte und Zeiten sind erfunden. Ein echter Wandertag wird nach den Vorgaben der Schule entschieden.\n– Es gibt mehrere gute Pläne. Wichtig ist: ab 12:30 Uhr in oder an einem Haus.\nDifferenzierung\n– Basis: Dreierstreifen, Zeiten eintragen, Regelkarten, Sätze auswählen.\n– Erweitert: Umkehr oder Weitergehen je Ort, eigene Regeln mit Grund.\nSicherheit und Schutz\n– Kinder mit Angst vor Gewitter dürfen die Karten ohne Vorlesen ansehen und Schutzorte nennen. Kein Schreckensbericht über Unfälle.\nWenn die Zeit knapp wird\n– Jede Gruppe zieht nur zwei Ereigniskarten, nur eine Gruppe stellt vor.\nWer früher fertig ist\n– Plant einen zweiten Tag mit Vorhersage ab 11 Uhr.",
+  "sachanalyse": "Vorhersage und Gewitter\n– Schon beim ersten hörbaren Donner gilt: weg vom freien Feld und von einzelnen Bäumen [[vdebl]]\n– Spätestens wenn das Gewitter näher als etwa 10 km ist, sucht man Schutz in einem Gebäude oder zur Not im Auto [[dwdge]]\n– Das sind weniger als 30 Sekunden zwischen Blitz und Donner [[dwdge]]\n– Die Sekunden zwischen Blitz und Donner durch 3 ergeben die Entfernung in Kilometern [[dwdge]]\nWolken lesen\n– Ein oben ambossförmig ausgebreiteter Wolkenturm ist ein Zeichen für die Gewitterwolke Cumulonimbus [[dwdcb]]\n– Wolken bestehen aus winzigen Wassertröpfchen oder Eiskristallen [[dwdwo]]\n– Niederschlag fällt, wenn Tröpfchen oder Kristalle für den Aufwind zu schwer werden [[spektns]]\nWetter\n– Wetter wird durch Wetterelemente wie Bewölkung, Niederschlag und Wind beschrieben [[dwdwe]]",
+  "lernvoraussetzungen": "Die Kinder kennen Gewitter aus eigenem Erleben. Addieren von Minuten und Umrechnen in Stunden wird in Mathematik angebahnt, durch 3 teilen können sie im kleinen Einmaleins. Gruppenarbeit mit Rollen ist bekannt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Uhrzeiten und Zeitspannen addieren",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "durch 3 teilen",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "in der Gruppe eine Entscheidung begründen",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Unter einem Baum ist man vor Gewitter geschützt."
+    },
+    {
+     "t": "Solange es nicht regnet, ist das Gewitter noch weit weg."
+    },
+    {
+     "t": "Jede Hütte im Wald ist ein sicherer Ort."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Dreierstreifen und Regelkarten für Kinder, die beim Teilen unsicher sind",
+     "art": "diff"
+    },
+    {
+     "t": "Umkehrentscheidungen und zweiter Tag für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Vorhersagewörter möglich, sicher, ab klären",
+     "art": "sprache"
+    },
+    {
+     "t": "Ereigniskarten laminieren, Zeitstrahl an die Tafel zeichnen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann anhand der Vorhersage und der Wegzeiten nachvollziehbar einen Zeitplan für den Wandertag planen.",
+   "Der Schüler kann bei Blitz und Donner richtig die Entfernung des Gewitters berechnen.",
+   "Der Schüler kann für jeden Ort der Route mit einer Regel als Grund sichere und unsichere Plätze beurteilen.",
+   "Der Schüler kann auf der eigenen Regelkarte knapp und richtig drei Verhaltensregeln bei Gewitter aufschreiben."
+  ],
+  "vorher": [
+   {
+    "t": "Blätter kopieren: Blatt 1 je Gruppe viermal, Blatt 2 je Kind",
+    "tage": 1
+   },
+   {
+    "t": "Karten drucken und schneiden, Zeitstrahl an die Tafel zeichnen",
+    "tage": 1
+   },
+   {
+    "t": "Angst vor Gewitter bei Kindern der Klasse erfragen",
+    "tage": 3
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Regelkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Die Wolke wird hoch und oben breit wie ein Amboss: Gewitterwolke.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Bei Donner: weg vom freien Feld und von einzelnen Bäumen.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Sicher: ein Haus. Zur Not ein Auto.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Eine offene Hütte ohne Blitzableiter schützt nicht.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Unter 30 Sekunden (10 km): sofort in Schutz!",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Sekunden durch 3 = Kilometer",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Dreierstreifen",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "basis",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "3 s = 1 km | 6 s = 2 km | 9 s = 3 km | 12 s = 4 km",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "15 s = 5 km | 18 s = 6 km | 21 s = 7 km | 24 s = 8 km",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "27 s = 9 km | 30 s = 10 km | 33 s = 11 km",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "36 s = 12 km | 39 s = 13 km | 42 s = 14 km | 45 s = 15 km",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Ereigniskarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Karte 1: Um 10 Uhr seht ihr kleine weiße Haufenwolken. Was tut ihr?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Karte 2: Eine Wolke türmt sich auf und wird oben breit wie ein Amboss. Was tut ihr?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Karte 3: Blitz! Nach 18 Sekunden kommt der Donner. Wie weit? Was tut ihr?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Karte 4: Ihr hört leisen Donner, seht aber keinen Blitz. Was tut ihr?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Karte 5: Starker Regen. Jemand ruft: „Schnell unter die Eiche!“ Was sagt ihr?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Karte 6: Blitz! Nach 45 Sekunden kommt der Donner. Wie weit? Was tut ihr?",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Lösungen Ereigniskarten",
+    "art": "text",
+    "text": "1: Schönwetterwolken. Weitermachen, den Himmel im Blick behalten.\n2: Gewitterwolke. Nicht warten, zum nächsten sicheren Ort aufbrechen.\n3: 6 km. Näher als 10 km: sofort ins Haus (Schule oder Gasthaus, was kürzer ist).\n4: Donner gehört: freies Feld und einzelne Bäume verlassen, Richtung Haus gehen.\n5: Nein. Einzelne Bäume sind gefährlich, auch bei Regen.\n6: 15 km. Noch nicht unter 10 km, aber Donner ist zu hören: Feld und Eiche verlassen und zum Haus gehen.\nGleich weit: von der Eiche sind Schule und Gasthaus je 60 Minuten entfernt. Sicher ist: nicht an der Eiche bleiben."
+   },
+   {
+    "id": "k5",
+    "name": "Route und Vorhersage",
+    "art": "text",
+    "text": "Unser erfundener Wandertag\nSchule, 40 Minuten bis zur Wiese.\nWiese, 20 Minuten bis zur einzelnen Eiche.\nEiche, 30 Minuten bis zur offenen Schutzhütte.\nHütte, 30 Minuten bis zum Gasthaus an der Bushaltestelle.\nBus zurück zur Schule um 14:30 Uhr.\nWir wollen 60 Minuten spielen und 30 Minuten picknicken.\nVorhersage: Ab 13 Uhr sind Gewitter möglich."
+   },
+   {
+    "id": "k6",
+    "name": "Regelsätze",
+    "art": "text",
+    "text": "1. Bei Donner verlasse ich das freie Feld.\n2. Ich stelle mich nicht unter einen einzelnen Baum.\n3. Ein Haus ist der sicherste Ort, zur Not ein Auto.\n4. Unter 30 Sekunden gehe ich sofort in Sicherheit.\n5. Eine offene Hütte ohne Blitzableiter schützt nicht.\n6. Ich plane so, dass ich früh genug zurück bin."
+   }
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Unser Wandertag",
+   "s": {
+    "titel": "Unser Wandertag",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "typ": "kasten",
+     "titel": "Vorhersage",
+     "stil": "info",
+     "text": "Am Vormittag heiter. Ab 13 Uhr sind Gewitter möglich."
+    },
+    {
+     "typ": "tabelle",
+     "breiten": "inhalt",
+     "zellen": [
+      [
+       "Ort",
+       "Gehzeit bis zum nächsten Ort",
+       "Ankunft",
+       "Weiter um",
+       "sicher?"
+      ],
+      [
+       "Schule",
+       "40 Minuten",
+       "",
+       "9:00",
+       ""
+      ],
+      [
+       "Wiese",
+       "20 Minuten",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Einzelne Eiche",
+       "30 Minuten",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Offene Schutzhütte",
+       "30 Minuten",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Gasthaus an der Bushaltestelle",
+       "Bus um 14:30",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 6,
+     "sp": 5,
+     "kopf": true,
+     "zh": 11
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Bis wann wollt ihr beim Gasthaus sein? Begründet.",
+     "z": 2,
+     "lin": "4",
+     "loesung": "Spätestens um 12:30 Uhr. Ab 13 Uhr sind Gewitter möglich, so bleibt Zeit als Puffer."
+    },
+    {
+     "typ": "aufgabe",
+     "niveau": 3,
+     "anw": "Gewitter am Ort! Zurück zur Schule oder weiter zum Gasthaus? Rechnet die Minuten für Wiese, Eiche und Hütte.",
+     "z": 5,
+     "lin": "4",
+     "loesung": "Wiese: zurück 40, weiter 80, also zurück. Eiche: zurück 60, weiter 60, beides gleich. Hütte: zurück 90, weiter 30, also weiter."
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Meine Gewitterkarte",
+   "s": {
+    "titel": "Meine Gewitterkarte",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "typ": "kasten",
+     "titel": "So rechnest du",
+     "stil": "merk",
+     "text": "Zähle die Sekunden zwischen Blitz und Donner. Teile durch 3. So viele Kilometer ist das Gewitter entfernt."
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Sekunden",
+       "6",
+       "18",
+       "30",
+       "45"
+      ],
+      [
+       "Kilometer",
+       "[2]",
+       "[6]",
+       "[10]",
+       "[15]"
+      ]
+     ],
+     "zl": 2,
+     "sp": 5,
+     "kopf": false,
+     "kopfSp": true,
+     "zh": 12,
+     "align": "mitte"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Schreibe drei Regeln für dich auf.",
+     "z": 8,
+     "lin": "4",
+     "loesung": "Bei Donner weg vom freien Feld und von einzelnen Bäumen. Unter 30 Sekunden: in ein Haus oder ins Auto. Eine offene Hütte schützt nicht."
+    },
+    {
+     "typ": "aufgabe",
+     "niveau": 3,
+     "anw": "Warum wartet man nicht, bis das Gewitter ganz nah ist?",
+     "z": 4,
+     "lin": "4",
+     "loesung": "Der Weg zum Schutz braucht Zeit. Darum gehe ich schon los, wenn das Gewitter noch weiter weg ist."
+    }
+   ]
+  }
+ ]
+}

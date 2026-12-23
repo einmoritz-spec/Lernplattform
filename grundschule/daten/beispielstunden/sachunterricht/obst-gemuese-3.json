@@ -1,0 +1,726 @@
+{
+ "thema": "sachunterricht/obst-gemuese",
+ "titel": "Rumms, platsch, ratter: Die Möhrenreise als Hörspiel",
+ "kurz": "Die Kinder legen mit Fotos den Weg der Möhre vom Feld in den Laden, erfinden Geräusche dazu und nehmen ein gemeinsames Hörspiel auf.",
+ "klasse": "2",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Den Weg der Möhre vom Feld in den Laden in der richtigen Reihenfolge beschreiben",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th15-s-2",
+    "t": "Bedeutung eines nachhaltigen Lebensstils beschreiben"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, was alles passiert, bevor eine Möhre im Laden liegt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit den sieben Bildkarten",
+     "mass": "in der richtigen Reihenfolge",
+     "inhalt": "den Weg der Möhre vom Feld in den Laden",
+     "op": "ordnen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit vier Karten: Ernten, Waschen, Sortieren, Verpacken",
+     "erw": "mit allen sieben Karten und der Überlegung, welcher Schritt beim Hofladen wegfallen kann"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "zur eigenen Bildkarte",
+     "mass": "in einem vollständigen Satz",
+     "inhalt": "einen Schritt des Weges",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Dann …“ und dem Wort auf der Karte",
+     "erw": "mit „Zuerst“, „Danach“ oder „Zum Schluss“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Alltagsdingen in der Gruppe",
+     "mass": "passend",
+     "inhalt": "ein Geräusch zum eigenen Schritt",
+     "op": "gestalten"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Ausführen des Geräuschs im Takt",
+     "erw": "mit einem Geräusch aus zwei Dingen und dem richtigen Einsatz"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim gemeinsamen Hörspiel",
+     "mass": "zur richtigen Zeit",
+     "inhalt": "den eigenen Beitrag",
+     "op": "vortragen"
+    },
+    "th": [
+     "selbst",
+     "sozial"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "als Geräuschemacher auf das Zeichen",
+     "erw": "als Erzähler mit dem Satz zum Schritt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Ende",
+     "mass": "mit einem Grund",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum auch eine krumme Möhre gut zu essen ist"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satz „Sie ist krumm, aber sie ist gut, weil …“",
+     "erw": "mit einem Vorschlag, was man mit krummen Möhren machen kann"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Zwei Möhren, ein Rätsel",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Beobachten",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Legt eine Bundmöhre mit Erde und Grün und eine Tüte gewaschener Möhren in die Mitte.\nWartet und fragt: „Was ist zwischen diesen beiden passiert?“\nSammelt Vermutungen und malt für jede ein kleines Zeichen an die Tafel.\nKündigt an: „Heute wird daraus ein Hörspiel.“",
+    "kinder": "Schauen, fühlen vorsichtig und vermuten: „Die hier wurde gewaschen“, „Jemand hat das Grün abgeschnitten.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Bundmöhre mit Erde"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Tüte Möhren"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafelkreide"
+     }
+    ],
+    "kommentar": "Die erdige und die saubere Möhre zeigen, dass dazwischen Arbeit liegt. Die Vermutungen werden mit den Bildkarten überprüft."
+   },
+   {
+    "phase": "Den Weg legen",
+    "min": 13,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Think-Pair-Share",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Gibt jedem Paar die sieben Bildkarten gemischt.\nSagt: „Legt sie so, wie die Möhre reist. Sprecht zu jeder Karte.“\nGeht herum und fragt: „Warum kommt das Waschen nach der Ernte?“\nHängt dann die Karten groß in der richtigen Reihenfolge an die Tafel.",
+    "kinder": "Schauen die Fotos an, lesen die Sätze und legen die Reihe.\nBegründen: „Zuerst muss man sie ernten.“\nVergleichen mit der Tafel und legen um.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Bildkarten zum Weg der Möhre"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Zeichen für die Aufträge"
+     }
+    ],
+    "kommentar": "Fotos und kurze Sätze stützen sich gegenseitig. Das Sprechen beim Legen bereitet das Schreiben vor.",
+    "auftrag": [
+     "13 Minuten",
+     "Legt den Weg der Möhre.",
+     "Zu zweit",
+     "Bildkarten und Zeichen",
+     "Fertig, wenn sieben Karten in einer Reihe liegen.",
+     "Vergleich mit der Tafel",
+     "Sieben Bildkarten"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt nur die Karten Ernten, Waschen, Sortieren und Verpacken in die Reihe."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Legt alle sieben und überlegt, was bei einem Hofladen anders ist."
+     }
+    ]
+   },
+   {
+    "phase": "Mein Satz zum Weg",
+    "min": 14,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2,
+     1
+    ],
+    "lehrer": "Teilt das Blatt aus und liest die erste Aufgabe vor.\nTeilt die Klasse in sieben Gruppen und gibt jeder Gruppe einen Schritt.\nHilft beim Satzanfang: „Dann … , danach … , zum Schluss …“",
+    "kinder": "Nummerieren die Sätze auf dem Blatt.\nSchreiben den Satz zu ihrem Gruppenschritt und lesen ihn leise vor.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Zeichen für die Aufträge"
+     }
+    ],
+    "kommentar": "Jedes Kind sichert die Reihenfolge schriftlich und bereitet seinen Sprechsatz vor.",
+    "auftrag": [
+     "14 Minuten",
+     "Nummeriere und schreibe deinen Satz.",
+     "Jedes Kind für sich",
+     "Bildkarten an der Tafel",
+     "Fertig, wenn die Sätze nummeriert sind und dein Satz steht.",
+     "Partner liest deinen Satz.",
+     "Blatt „Die Reise der Möhre“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Nummeriert die vier Sätze zu Ernten, Waschen, Sortieren, Verpacken als 1 bis 4 und schreibt den Satz ab."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Nummeriert alle sieben, schreibt mit „Zuerst“ oder „Danach“ und löst die Sternaufgabe."
+     }
+    ]
+   },
+   {
+    "phase": "Geräusche erfinden",
+    "min": 14,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Gibt jeder Gruppe die Geräuschekarte und die Dinge dazu.\nMacht das Zeichen für leise und Stopp vor.\nBesucht die Gruppen: „Klingt das nach deinem Schritt? Was macht die Maschine?“",
+    "kinder": "Probieren mit den Dingen, hören einander zu und wählen ein Geräusch.\nÜben Geräusch und Satz hintereinander.\nWer fertig ist, malt sein Geräuschding auf das Blatt.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Geräuschekarten"
+     },
+     {
+      "typ": "frei",
+      "name": "Geräuschkisten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Zeichen für die Aufträge"
+     }
+    ],
+    "kommentar": "Zum Geräusch muss sich die Gruppe den Vorgang vorstellen. So wird aus einem Wort eine Handlung.",
+    "auftrag": [
+     "14 Minuten",
+     "Erfindet ein Geräusch für euren Schritt.",
+     "In sieben Gruppen",
+     "Geräuschekarte und Dinge",
+     "Fertig, wenn Geräusch und Satz dreimal hintereinander klappen.",
+     "Eine Nachbargruppe rät den Schritt.",
+     "Geräusch zum Schritt"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Macht das Geräusch und gibt mit dem Zeichen den Einsatz."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Ist Erzähler, spricht den Satz klar und wählt die Lautstärke."
+     }
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Möhrenturnen",
+    "min": 4,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Sagt Schritte an und macht Bewegungen: „Ernten“: ziehen. „Waschen“: rubbeln. „Sortieren“: groß und klein zeigen. „Verpacken“: Arme schließen.",
+    "kinder": "Bewegen sich zum Schritt und nennen den nächsten.",
+    "medien": [],
+    "kommentar": "Die Pause hält die Reihenfolge im Körper wach."
+   },
+   {
+    "phase": "Probe und Aufnahme",
+    "min": 17,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Rollenspiel",
+     "Präsentation"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Stellt die Gruppen in der Reihenfolge der Schritte in einen Bogen.\nProbt einmal als Geräuschekette ohne Sätze.\nStartet die Aufnahme mit der Ansage, zeigt auf die jeweilige Gruppe.\nWiederholt die Aufnahme nur, wenn ein Schritt fehlt.",
+    "kinder": "Stellen sich nach der Reihenfolge auf.\nSpielen Geräusch und Satz, wenn die Lehrkraft zeigt.\nBleiben zwischendurch still und hören zu.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Hörspiel: Eröffnung und Schluss"
+     },
+     {
+      "typ": "frei",
+      "name": "Tablet oder Aufnahmegerät"
+     },
+     {
+      "typ": "frei",
+      "name": "Geräuschkisten"
+     }
+    ],
+    "kommentar": "Die Reihe zum Ansehen ist die Reihenfolge des Weges. Das Warten bis zum Einsatz übt aufmerksames Zuhören."
+   },
+   {
+    "phase": "Hören und eine krumme Möhre",
+    "min": 12,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     5,
+     1
+    ],
+    "lehrer": "Spielt die Aufnahme ab und bittet: „Hebt die Hand bei jedem neuen Schritt.“\nFragt: „Wo arbeiten Menschen, wo Maschinen?“\nHält eine krumme Möhre hoch: „Wo landet sie? Darf sie in die Tüte?“\nLegt die Antwortkarten aus und erzählt: „Krumme Möhren kommen kaum in den Laden, oft werden sie zu Saft oder Tierfutter.“",
+    "kinder": "Zählen die Schritte mit.\nNennen Menschen wie Fahrer oder Leute am Band.\nÜberlegen und begründen: „Sie schmeckt trotzdem gut.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Aufnahme"
+     },
+     {
+      "typ": "frei",
+      "name": "krumme Möhre"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Krumme Möhre: Was wird daraus?"
+     }
+    ],
+    "kommentar": "Das eigene Hörspiel wird zum Gegenstand des Gesprächs. Die krumme Möhre verbindet den Weg mit der Frage, was in den Handel kommt."
+   },
+   {
+    "phase": "Reflexion: Was steckt in einer Möhre?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Exit-Ticket"
+    ],
+    "tz": [
+     5,
+     4
+    ],
+    "lehrer": "Fragt: „Welcher Schritt war neu für euch?“\nLässt jedes Kind auf einen Zettel malen oder schreiben, warum die krumme Möhre gut ist.\nSammelt die Zettel ein.",
+    "kinder": "Nennen ihren neuen Schritt.\nSchreiben oder malen ihren Grund.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Zettel und Stifte"
+     }
+    ],
+    "kommentar": "Der Zettel zeigt, wer den Gedanken nachvollzogen hat, ohne dass jemand bewertet wird."
+   }
+  ],
+  "material": "1 Bundmöhre mit Erde und Grün, 1 Tüte gewaschene Möhren, 1 krumme Möhre, 7 Geräuschkisten (Kamm und Wellpappe; Holzklötze und Kiste; trockene Erbsen und Dose; Schüssel mit etwas Wasser und Handtuch; Murmeln und Karton; große und kleine Klötze; Papiertüten), Tablet oder Aufnahmegerät mit Lautsprecher, 24 Zettel, Stifte",
+  "notizen": "Didaktischer Schwerpunkt\n– Kern: Bis die Möhre im Laden liegt, wird sie geerntet, transportiert, gewaschen, sortiert und verpackt. Menschen und Maschinen arbeiten dabei.\n– Das Hörspiel zwingt dazu, jeden Schritt als Vorgang zu denken. Probieren und Schneiden kommen hier nicht vor.\nDifferenzierung\n– Basis: vier Schritte ordnen, Geräusch machen, Satz abschreiben.\n– Erweitert: alle sieben Schritte, Erzähler, Hofladenfrage.\n– Alle stehen im Hörspiel in einer Gruppe.\nRechte\n– Aufnahmen nur mit Einverständnis nach Schulregel und nur im Unterricht nutzen. Wer nicht aufgenommen werden möchte, macht ein Geräusch ohne Sprechen oder spielt live.\nSicherheit\n– Wasser sofort aufwischen. Erbsen und Murmeln nicht in den Mund, hinterher zählen.\nSchnelle Kinder\n– Sie malen ein Cover für das Hörspiel.\nWenn die Zeit knapp wird\n– Keine Aufnahme, die Gruppen spielen die Geräuschekette live. Der Exit-Zettel wird mündlich.",
+  "sachanalyse": "Der Weg der Möhre\n– Im Geschäft sieht man Lebensmitteln nicht mehr an, woher sie kommen und wie viel Arbeit darin steckt, die Möhre zeigt den Weg in sieben Schritten [[mot 1]]\n– Eine Erntemaschine holt die Möhren vom Feld und trennt gleich das Grün ab [[mot 13]]\n– In der Fabrik landen die Möhren vom Anhänger auf dem Fließband [[mot 13]]\n– Nach der Ernte werden sie gewaschen und poliert und nach Größe und Gewicht sortiert [[mot 3]]\nIm Laden\n– Im Geschäft gibt es Waschmöhren, Bundmöhren mit Grün, schlanke Snackmöhren und Babymöhren [[mot 3]]\n– Im Supermarkt sind Möhren meist schon verpackt, im Hofladen nicht [[mot 3]]\n– Möhren mit zwei Beinen oder Krümmung gelangen selten in den Verkauf, sondern werden zu Saft oder Tierfutter [[mot 3]]\nUnperfekt\n– Eine krumme Möhre ist so gut wie eine gerade, sie verdient denselben Wert [[oss 1]]",
+  "lernvoraussetzungen": "Die Kinder kennen Möhren vom Essen und wissen, dass Gemüse auf dem Feld wächst. Kurze Sätze lesen und schreiben sie, das Arbeiten in Gruppen mit Zeichen ist eingeübt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "kurze Sätze lesen und eine Reihenfolge legen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "einen einfachen Satz schreiben",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "auf ein Zeichen leise werden",
+     "kb": "selbst",
+     "tz": [
+      3,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Krumme Möhren schmecken schlechter.",
+     "b": [
+      "mot",
+      "1"
+     ]
+    },
+    {
+     "t": "Die Möhre kommt direkt vom Feld in den Laden."
+    },
+    {
+     "t": "Alle Schritte macht ein Mensch von Hand."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Vier Karten, Satzanfänge und Geräuschrolle für Kinder mit Unterstützungsbedarf",
+     "art": "diff"
+    },
+    {
+     "t": "Erzählerrolle und Hofladenfrage für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Verben ernten, waschen, sortieren, verpacken mit Bewegung einführen",
+     "art": "sprache"
+    },
+    {
+     "t": "Geräte zum Aufnehmen und einen ruhigen Raum prüfen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann mit den sieben Bildkarten in der richtigen Reihenfolge den Weg der Möhre vom Feld in den Laden ordnen.",
+   "Der Schüler kann zur eigenen Bildkarte in einem vollständigen Satz einen Schritt des Weges beschreiben.",
+   "Der Schüler kann mit Alltagsdingen in der Gruppe passend ein Geräusch zum eigenen Schritt gestalten.",
+   "Der Schüler kann beim gemeinsamen Hörspiel zur richtigen Zeit den eigenen Beitrag vortragen.",
+   "Der Schüler kann am Ende mit einem Grund erklären, warum auch eine krumme Möhre gut zu essen ist."
+  ],
+  "vorher": [
+   {
+    "t": "Eine Bundmöhre mit Erde und eine krumme Möhre besorgen, beim Gemüsehändler oder im Schulgarten fragen",
+    "tage": 5
+   },
+   {
+    "t": "Einverständnis für Tonaufnahmen nach Schulregel prüfen",
+    "tage": 3
+   },
+   {
+    "t": "Zwölf Sätze Bildkarten drucken und schneiden, Geräuschekarten und Zeichen drucken",
+    "tage": 1
+   },
+   {
+    "t": "Sieben Geräuschkisten packen und Aufnahmegerät testen",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Bildkarten zum Weg der Möhre",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Eine Maschine erntet die Möhren und schneidet das Grün ab.",
+      "r": "",
+      "bild": "bilder/sachunterricht/obst-gemuese/moehre-weg-1.webp"
+     },
+     {
+      "v": "Die Möhren fallen in einen Anhänger.",
+      "r": "",
+      "bild": "bilder/sachunterricht/obst-gemuese/moehre-weg-2.webp"
+     },
+     {
+      "v": "In der Fabrik kommen sie auf ein Fließband.",
+      "r": "",
+      "bild": "bilder/sachunterricht/obst-gemuese/moehre-weg-3.webp"
+     },
+     {
+      "v": "Die Möhren werden gewaschen.",
+      "r": "",
+      "bild": "bilder/sachunterricht/obst-gemuese/moehre-weg-4.webp"
+     },
+     {
+      "v": "Förderbänder bringen die Möhren weiter.",
+      "r": "",
+      "bild": "bilder/sachunterricht/obst-gemuese/moehre-weg-5.webp"
+     },
+     {
+      "v": "Die Möhren werden nach Größe sortiert.",
+      "r": "",
+      "bild": "bilder/sachunterricht/obst-gemuese/moehre-weg-6.webp"
+     },
+     {
+      "v": "Die Möhren werden verpackt.",
+      "r": "",
+      "bild": "bilder/sachunterricht/obst-gemuese/moehre-weg-7.webp"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Zeichen für die Aufträge",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Zu zweit",
+      "r": "",
+      "bild": "zeichen:zuzweit"
+     },
+     {
+      "v": "Gruppe",
+      "r": "",
+      "bild": "zeichen:gruppe"
+     },
+     {
+      "v": "Leise",
+      "r": "",
+      "bild": "zeichen:leise"
+     },
+     {
+      "v": "Hören",
+      "r": "",
+      "bild": "zeichen:hoeren"
+     },
+     {
+      "v": "Sprechen",
+      "r": "",
+      "bild": "zeichen:sprechen"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Geräuschekarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "1 Ernten: mit dem Kamm über Wellpappe streichen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "2 Anhänger: Holzklötze in eine Kiste fallen lassen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "3 Fließband: trockene Erbsen in eine Dose rieseln lassen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "4 Waschen: mit der Hand in der Wasserschüssel plätschern",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "5 Förderband: Murmeln im Karton rollen lassen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "6 Sortieren: große und kleine Klötze klappern",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "7 Verpacken: mit Papiertüten knistern",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Hörspiel: Eröffnung und Schluss",
+    "art": "text",
+    "text": "Ansage (Lehrkraft oder ein Kind): „Rumms, platsch, ratter! Hört, wie die Möhre reist.“\nDann Schritt 1 bis 7: zuerst das Geräusch, dann der Satz.\nSchluss (alle): „Und jetzt liegt die Möhre im Laden!“\n\nReihenfolge an der Tafel: 1 Ernten, 2 Anhänger, 3 Fließband, 4 Waschen, 5 Förderband, 6 Sortieren, 7 Verpacken"
+   },
+   {
+    "id": "k5",
+    "name": "Krumme Möhre: Was wird daraus?",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Saft",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Tierfutter",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Suppe oder Sticks zu Hause",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   }
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Die Reise der Möhre",
+   "s": {
+    "titel": "Die Reise der Möhre",
+    "groesse": 15,
+    "lin": "3"
+   },
+   "bs": [
+    {
+     "typ": "ordnen",
+     "anw": "In welcher Reihenfolge passiert es? Nummeriere von 1 bis 7.",
+     "geschichte": "eigen",
+     "text": "Eine Maschine erntet die Möhren und schneidet das Grün ab.\nDie Möhren fallen in einen Anhänger.\nIn der Fabrik kommen sie auf ein Fließband.\nDie Möhren werden gewaschen.\nFörderbänder bringen die Möhren weiter.\nDie Möhren werden nach Größe sortiert.\nDie Möhren werden verpackt.",
+     "mix": [
+      "Die Möhren werden gewaschen.",
+      "Eine Maschine erntet die Möhren und schneidet das Grün ab.",
+      "Die Möhren werden nach Größe sortiert.",
+      "Die Möhren fallen in einen Anhänger.",
+      "Die Möhren werden verpackt.",
+      "In der Fabrik kommen sie auf ein Fließband.",
+      "Förderbänder bringen die Möhren weiter."
+     ]
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Schreibe den Satz zu deinem Schritt.",
+     "loesung": "Zum Beispiel: Dann werden die Möhren gewaschen.",
+     "z": 2,
+     "lin": "3"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Welcher Schritt kann beim Hofladen wegfallen? Warum?",
+     "loesung": "Das Verpacken. Im Hofladen kauft man die Möhren oft lose.",
+     "z": 2,
+     "lin": "3",
+     "niveau": 3
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Male, womit ihr euer Geräusch macht.",
+     "loesung": "Eigene Zeichnung.",
+     "z": 0
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       ""
+      ]
+     ],
+     "zl": 1,
+     "sp": 1,
+     "kopf": false,
+     "zh": 38
+    }
+   ]
+  }
+ ]
+}

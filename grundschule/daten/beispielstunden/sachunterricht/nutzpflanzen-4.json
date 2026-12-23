@@ -1,0 +1,710 @@
+{
+ "thema": "sachunterricht/nutzpflanzen",
+ "titel": "Zucker, Waschmittel, Popcorn: Was alles auf dem Feld beginnt",
+ "kurz": "Vier Pflanzenleinen zeigen, was aus Zuckerrübe, Raps, Mais und Kartoffel wird: Essen, Futter und Dinge, die man nicht essen kann.",
+ "klasse": "2",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Vier Nutzpflanzen vom Feld unterscheiden und ihnen Produkte für Essen, Futter und Gebrauch zuordnen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-2",
+    "t": "verschiedene Tier- und Pflanzenarten der Schul- oder Wohnumgebung unterscheiden"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, was aus Pflanzen vom Feld alles werden kann.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit dem Text der Pflanze",
+     "mass": "genau",
+     "inhalt": "vier Nutzpflanzen vom Feld ihren Produkten",
+     "op": "zuordnen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit Bildkarten an der eigenen Leine",
+     "erw": "auch mit Karten, die zu mehreren Pflanzen passen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an der Wäscheleine",
+     "mass": "in einem Satz mit „Aus … wird …“",
+     "inhalt": "die Herkunft eines Produkts",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem vorgegebenen Satzanfang",
+     "erw": "mit einem eigenen Satz, der auch den Zweck nennt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit den Produkten aller vier Leinen",
+     "mass": "nach „essen wir“, „fressen Tiere“ und „etwas anderes“",
+     "inhalt": "Dinge aus Feldpflanzen",
+     "op": "ordnen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit je einem Beispiel pro Gruppe",
+     "erw": "mit der Begründung für einen Zweifelsfall"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "im Gespräch über den Rundgang",
+     "mass": "mit einem Beispiel",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "dass aus einer Pflanze Essen, Futter und Dinge zum Gebrauchen werden können"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf ein Ding, das man nicht essen kann",
+     "erw": "mit dem Vergleich zweier Pflanzen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Welche Dinge sind Geschwister?",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Brainstorming"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Stellt wortlos einen Korb in die Mitte: Zucker, Flasche Rapsöl, Popcornmais, Cornflakes, Chips, ein leerer Waschmittelkarton.\nHolt die Dinge einzeln heraus und lässt sie benennen.\nSagt: „Manche davon sind Geschwister. Sie kommen von derselben Pflanze. Welche?“\nZeigt Bilder von Zuckerrübe, Raps, Mais und Kartoffel und lässt vermuten.",
+    "kinder": "Benennen die Dinge.\nVermuten: „Popcorn und Cornflakes, beides ist Mais.“ „Chips kommen von der Kartoffel.“ „Waschmittel kommt aus der Fabrik.“\nOrdnen die Dinge vorläufig den vier Bildern zu.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Korb mit Zucker, Rapsöl, Popcornmais, Cornflakes, Chips, leerem Waschmittelkarton"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Pflanzenkarten"
+     }
+    ],
+    "kommentar": "Die Vermutungen dürfen falsch sein. Besonders das Waschmittel überrascht und hält die Neugier."
+   },
+   {
+    "phase": "Die Pflanzenleinen",
+    "min": 25,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Textarbeit",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Teilt vier Gruppen zu sechst ein. Jede bekommt eine Pflanze, den Kurztext und eine Leine.\nLegt alle Produktkarten gemischt auf den Markttisch.\nSagt: „Lest den Text zu dritt. Holt nur die Dinge, die zu eurer Pflanze gehören. Zu jedem Ding sagt ihr: Aus … wird ….“\nGeht herum und fragt: „Wo steht das im Text?“\nPrüft die Leine mit der Lösungskarte, bevor die Gruppe die Satzstreifen aufhängt.",
+    "kinder": "Lesen den Text in drei Paaren, je ein Paar einen Satz oder mehr.\nSuchen auf dem Markttisch.\nKlammern Karten an die Leine und schreiben je Paar zwei Sätze auf Streifen: „Aus Raps wird Öl.“\nLesen sich ihre Leine vor.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Pflanzenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Kurztexte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Produktkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tierfutter-Karten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Waschmittel-Karten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Lösung Leinen"
+     },
+     {
+      "typ": "frei",
+      "name": "4 Leinen mit Klammern, 24 Satzstreifen"
+     },
+     {
+      "typ": "frei",
+      "name": "1 echtes Stück oder Körner je Pflanze"
+     }
+    ],
+    "kommentar": "Jedes Paar hat einen festen Anteil. Der Satz mit „Aus … wird …“ verbindet Lesen, Ordnen und Sprache.",
+    "auftrag": [
+     "25 Minuten",
+     "Sucht die Dinge aus eurer Pflanze, hängt sie auf und schreibt Sätze.",
+     "Drei Paare in der Gruppe",
+     "Kurztext, Satzanfang „Aus … wird …“",
+     "Fertig, wenn jedes Ding einen Satz hat.",
+     "Die Lehrkraft prüft mit der Lösung.",
+     "Pflanzenleine"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Das Paar liest einen Satz, holt die passenden Bildkarten und spricht „Aus … wird …“. Schreiben reicht für ein Ding."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Das Paar holt auch die Karten Tierfutter oder Waschmittel, die bei mehreren Pflanzen vorkommen, und entscheidet, ob es zu eurer Pflanze gehört."
+     }
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Rübe oder Raps",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Nennt ein Produkt. Die Kinder stehen auf und zeigen auf die richtige Leine.",
+    "kinder": "Zeigen und rufen leise den Namen der Pflanze.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "4 Leinen im Raum"
+     }
+    ],
+    "kommentar": "Die Bewegung wiederholt die Zuordnungen nebenbei."
+   },
+   {
+    "phase": "Rundgang durch die Ausstellung",
+    "min": 20,
+    "soz": [
+     "pa"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Galeriegang"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Hängt die vier Leinen an vier Plätzen auf.\nSagt: „Geht zu zweit zu jeder Leine. Ein Kind liest vor, das andere zeigt das Ding.“\nGibt alle 4 Minuten das Zeichen zum Weitergehen.\nSagt: „Merkt euch eine Sache, die euch überrascht.“",
+    "kinder": "Gehen zu zweit von Leine zu Leine und lesen die Sätze.\nFlüstern: „Das hätte ich nicht gedacht, Waschmittel aus Rübe.“\nMerken sich eine Überraschung.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "4 Leinen"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Alle sehen alle vier Pflanzen. Die Frage nach der Überraschung richtet den Blick auf das Neue.",
+    "auftrag": [
+     "16 Minuten, 4 je Leine",
+     "Lest die Leinen und merkt euch eine Überraschung.",
+     "Zu zweit",
+     "Die Sätze hängen an den Karten.",
+     "Fertig, wenn ihr an allen vier Leinen wart.",
+     "Ihr zeigt der Lehrkraft eure Überraschung.",
+     "Ausstellung Pflanzenfamilien"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Das Kind zeigt an jeder Leine ein Ding und sagt den Pflanzennamen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Das Kind vergleicht zwei Leinen: Welche Pflanze wird zu mehr Dingen, die man nicht essen kann?"
+     }
+    ]
+   },
+   {
+    "phase": "Essen, Futter, etwas anderes",
+    "min": 20,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Think-Pair-Share",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Hängt an die Tafel drei Felder: „essen wir“, „fressen Tiere“, „etwas anderes“.\nVerteilt das Blatt. Erst für sich ankreuzen oder schreiben, dann zu zweit vergleichen.\nSammelt im Plenum: „Wohin gehört Honig? Wohin Mais?“ Löst: Manches passt in zwei Felder.\nZeigt auf die Kartoffel: „Warum hängen dort fast nur Essensdinge?“",
+    "kinder": "Lösen das Blatt und vergleichen.\nHängen Karten in die Felder: Zucker zu „essen wir“, Schnitzel zu „fressen Tiere“, Waschmittel zu „etwas anderes“.\nAntworten: „Von der Kartoffel essen wir viel, aber nicht alles ist zum Essen.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k7",
+      "name": "Drei Felder"
+     },
+     {
+      "typ": "frei",
+      "name": "Leinen mit den Karten"
+     }
+    ],
+    "kommentar": "Das Ordnen über alle Pflanzen zeigt, dass Feldpflanzen nicht nur Essen liefern. Zweifelsfälle machen das Begründen nötig."
+   },
+   {
+    "phase": "Reflexion: Was liegt bei uns zu Hause?",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4,
+     2
+    ],
+    "lehrer": "Holt den Korb zurück: „Welche Dinge sind Geschwister?“\nFragt: „Was hat dich überrascht?“\nGibt die kleine Suchaufgabe auf dem Blatt: „Suche zu Hause ein Ding aus Raps, Rübe, Mais oder Kartoffel.“\nDaumenprobe: „Ich kann einen Satz mit ‚Aus … wird …‘ sagen.“",
+    "kinder": "Ordnen die Dinge aus dem Korb zu.\nNennen ihre Überraschung.\nSagen einen Satz, zum Beispiel „Aus Zuckerrüben wird Zucker.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Korb vom Anfang"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Der Korb zeigt, was sich seit den Vermutungen geändert hat."
+   }
+  ],
+  "material": "1 Korb mit Zucker, Rapsöl, Popcornmais, Cornflakes, Chips und leerem Waschmittelkarton\n4 Wäscheleinen, etwa 40 Klammern, 24 Satzstreifen, Stifte\nJe Pflanze ein echtes Stück oder Körner: Zuckerrübe oder Foto, Raps (Samen oder Foto), Maiskörner, Kartoffel\n1 Tisch als Markt",
+  "notizen": "Didaktischer Schwerpunkt\n– Kern: Aus einer Feldpflanze entstehen verschiedene Dinge, nicht nur Essen.\n– Die Kinder gehen von der Pflanze zum Ding. So wird sichtbar, was hinter Alltagsdingen steht.\n– Honig kommt von den Bienen, die Nektar aus Rapsblüten holen. Das wird im Gespräch geklärt.\nDifferenzierung\n– Basis: ein Satz lesen, Bildkarten zuordnen, „Aus … wird …“ sprechen.\n– Erweitert: mehrfach vorkommende Karten prüfen, Zweifelsfall begründen, zwei Leinen vergleichen.\nSicherheit\n– Waschmittel nur als leerer Karton. Nichts vom Tisch essen, wenn es nicht als Probe ausgegeben wurde.\n– Vor dem Anfassen von Körnern nach Allergien fragen.\nWenn die Zeit knapp wird\n– Nur zwei Leinen besuchen und das Blatt ohne Suchaufgabe lösen.\nWer früher fertig ist\n– malt ein fünftes Ding an die Leine und schreibt den Satz.",
+  "sachanalyse": "Von der Pflanze zum Ding\n– Was auf dem Feld wächst, wird zu Lebensmitteln, Futter oder Rohstoffen für die Industrie [[laf 16]]\n– Zuckerrüben liefern Zucker, Sirup, Futter, Bioenergie, Biokunststoffe, Klebstoffe und Waschmittel [[laf 18]]\n– Raps wird zu Öl, Margarine, Futter, Farbe und Waschmittel, die Bienen nutzen seine Blüten für Honig [[laf 20]]\n– Mais wird zu Cornflakes, Popcorn, Futter, Biogas und Biokunststoff [[laf 12]]\nDie Kartoffel\n– Mehr als die Hälfte der gegessenen Kartoffeln ist verarbeitet, etwa als Püreeflocken, Pommes oder Chips [[laf 59]]\n– Eine gelegte Kartoffel treibt aus, manche neuen Knollen werden wieder gepflanzt [[lkb 53]]\nZum Weiterdenken\n– Raps und Mais dienen als Nahrung, Futter oder Energielieferant [[laf 21]]",
+  "lernvoraussetzungen": "Die Kinder kennen Zucker, Popcorn und Chips aus dem Alltag. Sie lesen kurze Sätze, arbeiten zu zweit nach Schritten und schreiben einfache Sätze mit Satzanfang.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Lebensmittel aus dem Alltag benennen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "kurze Sätze lesen und abschreiben",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "zu zweit etwas auswählen und sich einigen",
+     "kb": "selbst",
+     "tz": [
+      1,
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Aus einer Pflanze kann nur etwas zu essen werden."
+    },
+    {
+     "t": "Zucker und Öl wachsen fertig, ohne verarbeitet zu werden."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Kurze Texte und Bildkarten für Kinder, die noch unsicher lesen",
+     "art": "diff"
+    },
+    {
+     "t": "Zusatzfragen zu mehrfach vorkommenden Produkten für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Satzmuster „Aus … wird …“ an der Tafel",
+     "art": "sprache"
+    },
+    {
+     "t": "Korb und Leinen vorbereiten",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann mit dem Text der Pflanze genau vier Nutzpflanzen vom Feld ihren Produkten zuordnen.",
+   "Der Schüler kann an der Wäscheleine in einem Satz mit „Aus … wird …“ die Herkunft eines Produkts beschreiben.",
+   "Der Schüler kann mit den Produkten aller vier Leinen nach „essen wir“, „fressen Tiere“ und „etwas anderes“ Dinge aus Feldpflanzen ordnen.",
+   "Der Schüler kann im Gespräch über den Rundgang mit einem Beispiel erklären, dass aus einer Pflanze Essen, Futter und Dinge zum Gebrauchen werden können."
+  ],
+  "vorher": [
+   {
+    "t": "Dinge für den Korb sammeln, Waschmittelkarton auswaschen und leeren",
+    "tage": 5
+   },
+   {
+    "t": "Eltern nach Allergien fragen",
+    "tage": 5
+   },
+   {
+    "t": "Karten und Blatt drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Vier Leinen spannen und Markttisch aufbauen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Pflanzenkarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Zuckerrübe",
+      "r": "",
+      "bild": "bilder/sachunterricht/landwirtschaft/zuckerruebe.webp"
+     },
+     {
+      "v": "Raps",
+      "r": "",
+      "bild": "bilder/sachunterricht/landwirtschaft/raps.webp"
+     },
+     {
+      "v": "Mais",
+      "r": "",
+      "bild": "bilder/sachunterricht/landwirtschaft/mais.webp"
+     },
+     {
+      "v": "Kartoffel",
+      "r": "",
+      "bild": "bilder/sachunterricht/landwirtschaft/kartoffel.webp"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Kurztexte",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Zuckerrübe: Aus ihr wird Zucker und Sirup. Tiere fressen die Reste. Aus ihr macht man auch Waschmittel, Klebstoff und Energie.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Raps: Aus Raps wird Öl und Margarine. Bienen machen Honig. Tiere fressen Raps. Man macht auch Waschmittel und Farbe.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Mais: Aus Mais werden Popcorn und Cornflakes. Tiere fressen Mais. Aus Mais macht man Gas für Strom und Tüten aus Bio-Kunststoff.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Kartoffel: Aus Kartoffeln werden Chips, Pommes und Püree. Man isst sie gekocht. Legt man eine in die Erde, wächst eine neue Pflanze.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Produktkarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Zucker",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Sirup",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Klebstoff",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Strom aus Rüben",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Rapsöl",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Margarine",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Honig",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Farbe",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Popcorn",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Cornflakes",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Gas für Strom",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Tüte aus Mais",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Chips",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Pommes",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Püree",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Gekochte Kartoffel",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Setzkartoffel",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Tierfutter-Karten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 3,
+    "liste": [
+     {
+      "v": "Tierfutter",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Waschmittel-Karten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "Waschmittel",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k6",
+    "name": "Lösung Leinen",
+    "art": "text",
+    "text": "Zuckerrübe: Zucker, Sirup, Klebstoff, Strom aus Rüben, Tierfutter, Waschmittel\nRaps: Rapsöl, Margarine, Honig, Farbe, Tierfutter, Waschmittel\nMais: Popcorn, Cornflakes, Gas für Strom, Tüte aus Mais, Tierfutter\nKartoffel: Chips, Pommes, Püree, gekochte Kartoffel, Setzkartoffel"
+   },
+   {
+    "id": "k7",
+    "name": "Drei Felder",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "essen wir",
+      "r": "",
+      "bild": "zeichen:ja"
+     },
+     {
+      "v": "fressen Tiere",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "etwas anderes",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   }
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Vom Feld zu uns",
+   "s": {
+    "titel": "Vom Feld zu uns",
+    "groesse": 15,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "typ": "zuordnen",
+     "anw": "Verbinde: Was wird woraus?",
+     "text": "Zuckerrübe = Zucker\nRaps = Öl\nMais = Popcorn\nKartoffel = Pommes"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Schreibe in jede Spalte Dinge vom Feld.",
+     "z": 0,
+     "lin": ""
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "essen wir",
+       "fressen Tiere",
+       "etwas anderes"
+      ],
+      [
+       "[Zucker]",
+       "[Raps]",
+       "[Waschmittel]"
+      ],
+      [
+       "[Popcorn]",
+       "[Mais]",
+       "[Farbe]"
+      ],
+      [
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 4,
+     "sp": 3,
+     "kopf": true,
+     "zh": 17
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Das hat mich überrascht: Aus … wird …",
+     "loesung": "Beispiel: Aus Zuckerrüben wird Waschmittel.",
+     "z": 3,
+     "lin": ""
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Zu Hause gefunden:",
+     "loesung": "Beispiel: Rapsöl in der Küche",
+     "z": 3,
+     "lin": ""
+    }
+   ]
+  }
+ ]
+}

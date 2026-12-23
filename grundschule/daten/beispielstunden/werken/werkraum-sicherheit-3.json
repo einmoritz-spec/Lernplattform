@@ -1,0 +1,467 @@
+{
+ "thema": "werken/werkraum-sicherheit",
+ "titel": "Wer fehlt an der Wand? Werkzeugschatten für unseren Raum",
+ "kurz": "Jede Gruppe schneidet Werkzeugschatten aus, richtet den Arbeitsplatz ein, erprobt ihn und erkennt am leeren Schatten, was fehlt.",
+ "klasse": "2",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Den Arbeitsplatz zweckmäßig einrichten und Werkzeuge nach Gebrauch an ihren festen Platz zurücklegen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "selbst"
+   ],
+   "quelle": {
+    "id": "th26-we-3",
+    "t": "den Arbeitsplatz zweckmäßig und unfallsicher einrichten sowie aufräumen (BO)"
+   }
+  },
+  "kinderziel": "Heute gebe ich jedem Werkzeug seinen Platz.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an der eigenen Gruppentafel",
+     "mass": "sorgfältig",
+     "inhalt": "zu jedem Werkzeug seinen Schatten",
+     "op": "herstellen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "daw": "ausfuehren",
+    "diff": {
+     "an": true,
+     "basis": "mit einfachem Umriss und Partner, der das Werkzeug festhält",
+     "erw": "mit schwierigem Umriss und einem Namensschild"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "auf der Unterlage",
+     "mass": "so, dass nichts an der Tischkante liegt,",
+     "inhalt": "den eigenen Arbeitsplatz",
+     "op": "planen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "II",
+    "daw": "planen",
+    "diff": {
+     "an": true,
+     "basis": "mit Material vorn und Werkzeug neben der Arbeitshand",
+     "erw": "mit Begründung zu jedem Platz"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach der Klebearbeit",
+     "mass": "ohne Erinnerung",
+     "inhalt": "jedes Werkzeug auf seinen Schatten",
+     "op": "zurücklegen"
+    },
+    "th": [
+     "selbst",
+     "sozial"
+    ],
+    "ab": "I",
+    "daw": "ausfuehren",
+    "diff": {
+     "an": true,
+     "basis": "mit Hilfe des Schattens",
+     "erw": "und kontrollieren für die ganze Gruppe"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Spiel „Wer fehlt?“",
+     "mass": "mit einem Satz",
+     "inhalt": "den Vorteil fester Plätze",
+     "op": "erklären"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "III",
+    "daw": "praesentieren",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satz „Ich sehe sofort …“",
+     "erw": "mit einer eigenen Ordnung nach Schneiden, Messen, Halten"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Wo ist die Lochzange?",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Lernspiel",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Stellt ein absichtlich unordentliches Tablett in die Mitte: Klebestifte, Papierreste, zugeklappte Scheren, Lineal, Lochzange ganz unten.\nSagt zu einem Kind: „Gib mir die Lochzange!“ Die Klasse zählt leise mit.\nFragt: „Warum hat das gedauert?“\nStellt die Frage: „Wie finden wir alles sofort?“",
+    "kinder": "Zählen, während das Kind sucht.\nNennen: „Alles liegt durcheinander.“\nSchlagen vor: „Jedes Ding braucht einen Platz.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "unordentliches Tablett"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tablett-Inhalt"
+     }
+    ],
+    "kommentar": "Die Wartezeit macht das Ordnungsproblem hörbar."
+   },
+   {
+    "phase": "Werkzeugschatten herstellen",
+    "min": 26,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Vormachen",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Macht vor: Werkzeug auf dunklen Tonkarton, mit hellem Stift rundherum fahren, Stift senkrecht halten, danach mit der eigenen Schere ausschneiden.\nGibt jeder Gruppe Schere, Bleistift, Lineal, Lochzange und einen hellen Bogen.\nGeht herum: „Wo liegen die Schatten, damit sie sich nicht berühren?“\nKlebt erst, wenn die Gruppe alle Schatten gelegt und einmal das Werkzeug daraufgelegt hat.",
+    "kinder": "Jedes Kind umfährt ein Werkzeug, das Nachbarkind hält es fest.\nSchneiden den Schatten aus.\nOrdnen die vier Schatten auf dem Gruppenbogen, legen zur Probe das Werkzeug darauf und kleben.\nSchnelle Kinder schreiben Namensschilder.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe 4 Werkzeuge, dunkler Tonkarton, heller Bogen A3, helle Stifte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Namensschilder"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Jedes Kind hat eine eigene Aufgabe, und der Gruppenbogen wird nur vollständig, wenn alle ihren Teil beitragen.",
+    "auftrag": [
+     "26 Minuten",
+     "Macht zu eurem Werkzeug einen Schatten.",
+     "Vierergruppe, jedes Kind ein Werkzeug",
+     "Vormachen, Partnerkind",
+     "Fertig, wenn vier Schatten kleben.",
+     "Werkzeug passt auf seinen Schatten",
+     "Werkzeugtafel"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Umfährt Lineal oder Bleistift, das Partnerkind hält fest."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Umfährt Lochzange oder Schere, schreibt die Namensschilder, bei Zeit auch Falzbein."
+     }
+    ]
+   },
+   {
+    "phase": "Mein Arbeitsplatz",
+    "min": 16,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Vormachen",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Zeigt an einem Tisch den guten Platz: Material vorn, Werkzeug neben die Hand, die schneidet, Schere zu, eine Handbreit Abstand zur Kante.\nFragt: „Wo liegt die Schere bei einem Linkshänder?“\nGibt jedem Kind eine Unterlage aus Papier A3 und lässt die Dinge hinlegen und umranden.",
+    "kinder": "Zeigen die Arbeitshand.\nLegen Material und Werkzeug auf die Unterlage und zeichnen die Umrisse ein.\nPrüfen mit der Handbreit den Abstand zur Kante.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Kind Unterlage A3, Klebestift, eigene Schere, Bleistift"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Regeln für den Arbeitsplatz"
+     }
+    ],
+    "kommentar": "Der eigene Plan macht Ordnung zu etwas, das man sich selbst einrichtet.",
+    "auftrag": [
+     "16 Minuten",
+     "Richte deinen Platz ein und male die Umrisse.",
+     "Allein",
+     "Die vier Regeln, Nachbarkind",
+     "Fertig, wenn alles einen Umriss hat und nichts an der Kante liegt.",
+     "Handbreit-Probe",
+     "Tischplan"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt nach dem Vorbildtisch nach."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Begründet dem Nachbarkind für jedes Ding den Platz."
+     }
+    ]
+   },
+   {
+    "phase": "Probe am Platz und Aufräumen",
+    "min": 18,
+    "soz": [
+     "ea",
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Stellt den Auftrag: Lesezeichen mit drei Formen aus Papierresten, oben mit der Lochzange ein Loch für einen Faden.\nSagt: „Lineal und Lochzange holt ihr vom Schatten und legt sie nach dem Gebrauch sofort zurück.“\nRuft nach 12 Minuten zum Aufräumen und spricht den Vers, bis alle Schatten gefüllt sind.",
+    "kinder": "Messen mit dem Lineal einen Strich, schneiden, kleben, lochen.\nRäumen beim Vers auf.\nEin Kind je Gruppe prüft: „Ist jeder Schatten gefüllt?“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Kind 1 Papierstreifen, Reste, 1 Faden"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Aufräumvers"
+     },
+     {
+      "typ": "frei",
+      "name": "Werkzeugtafeln"
+     }
+    ],
+    "kommentar": "Die Probearbeit zeigt, ob der Plan trägt: Stören Dinge, wird umgeräumt.",
+    "auftrag": [
+     "18 Minuten",
+     "Bastle ein Lesezeichen an deinem Platz und räume auf.",
+     "Allein, Aufräumen in der Gruppe",
+     "Werkzeugtafel",
+     "Fertig, wenn das Lesezeichen liegt und alle Schatten gefüllt sind.",
+     "Kontrollkind der Gruppe",
+     "Lesezeichen"
+    ]
+   },
+   {
+    "phase": "Wer fehlt?",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Lernspiel",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Erklärt: Alle schließen die Augen, ein Kind nimmt ein Werkzeug von der Tafel und versteckt es hinter dem Rücken.\nFragt nach jeder Runde: „Wie hast du es so schnell gesehen?“\nBietet starken Gruppen an: „Ordnet die Tafel neu nach Schneiden, Messen, Halten. Warum so?“",
+    "kinder": "Spielen vier Runden, jedes Kind nimmt einmal etwas weg.\nRufen den Namen und zeigen auf den leeren Schatten.\nBegründen ihre Ordnung.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Werkzeugtafeln mit Werkzeugen"
+     }
+    ],
+    "kommentar": "Die leere Fläche zeigt ohne Zählen, was fehlt."
+   },
+   {
+    "phase": "Reflexion: Jedes Ding hat seinen Platz",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Galeriegang",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Stellt die Werkzeugtafeln auf Stühle und lässt die Kinder einmal daran vorbeigehen. Nach der Stunde kommen die Tafeln über das Werkzeugregal.\nStellt noch einmal das Tablett vom Anfang daneben: „Wo würdest du lieber suchen? Warum?“\nDaumenprobe: „Ich lege mein Werkzeug von selbst zurück.“\nFragt: „Wo gibt es bei dir zu Hause einen festen Platz?“ Niemand muss antworten.",
+    "kinder": "Vergleichen Tafel und Tablett.\nSagen: „An der Tafel sehe ich sofort, was fehlt.“\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Werkzeugtafeln, Tablett"
+     }
+    ],
+    "kommentar": "Der Vergleich mit dem Anfang zeigt den eigenen Fortschritt."
+   }
+  ],
+  "material": "Je Gruppe (6 Gruppen): 1 Schere, 1 Bleistift, 1 Lineal, 1 Lochzange, 1 heller Bogen A3, 4 Stücke dunkler Tonkarton, 2 helle Stifte, Klebstoff\nJe Kind: eigene Schere, Klebestift, Bleistift, 1 Unterlage A3, 1 Papierstreifen 5 × 18 cm, Papierreste, 1 Faden 20 cm\nLehrkraft: unordentliches Tablett, Falzbeine für schnelle Kinder, Klebeband für die Tafeln",
+  "notizen": "Didaktischer Schwerpunkt\n– Ordnung ist kein Selbstzweck: Ein fester Platz spart Suchen, zeigt Fehlendes und hält den Arbeitsplatz frei.\n– Ein Werkzeug, ein Schatten, ein Kind. Nur so merken die Kinder, was sie selbst zurücklegen.\nDifferenzierung\n– Basis: einfacher Umriss, Partnerhilfe, Platz nach Vorbild.\n– Erweitert: schwieriger Umriss, Namensschilder, Begründung, neue Ordnung.\nFrühe Kinder\n– Falzbein umfahren oder den zweiten Werkzeugsatz einer Nachbargruppe prüfen.\nSicherheit\n– Scheren nur geschlossen weitergeben und tragen. Lochzange nur im Papier schließen, keine Finger in die Öffnung.\n– Im Unordnungstablett liegen nur stumpfe und geschlossene Werkzeuge.\nWenn die Zeit knapp wird\n– Schatten am Vortag vorzeichnen, die Kinder schneiden und ordnen nur.",
+  "sachanalyse": "Ordnung am Werkplatz\n– Vor Arbeitsbeginn wird am Werkplatz Platz zum Bewegen und Arbeiten geschaffen [[swk 36]]\n– Nach der Arbeit kommen Werkzeuge und Material an festgelegte Orte [[swk 36]]\n– Werkzeug wird nach Gebrauch gereinigt an seinen Platz zurückgelegt [[oot 33]]\n– Wer Verantwortung für Material und Werkstücke übernimmt, braucht dafür nahe Aufbewahrungsplätze [[oot 33]]\n– In Österreich sollen Kinder ab der 3. Schulstufe den Arbeitsplatz übersichtlich organisieren [[oot 17, 19, 21, 23]]\nUmgang mit Werkzeug\n– Spitzes und Scharfes wird mit der Spitze nach unten getragen und mit dem Griff voran übergeben [[kmbwte 3]]\n– Beschädigte Werkzeuge und Mängel werden gleich gemeldet [[swk 36]]",
+  "lernvoraussetzungen": "Die Kinder können mit der Schere auf der Linie schneiden und kleben. Regeln zum Tragen der Schere sind eingeführt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "an einer Linie ausschneiden",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "Werkzeug sicher tragen und übergeben",
+     "kb": "sach",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "in der Gruppe teilen und helfen",
+     "kb": "selbst",
+     "tz": [
+      1,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Aufräumen ist eine Strafe und gehört ans Ende, nicht zur Arbeit."
+    },
+    {
+     "t": "Der Umriss ist auch gut, wenn der Stift schräg gehalten wird."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Einfache Umrisse und Haltepartner",
+     "art": "diff"
+    },
+    {
+     "t": "Namensschilder und neue Ordnung für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Schere, Lineal, Lochzange, Bleistift, Schatten, Arbeitshand benennen",
+     "art": "sprache"
+    },
+    {
+     "t": "Sechs Werkzeugsätze vorbereiten",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können an der eigenen Gruppentafel sorgfältig zu jedem Werkzeug seinen Schatten herstellen.",
+   "Die Schülerinnen und Schüler können auf der Unterlage so, dass nichts an der Tischkante liegt, den eigenen Arbeitsplatz planen.",
+   "Die Schülerinnen und Schüler können nach der Klebearbeit ohne Erinnerung jedes Werkzeug auf seinen Schatten zurücklegen.",
+   "Die Schülerinnen und Schüler können beim Spiel „Wer fehlt?“ mit einem Satz den Vorteil fester Plätze erklären."
+  ],
+  "vorher": [
+   {
+    "t": "Sechs Werkzeugsätze zusammenstellen und Scheren, Lochzangen prüfen",
+    "tage": 2
+   },
+   {
+    "t": "Namensschilder drucken",
+    "tage": 1
+   },
+   {
+    "t": "Unordnungstablett packen",
+    "tage": 1
+   },
+   {
+    "t": "Unterlagen, Streifen und Fäden austeilfertig legen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Namensschilder",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Schere",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Bleistift",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Lineal",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Lochzange",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Falzbein",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Regeln für den Arbeitsplatz",
+    "art": "text",
+    "text": "1. Das Material liegt vorn.\n2. Das Werkzeug liegt neben der Arbeitshand.\n3. Die Schere ist zu.\n4. Nichts liegt an der Kante: eine Handbreit Abstand."
+   },
+   {
+    "id": "k3",
+    "name": "Aufräumvers",
+    "art": "text",
+    "text": "Alles, was ich eben nahm,\ngeht zurück, wie es herkam.\nSchatten leer? Dann fehlt noch was.\nSchatten voll? Das macht uns Spaß."
+   },
+   {
+    "id": "k4",
+    "name": "Inhalt des Unordnungstabletts",
+    "art": "text",
+    "text": "Lochzange ganz unten, darauf Lineal, 2 zugeklappte Scheren, 3 Klebestifte, Bleistifte und eine Handvoll Papierreste."
+   }
+  ]
+ },
+ "blaetter": []
+}

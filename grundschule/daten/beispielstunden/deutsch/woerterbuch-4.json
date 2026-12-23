@@ -1,0 +1,686 @@
+{
+ "thema": "deutsch/woerterbuch",
+ "titel": "Buch gegen Tablet: Wer hilft beim Rechtschreiben besser?",
+ "kurz": "Teams testen Wörterbuch, Online-Wörterbuch und Rechtschreibprüfung an denselben Fällen und schreiben eine Empfehlung.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Gedrucktes Wörterbuch, Online-Wörterbuch und Rechtschreibprüfung an Testfällen vergleichen und passend zur Frage wählen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Sprache und Sprachgebrauch untersuchen",
+   "quelle": {
+    "id": "th26-d-betrachten",
+    "t": "das Alphabet als Ordnungsprinzip nutzen sowie Wörter analog und digital nachschlagen, überprüfen und berichtigen"
+   }
+  },
+  "grobziel2": "Schreibungen mit Arbeitstechniken kontrollieren, berichtigen und eine begründete Empfehlung schreiben",
+  "grobMeta2": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Schreiben",
+   "quelle": {
+    "id": "th26-d-11",
+    "t": "Arbeitstechniken zum Kontrollieren und Berichtigen verwenden"
+   }
+  },
+  "kinderziel": "Heute teste ich, welches Werkzeug bei welcher Frage hilft.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "vor dem Test im Team",
+     "mass": "nachprüfbar",
+     "inhalt": "Prüfpunkte für die drei Hilfsmittel",
+     "op": "festlegen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "durch Auswahl aus den Prüfpunktkarten",
+     "erw": "mit einem eigenen Prüfpunkt und einer Begründung"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit denselben Testfällen",
+     "mass": "sorgfältig",
+     "inhalt": "Buch, Online-Wörterbuch und Prüfung",
+     "op": "testen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "kb": "Schreiben",
+    "diff": {
+     "an": true,
+     "basis": "mit drei Testfällen und Ankreuzen",
+     "erw": "mit vier Testfällen und einer selbst erfundenen Falle für die Prüfung"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "bei abweichenden Ergebnissen",
+     "mass": "mit Belegen aus dem Wörterbuch",
+     "inhalt": "die richtige Schreibung",
+     "op": "nachprüfen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Grundwort als Hilfe",
+     "erw": "mit der Erklärung, warum die Prüfung nicht anschlägt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "für die Klasse 3",
+     "mass": "in der Form „Wenn du …, nimm …“",
+     "inhalt": "eine Empfehlung",
+     "op": "formulieren"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "kb": "Schreiben",
+    "diff": {
+     "an": true,
+     "basis": "mit den Satzbausteinen der Empfehlungskarte",
+     "erw": "mit zwei Fällen und einer Warnung vor einer Grenze"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Kein roter Strich, alles richtig?",
+    "min": 10,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Stummer Impuls",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Schreibt auf dem Tablet, mit dem Beamer sichtbar: „Er ist einen Apfel.“\nWartet, bis die Kinder die Prüfung ansehen: Kein roter Strich.\nFragt: „Stimmt der Satz also?“ und lässt zu zweit beraten.\nSammelt Vermutungen und schreibt an die Tafel: „Welches Werkzeug hilft wann?“",
+    "kinder": "Lesen den Satz und sehen keine Markierung.\nMerken: „Er isst einen Apfel, da fehlt ein s.“\nVermuten: „Die Prüfung kennt das Wort ist, also sagt sie nichts.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tablet mit Textprogramm, Beamer"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Testsatz und Forschungsfrage"
+     }
+    ],
+    "kommentar": "Der Fehler ist klein, die Folge groß. Die Kinder merken, dass ein Werkzeug nicht alles prüft.",
+    "kommentarAp": "Alle können den Satz beurteilen. Dass die Technik etwas übersieht, macht neugierig."
+   },
+   {
+    "phase": "Was soll ein gutes Werkzeug können?",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Placemat",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Bildet 6 Teams zu vier Kindern und gibt Placemats und Prüfpunktkarten.\nSagt: „Jedes Kind schreibt in sein Feld, was ihm wichtig ist. Dann einigt euch auf drei Prüfpunkte.“\nSammelt die Ergebnisse und einigt die Klasse auf vier gemeinsame Punkte.",
+    "kinder": "Schreiben allein, zeigen und einigen sich.\nSchlagen vor: „Findet man das Wort?“, „Wie lange dauert es?“, „Wird es erklärt?“, „Ist Werbung da?“, „Kann es vorlesen?“\nTragen die vier Punkte auf ihr Blatt ein.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Prüfpunktkarten"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Testprotokoll"
+     },
+     {
+      "typ": "frei",
+      "name": "6 Placemat-Bögen A3"
+     }
+    ],
+    "kommentar": "Wer die Kriterien selbst wählt, kann sie später begründen und prüft nicht nur nach Gefühl.",
+    "kommentarAp": "Die Placemat gibt jedem Kind zuerst eine eigene Stimme.",
+    "auftrag": [
+     "12 Minuten",
+     "Einigt euch auf drei Prüfpunkte für die Werkzeuge.",
+     "Im Viererteam",
+     "Prüfpunktkarten",
+     "Fertig, wenn drei Punkte im Mittelfeld stehen.",
+     "Ein Kind liest die Punkte vor.",
+     "Prüfpunkte"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Wählt aus den Prüfpunktkarten die wichtigsten aus."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Erfindet einen eigenen Prüfpunkt und begründet ihn."
+     }
+    ]
+   },
+   {
+    "phase": "Der Warentest",
+    "min": 30,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden",
+     "Recherche"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Verteilt je Team Wörterbuch, Tablet mit geprüftem Online-Wörterbuch und Textprogramm und das Protokoll.\nErklärt: „Jeder Fall wird dreimal getestet. Schreibt ehrlich auf, auch wenn ein Werkzeug nichts findet.“\nStellt die Rollen vor und wechselt sie nach jedem Fall.\nGeht herum, fragt: „Woher wisst ihr, dass das stimmt?“",
+    "kinder": "Testen die Fälle: „er ritt“, „Känguru, Mehrzahl“, „Rad oder Rat?“, ein anderes Wort für „gehen“.\nStoppen die Zeit, notieren gefunden oder nicht und die Antwort.\nBemerken: „Die Prüfung markiert Rat gar nicht.“\nFrühe Teams prüfen die Fallen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "6 Grundschulwörterbücher, 6 Tablets mit Stoppuhr"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Testprotokoll"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Testfälle"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Dieselben Fälle für alle Werkzeuge machen den Vergleich fair. Die Rollen halten jedes Kind im Tun.",
+    "kommentarAp": "Die Rollen wechseln, so dominiert niemand das Tablet. Fehlschläge zählen als Ergebnis.",
+    "auftrag": [
+     "30 Minuten",
+     "Testet alle drei Werkzeuge an denselben Fällen.",
+     "Im Viererteam mit Rollen",
+     "Wörterbuchseiten, Rollenkarten",
+     "Fertig, wenn alle Fälle dreimal getestet sind.",
+     "Vergleicht die Antworten im Team.",
+     "Warentest"
+    ],
+    "teile": [
+     {
+      "n": "Nachschlagen",
+      "t": "Sucht im Wörterbuch, zuerst die Grundform bilden."
+     },
+     {
+      "n": "Online suchen",
+      "t": "Tippt das Wort in das Online-Wörterbuch."
+     },
+     {
+      "n": "Prüfen",
+      "t": "Schreibt einen kurzen Satz und schaut, ob die Prüfung etwas markiert."
+     },
+     {
+      "n": "Zeit und Protokoll",
+      "t": "Stoppt die Zeit und schreibt die Ergebnisse auf."
+     },
+     {
+      "n": "Basis",
+      "t": "Testen drei Fälle: „er ritt“, „Känguru“, „Rad oder Rat?“."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Testen den vierten Fall und erfinden eine Falle für die Prüfung."
+     }
+    ]
+   },
+   {
+    "phase": "Bewegungspause",
+    "min": 4,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [],
+    "lehrer": "Ruft Werkzeugfragen: „Ich weiß nicht, wie ritt heißt.“ Die Kinder zeigen Buch (Arme wie Seiten), Tablet (Tippen) oder Kopf (Finger an die Stirn).\nMacht vier Runden.",
+    "kinder": "Stehen auf und zeigen ihre Wahl mit einer Geste.",
+    "medien": [],
+    "kommentar": "Die Werkzeugwahl wird spielerisch geübt, während sich alle bewegen.",
+    "kommentarAp": "Bewegung nach der langen Testarbeit."
+   },
+   {
+    "phase": "Widersprüche klären",
+    "min": 12,
+    "soz": [
+     "kl",
+     "ga"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Recherche"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Trägt die Ergebnisse der Teams in eine Tabelle an der Tafel ein.\nFragt: „Wo sagen zwei Werkzeuge Verschiedenes?“\nLässt ein Team die Wörterbuchseite zeigen und vorlesen.\nBittet Erweiterte, ihre Falle vorzuführen.",
+    "kinder": "Vergleichen: „Die Prüfung sagt nichts, das Buch erklärt Rad und Rat verschieden.“\nZeigen die Stelle mit dem Finger.\nFühren Fallen vor, etwa „Ich sehe das Mehr.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel mit Ergebnistabelle"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Erwartete Ergebnisse"
+     }
+    ],
+    "kommentar": "Strittige Ergebnisse werden am Buch belegt. So wird Glauben durch Nachprüfen ersetzt.",
+    "kommentarAp": "Kritik an Ergebnissen, nicht an Kindern."
+   },
+   {
+    "phase": "Unser Urteil für die Klasse 3",
+    "min": 14,
+    "soz": [
+     "ga",
+     "ea"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Schreiben",
+     "Präsentation"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Zeigt die Form: „Wenn du …, nimm …, weil …“\nSagt: „Jedes Kind schreibt zwei Sätze, das Team wählt den besten.“\nHängt die besten Sätze auf ein Plakat für die Klasse 3.",
+    "kinder": "Schreiben Empfehlungen wie „Wenn du die Grundform nicht findest, nimm das Wörterbuch, weil dort das Grundwort steht.“\nWählen im Team und lesen vor.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Testprotokoll"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Empfehlungssätze zum Anfangen"
+     },
+     {
+      "typ": "frei",
+      "name": "Plakat A2, dicke Stifte"
+     }
+    ],
+    "kommentar": "Die Empfehlung an Jüngere verlangt, das Urteil verständlich zu formulieren.",
+    "kommentarAp": "Jedes Kind schreibt selbst, bevor die Gruppe auswählt.",
+    "auftrag": [
+     "14 Minuten",
+     "Schreibe zwei Empfehlungen und wählt die beste.",
+     "Erst allein, dann im Team",
+     "Satzbausteine",
+     "Fertig, wenn ein Satz des Teams auf dem Plakat steht.",
+     "Das Team prüft: Stimmt das mit dem Test?",
+     "Empfehlung"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Ergänzt die Satzbausteine der Empfehlungskarte."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibt zwei Fälle und eine Warnung: Die Prüfung übersieht …"
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Wem traut ihr?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Zielscheibe"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Zeigt wieder „Er ist einen Apfel“: „Was würdet ihr jetzt tun?“\nFragt: „Wann reicht die Prüfung, wann braucht ihr das Buch?“\nLässt an der Zielscheibe mit einem Punkt einschätzen: „Ich wähle mein Werkzeug nach der Frage.“",
+    "kinder": "Sagen: „Selbst noch einmal lesen.“\nNennen Beispiele aus dem Test.\nKleben ihren Punkt.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Zielscheibe an der Tafel, 24 Klebepunkte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Testsatz und Forschungsfrage"
+     }
+    ],
+    "kommentar": "Zum Schluss wird aus dem Test eine Gewohnheit: Frage, Werkzeug, Prüfen.",
+    "kommentarAp": "Die Zielscheibe erlaubt auch leisen Kindern eine Antwort."
+   }
+  ],
+  "material": "6 Grundschulwörterbücher\n6 Tablets mit Stoppuhr, Textprogramm und vorher geprüftem Online-Wörterbuch\n1 Tablet mit Beamer für die Lehrkraft\n6 Placemat-Bögen A3, 1 Plakat A2, Tafel\nArbeitsblatt für 24 Kinder, 24 Klebepunkte",
+  "notizen": "Didaktischer Schwerpunkt\n– Kern: Verschiedene Werkzeuge helfen verschieden gut. Man wählt nach der Frage und prüft.\n– Das Nachschlagen selbst wird vorausgesetzt.\nSicherheit und Datenschutz\n– Nur eine vorher geprüfte Seite ohne Anmeldung und möglichst ohne Werbung. Keine Namen eingeben.\nDifferenzierung\n– Basis: drei Testfälle, Ankreuzen, Satzbausteine.\n– Erweitert: vierter Fall, eigene Falle, Warnung formulieren.\nPlan B ohne Internet\n– Nur Buch und Textprogramm vergleichen und die Online-Spalte streichen.\nWenn die Zeit knapp wird\n– Die Empfehlung gemeinsam an der Tafel formulieren.",
+  "sachanalyse": "Was das Wörterbuch kann\n– Wenn man unsicher ist, wie ein Wort geschrieben wird, hilft das Nachschlagen, dort stehen die Wörter korrekt [[gwb 204]]\n– Verben sucht man in der Grundform, etwa „sie ist geritten“ bei reiten [[gwb 5–7]]\n– Ein Pfeil führt bei manchen Verben zum Grundwort, ein Strich zeigt, wie man trennt [[gwb 3]]\n– Hinten gibt es unter anderem Merkwörter, schwierige Verbformen und „Sag es besser“ [[gwb 3]]\nKontrollieren\n– Nach dem Schreiben liest man noch einmal genau durch und prüft Wort für Wort, auch rückwärts [[gwb 205]]\n– Bei Unsicherheit markiert man das Wort, sucht eine Strategie und schlägt nach, etwa bei Kängurus [[gwb 205]]\n– Schwierige Wörter schlägt man immer wieder nach und prüft die Schreibung [[ssf 58]]\n– Ein Grundschulwörterbuch enthält rund 11 500 Wörter [[gwb 4]]",
+  "lernvoraussetzungen": "Die Kinder schlagen selbstständig nach und bilden die Grundform. Sie schreiben kurze Texte am Tablet und arbeiten in Teams.",
+  "lv": {
+   "vw": [
+    {
+     "t": "die Grundform und Einzahl eines Wortes bilden",
+     "kb": "sach",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "ein Tablet bedienen und Wörter eintippen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "in Rollen im Team arbeiten",
+     "kb": "selbst",
+     "tz": [
+      1,
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Manche Kinder meinen, ein Wort ohne roten Strich sei richtig."
+    },
+    {
+     "t": "Manche Kinder suchen die gebeugte Form im Wörterbuch und geben dann auf."
+    },
+    {
+     "t": "Manche Kinder halten das erste Suchergebnis für sicher richtig."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Drei Testfälle und Satzbausteine für die Basis",
+     "art": "diff"
+    },
+    {
+     "t": "Vierter Fall und eigene Falle für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Tablets laden und Online-Seite vorher prüfen",
+     "art": "material"
+    },
+    {
+     "t": "Rollenwechsel nach jedem Fall ansagen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können vor dem Test im Team nachprüfbar Prüfpunkte für die drei Hilfsmittel festlegen.",
+   "Die Schülerinnen und Schüler können mit denselben Testfällen sorgfältig Buch, Online-Wörterbuch und Prüfung testen.",
+   "Die Schülerinnen und Schüler können bei abweichenden Ergebnissen mit Belegen aus dem Wörterbuch die richtige Schreibung nachprüfen.",
+   "Die Schülerinnen und Schüler können für die Klasse 3 in der Form „Wenn du …, nimm …“ eine Empfehlung formulieren."
+  ],
+  "vorher": [
+   {
+    "t": "Online-Wörterbuch für Kinder auswählen und auf Werbung, Datenschutz und Sperren prüfen",
+    "tage": 5
+   },
+   {
+    "t": "Prüfen: Im Satz „Er ist einen Apfel“ darf die Rechtschreibprüfung nichts markieren, sonst den Testsatz „Ich sehe das Mehr.“ nehmen oder die Grammatikprüfung ausschalten",
+    "tage": 3
+   },
+   {
+    "t": "Alle vier Testfälle mit dem eigenen Buch und Tablet durchspielen und die Antworten notieren",
+    "tage": 2
+   },
+   {
+    "t": "Tablets laden, Arbeitsblatt kopieren, Karten drucken",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Testsatz und Forschungsfrage",
+    "art": "text",
+    "text": "Er ist einen Apfel.\n\nWelches Werkzeug hilft wann?"
+   },
+   {
+    "id": "k2",
+    "name": "Prüfpunktkarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Findet man das Wort?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Wie lange dauert es?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Wird es erklärt?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ist Werbung da?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Kann es vorlesen?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Zeigt es die Mehrzahl?",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Testfälle",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "er ritt: Wie ist die Grundform?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Känguru: Wie heißt die Mehrzahl?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Rad oder Rat: Wann schreibt man was?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "gehen: Finde ein anderes Wort.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Erwartete Ergebnisse",
+    "art": "text",
+    "text": "er ritt: Die Grundform heißt reiten, dort sucht man im Buch. Die Prüfung markiert ritt nicht.\nKänguru: Die Mehrzahl heißt Kängurus. Die Prüfung nennt die Mehrzahl nicht.\nRad oder Rat: Rad dreht sich, Rat ist ein Tipp. Die Prüfung nimmt beide Wörter an.\ngehen: Hinten im Buch unter „Sag es besser“, zum Beispiel laufen, schlendern.\nWas die Online-Seite zeigt, vorher selbst ausprobieren."
+   },
+   {
+    "id": "k5",
+    "name": "Empfehlungssätze zum Anfangen",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Wenn du die Grundform suchst, nimm …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Wenn du schnell etwas prüfen willst, nimm …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Wenn du eine Erklärung brauchst, nimm …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Wenn du zwei gleich klingende Wörter hast, nimm …",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   }
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Testprotokoll",
+   "s": {
+    "titel": "Buch gegen Tablet: Unser Warentest",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "typ": "aufgabe",
+     "anw": "Unsere vier Prüfpunkte",
+     "z": 3,
+     "lin": "4",
+     "loesung": "gefunden · Zeit · erklärt · Werbung"
+    },
+    {
+     "typ": "tabelle",
+     "zl": 5,
+     "sp": 4,
+     "kopf": true,
+     "breiten": "gleich",
+     "zh": 19,
+     "zellen": [
+      [
+       "Testfall",
+       "Wörterbuch",
+       "Online",
+       "Rechtschreib­prüfung"
+      ],
+      [
+       "„er ritt“",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Känguru, Mehrzahl",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Rad oder Rat?",
+       "",
+       "",
+       ""
+      ],
+      [
+       "★★★ anderes Wort für „gehen“",
+       "",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Unsere Empfehlung: Wenn du …, nimm …, weil …",
+     "z": 3,
+     "lin": "4",
+     "loesung": "Wenn du die Grundform brauchst, nimm das Wörterbuch, weil dort „ritt“ zu „reiten“ führt."
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Erfinde eine Falle für die Prüfung und erkläre, warum sie nicht anschlägt.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "4",
+     "loesung": "Ich sehe das Mehr. Beide Wörter gibt es, darum markiert die Prüfung nichts."
+    }
+   ]
+  }
+ ]
+}

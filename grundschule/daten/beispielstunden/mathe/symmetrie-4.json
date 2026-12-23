@@ -1,0 +1,553 @@
+{
+ "thema": "mathe/symmetrie",
+ "titel": "Die Kaiserburg mit den acht Türmen: Wir zeichnen ihren Bauplan",
+ "kurz": "Die Kinder konstruieren den Grundriss von Castel del Monte, finden seine acht Spiegelachsen und prüfen, was ein Umbau daran ändert.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Übung",
+ "plan": {
+  "grobziel": "Achsensymmetrische Figuren mit Zeichengeräten erzeugen und ihre Symmetrieachsen bestimmen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Raum und Form",
+   "quelle": {
+    "id": "th26-m-18",
+    "t": "achsensymmetrische Figuren erzeugen (z. B. auf Rasterpapier zeichnen, mit digitalen Mathematikwerkzeugen darstellen)"
+   }
+  },
+  "amk": [
+   "Mit mathematischen Objekten und Werkzeugen arbeiten",
+   "Mathematisch argumentieren"
+  ],
+  "kinderziel": "Heute zeichne ich den Bauplan einer Burg und finde alle ihre Spiegelachsen.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Geodreieck und Zirkel",
+     "mass": "auf wenige Millimeter genau",
+     "inhalt": "den Grundriss der Burg nach der Bauanleitung",
+     "op": "zeichnen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mit mathematischen Objekten und Werkzeugen arbeiten"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "durch Spiegeln eines vorgezeichneten halben Grundrisses",
+     "erw": "auf einem leeren Blatt nach allen sieben Schritten"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Spiegel und Abstandsmessen",
+     "mass": "sorgfältig",
+     "inhalt": "die Spiegelachsen des Grundrisses",
+     "op": "einzeichnen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mit mathematischen Objekten und Werkzeugen arbeiten"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit vier Achsen und dem Spiegel",
+     "erw": "mit allen acht Achsen, geordnet nach Ecken und Seitenmitten"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an einem umgebauten Plan",
+     "mass": "mit einer Begründung",
+     "inhalt": "die Anzahl der verbleibenden Spiegelachsen",
+     "op": "bestimmen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit einem Tor in der Mitte einer Seite",
+     "erw": "mit selbst geplanten Umbauten, die genau zwei Achsen übrig lassen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Zeichnen",
+     "mass": "ausdauernd",
+     "inhalt": "das eigene Ergebnis mit Lineal und Spiegel",
+     "op": "kontrollieren"
+    },
+    "th": [
+     "selbst"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mit mathematischen Objekten und Werkzeugen arbeiten"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit den Prüfmaßen an der Tafel",
+     "erw": "mit eigenen Prüfstellen und Berichtigungen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Eine Burg von oben",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Stummer Impuls",
+     "Brainstorming"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Zeigt das Luftbild von Castel del Monte ohne Namen und wartet.\nFragt: „Was wiederholt sich? Wie oft?“\nErzählt: „Diese Burg steht in Süditalien. Kaiser Friedrich II. ließ sie im 13. Jahrhundert bauen. Seit 1996 gehört sie zum Welterbe.“\nFragt: „Wo könnte man hier einen Spiegel aufstellen?“ Sammelt Vermutungen zur Anzahl und schreibt sie an.",
+    "kinder": "Beschreiben: „Ein Achteck“, „an jeder Ecke ein Turm“, „innen ein Hof“.\nVermuten Spiegelachsen: zwei, vier, acht.\nZeigen am Bild mit einem Lineal, wo eine Achse liegen könnte.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Luftbild der Burg, groß"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Erzähltext und Lösungen"
+     }
+    ],
+    "kommentar": "Das echte Bauwerk gibt der genauen Zeichnung einen Zweck. Die Vermutung zur Achsenzahl wird später am eigenen Plan geprüft."
+   },
+   {
+    "phase": "Wir zeichnen den Bauplan",
+    "min": 30,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Vormachen",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Teilt Blatt und weißes Papier aus. Macht die Schritte 1 bis 4 an der Tafel oder unter der Dokumentenkamera einzeln vor und wartet jeweils.\nSagt: „Alle Linien dünn mit spitzem Bleistift. Nach Schritt 4 prüft ihr: Ist M von allen vier neuen Ecken 71 mm entfernt?“\nUnterstützt bei den Schritten 5 bis 7 am Platz.\nWer fertig ist, beginnt mit dem Suchen der Achsen.",
+    "kinder": "Zeichnen Quadrat, Diagonalen und Mittellinien.\nTragen 71 mm ab, verbinden, radieren die Spitzen weg.\nZeichnen Innenhof und Türme und prüfen mit dem Nachbarkind: „Sind alle Seiten etwa 4 cm lang?“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "Geodreieck, Zirkel, spitzer Bleistift, weißes A4-Papier"
+     }
+    ],
+    "kommentar": "Kleine, sichtbare Schritte sichern die Genauigkeit. Die Konstruktion aus zwei Quadraten zeigt nebenbei, woher die acht Ecken kommen.",
+    "auftrag": [
+     "30 Minuten",
+     "Zeichne den Grundriss Schritt für Schritt.",
+     "Jedes Kind für sich, Nachbarkind hilft beim Prüfen",
+     "Bilder A bis D auf dem Blatt, Vormachen an der Tafel",
+     "Fertig, wenn acht Türme stehen.",
+     "Prüfmaße: Seiten des Achtecks etwa 41 bis 42 mm",
+     "Bauplan"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Erhalten das Blatt „Halber Bauplan“. Sie messen die Abstände der Ecken und Turmmitten zur roten Achse und zeichnen die rechte Hälfte."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zeichnen frei nach den sieben Schritten und ergänzen nur mit Geodreieck in jedem Turm einen eigenen Schmuck, der alle Achsen erhält."
+     }
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Achteck im Raum",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "im Schulhaus",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Bittet 8 Kinder, sich zu einem Achteck aufzustellen. Zwei weitere spannen eine Schnur quer hindurch.\nFragt: „Steht jedem Kind links eines rechts gegenüber?“\nWechselt die Kinder und die Lage der Schnur.",
+    "kinder": "Stellen sich auf und prüfen: „Diese Schnur ist eine Achse, weil beide Seiten gleich sind.“\nLegen die Schnur durch zwei Ecken oder durch zwei Seitenmitten.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 lange Schnur"
+     }
+    ],
+    "kommentar": "Nach langem Feinzeichnen bewegen sich alle. Die Schnur zeigt die zwei Arten von Achsen schon im Großen."
+   },
+   {
+    "phase": "Auf der Suche nach den Achsen",
+    "min": 17,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Erkunden",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Sagt: „Stellt den Spiegel auf eine vermutete Achse. Sieht die Burg im Spiegel genauso aus wie ohne? Prüft zusätzlich durch Messen: zwei Ecken, gleicher Abstand.“\nFragt nach 10 Minuten: „Wie viele habt ihr? Wo verlaufen sie? Woher wisst ihr, dass es nicht mehr sind?“\nHält fest: 4 durch Ecken, 4 durch Seitenmitten.",
+    "kinder": "Setzen den Spiegel an, vergleichen und zeichnen jede Achse farbig.\nMessen von einer Ecke und ihrer Spiegelecke senkrecht zur Achse.\nBegründen: „Es gibt 8 Ecken und 8 Seiten. Durch jede Ecke und jede Seitenmitte geht eine Achse.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Kind 1 Spiegel, Buntstift"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Erzähltext und Lösungen"
+     }
+    ],
+    "kommentar": "Spiegel und Messen ergänzen sich: Der Spiegel zeigt, das Messen belegt. Die Ordnung in Ecken und Seitenmitten sichert die Vollständigkeit.",
+    "auftrag": [
+     "17 Minuten",
+     "Finde alle Spiegelachsen und zeichne sie ein.",
+     "Zu zweit prüfen, jedes Kind zeichnet im eigenen Plan",
+     "Spiegel, Geodreieck",
+     "Fertig, wenn jede Achse mit dem Spiegel geprüft ist.",
+     "Partnerkind prüft eine Achse durch Messen",
+     "Achsensuche"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Suchen am halben Plan zuerst vier Achsen: waagerecht, senkrecht und die beiden schrägen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Finden alle acht und begründen, warum es keine neunte gibt."
+     }
+    ]
+   },
+   {
+    "phase": "Bausünde: Jemand hat umgebaut",
+    "min": 12,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Zeigt an der Tafelskizze ein Tor mitten an einer Seite: „Die Burg bekommt einen Anbau. Wie viele Achsen bleiben?“\nSagt: „Zeichnet den Umbau dünn in den Plan eures Partnerkindes und fragt es.“\nFragt bei Paaren: „Welche Achse überlebt und warum gerade diese?“",
+    "kinder": "Zeichnen ein Tor oder färben einen Turm im Plan des anderen Kindes.\nPrüfen mit dem Spiegel und antworten: „Nur noch eine, sie geht mitten durch das Tor.“\nNotieren Antwort und Grund auf dem Blatt.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Kind 1 Spiegel"
+     }
+    ],
+    "kommentar": "Die Störung zeigt, was eine Achse verlangt: Jede Einzelheit braucht ein Gegenstück. Die Kinder stellen sich die Fragen selbst.",
+    "auftrag": [
+     "12 Minuten",
+     "Baue um und finde heraus, wie viele Achsen bleiben.",
+     "Zu zweit, Pläne tauschen",
+     "Spiegel",
+     "Fertig, wenn zwei Umbauten geprüft sind.",
+     "Mit dem Spiegel",
+     "Bausünde"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zeichnen ein Tor mitten an eine Seite und suchen die eine Achse, die bleibt."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Planen Zusätze so, dass genau zwei Achsen übrig bleiben, und erklären die Lage."
+     }
+    ]
+   },
+   {
+    "phase": "Forschergespräch: Wozu diente die Burg?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Philosophisches Gespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Fragt: „War das eine Festung? Was brauchte eine Festung?“\nNennt nach den Vermutungen: „Es fehlen zum Beispiel Ställe und Räume für Soldaten. Die Forschung streitet noch.“\nFragt: „Warum baut jemand so regelmäßig?“",
+    "kinder": "Vermuten: Jagdschloss, Zeichen der Macht, Ort zum Rechnen oder Sterne schauen.\nUnterscheiden: „Das ist eine Vermutung.“\nMeinen: „Weil es schön ist“ oder „weil von jeder Seite alles gleich aussieht“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Luftbild der Burg"
+     }
+    ],
+    "kommentar": "Das offene Rätsel zeigt, dass Symmetrie auch eine Absicht von Menschen ist. Vermutung und Wissen werden getrennt."
+   },
+   {
+    "phase": "Reflexion: Acht oder weniger?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Exit-Ticket"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Legt drei Pläne nebeneinander: ohne Umbau, mit einem Tor, mit zwei Toren gegenüber.\nFragt: „Ordnet nach der Zahl der Achsen.“\nVergleicht mit den Vermutungen vom Anfang.\nExit-Frage: „Was braucht eine Linie, damit sie Spiegelachse ist?“",
+    "kinder": "Ordnen: 8, 2, 1.\nSagen, ob ihre Vermutung stimmte.\nSchreiben: „Zu jedem Punkt liegt auf der anderen Seite einer im gleichen Abstand.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "3 Kinderpläne, je Kind 1 Zettel"
+     }
+    ],
+    "kommentar": "Der Vergleich dreier Pläne bündelt die Stunde. Die Exit-Frage holt die Eigenschaft der Achse in eigenen Worten ab."
+   }
+  ],
+  "material": "Je Kind: 2 Blätter weißes A4-Papier, Geodreieck, Zirkel, spitzer Bleistift, Radiergummi, 1 Spiegel, Buntstifte, 1 kleiner Zettel\nLehrkraft: großes Luftbild von Castel del Monte (Buch oder Bildschirm), 1 lange Schnur, Tafelzirkel und Tafelgeodreieck",
+  "notizen": "Didaktischer Schwerpunkt\n– Kern: Genaues Konstruieren führt zu einer Figur mit acht Spiegelachsen, jede lässt sich nachweisen.\n– Die Türme werden als Kreise gezeichnet. So bleiben alle acht Achsen erhalten und die Zeichnung ist in der Zeit zu schaffen.\n– Der Plan ist vereinfacht. Das Tor der echten Burg wird nicht gezeichnet.\n– Erwartete Schwierigkeit: Die Mittellinien sind zu kurz oder das zweite Quadrat sitzt schief. Nach Schritt 4 alle prüfen lassen.\nDifferenzierung\n– Basis: halber Bauplan spiegeln, vier Achsen, ein Tor.\n– Erweitert: freie Konstruktion, acht Achsen begründen, Umbau mit genau zwei Achsen.\n– Frühe Kinder gestalten den Innenhof achsensymmetrisch.\nSicherheit\n– Zirkel nur sitzend benutzen und nach dem Zeichnen schließen.\nPlan B\n– Gelingt die Konstruktion nicht, mit dem halben Bauplan weiterarbeiten.\nWenn die Zeit knapp wird\n– Innenhof weglassen und das Forschergespräch auf zwei Minuten kürzen.",
+  "sachanalyse": "Die Burg\n– In Süditalien steht Castel del Monte, der Grundriss ist ein regelmäßiges Achteck um einen Innenhof mit einem achteckigen Turm an jeder Ecke [[unescocdm]]\n– Bauherr war im 13. Jahrhundert Kaiser Friedrich II., seit 1996 gehört die Burg zum Welterbe [[unescocdm]]\n– Wozu sie diente, ist umstritten, denn es fehlen zum Beispiel Ställe und Räume für Soldaten [[siemsym2 5]]\nKonstruktion\n– Der Plan lässt sich schrittweise zeichnen: Quadrat, zweites Quadrat um 45° gedreht, Spitzen weg, kleineres Achteck innen, acht Türme [[siemsym2 1–4]]\n– Aus zwei gleich großen Quadraten, eines um 45° gedreht, entsteht ein Achtstern [[siemsym2 2]] [[siemsym4 4–5]]\nSpiegeln\n– Bei der Achsenspiegelung halbiert die Achse die Strecke zwischen Punkt und Bildpunkt senkrecht [[pkcsy2 1]]\n– Zwei Achsenspiegelungen an sich schneidenden Achsen ergeben nacheinander eine Drehung [[pkcsy2 7]]\n– Symmetrie zeigt sich als Ausgewogenheit, etwa in Kunst und Architektur [[pkcsy1 2]]",
+  "lernvoraussetzungen": "Die Kinder können mit dem Geodreieck messen, senkrechte und parallele Linien zeichnen und kennen die Spiegelachse. Der Zirkel ist bekannt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Strecken auf Millimeter genau messen und zeichnen",
+     "kb": "methode",
+     "tz": [
+      1,
+      4
+     ]
+    },
+    {
+     "t": "mit Geodreieck parallele Linien zeichnen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "eine Spiegelachse mit dem Spiegel prüfen",
+     "kb": "sach",
+     "tz": [
+      2,
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Eine Figur hat höchstens zwei Spiegelachsen, senkrecht und waagerecht."
+    },
+    {
+     "t": "Ein kleiner Anbau ändert an der Symmetrie nichts."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Halber Bauplan zum Spiegeln für Kinder mit Unterstützungsbedarf",
+     "art": "diff"
+    },
+    {
+     "t": "Freie Konstruktion und Umbau mit zwei Achsen für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Wortkarten Diagonale, Mittellinie, Seitenmitte, Spiegelachse an die Tafel",
+     "art": "sprache"
+    },
+    {
+     "t": "Zirkel und Bleistifte vorher prüfen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann mit Geodreieck und Zirkel auf wenige Millimeter genau den Grundriss der Burg nach der Bauanleitung zeichnen.",
+   "Der Schüler kann mit Spiegel und Abstandsmessen sorgfältig die Spiegelachsen des Grundrisses einzeichnen.",
+   "Der Schüler kann an einem umgebauten Plan mit einer Begründung die Anzahl der verbleibenden Spiegelachsen bestimmen.",
+   "Der Schüler kann beim Zeichnen ausdauernd das eigene Ergebnis mit Lineal und Spiegel kontrollieren."
+  ],
+  "vorher": [
+   {
+    "t": "Großes Luftbild von Castel del Monte besorgen oder für den Bildschirm speichern",
+    "tage": 7
+   },
+   {
+    "t": "Den Grundriss einmal selbst nach der Anleitung zeichnen und die Prüfmaße kontrollieren",
+    "tage": 3
+   },
+   {
+    "t": "Bauanleitung für alle und den halben Bauplan für etwa 8 Kinder kopieren",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Erzähltext und Lösungen",
+    "art": "text",
+    "text": "Erzählen: Diese Burg heißt Castel del Monte. Sie steht in Süditalien. Kaiser Friedrich II. ließ sie im 13. Jahrhundert bauen. Seit 1996 gehört sie zum Welterbe. Ihr Grundriss ist ein regelmäßiges Achteck um einen Innenhof, an jeder Ecke steht ein achteckiger Turm.\nWozu sie diente, ist umstritten. Es fehlen zum Beispiel Ställe und Räume für Soldaten.\n\nPrüfmaße: M zu jeder Ecke etwa 54 mm, Seiten des Achtecks 41 bis 42 mm.\n\n8 Achsen: 4 durch Ecken, 4 durch Seitenmitten.\nEin Tor mitten an einer Seite: 1 Achse.\nZwei Tore gegenüber: 2 Achsen.\nZwei Tore an Seiten, die nicht gegenüberliegen: 1 Achse.\nTor neben der Seitenmitte: 0 Achsen."
+   }
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Bauanleitung",
+   "s": {
+    "titel": "Die Burg mit den acht Türmen",
+    "groesse": 13,
+    "kopf": {
+     "name": true,
+     "datum": false,
+     "klasse": false,
+     "nr": false
+    }
+   },
+   "bs": [
+    {
+     "typ": "text",
+     "text": "Zeichne auf ein weißes Blatt. Alle Linien dünn.\n1. Quadrat mit 10 cm Seitenlänge in die Mitte des Blattes.\n2. Beide Diagonalen. Sie schneiden sich im Punkt M.\n3. Durch M zwei Mittellinien, parallel zu den Seiten, weit nach außen.\n4. Auf den Mittellinien von M aus 71 mm abtragen. Die vier Punkte zum zweiten Quadrat verbinden.\n5. Die acht Spitzen wegradieren. Es bleibt ein Achteck.\n6. M mit den 8 Ecken verbinden. Auf jeder Linie 25 mm von M markieren und die Marken zum Innenhof verbinden.\n7. Um jede Ecke des großen Achtecks einen Kreis mit 12 mm Radius: die Türme.\nIn der echten Burg sind die Türme achteckig.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false
+    },
+    {
+     "typ": "bild",
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMzAgMzIwIj48dGV4dCB4PSI2IiB5PSIxNCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiMyMjIiPkE8L3RleHQ+PHBvbHlnb24gcG9pbnRzPSIzMC4wLDMwLjAgMTMwLjAsMzAuMCAxMzAuMCwxMzAuMCAzMC4wLDEzMC4wIiBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC44Ii8+PGxpbmUgeDE9IjYuMCIgeTE9IjgwLjAiIHgyPSIxNTQuMCIgeTI9IjgwLjAiIHN0cm9rZT0iIzk5OSIgc3Ryb2tlLXdpZHRoPSIwLjUiLz48bGluZSB4MT0iODAuMCIgeTE9IjYuMCIgeDI9IjgwLjAiIHkyPSIxNTQuMCIgc3Ryb2tlPSIjOTk5IiBzdHJva2Utd2lkdGg9IjAuNSIvPjxsaW5lIHgxPSIzMC4wIiB5MT0iMzAuMCIgeDI9IjEzMC4wIiB5Mj0iMTMwLjAiIHN0cm9rZT0iIzk5OSIgc3Ryb2tlLXdpZHRoPSIwLjUiLz48bGluZSB4MT0iMTMwLjAiIHkxPSIzMC4wIiB4Mj0iMzAuMCIgeTI9IjEzMC4wIiBzdHJva2U9IiM5OTkiIHN0cm9rZS13aWR0aD0iMC41Ii8+PHRleHQgeD0iMTc2IiB5PSIxNCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiMyMjIiPkI8L3RleHQ+PHBvbHlnb24gcG9pbnRzPSIyMDAuMCwzMC4wIDMwMC4wLDMwLjAgMzAwLjAsMTMwLjAgMjAwLjAsMTMwLjAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjgiLz48bGluZSB4MT0iMTc2LjAiIHkxPSI4MC4wIiB4Mj0iMzI0LjAiIHkyPSI4MC4wIiBzdHJva2U9IiM5OTkiIHN0cm9rZS13aWR0aD0iMC41Ii8+PGxpbmUgeDE9IjI1MC4wIiB5MT0iNi4wIiB4Mj0iMjUwLjAiIHkyPSIxNTQuMCIgc3Ryb2tlPSIjOTk5IiBzdHJva2Utd2lkdGg9IjAuNSIvPjxwb2x5Z29uIHBvaW50cz0iMjUwLjAsOS4wIDMyMS4wLDgwLjAgMjUwLjAsMTUxLjAgMTc5LjAsODAuMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuOCIvPjx0ZXh0IHg9IjYiIHk9IjE3NCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiMyMjIiPkM8L3RleHQ+PHBvbHlnb24gcG9pbnRzPSIxMzAuMCwyNjEuMCAxMDEuMCwyOTAuMCA1OS4wLDI5MC4wIDMwLjAsMjYxLjAgMzAuMCwyMTkuMCA1OS4wLDE5MC4wIDEwMS4wLDE5MC4wIDEzMC4wLDIxOS4wIiBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC44Ii8+PGxpbmUgeDE9IjgwLjAiIHkxPSIyNDAuMCIgeDI9IjEzMC4wIiB5Mj0iMjYxLjAiIHN0cm9rZT0iIzk5OSIgc3Ryb2tlLXdpZHRoPSIwLjUiLz48bGluZSB4MT0iODAuMCIgeTE9IjI0MC4wIiB4Mj0iMTAxLjAiIHkyPSIyOTAuMCIgc3Ryb2tlPSIjOTk5IiBzdHJva2Utd2lkdGg9IjAuNSIvPjxsaW5lIHgxPSI4MC4wIiB5MT0iMjQwLjAiIHgyPSI1OS4wIiB5Mj0iMjkwLjAiIHN0cm9rZT0iIzk5OSIgc3Ryb2tlLXdpZHRoPSIwLjUiLz48bGluZSB4MT0iODAuMCIgeTE9IjI0MC4wIiB4Mj0iMzAuMCIgeTI9IjI2MS4wIiBzdHJva2U9IiM5OTkiIHN0cm9rZS13aWR0aD0iMC41Ii8+PGxpbmUgeDE9IjgwLjAiIHkxPSIyNDAuMCIgeDI9IjMwLjAiIHkyPSIyMTkuMCIgc3Ryb2tlPSIjOTk5IiBzdHJva2Utd2lkdGg9IjAuNSIvPjxsaW5lIHgxPSI4MC4wIiB5MT0iMjQwLjAiIHgyPSI1OS4wIiB5Mj0iMTkwLjAiIHN0cm9rZT0iIzk5OSIgc3Ryb2tlLXdpZHRoPSIwLjUiLz48bGluZSB4MT0iODAuMCIgeTE9IjI0MC4wIiB4Mj0iMTAxLjAiIHkyPSIxOTAuMCIgc3Ryb2tlPSIjOTk5IiBzdHJva2Utd2lkdGg9IjAuNSIvPjxsaW5lIHgxPSI4MC4wIiB5MT0iMjQwLjAiIHgyPSIxMzAuMCIgeTI9IjIxOS4wIiBzdHJva2U9IiM5OTkiIHN0cm9rZS13aWR0aD0iMC41Ii8+PHBvbHlnb24gcG9pbnRzPSIxMDMuMSwyNDkuNyA4OS43LDI2My4xIDcwLjMsMjYzLjEgNTYuOSwyNDkuNyA1Ni45LDIzMC4zIDcwLjMsMjE2LjkgODkuNywyMTYuOSAxMDMuMSwyMzAuMyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuOCIvPjx0ZXh0IHg9IjE3NiIgeT0iMTc0IiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMiIgZmlsbD0iIzIyMiI+RDwvdGV4dD48cG9seWdvbiBwb2ludHM9IjMwMC4wLDI2MS4wIDI3MS4wLDI5MC4wIDIyOS4wLDI5MC4wIDIwMC4wLDI2MS4wIDIwMC4wLDIxOS4wIDIyOS4wLDE5MC4wIDI3MS4wLDE5MC4wIDMwMC4wLDIxOS4wIiBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC44Ii8+PHBvbHlnb24gcG9pbnRzPSIyNzMuMSwyNDkuNyAyNTkuNywyNjMuMSAyNDAuMywyNjMuMSAyMjYuOSwyNDkuNyAyMjYuOSwyMzAuMyAyNDAuMywyMTYuOSAyNTkuNywyMTYuOSAyNzMuMSwyMzAuMyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuOCIvPjxjaXJjbGUgY3g9IjMwMC4wIiBjeT0iMjYxLjAiIHI9IjEyIiBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC44Ii8+PGNpcmNsZSBjeD0iMjcxLjAiIGN5PSIyOTAuMCIgcj0iMTIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjgiLz48Y2lyY2xlIGN4PSIyMjkuMCIgY3k9IjI5MC4wIiByPSIxMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuOCIvPjxjaXJjbGUgY3g9IjIwMC4wIiBjeT0iMjYxLjAiIHI9IjEyIiBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC44Ii8+PGNpcmNsZSBjeD0iMjAwLjAiIGN5PSIyMTkuMCIgcj0iMTIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjgiLz48Y2lyY2xlIGN4PSIyMjkuMCIgY3k9IjE5MC4wIiByPSIxMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuOCIvPjxjaXJjbGUgY3g9IjI3MS4wIiBjeT0iMTkwLjAiIHI9IjEyIiBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC44Ii8+PGNpcmNsZSBjeD0iMzAwLjAiIGN5PSIyMTkuMCIgcj0iMTIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjgiLz48L3N2Zz4=",
+     "ratio": 0.97,
+     "breite": 88,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": ""
+    },
+    {
+     "typ": "umbruch"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Zeichne alle Spiegelachsen farbig in deinen Plan. Wie viele sind es? Wo verlaufen sie?",
+     "loesung": "8 Achsen: 4 durch gegenüberliegende Ecken und 4 durch gegenüberliegende Seitenmitten.",
+     "niveau": 2,
+     "z": 5,
+     "lin": "4"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Umbau: Ein Tor kommt mitten an eine Seite. Wie viele Achsen bleiben? Warum?",
+     "loesung": "Eine Achse. Sie geht durch die Mitte des Tores. Nur bei ihr hat jedes Teil ein Gegenstück.",
+     "niveau": 2,
+     "z": 5,
+     "lin": "4"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Baue so um, dass genau zwei Achsen bleiben. Beschreibe deinen Umbau.",
+     "loesung": "Zum Beispiel zwei gleiche Tore an gegenüberliegenden Seiten oder zwei gegenüberliegende Türme gleich gefärbt.",
+     "niveau": 3,
+     "z": 6,
+     "lin": "4"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Halber Bauplan",
+   "s": {
+    "titel": "Halber Bauplan",
+    "groesse": 14
+   },
+   "bs": [
+    {
+     "typ": "aufgabe",
+     "anw": "Zeichne die rechte Hälfte spiegelgleich dazu. Miss immer den Abstand zur roten Achse.",
+     "loesung": "Rechte Hälfte wie die linke, gespiegelt: zwei Seiten des Achtecks mit allen Ecken, vier Türme und der Innenhof.",
+     "niveau": 1,
+     "z": 0,
+     "lin": "3"
+    },
+    {
+     "typ": "bild",
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNjAgMTYwIj48bGluZSB4MT0iODAuMCIgeTE9IjQuMCIgeDI9IjgwLjAiIHkyPSIxNTYuMCIgc3Ryb2tlPSIjYzIyIiBzdHJva2Utd2lkdGg9IjEiIHN0cm9rZS1kYXNoYXJyYXk9IjYgNCIvPjxwb2x5bGluZSBwb2ludHM9IjgwLjAsMTMwLjAgNTkuMCwxMzAuMCAzMC4wLDEwMS4wIDMwLjAsNTkuMCA1OS4wLDMwLjAgODAuMCwzMC4wIiBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC44Ii8+PHBvbHlsaW5lIHBvaW50cz0iODAuMCwxMDMuMSA3MC4zLDEwMy4xIDU2LjksODkuNyA1Ni45LDcwLjMgNzAuMyw1Ni45IDgwLjAsNTYuOSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuOCIvPjxjaXJjbGUgY3g9IjU5LjAiIGN5PSIxMzAuMCIgcj0iMTIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjgiLz48Y2lyY2xlIGN4PSIzMC4wIiBjeT0iMTAxLjAiIHI9IjEyIiBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC44Ii8+PGNpcmNsZSBjeD0iMzAuMCIgY3k9IjU5LjAiIHI9IjEyIiBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC44Ii8+PGNpcmNsZSBjeD0iNTkuMCIgY3k9IjMwLjAiIHI9IjEyIiBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC44Ii8+PC9zdmc+",
+     "ratio": 1,
+     "breite": 95,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": ""
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Zeichne dann vier Spiegelachsen farbig ein. Prüfe mit dem Spiegel.",
+     "loesung": "Senkrecht, waagerecht und die zwei schrägen Linien durch die Mitte.",
+     "niveau": 1,
+     "z": 0,
+     "lin": "3"
+    }
+   ]
+  }
+ ]
+}

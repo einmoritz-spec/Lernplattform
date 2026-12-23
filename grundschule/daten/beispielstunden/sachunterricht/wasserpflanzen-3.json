@@ -1,0 +1,472 @@
+{
+ "thema": "sachunterricht/wasserpflanzen",
+ "titel": "Riechen ja, naschen nie: Unsere Sinnesreise ans Ufer",
+ "kurz": "Die Kinder riechen, fühlen und hören Uferpflanzen, üben die Regel für Unbekanntes und gestalten gemeinsam ein Uferbild.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Ausgewählte Pflanzen am Wasser mit den Sinnen unterscheiden und eine Regel für unbekannte Pflanzen anwenden",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-2",
+    "t": "verschiedene Tier- und Pflanzenarten der Schul- oder Wohnumgebung unterscheiden"
+   }
+  },
+  "kinderziel": "Heute rieche, fühle und höre ich Pflanzen am Wasser.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "im Sinneskreis",
+     "mass": "behutsam und ohne zu kosten",
+     "inhalt": "drei Uferpflanzen mit Nase, Fingern und Ohren",
+     "op": "untersuchen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit offenen Augen an jeder Pflanze",
+     "erw": "mit geschlossenen Augen und einem Wort dazu"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit den Fotos der Pflanzen",
+     "mass": "passend",
+     "inhalt": "Duft, Gefühl oder Geräusch der jeweiligen Pflanze",
+     "op": "zuordnen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Legen auf das passende Foto",
+     "erw": "mit dem Unterschied zwischen Schilf und Rohrkolben"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an den Fotos von Seerose und Wasserschierling",
+     "mass": "mit Stopp-Zeichen und Spruch",
+     "inhalt": "die Regel für unbekannte Pflanzen",
+     "op": "vorführen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "zusammen mit der Klasse",
+     "erw": "allein und mit einem Grund, warum man nichts kostet"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "auf dem gemeinsamen Uferbild",
+     "mass": "sorgfältig",
+     "inhalt": "ein Ufer mit Pflanzen und Augenzeichen",
+     "op": "gestalten"
+    },
+    "th": [
+     "selbst",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit Fingerdruck-Kolben nach Vorlage",
+     "erw": "mit Rohrkolben und Schilf, die man am Bild unterscheiden kann"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Nasse Füße",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Stellt eine flache Schale mit Wasser in die Mitte und legt Uferfotos daneben. Wartet.\nFragt: „Wer wächst hier mit nassen Füßen?“\nZeigt auf ein Foto mit Schilf und eines mit Seerose.\nSagt: „Heute lernen wir diese Pflanzen kennen. Mit der Nase, den Fingern und den Ohren. Den Mund brauchen wir nicht.“",
+    "kinder": "Schauen und zeigen.\nSagen: „Gras.“ „Blumen.“ „Die großen Blätter schwimmen.“\nLegen ein Fingerzeichen auf den Mund: „Nicht in den Mund.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 flache Schale mit Wasser"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Pflanzenfotos"
+     }
+    ],
+    "kommentar": "Die Regel steht am Anfang, noch bevor etwas in der Hand ist. Die Sinne werden als Werkzeuge angekündigt."
+   },
+   {
+    "phase": "Riechen, fühlen, hören",
+    "min": 11,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden",
+     "Beobachten"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Teilt vier Gruppen ein. Jede Gruppe hat ein Tablett mit Wasser-Minze im Topf, getrocknetem Rohrkolben und Schilfhalmen mit Rispe.\nSagt: „Erst riechen wir, dann fühlen wir, dann hören wir. Ein Kind gibt weiter.“\nLässt ein Minzblatt zwischen den Fingern reiben, riechen und nicht in den Mund.\nFragt: „Wie riecht es? Wie fühlt es sich an? Wie klingt es?“\nLässt jedes Kind danach auf das passende Foto legen, was es gerochen, gefühlt oder gehört hat.",
+    "kinder": "Riechen nacheinander: „Wie Pfefferminze.“\nStreichen über den Kolben: „Weich, wie Samt.“\nHalten die Halme ans Ohr und schütteln leise: „Es raschelt.“\nLegen einen Klebepunkt oder ein Plättchen auf das Foto.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "4 Tabletts mit 1 Topf Wasser-Minze, 1 getrocknetem Rohrkolben, 5 Schilfhalmen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Pflanzenfotos"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Sinneszeichen"
+     }
+    ],
+    "kommentar": "In kleinen Kreisen kommt jedes Kind zweimal schnell dran. Das Legen auf das Foto verbindet Sinneseindruck und Namen.",
+    "auftrag": [
+     "10 Minuten",
+     "Rieche, fühle und höre. Lege dann dein Zeichen auf das Foto.",
+     "Vier Gruppen, Tablett reihum",
+     "Die Lehrkraft macht vor, Zeichenkarten",
+     "Fertig, wenn jedes Kind jede Pflanze hatte.",
+     "Die Gruppe nennt für jedes Foto ein Wort.",
+     "Sinneskreis am Ufer"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Das Kind riecht oder fühlt mit offenen Augen und legt sein Plättchen auf das passende Foto."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Das Kind schließt die Augen, rät die Pflanze und erklärt einem anderen Kind, woran Schilf und Rohrkolben zu unterscheiden sind."
+     }
+    ]
+   },
+   {
+    "phase": "Nur mit den Augen",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Zeigt das Foto der Weißen Seerose und des Wasserschierlings: „Diese beiden fassen wir nicht an. Wasserschierling ist sehr giftig.“\nZeigt die Stopp-Hand und spricht den Spruch vor: „Kenn ich nicht, ess ich nicht, frag ich erst.“\nSpricht ihn im Rhythmus mit Klatschen.\nSpielt: Hält ein unbekanntes Ding hoch. Die Klasse macht Stopp.\nFragt: „Warum fragt man erst?“",
+    "kinder": "Schauen die Fotos an.\nMachen die Stopp-Hand und sprechen den Spruch mit Klatschen.\nAntworten: „Es kann giftig sein.“ „Man kann sehr krank werden.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Fotos zum Anschauen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Spruch"
+     }
+    ],
+    "kommentar": "Spruch und Geste prägen sich ein. Die Kinder verbinden die Regel mit zwei echten Pflanzenbildern."
+   },
+   {
+    "phase": "Unser Ufer an der Wand",
+    "min": 11,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Legt je Gruppe ein Blatt A2 mit einer blauen Wasserlinie hin.\nMacht vor: Daumen in braune Farbe, dreimal untereinander drücken, das ist ein Rohrkolben. Halme malt man mit dem Stift.\nSagt: „An die Seerose und den Schierling klebt ein Augenzeichen: Nur ansehen.“\nHängt am Ende die vier Blätter zu einem Ufer nebeneinander.",
+    "kinder": "Drucken Kolben mit dem Daumen.\nMalen grüne Halme und oben Rispen für das Schilf.\nMalen Seerosenblätter aufs Wasser.\nKleben Augenkärtchen an die zwei Pflanzen, waschen die Hände.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "4 Blätter A2 mit Wasserlinie, braune Fingerfarbe, Wachsstifte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Augenkärtchen"
+     },
+     {
+      "typ": "frei",
+      "name": "Feuchtes Tuch und Seife"
+     }
+    ],
+    "kommentar": "Das Gemeinschaftsbild zeigt die Pflanzen noch einmal mit ihren Formen. Die Augenzeichen halten die Regel sichtbar.",
+    "auftrag": [
+     "9 Minuten",
+     "Gestalte mit deiner Gruppe ein Stück Ufer.",
+     "In der Gruppe, jedes Kind druckt und malt",
+     "Fotos auf dem Tisch, Vormachen",
+     "Fertig, wenn Kolben, Halme, Seerose und zwei Augenzeichen da sind.",
+     "Die Gruppe zeigt ihr Stück und nennt eine Pflanze.",
+     "Uferbild"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Das Kind druckt Kolben neben die Vorlage und malt Halme dazu."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Das Kind zeichnet Rohrkolben und Schilf so, dass man sie unterscheiden kann, und zeigt den Unterschied."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Was nehmt ihr mit?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Hängt die vier Blätter nebeneinander.\nFragt: „Welche Pflanze riecht? Welche raschelt? Welche darf man nicht anfassen?“\nFragt: „Du findest am Bach ein Kraut, das gut riecht. Was tust du?“\nDaumenprobe: „Ich kenne den Spruch.“",
+    "kinder": "Zeigen am Bild auf die Pflanze.\nAntworten: „Die Minze riecht.“ „Schilf raschelt.“\nSagen den Spruch zusammen und zeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Uferbild"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Spruch"
+     }
+    ],
+    "kommentar": "Der Rückgriff auf den Spruch mit einem neuen Fall prüft, ob die Regel übertragen wird."
+   }
+  ],
+  "material": "4 Tabletts, je 1 Topf Wasser-Minze, 1 getrockneter, fester Rohrkolben, 5 trockene Schilfhalme mit Rispe\n1 flache Schale mit Wasser, 24 Plättchen oder Klebepunkte\n4 Blätter A2, blaue Wasserlinie vorgemalt, braune Fingerfarbe, Wachsstifte, 8 Augenkärtchen mit Klebeband, Seife",
+  "notizen": "Didaktischer Schwerpunkt\n– Kern: Pflanzen am Wasser erkennt man an Form, Duft und Gefühl. Unbekanntes kommt nie in den Mund.\n– Nur ungiftige, gekaufte oder selbst gezogene Pflanzen werden angefasst. Giftige erscheinen nur als Foto.\n– Wasser-Minze riecht am besten im Frühsommer. Ohne Topf hilft ein frisches Minzblatt der gleichen Gruppe.\nDifferenzierung\n– Basis: offene Augen, Plättchen aufs Foto, Spruch mitsprechen.\n– Erweitert: Augen zu, Schilf und Rohrkolben erklären.\n– Alle riechen, fühlen und gestalten.\nSicherheit\n– Vorher nach Allergien fragen. Kein Blatt in den Mund. Schilfblätter entfernen, sie haben scharfe Ränder.\n– Nur Rohrkolben nehmen, die nicht aufplatzen.\n– Niemand geht ohne Aufsicht ans Wasser.\nWenn die Zeit knapp wird\n– Das Uferbild nur zu zweit anfangen und am nächsten Tag beenden.\nWer früher fertig ist\n– malt Wellen und einen Frosch in das Wasser.",
+  "sachanalyse": "Pflanzen mit Duft und Form\n– Die Wasser-Minze duftet stark nach Pfefferminze [[tpw 262–291]]\n– Schilfrohr wird 1 bis 4 m hoch und trägt eine Rispe [[tpw 248–255]]\n– Beim Breitblättrigen Rohrkolben sitzt der weibliche Kolben unten, der dünnere männliche darüber [[tpw 248–255]]\nVorsicht und Schutz\n– Der Wasserschierling ist hochgiftig, schon wenige Gramm können tödlich sein [[tpw 276–277]]\n– Die Weiße Seerose ist geschützt und giftig [[tpw 270–271]]\n– Geschützte Pflanzen dürfen nicht gepflückt oder zerstört werden [[tpw 47]]\n– Pflanzen lassen sich meist betrachten, ohne sie auszureißen [[tpw 47]]",
+  "lernvoraussetzungen": "Die Kinder kennen Blumen und Gras und können mit den Sinnen wahrnehmen. Sie warten, bis sie an der Reihe sind. Lesen ist nicht nötig.",
+  "lv": {
+   "vw": [
+    {
+     "t": "die Sinne und die Sinnesorgane benennen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "in einem Kreis Dinge behutsam weitergeben",
+     "kb": "selbst",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "mit Fingerfarbe drucken",
+     "kb": "methode",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Alles, was gut riecht, kann man auch essen."
+    },
+    {
+     "t": "Schilf und Rohrkolben sind dieselbe Pflanze."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Offene Augen und Plättchen für Kinder, die sich unwohl fühlen oder Sprache noch üben",
+     "art": "diff"
+    },
+    {
+     "t": "Schilf und Rohrkolben erklären für Kinder, die viel kennen",
+     "art": "diff"
+    },
+    {
+     "t": "Spruch mit Geste und Klatschen wiederholen",
+     "art": "sprache"
+    },
+    {
+     "t": "Pflanzen früh besorgen und Allergien erfragen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann im Sinneskreis behutsam und ohne zu kosten drei Uferpflanzen mit Nase, Fingern und Ohren untersuchen.",
+   "Der Schüler kann mit den Fotos der Pflanzen passend Duft, Gefühl oder Geräusch der jeweiligen Pflanze zuordnen.",
+   "Der Schüler kann an den Fotos von Seerose und Wasserschierling mit Stopp-Zeichen und Spruch die Regel für unbekannte Pflanzen vorführen.",
+   "Der Schüler kann auf dem gemeinsamen Uferbild sorgfältig ein Ufer mit Pflanzen und Augenzeichen gestalten."
+  ],
+  "vorher": [
+   {
+    "t": "Topf Wasser-Minze bei der Gärtnerei bestellen, Rohrkolben aus dem Blumenladen besorgen",
+    "tage": 21
+   },
+   {
+    "t": "Eltern nach Allergien fragen",
+    "tage": 7
+   },
+   {
+    "t": "Trockene Schilfhalme besorgen und Blätter entfernen, Rohrkolben prüfen",
+    "tage": 3
+   },
+   {
+    "t": "Fotos, Zeichen und Augenkärtchen drucken, Blätter mit Wasserlinie vorbereiten",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Pflanzenfotos",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 4,
+    "liste": [
+     {
+      "v": "Wasser-Minze",
+      "r": "",
+      "bild": "bilder/sachunterricht/tpw/pflanzen/wasser-minze.webp"
+     },
+     {
+      "v": "Rohrkolben",
+      "r": "",
+      "bild": "bilder/sachunterricht/tpw/pflanzen/breitblaettriger-rohrkolben.webp"
+     },
+     {
+      "v": "Schilfrohr",
+      "r": "",
+      "bild": "bilder/sachunterricht/tpw/pflanzen/schilfrohr.webp"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Sinneszeichen",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 4,
+    "liste": [
+     {
+      "v": "Nase: riechen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Finger: fühlen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ohr: hören",
+      "r": "",
+      "bild": "zeichen:hoeren"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Fotos zum Anschauen",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Weiße Seerose: nur ansehen",
+      "r": "",
+      "bild": "bilder/sachunterricht/tpw/pflanzen/weisse-seerose.webp"
+     },
+     {
+      "v": "Wasserschierling: sehr giftig",
+      "r": "",
+      "bild": "bilder/sachunterricht/tpw/pflanzen/wasserschierling.webp"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Spruch",
+    "art": "text",
+    "text": "Kenn ich nicht,\ness ich nicht,\nfrag ich erst!"
+   },
+   {
+    "id": "k5",
+    "name": "Augenkärtchen",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 4,
+    "liste": [
+     {
+      "v": "nur ansehen",
+      "r": "",
+      "bild": "zeichen:schauen"
+     }
+    ]
+   }
+  ]
+ },
+ "blaetter": []
+}

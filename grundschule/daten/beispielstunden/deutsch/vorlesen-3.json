@@ -1,0 +1,578 @@
+{
+ "thema": "deutsch/vorlesen",
+ "titel": "Leo Löwe lacht: Erst leise üben, dann ab ins Klassenradio",
+ "kurz": "Erstklässler lesen kurze Zeilen mehrmals allein und im Gleichklang, ziehen eine Stimmkarte und senden ihre Zeilen als Radiofolge.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Übung",
+ "plan": {
+  "grobziel": "Kurze Sätze durch wiederholtes Lautlesen zunehmend sicher und flüssig lesen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Lesen",
+   "quelle": {
+    "id": "th26-d-14",
+    "t": "Lautleseverfahren nutzen und anwenden"
+   }
+  },
+  "grobziel2": "Einen geübten Text verständlich und mit der Stimme gestaltet vorlesen",
+  "grobMeta2": {
+   "th": [
+    "sach",
+    "selbst"
+   ],
+   "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+   "quelle": {
+    "id": "th26-d-praesentieren",
+    "t": "einen selbst gewählten, altersgerechten Text nach Vorbereitung verständlich, flüssig und sinngestaltend vorlesen"
+   }
+  },
+  "kinderziel": "Heute lese ich meine Zeilen so oft, bis ich sie im Radio vorlesen kann.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Echolesen",
+     "mass": "mit dem Finger unter der Zeile",
+     "inhalt": "die kurzen Zeilen über Leo",
+     "op": "nachsprechen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "kb": "Lesen",
+    "diff": {
+     "an": true,
+     "basis": "an drei Zeilen mit Silbenbögen",
+     "erw": "an vier längeren Zeilen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach dreimaligem halblautem Üben",
+     "mass": "ohne Stocken in den Wörtern",
+     "inhalt": "die eigenen Zeilen",
+     "op": "lesen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "II",
+    "kb": "Lesen",
+    "diff": {
+     "an": true,
+     "basis": "mit Silbenbögen und Finger",
+     "erw": "mit einer fünften, selbst aus Wortkarten gelegten Zeile"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim gemeinsamen Lesen mit dem Partnerkind",
+     "mass": "im gleichen Tempo wie das Partnerkind",
+     "inhalt": "die Zeilen",
+     "op": "mitlesen"
+    },
+    "th": [
+     "sozial"
+    ],
+    "ab": "I",
+    "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+    "diff": {
+     "an": true,
+     "basis": "mit leisem Mitsprechen, wenn das Partnerkind führt",
+     "erw": "mit einer Rückmeldung in einem Satz danach"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit der gezogenen Stimmkarte",
+     "mass": "so, dass man die Stimmung hört,",
+     "inhalt": "die Zeilen",
+     "op": "vorlesen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+    "diff": {
+     "an": true,
+     "basis": "in einer Stimme (leise, müde oder fröhlich)",
+     "erw": "in zwei Stimmen nacheinander und sagt, was sich geändert hat"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Leo liest im Radio",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Erzählen",
+     "Vorlesen"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zeigt ein Spielzeugmikrofon: „Im Radio sendet ihr heute eine Folge von Leo.“\nLiest die drei Zeilen von den Streifen vor, Wort für Wort mit dem Finger.\nLiest jede Zeile einzeln, die Kinder sprechen sie als Echo nach, mit dem Finger unter der Zeile auf ihrem Blatt oder an den Streifen.",
+    "kinder": "Hören zu.\nZeigen mit dem Finger die Wörter und sprechen wie ein Echo nach, zuerst leise, dann lauter.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Leo-Zeilen groß"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "Spielzeugmikrofon"
+     }
+    ],
+    "kommentar": "Das Echo gibt ein Lesemodell vor, bevor die Kinder allein lesen. Der Finger hält Auge und Stimme zusammen.",
+    "kommentarAp": "Das Mikrofon macht aus der Übung eine Sendung. Alle lesen im Chor, niemand steht allein."
+   },
+   {
+    "phase": "Üben: Mono, in die hohle Hand",
+    "min": 8,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Macht vor: Hand hohl vor den Mund, halblaut lesen, Silbe für Silbe, dann ganz.\nSagt: „Lies dreimal. Male nach jedem Mal einen Kreis neben der Zeile aus.“\nGeht herum und hilft mit Silbenbögen.",
+    "kinder": "Lesen halblaut in die hohle Hand, malen Kreise aus.\nZeigen beim Stocken auf die Silbenbögen.\nWer fertig ist, liest die Zeilen für sich rückwärts in der Reihenfolge.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Wortkarten"
+     }
+    ],
+    "kommentar": "Dreimaliges Lesen führt zum Wiedererkennen häufiger Wörter. Die hohle Hand hält den Raum ruhig und macht das eigene Hören möglich.",
+    "kommentarAp": "Jedes Kind hat sein Tempo. Nach dem dritten Kreis ist ein Erfolg sichtbar.",
+    "auftrag": [
+     "8 Minuten",
+     "Lies deine Zeilen dreimal halblaut.",
+     "Allein",
+     "Silbenbögen, Finger, Lehrkraft",
+     "Fertig, wenn alle Kreise ausgemalt sind.",
+     "Lies der Lehrkraft eine Zeile",
+     "Leo-Zeilen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Blatt 1 mit drei kurzen Zeilen und Silbenbögen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Blatt 2 mit vier längeren Zeilen und eine fünfte aus Wortkarten selbst legen und aufkleben."
+     }
+    ]
+   },
+   {
+    "phase": "Stereo: Zwei Stimmen, ein Ton",
+    "min": 9,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Lerntempoduett",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Sagt: „Jetzt seid ihr zwei Lautsprecher. Ihr lest zusammen, gleich schnell.“\nMacht es mit einem Kind vor und zählt leise an.\nLässt danach jeden einzeln vorlesen und das andere zuhören: „Sag ein Wort, das gut war.“",
+    "kinder": "Setzen sich Seite an Seite, legen den Finger in dieselbe Zeile und lesen zusammen.\nDann liest ein Kind allein, das andere hört zu und lobt. Wechsel.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     }
+    ],
+    "kommentar": "Das gemeinsame Lesen gibt Sicherheit: Wer stockt, hört die Partnerstimme. Gemischte Paare helfen sich.",
+    "kommentarAp": "Zusammen klingt es mutiger. Das Lob nach dem Vorlesen stärkt das Selbstbild als Leserin und Leser.",
+    "auftrag": [
+     "9 Minuten",
+     "Lest zusammen und dann einzeln vor.",
+     "Zu zweit",
+     "Partnerkind und Finger",
+     "Fertig, wenn ihr zusammen ohne Stopp gelesen und jeder einzeln vorgelesen hat.",
+     "Das Partnerkind lobt",
+     "Stereolesen"
+    ]
+   },
+   {
+    "phase": "Stimmen ziehen und aufnehmen",
+    "min": 12,
+    "soz": [
+     "pa"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Lernspiel",
+     "Präsentation"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Lässt jedes Paar eine Stimmkarte ziehen und macht leise, müde und fröhlich vor.\nRichtet in einer ruhigen Ecke das „Radiostudio“ mit dem Tablet ein und ruft ein Paar nach dem anderen.\nStartet die Aufnahme nur bei Kindern, deren Eltern zugestimmt haben. Die anderen lesen ins Spielzeugmikrofon.",
+    "kinder": "Ziehen eine Karte, üben die Zeilen leise in dieser Stimme.\nGehen nacheinander ins Studio und lesen.\nWartende Paare üben noch eine zweite Stimme oder kleben die fünfte Zeile.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Stimmkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "Tablet oder Aufnahmegerät, Spielzeugmikrofon"
+     }
+    ],
+    "kommentar": "Die Stimmkarte verbindet Üben und Ausdruck. Die Aufnahme gibt dem Lesen einen Zweck.",
+    "kommentarAp": "Die Studioecke erlaubt Kindern, fern von der ganzen Klasse zu lesen.",
+    "auftrag": [
+     "12 Minuten",
+     "Übt eure Stimme und sendet im Radio.",
+     "Zu zweit",
+     "Stimmkarte und Vormachen",
+     "Fertig, wenn ihr einmal gesendet habt.",
+     "Anhören der Aufnahme",
+     "Hörfolge „Leo im Radio“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Liest die drei Zeilen in der gezogenen Stimme."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Liest die längeren Zeilen und eine selbst gelegte fünfte, auf Wunsch in zwei Stimmen."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Wir hören Radio",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Spielt die Aufnahmen nacheinander ab (nur mit Zustimmung).\nFragt: „Welche Stimme hast du gehört?“\nFragt: „Was ging beim dritten Mal Lesen leichter?“\nDaumenprobe: „Ich kann meine Zeilen gut lesen.“",
+    "kinder": "Raten die Stimmung.\nSagen: „Die Wörter kenne ich jetzt.“\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tablet mit Aufnahmen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Stimmkarten"
+     }
+    ],
+    "kommentar": "Das Anhören zeigt den Fortschritt und lenkt auf die Wirkung der Stimme.",
+    "kommentarAp": "Jede Sendung bekommt Applaus. Kein Kind wird mit anderen verglichen."
+   }
+  ],
+  "material": "24 Blätter Leo (Blatt 1 oder 2), Buntstifte, Klebstoff\n1 Spielzeugmikrofon (oder eine Papprolle), 1 Tablet oder Aufnahmegerät\nEine ruhige Ecke als Radiostudio",
+  "notizen": "Didaktischer Schwerpunkt\n– Kern: Wer kurze Zeilen mehrmals liest, liest sie sicherer und kann die Stimme nutzen.\n– Alle Buchstaben der Zeilen sollten im Unterricht schon eingeführt sein, vorher prüfen.\nDifferenzierung\n– Basis: drei kurze Zeilen mit Silbenbögen.\n– Erweitert: vier längere Zeilen und eine eigene fünfte.\nWenn die Zeit knapp wird\n– Jedes Paar sendet nur eine Zeile.\nFrühe Kinder\n– Üben eine zweite Stimme oder malen Leo fertig.\nAufnahme\n– Nur mit Einverständnis der Eltern. Ohne Zustimmung liest das Paar ins Spielzeugmikrofon.\nStimme\n– Es gibt keine falsche Stimme. Ziel ist, dass man die Stimmung hört.",
+  "sachanalyse": "Lautes Üben\n– Beim Mono- und Stereolesen liest jedes Kind erst allein halblaut und mehrmals, dann mit einem Partnerkind im Gleichklang [[lsb lsb:2]] [[lsb 23]]\n– Das Verfahren eignet sich ab Mitte der ersten Klasse, anfangs auch für einzelne Wörter oder kurze Sätze [[lsb lsb:2]] [[lsb 23]]\n– Beim Echolesen liest ein Kind zeitversetzt nach und ahmt Betonung und Tempo nach [[lsb 30]]\n– Zur Einführung des gemeinsamen Lesens eignen sich Reime, Gedichte oder Texte mit Refrain [[lsb lsb:5]] [[lsb 30]]\nFlüssig werden\n– Häufige Wörter werden mit Übung sofort erkannt, statt Buchstabe für Buchstabe erlesen [[lsb 7, 8]]\n– Ungeübte Kinder üben das laute Lesen am besten mit einem Partner als Vorbild [[lsb 9]]\n– Mit Einverständnis des Kindes kann der Vortrag aufgenommen und gemeinsam angehört werden [[lsb 14]]",
+  "lernvoraussetzungen": "Die Kinder kennen die Buchstaben der Zeilen und lesen erste Wörter, oft Silbe für Silbe. Vor anderen zu lesen, ist vielen noch ungewohnt. Zu zweit nebeneinander zu arbeiten, gelingt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "die Buchstaben der Zeilen als Laute nennen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "den Finger in Leserichtung führen",
+     "kb": "methode",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "zu zweit abwechselnd lesen und zuhören",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Lesen heißt schnell fertig sein."
+    },
+    {
+     "t": "Die Wörter auswendig sagen ist schon lesen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Silbenbögen und kurze Zeilen für unsichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Längere Zeilen und eigene Wortkartenzeile für sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Gemischte Paare mit lesestarkem Kind, auch für Kinder mit Deutsch als Zweitsprache",
+     "art": "sprache"
+    },
+    {
+     "t": "Aufnahme vorher ausprobieren und Zustimmung einholen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können beim Echolesen mit dem Finger unter der Zeile die kurzen Zeilen über Leo nachsprechen.",
+   "Die Schülerinnen und Schüler können nach dreimaligem halblautem Üben ohne Stocken in den Wörtern die eigenen Zeilen lesen.",
+   "Die Schülerinnen und Schüler können beim gemeinsamen Lesen mit dem Partnerkind im gleichen Tempo wie das Partnerkind die Zeilen mitlesen.",
+   "Die Schülerinnen und Schüler können mit der gezogenen Stimmkarte so, dass man die Stimmung hört, die Zeilen vorlesen."
+  ],
+  "vorher": [
+   {
+    "t": "Zustimmung der Eltern zu Tonaufnahmen einholen",
+    "tage": 14
+   },
+   {
+    "t": "Prüfen, ob alle Buchstaben der Zeilen eingeführt sind",
+    "tage": 5
+   },
+   {
+    "t": "Blätter drucken, Zeilen groß an die Tafel oder als Streifen vorbereiten, Karten schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Tablet laden, Aufnahme testen, Studioecke einrichten",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Leo-Zeilen groß",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Leo Löwe liegt.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Leo Löwe lacht.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Leo ruft: Los!",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Stimmkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 4,
+    "liste": [
+     {
+      "v": "leise",
+      "r": "",
+      "bild": "zeichen:leise"
+     },
+     {
+      "v": "müde",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "fröhlich",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Wortkarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "erw",
+    "saetze": 4,
+    "liste": [
+     {
+      "v": "Leo",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "lacht",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "liest",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "leise",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "im",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Gras",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "und",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   }
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Leo im Radio",
+   "s": {
+    "titel": "Leo im Radio",
+    "groesse": 16
+   },
+   "bs": [
+    {
+     "typ": "silben",
+     "anw": "Lies dreimal. Male jedes Mal einen Kreis aus.",
+     "text": "Leo Löwe liegt. ○○○\nLeo Löwe lacht. ○○○\nLeo ruft: Los! ○○○",
+     "art": "boegen",
+     "gr": "riesig"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Male Leo.",
+     "z": 0
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       ""
+      ]
+     ],
+     "zl": 1,
+     "sp": 1,
+     "kopf": false,
+     "zh": 40
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Leo im Radio ★",
+   "s": {
+    "titel": "Leo im Radio ★",
+    "groesse": 16
+   },
+   "bs": [
+    {
+     "typ": "silben",
+     "anw": "Lies dreimal. Male jedes Mal einen Kreis aus.",
+     "text": "Leo Löwe liegt im Gras. ○○○\nDie Sonne lacht so warm. ○○○\nDa ruft die Maus: Los! ○○○\nLeo läuft leise los. ○○○",
+     "art": "boegen",
+     "gr": "riesig"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Lege aus den Karten eine Zeile. Klebe sie hier auf.",
+     "z": 0
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       ""
+      ]
+     ],
+     "zl": 1,
+     "sp": 1,
+     "kopf": false,
+     "zh": 22
+    }
+   ]
+  }
+ ]
+}

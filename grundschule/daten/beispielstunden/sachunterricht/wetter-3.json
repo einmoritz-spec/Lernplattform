@@ -1,0 +1,428 @@
+{
+ "thema": "sachunterricht/wetter",
+ "titel": "Flattert es, knattert es? Wir spüren, wie stark der Wind weht",
+ "kurz": "Die Kinder bauen ein Flatterband, prüfen an drei Plätzen, wie stark der Wind weht und woher er kommt, und halten es mit Zeichen fest.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Wind als bewegte Luft an seinen Wirkungen beobachten und in einer Tabelle festhalten",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-7",
+    "t": "Wetterbeobachtungen durchführen und in Wettertabellen dokumentieren"
+   }
+  },
+  "kinderziel": "Ich sehe und spüre, wie stark der Wind weht.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit dem eigenen Flatterband",
+     "mass": "aufmerksam",
+     "inhalt": "die Stärke des Windes",
+     "op": "beobachten"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit zwei Bildkarten „wenig Wind“ und „viel Wind“",
+     "erw": "mit drei Stufen und einem zweiten Zeichen draußen, etwa an Zweigen oder Fahnen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "draußen am Forscherplatz",
+     "mass": "mit ausgestrecktem Arm",
+     "inhalt": "die Windrichtung",
+     "op": "zeigen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit Blick auf das Band des Nachbarkinds",
+     "erw": "und sie mit „Der Wind kommt von …“ und einem Ort auf dem Hof benennen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "auf dem Wind-Plakat",
+     "mass": "mit dem passenden Zeichen",
+     "inhalt": "die Beobachtung der Gruppe",
+     "op": "festhalten"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "durch Aufkleben der Karte mit Hilfe",
+     "erw": "allein und mit einer Erklärung, warum die Gruppe diese Karte nimmt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit den Zeichen der Tabelle",
+     "mass": "begründet",
+     "inhalt": "einen guten Platz für einen Drachen",
+     "op": "nennen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf den Ort mit dem stärksten Wind",
+     "erw": "mit einem Satz mit „weil“ und einem Hinweis, wo man nie steigen lassen darf"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Was tut die Luft?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Sagt: „Haltet die Hand vor den Mund. Pustet ganz sanft. Und jetzt kräftig.“\nFragt: „Was spürt ihr? Was bewegt sich da?“\nHält ein Band in die ruhige Luft, dann pustet ein Kind daran.\nSagt: „Wenn Luft sich bewegt, heißt das Wind. Heute finden wir heraus, wie stark er ist und woher er kommt.“",
+    "kinder": "Pusten auf die Hand.\nSagen: „Es kitzelt.“ „Die Luft drückt.“\nSehen, wie das Band hängt und dann weht.\nSprechen nach: „Wind ist bewegte Luft.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Flatterband am Stab"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Zeichenkarten"
+     }
+    ],
+    "kommentar": "Am eigenen Atem wird Wind spürbar, bevor es nach draußen geht."
+   },
+   {
+    "phase": "Unser Windmesser",
+    "min": 8,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Vormachen",
+     "Lernwerkstatt"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zeigt langsam: Band um das Stabende legen, einmal knoten, mit Klebeband sichern.\nFragt: „Was macht das Band, wenn kein Wind ist? Und bei viel Wind?“\nStellt die drei Zeichen vor: hängt, weht, knattert, und macht sie mit dem Arm vor.",
+    "kinder": "Befestigen ihr Band, Nachbarkinder helfen sich.\nProbieren durch Pusten und Schwenken.\nMachen die drei Zeichen nach: Arm unten, Arm schräg, Arm gerade und zappelnd.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Kind 1 Holzstab und 1 Streifen Krepppapier, Klebeband"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Zeichenkarten"
+     }
+    ],
+    "kommentar": "Ein selbst gebautes Gerät weckt Sorgfalt. Die Armzeichen verbinden Band und Wort ohne Lesen.",
+    "auftrag": [
+     "6 Minuten",
+     "Befestige dein Band am Stab.",
+     "Jedes Kind, mit Hilfe des Nachbarn",
+     "Vormachen",
+     "Fertig, wenn das Band beim Schütteln hält.",
+     "Am Band ziehen",
+     "Windmesser bauen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Das vorbereitete Band um den Stab legen, das Knoten übt ein Erwachsener mit, dann kleben."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Allein knoten und einem anderen Kind helfen."
+     }
+    ]
+   },
+   {
+    "phase": "Forschergang: Drei Plätze, drei Winde",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Erkunden",
+     "Beobachten"
+    ],
+    "tz": [
+     1,
+     2,
+     3
+    ],
+    "lehrer": "Gibt jeder Gruppe neun Zeichenkarten, von jeder Sorte drei.\nFührt alle gemeinsam an drei Plätze: Hausecke, Mitte des Hofs, hinter der Turnhalle.\nSagt an jedem Platz: „Stehen bleiben. Stab hochhalten. Still zählen bis zehn.“\nFragt: „Hängt es, weht es oder knattert es? Zeigt, woher der Wind kommt.“\nLässt jede Gruppe gleich die Karte für diesen Platz in ihren Umschlag stecken.",
+    "kinder": "Nehmen ihre Karten mit und gehen in der Gruppe.\nHalten den Stab hoch und schauen.\nRufen nichts, zeigen erst das Armzeichen.\nStrecken den Arm dorthin, woher der Wind kommt: dem Band entgegen.\nStecken die Karte in den Umschlag mit der Platznummer.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Flatterbänder, je Gruppe 3 Umschläge mit Ziffern 1 bis 3"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Karten für die Gruppen"
+     }
+    ],
+    "kommentar": "Alle Gruppen sind am selben Platz, so bleibt die Aufsicht sicher und die Ergebnisse sind vergleichbar.",
+    "auftrag": [
+     "12 Minuten",
+     "Schaut an jedem Platz, was euer Band tut.",
+     "Vierergruppe",
+     "Armzeichen, Zeichenkarten",
+     "Fertig, wenn drei Umschläge eine Karte haben.",
+     "Ein Kind zeigt die Karte",
+     "Forschergang"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Nur „wenig“ oder „viel“ entscheiden und mit der Bildkarte zeigen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Draußen ein weiteres Zeichen suchen, etwa bewegte Zweige, und der Gruppe zeigen."
+     }
+    ]
+   },
+   {
+    "phase": "Unser Wind-Plakat",
+    "min": 9,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Tafelbild entwickeln",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3,
+     2
+    ],
+    "lehrer": "Hängt das Plakat mit den drei Plätzen als Spalten und sechs Gruppenzeilen auf.\nRuft Platz für Platz auf: „Gruppe 1, klebt eure Karte.“\nFragt: „Wo wehte es am stärksten? Warum wohl?“\nFragt: „Woher kam der Wind an der Hausecke?“",
+    "kinder": "Öffnen den Umschlag und kleben die Karte.\nVergleichen: „Hinter der Turnhalle hing es.“\nVermuten: „Die Halle steht im Weg.“\nZeigen mit dem Arm die Richtung noch einmal.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Plakat mit Tabelle, Klebestifte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Plakatbild"
+     }
+    ],
+    "kommentar": "Die Tabelle macht aus vielen Eindrücken ein Bild. Unterschiede zwischen den Plätzen dürfen offen bleiben."
+   },
+   {
+    "phase": "Reflexion: Wo steigt der Drachen?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Erzählkreis",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4,
+     2
+    ],
+    "lehrer": "Zeigt das Plakat: „Ihr wollt einen Drachen steigen lassen. Wo?“\nFragt: „Und wo niemals?“ Ergänzt: nie bei Gewitter, nie an Stromleitungen, nicht an der Straße.\nFragt: „Woran habt ihr heute den Wind gesehen?“\nDaumenprobe: „Ich kann zeigen, woher der Wind kommt.“",
+    "kinder": "Zeigen auf den Platz mit dem stärksten Wind.\nSagen: „Weil da das Band geknattert hat.“\nNennen: „Nicht bei Gewitter!“\nAntworten: „Am Band.“ „An den Blättern.“\nZeigen den Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Plakat, ein Drachen oder sein Bild"
+     }
+    ],
+    "kommentar": "Die Anwendung prüft, ob die Zeichen verstanden sind. Die Regeln schützen beim Spielen im Herbst."
+   }
+  ],
+  "material": "Je Kind: 1 glatter Holzstab (30 cm, Enden rund), 1 Streifen Krepppapier (60 × 4 cm), 1 Streifen Klebeband\nJe Gruppe (6 Gruppen): 3 Umschläge mit den Ziffern 1 bis 3\n1 Plakat mit Tabelle (3 Plätze, 6 Gruppen), Klebestifte, 1 Ersatzband, 1 Drachen oder Bild, Regenjacken der Kinder",
+  "notizen": "Didaktischer Schwerpunkt\n– Kern: Wind ist bewegte Luft. An seinen Wirkungen sieht man, wie stark er weht und woher er kommt.\n– Ohne Zahlen und Messgerät. Die Windstille ist auch ein Ergebnis.\nDifferenzierung\n– Basis: zwei Stufen, Band umlegen mit Hilfe, Zeigen statt Sagen.\n– Erweitert: drei Stufen, zweites Zeichen in der Natur, „weil“-Satz.\nSicherheit\n– Stäbe nach oben halten, beim Gehen nach unten, nie auf ein Kind zeigen. Kein Gang bei Sturm oder Gewitter.\n– Plätze ohne Autoverkehr wählen, herunterhängende Äste meiden.\nPlan B bei Windstille\n– Draußen gehen die Kinder schnell und sehen, wie das Band nach hinten weht. Der Forschergang wird an einem windigen Tag wiederholt.\nWenn die Zeit knapp wird\n– Nur zwei Plätze besuchen.\nWer früher fertig ist\n– Schaut auf dem Schulhof nach einem weiteren Zeichen für Wind.",
+  "sachanalyse": "Was Wind ist\n– Wind ist bewegte Luft [[dwdld]]\n– Er strömt von Hochdruck zu Tiefdruck [[dwdld]]\nStärke und Richtung\n– Die Windstärke lässt sich an den Auswirkungen des Windes schätzen [[dwdbf]]\n– Dafür gibt es eine Skala von Windstille bis Orkan [[dwdbf]]\n– Die Windrichtung ist die Richtung, aus der der Wind weht [[dwdwr]]\n– Westwind kommt aus Westen [[dwdwr]]\nWetter beobachten\n– Wetter wird durch Wetterelemente beschrieben, der Wind ist eines davon [[dwdwe]]",
+  "lernvoraussetzungen": "Die Kinder haben Wind schon erlebt und kennen Wörter wie windig und Sturm. Lesen ist nicht nötig. Mit Kreppband und Klebeband zu arbeiten gelingt mit Hilfe.",
+  "lv": {
+   "vw": [
+    {
+     "t": "draußen beim Gang in der Gruppe bleiben",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "mit dem Arm eine Richtung zeigen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "die Wörter wenig und viel unterscheiden",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Wind ist nur da, wenn die Bäume sich bewegen."
+    },
+    {
+     "t": "Das Band zeigt dorthin, woher der Wind kommt."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Zwei Stufen und Bildkarten für Kinder, denen drei Stufen zu viel sind",
+     "art": "diff"
+    },
+    {
+     "t": "Zweites Zeichen und Richtungssatz für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "„hängt, weht, knattert“ mit Armbewegung sprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Plätze vorher abgehen, Bänder zuschneiden",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann mit dem eigenen Flatterband aufmerksam die Stärke des Windes beobachten.",
+   "Der Schüler kann draußen am Forscherplatz mit ausgestrecktem Arm die Windrichtung zeigen.",
+   "Der Schüler kann auf dem Wind-Plakat mit dem passenden Zeichen die Beobachtung der Gruppe festhalten.",
+   "Der Schüler kann mit den Zeichen der Tabelle begründet einen guten Platz für einen Drachen nennen."
+  ],
+  "vorher": [
+   {
+    "t": "Bänder zuschneiden und Stäbe mit runden Enden bereitlegen",
+    "tage": 2
+   },
+   {
+    "t": "Drei Plätze auf dem Hof festlegen, an denen der Wind unterschiedlich weht",
+    "tage": 2
+   },
+   {
+    "t": "Wind-Plakat mit drei Spalten und sechs Zeilen zeichnen, Karten und Umschläge vorbereiten",
+    "tage": 1
+   },
+   {
+    "t": "Die Zeichen auf den Karten selbst zeichnen: hängendes, wehendes und waagerecht flatterndes Band",
+    "tage": 1
+   },
+   {
+    "t": "Wetter prüfen: kein Sturm und kein Gewitter",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Zeichenkarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "wenig Wind: Band hängt",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Wind: Band weht",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "viel Wind: Band knattert",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Karten für die Gruppen",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 18,
+    "liste": [
+     {
+      "v": "hängt",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "weht",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "knattert",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Plakatbild",
+    "art": "text",
+    "text": "Spalten: Platz 1 Hausecke | Platz 2 Hofmitte | Platz 3 hinter der Turnhalle\nZeilen: Gruppe 1 bis 6\nUnter jeder Spalte ein Pfeil: Von hier kam der Wind (nach dem Gang mit den Kindern einzeichnen)."
+   }
+  ]
+ },
+ "blaetter": []
+}

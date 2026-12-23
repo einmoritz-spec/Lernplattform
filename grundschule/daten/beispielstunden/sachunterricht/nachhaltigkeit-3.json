@@ -1,0 +1,476 @@
+{
+ "thema": "sachunterricht/nachhaltigkeit",
+ "titel": "Der Kastanienkorb: Bleibt für die nächsten Kinder noch etwas übrig?",
+ "kurz": "Im Spiel mit Eierkartons erleben die Kinder, wie viel man nehmen darf, damit der Vorrat nachwachsen kann, und malen ein Zeichen für später.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Im Kastanienspiel verstehen, was Nachhaltigkeit für Menschen heute und später bedeutet",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th26-s-26",
+    "t": "verstehen, was Nachhaltigkeit bedeutet"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, wie auch später noch etwas da ist.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am eigenen Eierkarton",
+     "mass": "richtig",
+     "inhalt": "die Kastanien vor und nach dem Nachfüllen",
+     "op": "zählen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "durch Zählen mit dem Finger Mulde für Mulde",
+     "erw": "mit einer Vorhersage, ob der Karton wieder voll wird"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Vergleich der Kartons",
+     "mass": "mit eigenen Worten",
+     "inhalt": "den Unterschied zwischen vollem und leerem Korb",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen und die Wörter „voll“ und „leer“",
+     "erw": "mit einem „weil“-Satz"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in der zweiten Spielrunde",
+     "mass": "gemeinsam",
+     "inhalt": "eine Regel für das Nehmen",
+     "op": "vereinbaren"
+    },
+    "th": [
+     "sozial",
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Vorschlag einer Zahl",
+     "erw": "mit dem Grund, warum die Zahl reicht"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Beispiel von Papier oder Wasser",
+     "mass": "mit einem Zeichen",
+     "inhalt": "eine Regel für später",
+     "op": "malen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit einem vorgemachten Zeichen",
+     "erw": "mit einem eigenen Zeichen und dem Satz dazu"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Der Kastanienbaum",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Erzählen",
+     "Stummer Impuls"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Legt einen Eierkarton mit 12 Kastanien und einen Beutel in die Mitte und erzählt die Geschichte.\n„Wie viele sind da? Zählen wir zusammen.“\nZeigt die Regeln mit den Bildkarten und macht eine Runde mit drei Kindern vor, den Baum spielt die Lehrkraft.",
+    "kinder": "Zählen laut bis 12.\nSchauen beim Vormachen zu und legen mit: neben jede übrige Kastanie eine neue.\nFragen: „Darf man auch keine nehmen?“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Erzähltext"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Spielregeln"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Eierkarton mit 12 Mulden, 1 Beutel mit Kastanien, 3 Teller"
+     }
+    ],
+    "kommentar": "Der Eierkarton macht Menge und Lücken sofort sichtbar. So kann ohne Rechnen nachgefüllt werden."
+   },
+   {
+    "phase": "Spiel: Drei Runden mit dem Baum",
+    "min": 9,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Lernspiel"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Gibt jeder Gruppe Eierkarton, Beutel und Baumkarte. Jedes Kind muss in jeder Runde mindestens 1 Kastanie nehmen.\nRuft „Runde 1“, „Runde 2“, „Runde 3“. Nach jeder Runde füllt das Baumkind nach, dann wandert die Baumkarte.\nGreift nicht ein, auch wenn Kinder viel nehmen.\nIst ein Karton leer, sagt sie: „Ihr wartet und schaut, was die anderen machen.“",
+    "kinder": "Nehmen 1, 2 oder 3 Kastanien auf den eigenen Teller.\nDas Baumkind legt neben jede übrige Kastanie eine neue, bis die Mulden voll sind.\nZählen nach jeder Runde, wie viele im Karton liegen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Spielregeln"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Baumkarte"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 Eierkarton, 30 Kastanien im Beutel, 4 Teller"
+     }
+    ],
+    "kommentar": "Das Nehmen aus eigener Entscheidung zeigt, was passiert, ohne dass die Lehrkraft es vorwegnimmt.",
+    "auftrag": [
+     "9 Minuten",
+     "Nehmt 1, 2 oder 3 Kastanien und lasst den Baum nachfüllen.",
+     "In der Vierergruppe, die Baumkarte wandert",
+     "Bildkarten, Lehrkraft",
+     "Fertig nach drei Runden.",
+     "Karton anschauen",
+     "Spiel „Kastanienkorb“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zählt vor und nach jeder Runde die Kastanien im Karton."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Sagt vor dem Nachfüllen voraus, ob der Karton wieder voll wird, und begründet."
+     }
+    ]
+   },
+   {
+    "phase": "Die Kinder, die später kommen",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Blitzlicht"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Ruft: „Jetzt seid ihr die Kinder, die später kommen.“ Die Gruppen gehen mit leeren Händen zum Karton der Nachbargruppe.\n„Was findet ihr vor? Wie fühlt sich das an?“\nZählt die Kartons der Klasse an der Tafel: voll, halb, leer.",
+    "kinder": "Wechseln den Tisch und schauen.\nSagen: „Hier ist nichts mehr, ich bin traurig“, „Hier sind noch viele.“\nZeigen auf die Kartons.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "frei",
+      "name": "Kartons der Gruppen nach der dritten Runde"
+     }
+    ],
+    "kommentar": "Der Platzwechsel lässt die Kinder die Folge aus der Sicht anderer erleben."
+   },
+   {
+    "phase": "Zweiter Versuch mit Regel",
+    "min": 9,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Lernspiel",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     3,
+     1
+    ],
+    "lehrer": "Lässt jeden Karton wieder auf 12 füllen und die Teller leeren.\n„Überlegt zusammen: Wie viele darf jeder nehmen, damit der Karton voll bleibt?“\nSpielt drei Runden und fragt jede Gruppe: „Was ist eure Regel?“\nHält die Regeln fest und fragt: „Ist zwei für jeden genug klein?“",
+    "kinder": "Beraten in der Gruppe und zeigen die Zahl mit den Fingern.\nSpielen, füllen nach und schauen, ob der Karton voll bleibt.\nEntdecken: „Wenn jeder 2 nimmt, wird er leer. Die Reihe muss liegen bleiben.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Lösung für die Lehrkraft"
+     },
+     {
+      "typ": "frei",
+      "name": "Eierkartons, Kastanien"
+     }
+    ],
+    "kommentar": "Die Regel wird an der Wirkung geprüft. Auch eine bescheidene Zahl kann zu viel sein, die untere Reihe des Kartons hilft beim Sehen.",
+    "auftrag": [
+     "9 Minuten",
+     "Findet eine Regel, mit der der Karton voll bleibt.",
+     "In der Vierergruppe",
+     "Zwei Reihen im Karton, Lehrkraft",
+     "Fertig, wenn die Regel nach drei Runden noch klappt.",
+     "Gruppe zeigt den Karton",
+     "Spiel mit Regel"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Sagt eine Zahl und spielt mit ihr."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Erklärt, warum eine Reihe liegen bleiben muss."
+     }
+    ]
+   },
+   {
+    "phase": "Ein Zeichen für später",
+    "min": 6,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Zeigt ein leeres Blatt Malpapier und lässt Wasser kurz aus dem Hahn laufen.\n„Auch Papier und Wasser sollen für die Kinder nach uns reichen. Malt ein Zeichen, das uns daran erinnert.“\nMacht ein Zeichen vor: ein Wassertropfen und ein Hahn, der zu ist.",
+    "kinder": "Wählen Papier oder Wasser.\nMalen ein Zeichen und sagen dazu, was es meint.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Kind ein kleines Blatt (A6), Buntstifte"
+     }
+    ],
+    "kommentar": "Die Übertragung bleibt nah am Schulalltag. Das Zeichen verlangt keine Schrift.",
+    "auftrag": [
+     "6 Minuten",
+     "Male ein Zeichen, das an das Sparen für später erinnert.",
+     "Jedes Kind für sich",
+     "Vorgemachtes Zeichen",
+     "Fertig, wenn ein Zeichen da ist.",
+     "Nachbarkind errät es",
+     "Zeichen malen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Malt das vorgemachte Zeichen nach oder verändert es."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Erfindet ein eigenes Zeichen und sagt einen Satz dazu."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Unser Zeichen aufhängen",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Wählt mit der Klasse zwei Zeichen aus und hängt sie beim Waschbecken und am Malpapier auf.\n„Was hat uns im Spiel geholfen, dass etwas übrig blieb?“\nDaumen: „Ich lasse für andere etwas übrig.“",
+    "kinder": "Sagen: „Nicht alles nehmen“, „Absprechen.“\nZeigen mit dem Daumen und nennen einen Ort, an dem das Zeichen hängt.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Kinderzeichen, Klebeband"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Das Zeichen bleibt am Ort, an dem es wirkt. So endet die Stunde mit einem eigenen Handeln."
+   }
+  ],
+  "material": "Je Gruppe (6 Gruppen): 1 Eierkarton mit 12 Mulden, 30 Kastanien in einem Stoffbeutel, 4 Teller\nLehrkraft: 1 Eierkarton, 30 Kastanien, 3 Teller, Waschbecken\nJe Kind: 1 Blatt A6, Buntstifte, Klebeband",
+  "notizen": "Didaktischer Schwerpunkt\n– Wer nur so viel nimmt, dass etwas nachwachsen kann, lässt auch für die Späteren genug. Zahlen der 17 Ziele kommen nicht vor.\nWarum „höchstens 2“ nicht reicht\n– Mit vier Kindern bleibt der Karton nur voll, wenn zusammen höchstens 6 genommen werden. Vorher selbst einmal durchspielen.\n– Das Nachwachsen ist eine Spielregel. In der Natur braucht es viel mehr Zeit.\nDifferenzierung\n– Basis: zählen, zeigen, eine Zahl sagen.\n– Erweitert: voraussagen, begründen.\nUmgang mit Enttäuschung\n– Ein leerer Karton ist kein Fehler eines Kindes. Nie eine Gruppe oder ein Kind als „gierig“ benennen.\nSicherheit\n– Kastanien nicht in den Mund nehmen oder werfen.\nWenn die Zeit knapp wird\n– Die zweite Runde nur zweimal spielen, das Zeichen als Hausaufgabe.\nWer früher fertig ist\n– Sortiert die Kastanien zu Zweierreihen und zählt.",
+  "sachanalyse": "Was nachhaltig meint\n– Nachhaltig kann eine Entwicklung nur sein, wenn sie über viele Generationen weiterlaufen kann, ohne Natur und Gesellschaft zu schädigen [[wulfgr20 7]]\n– Gut leben sollen die Menschen heute, und die späteren sollen noch wählen können, wie sie leben [[wulfzi20 37]]\n– Kurz gesagt: Heute soll jeder bekommen, was er braucht, und später auch [[wulfzi20 35]]\n– Die Natur verträgt nicht beliebig viel und braucht Zeit, um sich zu erholen [[wulfzi20 36]]\nIm Unterricht\n– Es geht auch um Gerechtigkeit zwischen heute Lebenden und Nachkommenden [[wulfzi20 36]]\n– Interessen widersprechen sich oft, das darf zur Sprache kommen [[wulfgr20 23]]\n– Für das eigene Leben gibt es nicht nur eine richtige nachhaltige Art [[wulfgr20 18]]\n– Die Lehrkraft drängt die eigene Meinung nicht auf [[wulfgr20 27]]",
+  "lernvoraussetzungen": "Die Kinder zählen sicher bis 12 oder mit Hilfe des Fingers. Würfelspiele und das Abwechseln in der Gruppe sind bekannt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "bis 12 zählen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "in der Gruppe nacheinander handeln",
+     "kb": "selbst",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "eine Idee mit einer Zahl sagen",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Wenn jeder nur zwei nimmt, ist es immer genug."
+    },
+    {
+     "t": "Kastanien wachsen sofort nach."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Eierkarton mit sichtbaren Reihen hilft beim Zählen",
+     "art": "diff"
+    },
+    {
+     "t": "Vorhersage und Begründung für sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "„voll“, „leer“, „übrig“ beim Zeigen sprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Kartons und Beutel vorher füllen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann am eigenen Eierkarton richtig die Kastanien vor und nach dem Nachfüllen zählen.",
+   "Der Schüler kann beim Vergleich der Kartons mit eigenen Worten den Unterschied zwischen vollem und leerem Korb beschreiben.",
+   "Der Schüler kann in der zweiten Spielrunde gemeinsam eine Regel für das Nehmen vereinbaren.",
+   "Der Schüler kann am Beispiel von Papier oder Wasser mit einem Zeichen eine Regel für später malen."
+  ],
+  "vorher": [
+   {
+    "t": "180 Kastanien sammeln oder Muggelsteine besorgen, 7 Eierkartons mit 12 Mulden mitbringen",
+    "tage": 7
+   },
+   {
+    "t": "Regelkarten und Baumkarten drucken, Beutel abzählen",
+    "tage": 1
+   },
+   {
+    "t": "Das Spiel einmal allein durchspielen, mit 1, 2 und 3 Kastanien je Kind",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Spielregeln mit Bildzeichen",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Nimm 1, 2 oder 3 Kastanien.",
+      "r": "",
+      "bild": "zeichen:holen"
+     },
+     {
+      "v": "Wartet, bis der Baum gefüllt hat.",
+      "r": "",
+      "bild": "zeichen:warten"
+     },
+     {
+      "v": "Für jede Kastanie, die noch liegt, kommt eine neue dazu, bis der Karton voll ist.",
+      "r": "",
+      "bild": "zeichen:bauen"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Baumkarte",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Baum: Du legst nach.",
+      "r": "",
+      "bild": "bilder/sachunterricht/baum.svg"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Erzähltext",
+    "art": "text",
+    "text": "Im Herbst liegen unter dem Kastanienbaum viele Kastanien.\nDie Kinder von heute holen sich Kastanien zum Basteln.\nNächste Woche kommen andere Kinder. Auch sie wollen basteln.\nUnser Baum gibt nach jeder Runde neue Kastanien, aber nur, wenn noch welche da sind."
+   },
+   {
+    "id": "k4",
+    "name": "Lösung für die Lehrkraft",
+    "art": "text",
+    "text": "12 Mulden, 4 Kinder. Voll bleibt der Karton nur, wenn zusammen höchstens 6 Kastanien genommen werden. Dann liegen noch mindestens 6, und jede bekommt eine neue dazu.\nBeispiele: 1, 1, 1, 1 (8 bleiben, 4 neue, voll) oder 1, 1, 2, 2 (6 bleiben, 6 neue, voll).\n2, 2, 2, 2: erst bleiben 4, der Karton hat 8. Nimmt wieder jedes 2, ist er leer.\n3, 3, 3, 3: sofort leer."
+   },
+   {
+    "id": "k5",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Heute nehmen: ein bisschen.\nFür später: genug da.\n\nUnsere Regel: (Zeichen der Klasse)"
+   }
+  ]
+ },
+ "blaetter": []
+}

@@ -1,0 +1,492 @@
+{
+ "thema": "schulgarten/bienenfreundlich",
+ "titel": "Warum hat die Biene gelbe Beine?",
+ "kurz": "Als Fingerbienen tragen die Kinder bunten Staub von Blüte zu Blüte und erzählen mit vier Bildern, wie dabei ein Apfel entstehen kann.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Erste gartenökologische Zusammenhänge zwischen Biene, Blüte und Frucht handelnd erschließen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-sg-8",
+    "t": "erste gartenökologische Zusammenhänge verstehen und die Bedeutung von Artenvielfalt am Beispiel Wiese vs. Rasen begreifen"
+   }
+  },
+  "kinderziel": "Heute bin ich eine Biene und finde heraus, warum der Apfelbaum sie braucht.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Apfel und am Bild der Biene",
+     "mass": "mit einem eigenen Gedanken",
+     "inhalt": "",
+     "op": "vermuten",
+     "nach": "wie aus einer Blüte ein Apfel werden kann"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf Blüte oder Apfel und ein Wort",
+     "erw": "in einem ganzen Satz mit „vielleicht“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit der Fingerbiene",
+     "mass": "behutsam und der Reihe nach",
+     "inhalt": "den Weg einer Biene von Blüte zu Blüte",
+     "op": "nachspielen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "zusammen mit einem Patenkind, das die nächste Blüte zeigt",
+     "erw": "allein, und sagen an jeder Blüte, was die Biene holt und was hängen bleibt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in den Blüten nach dem Bienenflug",
+     "mass": "genau",
+     "inhalt": "den Staub von der anderen Blüte",
+     "op": "zeigen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Finger über der Blüte, ohne hineinzufassen",
+     "erw": "mit dem Satz „Der Staub kommt von … und eine Biene hat ihn gebracht.“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit den vier Bildkarten",
+     "mass": "in der richtigen Reihenfolge",
+     "inhalt": "den Weg von der Blüte zur Frucht",
+     "op": "erzählen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit einem Wort zu jeder Karte",
+     "erw": "mit ganzen Sätzen und der Frage, was ohne Insekten geschieht"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Zwei Dinge und ein Rätsel",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt einen Apfel und das große Bild mit Apfelblüte und Äpfeln in die Mitte. Wartet.\nZeigt auf die Blüte, dann auf den Apfel: „Wie wird aus dem einen das andere?“ Jedes Kind, das mag, sagt eine Vermutung.\nHängt das Bild der Biene dazu und zeigt auf das gelbe Päckchen am Bein: „Was hat sie da? Und was hat das mit dem Apfel zu tun?“\nSagt: „Heute seid ihr selbst die Bienen und findet es heraus.“",
+    "kinder": "Schauen und benennen: „ein Apfel“, „eine Blüte“, „eine Biene“.\nVermuten, zum Beispiel: „Die Blüte wird dick.“, „Die Biene macht das.“\nVermuten zum Päckchen: „Honig“, „Staub“, „Essen“.\nHören den Auftrag.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Apfel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Große Bildkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Frage und Erklärsätze"
+     }
+    ],
+    "kommentar": "Apfel und Biene passen für Schulanfänger noch nicht zusammen. Die offene Lücke dazwischen ist der Grund für das Spiel. Vermutungen bleiben unbewertet stehen."
+   },
+   {
+    "phase": "Bienenflug: Schwarm A fliegt",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Vormachen",
+     "Lernspiel"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Zeigt die zwei „Apfelbäume“: zwei Tischinseln mit je 6 Papierblüten, am einen Baum gelber, am anderen roter Staub. „Alles sind Apfelblüten. Die Farbe zeigt uns, von welchem Baum der Staub kommt.“\nMacht mit dem Pfeifenputzer am Finger den Flug vor: an einer Blüte eine Perle nehmen (Nektar), die Fingerbiene in den Staub tupfen, zum anderen Baum fliegen, dort wieder eine Perle nehmen und tupfen.\nTeilt Schwarm A (12 Kinder) und Schwarm B (12 Kinder). Je 6 Bienen aus A starten an jedem Baum.\nLässt Schwarm B mit verschränkten Händen als Obstbauern zuschauen: „Merkt euch, wohin eine Biene fliegt.“\nStoppt mit dem Summ-Zeichen (Hand hoch).",
+    "kinder": "Schwarm A steckt den Pfeifenputzer an den Zeigefinger.\nFliegt leise summend an die Startblüte, nimmt eine Perle, tupft in den Staub, fliegt zum anderen Baum und macht dort dasselbe.\nSetzt sich mit zwei Perlen wieder hin.\nSchwarm B beobachtet eine Biene und zeigt danach, wo sie war.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "2 Blütenbäume mit 12 Blüten, Perlen und Staub"
+     },
+     {
+      "typ": "frei",
+      "name": "24 Pfeifenputzer"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Auftragskarten"
+     }
+    ],
+    "kommentar": "Nur die halbe Klasse fliegt, so hat jede Biene eine eigene Startblüte und es wird nicht gedrängelt. Die Zuschauenden haben eine kleine Aufgabe.",
+    "auftrag": [
+     "4 Minuten Flug",
+     "Flieg leise, nimm eine Perle, tupf in den Staub.",
+     "Jede Biene für sich, Schwarm B schaut zu",
+     "Bildzeichen auf den Auftragskarten, Vormachen",
+     "Fertig, wenn du zwei Perlen hast.",
+     "Halte die zwei Perlen hoch.",
+     "Bienenflug von Blüte zu Blüte"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Ein Patenkind aus Schwarm B nimmt das Kind an der Hand und zeigt die zweite Blüte."
+     },
+     {
+      "n": "Erweitert",
+      "t": "An jeder Blüte leise sagen: „Ich hole Nektar. Staub bleibt hängen.“"
+     }
+    ]
+   },
+   {
+    "phase": "Blütenforscher: Was ist jetzt anders?",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Beobachten",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Schickt Schwarm B an die Blüten: „Schaut hinein, ohne anzufassen. Findet ihr eine Farbe, die vorher nicht da war?“\nLässt drei Kinder zeigen und fragt: „Wie kommt Rot in die gelbe Blüte?“\nHebt das Sieb von der 13. Blüte, die seit Beginn darunter lag: „Und hier? Warum ist sie noch ganz gelb?“\nLässt nun Schwarm B fliegen, Schwarm A schaut zu.\nKlärt das Wort: „Der Staub in der Blüte heißt Blütenstaub oder Pollen.“",
+    "kinder": "Schwarm B findet rote Spuren im gelben Staub und gelbe im roten und zeigt darauf.\nAntworten: „Die Biene hat es an den Beinen mitgebracht.“\nSehen die Blüte unter dem Sieb: „Da war keine Biene.“\nSchwarm B fliegt, dann legen alle Perlen und Pfeifenputzer in die Schale.\nSprechen nach: „Pollen“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "13. Blüte unter einem Küchensieb"
+     },
+     {
+      "typ": "frei",
+      "name": "Schale zum Einsammeln"
+     }
+    ],
+    "kommentar": "Die fremde Farbe macht sichtbar, was in echt kaum zu sehen ist. Die Blüte ohne Besuch ist der Vergleich: Ohne Besuch ändert sich nichts.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Eine Blüte mit fremder Farbe suchen und darauf zeigen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Sagen, von welchem Baum der fremde Staub kommt und wer ihn gebracht hat."
+     }
+    ]
+   },
+   {
+    "phase": "Von der Blüte zum Apfel",
+    "min": 9,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Erzählen"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Gibt jedem Paar vier kleine Bildkarten, gemischt: „Legt sie so, wie es nacheinander passiert. Dann erzählt es euch.“\nGeht herum und fragt: „Was nimmt die Biene mit? Wohin?“\nSchneidet am Ende den Apfel quer durch und zeigt die Kerne: „In der Frucht sind die Samen.“",
+    "kinder": "Legen die vier Karten in eine Reihe und sprechen abwechselnd zu jeder Karte.\nVergleichen mit dem Nachbarpaar.\nSehen den Stern aus Kernen im Apfel.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Bildkarten für die Paare"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Lösung der Reihenfolge"
+     },
+     {
+      "typ": "frei",
+      "name": "Apfel, Messer (nur Lehrkraft)"
+     }
+    ],
+    "kommentar": "Das Spiel wird in Bilder übersetzt. Erst das Erzählen zeigt, ob der Zusammenhang verstanden ist oder nur das Fliegen Spaß gemacht hat.",
+    "auftrag": [
+     "5 Minuten",
+     "Legt die Bilder in die Reihe und erzählt.",
+     "Zu zweit, abwechselnd",
+     "Nummern auf der Rückfrage: Was war zuerst?",
+     "Fertig, wenn vier Karten liegen und jedes Kind zweimal gesprochen hat.",
+     "Das Nachbarpaar schaut und hört zu.",
+     "Bildkette Blüte, Biene, Blüte, Apfel"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Vier Karten legen und zu jeder ein Wort sagen: Biene, Staub, Blüte, Apfel."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zusätzlich die Fragekarte „Ohne Bienen?“ beantworten: Was fehlt dann im Garten?"
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Warum hat die Biene gelbe Beine?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Legt die große Bildkette in die Mitte und fragt wieder: „Was hat die Biene am Bein? Wozu fliegt sie zu den Blüten?“\nErgänzt: „Die Biene holt Futter für sich und ihre Kinder. Den Pollen packt sie an die Beine. Ein bisschen davon bleibt in der nächsten Blüte.“\nFragt: „Und wenn keine Biene und kein anderes Insekt kommt?“\nDaumenprobe: „Ich kann erzählen, wie die Biene dem Apfelbaum hilft.“",
+    "kinder": "Erklären: „Pollen.“, „Sie holt Essen.“, „Dabei bleibt etwas hängen.“\nVermuten: „Dann wachsen weniger Äpfel.“\nVergleichen mit der ersten Vermutung.\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Große Bildkarten"
+     }
+    ],
+    "kommentar": "Die Titelfrage schließt den Bogen. Die Kinder hören, dass die Biene nicht für uns arbeitet, sondern Futter holt und dabei bestäubt."
+   }
+  ],
+  "material": "1 Apfel und 1 Messer für die Lehrkraft\n12 Papierblüten aus Papptellern mit je 1 Schraubdeckel in der Mitte und 1 Becher mit 5 großen Perlen (ab 1 cm)\n1 weitere Blüte mit gelbem Staub und 1 Küchensieb zum Abdecken\nStraßenkreide in Gelb und Rot, fein zerrieben (je etwa 3 Teelöffel)\n26 Pfeifenputzer (24 und 2 Ersatz), Enden umgebogen\n1 Schale zum Einsammeln, feuchte Tücher",
+  "notizen": "Didaktischer Schwerpunkt\n– Kern: Die Biene holt Futter und trägt dabei Pollen zur nächsten Blüte. Dann kann eine Frucht wachsen.\n– Artenkenntnis, Honig und Nisten bleiben heute weg.\nModell und Wirklichkeit\n– Der Kreidestaub steht für den Pollen, die Perle für den Nektar. In echt müssen beide Blüten von derselben Pflanzenart sein, darum sind im Spiel alle Apfelblüten.\n– Die Bildkarten zeigen verschiedene Blüten. Das passt: Bienen bestäuben viele Pflanzen.\nDifferenzierung\n– Basis: Patenkind im Flug, zeigen statt erklären, ein Wort je Bildkarte.\n– Erweitert: Sprechsätze beim Flug, Herkunft des Staubs, Frage „Ohne Bienen?“.\n– Alle fliegen einmal selbst.\nSicherheit\n– Staub nicht pusten und nicht ins Gesicht. Hände danach abwischen und waschen.\n– Perlen nicht in den Mund, am Ende nachzählen. Pfeifenputzer nur am eigenen Finger.\n– Echte Bienen werden heute weder gefangen noch angefasst.\nWenn die Zeit knapp wird\n– Schwarm B fliegt nur kurz nach, die Paare erzählen nur zu den großen Karten im Kreis.",
+  "sachanalyse": "Was die Biene an der Blüte holt\n– Bienen sammeln Pollen und Nektar für sich und für ihren Nachwuchs [[bfp 18]]\n– Den Nektar saugen sie mit dem Rüssel vom Blütenboden [[bfp 18]]\n– Honigbienen, Hummeln und einige Sandbienen kleben die Pollenkörner mit etwas Nektar zusammen, um sie zu tragen [[bfp 19]]\nWas dabei mit der Blüte geschieht\n– Pollenreste, die am Körper bleiben, bestäuben die nächste Blüte [[bfp 19]]\n– Obstbäume tragen nur Früchte, wenn Insekten den Pollen von Blüte zu Blüte bringen [[bfp 10]]\n– Viele Wildpflanzen können nur nach der Bestäubung Samen bilden [[bfp 10]]\n– Auch an Kürbis, Gurke und Feuerbohne wachsen Früchte erst nach der Bestäubung [[bfp 14]]",
+  "lernvoraussetzungen": "Die Kinder kennen Äpfel und haben schon Bienen an Blüten gesehen. Lesen ist nicht nötig. Sie können nach Vormachen eine kurze Handlungsfolge nachahmen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "eine Handlungsfolge aus drei Schritten nachahmen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "Farben Gelb und Rot sicher unterscheiden oder am Platz wiederfinden",
+     "kb": "sach",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "abwechselnd mit einem Partnerkind sprechen",
+     "kb": "selbst",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Bienen holen nur Honig aus der Blüte."
+    },
+    {
+     "t": "Der Apfel wächst von allein aus dem Baum."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Patenkind und Ein-Wort-Antworten für Kinder mit wenig Deutsch oder Unterstützungsbedarf",
+     "art": "diff"
+    },
+    {
+     "t": "Sprechsätze und Zusatzfrage für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Biene, Blüte, Pollen, Apfel beim Zeigen deutlich sprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Kinder mit Angst vor Insekten: Es werden nur Bilder und Fingerbienen verwendet",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können am Apfel und am Bild der Biene mit einem eigenen Gedanken vermuten, wie aus einer Blüte ein Apfel werden kann.",
+   "Die Schülerinnen und Schüler können mit der Fingerbiene behutsam und der Reihe nach den Weg einer Biene von Blüte zu Blüte nachspielen.",
+   "Die Schülerinnen und Schüler können in den Blüten nach dem Bienenflug genau den Staub von der anderen Blüte zeigen.",
+   "Die Schülerinnen und Schüler können mit den vier Bildkarten in der richtigen Reihenfolge den Weg von der Blüte zur Frucht erzählen."
+  ],
+  "vorher": [
+   {
+    "t": "Ausprobieren: Zerriebene Kreide muss am Pfeifenputzer haften und im Deckel der anderen Farbe als Spur sichtbar sein. Sonst mehr Staub nehmen oder Pulverfarbe verwenden.",
+    "tage": 5
+   },
+   {
+    "t": "13 Papierblüten basteln und 26 Pfeifenputzer an den Enden umbiegen",
+    "tage": 2
+   },
+   {
+    "t": "Bildkarten und Auftragskarten farbig drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Zwei Tischinseln als Apfelbäume aufbauen, 13. Blüte unter das Sieb stellen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Große Bildkarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Biene saugt Nektar",
+      "r": "",
+      "bild": "bilder/sachunterricht/bienen/honigbiene-lavendel.webp"
+     },
+     {
+      "v": "Pollen klebt am Bein",
+      "r": "",
+      "bild": "bilder/sachunterricht/landwirtschaft/honigbiene.webp"
+     },
+     {
+      "v": "nächste Blüte",
+      "r": "",
+      "bild": "bilder/sachunterricht/bienen/honigbiene-wolfsmilch.webp"
+     },
+     {
+      "v": "Blüte und Apfel",
+      "r": "",
+      "bild": "bilder/sachunterricht/landwirtschaft/apfel.webp"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Bildkarten für die Paare",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Biene saugt Nektar",
+      "r": "",
+      "bild": "bilder/sachunterricht/bienen/honigbiene-lavendel.webp"
+     },
+     {
+      "v": "Pollen klebt am Bein",
+      "r": "",
+      "bild": "bilder/sachunterricht/landwirtschaft/honigbiene.webp"
+     },
+     {
+      "v": "nächste Blüte",
+      "r": "",
+      "bild": "bilder/sachunterricht/bienen/honigbiene-wolfsmilch.webp"
+     },
+     {
+      "v": "Blüte und Apfel",
+      "r": "",
+      "bild": "bilder/sachunterricht/landwirtschaft/apfel.webp"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Auftragskarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "leise fliegen",
+      "r": "",
+      "bild": "zeichen:leise"
+     },
+     {
+      "v": "zuschauen",
+      "r": "",
+      "bild": "zeichen:schauen"
+     },
+     {
+      "v": "warten",
+      "r": "",
+      "bild": "zeichen:warten"
+     },
+     {
+      "v": "zu zweit erzählen",
+      "r": "",
+      "bild": "zeichen:zuzweit"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Frage und Erklärsätze",
+    "art": "text",
+    "text": "Frage zum Einstieg:\nHier ist eine Blüte vom Apfelbaum. Hier ist ein Apfel. Wie wird aus dem einen das andere?\n\nErklärung am Schluss:\nDie Biene holt in der Blüte Futter: süßen Nektar und Pollen.\nDen Pollen packt sie an ihre Hinterbeine.\nEin bisschen Pollen bleibt in der nächsten Blüte hängen.\nDann kann dort eine Frucht wachsen."
+   },
+   {
+    "id": "k5",
+    "name": "Lösung der Reihenfolge",
+    "art": "text",
+    "text": "1 Biene saugt Nektar\n2 Pollen klebt am Bein\n3 Die Biene fliegt zur nächsten Blüte\n4 Aus der Blüte wird ein Apfel\n\nErweitert, Fragekarte „Ohne Bienen?“: Ohne Bienen und andere Insekten gäbe es weniger Obst und Gemüse."
+   }
+  ]
+ },
+ "blaetter": []
+}

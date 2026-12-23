@@ -1,0 +1,540 @@
+{
+ "thema": "werken/holz-baum-brett",
+ "titel": "Über Kreuz geleimt: Wir machen unser eigenes Sperrholz",
+ "kurz": "Die Kinder messen, wie sich Furnierproben biegen, leimen eigenes Sperrholz und unterscheiden Vollholz, Sperrholz und Spanplatte.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Den Aufbau von Sperrholz erkunden und ihn von Vollholz und Spanplatte unterscheiden",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-we-8",
+    "t": "die Eigenschaften von Vollholz (Hart-/Weichholz) und dem Holzwerkstoff Sperrholz kennenlernen und unterscheiden"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, warum Sperrholz über Kreuz geleimt ist, und baue selbst welches.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an vier Probestreifen mit Gewicht und Lineal",
+     "mass": "auf den Millimeter genau",
+     "inhalt": "die Durchbiegung",
+     "op": "messen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "daw": "erkunden",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Ablesen der Höhe, die Rechnung gemeinsam",
+     "erw": "mit eigener Rechnung und einer zweiten Messung zur Kontrolle"
+    },
+    "quelle": {
+     "id": "th26-we-8",
+     "t": "durch Messen mit dem Stahlmaßstab,"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an den eigenen Messwerten",
+     "mass": "mit den Wörtern Faser und Schicht",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum gekreuzte Schichten eine Platte fester machen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "daw": "erkunden",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „B quer biegt sich weniger, weil …“",
+     "erw": "mit einem Vorschlag, was fünf Schichten ändern"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Furnierstücken, Holzleim und Spachtel",
+     "mass": "sparsam und mit richtig gedrehter Mitte",
+     "inhalt": "ein dreilagiges Sperrholz",
+     "op": "leimen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "daw": "ausfuehren",
+    "diff": {
+     "an": true,
+     "basis": "mit aufgemalten Faserpfeilen auf den Furnierstücken",
+     "erw": "mit einer selbst geplanten Probe aus fünf Schichten"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an Kante und Oberfläche von drei Proben",
+     "mass": "sicher",
+     "inhalt": "Vollholz, Sperrholz und Spanplatte",
+     "op": "unterscheiden"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "daw": "erkunden",
+    "diff": {
+     "an": true,
+     "basis": "mit den drei beschrifteten Vergleichsstücken daneben",
+     "erw": "mit einem passenden Verwendungsvorschlag für jeden Werkstoff"
+    },
+    "quelle": {
+     "id": "th26-we-8",
+     "t": "die Eigenschaften von Vollholz (Hart-/Weichholz) und dem Holzwerkstoff Sperrholz kennenlernen und unterscheiden (BO)."
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Ein Blatt, zwei Richtungen",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Brainstorming"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Zeigt ein Furnierblatt und legt eine Sperrholzplatte daneben. Setzt eine Schutzbrille auf, biegt das Furnier langsam quer zu den Fasern und dann längs, bis es reißt.\nFragt: „Wo ist es gerissen? Wohin laufen die Linien im Holz?“\nStellt die Frage: „Wie macht man aus dünnen, leicht reißenden Blättern eine feste Platte?“\nSammelt Ideen an der Tafel.",
+    "kinder": "Beschreiben: „Es reißt entlang der Linien.“\nSchlagen vor: „Zwei übereinander“, „dicker machen“, „quer legen“, „leimen“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Furnierblatt, Sperrholzplatte, Schutzbrille"
+     }
+    ],
+    "kommentar": "Der Riss entlang der Fasern ist der Ausgangspunkt. Die Ideen der Kinder sind die Vermutungen, die gleich geprüft werden."
+   },
+   {
+    "phase": "Die Kante verrät es",
+    "min": 12,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Beobachten",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Gibt je Paar ein Stück Sperrholz und eine Lupe: „Zählt die Schichten. Wohin laufen die Fasern in jeder Schicht?“\nLässt das Paar mit dem Nachbarpaar vergleichen.\nZeichnet die Antwort an die Tafel und führt „Furnier“ und „Sperrholz“ ein.",
+    "kinder": "Zählen drei oder fünf Schichten.\nBeschreiben: „In der Mitte sieht man Punkte, außen Striche.“\nErkennen, dass die Schichten sich abwechseln.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Paar Sperrholzstück und Lupe"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tafelbild Sperrholz"
+     }
+    ],
+    "kommentar": "An der Kante sieht man das Hirnholz als Punkte. Das verrät die gedrehte Lage, ohne sie zu zerlegen."
+   },
+   {
+    "phase": "Vermuten und messen",
+    "min": 24,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch",
+     "Mathekonferenz"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Zeigt den Aufbau: zwei Bücher mit 15 cm Abstand, Streifen als Brücke, Lineal senkrecht dahinter, 200-g-Gewicht in die Mitte.\nLässt erst vermuten, dann messen.\nGeht herum: „Ist der Abstand bei allen Streifen gleich? Lest ihr an derselben Kante ab?“\nSammelt die Werte von B quer und A quer an der Tafel.",
+    "kinder": "Verteilen die Ämter: legen, ablesen, schreiben, Gewicht reichen.\nLesen die Höhe ohne und mit Gewicht ab und ziehen ab.\nVergleichen die vier Werte und begründen den Unterschied.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Forscherblatt Sperrholz"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe 4 Probestreifen, 2 gleich hohe Bücher, Lineal, 200-g-Gewicht, Schutzbrillen"
+     }
+    ],
+    "kommentar": "Alle vier Streifen sind gleich breit, lang und dick, nur die Faserrichtung ist verschieden. So lässt sich der Unterschied eindeutig zuordnen.",
+    "auftrag": [
+     "18 Minuten",
+     "Messt, wie weit sich jeder Streifen durchbiegt.",
+     "In Vierergruppen mit Ämtern",
+     "Forscherblatt, Vormachen",
+     "Fertig, wenn vier Zeilen ausgefüllt sind.",
+     "Zwei Gruppen vergleichen ihre Werte.",
+     "Biegeprobe"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Höhe ablesen und eintragen, das Abziehen rechnet die Gruppe gemeinsam."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Die Differenz selbst rechnen, B quer zweimal messen und sagen, ob die Werte passen."
+     }
+    ]
+   },
+   {
+    "phase": "Selbst leimen: alle gleich oder über Kreuz",
+    "min": 24,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Vormachen",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Macht vor: dünn Leim bis zum Rand auftragen, Stück auflegen, Faserrichtung prüfen, noch eine Schicht. Päckchen A: alle gleich. Päckchen B: Mitte quer.\nSagt: „Nur eine dünne Schicht Leim. Viel Leim macht das Holz wellig.“\nStapelt die Päckchen mit Backpapier dazwischen, legt oben und unten ein Brett an und spannt mit Zwingen.",
+    "kinder": "Legen jedes Stück erst trocken in die richtige Richtung.\nEin Kind hält, das andere leimt, beim zweiten Päckchen wird gewechselt.\nSchreiben A oder B und die Namen auf und bringen die Päckchen zum Pressplatz.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Paar 6 Furnierstücke 10 × 10 cm, Holzleim, Spachtel, Backpapier; Bretter und Zwingen"
+     }
+    ],
+    "kommentar": "Erst trocken legen, dann leimen: So bleibt Zeit, die Richtung zu prüfen. Das eigene Sperrholz wird morgen mit dem Messen verglichen.",
+    "auftrag": [
+     "18 Minuten",
+     "Leimt Päckchen A und Päckchen B.",
+     "Zu zweit, abwechselnd halten und leimen",
+     "Faserpfeile, Musterpäckchen",
+     "Fertig, wenn beide Päckchen beschriftet unter Druck liegen.",
+     "Partnerpaar prüft die Richtung vor dem Pressen.",
+     "Sperrholz leimen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Auf den Furnierstücken sind die Faserrichtungen mit Bleistiftpfeilen vorgemalt, die Pfeile liegen bei A gleich, bei B in der Mitte quer."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zusätzlich eine Probe mit fünf Schichten planen: erst auf dem Blattrand die Richtungen zeichnen, begründen, warum oben und unten gleich laufen, dann leimen."
+     }
+    ]
+   },
+   {
+    "phase": "Holz, Sperrholz, Spanplatte sortieren",
+    "min": 12,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Legt je Tisch die drei Vergleichsstücke mit Nummern 1 bis 3 aus.\nSagt: „Schaut auf die Kante. Wozu passt jedes Material? Regal, Spielzeug zum Aussägen, Möbelplatte?“",
+    "kinder": "Betrachten die Kanten, ordnen die Wörter in die Tabelle und zeichnen die Fasern in die drei Schichten.\nVergleichen im Paar und nennen eine Verwendung.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Forscherblatt Sperrholz"
+     },
+     {
+      "typ": "frei",
+      "name": "je Tisch 3 nummerierte Stücke: Vollholz, Sperrholz, Spanplatte"
+     }
+    ],
+    "kommentar": "Das Sortieren überträgt das Kantenmerkmal auf drei Werkstoffe."
+   },
+   {
+    "phase": "Reflexion: Warum über Kreuz?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Exit-Ticket"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Zeigt ein zerrissenes Blatt Furnier und eine Sperrholzplatte.\nFragt: „Was passiert, wenn man nur gleich liegende Schichten leimt?“\nLässt je Kind einen Satz auf einen Zettel schreiben: „Sperrholz ist fest, weil …“\nSagt: „Morgen nehmen wir eure Päckchen aus der Presse und biegen sie.“",
+    "kinder": "Antworten: „Dann reißt es immer noch entlang der Linien.“\nSchreiben ihren Satz und legen den Zettel ab.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Furnier, Sperrholzplatte, Zettel"
+     }
+    ],
+    "kommentar": "Der Satz zeigt, wer die Ursache mit den Richtungen verbindet. Die Päckchen liefern morgen die Probe."
+   }
+  ],
+  "material": "Je Gruppe (6): 4 Probestreifen 5 × 20 cm (A längs, A quer, B längs, B quer), 2 gleich hohe Bücher, Lineal, 200-g-Gewicht, 4 Schutzbrillen, Bleistift\nJe Paar: 6 Furnierstücke 10 × 10 cm (Erweitert 11), Holzleim, Spachtel, Backpapier, Lupe, Sperrholzstück\nJe Tisch: nummerierte Stücke 1 Spanplatte, 2 Vollholz, 3 Sperrholz\nLehrkraft: Furnierblätter, Sperrholzplatte, Schutzbrille, Bretter und Schraubzwingen, Zettel",
+  "notizen": "Didaktischer Schwerpunkt\n– Kern: Über Kreuz liegende Schichten nehmen dem Holz seine schwache Richtung.\n– Längs zur Faser sind A und B ähnlich fest, A kann sogar etwas steifer sein. Entscheidend ist der Vergleich quer. Das offen ansprechen.\n– Bei fünf Schichten sind oben und unten gleich. Darum bleibt die Platte eher gerade.\nDifferenzierung\n– Basis: Faserpfeile auf den Stücken, Rechnung in der Gruppe.\n– Erweitert: Differenz selbst rechnen, zweite Messung, Fünf-Schichten-Probe.\n– Alle messen und leimen selbst.\nSicherheit\n– Furnier splittert: Beim Biegen bis zum Bruch Schutzbrille, nur langsam und vom Gesicht weg.\n– Zwingen setzt die Lehrkraft fest. Leim von der Haut sofort abwaschen.\nWenn die Zeit knapp wird\n– Sortieren als Hausaufgabe, die Reflexion bleibt.\nPlan B\n– Zeigt sich kaum ein Unterschied, ein zweites Gewicht auflegen oder die Spannweite auf 17 cm vergrößern.",
+  "sachanalyse": "Sperrholz\n– Furniersperrholz besteht aus mehreren Schichten Schälfurnier, jede um 90° zur nächsten gedreht [[urwfho]]\n– Eine Schälfurnierschicht ist etwa 3 mm dick [[urwfho]]\n– Für den Werkunterricht zählen vor allem Schnittholz und Furniersperrholz [[urwfho]]\nAndere Holzwerkstoffe\n– Spanplatten bestehen aus kleinen, ungerichteten Spänen, OSB aus langen, ausgerichteten [[urwfho]]\n– Faserplatten wie MDF und HDF werden aus einzelnen Fasern hergestellt [[urwfho]]\n– Vollholz ist das aus dem Stamm gesägte Holz [[urwfho]]\n– Reste wie Rinde, Späne und Sägemehl landen zum Beispiel in Spanplatten [[wb 39]]\nSicherheit und Werkstoff\n– OSB eignet sich im Unterricht weniger, weil die Schnittkanten rau sind und Splitter drohen [[urwfho]]\n– Nässe lässt Holz quellen, Trocknen lässt es schrumpfen [[wb 20]]",
+  "lernvoraussetzungen": "Die Kinder haben Holz angefasst und kennen Leim. Sie können mit dem Lineal in mm messen oder lernen es hier kurz. Faserrichtung ist für viele neu.",
+  "lv": {
+   "vw": [
+    {
+     "t": "in Millimetern messen und abziehen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "in Ämtern zusammenarbeiten",
+     "kb": "selbst",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "eine Vermutung begründen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Dickeres Holz ist immer fester, egal wie die Fasern liegen."
+    },
+    {
+     "t": "Schwierigkeit: Die Faserrichtung wird beim Leimen verdreht."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Faserpfeile und gemeinsames Rechnen für unsichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Fünf-Schichten-Probe und Doppelmessung für sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter Faser, Schicht, Furnier sammeln",
+     "art": "sprache"
+    },
+    {
+     "t": "Probestreifen am Vortag leimen und trocknen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können an vier Probestreifen mit Gewicht und Lineal auf den Millimeter genau die Durchbiegung messen.",
+   "Die Schülerinnen und Schüler können an den eigenen Messwerten mit den Wörtern Faser und Schicht erklären, warum gekreuzte Schichten eine Platte fester machen.",
+   "Die Schülerinnen und Schüler können mit Furnierstücken, Holzleim und Spachtel sparsam und mit richtig gedrehter Mitte ein dreilagiges Sperrholz leimen.",
+   "Die Schülerinnen und Schüler können an Kante und Oberfläche von drei Proben sicher Vollholz, Sperrholz und Spanplatte unterscheiden."
+  ],
+  "vorher": [
+   {
+    "t": "Probestreifen aus 3 Lagen Furnier (etwa 0,6 mm je Lage) leimen: A alle gleich, B Mitte quer. Unter Gewicht trocknen, dann längs und quer zur Außenfaser zuschneiden.",
+    "tage": 4
+   },
+   {
+    "t": "Messung selbst ausprobieren: A quer muss sich mit 200 g deutlich (mindestens 3 mm) weiter biegen als B quer. Sonst schwerer belasten.",
+    "tage": 2
+   },
+   {
+    "t": "Furnierstücke zuschneiden, für die Basis Faserpfeile aufmalen",
+    "tage": 1
+   },
+   {
+    "t": "Pressplatz mit Brettern und Zwingen einrichten",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k2",
+    "name": "Tafelbild Sperrholz",
+    "art": "text",
+    "text": "Sperrholz\nSchicht 1: Fasern ↔\nSchicht 2: Fasern ↕\nSchicht 3: Fasern ↔\nJede Schicht ist um 90° gedreht."
+   }
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Forscherblatt Sperrholz",
+   "s": {
+    "titel": "Über Kreuz oder alle gleich?",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "typ": "text",
+     "text": "**A**: alle Schichten gleich. **B**: die mittlere Schicht quer. **längs**: Die Fasern außen laufen von Buch zu Buch. **quer**: Sie laufen von dir weg."
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Vermute: Welcher Streifen biegt sich am weitesten durch? Begründe.",
+     "loesung": "Vermutung frei. Gemessen biegt sich meist A quer am weitesten.",
+     "z": 1
+    },
+    {
+     "typ": "bild",
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20500%20182%22%20width%3D%22500%22%20height%3D%22182%22%20font-family%3D%22Arial%22%3E%3Crect%20x%3D%2240%22%20y%3D%2290%22%20width%3D%22110%22%20height%3D%2280%22%20fill%3D%22%23cfd8e3%22%20stroke%3D%22%23333%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22350%22%20y%3D%2290%22%20width%3D%22110%22%20height%3D%2280%22%20fill%3D%22%23cfd8e3%22%20stroke%3D%22%23333%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M95%2084%20H405%20V92%20H95%20Z%22%20fill%3D%22%23f3d9a4%22%20stroke%3D%22%23333%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22225%22%20y%3D%2252%22%20width%3D%2250%22%20height%3D%2232%22%20fill%3D%22%23666%22/%3E%3Cpath%20d%3D%22M150%20150%20H350%22%20stroke%3D%22%23c0392b%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M150%20150%20l10%20-6%20v12%20z%20M350%20150%20l-10%20-6%20v12%20z%22%20fill%3D%22%23c0392b%22/%3E%3Ctext%20x%3D%2295%22%20y%3D%22135%22%20font-size%3D%2220%22%20text-anchor%3D%22middle%22%3EBuch%3C/text%3E%3Ctext%20x%3D%22405%22%20y%3D%22135%22%20font-size%3D%2220%22%20text-anchor%3D%22middle%22%3EBuch%3C/text%3E%3Ctext%20x%3D%22250%22%20y%3D%2242%22%20font-size%3D%2220%22%20text-anchor%3D%22middle%22%3E200%20g%3C/text%3E%3Ctext%20x%3D%22160%22%20y%3D%2275%22%20font-size%3D%2220%22%20text-anchor%3D%22middle%22%3EStreifen%3C/text%3E%3Ctext%20x%3D%22250%22%20y%3D%22172%22%20font-size%3D%2220%22%20text-anchor%3D%22middle%22%3E15%20cm%3C/text%3E%3C/svg%3E",
+     "ratio": 0.364,
+     "breite": 80,
+     "unter": "So wird gemessen. Lies die Höhe in der Mitte des Streifens ab."
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Streifen",
+       "ohne Gewicht (mm)",
+       "mit Gewicht (mm)",
+       "Durchbiegung (mm)"
+      ],
+      [
+       "A längs",
+       "",
+       "",
+       ""
+      ],
+      [
+       "A quer",
+       "",
+       "",
+       ""
+      ],
+      [
+       "B längs",
+       "",
+       "",
+       ""
+      ],
+      [
+       "B quer",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 5,
+     "sp": 4,
+     "kopf": true,
+     "zh": 9
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Vergleiche A quer und B quer. Erkläre den Unterschied.",
+     "loesung": "B quer biegt sich weniger. In der Mitte liegen die Fasern längs und halten dagegen. Bei A laufen alle Fasern in die gleiche Richtung, dort reißt das Holz leicht.",
+     "z": 2
+    },
+    {
+     "typ": "umbruch"
+    },
+    {
+     "typ": "bild",
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20500%20235%22%20width%3D%22500%22%20height%3D%22235%22%20font-family%3D%22Arial%22%3E%3Cpolygon%20points%3D%2290%2C10%20390%2C10%20330%2C65%2030%2C65%22%20fill%3D%22%23f3d9a4%22%20stroke%3D%22%23333%22%20stroke-width%3D%222%22/%3E%3Cpolygon%20points%3D%2290%2C90%20390%2C90%20330%2C145%2030%2C145%22%20fill%3D%22%23f3d9a4%22%20stroke%3D%22%23333%22%20stroke-width%3D%222%22/%3E%3Cpolygon%20points%3D%2290%2C170%20390%2C170%20330%2C225%2030%2C225%22%20fill%3D%22%23f3d9a4%22%20stroke%3D%22%23333%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22420%22%20y%3D%2245%22%20font-size%3D%2222%22%3Eoben%3C/text%3E%3Ctext%20x%3D%22420%22%20y%3D%22125%22%20font-size%3D%2222%22%3EMitte%3C/text%3E%3Ctext%20x%3D%22420%22%20y%3D%22205%22%20font-size%3D%2222%22%3Eunten%3C/text%3E%3C/svg%3E",
+     "ratio": 0.47,
+     "breite": 62
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Das ist Sperrholz. Zeichne in jede Schicht die Faserrichtung ein.",
+     "loesung": "Oben und unten laufen die Striche gleich, in der Mitte quer dazu (um 90° gedreht).",
+     "z": 0
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Ordne die Wörter in die erste Spalte: Sperrholz, Spanplatte, Vollholz.",
+     "loesung": "Von oben: Spanplatte, Vollholz, Sperrholz.",
+     "z": 0
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Werkstoff",
+       "So sieht die Kante aus",
+       "Daraus wird er gemacht"
+      ],
+      [
+       "[Spanplatte]",
+       "viele kleine Stücke",
+       "Späne und Leim"
+      ],
+      [
+       "[Vollholz]",
+       "durchgehend, mit Jahresringen",
+       "aus dem Stamm gesägt"
+      ],
+      [
+       "[Sperrholz]",
+       "mehrere Schichten",
+       "dünne Holzblätter, über Kreuz"
+      ]
+     ],
+     "zl": 4,
+     "sp": 3,
+     "kopf": true,
+     "zh": 9
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Du baust ein Regalbrett. Welchen Werkstoff nimmst du? Begründe.",
+     "loesung": "Zum Beispiel Sperrholz, weil es keine so schwache Richtung hat. Auch Vollholz geht, wenn die Fasern längs laufen.",
+     "z": 2
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Für Schnelle: Plane Sperrholz aus 5 Schichten. Zeichne für jede Schicht die Faserrichtung.",
+     "niveau": 3,
+     "loesung": "längs, quer, längs, quer, längs. Oben und unten laufen gleich.",
+     "z": 4
+    }
+   ]
+  }
+ ]
+}

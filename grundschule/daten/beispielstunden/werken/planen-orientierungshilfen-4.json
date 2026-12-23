@@ -1,0 +1,692 @@
+{
+ "thema": "werken/planen-orientierungshilfen",
+ "titel": "Baut es, ohne uns zu fragen! Der Plan-Tausch der Büros",
+ "kurz": "Kleine Büros entwickeln eine Buchstütze, schreiben eine Planmappe und prüfen am stummen Nachbau eines anderen Büros, ob sie genügt.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Übung",
+ "plan": {
+  "grobziel": "Eine Planung mit Skizze, Stückliste und Arbeitsschritten so anfertigen, dass andere danach fertigen können",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th26-we-8",
+    "t": "einen Arbeitsablauf weitgehend selbstständig planen"
+   }
+  },
+  "kinderziel": "Heute schreibe ich einen Plan, nach dem andere ohne Fragen bauen können.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "für die selbst entwickelte Buchstütze",
+     "mass": "mit Maßen in Millimetern",
+     "inhalt": "eine Skizze, eine Stückliste und die Arbeitsschritte",
+     "op": "anfertigen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "daw": "planen",
+    "diff": {
+     "an": true,
+     "basis": "mit vorgedrucktem Raster und Modell aus zwei Teilen",
+     "erw": "mit Vorder- und Seitenansicht und Werkzeug je Schritt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach der Planmappe eines anderen Büros",
+     "mass": "ohne Rückfrage",
+     "inhalt": "die Buchstütze",
+     "op": "nachbauen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "II",
+    "daw": "ausfuehren",
+    "diff": {
+     "an": true,
+     "basis": "mit Leserolle und Zeigen auf der Skizze",
+     "erw": "mit Kontrolle jedes Maßes nach dem Schneiden"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Vergleich von Muster und Nachbau",
+     "mass": "an nachgemessenen Maßen",
+     "inhalt": "die Ursache eines Unterschieds dem Plan oder der Ausführung",
+     "op": "zuordnen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "III",
+    "daw": "erkundenT",
+    "diff": {
+     "an": true,
+     "basis": "an einem Maß",
+     "erw": "an mehreren Stellen nach Plan und Ausführung getrennt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach den Fragezeichen des Nachbaubüros",
+     "mass": "eindeutig",
+     "inhalt": "die eigene Planmappe",
+     "op": "überarbeiten"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "III",
+    "daw": "praesentierenT",
+    "diff": {
+     "an": true,
+     "basis": "mit einer ergänzten Angabe",
+     "erw": "mit allen offenen Stellen und dem Vermerk Version 2"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Ein Satz, zwei Stützen",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Stellt zwei völlig verschiedene Stützen auf den Tisch, beide nach dem Satz an der Tafel gebaut: „Macht ein Teil, das ein Buch hält.“\nWartet. Fragt: „Beide haben den Auftrag erfüllt. Was hat im Satz gefehlt?“\nSagt: „Heute schreibt ihr einen Plan, nach dem ein fremdes Team dasselbe baut.“",
+    "kinder": "Vergleichen die Stützen.\nNennen: Größe, Form, Material, Teile, Reihenfolge.\nErkennen am Beispiel: Ein Satz reicht nicht.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "2 verschiedene Buchstützen, 1 Buch"
+     }
+    ],
+    "kommentar": "Das Staunen über zwei Lösungen zeigt, wozu genaue Angaben da sind."
+   },
+   {
+    "phase": "Büros entwickeln ihre Stütze",
+    "min": 18,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Lernwerkstatt",
+     "Versuch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Bildet acht Büros zu dritt und gibt jedem Probestreifen und zwei Bogen Wellpappe.\nLässt am Buch testen: 30 Sekunden stehen.\nHilft, wenn die Stütze kippt: „Wo drückt das Buch? Was passiert, wenn der Fuß hinten länger ist?“\nSagt nach 14 Minuten: „Muster in die Kiste, Deckel zu.“",
+    "kinder": "Probieren Schlitze, Falze und Stecken.\nTesten mit dem Buch.\nVerstecken das Muster in einer Kiste mit Büroschild.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Büro Wellpappe, Probestreifen, Schere, Lineal, Kiste, 1 Buch"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Büroschilder"
+     }
+    ],
+    "kommentar": "Erst bauen, dann schreiben: Wer selbst probiert hat, weiß, welche Angabe entscheidend ist.",
+    "auftrag": [
+     "18 Minuten",
+     "Entwickelt eine Stütze, die ein Buch hält.",
+     "Büro zu dritt",
+     "Probestreifen, Buch zum Testen",
+     "Fertig, wenn das Buch 30 Sekunden steht und das Muster versteckt ist.",
+     "Buchtest",
+     "Muster"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Stütze aus zwei Teilen: Grundplatte und Rückwand mit Schlitzen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Freie Lösung mit drei oder vier Teilen, etwa mit Vorderkante gegen das Rutschen."
+     }
+    ]
+   },
+   {
+    "phase": "Planmappe schreiben",
+    "min": 18,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Schreiben"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Teilt die Planmappen aus und erinnert: „Ihr dürft beim Nachbauen nichts sagen. Was der Plan nicht sagt, weiß niemand.“\nFragt Büros: „Wo genau liegt der Schlitz? Wie weit vom Rand?“\nErlaubt, das Muster noch einmal heimlich anzusehen.",
+    "kinder": "Teilen sich Skizze, Stückliste und Schritte und prüfen gegenseitig.\nMessen am Muster nach und tragen in mm ein.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Lineale, Bleistifte"
+     }
+    ],
+    "kommentar": "Die Aufteilung in drei Unterlagen übt, was Skizze, Stückliste und Ablaufplan jeweils leisten.",
+    "auftrag": [
+     "18 Minuten",
+     "Schreibt Skizze, Stückliste und Schritte so, dass ein fremdes Büro bauen kann.",
+     "Büro zu dritt, jedes Kind übernimmt eine Unterlage",
+     "Planmappe mit Raster",
+     "Fertig, wenn alle Maße in der Skizze stehen und die Schritte nummeriert sind.",
+     "Gegenlesen im Büro",
+     "Planmappe"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Raster und Tabellen mit zwei Teilen ausfüllen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zwei Ansichten zeichnen und jedem Schritt das Werkzeug zuordnen."
+     }
+    ]
+   },
+   {
+    "phase": "Tausch: Stumm nachbauen",
+    "min": 20,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Gruppentausch",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Tauscht die Planmappen zwischen je zwei Büros, die Muster bleiben versteckt.\nRegel: „Niemand fragt das andere Büro. Wo etwas unklar ist, setzt ihr ein Fragezeichen in die Mappe und entscheidet selbst.“\nBeobachtet, ohne zu helfen.",
+    "kinder": "Lesen, messen, schneiden und stecken nach dem Plan. Rollen wechseln nach jedem Schritt: Vorlesen, Anreißen, Schneiden.\nNotieren Fragezeichen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Büro 1 Bogen neue Wellpappe, Schere, Lineal"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Ohne Rückfrage wird jede Lücke im Plan sichtbar.",
+    "auftrag": [
+     "20 Minuten",
+     "Baut die Stütze nach dem fremden Plan.",
+     "Büro zu dritt, ohne Gespräch mit dem Planbüro",
+     "Nur die Planmappe",
+     "Fertig, wenn die Stütze steht oder die Zeit um ist.",
+     "Fragezeichen auf der Mappe",
+     "Nachbau"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Ein Kind zeigt beim Vorlesen mit dem Finger auf die passende Stelle der Skizze."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Nach jedem Schnitt das Maß nachmessen und Abweichung notieren."
+     }
+    ]
+   },
+   {
+    "phase": "Aufdecken: Plan oder Ausführung?",
+    "min": 10,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Partnerkontrolle",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Lässt Muster und Nachbau nebeneinanderlegen.\nFragt: „Wo sind sie verschieden? Messt nach.“\nStellt die Leitfrage: „War der Plan unklar oder wurde er anders ausgeführt?“",
+    "kinder": "Messen Muster und Nachbau.\nStreiten fair: „Du hast 40 mm geschrieben, es sind 45.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Muster, Nachbauten, Lineale"
+     }
+    ],
+    "kommentar": "Die Trennung von Plan und Ausführung verhindert Schuldzuweisungen und führt zur richtigen Stelle."
+   },
+   {
+    "phase": "Version 2",
+    "min": 8,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Selbstkontrolle"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Gibt jedem Büro die eigene Mappe zurück.\nSagt: „Verbessert nur die Stellen mit Fragezeichen und schreibt Version 2 darüber.“",
+    "kinder": "Ergänzen Maße oder Schritte und schreiben „Version 2“.\nSchreiben die Antwort zur Leitfrage.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Die Verbesserung am eigenen Text macht aus der Panne einen Lerngewinn.",
+    "auftrag": [
+     "8 Minuten",
+     "Verbessert eure Planmappe.",
+     "Büro zu dritt",
+     "Fragezeichen des Nachbaubüros",
+     "Fertig, wenn jedes Fragezeichen beantwortet ist.",
+     "Ein Kind liest die Änderung vor",
+     "Version 2"
+    ]
+   },
+   {
+    "phase": "Reflexion: Gut genug für Fremde?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Exit-Ticket"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Zeigt eine der Stützen vom Anfang: „Wie müsste der Satz dazu lauten?“\nLässt jedes Kind auf einen Zettel schreiben: „Ohne diese Angabe geht es nicht: …“",
+    "kinder": "Formulieren genaue Sätze.\nSchreiben ein Beispiel wie „das Maß vom Rand bis zum Schlitz“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Zettel"
+     }
+    ],
+    "kommentar": "Die Exit-Zettel zeigen, welche Angaben jedes Kind für unverzichtbar hält."
+   }
+  ],
+  "material": "Je Büro (8 Büros zu dritt): 3 Bogen Wellpappe A3 (dünn, mit der Schere schneidbar), Probestreifen, 3 Scheren, 3 Lineale, Bleistifte, 1 Buch (etwa A5, höchstens 300 g), 1 Kiste oder Karton zum Verstecken\nLehrkraft: 2 verschiedene Muster-Stützen, 1 Ersatzbogen je Büro\nJe Büro: eine Planmappe (2 Seiten)",
+  "notizen": "Didaktischer Schwerpunkt\n– Ein Plan ist gut, wenn ein fremdes Team danach bauen kann. Prüfstein sind Fragezeichen und Maße, nicht die Schönheit.\n– Stückliste nennt Teile, der Ablaufplan Schritte. Diese Trennung am Fehler besprechen.\nDifferenzierung\n– Basis: zwei Teile, Raster, Zeigen beim Vorlesen.\n– Erweitert: zwei Ansichten, Werkzeug je Schritt, Maße nachprüfen.\n– Alle bauen und verbessern.\nFrühe Büros\n– Nach dem Nachbau eine dritte Ansicht oder eine zweite Lösung skizzieren.\nSicherheit\n– Nur Scheren, kein Cutter. Schlitze mit zwei Schnitten von der Kante aus, die Haltehand hinter der Schneide.\nWenn die Zeit knapp wird\n– Version 2 nur mündlich beschreiben und das wichtigste Maß ergänzen.",
+  "sachanalyse": "Planungsunterlagen\n– Die Stückliste führt Anzahl, Material, Benennung und Maße auf, der Arbeitsablaufplan die Schritte mit Arbeitsmitteln [[swk 22]]\n– In Klasse 4 planen Kinder die Arbeitsschritte, fertigen eine technische Skizze und eine Stückliste an und richten den Arbeitsplatz ein [[swk 27]]\n– Planen heißt auch, Schritte sachlogisch festzulegen und Werkzeuge zuzuordnen [[lpwe26 14]]\n– Skizzen, Pläne und Stücklisten dienen beim Arbeiten zum Nachsehen und zur Selbstkontrolle [[lpwe26 14]]\nStolperstellen\n– Stückliste und Ablaufplan werden leicht verwechselt [[swk 22]]\n– Sorgfältiges Arbeiten nach Plan und das Testen nach Kriterien gehören zur Fertigung [[swk 37]]",
+  "lernvoraussetzungen": "Die Kinder haben Skizzen, Stücklisten und Ablaufpläne gelesen, messen in Millimetern und arbeiten in Gruppen mit Schere und Lineal.",
+  "lv": {
+   "vw": [
+    {
+     "t": "in Millimetern messen und anreißen",
+     "kb": "methode",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "eine vorgegebene Skizze mit Maßen lesen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "Rückmeldung annehmen, ohne sich zu verteidigen",
+     "kb": "selbst",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Wenn ich weiß, was ich meine, verstehen es die anderen auch."
+    },
+    {
+     "t": "Ein abweichender Nachbau liegt immer am nachbauenden Team."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Basisbüros mit zwei Teilen und Raster",
+     "art": "diff"
+    },
+    {
+     "t": "Zusatzansicht und Werkzeugspalte für starke Büros",
+     "art": "diff"
+    },
+    {
+     "t": "Skizze, Stückliste, Ablaufplan, Maß, Schlitz an der Tafel",
+     "art": "sprache"
+    },
+    {
+     "t": "Büros und Tauschpaare vorher festlegen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können für die selbst entwickelte Buchstütze mit Maßen in Millimetern eine Skizze, eine Stückliste und die Arbeitsschritte anfertigen.",
+   "Die Schülerinnen und Schüler können nach der Planmappe eines anderen Büros ohne Rückfrage die Buchstütze nachbauen.",
+   "Die Schülerinnen und Schüler können beim Vergleich von Muster und Nachbau an nachgemessenen Maßen die Ursache eines Unterschieds dem Plan oder der Ausführung zuordnen.",
+   "Die Schülerinnen und Schüler können nach den Fragezeichen des Nachbaubüros eindeutig die eigene Planmappe überarbeiten."
+  ],
+  "vorher": [
+   {
+    "t": "Selbst eine Stütze aus der vorhandenen Wellpappe bauen: Sie muss das Buch halten und sich mit Kinderscheren schneiden lassen",
+    "tage": 3
+   },
+   {
+    "t": "Zwei verschiedene Muster-Stützen für den Einstieg bauen",
+    "tage": 2
+   },
+   {
+    "t": "Wellpappe und Kisten bereitlegen, Büros einteilen",
+    "tage": 1
+   },
+   {
+    "t": "Büroschilder drucken",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Büroschilder",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Büro A",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Büro B",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Büro C",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Büro D",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Büro E",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Büro F",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Büro G",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Büro H",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   }
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Planmappe Buchstütze",
+   "s": {
+    "titel": "Planmappe unseres Büros",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "typ": "kasten",
+     "titel": "Auftrag",
+     "text": "Baut eine Stütze aus Wellpappe. Ein Buch steht darin schräg und bleibt 30 Sekunden stehen. Grundplatte höchstens 200 mm mal 150 mm. Kein Kleber, nur stecken und falten.",
+     "stil": "info",
+     "id": "b1b1"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Skizze mit allen Maßen in mm. Sternchen: zeichnet Vorder- und Seitenansicht.",
+     "z": 0,
+     "loesung": "",
+     "id": "b1b2"
+    },
+    {
+     "typ": "linien",
+     "z": 14,
+     "lin": "k5",
+     "id": "b1b3"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Stückliste",
+     "z": 0,
+     "loesung": "",
+     "id": "b1b4"
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Nr.",
+       "Anzahl",
+       "Benennung",
+       "Material",
+       "Maße in mm"
+      ],
+      [
+       "1",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "2",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "3",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "4",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 5,
+     "sp": 5,
+     "kopf": true,
+     "zh": 10,
+     "breiten": "inhalt",
+     "id": "b1b5"
+    },
+    {
+     "typ": "umbruch",
+     "id": "b1b6"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Arbeitsschritte (Sternchen: auch das Werkzeug je Schritt)",
+     "z": 0,
+     "loesung": "",
+     "id": "b1b7"
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Nr.",
+       "Das tun wir",
+       "Werkzeug"
+      ],
+      [
+       "1",
+       "",
+       ""
+      ],
+      [
+       "2",
+       "",
+       ""
+      ],
+      [
+       "3",
+       "",
+       ""
+      ],
+      [
+       "4",
+       "",
+       ""
+      ],
+      [
+       "5",
+       "",
+       ""
+      ],
+      [
+       "6",
+       "",
+       ""
+      ],
+      [
+       "7",
+       "",
+       ""
+      ],
+      [
+       "8",
+       "",
+       ""
+      ]
+     ],
+     "zl": 9,
+     "sp": 3,
+     "kopf": true,
+     "zh": 12,
+     "breiten": "inhalt",
+     "id": "b1b8"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Fragezeichen vom Nachbau-Büro",
+     "z": 0,
+     "loesung": "",
+     "id": "b1b9"
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Bei welchem Schritt oder Maß?",
+       "Was fehlte?",
+       "So steht es in Version 2"
+      ],
+      [
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 4,
+     "sp": 3,
+     "kopf": true,
+     "zh": 14,
+     "id": "b1b10"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Lag es am Plan oder an der Ausführung? Begründet an einem Beispiel.",
+     "z": 3,
+     "loesung": "Am Plan, wenn eine Angabe fehlt oder zweideutig ist. An der Ausführung, wenn die Angabe klar war, aber anders geschnitten oder gesteckt wurde.",
+     "id": "b1b11"
+    }
+   ]
+  }
+ ]
+}

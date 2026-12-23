@@ -1,0 +1,736 @@
+{
+ "thema": "sachunterricht/berufe",
+ "titel": "Samstag ohne Freiwillige: Was steht dann still in unserem Ort?",
+ "kurz": "In einem Gedankenexperiment streichen die Kinder alle Arbeit ohne Lohn, verfolgen die Folgen und streiten, ob Helfen bezahlt werden soll.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "quellenThemen": [
+  "sachunterricht/hilfe-institutionen"
+ ],
+ "plan": {
+  "grobziel": "Ehrenamtliche Tätigkeiten erkunden und ihre Bedeutung für das Zusammenleben an einem Gedankenexperiment reflektieren",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th26-s-28",
+    "t": "ausgewählte ehrenamtliche Tätigkeiten erkunden und ihre Bedeutung für die Gesellschaft reflektieren"
+   }
+  },
+  "kinderziel": "Heute prüfe ich, was ohne Menschen passiert, die ohne Lohn helfen, und bilde mir eine eigene Meinung.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit den Tätigkeitskarten eines Ereignisses",
+     "mass": "sicher",
+     "inhalt": "Erwerbsarbeit, Hausarbeit und Ehrenamt",
+     "op": "unterscheiden"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "an den drei Sorten mit dem Merkzettel „Lohn? Für wen?“",
+     "erw": "auch am Zweifelsfall Feuerwehr, die es bezahlt und ehrenamtlich gibt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in einer gezeichneten Folgenkette",
+     "mass": "in mindestens drei Schritten",
+     "inhalt": "die Folgen eines ausfallenden Ehrenamts",
+     "op": "darstellen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit drei Kästen und dem Anfang „Ohne …“",
+     "erw": "mit einer Folge, die noch Menschen außerhalb des Ereignisses trifft"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an der Zahlenkarte zu den Feuerwehren",
+     "mass": "mit einer Überschlagsrechnung",
+     "inhalt": "die Mitglieder der freiwilligen Feuerwehren und der Berufsfeuerwehren",
+     "op": "vergleichen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit der Aussage „viel mehr“ und dem Unterschied",
+     "erw": "mit der Angabe, wie viel Mal so viele es ungefähr sind"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "im philosophischen Gespräch",
+     "mass": "mit „weil“ und einem Gegenargument",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "ob Helfen im Ehrenamt bezahlt werden sollte"
+    },
+    "th": [
+     "sach",
+     "sozial",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit einem „weil“-Satz und den Satzanfängen auf dem Blatt",
+     "erw": "mit einer Antwort auf das Gegenargument eines anderen Kindes"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Der Samstag in Amselbach",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Erzählen",
+     "Brainstorming"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Hängt den Wochenendplan an die Tafel und erzählt: „Amselbach ist ein ausgedachter Ort. Am Samstag ist viel los.“\nLiest die sechs Ereignisse vor.\nDann das Gedankenexperiment: „Ab heute arbeitet in Amselbach niemand mehr ohne Lohn. Was passiert am Wochenende?“\nSammelt Vermutungen an der Tafel und lässt sie stehen.\nKlärt die drei Wörter: Erwerbsarbeit (für Geld), Hausarbeit (für die eigene Familie, ohne Lohn), Ehrenamt (freiwillig für andere, ohne Lohn).",
+    "kinder": "Lesen den Plan mit.\nVermuten: „Dann gibt es kein Training.“ „Die Feuerwehr kommt trotzdem, die ist doch bezahlt.“\nNennen zu jedem der drei Wörter ein eigenes Beispiel. Wer nichts von zu Hause erzählen mag, nimmt ein erfundenes.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Wochenendplan Amselbach"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Drei Wörter für die Tafel"
+     }
+    ],
+    "kommentar": "Ein erfundener Ort erlaubt Streichen und Ausprobieren, ohne dass jemand Privates erzählen muss. Die Vermutung zur Feuerwehr wird später geprüft."
+   },
+   {
+    "phase": "Wer arbeitet hier für Lohn?",
+    "min": 18,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Teilt sechs Vierergruppen ein. Jede bekommt ein Ereignis mit fünf Tätigkeitskarten und drei Sortierfelder.\nSagt: „Lest die Karte vor. Entscheidet: Erwerbsarbeit, Hausarbeit oder Ehrenamt?“\nNach 10 Minuten: „Jetzt dreht alle Ehrenamtskarten um. Was findet noch statt?“\nFragt jede Gruppe kurz: „Was bleibt? Was fällt aus?“ und markiert die Ereignisse am Plan mit einem Haken oder Kreuz.",
+    "kinder": "Lesen reihum je eine Karte vor und legen sie in ein Feld.\nBegründen in der Gruppe mit dem Satz auf der Karte: „bekommt Lohn“ oder „bekommt kein Geld“.\nDrehen die Ehrenamtskarten um und prüfen ihr Ereignis.\nBerichten in einem Satz, zum Beispiel: „Das Training fällt aus, weil die Trainerin fehlt.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tätigkeitskarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Drei Wörter als Sortierfelder"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Wochenendplan Amselbach"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Lösung für die Lehrkraft"
+     },
+     {
+      "typ": "karten",
+      "ref": "k8",
+      "name": "Zweifelskarte"
+     }
+    ],
+    "kommentar": "Das Umdrehen ist der Kern des Gedankenexperiments: Sichtbar fehlt nur das Unbezahlte, und trotzdem stehen fast alle Ereignisse.",
+    "auftrag": [
+     "18 Minuten",
+     "Sortiert die Tätigkeiten und dreht danach die Ehrenamtskarten um.",
+     "Vierergruppen",
+     "Sortierfelder mit Merksatz, Nachfragen bei der Lehrkraft",
+     "Fertig, wenn alle fünf Karten liegen und ihr sagen könnt, ob euer Ereignis noch stattfindet.",
+     "Vergleich im Plenum",
+     "Ereigniskarten Amselbach"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Das Kind liest eine Karte vor und legt sie mit Hilfe der Frage „Gibt es Lohn? Für wen ist die Arbeit?“ in ein Feld."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Das Kind bekommt zusätzlich die Zweifelskarte zur Feuerwehr und erklärt der Gruppe, warum dieselbe Aufgabe bezahlt und ehrenamtlich vorkommt."
+     }
+    ]
+   },
+   {
+    "phase": "Folgenkette und große Zahlen",
+    "min": 17,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Verteilt das Blatt. Zeigt an der Tafel eine Kette mit drei Pfeilen am Beispiel „Ohne die Büchertausch-Helferin …“.\nHängt die Zahlenkarte dazu: 2022 hatten die freiwilligen Feuerwehren gut eine Million Mitglieder, die Berufsfeuerwehren knapp 36 000.\nHilft bei den großen Zahlen mit der Frage: „Wie viel ist 36 000 mal 10?“\nLässt die Paare vergleichen, bevor sie abschließen.",
+    "kinder": "Schreiben eine Folgenkette mit drei Schritten.\nRechnen den Unterschied: 1 000 000 minus 36 000 ist 964 000.\nÜberschlagen: 36 000 mal 10 ist 360 000, mal 28 ist etwa eine Million. Also ungefähr 28-mal so viele.\nVergleichen mit dem Partnerkind.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Zahlenkarte Feuerwehr"
+     }
+    ],
+    "kommentar": "Die Kette zwingt, über die erste Folge hinaus zu denken. Die Zahlen zeigen, wie groß der Anteil der Freiwilligen ist.",
+    "auftrag": [
+     "15 Minuten",
+     "Schreibt eine Folgenkette und vergleicht die Zahlen zur Feuerwehr.",
+     "Erst allein, dann zu zweit",
+     "Beispielkette an der Tafel, Tipp auf dem Blatt",
+     "Fertig, wenn Aufgabe 1 und 2 ausgefüllt sind.",
+     "Partnerkontrolle",
+     "Blatt „Ohne sie geht es nicht“, Aufgabe 1 und 2"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Aufgabe 1 mit dem eigenen Ereignis, bei Aufgabe 2 reicht der Unterschied der Zahlen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "In Aufgabe 1 eine vierte Folge ergänzen, in Aufgabe 2 auch „ungefähr wie viel Mal so viele“ rechnen."
+     }
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Vier Ecken",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause",
+     "Vier Ecken"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Benennt vier Ecken: „Geld dafür“, „Kein Geld“, „Kommt darauf an“, „Weiß noch nicht“.\nFragt: „Soll man fürs Helfen Geld bekommen?“",
+    "kinder": "Gehen in eine Ecke und sagen sich dort leise einen Grund.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "4 Eckenschilder (A4)"
+     }
+    ],
+    "kommentar": "Die erste Meinung bekommt einen Ort und kann sich im Gespräch ändern."
+   },
+   {
+    "phase": "Sollte man fürs Helfen Geld bekommen?",
+    "min": 15,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Philosophisches Gespräch"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Stellt die Frage noch einmal und nennt die Regeln: Ein Kind spricht, das nächste nimmt Bezug: „Ich sehe das auch so, weil …“ oder „Ich sehe das anders, weil …“.\nGibt den Redeball weiter. Fragt nur nach: „Was spricht dagegen?“ „Ist Kosten erstatten dasselbe wie Lohn?“ „Wer könnte dann nicht mehr helfen?“\nErgänzt, wenn nötig: Manchmal werden Kosten erstattet, Lohn gibt es aber nicht.\nAm Ende 2 Minuten: Jedes Kind füllt Aufgabe 3 aus.",
+    "kinder": "Äußern Gründe und Gegengründe, zum Beispiel: „Geld, weil es viel Zeit kostet.“ „Kein Geld, weil man es freiwillig macht.“ „Die Fahrtkosten soll man zurückbekommen.“\nAntworten aufeinander.\nSchreiben ihre Meinung, einen Grund und ein Gegenargument.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Gesprächsregeln"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Redeball"
+     }
+    ],
+    "kommentar": "Die Frage hat keine richtige Antwort. Deshalb zählt die Güte der Begründung und das Aufeinandereingehen."
+   },
+   {
+    "phase": "Dankeskarten für die Ortswand",
+    "min": 17,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Nennt zwei oder drei Gruppen aus dem eigenen Ort, die ohne Lohn arbeiten, und was sie tun.\nSagt: „Schreibt eine Karte, die wirklich ankommt. Nennt, was ohne diese Menschen ausfallen würde.“\nLiest mit, hilft bei Anrede und Gruß.\nHängt die fertigen Karten an die Wand „Ohne sie geht es nicht“.",
+    "kinder": "Wählen eine Gruppe.\nSchreiben Anrede, einen Satz „Ohne euch …“, einen Dank und den Gruß mit Vornamen.\nGestalten die Karte und hängen sie auf.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "24 Karten (A6)"
+     },
+     {
+      "typ": "karten",
+      "ref": "k7",
+      "name": "Karten-Muster"
+     },
+     {
+      "typ": "frei",
+      "name": "Liste der Gruppen aus dem eigenen Ort an der Tafel"
+     }
+    ],
+    "kommentar": "Die Karte überträgt das Gedankenexperiment auf den echten Ort und gibt dem Lernen einen Empfänger.",
+    "auftrag": [
+     "15 Minuten",
+     "Schreib eine Dankeskarte an eine Gruppe aus unserem Ort.",
+     "Jedes Kind für sich",
+     "Muster an der Tafel",
+     "Fertig, wenn die Karte Anrede, „Ohne euch“-Satz, Dank und Gruß hat.",
+     "Das Nachbarkind liest mit und prüft die vier Teile.",
+     "Dankeskarte"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Das Kind nutzt das Muster und ergänzt nur, was die Gruppe tut."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Das Kind beschreibt zwei Folgen, die ohne die Gruppe eintreten würden."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Was stünde still?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Zeigt die Vermutungen vom Anfang und den Plan mit Haken und Kreuzen: „Was habt ihr anders erwartet?“\nFragt reihum bei sechs Kindern: „Was stünde bei uns still?“\nDaumenprobe: „Ich kann begründen, was ich über Geld fürs Helfen denke.“",
+    "kinder": "Vergleichen Vermutung und Ergebnis.\nNennen Beispiele aus der Dankeswand.\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Wochenendplan Amselbach"
+     },
+     {
+      "typ": "frei",
+      "name": "Wand „Ohne sie geht es nicht“"
+     }
+    ],
+    "kommentar": "Der Rückgriff auf die Vermutungen macht den Zuwachs sichtbar."
+   }
+  ],
+  "material": "4 Eckenschilder, 1 Redeball\n24 Karten A6, Buntstifte, Klebeband für die Wand\nListe von 2 bis 3 Gruppen aus dem eigenen Ort, die ohne Lohn arbeiten",
+  "notizen": "Didaktischer Schwerpunkt\n– Kern: Vieles, worauf alle zählen, tun Menschen ohne Lohn.\n– Amselbach ist erfunden. So kann die Klasse Arbeit streichen und Folgen durchspielen, ohne über Familien zu urteilen.\n– Die Geldfrage bleibt offen. Die Lehrkraft gibt keine eigene Meinung vor.\nDifferenzierung\n– Basis: Merkfrage „Gibt es Lohn? Für wen?“, drei Schritte, Muster für die Karte.\n– Erweitert: Zweifelskarte Feuerwehr, vierte Folge, Mal-Vergleich, Antwort auf ein Gegenargument.\n– Alle sortieren, sprechen und schreiben eine Karte.\nSensibel\n– Niemand muss erzählen, wer zu Hause arbeitet oder Geld verdient. Hausarbeit gilt als richtige Arbeit.\nWenn die Zeit knapp wird\n– Vier Ecken entfallen. Die Dankeskarte wird in der nächsten Deutschstunde fertig.\nWer früher fertig ist\n– zeichnet für ein zweites Ereignis eine Folgenkette auf die Rückseite.",
+  "sachanalyse": "Ehrenamt\n– Ein Ehrenamt heißt, sich für eine Sache oder für andere Menschen einzusetzen, etwa im Verein, in sozialen Diensten oder in der Kirche [[hlehr]] [[lpslsa26 20]]\n– Lohn gibt es dafür nicht, manchmal werden aber Kosten erstattet [[hlehr]] [[lpslsa26 20]]\n– Meist ist es freiwillig, zur Wahlhilfe kann man aber auch verpflichtet werden [[hlehr]] [[lpslsa26 20]]\nAm Beispiel Feuerwehr\n– In freiwilligen Feuerwehren helfen Menschen, die eigentlich andere Berufe haben, meist unentgeltlich [[mffw]]\n– 2022 standen gut einer Million Mitgliedern freiwilliger Feuerwehren knapp 36 000 bei Berufsfeuerwehren gegenüber [[dfvst]]\n– Die Gemeinde stellt eine Feuerwehr und bezahlt das vor allem aus Steuern [[hlgem]]\nArbeit unterscheiden\n– Neben der Arbeit für Geld gibt es notwendige unbezahlte Arbeit in Haus und Familie und das Ehrenamt [[prsu13 36]]\n– Ob Arbeit bezahlt wird, ist nur ein Merkmal, auch Anforderungen und Belastung lassen sich vergleichen [[lpsth26 33]]\n– In Studien aus drei Ländern begründeten Kinder höhere Löhne eher mit Verantwortung und Erfahrung als mit Gerechtigkeit [[gafner18 181]]\n– Auch Arbeit ohne Lohn zählt und lässt sich nach Gerechtigkeit befragen [[lpsth26 33]] [[prsu13 36]]",
+  "lernvoraussetzungen": "Die Kinder kennen bezahlte Berufe und Arbeit zu Hause. Sie können in Gruppen kurze Karten lesen, Zahlen bis zur Million lesen und eine Meinung mit „weil“ begründen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "bezahlte Arbeit und Arbeit zu Hause an Beispielen benennen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "Zahlen bis 1 000 000 lesen und vergleichen",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "im Kreisgespräch zuhören und Bezug nehmen",
+     "kb": "selbst",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Nur bezahlte Arbeit ist richtige Arbeit."
+    },
+    {
+     "t": "Alle Feuerwehrleute sind von Beruf Feuerwehrleute."
+    },
+    {
+     "t": "Wer freiwillig hilft, macht das nur zum Spaß und kann jederzeit fehlen, ohne dass es auffällt."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Merkfrage und Satzanfänge für Kinder, denen das Unterscheiden oder Schreiben schwerfällt",
+     "art": "diff"
+    },
+    {
+     "t": "Zweifelskarte und Mal-Vergleich für Kinder, die schnell sicher sind",
+     "art": "diff"
+    },
+    {
+     "t": "Die drei Arbeitswörter an der Tafel stehen lassen",
+     "art": "sprache"
+    },
+    {
+     "t": "Gruppen aus dem Ort vorher erfragen und Karten später wirklich übergeben",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann mit den Tätigkeitskarten eines Ereignisses sicher Erwerbsarbeit, Hausarbeit und Ehrenamt unterscheiden.",
+   "Der Schüler kann in einer gezeichneten Folgenkette in mindestens drei Schritten die Folgen eines ausfallenden Ehrenamts darstellen.",
+   "Der Schüler kann an der Zahlenkarte zu den Feuerwehren mit einer Überschlagsrechnung die Mitglieder der freiwilligen Feuerwehren und der Berufsfeuerwehren vergleichen.",
+   "Der Schüler kann im philosophischen Gespräch mit „weil“ und einem Gegenargument begründen, ob Helfen im Ehrenamt bezahlt werden sollte."
+  ],
+  "vorher": [
+   {
+    "t": "Zwei oder drei Gruppen aus dem eigenen Ort erfragen, die ohne Lohn arbeiten, und klären, wie die Karten dorthin kommen",
+    "tage": 7
+   },
+   {
+    "t": "Tätigkeitskarten, Sortierfelder und Blatt drucken und schneiden, je Ereignis in einen Umschlag",
+    "tage": 1
+   },
+   {
+    "t": "Eckenschilder schreiben und Platz für die Wand vorbereiten",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Wochenendplan Amselbach",
+    "art": "text",
+    "text": "Wochenende in Amselbach\nA  Samstag 10 Uhr: Fußballspiel der Kinder\nB  Samstag 11 Uhr: Kellerbrand in der Gartenstraße\nC  Samstag 15 Uhr: Seniorencafé\nD  Samstag 16 Uhr: Büchertausch im Gemeindehaus\nE  Sonntag 8 bis 18 Uhr: Wahl\nF  Sonntag 14 Uhr: Baden am See"
+   },
+   {
+    "id": "k2",
+    "name": "Drei Wörter für die Tafel",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Erwerbsarbeit: Arbeit für Geld",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Hausarbeit: für die eigene Familie, ohne Lohn",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ehrenamt: freiwillig für andere, ohne Lohn",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Tätigkeitskarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "A Fußball: Frau Aydin trainiert die Kinder jede Woche. Sie bekommt kein Geld.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "A Fußball: Herr Roth pfeift das Spiel. Er bekommt kein Geld.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "A Fußball: Die Platzwartin ist bei der Gemeinde angestellt und mäht den Rasen.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "A Fußball: Lenas Vater wäscht Lenas Trikot.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "A Fußball: Der Bäcker verkauft am Platz Brezeln.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "B Brand: Bäckerin Sommer ist in der freiwilligen Feuerwehr und löscht mit. Lohn gibt es dafür nicht.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "B Brand: Herr Nowak von der freiwilligen Feuerwehr rollt die Schläuche aus. Er bekommt keinen Lohn.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "B Brand: Die Notfallsanitäterin ist beim Rettungsdienst angestellt.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "B Brand: Die Nachbarin kocht für ihre eigene Familie Mittagessen.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "B Brand: Der Elektriker prüft als Auftrag die Leitungen.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "C Café: Frau Weber kocht ohne Lohn Kaffee für die Gäste.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "C Café: Herr Yilmaz holt Gäste ab, die nicht laufen können. Lohn bekommt er nicht, nur das Benzin.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "C Café: Die Konditorin verkauft dem Café zwei Torten.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "C Café: Jonas hängt zu Hause die Wäsche seiner Familie auf.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "C Café: Eine Musiklehrerin spielt dort freiwillig Klavier und nimmt kein Geld.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "D Tausch: Zwei Eltern sortieren freiwillig die Bücher.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "D Tausch: Ein Rentner baut ohne Lohn die Tische auf.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "D Tausch: Die Hausmeisterin der Gemeinde schließt in ihrer Arbeitszeit auf.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "D Tausch: Mia räumt ihr eigenes Zimmer auf.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "D Tausch: Die Buchhändlerin verkauft in ihrem Laden Lesezeichen.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "E Wahl: Herr Klein meldet sich als Wahlhelfer und zählt Stimmen. Er bekommt keinen Lohn.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "E Wahl: Frau Peters ist Wahlhelferin und gibt Zettel aus. Lohn bekommt sie nicht.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "E Wahl: Eine Angestellte im Rathaus verschickt in der Arbeitszeit die Briefe.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "E Wahl: Papa kocht für die Familie, damit Mama wählen gehen kann.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "E Wahl: Die Druckerei druckt die Wahlzettel als Auftrag.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "F See: Frau Haas passt am Wochenende für die DLRG auf die Schwimmer auf. Sie bekommt keinen Lohn.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "F See: Ein Jugendlicher der DLRG hilft freiwillig am Steg.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "F See: Der Eisverkäufer verkauft Eis.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "F See: Oma cremt ihre Enkel ein.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "F See: Der Angestellte der Gemeinde leert die Mülleimer.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Lösung für die Lehrkraft",
+    "art": "text",
+    "text": "Je Ereignis: A: Aydin, Roth Ehrenamt; Platzwartin, Bäcker Erwerbsarbeit; Trikot Hausarbeit.\nB: Sommer, Nowak Ehrenamt; Sanitäterin, Elektriker Erwerbsarbeit; Mittagessen Hausarbeit.\nC: Weber, Yilmaz, Musiklehrerin Ehrenamt; Konditorin Erwerbsarbeit; Wäsche Hausarbeit.\nD: Eltern, Rentner Ehrenamt; Hausmeisterin, Buchhändlerin Erwerbsarbeit; Zimmer Hausarbeit.\nE: Klein, Peters Ehrenamt; Angestellte, Druckerei Erwerbsarbeit; Kochen Hausarbeit.\nF: Haas, Jugendlicher Ehrenamt; Eisverkäufer, Gemeindeangestellter Erwerbsarbeit; Eincremen Hausarbeit.\nFolgen beim Umdrehen: A Training und Spiel fallen aus. B Es fehlen Leute zum Löschen. C Kein Café. D Niemand baut auf. E Die Wahl kommt in Not; zur Wahlhilfe kann man auch verpflichtet werden. F Keine Aufsicht am See.\nZweifelsfall Feuerwehr: Berufsfeuerwehrleute bekommen Lohn, Freiwillige haben andere Berufe und helfen ohne Lohn."
+   },
+   {
+    "id": "k5",
+    "name": "Zahlenkarte Feuerwehr",
+    "art": "text",
+    "text": "Feuerwehren in Deutschland, Stand 2022\nfreiwillige Feuerwehren: gut 1 000 000 Mitglieder\nBerufsfeuerwehren: knapp 36 000 Mitglieder"
+   },
+   {
+    "id": "k6",
+    "name": "Gesprächsregeln",
+    "art": "text",
+    "text": "1. Wer den Ball hat, spricht.\n2. Ich nehme Bezug: „Ich sehe das auch so, weil …“ / „Ich sehe das anders, weil …“\n3. Man darf seine Meinung ändern."
+   },
+   {
+    "id": "k7",
+    "name": "Karten-Muster",
+    "art": "text",
+    "text": "Liebe Leute vom (Name der Gruppe),\nohne euch würde …\nDanke, dass ihr …\nViele Grüße von (Vorname), Klasse 4"
+   },
+   {
+    "id": "k8",
+    "name": "Zweifelskarte",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "erw",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "Zweifelsfall: In der Stadt Grünfeld löschen Berufsfeuerwehrleute gegen Lohn. In Amselbach löschen Freiwillige ohne Lohn. Ist Löschen nun Erwerbsarbeit oder Ehrenamt? Erkläre.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   }
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Ohne sie geht es nicht",
+   "s": {
+    "titel": "Ohne sie geht es nicht",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "typ": "aufgabe",
+     "anw": "Folgenkette: Streiche einen Menschen ohne Lohn. „Ohne … passiert zuerst … Dann … Und schließlich …“",
+     "loesung": "Ohne die Trainerin gibt es kein Training. Dann kann die Mannschaft nicht spielen. Schließlich treffen sich die Kinder seltener.",
+     "niveau": 0,
+     "z": 6,
+     "lin": ""
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Im Jahr 2022: freiwillige Feuerwehren gut 1 000 000 Mitglieder, Berufsfeuerwehren knapp 36 000. Wie viele mehr sind es? Wie viel Mal so viele ungefähr? Tipp: 36 000 · 10 = …",
+     "loesung": "1 000 000 − 36 000 = 964 000. 36 000 · 28 ≈ 1 000 000, also ungefähr 28-mal so viele.",
+     "niveau": 0,
+     "z": 5,
+     "lin": ""
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Sollte man fürs Helfen Geld bekommen? Ich meine …, weil … Jemand könnte dagegen sagen … Darauf antworte ich …",
+     "loesung": "Beispiel: Ich meine, nur die Kosten sollte man zurückbekommen, weil man freiwillig hilft. Dagegen spricht, dass es viel Zeit kostet. Darauf antworte ich, dass Lohn daraus einen Beruf machen würde.",
+     "niveau": 0,
+     "z": 7,
+     "lin": ""
+    }
+   ]
+  }
+ ]
+}

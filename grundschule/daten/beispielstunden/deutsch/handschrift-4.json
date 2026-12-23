@@ -1,0 +1,532 @@
+{
+ "thema": "deutsch/handschrift",
+ "titel": "Spickzettel, Türschild, Glückwunsch: Eine Hand, drei Schriften",
+ "kurz": "Telefonnotiz, Türschild und Glückwunschkarte: Die Kinder wählen Tempo, Größe und Gestaltung nach dem Leser und testen die Lesbarkeit.",
+ "klasse": "4",
+ "dauer": 45,
+ "funktion": "Übung",
+ "plan": {
+  "grobziel": "Die eigene Handschrift automatisiert, lesbar und dem Zweck entsprechend in Tempo, Größe und Gestaltung einsetzen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Schreiben",
+   "quelle": {
+    "id": "th26-d-9",
+    "t": "automatisiert und in einem angemessenen Tempo mit einer gut lesbaren individuellen Handschrift schreiben"
+   }
+  },
+  "grobziel2": "Im Lesertest die Wirkung der eigenen Schrift wahrnehmen und im Gespräch begründet Folgerungen ziehen",
+  "grobMeta2": {
+   "th": [
+    "sach",
+    "selbst"
+   ],
+   "kb": "Sprechen",
+   "quelle": {
+    "id": "th26-d-9",
+    "t": "ihre individuelle Handschrift und graphomotorischen Fähigkeiten reflektieren"
+   }
+  },
+  "kinderziel": "Heute passe ich meine Schrift an den Leser an.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim einmaligen Diktat einer Telefonnachricht",
+     "mass": "zügig und für sich selbst lesbar",
+     "inhalt": "Ort, Uhrzeit und Mitbringsel",
+     "op": "notieren"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "kb": "Schreiben",
+    "diff": {
+     "an": true,
+     "basis": "auf dem Notizzettel mit den Feldern Wo, Wann, Was",
+     "erw": "in selbst gewählten Stichwörtern und mit eigenen Abkürzungen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "auf dem Schild",
+     "mass": "so groß und deutlich, dass es aus fünf Schritten lesbar ist,",
+     "inhalt": "eine kurze Aufschrift",
+     "op": "gestalten"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "kb": "Schreiben",
+    "diff": {
+     "an": true,
+     "basis": "mit zwei Wörtern auf vorgezogenem Mittelband",
+     "erw": "mit mehr Wörtern und selbst geplantem Zeilenabstand"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "auf der Karte",
+     "mass": "passend zum Leser",
+     "inhalt": "einen persönlichen Glückwunsch",
+     "op": "schreiben"
+    },
+    "th": [
+     "selbst",
+     "sach"
+    ],
+    "ab": "II",
+    "kb": "Schreiben",
+    "diff": {
+     "an": true,
+     "basis": "in der eigenen Alltagsschrift",
+     "erw": "mit einer selbst erfundenen, lesbar bleibenden Schmuckschrift"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach dem Lesertest",
+     "mass": "mit einem Beispiel aus den eigenen Blättern",
+     "inhalt": "eine persönliche Schriftregel",
+     "op": "formulieren"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "III",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Wenn ich schnell schreibe, achte ich auf …“",
+     "erw": "mit einer zweiten Regel für Schilder, begründet aus dem Test"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Dreimal schreiben, dreimal anders?",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Hält drei Dinge hoch: ein klingelndes Handy, ein großes leeres Schild, eine schöne Karte.\nFragt: „Jemand ruft an, ihr sollt ein Schild für die Tür machen und einer Freundin gratulieren. Schreibt ihr überall gleich?“\nSammelt Vermutungen an der Tafel unter Tempo, Größe, Aussehen.",
+    "kinder": "Sagen zum Beispiel: „Am Telefon muss es schnell gehen.“, „Das Schild muss groß sein.“, „Die Karte soll schön aussehen.“\nNennen, wer den Text jeweils liest: ich selbst, Leute an der Tür, die Freundin.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Handy mit Klingelton, leeres Schild, Glückwunschkarte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tafelbild Wer liest das?"
+     }
+    ],
+    "kommentar": "Die drei Leser geben den Maßstab. Ohne Zweck lässt sich „gut schreiben“ nicht beurteilen.",
+    "kommentarAp": "Alle haben Erfahrungen mit Telefon, Schild und Karte und können mitreden."
+   },
+   {
+    "phase": "Die Nachricht: Hör zu und schreib sofort",
+    "min": 7,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Spielt am Handy den Anrufer und sagt nur einmal in normalem Tempo den Nachrichtentext.\nWartet 30 Sekunden, dann: „Nichts mehr ändern. Was stand darin?“ und lässt still die Vollständigkeit prüfen.\nLiest danach den Text noch einmal zum Vergleichen.",
+    "kinder": "Schreiben mit, so schnell sie können, in Stichwörtern oder kurzen Sätzen.\nPrüfen still: Ort, Uhrzeit, drei Dinge.\nErgänzen Fehlendes mit einem anderen Stift.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Drei Schreibaufträge"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Nachrichtentext zum Diktieren"
+     }
+    ],
+    "kommentar": "Nur beim einmaligen Vorsagen zeigt sich, wie die Schrift unter Tempo wirklich aussieht.",
+    "kommentarAp": "Der Zettel ist privat und gehört dem Kind. Niemand wird wegen der Schnellschrift kritisiert.",
+    "auftrag": [
+     "7 Minuten",
+     "Höre den Anruf und schreibe sofort mit.",
+     "Allein",
+     "Felder Wo, Wann, Was",
+     "Fertig, wenn der Anruf vorbei ist.",
+     "Vergleiche beim zweiten Vorlesen mit anderer Farbe.",
+     "Telefonnotiz"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Schreibt Stichwörter in die Felder Wo, Wann, Was auf dem Blatt."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibt die Nachricht frei in Stichwörtern mit eigenen Abkürzungen auf die Rückseite."
+     }
+    ]
+   },
+   {
+    "phase": "Schild und Karte: Größe, Abstand, Stift",
+    "min": 15,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Zeigt, wie ein Probestreifen mit drei Größen entsteht, und legt Filzstifte, Buntstifte und Füller bereit.\nSagt: „Erst probieren, dann auf das Tonpapier. Das Schild hängt später an der Tür, die Karte bekommt ein Mensch.“\nNach 8 Minuten: „Jetzt die Karte.“\nSitzt bei Kindern, die zu klein planen: „Lies es aus fünf Schritten.“",
+    "kinder": "Schreiben Probewörter in drei Größen, wählen eine und übertragen sie aufs Schild.\nWählen für die Karte einen Menschen und eine Schrift dafür.\nWer früher fertig ist, ergänzt ein kleines Zeichen oder schmückt den Rand.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Drei Schreibaufträge"
+     },
+     {
+      "typ": "frei",
+      "name": "Tonpapierstreifen A5, Karten A6, Filzstifte, Buntstifte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Beispielwünsche für die Karte"
+     }
+    ],
+    "kommentar": "Am Probestreifen entscheiden die Kinder selbst, was sie ändern. Das fordert bewusste Wahl statt Schönschreiben.",
+    "kommentarAp": "Die Karte geht an einen wirklichen Menschen. Das gibt der Mühe einen Sinn.",
+    "auftrag": [
+     "15 Minuten",
+     "Gestalte erst das Schild, dann die Karte.",
+     "Allein, zwischendurch Rat beim Nachbarkind",
+     "Probestreifen, Beispielwünsche",
+     "Fertig, wenn Schild und Karte beschrieben sind.",
+     "Du kannst dein Schild aus fünf Schritten lesen.",
+     "Schild und Glückwunsch"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Schreibt ein Schild mit zwei Wörtern, zum Beispiel „Bitte leise“, und zieht vorher mit dem Lineal ein Mittelband. Schreibt die Karte in der eigenen Alltagsschrift."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibt ein Schild mit vier bis sechs Wörtern und erfindet für die Karte eine Schmuckschrift, die man noch lesen kann."
+     }
+    ]
+   },
+   {
+    "phase": "Lesertest: Kann ein anderer das lesen?",
+    "min": 9,
+    "soz": [
+     "pa",
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Partnerkontrolle",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1,
+     2,
+     4
+    ],
+    "lehrer": "Bildet Paare und lässt das Partnerkind die Telefonnotiz laut vorlesen.\nStellt fünf Schritte Abstand mit Klebeband am Boden ein und lässt die Schilder lesen.\nFragt: „Wo stockt das Lesekind? Liegt es am Tempo, an der Größe oder am Abstand?“\nSagt: „Verbessere genau eine Stelle.“",
+    "kinder": "Lesen die Notiz des anderen vor und markieren die Stelle, an der es stockt.\nLesen das Schild aus fünf Schritten.\nVerbessern eine Stelle und schreiben ihre Schriftregel auf das Blatt.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Drei Schreibaufträge"
+     },
+     {
+      "typ": "frei",
+      "name": "2 Klebebandstreifen für die fünf Schritte"
+     }
+    ],
+    "kommentar": "Ein echter Leser ist strenger und hilfreicher als die eigene Einschätzung. Eine Stelle genügt, damit die Verbesserung gelingt.",
+    "kommentarAp": "Rückmeldungen beschreiben die Stelle und bewerten kein Kind.",
+    "auftrag": [
+     "9 Minuten",
+     "Lasst eure Schriften lesen und verbessert eine Stelle.",
+     "Zu zweit",
+     "Fragen zur Schrift an der Tafel",
+     "Fertig, wenn eine Stelle verbessert und die Regel geschrieben ist.",
+     "Das Partnerkind liest die verbesserte Stelle.",
+     "Lesertest"
+    ]
+   },
+   {
+    "phase": "Reflexion: Meine Schriftregel",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Lässt drei Kinder ihr Schild hochhalten und aus der hinteren Reihe lesen.\nFragt: „Welche Regel habt ihr für schnelles Schreiben, welche für große Schrift?“\nSammelt die Regeln an der Tafel und fragt: „Braucht jedes Schriftstück dieselbe Schrift?“\nSammelt die Schilder und Karten zur Übergabe ein.",
+    "kinder": "Lesen Regeln vor, zum Beispiel „Wenn ich schnell schreibe, lasse ich Abstände zwischen den Wörtern.“\nAntworten: „Nein, eine Notiz darf eilig sein, eine Karte nicht.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tafelbild Wer liest das?"
+     }
+    ],
+    "kommentar": "Die Regeln kommen von den Kindern und sind persönlich. So bleibt die individuelle Handschrift im Blick.",
+    "kommentarAp": "Wertschätzung für unterschiedliche Schriften schließt die Stunde ab."
+   }
+  ],
+  "material": "1 Handy mit Klingelton, 1 leeres Schild, 1 Glückwunschkarte\n26 Tonpapierstreifen A5, 26 Karten A6\nFilzstifte (breit und schmal), Buntstifte, Füller\nArbeitsblatt für 24 Kinder\nKlebeband für die 5-Schritte-Linie",
+  "notizen": "Didaktischer Schwerpunkt\n– Kern: Die Schrift passt sich an: Wer liest wann und von wo? Geprüft wird an echten Lesern.\n– Verbindungen und Buchstabenformen werden nicht neu eingeübt.\nOrganisation\n– Die Nachricht wird nur einmal gesprochen. Kinder, die langsam schreiben, dürfen Stichwörter nehmen.\n– Kein Vergleich der Schriften untereinander und keine Note.\nDifferenzierung\n– Basis: Notizfelder, Schild mit zwei Wörtern und Mittelband.\n– Erweitert: eigene Abkürzungen, längere Aufschrift, Schmuckschrift.\nWenn die Zeit knapp wird\n– Die Karte entsteht zu Hause, in der Stunde nur Schild und Notiz.",
+  "sachanalyse": "Handschrift als Werkzeug\n– Handschrift soll lesbar, flüssig und mit der Zeit auch zügig sein [[gsv13 13]]\n– Von der Anfangsschrift aus entwickelt jeder Mensch seine eigene Schrift weiter [[topsch05 114–115]]\n– Auch ältere Schreiber verbinden Buchstaben meist nur zum Teil, egal welche Schrift sie gelernt haben [[bruegelm16 62–63]]\n– Die meisten setzen nach zwei bis drei Buchstaben ab und bewegen die Hand in der Luft weiter [[bartn16 22–23]]\nTempo und Lesbarkeit\n– Kurz und wiederholt schnell schreiben und dann die Lesbarkeit prüfen, verbindet Tempo und Form [[bartn16 34]]\n– Die Fragen nach erkennbaren Buchstaben, lesbaren Wörtern und Schwung helfen beim Gespräch [[bartn16 30–31]] [[bartn16 35]]\n– Mit Schrift lässt sich gestalten, etwa ein Name oder ein Wort als Bild [[bartn16 36]]\n– Handschrift und Tastatur bleiben nebeneinander wichtig [[bruegelm16 57]]",
+  "lernvoraussetzungen": "Die Kinder schreiben eine zusammenhängende Handschrift in eigener Form. Sie arbeiten selbstständig und können einander freundlich Rückmeldung geben.",
+  "lv": {
+   "vw": [
+    {
+     "t": "kurze Sätze und Stichwörter zügig schreiben",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "zu zweit sachlich Rückmeldung geben",
+     "kb": "selbst",
+     "tz": [
+      4
+     ]
+    },
+    {
+     "t": "Abstände und Größen mit dem Lineal schätzen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Manche Kinder glauben, eine schöne Schrift sei immer die richtige, auch beim schnellen Notieren."
+    },
+    {
+     "t": "Beim Schild planen viele Kinder die Buchstaben zu klein."
+    },
+    {
+     "t": "Manche Kinder sprechen schlecht über die eigene Schrift."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Notizfelder, zwei Wörter und Mittelband für die Basis",
+     "art": "diff"
+    },
+    {
+     "t": "Abkürzungen, lange Aufschrift und Schmuckschrift für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Breite Filzstifte für das Schild bereitlegen",
+     "art": "material"
+    },
+    {
+     "t": "Fünf-Schritte-Linie vor der Stunde kleben",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können beim einmaligen Diktat einer Telefonnachricht zügig und für sich selbst lesbar Ort, Uhrzeit und Mitbringsel notieren.",
+   "Die Schülerinnen und Schüler können auf dem Schild so groß und deutlich, dass es aus fünf Schritten lesbar ist, eine kurze Aufschrift gestalten.",
+   "Die Schülerinnen und Schüler können auf der Karte passend zum Leser einen persönlichen Glückwunsch schreiben.",
+   "Die Schülerinnen und Schüler können nach dem Lesertest mit einem Beispiel aus den eigenen Blättern eine persönliche Schriftregel formulieren."
+  ],
+  "vorher": [
+   {
+    "t": "Arbeitsblatt kopieren, Tonpapierstreifen und Karten zuschneiden",
+    "tage": 1
+   },
+   {
+    "t": "Klingelton am Handy einstellen und die Fünf-Schritte-Linie kleben",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Tafelbild Wer liest das?",
+    "art": "text",
+    "text": "Wer liest es? Wann? Von wo?\n\nNotiz: ich, später, am Tisch\nSchild: viele, im Vorbeigehen, fünf Schritte\nKarte: ein Mensch, in Ruhe, in der Hand"
+   },
+   {
+    "id": "k2",
+    "name": "Nachrichtentext zum Diktieren",
+    "art": "text",
+    "text": "Hallo, hier ist Jonas. Wir treffen uns am Sportplatz, am Samstag um halb elf.\nBring eine Trinkflasche, deine Turnschuhe und den roten Ball mit. Bis dann!"
+   },
+   {
+    "id": "k3",
+    "name": "Beispielwünsche für die Karte",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Alles Gute zum Geburtstag!",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Schöne Ferien und viel Spaß!",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Gute Besserung, wir denken an dich!",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Danke, dass du mir geholfen hast!",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   }
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Drei Schreibaufträge",
+   "s": {
+    "titel": "Meine Schrift, je nach Leser",
+    "groesse": 14,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "typ": "ueberschrift",
+     "text": "1. Telefonnotiz (nur einmal hören)"
+    },
+    {
+     "typ": "tabelle",
+     "zl": 3,
+     "sp": 2,
+     "kopf": false,
+     "breiten": "inhalt",
+     "zh": 14,
+     "zellen": [
+      [
+       "Wo?",
+       "                                                      "
+      ],
+      [
+       "Wann?",
+       ""
+      ],
+      [
+       "Was mitbringen?",
+       ""
+      ]
+     ]
+    },
+    {
+     "typ": "ueberschrift",
+     "text": "2. Probestreifen: klein, mittel, groß"
+    },
+    {
+     "typ": "tabelle",
+     "zl": 3,
+     "sp": 2,
+     "kopf": false,
+     "breiten": "inhalt",
+     "zh": 11,
+     "zellen": [
+      [
+       "klein",
+       "                                                                      "
+      ],
+      [
+       "mittel",
+       ""
+      ],
+      [
+       "groß",
+       ""
+      ]
+     ]
+    },
+    {
+     "typ": "ueberschrift",
+     "text": "3. Nach dem Lesertest"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "An dieser Stelle hat mein Partnerkind gestockt. Ich schreibe sie noch einmal.",
+     "z": 2,
+     "lin": "4",
+     "loesung": "Trinkflasche"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Meine Regel: Wenn ich schnell schreibe, achte ich auf …",
+     "z": 2,
+     "lin": "4",
+     "loesung": "Abstände zwischen den Wörtern."
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Für Schilder: Ich schreibe …, weil …",
+     "niveau": 3,
+     "z": 2,
+     "lin": "4",
+     "loesung": "große Buchstaben, weil man sie von weit weg lesen muss."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,575 @@
+{
+ "thema": "deutsch/woerterbuch",
+ "titel": "Wo wohnt die Ente? Unser erstes Klassen-Bilderwörterbuch",
+ "kurz": "Die Kinder bringen Dinge in Buchstabenhäuser, gestalten eine Seite für ein Klassenwörterbuch und finden Bilder wieder.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Dinge nach ihrem Anfangsbuchstaben sammeln, ordnen und im eigenen Bilderwörterbuch wiederfinden",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Sprache und Sprachgebrauch untersuchen",
+   "quelle": {
+    "id": "th26-d-betrachten",
+    "t": "Wörter nach vorgegebenen Kriterien sammeln und ordnen"
+   }
+  },
+  "grobziel2": "Anlaute in gesprochenen Wörtern heraushören und Wörter mit gleichem Anlaut sammeln",
+  "grobMeta2": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Zuhören",
+   "quelle": {
+    "id": "th26-d-5",
+    "t": "Wörter mit gleichen Lauten sammeln"
+   }
+  },
+  "kinderziel": "Heute bauen wir ein Buch, in dem wir Wörter wiederfinden.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Füllen der Häuser",
+     "mass": "nach dem gehörten Anlaut",
+     "inhalt": "jedes Ding einem Buchstabenhaus",
+     "op": "zuordnen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "kb": "Zuhören",
+    "diff": {
+     "an": true,
+     "basis": "mit Hilfe der Anlauttabelle",
+     "erw": "ohne Anlauttabelle und mit dem Wort „M wie Maus“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "auf der Buchseitenkarte",
+     "mass": "erkennbar",
+     "inhalt": "ein eigenes Ding mit seinem Anfangsbuchstaben",
+     "op": "malen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "II",
+    "kb": "Schreiben",
+    "diff": {
+     "an": true,
+     "basis": "durch Nachschreiben des Buchstabens vom Haus",
+     "erw": "mit dem ganzen Wort, lautgetreu darunter geschrieben"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Suchspiel im Klassenbuch",
+     "mass": "ohne Raten",
+     "inhalt": "die richtige Seite",
+     "op": "aufschlagen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "mit Vorsprechen des Anlauts und Hilfe der Abc-Leiste",
+     "erw": "mit dem Ordnen der sechs Seiten nach dem Abc"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Klassenbuch",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum man ein Ding über seinen Anfangsbuchstaben wiederfindet"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "III",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Die Ente wohnt bei E, weil …“",
+     "erw": "auch für ein neues Ding, das noch nicht im Buch ist"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Wo ist die Ente?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Kippt einen Korb mit 24 Dingen und Bildern auf ein Tuch in der Mitte.\nSagt: „Ich brauche die Ente!“ und sucht umständlich, hebt alles hoch, legt alles wieder durcheinander.\nFragt: „Wie könnten wir so ordnen, dass ich sie sofort finde?“\nZeigt sechs Häuser mit Buchstaben: A, E, L, M, O, S.",
+    "kinder": "Helfen suchen, zeigen auf die Ente.\nSchlagen vor: „Alles Spielzeug zusammen.“, „Nach Farben.“, „Nach Buchstaben.“\nBenennen die sechs Buchstaben.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Korb mit 24 Dingen und Bildern (Liste in den Karten)"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Die 24 Dinge"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Buchstabenhäuser"
+     }
+    ],
+    "kommentar": "Das Suchen im Durcheinander macht den Nutzen einer Ordnung spürbar. Verschiedene Ordnungsideen sind willkommen.",
+    "kommentarAp": "Ein gemeinsames Problem lädt alle ein, ohne dass jemand etwas wissen muss."
+   },
+   {
+    "phase": "Jedes Ding zieht in sein Haus",
+    "min": 10,
+    "soz": [
+     "kl",
+     "ga"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Lernspiel",
+     "Vormachen"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt die sechs Häuser als Reifen mit Buchstabenkarte auf den Boden.\nMacht vor: Nimmt die Maus, sagt „Mmm, Maus, M“ und legt sie ins M-Haus.\nLässt immer vier Kinder zugleich holen und jedes leise seinen Anlaut sprechen.\nFragt nach: „Wie klingt der Anfang? Zeig auf der Anlauttabelle.“",
+    "kinder": "Holen ein Ding, sprechen den Anfang gedehnt und legen es ins Haus.\nDie anderen prüfen mit dem Daumen: „Richtig“ oder „Nochmal hören“.\nZählen am Ende die Dinge in jedem Haus.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "6 Reifen, 6 Buchstabenkarten, Anlauttabelle"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Buchstabenhäuser"
+     }
+    ],
+    "kommentar": "Jedes Kind trägt genau ein Ding und hört seinen Anlaut selbst. Die Häuser sind die Vorstufe der Wörterbuchseiten.",
+    "kommentarAp": "Vier gleichzeitig verkürzt das Warten. Fehler werden durch nochmaliges Hören gelöst.",
+    "auftrag": [
+     "10 Minuten",
+     "Hole ein Ding und bring es in das Haus mit seinem Anlaut.",
+     "Immer vier Kinder zugleich",
+     "Anlauttabelle, Vorbild der Lehrkraft",
+     "Fertig, wenn alle Dinge in einem Haus liegen.",
+     "Die Gruppe prüft mit Daumen.",
+     "Häuser füllen"
+    ]
+   },
+   {
+    "phase": "Meine Seite fürs Klassenbuch",
+    "min": 12,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Verteilt die Kärtchenblätter und zeigt an einer Musterkarte: Ding malen, Anfangsbuchstaben daneben.\nSagt: „Denk dir ein Ding mit A, E, L, M, O oder S. Sprich es laut, dann weißt du den Buchstaben.“\nGeht herum und fragt: „In welches Haus zieht dein Ding?“",
+    "kinder": "Malen ein eigenes Ding, sprechen das Wort und schreiben den Anfangsbuchstaben.\nSchneiden ihre Karte aus.\nFrühe Kinder malen auf dem zweiten Kärtchen ein weiteres Ding.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Meine Buchseite"
+     },
+     {
+      "typ": "frei",
+      "name": "Buntstifte, Scheren"
+     }
+    ],
+    "kommentar": "Das eigene Ding zwingt zum Hören des Anlauts und macht jedes Kind zum Autor des Wörterbuchs.",
+    "kommentarAp": "Die Kinder dürfen wählen, was ihnen nahe ist. Hilfe beim Schneiden und Schreiben leise.",
+    "auftrag": [
+     "12 Minuten",
+     "Male dein Ding und schreibe den Anfangsbuchstaben dazu.",
+     "Allein",
+     "Anlauttabelle, Häuser am Boden",
+     "Fertig, wenn Bild und Buchstabe da sind.",
+     "Sprich dein Wort einem Nachbarkind vor.",
+     "Buchseitenkarte"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Malt ein Ding aus einem Haus noch einmal und schreibt nur den Buchstaben vom Häuserschild ab."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Malt ein neues Ding und schreibt das ganze Wort lautgetreu darunter."
+     }
+    ]
+   },
+   {
+    "phase": "Kleben und Suchen: Wo wohnt der Esel?",
+    "min": 8,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Lernspiel",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Legt sechs A3-Seiten mit je einem Buchstaben aus und lässt die Karten aufkleben.\nRuft: „Wo wohnt der Esel?“ Wartet, bis ein Kind den Anlaut sagt, erst dann darf es zur Seite gehen.\nFragt später nach Dingen, die nicht im Buch sind, zum Beispiel „Lupe“.\nBittet die Erweiterten, die Seiten nach dem Abc zu ordnen.",
+    "kinder": "Kleben ihre Karte auf die passende Seite.\nSagen: „Esel, E!“ und zeigen auf die E-Seite.\nÜberlegen: „Die Lupe wohnt bei L.“\nOrdnen die Seiten A, E, L, M, O, S.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "6 Seiten A3 mit großen Buchstaben, Klebestifte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Suchwörter"
+     }
+    ],
+    "kommentar": "Erst der Anlaut, dann die Seite: Das ist der Weg, den ein Wörterbuch verlangt.",
+    "kommentarAp": "Die Gruppe berät sich leise. Ein Fehlgriff wird gemeinsam durch Hören gelöst.",
+    "auftrag": [
+     "8 Minuten",
+     "Klebe deine Karte auf die richtige Seite und suche dann mit.",
+     "In der Tischgruppe",
+     "Abc-Leiste, Vorbild an der Seite",
+     "Fertig, wenn deine Karte klebt.",
+     "Ein Kind sagt den Anlaut und zeigt die Seite.",
+     "Klassenbuch"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Sagt den Anlaut und zeigt auf die Seite."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Ordnet die sechs Seiten mit der Abc-Leiste nach dem Abc und bindet sie."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Unser Buch hilft suchen",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Zeigt das Buch und fragt: „Jetzt brauche ich die Ente. Wie finde ich sie?“\nFragt: „Warum finde ich sie diesmal so schnell?“\nZeigt ein Wörterbuch aus der Bücherei: „Auch hier stehen die Wörter nach Buchstaben.“\nDaumenprobe: „Ich weiß, auf welche Seite mein Ding kommt.“",
+    "kinder": "Antworten: „Ente fängt mit E an, die ist auf der E-Seite.“, „Weil gleiche Anfänge zusammen sind.“\nBlättern staunend im großen Buch.\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "fertiges Klassenbuch, ein Grundschulwörterbuch"
+     }
+    ],
+    "kommentar": "Vom eigenen Buch wird der Bogen zum richtigen Wörterbuch geschlagen.",
+    "kommentarAp": "Das eigene Buch würdigt die Beiträge aller."
+   }
+  ],
+  "material": "24 Dinge oder Bilder (siehe Karten), 6 Reifen, Tuch, Korb\nAnlauttabelle, Abc-Leiste\n6 Blätter Tonpapier A3 als Buchseiten und 3 als Reserve, 2 Ringe oder Schnur zum Binden\nKärtchenblatt für 24 Kinder, Buntstifte, Scheren, Klebestifte\n1 Grundschulwörterbuch",
+  "notizen": "Didaktischer Schwerpunkt\n– Kern: Wörter mit gleichem Anfang wohnen zusammen. Deshalb findet man sie wieder.\n– Das Ordnen nach dem Abc ist nur eine Zugabe für Erweiterte.\nOrganisation\n– Nur Dinge mit hörbarem, eindeutigem Anfang: kein Sch, St, Sp, Ei oder Au.\n– Kommen mehr als vier Karten zu einem Buchstaben, bekommt er eine zweite Seite.\n– Wörter mit V oder Ph, bei denen Anlaut und Buchstabe abweichen, heute nicht verwenden.\nDifferenzierung\n– Basis: mit Anlauttabelle, ein Ding aus den Häusern, Buchstabe abschreiben.\n– Erweitert: neues Ding, ganzes Wort, Seiten nach dem Abc ordnen.\nSicherheit\n– Kinderscheren am Tisch benutzen, nichts aus dem Korb essen.\nWenn die Zeit knapp wird\n– Die Buchseiten kleben lassen, das Suchspiel und das Binden an einem anderen Tag.",
+  "sachanalyse": "Ordnung im Wörterbuch\n– Ein Wörterbuch ordnet Wörter nach dem Alphabet, und wer das Abc kennt, findet leichter [[ssf 46]]\n– Gesucht wird zuerst nach dem Anfangsbuchstaben des Wortes [[gwb 5–7]]\n– Manchmal gibt es für einen Laut verschiedene Schreibweisen, etwa Vase und Vogel, die bei V stehen [[gwb 5–7]]\nWozu ein Wörterbuch\n– Wer unsicher ist, wie ein Wort geschrieben wird, kann nachschlagen [[ssf 44]]\n– Alle Wörter eines Grundschulwörterbuchs hat niemand im Kopf, man braucht das Buch als Helfer [[gwb 4]]\n– Erst muss man wissen, wie das Nachschlagen geht, dann kann man es üben [[gwb 4]]\n– Hinten im Wörterbuch gibt es auch Bildwörterbücher für Englisch und Französisch [[gwb 3]]",
+  "lernvoraussetzungen": "Die Kinder sprechen Wörter nach und hören Anlaute mit der Anlauttabelle. Einige Buchstaben schreiben sie schon.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Anlaute in Wörtern hören",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "einzelne Buchstaben nachschreiben",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "in der Gruppe abwarten und zuhören",
+     "kb": "selbst",
+     "tz": [
+      1,
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Manche Kinder nennen den Buchstabennamen statt den Laut."
+    },
+    {
+     "t": "Manche Kinder ordnen nach Aussehen oder Sache statt nach dem Anfang."
+    },
+    {
+     "t": "Manche Kinder halten das Ende eines Wortes für den Anfang."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Anlauttabelle und Abschreiben für die Basis",
+     "art": "diff"
+    },
+    {
+     "t": "Ganzes Wort und Abc-Ordnen für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Echte Dinge zum Anfassen für alle Anlaute",
+     "art": "material"
+    },
+    {
+     "t": "Häuser und Buchseiten vor der Stunde auslegen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können beim Füllen der Häuser nach dem gehörten Anlaut jedes Ding einem Buchstabenhaus zuordnen.",
+   "Die Schülerinnen und Schüler können auf der Buchseitenkarte erkennbar ein eigenes Ding mit seinem Anfangsbuchstaben malen.",
+   "Die Schülerinnen und Schüler können beim Suchspiel im Klassenbuch ohne Raten die richtige Seite aufschlagen.",
+   "Die Schülerinnen und Schüler können am Klassenbuch mit eigenen Worten erklären, warum man ein Ding über seinen Anfangsbuchstaben wiederfindet."
+  ],
+  "vorher": [
+   {
+    "t": "24 Dinge und Bilder sammeln und auf eindeutige Anlaute prüfen",
+    "tage": 3
+   },
+   {
+    "t": "Buchseiten A3 mit großen Buchstaben vorbereiten, Kärtchenblatt kopieren",
+    "tage": 1
+   },
+   {
+    "t": "Dinge in den Korb legen und die Reifen bereitlegen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Buchstabenhäuser",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "A a",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "E e",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "L l",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "M m",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "O o",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "S s",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Suchwörter",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Wo wohnt der Esel?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Wo wohnt der Apfel?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Wo wohnt die Sonne?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Wo wohnt die Orange?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Wo wohnt die Lupe?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Wo wohnt die Melone?",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Die 24 Dinge",
+    "art": "text",
+    "text": "A: Apfel, Ananas (Bild), Ampel (Bild), Affe (Kuscheltier)\nE: Ente, Esel, Elefant, Erdbeere (Bild oder Spielzeug)\nL: Löffel, Lampe (Taschenlampe), Lineal, Laub (Blatt)\nM: Maus, Mütze, Mond (Bild), Milch (leerer Karton)\nO: Orange, Ohr (Bild), Oma (Bild), Ofen (Bild)\nS: Sonne (Bild), Sofa (Puppensofa oder Bild), Socke, Salz (Päckchen)"
+   }
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Meine Buchseite",
+   "s": {
+    "titel": "Meine Buchseite",
+    "groesse": 16
+   },
+   "bs": [
+    {
+     "typ": "aufgabe",
+     "anw": "Male dein Ding.",
+     "z": 0,
+     "loesung": ""
+    },
+    {
+     "typ": "tabelle",
+     "zl": 1,
+     "sp": 1,
+     "kopf": false,
+     "zh": 40,
+     "zellen": [
+      [
+       ""
+      ]
+     ]
+    },
+    {
+     "typ": "tabelle",
+     "zl": 2,
+     "sp": 2,
+     "kopf": false,
+     "breiten": "gleich",
+     "zh": 14,
+     "zellen": [
+      [
+       "Anfangsbuchstabe:",
+       ""
+      ],
+      [
+       "★★★ Mein Wort:",
+       ""
+      ]
+     ]
+    },
+    {
+     "typ": "linie"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Fertig? Male noch ein Ding.",
+     "z": 0,
+     "loesung": ""
+    },
+    {
+     "typ": "tabelle",
+     "zl": 1,
+     "sp": 1,
+     "kopf": false,
+     "zh": 40,
+     "zellen": [
+      [
+       ""
+      ]
+     ]
+    },
+    {
+     "typ": "tabelle",
+     "zl": 2,
+     "sp": 2,
+     "kopf": false,
+     "breiten": "gleich",
+     "zh": 14,
+     "zellen": [
+      [
+       "Anfangsbuchstabe:",
+       ""
+      ],
+      [
+       "★★★ Mein Wort:",
+       ""
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

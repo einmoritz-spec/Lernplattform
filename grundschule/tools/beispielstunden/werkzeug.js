@@ -46,6 +46,13 @@ async function teil(liste, bilder, fest, alles) {
     r.f.push(...fehler.map(x => "Seite: " + x)); if (r.f.length) schlecht++;
     if (r.f.length || r.w.length || alles) console.log(`${r.f.length ? "✗" : "✓"} ${t}${r.f.map(x => "\n   FEHLER " + x).join("")}${r.w.map(x => "\n   Hinweis " + x).join("")}`);
     if (fest && !r.f.length) { for (const x of b.blaetter) if (r.fest[x.id]) x.bs = r.fest[x.id]; fs.writeFileSync(path.join(DATEN, t + ".json"), JSON.stringify(b, null, 1) + "\n"); }
+    /* Karten und Texte: je Eintrag ein Bild mit den ersten vier Druckseiten nebeneinander */
+    if (bilder) for (const x of r.karten || []) {
+      const f = path.join(bilder, `${t.replace("/", "-")}-karten-${x.name}.png`); fs.mkdirSync(bilder, { recursive: true });
+      const k = await g.context().newPage(); await k.setViewportSize({ width: 800, height: 600 });
+      await k.goto(new URL("css/planung-karten.css", BASIS).href); await k.setContent(`<base href="${new URL(".", BASIS).href}"><link rel="stylesheet" href="css/app.css"><link rel="stylesheet" href="css/planung-karten.css"><body class="pk-druck"><style>body{display:flex;gap:6mm;background:#999;zoom:.5;width:max-content}section{background:#fff;flex:none;margin:0!important}.pk-seite{width:190mm;height:276mm}.pk-text{width:210mm;min-height:200mm;box-sizing:border-box}</style>${x.html}`, { waitUntil: "networkidle" });
+      await k.evaluate(() => [...document.querySelectorAll("section")].slice(4).forEach(y => y.remove())); await k.screenshot({ path: f, fullPage: true }); await k.close(); console.log("   Bild " + f);
+    }
     if (bilder) for (const x of r.svg) {
       const f = path.join(bilder, `${t.replace("/", "-")}-${x.name}.png`); fs.mkdirSync(bilder, { recursive: true });
       await g.evaluate(async s => { const d = document.createElement("div"); d.id = "bspBild"; d.style.cssText = "position:fixed;left:0;top:0;width:660px;background:#fff;z-index:99999"; d.innerHTML = s; document.body.append(d); d.firstElementChild.style.cssText = "width:660px;height:auto;display:block;fill:revert;stroke:revert;stroke-width:revert;stroke-linecap:revert;stroke-linejoin:revert"; await Promise.all([...d.querySelectorAll("image, img")].map(b => { const u = b.getAttribute("href") || b.getAttribute("xlink:href") || b.src; if (!u) return; const q = new Image(); q.src = u; return q.decode().catch(() => { }); })); await new Promise(f => requestAnimationFrame(() => requestAnimationFrame(f))); }, x.svg);

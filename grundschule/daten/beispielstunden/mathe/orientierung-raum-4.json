@@ -1,0 +1,699 @@
+{
+ "thema": "mathe/orientierung-raum",
+ "titel": "Posten in Feld C4: Wir planen einen Orientierungslauf für Klasse 2",
+ "kurz": "Die Kinder richten den Schulhofplan aus, verstecken Posten, testen die Karten anderer Gruppen und gestalten eine Laufkarte.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Einen Schulhofplan zur Umgebung ausrichten und Orte für andere mit Planquadrat und Merkpunkten eindeutig angeben",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode",
+    "sozial"
+   ],
+   "leitidee": "Raum und Form",
+   "quelle": {
+    "id": "th26-m-16",
+    "t": "sich im Raum und auf Plänen orientieren"
+   }
+  },
+  "amk": [
+   "Mathematisch modellieren",
+   "Mathematisch darstellen"
+  ],
+  "kinderziel": "Heute plane ich mit meiner Gruppe einen Orientierungslauf, den Zweitklässler schaffen können.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit drei festen Merkpunkten",
+     "mass": "passend zur Umgebung",
+     "inhalt": "den Plan des Schulhofs",
+     "op": "ausrichten"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mathematisch modellieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Plan, auf dem alle großen Merkpunkte beschriftet sind",
+     "erw": "und ergänzt fehlende Dinge lage- und ungefähr größengerecht"
+    },
+    "quelle": {
+     "id": "th26-m-16",
+     "t": "sich im Raum und auf Plänen orientieren"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "für den versteckten Posten",
+     "mass": "eindeutig",
+     "inhalt": "Planquadrat und Merkpunkte",
+     "op": "angeben"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Planquadrat und einem Satz zu einem gut sichtbaren Ort",
+     "erw": "mit zwei Merkpunkten und Schrittzahl"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "nach dem Testlauf",
+     "mass": "mit Belegen aus der Suche",
+     "inhalt": "die Ursache eines Fehlgriffs",
+     "op": "beurteilen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch modellieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit den zwei Ankreuzfeldern „Karte ungenau“ oder „falsch gelesen“",
+     "erw": "mit einem Verbesserungsvorschlag, der auch für andere Posten gilt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in der Gruppe",
+     "mass": "für jüngere Kinder verständlich",
+     "inhalt": "die Laufkarte",
+     "op": "gestalten"
+    },
+    "th": [
+     "sozial",
+     "methode"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit einer klaren Zeile zum eigenen Posten in großer Schrift",
+     "erw": "und begründet eine kurze Reihenfolge aller sechs Posten"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Der Punkt an der Wand",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Hängt einen Plan des Klassenraums verkehrt herum auf, mit einem roten Punkt an einer Stelle.\nSagt nur: „Geh dorthin.“\nLässt zwei Kinder gehen und fragt: „Wo genau bist du? Warum dort?“\nDreht den Plan, bis Tür und Fenster passen, und lässt erneut gehen.",
+    "kinder": "Gehen, landen an verschiedenen Stellen und vergleichen.\nSchlagen vor: „Den Plan drehen, bis die Tür da ist, wo die Tür ist.“\nFassen zusammen: Erst ausrichten, dann gehen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Plan des Klassenraums auf A3, roter Klebepunkt"
+     }
+    ],
+    "kommentar": "Ohne Ausrichten ist jeder Plan mehrdeutig. Das erleben die Kinder mit wenigen Schritten."
+   },
+   {
+    "phase": "Draußen: Plan ausrichten und ergänzen",
+    "min": 18,
+    "soz": [
+     "ga"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Erkunden",
+     "Lerngang"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Teilt Grenzen und Sammelpunkt mit (Karte „Regeln“).\nGibt jeder Gruppe den Plan auf einer Unterlage. „Sucht drei Merkpunkte und dreht den Plan, bis sie in der richtigen Richtung liegen.“\nLässt zwei fehlende Dinge eintragen und fragt: „In welchem Planquadrat? Wie groß im Vergleich zum Nachbarhaus?“",
+    "kinder": "Drehen den Plan, prüfen mit Zeigen: „Tor, Tür, Klettergerüst.“\nTragen Bank, Baum oder Fahrradständer mit einem Symbol ein.\nNennen dazu das Planquadrat.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 Schulhofplan A3 mit Raster, Klemmbrett, Bleistift"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Regeln für draußen"
+     }
+    ],
+    "kommentar": "Plan und Wirklichkeit werden Stück für Stück in Beziehung gesetzt [[pkcwrv]].",
+    "auftrag": [
+     "18 Minuten",
+     "Dreht euren Plan passend und zeichnet zwei fehlende Dinge ein.",
+     "In der Vierergruppe: Planhalter, Zeiger, Zeichner, Prüfer",
+     "Merkpunkte auf dem Plan, Lehrkraft",
+     "Fertig, wenn der Plan passt und zwei Dinge eingetragen sind.",
+     "Die Prüfer zeigen Ding und Stelle auf dem Plan",
+     "Unser Schulhofplan"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Arbeitet mit dem Plan, auf dem alle großen Merkpunkte beschriftet sind, und trägt Bank und Baum ein."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Misst zusätzlich Abstände in Schritten und zeichnet danach Größen und Lage ein."
+     }
+    ]
+   },
+   {
+    "phase": "Posten verstecken",
+    "min": 14,
+    "soz": [
+     "ga"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Gibt jeder Gruppe einen Umschlag mit Stempel und die erste Seite des Blattes.\nSagt: „Sucht einen erlaubten Ort. Beschreibt ihn so, dass eine Gruppe ihn ohne euch findet. Macht das Kreuz in euren Plan.“\nPrüft bei jeder Gruppe das Kreuz.\nLässt die Zettel und Pläne verdeckt einsammeln.",
+    "kinder": "Wählen einen Ort, befestigen den Umschlag, schreiben Planquadrat und Merkpunkte auf und kreuzen im Plan.\nLesen sich den Satz gegenseitig vor und bessern nach.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "6 Umschläge mit je 1 Stempel, Stempelkissen oder Stifte, Klebeband"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Wörter zum Beschreiben"
+     }
+    ],
+    "kommentar": "Der Posten liegt nur da, wo die Gruppe ihn sicher angeben kann. Die Angabe mit Planquadrat verlangt genaues Lesen des Rasters.",
+    "auftrag": [
+     "14 Minuten",
+     "Versteckt euren Posten und beschreibt die Stelle.",
+     "In der Vierergruppe",
+     "Wörterkarte, Plan",
+     "Fertig, wenn Umschlag, Kreuz und Zettel da sind.",
+     "Ein Kind liest vor, die anderen zeigen den Ort",
+     "Unser Posten"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Versteckt an einem gut sichtbaren Ort und schreibt Planquadrat und einen Merkpunkt."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibt Planquadrat, zwei Merkpunkte und eine Schrittzahl."
+     }
+    ]
+   },
+   {
+    "phase": "Testlauf mit Fehlersuche",
+    "min": 20,
+    "soz": [
+     "ga"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Erkunden",
+     "Gruppentausch"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Lässt je zwei Gruppen Zettel und Plan tauschen (1 und 2, 3 und 4, 5 und 6).\nSagt: „Nur Karte und Zettel. Wer den Posten findet, stempelt und kommt zurück.“\nNach 7 Minuten treffen sich die zwei Gruppen an beiden Posten: „Woran lag es?“\nZweite Runde mit neuen Partnern (1 und 3, 2 und 5, 4 und 6).",
+    "kinder": "Richten den Plan aus, suchen nach dem Zettel und stempeln.\nSprechen mit der Partnergruppe und kreuzen auf dem eigenen Blatt an.\nNotieren eine Verbesserung.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Zettel und Pläne der Gruppen"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die Rückmeldung kommt aus der Sache: Der Posten wird gefunden oder nicht. Die Frage nach der Ursache trennt Zeichnen, Beschreiben und Lesen.",
+    "auftrag": [
+     "20 Minuten",
+     "Findet fremde Posten nur mit Karte und Zettel und klärt jeden Fehlgriff.",
+     "Gruppe mit Gruppe",
+     "Sammelpunkt, Ankreuzfelder",
+     "Fertig, wenn zwei Posten gesucht und die Ursachen angekreuzt sind.",
+     "Stempel auf eurem Zettel",
+     "Testlauf"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Die Gruppen 1 und 2 suchen zuerst gegenseitig ihre Posten und lesen den Zettel laut vor."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Sucht den schwierigsten Posten und nennt, wie man die Beschreibung kürzen könnte."
+     }
+    ]
+   },
+   {
+    "phase": "Die Laufkarte für Klasse 2",
+    "min": 20,
+    "soz": [
+     "ga"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben",
+     "Präsentation"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Legt die große Laufkarte (Seite 2) aus: „Jede Gruppe schreibt ihren Posten in ihre Zeile und setzt das Kreuz in den großen Plan.“\nWährend eine Gruppe schreibt, formulieren die anderen ihren Satz auf Schmierpapier und lesen ihn einer Nachbargruppe vor.\nFragt die Plan-Profis: „In welcher Reihenfolge läuft man am kürzesten?“\nSagt: „Plan mit Kreuzen und Laufkarte kopiere ich für die zweite Klasse.“",
+    "kinder": "Überarbeiten den eigenen Satz in kurzen, klaren Worten.\nTragen nacheinander ein und setzen das Kreuz.\nDie Plan-Profis zeichnen ihren Plan, legen die Nummern fest und begründen: „So läuft man nicht zweimal über den Hof.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "1 großer Schulhofplan, dicke Stifte"
+     }
+    ],
+    "kommentar": "Für Jüngere zu schreiben zwingt zu kurzen, eindeutigen Sätzen. Die Reihenfolge verlangt, Wege auf dem Plan zu vergleichen.",
+    "auftrag": [
+     "20 Minuten",
+     "Schreibt eine Zeile für die Laufkarte, die Zweitklässler verstehen.",
+     "In der Vierergruppe",
+     "Testlauf-Notizen, Wörterkarte",
+     "Fertig, wenn Zeile und Kreuz eingetragen sind.",
+     "Eine Nachbargruppe liest und zeigt den Ort",
+     "Laufkarte"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Schreibt Feld und kurzen Satz groß in die Zeile und malt das Kreuz."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zeichnet den Schrittplan, bestimmt die Reihenfolge der sechs Posten und begründet sie."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Was macht eine Karte gut?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Zielscheibe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Fragt: „Welcher Fehler ist euch beim Testen passiert? Was muss jede gute Laufkarte können?“\nSchreibt die Kriterien auf.\nZielscheibe: „Ich kann einen Ort so beschreiben, dass ihn andere finden.“",
+    "kinder": "Nennen Beispiele: „Wir haben neben geschrieben, aber nicht links oder rechts.“\nStellen Kriterien auf: passend drehen, Feld, fester Merkpunkt, genaue Lage.\nKleben ihren Punkt.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Zielscheibe, 24 Klebepunkte"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafelpapier"
+     }
+    ],
+    "kommentar": "Die Kriterien stammen aus den eigenen Fehlern und gelten auch für den echten Lauf."
+   }
+  ],
+  "material": "Je Gruppe (6 Gruppen): Schulhofplan A3 mit Raster A bis F und 1 bis 5, Klemmbrett, Bleistift, 1 Umschlag mit Stempel\nLehrkraft: 1 Plan des Klassenraums A3, 1 großer Schulhofplan, Stempelkissen, Klebeband, Zielscheibe, 24 Klebepunkte, Pfeife",
+  "notizen": "Didaktischer Schwerpunkt\n– Kern: Ein Plan hilft erst ausgerichtet. Ein Ort ist erst mit Planquadrat und festem Merkpunkt eindeutig.\n– Der Schrittplan ist eine Skizze, Maßstab wird nicht berechnet.\nVorbereitung des Plans\n– Hauswand, Tor, Klettergerüst und Wege von oben zeichnen, Bank, Baum und Fahrradständer weglassen. Raster A bis F waagerecht, 1 bis 5 senkrecht.\nDifferenzierung\n– Basis: beschrifteter Plan, sichtbare Posten, kurze Sätze.\n– Erweitert: Schrittmaße, eigener Plan, Reihenfolge begründen.\nSchnelle Gruppen\n– Suchen einen dritten Posten.\nSicherheit\n– Nur innerhalb der vereinbarten Grenzen, die Lehrkraft sieht alle. Keine Posten an Straße, Treppen, Wasser oder in Höhe. Beim Pfiff kommen alle zum Sammelpunkt.\nWenn die Zeit knapp wird\n– Nur eine Testrunde. Die Laufkarte wird nach der Stunde fertig geschrieben.",
+  "sachanalyse": "Orientierung mit Plänen\n– Lagepläne und Wegbeschreibungen werden analog und digital erstellt und zur Orientierung genutzt [[pkcwrv]]\n– Kinder sollen sich nach Plänen im Raum zurechtfinden und bewegen [[pkcwrv]]\n– Die räumliche Orientierung heißt, sich selbst gedanklich richtig in eine Situation einzuordnen [[pkcsom 2]]\nRäumliche Beziehungen\n– Beziehungen zwischen Objekten sollen auf den eigenen oder einen fremden Standort bezogen beschrieben werden [[pkcwvw]]\n– Kinder sollen Teilfiguren aus einem unübersichtlichen Hintergrund erkennen und herauslösen können [[pkcwvw]]\n– Darstellungen wie Baupläne und wirkliche Objekte werden zueinander in Beziehung gesetzt [[pkcwro]]\nGenaue Sprache\n– „Daneben“ allein reicht oft nicht, links oder rechts muss dazu [[pkckbes 6]]",
+  "lernvoraussetzungen": "Die Kinder kennen Draufsichten einfacher Räume, lesen Planquadrate aus Buchstabe und Zahl nach kurzer Einführung und arbeiten draußen in Gruppen mit Regeln.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Planquadrate wie C4 auf einem Raster finden",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "eine Draufsicht als Bild von oben deuten",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "Gruppenrollen verlässlich übernehmen",
+     "kb": "selbst",
+     "tz": [
+      1,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Ein Plan wird immer so gehalten, dass die Schrift lesbar ist."
+    },
+    {
+     "t": "Wenn man selbst den Ort kennt, reicht ein ungefährer Hinweis."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Beschrifteter Plan und sichtbare Orte für Kinder mit Orientierungsschwierigkeiten",
+     "art": "diff"
+    },
+    {
+     "t": "Schrittplan und Reihenfolge für sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Grenzen und Sammelpunkt vorher ablaufen",
+     "art": "orga"
+    },
+    {
+     "t": "Wörterkarte mit Lagewörtern und Satzanfang",
+     "art": "sprache"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Schulhofplan von oben mit Raster zeichnen und sieben Mal auf A3 kopieren (6 Gruppen, 1 groß)",
+    "tage": 5
+   },
+   {
+    "t": "Gelände prüfen, Grenzen und Sammelpunkt festlegen, mit der Schulleitung klären",
+    "tage": 5
+   },
+   {
+    "t": "Plan des Klassenraums auf A3 zeichnen",
+    "tage": 2
+   },
+   {
+    "t": "Blatt b1 je Gruppe doppelseitig oder einzeln kopieren, Seite 2 einmal groß",
+    "tage": 1
+   },
+   {
+    "t": "6 Umschläge mit Stempeln bestücken",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Regeln für draußen",
+    "art": "text",
+    "text": "Ihr bleibt innerhalb der Grenzen.\nIhr geht als Gruppe zusammen.\nBeim Pfiff kommt ihr sofort zum Sammelpunkt.\nNichts wird auf Mauern, Bäume oder an Treppen gehängt."
+   },
+   {
+    "id": "k2",
+    "name": "Wörter zum Beschreiben",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "vor, hinter, neben (links, rechts)",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "unter, über, zwischen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Schritte vom … entfernt",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Gehe von … in Richtung …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Planquadrat: Buchstabe, dann Zahl",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   }
+  ],
+  "ziele": [
+   "Der Schüler kann mit drei festen Merkpunkten passend zur Umgebung den Plan des Schulhofs ausrichten.",
+   "Der Schüler kann für den versteckten Posten eindeutig Planquadrat und Merkpunkte angeben.",
+   "Der Schüler kann nach dem Testlauf mit Belegen aus der Suche die Ursache eines Fehlgriffs beurteilen.",
+   "Der Schüler kann in der Gruppe für jüngere Kinder verständlich die Laufkarte gestalten."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Posten und Laufkarte",
+   "s": {
+    "titel": "Unser Orientierungslauf",
+    "groesse": 13,
+    "lin": "3"
+   },
+   "bs": [
+    {
+     "typ": "text",
+     "text": "**Unser Posten** (Gruppe: ........)"
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Unser Posten liegt in Planquadrat",
+       ""
+      ],
+      [
+       "Merkpunkt in der Nähe",
+       ""
+      ],
+      [
+       "Genaue Stelle (vor, hinter, neben, unter …)",
+       ""
+      ]
+     ],
+     "zl": 3,
+     "sp": 2,
+     "kopf": false,
+     "zh": 18,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau"
+    },
+    {
+     "typ": "abstand",
+     "h": 6
+    },
+    {
+     "typ": "text",
+     "text": "**Testlauf:** Die andere Gruppe hat den Posten gefunden:  ☐ sofort   ☐ nach Suchen   ☐ nicht\nWoran lag es?  ☐ Karte ungenau   ☐ Karte falsch gelesen\nSo verbessern wir unsere Beschreibung:"
+    },
+    {
+     "typ": "linien",
+     "z": 4,
+     "lin": "3",
+     "modus": "leer",
+     "text": ""
+    },
+    {
+     "typ": "umbruch"
+    },
+    {
+     "typ": "text",
+     "text": "**Laufkarte für Klasse 2:** Dreht den Plan so, wie der Schulhof vor euch liegt. Holt an jedem Posten den Stempel."
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Posten",
+       "Feld",
+       "Hier findest du ihn",
+       "Stempel"
+      ],
+      [
+       "1",
+       "",
+       "",
+       ""
+      ],
+      [
+       "2",
+       "",
+       "",
+       ""
+      ],
+      [
+       "3",
+       "",
+       "",
+       ""
+      ],
+      [
+       "4",
+       "",
+       "",
+       ""
+      ],
+      [
+       "5",
+       "",
+       "",
+       ""
+      ],
+      [
+       "6",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 7,
+     "sp": 4,
+     "kopf": true,
+     "zh": 17,
+     "align": "links",
+     "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "grau"
+    },
+    {
+     "typ": "abstand",
+     "h": 6
+    },
+    {
+     "typ": "text",
+     "text": "**Für Plan-Profis:** Zeichnet hier euren Plan aus Schrittmaßen (ein Kästchen sind 10 Schritte)."
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "",
+       "A",
+       "B",
+       "C",
+       "D",
+       "E",
+       "F"
+      ],
+      [
+       "1",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "2",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "3",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "4",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "5",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 6,
+     "sp": 7,
+     "kopf": true,
+     "zh": 13,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau"
+    }
+   ]
+  }
+ ]
+}

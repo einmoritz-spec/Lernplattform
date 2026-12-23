@@ -1,0 +1,773 @@
+{
+ "thema": "mathe/einspluseins",
+ "titel": "Wieso steht in der schrägen Reihe der Plustafel immer 12?",
+ "kurz": "Die Kinder puzzeln die große Plustafel, entdecken die schräge Reihe der 12 und erklären sie, indem sie ein Plättchen umdrehen.",
+ "klasse": "2",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Gegensinniges Verändern beim vorteilhaften Rechnen nutzen, beschreiben und darstellen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Zahl und Operation",
+   "quelle": {
+    "id": "th26-m-3",
+    "t": "Zahlbeziehungen (z. B. Zerlegungen) und Rechengesetze (z. B. Kommutativität, Assoziativität, gleich- und gegensinniges Verändern) beim vorteilhaften Rechnen nutzen, beschreiben und darstellen"
+   }
+  },
+  "amk": [
+   "Mathematisch argumentieren",
+   "Mathematisch darstellen"
+  ],
+  "kinderziel": "Heute finden wir heraus, warum in einer Reihe der Plustafel immer 12 herauskommt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Zusammensetzen eines Stücks der Plustafel",
+     "mass": "richtig",
+     "inhalt": "die Aufgabenkarten nach erster und zweiter Zahl",
+     "op": "ordnen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Stück aus 15 Karten und dem Zwanzigerfeld daneben",
+     "erw": "mit dem Stück aus 20 Karten und einem Grund für jede Lage"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Zwanzigerfeld",
+     "mass": "nachvollziehbar",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum das Ergebnis gleich bleibt, wenn eine Zahl um 1 größer und die andere um 1 kleiner wird"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "durch Umdrehen eines Plättchens und den Satz „Eins weniger rot, eins mehr blau.“",
+     "erw": "mit einem Satz, der beide Zahlen und das Ergebnis nennt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an einer Richtung der Plustafel",
+     "mass": "in einem Satz mit „Immer wenn …, dann …“",
+     "inhalt": "die Veränderung von Zahlen und Ergebnis",
+     "op": "beschreiben"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit vorgegebenem Satzanfang und drei Karten in einer Reihe",
+     "erw": "mit zwei Richtungen im Vergleich"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "bei Plusaufgaben mit 9 oder 8",
+     "mass": "richtig",
+     "inhalt": "eine schwere Aufgabe in eine Aufgabe mit 10",
+     "op": "umwandeln"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Zwanzigerfeld und Aufgaben mit 9",
+     "erw": "ohne Material und mit allen Aufgaben, die 14 ergeben"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in der Tischgruppe",
+     "mass": "abwechselnd und verständlich",
+     "inhalt": "die Lage der eigenen Karten",
+     "op": "erklären"
+    },
+    "th": [
+     "sozial"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Die Karte liegt hier, weil …“",
+     "erw": "mit Nachfragen an die anderen Kinder"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Die Tafel ist zerfallen",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Erzählen",
+     "Brainstorming"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt die Karten 6 + 6 und 7 + 5 in die Mitte und wartet.\nFragt: „Was haben die beiden gemeinsam?“\nFragt weiter: „Wie viele Aufgaben mit 12 gibt es wohl? Und wo liegen sie, wenn wir alle Aufgaben ordnen?“ Schreibt Vermutungen an.\nZeigt sechs Umschläge: „Die große Plustafel ist in sechs Stücke zerfallen. Jede Gruppe baut eines.“\nLegt mit fünf Karten vor: nach rechts bleibt die erste Zahl gleich, nach unten die zweite.",
+    "kinder": "Sagen: „Beide sind 12.“\nVermuten eine Anzahl und einen Ort: „Die liegen nebeneinander“ oder „überall verteilt“.\nLegen mit dem Finger in der Luft, wo 6 + 7 und wo 7 + 6 neben 6 + 6 liegen müsste.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "5 große Karten: 6 + 6, 7 + 5, 6 + 7, 7 + 6, 6 + 5"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild und Lösungen"
+     }
+    ],
+    "kommentar": "Die Frage nach dem Ort gibt dem Ordnen ein Ziel. Das Anlegen an wenigen Karten klärt die Regel der Tafel, ohne sie fertig zu zeigen."
+   },
+   {
+    "phase": "Puzzle: Unser Stück Plustafel",
+    "min": 18,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Lernwerkstatt"
+    ],
+    "tz": [
+     1,
+     5
+    ],
+    "lehrer": "Gibt jeder Gruppe einen Umschlag und einen Bogen Tonpapier als Unterlage.\nSagt: „Legt euer Stück. Kleine Zahlen kommen links und oben hin. Wer eine Karte legt, sagt, warum sie dort liegt.“\nFragt am Tisch: „Zeig mir eine Zeile. Was bleibt gleich?“ und „Welche Karte käme rechts daneben, wenn dein Stück größer wäre?“\nSchnelle Gruppen rechnen reihum: Ein Kind zeigt, eines nennt das Ergebnis.",
+    "kinder": "Ziehen reihum eine Karte und legen sie.\nBegründen: „7 + 3 liegt unter 6 + 3, weil die erste Zahl um eins größer ist.“\nPrüfen am Ende jede Zeile und jede Spalte.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Aufgabenkarten Reihe 1 bis 5"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Aufgabenkarten Reihe 6 bis 10"
+     },
+     {
+      "typ": "frei",
+      "name": "6 Umschläge und 6 Bögen Tonpapier"
+     }
+    ],
+    "kommentar": "Jede Karte hat genau einen Platz, der sich aus beiden Zahlen ergibt. So entsteht die Ordnung, auf der alle Entdeckungen beruhen.",
+    "auftrag": [
+     "18 Minuten",
+     "Baut euer Stück der Plustafel.",
+     "In der Vierergruppe, reihum eine Karte",
+     "Beispielkarten aus dem Kreis, Zwanzigerfeld",
+     "Fertig, wenn jede Karte liegt und jede Zeile stimmt.",
+     "Zeile für Zeile mit dem Finger prüfen",
+     "Tafelpuzzle"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zwei Gruppen bauen ein Stück aus 5 Zeilen und 3 Spalten (Umschlag A oder D, 15 Karten). Neben ihnen liegt ein Zwanzigerfeld zum Nachlegen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zwei Gruppen bauen die Mittelstücke (Umschlag B oder E, 20 Karten) und nennen zu jeder Karte den Grund für ihren Platz."
+     },
+     {
+      "n": "Alle anderen",
+      "t": "Zwei Gruppen bauen die Stücke C und F mit 15 Karten."
+     }
+    ]
+   },
+   {
+    "phase": "Die Riesentafel: Wo ist die 12?",
+    "min": 12,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Präsentation",
+     "Beobachten"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Lässt die Gruppen ihre Stücke auf dem Boden an den richtigen Platz schieben: oben A, B, C, darunter D, E, F.\nFragt: „Woran seht ihr, dass euer Stück richtig liegt?“\nGibt neun gelbe Klebepunkte aus: „Findet alle Aufgaben mit 12.“\nFragt: „Was fällt euch an den gelben Punkten auf? Haben wir alle?“\nFotografiert die Tafel.",
+    "kinder": "Schieben die Stücke zusammen und prüfen die Nahtstellen.\nSuchen die Aufgaben von 2 + 10 bis 10 + 2 und kleben die Punkte auf.\nSagen: „Die gelben Karten gehen schräg.“ „Von Karte zu Karte wird die erste Zahl größer und die zweite kleiner.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "9 gelbe Klebepunkte, Kamera oder Tablet"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild und Lösungen"
+     }
+    ],
+    "kommentar": "Erst an der ganzen Tafel wird die schräge Reihe sichtbar. Die Punkte heben sie heraus, die Begründung folgt am Material."
+   },
+   {
+    "phase": "Bewegungspause: Eins hin, eins her",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Holt 6 Kinder nach links und 6 nach rechts. Ruft: „Eins wechselt!“\nFragt nach jedem Wechsel: „Wie viele sind links, wie viele rechts, wie viele zusammen?“\nLässt danach alle zu zweit mit den Fingern dasselbe spielen.",
+    "kinder": "Ein Kind geht hinüber. Die anderen rufen: „7 und 5, zusammen immer noch 12.“\nZu zweit: Ein Kind nimmt einen Finger weg, das andere einen dazu.",
+    "medien": [],
+    "kommentar": "Das Wechseln zeigt mit dem eigenen Körper, dass niemand dazukommt und niemand geht. Zugleich bewegen sich alle."
+   },
+   {
+    "phase": "Warum bleibt es 12?",
+    "min": 12,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerinterview"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Macht am großen Zwanzigerfeld vor: 6 rote oben, 6 blaue unten. Dreht ein blaues Plättchen um und legt es zu den roten.\nFragt: „Was ist jetzt anders? Was ist gleich?“\nVerteilt Zwanzigerfelder, Wendeplättchen und das Blatt, Aufgaben 1 und 2.\nFragt einzelne Paare: „Erkläre es mir an deinen Plättchen, ohne das Ergebnis zu rechnen.“",
+    "kinder": "Legen 6 + 6, drehen ein Plättchen um und lesen 7 + 5, dann 8 + 4 und 9 + 3.\nErklären einander: „Aus blau wird rot. Es kommt keins dazu.“\nSchreiben oder malen ihren Grund.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar 1 Zwanzigerfeld und 12 Wendeplättchen"
+     }
+    ],
+    "kommentar": "Das Umdrehen macht gegensinniges Verändern zu einer einzigen Handlung. So kann die Begründung an etwas Sichtbarem hängen.",
+    "auftrag": [
+     "12 Minuten",
+     "Lege, drehe ein Plättchen um und erkläre.",
+     "Zu zweit, abwechselnd drehen",
+     "Zwanzigerfeld, Satzanfang „Eins weniger …“",
+     "Fertig, wenn Aufgaben 1 und 2 gelöst sind ist.",
+     "Partnerkind hört zu und nickt oder fragt nach",
+     "Blatt, Aufgaben 1 und 2"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legen jede Aufgabe mit Plättchen und sagen bei jedem Umdrehen, was mit rot und blau passiert."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Sagen vor dem Umdrehen die nächste Aufgabe voraus und begründen mit beiden Zahlen."
+     }
+    ]
+   },
+   {
+    "phase": "Forschergang: Immer wenn …, dann …",
+    "min": 18,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden",
+     "Galeriegang"
+    ],
+    "tz": [
+     3,
+     5
+    ],
+    "lehrer": "Jede Gruppe holt ihr Stück zurück und legt es wieder aus.\nGibt jeder Gruppe eine Richtung: A und D nach rechts, C und F nach unten, B und E schräg nach rechts unten.\nSagt: „Legt drei Karten in eurer Richtung heraus. Was passiert mit den Zahlen und mit dem Ergebnis? Schreibt euren Satz auf den Streifen.“\nStartet nach 10 Minuten den Galeriegang: Jede Gruppe besucht zwei Tische mit anderer Richtung.",
+    "kinder": "Untersuchen drei Karten nebeneinander, untereinander oder schräg.\nSchreiben zum Beispiel: „Immer wenn ich nach rechts gehe, dann wird das Ergebnis um 1 größer.“\nPrüfen am fremden Tisch den Satz mit einer eigenen Karte.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Satzstreifen"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 dicker Stift"
+     }
+    ],
+    "kommentar": "Der Vergleich mit den anderen Richtungen schärft, was an der schrägen 12er-Reihe besonders ist: Nur dort bleibt das Ergebnis gleich.",
+    "auftrag": [
+     "18 Minuten",
+     "Findet, was in eurer Richtung passiert.",
+     "In der Gruppe, dann Besuch bei zwei Tischen",
+     "Satzstreifen „Immer wenn …, dann …“",
+     "Fertig, wenn euer Satz auf dem Streifen steht.",
+     "Besuchergruppe prüft den Satz mit einer Karte",
+     "Forschergang"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Lesen die drei Karten laut mit Ergebnis vor und ergänzen den Satzanfang mündlich, ein Kind schreibt."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Untersuchen zusätzlich die Schräge nach links unten und erklären den Unterschied zu ihrer Richtung."
+     }
+    ]
+   },
+   {
+    "phase": "Anwenden: Mach eine 10 daraus",
+    "min": 7,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Selbstkontrolle"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Schreibt 9 + 5 an: „Welche leichte Aufgabe hat dasselbe Ergebnis?“\nLässt die Aufgaben 3 und 4 bearbeiten.\nLegt die Lösungen zur Kontrolle vorn aus.",
+    "kinder": "Nennen 10 + 4 und begründen: „Eins wandert von der 5 zur 9.“\nWandeln die Aufgaben um. Schnelle suchen alle Aufgaben mit 14.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Die Entdeckung wird zum Rechenvorteil. Die 14er-Aufgabe verlangt, die schräge Reihe im Kopf zu finden.",
+    "auftrag": [
+     "7 Minuten",
+     "Mache aus schweren Aufgaben leichte.",
+     "Jedes Kind für sich",
+     "Zwanzigerfeld",
+     "Fertig, wenn Aufgabe 3 gelöst ist.",
+     "Lösungsblatt vorn",
+     "Blatt, Aufgaben 3 und 4"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Aufgabe 3 mit Zwanzigerfeld: zuerst die 9 zur 10 auffüllen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Aufgabe 3 im Kopf, dann Aufgabe 4 mit drei Sternen."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Das Geheimnis der schrägen Reihe",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Legt das Foto oder drei gelbe Karten aus: „Ein Kind aus der Nachbarklasse fragt: Wieso steht da immer 12?“\nFragt: „Gibt es so eine Reihe auch für 14? Wie viele Karten hat sie?“\nHängt die Satzstreifen an die Tafel.\nDaumenprobe: „Ich kann erklären, warum das Ergebnis gleich bleibt.“",
+    "kinder": "Erklären mit eigenen Worten: „Eine Zahl wird größer, die andere genauso viel kleiner.“\nZählen oder begründen: 4 + 10 bis 10 + 4, also 7 Karten.\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild und Lösungen"
+     }
+    ],
+    "kommentar": "Die Übertragung auf 14 zeigt, ob die Kinder das Muster verstanden haben und nicht nur die gelbe Reihe wiedererkennen."
+   }
+  ],
+  "material": "Je Paar (12 Paare): 1 Zwanzigerfeld, 12 Wendeplättchen rot/blau\nLehrkraft: großes Zwanzigerfeld mit Wendeplättchen, 5 große Aufgabenkarten, 9 gelbe Klebepunkte, Kamera oder Tablet\nJe Gruppe (6 Gruppen): Tonpapier als Unterlage, 1 Umschlag, 1 dicker Stift\nJe Kind: Blatt „Immer 12“, Bleistift",
+  "notizen": "Didaktischer Schwerpunkt\n– Kern: Wird eine Zahl um 1 größer und die andere um 1 kleiner, bleibt die Summe gleich.\n– Die Tafel liefert die Entdeckung, das Umdrehen eines Plättchens die Begründung.\n– Erwartete Schwierigkeit: Kinder rechnen jede Karte einzeln. Dann nur nach den beiden Zahlen fragen, nicht nach dem Ergebnis.\nDifferenzierung\n– Basis: kleineres Tafelstück, Zwanzigerfeld, Satzanfänge.\n– Erweitert: Mittelstück mit Begründung, Aufgaben mit 14 aus dem Kopf.\n– Frühe Gruppen beim Puzzle üben die Ergebnisse reihum. Frühe Kinder beim Anwenden erfinden eine neue schräge Reihe.\nPlan B\n– Ist zu wenig Platz am Boden, die Stücke auf zusammengeschobenen Tischen auslegen.\nWenn die Zeit knapp wird\n– Beim Forschergang nur einen Besuchstisch. Aufgabe 4 wird Zusatz.",
+  "sachanalyse": "Ausgleichen und Ableiten\n– Bei einer Ausgleichsaufgabe wird ein Summand um 1 verändert und der andere gegensinnig um 1, das Ergebnis bleibt gleich [[pkarsv 38]]\n– Aus 9 + 4 wird so 10 + 3, man spricht von der Konstanz der Summe [[pkarsv 38]]\n– Aufgaben mit einem Summanden 9 lassen sich über die Nachbaraufgaben mit 10 lösen [[pka11t 1]]\n– 20 von 32 Aufgaben mit Zehnerübergang können mithilfe von Nachbaraufgaben gelöst werden [[pka11t 1]]\nDie Einspluseinstafel\n– An der Tafel kann gefragt werden, welche Aufgabe neben, über oder unter einer anderen liegt [[pka11t 2]]\n– Ausschnitte der Tafel mit Aufgabenkärtchen werden zusammengesetzt [[pka11t 2]]\n– Bei Entdeckerpäckchen lenken Farben, Pfeile und Plättchen den Blick auf Beziehungen zwischen Aufgaben [[pkagas pkagas:1]]\nÜben mit Zusammenhang\n– Beim produktiven Üben arbeiten alle an denselben Zusammenhängen nach ihren Möglichkeiten, die Rückmeldung kommt oft aus der Sache [[wittm90 157, 159, 161]]\n– Lernschwache Kinder brauchen gerade größere Zusammenhänge [[wittm90 160]]",
+  "lernvoraussetzungen": "Die Kinder können im Zahlenraum bis 20 mit Material addieren und kennen das Zwanzigerfeld. Sie lesen Plusaufgaben sicher und schreiben kurze Sätze mit Hilfe.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Plusaufgaben bis 20 mit Material lösen",
+     "kb": "sach",
+     "tz": [
+      1,
+      4
+     ]
+    },
+    {
+     "t": "in der Gruppe reihum arbeiten",
+     "kb": "selbst",
+     "tz": [
+      5
+     ]
+    },
+    {
+     "t": "einen Satzanfang ergänzen",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Wenn sich eine Zahl ändert, muss sich auch das Ergebnis ändern."
+    },
+    {
+     "t": "Die Aufgaben der Tafel muss man einzeln ausrechnen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Kleines Tafelstück, Zwanzigerfeld und Satzanfänge für Kinder mit Unterstützungsbedarf",
+     "art": "diff"
+    },
+    {
+     "t": "Mittelstücke und die Aufgaben mit 14 für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter Zeile, Spalte, schräg mit Gesten einführen",
+     "art": "sprache"
+    },
+    {
+     "t": "Umschläge nach Stücken sortiert bereitlegen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann beim Zusammensetzen eines Stücks der Plustafel richtig die Aufgabenkarten nach erster und zweiter Zahl ordnen.",
+   "Der Schüler kann am Zwanzigerfeld nachvollziehbar begründen, warum das Ergebnis gleich bleibt, wenn eine Zahl um 1 größer und die andere um 1 kleiner wird.",
+   "Der Schüler kann an einer Richtung der Plustafel in einem Satz mit „Immer wenn …, dann …“ die Veränderung von Zahlen und Ergebnis beschreiben.",
+   "Der Schüler kann bei Plusaufgaben mit 9 oder 8 richtig eine schwere Aufgabe in eine Aufgabe mit 10 umwandeln.",
+   "Der Schüler kann in der Tischgruppe abwechselnd und verständlich die Lage der eigenen Karten erklären."
+  ],
+  "vorher": [
+   {
+    "t": "Aufgabenkarten auf festes Papier drucken, schneiden und auf sechs Umschläge verteilen: A (Zeilen 1 bis 5, zweite Zahl 1 bis 3), B (4 bis 7), C (8 bis 10), D, E, F ebenso für die Zeilen 6 bis 10",
+    "tage": 3
+   },
+   {
+    "t": "Freien Platz für eine Tafel von etwa 10 mal 10 Karten am Boden planen",
+    "tage": 1
+   },
+   {
+    "t": "Zwanzigerfelder, Wendeplättchen und Blätter bereitlegen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Aufgabenkarten Reihe 1 bis 5",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {"v":"1 + 1","r":"","bild":""},
+     {"v":"1 + 2","r":"","bild":""},
+     {"v":"1 + 3","r":"","bild":""},
+     {"v":"1 + 4","r":"","bild":""},
+     {"v":"1 + 5","r":"","bild":""},
+     {"v":"1 + 6","r":"","bild":""},
+     {"v":"1 + 7","r":"","bild":""},
+     {"v":"1 + 8","r":"","bild":""},
+     {"v":"1 + 9","r":"","bild":""},
+     {"v":"1 + 10","r":"","bild":""},
+     {"v":"2 + 1","r":"","bild":""},
+     {"v":"2 + 2","r":"","bild":""},
+     {"v":"2 + 3","r":"","bild":""},
+     {"v":"2 + 4","r":"","bild":""},
+     {"v":"2 + 5","r":"","bild":""},
+     {"v":"2 + 6","r":"","bild":""},
+     {"v":"2 + 7","r":"","bild":""},
+     {"v":"2 + 8","r":"","bild":""},
+     {"v":"2 + 9","r":"","bild":""},
+     {"v":"2 + 10","r":"","bild":""},
+     {"v":"3 + 1","r":"","bild":""},
+     {"v":"3 + 2","r":"","bild":""},
+     {"v":"3 + 3","r":"","bild":""},
+     {"v":"3 + 4","r":"","bild":""},
+     {"v":"3 + 5","r":"","bild":""},
+     {"v":"3 + 6","r":"","bild":""},
+     {"v":"3 + 7","r":"","bild":""},
+     {"v":"3 + 8","r":"","bild":""},
+     {"v":"3 + 9","r":"","bild":""},
+     {"v":"3 + 10","r":"","bild":""},
+     {"v":"4 + 1","r":"","bild":""},
+     {"v":"4 + 2","r":"","bild":""},
+     {"v":"4 + 3","r":"","bild":""},
+     {"v":"4 + 4","r":"","bild":""},
+     {"v":"4 + 5","r":"","bild":""},
+     {"v":"4 + 6","r":"","bild":""},
+     {"v":"4 + 7","r":"","bild":""},
+     {"v":"4 + 8","r":"","bild":""},
+     {"v":"4 + 9","r":"","bild":""},
+     {"v":"4 + 10","r":"","bild":""},
+     {"v":"5 + 1","r":"","bild":""},
+     {"v":"5 + 2","r":"","bild":""},
+     {"v":"5 + 3","r":"","bild":""},
+     {"v":"5 + 4","r":"","bild":""},
+     {"v":"5 + 5","r":"","bild":""},
+     {"v":"5 + 6","r":"","bild":""},
+     {"v":"5 + 7","r":"","bild":""},
+     {"v":"5 + 8","r":"","bild":""},
+     {"v":"5 + 9","r":"","bild":""},
+     {"v":"5 + 10","r":"","bild":""}
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Aufgabenkarten Reihe 6 bis 10",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {"v":"6 + 1","r":"","bild":""},
+     {"v":"6 + 2","r":"","bild":""},
+     {"v":"6 + 3","r":"","bild":""},
+     {"v":"6 + 4","r":"","bild":""},
+     {"v":"6 + 5","r":"","bild":""},
+     {"v":"6 + 6","r":"","bild":""},
+     {"v":"6 + 7","r":"","bild":""},
+     {"v":"6 + 8","r":"","bild":""},
+     {"v":"6 + 9","r":"","bild":""},
+     {"v":"6 + 10","r":"","bild":""},
+     {"v":"7 + 1","r":"","bild":""},
+     {"v":"7 + 2","r":"","bild":""},
+     {"v":"7 + 3","r":"","bild":""},
+     {"v":"7 + 4","r":"","bild":""},
+     {"v":"7 + 5","r":"","bild":""},
+     {"v":"7 + 6","r":"","bild":""},
+     {"v":"7 + 7","r":"","bild":""},
+     {"v":"7 + 8","r":"","bild":""},
+     {"v":"7 + 9","r":"","bild":""},
+     {"v":"7 + 10","r":"","bild":""},
+     {"v":"8 + 1","r":"","bild":""},
+     {"v":"8 + 2","r":"","bild":""},
+     {"v":"8 + 3","r":"","bild":""},
+     {"v":"8 + 4","r":"","bild":""},
+     {"v":"8 + 5","r":"","bild":""},
+     {"v":"8 + 6","r":"","bild":""},
+     {"v":"8 + 7","r":"","bild":""},
+     {"v":"8 + 8","r":"","bild":""},
+     {"v":"8 + 9","r":"","bild":""},
+     {"v":"8 + 10","r":"","bild":""},
+     {"v":"9 + 1","r":"","bild":""},
+     {"v":"9 + 2","r":"","bild":""},
+     {"v":"9 + 3","r":"","bild":""},
+     {"v":"9 + 4","r":"","bild":""},
+     {"v":"9 + 5","r":"","bild":""},
+     {"v":"9 + 6","r":"","bild":""},
+     {"v":"9 + 7","r":"","bild":""},
+     {"v":"9 + 8","r":"","bild":""},
+     {"v":"9 + 9","r":"","bild":""},
+     {"v":"9 + 10","r":"","bild":""},
+     {"v":"10 + 1","r":"","bild":""},
+     {"v":"10 + 2","r":"","bild":""},
+     {"v":"10 + 3","r":"","bild":""},
+     {"v":"10 + 4","r":"","bild":""},
+     {"v":"10 + 5","r":"","bild":""},
+     {"v":"10 + 6","r":"","bild":""},
+     {"v":"10 + 7","r":"","bild":""},
+     {"v":"10 + 8","r":"","bild":""},
+     {"v":"10 + 9","r":"","bild":""},
+     {"v":"10 + 10","r":"","bild":""}
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Tafelbild und Lösungen",
+    "art": "text",
+    "text": "Die Plustafel: 10 Zeilen, 10 Spalten\nZeile: erste Zahl 1 bis 10, Spalte: zweite Zahl 1 bis 10\nStücke: oben A (Spalten 1 bis 3), B (4 bis 7), C (8 bis 10), Zeilen 1 bis 5\nunten D (Spalten 1 bis 3), E (4 bis 7), F (8 bis 10), Zeilen 6 bis 10\n\nAlle Aufgaben mit 12:\n2 + 10, 3 + 9, 4 + 8, 5 + 7, 6 + 6, 7 + 5, 8 + 4, 9 + 3, 10 + 2\n\nTafelbild:\n6 + 6 = 12\n7 + 5 = 12\nEine Zahl 1 größer, die andere 1 kleiner:\nDas Ergebnis bleibt gleich.\n\nNach rechts und nach unten: Ergebnis 1 größer.\nSchräg nach rechts unten: Ergebnis 2 größer."
+   },
+   {
+    "id": "k4",
+    "name": "Satzstreifen",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 2,
+    "liste": [
+     {"v":"Immer wenn ich nach rechts gehe, dann …","r":"","bild":""},
+     {"v":"Immer wenn ich nach unten gehe, dann …","r":"","bild":""},
+     {"v":"Immer wenn ich schräg nach rechts unten gehe, dann …","r":"","bild":""}
+    ]
+   }
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Immer 12",
+   "s": {
+    "titel": "Immer 12",
+    "groesse": 15
+   },
+   "bs": [
+    {
+     "typ": "paeckchen",
+     "anw": "Lege und rechne. Drehe immer ein Plättchen um.",
+     "art": "plus20",
+     "aufbau": "zufall",
+     "items": [
+      {
+       "t": "6 + 6 = {}",
+       "l": [
+        "12"
+       ]
+      },
+      {
+       "t": "7 + 5 = {}",
+       "l": [
+        "12"
+       ]
+      },
+      {
+       "t": "8 + 4 = {}",
+       "l": [
+        "12"
+       ]
+      },
+      {
+       "t": "9 + 3 = {}",
+       "l": [
+        "12"
+       ]
+      }
+     ],
+     "sp": 2,
+     "n": 4,
+     "niveau": 1
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Warum kommt immer 12 heraus? Schreibe oder male.",
+     "loesung": "Eine Zahl wird um 1 größer, die andere um 1 kleiner.",
+     "niveau": 2,
+     "z": 2,
+     "lin": "2"
+    },
+    {
+     "typ": "paeckchen",
+     "anw": "Mache eine Aufgabe mit 10 daraus.",
+     "art": "plus20",
+     "aufbau": "zufall",
+     "items": [
+      {
+       "t": "9 + 5 = 10 + {} = {}",
+       "l": [
+        "4",
+        "14"
+       ]
+      },
+      {
+       "t": "8 + 6 = 10 + {} = {}",
+       "l": [
+        "4",
+        "14"
+       ]
+      },
+      {
+       "t": "9 + 7 = 10 + {} = {}",
+       "l": [
+        "6",
+        "16"
+       ]
+      },
+      {
+       "t": "8 + 5 = 10 + {} = {}",
+       "l": [
+        "3",
+        "13"
+       ]
+      },
+      {
+       "t": "9 + 4 = 10 + {} = {}",
+       "l": [
+        "3",
+        "13"
+       ]
+      },
+      {
+       "t": "8 + 8 = 10 + {} = {}",
+       "l": [
+        "6",
+        "16"
+       ]
+      }
+     ],
+     "sp": 2,
+     "n": 6,
+     "niveau": 2
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Finde alle Aufgaben mit 14. Keine Zahl ist größer als 10.",
+     "loesung": "4 + 10, 5 + 9, 6 + 8, 7 + 7, 8 + 6, 9 + 5, 10 + 4",
+     "niveau": 3,
+     "z": 2,
+     "lin": "2"
+    }
+   ]
+  }
+ ]
+}

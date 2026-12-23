@@ -1,0 +1,414 @@
+{
+ "thema": "sachunterricht/ortsgeschichte",
+ "titel": "Rubbeln, fühlen, fragen: Was an unserer Schule ist schon alt?",
+ "kurz": "Die Kinder rubbeln Stellen an der Schule ab, vermuten, ob sie alt oder neu sind, und prüfen ihre Vermutung bei einem Gast.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "An Spuren der Schule vermuten, was alt und neu ist, und durch Nachfragen Informationen entnehmen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-13",
+    "t": "Informationen aus geeigneten Quellen und Darstellungen entnehmen"
+   }
+  },
+  "kinderziel": "Ich finde Altes und Neues an meiner Schule und frage nach.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Wachskreide und Papier",
+     "mass": "zu zweit sorgfältig",
+     "inhalt": "zwei Stellen an der Schule",
+     "op": "abrubbeln"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "an einer Stelle, die er selbst aussucht",
+     "erw": "an zwei sehr verschiedenen Stellen, eine vermutlich alte und eine neue"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "im Sitzkreis",
+     "mass": "nach eigenem Eindruck",
+     "inhalt": "das eigene Rubbelbild zu „alt“, „neu“ oder „weiß nicht“",
+     "op": "zuordnen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Legen in einen der drei Reifen",
+     "erw": "mit einem Zeichen als Grund, zum Beispiel Risse oder glatt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "nach der Erzählung des Gastes",
+     "mass": "mit eigenen Worten",
+     "inhalt": "eine Sache über eine Stelle der Schule",
+     "op": "nennen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf das Bild und ein Wort",
+     "erw": "mit einem ganzen Satz und einer eigenen Frage an den Gast"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Beispiel der umgelegten Bilder",
+     "mass": "ehrlich",
+     "inhalt": "den Unterschied zwischen Vermuten und Wissen",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit den Wörtern „Ich glaube“ und „Ich weiß“",
+     "erw": "und erklären, wen man noch fragen könnte"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Zwei Löffel",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Legt zwei Löffel in die Mitte: einen alten, angelaufenen und einen neuen, glänzenden. Wartet.\nLässt beide herumgehen: „Welcher ist alt? Woran merkst du das?“\nFragt: „Seid ihr sicher? Wie könnten wir es herausfinden?“\nStellt die Sätze „Ich glaube …“ und „Ich weiß …“ mit zwei Handzeichen vor: Finger an die Stirn, Faust auf die Hand.\nSagt: „Heute suchen wir Altes und Neues an unserer Schule.“",
+    "kinder": "Schauen und befühlen die Löffel.\nSagen: „Der ist dunkel.“ „Der hat Kratzer.“\nSchlagen vor: „Jemanden fragen“, „Oma fragen“.\nSprechen die beiden Sätze mit Handzeichen nach.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 alter und 1 neuer Löffel"
+     }
+    ],
+    "kommentar": "Schon am Löffel wird klar: Aussehen gibt einen Hinweis, sicher wird man erst durch Nachfragen."
+   },
+   {
+    "phase": "Rubbeln an der Schule",
+    "min": 12,
+    "soz": [
+     "pa"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Vormachen",
+     "Erkunden"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Macht am Tisch vor: Papier fest auflegen, Kreide quer halten, leicht darüberreiben.\nNennt die Grenzen des Geländes und zeigt die Stellen, die erlaubt sind.\nVerteilt je Paar Blätter und Kreide.\nBleibt so stehen, dass alle zu sehen sind, und ruft nach zehn Minuten mit dem Klangsignal zurück.",
+    "kinder": "Üben an der Schuhsohle oder am Tisch.\nGehen zu zweit zu einer Stelle, etwa Holztür, Mauerstein, neuer Griff.\nEin Kind hält das Papier, das andere rubbelt, dann tauschen sie.\nAchten auf ihr Bild und sagen: „Da sind Risse.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Paar 4 Blatt Papier, 2 Wachskreiden ohne Hülle"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Auftragskarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Stellenplan"
+     }
+    ],
+    "kommentar": "Die Kinder sehen und spüren die Oberfläche genau, ohne schreiben zu müssen. Zwei Rollen halten beide beschäftigt.",
+    "auftrag": [
+     "10 Minuten",
+     "Rubbelt zwei Stellen ab, eine für jedes Kind.",
+     "Zu zweit, halten und rubbeln im Wechsel",
+     "Vormachen, Auftragskarten",
+     "Fertig, wenn jedes Kind ein Bild hat.",
+     "Das Partnerkind errät, was gerubbelt wurde",
+     "Rubbelbilder"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Eine Stelle aussuchen, rubbeln und den Namen mit dem Partner sagen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Eine vermutlich alte und eine vermutlich neue Stelle suchen und sagen, woran man das sieht."
+     }
+    ]
+   },
+   {
+    "phase": "Alt, neu oder weiß nicht?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Lernspiel"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Legt drei Reifen mit den Schildern „alt“, „neu“, „weiß nicht“ aus.\nRuft Paare auf: „Legt euer Bild dazu und sagt, was es ist.“\nLobt ausdrücklich ein Kind, das „weiß nicht“ wählt.\nFragt: „Seid ihr sicher oder glaubt ihr es?“",
+    "kinder": "Legen ihr Bild in einen Reifen.\nSagen: „Die Tür. Ich glaube, sie ist alt.“\nZeigen das Handzeichen für Glauben.\nSehen, dass manche Bilder in „weiß nicht“ liegen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "3 Reifen oder Seile"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Reifenschilder"
+     }
+    ],
+    "kommentar": "Die dritte Möglichkeit erlaubt ehrliches Nichtwissen. Die Bilder bleiben liegen und werden gleich geprüft."
+   },
+   {
+    "phase": "Der Gast weiß mehr",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Erzählen",
+     "Interview"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Begrüßt den Gast, etwa die Hausmeisterin. Bittet: „Suchen Sie drei Bilder aus und erzählen Sie kurz.“\nFragt nach jeder Geschichte: „Liegt das Bild noch richtig?“\nLässt ein Kind das Bild umlegen.\nSammelt ein bis zwei Kinderfragen.\nKommt kein Gast, erzählt selbst, was vorher erfragt wurde.",
+    "kinder": "Hören zu.\nLegen Bilder um: „Die Tür ist doch neu!“\nFragen: „Waren Sie schon da, als die Mauer gebaut wurde?“\nSagen: „Jetzt weiß ich es.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Gast aus der Schule"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Fragenkarte für den Gast"
+     }
+    ],
+    "kommentar": "Jetzt wird aus Vermutung Wissen. Das Umlegen zeigt, dass Umdenken dazugehört."
+   },
+   {
+    "phase": "Reflexion: Unsere Alt-neu-Wand",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Klebt die Bilder mit den Kindern auf ein Plakat in drei Spalten.\nFragt: „Wer weiß jetzt etwas, was er vorher nicht wusste?“\nZeigt auf ein Bild in „weiß nicht“: „Wen könnten wir fragen?“\nDaumenprobe: „Ich kann sagen, was ich glaube und was ich weiß.“",
+    "kinder": "Kleben ihr Bild auf.\nNennen eine Sache: „Die Stufe ist schon alt.“\nSchlagen vor: „Die Sekretärin“, „einen Opa, der hier zur Schule ging“.\nZeigen den Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Plakat, Klebeband, die Rubbelbilder"
+     }
+    ],
+    "kommentar": "Die Wand macht sichtbar, was geklärt ist und was offen bleibt. Offene Bilder geben einen Anlass zum Weiterfragen."
+   }
+  ],
+  "material": "1 alter und 1 neuer Löffel\nJe Paar: 4 Blatt dünnes Papier (A4), 2 Wachskreiden ohne Hülle\n3 Reifen oder Seile, 1 großes Plakat mit drei Spalten, Kreppband, Klangschale oder Pfeife",
+  "notizen": "Didaktischer Schwerpunkt\n– Kern: An unserer Schule gibt es Altes und Neues. Beim Anschauen vermutet man, durch Nachfragen erfährt man mehr.\n– Keine Jahreszahlen und keine Zeitleiste. „Alt“ heißt heute: schon lange da.\nDifferenzierung\n– Basis: eine Stelle, legen und ein Wort sagen.\n– Erweitert: zwei Stellen vergleichen, ein Zeichen nennen, dem Gast eine Frage stellen.\nSicherheit\n– Nur an den gezeigten Stellen rubbeln. Keine Türen, die auf und zu gehen, keine Stellen an der Straße, keine Steckdosen oder rostigen Teile.\n– Mit Kreide nur durch das Papier reiben, nichts bemalen. Eine zweite Aufsicht ist hilfreich.\nWenn die Zeit knapp wird\n– Der Gast erzählt nur zu zwei Bildern, die Wand wird in der nächsten Stunde geklebt.\nWer früher fertig ist\n– Rubbelt eine weitere Stelle am selben Platz.",
+  "sachanalyse": "Vor Ort forschen\n– Gebäude und Gedenktafeln sind Quellen vor Ort [[lpslsa26 29]]\n– Auch Erinnerungen von Eltern und Großeltern geben Auskunft [[denkakt 16]]\nWie Kinder über Früher denken\n– Für viele Kinder ist Geschichte einfach „früher“ und hat keinen wirklichen Ort [[kuebler18 242]]\n– Geschichten aus der Nähe verbinden das Hier und Jetzt mit dem Hier und Früher [[kuebler18 245]]\n– Alte Dinge zeigen nicht einfach, wie es früher war [[kuebler18 243]]\nErhalten\n– Denkmale sind Zeugnisse der Geschichte [[denkakt 6]]",
+  "lernvoraussetzungen": "Die Kinder kennen die Wege und Orte ihrer Schule. Die Wörter alt und neu verwenden sie im Alltag. Zu zweit zu arbeiten wird angeleitet, Lesen ist nicht nötig.",
+  "lv": {
+   "vw": [
+    {
+     "t": "sich im Schulgelände an Absprachen halten",
+     "kb": "selbst",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "die Wörter alt und neu gebrauchen",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "im Kreis zuhören und eine Frage stellen",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Alles, was schmutzig oder kaputt ist, ist alt."
+    },
+    {
+     "t": "Alt ist alles, was vor meiner Geburt da war, also alles gleich alt."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Eine Stelle und drei Reifen statt Sätzen für unsichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Zweite Stelle und Frage an den Gast für sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Sätze „Ich glaube“ und „Ich weiß“ mit Handzeichen",
+     "art": "sprache"
+    },
+    {
+     "t": "Gast anfragen und Stellen vorher ansehen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann mit Wachskreide und Papier zu zweit sorgfältig zwei Stellen an der Schule abrubbeln.",
+   "Der Schüler kann im Sitzkreis nach eigenem Eindruck das eigene Rubbelbild zu „alt“, „neu“ oder „weiß nicht“ zuordnen.",
+   "Der Schüler kann nach der Erzählung des Gastes mit eigenen Worten eine Sache über eine Stelle der Schule nennen.",
+   "Der Schüler kann am Beispiel der umgelegten Bilder ehrlich den Unterschied zwischen Vermuten und Wissen beschreiben."
+  ],
+  "vorher": [
+   {
+    "t": "Hausmeisterin oder eine Person mit Erinnerung an die Schule einladen und drei Stellen mit ihr absprechen",
+    "tage": 14
+   },
+   {
+    "t": "Gelände abgehen: sechs geeignete Stellen aussuchen, Probe rubbeln, Grenzen festlegen",
+    "tage": 5
+   },
+   {
+    "t": "Zweite Aufsicht anfragen",
+    "tage": 5
+   },
+   {
+    "t": "Kreiden auswickeln, Papier schneiden, Schilder drucken",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Auftragskarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Halten",
+      "r": "",
+      "bild": "zeichen:zuzweit"
+     },
+     {
+      "v": "Rubbeln",
+      "r": "",
+      "bild": "zeichen:malen"
+     },
+     {
+      "v": "Tauschen",
+      "r": "",
+      "bild": "zeichen:tauschen"
+     },
+     {
+      "v": "Zurückkommen",
+      "r": "",
+      "bild": "zeichen:hoeren"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Reifenschilder",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "alt",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "neu",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "weiß nicht",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Fragenkarte für den Gast",
+    "art": "text",
+    "text": "Wie lange sind Sie schon an unserer Schule?\nWas sah hier früher anders aus?\nWas auf diesen Bildern war schon da, als Sie kamen?"
+   },
+   {
+    "id": "k4",
+    "name": "Stellenplan",
+    "art": "text",
+    "text": "Vor der Stunde ausfüllen:\nStelle 1 bis 6, jeweils Ort und ob alt, neu oder unbekannt:\n1. ____  2. ____  3. ____  4. ____  5. ____  6. ____\nMöglich: Mauerstein, Holztür (nur feste Seite), Treppenstufe, Kunststoffgriff, Gullydeckel im Hof, Baumrinde zum Vergleich."
+   }
+  ]
+ },
+ "blaetter": []
+}

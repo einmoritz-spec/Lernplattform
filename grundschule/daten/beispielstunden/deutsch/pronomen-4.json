@@ -1,0 +1,498 @@
+{
+ "thema": "deutsch/pronomen",
+ "titel": "Er ist rund, sie ist spitz: Rätsel ohne den Namen des Dings",
+ "kurz": "Die Kinder raten Dinge, deren Namen fehlt, sortieren mit er, sie und es und schreiben ein eigenes Klapprätsel für die Klassenbücherei.",
+ "klasse": "2",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "quellenThemen": [
+  "deutsch/nomen"
+ ],
+ "plan": {
+  "grobziel": "Die Wörter er, sie und es als Stellvertreter für Nomen nach dem Begleiter verwenden",
+  "grobMeta": {
+   "th": [
+    "sach"
+   ],
+   "kb": "Sprache und Sprachgebrauch untersuchen",
+   "quelle": {
+    "id": "th10-d-10",
+    "t": "Wörter nach Wortarten unterscheiden"
+   }
+  },
+  "grobziel2": "Ein kurzes Rätsel verständlich aufschreiben",
+  "grobMeta2": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Schreiben",
+   "quelle": {
+    "id": "th26-d-10",
+    "t": "Texte verständlich formulieren"
+   }
+  },
+  "kinderziel": "Heute rate ich Dinge ohne Namen und merke, was er, sie und es verraten.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Gegenständen und drei Reifen",
+     "mass": "passend zum Begleiter „der“, „die“ oder „das“",
+     "inhalt": "das Wort „er“, „sie“ oder „es“",
+     "op": "zuordnen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "mit den Wortkarten er, sie, es vor jedem Reifen",
+     "erw": "ohne Wortkarten, mit Begleiter und Stellvertreterwort zu jedem Ding"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "auf dem Klapprätsel",
+     "mass": "mit passendem „er“, „sie“ oder „es“ am Satzanfang",
+     "inhalt": "drei Hinweise zu einem Ding",
+     "op": "schreiben"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "kb": "Schreiben",
+    "diff": {
+     "an": true,
+     "basis": "mit den Satzstreifen als Gerüst",
+     "erw": "als Fallenrätsel, das nur durch das Stellvertreterwort lösbar ist"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Partnerraten",
+     "mass": "durch Vergleichen mit den Dingen im Reifen",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum ein Ding nach dem ersten Wort nicht in Frage kommt"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "III",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "mit „Es kann nicht … sein, weil man ‚die‘ sagt“",
+     "erw": "am Beispiel, warum „er“ eine Orange ausschließt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Vorlesen des eigenen Rätsels",
+     "mass": "deutlich und langsam",
+     "inhalt": "das Klapprätsel",
+     "op": "vorstellen"
+    },
+    "th": [
+     "selbst",
+     "sozial"
+    ],
+    "ab": "I",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "mit Unterstützung des Sitznachbarn",
+     "erw": "frei und mit Blick zur Klasse"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Was steckt im Sack?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Erzählen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Hat verdeckt im Sack: Ball, Gabel, Buch. Sagt: „Er ist rund. Er kann rollen.“\nFragt: „Was könnte das sein?“\nWenn jemand „Apfel“ oder „Ball“ ruft, fragt sie: „Kann es die Orange sein? Warum nicht?“\nZieht den Ball heraus und sagt: „Der Ball: er.“\nZieht Gabel und Buch heraus und spricht ebenso.",
+    "kinder": "Raten und rufen Dinge.\nMerken: „Die Orange heißt die, also müsste es ‚sie‘ heißen.“\nSprechen die drei Paare mit.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Sack mit Ball, Gabel, Buch"
+     }
+    ],
+    "kommentar": "Das Ratespiel zwingt, auf das erste Wort zu achten. Die Orange zeigt, dass der Begleiter Möglichkeiten ausschließt.",
+    "kommentarAp": "Das verdeckte Ding macht neugierig. Raten ist ohne Risiko."
+   },
+   {
+    "phase": "Drei Reifen: er, sie, es",
+    "min": 9,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vormachen",
+     "Lernspiel"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt drei Reifen mit den Karten der, die, das und er, sie, es.\nMacht vor: „Der Kamm: er.“\nGibt jedem Paar ein Ding und fragt beim Ablegen: „Wie heißt es? Wie sagst du statt des Namens?“\nKlärt Zweifel mit dem Begleiter: „Sag erst der, die oder das.“",
+    "kinder": "Jedes Paar nimmt ein Ding, sagt zuerst den Begleiter, dann das Stellvertreterwort und legt es in den Reifen.\nPrüfen die Reifen und bessern aus.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "3 Reifen, 12 Dinge"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Wörter für die Reifen"
+     }
+    ],
+    "kommentar": "Die Kinder sehen, dass „er“, „sie“, „es“ am grammatischen Geschlecht hängen, nicht am Aussehen.",
+    "kommentarAp": "Zu zweit dürfen sie zuerst leise absprechen. Fehler werden gemeinsam geprüft."
+   },
+   {
+    "phase": "Partnerraten",
+    "min": 7,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Partnerinterview",
+     "Lernspiel"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Sagt: „Such dir heimlich ein Ding im Reifen. Gib drei Hinweise, alle mit er, sie oder es am Anfang.“\nMacht es einmal vor: „Sie ist aus Metall. Sie passt in die Hand. Sie hat Zinken.“\nHört zu und fragt: „Welche Dinge scheiden gleich aus?“",
+    "kinder": "Ein Kind gibt drei Hinweise, das andere zeigt das Ding und begründet: „Es ist kein Buch, weil du ‚sie‘ gesagt hast.“\nDann wird getauscht.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Die Dinge in den Reifen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Satzstreifen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Pronomenkarten"
+     }
+    ],
+    "kommentar": "Das mündliche Raten ist die Vorübung zum Schreiben und prüft den Bezug sofort.",
+    "kommentarAp": "Alle reden gleichzeitig in Paaren. So bleibt niemand untätig."
+   },
+   {
+    "phase": "Mein Klapprätsel",
+    "min": 14,
+    "soz": [
+     "ea"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Schreiben",
+     "Selbstkontrolle"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Zeigt ein fertiges Klapprätsel: vorn drei Sätze, hinten Bild und „die Schere“.\nErklärt: „Außen steht kein Name. Nach hinten kommt Bild und Wort.“\nPrüft bei jedem: „Passt dein erstes Wort zum Begleiter?“\nBindet die Blätter am Schluss zu einem Heft.",
+    "kinder": "Wählen ein Ding, schreiben drei Sätze mit er, sie oder es, klappen um und malen hinten.\nLesen still noch einmal und prüfen den Satzanfang.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Satzstreifen"
+     }
+    ],
+    "kommentar": "Schreiben mit festem Satzanfang trainiert den Bezug ohne neue Hürden. Das Heft gibt der Arbeit ein Ziel.",
+    "kommentarAp": "Jedes Kind wählt sein Ding selbst. Fertige Rätsel werden gesammelt und gewürdigt.",
+    "auftrag": [
+     "14 Minuten",
+     "Schreibe drei Hinweise mit er, sie oder es und male hinten.",
+     "Allein, Fragen an das Partnerkind",
+     "Satzstreifen und Reifen",
+     "Fertig, wenn drei Sätze und Bild da sind.",
+     "Lies leise und prüfe das erste Wort",
+     "Klapprätsel"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Nimmt die Satzstreifen „… ist aus …“, „… kann …“ und wählt ein Ding aus den Reifen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Baut ein Fallenrätsel, bei dem zwei Dinge mit verschiedenem Begleiter passen könnten, zum Beispiel Ball und Orange. Das erste Wort entscheidet."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Rätselrunde",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Lässt vier Kinder ihr Rätsel vorlesen.\nFragt: „Was hat dir das erste Wort schon verraten?“\nHält ein Fallenrätsel hoch: „Warum ist es nicht die Orange?“\nSchreibt an: „der: er, die: sie, das: es.“",
+    "kinder": "Lesen vor, die anderen raten.\nAntworten: „Es muss ein Ding mit der sein.“\nSprechen den Merksatz mit.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Die fertigen Klapprätsel, Tafel"
+     }
+    ],
+    "kommentar": "Die Frage nach dem ersten Wort macht die Einsicht sprachlich.",
+    "kommentarAp": "Jedes vorgelesene Rätsel bekommt eine Reaktion der Klasse."
+   }
+  ],
+  "material": "Sack mit Ball, Gabel, Buch\n3 Reifen und 12 Dinge: Kamm, Löffel, Ball, Schlüssel (der); Gabel, Schere, Tasse, Bürste (die); Buch, Heft, Lineal, Seil (das)\n24 Blätter Klapprätsel, Buntstifte, Hefter oder Heftklammern",
+  "notizen": "Didaktischer Schwerpunkt\n– Kern: „Er“, „sie“ und „es“ stehen für ein Ding und verraten, ob es der, die oder das heißt.\n– Der Begleiter wird immer zuerst gesprochen.\nDifferenzierung\n– Basis: Satzstreifen und ein Ding aus den Reifen.\n– Erweitert: Fallenrätsel mit zwei möglichen Dingen.\nWenn die Zeit knapp wird\n– Nur zwei Hinweissätze schreiben.\nFrühe Kinder\n– Schreiben ein zweites Rätsel auf die Rückseite des Blattes.\nHinweis\n– Die Schere gilt als gefährlich: nur stumpfe Kinderschere, sie bleibt im Reifen liegen.\n– Kinder mit Deutsch als Zweitsprache bekommen den Begleiter auf der Karte.",
+  "sachanalyse": "Er, sie, es\n– Das Personalpronomen richtet sich in Zahl, Geschlecht und Fall nach dem Wort, das es ersetzt [[gsg 50–53]]\n– Er, sie, es, wir und sie ersetzen schon genannte Nomen [[gsg 50–53]]\n– Es steht auch dann, wenn niemand genannt wird, wie in „Es schneit“ [[gsg 50–53]]\nBegleiter und Geschlecht\n– Jedes Nomen hat ein Geschlecht, man erkennt es am Begleiter der, die oder das [[gsg 10]]\n– Für die meisten Dinge gibt es keine Regel, die das Geschlecht erklärt [[gsg 11]]\n– Nomen bezeichnen auch Gegenstände, die man sehen und anfassen kann [[gsg 8]]\nIm Gespräch\n– Die dritte Person steht für jemanden oder etwas, worüber gesprochen wird [[gsg 50–53]]",
+  "lernvoraussetzungen": "Die Kinder kennen Begleiter bei vertrauten Dingen und schreiben einfache Sätze mit Punkt. Die Wörter er, sie, es benutzen sie mündlich schon.",
+  "lv": {
+   "vw": [
+    {
+     "t": "zu einem Ding den passenden Begleiter nennen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "drei kurze Sätze schreiben",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "leise zu zweit arbeiten",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Er steht für Jungen, sie für Mädchen, Dinge heißen immer es."
+    },
+    {
+     "t": "Das Stellvertreterwort richtet sich nach dem Aussehen des Dings."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Satzstreifen und Begleiterkarten für die Basis",
+     "art": "diff"
+    },
+    {
+     "t": "Fallenrätsel für sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Begleiter vor jedem Ding mitsprechen, auch für Kinder mit Deutsch als Zweitsprache",
+     "art": "sprache"
+    },
+    {
+     "t": "Dinge und Reifen vor der Stunde bereitlegen",
+     "art": "material"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können mit Gegenständen und drei Reifen passend zum Begleiter „der“, „die“ oder „das“ das Wort „er“, „sie“ oder „es“ zuordnen.",
+   "Die Schülerinnen und Schüler können auf dem Klapprätsel mit passendem „er“, „sie“ oder „es“ am Satzanfang drei Hinweise zu einem Ding schreiben.",
+   "Die Schülerinnen und Schüler können beim Partnerraten durch Vergleichen mit den Dingen im Reifen begründen, warum ein Ding nach dem ersten Wort nicht in Frage kommt.",
+   "Die Schülerinnen und Schüler können beim Vorlesen des eigenen Rätsels deutlich und langsam das Klapprätsel vorstellen."
+  ],
+  "vorher": [
+   {
+    "t": "12 Dinge und den Sack zusammenstellen, stumpfe Kinderschere wählen",
+    "tage": 2
+   },
+   {
+    "t": "24 Klapprätselblätter drucken, Karten schneiden",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Wörter für die Reifen",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "der: er",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "die: sie",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "das: es",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Satzstreifen",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "basis",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "… ist aus …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "… ist so groß wie …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "… kann …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "… passt in …",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Pronomenkarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Er",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Sie",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Es",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   }
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Mein Klapprätsel",
+   "s": {
+    "titel": "Mein Klapprätsel",
+    "groesse": 15,
+    "lin": "2"
+   },
+   "bs": [
+    {
+     "typ": "kasten",
+     "titel": "So sieht ein Rätsel aus",
+     "text": "Sie ist aus Metall. Sie passt in die Hand. Sie schneidet. (die Schere)",
+     "stil": "tipp"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Außen: drei Sätze. Jeder beginnt mit Er, Sie oder Es.",
+     "z": 3,
+     "lin": "2"
+    },
+    {
+     "typ": "linie"
+    },
+    {
+     "typ": "text",
+     "text": "Falte hier. Klappe den unteren Teil nach hinten.",
+     "gr": "klein"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Male hinten dein Ding.",
+     "z": 0
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       ""
+      ]
+     ],
+     "zl": 1,
+     "sp": 1,
+     "kopf": false,
+     "zh": 40
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Schreibe die Lösung: der, die oder das und den Namen.",
+     "z": 1,
+     "lin": "2"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,494 @@
+{
+ "thema": "sachunterricht/wald",
+ "titel": "Eichhörnchen im Winter: Findest du alle deine Vorräte wieder?",
+ "kurz": "Die Kinder verstecken als Eichhörnchen Eicheln, suchen sie nach dem „Winter“ und sehen an den Lücken, wie junge Bäume entstehen können.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Sich im Versteckspiel über das Eichhörnchen als Lebewesen des Waldes informieren",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-3",
+    "t": "sich über ausgewählte Lebewesen des Waldes informieren"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, warum im Wald aus vergessenen Nüssen Bäume wachsen können.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Bild des Eichhörnchens",
+     "mass": "mit einem Satz",
+     "inhalt": "mögliches Winterfutter",
+     "op": "vermuten"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf eine Eichel oder Nuss",
+     "erw": "mit dem Grund, warum es im Herbst sammelt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "im Versteckspiel",
+     "mass": "planvoll mit Merkzeichen",
+     "inhalt": "die eigenen Vorräte",
+     "op": "wiederfinden"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit drei Vorräten an auffälligen Stellen",
+     "erw": "mit sieben Vorräten und eigenen Merkzeichen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "auf dem Vorratsstreifen",
+     "mass": "richtig",
+     "inhalt": "die gefundenen und fehlenden Vorräte",
+     "op": "zählen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Legen und Zählen mit dem Finger",
+     "erw": "mit der Aussage, wie viele fehlen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Bild vom Wald im Frühling",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum aus vergessenen Vorräten Bäume wachsen können"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "durch Legen eines Bäumchens auf eine Lücke",
+     "erw": "mit dem Zusammenhang, was das dem Wald nützt"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Eichhörnchen im Winter",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Erzählen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Trifft die Klasse am Spielplatz im Grünen, zeigt das Bild und eine Eichel.\n„Was frisst das Eichhörnchen, wenn Schnee liegt?“\nErzählt: „Im Herbst versteckt es Vorräte. Heute seid ihr Eichhörnchen.“",
+    "kinder": "Schauen und überlegen: „Nüsse“, „Es schläft doch“, „Es hat welche versteckt.“\nZeigen, wie ein Eichhörnchen klettert.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Eichhörnchenbild"
+     },
+     {
+      "typ": "frei",
+      "name": "Eichel, Kastanie"
+     }
+    ],
+    "kommentar": "Die Frage macht den Zusammenhang zwischen Herbst und Winter zur Forscheraufgabe der Kinder."
+   },
+   {
+    "phase": "Vorräte verstecken",
+    "min": 8,
+    "soz": [
+     "ea"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Erkunden",
+     "Lernspiel"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Zeigt die Gebiete der vier Farben und liest die Regeln vor.\nVerteilt pro Kind den Vorratsstreifen und die Vorräte mit Farbpunkt.\n„Versteckt eins nach dem anderen und merkt euch den Ort.“\nBegleitet Kinder, die nicht wissen, wohin.",
+    "kinder": "Legen ihre Vorräte unter Laub, an Wurzeln oder hinter Steinen.\nSchauen sich Merkzeichen an und flüstern sie sich vor.\nKommen mit dem leeren Streifen zum Sammelpunkt zurück.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Spielregeln"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Vorratsstreifen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Streifen Basis"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Streifen Erweitert"
+     },
+     {
+      "typ": "frei",
+      "name": "150 Eicheln oder Kastanien mit Farbpunkt, 24 Stoffbeutel"
+     }
+    ],
+    "kommentar": "Jedes Kind muss sich selbst orientieren und merken. Nur so wird später verständlich, warum Vorräte vergessen werden.",
+    "auftrag": [
+     "8 Minuten",
+     "Verstecke deine Vorräte und merke dir die Plätze.",
+     "Jedes Kind für sich, im Gebiet seiner Farbe",
+     "Merkzeichen, Lehrkraft",
+     "Fertig, wenn der Beutel leer ist.",
+     "Zurück zum Treffpunkt",
+     "Versteckspiel"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Versteckt drei Vorräte an auffälligen Stellen, zum Beispiel an einem Stamm."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Versteckt sieben Vorräte und denkt sich für jeden ein Merkzeichen aus."
+     }
+    ]
+   },
+   {
+    "phase": "Der Winter kommt",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Bewegungspause",
+     "Rollenspiel"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Liest den Wintertext und spielt dabei „Schnee“, „Kobel“, „Marder“ vor.\nRuft die Wörter durcheinander.",
+    "kinder": "Schütteln sich bei „Schnee“, rollen sich bei „Kobel“ zusammen und stehen bei „Marder“ still.\nRufen am Ende: „Ich habe Hunger!“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Erzähltext"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Spielregeln"
+     }
+    ],
+    "kommentar": "Die Pause füllt die Zeit zwischen Verstecken und Suchen. Sie macht das Merken schwerer und das Vergessen wahrscheinlicher."
+   },
+   {
+    "phase": "Wo sind meine Vorräte?",
+    "min": 9,
+    "soz": [
+     "ea"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Erkunden",
+     "Selbstkontrolle"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "„Holt eure Vorräte. Jeden gefundenen legt ihr auf einen Kreis.“\nRuft nach fünf Minuten zurück, auch wenn etwas fehlt.\nZählt mit: „Wer hat alle? Wer hat eine Lücke?“",
+    "kinder": "Suchen nur ihre Plätze.\nLegen die Funde auf die Kreise und lassen leere Kreise frei.\nZählen die Lücken mit dem Finger.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Vorratsstreifen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Streifen Basis"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Streifen Erweitert"
+     }
+    ],
+    "kommentar": "Der Streifen macht Fehlendes als Lücke sichtbar. Lücken sind erwartet und kein Versagen.",
+    "auftrag": [
+     "5 Minuten",
+     "Suche deine Vorräte und lege sie auf den Streifen.",
+     "Jedes Kind für sich",
+     "Partnerkind hilft beim Zählen",
+     "Fertig, wenn die Zeit um ist.",
+     "Lücken zählen",
+     "Suchen und Legen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt die Funde auf den Streifen und sagt: „alle“ oder „eins fehlt“."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Sagt, wie viele fehlen, und überlegt, wer sie finden könnte."
+     }
+    ]
+   },
+   {
+    "phase": "Was wird aus den vergessenen?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Legt ein braunes Tuch als Waldboden hin: „Hier sind alle Verstecke vom ganzen Wald.“\n„Wo eine Lücke ist, lege ein Bäumchen hin. Was passiert im Frühling?“\nZeigt das Eichelhäher-Gesicht: „Auch er versteckt Eicheln, bis zu zehn trägt er in seinem Hals.“",
+    "kinder": "Legen für jede Lücke ein grünes Bäumchen auf das Tuch.\nVermuten: „Da wächst was.“\nSagen: „Der Vogel pflanzt auch Bäume.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k7",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "frei",
+      "name": "1 braunes Tuch, 60 Bäumchen aus grünem Papier"
+     }
+    ],
+    "kommentar": "Aus den fehlenden Vorräten wird ein sichtbarer junger Wald. So verbindet sich das Spiel mit dem Sachverhalt."
+   },
+   {
+    "phase": "Reflexion: Vergessen hilft dem Wald",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Kreisgespräch",
+     "Blitzlicht"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Setzt sich mit allen um das Tuch: „Ist es schlimm, wenn das Eichhörnchen etwas vergisst?“\nFragt: „Wer war heute Eichhörnchen mit einer Lücke? Was entsteht daraus?“\nLässt im Blitzlicht sagen: „Ich habe gemerkt, …“",
+    "kinder": "Antworten: „Nein, da wachsen Bäume.“\nZeigen auf ihr Bäumchen.\nSagen: „Merken ist schwer“, „Der Wald bekommt neue Bäume.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tuch mit Bäumchen, Eichhörnchenbild"
+     }
+    ],
+    "kommentar": "Das Bild am Ende hält die Einsicht fest. Das Wort „kann“ bleibt wichtig: Nicht aus jedem vergessenen Samen wird ein Baum."
+   }
+  ],
+  "material": "150 Eicheln oder Kastanien mit Klebepunkt in 4 Farben, 24 Stoffbeutel\n4 farbige Bänder zum Abgrenzen der Gebiete, 1 braunes Tuch, 60 Bäumchen aus grünem Tonpapier\n1 Eichel und 1 Kastanie zum Zeigen, 1 Pfeife oder Gong\nErste-Hilfe-Tasche und Zeckenzange",
+  "notizen": "Didaktischer Schwerpunkt\n– Manche Tiere verstecken im Herbst Vorräte. Aus vergessenen Samen können neue Bäume wachsen.\n– Laubzersetzung, Stockwerke und Holzernte kommen nicht vor.\nWarum draußen\n– Das Merken gelingt nur echt, wenn die Kinder die Orte selbst wählen.\nDifferenzierung\n– Basis: drei Vorräte, auffällige Stellen, „alle“ oder „fehlt“.\n– Erweitert: sieben Vorräte, Merkzeichen, wie viele fehlen und warum das nützt.\nSicherheit\n– Gelände vorher ablaufen: Scherben, Giftpflanzen, Pilze, Löcher. Grenzen mit Bändern markieren, Kinder bleiben in Sichtweite.\n– Zecken: nach der Stunde die Eltern informieren. Nichts in den Mund.\nSchlechtes Wetter\n– Im Klassenraum mit Tüchern und Blättern verstecken, das Gebiet wird zu vier Ecken.\nWenn die Zeit knapp wird\n– Nur ein Ruf im Winterspiel. Die Bäumchen legt die Lehrkraft mit drei Kindern.\nWer früher fertig ist\n– Sucht einen Zweig oder Samen und legt ihn an das Tuch.",
+  "sachanalyse": "Das Eichhörnchen im Winter\n– Es hält keinen Winterschlaf [[wb 13–16, 19, 31–33, 39–44, 56–57, 68–71, 86–87]]\n– Im Herbst vergräbt es Samen und Nüsse, und aus vergessenen Vorräten keimen neue Bäume [[wb 13–16, 19, 31–33, 39–44, 56–57, 68–71, 86–87]]\n– Es hat bis zu acht Nester, die Kobel heißen [[wb 13–16, 19, 31–33, 39–44, 56–57, 68–71, 86–87]]\nNoch mehr Sammler\n– Der Eichelhäher trägt bis zu zehn Eicheln im Kehlsack und versteckt sie als Vorrat [[wb 13–16, 19, 31–33, 39–44, 56–57, 68–71, 86–87]]\n– Sein rätschender Ruf warnt die anderen Waldtiere [[wb 13–16, 19, 31–33, 39–44, 56–57, 68–71, 86–87]]\nWas Kinder mitbringen\n– Manche Schulanfänger wissen viele Einzelheiten über den Wald, verbinden sie aber nicht von selbst zu Zusammenhängen [[schrenk18 90–91]]\n– Pflanzen nennen Kinder viel seltener als Tiere, darum brauchen sie im Unterricht Aufmerksamkeit [[schrenk18 90–91]]",
+  "lernvoraussetzungen": "Die Kinder kennen Eicheln und Kastanien vom Sammeln und wissen, dass ein Eichhörnchen klettert. Zählen bis 7 gelingt mit dem Finger.",
+  "lv": {
+   "vw": [
+    {
+     "t": "sich in einem abgegrenzten Gelände an Regeln halten",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "bis 5 zählen",
+     "kb": "sach",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "einen Platz an einem Merkzeichen wiedererkennen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Das Eichhörnchen schläft den ganzen Winter."
+    },
+    {
+     "t": "Das Eichhörnchen weiß immer genau, wo alles liegt."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Weniger Vorräte und auffällige Plätze für Kinder mit Unterstützungsbedarf",
+     "art": "diff"
+    },
+    {
+     "t": "Mehr Vorräte und Erklärung für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Kobel, Marder, Vorrat beim Spielen zeigen und sprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Gelände vorher ablaufen und Eltern über Kleidung informieren",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann am Bild des Eichhörnchens mit einem Satz mögliches Winterfutter vermuten.",
+   "Der Schüler kann im Versteckspiel planvoll mit Merkzeichen die eigenen Vorräte wiederfinden.",
+   "Der Schüler kann auf dem Vorratsstreifen richtig die gefundenen und fehlenden Vorräte zählen.",
+   "Der Schüler kann am Bild vom Wald im Frühling mit eigenen Worten erklären, warum aus vergessenen Vorräten Bäume wachsen können."
+  ],
+  "vorher": [
+   {
+    "t": "Gelände ablaufen, Grenzen festlegen, Eltern über feste Schuhe und Zecken informieren",
+    "tage": 7
+   },
+   {
+    "t": "150 Eicheln oder Kastanien mit Farbpunkt versehen und in Beutel füllen",
+    "tage": 2
+   },
+   {
+    "t": "Vorratsstreifen drucken und schneiden, 60 Bäumchen schneiden",
+    "tage": 2
+   },
+   {
+    "t": "Wetter prüfen, Ersatzraum klären",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Eichhörnchen für das Gespräch",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Das Eichhörnchen",
+      "r": "",
+      "bild": "bilder/sachunterricht/wald/eichhoernchen.webp"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Vorratsstreifen mit 5 Kreisen",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 24,
+    "liste": [
+     {
+      "v": "○     ○     ○     ○     ○",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Vorratsstreifen mit 3 Kreisen",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "basis",
+    "saetze": 4,
+    "liste": [
+     {
+      "v": "○     ○     ○",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Vorratsstreifen mit 7 Kreisen",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "erw",
+    "saetze": 4,
+    "liste": [
+     {
+      "v": "○   ○   ○   ○   ○   ○   ○",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Erzähltext Winter",
+    "art": "text",
+    "text": "Es wird Winter. Die Blätter fallen, dann liegt Schnee.\nDas Eichhörnchen schläft nicht den ganzen Winter durch. Es kuschelt sich in sein Nest, das Kobel heißt.\nDoch es hat Hunger. Wo sind die Vorräte?\nVorsicht, ein Marder schleicht durch den Wald!"
+   },
+   {
+    "id": "k6",
+    "name": "Spielregeln",
+    "art": "text",
+    "text": "Versteckt eure Eicheln nur im Gebiet eurer Farbe und nur unter Laub oder an Wurzeln, nicht eingraben.\nMerkt euch eure Plätze. Jedes Kind sucht nur seine Plätze.\nBeim Winterspiel: „Schnee“ heißt Schütteln, „Kobel“ heißt zusammenrollen, „Marder“ heißt ganz still wie ein Stamm stehen.\nNichts vom Waldboden in den Mund nehmen, keine Pilze anfassen."
+   },
+   {
+    "id": "k7",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Eichhörnchen verstecken Vorräte.\nSie finden nicht alle wieder.\nAus vergessenen Samen kann ein Baum wachsen."
+   }
+  ]
+ },
+ "blaetter": []
+}

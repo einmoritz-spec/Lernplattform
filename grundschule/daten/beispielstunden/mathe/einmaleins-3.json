@@ -1,0 +1,460 @@
+{
+ "thema": "mathe/einmaleins",
+ "titel": "Klatsch-klatsch, Pause: Wir trommeln gleich große Päckchen",
+ "kurz": "Die Kinder hören, legen und spielen gleich große Päckchen und malen daraus Noten für ein eigenes Klatschstück.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Gleich große Päckchen als Muster rhythmisch darstellen und mit Material veranschaulichen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Muster, Strukturen und funktionaler Zusammenhang",
+   "quelle": {
+    "id": "th26-m-7",
+    "t": "Muster veranschaulichen/darstellen (z. B. mit Plättchen, rhythmisch)"
+   }
+  },
+  "amk": [
+   "Mathematisch darstellen",
+   "Mathematisch kommunizieren"
+  ],
+  "kinderziel": "Heute machen wir Musik mit Päckchen, die alle gleich groß sind.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Echoklatschen",
+     "mass": "im gemeinsamen Takt",
+     "inhalt": "gleich große Päckchen mit Pausen",
+     "op": "nachklatschen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "bei Zweierpäckchen im langsamen Tempo",
+     "erw": "bei Dreier- und Viererpäckchen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Kastanien",
+     "mass": "passend zum Gehörten",
+     "inhalt": "die geklatschten Päckchen mit Lücken dazwischen",
+     "op": "legen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "durch Mitlegen beim langsamen zweiten Vorklatschen",
+     "erw": "und dazu die Gesamtzahl in Päckchenschritten nennen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Vergleich von Klatschfolgen",
+     "mass": "sicher durch Zeigen oder mit einem Satz",
+     "inhalt": "gleich große und ungleich große Päckchen",
+     "op": "unterscheiden"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Tafelbild aus Magneten als Hilfe",
+     "erw": "nur nach Gehör und mit einem Vorschlag, wie die Folge gleich würde"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in der Vierergruppe",
+     "mass": "der Reihe nach und rücksichtsvoll",
+     "inhalt": "ein eigenes Stück aus vier gleich großen Päckchen",
+     "op": "vorspielen"
+    },
+    "th": [
+     "sozial",
+     "sach"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit Zweierpäckchen",
+     "erw": "mit Dreier- oder Viererpäckchen und vorher genannter Schlagzahl"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Echoklatschen",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vormachen",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Sagt nichts und klatscht: zweimal klatschen, dann beide Hände auf die Knie (Pause). Das dreimal. Zeigt: „Jetzt ihr.“\nKlatscht mit der Klasse dreimal Dreier: klatsch, klatsch, klatsch, Pause.\nFragt: „Wie viele Klatscher waren in jedem Päckchen? Wie oft kam das Päckchen?“\nFührt das Wort „Päckchen“ ein: alles zwischen zwei Pausen.",
+    "kinder": "Klatschen als Echo nach, erst leise, dann gemeinsam.\nZählen beim zweiten Durchgang flüsternd mit: „1, 2, 3, Pause.“\nSagen zum Beispiel: „Immer drei. Und dreimal.“\nZeigen die Pause mit den Händen auf den Knien.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Klatschfolgen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Zeichenkarten: hören, legen, spielen"
+     }
+    ],
+    "kommentar": "Die Pause auf den Knien macht die Grenze zwischen zwei Päckchen hörbar und spürbar. Gezählt wird zweierlei: wie viele in einem Päckchen und wie viele Päckchen."
+   },
+   {
+    "phase": "Hören und legen",
+    "min": 10,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Zeigt die Karten „Hören“ und „Legen“. Macht es mit einem Kind vor: „Für jeden Klatscher eine Kastanie. Bei der Pause eine Lücke.“\nKlatscht hinter der Tafel, jede Folge zweimal: vier Zweier, zwei Dreier, drei Vierer, vier Dreier.\nLässt nach jeder Folge die Paare mit dem Nachbarpaar vergleichen und klatscht zur Kontrolle noch einmal.\nFragt: „Zeigt mir ein Päckchen. Und noch eins.“",
+    "kinder": "Schauen beim Vormachen zu.\nHören erst ganz zu und legen dann: Ein Kind legt das erste Päckchen, das andere das nächste, immer abwechselnd.\nVergleichen, klatschen beim Kontrollieren leise mit und tippen auf jede Kastanie.\nUmfahren mit dem Finger ein Päckchen und nennen die Zahl.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Paar 16 Kastanien auf einem Tuch"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Zeichenkarten"
+     }
+    ],
+    "kommentar": "Aus dem Klang, der sofort weg ist, wird ein Bild, das liegen bleibt. Das Abwechseln gibt beiden Kindern etwas zu tun.",
+    "auftrag": [
+     "10 Minuten",
+     "Höre genau zu und lege dann die Päckchen.",
+     "Zu zweit, abwechselnd ein Päckchen",
+     "Noch einmal vorklatschen lassen",
+     "Fertig, wenn zwischen allen Päckchen eine Lücke ist.",
+     "Mit dem Nachbarpaar vergleichen",
+     "Kastanien legen nach Gehör"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Die Lehrkraft klatscht vor diesen Paaren langsam ein zweites Mal. Sie legen bei jedem Klatscher mit."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Sagen nach dem Legen, wie viele Kastanien es zusammen sind, und zählen in Päckchen: 2, 4, 6, 8."
+     }
+    ]
+   },
+   {
+    "phase": "Gleich oder ungleich?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Erklärt die Zeichen: beide Hände gleich hoch heißt gleich, eine hoch und eine tief heißt ungleich.\nKlatscht nacheinander: 2, 2, 2. Dann 2, 3, 1. Dann 3, 3, 3. Dann 4, 4, 3.\nLegt nach jeder Folge dieselben Päckchen mit Magneten an die Tafel.\nFragt bei 4, 4, 3: „Was müsste ich ändern, damit alle Päckchen gleich sind?“\nSagt: „In unser Klatschstück kommen heute nur gleich große Päckchen.“",
+    "kinder": "Probieren die zwei Zeichen.\nHören mit geschlossenen Augen und zeigen nach der letzten Pause ihr Zeichen.\nPrüfen das Zeichen am Tafelbild und zeigen auf das Päckchen, das anders ist.\nSchlagen vor: „Noch einen Magneten dazu.“\nWiederholen: „Alle Päckchen gleich groß.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "15 Magnete und Tafel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Klatschfolgen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Ohne das Gegenbeispiel fällt nicht auf, worauf es ankommt. Viele Schläge allein machen noch keine gleich großen Päckchen."
+   },
+   {
+    "phase": "Unser Klatschstück",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden",
+     "Lernspiel"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Gibt jeder Vierergruppe eine Päckchenkarte und ein Notenblatt mit vier Feldern.\nMacht vor: Jedes Kind füllt ein Feld, erst mit Kastanien, dann mit gemalten Punkten daneben.\nBittet zum Üben nur um leises Klopfen mit den Fingern.\nGeht herum und fragt: „Woran seht ihr, dass alle Päckchen gleich groß sind?“\nTauscht nach 8 Minuten die Notenblätter zwischen zwei Gruppen.",
+    "kinder": "Legen die Karte in die Mitte und zählen die Punkte darauf.\nJedes Kind legt sein Päckchen in sein Feld und malt für jede Kastanie einen Punkt.\nKlopfen das Stück reihum: Jedes Kind sein Päckchen, dann alle Pause.\nPrüfen die Felder gemeinsam und bessern aus.\nKlopfen das Stück der anderen Gruppe nach den Punkten.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 Notenblatt (A3 quer, 4 große Felder) und 16 Kastanien"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Päckchenkarten"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die gemalten Punkte sind Noten, die eine andere Gruppe lesen kann. So zeigt sich, ob das Bild eindeutig ist.",
+    "auftrag": [
+     "12 Minuten",
+     "Baut ein Stück aus vier gleich großen Päckchen.",
+     "In der Vierergruppe, jedes Kind ein Feld",
+     "Päckchenkarte als Muster",
+     "Fertig, wenn alle vier Felder Punkte haben und ihr es einmal durchklopft.",
+     "Die Nachbargruppe spielt euer Stück.",
+     "Notenblatt mit vier Feldern"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zwei Gruppen erhalten die Zweier-Karte. Sie legen, malen und klopfen Zweierpäckchen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Vier Gruppen erhalten Dreier oder Vierer. Vor dem ersten Klopfen sagen sie, wie viele Schläge das Stück hat."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Aufführung",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Bittet je zwei Gruppen nach vorn: Jede spielt das Stück der anderen nach dem Notenblatt.\nFragt das Publikum: „Waren alle Päckchen gleich groß? Zeigt euer Zeichen.“\nKlatscht dreimal Fünfer. Zählt mit den Kindern an den Fingern: eine Hand 5, zwei Hände 10, noch eine Hand 15.\nFragt: „Wo gibt es noch Päckchen, die alle gleich groß sind?“\nDaumenprobe: „Ich kann gleich große Päckchen legen.“",
+    "kinder": "Spielen auf Klanghölzern oder klatschen, jedes Kind sein Päckchen.\nZeigen „gleich“ oder „ungleich“.\nKlatschen die Fünfer mit und sprechen „5, 10, 15“, je ein Kind hält seine Hand hoch.\nNennen zum Beispiel Eierschachtel, Schuhe, Finger an den Händen.\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Notenblätter, 4 Paar Klanghölzer"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Klatschfolgen"
+     }
+    ],
+    "kommentar": "Das Nachspielen durch eine fremde Gruppe ist die Kontrolle. Die Hände als Fünferpäckchen haben alle Kinder dabei."
+   }
+  ],
+  "material": "Je Paar (12): 16 Kastanien auf einem Tuch\nJe Gruppe (6): 16 Kastanien, 1 Notenblatt (A3 quer, mit vier großen Feldern), Buntstifte\n4 Paar Klanghölzer für die Aufführung, 15 Magnete für die Tafel",
+  "notizen": "Didaktischer Schwerpunkt\n– Kern: Manche Mengen bestehen aus lauter gleich großen Päckchen. Man kann sie hören, legen und in Schritten zählen.\n– Kein Malzeichen, keine Malaufgabe, kein Fachwort. Das Wort „Päckchen“ genügt.\n– Das Zählen in Päckchenschritten ist ein Angebot. Wer einzeln zählt, liegt nicht falsch.\nDifferenzierung\n– Basis: Zweierpäckchen, langsames zweites Vorklatschen, Mitlegen.\n– Erweitert: Dreier und Vierer, Gesamtzahl vorher sagen.\n– Alle klatschen, legen, malen und spielen.\nFrühe Gruppen\n– Legen ihre Kastanien so um, dass es zwei gleich große Päckchen werden (aus vier Dreiern werden zwei Sechser) und klopfen auch das.\nPlan B\n– Wird es zu laut, wird nur mit zwei Fingern auf den Handrücken geklopft.\nWenn die Zeit knapp wird\n– Die Gruppen tauschen die Notenblätter nicht, sondern spielen ihr eigenes Stück vor.",
+  "sachanalyse": "Gleich große Gruppen\n– Beim Wiederholen werden gleich große Gruppen zusammengefasst, auch eine nach der anderen in der Zeit [[pkarsv 24]]\n– Beim Zusammenfassen lassen sich gleich große Anzahlen auch nebeneinander auf einen Blick gruppieren [[pkarsv 24]]\n– Ein Ziel ist, in gleich großen Gruppen zu denken und so zu sprechen, etwa „drei Vierer“ [[pkaw100mv]]\n– Vor dem Erarbeiten der Reihen braucht es eine Grundlage für das Verstehen der Rechenart [[pka1x1 1]]\nDarstellen und Entdecken\n– Handeln, Bild, Sprache und Zeichen der Mathematik werden immer wieder miteinander verbunden [[pkaw100mv]]\n– Dinge in gleich großen Paketen können Kinder schon ab Klasse 1 entdecken, lange vor dem Einmaleins [[gallin12 17]]\nWorauf zu achten ist\n– Manche Kinder halten jede Darstellung mit zwölf Dingen für dieselbe, gleich wie sie geordnet sind [[pkarsv 26]]\n– Manche blicken nur auf einzelne Teile, etwa darauf, dass eine Zahl mehrmals vorkommt [[pkarsv 26]]",
+  "lernvoraussetzungen": "Die Kinder zählen sicher bis 20, ordnen beim Abzählen jedem Ding ein Zahlwort zu und können kurz zuhören, bevor sie handeln. Lesen und Schreiben sind nicht nötig.",
+  "lv": {
+   "vw": [
+    {
+     "t": "bis 20 zählen",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "einen kurzen Klatschrhythmus nachmachen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "abwarten, bis man an der Reihe ist",
+     "kb": "selbst",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Viele Klatscher sind schon Päckchen, auch wenn sie verschieden groß sind."
+    },
+    {
+     "t": "Die Pause wird beim Legen vergessen, alle Kastanien liegen in einer Reihe."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Langsames zweites Vorklatschen und Zweierpäckchen für Kinder, die mehr Zeit brauchen",
+     "art": "diff"
+    },
+    {
+     "t": "Gesamtzahl vorhersagen und umlegen für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Das Wort Päckchen immer mit der passenden Geste sprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Ein Stillezeichen vor dem ersten Klatschen vereinbaren",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "12 Beutel mit je 16 Kastanien für die Paare und 6 Beutel für die Gruppen packen (288 Kastanien, ersatzweise Muggelsteine)",
+    "tage": 1
+   },
+   {
+    "t": "6 Notenblätter in A3 mit je vier großen Feldern nebeneinander vorzeichnen",
+    "tage": 1
+   },
+   {
+    "t": "Zeichenkarten und Päckchenkarten drucken und schneiden",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Zeichenkarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Hören",
+      "r": "",
+      "bild": "zeichen:hoeren"
+     },
+     {
+      "v": "Legen",
+      "r": "",
+      "bild": "zeichen:bauen"
+     },
+     {
+      "v": "Zu zweit",
+      "r": "",
+      "bild": "zeichen:zuzweit"
+     },
+     {
+      "v": "Leise",
+      "r": "",
+      "bild": "zeichen:leise"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Päckchenkarten für die Gruppen",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "●●",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "●●●",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "●●●●",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Klatschfolgen",
+    "art": "text",
+    "text": "x = klatschen, / = Pause (Hände auf die Knie)\n\nEcho: xx / xx / xx /   dann   xxx / xxx / xxx /\n\nHören und legen:\n1. xx / xx / xx / xx /   (8)\n2. xxx / xxx /   (6)\n3. xxxx / xxxx / xxxx /   (12)\n4. xxx / xxx / xxx / xxx /   (12)\n\nGleich oder ungleich:\nxx / xx / xx /   gleich\nxx / xxx / x /   ungleich\nxxx / xxx / xxx /   gleich\nxxxx / xxxx / xxx /   ungleich (ein Klatscher fehlt)\n\nZum Schluss: xxxxx / xxxxx / xxxxx /   (5, 10, 15)"
+   },
+   {
+    "id": "k4",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "gleich:     ●●   ●●   ●●\n\nungleich:   ●●   ●●●   ●\n\ngleich:     ●●●   ●●●   ●●●\n\nungleich:   ●●●●   ●●●●   ●●●\n\nUnser Stück: alle Päckchen gleich groß"
+   }
+  ],
+  "ziele": [
+   "Der Schüler kann beim Echoklatschen im gemeinsamen Takt gleich große Päckchen mit Pausen nachklatschen.",
+   "Der Schüler kann mit Kastanien passend zum Gehörten die geklatschten Päckchen mit Lücken dazwischen legen.",
+   "Der Schüler kann beim Vergleich von Klatschfolgen sicher durch Zeigen oder mit einem Satz gleich große und ungleich große Päckchen unterscheiden.",
+   "Der Schüler kann in der Vierergruppe der Reihe nach und rücksichtsvoll ein eigenes Stück aus vier gleich großen Päckchen vorspielen."
+  ]
+ },
+ "blaetter": []
+}

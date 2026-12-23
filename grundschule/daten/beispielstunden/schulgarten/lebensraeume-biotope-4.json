@@ -1,0 +1,510 @@
+{
+ "thema": "schulgarten/lebensraeume-biotope",
+ "titel": "Piep, raschel, knack: Wir spielen eine lebendige Hecke",
+ "kurz": "Die Kinder werden Sträucher und Heckentiere, tauschen Angebote und Wünsche und erleben, was ein Schnitt im Mai anrichtet.",
+ "klasse": "2",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Die Hecke als Lebensraum erleben und Wildtiere benennen, die darin Futter, Nistplatz und Versteck finden",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th26-sg-8",
+    "t": "im Garten lebende Wildtiere erkennen und benennen"
+   }
+  },
+  "kinderziel": "Heute spielen wir eine Hecke und finden heraus, was Tiere dort finden.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an den Strauchkarten und Tierkarten",
+     "mass": "richtig",
+     "inhalt": "den Tieren der Hecke ein passendes Angebot",
+     "op": "zuordnen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit den drei Zeichen Futter, Nest und Versteck",
+     "erw": "mit einem Satz, warum gerade dieser Strauch passt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "im Heckenspiel",
+     "mass": "in der eigenen Rolle",
+     "inhalt": "einen Wunsch oder ein Angebot",
+     "op": "äußern"
+    },
+    "th": [
+     "sozial",
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satz auf der Karte",
+     "erw": "mit einem eigenen Satz und einer Antwort auf Nachfragen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach dem Heckenschnitt im Spiel",
+     "mass": "in einem Satz mit „weil“",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum die Hecke zur Brutzeit stehen bleibt"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen, wer nichts mehr findet, und ein Satzende",
+     "erw": "mit dem ganzen Satz und dem Zeitraum der Brutzeit"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Heckenfries",
+     "mass": "sorgsam zu zweit",
+     "inhalt": "die Zeichen zu den Sträuchern",
+     "op": "kleben"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit je einem Zeichen für jeden Strauch",
+     "erw": "mit allen drei Zeichen und den passenden Tieren"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Hörrätsel: Wer raschelt hinter dem Tuch?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Stellt sich hinter eine Decke, die zwei Kinder halten. Macht nacheinander drei Geräusche: in trockenem Laub rascheln, leise piepen, eine Haselnuss knacken.\nFragt: „Was könnte das sein? Wo könnte das alles zusammen passieren?“\nDeckt auf und zeigt einen Zweig und eine Fries-Bahn mit vier Sträuchern: „Eine Hecke. Heute sind wir sie.“",
+    "kinder": "Lauschen mit geschlossenen Augen.\nVermuten: „Ein Igel“, „Ein Vogel“, „Eine Maus knackt eine Nuss.“\nNennen Orte: „Im Gebüsch“, „In der Hecke.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Decke, trockenes Laub, Nussknacker, 3 Haselnüsse"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Ablauf der Geräusche"
+     }
+    ],
+    "kommentar": "Die Geräusche lassen Tiere vorstellen, bevor sie genannt werden. Die Hecke ist der gemeinsame Ort."
+   },
+   {
+    "phase": "Sträucher und Tiere stellen sich vor",
+    "min": 8,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Textarbeit",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Teilt 12 Kinder als Sträucher ein (je 3) und 12 als Tiere (je 3 Amsel, Igel, Maus, Biene).\nVerteilt die Karten und sagt: „Lest eure Karte. Übt euren Satz.“\nHilft beim Lesen und fragt: „Was bietest du an? Was brauchst du?“\nWarnt am Holunder: „Die Beeren darf man nie roh essen.“",
+    "kinder": "Lesen ihre Karte zu dritt, teilen die Sätze auf und üben.\nSagen zum Beispiel: „Ich bin der Weißdorn. Ich habe spitze Dornen.“\nTiere sagen: „Ich bin die Maus. Ich suche ein Versteck.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Strauchkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tierkarten"
+     }
+    ],
+    "kommentar": "Die Karten geben jedem Kind einen kurzen Text. Zu dritt kann man sich beim Lesen helfen.",
+    "auftrag": [
+     "8 Minuten",
+     "Lest eure Karte und übt, was ihr sagen wollt.",
+     "In der Dreiergruppe",
+     "Karte, Lehrkraft",
+     "Fertig, wenn jedes Kind einen Satz sagen kann.",
+     "Einmal leise vorsprechen",
+     "Rollenkarten"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Einen Satz der Karte sprechen und das Bild oder Zeichen zeigen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Mehrere Sätze sprechen und erklären, was der Strauch Tieren gibt."
+     }
+    ]
+   },
+   {
+    "phase": "Die lebendige Hecke",
+    "min": 10,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Rollenspiel"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Stellt die Strauchgruppen in eine Reihe, mit den Armen als Zweige.\nStartet: „Tiere, sucht, was ihr braucht.“\nNach 4 Minuten tauschen die Rollen: Sträucher werden Tiere, Tiere werden Sträucher.\nFragt zwischendurch: „Was hast du gefunden? Bei wem?“",
+    "kinder": "Die Tiere gehen zu den Sträuchern und sagen: „Ich brauche Futter.“ Der Strauch antwortet: „Bei mir gibt es Haselnüsse.“\nTiere holen sich ein Zeichenkärtchen als Fund.\nNach dem Wechsel spielen alle in der neuen Rolle.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Strauchkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tierkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Zeichenkärtchen"
+     }
+    ],
+    "kommentar": "Durch das Fragen und Antworten werden die Angebote mehrmals gesprochen. Der Rollentausch gibt jedem Kind beide Seiten.",
+    "auftrag": [
+     "10 Minuten",
+     "Fragt und antwortet, dann tauscht ihr die Rollen.",
+     "Sträucher stehen, Tiere gehen",
+     "Karten, Zeichenkärtchen",
+     "Fertig, wenn jedes Tier etwas gefunden hat.",
+     "Zeigt eure Zeichenkärtchen",
+     "Heckenspiel"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Als Strauch ein Angebot zeigen und nennen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Als Strauch erklären, warum vier verschiedene Sträucher mehr Tieren helfen als viermal derselbe."
+     }
+    ]
+   },
+   {
+    "phase": "Heckenschnitt im Mai",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Rollenspiel",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Sagt: „Ein Nachbar möchte im Mai die Hecke kurz schneiden.“\nLässt zwei Strauchgruppen sich hinsetzen.\nFragt: „Wer findet jetzt nichts mehr?“ und „Was ist mit dem Nest?“\nErklärt: „Vom 1. März bis zum 30. September schneidet man Hecken nicht ab. Dann brüten Vögel darin.“",
+    "kinder": "Gehen wieder auf die Suche und merken, dass etwas fehlt.\nSagen: „Die Maus findet keine Nüsse“, „Das Nest ist weg.“\nSprechen: „Die Hecke bleibt stehen, weil Vögel brüten.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Text zum Heckenschnitt"
+     }
+    ],
+    "kommentar": "Der Verlust wird sichtbar, weil Kinder sich setzen. Daraus entsteht die Regel aus eigenem Erleben."
+   },
+   {
+    "phase": "Unser Heckenfries",
+    "min": 6,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Legt drei Fries-Bahnen mit je vier gezeichneten Sträuchern aus, je vier Paare arbeiten an einer.\nGibt jedem Paar Zeichenkärtchen und sagt: „Klebt an jeden Strauch, was er gibt.“",
+    "kinder": "Kleben Futter, Nest und Versteck an die Sträucher.\nZeichnen ein Tier dazu.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "3 Fries-Bahnen mit je 4 gezeichneten Sträuchern, Klebestifte, Buntstifte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Zeichenkärtchen"
+     }
+    ],
+    "kommentar": "Der Fries sichert, was im Spiel gesprochen wurde, und bleibt in der Klasse hängen.",
+    "auftrag": [
+     "6 Minuten",
+     "Klebt die Zeichen an die Sträucher und malt ein Tier dazu.",
+     "Zu zweit",
+     "Strauchkarten am Fries",
+     "Fertig, wenn jeder Strauch ein Zeichen hat.",
+     "Vergleich mit dem Paar daneben",
+     "Heckenfries"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Je Strauch ein Zeichen kleben."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Alle drei Zeichen je Strauch kleben und ein passendes Tier dazumalen."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Was gibt uns die Hecke?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3,
+     1
+    ],
+    "lehrer": "Zeigt den Fries und fragt: „Ein Tier sagt Danke. Wer ist es und wofür?“\nFragt: „Warum lassen wir die Hecke im Mai stehen?“\nDaumenprobe: „Ich weiß, was die Hecke Tieren gibt.“\nSagt: „Auch auf dem Schulgelände können wir nach Hecken Ausschau halten.“",
+    "kinder": "Sagen: „Danke, Holunder, für die Beeren“, „Danke, Weißdorn, für die Dornen als Schutz.“\nAntworten: „Weil Vögel brüten.“\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Fries"
+     }
+    ],
+    "kommentar": "Der Dank aus Tiersicht fasst Angebot und Nutzen in einem Satz zusammen."
+   }
+  ],
+  "material": "Decke, trockenes Laub in einer Schale, 3 Haselnüsse, Nussknacker\n3 Fries-Bahnen: je 1,50 m Packpapier mit vier großen Strauchumrissen (Hasel, Hunds-Rose, Weißdorn, Schwarzer Holunder) und Namen\nKlebestifte, Buntstifte, Platz zum Stehen für 24 Kinder",
+  "notizen": "Didaktischer Schwerpunkt\n– Kern: Eine Hecke aus verschiedenen heimischen Sträuchern gibt Tieren Futter, Nistplatz und Versteck.\n– Kein Totholz und kein Zählen: Es geht um das Zusammenleben in der Hecke.\nDifferenzierung\n– Basis: kurzer Satz, Zeichen zeigen, ein Zeichen je Strauch.\n– Erweitert: eigener Satz, Begründung zur Vielfalt, alle Zeichen.\nSicherheit\n– Holunderbeeren sind roh giftig: nur ansehen, nie probieren. Auch andere Beeren an Hecken werden nicht gegessen.\n– Im Spiel nicht stoßen, die Zweige sind die eigenen Arme.\nWer früher fertig ist\n– Malt ein Nest in den Strauch, der die dichtesten Zweige hat.\nWenn die Zeit knapp wird\n– Das Heckenspiel ohne Rollentausch, dafür bekommen die Sträucher am Fries die erste Wahl.\nFür Rückfragen\n– Ein schonender Pflegeschnitt ist gesetzlich ganzjährig erlaubt. Im Spiel geht es um das kurze Abschneiden, auf das man zur Brutzeit verzichtet.",
+  "sachanalyse": "Die Hecke als Wohnung\n– Das dichte Außenkleid der Hecke ist ein idealer Nistplatz für Vögel [[lkb 84]]\n– Viele Gehölze sind Bienenweide oder tragen Früchte für Vögel und Kleinsäuger [[lkb 84]]\n– Viele Insekten profitieren von der Hecke und sind selbst Nahrung für andere Tiere [[lkb 84]]\n– Hecken aus einheimischen Gehölzen sind wichtige Garanten für die Artenvielfalt [[lkb 84]]\nVier heimische Sträucher\n– Hasel: Die Nüsse sind vielseitig verwendbar, am Strauch leben zum Beispiel 33 Säugetierarten [[lkb 86–87]]\n– Hunds-Rose: hat Stacheln, ist Bienenweide und trägt Hagebutten [[lkb 86–87]]\n– Weißdorn: hat spitze Dornen, von ihm leben besonders viele Insektenarten [[lkb 86–87]]\n– Schwarzer Holunder: Von ihm leben die meisten Vogelarten, die Früchte sind roh giftig [[lkb 86–87]]\nPflege\n– Um brütende Vögel zu schonen, verzichtet man vom 1. März bis zum 30. September auf den Heckenschnitt [[lkb 84]]",
+  "lernvoraussetzungen": "Die Kinder lesen kurze Sätze. Sie kennen Vögel, Igel und Maus und haben schon im Rollenspiel mitgemacht.",
+  "lv": {
+   "vw": [
+    {
+     "t": "kurze Sätze lesen oder nachsprechen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "in einer Rolle bleiben und zuhören",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "mit Kleber und Stift sorgsam arbeiten",
+     "kb": "methode",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Eine Hecke ist nur ein Zaun aus Pflanzen."
+    },
+    {
+     "t": "Sträucher kann man jederzeit abschneiden, sie wachsen ja wieder."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Karten mit Zeichen für Kinder mit Lesebedarf",
+     "art": "diff"
+    },
+    {
+     "t": "Vielfaltsfrage für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Die Namen der vier Sträucher mehrmals sprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Fries und Karten vorbereiten",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Fries zeichnen und beschriften, Karten drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Trockenes Laub sammeln, Haselnüsse besorgen",
+    "tage": 2
+   },
+   {
+    "t": "Platz im Freien oder in der Turnhalle klären",
+    "tage": 3
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Ablauf der Geräusche",
+    "art": "text",
+    "text": "Hinter der Decke, jedes Geräusch zweimal:\n1. Laub in der Hand rascheln lassen\n2. leise piepen: piep, piep\n3. eine Nuss mit dem Knacker öffnen\nDann fragen: Wo könnte das alles zusammen passieren?"
+   },
+   {
+    "id": "k2",
+    "name": "Strauchkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Ich bin die Hasel. Ich habe Nüsse. Meine dichten Zweige sind ein Versteck. Vögel bauen gern ein Nest bei mir.",
+      "r": "",
+      "bild": "bilder/sachunterricht/baeume/haselnuss.webp"
+     },
+     {
+      "v": "Ich bin die Hunds-Rose. Ich habe Blüten für Bienen und Hagebutten. Meine Stacheln schützen Nest und Versteck.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ich bin der Weißdorn. Viele Insekten leben an mir. Meine Dornen schützen Nest und Versteck.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ich bin der Schwarze Holunder. Viele Vögel fressen meine Beeren. Roh sind sie für Menschen giftig.",
+      "r": "",
+      "bild": "bilder/sachunterricht/wald/holunderbeere.webp"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Tierkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 3,
+    "liste": [
+     {
+      "v": "Ich bin die Amsel. Ich brauche Futter und einen Platz für mein Nest.",
+      "r": "",
+      "bild": "bilder/schulgarten/fibel/amsel.webp"
+     },
+     {
+      "v": "Ich bin der Igel. Ich brauche ein Versteck im Laub und Käfer zum Fressen.",
+      "r": "",
+      "bild": "bilder/schulgarten/fibel/igel.webp"
+     },
+     {
+      "v": "Ich bin die Maus. Ich brauche Futter und ein Versteck.",
+      "r": "",
+      "bild": "bilder/schulgarten/fibel/feldmaus.webp"
+     },
+     {
+      "v": "Ich bin die Biene. Ich brauche Blüten.",
+      "r": "",
+      "bild": "bilder/sachunterricht/landwirtschaft/honigbiene.webp"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Zeichenkärtchen",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 16,
+    "liste": [
+     {
+      "v": "Futter",
+      "r": "",
+      "bild": "zeichen:holen"
+     },
+     {
+      "v": "Nest",
+      "r": "",
+      "bild": "bilder/deutsch/bwgs/nest.webp"
+     },
+     {
+      "v": "Versteck",
+      "r": "",
+      "bild": "zeichen:leise"
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Text zum Heckenschnitt",
+    "art": "text",
+    "text": "Ein Nachbar nimmt die Schere. Er sagt: „Im Mai schneide ich die Hecke kurz.“\nZwei Sträucher setzen sich.\nTiere, sucht noch einmal. Was findet ihr jetzt nicht mehr?\nRegel: Vom 1. März bis zum 30. September schneiden wir die Hecke nicht ab."
+   }
+  ],
+  "ziele": [
+   "Die Schülerinnen und Schüler können an den Strauchkarten und Tierkarten richtig den Tieren der Hecke ein passendes Angebot zuordnen.",
+   "Die Schülerinnen und Schüler können im Heckenspiel in der eigenen Rolle einen Wunsch oder ein Angebot äußern.",
+   "Die Schülerinnen und Schüler können nach dem Heckenschnitt im Spiel in einem Satz mit „weil“ erklären, warum die Hecke zur Brutzeit stehen bleibt.",
+   "Die Schülerinnen und Schüler können am Heckenfries sorgsam zu zweit die Zeichen zu den Sträuchern kleben."
+  ]
+ },
+ "blaetter": []
+}

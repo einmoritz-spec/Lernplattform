@@ -1,0 +1,452 @@
+{
+ "thema": "werken/falten-falzen",
+ "titel": "Ein Quadrat erzählt: vom Berg zum Hund",
+ "kurz": "Zu einer Faltgeschichte mit Vers falten die Kinder einen Hundekopf, legen dabei genau Ecke auf Ecke und erzählen die Schritte nach.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Ein Quadrat auf der Basis einfacher Grundfaltformen genau zu einem Hundekopf falten",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-we-2",
+    "t": "(mit dem Falzbein) falten und falzen"
+   }
+  },
+  "kinderziel": "Heute lege ich Ecke auf Ecke, halte fest und falte einen Hund.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an einem großen Quadrat aus Faltpapier",
+     "mass": "genau",
+     "inhalt": "Ecke auf Ecke",
+     "op": "legen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "daw": "ausfuehren",
+    "diff": {
+     "an": true,
+     "basis": "mit gleichfarbigen Klebepunkten auf den Ecken, die sich treffen",
+     "erw": "ohne Punkte, auch beim kleineren Quadrat"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "zum Faltvers",
+     "mass": "in der richtigen Reihenfolge",
+     "inhalt": "den Knick erst nach dem Festhalten",
+     "op": "ausstreichen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "I",
+    "daw": "ausfuehren",
+    "diff": {
+     "an": true,
+     "basis": "beim gemeinsamen Sprechen und mit einem Finger der Lehrkraft als Startpunkt",
+     "erw": "beim zweiten Hund ohne Vorsprechen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach der Faltgeschichte Schritt für Schritt",
+     "mass": "sorgfältig",
+     "inhalt": "einen Hundekopf",
+     "op": "falten"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "II",
+    "daw": "ausfuehren",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Musterhund zum Anschauen nach jedem Schritt",
+     "erw": "und danach aus demselben Anfang ein eigenes Tier"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit dem eigenen Hund in der Hand",
+     "mass": "in eigenen Worten",
+     "inhalt": "dem Nachbarkind die Faltschritte",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "daw": "praesentieren",
+    "diff": {
+     "an": true,
+     "basis": "mit den Fingern an Ecken, Ohren und Kinn entlang und je einem Wort",
+     "erw": "und zusätzlich sagen, was beim eigenen Tier anders gefaltet ist"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Ein Quadrat will wandern",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Erzählen",
+     "Vormachen"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Legt das große Quadrat in die Mitte und beginnt die Faltgeschichte (Karte „Faltgeschichte“).\nZeigt die vier Ecken: „Streich mit dem Finger über eine Ecke. Wie viele findest du?“\nSpricht den Faltvers zweimal vor und macht dazu die Bewegung in der Luft: zwei Ecken treffen sich, festhalten, streichen.\nLässt alle leise und dann laut mitsprechen.",
+    "kinder": "Zählen die Ecken: „Vier.“\nSprechen den Vers mit und legen dabei die Handflächen aufeinander, halten fest und streichen über den Oberschenkel.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Faltgeschichte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Faltvers"
+     },
+     {
+      "typ": "frei",
+      "name": "1 großes Quadrat (etwa 50 cm)"
+     },
+     {
+      "typ": "frei",
+      "name": "1 fertiger Musterhund"
+     }
+    ],
+    "kommentar": "Die Bewegung zum Vers übt die Reihenfolge, bevor Papier in der Hand ist. Die Geschichte gibt jedem Schritt einen Sinn."
+   },
+   {
+    "phase": "Der erste Knick: Ein Berg",
+    "min": 10,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Vormachen",
+     "Aufgaben bearbeiten",
+     "Selbstkontrolle"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Teilt je Kind ein Quadrat (20 cm) aus: „Dreh es so, dass eine Ecke zu deinem Bauch zeigt.“\nMacht vor: Die Ecke am Bauch wandert hinauf zur Ecke gegenüber.\nSpricht den Vers in Zeitlupe und wartet nach „festhalte ich fest“, bis alle die Ecken halten.\nZeigt: Eine Hand hält die Ecken, die andere streicht von dort zur Mitte des Knicks und dann nach beiden Seiten.\nFragt: „Schau beim Nachbarn: Treffen sich die Ecken?“",
+    "kinder": "Drehen das Blatt, legen Ecke auf Ecke, halten fest und streichen aus.\nZeigen dem Nachbarkind die Spitze. Passt sie nicht, klappen sie auf und legen noch einmal.\nStellen den Berg wie ein Dach auf den Tisch.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Kind 1 Faltpapier 20 × 20 cm"
+     },
+     {
+      "typ": "frei",
+      "name": "Klebepunkte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Zeichen am Platz"
+     }
+    ],
+    "kommentar": "Von diesem Knick hängen alle weiteren ab. Aufklappen und neu legen ist ausdrücklich erlaubt, der erste Versuch muss nicht sitzen.",
+    "auftrag": [
+     "8 Minuten",
+     "Lege Ecke auf Ecke, halte fest, streich aus.",
+     "Allein, dann zeigt ihr es euch zu zweit",
+     "Faltvers, Klebepunkte, Lehrkraft",
+     "Fertig, wenn die Spitzen aufeinander liegen.",
+     "Das Nachbarkind schaut auf die Spitzen.",
+     "Ein Berg aus dem Quadrat"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Faltet mit zwei gleichfarbigen Klebepunkten: Punkt wandert auf Punkt."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Faltet ohne Punkte und spricht den Vers selbst leise dazu."
+     }
+    ]
+   },
+   {
+    "phase": "Ohren und Kinn: Aus dem Berg wird ein Hund",
+    "min": 9,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Erzählen",
+     "Vormachen"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Erzählt weiter: Der Berg macht einen Kopfstand. Dreht die Form so, dass die Spitze zum Bauch zeigt und der lange Knick oben liegt.\nKlappt erst eine obere Ecke schräg nach unten: ein Ohr. Wartet. Dann die andere.\nKlappt die untere Spitze nach hinten: das Kinn.\nSagt nach jedem Schritt: „Halt deinen Hund hoch.“ und schaut reihum.",
+    "kinder": "Drehen den Berg um.\nFalten Ohr, Ohr, Kinn und sagen vor jedem Knick den Vers.\nHalten nach jedem Schritt hoch und vergleichen mit dem Musterhund.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Kind der gefaltete Berg"
+     },
+     {
+      "typ": "frei",
+      "name": "1 fertiger Musterhund"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Faltgeschichte"
+     }
+    ],
+    "kommentar": "Ein Schritt, ein Halt: So verliert kein Kind den Anschluss. Die Ohren dürfen verschieden lang werden, jeder Hund ist ein eigener."
+   },
+   {
+    "phase": "Gesicht und zweiter Hund",
+    "min": 10,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     2,
+     3,
+     4
+    ],
+    "lehrer": "Lässt 3 Minuten Augen, Nase und Mund mit Wachsmalstift malen.\nGibt dann das zweite Quadrat: „Jetzt faltest du ohne mich. Schau deinen ersten Hund an.“\nGeht herum, hilft nur mit der Frage: „Was kam nach dem Berg?“\nRuft nach 7 Minuten: „Erzählt dem Nachbarkind, wie aus dem Quadrat ein Hund wurde.“",
+    "kinder": "Malen das Gesicht.\nFalten den zweiten Hund aus dem Gedächtnis und am ersten Hund.\nErzählen zu zweit: „Erst der Berg, dann der Kopfstand, dann die Ohren, dann das Kinn.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Wachsmalstifte"
+     },
+     {
+      "typ": "frei",
+      "name": "je Kind 1 zweites Quadrat"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Zeichen am Platz"
+     }
+    ],
+    "kommentar": "Der zweite Hund zeigt, was wirklich behalten wurde. Wer früh fertig ist, malt oder faltet ein eigenes Tier.",
+    "auftrag": [
+     "10 Minuten",
+     "Male das Gesicht. Falte dann einen zweiten Hund und erzähle.",
+     "Allein, erzählen zu zweit",
+     "Der erste Hund, der Vers",
+     "Fertig, wenn zwei Hunde da sind und du erzählt hast.",
+     "Das Nachbarkind hört zu und nickt.",
+     "Zweiter Hund"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Faltet den zweiten Hund wieder aus 20 cm mit Klebepunkten und darf den ersten aufklappen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Faltet den zweiten Hund aus 15 cm. Aus einem dritten, gelben Quadrat beginnt es mit demselben Berg und erfindet ein eigenes Tier, zum Beispiel mit Ohren nach oben."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Die Hundewiese",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Präsentation",
+     "Blitzlicht"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Rollt die Hundewiese aus. Jedes Kind legt einen Hund darauf.\nFragt: „Was musst du tun, bevor du streichst?“\nFragt: „Bei welchem Knick war es schwer?“\nSpricht mit allen zum Schluss den Faltvers. Klebt die Hunde später an die Wand.",
+    "kinder": "Legen den Hund auf die Wiese und nennen seinen Namen.\nAntworten: „Festhalten.“ und „Ecke auf Ecke.“\nZeigen die schwere Stelle an ihrem zweiten Hund.\nSprechen den Vers.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Bogen Papier als Hundewiese"
+     },
+     {
+      "typ": "frei",
+      "name": "Klebestifte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Faltvers"
+     }
+    ],
+    "kommentar": "Die Antwort „festhalten“ bündelt die Stunde. Das gemeinsame Wandbild würdigt jeden Hund, auch den schiefen."
+   }
+  ],
+  "material": "Je Kind: 2 Quadrate Faltpapier 20 × 20 cm (zweifarbig), Basis mit 2 Paar Klebepunkten; Erweitert statt des zweiten: 1 Quadrat 15 × 15 cm und 1 gelbes Quadrat 15 × 15 cm; Wachsmalstifte, Klebestift\nReserve: 12 Quadrate 20 × 20 cm\nLehrkraft: 1 Quadrat etwa 50 × 50 cm (eine Seite angemalt), 1 fertiger Musterhund, 1 Bogen Packpapier als Hundewiese",
+  "notizen": "Didaktischer Schwerpunkt\n– Kern: genau Ecke auf Ecke legen, festhalten, erst dann streichen.\n– Ohne Falzbein. Die Finger spüren den Knick.\n– Alle Aufträge mündlich und vorgemacht, gelesen wird nichts.\nDifferenzierung\n– Basis: Klebepunkte als Ziel, größeres Papier, erster Hund darf aufgeklappt werden.\n– Erweitert: kleineres Papier ohne Punkte, eigenes Tier aus demselben Berg.\n– Alle falten denselben Hund und erzählen.\nTypische Stellen\n– Ecken liegen nicht aufeinander: aufklappen, neu legen, erst dann streichen.\n– Ohren zeigen nach oben: Der Berg wurde nicht umgedreht.\nSicherheit\n– Keine Werkzeuge. Vom großen Vorführblatt Abstand halten, damit niemand darauf ausrutscht.\nWenn die Zeit knapp wird\n– Nur ein Hund. Das Erzählen findet am Ende auf der Hundewiese statt.",
+  "sachanalyse": "Falten in der Schuleingangsphase\n– Am Anfang stehen einfache Grundfaltformen, das Falzen mit dem Falzbein folgt später [[lpwe10 10]]\n– Wer faltet, legt das Papier um. Von Falzen spricht man, wenn ein Werkzeug die Kante herstellt [[frfalz]]\n– Für sauberes Arbeiten kommen die Kanten genau aufeinander [[frfalz]]\nQuadrat und Origami\n– Origami braucht nur ein quadratisches Blatt und keine Hilfsmittel [[sporig]]\n– Im Wort Origami stecken die japanischen Wörter ori für falten und kami für Papier [[jntoorig]]\n– Ein gefalteter Kranich steht in Japan für langes Leben und Glück [[jntoorig]]\nWas beim Falten geschieht\n– Dreht man eine Talfalte um, sieht sie wie ein Berg aus: Es ist dieselbe Falte [[bsm20]]\n– Je nach Richtung der Fasern lässt sich Papier leichter oder schwerer falten [[zhdklauf]]",
+  "lernvoraussetzungen": "Die Kinder kennen Ecke und Spitze aus der Alltagssprache und können Papier mit beiden Händen halten. Lesen ist nicht nötig. Einige haben noch nie genau gefaltet und brauchen Zeit für jeden Schritt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "die Wörter Ecke, Mitte, oben und unten verstehen",
+     "kb": "sach",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "einem vorgemachten Schritt zusehen und ihn nachmachen",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "warten, bis alle den Schritt gemacht haben",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Ein Knick ist fertig, sobald das Papier irgendwie umgeklappt ist."
+    },
+    {
+     "t": "Erst streichen, dann die Ecken zurechtschieben."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Klebepunkte und großes Papier für Kinder, denen das Zielen schwerfällt",
+     "art": "diff"
+    },
+    {
+     "t": "Eigenes Tier und kleineres Papier für sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Ecke, Spitze, Knick und Mitte beim Zeigen sprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Kindern, die nur eine Hand sicher nutzen, die Ecken mit einer Klammer halten",
+     "art": "material"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Die Faltfolge Berg, Kopfstand, zwei Ohren, Kinn selbst zweimal falten und den Faltvers auswendig lernen",
+    "tage": 2
+   },
+   {
+    "t": "Zweifarbige Quadrate in 20 und 15 cm bereitlegen und auf die Basisblätter je zwei Klebepunkte an die Ecken kleben, die sich treffen",
+    "tage": 1
+   },
+   {
+    "t": "Großes Vorführquadrat und Musterhund vorbereiten",
+    "tage": 1
+   },
+   {
+    "t": "Karten drucken und die Hundewiese aus Packpapier zuschneiden",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Faltgeschichte",
+    "art": "text",
+    "text": "Ein Quadrat hatte vier Ecken und große Langeweile. „Ich will etwas erleben“, sagte es.\n(Quadrat auf die Spitze legen.)\nUnterwegs sah es einen Berg. „So hoch will ich auch sein!“\n(Untere Ecke auf die obere falten.)\nDer Berg freute sich so, dass er einen Kopfstand machte.\n(Umdrehen: Spitze nach unten, langer Knick oben.)\nDa hörte er es bellen. „Ich brauche Ohren, damit ich besser höre.“\n(Beide oberen Ecken schräg nach unten klappen.)\nBeim Schnuppern kitzelte ihn das Gras an der Spitze. Schwupp, er klappte sie nach hinten.\n(Untere Spitze nach hinten falten.)\nJetzt fehlen nur noch Augen und Nase. Wer ist aus dem Quadrat geworden?"
+   },
+   {
+    "id": "k2",
+    "name": "Faltvers",
+    "art": "text",
+    "text": "Ecke auf Ecke, die halte ich fest,\ndann streiche ich glatt, von der Mitte den Rest."
+   },
+   {
+    "id": "k3",
+    "name": "Zeichen am Platz",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Allein falten",
+      "r": "",
+      "bild": "zeichen:allein"
+     },
+     {
+      "v": "Zu zweit zeigen",
+      "r": "",
+      "bild": "zeichen:zuzweit"
+     },
+     {
+      "v": "Malen",
+      "r": "",
+      "bild": "zeichen:malen"
+     },
+     {
+      "v": "Aufräumen",
+      "r": "",
+      "bild": "zeichen:aufraeumen"
+     }
+    ]
+   }
+  ],
+  "ziele": [
+   "Die Schülerinnen und Schüler können an einem großen Quadrat aus Faltpapier genau Ecke auf Ecke legen.",
+   "Die Schülerinnen und Schüler können zum Faltvers in der richtigen Reihenfolge den Knick erst nach dem Festhalten ausstreichen.",
+   "Die Schülerinnen und Schüler können nach der Faltgeschichte Schritt für Schritt sorgfältig einen Hundekopf falten.",
+   "Die Schülerinnen und Schüler können mit dem eigenen Hund in der Hand in eigenen Worten dem Nachbarkind die Faltschritte beschreiben."
+  ]
+ },
+ "blaetter": []
+}

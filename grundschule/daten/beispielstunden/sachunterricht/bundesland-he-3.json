@@ -1,0 +1,490 @@
+{
+ "thema": "sachunterricht/bundesland-he",
+ "titel": "Hoch auf die Wasserkuppe, platsch in den Edersee: Hessen in Bewegung",
+ "kurz": "Die Kinder fliegen mit einem Vogel über Hessen, erleben Berg, Wald, Fluss, See und Stadt mit dem Körper und bauen ein Bodenbild.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Mit Bewegung, Bildern und Bauen Landschaften und Städte in Hessen unterscheiden",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-15",
+    "t": "Räume wahrnehmen und sich orientieren"
+   }
+  },
+  "kinderziel": "Heute lerne ich, was es in Hessen alles gibt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Bewegungsspiel",
+     "mass": "passend",
+     "inhalt": "zu jedem der sechs Bilder aus Hessen die vereinbarte Bewegung",
+     "op": "ausführen"
+    },
+    "th": [
+     "selbst",
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "durch Mitmachen nach dem Vorbild eines Partnerkindes",
+     "erw": "durch Vormachen der Bewegung, sobald nur der Name gerufen wird"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an den sechs Fotos",
+     "mass": "richtig",
+     "inhalt": "Berg, Wald, Fluss, See, Apfelwiese und große Stadt",
+     "op": "benennen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "durch Zuordnen der passenden Bewegung zum Foto",
+     "erw": "zu drei Fotos zusätzlich mit dem Namen, zum Beispiel Edersee"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Tüchern und Bauklötzen in der Gruppe",
+     "mass": "gemeinsam",
+     "inhalt": "eine Station Hessens für das Bodenbild",
+     "op": "bauen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Legen des Tuchs und der Klötze nach dem Foto",
+     "erw": "mit einer eigenen Zutat, zum Beispiel Schiffen auf dem See, die zum Ort passt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am fertigen Bodenbild",
+     "mass": "in einem ganzen Satz",
+     "inhalt": "eine Landschaft oder Stadt in Hessen",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „In Hessen gibt es …“ und Zeigen",
+     "erw": "mit dem Namen des Ortes und dem, was man dort sehen kann"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Pit fliegt los",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Erzählen",
+     "Vormachen"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zeigt eine Vogelfigur: „Das ist Pit. Fliegt ihr mit?“\nLiest den Flug Abschnitt für Abschnitt vor und macht jede Bewegung vor.\nHängt nach jedem Abschnitt das Foto dazu auf.\nFragt am Ende: „Was hat Pit alles gesehen?“",
+    "kinder": "Stehen auf und machen jede Bewegung mit.\nSchauen das Foto an und sprechen den Namen nach, zum Beispiel „Wasserkuppe“.\nNennen: „Berg“, „Bäume“, „Wasser“, „Häuser“.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Pits Flug über Hessen"
+     },
+     {
+      "typ": "frei",
+      "name": "sechs Fotos A4"
+     },
+     {
+      "typ": "frei",
+      "name": "Vogelfigur"
+     }
+    ],
+    "kommentar": "Jeder Ort bekommt eine Bewegung und ein Bild. So merken sich Kinder Namen, die sie noch nicht lesen können."
+   },
+   {
+    "phase": "Wo ist Pit jetzt?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Lernspiel"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Zeigt ein Foto, ohne zu sprechen. Wartet, bis die Klasse die Bewegung macht.\nFragt: „Was ist das? Ein Berg, ein Wald, ein Fluss, ein See, eine Wiese oder eine Stadt?“\nLässt danach einzelne Kinder das nächste Foto ziehen und Pit dorthin „fliegen“.",
+    "kinder": "Machen die passende Bewegung und rufen den Ort.\nSagen zum Beispiel: „Das ist ein See.“\nEin Kind zieht ein Foto und hält Pit davor.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "sechs Fotos A4"
+     },
+     {
+      "typ": "frei",
+      "name": "Vogelfigur"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Stationskarten"
+     }
+    ],
+    "kommentar": "Erst handeln, dann benennen: Auch Kinder mit wenig Deutsch zeigen, dass sie den Ort wiedererkennen. In der zweiten Runde übernehmen die Kinder das Ansagen.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Schaut auf das Foto und macht die Bewegung, mit Blick auf ein Partnerkind."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Sagt zu drei Fotos auch das Wort Berg, Fluss, See oder Stadt und den Namen."
+     }
+    ]
+   },
+   {
+    "phase": "Hessen auf dem Boden",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Erkunden"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Hat vorher mit einem Seil Hessen groß auf den Boden gelegt und sechs Klebezettel 1 bis 6 hineingeklebt.\nZeigt die Zeichen: zu viert, holen, bauen.\nGibt jeder Gruppe eine Stationskarte, ein Foto und ihre Kiste.\nGeht herum und fragt: „Was baust du? Woran sieht man den Berg?“\nGibt das Ruhezeichen 2 Minuten vor Schluss.",
+    "kinder": "Gehen zu viert zu ihrer Nummer.\nLegen Tücher und bauen mit Klötzen nach dem Foto.\nSprechen dabei: „Ich baue den Berg höher“, „Hier fließt der Main durch die Stadt“.\nWer fertig ist, übt für die Gruppe die Bewegung und den Satz.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Seil"
+     },
+     {
+      "typ": "frei",
+      "name": "sechs Gruppenkisten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Stationskarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Zeichenkarten zum Auftrag"
+     },
+     {
+      "typ": "frei",
+      "name": "sechs Fotos A4"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die Kinder machen aus sechs einzelnen Bildern ein gemeinsames Land. Feste Kisten verhindern Streit und langes Suchen.",
+    "auftrag": [
+     "12 Minuten",
+     "Baut euren Ort auf den Boden.",
+     "Zu viert, jede Gruppe an ihrer Nummer",
+     "Foto und Lehrkraft",
+     "Fertig, wenn man auf dem Boden den Ort vom Foto wiedererkennt.",
+     "Die Lehrkraft vergleicht mit euch Bau und Foto.",
+     "Ein Stück vom Hessen-Bodenbild"
+    ],
+    "teile": [
+     {
+      "n": "Gruppe 1: Berg",
+      "t": "Legt das braune Tuch über Klötze und baut die Wasserkuppe hoch."
+     },
+     {
+      "n": "Gruppe 2: Wald",
+      "t": "Stellt auf das grüne Tuch acht Papprollen als Bäume."
+     },
+     {
+      "n": "Gruppe 3: Main",
+      "t": "Legt die blauen Bänder als langen Fluss quer durch den Platz der Stadt."
+     },
+     {
+      "n": "Gruppe 4: Edersee",
+      "t": "Formt aus dem blauen Tuch einen See und setzt die Papierboote darauf."
+     },
+     {
+      "n": "Gruppe 5: Wetterau",
+      "t": "Stellt auf das grüne Tuch Papprollen als Apfelbäume und legt rote Plättchen als Äpfel dazu."
+     },
+     {
+      "n": "Gruppe 6: Frankfurt",
+      "t": "Baut aus Klötzen hohe Häuser und stellt den Papierflieger daneben."
+     }
+    ]
+   },
+   {
+    "phase": "Rundflug über unser Hessen",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Setzt die Klasse rund um das Seil.\nLässt Pit von Gruppe zu Gruppe fliegen.\nFragt an jeder Station: „Was gibt es hier in Hessen?“\nAlle machen danach die Bewegung.",
+    "kinder": "Die Gruppe steht auf und jedes Kind sagt einen Satz oder ein Wort dazu: „In Hessen gibt es …“\nDie anderen machen die Bewegung.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Vogelfigur"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Stationskarten"
+     }
+    ],
+    "kommentar": "Jede Gruppe ist einmal Fachgruppe. Die Bewegung der anderen hält alle beteiligt.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zeigt auf den Bau und sagt „In Hessen gibt es …“ mit einem Wort."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Nennt den Namen, zum Beispiel: „In Hessen gibt es den Edersee. Dort kann man Boot fahren.“"
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Mein Lieblingsplatz",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Smileys"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Sagt: „Stell dich zu deinem Lieblingsplatz. Mach dort seine Bewegung.“\nFragt drei bis vier Kinder: „Warum dieser Platz?“\nLässt mit dem Daumen oder mit einem Smiley zeigen: „Ich kann sagen, was es in Hessen gibt.“",
+    "kinder": "Gehen leise zu einem Platz und machen die Bewegung.\nErzählen freiwillig: „Weil ich gern Äpfel esse.“\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Bodenbild"
+     },
+     {
+      "typ": "frei",
+      "name": "Smiley-Karten"
+     }
+    ],
+    "kommentar": "Die eigene Wahl verknüpft Ort und Vorliebe. Niemand muss erzählen, ob es dort schon einmal war."
+   }
+  ],
+  "material": "Vogelfigur, 1 langes Seil (mindestens 10 m), 6 Klebezettel mit den Zahlen 1 bis 6, 6 Fotos A4 (Wasserkuppe, Wald, Main, Edersee, Apfelwiese, Frankfurt), Smiley-Karten, Timer\nKiste 1: 1 braunes Tuch, etwa 20 Bauklötze. Kiste 2: 1 grünes Tuch, 8 Papprollen. Kiste 3: 4 blaue Bänder oder Schals. Kiste 4: 1 blaues Tuch, 4 gefaltete Papierboote. Kiste 5: 1 grünes Tuch, 4 Papprollen, 20 rote Plättchen. Kiste 6: etwa 40 Bauklötze, 1 Papierflieger",
+  "notizen": "Didaktischer Schwerpunkt\n– Kern: In Hessen gibt es Berge, viel Wald, Flüsse, Seen, Obstwiesen und große Städte. Karte, Himmelsrichtungen und Zahlen bleiben weg.\n– Die Lage auf dem Boden ist nur grob: Wasserkuppe rechts (Osten), Edersee oben links, Wetterau in der Mitte, Frankfurt darunter, der Main läuft quer durch Frankfurt, der Wald links.\nDifferenzierung\n– Basis: Bewegung und Foto zuordnen, Satzanfang, Partnerkind als Vorbild.\n– Erweitert: Landschaftswort und Name nennen, eigene Zutat beim Bauen.\n– Kinder, die aus anderen Gegenden zugezogen sind, dürfen einen Ort von dort nennen und zeigen, ob es ein Berg, See oder eine Stadt ist.\nSchnelle Gruppen\n– Sie üben ihren Satz und bauen Pit einen Landeplatz.\nWenn die Zeit knapp wird\n– Im Rundflug spricht je Gruppe nur ein Kind, die Reflexion beginnt sofort im Stehen.",
+  "sachanalyse": "Berge und Wald\n– Die Rhön ist eines der Mittelgebirge Hessens, dort liegt mit der Wasserkuppe (950 m) sein höchster Gipfel [[tihe20]]\n– Hessen hat sehr viel Wald: 42 Prozent des Landes sind bewaldet [[hesist 46–47]]\n– Auch Taunus und Vogelsberg sind hessische Mittelgebirge [[tihe20]]\nWasser\n– Der Edersee zählt zu den Besonderheiten der hessischen Landschaft [[tihe20]]\n– Main, Rhein, Fulda und Lahn sind Flüsse in Hessen [[tihe20]]\nObstwiesen und Stadt\n– In der Wetterau wachsen auf großen Obstwiesen Äpfel, aus denen Saft und Mus werden [[khp26]]\n– Unter den Städten Hessens hat Frankfurt am Main die meisten Einwohner [[hlt24]]\n– Am Frankfurter Flughafen arbeiten rund 81 000 Menschen, mehr als an jeder anderen Arbeitsstätte in Deutschland [[hesist 16–17]]\nWas Kinder mitbringen\n– Viele Kinder kennen einzelne Ausflugsziele, ohne zu wissen, wie diese zueinander liegen [[adaerde18 224]]",
+  "lernvoraussetzungen": "Die Kinder kennen Wörter wie Berg, Wald, Wasser und Stadt aus dem Alltag. Lesen ist nicht nötig, Bewegungsspiele und das Bauen zu viert sind bekannt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Bewegungen nachmachen und auf ein Zeichen still werden",
+     "kb": "selbst",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "die Wörter Berg, Wald, See und Stadt ungefähr verstehen",
+     "kb": "sach",
+     "tz": [
+      2,
+      4
+     ]
+    },
+    {
+     "t": "in der Vierergruppe Material teilen",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Kinder kennen einzelne Orte von Ausflügen, aber nicht, wie sie zueinander liegen.",
+     "b": [
+      "adaerde18",
+      "224"
+     ]
+    },
+    {
+     "t": "Neue Namen wie Wasserkuppe oder Wetterau werden zuerst verwechselt."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Fotos und Bewegungen für Kinder mit wenig Deutsch, Partnerkind als Vorbild",
+     "art": "diff"
+    },
+    {
+     "t": "Erzählauftrag und eigene Zutat für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter Berg, Fluss, See und Stadt beim Bewegen mitsprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Freie Fläche schaffen und Stolperstellen am Seil vermeiden",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann beim Bewegungsspiel passend zu jedem der sechs Bilder aus Hessen die vereinbarte Bewegung ausführen.",
+   "Der Schüler kann an den sechs Fotos richtig Berg, Wald, Fluss, See, Apfelwiese und große Stadt benennen.",
+   "Der Schüler kann mit Tüchern und Bauklötzen in der Gruppe gemeinsam eine Station Hessens für das Bodenbild bauen.",
+   "Der Schüler kann am fertigen Bodenbild in einem ganzen Satz eine Landschaft oder Stadt in Hessen beschreiben."
+  ],
+  "vorher": [
+   {
+    "t": "Sechs Fotos suchen und groß drucken: Wasserkuppe, Wald, Main, Edersee, Apfelwiese, Frankfurt mit Hochhäusern",
+    "tage": 5
+   },
+   {
+    "t": "Sechs Gruppenkisten packen, Papierboote und Papierflieger falten",
+    "tage": 1
+   },
+   {
+    "t": "Seil als Umriss von Hessen legen und die Zahlen 1 bis 6 hineinkleben, Stühle beiseitestellen",
+    "tage": 0
+   },
+   {
+    "t": "Stationskarten und Zeichenkarten drucken",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Pits Flug über Hessen",
+    "art": "text",
+    "text": "Text zum Vorlesen (nach jedem Abschnitt Bewegung vormachen und gemeinsam 5 Mal ausführen)\nDas ist Pit, ein kleiner Vogel. Heute fliegt Pit über unser Bundesland. Es heißt Hessen.\n1 Pit sieht einen hohen Berg. Er heißt Wasserkuppe. Er ist der höchste Berg in Hessen. Wir klettern hinauf.\n2 Pit sieht viele, viele Bäume. In Hessen gibt es viel Wald. Wir stehen still wie Bäume.\n3 Pit sieht einen Fluss. Er heißt Main. Er fließt und fließt. Unsere Arme machen Wellen.\n4 Pit sieht einen großen See. Er heißt Edersee. Wir paddeln.\n5 Pit sieht Wiesen mit Apfelbäumen. Hier ist die Wetterau. Wir pflücken Äpfel.\n6 Pit sieht eine sehr große Stadt mit hohen Häusern. Sie heißt Frankfurt. Hier starten viele Flugzeuge. Wir fliegen mit ausgestreckten Armen und werden dann groß auf den Zehenspitzen.\nJetzt ruht Pit sich aus."
+   },
+   {
+    "id": "k2",
+    "name": "Stationskarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "1 Wasserkuppe: klettern",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "2 Wald: Baum sein",
+      "r": "",
+      "bild": "bilder/sachunterricht/wald.svg"
+     },
+     {
+      "v": "3 Fluss Main: Wellen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "4 Edersee: paddeln",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "5 Wetterau: Äpfel pflücken",
+      "r": "",
+      "bild": "bilder/sachunterricht/obst-gemuese/zeichnungen/apfel.webp"
+     },
+     {
+      "v": "6 Frankfurt: groß werden",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Zeichenkarten zum Auftrag",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Zu viert",
+      "r": "",
+      "bild": "zeichen:gruppe"
+     },
+     {
+      "v": "Holen",
+      "r": "",
+      "bild": "zeichen:holen"
+     },
+     {
+      "v": "Bauen",
+      "r": "",
+      "bild": "zeichen:bauen"
+     },
+     {
+      "v": "Aufräumen",
+      "r": "",
+      "bild": "zeichen:aufraeumen"
+     }
+    ]
+   }
+  ]
+ },
+ "blaetter": []
+}

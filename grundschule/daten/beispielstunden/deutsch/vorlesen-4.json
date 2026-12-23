@@ -1,0 +1,729 @@
+{
+ "thema": "deutsch/vorlesen",
+ "titel": "Viermal gelesen: Wie verändert sich deine Lesekurve?",
+ "kurz": "Im Lesetandem lesen die Kinder denselben Text viermal, messen vorher und nachher eine Minute und zeichnen ihre eigene Lesekurve.",
+ "klasse": "3",
+ "dauer": 45,
+ "funktion": "Übung",
+ "plan": {
+  "grobziel": "Durch ein Lautleseverfahren altersgemäße Texte genauer und flüssiger lesen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Lesen",
+   "quelle": {
+    "id": "th26-d-14",
+    "t": "Lautleseverfahren nutzen und anwenden"
+   }
+  },
+  "grobziel2": "Einen geübten Text verständlich und sinngestaltend vorlesen und den eigenen Fortschritt einschätzen",
+  "grobMeta2": {
+   "th": [
+    "sach",
+    "selbst"
+   ],
+   "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+   "quelle": {
+    "id": "th26-d-praesentieren",
+    "t": "einen selbst gewählten, altersgerechten Text nach Vorbereitung verständlich, flüssig und sinngestaltend vorlesen"
+   }
+  },
+  "kinderziel": "Heute trainiere ich mit meinem Partner und sehe, was ich besser kann.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "im Tandem",
+     "mass": "im Gleichklang und mit Verbesserung falsch gelesener Wörter",
+     "inhalt": "den Eichhörnchentext viermal",
+     "op": "lesen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "kb": "Lesen",
+    "diff": {
+     "an": true,
+     "basis": "mit kurzen Zeilen und Silbenfarben",
+     "erw": "mit langen Wörtern und eigenen Betonungsstrichen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "als Trainer",
+     "mass": "mit dem vereinbarten Zeichen",
+     "inhalt": "einen nicht verbesserten Fehler",
+     "op": "anzeigen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "I",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Stopp-Zeichen und dem Satzanfang „Lies den Satz noch einmal“",
+     "erw": "mit der zusätzlichen Entscheidung, wann das Allein-Lese-Zeichen passt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "aus zwei Messungen",
+     "mass": "richtig im Raster",
+     "inhalt": "die eigene Lesekurve",
+     "op": "zeichnen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "I",
+    "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+    "diff": {
+     "an": true,
+     "basis": "mit Hilfe beim Ablesen der Wörterzahl",
+     "erw": "mit dem Vergleich beider Punkte in einem Satz"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "im Rückblick auf den eigenen Text",
+     "mass": "mit einem Beispiel aus der Stunde",
+     "inhalt": "ein Übungsziel",
+     "op": "formulieren"
+    },
+    "th": [
+     "selbst"
+    ],
+    "ab": "III",
+    "kb": "Lesen",
+    "diff": {
+     "an": true,
+     "basis": "mit der Auswahl aus „genauer“, „ruhiger“ oder „flüssiger“",
+     "erw": "mit eigenem Weg zum Ziel"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Unsere Zeichen im Tandem",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Sagt: „Heute trainiert ihr wie im Sport. Einer ist Trainer, einer Sportler. Ihr vergleicht euch nur mit euch selbst.“\nSpielt mit einem Kind vor: beide lesen gleichzeitig halblaut, sie verliest sich absichtlich. Das Kind zeigt das Stopp-Zeichen.\nVereinbart das Allein-Lese-Zeichen: ein Tippen auf die Schulter heißt „weiter allein“.\nNennt die Tandems und ihre Rollen.",
+    "kinder": "Beobachten das Vorführpaar.\nErklären: Stopp, Wort verbessern, ganzen Satz neu lesen.\nProben die beiden Zeichen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Zeichenkarten"
+     }
+    ],
+    "kommentar": "Klare Zeichen erlauben Korrektur ohne Reden. So läuft das Tandem selbstständig.",
+    "kommentarAp": "Die Rollen werden sachlich und ohne Vergleich der Leistung benannt. Niemand wird bloßgestellt."
+   },
+   {
+    "phase": "Erste Minute: Wo stehe ich?",
+    "min": 7,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Selbstkontrolle"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Startet den Timer: „Sportler liest eine Minute allein, Trainer markiert, wo ihr ankommt, und Fehler.“\nLässt danach die Zahl am Zeilenende ablesen und die richtig gelesenen Wörter eintragen.\nSagt: „Wer unten ankommt, fängt oben wieder an und zählt weiter.“\nWechselt: Der Trainer liest seinen Text eine Minute, der Sportler setzt nur den Strich an der Stelle.",
+    "kinder": "Lesen, markieren, rechnen: Wörterzahl am Stopp minus Fehler.\nTragen den ersten Punkt in die Lesekurve ein.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die erste Messung macht den Ausgangspunkt sichtbar. Fehler werden abgezogen, so zählt die Genauigkeit mit.",
+    "kommentarAp": "Jedes Kind misst den eigenen Stand, nichts wird in der Klasse verglichen.",
+    "auftrag": [
+     "7 Minuten",
+     "Lest je eine Minute und tragt die Wörterzahl ein.",
+     "Im Tandem",
+     "Zahlen am Zeilenende",
+     "Fertig, wenn beide Punkt 1 haben.",
+     "Partnerkind zählt mit",
+     "Lesekurve, Punkt 1"
+    ]
+   },
+   {
+    "phase": "Tandemlesen: viermal gemeinsam",
+    "min": 14,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Lerntempoduett",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Sagt: „Jetzt viermal gemeinsam. Sportlertext zuerst. Bei einem Fehler: Stopp-Zeichen, Wort richtig, Satz noch einmal.“\nHört bei jedem Tandem kurz zu und lobt genaue Korrekturen.\nErinnert nach dem zweiten Mal an Pausen beim Punkt.",
+    "kinder": "Lesen synchron halblaut, zuerst viermal den Sportlertext.\nSchnelle Paare lesen dann den Trainertext mit vertauschten Rollen.\nSagen, welches Wort schwer war.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Zeichenkarten"
+     }
+    ],
+    "kommentar": "Wiederholtes Lautlesen übt Genauigkeit, Worterkennung und Tempo am selben Text.",
+    "kommentarAp": "Die leise Flüsterstimme hält die Konzentration. Nach dem vierten Mal erleben die Kinder, dass es leichter geht.",
+    "auftrag": [
+     "14 Minuten",
+     "Lest viermal gemeinsam, bessert Fehler aus.",
+     "Im Tandem",
+     "Zeichenkarten",
+     "Fertig, wenn der Sportlertext viermal gelesen ist.",
+     "Stopp-Zeichen und Selbstcheck",
+     "Tandemlesen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Sportlerrolle mit Text 1: kurze Zeilen und Silbenfarben, der Trainer liest mit."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Trainerrolle mit Text 2: liest als Vorbild, setzt Betonungsstriche und übt danach den langen Text allein."
+     }
+    ]
+   },
+   {
+    "phase": "Zweite Minute: Was hat sich verändert?",
+    "min": 7,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Selbstkontrolle"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Startet noch einmal eine Minute, wie beim ersten Mal. Sagt: „Lest verständlich, nicht gehetzt.“\nHilft beim Eintragen des zweiten Punktes.",
+    "kinder": "Lesen, zählen, tragen den zweiten Punkt ein und verbinden beide.\nVergleichen nur mit dem eigenen ersten Punkt.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die zweite Messung am selben Text zeigt, was Übung bewirkt. Der Hinweis „verständlich“ verhindert Hetzen.",
+    "kommentarAp": "Auch ein gleich gebliebener Wert ist eine Information und kein Versagen.",
+    "auftrag": [
+     "7 Minuten",
+     "Lest je eine Minute und tragt Punkt 2 ein.",
+     "Im Tandem",
+     "Partnerkind, Lehrkraft",
+     "Fertig, wenn beide Punkte verbunden sind.",
+     "Kurve mit dem eigenen ersten Punkt vergleichen",
+     "Lesekurve, Punkt 2"
+    ]
+   },
+   {
+    "phase": "Reflexion: Leichter und verständlich?",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Exit-Ticket"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Fragt: „Was wurde leichter? Konntet ihr beim letzten Mal noch erzählen, worum es ging?“\nFragt ein Tandem: „Wie hat das Stopp-Zeichen geholfen?“\nLässt das Übungsziel schreiben: „Was übst du bis nächste Woche?“\nKündigt an: Die Kurve wird wöchentlich fortgesetzt.",
+    "kinder": "Berichten ohne Zahlenvergleich.\nErzählen in einem Satz, worum es im Text ging.\nSchreiben ihr Übungsziel.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel"
+     }
+    ],
+    "kommentar": "Die Verständnisfrage hält Tempo und Sinn zusammen. Ein eigenes Ziel macht die nächste Übung sinnvoll.",
+    "kommentarAp": "Die Kurve gehört jedem Kind selbst und wird nicht öffentlich aufgehängt."
+   }
+  ],
+  "material": "12 Tandemblätter Text 1 (Sportler) und 12 Blätter Text 2 (Trainer), je 2 Seiten\nBleistifte, Lineale, Timer",
+  "notizen": "Didaktischer Schwerpunkt\n– Kern: Wiederholtes Lesen mit Partner macht genauer und flüssiger, den Fortschritt sieht man selbst.\n– Verglichen wird nur mit sich selbst. Die Kurve bleibt beim Kind.\nTandembildung\n– Vorher eine Lesegeschwindigkeit messen: Ein stärkeres Kind wird Trainer, ein schwächeres Sportler, mit erkennbarem, aber nicht zu großem Abstand.\nDifferenzierung\n– Basis: kurze Zeilen und Silbenfarben, Sportlerrolle.\n– Erweitert: längere Wörter, Betonungsstriche, Trainerrolle.\nWenn die Zeit knapp wird\n– Nur dreimal gemeinsam lesen.\nFrühe Paare\n– Lesen den Trainertext mit vertauschten Rollen.\nDauer\n– Das Verfahren wirkt erst, wenn es mehrmals in der Woche über mehrere Wochen geübt wird.",
+  "sachanalyse": "Lautlesetandem\n– Ein besser lesendes Kind (Trainer) und ein schwächeres (Sportler) lesen synchron halblaut [[lsb lsb:4]] [[lsb 27, 28, 29]]\n– Bei nicht verbesserten Fehlern wird das Wort korrigiert und der Satz neu gelesen [[lsb lsb:4]] [[lsb 27, 28, 29]]\n– Am besten wird ein Text viermal gelesen, mehrmals pro Woche über sechs bis acht Wochen [[lsb lsb:4]] [[lsb 27, 28, 29]]\nGenauigkeit und Tempo\n– Gutes Verstehen setzt ohne Hilfe voraus, dass 95 Prozent der Wörter richtig gelesen werden [[lsb 8]]\n– Höchsttempo ist nicht das Ziel, zu schnelles Lesen schadet dem Verständnis [[lsb 8, 9]]\nMessen und Anpassen\n– Ein Lautleseprotokoll zählt, wie viele Wörter in einer Minute richtig gelesen werden [[lsb 14]]\n– Regelmäßig eingesetzt zeigt es Lernfortschritte [[lsb 13]]\n– Ein passender Schwierigkeitsgrad des Textes macht das Üben wirksamer [[lsb 15]]",
+  "lernvoraussetzungen": "Die Kinder lesen einfache Texte selbstständig, einige noch langsam. Partnerarbeit ist vertraut. Das Zählen und Eintragen in eine Tabelle muss angeleitet werden.",
+  "lv": {
+   "vw": [
+    {
+     "t": "halblaut in Sätzen lesen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "eine Zahl an der richtigen Stelle in eine Tabelle eintragen",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "Rückmeldungen ohne Kränkung annehmen",
+     "kb": "selbst",
+     "tz": [
+      2,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Gut lesen heißt möglichst schnell lesen."
+    },
+    {
+     "t": "Ein Fehler ist ein Versagen und kein Anlass zum Verbessern."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Kurze Zeilen und Silbenfarben für die Sportlerinnen und Sportler",
+     "art": "diff"
+    },
+    {
+     "t": "Längerer Text und Betonungsstriche für die Trainerinnen und Trainer",
+     "art": "diff"
+    },
+    {
+     "t": "Schwere Wörter vorab klären, auch für Kinder mit Deutsch als Zweitsprache",
+     "art": "sprache"
+    },
+    {
+     "t": "Tandems nach Lesemessung vorher festlegen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können im Tandem im Gleichklang und mit Verbesserung falsch gelesener Wörter den Eichhörnchentext viermal lesen.",
+   "Die Schülerinnen und Schüler können als Trainer mit dem vereinbarten Zeichen einen nicht verbesserten Fehler anzeigen.",
+   "Die Schülerinnen und Schüler können aus zwei Messungen richtig im Raster die eigene Lesekurve zeichnen.",
+   "Die Schülerinnen und Schüler können im Rückblick auf den eigenen Text mit einem Beispiel aus der Stunde ein Übungsziel formulieren."
+  ],
+  "vorher": [
+   {
+    "t": "Bei allen Kindern kurz die gelesenen Wörter pro Minute messen und Tandems mit leichtem Abstand bilden",
+    "tage": 7
+   },
+   {
+    "t": "Blätter Text 1 und 2 doppelseitig drucken",
+    "tage": 1
+   },
+   {
+    "t": "Zeichenkarten drucken",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Zeichenkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Stopp: Wort verbessern, Satz neu lesen",
+      "r": "",
+      "bild": "zeichen:warten"
+     },
+     {
+      "v": "Weiter allein: Ein Tippen auf die Schulter",
+      "r": "",
+      "bild": "zeichen:allein"
+     }
+    ]
+   }
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Das Eichhörnchen",
+   "s": {
+    "titel": "Das Eichhörnchen",
+    "groesse": 13
+   },
+   "bs": [
+    {
+     "typ": "silben",
+     "anw": "Lies viermal mit deinem Partnerkind.",
+     "text": "Im Wald wohnt ein Eichhörnchen. (5)\nEs hat ein rotes Fell (10)\nund einen langen Schwanz. (14)\nDer Schwanz hilft beim Balancieren. (19)\nMit den Krallen hält es sich (25)\ngut an der Rinde fest. (30)\nIm Herbst sammelt es Nüsse (35)\nund vergräbt sie im Boden. (40)\nManche findet es nicht wieder. (45)\nDaraus kann ein Baum wachsen. (50)\nIm Winter schläft es viel (55)\nin seinem runden Nest. (59)\nDas Nest heißt Kobel. (63)\nEr sitzt hoch oben im Baum. (69)\nDort ist es warm und trocken. (75)\nAm Morgen klettert es hinaus. (80)\nEs schaut nach links und rechts. (86)\nDann springt es zum Ast (91)\nund sucht sich sein Futter. (96)\nGern frisst es auch Beeren. (101)",
+     "art": "farbig",
+     "gr": "normal"
+    },
+    {
+     "typ": "umbruch"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Meine Lesekurve: Kreuze an, wie viele Wörter du in 1 Minute richtig gelesen hast. Verbinde die Kreuze.",
+     "z": 0
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Wörter",
+       "Start",
+       "Ende",
+       "Woche 2",
+       "Woche 3",
+       "Woche 4"
+      ],
+      [
+       "über 150",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "150",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "140",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "130",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "120",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "110",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "100",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "90",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "80",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "70",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "60",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "50",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "unter 50",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 14,
+     "sp": 6,
+     "kopf": true,
+     "zh": 5,
+     "align": "mitte"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Mein Übungsziel für die nächsten Wochen:",
+     "z": 2,
+     "lin": "4"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Das Eichhörnchen ★",
+   "s": {
+    "titel": "Das Eichhörnchen ★",
+    "groesse": 13
+   },
+   "bs": [
+    {
+     "typ": "aufgabe",
+     "anw": "Lies viermal mit deinem Partnerkind. Setze danach bei drei Wörtern einen Betonungsstrich darunter.",
+     "z": 0
+    },
+    {
+     "typ": "text",
+     "text": "Das Eichhörnchen ist ein geschickter Kletterkünstler. (6)\nMit seinen scharfen Krallen findet es (12)\nauch an glatten Baumstämmen Halt. (17)\nSein buschiger Schwanz ist ein Steuerruder: (23)\nBeim Springen von Ast zu Ast (29)\nhilft er, das Gleichgewicht zu halten. (35)\nIm Spätsommer und Herbst beginnt (40)\ndie eifrige Vorratssammlung. (43)\nHaselnüsse, Eicheln und Bucheckern (47)\nwerden einzeln im Waldboden versteckt. (52)\nSpäter sucht das Tier seine Verstecke wieder, (59)\ndoch nicht jedes findet es. (64)\nSo pflanzt es ganz nebenbei (69)\nneue Sträucher und junge Bäume. (74)\nIm Winter hält es keinen Winterschlaf, (80)\nsondern eine Winterruhe. (83)\nDabei wacht es immer wieder auf, (89)\num Nahrung zu holen. (93)\nSeine kugelförmigen Nester nennt man Kobel. (99)\nSie sind mit Moos und Blättern (105)\ngemütlich ausgepolstert. (107)\nAn kalten Wintertagen rollt sich (112)\ndas Eichhörnchen darin zusammen (116)\nund benutzt den buschigen Schwanz (121)\nwie eine wärmende Bettdecke. (125)\nManchmal besitzt ein Tier (129)\nmehrere Kobel gleichzeitig, (132)\ndamit es bei Gefahr (136)\nschnell umziehen kann. (139)\nAuf dem Speisezettel stehen außerdem (144)\nKnospen, Pilze, Früchte und Samen. (149)\nFichtenzapfen werden geschickt zerlegt, (153)\nbis nur noch die Spindel übrig bleibt. (160)\nWer solche abgenagten Zapfen findet, (165)\nweiß, dass hier gefrühstückt wurde. (170)",
+     "gr": "normal"
+    },
+    {
+     "typ": "umbruch"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Meine Lesekurve: Kreuze an, wie viele Wörter du in 1 Minute richtig gelesen hast. Verbinde die Kreuze.",
+     "z": 0
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Wörter",
+       "Start",
+       "Ende",
+       "Woche 2",
+       "Woche 3",
+       "Woche 4"
+      ],
+      [
+       "über 150",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "150",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "140",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "130",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "120",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "110",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "100",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "90",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "80",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "70",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "60",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "50",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "unter 50",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 14,
+     "sp": 6,
+     "kopf": true,
+     "zh": 5,
+     "align": "mitte"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Mein Übungsziel für die nächsten Wochen:",
+     "z": 2,
+     "lin": "4"
+    }
+   ]
+  }
+ ]
+}

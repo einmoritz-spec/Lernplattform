@@ -1,0 +1,520 @@
+{
+ "thema": "sachunterricht/bach-fluss",
+ "titel": "Schwimmt mein Korkschiff davon? Wasser, das fließt oder steht",
+ "kurz": "Die Kinder setzen Korkflöße in eine Wanne und in eine schräge Rinne und ordnen danach Fotos: Wo fließt Wasser, wo bleibt es?",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Mit einem Gießversuch fließende und stehende Gewässer unterscheiden",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-4",
+    "t": "Gewässerarten unterscheiden"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, wo Wasser fließt und wo es bleibt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "vor dem Gießen",
+     "mass": "mit dem Daumen",
+     "inhalt": "die Fahrt der beiden Flöße",
+     "op": "vermuten"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf das Floß, das wegfahren soll",
+     "erw": "mit einem „weil“-Satz zum Berg der Rinne"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an Wanne und schräger Rinne",
+     "mass": "genau",
+     "inhalt": "die Fahrt des Korkfloßes",
+     "op": "beobachten"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit den Wörtern „fährt“ und „bleibt“",
+     "erw": "mit dem Vergleich: ein Buch oder zwei Bücher unter der Rinne"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "auf den beiden Tüchern",
+     "mass": "nach ihrem Versuch",
+     "inhalt": "sechs Gewässerfotos in fließend und stehend",
+     "op": "ordnen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit einem Foto und der passenden Handbewegung",
+     "erw": "mit dem Grund, woran man das Fließen erkennt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "auf dem Blatt",
+     "mass": "mit Pfeil oder Punkt",
+     "inhalt": "das Fließen im Bach und das Stehen im Teich",
+     "op": "darstellen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit einem gemalten Zeichen je Bild",
+     "erw": "mit einem dritten Bild von einem eigenen Gewässer und seinem Zeichen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Zwei Flöße",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Erzählen",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Liest den Erzähltext vor und stellt eine flache Wanne mit Wasser und eine schräg gelegte Rinne mit Eimer in die Mitte.\nZeigt zwei Korkflöße: „Eines kommt in die Wanne, eines in die Rinne. Ich gieße nur in die Rinne.“\n„Welches fährt weg? Daumen zur Wanne oder zur Rinne.“\nZählt die Daumen laut und probiert noch nicht aus.",
+    "kinder": "Hören zu und schauen die beiden Aufbauten an.\nZeigen mit dem Daumen auf Wanne oder Rinne.\nManche sagen: „Die Rinne ist schief.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Erzähltext"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Wanne, 1 Rinne mit 2 Büchern und Eimer, 2 Korkflöße, 1 Kanne Wasser"
+     }
+    ],
+    "kommentar": "Die Kinder legen sich fest, bevor sie Wasser sehen. So schauen sie beim Versuch mit einer Frage hin."
+   },
+   {
+    "phase": "Gießen und schauen",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Vormachen",
+     "Versuch",
+     "Beobachten"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Verteilt die Rollenkarten und macht einmal vor: Floß oben in die leere Rinne, langsam eine halbe Kanne dahinter gießen.\n„Das zweite Floß kommt in die Wanne. Niemand pustet, niemand wackelt am Tisch.“\n„Schaut, bis ich zehnmal geklatscht habe: Fährt es oder bleibt es?“\nGibt nach jedem Durchgang das Zeichen zum Rollenwechsel. Es gibt vier Durchgänge.",
+    "kinder": "Setzen das Wannenfloß ab, warten und zählen mit.\nGießen in die Rinne und sehen das Floß bergab bis über das Ende in den Eimer fahren.\nSagen nach jedem Lauf: „Es fährt“ oder „Es bleibt“.\nGeben die Rollenkarte weiter, gießen das Wasser aus dem Eimer zurück in die Kanne.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Rollenkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe Wanne, Rinne, 2 Bücher, Eimer, Kanne mit 1 Liter Wasser, 2 Flöße, 2 Lappen"
+     }
+    ],
+    "kommentar": "Wanne und Rinne stehen nebeneinander, so sehen die Kinder beide Fälle zugleich. Die vier Rollen geben jedem Kind in jedem Durchgang etwas zu tun.",
+    "auftrag": [
+     "12 Minuten",
+     "Setzt die Flöße ein, gießt in die Rinne und schaut genau.",
+     "In der Vierergruppe, nach jedem Durchgang Karte weitergeben",
+     "Rollenkarten mit Zeichen, Vormachen",
+     "Fertig, wenn jedes Kind einmal gegossen hat.",
+     "Jedes Kind sagt: fährt oder bleibt",
+     "Versuch „Fährt mein Floß davon?“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Sagt zu jedem Floß „fährt“ oder „bleibt“ und zeigt mit der Hand die Richtung."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Bekommt ein drittes Buch: Rinne steiler legen, beim Fahren klatschen und sagen, ob das Floß schneller unten ist."
+     }
+    ]
+   },
+   {
+    "phase": "Bergab fließt es",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Sammelt die Rinnen nicht ein, sondern lässt alle daneben stehen.\nMacht vor: Arm schräg nach unten gleiten lassen: „Bergab fließt es.“ Beide Hände flach und still: „Hier bleibt es.“\nRuft abwechselnd „Wanne“, „Rinne“, „Rinne“, „Wanne“ und lässt die passende Bewegung machen.",
+    "kinder": "Sprechen den Satz mit der Bewegung nach.\nZeigen bei „Wanne“ stille Hände, bei „Rinne“ die gleitende Hand.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Satz und Bewegung verbinden das Gesehene mit Wörtern, die auch Kinder mit wenig Deutsch mitsprechen können."
+   },
+   {
+    "phase": "Sechs Fotos, zwei Tücher",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Legt ein blaues Tuch schräg über einen Hocker und ein zweites flach auf den Boden, dazu die beiden Zeichenkarten.\nGibt je ein Foto an eine Gruppe: „Wohin gehört euer Gewässer? Macht die Handbewegung dazu.“\nFragt nach: „Woran siehst du, dass es fließt?“\nKippt etwas Wasser aus der Wanne auf ein Tablett: „So eine Pfütze. Wohin gehört sie?“",
+    "kinder": "Beraten kurz in der Gruppe und zeigen die Bewegung.\nEin Kind legt das Foto auf ein Tuch: Bäche und Fluss schräg, Teich und beide Seen flach.\nErklären zum Beispiel: „Da ist weißes Wasser zwischen den Steinen.“\nLegen die Pfütze zum flachen Tuch.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Gewässerfotos"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Zeichenkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "2 blaue Tücher, 1 Hocker, 1 Tablett"
+     }
+    ],
+    "kommentar": "Die Fotos übertragen den Modellversuch auf echte Gewässer. Die Pfütze zeigt, dass auch ganz kleines Wasser stehen kann."
+   },
+   {
+    "phase": "Mein Bild: fährt oder bleibt",
+    "min": 5,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Zeigt das Blatt und malt an der Tafel ein kleines Floß mit Pfeil und eines mit Punkt.\n„Oben ist ein Bach, unten ein Teich. Male in jedes Bild dein Floß. Fährt es, malst du einen Pfeil. Bleibt es, malst du einen Punkt.“\nGeht herum und fragt: „Warum fährt es hier?“",
+    "kinder": "Malen in beide Bilder ein Floß.\nSetzen beim Bach einen Pfeil nach unten, beim Teich einen Punkt.\nFlüstern dem Nachbarkind den passenden Satz.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Pfeil und Punkt halten die Einsicht fest, ohne dass gelesen oder geschrieben werden muss.",
+    "auftrag": [
+     "5 Minuten",
+     "Male dein Floß in beide Bilder und setze Pfeil oder Punkt.",
+     "Jedes Kind für sich",
+     "Zeichen an der Tafel",
+     "Fertig, wenn beide Bilder ein Floß und ein Zeichen haben.",
+     "Dem Nachbarkind den Satz sagen",
+     "Blatt „Fährt oder bleibt?“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Malt das Floß und das Zeichen in die beiden Bilder."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Malt auf die Rückseite ein Gewässer, das es selbst kennt, mit Floß und passendem Zeichen."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Wo ist mein Floß?",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Holt die Daumen vom Anfang zurück: „Was habt ihr vermutet? Was ist passiert?“\nStellt ein Floß auf das flache und eines auf das schräge Tuch: „Wo suche ich mein verschwundenes Floß?“\nReihum: „Sag mit deiner Hand: Kennst du ein Wasser, das fließt oder bleibt?“",
+    "kinder": "Vergleichen Vermutung und Versuch.\nAntworten: „Unten im Bach, das Wasser hat es mitgenommen.“\nZeigen eine Bewegung und nennen ein Wort, zum Beispiel „Fluss“ oder „Pfütze“.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "frei",
+      "name": "2 Korkflöße"
+     }
+    ],
+    "kommentar": "Der Rückbezug zur Geschichte lässt die Kinder die neue Unterscheidung gleich anwenden."
+   }
+  ],
+  "material": "Je Gruppe (6 Gruppen): 1 flache Wanne oder tiefes Backblech, 1 Rinne von etwa 1 m (halbe Regenrinne oder Kabelkanal, unten offen), 3 Bücher in Folie, 1 Eimer, 1 Messkanne mit 1 Liter Wasser, 2 Korkflöße, 2 Lappen\nLehrkraft: dieselben Teile zum Vorführen, 2 blaue Tücher, 1 Hocker, 1 Tablett, Ersatzflöße\nJe Kind: Buntstifte",
+  "notizen": "Didaktischer Schwerpunkt\n– Ein einziger Gegensatz: Bach und Fluss fließen bergab und nehmen Dinge mit, in Pfütze, Teich und See bleibt das Wasser.\n– Flussabschnitte, Fische und Hochwasser kommen nicht vor.\nDifferenzierung\n– Basis: ein Foto legen, mit „fährt“ und „bleibt“ sprechen.\n– Erweitert: Rinne steiler legen und vergleichen, eigenes Gewässer auf die Rückseite malen.\nModell und Wirklichkeit\n– Die Wanne steht für stehendes Wasser. Auch Teiche haben kleine Wellen, aber sie tragen das Floß nicht bergab. Kommt die Frage nach Wind, ehrlich sagen: „Der Wind kann es schieben. Das Wasser selbst läuft dort nicht bergab.“\nSicherheit\n– Nasse Stellen sofort wischen, Eimer unter das Rinnenende stellen, Taschen vom Boden räumen. Niemand trinkt das Versuchswasser.\nWenn die Zeit knapp wird\n– Nur zwei Durchgänge gießen, die Rollen bekommen dann beim nächsten Versuch die anderen Kinder. Das Blatt wird zu Hause oder in der Freiarbeit gemalt.\nWer früher fertig ist\n– Malt Steine und Tiere in die Bilder und erzählt dazu.",
+  "sachanalyse": "Fließen und Stehen\n– Fließgewässer befördern ihr Wasser weiter, stehende Gewässer halten es zurück [[tpw 24]]\n– In Bach und Fluss bleibt Wasser nur kurz an einer Stelle und wird dabei ständig durchmischt [[tpw 24]]\n– Unterwegs ändern sich Gefälle und Fließgeschwindigkeit [[tpw 24]]\n– Ein starkes Gefälle lässt das Wasser schnell fließen [[tpw 28]]\nNicht überall gleich\n– Am Boden und am Rand bremst die Reibung das Wasser, oben und in der Mitte fließt es schneller [[tpw 29]]\n– Ob etwas noch Bach oder schon Fluss ist, lässt sich nicht scharf trennen [[tpw 26]]\n– Hinter Wehren staut sich das Wasser, dort sieht es aus wie in einem stehenden Gewässer [[tpw 26]]\n– Im Unterlauf kann ein Fluss sehr träge fließen [[gwf 48–49]]",
+  "lernvoraussetzungen": "Die Kinder kennen Pfützen aus dem Alltag und haben Wasser schon gegossen. Lesen ist nicht nötig. Gruppenarbeit mit festen Rollen wird angeleitet.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Wasser vorsichtig aus einer Kanne gießen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "eine Rolle in der Gruppe übernehmen und weitergeben",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "die Wörter oben und unten anwenden",
+     "kb": "sach",
+     "tz": [
+      2,
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Wasser fließt von selbst, egal ob der Boden schief ist."
+    },
+    {
+     "t": "Ein See fließt auch, weil er Wellen hat."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Ein Foto und zwei Wörter als Einstieg für Kinder mit Unterstützungsbedarf",
+     "art": "diff"
+    },
+    {
+     "t": "Vergleich der Neigungen und eigenes Gewässer für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "„fließt“ und „bleibt“ immer mit der Handbewegung sprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Rinnen mit Büchern fest auflegen und vorher ausprobieren",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann vor dem Gießen mit dem Daumen die Fahrt der beiden Flöße vermuten.",
+   "Der Schüler kann an Wanne und schräger Rinne genau die Fahrt des Korkfloßes beobachten.",
+   "Der Schüler kann auf den beiden Tüchern nach ihrem Versuch sechs Gewässerfotos in fließend und stehend ordnen.",
+   "Der Schüler kann auf dem Blatt mit Pfeil oder Punkt das Fließen im Bach und das Stehen im Teich darstellen."
+  ],
+  "vorher": [
+   {
+    "t": "Probelauf: Das Floß muss in der schrägen Rinne mit etwa einem halben Liter Wasser bis in den Eimer fahren und in der Wanne nach zehnmal Klatschen noch nahe der Startstelle liegen. Sonst Rinne steiler legen oder Floß leichter bauen.",
+    "tage": 3
+   },
+   {
+    "t": "14 Korkflöße bauen: je zwei Korken mit einem Gummiband nebeneinander, eine kleine Papierfahne ankleben",
+    "tage": 2
+   },
+   {
+    "t": "Fotokarten, Zeichenkarten und Rollenkarten drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Kannen füllen und Lappen bereitlegen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Gewässerfotos für die Tücher",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Bach im Wald",
+      "r": "",
+      "bild": "bilder/sachunterricht/gewaesser-tpw/gewaesser/bachkaskade.webp"
+     },
+     {
+      "v": "Bach mit gelben Blumen",
+      "r": "",
+      "bild": "bilder/sachunterricht/gewaesser-tpw/bach-fluss/quellbach-dotterblume.webp"
+     },
+     {
+      "v": "Fluss",
+      "r": "",
+      "bild": "bilder/sachunterricht/gewaesser-tpw/bach-fluss/fluss-aeschenregion.webp"
+     },
+     {
+      "v": "Teich",
+      "r": "",
+      "bild": "bilder/sachunterricht/gewaesser-tpw/gewaesser-erkunden/dorfteich.webp"
+     },
+     {
+      "v": "See in den Bergen",
+      "r": "",
+      "bild": "bilder/sachunterricht/gewaesser-tpw/teich-see/hochgebirgssee.webp"
+     },
+     {
+      "v": "See im Herbst",
+      "r": "",
+      "bild": "bilder/sachunterricht/gewaesser-tpw/teich-see/baggersee-herbst.webp"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Zeichen für die beiden Tücher",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Bergab fließt es",
+      "r": "",
+      "bild": "zeichen:ja"
+     },
+     {
+      "v": "Hier bleibt es",
+      "r": "",
+      "bild": "zeichen:warten"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Rollenkarten am Tisch",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Gießen",
+      "r": "",
+      "bild": "zeichen:holen"
+     },
+     {
+      "v": "Floß einsetzen",
+      "r": "",
+      "bild": "zeichen:zuzweit"
+     },
+     {
+      "v": "Schauen und klatschen",
+      "r": "",
+      "bild": "zeichen:schauen"
+     },
+     {
+      "v": "Abtrocknen",
+      "r": "",
+      "bild": "zeichen:aufraeumen"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Erzähltext",
+    "art": "text",
+    "text": "Gestern hat mein kleines Floß eine Reise gemacht.\nIch habe es aufs Wasser gesetzt und kurz weggeschaut.\nAls ich wieder hinsah, war es fort.\nMeine Freundin hat ihr Floß auch aufs Wasser gesetzt. Es lag noch am selben Platz.\nWie kann das sein?"
+   },
+   {
+    "id": "k5",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Fließt es?\n\nBach und Fluss: Pfeil nach unten. „Bergab fließt es.“\nTeich, See und Pfütze: Punkt. „Hier bleibt es.“"
+   }
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Fährt oder bleibt?",
+   "s": {
+    "titel": "Fährt oder bleibt?",
+    "groesse": 16
+   },
+   "bs": [
+    {
+     "typ": "bild",
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20400%20440%22%20fill%3D%22none%22%20stroke%3D%22%23333%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22%3E%0A%3Crect%20x%3D%224%22%20y%3D%224%22%20width%3D%22392%22%20height%3D%22206%22%20rx%3D%2210%22/%3E%3Cpath%20d%3D%22M10%2050%20C90%2055%20120%2090%20190%20105%20S320%20160%20390%20170%22/%3E%3Cpath%20d%3D%22M10%20110%20C90%20112%20120%20150%20190%20165%20S300%20200%20360%20204%22/%3E%3Cellipse%20cx%3D%2260%22%20cy%3D%22140%22%20rx%3D%2222%22%20ry%3D%2213%22/%3E%3Cellipse%20cx%3D%22250%22%20cy%3D%22115%22%20rx%3D%2218%22%20ry%3D%2211%22/%3E%3Cpath%20d%3D%22M290%2040%20l30%20-26%20l30%2026%20M305%2040%20l15%20-14%20l15%2014%22%20stroke-width%3D%222%22/%3E%0A%3Crect%20x%3D%224%22%20y%3D%22228%22%20width%3D%22392%22%20height%3D%22206%22%20rx%3D%2210%22/%3E%3Cellipse%20cx%3D%22200%22%20cy%3D%22335%22%20rx%3D%22160%22%20ry%3D%2275%22/%3E%3Cpath%20d%3D%22M52%20320%20v-50%20M66%20310%20v-58%20M80%20300%20v-40%20M338%20318%20v-52%20M352%20330%20v-44%22/%3E%3Cellipse%20cx%3D%2266%22%20cy%3D%22252%22%20rx%3D%224%22%20ry%3D%2210%22%20fill%3D%22%23333%22/%3E%3Cellipse%20cx%3D%22338%22%20cy%3D%22264%22%20rx%3D%224%22%20ry%3D%2210%22%20fill%3D%22%23333%22/%3E%3C/svg%3E",
+     "ratio": 1.1,
+     "breite": 100
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Male dein Floß. Pfeil oder Punkt?",
+     "loesung": "Oben im Bach: Floß und Pfeil bergab. Unten im Teich: Floß und Punkt.",
+     "z": 0
+    }
+   ]
+  }
+ ]
+}

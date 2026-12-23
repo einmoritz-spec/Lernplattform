@@ -1,0 +1,520 @@
+{
+ "thema": "deutsch/grossschreibung",
+ "titel": "Ohne Punkt und ohne Pause: Wir retten den Bandwurmbrief",
+ "kurz": "Zu zweit lesen die Kinder einen Brief ohne Punkte, schneiden an den Satzenden und kleben jeden Satz mit großem Anfang und Punkt neu auf.",
+ "klasse": "2",
+ "dauer": 45,
+ "funktion": "Übung",
+ "plan": {
+  "grobziel": "Die Großschreibung des Satzanfangs in einem eigenen Brief beachten",
+  "grobMeta": {
+   "th": [
+    "sach"
+   ],
+   "kb": "Schreiben",
+   "quelle": {
+    "id": "th26-d-11",
+    "t": "die Großschreibung des Satzanfangs und des Anfangs von Überschriften beachten"
+   }
+  },
+  "grobziel2": "Sich über Satzgrenzen und die Schreibung von Sätzen austauschen",
+  "grobMeta2": {
+   "th": [
+    "sozial",
+    "sach"
+   ],
+   "kb": "Sprache und Sprachgebrauch untersuchen",
+   "quelle": {
+    "id": "kmk-d-su2",
+    "t": "tauschen sich über die Schreibung von Wörtern, Wortgruppen und Sätzen aus (z. B. Rechtschreibgespräch)."
+   }
+  },
+  "kinderziel": "Heute finde ich, wo ein Satz aufhört, und fange den nächsten groß an.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim lauten Lesen des Bandwurmbriefs",
+     "mass": "durch Klatschen",
+     "inhalt": "jedes Satzende",
+     "op": "bestimmen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "kb": "Lesen",
+    "diff": {
+     "an": true,
+     "basis": "mit den vorgemerkten Strichen als Hilfe",
+     "erw": "in längeren Sätzen ohne Striche"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an den zerschnittenen Streifen",
+     "mass": "durch einen Punkt und einen großen Anfang",
+     "inhalt": "jeden Satz",
+     "op": "berichtigen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "kb": "Schreiben",
+    "diff": {
+     "an": true,
+     "basis": "in vier kurzen Sätzen",
+     "erw": "in sieben Sätzen und drei eigenen Sätzen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "im Vergleich mit einem anderen Paar",
+     "mass": "durch Vorlesen der Stelle",
+     "inhalt": "die Schnittstelle",
+     "op": "begründen"
+    },
+    "th": [
+     "sozial",
+     "selbst"
+    ],
+    "ab": "III",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satz „Hier hört der Gedanke auf“",
+     "erw": "mit der Begründung, warum bei „unter dem Laub“ kein neuer Satz beginnt"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Ohne Punkt und ohne Pause",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vorlesen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Liest den Bandwurmbrief ohne Luftholen und ohne Betonung vor (Wortlaut in der Karte).\nFragt: „Was ist los? Warum ist das schwer zu verstehen?“\nLiest noch einmal mit Pausen und fragt: „Wo habt ihr gehört, dass etwas zu Ende ist?“\nSagt: „Diese Klasse hat uns einen Brief geschrieben. Wir retten ihn.“",
+    "kinder": "Lachen, merken: „Du hast keine Pause gemacht!“\nNennen Stellen, an denen ein Gedanke endet.\nSagen: „Da fehlen Punkte.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Vorlesetext"
+     }
+    ],
+    "kommentar": "Der Unterschied zwischen atemlosem und gegliedertem Lesen macht den Sinn der Satzzeichen hörbar, bevor etwas geschrieben wird.",
+    "kommentarAp": "Ein komischer Vortrag entlastet: Der Fehler gehört zum Brief, nicht zu den Kindern."
+   },
+   {
+    "phase": "Lesen, klatschen, schneiden",
+    "min": 13,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Gibt jedem Paar seinen Streifenbrief und Scheren.\nLässt zuerst an den Linien schneiden. Macht dann am ersten Satz vor: Ein Kind liest halblaut, das andere klatscht, wenn der Satz zu Ende ist, dann wird dort geschnitten.\nSagt: „Am Zeilenende kann auch ein Satz zu Ende sein.“\nFragt bei Paaren, die falsch schneiden: „Lies bis zur Schnittstelle. Klingt das fertig?“",
+    "kinder": "Lesen abwechselnd und klatschen an jedem Satzende.\nSchneiden erst, wenn beide einverstanden sind.\nLegen die Streifen in der richtigen Reihenfolge nebeneinander.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "12 Scheren"
+     }
+    ],
+    "kommentar": "Das Schneiden zwingt zu einer sichtbaren Entscheidung. Lesen mit der Stimme ist die Probe.",
+    "kommentarAp": "Klatschen und Schneiden aktivieren auch Kinder, die ungern lange lesen.",
+    "auftrag": [
+     "13 Minuten",
+     "Lest, klatscht am Satzende und schneidet dort.",
+     "Zu zweit, abwechselnd lesen",
+     "Vormachen am ersten Satz, Striche beim Basisblatt",
+     "Fertig, wenn alle Sätze einzelne Streifen sind.",
+     "Zusammengesetzt laut vorlesen",
+     "Streifenbrief"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Blatt 1 mit vier kurzen Sätzen. Eine Schnittstelle ist schon mit einem Strich vorgemerkt."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Blatt 2 mit sieben Sätzen ohne Markierung."
+     }
+    ]
+   },
+   {
+    "phase": "Kleben und groß beginnen",
+    "min": 12,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Schreiben"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Gibt jedem Paar ein A4-Blatt, oben steht „Hallo, ihr!“.\nZeigt: Streifen untereinander mit Rand links aufkleben. Das große Kärtchen deckt den kleinen Anfang ab und darf links überstehen. Dann mit Bleistift einen Punkt setzen.\nSagt: „Legt erst alle Kärtchen. Klebt erst, wenn ihr verglichen habt, ob nichts verdeckt ist.“",
+    "kinder": "Ordnen die Streifen, suchen passende Kärtchen (G, D, S, …), lassen übrige liegen.\nKleben, überkleben den ersten Buchstaben und setzen den Punkt.\nLesen den fertigen Brief vor.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "12 A4-Blätter mit „Hallo, ihr!“, Kleber"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     }
+    ],
+    "kommentar": "Großschreiben wird direkt an den Punkt gebunden. Das Überkleben macht die Änderung sichtbar.",
+    "kommentarAp": "Beide Kinder haben Aufgaben: eines ordnet und legt, das andere klebt, dann Tausch beim nächsten Satz.",
+    "auftrag": [
+     "12 Minuten",
+     "Klebt, deckt den kleinen Anfang ab und setzt den Punkt.",
+     "Zu zweit, nach jedem Satz tauschen",
+     "Buchstabenkärtchen auf dem Blatt",
+     "Fertig, wenn jeder Satz groß beginnt und mit einem Punkt endet.",
+     "Mit dem Finger jeden Satz prüfen",
+     "Berichtigter Brief"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Vier Sätze, die Kärtchen G, D, S und D passen. Wer fertig ist, schreibt den eigenen Satz unten auf Blatt 1."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Sieben Sätze und danach drei eigene Sätze mit Punkt und großem Anfang an die andere Klasse."
+     }
+    ]
+   },
+   {
+    "phase": "Vergleichen: Stimmt unser Schnitt?",
+    "min": 5,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Setzt je zwei Paare zusammen: „Lest euch vor. Wo seid ihr verschieden?“\nLegt die Frage nach der Stelle „unter dem Laub“ vor: „Beginnt hier ein neuer Satz?“",
+    "kinder": "Vergleichen Streifen für Streifen.\nLesen beide Möglichkeiten vor und hören, was fertig klingt.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Frage zur strittigen Stelle"
+     }
+    ],
+    "kommentar": "Die Stelle mit „unter dem Laub“ wirkt wie eine Pause, gehört aber zum Satz davor. Darüber lohnt sich das Streiten.",
+    "kommentarAp": "Verschiedene Lösungen werden zuerst angehört, dann geprüft."
+   },
+   {
+    "phase": "Reflexion: Wie erkennt man das Satzende?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Liest einen Kinderbrief mit den Pausen vor.\nFragt: „Woran habt ihr gemerkt, dass ein Satz zu Ende ist?“\nSchreibt an: „Punkt, dann groß.“\nDaumenprobe: „Ich finde beim Lesen ein Satzende.“\nVersendet einen Brief an die andere Klasse.",
+    "kinder": "Nennen: „Wenn der Gedanke fertig ist“, „Wenn die Stimme runtergeht“.\nWiederholen den Merksatz.\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel, ein fertiger Brief, Umschlag"
+     }
+    ],
+    "kommentar": "Die Kinder verbinden das Hören mit der Schreibregel. Der echte Brief gibt der Arbeit einen Zweck.",
+    "kommentarAp": "Das Verschicken würdigt die Leistung aller Paare."
+   }
+  ],
+  "material": "12 Scheren, 12 Klebestifte, 12 A4-Blätter mit der Überschrift „Hallo, ihr!“, 1 Umschlag\n6 Blätter 1 und 6 Blätter 2 (je Paar eines), Bleistifte",
+  "notizen": "Didaktischer Schwerpunkt\n– Kern: Wo beim Lesen ein Gedanke zu Ende ist, steht ein Punkt, und danach wird groß begonnen.\n– Die Wortart spielt keine Rolle. Nomen sind im Brief schon groß.\nDifferenzierung\n– Basis: vier Sätze, eine Stelle vorgemerkt.\n– Erweitert: sieben Sätze und drei eigene.\nWenn die Zeit knapp wird\n– Kärtchen weglassen und den großen Buchstaben über den kleinen schreiben.\nFrühe Paare\n– Lesen ihren Brief einem anderen Paar vor und lassen nach Punkten suchen.\nLösung\n– Blatt 2: Gestern waren wir im Garten. Dort saß eine Amsel. Sie suchte Würmer unter dem Laub. Dann kam eine Katze. Die Amsel flog schnell weg. Wir riefen laut. Nun ist die Amsel wieder da.",
+  "sachanalyse": "Satzanfänge\n– Beginnt ein neuer Satz, wird am Wortanfang groß geschrieben, etwa „Er singt.“ und „Das Pferd frisst.“ [[gwb 203]]\n– Auch Satzanfänge beginnen groß, nicht nur Nomen [[roeber15 296]]\n– Eine Prüffrage lautet: Steht das Wort nach einem Punkt oder Doppelpunkt? [[ssf 22]]\n– Die Großschreibung am Satzanfang fällt leichter als die mitten im Satz [[hgr 10]]\nZeichen als Lesehilfe\n– Wortzwischenräume und Satzzeichen markieren, was im Satz zusammengehört [[hgr 65]]\n– Die ursprünglichen Großbuchstaben kennzeichneten Satzanfänge, erst Drucker nutzten sie später auch im Satz [[roeber15 299–301]]\n– Wer nicht weiß, wie man schreibt, darf nachdenken und knobeln und dann entscheiden [[ssf 18]]",
+  "lernvoraussetzungen": "Die Kinder können kurze Sätze lesen und einfache Sätze schreiben. Punkt und großer Anfang sind bekannt, aber beim freien Schreiben oft noch vergessen. Schneiden und Kleben gelingt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "kurze Sätze halblaut lesen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "genau an einer Linie schneiden und sauber kleben",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "einem anderen Kind zuhören und antworten",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Ein Punkt kommt am Zeilenende."
+    },
+    {
+     "t": "Nach jeder Pause beim Lesen beginnt ein neuer Satz."
+    },
+    {
+     "t": "Ein Satz endet immer vor „dann“."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Vier kurze Sätze und ein vorgemerkter Strich für die Basis",
+     "art": "diff"
+    },
+    {
+     "t": "Längere Sätze und eigene Sätze für sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Satzende mit Klatschen und gesenkter Stimme hörbar machen, auch für Kinder mit Deutsch als Zweitsprache",
+     "art": "sprache"
+    },
+    {
+     "t": "Paare vorher festlegen, ein lesestärkeres Kind je Paar",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können beim lauten Lesen des Bandwurmbriefs durch Klatschen jedes Satzende bestimmen.",
+   "Die Schülerinnen und Schüler können an den zerschnittenen Streifen durch einen Punkt und einen großen Anfang jeden Satz berichtigen.",
+   "Die Schülerinnen und Schüler können im Vergleich mit einem anderen Paar durch Vorlesen der Stelle die Schnittstelle begründen."
+  ],
+  "vorher": [
+   {
+    "t": "Blätter 1 und 2 drucken, 12 A4-Blätter mit „Hallo, ihr!“ beschriften",
+    "tage": 1
+   },
+   {
+    "t": "Partnerklasse für den Brief fragen",
+    "tage": 7
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Vorlesetext",
+    "art": "text",
+    "text": "gestern waren wir im Garten dort saß eine Amsel sie suchte Würmer unter dem Laub dann kam eine Katze die Amsel flog schnell weg"
+   },
+   {
+    "id": "k2",
+    "name": "Frage zur strittigen Stelle",
+    "art": "text",
+    "text": "Beginnt bei „unter dem Laub“ ein neuer Satz? Lest beide Möglichkeiten laut.\nAntwort: Nein. „unter dem Laub“ sagt, wo die Amsel Würmer suchte. Der Satz geht weiter."
+   }
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Bandwurmbrief 1",
+   "s": {
+    "titel": "Bandwurmbrief 1",
+    "groesse": 16,
+    "lin": "2"
+   },
+   "bs": [
+    {
+     "typ": "aufgabe",
+     "anw": "Lies laut. Klatsche am Satzende. Schneide dort.",
+     "z": 0
+    },
+    {
+     "typ": "text",
+     "text": "gestern waren wir im Garten | dort saß eine Amsel",
+     "gr": "normal",
+     "align": "links"
+    },
+    {
+     "typ": "linie"
+    },
+    {
+     "typ": "text",
+     "text": "sie suchte Würmer unter dem Laub dann flog sie weg",
+     "gr": "normal",
+     "align": "links"
+    },
+    {
+     "typ": "linie"
+    },
+    {
+     "typ": "text",
+     "text": "Große Buchstaben: Schneide jedes Kästchen knapp um den Buchstaben aus."
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "G",
+       "D",
+       "S",
+       "D",
+       "A",
+       "W"
+      ]
+     ],
+     "zl": 1,
+     "sp": 6,
+     "kopf": false,
+     "align": "mitte",
+     "zh": 10,
+     "breiten": "inhalt"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Schreibe einen eigenen Satz an die andere Klasse.",
+     "z": 2,
+     "lin": "2"
+    },
+    {
+     "typ": "selbst",
+     "text": "So gut hat es geklappt:",
+     "art": "smileys"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Bandwurmbrief 2",
+   "s": {
+    "titel": "Bandwurmbrief 2",
+    "groesse": 16,
+    "lin": "2"
+   },
+   "bs": [
+    {
+     "typ": "aufgabe",
+     "anw": "Lies laut. Klatsche am Satzende. Schneide dort.",
+     "z": 0
+    },
+    {
+     "typ": "text",
+     "text": "gestern waren wir im Garten dort saß eine Amsel",
+     "gr": "normal",
+     "align": "links"
+    },
+    {
+     "typ": "linie"
+    },
+    {
+     "typ": "text",
+     "text": "sie suchte Würmer unter dem Laub dann kam eine Katze",
+     "gr": "normal",
+     "align": "links"
+    },
+    {
+     "typ": "linie"
+    },
+    {
+     "typ": "text",
+     "text": "die Amsel flog schnell weg wir riefen laut",
+     "gr": "normal",
+     "align": "links"
+    },
+    {
+     "typ": "linie"
+    },
+    {
+     "typ": "text",
+     "text": "nun ist die Amsel wieder da",
+     "gr": "normal",
+     "align": "links"
+    },
+    {
+     "typ": "linie"
+    },
+    {
+     "typ": "text",
+     "text": "Große Buchstaben: Schneide jedes Kästchen knapp um den Buchstaben aus."
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "G",
+       "D",
+       "S",
+       "D",
+       "D",
+       "W",
+       "N",
+       "A",
+       "K"
+      ]
+     ],
+     "zl": 1,
+     "sp": 9,
+     "kopf": false,
+     "align": "mitte",
+     "zh": 10,
+     "breiten": "inhalt"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Schreibe drei eigene Sätze an die andere Klasse.",
+     "z": 3,
+     "lin": "2"
+    }
+   ]
+  }
+ ]
+}

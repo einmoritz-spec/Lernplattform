@@ -1,0 +1,634 @@
+{
+ "thema": "mathe/brueche-komma",
+ "titel": "3,5 € oder 3,05 €? Die Schilderwerkstatt für den Klassenbasar",
+ "kurz": "Die Kinder legen Beträge in eine Stellentafel, schreiben Preisschilder für den Basar und prüfen sie gegenseitig mit Münzen.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "quellenThemen": [
+  "mathe/geld"
+ ],
+ "plan": {
+  "grobziel": "Geldbeträge mit Münzen, in der Stellentafel und in Kommaschreibweise darstellen und die Stellen begründen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Größen und Messen",
+   "quelle": {
+    "id": "th26-m-12",
+    "t": "Größen in verschiedenen Einheiten (nicht standardisierte und standardisierte) angeben und unterschiedlich darstellen (mit einer/zwei Einheit(en), in Dezimalschreibweise)"
+   }
+  },
+  "amk": [
+   "Mathematisch darstellen",
+   "Mathematisch argumentieren"
+  ],
+  "kinderziel": "Ich kann Preise mit Komma schreiben und erklären, was die Stellen bedeuten.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Münzen zu 1 €, 10 ct und 1 ct in der Stellentafel",
+     "mass": "richtig",
+     "inhalt": "Geldbeträge mit und ohne Null",
+     "op": "darstellen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit allen Münzen in den drei Spalten",
+     "erw": "und im Kopf ohne Münzen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Beschriften der Preisschilder",
+     "mass": "fehlerfrei",
+     "inhalt": "Preise in Cent in die Kommaschreibweise",
+     "op": "übertragen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit der Stellentafel neben dem Schild",
+     "erw": "auch von Beträgen über 1 € ohne Stellentafel"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Lektorat der Schilder eines anderen Paares",
+     "mass": "durch Nachlegen mit Münzen",
+     "inhalt": "Preis und Münzbild",
+     "op": "prüfen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit Münze für Münze in der Stellentafel",
+     "erw": "mit einem Hinweis, welche Spalte nicht stimmt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Beispiel 3,05 €",
+     "mass": "mit den Wörtern Euro, Zehnerstelle und Centstelle",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum hinter dem Komma zwei Stellen stehen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Die Null zeigt, dass …“",
+     "erw": "und dabei 1,5 € mit 1,50 € und 1,05 € vergleichen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Zwei Schilder, ein Bleistift",
+    "min": 10,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Think-Pair-Share",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Zeigt zwei Preisschilder zum selben Bleistift: „1,5 €“ und „1,05 €“. „Legt mit euren Münzen, was ihr an der Kasse zahlen würdet.“\nWartet zwei Minuten, dann: „Tauscht euch mit dem Nachbarpaar aus. Ist es dasselbe Geld?“\nSammelt die gelegten Beträge an der Tafel, ohne zu bewerten.\nSchreibt als Frage an: „Was bedeuten die Stellen hinter dem Komma?“",
+    "kinder": "Legen für jedes Schild Münzen.\nStreiten: „1,5 ist 1 € und 5 ct“ oder „1 € und 50 ct“.\nNennen ihre Münzen.\nVermuten: „Die erste Stelle ist für die 10-Cent-Stücke.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "2 Preisschilder, Rechengeld je Paar"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Zwei Schilder"
+     }
+    ],
+    "kommentar": "Die beiden Schilder sehen fast gleich aus. Der Streit erzeugt den Bedarf an einer Stellentafel, und die Vermutungen bleiben bis zum Schluss offen."
+   },
+   {
+    "phase": "Die Stellentafel: Euro, 10 Cent, 1 Cent",
+    "min": 18,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Vormachen",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Zeichnet an die Tafel drei Spalten: Euro, 10 ct, 1 ct. „Nur diese drei Münzen. Höchstens 9 in einer Spalte.“\nLegt vor: 3 € 5 ct. Fragt: „Wie viele in jeder Spalte? Und wenn eine Spalte leer ist?“\nSchreibt 3,05 € und spricht: „3 Euro, 0 Zehner, 5 Cent.“ Das Komma steht zwischen Euro und 10-Cent-Stelle.\nLässt 3 € 50 ct, 35 ct und 1 € 7 ct legen und auf dem Blatt in Aufgabe 1 eintragen.\nFragt: „3,05 € und 3,50 €: Wo ist der Unterschied?“",
+    "kinder": "Sehen die Spalten und legen mit.\nAntworten: „3, 0 und 5. In die leere Spalte kommt eine 0.“\nSprechen die Stellen nach.\nEin Kind legt, das andere trägt ein, dann Wechsel.\nAntworten: „Bei 3,50 sind es 5 Zehner, bei 3,05 nur 5 Cent.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Rechengeld, Tafel mit Stellentafel"
+     }
+    ],
+    "kommentar": "Die Münzen machen aus den Stellen etwas zum Anfassen. Die Sprechweise mit Stellen verhindert, dass 3,05 als „drei Komma fünf“ gelesen wird.",
+    "auftrag": [
+     "18 Minuten",
+     "Lege die Beträge und trage die Stellen ein.",
+     "Zu zweit, abwechselnd legen und schreiben",
+     "Stellentafel, Münzen",
+     "Fertig, wenn alle vier Zeilen ausgefüllt sind.",
+     "Vergleich an der Tafel",
+     "Blatt Aufgabe 1"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Jeden Betrag zuerst mit Münzen in die Tafel legen, dann die Ziffern abschreiben."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Erst die Ziffern eintragen, dann mit Münzen prüfen. Danach 4 € 8 ct und 80 ct ergänzen."
+     }
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Münzen mit dem Körper",
+    "min": 4,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [],
+    "lehrer": "Ruft Beträge: „Ein Euro: groß strecken. Ein 10er: klatschen. Ein Cent: schnipsen.“\nRuft 1,23 € und 2,05 €.",
+    "kinder": "Strecken, klatschen und schnipsen in der richtigen Anzahl.\nBei 0 Zehnern bleibt das Klatschen aus.",
+    "medien": [],
+    "kommentar": "Die Null wird als ausbleibende Bewegung erlebt. Die Pause lockert nach dem konzentrierten Legen."
+   },
+   {
+    "phase": "Schilderwerkstatt",
+    "min": 22,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Lernwerkstatt",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "„Unser Basar braucht Schilder.“ Gibt jedem Paar die 8 Auftragskarten: Jedes Kind nimmt 4.\nZeigt ein Muster: vorn Ware und Preis mit Komma, hinten die Münzen als Kreise mit 1 €, 10 oder 1.\nGeht herum und fragt: „Sprich den Preis mit Stellen. Wo ist die Null?“\nSagt Schnellen: „Erfindet eine eigene Ware, die genau 8 Münzen braucht.“",
+    "kinder": "Verteilen die Karten: ein Kind nimmt 7, 70, 107 und 250 ct, das andere 5, 350, 305 und 35 ct.\nSchreiben die Schilder und zeichnen die Münzen.\nAntworten: „0 Euro, 0 Zehner, 7 Cent.“\nErfinden eigene Schilder, etwa 2,06 €.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Auftragskarten Basar"
+     },
+     {
+      "typ": "frei",
+      "name": "Blankokarten DIN A7, Stifte, Rechengeld"
+     }
+    ],
+    "kommentar": "Jedes Schild verlangt beide Richtungen: Cent in Kommaschreibweise und Komma in Münzen. Beträge mit und ohne Nullen stehen nebeneinander.",
+    "auftrag": [
+     "22 Minuten",
+     "Schreibe zu vier Karten je ein Preisschild mit Münzbild.",
+     "Jedes Kind für sich, das Partnerkind hilft",
+     "Stellentafel, Münzen",
+     "Fertig, wenn vier Schilder vorn und hinten ausgefüllt sind.",
+     "Lektorat im nächsten Schritt",
+     "Preisschilder"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zu jedem Auftrag zuerst die Münzen in die Stellentafel legen, dann das Schild schreiben."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Die vier Schilder ohne Tafel schreiben und eigene Waren mit genau 8 Münzen erfinden."
+     }
+    ]
+   },
+   {
+    "phase": "Lektorat: Stimmt jedes Schild?",
+    "min": 14,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Partnerkontrolle",
+     "Selbstkontrolle"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Lässt jedes Paar mit dem Nachbarpaar die Schilder tauschen.\nSagt: „Legt das Geld nur nach der Vorderseite. Dann dreht um und vergleicht.“\nMacht vor, wie der grüne Prüfpunkt nur bei Übereinstimmung geklebt wird, sonst ein Pfeil auf die falsche Spalte.\nGeht herum: „Welcher Fehler kam vor?“",
+    "kinder": "Tauschen ihre 8 Schilder.\nEin Kind legt, das andere zählt die Cent nach.\nKleben den Punkt oder geben das Schild mit Hinweis zurück.\nBerichtigen ihre eigenen Schilder.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Klebepunkte, Schilder, Münzen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Lösungen und Sätze"
+     }
+    ],
+    "kommentar": "Wer ein fremdes Schild nachlegt, liest die Stellen ganz genau. Der Prüfpunkt macht die Kontrolle zum Ernstfall für den Basar.",
+    "auftrag": [
+     "14 Minuten",
+     "Lege nach, was auf dem fremden Schild steht.",
+     "Paar mit Nachbarpaar",
+     "Stellentafel, Münzen",
+     "Fertig, wenn alle 8 Schilder geprüft sind.",
+     "Münzbild auf der Rückseite",
+     "Schilder prüfen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Münze für Münze in die Stellentafel legen und mit dem Münzbild vergleichen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zuerst im Kopf die Münzen nennen und nur bei Zweifel legen, dann den Fehler benennen."
+     }
+    ]
+   },
+   {
+    "phase": "Sicherung: Warum die Null?",
+    "min": 14,
+    "soz": [
+     "ea",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Mathekonferenz"
+    ],
+    "tz": [
+     4,
+     2
+    ],
+    "lehrer": "Gibt Zeit für die Aufgaben 2 bis 4 auf dem Blatt. „Antworte Tilo mit den Stellen.“ Schreibt den Satzanfang „Die Null zeigt, dass …“ an.\nLässt in Vierergruppen die Antworten vergleichen.\nKehrt zu den Schildern vom Anfang zurück: „Was zahlt man für 1,5 €? Und für 1,05 €?“\nHält fest: „Hinter dem Komma steht zuerst die 10-Cent-Stelle, dann die Cent-Stelle. 1,5 € ist 1,50 €.“",
+    "kinder": "Schreiben ihre Antworten.\nVergleichen und streiten kurz über die Begründung.\nAntworten: „1 € und 50 ct, und 1 € und 5 ct.“\nSprechen den Merksatz nach.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel"
+     }
+    ],
+    "kommentar": "Die Frage vom Anfang wird nun mit Stellen beantwortet. Die Kinder begründen selbst, warum die Null nicht weggelassen werden darf.",
+    "auftrag": [
+     "10 Minuten",
+     "Beantworte die Fragen zum Komma.",
+     "Jedes Kind für sich, dann in der Vierergruppe",
+     "Stellentafel",
+     "Fertig, wenn Aufgabe 2 und 3 beantwortet sind.",
+     "Vergleich in der Gruppe",
+     "Blatt Aufgaben 2 bis 4"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Aufgabe 2 mit Münzen legen und mit dem Satzanfang „Die Null zeigt, dass …“ von der Tafel antworten."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zusätzlich Aufgabe 4: vier Beträge ordnen und zwei gleiche begründen."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Unser Preisschild-Test",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Hält ein Schild „2,4 €“ hoch: „So darf es am Stand hängen? Sag, was man zahlt.“\nFragt: „Wie schreiben wir es, damit niemand rätselt?“\nFragt: „Was hat dir heute beim Prüfen geholfen?“\nDaumenprobe: „Ich kann 6 ct mit Komma schreiben.“ Lässt alle 6 ct in die Luft schreiben.",
+    "kinder": "Antworten: „2 € und 40 ct.“\nSchlagen vor: 2,40 €.\nNennen: die Stellentafel, die Münzen, das Sprechen der Stellen.\nSchreiben 0,06 € in die Luft.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Schild „2,4 €“"
+     }
+    ],
+    "kommentar": "Die neue Zahl 2,4 prüft, ob die Kinder die Stellen übertragen. Zuletzt zeigt 0,06 € die beiden Nullen."
+   }
+  ],
+  "material": "Rechengeld je Paar: 10 Münzen zu 1 €, 10 zu 10 ct, 15 zu 1 ct (12 Paare)\nBlankokarten DIN A7: etwa 120, dicke Stifte\nGrüne Klebepunkte (etwa 110)\n2 große Preisschilder „1,5 €“ und „1,05 €“ sowie ein Schild „2,4 €“",
+  "notizen": "Didaktischer Schwerpunkt\n– Kern: Bei Euro zählt die erste Stelle hinter dem Komma die 10-Cent-Stücke, die zweite die Cent.\n– Das Komma wird nicht als bloße Trennung von Euro und Cent eingeführt. Die Stellen werden immer mitgesprochen.\n– 1,5 € und 0,9 € sind als Preise unüblich, als Zahl aber richtig. Sie machen die Endnull sichtbar.\nDifferenzierung\n– Basis: legt jeden Betrag zuerst mit Münzen.\n– Erweitert: schreibt ohne Tafel, ordnet Beträge und begründet Gleichheit.\n– Jedes Kind schreibt vier Schilder und prüft fremde mit.\nWenn die Zeit knapp wird\n– Jedes Kind macht nur drei Schilder; Aufgabe 4 entfällt.\nFür frühe Kinder\n– Eigene Basarware erfinden, deren Preis sich mit genau 8 Münzen legen lässt, und dem Partnerkind als Rätsel geben.",
+  "sachanalyse": "Das Komma bei Geld\n– Geldbeträge werden im Alltag fast immer als Kommazahl angegeben [[pwb 161]]\n– Wird das Komma nur als Trennung von Einheit und Untereinheit gelernt, begünstigt das eine falsche Vorstellung [[pwb 175]]\n– Eine Sprechweise wie zwei Euro dreiundvierzig stützt diese Vorstellung, Stellen mitsprechen beugt vor [[pwb 183–185]]\n– Geldbeträge helfen beim Rechnen, der Vorteil endet bei zwei Stellen hinter dem Komma [[pwb 174]]\nStellenwerte\n– Eine Null mitten in der Zahl zeigt eine leere Stelle, eine Null am Ende hinter dem Komma ändert die Größe nicht [[pwb 182]]\nMünzen\n– Kinder sollen Beträge auf verschiedene Weise legen und dabei Anzahl und Wert der Münzen unterscheiden [[pkemige2]]\n– Geld ist eine Zählgröße, 1 Cent ist im Zahlungsverkehr die kleinste Einheit [[pkemige1]]",
+  "lernvoraussetzungen": "Die Kinder kennen die Euro-Münzen und den Zusammenhang 1 € = 100 ct, rechnen sicher mit Zehnern und Einern und lesen kurze Aufgaben.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Münzen zu 1 €, 10 ct und 1 ct nach Wert benennen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "1 € als 100 ct und 10 ct als Zehner deuten",
+     "kb": "sach",
+     "tz": [
+      1,
+      4
+     ]
+    },
+    {
+     "t": "Angaben mit dem Partner prüfen und Fehler freundlich nennen",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Die Zahl hinter dem Komma sind einfach die Cent, also ist 1,5 € dasselbe wie 1 € und 5 ct.",
+     "b": [
+      "pwb",
+      "175"
+     ]
+    },
+    {
+     "t": "Eine Null hinter dem Komma kann man weglassen, egal wo sie steht."
+    },
+    {
+     "t": "Beim Lesen ist die 3,05 kleiner als 3,5, weil 05 nach Cent aussieht."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Münzen in der Stellentafel als durchgängige Hilfe",
+     "art": "diff"
+    },
+    {
+     "t": "Ordnen und Begründen für sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Stellen laut mitsprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Rechengeld je Paar vorzählen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann mit Münzen zu 1 €, 10 ct und 1 ct in der Stellentafel richtig Geldbeträge mit und ohne Null darstellen.",
+   "Der Schüler kann beim Beschriften der Preisschilder fehlerfrei Preise in Cent in die Kommaschreibweise übertragen.",
+   "Der Schüler kann beim Lektorat der Schilder eines anderen Paares durch Nachlegen mit Münzen Preis und Münzbild prüfen.",
+   "Der Schüler kann am Beispiel 3,05 € mit den Wörtern Euro, Zehnerstelle und Centstelle begründen, warum hinter dem Komma zwei Stellen stehen."
+  ],
+  "vorher": [
+   {
+    "t": "Rechengeld je Paar in Tüten abzählen",
+    "tage": 2
+   },
+   {
+    "t": "Auftragskarten 12-mal drucken und schneiden, Blankokarten bereitlegen",
+    "tage": 1
+   },
+   {
+    "t": "Preisschilder „1,5 €“, „1,05 €“ und „2,4 €“ groß schreiben",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Auftragskarten Basar",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Murmel: 7 ct",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Radiergummi: 70 ct",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Heft: 107 ct",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Buch: 250 ct",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Sticker: 5 ct",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Spiel: 350 ct",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Stifte: 305 ct",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Bleistift: 35 ct",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Zwei Schilder",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Bleistift 1,5 €",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Bleistift 1,05 €",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Lösungen und Sätze",
+    "art": "text",
+    "text": "Schilder: 7 ct = 0,07 € | 70 ct = 0,70 € | 107 ct = 1,07 € | 250 ct = 2,50 € | 5 ct = 0,05 € | 350 ct = 3,50 € | 305 ct = 3,05 € | 35 ct = 0,35 €\nMünzen (1 € / 10 ct / 1 ct): 7 ct 0/0/7, 70 ct 0/7/0, 107 ct 1/0/7, 250 ct 2/5/0, 5 ct 0/0/5, 350 ct 3/5/0, 305 ct 3/0/5, 35 ct 0/3/5.\n\nMerksatz: Hinter dem Komma steht zuerst die 10-Cent-Stelle, dann die Cent-Stelle. 1,5 € ist 1,50 €.\nWortspeicher: Die Null zeigt, dass in dieser Stelle keine Münze liegt."
+   }
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Preisschilder und das Komma",
+   "s": {
+    "titel": "Das Komma beim Geld",
+    "groesse": 14,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Betrag",
+       "Euro",
+       "10 ct",
+       "1 ct",
+       "mit Komma"
+      ],
+      [
+       "3 € 5 ct",
+       "[3]",
+       "[0]",
+       "[5]",
+       "[3,05 €]"
+      ],
+      [
+       "3 € 50 ct",
+       "[3]",
+       "[5]",
+       "[0]",
+       "[3,50 €]"
+      ],
+      [
+       "35 ct",
+       "[0]",
+       "[3]",
+       "[5]",
+       "[0,35 €]"
+      ],
+      [
+       "1 € 7 ct",
+       "[1]",
+       "[0]",
+       "[7]",
+       "[1,07 €]"
+      ]
+     ],
+     "zl": 5,
+     "sp": 5,
+     "kopf": true,
+     "zh": 9,
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "anw": "Lege mit Münzen. Trage die Stellen ein und schreibe den Betrag mit Komma.",
+     "niveau": 1
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Tilo sagt: „3,05 € und 3,5 € sind dasselbe.“ Stimmt das? Erkläre mit den Stellen.",
+     "loesung": "Nein. 3,05 € sind 3 € und 5 ct. 3,5 € sind 3,50 €, also 3 € und 50 ct.",
+     "niveau": 1,
+     "z": 2
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Warum braucht 3,05 € die Null?",
+     "loesung": "Die Null zeigt, dass es keine 10-Cent-Münze gibt. Ohne sie stünde die 5 an der 10-Cent-Stelle.",
+     "niveau": 2,
+     "z": 2
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Ordne von klein nach groß: 0,9 €, 9,00 €, 0,09 €, 0,90 €. Welche zwei sind gleich viel? Begründe.",
+     "loesung": "0,09 €, dann 0,9 € und 0,90 € (gleich viel), dann 9,00 €. 0,9 € und 0,90 € haben beide 9 Stück 10-Cent-Münzen.",
+     "niveau": 3,
+     "z": 2
+    }
+   ]
+  }
+ ]
+}

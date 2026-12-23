@@ -1,0 +1,400 @@
+{
+ "thema": "mathe/zahlenraum-million",
+ "titel": "Gibt es eine allergrößte Zahl?",
+ "kurz": "Die Kinder sammeln große Zahlen, legen im Wettstreit immer mehr Steine und überlegen, ob nach jeder Zahl noch eine kommt.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "quellenThemen": [
+  "mathe/zahlen-bis-20"
+ ],
+ "plan": {
+  "grobziel": "Zahlen vergleichen und an Nachfolgern erfahren, dass die Zahlenreihe weitergeht",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Zahl und Operation",
+   "quelle": {
+    "id": "th26-m-2",
+    "t": "Zahlen vergleichen, der Größe nach ordnen und Nachbarzahlen bestimmen"
+   }
+  },
+  "amk": [
+   "Mathematisch argumentieren",
+   "Mathematisch kommunizieren"
+  ],
+  "kinderziel": "Heute denken wir nach, ob es eine allergrößte Zahl gibt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Steinen",
+     "mass": "genau",
+     "inhalt": "zu einer gelegten Reihe eine Reihe mit einem Stein mehr",
+     "op": "legen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mit mathematischen Objekten und Werkzeugen arbeiten"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit höchstens 10 Steinen und Nennen der neuen Zahl",
+     "erw": "mit bis zu 20 Steinen und der Ansage der Zahl vor dem Zählen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "im Gesprächskreis",
+     "mass": "mit eigenen Worten",
+     "inhalt": "eine Vermutung zur größten Zahl",
+     "op": "äußern"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "durch Nennen eines Zahlwortes",
+     "erw": "mit dem Wort „weil“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Gedankenspiel mit dem Riesen",
+     "mass": "nachvollziehbar",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum nach jeder Zahl noch eine nächste kommt"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "durch Dazulegen eines Steins und den Satz „Einer mehr geht.“",
+     "erw": "mit dem Gedanken, dass man nach jeder Zahl wieder eins dazutun kann"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "im Kreis",
+     "mass": "geduldig",
+     "inhalt": "den Gedanken eines anderen Kindes",
+     "op": "wiedergeben"
+    },
+    "th": [
+     "sozial",
+     "selbst"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf das passende Bild",
+     "erw": "mit eigenen Worten und einer Zustimmung oder einem Widerspruch"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Die größte Zahl, die ich kenne",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Philosophisches Gespräch",
+     "Brainstorming"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Legt den Redestein in die Mitte: „Wer ihn hat, spricht, die anderen hören zu.“\nFragt: „Was ist die größte Zahl, die du kennst?“\nSchreibt jede genannte Zahl auf eine Karte und spricht sie mit: hundert, tausend, eine Million.\nFragt: „Ist eine davon die allergrößte? Was denkst du?“\nHält die Vermutungen mit Namenszeichen fest.",
+    "kinder": "Nennen Zahlen: „20“, „100“, „eine Million“, auch erfundene.\nÄußern Vermutungen: „Eine Million ist die größte“ oder „Unendlich“.\nGeben den Redestein weiter.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Redestein, leere Karten, dicker Stift"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Gesprächsimpulse und Lösungen"
+     }
+    ],
+    "kommentar": "Die Kinder bringen Zahlwörter mit, deren Größe sie noch nicht erfassen. Die offene Frage macht neugierig, ohne dass etwas richtig sein muss."
+   },
+   {
+    "phase": "Wettstreit: Ich lege mehr",
+    "min": 12,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Lernspiel",
+     "Erkunden"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Macht mit einem Kind vor: Das Kind legt 7 Steine in eine Reihe. Darunter legt die Lehrkraft Stein für Stein dieselbe Reihe und dann noch einen dazu.\nSagt: „Erst du, dann legst du mehr. Danach Tausch.“\nGibt das Zeichen „leise“ und fragt am Tisch: „Wer hat mehr? Woran siehst du das?“\nNach 7 Minuten: „Legt genau einen mehr. Geht das immer?“",
+    "kinder": "Ein Kind legt eine Reihe, das andere darunter eine längere.\nSagen: „Du hast 9, ich habe 10.“\nProbieren mit einem Stein mehr und rufen: „Das geht immer!“ oder „Jetzt sind keine Steine mehr da.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Paar 30 Steine"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Zeichenkarten"
+     }
+    ],
+    "kommentar": "Reihe unter Reihe zeigt das Mehr ohne Zählen. Die Regel „einer mehr“ bereitet den Gedanken vor, dass die Zahlen weitergehen.",
+    "auftrag": [
+     "12 Minuten",
+     "Lege mehr als dein Partnerkind.",
+     "Zu zweit, immer abwechselnd",
+     "Reihe genau unter die andere legen",
+     "Fertig, wenn jedes Kind dreimal angefangen hat.",
+     "Beide zeigen, wo ein Stein übersteht",
+     "Mehr legen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Die erste Reihe hat höchstens 9 Steine. Das zweite Kind legt genau einen mehr und nennt beide Zahlen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Die erste Reihe hat bis zu 14 Steine. Vor dem Legen wird gesagt, wie viele es mit einem mehr sind."
+     }
+    ]
+   },
+   {
+    "phase": "Der Riese und seine Steine",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Erzählen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Erzählt: „Ein Riese hat einen Berg Steine. Er sagt: Das ist eine Million. Mehr gibt es nicht! Du hast einen einzigen Stein in der Tasche. Kannst du trotzdem gewinnen?“\nWartet. Gibt einem Kind den Stein.\nFragt: „Und wenn der Riese auch noch einen holt?“",
+    "kinder": "Überlegen und zeigen: „Ich lege meinen Stein dazu. Dann habe ich einen mehr.“\nMerken: „Dann kann ich wieder einen dazulegen.“\nEinzelne sagen: „Das hört nie auf.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 besonderer Stein, 1 Tuchberg als Riesenberg"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Gesprächsimpulse und Lösungen"
+     }
+    ],
+    "kommentar": "Die Million wird nicht gezählt, sondern gedacht. An ihr zeigt sich, dass „eins mehr“ auch dort gilt, wo niemand mehr zählen kann."
+   },
+   {
+    "phase": "Mein Riesenbild",
+    "min": 9,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben",
+     "Erzählkreis"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Sagt: „Male etwas, das ganz viele sind. Male dann noch eins dazu, mit einer anderen Farbe.“\nGeht herum und fragt: „Was passiert, wenn noch eins dazukommt?“\nSchreibt den Satz des Kindes unter das Bild: „Noch einer dazu, dann …“",
+    "kinder": "Malen Sterne, Ameisen oder Sandkörner und ein farbiges Teil dazu.\nDiktieren zum Beispiel: „Noch ein Stern dazu, dann sind es noch mehr.“\nSchnelle Kinder erzählen dem Nachbarkind ihr Bild, das es wiedergibt.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Kind 1 Blatt A4, Buntstifte, 1 andersfarbiger Stift"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Zeichenkarten"
+     }
+    ],
+    "kommentar": "Das Bild hält den Gedanken fest, ohne dass Schreiben nötig ist. Das farbige Teil macht das „eins mehr“ sichtbar.",
+    "auftrag": [
+     "9 Minuten",
+     "Male ganz viele und dann eins mehr.",
+     "Jedes Kind für sich",
+     "Satzanfang „Noch einer dazu, dann …“ mündlich",
+     "Fertig, wenn ein Teil in anderer Farbe da ist.",
+     "Erzähl es deinem Nachbarkind",
+     "Riesenbild"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Malen eine Menge, legen einen Stein dazu und sagen die Zahl oder das Wort „mehr“."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Erklären dem Nachbarkind, warum man beim Zählen nie fertig wird, und diktieren diesen Satz."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Gibt es eine allergrößte Zahl?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     2,
+     3,
+     4
+    ],
+    "lehrer": "Legt die Riesenbilder und die Vermutungen vom Anfang in die Mitte.\nFragt: „Denkst du noch dasselbe wie am Anfang?“\nBittet: „Sag, was das Kind vor dir gemeint hat.“\nLässt offen, was offen ist, und fasst zusammen: „Nach jeder Zahl kann noch eins kommen.“\nDaumenprobe: „Ich kann immer noch einen dazulegen.“",
+    "kinder": "Vergleichen mit der eigenen Vermutung: „Jetzt glaube ich, es gibt keine größte.“\nGeben den Gedanken eines Kindes wieder und sagen, ob sie zustimmen.\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Vermutungskarten, Riesenbilder"
+     }
+    ],
+    "kommentar": "Das Gespräch zeigt, dass Gedanken sich ändern dürfen. Die Zusammenfassung wird aus den Worten der Kinder gewonnen."
+   }
+  ],
+  "material": "Je Paar (12 Paare): 30 Steine oder Muggelsteine\nLehrkraft: Redestein, 1 besonderer Stein, braunes Tuch als Riesenberg, leere Karten, dicker Stift\nJe Kind: 1 Blatt A4, Buntstifte",
+  "notizen": "Didaktischer Schwerpunkt\n– Kern: Zu jeder Zahl kann man eins dazutun, deshalb kommt immer noch eine nächste.\n– Große Zahlen werden nicht gelesen, geschrieben oder gelegt. Million ist nur ein Wort für sehr viele.\n– Die Lehrkraft bewertet im Gespräch keine Vermutung, sondern fragt nach Gründen.\n– Gelegt und gezählt wird nur bis 20, dort können Erstklässler prüfen.\nDifferenzierung\n– Basis: höchstens 10 Steine, einen dazulegen und die Zahl nennen.\n– Erweitert: Zahl voraussagen und begründen, warum man nie fertig wird.\nSicherheit\n– Steine bleiben auf dem Tisch und werden nicht in den Mund genommen.\nPlan B\n– Stockt das Gespräch, gemeinsam zählen und an beliebiger Stelle fragen: „Könnten wir noch weiter?“\nWenn die Zeit knapp wird\n– Beim Riesenbild nur ein Teil dazumalen, der Satz wird mündlich gesagt.",
+  "sachanalyse": "Zahlenreihe\n– Ab der Null werden die Zahlen nach rechts immer größer [[pkbkzs 2]]\n– Zur Orientierung gehören Vorgänger und Nachfolger einer Zahl [[pkbormio 1]]\n– Zuerst braucht es ein sicheres Zahlverständnis im kleinen Zahlenraum, bevor größere in den Blick kommen [[pkbormio 1]]\n– Der Zahlenraum wird schrittweise erweitert [[pkbormio 1]]\nZählen am Anfang\n– Die sichere Beherrschung der Zahlwortreihe ist zentral für das Verständnis der Zahlen als Reihe [[pkarsv 18]]\n– Wichtig ist auch das Weiterzählen von beliebigen Zahlen aus [[pkazlh 1]]\n– Das zuletzt genannte Zahlwort gibt die Anzahl der gezählten Menge an [[pkazlh 1]]",
+  "lernvoraussetzungen": "Die Kinder zählen im Zahlenraum bis 20 und kennen Wörter wie hundert oder Million vom Hören. Lesen ist nicht nötig.",
+  "lv": {
+   "vw": [
+    {
+     "t": "bis 20 zählen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "im Kreis zuhören und warten",
+     "kb": "selbst",
+     "tz": [
+      4
+     ]
+    },
+    {
+     "t": "eine Meinung in einem Satz sagen",
+     "kb": "methode",
+     "tz": [
+      2,
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Die größte Zahl ist hundert oder eine Million."
+    },
+    {
+     "t": "Irgendwann ist die Zahlenreihe zu Ende."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Weniger Steine und Zeigen statt Sprechen für Kinder mit Unterstützungsbedarf",
+     "art": "diff"
+    },
+    {
+     "t": "Voraussagen und Begründen für Kinder, die sicher zählen",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter mehr, einer dazu, nächste Zahl mit Handbewegung sprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Steine je Paar abgezählt in Becher füllen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann mit Steinen genau zu einer gelegten Reihe eine Reihe mit einem Stein mehr legen.",
+   "Der Schüler kann im Gesprächskreis mit eigenen Worten eine Vermutung zur größten Zahl äußern.",
+   "Der Schüler kann beim Gedankenspiel mit dem Riesen nachvollziehbar begründen, warum nach jeder Zahl noch eine nächste kommt.",
+   "Der Schüler kann im Kreis geduldig den Gedanken eines anderen Kindes wiedergeben."
+  ],
+  "vorher": [
+   {
+    "t": "Steine zu je 30 in 12 Becher füllen",
+    "tage": 1
+   },
+   {
+    "t": "Redestein, Tuch und leere Karten bereitlegen, Zeichenkarten drucken",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Zeichenkarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {"v":"zu zweit","r":"","bild":"zeichen:zuzweit"},
+     {"v":"leise","r":"","bild":"zeichen:leise"},
+     {"v":"malen","r":"","bild":"zeichen:malen"},
+     {"v":"sprechen","r":"","bild":"zeichen:sprechen"}
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Gesprächsimpulse und Lösungen",
+    "art": "text",
+    "text": "Impulse:\n„Was ist die größte Zahl, die du kennst?“\n„Was kommt danach?“\n„Woher weißt du das?“\n„Wer denkt anders?“\n\nRiese:\n„Ein Riese hat einen Berg Steine. Er sagt: Das ist eine Million. Mehr gibt es nicht!\nDu hast einen Stein in der Tasche. Kannst du trotzdem gewinnen?“\n\nZielgedanke: Zu jeder Zahl kann man eins dazutun. Dann ist es die nächste Zahl. Darum gibt es keine allergrößte Zahl.\nFalls ein Kind „unendlich“ sagt: „Das heißt, es hört nicht auf. Es ist keine Zahl zum Abzählen.“"
+   }
+  ]
+ },
+ "blaetter": []
+}

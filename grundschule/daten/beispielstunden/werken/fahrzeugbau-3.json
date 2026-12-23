@@ -1,0 +1,709 @@
+{
+ "thema": "werken/fahrzeugbau",
+ "titel": "Schieben, rollen, fahren: Wie viel Kraft spart ein Rad?",
+ "kurz": "Die Kinder messen am Gummiband, wie schwer sich eine Last auf vier Wegen ziehen lässt, und begründen damit die Geschichte des Rades.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "In einem technischen Experiment die Wirkung von Rollen und Rad auf die Zugkraft untersuchen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-we-11",
+    "t": "die Funktionsweise eines Transport-/Fördermittels und einfache Ursache-Wirkung-Zusammenhänge erfassen und dabei Fachbegriffe anwenden"
+   }
+  },
+  "kinderziel": "Heute messe ich, wie viel leichter eine Last mit Rädern fährt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "vor der Zugprobe",
+     "mass": "mit einem Grund",
+     "inhalt": "die Reihenfolge der vier Untergründe nach der nötigen Zugkraft",
+     "op": "vermuten"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "daw": "erkunden",
+    "diff": {
+     "an": true,
+     "basis": "durch Vergleich von Tisch und Rollbrett",
+     "erw": "mit allen vier Untergründen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Gummiband und Lineal in der Vierergruppe",
+     "mass": "fair und in ganzen Zentimetern",
+     "inhalt": "die Länge des Bandes beim Ziehen",
+     "op": "messen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "daw": "erkundenT",
+    "diff": {
+     "an": true,
+     "basis": "am Tisch und auf den Rädern",
+     "erw": "an vier Untergründen mit je drei Messungen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit den mittleren Werten in einem Säulenbild",
+     "mass": "richtig",
+     "inhalt": "die vier Untergründe",
+     "op": "vergleichen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "daw": "erkunden",
+    "diff": {
+     "an": true,
+     "basis": "im vorbereiteten Säulenraster mit zwei Säulen",
+     "erw": "mit vier Säulen und dem Unterschied in Zentimetern"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit den Ergebnissen der Zugprobe",
+     "mass": "in einem Satz",
+     "inhalt": "das Rad mit Achse als Verbesserung",
+     "op": "begründen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "daw": "praesentierenT",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Mit Rädern muss man …“",
+     "erw": "mit dem Vergleich zu den Rundstäben und einem Ort, an dem Reibung nützt"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Die schwere Bücherkiste",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Stellt eine volle Kiste mit Büchern auf den Boden. Zwei Kinder schieben sie nacheinander ein Stück (nur schieben, nicht heben).\nFragt: „Was macht das so schwer?“ Sammelt Ideen.\nFührt das Wort Reibung ein: Die Kiste reibt am Boden und wird gebremst.\nFragt: „Wie bekommt ihr die Kiste leichter durch den Raum?“\nStellt die Forscherfrage: „Wie stark müssen wir auf verschiedenen Wegen ziehen?“",
+    "kinder": "Schieben, spüren den Widerstand und beschreiben ihn: „Sie klebt fest.“\nSchlagen vor: „Rollen drunter“, „Ein Wagen“, „Zu zweit“.\nWiederholen das Wort Reibung.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Kiste voller Bücher"
+     }
+    ],
+    "kommentar": "Die Kinder spüren zuerst mit dem Körper, was sie danach messen."
+   },
+   {
+    "phase": "Vermuten und Messen üben",
+    "min": 10,
+    "soz": [
+     "kl",
+     "ga"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Zeigt den Forscherkarton: Schuhkarton mit Büchern, Gummiband vorn, Lineal auf dem Deckel.\nZieht langsam: „Seht das Band. Was passiert, wenn es schwerer geht?“\nMacht die Messregel vor: langsam und gleichmäßig ziehen, ablesen, während der Karton fährt, dort wo das Band am Finger endet.\nFragt: „Was muss immer gleich bleiben?“\nLässt auf dem Blatt die Plätze 1 bis 4 vermuten.",
+    "kinder": "Erklären: Das Band wird länger, wenn man stärker ziehen muss.\nNennen: gleicher Karton, gleiche Bücher, gleiches Band, gleich langsam.\nSchreiben ihre Vermutung in die Tabelle und sagen dem Nachbarkind warum.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Vorführkarton mit Gummiband und Lineal"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Messregeln"
+     }
+    ],
+    "kommentar": "Die Messregel vor dem Austeilen verhindert ruckartiges Ziehen, das alle Werte unbrauchbar macht."
+   },
+   {
+    "phase": "Zugprobe an vier Wegen",
+    "min": 30,
+    "soz": [
+     "ga"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Versuch",
+     "Stationenlernen"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Legt an sechs Gruppentischen Material aus: Jede Gruppe hat ihren eigenen Karton, alle vier Untergründe liegen an ihrem Platz.\nVerteilt die Rollenkarten und kündigt an: Nach jedem Untergrund rücken alle Rollen weiter.\nGeht herum, lässt einmal pro Gruppe laut ablesen und prüft die Messregel.\nZeigt nach 15 Minuten die Halbzeit an.\nFragt Gruppen: „Die Werte sind verschieden. Was habt ihr anders gemacht?“",
+    "kinder": "Messen nacheinander Tisch, Teppich, Rundstäbe und Rollbrett, je dreimal.\nZiehen langsam bis zur Klebemarke (50 cm), lesen ab und tragen ein.\nLegen bei den Rundstäben die hinterste Rolle wieder nach vorn und merken, dass das lästig ist.\nBestimmen je Untergrund den mittleren der drei Werte.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe Karton mit Büchern, Gummiband, Lineal, Teppichrest, 6 Rundstäbe, Rollbrett"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Rollenkarten"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Alle vier haben in jeder Runde eine Aufgabe. Der mittlere Wert aus drei Messungen gleicht einzelne Ruckler aus.",
+    "auftrag": [
+     "30 Minuten",
+     "Messt auf vier Wegen, wie lang das Band beim Ziehen wird.",
+     "Vierergruppe mit Rollen Ziehen, Ablesen, Notieren, Helfen",
+     "Messregeln, Rollenkarten",
+     "Fertig, wenn in jeder Zeile drei Werte und ein mittlerer Wert stehen.",
+     "Zweitableser prüft die Zahl",
+     "Zugprobe mit Gummiband"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Die Gruppe misst zuerst Tisch und Rollbrett. Wenn Zeit bleibt, folgen Teppich und Rundstäbe."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Die Gruppe misst alle vier Wege und zusätzlich den Tisch mit dem doppelten Büchergewicht. Sie sagt vorher, was passiert."
+     }
+    ]
+   },
+   {
+    "phase": "Säulenbild: Wo zieht es am leichtesten?",
+    "min": 14,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Zeigt an der Tafel, wie man eine Säule von unten anmalt und bis zum Wert zählt.\nSagt: „Jeder malt sein Bild, mit den Zahlen aus der Gruppe.“\nLässt Nachbarn vergleichen.\nImpuls: „Welche Säule ist die höchste? Was bedeutet hoch?“",
+    "kinder": "Malen die Säulen, eine Farbe je Untergrund.\nVergleichen mit dem Nachbarkind.\nLesen ab: „Hoch heißt, ich muss stark ziehen.“\nVergleichen mit ihrer Vermutung.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Buntstifte"
+     }
+    ],
+    "kommentar": "Das Bild macht den Unterschied zwischen Schleifen und Rollen auf einen Blick sichtbar.",
+    "auftrag": [
+     "14 Minuten",
+     "Male dein Säulenbild und vergleiche.",
+     "Allein, dann mit dem Nachbarkind",
+     "Messwerte der Gruppe",
+     "Fertig, wenn alle Säulen stehen und du die höchste nennen kannst.",
+     "Partnerkontrolle",
+     "Säulenbild auf dem Blatt"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zwei Säulen für Tisch und Räder im Raster anmalen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Vier Säulen anmalen und ausrechnen, um wie viele Zentimeter die höchste die niedrigste überragt."
+     }
+    ]
+   },
+   {
+    "phase": "Vom Schlitten zum Luftreifen",
+    "min": 18,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Textarbeit",
+     "Galeriegang"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Gibt jeder Gruppe die vier Bildkarten zur Geschichte: „Legt sie auf den Zeitstrahl. Was kam zuerst?“\nLiest die Karten bei Bedarf vor.\nLegt selbst den Zeitstrahl an der Tafel und bespricht: Vor dem Rad trug man Lasten oder ließ Tiere Schlitten ziehen.\nFragt: „Eure Rundstäbe haben gut gerollt. Was hat euch trotzdem gestört? Was löst die Achse?“\nLässt den Weil-Satz schreiben.",
+    "kinder": "Lesen die Karten, ordnen sie und kleben nichts auf.\nVergleichen an der Tafel.\nSagen: „Die Rollen bleiben hinten liegen. Am Wagen dreht sich das Rad mit und bleibt da.“\nSchreiben den Satz auf das Blatt, Sternkinder die Zusatzfrage.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Zeitstrahlkarten"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Zeitstrahl als Kreidelinie an der Tafel"
+     }
+    ],
+    "kommentar": "Die eigene Erfahrung mit den wandernden Rollen macht verständlich, warum die Achse ein Fortschritt war.",
+    "auftrag": [
+     "18 Minuten",
+     "Ordnet die Geschichte des Rades und schreibt euren Satz.",
+     "Gruppe, dann allein",
+     "Vier Karten, Tafelwort Reibung",
+     "Fertig, wenn die Karten liegen und dein Satz steht.",
+     "Vergleich an der Tafel",
+     "Zeitstrahl und Weil-Satz"
+    ]
+   },
+   {
+    "phase": "Reflexion: Gut rollen, gut bremsen",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Stellt Bücherkiste und Rollbrett nebeneinander: „Wie fahrt ihr die Kiste jetzt hinüber?“\nFragt: „Und wenn sie am Hang steht?“\nDaumenprobe: „Ich kann erklären, warum Räder Kraft sparen.“\nLässt ein Kind den eigenen Satz vorlesen.",
+    "kinder": "Setzen die Kiste auf zwei Rollbretter und schieben leicht.\nAntworten: „Dann rollt sie weg, wir brauchen Bremsen.“\nZeigen mit dem Daumen.\nLesen ihre Sätze vor.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "2 Rollbretter, Bücherkiste"
+     }
+    ],
+    "kommentar": "Die Frage nach dem Hang zeigt, dass Reibung manchmal erwünscht ist."
+   }
+  ],
+  "material": "Je Gruppe (6 Gruppen): 1 Schuhkarton mit Deckel, 3 gleiche Bücher (zusammen etwa 1,5 kg, für Erweitert 3 weitere), 1 Gummiband (alle gleich), 1 Büroklammer, 1 Lineal 30 cm, Klebeband, 1 Teppichrest etwa 80 × 40 cm, 6 glatte Rundstäbe (30 cm), 1 Rollbrett mit 2 Achsen und 4 Rädern aus dem Baukasten\nLehrkraft: Vorführkarton, 1 Bücherkiste, 2 Rollbretter, Ersatzgummis\nJe Kind: Arbeitsblatt, Buntstifte",
+  "notizen": "Didaktischer Schwerpunkt\n– Messen statt nur schieben: Die Länge des Bandes ist ein sichtbares Maß für die Zugkraft. Die Einheit Newton kommt nicht vor.\n– Die Rundstäbe stehen für das Rollen ohne Achse. Sie sind kein Beleg dafür, wie das Rad erfunden wurde. Darum liegen sie nicht auf dem Zeitstrahl.\nErwartetes Ergebnis\n– Am längsten wird das Band auf dem Teppich, dann auf dem Tisch. Auf Rundstäben und Rädern bleibt es kurz. Welche der beiden kürzer ist, hängt vom Material ab.\nDifferenzierung\n– Basis: zwei Wege messen und zwei Säulen malen, Satzanfang.\n– Erweitert: vierter Weg mit doppeltem Gewicht, Unterschiede ausrechnen, Sternfrage zur Reibung.\n– Die Rollen wechseln, jedes Kind zieht und liest ab.\nSicherheit\n– Gummiband nie auf Kinder spannen oder loslassen. Höchstens so weit ziehen, wie das Lineal reicht.\n– Rundstäbe nur auf dem Tisch mit Abstand zur Kante, herabgefallene sofort aufheben. Die Bücherkiste wird nur geschoben.\nWenn die Zeit knapp wird\n– Je zwei Messungen statt drei. Den Zeitstrahl an der Tafel gemeinsam legen.",
+  "sachanalyse": "Reibung und Rollen\n– Beim Schieben reibt eine Kiste am Boden und wird gebremst, je rauer der Boden, desto stärker [[moelkg 40–41]]\n– Auf Rollen rollen die Flächen aufeinander ab, darum geht es viel leichter [[moelkg 40–41]]\n– Rollen müssen immer wieder nach vorn getragen werden, das Rad mit Achse erspart das [[moelkg 41–42]]\n– Reibung kann nützen: Ohne sie rutscht ein Fahrrad in der Kurve weg [[moelkg 50]]\nGeschichte des Rades\n– Bevor es Räder gab, trugen Menschen ihre Lasten oder ließen Tiere Schlitten und Schleifen ziehen [[dpbrad]]\n– Rad und Wagen prägen den Verkehr seit der zweiten Hälfte des 4. Jahrtausends vor Christus [[dpbrad]]\n– Vom Zürichsee stammt das älteste vollständig erhaltene Scheibenrad [[lmhbc]]\n– John Boyd Dunlop baute 1888 einen Luftreifen für das Dreirad seines Sohnes, die Idee hatten andere schon vor ihm [[dpmadun]]\n– Das Rad gilt als eine der wichtigsten Erfindungen der Menschheit [[lpwe10 22]]",
+  "lernvoraussetzungen": "Die Kinder kennen Fahrzeuge mit Rädern, lesen kurze Texte und messen mit dem Lineal in Zentimetern. Arbeit in Vierergruppen mit Rollen ist bekannt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "in ganzen Zentimetern am Lineal ablesen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "in der Gruppe Rollen übernehmen und wechseln",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "Erfahrungen mit Schieben und Rollen",
+     "kb": "sach",
+     "tz": [
+      1,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Je schwerer die Last, desto mehr hilft nur mehr Kraft, der Untergrund ist egal."
+    },
+    {
+     "t": "Reibung ist immer schlecht."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Gruppen mit zwei statt vier Wegen und vorbereitetem Säulenraster",
+     "art": "diff"
+    },
+    {
+     "t": "Zusatzmessung mit doppeltem Gewicht für schnelle Gruppen",
+     "art": "diff"
+    },
+    {
+     "t": "Reibung, Zugkraft als „wie stark ich ziehe“, Achse an die Tafel schreiben",
+     "art": "sprache"
+    },
+    {
+     "t": "Sechs gleiche Kartons am Vortag packen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können vor der Zugprobe mit einem Grund die Reihenfolge der vier Untergründe nach der nötigen Zugkraft vermuten.",
+   "Die Schülerinnen und Schüler können mit Gummiband und Lineal in der Vierergruppe fair und in ganzen Zentimetern die Länge des Bandes beim Ziehen messen.",
+   "Die Schülerinnen und Schüler können mit den mittleren Werten in einem Säulenbild richtig die vier Untergründe vergleichen.",
+   "Die Schülerinnen und Schüler können mit den Ergebnissen der Zugprobe in einem Satz das Rad mit Achse als Verbesserung begründen."
+  ],
+  "vorher": [
+   {
+    "t": "Zugprobe mit genau diesem Karton und Band ausprobieren: Am Tisch und auf dem Teppich muss das Band deutlich länger werden als auf den Rädern und höchstens 15 cm lang sein. Sonst Gewicht oder Band ändern.",
+    "tage": 3
+   },
+   {
+    "t": "6 Rollbretter mit 2 Achsen bauen und prüfen, ob sie leicht rollen",
+    "tage": 3
+   },
+   {
+    "t": "6 Kartons mit je 3 Büchern packen, Lineal so auf den Deckel kleben, dass die 0 am Befestigungspunkt des Bandes liegt und das Lineal nach vorn ragt",
+    "tage": 1
+   },
+   {
+    "t": "Karten drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "An jedem Platz eine Klebemarke 50 cm nach dem Start anbringen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Messregeln",
+    "art": "text",
+    "text": "1. Karton mit allen Büchern an den Start.\n2. Band einhängen, das freie Ende mit zwei Fingern fassen.\n3. Langsam und gleichmäßig ziehen.\n4. Während der Karton fährt, am Lineal ablesen, wo das Band am Finger endet.\n5. Dreimal messen. Der mittlere Wert ist die Zahl in der Mitte, wenn man die drei der Größe nach ordnet."
+   },
+   {
+    "id": "k2",
+    "name": "Rollenkarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Zieher: zieht langsam",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ableser: liest die Zahl laut",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Schreiber: trägt ein",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Helfer: hält den Weg frei, legt Rollen nach",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Zeitstrahlkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Ohne Räder: Menschen tragen Lasten.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Schlitten und Schleife: Tiere ziehen die Last über den Boden.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Scheibenrad aus Holz: Räder an Wagen, seit mehr als 5000 Jahren.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Luftreifen: 1888 baut Dunlop einen für das Dreirad seines Sohnes.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   }
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Forschertabelle Zugprobe",
+   "s": {
+    "titel": "Schieben, rollen, fahren",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "typ": "aufgabe",
+     "anw": "Vorher: Wo wird das Gummiband am längsten? Schreibe eine 1 dahinter. Wo bleibt es am kürzesten? Schreibe eine 4.",
+     "z": 0,
+     "loesung": "",
+     "id": "b1b1"
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Untergrund",
+       "Vermutung",
+       "1. Mal",
+       "2. Mal",
+       "3. Mal",
+       "mittlerer Wert"
+      ],
+      [
+       "Tisch",
+       "",
+       "cm",
+       "cm",
+       "cm",
+       "cm"
+      ],
+      [
+       "Teppich",
+       "",
+       "cm",
+       "cm",
+       "cm",
+       "cm"
+      ],
+      [
+       "Rundstäbe",
+       "",
+       "cm",
+       "cm",
+       "cm",
+       "cm"
+      ],
+      [
+       "Räder",
+       "",
+       "cm",
+       "cm",
+       "cm",
+       "cm"
+      ]
+     ],
+     "zl": 5,
+     "sp": 6,
+     "kopf": true,
+     "zh": 10,
+     "id": "b1b2"
+    },
+    {
+     "typ": "umbruch",
+     "id": "b1b3"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Säulenbild: Male für jeden mittleren Wert von unten so viele Kästchen an, wie es Zentimeter sind.",
+     "z": 0,
+     "loesung": "",
+     "id": "b1b4"
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "cm",
+       "Tisch",
+       "Teppich",
+       "Rundstäbe",
+       "Räder"
+      ],
+      [
+       "15",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "14",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "13",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "12",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "11",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "10",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "9",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "8",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "7",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "6",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "5",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "4",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "3",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "2",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "1",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 16,
+     "sp": 5,
+     "kopf": true,
+     "breiten": "gleich",
+     "id": "b1b5"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Schreibe weiter: Das Rad war eine Verbesserung, weil …",
+     "z": 3,
+     "loesung": "… die Last leicht rollt und niemand Rollen nach vorn tragen muss.",
+     "id": "b1b6"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Stern: Wo ist es gut, wenn es reibt? Nutze deinen Wert vom Teppich.",
+     "z": 2,
+     "loesung": "Beim Bremsen und in der Kurve. Ohne Reibung rutscht man weg. Auf dem Teppich reibt es stark, das Band wird lang.",
+     "niveau": 3,
+     "id": "b1b7"
+    }
+   ]
+  }
+ ]
+}

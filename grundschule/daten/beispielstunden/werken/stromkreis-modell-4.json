@@ -1,0 +1,548 @@
+{
+ "thema": "werken/stromkreis-modell",
+ "titel": "Aufgeschraubt! Was steckt in einer Taschenlampe?",
+ "kurz": "Die Kinder zerlegen eine Taschenlampe, benennen die Teile, setzen sie wieder zusammen und prüfen, was ohne ein Teil passiert.",
+ "klasse": "2",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Wichtige Bauteile eines Realobjekts bestimmen und benennen sowie ihre Aufgabe erklären",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-we-11",
+    "t": "wichtige Bauteile bestimmen und nennen (DS),"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, was jedes Teil der Taschenlampe tut.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an der zerlegten Taschenlampe",
+     "mass": "der Reihe nach richtig",
+     "inhalt": "Batterien, Lämpchen, Schalter und Gehäuse",
+     "op": "benennen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "daw": "erkundenT",
+    "diff": {
+     "an": true,
+     "basis": "mit den Teilekarten zum Daneben-Legen",
+     "erw": "mit eigenen Wörtern für die Aufgabe jedes Teils"
+    },
+    "quelle": {
+     "id": "th26-we-11",
+     "t": "wichtige Bauteile bestimmen und nennen (DS),"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit beiden Händen und einem Tuch als Unterlage",
+     "mass": "sorgsam, ohne etwas zu verlieren,",
+     "inhalt": "die Taschenlampe",
+     "op": "zerlegen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "II",
+    "daw": "erkundenT",
+    "diff": {
+     "an": true,
+     "basis": "mit der Bildfolge zum Zusammensetzen",
+     "erw": "mit der zweiten Lampe mit anderem Schalter"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit richtig herum liegenden Batterien",
+     "mass": "so, dass die Lampe leuchtet,",
+     "inhalt": "die Taschenlampe",
+     "op": "zusammensetzen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "daw": "konstruieren",
+    "diff": {
+     "an": true,
+     "basis": "mit Plus und Minus auf den Aufklebern",
+     "erw": "mit dem Prüfen ohne Bildfolge"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach der Probe mit einem weggelassenen Teil",
+     "mass": "mit dem Satzmuster „Ohne … bleibt sie dunkel“",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum ein Teil nicht fehlen darf"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "daw": "praesentierenT",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf das fehlende Teil",
+     "erw": "mit dem Grund, warum eine verkehrte Batterie die Lampe dunkel macht"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Was steckt wohl drin?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Beobachten",
+     "Brainstorming"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Dunkelt ab und leuchtet mit einer Taschenlampe an die Decke. Schaltet aus und hält die Lampe geschlossen hoch.\nFragt: „Was ist wohl drin, damit sie leuchtet?“\nSchreibt die Vermutungen an die Tafel.\nSagt die Regel: „Wir nehmen nur Batterien. Die Steckdose ist tabu.“",
+    "kinder": "Vermuten: „Batterien“, „eine Birne“, „ein Draht“, „ein Schalter“.\nSprechen die Regel nach.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Taschenlampe"
+     }
+    ],
+    "kommentar": "Die Vermutungen sind die Liste, die das Aufschrauben gleich prüft."
+   },
+   {
+    "phase": "Aufschrauben und auslegen",
+    "min": 10,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Erkunden",
+     "Beobachten"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Gibt je Paar eine Taschenlampe und ein Tuch.\nSagt: „Dreht vorsichtig auf. Legt jedes Teil nebeneinander auf das Tuch. Nichts auseinanderbrechen.“\nGeht herum und fragt: „Wie heißt das? Wohin gehört es?“",
+    "kinder": "Schrauben Kappe und Kopf ab und nehmen die Batterien heraus.\nLegen die Teile in eine Reihe und legen die Teilekarten daneben.\nSuchen Plus und Minus an Batterien und Fach.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Paar 1 Taschenlampe, 1 Tuch"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Teilekarten"
+     }
+    ],
+    "kommentar": "Auf dem Tuch bleibt alles beisammen, die Reihe macht die Teile zählbar.",
+    "auftrag": [
+     "10 Minuten",
+     "Schraubt eure Lampe auf und legt alle Teile in eine Reihe.",
+     "Zu zweit",
+     "Teilekarten",
+     "Fertig, wenn neben jedem Teil eine Karte liegt.",
+     "Nennt dem Nachbarpaar alle Teile.",
+     "Lampe zerlegen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Große Lampe mit wenigen Teilen aufschrauben und die Teilekarten daneben legen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Danach eine zweite Lampe mit anderem Schalter öffnen und beide Schalter vergleichen: Was macht er bei beiden?"
+     }
+    ]
+   },
+   {
+    "phase": "Zeichnen und zuordnen",
+    "min": 11,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Gibt das Blatt aus: „Ordnet Namen und Aufgaben zu.“\nZeigt am Bild: „Das ist eure Lampe in Teilen. Die Zahlen sind eure Schildchen.“\nLiest die Aufgaben vor.",
+    "kinder": "Schreiben die Namen zu den Zahlen.\nVerbinden Teil und Aufgabe.\nVergleichen mit dem Partnerkind. Wer früher fertig ist, zeichnet auf Seite 2 die eigene Lampe mit Namen.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Forscherblatt Taschenlampe"
+     }
+    ],
+    "kommentar": "Das Blatt hält fest, was eben in der Hand lag. Die Aufgaben trennen Teil und Funktion."
+   },
+   {
+    "phase": "Zusammensetzen und Probe",
+    "min": 9,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Versuch",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Sagt: „Setzt zusammen, bis sie leuchtet. Achtet auf Plus und Minus.“\nDann: „Nun eine Probe: Lasst ein Teil weg oder dreht eine Batterie. Erst vermuten, dann prüfen.“\nStellt klar: Nur kurz probieren, dann wieder richtig einlegen.",
+    "kinder": "Setzen die Lampe zusammen und schalten an.\nVermuten, tragen die Vermutung ein, prüfen und schreiben das Ergebnis.\nSagen: „Ohne die Batterie bleibt sie dunkel.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Forscherblatt Taschenlampe"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Bildfolge zum Zusammensetzen"
+     }
+    ],
+    "kommentar": "Die Vorhersage vor der Probe macht aus dem Basteln eine Prüfung. Die verkehrte Batterie zeigt, dass auch die Richtung zählt.",
+    "auftrag": [
+     "9 Minuten",
+     "Setzt die Lampe zusammen. Probiert, was ohne ein Teil passiert.",
+     "Zu zweit",
+     "Bildfolge, Plus und Minus",
+     "Fertig, wenn sie leuchtet und eine Probe eingetragen ist.",
+     "Die Vermutung mit dem Ergebnis vergleichen",
+     "Zusammensetzen und Probe"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Mit der Bildfolge zusammensetzen, dann das Lämpchenteil oder eine Batterie weglassen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Ohne Bildfolge zusammensetzen, alle drei Proben machen und erklären."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Jedes Teil zählt",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Smileys"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Legt die Teile einer Lampe auf ein Tuch.\nFragt: „Was tut dieses Teil? Was passiert ohne es?“\nHolt die Vermutungen vom Anfang: „Was stimmt?“\nSammelt die Lampen ein und zählt die Batterien.",
+    "kinder": "Erklären je ein Teil mit „Ohne …“.\nVergleichen mit den Vermutungen.\nZeigen mit Smileys, wie sicher sie sind, und legen die Lampen in die Kiste.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 zerlegte Lampe, Tafel mit Vermutungen, Kiste"
+     }
+    ],
+    "kommentar": "Die Sätze sichern die Funktion jedes Teils am Gegenstand."
+   }
+  ],
+  "material": "Je Paar (12, dazu 2 Ersatz): 1 Taschenlampe mit Schraubkappe, Schalter und 2 AA-Batterien, 1 Tuch; Plus und Minus auf Aufklebern im Fach\nErweitert (4 Paare): zweite Lampe mit anderem Schalter\nLehrkraft: 1 Lampe zum Zeigen, Ersatzbatterien, Kiste; je Kind 1 Blatt, Stift",
+  "notizen": "Didaktischer Schwerpunkt\n– Kern: Batterien liefern, Lämpchen leuchtet, Schalter macht an und aus, Gehäuse hält zusammen.\n– Auch die Schraubkappe gehört zum Stromweg. Ohne sie bleibt es dunkel, das bei Ihren Lampen prüfen.\n– Eine verkehrte Batterie hebt die andere auf, darum bleibt es bei zwei Batterien dunkel.\nDifferenzierung\n– Basis: Teilekarten und Bildfolge, ein Teil weglassen.\n– Erweitert: zweiter Schalter, alle Proben, Begründung.\n– Alle schrauben, legen und schalten selbst.\nSicherheit\n– Keine Knopfzellen, keine Akkus, keine alten oder ausgelaufenen Batterien.\n– Die verkehrte Batterie nur kurz testen. Wird etwas warm, sofort herausnehmen.\n– Nichts aufbrechen. Glühlämpchen fallen lassen ist gefährlich, Splitter nur von der Lehrkraft aufheben.\nWenn die Zeit knapp wird\n– Das Verbinden mündlich, nur eine Probe.",
+  "sachanalyse": "Stromkreis in der Lampe\n– Ein Stromkreis besteht aus Energiequelle, Leitungen und Verbraucher und geht nur, wenn er geschlossen ist [[bfstrom]]\n– Ein Schalter unterbricht den Stromfluss [[bfstrom]]\n– Ein Lämpchen muss an beiden Kontakten anliegen, am Fußkontakt und am Sockel [[leifrag]]\n– Viele Kinder halten eine dunkle Lampe für kaputt, obwohl nur eine Verbindung fehlt [[moeller18 165]]\n– Der Strom wird in der Lampe nicht verbraucht, die Lampe bekommt Energie [[haifoe 473]]\nWerkstück und Sicherheit\n– Licht kann Werkstücke beleuchten, zum Beispiel Laternen oder Schatztruhen [[lpwe10 26]]\n– Steckdosenstrom ist für Versuche verboten [[bfstrom]]\n– Batteriepole nie direkt verbinden, die Batterie kann sehr heiß werden [[scilu 1]]\n– Beschädigte Geräte werden nicht benutzt [[dshweb]]",
+  "lernvoraussetzungen": "Die Kinder haben Taschenlampen schon benutzt und können kurze Sätze lesen und schreiben. Plus und Minus sind für manche neu.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Teile nebeneinander ordnen",
+     "kb": "methode",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "einen Drehverschluss öffnen und schließen",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "zu zweit sorgsam mit Material umgehen",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Eine dunkle Lampe ist kaputt.",
+     "b": [
+      "moeller18",
+      "165"
+     ]
+    },
+    {
+     "t": "Die Batterie ist egal herum eingelegt."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Teilekarten und Bildfolge für unsichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Zweite Lampe und alle Proben für sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Teilnamen an der Tafel sammeln",
+     "art": "sprache"
+    },
+    {
+     "t": "Lampen vorher testen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können an der zerlegten Taschenlampe der Reihe nach richtig Batterien, Lämpchen, Schalter und Gehäuse benennen.",
+   "Die Schülerinnen und Schüler können mit beiden Händen und einem Tuch als Unterlage sorgsam, ohne etwas zu verlieren, die Taschenlampe zerlegen.",
+   "Die Schülerinnen und Schüler können mit richtig herum liegenden Batterien so, dass die Lampe leuchtet, die Taschenlampe zusammensetzen.",
+   "Die Schülerinnen und Schüler können nach der Probe mit einem weggelassenen Teil mit dem Satzmuster „Ohne … bleibt sie dunkel“ erklären, warum ein Teil nicht fehlen darf."
+  ],
+  "vorher": [
+   {
+    "t": "Alle Lampen testen: Sie müssen leuchten, ohne Kappe, ohne eine Batterie und mit einer verkehrten Batterie dunkel bleiben.",
+    "tage": 3
+   },
+   {
+    "t": "Plus und Minus als Aufkleber in die Batteriefächer kleben, Karten drucken",
+    "tage": 1
+   },
+   {
+    "t": "Lampen, Tücher und Ersatzbatterien bereitlegen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Teilekarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Batterie",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Lämpchen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Schalter",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Gehäuse",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Kappe",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Bildfolge zum Zusammensetzen",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "basis",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "1 Batterien einlegen: Plus und Minus beachten",
+      "r": "",
+      "bild": "zeichen:bauen"
+     },
+     {
+      "v": "2 Kappe zuschrauben",
+      "r": "",
+      "bild": "zeichen:bauen"
+     },
+     {
+      "v": "3 Schalter an",
+      "r": "",
+      "bild": "zeichen:ja"
+     }
+    ]
+   }
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Forscherblatt Taschenlampe",
+   "s": {
+    "titel": "In der Taschenlampe",
+    "groesse": 15,
+    "lin": "2"
+   },
+   "bs": [
+    {
+     "typ": "bild",
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20600%20200%22%20width%3D%22600%22%20height%3D%22200%22%20font-family%3D%22Arial%22%3E%3Cg%20stroke%3D%22%23333%22%20stroke-width%3D%222%22%3E%3Crect%20x%3D%2230%22%20y%3D%2255%22%20width%3D%22180%22%20height%3D%2270%22%20rx%3D%226%22%20fill%3D%22%238fb3d9%22/%3E%3Crect%20x%3D%2295%22%20y%3D%2238%22%20width%3D%2240%22%20height%3D%2217%22%20fill%3D%22%23c0392b%22/%3E%3Crect%20x%3D%22255%22%20y%3D%2262%22%20width%3D%2280%22%20height%3D%2256%22%20rx%3D%224%22%20fill%3D%22%23f2c14e%22/%3E%3Crect%20x%3D%22335%22%20y%3D%2278%22%20width%3D%229%22%20height%3D%2224%22%20fill%3D%22%23999%22/%3E%3Crect%20x%3D%22355%22%20y%3D%2262%22%20width%3D%2280%22%20height%3D%2256%22%20rx%3D%224%22%20fill%3D%22%23f2c14e%22/%3E%3Crect%20x%3D%22435%22%20y%3D%2278%22%20width%3D%229%22%20height%3D%2224%22%20fill%3D%22%23999%22/%3E%3Ccircle%20cx%3D%22545%22%20cy%3D%2290%22%20r%3D%2232%22%20fill%3D%22%23fff3b0%22/%3E%3Crect%20x%3D%22528%22%20y%3D%22118%22%20width%3D%2234%22%20height%3D%2224%22%20fill%3D%22%23aaa%22/%3E%3C/g%3E%3Cg%20font-size%3D%2224%22%20fill%3D%22%23222%22%3E%3Ctext%20x%3D%22270%22%20y%3D%2299%22%3E%E2%88%92%3C/text%3E%3Ctext%20x%3D%22315%22%20y%3D%2299%22%3E%2B%3C/text%3E%3Ctext%20x%3D%22370%22%20y%3D%2299%22%3E%E2%88%92%3C/text%3E%3Ctext%20x%3D%22415%22%20y%3D%2299%22%3E%2B%3C/text%3E%3C/g%3E%3Ccircle%20cx%3D%22115%22%20cy%3D%22180%22%20r%3D%2217%22%20fill%3D%22%23fff%22%20stroke%3D%22%23222%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22115%22%20y%3D%22188%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%3E1%3C/text%3E%3Cpath%20d%3D%22M115%20163%20V130%22%20stroke%3D%22%23222%22%20stroke-width%3D%222%22/%3E%3Ccircle%20cx%3D%22350%22%20cy%3D%22180%22%20r%3D%2217%22%20fill%3D%22%23fff%22%20stroke%3D%22%23222%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22350%22%20y%3D%22188%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%3E2%3C/text%3E%3Cpath%20d%3D%22M350%20163%20V130%22%20stroke%3D%22%23222%22%20stroke-width%3D%222%22/%3E%3Ccircle%20cx%3D%22545%22%20cy%3D%22180%22%20r%3D%2217%22%20fill%3D%22%23fff%22%20stroke%3D%22%23222%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22545%22%20y%3D%22188%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%3E3%3C/text%3E%3Cpath%20d%3D%22M545%20163%20V145%22%20stroke%3D%22%23222%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M115%2038%20L115%2020%20L170%2020%22%20stroke%3D%22%23222%22%20stroke-width%3D%222%22%20fill%3D%22none%22/%3E%3Ccircle%20cx%3D%22188%22%20cy%3D%2220%22%20r%3D%2217%22%20fill%3D%22%23fff%22%20stroke%3D%22%23222%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22188%22%20y%3D%2228%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%3E4%3C/text%3E%3C/svg%3E",
+     "ratio": 0.333,
+     "breite": 90
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Schreibe die Namen in die Tabelle: Batterien, Gehäuse, Lämpchen, Schalter.",
+     "loesung": "",
+     "z": 0
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Nr.",
+       "So heißt das Teil"
+      ],
+      [
+       "1",
+       "[Gehäuse]"
+      ],
+      [
+       "2",
+       "[Batterien]"
+      ],
+      [
+       "3",
+       "[Lämpchen]"
+      ],
+      [
+       "4",
+       "[Schalter]"
+      ]
+     ],
+     "zl": 5,
+     "sp": 2,
+     "kopf": true,
+     "zh": 10
+    },
+    {
+     "typ": "zuordnen",
+     "anw": "Verbinde: Wer macht was?",
+     "text": "Batterien = geben den Strom\nLämpchen = leuchtet\nSchalter = macht an und aus\nGehäuse = hält alles zusammen",
+     "reihe": [
+      2,
+      0,
+      3,
+      1
+     ]
+    },
+    {
+     "typ": "umbruch"
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Probe",
+       "Ich vermute: an oder aus?",
+       "So war es"
+      ],
+      [
+       "Eine Batterie fehlt",
+       "",
+       "[aus]"
+      ],
+      [
+       "Kappe ist offen",
+       "",
+       "[aus]"
+      ],
+      [
+       "Eine Batterie verkehrt",
+       "",
+       "[aus]"
+      ]
+     ],
+     "zl": 4,
+     "sp": 3,
+     "kopf": true,
+     "zh": 10
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Ergänze: Ohne … bleibt die Lampe dunkel, weil …",
+     "loesung": "Zum Beispiel: Ohne Batterie bleibt die Lampe dunkel, weil kein Strom da ist.",
+     "z": 3,
+     "niveau": 2
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Zeichne deine Taschenlampe. Schreibe die Namen der Teile dazu.",
+     "loesung": "",
+     "z": 0
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       ""
+      ]
+     ],
+     "zl": 1,
+     "sp": 1,
+     "kopf": false,
+     "zh": 38
+    }
+   ]
+  }
+ ]
+}

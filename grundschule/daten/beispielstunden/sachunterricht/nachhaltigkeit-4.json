@@ -1,0 +1,603 @@
+{
+ "thema": "sachunterricht/nachhaltigkeit",
+ "titel": "Ein Paket für ein Kind in 100 Jahren: Was passt nicht hinein?",
+ "kurz": "Die Kinder sortieren, was man verschenken kann und wofür man sorgen muss, philosophieren darüber und binden Versprechen um ein Paket.",
+ "klasse": "2",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Über ausgewählte Ziele nachhaltiger Entwicklung nachdenken und eigene Möglichkeiten zum Handeln benennen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th26-s-26",
+    "t": "verstehen, was Nachhaltigkeit bedeutet und sich über ausgewählte Ziele nachhaltiger Entwicklung im eigenen Schulumfeld zielgerichtet informieren"
+   }
+  },
+  "kinderziel": "Heute überlege ich, was wir für Kinder in der Zukunft tun können.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit den Dingekarten",
+     "mass": "gemeinsam",
+     "inhalt": "Dinge, die man einpacken kann, und Dinge, für die man sorgen muss,",
+     "op": "sortieren"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Legen auf die Sortierfelder",
+     "erw": "mit einer Erklärung zu den unsicheren Karten"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "im Gesprächskreis",
+     "mass": "mit Bezug auf andere Beiträge",
+     "inhalt": "eine eigene Antwort zur Frage, wie das Kind den Wald bekommt,",
+     "op": "begründen"
+    },
+    "th": [
+     "sozial",
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Ich denke, weil …“",
+     "erw": "mit einem Widerspruch oder einer Ergänzung zu einem anderen Kind"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an den Zielkarten",
+     "mass": "richtig",
+     "inhalt": "Dinge aus dem Paket sechs Zielen für die Welt",
+     "op": "zuordnen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit Bild und vorgelesener Karte",
+     "erw": "mit dem Zusammenhang zwischen zwei Zielen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "auf einem Stoffstreifen",
+     "mass": "mit einem Satz",
+     "inhalt": "ein Versprechen für das Kind",
+     "op": "aufschreiben"
+    },
+    "th": [
+     "selbst",
+     "methode"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Damit du … hast, …“",
+     "erw": "mit einem Grund, warum ein Ziel ein anderes braucht"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Das Paket",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Brainstorming"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Stellt ein leeres Paket mit dem Etikett „An ein Kind, das noch nicht geboren ist“ in die Mitte und wartet.\nLiest den Brief vor: „Was soll dieses Kind in 100 Jahren auf jeden Fall haben?“\nSammelt Ideen auf Zettel rings um das Paket, ohne zu bewerten.",
+    "kinder": "Schauen und raten: „Ein Geschenk!“\nNennen Wünsche: „Spielzeug“, „Essen“, „Bäume“, „Kein Krieg“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Schuhkarton als Paket mit Etikett"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Brief ans Paket"
+     }
+    ],
+    "kommentar": "Ein Kind, das es noch nicht gibt, macht „später“ anschaulich. Die offene Frage holt Wünsche ab, bevor sortiert wird."
+   },
+   {
+    "phase": "Kann man das einpacken?",
+    "min": 15,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Lerntempoduett",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Gibt jedem Paar die Sortierfelder und 10 Dingekarten.\n„Legt jede Karte hin: Kann ich das einpacken, oder nicht? Bei Streit kommt sie ins dritte Feld.“\nHört zu und fragt: „Eine Flasche Wasser passt ins Paket. Reicht die ein ganzes Leben?“\nSchnelle Paare treffen sich und vergleichen.",
+    "kinder": "Lesen die Karten und legen sie ab.\nStreiten: „Schokolade geht, aber nach 100 Jahren ist sie schlecht.“\nVergleichen mit dem Nachbarpaar.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Dingekarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Sortierfelder"
+     }
+    ],
+    "kommentar": "Das dritte Feld macht Unsicherheit zum Gesprächsanlass. Vieles lässt sich einpacken, aber nicht für immer.",
+    "auftrag": [
+     "15 Minuten",
+     "Sortiert die Karten in die drei Felder.",
+     "Zu zweit",
+     "Bildzeichen auf den Karten, Lehrkraft",
+     "Fertig, wenn alle zehn Karten liegen.",
+     "Mit einem anderen Paar vergleichen",
+     "Dingekarten sortieren"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Liest die Karte, zeigt, ob sie ins Paket passt, und legt sie in ein Feld."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Erklärt bei unsicheren Karten beide Seiten und schreibt ein eigenes Ding auf eine leere Karte."
+     }
+    ]
+   },
+   {
+    "phase": "Wie bekommt das Kind den Wald?",
+    "min": 20,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Philosophisches Gespräch",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Legt die nicht einpackbaren Karten in die Mitte, zuerst den Wald.\nFragt mit den Impulsen, lässt Pausen und gibt das Wort weiter, ohne zu urteilen.\nWiederholt Aussagen knapp: „Du sagst, Menschen müssen Bäume pflanzen. Wer sieht es anders?“\nNimmt Sorgen ernst: „Man darf sich sorgen. Was können wir tun?“",
+    "kinder": "Sagen: „Er muss wachsen, man darf nicht alle fällen.“\nWidersprechen oder ergänzen: „Aber wer passt in 100 Jahren auf?“\nNennen Erwachsene, Kinder, Förster, „alle zusammen“.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Impulse"
+     },
+     {
+      "typ": "frei",
+      "name": "Erzählstein, die sortierten Karten"
+     }
+    ],
+    "kommentar": "Ein echtes Problem ohne fertige Antwort lädt zum Begründen ein. Der Erzählstein sichert, dass auch leise Kinder an die Reihe kommen.",
+    "auftrag": [
+     "20 Minuten",
+     "Überlegt, wie das Kind den Wald bekommt, und hört einander zu.",
+     "In der Klasse, wer den Stein hat, spricht",
+     "Satzanfänge an der Tafel",
+     "Fertig, wenn viele Ideen gesammelt sind.",
+     "Die Lehrkraft fasst zusammen",
+     "Gesprächskreis"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Antwortet mit „Ich denke, weil …“ oder zeigt Zustimmung mit dem Daumen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Knüpft an den Beitrag eines anderen an: „Ich sehe das anders, weil …“"
+     }
+    ]
+   },
+   {
+    "phase": "Zielbilder dazulegen",
+    "min": 15,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Stellt sich kurz auf: Alle strecken sich wie ein Baum und schwimmen wie ein Fisch, dann setzen sie sich wieder.\nErklärt: „Viele Länder haben zusammen Ziele für die Welt beschlossen. Sechs davon passen zu unserem Paket.“\nLiest jede Zielkarte vor und gibt sie an eine Gruppe.\n„Welche eurer Karten gehört dazu? Legt sie daneben.“",
+    "kinder": "Bewegen sich mit.\nHören zu, legen Wasser zu Ziel 6, Wald zu Ziel 15, Frieden zu Ziel 16, Schule zu Ziel 4, Klima zu Ziel 13, Meer zu Ziel 14.\nSagen: „Ohne sauberes Meer gibt es keine Fische.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Zielkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Dingekarten"
+     }
+    ],
+    "kommentar": "Die Ziele bekommen erst jetzt einen Namen und hängen an den eigenen Karten. Nur sechs, damit sie behalten werden.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Hört die Karte und legt das passende Bild daneben."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Sucht eine Verbindung zwischen zwei Zielen und sagt sie den anderen."
+     }
+    ]
+   },
+   {
+    "phase": "Unser Versprechensband",
+    "min": 20,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Gibt jedem Paar einen Stoffstreifen und das Blatt zum Üben.\n„Sucht eine Karte aus, die nicht ins Paket passt. Was könnt ihr dafür tun? Schreibt erst auf das Blatt, dann auf den Streifen.“\nHilft bei der Rechtschreibung und fragt: „Kannst du das wirklich machen?“",
+    "kinder": "Wählen Wasser, Wald, Meer, Klima, Frieden oder Schule.\nSchreiben zum Beispiel: „Damit du Wasser hast, drehen wir den Hahn zu.“\nLesen sich den Satz vor und schreiben ihn auf den Streifen.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar 1 Stoffstreifen und 1 Stoffstift"
+     }
+    ],
+    "kommentar": "Ein Satz, den man selbst einhalten kann, macht aus der Sorge eine Handlung.",
+    "auftrag": [
+     "20 Minuten",
+     "Schreibt ein Versprechen an das Kind.",
+     "Zu zweit",
+     "Satzanfang, Wörter auf den Karten",
+     "Fertig, wenn der Streifen beschriftet ist.",
+     "Partner liest den Satz vor",
+     "Versprechensband"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Ergänzt den Satzanfang „Damit du … hast, …“ mit einem Wort."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibt, warum ein Ziel ein anderes braucht: „Fische brauchen ein sauberes Meer, weil …“"
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Das Paket wird zugebunden",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Präsentation",
+     "Blitzlicht"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Legt das Paket in die Mitte. Jedes Paar liest seinen Streifen und bindet ihn um den Karton.\nFragt: „Was ist nun wirklich im Paket, und was müssen wir heute tun?“\nStellt das Paket ins Regal und sagt: „Wir schauen in ein paar Wochen, was wir geschafft haben.“",
+    "kinder": "Lesen vor und binden den Streifen an.\nAntworten: „Im Paket ist nur unser Versprechen“, „Das Wasser müssen wir selbst sauber halten.“\nNennen eine Sache, die sie diese Woche versuchen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Paket, Stoffstreifen"
+     }
+    ],
+    "kommentar": "Das zugebundene Paket ist das Ergebnis der Stunde und bleibt sichtbar. Der Ausblick hält das Versprechen lebendig."
+   }
+  ],
+  "material": "1 Schuhkarton mit Etikett „An ein Kind, das noch nicht geboren ist“\nJe Paar: 1 Stoffstreifen (etwa 60 x 5 cm), 1 wasserfester Stoffstift\nLehrkraft: Erzählstein, Zettel und Stift",
+  "notizen": "Didaktischer Schwerpunkt\n– Sauberes Wasser, Wald und Frieden kann man nicht einpacken. Man muss heute dafür sorgen.\n– Die Zielzahlen sind nur Namensschilder, nicht Lernstoff.\nGesprächsführung\n– Keine Meinung vorgeben, Widersprüche stehen lassen. Sorgen ernst nehmen und zu Handlungen führen, die Kinder selbst tun können.\n– Kinder nicht für das Verhalten ihrer Familie verantwortlich machen.\nDifferenzierung\n– Basis: sortieren, zeigen, Satzanfang mit einem Wort.\n– Erweitert: beide Seiten erklären, an Beiträge anknüpfen, Zusammenhang zweier Ziele.\nWenn die Zeit knapp wird\n– Nur drei Zielkarten (6, 15, 16). Die Zeichenaufgabe entfällt.\nWer früher fertig ist\n– Malt die Zeichenaufgabe oder verziert den Streifen.",
+  "sachanalyse": "Heute und später\n– Das Wort meint eine Entwicklung, die über Generationen für die ganze Welt tragen kann [[wulfgr20 7]]\n– Die Nachkommen sollen selbst noch entscheiden können, wie sie leben [[wulfzi20 37]]\n– Gerechtigkeit meint auch die zwischen armen und reichen Teilen der Welt [[wulfzi20 36]]\nDie Ziele\n– Die Vereinten Nationen beschlossen 2015 in New York 17 Ziele, an denen alle Staaten mitwirken sollen [[wulfzi20 37]]\n– Zu den Zielen gehören Lernen, Wasser, Klima, Meer, Wälder und Frieden [[wulfzi20 39]]\n– Die Ziele wirken zusammen und bedingen sich [[wulfzi20 37]]\nDarüber sprechen\n– Streitfragen haben selten einfache Antworten, gerade darüber lohnt das Reden [[wulfgr20 23]]\n– Die Kinder dürfen von eigenen Interessen aus denken und ihre Meinung sagen [[wulfgr20 27]]",
+  "lernvoraussetzungen": "Die Kinder kennen Geschenke und Pakete, lesen einzelne Wörter und kurze Sätze und haben Gesprächsregeln im Kreis geübt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "im Kreis abwechselnd sprechen und zuhören",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "kurze Wörter auf Karten lesen",
+     "kb": "methode",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "eine Meinung mit „weil“ begründen",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Alles, was wichtig ist, kann man kaufen oder einpacken."
+    },
+    {
+     "t": "Um die Zukunft kümmern sich nur Erwachsene."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Bildzeichen auf Karten und Satzanfänge für Kinder mit Unterstützungsbedarf",
+     "art": "diff"
+    },
+    {
+     "t": "Zusatzfragen und Zusammenhänge für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter wie Klima, Frieden, Zukunft mit Beispielen klären",
+     "art": "sprache"
+    },
+    {
+     "t": "Stoffstreifen und Stifte vorher abzählen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann mit den Dingekarten gemeinsam Dinge, die man einpacken kann, und Dinge, für die man sorgen muss, sortieren.",
+   "Der Schüler kann im Gesprächskreis mit Bezug auf andere Beiträge eine eigene Antwort zur Frage, wie das Kind den Wald bekommt, begründen.",
+   "Der Schüler kann an den Zielkarten richtig Dinge aus dem Paket sechs Zielen für die Welt zuordnen.",
+   "Der Schüler kann auf einem Stoffstreifen mit einem Satz ein Versprechen für das Kind aufschreiben."
+  ],
+  "vorher": [
+   {
+    "t": "Schuhkarton bekleben und Etikett schreiben",
+    "tage": 2
+   },
+   {
+    "t": "Dingekarten, Sortierfelder und Zielkarten drucken und schneiden",
+    "tage": 2
+   },
+   {
+    "t": "12 Stoffstreifen zuschneiden, Stoffstifte prüfen",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Dingekarten zum Sortieren",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Ball",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Buch",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "sauberes Wasser",
+      "r": "",
+      "bild": "bilder/sachunterricht/trinken.svg"
+     },
+     {
+      "v": "Wald",
+      "r": "",
+      "bild": "bilder/sachunterricht/wald.svg"
+     },
+     {
+      "v": "Meer mit Fischen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "gutes Klima",
+      "r": "",
+      "bild": "bilder/sachunterricht/wetter.svg"
+     },
+     {
+      "v": "Frieden",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Schule",
+      "r": "",
+      "bild": "bilder/sachunterricht/klasse.svg"
+     },
+     {
+      "v": "Schokolade",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Handy",
+      "r": "",
+      "bild": "bilder/sachunterricht/tablet.svg"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Sortierfelder",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Kann ich einpacken",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Kann ich nicht einpacken",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Da sind wir uns nicht sicher",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Zielkarten mit eigenen Worten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Ziel 4: Alle sollen gut lernen können.",
+      "r": "",
+      "bild": "bilder/sachunterricht/klasse.svg"
+     },
+     {
+      "v": "Ziel 6: Alle haben sauberes Wasser und Toiletten.",
+      "r": "",
+      "bild": "bilder/sachunterricht/trinken.svg"
+     },
+     {
+      "v": "Ziel 13: Das Klima schützen.",
+      "r": "",
+      "bild": "bilder/sachunterricht/wetter.svg"
+     },
+     {
+      "v": "Ziel 14: Das Meer schützen.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ziel 15: Wälder, Böden, Tiere und Pflanzen schützen.",
+      "r": "",
+      "bild": "bilder/sachunterricht/wald.svg"
+     },
+     {
+      "v": "Ziel 16: Frieden und Recht für alle.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Brief ans Paket",
+    "art": "text",
+    "text": "Liebes Kind,\ndu bist noch nicht geboren. Wir wissen nicht, wie du heißt.\nWir möchten dir etwas in die Zukunft schicken.\nWas soll in dein Paket?"
+   },
+   {
+    "id": "k5",
+    "name": "Impulse für das Gespräch",
+    "art": "text",
+    "text": "Was soll ein Kind in 100 Jahren unbedingt haben?\nKann man das in ein Paket legen? Wenn nicht: Wie kommt es trotzdem an?\nWer kümmert sich darum? Kannst du etwas tun?\nPasst hier jemand anders darüber nach als du? Höre zu.\nWarum ist eine Flasche Wasser nicht dasselbe wie sauberes Wasser?"
+   }
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Mein Versprechen",
+   "s": {
+    "titel": "Mein Versprechen für das Kind",
+    "groesse": 15,
+    "lin": "2"
+   },
+   "bs": [
+    {
+     "typ": "text",
+     "text": "Liebes Kind, das noch nicht geboren ist:"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Damit du … hast, …",
+     "loesung": "… Wasser hast, drehen wir den Hahn zu.",
+     "z": 3,
+     "lin": "2"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Erkläre: … braucht …, weil …",
+     "niveau": 3,
+     "loesung": "Fische brauchen ein sauberes Meer, weil sie darin leben.",
+     "z": 3,
+     "lin": "2"
+    },
+    {
+     "typ": "text",
+     "text": "Male, was das Kind einmal sehen soll."
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       ""
+      ]
+     ],
+     "zl": 1,
+     "sp": 1,
+     "kopf": false,
+     "zh": 55
+    }
+   ]
+  }
+ ]
+}

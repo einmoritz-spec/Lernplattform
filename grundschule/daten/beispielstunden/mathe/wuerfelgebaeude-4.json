@@ -1,0 +1,503 @@
+{
+ "thema": "mathe/wuerfelgebaeude",
+ "titel": "Was sieht der Hund von drüben? Ein Gebäude, vier Ansichten",
+ "kurz": "Die Kinder ordnen Ansichtskarten den vier Seiten zu, malen Ansichten eigener Häuser und entdecken das Vertauschen von gegenüber.",
+ "klasse": "2",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Ansichten eines Würfelgebäudes aus verschiedenen Blickrichtungen beschreiben und den Standorten zuordnen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Raum und Form",
+   "quelle": {
+    "id": "th26-m-16",
+    "t": "räumliche Positionen und Lagebeziehungen real und in der Vorstellung aus verschiedenen Perspektiven beschreiben"
+   }
+  },
+  "amk": [
+   "Mathematisch darstellen",
+   "Mathematisch argumentieren"
+  ],
+  "kinderziel": "Heute finde ich heraus, wie ein Würfelhaus von jeder Seite aussieht.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in der Hocke mit dem Blick auf Tischhöhe",
+     "mass": "richtig",
+     "inhalt": "jeder Seite eines Würfelgebäudes die passende Ansichtskarte",
+     "op": "zuordnen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "am kleinen Gebäude auf der Drehunterlage",
+     "erw": "am großen Gebäude, wobei er die Ansicht von hinten vor dem Aufstehen vorhersagt"
+    },
+    "quelle": {
+     "id": "th26-m-16",
+     "t": "räumliche Positionen und Lagebeziehungen real und in der Vorstellung aus verschiedenen Perspektiven beschreiben"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "zum eigenen Gebäude aus fünf Würfeln",
+     "mass": "Kästchen für Kästchen",
+     "inhalt": "zwei Ansichten",
+     "op": "malen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "von vorne und von einer Seite, während das Gebäude vor ihm gedreht wird",
+     "erw": "von vorne und von hinten, wobei er die zweite Ansicht erst im Kopf bestimmt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Rätsel des Nachbarpaars",
+     "mass": "mit „links“, „rechts“, „hoch“",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "von welcher Seite eine Ansicht gemalt wurde"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "indem er auf den höchsten Turm im Bild und am Gebäude zeigt",
+     "erw": "mit zwei Merkmalen und dem Unterschied zur Gegenseite"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Vergleich von zwei gegenüberliegenden Ansichten",
+     "mass": "an einem Beispiel",
+     "inhalt": "",
+     "op": "beschreiben",
+     "nach": "dass links und rechts vertauscht sind"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit zwei Ansichtskarten nebeneinander",
+     "erw": "mit dem Wort „gespiegelt“ und einer Vorhersage für die andere Seite"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Wer hat das gesehen?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Das große Gebäude steht in der Mitte, um es herum sitzen vier Stofftiere: Katze vorne, Hund gegenüber, Bär rechts, Hase links.\nWartet. Sagt dann: „Ein Tier erzählt: Ich sehe links einen Turm aus zwei Würfeln und rechts einen aus drei.“\nFragt: „Wer war das? Geh hin und schau wie das Tier.“\nLegt ein zweites Rätsel nach: „Ich sehe drei Türme: 3, 2, 1 von links.“",
+    "kinder": "Betrachten das Gebäude.\nRaten erst vom Platz aus, dann geht ein Kind in die Hocke hinter das Tier und prüft.\nSagen: „Das war der Hund.“ Beim zweiten: „Der Hase.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "7 große Würfel zum Gebäude"
+     },
+     {
+      "typ": "frei",
+      "name": "4 Stofftiere"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Bauanleitung für die Lehrkraft"
+     }
+    ],
+    "kommentar": "Das falsche Raten vom eigenen Platz aus zeigt, dass der Standort das Bild bestimmt. Erst in der Hocke wird es überprüfbar."
+   },
+   {
+    "phase": "Vier Seiten, vier Karten",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden",
+     "Beobachten"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Baut das große Gebäude auf einem mittleren Tisch auf. Gibt jeder Gruppe ein kleines Gebäude auf einem drehbaren Pappteller und die vier kleinen Karten E bis H.\nZeigt: „Kinn auf Tischhöhe. So sieht man nur eine Seite.“\nSchickt die Gruppen nacheinander für zwei Minuten an das große Gebäude mit den Karten A bis D.\nFragt: „Welche zwei Karten sehen sich ähnlich? Was ist anders?“",
+    "kinder": "Stellen jede Karte aufrecht an die passende Seite.\nPrüfen in der Hocke und tauschen falsche Karten.\nVergleichen vorn und hinten und sagen: „Der hohe Turm ist einmal links und einmal rechts.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe 5 Würfel, 1 Pappteller, 4 Büroklammern als Kartenhalter"
+     },
+     {
+      "typ": "frei",
+      "name": "das große Gebäude"
+     }
+    ],
+    "kommentar": "Aufrecht gestellte Karten müssen nicht im Kopf aufgerichtet werden [[pkcksei 3]]. Das kleine Gebäude lässt sich drehen, das große verlangt den Standortwechsel.",
+    "auftrag": [
+     "12 Minuten",
+     "Stellt jede Karte an die Seite, von der man genau dieses Bild sieht.",
+     "In der Vierergruppe, jedes Kind übernimmt eine Seite",
+     "Hocke, Drehteller, Partnerkind schaut mit",
+     "Fertig, wenn an jeder Seite eine Karte steht.",
+     "Alle schauen reihum jede Seite an",
+     "Kartenrätsel an den Gebäuden"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Ordnet die Karten E bis H dem kleinen Gebäude auf dem Pappteller zu und dreht es dabei."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Legt an das große Gebäude zuerst A bis D und sagt die Ansicht von hinten voraus, ohne aufzustehen."
+     }
+    ]
+   },
+   {
+    "phase": "Mein Haus aus zwei Richtungen",
+    "min": 11,
+    "soz": [
+     "ea"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Sagt: „Baue aus 5 Würfeln dein Haus, mindestens ein Turm ist höher als 1. Male, wie es von zwei Seiten aussieht.“\nZeigt am Beispiel: Die dicke Linie ist der Tisch, gemalt wird von unten nach oben.\nGeht herum und lässt in die Hocke gehen: „Zähle: Wie hoch ist der linke Turm?“\nLässt die Kinder auf die Rückseite schreiben, von wo sie gemalt haben.",
+    "kinder": "Bauen ein Gebäude und lassen es stehen.\nGehen in die Hocke, malen zwei Ansichten aus und schneiden die zwei Raster auseinander.\nNotieren hinten einen Buchstaben: V (vorne), H (hinten), L (links), R (rechts).",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Kind 5 Würfel"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "Buntstifte, Schere"
+     }
+    ],
+    "kommentar": "Das Umsetzen vom Körper ins Bild ist der schwierige Schritt. Die Grundlinie gibt Halt, fünf Würfel bleiben überschaubar.",
+    "auftrag": [
+     "11 Minuten",
+     "Baue ein Haus aus 5 Würfeln und male zwei Ansichten.",
+     "Jedes Kind für sich",
+     "In die Hocke gehen, Nachbarkind hält das Haus fest",
+     "Fertig, wenn zwei Raster ausgemalt und hinten beschriftet sind.",
+     "Selbst noch einmal in der Hocke vergleichen",
+     "Blatt „Mein Haus aus zwei Richtungen“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Malt von vorne und von rechts und dreht dafür das Haus auf dem Pappteller zu sich."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Malt von vorne und von hinten. Die Ansicht von hinten erst ausmalen, dann in der Hocke prüfen."
+     }
+    ]
+   },
+   {
+    "phase": "Rätseltisch",
+    "min": 6,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Sagt: „Stellt eure Bilder verdeckt gemischt neben euer Haus. Das Nachbarkind stellt jedes Bild an die richtige Seite.“\nGibt den Satz vor: „Das Bild gehört nach …, weil …“",
+    "kinder": "Rätseln an den Häusern des Nachbarkindes, begründen und drehen zur Kontrolle das Bild um.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Häuser und Ansichtsbilder"
+     },
+     {
+      "typ": "frei",
+      "name": "4 Büroklammern je Tisch"
+     }
+    ],
+    "kommentar": "Wer ein fremdes Bild zuordnet, muss Merkmale suchen und benennen.",
+    "auftrag": [
+     "6 Minuten",
+     "Finde heraus, von wo das Bild gemalt wurde.",
+     "Zu zweit mit dem Nachbarpaar",
+     "Satzanfang an der Tafel",
+     "Fertig, wenn beide Bilder an einer Seite stehen.",
+     "Buchstabe auf der Rückseite",
+     "Rätsel „Von wo gemalt?“"
+    ]
+   },
+   {
+    "phase": "Reflexion: Vorne und hinten",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Exit-Ticket"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Hält Karte C und Karte A nebeneinander: „Katze und Hund sehen dasselbe Haus. Was ist gleich, was ist anders?“\nStellt Karte C vor einen Spiegel.\nExit: Zeigt ein neues Bild an der Tafel (von links: 1, 3) und fragt: „Wie sieht es das Kind gegenüber? Zeige mit den Händen.“",
+    "kinder": "Antworten: „Gleich hoch, aber vertauscht.“ „Wie im Spiegel.“\nZeigen mit zwei Händen: links hoch, rechts niedrig.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Handspiegel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Satzanfänge und Tafelbild"
+     }
+    ],
+    "kommentar": "Die Handzeichen zeigen in Sekunden, wer das Vertauschen übertragen kann."
+   }
+  ],
+  "material": "7 große Würfel (Kante etwa 10 cm) für das große Gebäude, sonst 7 Kartons gleicher Größe\nKatze, Hund, Bär, Hase als Stofftiere oder Bildkarten\nJe Gruppe (6 Gruppen): 25 Würfel (5 für das kleine Gebäude, 20 für die eigenen Häuser), 1 Pappteller, 8 Büroklammern, Schere, blaue Stifte\n1 Handspiegel",
+  "notizen": "Didaktischer Schwerpunkt\n– Kern: Dasselbe Gebäude sieht von jeder Seite anders aus. Von gegenüber ist links und rechts vertauscht.\n– Kein Bauplan mit Zahlen und keine Ansicht von oben.\nLösungen der Karten\n– Großes Gebäude: C vorne (Katze), A hinten (Hund), B rechts (Bär), D links (Hase).\n– Kleines Gebäude: F vorne, H hinten, G rechts, E links.\nDifferenzierung\n– Basis: kleines Gebäude, drehbare Unterlage, vorne und eine Seite malen.\n– Erweitert: Rückansicht vorhersagen und vorne und hinten malen.\nSchnelle Kinder\n– Malen die dritte Seite auf die Rückseite eines Rasters und lassen raten.\nWenn die Zeit knapp wird\n– Rätseltisch entfällt, die eigenen Bilder werden in der Reflexion an zwei Häusern zugeordnet.",
+  "sachanalyse": "Seitenansichten\n– Gegenüberliegende Seitenansichten sind spiegelverkehrt [[pkcksei 2]]\n– Liegt eine Ansichtskarte flach, muss sie in Gedanken erst aufgerichtet werden, deshalb stellt man sie auf [[pkcksei 3]]\n– Je nach Gebäude verraten die Seitenansichten den Aufbau nicht eindeutig [[pkcksei 6]]\nZugänge für Kinder\n– Kinder können vier Seiten erkunden, indem sie an je einer Tischseite das Kinn auf den Tisch legen [[pkcksei 3–4]]\n– Ein drehbarer Untergrund und der Vergleich gegenüberliegender Ansichten helfen beim Zuordnen [[pkcksei 3–4]]\n– Einfachere Gebäude und bloßes Zuordnen am fertigen Bau erleichtern den Einstieg [[pkcksei 2–3]]\nRaum und Standort\n– Durch Handeln und gedankliches Handeln setzen Kinder verschiedene Darstellungen wie Ansichten und Objekte in Beziehung [[pkcwro]]",
+  "lernvoraussetzungen": "Die Kinder können mit Würfeln nach eigener Idee bauen, links und rechts am eigenen Körper zeigen und Kästchen ausmalen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "links und rechts am eigenen Körper sicher zeigen",
+     "kb": "sach",
+     "tz": [
+      1,
+      3,
+      4
+     ]
+    },
+    {
+     "t": "Kästchen in einem Raster ausmalen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "ein fremdes Gebäude stehen lassen",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Ein Gebäude sieht von allen Seiten gleich aus."
+    },
+    {
+     "t": "Man sieht von der Seite auch Würfel, die hinter einem gleich hohen Turm stehen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Kleines Gebäude auf drehbarer Unterlage für Kinder, die den Standortwechsel noch brauchen",
+     "art": "diff"
+    },
+    {
+     "t": "Vorhersage der Rückansicht für sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Ansichtskarten mit dicker Grundlinie, aufrecht in Büroklammern",
+     "art": "material"
+    },
+    {
+     "t": "Großes Gebäude auf einem Tisch, um den man herumgehen kann",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "7 große Würfel oder gleich große Kartons besorgen und das Gebäude einmal nach der Bauanleitung bauen",
+    "tage": 3
+   },
+   {
+    "t": "Blatt b1 je Gruppe einmal auf Karton kopieren und die Karten ausschneiden",
+    "tage": 1
+   },
+   {
+    "t": "4 Stofftiere mitbringen",
+    "tage": 1
+   },
+   {
+    "t": "Das große Gebäude und je Gruppe das kleine Gebäude aufbauen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Bauanleitung für die Lehrkraft",
+    "art": "text",
+    "text": "Blickrichtung: Du stehst bei der Katze (vorne). Die Zahlen nennen die Höhe der Türme von links nach rechts.\nGroßes Gebäude (7 Würfel):\nhintere Reihe: 3, 1\nmittlere Reihe: nichts, 2\nvordere Reihe: nichts, 1\nKleines Gebäude (5 Würfel):\nhintere Reihe: 2, nichts\nmittlere Reihe: 1, nichts\nvordere Reihe: 1, 1"
+   },
+   {
+    "id": "k2",
+    "name": "Satzanfänge und Tafelbild",
+    "art": "text",
+    "text": "Das Bild gehört nach …, weil …\nVon gegenüber ist … links und … rechts.\nTafelbild: Katze (vorne) 3 2     Hund (gegenüber) 2 3     wie im Spiegel"
+   }
+  ],
+  "ziele": [
+   "Der Schüler kann in der Hocke mit dem Blick auf Tischhöhe richtig jeder Seite eines Würfelgebäudes die passende Ansichtskarte zuordnen.",
+   "Der Schüler kann zum eigenen Gebäude aus fünf Würfeln Kästchen für Kästchen zwei Ansichten malen.",
+   "Der Schüler kann beim Rätsel des Nachbarpaars mit „links“, „rechts“, „hoch“ begründen, von welcher Seite eine Ansicht gemalt wurde.",
+   "Der Schüler kann beim Vergleich von zwei gegenüberliegenden Ansichten an einem Beispiel beschreiben, dass links und rechts vertauscht sind."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Ansichtskarten",
+   "s": {
+    "titel": "Ansichtskarten",
+    "groesse": 15
+   },
+   "bs": [
+    {
+     "typ": "text",
+     "text": "**Großes Gebäude** (an den gestrichelten Linien ausschneiden)"
+    },
+    {
+     "typ": "bild",
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='720' height='184' viewBox='0 0 180 46' font-family='Arial, sans-serif'%3E%3Cpath d='M0 1h44v44h-44zM45.3 1h44v44h-44zM90.6 1h44v44h-44zM135.9 1h44v44h-44z' fill='none' stroke='%23888' stroke-width='.35' stroke-dasharray='2'/%3E%3Cpath d='M13 30h9v9h-9zM13 21h9v9h-9zM22 30h9v9h-9zM22 21h9v9h-9zM22 12h9v9h-9zM53.8 30h9v9h-9zM62.8 30h9v9h-9zM62.8 21h9v9h-9zM71.8 30h9v9h-9zM71.8 21h9v9h-9zM71.8 12h9v9h-9zM103.6 30h9v9h-9zM103.6 21h9v9h-9zM103.6 12h9v9h-9zM112.6 30h9v9h-9zM112.6 21h9v9h-9zM144.4 30h9v9h-9zM144.4 21h9v9h-9zM144.4 12h9v9h-9zM153.4 30h9v9h-9zM153.4 21h9v9h-9zM162.4 30h9v9h-9z' fill='%239ec1ea' stroke='%23222' stroke-width='.45'/%3E%3Cpath d='M5 39h34M50.3 39h34M95.6 39h34M140.9 39h34' stroke='%23222'/%3E%3Ctext x='3' y='8' font-size='6' text-anchor='start' font-weight='bold'%3EA%3C/text%3E%3Ctext x='48.3' y='8' font-size='6' text-anchor='start' font-weight='bold'%3EB%3C/text%3E%3Ctext x='93.6' y='8' font-size='6' text-anchor='start' font-weight='bold'%3EC%3C/text%3E%3Ctext x='138.9' y='8' font-size='6' text-anchor='start' font-weight='bold'%3ED%3C/text%3E%3C/svg%3E",
+     "ratio": 0.2556,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": ""
+    },
+    {
+     "typ": "abstand",
+     "h": 14
+    },
+    {
+     "typ": "text",
+     "text": "**Kleines Gebäude**"
+    },
+    {
+     "typ": "bild",
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='720' height='184' viewBox='0 0 180 46' font-family='Arial, sans-serif'%3E%3Cpath d='M0 1h44v44h-44zM45.3 1h44v44h-44zM90.6 1h44v44h-44zM135.9 1h44v44h-44z' fill='none' stroke='%23888' stroke-width='.35' stroke-dasharray='2'/%3E%3Cpath d='M8.5 30h9v9h-9zM8.5 21h9v9h-9zM17.5 30h9v9h-9zM26.5 30h9v9h-9zM58.3 30h9v9h-9zM58.3 21h9v9h-9zM67.3 30h9v9h-9zM99.1 30h9v9h-9zM108.1 30h9v9h-9zM117.1 30h9v9h-9zM117.1 21h9v9h-9zM148.9 30h9v9h-9zM157.9 30h9v9h-9zM157.9 21h9v9h-9z' fill='%239ec1ea' stroke='%23222' stroke-width='.45'/%3E%3Cpath d='M5 39h34M50.3 39h34M95.6 39h34M140.9 39h34' stroke='%23222'/%3E%3Ctext x='3' y='8' font-size='6' text-anchor='start' font-weight='bold'%3EE%3C/text%3E%3Ctext x='48.3' y='8' font-size='6' text-anchor='start' font-weight='bold'%3EF%3C/text%3E%3Ctext x='93.6' y='8' font-size='6' text-anchor='start' font-weight='bold'%3EG%3C/text%3E%3Ctext x='138.9' y='8' font-size='6' text-anchor='start' font-weight='bold'%3EH%3C/text%3E%3C/svg%3E",
+     "ratio": 0.2556,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": ""
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Mein Haus",
+   "s": {
+    "titel": "Mein Haus aus zwei Richtungen",
+    "groesse": 15,
+    "lin": "2"
+   },
+   "bs": [
+    {
+     "typ": "text",
+     "text": "Male dein Haus. Die dicke Linie ist der Tisch.\nSchneide die Bilder aus. Schreibe hinten: V, H, L oder R."
+    },
+    {
+     "typ": "bild",
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='496' height='272' viewBox='0 0 124 68' font-family='Arial, sans-serif'%3E%3Ctext x='30' y='8' font-size='4.5' text-anchor='middle'%3EAnsicht 1%3C/text%3E%3Cpath d='M4 11h13v13h-13zM4 24h13v13h-13zM4 37h13v13h-13zM4 50h13v13h-13zM17 11h13v13h-13zM17 24h13v13h-13zM17 37h13v13h-13zM17 50h13v13h-13zM30 11h13v13h-13zM30 24h13v13h-13zM30 37h13v13h-13zM30 50h13v13h-13zM43 11h13v13h-13zM43 24h13v13h-13zM43 37h13v13h-13zM43 50h13v13h-13z' fill='none' stroke='%2389a' stroke-width='.35'/%3E%3Cpath d='M4 63h52' stroke='%23222' stroke-width='1.2'/%3E%3Ctext x='94' y='8' font-size='4.5' text-anchor='middle'%3EAnsicht 2%3C/text%3E%3Cpath d='M68 11h13v13h-13zM68 24h13v13h-13zM68 37h13v13h-13zM68 50h13v13h-13zM81 11h13v13h-13zM81 24h13v13h-13zM81 37h13v13h-13zM81 50h13v13h-13zM94 11h13v13h-13zM94 24h13v13h-13zM94 37h13v13h-13zM94 50h13v13h-13zM107 11h13v13h-13zM107 24h13v13h-13zM107 37h13v13h-13zM107 50h13v13h-13z' fill='none' stroke='%2389a' stroke-width='.35'/%3E%3Cpath d='M68 63h52' stroke='%23222' stroke-width='1.2'/%3E%3C/svg%3E",
+     "ratio": 0.5484,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": ""
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Für Schnelle: Von welcher Seite sieht man den höchsten Turm links?",
+     "loesung": "Das hängt vom eigenen Haus ab. Prüfe in der Hocke.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "2"
+    }
+   ]
+  }
+ ],
+ "quellenThemen": [
+  "mathe/orientierung-raum"
+ ]
+}

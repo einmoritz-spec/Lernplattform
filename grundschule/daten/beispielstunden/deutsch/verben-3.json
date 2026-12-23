@@ -1,0 +1,485 @@
+{
+ "thema": "deutsch/verben",
+ "titel": "Ritsch, klopf, knister: Was tue ich hinter dem Tuch?",
+ "kurz": "Die Kinder erraten Handgriffe am Geräusch, sagen „du klopfst“ und „ich klopfe“ und nehmen ihre eigene Geräuschegeschichte auf.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Tätigkeiten mit treffenden Wörtern benennen und spielerisch in die Ich- und Du-Form setzen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Sprache und Sprachgebrauch untersuchen",
+   "quelle": {
+    "id": "th26-d-experimentieren",
+    "t": "mit Sprache spielerisch und experimentell umgehen"
+   }
+  },
+  "grobziel2": "Beim Lauschen Geräusche deuten und den passenden Tätigkeiten zuordnen",
+  "grobMeta2": {
+   "th": [
+    "methode",
+    "selbst"
+   ],
+   "kb": "Zuhören",
+   "quelle": {
+    "id": "th26-d-5",
+    "t": "Geräusche und Klänge deuten"
+   }
+  },
+  "kinderziel": "Heute höre ich genau und sage, was jemand tut.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Hörrätsel",
+     "mass": "durch genaues Lauschen",
+     "inhalt": "einem Geräusch die Tätigkeit",
+     "op": "zuordnen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "II",
+    "kb": "Zuhören",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf eine von drei Bildkarten",
+     "erw": "auch dann, wenn zwei Kinder gleichzeitig etwas tun"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Raten in der Gruppe",
+     "mass": "mit der passenden Endung",
+     "inhalt": "Sätze mit „du“ und „ich“",
+     "op": "sprechen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "durch Nachsprechen: „Du klopfst. Ich klopfe.“",
+     "erw": "auch mit „ihr“ und „wir“: „Ihr klopft. Wir klopfen.“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit den Dingen aus der Geräuschekiste",
+     "mass": "treffend",
+     "inhalt": "verschiedene Tätigkeiten der Hände",
+     "op": "benennen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "mit drei Wörtern zur Auswahl",
+     "erw": "mit einem eigenen Wort, das noch nicht an der Tafel steht"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "für die Geräuschegeschichte",
+     "mass": "in der gemeinsam gelegten Reihenfolge",
+     "inhalt": "vier Tätigkeiten",
+     "op": "darstellen"
+    },
+    "th": [
+     "sozial",
+     "sach"
+    ],
+    "ab": "III",
+    "kb": "Zuhören",
+    "diff": {
+     "an": true,
+     "basis": "durch ein Geräusch zu einer Bildkarte",
+     "erw": "durch das Nacherzählen der gehörten Geschichte in ganzen Sätzen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Ritsch hinter dem Tuch",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Vormachen"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Sitzt hinter einem Tuch und reißt laut Papier. Wartet.\nFragt: „Was tue ich?“\nBestätigt im Echo: „Ja, ich reiße.“\nMacht drei weitere Geräusche: klopfen, knüllen, rühren. Spricht nach jeder Antwort mit allen: „Du klopfst.“ und „Ich klopfe.“\nZeigt zu jedem Geräusch die Bildkarte.",
+    "kinder": "Lauschen mit geschlossenen Augen und rufen: „Du reißt!“\nWiederholen den Satz und machen die Bewegung nach.\nSehen die Bildkarte und sagen das Wort.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tuch zum Verstecken, Zeitung, Holzlöffel, Tasse"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Große Bildkarten"
+     }
+    ],
+    "kommentar": "Das Geräusch ohne Bild zwingt zum genauen Hören. Die Antwort „Du …st“ und „Ich …e“ gibt die Formen als Spiel vor.",
+    "kommentarAp": "Ein Rätsel aus dem Versteck weckt Neugier. Im Chor sprechen auch die Leisen mit."
+   },
+   {
+    "phase": "Die Geräuschekiste",
+    "min": 10,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Verteilt je Gruppe eine Kiste und die Bildkarten.\nBittet: „Probiert, was eure Hände tun können. Sagt zu jedem Geräusch ein Wort.“\nGeht herum und fragt: „Ist das reißen oder knüllen? Was ist anders?“\nSammelt an der Tafel die Wörter der Gruppen und zeichnet ein kleines Bild dazu.",
+    "kinder": "Nehmen reihum einen Gegenstand, probieren ihn aus und sagen: „Ich knülle.“\nLegen die passende Bildkarte daneben.\nSuchen Wörter: „Ich schüttle.“, „Ich streiche.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "6 Geräuschekisten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Bildkarten für die Gruppen"
+     }
+    ],
+    "kommentar": "Die Kinder erleben, dass ähnliche Bewegungen verschiedene Wörter haben. Der eigene Versuch macht das Wort sicher.",
+    "kommentarAp": "Jedes Kind hat einen Gegenstand in der Hand und kommt sofort ins Tun. Das Sammeln zeigt, was alle beigetragen haben.",
+    "auftrag": [
+     "7 Minuten",
+     "Probiert aus und sagt: Ich …e.",
+     "Zu viert, reihum",
+     "Bildkarten, Lehrkraft",
+     "Fertig, wenn jedes Kind zwei Geräusche gemacht hat.",
+     "Ein Kind zeigt ein Geräusch, die Gruppe sagt das Wort",
+     "Geräuschekiste"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Wählt zum eigenen Geräusch aus drei Bildkarten die passende und spricht das Wort nach."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Findet ein neues Wort zu einem Geräusch, zum Beispiel „schütteln“ oder „kratzen“."
+     }
+    ]
+   },
+   {
+    "phase": "Du klopfst! Ich klopfe.",
+    "min": 10,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Lernspiel",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Stellt je Gruppe einen Karton als Sichtwand auf.\nMacht vor: Ein Kind tut etwas dahinter, die anderen rufen „Du …st!“, das Kind antwortet „Ja, ich …e.“\nStellt für sichere Gruppen die Doppelaufgabe: zwei Kinder gleichzeitig.\nHört zu und wiederholt richtige Formen.",
+    "kinder": "Schließen die Augen, ein Kind macht hinter der Wand ein Geräusch.\nRaten: „Du rührst!“ Das Kind sagt: „Ja, ich rühre.“\nTauschen reihum, bis alle zweimal dran waren.\nRufen bei zwei Kindern: „Ihr klopft!“ Die beiden antworten: „Wir klopfen.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 Geräuschekiste und 1 Karton als Sichtwand"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Bildkarten für die Gruppen"
+     }
+    ],
+    "kommentar": "Frage und Antwort verlangen zwei verschiedene Formen desselben Wortes. So werden die Endungen mit dem Ohr geübt, nicht mit einer Regel.",
+    "kommentarAp": "In der kleinen Gruppe kommt jedes Kind schnell wieder dran. Richtiges Vorsprechen ersetzt das Verbessern.",
+    "auftrag": [
+     "8 Minuten",
+     "Mach ein Geräusch, die anderen raten.",
+     "Zu viert, reihum",
+     "Bildkarten zum Zeigen",
+     "Fertig, wenn jedes Kind zweimal hinter der Wand war.",
+     "Die Gruppe nickt, wenn das Wort passt",
+     "Hörrätsel"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Ratet durch Zeigen auf eine von drei Bildkarten und sprecht dann „Du …st“ nach."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zwei Kinder tun gleichzeitig etwas. Die anderen sagen „Ihr …t“ oder zwei Sätze."
+     }
+    ]
+   },
+   {
+    "phase": "Unsere Geräuschegeschichte",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Präsentation",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Legt mit den Kindern vier Bildkarten in eine Reihe.\nLiest vor: „Zuerst klopft jemand. Dann reißt jemand …“\nVerteilt an je sechs Kinder eine Tätigkeit und startet die Aufnahme.\nSpielt sie ab: „Was passiert zuerst, was danach?“",
+    "kinder": "Wählen vier Karten und die Reihenfolge.\nMachen nacheinander ihr Geräusch in der Gruppe, die anderen sind ganz still.\nHören die Aufnahme und erzählen: „Zuerst klopft jemand, dann reißt jemand.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Große Bildkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "Tablet oder Handy der Lehrkraft zum Aufnehmen"
+     }
+    ],
+    "kommentar": "Die Geschichte verbindet die Wörter in einer Reihenfolge. Beim Abspielen wird aus dem Geräusch wieder ein Satz.",
+    "kommentarAp": "Jedes Kind gehört zu einem Geräusch und zum Ergebnis. Aufgenommen werden nur Geräusche, keine Stimmen und Namen.",
+    "auftrag": [
+     "6 Minuten",
+     "Macht euer Geräusch in der richtigen Reihenfolge.",
+     "Vier Gruppen zu sechs Kindern",
+     "Bildkarten in der Reihe",
+     "Fertig, wenn alle vier Geräusche auf der Aufnahme sind.",
+     "Gemeinsam anhören",
+     "Geräuschegeschichte"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Macht das Geräusch zu einer Bildkarte."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Erzählt nach dem Abspielen die ganze Geschichte mit „zuerst“ und „dann“."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Zeigt eine Karte und macht die Tätigkeit vor: „Was tue ich?“ Dann: „Und was tust du?“\nFragt: „Welches Wort habt ihr heute neu benutzt?“\nDaumenprobe: „Ich kann sagen, was jemand tut.“\nFragt: „Was tun deine Hände gern?“",
+    "kinder": "Antworten: „Du rührst.“ und zeigen selbst: „Ich rühre.“\nNennen neue Wörter.\nZeigen mit dem Daumen und machen eine Handbewegung vor, die andere raten.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Große Bildkarten"
+     }
+    ],
+    "kommentar": "Die beiden Formen kommen noch einmal ohne Geräusch vor. Die Frage nach den eigenen Händen überträgt die Wörter in den Alltag.",
+    "kommentarAp": "Jedes Kind kann ohne viele Worte mitmachen, weil die Bewegung genügt."
+   }
+  ],
+  "material": "6 Geräuschekisten mit je 1 Zeitung, 2 Holzlöffeln, 1 Tasse, 1 leeren Plastikflasche, 1 Kinderschere, Altpapier, 4 Trinkhalmen\n6 Kartons als Sichtwand, 1 Tuch\nTablet oder Handy zum Aufnehmen",
+  "notizen": "Didaktischer Schwerpunkt\n– Kern: Für das, was jemand tut, gibt es ein genaues Wort, und es klingt bei „ich“ und „du“ verschieden.\n– Der Begriff Verb fällt nicht. Endungen werden gehört, nicht erklärt.\nDifferenzierung\n– Basis: auf Bildkarten zeigen, Sätze nachsprechen.\n– Erweitert: neue Wörter, „ihr“ und „wir“, ganze Geschichte erzählen.\n– Alle machen Geräusche und raten.\nSicherheit und Datenschutz\n– Scheren mit runder Spitze, Schneiden nur am Tisch. Jedes Kind nimmt einen eigenen Trinkhalm.\n– Aufgenommen werden nur Geräusche. Die Datei wird nach der Stunde gelöscht oder nur in der Klasse abgespielt.\nWenn die Zeit knapp wird\n– Die Geschichte nur mit drei Karten spielen und ohne Aufnahme nacherzählen.",
+  "sachanalyse": "Wörter für das Tun\n– Mit Verben sagt man, was jemand tut, was geschieht oder in welchem Zustand etwas ist [[gsg 35]]\n– Jedes Verb hat einen Wortstamm und eine Endung, wie bei sing-en [[gsg 35]]\nIch, du, wir, ihr\n– Wer von sich spricht, nutzt die 1. Person, wer jemanden anredet, die 2. Person [[gsg 36]]\n– Die Formen heißen etwa ich spiele, du spielst, wir spielen, ihr spielt [[gsg 36]]\n– Regelmäßige Verben bekommen im Präsens die Endungen -e, -st, -t, -en, -t, -en [[gsg 42]]\nJetzt geschieht es\n– Das Präsens drückt aus, was gerade geschieht [[gsg 41]]",
+  "lernvoraussetzungen": "Die Kinder benennen Handlungen im Alltag, unterscheiden Geräusche und können kurze Sätze nachsprechen. Arbeiten in Vierergruppen mit festen Regeln ist angebahnt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "still zuhören, wenn jemand ein Geräusch macht",
+     "kb": "selbst",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "Gegenstände behutsam benutzen",
+     "kb": "selbst",
+     "tz": [
+      3,
+      4
+     ]
+    },
+    {
+     "t": "einen Satz mit „du“ oder „ich“ nachsprechen",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Die Grundform wird statt der Person gesagt („Du klopfen“)."
+    },
+    {
+     "t": "Statt der Tätigkeit wird der Gegenstand genannt („Zeitung“)."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Bildkarten zum Zeigen für Kinder mit wenig Deutsch",
+     "art": "diff"
+    },
+    {
+     "t": "Doppelaufgaben für sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Richtige Form im Echo vorsprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Kisten packen und Aufnahmegerät prüfen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "6 Geräuschekisten mit Zeitung, Löffeln, Tasse, Flasche, Schere und Trinkhalmen packen",
+    "tage": 2
+   },
+   {
+    "t": "Bildkarten drucken und auf jede Karte eine kleine Strichzeichnung der Tätigkeit malen",
+    "tage": 1
+   },
+   {
+    "t": "Aufnahme am Gerät ausprobieren: Ein Klopfen aus der Kreismitte muss deutlich zu hören sein",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Große Bildkarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "reißen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "knüllen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "klopfen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "rühren",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "pusten",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "schneiden",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Bildkarten für die Gruppen",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "reißen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "knüllen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "klopfen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "rühren",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "pusten",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "schneiden",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   }
+  ],
+  "ziele": [
+   "Die Schülerinnen und Schüler können beim Hörrätsel durch genaues Lauschen einem Geräusch die Tätigkeit zuordnen.",
+   "Die Schülerinnen und Schüler können beim Raten in der Gruppe mit der passenden Endung Sätze mit „du“ und „ich“ sprechen.",
+   "Die Schülerinnen und Schüler können mit den Dingen aus der Geräuschekiste treffend verschiedene Tätigkeiten der Hände benennen.",
+   "Die Schülerinnen und Schüler können für die Geräuschegeschichte in der gemeinsam gelegten Reihenfolge vier Tätigkeiten darstellen."
+  ]
+ },
+ "blaetter": []
+}
