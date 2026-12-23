@@ -2574,3 +2574,106 @@ body.ab-dunkel .ab-pop.ab-farbpop .ab-fp-oben,body.ab-dunkel .ab-pop.ab-farbpop 
 .ab-stliste i{flex:none;min-width:18px;font-style:normal;font-weight:800;color:var(--akzent);text-align:right}
 .ab-stliste span{flex:1;min-width:0;overflow-wrap:break-word}
 .ab-stliste .knopf{margin-top:6px;justify-content:center}
+
+/* Auswahl- und Farbfeld in Fenstern: Text, Farbpunkt und Pfeil in einer Zeile (die allgemeine Regel für .ab-pop button machte daraus einen Block) */
+.ab-pop .ab-farbfeld{display:inline-flex;text-align:left}
+.ab-pop .ab-katwahl{display:flex;align-items:center}
+.ab-pop .ab-farbfeld-text{flex:1}
+
+/* ---------- Tablet mit Finger und Stift (plan/TOUCH_PLAN.md, „Tablet: Feinschliff“) ----------
+   Gilt nur mit Touch und neuer Touch-Bedienung; am PC und am Handy ändert sich nichts. Tippflächen mindestens 40 px. */
+@media (pointer:coarse){
+  /* Kopf und Leiste */
+  .ab-rahmen.tn:not(.handy) .ab-logo{display:grid;place-items:center;width:40px;height:40px;margin-left:-7px}
+  .ab-rahmen.tn:not(.handy) .ab-name input{height:40px}
+  .ab-rahmen.tn:not(.handy) .ab-name-pfeil{width:40px;height:40px}
+  .ab-rahmen.tn:not(.handy) .ab-export{height:42px}
+  .ab-rahmen.tn:not(.handy) .ab-titel .ab-ik{width:42px;height:42px}
+  .ab-rahmen.tn:not(.handy) .ab-leiste .ab-k,.ab-rahmen.tn:not(.handy) .ab-leiste .ab-schalt2{height:42px;min-width:42px}
+  .ab-rahmen.tn:not(.handy) .ab-leiste .ab-fk,.ab-rahmen.tn:not(.handy) .ab-leiste .ab-farbknopf{width:38px;height:42px;padding:0;display:grid;place-items:center}
+  .ab-rahmen.tn:not(.handy) .ab-leiste .ab-fassung button{height:36px;min-width:38px;justify-content:center}
+  /* Bausteinliste */
+  .ab-editor.tn:not(.handy) .ab-rail button{min-height:46px}
+  .ab-editor.tn:not(.handy) .ab-bib-suche{height:42px}
+  .ab-editor.tn:not(.handy) .ab-bib-suche input{height:100%}
+  .ab-editor.tn:not(.handy) .ab-ordnen-kn,.ab-editor.tn:not(.handy) .ab-zuklapp{width:40px;height:42px}
+  .ab-editor.tn:not(.handy) .ab-bib-liste .ab-var-el{min-height:42px;align-items:center}
+  .ab-editor.tn:not(.handy) .ab-bib-liste .ab-var-el::before{top:calc(50% - 2px)}
+  .ab-editor.tn:not(.handy) .ab-lph{width:18px;height:18px;font-size:11px}
+  .ab-editor.tn:not(.handy) .ab-lph::before{inset:-12px}
+  /* Einstellungen */
+  .ab-editor.tn .ab-eig .ab-seg button{min-height:40px}
+  .ab-editor.tn .ab-eig-inhalt .ab-f.reihe>.ab-seg[data-stufe]>button{min-width:42px}
+  .ab-editor.tn .ab-eig .ab-katwahl{height:44px}
+  .ab-editor.tn .ab-eig .ab-schalter{min-height:40px}
+  .ab-editor.tn .ab-eig .ab-abschn .ab-f.ab-schalter{margin-bottom:0}
+  .ab-editor.tn .ab-eig .ab-schieber{min-height:42px}
+  .ab-editor.tn .ab-eig .ab-slw input[type=number]{height:40px}
+  .ab-editor.tn .ab-eig .ab-range{height:40px}
+  .ab-editor.tn .ab-eig .ab-klapp-kopf{min-height:42px}
+  .ab-editor.tn .ab-eig .ab-mehr-knopf{min-height:42px;padding:0}
+  .ab-editor.tn .ab-eig .ab-zahl button{width:40px;height:40px}
+  .ab-editor.tn .ab-eig .ab-abschn.zu h4{margin-bottom:0}
+  .ab-editor.tn .ab-eig-inhalt{overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
+  .ab-editor.tn .ab-bib{overscroll-behavior:contain}
+  /* Leiste am Baustein: neben dem Blatt mittig im freien Streifen, sonst darüber */
+  .ab-editor.tn:not(.handy) .ab-bs-wz button{width:42px;height:40px}
+  .ab-editor.tn:not(.handy) .ab-bs-wz.seitlich{margin-left:7px}
+  .ab-editor.tn:not(.handy) .ab-bs-wz.seitlich button svg{width:19px;height:19px}
+  /* Griffe: schmal gezeichnet, damit der Inhalt lesbar bleibt, aber mit großer Greiffläche nach außen */
+  .ab-editor.tn .ab-rand:not(.ab-reck){width:10px;height:40px}
+  .ab-editor.tn .ab-rand.links{left:-6px}.ab-editor.tn .ab-rand.rechts{right:-6px}
+  .ab-editor.tn .ab-unten,.ab-editor.tn .ab-oben{width:52px;height:10px}
+  .ab-editor.tn .ab-unten{bottom:-6px}.ab-editor.tn .ab-oben{top:-6px}
+  .ab-editor.tn .ab-ecke{width:16px;height:16px;bottom:-8px;border-radius:50%}
+  .ab-editor.tn .ab-ecke.links{left:-8px}.ab-editor.tn .ab-ecke.rechts{right:-8px}
+  .ab-editor.tn :is(.ab-rand,.ab-unten,.ab-oben,.ab-ecke)::before{content:"";position:absolute}
+  .ab-editor.tn .ab-rand.ab-reck::before{inset:-15px}
+  .ab-editor.tn .ab-griff{width:18px;height:18px;right:-9px;bottom:-9px;border-radius:50%;touch-action:none}
+  .ab-editor.tn .ab-griff::before{content:"";position:absolute;inset:-13px}
+  .ab-editor.tn .ab-rand.links::before{inset:-6px -10px -6px -22px}
+  .ab-editor.tn .ab-rand.rechts::before{inset:-6px -22px -6px -10px}
+  .ab-editor.tn .ab-unten::before{inset:-8px -8px -24px}
+  .ab-editor.tn .ab-oben::before{inset:-24px -8px -8px}
+  .ab-editor.tn .ab-ecke::before{inset:-6px -6px -22px -22px}
+  .ab-editor.tn .ab-ecke.rechts::before{inset:-6px -22px -22px -6px}
+  /* Format und „Seite löschen“: quer neben dem Blatt, hochkant oben im Blatt (daneben wäre es abgeschnitten) */
+  .ab-editor.tn:not(.handy) .ab-seite .ab-fmt{width:42px;height:42px}
+  .ab-editor.tn:not(.handy) .ab-seite .ab-fmt.ab-seite-weg{top:46px}
+  .ab-editor.tn.schmal:not(.handy) .ab-seite .ab-fmt{right:2px;top:2px;width:40px;height:40px}
+  .ab-editor.tn.schmal:not(.handy) .ab-seite .ab-fmt.ab-seite-weg{right:42px;top:2px}
+  .ab-editor.tn.schmal:not(.handy) .ab-mitte{padding-left:16px;padding-right:16px}
+  /* Seiten und echte Größe */
+  .ab-editor.tn:not(.handy) .ab-zoom{height:42px}
+  .ab-editor.tn:not(.handy) .ab-zoom .ab-z-echt{height:42px;padding:0 12px;border-radius:10px;font-size:13px}
+  .ab-editor.tn:not(.handy) .ab-zoom .ab-z-echt svg{width:18px;height:18px}
+  .ab-editor.tn:not(.handy) .ab-seitenliste button{width:34px;height:42px;font-size:13px;border-radius:6px}
+  .ab-editor.tn:not(.handy) .ab-seitenliste button.quer{width:42px;height:34px;align-self:center}
+  /* Text direkt auf dem Blatt: so groß wie gedruckt, aber nie unter 16 px (sonst zoomt das iPad) */
+  .ab-rahmen .ab-ce.ab-inline-ce{font-size:max(16px,var(--fs,16px))!important}
+  .ab-elinline span{font-size:max(16px,1em)}
+  .ab-inline-leiste button{width:42px;height:40px}
+  /* Fenster: Auswahlen und Regler in Fingergröße */
+  .ab-pop .ab-seg button{min-height:40px;min-width:40px}
+  .ab-pop .ab-seg{flex-wrap:wrap}
+  .ab-klassepop .ab-felder{width:310px}
+  .ab-bandpop .ab-f.ab-schalter{margin-bottom:2px}
+  .ab-pop .ab-katwahl,.ab-pop .ab-farbfeld{height:44px;padding-top:0;padding-bottom:0;align-items:center}
+  .ab-pop .ab-schalter{min-height:40px}
+  .ab-pop .ab-schieber{min-height:42px}
+  .ab-pop .ab-range,.ab-pop .ab-slw input[type=number]{height:40px}
+  .ab-pop .ab-exp-art button{min-height:40px}
+  .ab-pop{overscroll-behavior:contain}
+  /* Menü am Baustein: Schrift und Farben in zwei Reihen, keine Tastenkürzel */
+  .ab-pop .ab-km-leiste{flex-wrap:wrap;gap:4px 3px}
+  .ab-pop .ab-km-leiste button.fk{width:42px;height:42px;font-size:17px}
+  .ab-pop .ab-km-farbe,.ab-pop .ab-km-farbe-mehr{width:36px;height:36px;margin:0;box-shadow:inset 0 0 0 4px #fff}
+  .ab-pop .ab-km-trenn{flex-basis:100%;height:0;margin:0}
+  .ab-pop:has(.ab-km-leiste){max-height:calc(100dvh - 16px);overflow:hidden auto}
+  .ab-km-liste button{min-height:42px}
+  .ab-km-liste button kbd{display:none}
+  /* Baustein-Browser */
+  .ab-bro-nav button{min-height:42px}
+  .ab-bro-chips{gap:7px}
+  .ab-bro-chips button{min-height:40px;padding:0 14px;font-size:13px}
+}
