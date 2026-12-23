@@ -29384,5 +29384,279 @@
       "org": "Internet-ABC e. V.",
       "url": "https://www.internet-abc.de/fileadmin/user_upload/categories/for_kids/20250818-Lernmodul-Handbuch-E-Book.pdf"
     }
+  },
+  {
+    "id": "wag14",
+    "kurz": "Wagener (2014)",
+    "titel": "Kreatives Schreiben im Religionsunterricht der Grundschule am Beispiel der Davidsgeschichte",
+    "autoren": "Wagener, E.",
+    "verlag": "kassel university press",
+    "jahr": "2014",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 215,
+    "versatz": 2,
+    "drive": "",
+    "pdf": "https://www.pedocs.de/volltexte/2024/30654/pdf/Wagener_2014_Kreatives_Schreiben.pdf",
+    "apa": {
+      "org": "kassel university press",
+      "url": "https://www.pedocs.de/volltexte/2024/30654/pdf/Wagener_2014_Kreatives_Schreiben.pdf"
+    },
+    "web": true
+  },
+  {
+    "id": "iqshld",
+    "kurz": "IQSH: Leitfaden Deutsch (2018)",
+    "titel": "Leitfaden zu den Fachanforderungen Deutsch Primarstufe/Grundschule",
+    "autoren": "",
+    "verlag": "Ministerium für Bildung, Wissenschaft und Kultur des Landes Schleswig-Holstein",
+    "jahr": "2018",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 169,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://fachportal.lernnetz.de/files/Fachanforderungen%20und%20Leitf%C3%A4den/Grundschule_Primarstufe/Leitf%C3%A4den%20barrierearm/Leitfaden_Deutsch_GS_barrierearm.pdf",
+    "apa": {
+      "org": "Ministerium für Bildung, Wissenschaft und Kultur des Landes Schleswig-Holstein",
+      "url": "https://fachportal.lernnetz.de/files/Fachanforderungen%20und%20Leitf%C3%A4den/Grundschule_Primarstufe/Leitf%C3%A4den%20barrierearm/Leitfaden_Deutsch_GS_barrierearm.pdf"
+    },
+    "web": true
+  },
+  {
+    "id": "bzgred",
+    "kurz": "BIÖG: Lass uns drüber reden (2025)",
+    "titel": "Lass uns drüber reden. Ein Ratgeber für Eltern zur kindlichen Sexualentwicklung im Grundschulalter",
+    "autoren": "",
+    "verlag": "Bundesinstitut für Öffentliche Gesundheit (BIÖG)",
+    "jahr": "2025",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 35,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://shop.bioeg.de/pdf/13660300.pdf",
+    "apa": {
+      "org": "Bundesinstitut für Öffentliche Gesundheit (BIÖG)",
+      "url": "https://shop.bioeg.de/pdf/13660300.pdf"
+    },
+    "web": true
+  },
+  {
+    "id": "strk25",
+    "kurz": "Struck & Warburg (2025)",
+    "titel": "Sexuelle Bildung in der Grundschule und der universitären Lehrer*innenausbildung",
+    "autoren": "Struck, C. & Warburg, S. (Hrsg.)",
+    "verlag": "Verlag Barbara Budrich",
+    "jahr": "2025",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 213,
+    "versatz": 2,
+    "drive": "",
+    "pdf": "https://www.pedocs.de/volltexte/2025/33619/pdf/Struck_Warburg_2025_Sexuelle_Bildung.pdf",
+    "apa": {
+      "org": "Verlag Barbara Budrich",
+      "url": "https://www.pedocs.de/volltexte/2025/33619/pdf/Struck_Warburg_2025_Sexuelle_Bildung.pdf"
+    },
+    "web": true
+  },
+  {
+    "id": "lwfpap",
+    "kurz": "Zollner-Croll (2012)",
+    "titel": "Papier ist nicht gleich Papier (LWF aktuell 89, 7–9)",
+    "autoren": "Zollner-Croll, H.",
+    "verlag": "Bayerische Landesanstalt für Wald und Forstwirtschaft",
+    "jahr": "2012",
+    "isbn": "",
+    "fach": "werken",
+    "seiten": 3,
+    "versatz": -6,
+    "drive": "",
+    "pdf": "https://www.lwf.bayern.de/mam/cms04/biodiversitaet/dateien/a89_papier_ist_nicht_gleich_papier.pdf",
+    "apa": {
+      "org": "Bayerische Landesanstalt für Wald und Forstwirtschaft",
+      "url": "https://www.lwf.bayern.de/mam/cms04/biodiversitaet/dateien/a89_papier_ist_nicht_gleich_papier.pdf"
+    },
+    "web": true
+  },
+  {
+    "id": "pwwolle",
+    "kurz": "Planet Wissen: Wolle",
+    "titel": "Wolle",
+    "autoren": "Wagner, S.",
+    "verlag": "Planet Wissen",
+    "jahr": "2020",
+    "isbn": "",
+    "fach": "werken",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.planet-wissen.de/technik/werkstoffe/wolle/index.html",
+    "apa": {
+      "org": "Planet Wissen",
+      "url": "https://www.planet-wissen.de/technik/werkstoffe/wolle/index.html"
+    },
+    "web": true
+  },
+  {
+    "id": "bpbkom",
+    "kurz": "bpb: Kompromiss",
+    "titel": "Kompromiss (Das junge Politik-Lexikon)",
+    "autoren": "",
+    "verlag": "Bundeszentrale für politische Bildung",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320659/kompromiss/",
+    "apa": {
+      "org": "Bundeszentrale für politische Bildung",
+      "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320659/kompromiss/",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "bpbkon",
+    "kurz": "bpb: Konsens",
+    "titel": "Konsens (Das junge Politik-Lexikon)",
+    "autoren": "",
+    "verlag": "Bundeszentrale für politische Bildung",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320665/konsens/",
+    "apa": {
+      "org": "Bundeszentrale für politische Bildung",
+      "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320665/konsens/",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "bpbdem",
+    "kurz": "bpb: Demokratie",
+    "titel": "Demokratie (Das junge Politik-Lexikon)",
+    "autoren": "",
+    "verlag": "Bundeszentrale für politische Bildung",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320071/demokratie/",
+    "apa": {
+      "org": "Bundeszentrale für politische Bildung",
+      "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320071/demokratie/",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "bpbwa",
+    "kurz": "bpb: Wahlen",
+    "titel": "Wahlen (Das junge Politik-Lexikon)",
+    "autoren": "",
+    "verlag": "Bundeszentrale für politische Bildung",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/321369/wahlen/",
+    "apa": {
+      "org": "Bundeszentrale für politische Bildung",
+      "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/321369/wahlen/",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "bpbmehr",
+    "kurz": "bpb: Mehrheit",
+    "titel": "Mehrheit (Das junge Politik-Lexikon)",
+    "autoren": "",
+    "verlag": "Bundeszentrale für politische Bildung",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320776/mehrheit/",
+    "apa": {
+      "org": "Bundeszentrale für politische Bildung",
+      "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320776/mehrheit/",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "bpbparl",
+    "kurz": "bpb: Parlament",
+    "titel": "Parlament (Das junge Politik-Lexikon)",
+    "autoren": "",
+    "verlag": "Bundeszentrale für politische Bildung",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320904/parlament/",
+    "apa": {
+      "org": "Bundeszentrale für politische Bildung",
+      "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320904/parlament/",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "bpbbm",
+    "kurz": "bpb: Bürgermeister/in",
+    "titel": "Bürgermeister/in (Das junge Politik-Lexikon)",
+    "autoren": "",
+    "verlag": "Bundeszentrale für politische Bildung",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320025/buergermeister-in/",
+    "apa": {
+      "org": "Bundeszentrale für politische Bildung",
+      "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320025/buergermeister-in/",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "bpblr",
+    "kurz": "bpb: Landesregierung",
+    "titel": "Landesregierung (Das junge Politik-Lexikon)",
+    "autoren": "",
+    "verlag": "Bundeszentrale für politische Bildung",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320706/landesregierung/",
+    "apa": {
+      "org": "Bundeszentrale für politische Bildung",
+      "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320706/landesregierung/",
+      "ohneJahr": true
+    },
+    "web": true
   }
 ]
