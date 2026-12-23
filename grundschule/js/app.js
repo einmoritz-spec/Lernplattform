@@ -38,7 +38,8 @@ const ABSCHNITT_NAME = { sachinfo: "Sachinfo", steckbriefe: "Steckbriefe", lexik
 const THEMA_REITER = [
   ["sachanalyse", "Sachanalyse", ["sachinfo", "steckbriefe", "lexikon", "fehler", "wortschatz", "bilder"]],
   ["unterricht", "Unterricht", ["werkzeug", "ideen", "versuche", "exkursion", "rezepte", "spiele", "differenzierung"]],
-  ["material", "Aufgaben & Material", ["aufgaben", "zeitschriften", "medien"]],
+  ["hefte", "Zeitschriften", ["zeitschriften"]],
+  ["material", "Aufgaben & Material", ["aufgaben", "medien"]],
   ["einordnung", "Einordnung", ["lehrplan", "perspektivrahmen", "bildungsstandards", "ziele", "quellen"]]];
 const reiterVon = key => (THEMA_REITER.find(r => r[2].includes(key)) || THEMA_REITER[0])[0];
 
@@ -364,13 +365,25 @@ async function zeigeThema(fach, id) {
   const bvListe = []; { const g = new Set(); for (const b of t.bilder || []) if (b.src && !g.has(b.src)) { g.add(b.src); bvListe.push({ gross: b.src, klein: kleinBild(b.src), t: (b.titel || "").trim() }); } }
   const bvOben = bvListe.length >= 5;
   const teile = [];
+  /* Heftbeiträge stehen nur im Reiter „Zeitschriften“; Ideen im Text, die einen davon beschreiben, kommen dort dazu */
+  const heftListe = Z.zsThema[id] || [], heftIdeen = new Map(), nIdeen = heftListe.filter(a => a.art === "Unterrichtsidee").length;
+  const ideenVerweis = nIdeen ? `<button class="th-verweis" data-heftideen>${nIdeen === 1 ? "Eine Unterrichtsidee" : nIdeen + " Unterrichtsideen"} aus Zeitschriften${ICON.rechts}</button>` : "";
   for (const key of ABSCHNITT_REIHE) {
     if (key === "bilder" && bvOben) { teile.push({ key, html: '<div class="bv-slot"></div>' }); continue; }
     if (key === "aufgaben") teile.push({ key, html: `<div class="vorschlaege" id="vorschlaege"><div class="vs-raster">${'<div class="vk leer"></div>'.repeat(4)}</div></div>` });
     else if (key === "werkzeug" && t.werkzeuge.length) teile.push({ key, html: `<div id="werkzeuge"></div>` });
     else if (key === "wortschatz" && t.wortschatz.length)
       teile.push({ key, html: `<div class="wb-slot"></div>` });
-    else if (key === "zeitschriften" && (Z.zsThema[id] || []).length) teile.push({ key, html: zsKarten(Z.zsThema[id], id) });
+    else if (key === "zeitschriften" && heftListe.length) teile.push({ key, html: `<div id="themaHefte"></div>` });
+    else if (key === "ideen" && heftListe.length) {
+      const da = abschnitte.filter(a => a.key === key).map(a => {
+        const { rest, ideen } = ThemaHefte.trennen(a.html, heftListe);
+        ideen.forEach((l, k) => heftIdeen.set(k, [...(heftIdeen.get(k) || []), ...l]));
+        return { key, land: a.land, html: rest && `<div class="text">${kleinBilder(rest, "steck-klein")}</div>` };
+      }).filter(a => a.html);
+      if (ideenVerweis) da.length ? da[0].html = ideenVerweis + da[0].html : da.push({ key, html: ideenVerweis });
+      teile.push(...da);
+    }
     else if (key === "lehrplan" && lpRefs.length) teile.push({ key, html: `<div class="lp-laender">${LAND_REIHE.filter(l => lpRefs.some(r => r.land === l)).map(l => `
         <div class="lp-land"><div class="lp-land-k"><b>${LAENDER[l][1]}</b>${LAENDER[l][0]}</div>${lpRefs.filter(r => r.land === l).map(r => `
         <a class="lp-ref" href="#/lehrplan/${r.key}/${r.land}/${r.k.id}">${r.plan.fassung ? `<span class="lk">${esc(r.plan.fassung)}</span>` : ""}
@@ -399,7 +412,7 @@ async function zeigeThema(fach, id) {
         <button data-tip="An die Tafel (t)" id="tafelKnopf"><svg viewBox="0 0 24 24"><rect x="3" y="3.5" width="18" height="12" rx="1.5"/><path d="M7.5 21l2.5-5.5M16.5 21L14 15.5M10 7.5l4 2-4 2z"/></svg></button>
         <button data-tip="${gemerkt ? "Gemerkt" : "Merken"}" id="merkKnopf" class="${gemerkt ? "an" : ""}">${ICON.merk}</button>
       </div>
-      ${reiter.length > 1 ? `<nav class="th-reiter" id="themaReiter">${reiter.map(r => `<a href="#" data-g="${r[0]}">${esc(r[1]).replace(/^(.+ &amp; )/, '<span class="rl">$1</span>')}</a>`).join("")}</nav>` : ""}
+      ${reiter.length > 1 ? `<nav class="th-reiter" id="themaReiter">${reiter.map(r => `<a href="#" data-g="${r[0]}">${r[0] === "hefte" ? `<span class="r-lang">${r[1]}</span><span class="r-kurz">Hefte</span><small>${heftListe.length}</small>` : esc(r[1]).replace(/^(.+ &amp; )/, '<span class="rl">$1</span>')}</a>`).join("")}</nav>` : ""}
     </div>
     <div class="mit-leiste thema-seite ${Z.leisteZu ? "zu" : ""}" id="mitLeiste">
       <nav class="seitenleiste" id="leiste"></nav>
@@ -416,6 +429,12 @@ async function zeigeThema(fach, id) {
     for (const w of t.werkzeuge) Werkzeuge.zeige(w, box);
   }
   vorschlaegeZeigen(t, key);
+  if ($("#themaHefte")) {
+    const zeigen = () => ThemaHefte.zeige($("#themaHefte"), { thema: id, liste: heftListe, ideen: heftIdeen, klassenwahl: Z.klassen, chips: a => zsThemenChips(a, id),
+      neu: () => { if ($("#themaReiter a.aktiv")?.dataset.g === "hefte") themaLeiste(); } });
+    zeigen();
+    $$("[data-heftideen]").forEach(b => b.onclick = () => { ThemaHefte.rubrik(id, "Unterrichtsidee"); zeigen(); themaReiter("hefte", true); });
+  }
   if ($("#quKopie")) $("#quKopie").onclick = () => apaKopieren(qListe, $("#quKopie"), $(".apa-inline"));
   $("#tafelKnopf").onclick = () => window.Tafel?.insTafeltool({ ...t, fach, id });
   $("#merkKnopf").onclick = e => {
@@ -494,13 +513,18 @@ function themaReiter(g, scrollen) {
   alle.forEach(s => s.hidden = !zeigen(s));
   if (nav) $$("a", nav).forEach(a => a.classList.toggle("aktiv", a.dataset.g === g));
   if (r) { const m = location.hash.match(/^#\/thema\/([^/?]+\/[^/?]+)/); if (m) sessionStorage.setItem("gsp.reiter." + decodeURIComponent(m[1]), g); }
-  baueLeiste(alle.filter(zeigen).map(s => ({ id: s.id, name: s.dataset.name })));
+  themaLeiste();
   steckRaster(); $$(".ideen-mauer").forEach(mauerNeu); $$(".si-raster").forEach(siPacken);
-  window.Mobil?.inhaltsleiste?.();
   if (scrollen) {
     const kopfUnten = $("#themaKopf").getBoundingClientRect().bottom, y = scrollY + $("#mitLeiste").getBoundingClientRect().top - kopfUnten;
     if (y < scrollY) scrollTo(0, Math.max(0, y));
   }
+}
+
+/* Seitenleiste aus den sichtbaren Abschnitten */
+function themaLeiste() {
+  baueLeiste($$("#mitLeiste > .inhalt > .abschnitt").filter(s => !s.hidden).map(s => ({ id: s.id, name: s.dataset.name })));
+  window.Mobil?.inhaltsleiste?.();
 }
 
 /* Einheitliche Listen: Unterrichtsideen, Spiele, Medien als Zeilen; Differenzierung als Karten; typische Fehler als Karten */
@@ -1676,12 +1700,13 @@ async function zsZeige(heftId, seite) {
   const a = zsFinde(heftId, seite); if (!a) return;
   const h = a.heft, thema = (location.hash.match(/^#\/thema\/[^/]+\/([^/]+)/) || [])[1];
   const andere = h.artikel.filter(x => x !== a && x.art !== "Eltern" && x.art !== "Knobelei").length;
+  const lesbar = h.pdf || h.drive || await pdfHat("heft", h.id);   // ohne PDF gäbe es nichts zu öffnen
   let v = null;
   if (a.voll) v = Z.voll[`${h.id}/${a.seite}`] ||= await fetch(`daten/volltext/${h.id}/${a.seite}.json`).then(r => r.ok ? r.json() : null).catch(() => null);
   const kopf = `
     <div class="zs-d-kopf" style="--zs:var(--zs-${h.reihe})">
       <a href="#/zeitschriften/${h.id}" class="zs-d-heft">${esc(h.reihenname)} ${esc(h.heftnr || h.nr)} · ${esc(h.jahr)} · <i>${esc(h.titel)}</i></a>
-      <a href="#" class="seite-link" data-zsheft="${h.id}|${a.seite}">${zsSeiten(a)}</a></div>
+      ${lesbar ? `<a href="#" class="seite-link" data-zsheft="${h.id}|${a.seite}">${zsSeiten(a)}</a>` : `<span class="seite-link">${zsSeiten(a)}</span>`}</div>
     <h2>${esc(a.titel)}</h2>
     ${v?.untertitel ? `<p class="zs-d-unter">${esc(v.untertitel)}</p>` : ""}
     <div class="zs-d-meta"><span class="zs-art">${esc(a.art)}</span>${zsKlasse(a) ? `<span>${zsKlasse(a)}</span>` : ""}${a.ki ? `<span class="zs-ki" data-tip="Laut Bildnachweis im Heft sind Abbildungen in diesem Beitrag KI-generiert">KI-Abbildungen</span>` : ""}${(v?.autor || (a.autor !== "-" && a.autor)) ? `<span class="zs-d-autor">${esc(v?.autor || a.autor)}</span>` : ""}</div>`;
@@ -1692,7 +1717,7 @@ async function zsZeige(heftId, seite) {
     <p class="zs-d-text">${a.text}</p>
     ${a.material ? `<div class="zs-d-mat">${ICON.blatt}<span>${esc(a.material)}</span></div>` : ""}
     ${themen}
-    <div class="zs-d-fuss"><button class="knopf" data-zsheft="${h.id}|${a.seite}">${ICON.rechts}Im Heft lesen</button>
+    <div class="zs-d-fuss">${lesbar ? `<button class="knopf" data-zsheft="${h.id}|${a.seite}">${ICON.rechts}Im Heft lesen</button>` : ""}
       ${andere ? `<a class="knopf leise" href="#/zeitschriften/${h.id}">Ganzes Heft · ${andere + 1} Beiträge</a>` : ""}</div>`;
   box.dataset.zs = `${h.id}|${a.seite}`;
   box.style.setProperty("--zs", `var(--zs-${h.reihe})`);
@@ -1732,7 +1757,7 @@ async function zeigeZeitschriften(heftId) {
   const einzige = Z.hefte.filter(x => x.reihe === heftId), h = Z.hefte.find(x => x.id === heftId) || (einzige.length === 1 && !ZSStart.buehne() ? einzige[0] : null);
   const aktReihe = h ? h.reihe : (reihen.includes(heftId) ? heftId : "");
   unterleiste(`<a href="#/zeitschriften" class="ul-l ${!aktReihe ? "aktiv" : ""}">Alle</a>` + reihen.map(r => {
-    const n = Z.hefte.find(x => x.reihe === r).reihenname;
+    const n = Z.hefte.find(x => x.reihe === r).reihenname.replace(/^Die /, "").replace(/^(Fördermagazin) Grundschule$/, "$1");   // kurz, damit die Leiste einzeilig bleibt
     return `<a href="#/zeitschriften/${r}" class="ul-l ${r === aktReihe ? "aktiv" : ""}">${esc(n)}</a>`;
   }).join(""));
   if (!h) {
@@ -2182,7 +2207,7 @@ function ideenKacheln(root = document) {
       const ul = k.querySelectorAll(":scope > ul, :scope > ol");
       if (ul.length !== 1) return false;
       const li = [...ul[0].children];
-      return li.length >= 2 && li.filter(l => l.firstElementChild?.tagName === "STRONG" && (l.firstChild === l.firstElementChild || !l.firstChild.textContent.trim())).length >= li.length * .8;
+      return li.length >= (ideen ? 1 : 2) && li.filter(l => l.firstElementChild?.tagName === "STRONG" && (l.firstChild === l.firstElementChild || !l.firstChild.textContent.trim())).length >= li.length * .8;
     };
     const neu = document.createElement("div"); neu.className = "ideen-bloecke";
     let mauer = null, lose = null; const gruppen = [];

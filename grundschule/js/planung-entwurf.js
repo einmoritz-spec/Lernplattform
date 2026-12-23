@@ -121,6 +121,8 @@
       const beleg = new Map();
       wurzel.querySelectorAll("[data-ziele][data-buch]").forEach(a => { const [id, ref] = a.dataset.buch.split("|"); a.dataset.ziele.split(/\s+/).forEach(z => beleg.set(z, Q.buch(id, ref))); });
       wurzel.querySelectorAll(".quelle, .seite-link, .im-buch, .ohnebeleg, button, sup, .zs-chip, [data-zettel]").forEach(x => x.remove());
+      /* Verweise auf andere Themen („Mehr dazu: Kompass.“) gehören nicht in den Entwurf */
+      wurzel.querySelectorAll("a.thema-link").forEach(a => { const v = a.previousSibling, n = a.nextSibling; if (v?.nodeType !== 3 || !/Mehr dazu:\s*$/.test(v.data)) return; v.data = v.data.replace(/\s*Mehr dazu:\s*$/, ""); if (n?.nodeType === 3) n.data = n.data.replace(/^\s*\./, ""); a.remove(); });
       const laeufe = el => {
         const out = [];
         const geh = (n, o) => {
@@ -175,7 +177,8 @@
 
     /* 2 Sachanalyse: eigene > Sachklärung der Einheit > Sachinformation des Themas (mit Belegen) */
     const sachThema = td ? (td.abschnitte.find(a => a.key === "sachinfo" && (!a.land || C.Z.land === "alle" || a.land === "th"))?.html || "") : "";
-    const sach = p.sachanalyse ? absaetze(p.sachanalyse)
+    const sachWahl = L().sachGewaehlt(p, sachThema); // gewählte Abschnitte aus dem Thema, danach der eigene Text
+    const sach = sachWahl ? [...ausHtml(sachWahl), ...absaetze(p.sachanalyse)] : p.sachanalyse ? absaetze(p.sachanalyse)
       : ei?.felder?.sachklaerung ? absaetze(ei.felder.sachklaerung)
         : sachThema ? ausHtml(sachThema) : [];
     kapitel("Sachanalyse", sach);
@@ -191,7 +194,7 @@
       if (ei.felder?.artikulation) did.push(...absaetze(ei.felder.artikulation));
     }
     /* Lehrplanbezug: Thüringen (aktuelle Fassung), Perspektivrahmen, KMK – nicht Sachsen-Anhalt/Hessen */
-    const refs = (td?.lehrplan || t?.lehrplan || []).map(id => C.Z.knoten[id]).filter(r => r && ((r.land === "th" && !String(r.key).includes("~")) || r.land === "pr" || r.land === "kmk"));
+    const refs = (td?.lehrplan || t?.lehrplan || []).filter(id => L().bezugGilt(p, id)).map(id => C.Z.knoten[id]).filter(r => r && ((r.land === "th" && !String(r.key).includes("~")) || r.land === "pr" || r.land === "kmk"));
     const kompetenzen = (ei?.kompetenzen || []).map(id => C.Z.knoten[id]).filter(Boolean);
     if (refs.length || kompetenzen.length) {
       unter("Lehrplanbezug");
@@ -408,7 +411,8 @@
 
       /* 2 Sachanalyse */
       /* Zwischenüberschriften aus dem Thema fett statt als Überschrift – die Gliederung bleibt die des Seminars */
-      const sachSem = p.sachanalyse || ei?.felder?.sachklaerung ? sach : sachThema ? ausHtml(sachThema, x => abs([run(x, { bold: true })], { keepNext: true, after: 60 })) : [];
+      const fett = x => abs([run(x, { bold: true })], { keepNext: true, after: 60 });
+      const sachSem = sachWahl ? [...ausHtml(sachWahl, fett), ...absaetze(p.sachanalyse)] : p.sachanalyse || ei?.felder?.sachklaerung ? sach : sachThema ? ausHtml(sachThema, fett) : [];
       H1("Sachanalyse"); k.push(...(sachSem.length ? sachSem : [leer()]));
 
       /* 3 Didaktische Reduktion: Bezüge, Bedeutung (Klafki), Einordnung der Stunde in die Unterrichtseinheit */
