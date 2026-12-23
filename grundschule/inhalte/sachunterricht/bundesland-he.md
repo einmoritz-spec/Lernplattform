@@ -20,12 +20,11 @@ schlagworte: Hessen, Wiesbaden, Frankfurt, Kassel, Darmstadt, Main, Rhein, Lahn,
 In **Marburg** nahm 1228 Elisabeth von Thüringen ihren Sitz; das gilt als Geburtsstunde Hessens. [[hesist 70–71]] Weitere Städte sind Fulda [[hesist 16]] und Gießen. [[hesist 64–65]]
 
 ### Landschaften und Flüsse
-- **Mittelgebirge:** Rhön, Taunus, Vogelsberg [[tihe20 1]], dazu Spessart, Odenwald [[hesist 44–45]] und Kellerwald [[hesist 46–47]], Knüll [[khp26 1]] und Westerwald [[ohne Beleg]]
+- **Mittelgebirge:** Rhön, Taunus, Vogelsberg [[tihe20 1]], dazu Spessart, Odenwald [[hesist 44–45]] und Kellerwald [[hesist 46–47]], Knüll [[khp26 1]]
 - **Vogelsberg:** mit 2500 km² das größte zusammenhängende Vulkangebiet Mitteleuropas [[hesist 46–47]]
 - **Wald:** bedeckt 42 % der Landesfläche; mit Rheinland-Pfalz gehört Hessen zu den waldreichsten Ländern [[hesist 46–47]]
 - **Höchster Berg:** Wasserkuppe (950 m) in der Rhön [[tihe20 1]]
 - **Wetterau:** Hier stehen große Obstwiesen mit Apfelbäumen; aus den Äpfeln entstehen Saft und Mus. [[khp26 1]]
-- **Hessisches Ried:** Ebene am Rhein [[ohne Beleg]]
 - **Flüsse:** Rhein, Main, Weser, Neckar, Fulda, Werra, Lahn, Eder, Diemel, Schwalm [[tihe20 1]]
 - **Besonderes:** Edersee [[tihe20 1]], Rheingau und Bergstraße mit Weinbau [[hesist 44–45]]
 
@@ -37,17 +36,11 @@ In **Marburg** nahm 1228 Elisabeth von Thüringen ihren Sitz; das gilt als Gebur
 - **Goethe** wurde 1749 in Frankfurt geboren [[hesist 40–41]]
 - **documenta:** weltweit bedeutende Ausstellung zeitgenössischer Kunst, alle fünf Jahre in Kassel [[hesist 40–41]]
 - **Paulskirche** in Frankfurt: Hier tagte 1848/49 das erste deutsche Parlament. [[hesist 70–71]]
-- **Typisch hessisch:** Apfelwein, Grüne Soße, Handkäs mit Musik [[ohne Beleg]]
 
 ### Wappen und Politik
 Hessen hat **21 Landkreise** und **6 kreisfreie Städte** [[khp26 1]]: Frankfurt, Wiesbaden, Kassel, Darmstadt, Offenbach und seit 2026 Hanau. Eine Wahlperiode des **Landtags** in Wiesbaden dauert fünf Jahre (zurzeit 2024–2029). [[hlt24 1]]
 
 Wappen: ein silbern-rot gestreifter **Löwe** mit goldenen Krallen auf blauem Grund. [[hehoh 1]]
-
-### Hessen im Vergleich [[ohne Beleg]]
-Kinder vergleichen Hessen mit ihrem Heimatort, Thüringen und Sachsen-Anhalt: Größe, Hauptstadt, Landschaft.
-
-> Eigene Gemeinde und Landkreis zuerst – dann Schritt für Schritt das ganze Land.
 
 ## Typische Fehler
 - Die größte Stadt wird für die Hauptstadt gehalten. Am größten ist Frankfurt, Landeshauptstadt ist Wiesbaden. [[hlt24 1]]

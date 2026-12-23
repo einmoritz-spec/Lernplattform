@@ -5,11 +5,11 @@ klassen: 1, 2, 3, 4
 kurz: Laub- und Nadelbäume erkennen, Blätter und Früchte sammeln, Bäume im Jahreslauf.
 lehrplan: lsa-s12-tiere, he-s-natur, th26-s-3, th15-s-5, pr-nawi-tb4, pr-nawi-tb5, pr-ls-nawi12
 bild: sachunterricht/baum.svg
-buch: wf 12–43, 31, 80–81, 8 | wb 7–9, 12–13, 17–27, 30–39, 46–51, 62–67, 74–81, 7–78 | wfe 8–44 | tiw 12–15 | mat wbp:1, wbp:2, wbp:3, wbp:4, wbp:5, wbp:6 | bwi22 6 | thbwipm 1 | schrenk18 89, 94, 96
+buch: wf 12–43, 31, 80–81, 8 | wb 7–9, 12–13, 17–27, 30–39, 46–51, 62–67, 74–81, 7–78 | wfe 8–44 | tiw 12–15 | mat wbp:1, wbp:2, wbp:3, wbp:4, wbp:5, wbp:6 | bwi22 6 | thbwipm 1 | schrenk18 89, 94, 96 | sdwkast 1
 schlagworte: Laubbaum, Nadelbaum, Strauch, Eiche, Buche, Ahorn, Linde, Kastanie, Fichte, Kiefer, Tanne, Lärche, Blätter, Früchte, Jahreslauf, Herbarium, Baumbestimmung
 ---
 ## Sachinfo
-Ein **Baum** hat einen **Stamm**, der sich oben zur **Krone** verzweigt. Ein **Strauch** hat mehrere gleich starke Triebe direkt am Boden. [[ohne Beleg]] Haselnuss und Holunder gehören zur Strauchschicht des Waldes. [[wf 8]]
+Haselnuss und Holunder gehören zur Strauchschicht des Waldes. [[wf 8]]
 
 ### Laub- und Nadelbäume
 - **Laubbäume** haben Blätter, die sie meist im Herbst abwerfen [[wb 12]]: Eiche, Buche, Ahorn, Linde, Birke, Rosskastanie.
@@ -32,9 +32,7 @@ Zur Bestimmung nutzt man **Blätter, Früchte, Rinde, Knospen und Wuchsform**:
 - **Schwarzerle:** Blätter ohne Spitze [[wf 26]]
 - **Fichte oder Tanne:** Fichtenzapfen hängen, Tannenzapfen stehen [[wf 29]]
 - **Kiefer:** Nadeln paarweise am Zweig [[wf 35]]
-- **Rosskastanie:** gefingerte Blätter [[ohne Beleg]]
-
-Ein **Bestimmungsschlüssel** führt über Ja-Nein-Fragen zum Ergebnis: Hat der Baum Blätter oder Nadeln? Sind die Blätter gelappt, gefingert, gefiedert oder ganzrandig? [[ohne Beleg]]
+- **Rosskastanie:** gefingerte Blätter mit fünf bis sieben Blättchen [[sdwkast 1]]
 
 ### Heimische Bäume im Porträt [[wb 17–18, 51]]
 - **Stieleiche:** gebuchtete Blätter, Eicheln, rissige Rinde; wird bis zu 800 Jahre alt, einzelne Bäume über 1.000 Jahre [[wf 24–25]]; Lebensraum für über 1.000 Tier- und Pflanzenarten [[wf 24–25]].

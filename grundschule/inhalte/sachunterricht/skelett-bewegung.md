@@ -14,14 +14,10 @@ Das **Skelett** eines Erwachsenen besteht aus **etwa 210 Knochen**; es trägt de
 
 Die Wirbelsäule **stützt** den Körper und **schützt** das Rückenmark. [[bzgahalt 5]] Für die **Bewegung** sorgen Muskeln, die am Skelett befestigt sind. [[gvmus 1]] Im roten Knochenmark werden **Blutzellen** gebildet. [[iqkn 1]]
 
-Auch andere Organe sind geschützt: das Gehirn durch den Schädel, Herz und Lunge durch die Rippen. [[ohne Beleg]]
-
 ### Wichtige Teile
 Die **Wirbelsäule** hält den Körper aufrecht und verbindet Kopf, Brustkorb, Becken, Schultern, Arme und Beine. [[iqws 1]] Jede **Hand** hat 27 Knochen, davon 8 Handwurzelknochen [[iqha 1]], jeder **Fuß** 26, davon 7 Fußwurzelknochen. [[iqfu 1]]
 
 Der **Oberschenkelknochen** ist der größte Knochen des Körpers. [[gvske 1]] Die Wirbelsäule hat 7 Halswirbel, 12 Brustwirbel und 5 Lendenwirbel, dazu Kreuz- und Steißbein. Zwischen den Wirbeln liegen **Bandscheiben**; sie wirken wie Stoßdämpfer und machen sie beweglich. [[bzgahalt 5, 7]]
-
-Von der Seite gesehen ist die Wirbelsäule doppelt S-förmig. [[ohne Beleg]]
 
 ### Gelenke
 Gelenke sind bewegliche Verbindungen zwischen Knochen:
@@ -45,7 +41,7 @@ Nur durch Übung bleiben Muskeln stark; schon wenige Übungen am Tag helfen. [[b
 - **Dehnen:** langsam und ohne Wippen. [[bzgahalt 4]]
 - **Haltungsschäden** entstehen z. B. durch langes Sitzen mit vorgebeugtem Körper oder einseitige Belastung. [[bzgahalt 3]]
 
-Außerdem wichtig: sich jeden Tag bewegen und langes Sitzen unterbrechen [[bzgahalt 17]], beim Sport aufwärmen, Helm und Knieschoner tragen. [[ohne Beleg]]
+Außerdem wichtig: sich jeden Tag bewegen und langes Sitzen unterbrechen [[bzgahalt 17]]
 
 Das **Calcium** in Milch und Käse sorgt für stabile Knochen und Zähne. [[lef 43, 45]]
 

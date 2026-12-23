@@ -13,10 +13,8 @@ schlagworte: Fördertechnik, Fördermittel, Kran, Turmdrehkran, Ausleger, Gegeng
 ### Fördermittel
 **Fördermittel** heben, senken und schwenken Lasten oder transportieren Personen und Güter in einem begrenzten Bereich. [[lpwe10 22]] Modelle sind z. B. Seilwinde, Bauaufzug, Kran und Seilbahn. [[lpwe10 23]]
 
-Kinder kennen auch Aufzug, Förderband, Rolltreppe und Gabelstapler. [[ohne Beleg]]
-
 ### Rolle und Seil
-Eine **Rolle** ist ein Rad mit einer Rille, in der ein Seil läuft. Eine **feste Rolle** (Umlenkrolle) **ändert die Richtung der Kraft**. [[lpwe10 22]] Man zieht nach unten, die Last geht nach oben – das ist bequemer, die Kraft bleibt aber gleich groß. Kombiniert man feste und **lose** Rollen zu einem **Flaschenzug**, braucht man weniger Kraft – bei einer losen und einer festen Rolle nur die Hälfte [[leisr 1]] –, muss aber mehr Seil ziehen. [[leigr 1]] Damit das Seil nicht herausspringt, muss es **in der Rille** geführt und **gespannt** sein. [[ohne Beleg]]
+Eine **Rolle** ist ein Rad mit einer Rille, in der ein Seil läuft. Eine **feste Rolle** (Umlenkrolle) **ändert die Richtung der Kraft**. [[lpwe10 22]] Man zieht nach unten, die Last geht nach oben – das ist bequemer, die Kraft bleibt aber gleich groß. Kombiniert man feste und **lose** Rollen zu einem **Flaschenzug**, braucht man weniger Kraft – bei einer losen und einer festen Rolle nur die Hälfte [[leisr 1]] –, muss aber mehr Seil ziehen. [[leigr 1]]
 
 ### Seilwinde
 Dreht man die **Kurbel**, wickelt sich das Seil auf eine Rolle, die **Trommel**, und hebt die Last. [[leiwinde 1]] Kurbel und Trommel bilden ein **Wellrad** und wirken wie ein Hebel: Je **länger** die Kurbel, desto **weniger Kraft** braucht man. [[leiwell 1]]
@@ -24,7 +22,7 @@ Dreht man die **Kurbel**, wickelt sich das Seil auf eine Rolle, die **Trommel**,
 ### Sperrvorrichtung
 Lässt man die Kurbel los, würde die Last wieder herunterfallen. Eine **Sperrvorrichtung** sichert die Last. [[lpwe10 23]]
 
-Ein **Sperrrad** (Zahnrad mit schrägen Zähnen) sitzt auf der Trommelachse, eine **Sperrklinke** greift in die Zähne. In Hubrichtung rutscht sie über die Zähne („Klack-Klack“), in Gegenrichtung greift sie ein und verhindert, dass sich das Rad weiterdreht. [[wdsperr 1]] Zum Absenken wird die Klinke angehoben und die Kurbel festgehalten. [[ohne Beleg]]
+Ein **Sperrrad** (Zahnrad mit schrägen Zähnen) sitzt auf der Trommelachse, eine **Sperrklinke** greift in die Zähne. In Hubrichtung rutscht sie über die Zähne („Klack-Klack“), in Gegenrichtung greift sie ein und verhindert, dass sich das Rad weiterdreht. [[wdsperr 1]]
 
 ### Der Kran
 Ein **Turmdrehkran** hebt frei hängende Lasten und bewegt sie in eine oder mehrere Richtungen. Typisch sind der fast senkrechte **Turm** und der **Ausleger**. [[dguvtk 1]] Am Ausleger fährt die **Laufkatze** mit dem Hubseil. [[bgkatz 1]] Weitere Teile sind Drehkranz, Ballast, Hubwerk und Winden. [[dguvpr 1]]
