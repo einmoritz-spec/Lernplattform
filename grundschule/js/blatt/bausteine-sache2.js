@@ -815,7 +815,7 @@ const PFLANZE = (w, h) => {
   s += `<path d="M${p(50)} ${p(52)}C${p(38)} ${p(40)} ${p(22)} ${p(40)} ${p(12)} ${p(48)}C${p(22)} ${p(62)} ${p(38)} ${p(62)} ${p(50)} ${p(52)}z" fill="${lb}" stroke="${gr}" stroke-width="${p(.9)}"/>`;
   for (let i = 0; i < 6; i++) { const a = i * Math.PI / 3; s += `<circle cx="${p(50 + 9 * Math.cos(a))}" cy="${p(26 + 9 * Math.sin(a))}" r="${p(6.5)}" fill="#f7b6c8" stroke="#c9577a" stroke-width="${p(.7)}"/>`; }
   s += `<circle cx="${p(50)}" cy="${p(26)}" r="${p(6)}" fill="#ffd23f" stroke="#b58900" stroke-width="${p(.7)}"/>`;
-  [["M50 80V112"], ["M50 88Q38 98 28 112"], ["M50 88Q62 98 72 112"], ["M50 98Q44 106 40 120"], ["M50 98Q58 106 62 120"]].forEach(([dd]) => { s += `<path d="${dd.replace(/([\d.]+) ([\d.]+)|([\d.]+)/g, (m, a, b) => b !== undefined ? `${p(+a)} ${p(+b)}` : m)}" stroke="#a0693a" stroke-width="${p(1.3)}" fill="none" stroke-linecap="round"/>`; });
+  [["M50 80V112"], ["M50 88Q38 98 28 112"], ["M50 88Q62 98 72 112"], ["M50 98Q44 106 40 120"], ["M50 98Q58 106 62 120"]].forEach(([dd]) => { s += `<path d="${dd.replace(/([\d.]+) ([\d.]+)|([\d.]+)/g, (m, a, b) => b !== undefined ? `${p(+a)} ${p(+b)}` : p(+m))}" stroke="#a0693a" stroke-width="${p(1.3)}" fill="none" stroke-linecap="round"/>`; });
   return s;
 };
 const PKTE = { pflanze: "Blüte | 50 | 21\nBlatt | 74 | 47\nStängel | 50 | 56\nWurzel | 35 | 86" };

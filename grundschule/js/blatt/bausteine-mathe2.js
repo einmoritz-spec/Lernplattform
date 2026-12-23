@@ -10,7 +10,7 @@ const L = FARBE.loes;
 const zahl = n => { const s = Math.abs(n).toString(); return (n < 0 ? "−" : "") + (s.length > 4 ? s.replace(/\B(?=(\d{3})+(?!\d))/g, " ") : s); };
 const linien = (c, n, w = c.w) => lineatur(c.lin, w, Math.max(1, n));
 const g = (y, inner, x = 0) => `<g transform="translate(${r2(x)} ${r2(y)})">${inner}</g>`;
-const nrKreis = (x, y, n, c) => txt(x - 2.4, y + 1.4, "abcdefghijklmnop"[n - 1] + ")", { fam: AB.bs(), size: c.size * .78, b: true, farbe: "#3b4652" });
+const nrKreis = (x, y, n, c) => txt(x - 2.4, y + 1.4, AB.teilName(n - 1), { fam: AB.bs(), size: c.size * .78, b: true, farbe: "#3b4652" });
 /* Antwortlinie mit optionaler Lösung */
 const antwort = (x, y, w, loes, c) => S.linie(x, y, x + w, y, { d: .3, farbe: "#6f7b87" }) + (c.loes && loes != null ? txt(x + w / 2, y - 1.2, String(loes), { fam: c.fam, size: c.size * .95, farbe: L, anchor: "mitte" }) : "");
 const pfeilKopf = (x, y, ang, farbe, d = .35) => { const s = 1.6, a1 = ang + 2.6, a2 = ang - 2.6; return `<path d="M${r2(x + Math.cos(a1) * s)} ${r2(y + Math.sin(a1) * s)}L${r2(x)} ${r2(y)}L${r2(x + Math.cos(a2) * s)} ${r2(y + Math.sin(a2) * s)}" fill="none" stroke="${farbe}" stroke-width="${d}" stroke-linecap="round" stroke-linejoin="round"/>`; };
@@ -283,7 +283,7 @@ baustein("daten", {
     { t: "wahl", k: "thema", l: "Thema", o: DATEN.map(t => [t.id, t.frage]), gen: true, wenn: d => d.modus !== "umfrage" },
     { t: "zahl", k: "kategorien", l: "Kategorien", min: 2, max: 5, gen: true },
     { t: "wahl", k: "max", l: "Höchstens je Kategorie", o: [["5", "5"], ["10", "10"], ["20", "20"]], gen: true, wenn: d => d.modus !== "umfrage" },
-    { t: "an", k: "fragen", l: "Fragen zum Auswerten", wenn: d => d.modus !== "lesen" }, { t: "wuerfel", wenn: d => d.modus !== "umfrage" }],
+    { t: "an", k: "fragen", l: "Fragen zum Auswerten", wenn: d => d.modus !== "lesen" && d.modus !== "umfrage" }, { t: "wuerfel", wenn: d => d.modus !== "umfrage" }],
   gen(d) { datenGen(d); if (!d.anw || Object.values(DATEN_ANW).includes(d.anw)) d.anw = DATEN_ANW[d.modus] || DATEN_ANW.strichliste; },
   eigen: {
     titel: "Eigene Daten", modusK: "modus", modi: ["strichliste", "diagramm", "lesen"], ohne: ["thema", "kategorien", "max"],

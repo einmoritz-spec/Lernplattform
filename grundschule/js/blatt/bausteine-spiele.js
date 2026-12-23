@@ -190,7 +190,7 @@ baustein("memory", {
         { t: "an", k: "w" + n, l: "Wort unter dem Bild", wenn: d => d["s" + n] !== "wort" }];
     }),
     bilderFeld,
-    { t: "an", k: "artikel", l: "Mit Artikel (der, die, das)" },
+    { t: "an", k: "artikel", l: "Mit Artikel (der, die, das)", wenn: d => [1, 2].some(n => d["s" + n] === "wort" || d["w" + n]) || istMuell(d) },
     { t: "zahl", k: "gr", l: "Kartengröße (ca. mm)", min: 20, max: 60, step: 2 },
     { t: "wuerfel", l: "Neu mischen" },
   ],

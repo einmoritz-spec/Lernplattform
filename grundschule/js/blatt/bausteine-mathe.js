@@ -358,7 +358,7 @@ baustein("schriftlich", {
   f: [{ t: "wahl", k: "aufbau", l: "Aufbau", o: [["zufall", "Gemischt"], ["umkehr", "Umkehrzahlen"]], gen: true, wenn: d => d.op === "+" || d.op === "−" },
     { t: "wahl", k: "op", l: "Rechenart", o: [["+", "Plus"], ["−", "Minus"], ["·", "Mal"], [":", "Geteilt"]], gen: true },
     { t: "wahl", k: "stellen", l: "Zahlen bis", o: [["2", "100"], ["3", "1 000"], ["4", "10 000"], ["5", "100 000"]], gen: true },
-    { t: "wahl", k: "summanden", l: "Summanden", o: [["2", "2"], ["3", "3"]], gen: true, wenn: d => d.op === "+" },
+    { t: "wahl", k: "summanden", l: "Summanden", o: [["2", "2"], ["3", "3"]], gen: true, wenn: d => d.op === "+" && d.aufbau !== "umkehr" },
     { t: "an", k: "zweistellig", l: "Zweistelliger Faktor/Teiler", gen: true, wenn: d => d.op === "·" || d.op === ":" },
     { t: "an", k: "mitRest", l: "Mit Rest", gen: true, wenn: d => d.op === ":" },
     { t: "zahl", k: "n", l: "Anzahl", min: 1, max: 16, gen: true }, { t: "zahl", k: "plusZ", l: "Zusätzliche Kästchenreihen", min: 0, max: 40 }, { t: "wuerfel" }],
@@ -442,7 +442,7 @@ function mauerGen(d) {
     return;
   }
   if (auf === "umordnen") {
-    let basis; do basis = Array.from({ length: st }, () => z(1, Math.max(2, Math.floor(max / 2 ** (st - 1))))); while (new Set(basis).size < st);
+    let basis; do basis = Array.from({ length: st }, () => z(1, Math.max(st, Math.floor(max / 2 ** (st - 1))))); while (new Set(basis).size < st);
     const perms = []; const perm = (a, r = []) => { if (!a.length) { perms.push(r); return; } a.forEach((v, i) => perm([...a.slice(0, i), ...a.slice(i + 1)], [...r, v])); };
     perm(basis);
     d.items = mischen(perms).slice(0, Math.min(d.n || 4, perms.length)).map(u => ({ reihen: mauerAus(u), sicht: u.map((_, i) => `0,${i}`) }));
@@ -644,10 +644,15 @@ baustein("rechendreieck", {
 });
 
 /* ---------- Zahlenhaus ---------- */
+/* n linke Zahlen zu einer Dachzahl: keine Zerlegung doppelt, solange die Dachzahl genug verschiedene hergibt */
+function hausZahlen(dach, n) {
+  if (dach + 1 <= n * 4) { let l = []; while (l.length < n) l = l.concat(mischen([...Array(dach + 1).keys()])); return l.slice(0, n); }
+  const l = new Set(); while (l.size < n) l.add(z(0, dach)); return [...l];
+}
 function hausGen(d) {
   d.items = Array.from({ length: d.n || 3 }, (_, i) => {
     const dach = d.dach > 0 ? d.dach : z(5, 20);
-    const st = d.modus === "geordnet" ? Array.from({ length: Math.min(dach + 1, 13) }, (_, a) => [a, dach - a, 0]) : Array.from({ length: d.stockwerke || 5 }, () => { const a = z(0, dach); return [a, dach - a, Math.random() < .5 ? 0 : 1]; });
+    const st = d.modus === "geordnet" ? Array.from({ length: Math.min(dach + 1, 13) }, (_, a) => [a, dach - a, 0]) : hausZahlen(dach, d.stockwerke || 5).map(a => [a, dach - a, Math.random() < .5 ? 0 : 1]);
     return { dach, st };
   });
 }
@@ -1051,11 +1056,11 @@ baustein("uhr", {
   anw: "Wie spät ist es?",
   f: [{ t: "wahl", k: "modus", l: "Aufgabe", o: [["ablesen", "Ablesen"], ["zeichnen", "Zeiger zeichnen"], ["spanne", "Zeitspanne"]], gen: true },
     { t: "wahl", k: "genau", l: "Genauigkeit", o: [["stunde", "Volle"], ["halb", "Halbe"], ["viertel", "Viertel"], ["5min", "5 Minuten"], ["minute", "Minute"]], gen: true },
-    { t: "wahl", k: "text", l: "Uhrzeit als", o: [["wort", "Worte"], ["digital", "Ziffern"]] },
-    { t: "wahl", k: "sprech", l: "Sprechweise", o: [["", "zwanzig nach"], ["halb", "zehn vor halb"], ["regional", "viertel / dreiviertel"]], std: "", wenn: d => d.text !== "digital" },
+    { t: "wahl", k: "text", l: "Uhrzeit als", o: [["wort", "Worte"], ["digital", "Ziffern"]], wenn: d => d.modus !== "spanne" },
+    { t: "wahl", k: "sprech", l: "Sprechweise", o: [["", "zwanzig nach"], ["halb", "zehn vor halb"], ["regional", "viertel / dreiviertel"]], std: "", wenn: d => d.text !== "digital" && d.modus !== "spanne" },
     { t: "an", k: "satz", l: "Als ganzer Satz („Es ist …“)", standard: true },
     { t: "zahl", k: "groesse", l: "Größe (mm)", min: 20, max: 80, step: 2 },
-    { t: "an", k: "folge", l: "Zeitfolge (gleicher Abstand)", gen: true }, { t: "wahl", k: "abstand", l: "Abstand", o: [["5", "5 min"], ["15", "15 min"], ["30", "30 min"], ["60", "1 h"], ["90", "1½ h"]], gen: true, wenn: d => d.folge },
+    { t: "an", k: "folge", l: "Zeitfolge (gleicher Abstand)", gen: true, wenn: d => d.modus !== "spanne" }, { t: "wahl", k: "abstand", l: "Abstand", o: [["5", "5 min"], ["15", "15 min"], ["30", "30 min"], ["60", "1 h"], ["90", "1½ h"]], gen: true, wenn: d => d.folge && d.modus !== "spanne" },
     { t: "zahl", k: "n", l: "Anzahl", min: 1, max: 16, gen: true }, { t: "wuerfel" }],
   gen: uhrGen,
   eigen: {
@@ -1165,7 +1170,7 @@ function geldGen(d) {
   standards(d, GELD_ANW, GELD_FRAGE, d.modus || "zaehlen");
   const max = (d.max || 10) * 100;
   if (d.modus === "wechsel") {
-    d.items = Array.from({ length: d.n || 4 }, () => { const schein = [500, 1000, 2000, 5000].find(s => s >= Math.min(max, 5000) / 4 && s <= Math.max(500, max)) || 1000; const zahlt = [500, 1000, 2000, 5000].filter(s => s <= Math.max(500, max)); const sc = wahl(zahlt); const preis = Math.round(z(Math.floor(sc * .3), sc - 5) / 5) * 5; void schein; return { preis, schein: sc }; });
+    d.items = Array.from({ length: d.n || 4 }, () => { const schein = [500, 1000, 2000, 5000].find(s => s >= Math.min(max, 5000) / 4 && s <= Math.max(500, max)) || 1000; const zahlt = [500, 1000, 2000, 5000].filter(s => s <= Math.max(500, max)); const sc = wahl(zahlt); const preis = Math.round(z(Math.floor(sc * .3), sc - 5) / 5) * 5; void schein; return { preis: d.cent === false ? Math.max(1, Math.min(sc / 100 - 1, Math.round(preis / 100))) * 100 : preis, schein: sc }; });
     return;
   }
   d.items = Array.from({ length: d.n || 4 }, () => { let v = z(d.max > 20 ? 500 : 30, max); if (!d.cent) v = Math.max(100, Math.round(v / 100) * 100); else v = Math.round(v / 5) * 5; return v; });
@@ -1322,7 +1327,7 @@ baustein("zwanzigerfeld", {
   name: "Zwanzigerfeld", kat: "mathe", such: "zehnerfeld hunderterfeld plättchen mengen anzahl zerlegen verdoppeln", ic: "M3 7h18v10H3zM3 12h18M13 7v10M6 9.5h.01M9 9.5h.01",
   neu: () => ({ anw: FELD_ANW.anzahl, feld: "20", n: 4, modus: "anzahl", zahl: 7, ordnung: "geordnet", fast: false, frage: false, fz: 2 }),
   anw: FELD_ANW.anzahl,
-  f: [{ t: "wahl", k: "feld", l: "Feld", o: [["10", "Zehner"], ["20", "Zwanziger"], ["100", "Hunderter"]], gen: true },
+  f: [{ t: "wahl", k: "feld", l: "Feld", o: [["10", "Zehner"], ["20", "Zwanziger"], ["100", "Hunderter"]], gen: true, wenn: d => d.modus !== "zerlegen" },
     { t: "katwahl", k: "modus", l: "Aufgabe", o: [["Anzahlen", [["anzahl", "Anzahl schreiben"], ["malen", "Plättchen malen"]]], ["Entdecken", [["zerlegen", "Zahl zerlegen (alle Zerlegungen)"], ["verdoppeln", "Verdoppeln und fast verdoppeln"], ["ergaenzen", "Ergänzen bis zur vollen Reihe"]]]], gen: true },
     { t: "zahl", k: "zahl", l: "Zahl zum Zerlegen", min: 2, max: 20, gen: true, wenn: d => d.modus === "zerlegen" },
     { t: "wahl", k: "ordnung", l: "Reihenfolge", o: [["geordnet", "Geordnet"], ["zufall", "Gemischt"]], gen: true, wenn: d => d.modus === "zerlegen" },

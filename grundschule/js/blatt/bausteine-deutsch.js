@@ -399,13 +399,15 @@ function lautbilder(wort) {
 }
 AB.lautbilder = lautbilder;
 const GSB_W = .6, GSB_H = .45;
+const ANLAUT_ANW = ["Lies die Bilder. Schreibe das Wort.", "Welchen Laut hörst du am Anfang?"];
 baustein("anlaut", {
   name: "Anlautbilder", kat: "deutsch", such: "anlaut lautbilder anlauttabelle bilderschrift lesen schreiben", ic: "M3 6h8v6H3zM13 6h8v6h-8zM4 17h16",
   neu: () => ({ anw: "Lies die Bilder. Schreibe das Wort.", woerter: "Mama, Oma, Sofa, Nase, Limo", modus: "woerter", gr: 26 }),
   anw: "Lies die Bilder. Schreibe das Wort.",
-  f: [{ t: "wahl", k: "modus", l: "Aufgabe", o: [["woerter", "Wörter lesen"], ["anlaut", "Anlaut finden"]] },
+  f: [{ t: "wahl", k: "modus", l: "Aufgabe", o: [["woerter", "Wörter lesen"], ["anlaut", "Anlaut finden"]], gen: true },
     { t: "lang", k: "woerter", l: "Wörter", zeilen: 3, wenn: d => d.modus !== "anlaut" }, { t: "lang", k: "laute", l: "Laute (z. B. m, a, sch, au)", zeilen: 2, wenn: d => d.modus === "anlaut" },
     { t: "zahl", k: "gr", l: "Bildgröße (mm)", min: 10, max: 40 }],
+  gen(d) { if (!d.anw || ANLAUT_ANW.includes(d.anw)) d.anw = ANLAUT_ANW[d.modus === "anlaut" ? 1 : 0]; },
   render(d, c) {
     const g = d.gr || 18, bw = g * GSB_W, bh = g * GSB_H, fs = g / PT;
     let svg = ""; const br = [];

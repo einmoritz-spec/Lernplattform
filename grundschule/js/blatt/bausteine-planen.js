@@ -396,7 +396,7 @@ baustein("stationskarte", {
     { t: "zahl", k: "nr", l: "Nummer", min: 1, max: 30, step: 1, wenn: d => d.quelle !== "laufzettel" }, { t: "text", k: "titel", l: "Titel", wenn: d => d.quelle !== "laufzettel" },
     { t: "lang", k: "auftrag", l: "Auftrag", zeilen: 5, wenn: d => d.quelle !== "laufzettel" }, { t: "text", k: "material", l: "Material", wenn: d => d.quelle !== "laufzettel" },
     { t: "wahl", k: "sozial", l: "Sozialform", o: SOZ, wenn: d => d.quelle !== "laufzettel" }, { t: "zahl", k: "zeit", l: "Zeit (Min., 0 = ohne)", min: 0, max: 90, step: 5, wenn: d => d.quelle !== "laufzettel" },
-    { t: "wahl", k: "hoehe", l: "Größe", o: [["halb", "Halbe Seite", "2 Karten je Blatt – nur einmal durchschneiden"], ["ganz", "Ganze Seite"]] }],
+    { t: "wahl", k: "hoehe", l: "Größe", o: [["halb", "Halbe Seite", "2 Karten je Blatt – nur einmal durchschneiden"], ["ganz", "Ganze Seite"]], wenn: d => d.quelle !== "laufzettel" }],
   blatt: () => AB.BOGEN_BLATT(),
   /* Ausschneidebogen auf dem Papierraster: halbe Seite = Blatt einmal halbieren, nicht rundherum schneiden */
   render(d, c) {

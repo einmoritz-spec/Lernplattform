@@ -286,7 +286,7 @@ baustein("koerper", {
       return { h: kh + ks.length * rh, svg, br: [] };
     }
     const items = d.items || [], F = d.modus === "ebenen" ? EBENEN : KOERPER, Lz = lineatur(art, 36, 1), sz = AB.lineaturGroesse(art, c.fam, c.size);
-    const r = zellen(c, items, 38, (k, i, w) => { if (!F[k]) return { svg: "", h: 0 }; const v = items.slice(0, i).filter(x => x === k).length; let svg = S.rect(0, 0, w, 24, { d: .3, rx: 1.5 }) + figurVariante(F[k](w / 2, 12, 20, FARBE.tinte), w / 2, 12, v, F === EBENEN, k); const Lw = lineatur(art, w, 1); svg += g(0, 26, Lw.svg); if (c.loes) svg += txt((Lw.x0 || 0) + 1.5, 26 + (Lw.grund[0] ?? 0), k, { fam: c.fam, size: sz, farbe: L }); return { svg, h: 26 + Lw.h }; });
+    const r = zellen(c, items, 38, (k, i, w) => { if (!F[k]) return { svg: "", h: 0 }; const v = items.slice(0, i).filter(x => x === k).length; let svg = S.rect(0, 0, w, 24, { d: .3, rx: 1.5 }) + figurVariante(F[k](w / 2, 12, 20, FARBE.tinte), w / 2, 12, v, F === EBENEN, k); const Lw = lineatur(art, w, 1); svg += g(0, 26, Lw.svg); if (c.loes) svg += txt((Lw.x0 || 0) + 1.5, 26 + (Lw.grund[0] ?? 0), k, { fam: c.fam, size: Math.min(sz, sz * (w - (Lw.x0 || 0) - 2) / Math.max(1, txtBreite(k, { fam: c.fam, size: sz }))), farbe: L }); return { svg, h: 26 + Lw.h }; });
     let svg = r.svg, h = r.h;
     if (d.wortspeicher !== false) { const ws = satz([{ t: "Wortspeicher: ", b: true }, { t: [...new Set(items)].sort((a, b) => a.localeCompare(b)).join(" · ") }], { w: c.w - 6, size: c.size * .9, fam: c.fam, x0: 3, y0: h + 6.5 }); svg += S.rect(0, h + 4, c.w, ws.h + 5, { fill: "#fff8de", farbe: "#e0a400", d: .35, rx: 2 }) + ws.svg; h += ws.h + 9; }
     return { h, svg, br: [] };
@@ -482,7 +482,7 @@ baustein("vergleichen", {
   neu: () => ({ anw: "Setze <, > oder = ein.", modus: "zeichen", bis: "100", schritt: "10", richtung: "auf", n: 6, items: [] }),
   f: [{ t: "wahl", k: "modus", l: "Aufgabe", o: [["zeichen", "<, > oder ="], ["ordnen", "Der Größe nach ordnen"], ["nachbar", "Vorgänger und Nachfolger"], ["nachbarzehner", "Nachbarzehner / -hunderter"], ["runden", "Runden"]], gen: true },
     { t: "wahl", k: "bis", l: "Zahlenraum", o: [["20", "bis 20"], ["100", "bis 100"], ["1000", "bis 1 000"], ["10000", "bis 10 000"], ["1000000", "bis 1 Million"]], gen: true },
-    { t: "wahl", k: "schritt", l: "Auf …", o: [["10", "Zehner"], ["100", "Hunderter"], ["1000", "Tausender"]], gen: true, wenn: d => ["nachbarzehner", "runden"].includes(d.modus) },
+    { t: "wahl", k: "schritt", l: "Auf …", o: [["10", "Zehner"], ["100", "Hunderter"], ["1000", "Tausender"]], gen: true, wenn: d => ["nachbarzehner", "runden"].includes(d.modus) && +d.bis >= 1000 },
     { t: "wahl", k: "richtung", l: "Reihenfolge", o: [["auf", "kleinste zuerst"], ["ab", "größte zuerst"]], wenn: d => d.modus === "ordnen" }, { t: "zahl", k: "n", l: "Anzahl", min: 1, max: 16, gen: true }, { t: "wuerfel" }],
   eigen: {
     felder: [{ k: "eigVgPaar", l: "Zahlenpaare (je Zeile zwei Zahlen)", z: 5, modi: ["zeichen"], beispiel: "345 354\n78 87\n600 599\n402 402", platzhalter: "z. B. 345 354" },

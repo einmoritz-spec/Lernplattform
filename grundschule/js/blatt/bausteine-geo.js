@@ -442,7 +442,7 @@ baustein("groessen", {
   anw: GR_ANW.einfach,
   f: [{ t: "eigen", k: "bereiche", l: "Größenbereiche", html: d => `<div class="ab-seg mehr raster" style="--sp:3" data-mehrliste="bereiche">${BEREICHE.map(([v, t]) => `<button data-v="${v}" class="${(d.bereiche || []).includes(v) ? "an" : ""}">${t}</button>`).join("")}</div>`, gen: true },
     { t: "wahl", k: "art", l: "Aufgaben", o: [["einfach", "Einfach (3 m = 300 cm)"], ["gemischt", "Zwei Einheiten (3 m 25 cm)"], ["komma", "Kommaschreibweise"], ["bruch", "Brüche (½ kg)"], ["vergleich", "Vergleichen"]], gen: true },
-    { t: "an", k: "gross", l: "Größere Zahlen", gen: true },
+    { t: "an", k: "gross", l: "Größere Zahlen", gen: true, wenn: d => d.art !== "bruch" },
     { t: "zahl", k: "n", l: "Anzahl", min: 2, max: 30, gen: true }, { t: "zahl", k: "sp", l: "Spalten", min: 1, max: 3 }, { t: "wuerfel" }],
   gen: groessenGen,
   loeseAufgabe: loeseGroesse,

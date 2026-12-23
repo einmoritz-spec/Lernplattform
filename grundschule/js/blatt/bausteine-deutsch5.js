@@ -37,16 +37,18 @@ const STOLPER = {
 const ST_ANW = "Ein Wort passt nicht in den Satz. Streiche es durch.";
 function stGen(d) {
   standards(d, { x: ST_ANW }, "x");
-  const pool = d.liste === "eigen" ? zeilen(d.eigen) : STOLPER[d.liste || "leicht"];
-  d.items = wahlN(pool, d.n || 8);
+  const pool = d.liste === "eigen" ? zeilen(d.eigen) : d.liste === "mo" ? AB.stolperMo?.saetze || [] : STOLPER[d.liste || "leicht"];
+  // „Mo im Wunderwald“ ist eine Geschichte: Reihenfolge bleibt
+  d.items = d.liste === "mo" ? pool.slice(0, d.n || 8) : wahlN(pool, d.n || 8);
+  const h = AB.stolperMo?.herkunft; if (d.liste === "mo") d.herkunft = h; else if (h && d.herkunft === h) delete d.herkunft;
 }
 baustein("stolper", {
-  name: "Stolperwörter", kat: "deutsch", such: "stolperwörter stolpern lesen satz falsches wort durchstreichen lesetraining leseverständnis",
+  name: "Stolperwörter", kat: "deutsch", such: "stolperwörter stolpern blitzlesen wort zu viel lesen satz falsches wort durchstreichen lesetraining leseverständnis",
   ic: "M4 18h16M7 18v-4l3-3 2 2 4-5v10",
   neu: () => ({ anw: ST_ANW, liste: "leicht", n: 8, items: [], eigen: "Der Hund [Tisch] bellt." }),
   anw: ST_ANW,
-  f: [{ t: "wahl", k: "liste", l: "Sätze", o: [["leicht", "Einfach (Klasse 1)"], ["mittel", "Mittel (Klasse 2/3)"], ["schwer", "Grammatik (Klasse 3/4)"], ["eigen", "Eigene Sätze"]], gen: true },
-    { t: "lang", k: "eigen", l: "Eigene Sätze (Stolperwort in [ ])", zeilen: 5, gen: true, wenn: d => d.liste === "eigen" }, { t: "zahl", k: "n", l: "Anzahl", min: 1, max: 14, gen: true }, { t: "wuerfel" }],
+  f: [{ t: "wahl", k: "liste", l: "Sätze", o: [["leicht", "Einfach (Klasse 1)"], ["mittel", "Mittel (Klasse 2/3)"], ["schwer", "Grammatik (Klasse 3/4)"], ["mo", "Geschichte: Mo im Wunderwald"], ["eigen", "Eigene Sätze"]], gen: true },
+    { t: "lang", k: "eigen", l: "Eigene Sätze (Stolperwort in [ ])", zeilen: 5, gen: true, wenn: d => d.liste === "eigen" }, { t: "zahl", k: "n", l: "Anzahl", min: 1, max: 20, gen: true }, { t: "wuerfel" }],
   gen: stGen,
   render(d, c) {
     if (!d.items) stGen(d);
