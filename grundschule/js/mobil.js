@@ -71,7 +71,7 @@
     const P = window.Portal; if (!P?.faecher) return;
     const fs = P.faecher(), l = P.laender();
     const html = `<div class="m-liste">${fs.map(f => `<a href="${f.href}" class="m-zeile ${f.aktiv ? "aktiv" : ""}" style="--f:var(--${f.farbe})">
-        ${f.bild ? `<img src="${esc(f.bild)}" alt="">` : `<i class="m-punkt"></i>`}<span>${esc(f.name)}</span>${f.n != null ? `<small>${f.n}</small>` : ""}</a>`).join("")}</div>
+        <img class="sym-h" src="bilder/symbol-${f.symbol}.svg" alt=""><img class="sym-d" src="bilder/symbol-${f.symbol}-dunkel.svg" alt=""><span>${esc(f.name)}</span>${f.n != null ? `<small>${f.n}</small>` : ""}</a>`).join("")}</div>
       ${l.liste.length > 1 ? `<div class="m-trenn">Bundesland</div>
       <div class="m-seg">${l.liste.map(([k, kurz, lang]) => `<button data-mland="${k}" class="${k === l.aktiv ? "an" : ""}" aria-label="${esc(lang)}">${esc(kurz)}</button>`).join("")}</div>` : ""}`;
     const el = blatt("", html, { klasse: "m-fachblatt" });

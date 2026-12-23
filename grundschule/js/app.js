@@ -2149,8 +2149,8 @@ window.Portal = { hefte: () => Z.hefte || [], blattKern, zaehler, lupe, zsKlasse
   merkUmschalten: key => { const i = Z.merk.indexOf(key); i < 0 ? Z.merk.push(key) : Z.merk.splice(i, 1); speichern(); return i < 0; },
   /* für die Fachwahl am Handy (js/mobil.js) */
   faecher: () => { const akt = document.body.dataset.fach || "";
-    return [...faecherSichtbar().map(f => ({ id: f, name: fachName(f), kurz: fachName(f).replace("Heimat- und Sachkunde", "Heimat- u. Sachkunde"), farbe: f, bild: `bilder/start-${f}.svg`, href: `#/${f}`, aktiv: f === akt, n: Z.index.filter(t => t.fach === f && passtLand(t)).length })),
-      { id: "gestalten", name: "Unterricht gestalten", kurz: "Gestalten", farbe: "zs-fm", href: "#/gestalten", aktiv: akt === "gestalten", n: null }]; },
+    return [...faecherSichtbar().map(f => ({ id: f, name: fachName(f), kurz: fachName(f).replace("Heimat- und Sachkunde", "Heimat- u. Sachkunde"), farbe: f, symbol: f, href: `#/${f}`, aktiv: f === akt, n: Z.index.filter(t => t.fach === f && passtLand(t)).length })),
+      { id: "gestalten", name: "Unterricht gestalten", kurz: "Gestalten", farbe: "zs-fm", symbol: "gestalten", href: "#/gestalten", aktiv: akt === "gestalten", n: null }]; },
   laender: () => { const an = laenderAn(); return { aktiv: Z.land, liste: (an.length > 1 ? ["alle", ...an] : an).map(k => { const v = k === "alle" ? LAENDER.alle : lpName(k); return [k, v[1], v[0]]; }) }; },
   planAn, einstellungen: () => einstellungenAuf(),
   landSetzen: k => { Z.land = k; ls.set("land", Z.land); route(); },

@@ -33,8 +33,7 @@
 .m-zeile:active{background:var(--flaeche)}
 .m-zeile.aktiv{color:var(--f,var(--akzent))}
 .m-zeile.aktiv::before{content:"";position:absolute;left:0;top:10px;bottom:10px;width:4px;border-radius:0 3px 3px 0;background:var(--f,var(--akzent))}
-.m-zeile img{width:58px;height:38px;object-fit:cover;border-radius:8px;flex:none;background:var(--flaeche)}
-.m-zeile .m-punkt{width:58px;height:38px;border-radius:8px;flex:none;background:var(--f);opacity:.18}
+.m-zeile img{width:42px;height:42px;border-radius:11px;flex:none} /* Fächer-Symbole wie auf der Startseite */
 .m-zeile small{margin-left:auto;font-size:13px;font-weight:700;color:var(--hell)}
 .m-trenn{margin:10px 20px 8px;font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--hell)}
 .m-seg{display:flex;gap:4px;margin:0 20px;padding:4px;background:var(--flaeche);border-radius:12px}
