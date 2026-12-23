@@ -1,6 +1,6 @@
 # Beispielstunden
 
-Zu jedem Thema gibt es zwei fertig geplante Stunden (45 oder 90 Minuten), die sich ansehen und mit einem Klick in die Stundenplanung übernehmen lässt.
+Zu jedem Thema gibt es mindestens vier fertig geplante Stunden (45 oder 90 Minuten), für jede Klasse 1 bis 4 mindestens eine. Sie lassen sich ansehen und mit einem Klick in die Stundenplanung übernehmen.
 
 ## Wo sie zu finden sind
 - Themenseite, Reiter „Unterricht“, erster Abschnitt „Beispielstunden“
@@ -12,7 +12,7 @@ Zu jedem Thema gibt es zwei fertig geplante Stunden (45 oder 90 Minuten), die si
 Übernehmen legt immer eine eigene Kopie an. Die Arbeitsblätter liegen danach unter „Meine Blätter“ in einem Ordner mit dem Namen der Stunde.
 
 ## Dateien
-- `daten/beispielstunden/<fach>/<id>.json` je Thema die erste Stunde, `<id>-2.json` die zweite, `daten/beispielstunden.json` das Verzeichnis (erzeugt)
+- `daten/beispielstunden/<fach>/<id>.json` je Thema die erste Stunde, `<id>-2.json`, `<id>-3.json` … die weiteren, `daten/beispielstunden.json` das Verzeichnis (erzeugt)
 - `js/planung-beispiele.js`, `css/planung-beispiele.css` Übersicht, Ansicht, Übernehmen
 - `tools/beispielstunden/werkzeug.js` Mappen, Prüfung, Verzeichnis (Aufruf steht oben in der Datei, vorher Server starten)
 
@@ -26,6 +26,19 @@ Alle Regeln unten gelten auch hier. Dazu kommt:
 - Eigene kurze Texte (Geschichte, Meldung, Brief) stehen vollständig in den Notizen unter „Text zum Vorlesen“ oder „Karten“.
 - Was die Kinder am Ende behalten, wird gesichert: Heft, Plakat, Tafelbild oder gebautes Ergebnis mit einem Satz dazu.
 
+## Dritte bis fünfte Stunde: jede Klasse ist abgedeckt (`<id>-3.json` bis `<id>-5.json`)
+Die Regeln der zweiten Stunde gelten auch hier, verglichen wird mit allen Stunden des Themas.
+- **Die Klasse bestimmt den Kern.** Gefragt ist, was ein Kind genau dieser Klasse an diesem Thema lernen soll und kann, nicht dieselbe Stunde leichter oder schwerer.
+  - Klasse 1: liest und schreibt noch kaum (Mitte des Schuljahres: einzelne Wörter). Bilder, Handeln, Sprechen, Lieder, Bewegung, kurze Phasen von höchstens 12 Minuten, Aufträge mündlich und mit Zeichen, Zahlen bis 10 oder 20.
+  - Klasse 2: liest kurze Sätze, schreibt einfache Sätze mit Satzanfang, Zahlen bis 100, arbeitet zu zweit nach klaren Schritten.
+  - Klasse 3: liest kurze Texte, plant Schritte in der Gruppe, begründet, Zahlen bis 1000, erste Tabellen und Diagramme.
+  - Klasse 4: arbeitet selbstständig, recherchiert, vergleicht, urteilt, überträgt, Zahlen bis zur Million.
+- **Liegt die Klasse außerhalb des Themas** (`klassen` in der Themendatei), wird das Thema nicht verbogen:
+  - darunter: die Vorstufe, auf der das Thema später aufbaut (gerecht verteilen vor der schriftlichen Division), mit Inhalten und Lehrplanzielen dieser Klasse. Nichts vorwegnehmen, was erst später dran ist, auch keine Fachbegriffe.
+  - darüber: Vertiefung, Anwendung oder Überblick auf dem Niveau dieser Klasse (Muster im Zwanzigerfeld beweisen, Lernspiele für Jüngere bauen), nie Babykram.
+  - `grobMeta.quelle` darf dann jeder Lehrplanknoten desselben Faches sein, der zur Klasse passt.
+- `quellenThemen: ["fach/id"]` erlaubt in der Sachanalyse auch Quellenmarken dieses Nachbarthemas, höchstens zwei Themen. Mindestens die Hälfte der Stichpunkte stammt aus dem eigenen Thema.
+
 ## Ablauf für eine Stunde
 1. Mappe des Themas lesen (`werkzeug.js mappen <Ordner> <thema>`): Sachinfo mit Quellenmarken, Vorstellungen, Ideen, Lehrplan, Vorschläge der App. Musterstunde: `daten/beispielstunden/sachunterricht/luft.json`.
 2. Datei schreiben, dann `werkzeug.js pruefen <thema> --bilder <Ordner>`. Alle Fehler beheben, Hinweise ernst nehmen.
@@ -35,7 +48,7 @@ Alle Regeln unten gelten auch hier. Dazu kommt:
 ## Aufbau der Datei
 Alle Felder wie in der Musterstunde. `plan.ziele` erzeugt das Prüfwerkzeug aus `zieleMeta[].teile`.
 
-- `titel` höchstens 70 Zeichen, macht neugierig und nennt den Inhalt. `kurz` ein Satz, höchstens 170 Zeichen. `klasse` eine Klasse aus dem Thema als Text. `funktion`: Einführung, Erarbeitung, Übung oder Wiederholung.
+- `titel` höchstens 70 Zeichen, macht neugierig und nennt den Inhalt. `kurz` ein Satz, höchstens 170 Zeichen. `klasse` eine Klasse als Text. `funktion`: Einführung, Erarbeitung, Übung oder Wiederholung.
 - `dauer`: 90 für Versuche, Werken, Garten, Schreiben längerer Texte und Stationen, sonst 45. Bei 90 Minuten eine Bewegungspause, außer die Kinder arbeiten ohnehin praktisch.
 - `plan.grobziel`: Kompetenz aus dem Lehrplan, passend zur Klasse (Schuleingangsphase = 1/2, Klassenstufe 4 = 3/4), sprachlich als Stichpunkt mit Verb am Ende. `grobMeta.quelle` = `{id, t}`, `id` ist die Kennung aus der Mappe (möglichst ein `th26-…`-Knoten), `t` der genaue Wortlaut des Lehrplans.
   - Deutsch: zusätzlich `grobziel2`, `grobMeta2`; beide `grobMeta` mit `kb` aus verschiedenen Lernbereichen (Sprechen, Zuhören, Schreiben, Lesen, Sich mit Texten und anderen Medien auseinandersetzen, Sprache und Sprachgebrauch untersuchen). Beide Lernbereiche kommen in Teilzielen vor.

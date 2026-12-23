@@ -1,4 +1,4 @@
-/* Beispielstunden (daten/beispielstunden/<fach>/<id>.json, zweite Stunde <id>-2.json): Arbeitsmappen erzeugen, prüfen, Arbeitsblätter als Bild ausgeben, Verzeichnis bauen.
+/* Beispielstunden (daten/beispielstunden/<fach>/<id>.json, weitere Stunden <id>-2.json bis <id>-9.json): Arbeitsmappen erzeugen, prüfen, Arbeitsblätter als Bild ausgeben, Verzeichnis bauen.
    Server: im Ordner des Repos  python3 -m http.server 8765      (anderer Ort: Umgebungsvariable BASIS)
    node tools/beispielstunden/werkzeug.js mappen <Ordner> [thema …]     je Thema eine .md mit Sachinfo samt Quellenmarken, Lehrplan, Vorschlägen; dazu bausteine.md
    node tools/beispielstunden/werkzeug.js pruefen <thema …|alle> [--bilder <Ordner>]
@@ -41,8 +41,8 @@ async function teil(liste, bilder, fest, alles) {
     /* Teilziele entstehen immer aus ihren vier Teilen (zieleMeta.teile) */
     const z = await g.evaluate(m => (m || []).map(x => x.teile ? ZielWerkstatt.satz({ form: "k", ...x.teile }) : ""), b.plan?.zieleMeta);
     if (z.length && z.every(Boolean) && JSON.stringify(z) !== JSON.stringify(b.plan.ziele)) { b.plan.ziele = z; fs.writeFileSync(path.join(DATEN, t + ".json"), JSON.stringify(b, null, 1) + "\n"); }
-    let erste = null; if (/-2$/.test(t)) try { erste = lies(path.join(DATEN, t.replace(/-2$/, ".json"))); } catch { }
-    const r = await g.evaluate(([t, b, erste]) => BSP.pruefe(t, b, erste), [t, b, erste]).catch(e => ({ f: ["Absturz: " + e.message], w: [], svg: [] }));
+    const andere = {}; for (const x of themen()) if (x !== t && x.replace(/-[2-9]$/, "") === b.thema) try { andere[x] = lies(path.join(DATEN, x + ".json")); } catch { }
+    const r = await g.evaluate(([t, b, a]) => BSP.pruefe(t, b, a), [t, b, andere]).catch(e => ({ f: ["Absturz: " + e.message], w: [], svg: [] }));
     r.f.push(...fehler.map(x => "Seite: " + x)); if (r.f.length) schlecht++;
     if (r.f.length || r.w.length || alles) console.log(`${r.f.length ? "✗" : "✓"} ${t}${r.f.map(x => "\n   FEHLER " + x).join("")}${r.w.map(x => "\n   Hinweis " + x).join("")}`);
     if (fest && !r.f.length) { for (const x of b.blaetter) if (r.fest[x.id]) x.bs = r.fest[x.id]; fs.writeFileSync(path.join(DATEN, t + ".json"), JSON.stringify(b, null, 1) + "\n"); }

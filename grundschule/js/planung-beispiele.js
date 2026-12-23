@@ -1,4 +1,4 @@
-/* Beispielstunden: zu jedem Thema fertig geplante Stunden (daten/beispielstunden/<fach>/<id>.json, die zweite <id>-2.json, Verzeichnis daten/beispielstunden.json).
+/* Beispielstunden: zu jedem Thema fertig geplante Stunden (daten/beispielstunden/<fach>/<id>.json, weitere <id>-2.json usw., Verzeichnis daten/beispielstunden.json).
    Kennung einer Stunde = Pfad ohne Endung („mathe/geld“, „mathe/geld-2“); b.thema ist immer das Thema.
    Fundorte: Themenseite (Reiter „Unterricht“), Stundenplanung (Knopf „Beispielstunden“, Fenster „Neue Stunde“, leere Stunde mit Thema), Suche.
    Übernehmen legt immer eine eigene Kopie an: neue Kennungen, die Arbeitsblätter landen unter „Meine Blätter“ in einem Ordner mit dem Namen der Stunde.
@@ -12,7 +12,7 @@
   const verzeichnis = () => IDX ||= lade("daten/beispielstunden.json").catch(() => { IDX = null; return []; });
   const HOL = new Map();
   const holen = id => { if (!HOL.has(id)) HOL.set(id, lade(`daten/beispielstunden/${id}.json`).then(b => ({ ...b, id })).catch(e => { HOL.delete(id); throw e; })); return HOL.get(id); };
-  const eintraege = async thema => (await verzeichnis()).filter(x => x.thema === thema);
+  const eintraege = async thema => (await verzeichnis()).filter(x => x.thema === thema).sort((a, b) => a.klasse - b.klasse);
   const ladeSkript = src => new Promise((ok, f) => { const s = document.createElement("script"); s.src = src; s.onload = ok; s.onerror = f; document.head.append(s); });
   const FARBEN = { einstieg: "#e0a400", erarbeitung: "#2d6cdf", sicherung: "#23935a", uebung: "#7a55c7", reflexion: "#c2567a", bewegung: "#d9772b", sonst: "#8a93a0" };
 
@@ -123,7 +123,7 @@
   /* Themenseite: Karte im Reiter „Unterricht“ (ohne die Planung zu laden) */
   async function themenKarte(box, thema) {
     const l = await eintraege(thema); if (!box.isConnected) return; if (!l.length) { box.closest(".abschnitt")?.remove(); return; }
-    box.innerHTML = `<div class="pb-raster">${l.map(x => karte(x, "Fertig geplant, zum Ansehen und Übernehmen")).join("")}</div>`;
+    box.innerHTML = `<div class="pb-raster">${l.map(x => karte(x, "Klasse " + x.klasse)).join("")}</div>`;
   }
 
   /* Alle Beispielstunden: Suche, Fach, Klasse, Dauer */
@@ -131,7 +131,7 @@
   async function galerie(el) {
     const { esc, IC, C, $, FACHNAME: FN } = L(), alle = await verzeichnis(), titel = new Map(C.Z.index.map(t => [t.fach + "/" + t.id, t]));
     if (ZIEL?.fach) F.fach = ZIEL.fach;
-    const reihe = new Map(C.Z.index.map((t, i) => [t.fach + "/" + t.id, i])), sicht = alle.filter(x => titel.has(x.thema)).sort((a, b) => reihe.get(a.thema) - reihe.get(b.thema));
+    const reihe = new Map(C.Z.index.map((t, i) => [t.fach + "/" + t.id, i])), sicht = alle.filter(x => titel.has(x.thema)).sort((a, b) => reihe.get(a.thema) - reihe.get(b.thema) || a.klasse - b.klasse);
     const seg = (k, l) => `<div class="pl-seg pb-seg" data-k="${k}">${l.map(([v, n]) => `<button data-v="${v}" class="${F[k] === v ? "an" : ""}">${n}</button>`).join("")}</div>`;
     el.innerHTML = `<div class="seite pb">
       <div class="pl-ue-kopf"><a class="pl-knopf pl-ue-woche" href="#/gestalten/planung">${IC.links}Meine Woche</a><h1 class="pb-h">Beispielstunden</h1></div>
@@ -170,7 +170,7 @@
       <div class="pl-ue-kopf"><a class="pl-knopf pl-ue-woche" href="#/gestalten/planung/beispiele">${IC.links}Beispielstunden</a><span style="flex:1"></span><button class="pl-knopf haupt" data-nimm>${IC.plus}In meine Planung</button></div>
       <header class="pb-kopf"><a href="#/thema/${thema}">${esc(FN[t?.fach] || "")} · ${esc(t?.titel || "")}</a><h1>${esc(b.titel)}</h1><p>${esc(b.kurz)}</p>
         <div class="pb-fuss"><i>Klasse ${esc(b.klasse)}</i><i>${b.dauer} Min.</i>${b.funktion ? `<i>${esc(b.funktion)}</i>` : ""}</div>
-        ${andere.map(x => `<a class="pb-andere" href="${adresse(x.id)}"><small>Andere Stunde zum Thema</small>${esc(x.titel)}</a>`).join("")}</header>
+        <div class="pb-anderen">${andere.map(x => `<a class="pb-andere" href="${adresse(x.id)}"><small>Andere Stunde zum Thema · Klasse ${esc(x.klasse)}</small>${esc(x.titel)}</a>`).join("")}</div></header>
       <div class="pb-zwei">${kasten("Lernziele", `<p class="pb-hz">${esc(p.grobziel)}</p>${p.grobziel2 ? `<p class="pb-hz">${esc(p.grobziel2)}</p>` : ""}${p.kinderziel ? `<p class="pb-kz"><small>Für die Kinder</small>${esc(p.kinderziel)}</p>` : ""}<ol class="pb-tz">${p.ziele.map((z, i) => `<li>${esc(z)}${kz(p.zieleMeta[i])}${diff(p.zieleMeta[i])}</li>`).join("")}</ol>`)}
         ${kasten("Lernvoraussetzungen", lv)}</div>
       ${kasten("Verlauf", `<div class="pb-tab">${verlaufTabelle(p)}</div>`)}

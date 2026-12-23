@@ -59,16 +59,16 @@ window.BSP = (() => {
 
   /* ---------- Prüfung ---------- */
   const blattDoc = x => { const d = ABSpeicher.leer(x.name); Object.assign(d.s, structuredClone(x.s || {})); d.bs = structuredClone(x.bs).map((y, i) => ({ ...y, id: "b" + i })); return d; };
-  async function pruefe(id, b, erste) {
-    const k = b.thema, zweite = /-2$/.test(id);
+  async function pruefe(id, b, andere) {
+    const k = b.thema, weitere = id.startsWith(k + "-") && /^[2-9]$/.test(id.slice(k.length + 1));
     const f = [], w = [], svg = [], fest = {}, F = (ok, t) => { if (!ok) f.push(t); }, W = (ok, t) => { if (!ok) w.push(t); };
     await codeLaden(); const t = await thema(k), fach = k.split("/")[0], pl = b.plan || {}, ZW = window.ZielWerkstatt, voll = s => typeof s === "string" && s.trim().length > 0;
-    F(id === k || id === k + "-2", "thema passt nicht zum Dateinamen"); for (const x of ["titel", "kurz", "klasse", "funktion"]) F(voll(String(b[x] ?? "")), x + " fehlt");
+    F(id === k || weitere, "thema passt nicht zum Dateinamen"); for (const x of ["titel", "kurz", "klasse", "funktion"]) F(voll(String(b[x] ?? "")), x + " fehlt");
     W((b.kurz || "").length <= 170, "kurz ist länger als 170 Zeichen"); W((b.titel || "").length <= 70, "titel ist länger als 70 Zeichen");
-    F(t.klassen.map(String).includes(String(b.klasse)), `klasse ${b.klasse} gehört nicht zum Thema (${t.klassen})`); F([45, 90].includes(b.dauer), "dauer muss 45 oder 90 sein");
+    F(["1", "2", "3", "4"].includes(String(b.klasse)), `klasse ${b.klasse} muss 1 bis 4 sein`); const fremd = !t.klassen.map(String).includes(String(b.klasse)); /* Klasse außerhalb des Themas: Vorstufe oder Vertiefung */ F([45, 90].includes(b.dauer), "dauer muss 45 oder 90 sein");
     F(["Einführung", "Erarbeitung", "Übung", "Wiederholung"].includes(b.funktion), "funktion ungültig");
     /* Ziele */
-    const knot = m => m?.quelle?.id && (t.lehrplan || []).includes(m.quelle.id) && PL.C.Z.knoten[m.quelle.id];
+    const knot = m => { const q = m?.quelle?.id && PL.C.Z.knoten[m.quelle.id]; return q && ((t.lehrplan || []).includes(m.quelle.id) || fremd && q.fach === fach) && q; };
     const lpText = id => JSON.stringify(PL.C.Z.knoten[id]?.k || "").replace(/\\t|\\n/g, " ").replace(/\s+/g, " ");
     for (const [z, m, n] of [[pl.grobziel, pl.grobMeta, "Hauptziel"], ...(fach === "deutsch" ? [[pl.grobziel2, pl.grobMeta2, "Hauptziel 2"]] : [])]) {
       F(voll(z), n + " fehlt"); if (!voll(z)) continue;
@@ -109,25 +109,26 @@ window.BSP = (() => {
     F(P.some(x => x.auftrag?.some(Boolean)), "Keine Phase mit ausgefülltem Arbeitsauftrag (auftrag)"); Z.forEach((_, i) => F(nutzt.has(i + 1), `Teilziel ${i + 1} ist keiner Phase zugeordnet`));
     for (const id of blaetter.keys()) F(P.some(x => x.medien?.some(m => m.typ === "blatt" && m.ref === id)), `Blatt ${id} kommt im Verlauf nicht vor`);
     /* Sachanalyse: Stichpunkte, jeder mit Beleg aus der Sachinfo des Themas */
-    const erlaubt = marken(t.abschnitte.map(a => text(a.html)).join("\n")), z = String(pl.sachanalyse || "").split("\n").map(x => x.trim()).filter(Boolean), pkt = z.filter(x => /^–\s/.test(x)), kopf = z.filter(x => !/^–\s/.test(x));
+    const nach = []; for (const x of b.quellenThemen || []) try { nach.push(...(await thema(x)).abschnitte); } catch { F(false, `quellenThemen: ${x} gibt es nicht`); }
+    const erlaubt = marken([...t.abschnitte, ...nach].map(a => text(a.html)).join("\n")), z = String(pl.sachanalyse || "").split("\n").map(x => x.trim()).filter(Boolean), pkt = z.filter(x => /^–\s/.test(x)), kopf = z.filter(x => !/^–\s/.test(x));
     (b.wenigBelege ? W : F)(pkt.length >= 6, `Sachanalyse: ${pkt.length} Stichpunkte, mindestens 6`); W(pkt.length <= 22, "Sachanalyse: mehr als 22 Stichpunkte"); F(kopf.length >= 2, "Sachanalyse: mindestens 2 Überschriften"); kopf.forEach(x => F(x.length <= 90 && !/\[\[/.test(x), `Sachanalyse: Überschrift zu lang oder mit Marke: ${x.slice(0, 50)}`));
     pkt.forEach(x => { F(/\]\]\.?$/.test(x), `Sachanalyse: Beleg fehlt am Ende: ${x.slice(0, 60)}`); W(x.replace(/\[\[[^\]]+\]\]/g, "").length <= 230, `Sachanalyse: Stichpunkt zu lang: ${x.slice(0, 50)}`); });
-    const alles = JSON.stringify(pl); for (const m of marken(alles)) F(erlaubt.has(m), `Quelle [[${m}]] steht nicht auf der Themenseite`);
+    const alles = JSON.stringify(pl); for (const m of marken(alles)) F(erlaubt.has(m), `Quelle [[${m}]] steht nicht auf der Themenseite (auch nicht in quellenThemen)`);
     /* Voraussetzungen, Differenzierung, Material */
     const lv = pl.lv || {}; F(lv.vw?.length >= 2 && lv.vw.every(x => voll(x.t) && x.tz?.length), "lv.vw: mindestens 2 Voraussetzungen, je mit tz"); F(lv.vst?.length >= 1, "lv.vst: mindestens eine erwartete Vorstellung oder Schwierigkeit");
-    for (const x of lv.vst || []) if (x.b) F([...marken(text(t.abschnitte.map(a => a.html).join("")))].some(m => m === [x.b[0], x.b[1]].filter(Boolean).join(" ")), `lv.vst: Quelle ${x.b} steht nicht auf der Themenseite`);
+    for (const x of lv.vst || []) if (x.b) F([...erlaubt].some(m => m === [x.b[0], x.b[1]].filter(Boolean).join(" ")), `lv.vst: Quelle ${x.b} steht nicht auf der Themenseite`);
     F(lv.kons?.filter(x => x.art === "diff").length >= 2, "lv.kons: mindestens 2 Folgen mit art „diff“"); for (const x of lv.kons || []) F(["diff", "sprache", "material", "methode", "orga"].includes(x.art), `lv.kons: art „${x.art}“ ungültig`);
     F(/Differenzierung/.test(pl.notizen || ""), "notizen: Abschnitt „Differenzierung“ fehlt"); F(voll(pl.material), "material fehlt"); F(voll(pl.lernvoraussetzungen), "lernvoraussetzungen fehlen");
     /* Arbeitsblätter */
-    F(zweite || (b.blaetter || []).length >= 1, "kein Arbeitsblatt");
-    /* Zweite Stunde: anderer Kern, anderer Weg */
-    if (zweite && erste) {
+    F(weitere || (b.blaetter || []).length >= 1, "kein Arbeitsblatt");
+    /* Weitere Stunden: anderer Kern, anderer Weg als jede andere Stunde des Themas */
+    if (weitere) for (const [aid, a] of Object.entries(andere || {})) {
       const roh = s => String(s || "").replace(/\[\[[^\]]*\]\]/g, "").replace(/[^\p{L}\d ]/gu, "").toLowerCase().trim(), saetze = s => String(s || "").split("\n").filter(x => /^–/.test(x.trim())).map(roh);
-      const A = new Set(saetze(erste.plan.sachanalyse)), gl = saetze(pl.sachanalyse).filter(x => A.has(x)).length; F(gl <= 2, `Sachanalyse: ${gl} Stichpunkte stehen wörtlich schon in der ersten Stunde, höchstens 2`);
-      const ph = new Set(erste.plan.phasen.flatMap(x => [roh(x.lehrer), roh(x.kinder)])); F(!P.some(x => ph.has(roh(x.lehrer)) || ph.has(roh(x.kinder))), "Verlauf: eine Phase ist wörtlich wie in der ersten Stunde");
-      F(roh(b.titel) !== roh(erste.titel), "gleicher Titel wie die erste Stunde"); const zA = new Set(erste.plan.ziele.map(roh)); F(!Z.some(x => zA.has(roh(x))), "ein Teilziel ist wörtlich wie in der ersten Stunde");
-      const ME = l => [...new Set(l.flatMap(x => x.methoden || []))], m1 = ME(erste.plan.phasen), m2 = ME(P); W(m2.filter(x => !m1.includes(x)).length >= 2, "Methoden: weniger als zwei neue gegenüber der ersten Stunde");
-      W((P[0]?.methoden || []).join() !== (erste.plan.phasen[0].methoden || []).join(), "Einstieg mit denselben Methoden wie in der ersten Stunde");
+      const A = new Set(saetze(a.plan.sachanalyse)), gl = saetze(pl.sachanalyse).filter(x => A.has(x)).length; F(gl <= 2, `Sachanalyse: ${gl} Stichpunkte stehen wörtlich schon in ${aid}, höchstens 2`);
+      const ph = new Set(a.plan.phasen.flatMap(x => [roh(x.lehrer), roh(x.kinder)])); F(!P.some(x => ph.has(roh(x.lehrer)) || ph.has(roh(x.kinder))), `Verlauf: eine Phase ist wörtlich wie in ${aid}`);
+      F(roh(b.titel) !== roh(a.titel), `gleicher Titel wie ${aid}`); const zA = new Set(a.plan.ziele.map(roh)); F(!Z.some(x => zA.has(roh(x))), `ein Teilziel ist wörtlich wie in ${aid}`);
+      const ME = l => [...new Set(l.flatMap(x => x.methoden || []))], m1 = ME(a.plan.phasen), m2 = ME(P); if (aid === k) W(m2.filter(x => !m1.includes(x)).length >= 2, `Methoden: weniger als zwei neue gegenüber ${aid}`);
+      W((P[0]?.methoden || []).join() !== (a.plan.phasen[0].methoden || []).join(), `Einstieg mit denselben Methoden wie in ${aid}`);
     }
     for (const x of b.blaetter || []) {
       const n = `Blatt ${x.id}`; F(voll(x.name), n + ": name fehlt"); F(voll(x.s?.titel), n + ": s.titel fehlt"); const d0 = ABSpeicher.leer().s; for (const y of Object.keys(x.s || {})) F(y in d0, `${n}: Einstellung s.${y} gibt es nicht`);
