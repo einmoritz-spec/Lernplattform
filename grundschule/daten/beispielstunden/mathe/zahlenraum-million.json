@@ -1,0 +1,510 @@
+{
+ "thema": "mathe/zahlenraum-million",
+ "titel": "Wohin mit 795 000? Große Zahlen am Zahlenstrahl",
+ "kurz": "Die Kinder prüfen, ob eine Zahl an der richtigen Stelle hängt, und finden sie, indem sie immer wieder die Mitte zwischen zwei Zahlen bilden.",
+ "klasse": "4",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Große Zahlen am leeren Zahlenstrahl mit Hilfe von Hilfszahlen ordnen und ihre Lage begründen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Zahl und Operation",
+   "quelle": {
+    "id": "th26-m-2",
+    "t": "Zahlen vergleichen, der Größe nach ordnen und Nachbarzahlen bestimmen"
+   }
+  },
+  "amk": [
+   "Mathematisch argumentieren",
+   "Mathematisch darstellen"
+  ],
+  "kinderziel": "Heute finden wir heraus, wo eine große Zahl auf dem Zahlenstrahl hingehört und wie wir das begründen können.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Hilfe des geknickten Papierstreifens",
+     "mass": "genau",
+     "inhalt": "die Mitte zwischen zwei großen Zahlen",
+     "op": "bestimmen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit den runden Zahlen 600 000 und 800 000 und der Stellenwerttafel",
+     "erw": "mit der Mitte zwischen 700 000 und 750 000 und noch einmal halbieren"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am leeren Zahlenstrahl",
+     "mass": "möglichst genau",
+     "inhalt": "Zahlen bis 1 000 000",
+     "op": "einordnen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit vorgegebenen Hunderttausendern und dem Zahlenstrahl bis 1 000 000",
+     "erw": "mit Zahlen wie 355 000 zwischen 300 000 und 400 000"
+    },
+    "quelle": {
+     "id": "th26-m-2",
+     "t": "Zahlen vergleichen, der Größe nach ordnen und Nachbarzahlen bestimmen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit den Wörtern Mitte, Hilfszahl, näher an",
+     "mass": "nachvollziehbar",
+     "inhalt": "die Lage einer Zahl",
+     "op": "begründen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „795 000 liegt näher an …, weil …“",
+     "erw": "mit der Begründung, welche Hilfszahl geschickter ist als die Mitte"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in Partnerarbeit",
+     "mass": "rücksichtsvoll",
+     "inhalt": "den Vorschlag eines anderen Kindes",
+     "op": "prüfen"
+    },
+    "th": [
+     "sozial",
+     "selbst"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit der Frage „Kann das stimmen?“ und dem geknickten Streifen",
+     "erw": "mit einem eigenen Gegenbeispiel mit falscher Lage"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 8,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Spannt eine Schnur als Zahlenstrahl, hängt links die Karte 600 000 und rechts 800 000 auf.\nHängt ohne Kommentar die Karte 795 000 nah an die 600 000.\nFragt: „Ein anderes Kind hat die 795 000 hier eingetragen. Kann das stimmen?“\nHält Vermutungen fest und stellt die Forscherfrage: Wie finden wir den richtigen Platz, ohne zu raten?",
+    "kinder": "Betrachten die Leine und überlegen allein, dann zu zweit.\nWidersprechen: „Nein, 795 000 liegt fast bei 800 000.“\nSchlagen vor, was helfen könnte: die Mitte, Zwischenstriche, ganze Hunderttausender.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Schnur mit Wäscheklammern als Zahlenstrahl"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b3"
+     }
+    ],
+    "kommentar": "Der falsch gehängte Platz erzeugt einen Widerspruch [[pkbkzs 8]]. Die Kinder wollen ihn auflösen und brauchen dafür eine Methode. Genau die wird in der Stunde erarbeitet."
+   },
+   {
+    "phase": "Erarbeitung",
+    "min": 14,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Erkunden",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1,
+     2,
+     3
+    ],
+    "lehrer": "Zeigt das Knicken: Streifen an den Enden zusammenlegen, die Falte ist die Mitte.\nTeilt Forscherblatt und Streifen aus: „Sucht die Mitte, dann wieder die Mitte, bis 730 500 ganz nah ist.“\nGeht herum und fragt: „Welche Zahl steht in der Falte? Woher weißt du das?“\nStellt schnellen Paaren die Frage, ob eine andere Hilfszahl schneller zum Ziel führt.",
+    "kinder": "Knicken den Streifen, beschriften die Falte mit der Mittelzahl.\nSchreiben die Mitten 700 000, 750 000 und 725 000 auf und tragen dann 730 500 ein.\nRechnen die Mitte: „Die Mitte von 700 000 und 750 000 ist 725 000.“\nPrüfen die Stellen mit der Stellenwerttafel.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Papierstreifen zum Knicken"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Das Knicken zeigt, dass die Mitte dieselbe Entfernung zu beiden Enden hat [[pkbkzs 2]]. Wer immer wieder halbiert, kann jede Zahl finden [[pkbkzs 5]]. Die Schritte auf dem Blatt wirken wie ein Zoom.",
+    "auftrag": [
+     "12 Minuten",
+     "Knickt und halbiert, bis 730 500 ihren Platz hat.",
+     "Mit dem Nachbarkind, abwechselnd knicken und eintragen",
+     "Streifen, Stellenwerttafel im Heft, Wortspeicher",
+     "Fertig, wenn alle Mitten dastehen und 730 500 eingetragen ist.",
+     "Vergleicht eure Streifen.",
+     "Forscherblatt „Immer die Mitte“"
+    ]
+   },
+   {
+    "phase": "Präsentationsphase",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2,
+     3,
+     4
+    ],
+    "lehrer": "Bittet ein Paar, die 795 000 an die Leine zu hängen und zu erklären.\nFragt die anderen: „Stimmt ihr zu? Mit welcher Hilfszahl prüft ihr es?“\nSammelt: Mitte 700 000, dann 750 000, dann 775 000, oder geschickter 800 000 weniger 5 000.",
+    "kinder": "Hängen die Karte neu und begründen: „795 000 ist nur 5 000 unter 800 000.“\nVergleichen den Weg über die Mitte mit dem Weg über 800 000 und nennen den schnelleren.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Schnur mit Zahlenkarten"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b3"
+     }
+    ],
+    "kommentar": "Das Vergleichen der Wege macht sichtbar, dass die Mitte zuverlässig, aber nicht immer der schnellste Weg ist [[pkbkzs 5]]."
+   },
+   {
+    "phase": "Übung",
+    "min": 8,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Stellt die drei Sternstufen vor und lässt wählen.\nGibt Kindern mit Unterstützungsbedarf zuerst die Hunderttausender an.\nFragt: „An welcher Zahl hast du dich orientiert?“",
+    "kinder": "Tragen die Zahlen ein und nennen ihre Orientierungszahl.\nVergleichen die Plätze mit dem Nachbarkind.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     }
+    ],
+    "kommentar": "Von runden Zahlen auf dem großen Strahl zu engeren Abschnitten steigt die Genauigkeit. Orientierungszahlen wie Mitte, Anfang und Ende helfen dabei [[pkbkzs 2]].",
+    "auftrag": [
+     "7 Minuten",
+     "Trage die Zahlen ein und nenne deine Hilfszahl.",
+     "Allein, dann mit dem Nachbarkind",
+     "Streifen, Wortspeicher",
+     "Fertig, wenn eine Sternstufe gelöst ist.",
+     "Vergleiche mit dem Nachbarkind.",
+     "Blatt „Zahlen finden ihren Platz“"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Hängt die Karte 400 000 auf eine neue Leine von 0 bis 1 000 000: „Zeigt mit der Hand, wo ihr sie hinhängt, und sagt, woran ihr euch orientiert.“\nFragt: „Was würdest du einem Kind sagen, das die 795 000 falsch gehängt hat?“\nDaumenprobe: „Ich kann die Lage begründen.“",
+    "kinder": "Zeigen die Lage und nennen die Orientierungszahl: „Vor der Mitte 500 000.“\nFormulieren einen Tipp: „Suche immer die Mitte, bis die Zahl ganz nah ist.“\nSchätzen sich mit dem Daumen ein.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Schnur mit den Karten 0, 500 000, 1 000 000 und 400 000"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b3"
+     }
+    ],
+    "kommentar": "Die neue Zahl auf der ganzen Leine zeigt, ob die Kinder die Strategie übertragen. Der Tipp in eigenen Worten sichert die Methode."
+   }
+  ],
+  "material": "Je Paar: Forscherblatt, 3 Papierstreifen zum Knicken\nJe Kind: Blatt „Zahlen finden ihren Platz“\nFür die Leine: Schnur, Wäscheklammern, Zahlenkarten (Blatt „Karten für die Zahlenleine“)",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine Methode: Die Mitte zwischen zwei bekannten Zahlen bilden, so lange bis die gesuchte Zahl in der Nähe liegt.\n– Gelesen und geschrieben werden große Zahlen nur, um ihre Lage zu finden. Runden folgt in einer späteren Stunde.\n\nDifferenzierung\n– Basis: runde Zahlen, Stellenwerttafel, Streifen zum Knicken, Satzanfang.\n– Erweitert: geschicktere Hilfszahlen als die Mitte finden und begründen, Zahlen zwischen 300 000 und 400 000.\n– Bei Unsicherheit mit großen Zahlen zuerst den Zahlenraum verkleinern.\n– Sprache: Wortspeicher Mitte, Hilfszahl, näher an, zwischen, links von, rechts von.\n\nWenn die Zeit knapp wird\n– In der Übung reicht eine Sternstufe.\n– Die Reflexion bleibt.",
+  "sachanalyse": "Orientierung im Zahlenraum bis zur Million\n– Ein gefestigtes Stellenwertverständnis ist Voraussetzung, um Beziehungen im Zahlenraum zu verstehen [[pkbormio 1]]\n– Zur Orientierung gehören Vorgänger und Nachfolger sowie Nachbarzahlen bis zum Hunderttausender [[pkbormio 1]]\nDer Zahlenstrahl\n– Ab der Null werden die Zahlen nach rechts immer größer, und die Abstände zwischen den Strichen sind gleich [[pkbkzs 2]]\n– Am leeren Zahlenstrahl fehlt die Skalierung, Abstände lassen sich nur ungenau ermitteln [[pkbkzs 2]]\n– Orientierungszahlen wie Mitte, Anfangs- und Endzahl helfen beim Einordnen [[pkbkzs 2]]\n– Die Mitte findet man durch Knicken, Abmessen oder Rechnen [[pkbkzs 2]]\nStrategie und Differenzierung\n– Immer wieder die Mitte zu bilden ist zuverlässig, aber je nach Zahl aufwendig [[pkbkzs 5]]\n– Leistungsstarke Kinder suchen geschicktere Hilfszahlen als die Mitte [[pkbkzs 5]]\nTypische Schwierigkeiten\n– Manche ordnen nur nach den Ziffern und beachten den Stellenwert nicht [[pkbor1000 6]]\n– Skalierung, Anfangs- und Endwert des Strahls sind oft unklar [[pkbormio 2]]",
+  "lernvoraussetzungen": "Die Kinder lesen und schreiben Zahlen bis 1 000 000, kennen die Stellenwerttafel und haben im Zahlenraum bis 1000 schon mit dem Zahlenstrahl gearbeitet.",
+  "lv": {
+   "vw": [
+    {
+     "t": "sechsstellige Zahlen lesen und sprechen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "die Hälfte von glatten großen Zahlen bilden",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "Zahlen auf dem Zahlenstrahl bis 1000 einordnen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "einen Vorschlag sachlich begründen und prüfen",
+     "kb": "selbst",
+     "tz": [
+      3,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Manche Kinder tragen Zahlen nach dem Gefühl ein und beachten die Abstände nicht."
+    },
+    {
+     "t": "Manche Kinder vergleichen nur einzelne Ziffern und übersehen den Stellenwert.",
+     "b": [
+      "pkbor1000",
+      "6"
+     ]
+    }
+   ],
+   "kons": [
+    {
+     "t": "Papierstreifen und Stellenwerttafel bereitlegen",
+     "art": "diff"
+    },
+    {
+     "t": "Drei Sternstufen auf dem Übungsblatt",
+     "art": "diff"
+    },
+    {
+     "t": "Wortspeicher mit Mitte, Hilfszahl und näher an aushängen",
+     "art": "sprache"
+    },
+    {
+     "t": "Schnur und Karten vor der Stunde aufhängen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann mit Hilfe des geknickten Papierstreifens genau die Mitte zwischen zwei großen Zahlen bestimmen.",
+   "Der Schüler kann am leeren Zahlenstrahl möglichst genau Zahlen bis 1 000 000 einordnen.",
+   "Der Schüler kann mit den Wörtern Mitte, Hilfszahl, näher an nachvollziehbar die Lage einer Zahl begründen.",
+   "Der Schüler kann in Partnerarbeit rücksichtsvoll den Vorschlag eines anderen Kindes prüfen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Forscherblatt: Immer die Mitte",
+   "s": {
+    "titel": "Immer die Mitte",
+    "groesse": 13,
+    "lin": "3"
+   },
+   "bs": [
+    {
+     "typ": "zahlenstrahl",
+     "anw": "Knicke, halbiere und rechne: Welche Zahl liegt in der Mitte?",
+     "von": 600000,
+     "bis": 800000,
+     "schritt": 50000,
+     "beschr": 4,
+     "modus": "mitte",
+     "anzahl": 3,
+     "marken": [],
+     "paare": [
+      [
+       600000,
+       800000
+      ],
+      [
+       700000,
+       800000
+      ],
+      [
+       700000,
+       750000
+      ]
+     ]
+    },
+    {
+     "typ": "zahlenstrahl",
+     "anw": "Zoome hinein: Trage 730 500 in diesen Abschnitt ein.",
+     "von": 700000,
+     "bis": 750000,
+     "schritt": 25000,
+     "beschr": 2,
+     "modus": "eintragen",
+     "anzahl": 1,
+     "marken": [
+      730500
+     ]
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Erkläre: Wie findest du den Platz einer großen Zahl?",
+     "loesung": "Ich bilde immer wieder die Mitte zwischen zwei Zahlen, bis die gesuchte Zahl ganz nah ist.",
+     "z": 2
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Für Schnelle: 795 000 zwischen 600 000 und 800 000. Geht es schneller als mit der Mitte?",
+     "niveau": 3,
+     "loesung": "Ja. 800 000 minus 5 000 ist 795 000, also liegt die Zahl ganz knapp vor 800 000.",
+     "z": 2
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Übungsblatt: Zahlen finden ihren Platz",
+   "s": {
+    "titel": "Zahlen finden ihren Platz",
+    "groesse": 13,
+    "lin": "3"
+   },
+   "bs": [
+    {
+     "typ": "zahlenstrahl",
+     "anw": "Trage die Zahlen ein.",
+     "von": 0,
+     "bis": 1000000,
+     "schritt": 100000,
+     "beschr": 5,
+     "modus": "eintragen",
+     "anzahl": 3,
+     "marken": [
+      200000,
+      600000,
+      900000
+     ],
+     "niveau": 1
+    },
+    {
+     "typ": "zahlenstrahl",
+     "anw": "Trage die Zahlen ein. Nenne deine Hilfszahl.",
+     "von": 300000,
+     "bis": 400000,
+     "schritt": 50000,
+     "beschr": 2,
+     "modus": "eintragen",
+     "anzahl": 3,
+     "marken": [
+      310000,
+      355000,
+      390000
+     ],
+     "niveau": 2
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "240 000 wurde ganz nah bei 300 000 eingetragen (Strahl von 200 000 bis 300 000). Kann das stimmen? Begründe.",
+     "niveau": 3,
+     "loesung": "Nein. Die Mitte ist 250 000. 240 000 liegt knapp links von der Mitte, nicht bei 300 000.",
+     "z": 3
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Denke dir eine Zahl zwischen 100 000 und 200 000. Dein Nachbarkind findet sie mit Fragen nach der Mitte.",
+     "niveau": 3,
+     "loesung": "Eigene Lösung. Gute Frage: Ist die Zahl größer als 150 000?",
+     "z": 2
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "name": "Karten für die Zahlenleine",
+   "s": {
+    "titel": "Karten für die Zahlenleine",
+    "groesse": 16,
+    "kopf": {
+     "name": false,
+     "datum": false,
+     "klasse": false,
+     "nr": false
+    },
+    "seitenzahl": false
+   },
+   "bs": [
+    {
+     "typ": "wortkarten",
+     "woerter": "0, 400 000, 500 000, 600 000, 700 000, 730 500, 750 000, 775 000, 795 000, 800 000, 1 000 000",
+     "proZeile": 2,
+     "artikel": false,
+     "groesse": 3
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,439 @@
+{
+ "thema": "mathe/halbschriftlich",
+ "titel": "Zu viel bezahlt, Geld zurück: Minus mit der Hilfsaufgabe",
+ "kurz": "Beim Einkauf mit Rechengeld entdecken die Kinder, wie 543 minus 198 mit der Hilfsaufgabe geht und warum am Ende wieder dazugerechnet wird.",
+ "klasse": "3",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Minusaufgaben mit der Hilfsaufgabe flexibel und sicher lösen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Zahl und Operation",
+   "quelle": {
+    "id": "th26-m-3",
+    "t": "Aufgaben mündlich und halbschriftlich unter Anwendung verschiedener Rechenstrategien flexibel und sicher lösen"
+   }
+  },
+  "amk": [
+   "Mathematisch argumentieren",
+   "Mathematisch darstellen"
+  ],
+  "kinderziel": "Heute lernen wir einen Trick: erst zu viel wegnehmen, dann wieder etwas zurückholen.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Rechengeld und Rechenstrich",
+     "mass": "richtig",
+     "inhalt": "Minusaufgaben wie 543 − 198 mit der Hilfsaufgabe",
+     "op": "lösen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit Rechengeld, das er auf den Tisch legt, und vorgezeichnetem Rechenstrich",
+     "erw": "mit der Aufgabe 802 − 397, bei der er 3 zurückholen muss"
+    },
+    "quelle": {
+     "id": "th26-m-3",
+     "t": "Aufgaben mündlich und halbschriftlich unter Anwendung verschiedener Rechenstrategien flexibel und sicher lösen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Beispiel des Bezahlens mit zwei Hunderterscheinen",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum beim Minusrechnen am Ende wieder dazugerechnet wird"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Ich rechne am Ende plus, weil …“ und dem Wechselgeld in der Hand",
+     "erw": "mit einer Erklärung, warum es bei der Plusaufgabe genau andersherum ist"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an einem vorgegebenen falschen Rechenweg",
+     "mass": "nachvollziehbar",
+     "inhalt": "den Fehler beim Ausgleich",
+     "op": "berichtigen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Rechengeld, das den falschen Weg nachlegt",
+     "erw": "mit einer eigenen Regel, woran man den Fehler am Ergebnis erkennt"
+    },
+    "quelle": {
+     "id": "th26-m-3",
+     "t": "Rechenfehler finden, erklären und berichtigen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "bei verschiedenen Minusaufgaben",
+     "mass": "begründet",
+     "inhalt": "",
+     "op": "entscheiden",
+     "nach": "ob sich die Hilfsaufgabe lohnt"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit Bildern der Scheine und zwei Aufgaben zur Auswahl",
+     "erw": "mit eigenen Aufgaben, bei denen sich die Hilfsaufgabe lohnt und bei denen nicht"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Erzählen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Erzählt: „Mara hat 543 € für ihr neues Fahrrad gespart. Es kostet 198 €. Sie gibt der Verkäuferin zwei Hunderterscheine.“\nLegt 543 € Rechengeld aus und fragt: „Was passiert jetzt?“\nLässt das Wechselgeld spielen und fragt: „Wie viel Geld hat Mara danach?“\nSchreibt neben die Aufgabe 543 − 198 die Hilfsaufgabe 543 − 200 und fragt: „Warum rechne ich nicht genau 198 weg?“",
+    "kinder": "Vermuten, was Mara zurückbekommt: „2 Euro.“\nSpielen Kauf und Wechselgeld nach und rechnen: 543 minus 200 ergibt 343, mit den 2 Euro zurück sind es 345.\nBegründen: „200 ist leichter als 198.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Rechengeld: 5 Hunderter, 4 Zehner, 3 Euro, zwei Hunderter zum Bezahlen, 2 Euro Wechselgeld"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel mit den beiden Aufgaben"
+     }
+    ],
+    "kommentar": "Die Kinder kennen Wechselgeld aus dem Alltag. So wird sichtbar, warum man die 2 Euro zurückbekommt und am Ende dazurechnet [[pkbhr 8]]."
+   },
+   {
+    "phase": "Bearbeitungsphase",
+    "min": 17,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Erkunden",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "lehrer": "Erklärt den Auftrag am Blatt „Zu viel bezahlt“ und verteilt je Paar Rechengeld.\nGeht herum und fragt: „Wohin springst du zuerst? Und warum springst du dann wieder zurück?“\nHilft Paaren, die wieder subtrahieren: „Zeig mir mit dem Geld: Hast du jetzt zu viel oder zu wenig bezahlt?“\nBittet ein Paar mit richtiger und ein Paar mit fehlerhafter Lösung um die Vorstellung.",
+    "kinder": "Zeichnen am Rechenstrich: großer Sprung zurück um 200, kleiner Sprung vor um 2.\nSpielen den Kauf mit Rechengeld nach.\nPrüfen den Weg von Jonas und verbessern ihn.\nSchnelle Paare entscheiden, welche Aufgaben sich für den Trick lohnen.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar: Rechengeld bis 600 Euro"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Am Rechenstrich wird der Weg als Bogen sichtbar [[pkbhr 7]]. Die fehlerhafte Korrektur ist ein häufiger Fehler [[pkbhssub 4–6]] und wird deshalb bewusst zum Untersuchen angeboten.",
+    "auftrag": [
+     "17 Minuten",
+     "Rechnet mit dem Trick, zeichnet die Sprünge und prüft den Weg von Jonas.",
+     "Zu zweit, ein Kind bezahlt mit Geld, das andere zeichnet, dann tauschen",
+     "Rechengeld, Rechenstrich, Tippkarte: Erst Hunderter wegnehmen, dann zurückholen",
+     "Fertig, wenn Aufgabe 1 und 2 gelöst sind, dann weiter mit drei Sternen.",
+     "Legt das Ergebnis mit Geld nach.",
+     "Blatt „Zu viel bezahlt“"
+    ]
+   },
+   {
+    "phase": "Präsentationsphase",
+    "min": 12,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     2,
+     3,
+     4
+    ],
+    "lehrer": "Bittet das Paar mit dem Fehler, den Weg zu erklären: „Was hat Jonas vergessen oder verwechselt?“\nZeichnet den richtigen Rechenstrich an die Tafel und vergleicht mit dem Weg „erst 100, dann 90, dann 8“.\nFragt: „Welcher Weg ist bei 198 geschickter? Und bei 247?“\nHält fest: Wenn die Zahl kurz vor dem Hunderter liegt, lohnt sich der Trick.",
+    "kinder": "Erklären: „Er hat noch 2 weggenommen, aber er muss 2 zurückholen.“\nVergleichen beide Wege: mit dem Trick zwei Schritte, sonst drei.\nBegründen: „247 ist weit weg von 300, da rechne ich lieber schrittweise.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "Rechengeld, Tafel mit zwei Rechenstrichen"
+     }
+    ],
+    "kommentar": "Die Kinder lernen, dass es mehrere richtige Wege gibt und dass man nach den Zahlen wählt [[pkbhr 2]]. Der Vergleich mit dem schrittweisen Weg zeigt den Vorteil, ohne ihn vorzuschreiben [[mrdk 16]]."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "ea",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Exit-Ticket",
+     "Blitzlicht"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Teilt die Exit-Tickets aus und schreibt an: „602 − 199“ und „602 − 147“.\nBittet: „Rechne eine Aufgabe mit dem Trick und schreibe, warum du sie gewählt hast.“\nLässt zwei Kinder ihre Wahl nennen.",
+    "kinder": "Wählen eine Aufgabe, lösen sie mit Rechenstrich oder Geld und begründen die Wahl.\nNennen: „199 ist fast 200.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b3"
+     }
+    ],
+    "kommentar": "Die Karte zeigt, wer den Ausgleich richtig macht und wer die Wahl begründen kann. Daraus folgt die Übung in der nächsten Stunde."
+   }
+  ],
+  "material": "Rechengeld: je Paar Hunderterscheine, Zehner und Euro bis 600, für vorne das gleiche größer\nJe Paar: Blatt „Zu viel bezahlt“\nFür die Tafel: Blatt „Zwei Wege“, zwei vorbereitete Rechenstriche\nJe Kind: Exit-Ticket, Timer",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine Strategie in dieser Stunde: die Hilfsaufgabe beim Minus mit dem Ausgleich.\n– Die Geldgeschichte trägt die Erklärung: Wer zu viel bezahlt, bekommt zurück.\n\nDifferenzierung\n– Basis: Rechengeld auf dem Tisch, vorgezeichneter Rechenstrich, zuerst Aufgabe 1a mit 2 Euro zurück.\n– Erweitert: Aufgabe 3 mit 3 Euro Ausgleich, eigene Aufgaben finden, Auswahl begründen.\n– Sprache: Die Satzanfänge „Ich nehme erst … weg“ und „Dann hole ich … zurück, weil …“ hängen an der Tafel.\n– Kinder, die den Stellenwert noch unsicher haben, rechnen zuerst im Zahlenraum bis 100 (83 − 29).\n\nWenn die Zeit knapp wird\n– Im Blatt reichen Aufgabe 1 und 2, die dritte wird zur Übungsstunde.\n– Das Exit-Ticket bleibt, sonst fehlt der Lernstand.",
+  "sachanalyse": "Halbschriftlich rechnen\n– Aufgaben werden in leichtere Teilaufgaben zerlegt, Schritte notiert, ein bestimmter Rechenweg ist nicht vorgegeben [[pkbhsadd 1]]\n– Hauptstrategien sind Stellenweise, Schrittweise, Hilfsaufgabe und Vereinfachen, Mischformen kommen vor [[pkbhr 2]]\n– Ziel ist, je nach Aufgabe den sinnvollen Weg zu wählen, das flexible Rechnen [[pkbhr 2]]\nDie Hilfsaufgabe\n– Die Aufgabe wird geschickt verändert, die Veränderung muss am Ende ausgeglichen werden [[pkbhr 8]]\n– Sie bietet sich an, wenn Zahlen nahe an glatten Stellenwerten liegen [[pkbhr 8]]\n– Am Rechenstrich werden die Teilaufgaben als Bögen dargestellt [[pkbhr 7]]\nAbgrenzung und Fehler\n– Beim schrittweisen Rechnen wird nur eine Zahl zerlegt, beim Minus muss das der Subtrahend sein [[pkbhr 6]]\n– Bei der Subtraktion kommen fehlende oder falsche Korrekturen bei der Hilfsaufgabe vor [[pkbhssub 4–6]]\nUnterricht\n– Die Strategien werden anschaulich mit Material erarbeitet, Vor- und Nachteile werden aktiv besprochen [[pkbhr 2]]\n– Die Lehrkraft spricht zuerst über die eigenen Wege der Kinder und bietet Rechentricks an, ohne sie vorzusetzen [[mrdk 16]]",
+  "lernvoraussetzungen": "Die Kinder rechnen mit Zehnern und Hundertern bis 1000 und haben das schrittweise Rechnen beim Minus kennengelernt. Manche nutzen beim Plus schon eine Hilfsaufgabe. Den Ausgleich in Gegenrichtung beim Minus üben sie in dieser Stunde zum ersten Mal.",
+  "lv": {
+   "vw": [
+    {
+     "t": "glatte Hunderter im Zahlenraum bis 1000 subtrahieren",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "den Rechenstrich mit Bögen benutzen",
+     "kb": "methode",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "Rechengeld sicher benennen und wechseln",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "Wege anderer anhören und vergleichen",
+     "kb": "selbst",
+     "tz": [
+      3,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Die Korrektur bei der Hilfsaufgabe fehlt oder geht in die falsche Richtung.",
+     "b": [
+      "pkbhssub",
+      "4–6"
+     ]
+    },
+    {
+     "t": "Manche Kinder nutzen immer denselben Weg, egal welche Zahlen in der Aufgabe stehen.",
+     "b": [
+      "pkbhsadd",
+      "6"
+     ]
+    }
+   ],
+   "kons": [
+    {
+     "t": "Rechengeld und vorgezeichneten Rechenstrich für unsichere Paare",
+     "art": "diff"
+    },
+    {
+     "t": "Sternaufgaben mit Wahlentscheidung für schnelle Paare",
+     "art": "diff"
+    },
+    {
+     "t": "Satzanfänge zum Zurückholen aushängen",
+     "art": "sprache"
+    },
+    {
+     "t": "Geld in Dosen vorsortieren",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann mit Rechengeld und Rechenstrich richtig Minusaufgaben wie 543 − 198 mit der Hilfsaufgabe lösen.",
+   "Der Schüler kann am Beispiel des Bezahlens mit zwei Hunderterscheinen mit eigenen Worten begründen, warum beim Minusrechnen am Ende wieder dazugerechnet wird.",
+   "Der Schüler kann an einem vorgegebenen falschen Rechenweg nachvollziehbar den Fehler beim Ausgleich berichtigen.",
+   "Der Schüler kann bei verschiedenen Minusaufgaben begründet entscheiden, ob sich die Hilfsaufgabe lohnt."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Zu viel bezahlt",
+   "s": {
+    "titel": "Zu viel bezahlt",
+    "groesse": 13,
+    "lin": "k7"
+   },
+   "bs": [
+    {
+     "typ": "rechenstrich",
+     "anw": "Rechne mit dem Trick. Zeichne die Sprünge ein.",
+     "niveau": 1,
+     "modus": "leer",
+     "strategie": "hilfs",
+     "op": "−",
+     "bis": "1000",
+     "n": 2,
+     "eigenAn": true,
+     "items": [
+      {
+       "a": 543,
+       "b": 198,
+       "minus": true,
+       "st": "hilfs"
+      },
+      {
+       "a": 462,
+       "b": 299,
+       "minus": true,
+       "st": "hilfs"
+      }
+     ]
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Jonas rechnet 543 − 198 so: 543 − 200 = 343 und 343 − 2 = 341. Was ist falsch? Verbessere.",
+     "niveau": 2,
+     "z": 5,
+     "loesung": "Er hat 200 weggenommen, das sind 2 zu viel. Er muss 2 zurückholen: 343 + 2 = 345."
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Bei welchen Aufgaben lohnt sich der Trick? 625 − 299, 625 − 247, 802 − 397. Rechne eine davon aus und begründe.",
+     "niveau": 3,
+     "z": 5,
+     "loesung": "Bei 625 − 299 und 802 − 397, denn 299 ist fast 300 und 397 fast 400. Zum Beispiel 802 − 400 + 3 = 405. 247 liegt weit von 300 weg."
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Tafel: Zwei Wege vergleichen",
+   "s": {
+    "titel": "Zwei Wege: 543 − 198",
+    "groesse": 16,
+    "kopf": {
+     "name": false,
+     "datum": false,
+     "klasse": false,
+     "nr": false
+    },
+    "seitenzahl": false
+   },
+   "bs": [
+    {
+     "typ": "merkplakat",
+     "titel": "Hilfsaufgabe",
+     "text": "Ich nehme erst **zu viel** weg. Dann hole ich **zurück**.",
+     "beispiel": "Trick: 543 − 200 = 343, dann 343 + 2 = 345\nSchrittweise: 543 − 100 = 443, 443 − 90 = 353, 353 − 8 = 345",
+     "hoehe": "seite"
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "name": "Exit-Ticket: Welcher Weg?",
+   "s": {
+    "titel": "Exit-Ticket",
+    "groesse": 13,
+    "kopf": {
+     "name": false,
+     "datum": false,
+     "klasse": false,
+     "nr": false
+    },
+    "seitenzahl": false
+   },
+   "bs": [
+    {
+     "typ": "ticket",
+     "art": "frage",
+     "frage": "602 − 199 oder 602 − 147: Rechne eine mit dem Trick. Warum diese?",
+     "sp": 1,
+     "n": 4,
+     "name": true
+    }
+   ]
+  }
+ ]
+}

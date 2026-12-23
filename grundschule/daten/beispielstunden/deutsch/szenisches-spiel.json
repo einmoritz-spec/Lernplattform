@@ -1,0 +1,513 @@
+{
+ "thema": "deutsch/szenisches-spiel",
+ "titel": "Lebende Fotos: Wie fühlt sich Tom mit seinem roten Drachen?",
+ "kurz": "Die Kinder bauen Standbilder zu vier Szenen einer Geschichte, zeigen Gefühle mit Gesicht und Körper und lassen ihre Figuren denken.",
+ "klasse": "2",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Rollen im szenischen Spiel gestalten",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "selbst"
+   ],
+   "kb": "Sprechen",
+   "quelle": {
+    "id": "th26-d-2",
+    "t": "Rollen im szenischen Spiel gestalten"
+   }
+  },
+  "grobziel2": "Eine Szene aus einem Text mit Gestik und Mimik wirksam gestalten",
+  "grobMeta2": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+   "quelle": {
+    "id": "th26-d-praesentieren",
+    "t": "Texte szenisch umsetzen und mit Hilfe von Gestik und Mimik wirksam gestalten (z. B. bei Lesungen und Aufführungen mitwirken)"
+   }
+  },
+  "kinderziel": "Heute bauen wir lebende Fotos, an denen man sieht, wie sich eine Figur fühlt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Bauen eines Standbilds zu einer Szene der Geschichte",
+     "mass": "deutlich sichtbar",
+     "inhalt": "das Gefühl der eigenen Figur mit Gesicht und Körper",
+     "op": "darstellen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "mit einer Gefühlskarte und dem Vormachen vor dem Spiegelkind",
+     "erw": "mit einer Haltung, die auch zeigt, wie die Figur zu den anderen steht"
+    },
+    "quelle": {
+     "id": "th26-d-2",
+     "t": "Rollen im szenischen Spiel gestalten"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "auf ein leises Antippen im Standbild",
+     "mass": "in der Ich-Form",
+     "inhalt": "einen passenden Gedankensatz der Figur",
+     "op": "sprechen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "II",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Ich bin …“",
+     "erw": "mit Begründung: „Ich bin …, weil …“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Betrachten der Standbilder der anderen Gruppen",
+     "mass": "mit Blick auf Gesicht und Körper",
+     "inhalt": "das Gefühl der gezeigten Figuren",
+     "op": "benennen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf eine Gefühlskarte",
+     "erw": "mit dem Hinweis, woran man das Gefühl sieht"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Beispiel einer Szene der Geschichte",
+     "mass": "nachvollziehbar",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum sich eine Figur an dieser Stelle so fühlt"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+    "diff": {
+     "an": true,
+     "basis": "mündlich mit dem Satzanfang „Tom ist …, weil …“",
+     "erw": "im Rolleninterview auch mit dem, was die Figur sich jetzt wünscht"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Gruppe als Regiekind oder als Figur",
+     "mass": "rücksichtsvoll",
+     "inhalt": "die Haltungen im Standbild",
+     "op": "absprechen"
+    },
+    "th": [
+     "selbst",
+     "sozial"
+    ],
+    "ab": "II",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "mit einer festen Aufgabe als Figur und der Regel „Erst fragen, dann formen“",
+     "erw": "als Regiekind, das die anderen nur durch Vormachen und Fragen lenkt"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Lernspiel",
+     "Stummer Impuls"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Zeigt ohne ein Wort mit Gesicht und Körper „stolz“, dann „erschrocken“, und wartet.\nFragt: „Was habe ich gespürt? Woran siehst du das?“\nLässt danach alle zugleich „froh“, „traurig“ und „wütend“ zeigen und friert die Bewegung mit einem Klatschen ein.\nNennt das Ziel: „Heute bauen wir lebende Fotos, an denen man Gefühle sieht.“",
+    "kinder": "Raten die Gefühle und beschreiben, was sie sehen, zum Beispiel „Deine Schultern hängen“.\nProbieren alle gleichzeitig Haltungen aus und bleiben beim Klatschen stehen wie ein Foto.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Gefühlskarten: froh, stolz, erschrocken, traurig, wütend, erleichtert"
+     }
+    ],
+    "kommentar": "Die Kinder erleben zuerst am eigenen Körper, dass man Gefühle ohne Worte zeigen kann. Die Frage „Woran siehst du das?“ lenkt den Blick auf Gesicht und Körper.",
+    "kommentarAp": "Alle machen gleichzeitig mit, niemand steht allein im Mittelpunkt. Das Klatschen gibt ein klares Signal und hilft, ruhig zu werden."
+   },
+   {
+    "phase": "Hinführung",
+    "min": 12,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vorlesen",
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Liest die Geschichte „Der rote Drachen“ vor:\n1. Tom bekommt von Oma einen roten Drachen. Er packt ihn aus.\n2. Auf der Wiese steigt der Drachen hoch in den Himmel. Seine Schwester Lea schaut zu.\n3. Ein Windstoß reißt an der Schnur. Der Drachen hängt oben im Baum.\n4. Oma holt den Drachen mit einem langen Besen herunter. Er ist heil.\nFragt: „Wie fühlt sich Tom am Anfang, wie bei dem Baum?“\nBaut mit zwei Kindern ein Foto vor: Ein Regiekind fragt „Darf ich dich formen?“ und stellt Arme und Gesicht ein. Tippt eine Figur an.\nErklärt die Regeln: stumm, still stehen, fragen vor dem Berühren.",
+    "kinder": "Hören zu und nennen Gefühle mit Begründung, zum Beispiel „Tom ist erschrocken, weil der Drachen weg ist“.\nBeobachten das Vormachen, sagen, was das Regiekind tun darf, und helfen, einen Gedankensatz zu finden: „Ich bin so stolz!“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Geschichte „Der rote Drachen“ zum Vorlesen"
+     },
+     {
+      "typ": "frei",
+      "name": "Gefühlskarten an der Tafel"
+     }
+    ],
+    "kommentar": "Das Vormachen zeigt den Ablauf genau, bevor die Gruppen allein arbeiten. Die Frage zur Begründung verbindet das Gefühl mit der Stelle im Text.",
+    "kommentarAp": "Die Klasse gibt Anweisungen mit, so fühlen sich auch zurückhaltende Kinder beteiligt, ohne spielen zu müssen. Die Regel „erst fragen“ schützt jedes Kind."
+   },
+   {
+    "phase": "Erarbeitung",
+    "min": 28,
+    "soz": [
+     "ea",
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Rollenspiel",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1,
+     2,
+     5
+    ],
+    "lehrer": "Teilt die Gruppen ein, jede Gruppe zieht eine Szenenkarte. Verteilt Rollen und Rollenblatt.\nSagt: „Zuerst überlegt jedes Kind allein, dann baut ihr zusammen.“\nGeht herum und fragt: „Woran sieht man, dass du erschrocken bist?“ und „Was denkst du, wenn ich dich antippe?“\nGibt leise Gruppen einen Platz an der Seite.",
+    "kinder": "Lesen ihre Szenenkarte, besetzen die Figuren und das Regiekind.\nFüllen ihr Rollenblatt aus, bauen das Standbild, probieren zwei Haltungen und wählen die bessere.\nÜben das Antippen: Jede Figur sagt einen Satz in der Ich-Form.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "werkz",
+      "ref": "gruppen",
+      "name": "Gruppen bilden"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     },
+     {
+      "typ": "werkz",
+      "ref": "laut",
+      "name": "Lautstärke"
+     }
+    ],
+    "kommentar": "Vier Szenen derselben Geschichte geben jeder Gruppe eine eigene Aufgabe und zeigen später den Gefühlsverlauf. Das Rollenblatt sorgt dafür, dass jedes Kind über seine Figur nachdenkt, bevor es spielt.",
+    "kommentarAp": "Die Rollen sind fest verteilt, so hat jedes Kind eine sichtbare Aufgabe. Wer nicht spielen möchte, wird Regiekind und gehört trotzdem dazu.",
+    "auftrag": [
+     "28 Minuten",
+     "Baut zu eurer Szenenkarte ein Standbild und übt euren Gedankensatz.",
+     "In der Gruppe, ein Kind führt Regie.",
+     "Gefühlswörter auf dem Rollenblatt, Gefühlskarten an der Tafel",
+     "Fertig, wenn alle Figuren stillstehen und jede Figur einen Satz sagen kann.",
+     "Das Regiekind tippt jede Figur an und prüft, ob Gesicht, Körper und Satz zusammenpassen.",
+     "Szenenkarte und Rollenblatt „Meine Figur“"
+    ]
+   },
+   {
+    "phase": "Bewegungspause",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [],
+    "lehrer": "Ruft Wetterwörter: „Sanfter Wind“, „Sturm“, „Windstille“.",
+    "kinder": "Bewegen sich wie ein Drachen im Wind und bleiben bei „Windstille“ stehen.",
+    "medien": [],
+    "kommentar": "Die Pause bleibt bei der Geschichte und bereitet das stille Stehen für die Aufführung vor.",
+    "kommentarAp": "Nach der konzentrierten Gruppenarbeit dürfen sich alle bewegen und kommen dann gezielt wieder zur Ruhe."
+   },
+   {
+    "phase": "Präsentation",
+    "min": 20,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Präsentation",
+     "Rollenspiel"
+    ],
+    "tz": [
+     1,
+     2,
+     3
+    ],
+    "lehrer": "Ruft die Gruppen in der Reihenfolge der Geschichte auf und zählt „drei, zwei, eins, Foto!“.\nFragt das Publikum: „Wie fühlt sich diese Figur? Woran siehst du das?“\nLässt danach jede Figur nach dem Antippen ihren Satz sagen.\nHängt die vier Szenenkarten nebeneinander: „Wie ändert sich Toms Gefühl?“",
+    "kinder": "Stellen ihr Standbild.\nDas Publikum vermutet Gefühle und nennt Hinweise, zum Beispiel „Die Augen sind weit offen“.\nDie Figuren sprechen ihren Gedankensatz. Die Kinder beschreiben den Weg von froh über erschrocken zu erleichtert.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "vier Szenenkarten an der Tafel"
+     }
+    ],
+    "kommentar": "Erst raten die Zuschauer, dann sprechen die Figuren. So zeigt sich, ob Mimik und Haltung ohne Worte verständlich sind. Die Reihe der vier Bilder macht die Handlung und den Gefühlsverlauf sichtbar.",
+    "kommentarAp": "Jede Gruppe bekommt Applaus und nur beschreibende Rückmeldungen. Kinder mit wenig Selbstvertrauen zeigen gemeinsam mit anderen und sprechen nur einen kurzen Satz."
+   },
+   {
+    "phase": "Vertiefung",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Rollenspiel"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Setzt sich neben den „heißen Stuhl“ und bittet ein freiwilliges Kind, Tom zu sein.\nSammelt Fragen: „Tom, was hast du gedacht, als der Drachen weg war? Was wünschst du dir jetzt?“\nHilft bei Bedarf als Hilfs-Ich mit einem leisen Satzanfang.",
+    "kinder": "Ein Kind antwortet als Tom in der Ich-Form. Die anderen fragen und überlegen, ob die Antworten zur Geschichte passen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Stuhl in der Mitte"
+     },
+     {
+      "typ": "thema",
+      "ref": "deutsch/szenisches-spiel?abschnitt=ideen",
+      "name": "Idee „Heißer Stuhl“ aus der App"
+     }
+    ],
+    "kommentar": "Beim Antworten muss das Kind die Gefühle der Figur mit dem Geschehen begründen. Die Zuhörer prüfen, ob die Antwort zum Text passt.",
+    "kommentarAp": "Nur wer möchte, setzt sich auf den Stuhl. Die Fragen wurden vorher gesammelt, damit niemand überrascht wird."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Fragt: „Welches Foto konnte man ohne Worte verstehen? Was hat es deutlich gemacht?“\nFragt: „Was hat deine Gruppe gut abgesprochen?“\nLässt mit dem Daumen einschätzen: „Ich kann zeigen, wie sich eine Figur fühlt.“",
+    "kinder": "Nennen ein Bild und das Zeichen dazu, zum Beispiel „Bei Szene 3 waren die Hände am Kopf“.\nBerichten aus der Gruppe und schätzen sich mit dem Daumen ein.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "vier Szenenkarten an der Tafel"
+     }
+    ],
+    "kommentar": "Die Reflexion greift die Frage vom Anfang auf: Woran sieht man ein Gefühl? Die Daumenprobe zeigt, wer beim nächsten Mal noch Unterstützung braucht.",
+    "kommentarAp": "Die Kinder loben etwas Konkretes. Das stärkt das Vertrauen, vor anderen zu spielen."
+   }
+  ],
+  "material": "Für jede Gruppe: eine Szenenkarte (Blatt „Szenenkarten“, zerschnitten), für jedes Kind ein Rollenblatt „Meine Figur“\nFür die Lehrkraft: Geschichte „Der rote Drachen“ (steht im Verlauf), Gefühlskarten froh, stolz, erschrocken, traurig, wütend, erleichtert, ein Stuhl für das Rolleninterview, Timer\nOptional: ein roter Papierdrachen oder ein rotes Tuch als Requisite, ein Besen ohne spitze Teile\nVorher: freien Platz für die Gruppen schaffen und die Regeln an die Tafel schreiben",
+  "notizen": "Didaktischer Schwerpunkt\n– Im Mittelpunkt steht eine Fertigkeit: ein Gefühl mit Gesicht und Körper sichtbar machen und in der Rolle aussprechen.\n– Das Standbild braucht keinen auswendig gelernten Text und keine Aufführungserfahrung.\n\nDifferenzierung\n– Basis: Gefühlskarten, Satzanfang „Ich bin …“, feste Figurenrolle mit Vormachen, Gefühle durch Zeigen benennen.\n– Erweitert: Begründung mit „weil“, Regie führen, Antworten im Rolleninterview.\n– Sprache: Die Gefühlswörter hängen mit Gesichtsbild an der Tafel.\n– Kinder, die nicht vor der Klasse spielen möchten, führen Regie oder geben das Signal „Foto“.\n\nWenn die Zeit knapp wird\n– Die Vertiefung mit dem heißen Stuhl entfällt. Die Frage nach Toms Wunsch wird in der Reflexion gestellt.\n\nSicherheit\n– Vor dem Berühren fragen, keine Stühle oder Tische besteigen, den Besen nicht über Köpfe schwingen.",
+  "sachanalyse": "Das Standbild\n– Beim Standbild hat ein unsichtbarer Fotograf an einer Textstelle ein Foto gemacht, das stumm nachgestellt wird [[spin10 231–235]]\n– Danach sagen die Figuren in einem Satz, was sie gerade denken [[spin10 231–235]]\n– Ein Weg zum Standbild: Ein Kind formt als Regisseur die anderen wortlos wie Schaufensterpuppen [[spin10 231–235]]\n– Standbilder eignen sich als Ratespiel zu Szenen und als Bildfolge der wichtigsten Stationen [[spin10 231–235]]\n\nSzenisches Spiel als Zugang zum Text\n– Darstellendes Spiel zielt auf eine Aufführung, die szenische Interpretation dient dem tieferen Verstehen eines Textes, die Grenze ist fließend [[spin10 230]]\n– Standbild und Improvisation, szenische Lesung, Hörspiel und Videoclip sind Formen szenischen Sprechens und Spielens [[kmkdp22 13]]\n– Beim Rolleninterview wird eine Figur befragt, zum Beispiel auf dem heißen Stuhl im Sitzkreis [[spin10 231–235]]\n– Beim Hilfs-Ich treten andere hinter die Figur und sprechen ihre Gedanken aus [[spin10 231–235]]\n– Sprechweisen im Chor auszuprobieren baut gerade in unteren Klassen Hemmungen ab [[spin10 231–235]]\n\nRolle der Lehrkraft und Unterstützung\n– Die Lehrkraft organisiert, stellt Aufgaben und sorgt für das Nachdenken danach, sie inszeniert nicht mit fertiger Idee [[spin10 236]]\n– Kinder mit wenig sprachlichem Selbstvertrauen erhalten angemessene Bewährungssituationen im Team, zum Beispiel beim Theaterspiel [[sks 57]]\n– Pantomime arbeitet ohne Worte mit Gestik und Mimik und trainiert auch den Blickkontakt [[sks 73]]",
+  "lernvoraussetzungen": "Die Kinder kennen Gefühlswörter wie froh, traurig und wütend aus dem Alltag und haben Erfahrung mit Vorlesegeschichten. Standbilder und das Sprechen in einer Rolle sind für viele neu. Vor anderen zu spielen kostet manche Kinder Überwindung.",
+  "lv": {
+   "vw": [
+    {
+     "t": "einer vorgelesenen Geschichte folgen",
+     "kb": "sach",
+     "tz": [
+      4
+     ]
+    },
+    {
+     "t": "Gefühlswörter verstehen und zuordnen",
+     "kb": "sach",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "kurz stillstehen und auf ein Signal reagieren",
+     "kb": "selbst",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "in der Gruppe eine Aufgabe übernehmen",
+     "kb": "methode",
+     "tz": [
+      5
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Gefühle kann man nur durch Sprechen zeigen."
+    },
+    {
+     "t": "Spielen bedeutet, viel zu laufen und zu reden, ein stilles Bild gehört nicht dazu."
+    },
+    {
+     "t": "Eine Figur fühlt die ganze Geschichte lang dasselbe."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Gefühlskarten und Satzanfang für Kinder mit Hilfebedarf anbieten",
+     "art": "diff"
+    },
+    {
+     "t": "Regieaufgabe und Begründung mit „weil“ für sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Regel „Erst fragen, dann formen“ und Signal „Foto“ vorher üben",
+     "art": "orga"
+    },
+    {
+     "t": "Gefühlswörter mit Gesichtsbildern an der Tafel zeigen",
+     "art": "sprache"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können beim Bauen eines Standbilds zu einer Szene der Geschichte deutlich sichtbar das Gefühl der eigenen Figur mit Gesicht und Körper darstellen.",
+   "Die Schülerinnen und Schüler können auf ein leises Antippen im Standbild in der Ich-Form einen passenden Gedankensatz der Figur sprechen.",
+   "Die Schülerinnen und Schüler können beim Betrachten der Standbilder der anderen Gruppen mit Blick auf Gesicht und Körper das Gefühl der gezeigten Figuren benennen.",
+   "Die Schülerinnen und Schüler können am Beispiel einer Szene der Geschichte nachvollziehbar begründen, warum sich eine Figur an dieser Stelle so fühlt.",
+   "Die Schülerinnen und Schüler können in der Gruppe als Regiekind oder als Figur rücksichtsvoll die Haltungen im Standbild absprechen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Szenenkarten: Der rote Drachen",
+   "s": {
+    "titel": "Der rote Drachen",
+    "groesse": 16
+   },
+   "bs": [
+    {
+     "typ": "begriffskarten",
+     "karten": "Szene 1 | Tom bekommt von Oma einen roten Drachen. Er packt ihn aus.\nSzene 2 | Der Drachen steigt hoch in den Himmel. Lea schaut zu.\nSzene 3 | Ein Windstoß! Der Drachen hängt oben im Baum.\nSzene 4 | Oma holt den Drachen mit dem Besen herunter. Er ist heil.",
+     "inhalt": "worterkl",
+     "proSeite": "4",
+     "artikel": false,
+     "schnitt": true,
+     "quelle": false
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Meine Figur",
+   "s": {
+    "titel": "Meine Figur",
+    "groesse": 15,
+    "lin": "2"
+   },
+   "bs": [
+    {
+     "typ": "kasten",
+     "titel": "Gefühlswörter",
+     "text": "froh, stolz, aufgeregt, erschrocken, traurig, erleichtert",
+     "stil": "strich"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "So fühlt sich meine Figur. Schreibe ein Gefühlswort.",
+     "niveau": 1,
+     "z": 1,
+     "loesung": "Zum Beispiel: erschrocken"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Male deine Figur: Gesicht und Körper wie im Standbild.",
+     "niveau": 1,
+     "z": 0,
+     "loesung": "Zum Beispiel: Tom mit weit offenen Augen und den Händen am Kopf."
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       ""
+      ]
+     ],
+     "zl": 1,
+     "sp": 1,
+     "kopf": false,
+     "zh": 26
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Schreibe den Gedankensatz deiner Figur. Beginne mit „Ich …“.",
+     "niveau": 2,
+     "z": 2,
+     "loesung": "Zum Beispiel: Ich habe Angst, dass der Drachen kaputt ist."
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Warum fühlt sich deine Figur so? Schreibe mit „weil“.",
+     "niveau": 3,
+     "z": 2,
+     "loesung": "Zum Beispiel: Tom ist erschrocken, weil sein neuer Drachen im Baum hängt."
+    }
+   ]
+  }
+ ]
+}

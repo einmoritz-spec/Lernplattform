@@ -1,0 +1,616 @@
+{
+ "thema": "mathe/schriftliche-multiplikation",
+ "titel": "23 · 14 mit Verstand: Vom Malkreuz zur Rechnung untereinander",
+ "kurz": "Die Kinder suchen die vier Teilaufgaben des Malkreuzes in der schriftlichen Rechnung und erklären, warum die Teilergebnisse versetzt stehen.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Das schriftliche Multiplizieren mit zweistelligen Faktoren aus dem Malkreuz herleiten und verständig ausführen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Zahl und Operation",
+   "quelle": {
+    "id": "th26-m-3",
+    "t": "die schriftlichen Verfahren der Addition (mit bis zu drei Summanden), Subtraktion (mit bis zu zwei Subtrahenden), Multiplikation (mit mehrstelligen Faktoren)"
+   }
+  },
+  "amk": [
+   "Mathematisch darstellen",
+   "Mathematisch argumentieren"
+  ],
+  "kinderziel": "Heute finden wir heraus, wie die Malaufgabe untereinander mit dem Malkreuz zusammenpasst.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit dem Malkreuz",
+     "mass": "richtig",
+     "inhalt": "das Produkt zweier zweistelliger Zahlen",
+     "op": "berechnen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit vorgegebenen Zehnern und Einern im Malkreuz",
+     "erw": "mit einem dreistelligen ersten Faktor"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "durch das farbige Markieren von Malkreuz und Rechnung",
+     "mass": "nachvollziehbar",
+     "inhalt": "die zusammengehörenden Teilergebnisse",
+     "op": "zuordnen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit zwei Farben für die Zehnerzeile und die Einerzeile",
+     "erw": "mit allen vier Teilprodukten in vier Farben"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Beispiel 23 mal 14",
+     "mass": "mit den Wörtern Zehner und Stellenwert",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum das erste Teilergebnis eine Stelle weiter links steht"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „230 steht weiter links, weil …“",
+     "erw": "mit der Frage, warum man die Null nicht schreiben muss"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit der Schrittfolge an der Tafel",
+     "mass": "stellengerecht",
+     "inhalt": "Malaufgaben mit zweistelligem zweiten Faktor schriftlich",
+     "op": "rechnen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mit mathematischen Objekten und Werkzeugen arbeiten"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit den Ein-Stern-Aufgaben ohne Übertrag",
+     "erw": "mit Überträgen, Nullen und dreistelligen Faktoren"
+    },
+    "quelle": {
+     "id": "th26-m-3",
+     "t": "die schriftlichen Verfahren der Addition (mit bis zu drei Summanden), Subtraktion (mit bis zu zwei Subtrahenden), Multiplikation (mit mehrstelligen Faktoren)"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Überschlag und Malkreuz",
+     "mass": "selbstständig",
+     "inhalt": "das eigene Ergebnis",
+     "op": "prüfen"
+    },
+    "th": [
+     "selbst",
+     "methode"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Überschlag zu runden Zahlen",
+     "erw": "mit zwei Kontrollwegen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 10,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zeigt das Bild einer Aula mit Stuhlreihen und schreibt: 23 Reihen mit je 14 Stühlen.\nFragt: „Wie viele Stühle sind das? Schätzt und überschlagt zuerst.“\nLässt einen Rechenweg nennen, den die Kinder schon kennen.\nSchreibt die Forscherfrage an: Wo steckt das Malkreuz in der Rechnung untereinander?",
+    "kinder": "Überschlagen zu zweit, zum Beispiel „20 mal 14 sind 280“.\nSchlagen das Malkreuz vor und erklären, wie man die Zahlen zerlegt.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Bild oder Skizze: 23 Reihen mit je 14 Stühlen"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel mit Forscherfrage"
+     }
+    ],
+    "kommentar": "Die Stuhlreihen geben der Aufgabe eine Vorstellung, der Überschlag eine Kontrolle. Die Kinder starten mit dem Malkreuz, das sie verständig beherrschen sollten [[pkbmsk8a 153]]."
+   },
+   {
+    "phase": "Erarbeitung",
+    "min": 20,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Erkunden"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Teilt das Forscherblatt aus: „Füllt das Malkreuz für 23 mal 14. Rechnet dann die beiden Zeilen zusammen.“\nGeht herum und fragt: „Welche Aufgabe steckt in diesem Feld? Was bedeutet die 200?“\nZeigt an der Tafel zum ersten Mal die Rechnung untereinander, spricht jeden Schritt laut: „Ich fange mit der 1 an, das ist ein Zehner.“",
+    "kinder": "Füllen die vier Felder: 200, 30, 80, 12.\nRechnen die Zeilen: 230 und 92, zusammen 322.\nVergleichen mit dem Überschlag.\nSehen die Rechnung an der Tafel und suchen bekannte Zahlen darin.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "großes Malkreuz und Rechnung nebeneinander an der Tafel"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Das Malkreuz zeigt jede der vier Teilaufgaben als Zahl. So hat die Ziffernrechnung später eine Grundlage, die die Kinder schon verstehen [[pkbsr 5]].",
+    "auftrag": [
+     "15 Minuten",
+     "Rechnet 23 mal 14 im Malkreuz.",
+     "Mit dem Nachbarkind",
+     "Malkreuz auf dem Blatt, Einmaleins-Wissen",
+     "Fertig, wenn beide Zeilensummen und das Ergebnis dastehen.",
+     "Vergleicht mit dem Überschlag.",
+     "Forscherblatt „Das Malkreuz verrät alles“, Aufgabe 1 und 2"
+    ]
+   },
+   {
+    "phase": "Erarbeitung II",
+    "min": 17,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Vormachen"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Schreibt 23 mal 14 untereinander und lässt die Kinder die Schritte mitsprechen.\nStellt den Forscherauftrag: „Färbt gleiche Teilergebnisse im Malkreuz und in der Rechnung.“\nFragt: „Wo ist die 200 und die 30? Warum steht 23 eine Stelle weiter links?“\nHält fest: Die 1 steht für einen Zehner, darum gehört ihr Ergebnis in die Zehnerstelle.",
+    "kinder": "Rechnen selbst: 23 mal 1 und 23 mal 4, dann addieren.\nMarkieren: 230 ist die Zehnerzeile (200 und 30), 92 die Einerzeile (80 und 12).\nErklären mit den Satzanfängen, warum die Null nicht geschrieben werden muss.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel mit farbigen Kreiden"
+     }
+    ],
+    "kommentar": "Gleiche Farben machen die Verbindung sichtbar [[pkbmsk8a 153]]. Die Fragen nach den weggelassenen Nullen und dem Versetzen treffen den Kern des Verfahrens [[pkbmsk8a 153]].",
+    "auftrag": [
+     "10 Minuten",
+     "Rechne untereinander und färbe Gleiches gleich.",
+     "Mit dem Nachbarkind",
+     "Zwei Farbstifte, Tafelbild",
+     "Fertig, wenn jede Farbe an zwei Stellen zu sehen ist.",
+     "Zeigt einem anderen Paar eure Farben.",
+     "Forscherblatt, Aufgabe 3 bis 5"
+    ]
+   },
+   {
+    "phase": "Bewegungspause",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [],
+    "lehrer": "Ruft Zehner und Einer: „Zehner stehen auf, Einer hocken!“",
+    "kinder": "Stehen bei einem Zehner und hocken bei einem Einer.",
+    "medien": [],
+    "kommentar": "Die Bewegung wiederholt den Unterschied zwischen Zehner und Einer, der für das Versetzen entscheidend ist."
+   },
+   {
+    "phase": "Übung",
+    "min": 22,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     4,
+     5
+    ],
+    "lehrer": "Stellt die drei Sternstufen vor: „Beginnt dort, wo ihr sicher seid.“\nLässt unsichere Kinder zuerst im Malkreuz rechnen und dann untereinander.\nFragt: „Welche Stelle gehört zu diesem Teilergebnis?“\nSpricht Kinder, die Überträge vergessen, auf die Finger-Merkhilfe an.",
+    "kinder": "Wählen eine Sternstufe und überschlagen zuerst.\nRechnen untereinander und merken sich Überträge mit den Fingern.\nKontrollieren mit dem Malkreuz oder dem Überschlag und vergleichen zu zweit.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     },
+     {
+      "typ": "werkz",
+      "ref": "laut",
+      "name": "Lautstärke"
+     }
+    ],
+    "kommentar": "Der Aufbau ohne Übertrag, mit Übertrag und mit Null folgt der Abfolge für das Üben [[pkbmsk8a 154]]. Der Übertrag wird mit den Fingern gemerkt, statt ihn zu notieren, weil Notizen zu Fehlern führen können [[pkbmsk8a 153]].",
+    "auftrag": [
+     "18 Minuten",
+     "Überschlage, rechne untereinander und prüfe.",
+     "Allein, dann mit dem Nachbarkind",
+     "Malkreuz zur Kontrolle, Tafelbild",
+     "Fertig, wenn eine Sternstufe vollständig und geprüft ist.",
+     "Vergleiche mit Malkreuz und Überschlag.",
+     "Übungsblatt „Untereinander mit Sternen“"
+    ]
+   },
+   {
+    "phase": "Sicherung",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3,
+     5
+    ],
+    "lehrer": "Schreibt eine Rechnung an, bei der 23 und 92 direkt untereinander stehen und 115 als Ergebnis.\nFragt nach einer Denkpause: „Kann das stimmen? Prüft mit dem Überschlag.“\nLässt erklären, was verrutscht ist, und die Rechnung richtig schreiben.",
+    "kinder": "Überschlagen: „20 mal 14 sind 280, 115 ist viel zu klein.“\nEntdecken: Die 23 gehört zum Zehner und muss eine Stelle weiter links stehen.\nRechnen richtig: 322.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel mit der Fehlerrechnung zu 23 mal 14"
+     }
+    ],
+    "kommentar": "Nicht stellengerecht notierte Teilergebnisse sind ein häufiger Fehler [[pkbmsk8a 155]]. Der Überschlag deckt ihn auf, ohne alles neu zu rechnen."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl",
+     "ea"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Exit-Ticket"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Gibt jedem Kind einen Zettel: „Rechne 12 mal 13 untereinander und schreibe einen Satz: Warum steht das erste Ergebnis weiter links?“\nFragt zum Schluss: „Wann würdet ihr lieber das Malkreuz nehmen?“",
+    "kinder": "Rechnen 156 und schreiben ihren Satz.\nNennen Aufgaben, bei denen das Malkreuz oder der Kopf schneller ist.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Exit-Ticket: kleiner Zettel je Kind"
+     }
+    ],
+    "kommentar": "Das Ticket zeigt, wer das Versetzen verstanden hat. Die Frage nach dem besten Weg erinnert daran, dass das Verfahren nur eine Rechenmethode unter mehreren ist [[pkbhsm 1]]."
+   }
+  ],
+  "material": "Je Kind: Forscherblatt, Übungsblatt mit Sternstufen, zwei Farbstifte, kleiner Zettel für das Exit-Ticket\nFür die Tafel: Bild oder Skizze der Stuhlreihen, farbige Kreiden, Fehlerrechnung zu 23 mal 14",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Die schriftliche Rechnung enthält dieselben Teilprodukte wie das Malkreuz, nur stellengerecht und kürzer notiert.\n– Die Kinder rechnen erst im Malkreuz und vergleichen dann, die Regel wird nicht vorweg erklärt.\n\nDifferenzierung\n– Basis: Ein-Stern-Aufgaben ohne Übertrag, zuerst Malkreuz, dann untereinander.\n– Erweitert: Nullen im Faktor, dreistellige erste Faktoren, Ziffernkarten-Aufgabe zum größten Produkt.\n– Sprache: Wortspeicher mit Faktor, Teilergebnis, Zehnerstelle, Einerstelle.\n\nWenn die Zeit knapp wird\n– Die Bewegungspause bleibt, die Ziffernkarten-Aufgabe wird Zusatz für zu Hause.\n– Die Reflexion mit Exit-Ticket bleibt.",
+  "sachanalyse": "Das Verfahren\n– Die Faktoren stehen nebeneinander, jede Ziffer des zweiten Faktors wird mit jeder Ziffer des ersten multipliziert [[pkbsr 5]]\n– Begonnen wird mit dem größten Stellenwert des zweiten Faktors, die Teilprodukte stehen stellengerecht darunter [[pkbsr 5]]\n– Gerechnet wird nur im kleinen Einmaleins [[pkbsr 5]]\nMalkreuz und schriftliche Rechnung\n– Beim halbschriftlichen Rechnen stehen die Teilaufgaben als ganze Zahlen im Malkreuz, schriftlich wird ziffernweise notiert [[pkbsr 5]]\n– Beim Vergleich klären sich Fragen wie: Warum kann man die Nullen weglassen, und warum schreibt man die Produkte versetzt? [[pkbmsk8a 153]]\n– Beide Rechnungen nebeneinander mit gleichen Farben für gleiche Teilprodukte zeigen die Verbindung [[pkbmsk8a 153]]\nBesonderheiten und Üben\n– Die Multiplikation ist komplexer als Plus und Minus, weil die Verrechnung der Stellenwerte nicht sichtbar bleibt [[pkbmsk8a 153]]\n– Zur Kontrolle rechnet man dieselbe Aufgabe mit Malkreuz und schriftlich [[pkbmsk8a 153]]\n– Geübt wird erst ohne, dann mit Übertrag, dann mit Null im Faktor [[pkbmsk8a 154]]\nTypische Fehler\n– Stellenwerte werden beim Notieren der Teilergebnisse vertauscht [[pkbmsk8a 155]]\n– Überträge werden vergessen oder nicht verrechnet [[pkbmsk8a 156]]",
+  "lernvoraussetzungen": "Die Kinder beherrschen das kleine Einmaleins, das Multiplizieren mit Zehnerzahlen, das halbschriftliche Malkreuz und die schriftliche Addition.",
+  "lv": {
+   "vw": [
+    {
+     "t": "das kleine Einmaleins sicher anwenden",
+     "kb": "sach",
+     "tz": [
+      1,
+      4
+     ]
+    },
+    {
+     "t": "mit Zehnerzahlen multiplizieren, zum Beispiel 20 mal 4",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "mehrere Zahlen schriftlich addieren",
+     "kb": "sach",
+     "tz": [
+      4
+     ]
+    },
+    {
+     "t": "eine Rechnung mit Überschlag prüfen",
+     "kb": "methode",
+     "tz": [
+      5
+     ]
+    },
+    {
+     "t": "eine Sternstufe selbst wählen",
+     "kb": "selbst",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Manche Kinder schreiben die Teilergebnisse nicht stellengerecht untereinander.",
+     "b": [
+      "pkbmsk8a",
+      "155"
+     ]
+    },
+    {
+     "t": "Manche Kinder vergessen Überträge.",
+     "b": [
+      "pkbmsk8a",
+      "156"
+     ]
+    }
+   ],
+   "kons": [
+    {
+     "t": "Unsichere Kinder rechnen zuerst im Malkreuz",
+     "art": "diff"
+    },
+    {
+     "t": "Drei Sternstufen und eine Ziffernkarten-Aufgabe anbieten",
+     "art": "diff"
+    },
+    {
+     "t": "Wortspeicher zu Zehnerstelle und Einerstelle aushängen",
+     "art": "sprache"
+    },
+    {
+     "t": "Malkreuz und Rechnung nebeneinander an der Tafel stehen lassen",
+     "art": "material"
+    },
+    {
+     "t": "Zettel für das Exit-Ticket bereitlegen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann mit dem Malkreuz richtig das Produkt zweier zweistelliger Zahlen berechnen.",
+   "Der Schüler kann durch das farbige Markieren von Malkreuz und Rechnung nachvollziehbar die zusammengehörenden Teilergebnisse zuordnen.",
+   "Der Schüler kann am Beispiel 23 mal 14 mit den Wörtern Zehner und Stellenwert begründen, warum das erste Teilergebnis eine Stelle weiter links steht.",
+   "Der Schüler kann mit der Schrittfolge an der Tafel stellengerecht Malaufgaben mit zweistelligem zweiten Faktor schriftlich rechnen.",
+   "Der Schüler kann mit Überschlag und Malkreuz selbstständig das eigene Ergebnis prüfen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Forscherblatt: Das Malkreuz verrät alles",
+   "s": {
+    "titel": "Das Malkreuz verrät alles",
+    "groesse": 13,
+    "lin": "3"
+   },
+   "bs": [
+    {
+     "typ": "rechentabelle",
+     "anw": "Fülle das Malkreuz für 23 · 14.",
+     "op": "·",
+     "oben": [
+      20,
+      3
+     ],
+     "links": [
+      10,
+      4
+     ],
+     "zeilen": 2,
+     "spalten": 2
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Rechne die beiden Zeilen zusammen und dann das Ergebnis.",
+     "loesung": "Zehnerzeile: 200 + 30 = 230. Einerzeile: 80 + 12 = 92. Zusammen: 230 + 92 = 322.",
+     "z": 3
+    },
+    {
+     "typ": "schriftlich",
+     "anw": "Rechne untereinander. Färbe gleiche Teilergebnisse wie im Malkreuz.",
+     "op": "·",
+     "items": [
+      {
+       "zs": [
+        23,
+        14
+       ]
+      }
+     ],
+     "plusZ": 2
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Warum steht das erste Teilergebnis eine Stelle weiter links?",
+     "loesung": "Die 1 in der 14 ist ein Zehner. 23 mal 10 sind 230, darum gehört die 23 in die Zehnerstelle.",
+     "z": 2
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Wo steht die Null, die man sich denken kann?",
+     "loesung": "Rechts neben der 23 an der Einerstelle: 230.",
+     "z": 2
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Übungsblatt: Untereinander mit Sternen",
+   "s": {
+    "titel": "Untereinander mit Sternen",
+    "groesse": 13,
+    "lin": "3"
+   },
+   "bs": [
+    {
+     "typ": "schriftlich",
+     "anw": "Überschlage, dann rechne. Kontrolliere mit dem Malkreuz.",
+     "op": "·",
+     "items": [
+      {
+       "zs": [
+        21,
+        13
+       ]
+      },
+      {
+       "zs": [
+        32,
+        12
+       ]
+      },
+      {
+       "zs": [
+        42,
+        11
+       ]
+      }
+     ],
+     "niveau": 1,
+     "plusZ": 2
+    },
+    {
+     "typ": "schriftlich",
+     "anw": "Jetzt mit Überträgen.",
+     "op": "·",
+     "items": [
+      {
+       "zs": [
+        46,
+        23
+       ]
+      },
+      {
+       "zs": [
+        57,
+        34
+       ]
+      },
+      {
+       "zs": [
+        68,
+        25
+       ]
+      }
+     ],
+     "niveau": 2,
+     "plusZ": 2
+    },
+    {
+     "typ": "schriftlich",
+     "anw": "Mit Null und dreistelligem Faktor.",
+     "op": "·",
+     "items": [
+      {
+       "zs": [
+        35,
+        20
+       ]
+      },
+      {
+       "zs": [
+        204,
+        13
+       ]
+      },
+      {
+       "zs": [
+        146,
+        32
+       ]
+      }
+     ],
+     "niveau": 3,
+     "plusZ": 2
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Ziffernkarten 1, 2, 3 und 4: Lege zwei zweistellige Zahlen mit möglichst großem Ergebnis. Probiere.",
+     "niveau": 3,
+     "loesung": "Am größten ist 41 · 32 = 1312.",
+     "z": 3
+    }
+   ]
+  }
+ ]
+}

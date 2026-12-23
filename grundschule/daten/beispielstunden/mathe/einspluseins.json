@@ -1,0 +1,447 @@
+{
+ "thema": "mathe/einspluseins",
+ "titel": "Verdoppeln hilft: Aus 6 + 6 wird 6 + 7",
+ "kurz": "Die Kinder legen Verdopplungsaufgaben am Zwanzigerfeld, ändern ein Plättchen und erklären, wie eine leichte Aufgabe eine schwere löst.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Schwierige Plusaufgaben aus Verdopplungsaufgaben ableiten und sicher lösen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Zahl und Operation",
+   "quelle": {
+    "id": "th26-m-3",
+    "t": "Aufgaben mündlich und halbschriftlich unter Anwendung verschiedener Rechenstrategien (z. B. Ableiten, schrittweises Rechnen, Hilfsaufgabe nutzen) sicher lösen"
+   }
+  },
+  "amk": [
+   "Mathematisch argumentieren",
+   "Mathematisch darstellen"
+  ],
+  "kinderziel": "Heute hilft uns eine leichte Aufgabe, eine schwere zu lösen.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Zwanzigerfeld mit Plättchen in zwei Farben",
+     "mass": "richtig",
+     "inhalt": "Verdopplungsaufgaben bis 10 + 10",
+     "op": "lösen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mit mathematischen Objekten und Werkzeugen arbeiten"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit den Aufgaben bis 5 + 5 und gelegten Plättchen",
+     "erw": "mit allen Aufgaben bis 10 + 10 ohne Material"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "durch Dazulegen oder Wegnehmen eines Plättchens",
+     "mass": "richtig",
+     "inhalt": "Nachbaraufgaben aus einer Verdopplungsaufgabe",
+     "op": "ableiten"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Plättchenbild vor Augen und „eins dazu“",
+     "erw": "mit Nachbaraufgaben, bei denen ein Plättchen weggenommen wird, wie 8 + 7 aus 8 + 8"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Hilfe des Plättchenbildes",
+     "mass": "nachvollziehbar",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum das Ergebnis von 6 + 7 um 1 größer ist als das von 6 + 6"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "indem er auf das eine zusätzliche Plättchen zeigt",
+     "erw": "mit zwei verschiedenen Verdopplungsaufgaben für 7 + 8"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "bei einer neuen Aufgabe",
+     "mass": "passend",
+     "inhalt": "eine hilfreiche Verdopplungsaufgabe",
+     "op": "auswählen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mit mathematischen Objekten und Werkzeugen arbeiten"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit der Auswahl aus zwei vorgegebenen Verdopplungsaufgaben",
+     "erw": "mit der freien Wahl und dem Vergleich mit einem anderen Rechenweg"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Hängt die Aufgabenkarten gemischt an die Tafel. Fragt: „Welche Aufgaben wisst ihr sofort? Welche sind noch schwer?“\nZeichnet zwei Felder „weiß ich“ und „muss ich überlegen“ und lässt die Karten einordnen. Fragt: „Woran erkennst du, dass 6 + 6 leicht ist?“\nZeigt auf 6 + 7: „Könnte uns eine leichte Aufgabe helfen?“",
+    "kinder": "Ordnen die Karten und begründen, zum Beispiel „6 + 6 ist leicht, zweimal das Gleiche“.\nVermuten, ob und wie 6 + 6 bei 6 + 7 hilft.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel mit zwei Feldern und Magneten"
+     }
+    ],
+    "kommentar": "Die Kinder benennen ihre eigenen sicheren Aufgaben und finden so den Ausgangspunkt für die schwereren [[gallin12 17]]. Das Sortieren nach leicht und schwer zeigt nebenbei, welche Verdopplungen schon sitzen [[pka11b 2]]."
+   },
+   {
+    "phase": "Bearbeitungsphase",
+    "min": 15,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Erkunden",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1,
+     2,
+     3
+    ],
+    "lehrer": "Legt mit einem Kind 6 rote Plättchen oben und 6 blaue unten. Fragt: „Wie viele? Was passiert, wenn ich ein blaues dazulege?“ Lässt die neue Aufgabe nennen.\nGeht herum und fragt: „Welches Plättchen ist neu? Was bleibt gleich?“\nHilft bei unsicheren Paaren mit den Aufgaben bis 5 + 5.",
+    "kinder": "Legen Verdopplungsaufgaben mit zwei Farben, legen ein Plättchen dazu oder nehmen eines weg und rechnen.\nSagen dem Nachbarkind: „6 + 6 ist 12, dann ist 6 + 7 eins mehr, also 13.“\nSchreiben die Ergebnisse auf das Blatt.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar: Zwanzigerfeld mit 20 Plättchen in Rot und Blau"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Beim Legen sieht man, dass sich nur ein Summand um 1 ändert: Das ist die Nachbaraufgabe [[pkarsv 38]]. Das Plättchenbild hält die Beziehung fest und hilft gegen den Fehler, die Änderung in die falsche Richtung zu verrechnen [[pkagah 2]].",
+    "auftrag": [
+     "14 Minuten",
+     "Legt die Aufgaben, rechnet und sprecht euren Weg.",
+     "Mit dem Nachbarkind, abwechselnd legen und erklären",
+     "Zwanzigerfeld, zwei Farben, Satzmuster „… ist …, dann ist … eins mehr“",
+     "Fertig, wenn alle Aufgaben mit einem und zwei Sternen gelöst sind.",
+     "Legt die Aufgabe zum Prüfen noch einmal.",
+     "Blatt „Verdoppeln hilft“"
+    ]
+   },
+   {
+    "phase": "Präsentationsphase",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Bittet zwei Paare, 6 + 7 und 8 + 7 an der Tafel zu legen. Fragt: „Welche leichte Aufgabe habt ihr genutzt? Mehr oder weniger?“\nLässt Unterschiede besprechen: „Geht es auch von 7 + 7 aus?“",
+    "kinder": "Zeigen ihren Weg und sagen, ob sie ein Plättchen dazugelegt oder weggenommen haben.\nVergleichen mit einem anderen Weg, etwa 8 + 7 aus 7 + 7 mit eins dazu.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "großes Zwanzigerfeld mit Magnetplättchen"
+     }
+    ],
+    "kommentar": "Zwei Wege zur selben Aufgabe zeigen: Es gibt nicht nur eine richtige Hilfsaufgabe. Nicht jedes Kind muss alle Wege beherrschen, ein sicherer Weg genügt."
+   },
+   {
+    "phase": "Ergebnissicherung",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Entwickelt an der Tafel das Bild 6 + 6 = 12 und 6 + 7 = 13 mit farbig markiertem Plättchen.\nSchreibt den Merksatz: „Eine leichte Aufgabe hilft. Eins mehr in der Aufgabe, eins mehr im Ergebnis.“",
+    "kinder": "Lesen den Merksatz und zeigen das Plättchen, das den Unterschied macht.\nNennen weitere Paare, zum Beispiel 9 + 9 und 9 + 8.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel und Magnetplättchen"
+     }
+    ],
+    "kommentar": "Die verknappte Darstellung hält die Strategie fest, nicht nur das Ergebnis. So lässt sie sich später auf neue Aufgaben übertragen."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Zeigt die Karte 7 + 8: „Welche leichte Aufgabe hilft dir? Zeig erst das Ergebnis, wenn ich klatsche.“\nLässt zwei Wege nennen und begründen.\nDaumenprobe: „Ich kann mir eine leichte Aufgabe suchen, die mir hilft.“",
+    "kinder": "Wählen eine Verdopplung, nennen das Ergebnis 15 und erklären ihren Weg.\nSchätzen sich mit dem Daumen ein.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "Zwanzigerfeld zum Zeigen"
+     }
+    ],
+    "kommentar": "Die neue Aufgabe prüft, ob die Kinder die Strategie selbst wählen. Wer noch zählt, wird sichtbar und bekommt in der nächsten Stunde Zeit am Feld."
+   }
+  ],
+  "material": "Je Paar: Zwanzigerfeld, je 10 rote und blaue Plättchen, Blatt „Verdoppeln hilft“\nFür die Tafel: Aufgabenkarten (Blatt „Aufgabenkarten“ ausschneiden), zwei Felder „weiß ich“ und „muss ich überlegen“, großes Zwanzigerfeld, Magnetplättchen\nTimer",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine Strategie: Aus einer sicheren Verdopplung wird durch eins dazu oder eins weg eine neue Aufgabe. Der Zehnerübergang wird hier nicht als eigene Technik eingeführt.\n– Die Kinder sprechen ihren Weg, auch wenn das Ergebnis schon bekannt ist.\n\nDifferenzierung\n– Basis: Aufgaben bis 5 + 5, Plättchen bleiben liegen, nur „eins dazu“.\n– Erweitert: „eins weg“, zwei Wege für 7 + 8, freie Wahl der Hilfsaufgabe.\n– Sprache: Satzmuster an der Tafel, Wörter Verdopplung, Nachbaraufgabe mit Bild.\n– Schnelle Paare erfinden eigene Paare aus Verdopplung und Nachbaraufgabe.\n\nWenn die Zeit knapp wird\n– Die Präsentation beschränkt sich auf 6 + 7, die Reflexion bleibt.",
+  "sachanalyse": "Ableiten statt Zählen\n– Ergebnisse lassen sich aus beherrschten Aufgaben ableiten [[pkarsv 38]]\n– Bei Nachbaraufgaben wird einer der beiden Summanden um 1 verändert [[pkarsv 38]]\n– 7 + 8 kann über 7 + 7 oder 8 + 8 erschlossen werden, „Verdoppeln plus oder minus 1“ heißt auch Fastverdoppeln [[pka11t 1]]\n– Zählendes Rechnen ist anfangs normal, deutlich über den Anfang des 2. Schuljahres hinaus ein Zeichen für besondere Schwierigkeiten [[pkarsv 38]]\nKernaufgaben\n– Verdopplungsaufgaben zählen zu den einfachen Aufgaben, ihre Struktur wird am Zwanzigerfeld erarbeitet [[pkabk 11]]\n– Wer 8 + 8 = 16 sicher weiß, löst 7 + 8 mit „eins weniger“ [[gallin12 17]]\nMaterial und Fehler\n– Das Zwanzigerfeld steht beim Arbeiten im Vordergrund [[pkarsv 36]]\n– Beim Fehler um 1 bei Nachbaraufgaben wird die Änderung in falscher Richtung verrechnet, Plättchen im Zwanzigerfeld machen die Beziehung sichtbar [[pkagah 2]]\nÜben\n– Spätestens am Ende der Schuleingangsphase sollen alle Kinder das kleine Einspluseins automatisiert wiedergeben [[pkarsv 36]]\n– Die Automatisierung steht am Ende des Lernprozesses, nach grundlegendem, vernetzendem und entdeckendem Üben [[pka11b 2]]",
+  "lernvoraussetzungen": "Die Kinder können Plusaufgaben bis 20 mit Material lösen und kennen das Zwanzigerfeld mit seinen zwei Zehnerreihen. Einige Verdopplungsaufgaben wissen sie auswendig. Sie zu nutzen, um andere Aufgaben zu lösen, ist neu.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Plusaufgaben bis 20 mit Plättchen legen und lösen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "einige Verdopplungsaufgaben bis 10 + 10 wissen",
+     "kb": "sach",
+     "tz": [
+      1,
+      4
+     ]
+    },
+    {
+     "t": "den eigenen Rechenweg in einem Satz sagen",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "zu zweit abwechselnd arbeiten",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Manche Kinder verrechnen die Änderung um 1 in die falsche Richtung.",
+     "b": [
+      "pkagah",
+      "2"
+     ]
+    },
+    {
+     "t": "Manche Kinder rechnen weiterzählend und vertun sich um 1.",
+     "b": [
+      "pkarsv",
+      "38"
+     ]
+    }
+   ],
+   "kons": [
+    {
+     "t": "Aufgaben bis 5 + 5 und Plättchen für unsichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Minus-eins-Nachbarn und zwei Wege für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Satzmuster „… ist …, dann ist … eins mehr“ aufhängen",
+     "art": "sprache"
+    },
+    {
+     "t": "Aufgabenkarten vorher ausschneiden, Plättchen je Paar abzählen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann am Zwanzigerfeld mit Plättchen in zwei Farben richtig Verdopplungsaufgaben bis 10 + 10 lösen.",
+   "Der Schüler kann durch Dazulegen oder Wegnehmen eines Plättchens richtig Nachbaraufgaben aus einer Verdopplungsaufgabe ableiten.",
+   "Der Schüler kann mit Hilfe des Plättchenbildes nachvollziehbar begründen, warum das Ergebnis von 6 + 7 um 1 größer ist als das von 6 + 6.",
+   "Der Schüler kann bei einer neuen Aufgabe passend eine hilfreiche Verdopplungsaufgabe auswählen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Verdoppeln hilft",
+   "s": {
+    "titel": "Verdoppeln hilft",
+    "groesse": 15
+   },
+   "bs": [
+    {
+     "typ": "zwanzigerfeld",
+     "anw": "Rechne. Nutze die Verdopplung.",
+     "modus": "verdoppeln",
+     "feld": "20",
+     "niveau": 1,
+     "items": [
+      {
+       "a": 5,
+       "b": 5
+      },
+      {
+       "a": 5,
+       "b": 6
+      },
+      {
+       "a": 6,
+       "b": 6
+      },
+      {
+       "a": 6,
+       "b": 7
+      }
+     ]
+    },
+    {
+     "typ": "zwanzigerfeld",
+     "anw": "Rechne. Nutze die Verdopplung.",
+     "modus": "verdoppeln",
+     "feld": "20",
+     "niveau": 2,
+     "items": [
+      {
+       "a": 8,
+       "b": 8
+      },
+      {
+       "a": 8,
+       "b": 7
+      }
+     ]
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Warum ist 6 + 7 um 1 größer als 6 + 6?",
+     "niveau": 2,
+     "z": 1,
+     "lin": "1",
+     "loesung": "Ein Plättchen kommt dazu."
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Finde zwei leichte Aufgaben für 7 + 8.",
+     "niveau": 3,
+     "z": 1,
+     "lin": "1",
+     "loesung": "7 + 7 und 8 + 8"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Aufgabenkarten",
+   "s": {
+    "titel": "Leicht oder schwer?",
+    "groesse": 16,
+    "kopf": {
+     "name": false,
+     "datum": false,
+     "klasse": false,
+     "nr": false
+    },
+    "seitenzahl": false
+   },
+   "bs": [
+    {
+     "typ": "wortkarten",
+     "woerter": "5 + 5, 5 + 6, 6 + 6, 6 + 7, 8 + 8, 8 + 7, 9 + 9, 7 + 8",
+     "proZeile": 2,
+     "artikel": false,
+     "groesse": 4
+    }
+   ]
+  }
+ ]
+}

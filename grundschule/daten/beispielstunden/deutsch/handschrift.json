@@ -1,0 +1,409 @@
+{
+ "thema": "deutsch/handschrift",
+ "titel": "Wo hebst du den Stift? Wir erforschen unsere Schrift",
+ "kurz": "Die Kinder untersuchen, wo sie beim Schreiben absetzen, probieren Verbindungen aus und beurteilen ihre Schrift mit drei Fragen.",
+ "klasse": "3",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Mit einer gut lesbaren eigenen Handschrift flüssig schreiben",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "selbst"
+   ],
+   "kb": "Schreiben",
+   "quelle": {
+    "id": "th26-d-9",
+    "t": "automatisiert und in einem angemessenen Tempo mit einer gut lesbaren individuellen Handschrift schreiben"
+   }
+  },
+  "grobziel2": "Über die eigene Schrift und ihre Buchstabenverbindungen genau nachdenken",
+  "grobMeta2": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Sprache und Sprachgebrauch untersuchen",
+   "quelle": {
+    "id": "th10-d-8",
+    "t": "über Schrift reflektieren"
+   }
+  },
+  "kinderziel": "Heute findest du heraus, wo du beim Schreiben den Stift hebst und was deine Schrift leichter macht.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim dreimaligen zügigen Schreiben eines Wortes",
+     "mass": "genau",
+     "inhalt": "die Stellen, an denen sie den Stift heben,",
+     "op": "markieren"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "I",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "mit einem kurzen Wort wie Nest, bei Bedarf mit gemeinsamem Ansehen",
+     "erw": "mit zwei Wörtern und dem Vergleich, ob sie immer an derselben Stelle absetzen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Ausprobieren von Buchstabenpaaren",
+     "mass": "begründet",
+     "inhalt": "die Verbindungen, die ihnen das Schreiben leichter machen,",
+     "op": "auswählen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "mit den Paaren ch, el und ie und dem Partnerkind",
+     "erw": "mit den sechs Paaren und dem Unterschied zwischen ch und nd in eigenen Worten"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Abschreiben eines Satzes",
+     "mass": "gut lesbar und ohne Stocken",
+     "inhalt": "den Satz in ihrer eigenen Schrift",
+     "op": "schreiben"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "kb": "Schreiben",
+    "diff": {
+     "an": true,
+     "basis": "auf der Lineatur, mit der sie sicher sind, und in ruhigem Tempo",
+     "erw": "in höherem Tempo, ohne dass die Lesbarkeit leidet"
+    },
+    "quelle": {
+     "id": "th26-d-9",
+     "t": "automatisiert und in einem angemessenen Tempo mit einer gut lesbaren individuellen Handschrift schreiben"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit drei Fragen zu Formklarheit, Lesbarkeit und Schwung",
+     "mass": "an eigenen Beispielen",
+     "inhalt": "die eigene Schrift",
+     "op": "einschätzen"
+    },
+    "th": [
+     "selbst",
+     "sozial"
+    ],
+    "ab": "III",
+    "kb": "Schreiben",
+    "diff": {
+     "an": true,
+     "basis": "mit den Sternen und dem schönsten Wort",
+     "erw": "mit einem Vorsatz für die nächste Woche und einem Beleg aus der Probe"
+    },
+    "quelle": {
+     "id": "th26-d-9",
+     "t": "ihre individuelle Handschrift und graphomotorischen Fähigkeiten reflektieren (z. B. in Schriftgesprächen)"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Schreibt an die Tafel zügig „Eichhörnchen“ und dann noch einmal Buchstabe für Buchstabe, ganz langsam und abgemalt.\nFragt: „Was habt ihr gesehen? Wann habe ich den Stift gehoben?“\nSammelt Antworten und nennt das Ziel: „Heute forscht jeder an seiner Schrift: Wo hebe ich den Stift und was hilft mir beim Schreiben?“",
+    "kinder": "Beschreiben die beiden Arten, zum Beispiel „Beim zweiten Mal hast du ganz oft angehalten“.\nVermuten, wo sie selbst absetzen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel mit dem Wort „Eichhörnchen“"
+     }
+    ],
+    "kommentar": "Der direkte Vergleich zweier Schreibweisen macht den Stiftlauf sichtbar. Es gibt kein richtig oder falsch, so entsteht echte Forscherfrage.",
+    "kommentarAp": "Die Lehrkraft zeigt ihre eigene Schrift und lädt zum Genauhinschauen ein. Das nimmt Kindern die Scheu, über Schrift zu sprechen."
+   },
+   {
+    "phase": "Forschungsphase",
+    "min": 14,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerinterview"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Teilt das Blatt „Wo hebst du den Stift?“ aus. Betont: „So schnell, wie es noch lesbar ist. Nicht abmalen.“\nKontrolliert Sitzhaltung und Heftlage, bei Linkshändigen Platz links und das Blatt nach rechts gedreht.\nFragt beim Herumgehen: „Zeig mir, wo dein Stift in der Luft war.“",
+    "kinder": "Schreiben das Wort dreimal, zeichnen die Absetzstellen ein und vergleichen mit dem Partnerkind.\nProbieren die Buchstabenpaare verbunden aus und kreisen ein, was leicht geht.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Das Forschen am eigenen Wort zeigt jedem Kind, wie es selbst schreibt. Der Vergleich macht deutlich, dass es verschiedene gute Wege gibt.",
+    "kommentarAp": "Kein Kind wird korrigiert. Die Ergebnisse sind persönliche Beobachtungen und dürfen verschieden sein.",
+    "auftrag": [
+     "14 Minuten",
+     "Schreibe das Wort dreimal, markiere die Absetzstellen und probiere die Buchstabenpaare aus.",
+     "Zuerst allein, dann mit dem Partnerkind",
+     "Blatt mit vier Schritten, Lehrkraft bei der Sitzhaltung",
+     "Fertig, wenn Striche eingezeichnet sind und die Paare ausprobiert wurden.",
+     "Sprecht darüber, was ihr gleich und was ihr verschieden macht.",
+     "Blatt „Wo hebst du den Stift?“"
+    ]
+   },
+   {
+    "phase": "Austauschphase",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Galeriegang",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Lässt die Blätter auslegen und die Kinder kurz herumgehen: „Sucht eine Stelle, an der ein Kind anders abgesetzt hat.“\nSammelt an der Tafel unter „geht gut verbunden“ die genannten Paare.\nFragt: „Warum lässt sich ch leichter verbinden als nd?“\nHält fest: Verbinden, wo es die Bewegung leichter macht.",
+    "kinder": "Sehen sich die Schriften an und berichten: „Lina hebt nach Eich ab, ich erst nach dem h.“\nNennen Paare und begründen, zum Beispiel „Bei ch geht der Stift gleich weiter“.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafelbild: Paare, die gut verbunden gehen"
+     }
+    ],
+    "kommentar": "Die Kinder sehen, dass Absetzen normal ist. Die Regel entsteht aus ihren Beobachtungen und wird nicht vorgegeben.",
+    "kommentarAp": "Wertschätzendes Schauen: Jeder berichtet nur, was anders ist, ohne eine Schrift als schlechter zu bezeichnen."
+   },
+   {
+    "phase": "Anwendungsphase",
+    "min": 8,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben",
+     "Selbstkontrolle"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Teilt das Blatt „Schau auf deine Schrift“ aus und sagt: „Verbinde dort, wo es dir hilft. Schreibe zügig und lesbar.“\nErinnert an die drei Fragen und hilft bei der Einschätzung.",
+    "kinder": "Schreiben den Satz, unterstreichen ihr schönstes Wort und beantworten die drei Fragen mit Sternen. Das Partnerkind kreuzt daneben an.\nSchnelle Kinder schreiben ihn ein zweites Mal schneller und prüfen die Lesbarkeit.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     }
+    ],
+    "kommentar": "Die neue Einsicht wird sofort angewendet. Die drei Fragen lenken den Blick auf Merkmale der Schrift und nicht auf Schönheit.",
+    "kommentarAp": "Die Kinder beurteilen sich selbst und erleben, dass auch ihre eigene Schrift Stärken hat.",
+    "auftrag": [
+     "8 Minuten",
+     "Schreibe den Satz und prüfe deine Schrift mit den drei Fragen.",
+     "Allein, dann mit dem Partnerkind",
+     "Die drei Fragen auf dem Blatt, die Paare an der Tafel",
+     "Fertig, wenn der Satz geschrieben und alle drei Fragen beantwortet sind.",
+     "Das Partnerkind schaut auf dein Blatt und kreuzt Sterne an.",
+     "Blatt „Schau auf deine Schrift“"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Fragt: „Was hat dir beim Schreiben heute geholfen?“ und „Was willst du in dieser Woche üben?“\nLässt mit dem Daumen einschätzen: „Ich weiß, wo ich den Stift hebe.“\nKündigt an: Nach einer Woche schreiben alle den Satz noch einmal und vergleichen.",
+    "kinder": "Nennen eine Entdeckung, zum Beispiel „Bei mir geht ie verbunden besser“, und einen Vorsatz.\nSchätzen sich mit dem Daumen ein.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafelbild mit den Paaren"
+     }
+    ],
+    "kommentar": "Der Vorsatz macht aus der Beobachtung ein eigenes Lernziel. Die Wiederholung an einem anderen Tag zeigt, was sich verändert.",
+    "kommentarAp": "Die Kinder entscheiden selbst, woran sie arbeiten wollen. Das stärkt die Verantwortung für die eigene Schrift."
+   }
+  ],
+  "material": "Für jedes Kind: Blatt „Wo hebst du den Stift?“ und Blatt „Schau auf deine Schrift“, sein gewohnter Stift\nFür die Lehrkraft: Tafel mit dem Wort „Eichhörnchen“ in zwei Schreibweisen, Timer\nWer mag: Heft im Querformat A5, Stift mit dickem Griff oder Stifthalter\nVorher: Plätze für linkshändige Kinder links frei halten",
+  "notizen": "Didaktischer Schwerpunkt\n– Im Mittelpunkt steht eine Einsicht: Wann ich absetze und was ich verbinde, darf ich so wählen, dass es lesbar und flüssig bleibt.\n– Die Stunde bewertet keine Schrift, sie untersucht sie.\n\nDifferenzierung\n– Basis: kurzes Wort und gemeinsames Ansehen, drei Paare (ch, el, ie), vertraute Lineatur, Sterne zur Einschätzung.\n– Erweitert: zweites Wort vergleichen, alle sechs Paare begründen, schneller schreiben und die Lesbarkeit prüfen, Vorsatz mit Beleg.\n– Linkshändige Kinder sitzen links außen, Blatt nach rechts gedreht.\n– Kinder mit verkrampfter Stifthaltung schütteln zwischendurch die Hand aus.\n\nWenn die Zeit knapp wird\n– Die Austauschphase verkürzen: Nur drei Kinder berichten, der Rundgang entfällt.",
+  "sachanalyse": "Verbinden und absetzen\n– Ziel ist eine individuelle, gut leserliche und flüssige Handschrift [[lpdlsa26 26]]\n– Eine Verbindung ist dort sinnvoll, wo sie die Bewegung einfacher macht, zum Beispiel bei ch und el, eher nicht bei nd und la [[bruegelm16 65]]\n– Auch ie, ne und in lassen sich gut verbinden [[bartn16 33]]\n– Die meisten setzen nach zwei bis drei Buchstaben ab, die Bewegung läuft dabei über dem Papier weiter [[bartn16 22–23]]\n– Auch geübte Schreiber verbinden selten mehr als drei bis vier Buchstaben, bevor sie den Stift abheben [[barkow15 12–13]]\n\nSchriftgespräch und Tempo\n– Im Schriftgespräch helfen drei Fragen zu Formklarheit, Leserlichkeit und Flüssigkeit [[bartn16 30–31]]\n– Betont langsames Schreiben und viel Nachspuren in enger Lineatur bremsen den Weg zum automatischen Schreiben [[bruegelm16 65]]\n– Kinder probieren am besten aus, ob sie ohne Linie, auf einer Grundlinie oder mit Mittelband gut schreiben [[bartn16 30]]\n\nSchreibmotorik und Haltung\n– In Thüringen lernen die Kinder eine unverbundene oder teilverbundene Erstschrift, wichtiger als die Schriftform ist die Qualität des Handschreibunterrichts [[lpdth26 19]]\n– Linkshänder brauchen Platz links und ein nach rechts gedrehtes Heft, sie dürfen nicht umgewöhnt werden [[lpdth26 19]]\n– Lehrkräfte sollten Schwierigkeiten im Schreibablauf früh erkennen, weil sich motorische Abläufe schnell verfestigen [[ossner15 17]]",
+  "lernvoraussetzungen": "Die Kinder schreiben Wörter und Sätze in ihrer bisher gelernten Schrift und kennen die Lineatur. Über die eigene Schrift genau zu sprechen ist für viele neu. Einige Kinder empfinden das Schreiben noch als anstrengend.",
+  "lv": {
+   "vw": [
+    {
+     "t": "ein Wort fehlerfrei aus dem Gedächtnis schreiben",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "die Buchstaben ch, ie, el, nd, la und in schreiben",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "sich beim Schreiben aufrecht hinsetzen und das Blatt schräg legen",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "über die eigene Schrift sachlich sprechen",
+     "kb": "selbst",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Eine gute Schrift ist immer ganz durchgehend verbunden."
+    },
+    {
+     "t": "Langsam geschrieben ist immer besser geschrieben."
+    },
+    {
+     "t": "Wer anders schreibt als die anderen, schreibt falsch."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Kurzes Wort, drei Paare und gewohnte Lineatur für Kinder mit Schreibschwierigkeiten",
+     "art": "diff"
+    },
+    {
+     "t": "Zweites Wort und Tempoversuch für sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Linkshändige Kinder mit genügend Platz und gedrehtem Blatt setzen",
+     "art": "orga"
+    },
+    {
+     "t": "Die Wörter Absetzen, Verbinden und Lesbarkeit an der Tafel erklären",
+     "art": "sprache"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können beim dreimaligen zügigen Schreiben eines Wortes genau die Stellen, an denen sie den Stift heben, markieren.",
+   "Die Schülerinnen und Schüler können beim Ausprobieren von Buchstabenpaaren begründet die Verbindungen, die ihnen das Schreiben leichter machen, auswählen.",
+   "Die Schülerinnen und Schüler können beim Abschreiben eines Satzes gut lesbar und ohne Stocken den Satz in ihrer eigenen Schrift schreiben.",
+   "Die Schülerinnen und Schüler können mit drei Fragen zu Formklarheit, Lesbarkeit und Schwung an eigenen Beispielen die eigene Schrift einschätzen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Wo hebst du den Stift?",
+   "s": {
+    "titel": "Wo hebst du den Stift?",
+    "groesse": 13,
+    "lin": "3"
+   },
+   "bs": [
+    {
+     "typ": "absetzen",
+     "anw": "",
+     "wort": "Eichhörnchen",
+     "paare": true
+    },
+    {
+     "typ": "kasten",
+     "titel": "Für Schnelle ★★★",
+     "text": "Schreibe noch ein Wort mit ch oder ie. Wo hebst du den Stift?",
+     "stil": "idee"
+    },
+    {
+     "typ": "linien",
+     "z": 1,
+     "modus": "leer"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Schau auf deine Schrift",
+   "s": {
+    "titel": "Schau auf deine Schrift",
+    "groesse": 13,
+    "lin": "3"
+   },
+   "bs": [
+    {
+     "typ": "schriftcheck",
+     "anw": "Schreibe den Satz.",
+     "art": "gespraech",
+     "satz": "Die kleine Schnecke kriecht in ihr Haus."
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Schreibe den Satz noch einmal, so schnell es geht. Ist er noch lesbar?",
+     "niveau": 3,
+     "z": 2,
+     "loesung": "Zum Beispiel: Ja, nur das k ist undeutlich."
+    }
+   ]
+  }
+ ]
+}

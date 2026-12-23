@@ -1,0 +1,923 @@
+{
+ "thema": "mathe/wuerfelgebaeude",
+ "titel": "6 oder 7 Würfel? Der Bauplan verrät, was man nicht sieht",
+ "kurz": "Die Kinder bauen nach Plan, schreiben Baupläne für einen Partner und entdecken: Ein Bild kann Würfel verstecken, der Bauplan nennt jeden.",
+ "klasse": "3",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Würfelgebäude nach Plan bauen und Baupläne erstellen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Raum und Form",
+   "quelle": {
+    "id": "th26-m-17",
+    "t": "mit Körpern nach Plan oder Anleitung bauen und Baupläne erstellen"
+   }
+  },
+  "amk": [
+   "Mathematisch darstellen",
+   "Mathematisch argumentieren"
+  ],
+  "kinderziel": "Heute lernst du, ein Würfelgebäude so aufzuschreiben, dass ein anderes Kind genau dasselbe bauen kann.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "nach einem vorgegebenen Bauplan",
+     "mass": "genau",
+     "inhalt": "ein Würfelgebäude",
+     "op": "bauen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mit mathematischen Objekten und Werkzeugen arbeiten"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit Gebäuden, die nur in einer Reihe stehen, und der Bauunterlage direkt unter dem Plan",
+     "erw": "mit dem Gebäude mit drei Reihen und dem Voraussagen der Würfelzahl vor dem Bauen"
+    },
+    "quelle": {
+     "id": "th26-m-17",
+     "t": "mit Körpern nach Plan oder Anleitung bauen und Baupläne erstellen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "zu einem gezeichneten oder selbst gebauten Würfelgebäude",
+     "mass": "vollständig",
+     "inhalt": "den Bauplan",
+     "op": "aufschreiben"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "indem er das Gebäude nachbaut und jede Säule von oben abzählt",
+     "erw": "mit eigenen Gebäuden aus zehn Würfeln für das Partnerkind"
+    },
+    "quelle": {
+     "id": "th26-m-16",
+     "t": "räumliche Beziehungen zwischen Bauplan und Bauwerk oder geometrischen Objekten, die in verschiedenen Perspektiven oder Ansichten dargestellt sind, beschreiben und nutzen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "als Architekt und Baumeister mit Sichtschutz",
+     "mass": "zuverlässig",
+     "inhalt": "das nachgebaute Gebäude mit dem eigenen Bauplan",
+     "op": "vergleichen"
+    },
+    "th": [
+     "sozial",
+     "selbst"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit Gebäuden aus höchstens sechs Würfeln",
+     "erw": "mit Gebäuden aus zehn Würfeln und dem Benennen des Fehlers, wenn etwas nicht passt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Beispiel des versteckten Würfels",
+     "mass": "mit den Wörtern „Bauplan“, „verdeckt“ und „übereinander“",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum ein Bild allein die Anzahl der Würfel nicht sicher verrät"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "indem er den versteckten Würfel am gedrehten Gebäude zeigt",
+     "erw": "mit zwei Bauplänen, die im Bild gleich aussehen, und einer Erklärung"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 12,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Stellt auf einen Drehteller ein Gebäude aus großen Würfeln: vorne 3 und 2, hinten 1 und 1. Die Kinder sehen es von vorne, leicht von rechts oben, sodass hinten links ein Würfel verdeckt ist.\nFragt: „Wie viele Würfel sind es? Schreibt eure Zahl auf die Hand.“\nDreht das Gebäude langsam und fragt: „Wer hatte Recht?“\nFragt weiter: „Wie können wir einem Kind am Telefon sagen, was da steht, ohne Missverständnis?“ und sammelt Versuche.\nZeichnet den Grundriss an die Tafel, trägt die Höhen ein und nennt ihn Bauplan.",
+    "kinder": "Schätzen und zählen, meist 6 oder 7.\nEntdecken beim Drehen den versteckten Würfel: „Da hinten steht noch einer!“\nBeschreiben das Gebäude in Worten und merken, dass „daneben“ und „dahinter“ unklar bleiben.\nLesen den Bauplan ab: „Hier stehen 3 Würfel übereinander.“ und zeigen die Stelle am Gebäude.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Drehteller, 7 große Würfel, Bauunterlage"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel mit dem Bauplan in vier Kästchen: hinten 1 und 1, vorne 3 und 2"
+     }
+    ],
+    "kommentar": "Der versteckte Würfel macht den Bedarf für den Bauplan spürbar, denn ein Bild reicht nicht [[pkcgag 37]]. Die Wortversuche zeigen, wie mühsam und mehrdeutig Beschreibungen sind [[pkcwg3 2]]."
+   },
+   {
+    "phase": "Bearbeitungsphase",
+    "min": 18,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Erkunden",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     1,
+     2,
+     3
+    ],
+    "lehrer": "Erklärt die drei Schritte: nach Plan bauen, zum Bild den Plan schreiben, dann Architekt und Baumeister.\nZeigt an der Tafel noch einmal: Die Zahlen stehen im Kästchen, die Würfel stehen auf dem Tisch hintereinander.\nGeht herum und fragt: „Wo ist vorne? Wie hoch ist die Säule hier?“\nStellt bei Bedarf einen Sichtschutz (aufgestelltes Buch) zwischen die Kinder.",
+    "kinder": "Bauen die Gebäude nach Plan und zählen die Würfel.\nSchreiben zu den Bildern die Baupläne und bauen bei Zweifeln nach.\nEin Kind baut verdeckt ein Gebäude und schreibt den Plan, das andere baut nach Plan, dann vergleichen beide und tauschen.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar: 20 Holzwürfel, Bauunterlage mit 3 mal 3 Feldern, Sichtschutz, Papier für eigene Pläne"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Am Würfel können die Kinder den Plan überprüfen und sich nach und nach vom Material lösen [[pkckbau 2]]. Die Unterlage mit Gitter hält die Lage fest [[pkckbau 2, 8]].",
+    "auftrag": [
+     "18 Minuten",
+     "Baut nach Plan, schreibt Baupläne und spielt Architekt und Baumeister.",
+     "Zu zweit, die Rollen werden getauscht",
+     "Würfel und Bauunterlage, Gebäude zum Nachbauen, Sichtschutz",
+     "Fertig, wenn bei beiden Blättern Aufgabe 1 gelöst ist und jedes Kind einmal Architekt war. Die Sternaufgaben sind für alle mit Zeit.",
+     "Gebäude vom Architekten und Baumeister nebeneinander stellen und vergleichen",
+     "Baublatt, Bauplanblatt und Würfel"
+    ]
+   },
+   {
+    "phase": "Ergebnissicherung",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Zeigt das Bild vom Forscherblatt (Gebäude a) und fragt: „Welche Pläne passen? Kann es zwei richtige geben?“\nBaut beide Pläne nebeneinander und lässt von vorne und von hinten schauen.\nHält fest: Ein Bild kann Würfel verstecken. Der Bauplan nennt jeden.",
+    "kinder": "Kreuzen auf dem Blatt an und begründen: „Hinten links kann ein Würfel stehen oder keiner.“\nVergleichen die beiden gebauten Gebäude und zählen 6 und 7 Würfel.\nWiederholen den Merksatz in eigenen Worten.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b3"
+     },
+     {
+      "typ": "frei",
+      "name": "je sechs und sieben Würfel für zwei Vergleichsgebäude"
+     }
+    ],
+    "kommentar": "Zwei gebaute Gebäude, die von vorne gleich aussehen, zeigen den versteckten Würfel zum Anfassen [[pkckbau 3]]. Der Merksatz entsteht aus dem Vergleich."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Fragt: „Wann hat euer Partner das Gebäude richtig nachgebaut? Wann nicht?“\nLässt ein Paar mit Fehler den Plan an der Tafel zeigen und die Stelle suchen.\nDaumenprobe: „Ich kann einen Bauplan so schreiben, dass mein Partner richtig baut.“\nZeigt ein neues Gebäude mit einem verdeckten Würfel: „Was sagst du jetzt, wenn ich frage: Wie viele sind es?“",
+    "kinder": "Berichten, was geklappt hat und wo sie vorne und hinten verwechselt haben.\nSuchen den Fehler im gezeigten Plan.\nSchätzen sich mit dem Daumen ein.\nAntworten: „Das kann ich aus dem Bild nicht sicher sagen, ich brauche den Plan.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "ein neues Gebäude mit einem verdeckten Würfel, Tafel"
+     }
+    ],
+    "kommentar": "Das Gespräch über Fehler macht die Schwierigkeit sichtbar, dass die Zahlen im Plan übereinander stehen, die Würfel aber hintereinander liegen [[pkckbau 4]]."
+   }
+  ],
+  "material": "Für die Lehrkraft: Drehteller, 7 große Würfel, Bauunterlage, ein zweites Gebäude für die Reflexion, Timer\nJe Paar: 20 Holzwürfel gleicher Größe, Bauunterlage mit 3 mal 3 Feldern (Gitter in Würfelgröße), Sichtschutz, Papier für eigene Baupläne\nJe Kind: Baublatt, Bauplanblatt, Forscherblatt",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Die Zahl im Kästchen sagt, wie viele Würfel dort übereinander stehen. So wird auch ein verdeckter Würfel sichtbar.\n– Die Kinder bauen selbst, schreiben Pläne für ein anderes Kind und prüfen am Ergebnis.\n– Seitenansichten und Schrägbilder zeichnen gehören in spätere Stunden.\n\nDifferenzierung\n– Basis: Gebäude in einer Reihe, Nachbauen beim Planschreiben, höchstens sechs Würfel.\n– Erweitert: Gebäude mit drei Reihen, eigene Gebäude aus zehn Würfeln, zwei passende Pläne erklären.\n– Sprache: Die Wörter Bauplan, übereinander, hintereinander, verdeckt hängen mit Zeichnung an der Tafel.\n– Partnerkinder mit unterschiedlichem Stand wechseln sich mit Architekt und Baumeister ab.\n\nWenn die Zeit knapp wird\n– Architekt und Baumeister wird nur einmal gespielt. Die Frage mit zwei Bauplänen bleibt.",
+  "sachanalyse": "Bauen mit Würfeln\n– Zum Bauen gehören Zusammensetzen, Ordnen, Umordnen und Zählen, manche Kinder arbeiten bald in der Vorstellung [[pkckbau 2]]\n– Die Schwierigkeit hängt von Würfelzahl, Stockwerken, Reihen und verdeckten Würfeln ab [[pkckbau 3]]\n– Vorlagen zum Nachbauen sind Gebäude, Zeichnung, Schrägbild oder Bauplan [[pkckbau 3]]\n– Bauregeln wie „Fläche an Fläche“ und „Kante an Kante“ machen die Gebäude vergleichbar [[pkckbau 2, 8]]\n– Eine Bauunterlage mit Gitter begrenzt die Fläche und hilft, die Regeln einzuhalten [[pkckbau 2, 8]]\nDer Bauplan\n– Bauanleitungen in Worten sind aufwendig und oft mehrdeutig, ein einheitlicher Bauplan ist einfacher [[pkcwg3 2]]\n– Die Quadrate zeigen den Grundriss, die Zahlen die Anzahl der Würfel übereinander [[pkcwg3 2]]\n– Schwierig ist, dass die Zahlen übereinander stehen, die Würfel aber hintereinander liegen [[pkckbau 4]]\nVerdeckte Würfel und Sprache\n– Aus einem Bild kann es mehrere Antworten zur Würfelzahl geben, weil Würfel verdeckt sein können [[pkcgag 37]]\n– Seitenansichten geben je nach Gebäude nicht eindeutig Auskunft über den Aufbau [[pkcksei 6]]\n– „Daneben“ ist in Bauanleitungen zu ungenau, die Stelle muss genau genannt werden [[pkckbes 4]]",
+  "lernvoraussetzungen": "Die Kinder haben in der Schuleingangsphase frei und nach Vorbild mit Würfeln gebaut und verwenden oben, unten, vor und hinter. Sie zählen sicher. Der Bauplan ist neu.",
+  "lv": {
+   "vw": [
+    {
+     "t": "mit Würfeln nach Vorbild bauen, ohne Lücken und mit ganzen Flächen aneinander",
+     "kb": "methode",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "die Wörter vorne, hinten, links, rechts und oben richtig gebrauchen",
+     "kb": "sach",
+     "tz": [
+      2,
+      4
+     ]
+    },
+    {
+     "t": "zu zweit die Rollen wechseln und abwarten",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "bis 20 sicher zählen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Die Zahlen im Bauplan stehen übereinander, die Würfel liegen auf dem Tisch hintereinander.",
+     "b": [
+      "pkckbau",
+      "4"
+     ]
+    },
+    {
+     "t": "Verdeckte Würfel werden übersehen.",
+     "b": [
+      "pkckbau",
+      "3"
+     ]
+    }
+   ],
+   "kons": [
+    {
+     "t": "Gebäude in einer Reihe für die Basis, Gebäude mit drei Reihen für die Erweiterung",
+     "art": "diff"
+    },
+    {
+     "t": "Eigene Gebäude aus zehn Würfeln für Schnelle",
+     "art": "diff"
+    },
+    {
+     "t": "Wortspeicher mit Zeichnungen an der Tafel",
+     "art": "sprache"
+    },
+    {
+     "t": "Würfel, Unterlagen und Sichtschutz vorher je Paar bereitlegen",
+     "art": "material"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann nach einem vorgegebenen Bauplan genau ein Würfelgebäude bauen.",
+   "Der Schüler kann zu einem gezeichneten oder selbst gebauten Würfelgebäude vollständig den Bauplan aufschreiben.",
+   "Der Schüler kann als Architekt und Baumeister mit Sichtschutz zuverlässig das nachgebaute Gebäude mit dem eigenen Bauplan vergleichen.",
+   "Der Schüler kann am Beispiel des versteckten Würfels mit den Wörtern „Bauplan“, „verdeckt“ und „übereinander“ begründen, warum ein Bild allein die Anzahl der Würfel nicht sicher verrät."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Baublatt: Nach Plan bauen",
+   "s": {
+    "titel": "Nach Plan bauen",
+    "groesse": 14,
+    "lin": "3"
+   },
+   "bs": [
+    {
+     "typ": "wuerfelbau",
+     "anw": "Baue nach dem Bauplan. Wie viele Würfel sind es?",
+     "modus": "bauen",
+     "feld": "3",
+     "eigen": true,
+     "n": 2,
+     "planN": "3",
+     "geb": [
+      [
+       [
+        3,
+        2,
+        1
+       ],
+       [
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0
+       ]
+      ],
+      [
+       [
+        2,
+        2,
+        0
+       ],
+       [
+        1,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0
+       ]
+      ]
+     ],
+     "var": [
+      {
+       "fuer": "",
+       "plaene": [
+        [
+         [
+          3,
+          2,
+          1
+         ],
+         [
+          0,
+          0,
+          0
+         ],
+         [
+          0,
+          0,
+          0
+         ]
+        ]
+       ],
+       "ok": [
+        null
+       ],
+       "auto": [
+        true
+       ],
+       "fehler": {
+        "r": 0,
+        "s": 0,
+        "v": 0
+       },
+       "ans": [
+        "vorne",
+        "rechts",
+        "oben"
+       ]
+      },
+      {
+       "fuer": "",
+       "plaene": [
+        [
+         [
+          2,
+          2,
+          0
+         ],
+         [
+          1,
+          0,
+          0
+         ],
+         [
+          0,
+          0,
+          0
+         ]
+        ]
+       ],
+       "ok": [
+        null
+       ],
+       "auto": [
+        true
+       ],
+       "fehler": {
+        "r": 0,
+        "s": 0,
+        "v": 0
+       },
+       "ans": [
+        "vorne",
+        "rechts",
+        "oben"
+       ]
+      }
+     ],
+     "niveau": 1
+    },
+    {
+     "typ": "wuerfelbau",
+     "anw": "Baue. Sage zuerst, wie viele Würfel du brauchst.",
+     "modus": "bauen",
+     "feld": "3",
+     "eigen": true,
+     "n": 1,
+     "planN": "3",
+     "geb": [
+      [
+       [
+        3,
+        1,
+        2
+       ],
+       [
+        1,
+        1,
+        0
+       ],
+       [
+        1,
+        0,
+        0
+       ]
+      ]
+     ],
+     "var": [
+      {
+       "fuer": "",
+       "plaene": [
+        [
+         [
+          3,
+          1,
+          2
+         ],
+         [
+          1,
+          1,
+          0
+         ],
+         [
+          1,
+          0,
+          0
+         ]
+        ]
+       ],
+       "ok": [
+        null
+       ],
+       "auto": [
+        true
+       ],
+       "fehler": {
+        "r": 0,
+        "s": 0,
+        "v": 0
+       },
+       "ans": [
+        "vorne",
+        "rechts",
+        "oben"
+       ]
+      }
+     ],
+     "niveau": 2
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Welches Gebäude ist am schwierigsten? Warum?",
+     "z": 2,
+     "loesung": "Zum Beispiel: Das Gebäude in Aufgabe 2, weil es drei Reihen hat.",
+     "niveau": 3
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Bauplanblatt",
+   "s": {
+    "titel": "Schreibe den Bauplan",
+    "groesse": 14,
+    "lin": "3"
+   },
+   "bs": [
+    {
+     "typ": "wuerfelbau",
+     "anw": "Schreibe den Bauplan. Baue, wenn du unsicher bist.",
+     "modus": "bauplan",
+     "feld": "3",
+     "eigen": true,
+     "n": 2,
+     "planN": "3",
+     "geb": [
+      [
+       [
+        2,
+        1,
+        1
+       ],
+       [
+        1,
+        1,
+        0
+       ],
+       [
+        0,
+        0,
+        0
+       ]
+      ],
+      [
+       [
+        3,
+        2,
+        0
+       ],
+       [
+        2,
+        1,
+        0
+       ],
+       [
+        0,
+        0,
+        0
+       ]
+      ]
+     ],
+     "var": [
+      {
+       "fuer": "",
+       "plaene": [
+        [
+         [
+          2,
+          1,
+          1
+         ],
+         [
+          1,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          0
+         ]
+        ]
+       ],
+       "ok": [
+        null
+       ],
+       "auto": [
+        true
+       ],
+       "fehler": {
+        "r": 0,
+        "s": 0,
+        "v": 0
+       },
+       "ans": [
+        "vorne",
+        "rechts",
+        "oben"
+       ]
+      },
+      {
+       "fuer": "",
+       "plaene": [
+        [
+         [
+          3,
+          2,
+          0
+         ],
+         [
+          2,
+          1,
+          0
+         ],
+         [
+          0,
+          0,
+          0
+         ]
+        ]
+       ],
+       "ok": [
+        null
+       ],
+       "auto": [
+        true
+       ],
+       "fehler": {
+        "r": 0,
+        "s": 0,
+        "v": 0
+       },
+       "ans": [
+        "vorne",
+        "rechts",
+        "oben"
+       ]
+      }
+     ],
+     "niveau": 1
+    },
+    {
+     "typ": "wuerfelbau",
+     "anw": "Schreibe den Bauplan.",
+     "modus": "bauplan",
+     "feld": "3",
+     "eigen": true,
+     "n": 1,
+     "planN": "3",
+     "geb": [
+      [
+       [
+        3,
+        2,
+        1
+       ],
+       [
+        2,
+        1,
+        1
+       ],
+       [
+        1,
+        0,
+        0
+       ]
+      ]
+     ],
+     "var": [
+      {
+       "fuer": "",
+       "plaene": [
+        [
+         [
+          3,
+          2,
+          1
+         ],
+         [
+          2,
+          1,
+          1
+         ],
+         [
+          1,
+          0,
+          0
+         ]
+        ]
+       ],
+       "ok": [
+        null
+       ],
+       "auto": [
+        true
+       ],
+       "fehler": {
+        "r": 0,
+        "s": 0,
+        "v": 0
+       },
+       "ans": [
+        "vorne",
+        "rechts",
+        "oben"
+       ]
+      }
+     ],
+     "niveau": 2
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Baue ein eigenes Gebäude aus 10 Würfeln. Schreibe den Bauplan auf ein Blatt.",
+     "z": 0,
+     "loesung": "Eigene Lösung. Summe der Zahlen im Plan: 10.",
+     "niveau": 3
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "name": "Forscherblatt: Zwei Pläne",
+   "s": {
+    "titel": "Welche Pläne passen?",
+    "groesse": 14,
+    "lin": "3"
+   },
+   "bs": [
+    {
+     "typ": "wuerfelbau",
+     "anw": "Welche Baupläne passen zum Gebäude? Kreuze alle an.",
+     "modus": "passt",
+     "feld": "2",
+     "eigen": true,
+     "n": 2,
+     "planN": "3",
+     "geb": [
+      [
+       [
+        1,
+        1
+       ],
+       [
+        3,
+        2
+       ]
+      ],
+      [
+       [
+        1,
+        0
+       ],
+       [
+        2,
+        2
+       ]
+      ]
+     ],
+     "var": [
+      {
+       "fuer": "[[[1,1],[3,2]],null]",
+       "plaene": [
+        [
+         [
+          0,
+          1
+         ],
+         [
+          3,
+          2
+         ]
+        ],
+        [
+         [
+          1,
+          1
+         ],
+         [
+          3,
+          2
+         ]
+        ],
+        [
+         [
+          1,
+          1
+         ],
+         [
+          2,
+          2
+         ]
+        ]
+       ],
+       "ok": [
+        null,
+        null,
+        null
+       ],
+       "auto": [
+        true,
+        true,
+        false
+       ],
+       "fehler": {
+        "r": 0,
+        "s": 0,
+        "v": 0
+       },
+       "ans": [
+        "vorne",
+        "rechts",
+        "oben"
+       ]
+      },
+      {
+       "fuer": "[[[1,0],[2,2]],null]",
+       "plaene": [
+        [
+         [
+          0,
+          0
+         ],
+         [
+          2,
+          2
+         ]
+        ],
+        [
+         [
+          1,
+          0
+         ],
+         [
+          2,
+          1
+         ]
+        ],
+        [
+         [
+          1,
+          0
+         ],
+         [
+          2,
+          2
+         ]
+        ]
+       ],
+       "ok": [
+        null,
+        null,
+        null
+       ],
+       "auto": [
+        true,
+        false,
+        true
+       ],
+       "fehler": {
+        "r": 0,
+        "s": 0,
+        "v": 0
+       },
+       "ans": [
+        "vorne",
+        "rechts",
+        "oben"
+       ]
+      }
+     ],
+     "niveau": 2
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Warum passen bei beiden Gebäuden zwei Pläne?",
+     "z": 3,
+     "loesung": "Ein Würfel hinten kann von vorne verdeckt sein. Im Bild sieht man nicht, ob er da ist.",
+     "niveau": 3
+    }
+   ]
+  }
+ ]
+}

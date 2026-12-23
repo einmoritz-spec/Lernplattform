@@ -1,0 +1,649 @@
+{
+ "thema": "mathe/division",
+ "titel": "Und was ist mit dem Rest? Teilen, das nicht aufgeht",
+ "kurz": "Die Kinder bilden Gruppen mit sich selbst und mit Plättchen und entdecken, dass der Rest beim Teilen immer kleiner ist als die Zahl, durch die man teilt.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Teilsituationen mit Rest handelnd lösen, als Divisionsaufgabe mit Rest aufschreiben und die Reste untersuchen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Zahl und Operation",
+   "quelle": {
+    "id": "th26-m-3",
+    "t": "in dynamischen und statischen Situationen (z. B. Hinzufügen, Vereinigen, Vergleichen, Wegnehmen, Vervielfachen und Teilen) die Grundrechenoperationen erkennen und anwenden"
+   }
+  },
+  "amk": [
+   "Mathematisch argumentieren",
+   "Mathematisch darstellen"
+  ],
+  "kinderziel": "Heute finden wir heraus, was beim Teilen übrig bleiben kann und wie groß dieser Rest höchstens ist.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Plättchen",
+     "mass": "richtig",
+     "inhalt": "eine Menge in gleich große Gruppen",
+     "op": "aufteilen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mit mathematischen Objekten und Werkzeugen arbeiten"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit vorgezeichneten Gruppenfeldern für Vierergruppen",
+     "erw": "mit Fünfergruppen ohne Gruppenfelder"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "nach dem Legen",
+     "mass": "in der richtigen Schreibweise",
+     "inhalt": "die Division mit Rest",
+     "op": "notieren"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „… Vierer passen in die …, … bleiben übrig“",
+     "erw": "mit der Probe als Malaufgabe plus Rest"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Hilfe der Tabelle",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum der Rest immer kleiner ist als die Zahl, durch die er teilt"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit Plättchen, die zeigen, dass vier Plättchen eine neue Gruppe ergeben",
+     "erw": "mit der Vorhersage aller Reste beim Teilen durch 7"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "bei Sachsituationen",
+     "mass": "begründet",
+     "inhalt": "die Bedeutung des Rests",
+     "op": "bestimmen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit Bildern zu der Situation",
+     "erw": "mit einer eigenen Rechengeschichte, in der man aufrunden muss"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in der Partnerarbeit",
+     "mass": "abwechselnd",
+     "inhalt": "die Aufgaben Legen und Aufschreiben",
+     "op": "übernehmen"
+    },
+    "th": [
+     "sozial",
+     "selbst"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit Rollenkärtchen zum Tauschen",
+     "erw": "mit der Aufgabe, dem Partner gezielt Fragen zu stellen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Lernspiel",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Lässt die Kinder im Raum gehen und ruft: „Bildet Dreiergruppen!“, dann „Vierergruppen!“ und „Fünfergruppen!“.\nFragt nach jeder Runde: „Wie viele Gruppen? Wer steht noch allein?“\nSchreibt die Zahlen an und stellt die Frage: „Was machen wir mit den Kindern, die übrig sind?“",
+    "kinder": "Bilden Gruppen, zählen die Gruppen und die Übrigen.\nVermuten, wann keiner übrig bleibt, zum Beispiel: „Manchmal passt es genau, manchmal bleibt jemand übrig.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "freie Fläche im Klassenraum"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel für die Zahlen"
+     }
+    ],
+    "kommentar": "Aufteilen wird zuerst mit dem eigenen Körper erlebt [[pka1d1 1]]. Die Übrigen sind nicht zu übersehen und werden zum Gesprächsanlass, bevor das Wort Rest fällt."
+   },
+   {
+    "phase": "Hinführung",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vormachen",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Legt 14 Plättchen hin und fragt: „Wie viele Vierergruppen passen hinein? Was bleibt?“\nSchreibt mit den Kindern: 14 : 4 = 3 R 2 und erklärt: R steht für Rest.\nFragt: „Wie kann man prüfen, ob das stimmt?“",
+    "kinder": "Legen Vierergruppen und sagen: „Drei Vierer passen in die 14, 2 bleiben übrig.“\nPrüfen: „3 · 4 = 12 und 12 + 2 = 14.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b3"
+     },
+     {
+      "typ": "frei",
+      "name": "14 Magnetplättchen"
+     }
+    ],
+    "kommentar": "Die Schreibweise mit R wird direkt an die Handlung gebunden [[pkemhdvw]]. Die Probe verbindet das Teilen mit der Malaufgabe."
+   },
+   {
+    "phase": "Erarbeitung",
+    "min": 30,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Erkunden",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1,
+     2,
+     3,
+     5
+    ],
+    "lehrer": "Erklärt den Auftrag und lässt die ersten beiden Zeilen gemeinsam beginnen.\nGeht herum und fragt: „Wie viele Gruppen sind es jetzt? Was passiert mit dem Rest, wenn du ein Plättchen dazulegst?“\nBittet Paare, die fertig sind: „Kann der Rest auch 4 sein? Legt es aus.“",
+    "kinder": "Legen nacheinander 12 bis 19 Plättchen in Vierergruppen und tragen Gruppen, Rest und Aufgabe ein. Ein Kind legt, das andere schreibt, dann tauschen.\nMarkieren gleiche Reste und untersuchen, warum es keinen Rest 4 gibt.\nSchnelle Paare teilen durch 5.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar 30 Plättchen"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die Zahlen wachsen um 1, so wird das Muster der Reste 0, 1, 2, 3 sichtbar. Legen bleibt erlaubt, damit die Kinder sich später vom Material lösen können [[pka1d1 2]]. Erwartete Schwierigkeit: Manche schreiben Rest 4 und übersehen, dass das eine neue Gruppe ist.",
+    "auftrag": [
+     "25 Minuten",
+     "Legt die Plättchen in Vierergruppen und tragt Gruppen, Rest und Aufgabe ein.",
+     "Zu zweit: ein Kind legt, eines schreibt, dann wird getauscht",
+     "Plättchen, Gruppenfelder, Satzanfang an der Tafel",
+     "Fertig, wenn alle Zeilen ausgefüllt sind und eure Vermutung zum Rest dasteht.",
+     "Prüft jede Zeile mit der Probe: Gruppen mal 4 plus Rest.",
+     "Forscherblatt „Die Reste untersuchen“"
+    ]
+   },
+   {
+    "phase": "Bewegungspause",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [],
+    "lehrer": "Ruft Zahlen und Gruppengrößen: „9 Kinder, Zweiergruppen.“ Die Kinder zeigen mit Fingern den Rest.",
+    "kinder": "Stehen auf, strecken sich und zeigen mit den Fingern, wie viele übrig bleiben.",
+    "medien": [],
+    "kommentar": "Die kurze Bewegung wiederholt, dass der Rest nur das ist, was nicht mehr in eine Gruppe passt."
+   },
+   {
+    "phase": "Sicherung",
+    "min": 15,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Überträgt die Tabelle an die Tafel und fragt: „Was fällt euch bei den Resten auf?“\nLegt 19 Plättchen aus, dann ein Plättchen dazu und fragt: „Was passiert mit dem Rest?“\nFragt weiter: „Welche Reste kann es beim Teilen durch 5 geben?“\nHält den Merksatz fest.",
+    "kinder": "Beschreiben: „Die Reste gehen 0, 1, 2, 3 und dann wieder von vorn.“\nBegründen: „Beim vierten Plättchen gibt es eine neue Gruppe.“\nSagen für 5er-Gruppen die Reste 0 bis 4 voraus.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b3"
+     },
+     {
+      "typ": "frei",
+      "name": "Magnetplättchen"
+     }
+    ],
+    "kommentar": "Die Kinder sprechen die Regel erst nach dem Entdecken aus. Das Umlegen beim 20. Plättchen liefert die Begründung: Der Rest wird zur ganzen Gruppe."
+   },
+   {
+    "phase": "Übung",
+    "min": 12,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Stellt die Aufgaben vor und berät. Fragt bei der Bootsaufgabe: „Was passiert mit den Kindern, die übrig sind?“\nLässt ein Kind erklären, warum man hier eins mehr braucht.",
+    "kinder": "Rechnen die Aufgaben mit Rest und prüfen sie mit der Probe.\nBearbeiten die Sternaufgaben: den Fehler finden und die Bootsfrage beantworten.\nVergleichen zu zweit.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "Plättchen zum Nachlegen"
+     }
+    ],
+    "kommentar": "Die Sachaufgabe zeigt, dass der Rest nicht immer weggelassen werden kann. Die Rechnung mit Probe festigt die Verbindung zur Multiplikation [[pkarsv 28]].",
+    "auftrag": [
+     "10 Minuten",
+     "Rechne die Aufgaben mit Rest und prüfe sie.",
+     "Zuerst allein, dann mit dem Nachbarkind",
+     "Plättchen, Merksatz an der Tafel",
+     "Fertig, wenn die Aufgaben ohne Stern und eine Sternaufgabe gelöst sind.",
+     "Probe mit der Malaufgabe, dann mit dem Nachbarkind vergleichen.",
+     "Blatt „Teilen mit Rest“"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Kommt auf die Spielfrage vom Anfang zurück: „Wann steht niemand allein?“\nStellt die Frage: „Ein Kind sagt: 17 : 5 = 2 R 7. Was denkst du?“\nDaumenprobe: „Ich kann erklären, warum der Rest kleiner sein muss.“",
+    "kinder": "Antworten: „Wenn die Zahl in der Reihe ist.“\nWiderlegen: „7 ist mehr als 5, da passt noch eine Gruppe hinein, also 3 R 2.“\nSchätzen sich mit dem Daumen ein.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel mit der Aufgabe 17 : 5 = 2 R 7"
+     }
+    ],
+    "kommentar": "Die falsche Lösung zeigt, ob die Kinder die Regel anwenden. Wer noch unsicher ist, arbeitet in der nächsten Stunde erneut mit Plättchen."
+   }
+  ],
+  "material": "Je Paar: Forscherblatt „Die Reste untersuchen“, etwa 30 Plättchen\nJe Kind: Blatt „Teilen mit Rest“\nFür die Tafel: Blatt „Tafelkarten“ ausdrucken, Magnetplättchen\nAußerdem: freie Fläche, Timer",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Der Rest ist immer kleiner als die Zahl, durch die geteilt wird.\n– Aufteilen (Vierergruppen) steht im Mittelpunkt, das Verteilen folgt in einer eigenen Stunde.\n\nDifferenzierung\n– Basis: Gruppenfelder, Satzanfang, Legen bei jeder Aufgabe.\n– Erweitert: Teilen durch 5, Reste beim Teilen durch 7 vorhersagen, eigene Rechengeschichte.\n– Sprache: Wörter Gruppe, übrig, Rest mit Bild an der Tafel.\n\nSicherheit\n– Vor dem Gruppenspiel Stühle und Ranzen zur Seite stellen, im Raum wird gegangen und nicht gerannt. Niemand wird zurückgewiesen, Übrige zählen ausdrücklich mit.\n\nWenn die Zeit knapp wird\n– Die Übung wird auf die Aufgaben ohne Stern gekürzt, die Bootsaufgabe kommt in die nächste Stunde.",
+  "sachanalyse": "Grundvorstellungen\n– Beim Aufteilen ist die Gruppengröße bekannt und die Anzahl der Gruppen gesucht, beim Verteilen umgekehrt [[pkarsv 24]]\n– Aufteil- und Verteilhandlungen führen die Kinder selbst aus, in Alltagssituationen und mit gleichartigem Material [[pka1d1 1]]\nTeilen mit Rest\n– Aus dem Alltag kennen Kinder Mengen, die sich nicht ohne Rest verteilen lassen, etwa 14 Äpfel auf 3 Kinder [[pkemhdvw]]\n– Der Rest wird mit R und der übrigen Menge notiert, zum Beispiel R2 [[pkemhdvw]]\n– Die Division mit Rest bereitet ein Verständnis von Brüchen und Dezimalzahlen vor [[pkemhdvw]]\n– Gerecht heißt, dass alle gleich viele erhalten; Plättchen eignen sich, weil sie gleichwertig sind [[pkemhdvw]]\nBeziehungen zu anderen Rechenarten\n– Die Multiplikation ist die Umkehroperation der Division und hilft beim Lösen [[pkarsv 28]]\n– 24 : 8 lässt sich über die Umkehraufgabe, wiederholtes Subtrahieren oder Addieren lösen [[pka1d1 1]]\n– Das Kommutativgesetz gilt nicht für die Division [[pkarsv 28]]\n– Wiederholte Addition und Subtraktion sind fehleranfällig und bei großen Zahlen unpraktisch [[pkarsv 28]]\n– Nach ausreichendem Handeln löst man sich schrittweise vom Material [[pka1d1 2]]",
+  "lernvoraussetzungen": "Die Kinder kennen das Teilen ohne Rest als Aufteilen und viele Einmaleinsaufgaben. Sie können Plättchen abzählen und in Gruppen ordnen. Dass etwas übrig bleiben darf und wie groß der Rest höchstens ist, wird in dieser Stunde erarbeitet.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Mengen in gleich große Gruppen aufteilen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "Malaufgaben des kleinen Einmaleins am Feld bestimmen",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "Ergebnisse in eine Tabelle eintragen",
+     "kb": "methode",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "zu zweit abwechselnd arbeiten",
+     "kb": "selbst",
+     "tz": [
+      5
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Manche Kinder schreiben einen Rest, der so groß ist wie die Teilerzahl oder größer."
+    },
+    {
+     "t": "Manche Kinder lösen die Aufgaben nur durch wiederholtes Abziehen.",
+     "b": [
+      "pka1d1",
+      "1"
+     ]
+    }
+   ],
+   "kons": [
+    {
+     "t": "Gruppenfelder und Satzanfang für Kinder mit Unterstützungsbedarf",
+     "art": "diff"
+    },
+    {
+     "t": "Teilen durch 5 und 7 mit Vorhersage für schnelle Paare",
+     "art": "diff"
+    },
+    {
+     "t": "Wortkarten Gruppe, übrig und Rest sichtbar aufhängen",
+     "art": "sprache"
+    },
+    {
+     "t": "Raum für das Gruppenspiel freiräumen und Plättchendosen vorbereiten",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann mit Plättchen richtig eine Menge in gleich große Gruppen aufteilen.",
+   "Der Schüler kann nach dem Legen in der richtigen Schreibweise die Division mit Rest notieren.",
+   "Der Schüler kann mit Hilfe der Tabelle mit eigenen Worten begründen, warum der Rest immer kleiner ist als die Zahl, durch die er teilt.",
+   "Der Schüler kann bei Sachsituationen begründet die Bedeutung des Rests bestimmen.",
+   "Der Schüler kann in der Partnerarbeit abwechselnd die Aufgaben Legen und Aufschreiben übernehmen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Die Reste untersuchen",
+   "s": {
+    "titel": "Die Reste untersuchen",
+    "groesse": 14,
+    "lin": "3"
+   },
+   "bs": [
+    {
+     "typ": "text",
+     "text": "Legt die Plättchen in Vierergruppen. Tragt ein."
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Plättchen",
+       "Vierergruppen",
+       "Es bleiben",
+       "Aufgabe"
+      ],
+      [
+       "12",
+       "[3]",
+       "[0]",
+       "[12 : 4 = 3]"
+      ],
+      [
+       "13",
+       "[3]",
+       "[1]",
+       "[13 : 4 = 3 R 1]"
+      ],
+      [
+       "14",
+       "[3]",
+       "[2]",
+       "[14 : 4 = 3 R 2]"
+      ],
+      [
+       "15",
+       "[3]",
+       "[3]",
+       "[15 : 4 = 3 R 3]"
+      ],
+      [
+       "16",
+       "[4]",
+       "[0]",
+       "[16 : 4 = 4]"
+      ],
+      [
+       "17",
+       "[4]",
+       "[1]",
+       "[17 : 4 = 4 R 1]"
+      ],
+      [
+       "18",
+       "[4]",
+       "[2]",
+       "[18 : 4 = 4 R 2]"
+      ],
+      [
+       "19",
+       "[4]",
+       "[3]",
+       "[19 : 4 = 4 R 3]"
+      ]
+     ],
+     "zl": 9,
+     "sp": 4,
+     "kopf": true,
+     "kopfSp": true,
+     "align": "mitte",
+     "zh": 10
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Welche Reste kommen vor? Warum gibt es keinen Rest 4?",
+     "niveau": 2,
+     "z": 2,
+     "loesung": "Es gibt nur die Reste 0, 1, 2 und 3. Bei 4 übrigen Plättchen entsteht eine neue Gruppe."
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Jetzt teilt ihr durch 5. Welche Reste kann es geben?",
+     "niveau": 3,
+     "z": 1,
+     "loesung": "0, 1, 2, 3 und 4"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Teilen mit Rest",
+   "s": {
+    "titel": "Teilen mit Rest",
+    "groesse": 14,
+    "lin": "3"
+   },
+   "bs": [
+    {
+     "typ": "paeckchen",
+     "anw": "Rechne mit Rest.",
+     "niveau": 1,
+     "art": "rest",
+     "n": 6,
+     "sp": 2,
+     "eigenAn": true,
+     "items": [
+      {
+       "t": "14 : 3 = {} R {}",
+       "l": [
+        4,
+        2
+       ]
+      },
+      {
+       "t": "22 : 5 = {} R {}",
+       "l": [
+        4,
+        2
+       ]
+      },
+      {
+       "t": "17 : 4 = {} R {}",
+       "l": [
+        4,
+        1
+       ]
+      },
+      {
+       "t": "29 : 6 = {} R {}",
+       "l": [
+        4,
+        5
+       ]
+      },
+      {
+       "t": "26 : 8 = {} R {}",
+       "l": [
+        3,
+        2
+       ]
+      },
+      {
+       "t": "35 : 4 = {} R {}",
+       "l": [
+        8,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Prüfe die erste Aufgabe mit der Probe.",
+     "niveau": 2,
+     "z": 1,
+     "loesung": "4 · 3 = 12 und 12 + 2 = 14"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Mia rechnet: 23 : 4 = 4 R 7. Was stimmt nicht? Rechne richtig.",
+     "niveau": 3,
+     "z": 2,
+     "loesung": "Der Rest 7 ist größer als 4. In die 7 passt noch ein Vierer. Richtig ist 23 : 4 = 5 R 3."
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "23 Kinder fahren Boot. In jedes Boot passen 4 Kinder. Wie viele Boote braucht ihr?",
+     "niveau": 3,
+     "z": 2,
+     "loesung": "23 : 4 = 5 R 3. Für die 3 übrigen Kinder braucht man noch ein Boot, also 6 Boote."
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "name": "Tafelkarten: Rest",
+   "s": {
+    "titel": "Karten für die Tafel",
+    "groesse": 16,
+    "kopf": {
+     "name": false,
+     "datum": false,
+     "klasse": false,
+     "nr": false
+    },
+    "seitenzahl": false
+   },
+   "bs": [
+    {
+     "typ": "wortkarten",
+     "woerter": "die Gruppe, übrig, der Rest, R",
+     "proZeile": 2,
+     "artikel": false,
+     "groesse": 3
+    },
+    {
+     "typ": "wortkarten",
+     "woerter": "14 : 4 = 3 R 2, 3 · 4 + 2 = 14",
+     "proZeile": 1,
+     "artikel": false,
+     "groesse": 3
+    },
+    {
+     "typ": "merkplakat",
+     "titel": "Merke",
+     "text": "Der **Rest** ist immer **kleiner** als die Zahl, durch die du teilst.",
+     "beispiel": "Teilst du durch 4, sind die Reste 0, 1, 2 oder 3.",
+     "hoehe": "inhalt"
+    }
+   ]
+  }
+ ]
+}

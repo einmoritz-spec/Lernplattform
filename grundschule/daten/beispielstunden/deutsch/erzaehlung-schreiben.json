@@ -1,0 +1,571 @@
+{
+ "thema": "deutsch/erzaehlung-schreiben",
+ "titel": "Die Tür stand offen: Wir erzählen den Höhepunkt in Zeitlupe",
+ "kurz": "Die Kinder planen eine eigene Geschichte mit Spannungskurve, erzählen die spannendste Stelle in Zeitlupe und überarbeiten sie mit der Textlupe.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Sprachliche Mittel in einer eigenen Erzählung gezielt zur Spannung verwenden",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Schreiben",
+   "quelle": {
+    "id": "th26-d-10",
+    "t": "sprachliche Mittel gezielt verwenden (zur Spannung, Beschreibung, Wirkung)"
+   }
+  },
+  "grobziel2": "Über die Wirkung eigener und fremder Texte sprechen",
+  "grobMeta2": {
+   "th": [
+    "sach",
+    "sozial"
+   ],
+   "kb": "Sprechen",
+   "quelle": {
+    "id": "th26-d-10",
+    "t": "über ihre Texte und deren Wirkung sprechen"
+   }
+  },
+  "kinderziel": "Heute schreiben wir eine Geschichte, bei der man an der spannendsten Stelle den Atem anhält.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Vergleich zweier vorgelesener Fassungen derselben Geschichte",
+     "mass": "mit passenden Beispielen",
+     "inhalt": "die Mittel, die eine Stelle spannend machen,",
+     "op": "benennen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "kb": "Zuhören",
+    "diff": {
+     "an": true,
+     "basis": "mit den Bildkarten Auge, Ohr, Herz, Kopf und Mund",
+     "erw": "mit einer Erklärung, wie ein Mittel auf die Zuhörenden wirkt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Hilfe des Spannungsplans",
+     "mass": "in Stichwörtern",
+     "inhalt": "eine eigene Geschichte mit Einleitung, Höhepunkt und Schluss",
+     "op": "planen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "kb": "Schreiben",
+    "diff": {
+     "an": true,
+     "basis": "mit den drei Reizwörtern, dem vorgegebenen Anfang an der offenen Tür und mündlichem Vorerzählen",
+     "erw": "mit einer falschen Spur, die die Lesenden zuerst in die Irre führt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Hilfe der Zeitlupen-Karte",
+     "mass": "in mindestens fünf Sätzen",
+     "inhalt": "den Höhepunkt der eigenen Geschichte",
+     "op": "schreiben"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "kb": "Schreiben",
+    "diff": {
+     "an": true,
+     "basis": "mit den Satzanfängen und dem Wortspeicher und mindestens drei Sätzen am Höhepunkt",
+     "erw": "mit wörtlicher Rede, einem Vergleich und bewusst kurzen Sätzen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Hilfe der Textlupe und eines Partnerkindes",
+     "mass": "an mindestens einer Stelle",
+     "inhalt": "die eigene Geschichte",
+     "op": "überarbeiten"
+    },
+    "th": [
+     "methode",
+     "selbst",
+     "sozial"
+    ],
+    "ab": "II",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Partnerkind, das nur nach der spannendsten Stelle fragt",
+     "erw": "mit einer eigenen Begründung, warum die Änderung die Spannung erhöht"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: zweimal dieselbe Geschichte",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Erzählen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Stellt eine Taschenlampe in die Mitte und erzählt Fassung A, schnell und ohne Pause: „Die Kellertür war offen. Ich ging hinunter. Da war eine Katze. Dann ging ich wieder hoch.“\nErzählt danach Fassung B, langsam und leise: „Die Kellertür stand einen Spalt offen. Ich nahm die Taschenlampe. Stufe für Stufe schlich ich hinunter. Da! Ein Kratzen. Ist das ein Einbrecher?, dachte ich. Mein Herz klopfte bis zum Hals. „Ist da jemand?“, flüsterte ich. Hinter der Kiste bewegte sich etwas. Dann sah ich zwei grüne Augen. Es war nur Minka, die Katze der Nachbarn.“\nFragt: „Beide Male passiert dasselbe. Warum hält man bei der zweiten Geschichte den Atem an?“\nSchreibt das Kinderziel an die Tafel.",
+    "kinder": "Hören zu und vergleichen die beiden Fassungen.\nNennen Mittel, zum Beispiel „Sie hat langsam erzählt“, „Man hört das Kratzen“, „Das Herz klopft“, „Jemand flüstert etwas“.\nLesen das Ziel vor.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Taschenlampe"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel mit dem Kinderziel"
+     }
+    ],
+    "kommentar": "Die beiden Fassungen haben dieselbe Handlung. So wird sichtbar, dass Spannung nicht aus mehr Ereignissen entsteht, sondern aus der Art zu erzählen. Das ist der Kern der Stunde.",
+    "kommentarAp": "Das Vorerzählen mit Taschenlampe schafft eine ruhige, neugierige Stimmung. Jedes Kind kann ohne Vorwissen mitreden."
+   },
+   {
+    "phase": "Erarbeitungsphase: die Spannungskurve",
+    "min": 15,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Tafelbild entwickeln",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Legt einen roten Faden als Spannungskurve auf den Boden und gibt vier Karten aus: Einleitung, Es beginnt, Höhepunkt, Schluss. Fragt: „Wo gehört die Kellertür hin? Wo das Kratzen? Wo die grünen Augen?“\nZeigt am Höhepunkt die Bildkarten Auge, Ohr, Herz, Kopf und Mund: „Was habe ich gesehen, gehört, gefühlt, gedacht, gesagt?“\nSchreibt „Zeitlupe“ an den Höhepunkt und hält die Antworten darunter fest. Fragt: „Welche Zeitform habe ich benutzt?“",
+    "kinder": "Ordnen die Sätze der Fassung B den vier Karten zu und begründen.\nSuchen zu zweit zu jeder Bildkarte eine Textstelle.\nStellen fest: „Du hast so erzählt, als wäre es schon vorbei: ich nahm, ich sah.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "roter Faden oder Seil, vier Wortkarten, fünf Bildkarten (Auge, Ohr, Herz, Kopf, Mund)"
+     },
+     {
+      "typ": "thema",
+      "ref": "deutsch/erzaehlung-schreiben?abschnitt=ideen",
+      "name": "Ideen zur Spannungskurve aus dem Thema"
+     }
+    ],
+    "kommentar": "Der Faden macht den Verlauf der Spannung mit den Händen begreifbar. Die fünf Zeitlupen-Fragen sind das Werkzeug, mit dem die Kinder gleich ihren eigenen Höhepunkt ausbauen.",
+    "kommentarAp": "Bewegen, Zeigen und Zuordnen geben auch Kindern eine Rolle, die wenig sprechen. Die Paarphase sichert Denkzeit."
+   },
+   {
+    "phase": "Planungsphase",
+    "min": 12,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Gibt den Spannungsplan aus und nennt den Schreibanlass: „Eines Abends steht eine Tür offen, die sonst immer zu ist.“ Die Wörter Taschenlampe, Geräusch und Schlüssel sollen vorkommen.\nErinnert: „Nur Stichwörter. Am Höhepunkt sammelt ihr am meisten.“\nLässt jedes Kind seinem Partnerkind die Geschichte in einer Minute erzählen und geht zu den Kindern, die noch keine Idee haben: „Welche Tür kennst du?“",
+    "kinder": "Füllen den Plan mit Stichwörtern.\nErzählen ihre Geschichte dem Partnerkind entlang der vier Punkte.\nDas Partnerkind fragt: „Und was passiert am Höhepunkt genau?“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Planen entlastet das Schreiben: Die Kinder müssen später nicht gleichzeitig erfinden und formulieren. Das mündliche Vorerzählen prüft, ob die Handlung stimmt, bevor sie auf dem Papier steht.",
+    "kommentarAp": "Der gemeinsame Anlass gibt Sicherheit, die offene Tür lässt jedem Kind eigene Orte. Schreibgehemmte erzählen erst und schreiben dann.",
+    "auftrag": [
+     "12 Minuten",
+     "Plane deine Geschichte in Stichwörtern.",
+     "Zuerst allein, dann zu zweit",
+     "Spannungskurve oben auf dem Blatt und Bildkarten an der Tafel",
+     "Fertig, wenn in jeder Zeile Stichwörter stehen.",
+     "Erzähle deinem Partnerkind die Geschichte.",
+     "Blatt „Mein Spannungsplan“"
+    ]
+   },
+   {
+    "phase": "Bewegungspause",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [],
+    "lehrer": "Erzählt eine Schleichgeschichte zum Mitmachen: „Wir schleichen die Treppe hinunter, halten an, lauschen, erschrecken und atmen auf.“",
+    "kinder": "Schleichen auf der Stelle, frieren ein, lauschen und schütteln sich zum Schluss aus.",
+    "medien": [],
+    "kommentar": "Die Pause wiederholt spielerisch den Verlauf von Spannung und Entspannung und gibt Kraft für die lange Schreibphase.",
+    "kommentarAp": "Nach dem Planen braucht der Körper Bewegung, ohne dass die Kinder gedanklich aus ihrer Geschichte herausfallen."
+   },
+   {
+    "phase": "Schreibphase",
+    "min": 28,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Gibt das Schreibblatt aus und zeigt die Zeitlupen-Karte: „An der Stelle mit dem Höhepunkt wird die Uhr langsam.“\nSchaltet Ruhe ein und legt den Lautstärke-Anzeiger auf Flüstern.\nBietet Kindern mit wenig Schreiberfahrung an, ihren Anfang zuerst an einem Ruhetisch zu erzählen. Fragt einzeln: „Was hörst du dort unten?“",
+    "kinder": "Schreiben die Geschichte nach ihrem Plan im Präteritum.\nBauen beim Höhepunkt mindestens drei Zeitlupen-Fragen ein.\nMarkieren unsichere Wörter mit einem Punkt und schreiben weiter.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "werkz",
+      "ref": "laut",
+      "name": "Lautstärke-Anzeiger"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Das Ziel ist eine fertige erste Fassung. Rechtschreibfragen werden mit dem Punkt geparkt, damit sie den Schreibfluss nicht unterbrechen. Die Zeitlupen-Karte bleibt sichtbar neben dem Schreiben.",
+    "kommentarAp": "Ein ruhiger Raum und der Ruhetisch ermöglichen jedem Kind, im eigenen Tempo zu arbeiten. Kurze Rückfragen ermutigen, ohne die Idee zu übernehmen.",
+    "auftrag": [
+     "28 Minuten",
+     "Schreibe deine Geschichte nach dem Plan. Am Höhepunkt: Zeitlupe.",
+     "Allein, ein Partnerkind hilft nur bei Fragen leise",
+     "Zeitlupen-Karte, Satzanfänge und Wortspeicher auf dem Blatt",
+     "Fertig, wenn Einleitung, Höhepunkt, Schluss und Überschrift dastehen.",
+     "Lies deine Geschichte leise flüsternd einmal ganz durch.",
+     "Blatt „Meine Geschichte“"
+    ]
+   },
+   {
+    "phase": "Überarbeitungsphase",
+    "min": 12,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Partnerkontrolle",
+     "Textarbeit"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Gibt die Textlupe aus und macht an der Tafel an einem Satz vor, wie man eine Zeitlupen-Zeile ergänzt: Aus „Ich sah etwas.“ wird „Hinter der Kiste bewegte sich etwas Dunkles.“\nSagt: „Lest euch nur den Höhepunkt vor. Ein Tipp genügt.“\nLässt Verbesserungen am Rand oder mit Sternchen und Einschub notieren.",
+    "kinder": "Lesen sich den Höhepunkt vor.\nPrüfen mit der Textlupe, geben einen Tipp, zum Beispiel „Was hast du gehört?“\nÄndern oder ergänzen mindestens eine Stelle.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b3"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel mit dem Beispielsatz"
+     }
+    ],
+    "kommentar": "Überarbeiten wird an der wichtigsten Stelle geübt statt am ganzen Text. Das ist in zwölf Minuten zu schaffen und zeigt, dass ein Entwurf besser werden darf.",
+    "kommentarAp": "Ein Tipp statt vieler Korrekturen schützt das Selbstvertrauen. Das Partnerkind wird zum ersten Publikum.",
+    "auftrag": [
+     "12 Minuten",
+     "Prüft eure Höhepunkte und verbessert eine Stelle.",
+     "Zu zweit",
+     "Textlupe und Zeitlupen-Karte",
+     "Fertig, wenn jedes Kind eine Stelle verbessert und einen Tipp bekommen hat.",
+     "Lest die neue Stelle noch einmal vor: Wird es spannender?",
+     "Blatt „Textlupe“"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Präsentation",
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Bittet zwei Kinder, nur ihren Höhepunkt vorzulesen, die Taschenlampe geht dabei in die Hand.\nFragt die Zuhörenden: „An welcher Stelle hast du den Atem angehalten? Was hat das gemacht?“\nLässt mit dem Daumen einschätzen: „Ich kann meinen Höhepunkt in Zeitlupe erzählen.“\nKündigt an: In der nächsten Stunde wird die Geschichte fertig überarbeitet und in der Schreibkonferenz besprochen.",
+    "kinder": "Lesen freiwillig vor und nennen Mittel aus der Geschichte, zum Beispiel „Das Flüstern hat es spannend gemacht“.\nSchätzen sich ein und sagen, was sie noch ändern wollen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Taschenlampe"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafelbild mit Spannungskurve"
+     }
+    ],
+    "kommentar": "Die Rückmeldung nennt ein Mittel und seine Wirkung, nicht nur „schön“. So wird klar, was beim nächsten Mal wieder gelingen kann.",
+    "kommentarAp": "Vorlesen ist freiwillig. Der Taschenlampen-Ritus zeigt Wertschätzung, die Daumenprobe gibt allen eine Stimme."
+   }
+  ],
+  "material": "Für jedes Kind: Blatt „Mein Spannungsplan“, Blatt „Meine Geschichte“, Blatt „Textlupe“\nFür die Klasse: Taschenlampe, roter Faden oder Seil, vier Wortkarten (Einleitung, Es beginnt, Höhepunkt, Schluss), fünf Bildkarten (Auge, Ohr, Herz, Kopf, Mund)\nWerkzeuge der App: Timer und Lautstärke-Anzeiger\nVorher: die zwei Fassungen einmal laut üben",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine Fertigkeit steht im Mittelpunkt: den Höhepunkt langsam und mit Sinneseindrücken, Gefühlen, Gedanken und wörtlicher Rede erzählen.\n– Zeitform, Satzanfänge und Überschrift laufen mit, sind aber nicht das Stundenthema.\n\nDifferenzierung\n– Basis: vorgegebener Anfang an der offenen Tür, Reizwörter, mündliches Vorerzählen, Satzanfänge und Wortspeicher, Höhepunkt mit drei Sätzen.\n– Erweitert: falsche Spur einbauen, wörtliche Rede und Vergleich, Überschrift, die neugierig macht und nichts verrät.\n– Sprache: Die Zeitlupen-Fragen hängen mit Bild an der Tafel. Kinder mit wenig Deutsch erzählen zuerst mit Gesten, Wörter dürfen auch in der Familiensprache notiert werden.\n– Kinder mit Schreibhemmungen erzählen zuerst oder nutzen die Diktierfunktion.\n\nWenn die Zeit knapp wird\n– Die Planungsphase auf 10 Minuten kürzen. In der Überarbeitung prüft jedes Kind nur seinen eigenen Höhepunkt.",
+  "sachanalyse": "Aufbau einer Erzählung\n– Eine Erzählung hat Einleitung, Hauptteil und Schluss [[lpdth26 28]]\n– Die Kinder machen den Aufbau sichtbar, bevor sie schreiben [[lpdlsa26 27]]\n– Ein roter Faden kann als Spannungskurve gelegt werden, an dem die Merkmale der Geschichte stehen [[iqshld]]\nSpannung mit Sprache\n– Für Spannung nutzen Kinder wörtliche Rede, verschiedene Satzanfänge und eine passende Überschrift [[lpdth26 21]]\n– Auch Vergleiche und Wiederholungen wirken im Text [[lpdth26 28]]\n– Vor dem Schreiben werden dafür Wörter und Wortfelder gesammelt [[kmkdp22 14]]\n– Erzählt wird meist im Präteritum, zum Beispiel „Er ging, sie sah“ [[gsg 43]]\n– Eine Überschrift soll neugierig machen [[zbt zbt:1]]\nSchreibanlässe und Prüfen\n– Kinder schreiben über Erlebtes und Erdachtes, über Gedanken und Gefühle, etwa als Fantasieerzählung [[kmkdp22 15]]\n– Anstoß können Bilder, Erlebnisse, Erdachtes oder Gehörtes sein [[lpdth26 21]]\n– Geprüft werden Aufbau, Inhalt, Formulierungen, Wortwahl, Rechtschreibung, Gestaltung und Verständlichkeit [[kmkdp22 15]]",
+  "lernvoraussetzungen": "Die Kinder können eine kurze Geschichte in ganzen Sätzen aufschreiben und kennen Partnerarbeit. Dass eine Geschichte eine Einleitung, einen Höhepunkt und einen Schluss hat, ist vielen bekannt. Den Höhepunkt ausführlich und langsam zu erzählen, ist für viele neu. Erfahrung mit dem Präteritum ist hilfreich.",
+  "lv": {
+   "vw": [
+    {
+     "t": "ein Ereignis mündlich der Reihe nach erzählen",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "ganze Sätze mit Punkt schreiben",
+     "kb": "sach",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "mit Stichwörtern planen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "einem Partnerkind zuhören und einen Tipp freundlich sagen",
+     "kb": "selbst",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Spannend ist eine Geschichte, wenn möglichst viel passiert."
+    },
+    {
+     "t": "Der Höhepunkt fehlt oder wird in einem Satz abgehandelt."
+    },
+    {
+     "t": "Die Zeitform wechselt zwischen Präsens und Präteritum."
+    },
+    {
+     "t": "Die Sätze beginnen immer mit „Dann“."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Schreibanlass mit vorgegebenem Anfang und drei Reizwörtern anbieten",
+     "art": "diff"
+    },
+    {
+     "t": "Satzanfänge und Wortspeicher auf dem Schreibblatt, falsche Spur für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Zeitlupen-Karte mit Bildern an die Tafel hängen",
+     "art": "sprache"
+    },
+    {
+     "t": "Plan vor dem Schreiben mündlich vorerzählen lassen",
+     "art": "methode"
+    },
+    {
+     "t": "Ruhetisch für Kinder, die Hilfe beim Anfangen brauchen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können beim Vergleich zweier vorgelesener Fassungen derselben Geschichte mit passenden Beispielen die Mittel, die eine Stelle spannend machen, benennen.",
+   "Die Schülerinnen und Schüler können mit Hilfe des Spannungsplans in Stichwörtern eine eigene Geschichte mit Einleitung, Höhepunkt und Schluss planen.",
+   "Die Schülerinnen und Schüler können mit Hilfe der Zeitlupen-Karte in mindestens fünf Sätzen den Höhepunkt der eigenen Geschichte schreiben.",
+   "Die Schülerinnen und Schüler können mit Hilfe der Textlupe und eines Partnerkindes an mindestens einer Stelle die eigene Geschichte überarbeiten."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Mein Spannungsplan",
+   "s": {
+    "titel": "Mein Spannungsplan",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "typ": "text",
+     "text": "**Eines Abends steht eine Tür offen, die sonst immer zu ist.** In deiner Geschichte kommen vor: **Taschenlampe**, **Geräusch**, **Schlüssel**."
+    },
+    {
+     "typ": "bild",
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20600%20170%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2217%22%3E%0A%3Cpath%20d%3D%22M20%20140%20C120%20138%20160%20125%20220%20108%20C280%2090%20300%2075%20350%2028%20C360%2018%20375%2018%20385%2030%20C430%2085%20470%20120%20580%20130%22%20fill%3D%22none%22%20stroke%3D%22%23c62828%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22/%3E%0A%3Ccircle%20cx%3D%2260%22%20cy%3D%22139%22%20r%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%23c62828%22%20stroke-width%3D%223%22/%3E%3Ccircle%20cx%3D%22220%22%20cy%3D%22108%22%20r%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%23c62828%22%20stroke-width%3D%223%22/%3E%3Ccircle%20cx%3D%22368%22%20cy%3D%2220%22%20r%3D%2212%22%20fill%3D%22%23c62828%22/%3E%3Ccircle%20cx%3D%22530%22%20cy%3D%22128%22%20r%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%23c62828%22%20stroke-width%3D%223%22/%3E%0A%3Ctext%20x%3D%2218%22%20y%3D%22165%22%3E1%20Einleitung%3C/text%3E%3Ctext%20x%3D%22162%22%20y%3D%2288%22%3E2%20Es%20beginnt%3C/text%3E%3Ctext%20x%3D%22388%22%20y%3D%2222%22%20font-weight%3D%22bold%22%3E3%20H%C3%B6hepunkt%3C/text%3E%3Ctext%20x%3D%22490%22%20y%3D%22163%22%3E4%20Schluss%3C/text%3E%3C/svg%3E",
+     "ratio": 0.283,
+     "breite": 100
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Teil und Frage",
+       "Meine Stichwörter"
+      ],
+      [
+       "**1 Einleitung:** Wer? Wo? Wann?",
+       ""
+      ],
+      [
+       "**2 Es beginnt:** Was ist seltsam?",
+       ""
+      ],
+      [
+       "**3 Höhepunkt:** Was sehe, höre, fühle, denke und sage ich?",
+       ""
+      ],
+      [
+       "**4 Schluss:** Wie geht es aus?",
+       ""
+      ],
+      [
+       "**Überschrift:** Sie macht neugierig.",
+       ""
+      ]
+     ],
+     "zl": 6,
+     "sp": 2,
+     "kopf": true,
+     "senk": "oben",
+     "zh": 19
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Erfinde eine falsche Spur: Die Lesenden denken zuerst an etwas anderes.",
+     "niveau": 3,
+     "z": 2,
+     "loesung": "Zum Beispiel: Ein Kratzen klingt wie ein Einbrecher, aber es ist nur die Katze."
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Meine Geschichte",
+   "s": {
+    "titel": "Meine Geschichte",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "typ": "kasten",
+     "titel": "Zeitlupe am Höhepunkt",
+     "text": "**Ich sah** …  **Ich hörte** …  **Ich fühlte** …  **Ich dachte** …  „ …“, **flüsterte ich**.",
+     "stil": "tipp"
+    },
+    {
+     "typ": "kasten",
+     "titel": "Satzanfänge und Wörter",
+     "text": "Zuerst · Auf einmal · Plötzlich · Vorsichtig · Da · Endlich · Zum Schluss\nschleichen · lauschen · rascheln · zittern · dunkel · kalt · kratzen · mein Herz klopfte",
+     "stil": "strich"
+    },
+    {
+     "typ": "text",
+     "text": "Schreibe zuerst deine Überschrift. Erzähle dann in der Vergangenheit."
+    },
+    {
+     "typ": "linien",
+     "z": 40,
+     "lin": "4"
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "name": "Textlupe: Ist es spannend?",
+   "s": {
+    "titel": "Textlupe: Ist es spannend?",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "typ": "aufgabe",
+     "anw": "Unterstreiche deinen Höhepunkt. Kreise die Zeitlupen-Wörter ein: sah, hörte, fühlte, dachte, sagte.",
+     "niveau": 1,
+     "z": 0,
+     "loesung": "Unterstrichen ist die spannendste Stelle mit den Zeitlupen-Wörtern."
+    },
+    {
+     "typ": "schreibplan",
+     "anw": "Prüfe den Text mit der Textlupe.",
+     "art": "textlupe",
+     "lupe": [
+      "ueberschrift",
+      "anfaenge",
+      "reihenfolge",
+      "woerter",
+      "gelesen"
+     ]
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Füge am Höhepunkt einen Vergleich oder wörtliche Rede ein.",
+     "niveau": 2,
+     "z": 2,
+     "loesung": "Zum Beispiel: Es war so still wie in einer Höhle. „Wer ist da?“, rief ich."
+    }
+   ]
+  }
+ ]
+}

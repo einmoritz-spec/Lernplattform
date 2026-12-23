@@ -1,0 +1,702 @@
+{
+ "thema": "mathe/zahlzerlegung",
+ "titel": "Die 7 hat viele Gesichter: Finden wir alle Zerlegungen?",
+ "kurz": "Die Kinder zerlegen die 7 an drei Stationen, ordnen ihre Funde im Zerlegungshaus und begründen, warum keine Zerlegung fehlt.",
+ "klasse": "1",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Zahlbeziehungen durch Zerlegen einer Menge in Teilmengen beschreiben",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Zahl und Operation",
+   "quelle": {
+    "id": "th26-m-2",
+    "t": "Zahleigenschaften (z. B. gerade/ungerade) sowie Zahlbeziehungen (z. B. durch Zerlegen einer Menge in Teilmengen) beschreiben"
+   }
+  },
+  "amk": [
+   "Probleme mathematisch lösen",
+   "Mathematisch argumentieren"
+  ],
+  "kinderziel": "Heute finden wir alle Wege, die 7 in zwei Teile zu zerlegen.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Wendeplättchen, Steckwürfeln und Schüttelbox",
+     "mass": "richtig",
+     "inhalt": "die Zahl 7 in zwei Teile",
+     "op": "zerlegen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mit mathematischen Objekten und Werkzeugen arbeiten"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit der Zahl 5 und wenigen Plättchen",
+     "erw": "mit einem verdeckten Teil in der Schüttelbox, den er erschließt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Handeln am Material",
+     "mass": "sprachlich passend",
+     "inhalt": "eine gefundene Zerlegung mit den Wörtern „das Ganze“ und „die Teile“",
+     "op": "benennen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzmuster „7 ist … und …“",
+     "erw": "mit dem Satz „Ich wende ein Plättchen, dann wird ein Teil größer und der andere kleiner“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "durch das Ordnen der Funde im Zerlegungshaus",
+     "mass": "möglichst vollständig",
+     "inhalt": "alle Zerlegungen der 7 in zwei Teile",
+     "op": "finden"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "pk": [
+     "Probleme mathematisch lösen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit Plättchenreihen, die im Haus von oben nach unten gelegt werden",
+     "erw": "mit den Zerlegungen der 8 oder 10 ohne Material"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Beispiel zweier Nachbarzeilen",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum im Zerlegungshaus der 7 keine Zerlegung fehlt"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "indem er auf zwei Nachbarzeilen zeigt: links kommt eins dazu, rechts geht eins weg",
+     "erw": "mit der Vermutung, wie viele Stockwerke das Haus der 10 hat"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Vormachen"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Legt 7 Plättchen als „Bonbons“ auf den Teppich und stellt zwei Teller für zwei Kinder dazu: „Wie können wir die 7 Bonbons auf euch beide aufteilen?“\nWendet die Bonbons eines Kindes auf Blau und spricht vor: „7 ist das Ganze. 5 und 2 sind die Teile. Ich zerlege 7 in 5 und 2.“\nFragt: „Geht es auch anders? Geht auch 7 für dich und 0 für dich?“\nSchreibt die Forscherfrage an: Auf wie viele Arten kann man 7 zerlegen?",
+    "kinder": "Schlagen Aufteilungen vor und legen sie auf die Teller.\nSprechen nach: „Ich zerlege 7 in … und …“.\nStreiten, ob 7 und 0 auch gilt, und äußern, wie viele Möglichkeiten sie vermuten.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "7 Wendeplättchen als Bonbons, zwei Teller, Tafel mit der Forscherfrage"
+     }
+    ],
+    "kommentar": "Die Situation klärt das Wort „zerlegen“: Das Ganze bleibt, nur die Aufteilung ändert sich [[pkazz 2]]. Die 0 als Teil kommt früh zur Sprache, weil Kinder sie oft übersehen [[pkazzh 4]]. Die Vermutung zur Anzahl wird später am Zerlegungshaus geprüft."
+   },
+   {
+    "phase": "Arbeitsauftrag",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Stellt die drei Stationen an je einem Beispiel vor: Plättchen werfen, Stange brechen, Schüttelbox.\nZeigt das Forscherblatt: Jeder Fund wird im Feld rot und blau ausgemalt und als Plusaufgabe geschrieben.\nKlärt die Gruppen und die Wechselzeichen.",
+    "kinder": "Wiederholen mit eigenen Worten, was an jeder Station zu tun ist.\nHolen ihr Forscherblatt und gehen zur ersten Station.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b3"
+     }
+    ],
+    "kommentar": "Wer die Handlungen einmal gesehen hat, kann an den Stationen selbstständig arbeiten. So bleibt die Lehrkraft frei für Gespräche mit einzelnen Gruppen."
+   },
+   {
+    "phase": "Bearbeitungsphase: Zerlege-Stationen",
+    "min": 25,
+    "soz": [
+     "ga"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Stationenlernen",
+     "Erkunden"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Gibt alle 8 Minuten das Wechselzeichen.\nFragt an den Stationen: „Was ist das Ganze? Welche Teile siehst du?“ und an der Schüttelbox: „Wie viele sind auf der verdeckten Seite?“\nBietet Kindern mit Schwierigkeiten die 5 statt der 7 an.",
+    "kinder": "Werfen 7 Wendeplättchen, brechen die Stange aus 7 Würfeln und schütteln die Box.\nSprechen zu jedem Fund: „7 ist 4 und 3.“\nMalen je Station zwei Funde ins Forscherblatt und schreiben die Aufgabe dazu.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b3"
+     },
+     {
+      "typ": "frei",
+      "name": "je Station: 7 Wendeplättchen mit Würfelbecher, 7 Steckwürfel, Schuhkartondeckel mit Trennwand und 7 Steinen, Tuch"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Drei Materialien zeigen dieselbe Beziehung auf verschiedene Weise: Das Zerlegen am Material mit begleitender Sprache bereitet die Vorstellung von Teil und Ganzem vor [[pkazz 2]]. Beim Werfen und Schütteln entstehen die Funde zufällig und ungeordnet, das ist Absicht: Das Ordnen folgt danach.",
+    "auftrag": [
+     "25 Minuten, etwa 8 Minuten je Station",
+     "Zerlegt die 7, sprecht dazu und malt zwei Funde je Station.",
+     "In Gruppen zu zweit oder dritt",
+     "Stationskarten, Satzmuster „7 ist … und …“",
+     "Fertig, wenn sechs Funde auf dem Forscherblatt stehen.",
+     "Vergleicht in der Gruppe, ob ein Fund doppelt ist.",
+     "Forscherblatt und drei Stationen"
+    ]
+   },
+   {
+    "phase": "Bewegungspause",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [],
+    "lehrer": "Ruft sieben Kinder nach vorn: „Hockt euch hin, wenn ich euch antippe.“ Tippt drei an und fragt nach den Teilen. Wechselt mehrmals die Zahl der Hockenden.",
+    "kinder": "Stehen oder hocken und rufen gemeinsam: „7 ist 4 und 3.“ Alle anderen zeigen die beiden Teile mit den Händen.",
+    "medien": [],
+    "kommentar": "Die Pause bewegt die Kinder und zeigt die Beziehung am eigenen Körper: Sieben bleiben sieben, egal wie viele stehen."
+   },
+   {
+    "phase": "Ergebnissicherung: Ordnen",
+    "min": 17,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Tafelbild entwickeln",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2,
+     3,
+     4
+    ],
+    "lehrer": "Legt ein großes Zerlegungshaus mit 7 im Dach. Fragt: „Welche Zerlegungen habt ihr? Wie können wir sie ordnen, damit wir sehen, ob eine fehlt?“\nLässt Kinder Funde mit roten und blauen Plättchen in je ein Stockwerk legen. Schlägt vor, oben mit 0 und 7 zu beginnen.\nFragt: „Was passiert von Stockwerk zu Stockwerk?“ und wendet dabei ein Plättchen.",
+    "kinder": "Nennen Funde, legen sie und schieben doppelte zur Seite.\nOrdnen von 0 und 7 bis 7 und 0 und ergänzen die fehlenden Stockwerke.\nBeschreiben: „Links wird es eins mehr, rechts eins weniger.“ Zählen 8 Stockwerke.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "großes Zerlegungshaus auf Tonpapier, 56 Magnet- oder Legeplättchen in Rot und Blau"
+     }
+    ],
+    "kommentar": "Erst das Ordnen macht sichtbar, was fehlt oder doppelt ist [[pkazz 8]]. Beim Wenden eines Plättchens wird die gegensinnige Veränderung handelnd erlebt [[pkazz 4]]. Daraus folgt die Begründung: Zwischen zwei Nachbarzeilen ist kein Platz für eine weitere Zerlegung."
+   },
+   {
+    "phase": "Übung",
+    "min": 20,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Stellt die Zerlegungshäuser vor. Die ersten beiden Stockwerke sind jeweils gegeben.\nBerät: „Was steht links im nächsten Stockwerk? Woran erkennst du das?“\nGibt Unsicheren Plättchen zum Legen neben das Haus.",
+    "kinder": "Füllen die Häuser, beginnend mit dem Haus zur 5, und wählen nach Sternen weiter.\nVergleichen mit dem Nachbarkind und zählen die Stockwerke.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "Wendeplättchen zum Nachlegen"
+     }
+    ],
+    "kommentar": "Die geordneten Häuser übertragen die Ordnung auf neue Zahlen. Die Zahl der Stockwerke (immer eins mehr als die Zahl im Dach [[pkazz 12]]) ist eine Entdeckung für schnelle Kinder.",
+    "auftrag": [
+     "18 Minuten",
+     "Fülle die Zerlegungshäuser geordnet.",
+     "Allein, dann mit dem Nachbarkind",
+     "Plättchen, die zwei gegebenen Stockwerke als Muster",
+     "Fertig, wenn das Haus zur 5 und das Haus zur 8 gefüllt sind.",
+     "Vergleicht und zählt die Stockwerke.",
+     "Blatt „Zerlegungshäuser“"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Zeigt 7 Plättchen und deckt einen Teil ab: „Vier siehst du. Wie viele sind versteckt?“\nFragt: „Wie viele Zerlegungen der 7 haben wir gefunden? Was hast du am Anfang vermutet?“\nDaumenprobe: „Ich kann erklären, warum im Haus keine fehlt.“",
+    "kinder": "Nennen den versteckten Teil und sagen: „7 ist 4 und 3.“\nVergleichen mit der Vermutung vom Anfang: Es sind 8.\nSchätzen sich mit dem Daumen ein.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "7 Plättchen und ein Tuch, Zerlegungshaus"
+     }
+    ],
+    "kommentar": "Die verdeckte Menge zeigt, ob Kinder den fehlenden Teil erschließen oder noch zählen. Die Rückkehr zur Vermutung macht den Lernzuwachs hörbar."
+   }
+  ],
+  "material": "Einstieg und Sicherung: 7 Wendeplättchen, zwei Teller, großes Zerlegungshaus, Legeplättchen in Rot und Blau, Tuch, Tafel\nJe Station (mehrfach aufbauen, damit Gruppen klein bleiben): Würfelbecher mit 7 Wendeplättchen, 7 Steckwürfel, Schuhkartondeckel mit Trennwand und 7 Steinen, Stationskarte (Blatt „Stationskarten“), Tuch\nJe Kind: Forscherblatt „Ich zerlege die 7“, Blatt „Zerlegungshäuser“, rote und blaue Buntstifte, Wendeplättchen; Timer",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Eine Zahl lässt sich auf mehrere Arten zerlegen, und geordnet sieht man, dass keine fehlt. Rechnen mit den Zerlegungen folgt in späteren Stunden.\n– Zuerst handeln und sprechen, dann ordnen und begründen.\n\nDifferenzierung\n– Basis: Zerlegen der 5, Satzmuster, Legen neben dem Haus, Haus zur 5.\n– Erweitert: verdeckte Seite der Schüttelbox erschließen, drei Teile legen, Häuser zur 8 und 10.\n– Sprache: Wortkarten das Ganze, die Teile, zerlegen mit Bild an der Tafel.\n– In den Gruppen hat jedes Kind eine Aufgabe: werfen, sprechen, malen.\n\nWenn die Zeit knapp wird\n– Eine Station entfällt und wird als Wochenplanaufgabe angeboten; das Ordnen im Haus bleibt.",
+  "sachanalyse": "Teil und Ganzes\n– Die 8 lässt sich zum Beispiel in 4 und 4, 6 und 2 oder 3 und 5 zerlegen [[pkarsv 22]]\n– Teil-Teil-Ganzes-Beziehungen verbinden eine Zahl mit ihren Teilen und sind für den Unterricht besonders bedeutsam [[pkarsv 22]]\n– Ein fehlendes Teil-Ganzes-Verständnis ist eine häufige Fehlerquelle bei Plus- und Minusaufgaben [[pkarsv 22]]\n– Erst mit gesichertem Teil-Ganzes-Verständnis und automatisierten Zerlegungen wird zählendes Rechnen überwunden, besonders wichtig sind die Zerlegungen der 10 [[pkazzh 1]]\nVom Material zur Vorstellung\n– Voraussetzung sind ein kardinales Zahlverständnis und die Klärung des Begriffs Zerlegung [[pkazz 2]]\n– Material sind zum Beispiel Steckwürfelstangen, Wendeplättchen, Kugelkette und Finger, die Sprache begleitet die Handlung [[pkazz 2]]\n– Durch verdecktes Material wird die Handlung allmählich verinnerlicht [[pkazz 2–3]]\nSystematisch zerlegen\n– Beim Wenden nimmt ein Teil ab und der andere zu, die Gesamtmenge bleibt gleich [[pkazz 4]]\n– Sortiert im Zerlegungshaus sieht man, dass alle gefunden und keine doppelt sind [[pkazz 8]]\n– Zu jeder natürlichen Zahl n gibt es genau n + 1 Zerlegungen in zwei Teile, wenn die 0 mitzählt [[pkazz 12]]",
+  "lernvoraussetzungen": "Die Kinder können im Zahlenraum bis 10 sicher abzählen und Anzahlen mit Plättchen darstellen. Plusaufgaben haben sie schon als Zusammenlegen kennengelernt. Dass eine Zahl mehrere Zerlegungen hat und wie man alle findet, ist neu.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Mengen bis 10 abzählen und als Zahl notieren",
+     "kb": "sach",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "eine Plusaufgabe mit dem Zeichen + aufschreiben",
+     "kb": "sach",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "an Stationen in kleinen Gruppen selbstständig arbeiten",
+     "kb": "selbst",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "eine Beobachtung in einem kurzen Satz sagen",
+     "kb": "methode",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Manche Kinder finden nur einige Zerlegungen und suchen nicht systematisch.",
+     "b": [
+      "pkazzh",
+      "3"
+     ]
+    },
+    {
+     "t": "Manche Kinder halten die 0 nicht für einen möglichen Teil.",
+     "b": [
+      "pkazzh",
+      "4"
+     ]
+    }
+   ],
+   "kons": [
+    {
+     "t": "Zahl 5 und Plättchen zum Legen für unsichere Kinder anbieten",
+     "art": "diff"
+    },
+    {
+     "t": "Verdeckte Box, drei Teile und das Haus zur 10 für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Satzmuster „7 ist … und …“ an jeder Station aufstellen",
+     "art": "sprache"
+    },
+    {
+     "t": "Stationen vorher aufbauen und Plättchen abzählen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann mit Wendeplättchen, Steckwürfeln und Schüttelbox richtig die Zahl 7 in zwei Teile zerlegen.",
+   "Der Schüler kann beim Handeln am Material sprachlich passend eine gefundene Zerlegung mit den Wörtern „das Ganze“ und „die Teile“ benennen.",
+   "Der Schüler kann durch das Ordnen der Funde im Zerlegungshaus möglichst vollständig alle Zerlegungen der 7 in zwei Teile finden.",
+   "Der Schüler kann am Beispiel zweier Nachbarzeilen mit eigenen Worten begründen, warum im Zerlegungshaus der 7 keine Zerlegung fehlt."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Forscherblatt: Ich zerlege die 7",
+   "s": {
+    "titel": "Ich zerlege die 7",
+    "groesse": 16
+   },
+   "bs": [
+    {
+     "typ": "zwanzigerfeld",
+     "anw": "Zerlege die 5. Male rot und blau. Schreibe auf.",
+     "feld": "10",
+     "modus": "zerlegen",
+     "zahl": 5,
+     "niveau": 1,
+     "items": [
+      {
+       "v": 5,
+       "a": 3
+      },
+      {
+       "v": 5,
+       "a": 4
+      },
+      {
+       "v": 5,
+       "a": 1
+      }
+     ]
+    },
+    {
+     "typ": "zwanzigerfeld",
+     "anw": "Zerlege die 7. Male rot und blau. Schreibe auf.",
+     "feld": "10",
+     "modus": "zerlegen",
+     "zahl": 7,
+     "niveau": 2,
+     "items": [
+      {
+       "v": 7,
+       "a": 5
+      },
+      {
+       "v": 7,
+       "a": 3
+      },
+      {
+       "v": 7,
+       "a": 6
+      },
+      {
+       "v": 7,
+       "a": 1
+      },
+      {
+       "v": 7,
+       "a": 4
+      },
+      {
+       "v": 7,
+       "a": 2
+      }
+     ]
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Lege die 7 in drei Teile. Schreibe zwei Beispiele.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "1",
+     "loesung": "7 = 3 + 2 + 2\n7 = 4 + 2 + 1"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Zerlegungshäuser",
+   "s": {
+    "titel": "Zerlegungshäuser",
+    "groesse": 16
+   },
+   "bs": [
+    {
+     "typ": "zahlenhaus",
+     "anw": "Fülle die Häuser der Reihe nach. 5 ★, 8 ★★, 10 ★★★",
+     "dach": 0,
+     "n": 3,
+     "stockwerke": 11,
+     "modus": "geordnet",
+     "items": [
+      {
+       "dach": 5,
+       "st": [
+        [
+         0,
+         5,
+         0
+        ],
+        [
+         1,
+         4,
+         0
+        ],
+        [
+         2,
+         3,
+         0
+        ],
+        [
+         3,
+         2,
+         0
+        ],
+        [
+         4,
+         1,
+         0
+        ],
+        [
+         5,
+         0,
+         0
+        ]
+       ]
+      },
+      {
+       "dach": 8,
+       "st": [
+        [
+         0,
+         8,
+         0
+        ],
+        [
+         1,
+         7,
+         0
+        ],
+        [
+         2,
+         6,
+         0
+        ],
+        [
+         3,
+         5,
+         0
+        ],
+        [
+         4,
+         4,
+         0
+        ],
+        [
+         5,
+         3,
+         0
+        ],
+        [
+         6,
+         2,
+         0
+        ],
+        [
+         7,
+         1,
+         0
+        ],
+        [
+         8,
+         0,
+         0
+        ]
+       ]
+      },
+      {
+       "dach": 10,
+       "st": [
+        [
+         0,
+         10,
+         0
+        ],
+        [
+         1,
+         9,
+         0
+        ],
+        [
+         2,
+         8,
+         0
+        ],
+        [
+         3,
+         7,
+         0
+        ],
+        [
+         4,
+         6,
+         0
+        ],
+        [
+         5,
+         5,
+         0
+        ],
+        [
+         6,
+         4,
+         0
+        ],
+        [
+         7,
+         3,
+         0
+        ],
+        [
+         8,
+         2,
+         0
+        ],
+        [
+         9,
+         1,
+         0
+        ],
+        [
+         10,
+         0,
+         0
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Wie viele Stockwerke hat jedes Haus? Was fällt dir auf?",
+     "niveau": 3,
+     "z": 2,
+     "lin": "1",
+     "loesung": "6, 9 und 11 Stockwerke. Immer eins mehr als oben im Dach."
+    },
+    {
+     "typ": "kasten",
+     "titel": "Tipp",
+     "stil": "tipp",
+     "text": "Links wird es immer 1 mehr.\nRechts wird es immer 1 weniger."
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "name": "Stationskarten",
+   "s": {
+    "titel": "Unsere Stationen",
+    "groesse": 16,
+    "kopf": {
+     "name": false,
+     "datum": false,
+     "klasse": false,
+     "nr": false
+    },
+    "seitenzahl": false
+   },
+   "bs": [
+    {
+     "typ": "kasten",
+     "titel": "Station 1: Plättchen werfen",
+     "stil": "rahmen",
+     "text": "Schüttle 7 Plättchen im Becher.\nKippe sie aus. Wie viele sind rot, wie viele blau?\nMale und schreibe.\nSage: 7 ist … und …\nDu brauchst: Becher, 7 Plättchen."
+    },
+    {
+     "typ": "linie",
+     "art": "schere"
+    },
+    {
+     "typ": "kasten",
+     "titel": "Station 2: Stange brechen",
+     "stil": "rahmen",
+     "text": "Stecke 7 Würfel zu einer Stange.\nBrich sie in zwei Teile.\nMale und schreibe.\nSage: 7 ist … und …\nDu brauchst: 7 Steckwürfel."
+    },
+    {
+     "typ": "linie",
+     "art": "schere"
+    },
+    {
+     "typ": "kasten",
+     "titel": "Station 3: Schüttelbox",
+     "stil": "rahmen",
+     "text": "Lege 7 Steine in die Box. Schüttle.\nZähle beide Seiten. Male und schreibe.\nStern: Decke eine Seite ab und rate.\nSage: 7 ist … und …\nDu brauchst: Box, 7 Steine, Tuch."
+    }
+   ]
+  }
+ ]
+}

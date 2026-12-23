@@ -1,0 +1,532 @@
+{
+ "thema": "mathe/rechengesetze",
+ "titel": "Darf man immer tauschen? Tilo stellt eine Behauptung auf",
+ "kurz": "Die Kinder prüfen mit Plättchenstreifen, ob man beim Plus und beim Minus tauschen darf, begründen ihr Urteil und nutzen das Tauschen zum geschickten Rechnen.",
+ "klasse": "2",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Das Tauschen von Zahlen beim vorteilhaften Rechnen nutzen und darstellen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Zahl und Operation",
+   "quelle": {
+    "id": "th26-m-3",
+    "t": "Zahlbeziehungen (z. B. Zerlegungen) und Rechengesetze (z. B. Kommutativität, Assoziativität, gleich- und gegensinniges Verändern) beim vorteilhaften Rechnen nutzen, beschreiben und darstellen"
+   }
+  },
+  "amk": [
+   "Mathematisch argumentieren",
+   "Mathematisch darstellen"
+  ],
+  "kinderziel": "Heute prüfen wir, ob man beim Rechnen die Zahlen immer tauschen darf.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit zweifarbigen Plättchen",
+     "mass": "richtig",
+     "inhalt": "Plusaufgaben und ihre Tauschaufgaben",
+     "op": "lösen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mit mathematischen Objekten und Werkzeugen arbeiten"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem fertig gelegten Plättchenstreifen, der nur umgedreht wird",
+     "erw": "mit Aufgaben, deren Zahlen er selbst wählt und bis 100 rechnet"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am umgedrehten Plättchenstreifen",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum beim Plusrechnen das Ergebnis gleich bleibt"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Das Ergebnis bleibt gleich, weil …“",
+     "erw": "mit einer Begründung, die für alle Plusaufgaben gilt, nicht nur für 5 und 3"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Beispiel 8 − 3 mit Plättchen",
+     "mass": "nachvollziehbar",
+     "inhalt": "die Behauptung zum Tauschen beim Minusrechnen",
+     "op": "prüfen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "indem er 3 Plättchen hinlegt und versucht, 8 davon wegzunehmen",
+     "erw": "mit einem eigenen zweiten Beispiel und einer Regel, bei welchen Aufgaben man tauschen darf"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Addieren von zwei oder drei Zahlen",
+     "mass": "sinnvoll",
+     "inhalt": "das Tauschen zum geschickten Rechnen",
+     "op": "nutzen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "bei Aufgaben mit zwei Zahlen, indem er mit der größeren Zahl beginnt",
+     "erw": "bei drei Zahlen, indem er zuerst zwei Zahlen zum vollen Zehner verbindet"
+    },
+    "quelle": {
+     "id": "th26-m-3",
+     "t": "Zahlbeziehungen (z. B. Zerlegungen) und Rechengesetze (z. B. Kommutativität, Assoziativität, gleich- und gegensinniges Verändern) beim vorteilhaften Rechnen nutzen, beschreiben und darstellen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Setzt die Handpuppe Tilo in den Kreis und legt einen Streifen mit 5 roten und 3 blauen Plättchen auf ein Tuch. Fragt: „Welche Plusaufgabe siehst du?“\nDreht den Streifen langsam um 180 Grad und fragt: „Und jetzt?“\nLässt Tilo sagen: „Ich habe einen Trick. Beim Rechnen darf ich die Zahlen immer tauschen. Immer!“\nFragt: „Hat Tilo recht?“ und hängt drei Karten auf: ja, nein, nicht immer.",
+    "kinder": "Nennen „5 + 3 = 8“ und nach dem Drehen „3 + 5 = 8“.\nVergleichen: „Es sind dieselben Plättchen.“\nStellen sich mit ihrem Namensschild zu einer der drei Karten und nennen ein Beispiel.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Handpuppe oder Bild von Tilo"
+     },
+     {
+      "typ": "frei",
+      "name": "Plättchenstreifen aus Pappe mit 5 roten und 3 blauen Plättchen"
+     },
+     {
+      "typ": "frei",
+      "name": "Karten „ja“, „nein“, „nicht immer“"
+     }
+    ],
+    "kommentar": "Die Behauptung mit dem Wort „immer“ fordert zum Prüfen heraus. Die Vermutungen bleiben sichtbar hängen, damit sich jedes Kind am Ende neu entscheiden kann."
+   },
+   {
+    "phase": "Bearbeitungsphase",
+    "min": 15,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Erkunden",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1,
+     2,
+     3
+    ],
+    "lehrer": "Erklärt den Auftrag am Forscherblatt „Tilo prüfen“ und verteilt je Paar rote und blaue Plättchen und einen leeren Pappstreifen.\nGeht herum und fragt: „Was ändert sich, wenn du den Streifen drehst? Was bleibt gleich?“\nFragt bei der Minusaufgabe: „Zeig mir mit den Plättchen: Du hast 3. Kannst du 8 wegnehmen?“\nAchtet darauf, welche Paare eine gute Begründung haben, und bittet sie, diese gleich zu zeigen.",
+    "kinder": "Schreiben zu Tilos Streifen beide Aufgaben auf.\nLegen eigene Streifen, drehen sie um und rechnen beide Aufgaben.\nPrüfen 8 − 3 und 3 − 8: legen 8 Plättchen und nehmen 3 weg, legen dann 3 Plättchen und merken, dass 8 nicht weggenommen werden können.\nSchreiben oder zeichnen, was sie herausgefunden haben.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar: etwa 20 Plättchen in zwei Farben und ein Pappstreifen"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Beim Drehen ändert sich nur die Reihenfolge, kein Plättchen kommt dazu oder weg. Diese Handlung trägt die Begründung. Beim Minus erleben die Kinder am Material, dass Tauschen nicht geht, und müssen es nicht auswendig lernen [[pkepkov]].",
+    "auftrag": [
+     "15 Minuten",
+     "Legt, dreht und rechnet. Prüft dann Tilos Trick auch beim Minusrechnen.",
+     "Mit dem Nachbarkind, ein Kind legt, das andere schreibt, dann tauschen",
+     "Plättchen, Pappstreifen, Satzanfang auf dem Blatt",
+     "Fertig, wenn ihr beide Behauptungen geprüft und euren Satz aufgeschrieben habt.",
+     "Vergleicht: Stimmt das Ergebnis, wenn das andere Kind noch einmal legt?",
+     "Forscherblatt „Tilo prüfen“"
+    ]
+   },
+   {
+    "phase": "Präsentationsphase",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Bittet ein Paar, seinen Streifen zu drehen und zu erklären. Fragt: „Kommt ein Plättchen dazu? Geht eins weg?“\nBittet ein zweites Paar, 3 − 8 mit Plättchen zu zeigen.\nEntwickelt an der Tafel das Merkplakat: Plus darf tauschen, Minus darf nicht tauschen.\nFragt zurück: „Was würdest du Tilo jetzt sagen?“",
+    "kinder": "Erklären: „Es sind immer noch 8 Plättchen. Ich habe nur anders herum geschaut.“\nZeigen: „Von 3 kann ich nicht 8 wegnehmen.“\nSagen Tilo: „Beim Plus darfst du tauschen, beim Minus nicht.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b3"
+     },
+     {
+      "typ": "frei",
+      "name": "große Magnetplättchen und ein Pappstreifen mit Magnet"
+     }
+    ],
+    "kommentar": "Die Frage nach dazu und weg lenkt den Blick auf den Grund: Die Anzahl bleibt, nur die Reihenfolge ändert sich. So wird aus den Beispielen eine Begründung, ohne dass ein Fachbegriff nötig ist [[pkarsv 28]]."
+   },
+   {
+    "phase": "Übungsphase",
+    "min": 7,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Zeigt 2 + 17 und fragt: „Womit fängst du an?“\nStellt das Blatt „Geschickt tauschen“ vor. Die Kinder wählen, mit wie vielen Sternen sie beginnen, alle starten mit einem Stern.\nBerät Kinder, die weiterzählen: „Nimm die große Zahl zuerst.“",
+    "kinder": "Antworten: „Mit der 17, dann sind es nur noch 2.“\nLösen die Aufgaben und kreisen ein, was sie getauscht haben.\nVergleichen eine Aufgabe mit dem Nachbarkind und erklären ihren Trick.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Hier wird das Tauschen nützlich: Wer mit der großen Zahl beginnt oder zwei Zahlen zum Zehner verbindet, rechnet kürzer. Die Drei-Sterne-Aufgabe prüft die Regel beim Malrechnen und führt zur nächsten Stunde.",
+    "auftrag": [
+     "7 Minuten",
+     "Rechne geschickt: Tausche, bevor du rechnest.",
+     "Allein, am Ende mit dem Nachbarkind vergleichen",
+     "Plättchen, Merkplakat an der Tafel",
+     "Fertig, wenn die Aufgaben mit einem Stern gelöst sind, dann mit zwei und drei Sternen weiter.",
+     "Erkläre dem Nachbarkind eine Aufgabe.",
+     "Blatt „Geschickt tauschen“"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     2,
+     3,
+     4
+    ],
+    "lehrer": "Holt Tilo zurück. Er sagt: „Dann ist 9 − 4 dasselbe wie 4 − 9, oder?“\nLässt die Kinder ihr Namensschild erneut zu den Karten legen und eine Begründung nennen.\nDaumenprobe: „Ich kann erklären, warum ich beim Plusrechnen tauschen darf.“\nGibt den Ausblick: „Darf man beim Malrechnen tauschen? Das prüfen wir das nächste Mal.“",
+    "kinder": "Antworten: „Nein, von 4 kann ich nicht 9 wegnehmen.“\nEntscheiden sich neu, meist für „nicht immer“, und vergleichen mit der Vermutung vom Anfang.\nSchätzen sich mit dem Daumen ein und nennen, womit sie beim Rechnen jetzt anfangen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Handpuppe Tilo"
+     },
+     {
+      "typ": "frei",
+      "name": "Karten „ja“, „nein“, „nicht immer“"
+     }
+    ],
+    "kommentar": "Der Rückgriff auf die Vermutung macht den Lernzuwachs sichtbar. Das neue Beispiel zeigt, ob die Kinder die Grenze der Regel übertragen können."
+   }
+  ],
+  "material": "Handpuppe Tilo, Karten „ja“, „nein“, „nicht immer“, Namensschilder\nPappstreifen mit 5 roten und 3 blauen Plättchen, große Magnetplättchen\nJe Paar: etwa 20 Plättchen in zwei Farben und ein leerer Pappstreifen\nJe Kind: Forscherblatt „Tilo prüfen“, Blatt „Geschickt tauschen“\nFür die Tafel: Merkplakat ausdrucken, Timer",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Beim Plusrechnen darf man tauschen, weil keine Anzahl verändert wird. Beim Minusrechnen geht das nicht.\n– Das Wort Kommutativgesetz wird nicht von den Kindern verlangt.\n\nDifferenzierung\n– Basis: fertiger Streifen zum Drehen, Plättchen, Satzanfang, Aufgaben mit einem Stern.\n– Erweitert: eigene Zahlen bis 100, drei Zahlen geschickt verbinden, Tauschen beim Malrechnen prüfen.\n– Sprache: Die Satzmuster „Ich darf tauschen, weil …“ und „Ich darf nicht tauschen, weil …“ hängen an der Tafel.\n– Kinder, die unsicher zählen, arbeiten mit Zehnerstreifen und legen die Plättchen in Fünfern.\n\nWenn die Zeit knapp wird\n– In der Übungsphase reichen die Aufgaben mit einem Stern. Die Reflexion bleibt.",
+  "sachanalyse": "Aufgabenbeziehungen nutzen\n– Kinder nutzen Beziehungen zwischen Aufgaben, das ist Voraussetzung für Ableitungs- und Rechenstrategien [[pkabk 8]]\n– Die Rechengesetze lassen sich verwenden, ohne sie allgemein formulieren zu können [[pkarsv 28]]\n– Die Gesetze durchziehen über das Einspluseins hinaus den gesamten Rechenunterricht [[pkarsv 40]]\nTauschen und Verbinden\n– Beim Addieren dürfen die Summanden vertauscht werden, ohne dass sich das Ergebnis ändert, zum Beispiel 9 + 2 und 2 + 9 [[pkarsv 28]]\n– Die Summanden einer mehrgliedrigen Plusaufgabe dürfen beliebig verbunden werden, zum Beispiel (6 + 8) + 2 und 6 + (8 + 2) [[pkarsv 28]]\n– Auch die Faktoren einer Malaufgabe dürfen vertauscht werden, zum Beispiel 8 · 2 und 2 · 8 [[pkarsv 28]]\nGrenzen des Tauschens\n– Beim Subtrahieren und Dividieren gilt das Tauschen nicht, zum Beispiel ist 7 − 3 ungleich 3 − 7 [[pkarsv 28]]\n– Kinder übertragen das Tauschen häufig auf das Minusrechnen und müssen inhaltlich verstehen, warum es dort nicht geht, statt es auswendig zu lernen [[pkepkov]]\nDarstellen und Entdecken\n– Eine Darstellung verändern und fragen „Was ändert sich, wenn …“ lenkt den Blick auf Beziehungen [[pkarsv 29]]",
+  "lernvoraussetzungen": "Die Kinder lösen Plus- und Minusaufgaben bis 20 sicher und kennen Plättchen als Rechenmaterial. Manche haben beim Üben schon bemerkt, dass zwei Aufgaben dasselbe Ergebnis haben. Neu ist, die Behauptung zu prüfen und zu begründen, auch für das Minusrechnen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Plus- und Minusaufgaben bis 20 lösen",
+     "kb": "sach",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "Plättchen als Darstellung einer Aufgabe nutzen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "t": "zu zweit abwechselnd legen und schreiben",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "eine Vermutung in einem Satz äußern",
+     "kb": "methode",
+     "tz": [
+      2,
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Kinder übertragen das Tauschen der Addition auf die Subtraktion, etwa 3 − 8 gleich 8 − 3.",
+     "b": [
+      "pkepkov"
+     ]
+    },
+    {
+     "t": "Manche Kinder halten die Tauschaufgabe für eine neue Aufgabe und rechnen sie vollständig neu."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Fertigen Streifen und Plättchen für unsichere Kinder bereitlegen",
+     "art": "diff"
+    },
+    {
+     "t": "Drei-Sterne-Aufgabe zum Malrechnen für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Satzmuster mit „weil“ an der Tafel aufhängen",
+     "art": "sprache"
+    },
+    {
+     "t": "Plättchen paarweise in Dosen sortieren",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann mit zweifarbigen Plättchen richtig Plusaufgaben und ihre Tauschaufgaben lösen.",
+   "Der Schüler kann am umgedrehten Plättchenstreifen mit eigenen Worten begründen, warum beim Plusrechnen das Ergebnis gleich bleibt.",
+   "Der Schüler kann am Beispiel 8 − 3 mit Plättchen nachvollziehbar die Behauptung zum Tauschen beim Minusrechnen prüfen.",
+   "Der Schüler kann beim Addieren von zwei oder drei Zahlen sinnvoll das Tauschen zum geschickten Rechnen nutzen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Forscherblatt: Tilo prüfen",
+   "s": {
+    "titel": "Hat Tilo recht?",
+    "groesse": 15,
+    "lin": "2"
+   },
+   "bs": [
+    {
+     "typ": "bild",
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20200%2052%22%3E%3Crect%20x%3D%224%22%20y%3D%226%22%20width%3D%2292%22%20height%3D%2216%22%20rx%3D%223%22%20fill%3D%22%23fff%22%20stroke%3D%22%23555%22%20stroke-width%3D%220.8%22/%3E%3Ccircle%20cx%3D%2211.5%22%20cy%3D%2214%22%20r%3D%224.6%22%20fill%3D%22%23d8483e%22%20stroke%3D%22%23333%22%20stroke-width%3D%220.5%22/%3E%3Ccircle%20cx%3D%2222.5%22%20cy%3D%2214%22%20r%3D%224.6%22%20fill%3D%22%23d8483e%22%20stroke%3D%22%23333%22%20stroke-width%3D%220.5%22/%3E%3Ccircle%20cx%3D%2233.5%22%20cy%3D%2214%22%20r%3D%224.6%22%20fill%3D%22%23d8483e%22%20stroke%3D%22%23333%22%20stroke-width%3D%220.5%22/%3E%3Ccircle%20cx%3D%2244.5%22%20cy%3D%2214%22%20r%3D%224.6%22%20fill%3D%22%23d8483e%22%20stroke%3D%22%23333%22%20stroke-width%3D%220.5%22/%3E%3Ccircle%20cx%3D%2255.5%22%20cy%3D%2214%22%20r%3D%224.6%22%20fill%3D%22%23d8483e%22%20stroke%3D%22%23333%22%20stroke-width%3D%220.5%22/%3E%3Ccircle%20cx%3D%2266.5%22%20cy%3D%2214%22%20r%3D%224.6%22%20fill%3D%22%232d6cdf%22%20stroke%3D%22%23333%22%20stroke-width%3D%220.5%22/%3E%3Ccircle%20cx%3D%2277.5%22%20cy%3D%2214%22%20r%3D%224.6%22%20fill%3D%22%232d6cdf%22%20stroke%3D%22%23333%22%20stroke-width%3D%220.5%22/%3E%3Ccircle%20cx%3D%2288.5%22%20cy%3D%2214%22%20r%3D%224.6%22%20fill%3D%22%232d6cdf%22%20stroke%3D%22%23333%22%20stroke-width%3D%220.5%22/%3E%3Crect%20x%3D%224%22%20y%3D%2234%22%20width%3D%2292%22%20height%3D%2216%22%20rx%3D%223%22%20fill%3D%22%23fff%22%20stroke%3D%22%23555%22%20stroke-width%3D%220.8%22/%3E%3Ccircle%20cx%3D%2211.5%22%20cy%3D%2242%22%20r%3D%224.6%22%20fill%3D%22%232d6cdf%22%20stroke%3D%22%23333%22%20stroke-width%3D%220.5%22/%3E%3Ccircle%20cx%3D%2222.5%22%20cy%3D%2242%22%20r%3D%224.6%22%20fill%3D%22%232d6cdf%22%20stroke%3D%22%23333%22%20stroke-width%3D%220.5%22/%3E%3Ccircle%20cx%3D%2233.5%22%20cy%3D%2242%22%20r%3D%224.6%22%20fill%3D%22%232d6cdf%22%20stroke%3D%22%23333%22%20stroke-width%3D%220.5%22/%3E%3Ccircle%20cx%3D%2244.5%22%20cy%3D%2242%22%20r%3D%224.6%22%20fill%3D%22%23d8483e%22%20stroke%3D%22%23333%22%20stroke-width%3D%220.5%22/%3E%3Ccircle%20cx%3D%2255.5%22%20cy%3D%2242%22%20r%3D%224.6%22%20fill%3D%22%23d8483e%22%20stroke%3D%22%23333%22%20stroke-width%3D%220.5%22/%3E%3Ccircle%20cx%3D%2266.5%22%20cy%3D%2242%22%20r%3D%224.6%22%20fill%3D%22%23d8483e%22%20stroke%3D%22%23333%22%20stroke-width%3D%220.5%22/%3E%3Ccircle%20cx%3D%2277.5%22%20cy%3D%2242%22%20r%3D%224.6%22%20fill%3D%22%23d8483e%22%20stroke%3D%22%23333%22%20stroke-width%3D%220.5%22/%3E%3Ccircle%20cx%3D%2288.5%22%20cy%3D%2242%22%20r%3D%224.6%22%20fill%3D%22%23d8483e%22%20stroke%3D%22%23333%22%20stroke-width%3D%220.5%22/%3E%3C/svg%3E",
+     "ratio": 0.26,
+     "breite": 48
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Oben liegt Tilos Streifen. Unten ist er umgedreht. Schreibe zu beiden die Plusaufgabe.",
+     "z": 1,
+     "loesung": "5 + 3 = 8 und 3 + 5 = 8"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Lege einen eigenen Streifen. Dreh ihn um. Schreibe beide Aufgaben.",
+     "z": 1,
+     "loesung": "zum Beispiel 6 + 2 = 8 und 2 + 6 = 8"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Tilo sagt: 8 − 3 ist dasselbe wie 3 − 8. Lege mit Plättchen. Stimmt das?",
+     "z": 2,
+     "loesung": "Nein. 8 − 3 = 5. Von 3 Plättchen kann ich nicht 8 wegnehmen."
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Wann darf ich tauschen? Schreibe: Ich darf tauschen, wenn …",
+     "z": 2,
+     "loesung": "Ich darf tauschen, wenn ich plus rechne, weil kein Plättchen dazukommt oder wegkommt."
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Geschickt tauschen",
+   "s": {
+    "titel": "Geschickt tauschen",
+    "groesse": 15,
+    "lin": "2"
+   },
+   "bs": [
+    {
+     "typ": "paeckchen",
+     "anw": "Tausche und rechne. Fang mit der großen Zahl an.",
+     "niveau": 1,
+     "sp": 1,
+     "eigenAn": true,
+     "items": [
+      {
+       "t": "2 + 17 = {} + {} = {}",
+       "l": [
+        "17",
+        "2",
+        "19"
+       ]
+      },
+      {
+       "t": "3 + 14 = {} + {} = {}",
+       "l": [
+        "14",
+        "3",
+        "17"
+       ]
+      },
+      {
+       "t": "4 + 25 = {} + {} = {}",
+       "l": [
+        "25",
+        "4",
+        "29"
+       ]
+      },
+      {
+       "t": "5 + 63 = {} + {} = {}",
+       "l": [
+        "63",
+        "5",
+        "68"
+       ]
+      }
+     ]
+    },
+    {
+     "typ": "paeckchen",
+     "anw": "Welche zwei Zahlen ergeben zusammen einen Zehner? Rechne sie zuerst.",
+     "niveau": 2,
+     "sp": 1,
+     "eigenAn": true,
+     "items": [
+      {
+       "t": "7 + 8 + 3 = {}",
+       "l": [
+        "18"
+       ]
+      },
+      {
+       "t": "6 + 9 + 4 = {}",
+       "l": [
+        "19"
+       ]
+      },
+      {
+       "t": "5 + 17 + 5 = {}",
+       "l": [
+        "27"
+       ]
+      },
+      {
+       "t": "12 + 9 + 8 = {}",
+       "l": [
+        "29"
+       ]
+      }
+     ]
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Darf man auch beim Malrechnen tauschen? Male Punkte für 3 · 4 und 4 · 3. Erkläre.",
+     "niveau": 3,
+     "z": 3,
+     "loesung": "Ja. 3 Reihen mit 4 Punkten und 4 Reihen mit 3 Punkten sind dasselbe Punktefeld, nur gedreht. Beide Male sind es 12."
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "name": "Tafel: Merkplakat",
+   "s": {
+    "titel": "Merkplakat",
+    "groesse": 16,
+    "kopf": {
+     "name": false,
+     "datum": false,
+     "klasse": false,
+     "nr": false
+    },
+    "seitenzahl": false
+   },
+   "bs": [
+    {
+     "typ": "merkplakat",
+     "titel": "Tauschen",
+     "text": "Beim **Plus** darf ich die Zahlen tauschen. Beim **Minus** darf ich nicht tauschen.",
+     "beispiel": "5 + 3 = 3 + 5\n8 − 3 geht, 3 − 8 geht nicht mit Plättchen",
+     "hoehe": "seite"
+    }
+   ]
+  }
+ ]
+}

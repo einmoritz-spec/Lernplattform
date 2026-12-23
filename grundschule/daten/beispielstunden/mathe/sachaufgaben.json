@@ -1,0 +1,509 @@
+{
+ "thema": "mathe/sachaufgaben",
+ "titel": "Die Schnecke an der Mauer: Rechnest du richtig?",
+ "kurz": "Die Kinder vermuten, zeichnen eine Skizze und merken, dass die naheliegende Rechnung nicht zur Geschichte passt.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Sachaufgaben mit einer Skizze als Bearbeitungshilfe lösen und das Ergebnis prüfen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Zahl und Operation",
+   "quelle": {
+    "id": "th26-m-4",
+    "t": "Bearbeitungshilfen wie Markieren und Unterstreichen sowie geeignete Heurismen (z. B. systematisches Probieren, Erstellen einer Skizze oder Tabelle) nutzen"
+   }
+  },
+  "amk": [
+   "Mathematisch modellieren",
+   "Mathematisch darstellen"
+  ],
+  "kinderziel": "Heute finden wir heraus, wie eine Skizze uns hilft, eine knifflige Geschichte zu lösen.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "nach dem Lesen der Schneckengeschichte",
+     "mass": "in eigenen Worten",
+     "inhalt": "die wichtigen Angaben und die Frage",
+     "op": "wiedergeben"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit drei Leitfragen: Wie hoch? Wie weit am Tag? Wie weit in der Nacht?",
+     "erw": "indem er Unwichtiges im Text durchstreicht"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit der begonnenen Skizze",
+     "mass": "richtig",
+     "inhalt": "die Frage nach dem Ankunftstag",
+     "op": "beantworten"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch modellieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit einer Mauer am Boden zum Nachlaufen und der Skizze mit dem ersten Tag",
+     "erw": "mit einer eigenen Skizze und Rechnung ohne Vorlage"
+    },
+    "quelle": {
+     "id": "th26-m-4",
+     "t": "Bearbeitungshilfen wie Markieren und Unterstreichen sowie geeignete Heurismen (z. B. systematisches Probieren, Erstellen einer Skizze oder Tabelle) nutzen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "durch den Vergleich von Vermutung und Skizze",
+     "mass": "nachvollziehbar",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum die Schnecke früher oben ankommt als gedacht"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Am letzten Tag rutscht sie nicht zurück, weil …“",
+     "erw": "mit einer Regel, die auch für eine höhere Mauer gilt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit einer veränderten Höhe der Mauer",
+     "mass": "passend zur Skizze",
+     "inhalt": "eine neue Sachaufgabe zur Schneckengeschichte",
+     "op": "erfinden"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch modellieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "indem er nur die Höhe der Mauer ändert",
+     "erw": "mit eigener Figur, eigenen Zahlen und eigener Frage"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Erzählen",
+     "Stummer Impuls"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Stellt eine Spielschnecke an den Fuß einer Mauer aus Tonpapier und erzählt: „Sabine, die Schnecke, will über eine 8 Meter hohe Mauer. Am Tag kriecht sie 3 Meter hoch, in der Nacht rutscht sie 2 Meter zurück.“\nFragt: „An welchem Tag ist sie oben? Schreibe eine Zahl auf deinen Zettel.“\nSammelt die Vermutungen ohne Wertung und schreibt die Forscherfrage: An welchem Tag kommt sie an?",
+    "kinder": "Geben die Geschichte mit eigenen Worten wieder.\nSchätzen verdeckt auf einem Zettel, häufig „Am 8. Tag“, weil sie pro Tag und Nacht 1 Meter rechnen.\nZeigen ihre Zahlen und lesen die Forscherfrage.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Spielschnecke und Mauer aus Tonpapier"
+     },
+     {
+      "typ": "frei",
+      "name": "Zettel für die Vermutung"
+     }
+    ],
+    "kommentar": "Die Vermutung legt die naheliegende Rechnung offen. Weil sie falsch ist, entsteht ein Anlass, die Situation genauer zu betrachten [[pkdbearb 2]]."
+   },
+   {
+    "phase": "Erfassen der Sache",
+    "min": 10,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Think-Pair-Share",
+     "Textarbeit"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Verteilt das Blatt mit der Geschichte.\nStellt die Leitfragen: „Wie hoch ist die Mauer? Was passiert am Tag, was in der Nacht? Was wollen wir wissen?“\nKlärt „zurückrutschen“ und „oben ankommen“ mit der Schnecke an der Tafel und lässt die erste Bewegung mit Pfeilen nachfahren.",
+    "kinder": "Lesen, markieren die Angaben und erzählen dem Nachbarkind die Geschichte ohne Zahlen zu verlieren.\nZeigen mit dem Finger: „Hoch bis 3 Meter, dann zurück auf 1 Meter.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Spielschnecke an der Tafel"
+     }
+    ],
+    "kommentar": "Erst wenn die Situation verstanden ist, lohnt sich das Rechnen. So werden die Zahlen nicht einfach der Reihe nach verknüpft [[pkdbearb 1]]."
+   },
+   {
+    "phase": "Bearbeitungsphase",
+    "min": 20,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Erkunden",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Erklärt die begonnene Skizze: „Der erste Tag und die erste Nacht sind schon eingezeichnet. Zeichnet weiter, bis die Schnecke oben ist.“\nBeobachtet und fragt: „Wo ist die Schnecke am Morgen von Tag 3?“ „Rutscht sie noch, wenn sie schon oben ist?“\nStellt Paaren ein Lineal oder die Mauer am Boden zum Nachlaufen zur Verfügung.",
+    "kinder": "Zeichnen Tag für Tag die Pfeile, hoch mit blau und zurück mit braun.\nLesen am Morgen jedes Tages die Höhe ab.\nStellen fest, dass die Schnecke am 6. Tag oben ankommt, und vergleichen mit ihrer Vermutung.\nSchreiben die Antwort und eine Begründung auf.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar: blauer und brauner Stift, Lineal"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die vorgegebene Skizze entlastet den Anfang und zeigt, wie man die Bewegung zeichnet [[pkdbearb 4–5]]. Der letzte Schritt nach oben wird beim Zeichnen sichtbar [[pkdsabhinw 2]].",
+    "auftrag": [
+     "18 Minuten",
+     "Zeichnet weiter, bis die Schnecke oben ist, und beantwortet die Frage.",
+     "Mit dem Nachbarkind, abwechselnd zeichnen",
+     "Begonnene Skizze, Mauer am Boden zum Nachlaufen",
+     "Fertig, wenn die Skizze bis oben reicht und eine Antwort mit Begründung steht.",
+     "Vergleicht eure Antwort mit der Vermutung vom Anfang.",
+     "Blatt „Die Schnecke an der Mauer“"
+    ]
+   },
+   {
+    "phase": "Präsentationsphase",
+    "min": 12,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Mathekonferenz",
+     "Präsentation"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Setzt zwei Paare zusammen: „Vergleicht eure Skizzen. Seid ihr beim selben Tag?“\nLässt ein Paar die Skizze an der Tafel erklären und fragt: „Warum ist sie nicht erst am 8. Tag oben?“\nHält fest: Am letzten Tag erreicht sie die Kante und rutscht nicht mehr zurück.",
+    "kinder": "Vergleichen Höhen Morgen für Morgen.\nErklären: „Am 6. Tag startet sie bei 5 Metern, 5 plus 3 sind 8. Dann ist sie oben.“\nNennen, warum das Minus am Ende nicht zählt.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "thema",
+      "ref": "mathe/sachaufgaben?abschnitt=spiele",
+      "name": "Ablauf der Mathekonferenz (Thema Sachaufgaben, Spiele)"
+     }
+    ],
+    "kommentar": "Das Erklären vor anderen Kindern macht den Unterschied zwischen Rechnung und Situation bewusst [[pkdbearb 2]].",
+    "auftrag": [
+     "10 Minuten",
+     "Vergleicht eure Skizzen und erklärt, warum die Schnecke früher ankommt.",
+     "Zwei Paare zusammen",
+     "Skizze, Satzanfang an der Tafel",
+     "Fertig, wenn ihr eine gemeinsame Erklärung habt.",
+     "Prüft mit der Schnecke an der Mauer.",
+     "Mathekonferenz zur Schneckengeschichte"
+    ]
+   },
+   {
+    "phase": "Bewegungspause",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [],
+    "lehrer": "Ruft Tag und Nacht: „Tag: drei Schritte vor. Nacht: zwei Schritte zurück.“",
+    "kinder": "Gehen als Schnecke 3 Schritte vor und 2 zurück. Zählen, wie oft sie bis zur Wand brauchen.",
+    "medien": [],
+    "kommentar": "Die Kinder erleben die Bewegung noch einmal mit dem Körper und bleiben beim Thema."
+   },
+   {
+    "phase": "Anwendung",
+    "min": 25,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Schreiben",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Stellt das zweite Blatt vor: „Wählt die Stufe mit einem, zwei oder drei Sternen. Bei drei Sternen erfindet ihr eine eigene Geschichte.“\nErinnert: „Zeichne zuerst, rechne dann.“\nFragt: „Stimmt deine Antwort mit deiner Skizze überein?“",
+    "kinder": "Lösen eine oder mehrere Aufgaben mit Skizze.\nÄndern bei der Sternaufgabe Höhe oder Schritte und schreiben eine Frage dazu.\nTauschen die Aufgaben mit dem Nachbarkind und lösen sie gegenseitig.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Veränderte Zahlen zeigen, ob die Idee übertragen wird und nicht nur die erste Skizze abgeschrieben wird. Das Erfinden vertieft die Aufgabenstruktur [[pkdsach 5]].",
+    "auftrag": [
+     "22 Minuten",
+     "Zeichne die Skizze, beantworte die Frage und erfinde bei drei Sternen eine eigene Aufgabe.",
+     "Erst allein, dann mit dem Nachbarkind",
+     "Schneckengeschichte, Satzanfänge, Skizzenraster",
+     "Fertig, wenn mindestens eine Aufgabe mit Antwort gelöst ist.",
+     "Tauscht die Aufgaben und löst sie gegenseitig.",
+     "Blatt „Schnecken und Frösche“"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Kommt zur Vermutung zurück: „Wer hat heute früh 8 gesagt? Was denkst du jetzt?“\nStellt eine Scherzfrage: „Auf der Mauer sitzen 8 Schnecken. Wie alt ist der Gärtner?“\nDaumenprobe: „Ich zeichne eine Skizze, wenn eine Geschichte knifflig ist.“",
+    "kinder": "Vergleichen ihre Vermutung mit dem Ergebnis und nennen, was die Skizze gezeigt hat.\nStellen fest: „Das kann man nicht ausrechnen, die Zahl passt nicht zur Frage.“\nSchätzen sich mit dem Daumen ein.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Vermutungszettel vom Anfang"
+     }
+    ],
+    "kommentar": "Die unlösbare Aufgabe verhindert, dass Kinder mit jeder Zahl einfach rechnen [[pkdbearb 3]]."
+   }
+  ],
+  "material": "Je Kind: Blatt „Die Schnecke an der Mauer“, Blatt „Schnecken und Frösche“, Zettel für die Vermutung\nJe Paar: blauer und brauner Stift, Lineal\nFür die Lehrkraft: Spielschnecke, Mauer aus Tonpapier mit Meterstrichen, Klebeband für Meterstriche am Boden\nTimer",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Erst die Situation verstehen und zeichnen, dann rechnen. Die naheliegende Rechnung führt hier in die Irre.\n– Die begonnene Skizze ist eine Hilfe, die später weggelassen werden kann.\n\nDifferenzierung\n– Basis: Mauer am Boden zum Nachlaufen, Skizze mit dem ersten Tag, Mauer mit 6 Metern.\n– Erweitert: Brunnenfrosch mit 4 Meter hoch und 1 Meter zurück, eigene Rechengeschichte.\n– Sprache: Die Wörter hochkriechen, zurückrutschen, Morgen und Kante hängen mit Zeichnung an der Tafel. Die Geschichte wird vorgelesen.\n\nWenn die Zeit knapp wird\n– Die Bewegungspause wird kurz, in der Anwendung genügt die Stufe mit einem Stern.\n– Die Reflexion bleibt.",
+  "sachanalyse": "Modellieren\n– Beim Erfassen entnehmen die Kinder die wichtigen Informationen, beim Lösen übersetzen sie sie in ein Modell [[pkdbearb 1]]\n– Beim Validieren wird das Ergebnis wieder auf die Situation bezogen und auf Plausibilität geprüft [[pkdbearb 2]]\n– Kinder sollen eigene Lösungswege entwickeln, vergleichen und prüfen dürfen [[pkdbearb 2]]\nGrafische Hilfen\n– Nach dem Lesen können die Kinder eine Darstellung zur Sache anfertigen [[pkdbearb 4]]\n– Grafische Hilfen müssen erst eingeführt werden, begonnene Skizzen zum Vervollständigen erleichtern den Einstieg [[pkdbearb 4–5]]\n– Bei Bewegungsaufgaben wie der Schnecke Sabina hilft eine Skizze mit Pfeilen, die Vor- und Rückwärtsbewegungen zu verfolgen [[pkdsabhinw 2]]\n– Der letzte Schritt führt durch eine Vorwärtsbewegung zur Lösung [[pkdsabhinw 2]]\nTypische Schwierigkeiten\n– Die Zahlen werden in der Reihenfolge ihres Vorkommens verknüpft [[pkdbearb 1]]\n– Manche Antworten passen nicht zur Frage oder sind für die Sache unmöglich [[pkdbearb 2]]\n– Kapitänsaufgaben ohne passende Angaben helfen, nicht nur auf die Zahlen zu schauen [[pkdbearb 3]]",
+  "lernvoraussetzungen": "Die Kinder lesen kurze Texte sinnentnehmend, addieren und subtrahieren im Zahlenraum bis 20 sicher und kennen die Längeneinheit Meter. Eine Skizze als Lösungshilfe haben sie noch nicht systematisch genutzt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "einen kurzen Sachtext lesen und wiedergeben",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "Plus und Minus im Zahlenraum bis 20 rechnen",
+     "kb": "sach",
+     "tz": [
+      2,
+      4
+     ]
+    },
+    {
+     "t": "Meter als Längenmaß kennen und Höhen vergleichen",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "zu zweit abwechselnd arbeiten und zuhören",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Manche Kinder rechnen nur 3 minus 2 und erwarten 8 Tage."
+    },
+    {
+     "t": "Manche Kinder vergessen, dass die Schnecke oben nicht mehr zurückrutscht."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Mauer am Boden zum Nachlaufen und Skizze mit dem ersten Tag bereitstellen",
+     "art": "diff"
+    },
+    {
+     "t": "Drei Sternstufen mit veränderten Zahlen anbieten",
+     "art": "diff"
+    },
+    {
+     "t": "Geschichte vorlesen und Wortkarten hochkriechen und zurückrutschen aufhängen",
+     "art": "sprache"
+    },
+    {
+     "t": "Spielschnecke und Meterstreifen vorbereiten",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann nach dem Lesen der Schneckengeschichte in eigenen Worten die wichtigen Angaben und die Frage wiedergeben.",
+   "Der Schüler kann mit der begonnenen Skizze richtig die Frage nach dem Ankunftstag beantworten.",
+   "Der Schüler kann durch den Vergleich von Vermutung und Skizze nachvollziehbar begründen, warum die Schnecke früher oben ankommt als gedacht.",
+   "Der Schüler kann mit einer veränderten Höhe der Mauer passend zur Skizze eine neue Sachaufgabe zur Schneckengeschichte erfinden."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Die Schnecke an der Mauer",
+   "s": {
+    "titel": "Die Schnecke an der Mauer",
+    "groesse": 13,
+    "lin": "k5"
+   },
+   "bs": [
+    {
+     "typ": "text",
+     "text": "Sabine, die Schnecke, will über eine **8 Meter** hohe Mauer. Am Tag kriecht sie **3 Meter** hoch. In der Nacht rutscht sie **2 Meter** zurück. An welchem Tag ist sie oben?"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Meine Vermutung: Am wievielten Tag kommt sie oben an?",
+     "loesung": "Die Vermutung ist frei, häufig „am 8. Tag“.",
+     "z": 1,
+     "niveau": 1
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Zeichne weiter. Hoch in blau, zurück in braun.",
+     "loesung": "Tag 6: von 5 m auf 8 m. Dann ist sie oben.",
+     "z": 0,
+     "niveau": 1
+    },
+    {
+     "typ": "bild",
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22506%22%20height%3D%22270%22%20viewBox%3D%220%200%20506%20270%22%20font-family%3D%22Arial%2C%20sans-serif%22%20fill%3D%22%231d2733%22%3E%3Cline%20x1%3D%2270%22%20y1%3D%22222%22%20x2%3D%22486%22%20y2%3D%22222%22%20stroke%3D%22%23c3cad3%22%20stroke-width%3D%221%22/%3E%3Ctext%20x%3D%2260%22%20y%3D%22227%22%20font-size%3D%2215%22%20text-anchor%3D%22end%22%3E0%20m%3C/text%3E%3Cline%20x1%3D%2270%22%20y1%3D%22196%22%20x2%3D%22486%22%20y2%3D%22196%22%20stroke%3D%22%23c3cad3%22%20stroke-width%3D%221%22/%3E%3Ctext%20x%3D%2260%22%20y%3D%22201%22%20font-size%3D%2215%22%20text-anchor%3D%22end%22%3E1%20m%3C/text%3E%3Cline%20x1%3D%2270%22%20y1%3D%22170%22%20x2%3D%22486%22%20y2%3D%22170%22%20stroke%3D%22%23c3cad3%22%20stroke-width%3D%221%22/%3E%3Ctext%20x%3D%2260%22%20y%3D%22175%22%20font-size%3D%2215%22%20text-anchor%3D%22end%22%3E2%20m%3C/text%3E%3Cline%20x1%3D%2270%22%20y1%3D%22144%22%20x2%3D%22486%22%20y2%3D%22144%22%20stroke%3D%22%23c3cad3%22%20stroke-width%3D%221%22/%3E%3Ctext%20x%3D%2260%22%20y%3D%22149%22%20font-size%3D%2215%22%20text-anchor%3D%22end%22%3E3%20m%3C/text%3E%3Cline%20x1%3D%2270%22%20y1%3D%22118%22%20x2%3D%22486%22%20y2%3D%22118%22%20stroke%3D%22%23c3cad3%22%20stroke-width%3D%221%22/%3E%3Ctext%20x%3D%2260%22%20y%3D%22123%22%20font-size%3D%2215%22%20text-anchor%3D%22end%22%3E4%20m%3C/text%3E%3Cline%20x1%3D%2270%22%20y1%3D%2292%22%20x2%3D%22486%22%20y2%3D%2292%22%20stroke%3D%22%23c3cad3%22%20stroke-width%3D%221%22/%3E%3Ctext%20x%3D%2260%22%20y%3D%2297%22%20font-size%3D%2215%22%20text-anchor%3D%22end%22%3E5%20m%3C/text%3E%3Cline%20x1%3D%2270%22%20y1%3D%2266%22%20x2%3D%22486%22%20y2%3D%2266%22%20stroke%3D%22%23c3cad3%22%20stroke-width%3D%221%22/%3E%3Ctext%20x%3D%2260%22%20y%3D%2271%22%20font-size%3D%2215%22%20text-anchor%3D%22end%22%3E6%20m%3C/text%3E%3Cline%20x1%3D%2270%22%20y1%3D%2240%22%20x2%3D%22486%22%20y2%3D%2240%22%20stroke%3D%22%23c3cad3%22%20stroke-width%3D%221%22/%3E%3Ctext%20x%3D%2260%22%20y%3D%2245%22%20font-size%3D%2215%22%20text-anchor%3D%22end%22%3E7%20m%3C/text%3E%3Cline%20x1%3D%2270%22%20y1%3D%2214%22%20x2%3D%22486%22%20y2%3D%2214%22%20stroke%3D%22%23c3cad3%22%20stroke-width%3D%221%22/%3E%3Ctext%20x%3D%2260%22%20y%3D%2219%22%20font-size%3D%2215%22%20text-anchor%3D%22end%22%3E8%20m%3C/text%3E%3Cline%20x1%3D%2270%22%20y1%3D%2214%22%20x2%3D%22486%22%20y2%3D%2214%22%20stroke%3D%22%23b4442f%22%20stroke-width%3D%224%22/%3E%3Cline%20x1%3D%2270%22%20y1%3D%2214%22%20x2%3D%2270%22%20y2%3D%22222%22%20stroke%3D%22%23e1e5ea%22%20stroke-width%3D%221%22/%3E%3Cline%20x1%3D%22122%22%20y1%3D%2214%22%20x2%3D%22122%22%20y2%3D%22222%22%20stroke%3D%22%23e1e5ea%22%20stroke-width%3D%221%22/%3E%3Cline%20x1%3D%22174%22%20y1%3D%2214%22%20x2%3D%22174%22%20y2%3D%22222%22%20stroke%3D%22%23e1e5ea%22%20stroke-width%3D%221%22/%3E%3Cline%20x1%3D%22226%22%20y1%3D%2214%22%20x2%3D%22226%22%20y2%3D%22222%22%20stroke%3D%22%23e1e5ea%22%20stroke-width%3D%221%22/%3E%3Cline%20x1%3D%22278%22%20y1%3D%2214%22%20x2%3D%22278%22%20y2%3D%22222%22%20stroke%3D%22%23e1e5ea%22%20stroke-width%3D%221%22/%3E%3Cline%20x1%3D%22330%22%20y1%3D%2214%22%20x2%3D%22330%22%20y2%3D%22222%22%20stroke%3D%22%23e1e5ea%22%20stroke-width%3D%221%22/%3E%3Cline%20x1%3D%22382%22%20y1%3D%2214%22%20x2%3D%22382%22%20y2%3D%22222%22%20stroke%3D%22%23e1e5ea%22%20stroke-width%3D%221%22/%3E%3Cline%20x1%3D%22434%22%20y1%3D%2214%22%20x2%3D%22434%22%20y2%3D%22222%22%20stroke%3D%22%23e1e5ea%22%20stroke-width%3D%221%22/%3E%3Cline%20x1%3D%22486%22%20y1%3D%2214%22%20x2%3D%22486%22%20y2%3D%22222%22%20stroke%3D%22%23e1e5ea%22%20stroke-width%3D%221%22/%3E%3Ctext%20x%3D%2296.0%22%20y%3D%22244%22%20font-size%3D%2215%22%20text-anchor%3D%22middle%22%3E1%3C/text%3E%3Ctext%20x%3D%22148.0%22%20y%3D%22244%22%20font-size%3D%2215%22%20text-anchor%3D%22middle%22%3E2%3C/text%3E%3Ctext%20x%3D%22200.0%22%20y%3D%22244%22%20font-size%3D%2215%22%20text-anchor%3D%22middle%22%3E3%3C/text%3E%3Ctext%20x%3D%22252.0%22%20y%3D%22244%22%20font-size%3D%2215%22%20text-anchor%3D%22middle%22%3E4%3C/text%3E%3Ctext%20x%3D%22304.0%22%20y%3D%22244%22%20font-size%3D%2215%22%20text-anchor%3D%22middle%22%3E5%3C/text%3E%3Ctext%20x%3D%22356.0%22%20y%3D%22244%22%20font-size%3D%2215%22%20text-anchor%3D%22middle%22%3E6%3C/text%3E%3Ctext%20x%3D%22408.0%22%20y%3D%22244%22%20font-size%3D%2215%22%20text-anchor%3D%22middle%22%3E7%3C/text%3E%3Ctext%20x%3D%22460.0%22%20y%3D%22244%22%20font-size%3D%2215%22%20text-anchor%3D%22middle%22%3E8%3C/text%3E%3Ctext%20x%3D%22278.0%22%20y%3D%22264%22%20font-size%3D%2215%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%3ETag%3C/text%3E%3Cline%20x1%3D%2276%22%20y1%3D%22222%22%20x2%3D%2296.0%22%20y2%3D%22144%22%20stroke%3D%22%231d6fb8%22%20stroke-width%3D%223%22%20/%3E%3Cpolygon%20points%3D%2296.0%2C144.0%2098.2%2C154.8%2088.9%2C152.4%22%20fill%3D%22%231d6fb8%22/%3E%3Cline%20x1%3D%2296.0%22%20y1%3D%22144%22%20x2%3D%22118%22%20y2%3D%22196%22%20stroke%3D%22%238a5a2b%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%226%204%22/%3E%3Cpolygon%20points%3D%22118.0%2C196.0%20109.7%2C188.7%20118.5%2C185.0%22%20fill%3D%22%238a5a2b%22/%3E%3C/svg%3E",
+     "ratio": 0.5336,
+     "breite": 100
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Antwort: Am … Tag ist sie oben.",
+     "loesung": "Am 6. Tag ist die Schnecke oben.",
+     "z": 1,
+     "niveau": 1
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Warum kommt sie früher an, als du dachtest?",
+     "loesung": "Am letzten Tag rutscht sie nicht zurück. Am Morgen ist sie bei 5 Metern und kriecht 3 Meter hoch.",
+     "z": 2,
+     "niveau": 2
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Schnecken und Frösche",
+   "s": {
+    "titel": "Schnecken und Frösche",
+    "groesse": 13,
+    "lin": "k5"
+   },
+   "bs": [
+    {
+     "typ": "aufgabe",
+     "anw": "Eine Mauer ist 6 Meter hoch. Die Schnecke kriecht am Tag 3 Meter hoch und rutscht in der Nacht 2 Meter zurück. Zeichne die Skizze weiter. Wann ist sie oben?",
+     "loesung": "Am 4. Tag. Sie startet bei 3 m und kriecht 3 m hoch.",
+     "z": 1,
+     "niveau": 1
+    },
+    {
+     "typ": "bild",
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22390%22%20height%3D%22218%22%20viewBox%3D%220%200%20390%20218%22%20font-family%3D%22Arial%2C%20sans-serif%22%20fill%3D%22%231d2733%22%3E%3Cline%20x1%3D%2270%22%20y1%3D%22170%22%20x2%3D%22370%22%20y2%3D%22170%22%20stroke%3D%22%23c3cad3%22%20stroke-width%3D%221%22/%3E%3Ctext%20x%3D%2260%22%20y%3D%22175%22%20font-size%3D%2215%22%20text-anchor%3D%22end%22%3E0%20m%3C/text%3E%3Cline%20x1%3D%2270%22%20y1%3D%22144%22%20x2%3D%22370%22%20y2%3D%22144%22%20stroke%3D%22%23c3cad3%22%20stroke-width%3D%221%22/%3E%3Ctext%20x%3D%2260%22%20y%3D%22149%22%20font-size%3D%2215%22%20text-anchor%3D%22end%22%3E1%20m%3C/text%3E%3Cline%20x1%3D%2270%22%20y1%3D%22118%22%20x2%3D%22370%22%20y2%3D%22118%22%20stroke%3D%22%23c3cad3%22%20stroke-width%3D%221%22/%3E%3Ctext%20x%3D%2260%22%20y%3D%22123%22%20font-size%3D%2215%22%20text-anchor%3D%22end%22%3E2%20m%3C/text%3E%3Cline%20x1%3D%2270%22%20y1%3D%2292%22%20x2%3D%22370%22%20y2%3D%2292%22%20stroke%3D%22%23c3cad3%22%20stroke-width%3D%221%22/%3E%3Ctext%20x%3D%2260%22%20y%3D%2297%22%20font-size%3D%2215%22%20text-anchor%3D%22end%22%3E3%20m%3C/text%3E%3Cline%20x1%3D%2270%22%20y1%3D%2266%22%20x2%3D%22370%22%20y2%3D%2266%22%20stroke%3D%22%23c3cad3%22%20stroke-width%3D%221%22/%3E%3Ctext%20x%3D%2260%22%20y%3D%2271%22%20font-size%3D%2215%22%20text-anchor%3D%22end%22%3E4%20m%3C/text%3E%3Cline%20x1%3D%2270%22%20y1%3D%2240%22%20x2%3D%22370%22%20y2%3D%2240%22%20stroke%3D%22%23c3cad3%22%20stroke-width%3D%221%22/%3E%3Ctext%20x%3D%2260%22%20y%3D%2245%22%20font-size%3D%2215%22%20text-anchor%3D%22end%22%3E5%20m%3C/text%3E%3Cline%20x1%3D%2270%22%20y1%3D%2214%22%20x2%3D%22370%22%20y2%3D%2214%22%20stroke%3D%22%23c3cad3%22%20stroke-width%3D%221%22/%3E%3Ctext%20x%3D%2260%22%20y%3D%2219%22%20font-size%3D%2215%22%20text-anchor%3D%22end%22%3E6%20m%3C/text%3E%3Cline%20x1%3D%2270%22%20y1%3D%2214%22%20x2%3D%22370%22%20y2%3D%2214%22%20stroke%3D%22%23b4442f%22%20stroke-width%3D%224%22/%3E%3Cline%20x1%3D%2270%22%20y1%3D%2214%22%20x2%3D%2270%22%20y2%3D%22170%22%20stroke%3D%22%23e1e5ea%22%20stroke-width%3D%221%22/%3E%3Cline%20x1%3D%22130%22%20y1%3D%2214%22%20x2%3D%22130%22%20y2%3D%22170%22%20stroke%3D%22%23e1e5ea%22%20stroke-width%3D%221%22/%3E%3Cline%20x1%3D%22190%22%20y1%3D%2214%22%20x2%3D%22190%22%20y2%3D%22170%22%20stroke%3D%22%23e1e5ea%22%20stroke-width%3D%221%22/%3E%3Cline%20x1%3D%22250%22%20y1%3D%2214%22%20x2%3D%22250%22%20y2%3D%22170%22%20stroke%3D%22%23e1e5ea%22%20stroke-width%3D%221%22/%3E%3Cline%20x1%3D%22310%22%20y1%3D%2214%22%20x2%3D%22310%22%20y2%3D%22170%22%20stroke%3D%22%23e1e5ea%22%20stroke-width%3D%221%22/%3E%3Cline%20x1%3D%22370%22%20y1%3D%2214%22%20x2%3D%22370%22%20y2%3D%22170%22%20stroke%3D%22%23e1e5ea%22%20stroke-width%3D%221%22/%3E%3Ctext%20x%3D%22100.0%22%20y%3D%22192%22%20font-size%3D%2215%22%20text-anchor%3D%22middle%22%3E1%3C/text%3E%3Ctext%20x%3D%22160.0%22%20y%3D%22192%22%20font-size%3D%2215%22%20text-anchor%3D%22middle%22%3E2%3C/text%3E%3Ctext%20x%3D%22220.0%22%20y%3D%22192%22%20font-size%3D%2215%22%20text-anchor%3D%22middle%22%3E3%3C/text%3E%3Ctext%20x%3D%22280.0%22%20y%3D%22192%22%20font-size%3D%2215%22%20text-anchor%3D%22middle%22%3E4%3C/text%3E%3Ctext%20x%3D%22340.0%22%20y%3D%22192%22%20font-size%3D%2215%22%20text-anchor%3D%22middle%22%3E5%3C/text%3E%3Ctext%20x%3D%22220.0%22%20y%3D%22212%22%20font-size%3D%2215%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%3ETag%3C/text%3E%3Cline%20x1%3D%2276%22%20y1%3D%22170%22%20x2%3D%22100.0%22%20y2%3D%2292%22%20stroke%3D%22%231d6fb8%22%20stroke-width%3D%223%22%20/%3E%3Cpolygon%20points%3D%22100.0%2C92.0%20101.7%2C102.9%2092.5%2C100.1%22%20fill%3D%22%231d6fb8%22/%3E%3Cline%20x1%3D%22100.0%22%20y1%3D%2292%22%20x2%3D%22126%22%20y2%3D%22144%22%20stroke%3D%22%238a5a2b%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%226%204%22/%3E%3Cpolygon%20points%3D%22126.0%2C144.0%20117.3%2C137.3%20125.8%2C133.0%22%20fill%3D%22%238a5a2b%22/%3E%3C/svg%3E",
+     "ratio": 0.559,
+     "breite": 50
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Ein Frosch sitzt in einem 10 Meter tiefen Brunnen. Am Tag springt er 4 Meter hoch, in der Nacht rutscht er 1 Meter zurück. Zeichne selbst. Wann ist er oben?",
+     "loesung": "Am 3. Tag. Am Morgen ist er bei 6 m, 6 m und 4 m sind 10 m.",
+     "z": 1,
+     "niveau": 2
+    },
+    {
+     "typ": "bild",
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22390%22%20height%3D%22322%22%20viewBox%3D%220%200%20390%20322%22%20font-family%3D%22Arial%2C%20sans-serif%22%20fill%3D%22%231d2733%22%3E%3Cline%20x1%3D%2270%22%20y1%3D%22274%22%20x2%3D%22370%22%20y2%3D%22274%22%20stroke%3D%22%23c3cad3%22%20stroke-width%3D%221%22/%3E%3Ctext%20x%3D%2260%22%20y%3D%22279%22%20font-size%3D%2215%22%20text-anchor%3D%22end%22%3E0%20m%3C/text%3E%3Cline%20x1%3D%2270%22%20y1%3D%22248%22%20x2%3D%22370%22%20y2%3D%22248%22%20stroke%3D%22%23c3cad3%22%20stroke-width%3D%221%22/%3E%3Ctext%20x%3D%2260%22%20y%3D%22253%22%20font-size%3D%2215%22%20text-anchor%3D%22end%22%3E1%20m%3C/text%3E%3Cline%20x1%3D%2270%22%20y1%3D%22222%22%20x2%3D%22370%22%20y2%3D%22222%22%20stroke%3D%22%23c3cad3%22%20stroke-width%3D%221%22/%3E%3Ctext%20x%3D%2260%22%20y%3D%22227%22%20font-size%3D%2215%22%20text-anchor%3D%22end%22%3E2%20m%3C/text%3E%3Cline%20x1%3D%2270%22%20y1%3D%22196%22%20x2%3D%22370%22%20y2%3D%22196%22%20stroke%3D%22%23c3cad3%22%20stroke-width%3D%221%22/%3E%3Ctext%20x%3D%2260%22%20y%3D%22201%22%20font-size%3D%2215%22%20text-anchor%3D%22end%22%3E3%20m%3C/text%3E%3Cline%20x1%3D%2270%22%20y1%3D%22170%22%20x2%3D%22370%22%20y2%3D%22170%22%20stroke%3D%22%23c3cad3%22%20stroke-width%3D%221%22/%3E%3Ctext%20x%3D%2260%22%20y%3D%22175%22%20font-size%3D%2215%22%20text-anchor%3D%22end%22%3E4%20m%3C/text%3E%3Cline%20x1%3D%2270%22%20y1%3D%22144%22%20x2%3D%22370%22%20y2%3D%22144%22%20stroke%3D%22%23c3cad3%22%20stroke-width%3D%221%22/%3E%3Ctext%20x%3D%2260%22%20y%3D%22149%22%20font-size%3D%2215%22%20text-anchor%3D%22end%22%3E5%20m%3C/text%3E%3Cline%20x1%3D%2270%22%20y1%3D%22118%22%20x2%3D%22370%22%20y2%3D%22118%22%20stroke%3D%22%23c3cad3%22%20stroke-width%3D%221%22/%3E%3Ctext%20x%3D%2260%22%20y%3D%22123%22%20font-size%3D%2215%22%20text-anchor%3D%22end%22%3E6%20m%3C/text%3E%3Cline%20x1%3D%2270%22%20y1%3D%2292%22%20x2%3D%22370%22%20y2%3D%2292%22%20stroke%3D%22%23c3cad3%22%20stroke-width%3D%221%22/%3E%3Ctext%20x%3D%2260%22%20y%3D%2297%22%20font-size%3D%2215%22%20text-anchor%3D%22end%22%3E7%20m%3C/text%3E%3Cline%20x1%3D%2270%22%20y1%3D%2266%22%20x2%3D%22370%22%20y2%3D%2266%22%20stroke%3D%22%23c3cad3%22%20stroke-width%3D%221%22/%3E%3Ctext%20x%3D%2260%22%20y%3D%2271%22%20font-size%3D%2215%22%20text-anchor%3D%22end%22%3E8%20m%3C/text%3E%3Cline%20x1%3D%2270%22%20y1%3D%2240%22%20x2%3D%22370%22%20y2%3D%2240%22%20stroke%3D%22%23c3cad3%22%20stroke-width%3D%221%22/%3E%3Ctext%20x%3D%2260%22%20y%3D%2245%22%20font-size%3D%2215%22%20text-anchor%3D%22end%22%3E9%20m%3C/text%3E%3Cline%20x1%3D%2270%22%20y1%3D%2214%22%20x2%3D%22370%22%20y2%3D%2214%22%20stroke%3D%22%23c3cad3%22%20stroke-width%3D%221%22/%3E%3Ctext%20x%3D%2260%22%20y%3D%2219%22%20font-size%3D%2215%22%20text-anchor%3D%22end%22%3E10%20m%3C/text%3E%3Cline%20x1%3D%2270%22%20y1%3D%2214%22%20x2%3D%22370%22%20y2%3D%2214%22%20stroke%3D%22%23b4442f%22%20stroke-width%3D%224%22/%3E%3Cline%20x1%3D%2270%22%20y1%3D%2214%22%20x2%3D%2270%22%20y2%3D%22274%22%20stroke%3D%22%23e1e5ea%22%20stroke-width%3D%221%22/%3E%3Cline%20x1%3D%22130%22%20y1%3D%2214%22%20x2%3D%22130%22%20y2%3D%22274%22%20stroke%3D%22%23e1e5ea%22%20stroke-width%3D%221%22/%3E%3Cline%20x1%3D%22190%22%20y1%3D%2214%22%20x2%3D%22190%22%20y2%3D%22274%22%20stroke%3D%22%23e1e5ea%22%20stroke-width%3D%221%22/%3E%3Cline%20x1%3D%22250%22%20y1%3D%2214%22%20x2%3D%22250%22%20y2%3D%22274%22%20stroke%3D%22%23e1e5ea%22%20stroke-width%3D%221%22/%3E%3Cline%20x1%3D%22310%22%20y1%3D%2214%22%20x2%3D%22310%22%20y2%3D%22274%22%20stroke%3D%22%23e1e5ea%22%20stroke-width%3D%221%22/%3E%3Cline%20x1%3D%22370%22%20y1%3D%2214%22%20x2%3D%22370%22%20y2%3D%22274%22%20stroke%3D%22%23e1e5ea%22%20stroke-width%3D%221%22/%3E%3Ctext%20x%3D%22100.0%22%20y%3D%22296%22%20font-size%3D%2215%22%20text-anchor%3D%22middle%22%3E1%3C/text%3E%3Ctext%20x%3D%22160.0%22%20y%3D%22296%22%20font-size%3D%2215%22%20text-anchor%3D%22middle%22%3E2%3C/text%3E%3Ctext%20x%3D%22220.0%22%20y%3D%22296%22%20font-size%3D%2215%22%20text-anchor%3D%22middle%22%3E3%3C/text%3E%3Ctext%20x%3D%22280.0%22%20y%3D%22296%22%20font-size%3D%2215%22%20text-anchor%3D%22middle%22%3E4%3C/text%3E%3Ctext%20x%3D%22340.0%22%20y%3D%22296%22%20font-size%3D%2215%22%20text-anchor%3D%22middle%22%3E5%3C/text%3E%3Ctext%20x%3D%22220.0%22%20y%3D%22316%22%20font-size%3D%2215%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%3ETag%3C/text%3E%3C/svg%3E",
+     "ratio": 0.8256,
+     "breite": 45
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Erfinde eine eigene Geschichte mit Hochklettern und Zurückrutschen. Schreibe eine Frage und löse sie.",
+     "loesung": "Zum Beispiel: Ein Käfer klettert am Tag 5 m und rutscht in der Nacht 2 m zurück. Die Wand ist 11 m hoch. Er ist am 3. Tag oben.",
+     "z": 6,
+     "niveau": 3
+    }
+   ]
+  }
+ ]
+}

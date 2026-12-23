@@ -1,0 +1,699 @@
+{
+ "thema": "mathe/gewichte",
+ "titel": "Groß und leicht, klein und schwer: Wir wiegen nach",
+ "kurz": "An drei Stationen schätzen, wiegen und vergleichen die Kinder und entdecken: Vom Aussehen kann man nicht auf das Gewicht schließen.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Massen vergleichen, schätzen und mit Waagen bestimmen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode",
+    "sozial"
+   ],
+   "leitidee": "Größen und Messen",
+   "quelle": {
+    "id": "th26-m-12",
+    "t": "Größen zur Länge, Zeitdauer, Masse und zum Hohlmaß mit verschiedenen Messgeräten messen"
+   }
+  },
+  "amk": [
+   "Mit mathematischen Objekten und Werkzeugen arbeiten",
+   "Mathematisch argumentieren"
+  ],
+  "kinderziel": "Heute finden wir heraus, wie schwer Dinge wirklich sind und ob große Dinge immer schwerer sind.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit den Vergleichsgewichten 100 Gramm und 1 Kilogramm",
+     "mass": "begründet",
+     "inhalt": "das Gewicht von Alltagsgegenständen",
+     "op": "schätzen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit der Tafel Schokolade in der einen Hand zum Vergleich",
+     "erw": "mit einer Schätzung in Gramm und einer Angabe, wie nah sie liegen muss"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit der Balkenwaage und Gewichtsstücken",
+     "mass": "sachgerecht",
+     "inhalt": "das Gewicht eines Gegenstandes",
+     "op": "bestimmen"
+    },
+    "th": [
+     "methode",
+     "sach"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mit mathematischen Objekten und Werkzeugen arbeiten"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit 100-Gramm-Stücken und der Stationsschild mit den nummerierten Schritten",
+     "erw": "mit verschiedenen Gewichtsstücken und der Summe in Gramm"
+    },
+    "quelle": {
+     "id": "th26-m-12",
+     "t": "Größen zur Länge, Zeitdauer, Masse und zum Hohlmaß mit verschiedenen Messgeräten messen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Vergleich von zwei Gegenständen",
+     "mass": "nachvollziehbar",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum ein großer Gegenstand leichter sein kann als ein kleiner"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "indem er auf der Waage zeigt, welche Seite sinkt, und den Satzanfang „… ist größer, aber … ist schwerer“ nutzt",
+     "erw": "indem er ein eigenes Paar findet, bei dem das Kleine schwerer ist als das Große"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit den Einheiten Gramm und Kilogramm",
+     "mass": "richtig",
+     "inhalt": "Gewichtsangaben",
+     "op": "umrechnen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mit mathematischen Objekten und Werkzeugen arbeiten"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit ganzen Kilogramm und dem Merksatz 1 kg = 1000 g",
+     "erw": "mit gemischten Angaben wie 2 kg 350 g"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in der Stationsgruppe",
+     "mass": "zuverlässig",
+     "inhalt": "die eigene Aufgabe beim Wiegen und Notieren",
+     "op": "erfüllen"
+    },
+    "th": [
+     "sozial",
+     "selbst"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit einer festen Aufgabe in der Gruppe, zum Beispiel nur Wiegen oder nur Notieren",
+     "erw": "mit der Kontrolle, ob alle Ergebnisse der Gruppe zusammenpassen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 12,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Legt einen großen, leeren Karton und eine kleine, mit Sand gefüllte Dose in die Mitte.\nFragt: „Was ist schwerer? Zeigt mit dem Finger darauf, ohne anzufassen.“ Zählt die Stimmen.\nLässt drei Kinder beides hochheben und berichten.\nSchreibt die Forscherfrage an: Ist das Große immer das Schwere? Und wie können wir es genau wissen?",
+    "kinder": "Stimmen ab, die meisten zeigen auf den Karton.\nHeben beide Gegenstände und rufen überrascht: „Die kleine Dose ist viel schwerer!“\nSchlagen vor: „Wir müssen wiegen.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "großer leerer Karton, kleine Dose voll Sand"
+     }
+    ],
+    "kommentar": "Die Erwartung, dass das Große schwer ist, wird mit den eigenen Händen widerlegt. Damit entsteht der Wunsch nach einer genauen Messung, die nicht vom Aussehen abhängt."
+   },
+   {
+    "phase": "Hinführung",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Stellt die Balkenwaage auf, legt eine Tafel Schokolade in eine Schale und fragt: „Was passiert jetzt?“\nLegt 100-Gramm-Stücke in die andere Schale, bis die Waage im Gleichgewicht ist.\nSchreibt an: 100 g. Wiegt danach ein Paket Mehl mit zehn 100-Gramm-Stücken: 1000 g = 1 kg.\nStellt die drei Stationen mit den Schildern vor und verteilt in jeder Gruppe die Aufgaben Wiegen, Auflegen, Notieren.",
+    "kinder": "Sagen voraus, welche Seite sinkt, und beschreiben: „Jetzt steht die Waage gerade.“\nZählen die Gewichtsstücke mit: „100, 200 … 1000 Gramm, das ist 1 Kilogramm.“\nWählen ihre Aufgaben und wiederholen den Ablauf.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Balkenwaage, zehn 100-Gramm-Stücke, Tafel Schokolade, Paket Mehl"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     }
+    ],
+    "kommentar": "Am Gleichgewicht wird sichtbar, was Wiegen bedeutet: Gegenstand und Gewichtsstücke sind gleich schwer. Die Tafel Schokolade und das Paket Mehl werden gleich zu den ersten Stützpunkten für 100 g und 1 kg."
+   },
+   {
+    "phase": "Erarbeitung an Stationen",
+    "min": 30,
+    "soz": [
+     "ga"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Stationenlernen",
+     "Versuch"
+    ],
+    "tz": [
+     1,
+     2,
+     3,
+     5
+    ],
+    "lehrer": "Sagt an: „Ihr habt an jeder Station 9 Minuten. Zuerst schätzt jedes Kind für sich, dann wiegt ihr.“\nStellt den Timer und gibt das Wechselsignal.\nGeht herum und fragt: „Womit vergleicht ihr beim Schätzen? Welche Seite sinkt und warum?“\nHilft Gruppen an Station 2, die Gewichtsstücke von groß nach klein aufzulegen.",
+    "kinder": "Schätzen zuerst, notieren die Schätzung und wiegen danach an der Station 1.\nSuchen an Station 2 Gegenstände, die so schwer wie 100 g und wie 1 kg sind.\nVergleichen an Station 3 Paare an der Kleiderbügelwaage: Was ist größer, was ist schwerer?\nÜbernehmen reihum die Aufgaben Wiegen, Auflegen und Notieren.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "Station 1: digitale Küchenwaage, Mathebuch, Apfel, volle Trinkflasche, Federmäppchen"
+     },
+     {
+      "typ": "frei",
+      "name": "Station 2: Balkenwaage mit Gewichtsstücken (10 g, 100 g, 500 g, 1 kg), Kiste mit Alltagsgegenständen"
+     },
+     {
+      "typ": "frei",
+      "name": "Station 3: Kleiderbügelwaage mit zwei Tüten, Luftballon, Kartoffel, Schwamm, Stein"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Jede Station trainiert eine andere Seite der Größenvorstellung: Schätzen und Prüfen, Vergleichen mit Gewichtsstücken und das Trennen von Größe und Gewicht. Vor dem Wiegen schätzt jedes Kind allein, so lernt es aus der eigenen Abweichung.",
+    "auftrag": [
+     "30 Minuten, je Station 9 Minuten",
+     "Schätzt, wiegt, vergleicht und schreibt auf.",
+     "In der Stationsgruppe, jedes Kind hat eine Aufgabe",
+     "Stationsschilder, Schokolade als 100-g-Stütze, Merksatz 1 kg = 1000 g",
+     "Fertig, wenn die Tabelle der Station ausgefüllt ist.",
+     "Vergleicht eure Schätzungen mit dem Gewogenen.",
+     "Forscherblatt „Unser Waagen-Forscherblatt“"
+    ]
+   },
+   {
+    "phase": "Präsentationsphase",
+    "min": 15,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Präsentation",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     1,
+     3,
+     4
+    ],
+    "lehrer": "Sammelt von jeder Gruppe ein Beispiel und fragt: „Welche Schätzung lag nah? Was hat euch geholfen?“\nLegt ein Plakat „Unsere Gewichte“ an mit den Spalten etwa 100 g, etwa 500 g und etwa 1 kg und lässt selbst gewogene Gegenstände einordnen.\nZeigt den Luftballon neben der Kartoffel und fragt: „Wer erklärt mir das?“",
+    "kinder": "Berichten aus den Gruppen: „Unser Apfel wog weniger als gedacht.“\nOrdnen die Gegenstände in das Plakat ein.\nErklären: „Der Ballon ist groß, aber es ist fast nur Luft darin. Die Kartoffel ist kleiner und schwerer.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Plakat „Unsere Gewichte“, Luftballon und Kartoffel"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Die selbst gewogenen Gegenstände werden zu Stützpunkten, die die Kinder wirklich kennen. Das Plakat bleibt hängen und wird für spätere Schätzaufgaben genutzt."
+   },
+   {
+    "phase": "Übung",
+    "min": 15,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Verteilt das Blatt „Gramm und Kilogramm“ und erklärt: Ein Stern für alle, zwei und drei Sterne zum Weiterdenken.\nZeigt an einer gezeichneten Zeigerwaage, wie man abliest.\nBietet schnellen Paaren das Domino „Gewichte“ an.",
+    "kinder": "Rechnen Gramm und Kilogramm um und lesen die Zeigerwaage ab.\nLösen nach Wahl die Aufgabe mit drei Sternen.\nVergleichen mit dem Nachbarkind.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b3"
+     },
+     {
+      "typ": "thema",
+      "ref": "mathe/gewichte?abschnitt=spiele",
+      "name": "Thema Gewichte, Spiele: Domino „Gewichte“"
+     }
+    ],
+    "kommentar": "Die Übung verbindet die Einheiten mit der Skala. Das Domino wiederholt die Stützpunkte spielerisch und bindet schnelle Kinder sinnvoll.",
+    "auftrag": [
+     "13 Minuten",
+     "Rechne um, lies die Waage ab und löse Sternaufgaben.",
+     "Zuerst allein, dann mit dem Nachbarkind",
+     "Merksatz 1 kg = 1000 g an der Tafel",
+     "Fertig, wenn die Aufgaben mit einem Stern gelöst sind.",
+     "Vergleiche mit dem Nachbarkind.",
+     "Blatt „Gramm und Kilogramm“"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Zielscheibe"
+    ],
+    "tz": [
+     1,
+     3,
+     5
+    ],
+    "lehrer": "Zeigt wieder den Karton und die Dose und fragt: „Was sagst du jetzt?“\nFragt: „Womit kannst du morgen schätzen, ob etwas etwa 1 Kilogramm wiegt?“\nLässt auf der Zielscheibe einschätzen: Ich kann gut schätzen. Ich habe in meiner Gruppe mitgemacht.",
+    "kinder": "Beantworten die Forscherfrage: „Nein, das Große ist nicht immer das Schwere.“\nNennen ihren Stützpunkt, zum Beispiel „eine Tüte Milch“.\nMarkieren ihren Punkt auf der Zielscheibe.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Karton, Dose, Zielscheibe an der Tafel"
+     }
+    ],
+    "kommentar": "Die Rückkehr zum Anfang zeigt den Lernzuwachs. Die Frage nach dem eigenen Stützpunkt sichert, dass die Größenvorstellung über die Stunde hinaus verfügbar ist."
+   }
+  ],
+  "material": "Für die Lehrkraft: großer leerer Karton, kleine mit Sand gefüllte Dose, Balkenwaage mit zehn 100-g-Stücken, Tafel Schokolade, Paket Mehl, Plakat, Luftballon, Kartoffel\nStation 1: digitale Küchenwaage, Mathebuch, Apfel, volle Trinkflasche, Federmäppchen\nStation 2: Balkenwaage mit Gewichtsstücken (10 g, 100 g, 500 g, 1 kg), Kiste mit Alltagsgegenständen\nStation 3: Kleiderbügelwaage (Kleiderbügel, zwei Tüten, Kartenhalter), Luftballon, Kartoffel, Schwamm, Stein\nJe Kind: Forscherblatt und Blatt „Gramm und Kilogramm“, je Station ein Stationsschild (Blatt „Stationsschilder“ zerschneiden)",
+  "notizen": "Didaktischer Schwerpunkt\n– Im Mittelpunkt stehen Stützpunkte für 100 g und 1 kg und die Einsicht, dass Größe und Gewicht verschiedene Dinge sind. Tonne und Kommaschreibweise folgen in späteren Stunden.\n\nDifferenzierung\n– Basis: Schokolade als Vergleich in der Hand, Stationsschild mit festen Schritten, ganze Kilogramm.\n– Erweitert: Gewichte in Gramm schätzen, eigene Paare finden, gemischte Angaben umrechnen.\n– Sprache: Die Wörter schwerer als, leichter als, genauso schwer wie und das Gleichgewicht hängen mit Bild an der Tafel.\n\nSicherheit\n– Trinkflaschen bleiben zugeschraubt, Gewichtsstücke und Steine bleiben auf dem Tisch.\n\nWenn die Zeit knapp wird\n– Die Übung wird auf den Teil mit einem Stern gekürzt, der Rest wird Hausaufgabe. Das Domino entfällt.",
+  "sachanalyse": "Das Besondere am Gewicht\n– Beim Gewicht kann man nicht allein über das Volumen auf die Masse schließen, deshalb sind Erfahrungen mit den Händen wichtig [[pkepkgv]]\n– Stützpunkte sind unter anderem das eigene Körpergewicht, der Schulranzen und gleich abgepackte Alltagsdinge wie ein Paket Mehl [[pkepkgv]]\n– Ab der dritten Klasse wird das Gewicht, physikalisch die Masse, systematischer betrachtet [[pkepkgv]]\n\nWiegen als Messen\n– An der Balkenwaage werden gleich schwere Wägestücke aufgelegt, bis ein Gleichgewicht herrscht [[pkepkmk]]\n– Das Messgerät muss passen: Den Schulranzen wiegt man eher mit der Personenwaage als mit der Briefwaage [[pkepkmk]]\n– Auswiegen ist ein Massenvergleich mit standardisierten Gewichtsstücken [[pkepkgew 1]]\n\nRepräsentanten sammeln\n– Eine Tabelle mit Repräsentanten soll Gegenstände aus dem Erfahrungsbereich enthalten, die die Kinder selbst ausgewogen haben [[pkepkgew 1]]\n– Beispiele sind 100 g Tafel Schokolade, 500 g Packung Spaghetti und 1 kg Tüte Milch [[pkepkgew 1]]\n– Beim Vergleichen mit den Händen eignen sich Gegenstände mit ähnlichen Gewichten, damit das Nachwiegen sinnvoll ist [[pkepkgew 1]]\n– Schätzübungen sollten über längere Zeit immer wieder stattfinden [[pkepkgew 1]]\n\nVorsicht bei Vorsilben\n– Bei der Masse bezeichnet Milli nicht das Tausendstel der Basiseinheit, denn die Basiseinheit ist das Kilogramm [[pkepkmku]]",
+  "lernvoraussetzungen": "Die Kinder rechnen sicher bis 1000 und haben Gegenstände schon in den Händen gewogen und mit „schwerer“ und „leichter“ verglichen. Gramm und Kilogramm kennen viele aus dem Alltag, Vorstellungen davon sind aber oft noch nicht gesichert.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Gegenstände nach schwerer und leichter vergleichen",
+     "kb": "sach",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "im Zahlenraum bis 1000 sicher rechnen",
+     "kb": "sach",
+     "tz": [
+      4
+     ]
+    },
+    {
+     "t": "nach einem Stationsschild arbeiten",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "in der Gruppe Aufgaben verteilen",
+     "kb": "selbst",
+     "tz": [
+      5
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Ein großer Gegenstand ist immer schwerer als ein kleiner.",
+     "b": [
+      "pkepkgv",
+      ""
+     ]
+    },
+    {
+     "t": "Zwei Dinge sind gleich schwer, wenn sie gleich groß aussehen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Tafel Schokolade als Vergleichsstück an jeder Station bereitlegen",
+     "art": "diff"
+    },
+    {
+     "t": "Aufgaben mit drei Sternen und das Domino für schnelle Kinder anbieten",
+     "art": "diff"
+    },
+    {
+     "t": "Wortkarten schwerer als, leichter als, genauso schwer wie aufhängen",
+     "art": "sprache"
+    },
+    {
+     "t": "Waagen vorher auf Null stellen und testen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann mit den Vergleichsgewichten 100 Gramm und 1 Kilogramm begründet das Gewicht von Alltagsgegenständen schätzen.",
+   "Der Schüler kann mit der Balkenwaage und Gewichtsstücken sachgerecht das Gewicht eines Gegenstandes bestimmen.",
+   "Der Schüler kann am Vergleich von zwei Gegenständen nachvollziehbar begründen, warum ein großer Gegenstand leichter sein kann als ein kleiner.",
+   "Der Schüler kann mit den Einheiten Gramm und Kilogramm richtig Gewichtsangaben umrechnen.",
+   "Der Schüler kann in der Stationsgruppe zuverlässig die eigene Aufgabe beim Wiegen und Notieren erfüllen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Unser Waagen-Forscherblatt",
+   "s": {
+    "titel": "Unser Waagen-Forscherblatt",
+    "groesse": 13,
+    "lin": "k7"
+   },
+   "bs": [
+    {
+     "typ": "text",
+     "text": "**Station 1:** Schätze zuerst. Wiege dann.",
+     "gr": "normal"
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Gegenstand",
+       "Ich schätze",
+       "Gewogen"
+      ],
+      [
+       "Mathebuch",
+       "g",
+       "g"
+      ],
+      [
+       "Apfel",
+       "g",
+       "g"
+      ],
+      [
+       "Trinkflasche",
+       "g",
+       "g"
+      ],
+      [
+       "Federmäppchen",
+       "g",
+       "g"
+      ]
+     ],
+     "zl": 5,
+     "sp": 3,
+     "kopf": true,
+     "kopfSp": true,
+     "align": "mitte",
+     "zh": 12
+    },
+    {
+     "typ": "text",
+     "text": "**Station 2:** Finde mit der Balkenwaage.",
+     "gr": "normal"
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "So schwer wie",
+       "Das haben wir gefunden"
+      ],
+      [
+       "100 g",
+       ""
+      ],
+      [
+       "1 kg",
+       ""
+      ]
+     ],
+     "zl": 3,
+     "sp": 2,
+     "kopf": true,
+     "kopfSp": true,
+     "align": "mitte",
+     "zh": 13
+    },
+    {
+     "typ": "text",
+     "text": "**Station 3:** Vergleiche an der Bügelwaage.",
+     "gr": "normal"
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Paar",
+       "Was ist größer?",
+       "Was ist schwerer?"
+      ],
+      [
+       "Ballon und Kartoffel",
+       "",
+       ""
+      ],
+      [
+       "Schwamm und Stein",
+       "",
+       ""
+      ]
+     ],
+     "zl": 3,
+     "sp": 3,
+     "kopf": true,
+     "kopfSp": true,
+     "align": "mitte",
+     "zh": 13
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Findest du ein Paar, bei dem das Kleine schwerer ist? Schreibe es auf.",
+     "niveau": 3,
+     "z": 3,
+     "loesung": "Zum Beispiel: Der Stein ist kleiner als der Schwamm, aber schwerer. Die Kartoffel ist kleiner als der Ballon, aber schwerer."
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Stationsschilder",
+   "s": {
+    "titel": "Stationsschilder",
+    "groesse": 14,
+    "kopf": {
+     "name": false,
+     "datum": false,
+     "klasse": false,
+     "nr": false
+    },
+    "seitenzahl": false
+   },
+   "bs": [
+    {
+     "typ": "kasten",
+     "titel": "Station 1: Schätzen und Wiegen (9 Minuten)",
+     "stil": "rahmen",
+     "text": "1. Jedes Kind schätzt leise und schreibt auf.\n2. Stellt die Küchenwaage auf 0.\n3. Wiegt die vier Dinge und tragt ein."
+    },
+    {
+     "typ": "linie",
+     "art": "schere"
+    },
+    {
+     "typ": "kasten",
+     "titel": "Station 2: Balkenwaage (9 Minuten)",
+     "stil": "rahmen",
+     "text": "1. Legt die Schokolade in eine Schale und 100 g in die andere.\n2. Sucht Dinge, die so schwer wie 100 g sind.\n3. Sucht Dinge für 1 kg. Beginnt mit dem größten Stück."
+    },
+    {
+     "typ": "linie",
+     "art": "schere"
+    },
+    {
+     "typ": "kasten",
+     "titel": "Station 3: Groß oder schwer? (9 Minuten)",
+     "stil": "rahmen",
+     "text": "1. Schätzt: Was ist schwerer?\n2. Hängt beide Dinge in die Tüten am Bügel.\n3. Schreibt auf, was größer und was schwerer ist."
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "name": "Gramm und Kilogramm",
+   "s": {
+    "titel": "Gramm und Kilogramm",
+    "groesse": 13,
+    "lin": "k7"
+   },
+   "bs": [
+    {
+     "typ": "paeckchen",
+     "anw": "Wandle um.",
+     "niveau": 1,
+     "art": "gewicht",
+     "sp": 2,
+     "items": [
+      {
+       "t": "1 kg = {} g",
+       "l": [
+        1000
+       ]
+      },
+      {
+       "t": "3 kg = {} g",
+       "l": [
+        3000
+       ]
+      },
+      {
+       "t": "5000 g = {} kg",
+       "l": [
+        5
+       ]
+      },
+      {
+       "t": "2000 g = {} kg",
+       "l": [
+        2
+       ]
+      },
+      {
+       "t": "500 g + 500 g = {} kg",
+       "l": [
+        1
+       ]
+      },
+      {
+       "t": "1 kg = 400 g + {} g",
+       "l": [
+        600
+       ]
+      }
+     ]
+    },
+    {
+     "typ": "paeckchen",
+     "anw": "Wandle um.",
+     "niveau": 2,
+     "art": "gewicht",
+     "sp": 2,
+     "items": [
+      {
+       "t": "2 kg 350 g = {} g",
+       "l": [
+        2350
+       ]
+      },
+      {
+       "t": "4 kg 50 g = {} g",
+       "l": [
+        4050
+       ]
+      },
+      {
+       "t": "1800 g = {} kg {} g",
+       "l": [
+        1,
+        800
+       ]
+      },
+      {
+       "t": "3020 g = {} kg {} g",
+       "l": [
+        3,
+        20
+       ]
+      }
+     ]
+    },
+    {
+     "typ": "ablesen",
+     "anw": "Wie viel Gramm zeigt die Waage?",
+     "niveau": 2,
+     "geraet": "waage",
+     "modus": "ablesen",
+     "items": [
+      300,
+      750,
+      450
+     ]
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Ein Schwein wiegt 350 kg, eine Kuh 600 kg. Passen beide auf eine Waage, die 1 t trägt? Rechne und erkläre.",
+     "niveau": 3,
+     "z": 3,
+     "loesung": "350 kg + 600 kg = 950 kg. 1 t sind 1000 kg. 950 kg sind weniger, die beiden passen auf die Waage."
+    }
+   ]
+  }
+ ]
+}

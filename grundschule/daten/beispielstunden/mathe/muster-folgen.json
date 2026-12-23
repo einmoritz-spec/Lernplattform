@@ -1,0 +1,736 @@
+{
+ "thema": "mathe/muster-folgen",
+ "titel": "Klatsch, klatsch, stampf: Was wiederholt sich?",
+ "kurz": "Die Kinder klatschen, legen und malen Muster, kreisen das Stück ein, das sich wiederholt, und erfinden ein eigenes Muster für die Knobelleine.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Muster in Folgen beschreiben, fortsetzen und selbst entwickeln",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Muster, Strukturen und funktionaler Zusammenhang",
+   "quelle": {
+    "id": "th26-m-7",
+    "t": "Muster beschreiben, begründen und selbst entwickeln"
+   }
+  },
+  "amk": [
+   "Mathematisch darstellen",
+   "Mathematisch argumentieren"
+  ],
+  "kinderziel": "Heute finden wir das Stück, das sich immer wieder wiederholt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Körpergeräuschen und Plättchen",
+     "mass": "richtig",
+     "inhalt": "ein vorgemachtes Muster",
+     "op": "fortsetzen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit Mustern aus zwei Zeichen (klatsch, stampf oder rot, blau)",
+     "erw": "mit Mustern aus drei Zeichen und einem Grundmuster, in dem ein Zeichen doppelt vorkommt"
+    },
+    "quelle": {
+     "id": "th26-m-7",
+     "t": "Muster veranschaulichen/darstellen (z. B. mit Plättchen, rhythmisch)"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in einer Reihe aus Formen",
+     "mass": "richtig",
+     "inhalt": "durch Einkreisen das Stück, das sich wiederholt,",
+     "op": "markieren"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit Reihen aus zwei Formen und dem Finger, der jedes Stück abzählt",
+     "erw": "mit Reihen aus drei Formen und einer Reihe, in der ein Fehler versteckt ist"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Plättchen und Stiften",
+     "mass": "selbstständig",
+     "inhalt": "ein eigenes Muster",
+     "op": "erfinden"
+    },
+    "th": [
+     "methode",
+     "selbst",
+     "sozial"
+    ],
+    "ab": "II",
+    "pk": [
+     "Probleme mathematisch lösen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit zwei Farben nach dem Muster „rot, blau“",
+     "erw": "mit einem schwierigen Muster aus drei Formen, das das Nachbarkind fortsetzen soll"
+    },
+    "quelle": {
+     "id": "th26-m-7",
+     "t": "Muster beschreiben, begründen und selbst entwickeln"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit dem Satz „Das wiederholt sich“",
+     "mass": "verständlich",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum eine Reihe ein Muster ist oder nicht"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "indem das Kind das Stück mit dem Finger zeigt",
+     "erw": "mit einer Erklärung, warum eine Reihe ohne wiederkehrendes Stück kein Muster ist"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vormachen",
+     "Lernspiel"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Klatscht und stampft ohne Worte: klatsch, klatsch, stampf, klatsch, klatsch, stampf. Lädt mit einer Geste zum Mitmachen ein.\nHält plötzlich an und fragt: „Wie geht es weiter? Woher weißt du das?“\nMacht ein zweites Muster: patsch auf die Beine, klatsch, patsch, klatsch.\nSagt: „Etwas kommt immer wieder. Das nennen wir Grundmuster.“",
+    "kinder": "Steigen ein und klatschen und stampfen mit.\nSagen den nächsten Schritt an und erklären, zum Beispiel „Immer zweimal klatschen und einmal stampfen“.\nSetzen das zweite Muster fort.\nSprechen das Wort Grundmuster nach und nennen es zum ersten Rhythmus.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "freier Platz im Sitzkreis"
+     }
+    ],
+    "kommentar": "Der Rhythmus macht die Wiederholung hörbar und spürbar, bevor etwas gezeichnet wird. Alle können mitmachen, auch Kinder, die noch wenig sprechen."
+   },
+   {
+    "phase": "Hinführung",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Erkunden",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Legt in die Kreismitte eine Reihe: rot, blau, blau, rot, blau, blau.\nFragt: „Welche Farbe kommt jetzt? Lege sie hin.“\nLegt eine Schnur um das erste Stück und fragt: „Wo ist dasselbe noch einmal?“\nStellt eine zweite Reihe ohne Regel daneben und fragt: „Ist das auch ein Muster?“",
+    "kinder": "Legen die nächsten Plättchen an.\nLegen Schnüre um jedes Stück „rot, blau, blau“ und zählen die Stücke.\nVergleichen die beiden Reihen: „Bei der zweiten kommt nichts immer wieder.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "große Plättchen in Rot und Blau, drei Schnüre"
+     }
+    ],
+    "kommentar": "Die Schnur macht sichtbar, wo ein Stück anfängt und aufhört. Die Reihe ohne Regel zeigt, dass ein Muster nicht irgendeine bunte Anordnung ist [[pkedform 4]]."
+   },
+   {
+    "phase": "Bearbeitungsphase",
+    "min": 17,
+    "soz": [
+     "pa",
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Erkunden",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1,
+     2,
+     3
+    ],
+    "lehrer": "Erklärt den Auftrag am Blatt und macht an der Tafel vor: ein Stück einkreisen, dann weitermalen.\nGeht herum und fragt: „Zeig mir mit dem Finger, was sich wiederholt.“\nGibt Plättchen zum Legen, wenn das Malen schwerfällt.\nGibt schnellen Kindern das Blatt „Musterdetektive“.\nBittet am Ende jedes Kind, ein Muster für die Knobelleine zu malen.",
+    "kinder": "Legen mit dem Nachbarkind Muster mit Plättchen, das andere Kind legt weiter.\nKreisen auf dem Blatt das Stück ein, das sich wiederholt, und malen die Formen weiter.\nSchnelle Kinder suchen den Fehler oder erfinden ein schwieriges Muster.\nMalen ihr eigenes Muster auf den Streifen und lassen ein paar Felder frei.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b3"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar: Plättchen oder Perlen in drei Farben"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Zuerst legen, dann malen: Das Legen lässt Fehler leicht ändern. Das eigene Muster mit frei gelassenen Feldern ist der Anlass für die Knobelleine [[pkbmw 1]].",
+    "auftrag": [
+     "15 Minuten",
+     "Legt Muster, kreist das Wiederholte ein und malt weiter.",
+     "Mit dem Nachbarkind, das eigene Muster allein",
+     "Plättchen, die erste Reihe an der Tafel",
+     "Fertig, wenn du drei Reihen weitergemalt und ein eigenes Muster hast.",
+     "Dein Nachbarkind spricht dein Muster mit.",
+     "Blätter „Muster weitermalen“ und „Knobelleine“"
+    ]
+   },
+   {
+    "phase": "Präsentationsphase",
+    "min": 4,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Hängt einige Musterstreifen an die Leine und fragt: „Wer kann dieses Muster weitermachen?“\nLässt das Kind, das es erfunden hat, sagen, ob es stimmt.",
+    "kinder": "Schauen ein fremdes Muster an, klatschen oder sagen die nächsten Formen.\nDas Kind, das erfunden hat, prüft: „Ja, so geht es weiter.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b3"
+     },
+     {
+      "typ": "frei",
+      "name": "Schnur als Knobelleine, Klammern"
+     }
+    ],
+    "kommentar": "Die Knobelleine gibt jedem eigenen Muster einen Zweck: Ein anderes Kind muss das Grundmuster finden und fortsetzen [[pkbmw 1]]."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Legt drei Reihen: ein Muster mit zwei Farben, ein Muster mit drei Farben und eine Reihe ohne Regel. Fragt: „Welche sind Muster? Woher weißt du das?“\nLässt die Kinder mit dem Daumen zeigen: „Ich kann das Stück finden, das sich wiederholt.“\nKlatscht zum Schluss noch einmal das Muster vom Anfang.",
+    "kinder": "Entscheiden für jede Reihe und begründen: „Das ist ein Muster, weil sich rot, blau immer wiederholt.“\nZeigen ihren Daumen.\nKlatschen das Muster mit und nennen das Grundmuster.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Plättchen für drei Reihen"
+     }
+    ],
+    "kommentar": "Die Reihe ohne Regel zeigt, ob die Kinder nach Wiederholung suchen oder nur nach bunten Farben. Die Daumenprobe zeigt, wer beim nächsten Mal noch die Schnur braucht."
+   }
+  ],
+  "material": "Sitzkreis: große Plättchen in Rot und Blau, drei Schnüre\nJe Paar: Plättchen oder Perlen in drei Farben, Buntstifte\nJedes Kind: Blatt „Muster weitermalen“, ein Streifen von der Knobelleine (Blatt 3, ausschneiden)\nFür schnelle Kinder: Blatt „Musterdetektive“\nFür die Präsentation: Schnur und Wäscheklammern als Knobelleine",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: In einem Muster wiederholt sich ein Stück. Dieses Grundmuster suchen die Kinder beim Klatschen, Legen und Malen.\n– Schreiben ist kaum nötig, gesprochen und gezeigt wird mit Körper, Plättchen und Farben.\n\nDifferenzierung\n– Basis: Muster aus zwei Zeichen, Schnur um das Grundmuster, Plättchen statt Stift.\n– Erweitert: Muster aus drei Zeichen, Fehler suchen, ein schweres Muster für die Knobelleine erfinden.\n– Sprache: Die Wörter Muster, Grundmuster und „wiederholt sich“ werden mit Geste vorgesprochen.\n\nWenn die Zeit knapp wird\n– Die Knobelleine zeigt nur drei Streifen, die übrigen werden in der nächsten Stunde geknobelt.\n– Das Blatt „Musterdetektive“ kann entfallen.",
+  "sachanalyse": "Was ein Muster ist\n– Ein Muster ist fortsetzbar, weil sich eine eindeutige Anordnung wiederholt, außerdem gehört das Erkennen von Gesetzmäßigkeiten dazu [[pkedform 3, 5, 8]]\n– Eine Sequenz ist die immer wiederkehrende Abfolge in einem Muster [[pkedform 3]] [[pkedform 5]]\n– Muster sind nicht beliebige Anordnungen von Farben und Formen [[pkedform 4]]\n– Mathematik lässt sich als Wissenschaft von den Mustern sehen, also von Ordnungen, Strukturen und Regelmäßigkeiten [[selter04 12–13]]\nWas die Kinder dabei tun\n– Im Unterricht kommen Muster sehen, beschreiben, erfinden, untersuchen, fortsetzen und abwandeln dazu [[selter04 14]]\n– Kinder sollen einzelne Sequenzen erkennen, sie markieren und das Muster fortsetzen [[pkedform 3]] [[pkedform 5]]\n– In der Muster-Werkstatt legen Kinder Muster aus verschiedenen Materialien, die Partnerin oder der Partner legt weiter [[pkbmw 3]]\n– Kinder erfinden ein leichtes und ein schwieriges Muster und bestimmen so selbst den Schwierigkeitsgrad [[pkbmw 3]]\n– Zum Abschluss erfindet jedes Kind eine Folge für die Knobelleine, die anderen setzen sie fort [[pkbmwsm pkbmwsm:1]]\nTypische Schwierigkeit\n– Muster werden als beliebige Anordnung gesehen, die wiederkehrende Sequenz wird nicht erkannt [[pkedform 4]]",
+  "lernvoraussetzungen": "Die Kinder kennen die Farben Rot, Blau, Gelb und Grün und die Formen Kreis, Dreieck und Viereck aus dem Alltag. Sie können bis 10 zählen. Lesen ist für die Aufgaben noch nicht nötig, die Aufträge werden vorgelesen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Farben und einfache Formen benennen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "einer Bewegung im Rhythmus folgen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "zu zweit abwechselnd legen",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "eine Beobachtung in einem kurzen Satz sagen",
+     "kb": "methode",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Manche Kinder halten jede bunte Reihe für ein Muster.",
+     "b": [
+      "pkedform",
+      "4"
+     ]
+    },
+    {
+     "t": "Manche Kinder kreisen nur ein Zeichen ein statt das ganze Stück."
+    },
+    {
+     "t": "Manche Kinder wiederholen nur das letzte Zeichen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Schnur um das Grundmuster und Plättchen für unsichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Fehlersuche und eigenes schwieriges Muster für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter Muster, Grundmuster, wiederholt sich mit Geste üben",
+     "art": "sprache"
+    },
+    {
+     "t": "Plättchen in Schalen je Paar vorsortieren",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann mit Körpergeräuschen und Plättchen richtig ein vorgemachtes Muster fortsetzen.",
+   "Der Schüler kann in einer Reihe aus Formen richtig durch Einkreisen das Stück, das sich wiederholt, markieren.",
+   "Der Schüler kann mit Plättchen und Stiften selbstständig ein eigenes Muster erfinden.",
+   "Der Schüler kann mit dem Satz „Das wiederholt sich“ verständlich begründen, warum eine Reihe ein Muster ist oder nicht."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Muster weitermalen",
+   "s": {
+    "titel": "Muster weitermalen",
+    "groesse": 16,
+    "kopf": {
+     "name": true,
+     "datum": false,
+     "klasse": false,
+     "nr": false
+    }
+   },
+   "bs": [
+    {
+     "typ": "muster",
+     "anw": "Kreise ein, was sich wiederholt. Male weiter.",
+     "niveau": 1,
+     "modus": "formen",
+     "n": 3,
+     "reihen": [
+      {
+       "kern": "AB",
+       "el": [
+        [
+         "kreis",
+         "#e5484d"
+        ],
+        [
+         "quadrat",
+         "#3b82f6"
+        ]
+       ]
+      },
+      {
+       "kern": "ABB",
+       "el": [
+        [
+         "dreieck",
+         "#22a35a"
+        ],
+        [
+         "kreis",
+         "#facc15"
+        ]
+       ]
+      },
+      {
+       "kern": "ABC",
+       "el": [
+        [
+         "stern",
+         "#e5484d"
+        ],
+        [
+         "quadrat",
+         "#facc15"
+        ],
+        [
+         "kreis",
+         "#3b82f6"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "typ": "muster",
+     "anw": "Schwerer: Kreise ein und male weiter.",
+     "niveau": 2,
+     "modus": "formen",
+     "n": 2,
+     "reihen": [
+      {
+       "kern": "AABB",
+       "el": [
+        [
+         "quadrat",
+         "#3b82f6"
+        ],
+        [
+         "dreieck",
+         "#e5484d"
+        ]
+       ]
+      },
+      {
+       "kern": "ABCB",
+       "el": [
+        [
+         "kreis",
+         "#22a35a"
+        ],
+        [
+         "stern",
+         "#facc15"
+        ],
+        [
+         "dreieck",
+         "#3b82f6"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "typ": "tabelle",
+     "anw": "Male nur das Stück, das sich wiederholt: aus Reihe 1, 2 und 3.",
+     "niveau": 1,
+     "zellen": [
+      [
+       "Reihe 1",
+       "[● rot]",
+       "[■ blau]",
+       "",
+       ""
+      ],
+      [
+       "Reihe 2",
+       "[▲ grün]",
+       "[● gelb]",
+       "[● gelb]",
+       ""
+      ],
+      [
+       "Reihe 3",
+       "[★ rot]",
+       "[■ gelb]",
+       "[● blau]",
+       ""
+      ]
+     ],
+     "zl": 3,
+     "sp": 5,
+     "kopf": false,
+     "kopfSp": true,
+     "align": "mitte",
+     "zh": 20
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Musterdetektive",
+   "s": {
+    "titel": "Musterdetektive",
+    "groesse": 18,
+    "kopf": {
+     "name": true,
+     "datum": false,
+     "klasse": false,
+     "nr": false
+    }
+   },
+   "bs": [
+    {
+     "typ": "tabelle",
+     "anw": "Ein Zeichen passt nicht. Kreise es ein.",
+     "niveau": 2,
+     "zellen": [
+      [
+       "●",
+       "■",
+       "●",
+       "■",
+       "●",
+       "●",
+       "●",
+       "■"
+      ],
+      [
+       "▲",
+       "▲",
+       "●",
+       "▲",
+       "▲",
+       "●",
+       "▲",
+       "●"
+      ],
+      [
+       "■",
+       "●",
+       "▲",
+       "■",
+       "●",
+       "▲",
+       "●",
+       "▲"
+      ]
+     ],
+     "zl": 3,
+     "sp": 8,
+     "kopf": false,
+     "align": "mitte",
+     "zh": 14
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Welches Zeichen muss dort stehen? Male es auf die Linie.",
+     "niveau": 2,
+     "z": 1,
+     "loesung": "Reihe 1: ■ an Platz 6. Reihe 2: ▲ an Platz 8. Reihe 3: ■ an Platz 7."
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Erfinde ein schweres Muster. Lege es zuerst mit Plättchen, dann male es.",
+     "niveau": 3,
+     "z": 0
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 2,
+     "sp": 9,
+     "kopf": false,
+     "zh": 18
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "name": "Knobelleine: Streifen",
+   "s": {
+    "titel": "Meine Knobelleine",
+    "groesse": 16,
+    "kopf": {
+     "name": false,
+     "datum": false,
+     "klasse": false,
+     "nr": false
+    },
+    "seitenzahl": false
+   },
+   "bs": [
+    {
+     "typ": "tabelle",
+     "anw": "Male dein Muster. Lass die letzten Felder leer.",
+     "zellen": [
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 1,
+     "sp": 8,
+     "kopf": false,
+     "zh": 22
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 1,
+     "sp": 8,
+     "kopf": false,
+     "zh": 22
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 1,
+     "sp": 8,
+     "kopf": false,
+     "zh": 22
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 1,
+     "sp": 8,
+     "kopf": false,
+     "zh": 22
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 1,
+     "sp": 8,
+     "kopf": false,
+     "zh": 22
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 1,
+     "sp": 8,
+     "kopf": false,
+     "zh": 22
+    }
+   ]
+  }
+ ]
+}

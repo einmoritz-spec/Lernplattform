@@ -1,0 +1,578 @@
+{
+ "thema": "deutsch/erzaehlen",
+ "titel": "„Und plötzlich …“: Geschichten erzählen mit der Geschichtenmaus",
+ "kurz": "Die Kinder erfinden mit drei Bildkarten eine Geschichte mit Anfang, Überraschung und Ende und erzählen sie einem Partnerkind.",
+ "klasse": "2",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Geschichten nach Vorgaben themenbezogen erzählen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Sprechen",
+   "quelle": {
+    "id": "th10-d-4",
+    "t": "Geschichten nach Vorgaben themenbezogen erzählen"
+   }
+  },
+  "grobziel2": "Fragen zum Gehörten stellen",
+  "grobMeta2": {
+   "th": [
+    "sozial"
+   ],
+   "kb": "Zuhören",
+   "quelle": {
+    "id": "th10-d-4",
+    "t": "Fragen zum Gehörten stellen"
+   }
+  },
+  "kinderziel": "Heute erzählen wir eine eigene Geschichte so, dass andere gespannt zuhören und alles verstehen.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit der Geschichtenmaus",
+     "mass": "an der richtigen Stelle",
+     "inhalt": "die Teile einer gehörten Geschichte",
+     "op": "zuordnen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "kb": "Zuhören",
+    "diff": {
+     "an": true,
+     "basis": "mit drei Bildkarten aus der erzählten Geschichte",
+     "erw": "mit einer Erklärung, warum die Überraschung in den Bauch gehört"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit drei Erzählkarten",
+     "mass": "in der Reihenfolge Anfang, Überraschung und Ende",
+     "inhalt": "eine eigene Geschichte",
+     "op": "planen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "mit drei gemalten Bildern in der Geschichtenmaus",
+     "erw": "mit Stichwörtern und einem Gefühl der Figur"
+    },
+    "quelle": {
+     "id": "th10-d-4",
+     "t": "Geschichten nach Vorgaben themenbezogen erzählen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit dem roten Faden als Erzählhilfe",
+     "mass": "verständlich",
+     "inhalt": "dem Partnerkind die eigene Geschichte",
+     "op": "erzählen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "II",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "anhand der eigenen Bilder mit den Satzanfängen „Es war einmal …“, „Plötzlich …“ und „Am Ende …“",
+     "erw": "mit wörtlicher Rede und passender Stimme"
+    },
+    "quelle": {
+     "id": "th26-d-2",
+     "t": "visuelle Erzählhilfen nutzen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit der Zuhörerkarte",
+     "mass": "freundlich und genau",
+     "inhalt": "eine Rückmeldung zur Geschichte eines anderen Kindes",
+     "op": "geben"
+    },
+    "th": [
+     "sozial"
+    ],
+    "ab": "III",
+    "kb": "Zuhören",
+    "diff": {
+     "an": true,
+     "basis": "mit den Haken auf der Karte und „Mir gefällt, dass …“",
+     "erw": "mit einer eigenen Frage an die erzählende Person"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Erzählen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Holt nacheinander eine Feder, einen Schlüssel und eine kleine Kiste aus einem Beutel und erzählt frei mit Gesten:\n„Die Eule Frieda wohnte in einem alten Baum. Eines Nachts wollte sie jagen. Plötzlich rumpelte es in einer Kiste unter dem Baum. Die Kiste war abgeschlossen. Frieda fand im Gras einen Schlüssel und schloss auf. Darin saß eine zitternde Maus. Frieda hatte Hunger. Doch die Maus sah sie so traurig an, dass Frieda rief: „Komm, in meinem Nest ist es warm!“ Seitdem sind die beiden Freunde.“\nFragt: „Was hast du beim Zuhören vor dir gesehen?“",
+    "kinder": "Hören zu und sehen die Gegenstände.\nBeschreiben ihre Bilder im Kopf, zum Beispiel „Ich habe die Maus in der dunklen Kiste gesehen.“\nStellen Fragen wie „Wer hat die Maus eingesperrt?“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Beutel mit Feder, Schlüssel und kleiner Kiste"
+     }
+    ],
+    "kommentar": "Eine frei erzählte Geschichte mit Gesten zeigt, wie Erzählen klingt, und liefert den Stoff für die Maus. Erwachsenenerzählen kann eigene Bilder bei den Zuhörenden anregen [[wardetzky09 322–323]].",
+    "kommentarAp": "Die Kinder dürfen zuerst einfach zuhören und von ihren Bildern sprechen, ohne richtig oder falsch."
+   },
+   {
+    "phase": "Erarbeitung",
+    "min": 12,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Tafelbild entwickeln",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt ein langes Tuch als Maus auf den Boden: Kopf, Bauch und Schwanz.\nFragt: „Was haben wir ganz am Anfang erfahren? Wo legen wir das hin?“\nFragt weiter: „Wann wurde es spannend?“ und „Wie ging es aus?“\nHält fest: Kopf: Wer? Wo? Bauch: Was passiert plötzlich? Schwanz: Wie geht es aus?",
+    "kinder": "Legen Gegenstände und Bilder auf Kopf, Bauch und Schwanz und begründen, zum Beispiel „Die Kiste rumpelt plötzlich. Das ist der Bauch.“\nErzählen die Geschichte zu dritt in drei Teilen nach: je ein Kind für Kopf, Bauch und Schwanz.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tuch in Mausform mit drei Schildern Kopf, Bauch, Schwanz"
+     },
+     {
+      "typ": "frei",
+      "name": "Gegenstände aus dem Einstieg und drei einfache Bilder von Eule, Baum und Maus"
+     }
+    ],
+    "kommentar": "Die Maus gibt dem Aufbau eine Form, die Kinder mit den Händen legen können [[sks 79]]. Die Überraschung im Bauch erzeugt die Spannung.",
+    "kommentarAp": "Beim Legen am Boden sind alle beteiligt, auch Kinder, die wenig sprechen."
+   },
+   {
+    "phase": "Planungsphase",
+    "min": 18,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Zeigt die Kartenumschläge: Figuren, Orte, Dinge. „Ziehe aus jedem Umschlag eine Karte. Deine Geschichte braucht alle drei.“\nStellt das Blatt mit der Maus vor: „Du malst, du schreibst keine ganzen Sätze.“\nGeht herum und fragt: „Was passiert plötzlich?“ „Wie fühlt sich deine Figur?“",
+    "kinder": "Ziehen Karten, legen sie neben ihr Blatt und malen in die drei Felder.\nSagen ihre Ideen suchend vor sich hin, zum Beispiel „Vielleicht findet der Fuchs einen Schlüssel …“\nSchnelle schreiben Stichwörter dazu und überlegen, was die Figur fühlt.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "Umschläge Figuren, Orte, Dinge mit den ausgeschnittenen Karten"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Zufällige Karten geben jedem Kind eine eigene Geschichte, dadurch gibt es einen Grund zum Erzählen. Malen und Stichwörter entlasten vom Schreiben, die Planung bleibt am roten Faden.",
+    "kommentarAp": "Jedes Kind kann in eigenem Tempo arbeiten. Wer nicht weiter weiß, darf eine Karte neu ziehen.",
+    "auftrag": [
+     "18 Minuten",
+     "Ziehe drei Karten und plane in der Maus: Kopf, Bauch, Schwanz.",
+     "Allein, leise",
+     "Geschichtenmaus auf dem Blatt und am Boden",
+     "Fertig, wenn in allen drei Feldern ein Bild ist.",
+     "Zeige mit dem Finger deinen Weg durch die Maus.",
+     "Blatt „Meine Geschichtenmaus“"
+    ]
+   },
+   {
+    "phase": "Bewegungspause",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [],
+    "lehrer": "Sagt an: „Geh wie deine Figur, schleiche, fliege oder hüpfe am Platz. Bei „Plötzlich!“ bleibst du erschrocken stehen.“\nBeruhigt zum Schluss mit leiser Stimme.",
+    "kinder": "Bewegen sich wie ihre Figur, erstarren beim Wort „Plötzlich!“ und setzen sich wieder.",
+    "medien": [],
+    "kommentar": "Die Figur wird mit dem Körper erlebt. Das hilft beim Erzählen mit Stimme und Gesten.",
+    "kommentarAp": "Nach langem Sitzen entsteht wieder Aufmerksamkeit für das Erzählen."
+   },
+   {
+    "phase": "Erzählphase",
+    "min": 20,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Erzählen",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Gibt jedem Paar einen roten Wollfaden mit drei Knoten. „Am ersten Knoten erzählst du den Kopf, am zweiten den Bauch, am dritten den Schwanz.“\nMacht das mit der Eulengeschichte vor und schreibt an: „Es war einmal …“, „Plötzlich …“, „Am Ende …“. Verteilt die Zuhörerkarten.\nGeht herum und hört zu. Fragt bei Bedarf: „Und dann? Wer war dabei?“",
+    "kinder": "Erzählen mit dem Faden in der Hand, zum Beispiel „Es war einmal ein Räuber. Er wohnte am Meer. Plötzlich rollte ein Ball …“\nDas Partnerkind kreuzt auf der Zuhörerkarte an und stellt eine Frage.\nWechseln die Rollen und erzählen beim zweiten Mal noch einmal, nun mit Stimme und Pausen.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b3"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar ein roter Wollfaden mit drei Knoten"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel mit den drei Satzanfängen"
+     },
+     {
+      "typ": "thema",
+      "ref": "deutsch/erzaehlen?abschnitt=spiele",
+      "name": "Spiele aus dem Thema (Geschichten erzählen, für schnelle Paare)"
+     }
+    ],
+    "kommentar": "In der Zweierbeziehung können Kinder ihre Erzählfähigkeit besonders gut entwickeln [[sks 78]]. Der rote Faden stützt die Reihenfolge, die Zuhörerkarte gibt jedem eine Aufgabe.",
+    "kommentarAp": "Vor nur einem Kind zu erzählen ist leichter als vor allen. Das zweite Erzählen lässt spüren, dass es schon besser geht.",
+    "auftrag": [
+     "20 Minuten",
+     "Erzähle deine Geschichte am roten Faden. Dein Partnerkind hört zu und kreuzt an.",
+     "Zu zweit, erst erzählt das eine, dann das andere Kind",
+     "Deine Bilder, die Satzanfänge an der Tafel, der rote Faden",
+     "Fertig, wenn beide erzählt und eine Rückmeldung bekommen haben.",
+     "Auf der Zuhörerkarte stehen Haken und ein Satz.",
+     "Erzählen am roten Faden mit Zuhörerkarte"
+    ]
+   },
+   {
+    "phase": "Präsentation",
+    "min": 15,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Erzählkreis",
+     "Präsentation"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Lädt drei Kinder ein, die erzählen möchten: „Wer mag seine Geschichte für alle erzählen?“\nBittet die anderen: „Hört auf Kopf, Bauch und Schwanz. Was möchtest du noch wissen?“\nBestätigt nach jedem Erzählen mit einem genauen Lob.",
+    "kinder": "Erzählen am Faden vor der Gruppe.\nZeigen beim Zuhören auf die Maus am Boden, wenn ein neuer Teil beginnt.\nStellen Fragen und sagen zum Beispiel „Mir gefällt, dass du die Stimme ganz leise gemacht hast.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tuchmaus am Boden"
+     },
+     {
+      "typ": "frei",
+      "name": "rote Wollfäden"
+     }
+    ],
+    "kommentar": "Erzählen vor einer Gruppe verlangt, an die Zuhörenden zu denken: Wer kommt vor, wo passiert es? Die Fragen zeigen, wo etwas gefehlt hat.",
+    "kommentarAp": "Niemand muss vor allen erzählen. Wer nicht möchte, darf seine Bilder zeigen und eine Zeile dazu sagen."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Fragt: „Was macht eine Geschichte spannend?“ Lässt auf Kopf, Bauch oder Schwanz der Maus zeigen.\nDaumenprobe: „Ich habe Kopf, Bauch und Schwanz erzählt.“\nLässt jedes Kind einen Satz sagen: „Mein Lieblingsmoment war …“",
+    "kinder": "Zeigen auf die Maus und antworten, zum Beispiel „Das Plötzliche in der Mitte.“\nSchätzen sich ein und nennen einen Moment aus einer Geschichte.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tuchmaus am Boden"
+     }
+    ],
+    "kommentar": "Die Kinder fassen den Aufbau in eigenen Worten zusammen. Die Daumenprobe zeigt, wer in der nächsten Stunde noch Unterstützung braucht.",
+    "kommentarAp": "Der gemeinsame Abschluss würdigt alle Geschichten, auch die nicht vorgetragenen."
+   }
+  ],
+  "material": "Für jede Zweiergruppe: Bogen „Erzählkarten“ ausgeschnitten in drei Umschlägen (Figuren, Orte, Dinge), ein roter Wollfaden mit drei Knoten\nFür jedes Kind: Blatt „Meine Geschichtenmaus“, Zuhörerkarte, Stifte\nFür die Lehrkraft: Beutel mit Feder, Schlüssel und kleiner Kiste, Tuch in Mausform mit drei Schildern, drei einfache Bilder von Eule, Baum und Maus, Tafel mit den Satzanfängen, Timer\nVorher: Karten ausschneiden, die Eulengeschichte frei üben.",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine Geschichte für Zuhörende bekommt einen Aufbau: Wer und wo, eine Überraschung, ein Ende.\n– Erlebnisse aus dem Morgenkreis und Bildergeschichten sind nicht Thema dieser Stunde.\n\nDifferenzierung\n– Basis: drei Bilder statt Wörter, Satzanfänge „Es war einmal …“, „Plötzlich …“, „Am Ende …“, Zuhörerkarte nur mit Haken.\n– Erweitert: Stichwörter, Gefühl der Figur, wörtliche Rede und eigene Frage.\n– Sprache: Bilder auf den Karten sichern die Wörter, Kinder dürfen auch in ihrer Familiensprache planen.\n– Kinder mit Sprechhemmung erzählen nur dem Partnerkind oder zeigen die Geschichte mit den Karten.\n\nWenn die Zeit knapp wird\n– Die Präsentation beschränkt sich auf eine Geschichte.",
+  "sachanalyse": "Die Geschichtenmaus\n– Der Kopf der Maus ist die Einleitung mit Fragen wie Wer, Was, Wo, Wann, Wie und Warum [[sks 79]]\n– Der Rumpf ist der Hauptteil mit Problem und den Gefühlen und Gedanken der Hauptfigur, der Schwanz der Schluss [[sks 79]]\n– Ein unvorhergesehenes Ereignis, der Plan-Bruch, macht viele Geschichten spannend [[sks 79]]\nErzählen als sprachliches Handeln\n– Beim Erzählen wird der Informationsgehalt an die Zuhörenden angepasst und auf Zusammenhang geachtet [[sks 11]]\n– Beobachtet wird etwa, ob ein Kind Erlebnisse oder Geschichten in richtiger Reihenfolge erzählt [[sks 91]]\n– Im Strukturmodell der Höhepunkterzählung fällt kleinen Kindern vor allem die Orientierung schwer [[dehn15 15–16]]\n– Stufenmodelle sollen im Unterricht nicht als einzige Norm gesetzt werden [[dehn15 16]]\nErzählen fördern\n– Fantasiegeschichten entwickeln sich deutlich schneller als Erlebniserzählungen [[dehn15 17–18]]\n– Erzählwürdig ist, was für Erzählende oder Zuhörende bedeutsam ist, Erzählen braucht eine echte Situation [[dehn15 14]]\n– In der direkten Zweierbeziehung entwickeln Kinder ihre Erzählkompetenz am besten [[sks 78]]\n– Erzählende übersetzen innere Bilder in Worte, Gestik und Mimik und regen Bilder bei den Zuhörenden an [[wardetzky09 322–323]]\n– Wort- und Bildkarten können als roter Faden einer Geschichte dienen [[sks 79]]",
+  "lernvoraussetzungen": "Die Kinder erzählen gern aus ihrem Alltag und kennen Geschichten aus Büchern und Vorlesestunden. Eine Geschichte für andere geordnet zu erzählen, gelingt noch unterschiedlich gut.",
+  "lv": {
+   "vw": [
+    {
+     "t": "in ganzen Sätzen sprechen",
+     "kb": "sach",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "Bildkarten benennen",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "zu zweit abwechselnd sprechen und zuhören",
+     "kb": "selbst",
+     "tz": [
+      3,
+      4
+     ]
+    },
+    {
+     "t": "ein Bild als Gedächtnisstütze malen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Der rote Faden fehlt, Zuhörende können nicht folgen.",
+     "b": [
+      "sks",
+      "11"
+     ]
+    },
+    {
+     "t": "Eine Geschichte ist eine Aufzählung von „und dann“."
+    },
+    {
+     "t": "Personen und Orte werden nicht vorgestellt, weil die Kinder annehmen, alle wüssten schon Bescheid.",
+     "b": [
+      "sks",
+      "11"
+     ]
+    }
+   ],
+   "kons": [
+    {
+     "t": "Satzanfänge und Malfelder für die Basis anbieten",
+     "art": "diff"
+    },
+    {
+     "t": "Sterne-Aufträge zu Gefühl und wörtlicher Rede für Sichere",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter auf den Karten gemeinsam benennen",
+     "art": "sprache"
+    },
+    {
+     "t": "Karten, Fäden und Mausumriss vorher vorbereiten",
+     "art": "material"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können mit der Geschichtenmaus an der richtigen Stelle die Teile einer gehörten Geschichte zuordnen.",
+   "Die Schülerinnen und Schüler können mit drei Erzählkarten in der Reihenfolge Anfang, Überraschung und Ende eine eigene Geschichte planen.",
+   "Die Schülerinnen und Schüler können mit dem roten Faden als Erzählhilfe verständlich dem Partnerkind die eigene Geschichte erzählen.",
+   "Die Schülerinnen und Schüler können mit der Zuhörerkarte freundlich und genau eine Rückmeldung zur Geschichte eines anderen Kindes geben."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Erzählkarten: Figuren, Orte, Dinge",
+   "s": {
+    "titel": "Erzählkarten zum Ausschneiden",
+    "groesse": 15,
+    "kopf": {
+     "name": false,
+     "datum": false,
+     "klasse": false,
+     "nr": false
+    }
+   },
+   "bs": [
+    {
+     "typ": "begriffskarten",
+     "karten": "die Eule |  | bilder/deutsch/bwgs/eule.webp\nder Fuchs |  | bilder/deutsch/bwgs/fuchs.webp\ndie Hexe |  | bilder/deutsch/bwgs/hexe.webp\nder Räuber |  | bilder/deutsch/bwgs/raeuber.webp\ndas Haus |  | bilder/deutsch/bwgs/haus.webp\nder Baum |  | bilder/deutsch/bwgs/baum.webp\ndas Meer |  | bilder/deutsch/bwgs/meer.webp\ndie Haltestelle |  | bilder/deutsch/bwgs/bus-warten.webp\nder Schlüssel |  | bilder/deutsch/bwgs/schluessel.webp\ndie Kiste |  | bilder/deutsch/bwgs/kiste.webp\nder Ball |  | bilder/deutsch/bwgs/ball.webp\ndie Feder |  | bilder/deutsch/bwgs/feder.webp",
+     "inhalt": "wortbild",
+     "proSeite": "12",
+     "artikel": true,
+     "schnitt": true,
+     "quelle": false
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Meine Geschichtenmaus",
+   "s": {
+    "titel": "Meine Geschichtenmaus",
+    "groesse": 15,
+    "lin": "2"
+   },
+   "bs": [
+    {
+     "typ": "bild",
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA5MDAgMjUwIiBmaWxsPSJub25lIiBzdHJva2U9IiMzMzMiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiI+PGVsbGlwc2UgY3g9IjQyMCIgY3k9IjE0MCIgcng9IjIxMCIgcnk9Ijk1Ii8+PHBhdGggZD0iTTIyNSAxMDUgQzE5MCA3MCAxMjAgOTAgMzUgMTY1IEM5MCAyMDAgMTcwIDIwNSAyMjUgMTgwIi8+PGNpcmNsZSBjeD0iMjAwIiBjeT0iNzUiIHI9IjM4Ii8+PGNpcmNsZSBjeD0iMTA1IiBjeT0iMTMyIiByPSI3IiBmaWxsPSIjMzMzIi8+PGNpcmNsZSBjeD0iMzUiIGN5PSIxNjUiIHI9IjkiIGZpbGw9IiMzMzMiLz48cGF0aCBkPSJNNDUgMTcwIGwtMzUgMjAgTTUwIDE3OCBsLTIwIDM0IE02MCAxNjAgbC00NSAtOCIvPjxwYXRoIGQ9Ik02MjggMTYwIEM3MjAgMjAwIDc2MCA4MCA4MjAgOTAgQzg2NSAxMDAgODcwIDE2MCA4OTAgMTUwIi8+PHBhdGggZD0iTTM1MCAyMzIgdjE0IE00OTAgMjMyIHYxNCIvPjxnIGZpbGw9IiMyMjIiIHN0cm9rZT0ibm9uZSIgZm9udC1zaXplPSIzNiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+PHRleHQgeD0iMTY1IiB5PSIxNjUiPktvcGY8L3RleHQ+PHRleHQgeD0iNDIwIiB5PSIxNTIiPkJhdWNoPC90ZXh0Pjx0ZXh0IHg9Ijc2MCIgeT0iMjE1Ij5TY2h3YW56PC90ZXh0PjwvZz48L3N2Zz4=",
+     "breite": 58,
+     "align": "mitte",
+     "ratio": 0.278
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Teil der Maus",
+       "Mein Bild"
+      ],
+      [
+       "Kopf: Wer? Wo?",
+       ""
+      ],
+      [
+       "Bauch: Was passiert plötzlich?",
+       ""
+      ],
+      [
+       "Schwanz: Wie geht es aus?",
+       ""
+      ]
+     ],
+     "zl": 4,
+     "sp": 2,
+     "kopf": true,
+     "zh": 27,
+     "breiten": "gleich"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Male in jedes Feld ein Bild.",
+     "niveau": 1,
+     "z": 0,
+     "loesung": "Zum Beispiel: Fuchs im Haus, ein Schlüssel im Garten, der Fuchs öffnet die Tür."
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Schreibe Stichwörter zu deinen Bildern.",
+     "niveau": 2,
+     "z": 1,
+     "loesung": "Zum Beispiel: Fuchs, Haus. Plötzlich: Schlüssel weg. Ende: gefunden."
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Was fühlt deine Figur? Schreibe einen Satz.",
+     "niveau": 3,
+     "z": 1,
+     "loesung": "Zum Beispiel: Der Fuchs ist erschrocken."
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "name": "Zuhörerkarte",
+   "s": {
+    "titel": "Meine Zuhörerkarte",
+    "groesse": 15,
+    "lin": "2"
+   },
+   "bs": [
+    {
+     "typ": "text",
+     "text": "Ich höre zu. Ich mache einen Haken, wenn ich es gehört habe."
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Habe ich gehört?",
+       "Haken"
+      ],
+      [
+       "Wer kommt vor und wo ist es?",
+       ""
+      ],
+      [
+       "Was passiert plötzlich?",
+       ""
+      ],
+      [
+       "Wie geht es aus?",
+       ""
+      ]
+     ],
+     "zl": 4,
+     "sp": 2,
+     "kopf": true,
+     "zh": 20,
+     "breiten": "inhalt"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Sage deinem Partnerkind: „Mir gefällt, dass …“ Male oder schreibe dazu.",
+     "niveau": 1,
+     "z": 3,
+     "loesung": "Zum Beispiel: Mir gefällt, dass dein Fuchs so leise gesprochen hat."
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Stelle eine Frage zur Geschichte.",
+     "niveau": 2,
+     "z": 2,
+     "loesung": "Zum Beispiel: Warum war die Kiste abgeschlossen?"
+    }
+   ]
+  }
+ ]
+}

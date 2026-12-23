@@ -1,0 +1,471 @@
+{
+ "thema": "mathe/rechnen-bis-100",
+ "titel": "38 plus 19: erst zu viel, dann eins zurück",
+ "kurz": "Die Kinder lösen Plusaufgaben mit fast einem Zehner über die leichtere Aufgabe, zeigen ihre Sprünge am Rechenstrich und erklären die Korrektur.",
+ "klasse": "2",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Plusaufgaben mit der Hilfsaufgabe halbschriftlich sicher lösen und den Rechenweg beschreiben",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Zahl und Operation",
+   "quelle": {
+    "id": "th26-m-3",
+    "t": "Aufgaben mündlich und halbschriftlich unter Anwendung verschiedener Rechenstrategien (z. B. Ableiten, schrittweises Rechnen, Hilfsaufgabe nutzen) sicher lösen"
+   }
+  },
+  "amk": [
+   "Mathematisch darstellen",
+   "Mathematisch argumentieren"
+  ],
+  "kinderziel": "Heute finden wir heraus, wie eine leichte Aufgabe uns bei einer schweren hilft.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Hilfe der leichten Aufgabe mit dem vollen Zehner",
+     "mass": "richtig",
+     "inhalt": "Plusaufgaben mit einem zweiten Summanden nahe am Zehner",
+     "op": "berechnen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mit mathematischen Objekten und Werkzeugen arbeiten"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit Aufgaben mit plus 9 und dem Hunderterfeld zum Zeigen",
+     "erw": "mit Aufgaben mit plus 29 und plus 39"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Rechenstrich",
+     "mass": "nachvollziehbar",
+     "inhalt": "den großen Sprung und den Sprung zurück",
+     "op": "darstellen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem vorgezeichneten Rechenstrich und dem Satzanfang „Zuerst springe ich …“",
+     "erw": "mit einer Minusaufgabe mit der Hilfsaufgabe, bei der zurück und dann vorwärts gesprungen wird"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Hilfe des Rechenstrichs",
+     "mass": "mit den Wörtern zu viel und zurück",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum er bei der Hilfsaufgabe am Ende 1 wieder wegnimmt"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit Plättchen, die erst als voller Zehner hingelegt und dann um 1 verringert werden",
+     "erw": "mit einer Vorhersage, wie die Korrektur bei plus 18 aussieht"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Sortieren von Aufgabenkarten",
+     "mass": "begründet",
+     "inhalt": "die Aufgaben, bei denen die Hilfsaufgabe hilfreich ist",
+     "op": "auswählen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Tipp, auf die Einer der zweiten Zahl zu schauen",
+     "erw": "mit einer eigenen Aufgabe, bei der die Hilfsaufgabe gut oder nicht gut passt"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 8,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt zwei Karten nebeneinander: 38 + 19 und 38 + 20. Wartet ab.\nFragt: „Welche Aufgabe möchtest du lieber rechnen? Warum?“\nLässt die Vermutung aufschreiben: „Kann die eine Aufgabe bei der anderen helfen?“\nSchreibt die Forscherfrage an.",
+    "kinder": "Wählen meist 38 + 20 und begründen: „Das ist nur ein Zehner mehr.“\nTauschen sich mit dem Nachbarkind aus und vermuten: „Man kann 38 + 20 rechnen und dann etwas wegnehmen.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     }
+    ],
+    "kommentar": "Die beiden Aufgaben liegen nah beieinander, so entsteht die Idee zur Hilfsaufgabe aus den Kindern heraus. Mit dem Ergebnis von 38 + 20 allein ist die Aufgabe noch nicht gelöst, das macht neugierig auf die Korrektur."
+   },
+   {
+    "phase": "Bearbeitungsphase",
+    "min": 16,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     1,
+     2,
+     3
+    ],
+    "lehrer": "Zeigt am ersten Rechenstrich, wie ein Sprung eingezeichnet wird, rechnet aber nichts vor.\nGeht herum und fragt: „Bist du zu weit gesprungen? Wie weit musst du zurück?“\nHilft mit dem Hunderterfeld: zwei Zehnerreihen legen und ein Plättchen wegnehmen.",
+    "kinder": "Rechnen die Aufgaben auf dem Blatt zuerst allein, zeichnen die Sprünge in den Rechenstrich und vergleichen mit dem Nachbarkind.\nSchnelle Kinder wählen die Sternaufgaben mit plus 29 oder minus 19.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Hunderterfeld und Plättchen"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Es steht nur eine Strategie im Mittelpunkt, damit sie gründlich verstanden wird [[pkahas pkahas:1]]. Am Hunderterfeld wird sichtbar, dass der volle Zehner ein Plättchen zu viel enthält.",
+    "auftrag": [
+     "14 Minuten",
+     "Löse die Aufgaben über die leichtere Aufgabe und zeichne die Sprünge ein.",
+     "Zuerst allein, dann mit dem Nachbarkind",
+     "Rechenstrich, Hunderterfeld, Satzanfang „Zuerst springe ich …“",
+     "Fertig, wenn drei Rechenstriche ausgefüllt sind.",
+     "Vergleicht eure Sprünge und das Ergebnis.",
+     "Blatt „Fast ein Zehner“"
+    ]
+   },
+   {
+    "phase": "Präsentationsphase",
+    "min": 8,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Mathekonferenz"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Bildet Vierergruppen: „Erklärt euch eure Rechenwege. Überlegt: Wie heißt dieser Weg?“\nHört zu und wählt zwei Erklärungen für die große Runde.",
+    "kinder": "Zeigen ihren Rechenstrich, erklären die beiden Sprünge und vergleichen mit anderen Wegen, zum Beispiel erst plus 10, dann plus 9.\nGeben dem Weg einen Namen, etwa „Zuviel-zurück-Weg“.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "thema",
+      "ref": "mathe/rechnen-bis-100?abschnitt=ideen",
+      "name": "Ideen zur Mathekonferenz (Thema Plus und Minus bis 100)"
+     }
+    ],
+    "kommentar": "Ein eigener Name schärft, wodurch sich dieser Weg von anderen unterscheidet [[pkahap 2]]. Andere Wege bleiben zugelassen.",
+    "auftrag": [
+     "7 Minuten",
+     "Erklärt eure Sprünge und gebt dem Weg einen Namen.",
+     "In der Vierergruppe, jedes Kind erklärt eine Aufgabe.",
+     "Rechenstrich vom Blatt, Satzanfang „Ich springe zuerst …, dann …“",
+     "Fertig, wenn alle einen Weg erklärt haben.",
+     "Die Gruppe prüft, ob Sprung und Zahl zusammenpassen.",
+     "Mathekonferenz zu 38 + 19"
+    ]
+   },
+   {
+    "phase": "Ergebnissicherung",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Tafelbild entwickeln",
+     "Vormachen"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Zeichnet mit einem Kind den Rechenstrich zu 38 + 19 an die Tafel: großer Sprung plus 20 bis 58, kleiner Sprung zurück minus 1 bis 57.\nFragt: „Warum nehmen wir 1 wieder weg?“\nHält den Merksatz fest.",
+    "kinder": "Erklären: „Ich bin 20 gesprungen, ich sollte aber nur 19 springen. Das ist 1 zu viel.“\nLesen den Merksatz und sprechen ihn mit ihren Fingern und Sprüngen nach.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel mit Rechenstrich"
+     }
+    ],
+    "kommentar": "Die Korrektur ist die häufige Fehlerstelle bei der Hilfsaufgabe [[pkahsh 4–5]]. Deshalb wird sie ausdrücklich begründet und am Rechenstrich gezeigt."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Legt die Karten 45 + 29, 32 + 14, 27 + 49, 53 + 22 und 66 + 18 aus und fragt: „Bei welcher Aufgabe hilft dir unser Weg? Rechne nicht, schau nur auf die Zahlen.“\nSammelt Begründungen.\nDaumenprobe: „Ich weiß, wann mir der Zuviel-zurück-Weg hilft.“",
+    "kinder": "Ordnen die Karten in „hilft“ und „hilft nicht so gut“ und begründen: „Bei 49 fehlt nur 1 bis 50.“\nSchätzen sich mit dem Daumen ein und nennen eine Aufgabe, die sie selbst so rechnen würden.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     }
+    ],
+    "kommentar": "Das Sortieren ohne Ausrechnen übt den Blick auf die Aufgabenmerkmale [[pkarsv 42]]. Die Daumenprobe zeigt, wer in der nächsten Stunde noch Material braucht."
+   }
+  ],
+  "material": "Je Kind: Blatt „Fast ein Zehner“\nJe Tisch: Hunderterfeld, Plättchen\nFür die Tafel: Blatt „Tafelkarten“ ausdrucken (Aufgabenkarten und Merksatz), Timer\nFür schnelle Kinder: Sternaufgaben auf demselben Blatt",
+  "notizen": "Didaktischer Schwerpunkt\n– Die Kinder lernen eine Strategie gründlich: zuerst mehr als nötig springen, dann den Unterschied zurückgehen.\n– Wichtiger als das Rechnen vieler Aufgaben ist die Begründung der Korrektur.\n\nDifferenzierung\n– Basis: plus 9, Hunderterfeld, vorgegebener Rechenstrich, Satzanfang.\n– Erweitert: plus 29 und plus 39, Minusaufgabe mit Hilfsaufgabe, eigene Aufgaben erfinden.\n– Sprache: Die Wörter Sprung, zurück, zu viel und leichtere Aufgabe hängen mit Pfeilzeichnung an der Tafel.\n\nWenn die Zeit knapp wird\n– Die Mathekonferenz findet zu zweit statt. Die Reflexion bleibt.",
+  "sachanalyse": "Die Hilfsaufgabe im Hunderterraum\n– Bei der Hilfsaufgabe wird zuerst eine leichtere Aufgabe gerechnet und das Ergebnis im zweiten Schritt korrigiert [[pkahah 1]]\n– Beispiel 38 + 13: Zuerst 40 + 13 = 53, dann 53 − 2 = 51 [[pkarsv 40]]\n– Zum Zahlenblick gehört die Entscheidung, ob eine Strategie zu den Zahlen passt, etwa 98 addieren, aber nicht 73 [[pkarsv 42]]\nVoraussetzungen und Verstehen\n– Nicht zählende Strategien brauchen auswendig gewusste Aufgaben, Operations- und Stellenwertverständnis und den Aufgabenblick [[pkarsv 42]]\n– Auswendiglernen ohne Verständnis funktioniert im Hunderterraum nicht, weil es zu viele Aufgaben gibt [[pkarsv 42]]\n– Zählendes Rechnen über den Anfang der Klasse 2 hinaus ist ein Merkmal von Kindern mit Schwierigkeiten und erschwert das Sehen von Zahlstrukturen [[pkarsv 40]]\nWege im Unterricht\n– Nicht jedes Kind muss jede Aufgabe auf allen Wegen rechnen, es wählt seinen Weg [[pkabk 13]]\n– Die Lehrkraft wählt Aufgaben, bei denen ein Summand nah am nächsten Zehner liegt, und die Kinder benennen ihren Weg [[pkahap 2]]\n– Pro Stunde wird höchstens eine Strategie neu erarbeitet, sie bekommt einen gemeinsam vereinbarten Namen [[pkahas pkahas:1]]\nTypische Fehler\n– Bei der Hilfsaufgabe fehlt die Korrektur oder sie ist falsch, oder das Endergebnis wird nicht notiert [[pkahsh 4–5]]",
+  "lernvoraussetzungen": "Die Kinder kennen den Hunderterraum, addieren volle Zehner und rechnen Aufgaben ohne Übergang sicher. Sie haben den Rechenstrich schon einmal gesehen. Dass man beim Addieren zuerst mehr rechnen und dann korrigieren kann, ist für viele neu.",
+  "lv": {
+   "vw": [
+    {
+     "t": "volle Zehner zu einer zweistelligen Zahl addieren",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "Sprünge am Rechenstrich eintragen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "einen Rechenweg in ganzen Sätzen beschreiben",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "zu zweit Ergebnisse vergleichen",
+     "kb": "selbst",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Die Korrektur wird vergessen oder in die falsche Richtung gerechnet.",
+     "b": [
+      "pkahsh",
+      "4–5"
+     ]
+    },
+    {
+     "t": "Manche Kinder rechnen beim Übergang zählend.",
+     "b": [
+      "pkarsv",
+      "40"
+     ]
+    }
+   ],
+   "kons": [
+    {
+     "t": "Hunderterfeld und Plättchen für Kinder bereitlegen, die noch zählen",
+     "art": "diff"
+    },
+    {
+     "t": "Sternaufgaben mit größeren Zehnersprüngen für sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Satzanfänge zum Beschreiben sichtbar anbringen",
+     "art": "sprache"
+    },
+    {
+     "t": "Rechenstrich für die Tafel vorzeichnen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann mit Hilfe der leichten Aufgabe mit dem vollen Zehner richtig Plusaufgaben mit einem zweiten Summanden nahe am Zehner berechnen.",
+   "Der Schüler kann am Rechenstrich nachvollziehbar den großen Sprung und den Sprung zurück darstellen.",
+   "Der Schüler kann mit Hilfe des Rechenstrichs mit den Wörtern zu viel und zurück erklären, warum er bei der Hilfsaufgabe am Ende 1 wieder wegnimmt.",
+   "Der Schüler kann beim Sortieren von Aufgabenkarten begründet die Aufgaben, bei denen die Hilfsaufgabe hilfreich ist auswählen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Fast ein Zehner",
+   "s": {
+    "titel": "Fast ein Zehner",
+    "groesse": 15,
+    "lin": "2"
+   },
+   "bs": [
+    {
+     "typ": "rechenstrich",
+     "anw": "Rechne erst die leichtere Aufgabe. Springe am Rechenstrich.",
+     "niveau": 1,
+     "modus": "leer",
+     "strategie": "hilfs",
+     "n": 2,
+     "eigenAn": true,
+     "items": [
+      {
+       "a": 38,
+       "b": 9,
+       "minus": false,
+       "st": "hilfs"
+      },
+      {
+       "a": 38,
+       "b": 19,
+       "minus": false,
+       "st": "hilfs"
+      }
+     ]
+    },
+    {
+     "typ": "rechenstrich",
+     "anw": "Noch weiter. Springe erst zu weit und dann zurück.",
+     "niveau": 2,
+     "modus": "leer",
+     "strategie": "hilfs",
+     "n": 1,
+     "eigenAn": true,
+     "items": [
+      {
+       "a": 46,
+       "b": 29,
+       "minus": false,
+       "st": "hilfs"
+      }
+     ]
+    },
+    {
+     "typ": "rechenstrich",
+     "anw": "Jetzt minus. Überlege: In welche Richtung musst du zurück?",
+     "niveau": 3,
+     "modus": "leer",
+     "op": "−",
+     "strategie": "hilfs",
+     "n": 1,
+     "eigenAn": true,
+     "items": [
+      {
+       "a": 63,
+       "b": 19,
+       "minus": true,
+       "st": "hilfs"
+      }
+     ]
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Warum musst du bei 38 + 19 am Ende 1 wegnehmen?",
+     "z": 1,
+     "loesung": "Ich bin 20 gesprungen, es sollten aber nur 19 sein."
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Tafelkarten: Fast ein Zehner",
+   "s": {
+    "titel": "Karten für die Tafel",
+    "groesse": 16,
+    "kopf": {
+     "name": false,
+     "datum": false,
+     "klasse": false,
+     "nr": false
+    },
+    "seitenzahl": false
+   },
+   "bs": [
+    {
+     "typ": "wortkarten",
+     "woerter": "38 + 19, 38 + 20, 45 + 29, 32 + 14, 27 + 49, 53 + 22, 66 + 18",
+     "proZeile": 2,
+     "artikel": false,
+     "groesse": 3
+    },
+    {
+     "typ": "wortkarten",
+     "woerter": "hilft, hilft nicht so gut",
+     "proZeile": 2,
+     "artikel": false,
+     "groesse": 2
+    },
+    {
+     "typ": "merkplakat",
+     "titel": "Merke",
+     "text": "Fast ein Zehner? Erst den **ganzen Zehner** dazu, dann **das Zuviel wieder weg**.",
+     "beispiel": "38 + 19: 38 + 20 = 58 und 58 − 1 = 57",
+     "hoehe": "inhalt"
+    }
+   ]
+  }
+ ]
+}

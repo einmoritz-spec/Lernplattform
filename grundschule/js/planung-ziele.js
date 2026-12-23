@@ -73,7 +73,7 @@
     else if (stich) { teile.subj = ""; teile.form = "s"; } // Hauptziel als Stichpunkt (Studienseminar)
     const i = t.search(/,?\s+indem\s+(sie|er|es)\s+/i);
     if (i >= 0) { teile.indem = t.slice(i).replace(/^,?\s+indem\s+(sie|er|es)\s+/i, ""); t = t.slice(0, i); }
-    const ns = t.search(/,\s+(warum|wie|dass|was|welche[rsnm]?|wo|weshalb|wieso|ob|wofür|womit|wozu|wann)\s/i);
+    const ns = t.search(/,\s+(warum|wie|dass|was|welche[rsnm]?|woher|wohin|wo|weshalb|wieso|ob|wofür|womit|wozu|wann)\s/i);
     if (ns > 0) { teile.nach = t.slice(ns + 1).trim(); t = t.slice(0, ns); }
     const w = t.split(" ").filter(Boolean);
     if (teile.form === "i") {
@@ -100,7 +100,7 @@
     if (danach) teile.nach = (komma ? ", " : "") + danach + (teile.nach ? ", " + teile.nach : "");
     return teile;
   }
-  const KONJ = /^(warum|wie|dass|was|welche[rsnm]?|wo|weshalb|wieso|ob|wofür|womit|wozu|wann)\b/i;
+  const KONJ = /^(warum|wie|dass|was|welche[rsnm]?|woher|wohin|wo|weshalb|wieso|ob|wofür|womit|wozu|wann)\b/i;
   const nachTeil = n => { n = norm(n); if (!n) return ""; if (/^,/.test(n)) return ", " + n.replace(/^,\s*/, ""); return (KONJ.test(n) || /^z\. ?B\./.test(n) ? ", " : " ") + n; };
   const indemKopf = t => "indem " + (t.form === "s" ? "sie" : PRON(t.subj)) + " ";
   const nachUndIndem = t => nachTeil(t.nach) + (norm(t.indem) ? ", " + indemKopf(t) + norm(t.indem).replace(/[.]$/, "") : "");

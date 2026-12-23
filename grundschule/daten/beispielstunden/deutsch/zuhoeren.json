@@ -1,0 +1,539 @@
+{
+ "thema": "deutsch/zuhoeren",
+ "titel": "Hast du alles gehört? Stichwörter notieren und nachfragen",
+ "kurz": "Die Kinder hören eine Durchsage zum Wandertag, notieren Stichwörter, klären Unklares durch Nachfragen und prüfen beim zweiten Hören.",
+ "klasse": "4",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Bei Unverständnis nachfragen und einen Hörtext mehrmals hören",
+  "grobMeta": {
+   "th": [
+    "methode"
+   ],
+   "kb": "Zuhören",
+   "quelle": {
+    "id": "th26-d-6",
+    "t": "bei (inhaltlichem oder akustischem) Unverständnis nachfragen bzw. Medium mehrmals hören"
+   }
+  },
+  "grobziel2": "Informationen durch gezieltes Nachfragen klären",
+  "grobMeta2": {
+   "th": [
+    "sach"
+   ],
+   "kb": "Sprechen",
+   "quelle": {
+    "id": "th10-d-2",
+    "t": "gezielt nachfragen"
+   }
+  },
+  "kinderziel": "Heute finden wir heraus, wie du beim Zuhören nichts Wichtiges vergisst.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "vor dem Hören mit dem Hörzettel",
+     "mass": "passend zum Anlass",
+     "inhalt": "Fragen, auf die die Durchsage antworten soll,",
+     "op": "formulieren"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "kb": "Zuhören",
+    "diff": {
+     "an": true,
+     "basis": "mit den vorgegebenen Fragen auf dem Ankreuzzettel",
+     "erw": "mit einer zusätzlichen Frage, die auf dem Zettel noch fehlt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "während des Hörens auf dem Hörzettel",
+     "mass": "knapp und richtig",
+     "inhalt": "die wichtigen Angaben der Durchsage",
+     "op": "notieren"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "kb": "Zuhören",
+    "diff": {
+     "an": true,
+     "basis": "durch Ankreuzen und ein bis zwei Stichwörter",
+     "erw": "in Stichwörtern zu allen Fragen"
+    },
+    "quelle": {
+     "id": "th26-d-6",
+     "t": "Schlüsselwörter erkennen und Sinnzusammenhänge erschließen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "bei einer unklaren oder verpassten Angabe",
+     "mass": "gezielt",
+     "inhalt": "eine Nachfrage",
+     "op": "stellen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Ich habe nicht verstanden, …“",
+     "erw": "mit einer Frage, die genau nennt, welche Angabe fehlt"
+    },
+    "quelle": {
+     "id": "th10-d-2",
+     "t": "gezielt nachfragen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Beispiel des eigenen Hörzettels",
+     "mass": "begründet",
+     "inhalt": "",
+     "op": "beurteilen",
+     "nach": "welche Hörstrategie beim Behalten geholfen hat"
+    },
+    "th": [
+     "selbst"
+    ],
+    "ab": "III",
+    "kb": "Zuhören",
+    "diff": {
+     "an": true,
+     "basis": "mit zwei Auswahlmöglichkeiten: Stichwörter oder zweites Hören",
+     "erw": "mit einem Vorsatz für das nächste Zuhören und seinem Grund"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Vorlesen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Liest ohne Vorankündigung schnell vor: „Morgen ist Sportfest. Kommt in Sportsachen. Wir starten um halb neun auf dem Sportplatz. Bringt Sonnencreme und Wasser mit. Die Urkunden gibt es am Freitag.“\nFragt: „Wo starten wir? Was bringt ihr mit? Wann gibt es die Urkunden?“\nFragt: „Was hätte dir beim Zuhören geholfen?“",
+    "kinder": "Hören zu und beantworten die Fragen, merken, dass Angaben fehlen.\nNennen Ideen, zum Beispiel „Vorher wissen, worauf ich achten muss.“, „Mitschreiben.“ oder „Nochmal hören.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "kurze Durchsage zum Sportfest (Text im Verlauf)"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel für die Ideen"
+     }
+    ],
+    "kommentar": "Das Erlebnis, etwas verpasst zu haben, begründet die Strategien. Die Ideen der Kinder werden in den folgenden Phasen ausprobiert.",
+    "kommentarAp": "Es geht nicht darum, wer alles wusste. Auch Kinder mit wenig Deutsch erleben, dass alle etwas verpassen."
+   },
+   {
+    "phase": "Erarbeitung",
+    "min": 8,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Tafelbild entwickeln",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Kündigt an: „Gleich kommt eine Durchsage zum Wandertag. Was möchtest du dann wissen?“\nSammelt Fragen und teilt den Hörzettel aus, Basis mit Ankreuzen, sonst Stichwörter.\nZeigt an dem Satz „Der Fotograf kommt um 10 Uhr in die Aula“, was ein Stichwort ist: „10 Uhr, Aula“.",
+    "kinder": "Sammeln zuerst zu zweit Fragen wie „Wann treffen wir uns?“ und „Was packe ich ein?“\nLesen die Fragen auf dem Zettel und markieren ihre.\nProbieren an einem zweiten Beispielsatz ein Stichwort aus: „Bringt morgen eure Turnschuhe mit“ wird zu „Turnschuhe“.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel mit dem Beispiel für ein Stichwort"
+     }
+    ],
+    "kommentar": "Eine Hörerwartung richtet die Aufmerksamkeit aus. Stichwörter statt Sätze halten das Schreiben so kurz, dass das Ohr frei bleibt.",
+    "kommentarAp": "Die Wahl zwischen zwei Zetteln geschieht ohne Vergleich: Beide lösen denselben Auftrag."
+   },
+   {
+    "phase": "Hörphase",
+    "min": 14,
+    "soz": [
+     "ea",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Vorlesen",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Sichert die Ruhe mit der Lautstärke-Ampel und einem Zeichen, sieht die Kinder an und liest dann langsam:\n„Liebe Klasse 4, am Donnerstag wandern wir zum Waldteich. Wir treffen uns um 8 Uhr am Schultor, nicht im Klassenraum. Zieht feste Schuhe an. Packt eine Trinkflasche, ein Frühstück und eine Regenjacke ein. Ein Sitzkissen braucht ihr nicht, am Teich stehen Bänke. Bringt auch etwas zum Beobachten mit. Um halb eins sind wir zurück. Wer abgeholt wird, gibt bis Dienstag einen Zettel der Eltern ab.“\nSagt: „Ergänzt eure Zettel. Was ist unklar? Schreibt eine Nachfrage.“\nBeantwortet die Nachfragen kurz und nur auf die gestellte Frage, etwa: „Zum Beobachten: eine Lupe oder ein Fernglas, wenn ihr eins habt.“\nLiest die Durchsage ein zweites Mal vor.",
+    "kinder": "Hören beim ersten Mal und schreiben Stichwörter.\nFormulieren eine Nachfrage, zum Beispiel „Was meinst du mit etwas zum Beobachten?“ oder „Ich habe die Uhrzeit für die Rückkehr verpasst. Wann sind wir zurück?“\nHören beim zweiten Mal und ergänzen oder verbessern in einer anderen Farbe.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "werkz",
+      "ref": "laut",
+      "name": "Lautstärke-Ampel"
+     },
+     {
+      "typ": "frei",
+      "name": "Text der Durchsage für die Lehrkraft"
+     }
+    ],
+    "kommentar": "Die Angabe „etwas zum Beobachten“ ist absichtlich ungenau und gibt einen echten Anlass zum Nachfragen. Das zweite Hören zeigt, wie viel sich durch Stichwörter und Nachfragen verbessert.",
+    "kommentarAp": "Ruhe und sichtbares Mundbild helfen allen, besonders Kindern mit Schwierigkeiten beim Verstehen [[sks 42]]. Niemand muss laut vorlesen, was fehlt.",
+    "auftrag": [
+     "14 Minuten",
+     "Höre die Durchsage, schreibe Stichwörter und eine Nachfrage.",
+     "Allein, die Nachfragen dann für alle",
+     "Fragen auf dem Zettel, Satzanfang „Ich habe nicht verstanden, …“",
+     "Fertig, wenn alle Fragen beantwortet sind und eine Nachfrage dasteht.",
+     "Zweites Hören: mit anderer Farbe prüfen",
+     "Hörzettel zum Wandertag"
+    ]
+   },
+   {
+    "phase": "Sicherung",
+    "min": 8,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Partnerkontrolle",
+     "Selbstkontrolle"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Lässt die Zettel zu zweit vergleichen: „Wo steht bei euch etwas Verschiedenes?“\nBietet die Hörstation mit QR-Code für strittige Angaben an.\nKlärt gemeinsam die Antworten: Donnerstag, 8 Uhr, Schultor, feste Schuhe, Trinkflasche, Frühstück, Regenjacke, kein Sitzkissen, Lupe oder Fernglas, halb eins, Zettel bis Dienstag.",
+    "kinder": "Vergleichen und begründen, zum Beispiel „Die Durchsage sagt, am Teich stehen Bänke. Also brauchen wir kein Sitzkissen.“\nScannen bei Streit den Code und hören die Stelle noch einmal.\nSchnelle schreiben eine eigene Durchsage und lesen sie dem Partnerkind vor.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b3"
+     },
+     {
+      "typ": "frei",
+      "name": "ein Tablet je Gruppe zum Scannen"
+     }
+    ],
+    "kommentar": "Unterschiede auf zwei Zetteln zeigen genau, wo nachgehört werden muss. Die Höraufgabe selbst zu stellen verlangt, an die Zuhörenden zu denken.",
+    "kommentarAp": "Das Vergleichen zu zweit geschieht geschützt. Wer sich verhört hat, kann selbst nachhören.",
+    "auftrag": [
+     "8 Minuten",
+     "Vergleicht eure Zettel und hört bei Streit noch einmal nach.",
+     "Zu zweit",
+     "QR-Code an der Hörstation",
+     "Fertig, wenn beide Zettel gleich und richtig sind.",
+     "Vergleich mit dem Tafelbild",
+     "Hörzettel prüfen, Zusatzaufgabe an der Hörstation"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Exit-Ticket"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Fragt: „Was hat dir heute beim Behalten geholfen?“ Ordnet die Antworten an drei Stellen: vorher Fragen überlegen, Stichwörter, nachfragen und noch einmal hören.\nGibt das Ticket: „Diese Strategie nehme ich mit, weil …“",
+    "kinder": "Nennen Erfahrungen, zum Beispiel „Ich wusste schon, was ich suchen muss.“\nSchreiben eine Strategie und einen Grund auf.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Zettel als Exit-Ticket"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel mit den drei Strategien"
+     }
+    ],
+    "kommentar": "Wer benennen kann, was geholfen hat, kann die Strategie in anderen Fächern wieder nutzen.",
+    "kommentarAp": "Jede Antwort zählt. Das Ticket ist auch für stille Kinder ein sicherer Weg, ihre Erfahrung zu zeigen."
+   }
+  ],
+  "material": "Für jedes Kind: Hörzettel (Ankreuzen oder Stichwörter), zwei Stifte in verschiedenen Farben, ein kleiner Zettel als Exit-Ticket\nFür die Hörstation: Blatt „Hörstation“ mit QR-Code, ein Tablet je Gruppe, Kopfhörer wenn vorhanden\nFür die Lehrkraft: Texte der beiden Durchsagen, Tafel mit Stichwort-Beispiel, Lautstärke-Ampel\nVorher: QR-Code auf dem Tablet ausprobieren.",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine Strategie vor, während und nach dem Hören: mit Fragen hören, Stichwörter notieren, nachfragen und wiederholt hören.\n– Zuhören im Gespräch (Gesprächsregeln, Anknüpfen) ist Thema der Stunde zu den Gesprächsregeln.\n\nDifferenzierung\n– Basis: Ankreuzzettel mit vorgegebenen Antworten, Satzanfang zum Nachfragen, Hörstation zum wiederholten Hören.\n– Erweitert: Stichwortzettel, eigene zusätzliche Hörfrage, eigene Durchsage schreiben und vorlesen.\n– Sprache: Trinkflasche, Regenjacke, Sitzkissen und Treffpunkt vorher an einem Gegenstand oder Bild klären.\n– Kinder mit Hörschwierigkeiten sitzen nah bei der Lehrkraft, weg von Störquellen.\n\nWenn die Zeit knapp wird\n– Die eigene Durchsage entfällt, die Reflexion wird zum Blitzlicht.",
+  "sachanalyse": "Hören und Verstehen\n– Auditive Wahrnehmung heißt, Gehörtes zu erfassen, zu ordnen, zu deuten, zu verarbeiten und wiederzugeben [[sks 57]]\n– Sie verlangt viel Aufmerksamkeit, besser sind kurze, häufige Übungen mit Wechsel von Reiz und Ruhe [[sks 58]]\n– Manche Kinder kommen mit Informationsbruchstücken aus und antworten auf Fragen einfach mit ja [[sks 50]]\nStrategien\n– Gefördert werden das Einhalten des Sprecherwechsels, das Aushalten von Pausen und Nachfragen, wenn etwas nicht verstanden wurde [[sks 38]]\n– Für Klasse 1 und 2 nennt die Handreichung als Kompetenz verstehend zuhören, etwa gezielt nachfragen [[sks 14]]\n– Arbeitsaufträge lassen sich absichern, indem einzelne Arbeitsschritte erfragt werden [[sks 69]]\nHörumgebung\n– In schlechter Hörumgebung kostet Verstehen viel Konzentration und ermüdet schneller [[sks 42]]\n– Wichtige Angaben werden erst gegeben, wenn es ruhig ist [[sks 42]]\n– Bei AVWS ist das Verstehen bei Störgeräuschen erschwert, obwohl das Ohr gesund ist [[sks 83]]\n– Wichtige Stichworte werden zusätzlich aufgeschrieben, das Mundbild der Lehrkraft bleibt sichtbar [[sks 84]]",
+  "lernvoraussetzungen": "Die Kinder kennen Durchsagen und Arbeitsaufträge aus dem Alltag und können kurze Notizen schreiben. Gezieltes Hören mit einer Frage im Kopf wird noch nicht sicher genutzt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "einzelne Wörter schnell und lesbar schreiben",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "eine Frage in einem Satz stellen",
+     "kb": "sach",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "still zuhören, während jemand spricht",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "über das eigene Lernen nachdenken",
+     "kb": "selbst",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Wer genau hinhört, behält alles auch ohne Notizen."
+    },
+    {
+     "t": "Nachfragen zeigt, dass man nicht aufgepasst hat."
+    },
+    {
+     "t": "Manche geben sich mit Bruchstücken zufrieden und fragen nicht nach.",
+     "b": [
+      "sks",
+      "50"
+     ]
+    }
+   ],
+   "kons": [
+    {
+     "t": "Ankreuzzettel für Kinder, denen gleichzeitiges Hören und Schreiben schwerfällt",
+     "art": "diff"
+    },
+    {
+     "t": "Eigene Durchsage als Zusatzauftrag für Sichere",
+     "art": "diff"
+    },
+    {
+     "t": "Wichtige Wörter vorab klären",
+     "art": "sprache"
+    },
+    {
+     "t": "Ruhe sichern, Sitzplätze prüfen und Tablet testen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können vor dem Hören mit dem Hörzettel passend zum Anlass Fragen, auf die die Durchsage antworten soll, formulieren.",
+   "Die Schülerinnen und Schüler können während des Hörens auf dem Hörzettel knapp und richtig die wichtigen Angaben der Durchsage notieren.",
+   "Die Schülerinnen und Schüler können bei einer unklaren oder verpassten Angabe gezielt eine Nachfrage stellen.",
+   "Die Schülerinnen und Schüler können am Beispiel des eigenen Hörzettels begründet beurteilen, welche Hörstrategie beim Behalten geholfen hat."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Hörzettel A (Ankreuzen)",
+   "s": {
+    "titel": "Hörzettel A: Wandertag",
+    "groesse": 13,
+    "lin": "3"
+   },
+   "bs": [
+    {
+     "typ": "auswahl",
+     "anw": "Höre genau. Kreuze an, was in der Durchsage gesagt wird.",
+     "nebeneinander": true,
+     "text": "An welchem Tag ist der Wandertag?\n- Montag\n+ Donnerstag\n- Freitag\nWo trefft ihr euch?\n+ am Schultor\n- im Klassenraum\n- am Teich\nUm wie viel Uhr?\n+ um 8 Uhr\n- um 9 Uhr\n- um halb eins\nWas braucht ihr nicht?\n- Regenjacke\n+ Sitzkissen\n- Trinkflasche\nWann seid ihr zurück?\n- um 8 Uhr\n+ um halb eins\n- um halb zwei\nBis wann muss der Zettel da sein?\n+ bis Dienstag\n- bis Donnerstag\n- bis Freitag"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Was sollst du einpacken? Schreibe Stichwörter.",
+     "niveau": 1,
+     "z": 2,
+     "loesung": "Trinkflasche, Frühstück, Regenjacke, etwas zum Beobachten (Lupe oder Fernglas)"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Meine Nachfrage: „Ich habe nicht verstanden, …“",
+     "niveau": 2,
+     "z": 2,
+     "loesung": "Zum Beispiel: Ich habe nicht verstanden, was wir zum Beobachten mitbringen sollen."
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Hörzettel B (Stichwörter)",
+   "s": {
+    "titel": "Hörzettel B: Wandertag",
+    "groesse": 13,
+    "lin": "3"
+   },
+   "bs": [
+    {
+     "typ": "text",
+     "text": "Höre die Durchsage. Schreibe nur Stichwörter."
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Frage",
+       "Mein Stichwort"
+      ],
+      [
+       "Welcher Tag?",
+       ""
+      ],
+      [
+       "Wo treffen?",
+       ""
+      ],
+      [
+       "Wann treffen?",
+       ""
+      ],
+      [
+       "Was anziehen?",
+       ""
+      ],
+      [
+       "Was einpacken?",
+       ""
+      ],
+      [
+       "Was brauche ich nicht?",
+       ""
+      ],
+      [
+       "Wann zurück?",
+       ""
+      ],
+      [
+       "Bis wann der Zettel?",
+       ""
+      ],
+      [
+       "Meine eigene Frage:",
+       ""
+      ]
+     ],
+     "zl": 10,
+     "sp": 2,
+     "kopf": true,
+     "zh": 12,
+     "breiten": "gleich"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Welche Angabe ist ungenau? Schreibe deine Nachfrage auf.",
+     "niveau": 2,
+     "z": 2,
+     "loesung": "„Etwas zum Beobachten“ ist ungenau. Zum Beispiel: Was sollen wir zum Beobachten mitbringen? Antwort: eine Lupe oder ein Fernglas, wenn ihr eins habt."
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Warum braucht ihr kein Sitzkissen? Schreibe den Grund auf.",
+     "niveau": 3,
+     "z": 2,
+     "loesung": "Am Teich stehen Bänke."
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "name": "Hörstation",
+   "s": {
+    "titel": "Hörstation: Noch einmal hören",
+    "groesse": 14,
+    "lin": "3"
+   },
+   "bs": [
+    {
+     "typ": "text",
+     "text": "Scanne den Code. Dann hörst du die Durchsage noch einmal. Prüfe deinen Hörzettel mit einer anderen Farbe."
+    },
+    {
+     "typ": "qr",
+     "ziel": "vorlesen",
+     "text": "Liebe Klasse 4, am Donnerstag wandern wir zum Waldteich. Wir treffen uns um 8 Uhr am Schultor, nicht im Klassenraum. Zieht feste Schuhe an. Packt eine Trinkflasche, ein Frühstück und eine Regenjacke ein. Ein Sitzkissen braucht ihr nicht, am Teich stehen Bänke. Bringt auch etwas zum Beobachten mit. Um halb eins sind wir zurück. Wer abgeholt wird, gibt bis Dienstag einen Zettel der Eltern ab.",
+     "groesse": 55,
+     "align": "mitte",
+     "unter": "Durchsage zum Wandertag"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Schreibe eine eigene Durchsage mit vier Angaben: Was? Wann? Wo? Was mitbringen?",
+     "niveau": 2,
+     "z": 4,
+     "loesung": "Zum Beispiel: Am Freitag ist Lesenacht. Kommt um 18 Uhr in die Turnhalle. Bringt einen Schlafsack und ein Buch mit."
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Lies deine Durchsage vor. Dein Partnerkind notiert Stichwörter. Vergleicht: Was hat gefehlt?",
+     "niveau": 3,
+     "z": 3,
+     "loesung": "Zum Beispiel: Die Uhrzeit hat gefehlt, weil ich sie zu schnell gesagt habe."
+    }
+   ]
+  }
+ ]
+}

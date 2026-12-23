@@ -1,0 +1,455 @@
+{
+ "thema": "mathe/umfang-flaeche",
+ "titel": "Gleicher Zaun, gleich viel Platz? Zwölf Stäbchen, drei Gehege",
+ "kurz": "Die Kinder legen aus zwölf Zahnstochern rechteckige Gehege und entdecken: Der Rand ist immer gleich lang, der Platz darin aber nicht.",
+ "klasse": "4",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Beziehungen zwischen Flächeninhalt und Umfang beschreiben",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Raum und Form",
+   "quelle": {
+    "id": "th26-m-17",
+    "t": "Beziehungen zwischen Flächeninhalt und Umfang beschreiben"
+   }
+  },
+  "amk": [
+   "Mathematisch argumentieren",
+   "Mathematisch darstellen"
+  ],
+  "kinderziel": "Heute finden wir heraus, ob ein gleich langer Zaun immer gleich viel Platz bietet.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "durch das Legen mit zwölf Zahnstochern",
+     "mass": "vollständig",
+     "inhalt": "die verschiedenen rechteckigen Gehege",
+     "op": "finden"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "pk": [
+     "Probleme mathematisch lösen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit vorgegebener erster Seite von einem Stäbchen",
+     "erw": "mit zusätzlichen Figuren mit Ecken nach innen, die auch zwölf Stäbchen Rand haben"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an den gelegten Gehegen",
+     "mass": "richtig",
+     "inhalt": "den Umfang in Stäbchenlängen und den Flächeninhalt in Kästchen",
+     "op": "bestimmen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "durch Abzählen der Stäbchen und Legen kleiner Quadrate in das Gehege",
+     "erw": "durch Malnehmen der Kästchen in einer Reihe mit der Anzahl der Reihen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Vergleich der Gehege",
+     "mass": "mit den Wörtern Umfang und Flächeninhalt",
+     "inhalt": "den Unterschied",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Der Umfang ist gleich, aber …“",
+     "erw": "mit einer Vorhersage, welches Gehege mit 16 Stäbchen den meisten Platz hat"
+    },
+    "quelle": {
+     "id": "th26-m-17",
+     "t": "Beziehungen zwischen Flächeninhalt und Umfang beschreiben"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an zwei Gehegen mit gleichem Umfang",
+     "mass": "nachvollziehbar",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum gleicher Umfang nicht gleich viel Platz bedeutet"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "indem er in beide Gehege Quadrate legt und zählt",
+     "erw": "mit einem eigenen Gegenbeispiel zu der Behauptung „gleicher Flächeninhalt heißt gleicher Umfang“"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Erzählen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Erzählt: „Bauer Kuno hat genau zwölf gleich lange Zaunstücke. Daraus baut er ein rechteckiges Gehege für seine Hühner.“ Legt zwölf lange Stäbe auf den Boden.\nFragt: „Ist es egal, wie er das Gehege baut? Haben die Hühner immer gleich viel Platz?“\nLässt abstimmen und schreibt die Vermutungen an.\nStellt die Forscherfrage auf: Gleicher Zaun, gleich viel Platz?",
+    "kinder": "Überlegen mit, wie ein Gehege aussehen kann.\nVermuten, zum Beispiel: „Es sind immer zwölf, also ist der Platz gleich.“\nBegründen ihre Vermutung in einem Satz.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "zwölf lange Holzstäbe oder Seilstücke für den Sitzkreis"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel mit den Vermutungen"
+     }
+    ],
+    "kommentar": "Die Geschichte macht Umfang und Flächeninhalt als Zaun und Platz anschaulich. Die Vermutung „gleicher Zaun, gleicher Platz“ ist verbreitet [[brgg]] und wird bewusst festgehalten, damit die Kinder sie selbst prüfen."
+   },
+   {
+    "phase": "Bearbeitungsphase",
+    "min": 17,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Erkunden",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Zeigt, dass ein Stäbchen eine Kästchenlänge im Karofeld ist und ein Gehege in Kästchen gezeichnet wird.\nGeht herum und fragt: „Wie lang ist der Zaun? Wie viele Quadrate passen hinein?“\nBietet Paaren, die nur ein Gehege finden, an, eine Seite fest mit einem Stäbchen zu legen.\nGibt schnellen Paaren den Auftrag, auch Figuren mit Ecken nach innen zu legen.",
+    "kinder": "Legen mit zwölf Zahnstochern Rechtecke und zeichnen jedes ins Karofeld.\nZählen den Rand in Stäbchenlängen und die Kästchen darin.\nTragen die Werte in die Tabelle ein und merken: Der Rand ist immer 12.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar: zwölf Zahnstocher, Karopapier, kleine Pappquadrate zum Hineinlegen"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Das Legen mit Stäbchen macht den Umfang zum Rand, den man nachlegen kann [[lisumpl4 13]]. Die Tabelle trennt die beiden Größen durch die Einheiten Stäbchen und Kästchen.",
+    "auftrag": [
+     "15 Minuten",
+     "Legt alle Rechtecke mit zwölf Stäbchen und tragt sie in die Tabelle ein.",
+     "Mit dem Nachbarkind, eines legt, eines zeichnet",
+     "Karofeld, Tabelle mit Spaltenüberschriften",
+     "Fertig, wenn drei verschiedene Gehege in der Tabelle stehen.",
+     "Zählt beide nach: Ist der Zaun wirklich immer 12?",
+     "Blatt „Zwölf Stäbchen“"
+    ]
+   },
+   {
+    "phase": "Präsentationsphase",
+    "min": 12,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Lässt drei Paare je ein Gehege an die Tafel kleben und nach dem Platz ordnen.\nFragt: „Was ist bei allen gleich, was ist verschieden?“\nSchreibt in zwei Spalten mit Einheiten: Umfang in Stäbchen, Flächeninhalt in Kästchen.\nSpannt eine Schnur um ein Gehege, legt sie gerade und sagt: „Das ist der Umfang.“ Fragt: „Und was ist der Flächeninhalt?“",
+    "kinder": "Ordnen die Gehege: 5 und 1 ergibt 5 Kästchen, 4 und 2 ergibt 8, 3 und 3 ergibt 9.\nBeschreiben: „Der Umfang ist immer 12 Stäbchen, aber der Platz ist verschieden.“\nErklären, dass beim Quadrat am meisten Kästchen hineinpassen.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Schnur"
+     },
+     {
+      "typ": "frei",
+      "name": "drei große Gehege aus Papier mit Kästchengitter"
+     },
+     {
+      "typ": "thema",
+      "ref": "mathe/umfang-flaeche?abschnitt=ideen",
+      "name": "Ideen zum Faden und Gehege (Thema Umfang und Flächeninhalt)"
+     }
+    ],
+    "kommentar": "Das Ordnen nach dem Platz zeigt den Unterschied der Größen. Die Einheiten an jeder Zahl beugen dem Verwechseln vor, das bloße Zahlen begünstigen [[brgg]]."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "ea",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Lässt die Aussagen auf dem zweiten Blatt ankreuzen und liest sie vor.\nKehrt zur Vermutung an der Tafel zurück: „Stimmt sie noch?“\nLässt mit dem Daumen zeigen: „Ich kann Umfang und Flächeninhalt unterscheiden.“",
+    "kinder": "Kreuzen richtig oder falsch an, schnelle Kinder lösen die Sternaufgaben.\nVerändern die Vermutung vom Anfang: „Gleicher Zaun, aber nicht gleich viel Platz.“\nSchätzen sich mit dem Daumen ein.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     }
+    ],
+    "kommentar": "Die Aussagen prüfen das Verständnis bei jedem Kind, und die Vermutung vom Anfang zeigt den Lernzuwachs.",
+    "auftrag": [
+     "6 Minuten",
+     "Kreuze an und löse, wenn Zeit ist, eine Sternaufgabe.",
+     "Allein",
+     "Tafelbild mit beiden Größen",
+     "Fertig, wenn alle Aussagen angekreuzt sind.",
+     "Vergleiche mit dem Nachbarkind.",
+     "Blatt „Umfang oder Flächeninhalt?“"
+    ]
+   }
+  ],
+  "material": "Für jedes Paar: zwölf Zahnstocher (16 für die Sternaufgabe), einige kleine Pappquadrate mit der Seitenlänge eines Zahnstochers, Karopapier\nFür die Lehrkraft: zwölf lange Stäbe oder Seilstücke für den Sitzkreis, Schnur, drei große Gehege aus Papier mit Gitter\nArbeitsblätter: „Zwölf Stäbchen“ und „Umfang oder Flächeninhalt?“",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Gleicher Umfang kann verschiedenen Flächeninhalt haben.\n– Gerechnet wird noch nicht mit Formeln, die Kinder zählen und legen. Jede Zahl bekommt ihre Einheit.\n\nDifferenzierung\n– Basis: erste Seite vorgeben, Quadrate zum Hineinlegen, Satzanfang.\n– Erweitert: Figuren mit Ecken nach innen, 16 Stäbchen, Gegenbeispiel zum gleichen Flächeninhalt.\n– Sprache: Umfang = Rand, Flächeninhalt = Platz, beides mit Bild an der Tafel.\n\nWenn die Zeit knapp wird\n– Die Sternaufgaben entfallen, die Reflexion beschränkt sich auf zwei Aussagen und die Daumenprobe.\n\nSicherheit\n– Zahnstocher sind spitz: nur am Tisch benutzen, nicht in den Mund nehmen, nach der Stunde in der Dose sammeln.",
+  "sachanalyse": "Zwei verschiedene Größen\n– Fläche und Randlinie sind geometrische Objekte, Flächeninhalt und Umfang sind Größen unterschiedlicher Art [[brgg]]\n– Der Umfang ist eine Länge und beschreibt, wie lang der Rand einer Figur ist, der Flächeninhalt gibt an, wie groß die Fläche ist [[lisumgm 8]]\n– Umfangsgleiche Flächen können unterschiedlich groß sein [[brgg]]\n\nMessen und Legen\n– Flächeninhalte lassen sich mit Einheitsquadraten durch Auszählen, strukturiertes Zählen oder Zerlegen bestimmen [[lisarf]]\n– Bei Figuren aus Zahnstochern ist ein Stäbchen die Einheit [[lisumpl4 13]]\n– Ein Faden, um einen Gegenstand gespannt und gerade hingelegt, liefert den Umfang [[lisumpl4 13]]\n– Wird zu früh nur gerechnet, fehlt eine Grundvorstellung vom Flächeninhalt [[lisumgm 9]]\n\nTypische Fehler\n– Umfang und Flächeninhalt werden gleichgesetzt, wenn beide als bloße Zahl notiert werden [[brgg]]\n– Manche nehmen an, Flächen mit gleichem Umfang seien gleich groß [[brgg]]\n– Die Größe wird nach der Form beurteilt, etwa wenn eine schmale Fläche als nicht groß gilt [[mskfl 23]]\n– Flächen werden in Längeneinheiten wie m oder cm angegeben [[mskfl 23]]",
+  "lernvoraussetzungen": "Die Kinder kennen Rechteck und Quadrat mit ihren Seiten, können in Kästchen zählen und auf Kästchenpapier zeichnen. Die Begriffe Umfang und Flächeninhalt wurden vielleicht schon gehört, ihr Unterschied ist noch unsicher.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Rechteck und Quadrat mit ihren Seiten benennen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "Kästchen auf Kästchenpapier sicher zählen",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "zu zweit abwechselnd legen und zeichnen",
+     "kb": "selbst",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "eine Vermutung äußern und später ändern",
+     "kb": "methode",
+     "tz": [
+      3,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Manche Kinder vermuten, dass Figuren mit gleichem Umfang gleich viel Platz haben.",
+     "b": [
+      "brgg"
+     ]
+    },
+    {
+     "t": "Manche Kinder halten eine lange, schmale Fläche für klein oder groß nur nach der Form.",
+     "b": [
+      "mskfl",
+      "23"
+     ]
+    },
+    {
+     "t": "Manche Kinder geben den Flächeninhalt in Stäbchen an."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Feste erste Seite und Quadrate zum Hineinlegen für unsichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Sternaufgaben mit 16 Stäbchen für schnelle Paare",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter Umfang und Flächeninhalt mit Bild an die Tafel",
+     "art": "sprache"
+    },
+    {
+     "t": "Zahnstocher je Paar abgezählt in Dosen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann durch das Legen mit zwölf Zahnstochern vollständig die verschiedenen rechteckigen Gehege finden.",
+   "Der Schüler kann an den gelegten Gehegen richtig den Umfang in Stäbchenlängen und den Flächeninhalt in Kästchen bestimmen.",
+   "Der Schüler kann beim Vergleich der Gehege mit den Wörtern Umfang und Flächeninhalt den Unterschied beschreiben.",
+   "Der Schüler kann an zwei Gehegen mit gleichem Umfang nachvollziehbar begründen, warum gleicher Umfang nicht gleich viel Platz bedeutet."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Zwölf Stäbchen, drei Gehege",
+   "s": {
+    "titel": "Zwölf Stäbchen, drei Gehege",
+    "groesse": 13,
+    "lin": "k5"
+   },
+   "bs": [
+    {
+     "typ": "punktfeld",
+     "anw": "Lege Rechtecke mit 12 Stäbchen und zeichne sie. Ein Stäbchen ist eine Kästchenlänge.",
+     "art": "karo",
+     "achse": "keine",
+     "breite": 18,
+     "hoehe": 10,
+     "k": "10"
+    },
+    {
+     "typ": "text",
+     "text": "Trage jedes Gehege ein."
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Gehege",
+       "Seiten",
+       "Umfang",
+       "Flächeninhalt"
+      ],
+      [
+       "A",
+       "[5 und 1]",
+       "[12 Stäbchen]",
+       "[5 Kästchen]"
+      ],
+      [
+       "B",
+       "[4 und 2]",
+       "[12 Stäbchen]",
+       "[8 Kästchen]"
+      ],
+      [
+       "C",
+       "[3 und 3]",
+       "[12 Stäbchen]",
+       "[9 Kästchen]"
+      ]
+     ],
+     "zl": 4,
+     "sp": 4,
+     "kopf": true,
+     "zh": 12,
+     "align": "mitte"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Was ist bei allen gleich? Was ist verschieden?",
+     "z": 3,
+     "loesung": "Der Umfang ist immer 12 Stäbchen. Der Flächeninhalt ist verschieden: 5, 8 und 9 Kästchen."
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Umfang oder Flächeninhalt?",
+   "s": {
+    "titel": "Umfang oder Flächeninhalt?",
+    "groesse": 13,
+    "lin": "k5"
+   },
+   "bs": [
+    {
+     "typ": "richtigfalsch",
+     "anw": "Kreuze an: richtig oder falsch?",
+     "niveau": 1,
+     "text": "Der Umfang beschreibt, wie lang der Rand ist. = r\nDer Flächeninhalt wird in Stäbchenlängen angegeben. = f\nFiguren mit gleichem Umfang sind immer gleich groß. = f\nDer Flächeninhalt sagt, wie viel Platz eine Fläche hat. = r"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Zeichne zwei Rechtecke mit je 12 Kästchen Flächeninhalt. Wie lang ist jeweils der Umfang?",
+     "niveau": 2,
+     "z": 1,
+     "loesung": "Zum Beispiel 6 und 2: Umfang 16. 4 und 3: Umfang 14. 12 und 1: Umfang 26."
+    },
+    {
+     "typ": "punktfeld",
+     "anw": "Hier ist Platz für deine Rechtecke.",
+     "niveau": 2,
+     "art": "karo",
+     "achse": "keine",
+     "breite": 30,
+     "hoehe": 10,
+     "k": "5"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Du hast 16 Stäbchen. Welches Rechteck bietet am meisten Platz? Probiere und begründe.",
+     "niveau": 3,
+     "z": 5,
+     "loesung": "Das Quadrat mit 4 und 4: 16 Kästchen. 7 und 1 hat nur 7, 6 und 2 hat 12, 5 und 3 hat 15 Kästchen."
+    }
+   ]
+  }
+ ]
+}

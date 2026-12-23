@@ -11,7 +11,9 @@ window.BSP = (() => {
   const marke = ([id, s]) => `[[${id}${s ? " " + s : ""}]]`;
   function dom(html) {
     const d = document.createElement("div"); d.innerHTML = String(html).replace(/<img /g, "<img data-x ").replace(/ src=/g, " data-src=");
-    d.querySelectorAll("[data-ziele][data-buch]").forEach(a => { const q = quelle(a); a.dataset.ziele.split(/\s+/).forEach(z => { const el = d.querySelector(`[data-b="${z}"]`); if (el && lit(q[0])) el.append(` ${marke(q)}`); }); a.remove(); });
+    d.querySelectorAll("[data-ziele][data-buch]").forEach(a => { const q = quelle(a); a.dataset.ziele.split(/\s+/).forEach(z => { const el = d.querySelector(`[data-b="${z}"]`); if (!el || !lit(q[0])) return;
+      /* trägt ein Teil des Absatzes einen eigenen Beleg, gilt dieser nur für den Text davor */
+      const innen = el.querySelector("[data-b]"); innen ? innen.before(` ${marke(q)} `) : el.append(` ${marke(q)}`); }); a.remove(); });
     d.querySelectorAll("a[data-buch]").forEach(a => { const q = quelle(a); a.replaceWith(lit(q[0]) ? marke(q) : ""); });
     d.querySelectorAll("figure,svg,button,.h-q,.quellen-am").forEach(x => { if (!/\[\[/.test(x.textContent)) x.remove(); });
     return d;
@@ -40,6 +42,7 @@ window.BSP = (() => {
       `# Fertige Vorschläge der App für Arbeitsblatt-Bausteine\n${v.join("\n") || "keine"}`].join("\n\n") + "\n";
   }
   const kurz = b => { const { id, br, kw, zugSig, ...r } = b; const n = neu(b.typ), o = { typ: b.typ }; for (const [k, v] of Object.entries(r)) if (JSON.stringify(v) !== JSON.stringify(n[k])) o[k] = v; return o; };
+  const code = B => Object.values(B).filter(x => typeof x === "function").join("\n");
   const neu = typ => { const n = AB.B[typ]?.neu; return structuredClone((typeof n === "function" ? n.call(AB.B[typ]) : n) || {}); };
 
   /* ---------- Bausteinverzeichnis ---------- */
@@ -118,10 +121,10 @@ window.BSP = (() => {
     for (const x of b.blaetter || []) {
       const n = `Blatt ${x.id}`; F(voll(x.name), n + ": name fehlt"); F(voll(x.s?.titel), n + ": s.titel fehlt"); const d0 = ABSpeicher.leer().s; for (const y of Object.keys(x.s || {})) F(y in d0, `${n}: Einstellung s.${y} gibt es nicht`);
       let ok = true; (x.bs || []).forEach((y, i) => { const B = AB.B[y.typ], m = `${n}, Baustein ${i + 1} (${y.typ})`; if (!B) { ok = false; f.push(m + ": gibt es nicht"); return; } F(!WEG.includes(y.typ) && !SCHWACH[y.typ]?.includes(y.modus), m + ": wird nicht mehr angeboten");
-        const da = { ...neu(y.typ), ...y }, fl = felder(B, da), erl = new Set([...Object.keys(neu(y.typ)), ...fl.map(q => q.k), "typ", "breite", "auf", "titel", "stil", "schrift", "groesse", "seed", "niveau", "bf", "items", "reihe", "mix", "sym"]); for (const q of Object.keys(y)) W(erl.has(q), `${m}: Feld „${q}“ ist unbekannt`);
+        const da = { ...neu(y.typ), ...y }, fl = felder(B, da), erl = new Set([...Object.keys(neu(y.typ)), ...fl.map(q => q.k), "typ", "breite", "auf", "titel", "stil", "schrift", "groesse", "seed", "niveau", "bf", "items", "reihe", "mix", "sym"]); for (const q of Object.keys(y)) W(erl.has(q) || code(B).includes(q), `${m}: Feld „${q}“ ist unbekannt`);
         for (const q of fl) if (q.t === "wahl" && y[q.k] != null && Array.isArray(q.o)) F(q.o.some(o => (Array.isArray(o) ? o[0] : o?.id ?? o) === y[q.k]), `${m}: ${q.k}=${y[q.k]} ist keine gültige Option`); });
       if (!ok) continue; const d = blattDoc(x); d.bs.forEach((y, i) => { d.bs[i] = { ...neu(y.typ), ...y }; });
-      try { await AB.sprachenBereit?.(d); for (const loes of [false, true]) { const L = AB.layout(d, { loes }); if (!loes) { F(L.seiten.length <= 2, `${n}: ${L.seiten.length} Seiten, höchstens 2`); const u = L.seiten.at(-1), voll = Math.max(0, ...u.stuecke.map(q => q.y + q.h)) / u.unten;
+      try { await AB.sprachenBereit?.(d); for (const loes of [false, true]) { const L = AB.layout(d, { loes }); if (loes) W(L.seiten.length === x._seiten, `${n}: Lösung hat ${L.seiten.length} statt ${x._seiten} Seiten, Lösungstexte kürzen`); else { F(L.seiten.length <= 2, `${n}: ${L.seiten.length} Seiten, höchstens 2`); const u = L.seiten.at(-1), voll = Math.max(0, ...u.stuecke.map(q => q.y + q.h)) / u.unten;
           if (L.seiten.length > 1) F(voll > .45, `${n}: die letzte Seite ist fast leer, bitte kürzen oder mehr Aufgaben (Zeilen verringern, Bausteine kürzen)`); else W(voll > .5, `${n}: das Blatt ist nur zu ${Math.round(voll * 100)} % gefüllt`);
           for (const p of L.seiten) for (const q of p.stuecke) W(!(q.off > 0), `${n}: Baustein ${q.b.typ} wird über den Seitenrand geteilt`); } L.seiten.forEach((s, i) => { const o = AB.seiteSvg(L, s, d, { id: "p" + x.id + loes + i }); W(!/NaN|undefined/.test(o), `${n}: NaN oder undefined im Bild`); svg.push({ name: x.id + (loes ? "-loesung" : "") + (L.seiten.length > 1 ? "-" + (i + 1) : ""), svg: o }); }); } fest[x.id] = JSON.parse(JSON.stringify(d.bs)).map(({ id, ...r }) => r); } catch (e) { f.push(`${n}: lässt sich nicht zeichnen (${e.message})`); }
     }

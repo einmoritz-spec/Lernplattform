@@ -1,0 +1,504 @@
+{
+ "thema": "mathe/zeit-uhr",
+ "titel": "75 oder 35 Minuten? Zeitspannen beim Zooausflug",
+ "kurz": "Die Kinder prüfen Bens Rechnung, springen am Zeitstrahl über die volle Stunde und berechnen die Zeitspannen eines Ausflugstags.",
+ "klasse": "3",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Zeitpunkte und Zeitspannen unterscheiden und Zeitspannen berechnen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Größen und Messen",
+   "quelle": {
+    "id": "th26-m-12",
+    "t": "im Größenbereich Zeit zwischen Zeitpunkt und Zeitspanne unterscheiden; mit Uhr und Kalender arbeiten; Uhrzeiten auf verschiedene Weise (Sprech- und Schreibweise) angeben"
+   }
+  },
+  "amk": [
+   "Mathematisch argumentieren",
+   "Mathematisch darstellen"
+  ],
+  "kinderziel": "Heute finden wir heraus, wie lange etwas dauert, auch wenn die volle Stunde dazwischen liegt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Zeitstrahl",
+     "mass": "richtig",
+     "inhalt": "die Zeitspanne zwischen zwei Uhrzeiten",
+     "op": "bestimmen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mit mathematischen Objekten und Werkzeugen arbeiten"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit der Lernuhr und Zeitspannen innerhalb einer Stunde",
+     "erw": "mit Zeitspannen, die länger als eine Stunde dauern"
+    },
+    "quelle": {
+     "id": "th26-m-12",
+     "t": "im Größenbereich Zeit zwischen Zeitpunkt und Zeitspanne unterscheiden; mit Uhr und Kalender arbeiten; Uhrzeiten auf verschiedene Weise (Sprech- und Schreibweise) angeben"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Hilfe des Sprungs zur vollen Stunde",
+     "mass": "nachvollziehbar",
+     "inhalt": "eine Zeitspanne in zwei Teilschritten",
+     "op": "notieren"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit der ausgefüllten ersten Zeile der Tabelle und den Bögen am Zeitstrahl",
+     "erw": "mit einem eigenen Weg, zum Beispiel über die halbe Stunde"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Ausflugsplan",
+     "mass": "mit den Wörtern Zeitpunkt und Dauer",
+     "inhalt": "den Unterschied zwischen einer Uhrzeit und einer Zeitspanne",
+     "op": "erklären"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Um … Uhr beginnt es. Es dauert …“",
+     "erw": "mit einem eigenen Beispiel aus dem Schultag"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Beispiel von Bens Rechnung",
+     "mass": "nachvollziehbar",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum man Uhrzeiten nicht wie gewöhnliche Zahlen voneinander abziehen darf"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "indem er an der Lernuhr vom Anfang bis zum Ende vorstellt und die Minuten in Fünferschritten zählt",
+     "erw": "indem er erklärt, dass eine Stunde 60 und nicht 100 Minuten hat, und Bens Fehler an einer zweiten Aufgabe zeigt"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 9,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Schreibt an die Tafel: „Unser Zooausflug. Ben: Der Bus fährt um 8.45 Uhr, wir sind um 9.20 Uhr da. 920 minus 845 sind 75. Wir fahren 75 Minuten.“ Wartet.\nFragt: „Stimmt das? Entscheidet zuerst allein, dann mit dem Nachbarkind. Ihr dürft die Lernuhr benutzen.“\nLässt an der großen Lernuhr den Zeiger von 8.45 Uhr bis 9.20 Uhr wandern und in Fünferschritten mitzählen.\nStellt das Stundenziel vor und schreibt die Wörter Zeitpunkt (Wann?) und Dauer (Wie lange?) mit je einem Beispiel an.",
+    "kinder": "Lesen Bens Rechnung, stimmen ab und begründen, zum Beispiel „Zwischen Viertel vor neun und zwanzig nach neun liegt keine Stunde“.\nZählen an der Lernuhr mit: „5, 10, 15 bis zur vollen Stunde, dann noch 20, zusammen 35.“\nSortieren: „8.45 Uhr ist ein Zeitpunkt, 35 Minuten sind die Dauer.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "große Lernuhr, Tafelanschrieb mit Bens Rechnung"
+     },
+     {
+      "typ": "werkz",
+      "ref": "ziehen",
+      "name": "Namen ziehen"
+     }
+    ],
+    "kommentar": "Bens Rechnung ist ein Fehler, den man nachvollziehen kann: Er rechnet wie mit gewöhnlichen Zahlen. Die Lernuhr widerlegt ihn für alle sichtbar, das Bedürfnis nach einem besseren Weg entsteht so von selbst."
+   },
+   {
+    "phase": "Erarbeitungsphase",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Tafelbild entwickeln",
+     "Vormachen"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Zeichnet einen Zeitstrahl an die Tafel und fragt: „Wo ist die nächste volle Stunde nach 8.45 Uhr? Wie weit ist es bis dorthin?“\nZeichnet den ersten Bogen (+15 min), dann den zweiten (+20 min) und schreibt 15 min + 20 min = 35 min darunter.\nFragt: „Warum springen wir zuerst zur vollen Stunde?“\nÜbt mit den Kindern ein zweites Beispiel: von 7.50 Uhr bis 9.05 Uhr.",
+    "kinder": "Nennen 9 Uhr als nächste volle Stunde und die Schritte.\nBeschreiben: „Von der vollen Stunde aus kann man leicht weiterzählen.“\nBerechnen das zweite Beispiel: 10 min bis 8 Uhr, dann 1 h 5 min, zusammen 75 min, also 1 h 15 min.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel mit Zeitstrahl und großer Lernuhr"
+     }
+    ],
+    "kommentar": "Die volle Stunde dient als Zwischenstopp, so muss niemand mit Übertrag rechnen. Das zweite Beispiel führt gleich über 60 Minuten hinaus und zeigt, dass 75 Minuten auch als 1 Stunde 15 Minuten geschrieben werden können."
+   },
+   {
+    "phase": "Bearbeitungsphase",
+    "min": 18,
+    "soz": [
+     "pa",
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "lehrer": "Verteilt den Ausflugsplan und bespricht die erste Zeile gemeinsam: 15 min bis 9 Uhr, 20 min danach.\nGeht herum und fragt: „Wo liegt die nächste volle Stunde? Zeig es am Zeitstrahl.“\nBietet Kindern, die unsicher sind, die Lernuhr und das Blatt „Weiterdenken“ mit den Uhren (ein Stern) an.\nGibt schnellen Paaren die Aufgaben mit zwei und drei Sternen.",
+    "kinder": "Zeichnen Bögen in den Zeitstrahl und füllen die Tabelle aus.\nErklären sich abwechselnd eine Zeile: „Bis zur vollen Stunde sind es … Minuten, dann noch …“\nPrüfen die Dauer an der Lernuhr, wenn sie unsicher sind.\nWählen Sternaufgaben: Uhren ablesen, Bens neue Rechnung prüfen oder den Beginn einer Führung finden.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar eine Lernuhr"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Alle beginnen am selben Kontext, die Sternaufgaben geben Raum nach oben und unten. Das Sprechen beim Ausfüllen zwingt dazu, Zeitpunkt und Dauer auseinanderzuhalten. Erwartete Schwierigkeit: Kinder addieren die beiden Teilschritte falsch, wenn mehr als eine Stunde dabei ist.",
+    "auftrag": [
+     "16 Minuten",
+     "Zeichne die Sprünge ein und schreibe die Dauer in die Tabelle.",
+     "Mit dem Nachbarkind, abwechselnd erklären",
+     "Zeitstrahl, Lernuhr und die erste Zeile als Muster",
+     "Fertig, wenn die vier Zeilen ausgefüllt sind. Profis lösen Sternaufgaben.",
+     "Prüft eine Zeile an der Lernuhr.",
+     "Blatt „Unser Zooausflug“"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Exit-Ticket"
+    ],
+    "tz": [
+     2,
+     3,
+     4
+    ],
+    "lehrer": "Zeigt Bens Rechnung noch einmal und fragt: „Was würdest du Ben erklären?“\nLässt zwei Kinder ihren Weg am Zeitstrahl vorführen.\nSchreibt den Merksatz auf: Eine Stunde hat 60 Minuten. Wir springen zuerst zur vollen Stunde.\nTeilt das Exit-Ticket aus: „Von 10.40 Uhr bis 11.10 Uhr sind es …“ und eine Daumeneinschätzung.",
+    "kinder": "Erklären Bens Fehler mit eigenen Worten, zum Beispiel „Eine Stunde hat nur 60 Minuten, nicht 100“.\nZeigen ihren Weg.\nSchreiben die Antwort auf das Exit-Ticket und schätzen sich ein.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafelbild mit Zeitstrahl und Merksatz"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b3"
+     }
+    ],
+    "kommentar": "Die Rückkehr zu Ben macht den Lernzuwachs sichtbar. Das Exit-Ticket mit einer neuen Zeitspanne zeigt, wer in der nächsten Stunde noch Unterstützung braucht."
+   }
+  ],
+  "material": "Große Lernuhr für die Tafel, je Paar eine kleine Lernuhr\nTafel: Bens Rechnung und ein Zeitstrahl\nJe Kind: Blatt „Unser Zooausflug“, ein Exit-Ticket (Blatt „Exit-Ticket“ zerschneiden), Blatt „Weiterdenken“ nach Bedarf",
+  "notizen": "Didaktischer Schwerpunkt\n– Im Mittelpunkt steht die Zeitspanne und der Sprung zur vollen Stunde, nicht das Ablesen der Uhr. Uhrzeiten auf viertel und fünf Minuten sollten sicher sein.\n– Die Wörter Zeitpunkt und Dauer werden in jeder Phase benutzt.\n\nDifferenzierung\n– Basis: Lernuhr, erste Zeile vorgerechnet, Sätze zum Nachsprechen, Uhren-Aufgaben mit einem Stern.\n– Erweitert: eigener Rechenweg, mehr als eine Stunde, Aufgaben mit zwei und drei Sternen.\n– Sprache: Satzanfänge „Bis zur vollen Stunde sind es …“ und „Danach sind es noch …“ hängen an der Tafel.\n\nWenn die Zeit knapp wird\n– Die letzte Tabellenzeile und die Sternaufgaben werden zur Hausaufgabe, das Exit-Ticket bleibt.",
+  "sachanalyse": "Zeitpunkt und Zeitspanne\n– Die Uhr gibt Zeitpunkte an, für Zeitspannen verwendet man üblicherweise Stopp- oder Sanduhren [[pkepkgv]]\n– Aus zwei Zeitpunkten lässt sich durch Differenzbildung eine Zeitspanne berechnen [[pkepkgv]]\n– Zeitpunkte und Zeitspannen werden von Kindern nicht immer unterschieden [[pkepkmku]]\n– Für Zeitspannen gehören Stützpunkte wie Schulstunde oder große Pause zu den Vorstellungen, die Kinder aufbauen sollen [[pkepkgv]]\n\nDie Einheiten der Zeit\n– Für den Größenbereich Zeit werden keine Zehnerpotenzen genutzt, deshalb ist ein anderes Einheitensystem zu lernen als bei Längen und Gewichten [[pkepkgv]]\n– 1 h sind 60 min, 1 min sind 60 s [[ptbsi]]\n– Zeit wird nicht im Zehnersystem gerechnet: 1 h 30 min sind nicht 1,30 h [[pkdwmessen]]\n\nSachkontext Ausflug\n– Fahrpläne und Tabellen sind gebräuchliche Darstellungen, aus denen Zeitpunkte und Zeitspannen entnommen und gedeutet werden [[pkdsach 3]]\n– Ein sinnstiftender Kontext wie ein geplanter Ausflug eignet sich dafür [[pkdsach 3]]\n\nSprechweisen\n– „Viertel nach 12“, „halb 1“ für 12.30 Uhr und „Viertel vor 1“ sind umgangssprachliche Angaben [[pkddomzeit 1–2]]",
+  "lernvoraussetzungen": "Die Kinder lesen die Uhr auf fünf Minuten genau ab und kennen die Sprechweisen mit viertel und halb. Sie rechnen sicher bis 100. Dass Uhrzeiten anders gerechnet werden als Zahlen, ist für viele noch nicht klar.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Uhrzeiten auf fünf Minuten genau ablesen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "wissen, dass eine Stunde 60 Minuten hat",
+     "kb": "sach",
+     "tz": [
+      1,
+      4
+     ]
+    },
+    {
+     "t": "im Zahlenraum bis 100 addieren",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "sich abwechselnd Wege erklären",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Zwischen zwei Uhrzeiten rechnet man wie mit gewöhnlichen Zahlen, zum Beispiel 920 minus 845."
+    },
+    {
+     "t": "Eine Uhrzeit und eine Dauer sind dasselbe.",
+     "b": [
+      "pkepkmku",
+      ""
+     ]
+    }
+   ],
+   "kons": [
+    {
+     "t": "Lernuhren für unsichere Kinder und das Uhrenblatt mit einem Stern bereithalten",
+     "art": "diff"
+    },
+    {
+     "t": "Sternaufgaben für schnelle Paare zum Rechnen rückwärts anbieten",
+     "art": "diff"
+    },
+    {
+     "t": "Satzanfänge und die Wörter Zeitpunkt und Dauer aufhängen",
+     "art": "sprache"
+    },
+    {
+     "t": "Zeitstrahl an der Tafel vorbereiten",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann am Zeitstrahl richtig die Zeitspanne zwischen zwei Uhrzeiten bestimmen.",
+   "Der Schüler kann mit Hilfe des Sprungs zur vollen Stunde nachvollziehbar eine Zeitspanne in zwei Teilschritten notieren.",
+   "Der Schüler kann am Ausflugsplan mit den Wörtern Zeitpunkt und Dauer den Unterschied zwischen einer Uhrzeit und einer Zeitspanne erklären.",
+   "Der Schüler kann am Beispiel von Bens Rechnung nachvollziehbar begründen, warum man Uhrzeiten nicht wie gewöhnliche Zahlen voneinander abziehen darf."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Unser Zooausflug",
+   "s": {
+    "titel": "Unser Zooausflug",
+    "groesse": 14,
+    "lin": "k7"
+   },
+   "bs": [
+    {
+     "typ": "text",
+     "text": "Springe am Zeitstrahl zuerst zur vollen Stunde. Schreibe dann die Dauer auf.",
+     "gr": "normal"
+    },
+    {
+     "typ": "bild",
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20200%2040%22%20width%3D%221000%22%20height%3D%22200%22%20font-family%3D%22Arial%2C%20sans-serif%22%20fill%3D%22%231d2733%22%3E%3Cline%20x1%3D%223%22%20y1%3D%2228%22%20x2%3D%22197%22%20y2%3D%2228%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.6%22/%3E%3Cline%20x1%3D%2212.00%22%20y1%3D%2224.5%22%20x2%3D%2212.00%22%20y2%3D%2231.5%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.7%22/%3E%3Ctext%20x%3D%2212.00%22%20y%3D%2237%22%20font-size%3D%225%22%20text-anchor%3D%22middle%22%3E8%20Uhr%3C/text%3E%3Cline%20x1%3D%2214.93%22%20y1%3D%2227.0%22%20x2%3D%2214.93%22%20y2%3D%2229.0%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.2%22/%3E%3Cline%20x1%3D%2217.87%22%20y1%3D%2227.0%22%20x2%3D%2217.87%22%20y2%3D%2229.0%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.2%22/%3E%3Cline%20x1%3D%2220.80%22%20y1%3D%2226.25%22%20x2%3D%2220.80%22%20y2%3D%2229.75%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.35%22/%3E%3Cline%20x1%3D%2223.73%22%20y1%3D%2227.0%22%20x2%3D%2223.73%22%20y2%3D%2229.0%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.2%22/%3E%3Cline%20x1%3D%2226.67%22%20y1%3D%2227.0%22%20x2%3D%2226.67%22%20y2%3D%2229.0%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.2%22/%3E%3Cline%20x1%3D%2229.60%22%20y1%3D%2225.5%22%20x2%3D%2229.60%22%20y2%3D%2230.5%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.45%22/%3E%3Cline%20x1%3D%2232.53%22%20y1%3D%2227.0%22%20x2%3D%2232.53%22%20y2%3D%2229.0%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.2%22/%3E%3Cline%20x1%3D%2235.47%22%20y1%3D%2227.0%22%20x2%3D%2235.47%22%20y2%3D%2229.0%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.2%22/%3E%3Cline%20x1%3D%2238.40%22%20y1%3D%2226.25%22%20x2%3D%2238.40%22%20y2%3D%2229.75%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.35%22/%3E%3Cline%20x1%3D%2241.33%22%20y1%3D%2227.0%22%20x2%3D%2241.33%22%20y2%3D%2229.0%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.2%22/%3E%3Cline%20x1%3D%2244.27%22%20y1%3D%2227.0%22%20x2%3D%2244.27%22%20y2%3D%2229.0%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.2%22/%3E%3Cline%20x1%3D%2247.20%22%20y1%3D%2224.5%22%20x2%3D%2247.20%22%20y2%3D%2231.5%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.7%22/%3E%3Ctext%20x%3D%2247.20%22%20y%3D%2237%22%20font-size%3D%225%22%20text-anchor%3D%22middle%22%3E9%20Uhr%3C/text%3E%3Cline%20x1%3D%2250.13%22%20y1%3D%2227.0%22%20x2%3D%2250.13%22%20y2%3D%2229.0%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.2%22/%3E%3Cline%20x1%3D%2253.07%22%20y1%3D%2227.0%22%20x2%3D%2253.07%22%20y2%3D%2229.0%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.2%22/%3E%3Cline%20x1%3D%2256.00%22%20y1%3D%2226.25%22%20x2%3D%2256.00%22%20y2%3D%2229.75%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.35%22/%3E%3Cline%20x1%3D%2258.93%22%20y1%3D%2227.0%22%20x2%3D%2258.93%22%20y2%3D%2229.0%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.2%22/%3E%3Cline%20x1%3D%2261.87%22%20y1%3D%2227.0%22%20x2%3D%2261.87%22%20y2%3D%2229.0%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.2%22/%3E%3Cline%20x1%3D%2264.80%22%20y1%3D%2225.5%22%20x2%3D%2264.80%22%20y2%3D%2230.5%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.45%22/%3E%3Cline%20x1%3D%2267.73%22%20y1%3D%2227.0%22%20x2%3D%2267.73%22%20y2%3D%2229.0%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.2%22/%3E%3Cline%20x1%3D%2270.67%22%20y1%3D%2227.0%22%20x2%3D%2270.67%22%20y2%3D%2229.0%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.2%22/%3E%3Cline%20x1%3D%2273.60%22%20y1%3D%2226.25%22%20x2%3D%2273.60%22%20y2%3D%2229.75%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.35%22/%3E%3Cline%20x1%3D%2276.53%22%20y1%3D%2227.0%22%20x2%3D%2276.53%22%20y2%3D%2229.0%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.2%22/%3E%3Cline%20x1%3D%2279.47%22%20y1%3D%2227.0%22%20x2%3D%2279.47%22%20y2%3D%2229.0%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.2%22/%3E%3Cline%20x1%3D%2282.40%22%20y1%3D%2224.5%22%20x2%3D%2282.40%22%20y2%3D%2231.5%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.7%22/%3E%3Ctext%20x%3D%2282.40%22%20y%3D%2237%22%20font-size%3D%225%22%20text-anchor%3D%22middle%22%3E10%20Uhr%3C/text%3E%3Cline%20x1%3D%2285.33%22%20y1%3D%2227.0%22%20x2%3D%2285.33%22%20y2%3D%2229.0%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.2%22/%3E%3Cline%20x1%3D%2288.27%22%20y1%3D%2227.0%22%20x2%3D%2288.27%22%20y2%3D%2229.0%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.2%22/%3E%3Cline%20x1%3D%2291.20%22%20y1%3D%2226.25%22%20x2%3D%2291.20%22%20y2%3D%2229.75%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.35%22/%3E%3Cline%20x1%3D%2294.13%22%20y1%3D%2227.0%22%20x2%3D%2294.13%22%20y2%3D%2229.0%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.2%22/%3E%3Cline%20x1%3D%2297.07%22%20y1%3D%2227.0%22%20x2%3D%2297.07%22%20y2%3D%2229.0%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.2%22/%3E%3Cline%20x1%3D%22100.00%22%20y1%3D%2225.5%22%20x2%3D%22100.00%22%20y2%3D%2230.5%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.45%22/%3E%3Cline%20x1%3D%22102.93%22%20y1%3D%2227.0%22%20x2%3D%22102.93%22%20y2%3D%2229.0%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.2%22/%3E%3Cline%20x1%3D%22105.87%22%20y1%3D%2227.0%22%20x2%3D%22105.87%22%20y2%3D%2229.0%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.2%22/%3E%3Cline%20x1%3D%22108.80%22%20y1%3D%2226.25%22%20x2%3D%22108.80%22%20y2%3D%2229.75%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.35%22/%3E%3Cline%20x1%3D%22111.73%22%20y1%3D%2227.0%22%20x2%3D%22111.73%22%20y2%3D%2229.0%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.2%22/%3E%3Cline%20x1%3D%22114.67%22%20y1%3D%2227.0%22%20x2%3D%22114.67%22%20y2%3D%2229.0%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.2%22/%3E%3Cline%20x1%3D%22117.60%22%20y1%3D%2224.5%22%20x2%3D%22117.60%22%20y2%3D%2231.5%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.7%22/%3E%3Ctext%20x%3D%22117.60%22%20y%3D%2237%22%20font-size%3D%225%22%20text-anchor%3D%22middle%22%3E11%20Uhr%3C/text%3E%3Cline%20x1%3D%22120.53%22%20y1%3D%2227.0%22%20x2%3D%22120.53%22%20y2%3D%2229.0%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.2%22/%3E%3Cline%20x1%3D%22123.47%22%20y1%3D%2227.0%22%20x2%3D%22123.47%22%20y2%3D%2229.0%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.2%22/%3E%3Cline%20x1%3D%22126.40%22%20y1%3D%2226.25%22%20x2%3D%22126.40%22%20y2%3D%2229.75%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.35%22/%3E%3Cline%20x1%3D%22129.33%22%20y1%3D%2227.0%22%20x2%3D%22129.33%22%20y2%3D%2229.0%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.2%22/%3E%3Cline%20x1%3D%22132.27%22%20y1%3D%2227.0%22%20x2%3D%22132.27%22%20y2%3D%2229.0%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.2%22/%3E%3Cline%20x1%3D%22135.20%22%20y1%3D%2225.5%22%20x2%3D%22135.20%22%20y2%3D%2230.5%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.45%22/%3E%3Cline%20x1%3D%22138.13%22%20y1%3D%2227.0%22%20x2%3D%22138.13%22%20y2%3D%2229.0%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.2%22/%3E%3Cline%20x1%3D%22141.07%22%20y1%3D%2227.0%22%20x2%3D%22141.07%22%20y2%3D%2229.0%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.2%22/%3E%3Cline%20x1%3D%22144.00%22%20y1%3D%2226.25%22%20x2%3D%22144.00%22%20y2%3D%2229.75%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.35%22/%3E%3Cline%20x1%3D%22146.93%22%20y1%3D%2227.0%22%20x2%3D%22146.93%22%20y2%3D%2229.0%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.2%22/%3E%3Cline%20x1%3D%22149.87%22%20y1%3D%2227.0%22%20x2%3D%22149.87%22%20y2%3D%2229.0%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.2%22/%3E%3Cline%20x1%3D%22152.80%22%20y1%3D%2224.5%22%20x2%3D%22152.80%22%20y2%3D%2231.5%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.7%22/%3E%3Ctext%20x%3D%22152.80%22%20y%3D%2237%22%20font-size%3D%225%22%20text-anchor%3D%22middle%22%3E12%20Uhr%3C/text%3E%3Cline%20x1%3D%22155.73%22%20y1%3D%2227.0%22%20x2%3D%22155.73%22%20y2%3D%2229.0%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.2%22/%3E%3Cline%20x1%3D%22158.67%22%20y1%3D%2227.0%22%20x2%3D%22158.67%22%20y2%3D%2229.0%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.2%22/%3E%3Cline%20x1%3D%22161.60%22%20y1%3D%2226.25%22%20x2%3D%22161.60%22%20y2%3D%2229.75%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.35%22/%3E%3Cline%20x1%3D%22164.53%22%20y1%3D%2227.0%22%20x2%3D%22164.53%22%20y2%3D%2229.0%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.2%22/%3E%3Cline%20x1%3D%22167.47%22%20y1%3D%2227.0%22%20x2%3D%22167.47%22%20y2%3D%2229.0%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.2%22/%3E%3Cline%20x1%3D%22170.40%22%20y1%3D%2225.5%22%20x2%3D%22170.40%22%20y2%3D%2230.5%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.45%22/%3E%3Cline%20x1%3D%22173.33%22%20y1%3D%2227.0%22%20x2%3D%22173.33%22%20y2%3D%2229.0%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.2%22/%3E%3Cline%20x1%3D%22176.27%22%20y1%3D%2227.0%22%20x2%3D%22176.27%22%20y2%3D%2229.0%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.2%22/%3E%3Cline%20x1%3D%22179.20%22%20y1%3D%2226.25%22%20x2%3D%22179.20%22%20y2%3D%2229.75%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.35%22/%3E%3Cline%20x1%3D%22182.13%22%20y1%3D%2227.0%22%20x2%3D%22182.13%22%20y2%3D%2229.0%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.2%22/%3E%3Cline%20x1%3D%22185.07%22%20y1%3D%2227.0%22%20x2%3D%22185.07%22%20y2%3D%2229.0%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.2%22/%3E%3Cline%20x1%3D%22188.00%22%20y1%3D%2224.5%22%20x2%3D%22188.00%22%20y2%3D%2231.5%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.7%22/%3E%3Ctext%20x%3D%22188.00%22%20y%3D%2237%22%20font-size%3D%225%22%20text-anchor%3D%22middle%22%3E13%20Uhr%3C/text%3E%3C/svg%3E",
+     "ratio": 0.2,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": ""
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Was?",
+       "von",
+       "bis",
+       "bis zur vollen Stunde",
+       "danach",
+       "Dauer"
+      ],
+      [
+       "Busfahrt",
+       "8.45",
+       "9.20",
+       "15 min",
+       "20 min",
+       "35 min"
+      ],
+      [
+       "Rundgang",
+       "9.35",
+       "10.50",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Fütterung",
+       "10.50",
+       "11.05",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Picknick",
+       "11.15",
+       "12.00",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Rückfahrt",
+       "12.40",
+       "13.15",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 6,
+     "sp": 6,
+     "kopf": true,
+     "kopfSp": true,
+     "align": "mitte",
+     "zh": 18
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Was ist länger: die Busfahrt oder die Rückfahrt? Erkläre.",
+     "niveau": 0,
+     "z": 4,
+     "loesung": "Tabelle: Rundgang: 25 min und 50 min, Dauer 1 h 15 min. Fütterung: 10 min und 5 min, Dauer 15 min. Picknick: 45 min. Rückfahrt: 20 min und 15 min, Dauer 35 min. Beide Fahrten dauern gleich lang: 35 Minuten."
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Weiterdenken",
+   "s": {
+    "titel": "Weiterdenken",
+    "groesse": 14,
+    "lin": "k7"
+   },
+   "bs": [
+    {
+     "typ": "uhr",
+     "anw": "Wie lange dauert es?",
+     "niveau": 1,
+     "modus": "spanne",
+     "groesse": 28,
+     "items": [
+      [
+       8,
+       15,
+       30
+      ],
+      [
+       9,
+       45,
+       30
+      ],
+      [
+       10,
+       50,
+       20
+      ],
+      [
+       11,
+       40,
+       35
+      ]
+     ]
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Mia rechnet: Von 9.50 Uhr bis 10.10 Uhr sind es 1010 − 950 = 60 Minuten. Stimmt das? Begründe.",
+     "niveau": 2,
+     "z": 5,
+     "loesung": "Nein. Von 9.50 Uhr bis 10 Uhr sind es 10 Minuten, dann noch 10 Minuten. Es sind 20 Minuten. Eine Stunde hat 60 Minuten, nicht 100."
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Die Führung dauert 1 h 35 min. Sie endet um 12.15 Uhr. Wann beginnt sie?",
+     "niveau": 3,
+     "z": 5,
+     "loesung": "Von 12.15 Uhr eine Stunde zurück ist 11.15 Uhr, dann 35 Minuten zurück. Die Führung beginnt um 10.40 Uhr."
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "name": "Exit-Ticket",
+   "s": {
+    "titel": "Exit-Ticket",
+    "groesse": 14,
+    "kopf": {
+     "name": false,
+     "datum": false,
+     "klasse": false,
+     "nr": false
+    },
+    "seitenzahl": false
+   },
+   "bs": [
+    {
+     "typ": "ticket",
+     "art": "frage",
+     "frage": "Von 10.40 Uhr bis 11.10 Uhr sind es … Minuten. Male einen Daumen: Wie sicher bist du?",
+     "sp": 2,
+     "n": 6,
+     "name": true
+    }
+   ]
+  }
+ ]
+}
