@@ -1,0 +1,506 @@
+{
+ "thema": "sachunterricht/nachhaltigkeit",
+ "titel": "Was wird aus der Wiese in Sonnenfeld?",
+ "kurz": "Durch vier Brillen prüfen die Kinder drei Pläne für eine Wiese, begründen ihre Meinung und benennen, was sich dabei widerspricht.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "an einer Problemstellung Zielkonflikte und Spannungen diskutieren und eine eigene Position formulieren",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "selbst",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th26-s-26",
+    "t": "Zielkonflikte und Spannungen diskutieren,"
+   }
+  },
+  "kinderziel": "Heute prüfen wir Pläne durch vier Brillen und finden unsere eigene Meinung.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit den vier Brillenkarten",
+     "mass": "richtig",
+     "inhalt": "die drei Bereiche der Nachhaltigkeit und die Menschen später",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit einem Beispiel zu jeder Brille und Bildsymbolen",
+     "erw": "mit einem Beispiel, wie zwei Bereiche aufeinander wirken"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "aus der Sicht der eigenen Brille",
+     "mass": "nachvollziehbar",
+     "inhalt": "Vorteile und Probleme der drei Pläne",
+     "op": "vergleichen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit je einem Stichwort pro Plan und Hilfsfragen auf der Brillenkarte",
+     "erw": "mit je einem Vorteil, einem Problem und einer offenen Frage pro Plan"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "im Gemeinderat",
+     "mass": "begründet",
+     "inhalt": "eine eigene Position zur Zukunft der Wiese",
+     "op": "formulieren"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Ich bin für Plan …, weil …“ und zwei Brillen",
+     "erw": "mit Gründen aus allen Brillen und einem eigenen Verbesserungsvorschlag"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am gewählten Plan",
+     "mass": "ehrlich",
+     "inhalt": "einen Zielkonflikt",
+     "op": "benennen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satz „Gut für …, aber schlecht für …“",
+     "erw": "mit einer Idee, wie man den Nachteil kleiner machen kann"
+    },
+    "quelle": {
+     "id": "th26-s-26",
+     "t": "Zielkonflikte und Spannungen diskutieren,"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [],
+    "lehrer": "Zeigt einen Dorfplan mit einer leeren Wiese am Rand von Sonnenfeld und liest: „Die Gemeinde überlegt, was aus der Wiese werden soll.“\nStellt die drei Pläne kurz vor: Supermarkt, Blumenwiese, Obstbäume mit Spielplatz und Markt.\nBittet jedes Kind, einen Klebepunkt zu seinem Plan zu setzen, ohne zu begründen.\nFragt: „Wie wird aus einer ersten Meinung eine gute Entscheidung?“",
+    "kinder": "Schauen den Plan an und stellen Fragen.\nSetzen still ihren Klebepunkt.\nVermuten, was man wissen muss, zum Beispiel „Wer braucht das?“ oder „Was passiert mit den Tieren?“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Dorfplan Sonnenfeld, drei Plakate mit den Plänen, Klebepunkte"
+     }
+    ],
+    "kommentar": "Die spontane Abstimmung sichert die erste Meinung, an der die Kinder später ihren Zuwachs erkennen. Die Frage nach einer guten Entscheidung öffnet für mehrere Sichtweisen."
+   },
+   {
+    "phase": "Hinführung",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Schreibt „nachhaltig“ an die Tafel und erklärt: Die Menschen heute bekommen, was sie brauchen, und die Menschen später auch.\nZeigt vier Brillen: Umwelt, Wirtschaft, Menschen heute, Menschen später. Fragt: „Was sieht man durch jede Brille an einer Wiese?“\nZeichnet ein Netz zwischen den Brillen: „Wenn wir bei einer ziehen, bewegen sich die anderen.“",
+    "kinder": "Geben Beispiele: Umwelt: Insekten, Wirtschaft: Arbeitsplätze, Menschen heute: Spielplatz, Menschen später: Boden bleibt nutzbar.\nBeschreiben, wie ein Bereich auf einen anderen wirkt.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "vier Brillenkarten aus Pappe mit Bildsymbol, Satzanfänge an der Tafel, Tafelbild mit Netz"
+     }
+    ],
+    "kommentar": "Die Brillen machen die abstrakten Bereiche anschaulich und erweitern das verbreitete Bild, nachhaltig sei nur Umweltschutz."
+   },
+   {
+    "phase": "Erarbeitung: Brillengruppen",
+    "min": 20,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Gruppenpuzzle",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Teilt die vier Brillen auf und gibt jeder Gruppe das Planblatt.\nErklärt: „Schaut alle drei Pläne nur durch eure Brille.“\nFragt: „Was ist gut, was ist schwierig? Was wisst ihr noch nicht?“",
+    "kinder": "Lesen die Pläne, sammeln Vorteile und Probleme, füllen die Tabelle aus und halten offene Fragen fest.\nWählen eine Sprecherin oder einen Sprecher.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die begrenzte Sicht entlastet: Jede Gruppe muss nur einen Blickwinkel bearbeiten. Die vier Sichten werden erst gemeinsam zum Ganzen.",
+    "auftrag": [
+     "18 Minuten",
+     "Prüft die drei Pläne durch eure Brille und füllt die Tabelle aus.",
+     "In der Brillengruppe",
+     "Hilfsfragen auf dem Blatt, Netzbild an der Tafel",
+     "Fertig, wenn zu jedem Plan ein Vorteil und ein Problem stehen.",
+     "Erklärt euch die Tabelle gegenseitig mit eigenen Worten.",
+     "Planblatt „Die Wiese in Sonnenfeld“"
+    ]
+   },
+   {
+    "phase": "Bewegungspause",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [],
+    "lehrer": "Ruft: „Wiese“, „Laden“, „Baum“. Die Kinder machen passende Bewegungen. Danach bildet sie neue Gemeinderäte mit je einem Kind jeder Brille.",
+    "kinder": "Bewegen sich und wechseln in ihren Gemeinderat.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Gemeinderatsschilder"
+     }
+    ],
+    "kommentar": "Die Bewegung trennt Gruppenarbeit und Entscheidung. Die neue Mischung sorgt dafür, dass jede Brille am Tisch sitzt."
+   },
+   {
+    "phase": "Erarbeitung: Gemeinderat",
+    "min": 22,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Placemat",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Gibt die Regel vor: Zuerst berichtet jede Brille, dann schreibt jedes Kind seine eigene Meinung auf.\nFragt: „Wer hat etwas, das gegen euren Plan spricht?“\nÄußert keine eigene Meinung. Fragt stattdessen: „Was könnte man an dem Plan ändern?“",
+    "kinder": "Berichten aus ihren Brillen, streiten fair und schreiben ihre Position auf.\nSuchen den Zielkonflikt und einen Vorschlag, den Nachteil zu mildern.\nEinigen sich auf einen Vorschlag, müssen aber nicht alle einer Meinung sein.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Erst die eigene Meinung schriftlich, dann die Einigung: So bleibt auch eine abweichende Stimme sichtbar. Dass es keine Lösung ohne Nachteil gibt, ist die eigentliche Einsicht der Stunde.",
+    "auftrag": [
+     "20 Minuten",
+     "Berichtet reihum, schreibt eure Meinung und den Konflikt auf und sucht einen Verbesserungsvorschlag.",
+     "Im Gemeinderat mit je einem Kind jeder Brille",
+     "Brillentabelle, Satzanfänge an der Tafel",
+     "Fertig, wenn jedes Kind Meinung und Konflikt notiert hat.",
+     "Lest eure Sätze vor und prüft: Passt der Grund zum Plan?",
+     "Gemeinderatsblatt „Unsere Entscheidung“"
+    ]
+   },
+   {
+    "phase": "Präsentationsphase",
+    "min": 15,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Bittet zwei bis drei Räte, ihren Vorschlag zu zeigen, und lässt die anderen fragen: „Durch welche Brille habt ihr das Problem gesehen?“\nHält die Zielkonflikte an der Tafel fest.\nZeigt die Kärtchen zu den 17 Zielen und fragt: „Welche Ziele berührt euer Vorschlag?“",
+    "kinder": "Stellen ihre Vorschläge vor, fragen nach und widersprechen höflich.\nOrdnen Ziele zu, zum Beispiel Ziel 11 „gut leben im Ort“ oder Ziel 15 „Böden und Tiere schützen“.\nStellen fest, dass verschiedene Vorschläge gut begründet sein können.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Kärtchen zu den Zielen 3, 8, 11, 12 und 15"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafelbild „Gut für … / schlecht für …“"
+     }
+    ],
+    "kommentar": "Widersprüche werden sichtbar gehalten und nicht aufgelöst. Die Ziele verbinden den Fall im Ort mit den Zielen für die Welt."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Zielscheibe"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Zeigt die Klebepunkte vom Anfang und fragt: „Würdest du deinen Punkt heute woanders setzen? Warum?“\nLässt auf der Zielscheibe einschätzen: „Ich habe alle Brillen mitbedacht.“",
+    "kinder": "Versetzen ihren Punkt oder lassen ihn und begründen in einem Satz.\nKleben auf die Zielscheibe.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Plakate mit den Klebepunkten, Zielscheibe"
+     }
+    ],
+    "kommentar": "Der Vergleich mit der ersten Meinung zeigt, dass Umdenken und Festhalten beides erlaubt sind, wenn Gründe genannt werden."
+   }
+  ],
+  "material": "Dorfplan Sonnenfeld, drei Plakate mit den Plänen, Klebepunkte\nArbeitsblatt „Die Wiese in Sonnenfeld“ je Kind\nArbeitsblatt „Unsere Entscheidung“ je Kind\nvier Brillenkarten aus Pappe, Gemeinderatsschilder, Kärtchen zu den Zielen 3, 8, 11, 12 und 15, Zielscheibe, Timer",
+  "notizen": "Didaktischer Schwerpunkt\n– Im Mittelpunkt steht, dass eine nachhaltige Entscheidung Umwelt, Wirtschaft und Menschen heute und später zusammendenkt und dass es dabei Widersprüche gibt. Die 17 Ziele dienen nur als Anschluss.\n– Sonnenfeld und die Pläne sind erfunden. Die Lehrkraft äußert keine eigene Meinung und zeigt Umstrittenes als umstritten [[wulfgr20 27]].\n– Keine Schuldzuweisungen: Familien entscheiden unterschiedlich, und die Kinder bewerten Pläne, nicht Personen.\n\nDifferenzierung\n– Basis: eine Brille mit Hilfsfragen, Stichwörter, Satzanfänge für die Meinung.\n– Erweitert: offene Fragen sammeln, Gründe aus mehreren Brillen verbinden, Verbesserungsvorschlag entwickeln.\n– Sprache: nachhaltig, Gemeinderat, Zielkonflikt und Generation hängen mit Beispiel an der Tafel.\n\nWenn die Zeit knapp wird\n– Die Zuordnung zu den 17 Zielen entfällt, und nur zwei Räte stellen vor.",
+  "sachanalyse": "Was nachhaltig heißt\n– Nachhaltig heißt, dass die Menschen heute bekommen, was sie brauchen, und die Menschen später auch [[wulfzi20 35]]\n– Die Natur ist nur begrenzt belastbar und braucht Zeit zur Erholung [[wulfzi20 36]]\n– Die Wirtschaft soll umwelt- und sozialverträglich sein und weniger knappe Rohstoffe verbrauchen [[wulfzi20 36]]\n– Die Bereiche Umwelt, Wirtschaft und Gesellschaft wirken aufeinander, Gerechtigkeit gilt zwischen heute und später und zwischen Arm und Reich [[wulfzi20 36]]\nDie 17 Ziele\n– 2015 beschlossen die Vereinten Nationen die Agenda 2030 mit 17 Zielen, zu denen alle Staaten beitragen sollen [[wulfzi20 37]]\n– Die Ziele in einfachen Worten reichen von Armut und Gesundheit bis zum Schutz von Böden, Tieren und Pflanzen [[wulfzi20 39]]\nStreit und Meinung\n– Bei Nachhaltigkeit widersprechen sich Interessen, einfache Lösungen gibt es kaum, und gerade darüber zu sprechen lohnt sich [[wulfgr20 23]]\n– Den einen richtigen nachhaltigen Lebensstil gibt es nicht [[wulfgr20 18]]\n– Umstrittenes wird auch im Unterricht als umstritten gezeigt [[wulfgr20 27]]",
+  "lernvoraussetzungen": "Die Kinder kennen Wiese, Supermarkt und Spielplatz aus ihrem Wohnort. Das Wort nachhaltig ist vielen geläufig, oft nur im Sinn von Umweltschutz. Sie können kurze Texte lesen, in Gruppen arbeiten und eine Meinung begründen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "kurze Pläne lesen und Vor- und Nachteile finden",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "eine Meinung mit „weil“ begründen",
+     "kb": "sach",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "in Gruppen zuhören und ausreden lassen",
+     "kb": "selbst",
+     "tz": [
+      3,
+      4
+     ]
+    },
+    {
+     "t": "Umwelt und Wirtschaft grob unterscheiden",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Nachhaltigkeit ist nur Umweltschutz.",
+     "b": [
+      "wulfzi20",
+      "36"
+     ]
+    },
+    {
+     "t": "Es gibt eine richtige Lösung, die allen gefällt."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Hilfsfragen zu jeder Brille und Satzanfänge",
+     "art": "diff"
+    },
+    {
+     "t": "Sternaufgabe zum Verbesserungsvorschlag",
+     "art": "diff"
+    },
+    {
+     "t": "Fachwörter mit Beispiel an der Tafel",
+     "art": "sprache"
+    },
+    {
+     "t": "Gemeinderäte vorab mit je einem Kind jeder Brille zusammenstellen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann mit den vier Brillenkarten richtig die drei Bereiche der Nachhaltigkeit und die Menschen später beschreiben.",
+   "Der Schüler kann aus der Sicht der eigenen Brille nachvollziehbar Vorteile und Probleme der drei Pläne vergleichen.",
+   "Der Schüler kann im Gemeinderat begründet eine eigene Position zur Zukunft der Wiese formulieren.",
+   "Der Schüler kann am gewählten Plan ehrlich einen Zielkonflikt benennen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Die Wiese in Sonnenfeld: drei Pläne",
+   "s": {
+    "titel": "Die Wiese in Sonnenfeld",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "typ": "kasten",
+     "titel": "Plan A: Supermarkt",
+     "stil": "info",
+     "text": "Ein Laden mit Parkplatz. 20 Menschen bekommen Arbeit. Der Weg zum Einkaufen wird kürzer. Die Wiese wird zugebaut, und es fahren mehr Autos."
+    },
+    {
+     "typ": "kasten",
+     "titel": "Plan B: Blumenwiese",
+     "stil": "info",
+     "text": "Die Wiese bleibt. Insekten und Vögel finden Futter. Kinder können draußen spielen. Die Gemeinde bekommt kein Geld dafür und muss die Wiese mähen."
+    },
+    {
+     "typ": "kasten",
+     "titel": "Plan C: Obstbäume und Markt",
+     "stil": "info",
+     "text": "Ein Spielplatz mit Obstbäumen und ein Platz für den Wochenmarkt am Freitag. Bauern verkaufen dort. Der Umbau kostet die Gemeinde viel Geld."
+    },
+    {
+     "typ": "kasten",
+     "titel": "Unsere Brille (kreuzt an)",
+     "stil": "tipp",
+     "text": "☐ Umwelt: Was passiert mit Tieren, Pflanzen und Boden?\n☐ Wirtschaft: Wer arbeitet, wer bezahlt, wer verdient?\n☐ Menschen heute: Wer braucht den Platz jetzt?\n☐ Menschen später: Was bleibt für Kinder in 30 Jahren?"
+    },
+    {
+     "typ": "umbruch"
+    },
+    {
+     "typ": "ueberschrift",
+     "text": "Unsere Prüfung",
+     "stufe": "3"
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Plan",
+       "gut",
+       "Problem"
+      ],
+      [
+       "A Supermarkt",
+       "",
+       ""
+      ],
+      [
+       "B Blumenwiese",
+       "",
+       ""
+      ],
+      [
+       "C Obstbäume und Markt",
+       "",
+       ""
+      ]
+     ],
+     "zl": 4,
+     "sp": 3,
+     "kopf": true,
+     "zh": 34,
+     "breiten": "gleich"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Was wollt ihr noch wissen?",
+     "niveau": 2,
+     "z": 4,
+     "loesung": "Zum Beispiel: Gibt es schon einen Laden in der Nähe? Wie viele Tiere leben auf der Wiese?"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Unsere Entscheidung",
+   "s": {
+    "titel": "Unsere Entscheidung",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "typ": "aufgabe",
+     "anw": "Für welchen Plan bist du? Auch eine Mischung ist möglich.",
+     "niveau": 1,
+     "z": 2,
+     "loesung": "Ich bin für Plan C, weil Kinder dort spielen und Bauern verkaufen können."
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Begründe mit mindestens zwei Brillen.",
+     "niveau": 2,
+     "z": 4,
+     "loesung": "Umwelt: Obstbäume geben Futter für Insekten. Menschen später: Der Boden wird nicht zugebaut."
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Gut für … aber schlecht für … Wo widerspricht sich dein Plan?",
+     "niveau": 1,
+     "z": 3,
+     "loesung": "Gut für Kinder und Bauern, aber schlecht für die Gemeindekasse, weil der Umbau viel Geld kostet."
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Wie kann man den Nachteil kleiner machen?",
+     "niveau": 3,
+     "z": 3,
+     "loesung": "Zum Beispiel: Die Bäume werden mit Helfern aus dem Dorf gepflanzt, dann kostet es weniger."
+    },
+    {
+     "typ": "kasten",
+     "titel": "Welche Ziele passen? Kreise ein.",
+     "stil": "rahmen",
+     "text": "**3** Gesund leben · **8** Gute Arbeit · **11** Gut leben im Ort\n**12** Überlegt einkaufen · **15** Böden, Tiere und Pflanzen schützen"
+    }
+   ]
+  }
+ ]
+}

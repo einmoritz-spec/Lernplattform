@@ -1,0 +1,492 @@
+{
+ "thema": "sachunterricht/erfindungen",
+ "titel": "Sechs Meter Zeit: Wie alt sind Rad, Auto und Smartphone?",
+ "kurz": "Die Kinder rechnen aus, wie lange Erfindungen her sind, hängen sie maßstabsgetreu an eine Schnur und fragen nach Vor- und Nachteilen.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Eine Zeitleiste lesen, erstellen und darauf Ereignisse anhand von Quellen und Darstellungen einordnen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-12",
+    "t": "eine Zeitleiste lesen, erstellen und darauf Ereignisse anhand von Quellen und Darstellungen einordnen"
+   }
+  },
+  "kinderziel": "Heute finden wir heraus, wie alt Erfindungen wirklich sind.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Hilfe der Erfindungskarte",
+     "mass": "rechnerisch richtig",
+     "inhalt": "",
+     "op": "berechnen",
+     "nach": "wie lange eine Erfindung schon her ist"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit der vorgegebenen Rechnung „2027 minus Jahr“ und gerundet auf Zehner",
+     "erw": "mit einer selbst gewählten zweiten Erfindung und dem Abstand zwischen beiden"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an der sechs Meter langen Zeitschnur",
+     "mass": "maßstabsgerecht",
+     "inhalt": "die Karte einer Erfindung",
+     "op": "einordnen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Maßband und den Marken für 100 Jahre",
+     "erw": "mit einer Umrechnung für das eigene Geburtsjahr als zweite Marke"
+    },
+    "quelle": {
+     "id": "th26-s-12",
+     "t": "eine Zeitleiste lesen, erstellen und darauf Ereignisse anhand von Quellen und Darstellungen einordnen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an der fertigen Zeitschnur",
+     "mass": "mit einem Beispiel",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "dass viele bekannte Erfindungen erst wenige hundert Jahre alt sind"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Viele Karten hängen dicht beieinander, weil sie …“ und Zeigen an der Schnur",
+     "erw": "mit einem Zahlenvergleich zwischen Rad und Buchdruck"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Beispiel der eigenen Erfindung",
+     "mass": "begründet",
+     "inhalt": "die Folgen für Menschen und Umwelt",
+     "op": "bewerten"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit den Stichwörtern Arbeit, Wege, Nachrichten, Energie und Berufe",
+     "erw": "mit einer Idee, wie die Erfindung weiterentwickelt werden kann, damit ein Nachteil kleiner wird"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [],
+    "lehrer": "Heftet drei Karten ungeordnet an die Tafel: Auto, Buchdruck, Computer.\nFragt: „Was gab es zuerst? Wie weit liegen die Erfindungen auseinander?“\nLässt drei Kinder die Karten auf einem Tafelstrich anordnen und lässt die Lage zunächst so stehen.",
+    "kinder": "Vermuten die Reihenfolge und die Abstände, zum Beispiel „Der Buchdruck ist viel älter als das Auto“.\nHängen die Karten um und erklären, warum.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel mit einem langen Strich"
+     }
+    ],
+    "kommentar": "Die Vermutung macht sichtbar, wie die Kinder Abstände in der Zeit einschätzen. Am Ende der Stunde können sie ihre erste Anordnung selbst korrigieren."
+   },
+   {
+    "phase": "Hinführung",
+    "min": 12,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vormachen",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Spannt die sechs Meter lange Schnur durch den Raum und markiert ein Ende mit „heute“.\nErklärt den Maßstab: „Ein Meter ist 1 000 Jahre. Zehn Zentimeter sind 100 Jahre. Ein Zentimeter sind 10 Jahre.“\nLegt die Meterstellen gemeinsam fest und hängt die Karte Rad bei fünf Metern auf.\nRechnet am Buchdruck laut vor: „2027 minus 1450 sind 577, gerundet 580 Jahre. Das sind 58 Zentimeter.“",
+    "kinder": "Messen die Meterstellen mit dem Maßband und zählen die Jahrtausende mit.\nRechnen beim Buchdruck mit und zeigen 58 Zentimeter am Maßband.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Schnur, mindestens 6 m, Maßband, Wäscheklammern"
+     }
+    ],
+    "kommentar": "Erst ein gemeinsames Beispiel, dann eigene Rechnungen. Der Maßstab verbindet Zeit mit einer Länge, die man sehen und abschreiten kann."
+   },
+   {
+    "phase": "Erarbeitung I: Unser Platz auf der Schnur",
+    "min": 18,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Teilt sechs Gruppen je eine Erfindungskarte aus: Dampfmaschine, Laufmaschine, Telefon, Auto, Computer, Smartphone.\nStellt das Blatt „Unser Platz auf der Zeitschnur“ vor und klärt „runden auf Zehner“.\nBerät beim Rechnen und lässt jede Gruppe erst rechnen, dann messen, dann aufhängen.",
+    "kinder": "Rechnen aus, wie lange ihre Erfindung her ist, runden und bestimmen die Zentimeter.\nMessen vom Ende „heute“ aus und hängen ihre Karte auf.\nSchnelle Gruppen suchen eine Marke für ihr eigenes Geburtsjahr.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Jede Gruppe verantwortet eine Karte, die am Ende gebraucht wird. Die Rechnung wird durch das Messen geprüft: Liegen Karten an unerwarteter Stelle, lohnt das Nachrechnen.",
+    "auftrag": [
+     "15 Minuten",
+     "Rechnet, messt und hängt eure Karte auf.",
+     "In der Gruppe, eine Person rechnet, eine misst, eine hängt auf, eine prüft.",
+     "Beispiel Buchdruck an der Tafel, Maßstab auf dem Blatt",
+     "Fertig, wenn eure Karte an der Schnur hängt und die Zahlen auf dem Blatt stehen.",
+     "Die Nachbargruppe misst nach.",
+     "Blatt „Unser Platz auf der Zeitschnur“"
+    ]
+   },
+   {
+    "phase": "Sicherung: Was zeigt die Schnur?",
+    "min": 14,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Lässt jede Gruppe ihre Karte nennen, in der Reihenfolge von früher nach heute.\nFragt: „Was fällt euch auf?“ und „Warum passen die Karten ganz rechts kaum nebeneinander?“\nZeigt die Vermutung vom Anfang und lässt sie verbessern.\nHält fest: „Das Rad ist sehr alt. Viele Erfindungen, die wir kennen, sind noch jung.“",
+    "kinder": "Stellen ihre Karte vor, zum Beispiel „Unser Auto gibt es seit ungefähr 140 Jahren“.\nBemerken: „Zwischen Rad und Buchdruck ist viel Platz, danach wird es eng.“\nOrdnen die Tafelkarten neu und begründen.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Zeitschnur mit den acht Karten"
+     }
+    ],
+    "kommentar": "Die Lücke von über vier Metern und das Gedränge am Ende sind nur im richtigen Maßstab sichtbar. Sie sind der eigentliche Gewinn der Stunde."
+   },
+   {
+    "phase": "Bewegungspause",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [],
+    "lehrer": "Ruft Zeitsprünge: „Rad, Buchdruck, Smartphone!“ Die Kinder stellen die Bewegung dazu dar.",
+    "kinder": "Stehen auf, drehen beim Rad die Arme, drücken beim Buchdruck die Hände aufeinander, wischen beim Smartphone über die Hand.",
+    "medien": [],
+    "kommentar": "Die kurze Bewegung wiederholt die Reihenfolge und macht den Kopf frei für das Nachdenken über Folgen."
+   },
+   {
+    "phase": "Erarbeitung II: Folgen und Lupe",
+    "min": 25,
+    "soz": [
+     "ea",
+     "ga"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Think-Pair-Share",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Fragt: „Was wurde durch eure Erfindung leichter? Was wurde schwieriger?“\nGibt ein Beispiel: „Durch den Buchdruck gab es mehr Lesestoff. Der Beruf des Setzers ist später weggefallen.“\nVerteilt die Zeitleiste als Lupe für die letzten Jahrhunderte und fragt: „Wo läge hier das Rad?“\nLässt nach der Stillarbeit in der Gruppe die Vor- und Nachteile vergleichen.",
+    "kinder": "Schreiben zuerst allein einen Vorteil und einen Nachteil ihrer Erfindung auf.\nVergleichen in der Gruppe und einigen sich auf den wichtigsten Punkt.\nTragen die Erfindungen in die Zeitleiste ein und begründen: „Das Rad passt nicht auf die Leiste, es läge weit links.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b3"
+     }
+    ],
+    "kommentar": "Die Kinder bewerten nicht nur, ob eine Erfindung „gut“ ist, sondern für wen und womit. So erleben sie, dass dieselbe Erfindung Vorteile und Nachteile haben kann.",
+    "auftrag": [
+     "20 Minuten",
+     "Schreibt Folgen auf und füllt die Zeitleiste aus.",
+     "Erst allein, dann in der Gruppe",
+     "Stichwörter auf dem Blatt, Wortspeicher der Zeitleiste",
+     "Fertig, wenn ein Vorteil, ein Nachteil und die Zeitleiste ausgefüllt sind.",
+     "Vergleicht in der Gruppe, ob der Nachteil wirklich zu eurer Erfindung passt.",
+     "Blätter „Unser Platz auf der Zeitschnur“ (Folgen) und „Die Lupe“"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Fragt: „Was hat dich an der Schnur überrascht?“\nFragt weiter: „Welche Erfindung möchtest du verbessern und warum?“\nLässt mit dem Daumen einschätzen: „Ich kann erklären, wie ich eine Karte an die richtige Stelle hänge.“",
+    "kinder": "Antworten zum Beispiel: „Dass das Auto noch gar nicht so alt ist.“\nNennen eine Verbesserung, zum Beispiel ein Auto, das weniger Energie braucht.\nSchätzen sich ein.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Zeitschnur"
+     }
+    ],
+    "kommentar": "Das Blitzlicht sichert die Einsicht in eigenen Worten. Die Daumenprobe zeigt, wer beim Maßstab noch Unterstützung braucht."
+   }
+  ],
+  "material": "Blatt „Erfindungskarten“ einmal gedruckt und ausgeschnitten, Karten Auto, Buchdruck und Computer zusätzlich für die Tafel\nSchnur oder Wäscheleine, mindestens 6 m, Wäscheklammern, Maßbänder oder Meterstäbe\nBlätter „Unser Platz auf der Zeitschnur“ und „Die Lupe“ je Kind\nVorher: Raum oder Flur mit 6 m Länge freiräumen, ein Ende als „heute“ kennzeichnen\nWird die Stunde nach 2027 gehalten: aktuelles Jahr in der Rechnung ersetzen",
+  "notizen": "Didaktischer Schwerpunkt\n– Im Mittelpunkt stehen die Abstände in der Zeit: Die Reihenfolge allein zeigt nicht, wie weit die Erfindungen auseinander liegen. Erst der Maßstab macht das sichtbar.\n– Die Folgen werden an einer Erfindung abgewogen, nicht an allen.\n– Beim Rad genügt die Angabe „über 5 000 Jahre“, die Karte hängt bei fünf Metern.\n\nDifferenzierung\n– Basis: vorgegebene Rechnung, Zahlen in der Stellenwerttafel untereinander schreiben, Messen mit Partner, Stichwörter für die Folgen.\n– Erweitert: Abstand zweier Erfindungen berechnen, eigenes Geburtsjahr einordnen, Verbesserung für einen Nachteil erfinden.\n– Sprache: „vor ungefähr … Jahren“, „länger her als“, „ein Vorteil ist, dass …“ an der Tafel.\n\nWenn die Zeit knapp wird\n– Die Lupe wird zur Hausaufgabe, die Folgen werden nur mündlich in der Gruppe besprochen.",
+  "sachanalyse": "Zeit ordnen\n– Kinder lernen, Erfindungen auf einer Zeitleiste einzuordnen und ihre Folgen für Lebensweise und Umwelt zu bewerten [[lpslsa26 30]]\n– Ein Zeitstrahl hilft, zeitliche Abfolgen geordnet darzustellen [[lpslsa26 13]]\n– Ein Jahrhundert sind 100 Jahre, das 20. Jahrhundert umfasst die Jahre 1901 bis 2000 [[chjh]]\n– Ein Jahrtausend sind 1 000 Jahre [[chjt]]\nDie Erfindungen der Stunde\n– Das Rad gibt es seit dem 4. Jahrtausend v. Chr., es ermöglichte den Transport mit dem Wagen [[lmhbc]] [[dpbrad]]\n– Johannes Gutenberg entwickelte um 1450 in Mainz den Buchdruck mit beweglichen Lettern [[pwbuch]]\n– James Watt verbesserte die Dampfmaschine, sein Patent stammt von 1769 [[dmwat]]\n– Karl von Drais fuhr 1817 erstmals mit seiner Laufmaschine, dem Ursprung des Fahrrads [[spfahr]]\n– Philipp Reis baute um 1860 das erste funktionierende Telefon [[goeerf]]\n– Carl Benz baute 1886 das erste funktionsfähige Automobil mit Verbrennungsmotor [[dmben]]\n– Konrad Zuses Z3 von 1941 gilt als erster funktionsfähiger, frei programmierbarer Computer [[dpmazu]]\n– Das erste Smartphone kam 1994 auf den Markt [[tfsmart]]\nFolgen von Erfindungen\n– Erfindungen erleichtern Arbeit und Transport und verbreiten Informationen [[prsu13 68]]\n– Sie können die Umwelt durch höheren Energiebedarf belasten oder Berufe wegfallen lassen, etwa den Setzer [[prsu13 68]]\n– Nach dem Buchdruck wurde bald an rund 250 Orten in Europa gedruckt, auf Messen und Märkten gab es Lesestoff zu kaufen [[dnbau]]",
+  "lernvoraussetzungen": "Die Kinder können im Zahlenraum bis 10 000 schriftlich oder halbschriftlich subtrahieren, auf Zehner runden und mit dem Maßband messen. Eine Zeitleiste zum eigenen Leben ist oft bekannt, große Zeiträume sind dagegen schwer vorstellbar.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Jahreszahlen voneinander subtrahieren und auf Zehner runden",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "Längen in Zentimetern und Metern messen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "die Wörter früher, heute und Jahrhundert sicher verwenden",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "in der Gruppe Aufgaben verteilen und Ergebnisse prüfen",
+     "kb": "selbst",
+     "tz": [
+      2,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Alle Erfindungen aus früherer Zeit sind ungefähr gleich alt."
+    },
+    {
+     "t": "Eine Erfindung hat nur Vorteile."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Rechenweg mit Beispiel an der Tafel stehen lassen",
+     "art": "diff"
+    },
+    {
+     "t": "Zweite Erfindung und eigenes Geburtsjahr für schnelle Gruppen",
+     "art": "diff"
+    },
+    {
+     "t": "Schnur, Maßbänder und Klammern vor der Stunde bereitlegen",
+     "art": "material"
+    },
+    {
+     "t": "Satzanfänge für Vor- und Nachteile anbieten",
+     "art": "sprache"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann mit Hilfe der Erfindungskarte rechnerisch richtig berechnen, wie lange eine Erfindung schon her ist.",
+   "Der Schüler kann an der sechs Meter langen Zeitschnur maßstabsgerecht die Karte einer Erfindung einordnen.",
+   "Der Schüler kann an der fertigen Zeitschnur mit einem Beispiel erklären, dass viele bekannte Erfindungen erst wenige hundert Jahre alt sind.",
+   "Der Schüler kann am Beispiel der eigenen Erfindung begründet die Folgen für Menschen und Umwelt bewerten."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Erfindungskarten",
+   "s": {
+    "titel": "Erfindungskarten zum Ausschneiden",
+    "groesse": 14
+   },
+   "bs": [
+    {
+     "typ": "begriffskarten",
+     "karten": "Rad | vor über 5 000 Jahren: Mit dem Wagen kann man Lasten fahren.\nBuchdruck | um 1450: Gutenberg druckt mit beweglichen Buchstaben.\nDampfmaschine | 1769: James Watt verbessert sie.\nLaufmaschine | 1817: Karl von Drais fährt damit, ein Vorläufer des Fahrrads.\nTelefon | um 1860: Philipp Reis baut ein Telefon.\nAuto | 1886: Carl Benz baut ein Auto mit Motor.\nComputer | 1941: Konrad Zuse baut den Computer Z3.\nSmartphone | 1994: Das erste Smartphone kommt in die Läden.",
+     "inhalt": "worterkl",
+     "proSeite": "8",
+     "artikel": false,
+     "schnitt": true,
+     "quelle": false
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Unser Platz auf der Zeitschnur",
+   "s": {
+    "titel": "Unser Platz auf der Zeitschnur",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "typ": "kasten",
+     "titel": "Unser Maßstab",
+     "text": "1 m = 1 000 Jahre   ·   10 cm = 100 Jahre   ·   1 cm = 10 Jahre\nBeispiel Buchdruck: 2027 − 1450 = 577, gerundet 580 Jahre, also 58 cm.",
+     "stil": "info"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Unsere Erfindung: Wie viele Jahre ist sie her? Rechne 2027 minus Jahr. Runde auf Zehner.",
+     "niveau": 1,
+     "z": 1,
+     "loesung": "Beispiel Auto: 2027 − 1886 = 141, gerundet 140 Jahre."
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Wie viele Zentimeter messen wir von „heute“ aus?",
+     "niveau": 1,
+     "z": 1,
+     "loesung": "Auto: 14 cm."
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Wie viele Zentimeter liegen zwischen eurer Karte und dem Buchdruck (58 cm)?",
+     "niveau": 2,
+     "z": 1,
+     "loesung": "Auto: 58 cm − 14 cm = 44 cm, also 440 Jahre."
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Ein Vorteil (denkt an Arbeit, Wege, Nachrichten):",
+     "niveau": 1,
+     "z": 2,
+     "loesung": "Auto: Menschen kommen leichter und schneller an andere Orte."
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Ein Nachteil (denkt an Energie, Umwelt, Berufe):",
+     "niveau": 2,
+     "z": 2,
+     "loesung": "Auto: Es braucht viel Energie und kann die Umwelt belasten."
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Wie könnte man die Erfindung verbessern, damit der Nachteil kleiner wird?",
+     "niveau": 3,
+     "z": 2,
+     "loesung": "Zum Beispiel: ein Auto, das weniger Energie braucht."
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "name": "Die Lupe",
+   "s": {
+    "titel": "Die Lupe: die letzten Jahrhunderte",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "typ": "zeitleiste",
+     "anw": "Trage ein, welche Erfindung zu welchem Jahr gehört.",
+     "vorlage": "eigen",
+     "modus": "ereignisse",
+     "schritt": 100,
+     "von": 1400,
+     "bis": 2000,
+     "wortspeicher": true,
+     "eigenEv": "1450 | Buchdruck\n1769 | Dampfmaschine\n1817 | Laufmaschine\n1886 | Auto\n1941 | Computer\n1994 | Smartphone"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Wo läge das Rad auf dieser Leiste? Erkläre.",
+     "niveau": 3,
+     "z": 3,
+     "loesung": "Gar nicht auf dem Blatt. Es ist über 5 000 Jahre alt und läge weit links von 1450."
+    }
+   ]
+  }
+ ]
+}

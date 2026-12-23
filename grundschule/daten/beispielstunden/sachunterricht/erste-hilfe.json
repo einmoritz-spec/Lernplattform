@@ -1,0 +1,451 @@
+{
+ "thema": "sachunterricht/erste-hilfe",
+ "titel": "„Wo ist es passiert?“ So holst du mit der 112 Hilfe",
+ "kurz": "Die Kinder beantworten im Rollenspiel die Fragen der Leitstelle und erfahren, warum man beim Notruf nicht sofort auflegt.",
+ "klasse": "2",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Grundregeln eines Notrufs beschreiben",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-6",
+    "t": "Grundregeln eines Notrufs beschreiben"
+   }
+  },
+  "kinderziel": "Heute lerne ich, wie ich mit der 112 Hilfe holen kann.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Hilfe der Notrufkarte",
+     "mass": "richtig",
+     "inhalt": "die Notrufnummer 112 und die Leitstelle",
+     "op": "nennen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit der großen 112 und dem Bild eines Telefons an der Tafel",
+     "erw": "und außerdem erklären, wann man die 110 wählt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "im Rollenspiel",
+     "mass": "vollständig",
+     "inhalt": "die Fragen der Leitstelle",
+     "op": "beantworten"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den vier Frage-Bildkarten und der Situation Beule",
+     "erw": "mit der Situation Sturz vom Klettergerüst, ohne die Karten anzusehen"
+    },
+    "quelle": {
+     "id": "th15-s-22",
+     "t": "bei Gefahr durch Rauch, Feuer oder Unfall einen Notruf absetzen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "als Beobachter im Rollenspiel",
+     "mass": "genau",
+     "inhalt": "mit der Checkliste den Notruf eines Partnerkindes",
+     "op": "überprüfen"
+    },
+    "th": [
+     "sozial",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "indem das Kind nur die vier Fragen abhakt",
+     "erw": "und dem Partnerkind eine freundliche Rückmeldung mit einem Tipp geben"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Beispiel eines Unfalls",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum man beim Notruf nicht sofort auflegen darf"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Ich lege nicht auf, weil …“",
+     "erw": "und dabei auch sagen, was man in der Wartezeit für das verletzte Kind tun kann"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Erzählen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Erzählt ruhig: „Auf dem Spielplatz fällt Mia vom Klettergerüst. Ihr Arm tut sehr weh. Kein Erwachsener ist in der Nähe. Was kannst du tun?“\nSammelt Ideen und lenkt auf „Hilfe holen“.\nZeigt eine große 112 und erklärt: „Diese Nummer ruft Feuerwehr und Rettungsdienst. Sie kostet nichts, auch vom Handy.“",
+    "kinder": "Überlegen und nennen Ideen, zum Beispiel „Einen Erwachsenen rufen“ oder „Anrufen“.\nLesen die 112 und zeigen sie mit den Fingern.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "große Karte mit der 112"
+     },
+     {
+      "typ": "frei",
+      "name": "Puppe als verletztes Kind"
+     }
+    ],
+    "kommentar": "Die Situation ist vorstellbar und die Kinder sollen nicht behandeln, sondern Hilfe holen. Wer schon einen Notfall erlebt hat, darf erzählen, muss aber nicht."
+   },
+   {
+    "phase": "Erarbeitung",
+    "min": 10,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1,
+     2,
+     4
+    ],
+    "lehrer": "Spielt die Leitstelle und fragt ein Kind: „Notruf, wo ist es passiert?“, „Was ist passiert?“, „Wie viele sind verletzt?“, „Was ist verletzt?“\nLegt zu jeder Frage eine Bildkarte an die Tafel.\nLegt absichtlich sofort nach einer Antwort auf und fragt: „Was fehlt der Leitstelle jetzt?“\nSagt: „Ich lege erst auf, wenn die Leitstelle es sagt.“\nZeigt kurz die 110: „Damit ruft man die Polizei. Wenn jemand verletzt ist, wählen wir die 112.“",
+    "kinder": "Antworten auf die Fragen mit dem Beispiel Mia.\nErklären, warum das Auflegen schadet: Die Leitstelle kann nichts mehr fragen.\nSprechen die vier Fragen im Chor nach und zeigen dazu vier Finger.\nOrdnen an Beispielen zu: 110 Polizei, 112 Feuerwehr und Rettungsdienst.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "vier Frage-Bildkarten (Ort, was, wie viele, Verletzung) und eine Karte „Warten“"
+     },
+     {
+      "typ": "frei",
+      "name": "Spieltelefon"
+     }
+    ],
+    "kommentar": "Das Vormachen mit dem absichtlichen Fehler zeigt den Grund für die Regel, die sonst nur auswendig gelernt würde. Die vier Finger geben eine Merkhilfe."
+   },
+   {
+    "phase": "Übung: Notruf spielen",
+    "min": 15,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Rollenspiel",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Erklärt die drei Rollen: Anrufer, Leitstelle, Beobachter, und spielt eine Runde kurz vor.\nSagt deutlich: „Zum Üben rufen wir nie wirklich die 112 an. Wir nehmen nur das Spieltelefon.“\nGeht herum, hört zu und erinnert: „Sprich langsam, hör genau zu, antworte ganz.“",
+    "kinder": "Ziehen eine Situationskarte und spielen den Notruf, Rücken an Rücken.\nDie Leitstelle stellt die Fragen vom Bogen, der Beobachter hakt ab.\nTauschen die Rollen, bis jedes Kind angerufen hat.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe ein Spieltelefon"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     },
+     {
+      "typ": "werkz",
+      "ref": "gruppen",
+      "name": "Gruppen bilden"
+     },
+     {
+      "typ": "thema",
+      "ref": "sachunterricht/erste-hilfe?abschnitt=versuche",
+      "name": "Versuch „Notruf üben“"
+     }
+    ],
+    "kommentar": "Nur wer selbst gefragt wird, erlebt, ob die Antworten reichen. Rücken an Rücken ist das Gespräch wie am Telefon: Gesten helfen nicht, die Worte müssen stimmen.",
+    "auftrag": [
+     "12 Minuten",
+     "Spielt den Notruf mit verteilten Rollen und tauscht danach.",
+     "In der Dreiergruppe",
+     "Fragen und Checkliste auf dem Bogen, Bildkarten an der Tafel",
+     "Fertig, wenn jedes Kind einmal angerufen hat.",
+     "Der Beobachter sagt, welche Frage noch fehlt.",
+     "Rollenspiel mit Blatt „Notruf üben“"
+    ]
+   },
+   {
+    "phase": "Sicherung",
+    "min": 5,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Teilt das Blatt „Meine Notruf-Karte“ aus und liest die Sätze einmal vor.\nHilft beim Schreiben.",
+    "kinder": "Setzen die Wörter ein und beantworten die Sternaufgabe, die sie sich zutrauen.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     }
+    ],
+    "kommentar": "Die eigene Karte sichert die Nummer und die Regel und kann zu Hause neben das Telefon gehängt werden.",
+    "auftrag": [
+     "4 Minuten",
+     "Fülle deine Notruf-Karte aus.",
+     "Allein",
+     "Wortspeicher auf dem Blatt, Bildkarten an der Tafel",
+     "Fertig, wenn alle Lücken voll sind.",
+     "Lies deine Karte dem Nachbarkind vor.",
+     "Blatt „Meine Notruf-Karte“"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Fragt: „Welche Frage war beim Spielen am schwersten?“\nFragt: „Was kannst du für Mia tun, während du wartest?“\nLässt mit dem Daumen zeigen: „Ich traue mich, Hilfe zu holen.“\nSagt: „Wenn du unsicher bist, hole zuerst einen Erwachsenen.“",
+    "kinder": "Nennen die schwierigste Frage, oft den genauen Ort.\nSchlagen vor: „Sie trösten und bei ihr bleiben.“\nSchätzen sich mit dem Daumen ein.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Puppe als verletztes Kind"
+     },
+     {
+      "typ": "frei",
+      "name": "vier Frage-Bildkarten"
+     }
+    ],
+    "kommentar": "Das Trösten gehört zum Helfen und nimmt die Sorge, mehr tun zu müssen. Die Daumenprobe zeigt, wer noch ein weiteres Üben braucht."
+   }
+  ],
+  "material": "Für die Tafel: große Karte mit der 112, vier Frage-Bildkarten (Ort, Ereignis, Anzahl, Verletzung), Karte „Warten“\nJe Dreiergruppe: ein Spieltelefon oder ausgeschaltetes altes Handy, ein Blatt 1\nPuppe als verletztes Kind\nVorher: Eltern kurz informieren und bei Kindern mit belastenden Erlebnissen behutsam vorgehen.",
+  "notizen": "Didaktischer Schwerpunkt\n– Hilfe holen, nicht behandeln: Die Kinder sagen der Leitstelle, was sie wissen muss, und warten am Telefon.\n– Kühlen, Seitenlage und Verbände sind eigene Stunden.\n\nSicherheit\n– Nie zum Üben die echte 112 wählen. Spieltelefone oder ausgeschaltete alte Handys nehmen und klar sagen, dass nur gespielt wird.\n– Beim Nasenbluten den Kopf nicht nach hinten legen, falls Kinder danach fragen.\n– Wenn ein Kind von einem eigenen Notfall berichtet, in Ruhe zuhören und nach der Stunde nachfragen.\n\nDifferenzierung\n– Basis: Situation Beule, Bildkarten an der Tafel, nur abhaken als Beobachter, Satzanfänge.\n– Erweitert: Situation Sturz mit Armschmerzen, Rückmeldung geben, 110 und 112 unterscheiden.\n– Sprache: Die Wörter Leitstelle, verletzt, auflegen und warten mit Bild an die Tafel.\n\nWenn die Zeit knapp wird\n– Die Sicherung entfällt als Blatt und wird mündlich mit den vier Fingern wiederholt.",
+  "sachanalyse": "Hilfe holen\n– Bei einem Notfall wird über die 112 der Notruf abgesetzt [[dguveh 18]]\n– 112: Feuerwehr und Rettungsdienst, kostenlos über Festnetz und Handy, europaweit gültig [[dguveh 8]]\n– 110 ist die Nummer der Polizei [[johnot]]\n– Verletzte Kinder werden angesprochen und getröstet [[dguveh 19–20]]\n\nWas die Leitstelle wissen muss\n– Wo ist es passiert und was ist passiert? [[dguveh 8]]\n– Wie viele Verletzte gibt es, bei Kindern auch das ungefähre Alter, und welche Verletzungen? [[dguveh 8]]\n– Nicht auflegen, auf Rückfragen warten, bis die Leitstelle das Gespräch beendet [[dguveh 8]]\n\nBis die Hilfe kommt\n– Verletzte beruhigen, zudecken und ständig betreuen [[dguveh 89–90]]\n– Sturz mit Verdacht auf Knochenbruch: beruhigen, möglichst nicht bewegen, Notruf 112 [[dguveh 89–90]]\n– Bei einer Beule kühlen, das Kühlpack nie direkt auf die Haut legen [[dguveh 86]]",
+  "lernvoraussetzungen": "Die Kinder haben oft schon von 110 und 112 gehört, verwechseln sie aber. Ihre eigene Adresse oder den Ort nennen können nicht alle sicher. Kurze Rollenspiele in Kleingruppen sind bekannt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "die Ziffern 1 und 2 lesen und auf einem Telefon tippen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "auf eine Frage mit einem ganzen Satz antworten",
+     "kb": "methode",
+     "tz": [
+      2,
+      4
+     ]
+    },
+    {
+     "t": "beim Zuhören nicht dazwischenreden",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "einen Ort in der Schule oder zu Hause beschreiben",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Beim Notruf sagt man kurz Bescheid und legt sofort auf."
+    },
+    {
+     "t": "Die 110 und die 112 sind für dasselbe."
+    },
+    {
+     "t": "Kinder dürfen nicht die 112 anrufen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Frage-Bildkarten an der Tafel für Kinder, die Hilfe brauchen",
+     "art": "diff"
+    },
+    {
+     "t": "Schwerere Situationskarte für sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Notrufwörter mit Bild zeigen und gemeinsam sprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Spieltelefone und Rollenkarten vorher bereitlegen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann mit Hilfe der Notrufkarte richtig die Notrufnummer 112 und die Leitstelle nennen.",
+   "Der Schüler kann im Rollenspiel vollständig die Fragen der Leitstelle beantworten.",
+   "Der Schüler kann als Beobachter im Rollenspiel genau mit der Checkliste den Notruf eines Partnerkindes überprüfen.",
+   "Der Schüler kann am Beispiel eines Unfalls mit eigenen Worten begründen, warum man beim Notruf nicht sofort auflegen darf."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Notruf üben",
+   "s": {
+    "titel": "Wir üben den Notruf",
+    "groesse": 15,
+    "lin": "3"
+   },
+   "bs": [
+    {
+     "typ": "kasten",
+     "titel": "Situation ⭐",
+     "text": "Tom ist auf dem Schulhof gegen eine Tür gelaufen. Er hat eine große Beule an der Stirn.",
+     "stil": "info"
+    },
+    {
+     "typ": "kasten",
+     "titel": "Situation ⭐⭐",
+     "text": "Mia ist auf dem Spielplatz am Waldweg vom Klettergerüst gefallen. Ihr Arm tut sehr weh. Sie weint.",
+     "stil": "idee"
+    },
+    {
+     "typ": "tabelle",
+     "anw": "Leitstelle: Frage. Beobachter: Hake ab.",
+     "zellen": [
+      [
+       "Die Leitstelle fragt",
+       "gesagt?"
+      ],
+      [
+       "Wo ist es passiert?",
+       ""
+      ],
+      [
+       "Was ist passiert?",
+       ""
+      ],
+      [
+       "Wie viele sind verletzt?",
+       ""
+      ],
+      [
+       "Was ist verletzt?",
+       ""
+      ],
+      [
+       "Hat das Kind gewartet?",
+       ""
+      ]
+     ],
+     "zl": 6,
+     "sp": 2,
+     "kopf": true,
+     "breiten": "inhalt",
+     "zh": 10
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Gib dem Anrufer einen freundlichen Tipp.",
+     "niveau": 2,
+     "z": 2,
+     "loesung": "Zum Beispiel: Sag zuerst den Ort ganz genau."
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Meine Notruf-Karte",
+   "s": {
+    "titel": "Meine Notruf-Karte",
+    "groesse": 16,
+    "lin": "3"
+   },
+   "bs": [
+    {
+     "typ": "lueckentext",
+     "anw": "Setze ein.",
+     "text": "Bei einem Notfall wähle ich die [112]. Ich sage, [wo] es passiert ist und [was] passiert ist. Ich lege nicht [auf], bis die [Leitstelle] das sagt.",
+     "speicher": true
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Warum legst du nicht sofort auf?",
+     "niveau": 1,
+     "z": 2,
+     "loesung": "Die Leitstelle hat vielleicht noch Fragen."
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Was kannst du für das verletzte Kind tun, während du wartest?",
+     "niveau": 2,
+     "z": 3,
+     "loesung": "Ich tröste es, spreche mit ihm und bleibe bei ihm."
+    }
+   ]
+  }
+ ]
+}

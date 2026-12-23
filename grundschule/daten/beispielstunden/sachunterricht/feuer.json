@@ -1,0 +1,490 @@
+{
+ "thema": "sachunterricht/feuer",
+ "titel": "Warum geht die Kerze unter dem Glas aus? Was ein Feuer braucht",
+ "kurz": "Die Kinder stülpen Gläser über Teelichter, messen die Brenndauer und erklären mit dem Verbrennungsdreieck, wie man ein Feuer löscht.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Die Voraussetzungen eines Feuers mit Versuchen erforschen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-8",
+    "t": "physikalische und chemische Phänomene mit Hilfe von Versuchen und Experimenten erforschen in Bezug auf"
+   }
+  },
+  "kinderziel": "Heute finden wir heraus, was ein Feuer braucht und wie es wieder ausgeht.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Versuch mit Teelichtern und Gläsern",
+     "mass": "sorgfältig nach den Feuerregeln",
+     "inhalt": "die Brenndauer unter drei verschieden großen Gläsern",
+     "op": "messen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "I",
+    "quelle": {
+     "id": "th26-s-8",
+     "t": "mit Geräten und Materialien bei Versuchen und Experimenten sorgsam umgehen"
+    },
+    "diff": {
+     "an": true,
+     "basis": "mit fester Aufgabe im Team (zählen oder Stoppuhr bedienen) und der vorbereiteten Tabelle",
+     "erw": "mit drei Messungen je Glas und dem Prüfen, ob die Reihenfolge gleich bleibt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "anhand der eigenen Messwerte",
+     "mass": "in eigenen Worten",
+     "inhalt": "den Zusammenhang zwischen Glasgröße und Brenndauer",
+     "op": "erklären"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Je größer das Glas ist, desto …“ und dem Wort Sauerstoff",
+     "erw": "mit einer begründeten Vorhersage für ein noch größeres Glas"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Hilfe des Verbrennungsdreiecks",
+     "mass": "richtig",
+     "inhalt": "die drei Voraussetzungen eines Feuers",
+     "op": "benennen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Wortspeicher und dem Dreieck an der Tafel",
+     "erw": "mit einem Beispiel zu jeder Voraussetzung und der Bedeutung des richtigen Mengenverhältnisses"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an Beispielen aus dem Alltag",
+     "mass": "begründet",
+     "inhalt": "",
+     "op": "entscheiden",
+     "nach": "welche Voraussetzung beim Löschen weggenommen wird"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit Ankreuzen zu vier Situationen und dem Dreieck als Hilfe",
+     "erw": "mit der Erklärung, warum man brennendes Fett nicht mit Wasser löschen darf"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [],
+    "lehrer": "Zündet auf einer feuerfesten Unterlage ein Teelicht an, stellt ein Glas daneben und wartet. Der Eimer Wasser steht sichtbar bereit.\nFragt: „Was braucht diese Flamme, damit sie brennt?“\nHält die Ideen ohne Wertung an der Tafel fest und schreibt die Forscherfrage dazu: Was braucht ein Feuer?",
+    "kinder": "Beschreiben, was sie sehen, hören und spüren.\nNennen Vermutungen, zum Beispiel „Die Kerze braucht Wachs“, „Sie braucht Hitze“ oder „Sie braucht Luft“.\nLesen die Forscherfrage.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Teelicht, großes Glas, feuerfeste Unterlage, Eimer Wasser"
+     }
+    ],
+    "kommentar": "Die echte Flamme holt Vorwissen und Respekt zugleich hervor. Die Vermutungen bleiben stehen, damit die Kinder sie am Ende selbst prüfen und ergänzen können."
+   },
+   {
+    "phase": "Hinführung",
+    "min": 10,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Bespricht die Feuerregeln vom Blatt: Haare zusammenbinden, Ärmel hochschieben, nur die Lehrkraft zündet an, das Glas nach dem Versuch nicht sofort anfassen.\nMacht vor, wie das Glas gerade von oben über das Teelicht gesetzt wird und wie laut mitgezählt wird.\nStellt drei Gläser nebeneinander und fragt: „Welche Kerze geht zuerst aus?“",
+    "kinder": "Lesen die Regeln vor und wiederholen sie mit eigenen Worten.\nDenken allein nach, tauschen sich zu zweit aus und schreiben ihre Vermutung auf den Forscherbogen.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "drei Gläser: klein, mittel, groß"
+     }
+    ],
+    "kommentar": "Die Regeln werden vor dem ersten Feuer geklärt und bleiben sichtbar. Die aufgeschriebene Vermutung macht die Messung später zu einer echten Prüfung."
+   },
+   {
+    "phase": "Erarbeitung",
+    "min": 30,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch",
+     "Beobachten"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Verteilt Unterlage, Teelicht und drei Gläser. Zündet an jedem Tisch das Teelicht an und bleibt dabei in Reichweite.\nFragt beim Herumgehen: „Woran merkst du, dass die Flamme ausgeht?“ und „Warum, glaubst du, brennt sie im großen Glas länger?“\nGibt schnellen Gruppen den Auftrag, jedes Glas noch einmal zu messen.",
+    "kinder": "Setzen nacheinander die drei Gläser über die Flamme, zählen die Sekunden mit der Stoppuhr und tragen die Zeiten ein.\nLüften das Glas, bevor die nächste Messung beginnt, und lassen die Kerze neu anzünden.\nErgänzen den Satz „Je größer das Glas ist, desto …“.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Tischgruppe: feuerfeste Unterlage, Teelicht, drei Gläser, Stoppuhr, nasses Tuch"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     },
+     {
+      "typ": "thema",
+      "ref": "sachunterricht/feuer?abschnitt=versuche",
+      "name": "Versuch „Welche Kerze brennt am längsten?“"
+     }
+    ],
+    "kommentar": "Jedes Kind hat eine Aufgabe und erlebt selbst, dass die Größe des Glases die Zeit verändert. Weil nur eine Sache verändert wird, lässt sich der Unterschied auf die Luftmenge zurückführen. Schwankende Zeiten sind normal und werden in der Sicherung besprochen.",
+    "auftrag": [
+     "25 Minuten",
+     "Vermutet, messt die Brenndauer und schreibt die Zeiten auf.",
+     "In der Tischgruppe, jedes Kind hat eine Aufgabe.",
+     "Feuerregeln oben auf dem Bogen, Lehrkraft am Tisch",
+     "Fertig, wenn alle drei Gläser gemessen sind und der Satz ergänzt ist.",
+     "Vergleicht eure Zeiten in der Gruppe.",
+     "Versuch „Kerze unter dem Glas“ mit Forscherbogen"
+    ]
+   },
+   {
+    "phase": "Sicherung",
+    "min": 14,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Vormachen",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Sammelt die Zeiten der Gruppen an der Tafel und fragt: „Was haben alle Gruppen gemeinsam?“ Erklärt: Die Flamme braucht Sauerstoff aus der Luft.\nReibt mit den Kindern die Hände schnell aneinander und fragt: „Was spürt ihr?“\nHält mit der Tiegelzange nacheinander Kieselstein, dicken Holzklotz und Holzspan kurz in eine Flamme.\nZeichnet das Verbrennungsdreieck: brennbares Material, Sauerstoff, Zündtemperatur, in der Mitte das richtige Mengenverhältnis.",
+    "kinder": "Vergleichen die Zeiten: In allen Gruppen geht die Kerze im kleinen Glas zuerst aus.\nSpüren die Wärme beim Reiben und vermuten, dass Feuer Wärme zum Anfangen braucht.\nSagen vor jeder Probe voraus, ob sie brennt: Nur der Holzspan brennt schnell.\nOrdnen die drei Begriffe den Seiten des Dreiecks zu.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel mit Zeittabelle und Dreieck"
+     },
+     {
+      "typ": "frei",
+      "name": "Kieselstein, Holzklotz, Holzspan, Tiegelzange, Kerze"
+     },
+     {
+      "typ": "thema",
+      "ref": "sachunterricht/feuer?abschnitt=versuche",
+      "name": "Versuch „Was brennt?“"
+     }
+    ],
+    "kommentar": "Die Messwerte liefern den Beleg für den Sauerstoff, die Vorführung ergänzt Brennstoff und Zündtemperatur. So entsteht das Dreieck aus Beobachtungen und wird nicht einfach vorgesetzt. Die Proben mit der Flamme zeigt wegen der Gefahr nur die Lehrkraft."
+   },
+   {
+    "phase": "Übung",
+    "min": 20,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Zeigt, wie das Dreieck auseinanderfällt, wenn eine Seite aus Pappe weggenommen wird.\nStellt das Blatt vor: erst den Lückentext, dann vier Löschsituationen, dann die Sternaufgaben. Berät bei der Wahl.\nBittet nach zehn Minuten um einen Vergleich mit dem Nachbarkind.",
+    "kinder": "Füllen den Lückentext aus und kreuzen an, was bei jeder Situation weggenommen wird.\nBearbeiten eine oder beide Sternaufgaben.\nVergleichen und begründen ihre Kreuze im Paar.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "Verbrennungsdreieck aus drei Pappstreifen"
+     }
+    ],
+    "kommentar": "Das Löschen wird nicht neu gelernt, sondern aus dem Dreieck abgeleitet. Die Sternaufgabe zum Fettbrand richtet sich gegen die verbreitete Vorstellung, Wasser lösche jedes Feuer.",
+    "auftrag": [
+     "15 Minuten",
+     "Setze die Wörter ein, kreuze an und erkläre dann mit Stern.",
+     "Zuerst allein, dann mit dem Nachbarkind",
+     "Dreieck an der Tafel und Wortspeicher",
+     "Fertig, wenn Lückentext, vier Kreuze und eine Sternaufgabe bearbeitet sind.",
+     "Vergleiche mit dem Nachbarkind.",
+     "Blatt „Wie geht ein Feuer aus?“"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Kommt auf die Ideen vom Anfang zurück: „Was stimmte, was fehlte noch?“\nStellt eine Situation: „Im Papierkorb brennt es. Was machst du?“ Betont: Du löschst nicht allein, du gehst raus, schließt die Tür und holst Hilfe oder rufst 112.\nLässt mit dem Daumen einschätzen: „Ich kann erklären, was ein Feuer braucht.“",
+    "kinder": "Ergänzen ihre ersten Vermutungen um Sauerstoff und Zündtemperatur.\nBeschreiben, wie sie sich bei einem Brand verhalten.\nSchätzen sich mit dem Daumen ein.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel mit den Vermutungen vom Anfang"
+     }
+    ],
+    "kommentar": "Der Rückblick zeigt den Lernzuwachs. Die Alltagsfrage stellt klar, dass das Wissen über das Löschen kein Auftrag an die Kinder ist, selbst zu löschen."
+   }
+  ],
+  "material": "Je Tischgruppe: feuerfeste Unterlage, Teelicht mit sicherem Stand, drei unterschiedlich große hitzefeste Gläser (klein, mittel, groß), Stoppuhr, nasses Tuch, Rollenkarten, Forscherbogen\nLehrkraft: Feuerzeug oder Streichhölzer, Eimer Wasser, Löschdecke, Tiegelzange, feuerfeste Ablage, Kerze mit sicherem Stand, Kieselstein, dickes Holzstück, Holzspan, drei Pappstreifen als Dreieck\nVorher ausprobieren: Brenndauer mit den eigenen Gläsern messen und prüfen, ob die Unterschiede deutlich genug sind.",
+  "notizen": "Didaktischer Schwerpunkt\n– Die eine Einsicht: Ein Feuer braucht brennbares Material, Sauerstoff und Zündtemperatur; nimmt man eines weg, geht es aus.\n– Notruf, Alarm in der Schule und Feuerwehr sind eigene Stunden.\n– Erwartete Zeiten hängen von Glas und Kerze ab. Gewertet wird die Reihenfolge, nicht die genaue Sekundenzahl.\n\nDifferenzierung\n– Basis: feste Teamrolle, Tabelle zum Ausfüllen, Satzanfang, Dreieck an der Tafel und Ankreuzen.\n– Erweitert: drei Messungen je Glas, Vorhersage für ein größeres Glas, Erklärung zum Fettbrand.\n– Sprache: Sauerstoff, Zündtemperatur, brennbar und ersticken hängen mit Bild an der Tafel.\n\nSicherheit\n– Nur die Lehrkraft zündet an und führt die Proben mit der Flamme vor. Versuche nur auf feuerfester Unterlage, Löschmittel bereit.\n– Lange Haare zusammenbinden, weite Ärmel hochschieben, keine Kunststoffe verbrennen.\n– Die Gläser werden heiß: erst abkühlen lassen oder am unteren Rand mit dem Tuch anfassen.\n– Vorher klären, ob Kinder Angst vor Feuer haben oder Brände erlebt haben. Sie dürfen zuschauen.\n\nWenn die Zeit knapp wird\n– Nur eine Messung je Glas und in der Übung nur Lückentext und Ankreuzen; die Sternaufgaben folgen in der nächsten Stunde.",
+  "sachanalyse": "Was ein Feuer braucht\n– Ein Feuer brennt nur, wenn brennbares Material, Sauerstoff und Zündtemperatur zusammenkommen; in der Mitte des Verbrennungsdreiecks steht das richtige Mengenverhältnis [[lfr 16, 43–44]]\n– Gläser verschiedener Größe zeigen, dass Feuer Brennstoff und Luft braucht; schnelles Händereiben macht die Entzündungstemperatur begreifbar [[lfr 16, 43–44]]\n– Die Flamme erlischt, wenn der Sauerstoffanteil von 21 % auf etwa 16 % gesunken ist; im kleinsten Glas zuerst, im größten zuletzt [[lfr 50–52]]\n– Wie leicht etwas brennt, hängt von Stoff und Form ab: Holzspäne lassen sich anzünden, ein dicker Klotz mit dem Streichholz nicht, ein Kieselstein gar nicht [[lfr 41–42]]\n– Fehlt eine der drei Voraussetzungen, erlischt das Feuer oder kann gar nicht entstehen [[lfr 57]]\n\nLöschen\n– Man löscht, indem man eine Voraussetzung wegnimmt: Luft (Ersticken), Stoff (Entfernen) oder Temperatur (Kühlen) [[lfr 44]]\n– Die Feuerwehr wählt das Löschmittel nach dem, was brennt: etwa Wasser bei Holz, Schaum oder Pulver bei Benzin, bei Elektroanlagen meist Löschgas [[lfr 163]]\n– Wasser auf brennendes Fett führt zur Fettexplosion, weil es schlagartig verdampft und Fett mitreißt [[lfr 45]]\n– Richtig ist bei brennendem Fett ein Deckel auf Topf oder Pfanne [[lfr 199]]\n\nSicherheit und Verhalten\n– Versuche brauchen feuerfeste Unterlage, sicheren Kerzenstand, Löschmittel, Tiegelzange und zusammengebundene Haare [[lfr 41]]\n– Ein Brand breitet sich sehr schnell aus; ein eigener Löschversuch ist nicht immer ratsam, zuerst in Sicherheit bringen und Hilfe holen [[lfr 78–79]]\n– Der Rauch ist gefährlicher als das Feuer [[lfr 80]]",
+  "lernvoraussetzungen": "Die Kinder kennen Kerzen und Lagerfeuer aus dem Alltag und wissen, dass Feuer gefährlich ist. Dass zum Brennen Sauerstoff aus der Luft und eine bestimmte Temperatur nötig sind, ist für viele neu. Sie haben bereits Versuche nach Anleitung durchgeführt und Werte in eine Tabelle eingetragen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Versuchsregeln einhalten und ruhig am Tisch arbeiten",
+     "kb": "selbst",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "Sekunden mit der Stoppuhr ablesen und in eine Tabelle eintragen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "wissen, dass wir von Luft umgeben sind und Luft Platz braucht",
+     "kb": "sach",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "eine Vermutung aufschreiben und mit dem Ergebnis vergleichen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Ein Feuer braucht nur Hitze oder ein Streichholz."
+    },
+    {
+     "t": "Wasser löscht jedes Feuer."
+    },
+    {
+     "t": "Das Feuer ist das Gefährlichste, der Rauch ist harmlos."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Teamrollen mit Bildkarten und eine vorbereitete Messtabelle anbieten",
+     "art": "diff"
+    },
+    {
+     "t": "Sternaufgaben mit Vorhersage und Fettbrand für schnelle Kinder bereitlegen",
+     "art": "diff"
+    },
+    {
+     "t": "Fachwörter Sauerstoff, Zündtemperatur und ersticken mit Bild sichtbar machen",
+     "art": "sprache"
+    },
+    {
+     "t": "Feuerfeste Plätze, Löschmittel und Gläser vor der Stunde an den Tischen bereitstellen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann beim Versuch mit Teelichtern und Gläsern sorgfältig nach den Feuerregeln die Brenndauer unter drei verschieden großen Gläsern messen.",
+   "Der Schüler kann anhand der eigenen Messwerte in eigenen Worten den Zusammenhang zwischen Glasgröße und Brenndauer erklären.",
+   "Der Schüler kann mit Hilfe des Verbrennungsdreiecks richtig die drei Voraussetzungen eines Feuers benennen.",
+   "Der Schüler kann an Beispielen aus dem Alltag begründet entscheiden, welche Voraussetzung beim Löschen weggenommen wird."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Forscherbogen: Kerze unter dem Glas",
+   "s": {
+    "titel": "Was braucht die Kerze zum Brennen?",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "typ": "kasten",
+     "titel": "Feuerregeln",
+     "stil": "tipp",
+     "text": "Haare zusammenbinden, Ärmel hochschieben. Nur die Lehrkraft zündet an. Das heiße Glas nicht anfassen."
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Vermute: Welche Kerze geht zuerst aus? Schreibe einen Satz.",
+     "loesung": "Ich vermute, dass die Kerze im kleinen Glas zuerst ausgeht.",
+     "z": 2
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Glas",
+       "1. Messung (Sekunden)",
+       "2. Messung (Sekunden)"
+      ],
+      [
+       "klein",
+       "",
+       ""
+      ],
+      [
+       "mittel",
+       "",
+       ""
+      ],
+      [
+       "groß",
+       "",
+       ""
+      ]
+     ],
+     "zl": 4,
+     "sp": 3,
+     "kopf": true,
+     "kopfSp": true,
+     "zh": 11
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Setze fort: Je größer das Glas ist, desto …",
+     "loesung": "desto länger brennt die Kerze.",
+     "z": 1,
+     "niveau": 1
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Warum ist das so? Erkläre mit dem Wort Sauerstoff.",
+     "loesung": "Die Flamme braucht Sauerstoff aus der Luft. Im großen Glas ist mehr Luft, also auch mehr Sauerstoff.",
+     "z": 3,
+     "niveau": 2
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Du nimmst ein noch viel größeres Glas. Was vermutest du? Begründe.",
+     "loesung": "Die Kerze brennt noch länger, weil noch mehr Sauerstoff im Glas ist.",
+     "z": 3,
+     "niveau": 3
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Wie geht ein Feuer aus?",
+   "s": {
+    "titel": "Wie geht ein Feuer aus?",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "typ": "lueckentext",
+     "anw": "Setze die passenden Wörter ein.",
+     "text": "Ein Feuer brennt nur, wenn drei Dinge da sind: ein brennbares [Material], [Sauerstoff] aus der Luft und die [Zündtemperatur]. Nimmt man eines davon weg, geht das Feuer [aus].",
+     "speicher": true
+    },
+    {
+     "typ": "auswahl",
+     "anw": "Was wird weggenommen? Kreuze an.",
+     "text": "Du stülpst ein Glas über die Kerze.\n+ die Luft\n- der brennbare Stoff\n- die Wärme\nWasser kommt auf brennendes Holz.\n- die Luft\n- der brennbare Stoff\n+ die Wärme\nRund um das Lagerfeuer wird trockenes Laub weggeräumt.\n- die Luft\n+ der brennbare Stoff\n- die Wärme\nEin Deckel kommt auf den brennenden Topf.\n+ die Luft\n- der brennbare Stoff\n- die Wärme",
+     "nebeneinander": true
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Fett brennt im Topf. Warum darf niemand Wasser hineingießen?",
+     "loesung": "Das Wasser verdampft sofort und reißt brennendes Fett mit. Es entsteht eine hohe Stichflamme.",
+     "z": 3,
+     "niveau": 2
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Ein Papierkorb brennt. Was tust du? Schreibe in der richtigen Reihenfolge.",
+     "loesung": "Ich gehe sofort raus, schließe die Tür und rufe Erwachsene oder die 112.",
+     "z": 3,
+     "niveau": 3
+    }
+   ]
+  }
+ ]
+}

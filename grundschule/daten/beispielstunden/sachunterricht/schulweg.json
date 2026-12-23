@@ -1,0 +1,410 @@
+{
+ "thema": "sachunterricht/schulweg",
+ "titel": "Stopp an der Kante: So komme ich sicher über die Straße",
+ "kurz": "Die Kinder üben an einer Klebeband-Straße das Stehen, Schauen und Gehen und entscheiden, wo man nicht queren darf.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Geltende Regeln für Fußgänger beim Überqueren der Straße erklären und anwenden",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "selbst"
+   ],
+   "quelle": {
+    "id": "th26-s-19",
+    "t": "für Fußgänger wichtige Verkehrszeichen und -signale sowie geltende Regeln der StVO erklären und anwenden"
+   }
+  },
+  "kinderziel": "Heute üben wir, wie wir sicher über die Straße gehen.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an der Klebeband-Straße",
+     "mass": "in der richtigen Reihenfolge",
+     "inhalt": "die Schritte Stehen, Schauen und Gehen",
+     "op": "durchführen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den fünf Bildkarten am Boden und dem Sprechvers",
+     "erw": "mit einem Auto, das erst später kommt, und der Entscheidung, noch einmal zu warten"
+    },
+    "quelle": {
+     "id": "th26-s-19",
+     "t": "für Fußgänger wichtige Verkehrszeichen und -signale sowie geltende Regeln der StVO erklären und anwenden"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Hilfe der Bildkarten",
+     "mass": "richtig",
+     "inhalt": "die fünf Schritte zum Überqueren",
+     "op": "ordnen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit den Wörtern unter den Bildern und dem Vers, den die Lehrkraft mitspricht",
+     "erw": "mit den Schritten aus dem Gedächtnis erklärt, ohne auf die Karten zu schauen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Bild der Straße mit parkenden Autos",
+     "mass": "mit einem Grund",
+     "inhalt": "eine sichere Stelle zum Überqueren",
+     "op": "auswählen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Einkreisen von Stelle A oder B nach dem Nachspielen mit Kisten",
+     "erw": "mit einem Weil-Satz zur versperrten Sicht und einer eigenen Stelle vom Schulweg"
+    },
+    "quelle": {
+     "id": "th26-s-19",
+     "t": "sichere und unsichere Stellen auf ihrem Schulweg erkennen, beschreiben und notwendige Schutzmaßnahmen für sich und andere benennen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "im Rollenspiel als Kind und als Auto",
+     "mass": "aufmerksam",
+     "inhalt": "die vereinbarten Spielregeln",
+     "op": "einhalten"
+    },
+    "th": [
+     "sozial",
+     "selbst"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit der Rolle als Kind an der Hand eines Partners",
+     "erw": "mit der Rolle als Beobachterin oder Beobachter, die den Daumen für jeden Schritt zeigt"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Erzählkreis"
+    ],
+    "tz": [],
+    "lehrer": "Klebt vorher eine Straße mit zwei Bordsteinkanten aus Klebeband auf den Boden. Rollt wortlos einen Ball auf die Straße und wartet.\nFragt: „Was würdest du jetzt tun?“\nSammelt Erlebnisse vom eigenen Schulweg und stellt die Frage der Stunde: Wie komme ich sicher hinüber?",
+    "kinder": "Schauen dem Ball nach.\nSagen zum Beispiel: „Nicht hinterherrennen“, „Erst gucken“, und erzählen kurz von ihrem Weg.\nWiederholen die Stundenfrage.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Klebeband-Straße"
+     },
+     {
+      "typ": "frei",
+      "name": "Ball"
+     }
+    ],
+    "kommentar": "Kinder lassen sich leicht ablenken, etwa beim Spielen [[dvrkv]]. Der rollende Ball macht genau diese Gefahr erlebbar, ohne dass jemand gefährdet ist."
+   },
+   {
+    "phase": "Erarbeitung",
+    "min": 11,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Geht langsam zur Kante, bleibt stehen, schaut nach links, nach rechts, noch einmal nach links und geht zügig geradeaus. Spricht dazu: „Stehen, links, rechts, links, gehen.“\nFragt: „Was habe ich zuerst getan? Warum schaue ich noch einmal nach links?“\nErklärt: Von links kommt das erste Auto auf unserer Seite der Straße.\nLegt die fünf Bildkarten mit den Kindern in eine Reihe und spricht den Vers mit Bewegung.",
+    "kinder": "Schauen zu und zählen die Schritte.\nNennen die Reihenfolge und vermuten, dass das Auto auf der nahen Seite von links kommt.\nLegen die Karten in Reihe, drehen Kopf und Körper passend mit und sprechen den Vers.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Klebeband-Straße"
+     },
+     {
+      "typ": "frei",
+      "name": "fünf große Bildkarten aus Blatt b1 (vergrößert)"
+     }
+    ],
+    "kommentar": "Vormachen mit lautem Denken zeigt, was im Kopf passiert. Der Vers entlastet das Gedächtnis; die Reihenfolge stimmt mit der Regel links, rechts, links an der Kante überein [[vmssw]]."
+   },
+   {
+    "phase": "Übung",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Rollenspiel",
+     "Beobachten"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Teilt ein: Kinder, Autos mit Reifen als Lenkrad, Beobachtende mit Daumenkarte. Regel: Autos gehen langsam auf ihrer Spur und stoppen sofort auf das Zeichen der Lehrkraft.\nStellt zwei Kisten als parkende Autos an eine Stelle und lässt von dort und von einer freien Stelle aus schauen. Fragt: „Was siehst du hinter der Kiste?“\nLobt genaues Stehen und erinnert bei Bedarf an den Vers. Schickt bei sicheren Gruppen ein zweites Auto später los: Wer es sieht, wartet noch einmal.",
+    "kinder": "Üben in Gruppen: stehen an der Kante, schauen links, rechts, links, gehen, ohne zu rennen.\nBeobachtende zeigen bei jedem Schritt den Daumen.\nEntdecken: Hinter der Kiste sieht man nichts, dort geht man nicht hinüber.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Klebeband-Straße"
+     },
+     {
+      "typ": "frei",
+      "name": "zwei große Kartons"
+     },
+     {
+      "typ": "frei",
+      "name": "zwei Gymnastikreifen"
+     },
+     {
+      "typ": "frei",
+      "name": "Daumenkarten"
+     },
+     {
+      "typ": "thema",
+      "ref": "sachunterricht/schulweg?abschnitt=ideen",
+      "name": "Idee „Rollenspiel Straße im Klassenraum“ aus dem Thema"
+     },
+     {
+      "typ": "werkz",
+      "ref": "ziehen",
+      "name": "Rollen ziehen"
+     }
+    ],
+    "kommentar": "Erst im Schonraum wird das Verhalten eingeschliffen, ohne echten Verkehr. Die Kisten machen die Sicht hinter einer Parklücke erfahrbar: Dort soll man nicht auf die Straße laufen [[vmssw]].",
+    "auftrag": [
+     "10 Minuten",
+     "Übt an der Straße: stehen, links, rechts, links, gehen.",
+     "In Vierergruppen mit festen Rollen",
+     "Bildkarten an der Kante und Sprechvers",
+     "Fertig, wenn jedes Kind einmal gegangen ist.",
+     "Die Beobachtenden zeigen den Daumen.",
+     "Straße aus Klebeband"
+    ]
+   },
+   {
+    "phase": "Anwenden",
+    "min": 8,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Liest die beiden Aufträge vor und zeigt das Feld für die Zahl.\nHilft beim Lesen der Wörter und fragt Kinder, die fertig sind: „Warum ist B besser als A?“",
+    "kinder": "Tragen die Zahlen 1 bis 5 in die Bilder ein.\nKreisen die sichere Stelle ein und erklären es dem Nachbarkind.\nVergleichen und sprechen den Vers leise.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Das Ordnen der Bilder sichert die Reihenfolge ohne viel Schreiben. Die Stellen A und B übertragen die Kistenübung auf eine Zeichnung.",
+    "auftrag": [
+     "7 Minuten",
+     "Nummeriert die Bilder und kreist die sichere Stelle ein.",
+     "Erst allein, dann zu zweit",
+     "Vers an der Tafel, Bildkarten",
+     "Fertig, wenn alle fünf Bilder eine Zahl haben.",
+     "Vergleicht mit dem Nachbarkind.",
+     "Blatt „So gehe ich hinüber“"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Rollt den Ball noch einmal auf die Straße und fragt: „Was tust du jetzt?“\nLässt mit dem Daumen einschätzen: „Ich weiß, wo ich nicht gehen darf.“\nBittet: „Zeigt zu Hause euren Schulweg und übt dort mit einem Erwachsenen.“",
+    "kinder": "Sprechen den Vers und nennen: stehen, warten, eine gute Stelle suchen.\nSchätzen sich ein.\nNennen eine Stelle auf ihrem Schulweg, die sie sich ansehen wollen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Ball"
+     },
+     {
+      "typ": "frei",
+      "name": "Klebeband-Straße"
+     },
+     {
+      "typ": "frei",
+      "name": "Elternbrief mit dem Sprechvers"
+     }
+    ],
+    "kommentar": "Die gleiche Situation wie am Anfang zeigt den Lernzuwachs. Der Schulweg wird mit den Eltern zu Fuß geübt, bis das Kind ihn sicher schafft [[dvrsw]]; das kann eine Stunde nicht ersetzen."
+   }
+  ],
+  "material": "Klebeband für eine Straße mit zwei Bordsteinkanten, ein weicher Ball, zwei große Kartons als parkende Autos, zwei Gymnastikreifen als Lenkräder, Daumenkarten\nBlatt b1 für jedes Kind und einmal vergrößert, die fünf Bilder als große Karten ausgeschnitten\nElternbrief mit dem Sprechvers „Stehen, links, rechts, links, gehen“\nVorher ausprobieren: Platz für die Straße und Wege der Autos; im Flur oder in der Turnhalle geht es auch.",
+  "notizen": "Didaktischer Schwerpunkt\n– Nur eine Handlung: an der Bordsteinkante stehen bleiben, links, rechts, links schauen und zügig gehen. Ampel, Zebrastreifen und Sichtbarkeit folgen in eigenen Stunden.\n– Geübt wird im Klassenraum; im echten Verkehr nur mit Begleitung.\n– Die Blickrichtung wird immer aus Sicht des Kindes gezeigt, die Lehrkraft steht dazu mit dem Rücken zur Klasse.\n– Die Wege der Kinder sind verschieden; niemand wird für den eigenen Schulweg bewertet.\n\nDifferenzierung\n– Basis: Bildkarten an der Straße, Sprechvers, Gehen an der Hand eines Partners, nur Einkreisen.\n– Erweitert: später kommendes Auto, Beobachterrolle, Weil-Satz zur versperrten Sicht, eigene Stelle vom Schulweg.\n– Sprache: Links und rechts mit farbigen Bändchen an den Handgelenken stützen.\n\nSicherheit\n– Keine Übung auf der echten Straße ohne Begleitung.\n– Autos gehen, sie rennen nicht; Kisten stehen so, dass niemand stolpert.\n\nWenn die Zeit knapp wird\n– Im Blatt nur die Bilder nummerieren, die Stellen A und B mündlich besprechen.",
+  "sachanalyse": "Die Straße überqueren\n– An der Bordsteinkante stehen bleiben und links, rechts, links schauen, bevor man die Straße überquert [[vmssw]]\n– Vor dem Überqueren bleiben Kinder stehen, schauen zuerst nach links und dann mehrmals in beide Richtungen [[dvrkv]]\n– Ohne Ampel nur dort queren, wo die Straße gut einsehbar ist [[dvrsw]]\n– Nie aus einer Parklücke, hinter Baustellen oder Bäumen direkt auf die Straße laufen [[vmssw]]\n\nWas Kinder leisten können\n– Geschwindigkeiten schätzen Kinder erst mit etwa zehn bis zwölf Jahren, und bis etwa 14 Jahre können sie nicht auf zwei Dinge zugleich achten [[dvrkv]]\n– Jüngere Kinder haben ein engeres Blickfeld und sehen seitlich kommende Fahrzeuge später [[vmsfg]]\n– Kinder lassen sich leicht ablenken, etwa durch Freunde, Tagträume und beim Spielen [[dvrkv]]\n\nDer Schulweg\n– Der Schulweg wird vorher mit den Eltern zu Fuß geübt, bis das Kind ihn sicher allein schafft [[dvrsw]]\n– Empfohlen ist der sicherste, nicht unbedingt der kürzeste Weg [[dguvsw]]\n– Ein Schulwegplan zeigt sichere Übergänge [[dguvsw]]",
+  "lernvoraussetzungen": "Die Kinder gehen täglich Wege zu Fuß oder werden gebracht und kennen Straße und Gehweg. Links und rechts sind noch nicht bei allen sicher. Kurze Spielregeln können sie nach Vormachen befolgen, gelesen wird mit Hilfe.",
+  "lv": {
+   "vw": [
+    {
+     "t": "links und rechts am eigenen Körper zeigen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "eine kurze Handlungsfolge nachmachen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "die Wörter Straße, Gehweg und Auto verwenden",
+     "kb": "sach",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "in der Gruppe warten, bis man dran ist",
+     "kb": "selbst",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Der Autofahrer sieht mich bestimmt."
+    },
+    {
+     "t": "Wenn ich schnell renne, bin ich sicher."
+    },
+    {
+     "t": "Kein Auto in der Nähe heißt, ich muss nicht mehr schauen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Farbige Bändchen an den Handgelenken für links und rechts",
+     "art": "diff"
+    },
+    {
+     "t": "Beobachterrolle und Weil-Satz für Kinder, die die Folge schon sicher beherrschen",
+     "art": "diff"
+    },
+    {
+     "t": "Sprechvers mit Bewegung an der Tafel und im Elternbrief",
+     "art": "sprache"
+    },
+    {
+     "t": "Straße vor der Stunde kleben und Laufwege freiräumen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann an der Klebeband-Straße in der richtigen Reihenfolge die Schritte Stehen, Schauen und Gehen durchführen.",
+   "Der Schüler kann mit Hilfe der Bildkarten richtig die fünf Schritte zum Überqueren ordnen.",
+   "Der Schüler kann am Bild der Straße mit parkenden Autos mit einem Grund eine sichere Stelle zum Überqueren auswählen.",
+   "Der Schüler kann im Rollenspiel als Kind und als Auto aufmerksam die vereinbarten Spielregeln einhalten."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "So gehe ich hinüber",
+   "s": {
+    "titel": "So gehe ich hinüber",
+    "groesse": 16,
+    "lin": "2"
+   },
+   "bs": [
+    {
+     "typ": "aufgabe",
+     "anw": "Was kommt zuerst? Schreibe 1, 2, 3, 4, 5.",
+     "niveau": 1,
+     "z": 0,
+     "loesung": "rechts 3, gehen 5, stehen 1, noch mal links 4, links 2"
+    },
+    {
+     "typ": "bild",
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22690%22%20height%3D%22500%22%20viewBox%3D%220%200%20690%20500%22%20font-family%3D%22Arial%2C%20sans-serif%22%20fill%3D%22%231d2733%22%3E%3Crect%20x%3D%225%22%20y%3D%225%22%20width%3D%22220%22%20height%3D%22240%22%20rx%3D%2212%22%20fill%3D%22none%22%20stroke%3D%22%237a838d%22%20stroke-width%3D%222%22%20/%3E%3Crect%20x%3D%229%22%20y%3D%22165%22%20width%3D%22212%22%20height%3D%2240%22%20rx%3D%220%22%20fill%3D%22%23d9d4cb%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Crect%20x%3D%229%22%20y%3D%22205%22%20width%3D%22212%22%20height%3D%224%22%20rx%3D%220%22%20fill%3D%22%238a8f96%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Crect%20x%3D%229%22%20y%3D%2265%22%20width%3D%22212%22%20height%3D%2296%22%20rx%3D%220%22%20fill%3D%22%23b9bec5%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Crect%20x%3D%229%22%20y%3D%22161%22%20width%3D%22212%22%20height%3D%229%22%20rx%3D%220%22%20fill%3D%22%23f0f0f0%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%221.5%22%20/%3E%3Cline%20x1%3D%22106%22%20y1%3D%22155%22%20x2%3D%22103%22%20y2%3D%22189%22%20stroke%3D%22%2333415c%22%20stroke-width%3D%228%22%20stroke-linecap%3D%22round%22%20/%3E%3Cline%20x1%3D%22124%22%20y1%3D%22155%22%20x2%3D%22127%22%20y2%3D%22189%22%20stroke%3D%22%2333415c%22%20stroke-width%3D%228%22%20stroke-linecap%3D%22round%22%20/%3E%3Crect%20x%3D%2298%22%20y%3D%22115%22%20width%3D%2234%22%20height%3D%2244%22%20rx%3D%2210%22%20fill%3D%22%23f2b33d%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22%20/%3E%3Crect%20x%3D%22103%22%20y%3D%22121%22%20width%3D%2224%22%20height%3D%2228%22%20rx%3D%226%22%20fill%3D%22%234a78c2%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22%20/%3E%3Ccircle%20cx%3D%22115%22%20cy%3D%2297%22%20r%3D%2217%22%20fill%3D%22%238a5a36%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22/%3E%3Cpath%20d%3D%22M128%2090%20q13%207%200%2015%20Z%22%20fill%3D%22%23f4c9a0%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20/%3E%3Ccircle%20cx%3D%22131%22%20cy%3D%2295%22%20r%3D%222.5%22%20fill%3D%22%231d2733%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22/%3E%3Cpath%20d%3D%22M150%2093%20H205%20M190%2081%20L206%2093%20L190%20105%22%20fill%3D%22none%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%226%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20/%3E%3Ctext%20x%3D%22115%22%20y%3D%22230%22%20font-size%3D%2226%22%20text-anchor%3D%22middle%22%20%3Erechts%3C/text%3E%3Crect%20x%3D%2217%22%20y%3D%2217%22%20width%3D%2244%22%20height%3D%2240%22%20rx%3D%228%22%20fill%3D%22%23fff%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22%20/%3E%3Crect%20x%3D%22235%22%20y%3D%225%22%20width%3D%22220%22%20height%3D%22240%22%20rx%3D%2212%22%20fill%3D%22none%22%20stroke%3D%22%237a838d%22%20stroke-width%3D%222%22%20/%3E%3Crect%20x%3D%22239%22%20y%3D%22165%22%20width%3D%22212%22%20height%3D%2240%22%20rx%3D%220%22%20fill%3D%22%23d9d4cb%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Crect%20x%3D%22239%22%20y%3D%22205%22%20width%3D%22212%22%20height%3D%224%22%20rx%3D%220%22%20fill%3D%22%238a8f96%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Crect%20x%3D%22239%22%20y%3D%22105%22%20width%3D%22212%22%20height%3D%2260%22%20rx%3D%220%22%20fill%3D%22%23b9bec5%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Crect%20x%3D%22255%22%20y%3D%22123%22%20width%3D%2226%22%20height%3D%229%22%20rx%3D%220%22%20fill%3D%22%23fff%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Crect%20x%3D%22303%22%20y%3D%22123%22%20width%3D%2226%22%20height%3D%229%22%20rx%3D%220%22%20fill%3D%22%23fff%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Crect%20x%3D%22351%22%20y%3D%22123%22%20width%3D%2226%22%20height%3D%229%22%20rx%3D%220%22%20fill%3D%22%23fff%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Crect%20x%3D%22399%22%20y%3D%22123%22%20width%3D%2226%22%20height%3D%229%22%20rx%3D%220%22%20fill%3D%22%23fff%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Cline%20x1%3D%22336%22%20y1%3D%22123%22%20x2%3D%22333%22%20y2%3D%22157%22%20stroke%3D%22%2333415c%22%20stroke-width%3D%228%22%20stroke-linecap%3D%22round%22%20/%3E%3Cline%20x1%3D%22354%22%20y1%3D%22123%22%20x2%3D%22357%22%20y2%3D%22157%22%20stroke%3D%22%2333415c%22%20stroke-width%3D%228%22%20stroke-linecap%3D%22round%22%20/%3E%3Crect%20x%3D%22328%22%20y%3D%2283%22%20width%3D%2234%22%20height%3D%2244%22%20rx%3D%2210%22%20fill%3D%22%23f2b33d%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22%20/%3E%3Crect%20x%3D%22333%22%20y%3D%2289%22%20width%3D%2224%22%20height%3D%2228%22%20rx%3D%226%22%20fill%3D%22%234a78c2%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22%20/%3E%3Ccircle%20cx%3D%22345%22%20cy%3D%2265%22%20r%3D%2217%22%20fill%3D%22%238a5a36%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22/%3E%3Cpath%20d%3D%22M415%20175%20V65%20M401%2081%20L415%2063%20L429%2081%22%20fill%3D%22none%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%226%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20/%3E%3Ctext%20x%3D%22345%22%20y%3D%22230%22%20font-size%3D%2226%22%20text-anchor%3D%22middle%22%20%3Egehen%3C/text%3E%3Crect%20x%3D%22247%22%20y%3D%2217%22%20width%3D%2244%22%20height%3D%2240%22%20rx%3D%228%22%20fill%3D%22%23fff%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22%20/%3E%3Crect%20x%3D%22465%22%20y%3D%225%22%20width%3D%22220%22%20height%3D%22240%22%20rx%3D%2212%22%20fill%3D%22none%22%20stroke%3D%22%237a838d%22%20stroke-width%3D%222%22%20/%3E%3Crect%20x%3D%22469%22%20y%3D%22165%22%20width%3D%22212%22%20height%3D%2240%22%20rx%3D%220%22%20fill%3D%22%23d9d4cb%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Crect%20x%3D%22469%22%20y%3D%22205%22%20width%3D%22212%22%20height%3D%224%22%20rx%3D%220%22%20fill%3D%22%238a8f96%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Crect%20x%3D%22469%22%20y%3D%2265%22%20width%3D%22212%22%20height%3D%2296%22%20rx%3D%220%22%20fill%3D%22%23b9bec5%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Crect%20x%3D%22469%22%20y%3D%22161%22%20width%3D%22212%22%20height%3D%229%22%20rx%3D%220%22%20fill%3D%22%23f0f0f0%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%221.5%22%20/%3E%3Cline%20x1%3D%22566%22%20y1%3D%22155%22%20x2%3D%22563%22%20y2%3D%22189%22%20stroke%3D%22%2333415c%22%20stroke-width%3D%228%22%20stroke-linecap%3D%22round%22%20/%3E%3Cline%20x1%3D%22584%22%20y1%3D%22155%22%20x2%3D%22587%22%20y2%3D%22189%22%20stroke%3D%22%2333415c%22%20stroke-width%3D%228%22%20stroke-linecap%3D%22round%22%20/%3E%3Crect%20x%3D%22558%22%20y%3D%22115%22%20width%3D%2234%22%20height%3D%2244%22%20rx%3D%2210%22%20fill%3D%22%23f2b33d%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22%20/%3E%3Crect%20x%3D%22563%22%20y%3D%22121%22%20width%3D%2224%22%20height%3D%2228%22%20rx%3D%226%22%20fill%3D%22%234a78c2%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22%20/%3E%3Ccircle%20cx%3D%22575%22%20cy%3D%2297%22%20r%3D%2217%22%20fill%3D%22%238a5a36%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%22597%22%20y%3D%2287%22%20width%3D%2276%22%20height%3D%2236%22%20rx%3D%2210%22%20fill%3D%22%23d9453b%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Ctext%20x%3D%22635%22%20y%3D%22113%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22%23fff%22%20font-weight%3D%22bold%22%3EStopp%3C/text%3E%3Ctext%20x%3D%22575%22%20y%3D%22230%22%20font-size%3D%2226%22%20text-anchor%3D%22middle%22%20%3Estehen%3C/text%3E%3Crect%20x%3D%22477%22%20y%3D%2217%22%20width%3D%2244%22%20height%3D%2240%22%20rx%3D%228%22%20fill%3D%22%23fff%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22%20/%3E%3Crect%20x%3D%22120%22%20y%3D%22255%22%20width%3D%22220%22%20height%3D%22240%22%20rx%3D%2212%22%20fill%3D%22none%22%20stroke%3D%22%237a838d%22%20stroke-width%3D%222%22%20/%3E%3Crect%20x%3D%22124%22%20y%3D%22415%22%20width%3D%22212%22%20height%3D%2240%22%20rx%3D%220%22%20fill%3D%22%23d9d4cb%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Crect%20x%3D%22124%22%20y%3D%22455%22%20width%3D%22212%22%20height%3D%224%22%20rx%3D%220%22%20fill%3D%22%238a8f96%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Crect%20x%3D%22124%22%20y%3D%22315%22%20width%3D%22212%22%20height%3D%2296%22%20rx%3D%220%22%20fill%3D%22%23b9bec5%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Crect%20x%3D%22124%22%20y%3D%22411%22%20width%3D%22212%22%20height%3D%229%22%20rx%3D%220%22%20fill%3D%22%23f0f0f0%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%221.5%22%20/%3E%3Cline%20x1%3D%22221%22%20y1%3D%22405%22%20x2%3D%22218%22%20y2%3D%22439%22%20stroke%3D%22%2333415c%22%20stroke-width%3D%228%22%20stroke-linecap%3D%22round%22%20/%3E%3Cline%20x1%3D%22239%22%20y1%3D%22405%22%20x2%3D%22242%22%20y2%3D%22439%22%20stroke%3D%22%2333415c%22%20stroke-width%3D%228%22%20stroke-linecap%3D%22round%22%20/%3E%3Crect%20x%3D%22213%22%20y%3D%22365%22%20width%3D%2234%22%20height%3D%2244%22%20rx%3D%2210%22%20fill%3D%22%23f2b33d%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22%20/%3E%3Crect%20x%3D%22218%22%20y%3D%22371%22%20width%3D%2224%22%20height%3D%2228%22%20rx%3D%226%22%20fill%3D%22%234a78c2%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22%20/%3E%3Ccircle%20cx%3D%22230%22%20cy%3D%22347%22%20r%3D%2217%22%20fill%3D%22%238a5a36%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22/%3E%3Cpath%20d%3D%22M217%20340%20q-13%207%200%2015%20Z%22%20fill%3D%22%23f4c9a0%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20/%3E%3Ccircle%20cx%3D%22214%22%20cy%3D%22345%22%20r%3D%222.5%22%20fill%3D%22%231d2733%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22/%3E%3Cpath%20d%3D%22M195%20343%20H140%20M155%20331%20L139%20343%20L155%20355%22%20fill%3D%22none%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%226%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20/%3E%3Ctext%20x%3D%22230%22%20y%3D%22480%22%20font-size%3D%2226%22%20text-anchor%3D%22middle%22%20%3Enoch%20mal%20links%3C/text%3E%3Crect%20x%3D%22132%22%20y%3D%22267%22%20width%3D%2244%22%20height%3D%2240%22%20rx%3D%228%22%20fill%3D%22%23fff%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22%20/%3E%3Crect%20x%3D%22350%22%20y%3D%22255%22%20width%3D%22220%22%20height%3D%22240%22%20rx%3D%2212%22%20fill%3D%22none%22%20stroke%3D%22%237a838d%22%20stroke-width%3D%222%22%20/%3E%3Crect%20x%3D%22354%22%20y%3D%22415%22%20width%3D%22212%22%20height%3D%2240%22%20rx%3D%220%22%20fill%3D%22%23d9d4cb%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Crect%20x%3D%22354%22%20y%3D%22455%22%20width%3D%22212%22%20height%3D%224%22%20rx%3D%220%22%20fill%3D%22%238a8f96%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Crect%20x%3D%22354%22%20y%3D%22315%22%20width%3D%22212%22%20height%3D%2296%22%20rx%3D%220%22%20fill%3D%22%23b9bec5%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Crect%20x%3D%22354%22%20y%3D%22411%22%20width%3D%22212%22%20height%3D%229%22%20rx%3D%220%22%20fill%3D%22%23f0f0f0%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%221.5%22%20/%3E%3Cline%20x1%3D%22451%22%20y1%3D%22405%22%20x2%3D%22448%22%20y2%3D%22439%22%20stroke%3D%22%2333415c%22%20stroke-width%3D%228%22%20stroke-linecap%3D%22round%22%20/%3E%3Cline%20x1%3D%22469%22%20y1%3D%22405%22%20x2%3D%22472%22%20y2%3D%22439%22%20stroke%3D%22%2333415c%22%20stroke-width%3D%228%22%20stroke-linecap%3D%22round%22%20/%3E%3Crect%20x%3D%22443%22%20y%3D%22365%22%20width%3D%2234%22%20height%3D%2244%22%20rx%3D%2210%22%20fill%3D%22%23f2b33d%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22%20/%3E%3Crect%20x%3D%22448%22%20y%3D%22371%22%20width%3D%2224%22%20height%3D%2228%22%20rx%3D%226%22%20fill%3D%22%234a78c2%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22%20/%3E%3Ccircle%20cx%3D%22460%22%20cy%3D%22347%22%20r%3D%2217%22%20fill%3D%22%238a5a36%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22/%3E%3Cpath%20d%3D%22M447%20340%20q-13%207%200%2015%20Z%22%20fill%3D%22%23f4c9a0%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20/%3E%3Ccircle%20cx%3D%22444%22%20cy%3D%22345%22%20r%3D%222.5%22%20fill%3D%22%231d2733%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22/%3E%3Cpath%20d%3D%22M425%20343%20H370%20M385%20331%20L369%20343%20L385%20355%22%20fill%3D%22none%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%226%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20/%3E%3Ctext%20x%3D%22460%22%20y%3D%22480%22%20font-size%3D%2226%22%20text-anchor%3D%22middle%22%20%3Elinks%3C/text%3E%3Crect%20x%3D%22362%22%20y%3D%22267%22%20width%3D%2244%22%20height%3D%2240%22%20rx%3D%228%22%20fill%3D%22%23fff%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22%20/%3E%3C/svg%3E",
+     "ratio": 0.7246,
+     "breite": 76,
+     "align": "mitte"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Wo gehst du hinüber? Kreise A oder B ein.",
+     "niveau": 2,
+     "z": 0,
+     "loesung": "B ist gut."
+    },
+    {
+     "typ": "bild",
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22690%22%20height%3D%22270%22%20viewBox%3D%220%200%20690%20270%22%20font-family%3D%22Arial%2C%20sans-serif%22%20fill%3D%22%231d2733%22%3E%3Crect%20x%3D%220%22%20y%3D%220%22%20width%3D%22690%22%20height%3D%2250%22%20rx%3D%220%22%20fill%3D%22%23d9d4cb%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Crect%20x%3D%220%22%20y%3D%2250%22%20width%3D%22690%22%20height%3D%22160%22%20rx%3D%220%22%20fill%3D%22%23b9bec5%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Crect%20x%3D%220%22%20y%3D%22210%22%20width%3D%22690%22%20height%3D%2260%22%20rx%3D%220%22%20fill%3D%22%23d9d4cb%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Crect%20x%3D%2220%22%20y%3D%22104%22%20width%3D%2245%22%20height%3D%229%22%20rx%3D%220%22%20fill%3D%22%23fff%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Crect%20x%3D%22110%22%20y%3D%22104%22%20width%3D%2245%22%20height%3D%229%22%20rx%3D%220%22%20fill%3D%22%23fff%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Crect%20x%3D%22200%22%20y%3D%22104%22%20width%3D%2245%22%20height%3D%229%22%20rx%3D%220%22%20fill%3D%22%23fff%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Crect%20x%3D%22290%22%20y%3D%22104%22%20width%3D%2245%22%20height%3D%229%22%20rx%3D%220%22%20fill%3D%22%23fff%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Crect%20x%3D%22380%22%20y%3D%22104%22%20width%3D%2245%22%20height%3D%229%22%20rx%3D%220%22%20fill%3D%22%23fff%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Crect%20x%3D%22470%22%20y%3D%22104%22%20width%3D%2245%22%20height%3D%229%22%20rx%3D%220%22%20fill%3D%22%23fff%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Crect%20x%3D%22560%22%20y%3D%22104%22%20width%3D%2245%22%20height%3D%229%22%20rx%3D%220%22%20fill%3D%22%23fff%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Crect%20x%3D%22650%22%20y%3D%22104%22%20width%3D%2245%22%20height%3D%229%22%20rx%3D%220%22%20fill%3D%22%23fff%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Cline%20x1%3D%220%22%20y1%3D%2250%22%20x2%3D%22690%22%20y2%3D%2250%22%20stroke%3D%22%238a8f96%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22%20/%3E%3Cline%20x1%3D%220%22%20y1%3D%22210%22%20x2%3D%22690%22%20y2%3D%22210%22%20stroke%3D%22%238a8f96%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22%20/%3E%3Crect%20x%3D%2220%22%20y%3D%22148%22%20width%3D%22120%22%20height%3D%2254%22%20rx%3D%2216%22%20fill%3D%22%23c4463c%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22%20/%3E%3Crect%20x%3D%2242%22%20y%3D%22155%22%20width%3D%2268%22%20height%3D%2240%22%20rx%3D%228%22%20fill%3D%22%23cfe3f7%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222%22%20/%3E%3Crect%20x%3D%2230%22%20y%3D%22142%22%20width%3D%2222%22%20height%3D%228%22%20rx%3D%223%22%20fill%3D%22%231d2733%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Crect%20x%3D%22108%22%20y%3D%22142%22%20width%3D%2222%22%20height%3D%228%22%20rx%3D%223%22%20fill%3D%22%231d2733%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Crect%20x%3D%2230%22%20y%3D%22200%22%20width%3D%2222%22%20height%3D%228%22%20rx%3D%223%22%20fill%3D%22%231d2733%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Crect%20x%3D%22108%22%20y%3D%22200%22%20width%3D%2222%22%20height%3D%228%22%20rx%3D%223%22%20fill%3D%22%231d2733%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Crect%20x%3D%22225%22%20y%3D%22148%22%20width%3D%22125%22%20height%3D%2254%22%20rx%3D%2216%22%20fill%3D%22%234a78c2%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22%20/%3E%3Crect%20x%3D%22247%22%20y%3D%22155%22%20width%3D%2273%22%20height%3D%2240%22%20rx%3D%228%22%20fill%3D%22%23cfe3f7%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222%22%20/%3E%3Crect%20x%3D%22235%22%20y%3D%22142%22%20width%3D%2222%22%20height%3D%228%22%20rx%3D%223%22%20fill%3D%22%231d2733%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Crect%20x%3D%22318%22%20y%3D%22142%22%20width%3D%2222%22%20height%3D%228%22%20rx%3D%223%22%20fill%3D%22%231d2733%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Crect%20x%3D%22235%22%20y%3D%22200%22%20width%3D%2222%22%20height%3D%228%22%20rx%3D%223%22%20fill%3D%22%231d2733%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Crect%20x%3D%22318%22%20y%3D%22200%22%20width%3D%2222%22%20height%3D%228%22%20rx%3D%223%22%20fill%3D%22%231d2733%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Ccircle%20cx%3D%22182%22%20cy%3D%22238%22%20r%3D%2222%22%20fill%3D%22%23fff%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%223%22/%3E%3Ctext%20x%3D%22182%22%20y%3D%22247%22%20font-size%3D%2226%22%20text-anchor%3D%22middle%22%20font-weight%3D%22bold%22%3EA%3C/text%3E%3Ccircle%20cx%3D%22520%22%20cy%3D%22238%22%20r%3D%2222%22%20fill%3D%22%23fff%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%223%22/%3E%3Ctext%20x%3D%22520%22%20y%3D%22247%22%20font-size%3D%2226%22%20text-anchor%3D%22middle%22%20font-weight%3D%22bold%22%3EB%3C/text%3E%3C/svg%3E",
+     "ratio": 0.3913,
+     "breite": 76,
+     "align": "mitte"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Warum nicht bei der anderen Stelle?",
+     "niveau": 3,
+     "z": 1,
+     "lin": "4",
+     "loesung": "Bei A stehen Autos. Man sieht nichts."
+    }
+   ]
+  }
+ ]
+}

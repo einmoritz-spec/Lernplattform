@@ -1,0 +1,601 @@
+{
+ "thema": "sachunterricht/demokratie",
+ "titel": "Wann ist eine Wahl fair? Unser Wahlbüro",
+ "kurz": "Die Kinder erleben eine unfaire Abstimmung, prüfen Wahlfälle mit vier Regeln, wählen geheim ein Pausenspiel und denken an die Verlierer.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Verfahren demokratischer Entscheidungsfindung im Klassenkontext anwenden und beurteilen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th26-s-24",
+    "t": "Verfahren demokratischer Entscheidungsfindung (Wahlen, Abstimmungen) im Klassen- und Schulkontext anwenden, beurteilen und reflektieren"
+   }
+  },
+  "kinderziel": "Heute finden wir heraus, wann eine Wahl fair ist, und wählen selbst.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "anhand von fünf Wahlfällen",
+     "mass": "richtig",
+     "inhalt": "die verletzte Wahlregel",
+     "op": "zuordnen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den Fällen 1 bis 4 und Bildsymbolen an den vier Regeln",
+     "erw": "mit der fünften Regel „unmittelbar“ und einem selbst erfundenen Fall"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Beispiel eines Wahlfalls",
+     "mass": "nachvollziehbar",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum die Wahl nicht fair war"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Das ist nicht fair, weil …“",
+     "erw": "mit einer Begründung, warum gerade die geheime Wahl Kinder schützt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in der Wahl zum Pausenspiel",
+     "mass": "zuverlässig",
+     "inhalt": "eine Aufgabe im Wahlbüro",
+     "op": "ausführen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit einer Rollenkarte, auf der die Schritte in Bildern stehen",
+     "erw": "mit der Wahlleitung, die den Ablauf ansagt und bei Fragen entscheidet"
+    },
+    "quelle": {
+     "id": "th26-s-24",
+     "t": "Verfahren demokratischer Entscheidungsfindung (Wahlen, Abstimmungen) im Klassen- und Schulkontext anwenden, beurteilen und reflektieren"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "nach der Auszählung",
+     "mass": "rücksichtsvoll",
+     "inhalt": "einen Vorschlag für die Kinder, deren Spiel nicht gewonnen hat,",
+     "op": "formulieren"
+    },
+    "th": [
+     "sozial",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit zwei Vorschlagskarten zum Auswählen",
+     "erw": "mit einem eigenen Kompromiss und seiner Begründung"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [],
+    "lehrer": "Kündigt an: „Wir stimmen ab, welches Spiel wir in der Pause spielen.“\nSpielt die Abstimmung absichtlich unfair: Alle heben die Hand, die Namen werden an die Tafel geschrieben, ein Kind bekommt zwei Stimmen, ein anderes darf „nur zuschauen“.\nBricht ab, löst auf, dass das gespielt war, und fragt: „Was war nicht in Ordnung?“\nSchreibt die Forscherfrage auf: Wann ist eine Wahl fair?",
+    "kinder": "Stimmen mit und merken, dass etwas nicht stimmt, zum Beispiel „Der darf ja gar nicht wählen!“ oder „Jetzt sieht jeder, was ich will.“\nSammeln ihre Beobachtungen und lesen die Forscherfrage.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel mit drei Spielen"
+     },
+     {
+      "typ": "frei",
+      "name": "Forscherfrage auf Karton"
+     }
+    ],
+    "kommentar": "Die erlebte Ungerechtigkeit erzeugt den Bedarf nach Regeln, bevor die Begriffe fallen. Das sofortige Auflösen verhindert, dass ein Kind gekränkt zurückbleibt."
+   },
+   {
+    "phase": "Erarbeitung",
+    "min": 20,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Think-Pair-Share",
+     "Aufgaben bearbeiten",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Stellt die vier Regeln auf Karten vor: allgemein, frei, gleich, geheim, und erklärt jede in einem Satz.\nLässt zu zweit die Fälle prüfen und sammelt danach: „Welche Regel fehlt in Fall 1?“\nFragt bei Fall 4 nach: „Ist das noch eine freie Wahl? Warum?“",
+    "kinder": "Lesen die Fälle, entscheiden allein, vergleichen zu zweit und tragen „nein“ und die verletzte Regel ein.\nBegründen an einem Fall mit „Das ist nicht fair, weil …“.\nSchnelle Paare bearbeiten die Sternaufgaben.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "vier Regelkarten mit Symbolen"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die Fälle übersetzen abstrakte Grundsätze in Situationen aus dem Schulalltag. Fall 5 zeigt eine faire Wahl, damit die Kinder nicht nur Fehler suchen.",
+    "auftrag": [
+     "15 Minuten",
+     "Prüft jeden Fall und schreibt auf, ob er fair ist und welche Regel fehlt.",
+     "Allein, dann zu zweit",
+     "Regelkarten an der Tafel, Kasten auf dem Blatt",
+     "Fertig, wenn alle fünf Zeilen ausgefüllt sind.",
+     "Vergleich im Plenum mit den Regelkarten",
+     "Blatt „Ist die Wahl fair?“"
+    ]
+   },
+   {
+    "phase": "Bewegungspause",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Bewegungspause",
+     "Lernspiel"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Hängt die vier Regelkarten in die Ecken und liest neue Kurzfälle vor, zum Beispiel: „Die Lehrerin schaut beim Ankreuzen zu.“\nLässt die Kinder in die passende Ecke gehen und fragt eines: „Warum stehst du hier?“",
+    "kinder": "Laufen in die Ecke der verletzten Regel und nennen kurz ihren Grund.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "vier Regelkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "drei Kurzfälle auf einem Zettel"
+     }
+    ],
+    "kommentar": "Das Vier-Ecken-Spiel aus den Spielen des Themas verbindet Bewegung mit Wiederholung und zeigt, welche Regeln noch verwechselt werden."
+   },
+   {
+    "phase": "Anwendung",
+    "min": 25,
+    "soz": [
+     "ga",
+     "ea"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Rollenspiel",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Richtet das Wahlbüro ein: Wahlleitung, zwei Kinder am Wahlverzeichnis, Kabine, Urne, zwei Kinder zum Auszählen.\nVerteilt die Rollen, lässt die Schritte vorlesen und fragt: „Welche Regel schützt ihr bei der Kabine?“\nAchtet auf die Reihenfolge und greift nur ein, wenn eine Regel verletzt wird.",
+    "kinder": "Melden sich am Verzeichnis, werden abgehakt, kreuzen allein in der Kabine an und werfen den Zettel in die Urne.\nWer wartet, bearbeitet die Sternaufgaben auf dem ersten Blatt.\nDie Auszähler machen Striche und lesen das Ergebnis vor, alle tragen es ins Protokoll ein.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b3"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Wahlkabine (Trennwand), Wahlurne (Schuhkarton mit Schlitz), Klassenliste"
+     }
+    ],
+    "kommentar": "Die Kinder führen das Verfahren selbst durch, die Ergebnisse haben eine echte Folge: Das gewählte Spiel wird in der nächsten Pause gespielt. So wird aus der Regel eine Handlung.",
+    "auftrag": [
+     "22 Minuten",
+     "Wählt geheim, haltet die Rollen ein und zählt zusammen aus.",
+     "In Gruppen im Wahlbüro und allein in der Kabine",
+     "Rollenkarten mit Schritten, Regelkarten",
+     "Fertig, wenn alle gewählt haben und das Ergebnis im Protokoll steht.",
+     "Zwei Auszähler zählen nach, die Zahl muss zur Zahl im Wahlverzeichnis passen.",
+     "Wahlzettel, Wahlprotokoll und Rollenkarten"
+    ]
+   },
+   {
+    "phase": "Sicherung",
+    "min": 12,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Präsentation"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Zeigt das Ergebnis und fragt: „Was gilt jetzt?“\nFragt weiter: „Und wie geht es den Kindern, deren Spiel verloren hat?“\nErklärt das Wort Minderheit und sammelt Ideen für einen Kompromiss, zum Beispiel: Nächste Woche ist das zweite Spiel dran.",
+    "kinder": "Stellen fest: Das Spiel mit den meisten Stimmen wird gespielt.\nBerichten, wie es sich anfühlt zu verlieren, und schlagen Kompromisse vor.\nSchreiben ihren Vorschlag ins Protokoll.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel mit den Wörtern Mehrheit, Minderheit, Kompromiss"
+     },
+     {
+      "typ": "frei",
+      "name": "zwei Vorschlagskarten"
+     }
+    ],
+    "kommentar": "Erst die Frage nach den Verlierern macht aus dem Abstimmen Demokratie: Die Mehrheit entscheidet, die Minderheit wird nicht vergessen [[hldekl]]. Das entkräftet die Vorstellung, die Mehrheit habe immer recht."
+   },
+   {
+    "phase": "Übung",
+    "min": 10,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Partnerinterview",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Liest einen neuen Fall vor: „In der 4b darf nur wählen, wer in der Fußball-AG ist.“\nFragt: „Prüft mit euren vier Regeln. Was muss die Klasse ändern?“",
+    "kinder": "Prüfen den neuen Fall zu zweit, nennen die verletzte Regel und einen Verbesserungsvorschlag.\nHören einem anderen Paar zu und ergänzen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Fall auf einem Satzstreifen"
+     },
+     {
+      "typ": "frei",
+      "name": "vier Regelkarten"
+     }
+    ],
+    "kommentar": "Ein unbekannter Fall zeigt, ob die Regeln wirklich angewendet werden oder nur am Blatt wiedererkannt wurden.",
+    "auftrag": [
+     "6 Minuten",
+     "Findet die verletzte Regel und macht die Wahl fair.",
+     "Zu zweit",
+     "Regelkarten",
+     "Fertig, wenn ihr eine Regel und einen Vorschlag nennen könnt.",
+     "Zwei Paare stellen vor, die Klasse prüft mit den Karten.",
+     "Neuer Fall „Fußball-AG“"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Zielscheibe",
+     "Blitzlicht"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Stellt die Forscherfrage vom Anfang: „Wann ist eine Wahl fair?“\nLässt auf der Zielscheibe einschätzen: „Ich kann eine Wahl mit den Regeln prüfen.“\nFragt zum Schluss: „Was nimmst du für unsere nächste Klassensprecherwahl mit?“",
+    "kinder": "Antworten mit den vier Regelwörtern, setzen ihren Punkt auf die Zielscheibe und nennen eine Sache für die nächste Wahl.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Zielscheibe an der Tafel"
+     }
+    ],
+    "kommentar": "Die Antwort auf die Ausgangsfrage sichert den Kern. Die Zielscheibe zeigt, wer die Regeln in der nächsten Stunde noch einmal üben sollte."
+   }
+  ],
+  "material": "Für jedes Kind: Blatt „Ist die Wahl fair?“, Wahlprotokoll und ein Wahlzettel (Wahlzettelblatt so oft kopieren, bis es für alle reicht)\nFür das Wahlbüro: Trennwand als Kabine, Schuhkarton als Urne, Klassenliste, Rollenkarten (Wahlleitung, Verzeichnis, Auszählen), zwei Vorschlagskarten für den Kompromiss\nFür die Lehrkraft: vier Regelkarten mit Symbolen, Kurzfälle, Satzstreifen „Fußball-AG“, Timer\nDie drei Spiele auf Wahlzettel und Tafel vorher an die Klasse anpassen.",
+  "notizen": "Didaktischer Schwerpunkt\n– Kern ist die Prüfung: Eine Wahl ist fair, wenn alle wählen dürfen, niemand gedrängt wird, jede Stimme gleich zählt und niemand zusieht.\n– Gewählt wird über ein Pausenspiel, nicht über Personen, damit Beliebtheit keine Rolle spielt. Die Klassensprecherwahl kann später mit demselben Wahlbüro stattfinden.\n– Keine Parteien und keine Wahlempfehlungen.\n\nDifferenzierung\n– Basis: Fälle 1 bis 4, Bildsymbole an den Regelkarten, Satzanfang „Das ist nicht fair, weil …“, feste Rolle im Wahlbüro mit Bildschritten, Vorschlagskarten für den Kompromiss.\n– Erweitert: Sternaufgaben, die Regel „unmittelbar“, Wahlleitung.\n– Sprache: Die Wörter Mehrheit, Minderheit, Kompromiss und die vier Regeln hängen mit Beispiel an der Tafel.\n\nWenn die Zeit knapp wird\n– Die Übung mit dem neuen Fall entfällt und wird zum Einstieg der nächsten Stunde.",
+  "sachanalyse": "Wahlgrundsätze\n– Wahlen müssen allgemein, unmittelbar, frei, gleich und geheim sein, das gilt für Bundestags-, Landtags- und Kommunalwahlen [[hlwg]]\n– Kindgerecht heißt das: alle dürfen wählen, direkt, ohne Druck, jede Stimme zählt gleich, niemand sieht die Wahl [[bpbep]]\n– Bei der Klassensprecherwahl (geheim, gleich, frei) lernen Kinder die Grundprinzipien einer demokratischen Wahl kennen [[lpslsa26 28]]\n\nMehrheit, Minderheit, Kompromiss\n– Bei Abstimmungen wird gemacht, was die Mehrheit entscheidet [[hldir]]\n– Minderheiten werden geschützt, wichtige Entscheidungen dürfen ihre berechtigten Interessen nicht übergehen [[hldekl]]\n– Ein Kompromiss bedeutet, dass alle ein Stück zurückstecken [[bpbkom]]\n– Ein Konsens ist eine Einigung trotz verschiedener Meinungen [[bpbkon]]\n\nDemokratie und ihre Gegenseite\n– Demokratie heißt „Herrschaft des Volkes“, das Volk bestimmt in Wahlen, wer regieren soll [[bpbvp]]\n– In einer Diktatur gibt es keine freien Wahlen und keine Meinungsfreiheit [[bpbep]]\n– Beispiel aus der Region: In der DDR gab es keine freien Wahlen, die Macht lag bei einer Partei [[hlddr]]\n\nKinder und Demokratie\n– Kinder gehen oft davon aus, dass es für alle eine einzige gute Lösung gibt, dabei gehört der Streit zum Aushandeln [[daengeli18 260–261]]",
+  "lernvoraussetzungen": "Die Kinder haben in der Klasse schon einmal per Handzeichen abgestimmt und kennen Regeln im Schulalltag. Sie können kurze Fälle lesen und zu zweit besprechen. Die Fachwörter der Wahlgrundsätze sind für die meisten neu.",
+  "lv": {
+   "vw": [
+    {
+     "t": "kurze Fallsätze lesen und zu zweit besprechen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "einen Grund in einem Satz mit „weil“ nennen",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "eine Aufgabe in einer Gruppe verlässlich übernehmen",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "Enttäuschung über eine verlorene Abstimmung aushalten",
+     "kb": "selbst",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Die Mehrheit hat immer recht."
+    },
+    {
+     "t": "Man wählt das, was die Freunde wählen, oder das Beliebteste."
+    },
+    {
+     "t": "Für alle gibt es eine einzige gute Lösung, Streiten ist unnötig.",
+     "b": [
+      "daengeli18",
+      "260–261"
+     ]
+    }
+   ],
+   "kons": [
+    {
+     "t": "Bildsymbole an den Regelkarten und vorgelesene Fälle für Kinder mit Leseschwierigkeiten",
+     "art": "diff"
+    },
+    {
+     "t": "Sternaufgaben und die Wahlleitung für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Satzanfang „Das ist nicht fair, weil …“ sichtbar aufhängen",
+     "art": "sprache"
+    },
+    {
+     "t": "Wahlbüro vor der Stunde aufbauen und Klassenliste bereitlegen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann anhand von fünf Wahlfällen richtig die verletzte Wahlregel zuordnen.",
+   "Der Schüler kann am Beispiel eines Wahlfalls nachvollziehbar begründen, warum die Wahl nicht fair war.",
+   "Der Schüler kann in der Wahl zum Pausenspiel zuverlässig eine Aufgabe im Wahlbüro ausführen.",
+   "Der Schüler kann nach der Auszählung rücksichtsvoll einen Vorschlag für die Kinder, deren Spiel nicht gewonnen hat, formulieren."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Ist die Wahl fair?",
+   "s": {
+    "titel": "Ist die Wahl fair?",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "typ": "kasten",
+     "titel": "Vier Wahlregeln",
+     "text": "**allgemein:** Alle dürfen wählen.   **frei:** Niemand wird gedrängt.\n**gleich:** Jede Stimme zählt gleich viel.   **geheim:** Niemand sieht, was ich wähle.",
+     "stil": "merk"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Prüfe jeden Fall. Schreibe ja oder nein und die fehlende Regel auf.",
+     "z": 0,
+     "loesung": "1: nein, gleich. 2: nein, allgemein. 3: nein, geheim. 4: nein, frei. 5: ja, keine Regel fehlt."
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Fall",
+       "fair?",
+       "Welche Regel fehlt?"
+      ],
+      [
+       "1. Tom hat Geburtstag und bekommt zwei Stimmzettel.",
+       "",
+       ""
+      ],
+      [
+       "2. Nur wer die Hausaufgaben hat, darf wählen.",
+       "",
+       ""
+      ],
+      [
+       "3. Alle heben die Hand. Jeder sieht, wen du wählst.",
+       "",
+       ""
+      ],
+      [
+       "4. „Wähl mich, sonst darfst du nicht mitspielen.“",
+       "",
+       ""
+      ],
+      [
+       "5. Jedes Kind kreuzt allein in der Kabine an.",
+       "",
+       ""
+      ]
+     ],
+     "zl": 6,
+     "sp": 3,
+     "kopf": true,
+     "zh": 10,
+     "breiten": "inhalt"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Wähle einen Fall mit „nein“. Wie wird die Wahl fair?",
+     "niveau": 1,
+     "z": 1,
+     "loesung": "Zum Beispiel Fall 3: Jedes Kind kreuzt allein auf einem Zettel an."
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Warum ist die geheime Wahl wichtig, wenn ein Kind sehr beliebt ist?",
+     "niveau": 2,
+     "z": 2,
+     "loesung": "Niemand sieht meine Stimme. Ich kann wählen, was ich will, ohne Ärger zu bekommen."
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Es gibt noch die Regel unmittelbar. Sie bedeutet: Wir wählen direkt. Erfinde einen Fall, in dem sie fehlt.",
+     "niveau": 3,
+     "z": 2,
+     "loesung": "Zum Beispiel: Die Klasse wählt nur drei Kinder, und die drei bestimmen dann den Klassensprecher."
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Unser Wahlprotokoll",
+   "s": {
+    "titel": "Unser Wahlprotokoll",
+    "groesse": 14,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Spiel",
+       "Striche",
+       "Stimmen"
+      ],
+      [
+       "Völkerball",
+       "",
+       ""
+      ],
+      [
+       "Fangen",
+       "",
+       ""
+      ],
+      [
+       "Gummitwist",
+       "",
+       ""
+      ],
+      [
+       "ungültig",
+       "",
+       ""
+      ]
+     ],
+     "zl": 5,
+     "sp": 3,
+     "kopf": true,
+     "zh": 14
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Welches Spiel hat die meisten Stimmen?",
+     "niveau": 1,
+     "z": 1,
+     "loesung": "Das Spiel mit den meisten Strichen. Die Antwort hängt von unserer Wahl ab."
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Was schlägst du für die Kinder vor, deren Spiel nicht gewonnen hat?",
+     "niveau": 2,
+     "z": 3,
+     "loesung": "Zum Beispiel: Nächste Woche spielen wir das zweite Spiel. Das ist ein Kompromiss."
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Warum ist es nicht genug, wenn nur die Mehrheit bestimmt?",
+     "niveau": 3,
+     "z": 3,
+     "loesung": "Die Minderheit soll nicht übergangen werden. Auch ihre Wünsche zählen."
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "name": "Wahlzettel",
+   "s": {
+    "kopf": {
+     "name": false,
+     "datum": false,
+     "klasse": false,
+     "nr": false
+    },
+    "titel": "Wahlzettel",
+    "groesse": 14
+   },
+   "bs": [
+    {
+     "typ": "begriffskarten",
+     "karten": "Wahlzettel | ○ Völkerball     ○ Fangen     ○ Gummitwist\nWahlzettel | ○ Völkerball     ○ Fangen     ○ Gummitwist\nWahlzettel | ○ Völkerball     ○ Fangen     ○ Gummitwist\nWahlzettel | ○ Völkerball     ○ Fangen     ○ Gummitwist\nWahlzettel | ○ Völkerball     ○ Fangen     ○ Gummitwist\nWahlzettel | ○ Völkerball     ○ Fangen     ○ Gummitwist\nWahlzettel | ○ Völkerball     ○ Fangen     ○ Gummitwist\nWahlzettel | ○ Völkerball     ○ Fangen     ○ Gummitwist",
+     "inhalt": "worterkl",
+     "proSeite": "8",
+     "artikel": false,
+     "schnitt": true,
+     "quelle": false
+    }
+   ]
+  }
+ ]
+}

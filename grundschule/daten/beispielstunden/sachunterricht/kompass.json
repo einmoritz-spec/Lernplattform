@@ -1,0 +1,580 @@
+{
+ "thema": "sachunterricht/kompass",
+ "titel": "Die Nadel weiß, wo Norden ist: Unterwegs mit dem Kompass",
+ "kurz": "Die Kinder prüfen, wie sich die Kompassnadel verhält, lernen den Kompass zu lesen und bestimmen auf dem Schulhof, was in welcher Richtung liegt.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Himmelsrichtungen mit dem Kompass bestimmen und zur Orientierung im Raum nutzen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-17",
+    "t": "Himmelsrichtungen mit Hilfe von analogen (z. B. Kompass) und/oder digitalen Hilfsmitteln bestimmen und zur Orientierung im Raum nutzen."
+   }
+  },
+  "kinderziel": "Heute lernen wir, mit dem Kompass herauszufinden, wo Norden, Osten, Süden und Westen sind.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Drehen mit dem Kompass in der Hand",
+     "mass": "genau",
+     "inhalt": "das Verhalten der Kompassnadel",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Wenn ich mich drehe, dann zeigt die Nadel …“",
+     "erw": "mit einer Erklärung, warum Magnet und Schere die Nadel ablenken"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Hilfe der Merkschritte",
+     "mass": "sicher",
+     "inhalt": "den Kompass einnorden und die vier Haupthimmelsrichtungen",
+     "op": "bestimmen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit der Schrittekarte an der Tafel und einem Partnerkind, das mitprüft",
+     "erw": "mit den Nebenhimmelsrichtungen Nordosten, Südosten, Südwesten und Nordwesten"
+    },
+    "quelle": {
+     "id": "th26-s-17",
+     "t": "Himmelsrichtungen mit Hilfe von analogen (z. B. Kompass) und/oder digitalen Hilfsmitteln bestimmen und zur Orientierung im Raum nutzen."
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "auf dem Schulhof von einem festen Standort aus",
+     "mass": "richtig",
+     "inhalt": "markanten Punkten eine Himmelsrichtung",
+     "op": "zuordnen"
+    },
+    "th": [
+     "sach",
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den vier Haupthimmelsrichtungen und großen, gut sichtbaren Zielen",
+     "erw": "mit allen acht Richtungen und eigenen Richtungsrätseln für eine andere Gruppe"
+    },
+    "quelle": {
+     "id": "th26-s-17",
+     "t": "Himmelsrichtungen mit Hilfe von analogen (z. B. Kompass) und/oder digitalen Hilfsmitteln bestimmen und zur Orientierung im Raum nutzen."
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Vergleich der Ergebnisse der Gruppen",
+     "mass": "nachvollziehbar",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum zwei Gruppen verschiedene Ergebnisse bekommen können"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit zwei Wortkarten als Hilfe (Standort, Eisen)",
+     "erw": "mit einem Vorschlag, wie man die Messung überprüfen kann"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt ohne Worte eine magnetisierte Nadel oder einen Eisenstab drehbar auf eine Nadelspitze in einer Knetkugel. Wartet, bis er zur Ruhe kommt, stößt ihn an und wartet wieder.\nFragt: „Was fällt euch auf? Ist das Zufall?“\nHält Vermutungen an der Tafel fest und zeigt dann einen Kompass: „In dieser Dose steckt genau so eine Nadel. Heute lernen wir, sie zu lesen.“",
+    "kinder": "Beobachten still, dann äußern sie, zum Beispiel „Er zeigt wieder zum Fenster“ oder „Das ist ein Magnet“.\nVermuten, ob der Stab beim nächsten Mal wieder gleich stehen bleibt, und prüfen mit.\nBenennen den Kompass und erzählen, woher sie ihn kennen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "magnetisierte Nadel oder Eisenstab auf einer Nadelspitze in einer Knetkugel"
+     },
+     {
+      "typ": "frei",
+      "name": "ein gut sichtbarer Kompass"
+     },
+     {
+      "typ": "thema",
+      "ref": "sachunterricht/kompass?abschnitt=ideen",
+      "name": "Idee „Das Spüreisen“"
+     }
+    ],
+    "kommentar": "Der stumme Impuls macht die Kinder zu Fragenden: Dass sich die Nadel zweimal gleich einstellt, kann kein Zufall sein. Das Spüreisen ist als Einstieg in der Fachliteratur beschrieben [[moelmg 296–297]]."
+   },
+   {
+    "phase": "Erarbeitung I",
+    "min": 15,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden",
+     "Beobachten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Gibt je Paar einen Kompass aus und stellt die Forscheraufträge vor.\nGeht herum und fragt: „Du hast dich gedreht. Hat sich die Nadel mitgedreht?“\nLegt nach etwa acht Minuten Stabmagnet und Schere dazu: „Kommt nah heran. Was passiert?“",
+    "kinder": "Drehen sich mit dem Kompass langsam im Kreis und zeigen auf die Stelle, zu der die Nadelspitze weist.\nVergleichen mit den anderen Paaren und bemerken, dass alle Spitzen in dieselbe Richtung zeigen.\nNähern Magnet und Schere und beschreiben, dass die Nadel ausschlägt.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Paar ein Kompass, ein Magnet, eine Schere"
+     },
+     {
+      "typ": "thema",
+      "ref": "sachunterricht/kompass?abschnitt=versuche",
+      "name": "Versuch „Kompass prüfen“"
+     }
+    ],
+    "kommentar": "Die Kinder entdecken die beiden Regeln selbst, die später die Handhabung tragen: Die Nadel behält ihre Richtung, und Eisen oder Magnete stören sie [[moelmg 55]]. Die Frage, warum die Nadel das tut, bleibt kurz: Die Erde wirkt wie ein Magnet [[moelmg 51, 54]].",
+    "auftrag": [
+     "12 Minuten",
+     "Dreht euch langsam und beobachtet die Nadel. Prüft dann mit Magnet und Schere.",
+     "Zu zweit, ein Kind hält, ein Kind beobachtet, dann tauschen",
+     "Satzanfang „Wenn ich mich drehe, dann …“ an der Tafel",
+     "Fertig, wenn beide Kinder einmal gehalten und einmal beobachtet haben.",
+     "Vergleicht eure Nadelrichtung mit dem Paar neben euch.",
+     "Kompass erkunden"
+    ]
+   },
+   {
+    "phase": "Sicherung I",
+    "min": 12,
+    "soz": [
+     "kl",
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Vormachen",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Sammelt die Beobachtungen und macht das Einnorden langsam in drei Schritten vor: flach halten, weg von Eisen, Dose drehen, bis die markierte Spitze der Nadel über dem N steht.\nZeigt die Windrose und führt den Merkspruch „Nie ohne Seife waschen“ im Uhrzeigersinn ein.\nLässt das Blatt „So lese ich den Kompass“ bearbeiten.",
+    "kinder": "Sprechen die drei Schritte mit und machen sie mit dem Kompass nach.\nZeigen mit ausgestrecktem Arm nach Norden, Osten, Süden und Westen.\nBeschriften die Windrose und füllen den Lückentext aus. Wer fertig ist, löst die Sternaufgabe.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar ein Kompass"
+     },
+     {
+      "typ": "frei",
+      "name": "große Windrose an der Tafel"
+     }
+    ],
+    "kommentar": "Erst jetzt wird die Handhabung festgelegt, weil die Kinder nun wissen, wozu jeder Schritt dient. Der Merkspruch hilft gegen das häufige Vertauschen von Osten und Westen [[wissob]].",
+    "auftrag": [
+     "8 Minuten",
+     "Beschrifte die Windrose und setze die Wörter ein.",
+     "Allein, dann Vergleich mit dem Partnerkind",
+     "Wortspeicher auf dem Blatt, Merkspruch an der Tafel",
+     "Fertig, wenn die Windrose beschriftet und der Text voll ist.",
+     "Vergleiche mit der Windrose an der Tafel.",
+     "Blatt „So lese ich den Kompass“"
+    ]
+   },
+   {
+    "phase": "Erarbeitung II",
+    "min": 25,
+    "soz": [
+     "ga"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Erkunden",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Geht mit der Klasse auf den Schulhof zu vorher markierten Standorten ohne Metall in der Nähe. Vereinbart Grenzen und Rückrufsignal.\nPrüft bei jeder Gruppe das erste Einnorden: „Steht die Spitze genau über dem N?“\nGibt schnellen Gruppen den Auftrag, die Nebenrichtungen zu bestimmen und ein Richtungsrätsel zu schreiben.",
+    "kinder": "Norden den Kompass an ihrem Standort ein und wechseln sich beim Halten, Prüfen und Schreiben ab.\nSuchen in jeder Richtung einen markanten Punkt, zum Beispiel „Im Osten steht die Turnhalle“, und schreiben oder zeichnen ihn auf.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe: Kompass, Schreibbrett, Stift"
+     },
+     {
+      "typ": "frei",
+      "name": "Kreide oder Hütchen für die Standorte"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Im Freien bekommt die Himmelsrichtung eine Bedeutung: Sie beschreibt, wo etwas vom eigenen Standort aus liegt. Verschiedene Standorte liefern bewusst verschiedene Ergebnisse und damit Gesprächsstoff für die Sicherung.",
+    "auftrag": [
+     "20 Minuten",
+     "Nordet den Kompass ein und schreibt auf, was ihr in jeder Richtung seht.",
+     "In Dreiergruppen mit den Aufgaben Halten, Prüfen, Schreiben, reihum tauschen",
+     "Schrittekarte mit den drei Schritten",
+     "Fertig, wenn in allen vier Richtungen etwas steht.",
+     "Ein zweites Kind norden den Kompass neu ein und prüft eine Richtung.",
+     "Blatt „Kompass-Rallye“"
+    ]
+   },
+   {
+    "phase": "Sicherung II",
+    "min": 12,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Zurück im Raum: Lässt Gruppen ihre Funde nennen und trägt sie um eine Windrose an der Tafel ein.\nGreift einen Unterschied auf: „Bei euch liegt die Turnhalle im Osten, bei euch im Norden. Hat sich jemand geirrt?“\nLässt an zwei Standorten auf dem Boden mit Stühlen nachstellen.",
+    "kinder": "Nennen ihre Ergebnisse und zeigen die Richtung mit dem Arm.\nBegründen, zum Beispiel „Wir standen woanders“ oder „Unser Kompass lag neben dem Fahrradständer“.\nStellen die Lage nach und sehen: Die Richtung hängt vom Standort ab, Norden bleibt Norden.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Windrose an der Tafel"
+     },
+     {
+      "typ": "frei",
+      "name": "zwei Stühle und ein Gegenstand als Turnhalle"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     }
+    ],
+    "kommentar": "Der Unterschied zwischen den Gruppen wird zum Lerninhalt: Er trennt die feste Richtung Norden von der Lage eines Gebäudes, die vom Standort abhängt. Messfehler durch Eisen werden ohne Beschämung geprüft."
+   },
+   {
+    "phase": "Übung",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Lernspiel"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Hängt Schilder N, O, S, W an die Wände, nach dem Kompass ausgerichtet. Ruft: „Dreht euch nach Westen!“, später „Im Westen geht die Sonne …“.\nBetont: Norden ist eine Richtung an der Wand und nicht „oben“.",
+    "kinder": "Drehen sich in die gerufene Richtung und prüfen mit dem Nachbarkind.\nErfinden eigene Aufrufe.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "vier Richtungsschilder"
+     },
+     {
+      "typ": "thema",
+      "ref": "sachunterricht/kompass?abschnitt=spiele",
+      "name": "Himmelsrichtungs-Bewegungsspiel"
+     }
+    ],
+    "kommentar": "Das Spiel übt die Richtungen mit dem ganzen Körper und löst sie von der Blattkante. So wird der Vorstellung begegnet, Norden sei oben."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl",
+     "ea"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Zeigt noch einmal die Nadel vom Anfang: „Zufall oder nicht? Was sagst du jetzt?“\nFragt: „Wann würdest du einen Kompass brauchen?“\nLässt mit dem Daumen einschätzen: „Ich kann den Kompass einnorden.“",
+    "kinder": "Antworten, zum Beispiel „Kein Zufall, die Nadel zeigt immer nach Norden“.\nNennen Situationen wie eine Wanderung oder eine Schatzsuche und schätzen sich ein.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Nadel vom Einstieg"
+     },
+     {
+      "typ": "frei",
+      "name": "Kompass"
+     }
+    ],
+    "kommentar": "Die Frage vom Anfang wird mit dem neuen Wissen beantwortet. Die Daumenprobe zeigt, wer beim nächsten Gang ins Gelände noch Begleitung beim Einnorden braucht."
+   }
+  ],
+  "material": "Für jedes Paar oder jede Gruppe: ein Kompass, Magnet, Schere, Schreibbrett\nFür den Einstieg: magnetisierte Nadel oder Eisenstab, Nadelspitze in einer Knetkugel\nFür draußen: Kreide oder Hütchen, Blatt „Kompass-Rallye“ je Gruppe\nFür die Übung: vier Schilder N, O, S, W\nVorher: Standorte ohne Metallzäune, Gullydeckel und Fahrradständer suchen und alle Kompasse vergleichen.",
+  "notizen": "Didaktischer Schwerpunkt\n– Im Mittelpunkt steht eine Fertigkeit: den Kompass einnorden und Richtungen ablesen. Karten einnorden und Sonnenstand folgen in eigenen Stunden.\n– Die Erklärung bleibt bei „Die Erde wirkt wie ein Magnet“ [[moelmg 51, 54]].\n\nDifferenzierung\n– Basis: Schrittekarte, vier Haupthimmelsrichtungen, Wortspeicher, große Ziele.\n– Erweitert: acht Richtungen, Richtungsrätsel, Ergebnisse überprüfen.\n– Sprache: Die Satzmuster „Im Norden sehe ich …“ und „Die Turnhalle liegt im Osten“ hängen an der Tafel.\n– Teamrollen Halten, Prüfen, Schreiben geben jedem Kind eine Aufgabe.\n\nWenn die Zeit knapp wird\n– Die Übung entfällt oder wird als Ritual an den nächsten Tagen gespielt.\n\nSicherheit\n– Draußen klare Grenzen und ein Rückrufsignal vereinbaren, Gruppen nicht allein lassen.\n– Nie direkt in die Sonne schauen.\n– Nadeln für den Einstieg handhabt nur die Lehrkraft.\n\nBei Regen\n– Die Rallye im Schulhaus durchführen, Standorte weit weg von Heizkörpern und Metallschränken wählen.",
+  "sachanalyse": "Himmelsrichtungen\n– Die vier Haupthimmelsrichtungen sind Norden, Osten, Süden und Westen, Merkspruch im Uhrzeigersinn: Nie Ohne Seife Waschen [[wissob]]\n– Dazwischen liegen Nordosten, Südosten, Südwesten und Nordwesten, ablesbar auf der Windrose unter der Nadel [[moelmg 50]]\n\nWarum die Nadel nach Norden zeigt\n– Die Erde ist von einem Magnetfeld umgeben, nach dem sich eine Magnetnadel ausrichtet [[leimf]]\n– Ungleiche Pole ziehen sich an, im Norden liegt deshalb der magnetische Südpol; in der Grundschule genügt: Die Erde wirkt wie ein Magnet [[moelmg 51, 54]]\n– Magnetischer und geografischer Pol liegen nicht an derselben Stelle, die Abweichung der Nadel heißt Missweisung [[moelmg 51]]\n\nHandhabung des Kompasses\n– Den Kompass drehen, bis die nach Norden zeigende Nadelspitze über dem N steht, dann die anderen Richtungen ablesen [[moelmg 50]]\n– Eisenteile und andere Magnete in der Nähe lenken die Nadel ab [[moelmg 55]]\n– Der Kompass mit schwimmender Nadel wurde in China schon vor etwa 2000 Jahren erfunden [[moelmg 50]]\n\nWeitere Orientierungshilfen\n– Die Sonne geht im Osten auf, steht in Deutschland mittags im Süden und geht im Westen unter [[rlpkar]]\n– Nachts zeigt der Polarstern den Norden, man findet ihn über den Großen Wagen [[hdast]]",
+  "lernvoraussetzungen": "Die Kinder kennen Lagewörter wie rechts, links, vor und hinter und können Wege auf dem Schulgelände beschreiben. Manche haben schon einen Kompass gesehen, das Einnorden ist meist neu. Erfahrungen mit Magneten sind hilfreich, aber nicht nötig.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Lagewörter wie vor, hinter, rechts und links sicher verwenden",
+     "kb": "sach",
+     "tz": [
+      3,
+      4
+     ]
+    },
+    {
+     "t": "ein Gerät ruhig und waagerecht halten und genau beobachten",
+     "kb": "methode",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "sich in der Gruppe abwechseln und an Regeln im Freien halten",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "„Norden ist oben“ wird wörtlich verstanden."
+    },
+    {
+     "t": "Osten und Westen werden vertauscht."
+    },
+    {
+     "t": "Die Nadel zeigt dorthin, wohin ich gerade gehe."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Schrittekarte mit drei Bildern zum Einnorden für unsichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Nebenhimmelsrichtungen und Richtungsrätsel für sichere Gruppen",
+     "art": "diff"
+    },
+    {
+     "t": "Richtungswörter und Satzmuster sichtbar an der Tafel",
+     "art": "sprache"
+    },
+    {
+     "t": "Kompasse vorher prüfen und metallfreie Standorte markieren",
+     "art": "material"
+    },
+    {
+     "t": "Rückrufsignal und Grenzen vor dem Hinausgehen klären",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann beim Drehen mit dem Kompass in der Hand genau das Verhalten der Kompassnadel beschreiben.",
+   "Der Schüler kann mit Hilfe der Merkschritte sicher den Kompass einnorden und die vier Haupthimmelsrichtungen bestimmen.",
+   "Der Schüler kann auf dem Schulhof von einem festen Standort aus richtig markanten Punkten eine Himmelsrichtung zuordnen.",
+   "Der Schüler kann beim Vergleich der Ergebnisse der Gruppen nachvollziehbar begründen, warum zwei Gruppen verschiedene Ergebnisse bekommen können."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "So lese ich den Kompass",
+   "s": {
+    "titel": "So lese ich den Kompass",
+    "groesse": 13
+   },
+   "bs": [
+    {
+     "typ": "beschriften",
+     "anw": "Beschrifte die Windrose. Norden ist schon da.",
+     "bildart": "eigen",
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20400%20400%22%20width%3D%22400%22%20height%3D%22400%22%3E%3Cpath%20transform%3D%22rotate%2845%20200%20200%29%22%20d%3D%22M200%2090%20L218%20182%20L200%20200%20L182%20182%20Z%22%20fill%3D%22%23e2e8f0%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.5%22/%3E%3Cpath%20transform%3D%22rotate%28135%20200%20200%29%22%20d%3D%22M200%2090%20L218%20182%20L200%20200%20L182%20182%20Z%22%20fill%3D%22%23e2e8f0%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.5%22/%3E%3Cpath%20transform%3D%22rotate%28225%20200%20200%29%22%20d%3D%22M200%2090%20L218%20182%20L200%20200%20L182%20182%20Z%22%20fill%3D%22%23e2e8f0%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.5%22/%3E%3Cpath%20transform%3D%22rotate%28315%20200%20200%29%22%20d%3D%22M200%2090%20L218%20182%20L200%20200%20L182%20182%20Z%22%20fill%3D%22%23e2e8f0%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.5%22/%3E%3Cpath%20transform%3D%22rotate%2890%20200%20200%29%22%20d%3D%22M200%2035%20L218%20182%20L200%20200%20L182%20182%20Z%22%20fill%3D%22%23cbd5e1%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.5%22/%3E%3Cpath%20transform%3D%22rotate%28180%20200%20200%29%22%20d%3D%22M200%2035%20L218%20182%20L200%20200%20L182%20182%20Z%22%20fill%3D%22%23cbd5e1%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.5%22/%3E%3Cpath%20transform%3D%22rotate%28270%20200%20200%29%22%20d%3D%22M200%2035%20L218%20182%20L200%20200%20L182%20182%20Z%22%20fill%3D%22%23cbd5e1%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.5%22/%3E%3Cpath%20transform%3D%22rotate%280%20200%20200%29%22%20d%3D%22M200%2035%20L218%20182%20L200%20200%20L182%20182%20Z%22%20fill%3D%22%23e2513b%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.5%22/%3E%3Ccircle%20cx%3D%22200%22%20cy%3D%22200%22%20r%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%223%22/%3E%3Ctext%20x%3D%22200%22%20y%3D%2228%22%20font-family%3D%22sans-serif%22%20font-size%3D%2230%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22%231e2633%22%3EN%3C/text%3E%3C/svg%3E",
+     "ratio": 1,
+     "modus": "wort",
+     "pkte": "Osten | 91.2 | 50.0\nSüden | 50.0 | 91.2\nWesten | 8.8 | 50.0\nNordosten | 69.4 | 30.6\nSüdosten | 69.4 | 69.4\nSüdwesten | 30.6 | 69.4\nNordwesten | 30.6 | 30.6"
+    },
+    {
+     "typ": "lueckentext",
+     "anw": "Setze die Wörter ein.",
+     "text": "Ich halte den Kompass [flach]. Die Spitze der Nadel zeigt nach [Norden]. Ich drehe die Dose, bis das [N] unter der Spitze steht. Nah an [Eisen] und [Magneten] zeigt die Nadel falsch.",
+     "speicher": true
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Tom hält den Kompass neben ein Fahrrad. Was kann passieren? Was rätst du ihm?",
+     "niveau": 2,
+     "z": 3,
+     "lin": "4",
+     "loesung": "Das Eisen lenkt die Nadel ab. Tom soll ein paar Schritte weggehen und neu messen."
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Kompass-Rallye",
+   "s": {
+    "titel": "Kompass-Rallye auf dem Schulhof",
+    "groesse": 13
+   },
+   "bs": [
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Unser Standort",
+       "Wir sind"
+      ],
+      [
+       "",
+       ""
+      ]
+     ],
+     "zl": 2,
+     "sp": 2,
+     "kopf": true,
+     "zh": 9
+    },
+    {
+     "typ": "kasten",
+     "titel": "So geht es",
+     "text": "1. Kompass flach halten, weg von Metall.\n2. Dose drehen, bis die Nadelspitze über dem N steht.\n3. In eine Richtung schauen und aufschreiben, was ihr seht.",
+     "stil": "tipp"
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Richtung",
+       "Das sehen wir dort (schreiben oder zeichnen)",
+       "geprüft"
+      ],
+      [
+       "Norden",
+       "",
+       ""
+      ],
+      [
+       "Osten",
+       "",
+       ""
+      ],
+      [
+       "Süden",
+       "",
+       ""
+      ],
+      [
+       "Westen",
+       "",
+       ""
+      ]
+     ],
+     "zl": 5,
+     "sp": 3,
+     "kopf": true,
+     "kopfSp": true,
+     "breiten": "inhalt",
+     "zh": 14
+    },
+    {
+     "typ": "text",
+     "text": "**Für Schnelle** ★★★ Bestimmt auch die Richtungen dazwischen."
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Richtung",
+       "Das sehen wir dort"
+      ],
+      [
+       "Nordosten",
+       ""
+      ],
+      [
+       "Südosten",
+       ""
+      ],
+      [
+       "Südwesten",
+       ""
+      ],
+      [
+       "Nordwesten",
+       ""
+      ]
+     ],
+     "zl": 5,
+     "sp": 2,
+     "kopf": true,
+     "kopfSp": true,
+     "breiten": "inhalt",
+     "zh": 8
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Schreibt ein Richtungsrätsel für eine andere Gruppe: „Ich sehe etwas im …“",
+     "niveau": 3,
+     "z": 2,
+     "lin": "4",
+     "loesung": "Zum Beispiel: Ich sehe etwas im Westen. Es hat ein rotes Dach."
+    }
+   ]
+  }
+ ]
+}

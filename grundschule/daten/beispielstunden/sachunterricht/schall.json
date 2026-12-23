@@ -1,0 +1,536 @@
+{
+ "thema": "sachunterricht/schall",
+ "titel": "Was zittert da? So entsteht ein Ton",
+ "kurz": "An vier Klangstationen sehen und fühlen die Kinder, dass bei jedem Klang etwas schwingt und der Ton weg ist, wenn man es festhält.",
+ "klasse": "2",
+ "dauer": 90,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Schall als physikalisches Phänomen mit Hilfe von Versuchen erforschen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-8",
+    "t": "physikalische und chemische Phänomene mit Hilfe von Versuchen und Experimenten erforschen in Bezug auf"
+   }
+  },
+  "kinderziel": "Heute finden wir heraus, was passiert, wenn etwas klingt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Hilfe der Forscherkarte",
+     "mass": "sachgerecht und rücksichtsvoll",
+     "inhalt": "die Versuche an den Klangstationen",
+     "op": "durchführen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "an den Stationen Gummi, Lineal und Reis mit fester Aufgabe im Team",
+     "erw": "an allen vier Stationen und mit einer selbst gesuchten Schallquelle aus dem Klassenraum"
+    },
+    "quelle": {
+     "id": "th26-s-8",
+     "t": "mit Geräten und Materialien bei Versuchen und Experimenten sorgsam umgehen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "durch Hinsehen und Fühlen",
+     "mass": "richtig",
+     "inhalt": "an jeder Station das schwingende Teil",
+     "op": "benennen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit den Wortkarten Gummi, Lineal, Folie und Gabel",
+     "erw": "mit der Unterscheidung, was man sehen und was man nur fühlen kann"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "anhand der vier Stationen",
+     "mass": "in eigenen Worten",
+     "inhalt": "",
+     "op": "beschreiben",
+     "nach": "dass der Ton beim Festhalten aufhört"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Wenn ich festhalte, dann …“",
+     "erw": "mit einem Vergleich aller vier Stationen in einem Satz"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Beispiel der hüpfenden Reiskörner",
+     "mass": "mit dem Wort „schwingen“",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum sich die Körner bewegen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Die Körner hüpfen, weil …“ an der Trommel",
+     "erw": "am Versuch mit dem Topf neben der Folie mit der Luft dazwischen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [],
+    "lehrer": "Schlägt hinter einem Tuch eine Triangel an und wartet, bis der Klang verklungen ist.\nFragt: „Was habt ihr gehört? Wie macht dieses Ding den Ton?“\nSchreibt die Ideen ohne Wertung an die Tafel und zeigt die Forscherfrage: Was passiert, wenn etwas klingt?",
+    "kinder": "Hören mit geschlossenen Augen und raten das Instrument.\nÄußern Ideen, zum Beispiel „Weil man draufhaut“ oder „Das macht das Metall“.\nLesen die Forscherfrage gemeinsam.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Triangel mit Schlägel, Tuch"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel mit der Forscherfrage"
+     }
+    ],
+    "kommentar": "Viele Kinder sehen den Ton als direkte Folge des Schlagens und nennen die Schwingung nicht als Ursache [[boeschl18 131–132]]. Diese Aussagen bleiben stehen und werden später am Versuch geprüft."
+   },
+   {
+    "phase": "Hinführung",
+    "min": 8,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Lässt alle Kinder eine Hand an den Hals legen und summen, dann aufhören.\nFragt: „Was spürt deine Hand?“\nZeigt die vier Stationen mit der Forscherkarte, vereinbart die Flüsterstimme und zeigt, wie die Stimmgabel nur am Knie angeschlagen wird.",
+    "kinder": "Summen, spüren und beschreiben, zum Beispiel „Es kribbelt“ oder „Es zittert“.\nTauschen sich zu zweit aus und vermuten, was an den Stationen passieren wird.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "eine aufgebaute Station zum Vorzeigen"
+     }
+    ],
+    "kommentar": "Das Summen macht die Schwingung am eigenen Körper spürbar und gibt den Kindern ein erstes Wort dafür. Die Regeln vorab entlasten die Stationenarbeit."
+   },
+   {
+    "phase": "Erarbeitung",
+    "min": 30,
+    "soz": [
+     "ga"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Stationenlernen",
+     "Versuch"
+    ],
+    "tz": [
+     1,
+     2,
+     3
+    ],
+    "lehrer": "Startet den Timer und gibt alle sieben Minuten das Wechselzeichen.\nGeht mit und fragt: „Was bewegt sich? Was passiert, wenn du es festhältst?“\nLegt an Station 4 die Gabel selbst ins Wasser, wenn eine Gruppe unsicher ist.",
+    "kinder": "Probieren in Vierergruppen an jeder Station erst aus, sehen und fühlen, halten dann fest.\nTragen auf der Forscherkarte ein, was schwingt und was beim Festhalten geschieht.\nRäumen die Station so zurück, wie sie war.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Station 1: Gummibänder über offenen Schachteln"
+     },
+     {
+      "typ": "frei",
+      "name": "Station 2: Lineal an der Tischkante"
+     },
+     {
+      "typ": "frei",
+      "name": "Station 3: Schüssel mit straffer Frischhaltefolie, Reiskörner, Kochtopf mit Holzlöffel"
+     },
+     {
+      "typ": "frei",
+      "name": "Station 4: Stimmgabel, Schale mit Wasser, Handtuch"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Vier verschiedene Materialien zeigen dasselbe: Überall bewegt sich etwas. Das Festhalten ist der Gegenversuch, der Bewegung und Ton verbindet. Ob Kinder die Ursache allein durch Versuche erfassen, wird unterschiedlich beurteilt [[boeschl18 131–132]], darum folgt die gemeinsame Erklärung.",
+    "auftrag": [
+     "28 Minuten, je Station 7 Minuten",
+     "Probiert aus, seht hin, fühlt und haltet fest.",
+     "In der Vierergruppe, jedes Kind probiert selbst.",
+     "Forscherkarte mit Kurzanleitung, Wortkarten am Stationstisch",
+     "Fertig, wenn an jeder Station beide Spalten ausgefüllt sind.",
+     "Vergleicht in der Gruppe, bevor ihr weitergeht.",
+     "Klangstationen mit der Forscherkarte"
+    ]
+   },
+   {
+    "phase": "Bewegungspause",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Schlägt die Triangel an: „Solange sie klingt, schwingt ihr mit den Armen. Halte ich sie fest, erstarrt ihr.“ Wiederholt mehrmals.",
+    "kinder": "Schwingen mit Armen und Körper und erstarren, sobald der Klang abgebrochen wird.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Triangel"
+     }
+    ],
+    "kommentar": "Die Pause übt den Zusammenhang noch einmal mit dem Körper: festhalten bedeutet still."
+   },
+   {
+    "phase": "Sicherung",
+    "min": 15,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     2,
+     3,
+     4
+    ],
+    "lehrer": "Sammelt Station für Station, was geschwungen hat, und trägt es in eine Tabelle an der Tafel ein.\nZeigt noch einmal die Reiskörner auf der Trommel und fragt: „Warum hüpfen die Körner?“\nFragt beim Topf neben der Folie: „Der Topf berührt die Folie nicht. Was ist dazwischen?“\nHält den Merksatz fest: Wenn etwas klingt, schwingt etwas. Hältst du es fest, ist der Ton weg.\nKommt auf die Aussagen vom Anfang zurück.",
+    "kinder": "Berichten aus ihren Karten, zum Beispiel „Das Gummi hat gezittert“ oder „Das Wasser hat gespritzt“.\nErklären das Hüpfen mit „Das Trommelfell schwingt“, starke Kinder nennen die Luft dazwischen.\nVerbessern die erste Erklärung: Durch das Hauen fängt etwas an zu schwingen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Trommel und Reiskörner"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafelbild mit Tabelle und Merksatz"
+     }
+    ],
+    "kommentar": "Erst die gemeinsame Sprache macht aus den Beobachtungen eine Erklärung. Die Rückkehr zu den Aussagen vom Anfang zeigt den Unterschied zwischen Tun (schlagen) und Ursache (schwingen)."
+   },
+   {
+    "phase": "Übung",
+    "min": 14,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Stellt das Blatt „Was schwingt?“ vor und erklärt die Sternaufgaben.\nBittet schnelle Paare, eine weitere Schallquelle im Raum zu suchen und zu testen.",
+    "kinder": "Verbinden Instrumente mit dem, was schwingt, und lösen mindestens eine Sternaufgabe.\nVergleichen zu zweit und probieren bei Zweifeln am Gegenstand nach.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "Gitarre oder Gummiband, Flöte, Xylofon zum Nachprüfen"
+     }
+    ],
+    "kommentar": "Die Instrumente übertragen die Einsicht auf Neues. Bei der Flöte schwingt die Luft, was nicht zu sehen ist und darum gemeinsam besprochen werden sollte [[kintsch 12]].",
+    "auftrag": [
+     "12 Minuten",
+     "Verbinde und löse eine oder zwei Sternaufgaben.",
+     "Zuerst allein, dann mit dem Nachbarkind",
+     "Instrumente zum Ausprobieren, Tafelbild",
+     "Fertig, wenn alle Linien gezogen und eine Sternaufgabe gelöst ist.",
+     "Vergleiche mit dem Nachbarkind.",
+     "Blatt „Was schwingt?“"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Liest vor: „Tim sagt: Der Ton kommt, weil ich draufhaue.“ Fragt: „Was antwortest du Tim?“\nLässt mit dem Daumen einschätzen: „Ich kann erklären, warum es klingt.“\nGibt den Ausblick: Wie kommt der Ton in unser Ohr?",
+    "kinder": "Antworten in einem Satz, zum Beispiel „Weil dann etwas schwingt“.\nSchätzen sich ein und nennen die Station, die sie am meisten überrascht hat.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Triangel"
+     }
+    ],
+    "kommentar": "Die Frage zielt auf die Vorstellung vom Anfang und zeigt, wer die Ursache inzwischen nennt. Die Daumenprobe hilft bei der Planung der nächsten Stunde."
+   }
+  ],
+  "material": "Je Station doppelt, damit kleine Gruppen arbeiten können: Gummibänder und offene Schachteln, Lineale, Schüsseln mit straffer Frischhaltefolie, Reiskörner, Kochtopf mit Holzlöffel, Stimmgabel, Schale mit Wasser, Handtuch\nFür die Lehrkraft: Triangel mit Schlägel, Tuch, Trommel, Instrumente für die Übung, Gehörschutz für hörempfindliche Kinder\nJe Kind: Forscherkarte und Blatt „Was schwingt?“\nVorher ausprobieren: Die Folie muss sehr straff sitzen, sonst hüpfen die Körner kaum.",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht steht im Mittelpunkt: Wenn etwas klingt, schwingt etwas. Lautstärke, Tonhöhe, Ohr und Lärm folgen in späteren Stunden.\n– Die Schwingung wird sichtbar (Reis, Wasser), fühlbar (Hals) und durch Festhalten prüfbar.\n\nDifferenzierung\n– Basis: drei Stationen, Wortkarten, Satzanfänge, feste Rolle im Team.\n– Erweitert: eigene Schallquelle suchen, Sichtbares und Fühlbares unterscheiden, Topf und Folie mit der Luft erklären.\n– Sprache: Die Wörter schwingen, Ton, festhalten und still hängen mit Bild an der Tafel.\n– Sternaufgaben auf dem Blatt in drei Stufen.\n\nSicherheit\n– Nichts in die Ohren stecken und nicht direkt neben ein Ohr schlagen.\n– Die Stimmgabel nur am Knie anschlagen, nicht am Tisch oder an Glas.\n– Auf hörempfindliche Kinder und Kinder mit Hörbeeinträchtigung achten: ruhiger Platz und Gehörschutz bereithalten.\n\nWenn die Zeit knapp wird\n– Station 4 wird als Lehrerversuch im Halbkreis gezeigt.\n– In der Übung reicht das Verbinden, die Sternaufgaben werden Hausaufgabe.",
+  "sachanalyse": "Schall entsteht durch Schwingung\n– Schall entsteht durch Schwingungen: Saite, Gummiband oder Trommelfell schwingen schnell hin und her und bringen die Luft ringsum zum Schwingen [[kintsch 11–12]]\n– Hält man die Saite oder das Fell fest, ist der Ton sofort weg [[kintsch 11–12]]\n– Je nach Schallquelle schwingt etwas anderes: Saite bei der Gitarre, Fell bei der Trommel, Metall bei Triangel und Stimmgabel, Holz beim Xylofon, Luft in der Flöte [[kintsch 12]]\n\nSo breitet sich Schall aus\n– Ein schwingendes Trommelfell verdichtet und verdünnt die Luft daneben; diese Zonen wandern kugelförmig nach allen Seiten [[kintsch 18–19]]\n– Die Luft wandert dabei nicht mit wie beim Wind, sie pendelt nur um ihren Platz [[kintsch 18–19]]\n– Ohne einen Stoff, der die Schwingung weitergibt, gibt es keinen Schall [[kintsch 13–14]]\n\nZur Einordnung\n– Lautstärke hängt davon ab, wie stark etwas schwingt [[kintsch 12, 26]]\n– Tonhöhe hängt davon ab, wie schnell etwas schwingt: schnell klingt hoch, langsam tief [[kintsch 11–12]]\n– Klingt eine Saite aus, wird der Ton leiser, aber nicht tiefer [[kintsch 12]]\n\nVorstellungen der Kinder\n– Viele Kinder sehen in einem Ton die direkte Folge einer Handlung; dass etwas schwingt, nennt fast keines als Ursache [[boeschl18 131–132]]\n– Wie weit Versuche zu dieser Ursache führen, beurteilen zwei Untersuchungen verschieden [[boeschl18 131–132]]\n– Wer Luft noch für „nichts“ hält, kann die Ausbreitung des Schalls nicht verstehen [[boeschl18 132–133, 135]]",
+  "lernvoraussetzungen": "Die Kinder kennen Geräusche und Instrumente aus dem Alltag und haben erste Erfahrungen mit Versuchen in der Gruppe. Dass ein Klang mit einer Bewegung des Gegenstands zusammenhängt, ist den meisten nicht bewusst. Hilfreich ist, wenn die Kinder vorher erfahren haben, dass Luft nicht „nichts“ ist.",
+  "lv": {
+   "vw": [
+    {
+     "t": "laut und leise unterscheiden und Geräusche benennen",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "Versuche nach kurzer Anleitung in kleinen Schritten durchführen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "in der Gruppe abwechseln und leise sprechen",
+     "kb": "selbst",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "eine Beobachtung in einem Satz äußern",
+     "kb": "methode",
+     "tz": [
+      3,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Der Ton entsteht, weil man draufhaut; dass etwas schwingt, spielt keine Rolle.",
+     "b": [
+      "boeschl18",
+      "131–132"
+     ]
+    },
+    {
+     "t": "Zwischen Topf und Folie ist nichts, darum kann der Schall dort nichts bewegen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Forscherkarte mit Kurzanleitung je Station und Wortkarten",
+     "art": "diff"
+    },
+    {
+     "t": "Sternaufgaben in drei Stufen und freie Schallquelle für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Satzmuster „Es klingt, weil … schwingt“ sichtbar aufhängen",
+     "art": "sprache"
+    },
+    {
+     "t": "Stationen doppelt aufbauen und Wechselzeichen vereinbaren",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann mit Hilfe der Forscherkarte sachgerecht und rücksichtsvoll die Versuche an den Klangstationen durchführen.",
+   "Der Schüler kann durch Hinsehen und Fühlen richtig an jeder Station das schwingende Teil benennen.",
+   "Der Schüler kann anhand der vier Stationen in eigenen Worten beschreiben, dass der Ton beim Festhalten aufhört.",
+   "Der Schüler kann am Beispiel der hüpfenden Reiskörner mit dem Wort „schwingen“ begründen, warum sich die Körner bewegen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Forscherkarte Klangstationen",
+   "s": {
+    "titel": "Was passiert, wenn etwas klingt?",
+    "groesse": 15,
+    "lin": "2"
+   },
+   "bs": [
+    {
+     "typ": "text",
+     "text": "Probiere. Schau und fühle. Dann halte fest."
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Station",
+       "Das schwingt",
+       "Halte fest. Ton?"
+      ],
+      [
+       "1 Gummi an der Schachtel: zupfen",
+       "[das Gummi]",
+       "[weg]"
+      ],
+      [
+       "2 Lineal am Tisch: wippen",
+       "[das Lineal]",
+       "[weg]"
+      ],
+      [
+       "3 Reis auf der Folie: auf den Topf schlagen",
+       "[Topf und Folie]",
+       "[weg]"
+      ],
+      [
+       "4 Stimmgabel: anschlagen, ins Wasser",
+       "[die Gabel]",
+       "[weg]"
+      ]
+     ],
+     "zl": 5,
+     "sp": 3,
+     "kopf": true,
+     "zh": 23,
+     "breiten": "gleich",
+     "senk": "mitte"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Was ist an allen Stationen gleich? Schreibe.",
+     "z": 3,
+     "niveau": 0,
+     "loesung": "Überall schwingt etwas. Halte ich es fest, ist der Ton weg."
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Was schwingt?",
+   "s": {
+    "titel": "Was schwingt?",
+    "groesse": 15,
+    "lin": "3"
+   },
+   "bs": [
+    {
+     "typ": "wasschwingt",
+     "anw": "Was schwingt? Verbinde.",
+     "sym": [
+      "verbinden"
+     ],
+     "modus": "verbinden",
+     "n": 5,
+     "items": [
+      "Gitarre",
+      "Trommel",
+      "Triangel",
+      "Xylofon",
+      "Flöte"
+     ],
+     "mix": [
+      0.61,
+      0.2,
+      0.93,
+      0.41,
+      0.05,
+      0.7
+     ],
+     "_items": [
+      "Gitarre",
+      "Trommel",
+      "Triangel",
+      "Xylofon",
+      "Flöte"
+     ],
+     "_n": 5,
+     "_rohr": false,
+     "_modus": "verbinden",
+     "_sig": "[[\"Gitarre\",\"Trommel\",\"Triangel\",\"Xylofon\",\"Flöte\"],5,false,false]"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Du zupfst ein Gummi und hältst es dann fest. Was hörst du? Warum?",
+     "niveau": 1,
+     "z": 2,
+     "loesung": "Der Ton ist weg, weil das Gummi nicht mehr schwingt."
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Auf einer Trommel liegt Reis. Du schlägst zu. Was passiert? Warum?",
+     "niveau": 2,
+     "z": 2,
+     "loesung": "Die Körner hüpfen, weil das Trommelfell schwingt."
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Tim sagt: „Der Ton kommt, weil ich haue.“ Erkläre es genauer.",
+     "niveau": 3,
+     "z": 2,
+     "loesung": "Durch das Hauen fängt etwas an zu schwingen. Erst das Schwingen macht den Ton."
+    }
+   ]
+  }
+ ]
+}

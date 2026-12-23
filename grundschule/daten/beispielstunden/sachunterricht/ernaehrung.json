@@ -1,0 +1,440 @@
+{
+ "thema": "sachunterricht/ernaehrung",
+ "titel": "Was fehlt in der Brotdose? Das Frühstück aus vier Bausteinen",
+ "kurz": "Die Kinder prüfen ausgedachte Brotdosen mit vier Bausteinen, ergänzen, was fehlt, und nehmen sich selbst einen kleinen Schritt vor.",
+ "klasse": "2",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Lebensmittel nach Kriterien einer gesunden Ernährung beurteilen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "selbst"
+   ],
+   "quelle": {
+    "id": "th26-s-5",
+    "t": "Lebensmittel nach Kriterien einer gesunden Ernährung beurteilen"
+   }
+  },
+  "kinderziel": "Heute prüfen wir Brotdosen und finden heraus, was noch fehlt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "anhand der vier Felder des Frühstückskreises",
+     "mass": "richtig",
+     "inhalt": "acht Lebensmittel ihrem Baustein",
+     "op": "zuordnen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit Bildkarten der Lebensmittel und dem Frühstückskreis am Boden",
+     "erw": "mit einem eigenen Lebensmittel für jedes Feld"
+    },
+    "quelle": {
+     "id": "th26-s-5",
+     "t": "Lebensmittel nach Kriterien einer gesunden Ernährung beurteilen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "bei drei ausgedachten Brotdosen",
+     "mass": "mit Hilfe der vier Bausteine",
+     "inhalt": "den fehlenden Baustein",
+     "op": "bestimmen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit Ankreuzen in der Tabelle und Bildkarten",
+     "erw": "mit einem Vorschlag, womit sich jede Dose ergänzen lässt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "für ein eigenes Pyramidenfrühstück",
+     "mass": "mit einer Begründung",
+     "inhalt": "passende Lebensmittel",
+     "op": "auswählen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit je einer Bildkarte aus vier Stapeln",
+     "erw": "mit einer Begründung für jeden Baustein in einem Satz"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Ende der Stunde",
+     "mass": "ohne Bewertung anderer",
+     "inhalt": "einen kleinen Frühstücksvorsatz",
+     "op": "formulieren"
+    },
+    "th": [
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Morgen probiere ich …“",
+     "erw": "mit einem Grund, warum dieser Schritt zum eigenen Frühstück passt"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [],
+    "lehrer": "Stellt eine Brotdose in die Mitte und sagt: „Diese Dose gehört der erfundenen Figur Timo.“ Holt nacheinander Vollkornbrot, Käse und eine Wasserflasche heraus.\nFragt: „Was fällt euch auf?“\nHält die Aussagen fest, ohne sie zu bewerten, und schreibt die Frage an die Tafel: Was gehört zu einem Frühstück, das uns Kraft gibt?",
+    "kinder": "Benennen, was sie sehen, und vermuten, was fehlen könnte, zum Beispiel „Da fehlt ein Apfel“.\nErzählen freiwillig, was ihnen selbst morgens schmeckt.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Brotdose mit Vollkornbrot, Käse, Wasserflasche"
+     }
+    ],
+    "kommentar": "Die Figur Timo macht es möglich, über ein Frühstück zu sprechen, ohne die Dose eines Kindes zu beurteilen. Über Essen wird nicht wertend gesprochen."
+   },
+   {
+    "phase": "Erarbeitung",
+    "min": 12,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt vier gleich große Felder auf den Boden: Brot und Flocken, Obst und Gemüse, Milch und Milchprodukte, Getränk.\nLässt Lebensmittelkarten in die Felder legen und fragt: „Wo gehört die Milch hin? Ist sie ein Getränk?“\nErklärt: Milch gehört zu den Milchprodukten. Zum Getränk passen Wasser und ungesüßter Tee.",
+    "kinder": "Legen zu zweit je eine Karte in ein Feld und begründen: „Der Joghurt kommt zu den Milchprodukten.“\nVerbessern die Lage, wenn die Klasse anderer Meinung ist.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "vier Reifen oder Plakate als Frühstückskreis"
+     },
+     {
+      "typ": "frei",
+      "name": "Lebensmittelkarten: Brot, Haferflocken, Apfel, Gurke, Naturjoghurt, Käse, Wasser, Tee"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Vier Felder sind für Klasse 2 überschaubar und lassen sich auf jede Dose anwenden. Die Milchfrage klärt eine häufige Vorstellung gleich beim Aufbau."
+   },
+   {
+    "phase": "Anwendung",
+    "min": 18,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     1,
+     2,
+     3
+    ],
+    "lehrer": "Verteilt beide Blätter und erklärt an Dose 1, wie man ankreuzt. Zeigt die Aufgaben mit ein bis drei Sternen.\nGeht herum, liest bei Bedarf vor und fragt: „Welches Feld ist in dieser Dose noch leer?“",
+    "kinder": "Sortieren die Lebensmittel auf dem ersten Blatt.\nPrüfen die drei Dosen und kreuzen an, was darin ist. Lösen dann eine Sternaufgabe und vergleichen mit dem Nachbarkind.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die Kinder wenden das Kriterium an und erklären, was fehlt. Selbst zu prüfen und Ziele zu setzen bewirkte beim Schulfrühstück mehr als Wissen allein [[poetting13 241–244]].",
+    "auftrag": [
+     "15 Minuten",
+     "Sortiere, prüfe die Dosen und löse eine Sternaufgabe.",
+     "Zuerst allein, dann zu zweit",
+     "Frühstückskreis am Boden, Bildkarten, Lehrkraft liest vor",
+     "Fertig, wenn alle drei Dosen angekreuzt sind und eine Sternaufgabe gelöst ist.",
+     "Vergleicht zu zweit und zeigt auf dem Frühstückskreis, warum.",
+     "Blätter „Frühstücksbausteine“ und „Brotdosen-Check“"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Fragt: „Was hat Timos Dose am Anfang gefehlt? Womit kann er sie ergänzen?“\nLädt ein: „Überlege dir einen kleinen Schritt für dein Frühstück. Du musst ihn nicht laut sagen.“\nSchließt mit der Daumenprobe: „Ich kann prüfen, was in einem Frühstück fehlt.“",
+    "kinder": "Nennen „Obst oder Gemüse“ und schlagen Lebensmittel vor.\nSagen oder malen für sich: „Morgen probiere ich …“\nSchätzen sich mit dem Daumen ein.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Timos Brotdose"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     }
+    ],
+    "kommentar": "Der eigene kleine Vorsatz stärkt das Gefühl, selbst etwas ändern zu können. Er bleibt freiwillig und wird nicht kontrolliert."
+   }
+  ],
+  "material": "Für die Lehrkraft: Brotdose mit Vollkornbrot, Käse und Wasserflasche, vier Reifen oder Plakate, Lebensmittelkarten\nFür jedes Kind: Blätter „Frühstücksbausteine“ und „Brotdosen-Check“, Stifte\nVorher klären: Allergien und Unverträglichkeiten, falls Lebensmittel zum Probieren dazukommen.",
+  "notizen": "Didaktischer Schwerpunkt\n– Im Mittelpunkt steht ein einziges Prüfwerkzeug: die vier Frühstücksbausteine. Die ganze Ernährungspyramide folgt in einer späteren Stunde.\n– Über Essen wird nicht wertend gesprochen. Geprüft werden nur ausgedachte Dosen, nie die der Kinder [[sas 6–7]].\n\nDifferenzierung\n– Basis: Bildkarten am Boden, Ankreuzen statt Schreiben, Lehrkraft liest vor, nur Aufgabe mit einem Stern.\n– Erweitert: Vorschlag zum Ergänzen jeder Dose und ein eigenes Frühstück mit Begründung.\n– Sprache: Die Wörter Brot, Obst, Gemüse, Milch und Getränk hängen mit Bild an den Feldern.\n\nSicherheit\n– Vor gemeinsamem Probieren Allergien und Unverträglichkeiten per Elternbrief abfragen [[mfj 8]] und gründlich die Hände waschen.\n\nWenn die Zeit knapp wird\n– Auf dem Brotdosen-Check nur Dose 1 und 2 prüfen, den Vorsatz in der nächsten Stunde aufschreiben.",
+  "sachanalyse": "Das Pyramidenfrühstück\n– Ein Pyramidenfrühstück besteht aus vier Bausteinen: Brot oder ungesüßte Flocken, Milch oder Milchprodukt, Gemüse oder Obst der Saison und ein Getränk [[mfj 15]]\n– Als Getränk passen zum Beispiel Wasser oder ungesüßter Früchtetee [[mfj 15]]\n– Ein kleines und ein größeres Frühstück ergänzen sich, weil Kinder unterschiedlich früh Appetit haben [[mfj 15]]\n– Ein Fitmacher-Pausenbrot enthält Vollkornbrot und buntes Gemüse oder Obst, nichts Süßes und keine verpackten Fertigprodukte [[mfj 15]]\n– Süße Flakes, Schokohörnchen und fertige Milchmischgetränke zählen zu den Süßigkeiten [[mfj 15]]\n\nFachlicher Hintergrund\n– Das Entdeckerheft rät: viel Gemüse und viel Pflanzliches essen, Lebensmittel von Tieren ergänzen das Essen [[mes 6]]\n– Die Lust auf Süßes ist angeboren [[lef 59]]\n\nUnterricht über Essen\n– Kinder lernen Lebensmittel nur mögen, wenn sie diese kennen, deshalb knüpft der Unterricht an Esserfahrungen an [[mfj 5]] [[mwt 3]] [[sas 6–7]]\n– Ein Frühstückskreis mit vier gleich großen Feldern hilft zu prüfen, was noch fehlt, am besten an ausgedachten Brotdosen [[poetting13 241]]\n– Die Klassen, die ihr Frühstück selbst beurteilten und Ziele vereinbarten, brachten mehr empfohlene Lebensmittel mit; der Effekt war klein bis mittel [[poetting13 241–244]]",
+  "lernvoraussetzungen": "Die Kinder kennen Frühstück und Pausenbrot aus ihrem Alltag. Die Wörter für die Bausteine sind noch nicht allen geläufig. Ankreuzen in einer Tabelle wird an der ersten Dose gemeinsam gezeigt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Lebensmittel aus dem Alltag benennen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "in einer Tabelle die passende Spalte ankreuzen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "die eigene Meinung in einem Satz sagen, ohne andere zu bewerten",
+     "kb": "selbst",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Milch ist ein Getränk wie Wasser."
+    },
+    {
+     "t": "Alles, was in der Brotdose liegt, ist gleich gut; Hauptsache, man wird satt."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Bildkarten zu allen Lebensmitteln an den vier Feldern bereitlegen",
+     "art": "diff"
+    },
+    {
+     "t": "Sternaufgaben für schnelle Kinder und Vorlesen für leseschwache Kinder anbieten",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter der vier Bausteine mit Bild an die Tafel hängen",
+     "art": "sprache"
+    },
+    {
+     "t": "Allergien vor einem gemeinsamen Probieren beim Elternhaus erfragen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann anhand der vier Felder des Frühstückskreises richtig acht Lebensmittel ihrem Baustein zuordnen.",
+   "Der Schüler kann bei drei ausgedachten Brotdosen mit Hilfe der vier Bausteine den fehlenden Baustein bestimmen.",
+   "Der Schüler kann für ein eigenes Pyramidenfrühstück mit einer Begründung passende Lebensmittel auswählen.",
+   "Der Schüler kann am Ende der Stunde ohne Bewertung anderer einen kleinen Frühstücksvorsatz formulieren."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Frühstücksbausteine",
+   "s": {
+    "titel": "Die vier Frühstücksbausteine",
+    "groesse": 15,
+    "lin": "2"
+   },
+   "bs": [
+    {
+     "typ": "kasten",
+     "titel": "Zum Frühstück gehören",
+     "stil": "info",
+     "text": "Brot oder Flocken · Obst oder Gemüse · Milch oder Milchprodukt · ein Getränk"
+    },
+    {
+     "typ": "gruppen",
+     "anw": "Wohin gehört das? Kreuze an.",
+     "vorlage": "eigen",
+     "modus": "tabelle",
+     "n": 8,
+     "eigenSpalten": "Brot oder Flocken, Obst oder Gemüse, Milchprodukt, Getränk",
+     "eigenItems": "Vollkornbrot = 1\nApfel = 2\nKäse = 3\nWasser = 4\nHaferflocken = 1\nGurke = 2\nNaturjoghurt = 3\nungesüßter Tee = 4",
+     "items": [
+      [
+       "Vollkornbrot",
+       0
+      ],
+      [
+       "Apfel",
+       1
+      ],
+      [
+       "Käse",
+       2
+      ],
+      [
+       "Wasser",
+       3
+      ],
+      [
+       "Haferflocken",
+       0
+      ],
+      [
+       "Gurke",
+       1
+      ],
+      [
+       "Naturjoghurt",
+       2
+      ],
+      [
+       "ungesüßter Tee",
+       3
+      ]
+     ]
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Ist Milch ein Getränk zum Durstlöschen? Schreibe ja oder nein.",
+     "niveau": 1,
+     "z": 1,
+     "loesung": "nein, Milch ist ein Milchprodukt"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Brotdosen-Check",
+   "s": {
+    "titel": "Brotdosen-Check",
+    "groesse": 15,
+    "lin": "2"
+   },
+   "bs": [
+    {
+     "typ": "aufgabe",
+     "anw": "Was ist in der Dose? Kreuze an.",
+     "z": 0
+    },
+    {
+     "typ": "tabelle",
+     "zl": 4,
+     "sp": 5,
+     "kopf": true,
+     "kopfSp": true,
+     "zh": 13,
+     "breiten": "inhalt",
+     "zellen": [
+      [
+       "Dose",
+       "Brot",
+       "Obst oder Gemüse",
+       "Milch",
+       "Getränk"
+      ],
+      [
+       "1: Vollkornbrot, Käse, Wasser",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "2: Apfel, Joghurt, Tee",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "3: Brötchen, Gurke, Milch",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Was fehlt in Dose 1, 2 und 3? Schreibe oder male.",
+     "niveau": 1,
+     "z": 2,
+     "loesung": "Dose 1: Obst oder Gemüse. Dose 2: Brot oder Flocken. Dose 3: ein Getränk."
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Womit kannst du Dose 1 ergänzen? Schreibe einen Satz.",
+     "niveau": 2,
+     "z": 1,
+     "loesung": "Zum Beispiel: Ich lege einen Apfel dazu."
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Stelle ein Frühstück mit allen vier Bausteinen zusammen. Warum passt es zu dir?",
+     "niveau": 3,
+     "z": 2,
+     "loesung": "Zum Beispiel: Haferflocken, Joghurt, Banane und Wasser. Es schmeckt mir und hat alle Bausteine."
+    }
+   ]
+  }
+ ]
+}

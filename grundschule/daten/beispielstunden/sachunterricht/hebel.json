@@ -1,0 +1,501 @@
+{
+ "thema": "sachunterricht/hebel",
+ "titel": "Ein Finger hebt das Buch: Wo muss der Klotz liegen?",
+ "kurz": "Die Kinder verschieben am Lineal-Hebel den Drehpunkt, spüren die Kraft, messen den Weg und suchen Drehpunkt und Kraftarm an Werkzeugen.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Den Nutzen technischer Lösungen wie des Hebels zur Lebens- und Alltagserleichterung erkunden",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-11",
+    "t": "den Nutzen technischer Lösungen oder Geräte zur Lebens- und Alltagserleichterung erkennen"
+   }
+  },
+  "kinderziel": "Heute finden wir heraus, wie wir mit einer Stange Schweres leichter heben.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Hilfe der Versuchsbilder",
+     "mass": "nach Plan",
+     "inhalt": "den Lineal-Hebel in drei Stellungen",
+     "op": "erproben"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit den Versuchsbildern und festen Aufgaben (einer drückt, einer misst)",
+     "erw": "mit einer selbst gewählten vierten Stellung und einer Vorhersage dazu"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "anhand der eigenen Messwerte",
+     "mass": "mit einem Je-desto-Satz",
+     "inhalt": "den Zusammenhang zwischen Kraftarm und Kraft",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Lückentext und den Wörtern zur Auswahl",
+     "erw": "mit einem zweiten Je-desto-Satz zum Weg, den der Finger zurücklegt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Beispiel des Fingerwegs",
+     "mass": "nachvollziehbar",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum man beim Hebel zwar Kraft spart, aber nicht alles geschenkt bekommt"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Vergleich der gemessenen Höhen am ersten und dritten Aufbau",
+     "erw": "mit einer Übertragung auf die lange Stange an der Bücherkiste"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "nach dem Ausprobieren an den Stationen",
+     "mass": "richtig",
+     "inhalt": "in Werkzeugbildern den Drehpunkt und den Kraftarm",
+     "op": "markieren"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit Zange und Wippe, bei denen der Drehpunkt sichtbar ist",
+     "erw": "mit Flaschenöffner und Türklinke sowie der Frage, ob die Hand und die Last auf derselben Seite liegen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Brainstorming"
+    ],
+    "tz": [],
+    "lehrer": "Stellt eine Kiste voller Bücher in die Mitte und legt eine stabile Latte und einen Holzklotz daneben. Wartet.\nLässt ein Kind die Kiste mit einem Finger anheben und fragt dann: „Wie könnten uns Latte und Klotz helfen?“\nLässt ein Kind den Aufbau auf den Boden legen, ohne ihn zu erproben, und fragt: „Wo muss der Klotz liegen, damit es am leichtesten geht?“\nHält die drei Vermutungen an der Tafel fest: nah an der Kiste, in der Mitte, nah an der Hand. Führt die Wörter Hebel und Drehpunkt ein.",
+    "kinder": "Merken, dass ein Finger nicht reicht.\nSchlagen vor, die Latte unter die Kiste zu schieben, zum Beispiel: „Wie bei einer Wippe.“\nStimmen mit der Hand für eine der drei Stellen ab und nennen eine Begründung.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Kiste mit Büchern"
+     },
+     {
+      "typ": "frei",
+      "name": "stabile Holzlatte"
+     },
+     {
+      "typ": "frei",
+      "name": "Holzklotz"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel mit den drei Vermutungen"
+     }
+    ],
+    "kommentar": "Die Kiste bleibt zunächst unbewegt: Die offene Frage trägt die ganze Stunde. Viele Kinder haben Hebel schon benutzt, ohne es zu bemerken [[moelkg 50]], die Wippe ist eine vertraute Brücke dorthin."
+   },
+   {
+    "phase": "Erarbeitung",
+    "min": 30,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Versuch",
+     "Beobachten"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Zeigt den Aufbau am Pult: Buch auf die Null, Klotz unter die 10, Finger drückt immer ganz am Ende bei 30. Fragt: „Was bleibt gleich, was verändern wir?“\nBespricht Messen: Vor dem Drücken die Höhe des Lineal-Endes messen.\nGeht herum, lässt die Kinder die Augen beim Drücken schließen und spüren. Fragt: „Wie weit muss dein Finger nach unten?“\nGibt schnellen Paaren die Sternaufgabe.",
+    "kinder": "Nennen: Buch, Lineal, Klotz und Druckstelle bleiben gleich, nur der Platz des Klotzes wird verändert.\nBauen die drei Stellungen nacheinander auf. Ein Kind drückt, ein Kind misst, dann wird getauscht.\nKreuzen an, wie schwer es war, tragen die Höhe ein und vervollständigen den Lückentext.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar: stabiles Lineal (30 cm), Dreiecksbaustein etwa 3 cm hoch, kleines Buch, zweites Lineal zum Messen"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Nur der Drehpunkt wird verändert, so ist klar, woran der Unterschied liegt. Das Buch hebt sich jedes Mal etwa gleich hoch, der Finger legt aber verschieden lange Wege zurück. So wird der längere Weg, der beim Hebel schwer zu sehen ist [[moelkg 51]], messbar.",
+    "auftrag": [
+     "20 Minuten",
+     "Baut drei Hebel auf, fühlt, messt und schreibt auf.",
+     "Zu zweit, ihr wechselt euch beim Drücken ab.",
+     "Versuchsbilder auf dem Blatt, Tipp bei der Lehrkraft",
+     "Fertig, wenn die Tabelle und der Lückentext ausgefüllt sind.",
+     "Vergleicht eure Tabelle mit dem Paar neben euch.",
+     "Blatt „Forscherblatt: Der Lineal-Hebel“"
+    ]
+   },
+   {
+    "phase": "Sicherung",
+    "min": 15,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Versuch",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Trägt zwei Ergebnisse in eine Tafeltabelle ein und fragt: „Bei welchem Aufbau war es am leichtesten? Wie lang war das Stück von deinem Finger bis zum Klotz?“ Führt das Wort Kraftarm ein.\nLegt Latte und Klotz unter die Kiste, erst mit dem Klotz nah an der Hand, dann nah an der Kiste. Sichert die Kiste gegen Rutschen.\nFragt: „Haben wir etwas geschenkt bekommen? Schaut auf die Hand.“\nSchreibt den Merksatz an: Je länger der Kraftarm, desto weniger Kraft brauche ich und desto länger ist der Weg.",
+    "kinder": "Lesen ihre Werte vor: Beim Klotz bei 10 cm ging es am leichtesten, der Kraftarm war 20 cm lang.\nSagen voraus, welche Lage an der Kiste leichter ist, und prüfen es nacheinander.\nZeigen mit den Händen, wie weit sich das Ende der Latte bewegt: weit, wenn es leicht geht.\nSprechen den Merksatz mit und vergleichen ihn mit den Vermutungen vom Anfang.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Kiste mit Büchern, Latte, Klotz"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafeltabelle"
+     },
+     {
+      "typ": "thema",
+      "ref": "sachunterricht/hebel?abschnitt=versuche",
+      "name": "Versuch „Einen Tisch anheben“ aus dem Thema als größere Variante"
+     }
+    ],
+    "kommentar": "Der große Versuch bestätigt am eigenen Körper, was am Lineal gemessen wurde, und beantwortet die Frage vom Anfang. Der Satz vom längeren Weg beugt der Vorstellung vor, der Hebel spare Arbeit [[moelkg 51]]."
+   },
+   {
+    "phase": "Übung",
+    "min": 27,
+    "soz": [
+     "pa",
+     "ga"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Stationenlernen",
+     "Erkunden",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Zeigt an der Zange: „Wo dreht sie sich? Wo drückt die Hand?“ und markiert Drehpunkt rot und Kraftarm blau.\nBittet, erst die Wippe und die Zange zu untersuchen, dann Flaschenöffner und Türklinke.\nBegleitet an den Stationen und fragt: „Was passiert, wenn du näher am Drehpunkt anfasst?“\nBespricht am Ende zwei Zeichnungen an der Dokumentenkamera.",
+    "kinder": "Zeigen an der Zange den Punkt, um den sich beide Teile drehen.\nProbieren an den Stationen aus, fassen nah und weit weg vom Drehpunkt an und vergleichen.\nZeichnen in die Bilder ein: Drehpunkt rot, Kraftarm blau.\nPrüfen ihre Markierungen mit dem Nachbarpaar.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "Stationen: Kneifzange (nur mit Holzstäbchen), Wäscheklammer, Locher, Flaschenöffner mit Flasche, Türklinke, Spielzeugwippe aus Lineal"
+     },
+     {
+      "typ": "werkz",
+      "ref": "ablauf",
+      "name": "Stationenablauf"
+     }
+    ],
+    "kommentar": "Zuerst kommen zweiseitige Hebel, weil man bei ihnen Kraftarm und Lastarm leichter unterscheidet [[moelkg 45]]. Bei Öffner und Klinke reicht es, Drehpunkt und Kraftarm zu bestimmen [[moelkg 50]].",
+    "auftrag": [
+     "20 Minuten",
+     "Probiert die Werkzeuge aus und markiert Drehpunkt und Kraftarm.",
+     "Zu zweit, zwei Paare an einem Tisch",
+     "Rote und blaue Stifte, Beispiel Zange an der Tafel",
+     "Fertig, wenn in allen vier Bildern zwei Markierungen sind.",
+     "Vergleicht mit dem Paar am selben Tisch.",
+     "Blatt „Hebel-Detektive“"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Legt Latte und Klotz noch einmal hin und fragt: „Du darfst den Klotz nur einmal legen. Wohin und warum?“\nLässt den Satz „Ich kann erklären, warum …“ mit dem Daumen einschätzen.\nGibt eine Beobachtungsaufgabe für zu Hause: „Finde einen Hebel und zeige uns seinen Drehpunkt.“",
+    "kinder": "Legen den Klotz nah an die Kiste und begründen mit dem langen Kraftarm.\nSchätzen sich ein.\nNennen ein Werkzeug von heute, das sie zu Hause suchen wollen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Latte und Klotz"
+     }
+    ],
+    "kommentar": "Die Anwendungsfrage zeigt, ob der Zusammenhang verstanden ist oder nur der Merksatz gesagt wird. Der Suchauftrag verbindet das Gelernte mit dem Alltag."
+   }
+  ],
+  "material": "Für jedes Paar: stabiles Lineal (30 cm), Dreiecksbaustein oder Holzklotz mit Kante (etwa 3 cm hoch), kleines Buch, zweites Lineal, roter und blauer Stift\nFür die Lehrkraft: Kiste mit Büchern, stabile Holzlatte (etwa 1,5 m), Holzklotz, Dokumentenkamera\nStationen: Kneifzange und Holzstäbchen, Wäscheklammern, Locher und Papier, Flaschenöffner und Flasche mit Kronkorken, Türklinke, Lineal als kleine Wippe\nArbeitsblätter b1 und b2 für jedes Kind\nVorher ausprobieren: Das Buch muss sich in allen drei Stellungen mit einem Finger heben lassen und darf nicht zu leicht sein.",
+  "notizen": "Didaktischer Schwerpunkt\n– Ein einziger Zusammenhang: Je länger der Kraftarm, desto weniger Kraft und desto länger der Weg. Rolle, Flaschenzug und schiefe Ebene folgen später.\n– Die Kinder verändern selbst nur eine Sache, den Platz des Drehpunkts.\n– Kraft meint hier das Drücken des Fingers auf das Lineal, nicht eine Eigenschaft eines Kindes.\n\nDifferenzierung\n– Basis: Versuchsbilder, Ankreuzen statt freier Sätze, Lückentext mit Wörtern, Stationen Zange und Wippe.\n– Erweitert: vierte Stellung mit Vorhersage, Je-desto-Satz zum Weg, Öffner und Klinke als Hebel, bei denen Hand und Last auf derselben Seite liegen.\n– Sprache: Die Wörter Hebel, Drehpunkt, Kraftarm und Last hängen mit Zeichnung an der Tafel.\n\nSicherheit\n– Lineal nur mit dem Finger drücken, nicht schlagen; nichts wird wie ein Katapult benutzt.\n– Kiste höchstens wenige Zentimeter anheben, ein Kind sichert sie, keine Finger oder Füße darunter.\n– Zange nur unter Aufsicht und nur an Holzstäbchen.\n\nWenn die Zeit knapp wird\n– An den Stationen reichen Zange und Wippe, Öffner und Klinke werden zum Einstieg der nächsten Stunde.",
+  "sachanalyse": "Hebel, Drehpunkt und Kraft\n– Ein Hebel ist eine starre Stange, die sich um einen Drehpunkt dreht [[leihe]]\n– Je länger der Hebelarm auf der Kraftseite ist, also der Abstand zum Drehpunkt, desto weniger Kraft braucht man, muss dafür aber einen weiteren Weg zurücklegen [[leigr]]\n– Als Formel heißt das Hebelgesetz: Kraft × Kraftarm = Last × Lastarm [[leihe]]\n– Was man an Kraft spart, muss man an Weg zulegen; schon die Brechstange beruht darauf [[moelkg 44]]\n\nZweiseitige und einseitige Hebel\n– Beim zweiseitigen Hebel liegen Kraft- und Lastarm auf verschiedenen Seiten des Drehpunkts, etwa bei Wippe, Balkenwaage, Schere und Zange [[moelkg 44]]\n– Beim einseitigen Hebel, etwa Türklinke, Flaschenöffner oder Schubkarre, liegen beide Arme auf derselben Seite [[leieh]] [[moelkg 44]]\n– Weitere Hebel im Alltag sind Locher, Wäscheklammer sowie Tür- und Fenstergriffe [[moelkg 45]]\n\nWas Kinder mitbringen\n– Die meisten haben Hebel wie Nussknacker oder Flaschenöffner schon benutzt, ohne es zu bemerken [[moelkg 50]]\n– Dass man beim Kraftsparen mit einem längeren Weg bezahlt, wissen nur wenige [[moelkg 50–51]]\n– Kraft halten viele für eine Eigenschaft, die man hat; in der Physik wirkt sie immer zwischen zwei Dingen [[moelkg 49]]\n– Beim einseitigen Hebel suchen Kinder vergeblich den Lastarm; zum Üben reicht es, Drehpunkt und Kraftarm zu bestimmen [[moelkg 50]]",
+  "lernvoraussetzungen": "Die Kinder kennen Wippe, Zange und Türklinke aus dem Alltag und haben erlebt, dass etwas je nach Anfassen leichter oder schwerer geht. Mit dem Lineal können sie auf ganze Zentimeter messen. Das gezielte Verändern nur einer Bedingung in einem Versuch wird in dieser Stunde angeleitet.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Längen mit dem Lineal in Zentimetern messen",
+     "kb": "methode",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "einen Aufbau nach Bildern nachbauen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "Sätze mit „je … desto“ bilden",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "sich beim Drücken und Messen abwechseln",
+     "kb": "selbst",
+     "tz": [
+      1
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Mit dem Hebel spart man Arbeit; dass der Weg länger wird, fällt nicht auf.",
+     "b": [
+      "moelkg",
+      "51"
+     ]
+    },
+    {
+     "t": "Kraft ist etwas, das ein starkes Kind hat.",
+     "b": [
+      "moelkg",
+      "49"
+     ]
+    },
+    {
+     "t": "Der Drehpunkt wird nicht erkannt oder mit der Stelle der Hand verwechselt."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Versuchsbilder, Ankreuzfelder und Wörter zum Einsetzen für Kinder mit Schreibschwierigkeiten",
+     "art": "diff"
+    },
+    {
+     "t": "Sternaufgaben mit vierter Stellung und einseitigen Hebeln für schnelle Paare",
+     "art": "diff"
+    },
+    {
+     "t": "Wortkarten Hebel, Drehpunkt, Kraftarm, Last mit Zeichnung sichtbar aufhängen",
+     "art": "sprache"
+    },
+    {
+     "t": "Materialkisten je Paar vorher packen und Stationen aufbauen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann mit Hilfe der Versuchsbilder nach Plan den Lineal-Hebel in drei Stellungen erproben.",
+   "Der Schüler kann anhand der eigenen Messwerte mit einem Je-desto-Satz den Zusammenhang zwischen Kraftarm und Kraft beschreiben.",
+   "Der Schüler kann am Beispiel des Fingerwegs nachvollziehbar begründen, warum man beim Hebel zwar Kraft spart, aber nicht alles geschenkt bekommt.",
+   "Der Schüler kann nach dem Ausprobieren an den Stationen richtig in Werkzeugbildern den Drehpunkt und den Kraftarm markieren."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Forscherblatt: Der Lineal-Hebel",
+   "s": {
+    "titel": "Der Lineal-Hebel",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "typ": "text",
+     "text": "Lege das Buch auf die 0. Schiebe den Klotz unter das Lineal. Drücke immer bei 30 cm."
+    },
+    {
+     "typ": "bild",
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22700%22%20height%3D%22452%22%20viewBox%3D%220%200%20700%20452%22%20font-family%3D%22Arial%2C%20sans-serif%22%20fill%3D%22%231d2733%22%3E%3Ctext%20x%3D%228%22%20y%3D%2234%22%20font-size%3D%2223%22%20text-anchor%3D%22start%22%20font-weight%3D%22bold%22%3E1%3A%20Klotz%20bei%2010%20cm%3C/text%3E%3Cline%20x1%3D%2230%22%20y1%3D%22140%22%20x2%3D%22660%22%20y2%3D%22140%22%20stroke%3D%22%237a838d%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20/%3E%3Cline%20x1%3D%2270%22%20y1%3D%22137%22%20x2%3D%22610%22%20y2%3D%2250.0%22%20stroke%3D%22%23e0a526%22%20stroke-width%3D%229%22%20stroke-linecap%3D%22round%22%20/%3E%3Cpath%20d%3D%22M231.0%20140%20L250.0%20110%20L269.0%20140%20Z%22%20fill%3D%22%239fb8d9%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20/%3E%3Cg%20transform%3D%22rotate%28-9.15%2070%20137%29%22%3E%3Crect%20x%3D%2270%22%20y%3D%22105%22%20width%3D%2262%22%20height%3D%2227%22%20rx%3D%224%22%20fill%3D%22%23e8776c%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22%20/%3E%3Ctext%20x%3D%22101%22%20y%3D%22125%22%20font-size%3D%2218%22%20text-anchor%3D%22middle%22%20%3EBuch%3C/text%3E%3C/g%3E%3Cpath%20d%3D%22M604%208.0%20V40.0%20M595%2029.0%20L604%2041.0%20L613%2029.0%22%20fill%3D%22none%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20/%3E%3Ctext%20x%3D%22620%22%20y%3D%2226.0%22%20font-size%3D%2218%22%20text-anchor%3D%22start%22%20%3EFinger%3C/text%3E%3Ctext%20x%3D%228%22%20y%3D%22184%22%20font-size%3D%2223%22%20text-anchor%3D%22start%22%20font-weight%3D%22bold%22%3E2%3A%20Klotz%20bei%2015%20cm%3C/text%3E%3Cline%20x1%3D%2230%22%20y1%3D%22290%22%20x2%3D%22660%22%20y2%3D%22290%22%20stroke%3D%22%237a838d%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20/%3E%3Cline%20x1%3D%2270%22%20y1%3D%22287%22%20x2%3D%22610%22%20y2%3D%22230.0%22%20stroke%3D%22%23e0a526%22%20stroke-width%3D%229%22%20stroke-linecap%3D%22round%22%20/%3E%3Cpath%20d%3D%22M321.0%20290%20L340.0%20260%20L359.0%20290%20Z%22%20fill%3D%22%239fb8d9%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20/%3E%3Cg%20transform%3D%22rotate%28-6.03%2070%20287%29%22%3E%3Crect%20x%3D%2270%22%20y%3D%22255%22%20width%3D%2262%22%20height%3D%2227%22%20rx%3D%224%22%20fill%3D%22%23e8776c%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22%20/%3E%3Ctext%20x%3D%22101%22%20y%3D%22275%22%20font-size%3D%2218%22%20text-anchor%3D%22middle%22%20%3EBuch%3C/text%3E%3C/g%3E%3Cpath%20d%3D%22M604%20188.0%20V220.0%20M595%20209.0%20L604%20221.0%20L613%20209.0%22%20fill%3D%22none%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20/%3E%3Ctext%20x%3D%22620%22%20y%3D%22206.0%22%20font-size%3D%2218%22%20text-anchor%3D%22start%22%20%3EFinger%3C/text%3E%3Ctext%20x%3D%228%22%20y%3D%22334%22%20font-size%3D%2223%22%20text-anchor%3D%22start%22%20font-weight%3D%22bold%22%3E3%3A%20Klotz%20bei%2020%20cm%3C/text%3E%3Cline%20x1%3D%2230%22%20y1%3D%22440%22%20x2%3D%22660%22%20y2%3D%22440%22%20stroke%3D%22%237a838d%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20/%3E%3Cline%20x1%3D%2270%22%20y1%3D%22437%22%20x2%3D%22610%22%20y2%3D%22395.0%22%20stroke%3D%22%23e0a526%22%20stroke-width%3D%229%22%20stroke-linecap%3D%22round%22%20/%3E%3Cpath%20d%3D%22M411.0%20440%20L430.0%20410%20L449.0%20440%20Z%22%20fill%3D%22%239fb8d9%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20/%3E%3Cg%20transform%3D%22rotate%28-4.45%2070%20437%29%22%3E%3Crect%20x%3D%2270%22%20y%3D%22405%22%20width%3D%2262%22%20height%3D%2227%22%20rx%3D%224%22%20fill%3D%22%23e8776c%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22%20/%3E%3Ctext%20x%3D%22101%22%20y%3D%22425%22%20font-size%3D%2218%22%20text-anchor%3D%22middle%22%20%3EBuch%3C/text%3E%3C/g%3E%3Cpath%20d%3D%22M604%20353.0%20V385.0%20M595%20374.0%20L604%20386.0%20L613%20374.0%22%20fill%3D%22none%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20/%3E%3Ctext%20x%3D%22620%22%20y%3D%22371.0%22%20font-size%3D%2218%22%20text-anchor%3D%22start%22%20%3EFinger%3C/text%3E%3C/svg%3E",
+     "ratio": 0.6457,
+     "breite": 92,
+     "align": "mitte"
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Aufbau",
+       "Vom Klotz bis zum Finger",
+       "Höhe am Ende (messen)",
+       "Drücken war: leicht, mittel, schwer"
+      ],
+      [
+       "1",
+       "20 cm",
+       "",
+       ""
+      ],
+      [
+       "2",
+       "15 cm",
+       "",
+       ""
+      ],
+      [
+       "3",
+       "10 cm",
+       "",
+       ""
+      ],
+      [
+       "★★★ 4",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 5,
+     "sp": 4,
+     "kopf": true,
+     "zh": 11,
+     "align": "mitte",
+     "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "grau"
+    },
+    {
+     "typ": "umbruch"
+    },
+    {
+     "typ": "lueckentext",
+     "anw": "Setze die Wörter ein.",
+     "text": "Der Klotz ist der [Drehpunkt]. Je [länger] das Stück vom Klotz bis zum Finger ist, desto [weniger] Kraft brauche ich. Dafür wird der Weg meines Fingers [länger].",
+     "speicher": true,
+     "extra": true,
+     "extraAnz": 1,
+     "extraText": "mehr"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Vergleiche Aufbau 1 und 3. Was ist bei Aufbau 1 besser, was ist schlechter?",
+     "niveau": 2,
+     "z": 3,
+     "loesung": "Besser: Ich brauche weniger Kraft. Schlechter: Mein Finger muss weiter nach unten."
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Die Kiste ist schwer. Wohin legst du den Klotz unter die Latte? Begründe.",
+     "niveau": 3,
+     "z": 3,
+     "loesung": "Nah an die Kiste. Dann ist mein Kraftarm lang und ich brauche weniger Kraft."
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Zeichne deinen besten Hebel für die Kiste. Beschrifte Drehpunkt, Kraftarm und Last.",
+     "niveau": 1,
+     "z": 8,
+     "lin": "k5",
+     "loesung": "Klotz nah an der Kiste (Last), Hand weit weg."
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Hebel-Detektive",
+   "s": {
+    "titel": "Hebel-Detektive",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "typ": "text",
+     "text": "Male den **Drehpunkt rot** an. Male den **Kraftarm blau** nach: vom Drehpunkt bis zur Hand. Beginne mit A und B."
+    },
+    {
+     "typ": "bild",
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22695%22%20height%3D%22416%22%20viewBox%3D%220%200%20695%20416%22%20font-family%3D%22Arial%2C%20sans-serif%22%20fill%3D%22%231d2733%22%3E%3Crect%20x%3D%220%22%20y%3D%220%22%20width%3D%22340%22%20height%3D%22200%22%20rx%3D%2210%22%20fill%3D%22none%22%20stroke%3D%22%239aa3ad%22%20stroke-width%3D%221.5%22%20/%3E%3Ctext%20x%3D%2214%22%20y%3D%2230%22%20font-size%3D%2222%22%20text-anchor%3D%22start%22%20font-weight%3D%22bold%22%3EA%20Zange%3C/text%3E%3Cpath%20d%3D%22M75%2045%20V70%20M66%2061%20L75%2072%20L84%2061%22%20fill%3D%22none%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20/%3E%3Cpath%20d%3D%22M75%20197%20V172%20M66%20181%20L75%20170%20L84%20181%22%20fill%3D%22none%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20/%3E%3Ctext%20x%3D%2292%22%20y%3D%2258%22%20font-size%3D%2218%22%20text-anchor%3D%22start%22%20%3EHand%20dr%C3%BCckt%3C/text%3E%3Cpath%20d%3D%22M45%2075%20C110%2080%20150%20108%20190%20112%20L285%20130%22%20fill%3D%22none%22%20stroke%3D%22%23c4463c%22%20stroke-width%3D%2211%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20/%3E%3Cpath%20d%3D%22M45%20165%20C110%20160%20150%20132%20190%20128%20L285%20110%22%20fill%3D%22none%22%20stroke%3D%22%23c4463c%22%20stroke-width%3D%2211%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20/%3E%3Ccircle%20cx%3D%22190%22%20cy%3D%22120%22%20r%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%223%22/%3E%3Crect%20x%3D%22270%22%20y%3D%22108%22%20width%3D%2245%22%20height%3D%2224%22%20rx%3D%223%22%20fill%3D%22none%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Cpath%20d%3D%22M285%20130%20L312%20123%20M285%20110%20L312%20117%22%20fill%3D%22none%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%227%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20/%3E%3Crect%20x%3D%22355%22%20y%3D%220%22%20width%3D%22340%22%20height%3D%22200%22%20rx%3D%2210%22%20fill%3D%22none%22%20stroke%3D%22%239aa3ad%22%20stroke-width%3D%221.5%22%20/%3E%3Ctext%20x%3D%22369%22%20y%3D%2230%22%20font-size%3D%2222%22%20text-anchor%3D%22start%22%20font-weight%3D%22bold%22%3EB%20Wippe%3C/text%3E%3Cline%20x1%3D%22385%22%20y1%3D%2285%22%20x2%3D%22665%22%20y2%3D%22150%22%20stroke%3D%22%23e0a526%22%20stroke-width%3D%2212%22%20stroke-linecap%3D%22round%22%20/%3E%3Cpath%20d%3D%22M495%20172%20L525%20118%20L555%20172%20Z%22%20fill%3D%22%239fb8d9%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20/%3E%3Cline%20x1%3D%22370%22%20y1%3D%22174%22%20x2%3D%22680%22%20y2%3D%22174%22%20stroke%3D%22%237a838d%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20/%3E%3Ctext%20x%3D%22452%22%20y%3D%2262%22%20font-size%3D%2218%22%20text-anchor%3D%22start%22%20%3EHand%20dr%C3%BCckt%3C/text%3E%3Cpath%20d%3D%22M430%2040%20V75%20M421%2064%20L430%2076%20L439%2064%22%20fill%3D%22none%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20/%3E%3Crect%20x%3D%22625%22%20y%3D%22113%22%20width%3D%2240%22%20height%3D%2235%22%20rx%3D%224%22%20fill%3D%22%23e8776c%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22%20/%3E%3Ctext%20x%3D%22645%22%20y%3D%22105%22%20font-size%3D%2218%22%20text-anchor%3D%22middle%22%20%3ELast%3C/text%3E%3Crect%20x%3D%220%22%20y%3D%22215%22%20width%3D%22340%22%20height%3D%22200%22%20rx%3D%2210%22%20fill%3D%22none%22%20stroke%3D%22%239aa3ad%22%20stroke-width%3D%221.5%22%20/%3E%3Ctext%20x%3D%2214%22%20y%3D%22245%22%20font-size%3D%2222%22%20text-anchor%3D%22start%22%20font-weight%3D%22bold%22%3EC%20Flaschen%C3%B6ffner%3C/text%3E%3Crect%20x%3D%2252%22%20y%3D%22300%22%20width%3D%2266%22%20height%3D%22100%22%20rx%3D%2212%22%20fill%3D%22%23cfe8d4%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22%20/%3E%3Crect%20x%3D%2264%22%20y%3D%22282%22%20width%3D%2242%22%20height%3D%2220%22%20rx%3D%224%22%20fill%3D%22%23c9ccd1%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22%20/%3E%3Cpath%20d%3D%22M66%20274%20L240%20244%20Q302%20238%20305%20256%20Q300%20272%20240%20264%20L116%20281%20L116%20294%20L103%20296%20L103%20290%20L108%20289%20L108%20282%20L70%20282%20Z%22%20fill%3D%22%23b9c2cc%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20/%3E%3Ctext%20x%3D%22268%22%20y%3D%22232%22%20font-size%3D%2218%22%20text-anchor%3D%22middle%22%20%3EHand%20zieht%20hoch%3C/text%3E%3Cpath%20d%3D%22M290%20300%20V280%20M281%20289%20L290%20278%20L299%20289%22%20fill%3D%22none%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20/%3E%3Crect%20x%3D%22355%22%20y%3D%22215%22%20width%3D%22340%22%20height%3D%22200%22%20rx%3D%2210%22%20fill%3D%22none%22%20stroke%3D%22%239aa3ad%22%20stroke-width%3D%221.5%22%20/%3E%3Ctext%20x%3D%22369%22%20y%3D%22245%22%20font-size%3D%2222%22%20text-anchor%3D%22start%22%20font-weight%3D%22bold%22%3ED%20T%C3%BCrklinke%3C/text%3E%3Crect%20x%3D%22380%22%20y%3D%22255%22%20width%3D%2280%22%20height%3D%22145%22%20rx%3D%222%22%20fill%3D%22%23d9b38c%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22%20/%3E%3Ccircle%20cx%3D%22425%22%20cy%3D%22310%22%20r%3D%2222%22%20fill%3D%22%23c9ccd1%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%22425%22%20y%3D%22300%22%20width%3D%22205%22%20height%3D%2220%22%20rx%3D%2210%22%20fill%3D%22%23b9c2cc%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22%20/%3E%3Ccircle%20cx%3D%22425%22%20cy%3D%22310%22%20r%3D%225%22%20fill%3D%22%231d2733%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22600%22%20y%3D%22265%22%20font-size%3D%2218%22%20text-anchor%3D%22middle%22%20%3EHand%20dr%C3%BCckt%3C/text%3E%3Cpath%20d%3D%22M610%20273%20V296%20M601%20286%20L610%20297%20L619%20286%22%20fill%3D%22none%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20/%3E%3C/svg%3E",
+     "ratio": 0.5986,
+     "breite": 100,
+     "align": "mitte"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Schreibe auf: Was ist in A, B, C und D der Drehpunkt?",
+     "niveau": 1,
+     "z": 3,
+     "loesung": "A: die Niete in der Mitte. B: der Klotz. C: das vordere Ende oben auf dem Deckel. D: die Mitte der Scheibe."
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Wo liegen Hand und Last auf derselben Seite vom Drehpunkt?",
+     "niveau": 3,
+     "z": 2,
+     "loesung": "Beim Flaschenöffner (C). Bei der Klinke (D) ist die Last versteckt im Schloss."
+    }
+   ]
+  }
+ ]
+}

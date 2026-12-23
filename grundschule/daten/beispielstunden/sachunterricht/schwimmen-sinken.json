@@ -1,0 +1,479 @@
+{
+ "thema": "sachunterricht/schwimmen-sinken",
+ "titel": "Gleich viel Knete: Warum schwimmt das Boot, die Kugel nicht?",
+ "kurz": "Die Kinder bauen Knetboote, zählen Murmeln und entdecken am Wasserstand, dass das Boot mehr Wasser wegdrückt als die Kugel.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "die Verdrängung von Wasser als Prinzip des Schwimmens mit Versuchen erforschen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-8",
+    "t": "mit Hilfe geeigneter Versuche oder Experimente physikalische Prinzipien des Schwimmens, Schwebens und Sinkens (Dichte, Verdrängung, Auftrieb) verstehen"
+   }
+  },
+  "kinderziel": "Heute bauen wir ein Boot, das schwimmt, und finden heraus, warum es das tut.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "anhand der Sprechblasen zum Eisenschiff",
+     "mass": "mit einem Grund",
+     "inhalt": "eine eigene Vermutung",
+     "op": "formulieren"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Ich glaube, weil …“ und vier der Sprechblasen",
+     "erw": "mit einem Gegenbeispiel zu einer Sprechblase, die nicht überzeugt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit gleich viel Knete",
+     "mass": "durch gezieltes Verändern",
+     "inhalt": "sein Knetboot",
+     "op": "verbessern"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "II",
+    "quelle": {
+     "id": "th26-s-8",
+     "t": "unter Anleitung Beobachtungen, Versuche und Experimente planen und durchführen"
+    },
+    "diff": {
+     "an": true,
+     "basis": "mit einem Bootsbild als Vorlage und einer Änderung nach der anderen",
+     "erw": "mit einer Voraussage vor jedem neuen Boot, wie viele Murmeln es trägt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am markierten Wasserstand im Messgefäß",
+     "mass": "genau",
+     "inhalt": "die weggedrückte Wassermenge von Kugel und Boot",
+     "op": "vergleichen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit zwei farbigen Klebestreifen und den Wörtern „höher“ und „niedriger“",
+     "erw": "mit einer Voraussage für das beladene Boot"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Beispiel der Knete",
+     "mass": "mit den Wörtern „Wasser wegdrücken“",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum das Boot schwimmt und die Kugel sinkt"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Lückentext und dem Wortspeicher",
+     "erw": "mit der Übertragung auf das Eisenschiff und die Porzellandose"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in der Forschergruppe",
+     "mass": "zuverlässig",
+     "inhalt": "seine Aufgabe mit Wasser und Material",
+     "op": "ausführen"
+    },
+    "th": [
+     "sozial",
+     "selbst"
+    ],
+    "ab": "I",
+    "quelle": {
+     "id": "th26-s-8",
+     "t": "mit Geräten und Materialien bei Versuchen und Experimenten sorgsam umgehen"
+    },
+    "diff": {
+     "an": true,
+     "basis": "mit einer festen Aufgabe auf einer Rollenkarte",
+     "erw": "mit der Zusatzaufgabe, die Gruppenergebnisse zusammenzutragen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 12,
+    "soz": [
+     "kl",
+     "ea"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Stellt eine Wanne mit Wasser in die Mitte und legt eine schwere Kugel aus Knete hinein. Sie sinkt.\nZeigt ein Bild eines großen Schiffs und sagt nur: „Dieses Schiff ist aus Eisen.“\nTeilt das Blatt mit den Sprechblasen aus und fragt: „Wem stimmst du zu?“",
+    "kinder": "Sehen, wie die Kugel sinkt, und staunen über das Schiff.\nLesen die Sprechblasen, kreisen eine ein oder schreiben eine eigene Meinung auf.\nNennen ihre Vermutungen, zum Beispiel „Es ist Luft darin“ oder „Der Motor hält es oben“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Wanne mit Wasser, Kugel aus Knete"
+     },
+     {
+      "typ": "frei",
+      "name": "Foto oder Zeichnung eines großen Schiffs"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Die sinkende Kugel und das schwimmende Schiff passen scheinbar nicht zusammen. Die Sprechblasen greifen die häufigen Erklärungen auf, ohne sie zu bewerten [[moelsw 35]]."
+   },
+   {
+    "phase": "Erarbeitung: Wasser wird weggedrückt",
+    "min": 15,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Füllt ein schmales, durchsichtiges Gefäß halb voll und klebt einen Streifen an den Wasserstand.\nFragt: „Was passiert mit dem Wasser, wenn ich die Kugel hineinlege?“ Legt die Kugel aus 200 g Knete an einem Faden hinein und markiert den neuen Stand.\nSagt: „Die Kugel braucht Platz. Sie drückt Wasser weg, und das Wasser steigt.“",
+    "kinder": "Vermuten erst allein, dann zu zweit.\nBeobachten den höheren Wasserstand und beschreiben ihn mit „Die Kugel drückt Wasser weg“.\nÜberlegen, was beim Boot passieren könnte.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "schmales durchsichtiges Gefäß, Klebestreifen, Kugel aus 200 g Knete am Faden"
+     }
+    ],
+    "kommentar": "Zuerst wird die Verdrängung sichtbar, erst danach geht es um das Schwimmen: Diese Reihenfolge hilft nachweislich beim Verstehen [[kleickm12 10]]."
+   },
+   {
+    "phase": "Forschen: Knetboote",
+    "min": 30,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch",
+     "Erkunden"
+    ],
+    "tz": [
+     2,
+     5
+    ],
+    "lehrer": "Verteilt an jede Gruppe gleich viel Knete, Murmeln und eine Wanne. Liest die Aufgaben vor und weist auf das Handtuch hin.\nGeht herum und fragt: „Was hast du am Boot verändert? Trägt es jetzt mehr?“\nBittet, die Knete zwischen den Versuchen trocken zu tupfen.",
+    "kinder": "Formen das erste Boot, setzen es vorsichtig aufs Wasser und legen Murmeln einzeln hinein.\nZählen, notieren und ändern Form oder Rand.\nBauen bis zu drei Boote mit derselben Knete und vergleichen die Zahlen.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe: gleich viel Knete, 30 Murmeln, Wanne mit Wasser, Handtuch"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Weil alle gleich viel Knete bekommen, kann nur die Form den Unterschied machen [[moelsw 25]]. Das Zählen der Murmeln macht den Erfolg jedes Umbaus messbar.",
+    "auftrag": [
+     "30 Minuten",
+     "Baut, zählt die Murmeln und verändert euer Boot.",
+     "In der Gruppe mit den Aufgaben Bauen, Zählen, Schreiben und Material",
+     "Bootsbild an der Tafel, Tippkarte „Mache den Boden breit und den Rand hoch“",
+     "Fertig, wenn ihr zwei oder drei Boote verglichen habt.",
+     "Vergleicht eure Murmelzahlen und erklärt den Unterschied.",
+     "Blatt „Unser Boot aus Knete“"
+    ]
+   },
+   {
+    "phase": "Auswertung: Kugel gegen Boot",
+    "min": 15,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Nimmt wieder das Gefäß mit den Streifen. Trocknet die Kugel ab, formt sie vor den Augen der Kinder zu einem Boot und setzt es auf das Wasser.\nFragt: „Wohin steigt das Wasser jetzt?“ Markiert den Stand mit einem zweiten Streifen.\nHält an der Tafel fest: „Gleich viel Knete. Das Boot drückt mehr Wasser weg als die Kugel.“",
+    "kinder": "Vergleichen beide Streifen und beschreiben, dass das Wasser beim Boot höher steigt.\nErklären mit den Ergebnissen der Gruppen, warum breite Boote mit hohen Rändern mehr tragen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Messgefäß mit zwei Klebestreifen, Knetboot"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafelbild mit Kugel, Boot und zwei Wasserständen"
+     }
+    ],
+    "kommentar": "Derselbe Stoff, dieselbe Menge, zwei Ergebnisse: So wird Verdrängung als Erklärung zwingend, ohne dass Gewicht oder Material eine Rolle spielen [[moelsw 22]]."
+   },
+   {
+    "phase": "Sicherung und Übung",
+    "min": 10,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Stellt den Lückentext und die beiden Sternaufgaben vor und zeigt für die Sternaufgabe mit drei Sternen eine dickwandige Porzellandose mit Deckel, die sinkt.\nLässt die Aufgabe nach eigener Wahl bearbeiten.",
+    "kinder": "Füllen den Lückentext aus und wählen eine Sternaufgabe.\nVergleichen ihre Antwort mit dem Nachbarkind.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b3"
+     },
+     {
+      "typ": "frei",
+      "name": "Porzellandose mit Deckel, Wasserwanne"
+     }
+    ],
+    "kommentar": "Die Porzellandose ist voller Luft und sinkt trotzdem. Sie prüft die hartnäckige Erklärung mit der Luft [[moelsw 35]].",
+    "auftrag": [
+     "7 Minuten",
+     "Setze die Wörter ein und löse eine Sternaufgabe.",
+     "Zuerst allein, dann mit dem Nachbarkind",
+     "Wortspeicher auf dem Blatt, Tafelbild",
+     "Fertig, wenn der Text voll ist und eine Sternaufgabe gelöst ist.",
+     "Vergleiche mit dem Nachbarkind.",
+     "Blatt „Warum schwimmt das Boot?“"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Zeigt noch einmal das Sprechblasenblatt: „Welcher Sprechblase stimmst du jetzt zu?“\nLässt mit dem Daumen einschätzen: „Ich kann erklären, warum das Boot schwimmt.“\nGibt den Ausblick: „Warum schwimmt ein Ei in Salzwasser?“",
+    "kinder": "Wählen erneut eine Sprechblase und begründen, was sie geändert haben.\nSchätzen sich mit dem Daumen ein.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Der Vergleich mit der ersten Wahl macht den Lernweg sichtbar. Wer noch bei Motor oder Luft bleibt, bekommt in der nächsten Stunde einen eigenen Versuch."
+   }
+  ],
+  "material": "Für die Lehrkraft: Wanne, schmales durchsichtiges Gefäß, Klebestreifen in zwei Farben, 200 g Knete (erst Kugel, dann Boot), Faden, Porzellandose mit Deckel, Bild eines Schiffs\nFür jede Tischgruppe: Wanne mit Wasser, gleich viel Knete (etwa 100 g), 30 Murmeln, Handtuch, Rollenkarten\nBlätter: „Warum schwimmt das Schiff?“, „Unser Boot aus Knete“ und „Warum schwimmt das Boot?“ je Kind\nVorher ausprobieren: Die Kugel sinkt, das Boot schwimmt, und der Wasserstand steigt beim Boot sichtbar höher.",
+  "notizen": "Didaktischer Schwerpunkt\n– Ein einziger Gedanke: Das Boot drückt mehr Wasser weg als die Kugel. Material, Dichte und Auftriebskraft sind eigene Stunden.\n– Die Verdrängung kommt vor dem Schwimmen [[kleickm12 10]].\n– Die Kinder sagen „Wasser wegdrücken“ statt „leichter“ oder „Luft“.\n\nDifferenzierung\n– Basis: Bootsbild, Tippkarte, Rollenkarten, Lückentext mit Wortspeicher.\n– Erweitert: Voraussagen vor dem Bauen, Aufgaben mit zwei und drei Sternen, Porzellandose.\n– Sprache: Wasserstand, höher, wegdrücken, sinken und schwimmen hängen mit Bild an der Tafel.\n\nSicherheit\n– Wasser auf dem Boden sofort aufwischen, Rutschgefahr; Handtücher bereitlegen.\n– Murmeln nicht in den Mund nehmen.\n\nWenn die Zeit knapp wird\n– Zwei statt drei Boote bauen; die Porzellandose in die nächste Stunde verlegen.",
+  "sachanalyse": "Verdrängung und Auftrieb\n– Ein eingetauchter Gegenstand verdrängt Wasser und wird nach oben gedrückt [[leiau]]\n– Die Auftriebskraft ist so groß wie die Gewichtskraft des verdrängten Wassers, das besagt das Gesetz des Archimedes [[leiau]]\n– Wie viel Wasser verdrängt wird, hängt vom Volumen des eingetauchten Teils ab, nicht vom Gewicht [[moelsw 21]]\n– Ein Schiff aus Metall verdrängt mehr Wasser als ein gleich schwerer Metallwürfel [[moelsw 22]]\nForm, Boot und Schiff\n– Eine Kugel aus Knete sinkt, zum Boot geformt schwimmt sie, obwohl sie gleich schwer geblieben ist [[moelsw 25]]\n– Ein Boot schwimmt, wenn das verdrängte Wasser so schwer ist wie das Boot [[moelsw 25]]\n– Ein Stahlschiff schwimmt, weil es hohl ist und im Mittel leichter als gleich viel Wasser [[leist]]\n– Ein Schiff sinkt so tief ein, bis das verdrängte Wasser so schwer ist wie das Schiff [[leist]]\n– Ein Quader aus Stahl geht dagegen unter [[leist]]\nWas Kinder mitbringen\n– Viele Kinder nehmen an, dass schwere Körper mehr Wasser verdrängen als leichte [[moelsw 21]]\n– Beim Eisenschiff nennen sie Kapitän, Motor, spitze Form oder Luft; die Erklärung mit der Luft hält sich am längsten [[moelsw 35]]\n– Eine dickwandige Porzellandose mit Deckel enthält Luft und sinkt trotzdem [[moelsw 35]]\n– Widersprechende Ergebnisse passen Kinder oft an ihre Vorstellung an, statt sie aufzugeben [[sodkoe11 22]]",
+  "lernvoraussetzungen": "Die Kinder haben Erfahrungen mit Schwimmen und Sinken in der Badewanne und kennen die Wörter schwimmen und sinken. Dass ein Gegenstand Wasser wegdrückt, ist vielen nicht bewusst. Arbeiten in Gruppen mit Wasser kennen sie aus früheren Versuchen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "die Wörter schwimmen und sinken sicher verwenden",
+     "kb": "sach",
+     "tz": [
+      1,
+      4
+     ]
+    },
+    {
+     "t": "beim Bauen eine Sache ändern und das Ergebnis beobachten",
+     "kb": "methode",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "Zahlen bis 30 sicher zählen und vergleichen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "in der Gruppe Aufgaben absprechen und mit Wasser sorgsam umgehen",
+     "kb": "selbst",
+     "tz": [
+      5
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Schwere Dinge sinken, leichte schwimmen.",
+     "b": [
+      "sodkoe11",
+      "22"
+     ]
+    },
+    {
+     "t": "Schwere Körper verdrängen mehr Wasser als leichte.",
+     "b": [
+      "moelsw",
+      "21"
+     ]
+    },
+    {
+     "t": "Das Schiff schwimmt, weil Luft darin ist.",
+     "b": [
+      "moelsw",
+      "35"
+     ]
+    }
+   ],
+   "kons": [
+    {
+     "t": "Tippkarte mit Bootsbild und feste Rollen für unsichere Gruppen",
+     "art": "diff"
+    },
+    {
+     "t": "Voraussagen und Porzellandose als Vertiefung für starke Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Satzmuster „Das Boot drückt … Wasser weg“ an die Tafel schreiben",
+     "art": "sprache"
+    },
+    {
+     "t": "Knete vorher abwiegen, Wannen und Handtücher je Tisch bereitstellen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann anhand der Sprechblasen zum Eisenschiff mit einem Grund eine eigene Vermutung formulieren.",
+   "Der Schüler kann mit gleich viel Knete durch gezieltes Verändern sein Knetboot verbessern.",
+   "Der Schüler kann am markierten Wasserstand im Messgefäß genau die weggedrückte Wassermenge von Kugel und Boot vergleichen.",
+   "Der Schüler kann am Beispiel der Knete mit den Wörtern „Wasser wegdrücken“ begründen, warum das Boot schwimmt und die Kugel sinkt.",
+   "Der Schüler kann in der Forschergruppe zuverlässig seine Aufgabe mit Wasser und Material ausführen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Warum schwimmt das Schiff?",
+   "s": {
+    "titel": "Warum schwimmt das Schiff?",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "typ": "denkblasen",
+     "thema": "schiff",
+     "zeilen": true
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Unser Boot aus Knete",
+   "s": {
+    "titel": "Unser Boot aus Knete",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "typ": "knetboot",
+     "boote": 3
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "name": "Warum schwimmt das Boot?",
+   "s": {
+    "titel": "Warum schwimmt das Boot?",
+    "groesse": 14,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "typ": "lueckentext",
+     "anw": "Setze die passenden Wörter ein.",
+     "text": "Wir haben aus der Knete eine Kugel gemacht. Die Kugel [sinkt]. Aus derselben Knete haben wir ein Boot geformt. Das Boot [schwimmt]. Das Boot braucht mehr [Platz] im Wasser. Es drückt [mehr] Wasser weg als die Kugel. Deshalb steigt der Wasserstand beim Boot [höher].",
+     "speicher": true
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Wie sah dein bestes Boot aus? Zeichne oder schreibe.",
+     "niveau": 1,
+     "z": 3,
+     "loesung": "Zum Beispiel: Es hatte einen breiten Boden und hohe Ränder."
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Ein Schiff aus Eisen ist sehr schwer. Warum schwimmt es trotzdem?",
+     "niveau": 2,
+     "z": 2,
+     "loesung": "Es ist hohl und drückt so viel Wasser weg, dass das Wasser es tragen kann."
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Eine Porzellandose mit Deckel ist voller Luft und sinkt. Was sagt das über die Idee mit der Luft?",
+     "niveau": 3,
+     "z": 3,
+     "loesung": "Luft allein reicht nicht. Die Dose ist für das Wasser, das sie wegdrückt, zu schwer."
+    }
+   ]
+  }
+ ]
+}

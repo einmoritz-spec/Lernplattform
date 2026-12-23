@@ -1,0 +1,510 @@
+{
+ "thema": "sachunterricht/plaene-karten",
+ "titel": "Vom Bauklotz zum Plan: So sieht es von oben aus",
+ "kurz": "Die Kinder bauen eine kleine Siedlung, umfahren die Klötze, erklären ihren Plan mit Zeichen und bauen den Plan eines Nachbarpaars nach.",
+ "klasse": "2",
+ "dauer": 90,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Pläne und einfache Modelle von einem kleinen Raum erstellen und deuten",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-17",
+    "t": "Pläne, Skizzen und einfache Modelle (z. B. von Klassenraum, Schule oder Schulgelände) erstellen und deuten"
+   }
+  },
+  "kinderziel": "Heute zeichnen wir einen Plan so, wie man alles von oben sieht.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Beispiel von Alltagsdingen",
+     "mass": "richtig",
+     "inhalt": "die Ansicht von oben",
+     "op": "zeichnen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Gegenstand auf dem Tisch, über den man sich beugen darf",
+     "erw": "mit einem eigenen Gegenstand, dessen Draufsicht andere erraten"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Hilfe des Modells aus Bauklötzen",
+     "mass": "lagegetreu",
+     "inhalt": "einen Grundriss",
+     "op": "erstellen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit drei Klötzen, die nacheinander umfahren werden",
+     "erw": "mit fünf oder mehr Dingen und einer Zeichenerklärung mit eigenen Zeichen"
+    },
+    "quelle": {
+     "id": "th26-s-17",
+     "t": "Pläne, Skizzen und einfache Modelle (z. B. von Klassenraum, Schule oder Schulgelände) erstellen und deuten"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Nachbauen eines fremden Plans",
+     "mass": "genau",
+     "inhalt": "die Lage der Dinge",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den Wörtern links, rechts, vorne, hinten an der Tafel",
+     "erw": "mit Sätzen wie „Die Dose steht hinter dem Haus, rechts neben dem Turm.“"
+    },
+    "quelle": {
+     "id": "th26-s-17",
+     "t": "Pläne, Skizzen und einfache Modelle (z. B. von Klassenraum, Schule oder Schulgelände) erstellen und deuten"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an drei Plänen",
+     "mass": "mit einem Grund",
+     "inhalt": "den passenden Plan zum Modell",
+     "op": "auswählen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Aufbau aus echten Klötzen neben dem Blatt",
+     "erw": "mit einer Erklärung, warum die beiden anderen Pläne nicht passen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [],
+    "lehrer": "Legt ein großes Blatt in die Mitte, stellt zwei Klötze und eine Dose darauf und sagt: „Ein Vogel fliegt darüber. Was sieht er?“\nZeichnet zwei Bilder einer Tasse an die Tafel, eines von der Seite und eines von oben, ohne sie zu benennen, und fragt: „Welches sieht der Vogel?“\nStellt die Stundenfrage: Wie zeichnet man, was man von oben sieht? Führt das Wort Plan ein.",
+    "kinder": "Vermuten, was der Vogel sieht, zum Beispiel „Oben die runde Dose“.\nVergleichen die Bilder und zeigen auf das Bild von oben, auch mit Begründung.\nSprechen die Stundenfrage nach.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "großes Blatt"
+     },
+     {
+      "typ": "frei",
+      "name": "zwei Bauklötze"
+     },
+     {
+      "typ": "frei",
+      "name": "Konservendose ohne scharfe Kanten"
+     },
+     {
+      "typ": "frei",
+      "name": "Tasse"
+     }
+    ],
+    "kommentar": "Der Blick von oben fällt vielen leichter, als ihn zu zeichnen [[adaraum18 202]]. Das Rätsel holt Vorstellungen ab, bevor gezeichnet wird."
+   },
+   {
+    "phase": "Erarbeitung",
+    "min": 17,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Beobachten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt je Tisch Becher, Buch und Klotz bereit und erklärt: „Erst zeichnest du, wie es von oben aussieht. Dann beugst du dich darüber und prüfst.“\nHält am Ende ein Haus und einen Tisch aus Klötzen hoch und lässt von oben beschreiben.\nFragt: „Was sieht man von oben nicht mehr?“",
+    "kinder": "Zeichnen die Ansichten von oben in die leeren Felder.\nBeugen sich über die Gegenstände, vergleichen und verbessern.\nNennen: Die Beine vom Tisch sieht man von oben nicht.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Tisch: Becher, Bauklotz, kleines Spielhaus, Stuhlmodell"
+     }
+    ],
+    "kommentar": "Erst zeichnen, dann wirklich von oben schauen: So prüfen die Kinder ihre Vorstellung selbst. Die Versuchsidee stammt aus dem Thema „Von oben sehen“.",
+    "auftrag": [
+     "12 Minuten",
+     "Zeichne, wie die Dinge von oben aussehen.",
+     "Erst allein, dann zu zweit prüfen",
+     "Echte Dinge auf dem Tisch",
+     "Fertig, wenn alle Felder gezeichnet sind.",
+     "Beugt euch darüber und vergleicht.",
+     "Blatt „Von oben gesehen“"
+    ]
+   },
+   {
+    "phase": "Gestaltung",
+    "min": 30,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden",
+     "Vormachen",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Macht vor: Einen Klotz auf das Blatt stellen, mit dem Stift eng um ihn herumfahren, hochheben und den Umriss zeigen.\nGibt den Auftrag: „Baut eine kleine Siedlung mit Häusern, Baum und Teich. Umfahrt jedes Ding.“\nFragt während des Bauens: „Was heißt euer Zeichen? Könnte ein anderes Paar es verstehen?“\nRegt an, jedes Ding im Plan mit einem Zeichen oder Wort zu benennen.",
+    "kinder": "Schauen zu und sagen, was sie nach dem Hochheben sehen: nur noch den Umriss.\nStellen Klötze auf, umfahren jeden, nehmen ihn weg.\nMalen den Teich blau und erfinden Zeichen, zum Beispiel einen Kreis für den Baum, und schreiben die Zeichenerklärung.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar: acht Bauklötze verschiedener Form, ein Blatt A3, Stifte"
+     },
+     {
+      "typ": "thema",
+      "ref": "sachunterricht/plaene-karten?abschnitt=versuche",
+      "name": "Versuch „Vom Modell zum Plan“ aus dem Thema"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Beim Umfahren entsteht aus dem Raum ein Grundriss [[huetterm98 19]]. Kinder zeichnen ohne Vorgaben oft Seitenansichten mit ein [[huetterm98 19]]; das Umfahren verhindert das, weil nur die Grundfläche bleibt. Eigene Zeichen bereiten die Legende vor.",
+    "auftrag": [
+     "22 Minuten",
+     "Baut, umfahrt und erklärt eure Zeichen.",
+     "Zu zweit: ein Kind hält den Klotz, eins fährt herum, dann tauschen",
+     "Beispiel an der Tafel, Blatt „Unser Plan“",
+     "Fertig, wenn alle Klötze umfahren und die Zeichen erklärt sind.",
+     "Stellt einen Klotz wieder auf seinen Umriss.",
+     "Bauplatz mit Grundriss und Zeichenerklärung"
+    ]
+   },
+   {
+    "phase": "Sicherung",
+    "min": 15,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Galeriegang",
+     "Präsentation"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Macht Klötze wieder in eine Schachtel und lässt die Pläne tauschen: „Baut die Siedlung eurer Nachbarn nach ihrem Plan.“\nRuft danach die Bauenden und Planenden zum Vergleich und fragt: „Wo passt es? Wo nicht? Woran liegt das?“\nSammelt, was ein guter Plan braucht: Sicht von oben, alles am richtigen Platz, Zeichen erklärt.",
+    "kinder": "Legen die Klötze nach dem fremden Plan auf.\nVergleichen mit den Besitzern, verwenden links, rechts, vorne und hinten.\nNennen Verbesserungen, zum Beispiel „Wir wussten nicht, was der Kreis ist.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel mit „Ein guter Plan …“"
+     }
+    ],
+    "kommentar": "Der Plan muss jetzt für andere lesbar sein. Das zeigt den Kindern sofort, warum Zeichen erklärt und Lagen genau sein müssen."
+   },
+   {
+    "phase": "Übung",
+    "min": 10,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Selbstkontrolle"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Zeigt das Blatt mit dem Bauplatz im Schrägbild und fragt: „Welcher Plan passt?“\nStellt für Kinder, die Hilfe brauchen, die drei Gegenstände nach.\nLöst am Ende gemeinsam auf.",
+    "kinder": "Vergleichen die drei Pläne mit dem Bild und kreisen einen ein.\nErklären bei den falschen Plänen, was nicht stimmt.\nPrüfen mit den Klötzen.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b3"
+     },
+     {
+      "typ": "frei",
+      "name": "drei Klötze zum Nachbauen"
+     }
+    ],
+    "kommentar": "Die falschen Pläne prüfen zwei Stolperstellen: eine Seitenansicht im Plan, wie sie Kinder oft mitzeichnen [[huetterm98 19]], und eine seitenverkehrte Lage.",
+    "auftrag": [
+     "8 Minuten",
+     "Finde den Plan, der passt, und erkläre.",
+     "Allein",
+     "Klötze zum Nachbauen",
+     "Fertig, wenn ein Plan eingekreist ist.",
+     "Baue die Klötze nach und prüfe.",
+     "Blatt „Welcher Plan passt?“"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Zeigt einen fertigen Plan und eine Zeichnung mit Seitenansicht nebeneinander und fragt: „Welcher ist der Plan? Warum?“\nLässt mit dem Daumen einschätzen: „Ich kann etwas so zeichnen, wie es von oben aussieht.“\nGibt einen Ausblick: „Nächstes Mal zeichnen wir unser Klassenzimmer.“",
+    "kinder": "Zeigen den richtigen Plan und sagen: Von oben sieht man nur die Grundfläche.\nSchätzen sich ein.\nNennen, was beim Nachbauen schwierig war.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "ein fertiger Plan"
+     },
+     {
+      "typ": "frei",
+      "name": "eine Zeichnung mit Seitenansicht an der Tafel"
+     }
+    ],
+    "kommentar": "Der Vergleich sichert die Kernidee und zeigt, wer Grundriss und Seitenansicht noch verwechselt."
+   }
+  ],
+  "material": "Je Paar: acht Bauklötze (Quader, Würfel, Zylinder), ein Spielbaum, ein Blatt A3, Bleistift, Buntstifte\nJe Tisch: Becher, Buch, kleines Spielhaus, Stuhlmodell\nFür die Lehrkraft: großes Blatt, zwei Klötze, Dose, Tasse\nBlatt b1 und b3 für jedes Kind, Blatt b2 auf A3 vergrößert je Paar\nVorher ausprobieren: Die Klötze sollen beim Umfahren nicht wegrutschen; Holzklötze sind besser als Schaumstoff.",
+  "notizen": "Didaktischer Schwerpunkt\n– Der Kern ist die Draufsicht: Ein Plan zeigt die Grundflächen von oben. Maßstab und Himmelsrichtungen folgen später.\n– Zeichen und Zeichenerklärung entstehen aus dem Bedarf, dass andere den Plan verstehen müssen.\n\nDifferenzierung\n– Basis: weniger Klötze, fertige Zeichen zum Auswählen, echte Dinge zum Darüberbeugen und zum Nachbauen.\n– Erweitert: fünf und mehr Dinge, eigene Zeichen mit Erklärung, Wege zwischen den Häusern, Erklärung zu den falschen Plänen.\n– Sprache: Die Wörter links, rechts, vorne, hinten, über, unter, neben hängen mit Bild an der Tafel.\n– Sozial: Jedes Kind wechselt zwischen Festhalten und Umfahren.\n\nWenn die Zeit knapp wird\n– Das Blatt „Welcher Plan passt?“ wird Einstieg der nächsten Stunde.",
+  "sachanalyse": "Draufsicht und Grundriss\n– Umfährt man Klötze auf dem Papier darunter, wird aus dem Raum ein Grundriss [[huetterm98 19]]\n– Zeichnen Kinder ohne Vorgaben, mischen sie je nach Alter Grundriss und Seitenansicht: die Grundfläche eher von oben, das Aufgestellte eher von der Seite [[huetterm98 19]]\n– Seitenansichten verdecken, was dahinter liegt, und zeigen nur eine Seite [[huetterm98 19]]\n– Die Vogelschaukarte ist vom Grundriss zu unterscheiden: Sie zeigt das Gelände auf einer schrägen Bildebene [[spektvogel]]\n\nPlan und Karte\n– Eine Karte ist ein Modell aus Zeichen: Sie zeigt einen Teil der Erde verkleinert und vereinfacht [[spkar]]\n– Titel, Legende und Maßstab sind neben dem Kartenbild die wichtigsten Teile; die Legende erklärt die Zeichen [[spleg]]\n– Kinder lernen Karten schrittweise lesen, vom Schulzimmer über das Schulgelände bis zum Wohnviertel [[adaraum18 206]]\n– Kinder zeichnen den Plan eines bekannten Raums, etwa des Schulhofs oder des Wohnviertels [[lpslsa26 24]]\n\nWas Kinder mitbringen\n– Den Blick von oben können sich viele gut vorstellen, ihn zu zeichnen fällt schwerer [[adaraum18 202]]\n– In einem unbekannten Raum orientiert man sich zuerst an Landmarken, mit Erfahrung kommen Wege und nach und nach ein Überblick dazu [[adaraum18 199]]\n– Dass eine Karte verkleinert ist, verstehen Kinder leicht, etwa von Spielautos her [[huetterm98 20]]",
+  "lernvoraussetzungen": "Die Kinder kennen Lagewörter wie neben, vor und hinter aus dem Alltag und haben mit Bauklötzen gebaut. Umfahren und Zeichnen mit dem Stift gelingt den meisten. Den Blick von oben als Zeichenregel kennen sie noch nicht.",
+  "lv": {
+   "vw": [
+    {
+     "t": "die Lagewörter links, rechts, vor, hinter, neben verwenden",
+     "kb": "sach",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "mit Klötzen bauen und Gegenstände umfahren",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "Gegenstände genau betrachten und zeichnen",
+     "kb": "methode",
+     "tz": [
+      1,
+      4
+     ]
+    },
+    {
+     "t": "sich Aufgaben zu zweit teilen",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Gegenstände werden in Seitenansicht in den Plan gezeichnet, oft gemischt mit dem Grundriss.",
+     "b": [
+      "huetterm98",
+      "19"
+     ]
+    },
+    {
+     "t": "Ein Plan ist ein Bild, auf dem alles so aussieht wie beim Stehen davor."
+    },
+    {
+     "t": "Zeichen muss man nicht erklären, weil man selbst weiß, was sie bedeuten."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Echte Dinge zum Darüberbeugen und Nachbauen bereitstellen",
+     "art": "diff"
+    },
+    {
+     "t": "Zusätzliche Klötze und eigene Zeichen für schnelle Paare",
+     "art": "diff"
+    },
+    {
+     "t": "Lagewörter mit Bild an der Tafel",
+     "art": "sprache"
+    },
+    {
+     "t": "Kisten mit acht Klötzen je Paar vorher packen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann am Beispiel von Alltagsdingen richtig die Ansicht von oben zeichnen.",
+   "Der Schüler kann mit Hilfe des Modells aus Bauklötzen lagegetreu einen Grundriss erstellen.",
+   "Der Schüler kann beim Nachbauen eines fremden Plans genau die Lage der Dinge beschreiben.",
+   "Der Schüler kann an drei Plänen mit einem Grund den passenden Plan zum Modell auswählen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Von oben gesehen",
+   "s": {
+    "titel": "Von oben gesehen",
+    "groesse": 15,
+    "lin": "3"
+   },
+   "bs": [
+    {
+     "typ": "vonoben",
+     "teil": "alle"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Unser Plan",
+   "s": {
+    "titel": "Unser Plan",
+    "groesse": 15,
+    "lin": "3"
+   },
+   "bs": [
+    {
+     "typ": "aufgabe",
+     "anw": "Stellt die Klötze auf. Fahrt herum. Nehmt die Klötze weg. Erklärt eure Zeichen.",
+     "niveau": 1,
+     "z": 0,
+     "loesung": ""
+    },
+    {
+     "typ": "bild",
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22700%22%20height%3D%22530%22%20viewBox%3D%220%200%20700%20530%22%20font-family%3D%22Arial%2C%20sans-serif%22%20fill%3D%22%231d2733%22%3E%3Crect%20x%3D%223%22%20y%3D%223%22%20width%3D%22694%22%20height%3D%22520%22%20rx%3D%2210%22%20fill%3D%22none%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%223%22%20/%3E%3Ctext%20x%3D%22350%22%20y%3D%2240%22%20font-size%3D%2224%22%20text-anchor%3D%22middle%22%20%3EHier%20stellt%20ihr%20eure%20Kl%C3%B6tze%20auf.%3C/text%3E%3Crect%20x%3D%223%22%20y%3D%22523%22%20width%3D%22694%22%20height%3D%220.1%22%20rx%3D%220%22%20fill%3D%22none%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Crect%20x%3D%22290%22%20y%3D%22509%22%20width%3D%22120%22%20height%3D%2214%22%20rx%3D%222%22%20fill%3D%22%231d2733%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20/%3E%3Ctext%20x%3D%22350%22%20y%3D%22498%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20%3EHier%20sitze%20ich.%3C/text%3E%3C/svg%3E",
+     "ratio": 0.7571,
+     "breite": 100,
+     "align": "mitte"
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Mein Zeichen",
+       "Das ist"
+      ],
+      [
+       "",
+       ""
+      ],
+      [
+       "",
+       ""
+      ],
+      [
+       "",
+       ""
+      ],
+      [
+       "",
+       ""
+      ]
+     ],
+     "zl": 5,
+     "sp": 2,
+     "kopf": true,
+     "zh": 12,
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau"
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "name": "Welcher Plan passt?",
+   "s": {
+    "titel": "Welcher Plan passt?",
+    "groesse": 15,
+    "lin": "3"
+   },
+   "bs": [
+    {
+     "typ": "aufgabe",
+     "anw": "Kreise den Plan ein, der zum Bauplatz passt.",
+     "niveau": 2,
+     "z": 0,
+     "loesung": "Plan B passt."
+    },
+    {
+     "typ": "bild",
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22750%22%20height%3D%22450%22%20viewBox%3D%220%200%20750%20450%22%20font-family%3D%22Arial%2C%20sans-serif%22%20fill%3D%22%231d2733%22%3E%3Ctext%20x%3D%2210%22%20y%3D%2228%22%20font-size%3D%2226%22%20text-anchor%3D%22start%22%20font-weight%3D%22bold%22%3ESo%20steht%20der%20Bauplatz%3A%3C/text%3E%3Cpath%20d%3D%22M150.0%20230.0%20L380.0%20230.0%20L451.5%20158.5%20L221.5%20158.5%20Z%22%20fill%3D%22%23efece4%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20/%3E%3Cpath%20d%3D%22M208.5%20191.5%20L258.5%20191.5%20L258.5%20141.5%20L208.5%20141.5%20Z%22%20fill%3D%22%23e8776c%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20/%3E%3Cpath%20d%3D%22M258.5%20191.5%20L286.0%20164.0%20L286.0%20114.0%20L258.5%20141.5%20Z%22%20fill%3D%22%23e8776c%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20/%3E%3Cpath%20d%3D%22M208.5%20141.5%20L258.5%20141.5%20L286.0%20114.0%20L236.0%20114.0%20Z%22%20fill%3D%22%23e8776c%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20/%3E%3Cpath%20d%3D%22M305.5%20180.5%20V118.5%20H353.5%20V180.5%20A24%2011%200%200%201%20305.5%20180.5%20Z%22%20fill%3D%22%237ea6e0%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20/%3E%3Cellipse%20cx%3D%22329.5%22%20cy%3D%22118.5%22%20rx%3D%2224%22%20ry%3D%2211%22%20fill%3D%22%23b8d0f0%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M288.2%20221.8%20L368.2%20221.8%20L368.2%20199.8%20L288.2%20199.8%20Z%22%20fill%3D%22%238ccf8f%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20/%3E%3Cpath%20d%3D%22M368.2%20221.8%20L384.8%20205.2%20L384.8%20183.2%20L368.2%20199.8%20Z%22%20fill%3D%22%238ccf8f%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20/%3E%3Cpath%20d%3D%22M288.2%20199.8%20L368.2%20199.8%20L384.8%20183.2%20L304.8%20183.2%20Z%22%20fill%3D%22%238ccf8f%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20/%3E%3Crect%20x%3D%2210%22%20y%3D%22270%22%20width%3D%22230%22%20height%3D%22130%22%20rx%3D%224%22%20fill%3D%22%23fff%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222%22%20/%3E%3Ctext%20x%3D%22125%22%20y%3D%22435%22%20font-size%3D%2228%22%20text-anchor%3D%22middle%22%20font-weight%3D%22bold%22%3EA%3C/text%3E%3Crect%20x%3D%2230%22%20y%3D%22280%22%20width%3D%2250%22%20height%3D%2250%22%20rx%3D%222%22%20fill%3D%22%23e8776c%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22%20/%3E%3Crect%20x%3D%22140%22%20y%3D%22355%22%20width%3D%2280%22%20height%3D%2230%22%20rx%3D%222%22%20fill%3D%22%238ccf8f%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22%20/%3E%3Crect%20x%3D%22116%22%20y%3D%22280%22%20width%3D%2248%22%20height%3D%2270%22%20rx%3D%222%22%20fill%3D%22%237ea6e0%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22%20/%3E%3Cellipse%20cx%3D%22140%22%20cy%3D%22280%22%20rx%3D%2224%22%20ry%3D%228%22%20fill%3D%22%23b8d0f0%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22260%22%20y%3D%22270%22%20width%3D%22230%22%20height%3D%22130%22%20rx%3D%224%22%20fill%3D%22%23fff%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222%22%20/%3E%3Ctext%20x%3D%22375%22%20y%3D%22435%22%20font-size%3D%2228%22%20text-anchor%3D%22middle%22%20font-weight%3D%22bold%22%3EB%3C/text%3E%3Crect%20x%3D%22280%22%20y%3D%22280%22%20width%3D%2250%22%20height%3D%2250%22%20rx%3D%222%22%20fill%3D%22%23e8776c%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22%20/%3E%3Crect%20x%3D%22390%22%20y%3D%22355%22%20width%3D%2280%22%20height%3D%2230%22%20rx%3D%222%22%20fill%3D%22%238ccf8f%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22%20/%3E%3Ccircle%20cx%3D%22390%22%20cy%3D%22310%22%20r%3D%2224%22%20fill%3D%22%237ea6e0%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%22510%22%20y%3D%22270%22%20width%3D%22230%22%20height%3D%22130%22%20rx%3D%224%22%20fill%3D%22%23fff%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222%22%20/%3E%3Ctext%20x%3D%22625%22%20y%3D%22435%22%20font-size%3D%2228%22%20text-anchor%3D%22middle%22%20font-weight%3D%22bold%22%3EC%3C/text%3E%3Crect%20x%3D%22670%22%20y%3D%22280%22%20width%3D%2250%22%20height%3D%2250%22%20rx%3D%222%22%20fill%3D%22%23e8776c%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22%20/%3E%3Crect%20x%3D%22530%22%20y%3D%22355%22%20width%3D%2280%22%20height%3D%2230%22%20rx%3D%222%22%20fill%3D%22%238ccf8f%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22%20/%3E%3Ccircle%20cx%3D%22610%22%20cy%3D%22310%22%20r%3D%2224%22%20fill%3D%22%237ea6e0%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%222.5%22/%3E%3C/svg%3E",
+     "ratio": 0.6,
+     "breite": 94,
+     "align": "mitte"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Was ist bei den anderen Plänen falsch?",
+     "niveau": 3,
+     "z": 3,
+     "lin": "4",
+     "loesung": "Bei A sieht man die Dose von der Seite. Bei C sind links und rechts vertauscht."
+    }
+   ]
+  }
+ ]
+}

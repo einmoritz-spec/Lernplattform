@@ -1,0 +1,480 @@
+{
+ "thema": "sachunterricht/stoffe",
+ "titel": "Woraus ist das? Löffel, Schlüssel und Dose sind Verwandte",
+ "kurz": "Die Kinder fühlen, sortieren Dinge zu Materialproben und entdecken: Verschiedene Dinge können aus demselben Material sein.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "ausgewählte Eigenschaften von Stoffen untersuchen und Materialien benennen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th15-s-12",
+    "t": "ausgewählte Eigenschaften von Stoffen mit Hilfe von Experimenten untersuchen und nennen in Bezug auf"
+   }
+  },
+  "kinderziel": "Heute finden wir heraus, woraus unsere Dinge sind.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Fühlen im Sack",
+     "mass": "mit einem passenden Wort wie hart, weich, glatt oder rau",
+     "inhalt": "einen Gegenstand",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit zwei Wortkarten mit Bild zur Auswahl (hart oder weich)",
+     "erw": "mit zwei Eigenschaften und einer Vermutung zum Material"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an den Materialwürfeln",
+     "mass": "richtig",
+     "inhalt": "Gegenstände nach ihrem Material",
+     "op": "sortieren"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit Gegenständen aus Holz, Metall und Wolle",
+     "erw": "mit Kunststoffdingen und einem Ding aus zwei Materialien, zum Beispiel einer Schere"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Beispiel von Löffel, Schlüssel und Dose",
+     "mass": "mit einem eigenen Satz",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "dass verschiedene Dinge aus demselben Material sein können"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Alle drei sind aus …“",
+     "erw": "mit dem Gegenbeispiel: ein Ding, das es aus zwei verschiedenen Materialien gibt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "im Klassenzimmer mit einem Partner",
+     "mass": "selbstständig",
+     "inhalt": "zu jedem Material ein passendes Ding",
+     "op": "finden"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit drei Materialien und den Materialwürfeln als Vergleich",
+     "erw": "mit zwei Dingen je Material und einer Begründung, warum eines davon gerade aus diesem Material ist"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Fühlsack",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Lernspiel",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Lässt ein Kind in einen Sack greifen, in dem ein Löffel liegt: „Sag, was du fühlst, aber nicht, wie das Ding heißt.“\nSammelt die Wörter hart, weich, glatt, rau, kalt und warm mit Bild an der Tafel.\nLässt zwei weitere Kinder greifen und fragt dann: „Woraus ist das Ding?“",
+    "kinder": "Greifen in den Sack und sagen, was sie fühlen, zum Beispiel „hart, glatt und kalt“.\nRaten das Ding und nennen das Material, zum Beispiel „aus Metall“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Fühlsack mit Löffel, Holzklotz und Wollschal"
+     },
+     {
+      "typ": "frei",
+      "name": "Wortkarten mit Bild: hart, weich, glatt, rau, kalt, warm"
+     }
+    ],
+    "kommentar": "Die Kinder achten beim Fühlen auf das Material statt auf den Namen. Die Wortkarten geben die Sprache für die nächsten Phasen."
+   },
+   {
+    "phase": "Erarbeitung: Materialwürfel",
+    "min": 13,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1,
+     2,
+     3
+    ],
+    "lehrer": "Stellt in die Mitte jeder Gruppe Würfel aus Holz, Metall, Glas, Papier, Kunststoff und ein Wollknäuel und legt viele Dinge dazu.\nSagt: „Legt jedes Ding zu dem Würfel, aus dem es ist. Es zählt das Material, nicht, was es kann.“\nFragt: „Der Löffel ist zum Essen und der Schlüssel zum Aufschließen. Warum liegen sie zusammen?“",
+    "kinder": "Befühlen und klopfen an Würfel und Dinge und legen die Dinge dazu.\nBegründen: „Das ist auch aus Metall.“\nProbieren bei Dingen aus zwei Materialien aus, wo sie hingehören.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe: Materialwürfel oder Materialproben (Holz, Metall, Glas, Papier, Kunststoff, Wolle) und Dinge dazu, zum Beispiel Löffel, Schlüssel, Dose, Schal, Buch, Holzklotz, Plastikbecher"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die Materialproben trennen das Material vom Gegenstand. Jüngere Kinder sortieren sonst leicht nach Form oder Zweck [[hadenfeldt18 106]].",
+    "auftrag": [
+     "12 Minuten",
+     "Legt jedes Ding zum Würfel aus demselben Material.",
+     "In der Tischgruppe, jedes Kind legt reihum ein Ding",
+     "Wortkarten an der Tafel, Nachfühlen am Würfel",
+     "Fertig, wenn jedes Ding bei einem Würfel liegt.",
+     "Prüft gemeinsam: Ist jedes Ding aus demselben Material wie der Würfel?",
+     "Sortierspiel mit Materialproben"
+    ]
+   },
+   {
+    "phase": "Sicherung: Farbkreise",
+    "min": 7,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Selbstkontrolle"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Liest die Farben vor und hängt sie mit Materialproben an die Tafel: Holz braun, Metall grau, Glas blau, Papier gelb, Wolle rot.\nZeigt ein Beispiel am Schlüssel.\nFragt danach: „Welche Dinge haben die gleiche Farbe?“",
+    "kinder": "Kreisen jedes Ding in der Farbe seines Materials ein.\nVergleichen mit den Materialproben an der Tafel und nennen Dinge mit gleicher Farbe.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Farbstifte braun, grau, blau, gelb und rot, Materialproben an der Tafel"
+     }
+    ],
+    "kommentar": "Die Bilder halten das Sortieren fest, ohne dass die Kinder viel lesen müssen. Gleiche Farbe zeigt: Verschiedene Dinge, ein Material.",
+    "auftrag": [
+     "6 Minuten",
+     "Kreise jedes Ding in der Farbe seines Materials ein.",
+     "Allein, Fragen an das Nachbarkind",
+     "Farbtafel mit Materialproben",
+     "Fertig, wenn jedes Bild einen Kreis hat.",
+     "Vergleiche mit der Farbtafel.",
+     "Blatt „Woraus ist das?“"
+    ]
+   },
+   {
+    "phase": "Übung: Material-Detektive",
+    "min": 9,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Erkunden",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Schickt die Paare mit dem Suchblatt durch den Raum: „Findet zu jedem Material ein Ding und malt es.“\nBietet den starken Paaren die zweite Spalte und die Frage zum Fenster an.\nErinnert: Nichts aus Schränken holen, nur ansehen und anfassen.",
+    "kinder": "Suchen im Klassenzimmer, befühlen und malen je ein Ding in die Tabelle.\nDie starken Paare malen ein zweites Ding und beantworten die Frage zum Fenster.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     }
+    ],
+    "kommentar": "Das Suchen überträgt das Sortieren auf die eigene Umgebung. Die Frage zum Fenster verbindet Material und Zweck [[lpslsa26 18]].",
+    "auftrag": [
+     "9 Minuten",
+     "Sucht und malt zu jedem Material ein Ding.",
+     "Zu zweit, abwechselnd suchen und malen",
+     "Materialproben an der Tafel",
+     "Fertig, wenn in jeder Zeile ein Bild ist.",
+     "Zeigt einem anderen Paar eure Dinge.",
+     "Suchblatt „Material-Detektive“"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Hält Löffel, Schlüssel und Dose hoch: „Was haben sie gemeinsam?“\nZeigt danach zwei Becher, einen aus Glas und einen aus Kunststoff: „Beide heißen Becher. Sind sie aus demselben Material?“\nLässt mit dem Daumen einschätzen: „Ich kann sagen, woraus ein Ding ist.“",
+    "kinder": "Antworten in Sätzen: „Alle drei sind aus Metall.“ und „Nein, einer ist aus Glas und einer aus Plastik.“\nSchätzen sich mit dem Daumen ein.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Löffel, Schlüssel, Dose, Glasbecher, Kunststoffbecher"
+     }
+    ],
+    "kommentar": "Die beiden Becher zeigen die Gegenrichtung: gleicher Name, verschiedenes Material. So wird die Trennung von Ding und Material gefestigt [[hadenfeldt18 106]]."
+   }
+  ],
+  "material": "Für den Sitzkreis: Fühlsack, Löffel, Holzklotz, Wollschal, Wortkarten mit Bild (hart, weich, glatt, rau, kalt, warm)\nFür jede Tischgruppe: Materialwürfel oder Materialproben (Holz, Metall, Glas, Papier, Kunststoff, Wolle) und Dinge dazu (Löffel, Schlüssel, Dose, Schal, Buch, Holzklotz, Plastikbecher)\nFür die Reflexion: Löffel, Schlüssel, Dose, Glasbecher, Kunststoffbecher\nFarbstifte, Materialproben für die Tafel\nBlätter: „Woraus ist das?“ und „Material-Detektive“ je Kind",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine Unterscheidung: das Ding und das Material, aus dem es ist. Eigenschaftstests wie Löslichkeit und das Trennen von Gemischen folgen später.\n– Die Materialproben bleiben die ganze Stunde sichtbar und dienen als Vergleich.\n– Die Kinder lesen nur einzelne Wörter; Aufträge werden vorgelesen und an der Tafel gezeigt.\n\nDifferenzierung\n– Basis: drei Materialien (Holz, Metall, Wolle), Wortkarten mit Bild, ein Ding je Material.\n– Erweitert: Kunststoff, Dinge aus zwei Materialien, zweite Spalte und Frage zum Fenster.\n– Sprache: Die Materialwörter hängen mit Probe an der Tafel.\n\nSicherheit\n– Keine scharfen Kanten; Glas nur dickwandig und nur in Aufsicht.\n– Keine Dinge in den Mund.\n\nWenn die Zeit knapp wird\n– Das Suchblatt wird zur Hausaufgabe, die Reflexion bleibt.",
+  "sachanalyse": "Material und Eigenschaft\n– Gegenstände bestehen aus Materialien wie Holz, Metall, Glas, Kunststoff, Wolle oder Papier [[lpslsa26 18]]\n– Materialien unterscheidet man nach Eigenschaften wie Formbarkeit, Festigkeit, Elastizität, Löslichkeit und Abbaubarkeit [[lpslsa26 18]]\n– Die Eigenschaften machen ein Material für einen Zweck geeignet [[lpslsa26 18]]\n– Wolle wärmt und ist elastisch [[woolm]]\n– Elastisch heißt: Ein Stoff nimmt nach dem Verformen wieder seine alte Form an; plastisch bleibt er in der neuen Form [[dmwerk]]\nKunststoffe\n– Kunststoffe gibt es in der Natur nicht, heute werden fast alle aus Erdöl hergestellt [[klxkunst]]\n– In der Natur zersetzen sich Kunststoffe kaum [[klxkunst]]\nWas Kinder mitbringen\n– Jüngere Kinder ordnen Gegenstände eher nach Form oder Funktion als nach dem Material [[hadenfeldt18 106]]\n– Den Gegenstand vom Material zu trennen, gelingt auch in der Grundschule noch nicht allen [[hadenfeldt18 106]]\n– Kunststoffe sind schwerer zu erkennen als Holz oder Metall, weil sie in Farbe und Härte stark verschieden sind [[hadenfeldt18 106]]\n– Bei den Metallen fällt Aluminium aus der Reihe, weil es nicht besonders hart ist [[hadenfeldt18 106]]",
+  "lernvoraussetzungen": "Die Kinder kennen viele Dinge aus dem Alltag beim Namen. Wörter wie Holz oder Metall sind manchen geläufig, das Material vom Ding zu unterscheiden, ist meist neu. Sortieren in Gruppen haben sie geübt. Lesen ist zum Teil erst im Aufbau.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Alltagsdinge wie Löffel, Schlüssel und Buch benennen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "durch Fühlen wahrnehmen und das Gefühlte sagen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "beim Sortieren in der Gruppe abwechseln",
+     "kb": "selbst",
+     "tz": [
+      2,
+      4
+     ]
+    },
+    {
+     "t": "einen Satz mit „aus“ sprechen: Das ist aus Metall",
+     "kb": "sach",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Ein Ding wird nach Form oder Zweck eingeordnet, nicht nach dem Material.",
+     "b": [
+      "hadenfeldt18",
+      "106"
+     ]
+    },
+    {
+     "t": "Alle Plastikdinge sehen gleich aus und fühlen sich gleich an."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Materialproben als Vergleich für unsichere Kinder liegen lassen",
+     "art": "diff"
+    },
+    {
+     "t": "Dinge aus zwei Materialien und die Frage zum Fenster für starke Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Materialwörter mit Probe und Bild an die Tafel hängen",
+     "art": "sprache"
+    },
+    {
+     "t": "Kisten mit Dingen je Gruppe vorher zusammenstellen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann beim Fühlen im Sack mit einem passenden Wort wie hart, weich, glatt oder rau einen Gegenstand beschreiben.",
+   "Der Schüler kann an den Materialwürfeln richtig Gegenstände nach ihrem Material sortieren.",
+   "Der Schüler kann am Beispiel von Löffel, Schlüssel und Dose mit einem eigenen Satz erklären, dass verschiedene Dinge aus demselben Material sein können.",
+   "Der Schüler kann im Klassenzimmer mit einem Partner selbstständig zu jedem Material ein passendes Ding finden."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Woraus ist das?",
+   "s": {
+    "titel": "Woraus ist das?",
+    "groesse": 16,
+    "lin": "1"
+   },
+   "bs": [
+    {
+     "typ": "text",
+     "text": "Kreise jedes Ding in seiner Farbe ein.\nHolz braun · Metall grau · Glas blau\nPapier gelb · Wolle rot",
+     "gr": "gross"
+    },
+    {
+     "typ": "bild",
+     "src": "bilder/deutsch/bwgs/schluessel.webp",
+     "ratio": 1.23,
+     "breite": 36,
+     "bf": 0.499
+    },
+    {
+     "typ": "bild",
+     "src": "bilder/deutsch/bwgs/buch.webp",
+     "ratio": 1.19,
+     "breite": 37,
+     "bf": 0.499
+    },
+    {
+     "typ": "bild",
+     "src": "bilder/deutsch/bwgs/glas.webp",
+     "ratio": 1.67,
+     "breite": 26,
+     "bf": 0.499
+    },
+    {
+     "typ": "bild",
+     "src": "bilder/deutsch/bwgs/schal.webp",
+     "ratio": 0.94,
+     "breite": 47,
+     "bf": 0.499
+    },
+    {
+     "typ": "bild",
+     "src": "bilder/deutsch/bwgs/kiste.webp",
+     "ratio": 1.08,
+     "breite": 41,
+     "bf": 0.499
+    },
+    {
+     "typ": "bild",
+     "src": "bilder/deutsch/bwgs/dose.webp",
+     "ratio": 0.84,
+     "breite": 49,
+     "bf": 0.499
+    },
+    {
+     "typ": "bild",
+     "src": "bilder/deutsch/bwgs/wolle.webp",
+     "ratio": 1.12,
+     "breite": 39,
+     "bf": 0.499
+    },
+    {
+     "typ": "bild",
+     "src": "bilder/deutsch/bwgs/papier.webp",
+     "ratio": 0.64,
+     "breite": 49,
+     "bf": 0.499
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Zeige: Welche Dinge haben die gleiche Farbe?",
+     "z": 0,
+     "loesung": "Schlüssel, Dose: grau. Buch, Papier: gelb. Schal, Wolle: rot. Glas: blau. Kiste: braun."
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Material-Detektive",
+   "s": {
+    "titel": "Material-Detektive",
+    "groesse": 16,
+    "lin": "1"
+   },
+   "bs": [
+    {
+     "typ": "tabelle",
+     "anw": "Suche und male.",
+     "zellen": [
+      [
+       "Material",
+       "Ding",
+       "noch ein Ding ★★"
+      ],
+      [
+       "Holz",
+       "",
+       ""
+      ],
+      [
+       "Metall",
+       "",
+       ""
+      ],
+      [
+       "Glas",
+       "",
+       ""
+      ],
+      [
+       "Papier",
+       "",
+       ""
+      ],
+      [
+       "Plastik",
+       "",
+       ""
+      ]
+     ],
+     "zl": 6,
+     "sp": 3,
+     "kopf": true,
+     "zh": 24,
+     "breiten": "gleich"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Warum ist ein Fenster aus Glas?",
+     "niveau": 3,
+     "z": 1,
+     "loesung": "Man kann durchsehen."
+    }
+   ]
+  }
+ ]
+}

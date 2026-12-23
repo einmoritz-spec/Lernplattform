@@ -1,0 +1,562 @@
+{
+ "thema": "sachunterricht/hilfe-institutionen",
+ "titel": "Hochwasser in Lindenbach: Wer hilft womit?",
+ "kurz": "Als Fachleute für Feuerwehr, Polizei, THW, Rettungsdienst und DLRG planen die Kinder gemeinsam einen Hochwassereinsatz.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "öffentliche Einrichtungen und Institutionen der Gemeinde erkunden und ihre Bedeutung für das gesellschaftliche Zusammenleben verstehen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th26-s-24",
+    "t": "ausgehend von aktuellen Konflikten, Problemen und Gestaltungsaufgaben aus ihrer Lebenswelt öffentliche Einrichtungen und Institutionen der Gemeinde (z.B. Rathaus, Polizei, Feuerwehr, Nichtregierungsorganisationen) erkunden und ihre Bedeutung für gesellschaftliches Zusammenleben verstehen,"
+   }
+  },
+  "kinderziel": "Heute planen wir, wer bei Hochwasser hilft und was jeder tut.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Hilfe der Expertenkarte",
+     "mass": "richtig",
+     "inhalt": "zwei Aufgaben der eigenen Organisation",
+     "op": "nennen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit den fett gedruckten Stichwörtern der Karte",
+     "erw": "mit den Angaben aus dem Sternabschnitt, zum Beispiel wer ehrenamtlich mithilft"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "im Gespräch der Stammgruppe",
+     "mass": "verständlich",
+     "inhalt": "die Aufgaben seiner Organisation",
+     "op": "erklären"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den eigenen Stichwörtern auf dem Einsatzbogen",
+     "erw": "mit einem Beispiel aus Lindenbach, bei dem die Organisation gebraucht wird"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit den Notizen aus der Expertenrunde",
+     "mass": "passend",
+     "inhalt": "den sechs Meldungen aus Lindenbach die zuständige Hilfe",
+     "op": "zuordnen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den ersten vier Meldungen und den Organisationen als Wortspeicher",
+     "erw": "mit allen sechs Meldungen und einer Meldung, die zwei Organisationen braucht"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Beispiel des Hochwassers",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum mehrere Organisationen zusammenarbeiten"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Alle helfen zusammen, weil …“",
+     "erw": "mit einer Begründung, warum die Aufgaben schon vorher festgelegt werden"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Brainstorming"
+    ],
+    "tz": [],
+    "lehrer": "Liest eine erfundene Meldung vor: „Lindenbach, Dienstag: Nach starkem Regen läuft der Bach über. Straßen stehen unter Wasser.“\nZeigt den Dorfplan an der Tafel und fragt: „Wer muss jetzt kommen?“\nSammelt die Ideen und fragt: „Kann einer allein alles schaffen?“\nHält die Forscherfrage fest: Wer hilft womit, wenn in Lindenbach Hochwasser ist?",
+    "kinder": "Hören die Meldung und erzählen, wer helfen könnte, zum Beispiel „Die Feuerwehr pumpt“ oder „Die Polizei sperrt die Straße“.\nVermuten, ob einer allein genügt, und nennen Nummern, die sie kennen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Dorfplan Lindenbach mit Bach, Straße, Bäckerei und Brücke an der Tafel"
+     }
+    ],
+    "kommentar": "Die Meldung schafft ein echtes Problem, für das die Kinder Helfende brauchen. Vorwissen und häufige Verwechslungen, etwa „Die Feuerwehr löscht nur“, werden sichtbar."
+   },
+   {
+    "phase": "Hinführung",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [],
+    "lehrer": "Erklärt das Gruppenpuzzle mit vier Farben: Erst werdet ihr Fachleute für eine Organisation, dann berichtet ihr in eurer Stammgruppe.\nVerteilt die Expertenkarten und zeigt, wo jede Expertengruppe arbeitet.",
+    "kinder": "Merken sich ihre Farbe und wiederholen mit eigenen Worten, was Fachleute tun.\nGehen zu ihrer Expertengruppe.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "vier Farbkarten, Plakat mit dem Ablauf"
+     },
+     {
+      "typ": "werkz",
+      "ref": "gruppen",
+      "name": "Gruppen"
+     }
+    ],
+    "kommentar": "Ein klarer Ablauf vorab verhindert Rückfragen während der Arbeit. Jedes Kind weiß, dass seine Auskunft gleich gebraucht wird."
+   },
+   {
+    "phase": "Erarbeitung: Expertenrunde",
+    "min": 18,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Gruppenpuzzle",
+     "Textarbeit"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Gibt jeder Gruppe nur ihre Karte: Feuerwehr, Polizei, THW oder Rettungsdienst und DLRG.\nHilft beim Lesen und fragt: „Welche zwei Aufgaben sind am wichtigsten? Was würdest du in Lindenbach tun?“\nBittet jedes Kind, die Stichwörter auf den eigenen Bogen zu schreiben.",
+    "kinder": "Lesen ihre Karte, markieren Aufgaben und einigen sich auf die wichtigsten.\nTragen zwei Aufgaben in die Zeile ihrer Organisation ein.\nÜben, ihre Aufgaben in zwei Sätzen zu erklären.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Jede Gruppe muss nur wenig Text sicher verstehen. Das Üben des Erklärens gibt auch leisen Kindern Sicherheit für die Stammgruppe. Schnelle Gruppen lesen den Sternabschnitt.",
+    "auftrag": [
+     "18 Minuten",
+     "Lest eure Karte, markiert die Aufgaben und übt das Erklären.",
+     "In der Expertengruppe",
+     "Karte mit fett gedruckten Stichwörtern, Lehrkraft hilft beim Lesen",
+     "Fertig, wenn jedes Kind zwei Aufgaben auf dem Bogen hat und sie erklären kann.",
+     "Sagt die Aufgaben einander ohne Karte.",
+     "Expertenkarte und Einsatzbogen"
+    ]
+   },
+   {
+    "phase": "Bewegungspause",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [],
+    "lehrer": "Ruft Helfende auf, die die Kinder pantomimisch darstellen: „Die Feuerwehr pumpt“, „Die Polizei sperrt die Straße“, „Die DLRG zieht ein Boot“.",
+    "kinder": "Spielen die Bewegungen mit und wechseln dann in ihre Stammgruppe.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Rufkarten mit den Einsätzen"
+     }
+    ],
+    "kommentar": "Die Bewegung lockert und bereitet den Wechsel der Gruppen vor. Die Pantomime bleibt inhaltlich beim Thema."
+   },
+   {
+    "phase": "Erarbeitung: Einsatzplan",
+    "min": 27,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Gruppenpuzzle",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Stellt die Stammgruppen zusammen und bittet: „Berichtet der Reihe nach. Die anderen schreiben in ihre Tabelle mit.“\nGibt nach 8 Minuten das Signal für den Einsatzplan: „Sechs Meldungen. Wer kommt, was tut er?“\nFragt Gruppen: „Gibt es eine Meldung, bei der zwei helfen müssen?“",
+    "kinder": "Berichten über ihre Organisation und ergänzen die Tabelle.\nLesen die Meldungen, streiten über Zuständigkeiten, begründen mit ihren Notizen und schreiben Helfer und Tätigkeit auf.\nBearbeiten danach die Sternaufgaben.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Hier wird das Wissen gebraucht: Ohne die Auskünfte aller ist der Plan nicht lösbar. Strittige Meldungen führen zur Einsicht, dass die Aufgaben sich ergänzen.",
+    "auftrag": [
+     "25 Minuten",
+     "Berichtet reihum und füllt dann den Einsatzplan aus.",
+     "In der Stammgruppe, jedes Kind ist eine Fachfrau oder ein Fachmann",
+     "Eigene Notizen, Wortspeicher mit den Organisationen",
+     "Fertig, wenn alle Meldungen einen Helfer und eine Tätigkeit haben.",
+     "Vergleicht mit der Lösung am Lehrertisch.",
+     "Einsatzbogen „Hochwasser in Lindenbach“"
+    ]
+   },
+   {
+    "phase": "Sicherung",
+    "min": 17,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Spielt den Einsatzstab: Liest jede Meldung vor und bittet eine Gruppe, den passenden Helfer zum Dorfplan zu setzen.\nFragt bei Meldung 3: „Warum hilft hier nicht nur eine Stelle?“\nErzählt, dass Helfende regelmäßig gemeinsam üben und vorher festlegen, wer was macht, und fragt: „Warum ist das klug?“\nEntwickelt ein Schaubild „Lindenbach hilft zusammen“ und erklärt: Wer in Gefahr ist, ruft die 112 oder die 110.",
+    "kinder": "Setzen Spielfiguren mit Namen auf den Dorfplan und erklären ihre Wahl.\nErgänzen einander und berichtigen Fehler.\nBegründen, warum das Aufteilen der Aufgaben schneller hilft und Verwechslungen vermeidet.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Dorfplan mit Spielfiguren, Namensschilder der Organisationen"
+     },
+     {
+      "typ": "frei",
+      "name": "Schaubild „Lindenbach hilft zusammen“"
+     }
+    ],
+    "kommentar": "Der Dorfplan bindet die Ergebnisse aller Gruppen zu einem Bild zusammen. So wird aus vier einzelnen Steckbriefen das Zusammenwirken, um das es geht."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Liest die Meldung vom Anfang noch einmal vor und fragt: „Kann einer alles allein schaffen?“\nLässt den Satz beenden: „Alle helfen zusammen, weil …“\nFragt: „Was konntest du deiner Stammgruppe gut erklären?“ und gibt einen Ausblick: Wie man einen Notruf absetzt, üben wir noch.",
+    "kinder": "Antworten mit einem Satz mit „weil“ und schätzen mit dem Daumen ein, wie gut das Erklären gelungen ist.\nNennen, welche Organisation sie überrascht hat.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Meldung aus Lindenbach, Dorfplan"
+     }
+    ],
+    "kommentar": "Die Ausgangsfrage macht den Lernzuwachs hörbar. Die Rückmeldung zum Erklären wertet die Verantwortung im Gruppenpuzzle auf."
+   }
+  ],
+  "material": "Arbeitsblatt „Expertenkarten“ in vier Stapeln, an den Scherenlinien zerschneiden\nArbeitsblatt „Einsatzbogen“ je Kind, Lösung für den Lehrertisch\nDorfplan von Lindenbach an der Tafel, Spielfiguren mit Namensschildern, vier Farbkarten, Rufkarten für die Bewegungspause, Satzanfang „Alle helfen zusammen, weil …“, Timer",
+  "notizen": "Didaktischer Schwerpunkt\n– Im Mittelpunkt steht das Zusammenwirken: Jede Stelle hat eigene Aufgaben, und zusammen helfen sie schneller. Der Notruf selbst ist Thema der Ersten Hilfe und wird hier nur erwähnt.\n– Lindenbach ist erfunden. Bei Kindern, die selbst Hochwasser erlebt haben, behutsam bleiben, niemanden zum Erzählen drängen und bei Belastung eine ruhige Aufgabe anbieten.\n– Lösung Einsatzplan: 1 Feuerwehr pumpt den Keller aus. 2 Feuerwehr holt die Katze. 3 DLRG rettet aus dem Wasser, der Rettungsdienst versorgt den Mann danach. 4 Rettungsdienst versorgt die Frau. 5 Polizei sorgt dafür, dass niemand in Gefahr fährt. 6 THW sorgt für sauberes Trinkwasser.\n\nDifferenzierung\n– Basis: Karte mit fetten Stichwörtern, vier Meldungen, Organisationen als Wortspeicher, Satzanfang „Alle helfen zusammen, weil …“.\n– Erweitert: Sternabschnitt der Karte, alle sechs Meldungen, Sternaufgaben zum Zusammenwirken und zum Vorausplanen.\n– Sprache: Die Wörter Einsatz, Organisation, ehrenamtlich und Katastrophe werden mit Bild erklärt.\n\nWenn die Zeit knapp wird\n– Die Sternaufgaben entfallen, und in der Sicherung wird nur Meldung 3 und 6 besprochen.",
+  "sachanalyse": "Zusammenwirken im Unglück\n– Bei Katastrophen wie Hochwasser helfen unter anderem Feuerwehr, THW, DRK und DLRG, sie üben regelmäßig gemeinsam und legen vorher die Aufgaben fest [[hlkat]]\n– Zu den großen Hilfsorganisationen gehören DRK, Johanniter, Malteser, Arbeiter-Samariter-Bund und DLRG [[bmihi]]\nAufgaben der Helfenden\n– Die Feuerwehr ist unter der 112 erreichbar und hilft bei Bränden, Unfällen und Überschwemmungen [[bpbfw]]\n– Sie pumpt nach Starkregen Keller aus und birgt auch Tiere [[mffw]]\n– Die Polizei sorgt für öffentliche Sicherheit und Ordnung, wehrt Gefahren ab, schützt Menschen und verfolgt Straftaten [[hlpol]]\n– Der Rettungsdienst versorgt Verletzte und Kranke [[drkrd]] [[dguveh 8]]\n– Das Technische Hilfswerk leistet technische Hilfe bei Katastrophen und sorgt zum Beispiel für sauberes Trinkwasser [[mfthw]]\n– Die DLRG ist auf das Wasser spezialisiert und leistet Wasserrettungsdienst [[dlrglb]]\nEhrenamt und Gemeinde\n– Freiwillige Feuerwehrleute haben andere Berufe und arbeiten meist ehrenamtlich, also ohne Lohn [[mffw]]\n– Die Gemeinde stellt unter anderem eine Feuerwehr und bezahlt ihre Aufgaben vor allem mit Steuern [[hlgem]]\n– Die 112 ruft Feuerwehr und Rettungsdienst, die 110 die Polizei [[johnot]]",
+  "lernvoraussetzungen": "Viele Kinder kennen Feuerwehr, Polizei und Rettungswagen aus dem Alltag oder dem Fernsehen. Die Feuerwehr wird oft nur mit Löschen verbunden. Kurze Sachtexte mit Hilfe lesen und in Gruppen arbeiten ist bekannt, das Gruppenpuzzle braucht eine klare Erklärung.",
+  "lv": {
+   "vw": [
+    {
+     "t": "kurze Sachtexte lesen und Wichtiges markieren",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "die Notrufnummern 112 und 110 grob zuordnen",
+     "kb": "sach",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "anderen Kindern etwas erklären und zuhören",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "in Gruppen Aufgaben absprechen",
+     "kb": "selbst",
+     "tz": [
+      2,
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Die Feuerwehr ist nur für Feuer da.",
+     "b": [
+      "bpbfw"
+     ]
+    },
+    {
+     "t": "Die 112 und die 110 werden verwechselt.",
+     "b": [
+      "johnot"
+     ]
+    },
+    {
+     "t": "Bei der Feuerwehr zu sein ist immer ein Beruf.",
+     "b": [
+      "dfvst"
+     ]
+    }
+   ],
+   "kons": [
+    {
+     "t": "Expertenkarten mit fetten Stichwörtern und Sternabschnitt",
+     "art": "diff"
+    },
+    {
+     "t": "Vier Basismeldungen, zwei Zusatzmeldungen und Sternaufgaben",
+     "art": "diff"
+    },
+    {
+     "t": "Fachwörter mit Bild und Satzanfang an der Tafel",
+     "art": "sprache"
+    },
+    {
+     "t": "Gruppenpuzzle mit Farben und Ablaufplakat einführen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann mit Hilfe der Expertenkarte richtig zwei Aufgaben der eigenen Organisation nennen.",
+   "Der Schüler kann im Gespräch der Stammgruppe verständlich die Aufgaben seiner Organisation erklären.",
+   "Der Schüler kann mit den Notizen aus der Expertenrunde passend den sechs Meldungen aus Lindenbach die zuständige Hilfe zuordnen.",
+   "Der Schüler kann am Beispiel des Hochwassers mit eigenen Worten begründen, warum mehrere Organisationen zusammenarbeiten."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Expertenkarten: Wer hilft in Lindenbach?",
+   "s": {
+    "titel": "Expertenkarten",
+    "groesse": 13
+   },
+   "bs": [
+    {
+     "typ": "kasten",
+     "titel": "Feuerwehr",
+     "stil": "info",
+     "text": "Du rufst sie mit der **112**. Sie hilft bei **Bränden, Unfällen und Überschwemmungen**.\nSie **pumpt** nach starkem Regen **Keller aus** und **holt auch Tiere** aus Gefahr.\n★ Ihre Aufgaben heißen Retten, Löschen, Bergen, Schützen. In der freiwilligen Feuerwehr helfen Menschen mit anderen Berufen, meist ohne Lohn."
+    },
+    {
+     "typ": "linie",
+     "art": "schere"
+    },
+    {
+     "typ": "kasten",
+     "titel": "Polizei",
+     "stil": "info",
+     "text": "Du rufst sie mit der **110**. Sie sorgt für **Sicherheit und Ordnung**.\nSie **wehrt Gefahren ab**, **schützt Menschen** und **verfolgt Straftaten**.\n★ Am häufigsten triffst du die Schutz- und Verkehrspolizei. Auf dem Wasser ist die Wasserschutzpolizei zuständig."
+    },
+    {
+     "typ": "linie",
+     "art": "schere"
+    },
+    {
+     "typ": "kasten",
+     "titel": "Technisches Hilfswerk (THW)",
+     "stil": "info",
+     "text": "Das THW hilft **mit Technik** bei **Katastrophen**.\nEs kann zum Beispiel für **sauberes Trinkwasser** sorgen.\n★ Fast alle Helfenden machen ehrenamtlich mit, also ohne Lohn. In die THW-Jugend kann man ab 10 Jahren."
+    },
+    {
+     "typ": "linie",
+     "art": "schere"
+    },
+    {
+     "typ": "kasten",
+     "titel": "Rettungsdienst und DLRG",
+     "stil": "info",
+     "text": "Der **Rettungsdienst** kommt mit der **112**. Er **versorgt Verletzte und Kranke** und bringt sie ins Krankenhaus.\nDie **DLRG** kennt sich **mit Wasser** aus. Sie **rettet Menschen aus dem Wasser**.\n★ Die DLRG bringt Menschen auch das Schwimmen bei. Das DRK ist eine Hilfsorganisation und fährt auch Rettungsdienst."
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Einsatzbogen Lindenbach",
+   "s": {
+    "titel": "Hochwasser in Lindenbach",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "typ": "ueberschrift",
+     "text": "Unsere Fachleute",
+     "stufe": "3"
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Organisation",
+       "Aufgabe 1",
+       "Aufgabe 2"
+      ],
+      [
+       "Feuerwehr",
+       "",
+       ""
+      ],
+      [
+       "Polizei",
+       "",
+       ""
+      ],
+      [
+       "THW",
+       "",
+       ""
+      ],
+      [
+       "Rettungsdienst und DLRG",
+       "",
+       ""
+      ]
+     ],
+     "zl": 5,
+     "sp": 3,
+     "kopf": true,
+     "zh": 32,
+     "breiten": "gleich"
+    },
+    {
+     "typ": "umbruch"
+    },
+    {
+     "typ": "ueberschrift",
+     "text": "Der Einsatzplan",
+     "stufe": "3"
+    },
+    {
+     "typ": "kasten",
+     "titel": "Diese Helfenden gibt es",
+     "stil": "tipp",
+     "text": "Feuerwehr · Polizei · THW · Rettungsdienst · DLRG"
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Meldung",
+       "Wer hilft?",
+       "Was tun sie?"
+      ],
+      [
+       "1 Im Keller der Bäckerei steht Wasser.",
+       "",
+       ""
+      ],
+      [
+       "2 Eine Katze sitzt auf einem Schuppen, ringsum ist Wasser.",
+       "",
+       ""
+      ],
+      [
+       "3 Ein Mann ist in den reißenden Bach gefallen.",
+       "",
+       ""
+      ],
+      [
+       "4 Eine Frau ist auf der nassen Treppe gestürzt, ihr Bein tut sehr weh.",
+       "",
+       ""
+      ],
+      [
+       "★ 5 Die Brücke ist gesperrt, aber Autos wollen trotzdem fahren.",
+       "",
+       ""
+      ],
+      [
+       "★ 6 Das Wasser aus dem Hahn ist nicht mehr sauber.",
+       "",
+       ""
+      ]
+     ],
+     "zl": 7,
+     "sp": 3,
+     "kopf": true,
+     "zh": 15,
+     "breiten": "gleich"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Welche Meldung braucht zwei Helfende? Begründe.",
+     "niveau": 2,
+     "z": 2,
+     "loesung": "Meldung 3: Die DLRG holt den Mann aus dem Wasser, der Rettungsdienst versorgt ihn."
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Warum legen Helfende schon vor einem Unglück fest, wer was macht?",
+     "niveau": 3,
+     "z": 2,
+     "loesung": "So weiß im Notfall jeder sofort, was er tun muss, und es geht schneller."
+    }
+   ]
+  }
+ ]
+}

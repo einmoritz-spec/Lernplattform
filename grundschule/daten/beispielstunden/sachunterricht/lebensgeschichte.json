@@ -1,0 +1,487 @@
+{
+ "thema": "sachunterricht/lebensgeschichte",
+ "titel": "Meine Lebenskette: Wie bin ich geworden, wie ich bin?",
+ "kurz": "Die Kinder ordnen Ereignisse ihres Lebens auf einer Lebenskette und fragen: Erinnere ich mich selbst oder wurde es mir erzählt?",
+ "klasse": "1",
+ "dauer": 90,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Die eigene Lebensgeschichte als Teil der Familiengeschichte erkunden und Gemeinsamkeiten und Unterschiede zwischen früher und heute darstellen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "selbst"
+   ],
+   "quelle": {
+    "id": "th26-s-13",
+    "t": "die eigene Familiengeschichte erkunden und Gemeinsamkeiten und Unterschiede zwischen Vergangenheit und Gegenwart darstellen"
+   }
+  },
+  "kinderziel": "Heute knüpfen wir eine Lebenskette und zeigen, was wann in unserem Leben war.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Hilfe der Jahreskarten",
+     "mass": "in der richtigen Reihenfolge",
+     "inhalt": "wichtige Ereignisse aus dem eigenen Leben",
+     "op": "ordnen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den drei Stationen Baby, Kindergarten und Schule",
+     "erw": "mit allen Jahren und eigenen kurzen Wörtern auf der Zeitleiste"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an der geknüpften Lebenskette",
+     "mass": "mit den Wörtern früher und heute",
+     "inhalt": "Unterschiede zu sich als Baby",
+     "op": "benennen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit einem Bild als Beleg und einem Satzanfang",
+     "erw": "mit dem, was gleich geblieben ist"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "bei jeder Karte",
+     "mass": "ehrlich",
+     "inhalt": "zwischen eigener Erinnerung und Erzählung",
+     "op": "unterscheiden"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit den zwei Farbklammern „erinnert“ und „erzählt“",
+     "erw": "mit der Angabe, ob ein Foto oder Gegenstand es zeigt, und der Frage, wen man noch fragen kann"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Galeriegang",
+     "mass": "rücksichtsvoll",
+     "inhalt": "die Ketten von zwei anderen Kindern",
+     "op": "vergleichen"
+    },
+    "th": [
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit der Frage „Was ist bei uns beiden gleich?“",
+     "erw": "mit einer Frage an das andere Kind und einer eigenen Antwort"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Erzählkreis"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Legt einen kleinen Babyschuh und ein eigenes Kinderfoto in die Mitte und wartet.\nFragt: „Wem könnte das einmal gehört haben?“\nFragt weiter: „Was konntest du als Baby noch nicht, was du heute kannst?“\nSchreibt die Forscherfrage mit zwei Bildern an: Wie bin ich geworden, wie ich bin?",
+    "kinder": "Vermuten, wem der Schuh gehörte, und stellen fest, dass ein Erwachsener einmal klein war.\nNennen Veränderungen: „Ich konnte nicht laufen“, „Ich hatte keine Zähne“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Babyschuh oder Babykleidung"
+     },
+     {
+      "typ": "frei",
+      "name": "eigenes Kinderfoto der Lehrperson"
+     }
+    ],
+    "kommentar": "Ein Gegenstand macht frühere Zeit anfassbar. Schulanfänger finden über eigene Erinnerungen einen Zugang zur Vergangenheit [[taenzer14 114]]."
+   },
+   {
+    "phase": "Hinführung",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Spannt eine Schnur mit gleichmäßig geknoteten Stellen und hängt die Jahreskarten eines erfundenen Kindes an.\nErklärt: „Jeder Knoten ist ein Geburtstag. Zwischen zwei Knoten ist immer gleich viel Platz.“\nHängt am Ende ein leeres Stück Schnur an und fragt: „Was kommt da noch?“\nZeigt zwei Klammern: „Die blaue heißt: Daran erinnere ich mich selbst. Die gelbe: Jemand hat es mir erzählt.“",
+    "kinder": "Ordnen mit, wohin „laufen gelernt“ und „in die Schule gekommen“ gehören.\nÜberlegen: „Das leere Stück ist die Zukunft.“\nWählen bei Beispielen die richtige Klammer: „Die Geburt kenne ich nur aus Erzählungen.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Schnur mit Knoten im gleichen Abstand"
+     },
+     {
+      "typ": "frei",
+      "name": "Jahreskarten eines erfundenen Kindes"
+     },
+     {
+      "typ": "frei",
+      "name": "blaue und gelbe Wäscheklammern"
+     }
+    ],
+    "kommentar": "Kinder stellen sich Räumliches leichter vor als Zeitliches, darum wird Zeit als Strecke gezeigt [[taenzer14 124]]. Die zwei Klammern machen den Unterschied zwischen Erinnerung und Erzählung sichtbar."
+   },
+   {
+    "phase": "Erarbeitung",
+    "min": 30,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerinterview"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Teilt die Jahreskarten und mitgebrachte Fotos aus. Wer keines hat, malt.\nGeht herum und fragt: „Woher weißt du das? Erinnerst du dich oder hat jemand es erzählt?“\nBietet die Zeitleiste für Kinder an, die schon schreiben.",
+    "kinder": "Schneiden die Karten aus, malen oder kleben für jedes Jahr ein Ereignis, soweit sie eines wissen.\nBefragen ein Partnerkind: „Wann hast du laufen gelernt?“\nStecken an jede Karte eine blaue oder gelbe Klammer.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     },
+     {
+      "typ": "frei",
+      "name": "mitgebrachte Fotos, Scheren, Stifte, Klammern"
+     }
+    ],
+    "kommentar": "Jedes Kind arbeitet in seinem Tempo. Leere Karten sind erlaubt: Kinder wissen nicht von jedem Jahr etwas, und das Bild der Vergangenheit bleibt lückenhaft [[taenzer14 124]].",
+    "auftrag": [
+     "30 Minuten",
+     "Male für jedes Jahr, was du weißt, und gib jeder Karte eine Klammer.",
+     "Allein, dann mit dem Partnerkind fragen",
+     "Beispielkette an der Wand, Satzstreifen, Bildkarten Baby, Kindergarten, Schule",
+     "Fertig, wenn mindestens drei Karten mit Klammer bereitliegen.",
+     "Zeige deinem Partnerkind die Karten und prüft die Reihenfolge von 0 bis heute.",
+     "Jahreskarten und für Schnelle die Zeitleiste"
+    ]
+   },
+   {
+    "phase": "Bewegungspause",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Ruft an: „Zeigt, wie ihr mit einem Jahr gelaufen seid! Wie ihr heute hüpfen könnt!“",
+    "kinder": "Bewegen sich wie ein Baby und dann wie heute.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "freie Fläche"
+     }
+    ],
+    "kommentar": "Die Pantomime zeigt am eigenen Körper, wie sich die Kinder verändert haben, und bringt Bewegung nach der Schneidearbeit."
+   },
+   {
+    "phase": "Präsentation",
+    "min": 15,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Galeriegang"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Lässt die Kinder ihre Karten an die eigene Schnur klammern, in gleichem Abstand, mit einem leeren Ende.\nErklärt die Gesprächsregel: „Wir hören zu und fragen freundlich. Niemand muss alles erzählen.“\nBegleitet die Paare.",
+    "kinder": "Knüpfen ihre Kette und hängen sie auf.\nBetrachten zwei Ketten und sagen: „Früher konnte ich … Heute kann ich …“ und „Bei uns beiden …“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Kind eine Schnur mit Knoten und Klammern"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Die Kette zeigt Reihenfolge und Abstände ohne Jahreszahlen [[taenzer14 125]]. Beim Vergleich wird sichtbar, dass Lebensgeschichten ähnlich und doch verschieden sind."
+   },
+   {
+    "phase": "Sicherung",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Hängt eine Klassenkette auf und fragt: „Was passiert bei vielen mit ungefähr 1 Jahr, was mit ungefähr 6 Jahren?“\nFragt: „Was kommt jedes Jahr wieder und was gibt es nur einmal?“ Sammelt mit zwei Bildern: Geburtstag kommt wieder, der erste Schultag nur einmal.",
+    "kinder": "Ordnen Beispiele an der Klassenkette ein: „Laufen kommt vor der Schule.“\nSortieren mündlich: Geburtstag und Jahreszeiten kehren wieder, die Geburt und der erste Zahn geschehen einmal.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Klassenkette mit Bildkarten Baby, Geburtstag, Kindergarten, Schule"
+     }
+    ],
+    "kommentar": "Die Kette der Klasse sichert die Reihenfolge für alle. Die Unterscheidung von wiederkehrend und einmalig [[taenzer14 109, 122]] bereitet das Verständnis von Zeit als Richtung vor."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Fragt: „Was ist heute anders an dir als früher, und was ist gleich geblieben?“\nZeigt auf eine gelbe Klammer: „Wie könntest du prüfen, ob es stimmt?“\nSchließt mit dem leeren Ende: „Was wünschst du dir für später?“",
+    "kinder": "Nennen Veränderungen und etwas, das gleich geblieben ist, zum Beispiel den Namen oder die Lieblingsdecke.\nSchlagen vor, jemanden zu fragen oder ein Foto zu suchen, und nennen einen Wunsch.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "eine Kette aus der Klasse, freiwillig"
+     }
+    ],
+    "kommentar": "Die Frage „Was verändert sich und was bleibt gleich?“ [[taenzer14 107]] rückt die eigene Person in den Blick. Erinnerungen können täuschen, Quellen helfen beim Prüfen."
+   }
+  ],
+  "material": "Babyschuh oder Babykleidung, eigenes Kinderfoto der Lehrperson\nSchnur mit Knoten im gleichen Abstand: eine für die Klasse, eine für jedes Kind\nBlaue und gelbe Wäscheklammern, Scheren, Stifte, Kleber, Bildkarten Baby, Kindergarten, Schule, Satzstreifen, Beispielkette an der Wand\nBlatt „Meine Jahreskarten“ für jedes Kind, Blatt „Meine Zeitleiste“ für schnelle Kinder\nFotos nur freiwillig und als Kopie, Originale bleiben zu Hause",
+  "notizen": "Didaktischer Schwerpunkt\n– Kern sind Reihenfolge und gleicher Abstand der Jahre sowie die Frage: Woher weiß ich das?\n– Rücksicht auf Adoption, Pflegefamilie und Flucht: Kein Kind muss Fotos mitbringen oder etwas erzählen; Ereignisse dürfen auch erst ab Kindergarten beginnen. Wer nicht weiß, wie alt es war, legt die Karte dazwischen.\n\nDifferenzierung\n– Basis: drei Stationen Baby, Kindergarten, Schule mit Bildkarten, Malen statt Schreiben, Satzanfänge.\n– Erweitert: alle Jahre, Zeitleiste mit eigenen Wörtern, Quellen Foto oder Gegenstand benennen.\n– Sprache: Wörter früher, heute, später mit Bild an der Tafel.\n– Eltern vorher über das Thema informieren.\n\nWenn die Zeit knapp wird\n– Die Zeitleiste entfällt, der Galeriegang wird zum Gespräch mit einem Partnerkind.",
+  "sachanalyse": "Die eigene Lebensgeschichte\n– Jeder Mensch hat eine eigene Lebensgeschichte mit Geburt, Kindergarten, Schule, Familie, Freunden und Erlebnissen [[taenzer14 110, 125]]\n– Wer sich damit beschäftigt, lernt sich kennen und merkt, dass Zeit nur in eine Richtung läuft [[taenzer14 110]]\n– Alle Lebewesen wachsen und verändern sich [[taenzer14 109]]\n– Kinder sehen das an Größe, Gewicht, Haaren und Zähnen und daran, was sie als Baby noch nicht konnten [[taenzer14 108, 120–121]]\n– Trotz Veränderungen bleiben wir dieselbe Person: Was verändert sich und was bleibt gleich? [[taenzer14 107]]\nZeit darstellen\n– Ein Zeitstrahl ordnet Ereignisse von der Vergangenheit zur Zukunft, jedes Jahr hat gleich viel Platz, der eigene beginnt mit dem Geburtsjahr [[taenzer14 130]]\n– Die Lebenskette ist eine Schnur mit einer Karte je Lebensjahr, Bildern dazwischen und ohne Jahreszahlen, ein Stück bleibt leer für die Zukunft [[taenzer14 125]]\n– Zeit als Strecke zu zeigen hilft, weil Kinder sich Räumliches früher vorstellen als Zeitliches [[taenzer14 124]]\nQuellen und Vorwissen\n– Fotos, Erzählungen, Urkunden, Zeichnungen und Gegenstände sind Quellen, also Zeugnisse der Vergangenheit [[lpslsa26 20]]\n– Was früher war, lässt sich nur aus Spuren erschließen, das Bild bleibt lückenhaft [[taenzer14 124]]\n– Schon Schulanfänger finden über eigene Erinnerungen einen Zugang; entscheidend ist, was ein Kind weiß und erlebt hat [[taenzer14 114]]\n– Ein Gefühl für große zeitliche Abstände entwickelt sich bis zur 4. Klasse kaum, Vergangenes ist oft einfach „früher“ [[kuebler18 242]]",
+  "lernvoraussetzungen": "Die Kinder kennen ihr Alter und wissen, dass Menschen einmal Babys waren. Sie können schneiden, malen und kurz erzählen. Die Wörter früher und heute verwenden sie im Alltag, oft noch ungenau.",
+  "lv": {
+   "vw": [
+    {
+     "t": "mit der Schere an einer Linie schneiden",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "von einem eigenen Erlebnis erzählen",
+     "kb": "selbst",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "Zahlen von 0 bis 7 in der Reihenfolge ordnen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "beim Erzählen anderer zuhören",
+     "kb": "selbst",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Vergangenes ist einfach „früher“, ohne Unterschied zwischen lange her und kurz her.",
+     "b": [
+      "kuebler18",
+      "242"
+     ]
+    },
+    {
+     "t": "Was man von sich erzählt bekommen hat, hält man für eine eigene Erinnerung."
+    },
+    {
+     "t": "Ereignisse werden auf der Kette ohne gleiche Abstände angeordnet."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Basis mit drei Stationen und Bildkarten, Erweitert mit allen Jahren und Zeitleiste",
+     "art": "diff"
+    },
+    {
+     "t": "Satzanfänge „Früher konnte ich …“ und „Heute kann ich …“ anbieten",
+     "art": "diff"
+    },
+    {
+     "t": "Fotos und Familiengeschichten sind freiwillig, Malen ist gleichwertig",
+     "art": "methode"
+    },
+    {
+     "t": "Schnüre mit Knoten vorbereiten und Eltern informieren",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann mit Hilfe der Jahreskarten in der richtigen Reihenfolge wichtige Ereignisse aus dem eigenen Leben ordnen.",
+   "Der Schüler kann an der geknüpften Lebenskette mit den Wörtern früher und heute Unterschiede zu sich als Baby benennen.",
+   "Der Schüler kann bei jeder Karte ehrlich zwischen eigener Erinnerung und Erzählung unterscheiden.",
+   "Der Schüler kann beim Galeriegang rücksichtsvoll die Ketten von zwei anderen Kindern vergleichen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Meine Jahreskarten",
+   "s": {
+    "titel": "Meine Jahreskarten",
+    "groesse": 16
+   },
+   "bs": [
+    {
+     "typ": "aufgabe",
+     "anw": "Schneide aus. Male in jede Karte, was du weißt.",
+     "z": 0
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "**0** Ich werde geboren.",
+       "**1** Ich bin 1."
+      ],
+      [
+       "**2** Ich bin 2.",
+       "**3** Ich bin 3."
+      ],
+      [
+       "**4** Ich bin 4.",
+       "**5** Ich bin 5."
+      ],
+      [
+       "**6** Ich bin 6.",
+       "**7** Ich bin 7."
+      ]
+     ],
+     "zl": 4,
+     "sp": 2,
+     "kopf": false,
+     "zh": 52,
+     "senk": "oben",
+     "align": "mitte"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Meine Zeitleiste",
+   "s": {
+    "titel": "Meine Zeitleiste",
+    "groesse": 15,
+    "format": "quer"
+   },
+   "bs": [
+    {
+     "typ": "aufgabe",
+     "anw": "Deine Zeitleiste geht von links nach rechts. Schreibe zu jedem Alter ein Wort, das du weißt.",
+     "z": 0
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "0",
+       "1",
+       "2",
+       "3",
+       "4",
+       "5",
+       "6",
+       "7"
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 2,
+     "sp": 8,
+     "kopf": true,
+     "zh": 40,
+     "align": "mitte",
+     "linien": "alle"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Frag zu Hause: Was war dein erstes Wort? Schreibe oder male es.",
+     "niveau": 3,
+     "z": 1,
+     "loesung": "Jedes Kind hat eine eigene Antwort."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,463 @@
+{
+ "thema": "sachunterricht/medien-nutzung",
+ "titel": "Linas Nachmittag: Wann ist der Bildschirm aus?",
+ "kurz": "Die Kinder rechnen nach, wie lange Lina am Bildschirm ist, und planen ihren Nachmittag mit drei einfachen Regeln neu.",
+ "klasse": "2",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Bildschirmzeit und Zeit ohne Bildschirm in Einklang bringen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "selbst"
+   ],
+   "quelle": {
+    "id": "th26-s-16",
+    "t": "reflektieren, wie sie reale und virtuelle Erfahrungen in Einklang bringen (z. B. Balance zwischen Bildschirmzeit und Bewegung)"
+   }
+  },
+  "kinderziel": "Heute planen wir einen Nachmittag, an dem der Bildschirm auch Pause hat.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Pantomime-Spiel",
+     "mass": "richtig",
+     "inhalt": "Medien mit und ohne Bildschirm",
+     "op": "sortieren"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit Bildkarten zu Fernseher, Tablet, Buch und Radio",
+     "erw": "mit eigenen Beispielen und der Frage, wofür man das Medium nutzt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Hilfe von Linas Nachmittagsplan",
+     "mass": "richtig",
+     "inhalt": "die Minuten vor dem Bildschirm",
+     "op": "zusammenrechnen"
+    },
+    "th": [
+     "methode",
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit einem Strich für je 30 Minuten und Zusammenzählen der Striche",
+     "erw": "mit der Zusatzfrage, ob ein Film von 90 Minuten in den Plan passt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "anhand von drei Regeln",
+     "mass": "mit eigenen Ideen",
+     "inhalt": "einen Nachmittag für Lina mit Bildschirm-Pausen",
+     "op": "planen"
+    },
+    "th": [
+     "selbst",
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit den Ideen im Kasten und den Regeln mit Bildsymbolen an der Tafel",
+     "erw": "mit einer Begründung, welche Regel an welcher Stelle gilt"
+    },
+    "quelle": {
+     "id": "th26-s-16",
+     "t": "reflektieren, wie sie reale und virtuelle Erfahrungen in Einklang bringen (z. B. Balance zwischen Bildschirmzeit und Bewegung)"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Lernspiel",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Spielt selbst eine kurze Pantomime: liest in einem unsichtbaren Buch. Fragt: „Was mache ich?“\nLässt einzelne Kinder Medien vorspielen und die anderen raten, auch mit den Bildkarten als Hilfe.\nLegt zwei Reifen: „mit Bildschirm“ und „ohne Bildschirm“ und fragt: „Wohin gehört dieses Medium?“",
+    "kinder": "Spielen pantomimisch Medien vor, zum Beispiel Telefonieren, Radio hören oder Fernsehen, und raten.\nLegen die Bildkarten in die beiden Reifen und sagen, wofür man das Medium nutzt, etwa „zum Lachen“ oder „um etwas zu erfahren“.",
+    "medien": [
+     {
+      "typ": "thema",
+      "ref": "sachunterricht/medien-nutzung?abschnitt=spiele",
+      "name": "Spiel „Pantomime Medien“"
+     },
+     {
+      "typ": "frei",
+      "name": "Bildkarten und zwei Reifen"
+     }
+    ],
+    "kommentar": "Die Pantomime aktiviert das Vorwissen mit Bewegung und zeigt, dass zu Medien mehr gehört als Handy und Fernseher. Das Sortieren führt zum Bildschirm, ohne zu bewerten."
+   },
+   {
+    "phase": "Erarbeitung",
+    "min": 15,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Stellt Lina vor, ein erfundenes Kind, und liest ihren Nachmittag laut vor.\nZeigt am ersten Eintrag: „Beim Mittagessen läuft das Tablet. Das sind 30 Minuten.“\nLiest die drei Regeln vor und fragt am Ende: „Wo hält Lina eine Regel nicht ein?“",
+    "kinder": "Markieren alle Zeiten mit Bildschirm und schreiben die Minuten auf, dann rechnen sie zusammen: 150 Minuten.\nVergleichen mit dem Nachbarkind.\nFinden Stellen, an denen eine Regel nicht passt: beim Essen, lange am Tag, kurz vor dem Schlafen.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Am erfundenen Kind können alle offen sprechen, niemand muss die eigene Familie offenlegen. Die Rechnung macht sichtbar, wie sich kurze Zeiten zu viel Zeit summieren.",
+    "auftrag": [
+     "12 Minuten",
+     "Schreibt die Minuten vor dem Bildschirm auf und rechnet sie zusammen.",
+     "Erst allein, dann mit dem Nachbarkind",
+     "Regelkasten auf dem Blatt, Uhr an der Tafel",
+     "Fertig, wenn die Summe und eine Regelstelle auf dem Blatt stehen.",
+     "Vergleicht die Summe mit dem Nachbarkind.",
+     "Blatt „Linas Nachmittag“"
+    ]
+   },
+   {
+    "phase": "Anwendung",
+    "min": 13,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Galeriegang"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Fragt: „Wie kann Linas Nachmittag so aussehen, dass die Regeln stimmen und er trotzdem schön ist?“\nZeigt die Ideenkarten und sagt: „Bildschirm darf vorkommen, aber höchstens eine Stunde.“\nLädt nach der Arbeit zum Rundgang ein.",
+    "kinder": "Planen zu zweit einen neuen Nachmittag mit Spielen, Lesen und ein wenig Bildschirm.\nPrüfen die Regeln: beim Essen aus, eine Stunde vor dem Schlafen aus, zusammen höchstens 60 Minuten.\nSchauen sich andere Pläne an und nennen eine Idee, die ihnen gefällt.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "Ideenkarten: draußen spielen, Buch, Hörspiel, basteln, Freund treffen"
+     }
+    ],
+    "kommentar": "Die Kinder lernen die Regeln als Planungshilfe und nicht als Verbot. Der Bildschirm bleibt ein Teil des Tages, so entsteht kein Bild von „gut“ oder „schlecht“.",
+    "auftrag": [
+     "9 Minuten",
+     "Plant Linas Nachmittag neu und haltet die drei Regeln ein.",
+     "Zu zweit",
+     "Ideenkarten und Regeln an der Tafel",
+     "Fertig, wenn alle Zeilen ausgefüllt sind und höchstens 60 Bildschirm-Minuten dabei sind.",
+     "Ein anderes Paar prüft mit den drei Regeln.",
+     "Blatt „Linas neuer Nachmittag“"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Erzählkreis",
+     "Smileys"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Fragt: „Welche Idee für eine Zeit ohne Bildschirm hat dir gefallen?“\nLädt ein, freiwillig eine eigene Bildschirm-aus-Zeit zu nennen: „Wann ist bei dir ein guter Moment dafür?“\nLässt mit Smileys zeigen: „Ich kann einen Nachmittag mit Pausen planen.“",
+    "kinder": "Nennen eine Idee aus den Plänen.\nWer mag, sagt, wann er selbst den Bildschirm ausschalten will.\nZeigen einen Smiley.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Smiley-Karten"
+     }
+    ],
+    "kommentar": "Der Bezug zu sich selbst bleibt freiwillig und wird nicht bewertet, weil der Medienzugang in Familien sehr verschieden ist."
+   }
+  ],
+  "material": "Für jedes Kind: Blatt „Linas Nachmittag“\nJe Paar: Blatt „Linas neuer Nachmittag“ und ein Stift zum Markieren\nFür die Lehrkraft: Bildkarten zu Medien, zwei Reifen, Ideenkarten, Smiley-Karten, große Uhr, Spielanleitung „Pantomime Medien“ aus der App, Timer",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Der Bildschirm ist ein Teil des Tages, und es gibt Zeiten, in denen er aus bleibt.\n– Gearbeitet wird an der erfundenen Lina. Kein Kind muss seine eigene Zeit angeben, und niemand wird bewertet.\n\nDifferenzierung\n– Basis: für je 30 Minuten ein Strich, Regeln mit Bildsymbolen an der Tafel, Ideenkarten zum Legen.\n– Erweitert: Film mit 90 Minuten prüfen, Regelstellen begründen, eigene Ideen.\n– Sprache: Die Wörter Medium, Bildschirm, Minuten und Pause hängen mit Bild an der Tafel.\n\nWenn die Zeit knapp wird\n– Der Galeriegang entfällt, zwei Paare stellen ihren Plan vor.",
+  "sachanalyse": "Medien im Alltag\n– Über Medien werden Nachrichten, Informationen, Bilder und Filme verbreitet [[bpbmed]]\n– Man kann sich mit Medien informieren, weiterbilden, austauschen und unterhalten [[bpbmed]]\n– Fernsehen und Zeitung, die sehr viele Menschen nutzen, heißen Massenmedien [[bpbmed]]\n\nBildschirmzeit\n– Als Orientierung für Sechs- bis Neunjährige nennt SCHAU HIN! bis zu eine Stunde am Tag [[shbz]]\n– Das Bundesinstitut für Öffentliche Gesundheit nennt höchstens 30 bis 45 Minuten an einzelnen Tagen [[biobz]]\n– Beim Essen und möglichst eine Stunde vor dem Schlafengehen bleibt der Bildschirm aus [[kgmed]]\n– Die Bildschirmzeit ist nur eines von mehreren Anzeichen und sagt allein wenig aus [[klabh]]\n\nBewusst nutzen\n– In einem Medientagebuch wird festgehalten, was man wie lange am Bildschirm macht und wie es dabei geht [[klsuc]]\n– Ein gemeinsamer Mediennutzungsvertrag hilft, Streit zu vermeiden [[klabh]]\n– Erwachsene zeigen am besten Interesse und legen Regeln gemeinsam mit dem Kind fest [[shsucht]]",
+  "lernvoraussetzungen": "Die Kinder kennen Medien aus dem Alltag, ihre Erfahrungen sind aber sehr verschieden. Sie können volle und halbe Stunden aus Zahlen lesen und Minuten in Zehnerschritten addieren. Eine Uhrzeit mit Punkt wie 14.30 ist eventuell noch neu und wird an der Tafel gezeigt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Zehner und Einer bis 200 addieren",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "kurze Wörter und Uhrzeiten lesen",
+     "kb": "methode",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "zu zweit abwechselnd vorschlagen und einigen",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Nur Handy, Tablet und Fernseher sind Medien."
+    },
+    {
+     "t": "Der Bildschirm ist entweder nur Spaß oder nur gefährlich."
+    },
+    {
+     "t": "Kurze Zeiten zählen nicht, weil sie so klein sind."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Für je 30 Minuten einen Strich machen lassen statt gleich zu rechnen",
+     "art": "diff"
+    },
+    {
+     "t": "Zusatzfrage zum Film für schnelle Paare bereithalten",
+     "art": "diff"
+    },
+    {
+     "t": "Uhrzeiten an einer großen Uhr zeigen",
+     "art": "material"
+    },
+    {
+     "t": "Eigene Medienzeiten nur freiwillig nennen lassen",
+     "art": "methode"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann beim Pantomime-Spiel richtig Medien mit und ohne Bildschirm sortieren.",
+   "Der Schüler kann mit Hilfe von Linas Nachmittagsplan richtig die Minuten vor dem Bildschirm zusammenrechnen.",
+   "Der Schüler kann anhand von drei Regeln mit eigenen Ideen einen Nachmittag für Lina mit Bildschirm-Pausen planen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Linas Nachmittag",
+   "s": {
+    "titel": "Linas Nachmittag",
+    "groesse": 15,
+    "lin": "2"
+   },
+   "bs": [
+    {
+     "typ": "kasten",
+     "titel": "Drei Regeln",
+     "text": "Beim Essen bleibt der Bildschirm aus.\nEine Stunde vor dem Schlafen bleibt er aus.\nAm Tag höchstens 60 Minuten.",
+     "stil": "merk"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Wo ist der Bildschirm an? Schreibe die Minuten auf.",
+     "z": 0,
+     "loesung": "14.00: 30. 15.00: 30. 17.00: 30. 18.30: 60."
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Uhrzeit",
+       "Das macht Lina",
+       "Minuten am Bildschirm"
+      ],
+      [
+       "14.00",
+       "Mittagessen mit Tablet",
+       ""
+      ],
+      [
+       "14.30",
+       "Hausaufgaben",
+       ""
+      ],
+      [
+       "15.00",
+       "Videos schauen",
+       ""
+      ],
+      [
+       "15.30",
+       "draußen spielen",
+       ""
+      ],
+      [
+       "17.00",
+       "Spiel am Handy",
+       ""
+      ],
+      [
+       "18.00",
+       "Abendessen",
+       ""
+      ],
+      [
+       "18.30",
+       "Fernsehen bis 19.30 Uhr",
+       ""
+      ],
+      [
+       "20.00",
+       "ins Bett",
+       ""
+      ]
+     ],
+     "zl": 9,
+     "sp": 3,
+     "kopf": true,
+     "zh": 10,
+     "breiten": "inhalt"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Wie viele Minuten sind es zusammen?",
+     "niveau": 1,
+     "z": 1,
+     "loesung": "150 Minuten"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Wo hält Lina eine Regel nicht ein?",
+     "niveau": 2,
+     "z": 1,
+     "loesung": "Beim Essen, kurz vor dem Schlafen, und es ist zu lange."
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Linas neuer Nachmittag",
+   "s": {
+    "titel": "Linas neuer Nachmittag",
+    "groesse": 15,
+    "lin": "2"
+   },
+   "bs": [
+    {
+     "typ": "kasten",
+     "titel": "Ideen",
+     "text": "draußen spielen · Buch lesen · Hörspiel · basteln · Freund treffen · Video · Spiel am Tablet",
+     "stil": "tipp"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Plane neu. Denke an die drei Regeln.",
+     "niveau": 1,
+     "z": 0,
+     "loesung": "Zum Beispiel: Video um 15 Uhr 30 Minuten, Spiel um 16 Uhr 30 Minuten."
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Uhrzeit",
+       "Das macht Lina",
+       "Minuten am Bildschirm"
+      ],
+      [
+       "14.00 Essen",
+       "",
+       ""
+      ],
+      [
+       "15.00",
+       "",
+       ""
+      ],
+      [
+       "16.00",
+       "",
+       ""
+      ],
+      [
+       "17.00",
+       "",
+       ""
+      ],
+      [
+       "18.00 Essen",
+       "",
+       ""
+      ],
+      [
+       "19.00",
+       "",
+       ""
+      ],
+      [
+       "20.00",
+       "schlafen",
+       "0"
+      ]
+     ],
+     "zl": 8,
+     "sp": 3,
+     "kopf": true,
+     "zh": 12,
+     "breiten": "inhalt"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Was tust du abends gern ohne Bildschirm?",
+     "niveau": 2,
+     "z": 1,
+     "loesung": "Zum Beispiel: Ich lese oder höre eine Geschichte."
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Ein Film dauert 90 Minuten. Passt er in den Plan? Erkläre.",
+     "niveau": 3,
+     "z": 1,
+     "loesung": "Nein. Am Tag sind höchstens 60 Minuten erlaubt."
+    }
+   ]
+  }
+ ]
+}

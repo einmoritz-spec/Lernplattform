@@ -1,0 +1,392 @@
+{
+ "thema": "sachunterricht/berufe",
+ "titel": "Wer macht was bei Familie Sommer? Arbeit gerecht verteilen",
+ "kurz": "Die Kinder unterscheiden bezahlte Arbeit und Arbeit zu Hause und verteilen Aufgaben in einer Familie mit guten Gründen gerecht.",
+ "klasse": "2",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "die Verteilung von Aufgaben in der Familie untersuchen und nach ausgewählten Kriterien beurteilen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th26-s-28",
+    "t": "die Verteilung von Aufgaben in der Familie untersuchen und nach ausgewählten Kriterien (z. B. Fähigkeiten und Interessen, zeitlichen Ressourcen, Gerechtigkeit, Belastung) beurteilen (DB)."
+   }
+  },
+  "kinderziel": "Heute finden wir heraus, wer zu Hause welche Arbeit macht und was gerecht ist.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an Beispielen aus dem Alltag einer Familie",
+     "mass": "richtig",
+     "inhalt": "bezahlte und unbezahlte Arbeit",
+     "op": "unterscheiden"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit den Bildwörtern „für Geld“ und „zu Hause“",
+     "erw": "mit eigenen Beispielen für Arbeit, für die niemand Lohn bekommt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Hilfe des Familienplans",
+     "mass": "nachvollziehbar",
+     "inhalt": "acht Aufgaben im Haushalt auf die vier Personen",
+     "op": "verteilen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den sechs Aufgaben ohne Stern",
+     "erw": "mit allen acht Aufgaben und einer Änderung für den Tag, an dem Mama später kommt"
+    },
+    "quelle": {
+     "id": "th26-s-28",
+     "t": "die Verteilung von Aufgaben in der Familie untersuchen und nach ausgewählten Kriterien (z. B. Fähigkeiten und Interessen, zeitlichen Ressourcen, Gerechtigkeit, Belastung) beurteilen (DB)."
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit den Gründen Zeit, Können und Gerechtigkeit",
+     "mass": "verständlich",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum eine Person eine Aufgabe übernimmt"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den vorgegebenen Kürzeln und dem Satzanfang „Das macht … , weil …“",
+     "erw": "mit einem eigenen Satz, der zwei Gründe verbindet"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Vergleich zweier Familienpläne",
+     "mass": "an mindestens einem Grund",
+     "inhalt": "die Verteilung einer anderen Gruppe",
+     "op": "beurteilen"
+    },
+    "th": [
+     "selbst",
+     "sozial"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit den Daumenzeichen „gerecht“, „weiß nicht“, „ungerecht“ und einem Satzanfang",
+     "erw": "mit einem Verbesserungsvorschlag und seiner Begründung"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Stellt wortlos einen Wäschekorb mit Wäsche, eine Brotdose und einen leeren Geldbeutel in die Mitte.\nFragt: „Was hat das alles mit Arbeit zu tun?“\nLegt zwei Schilder dazu: „Arbeit für Geld“ und „Arbeit zu Hause“. Fragt: „Wer bekommt für das Wäschewaschen Geld?“\nStellt die Forscherfrage an die Tafel: Wer macht zu Hause welche Arbeit, und ist das gerecht?",
+    "kinder": "Nennen, was sie sehen, zum Beispiel „Wäsche waschen ist auch Arbeit“ oder „Meine Oma arbeitet im Geschäft“.\nOrdnen Beispiele den zwei Schildern zu: im Büro arbeiten, backen für den Verkauf, Tisch decken, Müll rausbringen.\nStellen fest, dass für die Arbeit zu Hause meist niemand bezahlt wird, sie aber gemacht werden muss.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Wäschekorb mit Wäsche, Brotdose, Geldbeutel"
+     },
+     {
+      "typ": "frei",
+      "name": "Schilder „Arbeit für Geld“ und „Arbeit zu Hause“"
+     }
+    ],
+    "kommentar": "Der Einstieg greift die Vorstellung auf, nur bezahlte Arbeit sei richtige Arbeit, und stellt sie mit greifbaren Dingen in Frage. Über die Schilder wird die Unterscheidung für alle sichtbar, ohne dass ein Kind von der eigenen Familie erzählen muss."
+   },
+   {
+    "phase": "Erarbeitung",
+    "min": 20,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     1,
+     2,
+     3
+    ],
+    "lehrer": "Stellt Familie Sommer vor und liest die vier Angaben vor. Fragt: „Welche Arbeit von Mama und Papa wird bezahlt?“ und „Wer hat wann Zeit?“\nZeigt an einer Zeile, wie der Plan ausgefüllt wird: Name hinschreiben, dann die Gründe einkreisen: Zeit, Können, gerecht.\nGeht herum, liest bei Bedarf Wörter vor und fragt: „Kann Ben das wirklich schon allein?“ und „Wer hat in eurem Plan die meisten Aufgaben?“",
+    "kinder": "Nennen die Arbeit im Krankenhaus und in der Bäckerei als bezahlte Arbeit.\nLesen die Angaben zur Familie, sprechen ab, wer welche Aufgabe übernimmt, und schreiben den Namen in den Plan.\nKreisen die Gründe ein und zählen am Ende, wie viele Aufgaben jede Person hat.\nÄndern den Plan, wenn eine Person deutlich mehr macht als die anderen.\nSchnelle Paare überlegen, was passiert, wenn Mama später kommt.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Eine erfundene Familie schützt die Kinder, deren Zuhause anders aussieht, und liefert trotzdem eine lebensnahe Aufgabe. Die drei Gründe machen aus dem Bauchgefühl „gerecht“ etwas Überprüfbares. Das Zählen der Aufgaben bringt die Belastung in den Blick.",
+    "auftrag": [
+     "18 Minuten",
+     "Verteilt die Aufgaben und kreist bei jeder den Grund ein.",
+     "Mit dem Nachbarkind",
+     "Kürzel mit Erklärung oben auf dem Plan, Lehrkraft liest vor",
+     "Fertig, wenn bei jeder Aufgabe ohne Stern ein Name und ein Grund stehen.",
+     "Zählt die Aufgaben jeder Person und prüft: Ist das gerecht?",
+     "Familienplan „Familie Sommer“"
+    ]
+   },
+   {
+    "phase": "Präsentation und Sicherung",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Lässt zwei Paare mit unterschiedlichen Plänen vorstellen und fragt: „Warum habt ihr das so entschieden?“\nFragt die anderen: „Zeigt mit dem Daumen: Ist der Plan gerecht?“\nHält an der Tafel fest: Zu Hause ist viel zu tun. Das ist auch Arbeit. Gerecht verteilen heißt: auf Zeit, Können und Belastung achten.",
+    "kinder": "Stellen ihren Plan vor und begründen mit dem Satzanfang „Das macht …, weil …“.\nZeigen Daumen und erklären, was sie anders verteilen würden.\nEntdecken, dass verschiedene Pläne gerecht sein können, wenn die Gründe stimmen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "zwei ausgefüllte Familienpläne unter der Dokumentenkamera"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafelbild „Zeit, Können, Belastung“"
+     }
+    ],
+    "kommentar": "Der Vergleich zeigt, dass es nicht die eine richtige Lösung gibt, wohl aber gute und schwache Gründe. Die Kinder beurteilen die Verteilung anhand der Kriterien und nicht anhand der Person, die vorstellt."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Zeigt wieder den Wäschekorb und fragt: „Ist das Arbeit?“\nLässt den Satz beenden: „Ab heute weiß ich, …“\nLässt die Selbsteinschätzung auf dem Blatt ankreuzen und kündigt an: Bald geht es um Berufe in unserem Ort.",
+    "kinder": "Beantworten die Frage mit „Ja, weil …“ und beenden den Satz.\nSchätzen sich mit den Smileys auf dem Blatt ein.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Wäschekorb"
+     }
+    ],
+    "kommentar": "Dieselbe Frage wie zu Beginn macht den Lernzuwachs hörbar. Die Selbsteinschätzung zeigt, wer das Begründen noch üben muss."
+   }
+  ],
+  "material": "Wäschekorb mit etwas Wäsche, Brotdose, leerer Geldbeutel\nSchilder „Arbeit für Geld“ und „Arbeit zu Hause“\nArbeitsblatt „Familienplan Familie Sommer“ je Kind, zwei Exemplare zum Vorstellen, Stifte, Timer",
+  "notizen": "Didaktischer Schwerpunkt\n– Im Mittelpunkt steht eine Einsicht: Auch die Arbeit zu Hause ist Arbeit, und man kann mit Gründen beurteilen, ob sie gerecht verteilt ist. Berufe, Arbeitslosigkeit und Ehrenamt folgen in eigenen Stunden.\n– Alle Kinder arbeiten an derselben erfundenen Familie. Wer mag, kann in der Reflexion von zu Hause erzählen, gefragt wird danach niemand. Familienformen und Berufe der Eltern werden nicht bewertet.\n– Möglicher Plan zur Orientierung: Papa kocht und kauft ein, weil er ab 13 Uhr Zeit hat, und holt Ben ab. Mama putzt am Wochenende das Bad. Lena deckt den Tisch und gießt die Blumen. Ben räumt Schuhe auf. Andere Lösungen mit guten Gründen gelten ebenso.\n\nDifferenzierung\n– Basis: sechs Aufgaben ohne Stern, Gründe als Kürzel einkreisen, Satzanfang beim Vorstellen, die Lehrkraft liest vor.\n– Erweitert: alle acht Aufgaben, einen Satz mit „weil“ schreiben und den Plan für einen Tag ändern, an dem Mama erst um 19 Uhr kommt.\n– Sprache: Die Wörter Haushalt, gerecht, bezahlt und Aufgabe hängen mit Bild an der Tafel.\n\nWenn die Zeit knapp wird\n– Die Sternaufgabe entfällt, und nur ein Paar stellt vor.",
+  "sachanalyse": "Formen von Arbeit\n– Kinder unterscheiden verschiedene Formen von Arbeit [[prsu13 36]]\n– Auch unbezahlte Arbeit zählt: Zur Untersuchung gehört, wie die Aufgaben in der Familie verteilt sind und ob das gerecht ist [[lpsth26 33]] [[prsu13 36]]\nArbeit teilen\n– Arbeitsteilung ist ein Grundbegriff des Themas Arbeit [[prsu13 36]]\n– Kinder erleben Arbeitsteilung, wenn sie zum Beispiel ein Klassenfest vorbereiten [[prsu13 33]]\n– Auch beim Verteilen von Diensten in der Klasse erleben Kinder Arbeitsteilung [[lpslsa26 19]]\nBerufe und Vorstellungen\n– Kinder erkunden Berufe aus ihrem Alltag [[lpslsa26 19]]\n– Wie Kinder über Arbeit und Arbeitslosigkeit denken, hängt eng mit ihrer Lebenswelt zusammen [[gafner18 183]]\n– Berufe stehen allen offen, und Kinder denken über Vorstellungen von „Männer-“ und „Frauenberufen“ nach [[lpsth26 34]]",
+  "lernvoraussetzungen": "Die Kinder kennen Aufgaben im Haushalt aus ihrem Alltag und wissen, dass Erwachsene oft zur Arbeit gehen. Dass Tätigkeiten ohne Lohn auch Arbeit sind, ist nicht allen bewusst. Kurze Sätze zu lesen und mit einem Partnerkind zu arbeiten, ist bekannt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Aufgaben im Haushalt benennen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "mit einem Partnerkind absprechen und sich einigen",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "kurze Wörter und Sätze lesen und einen Namen schreiben",
+     "kb": "methode",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "eine Meinung mit „weil“ begründen",
+     "kb": "methode",
+     "tz": [
+      3,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Nur bezahlte Arbeit ist richtige Arbeit."
+    },
+    {
+     "t": "Kochen, Putzen oder Reparieren werden Frauen oder Männern fest zugeordnet."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Sechs Aufgaben als Basis, zwei Sternaufgaben für schnelle Paare",
+     "art": "diff"
+    },
+    {
+     "t": "Kürzel Z, K und G mit kurzer Erklärung und Satzanfang an der Tafel",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter Haushalt, gerecht, bezahlt mit Bild aufhängen",
+     "art": "sprache"
+    },
+    {
+     "t": "Familienfragen nur freiwillig erzählen lassen",
+     "art": "methode"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann an Beispielen aus dem Alltag einer Familie richtig bezahlte und unbezahlte Arbeit unterscheiden.",
+   "Der Schüler kann mit Hilfe des Familienplans nachvollziehbar acht Aufgaben im Haushalt auf die vier Personen verteilen.",
+   "Der Schüler kann mit den Gründen Zeit, Können und Gerechtigkeit verständlich begründen, warum eine Person eine Aufgabe übernimmt.",
+   "Der Schüler kann beim Vergleich zweier Familienpläne an mindestens einem Grund die Verteilung einer anderen Gruppe beurteilen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Familienplan Familie Sommer",
+   "s": {
+    "titel": "Familie Sommer verteilt die Arbeit",
+    "groesse": 15,
+    "lin": "2"
+   },
+   "bs": [
+    {
+     "typ": "kasten",
+     "titel": "Das ist Familie Sommer",
+     "stil": "info",
+     "text": "**Mama** arbeitet im Krankenhaus. Sie kommt um 17 Uhr.\n**Papa** backt früh in der Bäckerei. Um 13 Uhr ist er zu Hause.\n**Lena** ist 8 Jahre alt. **Ben** ist 4 Jahre alt.\nWarum? **Z** = hat Zeit · **K** = kann das · **G** = ist gerecht"
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Aufgabe",
+       "Wer macht es?",
+       "Warum?"
+      ],
+      [
+       "Abendessen kochen",
+       "",
+       "Z  K  G"
+      ],
+      [
+       "Einkaufen",
+       "",
+       "Z  K  G"
+      ],
+      [
+       "Wäsche aufhängen",
+       "",
+       "Z  K  G"
+      ],
+      [
+       "Tisch decken",
+       "",
+       "Z  K  G"
+      ],
+      [
+       "Blumen gießen",
+       "",
+       "Z  K  G"
+      ],
+      [
+       "Schuhe aufräumen",
+       "",
+       "Z  K  G"
+      ],
+      [
+       "★ Bad putzen",
+       "",
+       "Z  K  G"
+      ],
+      [
+       "★ Ben aus der Kita holen",
+       "",
+       "Z  K  G"
+      ]
+     ],
+     "zl": 9,
+     "sp": 3,
+     "kopf": true,
+     "zh": 8,
+     "breiten": "gleich"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Mama kommt heute erst um 19 Uhr. Was ändert ihr? Schreibe einen Satz.",
+     "niveau": 2,
+     "z": 2,
+     "loesung": "Papa kocht das Abendessen, weil er am Nachmittag Zeit hat."
+    },
+    {
+     "typ": "selbst",
+     "text": "Ich kann meine Gründe sagen:",
+     "art": "smileys"
+    }
+   ]
+  }
+ ]
+}
