@@ -129,7 +129,7 @@
       vorbereitenLoesung();
       $(".kw-dock", el).onclick = klick;
       /* Klick neben das Blatt: herauszoomen */
-      $(".kw-buehne", el).onclick = ev => { if (E().zoom && !ev.target.closest(".kw-bl-flaeche") && !document.body.classList.contains("kw-stift-an")) zoomen(""); };
+      $(".kw-buehne", el).onclick = ev => { if (E().zoom && !ev.target.closest(".kw-bl-flaeche") && !window.KL.stift?.zeichnet) zoomen(""); };
       if (e.zoom && !b && g.teile.some(t => t.id === e.zoom)) zoomen(e.zoom, false); else e.zoom = "";
     }
 
@@ -159,7 +159,7 @@
       fl.classList.toggle("ohne", !gruppen.length && !g.teile.length);
       fl.onpointerdown = ev => { fl._p = [ev.clientX, ev.clientY]; };
       fl.onpointerup = ev => {
-        if (document.body.classList.contains("kw-stift-an") || !fl._p || Math.hypot(ev.clientX - fl._p[0], ev.clientY - fl._p[1]) > 12) return;
+        if (window.KL.stift?.zeichnet || !fl._p || Math.hypot(ev.clientX - fl._p[0], ev.clientY - fl._p[1]) > 12) return;
         const r = fl.getBoundingClientRect(), x = (ev.clientX - r.left) / r.width * g.W, y = (ev.clientY - r.top) / r.height * g.H;
         tippe(x, y);
       };

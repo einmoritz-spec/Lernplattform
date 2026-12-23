@@ -125,5 +125,14 @@ window.TafelBild = (() => {
   addEventListener("scroll", () => ziel && !knopf?.classList.contains("fest") && verstecken(), { passive: true, capture: true });
   addEventListener("hashchange", verstecken);
 
-  return { senden, liste, entfernen, url, hochladen, aufnehmen, IC };
+  /* ein mitgeschicktes eigenes Bild ablegen (Teilen im Tafeltool) – gibt den Verweis zurück, unter dem es hier liegt */
+  async function ablegen(src, daten) {
+    let id = src.slice(4);
+    const da = await idb("get", id).catch(() => null);
+    if (da && da !== daten) id = Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
+    if (da !== daten) await idb("put", daten, id);
+    cache.delete("idb:" + id);
+    return "idb:" + id;
+  }
+  return { senden, liste, entfernen, url, hochladen, aufnehmen, ablegen, IC };
 })();

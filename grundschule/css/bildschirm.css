@@ -1,7 +1,7 @@
 /* Tafel auf dem zweiten Bildschirm (js/bildschirm.js) */
 
 /* Tafelfenster: nur das Werkzeug – Leisten und Schließen gibt es dort nicht, gesteuert wird über das Pult */
-.bs-tv .kw-vl,.bs-tv .kw-x{display:none!important}
+.bs-tv .kw-vl,.bs-tv .kw-x,.bs-tv .kw-stift-fern .kw-stift-leiste{display:none!important}
 
 /* Knopf in der Tafelleiste */
 .kw-x .kw-x-tv{color:var(--grau)!important}
@@ -30,7 +30,23 @@
 .bs-bild{position:relative;border-radius:11px;overflow:hidden;aspect-ratio:16/9;background:var(--papier);box-shadow:inset 0 0 0 1px rgba(0,0,0,.07)}
 .bs-rahmen{position:absolute;inset:0;pointer-events:none}
 .bs-rahmen iframe{position:absolute;left:0;top:0;border:0;transform-origin:0 0;pointer-events:none;background:var(--papier)}
-.bs-fang{position:absolute;inset:0;cursor:pointer}
+.bs-fang{position:absolute;inset:0;cursor:pointer;touch-action:none}
+.bs-pult.schreibt .bs-fang{cursor:crosshair}
+.bs-pult .bs-vor{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.bs-k.an{background:#2d6cdf!important;color:#fff!important}
+
+/* Stift-Reihe unter dem Bild */
+.bs-st{display:flex;align-items:center;flex-wrap:wrap;gap:1px;margin-top:6px}
+.bs-st[hidden]{display:none}
+.bs-st button{flex:1;min-width:26px;height:30px;border-radius:9px}
+.bs-st button:hover{background:var(--flaeche);color:var(--tinte)}
+.bs-st button.an{background:#e8f0fd;color:#2d6cdf}
+.bs-st .farbe span{width:16px;height:16px;border-radius:50%;background:var(--f)}
+.gs-dunkel .bs-st .farbe span{outline:1.5px solid rgba(255,255,255,.35);outline-offset:-1px}
+.gs-dunkel .bs-st .farbe.an span{outline:0}
+.bs-st .farbe.an{background:none}
+.bs-st .farbe.an span{box-shadow:0 0 0 2px var(--karte),0 0 0 4px var(--f)}
+.bs-st i{width:1px;height:18px;margin:0 3px;background:var(--linie)}
 .bs-uhr{position:absolute;left:6px;right:6px;bottom:6px;display:flex;align-items:center;gap:4px;padding:4px 4px 4px 11px;border-radius:12px;
   background:color-mix(in srgb,var(--karte) 93%,transparent);backdrop-filter:blur(8px);box-shadow:0 2px 10px rgba(0,0,0,.12)}
 .bs-uhr.chip{left:auto;right:6px;bottom:6px;padding:3px 3px 3px 9px;gap:6px;border-radius:999px}
@@ -59,7 +75,7 @@
 /* eingeklappt: eine Pille */
 .bs-pille-info{display:none}
 .bs-pult.zu{width:auto!important;padding:0 6px 0 8px;border-radius:999px}
-.bs-pult.zu .bs-bild,.bs-pult.zu .bs-wz,.bs-pult.zu .bs-titel,.bs-pult.zu .bs-ende,.bs-pult.zu .bs-rand{display:none}
+.bs-pult.zu .bs-bild,.bs-pult.zu .bs-st,.bs-pult.zu .bs-wz,.bs-pult.zu .bs-titel,.bs-pult.zu .bs-ende,.bs-pult.zu .bs-rand{display:none}
 .bs-pult.zu .bs-kopf{height:44px;gap:6px}
 .bs-pult.zu .bs-pille-info{display:flex;align-items:center;gap:8px}
 .bs-p-ic{width:30px;height:30px;border-radius:50%;background:#e8f0fd;color:#2d6cdf;display:grid;place-items:center}
@@ -70,7 +86,7 @@
 
 /* dunkler Modus */
 .gs-dunkel .bs-pult{border-color:rgba(255,255,255,.08);box-shadow:0 18px 50px rgba(0,0,0,.45)}
-.gs-dunkel .bs-wz button.an,.gs-dunkel .bs-p-ic{background:rgba(45,108,223,.22);color:#8fb4f5}
+.gs-dunkel .bs-wz button.an,.gs-dunkel .bs-st button.an:not(.farbe),.gs-dunkel .bs-p-ic{background:rgba(45,108,223,.22);color:#8fb4f5}
 
 .bs-hinweis{position:fixed;z-index:950;left:50%;bottom:28px;transform:translateX(-50%);padding:10px 16px;border-radius:999px;background:var(--tinte);color:var(--karte);
   font:700 14px Nunito,sans-serif;box-shadow:0 8px 30px rgba(0,0,0,.2);transition:opacity .4s}

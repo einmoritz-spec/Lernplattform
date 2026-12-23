@@ -1,5 +1,6 @@
 """Prüft Abläufe im Tafeltool, die man nicht am Layout sieht: Display wach, Timer behalten (Neuladen, zweiter Bildschirm),
-Mikrofon, Namen ziehen, Tagesplan (Wochenende, angetippte Stunde), Rückgängig bei Stift und Gruppen.
+Mikrofon, Namen ziehen, Tagesplan (Wochenende, angetippte Stunde), Rückgängig bei Stift und Gruppen,
+Hand beim Stift, Schreiben und Ziehen vom Pult aus, Teilen mit Arbeitsblättern und Bildern.
 
 Aufruf (Server im Wurzelordner des Repos):  python3 -m http.server 8765  &  python3 grundschule/tools/test/tafel_funktionen.py
 """
@@ -203,6 +204,151 @@ async def t_stift(b):
     await c.close()
 
 
+async def t_hand(b):
+    c, p = await neu(b, "timer")
+    await p.keyboard.press("s"); await p.wait_for_timeout(300)
+    await strich(p, 150, 200)
+    await p.click(".kw-stift-leiste [data-h]")
+    await p.click(".kw-t-vor button[data-m='5']", timeout=3000); await p.wait_for_timeout(300)
+    pruefe("Hand: Knöpfe unter dem Stift lassen sich bedienen", await p.evaluate("KL.T.dauer") == 300e3)
+    n = await p.evaluate(STRICHE); await strich(p, 150, 260)
+    pruefe("Hand: Striche bleiben, Ziehen zeichnet nichts", n == 1 and await p.evaluate(STRICHE) == 1, str(n))
+    await p.click(".kw-stift-leiste [data-w='stift']"); await strich(p, 150, 320)
+    pruefe("Stift wieder gewählt: zeichnet", await p.evaluate(STRICHE) == 2 and not p.fehler, str(p.fehler))
+    await c.close()
+
+
+async def pult_ziehen(p, a, b_, schritte=8):
+    """Im Live-Bild des Pults ziehen; a und b sind Anteile (0…1) der Tafel"""
+    r = await p.locator(".bs-fang").bounding_box()
+    await p.mouse.move(r["x"] + a[0] * r["width"], r["y"] + a[1] * r["height"]); await p.mouse.down()
+    await p.mouse.move(r["x"] + b_[0] * r["width"], r["y"] + b_[1] * r["height"], steps=schritte); await p.mouse.up()
+    await p.wait_for_timeout(700)
+
+
+async def anteil(tv, sel):
+    return await tv.evaluate("s=>{const r=document.querySelector(s).getBoundingClientRect();return [(r.x+r.width/2)/innerWidth,(r.y+r.height/2)/innerHeight]}", sel)
+
+
+async def zweiter(c, p, werkzeug):
+    async with c.expect_page() as neu_:
+        await p.evaluate("w=>Bildschirm.starten(w)", werkzeug)
+    tv = await neu_.value
+    tv.on("pageerror", lambda e: p.fehler.append(str(e)))
+    await tv.set_viewport_size({"width": 1280, "height": 720})
+    await tv.wait_for_function("window.KL&&KL.aktiv")
+    await p.wait_for_selector(".bs-pult iframe"); await p.wait_for_timeout(1500)
+    return tv
+
+
+async def t_pult(b):
+    c, p = await neu(b, "timer")
+    await p.evaluate("location.hash='#/'"); await p.wait_for_timeout(500)
+    tv = await zweiter(c, p, "timer")
+    await p.click(".bs-stift"); await p.wait_for_timeout(900)
+    pruefe("Pult: Stift an – Reihe erscheint, Tafel schreibt", await p.locator(".bs-st").is_visible() and await tv.evaluate("KL.stift.zeichnet"))
+    pruefe("Pult: keine Stiftleiste auf der großen Tafel", not await tv.locator(".kw-stift-leiste").is_visible())
+    await pult_ziehen(p, (.2, .2), (.45, .3))
+    d = await tv.evaluate("[...document.querySelectorAll('.kw-stift-ebene path')].map(x=>x.getBBox().width)")
+    pruefe("Vom Pult aus gezeichneter Strich kommt auf der Tafel an", len(d) == 1 and d[0] > 250, str(d))
+    await p.click(".bs-st [data-st='farbe'][data-v='2']"); await p.wait_for_timeout(500)
+    await pult_ziehen(p, (.2, .4), (.45, .4))
+    f = await tv.evaluate("[...document.querySelectorAll('.kw-stift-ebene path')].at(-1).getAttribute('stroke')")
+    pruefe("Farbe vom Pult", f == "#2d6cdf", f)
+    await p.click(".bs-st [data-st='rueck']"); await p.wait_for_timeout(600)
+    pruefe("Rückgängig vom Pult", await tv.evaluate(STRICHE) == 1)
+    await p.click(".bs-st [data-st='hand']"); await p.wait_for_timeout(600)
+    ziel = await anteil(tv, ".kw-t-vor button[data-m='5']")
+    await pult_ziehen(p, ziel, ziel, 1)
+    pruefe("Pult mit Hand: Antippen wirkt", await tv.evaluate("KL.T.dauer") == 300e3)
+    await p.click(".bs-stift"); await p.wait_for_timeout(700)
+    pruefe("Stift wieder aus, Reihe weg", not await p.locator(".bs-st").is_visible() and not await tv.evaluate("KL.stift.an"))
+    # Kind in eine andere Gruppe ziehen
+    await p.click(".bs-wz [data-w='gruppen']"); await tv.wait_for_function("KL.aktiv=='gruppen'"); await p.wait_for_timeout(600)
+    los = await anteil(tv, "#kwGLos"); await pult_ziehen(p, los, los, 1); await p.wait_for_timeout(2600)
+    a = await tv.evaluate(GRUPPEN)
+    kind = await anteil(tv, ".kw-g-karte li"); ziel = await anteil(tv, ".kw-g-karte[data-g='1']")
+    await pult_ziehen(p, kind, ziel)
+    n = await tv.evaluate(GRUPPEN)
+    pruefe("Vom Pult aus ein Kind in eine andere Gruppe ziehen", a != n and len(json.loads(n)[1]) == len(json.loads(a)[1]) + 1, f"{a} -> {n}")
+    pruefe("Keine Fehler in beiden Fenstern", not p.fehler, str(p.fehler))
+    await c.close()
+
+
+EIGEN = """async ([px, rauschen]) => {
+  await ABSpeicher.init();
+  const d = ABSpeicher.leer('Einmaleins'); d.bs = [{id:'t1', typ:'titel', text:'Einmaleins'}]; await ABSpeicher.zurueck(d);
+  const cv = document.createElement('canvas'); cv.width = cv.height = px; const g = cv.getContext('2d');
+  g.fillStyle = '#2d6cdf'; g.fillRect(0, 0, px, px);
+  if (rauschen) { const i = g.createImageData(px, px); for (let k = 0; k < i.data.length; k++) i.data[k] = k % 4 == 3 ? 255 : Math.random() * 256; g.putImageData(i, 0, 0); }
+  const src = await TafelBild.ablegen('idb:bild1', cv.toDataURL('image/png'));
+  Object.assign(KL.einst('blatt', {}), { doc: d.id, b: '', seite: 0 }); Object.assign(KL.einst('bild', {}), { src, titel: 'Blau' }); KL.speichern(true);
+  return d.id;
+}"""
+KOPIEREN = "Object.defineProperty(navigator,'clipboard',{configurable:true,value:{writeText:async t=>{window._kopiert=t}}})"
+DA = """async id => { await ABSpeicher.init(); const k = KL.klasse(), s = k.einst.bild?.src || '';
+  return { klasse: k.name, blatt: ABSpeicher.holen(k.einst.blatt?.doc)?.name || '', gleich: k.einst.blatt?.doc === id, bild: (await TafelBild.url(s)).slice(0, 22),
+    anzahl: ABSpeicher.liste().filter(d => d.name === 'Einmaleins').length } }"""
+
+
+async def empfangen(b, url):
+    c = await b.new_context(viewport={"width": 1366, "height": 768})
+    p = await c.new_page(); p.fehler = []
+    p.on("pageerror", lambda e: p.fehler.append(str(e)))
+    await p.goto(url); await p.wait_for_function("window.KL&&KL.aktiv"); await p.wait_for_timeout(1500)
+    return c, p
+
+
+async def t_teilen(b):
+    c, p = await neu(b, "timer", skript=KOPIEREN)
+    did = await p.evaluate(EIGEN, [40, False])
+    await p.eval_on_selector(".kw-x-teilen", "b => b.click()"); await p.wait_for_selector("[data-kopieren]:not([disabled])")
+    t = await p.inner_text(".kw-te-dabei")
+    pruefe("Teilen nennt, was mitgeht", "Einmaleins" in t and "1 Bild" in t, t)
+    await p.click("[data-kopieren]"); url = await p.evaluate("_kopiert")
+    c2, p2 = await empfangen(b, url)
+    r = await p2.evaluate(DA, did)
+    pruefe("Empfänger bekommt Arbeitsblatt und Bild", r["blatt"] == "Einmaleins" and r["bild"].startswith("data:image/png"), str(r))
+    await p2.goto(url); await p2.reload(); await p2.wait_for_function("window.KL&&KL.aktiv"); await p2.wait_for_timeout(1500)
+    r = await p2.evaluate(DA, did)
+    pruefe("Zweimal geöffnet: Blatt nicht doppelt", r["anzahl"] == 1, str(r))
+    pruefe("… ohne Fehler", not p2.fehler, str(p2.fehler))
+    await c2.close(); await c.close()
+
+    c, p = await neu(b, "timer", skript=KOPIEREN)
+    did = await p.evaluate(EIGEN, [300, True])
+    await p.eval_on_selector(".kw-x-teilen", "b => b.click()"); await p.wait_for_selector("[data-datei]:not([disabled])")
+    t = await p.inner_text(".kw-te-dabei")
+    pruefe("Zu groß für einen Link: wird gesagt, Datei angeboten", t.startswith("Zu groß"), t)
+    await p.click("[data-kopieren]"); url = await p.evaluate("_kopiert")
+    pruefe("Link ohne Beigaben bleibt kurz", len(url) < 6000, str(len(url)))
+    await p.eval_on_selector(".kw-x-teilen", "b => b.click()"); await p.wait_for_selector("[data-datei]:not([disabled])")
+    async with p.expect_download() as dl:
+        await p.click("[data-datei]")
+    d = await dl.value
+    pfad = "/tmp/tafel-probe.tafel"; await d.save_as(pfad)
+    pruefe("Datei heißt nach der Klasse", d.suggested_filename == "Tafeltool 3a.tafel", d.suggested_filename)
+    c2, p2 = await empfangen(b, U + "?tafel#/klasse/timer")
+    await p2.eval_on_selector(".kw-x-teilen", "b => b.click()")
+    async with p2.expect_file_chooser() as fc:
+        await p2.click("[data-oeffnen]")
+    await (await fc.value).set_files(pfad); await p2.wait_for_timeout(1500)
+    r = await p2.evaluate(DA, did)
+    pruefe("Datei öffnen: Blatt und Bild sind da", r["blatt"] == "Einmaleins" and r["bild"].startswith("data:image/png") and not p2.fehler, f"{r} {p2.fehler}")
+    await c2.close(); await c.close()
+
+    c, p = await neu(b, "timer", skript=KOPIEREN)
+    did = await p.evaluate(EIGEN, [40, False])
+    await p.eval_on_selector(".kw-x-teilen", "b => b.click()"); await p.click("[data-a='klasse']"); await p.fill("#kwTePw", "geheim123")
+    await p.wait_for_selector("[data-kopieren]:not([disabled])"); await p.click("[data-kopieren]"); url = await p.evaluate("_kopiert")
+    pruefe("Mit Klasse: im Link nichts Lesbares", "?k=v" in url)
+    c2, p2 = await empfangen(b, url)
+    await p2.fill("#kwPw", "geheim123"); await p2.keyboard.press("Enter"); await p2.wait_for_timeout(2000)
+    r = await p2.evaluate(DA, did)
+    pruefe("… nach dem Passwort sind Klasse, Blatt und Bild da", r["klasse"].startswith("3a") and r["blatt"] == "Einmaleins" and r["bild"].startswith("data:image"), str(r))
+    await c2.close(); await c.close()
+
+
 GRUPPEN = "JSON.stringify(KL.klasse().aktuell?.gruppen||null)"
 
 
@@ -225,13 +371,13 @@ async def main():
     nur = sys.argv[1:]
     async with async_playwright() as pw:
         b = await pw.chromium.launch(args=["--autoplay-policy=no-user-gesture-required"])
-        for f in (t_wach, t_timer, t_zweiter, t_mikro, t_ziehen, t_tagesplan, t_stift, t_gruppen):
+        for f in (t_wach, t_timer, t_zweiter, t_mikro, t_ziehen, t_tagesplan, t_stift, t_gruppen, t_hand, t_pult, t_teilen):
             if nur and f.__name__[2:] not in nur:
                 continue
             try:
                 await f(b)
             except Exception as e:
-                pruefe(f.__name__ + " abgebrochen", False, str(e).split("\n")[0][:200])
+                pruefe(f.__name__ + " abgebrochen", False, str(e)[:700])
         await b.close()
     print(f"\n{sum(ergebnis)} von {len(ergebnis)} Prüfungen bestanden")
     sys.exit(0 if all(ergebnis) else 1)

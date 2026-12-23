@@ -901,6 +901,11 @@ body.kw-ruhig .kw-feld-kopf,body.kw-ruhig .kw-feld .kw-dock{opacity:0!important;
 .kw-te-wahl button.an{border-color:var(--akzent);background:var(--akzent-hell)}
 .kw-te-wahl button.an b{color:var(--akzent)}
 .kw-te-knoepfe{display:flex;gap:8px;flex-wrap:wrap}
+.kw-te-dabei{font-size:13px;font-weight:700;color:var(--grau);overflow-wrap:anywhere}
+.kw-te-dabei.gross{color:var(--tinte)}
+.kw-te-dabei[hidden],.kw-te-knoepfe[hidden],.kw-te-knoepfe [hidden]{display:none}
+.kw-te-oeffnen{align-self:flex-start;border:0;background:none;padding:2px 0;cursor:pointer;color:var(--grau);font:700 13px Nunito,sans-serif;text-decoration:underline;text-underline-offset:3px}
+.kw-te-oeffnen:hover{color:var(--akzent)}
 .kw-te-qr{width:min(250px,34vw)}
 .kw-te-qr svg{display:block;width:100%;height:auto;border-radius:12px}
 .kw-te-qr:empty{display:none}
@@ -983,8 +988,8 @@ html.gs-dunkel .kw-bl-flaeche{box-shadow:0 10px 34px rgba(0,0,0,.4)}
 /* ---------- Stift ---------- */
 .kw-seite{position:relative}
 .kw-stift-ebene{position:absolute;inset:0;width:100%;height:100%;z-index:6;pointer-events:none;overflow:visible}
-body.kw-stift-an .kw-stift-ebene{pointer-events:auto;cursor:crosshair;touch-action:none}
-body.kw-stift-an .kw-feld-kopf,body.kw-stift-an .kw-dock,body.kw-stift-an .kw-mini-timer{opacity:0!important;pointer-events:none!important}
+body.kw-stift-an:not(.kw-stift-hand) .kw-stift-ebene{pointer-events:auto;cursor:crosshair;touch-action:none}
+body.kw-stift-an:not(.kw-stift-hand) :is(.kw-feld-kopf,.kw-dock,.kw-mini-timer){opacity:0!important;pointer-events:none!important}
 .kw-x-stift.an{background:var(--akzent)!important;color:#fff!important}
 .kw-stift-leiste{position:fixed;z-index:75;left:max(12px,env(safe-area-inset-left));top:50%;transform:translateY(-50%);display:flex;flex-direction:column;align-items:center;gap:4px;padding:6px;border-radius:18px;
   background:color-mix(in srgb,var(--karte) 94%,transparent);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);box-shadow:0 10px 32px rgba(30,38,51,.16),0 0 0 1px var(--linie);animation:kwPop .16s ease-out}
@@ -998,7 +1003,9 @@ body.kw-stift-an .kw-feld-kopf,body.kw-stift-an .kw-dock,body.kw-stift-an .kw-mi
 .kw-stift-leiste i{width:24px;height:1px;background:var(--linie);margin:2px 0}
 .kw-stift-leiste [data-tip]::after{top:50%;left:calc(100% + 8px);transform:translateY(-50%)}
 @media (max-width:600px){.kw-stift-leiste{top:auto;bottom:max(12px,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);flex-direction:row;max-width:calc(100vw - 16px);overflow-x:auto}.kw-stift-leiste button{width:36px;height:36px;flex:none}.kw-stift-leiste i{width:1px;height:22px;margin:0 2px}.kw-stift-leiste [data-tip]::after{display:none}}
-@media (max-width:440px){.kw-stift-leiste{gap:2px;padding:5px;overflow:visible}.kw-stift-leiste button{width:clamp(24px,calc((100vw - 64px) / 11),30px);height:32px;border-radius:10px}.kw-stift-leiste svg{width:18px;height:18px}.kw-stift-leiste .farbe span{width:17px;height:17px}.kw-stift-leiste i{margin:0 1px}}
+@media (max-width:440px){.kw-stift-leiste{gap:2px;padding:5px;overflow:visible}.kw-stift-leiste button{width:clamp(23px,calc((100vw - 66px) / 12),30px);height:32px;border-radius:10px}.kw-stift-leiste svg{width:18px;height:18px}.kw-stift-leiste .farbe span{width:17px;height:17px}.kw-stift-leiste i{margin:0 1px}}
+/* Handy: mit der Hand klappt die Leiste klein nach oben, sonst läge sie auf den Knöpfen unten */
+@media (max-width:600px){body.kw-stift-hand .kw-stift-leiste{top:calc(env(safe-area-inset-top) + 44px);bottom:auto;padding:3px}body.kw-stift-hand .kw-stift-leiste>:not([data-h],[data-w="stift"],[data-aus]){display:none}}
 .kw-bl-flaeche svg{fill:#16202b;stroke:none;stroke-width:0;stroke-linecap:butt;stroke-linejoin:miter}
 
 /* ---------- Thema (js/klasse/thema.js): Übersicht, Thema mit Reitern, Bild groß, Blatt/Spiel eingebettet ---------- */

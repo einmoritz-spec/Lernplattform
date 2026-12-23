@@ -280,7 +280,7 @@
     const ein = $("#kwPw", o), ok = async () => {
       if (!ein.value) return;
       $("[data-ok]", o).disabled = true;
-      try { const p = await entschluesseln(text, ein.value); ovZu(true); einbauen(p); }
+      try { const p = await entschluesseln(text, ein.value); ovZu(true); await einbauen(p); }
       catch { $("[data-ok]", o).disabled = false; $(".kw-pw-fehler", o).hidden = false; ein.select(); }
     };
     $("[data-ok]", o).onclick = ok; $(".kw-ov-zu", o).onclick = () => ovZu(true);
@@ -296,6 +296,51 @@
     if (art === "klasse") Object.assign(p, { kinder: k.kinder, spalten: k.spalten, regeln: k.regeln, teams: k.teams || [], fest: k.fest || null, weg: k.weg });
     return p;
   }
+  /* ---------- Blätter und eigene Bilder, die die Einrichtung zeigt ----------
+     Die Karten merken sich nur Verweise (Blatt-Nummer, „idb:…“). Beim Teilen geht der Inhalt selbst mit. */
+  const ersetzeTexte = (o, f) => {
+    if (typeof o === "string") return f(o);
+    if (Array.isArray(o)) return o.map(x => ersetzeTexte(x, f));
+    if (o && typeof o === "object") return Object.fromEntries(Object.entries(o).map(([k, v]) => [k, ersetzeTexte(v, f)]));
+    return o;
+  };
+  async function beigaben(p) {
+    await window.ABSpeicher?.init().catch(() => { });
+    const ids = new Set((window.ABSpeicher?.liste() || []).map(d => d.id)), blaetter = new Set(), bilder = new Set();
+    ersetzeTexte([p.einst, p.ablauf], t => { if (t.startsWith("idb:")) bilder.add(t); else if (ids.has(t)) blaetter.add(t); return t; });
+    const out = {};
+    if (blaetter.size) out.blaetter = [...blaetter].map(id => ABSpeicher.holen(id));
+    const daten = {};
+    for (const src of bilder) { const d = await window.TafelBild?.url(src).catch(() => ""); if (d) daten[src] = d; }
+    if (Object.keys(daten).length) out.bilder = daten;
+    return out;
+  }
+  const gleichesBlatt = (a, b) => JSON.stringify([a.name, a.s, a.bs, a.frei]) === JSON.stringify([b.name, b.s, b.bs, b.frei]);
+  /* mitgeschickte Blätter und Bilder hier ablegen; Vorhandenes wird nie überschrieben */
+  async function beigabenHolen(p) {
+    const neu = new Map();
+    for (const [src, d] of Object.entries(p.bilder || {}).slice(0, 60)) {
+      if (!/^idb:[a-z0-9]+$/i.test(src) || !/^data:image\/[\w+.-]+;base64,/.test(d)) continue;
+      const hier = await window.TafelBild?.ablegen(src, d).catch(() => null);
+      if (hier && hier !== src) neu.set(src, hier);
+    }
+    const blaetter = Array.isArray(p.blaetter) ? p.blaetter.slice(0, 40) : [];
+    if (blaetter.length && window.ABSpeicher) {
+      await ABSpeicher.init();
+      for (const roh of blaetter) {
+        if (!roh || !/^[\w-]+$/.test(roh.id) || !Array.isArray(roh.bs) || !roh.s || typeof roh.s !== "object") continue;
+        const d = { ...roh, frei: Array.isArray(roh.frei) ? roh.frei : [] }, da = ABSpeicher.holen(d.id);
+        if (da) { if (gleichesBlatt(da, d)) continue; d.id = uid(); neu.set(roh.id, d.id); }
+        await ABSpeicher.zurueck(d);
+      }
+    }
+    const um = o => ersetzeTexte(o, t => neu.get(t) || t);
+    if (p.einst) p.einst = um(p.einst);
+    if (p.ablauf) p.ablauf = um(p.ablauf);
+    /* eigene Bilder auch unter „Zuletzt an der Tafel“ führen */
+    const bilder = o => { if (!o || typeof o !== "object") return; if (typeof o.src === "string" && o.src.startsWith("idb:")) window.TafelBild?.aufnehmen(o); Object.values(o).forEach(bilder); };
+    bilder(p.einst);
+  }
   /* Sitzpläne aus einem Link oder einer Datei: nur bekannte Felder */
   function sitzPruefen(s) {
     if (!s || !Array.isArray(s.plaene)) return null;
@@ -307,11 +352,12 @@
   /* übernommen wird immer als neue Klasse – vorhandene werden nie überschrieben */
   async function uebernehmen(text) {
     if (text[0] === "v") { if (kannKrypto()) passwortFragen(text); else hinweis("Hier nicht möglich", TEILEN); return; }
-    try { einbauen(await entpacken(text)); } catch { hinweis("Link unvollständig", TEILEN); }
+    try { await einbauen(await entpacken(text)); } catch { hinweis("Link unvollständig", TEILEN); }
   }
-  function einbauen(p) {
+  async function einbauen(p) {
     try {
       if (!p || typeof p !== "object") throw 0;
+      await beigabenHolen(p).catch(e => console.error(e));
       const k = neueKlasse(String(p.name || "Geteilte Klasse").slice(0, 40));
       if (D.klassen.some(x => x.name === k.name)) k.name += " (geteilt)";
       if (p.einst && typeof p.einst === "object") k.einst = p.einst;
@@ -342,38 +388,77 @@
   }
   /* online die eigene Adresse; in der Windows-App (app://) die Website, sonst wäre der QR-Code am Handy nutzlos (gemeinsam/fachwahl.js) */
   const tafelBasis = () => window.LernplattformFachwahl?.adresse?.() || location.origin + location.pathname;
+  /* Links bis hierhin kommen auch durch Messenger heil an; alles Größere geht als Datei */
+  const LINKMAX = 60000;
+  const dateiName = k => ("Tafeltool " + (k?.name || "")).replace(/[^\p{L}\p{N} _.-]+/gu, " ").replace(/\s+/g, " ").trim();
+  function dateiOeffnen() {
+    const inp = document.createElement("input"); inp.type = "file"; inp.accept = ".tafel,.txt,text/plain";
+    inp.onchange = async () => {
+      const t = (await inp.files[0]?.text().catch(() => ""))?.trim();
+      if (!t) return;
+      if (!/^[vzj][\w-]+$/.test(t)) { hinweis("Keine Tafel-Datei", TEILEN); return; }
+      ovZu(true); uebernehmen(t);
+    };
+    inp.click();
+  }
   function teilen() {
     const k = klasse(), kannSenden = !!navigator.share;
-    let art = k ? "einr" : "tool", nur = true, url = "", lauf = 0;
+    let art = k ? "einr" : "tool", nur = true, url = "", datei = "", lauf = 0;
+    const probe = () => new File(["x"], "Tafel.txt", { type: "text/plain" });
+    const kannDatei = !!navigator.canShare?.({ files: [probe()] });
+    const zahl = (n, ein, viele) => `${n} ${n === 1 ? ein : viele}`;
     const o = ov(`<div class="kw-ov-kopf"><b>Teilen</b><button class="kw-ov-zu" aria-label="Schließen">${ic("M6 6l12 12M18 6 6 18")}</button></div>
       <div class="kw-te">
         <div class="kw-te-links">
           <div class="kw-te-wahl">
             <button data-a="tool"><b>Nur das Tafeltool</b><small>leer</small></button>
-            ${k ? `<button data-a="einr"><b>Mit Einrichtung</b><small>Einstellungen, Tagesplan, Tische · ohne Namen</small></button>
+            ${k ? `<button data-a="einr"><b>Mit Einrichtung</b><small>Einstellungen, Tagesplan, Tische, Blätter · ohne Namensliste</small></button>
             ${kannKrypto() ? `<button data-a="klasse"><b>Mit ${/^klasse\b/i.test(k.name) ? "" : "Klasse "}${esc(k.name)}</b><small>alles, auch die ${k.kinder.length} Namen · verschlüsselt</small></button>` : ""}` : ""}
           </div>
           <div class="kw-pw" data-pwzeile hidden><input type="password" id="kwTePw" autocomplete="new-password" autocapitalize="off" spellcheck="false" placeholder="Passwort festlegen (mind. 6 Zeichen)">
             <button class="kw-rund" data-auge data-tip="Passwort zeigen">${ic(AUGE)}</button></div>
           <label class="kw-pop-schalter"><input type="checkbox" checked data-nur><span></span>Öffnet nur das Tafeltool, ohne Portal</label>
-          <div class="kw-te-knoepfe"><button class="kw-knopf haupt" data-kopieren>${ic("M9 9h10v11H9zM5 15V4h10")}Link kopieren</button>
+          <div class="kw-te-dabei" hidden></div>
+          <div class="kw-te-knoepfe" data-dateizeile hidden><button class="kw-knopf haupt" data-datei>${ic("M12 4v11M7 11l5 5 5-5M4 19h16")}Datei speichern</button>
+            ${kannDatei ? `<button class="kw-knopf" data-dateisenden>${ic(TEILEN)}Datei senden</button>` : ""}</div>
+          <div class="kw-te-knoepfe"><button class="kw-knopf haupt" data-kopieren>${ic("M9 9h10v11H9zM5 15V4h10")}<span>Link kopieren</span></button>
             ${kannSenden ? `<button class="kw-knopf" data-senden>${ic(TEILEN)}Senden</button>` : ""}</div>
+          <button class="kw-te-oeffnen" data-oeffnen>Datei öffnen</button>
         </div>
         <div class="kw-te-qr"></div>
       </div>`, "kw-teilen");
-    const bereit = an => { $$("[data-kopieren], [data-senden]", o).forEach(b => b.disabled = !an); if (!an) { url = ""; $(".kw-te-qr", o).innerHTML = ""; } };
+    const bereit = an => { $$("[data-kopieren], [data-senden], [data-datei], [data-dateisenden]", o).forEach(b => b.disabled = !an); if (!an) { url = ""; $(".kw-te-qr", o).innerHTML = ""; } };
+    /* Was geht mit? Passt es nicht in einen Link, gibt es die Datei (vollständig) und daneben den Link ohne Blätter und Bilder */
+    const zeigeDabei = (p, zuGross) => {
+      const d = $(".kw-te-dabei", o), namen = (p?.blaetter || []).map(b => `„${b.s?.titel || b.name}“`), n = Object.keys(p?.bilder || {}).length;
+      const liste = [namen.length > 3 ? zahl(namen.length, "Blatt", "Blätter") : namen.join(", "), n ? zahl(n, "Bild", "Bilder") : ""].filter(Boolean).join(", ");
+      d.hidden = !liste; d.textContent = zuGross ? `Zu groß für einen Link: ${liste}` : `Dabei: ${liste}`; d.classList.toggle("gross", zuGross);
+      $("[data-dateizeile]", o).hidden = !zuGross;
+      $("[data-senden]", o)?.toggleAttribute("hidden", zuGross);   // „Senden“ und QR-Code gäben unbemerkt nur den Teil ohne sie weiter
+      $("[data-kopieren]", o).classList.toggle("haupt", !zuGross);
+      $("[data-kopieren] span", o).textContent = zuGross ? "Link ohne sie" : "Link kopieren";
+    };
     async function neu() {
       const meins = ++lauf;
       $$("[data-a]", o).forEach(b => b.classList.toggle("an", b.dataset.a === art));
       $("[data-pwzeile]", o).hidden = art !== "klasse";
       const pw = $("#kwTePw", o).value;
-      if (art === "klasse" && pw.length < 6) { bereit(false); return; } // ohne Passwort gibt es keinen Link mit Namen
-      bereit(false);
-      const daten = art === "tool" || !k ? "" : "?k=" + (art === "klasse" ? await verschluesseln(paketVon(k, art), pw) : await packen(paketVon(k, art)));
-      const u = tafelBasis() + (nur ? "?tafel" : "") + "#/klasse/" + (aktivW || "timer") + daten;
+      if (art === "klasse" && pw.length < 6) { bereit(false); zeigeDabei(null, false); return; } // ohne Passwort gibt es keinen Link mit Namen
+      bereit(false); datei = "";
+      const basis = tafelBasis() + (nur ? "?tafel" : "") + "#/klasse/" + (aktivW || "timer");
+      let u = basis, voll = null, zuGross = false;
+      if (art !== "tool" && k) {
+        const nackt = paketVon(k, art), dazu = await beigaben(nackt), fest = p => art === "klasse" ? verschluesseln(p, pw) : packen(p);
+        voll = { ...nackt, ...dazu };
+        let daten = await fest(voll);
+        if ((dazu.blaetter || dazu.bilder) && basis.length + daten.length > LINKMAX) { zuGross = true; datei = daten; daten = await fest(nackt); }
+        u = basis + "?k=" + daten;
+      }
+      if (meins !== lauf) return;
+      zeigeDabei(voll, zuGross);
       await qrLib(); if (meins !== lauf) return;
-      url = u; $$("[data-kopieren], [data-senden]", o).forEach(b => b.disabled = false);
-      $(".kw-te-qr", o).innerHTML = typeof qrcode === "function" ? qrSvg(u) : "";
+      url = u; $$("[data-kopieren], [data-senden], [data-datei], [data-dateisenden]", o).forEach(b => b.disabled = false);
+      $(".kw-te-qr", o).innerHTML = typeof qrcode === "function" && !zuGross ? qrSvg(u) : "";
     }
     let pwT = 0;
     $("#kwTePw", o).oninput = () => { clearTimeout(pwT); bereit(false); ++lauf; pwT = setTimeout(neu, 400); };
@@ -381,8 +466,14 @@
     o.onclick = async e => {
       const a = e.target.closest("[data-a]"); if (a) { art = a.dataset.a; neu(); if (art === "klasse") $("#kwTePw", o).focus(); return; }
       if (e.target.closest("[data-auge]")) { const i = $("#kwTePw", o); i.type = i.type === "password" ? "text" : "password"; return; }
-      if (!url && e.target.closest("[data-kopieren], [data-senden]")) return;
+      if (!url && e.target.closest("[data-kopieren], [data-senden], [data-datei], [data-dateisenden]")) return;
       if (e.target.closest(".kw-ov-zu")) { ovZu(); return; }
+      if (e.target.closest("[data-oeffnen]")) { dateiOeffnen(); return; }
+      if (e.target.closest("[data-datei]")) {
+        const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([datei], { type: "text/plain" })); a.download = dateiName(k) + ".tafel"; a.click();
+        setTimeout(() => URL.revokeObjectURL(a.href), 30000); ovZu(); hinweis("Datei gespeichert", TEILEN); return;
+      }
+      if (e.target.closest("[data-dateisenden]")) { try { await navigator.share({ title: "Tafeltool", files: [new File([datei], dateiName(k) + ".txt", { type: "text/plain" })] }); ovZu(); } catch { } return; }
       if (e.target.closest("[data-kopieren]")) { try { await navigator.clipboard.writeText(url); ovZu(); hinweis("Link kopiert", TEILEN); } catch { prompt("Link:", url); } }
       if (e.target.closest("[data-senden]")) { try { await navigator.share({ title: "Tafeltool", url }); ovZu(); } catch { } }
     };

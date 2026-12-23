@@ -213,7 +213,7 @@
     /* Tippen: heran (2,5×) an der Stelle bzw. wieder heraus; herangezoomt ziehen = verschieben */
     function zoomBinden() {
       const r = $(".kw-bi-rahmen", el); let p = null;
-      r.onpointerdown = ev => { if (document.body.classList.contains("kw-stift-an")) return; p = { x: ev.clientX, y: ev.clientY, zx: z.x, zy: z.y, weg: 0 }; r.setPointerCapture(ev.pointerId); };
+      r.onpointerdown = ev => { if (window.KL.stift?.zeichnet) return; p = { x: ev.clientX, y: ev.clientY, zx: z.x, zy: z.y, weg: 0 }; r.setPointerCapture(ev.pointerId); };
       r.onpointermove = ev => { if (!p) return; const dx = ev.clientX - p.x, dy = ev.clientY - p.y; p.weg = Math.max(p.weg, Math.hypot(dx, dy)); if (z.s > 1 && p.weg > 6) zoom({ s: z.s, x: p.zx + dx, y: p.zy + dy }, false); };
       r.onpointerup = ev => {
         if (!p) return; const war = p; p = null; if (war.weg > 6) return;

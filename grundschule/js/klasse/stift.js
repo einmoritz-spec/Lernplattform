@@ -1,13 +1,14 @@
 /* Stift fürs Tafeltool: über jedem Feld (bzw. dem einzelnen Werkzeug) eine durchsichtige Zeichenebene – umkreisen, unterstreichen, annotieren.
-   An/aus: Knopf oben rechts oder Taste „s“. Werkzeuge: Stift, Marker, Radierer (ganze Striche), Rückgängig, Alles löschen; vier Farben, zwei Stärken.
+   An/aus: Knopf oben rechts oder Taste „s“. Werkzeuge: Hand (aufdecken, blättern, ziehen – Striche bleiben sichtbar), Stift, Marker, Radierer (ganze Striche), Rückgängig, Alles löschen; vier Farben, zwei Stärken.
    Striche gehören zur Karte im Feld (wandern bei anderer Feldgröße mit, kommen zurück, wenn die Karte wieder gezeigt wird); auf einem
    Arbeitsblatt (.kw-stift-ziel) hängen sie am Blatt selbst – an der Aufgabe bzw. Seite, auch beim Heranzoomen. Gespeichert je Klasse,
    nur auf diesem Gerät (gsp.tafelstift); „Alles löschen“ räumt die gezeigten Karten leer. Mit einem echten Stift zeichnet nur der Stift (Handballen stört nicht).
    Plan: plan/TAFELTOOL_PLAN.md, Abschnitt 8. */
 (() => {
   const { $, $$, ic } = KL;
+  const HAND = '<path d="M18 11V6a2 2 0 0 0-4 0v5M14 10V4a2 2 0 0 0-4 0v6M10 10.500V6a2 2 0 0 0-4 0v8"/><path d="M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.800 0-4.500-.9-6-2.3l-3.600-3.600a2 2 0 0 1 2.800-2.800L7 15"/>';
   const FARBEN = [["Schwarz", "#1e2633"], ["Rot", "#d63a2f"], ["Blau", "#2d6cdf"], ["Grün", "#1f9a5a"]];
-  const S = { an: false, werkzeug: "stift", farbe: 1, dick: false };
+  const S = { an: false, hand: false, werkzeug: "stift", farbe: 1, dick: false };
   /* Schlüssel der Karte → [{ werkzeug, farbe, b (Breite rel. zur Höhe), p: [[x,y] 0…1] }], je Klasse */
   const LS = "gsp.tafelstift";
   let alle = null;
@@ -72,7 +73,7 @@
     let aktiv = null, id = null;
     const pos = ev => { const r = e.getBoundingClientRect(); return [(ev.clientX - r.left) / r.width, (ev.clientY - r.top) / r.height]; };
     e.addEventListener("pointerdown", ev => {
-      if (!S.an) return;
+      if (!S.an || S.hand) return;
       if (ev.pointerType === "pen") stiftGesehen = Date.now();
       // Handballen: Berührungen mit großer Fläche und Finger kurz nach dem Stift ignorieren
       if (ev.pointerType === "touch" && (Date.now() - stiftGesehen < 4000 || ev.width > 40 || ev.height > 40)) return;
@@ -92,8 +93,8 @@
     e.addEventListener("pointermove", ev => {
       if (!aktiv || ev.pointerId !== id) return;
       if (aktiv.radier) { radieren(e, ev); return; }
-      const evs = ev.getCoalescedEvents?.() || [ev];
-      evs.forEach(x => { const p = pos(x), l = aktiv.p[aktiv.p.length - 1]; if (Math.hypot(p[0] - l[0], p[1] - l[1]) > .0015) aktiv.p.push(p); });
+      const evs = ev.getCoalescedEvents?.();   // bei Eingaben vom Pult leer
+      (evs?.length ? evs : [ev]).forEach(x => { const p = pos(x), l = aktiv.p[aktiv.p.length - 1]; if (Math.hypot(p[0] - l[0], p[1] - l[1]) > .0015) aktiv.p.push(p); });
       zeichneAktiv(e);
     });
     const ende = ev => {
@@ -118,9 +119,11 @@
   }
 
   /* ---------- an/aus und Leiste ---------- */
-  function schalten(an = !S.an) {
-    S.an = an;
+  function schalten(an = !S.an, fern = false) {
+    S.an = an; S.hand = false;
     document.body.classList.toggle("kw-stift-an", an);
+    document.body.classList.remove("kw-stift-hand");
+    document.body.classList.toggle("kw-stift-fern", an && fern);
     if (an) { ebenen(); zeigeLeiste(); } else leiste?.remove(), leiste = null;
     KL.obenNeu?.();
   }
@@ -129,7 +132,7 @@
     if (leiste?.isConnected) { leisteNeu(); return; }
     leiste = document.createElement("div"); leiste.className = "kw-stift-leiste";
     const wz = [["stift", "Stift", "M4 20l4-1 11-11-3-3L5 16zM14 6l3 3"], ["marker", "Marker", `<rect x="9" y="2.5" width="6" height="11" rx="1.5"/><path d="M9 13.5l1 3h4l1-3M10.5 16.5v2.5l3-1.2v-1.3"/><path d="M4 21.5h16" style="stroke-width:2.6;opacity:.4"/>`], ["radierer", "Radierer", "M8 20h12M5 15l9-9 5 5-9 9H8z"]];
-    leiste.innerHTML = `${wz.map(([k, n, d]) => `<button data-w="${k}" class="${S.werkzeug === k ? "an" : ""}" data-tip="${n}">${ic(d)}</button>`).join("")}
+    leiste.innerHTML = `<button data-h data-tip="Hand: aufdecken und blättern">${ic(HAND)}</button>${wz.map(([k, n, d]) => `<button data-w="${k}" data-tip="${n}">${ic(d)}</button>`).join("")}
       <i></i>${FARBEN.map(([n, f], i) => `<button data-f="${i}" class="farbe ${S.farbe === i ? "an" : ""}" style="--f:${f}" data-tip="${n}"><span></span></button>`).join("")}
       <button data-d>${ic("M5 12h14")}</button>
       <i></i><button data-u data-tip="Rückgängig">${ic("M9 14L4 9l5-5M4 9h10a6 6 0 0 1 0 12h-3")}</button>
@@ -138,18 +141,24 @@
     document.body.append(leiste); leisteNeu();
     leiste.onclick = ev => {
       const b = ev.target.closest("button"); if (!b) return;
-      if (b.dataset.w) S.werkzeug = b.dataset.w;
-      else if (b.dataset.f) { S.farbe = +b.dataset.f; if (S.werkzeug === "radierer") S.werkzeug = "stift"; }
-      else if ("d" in b.dataset) S.dick = !S.dick;
-      else if ("u" in b.dataset) { rueck(); return; }
-      else if ("x" in b.dataset) { const da = ebenen().filter(e => striche.get(schluessel(e))?.length); merkeSchritt(da.map(vorher)); da.forEach(e => { striche.set(schluessel(e), []); neu(e); }); return; }
-      else if ("aus" in b.dataset) { schalten(false); return; }
-      leisteNeu();
+      if ("h" in b.dataset) hand(true);
+      else if (b.dataset.w) waehle(b.dataset.w);
+      else if (b.dataset.f) farbe(+b.dataset.f);
+      else if ("d" in b.dataset) { S.dick = !S.dick; leisteNeu(); }
+      else if ("u" in b.dataset) rueck();
+      else if ("x" in b.dataset) leeren();
+      else if ("aus" in b.dataset) schalten(false);
     };
   }
+  /* Hand: der Stift bleibt an, aber Tippen und Ziehen gelten wieder dem Inhalt */
+  function hand(an) { S.hand = an; document.body.classList.toggle("kw-stift-hand", an); leisteNeu(); }
+  function waehle(w) { S.werkzeug = w; hand(false); }
+  function farbe(i) { S.farbe = i; if (S.werkzeug === "radierer") S.werkzeug = "stift"; hand(false); }
+  function leeren() { const da = ebenen().filter(e => striche.get(schluessel(e))?.length); merkeSchritt(da.map(vorher)); da.forEach(e => { striche.set(schluessel(e), []); neu(e); }); }
   function leisteNeu() {
     if (!leiste) return;
-    $$("[data-w]", leiste).forEach(b => b.classList.toggle("an", b.dataset.w === S.werkzeug));
+    $("[data-h]", leiste).classList.toggle("an", S.hand);
+    $$("[data-w]", leiste).forEach(b => b.classList.toggle("an", !S.hand && b.dataset.w === S.werkzeug));
     $$("[data-f]", leiste).forEach(b => b.classList.toggle("an", +b.dataset.f === S.farbe));
     const d = $("[data-d]", leiste); d.classList.toggle("an", S.dick); d.dataset.tip = S.dick ? "Dünn" : "Dick";
     const svg = $("svg", d); if (svg) svg.style.strokeWidth = S.dick ? 4.5 : 2;
@@ -182,5 +191,17 @@
   }, true);
   addEventListener("hashchange", () => { if (!/^#\/klasse/.test(location.hash) && S.an) schalten(false); });
 
-  KL.stift = { schalten, get an() { return S.an; }, ic: "M4 20l4-1 11-11-3-3L5 16zM14 6l3 3" };
+  /* Bedienung vom Pult (js/bildschirm.js): an/aus, Werkzeug, Farbe – die Leiste bleibt dabei auf der großen Tafel unsichtbar */
+  function fern(tun, wert) {
+    if (tun === "an") schalten(true, true);
+    else if (tun === "aus") schalten(false);
+    else if (!S.an) return;
+    else if (tun === "hand") hand(true);
+    else if (tun === "wz" && ["stift", "marker", "radierer"].includes(wert)) waehle(wert);
+    else if (tun === "farbe" && FARBEN[wert]) farbe(wert);
+    else if (tun === "dick") { S.dick = !S.dick; leisteNeu(); }
+    else if (tun === "rueck") rueck();
+    else if (tun === "leeren") leeren();
+  }
+  KL.stift = { schalten, fern, FARBEN, get an() { return S.an; }, get zeichnet() { return S.an && !S.hand; }, stand: () => ({ ...S }), ic: "M4 20l4-1 11-11-3-3L5 16zM14 6l3 3" };
 })();
