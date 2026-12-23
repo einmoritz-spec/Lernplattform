@@ -1,0 +1,72 @@
+/* Themenseite, Reiter „Zeitschriften“ (js/thema-hefte.js) */
+.th-reiter small{margin-left:6px;font-size:12.5px;font-weight:700;color:var(--hell);font-variant-numeric:tabular-nums}
+.th-reiter .r-kurz{display:none}
+.th-leiste{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 20px;margin-bottom:26px}
+.th-rubriken{display:flex;flex-wrap:wrap;gap:6px;min-width:0}
+.th-rubriken button,.th-mat{display:inline-flex;align-items:center;height:36px;padding:0 13px;border-radius:99px;background:var(--flaeche);color:var(--grau);font-size:14px;font-weight:700;white-space:nowrap;cursor:pointer}
+.th-rubriken small{margin-left:6px;font-size:13px;font-weight:600;opacity:.75;font-variant-numeric:tabular-nums}
+.th-rubriken button[aria-pressed=true]{background:var(--akzent);color:#fff}
+.th-rubriken button:disabled{opacity:.45;cursor:default}
+.th-suchen{display:flex;align-items:center;gap:12px}
+.th-mat{gap:9px;padding:0 4px;background:none}
+.th-mat span{position:relative;width:34px;height:20px;border-radius:99px;background:color-mix(in srgb,var(--grau) 38%,transparent);transition:background .15s}
+.th-mat span::after{content:"";position:absolute;left:2px;top:2px;width:16px;height:16px;border-radius:50%;background:#fff;transition:transform .15s}
+.th-mat[aria-pressed=true]{color:var(--tinte)}
+.th-mat[aria-pressed=true] span{background:var(--akzent)}
+.th-mat[aria-pressed=true] span::after{transform:translateX(14px)}
+.th-such{display:flex;align-items:center;gap:8px;width:176px;height:38px;padding:0 11px;border-radius:11px;background:var(--karte);box-shadow:var(--schatten)}
+.th-such svg{width:17px;height:17px;flex:none;fill:none;stroke:var(--grau);stroke-width:2;stroke-linecap:round}
+.th-such input{flex:1;min-width:0;border:0;outline:0;padding:0;background:none;font:600 15px Nunito,system-ui,sans-serif;color:inherit}
+.th-such input::placeholder{color:var(--grau);opacity:1}
+.th-such:focus-within{box-shadow:0 0 0 2px var(--akzent)}
+.th-weg{display:grid;place-items:center;flex:none;width:28px;height:28px;margin-right:-6px}
+.th-weg[hidden]{display:none}
+.th-stand{margin:-12px 0 20px;font-size:14px;font-weight:600;color:var(--grau)}
+.th-gruppen{display:flex;flex-direction:column;gap:38px}
+.th-g h4{margin:0 0 4px;font-size:18px;line-height:1.3;font-weight:800;scroll-margin-top:calc(var(--kopf) + var(--unter) + var(--thk-klein,112px) + 18px)}
+.th-g h4 small{margin-left:8px;font-size:15px;font-weight:700;color:var(--grau)}
+.th-l{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,430px),1fr));column-gap:36px;margin:0;padding:0;list-style:none}
+.th-z{display:grid;grid-template-columns:46px minmax(0,1fr) auto;gap:0 14px;align-items:start;margin:0;padding:14px 0;border-bottom:1px solid var(--linie);cursor:pointer}
+.th-c{display:block;width:46px;aspect-ratio:.708;border-radius:4px;overflow:hidden;background:var(--zs);box-shadow:0 0 0 .5px rgba(30,38,51,.18),0 3px 8px -3px rgba(30,38,51,.3)}
+.th-c img{display:block;width:100%;height:100%;object-fit:cover;object-position:top}
+.th-titel{display:block;width:100%;padding:0;text-align:left;font-size:15.5px;line-height:1.35;font-weight:800;color:var(--tinte);cursor:pointer;text-wrap:pretty;overflow-wrap:break-word}
+.th-kurz{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;margin:2px 0 0;font-size:14px;line-height:1.45;color:var(--grau)}
+.th-fuss{margin-top:5px;font-size:13px;line-height:1.4;font-weight:600;color:var(--grau)}
+.th-fuss span:not(:last-child)::after{content:"·";margin:0 3px 0 6px}
+.th-r{display:flex;align-items:center;gap:8px}
+.th-pfeil{display:grid;place-items:center;width:18px;height:26px}
+.th-pfeil svg{width:15px;height:15px;fill:none;stroke:var(--hell);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;transition:transform .15s}
+.th-z.nur .th-r{margin-right:26px}
+.th-z.offen{cursor:default}
+.th-z.offen .th-pfeil{cursor:pointer}
+.th-z.offen .th-pfeil svg{transform:rotate(90deg)}
+.th-z.offen .th-t{grid-column:2/4}
+.th-z.offen .th-r{grid-column:3;grid-row:1}
+.th-z.offen .th-t{grid-row:1}
+.th-z.offen .th-titel{padding-right:96px}
+.th-mehr{margin:6px 0 10px;font-size:15px;line-height:1.55;cursor:auto}
+.th-mehr p{margin:0 0 8px}
+.th-noetig{color:var(--grau);font-size:14px}
+.th-tun{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.th-auch{display:flex;flex-wrap:wrap;align-items:center;gap:6px;font-size:13px;font-weight:600;color:var(--grau)}
+.th-alle{margin-top:12px;height:38px;padding:0 15px;border-radius:11px;background:var(--akzent-hell);color:var(--akzent);font-size:14.5px;font-weight:800;cursor:pointer}
+.th-leer{margin:10px 0;font-size:15.5px;color:var(--grau)}
+:is(.th-rubriken,.th-suchen,.th-g) :is(button,a):focus-visible{outline:2.5px solid var(--akzent);outline-offset:2px;border-radius:8px}
+/* Verweis im Reiter „Unterricht“ */
+.th-verweis{display:flex;align-items:center;gap:12px;width:100%;margin:0 0 22px;padding:13px 16px;border-radius:12px;background:var(--akzent-hell);color:var(--akzent);font-size:15.5px;font-weight:800;text-align:left;cursor:pointer}
+.th-verweis svg{width:18px;height:18px;margin-left:auto;flex:none;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+@media (hover:hover){.th-rubriken button:not(:disabled,[aria-pressed=true]):hover,.th-mat:hover{color:var(--tinte)}.th-z:not(.offen):hover .th-titel{color:var(--akzent)}.th-alle:hover,.th-verweis:hover{filter:brightness(.97)}}
+@media (max-width:700px){
+  .thema-kopf .th-reiter:has([data-g=hefte]) a{padding-left:5px;padding-right:5px;font-size:13.5px}
+  .th-reiter small,.th-reiter .r-lang{display:none}.th-reiter .r-kurz{display:inline}
+  .th-leiste{gap:12px;margin-bottom:22px}
+  .th-rubriken{flex-wrap:nowrap;width:calc(100% + 32px);margin:0 -16px;padding:3px 16px;overflow-x:auto;scrollbar-width:none}
+  .th-rubriken::-webkit-scrollbar{display:none}
+  .th-rubriken button{height:40px;flex:none}
+  .th-suchen{width:100%;min-width:0;flex-direction:row-reverse}
+  .th-such{flex:1;min-width:0;width:auto;height:44px}.th-such input{font-size:16px}.th-weg{width:36px;height:36px}.th-mat{height:44px}
+  .th-z{column-gap:12px}.th-alle{width:100%;height:44px}
+  .th-z .hm-knopf{height:32px}
+}
+@media print{.th-leiste,.th-alle,.th-verweis,.th-pfeil{display:none}}
+@media (max-width:380px){.thema-kopf .th-reiter:has([data-g=hefte]) a{padding-left:4px;padding-right:4px;font-size:13px}}
