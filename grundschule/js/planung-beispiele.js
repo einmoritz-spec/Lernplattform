@@ -94,6 +94,21 @@
     return p;
   }
 
+  /* Datenschutz beim Export: Vornamen werden dort zu Anfangsbuchstaben. In unveränderten Sätzen einer Beispielstunde stehen aber
+     nur erfundene oder geschichtliche Namen („Pauls Entwurf“, „Carl Benz“) – die bleiben. Schon ein geändertes Wort hebt das auf. */
+  const TEXTE = new Map(), glatt = s => String(s ?? "").replace(/\s+/g, " ").replace(/ ([.,;:!?])/g, "$1").trim();
+  async function merken(thema) {
+    if (!thema || TEXTE.has(thema)) return;
+    const b = await holen(thema).catch(() => null); if (!b) return;
+    const l = [b.titel, ...(b.blaetter || []).map(x => x.name)], geh = x => { if (typeof x === "string") l.push(...x.replace(/\[\[[^\]]*\]\]/g, "").replace(/\*\*/g, "").split("\n")); else if (x && typeof x === "object") Object.values(x).forEach(geh); };
+    geh(b.plan); TEXTE.set(thema, l.map(glatt).filter(Boolean).join("\n"));
+  }
+  function original(text) {
+    if (!TEXTE.size) return false;
+    let s = String(text ?? ""); for (const p of L()?.P || []) for (const b of p.belege || []) s = s.split(b.t).join("");
+    s = glatt(s.replace(/\*\*/g, "").replace(/^\s*[–•-]\s+/, "")); return s.length > 9 && s.includes(" ") && [...TEXTE.values()].some(t => t.includes(s));
+  }
+
   /* ---------- Darstellung ---------- */
   const zeitband = ph => { const g = ph.reduce((a, x) => a + x[1], 0) || 1; return `<span class="pb-band" aria-hidden="true">${ph.map(([n, m]) => `<i style="flex:${m / g};background:${FARBEN[artVon(n)]}"></i>`).join("")}</span>`; };
   const artVon = n => window.PlanungVerlauf?.art(n) || (/einstieg|hinführ|ziel|motiv|vorphase|aktivier/i.test(n) ? "einstieg" : /reflexion|abschluss|ausblick/i.test(n) ? "reflexion" : /sicher|präsent|auswert/i.test(n) ? "sicherung" : /übung|transfer|anwend/i.test(n) ? "uebung" : /pause|beweg/i.test(n) ? "bewegung" : "erarbeitung");
@@ -182,6 +197,6 @@
     addEventListener("keydown", taste, true); document.body.append(h); zeig(0);
   }
 
-  window.Beispielstunden = { verzeichnis, holen, eintrag, uebernehmen, inhalt, leer, galerie, ansicht, themenKarte, adresse, aufloesen, belegText, paare,
+  window.Beispielstunden = { merken, original, verzeichnis, holen, eintrag, uebernehmen, inhalt, leer, galerie, ansicht, themenKarte, adresse, aufloesen, belegText, paare,
     ziel: z => { ZIEL = z; }, zeige: (el, thema) => thema ? ansicht(el, thema) : galerie(el) };
 })();

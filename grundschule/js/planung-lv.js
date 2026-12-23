@@ -75,6 +75,8 @@
       const alle = [...new Set([...echte, ...LV.vornamen])].sort((a, b) => b.length - a.length);
       AN = { key, re: new RegExp(`(?<![\\p{L}\\p{N}])(${alle.map(reEsc).join("|")})(s)?(?![\\p{L}\\p{N}])`, "gu"), echt: new Set(echte) };
     }
+    /* unveränderter Satz aus einer Beispielstunde: keine echten Kinder, außer der Name kommt in einer eigenen Klasse vor */
+    if (window.Beispielstunden?.original(s) && !(s.match(/\p{L}+/gu) || []).some(w => AN.echt.has(w) || AN.echt.has(w.replace(/s$/, "")))) return s;
     const schutz = []; (LV.vornamenAusnahmen || []).forEach(a => { s = s.split(a).join(`\u0001${schutz.push(a) - 1}\u0002`); });
     s = s.replace(/\d{1,2}\. ?Jan(?![\p{L}-])/gu, m => `\u0001${schutz.push(m) - 1}\u0002`); // Datum „4. Jan. 2027“ ist kein Vorname
     /* Kürzel; steht direkt danach schon ein Punkt (Satzende), entfällt der eigene */

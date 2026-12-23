@@ -96,7 +96,7 @@
   /* ---------- Word ---------- */
   async function erstellen(p, name, wahl = {}) {
     const { C, LIT, themaVon, einheitVon, datumDe, uhr, FACHNAME, docxLaden, herunterladen, dateiname } = L();
-    const D = await docxLaden();
+    const D = await docxLaden(); if (p.bsp) await window.Beispielstunden?.merken(p.bsp);
     const t = themaVon(p), ei = einheitVon(p);
     let td = null; if (t) { try { td = await C.thema(t.fach, t.id); } catch { } }
     const Q = quellen(C, zitierStil(wahl));
@@ -242,7 +242,7 @@
     const lz = [];
     const zielAbs = (txt, m, nrTxt) => {
       const et = ZW.etikett(m, L().fachVon(p));
-      const k = [...(nrTxt ? [run(nrTxt + " ", { bold: true })] : []), run(mitBeleg(txt, vgl(m))), ...(et ? [run(` [${et}]`)] : [])];
+      const k = [...(nrTxt ? [run(nrTxt + " ", { bold: true })] : []), run(mitBeleg(AN(txt), vgl(m)), { roh: true }), ...(et ? [run(` [${et}]`)] : [])];
       const out = [abs(k)];
       if (m?.diff?.an) { if (m.diff.basis) out.push(punkt([run("Basis: ", { italics: true }), run(m.diff.basis)])); if (m.diff.erw) out.push(punkt([run("Erweitert: ", { italics: true }), run(m.diff.erw)])); }
       return out;

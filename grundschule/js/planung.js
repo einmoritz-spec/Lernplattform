@@ -201,6 +201,7 @@
     const slot = kl && p.datum ? KL.tagesStunden(kl, p.datum).find(x => x.nr === KL.nrVon(p, kl)) : null;
     const terminText = p.datum ? [new Date(p.datum + "T12:00").toLocaleDateString("de-DE", { weekday: "short", day: "numeric", month: "numeric" }).replace(",", ""), slot ? slot.nr + ". Std." : "", p.beginn].filter(Boolean).join(" · ") : "Termin wählen";
     const nav = navEintraege(p, t, bz, sachHtml);
+    if (p.bsp) window.Beispielstunden?.merken(p.bsp);
     const bsp = t && window.Beispielstunden?.leer(p) ? await window.Beispielstunden.eintrag(p.thema) : null; // fertige Stunde zum Thema, solange hier noch nichts steht
     const navZu = (() => { try { return localStorage.getItem("gsp.planung.navzu") === "1"; } catch { return false; } })();
     el.innerHTML = `<div class="seite pl-ed" style="--f:var(--${t?.fach || "zs-fm"})">
