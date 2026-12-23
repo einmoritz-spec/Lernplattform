@@ -1,0 +1,435 @@
+{
+ "thema": "sachunterricht/magnetismus",
+ "titel": "Zwei Münzen, ein Magnet: Zieht er jedes Metall an?",
+ "kurz": "Die Kinder vermuten und prüfen, was am Magneten hängen bleibt, und entdecken an Münzen: Nicht jedes Metall wird angezogen.",
+ "klasse": "2",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "den Magnetismus mit Hilfe von Versuchen erforschen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-8",
+    "t": "physikalische und chemische Phänomene mit Hilfe von Versuchen und Experimenten erforschen in Bezug auf"
+   }
+  },
+  "kinderziel": "Heute finden wir heraus, was ein Magnet anzieht.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "anhand der Dinge aus der Forscherkiste",
+     "mass": "mit „ja“ oder „nein“",
+     "inhalt": "zu jedem Ding eine Vermutung",
+     "op": "abgeben"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit Bildkarten „bleibt hängen“ und „fällt ab“",
+     "erw": "mit einem Grund zu zwei Dingen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit einem großen Magneten",
+     "mass": "sorgfältig",
+     "inhalt": "die Dinge aus der Forscherkiste",
+     "op": "untersuchen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "I",
+    "quelle": {
+     "id": "th26-s-8",
+     "t": "unter Anleitung Beobachtungen, Versuche und Experimente planen und durchführen"
+    },
+    "diff": {
+     "an": true,
+     "basis": "mit einem Partner, der die Dinge einzeln zureicht",
+     "erw": "mit selbst gesuchten Dingen aus der Federmappe und einer Vermutung vorher"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in der Tabelle auf dem Forscherbogen",
+     "mass": "vollständig",
+     "inhalt": "die Dinge nach „angezogen“ und „nicht angezogen“",
+     "op": "sortieren"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den ersten fünf Dingen und Kreuzen",
+     "erw": "mit den Münzen und zwei eigenen Dingen in den freien Zeilen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Beispiel von Alufolie, Kupferdraht und Münzen",
+     "mass": "mit einem eigenen Satz",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "dass ein Magnet nicht alle Metalle anzieht"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Nicht jedes Metall …“",
+     "erw": "mit der Aufgabe, gemischte Münzen mit dem Magneten zu trennen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt eine 5-Cent- und eine 20-Cent-Münze auf den Teppich und berührt beide nacheinander mit einem großen Magneten. Sagt nichts.\nFragt: „Warum bleibt nur eine hängen? Beide sind doch aus Metall!“\nSammelt Ideen und schreibt die Forscherfrage auf: Was zieht ein Magnet an?",
+    "kinder": "Beobachten und staunen.\nÄußern Ideen, zum Beispiel „Die eine ist zu schwer“ oder „Sie ist aus einem anderen Metall“.\nLesen die Forscherfrage.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "großer Magnet, 5-Cent- und 20-Cent-Münze"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel mit der Forscherfrage"
+     }
+    ],
+    "kommentar": "Die Münzen widersprechen der Vorstellung, dass Magnete alles Metall anziehen. Dieser Widerspruch macht die Frage für die Kinder wichtig."
+   },
+   {
+    "phase": "Forschen: Die Forscherkiste",
+    "min": 18,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Versuch",
+     "Erkunden"
+    ],
+    "tz": [
+     1,
+     2,
+     3
+    ],
+    "lehrer": "Verteilt je Paar eine Forscherkiste und einen Magneten. Zeigt, wie ein Ding berührt und langsam angehoben wird.\nErinnert: „Erst vermuten, dann prüfen. Der Magnet bleibt weg von Uhren und Handys.“\nFragt Schnelle: „Findest du in deiner Federmappe etwas, das hängen bleibt?“",
+    "kinder": "Kreuzen erst an, was sie vermuten.\nPrüfen jedes Ding und kreuzen die Beobachtung an.\nVergleichen mit den Vermutungen und kreisen Überraschungen ein.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar: Forscherkiste mit Büroklammer, Eisennagel, Alufolie, Holzstück, Plastiklöffel, Papier, Kupferdraht, Glasmurmel und ein großer Magnet"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Vermutung und Beobachtung stehen nebeneinander, so sehen die Kinder selbst, wo sie sich geirrt haben. Kupfer und Aluminium sind die entscheidenden Gegenbeispiele [[moelmg 32–33]].",
+    "auftrag": [
+     "18 Minuten",
+     "Vermute, prüfe und kreuze an.",
+     "Zu zweit, abwechselnd prüfen und ankreuzen",
+     "Bilder an der Tafel, Partner",
+     "Fertig, wenn alle Zeilen beide Kreuze haben.",
+     "Vergleicht eure Kreuze miteinander.",
+     "Forscherbogen „Was zieht ein Magnet an?“"
+    ]
+   },
+   {
+    "phase": "Übung: Münzen-Detektive",
+    "min": 13,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Verteilt je Tisch eine Schale mit Münzen. Fragt: „Welche Münzen holt der Magnet heraus?“\nLässt die Tabelle ausfüllen und die Sternaufgabe wählen.\nHilft beim Wort Metall: „Alles Metall? Alle gleich?“",
+    "kinder": "Prüfen die Münzen und ordnen sie auf drei Häufchen: hängt fest, hängt ein wenig, hängt nicht.\nFüllen die Tabelle aus und lösen eine Sternaufgabe.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "je Tisch: Schale mit 1-, 2-, 5-, 10-, 20- und 50-Cent-Münzen, 1- und 2-Euro-Münzen"
+     },
+     {
+      "typ": "frei",
+      "name": "großer Magnet"
+     }
+    ],
+    "kommentar": "Die Münzen sehen alle nach Metall aus und verhalten sich doch verschieden [[moelmg 33]]. Das sichert die Einsicht an einem Alltagsding.",
+    "auftrag": [
+     "13 Minuten",
+     "Prüfe die Münzen, fülle die Tabelle aus und löse eine Sternaufgabe.",
+     "Zu zweit prüfen, dann allein schreiben",
+     "Münzbilder an der Tafel",
+     "Fertig, wenn jede Zeile ein Kreuz hat und eine Sternaufgabe gelöst ist.",
+     "Vergleiche mit einem anderen Paar.",
+     "Blatt „Münzen am Magneten“"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Hält noch einmal beide Münzen in die Höhe: „Was weißt du jetzt?“\nSchreibt mit den Kindern den Merksatz an die Tafel: Der Magnet zieht Eisen an. Nicht jedes Metall wird angezogen.\nLässt mit dem Daumen einschätzen: „Ich kann erklären, warum nur eine Münze hängen bleibt.“",
+    "kinder": "Erklären mit eigenen Worten und nennen Alufolie oder Kupfer als Beispiel.\nSchätzen sich ein.\nNennen, was sie überrascht hat.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "5-Cent- und 20-Cent-Münze, Magnet, Tafel mit Merksatz"
+     }
+    ],
+    "kommentar": "Die Stunde endet beim Ausgangsproblem. Der Merksatz bleibt an den Beispielen der Kinder festgemacht und nicht bloß als Wort."
+   }
+  ],
+  "material": "Für jedes Paar: Forscherkiste (Büroklammer, Eisennagel, Alufolie, Holzstück, Plastiklöffel, Papier, Kupferdraht, Glasmurmel) und ein großer Stabmagnet\nFür jeden Tisch: Schale mit Münzen von 1 Cent bis 2 Euro\nFür die Lehrkraft: großer Magnet, 5-Cent- und 20-Cent-Münze, Tafel\nBlätter: Forscherbogen und „Münzen am Magneten“ je Kind\nBildkarten „bleibt hängen“ und „fällt ab“, Bilder der Dinge und Münzen für die Tafel, Wortkarten anziehen, Magnet, Eisen, Metall, Timer\nVorher prüfen: Jedes Ding der Kiste und jede Münzsorte mit den Magneten ausprobieren.",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Ein Magnet zieht Eisen an, aber nicht jedes Metall. Pole, Magnetkraft durch Stoffe und Kompass folgen später.\n– Die Kinder kommen über Widerspruch zur Frage: Zwei Münzen verhalten sich verschieden.\n– Keine Regel „alles Metall“ und keine Regel „nur Silbernes“ stehen lassen, beides wird am Kupfer und Aluminium widerlegt.\n\nDifferenzierung\n– Basis: Bildkarten, fünf Dinge, Partnerhilfe, Sternaufgabe mit einem Stern.\n– Erweitert: Dinge aus der Federmappe, Münzen, Aufgaben mit zwei und drei Sternen.\n– Sprache: Die Wörter anziehen, Magnet, Eisen und Metall hängen mit Gegenstand an der Tafel.\n\nSicherheit\n– Nur große Magnete ausgeben, keine kleinen starken Kugelmagnete [[bauaa]].\n– Magnete nicht in Mund oder Nase, Abstand zu Uhren, Handys und Karten.\n– Verschluckt ein Kind einen Magneten: Notruf 112 [[kisiv]].\n\nWenn die Zeit knapp wird\n– Nur die Forscherkiste auswerten, die Münzen als Einstieg der nächsten Stunde nehmen.",
+  "sachanalyse": "Was der Magnet anzieht\n– Magnete ziehen Eisen, Nickel und Kobalt an und Gegenstände, die diese Stoffe enthalten, zum Beispiel Stahl [[leiin]]\n– Holz, Kork, Pappe und Kunststoff werden nicht angezogen [[moelmg 32–33]]\n– Auch andere Metalle wie Kupfer, Aluminium und Messing werden nicht angezogen [[moelmg 32–33]]\n– Bestimmte Edelstahlsorten enthalten Eisen und werden trotzdem nicht angezogen [[moelmg 18]]\n– Ein Magnet zieht 1-, 2- und 5-Cent-Stücke stark an, 1- und 2-Euro-Münzen schwach und 10-, 20- und 50-Cent-Stücke gar nicht [[moelmg 33]]\nWie Magnete wirken\n– Magnete wirken schon aus der Entfernung [[moelmg 18]]\n– Aus der Größe eines Magneten kann man nicht auf seine Stärke schließen [[moelmg 18]]\n– Magnete haben Nord- und Südpol: Gleiche Pole stoßen sich ab, ungleiche ziehen sich an [[leipm]]\nSicherheit\n– Zwei verschluckte kleine Magnete oder ein Magnet mit etwas aus Metall können sich im Körper anziehen und schwer verletzen [[bauaa]]\n– Hat ein Kind einen Magneten verschluckt, gilt immer Notruf 112 [[kisiv]]",
+  "lernvoraussetzungen": "Die Kinder kennen Magnete von Kühlschrank und Tafel. Viele glauben, dass alles Metall hängen bleibt. Vermuten und ankreuzen haben sie in einfachen Versuchen schon geübt. Die Wörter Eisen und Kupfer sind nicht allen geläufig.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Gegenstände benennen: Nagel, Büroklammer, Folie, Murmel",
+     "kb": "sach",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "eine Vermutung mit Kreuz festhalten und mit dem Ergebnis vergleichen",
+     "kb": "methode",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "zu zweit abwechselnd arbeiten",
+     "kb": "selbst",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "kurze Sätze mit „nicht“ sprechen",
+     "kb": "sach",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Magnete ziehen alle Metalle an."
+    },
+    {
+     "t": "Große und schwere Dinge bleiben nicht hängen, kleine schon."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Dinge vorab mit den Kindern benennen und Bildkarten dazulegen",
+     "art": "sprache"
+    },
+    {
+     "t": "Basisgruppe prüft zuerst fünf Dinge mit Partnerhilfe",
+     "art": "diff"
+    },
+    {
+     "t": "Sternaufgaben mit Münzen und Spardose für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Forscherkisten und Münzschalen vorher füllen, Magnete zählen und wieder einsammeln",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann anhand der Dinge aus der Forscherkiste mit „ja“ oder „nein“ zu jedem Ding eine Vermutung abgeben.",
+   "Der Schüler kann mit einem großen Magneten sorgfältig die Dinge aus der Forscherkiste untersuchen.",
+   "Der Schüler kann in der Tabelle auf dem Forscherbogen vollständig die Dinge nach „angezogen“ und „nicht angezogen“ sortieren.",
+   "Der Schüler kann am Beispiel von Alufolie, Kupferdraht und Münzen mit einem eigenen Satz erklären, dass ein Magnet nicht alle Metalle anzieht."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Forscherbogen: Was zieht ein Magnet an?",
+   "s": {
+    "titel": "Was zieht ein Magnet an?",
+    "groesse": 15,
+    "lin": "2"
+   },
+   "bs": [
+    {
+     "anw": "Vermute, prüfe und kreuze an.",
+     "versuch": "magnet",
+     "modus": "tabelle",
+     "teile": [
+      "frage",
+      "vermutung",
+      "material",
+      "durchfuehrung",
+      "beobachtung",
+      "ergebnis"
+     ],
+     "hilfen": true,
+     "wortspeicher": false,
+     "kreislauf": false,
+     "frageEigen": "",
+     "materialEigen": "",
+     "typ": "forscherbogen"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Münzen am Magneten",
+   "s": {
+    "titel": "Münzen am Magneten",
+    "groesse": 15,
+    "lin": "2"
+   },
+   "bs": [
+    {
+     "zellen": [
+      [
+       "Münze",
+       "hängt fest",
+       "hängt nur wenig",
+       "hängt nicht"
+      ],
+      [
+       "5 Cent",
+       "[x]",
+       "",
+       ""
+      ],
+      [
+       "20 Cent",
+       "",
+       "",
+       "[x]"
+      ],
+      [
+       "50 Cent",
+       "",
+       "",
+       "[x]"
+      ],
+      [
+       "2 Euro",
+       "",
+       "[x]",
+       ""
+      ]
+     ],
+     "zl": 5,
+     "sp": 4,
+     "kopf": true,
+     "zh": 8,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "anw": "Kreuze an."
+    },
+    {
+     "anw": "Prüfe deine Kreuze mit dem Magneten.",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Male oder schreibe ein Ding, das der Magnet anzieht.",
+     "loesung": "die Büroklammer",
+     "niveau": 1,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Kim sagt: „Der Magnet zieht alle Metalle an.“ Stimmt das?",
+     "loesung": "Nein, Alufolie nicht.",
+     "niveau": 2,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "In der Spardose sind 5-Cent- und 20-Cent-Münzen. Wie trennst du sie mit dem Magneten?",
+     "loesung": "Der Magnet holt nur die 5 Cent heraus.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

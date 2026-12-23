@@ -1,0 +1,630 @@
+{
+ "thema": "mathe/ebene-figuren",
+ "titel": "Dreieck oder Viereck? Die Ecken verraten es",
+ "kurz": "Die Kinder ertasten, sortieren und spannen Figuren und entdecken: Nicht Farbe, Größe oder Lage, sondern die Ecken entscheiden über den Namen.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Eigenschaften ebener Figuren im handelnden Umgang entdecken und vergleichen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Raum und Form",
+   "quelle": {
+    "id": "th26-m-17",
+    "t": "im handelnden Umgang die Eigenschaften der Körper und ebenen Figuren entdecken, mit dem Fachwortschatz benennen und die Eigenschaften bezogen auf Gemeinsamkeiten und Unterschiede vergleichen"
+   }
+  },
+  "amk": [
+   "Mathematisch kommunizieren",
+   "Mathematisch argumentieren"
+  ],
+  "kinderziel": "Heute finden wir heraus, woran du ein Dreieck und ein Viereck erkennst.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "durch das Ertasten im Fühlsack",
+     "mass": "mit den Wörtern „Ecke“ und „Seite“",
+     "inhalt": "eine verdeckte Figur",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Ich fühle … Ecken“ und zum Vergleich offen liegenden Figuren",
+     "erw": "mit Rätselsätzen, nach denen die anderen den Namen der Figur raten"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit den Formenkarten",
+     "mass": "richtig",
+     "inhalt": "Dreiecke, Vierecke und Kreise nach der Anzahl der Ecken",
+     "op": "sortieren"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mit mathematischen Objekten und Werkzeugen arbeiten"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "indem er jede Ecke mit dem Finger antippt und laut mitzählt",
+     "erw": "mit den schiefen und gedrehten Karten 5, 6 und 9 und einer Begründung, warum sie in ihre Spalte gehören"
+    },
+    "quelle": {
+     "id": "th26-m-17",
+     "t": "im handelnden Umgang die Eigenschaften der Körper und ebenen Figuren entdecken, mit dem Fachwortschatz benennen und die Eigenschaften bezogen auf Gemeinsamkeiten und Unterschiede vergleichen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "auf dem Geobrett",
+     "mass": "genau",
+     "inhalt": "vorgegebene Dreiecke und Vierecke",
+     "op": "nachspannen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mit mathematischen Objekten und Werkzeugen arbeiten"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Dreieck und dem Quadrat vom Blatt als Vorlage direkt daneben",
+     "erw": "mit zwei eigenen Dreiecken, die verschieden aussehen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an gedrehten und schiefen Figuren",
+     "mass": "mit einem eigenen Satz",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum auch sie Dreiecke oder Vierecke sind"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Das ist ein Dreieck, weil es … Ecken hat“",
+     "erw": "mit dem Vergleich zweier sehr verschieden aussehender Dreiecke"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt ein Tuch mit einem Fühlsack in die Mitte, in dem Dreieck, Quadrat und Kreis aus Holz oder Pappe liegen, und wartet.\nLässt ein Kind hineingreifen: „Sieh nicht hin. Was fühlst du? Erzähle, ohne den Namen zu sagen.“\nFragt nach: „Wie viele Ecken? Ist die Seite gerade oder rund?“ und lässt die Gruppe raten.\nLegt die Figuren sichtbar aus, hängt die Wortkarten Ecke und Seite dazu und zeigt an jeder Figur mit dem Finger die Ecken.",
+    "kinder": "Vermuten, was im Sack sein könnte.\nTasten und beschreiben, zum Beispiel „Ich fühle drei spitze Stellen.“\nRaten: „Das ist ein Dreieck.“ und prüfen, indem die Figur herausgeholt wird.\nSprechen die Wörter Ecke und Seite nach und zählen die Ecken gemeinsam.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Fühlsack mit Dreieck, Quadrat und Kreis aus Holz oder fester Pappe"
+     },
+     {
+      "typ": "frei",
+      "name": "Wortkarten „Ecke“, „Seite“, „rund“, „gerade“"
+     }
+    ],
+    "kommentar": "Formen im Fühlsack zu ertasten und zu beschreiben baut den Wortschatz auf, den die Kinder beim Sortieren brauchen [[pkcgag 45]]. Weil sie die Figur nicht sehen, müssen sie einzelne Merkmale benennen."
+   },
+   {
+    "phase": "Bearbeitungsphase",
+    "min": 15,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Erkunden",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Teilt jedem Paar die zwölf ausgeschnittenen Formenkarten und das Sortierblatt aus.\nSagt an: „Legt die Karten in die drei Spalten. Zählt an jeder Karte die Ecken. Erst wenn ihr beide einverstanden seid, klebt ihr.“\nGeht herum und dreht bei Unsicherheit die Karte: „Und jetzt? Ist es noch dasselbe?“\nBietet Klebepunkte an, mit denen jede Ecke markiert werden kann.",
+    "kinder": "Zählen abwechselnd die Ecken und legen die Karten in die Spalten.\nStreiten zum Beispiel über Karte 5 und drehen sie so lange, bis sie vier Ecken sicher zählen.\nKleben die Karten auf und schreiben die Anzahl der Karten unter jede Spalte.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar: Kleber und Klebepunkte"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die Karten zeigen bewusst verschiedene Farben, Größen und Lagen. Viele Kinder sehen eine Figur zunächst als Ganzes [[pkcwef]] und halten etwa das Quadrat auf der Spitze für eine andere Form. Erst das Zählen der Ecken gibt ihnen ein sicheres Merkmal.",
+    "auftrag": [
+     "12 Minuten",
+     "Zähle die Ecken und sortiere die Karten, dann klebe sie auf.",
+     "Mit dem Nachbarkind, abwechselnd zählen",
+     "Wortkarten an der Tafel, Klebepunkte für die Ecken",
+     "Fertig, wenn alle zwölf Karten liegen und die Anzahl unter jeder Spalte steht.",
+     "Prüft zu zweit: Hat jede Figur in einer Spalte gleich viele Ecken?",
+     "Formenkarten und Sortierblatt"
+    ]
+   },
+   {
+    "phase": "Ergebnissicherung",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Legt die großen Karten 1, 4 und 6 nebeneinander und fragt: „Die sehen ganz verschieden aus. Warum gehören sie trotzdem zusammen?“\nDreht Karte 5 langsam: „Ist es jetzt noch ein Quadrat?“\nHält an der Tafel fest: Dreieck 3 Ecken, Viereck 4 Ecken, Kreis keine Ecke.\nSagt: „Farbe und Größe sagen uns den Namen nicht.“",
+    "kinder": "Zählen die Ecken an jeder Karte gemeinsam.\nBegründen: „Alle haben drei Ecken.“ „Ich habe sie nur gedreht.“\nSprechen den Merksatz nach und zeigen mit den Fingern die Zahl der Ecken.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Formenkarten 1, 4, 5 und 6 in groß (vergrößert kopiert)"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafelbild mit den drei Spalten"
+     }
+    ],
+    "kommentar": "Der Vergleich der unterschiedlichsten Dreiecke macht sichtbar, was gleich bleibt. Damit wird aus dem Gesamteindruck ein Merkmal, das auch bei neuen Figuren trägt."
+   },
+   {
+    "phase": "Bearbeitungsphase",
+    "min": 8,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Zeigt am großen Geobrett, wie das Gummiband um die Nägel gelegt wird, und erinnert: „Das Gummi bleibt am Brett.“\nVerteilt Geobretter und das Spannblatt. Fragt: „Wie viele Ecken hat deine Figur? Zeig sie mir.“\nBittet schnelle Kinder um ein zweites Dreieck, das ganz anders aussieht.",
+    "kinder": "Spannen das Dreieck und das Viereck vom Blatt nach und tragen Ecken und Namen ein.\nZeigen dem Nachbarkind ihre Figur, es zählt die Ecken nach.\nWer fertig ist, spannt zwei eigene Dreiecke und zeichnet sie in das Punktfeld.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b3"
+     },
+     {
+      "typ": "frei",
+      "name": "je Kind ein Geobrett mit zwei Gummibändern"
+     }
+    ],
+    "kommentar": "Beim Spannen stellen die Kinder die Figur selbst her und müssen jede Ecke an einem Nagel festlegen [[pkcwef]]. Die eigenen Dreiecke zeigen, ob sie über das bekannte gleichseitige Bild hinausdenken.",
+    "auftrag": [
+     "8 Minuten",
+     "Spanne die Figuren nach, zähle die Ecken und trage den Namen ein.",
+     "Allein, dann zeigst du es dem Nachbarkind",
+     "Vorlage auf dem Blatt, Wortkarten an der Tafel",
+     "Fertig, wenn beide Figuren gespannt sind und die Tabelle voll ist.",
+     "Das Nachbarkind zählt deine Ecken nach.",
+     "Spannblatt und Geobrett"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Zeigt ein langes, sehr spitzes Dreieck aus Pappe, das noch nicht vorkam, und fragt: „Gehört das dazu? Wie weißt du das?“\nGreift eine Vermutung vom Sortieren auf und lässt die Kinder sie prüfen.\nDaumenprobe: „Ich kann Dreiecke und Vierecke an den Ecken erkennen.“",
+    "kinder": "Zählen die Ecken und antworten im Satz „Das ist ein Dreieck, weil es drei Ecken hat.“\nNennen, welche Karte sie am schwierigsten fanden.\nSchätzen sich mit dem Daumen ein.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "spitzes Dreieck aus Pappe"
+     }
+    ],
+    "kommentar": "Die neue Figur zeigt, ob die Kinder das Merkmal übertragen. Wer noch unsicher ist, erhält in der nächsten Stunde die Figuren erneut zum Anfassen."
+   }
+  ],
+  "material": "Fühlsack mit Dreieck, Quadrat und Kreis; Wortkarten „Ecke“, „Seite“, „rund“, „gerade“; vergrößerte Formenkarten 1, 4, 5 und 6; spitzes Dreieck aus Pappe\nJe Paar: ein Satz mit zwölf Formenkarten (ein Ausdruck reicht für vier Paare, vorher ausschneiden), Sortierblatt, Kleber, Klebepunkte\nJe Kind: Spannblatt, Geobrett (4 mal 4 Nägel) mit zwei Gummibändern",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Die Anzahl der Ecken entscheidet über Dreieck oder Viereck. Farbe, Größe und Lage ändern daran nichts.\n– Die Kinder ertasten, sortieren und spannen selbst, der Merksatz entsteht aus ihrem Vergleich.\n– Unterscheidungen innerhalb der Vierecke (Quadrat und Rechteck) sind hier nicht Ziel.\n\nDifferenzierung\n– Basis: Ecken mit Klebepunkten markieren, Satzanfang, Vorlage beim Spannen direkt daneben.\n– Erweitert: gedrehte und schiefe Karten begründen, eigene Dreiecke spannen.\n– Sprache: Wortkarten mit Bild bleiben an der Tafel, Antworten dürfen auch gezeigt werden.\n\nSicherheit\n– Gummibänder werden nur am Geobrett benutzt und nicht geschnipst.\n\nWenn die Zeit knapp wird\n– Das Spannen wird auf die nächste Stunde verschoben, die Reflexion bleibt.",
+  "sachanalyse": "Vom Sehen zum Begriff\n– Kinder nehmen Grundformen wie Kreis, Dreieck und Viereck oft zunächst als Ganzes wahr [[pkcwef]]\n– Um Merkmale zu erkennen und zu unterscheiden, müssen sie Figuren selbst herstellen und mit ihnen hantieren [[pkcwef]]\n– Wenn Kinder Figuren untersuchen, beschreiben und vergleichen, kann sich ein Begriffsverständnis entwickeln [[pkcwef]]\nWas Kinder mit Formen lernen\n– Formen erkennen, nach ihren Eigenschaften sortieren und sich überschneidende Formen unterscheiden [[pkcwfo]]\n– Beim Beschreiben Fachbegriffe wie Kreis, Seite, Ecke, Fläche und rund richtig verwenden [[pkcwfo]]\n– Figuren durch Legen, Auslegen, Zerlegen, Zusammensetzen und Vervollständigen herstellen [[pkcwfi]]\n– Grundformen in einer Figur untersuchen und Eigenschaften wie rechte Winkel oder gleich lange Seiten beschreiben [[pkcwfi]]\n– Beziehungen zwischen Formen entdecken, zum Beispiel ergeben zwei Dreiecke ein Viereck [[pkcwfi]]\nMaterial\n– Formen im Fühlsäckchen zu ertasten und zu beschreiben baut Wortschatz auf, etwa mit der Frage nach Ecken und Kanten [[pkcgag 45]]\n– Geeignete Angebote sind Formen nachmalen, sortieren, auf dem Geobrett spannen und aus dem Sack erfühlen [[pkcmus 2]]",
+  "lernvoraussetzungen": "Die Kinder kennen die Namen Kreis, Dreieck und Viereck oft schon aus dem Alltag, verbinden sie aber meist mit einem festen Bild. Sie können bis 5 zählen und zu zweit mit Material arbeiten.",
+  "lv": {
+   "vw": [
+    {
+     "t": "bis 5 sicher zählen und dabei jeden Gegenstand einmal antippen",
+     "kb": "sach",
+     "tz": [
+      2,
+      4
+     ]
+    },
+    {
+     "t": "zu zweit Karten legen und sich absprechen",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "mit Kleber und Gummiband sorgsam umgehen",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "eine Beobachtung in einem einfachen Satz sagen",
+     "kb": "methode",
+     "tz": [
+      1,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Figuren werden als Ganzes wahrgenommen und nach dem Gesamtbild benannt.",
+     "b": [
+      "pkcwef",
+      ""
+     ]
+    },
+    {
+     "t": "Manche Kinder halten ein Quadrat auf der Spitze oder ein Dreieck mit der Spitze nach unten für eine andere Figur."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Klebepunkte für die Ecken und Satzanfänge bereitlegen",
+     "art": "diff"
+    },
+    {
+     "t": "Zusatzaufgabe mit eigenen Dreiecken für schnelle Kinder anbieten",
+     "art": "diff"
+    },
+    {
+     "t": "Wortkarten mit Zeichnung sichtbar aufhängen",
+     "art": "sprache"
+    },
+    {
+     "t": "Karten vorher ausschneiden und je Paar in einen Umschlag legen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann durch das Ertasten im Fühlsack mit den Wörtern „Ecke“ und „Seite“ eine verdeckte Figur beschreiben.",
+   "Der Schüler kann mit den Formenkarten richtig Dreiecke, Vierecke und Kreise nach der Anzahl der Ecken sortieren.",
+   "Der Schüler kann auf dem Geobrett genau vorgegebene Dreiecke und Vierecke nachspannen.",
+   "Der Schüler kann an gedrehten und schiefen Figuren mit einem eigenen Satz begründen, warum auch sie Dreiecke oder Vierecke sind."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Formenkarten zum Ausschneiden",
+   "s": {
+    "titel": "Formenkarten",
+    "groesse": 16,
+    "kopf": {
+     "name": false,
+     "datum": false,
+     "klasse": false,
+     "nr": false
+    },
+    "seitenzahl": false
+   },
+   "bs": [
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MDAgODAwIj48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgwIDApIj48cmVjdCB4PSIwLjUiIHk9IjAuNSIgd2lkdGg9Ijk5IiBoZWlnaHQ9Ijk5IiBmaWxsPSIjZmZmIiBzdHJva2U9IiM3NzciIHN0cm9rZS13aWR0aD0iMSIgc3Ryb2tlLWRhc2hhcnJheT0iNCAzIi8+PHBvbHlnb24gcG9pbnRzPSI1MCwxMiA5MCw4MiAxMCw4MiIgZmlsbD0iI2Y0YTNhMCIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48dGV4dCB4PSI2IiB5PSIxNCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiM1NTUiPjE8L3RleHQ+PC9nPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDEwMCAwKSI+PHJlY3QgeD0iMC41IiB5PSIwLjUiIHdpZHRoPSI5OSIgaGVpZ2h0PSI5OSIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjNzc3IiBzdHJva2Utd2lkdGg9IjEiIHN0cm9rZS1kYXNoYXJyYXk9IjQgMyIvPjxwb2x5Z29uIHBvaW50cz0iMTgsMTggODIsMTggODIsODIgMTgsODIiIGZpbGw9IiNhOWM4ZjUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHRleHQgeD0iNiIgeT0iMTQiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjExIiBmaWxsPSIjNTU1Ij4yPC90ZXh0PjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgyMDAgMCkiPjxyZWN0IHg9IjAuNSIgeT0iMC41IiB3aWR0aD0iOTkiIGhlaWdodD0iOTkiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzc3NyIgc3Ryb2tlLXdpZHRoPSIxIiBzdHJva2UtZGFzaGFycmF5PSI0IDMiLz48Y2lyY2xlIGN4PSI1MCIgY3k9IjUwIiByPSIzOCIgZmlsbD0iI2ZiZTA4YSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSI2IiB5PSIxNCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiM1NTUiPjM8L3RleHQ+PC9nPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDMwMCAwKSI+PHJlY3QgeD0iMC41IiB5PSIwLjUiIHdpZHRoPSI5OSIgaGVpZ2h0PSI5OSIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjNzc3IiBzdHJva2Utd2lkdGg9IjEiIHN0cm9rZS1kYXNoYXJyYXk9IjQgMyIvPjxwb2x5Z29uIHBvaW50cz0iMTQsMTggODYsMTggNTAsODQiIGZpbGw9IiNhOWM4ZjUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHRleHQgeD0iNiIgeT0iMTQiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjExIiBmaWxsPSIjNTU1Ij40PC90ZXh0PjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg0MDAgMCkiPjxyZWN0IHg9IjAuNSIgeT0iMC41IiB3aWR0aD0iOTkiIGhlaWdodD0iOTkiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzc3NyIgc3Ryb2tlLXdpZHRoPSIxIiBzdHJva2UtZGFzaGFycmF5PSI0IDMiLz48cG9seWdvbiBwb2ludHM9IjUwLDggOTIsNTAgNTAsOTIgOCw1MCIgZmlsbD0iI2Y0YTNhMCIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48dGV4dCB4PSI2IiB5PSIxNCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiM1NTUiPjU8L3RleHQ+PC9nPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDUwMCAwKSI+PHJlY3QgeD0iMC41IiB5PSIwLjUiIHdpZHRoPSI5OSIgaGVpZ2h0PSI5OSIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjNzc3IiBzdHJva2Utd2lkdGg9IjEiIHN0cm9rZS1kYXNoYXJyYXk9IjQgMyIvPjxwb2x5Z29uIHBvaW50cz0iOCw2MiA5Miw0MCAyMiw4OCIgZmlsbD0iI2ZiZTA4YSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48dGV4dCB4PSI2IiB5PSIxNCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiM1NTUiPjY8L3RleHQ+PC9nPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDAgMTAwKSI+PHJlY3QgeD0iMC41IiB5PSIwLjUiIHdpZHRoPSI5OSIgaGVpZ2h0PSI5OSIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjNzc3IiBzdHJva2Utd2lkdGg9IjEiIHN0cm9rZS1kYXNoYXJyYXk9IjQgMyIvPjxwb2x5Z29uIHBvaW50cz0iOCwzNCA5MiwzNCA5Miw2NiA4LDY2IiBmaWxsPSIjZmJlMDhhIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjx0ZXh0IHg9IjYiIHk9IjE0IiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzU1NSI+NzwvdGV4dD48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTAwIDEwMCkiPjxyZWN0IHg9IjAuNSIgeT0iMC41IiB3aWR0aD0iOTkiIGhlaWdodD0iOTkiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzc3NyIgc3Ryb2tlLXdpZHRoPSIxIiBzdHJva2UtZGFzaGFycmF5PSI0IDMiLz48Y2lyY2xlIGN4PSI1MCIgY3k9IjUwIiByPSIyMCIgZmlsbD0iI2Y0YTNhMCIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSI2IiB5PSIxNCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiM1NTUiPjg8L3RleHQ+PC9nPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDIwMCAxMDApIj48cmVjdCB4PSIwLjUiIHk9IjAuNSIgd2lkdGg9Ijk5IiBoZWlnaHQ9Ijk5IiBmaWxsPSIjZmZmIiBzdHJva2U9IiM3NzciIHN0cm9rZS13aWR0aD0iMSIgc3Ryb2tlLWRhc2hhcnJheT0iNCAzIi8+PHBvbHlnb24gcG9pbnRzPSIxOCwyMCA3MCwxMCA5MCw4MCAxMCw2OCIgZmlsbD0iI2I5ZTJiZCIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48dGV4dCB4PSI2IiB5PSIxNCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiM1NTUiPjk8L3RleHQ+PC9nPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDMwMCAxMDApIj48cmVjdCB4PSIwLjUiIHk9IjAuNSIgd2lkdGg9Ijk5IiBoZWlnaHQ9Ijk5IiBmaWxsPSIjZmZmIiBzdHJva2U9IiM3NzciIHN0cm9rZS13aWR0aD0iMSIgc3Ryb2tlLWRhc2hhcnJheT0iNCAzIi8+PHBvbHlnb24gcG9pbnRzPSIzMiwzMCAzMiw3MiA3OCw3MiIgZmlsbD0iI2I5ZTJiZCIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48dGV4dCB4PSI2IiB5PSIxNCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiM1NTUiPjEwPC90ZXh0PjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg0MDAgMTAwKSI+PHJlY3QgeD0iMC41IiB5PSIwLjUiIHdpZHRoPSI5OSIgaGVpZ2h0PSI5OSIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjNzc3IiBzdHJva2Utd2lkdGg9IjEiIHN0cm9rZS1kYXNoYXJyYXk9IjQgMyIvPjxjaXJjbGUgY3g9IjUwIiBjeT0iNTAiIHI9IjMxIiBmaWxsPSIjYTljOGY1IiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjYiIHk9IjE0IiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzU1NSI+MTE8L3RleHQ+PC9nPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDUwMCAxMDApIj48cmVjdCB4PSIwLjUiIHk9IjAuNSIgd2lkdGg9Ijk5IiBoZWlnaHQ9Ijk5IiBmaWxsPSIjZmZmIiBzdHJva2U9IiM3NzciIHN0cm9rZS13aWR0aD0iMSIgc3Ryb2tlLWRhc2hhcnJheT0iNCAzIi8+PHBvbHlnb24gcG9pbnRzPSIzMCwyMiA5NCwyMiA3MCw3OCA2LDc4IiBmaWxsPSIjZjRhM2EwIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjx0ZXh0IHg9IjYiIHk9IjE0IiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzU1NSI+MTI8L3RleHQ+PC9nPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDAgMjAwKSI+PHJlY3QgeD0iMC41IiB5PSIwLjUiIHdpZHRoPSI5OSIgaGVpZ2h0PSI5OSIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjNzc3IiBzdHJva2Utd2lkdGg9IjEiIHN0cm9rZS1kYXNoYXJyYXk9IjQgMyIvPjxwb2x5Z29uIHBvaW50cz0iNTAsMTIgOTAsODIgMTAsODIiIGZpbGw9IiNmNGEzYTAiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHRleHQgeD0iNiIgeT0iMTQiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjExIiBmaWxsPSIjNTU1Ij4xPC90ZXh0PjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxMDAgMjAwKSI+PHJlY3QgeD0iMC41IiB5PSIwLjUiIHdpZHRoPSI5OSIgaGVpZ2h0PSI5OSIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjNzc3IiBzdHJva2Utd2lkdGg9IjEiIHN0cm9rZS1kYXNoYXJyYXk9IjQgMyIvPjxwb2x5Z29uIHBvaW50cz0iMTgsMTggODIsMTggODIsODIgMTgsODIiIGZpbGw9IiNhOWM4ZjUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHRleHQgeD0iNiIgeT0iMTQiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjExIiBmaWxsPSIjNTU1Ij4yPC90ZXh0PjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgyMDAgMjAwKSI+PHJlY3QgeD0iMC41IiB5PSIwLjUiIHdpZHRoPSI5OSIgaGVpZ2h0PSI5OSIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjNzc3IiBzdHJva2Utd2lkdGg9IjEiIHN0cm9rZS1kYXNoYXJyYXk9IjQgMyIvPjxjaXJjbGUgY3g9IjUwIiBjeT0iNTAiIHI9IjM4IiBmaWxsPSIjZmJlMDhhIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjYiIHk9IjE0IiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzU1NSI+MzwvdGV4dD48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMzAwIDIwMCkiPjxyZWN0IHg9IjAuNSIgeT0iMC41IiB3aWR0aD0iOTkiIGhlaWdodD0iOTkiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzc3NyIgc3Ryb2tlLXdpZHRoPSIxIiBzdHJva2UtZGFzaGFycmF5PSI0IDMiLz48cG9seWdvbiBwb2ludHM9IjE0LDE4IDg2LDE4IDUwLDg0IiBmaWxsPSIjYTljOGY1IiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjx0ZXh0IHg9IjYiIHk9IjE0IiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzU1NSI+NDwvdGV4dD48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNDAwIDIwMCkiPjxyZWN0IHg9IjAuNSIgeT0iMC41IiB3aWR0aD0iOTkiIGhlaWdodD0iOTkiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzc3NyIgc3Ryb2tlLXdpZHRoPSIxIiBzdHJva2UtZGFzaGFycmF5PSI0IDMiLz48cG9seWdvbiBwb2ludHM9IjUwLDggOTIsNTAgNTAsOTIgOCw1MCIgZmlsbD0iI2Y0YTNhMCIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48dGV4dCB4PSI2IiB5PSIxNCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiM1NTUiPjU8L3RleHQ+PC9nPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDUwMCAyMDApIj48cmVjdCB4PSIwLjUiIHk9IjAuNSIgd2lkdGg9Ijk5IiBoZWlnaHQ9Ijk5IiBmaWxsPSIjZmZmIiBzdHJva2U9IiM3NzciIHN0cm9rZS13aWR0aD0iMSIgc3Ryb2tlLWRhc2hhcnJheT0iNCAzIi8+PHBvbHlnb24gcG9pbnRzPSI4LDYyIDkyLDQwIDIyLDg4IiBmaWxsPSIjZmJlMDhhIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjx0ZXh0IHg9IjYiIHk9IjE0IiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzU1NSI+NjwvdGV4dD48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMCAzMDApIj48cmVjdCB4PSIwLjUiIHk9IjAuNSIgd2lkdGg9Ijk5IiBoZWlnaHQ9Ijk5IiBmaWxsPSIjZmZmIiBzdHJva2U9IiM3NzciIHN0cm9rZS13aWR0aD0iMSIgc3Ryb2tlLWRhc2hhcnJheT0iNCAzIi8+PHBvbHlnb24gcG9pbnRzPSI4LDM0IDkyLDM0IDkyLDY2IDgsNjYiIGZpbGw9IiNmYmUwOGEiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHRleHQgeD0iNiIgeT0iMTQiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjExIiBmaWxsPSIjNTU1Ij43PC90ZXh0PjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxMDAgMzAwKSI+PHJlY3QgeD0iMC41IiB5PSIwLjUiIHdpZHRoPSI5OSIgaGVpZ2h0PSI5OSIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjNzc3IiBzdHJva2Utd2lkdGg9IjEiIHN0cm9rZS1kYXNoYXJyYXk9IjQgMyIvPjxjaXJjbGUgY3g9IjUwIiBjeT0iNTAiIHI9IjIwIiBmaWxsPSIjZjRhM2EwIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjYiIHk9IjE0IiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzU1NSI+ODwvdGV4dD48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjAwIDMwMCkiPjxyZWN0IHg9IjAuNSIgeT0iMC41IiB3aWR0aD0iOTkiIGhlaWdodD0iOTkiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzc3NyIgc3Ryb2tlLXdpZHRoPSIxIiBzdHJva2UtZGFzaGFycmF5PSI0IDMiLz48cG9seWdvbiBwb2ludHM9IjE4LDIwIDcwLDEwIDkwLDgwIDEwLDY4IiBmaWxsPSIjYjllMmJkIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjx0ZXh0IHg9IjYiIHk9IjE0IiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzU1NSI+OTwvdGV4dD48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMzAwIDMwMCkiPjxyZWN0IHg9IjAuNSIgeT0iMC41IiB3aWR0aD0iOTkiIGhlaWdodD0iOTkiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzc3NyIgc3Ryb2tlLXdpZHRoPSIxIiBzdHJva2UtZGFzaGFycmF5PSI0IDMiLz48cG9seWdvbiBwb2ludHM9IjMyLDMwIDMyLDcyIDc4LDcyIiBmaWxsPSIjYjllMmJkIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjx0ZXh0IHg9IjYiIHk9IjE0IiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzU1NSI+MTA8L3RleHQ+PC9nPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDQwMCAzMDApIj48cmVjdCB4PSIwLjUiIHk9IjAuNSIgd2lkdGg9Ijk5IiBoZWlnaHQ9Ijk5IiBmaWxsPSIjZmZmIiBzdHJva2U9IiM3NzciIHN0cm9rZS13aWR0aD0iMSIgc3Ryb2tlLWRhc2hhcnJheT0iNCAzIi8+PGNpcmNsZSBjeD0iNTAiIGN5PSI1MCIgcj0iMzEiIGZpbGw9IiNhOWM4ZjUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIyIi8+PHRleHQgeD0iNiIgeT0iMTQiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjExIiBmaWxsPSIjNTU1Ij4xMTwvdGV4dD48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNTAwIDMwMCkiPjxyZWN0IHg9IjAuNSIgeT0iMC41IiB3aWR0aD0iOTkiIGhlaWdodD0iOTkiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzc3NyIgc3Ryb2tlLXdpZHRoPSIxIiBzdHJva2UtZGFzaGFycmF5PSI0IDMiLz48cG9seWdvbiBwb2ludHM9IjMwLDIyIDk0LDIyIDcwLDc4IDYsNzgiIGZpbGw9IiNmNGEzYTAiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHRleHQgeD0iNiIgeT0iMTQiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjExIiBmaWxsPSIjNTU1Ij4xMjwvdGV4dD48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMCA0MDApIj48cmVjdCB4PSIwLjUiIHk9IjAuNSIgd2lkdGg9Ijk5IiBoZWlnaHQ9Ijk5IiBmaWxsPSIjZmZmIiBzdHJva2U9IiM3NzciIHN0cm9rZS13aWR0aD0iMSIgc3Ryb2tlLWRhc2hhcnJheT0iNCAzIi8+PHBvbHlnb24gcG9pbnRzPSI1MCwxMiA5MCw4MiAxMCw4MiIgZmlsbD0iI2Y0YTNhMCIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48dGV4dCB4PSI2IiB5PSIxNCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiM1NTUiPjE8L3RleHQ+PC9nPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDEwMCA0MDApIj48cmVjdCB4PSIwLjUiIHk9IjAuNSIgd2lkdGg9Ijk5IiBoZWlnaHQ9Ijk5IiBmaWxsPSIjZmZmIiBzdHJva2U9IiM3NzciIHN0cm9rZS13aWR0aD0iMSIgc3Ryb2tlLWRhc2hhcnJheT0iNCAzIi8+PHBvbHlnb24gcG9pbnRzPSIxOCwxOCA4MiwxOCA4Miw4MiAxOCw4MiIgZmlsbD0iI2E5YzhmNSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48dGV4dCB4PSI2IiB5PSIxNCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiM1NTUiPjI8L3RleHQ+PC9nPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDIwMCA0MDApIj48cmVjdCB4PSIwLjUiIHk9IjAuNSIgd2lkdGg9Ijk5IiBoZWlnaHQ9Ijk5IiBmaWxsPSIjZmZmIiBzdHJva2U9IiM3NzciIHN0cm9rZS13aWR0aD0iMSIgc3Ryb2tlLWRhc2hhcnJheT0iNCAzIi8+PGNpcmNsZSBjeD0iNTAiIGN5PSI1MCIgcj0iMzgiIGZpbGw9IiNmYmUwOGEiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIyIi8+PHRleHQgeD0iNiIgeT0iMTQiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjExIiBmaWxsPSIjNTU1Ij4zPC90ZXh0PjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgzMDAgNDAwKSI+PHJlY3QgeD0iMC41IiB5PSIwLjUiIHdpZHRoPSI5OSIgaGVpZ2h0PSI5OSIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjNzc3IiBzdHJva2Utd2lkdGg9IjEiIHN0cm9rZS1kYXNoYXJyYXk9IjQgMyIvPjxwb2x5Z29uIHBvaW50cz0iMTQsMTggODYsMTggNTAsODQiIGZpbGw9IiNhOWM4ZjUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHRleHQgeD0iNiIgeT0iMTQiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjExIiBmaWxsPSIjNTU1Ij40PC90ZXh0PjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg0MDAgNDAwKSI+PHJlY3QgeD0iMC41IiB5PSIwLjUiIHdpZHRoPSI5OSIgaGVpZ2h0PSI5OSIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjNzc3IiBzdHJva2Utd2lkdGg9IjEiIHN0cm9rZS1kYXNoYXJyYXk9IjQgMyIvPjxwb2x5Z29uIHBvaW50cz0iNTAsOCA5Miw1MCA1MCw5MiA4LDUwIiBmaWxsPSIjZjRhM2EwIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjx0ZXh0IHg9IjYiIHk9IjE0IiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzU1NSI+NTwvdGV4dD48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNTAwIDQwMCkiPjxyZWN0IHg9IjAuNSIgeT0iMC41IiB3aWR0aD0iOTkiIGhlaWdodD0iOTkiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzc3NyIgc3Ryb2tlLXdpZHRoPSIxIiBzdHJva2UtZGFzaGFycmF5PSI0IDMiLz48cG9seWdvbiBwb2ludHM9IjgsNjIgOTIsNDAgMjIsODgiIGZpbGw9IiNmYmUwOGEiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHRleHQgeD0iNiIgeT0iMTQiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjExIiBmaWxsPSIjNTU1Ij42PC90ZXh0PjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgwIDUwMCkiPjxyZWN0IHg9IjAuNSIgeT0iMC41IiB3aWR0aD0iOTkiIGhlaWdodD0iOTkiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzc3NyIgc3Ryb2tlLXdpZHRoPSIxIiBzdHJva2UtZGFzaGFycmF5PSI0IDMiLz48cG9seWdvbiBwb2ludHM9IjgsMzQgOTIsMzQgOTIsNjYgOCw2NiIgZmlsbD0iI2ZiZTA4YSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48dGV4dCB4PSI2IiB5PSIxNCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiM1NTUiPjc8L3RleHQ+PC9nPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDEwMCA1MDApIj48cmVjdCB4PSIwLjUiIHk9IjAuNSIgd2lkdGg9Ijk5IiBoZWlnaHQ9Ijk5IiBmaWxsPSIjZmZmIiBzdHJva2U9IiM3NzciIHN0cm9rZS13aWR0aD0iMSIgc3Ryb2tlLWRhc2hhcnJheT0iNCAzIi8+PGNpcmNsZSBjeD0iNTAiIGN5PSI1MCIgcj0iMjAiIGZpbGw9IiNmNGEzYTAiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIyIi8+PHRleHQgeD0iNiIgeT0iMTQiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjExIiBmaWxsPSIjNTU1Ij44PC90ZXh0PjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgyMDAgNTAwKSI+PHJlY3QgeD0iMC41IiB5PSIwLjUiIHdpZHRoPSI5OSIgaGVpZ2h0PSI5OSIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjNzc3IiBzdHJva2Utd2lkdGg9IjEiIHN0cm9rZS1kYXNoYXJyYXk9IjQgMyIvPjxwb2x5Z29uIHBvaW50cz0iMTgsMjAgNzAsMTAgOTAsODAgMTAsNjgiIGZpbGw9IiNiOWUyYmQiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHRleHQgeD0iNiIgeT0iMTQiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjExIiBmaWxsPSIjNTU1Ij45PC90ZXh0PjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgzMDAgNTAwKSI+PHJlY3QgeD0iMC41IiB5PSIwLjUiIHdpZHRoPSI5OSIgaGVpZ2h0PSI5OSIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjNzc3IiBzdHJva2Utd2lkdGg9IjEiIHN0cm9rZS1kYXNoYXJyYXk9IjQgMyIvPjxwb2x5Z29uIHBvaW50cz0iMzIsMzAgMzIsNzIgNzgsNzIiIGZpbGw9IiNiOWUyYmQiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHRleHQgeD0iNiIgeT0iMTQiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjExIiBmaWxsPSIjNTU1Ij4xMDwvdGV4dD48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNDAwIDUwMCkiPjxyZWN0IHg9IjAuNSIgeT0iMC41IiB3aWR0aD0iOTkiIGhlaWdodD0iOTkiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzc3NyIgc3Ryb2tlLXdpZHRoPSIxIiBzdHJva2UtZGFzaGFycmF5PSI0IDMiLz48Y2lyY2xlIGN4PSI1MCIgY3k9IjUwIiByPSIzMSIgZmlsbD0iI2E5YzhmNSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSI2IiB5PSIxNCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiM1NTUiPjExPC90ZXh0PjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg1MDAgNTAwKSI+PHJlY3QgeD0iMC41IiB5PSIwLjUiIHdpZHRoPSI5OSIgaGVpZ2h0PSI5OSIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjNzc3IiBzdHJva2Utd2lkdGg9IjEiIHN0cm9rZS1kYXNoYXJyYXk9IjQgMyIvPjxwb2x5Z29uIHBvaW50cz0iMzAsMjIgOTQsMjIgNzAsNzggNiw3OCIgZmlsbD0iI2Y0YTNhMCIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48dGV4dCB4PSI2IiB5PSIxNCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiM1NTUiPjEyPC90ZXh0PjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgwIDYwMCkiPjxyZWN0IHg9IjAuNSIgeT0iMC41IiB3aWR0aD0iOTkiIGhlaWdodD0iOTkiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzc3NyIgc3Ryb2tlLXdpZHRoPSIxIiBzdHJva2UtZGFzaGFycmF5PSI0IDMiLz48cG9seWdvbiBwb2ludHM9IjUwLDEyIDkwLDgyIDEwLDgyIiBmaWxsPSIjZjRhM2EwIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjx0ZXh0IHg9IjYiIHk9IjE0IiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzU1NSI+MTwvdGV4dD48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTAwIDYwMCkiPjxyZWN0IHg9IjAuNSIgeT0iMC41IiB3aWR0aD0iOTkiIGhlaWdodD0iOTkiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzc3NyIgc3Ryb2tlLXdpZHRoPSIxIiBzdHJva2UtZGFzaGFycmF5PSI0IDMiLz48cG9seWdvbiBwb2ludHM9IjE4LDE4IDgyLDE4IDgyLDgyIDE4LDgyIiBmaWxsPSIjYTljOGY1IiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjx0ZXh0IHg9IjYiIHk9IjE0IiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzU1NSI+MjwvdGV4dD48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjAwIDYwMCkiPjxyZWN0IHg9IjAuNSIgeT0iMC41IiB3aWR0aD0iOTkiIGhlaWdodD0iOTkiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzc3NyIgc3Ryb2tlLXdpZHRoPSIxIiBzdHJva2UtZGFzaGFycmF5PSI0IDMiLz48Y2lyY2xlIGN4PSI1MCIgY3k9IjUwIiByPSIzOCIgZmlsbD0iI2ZiZTA4YSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSI2IiB5PSIxNCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiM1NTUiPjM8L3RleHQ+PC9nPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDMwMCA2MDApIj48cmVjdCB4PSIwLjUiIHk9IjAuNSIgd2lkdGg9Ijk5IiBoZWlnaHQ9Ijk5IiBmaWxsPSIjZmZmIiBzdHJva2U9IiM3NzciIHN0cm9rZS13aWR0aD0iMSIgc3Ryb2tlLWRhc2hhcnJheT0iNCAzIi8+PHBvbHlnb24gcG9pbnRzPSIxNCwxOCA4NiwxOCA1MCw4NCIgZmlsbD0iI2E5YzhmNSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48dGV4dCB4PSI2IiB5PSIxNCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiM1NTUiPjQ8L3RleHQ+PC9nPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDQwMCA2MDApIj48cmVjdCB4PSIwLjUiIHk9IjAuNSIgd2lkdGg9Ijk5IiBoZWlnaHQ9Ijk5IiBmaWxsPSIjZmZmIiBzdHJva2U9IiM3NzciIHN0cm9rZS13aWR0aD0iMSIgc3Ryb2tlLWRhc2hhcnJheT0iNCAzIi8+PHBvbHlnb24gcG9pbnRzPSI1MCw4IDkyLDUwIDUwLDkyIDgsNTAiIGZpbGw9IiNmNGEzYTAiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHRleHQgeD0iNiIgeT0iMTQiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjExIiBmaWxsPSIjNTU1Ij41PC90ZXh0PjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg1MDAgNjAwKSI+PHJlY3QgeD0iMC41IiB5PSIwLjUiIHdpZHRoPSI5OSIgaGVpZ2h0PSI5OSIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjNzc3IiBzdHJva2Utd2lkdGg9IjEiIHN0cm9rZS1kYXNoYXJyYXk9IjQgMyIvPjxwb2x5Z29uIHBvaW50cz0iOCw2MiA5Miw0MCAyMiw4OCIgZmlsbD0iI2ZiZTA4YSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48dGV4dCB4PSI2IiB5PSIxNCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiM1NTUiPjY8L3RleHQ+PC9nPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDAgNzAwKSI+PHJlY3QgeD0iMC41IiB5PSIwLjUiIHdpZHRoPSI5OSIgaGVpZ2h0PSI5OSIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjNzc3IiBzdHJva2Utd2lkdGg9IjEiIHN0cm9rZS1kYXNoYXJyYXk9IjQgMyIvPjxwb2x5Z29uIHBvaW50cz0iOCwzNCA5MiwzNCA5Miw2NiA4LDY2IiBmaWxsPSIjZmJlMDhhIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjx0ZXh0IHg9IjYiIHk9IjE0IiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzU1NSI+NzwvdGV4dD48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTAwIDcwMCkiPjxyZWN0IHg9IjAuNSIgeT0iMC41IiB3aWR0aD0iOTkiIGhlaWdodD0iOTkiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzc3NyIgc3Ryb2tlLXdpZHRoPSIxIiBzdHJva2UtZGFzaGFycmF5PSI0IDMiLz48Y2lyY2xlIGN4PSI1MCIgY3k9IjUwIiByPSIyMCIgZmlsbD0iI2Y0YTNhMCIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSI2IiB5PSIxNCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiM1NTUiPjg8L3RleHQ+PC9nPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDIwMCA3MDApIj48cmVjdCB4PSIwLjUiIHk9IjAuNSIgd2lkdGg9Ijk5IiBoZWlnaHQ9Ijk5IiBmaWxsPSIjZmZmIiBzdHJva2U9IiM3NzciIHN0cm9rZS13aWR0aD0iMSIgc3Ryb2tlLWRhc2hhcnJheT0iNCAzIi8+PHBvbHlnb24gcG9pbnRzPSIxOCwyMCA3MCwxMCA5MCw4MCAxMCw2OCIgZmlsbD0iI2I5ZTJiZCIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48dGV4dCB4PSI2IiB5PSIxNCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiM1NTUiPjk8L3RleHQ+PC9nPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDMwMCA3MDApIj48cmVjdCB4PSIwLjUiIHk9IjAuNSIgd2lkdGg9Ijk5IiBoZWlnaHQ9Ijk5IiBmaWxsPSIjZmZmIiBzdHJva2U9IiM3NzciIHN0cm9rZS13aWR0aD0iMSIgc3Ryb2tlLWRhc2hhcnJheT0iNCAzIi8+PHBvbHlnb24gcG9pbnRzPSIzMiwzMCAzMiw3MiA3OCw3MiIgZmlsbD0iI2I5ZTJiZCIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48dGV4dCB4PSI2IiB5PSIxNCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTEiIGZpbGw9IiM1NTUiPjEwPC90ZXh0PjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg0MDAgNzAwKSI+PHJlY3QgeD0iMC41IiB5PSIwLjUiIHdpZHRoPSI5OSIgaGVpZ2h0PSI5OSIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjNzc3IiBzdHJva2Utd2lkdGg9IjEiIHN0cm9rZS1kYXNoYXJyYXk9IjQgMyIvPjxjaXJjbGUgY3g9IjUwIiBjeT0iNTAiIHI9IjMxIiBmaWxsPSIjYTljOGY1IiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjYiIHk9IjE0IiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzU1NSI+MTE8L3RleHQ+PC9nPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDUwMCA3MDApIj48cmVjdCB4PSIwLjUiIHk9IjAuNSIgd2lkdGg9Ijk5IiBoZWlnaHQ9Ijk5IiBmaWxsPSIjZmZmIiBzdHJva2U9IiM3NzciIHN0cm9rZS13aWR0aD0iMSIgc3Ryb2tlLWRhc2hhcnJheT0iNCAzIi8+PHBvbHlnb24gcG9pbnRzPSIzMCwyMiA5NCwyMiA3MCw3OCA2LDc4IiBmaWxsPSIjZjRhM2EwIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjx0ZXh0IHg9IjYiIHk9IjE0IiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMSIgZmlsbD0iIzU1NSI+MTI8L3RleHQ+PC9nPjwvc3ZnPg==",
+     "ratio": 1.3333,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Sortierblatt",
+   "s": {
+    "titel": "Wie viele Ecken?",
+    "groesse": 16
+   },
+   "bs": [
+    {
+     "text": "Lege und klebe. Zähle die Ecken.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "zellen": [
+      [
+       "**3 Ecken**",
+       "**4 Ecken**",
+       "**keine Ecke**"
+      ]
+     ],
+     "zl": 1,
+     "sp": 3,
+     "kopf": true,
+     "zh": 11,
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "blau",
+     "typ": "tabelle"
+    },
+    {
+     "zellen": [
+      [
+       "[Karte 1]",
+       "[Karte 2]",
+       "[Karte 3]"
+      ],
+      [
+       "[Karte 4]",
+       "[Karte 5]",
+       "[Karte 8]"
+      ],
+      [
+       "[Karte 6]",
+       "[Karte 7]",
+       "[Karte 11]"
+      ],
+      [
+       "[Karte 10]",
+       "[Karte 9]",
+       ""
+      ],
+      [
+       "",
+       "[Karte 12]",
+       ""
+      ]
+     ],
+     "zl": 5,
+     "sp": 3,
+     "kopf": false,
+     "zh": 33,
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "zellen": [
+      [
+       "Karten: [4]",
+       "Karten: [5]",
+       "Karten: [3]"
+      ]
+     ],
+     "zl": 1,
+     "sp": 3,
+     "kopf": false,
+     "zh": 14,
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "name": "Spannblatt Geobrett",
+   "s": {
+    "titel": "Spanne die Figuren",
+    "groesse": 16
+   },
+   "bs": [
+    {
+     "anw": "Spanne nach.",
+     "aufbau": "nachspannen",
+     "brett": "4",
+     "stufe": "mittel",
+     "ziel": 4,
+     "n": 4,
+     "frage": false,
+     "fz": 2,
+     "typ": "geobrett",
+     "eigeneAn": true,
+     "gbFig": [
+      {
+       "p": [
+        [
+         0,
+         0
+        ],
+        [
+         3,
+         0
+        ],
+        [
+         1,
+         3
+        ]
+       ]
+      },
+      {
+       "p": [
+        [
+         1,
+         0
+        ],
+        [
+         2,
+         1
+        ],
+        [
+         1,
+         2
+        ],
+        [
+         0,
+         1
+        ]
+       ]
+      }
+     ],
+     "items": [
+      {
+       "poly": [
+        [
+         0,
+         0
+        ],
+        [
+         3,
+         0
+        ],
+        [
+         1,
+         3
+        ]
+       ],
+       "a": 4.5
+      },
+      {
+       "poly": [
+        [
+         1,
+         0
+        ],
+        [
+         2,
+         1
+        ],
+        [
+         1,
+         2
+        ],
+        [
+         0,
+         1
+        ]
+       ],
+       "a": 2
+      }
+     ],
+     "niveau": 1
+    },
+    {
+     "zellen": [
+      [
+       "Figur",
+       "Ecken",
+       "Name"
+      ],
+      [
+       "links",
+       "[3]",
+       "[Dreieck]"
+      ],
+      [
+       "rechts",
+       "[4]",
+       "[Viereck]"
+      ]
+     ],
+     "zl": 3,
+     "sp": 3,
+     "kopf": true,
+     "zh": 12,
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Spanne zwei andere Dreiecke. Zeichne sie.",
+     "art": "punkte",
+     "breite": 16,
+     "hoehe": 9,
+     "achse": "keine",
+     "k": "10",
+     "modus": "spiegeln",
+     "figurArt": "motiv",
+     "motiv": "",
+     "stufe": "mittel",
+     "typ": "punktfeld",
+     "niveau": 2,
+     "motivName": "",
+     "figur": []
+    }
+   ]
+  }
+ ]
+}

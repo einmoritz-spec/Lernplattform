@@ -1,0 +1,451 @@
+{
+ "thema": "mathe/einmaleins",
+ "titel": "6 Vierer? Nimm 5 Vierer zu Hilfe!",
+ "kurz": "Die Kinder legen schwere Malaufgaben als gleich große Gruppen und rechnen sie mit einer leichten Aufgabe, die sie schon auswendig wissen.",
+ "klasse": "2",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Malaufgaben aus Kernaufgaben ableiten und den Weg mit Gruppen beschreiben",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Zahl und Operation",
+   "quelle": {
+    "id": "th26-m-3",
+    "t": "die Grundaufgaben der Multiplikation und Division aus Kernaufgaben ableiten und wiedergeben"
+   }
+  },
+  "amk": [
+   "Mathematisch darstellen",
+   "Mathematisch argumentieren"
+  ],
+  "kinderziel": "Heute finden wir heraus, wie eine leichte Malaufgabe uns bei einer schweren hilft.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Punktefeld",
+     "mass": "richtig",
+     "inhalt": "eine Malaufgabe mit gleich großen Gruppen, zum Beispiel als 6 Vierer,",
+     "op": "benennen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit gelegten Plättchenreihen und dem Satzanfang „Ich sehe … Vierer“",
+     "erw": "mit der passenden Tauschaufgabe dazu"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Hilfe einer Kernaufgabe",
+     "mass": "richtig",
+     "inhalt": "das Ergebnis einer Nachbaraufgabe",
+     "op": "berechnen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mit mathematischen Objekten und Werkzeugen arbeiten"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit 5 Vierern und 1 Vierer in zwei Plättchenfarben",
+     "erw": "mit 7 Achtern aus 5 Achtern und 2 Achtern"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Hilfe des Punktebilds",
+     "mass": "nachvollziehbar",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum er eine Gruppe dazulegt oder wegnimmt"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Ich nehme eine Gruppe dazu, weil …“",
+     "erw": "mit dem Vergleich von zwei Wegen bei 9 Vierern"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Lösen einer neuen Aufgabe",
+     "mass": "begründet",
+     "inhalt": "die passende Kernaufgabe",
+     "op": "auswählen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit den Kernaufgabenkarten zum Auswählen",
+     "erw": "mit einer selbst gewählten schweren Aufgabe"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt 5 Reihen mit je 4 Plättchen in die Mitte. Fragt: „Welche Malaufgabe siehst du? Wie nennen wir die Reihen?“\nLegt wortlos eine sechste Reihe dazu und wartet.\nFragt: „Wie heißt die Aufgabe jetzt? Musst du alle neu zählen?“\nSchreibt die Forscherfrage auf: Wie hilft uns 5 Vierer bei 6 Vierern?",
+    "kinder": "Beschreiben: „Ich sehe 5 Vierer.“ Nennen 5 · 4 = 20.\nStellen fest: „Jetzt sind es 6 Vierer, ein Vierer kommt dazu.“\nVermuten: „Man rechnet 20 und dann noch 4.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "30 Plättchen, Boden oder Magnettafel"
+     }
+    ],
+    "kommentar": "Mit 5 Vierern beginnt die Stunde bei einer Kernaufgabe, die die Kinder schon kennen. Die Gruppensprache „Vierer“ macht das Feld als gleich große Gruppen sichtbar [[pkarsv 44]]."
+   },
+   {
+    "phase": "Bearbeitungsphase",
+    "min": 17,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Erkunden",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "lehrer": "Erklärt den Auftrag: „Legt das Punktebild mit Plättchen. Kreist die leichte Aufgabe ein.“\nGeht herum und fragt: „Wo siehst du die leichte Aufgabe? Was kommt dazu, was geht weg?“\nHilft mit zwei Plättchenfarben: die leichte Aufgabe rot, die weiteren Gruppen blau.",
+    "kinder": "Legen die Punktebilder nach, kreisen die Gruppen ein und rechnen: erst die leichte Aufgabe, dann die weiteren Gruppen.\nErzählen sich den Weg mit dem Wort Vierer oder Achter.\nSchnelle Paare wählen das Bild mit drei Sternen.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar: rote und blaue Plättchen"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die Kinder sehen am Feld, wie viele Gruppen dazukommen oder weggehen, und üben die Ableitungsstrategie, bevor sie auswendig lernen [[pkarsv 46]]. Erwartete Schwierigkeit: Sie addieren nur 1 statt eine ganze Gruppe [[pkagmh 2]].",
+    "auftrag": [
+     "14 Minuten",
+     "Rechne jede schwere Aufgabe mit einer leichten Aufgabe.",
+     "Mit dem Nachbarkind, abwechselnd legen und erklären",
+     "Plättchen in zwei Farben, Kernaufgaben an der Tafel",
+     "Fertig, wenn die Bilder mit einem und zwei Sternen berechnet sind.",
+     "Vergleicht mit dem zweiten Paar am Tisch.",
+     "Blatt „Leicht hilft schwer“"
+    ]
+   },
+   {
+    "phase": "Präsentationsphase",
+    "min": 8,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Mathekonferenz",
+     "Präsentation"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Setzt je zwei Paare zusammen: „Erklärt, wie ihr 9 Vierer gerechnet habt.“\nBittet zwei Gruppen nach vorn. Fragt: „Warum nehmt ihr bei 9 Vierern eine Gruppe weg und addiert bei 6 Vierern eine?“",
+    "kinder": "Erklären am Punktebild: „10 Vierer sind 40, ich nehme einen Vierer weg, also 36.“\nVergleichen: Bei 6 Vierern kommt eine Gruppe dazu, bei 9 Vierern geht eine weg.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     }
+    ],
+    "kommentar": "Die beiden Richtungen, eine Gruppe dazu und eine weg, werden nebeneinander besprochen. So wird klar, dass immer die ganze Gruppengröße verändert wird.",
+    "auftrag": [
+     "6 Minuten",
+     "Erklärt euch eure Wege mit dem Punktebild.",
+     "Zwei Paare zusammen",
+     "Satzanfang „Zuerst rechne ich …, dann …“",
+     "Fertig, wenn jedes Kind einmal erklärt hat.",
+     "Die Gruppe prüft, ob das Ergebnis stimmt.",
+     "Mathekonferenz zu 6, 9 und 7 Gruppen"
+    ]
+   },
+   {
+    "phase": "Ergebnissicherung",
+    "min": 4,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Legt 6 Vierer mit zwei Farben und entwickelt mit den Kindern das Plakat: 6 Vierer sind 5 Vierer und 1 Vierer.",
+    "kinder": "Sprechen den Merksatz nach und zeigen am Feld, wo die 5 Vierer und wo der 1 Vierer sind.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "Magnetplättchen in zwei Farben"
+     }
+    ],
+    "kommentar": "„6 Vierer sind 5 Vierer und 1 Vierer“ lässt sich leichter verstehen und sprechen als 5 · 4 plus 1 · 4 [[pkarsv 46]]."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Exit-Ticket"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Schreibt 6 · 8 an und fragt: „Welche leichte Aufgabe nimmst du zu Hilfe? Zeige sie mit den Fingern.“\nLässt jedes Kind auf einem Zettel die Aufgabe und den Weg notieren.\nFragt: „Was fiel dir heute leichter als vorher?“",
+    "kinder": "Schreiben auf den Zettel zum Beispiel „5 Achter und 1 Achter: 40 und 8 sind 48“.\nBegründen die Wahl und nennen eine Aufgabe, die sie noch schwer finden.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "kleine Zettel"
+     }
+    ],
+    "kommentar": "Die Zettel zeigen, ob die Kinder die Strategie auf eine neue Reihe übertragen. Die noch schweren Aufgaben sind der Ausgangspunkt für die nächste Stunde."
+   }
+  ],
+  "material": "Je Paar: Blatt „Leicht hilft schwer“, etwa 60 Plättchen in zwei Farben\nFür die Tafel: Blatt „Tafelkarten“ ausdrucken, 30 Magnetplättchen in zwei Farben\nFür das Exit-Ticket: kleine Zettel, Timer",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine Strategie: Aus der leichten Aufgabe wird durch eine ganze Gruppe mehr oder weniger die schwere.\n– Die Gruppensprache (Vierer, Achter) kommt vor der Malschreibweise.\n\nDifferenzierung\n– Basis: Bild mit einem Stern mit Plättchen, Kernaufgabenkarten, Satzanfang.\n– Erweitert: Bilder mit zwei und drei Sternen, Tauschaufgaben, zwei Wege vergleichen.\n– Sprache: „Gruppe“, „Vierer“ und „dazu“ hängen mit Bild an der Tafel.\n\nVoraussetzung\n– 1mal, 2mal, 5mal und 10mal sollten bekannt sein, sonst werden sie zu Beginn mit Feldern wiederholt.\n\nWenn die Zeit knapp wird\n– Das Bild mit drei Sternen entfällt, die Mathekonferenz findet direkt am Feld vor der Klasse statt.",
+  "sachanalyse": "Gleich große Gruppen\n– Multiplikation ist das Operieren mit gleich großen Gruppen, nicht nur verkürzte Addition [[pkarsv 44]]\n– Bedeutungsbezogene Sprache wie „3 Vierer“ kommt vor „3 mal 4“ [[pkarsv 44]]\n– Rechteckige Anordnungen zeigen die Struktur und lassen Tauschaufgaben sehen, etwa „4 Fünfer“ und „5 Vierer“ [[pkabk 4]]\nKernaufgaben und Ableiten\n– Kernaufgaben sind 1mal, 2mal, 5mal und 10mal; auch Quadratzahlaufgaben merkt man sich leicht [[pkarsv 44]]\n– Grundlage für das Ableiten ist die Einsicht in das Kommutativ- und Distributivgesetz [[pka1x1 2]]\n– Tauschaufgaben, Verdopplungen und Nachbaraufgaben erschließen weitere Aufgaben [[pka1x1 2]]\n– Vor der Automatisierung einzelner Aufgaben werden die Ableitungsstrategien automatisiert [[pkarsv 46]]\nVoraussetzungen und Fehler\n– Das Einmaleins setzt sicheres Addieren, Verdoppeln, Halbieren und Stellenwertverständnis voraus [[pkarsv 46]]\n– Ein typischer Fehler beim Ableiten ist, dass nicht der gemeinsame Faktor addiert oder subtrahiert wird [[pkagmh 2]]",
+  "lernvoraussetzungen": "Die Kinder kennen Malaufgaben als gleich große Gruppen. Die Aufgaben mit 1, 2, 5 und 10 sind überwiegend bekannt. Dass eine neue Aufgabe aus einer bekannten entsteht, wird in dieser Stunde erarbeitet.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Malaufgaben als gleich große Gruppen beschreiben",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "die Aufgaben mit 1, 2, 5 und 10 abrufen oder am Feld bestimmen",
+     "kb": "sach",
+     "tz": [
+      2,
+      4
+     ]
+    },
+    {
+     "t": "zwei Zahlen im Hunderterraum addieren und subtrahieren",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "zu zweit legen und erklären",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Beim Ableiten wird nicht die ganze Gruppe, sondern nur 1 dazugezählt.",
+     "b": [
+      "pkagmh",
+      "2"
+     ]
+    },
+    {
+     "t": "Manche Kinder zählen die Punkte einzeln, statt Gruppen zu nutzen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Kernaufgabenkarten und zwei Plättchenfarben als Hilfe anbieten",
+     "art": "diff"
+    },
+    {
+     "t": "Aufgaben mit größeren Reihen und Tauschaufgaben für sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Satzanfänge mit der Gruppensprache aushängen",
+     "art": "sprache"
+    },
+    {
+     "t": "Plättchen paarweise in Dosen vorbereiten",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann am Punktefeld richtig eine Malaufgabe mit gleich großen Gruppen, zum Beispiel als 6 Vierer, benennen.",
+   "Der Schüler kann mit Hilfe einer Kernaufgabe richtig das Ergebnis einer Nachbaraufgabe berechnen.",
+   "Der Schüler kann mit Hilfe des Punktebilds nachvollziehbar erklären, warum er eine Gruppe dazulegt oder wegnimmt.",
+   "Der Schüler kann beim Lösen einer neuen Aufgabe begründet die passende Kernaufgabe auswählen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Leicht hilft schwer",
+   "s": {
+    "titel": "Leicht hilft schwer",
+    "groesse": 15,
+    "lin": "2"
+   },
+   "bs": [
+    {
+     "text": "Lege die Bilder mit Plättchen. Rechne mit der leichten Aufgabe. Leere Kreise gehen weg.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "zellen": [
+      [
+       "★ 6 Vierer",
+       "★★ 9 Vierer",
+       "★★★ 7 Achter"
+      ],
+      [
+       "● ● ● ●\n● ● ● ●\n● ● ● ●\n● ● ● ●\n● ● ● ●\n\n● ● ● ●",
+       "● ● ● ●\n● ● ● ●\n● ● ● ●\n● ● ● ●\n● ● ● ●\n● ● ● ●\n● ● ● ●\n● ● ● ●\n● ● ● ●\n\n○ ○ ○ ○",
+       "● ● ● ● ● ● ● ●\n● ● ● ● ● ● ● ●\n● ● ● ● ● ● ● ●\n● ● ● ● ● ● ● ●\n● ● ● ● ● ● ● ●\n\n● ● ● ● ● ● ● ●\n● ● ● ● ● ● ● ●"
+      ],
+      [
+       "5 Vierer: [20]\n\n1 Vierer: [4]\n\n6 Vierer: [24]",
+       "10 Vierer: [40]\n\nminus 1 Vierer: [4]\n\n9 Vierer: [36]",
+       "5 Achter: [40]\n\n2 Achter: [16]\n\n7 Achter: [56]"
+      ]
+     ],
+     "zl": 3,
+     "sp": 3,
+     "kopf": true,
+     "zh": 0,
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "senk": "oben"
+    },
+    {
+     "anw": "Warum legst du bei 6 Vierern eine Gruppe dazu, bei 9 Vierern aber eine weg?",
+     "loesung": "6 ist eine Gruppe mehr als 5. 9 ist eine Gruppe weniger als 10.",
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Tafelkarten: Leicht hilft schwer",
+   "s": {
+    "titel": "Karten für die Tafel",
+    "groesse": 16,
+    "kopf": {
+     "name": false,
+     "datum": false,
+     "klasse": false,
+     "nr": false
+    },
+    "seitenzahl": false
+   },
+   "bs": [
+    {
+     "woerter": "1 · 4 = 4, 2 · 4 = 8, 5 · 4 = 20, 10 · 4 = 40",
+     "art": "karte",
+     "proZeile": 2,
+     "artikel": false,
+     "groesse": 3,
+     "typ": "wortkarten"
+    },
+    {
+     "woerter": "die Gruppe, der Vierer, dazu, weg",
+     "art": "karte",
+     "proZeile": 4,
+     "artikel": false,
+     "groesse": 2,
+     "typ": "wortkarten"
+    },
+    {
+     "titel": "Merke",
+     "text": "**6 Vierer** sind **5 Vierer** und **1 Vierer**.",
+     "beispiel": "5 · 4 = 20 und 1 · 4 = 4, zusammen 24",
+     "symbol": "merken",
+     "farbe": "gelb",
+     "hoehe": "inhalt",
+     "typ": "merkplakat"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,495 @@
+{
+ "thema": "sachunterricht/meer-kueste",
+ "titel": "Ist das Watt leer? Ein Blick unter unsere Füße",
+ "kurz": "Die Kinder bauen einen Querschnitt durch den Wattboden, ordnen Tiere in drei Stockwerke und erklären, warum Vögel bei Ebbe kommen.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Beziehungen zwischen Lebewesen im Lebensraum Gewässer beschreiben",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th15-s-6",
+    "t": "Beziehungen zwischen Lebewesen im Lebensraum Gewässer beschreiben"
+   }
+  },
+  "kinderziel": "Heute finden wir heraus, wer im Watt lebt und warum dort so viele Vögel fressen.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Hilfe des Ebbe-und-Flut-Spiels",
+     "mass": "mit eigenen Worten",
+     "inhalt": "den Wechsel von Ebbe und Flut",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit den Satzanfängen „Bei Ebbe …“ und „Bei Flut …“",
+     "erw": "mit den Wörtern Niedrigwasser, Hochwasser und dem Mond"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit den Wattkarten",
+     "mass": "richtig",
+     "inhalt": "die Tiere in die drei Stockwerke des Wattbodens",
+     "op": "einordnen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit Bild und dem Satz auf der Karte",
+     "erw": "mit dem Austernfischer und der Frage, an welche Tiere er herankommt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in der Gruppe",
+     "mass": "mit einer festen Aufgabe für jedes Kind",
+     "inhalt": "einen Querschnitt durch den Wattboden",
+     "op": "gestalten"
+    },
+    "th": [
+     "sozial",
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit der Rolle „Kleben und Zeigen“ und Wortkarten",
+     "erw": "mit Kotkringel, Wattwurm-Röhre und Trichter an passender Stelle"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Beispiel des Wattwurms und des Austernfischers",
+     "mass": "mit einem „weil“-Satz",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum Vögel bei Ebbe im Watt nach Nahrung suchen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit den Wortkarten Boden, Futter, Ebbe",
+     "erw": "mit einer Antwort auf die Behauptung „Das Watt ist leer“"
+    },
+    "quelle": {
+     "id": "th15-s-6",
+     "t": "Beziehungen zwischen Lebewesen im Lebensraum Gewässer beschreiben"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [],
+    "lehrer": "Zeigt das Foto mit Sandkringel und Loch im Watt und wartet.\nFragt: „Wer war das?“ und „Ist hier wirklich niemand?“\nSammelt Vermutungen und schreibt die Forscherfrage an: Ist das Watt leer?",
+    "kinder": "Beschreiben die Kringel und das Loch.\nVermuten, zum Beispiel „Ein Wurm“, „Ein Krebs“ oder „Das ist nur Sand“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Foto „Spuren des Wattwurms“ aus dem Thema Meer und Küste am Bildschirm"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel mit der Forscherfrage"
+     }
+    ],
+    "kommentar": "Die Spur ohne Tier weckt Neugier. Die Vorstellung vom leeren Watt wird ausgesprochen und später am Modell geprüft."
+   },
+   {
+    "phase": "Hinführung",
+    "min": 12,
+    "soz": [
+     "kl"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Lernspiel",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt auf dem Schulhof oder in der Halle ein Seil als Wasserkante. Ruft „Ebbe“, dann gehen die Kinder ins Watt, ruft „Flut“, dann zurück auf die Düne.\nFragt danach: „Was ist bei Ebbe anders als bei Flut?“\nErzählt: An der Nordsee fällt das Wasser etwa sechs Stunden und steigt etwa sechs Stunden. Schuld ist vor allem der Mond.",
+    "kinder": "Bewegen sich auf die Rufe hin vor und zurück.\nBeschreiben: „Bei Ebbe ist der Boden frei, bei Flut ist er unter Wasser.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "ein langes Seil"
+     },
+     {
+      "typ": "frei",
+      "name": "Stelle mit Platz zum Laufen"
+     }
+    ],
+    "kommentar": "Der Wechsel wird mit dem ganzen Körper erlebt. Er erklärt, warum die Tiere im Watt überhaupt mit dem Trockenfallen leben müssen."
+   },
+   {
+    "phase": "Erarbeitung",
+    "min": 25,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Zeigt ein großes Plakat mit drei Streifen: auf dem Watt, obere 10 cm, tiefer.\nStellt den Auftrag vor und gibt jeder Gruppe die Wattkarten und ein Plakat.\nSagt: „Den Austernfischer legt ihr oben auf das Watt. Er lebt nicht im Boden, er sucht dort sein Futter.“\nFragt beim Herumgehen: „Woher weißt du, dass das Tier dorthin gehört?“",
+    "kinder": "Schneiden die Karten aus, lesen sie und ordnen die Tiere den drei Stockwerken zu.\nMalen Sandschichten, Wohnröhre und Kotkringel dazu und beschriften.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe ein Plakat mit drei Stockwerken, Scheren, Klebestifte, Wachsmalstifte"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Das Stockwerk-Plakat macht sichtbar, was im Boden verborgen ist. Jedes Tier wird gelesen und bewusst platziert.",
+    "auftrag": [
+     "22 Minuten",
+     "Ordnet die Tiere den Stockwerken zu und gestaltet den Boden.",
+     "In der Gruppe: schneiden, lesen, kleben, malen",
+     "Wattkarten mit Bildern, Wortspeicher am Lehrertisch",
+     "Fertig, wenn alle Tiere an ihrem Platz sind und das Plakat Überschriften hat.",
+     "Prüft jede Karte noch einmal mit dem Satz darauf.",
+     "Wattkarten und Plakat"
+    ]
+   },
+   {
+    "phase": "Bewegungspause",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [],
+    "lehrer": "Nennt Tiere. Bei „Wattwurm“ machen alle sich klein, bei „Strandkrabbe“ seitwärts, bei „Austernfischer“ stochern.",
+    "kinder": "Bewegen sich wie die Tiere und kommen wieder zur Ruhe.",
+    "medien": [],
+    "kommentar": "Die Bewegungen wiederholen die Tiere und lockern nach der langen Arbeit am Plakat."
+   },
+   {
+    "phase": "Sicherung",
+    "min": 15,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Galeriegang",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Lässt die Plakate auslegen und die Gruppen einmal herumgehen.\nFragt: „Wo liegen die meisten Tiere?“ und „Warum kommen Vögel gerade bei Ebbe?“\nZeigt am Plakat: Der Austernfischer stochert im Boden. Schreibt den Satz an: Im Watt leben viele Tiere im Boden. Bei Ebbe finden Vögel dort Futter.",
+    "kinder": "Vergleichen die Plakate und finden Unterschiede.\nErklären: „Bei Ebbe liegt der Boden frei. Dort sind Würmer und Muscheln, die Vögel fressen.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "die Gruppenplakate"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel mit dem Merksatz"
+     }
+    ],
+    "kommentar": "Beim Vergleich müssen die Kinder ihre Zuordnungen begründen. Der Austernfischer verbindet Ebbe, Boden und Nahrung zu einer Beziehung."
+   },
+   {
+    "phase": "Übung",
+    "min": 15,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     1,
+     2,
+     4
+    ],
+    "lehrer": "Gibt das Blatt aus, erklärt die Sterne und lässt die Plakate sichtbar liegen.\nHilft beim Lesen und fragt nach: „Was zeigt dir das Plakat?“",
+    "kinder": "Füllen den Lückentext aus, kreuzen die Stockwerke an und lösen eine Sternaufgabe.\nVergleichen mit dem Nachbarkind.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "die Gruppenplakate als Hilfe"
+     }
+    ],
+    "kommentar": "Das Blatt prüft jedes Ziel einzeln. Die Sternaufgaben fordern die Erklärung in eigenen Worten.",
+    "auftrag": [
+     "13 Minuten",
+     "Fülle die Lücken, kreuze an und löse eine Sternaufgabe.",
+     "Zuerst allein, dann mit dem Nachbarkind",
+     "Wortspeicher auf dem Blatt und die Plakate",
+     "Fertig, wenn Lücken und Kreuze ausgefüllt sind und eine Sternaufgabe beantwortet ist.",
+     "Vergleiche mit dem Nachbarkind.",
+     "Blatt „Ebbe, Flut und Watt“"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Zeigt wieder das Foto vom Anfang: „Ist das Watt leer?“\nLässt mit dem Daumen einschätzen: „Ich kann erklären, warum Vögel bei Ebbe kommen.“",
+    "kinder": "Antworten in einem Satz, zum Beispiel „Nein, im Boden stecken Würmer und Muscheln.“\nZeigen mit dem Daumen, wie sicher sie sind.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Foto vom Anfang"
+     }
+    ],
+    "kommentar": "Die gleiche Frage am Ende zeigt, wie sich die Vorstellung geändert hat."
+   }
+  ],
+  "material": "Wattkarten für jede Gruppe, für jede Gruppe ein Plakat mit drei Streifen, Scheren, Klebestifte, Wachsmalstifte\nein langes Seil, Wortkarten Boden, Futter, Ebbe, Foto der Wattwurm-Spuren, Arbeitsblatt für jedes Kind, Timer",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht steht im Mittelpunkt: Das Watt sieht leer aus, aber im Boden leben viele Tiere, und bei Ebbe finden Vögel dort Nahrung.\n– Die Gezeiten werden nur so weit erklärt, wie es dafür nötig ist. Nord- und Ostsee, Dünen und Küstenschutz sind eigene Stunden.\n\nDifferenzierung\n– Basis: Karten mit Bild und einem kurzen Satz, Satzanfänge, Plakat als Hilfe.\n– Erweitert: Trichter und Kotkringel ergänzen und die Aussage „Das Watt ist leer“ widerlegen.\n– Sprache: Ebbe, Flut, Stockwerk und stochern werden mit Geste und Bild eingeführt.\n\nWenn die Zeit knapp wird\n– Die Karten vorher ausschneiden. In der Übung reicht der Lückentext mit der Ankreuzaufgabe.\n\nSicherheit\n– Beim Laufspiel vorher den Platz prüfen und klare Grenzen zeigen. Die Kinder gehen bei „Flut“ ohne Drängeln zurück.",
+  "sachanalyse": "Das Wattenmeer und die Gezeiten\n– Watt ist das bei Ebbe trockenfallende Gebiet aus weichen Schlick- und Sandböden [[tpw 41]]\n– An der Nordsee fällt das Wasser etwa sechs Stunden (Ebbe) und steigt etwa sechs Stunden (Flut); Ursache ist vor allem der Mond [[nlpgez]] [[gwf 43]]\n– Streng genommen sind Ebbe und Flut Zeiträume, die Wasserstände heißen Niedrig- und Hochwasser [[tpw 35]]\n– An der Nordsee liegt das größte zusammenhängende Wattenmeer der Welt [[gwf 8–9]]\n\nLeben in Stockwerken\n– Das Watt wirkt eintönig, das Leben spielt sich aber im weichen Boden ab [[tpw 42]]\n– Auf dem Watt leben Strandkrabbe, Strandschnecken und Miesmuscheln, in den oberen zehn Zentimetern Wattschnecken, Seeringelwürmer und Herzmuscheln, tiefer Wattwurm und Sandklaffmuschel [[tpw 42]]\n– Der Wattwurm lebt in einer bis zu 30 cm tiefen Röhre, frisst Sand und scheidet ihn als Kotkringel aus [[tpw 42]] [[tpw 164–165]]\n– Unter einem Quadratmeter Watt stecken rund 300 g Tiere, das Wattenmeer gehört zu den produktivsten Lebensräumen [[tpw 42–43]]\n\nVögel und Verhalten\n– Bei Ebbe suchen große Vogelschwärme auf den Schlickflächen nach Nahrung [[tpw 43]]\n– Watvögel stochern mit langen, spitzen Schnäbeln im nassen Boden; der Austernfischer bleibt das ganze Jahr [[tpw 43]] [[tpw 90–91]]\n– Ins Watt geht man nie allein und am besten mit Führung, etwa 2 Stunden vor Niedrigwasser, nie bei auflaufendem Wasser [[tpw 52]]",
+  "lernvoraussetzungen": "Die Kinder kennen die Nordsee aus Erzählungen, Bildern oder dem Urlaub und wissen, dass Tiere Nahrung brauchen. Sie können kurze Sätze lesen und Karten nach Merkmalen ordnen. Das Gestalten eines Plakats in der Gruppe ist bekannt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "kurze Sätze sicher lesen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "sich in der Gruppe eine Aufgabe nehmen",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "wissen, dass Tiere Nahrung brauchen",
+     "kb": "sach",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Das Watt ist leer und tot."
+    },
+    {
+     "t": "Ebbe und Flut kommen vom Wind oder von den Wellen."
+    },
+    {
+     "t": "Die Sandkringel sind Bauwerke der Würmer."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Karten mit Bild und einem Satz anbieten",
+     "art": "diff"
+    },
+    {
+     "t": "Zusatzaufgaben Kotkringel und Aussage „Das Watt ist leer“ bereitlegen",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter Ebbe, Flut, stochern mit Geste einführen",
+     "art": "sprache"
+    },
+    {
+     "t": "Platz für das Laufspiel und Plakate vorbereiten",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann mit Hilfe des Ebbe-und-Flut-Spiels mit eigenen Worten den Wechsel von Ebbe und Flut beschreiben.",
+   "Der Schüler kann mit den Wattkarten richtig die Tiere in die drei Stockwerke des Wattbodens einordnen.",
+   "Der Schüler kann in der Gruppe mit einer festen Aufgabe für jedes Kind einen Querschnitt durch den Wattboden gestalten.",
+   "Der Schüler kann am Beispiel des Wattwurms und des Austernfischers mit einem „weil“-Satz erklären, warum Vögel bei Ebbe im Watt nach Nahrung suchen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Wattkarten",
+   "s": {
+    "titel": "Wattkarten: Wer lebt wo?",
+    "groesse": 14
+   },
+   "bs": [
+    {
+     "karten": "die Strandkrabbe | Sie lebt auf dem Watt. | bilder/sachunterricht/tpw/wirbellose/gewoehnliche-strandkrabbe-a.webp | Foto: Thomas Gretler\ndie Miesmuschel | Sie lebt auf dem Watt, oft in großen Bänken. | bilder/sachunterricht/tpw/wirbellose/miesmuschel-a.webp | Foto: Frank Hecker\ndie Wattschnecke | Sie lebt in den oberen 10 cm. | bilder/sachunterricht/tpw/wirbellose/glatte-wattschnecke.webp | Foto: Frank Hecker\ndie Herzmuschel | Sie lebt in den oberen 10 cm. | bilder/sachunterricht/tpw/wirbellose/essbare-herzmuschel.webp | Foto: Thomas Gretler\nder Seeringelwurm | Er lebt in den oberen 10 cm. | bilder/sachunterricht/tpw/wirbellose/gruener-seeringelwurm.webp | Foto: Oscar Bos\nder Wattwurm | Er lebt tiefer, in einer Röhre. Er frisst Sand. | bilder/sachunterricht/tpw/wirbellose/wattwurm-b.webp | Foto: Thomas Gretler\ndie Sandklaffmuschel | Sie lebt tiefer im Boden. | bilder/sachunterricht/tpw/wirbellose/sandklaffmuschel-b.webp | Foto: Frank Hecker\nder Austernfischer | Er stochert mit dem Schnabel nach Futter. | bilder/sachunterricht/tpw/voegel/austernfischer-a.webp | Foto: Thomas Gretler",
+     "inhalt": "alles",
+     "proSeite": "4",
+     "artikel": false,
+     "schnitt": true,
+     "quelle": true,
+     "typ": "begriffskarten"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Ebbe, Flut und Watt",
+   "s": {
+    "titel": "Ebbe, Flut und Watt",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "anw": "Setze die Wörter ein.",
+     "text": "Bei [Ebbe] fällt das Wasser. Bei [Flut] steigt es wieder. Beides dauert etwa [sechs] Stunden. Schuld ist vor allem der [Mond].",
+     "speicher": true,
+     "laenge": "gleich",
+     "reihe": [
+      1,
+      2,
+      0,
+      3
+     ],
+     "extra": false,
+     "extraAnz": 3,
+     "extraText": "",
+     "gsgl": "",
+     "lzahl": 4,
+     "typ": "lueckentext",
+     "mix": [
+      0.6,
+      0.2,
+      0.9,
+      0.4
+     ]
+    },
+    {
+     "anw": "Wo leben die Tiere? Kreuze an.",
+     "vorlage": "eigen",
+     "modus": "tabelle",
+     "n": 6,
+     "items": [
+      [
+       "Wattwurm",
+       2
+      ],
+      [
+       "Strandkrabbe",
+       0
+      ],
+      [
+       "Herzmuschel",
+       1
+      ],
+      [
+       "Miesmuschel",
+       0
+      ],
+      [
+       "Sandklaffmuschel",
+       2
+      ],
+      [
+       "Wattschnecke",
+       1
+      ]
+     ],
+     "eigenSpalten": "auf dem Watt, obere 10 cm, tiefer",
+     "eigenItems": "Strandkrabbe = 1\nMiesmuschel = 1\nWattschnecke = 2\nHerzmuschel = 2\nWattwurm = 3\nSandklaffmuschel = 3",
+     "typ": "gruppen",
+     "sym": [
+      "ankreuzen"
+     ],
+     "lin": "4"
+    },
+    {
+     "anw": "Warum suchen viele Vögel bei Ebbe im Watt?",
+     "loesung": "Dann liegt der Boden frei. Dort leben Tiere, die sie fressen.",
+     "niveau": 1,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Du siehst einen Sandkringel. Was ist das?",
+     "loesung": "Es ist der Kot eines Wattwurms. Er hat Sand gefressen.",
+     "niveau": 2,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Ein Kind sagt: „Das Watt ist leer.“ Was antwortest du? Nenne zwei Tiere.",
+     "loesung": "Nein. Im Boden leben zum Beispiel Wattwürmer und Herzmuscheln.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

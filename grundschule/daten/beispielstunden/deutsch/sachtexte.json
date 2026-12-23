@@ -1,0 +1,527 @@
+{
+ "thema": "deutsch/sachtexte",
+ "titel": "Wo steht das? Auf Antwortsuche im Text und in der Tabelle",
+ "kurz": "Die Kinder vermuten zuerst, wo eine Antwort steht, suchen sie in Sachtext und Tabelle und geben zu jeder Antwort den Fundort an.",
+ "klasse": "3",
+ "dauer": 45,
+ "funktion": "Übung",
+ "plan": {
+  "grobziel": "Aus Sachtext und Tabelle Informationen entnehmen",
+  "grobMeta": {
+   "th": [
+    "sach"
+   ],
+   "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+   "quelle": {
+    "id": "kmk-d-tm3",
+    "t": "entnehmen nicht-linearen Darstellungsformen Informationen"
+   }
+  },
+  "grobziel2": "Informationen finden und diese mit Textstellen belegen",
+  "grobMeta2": {
+   "th": [
+    "methode"
+   ],
+   "kb": "Lesen",
+   "quelle": {
+    "id": "th26-d-15",
+    "t": "Informationen finden und diese mit Textstellen belegen"
+   }
+  },
+  "kinderziel": "Heute finden wir heraus, wo in einem Sachtext die Antwort auf unsere Frage steht.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "anhand der Überschriften und der Tabelle",
+     "mass": "vor dem Lesen begründet",
+     "inhalt": "Vermutungen zum Fundort einer Antwort",
+     "op": "äußern"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "kb": "Lesen",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf Überschrift oder Tabelle",
+     "erw": "mit einer Begründung, warum die Antwort dort stehen müsste"
+    },
+    "quelle": {
+     "id": "th26-d-15",
+     "t": "Fragen an den Text stellen und Vermutungen über den Text äußern"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in Text und Tabelle",
+     "mass": "vollständig",
+     "inhalt": "gefragte Informationen",
+     "op": "finden"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+    "diff": {
+     "an": true,
+     "basis": "zu den Fragen A bis C mit Zeigefinger unter der Zeile",
+     "erw": "zu allen Fragen und zur Frage mit drei Sternen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Überschrift oder Tabelle als Angabe",
+     "mass": "genau",
+     "inhalt": "die Fundstelle jeder Antwort",
+     "op": "angeben"
+    },
+    "th": [
+     "methode",
+     "sach"
+    ],
+    "ab": "II",
+    "kb": "Lesen",
+    "diff": {
+     "an": true,
+     "basis": "mit farbigen Punkten an den drei Überschriften und der Tabelle",
+     "erw": "mit zwei Fundstellen für eine zusammengesetzte Frage"
+    },
+    "quelle": {
+     "id": "th26-d-15",
+     "t": "Informationen finden und diese mit Textstellen belegen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "zum Sachtext",
+     "mass": "verständlich",
+     "inhalt": "eine eigene Frage",
+     "op": "formulieren"
+    },
+    "th": [
+     "selbst",
+     "sozial"
+    ],
+    "ab": "III",
+    "kb": "Schreiben",
+    "diff": {
+     "an": true,
+     "basis": "mit den Satzanfängen „Wie viele …?“ und „Woher …?“",
+     "erw": "mit einer Frage, für die man Text und Tabelle braucht"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Aktivierungs- und Hinführungsphase",
+    "min": 9,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zeigt Bild, Überschriften und Tabelle. Die Absätze und die Antwortspalte der Tabelle sind abgedeckt.\nFragt: „Ich will wissen, wie viele Junge ein Meerschweinchen bekommt. Wo würdest du suchen?“\nStellt eine zweite Frage: „Welche Farbe kann das Fell haben?“\nSchreibt an die Tafel: Erst überlegen, wo es steht. Dann lesen.",
+    "kinder": "Betrachten das Bild und lesen die Überschriften.\nÜberlegen allein, dann zu zweit: „In der Tabelle, weil dort Zahlen zum Nachwuchs stehen.“\nNennen für die Farbe die Überschrift „Wie sehen sie aus?“.\nWiederholen den Satz an der Tafel.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Dokumentenkamera, Absätze und Antwortspalte mit Papierstreifen abgedeckt"
+     }
+    ],
+    "kommentar": "Vor dem Lesen nutzen die Kinder Überschriften und Tabelle zur Orientierung. So wird aus dem Lesen ein gezieltes Suchen. Manche Kinder überspringen Bilder und Darstellungen neben dem Text, deshalb steht die Tabelle von Anfang an im Blick.",
+    "kommentarAp": "Vermutungen dürfen falsch sein. Die Partnerphase gibt Sicherheit vor der Antwort in der Runde."
+   },
+   {
+    "phase": "Verstehensphase",
+    "min": 18,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Textarbeit",
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Teilt beide Blätter aus und zeigt am Beispiel Frage A, was in die Spalte „Wo gefunden?“ kommt.\nSagt: „Schreibe Stichwörter, keine ganzen Sätze.“\nKlärt bei Bedarf die Wörter Rasse und gescheckt am Bild.\nFragt beim Herumgehen: „Zeig mir die Stelle.“",
+    "kinder": "Lesen den Text einmal ganz.\nSuchen zu jeder Frage die Stelle, schreiben ein Stichwort und den Fundort.\nVergleichen zu zweit und zeigen sich die Stellen.\nSchnelle Kinder lösen die Frage mit drei Sternen.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die Spalte „Wo gefunden?“ macht sichtbar, dass Informationen an verschiedenen Orten stehen und belegt werden können. Die Frage mit drei Sternen verbindet Text und Tabelle.",
+    "kommentarAp": "Stichwörter entlasten das Schreiben. Die Kontrolle zu zweit ersetzt das Warten auf die Lehrkraft.",
+    "auftrag": [
+     "15 Minuten",
+     "Finde die Antworten und trage den Fundort ein.",
+     "Zuerst allein, dann vergleichen zu zweit",
+     "Überschriften, Tabelle, Worterklärungen an der Tafel",
+     "Fertig, wenn bei Frage A bis E Antwort und Fundort stehen.",
+     "Zeigt euch gegenseitig die Stellen.",
+     "Blatt „Wo steht die Antwort?“"
+    ]
+   },
+   {
+    "phase": "Anschlussphase",
+    "min": 10,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben",
+     "Partnerinterview"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Sagt: „Jetzt bist du die Fragenstellerin oder der Fragensteller.“\nGibt als Muster: „Seit wann …?“\nAchtet darauf, dass die Antwort wirklich im Blatt steht.",
+    "kinder": "Schreiben eine Frage auf ihr Blatt.\nTauschen die Blätter.\nSchreiben die Antwort mit Fundort unter die Frage des Nachbarkindes.\nGeben zurück und prüfen gemeinsam.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "werkz",
+      "ref": "laut",
+      "name": "Lautstärke-Ampel"
+     }
+    ],
+    "kommentar": "Eine eigene Frage verlangt, den Text noch einmal gezielt zu durchsuchen. Das Partnerkind wendet das Suchen mit Fundort an einer neuen Frage an.",
+    "kommentarAp": "Die Frage für das Nachbarkind ist ein kleiner, persönlicher Auftrag und macht Freude.",
+    "auftrag": [
+     "8 Minuten",
+     "Schreibe eine Frage und beantworte die deines Nachbarkindes.",
+     "Zu zweit",
+     "Satzanfänge „Wie viele …?“, „Woher …?“, „Seit wann …?“",
+     "Fertig, wenn Frage, Antwort und Fundort auf dem Blatt stehen.",
+     "Das fragende Kind prüft die Antwort an der Stelle.",
+     "Blatt „Wo steht die Antwort?“"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Fragt: „Wie hast du eine Antwort schnell gefunden?“\nFragt nach: „Was stand nur in der Tabelle?“\nHält fest: Überschriften und Tabelle zeigen mir, wo ich suchen muss.\nLässt mit dem Daumen einschätzen: „Ich kann sagen, wo ich eine Antwort gefunden habe.“",
+    "kinder": "Berichten: „Ich habe zuerst die Überschrift gelesen.“\nNennen die Zahl der Jungen und die Zeit im Bauch.\nLesen den Merksatz vor.\nSchätzen sich mit dem Daumen ein.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafelbild mit dem Merksatz"
+     }
+    ],
+    "kommentar": "Die Strategie wird in Worte gefasst und lässt sich auf Sachbücher und Lexika übertragen.",
+    "kommentarAp": "Jedes Kind schätzt sich ein, ohne sich vor anderen rechtfertigen zu müssen."
+   }
+  ],
+  "material": "Blätter „Meerschweinchen“ und „Wo steht die Antwort?“ für jedes Kind\nDokumentenkamera, Papierstreifen zum Abdecken der Absätze und der Antwortspalte\nTafel für die Worterklärungen Rasse und gescheckt und den Merksatz\nBleistift, Buntstifte",
+  "notizen": "Didaktischer Schwerpunkt\n– Überschriften und Tabelle sagen, wo man suchen muss. Jede Antwort bekommt einen Fundort.\n– Die Zahlen zu Jungen und Tragezeit stehen nur in der Tabelle. So lässt sich die Tabelle nicht überspringen.\n\nDifferenzierung\n– Basis: Text zu zweit laut lesen, Fragen A bis C, Überschriften farbig markieren.\n– Erweitert: die Frage mit drei Sternen und eine eigene Frage, die Text und Tabelle braucht.\n– Sprache: Nagetier, Rasse, gescheckt und Jungtier werden am Bild geklärt.\n\nWenn die Zeit knapp wird\n– Die Frage für das Nachbarkind wird nur mündlich gestellt.",
+  "sachanalyse": "Sachtexte und ihre Sorten\n– Man unterscheidet informierende, instruierende und regulierende Sachtexte, zum Beispiel Lexikonartikel, Spielanleitung und Klassenregeln [[kmkdp22 18]]\n– Auch Sachbuch, Steckbrief, Rezept, Schaubild und Tabelle gehören zu den Sachtexten [[lpdlsa26 20]]\nOrientieren und Entnehmen\n– Überschriften, Zwischenüberschriften, Absätze und Abbildungen helfen Kindern, sich im Text zurechtzufinden [[lpdlsa26 28]]\n– Kinder entnehmen auch Tabellen, Diagrammen und Karten Informationen [[kmkdp22 19]]\n– Nach dem Lesen beantworten sie Fragen, erstellen Schaubilder und prüfen Aussagen [[lpdth26 25]]\nNachschlagen und Weiterverwenden\n– Beim Nachschlagen hilft das Inhaltsverzeichnis [[lpdlsa26 20]]\n– Auch Glossar und Register helfen beim Nachschlagen [[lpdlsa26 29]]\n– Kinder prüfen, wie verlässlich eine Information ist [[lpdlsa26 29]]\n– Inhalte aus Sachtexten lassen sich in eine andere Textform überführen, dabei wird das Eigentum an Texten respektiert [[lpdlsa26 30]]",
+  "lernvoraussetzungen": "Die Kinder lesen kurze Absätze selbstständig. Überschriften und einfache Tabellen sind ihnen begegnet. Das Angeben eines Fundorts wird am Beispiel eingeführt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "einen kurzen Sachtext selbstständig erlesen",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "Zeile und Spalte einer Tabelle zusammen lesen",
+     "kb": "methode",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "eine Frage als Fragesatz aufschreiben",
+     "kb": "sach",
+     "tz": [
+      4
+     ]
+    },
+    {
+     "t": "mit dem Nachbarkind leise vergleichen",
+     "kb": "selbst",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Alles Wichtige steht im Fließtext, die Tabelle kann man überspringen."
+    },
+    {
+     "t": "Zum Antworten muss man einen ganzen Satz abschreiben."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Fragen A bis C als Pflichtteil für Kinder mit wenig Lesetempo",
+     "art": "diff"
+    },
+    {
+     "t": "Sternaufgabe mit zwei Fundstellen für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Rasse und gescheckt vorab am Bild erklären",
+     "art": "sprache"
+    },
+    {
+     "t": "Absätze beim Einstieg mit Papierstreifen abdecken",
+     "art": "material"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können anhand der Überschriften und der Tabelle vor dem Lesen begründet Vermutungen zum Fundort einer Antwort äußern.",
+   "Die Schülerinnen und Schüler können in Text und Tabelle vollständig gefragte Informationen finden.",
+   "Die Schülerinnen und Schüler können mit Überschrift oder Tabelle als Angabe genau die Fundstelle jeder Antwort angeben.",
+   "Die Schülerinnen und Schüler können zum Sachtext verständlich eine eigene Frage formulieren."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Sachtext: Meerschweinchen",
+   "s": {
+    "titel": "Meerschweinchen",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "src": "bilder/sachunterricht/haustiere/meerschweinchen.webp",
+     "ratio": 0.7297,
+     "breite": 45,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild",
+     "anw": ""
+    },
+    {
+     "text": "Woher kommen sie?",
+     "stufe": "3",
+     "align": "links",
+     "typ": "ueberschrift"
+    },
+    {
+     "text": "Meerschweinchen sind Nagetiere. Sie stammen aus Südamerika. Dort werden sie schon seit Jahrhunderten als Haustiere gehalten, und ihre wilden Verwandten leben dort noch heute frei. Bei uns kennt man sie seit fast 500 Jahren als Haustiere.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "text": "Wie sehen sie aus?",
+     "stufe": "3",
+     "align": "links",
+     "typ": "ueberschrift"
+    },
+    {
+     "text": "Es gibt verschiedene Rassen. Sie unterscheiden sich zum Beispiel durch die Länge ihrer Haare. Manche Tiere sind einfarbig, andere gescheckt. Ihr Fell kann weiß, braun und schwarz sein.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "text": "Wie kommen die Jungen zur Welt?",
+     "stufe": "3",
+     "align": "links",
+     "typ": "ueberschrift"
+    },
+    {
+     "text": "Meerschweinchen können das ganze Jahr über Junge bekommen. Nach der Geburt leckt die Mutter die Jungtiere sauber. Sie kommen mit Fell auf die Welt und können schon nach wenigen Stunden laufen.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "text": "Zahlen zum Nachwuchs",
+     "stufe": "3",
+     "align": "links",
+     "typ": "ueberschrift"
+    },
+    {
+     "zellen": [
+      [
+       "Frage",
+       "Antwort"
+      ],
+      [
+       "So lange sind die Jungen im Bauch der Mutter",
+       "etwa 2 Monate"
+      ],
+      [
+       "So viele Junge kommen meist auf einmal",
+       "3 bis 4"
+      ]
+     ],
+     "zl": 3,
+     "sp": 2,
+     "kopf": true,
+     "zh": 9,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "anw": ""
+    },
+    {
+     "text": "Quelle: nach Duden – Basiswissen Grundschule Deutsch",
+     "align": "links",
+     "gr": "klein",
+     "zeilenNr": false,
+     "typ": "text"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Wo steht die Antwort?",
+   "s": {
+    "titel": "Wo steht die Antwort?",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "text": "Schreibe **Stichwörter**. Trage dann ein, wo du die Antwort gefunden hast: unter welcher **Überschrift** oder in der **Tabelle**.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "zellen": [
+      [
+       "Frage",
+       "Antwort",
+       "Wo gefunden?"
+      ],
+      [
+       "A: Woher stammen Meerschweinchen?",
+       "[Südamerika]",
+       "[Woher kommen sie?]"
+      ],
+      [
+       "B: Welche Farben kann das Fell haben?",
+       "[weiß, braun, schwarz]",
+       "[Wie sehen sie aus?]"
+      ],
+      [
+       "C: Wie viele Junge werden meist auf einmal geboren?",
+       "[3 bis 4]",
+       "[Tabelle]"
+      ],
+      [
+       "D: Wann können die Jungen laufen?",
+       "[nach wenigen Stunden]",
+       "[Wie kommen die Jungen zur Welt?]"
+      ],
+      [
+       "E: Wie lange sind die Jungen im Bauch?",
+       "[etwa 2 Monate]",
+       "[Tabelle]"
+      ]
+     ],
+     "zl": 6,
+     "sp": 3,
+     "kopf": true,
+     "zh": 13,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "anw": ""
+    },
+    {
+     "anw": "Wann im Jahr kann ein Weibchen Junge bekommen, und wie lange dauert es bis zur Geburt? Wo stehen die beiden Antworten?",
+     "loesung": "Das ganze Jahr über (Text). Etwa 2 Monate (Tabelle).",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Schreibe eine eigene Frage für dein Nachbarkind.",
+     "loesung": "Zum Beispiel: Seit wann gibt es bei uns Meerschweinchen?",
+     "niveau": 0,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Antwort deines Nachbarkindes und wo sie steht:",
+     "loesung": "Seit fast 500 Jahren. Woher kommen sie?",
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

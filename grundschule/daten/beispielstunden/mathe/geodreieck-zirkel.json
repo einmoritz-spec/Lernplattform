@@ -1,0 +1,405 @@
+{
+ "thema": "mathe/geodreieck-zirkel",
+ "titel": "Senkrecht oder nur fast? Das Geodreieck verrät es",
+ "kurz": "Die Kinder prüfen mit der Nulllinie des Geodreiecks, welche Linien senkrecht sind, und zeichnen selbst genaue Senkrechte durch einen Punkt.",
+ "klasse": "3",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "senkrecht zueinander liegende Strecken mit dem Geodreieck prüfen und zeichnen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Raum und Form",
+   "quelle": {
+    "id": "th26-m-17",
+    "t": "parallel und senkrecht zueinander liegende Strecken zeichnen"
+   }
+  },
+  "amk": [
+   "Mit mathematischen Objekten und Werkzeugen arbeiten",
+   "Mathematisch kommunizieren"
+  ],
+  "kinderziel": "Heute finden wir heraus, wie man mit dem Geodreieck prüft, ob zwei Linien senkrecht sind.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Hilfe der Nulllinie des Geodreiecks",
+     "mass": "sicher",
+     "inhalt": "gezeichnete Linienpaare auf rechte Winkel",
+     "op": "prüfen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mit mathematischen Objekten und Werkzeugen arbeiten"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit einem Bild am Platz, das zeigt, wie die Nulllinie auf der Linie liegt",
+     "erw": "mit selbst gezeichneten Paaren, die fast senkrecht sind, als Rätsel für das Nachbarkind"
+    },
+    "quelle": {
+     "id": "th26-m-17",
+     "t": "prüfen, ob Strecken parallel oder senkrecht zueinander sind"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "durch das Anlegen der Nulllinie an eine Gerade",
+     "mass": "genau",
+     "inhalt": "eine Senkrechte durch einen Punkt",
+     "op": "zeichnen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mit mathematischen Objekten und Werkzeugen arbeiten"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit einer waagerechten Geraden und dem Anlegen in drei Schritten",
+     "erw": "mit schrägen Geraden sowie einer Parallelen oder einem Rechteck"
+    },
+    "quelle": {
+     "id": "th26-m-17",
+     "t": "parallel und senkrecht zueinander liegende Strecken zeichnen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "bei der Partnerkontrolle",
+     "mass": "mit den Wörtern Nulllinie, rechter Winkel und senkrecht",
+     "inhalt": "die Prüfung einer Zeichnung",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sozial",
+     "selbst"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Die Linien sind senkrecht, weil …“",
+     "erw": "mit einem Vorschlag, wie das Nachbarkind seine Zeichnung verbessern kann"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt ein großes Geodreieck in die Mitte und wartet. Fragt: „Was wisst ihr darüber? Wie heißt es und wofür braucht man es?“\nZeichnet an die Tafel zwei Kreuze: eines genau senkrecht, eines nur fast. Fragt: „Welches Kreuz hat rechte Winkel?“\nHält die Vermutungen fest und schreibt die Forscherfrage an: Wie prüfen wir, ob zwei Linien senkrecht sind?",
+    "kinder": "Benennen das Geodreieck und erzählen, wofür sie es kennen.\nSchätzen mit den Augen und streiten, ob das zweite Kreuz senkrecht ist.\nSchlagen Prüfideen vor, zum Beispiel: mit der Ecke eines Heftes.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "großes Tafelgeodreieck"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel mit zwei gezeichneten Kreuzen und Wörterkoffer: Geodreieck, Nulllinie, rechter Winkel, senkrecht"
+     }
+    ],
+    "kommentar": "Das Fast-senkrecht-Kreuz macht erlebbar, dass Schätzen nicht reicht. So wollen die Kinder das Werkzeug benutzen und erfahren, wozu die Nulllinie dient."
+   },
+   {
+    "phase": "Erarbeitung",
+    "min": 10,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Vormachen",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Zeigt am Dokumentenbild oder an der Tafel: „Die Nulllinie liegt genau auf der ersten Linie.“\nFragt: „Wo seht ihr jetzt den rechten Winkel?“\nZeichnet eine Senkrechte und macht die Haltung vor: „Die eine Hand hält fest, die andere zeichnet.“\nLässt jedes Paar ein Anlegen nachmachen und vom anderen Kind prüfen.",
+    "kinder": "Suchen die Nulllinie auf ihrem Geodreieck und fahren sie mit dem Finger nach.\nLegen an, halten fest und zeigen den rechten Winkel.\nErklären sich die Schritte: „Erst die Nulllinie auf die Linie, dann an der Kante zeichnen.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafelgeodreieck, Dokumentenkamera wenn vorhanden"
+     },
+     {
+      "typ": "frei",
+      "name": "je Kind: Geodreieck, spitzer Bleistift, Radiergummi"
+     }
+    ],
+    "kommentar": "Das Vormachen mit sprachlicher Begleitung zeigt die kritischen Handgriffe: Nulllinie genau anlegen und nicht verrutschen [[mrdk 273, 275]]. Das Nachmachen zu zweit entlastet unsichere Kinder, bevor sie allein zeichnen."
+   },
+   {
+    "phase": "Bearbeitungsphase",
+    "min": 19,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     1,
+     2,
+     3
+    ],
+    "lehrer": "Teilt das Blatt aus und sagt: „Erst prüfen, dann zeichnen. Danach prüft das Nachbarkind eure Zeichnung.“\nSitzt mit unsicheren Kindern in einem Beraterkreis am Tisch und führt das Anlegen gemeinsam.\nFragt beim Herumgehen: „Woran siehst du, dass es senkrecht ist?“\nGibt schnellen Kindern das Blatt „Parallelen und Rechteck“.",
+    "kinder": "Prüfen die vier Kreuze A bis D mit der Nulllinie und notieren, welche senkrecht sind.\nZeichnen durch die roten Punkte Senkrechte und markieren jeweils einen rechten Winkel.\nTauschen die Blätter, prüfen und sagen: „Die Linien sind senkrecht, weil die Nulllinie genau passt.“\nSchnelle Kinder zeichnen Parallelen und ein Rechteck.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "je Kind: Geodreieck"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Zuerst prüfen, dann selbst zeichnen: Die Kinder kennen dadurch das Ergebnis, das sie anstreben. Schräge Geraden verhindern, dass senkrecht mit senkrecht nach oben verwechselt wird.",
+    "auftrag": [
+     "17 Minuten",
+     "Prüfe die Kreuze, zeichne Senkrechte und kontrolliere beim Nachbarkind.",
+     "Zuerst allein, dann mit dem Nachbarkind",
+     "Wörterkoffer an der Tafel, Beraterkreis am Tisch",
+     "Fertig, wenn A bis D geprüft und drei Senkrechte gezeichnet sind.",
+     "Das Nachbarkind legt die Nulllinie an und prüft.",
+     "Blatt „Senkrecht oder nur fast?“"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Legt ein Schülerblatt unter die Kamera und fragt: „Wie prüft ihr diese Senkrechte? Wer zeigt es?“\nKehrt zum Kreuz vom Anfang zurück und lässt es mit dem Geodreieck prüfen.\nFragt mit Daumenprobe: „Ich kann prüfen, ob zwei Linien senkrecht sind.“ Gibt den Ausblick: Parallelen finden.",
+    "kinder": "Ein Kind prüft vor allen mit der Nulllinie und erklärt jeden Schritt.\nStellen fest, welches Kreuz vom Anfang senkrecht ist, und vergleichen mit ihrer Vermutung.\nSchätzen sich mit dem Daumen ein.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Schülerblatt, Tafelbild vom Einstieg"
+     }
+    ],
+    "kommentar": "Die Rückkehr zum Kreuz beantwortet die Forscherfrage mit dem neu gelernten Werkzeug. Die Daumenprobe zeigt, wer beim Anlegen noch Hilfe braucht."
+   }
+  ],
+  "material": "Für jedes Kind: Geodreieck, spitzer Bleistift, Radiergummi, Unterlage\nFür die Lehrkraft: großes Tafelgeodreieck, wenn möglich Dokumentenkamera\nFür die Basis: je Platz eine Skizze oder ein Foto, auf dem die Nulllinie genau auf einer Geraden liegt\nArbeitsblätter: „Senkrecht oder nur fast?“ für alle, „Parallelen und Rechteck“ für schnelle Kinder\nTafel: zwei Kreuze (eines genau senkrecht, eines nur fast) und Wörterkoffer",
+  "notizen": "Didaktischer Schwerpunkt\n– Im Mittelpunkt steht die Nulllinie als Prüfwerkzeug für den rechten Winkel. Parallelen folgen in der nächsten Stunde, der Zirkel erst später.\n– Freihand und Augenmaß werden nicht abgewertet, aber für genaue Zeichnungen reicht das Werkzeug.\n\nDifferenzierung\n– Basis: waagerechte Gerade zuerst, Beraterkreis, Anlegen Schritt für Schritt.\n– Erweitert: schräge Geraden, Parallele mit 2 cm Abstand, Rechteck, eigenes Rätsel mit fast senkrechten Linien.\n– Sprache: Wörterkoffer mit Bildern.\n\nWenn die Zeit knapp wird\n– Gerade f entfällt, die Reflexion nutzt nur das Kreuz vom Anfang.\n\nSicherheit\n– Geodreiecke haben spitze Ecken: nicht zeigen oder werfen, nach dem Zeichnen flach ablegen.",
+  "sachanalyse": "Werkzeug und Fachbegriffe\n– Mit dem Geodreieck misst und zeichnet man rechte Winkel, kontrolliert und zeichnet Parallelen und misst Längen [[mrdk 273, 275]]\n– Kinder sollen Zeichengeräte korrekt verwenden und Wörter wie Parallele, Gerade und rechter Winkel fachgerecht gebrauchen [[pkcwzg]]\n\nSenkrechte zeichnen\n– Zuerst entsteht eine Gerade, dann liegt die Nulllinie genau darauf und die zweite Gerade wird gezeichnet [[mrdk 273, 275]]\n– Die beiden Geraden schneiden sich im rechten Winkel, einer der rechten Winkel wird markiert [[mrdk 273, 275]]\n– Das Geodreieck darf beim Zeichnen nicht verrutschen [[mrdk 273, 275]]\n– Die Nichtschreibhand hält das Gerät fest, die Schreibhand zeichnet [[pkepkze]]\n\nParallelen als Ausblick\n– Für Parallelen liegt eine Abstandslinie auf der Geraden, für einen bestimmten Abstand die Linie mit diesem Maß [[mrdk 273, 275]]\n– Die Lage ist egal: Parallelen können waagerecht, senkrecht oder schräg verlaufen [[mrdk 273, 275]]\n\nLernweg\n– Anfänglicher Frust beim Zeichnen mit Geodreieck und Lineal ist normal [[pkepkze]]\n– Freihandzeichnungen reichen als Skizze, für genaue Zeichnungen braucht man Zeichengeräte [[pkepkze]]\n– Papier mit Orientierungslinien hilft beim Erwerb der Sicherheit, das weiße Blatt folgt danach [[pkepkze]]",
+  "lernvoraussetzungen": "Die Kinder können Geraden mit dem Lineal zeichnen und kennen den rechten Winkel von Heftecke oder Faltpapier. Das Geodreieck haben sie vielleicht schon gesehen, das sichere Anlegen der Nulllinie ist neu.",
+  "lv": {
+   "vw": [
+    {
+     "t": "gerade Linien mit dem Lineal zeichnen und das Lineal festhalten",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "den rechten Winkel an Gegenständen zeigen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "eine Zeichnung mit einem Kind tauschen und freundlich Rückmeldung geben",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Manche Kinder halten senkrecht für dasselbe wie von oben nach unten."
+    },
+    {
+     "t": "Beim Zeichnen verrutscht das Geodreieck, weil es nicht festgehalten wird.",
+     "b": [
+      "pkepkze"
+     ]
+    }
+   ],
+   "kons": [
+    {
+     "t": "Beraterkreis für Kinder, die noch nicht anlegen können",
+     "art": "diff"
+    },
+    {
+     "t": "Zusatzblatt mit Parallelen und Rechteck für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Wörterkoffer mit Bild zu Nulllinie und rechtem Winkel",
+     "art": "sprache"
+    },
+    {
+     "t": "Spitze Bleistifte und Unterlagen bereitlegen",
+     "art": "material"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann mit Hilfe der Nulllinie des Geodreiecks sicher gezeichnete Linienpaare auf rechte Winkel prüfen.",
+   "Der Schüler kann durch das Anlegen der Nulllinie an eine Gerade genau eine Senkrechte durch einen Punkt zeichnen.",
+   "Der Schüler kann bei der Partnerkontrolle mit den Wörtern Nulllinie, rechter Winkel und senkrecht die Prüfung einer Zeichnung beschreiben."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Senkrecht oder nur fast?",
+   "s": {
+    "titel": "Senkrecht oder nur fast?",
+    "groesse": 14,
+    "lin": "k5"
+   },
+   "bs": [
+    {
+     "anw": "Prüfe jedes Kreuz mit der Nulllinie deines Geodreiecks.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20180%2056%22%20width%3D%22720%22%20height%3D%22224%22%3E%3Cline%20x1%3D%225.00%22%20y1%3D%2232.00%22%20x2%3D%2241.00%22%20y2%3D%2232.00%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.7%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%2223.00%22%20y1%3D%2250.00%22%20x2%3D%2223.00%22%20y2%3D%2214.00%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.7%22%20stroke-linecap%3D%22round%22/%3E%3Ctext%20x%3D%223%22%20y%3D%229%22%20font-family%3D%22sans-serif%22%20font-size%3D%228%22%20fill%3D%22%231d2733%22%3EA%3C/text%3E%3Cline%20x1%3D%2250.00%22%20y1%3D%2232.00%22%20x2%3D%2286.00%22%20y2%3D%2232.00%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.7%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%2264.26%22%20y1%3D%2249.61%22%20x2%3D%2271.74%22%20y2%3D%2214.39%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.7%22%20stroke-linecap%3D%22round%22/%3E%3Ctext%20x%3D%2248%22%20y%3D%229%22%20font-family%3D%22sans-serif%22%20font-size%3D%228%22%20fill%3D%22%231d2733%22%3EB%3C/text%3E%3Cline%20x1%3D%2298.26%22%20y1%3D%2242.32%22%20x2%3D%22127.74%22%20y2%3D%2221.68%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.7%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22123.32%22%20y1%3D%2246.74%22%20x2%3D%22102.68%22%20y2%3D%2217.26%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.7%22%20stroke-linecap%3D%22round%22/%3E%3Ctext%20x%3D%2293%22%20y%3D%229%22%20font-family%3D%22sans-serif%22%20font-size%3D%228%22%20fill%3D%22%231d2733%22%3EC%3C/text%3E%3Cline%20x1%3D%22141.09%22%20y1%3D%2225.84%22%20x2%3D%22174.91%22%20y2%3D%2238.16%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.7%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22154.87%22%20y1%3D%2249.73%22%20x2%3D%22161.13%22%20y2%3D%2214.27%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.7%22%20stroke-linecap%3D%22round%22/%3E%3Ctext%20x%3D%22138%22%20y%3D%229%22%20font-family%3D%22sans-serif%22%20font-size%3D%228%22%20fill%3D%22%231d2733%22%3ED%3C/text%3E%3C/svg%3E",
+     "ratio": 0.3111,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
+    },
+    {
+     "anw": "Senkrecht sind die Kreuze:",
+     "loesung": "A und C. B und D sind nicht senkrecht.",
+     "niveau": 1,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Zeichne durch jeden roten Punkt eine Senkrechte zur Geraden. Markiere einen rechten Winkel.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20180%2090%22%20width%3D%22720%22%20height%3D%22360%22%3E%3Cline%20x1%3D%227.00%22%20y1%3D%2245.00%22%20x2%3D%2253.00%22%20y2%3D%2245.00%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.7%22%20stroke-linecap%3D%22round%22/%3E%3Ccircle%20cx%3D%2230%22%20cy%3D%2245%22%20r%3D%221.4%22%20fill%3D%22%23d33%22/%3E%3Ctext%20x%3D%226%22%20y%3D%228%22%20font-family%3D%22sans-serif%22%20font-size%3D%227%22%20fill%3D%22%231d2733%22%3Ed%3C/text%3E%3Cline%20x1%3D%2269.15%22%20y1%3D%2254.72%22%20x2%3D%22110.85%22%20y2%3D%2235.28%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.7%22%20stroke-linecap%3D%22round%22/%3E%3Ccircle%20cx%3D%2290%22%20cy%3D%2245%22%20r%3D%221.4%22%20fill%3D%22%23d33%22/%3E%3Ctext%20x%3D%2266%22%20y%3D%228%22%20font-family%3D%22sans-serif%22%20font-size%3D%227%22%20fill%3D%22%231d2733%22%3Ee%3C/text%3E%3Cline%20x1%3D%22138.50%22%20y1%3D%2264.92%22%20x2%3D%22161.50%22%20y2%3D%2225.08%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.7%22%20stroke-linecap%3D%22round%22/%3E%3Ccircle%20cx%3D%22150%22%20cy%3D%2245%22%20r%3D%221.4%22%20fill%3D%22%23d33%22/%3E%3Ctext%20x%3D%22126%22%20y%3D%228%22%20font-family%3D%22sans-serif%22%20font-size%3D%227%22%20fill%3D%22%231d2733%22%3Ef%3C/text%3E%3C/svg%3E",
+     "ratio": 0.5,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Parallelen und Rechteck",
+   "s": {
+    "titel": "Für Schnelle: Parallelen und Rechteck",
+    "groesse": 14
+   },
+   "bs": [
+    {
+     "anw": "Zeichne eine Parallele zur Geraden g mit 2 cm Abstand.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20180%2060%22%20width%3D%22720%22%20height%3D%22240%22%3E%3Cline%20x1%3D%2221.53%22%20y1%3D%2250.55%22%20x2%3D%22158.47%22%20y2%3D%2221.45%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.7%22%20stroke-linecap%3D%22round%22/%3E%3Ctext%20x%3D%228%22%20y%3D%2257%22%20font-family%3D%22sans-serif%22%20font-size%3D%227%22%20fill%3D%22%231d2733%22%3Eg%3C/text%3E%3C/svg%3E",
+     "ratio": 0.3333,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
+    },
+    {
+     "anw": "Zeichne ein Rechteck: 6 cm lang und 4 cm breit. Nutze die Nulllinie für jede Ecke.",
+     "loesung": "",
+     "niveau": 3,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "h": 75,
+     "typ": "abstand"
+    },
+    {
+     "anw": "Zeichne zwei Kreuze: eines senkrecht, eines nur fast. Dein Nachbarkind prüft.",
+     "loesung": "",
+     "niveau": 3,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "h": 35,
+     "typ": "abstand"
+    }
+   ]
+  }
+ ]
+}

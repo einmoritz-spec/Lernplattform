@@ -1,0 +1,395 @@
+{
+ "thema": "mathe/kombinatorik",
+ "titel": "Fehlt ein Turm? Alle finden mit System",
+ "kurz": "Die Kinder bauen Türme aus roten und blauen Würfeln, ordnen sie und begründen, woran man sieht, dass keiner fehlt und keiner doppelt ist.",
+ "klasse": "2",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Kombinatorische Fragestellungen durch Probieren und geordnetes Vorgehen mit Material bearbeiten",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Daten und Zufall",
+   "quelle": {
+    "id": "th26-m-21",
+    "t": "kombinatorische Fragestellungen durch heuristisches Vorgehen (z. B. Probieren) und mit Hilfsmitteln (z. B. Material, Baumdiagramm) bearbeiten"
+   }
+  },
+  "amk": [
+   "Probleme mathematisch lösen",
+   "Mathematisch argumentieren"
+  ],
+  "kinderziel": "Heute finden wir alle Türme und zeigen, dass keiner fehlt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit roten und blauen Steckwürfeln",
+     "mass": "ohne Doppelungen",
+     "inhalt": "verschiedene Türme aus drei Würfeln",
+     "op": "finden"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "pk": [
+     "Probleme mathematisch lösen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit Türmen aus zwei Würfeln und der Frage „Gibt es diesen Turm schon?“",
+     "erw": "mit Türmen aus vier Würfeln, die aus den Dreiertürmen abgeleitet werden"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "durch Umlegen der Türme und Turmkarten",
+     "mass": "nach einer selbst gewählten Regel",
+     "inhalt": "die gefundenen Türme",
+     "op": "ordnen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "pk": [
+     "Probleme mathematisch lösen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "indem er zuerst alle Türme mit rotem Würfel unten zusammenlegt",
+     "erw": "indem er eine zweite Ordnung nach der Anzahl der roten Würfel findet"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "anhand der geordneten Türme",
+     "mass": "nachvollziehbar",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum bei dieser Ordnung kein Turm fehlen kann"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Kein Turm fehlt, weil …“ und dem Zeigen am Material",
+     "erw": "indem er die Zahl der Vierertürme aus der Zahl der Dreiertürme erklärt"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Stellt zwei Türme aus drei Würfeln hin: rot, rot, blau und blau, rot, rot. Wartet.\nFragt: „Sind das dieselben Türme?“ und dreht einen um: „Unten bleibt unten.“\nFragt: „Wie viele verschiedene Türme gibt es? Zeigt eure Vermutung mit den Fingern.“\nSchreibt die Zahlen an und die Frage: Wie merken wir, dass keiner fehlt?",
+    "kinder": "Vergleichen die Türme Würfel für Würfel: „Das Blaue ist einmal unten und einmal oben, also verschieden.“\nVermuten eine Anzahl, zum Beispiel 3, 6 oder 8.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "rote und blaue Steckwürfel, zwei fertige Türme"
+     }
+    ],
+    "kommentar": "Die beiden Türme klären die Bedingung: Die Reihenfolge von unten nach oben zählt [[pkdfm16 27]]. Die Schätzungen geben dem Suchen ein Ziel."
+   },
+   {
+    "phase": "Bearbeitungsphase",
+    "min": 17,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Erkunden",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Gibt den Auftrag und legt fest: Jedes neue Türmchen wird zuerst mit allen anderen verglichen.\nFragt beim Herumgehen: „Gibt es diesen Turm schon? Wie hast du geprüft?“\nStößt nach einigen Minuten das Ordnen an: „Legt sie so, dass man eine Lücke sehen würde.“\nGibt schnellen Paaren schon das Forscherblatt für die Aufgaben 1 und 4.",
+    "kinder": "Bauen Türme und malen die Turmkarten an, sortieren doppelte aus.\nOrdnen zum Beispiel nach dem unteren Würfel oder nach der Anzahl der roten Würfel.\nWer früh fertig ist, malt die Türme aus zwei Würfeln oder überlegt die aus vier.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar 15 rote und 15 blaue Steckwürfel, Schere"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Erst wird probiert, dann geordnet. Bauen und Karten ergänzen sich: Die Türme lassen sich anfassen, die Karten leicht umlegen. Erwartete Schwierigkeit ist das doppelte Zählen [[pkdfm16 24]] [[pkdgsup2 2]].",
+    "auftrag": [
+     "15 Minuten",
+     "Baut alle Türme aus drei Würfeln und ordnet sie.",
+     "Mit dem Nachbarkind",
+     "Würfel, Turmkarten",
+     "Fertig, wenn keine neuen Türme mehr entstehen und eure Türme geordnet liegen.",
+     "Vergleicht jeden Turm mit den anderen.",
+     "Blatt „Turmkarten“"
+    ]
+   },
+   {
+    "phase": "Präsentationsphase",
+    "min": 12,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Galeriegang",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Lässt die Paare die Ordnungen der Nachbartische ansehen: „Wie haben sie geordnet?“\nHängt die Turmkarten einer Gruppe durcheinander auf und nimmt heimlich eine weg: „Fehlt einer? Wie findet ihr ihn?“\nOrdnet gemeinsam: erst unten rot, dann unten blau, und darin die zweite Farbe.\nSchreibt „4 und 4 sind 8“.",
+    "kinder": "Vergleichen die Ordnungen.\nMerken, dass man im Durcheinander die Lücke schwer findet.\nOrdnen an der Tafel und finden den fehlenden Turm: „Bei unten blau sind es nur 3, es fehlt blau, rot, blau.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "große Turmkarten und Magnete für die Tafel"
+     }
+    ],
+    "kommentar": "Der versteckte Turm macht den Nutzen der Ordnung erlebbar. Die Vollständigkeit zu begründen ist das eigentliche Ziel kombinatorischer Aufgaben [[pkdfm16 24]].",
+    "auftrag": [
+     "10 Minuten",
+     "Schaut euch Ordnungen an und findet den fehlenden Turm.",
+     "In der Tischgruppe, dann alle",
+     "Eigene Turmkarten zum Vergleichen",
+     "Fertig, wenn der fehlende Turm benannt ist.",
+     "Vergleicht mit euren Karten.",
+     "Galeriegang und Tafelbild zur Turmordnung"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "ea",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Exit-Ticket",
+     "Blitzlicht"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Gibt allen das Forscherblatt: „Schreibe bei Aufgabe 3 auf, woher du weißt, dass kein Turm fehlt.“\nLiest zwei Antworten vor und fragt: „Überzeugt euch das?“\nGreift die Vermutungen vom Anfang auf.",
+    "kinder": "Notieren einen Satz oder malen ihre Ordnung in das Feld bei Aufgabe 2.\nHören zu und ergänzen.\nVergleichen die Zahl 8 mit ihrer Vermutung.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     }
+    ],
+    "kommentar": "Der eigene Satz zeigt, ob das Kind nur gezählt oder die Ordnung genutzt hat. Er dient als Diagnose für die nächste Stunde."
+   }
+  ],
+  "material": "Je Paar: 15 rote und 15 blaue Steckwürfel, Blatt „Turmkarten“, Schere, rote und blaue Stifte\nJe Kind: Blatt „Forscherblatt“\nFür die Lehrkraft: zwei fertige Türme, große Turmkarten für die Tafel, Magnete, Timer\nDie großen Karten entstehen durch Vergrößern des Blattes „Turmkarten“ auf A3.",
+  "notizen": "Didaktischer Schwerpunkt\n– Nicht die Zahl 8 ist das Ziel, sondern die Begründung, dass es nicht mehr sein können.\n– Die Kinder dürfen verschiedene Ordnungen finden. An der Tafel wird eine davon ausführlich nachvollzogen.\n\nDifferenzierung\n– Basis: Türme aus zwei Würfeln, Ordnen nach dem unteren Würfel, Satzanfang.\n– Erweitert: zweite Ordnung nach der Anzahl der roten Würfel, Türme aus vier Würfeln ohne alle zu bauen.\n– Sprache: oben, unten, Mitte, gleich, verschieden werden am Turm gezeigt.\n\nWenn die Zeit knapp wird\n– Der Galeriegang entfällt, gearbeitet wird direkt an der Tafel. Die Aufgaben 1 und 4 des Forscherblattes werden Zusatz in der Folgestunde.",
+  "sachanalyse": "Kombinatorische Aufgaben\n– Ziel ist es, die Anzahl aller Möglichkeiten zu ermitteln, die erst aus den einzelnen Elementen erstellt werden müssen [[pkdfm16 24]]\n– Vollständigkeit muss begründet und doppeltes Zählen ausgeschlossen werden [[pkdfm16 24]]\n– Zur Einordnung wird gefragt, ob alle Elemente benötigt werden oder nur eine Auswahl [[pkdfm16 27]]\n– Weitere Fragen sind, ob Elemente mehrfach verwendet werden dürfen und ob die Reihenfolge zählt [[pkdfm16 27]]\n– Zählt die Reihenfolge, spricht man von Anordnungsproblemen, etwa von der Variation mit Wiederholung [[pkdfm16 28]]\n\nZählen mit System\n– Kinder entwickeln eigene Ordnungen, zum Beispiel von klein nach groß oder aus dem vorherigen Fall abgeleitet [[pkdzzbasis 2]]\n– Das systematische Aufschreiben in einer geordneten Liste hilft, alle Fälle zu finden [[pkdzzbasis 2]]\n\nZiele und Schwierigkeiten\n– Kinder lösen solche Aufgaben zuerst durch Ausprobieren, später zunehmend systematisch [[pkdwkombi]]\n– Dabei helfen Legematerial, Zeichnungen, Tabellen und Baumdiagramme, die verglichen werden können [[pkdwkombi]]\n– Typische Schwierigkeiten sind doppelt gezählte Möglichkeiten und fehlende Begründungen für die Vollständigkeit [[pkdgsup2 2]]",
+  "lernvoraussetzungen": "Die Kinder kennen Steckwürfel und unterscheiden oben und unten sowie zwei Farben sicher. Einfaches Probieren ist bekannt. Das geordnete Suchen und das Begründen, dass nichts fehlt, sind neu.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Türme Würfel für Würfel von unten nach oben vergleichen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "Dinge nach einem Merkmal sortieren",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "sich zu zweit auf eine Ordnung einigen",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "einen Grund mit „weil“ nennen",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Es bleibt unklar, ob Türme mit denselben Farben in anderer Reihenfolge verschieden sind.",
+     "b": [
+      "pkdfm16",
+      "24"
+     ]
+    },
+    {
+     "t": "Wenn einem kein neuer Turm mehr einfällt, sind es alle."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Würfeltürme aus zwei Würfeln als Einstieg für unsichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Vierertürme und zweite Ordnung für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Satzanfang „Kein Turm fehlt, weil …“ aufhängen",
+     "art": "sprache"
+    },
+    {
+     "t": "Würfel vorher je Paar in einer Dose abzählen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann mit roten und blauen Steckwürfeln ohne Doppelungen verschiedene Türme aus drei Würfeln finden.",
+   "Der Schüler kann durch Umlegen der Türme und Turmkarten nach einer selbst gewählten Regel die gefundenen Türme ordnen.",
+   "Der Schüler kann anhand der geordneten Türme nachvollziehbar begründen, warum bei dieser Ordnung kein Turm fehlen kann."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Turmkarten",
+   "s": {
+    "titel": "Turmkarten",
+    "groesse": 15,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "text": "Male jeden Turm rot und blau an. Schneide an den gestrichelten Linien aus. Lege dann gleiche Türme übereinander und behalte nur einen.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20520%20282%22%20width%3D%22520%22%20height%3D%22282%22%3E%3Crect%20x%3D%222%22%20y%3D%222%22%20width%3D%2282%22%20height%3D%22136%22%20fill%3D%22none%22%20stroke%3D%22%238a96a3%22%20stroke-width%3D%221%22%20stroke-dasharray%3D%225%204%22/%3E%3Crect%20x%3D%2225%22%20y%3D%2216%22%20width%3D%2236%22%20height%3D%2236%22%20fill%3D%22%23fff%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%2225%22%20y%3D%2252%22%20width%3D%2236%22%20height%3D%2236%22%20fill%3D%22%23fff%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%2225%22%20y%3D%2288%22%20width%3D%2236%22%20height%3D%2236%22%20fill%3D%22%23fff%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%2220%22%20y%3D%22124%22%20width%3D%2246%22%20height%3D%225%22%20fill%3D%22%238a96a3%22%20stroke%3D%22none%22%20stroke-width%3D%220%22/%3E%3Crect%20x%3D%2288%22%20y%3D%222%22%20width%3D%2282%22%20height%3D%22136%22%20fill%3D%22none%22%20stroke%3D%22%238a96a3%22%20stroke-width%3D%221%22%20stroke-dasharray%3D%225%204%22/%3E%3Crect%20x%3D%22111%22%20y%3D%2216%22%20width%3D%2236%22%20height%3D%2236%22%20fill%3D%22%23fff%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22111%22%20y%3D%2252%22%20width%3D%2236%22%20height%3D%2236%22%20fill%3D%22%23fff%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22111%22%20y%3D%2288%22%20width%3D%2236%22%20height%3D%2236%22%20fill%3D%22%23fff%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22106%22%20y%3D%22124%22%20width%3D%2246%22%20height%3D%225%22%20fill%3D%22%238a96a3%22%20stroke%3D%22none%22%20stroke-width%3D%220%22/%3E%3Crect%20x%3D%22174%22%20y%3D%222%22%20width%3D%2282%22%20height%3D%22136%22%20fill%3D%22none%22%20stroke%3D%22%238a96a3%22%20stroke-width%3D%221%22%20stroke-dasharray%3D%225%204%22/%3E%3Crect%20x%3D%22197%22%20y%3D%2216%22%20width%3D%2236%22%20height%3D%2236%22%20fill%3D%22%23fff%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22197%22%20y%3D%2252%22%20width%3D%2236%22%20height%3D%2236%22%20fill%3D%22%23fff%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22197%22%20y%3D%2288%22%20width%3D%2236%22%20height%3D%2236%22%20fill%3D%22%23fff%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22192%22%20y%3D%22124%22%20width%3D%2246%22%20height%3D%225%22%20fill%3D%22%238a96a3%22%20stroke%3D%22none%22%20stroke-width%3D%220%22/%3E%3Crect%20x%3D%22260%22%20y%3D%222%22%20width%3D%2282%22%20height%3D%22136%22%20fill%3D%22none%22%20stroke%3D%22%238a96a3%22%20stroke-width%3D%221%22%20stroke-dasharray%3D%225%204%22/%3E%3Crect%20x%3D%22283%22%20y%3D%2216%22%20width%3D%2236%22%20height%3D%2236%22%20fill%3D%22%23fff%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22283%22%20y%3D%2252%22%20width%3D%2236%22%20height%3D%2236%22%20fill%3D%22%23fff%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22283%22%20y%3D%2288%22%20width%3D%2236%22%20height%3D%2236%22%20fill%3D%22%23fff%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22278%22%20y%3D%22124%22%20width%3D%2246%22%20height%3D%225%22%20fill%3D%22%238a96a3%22%20stroke%3D%22none%22%20stroke-width%3D%220%22/%3E%3Crect%20x%3D%22346%22%20y%3D%222%22%20width%3D%2282%22%20height%3D%22136%22%20fill%3D%22none%22%20stroke%3D%22%238a96a3%22%20stroke-width%3D%221%22%20stroke-dasharray%3D%225%204%22/%3E%3Crect%20x%3D%22369%22%20y%3D%2216%22%20width%3D%2236%22%20height%3D%2236%22%20fill%3D%22%23fff%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22369%22%20y%3D%2252%22%20width%3D%2236%22%20height%3D%2236%22%20fill%3D%22%23fff%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22369%22%20y%3D%2288%22%20width%3D%2236%22%20height%3D%2236%22%20fill%3D%22%23fff%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22364%22%20y%3D%22124%22%20width%3D%2246%22%20height%3D%225%22%20fill%3D%22%238a96a3%22%20stroke%3D%22none%22%20stroke-width%3D%220%22/%3E%3Crect%20x%3D%22432%22%20y%3D%222%22%20width%3D%2282%22%20height%3D%22136%22%20fill%3D%22none%22%20stroke%3D%22%238a96a3%22%20stroke-width%3D%221%22%20stroke-dasharray%3D%225%204%22/%3E%3Crect%20x%3D%22455%22%20y%3D%2216%22%20width%3D%2236%22%20height%3D%2236%22%20fill%3D%22%23fff%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22455%22%20y%3D%2252%22%20width%3D%2236%22%20height%3D%2236%22%20fill%3D%22%23fff%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22455%22%20y%3D%2288%22%20width%3D%2236%22%20height%3D%2236%22%20fill%3D%22%23fff%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22450%22%20y%3D%22124%22%20width%3D%2246%22%20height%3D%225%22%20fill%3D%22%238a96a3%22%20stroke%3D%22none%22%20stroke-width%3D%220%22/%3E%3Crect%20x%3D%222%22%20y%3D%22142%22%20width%3D%2282%22%20height%3D%22136%22%20fill%3D%22none%22%20stroke%3D%22%238a96a3%22%20stroke-width%3D%221%22%20stroke-dasharray%3D%225%204%22/%3E%3Crect%20x%3D%2225%22%20y%3D%22156%22%20width%3D%2236%22%20height%3D%2236%22%20fill%3D%22%23fff%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%2225%22%20y%3D%22192%22%20width%3D%2236%22%20height%3D%2236%22%20fill%3D%22%23fff%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%2225%22%20y%3D%22228%22%20width%3D%2236%22%20height%3D%2236%22%20fill%3D%22%23fff%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%2220%22%20y%3D%22264%22%20width%3D%2246%22%20height%3D%225%22%20fill%3D%22%238a96a3%22%20stroke%3D%22none%22%20stroke-width%3D%220%22/%3E%3Crect%20x%3D%2288%22%20y%3D%22142%22%20width%3D%2282%22%20height%3D%22136%22%20fill%3D%22none%22%20stroke%3D%22%238a96a3%22%20stroke-width%3D%221%22%20stroke-dasharray%3D%225%204%22/%3E%3Crect%20x%3D%22111%22%20y%3D%22156%22%20width%3D%2236%22%20height%3D%2236%22%20fill%3D%22%23fff%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22111%22%20y%3D%22192%22%20width%3D%2236%22%20height%3D%2236%22%20fill%3D%22%23fff%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22111%22%20y%3D%22228%22%20width%3D%2236%22%20height%3D%2236%22%20fill%3D%22%23fff%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22106%22%20y%3D%22264%22%20width%3D%2246%22%20height%3D%225%22%20fill%3D%22%238a96a3%22%20stroke%3D%22none%22%20stroke-width%3D%220%22/%3E%3Crect%20x%3D%22174%22%20y%3D%22142%22%20width%3D%2282%22%20height%3D%22136%22%20fill%3D%22none%22%20stroke%3D%22%238a96a3%22%20stroke-width%3D%221%22%20stroke-dasharray%3D%225%204%22/%3E%3Crect%20x%3D%22197%22%20y%3D%22156%22%20width%3D%2236%22%20height%3D%2236%22%20fill%3D%22%23fff%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22197%22%20y%3D%22192%22%20width%3D%2236%22%20height%3D%2236%22%20fill%3D%22%23fff%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22197%22%20y%3D%22228%22%20width%3D%2236%22%20height%3D%2236%22%20fill%3D%22%23fff%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22192%22%20y%3D%22264%22%20width%3D%2246%22%20height%3D%225%22%20fill%3D%22%238a96a3%22%20stroke%3D%22none%22%20stroke-width%3D%220%22/%3E%3Crect%20x%3D%22260%22%20y%3D%22142%22%20width%3D%2282%22%20height%3D%22136%22%20fill%3D%22none%22%20stroke%3D%22%238a96a3%22%20stroke-width%3D%221%22%20stroke-dasharray%3D%225%204%22/%3E%3Crect%20x%3D%22283%22%20y%3D%22156%22%20width%3D%2236%22%20height%3D%2236%22%20fill%3D%22%23fff%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22283%22%20y%3D%22192%22%20width%3D%2236%22%20height%3D%2236%22%20fill%3D%22%23fff%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22283%22%20y%3D%22228%22%20width%3D%2236%22%20height%3D%2236%22%20fill%3D%22%23fff%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22278%22%20y%3D%22264%22%20width%3D%2246%22%20height%3D%225%22%20fill%3D%22%238a96a3%22%20stroke%3D%22none%22%20stroke-width%3D%220%22/%3E%3Crect%20x%3D%22346%22%20y%3D%22142%22%20width%3D%2282%22%20height%3D%22136%22%20fill%3D%22none%22%20stroke%3D%22%238a96a3%22%20stroke-width%3D%221%22%20stroke-dasharray%3D%225%204%22/%3E%3Crect%20x%3D%22369%22%20y%3D%22156%22%20width%3D%2236%22%20height%3D%2236%22%20fill%3D%22%23fff%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22369%22%20y%3D%22192%22%20width%3D%2236%22%20height%3D%2236%22%20fill%3D%22%23fff%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22369%22%20y%3D%22228%22%20width%3D%2236%22%20height%3D%2236%22%20fill%3D%22%23fff%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22364%22%20y%3D%22264%22%20width%3D%2246%22%20height%3D%225%22%20fill%3D%22%238a96a3%22%20stroke%3D%22none%22%20stroke-width%3D%220%22/%3E%3Crect%20x%3D%22432%22%20y%3D%22142%22%20width%3D%2282%22%20height%3D%22136%22%20fill%3D%22none%22%20stroke%3D%22%238a96a3%22%20stroke-width%3D%221%22%20stroke-dasharray%3D%225%204%22/%3E%3Crect%20x%3D%22455%22%20y%3D%22156%22%20width%3D%2236%22%20height%3D%2236%22%20fill%3D%22%23fff%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22455%22%20y%3D%22192%22%20width%3D%2236%22%20height%3D%2236%22%20fill%3D%22%23fff%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22455%22%20y%3D%22228%22%20width%3D%2236%22%20height%3D%2236%22%20fill%3D%22%23fff%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%22450%22%20y%3D%22264%22%20width%3D%2246%22%20height%3D%225%22%20fill%3D%22%238a96a3%22%20stroke%3D%22none%22%20stroke-width%3D%220%22/%3E%3C/svg%3E",
+     "ratio": 0.5423,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
+    },
+    {
+     "titel": "Legeplan",
+     "text": "Lege deine Türme so auf den Tisch, dass man sofort sieht, ob einer fehlt. Der graue Balken ist unten.",
+     "stil": "idee",
+     "align": "links",
+     "typ": "kasten"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Forscherblatt: Alle Türme",
+   "s": {
+    "titel": "Alle Türme",
+    "groesse": 15,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "anw": "Türme aus 2 Würfeln. Finde alle. Male sie in das Feld.",
+     "kontext": "tuerme",
+     "k": 2,
+     "m": 3,
+     "gleich": false,
+     "ziffern": [
+      2,
+      5,
+      7
+     ],
+     "typ": "kombinatorik",
+     "niveau": 1
+    },
+    {
+     "anw": "Türme aus 3 Würfeln. Male deine geordneten Türme in das Feld.",
+     "kontext": "tuerme",
+     "k": 3,
+     "m": 3,
+     "gleich": false,
+     "ziffern": [
+      2,
+      5,
+      7
+     ],
+     "typ": "kombinatorik",
+     "niveau": 2
+    },
+    {
+     "anw": "Woher weißt du, dass kein Turm fehlt? Schreibe auf.",
+     "loesung": "Unten liegt entweder Rot oder Blau. Zu jedem unteren Würfel gibt es 4 Türme, denn darüber passen die 4 Türme aus 2 Würfeln. 4 und 4 sind 8.",
+     "niveau": 2,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Wie viele Türme aus 4 Würfeln gibt es? Erkläre ohne alle zu bauen.",
+     "loesung": "16. Auf jeden der 8 Türme kommt oben entweder Rot oder Blau: 8 und 8 sind 16.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

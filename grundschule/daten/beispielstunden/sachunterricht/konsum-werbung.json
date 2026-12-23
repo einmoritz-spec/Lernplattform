@@ -1,0 +1,406 @@
+{
+ "thema": "sachunterricht/konsum-werbung",
+ "titel": "Werbedetektive: Was will diese Anzeige von dir?",
+ "kurz": "Die Kinder untersuchen eine erfundene Anzeige, entdecken ihre Tricks, vergleichen mit der Packung und entscheiden selbst, ob sie kaufen.",
+ "klasse": "3",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Mechanismen und Wirkungen von Werbung auf Kaufentscheidungen untersuchen und verstehen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode",
+    "selbst"
+   ],
+   "quelle": {
+    "id": "th26-s-25",
+    "t": "Mechanismen und Wirkungen von Werbung auf Kaufentscheidungen untersuchen und verstehen,"
+   }
+  },
+  "kinderziel": "Heute finden wir heraus, wie Werbung uns Lust aufs Kaufen macht.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an der Anzeige für die Knusper-Sterne",
+     "mass": "richtig",
+     "inhalt": "das beworbene Produkt und die Zielgruppe",
+     "op": "benennen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit den Satzanfängen „Verkauft wird …“ und „Die Anzeige ist für …“",
+     "erw": "mit einer Begründung, woran man die Zielgruppe sieht"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Hilfe der Tricksammlung",
+     "mass": "nachvollziehbar",
+     "inhalt": "Werbetricks in der Anzeige",
+     "op": "markieren"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit zwei Tricks und dem Wortspeicher",
+     "erw": "mit mindestens drei Tricks und dem Wunsch, den jeder wecken soll"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "im Vergleich von Anzeige und Packungsangaben",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum Werbung keine neutrale Information ist"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den zwei Angaben Zucker und Preis",
+     "erw": "mit mehreren Angaben, die in der Anzeige fehlen"
+    },
+    "quelle": {
+     "id": "th26-s-25",
+     "t": "Mechanismen und Wirkungen von Werbung auf Kaufentscheidungen untersuchen und verstehen,"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit der Frage „Brauche ich das wirklich, und jetzt?“",
+     "mass": "begründet",
+     "inhalt": "eine eigene Kaufentscheidung zu den Knusper-Sternen",
+     "op": "treffen"
+    },
+    "th": [
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Ich kaufe es (nicht), weil …“",
+     "erw": "mit einem Vorschlag, wie man dem Wunsch nach der Sammelkarte widerstehen kann"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Stummer Impuls",
+     "Blitzlicht"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zeigt die Anzeige für fünf Sekunden und deckt sie wieder ab.\nFragt: „Was hast du dir gemerkt? Was hättest du jetzt gern?“\nZeigt die Anzeige wieder und fragt: „Wer hat diese Anzeige gemacht, und was will er von dir?“\nHält die Forscherfrage fest: Wie bringt Werbung uns dazu, etwas haben zu wollen?",
+    "kinder": "Nennen Stern, Sammelkarte, Farben oder „Nur diese Woche“.\nSagen, was sie gern hätten, zum Beispiel „die Karte“.\nBenennen, dass etwas verkauft werden soll und für wen die Anzeige wohl ist.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Anzeige „Knusper-Sterne“ groß projiziert"
+     }
+    ],
+    "kommentar": "Der kurze Blick zeigt, was Werbung in Sekunden schafft: Manches bleibt hängen, Wünsche entstehen. Die Kinder erleben die Wirkung, bevor sie sie untersuchen."
+   },
+   {
+    "phase": "Erarbeitung",
+    "min": 19,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Think-Pair-Share",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Teilt das Detektivblatt aus und erklärt: Kreist in der Anzeige ein, womit sie euch lockt, und schreibt in die Tabelle, was ihr dabei wollen oder fühlen sollt.\nHängt die Tricksammlung auf: Figur, Farben, Zeitdruck, Sammeln, „Alle machen es“, Versprechen.\nFragt Paare: „Warum steht da: Nur diese Woche?“\nGibt schnellen Paaren die Sternaufgabe 5 zur Influencerin auf Seite 2.",
+    "kinder": "Schreiben zuerst allein, was verkauft wird und für wen.\nMarkieren zu zweit Stellen und benennen die Tricks, zum Beispiel „Zeitdruck: Ich denke, ich muss schnell kaufen“.\nSchnelle Paare finden weitere Tricks und bearbeiten Aufgabe 5.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Plakat „Tricksammlung“"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die Kinder arbeiten an einer erfundenen Anzeige ohne Marke, damit niemand sich für Produkte zu Hause rechtfertigen muss. Die Tricksammlung gibt Wörter für das, was sie fühlen, ohne die Lösung vorzugeben.",
+    "auftrag": [
+     "15 Minuten",
+     "Kreist die Tricks in der Anzeige ein und schreibt auf, was ihr dabei wollen oder fühlen sollt.",
+     "Zuerst allein, dann mit dem Nachbarkind",
+     "Tricksammlung am Plakat, Satzanfänge",
+     "Fertig, wenn zwei Tricks in der Tabelle stehen.",
+     "Vergleicht eure Tabelle mit einem anderen Paar.",
+     "Detektivblatt „Knusper-Sterne“, Aufgaben 1 und 2"
+    ]
+   },
+   {
+    "phase": "Sicherung",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Sammelt Tricks an der Tafel und fragt: „Welchen Wunsch soll er wecken?“\nZeigt die Kästchen mit den Angaben von der Packung und vom Regal und fragt: „Was verrät die Anzeige nicht?“\nFragt: „Ist die Anzeige eine Auskunft, der du allein vertrauen kannst?“ und hält fest: Werbung will, dass wir kaufen. Sie zeigt vor allem das Schöne.",
+    "kinder": "Nennen Tricks und Wünsche.\nLesen auf Seite 2 die Angaben und schreiben zu Aufgabe 3 auf, was die Anzeige verschweigt.\nVergleichen Anzeige und Packung: Zucker steht weit vorn, der Preis ist nirgends zu sehen.\nFolgern, dass man nachlesen und vergleichen muss.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafelbild „Trick und Wunsch“"
+     }
+    ],
+    "kommentar": "Der Vergleich mit den Angaben auf der Packung stellt die Vorstellung in Frage, Werbung sei eine neutrale Information. Das Tafelbild ordnet Trick und Wunsch."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl",
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Exit-Ticket",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Fragt: „Kaufst du die Knusper-Sterne? Denk an die Frage: Brauche ich das wirklich, und jetzt?“\nBittet um die Antwort auf dem Blatt und lässt einige vorlesen.\nGibt eine Beobachtungsaufgabe: „Findet zu Hause eine Werbung und nennt einen Trick.“",
+    "kinder": "Schreiben ihre Entscheidung mit Begründung auf und zeigen mit dem Daumen, ob sie nun genauer hinsehen.\nLesen Begründungen vor, auch unterschiedliche.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Die Entscheidung bleibt bei den Kindern. Unterschiedliche Antworten sind erlaubt, solange der Grund stimmt. Das Zuhause wird nur freiwillig einbezogen."
+   }
+  ],
+  "material": "Anzeige „Knusper-Sterne“ groß zum Zeigen\nArbeitsblatt „Werbedetektive“ je Kind, Buntstifte, Satzanfänge an der Tafel\nPlakat „Tricksammlung“ mit Figur, Farben, Zeitdruck, Sammeln, „Alle machen es“, Versprechen\nTafelbild „Trick und Wunsch“, Timer",
+  "notizen": "Didaktischer Schwerpunkt\n– Im Mittelpunkt steht: Werbung ist gemacht, um Wünsche zu wecken und zum Kaufen zu bringen. Taschengeld, Weg der Ware und Nachhaltigkeit folgen in eigenen Stunden.\n– Die Anzeige, das Produkt und die Packung sind erfunden. Keine Markenvergleiche, niemand muss erzählen, was zu Hause gekauft wird.\n– Mögliche Funde in der Anzeige: lachende Sternfigur, kräftige Farben, „Nur diese Woche“, „Alle Kinder lieben sie“, Sammelkarte, „stark wie ein Held“, winzige Zeile zu den Zutaten.\n\nDifferenzierung\n– Basis: zwei Tricks, Wortspeicher, Satzanfänge, Zeigen statt Schreiben bei Aufgabe 1.\n– Erweitert: drei und mehr Tricks, Sternaufgabe zur Influencerin, Vorschlag gegen den Sammeldruck.\n– Sprache: Werbung, Zielgruppe, Zutaten und Influencerin werden mit Bild erklärt.\n\nWenn die Zeit knapp wird\n– Die Sternaufgabe zur Influencerin entfällt und wird zur Frage der nächsten Stunde.",
+  "sachanalyse": "Ziel und Wirkung von Werbung\n– Werbung soll Kaufentscheidungen beeinflussen [[prsu13 36]]\n– Zu untersuchen sind Ziele, Zielgruppe und Wirkung der Werbung auf Wünsche und Käufe [[lpslsa26 29]]\n– Leitfragen: Was will die Werbung verkaufen, welche Gefühle und Wünsche soll sie wecken, würden wir es kaufen [[gvs 18]]\n– Werbung für Kinder zeigt überwiegend Lebensmittel mit viel Zucker und Fett, bunt verpackt, mit Spielzeugbeilagen oder Sammelkarten [[mle 2]]\nTricks und digitale Werbung\n– Werben Influencerinnen und Influencer gegen Geld für Produkte, muss das gleich zu Beginn deutlich erkennbar sein [[vzinflu]]\n– Zu den Werbetricks gehören persönliche Empfehlungen, Produktplatzierungen und Affiliate-Links [[vzgeld]]\nBewusst entscheiden\n– Vor dem Kauf hilft die Frage: Brauche ich das wirklich, und brauche ich es jetzt [[vzgeld]]\n– Eine bewusste Kaufentscheidung prüft, ob man etwas wirklich braucht und ob es seinen Preis wert ist [[gvs 17]]\n– Kinder lernen, Bedürfnisse von Wünschen zu unterscheiden [[prsu13 35]]",
+  "lernvoraussetzungen": "Die Kinder sehen täglich Werbung und wissen, dass man Dinge mit Geld kauft. Dass Werbung absichtlich Gefühle und Wünsche anspricht, ist vielen nicht bewusst. Kurze Texte lesen und zu zweit arbeiten ist bekannt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "kurze Werbesprüche lesen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "zu zweit Stellen suchen und besprechen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "Wunsch und Bedürfnis grob unterscheiden",
+     "kb": "sach",
+     "tz": [
+      4
+     ]
+    },
+    {
+     "t": "die eigene Meinung mit „weil“ begründen",
+     "kb": "selbst",
+     "tz": [
+      3,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Werbung ist eine neutrale Information."
+    },
+    {
+     "t": "Was teuer oder viel beworben ist, muss besser sein."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Zwei Tricks als Basis, weitere Tricks und Sternaufgabe für schnelle Paare",
+     "art": "diff"
+    },
+    {
+     "t": "Tricksammlung als Wortspeicher mit Bild und Satzanfänge",
+     "art": "diff"
+    },
+    {
+     "t": "Fachwörter Werbung, Zielgruppe, Zutaten an der Tafel",
+     "art": "sprache"
+    },
+    {
+     "t": "Keine Marken und keine Fragen zum Einkauf zu Hause",
+     "art": "methode"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann an der Anzeige für die Knusper-Sterne richtig das beworbene Produkt und die Zielgruppe benennen.",
+   "Der Schüler kann mit Hilfe der Tricksammlung nachvollziehbar Werbetricks in der Anzeige markieren.",
+   "Der Schüler kann im Vergleich von Anzeige und Packungsangaben mit eigenen Worten erklären, warum Werbung keine neutrale Information ist.",
+   "Der Schüler kann mit der Frage „Brauche ich das wirklich, und jetzt?“ begründet eine eigene Kaufentscheidung zu den Knusper-Sternen treffen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Werbedetektive: Knusper-Sterne",
+   "s": {
+    "titel": "Werbedetektive",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20600%20400%22%20width%3D%22600%22%20height%3D%22400%22%3E%3Crect%20width%3D%22600%22%20height%3D%22400%22%20rx%3D%2218%22%20fill%3D%22%236c2bd9%22/%3E%3Ccircle%20cx%3D%22130%22%20cy%3D%22215%22%20r%3D%22120%22%20fill%3D%22%23ffd21f%22/%3E%3Ctext%20x%3D%22300%22%20y%3D%2262%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2250%22%20font-weight%3D%22bold%22%20fill%3D%22%23ffffff%22%20text-anchor%3D%22middle%22%20%3EKNUSPER-STERNE%3C/text%3E%3Cpolygon%20points%3D%22130%2C120%20158%2C176%20220%2C186%20176%2C230%20186%2C292%20130%2C263%2074%2C292%2084%2C230%2040%2C186%20102%2C176%22%20fill%3D%22%23ffb100%22%20stroke%3D%22%237a4a00%22%20stroke-width%3D%222%22/%3E%3Ccircle%20cx%3D%22108%22%20cy%3D%22205%22%20r%3D%229%22%20fill%3D%22%23222%22/%3E%3Ccircle%20cx%3D%22152%22%20cy%3D%22205%22%20r%3D%229%22%20fill%3D%22%23222%22/%3E%3Cpath%20d%3D%22M100%20232%20Q130%20265%20160%20232%22%20stroke%3D%22%23222%22%20stroke-width%3D%227%22%20fill%3D%22none%22%20stroke-linecap%3D%22round%22/%3E%3Crect%20x%3D%22290%22%20y%3D%2292%22%20width%3D%22280%22%20height%3D%2254%22%20rx%3D%2227%22%20fill%3D%22%23e5232f%22/%3E%3Ctext%20x%3D%22430%22%20y%3D%22129%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2226%22%20font-weight%3D%22bold%22%20fill%3D%22%23ffffff%22%20text-anchor%3D%22middle%22%20%3ENUR%20DIESE%20WOCHE%21%3C/text%3E%3Ctext%20x%3D%22430%22%20y%3D%22190%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22bold%22%20fill%3D%22%23ffe066%22%20text-anchor%3D%22middle%22%20%3EAlle%20Kinder%3C/text%3E%3Ctext%20x%3D%22430%22%20y%3D%22228%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2234%22%20font-weight%3D%22bold%22%20fill%3D%22%23ffe066%22%20text-anchor%3D%22middle%22%20%3Elieben%20sie%21%3C/text%3E%3Crect%20x%3D%22330%22%20y%3D%22248%22%20width%3D%22200%22%20height%3D%2284%22%20rx%3D%2210%22%20fill%3D%22%23ffffff%22%20transform%3D%22rotate%28-4%20430%20290%29%22/%3E%3Ctext%20x%3D%22430%22%20y%3D%22282%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2217%22%20font-weight%3D%22bold%22%20fill%3D%22%236c2bd9%22%20text-anchor%3D%22middle%22%20%3EMit%20SAMMELKARTE%3C/text%3E%3Ctext%20x%3D%22430%22%20y%3D%22310%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2220%22%20font-weight%3D%22bold%22%20fill%3D%22%23e5232f%22%20text-anchor%3D%22middle%22%20%3ESammle%20alle%2012%21%3C/text%3E%3Ctext%20x%3D%22300%22%20y%3D%22370%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2230%22%20font-weight%3D%22bold%22%20fill%3D%22%23ffffff%22%20text-anchor%3D%22middle%22%20%3EMacht%20dich%20stark%20wie%20ein%20Held%21%3C/text%3E%3Ctext%20x%3D%22300%22%20y%3D%22392%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%229%22%20font-weight%3D%22bold%22%20fill%3D%22%23c9b3ff%22%20text-anchor%3D%22middle%22%20%3EZutaten%20auf%20der%20R%C3%BCckseite%3C/text%3E%3Cpolygon%20points%3D%2238%2C20%2044%2C35%2061%2C37%2048%2C47%2052%2C63%2038%2C55%2024%2C63%2028%2C47%2015%2C37%2032%2C35%22%20fill%3D%22%23ffe066%22%20stroke%3D%22%237a4a00%22%20stroke-width%3D%222%22/%3E%3Cpolygon%20points%3D%22545%2C338%20551%2C352%20566%2C353%20555%2C363%20558%2C378%20545%2C370%20532%2C378%20535%2C363%20524%2C353%20539%2C352%22%20fill%3D%22%23ffe066%22%20stroke%3D%22%237a4a00%22%20stroke-width%3D%222%22/%3E%3C/svg%3E",
+     "ratio": 0.667,
+     "breite": 84,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
+    },
+    {
+     "anw": "Was wird verkauft? Für wen ist die Anzeige?",
+     "loesung": "Verkauft werden Knusper-Sterne, also etwas zum Essen. Die Anzeige ist für Kinder.",
+     "niveau": 1,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Kreise oben ein, womit die Anzeige lockt. Schreibe in die Tabelle.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "titel": "Tricks",
+     "text": "Figur · Farben · Zeitdruck · Sammeln · „Alle machen es“ · Versprechen",
+     "stil": "tipp",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "zellen": [
+      [
+       "Trick",
+       "Das soll ich denken oder wollen"
+      ],
+      [
+       "[Zeitdruck]",
+       "[Schnell kaufen!]"
+      ],
+      [
+       "[Sammeln]",
+       "[Alle 12 haben!]"
+      ],
+      [
+       "★★ [Versprechen]",
+       "[Ich werde stark.]"
+      ]
+     ],
+     "zl": 4,
+     "sp": 2,
+     "kopf": true,
+     "zh": 12,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "typ": "umbruch"
+    },
+    {
+     "titel": "Das steht auf der Packung und am Regal",
+     "text": "Zutaten: Weizen, **Zucker**, Glukosesirup, Öl, Aroma, Farbstoff.\nPreis: 3,99 € für 300 g.\nIn jeder Packung liegt **eine** Sammelkarte.",
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Vergleiche Anzeige und Packung. Was verrät die Anzeige nicht?",
+     "loesung": "Die Anzeige sagt nichts vom Zucker und vom Preis. Sie zeigt nur das Schöne.",
+     "niveau": 2,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Kaufst du die Knusper-Sterne? Frage dich: Brauche ich das wirklich, und jetzt?",
+     "loesung": "Ich kaufe sie nicht, weil ich schon Frühstück zu Hause habe und nur die Karte haben möchte.",
+     "niveau": 1,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Die Influencerin Mia zeigt die Sterne in ihrem Video und bekommt dafür Geld. Was muss man gleich am Anfang sehen? Warum?",
+     "loesung": "Man muss deutlich sehen, dass es Werbung ist. Sonst denken Kinder, Mia findet die Sterne einfach so gut.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,388 @@
+{
+ "thema": "sachunterricht/saison-region",
+ "titel": "Erdbeeren im Januar? Klug einkaufen mit dem Saisonkalender",
+ "kurz": "Die Kinder lesen den Obstkalender, planen Obstsalate für Sommer und Winter und begründen, was sie wann kaufen würden.",
+ "klasse": "4",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Die Bedeutung eines nachhaltigen Lebensstils beschreiben",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode",
+    "selbst"
+   ],
+   "quelle": {
+    "id": "th15-s-2",
+    "t": "Bedeutung eines nachhaltigen Lebensstils beschreiben"
+   }
+  },
+  "kinderziel": "Heute lernen wir, am Saisonkalender abzulesen, welches Obst gerade von hier kommt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "anhand des Obstkalenders",
+     "mass": "richtig",
+     "inhalt": "das Angebot an heimischem Obst in ausgewählten Monaten",
+     "op": "ablesen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit Lineal oder Lesestreifen an der Zeile",
+     "erw": "mit dem Vergleich zweier Obstarten über das Jahr"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Hilfe des Obstkalenders",
+     "mass": "passend zur Jahreszeit",
+     "inhalt": "das Obst für einen Winter-Obstsalat",
+     "op": "zusammenstellen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit zwei Obstarten aus dem Kalender",
+     "erw": "mit genau einer Zutat von weit her und einer Begründung"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an einem Einkaufsbeispiel",
+     "mass": "mit mindestens zwei Argumenten",
+     "inhalt": "eine Kaufentscheidung",
+     "op": "begründen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit den Satzkarten „weiter Weg“, „Flugzeug“, „aus der Nähe“",
+     "erw": "mit einem Argument, das auch für die andere Wahl spricht"
+    },
+    "quelle": {
+     "id": "th15-s-2",
+     "t": "Bedeutung eines nachhaltigen Lebensstils beschreiben"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [],
+    "lehrer": "Zeigt ein Bild oder eine Packung Erdbeeren und das Kalenderblatt vom Januar.\nFragt: „Wachsen diese Erdbeeren jetzt draußen bei uns?“\nSammelt Vermutungen und schreibt die Leitfrage an: Woher kommt unser Obst und was wähle ich?",
+    "kinder": "Vermuten: „Die kommen aus dem Laden“, „Die wachsen im Gewächshaus“ oder „Die kommen aus einem warmen Land“.\nNennen Obst, das sie kennen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Erdbeerpackung oder Bild, Wandkalender"
+     }
+    ],
+    "kommentar": "Der Widerspruch zwischen Kalender und Supermarkt macht neugierig. Viele Kinder halten das Angebot im Laden für die Saison."
+   },
+   {
+    "phase": "Erarbeitung",
+    "min": 12,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Vormachen",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zeigt den Kalender groß und erklärt die Punktgrößen: großer Punkt, viel Angebot. Liest mit dem Finger die Erdbeerzeile.\nFragt: „Wann gibt es besonders viele Erdbeeren? Warum steht bei den Erdbeeren im Januar kein Punkt? Was bedeutet der kleine Punkt im Dezember?“\nKlärt: Draußen fehlen im Winter Sonne und Wärme. Die wenigen Erdbeeren von hier im Dezember wachsen deshalb im Gewächshaus.",
+    "kinder": "Lesen mit dem Partnerkind ab: Juni sehr viel, Juli viel.\nErklären: Im Januar gibt es keine Erdbeeren von hier, ein kleiner Punkt bedeutet wenig Angebot.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "thema",
+      "ref": "sachunterricht/saison-region?abschnitt=ideen",
+      "name": "Ideen „Was ist Obst der Saison?“"
+     }
+    ],
+    "kommentar": "Das Ablesen wird gemeinsam an einer Zeile gezeigt, bevor die Kinder selbst arbeiten. So scheitert niemand am Diagramm."
+   },
+   {
+    "phase": "Anwendung",
+    "min": 18,
+    "soz": [
+     "pa",
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     1,
+     2,
+     3
+    ],
+    "lehrer": "Teilt die beiden Blätter aus. Erklärt: erst Kästchen malen, dann den Obstsalat planen.\nFragt an den Tischen: „Warum ist die Banane im Winter besser als eine Mango aus dem Flugzeug?“\nBietet Satzkarten und Lesestreifen an.",
+    "kinder": "Malen die Monate mit viel Angebot an.\nPlanen zu zweit einen Winter-Obstsalat und entscheiden mit Begründung, was sie kaufen.\nVergleichen die Monate mit einem anderen Paar.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "Lesestreifen, Satzkarten"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die Kinder lesen nicht nur ab, sondern treffen eine Wahl und begründen sie. Kompromisse sind erlaubt: Südfrüchte per Schiff sind im Winter eine gute Abwechslung.",
+    "auftrag": [
+     "15 Minuten",
+     "Lies den Kalender, male die Monate und plane den Winter-Obstsalat.",
+     "Zu zweit",
+     "Lesestreifen, Satzkarten, Kalender auf dem Blatt",
+     "Fertig, wenn die Kästchen gemalt sind und der Salat begründet ist.",
+     "Vergleiche mit einem anderen Paar.",
+     "Blätter „Obstkalender“ und „Unser Obstsalat“"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Zielscheibe"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Fragt: „Kaufst du im Januar Erdbeeren? Begründe.“\nFragt nach dem Kompromiss: „Was geht trotzdem?“\nLässt auf der Zielscheibe einschätzen: „Ich kann den Kalender lesen.“",
+    "kinder": "Antworten zum Beispiel: „Lieber Äpfel und Birnen aus dem Lager. Bananen mit dem Schiff sind auch in Ordnung.“\nSchätzen ihre Sicherheit ein.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Zielscheibe an der Tafel"
+     }
+    ],
+    "kommentar": "Die Kinder sollen keinen Verzicht auswendig lernen, sondern abwägen. Jeder kleine Schritt zählt."
+   }
+  ],
+  "material": "Für jedes Kind: Blätter „Obstkalender“ und „Unser Obstsalat“, Buntstift\nLesestreifen, Satzkarten, eine Erdbeerpackung oder ein Bild, Wandkalender, Zielscheibe\nDen Kalender zum Zeigen groß an die Tafel bringen.",
+  "notizen": "Didaktischer Schwerpunkt\n– Kern ist das Ablesen des Kalenders und eine begründete Wahl, nicht die vollständige Klimarechnung.\n– Niemand wird für das Einkaufen der Familie bewertet.\n\nDifferenzierung\n– Basis: Lesestreifen, zwei Obstarten, Satzkarten mit Argumenten, Aufgabe mit einem Stern.\n– Erweitert: Kompromiss mit einer Zutat von weit her planen und ein Gegenargument nennen.\n– Sprache: Die Wörter Saison, Angebot, Lagerobst, Südfrucht und Import mit Erklärung an die Tafel.\n\nWenn die Zeit knapp wird\n– Nur zwei Zeilen anmalen und die Begründung mündlich in der Reflexion geben.",
+  "sachanalyse": "Saison\n– Jedes Obst hat seine eigene Erntezeit, das ist seine Saison; Obst wächst bei uns etwa von Mai bis Oktober [[ods 1]]\n– Im Geschäft merkt man die Saison kaum, weil fast das ganze Jahr Erdbeeren oder Äpfel angeboten werden [[akl 4]]\n– Von Oktober bis Mai gibt es heimisches Obst nur als gelagerte Äpfel und Birnen [[akl 4]] [[ods 1]]\n– Draußen können Erdbeeren im Winter bei uns nicht wachsen, es fehlen Sonne und Wärme [[ods 2]]\n\nWeg und Klima\n– Deutschland importiert etwa 80 Prozent seines Gemüses und Obstes [[ods 1]]\n– Jeder Transportkilometer verbraucht Energie und erzeugt Abgase, Flugzeuge stoßen besonders viel CO₂ aus [[akl 4]]\n– Bananen und Apfelsinen kommen mit dem Schiff und sind klimafreundlicher als geflogene Mangos oder Ananas [[akl 4]] [[ods 1]]\n– Ein Gewächshaus ist nur dann fast so klimafreundlich wie das Freiland, wenn es mit Sonne oder Wind beheizt wird [[ods 8]]\n\nAbwägen\n– Alles auf einmal geht oft nicht, aber jeder kleine Schritt zählt [[akl 2, 4]] [[sas 15]]",
+  "lernvoraussetzungen": "Die Kinder kennen die Monatsnamen und können aus einer einfachen Tabelle Werte ablesen. Vom Einkaufen wissen sie, dass es fast das ganze Jahr viele Obstsorten gibt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "die Monatsnamen und ihre Reihenfolge kennen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "eine Zeile und eine Spalte in einer Tabelle verfolgen",
+     "kb": "methode",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "eine Meinung begründen und eine andere anhören",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Was im Supermarkt liegt, hat gerade Saison.",
+     "b": [
+      "akl",
+      "4"
+     ]
+    },
+    {
+     "t": "Im Winter darf man nur Äpfel essen.",
+     "b": [
+      "ods",
+      "1"
+     ]
+    }
+   ],
+   "kons": [
+    {
+     "t": "Lesestreifen und Satzkarten für Kinder mit Unterstützungsbedarf bereitlegen",
+     "art": "diff"
+    },
+    {
+     "t": "Zusatzfrage zum Gewächshaus für schnelle Paare anbieten",
+     "art": "diff"
+    },
+    {
+     "t": "Fachwörter mit Erklärung sichtbar an die Tafel schreiben",
+     "art": "sprache"
+    },
+    {
+     "t": "Kalender vorab groß darstellen",
+     "art": "material"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann anhand des Obstkalenders richtig das Angebot an heimischem Obst in ausgewählten Monaten ablesen.",
+   "Der Schüler kann mit Hilfe des Obstkalenders passend zur Jahreszeit das Obst für einen Winter-Obstsalat zusammenstellen.",
+   "Der Schüler kann an einem Einkaufsbeispiel mit mindestens zwei Argumenten eine Kaufentscheidung begründen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Obstkalender",
+   "s": {
+    "titel": "Wann gibt es Obst von hier?",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "text": "Großer Punkt: viel Obst von hier. Kleiner Punkt: wenig Obst von hier.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "src": "bilder/sachunterricht/saison/obstkalender.webp",
+     "ratio": 0.508,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "Obst- und Gemüsekalender, BZfE (CC BY-NC-SA 4.0)",
+     "typ": "bild"
+    },
+    {
+     "anw": "In welchen Monaten ist das Angebot groß oder sehr groß? Male die Kästchen an.",
+     "sym": [
+      "malen"
+     ],
+     "art": "obst",
+     "stufe": "viel",
+     "n": 4,
+     "items": [
+      "Äpfel",
+      "Erdbeeren",
+      "Kirschen, süß",
+      "Pflaumen, Zwetschgen"
+     ],
+     "fest": false,
+     "typ": "saisonkalender",
+     "_items": [
+      "Äpfel",
+      "Erdbeeren",
+      "Kirschen, süß",
+      "Pflaumen, Zwetschgen"
+     ],
+     "_sig": "[\"obst\",4]"
+    },
+    {
+     "anw": "Im Januar gibt es von hier vor allem …",
+     "loesung": "Äpfel aus dem Lager, auch wenige Birnen.",
+     "niveau": 1,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Unser Obstsalat",
+   "s": {
+    "titel": "Unser Obstsalat",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "anw": "Du planst im Januar einen Obstsalat. Schreibe auf, was hineinkommt.",
+     "loesung": "Äpfel, Birnen, Nüsse",
+     "niveau": 1,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Du möchtest eine Zutat von weit her. Nimmst du Banane oder Mango? Begründe.",
+     "loesung": "Die Banane. Sie kommt mit dem Schiff. Die Mango wird geflogen, das ist schlecht für das Klima.",
+     "niveau": 2,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Im Laden liegen im Januar Erdbeeren. Würdest du sie kaufen? Nenne zwei Gründe.",
+     "loesung": "Eher nicht. Draußen wachsen bei uns jetzt keine. Sie kommen von weit her oder brauchen ein beheiztes Gewächshaus. Lieber Obst von hier aus dem Lager.",
+     "niveau": 3,
+     "z": 4,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Ich kaufe im Sommer …",
+     "loesung": "zum Beispiel Erdbeeren, Kirschen oder Pflaumen aus der Nähe",
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,414 @@
+{
+ "thema": "sachunterricht/deutschland",
+ "titel": "16 Länder, ein Deutschland: Wer hat welche Hauptstadt?",
+ "kurz": "Die Kinder lesen das Deutschlandplakat, finden Bundesländer und Landeshauptstädte und klären, was an Berlin besonders ist.",
+ "klasse": "4",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Topografisches Orientierungswissen zur Bundesrepublik Deutschland nutzen und die Lage der Bundesländer einordnen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-15",
+    "t": "erstes topografisches Orientierungswissen (Wohnumgebung, Landkreis/Stadt, Bundesland Thüringen, Bundesrepublik Deutschland, Europa, Kontinente) nutzen und räumliche, Proportionen sowie Entfernungen einordnen,"
+   }
+  },
+  "kinderziel": "Heute finden wir heraus, aus welchen Ländern Deutschland besteht und welche Hauptstadt jedes Land hat.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Hilfe der Himmelsrichtungen im Klassenraum",
+     "mass": "ungefähr",
+     "inhalt": "einen bekannten Ort in Deutschland",
+     "op": "einordnen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit einem Partnerkind und der großen Karte zum Nachsehen",
+     "erw": "mit einem Satz zur Lage zu einem zweiten Ort, zum Beispiel „nördlich von uns“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Hilfe des Deutschlandplakats",
+     "mass": "richtig",
+     "inhalt": "ausgewählten Bundesländern ihre Landeshauptstädte",
+     "op": "zuordnen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit sechs vorgegebenen Ländern im Lückentext",
+     "erw": "mit selbst gewählten weiteren Ländern und ihren Nachbarn"
+    },
+    "quelle": {
+     "id": "th26-s-15",
+     "t": "erstes topografisches Orientierungswissen (Wohnumgebung, Landkreis/Stadt, Bundesland Thüringen, Bundesrepublik Deutschland, Europa, Kontinente) nutzen und räumliche, Proportionen sowie Entfernungen einordnen,"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Deutschlandplakat",
+     "mass": "vollständig",
+     "inhalt": "die drei Stadtstaaten",
+     "op": "benennen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Hinweis, nach Namen zu suchen, die zweimal dastehen",
+     "erw": "mit einer Erklärung, warum Stadt und Land hier dasselbe sind"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Beispiel von Berlin und Erfurt",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "wie sich Hauptstadt und Landeshauptstadt unterscheiden"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit den Satzanfängen „Berlin ist die Hauptstadt von …“ und „Erfurt ist die Landeshauptstadt von …“",
+     "erw": "mit einem eigenen Beispiel für ein anderes Bundesland"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt ein Seil als Umriss Deutschlands auf den Boden und zwei Schilder „Norden“ und „Süden“ dazu.\nBittet: „Stell dich dorthin, wo du schon einmal warst oder wo jemand aus deiner Familie wohnt.“\nFragt: „Weißt du, was zwischen deinem Ort und dem Ort deines Nachbarn liegt?“\nSchreibt die Forscherfrage an: Aus welchen Ländern besteht Deutschland?",
+    "kinder": "Stellen sich an ihren Platz und nennen den Ort, zum Beispiel „Meine Oma wohnt an der Ostsee“.\nStellen fest, dass sie vieles dazwischen noch nicht kennen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Seil für den Umriss, Schilder „Norden“ und „Süden“"
+     },
+     {
+      "typ": "frei",
+      "name": "große Deutschlandkarte zum Nachsehen"
+     }
+    ],
+    "kommentar": "Kinder kennen vom eigenen Land oft einzelne Orte, die kaum verbunden sind [[adaerde18 224]]. Das Aufstellen macht diese Inseln sichtbar und weckt die Frage nach dem Dazwischen."
+   },
+   {
+    "phase": "Erarbeitung",
+    "min": 20,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Verteilt je Paar das Plakat und klärt die Legende: heller Name ist das Bundesland, Punkt mit schräger Schrift die Landeshauptstadt, blaue Linie ein Fluss.\nLässt zuerst Thüringen suchen: „Legt den Finger auf unser Land.“\nUnterstützt beim Lesen der Legende und fragt nach: „Woher weißt du, dass das die Stadt ist und nicht das Land?“",
+    "kinder": "Suchen Thüringen und Erfurt auf dem Plakat.\nLösen den Lückentext zu sechs Ländern, schreiben die Nachbarländer Thüringens auf, suchen die Stadtstaaten und wählen eine weitere Sternaufgabe.\nZeigen dem Partnerkind jede Fundstelle mit dem Finger.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "thema",
+      "ref": "sachunterricht/deutschland?abschnitt=ideen",
+      "name": "Idee „Deutschlandplakat“"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Das Plakat der Bundeszentrale bündelt Länder, Städte und Bilder. Zuerst die Legende zu lesen verhindert, dass Land und Stadt verwechselt werden.",
+    "auftrag": [
+     "16 Minuten",
+     "Findet die Länder und Städte auf dem Plakat und füllt das Aufgabenblatt aus.",
+     "Zu zweit, abwechselnd suchen und schreiben",
+     "Legende unten rechts auf dem Plakat",
+     "Fertig, wenn die Aufgaben 1 bis 3 ausgefüllt sind.",
+     "Vergleicht mit dem Paar neben euch.",
+     "Plakat und Blatt „Unterwegs auf dem Deutschlandplakat“"
+    ]
+   },
+   {
+    "phase": "Sicherung",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Tafelbild entwickeln",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Zeigt das Plakat groß und lässt die Stadtstaaten zeigen.\nGreift Mias Satz auf: „Berlin ist die Hauptstadt von Thüringen. Stimmt das?“\nEntwickelt das Tafelbild: Berlin ist Hauptstadt der Bundesrepublik; jedes der 16 Länder hat eine Landeshauptstadt.",
+    "kinder": "Zeigen Berlin, Hamburg und Bremen.\nBegründen, zum Beispiel „Thüringens Landeshauptstadt ist Erfurt. Berlin ist die Hauptstadt von ganz Deutschland“.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafelbild mit zwei Spalten: Deutschland und Bundesland"
+     }
+    ],
+    "kommentar": "Die Verwechslung von Hauptstadt und Landeshauptstadt ist die zentrale Hürde. Sie wird an einem falschen Satz geklärt, den die Kinder selbst richtigstellen."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl",
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Exit-Ticket",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Gibt das Ticket aus: „Welche Hauptstadt hat Deutschland? Welche Landeshauptstadt hat Thüringen?“\nLässt den Daumen zeigen: „Ich kann meinen Ort aus dem Einstieg jetzt genauer zeigen.“\nGibt einen Ausblick: In den nächsten Wochen suchen wir die Orte erneut.",
+    "kinder": "Schreiben die zwei Antworten auf und zeigen am Plakat, in welchem Bundesland ihr Ort aus dem Einstieg liegt.\nSchätzen sich mit dem Daumen ein.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b3"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Das Ticket zeigt, ob die beiden Begriffe sicher getrennt werden. Lageaufgaben werden mehrmals wiederholt, weil das in einer Studie geholfen hat [[adaerde18 224–225]]."
+   }
+  ],
+  "material": "Seil für den Umriss, zwei Schilder „Norden“ und „Süden“, große Deutschlandkarte\nJe Paar: das Plakat (Blatt „Deutschlandplakat“, möglichst in Farbe) und das Aufgabenblatt\nJe Kind: ein Exit-Ticket",
+  "notizen": "Didaktischer Schwerpunkt\n– Zwei Begriffe sicher trennen: Hauptstadt und Landeshauptstadt. Alle 16 Länder auswendig zu wissen ist in dieser Stunde nicht das Ziel.\n– Großlandschaften, Flüsse und Geschichte folgen in eigenen Stunden.\n\nDifferenzierung\n– Basis: Lückentext mit sechs vorgegebenen Ländern, Partnerkind, Legende auf dem Plakat.\n– Erweitert: Stadtstaaten begründen, weitere Länder mit Nachbarn suchen.\n– Sprache: Die Wörter Bundesland, Landeshauptstadt, Hauptstadt und Stadtstaat mit Beispiel an die Tafel hängen.\n– Zugewanderte Kinder dürfen einen Ort aus einem anderen Land nennen und zeigen, wo er ungefähr liegt.\n\nWenn die Zeit knapp wird\n– Die Sternaufgaben werden zur Wochenplanaufgabe.\n– Das Exit-Ticket wird mündlich beantwortet.",
+  "sachanalyse": "Die 16 Länder\n– Deutschland ist ein Bundesstaat: 16 Bundesländer bilden zusammen die Bundesrepublik [[bpbbl]]\n– Berlin, Hamburg und Bremen sind Stadtstaaten, also Stadt und Land zugleich [[bpbbl]]\n– Jedes Bundesland hat eine Landeshauptstadt, zum Beispiel Erfurt in Thüringen und Wiesbaden in Hessen [[hdk 1]]\n\nHauptstadt und Städte\n– Berlin ist die Hauptstadt der Bundesrepublik [[gg22]]\n– Berlin ist mit rund 3,7 Millionen Menschen (Ende 2025) auch die größte Stadt [[sbbber]]\n\nLage in Europa\n– Deutschland liegt mitten in Europa, mit Küsten an Nord- und Ostsee im Norden und den Alpen im Süden [[tudgeo]]\n– Es hat neun Nachbarländer, darunter Polen, Österreich, Frankreich und die Niederlande [[tudgeo]]\n\nVorstellungen der Kinder\n– Vom eigenen Land haben Kinder oft einzelne Ortsinseln im Kopf, die wenig verbunden sind [[adaerde18 224]]\n– Aufgaben zu Lage und Entfernungen in Europa fielen Kindern schwer, nach dem Unterricht wurden sie deutlich besser, vor allem durch mehrmaliges Lösen [[adaerde18 224–225]]",
+  "lernvoraussetzungen": "Die Kinder kennen die Himmelsrichtungen und haben schon mit Karten gearbeitet. Ihr Wissen über Deutschland stammt oft aus Reisen und von Verwandten und ist sehr unterschiedlich. Eine Legende lesen zu können hilft.",
+  "lv": {
+   "vw": [
+    {
+     "t": "die Himmelsrichtungen Norden und Süden auf eine Karte übertragen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "Namen auf einer Karte suchen und eine Legende lesen",
+     "kb": "methode",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "im Partnergespräch abwechselnd suchen und schreiben",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Hauptstadt und Landeshauptstadt werden verwechselt."
+    },
+    {
+     "t": "Kinder kennen einzelne Orte, aber nicht, wie sie zueinander liegen.",
+     "b": [
+      "adaerde18",
+      "224"
+     ]
+    },
+    {
+     "t": "Bundesland und Stadt werden gleichgesetzt."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Lückentext mit vorgegebenen Ländern und Partnerkind für unsichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Sternaufgaben mit Stadtstaaten und eigenen Ländern für schnelle Paare",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter Hauptstadt und Landeshauptstadt mit Beispiel sichtbar machen",
+     "art": "sprache"
+    },
+    {
+     "t": "Plakat je Paar in Farbe bereitlegen",
+     "art": "material"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann mit Hilfe der Himmelsrichtungen im Klassenraum ungefähr einen bekannten Ort in Deutschland einordnen.",
+   "Der Schüler kann mit Hilfe des Deutschlandplakats richtig ausgewählten Bundesländern ihre Landeshauptstädte zuordnen.",
+   "Der Schüler kann am Deutschlandplakat vollständig die drei Stadtstaaten benennen.",
+   "Der Schüler kann am Beispiel von Berlin und Erfurt mit eigenen Worten erklären, wie sich Hauptstadt und Landeshauptstadt unterscheiden."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Deutschlandplakat",
+   "s": {
+    "titel": "Deutschlandplakat",
+    "groesse": 12
+   },
+   "bs": [
+    {
+     "src": "bilder/material/hdk-1.webp",
+     "ratio": 1.4065,
+     "breite": 86,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "Plakat „Herzlich willkommen in Deutschland!“ (bpb, HanisauLand)",
+     "typ": "bild"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Unterwegs auf dem Deutschlandplakat",
+   "s": {
+    "titel": "Unterwegs auf dem Deutschlandplakat",
+    "groesse": 13
+   },
+   "bs": [
+    {
+     "anw": "Suche auf dem Plakat und schreibe die Landeshauptstadt auf.",
+     "text": "Die Landeshauptstadt von Thüringen ist [Erfurt]. Die Landeshauptstadt von Hessen ist [Wiesbaden]. Die Landeshauptstadt von Bayern ist [München]. Die Landeshauptstadt von Sachsen ist [Dresden]. Die Landeshauptstadt von Sachsen-Anhalt ist [Magdeburg]. Die Landeshauptstadt von Niedersachsen ist [Hannover].",
+     "speicher": false,
+     "laenge": "gleich",
+     "reihe": [
+      4,
+      0,
+      1,
+      2,
+      3,
+      5
+     ],
+     "extra": false,
+     "extraAnz": 3,
+     "extraText": "",
+     "gsgl": "",
+     "lzahl": 4,
+     "typ": "lueckentext"
+    },
+    {
+     "anw": "Welche Länder liegen direkt neben Thüringen? Schreibe sie auf.",
+     "loesung": "Niedersachsen, Sachsen-Anhalt, Sachsen, Bayern und Hessen",
+     "niveau": 1,
+     "z": 2,
+     "lin": "4",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Drei Länder heißen so wie ihre Stadt. Man nennt sie Stadtstaaten. Schreibe sie auf.",
+     "loesung": "Berlin, Hamburg und Bremen",
+     "niveau": 2,
+     "z": 1,
+     "lin": "4",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Mia sagt: „Berlin ist die Hauptstadt von Thüringen.“ Was stimmt nicht? Erkläre.",
+     "loesung": "Die Landeshauptstadt von Thüringen ist Erfurt. Berlin ist die Hauptstadt von ganz Deutschland.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "4",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Wähle zwei weitere Länder. Schreibe ihre Landeshauptstadt und ein Bild vom Plakat auf.",
+     "loesung": "Zum Beispiel: Nordrhein-Westfalen, Düsseldorf, Kölner Dom. Sachsen, Dresden, Semperoper.",
+     "niveau": 2,
+     "z": 2,
+     "lin": "4",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "name": "Exit-Ticket Deutschland",
+   "s": {
+    "titel": "Exit-Ticket",
+    "groesse": 13
+   },
+   "bs": [
+    {
+     "art": "frage",
+     "woerter": "",
+     "frage": "Welche Hauptstadt hat Deutschland? Welche Landeshauptstadt hat Thüringen?",
+     "sp": 2,
+     "n": 8,
+     "name": true,
+     "typ": "ticket"
+    }
+   ]
+  }
+ ]
+}

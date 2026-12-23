@@ -1,0 +1,615 @@
+{
+ "thema": "schulgarten/boden-kompost",
+ "titel": "Wo ist die Apfelschale hin? Die Helfer im Kompost",
+ "kurz": "Die Kinder beobachten Komposttiere, sortieren Abfälle nach Regeln, füttern den Kompost und erklären den Weg zur neuen Erde.",
+ "klasse": "2",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Sich Regeln der Kompostierung erarbeiten und diese umsetzen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-sg-4",
+    "t": "sich Regeln der Kompostierung erarbeiten und diese umsetzen"
+   }
+  },
+  "kinderziel": "Heute finden wir heraus, wer aus Abfällen neue Erde macht und was auf den Kompost darf.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Hilfe der Lupe und der Bilder",
+     "mass": "richtig",
+     "inhalt": "Tiere aus dem Kompost",
+     "op": "benennen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Wortspeicher und dem Vergleich Bild an Tier",
+     "erw": "mit der Beschreibung, wie viele Beine das Tier hat und wie es sich bewegt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "anhand der Kompostregeln",
+     "mass": "richtig",
+     "inhalt": "Abfälle in „darf drauf“ und „darf nicht drauf“",
+     "op": "sortieren"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den echten Abfällen zum Anfassen und vier Beispielen an der Tafel",
+     "erw": "mit einer Begründung für zwei schwierige Fälle"
+    },
+    "quelle": {
+     "id": "th26-sg-4",
+     "t": "sich Regeln der Kompostierung erarbeiten und diese umsetzen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Befüllen des Komposts",
+     "mass": "sorgsam",
+     "inhalt": "die Regeln zum Kompostieren",
+     "op": "anwenden"
+    },
+    "th": [
+     "methode",
+     "selbst",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit der Regelkarte mit Bildern und einer festen Aufgabe im Team",
+     "erw": "mit der Kontrolle der Abfälle eines anderen Teams"
+    },
+    "quelle": {
+     "id": "th26-sg-4",
+     "t": "sich Regeln der Kompostierung erarbeiten und diese umsetzen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Beispiel der Apfelschale",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "wie daraus mit der Zeit neue Erde wird"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit den Bildern vom Kreislauf und dem Satzanfang „Zuerst …, dann …“",
+     "erw": "mit dem Satz, warum der Kompost auch Nährstoffe in den Garten zurückbringt"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [],
+    "lehrer": "Stellt ein Glas mit frischen Apfelschalen neben ein Glas mit dunkler, fertiger Komposterde.\nWartet und fragt: „Vor vielen Monaten waren hier auch Schalen drin. Wo sind sie hin?“\nSammelt Ideen ohne zu werten.\nSchreibt die Forscherfrage auf: Wer macht aus Abfall neue Erde?",
+    "kinder": "Betrachten und riechen an beiden Gläsern, ohne zu kosten.\nVermuten, zum Beispiel „Die Schalen sind vertrocknet“ oder „Tiere haben sie gefressen“.\nLesen die Forscherfrage gemeinsam.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Glas mit frischen Apfelschalen, Glas mit reifem Kompost"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel oder Klemmbrett mit der Forscherfrage"
+     }
+    ],
+    "kommentar": "Die Gegenüberstellung macht den Wandel sichtbar. Kompost ist kein bloßer Abfallhaufen, sondern die Recyclingstation des Gartens [[lkb 58]]."
+   },
+   {
+    "phase": "Komposttiere entdecken",
+    "min": 22,
+    "soz": [
+     "ga"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Erkunden",
+     "Beobachten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zeigt, wie man eine Probe vorsichtig in eine flache Schale legt und Tiere mit dem Pinsel oder Löffel aufnimmt.\nGibt den Auftrag: „Sucht Tiere und schaut mit der Lupe.“\nFragt in den Gruppen: „Wie bewegt sich dein Tier? Was liegt neben ihm?“\nAchtet darauf, dass die Tiere feucht bleiben und bald zurückkommen.",
+    "kinder": "Suchen in der Kompostprobe und setzen Tiere in eine Becherlupe.\nVergleichen sie mit den Bildern und tragen die Namen ein.\nZählen Beine, zeichnen ein Tier und legen die Tiere danach vorsichtig zurück.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe: flache Schale mit Kompost, Becherlupe, Pinsel, Löffel, Handschuhe"
+     },
+     {
+      "typ": "thema",
+      "ref": "schulgarten/boden-kompost?abschnitt=ideen",
+      "name": "Ideen der App: Komposttiere fangen und beobachten"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Echte Tiere bauen Vorbehalte ab und wecken Neugier [[lkb 60–61]]. So ist sichtbar, wer im Kompost lebt, bevor über die Arbeit der Tiere gesprochen wird.",
+    "auftrag": [
+     "15 Minuten",
+     "Sucht Komposttiere, schaut sie mit der Lupe an und schreibt ihre Namen auf.",
+     "In der Vierergruppe",
+     "Bilder und Wörter auf dem Blatt",
+     "Fertig, wenn ihr drei Tiere benannt und eines gezeichnet habt.",
+     "Vergleicht mit den Bildern.",
+     "Blatt „Wer wohnt im Kompost?“"
+    ]
+   },
+   {
+    "phase": "Bewegungspause",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [],
+    "lehrer": "Ruft Tiere auf: „Regenwurm“, „Assel“, „Schnurfüßer“.",
+    "kinder": "Kriechen lang gestreckt wie ein Regenwurm, rollen sich klein wie eine Kugelassel und trippeln wie ein Schnurfüßer.",
+    "medien": [],
+    "kommentar": "Die Pause wiederholt die Tiernamen und lockert nach dem stillen Beobachten."
+   },
+   {
+    "phase": "Kompostregeln erarbeiten",
+    "min": 20,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Think-Pair-Share",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Legt echte Abfälle aus: Apfelschale, Eierschale, Teebeutel, Unkraut, gekochte Nudeln, Plastiktüte, Glasflasche, ein Bild von Wurst.\nFragt: „Was können die Tiere und die winzigen Lebewesen verarbeiten? Was lockt Ratten an?“\nHält mit den Kindern die Regeln an der Tafel fest.",
+    "kinder": "Sortieren zu zweit und kreuzen an.\nBegründen, zum Beispiel „Plastik bleibt lange so, wie es ist“.\nNennen die Regeln: rohe Obst-, Gemüse- und Pflanzenreste und Eierschalen dürfen drauf, keine gekochten Reste, kein Fleisch, kein Plastik, kein Glas.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "echte Abfälle und Bildkarten"
+     }
+    ],
+    "kommentar": "Die Regeln entstehen aus dem, was die Kinder gesehen haben: Lebewesen zersetzen Pflanzenreste. Die schwierigen Fälle gekochtes Essen und Plastik werden bewusst besprochen.",
+    "auftrag": [
+     "12 Minuten",
+     "Kreuze an, was auf den Kompost darf.",
+     "Erst allein, dann mit dem Partnerkind",
+     "Echte Abfälle zum Anfassen, Regeln an der Tafel",
+     "Fertig, wenn jede Zeile ein Kreuz hat.",
+     "Vergleicht zu zweit.",
+     "Blatt „Darf das auf den Kompost?“"
+    ]
+   },
+   {
+    "phase": "Kompost füttern",
+    "min": 17,
+    "soz": [
+     "ga"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Vormachen",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Zeigt den Kompost und das Prinzip: kleine Stücke, dann eine dünne Schicht Gartenerde.\nVerteilt je Gruppe eine Aufgabe: prüfen, zerkleinern, einfüllen, abdecken.\nFragt: „Warum machen wir große Stücke klein?“",
+    "kinder": "Prüfen die mitgebrachten Reste mit der Regelkarte.\nZerkleinern mit den Händen oder stumpfen Kinderscheren und legen sie auf den Kompost.\nStreuen eine dünne Schicht Gartenerde darauf und waschen sich die Hände.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Kompost oder Kompostsilo, rohe Obst- und Gemüsereste, Eimer mit Gartenerde, Regelkarte mit Bildern"
+     },
+     {
+      "typ": "frei",
+      "name": "Handschuhe, Seife, Handtuch"
+     }
+    ],
+    "kommentar": "Die Regeln werden gleich angewendet. Zerkleinern und die Erdschicht helfen, weil mit der Erde kleine Lebewesen auf den Haufen kommen [[gaf 46]]."
+   },
+   {
+    "phase": "Sicherung",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Tafelbild entwickeln",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Legt fünf Bildkarten im Kreis aus und fragt: „Was passiert zuerst mit der Apfelschale?“\nErgänzt: „Winzige Lebewesen, die wir nicht sehen, und die Tiere arbeiten lange daran, ein halbes Jahr oder länger.“",
+    "kinder": "Legen die Karten in die richtige Reihenfolge und erzählen den Weg der Apfelschale.\nSchreiben die Stationen in den Kreislauf.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b3"
+     },
+     {
+      "typ": "frei",
+      "name": "fünf große Bildkarten mit Kreislaufstationen"
+     }
+    ],
+    "kommentar": "Der Kreislauf zeigt, dass nichts verschwindet: Aus Pflanzenresten wird wieder Erde für neue Pflanzen [[lkb 59]]."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Hält wieder beide Gläser hoch und fragt: „Wer macht aus Abfall neue Erde?“\nLässt mit dem Daumen zeigen: „Ich weiß, was ich zu Hause auf den Kompost lege.“",
+    "kinder": "Antworten in einem Satz, zum Beispiel „Die Tiere und winzige Lebewesen zersetzen die Schalen“.\nSchätzen sich ein und erzählen, was sie überrascht hat.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "beide Gläser vom Anfang"
+     }
+    ],
+    "kommentar": "Die Rückkehr zur Forscherfrage macht den Lernzuwachs hörbar und zeigt, wer beim Sortieren noch Hilfe braucht."
+   }
+  ],
+  "material": "Für jede Vierergruppe: flache Schale mit einer Probe aus dem Kompost, Becherlupe, Pinsel, Löffel, Handschuhe, Blätter\nFür die Lehrkraft: Glas mit frischen Apfelschalen, Glas mit reifem Kompost, echte Abfälle zum Sortieren, Bildkarten (darunter Wurst), fünf Bildkarten zum Kreislauf, Regelkarte mit Bildern, Eimer mit Gartenerde\nDazu: Kompost oder Kompostsilo, mitgebrachte rohe Obst- und Gemüsereste, Kinderscheren, Handschuhe, Seife, Handtuch, Arbeitsblätter, Timer\nVorher prüfen: Gibt es in der Probe genug Tiere? Die Probe feucht und schattig halten.",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Bodentiere und winzige Lebewesen machen aus Pflanzenresten neue Erde. Darum gehört nur auf den Kompost, was sie verarbeiten können.\n– Die Kinder handeln selbst: beobachten, sortieren, den Kompost füttern.\n– Dass Bakterien und Pilze mitarbeiten, wird nur kurz genannt, denn man kann sie nicht sehen.\n\nDifferenzierung\n– Basis: Wortspeicher, echte Abfälle zum Anfassen, feste Rolle beim Füttern, Sternaufgabe 1.\n– Erweitert: Beine zählen, Sternaufgaben 2 und 3, Abfälle eines anderen Teams kontrollieren.\n– Sprache: Wörter Kompost, Regenwurm, Assel, zersetzen und Erde hängen mit Bild aus.\n\nWenn die Zeit knapp wird\n– Kreislauf nur mündlich mit den Bildkarten, das Blatt später.\n\nSicherheit\n– Handschuhe tragen, nach der Arbeit Hände mit Seife waschen. Nicht am Kompost ins Gesicht fassen.\n– Keine verschimmelten oder kranken Pflanzenteile anfassen oder kompostieren. Kein Fleisch und kein Katzen- oder Hundekot.\n– Tiere vorsichtig behandeln und noch in der Stunde zurücksetzen.\n– Nur Kinderscheren. Häcksler bedient nur eine erwachsene Person.",
+  "sachanalyse": "Der Kompost\n– Der Kompost ist die „Recyclingstation“ des Gartens: Ernte- und Schnittabfälle werden gesammelt und kontrolliert verrottet [[lkb 58]]\n– Zuerst bauen Bakterien und Pilze leicht verwertbare Stoffe ab, der Haufen erwärmt sich auf über 60 °C [[lkb 58–59]]\n– In der Nachrotte zerkleinern Bodentiere und Mikroorganismen weiter, nach etwa einem halben bis einem Jahr ist es Reifkompost [[lkb 59]]\nTiere im Kompost\n– Regenwürmer sind taub und blind, atmen durch die Haut und sorgen für lockere, nährstoffreiche Erde [[gaf 56–57]]\n– Asseln fressen vor allem modernde Pflanzenteile und sind im Kompost sehr nützlich [[gaf 56–57]]\nWas darauf darf\n– Rohe Gemüse- und Obstreste, Eierschalen, Teebeutel und Pflanzen vom Jäten dürfen auf den Kompost [[lkb 59]]\n– Fleisch und gekochte Essensreste gehören nicht darauf, weil sie Ratten anlocken [[lkb 59]]\n– Kunststoffe bleiben sehr lange unverändert und gehören nicht auf den Kompost [[lkb 60]]\n– Glas und Metall sind ebenfalls ungeeignet [[ubakf]]\nKreislauf und reifer Kompost\n– Pflanzen wachsen, werden geerntet, die Reste kommen auf den Kompost und der Reifkompost bringt Mineralstoffe teilweise zurück [[lkb 59]]\n– Reifer Kompost ist krümelig und riecht nach Walderde [[gaf 47]]",
+  "lernvoraussetzungen": "Die Kinder kennen Abfälle aus dem Alltag und manche haben zu Hause einen Kompost oder eine Biotonne. Dass winzige Lebewesen und Tiere Pflanzenreste zersetzen, ist für viele neu. Beobachten mit der Lupe wird in dieser Stunde angeleitet.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Abfälle aus dem Alltag benennen",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "mit der Lupe genau hinschauen und behutsam mit Tieren umgehen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "in der Gruppe Aufgaben absprechen",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "eine Reihenfolge mit „zuerst“ und „dann“ erzählen",
+     "kb": "sach",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Der Kompost ist nur der Abfallhaufen des Gartens.",
+     "b": [
+      "lkb",
+      "61"
+     ]
+    },
+    {
+     "t": "Alles, was man essen kann, darf auf den Kompost."
+    },
+    {
+     "t": "Aus einem geteilten Regenwurm werden zwei Würmer.",
+     "b": [
+      "nabrw"
+     ]
+    }
+   ],
+   "kons": [
+    {
+     "t": "Echte Abfälle und Bildkarten für Kinder, die mehr Führung brauchen",
+     "art": "diff"
+    },
+    {
+     "t": "Zusatzaufgaben zum Beobachten und Begründen für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Wortkarten mit Bildern zu Tieren und zersetzen",
+     "art": "sprache"
+    },
+    {
+     "t": "Kompostprobe vor der Stunde holen und feucht halten",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können mit Hilfe der Lupe und der Bilder richtig Tiere aus dem Kompost benennen.",
+   "Die Schülerinnen und Schüler können anhand der Kompostregeln richtig Abfälle in „darf drauf“ und „darf nicht drauf“ sortieren.",
+   "Die Schülerinnen und Schüler können beim Befüllen des Komposts sorgsam die Regeln zum Kompostieren anwenden.",
+   "Die Schülerinnen und Schüler können am Beispiel der Apfelschale mit eigenen Worten erklären, wie daraus mit der Zeit neue Erde wird."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Wer wohnt im Kompost?",
+   "s": {
+    "titel": "Wer wohnt im Kompost?",
+    "groesse": 15,
+    "lin": "2"
+   },
+   "bs": [
+    {
+     "anw": "Wie heißen die Tiere? Schreibe die Namen unter die Bilder.",
+     "sym": [
+      "schreiben"
+     ],
+     "modus": "bild",
+     "n": 4,
+     "items": [
+      "Regenwurm",
+      "Schnurfüßer",
+      "Kugelassel",
+      "Steinkriecher"
+     ],
+     "fest": true,
+     "was": "nisthilfe",
+     "pro": 4,
+     "gruppe": "boden",
+     "korr": false,
+     "speicher": true,
+     "pflanze": "stockrose",
+     "zeilen": 2,
+     "loesText": true,
+     "typ": "nuetzlinge",
+     "perm": [
+      3,
+      0,
+      1,
+      2
+     ],
+     "perm2": [
+      1,
+      2,
+      0,
+      3
+     ],
+     "mix": [
+      0.21614968607026497,
+      0.06127353248422396,
+      0.8622881359649897,
+      0.4379709368756556,
+      0.42078487112139495,
+      0.4819159445647617,
+      0.6947801363815249,
+      0.16070094915712319,
+      0.24013021721748884,
+      0.3159006804423409,
+      0.8154744512749301,
+      0.5323795513550167,
+      0.22267121795489586,
+      0.08458784911386386,
+      0.4227010406609071,
+      0.15562553238684784,
+      0.08815118950077305,
+      0.5185033534330197,
+      0.21930048731327112,
+      0.8221130292162412,
+      0.1438089042531776,
+      0.3883793395270504,
+      0.7848859872647549,
+      0.43072970237687613,
+      0.5108597333268898,
+      0.44951377054794206,
+      0.9864674344840847,
+      0.7252223309969091,
+      0.594120745189448,
+      0.7088166471762924
+     ],
+     "_items": [
+      "Regenwurm",
+      "Schnurfüßer",
+      "Kugelassel",
+      "Steinkriecher"
+     ],
+     "_n": 4,
+     "_sig": "[[\"Regenwurm\",\"Schnurfüßer\",\"Kugelassel\",\"Steinkriecher\"],\"bild\",4,true,\"nisthilfe\",\"boden\"]"
+    },
+    {
+     "anw": "Zeichne ein Tier, das du gefunden hast.",
+     "loesung": "freie Zeichnung",
+     "niveau": 0,
+     "z": 5,
+     "lin": "0",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Wie bewegt sich dein Tier? Schreibe einen Satz.",
+     "loesung": "zum Beispiel: Es kriecht.",
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Darf das auf den Kompost?",
+   "s": {
+    "titel": "Darf das auf den Kompost?",
+    "groesse": 15,
+    "lin": "2"
+   },
+   "bs": [
+    {
+     "anw": "Kreuze an.",
+     "vorlage": "eigen",
+     "modus": "tabelle",
+     "n": 8,
+     "items": [
+      [
+       "Apfelschale",
+       0
+      ],
+      [
+       "gekochte Nudeln",
+       1
+      ],
+      [
+       "Eierschale",
+       0
+      ],
+      [
+       "Plastiktüte",
+       1
+      ],
+      [
+       "Teebeutel",
+       0
+      ],
+      [
+       "Wurst",
+       1
+      ],
+      [
+       "Unkraut",
+       0
+      ],
+      [
+       "Glasflasche",
+       1
+      ]
+     ],
+     "eigenSpalten": "darf drauf, darf nicht drauf",
+     "eigenItems": "Apfelschale = 1\nEierschale = 1\nTeebeutel = 1\nUnkraut = 1\ngekochte Nudeln = 2\nWurst = 2\nPlastiktüte = 2\nGlasflasche = 2",
+     "typ": "gruppen",
+     "lin": "4"
+    },
+    {
+     "anw": "Male oder schreibe eine Sache, die nicht auf den Kompost darf.",
+     "loesung": "zum Beispiel Plastiktüte",
+     "niveau": 1,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Warum dürfen keine gekochten Nudeln auf den Kompost?",
+     "loesung": "Gekochte Essensreste locken Ratten an.",
+     "niveau": 2,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Eine Plastiktüte liegt ein Jahr im Kompost. Was ist mit ihr passiert?",
+     "loesung": "Sie ist fast noch wie vorher. Kunststoff bleibt sehr lange unverändert.",
+     "niveau": 3,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "name": "Der Weg der Apfelschale",
+   "s": {
+    "titel": "Der Weg der Apfelschale",
+    "groesse": 15,
+    "lin": "2"
+   },
+   "bs": [
+    {
+     "anw": "Schreibe die Stationen in die Kästchen. Beginne oben.",
+     "vorlage": "eigen",
+     "modus": "beschriften",
+     "wortspeicher": true,
+     "mitte": true,
+     "farbig": true,
+     "farbe": "salbei",
+     "mix": [],
+     "lin": "4",
+     "typ": "kreislauf",
+     "eigenSt": "Apfel wächst, Wir essen den Apfel, Schale auf den Kompost, Tiere fressen die Schale, Neue Erde",
+     "anzahl": "5",
+     "titelText": "Kreislauf"
+    },
+    {
+     "anw": "Warum ist fertiger Kompost gut für die Pflanzen im Garten?",
+     "loesung": "Er bringt Nährstoffe zurück in den Boden.",
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

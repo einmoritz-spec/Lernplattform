@@ -1,0 +1,453 @@
+{
+ "thema": "sachunterricht/trinken",
+ "titel": "Sauer und trotzdem voller Zucker? Getränke unter der Lupe",
+ "kurz": "Die Kinder testen mit Zitrone, wie Säure Zucker versteckt, lesen Etiketten in Würfelzucker um und wählen kluge Durstlöscher.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Maßnahmen für gesundes Trinken in der Klasse ableiten und nennen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "selbst",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th15-s-2",
+    "t": "Maßnahmen zur gesunden Lebensweise ableiten und nennen"
+   }
+  },
+  "kinderziel": "Heute finden wir heraus, wie viel Zucker sich in Getränken versteckt und was den Durst am besten löscht.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Hilfe des Forscherbogens",
+     "mass": "sorgfältig",
+     "inhalt": "eine Vermutung und eine Beobachtung zum Geschmackstest",
+     "op": "festhalten"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit Satzanfängen und zwei Wörtern zur Auswahl (süß, sauer)",
+     "erw": "mit einem Satz, der Vermutung und Beobachtung vergleicht"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Beispiel des Zitronenglases",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum man Zucker nicht sicher schmecken kann"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzmuster „Die Säure versteckt …“",
+     "erw": "mit einem Vergleich zu Limonade und sauren Gummibärchen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "anhand von Übungsetiketten",
+     "mass": "rechnerisch richtig",
+     "inhalt": "den Zuckergehalt in Würfelzucker",
+     "op": "umrechnen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit echten Zuckerwürfeln in Dreierstapeln",
+     "erw": "mit der Menge für eine ganze Flasche"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "für den Durst in der Klasse",
+     "mass": "mit einer Begründung",
+     "inhalt": "einen geeigneten Durstlöscher",
+     "op": "auswählen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit Bildkarten der Getränke",
+     "erw": "mit einem Vorschlag für eine Trinkvereinbarung der Klasse"
+    },
+    "quelle": {
+     "id": "th15-s-2",
+     "t": "Maßnahmen zur gesunden Lebensweise ableiten und nennen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Brainstorming"
+    ],
+    "tz": [],
+    "lehrer": "Stellt zwei Gläser mit klarem Wasser auf den Tisch, ohne etwas zu sagen, und zeigt dann Zuckerdose und halbe Zitrone.\nErklärt: „In beide Gläser kommt gleich viel Zucker. In eines außerdem Zitronensaft.“\nFragt: „Welches schmeckt süßer?“ und sammelt Vermutungen ohne Wertung an der Tafel.",
+    "kinder": "Beschreiben die Gläser und vermuten, zum Beispiel „Das mit Zitrone schmeckt sauer“.\nBegründen ihre Vermutung in einem Satz.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "zwei Gläser Leitungswasser, Zucker, halbe Zitrone"
+     }
+    ],
+    "kommentar": "Die Vorstellung „Sauer ist nicht süß“ wird sichtbar, bevor die Kinder sie selbst prüfen."
+   },
+   {
+    "phase": "Versuch",
+    "min": 22,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Teilt jeder Gruppe die zwei vorbereiteten Gläser und eigene Probierbecher aus.\nBesprichte die Regeln: Hände waschen, jedes Kind nur sein Becher, erst vermuten, dann probieren.\nFragt beim Herumgehen: „Ist in beiden Gläsern gleich viel Zucker? Wie schmeckt es?“\nLöst auf und fragt: „Was hat die Zitrone gemacht?“",
+    "kinder": "Schreiben ihre Vermutung auf, probieren aus beiden Gläsern und halten die Beobachtung fest.\nTauschen sich aus und erkennen, dass das saure Glas weniger süß schmeckt, obwohl gleich viel Zucker darin ist.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe: zwei Gläser, Becher für jedes Kind, Löffel"
+     },
+     {
+      "typ": "thema",
+      "ref": "sachunterricht/trinken?abschnitt=versuche",
+      "name": "Versuch „Ist saure Limo süß?“"
+     }
+    ],
+    "kommentar": "Die Kinder erleben die Täuschung am eigenen Geschmack. Die Säure überdeckt den Zucker [[mwt 5]], deshalb brauchen wir das Etikett.",
+    "auftrag": [
+     "20 Minuten",
+     "Vermutet, probiert aus beiden Gläsern und schreibt auf.",
+     "In der Tischgruppe",
+     "Forscherbogen mit Satzanfängen, Wortspeicher an der Tafel",
+     "Fertig, wenn Vermutung und Beobachtung auf jedem Bogen stehen.",
+     "Vergleicht eure Beobachtungen in der Gruppe.",
+     "Geschmackstest mit und ohne Zitrone"
+    ]
+   },
+   {
+    "phase": "Bewegungspause",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [],
+    "lehrer": "Ruft „Wasserglas“ (Arme hoch und trinken) oder „Zitrone“ (Gesicht zusammenziehen und klein machen).",
+    "kinder": "Machen die Bewegungen mit und kommen danach wieder an ihren Platz.",
+    "medien": [],
+    "kommentar": "Nach dem Probieren ist eine kurze Bewegung wichtig, bevor gerechnet wird."
+   },
+   {
+    "phase": "Erarbeitung",
+    "min": 25,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Think-Pair-Share",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Zeigt eine echte Flasche und die Angabe „davon Zucker“ pro 100 ml.\nLegt drei Gramm als ein Stück Würfelzucker vor und fragt: „Wie viele Würfel sind 9 Gramm?“\nTeilt das Blatt mit den Zahlen der Übungsetiketten aus und gibt schnellen Paaren echte Verpackungen.",
+    "kinder": "Rechnen Gramm in Würfel um und legen die Würfel.\nMalen die Würfel auf das Blatt, vergleichen Limonade, Saft, Schorle und Leitungswasser und staunen, wie viel in Saft steckt.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "Zuckerwürfel, leere Getränkeverpackungen"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Zucker wird greifbar, weil die Kinder die Würfel selbst legen. Teilen durch 3 ist in Klasse 3 gut zu leisten. Die Werte auf dem Blatt sind Übungswerte, echte Werte stehen auf den Verpackungen.",
+    "auftrag": [
+     "20 Minuten",
+     "Lies die Gramm, rechne in Würfel um und male sie.",
+     "Zu zweit",
+     "Zuckerwürfel in Dreierstapeln, Beispiel an der Tafel",
+     "Fertig, wenn alle Zeilen ausgefüllt sind und eine Sternaufgabe gelöst ist.",
+     "Zählt die Würfel gemeinsam nach.",
+     "Blatt „So viele Zuckerwürfel“"
+    ]
+   },
+   {
+    "phase": "Anwendung",
+    "min": 18,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Präsentation"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Zeigt, wie eine Schorle aus 1 Teil Saft und 3 Teilen Wasser gemischt wird.\nFragt: „Was trinkst du, wenn du Durst hast? Was könnte bei uns in der Klasse helfen?“\nSammelt die Vorschläge und lässt die Klasse eine Vereinbarung auswählen.",
+    "kinder": "Mischen in der Gruppe eine Schorle 1 : 3 und probieren.\nSchlagen eine Vereinbarung vor, zum Beispiel „Die Wasserflasche steht am Platz“, und begründen ihre Wahl.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Apfelsaft, Leitungswasser, Karaffe, Messbecher"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe eine Karte für die Trinkidee"
+     },
+     {
+      "typ": "frei",
+      "name": "Plakat „Unsere Trinkvereinbarung“"
+     },
+     {
+      "typ": "thema",
+      "ref": "sachunterricht/trinken?abschnitt=rezepte",
+      "name": "Saftschorle selbst gemischt"
+     }
+    ],
+    "kommentar": "Aus dem Wissen wird eine Handlung im Klassenraum. Positives Erleben wirkt stärker als der Satz „Wasser ist gesund“ [[mwt 3]].",
+    "auftrag": [
+     "15 Minuten",
+     "Mischt eine Schorle und überlegt eine Regel zum Trinken.",
+     "In der Tischgruppe",
+     "Messbecher, Rezept an der Tafel",
+     "Fertig, wenn die Schorle gemischt ist und eure Idee auf der Karte steht.",
+     "Stellt eure Idee der Klasse vor.",
+     "Schorle und Trinkidee"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Zeigt wieder die zwei Gläser und fragt: „Kann man Zucker immer schmecken?“\nFragt: „Was nimmst du mit, wenn du Durst hast?“\nLässt die Daumenprobe zeigen: „Ich kann erklären, warum das Etikett wichtig ist.“",
+    "kinder": "Antworten: „Nein, Säure kann ihn verstecken.“\nNennen Wasser, ungesüßten Tee oder stark verdünnte Schorle und schätzen sich ein.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "zwei Gläser vom Anfang"
+     },
+     {
+      "typ": "frei",
+      "name": "Plakat „Unsere Trinkvereinbarung“"
+     }
+    ],
+    "kommentar": "Die Ausgangsfrage schließt den Kreis. Die Vereinbarung bleibt hängen und wird in einer Woche kurz besprochen."
+   }
+  ],
+  "material": "Für jede Tischgruppe: zwei mit 1 und 2 beschriftete Gläser Leitungswasser mit gleich viel Zucker (Zitronensaft in Glas 2), halbe Zitrone, Becher für jedes Kind, Löffel, Messbecher, Apfelsaft\nKaraffe, Zuckerdose, Zuckerwürfel (je 3 g), leere Getränkeverpackungen mit Zuckerangabe, Ideenkarten, Plakat\nVorher: Elternbrief zu Allergien, Versuch selbst ausprobieren.",
+  "notizen": "Didaktischer Schwerpunkt\n– Kern ist die Einsicht, dass der Geschmack den Zucker nicht zuverlässig verrät und das Etikett hilft.\n– Getränke werden nicht verboten oder die Kinder bewertet, es geht um Alternativen, die schmecken [[mwt 3]] [[sas 11]].\n\nDifferenzierung\n– Basis: Zuckerwürfel legen statt teilen, Satzanfänge, Bildkarten, Aufgabe mit einem Stern.\n– Erweitert: Zucker für eine ganze Flasche berechnen, echte Etiketten vergleichen und einen Vorschlag für die Schule begründen.\n– Sprache: Die Wörter süß, sauer, Zucker, Etikett und Durstlöscher hängen an der Tafel.\n\nSicherheit\n– Allergien und Unverträglichkeiten vorher abfragen [[mfj 8]], Hände waschen [[mfj 35]].\n– Jedes Kind hat einen eigenen Becher, geprobt wird nur ein kleiner Schluck.\n\nWenn die Zeit knapp wird\n– Die Schorle nur vormachen, die Trinkvereinbarung in der nächsten Stunde beschließen.",
+  "sachanalyse": "Zucker schmecken und finden\n– Wird Süßes mit Saurem wie Zitronensäure kombiniert, schmeckt es weniger süß [[mwt 5]]\n– Die Säure versteckt so große Zuckermengen, zum Beispiel in Limonade [[mwt 5]]\n– Ein Stück Würfelzucker entspricht 3 g Zucker, die Angabe steht auf der Packung unter „davon Zucker“ pro 100 ml [[mwt 5]]\n– Viel Zucker gewöhnt an den süßen Geschmack; wer weniger isst, nimmt Süße mit der Zeit stärker wahr [[cdl 1]]\n\nDurstlöscher\n– Getränke sollen den Durst löschen, nicht Nährstoffe und Energie liefern, ideal sind Trinkwasser, Mineralwasser und ungesüßte Tees [[cdl 1]] [[sas 11]]\n– Fruchtsäfte enthalten von Natur aus Zucker und eignen sich nur stark verdünnt: 1 Teil Saft und 3 Teile Wasser [[cdl 1]] [[sas 11]]\n– Gekaufte Saftschorlen sind weniger verdünnt und meist noch ziemlich süß [[cdl 1]] [[sas 11]]\n– Leitungswasser hat fast überall beste Qualität, ist preiswert und spart Transport und Verpackung [[cdl 1]] [[sas 11]]\n\nTrinken in der Schule\n– Wasser sollte leicht zugänglich sein, Kinder sollten ungehindert trinken dürfen [[cdl 1–2]] [[sas 11]]\n– Wer zu wenig trinkt, bekommt Kopfweh und kann sich schlecht konzentrieren [[lef 37]]",
+  "lernvoraussetzungen": "Die Kinder kennen viele Getränke aus dem Alltag und haben Zahlen bis 100 und das Teilen durch 3 im Mathematikunterricht geübt oder können die Würfel legen. Ein einfacher Versuch mit Vermuten und Beobachten ist bekannt oder wird angeleitet.",
+  "lv": {
+   "vw": [
+    {
+     "t": "durch 3 teilen oder in Dreierschritten zählen",
+     "kb": "sach",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "eine Vermutung aufschreiben und später mit der Beobachtung vergleichen",
+     "kb": "methode",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "in der Gruppe Regeln beim Probieren einhalten",
+     "kb": "selbst",
+     "tz": [
+      1
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Saure Limo ist nicht süß.",
+     "b": [
+      "mwt",
+      "5"
+     ]
+    },
+    {
+     "t": "Saft ist so gut wie Wasser.",
+     "b": [
+      "cdl",
+      "1"
+     ]
+    }
+   ],
+   "kons": [
+    {
+     "t": "Zuckerwürfel zum Legen für Kinder bereitstellen, die noch nicht sicher teilen",
+     "art": "diff"
+    },
+    {
+     "t": "Sternaufgabe mit der ganzen Flasche und echte Etiketten für schnelle Paare bereitlegen",
+     "art": "diff"
+    },
+    {
+     "t": "Satzmuster „Die Säure versteckt …“ an die Tafel schreiben",
+     "art": "sprache"
+    },
+    {
+     "t": "Gläser und Zucker vor der Stunde abmessen und die Gruppen mit eigenen Bechern versorgen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann mit Hilfe des Forscherbogens sorgfältig eine Vermutung und eine Beobachtung zum Geschmackstest festhalten.",
+   "Der Schüler kann am Beispiel des Zitronenglases mit eigenen Worten erklären, warum man Zucker nicht sicher schmecken kann.",
+   "Der Schüler kann anhand von Übungsetiketten rechnerisch richtig den Zuckergehalt in Würfelzucker umrechnen.",
+   "Der Schüler kann für den Durst in der Klasse mit einer Begründung einen geeigneten Durstlöscher auswählen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Forscherbogen: Zitronenglas",
+   "s": {
+    "titel": "Schmeckst du den Zucker?",
+    "groesse": 14,
+    "lin": "3"
+   },
+   "bs": [
+    {
+     "anw": "In beiden Gläsern ist gleich viel Zucker. In Glas 2 ist außerdem Zitronensaft.",
+     "versuch": "eigen",
+     "modus": "protokoll",
+     "teile": [
+      "frage",
+      "vermutung",
+      "material",
+      "durchfuehrung",
+      "beobachtung",
+      "ergebnis"
+     ],
+     "hilfen": true,
+     "wortspeicher": false,
+     "kreislauf": false,
+     "frageEigen": "Welches Glas schmeckt süßer?",
+     "materialEigen": "2 Gläser Wasser mit Zucker, halbe Zitrone, mein Becher",
+     "typ": "forscherbogen"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "So viele Zuckerwürfel",
+   "s": {
+    "titel": "So viele Zuckerwürfel",
+    "groesse": 13,
+    "lin": "3"
+   },
+   "bs": [
+    {
+     "anw": "Die Zahlen sind von Übungsetiketten. Ein Würfel sind 3 g. Wie viele Würfel sind es? Male sie.",
+     "sym": [
+      "malen"
+     ],
+     "liste": "Leitungswasser = 0\nLimonade = 9\nEistee = 6\nApfelsaft = 12\nSaftschorle 1 : 3 = 3",
+     "wuerfel": 3,
+     "angabe": true,
+     "typ": "zucker"
+    },
+    {
+     "anw": "Welches Getränk ist ein guter Durstlöscher? Schreibe einen Grund.",
+     "loesung": "Leitungswasser, weil es keinen Zucker enthält.",
+     "niveau": 1,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Apfelschorle 1 : 3: Wie viele Becher Wasser kommen zu 1 Becher Saft? Warum hat sie weniger Zucker?",
+     "loesung": "3 Becher Wasser. Der Zucker vom Saft verteilt sich auf 4 Becher.",
+     "niveau": 2,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "In einer Flasche sind 500 ml Eistee. Wie viele Würfel Zucker sind darin?",
+     "loesung": "In 500 ml sind 5 mal 6 g, also 30 g. Das sind 10 Würfel.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

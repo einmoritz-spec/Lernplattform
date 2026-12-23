@@ -1,0 +1,426 @@
+{
+ "thema": "sachunterricht/frueher-heute",
+ "titel": "Schule vor 100 Jahren: Woher wissen wir das?",
+ "kurz": "Die Kinder lesen über die Schule früher, unterscheiden Quelle und Darstellung und bereiten Fragen an Zeitzeugen vor.",
+ "klasse": "4",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Informationen zur Kindheit früher aus geeigneten Quellen und Darstellungen entnehmen und ihre Sicherheit prüfen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-13",
+    "t": "Informationen aus geeigneten Quellen und Darstellungen entnehmen"
+   }
+  },
+  "kinderziel": "Heute finden wir heraus, wie Schule vor etwa 100 Jahren war und woher wir das wissen.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Hilfe des Textes über die Schule früher",
+     "mass": "richtig",
+     "inhalt": "drei Unterschiede und eine Gemeinsamkeit zur heutigen Schule",
+     "op": "benennen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit den Satzanfängen „Früher …“ und „Heute …“ und je einem Unterschied",
+     "erw": "mit einer Vermutung, warum sich etwas verändert hat"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Beispiel der Schiefertafel und des Textes",
+     "mass": "begründet",
+     "inhalt": "Quelle und Darstellung",
+     "op": "unterscheiden"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den zwei Karten „aus der Zeit selbst“ und „später entstanden“",
+     "erw": "mit einem eigenen dritten Beispiel und seiner Einordnung"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "für ein Gespräch mit Großeltern oder älteren Menschen",
+     "mass": "offen",
+     "inhalt": "zwei Fragen zur Schule früher",
+     "op": "formulieren"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den Fragewörtern „Wie“, „Was“, „Womit“",
+     "erw": "mit einer Frage, die nach einer Veränderung fragt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Beispiel der Aussage eines Zeitzeugen",
+     "mass": "begründet",
+     "inhalt": "",
+     "op": "beurteilen",
+     "nach": "ob eine einzelne Aussage allein sicher genug ist"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit den Wörtern „sicher“ und „nur eine Person“",
+     "erw": "mit einem Vorschlag, wie man die Aussage prüfen kann"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Brainstorming"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Legt eine Schiefertafel mit Griffel in die Mitte, ohne etwas zu sagen.\nFragt: „Was kann uns dieser Gegenstand erzählen? Und was verrät er nicht?“\nSchreibt die Forscherfrage an: Wie war Schule vor etwa 100 Jahren, und woher wissen wir das?",
+    "kinder": "Beschreiben und vermuten: „Damit hat man geschrieben.“\nÜberlegen, was offenbleibt: „Wer hatte die Tafel? Was wurde geschrieben?“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Schiefertafel mit Griffel oder ein Foto davon"
+     }
+    ],
+    "kommentar": "Der Gegenstand stammt aus der Zeit selbst und ist damit eine Quelle [[prsu13 59]]. Die Frage, was er nicht verrät, bereitet die Einsicht vor, dass unser Bild von früher zusammengesetzt wird."
+   },
+   {
+    "phase": "Erarbeitung",
+    "min": 18,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Textarbeit",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Teilt den Text aus und sagt: „Ein Museum hat aufgeschrieben, wie Schule früher war. Der Text ist erst viel später entstanden.“\nBietet die Fragen mit einem, zwei und drei Sternen an.\nFragt Paare: „Welche Information könnt ihr sicher im Text zeigen?“",
+    "kinder": "Lesen den Text allein, markieren Unterschiede und eine Gemeinsamkeit.\nBeantworten die Fragen, vergleichen mit dem Partnerkind und zeigen die Textstelle.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Der Alltag der Kinder steht im Mittelpunkt und nicht die Mächtigen; so lässt sich früher besser verstehen [[kuebler18 235]] [[kuebler18 245]]. Die Textstelle als Beleg verhindert, dass Vorstellungen aus Filmen dazugeraten.",
+    "auftrag": [
+     "18 Minuten",
+     "Lies den Text, markiere Unterschiede und beantworte mindestens zwei Fragen.",
+     "Erst allein, dann mit dem Partnerkind",
+     "Wortkarten an der Tafel, Lesepartner für schwierige Sätze",
+     "Fertig, wenn zwei Fragen beantwortet und die Textstellen markiert sind.",
+     "Zeigt euch im Paar die Stellen.",
+     "Blatt „Schule früher“"
+    ]
+   },
+   {
+    "phase": "Sicherung",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Tafelbild entwickeln",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Legt zwei Karten auf: „aus der Zeit selbst: Quelle“ und „später entstanden: Darstellung“.\nOrdnet mit den Kindern Schiefertafel, Museumstext, Sachbuch und Foto von damals zu.\nSammelt Unterschiede in einer Tabelle früher und heute und fragt: „War früher alles schlechter?“",
+    "kinder": "Begründen: „Die Tafel ist aus der Zeit selbst, der Text kommt später.“\nNennen Unterschiede und eine Gemeinsamkeit, etwa: Auch früher lernte man lesen und schreiben.\nÜberlegen: „Es war anders, nicht einfach schlechter.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Wortkarten Quelle und Darstellung, Tafelbild früher und heute"
+     }
+    ],
+    "kommentar": "Die Begriffe entstehen an eigenen Gegenständen. Früher wird als anders, nicht als schlechter besprochen; Vor- und Nachteile werden vorsichtig abgewogen."
+   },
+   {
+    "phase": "Übung",
+    "min": 4,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben",
+     "Partnerinterview"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Kündigt an: „Zu Hause oder bei einem Besuch dürft ihr eine ältere Person fragen. Die Antworten kommen in die Tabelle auf dem Blatt.“\nZeigt ein Beispiel für eine offene Frage und eine Ja-Nein-Frage.",
+    "kinder": "Formulieren mit dem Partnerkind zwei eigene Fragen und prüfen, ob man mehr als Ja oder Nein antworten kann.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     }
+    ],
+    "kommentar": "Ein Interview gelingt, wenn die Fragen vorbereitet sind, der Termin ausgemacht und die Aufnahme und Auswertung geklärt sind [[blaseio15 22]].",
+    "auftrag": [
+     "4 Minuten",
+     "Schreibt zwei Fragen auf, die man nicht nur mit Ja oder Nein beantworten kann.",
+     "Zu zweit",
+     "Satzanfänge „Wie war …?“, „Womit habt ihr …?“",
+     "Fertig, wenn zwei Fragen auf dem Blatt stehen.",
+     "Probiert die Fragen aneinander aus.",
+     "Blatt „Fragen an früher“"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Liest vor: „Ein alter Mann sagt: Früher waren alle Kinder brav.“\nFragt: „Wie sicher ist das? Woher könnten wir mehr erfahren?“\nSchließt an die Forscherfrage an: „Was wissen wir jetzt und woher?“",
+    "kinder": "Schätzen ein: „Das ist nur eine Person, die sich erinnert.“\nSchlagen vor, andere zu fragen oder ein Foto und ein Zeugnis anzusehen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Satzkarte mit der Aussage"
+     },
+     {
+      "typ": "frei",
+      "name": "Schiefertafel vom Anfang"
+     }
+    ],
+    "kommentar": "Viele Kinder halten Zeitzeugen für die einzige Wahrheit oder glauben, Quellen zeigten unmittelbar, wie es war [[kuebler18 243]]. Die Aussage wird geprüft, ohne die Person abzuwerten."
+   }
+  ],
+  "material": "Schiefertafel mit Griffel oder Foto davon\nFür jedes Kind: Blatt „Schule früher“ und Blatt „Fragen an früher“\nWortkarten „Quelle“ und „Darstellung“, Satzkarte mit der Aussage zum Zeitzeugen, Sachbuch und altes Schulfoto, falls vorhanden",
+  "notizen": "Didaktischer Schwerpunkt\n– Kern ist die Frage „Woher wissen wir das?“: Quelle aus der Zeit und spätere Darstellung werden an der Schule früher unterschieden.\n– Ortsgeschichte und Spielzeug sind eigene Stunden.\n\nDifferenzierung\n– Basis: Frage mit einem Stern, Satzanfänge, Wortkarten, Lesepartner.\n– Erweitert: Frage mit zwei und drei Sternen, eigenes Beispiel für Quelle oder Darstellung, Frage nach Veränderungen.\n– Familienerfahrungen sind verschieden (andere Länder, DDR, BRD); jede Antwort wird respektvoll behandelt.\n– Niemand muss Großeltern haben: eine Nachbarin, ein Hausmeister oder eine Lehrkraft ist genauso möglich.\n\nWenn die Zeit knapp wird\n– Die Interviewfragen werden zur Hausaufgabe, die Sicherung bleibt.",
+  "sachanalyse": "Quellen und Darstellungen\n– Quellen stammen aus der Zeit selbst: Texte, Bilder, Gegenstände, Aussagen von Zeitzeugen [[prsu13 59]]\n– Darstellungen entstehen später, zum Beispiel Sachbücher, Filme oder Ausstellungen [[prsu13 59]]\n– Beide muss man kritisch betrachten, eine Quelle liest man zuerst aus ihrer eigenen Zeit heraus [[prsu13 60]]\nSchule und Kindheit früher\n– Vor etwa 100 Jahren schrieben Kinder auf der Schiefertafel und bewahrten die Griffel in einem Holzkasten auf [[musham 3]]\n– Unterrichtet wurden vor allem Lesen, Schreiben und Rechnen, die Klassen waren oft überfüllt [[musham 3]]\n– Wer störte, bekam manchmal mit dem Stock auf die Finger; nach der Schule halfen die Kinder im Haushalt [[musham 5]]\n– Manche Kinder liefen mehrere Kilometer zur Schule [[musham 5]]\n– Spiele waren Himmel und Hölle, Gummitwist, Murmeln und Teekesselchen [[musham 20–22]]\nWas Kinder über früher denken\n– Die Bilder von früher sind oft stark vereinfacht und von Medien geprägt, Fakten und Erfundenes fließen ineinander [[kuebler18 242]]\n– Viele glauben, Quellen zeigten unmittelbar, wie es damals war [[kuebler18 243]]\n– Kinder halten Berichte von Zeitzeugen und vertrauten Erwachsenen für verlässlich [[kuebler18 243]]\n– In einer Schweizer Untersuchung sahen in Klasse 4 erst 55 %, dass unser Bild der Geschichte zusammengesetzt werden muss [[kuebler18 236]]",
+  "lernvoraussetzungen": "Die Kinder können einen kurzen Sachtext lesen und Stellen markieren. Sie kennen die eigene Schule gut und verwenden die Wörter früher und heute. Fragen mit Fragewörtern sind ihnen aus dem Deutschunterricht bekannt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "einen kurzen Sachtext sinnentnehmend lesen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "über den eigenen Schulalltag erzählen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "Fragen mit Fragewörtern bilden",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "andere Meinungen anhören",
+     "kb": "selbst",
+     "tz": [
+      2,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Quellen zeigen unmittelbar, wie es damals wirklich war.",
+     "b": [
+      "kuebler18",
+      "243"
+     ]
+    },
+    {
+     "t": "Was eine ältere Person berichtet, gilt für alle und ist sicher.",
+     "b": [
+      "kuebler18",
+      "243"
+     ]
+    },
+    {
+     "t": "Früher war alles schlechter."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Fragen mit einem, zwei und drei Sternen anbieten",
+     "art": "diff"
+    },
+    {
+     "t": "Satzanfänge und Fragewörter als Hilfe für die Basis",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter Schiefertafel, Griffel, Quelle und Darstellung mit Bild klären",
+     "art": "sprache"
+    },
+    {
+     "t": "Familienerfahrungen respektvoll und freiwillig einbeziehen",
+     "art": "methode"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann mit Hilfe des Textes über die Schule früher richtig drei Unterschiede und eine Gemeinsamkeit zur heutigen Schule benennen.",
+   "Der Schüler kann am Beispiel der Schiefertafel und des Textes begründet Quelle und Darstellung unterscheiden.",
+   "Der Schüler kann für ein Gespräch mit Großeltern oder älteren Menschen offen zwei Fragen zur Schule früher formulieren.",
+   "Der Schüler kann am Beispiel der Aussage eines Zeitzeugen begründet beurteilen, ob eine einzelne Aussage allein sicher genug ist."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Schule früher",
+   "s": {
+    "titel": "Schule früher",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "anw": "Lies den Text. Beantworte dann die Fragen.",
+     "text": "eigen",
+     "niveaus": [
+      "1",
+      "2",
+      "3"
+     ],
+     "nummern": false,
+     "zeigeNiveau": true,
+     "zeilen": 2,
+     "titel": "Ein Museum erzählt von früher",
+     "eigenText": "Vor etwa 100 Jahren schrieben die Kinder auf einer Schiefertafel. Die Griffel bewahrten sie in einem Holzkasten auf.\n\nSie lernten vor allem Lesen, Schreiben und Rechnen. Oft saßen sehr viele Kinder in einer Klasse. Wer störte, bekam manchmal mit dem Stock auf die Finger.\n\nNach der Schule halfen die Kinder im Haushalt und passten auf jüngere Geschwister auf. Manche liefen mehrere Kilometer zur Schule.\n\nIn der Freizeit spielten sie zum Beispiel Himmel und Hölle, Gummitwist oder Murmeln.",
+     "eigenFragen": "★ Womit schrieben die Kinder damals? Womit schreibst du heute? = Damals mit dem Griffel auf der Schiefertafel. Heute mit Stift oder Füller ins Heft.\n★★ Nenne drei Unterschiede zur heutigen Schule und eine Gemeinsamkeit. = Unterschiede: Schiefertafel statt Heft, Stock als Strafe, sehr volle Klassen. Gemeinsam: Lesen, Schreiben, Rechnen.\n★★★ Dieser Text ist eine Darstellung. Warum ist er keine Quelle aus der Zeit? = Er wurde erst viel später geschrieben.",
+     "typ": "lesetext"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Fragen an früher",
+   "s": {
+    "titel": "Fragen an früher",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "anw": "Schreibe eine Frage an eine ältere Person. Beginne mit Wie, Was oder Womit.",
+     "loesung": "Womit habt ihr in der Schule geschrieben?",
+     "niveau": 1,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Schreibe eine Frage, die nach einer Veränderung fragt.",
+     "loesung": "Was war in deiner Schule anders als heute?",
+     "niveau": 2,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Das erzählt die Person",
+       "selbst erlebt?",
+       "nur gehört?"
+      ],
+      [
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 3,
+     "sp": 3,
+     "kopf": true,
+     "zh": 22,
+     "align": "links",
+     "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Ein alter Mann sagt: „Früher waren alle Kinder brav.“ Wie sicher ist das? Wie kannst du es prüfen?",
+     "loesung": "Nicht sicher, es ist nur eine Person. Ich frage andere oder suche Fotos und Texte aus der Zeit.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

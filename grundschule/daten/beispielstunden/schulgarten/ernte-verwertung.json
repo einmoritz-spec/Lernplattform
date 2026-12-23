@@ -1,0 +1,724 @@
+{
+ "thema": "schulgarten/ernte-verwertung",
+ "titel": "Äpfel für den Februar: Warum Trockenes lange hält",
+ "kurz": "Die Kinder stellen Apfelringe her, wiegen frische und getrocknete Ringe und erklären, warum Trocknen die Ernte haltbar macht.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Lager- und Konservierungsmöglichkeiten von Erntegut benennen und exemplarisch umsetzen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-sg-6",
+    "t": "Lager- und Konservierungsmöglichkeiten von Erntegut benennen und exemplarisch umsetzen (einkellern, einkochen, einlegen, einfrieren, trocknen, fermentieren)"
+   }
+  },
+  "kinderziel": "Heute machen wir Äpfel haltbar und finden heraus, warum Trockenes so lange hält.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Vergleich eines frischen und eines getrockneten Apfelrings",
+     "mass": "in einem ganzen Satz",
+     "inhalt": "eine Vermutung zur Haltbarkeit",
+     "op": "formulieren"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Ich vermute, dass …“ und den Wörtern Wasser, Pilze, feucht, trocken",
+     "erw": "mit einer Begründung, die Wasser und Pilze verbindet"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Hilfe der geordneten Arbeitsschritte",
+     "mass": "sicher und hygienisch",
+     "inhalt": "Apfelringe zum Dörren",
+     "op": "vorbereiten"
+    },
+    "th": [
+     "methode",
+     "sozial",
+     "selbst"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit einem vorgeschälten Apfel, dem Apfelausstecher und der Hilfe der Lehrkraft beim Schneiden",
+     "erw": "mit selbst geschältem Apfel und einer zweiten Reihe ohne Zitronensaft zum Vergleichen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Waage und Forscherblatt",
+     "mass": "genau",
+     "inhalt": "frische und getrocknete Apfelringe",
+     "op": "vergleichen"
+    },
+    "th": [
+     "methode",
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den Wörtern saftig, weich, fest, kross und dem Ablesen am Display",
+     "erw": "mit der Rechnung, wie viel Gewicht beim Trocknen verloren ging"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Beispiel der Apfelringe",
+     "mass": "fachlich richtig",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum getrocknetes Erntegut länger haltbar ist"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Lückentext und den vorgegebenen Wörtern",
+     "erw": "mit dem Zusammenhang von Wassergehalt, Pilzen, Bakterien und dichter Dose"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Hilfe des Arbeitsblattes",
+     "mass": "richtig",
+     "inhalt": "jedem Erntegut eine passende Lagerung",
+     "op": "zuordnen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Wortspeicher der Lagerarten",
+     "erw": "mit einer Begründung zu Kartoffeln, gewaschenen Möhren und fauligen Stücken"
+    },
+    "quelle": {
+     "id": "th26-sg-6",
+     "t": "Lager- und Konservierungsmöglichkeiten von Erntegut benennen und exemplarisch umsetzen (einkellern, einkochen, einlegen, einfrieren, trocknen, fermentieren)"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Brainstorming"
+    ],
+    "tz": [],
+    "lehrer": "Legt einen Korb mit Äpfeln in die Mitte, einige mit braunen Stellen, dazu ein Kalenderblatt „Februar“. Wartet.\nFragt: „Wir haben mehr Äpfel geerntet, als wir essen können. Wie können wir sie noch im Februar genießen?“\nSammelt die Ideen an der Tafel, ohne zu werten.\nSchreibt die Forscherfrage an: Wie bleibt unsere Ernte lange haltbar?",
+    "kinder": "Betrachten die Äpfel und beschreiben die braunen Stellen.\nNennen Ideen, zum Beispiel „in den Keller“, „Apfelmus kochen“, „trocknen“, „einfrieren“.\nLesen die Forscherfrage gemeinsam.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Korb mit Äpfeln, davon einige mit kleinen Faulstellen"
+     },
+     {
+      "typ": "frei",
+      "name": "Kalenderblatt Februar, Tafel"
+     }
+    ],
+    "kommentar": "Der Korb zeigt ein echtes Problem des Schulgartens: Die Ernte ist größer als der Appetit. Die Ideen der Kinder ordnen sich später zwei Wegen zu, dem Lagern und dem Haltbarmachen."
+   },
+   {
+    "phase": "Vermuten",
+    "min": 10,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Think-Pair-Share",
+     "Beobachten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zeigt einen frischen Apfelring und einen am Vortag getrockneten Ring. Lässt beide vorsichtig mit sauberen Händen ansehen und befühlen.\nFragt: „Beide stammen von einem Apfel. Warum hält der eine länger als der andere?“\nGibt Denkzeit, bietet den Satzanfang „Ich vermute, dass …“ an und löst noch nicht auf.",
+    "kinder": "Betrachten und befühlen beide Ringe.\nSchreiben allein ihre Vermutung auf das Forscherblatt, besprechen sie mit dem Nachbarkind und nennen sie im Kreis, zum Beispiel „Im trockenen Ring ist kein Saft mehr“.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "ein frischer und ein vorbereiteter getrockneter Apfelring"
+     }
+    ],
+    "kommentar": "Die Vermutung legt die eigene Vorstellung offen. Die Lehrkraft lässt sie stehen, damit die Kinder sie nach dem Wiegen selbst prüfen und ergänzen.",
+    "auftrag": [
+     "5 Minuten",
+     "Schreibe deine Vermutung auf und erkläre sie dem Nachbarkind.",
+     "Erst allein, dann zu zweit",
+     "Satzanfang und Wörter an der Tafel",
+     "Fertig, wenn ein ganzer Satz auf dem Blatt steht.",
+     "Vergleicht eure Vermutungen.",
+     "Forscherblatt, Aufgabe „Ich vermute“"
+    ]
+   },
+   {
+    "phase": "Ernte verarbeiten",
+    "min": 28,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Vormachen",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Lässt zuerst die Schritte auf dem Blatt ordnen und bespricht die Lösung.\nBespricht die Küchenregeln: Hände waschen, Brett, Krallengriff. Macht das Ausstechen des Kerngehäuses und das Schneiden in etwa 5 mm dicke Ringe vor.\nGeht von Tisch zu Tisch, hilft beim Schneiden und achtet auf die Hände. Schiebt die Bleche in den Backofen (80 °C Heißluft, Tür mit Holzlöffel einen Spalt offen).",
+    "kinder": "Ordnen die Schritte und nummerieren sie.\nWaschen die Hände, schälen und schneiden den Apfel nach den Schritten und entfernen angefaulte Stellen großzügig.\nTauchen die Ringe in Zitronensaft und legen sie dicht an dicht auf Backpapier.\nRäumen den Arbeitsplatz auf und waschen Messer und Brett ab.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe: Äpfel, Sparschäler, Apfelausstecher, Messer, Schneidebrett, Schälchen mit Zitronensaft, Backpapier, Blech"
+     },
+     {
+      "typ": "frei",
+      "name": "Backofen, Topflappen, Holzlöffel"
+     },
+     {
+      "typ": "thema",
+      "ref": "schulgarten/ernte-verwertung?abschnitt=versuche",
+      "name": "Versuch „Apfelringe trocknen“"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die Kinder erleben das Haltbarmachen selbst. Vorher ordnen sie die Schritte, damit beim Arbeiten mit Messer und Apfel kein Kind suchen muss. Die Ringe brauchen etwa 90 Minuten im Ofen und werden deshalb erst nach der Stunde fertig. Für den Vergleich dient die am Vortag gedörrte Probe.",
+    "auftrag": [
+     "23 Minuten",
+     "Ordnet die Schritte und bereitet dann eure Apfelringe vor.",
+     "In der Tischgruppe mit festen Aufgaben",
+     "Schrittblatt, vorgemachtes Beispiel, Apfelausstecher",
+     "Fertig, wenn alle Ringe auf dem Blech liegen und der Tisch sauber ist.",
+     "Vergleicht die Reihenfolge mit dem Schrittblatt.",
+     "Blatt „Apfelringe herstellen“"
+    ]
+   },
+   {
+    "phase": "Wiegen und vergleichen",
+    "min": 14,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch",
+     "Beobachten"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Stellt je Gruppe zehn getrocknete Ringe vom Vortag und zehn frisch geschnittene Ringe mit einer Küchenwaage bereit. Legt ein Schild dazu, auf dem steht, was diese zehn trockenen Ringe gestern frisch gewogen haben.\nFragt: „Was ist beim Trocknen anders geworden? Woher kommt der Unterschied?“",
+    "kinder": "Wiegen beide Sorten und lesen das Gewicht ab.\nDrücken, biegen und betrachten die Ringe und tragen ihre Beobachtungen in die Tabelle ein.\nLesen das Schild mit dem Anfangsgewicht der Vortagsprobe und rechnen aus, wie viel weniger sie jetzt wiegt.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe: Küchenwaage, zehn frische und zehn getrocknete Apfelringe, Schild mit dem Anfangsgewicht"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die Waage macht das verlorene Wasser messbar. Ohne das Wiegen bliebe die Aussage „Das Wasser ist weg“ eine Behauptung. Die getrockneten Ringe vom Vortag machen den Vergleich sofort möglich.",
+    "auftrag": [
+     "10 Minuten",
+     "Wiegt, fühlt und tragt eure Beobachtungen in die Tabelle ein.",
+     "In der Tischgruppe, jedes Kind trägt selbst ein",
+     "Küchenwaage, Wörter saftig, weich, fest, kross",
+     "Fertig, wenn jede Zeile der Tabelle ausgefüllt ist.",
+     "Vergleicht mit einer Nachbargruppe.",
+     "Forscherblatt, Tabelle"
+    ]
+   },
+   {
+    "phase": "Sicherung",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Fragt: „Was ist beim Trocknen aus dem Apfel herausgegangen? Warum stört das die Pilze?“\nEntwickelt das Tafelbild: frischer Apfel mit viel Wasser, Pilze und Bakterien fühlen sich wohl. Trockener Ring mit wenig Wasser, sie haben keine Chance.\nErgänzt: Erst wenn deutlich weniger als die Hälfte Wasser ist, haben Pilze und Bakterien keine Chance. Trocken gelagert halten die Ringe mindestens ein Jahr. Zeigt eine dicht schließende Dose und erklärt, warum sie nötig ist.\nNimmt die Vermutungen vom Anfang auf.",
+    "kinder": "Berichten ihre Messwerte und erklären: „Beim Trocknen geht Wasser heraus. Ohne genug Wasser können Pilze nicht wachsen.“\nVervollständigen den Merksatz im Lückentext.\nPrüfen, ob ihre Vermutung gestimmt hat.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafelbild, dicht schließende Dose"
+     }
+    ],
+    "kommentar": "Die Erklärung entsteht aus den eigenen Messungen. Die Verknüpfung von Wasser, Pilzen und Haltbarkeit ist der Kern der Stunde und wird deshalb an der Tafel sichtbar gemacht."
+   },
+   {
+    "phase": "Übung",
+    "min": 10,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     5
+    ],
+    "lehrer": "Erklärt: „Nicht jede Ernte wird getrocknet. Viele Früchte und Knollen lagern wir.“\nErklärt kurz: „Gelagert wird nur Unverletztes und Ungewaschenes, Faules steckt das Gute an. Im Licht werden Kartoffeln grün und giftig.“\nStellt das Blatt mit den Aufgaben vor und lässt die Sternaufgaben wählen.",
+    "kinder": "Schreiben zu jedem Gemüse die Lagerung auf.\nLösen mindestens eine Sternaufgabe und erklären sie dem Nachbarkind.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b3"
+     }
+    ],
+    "kommentar": "Die Kinder lernen neben dem Trocknen weitere Wege kennen und entscheiden nach Erntegut. Die Sternaufgaben fragen nach Gründen, nicht nur nach Wörtern.",
+    "auftrag": [
+     "8 Minuten",
+     "Ordne jeder Ernte ihre Lagerung zu und löse eine Sternaufgabe.",
+     "Allein, dann mit dem Nachbarkind",
+     "Wortspeicher auf dem Blatt",
+     "Fertig, wenn alle Zeilen ausgefüllt sind und eine Sternaufgabe gelöst ist.",
+     "Vergleiche mit dem Nachbarkind.",
+     "Blatt „Wohin mit der Ernte?“"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4,
+     5
+    ],
+    "lehrer": "Zeigt wieder den Korb und fragt: „Was machen wir jetzt mit den Äpfeln?“\nLässt mit dem Daumen einschätzen: „Ich kann erklären, warum getrocknetes Obst lange hält.“\nKündigt an: Die eigenen Ringe werden probiert, sobald sie aus dem Ofen und abgekühlt sind.",
+    "kinder": "Antworten in einem Satz, zum Beispiel „Die mit braunen Stellen schneiden wir aus und trocknen sie, gesunde Äpfel lagern wir“.\nSchätzen sich mit dem Daumen ein und nennen, was sie überrascht hat.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Korb mit Äpfeln"
+     }
+    ],
+    "kommentar": "Die Rückkehr zum Korb zeigt, dass die Kinder jetzt begründet entscheiden können. Die Daumenprobe gibt Hinweise, wer die Erklärung noch einmal am Ring braucht."
+   }
+  ],
+  "material": "Je Vierergruppe: 3 bis 4 Äpfel (auch mit kleinen Faulstellen), Sparschäler, Apfelausstecher, Küchenmesser, Schneidebrett, Schälchen mit Zitronensaft, Backpapier und Blech, Küchenwaage, 10 am Vortag getrocknete Ringe, 10 frisch geschnittene Ringe, Schild mit dem Anfangsgewicht der Vortagsprobe\nFür die Lehrkraft: Korb mit Äpfeln, Kalenderblatt „Februar“, Backofen mit Heißluft, Topflappen, Holzlöffel, dicht schließende Dose, Timer\nAm Vortag: je Gruppe zehn frische Ringe wiegen, das Gewicht auf ein Schild schreiben, die Ringe bei 80 °C etwa 90 Minuten dörren und in Dosen aufbewahren\nArbeitsblätter: Schrittblatt, Forscherblatt, „Wohin mit der Ernte?“",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Beim Trocknen verliert das Erntegut Wasser, dann haben Pilze und Bakterien keine Chance.\n– Lagern und Haltbarmachen werden unterschieden. Gelagert wird Unverletztes, angeschlagene Äpfel werden verarbeitet.\n– Der Backofen braucht etwa 90 Minuten. Die eigenen Ringe werden nach der Stunde fertig und später probiert.\n\nDifferenzierung\n– Basis: vorgeschälter Apfel, Apfelausstecher, Hilfe beim Schneiden, Wörter zum Beschreiben, Lückentext mit Wortspeicher.\n– Erweitert: Ringe ohne Zitronensaft zum Farbvergleich, Gewichtsverlust berechnen, Sternaufgaben zwei und drei.\n– Sprache: Die Wörter frisch, trocknen, dörren, saftig, kross, haltbar, der Pilz und die Bakterien hängen mit Bild an der Tafel.\n\nWenn die Zeit knapp wird\n– Jede Gruppe schneidet nur zwei Äpfel, die Übung wird in der nächsten Stunde nachgeholt.\n\nSicherheit\n– Vorher Allergien und Unverträglichkeiten abfragen.\n– Lange Haare zurückbinden, Hände waschen, saubere Bretter und Messer verwenden.\n– Messer nur sitzend am Brett, mit Krallengriff, beim Weitergeben Spitze nach unten.\n– Nur die Lehrkraft bedient den Backofen und zieht Bleche mit Topflappen heraus.\n– Kleine Faulstellen großzügig ausschneiden. Äpfel mit Schimmel werden nicht verarbeitet, sondern weggeworfen.",
+  "sachanalyse": "Haltbar durch Trocknen\n– Überschüsse und Äpfel mit kleinen Faulstellen, die man großzügig ausschneidet, werden zu Apfelringen [[lkbm 4.18]]\n– Trocken gelagert sind Apfelringe mindestens ein Jahr haltbar [[lkbm 4.18]]\n– Erst bei einem Wassergehalt deutlich unter 50 % haben Pilze und Bakterien keine Chance [[lkbm 4.18]]\n– Die fertigen Ringe sollen fest und kross sein und kommen wegen Vorratsschädlingen wie Mehlmotten in dicht schließende Dosen oder Gläser [[lkbm 4.18]]\n– Etwa 5 mm dicke Ringe werden in Zitronensaft getaucht und bei 80 °C Heißluft etwa 90 Minuten gedörrt, die Ofentür bleibt einen Spalt offen [[lkbm 4.18]]\nLagern\n– Gelagert wird nur unverletztes, einwandfreies Gemüse, faulige Stücke werden sofort aussortiert [[lkb 50]]\n– Kartoffeln lagern dunkel, sonst werden sie grün und durch Solanin giftig [[lkb 50]]\n– Wurzelgemüse überwintert in Eimern mit feuchtem Sand an einem kühlen, frostfreien Ort [[lkb 49]]\n– Soll Gemüse gelagert werden, wäscht man es nicht, weil Verletzungen leicht zu Fäulnis führen [[lkb 48]]\n– Feldsalat, Pastinaken, Lauch und Rosenkohl sind winterhart und bleiben im Beet [[lkb 49]]\nErnten und sauber arbeiten\n– Obst und Gemüse erntet man am besten direkt vor dem Verzehr oder der Zubereitung, durch Lagerung verlieren sie Qualität [[lkb 47]]\n– Vor dem Verarbeiten Hände gründlich waschen, mit Brett und Messer arbeiten und den Krallengriff nutzen [[mfj 16]]",
+  "lernvoraussetzungen": "Die Kinder kennen Äpfel und Vorräte aus dem Alltag, etwa aus dem Kühlschrank oder dem Keller. Dass Lebensmittel durch Pilze und Bakterien verderben, ist für viele nur als „schlecht werden“ bekannt. Das Arbeiten mit Messer und Brett wurde im Schulgarten oder Sachunterricht geübt, das Ablesen einer Küchenwaage ist bekannt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "mit Messer und Schneidebrett unter Anleitung schneiden",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "an einer Küchenwaage ein Gewicht in Gramm ablesen",
+     "kb": "sach",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "Küchenregeln wie Händewaschen kennen und einhalten",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "Gemüse- und Obstarten aus dem Garten benennen",
+     "kb": "sach",
+     "tz": [
+      5
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Eingelagerte Äpfel werden schlecht, weil sie alt werden, mit Pilzen hat das nichts zu tun."
+    },
+    {
+     "t": "Im trockenen Ring ist noch genauso viel drin wie vorher, er sieht nur anders aus."
+    },
+    {
+     "t": "Kartoffeln kann man ruhig hell lagern."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Vorgeschälte Äpfel, Apfelausstecher und Schneidehilfe durch die Lehrkraft bereithalten",
+     "art": "diff"
+    },
+    {
+     "t": "Rechen- und Sternaufgaben für schnelle Kinder vorbereiten",
+     "art": "diff"
+    },
+    {
+     "t": "Wortkarten mit Bildern zu Verben und Eigenschaften an die Tafel hängen",
+     "art": "sprache"
+    },
+    {
+     "t": "Vortagsprobe wiegen, beschriften und dörren, Backofen und Allergien vorher klären",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können beim Vergleich eines frischen und eines getrockneten Apfelrings in einem ganzen Satz eine Vermutung zur Haltbarkeit formulieren.",
+   "Die Schülerinnen und Schüler können mit Hilfe der geordneten Arbeitsschritte sicher und hygienisch Apfelringe zum Dörren vorbereiten.",
+   "Die Schülerinnen und Schüler können mit Waage und Forscherblatt genau frische und getrocknete Apfelringe vergleichen.",
+   "Die Schülerinnen und Schüler können am Beispiel der Apfelringe fachlich richtig begründen, warum getrocknetes Erntegut länger haltbar ist.",
+   "Die Schülerinnen und Schüler können mit Hilfe des Arbeitsblattes richtig jedem Erntegut eine passende Lagerung zuordnen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Apfelringe herstellen",
+   "s": {
+    "titel": "Apfelringe herstellen",
+    "groesse": 14
+   },
+   "bs": [
+    {
+     "anw": "Bringe die Schritte in die richtige Reihenfolge. Schreibe die Zahlen davor.",
+     "sym": [
+      "nummerieren"
+     ],
+     "modus": "reihe",
+     "n": 8,
+     "items": [],
+     "fest": false,
+     "was": "apfelringe",
+     "rez": "kompott",
+     "art": "gemischt",
+     "erste": true,
+     "korr": false,
+     "speicher": true,
+     "zutaten": true,
+     "loesText": true,
+     "typ": "ernte",
+     "perm": [
+      0,
+      6,
+      4,
+      3,
+      2,
+      5,
+      1
+     ],
+     "mix": [
+      0.6374961161961035,
+      0.011011726129397492,
+      0.3845308378040174,
+      0.36646035250670994,
+      0.30337090652356324,
+      0.16795995492213645,
+      0.7277251934928032,
+      0.7812296600263388,
+      0.1735564296436296,
+      0.764374086459933,
+      0.21071441733976237,
+      0.02692183482157029,
+      0.20925056388326768,
+      0.40134330406560215,
+      0.23991703326514036,
+      0.7026316394421904,
+      0.5171680657429201,
+      0.2040851648192049,
+      0.984108600793278,
+      0.333761729338516,
+      0.6301683260258729,
+      0.9842650998489799,
+      0.38679837594888933,
+      0.6008535404011612,
+      0.1690864567039021,
+      0.5100502880712273,
+      0.3521520061392437,
+      0.1490292846280593,
+      0.7073528078495007,
+      0.8076037765774794
+     ],
+     "_items": [],
+     "_n": 8,
+     "_sig": "[[],\"reihe\",8,false,\"apfelringe\",\"kompott\",\"gemischt\"]"
+    },
+    {
+     "titel": "So arbeiten wir sicher",
+     "text": "Wasche zuerst deine Hände.\nDer Apfel liegt immer auf dem Brett.\nSchneide mit dem Krallengriff: Die Fingerspitzen zeigen nach innen.\nDen Backofen bedient nur die Lehrkraft.",
+     "stil": "tipp",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Zeichne deinen Apfelring und schreibe dazu, wie dick er ungefähr ist.",
+     "loesung": "Zeichnung eines Rings mit Loch, etwa 5 mm dick",
+     "niveau": 0,
+     "z": 4,
+     "lin": "0",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Forscherblatt: Frisch oder getrocknet?",
+   "s": {
+    "titel": "Frisch oder getrocknet?",
+    "groesse": 14,
+    "lin": "3"
+   },
+   "bs": [
+    {
+     "anw": "Warum hält der getrocknete Ring länger? Beginne so: Ich vermute, dass …",
+     "loesung": "Ich vermute, dass der getrocknete Ring länger hält, weil er kaum noch Wasser hat und Pilze dann nicht wachsen.",
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "",
+       "frischer Ring",
+       "getrockneter Ring"
+      ],
+      [
+       "10 Ringe wiegen",
+       " g",
+       " g"
+      ],
+      [
+       "So fühlt er sich an",
+       "[saftig, weich]",
+       "[fest, kross]"
+      ],
+      [
+       "Beim Biegen",
+       "[biegt sich]",
+       "[bricht oder knackt]"
+      ],
+      [
+       "Haltbarkeit",
+       "[nur kurz]",
+       "[lange]"
+      ]
+     ],
+     "zl": 5,
+     "sp": 3,
+     "kopf": true,
+     "zh": 11,
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "gruen",
+     "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "anw": "Vortagsprobe: Gewicht frisch (Schild) minus Gewicht trocken. Wie viel ist verloren gegangen? Was ist das wohl?",
+     "loesung": "Gewicht frisch minus Gewicht trocken (eigene Messwerte). Vor allem Wasser ist aus dem Apfel herausgegangen.",
+     "niveau": 2,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Merksatz: Setze ein.",
+     "text": "Beim Trocknen geht [Wasser] aus dem Apfel. Dann haben [Pilze] und [Bakterien] keine Chance. Die Ringe bleiben lange [haltbar]. Wir bewahren sie in einer dichten [Dose] auf.",
+     "speicher": true,
+     "laenge": "gleich",
+     "reihe": [
+      3,
+      1,
+      4,
+      0,
+      2
+     ],
+     "extra": false,
+     "extraAnz": 3,
+     "extraText": "",
+     "gsgl": "",
+     "lzahl": 4,
+     "typ": "lueckentext"
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "name": "Wohin mit der Ernte?",
+   "s": {
+    "titel": "Wohin mit der Ernte?",
+    "groesse": 14,
+    "lin": "3"
+   },
+   "bs": [
+    {
+     "anw": "Wie lagert man das? Schreibe es dazu.",
+     "sym": [
+      "schreiben"
+     ],
+     "modus": "lager",
+     "n": 6,
+     "items": [
+      "Kartoffeln",
+      "Möhren",
+      "Kohlköpfe",
+      "Feldsalat",
+      "Scharfe Paprika",
+      "Zwiebeln"
+     ],
+     "fest": true,
+     "was": "wurzel",
+     "rez": "kompott",
+     "art": "gemischt",
+     "erste": false,
+     "korr": false,
+     "speicher": true,
+     "zutaten": true,
+     "loesText": true,
+     "typ": "ernte",
+     "perm": [
+      0,
+      1
+     ],
+     "mix": [
+      0.2664098336125561,
+      0.7981331012185691,
+      0.8357824884230731,
+      0.31941794286590874,
+      0.7068328939526155,
+      0.29682380088552385,
+      0.7396818534980274,
+      0.8910145853319449,
+      0.25722592450757165,
+      0.3196220842614711,
+      0.5061194213050411,
+      0.814981050560425,
+      0.7505056465689158,
+      0.3750127795574655,
+      0.20368608043380065,
+      0.09386430634530196,
+      0.0816843246698451,
+      0.3666964542129456,
+      0.0016995385368895333,
+      0.8300080040770246,
+      0.03837964646764114,
+      0.99145977326094,
+      0.15389307269509345,
+      0.42690746445372674,
+      0.7470046954808188,
+      0.973908888835369,
+      0.7955963768406537,
+      0.969353997916308,
+      0.043209996504698256,
+      0.2798179133542116
+     ],
+     "_items": [
+      "Kartoffeln",
+      "Möhren",
+      "Kohlköpfe",
+      "Feldsalat",
+      "Scharfe Paprika",
+      "Zwiebeln"
+     ],
+     "_n": 6,
+     "_sig": "[[\"Kartoffeln\",\"Möhren\",\"Kohlköpfe\",\"Feldsalat\",\"Scharfe Paprika\",\"Zwiebeln\"],\"lager\",6,true,\"wurzel\",\"kompott\",\"gemischt\"]"
+    },
+    {
+     "anw": "Warum lagert man Kartoffeln dunkel?",
+     "loesung": "Im Licht werden sie grün und durch Solanin giftig.",
+     "niveau": 1,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Mia wäscht die Möhren, bevor sie sie in den Keller bringt. Was rätst du ihr? Warum?",
+     "loesung": "Nicht waschen. Kleine Verletzungen führen leicht zu Fäulnis.",
+     "niveau": 2,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Im Keller liegt eine faulige Möhre bei den guten. Was tust du und warum?",
+     "loesung": "Ich sortiere sie sofort aus, sonst steckt sie die anderen an.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

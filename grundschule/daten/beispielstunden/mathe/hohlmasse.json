@@ -1,0 +1,719 @@
+{
+ "thema": "mathe/hohlmasse",
+ "titel": "Wie viel passt hinein? Wir messen in Liter und Milliliter",
+ "kurz": "Die Kinder schätzen und messen den Inhalt von Trinkbecher, Flaschen und Eimer und bauen daraus ein Plakat mit Stützpunkten zu Liter und Milliliter.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Hohlmaße mit verschiedenen Messgeräten messen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Größen und Messen",
+   "quelle": {
+    "id": "th26-m-12",
+    "t": "Größen zur Länge, Zeitdauer, Masse und zum Hohlmaß mit verschiedenen Messgeräten messen"
+   }
+  },
+  "amk": [
+   "Mathematisch argumentieren",
+   "Mit mathematischen Objekten und Werkzeugen arbeiten"
+  ],
+  "kinderziel": "Heute messen wir, wie viel in unsere Gefäße passt, und merken uns, wie groß ein Liter ist.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit dem Messbecher",
+     "mass": "sachgerecht",
+     "inhalt": "den Inhalt von Trinkbecher und Flaschen in Millilitern",
+     "op": "messen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mit mathematischen Objekten und Werkzeugen arbeiten"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit Trinkbecher und kleiner Flasche, einem Messbecher mit deutlich beschrifteten Strichen und einer festen Aufgabe in der Gruppe",
+     "erw": "mit dem Eimer und der Zeit, in der er am Wasserhahn voll wird"
+    },
+    "quelle": {
+     "id": "th26-m-12",
+     "t": "Größen zur Länge, Zeitdauer, Masse und zum Hohlmaß mit verschiedenen Messgeräten messen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "vor jedem Messen",
+     "mass": "begründet",
+     "inhalt": "den Inhalt eines Gefäßes im Vergleich mit dem Literwürfel",
+     "op": "schätzen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit der Wahl zwischen „mehr als 1 Liter“ und „weniger als 1 Liter“",
+     "erw": "mit einer Schätzung in Millilitern und einer Begründung über einen schon gemessenen Stützpunkt"
+    },
+    "quelle": {
+     "id": "th26-m-11",
+     "t": "lebensweltbezogene Repräsentanten von Standardeinheiten beim Schätzen und beim Sachrechnen mit Größen nutzen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Hilfe der Messergebnisse",
+     "mass": "richtig",
+     "inhalt": "Angaben in Liter und Milliliter ineinander",
+     "op": "umwandeln"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mit mathematischen Objekten und Werkzeugen arbeiten"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit ganzen und halben Litern und dem Merksatz 1 l = 1000 ml auf dem Plakat",
+     "erw": "mit Dreiviertellitern, gemischten Angaben und der Kommaschreibweise"
+    },
+    "quelle": {
+     "id": "th26-m-11",
+     "t": "Standardeinheiten erkennen und benennen sowie deren Beziehungen zueinander herstellen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "anhand des Umschüttversuchs",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum ein hohes Gefäß nicht mehr Wasser fassen muss als ein breites"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Es ist gleich viel, weil …“ und dem Zurückschütten vor Augen",
+     "erw": "mit einer Übertragung auf den Messbecher, der nach oben weiter wird"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 12,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Versuch",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Füllt in zwei gleiche Flaschen mit abgeschnittenem Hals sichtbar gleich viel gefärbtes Wasser und lässt das bestätigen.\nGießt die eine in ein schmales, hohes Glas, die andere in eine flache Schale. Fragt: „Wo ist jetzt mehr Wasser? Zeig darauf oder zeig mit beiden Händen ‚gleich‘.“\nSammelt die Begründungen ohne Wertung.\nSchüttet beides in die Ausgangsflaschen zurück und fragt: „Was ist passiert? Warum hat es vorher anders ausgesehen?“\nSchreibt die Forscherfrage an: Wie viel passt wirklich hinein, und wie finden wir das heraus?",
+    "kinder": "Vergleichen die beiden Flaschen und stellen fest: „Gleich viel.“\nZeigen ihre Vermutung und begründen, zum Beispiel „Im Glas steht es höher“ oder „Die Schale ist viel breiter“.\nSehen beim Zurückschütten, dass beide Flaschen wieder gleich hoch gefüllt sind, und erklären: „Es wurde nichts dazugeschüttet und nichts weggenommen.“\nSchlussfolgern, dass das Auge allein nicht reicht und man messen muss.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "zwei gleiche 0,5-l-Flaschen mit abgeschnittenem Hals, schmales hohes Glas, flache Schale, Wasser mit etwas Tinte, Tablett"
+     }
+    ],
+    "kommentar": "Der Versuch bringt die verbreitete Täuschung „höher ist mehr“ ans Licht [[pkepkums 1]]. Das Zurückschütten liefert den Beleg, den die Kinder selbst sehen und aussprechen können, und begründet, weshalb heute gemessen wird."
+   },
+   {
+    "phase": "Hinführung",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Stellt den 1000er-Würfel aus dem Dienes-Material auf den Tisch, lässt die Kantenlänge messen und erklärt: „Genau 1 Liter passt in einen Würfel mit 10 cm Kantenlänge.“ Zeigt den 1er-Würfel: „Ein Tausendstel davon ist 1 Milliliter.“\nSchreibt an: 1 l = 1000 ml.\nZeigt den Messbecher und macht das Ablesen vor: Becher auf den Tisch, Augen auf Höhe des Wassers.\nFragt: „Passt in den Trinkbecher mehr oder weniger als in den Würfel?“",
+    "kinder": "Messen eine Kante des Würfels nach und nennen 10 cm.\nVergleichen: „Tausend kleine Würfel ergeben den großen.“\nLesen einen Stand am Messbecher ab, gehen dafür in die Hocke und vergleichen ihre Werte.\nSchätzen den Trinkbecher ein und begründen: „Er ist viel kleiner als der Würfel, also weniger als 1 l.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1000er-Würfel und 1er-Würfel (Dienes), Lineal, 1-l-Messbecher, Trinkbecher"
+     }
+    ],
+    "kommentar": "Würfel mit festen Kanten eignen sich als gedankliche Stützpunkte besser als Messbecher, deren Skala oft nicht gleichmäßig ist [[pkepkgv]]. Das Ablesen wird einmal vorgemacht, damit die Messwerte der Gruppen später vergleichbar sind."
+   },
+   {
+    "phase": "Erarbeitung",
+    "min": 28,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1,
+     2,
+     3
+    ],
+    "lehrer": "Verteilt in jeder Gruppe die Rollen: Schätzen und Aufschreiben, Gießen, Ablesen, Wischen und Material. Nach jedem Gefäß wird gewechselt.\nErinnert: „Erst schätzen und aufschreiben, dann erst gießen.“\nGeht herum und fragt: „Was passiert, wenn der Messbecher voll ist und die Flasche noch nicht?“ „Wie rechnest du 1 Liter und 500 ml zusammen?“\nGibt schnellen Gruppen den Eimer und die Stoppuhr.",
+    "kinder": "Schätzen nacheinander Trinkbecher, kleine Flasche und große Flasche und tragen den Wert in das Protokoll ein.\nFüllen das Gefäß randvoll, gießen in den Messbecher um und lesen auf Augenhöhe ab. Bei der großen Flasche füllen sie den Messbecher zweimal und zählen zusammen.\nBearbeiten danach die Sternaufgaben, so viele sie schaffen.\nSchnelle Gruppen messen mit dem 1-l-Messbecher den Eimer aus und stoppen, wie lange der Wasserhahn zum Füllen braucht.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe: Messbecher (1 l), Trinkbecher, kleine und große Flasche, Trichter, Wasserwanne, Lappen, Schürzen; für zwei Gruppen ein Eimer und eine Stoppuhr"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Wiederholtes Umfüllen in den Messbecher macht das Prinzip des Messens sichtbar: Eine Einheit wird mehrmals genutzt [[pkepkmk]]. Alle messen die gleichen Gefäße, so lassen sich die Ergebnisse vergleichen. Kleine Abweichungen sind beim Messen normal und werden in der Sicherung besprochen.",
+    "auftrag": [
+     "25 Minuten",
+     "Schätzt zuerst, messt dann mit dem Messbecher und schreibt beide Werte auf.",
+     "In der Gruppe mit vier Aufgaben, nach jedem Gefäß wird gewechselt.",
+     "1000er-Würfel zum Vergleichen, Merksatz an der Tafel, Sternaufgaben nach Wahl",
+     "Fertig, wenn für Trinkbecher, kleine und große Flasche beide Werte stehen.",
+     "Vergleicht eure Messwerte mit der Nachbargruppe.",
+     "Messprotokoll „Wie viel passt hinein?“"
+    ]
+   },
+   {
+    "phase": "Bewegungspause",
+    "min": 4,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [],
+    "lehrer": "Ruft Angaben: „1 Liter oder mehr: groß machen. Weniger als 1 Liter: klein machen.“ Nennt zum Beispiel 200 ml, 2 l, 999 ml, 1000 ml.",
+    "kinder": "Strecken sich oder hocken sich hin und korrigieren sich gegenseitig bei 999 ml und 1000 ml.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "freier Platz neben den Tischen"
+     }
+    ],
+    "kommentar": "Nach dem Arbeiten mit Wasser ordnen sich die Kinder neu. Die Zahlen nahe an 1000 ml zeigen nebenbei, ob die Grenze zum Liter verstanden ist."
+   },
+   {
+    "phase": "Präsentationsphase und Ergebnissicherung",
+    "min": 16,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     1,
+     2,
+     3
+    ],
+    "lehrer": "Lässt die Gruppen ihre Werte nennen und notiert sie nebeneinander. Fragt: „Warum haben nicht alle genau dieselbe Zahl?“\nTrägt mit den Kindern je Gefäß einen gemeinsamen Richtwert auf das Stützpunkt-Plakat ein.\nLässt die Badewanne schätzen und nennt dann die Angabe: etwa 150 Liter.\nFragt: „Wie schreibst du 1500 ml in Liter und Milliliter? Und als Bruch?“",
+    "kinder": "Nennen ihre Messwerte und erklären Unterschiede: „Die Flasche war nicht ganz voll“ oder „Wir haben schräg abgelesen“.\nTragen die Richtwerte auf das Plakat ein.\nSchätzen die Badewanne und vergleichen mit der genannten Zahl.\nSchreiben 1500 ml als 1 l 500 ml oder 1 ½ l.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b3"
+     },
+     {
+      "typ": "thema",
+      "ref": "mathe/hohlmasse?abschnitt=ideen",
+      "name": "Ideen zum Plakat und zu Wasser-Experimenten (Thema Hohlmaße)"
+     }
+    ],
+    "kommentar": "Das Plakat bleibt im Raum hängen und gibt den Kindern Richtwerte zum Schätzen [[pkdkdsup2 1]]. Die Badewanne lässt sich nicht ausmessen, deshalb wird sie erst geschätzt und dann genannt [[pkdkdsvol pkdkdsvol:1]]."
+   },
+   {
+    "phase": "Übung",
+    "min": 12,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Stellt die drei Sternstufen vor und lässt wählen: „Ein Stern: Liter und halbe Liter. Zwei Sterne: gemischte Angaben. Drei Sterne: Komma und eine Behauptung prüfen.“\nGeht herum und lässt bei Unsicherheit auf das Plakat zeigen.",
+    "kinder": "Lesen Messbecher ab, wandeln um und vergleichen.\nVergleichen ihre Ergebnisse mit dem Nachbarkind und klären Unterschiede am Plakat oder am Messbecher.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "Stützpunkt-Plakat an der Tafel"
+     }
+    ],
+    "kommentar": "Die Übung löst die Zahlen vom Gefäß und sichert die Beziehung zwischen Liter und Milliliter. Die Stufen erlauben, sofort beim passenden Anspruch zu beginnen.",
+    "auftrag": [
+     "10 Minuten",
+     "Lies die Messbecher ab und wandle um. Wähle deine Sternstufe.",
+     "Erst allein, dann mit dem Nachbarkind",
+     "Plakat mit den Stützpunkten, Messbecher am Lehrertisch",
+     "Fertig, wenn die Messbecher und eine Sternstufe gelöst sind.",
+     "Vergleiche mit dem Nachbarkind.",
+     "Blatt „Liter und Milliliter üben“"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Zeigt eine neue, noch nicht gemessene Flasche oder Kanne und fragt: „Mehr oder weniger als 1 Liter? Woran denkst du beim Schätzen?“\nGreift den Versuch vom Anfang auf: „Was sagst du jetzt zu jemandem, der meint, im hohen Glas sei mehr?“\nMisst zum Schluss die neue Flasche nach.\nDaumenprobe: „Ich kann jetzt besser schätzen, wie viel in ein Gefäß passt.“",
+    "kinder": "Schätzen und nennen ihren Stützpunkt: „Die kleine Flasche hat 500 ml, die Kanne ist etwa doppelt so groß.“\nErklären: „Die Höhe allein zählt nicht, das Gefäß kann schmal sein. Man muss messen oder umschütten.“\nVergleichen ihre Schätzung mit dem Messwert und zeigen ihren Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "eine neue Kanne oder Flasche mit unbekanntem Inhalt, Messbecher"
+     }
+    ],
+    "kommentar": "Die neue Kanne zeigt, ob die Stützpunkte beim Schätzen wirklich genutzt werden. Die Rückkehr zum Anfang macht den Lernzuwachs hörbar."
+   }
+  ],
+  "material": "Einstieg: zwei gleiche 0,5-l-Flaschen mit abgeschnittenem Hals, ein schmales hohes Glas, eine flache Schale, Wasser, etwas Tinte, Tablett\nHinführung: 1000er-Würfel und 1er-Würfel (Dienes), Lineal, ein Messbecher und ein Trinkbecher zum Vormachen\nJe Gruppe: Messprotokoll, Messbecher (1 l), Trinkbecher, kleine Flasche (0,5 l), große Flasche (1,5 l), Trichter, Wanne, Lappen, Schürzen\nFür zwei Gruppen: Eimer und Stoppuhr\nJedes Kind: Blatt „Liter und Milliliter üben“\nFür alle: Stützpunkt-Plakat (Blatt 3, möglichst auf A3 vergrößert), neue Kanne für die Reflexion",
+  "notizen": "Didaktischer Schwerpunkt\n– Die Kinder messen selbst und merken sich Stützpunkte: Trinkbecher, kleine Flasche, große Flasche, Eimer. Das Umrechnen knüpft daran an.\n– Die Kommaschreibweise bei Größen ist nur eine Sternaufgabe, sie bekommt eine eigene Stunde.\n\nDifferenzierung\n– Basis: feste Rolle in der Gruppe, Trinkbecher und kleine Flasche, Vergleich mit dem Literwürfel, ein Stern in der Übung.\n– Erweitert: Eimer mit Zeitmessung, Sternaufgaben zum Messbecher, der nach oben weiter wird, Kommaschreibweise und eine Behauptung prüfen.\n– Sprache: Die Sätze „fasst mehr als“, „fasst weniger als“ und „genauso viel wie“ hängen an der Tafel.\n\nSicherheit\n– Die Kinder arbeiten nur mit Kunststoffgefäßen (das Glas im Einstieg bleibt bei der Lehrkraft), die Schnittkanten der Flaschen werden vorher abgeklebt, verschüttetes Wasser sofort aufwischen, damit niemand ausrutscht.\n– Das Wasser aus den Versuchen nicht trinken.\n\nWenn die Zeit knapp wird\n– Der Eimer entfällt oder wird von der Lehrkraft vorgemessen.\n– Die Übung beschränkt sich auf die Messbecher und eine Sternstufe.",
+  "sachanalyse": "Liter und Milliliter\n– Hohlmaße beschreiben, wie viel in ein Gefäß hineinpasst, die Einheiten sind Liter (l) und Milliliter (ml), 1 l = 1 000 ml [[ptbsi]]\n– Außerdem gilt 1 l = 1 dm³ [[ptbsi]]\n– 1 Liter passt genau in einen Würfel mit 10 cm Kantenlänge [[pkepkmk]]\n– Der 1000er-Würfel aus dem Dienes-Material fasst einen Liter, ein 1er-Würfel entspricht 1 ml [[pkepkgv]]\nMessen und Stützpunkte\n– Beim Messen wird eine Einheit wiederholt genutzt und bei Bedarf zur nächstkleineren gewechselt [[pkepkmk]]\n– Messungen sind ungenau, beim Ablesen am Messbecher wird praktisch auf Milliliter gerundet [[pkepkmk]]\n– Viele Messbecher sind trichterförmig, deshalb ist ihre Skala nicht proportional [[pkepkgv]]\n– Gegenstände zum gedanklichen Vergleichen eignen sich deshalb als Stützpunkte [[pkepkgv]]\n– Vor dem Plakat messen die Kinder in Experimenten, etwa wie viele Becher in einen Messbecher passen [[pkdkdsexp pkdkdsexp:1]]\n– Die Badewanne wird geschätzt, die Lehrkraft nennt dann die Angabe von 150 Litern [[pkdkdsvol pkdkdsvol:1]]\nVergleichen und Vorstellungen\n– Beim Umfüllen bleibt die Menge gleich, auch wenn das Gefäß anders aussieht, das Rückgängigmachen ist eine wichtige Argumentationshilfe [[pkepkums 1]]\n– Höhere Gefäße werden leicht automatisch für größer gehalten [[pkepkums 1]]\n– Halb hoch heißt bei einem nach oben weiter werdenden Messbecher nicht halb voll [[pkepkgv]]\nBrüche und Schreibweisen\n– 500 ml = ½ l = 0,5 l, 250 ml = ¼ l und 750 ml = ¾ l [[pkddomhohl pkddomhohl:1]]",
+  "lernvoraussetzungen": "Die Kinder rechnen sicher mit Zahlen bis 10 000, verdoppeln und addieren Hunderter und kennen Halbe und Viertel aus dem Alltag. Längen und Gewichte haben sie schon gemessen. Liter und Milliliter als Einheiten sind neu oder nur vom Einkaufen bekannt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Zahlen bis 10 000 lesen, ordnen und Hunderter addieren",
+     "kb": "sach",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "Halbe und Viertel als Teile eines Ganzen benennen",
+     "kb": "sach",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "eine Skala ablesen, bei der nicht jeder Strich beschriftet ist",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "in der Gruppe Aufgaben verteilen und abwechseln",
+     "kb": "selbst",
+     "tz": [
+      1
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Höhere Gefäße fassen mehr als breite.",
+     "b": [
+      "pkepkums",
+      "1"
+     ]
+    },
+    {
+     "t": "Halb hoch gefüllt bedeutet auch halb voll, selbst wenn der Becher nach oben weiter wird.",
+     "b": [
+      "pkepkgv",
+      ""
+     ]
+    },
+    {
+     "t": "Manche Kinder lesen den Messbecher schräg von oben ab."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Gestufte Aufgaben mit ein, zwei und drei Sternen anbieten",
+     "art": "diff"
+    },
+    {
+     "t": "Trinkbecher und kleine Flasche als Pflicht, Eimer als Zusatz für schnelle Gruppen",
+     "art": "diff"
+    },
+    {
+     "t": "Sätze mit „fasst mehr als“ und „genauso viel wie“ sichtbar machen",
+     "art": "sprache"
+    },
+    {
+     "t": "Wannen, Lappen und Trichter pro Gruppe vorbereiten und die Messbecher vorher prüfen",
+     "art": "material"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann mit dem Messbecher sachgerecht den Inhalt von Trinkbecher und Flaschen in Millilitern messen.",
+   "Der Schüler kann vor jedem Messen begründet den Inhalt eines Gefäßes im Vergleich mit dem Literwürfel schätzen.",
+   "Der Schüler kann mit Hilfe der Messergebnisse richtig Angaben in Liter und Milliliter ineinander umwandeln.",
+   "Der Schüler kann anhand des Umschüttversuchs mit eigenen Worten begründen, warum ein hohes Gefäß nicht mehr Wasser fassen muss als ein breites."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Messprotokoll: Wie viel passt hinein?",
+   "s": {
+    "titel": "Wie viel passt hinein?",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "titel": "So messen wir",
+     "text": "Erst schätzen und aufschreiben. Dann das Gefäß füllen und in den Messbecher gießen. Auf Augenhöhe ablesen.\n**1 Liter (l) = 1000 Milliliter (ml)**",
+     "stil": "tipp",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "zellen": [
+      [
+       "Gefäß",
+       "Ich schätze (ml)",
+       "Wir messen (ml)"
+      ],
+      [
+       "Trinkbecher",
+       "",
+       ""
+      ],
+      [
+       "kleine Flasche",
+       "",
+       ""
+      ],
+      [
+       "große Flasche",
+       "",
+       ""
+      ],
+      [
+       "Eimer (Zusatz)",
+       "",
+       ""
+      ]
+     ],
+     "zl": 5,
+     "sp": 3,
+     "kopf": true,
+     "zh": 9,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "anw": "Trage deine Schätzung und deine Messung ein.",
+     "kopfSp": true
+    },
+    {
+     "anw": "Wie viele Trinkbecher füllen zusammen ungefähr einen Liter? Schreibe auf, wie du es herausfindest.",
+     "loesung": "Zum Beispiel: Mein Becher fasst 200 ml. 5 Becher sind 1000 ml, also 1 l.",
+     "niveau": 1,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Wie viele kleine Flaschen passen in die große Flasche? Rechne mit euren Messwerten.",
+     "loesung": "Zum Beispiel: 500 ml + 500 ml + 500 ml = 1500 ml. 3 kleine Flaschen passen hinein.",
+     "niveau": 2,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Ein Messbecher wird nach oben immer weiter. Ist er bei halber Höhe auch halb voll? Begründe.",
+     "loesung": "Nein. Unten ist er schmaler, dort passt weniger hinein. Bis zur halben Höhe ist weniger als die Hälfte drin.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Liter und Milliliter üben",
+   "s": {
+    "titel": "Liter und Milliliter üben",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "anw": "Wie viel Wasser ist im Messbecher? Schreibe die Zahl auf.",
+     "geraet": "becher",
+     "modus": "ablesen",
+     "n": 4,
+     "items": [
+      150,
+      250,
+      350,
+      450
+     ],
+     "typ": "ablesen"
+    },
+    {
+     "anw": "Wandle um.",
+     "art": "einfach",
+     "bereiche": [
+      "hohl"
+     ],
+     "gross": false,
+     "n": 12,
+     "sp": 2,
+     "frage": false,
+     "fz": 2,
+     "typ": "groessen",
+     "niveau": 1,
+     "items": [
+      {
+       "t": "1 l = {} ml",
+       "l": [
+        "1000"
+       ]
+      },
+      {
+       "t": "2 l = {} ml",
+       "l": [
+        "2000"
+       ]
+      },
+      {
+       "t": "½ l = {} ml",
+       "l": [
+        "500"
+       ]
+      },
+      {
+       "t": "4000 ml = {} l",
+       "l": [
+        "4"
+       ]
+      }
+     ]
+    },
+    {
+     "anw": "Wandle um oder setze <, > oder = ein.",
+     "art": "einfach",
+     "bereiche": [
+      "hohl"
+     ],
+     "gross": false,
+     "n": 12,
+     "sp": 2,
+     "frage": false,
+     "fz": 2,
+     "typ": "groessen",
+     "niveau": 2,
+     "items": [
+      {
+       "t": "1 l 250 ml = {} ml",
+       "l": [
+        "1250"
+       ]
+      },
+      {
+       "t": "3500 ml = {} l {} ml",
+       "l": [
+        "3",
+        "500"
+       ]
+      },
+      {
+       "t": "¾ l = {} ml",
+       "l": [
+        "750"
+       ]
+      },
+      {
+       "t": "1 l {o} 999 ml",
+       "l": [
+        ">"
+       ]
+      }
+     ]
+    },
+    {
+     "anw": "Wandle um.",
+     "art": "einfach",
+     "bereiche": [
+      "hohl"
+     ],
+     "gross": false,
+     "n": 12,
+     "sp": 2,
+     "frage": false,
+     "fz": 2,
+     "typ": "groessen",
+     "niveau": 3,
+     "items": [
+      {
+       "t": "1,5 l = {} ml",
+       "l": [
+        "1500"
+       ]
+      },
+      {
+       "t": "250 ml = {} l",
+       "l": [
+        "0,25"
+       ]
+      }
+     ]
+    },
+    {
+     "anw": "Kann das stimmen? „In unsere Badewanne passen 150 ml Wasser.“ Begründe mit einem Stützpunkt.",
+     "loesung": "Nein. 150 ml sind weniger als ein Trinkbecher. In eine Badewanne passen etwa 150 Liter.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "name": "Plakat: Unsere Stützpunkte",
+   "s": {
+    "titel": "Unsere Stützpunkte: Liter und Milliliter",
+    "groesse": 15,
+    "kopf": {
+     "name": false,
+     "datum": false,
+     "klasse": false,
+     "nr": false
+    },
+    "seitenzahl": false
+   },
+   "bs": [
+    {
+     "titel": "Merke",
+     "text": "**1 Liter (l) = 1000 Milliliter (ml)**",
+     "stil": "merk",
+     "align": "mitte",
+     "typ": "kasten"
+    },
+    {
+     "zellen": [
+      [
+       "Gefäß",
+       "So viel passt hinein"
+      ],
+      [
+       "1er-Würfel",
+       "1 ml"
+      ],
+      [
+       "Trinkbecher",
+       "[etwa 200 ml]"
+      ],
+      [
+       "kleine Flasche",
+       "[500 ml]"
+      ],
+      [
+       "1000er-Würfel",
+       "1 l = 1000 ml"
+      ],
+      [
+       "große Flasche",
+       "[1500 ml = 1 l 500 ml]"
+      ],
+      [
+       "Eimer",
+       ""
+      ],
+      [
+       "Badewanne",
+       "[etwa 150 l]"
+      ],
+      [
+       "Wasserhahn in 1 Minute",
+       ""
+      ]
+     ],
+     "zl": 9,
+     "sp": 2,
+     "kopf": true,
+     "zh": 18,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "blau",
+     "typ": "tabelle",
+     "kopfSp": true
+    }
+   ]
+  }
+ ]
+}

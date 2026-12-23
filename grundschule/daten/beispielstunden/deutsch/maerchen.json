@@ -1,0 +1,540 @@
+{
+ "thema": "deutsch/maerchen",
+ "titel": "Es war einmal: Woran erkennen wir ein Märchen?",
+ "kurz": "Die Kinder hören Rumpelstilzchen frei erzählt, erzählen es in der Kette nach und suchen an der Geschichte die Zeichen, an denen man Märchen erkennt.",
+ "klasse": "2",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Typische Merkmale von Märchen beschreiben und Texte als Märchen zuordnen",
+  "grobMeta": {
+   "th": [
+    "sach"
+   ],
+   "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+   "quelle": {
+    "id": "th26-d-textwissen",
+    "t": "typische Merkmale unterschiedlicher Textsorten beschreiben und exemplarische Texte zuordnen"
+   }
+  },
+  "grobziel2": "Märchen an ihren Merkmalen erkennen und die Handlung nachvollziehen",
+  "grobMeta2": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Lesen",
+   "quelle": {
+    "id": "th10-d-6",
+    "t": "Märchen, Gedichte und Sachtexte an ihren Merkmalen erkennen"
+   }
+  },
+  "kinderziel": "Heute finden wir heraus, woran man ein Märchen erkennt, und erzählen eines nach.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit den acht Sätzen auf dem Blatt „Rumpelstilzchen“",
+     "mass": "in der richtigen Reihenfolge",
+     "inhalt": "die Handlung des Märchens",
+     "op": "ordnen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "kb": "Lesen",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Partnerkind, nach dem gemeinsamen Vorlesen der Sätze und mit der gemeinsam gesetzten Nummer 1",
+     "erw": "ohne Hilfe und mit anschließender Probe, ob die drei Aufgaben an der richtigen Stelle stehen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit den Bildkarten in der Erzählkette",
+     "mass": "mit eigenen Worten und hörbar",
+     "inhalt": "das Märchen Rumpelstilzchen",
+     "op": "nacherzählen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "mit einer Bildkarte, einem Satzanfang („Es war einmal …“, „Da kam …“, „Am Ende …“) und Hilfe durch das Partnerkind",
+     "erw": "mit der wörtlichen Rede des Männleins in verstellter Stimme und dem dreimaligen Raten des Namens"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Märchen Rumpelstilzchen",
+     "mass": "mit je einem passenden Beispiel",
+     "inhalt": "typische Märchenzeichen",
+     "op": "benennen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Wortspeicher auf dem Blatt und mündlich genannten Beispielen",
+     "erw": "mit eigenen Stichwörtern zu jeder Frage und einem weiteren Zeichen aus einem bekannten Märchen"
+    },
+    "quelle": {
+     "id": "th26-d-textwissen",
+     "t": "typische Merkmale unterschiedlicher Textsorten beschreiben und exemplarische Texte zuordnen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an drei kurzen Textanfängen",
+     "mass": "nachvollziehbar",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "ob es sich um ein Märchen handelt"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+    "diff": {
+     "an": true,
+     "basis": "durch Ankreuzen, ob der Text ein Märchen ist, und mündliches Zeigen eines Märchenzeichens",
+     "erw": "schriftlich mit zwei Märchenzeichen und einem eigenen Märchenanfang"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Aktivierungs- und Hinführungsphase",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Öffnet einen Koffer und holt nacheinander eine Spindel, etwas Stroh, eine goldene Kette und einen Apfel heraus. Wartet.\nFragt: „Wo habt ihr so etwas schon einmal gehört? Aus welchen Geschichten könnten diese Dinge sein?“\nNennt das Ziel: „Heute finden wir heraus, woran man ein Märchen erkennt, und erzählen selbst eins nach.“",
+    "kinder": "Betrachten die Gegenstände und vermuten: „Die Spindel ist von Dornröschen.“ „Der Apfel ist von Schneewittchen.“\nNennen Märchen, die sie kennen, auch aus Filmen oder aus anderen Sprachen.\nWiederholen das Ziel mit eigenen Worten.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Märchenkoffer mit Spindel (oder Garnspule), Stroh, goldener Kette, Apfel"
+     }
+    ],
+    "kommentar": "Gegenstände zum Anfassen rufen Märchen ins Gedächtnis, ohne dass ein Kind lesen muss. Die genannten Titel zeigen, wer Märchen nur aus Filmen kennt.",
+    "kommentarAp": "Die Spannung des geschlossenen Koffers zieht alle an. Märchen aus anderen Sprachen werden ausdrücklich willkommen geheißen."
+   },
+   {
+    "phase": "Verstehensphase",
+    "min": 14,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Erzählen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Erzählt Rumpelstilzchen frei mit Blickkontakt, Pausen und verstellter Stimme, ohne Buch. Legt bei jedem Abschnitt eine Bildkarte (Mühle, Stroh, Männlein, Wiege, Feuer) in die Mitte.\nLässt beim dritten Raten die Kinder den Namen mitrufen.\nFragt danach: „Was war für die Müllerstochter schwer? Wie hat sie es geschafft?“",
+    "kinder": "Hören zu, rufen den Namen „Rumpelstilzchen“ mit und zeigen Gefühle mit dem Gesicht.\nAntworten: „Sie sollte Stroh zu Gold spinnen.“ „Der Bote hat den Namen gehört.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Bildkarten zu den Abschnitten der Geschichte, selbst gezeichnet oder gedruckt"
+     }
+    ],
+    "kommentar": "Beim freien Erzählen kann die Lehrkraft auf die Gesichter reagieren. Formeln, Wiederholung und Dreischritt machen die Handlung auch ohne Lesen gut behaltbar [[abraham08 22]].",
+    "kommentarAp": "Alle erleben dieselbe Geschichte gemeinsam, unabhängig von der Lesefähigkeit. Das Mitrufen beteiligt auch stille Kinder."
+   },
+   {
+    "phase": "Erarbeitungsphase: Nacherzählen",
+    "min": 22,
+    "soz": [
+     "pa",
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Erzählkreis",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Teilt das Blatt aus, liest die Sätze einmal vor und setzt mit der Basisgruppe die Nummer 1.\nLegt die Bildkarten an der Tafel in zufälliger Reihenfolge aus.\nGeht herum und fragt: „Was musste vorher passieren?“\nStellt nach dem Ordnen die Erzählkette vor: Jedes Kind erzählt einen Teil, das Blatt wird umgedreht.",
+    "kinder": "Lesen die Sätze, nummerieren zu zweit und vergleichen mit der Nachbargruppe.\nErzählen in der Vierergruppe reihum, beginnen mit „Es war einmal …“ und helfen einander.\nBewerten danach: „Du hast das Männlein gut gesprochen.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Zuerst wird die Reihenfolge gesichert, dann wird sie mündlich gefüllt. So entsteht die Erzählung aus der eigenen Vorstellung und nicht aus Auswendiglernen.",
+    "kommentarAp": "In der Kleingruppe erzählt jedes Kind nur einen Teil und muss nicht vor der Klasse stehen. Die Rückmeldung untereinander stärkt das Zutrauen.",
+    "auftrag": [
+     "15 Minuten",
+     "Nummeriert die Sätze und erzählt das Märchen in der Kette.",
+     "Erst zu zweit, dann zu viert",
+     "Bildkarten und Satzanfänge an der Tafel",
+     "Fertig, wenn alle acht Sätze eine Nummer haben und jedes Kind einen Teil erzählt hat.",
+     "Vergleicht eure Nummern mit der Nachbargruppe.",
+     "Blatt „Rumpelstilzchen: Was passiert wann?“"
+    ]
+   },
+   {
+    "phase": "Bewegungspause",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [],
+    "lehrer": "Ruft Figuren auf: „Spinne am Spinnrad!“ „Schleich wie der Bote!“ „Tanze wie das Männlein um das Feuer!“",
+    "kinder": "Spielen die Bewegungen stumm und frieren auf ein Klatschen ein.",
+    "medien": [],
+    "kommentar": "Die Pause bleibt im Märchen und lässt die Figuren am eigenen Körper nachempfinden.",
+    "kommentarAp": "Nach langem Sitzen dürfen alle kurz in Bewegung kommen und finden danach leichter zur Ruhe."
+   },
+   {
+    "phase": "Erarbeitungsphase: Märchenzeichen",
+    "min": 15,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Think-Pair-Share",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Fragt: „Woran merkt ihr, dass das ein Märchen war und keine Geschichte aus der Schule?“\nLässt die Paare mit dem Blatt arbeiten.\nSammelt die Funde und entwickelt das Plakat „Daran erkenne ich ein Märchen“: Es war einmal, kein genauer Ort und keine genaue Zeit, Zahl 3, Zauber und Wunder, schwere Aufgaben, fester Schluss.",
+    "kinder": "Überlegen erst allein, dann zu zweit und schreiben Stichwörter auf das Blatt.\nStellen Funde vor: „Die Zahl 3: Sie muss dreimal spinnen.“ „Ein Zauber: Stroh wird zu Gold.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "Plakat „Daran erkenne ich ein Märchen“ mit dicken Stiften"
+     }
+    ],
+    "kommentar": "Die Merkmale werden an der gerade gehörten Geschichte belegt und nicht als Liste vorgegeben. Das Plakat bleibt für die nächsten Stunden hängen.",
+    "kommentarAp": "Erst allein, dann zu zweit: Jedes Kind hat etwas zu sagen. Die eigenen Funde stehen auf dem Plakat und werden wertgeschätzt.",
+    "auftrag": [
+     "13 Minuten",
+     "Sucht in der Geschichte Stellen zu den Märchenzeichen und schreibt Stichwörter auf.",
+     "Zu zweit",
+     "Märchenkoffer, Wortspeicher auf dem Blatt",
+     "Fertig, wenn zu jeder Frage etwas steht.",
+     "Zeigt euch gegenseitig die Stelle im Text oder erzählt sie nach.",
+     "Blatt „Märchenzeichen finden“"
+    ]
+   },
+   {
+    "phase": "Anschlussphase: Märchen oder nicht?",
+    "min": 14,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Liest die drei Anfänge auf dem Blatt für die Basisgruppe vor.\nFragt: „Welches Märchenzeichen vom Plakat findest du?“\nLegt für schnelle Kinder die Sternaufgabe mit eigenem Märchenanfang vor.",
+    "kinder": "Kreuzen an, begründen mit einem Zeichen und vergleichen mit dem Nachbarkind.\nSchnelle schreiben einen eigenen Anfang: „Vor langer Zeit lebte eine Fischerin, die hatte drei Wünsche frei.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b3"
+     }
+    ],
+    "kommentar": "Die Kinder wenden die Zeichen auf neue Texte an. Der Text über den echten Wolf und die Alltagsgeschichte prüfen, ob nur das Wort „Wolf“ oder wirklich die Zeichen zählen.",
+    "kommentarAp": "Die Sterne geben jedem Kind eine passende Herausforderung. Das Vorlesen in der kleinen Gruppe nimmt die Lesehürde.",
+    "auftrag": [
+     "9 Minuten",
+     "Lies die Anfänge und entscheide: Märchen oder nicht?",
+     "Allein, dann flüsternd mit dem Nachbarkind",
+     "Plakat „Daran erkenne ich ein Märchen“",
+     "Fertig, wenn alle drei Anfänge angekreuzt sind und ein Grund genannt ist.",
+     "Vergleiche mit dem Nachbarkind.",
+     "Blatt „Märchen oder nicht?“"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Zeigt wieder den Koffer: „Welches Ding gehört zu welchem Märchenzeichen?“\nFragt: „Was war heute für dich leicht, was schwer?“\nLässt einschätzen: „Ich kann ein Märchen erkennen und sagen, warum.“\nGibt einen Ausblick: Morgen erzählen wir das Märchen weiter.",
+    "kinder": "Nennen Zeichen und Beispiele.\nSchätzen sich mit dem Daumen ein und begründen kurz.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Märchenkoffer und Plakat"
+     }
+    ],
+    "kommentar": "Die Rückkehr zum Koffer verbindet den Anfang mit dem neuen Wissen. Die Daumenprobe zeigt, wer beim Erkennen noch Hilfe braucht.",
+    "kommentarAp": "Jedes Kind kommt zu Wort, wenn es mag, und darf ehrlich zeigen, was noch schwer ist."
+   }
+  ],
+  "material": "Märchenkoffer: Spindel oder Garnspule, Stroh, goldene Kette, Apfel\nBildkarten zu Rumpelstilzchen (Mühle, Stroh und Gold, Männlein, Königin mit Wiege, Feuer im Wald), an der Tafel\nPlakat „Daran erkenne ich ein Märchen“, dicke Stifte\nFür jedes Kind: Blatt „Rumpelstilzchen: Was passiert wann?“, Blatt „Märchenzeichen finden“, Blatt „Märchen oder nicht?“\nTimer",
+  "notizen": "Didaktischer Schwerpunkt\n– Die Kinder nehmen mit: Ein Märchen erkenne ich an wiederkehrenden Zeichen, die ich in der Geschichte zeigen kann.\n– Erzählt wird frei und ohne Buch, denn die Handlung soll in den Köpfen der Kinder entstehen. Das Original hinter der Nacherzählung stammt aus der Sammlung der Brüder Grimm. Dort fehlt die Schlussformel: Das Männlein reißt sich vor Wut selbst entzwei. Die Formel ist in dieser Nacherzählung ergänzt.\n\nDifferenzierung\n– Basis: Sätze vorlesen lassen, Nummer 1 gemeinsam setzen, Erzählen mit Bildkarte und Satzanfang, Abschreiben aus dem Wortspeicher, Anfänge vorgelesen.\n– Erweitert: Ordnen ohne Hilfe, wörtliche Rede des Männleins, eigene Stichwörter, zwei Begründungen und eigener Märchenanfang.\n– Sprache: Müllerstochter, Spindel, spinnen, Wiege mit Bild und Geste klären. Kinder mit anderer Familiensprache dürfen ein Märchen in ihrer Sprache nennen.\n\nWenn die Zeit knapp wird\n– Die Erzählkette wird im Kreis statt in Gruppen geführt, die Sternaufgabe mit dem eigenen Anfang folgt in der nächsten Stunde.",
+  "sachanalyse": "Was ein Märchen ist\n– Märchen sind ausgedachte Erzählungen mit Zauberdingen und Wundern [[khm 62]]\n– Volksmärchen entstanden im Volk und wurden mündlich weitergegeben [[khm 62]]\n– Die Brüder Grimm sammelten Volksmärchen in Deutschland und schrieben sie auf [[khm 23]]\n– Viele Märchen sind zwischen den Kulturen gewandert [[richter05 122–123]]\nTypische Merkmale\n– Ort und Zeit bleiben unbestimmt [[kjmmae]]\n– Zahlen wie 3 und 7 kommen vor [[lhmae]]\n– Es gibt eine feste Schlussformel und schwierige Aufgaben, meistens drei [[khm 23]]\n– Formelhaftigkeit, Wiederholung und Dreischritt machen Märchen auch ohne Schrift gut verarbeitbar [[abraham08 22]]\nMärchen im Unterricht\n– Märchen erzählen von Wünschen und Ängsten und vom Vertrauen in die eigene Kraft [[richter05 115–116]]\n– Kinder können Symbole noch kaum erklären, verstehen aber intuitiv den Wald als Ort von Gefahr und Bewährung [[spin06ll 11–12]]\n– Erzählen und Vorlesen bahnen Genrewissen, Fiktionsbewusstsein und Perspektivübernahme an, unabhängig von der Lesefähigkeit [[richter05 116]]\n– Immer mehr Kinder begegnen Märchen zuerst im Film, der Unterricht sollte deshalb das literarische Märchen in den Mittelpunkt stellen [[richter05 113]]",
+  "lernvoraussetzungen": "Die Kinder können einer erzählten Geschichte eine Weile zuhören, kurze Sätze lesen und zu zweit arbeiten. Viele kennen Märchen aus Büchern, Filmen oder Erzählungen in ihrer Familie, die Zeichen eines Märchens benennen sie oft noch nicht.",
+  "lv": {
+   "vw": [
+    {
+     "t": "kurze Sätze sinnverstehend lesen",
+     "kb": "sach",
+     "tz": [
+      1,
+      4
+     ]
+    },
+    {
+     "t": "eine gehörte Geschichte in wenigen Sätzen wiedergeben",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "in der Gruppe nacheinander sprechen und zuhören",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "Stichwörter abschreiben oder selbst notieren",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Jede Geschichte mit einem Wolf oder einem König ist ein Märchen."
+    },
+    {
+     "t": "Beim Nacherzählen wird die Dreierstruktur vergessen."
+    },
+    {
+     "t": "Märchen werden mit Fabeln und Sagen verwechselt."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Sätze für die Basisgruppe vorlesen und Nummer 1 gemeinsam setzen",
+     "art": "diff"
+    },
+    {
+     "t": "Sternaufgabe mit eigenem Märchenanfang für schnelle Kinder bereitlegen",
+     "art": "diff"
+    },
+    {
+     "t": "Schwere Wörter mit Bild und Geste klären",
+     "art": "sprache"
+    },
+    {
+     "t": "Bildkarten groß und gut sichtbar vorbereiten",
+     "art": "material"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können mit den acht Sätzen auf dem Blatt „Rumpelstilzchen“ in der richtigen Reihenfolge die Handlung des Märchens ordnen.",
+   "Die Schülerinnen und Schüler können mit den Bildkarten in der Erzählkette mit eigenen Worten und hörbar das Märchen Rumpelstilzchen nacherzählen.",
+   "Die Schülerinnen und Schüler können am Märchen Rumpelstilzchen mit je einem passenden Beispiel typische Märchenzeichen benennen.",
+   "Die Schülerinnen und Schüler können an drei kurzen Textanfängen nachvollziehbar begründen, ob es sich um ein Märchen handelt."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Rumpelstilzchen: Was passiert wann?",
+   "s": {
+    "titel": "Rumpelstilzchen",
+    "groesse": 15,
+    "lin": "3"
+   },
+   "bs": [
+    {
+     "anw": "Lies die Sätze. In welcher Reihenfolge passiert es? Nummeriere von 1 bis 8.",
+     "geschichte": "eigen",
+     "text": "Es war einmal ein Müller, der prahlte vor dem König, seine Tochter könne Stroh zu Gold spinnen.\nDer König sperrte das Mädchen in eine Kammer voll Stroh und befahl ihr, bis zum Morgen Gold daraus zu spinnen.\nEin kleines Männlein kam und spann das Stroh zu Gold, dafür bekam es ihr Halsband.\nIn der zweiten Nacht half es wieder und bekam ihren Ring.\nIn der dritten Nacht musste sie ihm ihr erstes Kind versprechen.\nDer König nahm sie zur Frau, und als sie ein Kind bekam, kam das Männlein und wollte es holen.\nDrei Tage durfte sie seinen Namen raten, und ein Bote hörte das Männlein im Wald am Feuer singen.\nSie rief: „Heißt du etwa Rumpelstilzchen?“ Da war das Kind gerettet, und wenn sie nicht gestorben sind, so leben sie noch heute.",
+     "typ": "ordnen",
+     "reihe": [
+      5,
+      2,
+      4,
+      3,
+      1,
+      0,
+      6,
+      7
+     ]
+    },
+    {
+     "titel": "So kannst du erzählen",
+     "text": "Es war einmal …\nDa kam …\nAber dann …\nAm Ende …",
+     "stil": "tipp",
+     "align": "links",
+     "typ": "kasten"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Märchenzeichen finden",
+   "s": {
+    "titel": "Märchenzeichen finden",
+    "groesse": 15,
+    "lin": "2"
+   },
+   "bs": [
+    {
+     "titel": "Wortspeicher",
+     "text": "Es war einmal · Stroh wird Gold · dreimal spinnen · Namen raten · Und wenn sie nicht gestorben sind",
+     "stil": "strich",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "So fängt das Märchen an:",
+     "loesung": "Es war einmal ein Müller.",
+     "niveau": 0,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Wo kommt die Zahl 3 vor?",
+     "loesung": "drei Nächte, drei Tage zum Raten",
+     "niveau": 0,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Was ist ein Zauber oder Wunder?",
+     "loesung": "Stroh wird zu Gold.",
+     "niveau": 0,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Welche Aufgabe ist schwer?",
+     "loesung": "Stroh zu Gold spinnen, den Namen finden",
+     "niveau": 0,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "So hört das Märchen auf:",
+     "loesung": "Und wenn sie nicht gestorben sind …",
+     "niveau": 0,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Welches Märchen hat auch die Zahl 3 oder 7?",
+     "loesung": "Zum Beispiel: Schneewittchen (sieben Zwerge)",
+     "niveau": 2,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "name": "Märchen oder nicht?",
+   "s": {
+    "titel": "Märchen oder nicht?",
+    "groesse": 15,
+    "lin": "2"
+   },
+   "bs": [
+    {
+     "anw": "Lies jeden Anfang. Kreuze an.",
+     "text": "Vor langer Zeit lebte eine Frau, die hatte drei Töchter. Eines Tages bekam die jüngste einen Ring, der jeden Wunsch erfüllte.\n+ Märchen\n- kein Märchen\nDer Wolf ist ein Raubtier. Er lebt mit seiner Familie in einem Rudel und jagt oft Rehe.\n- Märchen\n+ kein Märchen\nAm Montag ging Jana mit ihrer Klasse in den Zoo. Sie sah dort zwei Löwen.\n- Märchen\n+ kein Märchen",
+     "nebeneinander": true,
+     "typ": "auswahl"
+    },
+    {
+     "anw": "Woran hast du das Märchen erkannt? Nenne ein Zeichen.",
+     "loesung": "Zum Beispiel: Die Zahl 3 (drei Töchter), der Zauberring oder die Worte „Vor langer Zeit“.",
+     "niveau": 1,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Schreibe einen eigenen Märchenanfang mit mindestens zwei Märchenzeichen.",
+     "loesung": "Zum Beispiel: Es war einmal ein armer Fischer, der fing einen goldenen Fisch. Der Fisch versprach ihm drei Wünsche.",
+     "niveau": 3,
+     "z": 4,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

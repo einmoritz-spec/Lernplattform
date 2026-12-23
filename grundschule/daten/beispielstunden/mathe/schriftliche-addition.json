@@ -1,0 +1,625 @@
+{
+ "thema": "mathe/schriftliche-addition",
+ "titel": "Wo kommt die kleine 1 her? Schriftlich addieren mit Übertrag",
+ "kurz": "Die Kinder legen 347 plus 125 mit Würfelmaterial, vergleichen zwei Rechenwege und erklären den Übertrag, bevor sie selbst schriftlich addieren.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Das schriftliche Verfahren der Addition verständig ausführen und den Übertrag erklären",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Zahl und Operation",
+   "quelle": {
+    "id": "th26-m-3",
+    "t": "die schriftlichen Verfahren der Addition (mit bis zu drei Summanden), Subtraktion (mit bis zu zwei Subtrahenden), Multiplikation (mit mehrstelligen Faktoren) und Division (durch einstellige und wichtige zweistellige Divisoren) verständig ausführen und geläufig rechnen"
+   }
+  },
+  "amk": [
+   "Mathematisch argumentieren",
+   "Mathematisch darstellen"
+  ],
+  "kinderziel": "Heute finden wir heraus, woher die kleine 1 beim Untereinanderrechnen kommt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Addieren mit Würfelmaterial",
+     "mass": "richtig",
+     "inhalt": "zehn Einer in eine Zehnerstange",
+     "op": "tauschen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit Ablagefeldern für H, Z und E und dem Tausch bei der Aufgabe 347 + 125",
+     "erw": "mit einer Aufgabe, bei der bei den Einern und bei den Zehnern getauscht werden muss"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "durch den Vergleich des halbschriftlichen und des schriftlichen Rechenwegs",
+     "mass": "mit Fachwörtern",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum beim schriftlichen Addieren ein Übertrag entsteht"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Die kleine 1 ist ein Zehner, weil …“ und dem gelegten Material",
+     "erw": "mit einer Erklärung, warum bei 60 + 70 die 3 geschrieben und die 1 übertragen wird"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "nach der Einführung am Beispiel 347 + 125",
+     "mass": "stellengerecht",
+     "inhalt": "dreistellige Zahlen mit Übertrag schriftlich",
+     "op": "addieren"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mit mathematischen Objekten und Werkzeugen arbeiten"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit einer Aufgabe mit einem Übertrag und ausgefüllter Stellentafel als Muster",
+     "erw": "mit drei Summanden, bei denen auch eine 2 übertragen wird"
+    },
+    "quelle": {
+     "id": "th26-m-3",
+     "t": "die schriftlichen Verfahren der Addition (mit bis zu drei Summanden), Subtraktion (mit bis zu zwei Subtrahenden), Multiplikation (mit mehrstelligen Faktoren) und Division (durch einstellige und wichtige zweistellige Divisoren) verständig ausführen und geläufig rechnen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an einer falsch gelösten Aufgabe mit Überschlag",
+     "mass": "nachvollziehbar",
+     "inhalt": "den Fehler beim Übertrag",
+     "op": "berichtigen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "indem er die Aufgabe mit Material nachlegt und die Ergebnisse vergleicht",
+     "erw": "mit einer eigenen fehlerhaften Aufgabe, die er einem anderen Kind stellt"
+    },
+    "quelle": {
+     "id": "th26-m-3",
+     "t": "Rechenfehler finden, erklären und berichtigen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 12,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Schreibt an die Tafel links den Weg eines Kindes: 7 + 5 = 12, 40 + 20 = 60, 300 + 100 = 400, zusammen 472. Rechts daneben steht 347 + 125 untereinander mit der kleinen 1 und dem Ergebnis 472.\nWartet ab und fragt dann: „Was ist gleich? Was ist verschieden?“\nZeigt auf die kleine 1 und fragt: „Was bedeutet sie wohl?“\nHält die Vermutungen fest und schreibt die Forscherfrage an: Wo kommt die kleine 1 her?",
+    "kinder": "Beschreiben: „Beide haben 472.“ „Rechts stehen nur Ziffern, links ganze Zahlen.“\nVermuten: „Die 1 ist ein Zehner“, „Die 1 ist von der 12.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafelbild mit beiden Rechenwegen"
+     }
+    ],
+    "kommentar": "Der neue Weg wird an einem bekannten gemessen: Die Kinder kennen das stellenweise Rechnen schon [[pkbsasm 4]]. Darum beginnt auch der halbschriftliche Weg hier mit den Einern [[pkbsr 3]]."
+   },
+   {
+    "phase": "Bearbeitungsphase",
+    "min": 24,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Verteilt je Paar Würfelmaterial und das Blatt „Zwei Wege“.\nGibt den Auftrag: Legt 347 und 125, schiebt alles zusammen und zählt zuerst die Einer.\nGeht herum und fragt: „Wie viele Einer sind es? Darfst du so viele an der Einerstelle stehen lassen?“\nLässt 10 Einerwürfel gegen eine Zehnerstange tauschen und fragt: „Wohin legst du die neue Stange?“\nBittet die Kinder, Gleiches in den beiden Wegen mit einer Farbe zu markieren.",
+    "kinder": "Legen 347 und 125, zählen 12 Einer, tauschen 10 Einer gegen eine Zehnerstange und legen sie zu den Zehnern.\nZählen 7 Zehner und 4 Hunderter.\nSchreiben beide Wege auf das Blatt, markieren Gleiches und beantworten: Woher kommt die 1?\nSchnelle Paare rechnen eine zweite Aufgabe mit zwei Überträgen.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar: Würfelmaterial (Hunderterplatten, Zehnerstangen, Einerwürfel)"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Das Tauschen mit der Hand zeigt, dass die kleine 1 ein gebündelter Zehner ist. Ohne diese Erfahrung bleibt die Regel ein Rezept [[pkbpadd 1]].",
+    "auftrag": [
+     "24 Minuten",
+     "Legt, tauscht und schreibt beide Wege auf.",
+     "Zu zweit, ein Kind legt, das andere schreibt, dann Rollentausch",
+     "Würfelmaterial, Sprechhilfe an der Tafel",
+     "Fertig, wenn beide Wege stehen und ihr sagen könnt, was die 1 ist.",
+     "Zählt am Material nach: Stimmen die 472?",
+     "Blatt „Zwei Wege, eine Aufgabe“"
+    ]
+   },
+   {
+    "phase": "Präsentationsphase",
+    "min": 14,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Bittet ein Paar, am Material zu zeigen, was beim Zusammenschieben passiert.\nFragt: „Warum steht bei den Einern nur die 2?“\nSchreibt zu jedem Schritt die Sprechweise an: „7 Einer plus 5 Einer gleich 12 Einer. Ich schreibe 2 Einer und übertrage 1 Zehner.“\nRechnet mit den Kindern 563 + 254 und lässt 6 + 5 bei den Zehnern erklären: „Was ist jetzt anders?“",
+    "kinder": "Zeigen und erklären: „Aus 10 Einern wird eine Stange. Die liegt bei den Zehnern.“\nSprechen die Schritte im Chor mit.\nBeantworten bei 563 + 254: „6 und 5 Zehner sind 11 Zehner. Ich schreibe 1 und übertrage 1 Hunderter.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b3"
+     },
+     {
+      "typ": "frei",
+      "name": "großes Würfelmaterial"
+     }
+    ],
+    "kommentar": "Die ausführliche Sprechweise hält die Stellenwerte bewusst und wird später verkürzt [[pkbmsk7a 135]]. Die zweite Aufgabe zeigt, dass der Übertrag auch an der Zehnerstelle entsteht [[pkbsr 3]]."
+   },
+   {
+    "phase": "Bewegungspause",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Ruft Einer: „Bei jedem Klatschen ein Einer. Beim zehnten Mal springt alle auf, das ist der Zehner.“\nWiederholt und wechselt zu Zehnern: „Bei zehn Zehnern reckt ihr beide Arme, das ist der Hunderter.“",
+    "kinder": "Klatschen zählen, beim zehnten Mal aufspringen oder die Arme recken.",
+    "medien": [],
+    "kommentar": "Die Pause entlastet und spielt das Bündeln mit dem ganzen Körper nach."
+   },
+   {
+    "phase": "Übungsphase",
+    "min": 27,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Stellt das Blatt „Rechne schriftlich“ vor: Alle beginnen mit einem Stern, danach wählen.\nErinnert: „Stellengerecht schreiben, mit den Einern beginnen.“\nSetzt sich zu Kindern, die noch Material brauchen, und lässt sie laut sprechen.\nAchtet auf die Fehlersuche und fragt: „Was sagt dein Überschlag?“\nWer fertig ist, erfindet eine Rechnung mit Fehler für ein anderes Kind.",
+    "kinder": "Rechnen die Aufgaben auf Kästchenpapier und sprechen die Schritte leise mit.\nVergleichen mit dem Nachbarkind und klären Unterschiede am Material.\nPrüfen Bens Rechnung 241 + 582 mit einem Überschlag und berichtigen sie.\nSchnelle Kinder schreiben eine eigene Fehleraufgabe auf die Rückseite und tauschen sie.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "Würfelmaterial bereit am Platz"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die Sterne steigern die Überträge von einem zu zwei und zu drei Summanden. Die Fehlersuche greift einen typischen Fehler auf, den vergessenen Übertrag [[pkbmsk7a 138]].",
+    "auftrag": [
+     "27 Minuten",
+     "Rechne schriftlich und prüfe die Rechnung von Ben.",
+     "Allein, dann Vergleich mit dem Nachbarkind",
+     "Würfelmaterial, Merkplakat mit Sprechhilfe",
+     "Fertig, wenn die Aufgaben mit einem Stern und die Aufgabe zu Ben gelöst sind, danach die Sterne zwei und drei.",
+     "Vergleiche mit dem Nachbarkind und prüfe mit Überschlag.",
+     "Blatt „Rechne schriftlich“"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Schreibt 456 + 327 an und fragt: „Wo entsteht ein Übertrag? Woher weißt du das, ohne alles zu rechnen?“\nGreift die Vermutungen vom Anfang auf: „Was ist die kleine 1 jetzt für dich?“\nDaumenprobe: „Ich kann erklären, woher die kleine 1 kommt.“",
+    "kinder": "Antworten: „6 und 7 sind 13, das ist mehr als 9, also gibt es bei den Einern einen Übertrag.“\nBeantworten die Forscherfrage in einem Satz und schätzen sich mit dem Daumen ein.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel mit der Aufgabe und den Vermutungen"
+     }
+    ],
+    "kommentar": "Die Vorhersage zeigt, ob die Kinder die Regel verstehen oder nur ausführen. Die Daumenprobe zeigt, wer beim nächsten Mal noch Material braucht."
+   }
+  ],
+  "material": "Je Paar: Würfelmaterial (mindestens 7 Hunderterplatten, 15 Zehnerstangen, 20 Einerwürfel)\nJe Kind: Blatt „Zwei Wege, eine Aufgabe“, Blatt „Rechne schriftlich“\nFür die Tafel: beide Rechenwege, großes Würfelmaterial, Merkplakat zum Übertrag\nTimer",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Der Übertrag ist ein gebündelter Zehner oder Hunderter.\n– Zuerst legen und vergleichen, erst dann rechnen.\n\nDifferenzierung\n– Basis: Ablagefelder, Aufgaben mit einem Übertrag, Sprechhilfe, Material während der ganzen Übung.\n– Erweitert: Aufgaben mit zwei Überträgen, drei Summanden, eigene Fehleraufgabe.\n– Sprache: „Einer“, „Zehner“, „Hunderter“, „Übertrag“ und „ich übertrage“ stehen mit Zeichnung an der Tafel.\n– Kinder, die noch zählend rechnen, arbeiten mit der Einsundeins-Übersicht und Zehnerfeldern.\n\nWenn die Zeit knapp wird\n– In der Übung reichen die Aufgaben mit einem und zwei Sternen und die Aufgabe zu Ben.\n– Die Bewegungspause kann auf zwei Minuten gekürzt werden.",
+  "sachanalyse": "Das schriftliche Verfahren\n– Beim schriftlichen Rechnen wird nach festem Ablauf nicht mit Zahlen, sondern mit Ziffern stellenweise gerechnet [[pkbsr 2]]\n– Die Summanden stehen stellengerecht untereinander und werden von rechts nach links addiert [[pkbbi2 1]]\n– Überschreitet eine Spaltensumme 9, wird ein Übertrag unten in die nächste Spalte geschrieben und dort mitaddiert [[pkbbi2 1]]\n– Bei 13 Zehnern wird nur die 3 notiert, 10 Zehner werden gebündelt als Übertrag vermerkt [[pkbsr 3]]\nVom stellenweisen Rechnen zum Verfahren\n– Das Verfahren knüpft an die Strategie Stellenweise an, die aber ganze Zahlen notiert: 60 + 70 = 130 entspricht schriftlich 6 + 7 = 13 [[pkbsasm 4]]\n– Zum Vergleich beginnt man auch halbschriftlich mit den Einern [[pkbsr 3]]\nVoraussetzungen und Sprache\n– Nötig sind das Einsundeins und ein tiefes Verständnis des Bündelns, förderlich sind Größenvorstellung und Überschlagen [[pkbpadd 1]]\n– Am Anfang begleitet eine ausführliche Sprechweise mit Stellenwerten die Rechnung und wird später verkürzt [[pkbmsk7a 135]]\nTypische Fehler\n– Der Übertrag wird nicht berücksichtigt, zum Beispiel 241 + 582 = 723 [[pkbmsk7a 138]]\n– Fehlt in einer Zahl eine Stelle, wird die weitere Stelle der längeren Zahl manchmal vergessen, zum Beispiel 719 + 64 = 83 [[pkbmsk7a 138]]",
+  "lernvoraussetzungen": "Die Kinder beherrschen das Einsundeins, kennen Hunderter, Zehner und Einer und haben Plusaufgaben bis 1000 stellenweise halbschriftlich gerechnet. Das Untereinanderschreiben und der Übertrag sind neu.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Einsundeins-Aufgaben sicher lösen",
+     "kb": "sach",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "Zahlen bis 1000 mit Würfelmaterial legen und bündeln",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "Plusaufgaben stellenweise halbschriftlich rechnen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "mit einem Partner abwechselnd arbeiten",
+     "kb": "selbst",
+     "tz": [
+      1,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Der Übertrag wird vergessen.",
+     "b": [
+      "pkbmsk7a",
+      "138"
+     ]
+    },
+    {
+     "t": "Es wird von links nach rechts gerechnet.",
+     "b": [
+      "pkbmsk7a",
+      "138"
+     ]
+    },
+    {
+     "t": "Bei kürzeren Zahlen wird nicht stellengerecht untereinander geschrieben."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Würfelmaterial für alle während der Übung bereithalten",
+     "art": "diff"
+    },
+    {
+     "t": "Aufgaben in drei Sternstufen anbieten",
+     "art": "diff"
+    },
+    {
+     "t": "Sprechhilfe mit Stellenwertwörtern aushängen",
+     "art": "sprache"
+    },
+    {
+     "t": "Material vor der Stunde in Kästen für Paare packen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann beim Addieren mit Würfelmaterial richtig zehn Einer in eine Zehnerstange tauschen.",
+   "Der Schüler kann durch den Vergleich des halbschriftlichen und des schriftlichen Rechenwegs mit Fachwörtern begründen, warum beim schriftlichen Addieren ein Übertrag entsteht.",
+   "Der Schüler kann nach der Einführung am Beispiel 347 + 125 stellengerecht dreistellige Zahlen mit Übertrag schriftlich addieren.",
+   "Der Schüler kann an einer falsch gelösten Aufgabe mit Überschlag nachvollziehbar den Fehler beim Übertrag berichtigen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Zwei Wege, eine Aufgabe",
+   "s": {
+    "titel": "Zwei Wege, eine Aufgabe",
+    "groesse": 13,
+    "lin": "k7"
+   },
+   "bs": [
+    {
+     "anw": "Rechne 347 + 125 halbschriftlich. Beginne mit den Einern.",
+     "loesung": "7 + 5 = 12, 40 + 20 = 60, 300 + 100 = 400, 12 + 60 + 400 = 472",
+     "niveau": 0,
+     "z": 4,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "text": "Jetzt schriftlich. Trage die kleine 1 und das Ergebnis ein.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "zellen": [
+      [
+       "",
+       "H",
+       "Z",
+       "E"
+      ],
+      [
+       "",
+       "3",
+       "4",
+       "7"
+      ],
+      [
+       "+",
+       "1",
+       "2",
+       "5"
+      ],
+      [
+       "Übertrag",
+       "",
+       "[1]",
+       ""
+      ],
+      [
+       "Ergebnis",
+       "[4]",
+       "[7]",
+       "[2]"
+      ]
+     ],
+     "zl": 5,
+     "sp": 4,
+     "kopf": true,
+     "zh": 10,
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "anw": "Male in beiden Wegen gleiche Zahlen in der gleichen Farbe an. Woher kommt die kleine 1?",
+     "loesung": "Die 1 ist ein Zehner. 7 Einer und 5 Einer sind 12 Einer. 10 Einer werden zu 1 Zehner getauscht.",
+     "niveau": 1,
+     "z": 4,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Rechne 476 + 258 schriftlich. Erkläre beide Überträge.",
+     "loesung": "476 + 258 = 734. 14 Einer sind 1 Zehner und 4 Einer. 13 Zehner sind 1 Hunderter und 3 Zehner.",
+     "niveau": 3,
+     "z": 4,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Rechne schriftlich",
+   "s": {
+    "titel": "Rechne schriftlich",
+    "groesse": 13,
+    "lin": "k7"
+   },
+   "bs": [
+    {
+     "anw": "Rechne schriftlich.",
+     "aufbau": "zufall",
+     "op": "+",
+     "n": 4,
+     "stellen": 3,
+     "summanden": 2,
+     "zweistellig": false,
+     "mitRest": false,
+     "frage": false,
+     "fz": 2,
+     "typ": "schriftlich",
+     "niveau": 1,
+     "eigenAn": true,
+     "items": [
+      {
+       "zs": [
+        438,
+        357
+       ]
+      },
+      {
+       "zs": [
+        526,
+        247
+       ]
+      },
+      {
+       "zs": [
+        163,
+        182
+       ]
+      }
+     ]
+    },
+    {
+     "anw": "Jetzt zwei Überträge. Rechne schriftlich.",
+     "aufbau": "zufall",
+     "op": "+",
+     "n": 4,
+     "stellen": 3,
+     "summanden": 2,
+     "zweistellig": false,
+     "mitRest": false,
+     "frage": false,
+     "fz": 2,
+     "typ": "schriftlich",
+     "niveau": 2,
+     "eigenAn": true,
+     "items": [
+      {
+       "zs": [
+        689,
+        234
+       ]
+      },
+      {
+       "zs": [
+        374,
+        567
+       ]
+      },
+      {
+       "zs": [
+        468,
+        75
+       ]
+      }
+     ]
+    },
+    {
+     "anw": "Drei Zahlen. Pass auf: Du musst vielleicht eine 2 übertragen.",
+     "aufbau": "zufall",
+     "op": "+",
+     "n": 4,
+     "stellen": 3,
+     "summanden": 2,
+     "zweistellig": false,
+     "mitRest": false,
+     "frage": false,
+     "fz": 2,
+     "typ": "schriftlich",
+     "niveau": 3,
+     "eigenAn": true,
+     "items": [
+      {
+       "zs": [
+        358,
+        246,
+        139
+       ]
+      },
+      {
+       "zs": [
+        287,
+        145,
+        369
+       ]
+      }
+     ]
+    },
+    {
+     "anw": "Ben rechnet 241 + 582 = 723. Überschlage und berichtige.",
+     "loesung": "Überschlag: 200 + 600 = 800. Ben hat den Übertrag vergessen. Richtig ist 823.",
+     "niveau": 1,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "name": "Tafel: Merkplakat Übertrag",
+   "s": {
+    "titel": "Merkplakat",
+    "groesse": 14,
+    "kopf": {
+     "name": false,
+     "datum": false,
+     "klasse": false,
+     "nr": false
+    },
+    "seitenzahl": false
+   },
+   "bs": [
+    {
+     "titel": "Der Übertrag",
+     "text": "Sind es **10 Einer** oder mehr, tausche ich 10 Einer in **1 Zehner**.",
+     "beispiel": "7 Einer plus 5 Einer gleich 12 Einer.\nIch schreibe 2 Einer.\nIch übertrage 1 Zehner.",
+     "symbol": "merken",
+     "farbe": "gelb",
+     "hoehe": "seite",
+     "typ": "merkplakat"
+    }
+   ]
+  }
+ ]
+}

@@ -100,6 +100,16 @@ Die Illustrationen werden mit `python3 tools/bilder.py` erzeugt (benötigt `font
 
 Unterleiste **Klassenleben · Didaktik**. Klassenleben: Kategorien für Rituale, Spiele, Stundeneinstiege usw. in `daten/klassenleben.json` (noch ohne Einträge), Kartenbilder mit `python3 tools/bilder_gestalten.py` → `bilder/gestalten/`. Didaktik: Zeitschriftenbeiträge nach den Schlüsseln `didaktik:…` in vier Gruppen (`ZS_DIDAKTIK_GRUPPEN` in `js/app.js`). Plan für alle weiteren Etappen: `plan/UNTERRICHT_GESTALTEN_PLAN.md`.
 
+## Beispielstunden
+
+Zu jedem Thema eine fertig geplante Stunde (45 oder 90 Minuten): `daten/beispielstunden/<fach>/<id>.json`, Verzeichnis `daten/beispielstunden.json`, Oberfläche `js/planung-beispiele.js`. Fundorte: Themenseite (Reiter „Unterricht“), Stundenplanung (Knopf „Beispielstunden“, Fenster „Neue Stunde“, leere Stunde mit Thema), Suche. Aufbau und Regeln: `plan/BEISPIELSTUNDEN_PLAN.md`.
+
+Nach jeder Änderung, auch an Sachinfos, Quellen oder Bausteinen (Server im Repo-Ordner: `python3 -m http.server 8765`):
+
+- `node tools/beispielstunden/werkzeug.js pruefen alle` prüft Ziele, Zeiten, Differenzierung, Quellenmarken gegen die Themenseite und die Arbeitsblätter
+- `node tools/beispielstunden/werkzeug.js index` schreibt das Verzeichnis neu
+- `node tools/test/beispielstunden_test.js` übernimmt jede Stunde in die Planung und erstellt den Word-Entwurf
+
 ## Klassenwerkzeuge und Tafelansicht
 
 `js/klasse/` (kern, timer, laut, arbeitsform, ablauf, ziehen, gruppen, sitzplan, liste …) mit `css/klasse.css`, geladen beim ersten Aufruf von `#/klasse/<werkzeug>` (Knopf in der Kopfzeile, Taste k). Klassenlisten, Niveaus und Regeln liegen nur im localStorage des Geräts (`gsp.klassenwerkzeuge`). Aufbau jedes Werkzeugs: Bühne + Steuerleiste unten. Tagesplan: Tagesband (Stunden nummeriert, Pausen gestreift, Breite nach Dauer) und groß Jetzt/Danach; Stunden nehmen ihre Zeiten aus den Klingelzeiten, Pausen füllen die Lücke; bearbeitbar für heute oder je Wochentag. Arbeitsform-Bilder: `js/klasse/arbeitsform-bilder.js`. Vollbild (Knopf oder Taste v, Esc beendet): echte Fullscreen-API, wo vorhanden, sonst trotzdem ohne Portal-Kopf (iPhone); Leisten und Mauszeiger blenden sich nach 3,5 s Ruhe aus, ein laufender Timer bleibt oben rechts sichtbar. Niveaus erscheinen nur nach Klick aufs Auge, sonst gar nicht. Tafelansicht eines Themas: `js/tafel.js`, `css/tafel.css` (Taste t).

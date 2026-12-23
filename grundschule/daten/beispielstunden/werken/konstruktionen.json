@@ -1,0 +1,542 @@
+{
+ "thema": "werken/konstruktionen",
+ "titel": "Wackelt nicht mehr! Mit einer Strebe wird das Viereck fest",
+ "kurz": "Die Kinder bauen Dreieck und Viereck aus dem Baukasten, drücken an den Ecken, machen das wacklige Viereck mit einer Strebe fest und übertragen das auf ein Tor.",
+ "klasse": "2",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Dreieck und Viereck aus Baukastenteilen montieren, auf Stabilität testen und das Viereck mit einer Strebe stabilisieren",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-we-11",
+    "t": "ein Dreieck und ein Viereck montieren, auf Stabilität testen und schlussfolgernd die Viereckskonstruktion mittels Strebe stabilisieren"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, wie ein wackliges Viereck ganz fest wird.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach einem Modell der Lehrkraft",
+     "mass": "sachgerecht",
+     "inhalt": "ein Dreieck und ein Viereck aus Baukastenteilen",
+     "op": "montieren"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "daw": "ausfuehren",
+    "diff": {
+     "an": true,
+     "basis": "mit größeren Bauteilen und einem vormontierten Winkel",
+     "erw": "mit dem selbstständigen Bau nach dem Bild auf dem Blatt und festem Anziehen mit dem Schraubenschlüssel"
+    },
+    "quelle": {
+     "id": "th26-we-11",
+     "t": "ein Dreieck und ein Viereck montieren"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "durch Drücken an den Ecken",
+     "mass": "mit eigenen Worten",
+     "inhalt": "den Unterschied in der Stabilität von Dreieck und Viereck",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "daw": "erkunden",
+    "diff": {
+     "an": true,
+     "basis": "mit den Wörtern wackelt und bleibt fest",
+     "erw": "mit der Beobachtung, was sich an den Ecken des Vierecks bewegt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit einer zusätzlichen Leiste",
+     "mass": "funktionsgerecht",
+     "inhalt": "das wacklige Viereck",
+     "op": "stabilisieren"
+    },
+    "th": [
+     "sach",
+     "methode",
+     "sozial"
+    ],
+    "ab": "III",
+    "daw": "konstruieren",
+    "diff": {
+     "an": true,
+     "basis": "mit der Hilfekarte „Verbinde zwei Ecken, die sich gegenüberliegen“",
+     "erw": "mit mindestens zwei verschiedenen Lösungen, die verglichen werden"
+    },
+    "quelle": {
+     "id": "th26-we-11",
+     "t": "die Viereckskonstruktion mittels Strebe stabilisieren"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Bild eines Gartentores",
+     "mass": "begründet",
+     "inhalt": "die Stelle für eine Strebe",
+     "op": "einzeichnen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "daw": "praesentieren",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Mit der Strebe entstehen …“",
+     "erw": "mit dem Fünfeck, für das zwei Streben gebraucht und am Modell geprüft werden"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [],
+    "lehrer": "Stellt ein kleines Gartentor aus vier Baukastenleisten auf den Teppich und drückt oben seitlich. Das Tor kippt schief.\nWartet, fragt dann: „Was ist mit dem Tor passiert? Wo hast du so ein Problem schon gesehen?“\nSammelt Ideen und nennt das Ziel: „Wir werden Baumeisterinnen und Baumeister und machen das Tor fest.“",
+    "kinder": "Beschreiben, was sie sehen, zum Beispiel „Es wird ganz schief“.\nErzählen von wackligen Stühlen, Regalen oder Toren.\nÄußern erste Ideen wie „Fester schrauben“ oder „Noch ein Stück dran“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Torrahmen aus vier Leisten mit je einer Schraube pro Ecke"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel mit den Ideen der Kinder"
+     }
+    ],
+    "kommentar": "Ein echtes Problem gibt dem Bauen einen Sinn. Die Idee „fester schrauben“ bleibt stehen und wird in der Stunde selbst geprüft."
+   },
+   {
+    "phase": "Erkundung",
+    "min": 22,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Vormachen",
+     "Versuch"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Zeigt, wie Schraubendreher und Schraubenschlüssel zusammen arbeiten: eine Hand hält die Mutter, die andere dreht rechts herum.\nAuftrag: „Ein Kind baut das Dreieck, ein Kind das Viereck. Drückt dann vorsichtig an den Ecken.“\nBegleitet, hilft beim Ansetzen und fragt: „Ist deine Schraube fest? Wackelt es trotzdem?“",
+    "kinder": "Legen die Teile übersichtlich bereit und bauen mit je einer Schraube pro Ecke.\nDrücken an die Ecken, beobachten und vergleichen: Das Dreieck bleibt, das Viereck verschiebt sich.\nZiehen die Schrauben nach und prüfen noch einmal.\nKreuzen auf dem Blatt an und schreiben, was beim Drücken passiert.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar: 7 gleiche Leisten, 7 Schrauben mit Muttern, Schraubendreher, Schraubenschlüssel"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Handeln und Fühlen kommen vor der Erklärung. Fest angezogene Schrauben ändern am wackligen Viereck nichts, das widerlegt die Idee vom Einstieg.",
+    "auftrag": [
+     "18 Minuten",
+     "Baut Dreieck und Viereck, drückt an den Ecken und kreuzt an.",
+     "Zu zweit, jedes Kind baut eine Form",
+     "Vorbild der Lehrkraft, Bild auf dem Blatt",
+     "Fertig, wenn beide Formen geprüft und in der Tabelle angekreuzt sind.",
+     "Zeigt eurem Nachbarpaar, was wackelt.",
+     "Baukasten und Blatt „Fest oder wacklig?“"
+    ]
+   },
+   {
+    "phase": "Zwischensicherung",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Lässt zwei Paare ihre Formen zeigen und drücken.\nFragt: „Was haben wir über die Schrauben erfahren? Warum wackelt das Viereck trotzdem?“\nGibt die Forschungsfrage für den nächsten Schritt: Wie wird das Viereck fest, ohne es zu verkleben?",
+    "kinder": "Zeigen, wie sich das Viereck schief drücken lässt.\nBeschreiben: „Die Ecken drehen sich um die Schraube.“\nVermuten, wo eine weitere Leiste helfen könnte.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Dreieck und Viereck aus der Erarbeitung"
+     }
+    ],
+    "kommentar": "Die gemeinsame Beobachtung, dass sich die Ecken drehen, bereitet die Lösung vor, ohne sie zu verraten."
+   },
+   {
+    "phase": "Konstruieren",
+    "min": 22,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Gibt jedem Paar eine lange Leiste und zwei Schrauben.\nAuftrag: „Macht euer Viereck fest. Probiert, wo die Leiste hilft.“\nBietet bei Bedarf die Hilfekarte an. Regt an, zwei Stellen zu vergleichen: quer über Eck oder parallel zu einer Seite.",
+    "kinder": "Überlegen zuerst allein, sprechen sich ab und bauen.\nTesten jede Lösung durch Drücken an den Ecken.\nVergleichen: Schräg über zwei gegenüberliegende Ecken wird es fest, gerade von Seite zu Seite bleibt es wacklig.\nZeichnen ihre Lösung in das Viereck auf dem Blatt.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar: eine lange Leiste, 2 Schrauben mit Muttern"
+     },
+     {
+      "typ": "frei",
+      "name": "Hilfekarte „Verbinde zwei Ecken, die sich gegenüberliegen“"
+     }
+    ],
+    "kommentar": "Der eigene Irrweg mit der geraden Leiste zeigt, dass es auf die schräge Lage ankommt. Die Kinder finden die Strebe selbst, statt sie nur nachzubauen.",
+    "auftrag": [
+     "18 Minuten",
+     "Macht das Viereck mit einer Leiste fest und zeichnet die Lösung ein.",
+     "Zu zweit",
+     "Hilfekarte beim Lehrertisch",
+     "Fertig, wenn das Viereck beim Drücken nicht mehr kippt.",
+     "Ein anderes Paar drückt an euren Ecken.",
+     "Viereck mit Strebe"
+    ]
+   },
+   {
+    "phase": "Sicherung",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Lässt eine gelungene und eine nicht gelungene Lösung zeigen.\nFragt: „Welche Formen siehst du, wenn die Strebe da ist?“\nHält fest und nennt das Fachwort: Die schräge Leiste heißt Strebe. Sie teilt das Viereck in zwei Dreiecke, und Dreiecke bleiben fest.",
+    "kinder": "Zeigen ihre Modelle und entdecken die zwei Dreiecke.\nSprechen den Merksatz nach und zeigen dabei mit dem Finger die beiden Dreiecke.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "zwei Vierecke der Kinder (mit schräger und mit gerader Leiste)"
+     },
+     {
+      "typ": "frei",
+      "name": "Wortkarten Dreieck, Viereck, Strebe, stabil"
+     }
+    ],
+    "kommentar": "Der Vergleich beider Lösungen macht die Regel aus Beobachtung heraus sichtbar. Das Wort Strebe wird erst eingeführt, wenn die Kinder die Sache kennen."
+   },
+   {
+    "phase": "Anwendung",
+    "min": 12,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Zeigt das schiefe Tor vom Anfang und das Blatt „Das Tor steht wieder“.\nStellt die Aufgaben mit Sternen vor und lässt wählen.\nBittet schnelle Paare, das Fünfeck zu bauen und zu testen.",
+    "kinder": "Zeichnen die Strebe ein, ergänzen den Satz und prüfen bei Bedarf am Modell.\nSchnelle Paare bauen ein Fünfeck und finden heraus, dass zwei Streben nötig sind.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "Zusatzleisten für das Fünfeck"
+     }
+    ],
+    "kommentar": "Die Übertragung auf das Tor zeigt, ob die Regel verstanden ist. Das Fünfeck fordert heraus, sie ein zweites Mal anzuwenden.",
+    "auftrag": [
+     "10 Minuten",
+     "Zeichne die Strebe in das Tor und löse eine Sternaufgabe.",
+     "Zuerst allein, dann zu zweit",
+     "Modell mit Strebe zum Nachsehen",
+     "Fertig, wenn das Tor eine Strebe hat und eine weitere Sternaufgabe gelöst ist.",
+     "Vergleiche mit dem Nachbarkind.",
+     "Blatt „Das Tor steht wieder“"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Stellt das Tor vom Anfang mit Strebe in die Mitte und drückt.\nFragt: „Wie konnte aus wacklig fest werden? Wo siehst du draußen solche Streben?“\nLässt mit dem Daumen einschätzen: „Ich kann erklären, warum die Strebe hilft.“\nVerweist auf den Ordnungsdienst: Teile sortiert in die Kästen.",
+    "kinder": "Erklären: „Mit der Strebe sind es zwei Dreiecke.“\nNennen Beispiele wie Fachwerkhaus, Gerüst, Kran oder Fahrradrahmen.\nSchätzen sich ein und räumen die Teile sortiert ein.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Torrahmen mit Strebe"
+     },
+     {
+      "typ": "thema",
+      "ref": "werken/konstruktionen?abschnitt=spiele",
+      "name": "Kästen für den Ordnungsdienst"
+     }
+    ],
+    "kommentar": "Der Rückblick auf das Problem vom Anfang macht den Zuwachs sichtbar. Beispiele aus der Umgebung verbinden das Modell mit echten Bauwerken."
+   }
+  ],
+  "material": "Für jedes Paar: 7 gleich lange Leisten aus dem Modellbaukasten, eine lange Leiste, 9 Schrauben mit Muttern, Schraubendreher, Schraubenschlüssel, Blätter „Fest oder wacklig?“ und „Das Tor steht wieder“\nFür die Lehrkraft: Torrahmen aus vier Leisten, Vorführbeispiele, Hilfekarten „Verbinde zwei Ecken, die sich gegenüberliegen“, Zusatzleisten (darunter zwei lange) und Schrauben mit Muttern für das Fünfeck, für die Basis größere Bauteile und vormontierte Winkel, Wortkarten Dreieck, Viereck, Strebe, stabil, Timer\nVorher ausprobieren: Lässt sich das Viereck mit den Schrauben wirklich drehen? Passt die lange Leiste über zwei gegenüberliegende Ecken in ein vorhandenes Loch?",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Ein Viereck mit je einer Schraube an den Ecken lässt sich verschieben, ein Dreieck nicht. Die Strebe macht aus dem Viereck zwei Dreiecke.\n– Kontern und Gelenke bleiben für eine spätere Stunde, ebenso der Fahrzeugbau.\n– Weil Baukästen verschieden sind, muss die Lehrkraft vorher prüfen, ob eine schräge Leiste in die Löcher passt.\n\nDifferenzierung\n– Basis: größere Bauteile, vormontierter Winkel, Hilfekarte, Ankreuzen und Zeichnen statt Schreiben.\n– Erweitert: zweite Lösung vergleichen, Fünfeck mit zwei Streben, Begründung aufschreiben.\n– Sprache: Dreieck, Viereck, Ecke, Strebe, stabil und wackelig mit Modell an die Tafel legen.\n\nSicherheit\n– Schraubendreher nur zum Schrauben benutzen und liegend ablegen, nicht mit der Spitze auf andere zeigen.\n– Kleinteile bleiben in der Schale, nicht in den Mund nehmen.\n– Beim Drücken an den Ecken nicht die Finger zwischen die Leisten stecken.\n\nWenn die Zeit knapp wird\n– Das Dreieck wird vorab montiert, jedes Paar baut nur das Viereck; das Fünfeck entfällt.",
+  "sachanalyse": "Dreieck, Viereck und Strebe\n– Ein Dreieck und ein Viereck werden montiert und auf Stabilität getestet, daraus folgt, das Viereck mit einer Strebe zu stabilisieren [[lpwe26 16]]\n– Die Strebe beziehungsweise die Dreieckskonstruktion ist ein wesentliches Merkmal stabiler Konstruktionen [[lpwe10 19]]\n– Beim Fachwerkhaus werden Träger und Ständer durch mindestens eine Strebe zu einer stabilen Konstruktion [[swk 16]]\nVerbinden und Werkzeug\n– Ein- und Zweilochverschraubung werden durch Belastung verglichen [[lpwe10 19]]\n– Der Schraubendreher muss zur Schraube passen, beim Ansetzen wird gleichmäßig gedrückt und gedreht [[lihhwz]]\n– Eine bewegliche Gelenkverbindung wird durch eine Kontermutter gesichert [[lpwe10 18]]\nKonstruieren als Verfahren\n– Beim Konstruieren werden Lösungen gesucht, verglichen und bewertet, ein Modell gebaut, getestet und verbessert [[swk 37]]\n– Bei der Montage orientieren sich die Kinder an einem Modell oder Bild und halten eine Montagefolge ein [[lpwe26 17]]\n– Nach der Montage wird das Modell anhand der Anforderungen getestet und gegebenenfalls korrigiert [[lpwe10 19]]\nTechnische Objekte\n– Bekannte Objekte wie Gartenzaun, Leiter, Brücke oder Schaukel werden im Modell gestaltet, die Kinder benennen die Anforderungen an die Stabilität [[lpwe10 18]]",
+  "lernvoraussetzungen": "Die Kinder haben schon mit dem Baukasten gebaut und kennen Dreieck und Viereck als Formen. Mit Schraubendreher und Schraubenschlüssel haben sie erste Erfahrungen, manche brauchen noch Hilfe. Das Testen auf Stabilität und die Strebe sind neu.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Dreieck und Viereck benennen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "eine Schraube mit Mutter mit Werkzeug festdrehen",
+     "kb": "methode",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "zu zweit arbeiten und sich abwechseln",
+     "kb": "selbst",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "eine Beobachtung in einem Satz sagen",
+     "kb": "methode",
+     "tz": [
+      2,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Ein wackliges Viereck wird fest, wenn man die Schrauben nur stark genug anzieht."
+    },
+    {
+     "t": "Eine Leiste irgendwo hilft immer, auch wenn sie gerade von Seite zu Seite läuft."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Größere Bauteile, vormontierter Winkel und Hilfekarte für Kinder mit feinmotorischen oder räumlichen Schwierigkeiten",
+     "art": "diff"
+    },
+    {
+     "t": "Fünfeck und zweite Lösung als Zusatz für schnelle Paare",
+     "art": "diff"
+    },
+    {
+     "t": "Wortkarten mit Modell zu Dreieck, Viereck und Strebe an die Tafel",
+     "art": "sprache"
+    },
+    {
+     "t": "Baukastenteile je Paar in Schalen abzählen, Ordnungsdienst vorab festlegen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können nach einem Modell der Lehrkraft sachgerecht ein Dreieck und ein Viereck aus Baukastenteilen montieren.",
+   "Die Schülerinnen und Schüler können durch Drücken an den Ecken mit eigenen Worten den Unterschied in der Stabilität von Dreieck und Viereck beschreiben.",
+   "Die Schülerinnen und Schüler können mit einer zusätzlichen Leiste funktionsgerecht das wacklige Viereck stabilisieren.",
+   "Die Schülerinnen und Schüler können am Bild eines Gartentores begründet die Stelle für eine Strebe einzeichnen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Fest oder wacklig?",
+   "s": {
+    "titel": "Fest oder wacklig?",
+    "groesse": 15,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20480%20210%22%20width%3D%22480%22%20height%3D%22210%22%20font-family%3D%22Arial%2Csans-serif%22%3E%3Cline%20x1%3D%22110%22%20y1%3D%2230%22%20x2%3D%2230%22%20y2%3D%22160%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%2218%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22110%22%20y1%3D%2230%22%20x2%3D%2230%22%20y2%3D%22160%22%20stroke%3D%22%232d6cdf%22%20stroke-width%3D%2213%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%2230%22%20y1%3D%22160%22%20x2%3D%22190%22%20y2%3D%22160%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%2218%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%2230%22%20y1%3D%22160%22%20x2%3D%22190%22%20y2%3D%22160%22%20stroke%3D%22%232d6cdf%22%20stroke-width%3D%2213%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22190%22%20y1%3D%22160%22%20x2%3D%22110%22%20y2%3D%2230%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%2218%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22190%22%20y1%3D%22160%22%20x2%3D%22110%22%20y2%3D%2230%22%20stroke%3D%22%232d6cdf%22%20stroke-width%3D%2213%22%20stroke-linecap%3D%22round%22/%3E%3Ccircle%20cx%3D%22110%22%20cy%3D%2230%22%20r%3D%227%22%20fill%3D%22%236b7486%22/%3E%3Ccircle%20cx%3D%22110%22%20cy%3D%2230%22%20r%3D%222.5%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%2230%22%20cy%3D%22160%22%20r%3D%227%22%20fill%3D%22%236b7486%22/%3E%3Ccircle%20cx%3D%2230%22%20cy%3D%22160%22%20r%3D%222.5%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%22190%22%20cy%3D%22160%22%20r%3D%227%22%20fill%3D%22%236b7486%22/%3E%3Ccircle%20cx%3D%22190%22%20cy%3D%22160%22%20r%3D%222.5%22%20fill%3D%22%23fff%22/%3E%3Ctext%20x%3D%22110%22%20y%3D%22200%22%20text-anchor%3D%22middle%22%20font-size%3D%2224%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3EDreieck%3C/text%3E%3Cline%20x1%3D%22300%22%20y1%3D%2230%22%20x2%3D%22440%22%20y2%3D%2230%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%2218%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22300%22%20y1%3D%2230%22%20x2%3D%22440%22%20y2%3D%2230%22%20stroke%3D%22%23e0523f%22%20stroke-width%3D%2213%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22440%22%20y1%3D%2230%22%20x2%3D%22440%22%20y2%3D%22160%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%2218%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22440%22%20y1%3D%2230%22%20x2%3D%22440%22%20y2%3D%22160%22%20stroke%3D%22%23e0523f%22%20stroke-width%3D%2213%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22440%22%20y1%3D%22160%22%20x2%3D%22300%22%20y2%3D%22160%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%2218%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22440%22%20y1%3D%22160%22%20x2%3D%22300%22%20y2%3D%22160%22%20stroke%3D%22%23e0523f%22%20stroke-width%3D%2213%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22300%22%20y1%3D%22160%22%20x2%3D%22300%22%20y2%3D%2230%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%2218%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22300%22%20y1%3D%22160%22%20x2%3D%22300%22%20y2%3D%2230%22%20stroke%3D%22%23e0523f%22%20stroke-width%3D%2213%22%20stroke-linecap%3D%22round%22/%3E%3Ccircle%20cx%3D%22300%22%20cy%3D%2230%22%20r%3D%227%22%20fill%3D%22%236b7486%22/%3E%3Ccircle%20cx%3D%22300%22%20cy%3D%2230%22%20r%3D%222.5%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%22440%22%20cy%3D%2230%22%20r%3D%227%22%20fill%3D%22%236b7486%22/%3E%3Ccircle%20cx%3D%22440%22%20cy%3D%2230%22%20r%3D%222.5%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%22440%22%20cy%3D%22160%22%20r%3D%227%22%20fill%3D%22%236b7486%22/%3E%3Ccircle%20cx%3D%22440%22%20cy%3D%22160%22%20r%3D%222.5%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%22300%22%20cy%3D%22160%22%20r%3D%227%22%20fill%3D%22%236b7486%22/%3E%3Ccircle%20cx%3D%22300%22%20cy%3D%22160%22%20r%3D%222.5%22%20fill%3D%22%23fff%22/%3E%3Ctext%20x%3D%22370%22%20y%3D%22200%22%20text-anchor%3D%22middle%22%20font-size%3D%2224%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3EViereck%3C/text%3E%3C/svg%3E",
+     "ratio": 0.4375,
+     "breite": 62,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
+    },
+    {
+     "zellen": [
+      [
+       "Beim Drücken",
+       "bleibt fest",
+       "wackelt"
+      ],
+      [
+       "Dreieck",
+       "[X]",
+       ""
+      ],
+      [
+       "Viereck",
+       "",
+       "[X]"
+      ]
+     ],
+     "zl": 3,
+     "sp": 3,
+     "kopf": true,
+     "zh": 10,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Was passiert beim Viereck, wenn du drückst?",
+     "loesung": "Es wird schief. Die Ecken drehen sich.",
+     "niveau": 1,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Mach das Viereck fest. Zeichne deine Leiste ein.",
+     "loesung": "Eine schräge Leiste von einer Ecke zur gegenüberliegenden Ecke.",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20220%20220%22%20width%3D%22220%22%20height%3D%22220%22%20font-family%3D%22Arial%2Csans-serif%22%3E%3Cline%20x1%3D%2220%22%20y1%3D%2220%22%20x2%3D%22200%22%20y2%3D%2220%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%2218%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%2220%22%20y1%3D%2220%22%20x2%3D%22200%22%20y2%3D%2220%22%20stroke%3D%22%23e0523f%22%20stroke-width%3D%2213%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22200%22%20y1%3D%2220%22%20x2%3D%22200%22%20y2%3D%22200%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%2218%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22200%22%20y1%3D%2220%22%20x2%3D%22200%22%20y2%3D%22200%22%20stroke%3D%22%23e0523f%22%20stroke-width%3D%2213%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22200%22%20y1%3D%22200%22%20x2%3D%2220%22%20y2%3D%22200%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%2218%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22200%22%20y1%3D%22200%22%20x2%3D%2220%22%20y2%3D%22200%22%20stroke%3D%22%23e0523f%22%20stroke-width%3D%2213%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%2220%22%20y1%3D%22200%22%20x2%3D%2220%22%20y2%3D%2220%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%2218%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%2220%22%20y1%3D%22200%22%20x2%3D%2220%22%20y2%3D%2220%22%20stroke%3D%22%23e0523f%22%20stroke-width%3D%2213%22%20stroke-linecap%3D%22round%22/%3E%3Ccircle%20cx%3D%2220%22%20cy%3D%2220%22%20r%3D%227%22%20fill%3D%22%236b7486%22/%3E%3Ccircle%20cx%3D%2220%22%20cy%3D%2220%22%20r%3D%222.5%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%22200%22%20cy%3D%2220%22%20r%3D%227%22%20fill%3D%22%236b7486%22/%3E%3Ccircle%20cx%3D%22200%22%20cy%3D%2220%22%20r%3D%222.5%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%22200%22%20cy%3D%22200%22%20r%3D%227%22%20fill%3D%22%236b7486%22/%3E%3Ccircle%20cx%3D%22200%22%20cy%3D%22200%22%20r%3D%222.5%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%2220%22%20cy%3D%22200%22%20r%3D%227%22%20fill%3D%22%236b7486%22/%3E%3Ccircle%20cx%3D%2220%22%20cy%3D%22200%22%20r%3D%222.5%22%20fill%3D%22%23fff%22/%3E%3C/svg%3E",
+     "ratio": 1,
+     "breite": 45,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Das Tor steht wieder",
+   "s": {
+    "titel": "Das Tor steht wieder",
+    "groesse": 15,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20560%20246%22%20width%3D%22560%22%20height%3D%22246%22%20font-family%3D%22Arial%2Csans-serif%22%3E%3Cline%20x1%3D%2260%22%20y1%3D%2230%22%20x2%3D%22250%22%20y2%3D%2230%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%2218%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%2260%22%20y1%3D%2230%22%20x2%3D%22250%22%20y2%3D%2230%22%20stroke%3D%22%23e0523f%22%20stroke-width%3D%2213%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22250%22%20y1%3D%2230%22%20x2%3D%22215%22%20y2%3D%22200%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%2218%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22250%22%20y1%3D%2230%22%20x2%3D%22215%22%20y2%3D%22200%22%20stroke%3D%22%23e0523f%22%20stroke-width%3D%2213%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22215%22%20y1%3D%22200%22%20x2%3D%2225%22%20y2%3D%22200%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%2218%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22215%22%20y1%3D%22200%22%20x2%3D%2225%22%20y2%3D%22200%22%20stroke%3D%22%23e0523f%22%20stroke-width%3D%2213%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%2225%22%20y1%3D%22200%22%20x2%3D%2260%22%20y2%3D%2230%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%2218%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%2225%22%20y1%3D%22200%22%20x2%3D%2260%22%20y2%3D%2230%22%20stroke%3D%22%23e0523f%22%20stroke-width%3D%2213%22%20stroke-linecap%3D%22round%22/%3E%3Ccircle%20cx%3D%2260%22%20cy%3D%2230%22%20r%3D%227%22%20fill%3D%22%236b7486%22/%3E%3Ccircle%20cx%3D%2260%22%20cy%3D%2230%22%20r%3D%222.5%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%22250%22%20cy%3D%2230%22%20r%3D%227%22%20fill%3D%22%236b7486%22/%3E%3Ccircle%20cx%3D%22250%22%20cy%3D%2230%22%20r%3D%222.5%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%22215%22%20cy%3D%22200%22%20r%3D%227%22%20fill%3D%22%236b7486%22/%3E%3Ccircle%20cx%3D%22215%22%20cy%3D%22200%22%20r%3D%222.5%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%2225%22%20cy%3D%22200%22%20r%3D%227%22%20fill%3D%22%236b7486%22/%3E%3Ccircle%20cx%3D%2225%22%20cy%3D%22200%22%20r%3D%222.5%22%20fill%3D%22%23fff%22/%3E%3Ctext%20x%3D%22140%22%20y%3D%22238%22%20text-anchor%3D%22middle%22%20font-size%3D%2224%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3ETor%3C/text%3E%3Cline%20x1%3D%22330%22%20y1%3D%22110%22%20x2%3D%22430%22%20y2%3D%2230%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%2218%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22330%22%20y1%3D%22110%22%20x2%3D%22430%22%20y2%3D%2230%22%20stroke%3D%22%232d6cdf%22%20stroke-width%3D%2213%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22430%22%20y1%3D%2230%22%20x2%3D%22530%22%20y2%3D%22110%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%2218%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22430%22%20y1%3D%2230%22%20x2%3D%22530%22%20y2%3D%22110%22%20stroke%3D%22%232d6cdf%22%20stroke-width%3D%2213%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22530%22%20y1%3D%22110%22%20x2%3D%22490%22%20y2%3D%22200%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%2218%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22530%22%20y1%3D%22110%22%20x2%3D%22490%22%20y2%3D%22200%22%20stroke%3D%22%232d6cdf%22%20stroke-width%3D%2213%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22490%22%20y1%3D%22200%22%20x2%3D%22370%22%20y2%3D%22200%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%2218%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22490%22%20y1%3D%22200%22%20x2%3D%22370%22%20y2%3D%22200%22%20stroke%3D%22%232d6cdf%22%20stroke-width%3D%2213%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22370%22%20y1%3D%22200%22%20x2%3D%22330%22%20y2%3D%22110%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%2218%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22370%22%20y1%3D%22200%22%20x2%3D%22330%22%20y2%3D%22110%22%20stroke%3D%22%232d6cdf%22%20stroke-width%3D%2213%22%20stroke-linecap%3D%22round%22/%3E%3Ccircle%20cx%3D%22330%22%20cy%3D%22110%22%20r%3D%227%22%20fill%3D%22%236b7486%22/%3E%3Ccircle%20cx%3D%22330%22%20cy%3D%22110%22%20r%3D%222.5%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%22430%22%20cy%3D%2230%22%20r%3D%227%22%20fill%3D%22%236b7486%22/%3E%3Ccircle%20cx%3D%22430%22%20cy%3D%2230%22%20r%3D%222.5%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%22530%22%20cy%3D%22110%22%20r%3D%227%22%20fill%3D%22%236b7486%22/%3E%3Ccircle%20cx%3D%22530%22%20cy%3D%22110%22%20r%3D%222.5%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%22490%22%20cy%3D%22200%22%20r%3D%227%22%20fill%3D%22%236b7486%22/%3E%3Ccircle%20cx%3D%22490%22%20cy%3D%22200%22%20r%3D%222.5%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%22370%22%20cy%3D%22200%22%20r%3D%227%22%20fill%3D%22%236b7486%22/%3E%3Ccircle%20cx%3D%22370%22%20cy%3D%22200%22%20r%3D%222.5%22%20fill%3D%22%23fff%22/%3E%3Ctext%20x%3D%22430%22%20y%3D%22238%22%20text-anchor%3D%22middle%22%20font-size%3D%2224%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3EF%C3%BCnfeck%3C/text%3E%3C/svg%3E",
+     "ratio": 0.4393,
+     "breite": 82,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
+    },
+    {
+     "anw": "Das Tor ist schief. Zeichne eine Strebe in das Tor.",
+     "loesung": "Eine Leiste schräg von Ecke zu Ecke.",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Schreibe fertig: Mit der Strebe entstehen …",
+     "loesung": "… zwei Dreiecke. Dreiecke bleiben fest.",
+     "niveau": 2,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Wie viele Streben braucht das Fünfeck? Zeichne sie ein und baue nach.",
+     "loesung": "Zwei Streben, zum Beispiel von der Spitze zu den beiden unteren Ecken.",
+     "niveau": 3,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "text": "So gut kann ich Formen fest machen:",
+     "art": "sterne",
+     "typ": "selbst"
+    }
+   ]
+  }
+ ]
+}

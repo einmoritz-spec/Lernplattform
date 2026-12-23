@@ -1,0 +1,527 @@
+{
+ "thema": "sachunterricht/experimentieren",
+ "titel": "Ist das fair? Wie weit rollt das Auto und woran liegt das?",
+ "kurz": "Die Kinder entlarven einen unfairen Versuch, planen eigene faire Versuche mit Spielzeugauto und Rampe und vergleichen Vermutung und Messwerte.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Vermutungen mit einem fairen Versuch prüfen und diskutieren",
+  "grobMeta": {
+   "th": [
+    "methode",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th15-s-13",
+    "t": "Vermutungen der Mitschüler prüfen und diskutieren"
+   }
+  },
+  "kinderziel": "Heute prüfen wir eine Vermutung so, dass der Versuch fair ist: Wir ändern nur eine Sache.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an einem absichtlich unfairen Versuch",
+     "mass": "mit eigenen Worten",
+     "inhalt": "zwei Gründe, weshalb das Ergebnis nichts beweist,",
+     "op": "nennen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit Bildkarten zu Auto, Rampe und Anschieben",
+     "erw": "mit dem Vorschlag, wie man den Versuch reparieren kann"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit dem Forschungsplan",
+     "mass": "fair",
+     "inhalt": "einen Versuch zur eigenen Frage, bei dem nur eine Sache verändert wird,",
+     "op": "planen"
+    },
+    "th": [
+     "methode",
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit einer Fragekarte, auf der die beiden Einstellungen schon stehen",
+     "erw": "mit einer selbst gefundenen Frage und einer begründeten Vermutung"
+    },
+    "quelle": {
+     "id": "pr-nawi-dah2",
+     "t": "die Bedeutung von gezielter Parametervariation bei Versuchen verstehen und solche Variablenveränderungen selbstständig durchführen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit dem Maßband",
+     "mass": "vom Ende der Rampe aus",
+     "inhalt": "die Rollweite eines Spielzeugautos in Zentimetern",
+     "op": "messen"
+    },
+    "th": [
+     "methode",
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit einer Klebemarke am Ende der Rampe und Vorlesen durch ein Partnerkind",
+     "erw": "mit drei Messungen je Einstellung und dem Vergleich der Werte"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "anhand der Messwerte",
+     "mass": "ehrlich",
+     "inhalt": "die eigene Vermutung mit dem Ergebnis",
+     "op": "vergleichen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Meine Vermutung stimmt (nicht), weil …“",
+     "erw": "mit der Prüfung, ob die Messwerte knapp beieinanderliegen und was das bedeutet"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in der Forschergruppe",
+     "mass": "zuverlässig",
+     "inhalt": "eine feste Aufgabe als Starter, Messer, Schreiber oder Prüfer",
+     "op": "übernehmen"
+    },
+    "th": [
+     "sozial",
+     "selbst"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit einer Rollenkarte mit Bild",
+     "erw": "mit dem Amt, am Ende auch die Fairness zu prüfen und zu begründen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 12,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Baut zwei Rampen auf: eine flache aus einem Buch, eine hohe aus drei Büchern. Setzt auf die hohe ein großes Auto und gibt ihm einen Schubs, auf die flache ein kleines Auto ohne Schubs.\nVerkündet übertrieben: „Bewiesen! Die hohe Rampe bringt ein Auto viel weiter.“ Wartet.\nFragt: „Glaubt ihr mir? Warum nicht?“ Schreibt die Einwände an die Tafel.",
+    "kinder": "Beobachten und widersprechen, zum Beispiel „Du hast geschubst“ oder „Das sind verschiedene Autos“.\nBegründen, warum man so nicht weiß, woran der Unterschied lag.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "zwei Bretter oder Pappen, Bücher, ein großes und ein kleines Spielzeugauto"
+     }
+    ],
+    "kommentar": "Ein Versuch, der sichtbar unfair ist, weckt Widerspruch. Die Kinder finden die Regel selbst, bevor sie benannt wird."
+   },
+   {
+    "phase": "Hinführung",
+    "min": 12,
+    "soz": [
+     "kl",
+     "ga"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Brainstorming",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Stellt die Forscherfrage: „Wovon hängt ab, wie weit ein Auto rollt?“\nSammelt Vermutungen: Höhe der Rampe, Gewicht, Boden.\nHält die Regel fest: Beim fairen Versuch ändern wir nur eine Sache. Alles andere bleibt gleich.\nZeigt eine Fairness-Probe: „Ich ändere die Höhe. Was muss gleich bleiben?“",
+    "kinder": "Nennen Vermutungen und tauschen sich zu zweit aus.\nAntworten: „Das gleiche Auto, der gleiche Boden, nicht schubsen, gleiche Startstelle.“\nWiederholen die Regel.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel mit Forscherfrage und Fairness-Regel"
+     }
+    ],
+    "kommentar": "Vorher sichtbar gemachte Regeln entlasten beim Planen. Kinder wenden die Regel selten von selbst an, mit direkter Anleitung lässt sie sich aber lernen [[sodkoe11 23]]."
+   },
+   {
+    "phase": "Planen und forschen",
+    "min": 30,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2,
+     3,
+     5
+    ],
+    "lehrer": "Verteilt die Fragekarten: Höhe (ein Buch oder drei Bücher), Gewicht (ohne oder mit Knete), Boden (Fußboden oder Teppich). Schnelle Gruppen dürfen eine eigene Frage finden.\nBespricht die Rollen und lässt jede Gruppe erst den Plan zeigen, bevor sie Material holt.\nFragt während der Arbeit: „Was ändert ihr? Was bleibt gleich? Wie oft messt ihr?“",
+    "kinder": "Schreiben Frage, Vermutung und Plan auf das Blatt und zeigen ihn vor.\nMessen dreimal mit Einstellung A und dreimal mit Einstellung B, das Auto wird nur losgelassen.\nTragen die Werte in die Tabelle ein und vergleichen mit der Vermutung.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe: ein Spielzeugauto, Pappe als Rampe, drei gleich dicke Bücher, Maßband, Klebeband, Knete, Teppichstück"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Jede Gruppe ändert eine andere Sache, so entstehen echte Fragen mit unterschiedlichem Anspruch. Die Plankontrolle vor dem Material verhindert blindes Ausprobieren. Dreimal messen zeigt, dass einzelne Werte schwanken.",
+    "auftrag": [
+     "30 Minuten",
+     "Plant, führt euren Versuch durch und messt dreimal je Einstellung.",
+     "In der Gruppe mit den Rollen Starter, Messer, Schreiber, Prüfer",
+     "Fragekarte, Fairness-Regel an der Tafel, Bild auf dem Blatt",
+     "Fertig, wenn alle sechs Messwerte stehen und die Antwort geschrieben ist.",
+     "Prüft mit der Fairness-Regel: Haben wir nur eine Sache geändert?",
+     "Blatt „Unser fairer Versuch“"
+    ]
+   },
+   {
+    "phase": "Sicherung",
+    "min": 16,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Bittet drei Gruppen mit verschiedenen Fragen, ihr Ergebnis mit Versuchsaufbau vorzustellen.\nImpulse: „War der Versuch fair? Was ist gleich, was ist anders? Gilt das auch bei einem anderen Auto?“\nBewertet ein überraschendes Ergebnis nicht, sondern fragt: „Was müssten wir noch einmal prüfen?“\nSchreibt die Ergebnisse als „Das haben wir herausgefunden“ an die Tafel.",
+    "kinder": "Zeigen ihren Aufbau und nennen Werte, zum Beispiel „Mit drei Büchern war das Auto viel weiter“.\nPrüfen die Fairness der anderen Gruppen und nennen, was noch offen ist.\nÄußern, ob ihre Vermutung gestimmt hat oder nicht.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "ein Aufbau zum Nachmachen für die Klasse"
+     }
+    ],
+    "kommentar": "Ergebnisse werden als Belege besprochen und dürfen der Vermutung widersprechen. Erst wenn Kinder das bemerken, kann sich eine Vorstellung verändern."
+   },
+   {
+    "phase": "Übung",
+    "min": 12,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Stellt das zweite Blatt vor, liest bei Bedarf das erste Beispiel vor.\nWeist auf die Sterne hin und lässt die Kinder wählen.",
+    "kinder": "Entscheiden bei vier Versuchen, ob sie fair sind.\nPlanen bei der Sternaufgabe einen fairen Versuch zu einer neuen Frage.\nVergleichen mit dem Partnerkind und begründen.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     }
+    ],
+    "kommentar": "Die neuen Situationen zeigen, ob die Kinder die Regel vom Auto auf andere Versuche übertragen können.",
+    "auftrag": [
+     "10 Minuten",
+     "Kreuze an, ob der Versuch fair ist, und löse eine Sternaufgabe.",
+     "Zuerst allein, dann mit dem Partnerkind",
+     "Fairness-Regel an der Tafel",
+     "Fertig, wenn alle Kreuze stehen und eine Sternaufgabe gelöst ist.",
+     "Vergleiche mit dem Partnerkind, strittige Fälle klären wir gemeinsam.",
+     "Blatt „Fair oder unfair?“"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4,
+     5
+    ],
+    "lehrer": "Fragt: „Was haben wir herausgefunden? Wie haben wir es herausgefunden? Was fehlt noch?“\nLässt mit dem Daumen einschätzen: „Ich kann erklären, was einen Versuch fair macht.“",
+    "kinder": "Antworten in ganzen Sätzen, nennen, was gut lief und was schwierig war, etwa beim Loslassen ohne Schubs.\nSchätzen sich ein.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel mit den drei Fragen"
+     }
+    ],
+    "kommentar": "Der Blick auf das Vorgehen macht die Arbeitsweise bewusst, die auch bei anderen Fragen nützt. Die Daumenprobe zeigt, wer in der nächsten Stunde Hilfe braucht."
+   }
+  ],
+  "material": "Je Gruppe (4 Kinder): ein Spielzeugauto, eine Pappe oder ein Brett als Rampe (etwa 50 cm), drei gleich dicke Bücher, Maßband, Klebeband für die Marken am Rampenende und am Haltepunkt, Knete, ein Stück Teppich, Rollenkarten, Fragekarte, Bildkarten zu Auto, Rampe und Anschieben\nFür die Lehrkraft: ein großes und ein kleines Auto, zwei Rampen\nVorher ausprobieren: Ob das Auto bei der gewählten Höhe im Raum genug Platz zum Ausrollen hat.",
+  "notizen": "Didaktischer Schwerpunkt\n– Die Stunde übt eine einzige Regel: Beim fairen Versuch ändert sich nur eine Sache. Das Auto ist nur der Anlass, Reibung und Schwerkraft werden nicht erklärt.\n– Vermutungen werden nicht früh bewertet, sie müssen sich an den Messwerten bewähren [[hart13 13]].\n\nDifferenzierung\n– Basis: Fragekarte mit beiden Einstellungen, Rollenkarten, Satzanfänge, Gruppe Höhe (deutliches Ergebnis).\n– Erweitert: eigene Frage, dritte Einstellung, Frage nach der Genauigkeit der Messwerte.\n– Gruppe Gewicht kann nur kleine Unterschiede sehen. Das ist gewollt und ein guter Anlass, über mehrmaliges Messen zu sprechen.\n\nSicherheit\n– Gearbeitet wird am Boden in festen Bahnen, Laufwege bleiben frei.\n– Die Autos werden nur losgelassen, nicht geworfen oder geschoben.\n\nWenn die Zeit knapp wird\n– Zwei Messungen je Einstellung reichen, die Übung beginnt mit den zwei ersten Fällen.",
+  "sachanalyse": "Experimentieren als Arbeitsweise\n– Beim Experimentieren steht am Anfang eine echte Frage oder Vermutung der Kinder, es folgen Planen, Ausführen, Beobachten und Beantworten [[hart13 5]]\n– Eine echte Hypothese ist bei Schülerexperimenten nicht nötig, wohl aber Vermutungen und Überlegungen, wie man sie prüft [[hart13 5]]\n– Hartinger u. a. unterscheiden Laborieren, Versuche durchführen, Experimentieren und Explorieren [[hart13 4–5]]\n\nVariablenkontrolle\n– Zwischen zwei Durchgängen wird nur eine Variable verändert, alle anderen bleiben gleich [[leuch17 48–49]]\n– Nach Inhelder und Piaget setzen Sieben- bis Neunjährige die Strategie beim Spielzeugauto auf der schiefen Ebene nicht von selbst ein [[leuch17 49]]\n– Spontan angewendet wird die Strategie im Grundschulalter von etwa 35 %, mit direkter Instruktion lässt sie sich mit wenig Zeitaufwand trainieren [[sodkoe11 23]]\n– Vorgegebene Versuche gezielt verändern zu lassen macht die eine geänderte Bedingung deutlich [[hart13 13]]\n\nVermutung und Ergebnis\n– Ergebnisse, die der Ausgangsvorstellung widersprechen, werden oft nicht bemerkt. Das Bemerken ist Voraussetzung für einen begrifflichen Wandel [[sodkoe11 22]]\n– Passt ein Ergebnis nicht zur Vermutung, muss die Vorstellung verändert werden [[leuch17 49–50]]\n– Die Lehrkraft moderiert, fordert Begründungen ein und teilt Äußerungen nicht früh in richtig und falsch [[hart13 13]]\n– Gemeint ist mit aktivem Lernen die geistige Auseinandersetzung mit der Sache, nicht bloßes Tätigsein [[kleickm12 7]]",
+  "lernvoraussetzungen": "Die Kinder haben schon Versuche nach Anleitung durchgeführt und können Längen mit dem Maßband messen. Selbst zu planen und dabei nur eine Sache zu verändern, ist für die meisten neu. Arbeiten in Gruppen mit Rollen ist angebahnt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Längen mit dem Maßband in Zentimetern messen",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "eine Vermutung in einem Satz formulieren",
+     "kb": "methode",
+     "tz": [
+      2,
+      4
+     ]
+    },
+    {
+     "t": "in einer Gruppe Aufgaben absprechen",
+     "kb": "selbst",
+     "tz": [
+      5
+     ]
+    },
+    {
+     "t": "Messwerte in eine Tabelle eintragen",
+     "kb": "methode",
+     "tz": [
+      3,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Man muss nur möglichst viel verändern, dann sieht man einen großen Unterschied."
+    },
+    {
+     "t": "Ergebnisse, die nicht zur eigenen Vermutung passen, werden übersehen oder zurechtgebogen.",
+     "b": [
+      "sodkoe11",
+      "22"
+     ]
+    },
+    {
+     "t": "Einmal messen reicht."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Fragekarten mit festen Einstellungen für unsichere Gruppen",
+     "art": "diff"
+    },
+    {
+     "t": "Offene Frage und dritte Einstellung für schnelle Gruppen",
+     "art": "diff"
+    },
+    {
+     "t": "Satzmuster „Wir ändern nur …, gleich bleibt …“ an der Tafel",
+     "art": "sprache"
+    },
+    {
+     "t": "Bahnen am Boden vorher mit Klebeband markieren",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann an einem absichtlich unfairen Versuch mit eigenen Worten zwei Gründe, weshalb das Ergebnis nichts beweist, nennen.",
+   "Der Schüler kann mit dem Forschungsplan fair einen Versuch zur eigenen Frage, bei dem nur eine Sache verändert wird, planen.",
+   "Der Schüler kann mit dem Maßband vom Ende der Rampe aus die Rollweite eines Spielzeugautos in Zentimetern messen.",
+   "Der Schüler kann anhand der Messwerte ehrlich die eigene Vermutung mit dem Ergebnis vergleichen.",
+   "Der Schüler kann in der Forschergruppe zuverlässig eine feste Aufgabe als Starter, Messer, Schreiber oder Prüfer übernehmen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Unser fairer Versuch",
+   "s": {
+    "titel": "Unser fairer Versuch",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NDAgMjYwIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiI+CjxsaW5lIHgxPSIyMCIgeTE9IjIxMCIgeDI9IjYyMCIgeTI9IjIxMCIgc3Ryb2tlPSIjNTU1IiBzdHJva2Utd2lkdGg9IjQiLz4KPGcgZmlsbD0iI2NmZTBmMiIgc3Ryb2tlPSIjM2Q1YTgwIiBzdHJva2Utd2lkdGg9IjMiPjxyZWN0IHg9IjQwIiB5PSIxODAiIHdpZHRoPSIxMDAiIGhlaWdodD0iMzAiLz48cmVjdCB4PSI0MCIgeT0iMTUwIiB3aWR0aD0iMTAwIiBoZWlnaHQ9IjMwIi8+PHJlY3QgeD0iNDAiIHk9IjEyMCIgd2lkdGg9IjEwMCIgaGVpZ2h0PSIzMCIvPjwvZz4KPHBhdGggZD0iTTYwIDExNiBMMjkwIDIwNyIgc3Ryb2tlPSIjOGE2ZDNiIiBzdHJva2Utd2lkdGg9IjEwIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoODQgMTA4KSByb3RhdGUoMjEuNikiPjxyZWN0IHg9IjAiIHk9Ii0zMCIgd2lkdGg9IjYyIiBoZWlnaHQ9IjIyIiByeD0iOCIgZmlsbD0iI2Q5NTM0ZiIgc3Ryb2tlPSIjMzMzIiBzdHJva2Utd2lkdGg9IjIiLz48Y2lyY2xlIGN4PSIxNCIgY3k9Ii02IiByPSI5IiBmaWxsPSIjMzMzIi8+PGNpcmNsZSBjeD0iNDgiIGN5PSItNiIgcj0iOSIgZmlsbD0iIzMzMyIvPjwvZz4KPGxpbmUgeDE9IjI5MCIgeTE9IjE5NiIgeDI9IjI5MCIgeTI9IjIzNiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjMiLz48bGluZSB4MT0iNTQwIiB5MT0iMTk2IiB4Mj0iNTQwIiB5Mj0iMjM2IiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMyIvPgo8cGF0aCBkPSJNMjk0IDIyOCBMNTM2IDIyOCIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1kYXNoYXJyYXk9IjggNiIvPgo8ZyBmb250LXNpemU9IjI2IiBmaWxsPSIjMTExIj48dGV4dCB4PSIxNTAiIHk9IjEwMCI+UmFtcGUgYXVzIFBhcHBlPC90ZXh0Pjx0ZXh0IHg9IjQwIiB5PSIyNDQiPkLDvGNoZXI8L3RleHQ+PHRleHQgeD0iMjM2IiB5PSIyNTYiPk1lc3NzdGFydDwvdGV4dD48dGV4dCB4PSI1MTUiIHk9IjI1NiI+U3RvcHA8L3RleHQ+PHRleHQgeD0iMzUyIiB5PSIxOTYiPm1lc3NlbiAoY20pPC90ZXh0PjwvZz48L3N2Zz4=",
+     "ratio": 0.406,
+     "breite": 68,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
+    },
+    {
+     "zellen": [
+      [
+       "Unsere Frage",
+       ""
+      ],
+      [
+       "Wir vermuten",
+       ""
+      ],
+      [
+       "Wir ändern nur",
+       ""
+      ],
+      [
+       "Gleich bleibt",
+       ""
+      ]
+     ],
+     "zl": 4,
+     "sp": 2,
+     "kopf": false,
+     "zh": 12,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "text": "**Messt:** Lasst das Auto oben an derselben Stelle nur los. Messt in cm, wie weit es vom Ende der Rampe rollt.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "zellen": [
+      [
+       "Messung",
+       "Einstellung A",
+       "Einstellung B"
+      ],
+      [
+       "1",
+       "",
+       ""
+      ],
+      [
+       "2",
+       "",
+       ""
+      ],
+      [
+       "3",
+       "",
+       ""
+      ]
+     ],
+     "zl": 4,
+     "sp": 3,
+     "kopf": true,
+     "zh": 9,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Stimmt eure Vermutung? Schreibt mit „weil“.",
+     "loesung": "Offen. Zum Beispiel: Unsere Vermutung stimmt, weil das Auto bei drei Büchern jedes Mal weiter gerollt ist.",
+     "niveau": 1,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Warum war euer Versuch fair?",
+     "loesung": "Wir haben nur eine Sache geändert. Alles andere war gleich.",
+     "niveau": 2,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Fair oder unfair?",
+   "s": {
+    "titel": "Fair oder unfair?",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "anw": "Ist der Versuch fair? Kreuze an.",
+     "text": "Höhe: gleiches Auto, gleicher Boden, ein Buch oder drei Bücher.\n+ fair\n- unfair\nBoden: Teppich mit leichtem Auto, Fliesen mit schwerem Auto.\n- fair\n+ unfair\nSchwimmen: ein großer Holzklotz und eine kleine Eisenkugel.\n- fair\n+ unfair\nPflanzen: gleiche Erde, gleiches Wasser, eine steht im Licht, eine im Dunkeln.\n+ fair\n- unfair",
+     "nebeneinander": true,
+     "typ": "auswahl"
+    },
+    {
+     "anw": "Wähle einen unfairen Versuch von oben. Was musst du ändern?",
+     "loesung": "Zum Beispiel beim Boden: Auf beiden Böden das gleiche Auto verwenden. Dann ändert sich nur der Boden.",
+     "niveau": 2,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Schmilzt ein Eiswürfel am Fenster schneller als im Schrank? Plane einen fairen Versuch.",
+     "loesung": "Zwei gleich große Eiswürfel in gleichen Schalen. Nur der Ort ist verschieden. Gleichzeitig beginnen und die Zeit messen.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

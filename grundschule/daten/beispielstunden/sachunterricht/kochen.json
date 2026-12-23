@@ -1,0 +1,535 @@
+{
+ "thema": "sachunterricht/kochen",
+ "titel": "Mit Kralle und zwei Löffeln: Wir machen Knabbergemüse",
+ "kurz": "Die Kinder machen sich startklar, schneiden mit dem Krallengriff und bereiten in Gruppen Knabbergemüse mit Schnittlauchquark zu.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Maßnahmen zur gesunden Lebensweise beim Zubereiten von Essen ableiten und nennen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th15-s-2",
+    "t": "Maßnahmen zur gesunden Lebensweise ableiten und nennen"
+   }
+  },
+  "kinderziel": "Heute schneiden wir sicher und sauber und machen zusammen einen Knabberteller.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "vor dem Kochen mit der Startklar-Liste",
+     "mass": "vollständig",
+     "inhalt": "sich selbst auf Sauberkeit",
+     "op": "überprüfen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit den Bildern auf der Startklar-Seite und einem Partnerkind",
+     "erw": "und bei einem Partnerkind begründen, warum ein Punkt wichtig ist"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Schneiden des Gemüses",
+     "mass": "sicher",
+     "inhalt": "den Krallengriff",
+     "op": "anwenden"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "bei weichem Gemüse wie Gurke und Paprika, mit Kralle auf dem Brett",
+     "erw": "auch bei Möhren, die erst mit Hilfe geteilt und dann in Streifen geschnitten werden"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit dem Bildrezept",
+     "mass": "im Team",
+     "inhalt": "den Schnittlauchquark und den Knabberteller",
+     "op": "zubereiten"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den Bildern zum Rezept und einer festen Aufgabe",
+     "erw": "und dabei die Zutaten für die ganze Klasse berechnen und die Aufgaben selbstständig verteilen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Beispiel der Chefkochprobe",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum man dafür zwei Löffel braucht"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Mit zwei Löffeln, damit …“",
+     "erw": "und eine zweite Regel aus der Küche mit Grund nennen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [],
+    "lehrer": "Legt ein Küchenmesser, ein Schneidebrett, eine Möhre und einen Löffel auf ein Tuch.\nFragt: „Heute kochen wir. Was müssen wir wissen, damit es sicher und sauber zugeht?“\nSammelt Regeln an der Tafel in zwei Spalten: sauber und sicher.",
+    "kinder": "Nennen Regeln, die sie von zu Hause kennen, zum Beispiel „Hände waschen“ oder „Nicht in den Finger schneiden“.\nOrdnen die Regeln einer Spalte zu.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Küchenmesser, Schneidebrett, Möhre, Löffel auf einem Tuch"
+     }
+    ],
+    "kommentar": "Die Kinder leiten die Regeln aus der Sache selbst ab. So wirken sie später nicht wie Verbote von außen."
+   },
+   {
+    "phase": "Hinführung: startklar",
+    "min": 12,
+    "soz": [
+     "kl",
+     "ga"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Vormachen",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zeigt an der Wand die Bilderseite „Startklar?“ aus den Materialien der App und geht die sieben Fragen mit den Kindern durch.\nMacht die Schritte des Händewaschens als Trockenübung vor und lässt sie nachmachen.\nSchickt die Gruppen nacheinander zum Waschbecken, während die anderen die Reihenfolge auf dem Blatt ordnen.",
+    "kinder": "Prüfen sich selbst: Ringe und Uhr ab, Haare zusammen, Ärmel hoch, Schürze, Geschirrtuch.\nMachen die Waschschritte nach und waschen die Hände mit Seife.\nNummerieren die Schritte auf dem Blatt.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Bilderseite „Startklar?“ (BZfE, Fit für die Küche, Einheit 2) zum Zeigen"
+     },
+     {
+      "typ": "frei",
+      "name": "Seife, Nagelbürsten, saubere Tücher, Schürzen"
+     },
+     {
+      "typ": "werkz",
+      "ref": "ablauf",
+      "name": "Ablaufplan"
+     }
+    ],
+    "kommentar": "Die Trockenübung entlastet, bevor Wasser im Spiel ist. Die Zahlenfolge sichert, dass Kinder die Schritte nicht nur nachahmen, sondern sich merken.",
+    "auftrag": [
+     "8 Minuten",
+     "Prüfe dich mit dem Startklar-Check, wasche die Hände und nummeriere die Schritte.",
+     "Allein, mit dem Partnerkind kontrollieren",
+     "Startklar-Bilder an der Wand, Lehrkraft am Waschbecken",
+     "Fertig, wenn die Hände sauber und die Schritte nummeriert sind.",
+     "Zeige dem Partnerkind deine Hände und die Reihenfolge.",
+     "Startklar-Check und Händewaschen"
+    ]
+   },
+   {
+    "phase": "Vormachen: Kralle",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Legt ein feuchtes Tuch unter das Brett und zeigt: „Das Brett rutscht nicht.“\nFormt mit der freien Hand eine Kralle, Fingerspitzen eingerollt, und schneidet langsam vor den Knöcheln eine Gurke.\nFragt: „Wo sind meine Fingerspitzen? Warum ist das sicher?“\nSagt: „Die harte Möhre teile ich für euch zuerst, auf die Schnittfläche gelegt, lässt sie sich leichter schneiden.“",
+    "kinder": "Machen die Kralle in der Luft und dann auf dem Tisch ohne Messer.\nBeschreiben: „Die Fingerspitzen sind nach innen, das Messer läuft an den Knöcheln vorbei.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Gurke, Möhre, Kindermesser, Brett mit feuchtem Tuch"
+     },
+     {
+      "typ": "thema",
+      "ref": "sachunterricht/kochen?abschnitt=ideen",
+      "name": "Ideen „Sicher schneiden“"
+     }
+    ],
+    "kommentar": "Der Krallengriff ist eine Bewegung, die man sehen und ohne Messer üben muss, bevor geschnitten wird. Die Frage nach den Fingerspitzen macht die Sicherheitsidee verständlich."
+   },
+   {
+    "phase": "Arbeitsphase",
+    "min": 30,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Selbstkontrolle"
+    ],
+    "tz": [
+     2,
+     3,
+     4
+    ],
+    "lehrer": "Teilt je Vierergruppe die Rezeptblätter, Zutaten und Geräte aus und verteilt die Aufgaben: waschen, schälen, schneiden, rühren.\nBegleitet die Gruppen, korrigiert die Schneidehaltung sofort und teilt die Möhren.\nGibt schnellen Gruppen die Zusatzfrage: „Wie viele Möhren braucht die ganze Klasse, wenn 3 Möhren für 4 Kinder reichen?“\nErinnert vor dem Würzen an die Chefkochprobe: „Was passiert, wenn der Löffel aus dem Mund wieder in den Quark kommt?“",
+    "kinder": "Lesen das Rezept gemeinsam, waschen Gemüse und Schnittlauch.\nSchneiden mit der Kralle, rühren den Quark und schneiden den Schnittlauch mit der Schere.\nKosten mit zwei Löffeln und würzen nach.\nSchnelle Gruppen rechnen die Zutaten für die Klasse aus.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b3"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe: 3 Möhren, 5 Radieschen, 1 rote Paprika, halbe Salatgurke, 250 g Quark, 5 EL Milch, Schnittlauch, Jodsalz, Pfeffer, Bretter, Messer, Sparschäler, Abfallschüssel, Schüssel, Schneebesen, Küchenschere, Löffel"
+     },
+     {
+      "typ": "werkz",
+      "ref": "gruppen",
+      "name": "Gruppen bilden"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     },
+     {
+      "typ": "thema",
+      "ref": "sachunterricht/kochen?abschnitt=rezepte",
+      "name": "Rezepte Knabbergemüse und Schnittlauchquark"
+     }
+    ],
+    "kommentar": "Kleine Gruppen mit festen Aufgaben sorgen dafür, dass alle handeln und die Lehrkraft das Schneiden im Blick behält. Das Bildrezept hält die Reihenfolge ohne ständiges Nachfragen.",
+    "auftrag": [
+     "28 Minuten",
+     "Bereitet nach den Rezepten Knabbergemüse und Schnittlauchquark zu.",
+     "In der Vierergruppe, jedes Kind hat eine Aufgabe.",
+     "Bildrezepte, Lehrkraft teilt die Möhren",
+     "Fertig, wenn Teller und Quark fertig sind und jedes Kind probiert hat.",
+     "Gruppencheck: Haben alle mit Kralle geschnitten und zwei Löffel benutzt?",
+     "Rezepte Knabbergemüse und Schnittlauchquark"
+    ]
+   },
+   {
+    "phase": "Essen und Aufräumen",
+    "min": 22,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Kreisgespräch",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Lässt den Tisch gemeinsam decken und erinnert an die Regeln: warten, bis alle haben, nicht über den Tisch greifen.\nFragt beim Essen: „Welches Gemüse schmeckt dir mit Quark?“\nVerteilt Aufräumaufgaben: Abfall, Geschirr, Tische, Lappen.",
+    "kinder": "Decken, warten aufeinander und kosten gemeinsam.\nSagen freundlich, was ihnen schmeckt.\nRäumen auf und wischen die Arbeitsplätze.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Teller, Servietten, Wasser, Spülmittel, Lappen"
+     },
+     {
+      "typ": "werkz",
+      "ref": "laut",
+      "name": "Lautstärke-Ampel"
+     }
+    ],
+    "kommentar": "Gemeinsam essen und aufräumen gehören zum Kochen. Wer selbst etwas zubereitet hat, probiert eher auch Ungewohntes."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     2,
+     4
+    ],
+    "lehrer": "Fragt: „Warum braucht man für die Chefkochprobe zwei Löffel?“\nLässt mit dem Daumen zeigen: „Ich schneide jetzt sicher mit der Kralle.“\nFragt: „Welches Rezept probierst du zu Hause aus?“",
+    "kinder": "Begründen: „Damit die Spucke nicht ins Essen kommt.“\nSchätzen sich ein und nennen ein Vorhaben.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "zwei Löffel und eine Schüssel zum Zeigen"
+     }
+    ],
+    "kommentar": "Die Rückfrage zur Chefkochprobe prüft die Begründung aller, die Daumenprobe zeigt, wer beim nächsten Mal mehr Begleitung beim Schneiden braucht."
+   }
+  ],
+  "material": "Für jede Vierergruppe: 3 Möhren, 5 Radieschen, 1 rote Paprika, halbe Salatgurke, 250 g Quark, 5 EL Milch, halber Bund Schnittlauch, Jodsalz, Pfeffer\nJe Gruppe: 4 Bretter mit feuchtem Tuch, Messer, Sparschäler, Abtropfsieb, Abfallschüssel, Teller, kleine Schüssel, Schneebesen, Esslöffel, 2 Teelöffel je Kind, Küchenschere\nFür alle: Seife, Nagelbürsten, saubere Tücher, Schürzen, Lappen, Spülmittel, die Bilderseite „Startklar?“ aus den Materialien der App zum Zeigen, Timer\nVorher: Elternbrief zu Allergien und Unverträglichkeiten, Zutaten waschen und kühl stellen, wenn möglich ein Elternteil als Helfer.",
+  "notizen": "Didaktischer Schwerpunkt\n– Sicher und sauber zubereiten: Startklar-Check, Krallengriff und Chefkochprobe.\n– Messen und Wiegen sowie Tischdecken sind eigene Stunden des Ernährungsführerscheins.\n\nSicherheit\n– Vor der Stunde Allergien und Unverträglichkeiten klären, besonders Milcheiweiß und Laktose. Für betroffene Kinder eine Alternative wie Hummus nur nach Rücksprache mit den Eltern, denn Hummus kann Sesam enthalten.\n– Messer nur sitzend oder am Platz stehend, nie damit herumlaufen. Harte Möhren teilt ein Erwachsener.\n– Mit dem Sparschäler immer vom Körper und von den Fingern weg schälen.\n– Milchprodukte bis zum Gebrauch kühlen.\n– Bei Krankheit oder offenen Wunden an den Händen hilft das Kind beim Tischdecken.\n\nDifferenzierung\n– Basis: weiches Gemüse, Bildrezept, feste Aufgabe, Partnerkind beim Lesen.\n– Erweitert: Möhren in Streifen, Mengen für die ganze Klasse berechnen, Aufgabenverteilung selbst planen.\n– Sprache: Wort-Bildkarten zu Brett, Messer, Sparschäler, Schneebesen.\n\nWenn die Zeit knapp wird\n– Gurke und Paprika reichen, der Quark wird von der Lehrkraft vorbereitet.",
+  "sachanalyse": "Sauber arbeiten\n– Vor dem Zubereiten prüfen: gesund, Schmuck abgelegt, Haare zusammen, Ärmel hoch, saubere Hände und Schürze, Geschirrtuch [[fdk 9]]\n– Gründliches Händewaschen: Seife, Handflächen, Handrücken, Fingernägel, zwischen den Fingern und Unterarme, dann abtrocknen [[fdk 10]]\n– Ungewaschenes und gewaschenes Obst und Gemüse trennen, Milchprodukte kühlen [[mfj 35]]\n– Chefkochprobe: mit einem großen Löffel nehmen, auf einen kleinen geben, die Löffel berühren sich nicht [[mfj 13, 46]]\n\nSicher schneiden\n– Die haltende Hand bildet eine Kralle, das Messer schneidet vor den Fingerknöcheln [[sas 13]]\n– Ein feuchtes Tuch unter dem Brett verhindert das Rutschen [[sas 13]]\n– Sehr scharfe und sehr stumpfe Messer erhöhen beide die Verletzungsgefahr [[sas 13]]\n– Hartes, großes Gemüse teilt man mit Hilfe eines Erwachsenen [[sas 13]]\n\nGemeinsam essen\n– Essen soll Spaß machen und in guter Stimmung stattfinden [[fdk 20]]\n– Zu den Regeln gehören: warten, bis alle sich bedient haben, nicht über den Tisch greifen, Neues probieren, beim Abräumen helfen [[fdk 25]]",
+  "lernvoraussetzungen": "Die Kinder haben zu Hause verschieden viel Küchenerfahrung. Ein Messer führen einige schon sicher, andere kaum. Sie können in Vierergruppen arbeiten und einfache Arbeitsschritte nach Bildern verfolgen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Arbeitsschritte in Bild und kurzem Satz verstehen",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "Regeln für das Arbeiten mit Schere und Messer einhalten",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "Aufgaben in der Gruppe absprechen und abwechseln",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "sagen, warum Sauberkeit beim Essen wichtig ist",
+     "kb": "sach",
+     "tz": [
+      1,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Hände kurz abspülen reicht.",
+     "b": [
+      "fdk",
+      "10"
+     ]
+    },
+    {
+     "t": "Ein stumpfes Messer ist ungefährlicher.",
+     "b": [
+      "sas",
+      "13"
+     ]
+    },
+    {
+     "t": "Zum Abschmecken darf man den Rührlöffel nehmen.",
+     "b": [
+      "mfj",
+      "13"
+     ]
+    }
+   ],
+   "kons": [
+    {
+     "t": "Weiches Gemüse und Bildrezept für Kinder mit wenig Küchenerfahrung",
+     "art": "diff"
+    },
+    {
+     "t": "Mengen für die Klasse berechnen als Zusatzaufgabe",
+     "art": "diff"
+    },
+    {
+     "t": "Wort-Bildkarten zu den Küchengeräten",
+     "art": "sprache"
+    },
+    {
+     "t": "Allergien klären, Helfer und Geräte vorher organisieren",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann vor dem Kochen mit der Startklar-Liste vollständig sich selbst auf Sauberkeit überprüfen.",
+   "Der Schüler kann beim Schneiden des Gemüses sicher den Krallengriff anwenden.",
+   "Der Schüler kann mit dem Bildrezept im Team den Schnittlauchquark und den Knabberteller zubereiten.",
+   "Der Schüler kann am Beispiel der Chefkochprobe mit eigenen Worten begründen, warum man dafür zwei Löffel braucht."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Richtig Hände waschen",
+   "s": {
+    "titel": "Startklar?",
+    "groesse": 14,
+    "lin": "3"
+   },
+   "bs": [
+    {
+     "titel": "Startklar-Check",
+     "text": "Gesund? Ringe, Uhr, Armbänder ab? Lange Haare zusammen? Lange Ärmel hoch? Saubere Hände? Saubere Schürze? Geschirrtuch da?",
+     "stil": "tipp",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Bringe die Schritte in die richtige Reihenfolge. Schreibe die Zahlen davor.",
+     "sym": [
+      "nummerieren"
+     ],
+     "modus": "reihe",
+     "n": 8,
+     "items": [],
+     "fest": false,
+     "was": "haende",
+     "rez": "kompott",
+     "art": "gemischt",
+     "erste": false,
+     "korr": false,
+     "speicher": true,
+     "zutaten": true,
+     "loesText": true,
+     "typ": "ernte",
+     "perm": [
+      1,
+      2,
+      3,
+      4,
+      0
+     ],
+     "mix": [
+      0.556,
+      0.121,
+      0.179,
+      0.88,
+      0.824,
+      0.723,
+      0.252,
+      0.59,
+      0.556,
+      0.938,
+      0.241,
+      0.93,
+      0.468,
+      0.849,
+      0.982,
+      0.144,
+      0.897,
+      0.258,
+      0.136,
+      0.066,
+      0.762,
+      0.145,
+      0.436,
+      0.748,
+      0.748,
+      0.086,
+      0.554,
+      0.469,
+      0.687,
+      0.815
+     ],
+     "_items": [],
+     "_n": 8,
+     "_sig": "[[],\"reihe\",8,false,\"haende\",\"kompott\",\"gemischt\"]"
+    },
+    {
+     "anw": "Was prüfst du vor dem Kochen? Nenne zwei Dinge.",
+     "loesung": "Zum Beispiel: Sind meine Hände sauber? Sind meine Haare zusammengebunden?",
+     "niveau": 1,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Warum braucht man für die Chefkochprobe zwei Löffel?",
+     "loesung": "Damit keine Spucke ins Essen kommt.",
+     "niveau": 2,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Rezept Knabbergemüse",
+   "s": {
+    "titel": "Unser Knabbergemüse",
+    "groesse": 14
+   },
+   "bs": [
+    {
+     "src": "bilder/material/fdk-9.webp",
+     "ratio": 1.414,
+     "breite": 87,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "name": "Rezept Schnittlauchquark",
+   "s": {
+    "titel": "Unser Schnittlauchquark",
+    "groesse": 14
+   },
+   "bs": [
+    {
+     "src": "bilder/material/fdk-10.webp",
+     "ratio": 1.414,
+     "breite": 87,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
+    }
+   ]
+  }
+ ]
+}

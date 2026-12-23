@@ -1,0 +1,551 @@
+{
+ "thema": "mathe/teilbarkeit",
+ "titel": "Der Trick mit der letzten Ziffer: Warum klappt er?",
+ "kurz": "Die Kinder legen Zahlen mit Zehnerstangen, finden die Regeln für 2, 5 und 10 und begründen, warum nur die Einer zählen.",
+ "klasse": "4",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Die Teilbarkeit durch 2, 5 und 10 an der letzten Ziffer beschreiben und begründen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Zahl und Operation",
+   "quelle": {
+    "id": "th26-m-2",
+    "t": "Zahleigenschaften (z. B. Teilbarkeit) und Zahlbeziehungen beschreiben und begründen"
+   }
+  },
+  "amk": [
+   "Mathematisch argumentieren",
+   "Mathematisch darstellen"
+  ],
+  "kinderziel": "Heute finden wir heraus, warum bei 2, 5 und 10 ein Blick auf die letzte Ziffer reicht.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Zehnerstangen und Einerwürfeln",
+     "mass": "richtig",
+     "inhalt": "die Teilbarkeit von Zahlen durch 2, 5 und 10",
+     "op": "prüfen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mit mathematischen Objekten und Werkzeugen arbeiten"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Material, das Stange für Stange in zwei oder fünf gleiche Teile gelegt wird",
+     "erw": "mit dreistelligen Zahlen, ohne Material zu legen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "durch den Vergleich der Ergebnisse in der Tabelle",
+     "mass": "in einem Satz",
+     "inhalt": "eine Regel für die Teilbarkeit durch 2, 5 und 10",
+     "op": "formulieren"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Eine Zahl ist durch 5 teilbar, wenn …“",
+     "erw": "mit einer zusätzlichen Regel für die Teilbarkeit durch 4"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit den gelegten Zehnerstangen",
+     "mass": "nachvollziehbar",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum bei 2, 5 und 10 nur die Einer entscheiden"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "indem er eine Zehnerstange in zwei Fünfer zerlegt und zeigt, was mit den Einern passiert",
+     "erw": "mit der Übertragung auf die Hunderterplatte und die Teilbarkeit durch 4"
+    },
+    "quelle": {
+     "id": "th26-m-2",
+     "t": "Zahleigenschaften (z. B. Teilbarkeit) und Zahlbeziehungen beschreiben und begründen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "bei großen Zahlen",
+     "mass": "ohne die Division auszurechnen",
+     "inhalt": "die Regeln für die Teilbarkeit durch 2, 5 und 10",
+     "op": "anwenden"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit Zahlen bis 1 000 und dem Merkbild an der Tafel",
+     "erw": "mit Zahlen bis 1 000 000 und selbst erfundenen Zahlen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Schreibt 3 745 an und sagt: „Ich weiß sofort, ob man diese Zahl ohne Rest durch 5 teilen kann. Nennt mir eure eigene Zahl.“\nAntwortet bei jeder Zahl sofort mit „ja“ oder „nein“ und schreibt sie in zwei Spalten an.\nFragt: „Wie mache ich das? Ich rechne nicht.“\nHält die Vermutungen an der Tafel fest und schreibt die Forscherfrage: Warum reicht die letzte Ziffer?",
+    "kinder": "Nennen Zahlen, auch sehr große.\nBeobachten die beiden Spalten und suchen Gemeinsamkeiten.\nVermuten, zum Beispiel: „Alle Ja-Zahlen enden auf 0 oder 5.“ „Vielleicht liegt es an der Quersumme.“\nLesen die Forscherfrage.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel mit zwei Spalten: ja und nein"
+     }
+    ],
+    "kommentar": "Der scheinbare Zaubertrick weckt die Frage nach dem Grund. Falsche Vermutungen bleiben stehen und werden später am Material geprüft."
+   },
+   {
+    "phase": "Bearbeitungsphase",
+    "min": 20,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Erkunden",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1,
+     2,
+     3
+    ],
+    "lehrer": "Verteilt das Forscherblatt und das Material: „Legt die Zahl mit Stangen und Würfeln. Könnt ihr sie ohne Rest in zwei, fünf oder zehn gleiche Teile legen?“\nFragt beim Herumgehen: „Was passiert mit einer einzigen Zehnerstange?“ „Welche Teile musst du eigentlich noch prüfen?“\nBietet schnellen Paaren die Frage zur 4 an und fragt: „Geht das mit einer Zehnerstange? Und mit einer Hunderterplatte?“",
+    "kinder": "Legen 34, 45, 70 und 83 und tragen für 2, 5 und 10 „ja“ oder „nein“ ein.\nStellen fest, dass sich jede Zehnerstange in 2 mal 5, in 5 mal 2 und in 10 mal 1 zerlegen lässt, also immer aufgeht.\nSchreiben die Regel und die Begründung auf.\nSchnelle Paare prüfen 4 und entdecken, dass 10 nicht durch 4 teilbar ist, 100 aber schon.\nWer fertig ist, malt Reihen auf der Hundertertafel an.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar: 12 Zehnerstangen, 20 Einerwürfel, 2 Hunderterplatten"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die Kinder sehen am Material, dass die Zehnerstangen bei 2, 5 und 10 nie einen Rest lassen [[padbue15 109–113, 116]]. Die Regel wird nicht vorgegeben, sondern aus den eigenen Ergebnissen formuliert. Erwartete Schwierigkeit: Manche prüfen die ganze Zahl durch Nachzählen. Dann lenkt die Frage auf eine einzelne Stange.",
+    "auftrag": [
+     "18 Minuten",
+     "Legt jede Zahl, tragt ja oder nein ein und schreibt eure Regel auf.",
+     "Mit dem Nachbarkind, abwechselnd legen und schreiben",
+     "Material, Satzanfang auf dem Blatt, Tabelle",
+     "Fertig, wenn alle vier Zahlen geprüft sind und eine Regel mit Begründung steht.",
+     "Prüft eine Zahl mit der Regel und legt sie zur Probe.",
+     "Forscherblatt „Nur die letzte Ziffer?“"
+    ]
+   },
+   {
+    "phase": "Präsentationsphase",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Bittet ein Paar, 45 an der Tafel zu legen und zu zeigen, warum 5 aufgeht.\nFragt: „Was passiert, wenn ich noch zehn Stangen dazulege? Ändert sich die Antwort?“\nSammelt die Regeln, vergleicht sie mit den Vermutungen vom Anfang und entwickelt das Merkbild: Zehner gehen immer auf, die Einer entscheiden.\nFragt nach der Quersumme: „Wer prüft, ob sie bei 5 hilft?“",
+    "kinder": "Legen und erklären: „Vier Stangen sind 40, die gehen in 5er auf, es bleiben die 5 Würfel.“\nBegründen: „Jede Stange geht auf, egal wie viele es sind.“\nPrüfen die Quersumme an 23: 2 + 3 = 5, aber 23 ist nicht durch 5 teilbar.\nSprechen die Regel nach.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "großes Zehnersystemmaterial oder Magnetstangen"
+     }
+    ],
+    "kommentar": "Das Erweitern um zehn Stangen zeigt, dass die Regel für jede Zahl gilt. Das Gegenbeispiel zur Quersumme verhindert, dass Regeln vermischt werden."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Nennt nacheinander 8 130, 6 437 und 9 995 und fragt zu jeder Zahl einzeln: „Durch 2? Durch 5? Durch 10? Daumen hoch für ja, Daumen runter für nein.“\nFragt ein Kind: „Warum ist die 9 995 durch 5 teilbar, obwohl sie so groß ist?“\nKommt zur Forscherfrage zurück und lässt in einem Satz antworten.\nDaumenprobe: „Ich kann erklären, warum die letzte Ziffer reicht.“",
+    "kinder": "Zeigen nach jeder Frage gleichzeitig mit dem Daumen ja oder nein.\nBegründen: „9 990 besteht aus Zehnern, die gehen auf. Es bleiben 5.“\nAntworten: „Alle Zehner gehen auf, darum entscheiden nur die Einer.“\nSchätzen sich mit dem Daumen ein.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "drei Zahlen an der Tafel"
+     }
+    ],
+    "kommentar": "Die großen Zahlen zeigen, dass die Regel unabhängig von der Größe ist. Gleichzeitiges Zeigen macht den Lernstand jedes Kindes sichtbar."
+   }
+  ],
+  "material": "Je Paar: Forscherblatt, 12 Zehnerstangen, 20 Einerwürfel, 2 Hunderterplatten\nJedes Kind: Blatt „Spalten auf der Hundertertafel“ für schnelle Paare oder als Hausaufgabe\nFür die Tafel: großes Zehnersystemmaterial, Kreide\nTimer",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Zehner sind durch 2, 5 und 10 immer teilbar, deshalb entscheidet allein die Einerziffer.\n– Die Regel wird entdeckt und am Material begründet, erst dann angewendet.\n– Die Quersummenregel für 3 und 9 folgt in einer eigenen Stunde.\n\nDifferenzierung\n– Basis: Material legen, Satzanfang, Zahlen bis 100, Hundertertafel mit Markierungen.\n– Erweitert: Teilbarkeit durch 4 mit der Hunderterplatte, Zahlen erfinden.\n– Sprache: Die Wörter teilbar, Rest, Einerziffer und Zehner hängen mit Beispiel an der Tafel.\n– Im Team wechseln Legen und Schreiben nach jeder Zahl.\n\nWenn die Zeit knapp wird\n– Die 83 entfällt, die Aufgabe zur 4 wird zum Einstieg der nächsten Stunde.\n– Die Reflexion bleibt.",
+  "sachanalyse": "Die Endstellenregeln\n– Bei 2, 5 und 10 entscheidet die letzte Ziffer, weil 10 durch diese Zahlen teilbar ist [[padbue15 109–113, 116]]\n– Bei 4 und 25 entscheidet die Zahl aus den letzten zwei Ziffern, weil 100 durch sie teilbar ist [[padbue15 109–113, 116]]\n– Bei 8 entscheidet die Zahl aus den letzten drei Ziffern [[padbue15 109–113, 116]]\nTeiler und Vielfache\n– a ist genau dann Teiler von b, wenn b ein Vielfaches von a ist [[padbue15 41]]\n– Gleichwertig sind die Fragen, ob die Division ohne Rest aufgeht und ob es eine passende Malaufgabe gibt [[padbue15 17]]\n– Ein Einstieg ist eine Sachsituation, etwa 18 Walnüsse, die gleichmäßig in Netze verpackt werden [[padbue15 16–17]]\nAbgrenzung zu anderen Regeln\n– Für 3 und 9 entscheidet die Quersumme, nicht die letzte Ziffer [[padbue15 117]]\n– Für 6 werden die Regeln für 2 und 3 verbunden [[padbue15 120]]\n– Für 7 ist eine solche Kombination nicht möglich, weil 7 als Primzahl unzerlegbar ist [[padbue15 120]]",
+  "lernvoraussetzungen": "Die Kinder kennen Zehner und Einer, rechnen Aufgaben des Einsdurcheins und wissen, was ein Rest ist. Das Legen mit Zehnerstangen ist bekannt. Regeln zur Teilbarkeit und ihre Begründung sind neu.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Zahlen in Zehner und Einer zerlegen und mit Material legen",
+     "kb": "sach",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "Aufgaben mit Rest mit den Reihen 2, 5 und 10 lösen",
+     "kb": "sach",
+     "tz": [
+      1,
+      4
+     ]
+    },
+    {
+     "t": "eine Beobachtung in einem Satz mit „wenn“ und „weil“ beschreiben",
+     "kb": "methode",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "zu zweit abwechselnd arbeiten",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Manche Kinder vermuten die Quersumme als Regel, auch wo sie nicht gilt."
+    },
+    {
+     "t": "Manche Kinder übertragen die Regel mit der letzten Ziffer auf 3 oder 4."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Material und Satzanfang für alle Paare bereitlegen",
+     "art": "diff"
+    },
+    {
+     "t": "Zusatzfrage zur 4 mit Hunderterplatte für schnelle Paare anbieten",
+     "art": "diff"
+    },
+    {
+     "t": "Satzmuster „Die Zahl ist teilbar, weil …“ sichtbar aufhängen",
+     "art": "sprache"
+    },
+    {
+     "t": "Material vor der Stunde in Schalen je Paar sortieren",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann mit Zehnerstangen und Einerwürfeln richtig die Teilbarkeit von Zahlen durch 2, 5 und 10 prüfen.",
+   "Der Schüler kann durch den Vergleich der Ergebnisse in der Tabelle in einem Satz eine Regel für die Teilbarkeit durch 2, 5 und 10 formulieren.",
+   "Der Schüler kann mit den gelegten Zehnerstangen nachvollziehbar begründen, warum bei 2, 5 und 10 nur die Einer entscheiden.",
+   "Der Schüler kann bei großen Zahlen ohne die Division auszurechnen die Regeln für die Teilbarkeit durch 2, 5 und 10 anwenden."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Forscherblatt: Nur die letzte Ziffer?",
+   "s": {
+    "titel": "Nur die letzte Ziffer?",
+    "groesse": 13,
+    "lin": "k5"
+   },
+   "bs": [
+    {
+     "anw": "Legt jede Zahl. Geht sie ohne Rest in 2, 5 oder 10 gleiche Teile? Schreibt ja oder nein.",
+     "loesung": "Die Lösungen stehen in der Tabelle.",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Zahl",
+       "Stangen und Würfel",
+       "durch 2?",
+       "durch 5?",
+       "durch 10?"
+      ],
+      [
+       "34",
+       "3 Z, 4 E",
+       "[ja]",
+       "[nein]",
+       "[nein]"
+      ],
+      [
+       "45",
+       "4 Z, 5 E",
+       "[nein]",
+       "[ja]",
+       "[nein]"
+      ],
+      [
+       "70",
+       "[7 Z, 0 E]",
+       "[ja]",
+       "[ja]",
+       "[ja]"
+      ],
+      [
+       "83",
+       "[8 Z, 3 E]",
+       "[nein]",
+       "[nein]",
+       "[nein]"
+      ]
+     ],
+     "zl": 5,
+     "sp": 5,
+     "kopf": true,
+     "zh": 10,
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "anw": "Nehmt eine Zehnerstange. In wie viele gleiche Teile geht sie ohne Rest?",
+     "loesung": "Eine Stange geht in 2 mal 5, in 5 mal 2 und in 10 mal 1.",
+     "niveau": 1,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Schreibt eure Regel: Eine Zahl ist durch 2 teilbar, wenn … Durch 5, wenn … Durch 10, wenn …",
+     "loesung": "Durch 2 teilbar, wenn die letzte Ziffer 0, 2, 4, 6 oder 8 ist. Durch 5, wenn sie 0 oder 5 ist. Durch 10, wenn sie 0 ist.",
+     "niveau": 2,
+     "z": 4,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Warum reicht die letzte Ziffer? Erklärt mit den Zehnern.",
+     "loesung": "Die Zehner gehen immer ohne Rest auf. Darum entscheiden nur die Einer.",
+     "niveau": 2,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Gilt das auch für 4? Prüft 14 und 24 und dann die Hunderterplatte.",
+     "loesung": "Nein. 10 geht nicht ohne Rest durch 4, aber 100 schon. Darum zählen bei 4 die letzten zwei Ziffern.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Die Hundertertafel: Spalten und Muster",
+   "s": {
+    "titel": "Spalten auf der Hundertertafel",
+    "groesse": 13,
+    "lin": "k5"
+   },
+   "bs": [
+    {
+     "anw": "Male alle Zahlen der 5er-Reihe an.",
+     "start": 1,
+     "zeilen": 10,
+     "spalten": 10,
+     "luecken": 35,
+     "modus": "reihe",
+     "n": 4,
+     "typ": "hundertertafel",
+     "reihe": 5,
+     "niveau": 1,
+     "frageText": "Welches Muster entsteht? Begründe.",
+     "items": [
+      25,
+      84,
+      12,
+      1,
+      90,
+      77,
+      28,
+      52,
+      60,
+      8,
+      57,
+      66,
+      82,
+      55,
+      69,
+      92,
+      93,
+      11,
+      67,
+      22,
+      91,
+      40,
+      0,
+      94,
+      83,
+      75,
+      23,
+      7,
+      38,
+      65,
+      80,
+      46,
+      71,
+      18,
+      86
+     ]
+    },
+    {
+     "anw": "In welchen Spalten liegen deine Felder? Welche letzte Ziffer haben diese Zahlen?",
+     "loesung": "Sie liegen in zwei Spalten. Die Zahlen enden auf 5 oder 0.",
+     "niveau": 1,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Male alle Zahlen der 4er-Reihe an.",
+     "start": 1,
+     "zeilen": 10,
+     "spalten": 10,
+     "luecken": 35,
+     "modus": "reihe",
+     "n": 4,
+     "typ": "hundertertafel",
+     "reihe": 4,
+     "niveau": 3,
+     "frageText": "Welches Muster entsteht? Begründe.",
+     "items": [
+      66,
+      48,
+      64,
+      51,
+      99,
+      30,
+      27,
+      16,
+      94,
+      69,
+      22,
+      63,
+      84,
+      41,
+      49,
+      62,
+      46,
+      11,
+      85,
+      96,
+      50,
+      31,
+      2,
+      20,
+      81,
+      13,
+      18,
+      36,
+      26,
+      1,
+      12,
+      91,
+      58,
+      45,
+      38
+     ]
+    },
+    {
+     "anw": "Erkennt man die 4er-Reihe auch an der letzten Ziffer? Begründe mit deiner Tafel.",
+     "loesung": "Nein. Die Zahlen der 4er-Reihe enden auf 0, 2, 4, 6 oder 8. Aber 14 endet auf 4 und gehört nicht dazu, denn 10 ist nicht durch 4 teilbar.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

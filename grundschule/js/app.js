@@ -31,13 +31,13 @@ const prKurz = r => { const id = r.k.id, m = r.k.titel.split(" · ");
   if (/^pr-ls-/.test(id)) return "Lernsituation";
   return "PR"; };
 const prTitel = r => /-(tb|dah)\d$/.test(r.k.id) ? r.k.titel.split(" · ").slice(1).join(" · ") : /^pr-(mob|ne|ges|med)$/.test(r.k.id) ? r.kurz + ": " + r.k.titel : r.k.titel;
-const ABSCHNITT_REIHE = ["sachinfo", "steckbriefe", "lexikon", "fehler", "bilder", "werkzeug", "aufgaben", "versuche", "exkursion", "rezepte", "ideen", "zeitschriften", "spiele", "differenzierung", "wortschatz", "medien", "lehrplan", "perspektivrahmen", "bildungsstandards", "ziele"];
-const ABSCHNITT_NAME = { sachinfo: "Sachinfo", steckbriefe: "Steckbriefe", lexikon: "Pflanzenlexikon", fehler: "Typische Fehler", kinder: "Für Kinder", bilder: "Bilder", werkzeug: "Ausprobieren",
+const ABSCHNITT_REIHE = ["sachinfo", "steckbriefe", "lexikon", "fehler", "bilder", "beispiel", "werkzeug", "aufgaben", "versuche", "exkursion", "rezepte", "ideen", "zeitschriften", "spiele", "differenzierung", "wortschatz", "medien", "lehrplan", "perspektivrahmen", "bildungsstandards", "ziele"];
+const ABSCHNITT_NAME = { sachinfo: "Sachinfo", steckbriefe: "Steckbriefe", lexikon: "Pflanzenlexikon", fehler: "Typische Fehler", kinder: "Für Kinder", bilder: "Bilder", beispiel: "Beispielstunde", werkzeug: "Ausprobieren",
   aufgaben: "Aufgaben", versuche: "Versuche", exkursion: "Exkursion", rezepte: "Rezepte", ideen: "Unterrichtsideen", spiele: "Spiele und Methoden", differenzierung: "Differenzierung", wortschatz: "Wortschatz", medien: "Bücher und Medien", zeitschriften: "Aus Zeitschriften", lehrplan: "Lehrplan", perspektivrahmen: "Perspektivrahmen", bildungsstandards: "Bildungsstandards", ziele: "Ziele und Vorgaben", quellen: "Quellen" };
 /* Themenseite: Reiter nach Planungsschritt – jeder Abschnitt gehört zu genau einem Reiter */
 const THEMA_REITER = [
   ["sachanalyse", "Sachanalyse", ["sachinfo", "steckbriefe", "lexikon", "fehler", "wortschatz", "bilder"]],
-  ["unterricht", "Unterricht", ["werkzeug", "ideen", "versuche", "exkursion", "rezepte", "spiele", "differenzierung"]],
+  ["unterricht", "Unterricht", ["beispiel", "werkzeug", "ideen", "versuche", "exkursion", "rezepte", "spiele", "differenzierung"]],
   ["hefte", "Zeitschriften", ["zeitschriften"]],
   ["material", "Aufgaben & Material", ["aufgaben", "medien"]],
   ["einordnung", "Einordnung", ["lehrplan", "perspektivrahmen", "bildungsstandards", "ziele", "quellen"]]];
@@ -370,6 +370,7 @@ async function zeigeThema(fach, id) {
   const ideenVerweis = nIdeen ? `<button class="th-verweis" data-heftideen>${nIdeen === 1 ? "Eine Unterrichtsidee" : nIdeen + " Unterrichtsideen"} aus Zeitschriften${ICON.rechts}</button>` : "";
   for (const key of ABSCHNITT_REIHE) {
     if (key === "bilder" && bvOben) { teile.push({ key, html: '<div class="bv-slot"></div>' }); continue; }
+    if (key === "beispiel") { teile.push({ key, html: `<div id="themaBeispiel"></div>` }); continue; }
     if (key === "aufgaben") teile.push({ key, html: `<div class="vorschlaege" id="vorschlaege"><div class="vs-raster">${'<div class="vk leer"></div>'.repeat(4)}</div></div>` });
     else if (key === "werkzeug" && t.werkzeuge.length) teile.push({ key, html: `<div id="werkzeuge"></div>` });
     else if (key === "wortschatz" && t.wortschatz.length)
@@ -428,6 +429,7 @@ async function zeigeThema(fach, id) {
     const box = $("#werkzeuge");
     for (const w of t.werkzeuge) Werkzeuge.zeige(w, box);
   }
+  { const box = $("#themaBeispiel"); if (box) Promise.all([cssLaden("css/planung-beispiele.css"), window.Beispielstunden || ladeSkript("js/planung-beispiele.js")]).then(() => Beispielstunden.themenKarte(box, key)).catch(() => box.closest(".abschnitt")?.remove()); }
   vorschlaegeZeigen(t, key);
   if ($("#themaHefte")) {
     const zeigen = () => ThemaHefte.zeige($("#themaHefte"), { thema: id, liste: heftListe, ideen: heftIdeen, klassenwahl: Z.klassen, chips: a => zsThemenChips(a, id),
@@ -1781,7 +1783,7 @@ async function zeigeZeitschriften(heftId) {
 /* Stunden- und Jahresplanung werden erst beim ersten Öffnen geladen */
 let planungGeladen = null;
 function planungLaden() {
-  return planungGeladen ||= Promise.all([window.Schuljahr?.laden(), cssLaden("css/planung.css"), cssLaden("css/planung-gus.css"), cssLaden("css/planung-verlauf.css"), cssLaden("css/planung-lv.css"), cssLaden("css/jahr.css"), cssLaden("css/planung-woche.css"), ladeSkript("js/planung.js"), ladeSkript("js/planung-verlauf.js"), ladeSkript("js/planung-einheit.js"), ladeSkript("js/planung-reflexion.js"), ladeSkript("js/planung-entwurf.js"), ladeSkript("js/planung-ziele.js"), ladeSkript("js/planung-lv.js"), ladeSkript("js/jahr.js"), ladeSkript("js/planung-woche.js")]).catch(e => { planungGeladen = null; throw e; });
+  return planungGeladen ||= Promise.all([window.Schuljahr?.laden(), cssLaden("css/planung.css"), cssLaden("css/planung-gus.css"), cssLaden("css/planung-verlauf.css"), cssLaden("css/planung-lv.css"), cssLaden("css/jahr.css"), cssLaden("css/planung-woche.css"), ladeSkript("js/planung.js"), ladeSkript("js/planung-verlauf.js"), ladeSkript("js/planung-einheit.js"), ladeSkript("js/planung-reflexion.js"), ladeSkript("js/planung-entwurf.js"), ladeSkript("js/planung-ziele.js"), ladeSkript("js/planung-lv.js"), cssLaden("css/planung-beispiele.css"), window.Beispielstunden || ladeSkript("js/planung-beispiele.js"), ladeSkript("js/jahr.js"), ladeSkript("js/planung-woche.js")]).catch(e => { planungGeladen = null; throw e; });
 }
 /* ---------- Unterricht gestalten: Klassenleben (Rituale, Spiele …) und Didaktik (Zeitschriftenbeiträge nach Schlüsseln) ---------- */
 const ZS_DIDAKTIK_GRUPPEN = [
@@ -1798,7 +1800,7 @@ async function klassenleben() {
   if (!Z.kl) { try { Z.kl = await fetch("daten/klassenleben.json").then(r => r.json()); } catch { Z.kl = { kategorien: [], eintraege: [] }; } }
   return Z.kl;
 }
-async function zeigeGestalten(teil, schluessel, eintrag) {
+async function zeigeGestalten(teil, schluessel, eintrag, unter) {
   if (teil && ZS_DIDAKTIK[teil]) { location.replace("#/gestalten/didaktik/" + teil); return; }   // alte Links
   const bereich = ["didaktik", "planung", "jahr", "beobachtungen"].includes(teil) ? teil : "klassenleben";
   kopf("gestalten");
@@ -1811,7 +1813,7 @@ async function zeigeGestalten(teil, schluessel, eintrag) {
   }
   if (bereich === "planung" || bereich === "jahr") {
     try { await planungLaden(); } catch { haupt().innerHTML = `<div class="seite leer">Die Planung konnte nicht geladen werden.</div>`; return; }
-    return bereich === "jahr" ? Jahresplan.zeige(haupt(), { Z, LAENDER, FAECHER }) : Planung.zeige(haupt(), schluessel, { Z, LAENDER, thema, daten: schluessel === "teilen" ? eintrag : "" });
+    return bereich === "jahr" ? Jahresplan.zeige(haupt(), { Z, LAENDER, FAECHER }) : Planung.zeige(haupt(), schluessel, { Z, LAENDER, thema, daten: schluessel === "teilen" ? eintrag : "", beispiel: schluessel === "beispiele" && unter ? eintrag + "/" + unter : "" });
   }
   if (bereich === "beobachtungen") {
     try { await Promise.all([planungLaden(), cssLaden("css/beobachtung.css"), ladeSkript("js/beobachtung/tresor.js"), ladeSkript("js/beobachtung/seite.js")]); } catch { haupt().innerHTML = `<div class="seite leer">Die Beobachtungen konnten nicht geladen werden.</div>`; return; }
@@ -2011,7 +2013,7 @@ async function routeZeigen(p) {
   else if (p[0] === "galerie") zeigeGalerie();
   else if (p[0] === "zeitschriften") await zeigeZeitschriften(p[1]);
   else if (p[0] === "referendariat") { kopf(""); await Promise.all([ladeSkript("js/referendariat.js"), cssLaden("css/referendariat.css")]); await window.Referendariat.zeige(haupt(), unterleiste, p[1]); }
-  else if (p[0] === "gestalten") await zeigeGestalten(p[1], p[2], p[3]);
+  else if (p[0] === "gestalten") await zeigeGestalten(p[1], p[2], p[3], p[4]);
   else if (p[0] === "klasse") await zeigeKlasse(p[1]);
   else if (p[0] === "vorlesen") zeigeVorlesen();
   else zeigeStart();

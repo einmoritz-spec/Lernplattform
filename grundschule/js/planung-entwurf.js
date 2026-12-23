@@ -49,9 +49,12 @@
     if (!w) { w = {}; try { w = JSON.parse(localStorage.getItem(WAHL)) || {}; } catch { } }
     return w.zitat || ((w.vorlage || "th") === "th" ? "din" : "apa");
   }
-  function quellen(C, stil = zitierStil()) {
+  function quellen(C, stil = zitierStil(), zusatz = {}) {
     const din = stil === "din" && window.DIN, S = din ? window.DIN : window.APA;
-    const werke = new Map(), genutzt = new Set();
+    const werke = new Map(), genutzt = new Set(), buchstaben = {};
+    /* gleicher Name und gleiches Jahr: Buchstabe wie im Literaturverzeichnis („2016a“, „o. J.-b“); steht erst fest, wenn alle Werke bekannt sind (erstellen läuft dann ein zweites Mal) */
+    const jahrMit = (j, key) => { const b = zusatz[key], t = String(j ?? "").trim() || "o. J."; return !b ? t : /^o\./.test(t) ? `${t}-${b}` : t + b; };
+    const mitJahr = (k, key) => ({ ...k, jahr: jahrMit(k.jahr, key) });
     const lit = id => (C.Z.lit || []).find(b => b.id === id);
     const nachnamen = (a, b) => {
       if (a.org) return a.org;
@@ -65,49 +68,58 @@
       const a = h.artikel.filter(x => x.seite <= s).sort((x, y) => y.seite - x.seite)[0]; if (!a) return "";
       const key = "z:" + h.id + "/" + a.seite; werke.set(key, { art: "zs", a: Object.assign(a, { heft: a.heft || h }) }); genutzt.add(key);
       const k = S.kurzArtikel(a, h), nr = h.nur ? "" : String(s);   // Begleitmaterial hat keine Heftseite
-      if (din) return S.beleg(k, nr);
-      return `(${k.wer}, ${k.jahr}${nr ? ", S. " + nr : ""})`;
+      if (din) return S.beleg(mitJahr(k, key), nr);
+      return `(${k.wer}, ${jahrMit(k.jahr, key)}${nr ? ", S. " + nr : ""})`;
     };
-    const buch = (id, seite) => {
-      const b = lit(id); if (!b) return heftBeleg(id, seite);
+    const buch = (id, stelle) => {
+      const b = lit(id); if (!b) return heftBeleg(id, stelle);
+      /* „mot:4“ ist nur ein Verweis auf ein Blatt in der App, keine Seite; „3.2“ ist bei Materialbänden die Nummer des Blatts */
+      let seite = /:\d+$/.test(stelle || "") ? "" : stelle;
+      if (b.material && /^\d+\.\d/.test(seite || "")) { const nr = seite; seite = ""; return buch(id, "").replace(/\)$/, `, Mat. ${nr})`); }
       werke.set("b:" + id, { art: "buch", b }); genutzt.add("b:" + id);
-      if (din) return S.beleg(S.kurzBuch(b), seite);
+      if (din) return S.beleg(mitJahr(S.kurzBuch(b), "b:" + id), seite);
       const a = b.apa || {}, wer = nachnamen(a, b) || `„${a.titel || b.kurz || b.titel}“`, jahr = a.jahr ?? b.jahr ?? "";
-      return `(${wer}, ${String(jahr).trim() || "o. J."}${seite ? ", S. " + seite : ""})`;
+      return `(${wer}, ${jahrMit(jahr, "b:" + id)}${seite ? ", S. " + seite : ""})`;
     };
     const lehrplan = (r, seite) => {
       const p = r.plan; if (!p?.apa_hrsg) return "";
       const key = "l:" + r.land + "/" + r.key; werke.set(key, { art: "lp", p }); genutzt.add(key);
-      if (din) return S.beleg(S.kurzLehrplan(p), seite);
-      return `(${p.apa_hrsg.replace(/\s*\(Hrsg\.\)$/, "")}, ${p.apa_jahr || "o. J."}${seite ? ", S. " + seite : ""})`;
+      if (din) return S.beleg(mitJahr(S.kurzLehrplan(p), key), seite);
+      return `(${p.apa_hrsg.replace(/\s*\(Hrsg\.\)$/, "")}, ${jahrMit(p.apa_jahr, key)}${seite ? ", S. " + seite : ""})`;
     };
     const vormerken = (key, w) => { if (!werke.has(key)) werke.set(key, w); };
     const verzeichnis = () => {
       const e = [];
       for (const [k, w] of werke) {
         const x = w.art === "buch" ? S.buch(w.b) : w.art === "lp" ? S.lehrplan(w.p) : S.artikel(w.a, w.a.heft);
-        e.push(Object.assign(x, { genutzt: genutzt.has(k) }));
+        e.push(Object.assign(x, { genutzt: genutzt.has(k), key: k }));
       }
-      return S.verzeichnis(e);
+      const l = S.verzeichnis(e); l.forEach(x => { if (x.buchstabe) buchstaben[x.key] = x.buchstabe; }); return l;
     };
-    return { lit, buch, lehrplan, vormerken, verzeichnis, stil: din ? "din" : "apa" };
+    return { buchstaben, lit, buch, lehrplan, vormerken, verzeichnis, stil: din ? "din" : "apa" };
   }
 
   /* ---------- Word ---------- */
   async function erstellen(p, name, wahl = {}) {
     const { C, LIT, themaVon, einheitVon, datumDe, uhr, FACHNAME, docxLaden, herunterladen, dateiname } = L();
-    const D = await docxLaden();
+    const D = await docxLaden(); if (p.bsp) await window.Beispielstunden?.merken(p.bsp);
     const t = themaVon(p), ei = einheitVon(p);
     let td = null; if (t) { try { td = await C.thema(t.fach, t.id); } catch { } }
-    const Q = quellen(C, zitierStil(wahl));
+    const Q = quellen(C, zitierStil(wahl), wahl.zusatz);
 
     /* Bausteine */
     /* Datenschutz: aller Text ohne Vornamen (Anfangsbuchstabe), nur Literaturtitel bleiben wörtlich (roh) */
-    const AN = s => window.LernVoraussetzungen?.anonym ? window.LernVoraussetzungen.anonym(s) : s;
+    const anonym = s => window.LernVoraussetzungen?.anonym ? window.LernVoraussetzungen.anonym(s) : s;
+    /* Kurzbelege aus Beispielstunden (p.belege): in der gewählten Zitierweise, zählen als verwendet; Autorennamen werden nicht gekürzt */
+    const belegRe = (p.belege || []).length ? new RegExp("(" + [...p.belege].sort((a, b) => b.t.length - a.t.length).map(b => b.t.replace(/[.*+?^${}()|[\]\\]/g, "\\$&").replace(/\s+/g, "\\s+")).join("|") + ")") : null;
+    const flach = s => String(s).replace(/\s+/g, " ");
+    const AN = s => { if (!belegRe) return anonym(s);
+      return String(s ?? "").split(belegRe).map((x, i) => i % 2 ? window.Beispielstunden.belegText(Q, p.belege.find(b => flach(b.t) === flach(x)).q) : x && anonym(x)).join(""); };
     const run = (text, o = {}) => new D.TextRun({ text: o.roh ? text : AN(text), bold: o.bold, italics: o.italics, smallCaps: o.kap || undefined, color: o.color });
     const abs = (kinder, o = {}) => new D.Paragraph({ children: typeof kinder === "string" ? [run(kinder, o)] : kinder, alignment: o.links ? D.AlignmentType.LEFT : D.AlignmentType.JUSTIFIED,
       spacing: { line: 360, after: o.after ?? 120 }, indent: o.haengend ? { left: 567, hanging: 567 } : undefined, keepNext: o.keepNext });
-    const absaetze = s => String(s || "").split(/\n{2,}|\n/).map(x => x.trim()).filter(Boolean).map(x => abs(x));
+    /* „– …“ wird ein Listenpunkt, eine kurze Zeile direkt davor dessen Zwischenüberschrift */
+    const absaetze = s => String(s || "").split(/\n+/).map(x => x.trim()).filter(Boolean).map((x, i, l) => /^[–•]\s+/.test(x) ? punkt(x.replace(/^[–•]\s+/, "")) : x.length <= 90 && /^[–•]\s+/.test(l[i + 1] || "") ? abs(x, { bold: true, keepNext: true, after: 60, links: true }) : abs(x));
     const punkt = (li, o = {}) => new D.Paragraph({ children: typeof li === "string" ? [run(li)] : li, bullet: { level: 0 }, alignment: D.AlignmentType.JUSTIFIED, spacing: { line: 360, after: 60 }, ...o });
     const h1 = s => new D.Paragraph({ text: s, heading: D.HeadingLevel.HEADING_1, pageBreakBefore: false });
     const h2 = s => new D.Paragraph({ text: s, heading: D.HeadingLevel.HEADING_2 });
@@ -236,7 +248,7 @@
     const lz = [];
     const zielAbs = (txt, m, nrTxt) => {
       const et = ZW.etikett(m, L().fachVon(p));
-      const k = [...(nrTxt ? [run(nrTxt + " ", { bold: true })] : []), run(mitBeleg(txt, vgl(m))), ...(et ? [run(` [${et}]`)] : [])];
+      const k = [...(nrTxt ? [run(nrTxt + " ", { bold: true })] : []), run(mitBeleg(AN(txt), vgl(m)), { roh: true }), ...(et ? [run(` [${et}]`)] : [])];
       const out = [abs(k)];
       if (m?.diff?.an) { if (m.diff.basis) out.push(punkt([run("Basis: ", { italics: true }), run(m.diff.basis)])); if (m.diff.erw) out.push(punkt([run("Erweitert: ", { italics: true }), run(m.diff.erw)])); }
       return out;
@@ -368,6 +380,7 @@
       ],
     });
     if (wahl.vorlage === "th") { await seminarEntwurf(); return; }
+      if (!wahl.zusatz && Object.keys(Q.buchstaben).length) return erstellen(p, name, { ...wahl, zusatz: Q.buchstaben });
     herunterladen(await D.Packer.toBlob(doc), `Unterrichtsentwurf ${dateiname(titel)}.docx`);
 
     /* ---------- Gliederung des Studienseminars Erfurt ---------- */
@@ -476,7 +489,7 @@
       else { H2("Hauptziel"); k.push(p.grobziel ? abs(mitK(p.grobziel, p.grobMeta)) : leer()); }
       const tzl = p.ziele.map((z, i) => [z, zm[i], i]).filter(([z]) => z);
       H2("Teilziele");
-      if (tzl.length) tzl.forEach(([z, m, i]) => { k.push(abs([run(`TZ ${i + 1}: `, { bold: true }), run(mitK(z, m))])); if (m?.diff?.an) { if (m.diff.basis) k.push(punkt([run("Basis: ", { italics: true }), run(m.diff.basis)])); if (m.diff.erw) k.push(punkt([run("Erweitert: ", { italics: true }), run(m.diff.erw)])); } });
+      if (tzl.length) tzl.forEach(([z, m, i]) => { k.push(abs([run(`TZ ${i + 1}: `, { bold: true }), run(mitK(AN(z), m), { roh: true })])); if (m?.diff?.an) { if (m.diff.basis) k.push(punkt([run("Basis: ", { italics: true }), run(m.diff.basis)])); if (m.diff.erw) k.push(punkt([run("Erweitert: ", { italics: true }), run(m.diff.erw)])); } });
       else k.push(leer());
 
       /* 6 Unterrichtsverlauf (Studienseminar: Zeit | Artikulation | Lehrerverhalten / Schülertätigkeit | organisatorisches, Bemerkungen, Medien) */
@@ -543,6 +556,7 @@
           ...(anl.length ? [{ properties: { page: quer }, footers: { default: fussA }, children: [h1("9 Anlagen"), ...anl] }] : []),
         ],
       });
+      if (!wahl.zusatz && Object.keys(Q.buchstaben).length) return erstellen(p, name, { ...wahl, zusatz: Q.buchstaben });
       herunterladen(await D.Packer.toBlob(docTh), `Unterrichtsentwurf ${dateiname(titel)}.docx`);
     }
   }

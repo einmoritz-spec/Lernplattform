@@ -1,0 +1,588 @@
+{
+ "thema": "werken/fahrzeugbau",
+ "titel": "Flitzer-TÜV: Warum rollt er nicht weit?",
+ "kurz": "Die Kinder bauen zu zweit einen Flitzer mit zwei Achsen, testen ihn an der Rampe, finden Ursachen für schlechtes Rollen und bessern ihn nach.",
+ "klasse": "2",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Ein zweiachsiges Fahrzeugmodell ohne Lenkung prüfen, Ursachen für schlechtes Rollen ermitteln und das Modell verbessern",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-we-11",
+    "t": "Ursachen für unzureichende Rollfähigkeit ermitteln,"
+   }
+  },
+  "kinderziel": "Heute baue ich einen Flitzer und finde heraus, was er braucht, um weit zu rollen.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am fertigen Modell",
+     "mass": "mit den Fachwörtern",
+     "inhalt": "die Baugruppen Rahmen, Achse und Rad mit ihrer Aufgabe",
+     "op": "benennen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "daw": "erkundenT",
+    "diff": {
+     "an": true,
+     "basis": "mit den Bildern und Wörtern auf dem Prüfbericht zum Verbinden",
+     "erw": "mit einer Erklärung, wozu auch das Achslager und der Stellring da sind"
+    },
+    "quelle": {
+     "id": "th26-we-11",
+     "t": "Baugruppen in Fahrzeugen bestimmen und ihre spezifische Funktion nennen (DS),"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Hilfe des Bauplans",
+     "mass": "schrittweise und gemeinsam",
+     "inhalt": "einen Flitzer mit zwei Achsen und gesicherten Rädern",
+     "op": "montieren"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "daw": "konstruieren",
+    "diff": {
+     "an": true,
+     "basis": "mit schon aufgeklebten Achslagern und festen Rollen im Paar",
+     "erw": "mit einer Ladefläche aus Karton, ohne dass etwas an den Rädern schleift"
+    },
+    "quelle": {
+     "id": "th26-we-11",
+     "t": "Räder auf einer Achse lagern, befestigen und durch Kontern sichern,"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "bei der Fahrt an der Rampe",
+     "mass": "mit Hilfe der Fehlerbilder",
+     "inhalt": "die Ursache für schlechtes Rollen",
+     "op": "ermitteln"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "III",
+    "daw": "erkundenT",
+    "diff": {
+     "an": true,
+     "basis": "mit den drei Fehlerbildern A, B und C zum Vergleichen",
+     "erw": "mit einer schriftlichen Begründung, warum der Fehler den Flitzer bremst"
+    },
+    "quelle": {
+     "id": "th26-we-11",
+     "t": "Ursachen für unzureichende Rollfähigkeit ermitteln,"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach dem Verbessern",
+     "mass": "anhand der Rollweite in Feldern",
+     "inhalt": "den eigenen Flitzer",
+     "op": "beurteilen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "daw": "praesentierenT",
+    "diff": {
+     "an": true,
+     "basis": "mit zwei Fahrten, beiden Feldzahlen und dem mündlichen Urteil weiter oder nicht weiter",
+     "erw": "mit drei Fahrten, einer Ladung aus Holzwürfeln und einem Vergleich der Weiten"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [],
+    "lehrer": "Lässt ohne Worte zwei gleich aussehende Flitzer von derselben Rampe rollen. Einer rollt weit, der andere bleibt kurz hinter der Rampe stehen.\nWiederholt die Fahrt und fragt: „Gleiche Rampe, gleiche Räder. Woran kann das liegen?“\nHält die Vermutungen als Wörter an der Tafel fest und nennt den Auftrag: „Ihr baut heute Flitzer und seid selbst der TÜV. Ein TÜV prüft, ob ein Fahrzeug in Ordnung ist.“",
+    "kinder": "Beobachten beide Fahrten genau.\nVermuten: „Das Rad klemmt“, „Der andere ist schwerer“, „Da ist etwas schief“.\nSagen mit eigenen Worten, was sie heute tun werden.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "zwei vorbereitete Flitzer (einer mit schleifenden Rädern)"
+     },
+     {
+      "typ": "frei",
+      "name": "Rampe: Brett auf zwei Büchern"
+     }
+    ],
+    "kommentar": "Der Unterschied ist sofort zu sehen und lässt sich nicht an der Form erklären. So entsteht eine echte Frage, die die Kinder am eigenen Modell beantworten können."
+   },
+   {
+    "phase": "Erkundung",
+    "min": 10,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zeigt den guten Flitzer von unten, dazu eine Sackkarre oder einen Bollerwagen.\nFragt: „Welche Teile findest du bei beiden? Wozu sind sie da?“\nFührt die Wörter Rahmen, Achse, Rad und Lager ein und hängt Wortkarten an die passenden Teile.\nErklärt das Lager am Modell: „Die Räder sitzen fest auf der Achse. Also muss sich die Achse im Trinkhalm drehen können.“",
+    "kinder": "Zeigen die Teile und überlegen zu zweit ihre Aufgabe: „Die Räder rollen“, „Der Rahmen hält alles zusammen“.\nDrehen die Achse im Halm und spüren, dass sie locker sitzt.\nVerbinden auf dem Prüfbericht Baugruppe und Aufgabe.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "Sackkarre oder Bollerwagen"
+     },
+     {
+      "typ": "frei",
+      "name": "Wortkarten Rahmen, Achse, Rad, Lager, Stellring"
+     }
+    ],
+    "kommentar": "Die Kinder lernen die Wörter an echten Teilen. Ohne die Begriffe Achse und Lager könnten sie später keinen Fehler genau beschreiben."
+   },
+   {
+    "phase": "Planungsphase",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Zeigt den Bauplan groß und lässt jedes Bild beschreiben.\nMacht nur die schwierige Stelle vor: Rad aufstecken und eine kleine Lücke zum Halm lassen, dann den Stellring davor schieben.\nFragt: „Warum darf das Rad den Rahmen nicht berühren?“\nVerteilt die Rollen: Ein Kind hält, das andere klebt und steckt. Bei jedem Bild wird gewechselt.",
+    "kinder": "Lesen den Bauplan von 1 bis 4 und erklären je einen Schritt.\nAntworten: „Sonst reibt es und der Flitzer wird langsam.“\nZeigen die Lücke zwischen Daumen und Zeigefinger und klären, wer beginnt.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "ein Bausatz zum Vormachen"
+     }
+    ],
+    "kommentar": "Nur ein Handgriff wird vorgemacht. Den Rest entnehmen die Kinder dem Bild, so üben sie, sich an einer Darstellung zu orientieren."
+   },
+   {
+    "phase": "Arbeitsphase",
+    "min": 26,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Gibt jedem Paar eine Materialschale.\nFragt beim Herumgehen: „Dreht sich die Achse? Berührt ein Rad den Rahmen? Liegen die Halme gerade nebeneinander?“\nGibt Paaren mit Schwierigkeiten einen Rahmen mit aufgeklebten Halmen.\nVerrät Fehler noch nicht, weil sie beim Prüfen entdeckt werden sollen.\nGibt schnellen Paaren Karton für eine Ladefläche.",
+    "kinder": "Bauen den Flitzer nach dem Bauplan und wechseln sich bei jedem Schritt ab.\nDrehen die Räder mit dem Finger an.\nSchnelle Paare kleben eine Ladefläche auf und prüfen, ob die Räder frei bleiben.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar: Karton-Rahmen, zwei Trinkhalme, zwei Holzspieße ohne Spitzen, vier Holzräder, vier Stellringe aus Schlauch, Klebeband"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Der Bau ist bewusst einfach, damit für Prüfen und Verbessern genug Zeit bleibt. Kleine Ungenauigkeiten sind erwünscht: Sie liefern die Fehler, an denen gelernt wird.",
+    "auftrag": [
+     "24 Minuten",
+     "Baut den Flitzer nach den Bildern 1 bis 4.",
+     "Zu zweit, bei jedem Bild wird gewechselt.",
+     "Bauplan, Vormach-Flitzer, Rahmen mit Halmen zum Abholen",
+     "Fertig, wenn alle vier Räder gesichert sind und sich drehen.",
+     "Dreht jedes Rad einmal mit dem Finger an.",
+     "Ein Flitzer mit zwei Achsen"
+    ]
+   },
+   {
+    "phase": "Prüfphase",
+    "min": 18,
+    "soz": [
+     "pa",
+     "ga"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Versuch",
+     "Beobachten"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Richtet zwei Teststrecken mit Rampe und nummerierten Feldern ein.\nErklärt die Regel: „Oben an die Linie stellen und nur loslassen, nicht schieben.“\nFragt bei kurzer Fahrt: „Schau von hinten und von unten. Welches Fehlerbild passt?“\nFordert dazu auf, immer nur eine Sache zu ändern und dann noch einmal zu fahren.",
+    "kinder": "Lassen den Flitzer rollen und tragen die Zahl des Feldes ein.\nSuchen die Ursache mit den Fehlerbildern A bis C: Rad schleift, Achse schief, Rad nicht gesichert.\nBessern eine Stelle nach, fahren noch einmal und vergleichen.\nSchnelle Paare fahren mit Ladung aus drei Holzwürfeln.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "zwei Rampen mit Startlinie, Felder aus Klebeband mit Zahlen 1 bis 10"
+     },
+     {
+      "typ": "frei",
+      "name": "Holzwürfel als Ladung"
+     }
+    ],
+    "kommentar": "Testen, Ursache suchen, ändern, wieder testen: So arbeiten Konstrukteure. Die gezählten Felder machen aus dem Eindruck „besser“ einen Vergleich, den schon Klasse 2 lesen kann.",
+    "auftrag": [
+     "15 Minuten",
+     "Lasst den Flitzer rollen, sucht den Fehler, bessert ihn aus und fahrt noch einmal.",
+     "Zu zweit an der Teststrecke, zwei Paare wechseln sich ab.",
+     "Fehlerbilder A, B und C auf dem Prüfbericht",
+     "Fertig, wenn zwei Fahrten eingetragen sind.",
+     "Vergleicht die beiden Feldzahlen.",
+     "Prüfbericht zum Flitzer"
+    ]
+   },
+   {
+    "phase": "Präsentation",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Bittet drei Paare mit verschiedenen Fehlern, ihren Flitzer zu zeigen.\nFragt: „Was war los? Was habt ihr geändert? Wie weit kam er vorher und nachher?“\nSammelt an der Tafel unter der Überschrift „So rollt er gut“ die Regeln der Kinder.",
+    "kinder": "Stellen Fehler, Änderung und beide Feldzahlen vor.\nFormulieren Regeln: „Die Räder dürfen nicht schleifen“, „Die Achsen liegen gerade nebeneinander“, „Die Räder sind gesichert“.\nWürdigen gute Ideen anderer Paare.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "fertige Flitzer und Rampe"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel: So rollt er gut"
+     }
+    ],
+    "kommentar": "Die Regeln entstehen aus den Fehlern der Kinder und nicht als Vorgabe. Damit leiten sie selbst ab, was ein Fahrzeug braucht, um mit wenig Reibung zu rollen [[lpwe10 21]]."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Stellt noch einmal den schlecht rollenden Flitzer vom Anfang in die Mitte.\nFragt: „Du bist jetzt der TÜV. Was prüfst du zuerst?“\nDaumenprobe: „Ich kann finden, warum ein Flitzer schlecht rollt.“\nBlickt voraus: „Unsere Flitzer fahren nur geradeaus. Wie kommt man um die Kurve?“",
+    "kinder": "Untersuchen den Flitzer mit den neuen Regeln und nennen den Fehler.\nSchätzen sich mit dem Daumen ein und kreuzen die Sterne auf dem Prüfbericht an.\nÄußern erste Ideen zum Lenken.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "der Flitzer vom Einstieg"
+     }
+    ],
+    "kommentar": "Die Anfangsfrage wird nun von den Kindern beantwortet. Der Ausblick auf die Lenkung zeigt, dass das Modell weiterentwickelt werden kann."
+   }
+  ],
+  "material": "Für jedes Paar: Rahmen aus fester Wellpappe (etwa 8 cm × 16 cm), zwei Trinkhalme (10 cm), zwei Holzspieße (13 cm, ohne Spitzen), vier Holzräder mit passender Bohrung, vier Stellringe aus Silikonschlauch, Klebeband, Bauplan, Prüfbericht\nFür die Teststrecken: zwei Bretter als Rampe, Bücher zum Unterlegen, Klebeband-Felder von 1 bis 10 (je 20 cm), Holzwürfel als Ladung\nFür die Lehrkraft: zwei Flitzer für den Einstieg (einer mit schleifenden Rädern), ein Bausatz zum Vormachen, Sackkarre oder Bollerwagen, Wortkarten\nFür schnelle Paare: Kartonreste für eine Ladefläche\nVorher ausprobieren: Die Achse muss sich im Halm leicht drehen, das Rad muss fest auf dem Spieß sitzen.",
+  "notizen": "Didaktischer Schwerpunkt\n– Es geht um eine Einsicht: Ein Fahrzeug rollt gut, wenn wenig Reibung entsteht. Die Lenkung bekommt eine eigene Stunde.\n– Das Verbessern zählt mehr als der erste Versuch. Ein Flitzer, der schlecht rollt, ist ein Anlass zum Forschen und kein Misserfolg.\n\nDifferenzierung\n– Basis: Rahmen mit aufgeklebten Halmen, Bauplan mit Bildern, Fehlerbilder zum Vergleichen, Buchstabe und Feldzahl statt Sätzen.\n– Erweitert: Ladefläche, Fahrt mit Ladung, drei Fahrten, Begründung schreiben, Skizze für eine Lenkung.\n– Sprache: Wortkarten hängen an den echten Teilen. Satzanfang: „Er rollt nicht weit, weil …“\n– Motorik: Stellringe vorher aufschneiden oder durch Knetkugeln ersetzen.\n\nSicherheit\n– Die Spitzen der Holzspieße werden vor der Stunde abgeschnitten und die Enden glatt geschliffen.\n– Spieße bleiben am Tisch und werden nicht auf andere gerichtet.\n– Die Teststrecke liegt am Rand, damit niemand über Rampen oder Flitzer stolpert.\n\nWenn die Zeit knapp wird\n– Die Präsentation auf zwei Paare kürzen und die Regeln direkt in der Reflexion sammeln.\n– Die Ladefläche weglassen.",
+  "sachanalyse": "Fahrzeug und Baugruppen\n– Die Kinder benennen die wichtigen Baugruppen eines Fahrzeugs und erklären, wozu sie da sind [[lpwe10 21]]\n– Fahrzeuge transportieren Menschen und Güter, auch Einkaufswagen, Sackkarre, Kinderwagen oder Tretroller gehören dazu [[lpwe10 21]]\n– Man unterscheidet Fahrzeuge nach Antrieb, Zahl der Spuren und Achsen und danach, ob sie gelenkt werden können [[lpwe10 21]]\n– Ein Auto besteht aus Fahrgestell (Rahmen, Chassis) und Aufbau [[dwdscha]]\n\nDamit ein Modell gut rollt\n– Sitzen die Räder fest auf der Achse, muss sich die Achse drehen können; ist die Achse fest, müssen sich die Räder auf ihr drehen [[moelkg 131]]\n– Die Achsen stehen möglichst parallel zueinander [[moelkg 42]]\n– Die Räder schleifen nicht am Fahrgestell [[moelkg 42]]\n– Die Räder sind gekontert oder mit Stellring befestigt, damit sie nicht abfallen [[lpwe10 21]]\n– Beim Funktionstest an der schiefen Ebene suchen die Kinder Ursachen für schlechtes Rollen und leiten ab, wie sich Reibung vermeiden lässt [[lpwe10 21]]\n\nReibung und Rad\n– Eine geschobene Kiste reibt sich am Boden und wird gebremst, auf Rollen geht es viel leichter [[moelkg 40–41]]\n– Weil man Rollen immer wieder nach vorn tragen muss, war das Rad mit Achse die große Verbesserung [[moelkg 41–42]]\n– Reibung ist nicht nur schlecht: Ohne sie rutscht ein Fahrrad aus der Kurve [[moelkg 50]]\n– Das Rad gilt als eine der bedeutendsten Erfindungen der Menschheit [[lpwe10 22]]",
+  "lernvoraussetzungen": "Die Kinder kennen Fahrzeuge und wissen, dass Räder rollen. Sie haben schon mit Klebeband und Pappe gearbeitet. Das Lagern einer Achse, das Lesen eines Bauplans und das gezielte Suchen eines Fehlers werden in der Stunde angeleitet.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Zahlen bis 10 lesen und zwei Zahlen vergleichen",
+     "tz": [
+      4
+     ],
+     "kb": "sach"
+    },
+    {
+     "t": "eine Bildfolge der Reihe nach lesen",
+     "tz": [
+      2
+     ],
+     "kb": "methode"
+    },
+    {
+     "t": "sich mit einem Partnerkind beim Arbeiten abwechseln",
+     "tz": [
+      2
+     ],
+     "kb": "selbst"
+    },
+    {
+     "t": "eine Beobachtung in einem Satz sagen",
+     "tz": [
+      1,
+      3
+     ],
+     "kb": "methode"
+    }
+   ],
+   "vst": [
+    {
+     "t": "Ein Fahrzeug rollt schlecht, weil es zu schwer ist oder man zu wenig Schwung gegeben hat. Die Lagerung der Räder wird zunächst nicht beachtet."
+    },
+    {
+     "t": "Die Räder dürfen direkt am Rahmen anliegen, dann halten sie besser.",
+     "b": [
+      "moelkg",
+      "42"
+     ]
+    },
+    {
+     "t": "Wenn ein Flitzer nicht gleich gut rollt, muss man alles neu bauen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Rahmen mit aufgeklebten Achslagern für Paare bereitlegen, die mehr Unterstützung brauchen",
+     "art": "diff"
+    },
+    {
+     "t": "Ladefläche, Ladung und Begründung als Zusatz für schnelle Paare vorbereiten",
+     "art": "diff"
+    },
+    {
+     "t": "Wortkarten an echten Teilen anbringen und die Wörter gemeinsam sprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Material je Paar in einer Schale abzählen und Teststrecken vor der Stunde kleben",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können am fertigen Modell mit den Fachwörtern die Baugruppen Rahmen, Achse und Rad mit ihrer Aufgabe benennen.",
+   "Die Schülerinnen und Schüler können mit Hilfe des Bauplans schrittweise und gemeinsam einen Flitzer mit zwei Achsen und gesicherten Rädern montieren.",
+   "Die Schülerinnen und Schüler können bei der Fahrt an der Rampe mit Hilfe der Fehlerbilder die Ursache für schlechtes Rollen ermitteln.",
+   "Die Schülerinnen und Schüler können nach dem Verbessern anhand der Rollweite in Feldern den eigenen Flitzer beurteilen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Bauplan: Unser Flitzer",
+   "s": {
+    "titel": "Unser Flitzer",
+    "groesse": 15
+   },
+   "bs": [
+    {
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20680%20200%22%20width%3D%22680%22%20height%3D%22200%22%20font-family%3D%22Arial%2Csans-serif%22%3E%3Crect%20x%3D%2250%22%20y%3D%2223%22%20width%3D%2270%22%20height%3D%22120%22%20rx%3D%223%22%20fill%3D%22%23e8c48f%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20/%3E%3Ccircle%20cx%3D%2222%22%20cy%3D%2222%22%20r%3D%2213%22%20fill%3D%22%23f08a3c%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20/%3E%3Ctext%20x%3D%2222%22%20y%3D%2227%22%20font-size%3D%2216%22%20text-anchor%3D%22middle%22%20fill%3D%22%23fff%22%20font-weight%3D%22bold%22%3E1%3C/text%3E%3Ctext%20x%3D%2285%22%20y%3D%22185%22%20font-size%3D%2219%22%20text-anchor%3D%22middle%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3ERahmen%3C/text%3E%3Crect%20x%3D%22220%22%20y%3D%2223%22%20width%3D%2270%22%20height%3D%22120%22%20rx%3D%223%22%20fill%3D%22%23e8c48f%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20/%3E%3Cline%20x1%3D%22209%22%20y1%3D%2246%22%20x2%3D%22301%22%20y2%3D%2246%22%20stroke%3D%22%232d6cdf%22%20stroke-width%3D%2211%22%20stroke-linecap%3D%22round%22%20/%3E%3Cline%20x1%3D%22209%22%20y1%3D%2246%22%20x2%3D%22301%22%20y2%3D%2246%22%20stroke%3D%22%23cfe0fb%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22%20/%3E%3Cline%20x1%3D%22209%22%20y1%3D%22120%22%20x2%3D%22301%22%20y2%3D%22120%22%20stroke%3D%22%232d6cdf%22%20stroke-width%3D%2211%22%20stroke-linecap%3D%22round%22%20/%3E%3Cline%20x1%3D%22209%22%20y1%3D%22120%22%20x2%3D%22301%22%20y2%3D%22120%22%20stroke%3D%22%23cfe0fb%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22%20/%3E%3Ccircle%20cx%3D%22192%22%20cy%3D%2222%22%20r%3D%2213%22%20fill%3D%22%23f08a3c%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20/%3E%3Ctext%20x%3D%22192%22%20y%3D%2227%22%20font-size%3D%2216%22%20text-anchor%3D%22middle%22%20fill%3D%22%23fff%22%20font-weight%3D%22bold%22%3E2%3C/text%3E%3Ctext%20x%3D%22255%22%20y%3D%22185%22%20font-size%3D%2219%22%20text-anchor%3D%22middle%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3ELager%3C/text%3E%3Crect%20x%3D%22390%22%20y%3D%2223%22%20width%3D%2270%22%20height%3D%22120%22%20rx%3D%223%22%20fill%3D%22%23e8c48f%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20/%3E%3Cline%20x1%3D%22379%22%20y1%3D%2246%22%20x2%3D%22471%22%20y2%3D%2246%22%20stroke%3D%22%232d6cdf%22%20stroke-width%3D%2211%22%20stroke-linecap%3D%22round%22%20/%3E%3Cline%20x1%3D%22379%22%20y1%3D%2246%22%20x2%3D%22471%22%20y2%3D%2246%22%20stroke%3D%22%23cfe0fb%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22%20/%3E%3Cline%20x1%3D%22379%22%20y1%3D%22120%22%20x2%3D%22471%22%20y2%3D%22120%22%20stroke%3D%22%232d6cdf%22%20stroke-width%3D%2211%22%20stroke-linecap%3D%22round%22%20/%3E%3Cline%20x1%3D%22379%22%20y1%3D%22120%22%20x2%3D%22471%22%20y2%3D%22120%22%20stroke%3D%22%23cfe0fb%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22%20/%3E%3Cline%20x1%3D%22361%22%20y1%3D%2246.0%22%20x2%3D%22489%22%20y2%3D%2246.0%22%20stroke%3D%22%23a0693a%22%20stroke-width%3D%223.5%22%20stroke-linecap%3D%22round%22%20/%3E%3Crect%20x%3D%22361%22%20y%3D%2229%22%20width%3D%2212%22%20height%3D%2234%22%20rx%3D%224%22%20fill%3D%22%235a6478%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20/%3E%3Crect%20x%3D%22477%22%20y%3D%2229%22%20width%3D%2212%22%20height%3D%2234%22%20rx%3D%224%22%20fill%3D%22%235a6478%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20/%3E%3Cline%20x1%3D%22361%22%20y1%3D%22120.0%22%20x2%3D%22489%22%20y2%3D%22120.0%22%20stroke%3D%22%23a0693a%22%20stroke-width%3D%223.5%22%20stroke-linecap%3D%22round%22%20/%3E%3Crect%20x%3D%22361%22%20y%3D%22103%22%20width%3D%2212%22%20height%3D%2234%22%20rx%3D%224%22%20fill%3D%22%235a6478%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20/%3E%3Crect%20x%3D%22477%22%20y%3D%22103%22%20width%3D%2212%22%20height%3D%2234%22%20rx%3D%224%22%20fill%3D%22%235a6478%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20/%3E%3Ccircle%20cx%3D%22362%22%20cy%3D%2222%22%20r%3D%2213%22%20fill%3D%22%23f08a3c%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20/%3E%3Ctext%20x%3D%22362%22%20y%3D%2227%22%20font-size%3D%2216%22%20text-anchor%3D%22middle%22%20fill%3D%22%23fff%22%20font-weight%3D%22bold%22%3E3%3C/text%3E%3Ctext%20x%3D%22425%22%20y%3D%22185%22%20font-size%3D%2219%22%20text-anchor%3D%22middle%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3ER%C3%A4der%3C/text%3E%3Crect%20x%3D%22560%22%20y%3D%2223%22%20width%3D%2270%22%20height%3D%22120%22%20rx%3D%223%22%20fill%3D%22%23e8c48f%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20/%3E%3Cline%20x1%3D%22549%22%20y1%3D%2246%22%20x2%3D%22641%22%20y2%3D%2246%22%20stroke%3D%22%232d6cdf%22%20stroke-width%3D%2211%22%20stroke-linecap%3D%22round%22%20/%3E%3Cline%20x1%3D%22549%22%20y1%3D%2246%22%20x2%3D%22641%22%20y2%3D%2246%22%20stroke%3D%22%23cfe0fb%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22%20/%3E%3Cline%20x1%3D%22549%22%20y1%3D%22120%22%20x2%3D%22641%22%20y2%3D%22120%22%20stroke%3D%22%232d6cdf%22%20stroke-width%3D%2211%22%20stroke-linecap%3D%22round%22%20/%3E%3Cline%20x1%3D%22549%22%20y1%3D%22120%22%20x2%3D%22641%22%20y2%3D%22120%22%20stroke%3D%22%23cfe0fb%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22%20/%3E%3Cline%20x1%3D%22531%22%20y1%3D%2246.0%22%20x2%3D%22659%22%20y2%3D%2246.0%22%20stroke%3D%22%23a0693a%22%20stroke-width%3D%223.5%22%20stroke-linecap%3D%22round%22%20/%3E%3Crect%20x%3D%22531%22%20y%3D%2229%22%20width%3D%2212%22%20height%3D%2234%22%20rx%3D%224%22%20fill%3D%22%235a6478%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20/%3E%3Crect%20x%3D%22526%22%20y%3D%2241%22%20width%3D%226%22%20height%3D%2210%22%20rx%3D%221%22%20fill%3D%22%23e5484d%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.5%22%20/%3E%3Crect%20x%3D%22647%22%20y%3D%2229%22%20width%3D%2212%22%20height%3D%2234%22%20rx%3D%224%22%20fill%3D%22%235a6478%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20/%3E%3Crect%20x%3D%22659%22%20y%3D%2241%22%20width%3D%226%22%20height%3D%2210%22%20rx%3D%221%22%20fill%3D%22%23e5484d%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.5%22%20/%3E%3Cline%20x1%3D%22531%22%20y1%3D%22120.0%22%20x2%3D%22659%22%20y2%3D%22120.0%22%20stroke%3D%22%23a0693a%22%20stroke-width%3D%223.5%22%20stroke-linecap%3D%22round%22%20/%3E%3Crect%20x%3D%22531%22%20y%3D%22103%22%20width%3D%2212%22%20height%3D%2234%22%20rx%3D%224%22%20fill%3D%22%235a6478%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20/%3E%3Crect%20x%3D%22526%22%20y%3D%22115%22%20width%3D%226%22%20height%3D%2210%22%20rx%3D%221%22%20fill%3D%22%23e5484d%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.5%22%20/%3E%3Crect%20x%3D%22647%22%20y%3D%22103%22%20width%3D%2212%22%20height%3D%2234%22%20rx%3D%224%22%20fill%3D%22%235a6478%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20/%3E%3Crect%20x%3D%22659%22%20y%3D%22115%22%20width%3D%226%22%20height%3D%2210%22%20rx%3D%221%22%20fill%3D%22%23e5484d%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.5%22%20/%3E%3Ccircle%20cx%3D%22532%22%20cy%3D%2222%22%20r%3D%2213%22%20fill%3D%22%23f08a3c%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20/%3E%3Ctext%20x%3D%22532%22%20y%3D%2227%22%20font-size%3D%2216%22%20text-anchor%3D%22middle%22%20fill%3D%22%23fff%22%20font-weight%3D%22bold%22%3E4%3C/text%3E%3Ctext%20x%3D%22595%22%20y%3D%22185%22%20font-size%3D%2219%22%20text-anchor%3D%22middle%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3EStellring%3C/text%3E%3C/svg%3E",
+     "ratio": 0.2941,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "Der Flitzer von unten gesehen",
+     "typ": "bild"
+    },
+    {
+     "zellen": [
+      [
+       "Bild",
+       "Das macht ihr",
+       "fertig"
+      ],
+      [
+       "1",
+       "Legt den Rahmen aus Pappe hin.",
+       ""
+      ],
+      [
+       "2",
+       "Klebt zwei Trinkhalme quer auf. Sie liegen gerade nebeneinander.",
+       ""
+      ],
+      [
+       "3",
+       "Steckt die Achsen durch die Halme. Steckt die Räder auf.",
+       ""
+      ],
+      [
+       "4",
+       "Schiebt die Stellringe vor die Räder.",
+       ""
+      ]
+     ],
+     "zl": 5,
+     "sp": 3,
+     "kopf": true,
+     "zh": 12,
+     "align": "links",
+     "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "titel": "So rollt das Rad frei",
+     "text": "Zwischen **Rad** und **Halm** bleibt eine kleine Lücke.\nDie **Achse** dreht sich locker im Halm.",
+     "stil": "tipp",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Für Schnelle: Baut eine Ladefläche. Die Räder müssen frei bleiben.",
+     "loesung": "Die Ladefläche liegt auf dem Rahmen und berührt kein Rad.",
+     "niveau": 3,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Prüfbericht zum Flitzer",
+   "s": {
+    "titel": "Flitzer-TÜV: Prüfbericht",
+    "groesse": 14,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "anw": "Wozu ist das Teil da? Verbinde.",
+     "text": "der Rahmen = trägt alle Teile\ndie Achse = trägt die Räder\ndas Rad = rollt\ndas Lager = hält die Achse, sie dreht sich darin",
+     "reihe": [
+      2,
+      0,
+      3,
+      1
+     ],
+     "typ": "zuordnen"
+    },
+    {
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20510%20190%22%20width%3D%22510%22%20height%3D%22190%22%20font-family%3D%22Arial%2Csans-serif%22%3E%3Crect%20x%3D%2250%22%20y%3D%2220%22%20width%3D%2270%22%20height%3D%22120%22%20rx%3D%223%22%20fill%3D%22%23e8c48f%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20/%3E%3Cline%20x1%3D%2250%22%20y1%3D%2243%22%20x2%3D%22120%22%20y2%3D%2243%22%20stroke%3D%22%232d6cdf%22%20stroke-width%3D%2211%22%20stroke-linecap%3D%22round%22%20/%3E%3Cline%20x1%3D%2250%22%20y1%3D%2243%22%20x2%3D%22120%22%20y2%3D%2243%22%20stroke%3D%22%23cfe0fb%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22%20/%3E%3Cline%20x1%3D%2250%22%20y1%3D%22117%22%20x2%3D%22120%22%20y2%3D%22117%22%20stroke%3D%22%232d6cdf%22%20stroke-width%3D%2211%22%20stroke-linecap%3D%22round%22%20/%3E%3Cline%20x1%3D%2250%22%20y1%3D%22117%22%20x2%3D%22120%22%20y2%3D%22117%22%20stroke%3D%22%23cfe0fb%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22%20/%3E%3Cline%20x1%3D%2238%22%20y1%3D%2243.0%22%20x2%3D%22132%22%20y2%3D%2243.0%22%20stroke%3D%22%23a0693a%22%20stroke-width%3D%223.5%22%20stroke-linecap%3D%22round%22%20/%3E%3Crect%20x%3D%2238%22%20y%3D%2226%22%20width%3D%2212%22%20height%3D%2234%22%20rx%3D%224%22%20fill%3D%22%235a6478%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20/%3E%3Crect%20x%3D%22120%22%20y%3D%2226%22%20width%3D%2212%22%20height%3D%2234%22%20rx%3D%224%22%20fill%3D%22%235a6478%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20/%3E%3Cline%20x1%3D%2238%22%20y1%3D%22117.0%22%20x2%3D%22132%22%20y2%3D%22117.0%22%20stroke%3D%22%23a0693a%22%20stroke-width%3D%223.5%22%20stroke-linecap%3D%22round%22%20/%3E%3Crect%20x%3D%2238%22%20y%3D%22100%22%20width%3D%2212%22%20height%3D%2234%22%20rx%3D%224%22%20fill%3D%22%235a6478%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20/%3E%3Crect%20x%3D%22120%22%20y%3D%22100%22%20width%3D%2212%22%20height%3D%2234%22%20rx%3D%224%22%20fill%3D%22%235a6478%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20/%3E%3Ctext%20x%3D%2285%22%20y%3D%22180%22%20font-size%3D%2224%22%20text-anchor%3D%22middle%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3EA%3C/text%3E%3Crect%20x%3D%22220%22%20y%3D%2220%22%20width%3D%2270%22%20height%3D%22120%22%20rx%3D%223%22%20fill%3D%22%23e8c48f%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20/%3E%3Cline%20x1%3D%22209%22%20y1%3D%2243%22%20x2%3D%22301%22%20y2%3D%2243%22%20stroke%3D%22%232d6cdf%22%20stroke-width%3D%2211%22%20stroke-linecap%3D%22round%22%20/%3E%3Cline%20x1%3D%22209%22%20y1%3D%2243%22%20x2%3D%22301%22%20y2%3D%2243%22%20stroke%3D%22%23cfe0fb%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22%20/%3E%3Cline%20x1%3D%22209%22%20y1%3D%22101%22%20x2%3D%22301%22%20y2%3D%22133%22%20stroke%3D%22%232d6cdf%22%20stroke-width%3D%2211%22%20stroke-linecap%3D%22round%22%20/%3E%3Cline%20x1%3D%22209%22%20y1%3D%22101%22%20x2%3D%22301%22%20y2%3D%22133%22%20stroke%3D%22%23cfe0fb%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22%20/%3E%3Cline%20x1%3D%22191%22%20y1%3D%2243.0%22%20x2%3D%22319%22%20y2%3D%2243.0%22%20stroke%3D%22%23a0693a%22%20stroke-width%3D%223.5%22%20stroke-linecap%3D%22round%22%20/%3E%3Crect%20x%3D%22191%22%20y%3D%2226%22%20width%3D%2212%22%20height%3D%2234%22%20rx%3D%224%22%20fill%3D%22%235a6478%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20/%3E%3Crect%20x%3D%22307%22%20y%3D%2226%22%20width%3D%2212%22%20height%3D%2234%22%20rx%3D%224%22%20fill%3D%22%235a6478%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20/%3E%3Cline%20x1%3D%22191%22%20y1%3D%2298.6%22%20x2%3D%22319%22%20y2%3D%22135.4%22%20stroke%3D%22%23a0693a%22%20stroke-width%3D%223.5%22%20stroke-linecap%3D%22round%22%20/%3E%3Crect%20x%3D%22191%22%20y%3D%2284%22%20width%3D%2212%22%20height%3D%2234%22%20rx%3D%224%22%20fill%3D%22%235a6478%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20/%3E%3Crect%20x%3D%22307%22%20y%3D%22116%22%20width%3D%2212%22%20height%3D%2234%22%20rx%3D%224%22%20fill%3D%22%235a6478%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20/%3E%3Ctext%20x%3D%22255%22%20y%3D%22180%22%20font-size%3D%2224%22%20text-anchor%3D%22middle%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3EB%3C/text%3E%3Crect%20x%3D%22390%22%20y%3D%2220%22%20width%3D%2270%22%20height%3D%22120%22%20rx%3D%223%22%20fill%3D%22%23e8c48f%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20/%3E%3Cline%20x1%3D%22379%22%20y1%3D%2243%22%20x2%3D%22471%22%20y2%3D%2243%22%20stroke%3D%22%232d6cdf%22%20stroke-width%3D%2211%22%20stroke-linecap%3D%22round%22%20/%3E%3Cline%20x1%3D%22379%22%20y1%3D%2243%22%20x2%3D%22471%22%20y2%3D%2243%22%20stroke%3D%22%23cfe0fb%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22%20/%3E%3Cline%20x1%3D%22379%22%20y1%3D%22117%22%20x2%3D%22471%22%20y2%3D%22117%22%20stroke%3D%22%232d6cdf%22%20stroke-width%3D%2211%22%20stroke-linecap%3D%22round%22%20/%3E%3Cline%20x1%3D%22379%22%20y1%3D%22117%22%20x2%3D%22471%22%20y2%3D%22117%22%20stroke%3D%22%23cfe0fb%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22%20/%3E%3Cline%20x1%3D%22361%22%20y1%3D%2243.0%22%20x2%3D%22489%22%20y2%3D%2243.0%22%20stroke%3D%22%23a0693a%22%20stroke-width%3D%223.5%22%20stroke-linecap%3D%22round%22%20/%3E%3Crect%20x%3D%22361%22%20y%3D%2226%22%20width%3D%2212%22%20height%3D%2234%22%20rx%3D%224%22%20fill%3D%22%235a6478%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20/%3E%3Crect%20x%3D%22477%22%20y%3D%2226%22%20width%3D%2212%22%20height%3D%2234%22%20rx%3D%224%22%20fill%3D%22%235a6478%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20/%3E%3Cline%20x1%3D%22361%22%20y1%3D%22117.0%22%20x2%3D%22489%22%20y2%3D%22117.0%22%20stroke%3D%22%23a0693a%22%20stroke-width%3D%223.5%22%20stroke-linecap%3D%22round%22%20/%3E%3Crect%20x%3D%22361%22%20y%3D%22100%22%20width%3D%2212%22%20height%3D%2234%22%20rx%3D%224%22%20fill%3D%22%235a6478%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20/%3E%3Crect%20x%3D%22485%22%20y%3D%22137%22%20width%3D%2212%22%20height%3D%2234%22%20rx%3D%224%22%20fill%3D%22%235a6478%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20transform%3D%22rotate%2855%20491%20154%29%22/%3E%3Ctext%20x%3D%22425%22%20y%3D%22180%22%20font-size%3D%2224%22%20text-anchor%3D%22middle%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3EC%3C/text%3E%3C/svg%3E",
+     "ratio": 0.3725,
+     "breite": 58,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "Drei Fehler, die bremsen oder stören: A, B und C",
+     "typ": "bild"
+    },
+    {
+     "zellen": [
+      [
+       "Unsere Fahrt",
+       "Feld (1 bis 10)"
+      ],
+      [
+       "1. Fahrt",
+       ""
+      ],
+      [
+       "nach dem Verbessern",
+       ""
+      ],
+      [
+       "mit Ladung ★★★",
+       ""
+      ]
+     ],
+     "zl": 4,
+     "sp": 2,
+     "kopf": true,
+     "zh": 8,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Welcher Fehler war es bei euch? Schreibe A, B, C oder „keiner“.",
+     "loesung": "Je nach Flitzer.",
+     "niveau": 1,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Was habt ihr geändert?",
+     "loesung": "Das Rad vom Rahmen weggezogen.",
+     "niveau": 2,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Warum hat der Fehler gebremst?",
+     "loesung": "Das Rad hat gerieben.",
+     "niveau": 3,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "text": "Fehler finden:",
+     "art": "sterne",
+     "typ": "selbst"
+    }
+   ]
+  }
+ ]
+}

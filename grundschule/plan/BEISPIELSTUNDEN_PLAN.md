@@ -1,0 +1,63 @@
+# Beispielstunden
+
+Zu jedem Thema gibt es eine fertig geplante Stunde (45 oder 90 Minuten), die sich ansehen und mit einem Klick in die Stundenplanung übernehmen lässt.
+
+## Wo sie zu finden sind
+- Themenseite, Reiter „Unterricht“, erster Abschnitt „Beispielstunde“
+- Stundenplanung, Knopf „Beispielstunden“: alle Stunden mit Suche und Filtern nach Fach, Klasse und Dauer (`#/gestalten/planung/beispiele`)
+- Stundenplanung, freier Platz im Stundenplan → „Beispielstunde“: die gewählte Stunde landet genau auf diesem Platz
+- leere Stunde, sobald ein Thema gewählt ist: Hinweis mit „Übernehmen“
+- Suche der App
+
+Übernehmen legt immer eine eigene Kopie an. Die Arbeitsblätter liegen danach unter „Meine Blätter“ in einem Ordner mit dem Namen der Stunde.
+
+## Dateien
+- `daten/beispielstunden/<fach>/<id>.json` je Thema eine Stunde, `daten/beispielstunden.json` das Verzeichnis (erzeugt)
+- `js/planung-beispiele.js`, `css/planung-beispiele.css` Übersicht, Ansicht, Übernehmen
+- `tools/beispielstunden/werkzeug.js` Mappen, Prüfung, Verzeichnis (Aufruf steht oben in der Datei, vorher Server starten)
+
+## Ablauf für eine Stunde
+1. Mappe des Themas lesen (`werkzeug.js mappen <Ordner> <thema>`): Sachinfo mit Quellenmarken, Vorstellungen, Ideen, Lehrplan, Vorschläge der App. Musterstunde: `daten/beispielstunden/sachunterricht/luft.json`.
+2. Datei schreiben, dann `werkzeug.js pruefen <thema> --bilder <Ordner>`. Alle Fehler beheben, Hinweise ernst nehmen.
+3. Jedes Arbeitsblatt und jede Lösung als Bild ansehen: fachlich richtig, lösbar, passend zur Klasse, nichts abgeschnitten, Seite gut gefüllt.
+4. `werkzeug.js index`.
+
+## Aufbau der Datei
+Alle Felder wie in der Musterstunde. `plan.ziele` erzeugt das Prüfwerkzeug aus `zieleMeta[].teile`.
+
+- `titel` höchstens 70 Zeichen, macht neugierig und nennt den Inhalt. `kurz` ein Satz, höchstens 170 Zeichen. `klasse` eine Klasse aus dem Thema als Text. `funktion`: Einführung, Erarbeitung, Übung oder Wiederholung.
+- `dauer`: 90 für Versuche, Werken, Garten, Schreiben längerer Texte und Stationen, sonst 45. Bei 90 Minuten eine Bewegungspause, außer die Kinder arbeiten ohnehin praktisch.
+- `plan.grobziel`: Kompetenz aus dem Lehrplan, passend zur Klasse (Schuleingangsphase = 1/2, Klassenstufe 4 = 3/4), sprachlich als Stichpunkt mit Verb am Ende. `grobMeta.quelle` = `{id, t}`, `id` ist die Kennung aus der Mappe (möglichst ein `th26-…`-Knoten), `t` der genaue Wortlaut des Lehrplans.
+  - Deutsch: zusätzlich `grobziel2`, `grobMeta2`; beide `grobMeta` mit `kb` aus verschiedenen Lernbereichen (Sprechen, Zuhören, Schreiben, Lesen, Sich mit Texten und anderen Medien auseinandersetzen, Sprache und Sprachgebrauch untersuchen). Beide Lernbereiche kommen in Teilzielen vor.
+  - Mathe: `amk` mit genau zwei allgemeinen Kompetenzen (Mathematisch argumentieren, Mathematisch kommunizieren, Probleme mathematisch lösen, Mathematisch modellieren, Mathematisch darstellen, Mit mathematischen Objekten und Werkzeugen arbeiten), `grobMeta.leitidee`.
+- `kinderziel`: ein Satz in Kindersprache.
+- `zieleMeta` (3 bis 6, bei 90 Minuten mindestens 4), je Teilziel:
+  - `teile`: `subj` (Mathe und Sachunterricht „Der Schüler“, sonst „Die Schülerinnen und Schüler“), `bed` Bedingung (womit, wodurch), `mass` Qualität (wie gut), `inhalt`, `op` beobachtbarer Operator im Infinitiv, bei Bedarf `nach` (Nebensatz „warum …“, „dass …“) und `indem`. Den entstehenden Satz laut lesen: Er muss grammatisch einwandfrei sein.
+  - nicht verwenden: erkennen, verstehen, schulen, erfassen, glauben, verinnerlichen, Vorstellungen entwickeln, kennenlernen.
+  - `th` (sach, methode, selbst, sozial; mindestens einmal sach), `ab` (I, II, III; nicht überall gleich), `diff` `{an:true, basis, erw}`: basis und erw sind konkrete Fassungen dieses Ziels, die zum Material passen.
+  - Mathe `pk` [Name der allgemeinen Kompetenz], Deutsch `kb`, Werken `daw` (erkunden, planen, ausfuehren, praesentieren, erkundenT, konstruieren, praesentierenT). `quelle` nur, wenn das Ziel wirklich so im Lehrplan steht.
+- `phasen`: Einstieg bis Reflexion, Minuten ergeben genau `dauer`, letzte Phase „Reflexion“ mit 6 bis 10 Minuten (etwa 8). Phasennamen, die zum Fach passen, z. B. Deutsch Lesen: Aktivierungs- und Hinführungsphase, Verstehensphase, Anschlussphase; Mathe: Einstieg, Bearbeitungsphase, Präsentationsphase, Ergebnissicherung.
+  - `lehrer` und `kinder`: konkret, was gesagt, gezeigt, gefragt und getan wird, mit wörtlichen Impulsen und erwarteten Antworten. Zeilenumbruch `\n` je Schritt. Kein Satzanfang mit „Die Lehrkraft“ oder „Die Kinder“, weil das in der Spalte steht. Gleiche Reihenfolge in beiden Spalten.
+  - `soz` (kl, ea, pa, ga), `ort` (Sitzkreis, Halbkreis, Kinositz, am Platz, Tischgruppen, an Stationen, draußen), `methoden` aus der Liste der App (siehe unten).
+  - `medien`: `{typ:"blatt",ref:"b1"}`, `{typ:"werkz",ref,name}` (timer, laut, arbeit, ablauf, ziehen, gruppen), `{typ:"thema",ref:"fach/id?abschnitt=versuche",name}` für fertiges Material der App, `{typ:"frei",name}` für Gegenstände. Kein Verweis auf Zeitschriften.
+  - `kommentar`: warum diese Entscheidung für das Lernen sinnvoll ist (Verdichtung, erwartete Schwierigkeit, Entlastung). Deutsch zusätzlich `kommentarAp`: pädagogisch (Beziehung, Motivation, Rhythmus, Beteiligung).
+  - `tz`: Nummern der Teilziele, jedes kommt vor. `auftrag` in jeder Arbeitsphase, genau 7 Angaben in der Reihenfolge: Zeit, Wie, Mit wem, Welche Hilfe, Fertig wenn, Ergebniskontrolle, Was.
+- `material` (Zeilen), `notizen` mit den Überschriften „Didaktischer Schwerpunkt“, „Differenzierung“, „Wenn die Zeit knapp wird“ und Zeilen, die mit „– “ beginnen. Bei Versuchen, Werkzeug, Lebensmitteln und Garten zusätzlich „Sicherheit“.
+- `sachanalyse`: 2 bis 4 Überschriften, 8 bis 16 Stichpunkte mit „– “. Jeder Stichpunkt steht so in der Sachinfo (oder in den Vorstellungen, Ideen, Versuchen) der Mappe und endet mit genau der Marke, die dort zu dieser Aussage gehört: `[[kennung Seiten]]`, ohne Punkt danach. Nichts ergänzen, was dort nicht steht, nichts mit einer fremden Marke belegen, Aussagen ohne Marke weglassen. In eigenen knappen Worten, sachlich genau. Was für diese Stunde zentral ist, zuerst.
+- Tatsachen und Behauptungen „Kinder denken oft …“ nur mit Quelle aus der Mappe. Eigene Planung (was in dieser Stunde geschieht und warum) braucht keine Quelle. Keine erfundenen Quellen, Zahlen oder Studien.
+- `lernvoraussetzungen`: allgemein, keine Klasse, keine Kindernamen. `lv.vw` mindestens 2 Voraussetzungen mit `tz` und `kb` (sach, methode, selbst), `lv.vst` erwartete Vorstellungen (`b`: [Kennung, Seiten] nur, wenn die Mappe sie so belegt), `lv.kons` mindestens 2 mit `art` „diff“, dazu sprache, material, methode, orga.
+
+## Arbeitsblätter
+- 1 bis 3 Blätter, jedes auf höchstens 2 Seiten, besser einer. Sie passen genau zu den Phasen und Teilzielen und werden in den Tätigkeiten benannt.
+- Differenzierung sichtbar im Material: Aufgaben mit `niveau` 1 bis 3 (Sterne), wo der Baustein das kann, oder zwei Blätter (Basis, Erweitert).
+- Passende Fachbausteine statt Fließtext, zuerst die Vorschläge der Mappe ansehen. Felder und Werte stehen in `bausteine.md`. Inhalte immer selbst eintragen, nie die Voreinstellung stehen lassen.
+- `s` mindestens `titel`. Klasse 1/2: `groesse` 15 bis 16. Klasse 3/4: `groesse` 13 bis 14 und `lin` „3“ oder „4“; in Mathe zum Rechnen „k5“ oder „k7“. Keine Texte, die Kinder der Klasse nicht lesen können.
+- Lösungen: Bausteine erzeugen sie selbst, bei `aufgabe` gehört eine `loesung` dazu.
+- Wissensinhalte auf Blättern (Lückentexte, Richtig oder falsch) stammen ebenfalls aus der Mappe.
+- Nicht verwenden: geheimschrift, buchstabensalat, umrisse, suchsel, scheinwirklich, eigen und die in `bausteine.md` gesperrten `modus`-Werte.
+
+## Sprache
+Einfaches, klares Deutsch, ganze Sätze, keine Gedankenstriche im Satz, keine Pfeile, keine Floskeln. Deutsche Anführungszeichen „ “. Kinder statt SuS (außer in Zielen).
+
+## Methoden der App (genau so schreiben)
+Lehrervortrag, Erzählen, Vorlesen, Vormachen, Präsentation, Unterrichtsgespräch, Kreisgespräch, Erzählkreis, Stummer Impuls, Brainstorming, Blitzlicht, Mathekonferenz, Aufgaben bearbeiten, Versuch, Beobachten, Erkunden, Recherche, Textarbeit, Schreiben, Lernspiel, Rollenspiel, Think-Pair-Share, Lerntempoduett, Partnerinterview, Kugellager, Placemat, Gruppenpuzzle, Galeriegang, Stationenlernen, Lernwerkstatt, Wochenplan, Freiarbeit, Tafelbild entwickeln, Hefteintrag, Selbstkontrolle, Partnerkontrolle, Daumenprobe, Zielscheibe, Smileys, Exit-Ticket, Bewegungspause

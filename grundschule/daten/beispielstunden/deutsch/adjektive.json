@@ -1,0 +1,505 @@
+{
+ "thema": "deutsch/adjektive",
+ "titel": "So weit wie du oder weiter als ich? Vergleichs-Forscher",
+ "kurz": "An vier Stationen messen und vergleichen die Kinder echte Dinge und sagen mit „wie“, „als“ und „am“, was sie herausfinden.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Adjektive steigern",
+  "grobMeta": {
+   "th": [
+    "sach"
+   ],
+   "kb": "Sprache und Sprachgebrauch untersuchen",
+   "quelle": {
+    "id": "th26-d-einsichten",
+    "t": "Adjektive steigern"
+   }
+  },
+  "grobziel2": "Vergleichssätze beim Vorstellen von Ergebnissen anwenden",
+  "grobMeta2": {
+   "th": [
+    "sach",
+    "sozial"
+   ],
+   "kb": "Sprechen",
+   "quelle": {
+    "id": "th10-d-10",
+    "t": "über Sprache bewusst nachdenken und in vorgegebenen Sprachhandlungssituationen anwenden"
+   }
+  },
+  "kinderziel": "Heute vergleichen wir echte Dinge und sagen genau, ob etwas so lang wie, länger als oder am längsten ist.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an den vier Forscherstationen",
+     "mass": "durch genaues Messen und Fühlen",
+     "inhalt": "Dinge und Leistungen",
+     "op": "vergleichen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "I",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "mit den Satzmustern auf dem Forscherblatt und festen Rollen in der Gruppe",
+     "erw": "mit einer zusätzlichen eigenen Vergleichsfrage an jeder Station"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Hilfe der Steigerungstreppe",
+     "mass": "in der richtigen Form",
+     "inhalt": "die Vergleichsstufen der gemessenen Adjektive",
+     "op": "bilden"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "mit den Formen von lang, weit und schwer und den Wortkarten der Treppe",
+     "erw": "mit den besonderen Formen hoch, gut und viel"
+    },
+    "quelle": {
+     "id": "th26-d-einsichten",
+     "t": "Adjektive steigern"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Vorstellen der Ergebnisse",
+     "mass": "mit den passenden Vergleichswörtern",
+     "inhalt": "einen Vergleichssatz",
+     "op": "formulieren"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "mit den Satzbausteinen „so … wie“ und „…er als“",
+     "erw": "mit einem Satz, der zwei Vergleiche verbindet"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an falschen und richtigen Beispielsätzen",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "wann man „wie“ und wann man „als“ verwendet"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "mit der Frage „Sind beide gleich oder verschieden?“",
+     "erw": "mit einer selbst geschriebenen Regel für „wie“ und „als“"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Legt zwei gleich lange und einen kurzen Stift in die Mitte und wartet.\nFragt: „Was kann man über die Stifte sagen?“\nHält Sätze wie „Der ist groß.“ fest und fragt: „Ist er auch groß neben dem Lineal?“\nStellt die Forscherfrage: Wie vergleicht man genau?",
+    "kinder": "Beschreiben die Stifte und legen sie aneinander.\nMerken, dass „groß“ allein wenig sagt, und bilden erste Vergleiche wie „Der ist länger.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "drei Stifte und ein Lineal"
+     }
+    ],
+    "kommentar": "Ein Adjektiv allein reicht zum Vergleichen nicht. Das Aneinanderlegen zeigt, dass ein Vergleich immer ein zweites Ding braucht.",
+    "kommentarAp": "Alle können sofort mitreden, weil die Stifte vor ihnen liegen."
+   },
+   {
+    "phase": "Erarbeitung",
+    "min": 15,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vormachen",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Legt Wortkarten lang, länger, am längsten als Treppe auf den Boden.\nZeigt: gleich lange Stifte: „Der rote ist so lang wie der blaue.“ Ungleiche: „Der gelbe ist kürzer als der rote.“\nFragt: „Wann sagen wir wie, wann als?“\nZeigt die Satzmuster: so … wie, …er als, am …sten.\nMacht mit hoch vor: hoch, höher, am höchsten.",
+    "kinder": "Legen die Karten auf die Stufen und sprechen die Formen im Chor.\nErklären: „Wie nimmt man, wenn beide gleich sind. Als, wenn einer mehr hat.“\nBilden zu den Stiften eigene Sätze.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Wortkarten für die Steigerungstreppe"
+     },
+     {
+      "typ": "frei",
+      "name": "Plakat mit den drei Satzmustern"
+     }
+    ],
+    "kommentar": "Die Treppe macht die drei Stufen sichtbar. „Wie“ bei Gleichheit und „als“ bei Unterschieden verhindern den häufigen Ausdruck „größer wie“.",
+    "kommentarAp": "Das gemeinsame Sprechen übt die Formen, ohne dass einzelne Kinder vorgeführt werden."
+   },
+   {
+    "phase": "Forschungsphase",
+    "min": 30,
+    "soz": [
+     "ga"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Stationenlernen",
+     "Beobachten"
+    ],
+    "tz": [
+     1,
+     2,
+     3
+    ],
+    "lehrer": "Stellt die vier Stationen vor: 1 Stifte messen (lang), 2 Standweitsprung (weit), 3 Taschen heben (schwer), 4 Becherturm (hoch).\nVergibt Rollen: Messen, Ansagen, Schreiben, Regeln. Signal für den Wechsel alle 7 Minuten.\nGeht herum und fragt: „Wie heißt das Ganze als Satz?“",
+    "kinder": "Messen, fühlen und springen, vergleichen und schreiben je Station drei Sätze.\nWechseln im Uhrzeigersinn.\nSchnelle Gruppen denken sich eine eigene Vergleichsfrage aus.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     },
+     {
+      "typ": "frei",
+      "name": "Stationen: Stifte und Lineale, Maßband mit Absprunglinie, drei Taschen mit Büchern (zwei gleich schwer), drei Sätze Pappbecher"
+     }
+    ],
+    "kommentar": "Die Kinder erzeugen die Vergleiche selbst, bevor sie sie aufschreiben. Die vierte Station führt auf die besondere Form höher. Bewegung ist eingebaut, deshalb ist keine eigene Pause nötig.",
+    "kommentarAp": "Feste Rollen sorgen dafür, dass alle beteiligt sind. Beim Springen zählt der Versuch, nicht der Sieg.",
+    "auftrag": [
+     "28 Minuten, je Station 7 Minuten",
+     "Messt, vergleicht und schreibt drei Sätze auf.",
+     "In der Vierergruppe mit festen Rollen",
+     "Plakat mit den Satzmustern, Treppe am Boden",
+     "Fertig, wenn an jeder Station drei Sätze stehen.",
+     "Ein Kind liest die Sätze vor, die Gruppe prüft wie und als.",
+     "Forscherblatt „Vergleichs-Forscher“"
+    ]
+   },
+   {
+    "phase": "Sicherung",
+    "min": 12,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Bittet jede Gruppe um einen Satz mit wie oder als.\nSchreibt absichtlich an die Tafel: „Ina springt weiter wie Ben.“ und fragt: „Stimmt der Satz?“\nSammelt: hoch wird höher, am höchsten.",
+    "kinder": "Stellen Sätze vor und prüfen die anderen.\nVerbessern den Tafelsatz: „Ina springt weiter als Ben.“ und erklären: „Sie sind verschieden, also als.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel"
+     }
+    ],
+    "kommentar": "Die Kinder prüfen Sätze und begründen die Verbesserung. Das sichert die Regel an ihren eigenen Ergebnissen.",
+    "kommentarAp": "Der falsche Satz stammt von der Lehrkraft, so wird kein Kind bloßgestellt."
+   },
+   {
+    "phase": "Übung",
+    "min": 15,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Stellt die Aufgaben mit einem, zwei und drei Sternen vor.\nBerät bei der Wahl und lässt die Treppe als Hilfe liegen.",
+    "kinder": "Ergänzen die Treppentabelle, verbessern den Fehlertext und schreiben Vergleichssätze.\nVergleichen zu zweit.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "Steigerungstreppe"
+     }
+    ],
+    "kommentar": "Die Übung löst die Formen von den Stationen. Der Fehlertext lenkt den Blick genau auf „als“ und „wie“.",
+    "kommentarAp": "Die Kinder wählen ihre Stufe und haben so Erfolg in eigenem Tempo.",
+    "auftrag": [
+     "13 Minuten",
+     "Ergänze die Tabelle, verbessere die Fehler und schreibe Sätze.",
+     "Zuerst allein, dann mit dem Nachbarkind",
+     "Treppe, Satzmuster",
+     "Fertig, wenn Tabelle und Fehlertext gelöst sind.",
+     "Vergleiche mit dem Nachbarkind.",
+     "Blatt „Steigern und vergleichen“"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Zeigt noch einmal die drei Stifte: „Sag jetzt einen genauen Satz.“\nDaumenprobe: „Ich weiß, wann ich wie und wann als sage.“\nFragt: „Wo vergleicht ihr zu Hause?“",
+    "kinder": "Formulieren neue Sätze, zum Beispiel „Der blaue ist so lang wie der rote.“\nSchätzen sich ein und nennen Beispiele aus dem Alltag.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "die drei Stifte vom Anfang"
+     }
+    ],
+    "kommentar": "Die Ausgangssituation zeigt den Zuwachs: aus „groß“ wird ein genauer Vergleich.",
+    "kommentarAp": "Die Rückkehr zum Anfang gibt der Stunde einen runden Abschluss."
+   }
+  ],
+  "material": "Station 1: drei Stifte (zwei davon gleich lang), zwei Lineale\nStation 2: Maßband, Klebestreifen als Absprunglinie, Kreide\nStation 3: drei gleiche Taschen mit Büchern (zwei gleich schwer, eine schwerer)\nStation 4: Pappbecher für drei Türme\nEinstieg: zwei gleich lange und ein kurzer Stift, ein Lineal\nAußerdem: Wortkarten für die Treppe, Plakat mit den Satzmustern, Timer, je Kind Forscherblatt und Übungsblatt",
+  "notizen": "Didaktischer Schwerpunkt\n– Vergleiche brauchen die passende Form und das passende Vergleichswort: so … wie, …er als, am …sten.\n\nDifferenzierung\n– Basis: Satzmuster, die Formen von lang, weit und schwer, Rollen mit klarem Auftrag.\n– Erweitert: besondere Formen hoch, gut, viel und eine eigene Vergleichsfrage.\n– Sprache: Die Endung -er wird beim Sprechen betont.\n\nSicherheit\n– Beim Standweitsprung eine freie, rutschfeste Fläche und nur ein Kind springt.\n– Die Taschen bleiben leicht genug zum Anheben.\n\nWenn die Zeit knapp wird\n– Station 4 wird gemeinsam in der Sicherung gezeigt, in der Übung entfällt die Aufgabe mit drei Sternen.",
+  "sachanalyse": "Was Adjektive leisten\n– Adjektive sagen, wie etwas ist, und man verwendet sie, um zu verdeutlichen, zu unterscheiden und zu bewerten [[gsg 26]]\n– Adjektive kann man steigern, um Unterschiede auszudrücken [[gsg 30]]\n– Es gibt Grundstufe (Positiv), 1. Vergleichsstufe (Komparativ) und 2. Vergleichsstufe (Superlativ) [[gsg 30]]\n\nBildung der Vergleichsstufen\n– Die 1. Stufe wird mit -er, die 2. Stufe mit -st gebildet [[gsg 32]]\n– Manche Adjektive wechseln den Vokal, zum Beispiel stark, stärker [[gsg 32]]\n– Besondere Formen haben hoch, gut und viel [[gsg 33]]\n– Manche Adjektive wie tot, quadratisch oder viele Farben werden meist nicht gesteigert [[gsg 33]]\n\nVergleichen und Beugen\n– Beim direkten Vergleich nutzt man so … wie, als und am [[gsg 32]]\n– Vor dem Nomen wird das gesteigerte Adjektiv gebeugt, beim Verb bleibt es unverändert: Tom rennt schneller [[gsg 31]]",
+  "lernvoraussetzungen": "Die Kinder kennen das Adjektiv als Wiewort und haben mit Lineal und Maßband schon gemessen. In Alltagssprache vergleichen sie bereits, oft noch ungenau.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Adjektive in Sätzen erkennen und nennen",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "mit Lineal und Maßband messen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "in der Gruppe eine Rolle übernehmen",
+     "kb": "selbst",
+     "tz": [
+      1
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Kinder sagen „größer wie“ statt „größer als“."
+    },
+    {
+     "t": "Formen wie „am gutesten“ entstehen aus der Regel."
+    },
+    {
+     "t": "Beim Vergleich wird das zweite Ding nicht genannt."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Satzmuster und regelmäßige Formen für die Basis bereitstellen",
+     "art": "diff"
+    },
+    {
+     "t": "Besondere Formen und eigene Vergleichsfrage für Sichere",
+     "art": "diff"
+    },
+    {
+     "t": "Vergleichswörter auf dem Plakat mit Bildern sichern",
+     "art": "sprache"
+    },
+    {
+     "t": "Stationen und Wege vor der Stunde aufbauen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können an den vier Forscherstationen durch genaues Messen und Fühlen Dinge und Leistungen vergleichen.",
+   "Die Schülerinnen und Schüler können mit Hilfe der Steigerungstreppe in der richtigen Form die Vergleichsstufen der gemessenen Adjektive bilden.",
+   "Die Schülerinnen und Schüler können beim Vorstellen der Ergebnisse mit den passenden Vergleichswörtern einen Vergleichssatz formulieren.",
+   "Die Schülerinnen und Schüler können an falschen und richtigen Beispielsätzen mit eigenen Worten begründen, wann man „wie“ und wann man „als“ verwendet."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Vergleichs-Forscher",
+   "s": {
+    "titel": "Vergleichs-Forscher",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "titel": "So vergleicht man",
+     "text": "gleich: **so** lang **wie** · verschieden: läng**er als** · von allen: **am** läng**sten**",
+     "stil": "tipp",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Station 1: Legt drei Stifte nebeneinander. Vergleicht: Wie lang?",
+     "loesung": "Der rote Stift ist so lang wie … Er ist länger als … Der blaue ist am längsten.",
+     "niveau": 0,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Station 2: Springt aus dem Stand. Vergleicht: Wie weit?",
+     "loesung": "Mia springt so weit wie … Ben springt weiter als … Ali springt am weitesten.",
+     "niveau": 0,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Station 3: Hebt die Taschen. Vergleicht: Wie schwer?",
+     "loesung": "Tasche A ist schwerer als B. Tasche C ist am schwersten.",
+     "niveau": 0,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Station 4: Baut Becher zu Türmen. Vergleicht: Wie hoch?",
+     "loesung": "Turm A ist so hoch wie … Turm B ist höher als A. Turm C ist am höchsten.",
+     "niveau": 0,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Steigern und vergleichen",
+   "s": {
+    "titel": "Steigern und vergleichen",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "anw": "Ergänze die Steigerungstreppe.",
+     "modus": "tabelle",
+     "n": 5,
+     "items": [
+      [
+       "lang",
+       "länger",
+       "längsten",
+       0
+      ],
+      [
+       "weit",
+       "weiter",
+       "weitesten",
+       0
+      ],
+      [
+       "schwer",
+       "schwerer",
+       "schwersten",
+       0
+      ],
+      [
+       "klein",
+       "kleiner",
+       "kleinsten",
+       0
+      ],
+      [
+       "hoch",
+       "höher",
+       "höchsten",
+       0
+      ]
+     ],
+     "gemischt": false,
+     "wafarb": true,
+     "typ": "steigern",
+     "niveau": 1,
+     "eigenAn": true,
+     "eigenST": "lang\nweit\nschwer\nklein\nhoch"
+    },
+    {
+     "anw": "Hier sind drei Fehler. Streiche durch und verbessere.",
+     "text": "Mein Turm ist höher {wie|als} deiner.\nLina ist so schnell {als|wie} Tom.\nHeute schmeckt der Apfel {guter|besser} als gestern.",
+     "anzahl": true,
+     "typ": "fehlertext",
+     "niveau": 2
+    },
+    {
+     "anw": "Schreibe zwei eigene Vergleichssätze mit „gut“ oder „viel“.",
+     "loesung": "Ich male besser als früher. Meine Oma liest am meisten.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

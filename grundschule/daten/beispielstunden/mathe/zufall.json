@@ -1,0 +1,663 @@
+{
+ "thema": "mathe/zufall",
+ "titel": "Bank gegen Spieler: Ist dieses Würfelspiel fair?",
+ "kurz": "Die Kinder spielen mit zwei Würfeln, sammeln Ergebnisse der Klasse und erklären mit allen 36 Würfen, warum die Bank öfter gewinnt.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Gewinnchancen bei Zufallsexperimenten mit Daten einschätzen, vergleichen und begründen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Daten und Zufall",
+   "quelle": {
+    "id": "th26-m-22",
+    "t": "Chancen für das Eintreten von Ereignissen bei alltäglichen Phänomenen und Zufallsereignissen einschätzen und datenbasiert vergleichen"
+   }
+  },
+  "amk": [
+   "Mathematisch argumentieren",
+   "Probleme mathematisch lösen"
+  ],
+  "kinderziel": "Heute finden wir heraus, ob das Spiel fair ist, und beweisen es.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit zwei Würfeln und einer Strichliste",
+     "mass": "vollständig",
+     "inhalt": "die Ergebnisse von 30 Würfen",
+     "op": "notieren"
+    },
+    "th": [
+     "sach",
+     "methode",
+     "sozial"
+    ],
+    "ab": "I",
+    "pk": [
+     "Probleme mathematisch lösen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit festen Rollen, ein Kind würfelt und nennt die Summe, das andere macht den Strich",
+     "erw": "indem er zusätzlich die häufigste und die seltenste Summe im Spiel vergleicht"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit der Tabelle für zwei verschiedenfarbige Würfel",
+     "mass": "systematisch",
+     "inhalt": "alle Würfelmöglichkeiten für die Augensummen",
+     "op": "bestimmen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "pk": [
+     "Probleme mathematisch lösen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "indem er die Summen mit zwei echten Würfeln nachlegt und Zeile für Zeile einträgt",
+     "erw": "indem er die Anzahl der Wege je Summe aufschreibt und das Muster beschreibt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "anhand der 36 Felder",
+     "mass": "mit den Wörtern wahrscheinlicher und Möglichkeiten",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum die Bank bei diesem Spiel öfter gewinnt als der Spieler"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "indem er die Felder von Bank und Spieler anmalt und die Anzahlen vergleicht",
+     "erw": "indem er erklärt, warum das Spiel trotzdem einmal vom Spieler gewonnen werden kann"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Hilfe der Tabelle",
+     "mass": "nachweislich fair",
+     "inhalt": "die Gewinnregel",
+     "op": "verändern"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "indem er eine vorgegebene Regel mit gerader und ungerader Summe an der Tabelle prüft",
+     "erw": "indem er eine zweite faire Regel erfindet, die nicht mit gerade und ungerade arbeitet"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [],
+    "lehrer": "Stellt das Spiel als „Bank“ vor und spielt zwei Würfe gegen ein Kind.\nSchreibt die Regel an: Spieler gewinnt bei 2, 3, 4, 10, 11, 12, Bank bei 5, 6, 7, 8, 9.\nFragt: „Wollt ihr Spieler oder Bank sein? Warum?“\nHält die Stimmen an der Tafel fest.",
+    "kinder": "Lesen die Regel und zählen: Der Spieler hat sechs Zahlen, die Bank nur fünf.\nViele wählen den Spieler und begründen: „Der hat mehr Zahlen.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "zwei große Würfel, Tafel mit Regel und Abstimmung"
+     }
+    ],
+    "kommentar": "Die Regel lockt die Vorstellung hervor, dass mehr Gewinnzahlen auch mehr Gewinn bedeuten. Sie bleibt stehen, damit die Daten sie prüfen können."
+   },
+   {
+    "phase": "Spielen und Sammeln",
+    "min": 20,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Lernspiel",
+     "Versuch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Gibt das Spielprotokoll aus und spricht die Rollen ab: Würfeln, Summe nennen, Strich machen, nach zehn Würfen tauschen.\nAchtet darauf, dass genau 30 Würfe gemacht werden.\nFragt einzelne Paare: „Passt das zu eurer Vermutung?“",
+    "kinder": "Würfeln 30-mal mit zwei Würfeln und führen die Strichliste.\nZählen die Punkte für Spieler und Bank zusammen und vergleichen mit ihrer Vermutung.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar zwei Würfel in zwei Farben, Würfelbecher"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Eigenes Spielen zeigt, dass die Vermutung nicht trägt. Die Strichliste hält die Ergebnisse der einzelnen Summen fest, nicht nur den Sieger.",
+    "auftrag": [
+     "17 Minuten",
+     "Würfelt 30-mal und führt die Strichliste.",
+     "Mit dem Nachbarkind, nach 10 Würfen tauschen",
+     "Regel oben auf dem Blatt, Addition mit den Würfelaugen",
+     "Fertig, wenn 30 Striche da sind.",
+     "Zählt die Striche zusammen: Es müssen 30 sein.",
+     "Blatt „Spielprotokoll“"
+    ]
+   },
+   {
+    "phase": "Zwischenreflexion",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Tafelbild entwickeln",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Trägt die Summen aller Paare an der Tafel in eine gemeinsame Strichliste ein.\nFragt: „Was fällt euch auf? Kann ein Paar, bei dem der Spieler gewonnen hat, recht haben?“\nSchreibt die Forscherfrage an: Warum gewinnt die Bank so oft?",
+    "kinder": "Nennen ihre Zahlen, rechnen die Gesamtpunkte.\nSehen: Die mittleren Summen kommen oft, 2 und 12 selten, die Bank liegt meist vorn.\nStellen Vermutungen zur Erklärung auf.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel mit großer Strichliste"
+     }
+    ],
+    "kommentar": "Erst die Daten der ganzen Klasse zeigen ein deutliches Muster, denn je mehr Versuche, desto besser werden Regelmäßigkeiten erkennbar [[pkdfm16 29–31]]. Einzelne Paare dürfen abweichen."
+   },
+   {
+    "phase": "Bewegungspause",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [],
+    "lehrer": "Würfelt laut. Bei einer Summe der Bank strecken sich alle, bei einer Summe des Spielers hüpfen alle einmal.",
+    "kinder": "Rechnen die Summe, bewegen sich passend.",
+    "medien": [],
+    "kommentar": "Die Bewegung wiederholt die Regel und lockert vor dem Forschen auf."
+   },
+   {
+    "phase": "Forschen",
+    "min": 22,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Think-Pair-Share",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2,
+     3,
+     4
+    ],
+    "lehrer": "Legt zwei Würfel in Rot und Blau hin: „Ist rot 1 und blau 3 dasselbe wie rot 3 und blau 1?“\nGibt das Blatt „Alle Würfe“ aus. Lässt zuerst allein, dann zu zweit arbeiten.\nBietet echte Würfel zum Nachlegen an.\nFragt: „Wie viele Wege gibt es zur 7, wie viele zur 2?“",
+    "kinder": "Klären, dass es zwei verschiedene Würfe sind.\nFüllen die Tabelle, malen Bank und Spieler an und zählen 24 und 12 Felder.\nErklären dem Partnerkind den Unterschied und suchen eine faire Regel.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar ein roter und ein blauer Würfel, grüne und gelbe Stifte"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Zwei Farben machen sichtbar, dass 1 und 3 und 3 und 1 verschiedene Würfe sind, und ordnen die Summen [[pkdgsab3 pkdgsab3:1]]. Die Tabelle zeigt alle 36 Fälle. Die Chancen werden mit Worten verglichen, nicht als Brüche angegeben [[pkddhwbasis 1]].",
+    "auftrag": [
+     "18 Minuten",
+     "Füllt die Tabelle und erklärt, warum die Bank öfter gewinnt.",
+     "Erst allein, dann zu zweit",
+     "Würfel zum Nachlegen, erstes Feld ist ausgefüllt",
+     "Fertig, wenn alle Felder gefärbt sind und eure Erklärung steht.",
+     "Vergleicht die Anzahl der Felder: zusammen 36.",
+     "Blatt „Alle Würfe“"
+    ]
+   },
+   {
+    "phase": "Sicherung",
+    "min": 15,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Zeigt die Tabelle groß. Bittet ein Paar, die Felder zur 7 zu zeigen.\nFragt: „Der Spieler hat sechs Zahlen. Warum reicht das nicht?“\nLässt neue Regeln vorstellen und gemeinsam an der Tabelle prüfen.\nHält fest: Es kommt auf die Zahl der Möglichkeiten an.",
+    "kinder": "Zeigen die Diagonale mit den sechs Feldern zur 7.\nErklären: „Die Zahlen des Spielers haben wenige Felder.“\nPrüfen Regeln, zum Beispiel gerade gegen ungerade mit je 18 Feldern.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "große Tabelle an der Tafel, farbige Magnete"
+     }
+    ],
+    "kommentar": "Das Prüfen fremder Regeln überträgt die Einsicht. Gewinnregeln bestimmen, ob ein Spiel fair ist [[pkddhwbasis 2]]."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Fragt: „Ein Kind sagt: Die Bank gewinnt immer. Stimmt das?“\nLässt das Kind aus der Einstiegsabstimmung die eigene Meinung neu nennen.\nDaumenprobe: „Ich kann erklären, warum die Bank öfter gewinnt.“",
+    "kinder": "Antworten: „Nicht immer, nur wahrscheinlich. Bei einem Wurf kann alles passieren.“\nVergleichen mit der Abstimmung vom Anfang und schätzen sich ein.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel mit der Abstimmung vom Anfang"
+     }
+    ],
+    "kommentar": "Die Aussage trennt „wahrscheinlicher“ von „sicher“, denn hohe Wahrscheinlichkeit wird leicht mit Sicherheit verwechselt [[pkdzzbasis 2]]."
+   }
+  ],
+  "material": "Je Paar: zwei Würfel in Rot und Blau, Würfelbecher, grüne und gelbe Stifte\nJe Kind: Blatt „Spielprotokoll“ und Blatt „Alle Würfe“\nFür die Lehrkraft: zwei große Würfel, große Strichliste und große Tabelle an der Tafel, Magnete, Timer",
+  "notizen": "Didaktischer Schwerpunkt\n– Nicht die Anzahl der Gewinnzahlen zählt, sondern die Anzahl der Würfelmöglichkeiten.\n– Wahrscheinlich heißt nicht sicher. Das wird in Zwischenreflexion und Reflexion ausdrücklich gesagt.\n\nDifferenzierung\n– Basis: Summen mit echten Würfeln nachlegen, Felder anmalen und zählen, Beschreiben reicht.\n– Erweitert: Muster der Tabelle beschreiben, zwei faire Regeln erfinden und beweisen.\n– Sprache: wahrscheinlicher, möglich, sicher, unmöglich und Möglichkeiten hängen als Wortkarten aus.\n\nWenn die Zeit knapp wird\n– Jedes Paar würfelt nur 20-mal, die neue Regel wird gemeinsam an der Tafel gesucht.\n– Die Zwischenreflexion bleibt, denn sie liefert die Forscherfrage.",
+  "sachanalyse": "Zwei Würfel und ihre Summen\n– Beim Würfeln mit zwei Würfeln gibt es 36 mögliche Fälle [[pkdglueck 2]]\n– Zur 2 und zur 12 führt je ein Fall, zur 3 und 11 zwei, zur 4 und 10 drei, zur 5 und 9 vier, zur 6 und 8 fünf und zur 7 sechs [[pkdglueck 2]]\n– Die Augensumme 7 ist am wahrscheinlichsten, die Augensumme 1 ist unmöglich [[pkdglueck 2]]\n– Zweifarbige Würfelkarten helfen, alle Summen zweier Würfelzahlen geordnet zu finden [[pkdgsab3 pkdgsab3:1]]\n\nFairness und Zufall\n– Ob ein Spiel fair ist, hängt nicht nur vom Glück ab, sondern auch von den Gewinnregeln [[pkddhwbasis 2]]\n– Viele Versuche sind nötig, um Sicherheit über zufällige Ereignisse zu gewinnen, über den einzelnen Versuch sagt das nichts [[pkddhwbasis 2]]\n– Bei wenigen Versuchen schwanken die Häufigkeiten stark, bei vielen werden Muster deutlicher [[pkdfm16 29–31]]\n\nTypische Vorstellungen\n– Kinder halten alle Augensummen für gleich wahrscheinlich, etwa 12 und 7 [[pkddhwbasis 3]]\n– Wenige Würfe werden für aussagekräftig gehalten [[pkddhwbasis 3]]\n– Manche glauben, durch schnelles Würfeln oder gutes Zureden das Ergebnis lenken zu können [[pkddhwbasis 3]]\n– Geringe Wahrscheinlichkeit wird mit Unmöglichkeit und hohe mit Sicherheit verwechselt [[pkdzzbasis 2]]",
+  "lernvoraussetzungen": "Die Kinder addieren sicher bis 12 und führen Strichlisten. Die Wörter sicher, möglich und unmöglich sind ihnen bekannt. Das systematische Zählen aller Würfe mit zwei Würfeln ist neu.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Strichlisten führen und zusammenzählen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "eine zweidimensionale Tabelle mit Zeilen und Spalten lesen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "sicher, möglich und unmöglich richtig verwenden",
+     "kb": "sach",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "beim Spielen Rollen absprechen und fair bleiben",
+     "kb": "selbst",
+     "tz": [
+      1
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Alle Augensummen sind gleich wahrscheinlich.",
+     "b": [
+      "pkddhwbasis",
+      "3"
+     ]
+    },
+    {
+     "t": "Wer mehr Gewinnzahlen hat, gewinnt öfter."
+    },
+    {
+     "t": "30 eigene Würfe genügen, um zu wissen, was am häufigsten kommt.",
+     "b": [
+      "pkddhwbasis",
+      "3"
+     ]
+    }
+   ],
+   "kons": [
+    {
+     "t": "Echte Würfel zum Nachlegen und vorausgefülltes erstes Feld anbieten",
+     "art": "diff"
+    },
+    {
+     "t": "Faire Regeln und Muster der Tabelle für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Wortkarten zu wahrscheinlicher und Möglichkeiten aufhängen",
+     "art": "sprache"
+    },
+    {
+     "t": "Würfelbecher und Unterlagen gegen Lärm bereitlegen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann mit zwei Würfeln und einer Strichliste vollständig die Ergebnisse von 30 Würfen notieren.",
+   "Der Schüler kann mit der Tabelle für zwei verschiedenfarbige Würfel systematisch alle Würfelmöglichkeiten für die Augensummen bestimmen.",
+   "Der Schüler kann anhand der 36 Felder mit den Wörtern wahrscheinlicher und Möglichkeiten begründen, warum die Bank bei diesem Spiel öfter gewinnt als der Spieler.",
+   "Der Schüler kann mit Hilfe der Tabelle nachweislich fair die Gewinnregel verändern."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Spielprotokoll: Bank gegen Spieler",
+   "s": {
+    "titel": "Bank gegen Spieler",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "text": "**Regel:** Würfelt mit zwei Würfeln und zählt beide Zahlen zusammen. Bei 2, 3, 4, 10, 11 oder 12 bekommt der **Spieler** den Punkt. Bei 5, 6, 7, 8 oder 9 bekommt die **Bank** den Punkt.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Vermute vor dem Spiel: Wer bekommt öfter den Punkt? Warum?",
+     "loesung": "Vermutungen sind offen.",
+     "niveau": 0,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Augensumme",
+       "Wer bekommt den Punkt?",
+       "Strichliste",
+       "Anzahl"
+      ],
+      [
+       "2",
+       "Spieler",
+       "",
+       ""
+      ],
+      [
+       "3",
+       "Spieler",
+       "",
+       ""
+      ],
+      [
+       "4",
+       "Spieler",
+       "",
+       ""
+      ],
+      [
+       "5",
+       "Bank",
+       "",
+       ""
+      ],
+      [
+       "6",
+       "Bank",
+       "",
+       ""
+      ],
+      [
+       "7",
+       "Bank",
+       "",
+       ""
+      ],
+      [
+       "8",
+       "Bank",
+       "",
+       ""
+      ],
+      [
+       "9",
+       "Bank",
+       "",
+       ""
+      ],
+      [
+       "10",
+       "Spieler",
+       "",
+       ""
+      ],
+      [
+       "11",
+       "Spieler",
+       "",
+       ""
+      ],
+      [
+       "12",
+       "Spieler",
+       "",
+       ""
+      ]
+     ],
+     "zl": 12,
+     "sp": 4,
+     "kopf": true,
+     "zh": 9,
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "zellen": [
+      [
+       "Punkte für den Spieler",
+       "Punkte für die Bank"
+      ],
+      [
+       "",
+       ""
+      ]
+     ],
+     "zl": 2,
+     "sp": 2,
+     "kopf": true,
+     "zh": 11,
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Vergleiche mit deiner Vermutung. Was stellst du fest?",
+     "loesung": "Meistens bekommt die Bank öfter den Punkt, obwohl der Spieler mehr Gewinnzahlen hat.",
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Alle Würfe",
+   "s": {
+    "titel": "Alle Würfe mit zwei Würfeln",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "anw": "Der rote Würfel und der blaue Würfel: Trage in jedes Feld die Augensumme ein. Male die Felder der Bank grün und die Felder des Spielers gelb an.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "rot / blau",
+       "1",
+       "2",
+       "3",
+       "4",
+       "5",
+       "6"
+      ],
+      [
+       "1",
+       "2",
+       "[3]",
+       "[4]",
+       "[5]",
+       "[6]",
+       "[7]"
+      ],
+      [
+       "2",
+       "[3]",
+       "[4]",
+       "[5]",
+       "[6]",
+       "[7]",
+       "[8]"
+      ],
+      [
+       "3",
+       "[4]",
+       "[5]",
+       "[6]",
+       "[7]",
+       "[8]",
+       "[9]"
+      ],
+      [
+       "4",
+       "[5]",
+       "[6]",
+       "[7]",
+       "[8]",
+       "[9]",
+       "[10]"
+      ],
+      [
+       "5",
+       "[6]",
+       "[7]",
+       "[8]",
+       "[9]",
+       "[10]",
+       "[11]"
+      ],
+      [
+       "6",
+       "[7]",
+       "[8]",
+       "[9]",
+       "[10]",
+       "[11]",
+       "[12]"
+      ]
+     ],
+     "zl": 7,
+     "sp": 7,
+     "kopf": true,
+     "zh": 11,
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "anw": "Zähle: Wie viele Felder gehören der Bank, wie viele dem Spieler?",
+     "loesung": "Bank: 24 Felder. Spieler: 12 Felder.",
+     "niveau": 1,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Der Spieler hat sechs Gewinnzahlen, die Bank nur fünf. Warum gewinnt die Bank trotzdem öfter?",
+     "loesung": "Nicht die Anzahl der Gewinnzahlen zählt, sondern die Anzahl der Würfelmöglichkeiten. Die Zahlen der Bank liegen in der Mitte und entstehen auf viele Arten, zum Beispiel die 7 auf sechs Arten, die 2 nur auf eine.",
+     "niveau": 2,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Erfinde eine faire Regel. Beweise mit der Tabelle, dass beide gleich viele Felder haben.",
+     "loesung": "Zum Beispiel: Der Spieler bekommt den Punkt bei geraden Summen, die Bank bei ungeraden. Beide haben 18 Felder.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

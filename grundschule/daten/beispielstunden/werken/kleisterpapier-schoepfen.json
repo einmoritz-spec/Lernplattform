@@ -1,0 +1,579 @@
+{
+ "thema": "werken/kleisterpapier-schoepfen",
+ "titel": "Spurenforscher im Kleister: Wer hat die Wellen gemacht?",
+ "kurz": "Die Kinder vermuten und erproben, welche Spur Kamm, Finger, Korken und Schwamm hinterlassen, und gestalten ihr eigenes Kleisterpapier.",
+ "klasse": "1",
+ "dauer": 90,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Beim Herstellen von Kleisterpapier die Arbeitsschritte sachgerecht ausführen und die Mittel zum Mustern nutzen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-we-2",
+    "t": "beim Herstellen von Kleisterpapier"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, welches Werkzeug welche Spur macht, und mustere mein eigenes Papier.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "auf einer Probefläche mit Kleisterfarbe",
+     "mass": "neugierig und genau",
+     "inhalt": "die Spuren von vier Werkzeugen",
+     "op": "vergleichen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "daw": "erkunden",
+    "diff": {
+     "an": true,
+     "basis": "mit Kamm und Fingern und den Wörtern „Linien“ und „Flecken“",
+     "erw": "mit einem selbst gewählten fünften Werkzeug und einer Vorhersage seiner Spur"
+    },
+    "quelle": {
+     "id": "th10-we-2",
+     "t": "die Mittel zum Mustern sachgerecht gebrauchen und deren Effekte ideenreich nutzen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Hilfe der Sätze auf „Mein Plan“",
+     "mass": "in der richtigen Reihenfolge",
+     "inhalt": "die Arbeitsschritte für das Kleisterpapier",
+     "op": "ordnen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "I",
+    "daw": "planen",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Zeigen an echten Gegenständen",
+     "erw": "mit einer Begründung, warum das Muster vor dem Trocknen kommt"
+    },
+    "quelle": {
+     "id": "th10-we-2",
+     "t": "die erforderlichen Arbeitsschritte in sachlogischer Reihenfolge ausführen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit einem selbst gewählten Werkzeug",
+     "mass": "gut sichtbar",
+     "inhalt": "ein Muster auf einem eigenen Bogen Bezugspapier",
+     "op": "gestalten"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "II",
+    "daw": "ausfuehren",
+    "diff": {
+     "an": true,
+     "basis": "mit Fingern und einer Farbe über die ganze Fläche",
+     "erw": "mit zwei Werkzeugen in einer sich wiederholenden Reihe"
+    },
+    "quelle": {
+     "id": "th26-we-2",
+     "t": "im gestalterischen Prozess kreativ eigene Ideen umsetzen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an den Bogen der Klasse",
+     "mass": "mit einem Grund",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "welches Werkzeug eine Spur gemacht hat"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "III",
+    "daw": "praesentieren",
+    "diff": {
+     "an": true,
+     "basis": "mit Zeigen auf das Werkzeug und dem Satz „Das war der Kamm“",
+     "erw": "mit dem Satz „Ich sehe …, darum war es …“ bei einem Muster aus zwei Werkzeugen"
+    },
+    "quelle": {
+     "id": "th26-we-2",
+     "t": "ihre Werkergebnisse präsentieren und diese vergleichend betrachten"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Kreisgespräch"
+    ],
+    "tz": [],
+    "lehrer": "Legt eine mit Kleisterpapier bezogene Mappe und drei Bogen mit verschiedenen Mustern in die Mitte.\nWartet und fragt dann: „Was siehst du? Womit könnte das gemalt sein?“\nFährt mit dem Finger eine Spur nach: „War das ein Pinsel?“\nNennt das Ziel: „Heute macht jedes Kind solches Papier und wird Spurenforscher.“",
+    "kinder": "Betrachten und befühlen die Mappe und die Bogen.\nBeschreiben: „Da sind Wellen“, „Das sind Punkte“.\nVermuten: „Mit dem Kamm“, „Mit dem Finger“, „Gedruckt“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "eine bezogene Mappe, drei Bogen Kleisterpapier mit Kamm-, Schwamm- und Fingerspuren"
+     }
+    ],
+    "kommentar": "Echte Stücke zeigen, wozu das Papier gebraucht wird. Die Vermutungen werden noch nicht bewertet, denn die Kinder prüfen sie gleich selbst."
+   },
+   {
+    "phase": "Vermutungsphase",
+    "min": 8,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Brainstorming",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zeigt Kamm, Finger, Korken und Schwamm einzeln und benennt sie.\nLiest die Spalten der Spurenkarte vor und fragt: „Welche Spur macht der Kamm? Zeichne, was du denkst.“",
+    "kinder": "Zeichnen für jedes Werkzeug eine vermutete Spur in die linke Spalte.\nZeigen ihre Zeichnung dem Nachbarkind und sagen: „Ich denke, der Kamm macht Linien.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Kamm, Korken, Schwamm zum Zeigen"
+     }
+    ],
+    "kommentar": "Wer vorher zeichnet, schaut beim Ausprobieren genauer hin und kann vergleichen. Zeichnen statt Schreiben entlastet Schulanfängerinnen und Schulanfänger.",
+    "auftrag": [
+     "6 Minuten",
+     "Zeichne, welche Spur jedes Werkzeug macht.",
+     "Erst allein, dann mit dem Nachbarkind",
+     "Werkzeuge liegen zum Ansehen in der Mitte",
+     "Fertig, wenn in jeder Zeile eine Vermutung ist.",
+     "Zeige deine Zeichnung dem Nachbarkind.",
+     "Spurenkarte, Spalte „So denke ich“"
+    ]
+   },
+   {
+    "phase": "Erkundung",
+    "min": 20,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch",
+     "Beobachten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Verteilt je Kind eine Probefläche aus festem Papier mit dick angerührter Kleisterfarbe und je Tisch die Werkzeuge.\nMacht vor: ein Zug mit dem Kamm, dann alles mit der flachen Hand glatt streichen und neu beginnen.\nGeht herum und fragt: „Was passiert mit der Farbe unter dem Zinken?“\nErinnert: „Erst ausprobieren, dann mit sauberen Händen zeichnen.“",
+    "kinder": "Ziehen mit jedem Werkzeug eine Spur und streichen die Fläche wieder glatt.\nBeschreiben: „Der Kamm schiebt die Farbe weg, da wird es hell.“\nZeichnen nach dem Händewaschen die echte Spur in die rechte Spalte.\nVergleichen Vermutung und Beobachtung.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Kind: Probefläche mit Kleisterfarbe; je Tisch: Kämme, Korken, Schwämme, Zeitung, Lappen, Wasserschüssel"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Der Kleister bleibt eine Weile feucht und kann immer wieder glatt gestrichen werden. So gibt es keine misslungenen Versuche, und die Kinder sehen den Zusammenhang zwischen Werkzeug und Spur.",
+    "auftrag": [
+     "18 Minuten",
+     "Probiere jedes Werkzeug aus und zeichne seine Spur.",
+     "In der Tischgruppe, jedes Kind an seiner Fläche",
+     "Vorgemachter Zug, Lappen, Werkzeuge in der Mitte",
+     "Fertig, wenn alle vier Spuren gezeichnet sind.",
+     "Vergleiche beide Spalten.",
+     "Probefläche und Spurenkarte"
+    ]
+   },
+   {
+    "phase": "Planungsphase",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Präsentation"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Legt Zeitung, Kleisterfarbe, Kamm, Waschschüssel und Trockenplatz als Gegenstände durcheinander hin.\nFragt: „Was kommt zuerst? Was danach?“\nLiest die Sätze auf „Mein Plan“ langsam vor.",
+    "kinder": "Legen die Gegenstände in eine Reihe und sagen zu jedem einen Satz.\nNummerieren die Sätze auf dem Blatt.\nWählen ein Werkzeug und zeichnen ihr Muster als kleinen Plan.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "Zeitung, Kleisterfarbe, Kamm, Schüssel, Trockenplatz als Gegenstände"
+     }
+    ],
+    "kommentar": "Die Reihenfolge wird erst an Dingen gelegt und dann gelesen. Der kleine Plan verhindert, dass auf dem großen Bogen alle Werkzeuge durcheinander benutzt werden.",
+    "auftrag": [
+     "8 Minuten",
+     "Nummeriere die Schritte und zeichne dein Muster.",
+     "Gemeinsam im Halbkreis, dann allein",
+     "Gegenstände in der Reihe, Lehrkraft liest vor",
+     "Fertig, wenn alle Sätze eine Zahl haben und dein Plan gezeichnet ist.",
+     "Vergleiche mit den Gegenständen.",
+     "Mein Plan"
+    ]
+   },
+   {
+    "phase": "Arbeitsphase",
+    "min": 24,
+    "soz": [
+     "ea"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Gibt jedem Kind einen Bogen mit Namen auf der Rückseite.\nHilft beim gleichmäßigen Auftragen der Kleisterfarbe bis zum Rand.\nFragt beim Mustern: „Was steht in deinem Plan?“\nOrganisiert das flache Auslegen zum Trocknen und das Aufräumen.",
+    "kinder": "Legen Zeitung aus, ziehen den Malkittel an und tragen die Kleisterfarbe auf.\nZiehen ihr Muster nach dem Plan, streichen bei Bedarf glatt und beginnen neu.\nLegen den Bogen mit Hilfe flach zum Trocknen.\nWaschen Werkzeuge und Hände und wischen den Tisch.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "je Kind: Zeichenpapier (etwa 120 g/m²), Pinsel, Malkittel; dick angerührte Kleisterfarbe, Werkzeuge, Trockenplatz"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die Kinder dürfen ihre Idee selbst verwirklichen. Das Aufräumen gehört zur Werkaufgabe und bekommt feste Zeit, damit es nicht in die Reflexion rutscht.",
+    "auftrag": [
+     "22 Minuten",
+     "Gestalte dein Kleisterpapier und räume auf.",
+     "Allein, beim Wegtragen zu zweit",
+     "Mein Plan, Werkzeuge in der Mitte",
+     "Fertig, wenn der Bogen flach liegt und dein Platz sauber ist.",
+     "Schau: Ist das Muster deutlich und bis zum Rand?",
+     "Eigener Bogen Bezugspapier"
+    ]
+   },
+   {
+    "phase": "Präsentationsphase",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Galeriegang",
+     "Lernspiel"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Spielt das Muster-Raten: „Zeige auf eine Spur. Wer weiß, welches Werkzeug das war?“\nLässt die Vermutung am Probeblatt nachprüfen.\nFragt nach dem Grund: „Woran siehst du das?“",
+    "kinder": "Gehen leise um die Trockenfläche, ohne die Bogen zu berühren.\nRaten: „Das war der Kamm, weil die Linien nebeneinander laufen.“\nPrüfen auf einer Probefläche nach und würdigen die Ideen der anderen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "die nassen Bogen auf der Trockenfläche, eine Probefläche mit Werkzeugen"
+     }
+    ],
+    "kommentar": "Das Muster-Raten dreht die Erkundung um: Von der Spur wird auf das Werkzeug geschlossen. Dabei werden alle Bogen beachtet."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Smileys"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Zeigt noch einmal die Mappe vom Anfang: „Womit ist sie gemacht?“\nFragt: „Was willst du beim nächsten Mal anders machen?“\nGibt den Ausblick: „Wenn alles trocken ist, können wir damit etwas beziehen.“",
+    "kinder": "Nennen Werkzeug und Spur: „Die Wolken sind vom Schwamm.“\nKreuzen auf dem Plan einen Smiley an.\nSagen, was gut geklappt hat.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "die Mappe vom Einstieg"
+     }
+    ],
+    "kommentar": "Die Kinder erleben, dass sie nun selbst erklären können, was am Anfang ein Rätsel war. Der Ausblick gibt dem Bogen einen Zweck."
+   }
+  ],
+  "material": "Für jedes Kind: Bogen festes Zeichenpapier (etwa 120 g/m²), Probefläche, Pinsel oder Schwamm, Malkittel, Spurenkarte und Mein Plan\nFür jede Tischgruppe: dick angerührter, gequollener Tapetenkleister (Methylcellulose, ohne Kunstharzzusätze) mit Gouache oder Abtönfarbe, Kämme, Korken, Schwämme, Zeitung, Lappen, Wasserschüssel\nFür Schnelle: Bürste oder Wellpappe als fünftes Werkzeug, angefeuchtete Blätter für einen Abzug\nFür die Lehrkraft: bezogene Mappe, drei fertige Musterbogen, Trockenfläche am Boden oder auf Tischen, Gegenstände zum Legen der Schrittfolge\nVorher: Kleister rechtzeitig anrühren und quellen lassen, die Dicke an einem Probestreifen testen.",
+  "notizen": "Didaktischer Schwerpunkt\n– Jedes Werkzeug hinterlässt eine eigene Spur. Wer das weiß, kann sein Muster planen.\n– Das Schöpfen von Papier gehört in eine eigene Stunde.\n\nDifferenzierung\n– Basis: eine Farbe, vorbereiteter Kleister, großflächige Muster mit den Fingern.\n– Erweitert: eine Reihe, die sich wiederholt, ein Abzug auf einem angefeuchteten Blatt oder ein selbst gebautes Musterwerkzeug.\n– Lesen: Die Sätze auf „Mein Plan“ werden vorgelesen und mit Gegenständen gestützt.\n\nSicherheit\n– Nur Kleister ohne Kunstharzzusätze. Kleister und Farbe nicht in den Mund oder in die Augen bringen.\n– Kleisterreste auf dem Boden sofort aufwischen, sonst wird es rutschig.\n\nWenn die Zeit knapp wird\n– Nur drei Werkzeuge erproben und die Aufgabe für Schnelle weglassen.",
+  "sachanalyse": "Kleisterpapier\n– Kleisterpapier ist ein altes Verfahren, um farbiges Papier für Bücher, Mappen und Schachteln herzustellen [[lpwe10 11]]\n– Es dient als farbiges Bezugspapier, das Kinder mit verschiedenen Mitteln mustern [[lpwe10 11]]\nMaterial und Werkzeuge\n– Gebraucht werden dick angerührter, gequollener Tapetenkleister ohne Kunstharzzusätze, in den Farbe gemischt wird, und festes Papier [[lpwe10 11]]\n– Zum Mustern eignen sich zum Beispiel Kämme, Finger, Korken, Schwamm, Bürste und Wellpappe [[lpwe10 11]]\nArbeitsweise und Verwendung\n– Zuerst wird die Kleisterfarbe aufgetragen, dann werden Muster hineingezogen, etwa Linien mit dem Kamm oder Wolken mit dem Schwamm [[krauter20]]\n– Für einen Abzug drückt man ein angefeuchtetes Blatt leicht auf die gefärbte Fläche und zieht es wieder ab [[krauter20]]\n– Das fertige Papier trocknet flach ausgelegt [[frkleist]]\n– Es eignet sich danach zum Beispiel für Collagen, Karten, Umschläge oder Bucheinbände [[frkleist]]",
+  "lernvoraussetzungen": "Die Kinder haben mit Pinsel und Farbe gemalt und kennen Kleber aus dem Alltag. Kleisterfarbe und das Mustern mit Werkzeugen sind neu. Lesen ist noch wenig geübt, darum werden Sätze vorgelesen und mit Gegenständen gestützt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "einfache Werkzeuge benennen und in der Hand führen",
+     "kb": "sach",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "etwas Gesehenes zeichnen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "kurze Sätze mit Hilfe lesen und nach Reihenfolge ordnen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "den Platz nach Anleitung aufräumen und Werke anderer nicht berühren",
+     "kb": "selbst",
+     "tz": [
+      3,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Muster entstehen nur durch Malen mit dem Pinsel."
+    },
+    {
+     "t": "Wenn der Kleister zu dünn ist, verlaufen die Muster, wenn er zu dick ist, trocknet er in Klumpen."
+    },
+    {
+     "t": "Einen misslungenen Strich kann man nicht mehr ändern."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Fingermuster mit einer Farbe als sicherer Einstieg",
+     "art": "diff"
+    },
+    {
+     "t": "Wiederholendes Muster und eigenes Werkzeug für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter Kamm, Korken, Schwamm, Linien, Punkte mit Bild oder Gegenstand zeigen",
+     "art": "sprache"
+    },
+    {
+     "t": "Malkittel, Zeitung, Trockenfläche und Waschschüssel vor der Stunde bereitstellen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können auf einer Probefläche mit Kleisterfarbe neugierig und genau die Spuren von vier Werkzeugen vergleichen.",
+   "Die Schülerinnen und Schüler können mit Hilfe der Sätze auf „Mein Plan“ in der richtigen Reihenfolge die Arbeitsschritte für das Kleisterpapier ordnen.",
+   "Die Schülerinnen und Schüler können mit einem selbst gewählten Werkzeug gut sichtbar ein Muster auf einem eigenen Bogen Bezugspapier gestalten.",
+   "Die Schülerinnen und Schüler können an den Bogen der Klasse mit einem Grund erklären, welches Werkzeug eine Spur gemacht hat."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Spurenkarte",
+   "s": {
+    "titel": "Welche Spur?",
+    "groesse": 16
+   },
+   "bs": [
+    {
+     "anw": "Zeichne: Welche Spur macht das Werkzeug?",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Werkzeug",
+       "So denke ich",
+       "So war es"
+      ],
+      [
+       "Kamm",
+       "",
+       ""
+      ],
+      [
+       "Finger",
+       "",
+       ""
+      ],
+      [
+       "Korken",
+       "",
+       ""
+      ],
+      [
+       "Schwamm",
+       "",
+       ""
+      ]
+     ],
+     "zl": 5,
+     "sp": 3,
+     "kopf": true,
+     "zh": 36,
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Mein Plan",
+   "s": {
+    "titel": "Mein Plan",
+    "groesse": 16,
+    "lin": "2"
+   },
+   "bs": [
+    {
+     "anw": "Was kommt zuerst? Nummeriere.",
+     "geschichte": "eigen",
+     "text": "Ich lege Zeitung aus.\nIch streiche Kleisterfarbe auf.\nIch ziehe ein Muster.\nIch lege das Papier flach hin.\nIch wasche meine Hände.",
+     "typ": "ordnen",
+     "reihe": [
+      3,
+      0,
+      4,
+      1,
+      2
+     ]
+    },
+    {
+     "anw": "Zeichne dein Muster.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       ""
+      ]
+     ],
+     "zl": 1,
+     "sp": 1,
+     "kopf": false,
+     "zh": 60,
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Für Schnelle: Ein Muster, das sich wiederholt. Zeichne weiter.",
+     "loesung": "",
+     "niveau": 3,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Kamm",
+       "Korken",
+       "Kamm",
+       "Korken",
+       "[Kamm]",
+       "[Korken]"
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 2,
+     "sp": 6,
+     "kopf": true,
+     "zh": 13,
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "text": "So gut ist mein Papier gelungen:",
+     "art": "smileys",
+     "typ": "selbst"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+/* Beispielstunden (daten/beispielstunden/<fach>/<id>.json): Arbeitsmappen erzeugen, prüfen, Arbeitsblätter als Bild ausgeben, Verzeichnis bauen.
+   Server: im Ordner des Repos  python3 -m http.server 8765      (anderer Ort: Umgebungsvariable BASIS)
+   node tools/beispielstunden/werkzeug.js mappen <Ordner> [thema …]     je Thema eine .md mit Sachinfo samt Quellenmarken, Lehrplan, Vorschlägen; dazu bausteine.md
+   node tools/beispielstunden/werkzeug.js pruefen <thema …|alle> [--bilder <Ordner>]
+   node tools/beispielstunden/werkzeug.js fest <thema …|alle>            zufällig Erzeugtes (Mischungen, Aufgaben) festschreiben, damit jedes Laden dasselbe Blatt ergibt; als letzten Schritt
+   node tools/beispielstunden/werkzeug.js index                          daten/beispielstunden.json neu schreiben */
+const { chromium } = require("playwright"), fs = require("fs"), path = require("path");
+const WURZEL = path.resolve(__dirname, "../.."), DATEN = path.join(WURZEL, "daten/beispielstunden");
+const BASIS = process.env.BASIS || "http://localhost:8765/grundschule/index.html";
+const lies = f => JSON.parse(fs.readFileSync(f, "utf8"));
+const themen = () => fs.existsSync(DATEN) ? fs.readdirSync(DATEN).sort().flatMap(f => fs.readdirSync(path.join(DATEN, f)).filter(x => x.endsWith(".json")).sort().map(x => `${f}/${x.slice(0, -5)}`)) : [];
+
+async function seite() {
+  const br = await chromium.launch(), c = await br.newContext({ viewport: { width: 1300, height: 950 }, serviceWorkers: "block", locale: "de-DE", timezoneId: "Europe/Berlin" }), g = await c.newPage(), fehler = [];
+  g.on("pageerror", e => fehler.push(e.message));
+  await g.goto(BASIS + "#/gestalten/planung/beispiele"); await g.waitForFunction(() => window.Beispielstunden && window.PL?.C?.Z);
+  await g.evaluate(async () => { await Portal.blattKern(); await ZielWerkstatt.laden(); await LernVoraussetzungen.laden(); PL.C.Z.lit ||= await (await fetch("daten/literatur.json")).json(); });
+  await g.addScriptTag({ path: path.join(__dirname, "im_browser.js") });
+  return { br, g, fehler };
+}
+
+async function mappen(ordner, wahl) {
+  const { br, g } = await seite();
+  fs.mkdirSync(ordner, { recursive: true }); fs.writeFileSync(path.join(ordner, "bausteine.md"), await g.evaluate(() => BSP.bausteine()));
+  const alle = wahl.length ? wahl : await g.evaluate(() => PL.C.Z.index.map(t => t.fach + "/" + t.id));
+  for (const t of alle) { const f = path.join(ordner, t + ".md"); fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, await g.evaluate(x => BSP.mappe(x), t)); }
+  await br.close(); console.log(`${alle.length} Mappen in ${ordner}`);
+}
+
+async function pruefen(liste, bilder, fest) {
+  /* viele Stunden auf drei Seiten verteilt */
+  const teile = liste.length > 12 ? [0, 1, 2].map(i => liste.filter((_, j) => j % 3 === i)) : [liste];
+  const schlecht = (await Promise.all(teile.map(l => teil(l, bilder, fest, liste.length < 10)))).reduce((a, b) => a + b, 0);
+  console.log(`${liste.length} geprüft, ${schlecht} mit Fehlern`); process.exitCode = schlecht ? 1 : 0;
+}
+async function teil(liste, bilder, fest, alles) {
+  const { br, g, fehler } = await seite(); let schlecht = 0;
+  for (const t of liste) {
+    let b; fehler.length = 0;
+    try { b = lies(path.join(DATEN, t + ".json")); } catch (e) { console.log(`✗ ${t}\n   FEHLER ${e.message}`); schlecht++; continue; }
+    /* Teilziele entstehen immer aus ihren vier Teilen (zieleMeta.teile) */
+    const z = await g.evaluate(m => (m || []).map(x => x.teile ? ZielWerkstatt.satz({ form: "k", ...x.teile }) : ""), b.plan?.zieleMeta);
+    if (z.length && z.every(Boolean) && JSON.stringify(z) !== JSON.stringify(b.plan.ziele)) { b.plan.ziele = z; fs.writeFileSync(path.join(DATEN, t + ".json"), JSON.stringify(b, null, 1) + "\n"); }
+    const r = await g.evaluate(([t, b]) => BSP.pruefe(t, b), [t, b]).catch(e => ({ f: ["Absturz: " + e.message], w: [], svg: [] }));
+    r.f.push(...fehler.map(x => "Seite: " + x)); if (r.f.length) schlecht++;
+    if (r.f.length || r.w.length || alles) console.log(`${r.f.length ? "✗" : "✓"} ${t}${r.f.map(x => "\n   FEHLER " + x).join("")}${r.w.map(x => "\n   Hinweis " + x).join("")}`);
+    if (fest && !r.f.length) { for (const x of b.blaetter) if (r.fest[x.id]) x.bs = r.fest[x.id]; fs.writeFileSync(path.join(DATEN, t + ".json"), JSON.stringify(b, null, 1) + "\n"); }
+    if (bilder) for (const x of r.svg) {
+      const f = path.join(bilder, `${t.replace("/", "-")}-${x.name}.png`); fs.mkdirSync(bilder, { recursive: true });
+      await g.evaluate(async s => { const d = document.createElement("div"); d.id = "bspBild"; d.style.cssText = "position:fixed;left:0;top:0;width:660px;background:#fff;z-index:99999"; d.innerHTML = s; document.body.append(d); d.firstElementChild.style.cssText = "width:660px;height:auto;display:block;fill:revert;stroke:revert;stroke-width:revert;stroke-linecap:revert;stroke-linejoin:revert"; await Promise.all([...d.querySelectorAll("image, img")].map(b => { const u = b.getAttribute("href") || b.getAttribute("xlink:href") || b.src; if (!u) return; const q = new Image(); q.src = u; return q.decode().catch(() => { }); })); await new Promise(f => requestAnimationFrame(() => requestAnimationFrame(f))); }, x.svg);
+      await (await g.$("#bspBild")).screenshot({ path: f }); await g.evaluate(() => document.getElementById("bspBild").remove()); console.log("   Bild " + f);
+    }
+  }
+  await br.close(); return schlecht;
+}
+
+function index() {
+  const l = themen().map(t => { const b = lies(path.join(DATEN, t + ".json")); return { thema: t, titel: b.titel, kurz: b.kurz, klasse: String(b.klasse), dauer: b.dauer, phasen: b.plan.phasen.map(x => [x.phase, x.min]), blaetter: (b.blaetter || []).length }; });
+  fs.writeFileSync(path.join(WURZEL, "daten/beispielstunden.json"), "[\n" + l.map(x => JSON.stringify(x)).join(",\n") + "\n]\n"); console.log(`${l.length} Beispielstunden im Verzeichnis`);
+}
+
+(async () => {
+  const [was, ...a] = process.argv.slice(2), i = a.indexOf("--bilder"), bilder = i >= 0 ? a.splice(i, 2)[1] : "";
+  if (was === "mappen") await mappen(a[0], a.slice(1));
+  else if (was === "pruefen") await pruefen(a[0] === "alle" ? themen() : a, bilder);
+  else if (was === "fest") await pruefen(a[0] === "alle" ? themen() : a, "", true);
+  else if (was === "index") index();
+  else console.log("mappen | pruefen | fest | index");
+})().catch(e => { console.error(e); process.exit(1); });

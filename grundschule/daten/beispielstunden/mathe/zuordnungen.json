@@ -1,0 +1,589 @@
+{
+ "thema": "mathe/zuordnungen",
+ "titel": "Am Waffelstand: Doppelt so viele, doppelt so teuer?",
+ "kurz": "Die Kinder legen Waffelpakete mit Spielgeld nach, füllen Preistabellen durch Verdoppeln und Addieren und prüfen, ob ein Angebot dazu passt.",
+ "klasse": "3",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Funktionale Beziehungen in Tabellen beschreiben und darstellen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Muster, Strukturen und funktionaler Zusammenhang",
+   "quelle": {
+    "id": "th26-m-8",
+    "t": "funktionale Beziehungen in Tabellen erkennen, beschreiben und darstellen"
+   }
+  },
+  "amk": [
+   "Mathematisch darstellen",
+   "Mathematisch argumentieren"
+  ],
+  "kinderziel": "Heute finden wir heraus, wie wir in einer Preistabelle schlau weiterrechnen.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Waffelkarten und Rechengeld",
+     "mass": "richtig",
+     "inhalt": "zu einer Anzahl Waffeln den passenden Preis",
+     "op": "bestimmen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "indem er jedes Paket von 3 Waffeln mit 4 € nachlegt und abzählt",
+     "erw": "mit Anzahlen bis 30 ohne Legen"
+    },
+    "quelle": {
+     "id": "th26-m-8",
+     "t": "funktionale Beziehungen in Sachsituationen erkennen, beschreiben und darstellen (z. B. Menge – Preis)"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "durch Verdoppeln und Addieren",
+     "mass": "geschickt",
+     "inhalt": "fehlende Werte einer Preistabelle",
+     "op": "ergänzen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem vorgegebenen Schritt „· 2“ unter der Spalte und der Regel „doppelt so viele, doppelt so viel Geld“",
+     "erw": "mit der Suche nach zwei verschiedenen Rechenwegen zum selben Wert"
+    },
+    "quelle": {
+     "id": "th26-m-8",
+     "t": "funktionale Beziehungen in Tabellen erkennen, beschreiben und darstellen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit den Wörtern „je mehr, desto mehr“ und „doppelt“",
+     "mass": "verständlich",
+     "inhalt": "den Zusammenhang zwischen Anzahl und Preis",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Wenn ich doppelt so viele Waffeln kaufe, …“",
+     "erw": "mit einem Satz dazu, was beim Halbieren und beim Dreifachen passiert"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Beispiel eines Sonderangebots",
+     "mass": "nachvollziehbar",
+     "inhalt": "",
+     "op": "prüfen",
+     "nach": "ob auch beim Angebot gilt: doppelt so viele, doppelt so teuer"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Vergleich von 5 Bechern einzeln und 5 Bechern im Angebot",
+     "erw": "mit einem selbst erfundenen Angebot, bei dem die große Menge nicht günstiger ist"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Rollenspiel"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Stellt ein Schild „3 Waffeln für 4 €“ und ein Körbchen Waffelkarten auf den Tisch und wartet.\nSpielt die Verkäuferin: „Ich möchte 6 Waffeln.“ Fragt: „Was muss Herr Kurt bezahlen? Wie legst du das?“\nFragt dann: „Und wenn er 12 Waffeln möchte?“ Sammelt Vorschläge ohne zu bewerten.\nSchreibt die Forscherfrage an: Wie rechnen wir schlau weiter?",
+    "kinder": "Beschreiben das Schild.\nLegen zwei Pakete mit je 3 Waffelkarten und je 4 € Rechengeld nach und zählen: 6 Waffeln, 8 €.\nSchlagen für 12 Waffeln vor, zum Beispiel vier Pakete zu legen oder die 6 Waffeln zu verdoppeln.\nLesen die Forscherfrage.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Schild „3 Waffeln 4 €“, Rechengeld"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b3"
+     }
+    ],
+    "kommentar": "Die Karten machen sichtbar, dass Anzahl und Preis zusammengehören. Der Preis für eine Waffel lässt sich nicht glatt ausrechnen, deshalb müssen die Kinder die Pakete verdoppeln und zusammenlegen."
+   },
+   {
+    "phase": "Bearbeitungsphase",
+    "min": 17,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Erkunden",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1,
+     2,
+     3
+    ],
+    "lehrer": "Erklärt den Auftrag am Blatt und zeigt an der Tafel einen Pfeil von 3 nach 6 mit „·2“.\nGeht herum und fragt: „Wie kommst du von 6 Waffeln zu 12?“ „Kannst du 9 aus 3 und 6 bauen?“\nLässt Paare, die unsicher sind, die Pakete wieder mit Karten und Rechengeld legen.\nGibt schnellen Paaren das Blatt „Weiterrechnen“.",
+    "kinder": "Legen und rechnen die Werte der Tabelle und schreiben den Rechenschritt in die unterste Zeile.\nFinden Wege wie 3 + 6 = 9 und 4 € + 8 € = 12 € oder 6 · 2 = 12 und 8 € · 2 = 16 €.\nSchreiben einen Satz mit „je mehr“ oder „doppelt“.\nSchnelle Paare bearbeiten die Sternaufgaben.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b3"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar: Rechengeld bis 40 €"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Kinder gelangen auf verschiedenen Wegen zur Lösung, etwa durch Vergleichen mit bekannten Werten [[pkdfrihinw 2]]. Die Zeile „So rechne ich“ hält den Weg fest, damit er später erklärt werden kann.",
+    "auftrag": [
+     "15 Minuten",
+     "Füllt die Preistabelle und schreibt darunter, wie ihr gerechnet habt.",
+     "Mit dem Nachbarkind, abwechselnd legen und schreiben",
+     "Waffelkarten, Rechengeld, Pfeil an der Tafel als Muster",
+     "Fertig, wenn alle Lücken gefüllt sind und euer Satz steht.",
+     "Vergleicht einen Wert: Habt ihr denselben Preis auf anderem Weg gefunden?",
+     "Blätter „Waffelstand“ und „Weiterrechnen“"
+    ]
+   },
+   {
+    "phase": "Präsentationsphase",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Bittet zwei Paare mit verschiedenen Wegen zum Preis für 15 Waffeln an die Tafel.\nFragt: „Was haben die beiden Wege gemeinsam? Was passiert mit dem Preis, wenn die Anzahl doppelt so groß wird?“",
+    "kinder": "Erklären zum Beispiel „12 Waffeln und 3 Waffeln sind 15, 16 € und 4 € sind 20 €“ und „5 Pakete zu je 4 € sind 20 €“.\nBeschreiben: „Je mehr Waffeln, desto mehr Euro. Doppelt so viele Waffeln, doppelt so viele Euro.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "große Tabelle an der Tafel"
+     }
+    ],
+    "kommentar": "Verschiedene Wege zum gleichen Ergebnis zeigen, dass die Beziehung zwischen Anzahl und Preis trägt. Die Sprache „je mehr, desto mehr“ wird an der Tabelle gebraucht [[flpmlsa]]."
+   },
+   {
+    "phase": "Ergebnissicherung",
+    "min": 4,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Hält mit den Kindern fest: „Bei Paketen zum gleichen Preis gehört zur doppelten Anzahl der doppelte Preis. Spalten darf ich verdoppeln und zusammenzählen.“",
+    "kinder": "Ergänzen die beiden Sätze und zeigen die Rechenschritte in der Tabelle dazu.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafelbild mit Tabelle, Pfeilen und zwei Merksätzen"
+     }
+    ],
+    "kommentar": "Der Merksatz nennt die Bedingung „Pakete zum gleichen Preis“. Sie wird in der Reflexion gleich geprüft."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl",
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Zeigt ein neues Schild: „1 Becher Saft 2 €, 5 Becher 8 €“. Fragt: „Gilt hier auch: fünfmal so viele Becher, fünfmal so viel Geld?“\nGibt eine Minute zum Rechnen und lässt erklären.\nDaumenprobe: „Ich kann in einer Preistabelle weiterrechnen.“",
+    "kinder": "Rechnen: 5 einzelne Becher kosten 10 €, im Angebot 8 €.\nErklären: „Das Angebot ist billiger, deshalb darf ich hier nicht einfach vervielfachen.“\nZeigen mit dem Daumen, wie sicher sie sich fühlen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Schild mit dem Saftangebot"
+     }
+    ],
+    "kommentar": "Nicht jeder Preis wächst gleichmäßig mit der Menge, weil es etwa Mengenrabatt gibt [[pkemige1]]. Das Gegenbeispiel verhindert, dass Kinder jede Tabelle ungeprüft verdoppeln."
+   }
+  ],
+  "material": "Je Paar: Blatt „Waffelstand“, Waffelkarten (Blatt 3, ausschneiden), Rechengeld bis 40 €\nFür schnelle Paare: Blatt „Weiterrechnen“\nFür die Tafel: Schild „3 Waffeln 4 €“, große Tabelle, Schild „1 Becher 2 €, 5 Becher 8 €“\nVorher: Waffelkarten schneiden und je Paar 10 Karten und Rechengeld in eine Dose legen\nTimer",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Zur doppelten Anzahl gehört der doppelte Preis, deshalb kann man Spalten verdoppeln und zusammenzählen. Das Angebot am Ende zeigt, wann das nicht gilt.\n– Die Waffelpakete sind so gewählt, dass kein Preis pro Stück gebraucht wird.\n\nDifferenzierung\n– Basis: Pakete legen, Pfeil an der Tafel und vorgegebener erster Schritt, ein Stern, Satzanfang.\n– Erweitert: Limostand und Eintrittskarten mit zwei Sternen, eigenes Angebot mit drei Sternen.\n– Sprache: „je mehr, desto mehr“, „doppelt so viele“ und „halb so viele“ hängen an der Tafel.\n\nWenn die Zeit knapp wird\n– In der Präsentation stellt nur ein Paar seinen Weg vor, die Sicherung wird direkt an der Tabelle gemacht.\n– Das Blatt „Weiterrechnen“ bleibt für die nächste Stunde.",
+  "sachanalyse": "Proportionale Zuordnung\n– Menge und Preis sind ein typisches Beispiel für eine proportionale Zuordnung [[flpmlsa]]\n– Kinder lesen solche Beziehungen aus Tabellen ab und sprechen darüber mit „je mehr …, desto mehr …“ [[flpmlsa]]\n– Aufgaben lassen sich auf verschiedenen Wegen lösen, etwa durch Division, eine Schlusstabelle oder den Vergleich mit einem bekannten Wert [[pkdfriaufg pkdfriaufg:1]]\n– Pfeilbilder helfen als grafische Bearbeitungshilfe [[pkdsomhinw 2]]\nZuordnungen in Sachsituationen\n– Funktionale Zusammenhänge zwischen Größen wie Körpergröße und Preis lassen sich mit Tabellen untersuchen [[pkdfriang pkdfriang:1]]\n– Dabei sind neben den Größen auch inhaltliche Unterschiede der Angebote zu beachten [[pkdfrisach 1]]\nNicht alles ist proportional\n– Ware und Preis verhalten sich nur selten proportional, etwa wegen Mengenrabatt [[pkemige1]]\n– Ohne zu prüfen wird oft angenommen, größere Verpackungen seien verhältnismäßig günstiger [[pkepkmog 1]]\n– Auch ein nach Alter gestaffeltes Angebot zeigt eine andere Struktur und gibt Anlass zur Diskussion [[pkdfrivergl 2]]",
+  "lernvoraussetzungen": "Die Kinder multiplizieren und addieren im Zahlenraum bis 100, verdoppeln sicher und können mit Euro bezahlen. Tabellen haben sie schon gelesen. Dass Anzahl und Preis in einer Tabelle fest zusammenhängen, wird in dieser Stunde bewusst untersucht.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Zahlen bis 40 verdoppeln, halbieren und addieren",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "mit Euro-Scheinen und Münzen Beträge legen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "eine Tabelle mit zwei Zeilen lesen",
+     "kb": "methode",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "zu zweit abwechselnd arbeiten",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Manche Kinder zählen beim Preis einfach 3 dazu, so wie bei den Waffeln."
+    },
+    {
+     "t": "Manche Kinder suchen zuerst den Preis für eine Waffel und kommen nicht weiter."
+    },
+    {
+     "t": "Größere Mengen sind immer günstiger.",
+     "b": [
+      "pkepkmog",
+      "1"
+     ]
+    }
+   ],
+   "kons": [
+    {
+     "t": "Waffelkarten und Rechengeld zum Legen bereitstellen",
+     "art": "diff"
+    },
+    {
+     "t": "Sternaufgaben mit Limostand und eigenem Angebot anbieten",
+     "art": "diff"
+    },
+    {
+     "t": "Wortkarten „doppelt“, „halb“, „je mehr, desto mehr“ aufhängen",
+     "art": "sprache"
+    },
+    {
+     "t": "Kartensätze je Paar in Dosen vorsortieren",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann mit Waffelkarten und Rechengeld richtig zu einer Anzahl Waffeln den passenden Preis bestimmen.",
+   "Der Schüler kann durch Verdoppeln und Addieren geschickt fehlende Werte einer Preistabelle ergänzen.",
+   "Der Schüler kann mit den Wörtern „je mehr, desto mehr“ und „doppelt“ verständlich den Zusammenhang zwischen Anzahl und Preis beschreiben.",
+   "Der Schüler kann am Beispiel eines Sonderangebots nachvollziehbar prüfen, ob auch beim Angebot gilt: doppelt so viele, doppelt so teuer."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Waffelstand: Preistabelle",
+   "s": {
+    "titel": "Am Waffelstand",
+    "groesse": 14,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "titel": "Angebot",
+     "text": "**3 Waffeln kosten 4 €.**",
+     "stil": "info",
+     "align": "mitte",
+     "typ": "kasten"
+    },
+    {
+     "zellen": [
+      [
+       "Waffeln",
+       "3",
+       "6",
+       "12",
+       "24"
+      ],
+      [
+       "Preis in €",
+       "4",
+       "[8]",
+       "[16]",
+       "[32]"
+      ],
+      [
+       "So rechne ich",
+       "",
+       "· 2",
+       "[· 2]",
+       "[· 2]"
+      ]
+     ],
+     "zl": 3,
+     "sp": 5,
+     "kopf": false,
+     "zh": 13,
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "anw": "Fülle die Tabelle. Schreibe unten, wie du rechnest.",
+     "niveau": 1,
+     "kopfSp": true
+    },
+    {
+     "zellen": [
+      [
+       "Waffeln",
+       "3",
+       "6",
+       "9",
+       "15",
+       "30"
+      ],
+      [
+       "Preis in €",
+       "4",
+       "[8]",
+       "[12]",
+       "[20]",
+       "[40]"
+      ],
+      [
+       "So rechne ich",
+       "",
+       "",
+       "[3 + 6]",
+       "[6 + 9]",
+       "[15 + 15]"
+      ]
+     ],
+     "zl": 3,
+     "sp": 6,
+     "kopf": false,
+     "zh": 13,
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "anw": "Jetzt geht es mit Zusammenzählen.",
+     "niveau": 2,
+     "kopfSp": true
+    },
+    {
+     "anw": "Wie kommst du von 6 Waffeln zu 9 Waffeln? Und beim Preis?",
+     "loesung": "Ich rechne 6 + 3 = 9 Waffeln und 8 € + 4 € = 12 €.",
+     "niveau": 2,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Schreibe einen Satz: Je mehr Waffeln, …",
+     "loesung": "Je mehr Waffeln ich kaufe, desto mehr Euro bezahle ich. Doppelt so viele Waffeln kosten doppelt so viel.",
+     "niveau": 1,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Weiterrechnen",
+   "s": {
+    "titel": "Weiterrechnen",
+    "groesse": 14,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "zellen": [
+      [
+       "Becher",
+       "2",
+       "4",
+       "8",
+       "10"
+      ],
+      [
+       "Preis in €",
+       "3",
+       "[6]",
+       "[12]",
+       "[15]"
+      ]
+     ],
+     "zl": 2,
+     "sp": 5,
+     "kopf": false,
+     "zh": 11,
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "anw": "Limostand: 2 Becher kosten 3 €.",
+     "niveau": 1,
+     "kopfSp": true
+    },
+    {
+     "zellen": [
+      [
+       "Karten",
+       "4",
+       "2",
+       "6",
+       "10"
+      ],
+      [
+       "Preis in €",
+       "10",
+       "[5]",
+       "[15]",
+       "[25]"
+      ]
+     ],
+     "zl": 2,
+     "sp": 5,
+     "kopf": false,
+     "zh": 11,
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "anw": "Eintritt: 4 Karten kosten 10 €. Nutze Halbieren.",
+     "niveau": 2,
+     "kopfSp": true
+    },
+    {
+     "anw": "Am Limostand gibt es auch: 8 Becher für 10 €. Passt das zur Tabelle? Begründe.",
+     "loesung": "Nein. Nach der Tabelle kosten 8 Becher 12 €. Das Angebot ist 2 € billiger.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Erfinde ein Angebot, bei dem die große Menge nicht billiger ist. Erkläre.",
+     "loesung": "Zum Beispiel: 1 Becher kostet 2 €, 5 Becher kosten 11 €. Einzeln wären es nur 10 €.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "name": "Waffelkarten zum Legen",
+   "s": {
+    "titel": "Waffelkarten",
+    "groesse": 14,
+    "kopf": {
+     "name": false,
+     "datum": false,
+     "klasse": false,
+     "nr": false
+    },
+    "seitenzahl": false
+   },
+   "bs": [
+    {
+     "woerter": "3 Waffeln, 3 Waffeln, 3 Waffeln, 3 Waffeln, 3 Waffeln, 3 Waffeln, 3 Waffeln, 3 Waffeln, 3 Waffeln, 3 Waffeln, 3 Waffeln, 3 Waffeln",
+     "art": "karte",
+     "proZeile": 2,
+     "artikel": false,
+     "groesse": 2.5,
+     "typ": "wortkarten"
+    }
+   ]
+  }
+ ]
+}
