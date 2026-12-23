@@ -8,7 +8,7 @@
 (() => {
   const { $, $$, ic, esc, uid, einst, speichern, anwesend, klasse, niveau, ohneKlasse, FARBEN, FARB_RAND } = KL;
   const FARB_NAME = ["Blau", "Rot", "Grün", "Gelb", "Lila", "Türkis", "Rosa", "Oliv", "Orange", "Grau"];
-  const TIERE = ["Igel", "Füchse", "Eulen", "Bienen", "Frösche", "Hasen", "Dachse", "Spechte", "Rehe", "Mäuse", "Biber", "Otter"];
+  const TIERE = ["Igel", "Füchse", "Eulen", "Bienen", "Frösche", "Hasen", "Dachse", "Spechte", "Rehe", "Mäuse", "Biber", "Otter", "Störche", "Wölfe", "Schwäne"];
   const MISCH = [["zufall", "Zufällig", "ohne Niveaus"], ["gemischt", "Gemischt", "stärkere und schwächere Kinder in jeder Gruppe"],
     ["aehnlich", "Ähnlich stark", "Kinder mit ähnlichem Niveau zusammen"], ["helfer", "Helfer-Paare", "je ein stärkeres mit einem schwächeren Kind"],
     ["paten", "Paten-Paare", "je ein älteres mit einem jüngeren Kind"]];
@@ -143,7 +143,7 @@
   }
 
   /* ---------- Ansicht ---------- */
-  function gruppenName(i, e) { return e.namen === "farbe" ? FARB_NAME[i % FARB_NAME.length] : e.namen === "tier" ? TIERE[i % TIERE.length] : "Gruppe " + (i + 1); }
+  function gruppenName(i, e) { const l = e.namen === "farbe" ? FARB_NAME : e.namen === "tier" ? TIERE : null; if (!l) return "Gruppe " + (i + 1); const r = Math.floor(i / l.length); return l[i % l.length] + (r ? " " + (r + 1) : ""); } // mehr Gruppen als Namen: „Blau 2“
   function merkenFuerVerlauf(k) {
     // eine Einteilung zählt für „nicht wie letztes Mal“, wenn sie mindestens 1 Minute stand
     if (k.aktuell && Date.now() - k.aktuell.zeit > 60e3 && !k.aktuell.gemerkt) { k.verlauf = [...(k.verlauf || []), k.aktuell.gruppen].slice(-5); k.aktuell.gemerkt = true; }
@@ -156,7 +156,7 @@
     if (laeuft || !el) return;
     const k = klasse(); if (!k) return; merkenFuerVerlauf(k); merkeAlte(k);
     /* wo stehen die Namen jetzt (Liste oder alte Gruppen)? Von dort fliegen sie los */
-    const quellen = new Map($$(".kw-g-raster [data-id]", el).map(x => [x.dataset.id, { r: x.getBoundingClientRect(), fs: parseFloat(getComputedStyle(x).fontSize), text: x.firstChild?.textContent || x.textContent }]));
+    const quellen = new Map($$(".kw-g-raster [data-id], .kw-g-offen [data-id]", el).map(x => [x.dataset.id, { r: x.getBoundingClientRect(), fs: parseFloat(getComputedStyle(x).fontSize), text: x.firstChild?.textContent || x.textContent }]));
     const r = E().misch === "zufall" && festAn(k) ? festEinteilen(anwesend(k), k) : einteilen(anwesend(k), k, E());
     k.aktuell = { gruppen: r.gruppen, zeit: Date.now(), misch: E().misch };
     warnungen = r.verletzt; speichern();
@@ -213,13 +213,16 @@
     const k = klasse();
     if (!k || !k.kinder.length) { ohneKlasse(el, "Für Gruppen braucht es eine Klassenliste."); return; }
     const e = E(), name = new Map(k.kinder.map(c => [c.id, c])), da = new Set(anwesend(k).map(c => c.id));
-    const gruppen = (k.aktuell?.gruppen || []).map(g => g.filter(id => name.has(id) && da.has(id))).filter(g => g.length);
+    /* gezeigt werden nur Anwesende; „roh“ merkt sich die Nummer der gespeicherten Gruppe, damit Fehlende beim Verschieben ihre Gruppe behalten */
+    const roh = (k.aktuell?.gruppen || []).map((g, nr) => ({ nr, g: g.filter(id => name.has(id) && da.has(id)) })).filter(x => x.g.length), gruppen = roh.map(x => x.g);
+    const drin = new Set(gruppen.flat()), offen = gruppen.length ? anwesend(k).filter(c => !drin.has(c.id)) : []; // später gekommen oder neu in der Klasse
     const spalten = k.spalten || [{ id: "allg", name: "Allgemein" }];
     const regelText = r => `${esc(name.get(r.a)?.name)} ${r.typ === "nein" ? "nicht mit" : "mit"} ${esc(name.get(r.b)?.name)}`;
     const n = gruppen.length, maxG = Math.max(1, ...gruppen.map(g => g.length));
     el.innerHTML = `<div class="kw-werk kw-gruppen">
       <div class="kw-buehne">
       ${warnungen.length ? `<div class="kw-g-warn">${ic("M12 3l10 18H2zM12 10v5M12 18v.1")}Nicht einzuhalten: ${warnungen.map(regelText).join(" · ")}</div>` : ""}
+      ${offen.length ? `<div class="kw-g-offen"><b>Noch ohne Gruppe</b>${offen.map(c => `<span data-id="${c.id}" data-tip="Antippen: in die kleinste Gruppe">${esc(c.name)}</span>`).join("")}</div>` : ""}
       <div class="kw-g-raster ${neu ? "neu" : ""} ${n ? "" : "leer"}" style="--n:${n};--max:${maxG}">${gruppen.map((g, gi) => {
         return `<div class="kw-g-karte" data-g="${gi}" style="--gf:${FARBEN[gi % FARBEN.length]};--gr:${FARB_RAND[gi % FARB_RAND.length]};--d:${gi * 60}ms">
           <div class="kw-g-kopf"><b>${esc(gruppenName(gi, e))}</b></div>
@@ -280,8 +283,9 @@
         const b = ev2.target.closest(".kw-seg button");
         if (b) { e[b.parentElement.dataset.k] = b.dataset.v; speichern(); zeichne(); $$("button", b.parentElement).forEach(x => x.classList.toggle("an", x === b)); }
         if (ev2.target.closest("[data-tun=kopieren]")) {
-          navigator.clipboard?.writeText(gruppen.map((g, gi) => gruppenName(gi, e) + ": " + g.map(id => name.get(id).name).join(", ")).join("\n"));
-          ev2.target.closest("[data-tun]").innerHTML = ic("M5 12l5 5 9-10") + "Kopiert";
+          const k2 = ev2.target.closest("[data-tun]"), text = gruppen.map((g, gi) => gruppenName(gi, e) + ": " + g.map(id => name.get(id).name).join(", ")).join("\n");
+          const sag = ok => { k2.innerHTML = ic(ok ? "M5 12l5 5 9-10" : "M6 6l12 12M18 6L6 18") + (ok ? "Kopiert" : "Kopieren nicht erlaubt"); };
+          (navigator.clipboard?.writeText(text) || Promise.reject()).then(() => sag(true), () => sag(false));
         }
       };
       p.onchange = ev2 => { if (ev2.target.dataset.k) { e[ev2.target.dataset.k] = ev2.target.checked; speichern(); } };
@@ -302,25 +306,25 @@
       $("#kwTeamName", p)?.addEventListener("keydown", ev2 => { if (ev2.key === "Enter") $("[data-sichern]", p).click(); });
     });
     /* Namen per Ziehen in eine andere Gruppe setzen (Maus und Finger) */
-    $$(".kw-g-karte li", el).forEach(li => li.onpointerdown = ev => {
+    $$(".kw-g-karte li, .kw-g-offen span", el).forEach(li => li.onpointerdown = ev => {
       ev.preventDefault();
       const r = li.getBoundingClientRect(), geist = li.cloneNode(true);
       geist.className = "kw-g-geist"; geist.style.width = r.width + "px"; document.body.append(geist);
       const setze = e2 => { geist.style.left = (e2.clientX - r.width / 2) + "px"; geist.style.top = (e2.clientY - r.height / 2) + "px"; };
       setze(ev); li.classList.add("weg");
-      zieh = { id: li.dataset.id, von: +li.closest(".kw-g-karte").dataset.g };
+      zieh = { id: li.dataset.id, von: +(li.closest(".kw-g-karte")?.dataset.g ?? -1) };
       const ziel = e2 => document.elementsFromPoint(e2.clientX, e2.clientY).find(x => x.classList?.contains("kw-g-karte"));
       const mv = e2 => { setze(e2); $$(".kw-g-karte", el).forEach(c => c.classList.toggle("ziel", c === ziel(e2))); };
       const up = e2 => {
-        removeEventListener("pointermove", mv); removeEventListener("pointerup", up); geist.remove();
-        const z = ziel(e2), nach = z ? +z.dataset.g : zieh.von;
+        removeEventListener("pointermove", mv); removeEventListener("pointerup", up); removeEventListener("pointercancel", up); geist.remove();
+        const ab = e2.type === "pointercancel", z = ab ? null : ziel(e2); let nach = z ? +z.dataset.g : zieh.von;
+        if (!ab && zieh.von < 0 && Math.hypot(e2.clientX - ev.clientX, e2.clientY - ev.clientY) < 8) nach = gruppen.reduce((m, g, i) => g.length < gruppen[m].length ? i : m, 0);
         if (nach !== zieh.von) {
-          const gs = gruppen.map(g => g.filter(id => id !== zieh.id)); gs[nach] = [...gs[nach], zieh.id];
-          merkeAlte(k); k.aktuell.gruppen = gs.filter(g => g.length); speichern();
+          merkeAlte(k); k.aktuell.gruppen = k.aktuell.gruppen.map((g, nr) => { const r = g.filter(id => id !== zieh.id); return nr === roh[nach].nr ? [...r, zieh.id] : r; }).filter(g => g.length); speichern();
         }
         zieh = null; zeichne();
       };
-      addEventListener("pointermove", mv); addEventListener("pointerup", up);
+      addEventListener("pointermove", mv); addEventListener("pointerup", up); addEventListener("pointercancel", up);
     });
   }
 

@@ -157,3 +157,10 @@ Beim Teilen „Mit Einrichtung“ gehen die Tafelbilder mit.
 - Zugeordnet wird die verknüpfte oder gleich benannte Klasse, sonst wird beim Einschalten gefragt.
 - Das Thema (bzw. der Titel) der für heute geplanten Stunde steht auf der „Jetzt“-Karte.
 
+## 10. Durchsicht (23. Dez. 2026, abends)
+
+- Mehrfach-Karten (`blatt`, `blatt2` …): Beim Wechseln oder Ausblenden eines Feldes zieht der Inhalt mit seinem Feld um (`umziehen` in `raster.js`).
+- Tafelbild laden: beschriebene Tafelseiten, die in keinem Tafelbild stecken, bleiben hinter den gesicherten Seiten stehen.
+- Stift: Jedes Fenster speichert nur die Karten, die es selbst geändert hat, und übernimmt den Rest vom anderen. Rückgängig wirkt nur auf Sichtbares.
+- Gruppen: Wer später kommt, steht unter „Noch ohne Gruppe“ (antippen oder ziehen); wer fehlt, behält seine Gruppe.
+- Tests: `tafel_funktionen.py` nimmt Namen einzelner Teile, `tafelkarten.py` nimmt `--nur 1366|1920|tablet|handy` – so laufen sie nebeneinander.

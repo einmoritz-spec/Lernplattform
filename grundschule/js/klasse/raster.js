@@ -105,13 +105,28 @@
     KL.timerChip(); KL.obenNeu?.();
   }
 
+  /* Mehrfach-Karten (Blatt, Bild, Tafel …) speichern ihren Inhalt nach Nummer („blatt“, „blatt2“ …). Ändert sich die Belegung, ziehen die
+     Inhalte mit ihrem Feld um – sonst zeigte das rechte Blatt plötzlich das linke. her[j] = altes Feld des neuen Feldes j, -1 = neu dazu */
+  function umziehen(alt, neu, her) {
+    const ort = KL.klasse()?.einst || KL.D.einst;
+    const nummer = (l, i) => l.slice(0, i).filter(x => x === l[i]).length, zahl = (l, w) => l.filter(x => x === w).length;
+    for (const w of new Set([...alt, ...neu])) {
+      const n = Math.max(zahl(alt, w), zahl(neu, w)); if (!W[w]?.mehrfach || n < 2) continue;
+      const name = i => (EINST_NAME[w] || w) + (i ? i + 1 : "");
+      const plan = neu.flatMap((x, j) => x !== w ? [] : [her[j] >= 0 && alt[her[j]] === w ? nummer(alt, her[j]) : null]);
+      const frei = Array.from({ length: n }, (_, i) => i).filter(i => !plan.includes(i));
+      const folge = [...plan.map(x => x ?? frei.shift()), ...frei], vorher = folge.map(i => ort[name(i)]);
+      vorher.forEach((v, i) => { if (v === undefined) delete ort[name(i)]; else ort[name(i)] = v; });
+    }
+  }
   /* Feld ausblenden: die Anordnung wird um ein Feld kleiner (4 → drei nebeneinander, 3 → nebeneinander);
      bleibt nur ein Werkzeug übrig, wird es groß gezeigt */
   const KLEINER = { 4: "drei", 3: "zwei" };
   function ausblenden(i) {
     const e = E(), rest = e.felder.filter((_, j) => j !== i);
     $(".kw-pop")?.remove();
-    if (rest.length < 2) { KL.geh("#/klasse/" + (rest[0] || "timer")); return; }
+    umziehen(e.felder, rest, rest.map((_, j) => j < i ? j : j + 1));
+    if (rest.length < 2) { speichern(); KL.geh("#/klasse/" + (rest[0] || "timer")); return; }
     e.art = KLEINER[rest.length + 1] || "zwei"; e.felder = rest; fokusI = 0; fokus = rest[0];
     speichern(); zeichne(); dispatchEvent(new Event("resize"));
   }
@@ -144,8 +159,10 @@
         if (ev.target.closest("[data-ausblenden]")) return ausblenden(i);
         const b = ev.target.closest("[data-w]"); if (!b) return;
         const neu = b.dataset.w, alt = e.felder[i], j = e.felder.indexOf(neu);
-        if (j >= 0 && !W[neu].mehrfach) e.felder[j] = alt;
-        e.felder[i] = neu; fokus = neu; fokusI = i; speichern(); p.remove(); zeichne();
+        if (neu === alt) { p.remove(); return; }
+        const vorher = [...e.felder], her = vorher.map((_, x) => x), tausch = j >= 0 && !W[neu].mehrfach;
+        if (tausch) { e.felder[j] = alt; her[j] = i; }
+        e.felder[i] = neu; her[i] = tausch ? j : -1; umziehen(vorher, e.felder, her); fokus = neu; fokusI = i; speichern(); p.remove(); zeichne();
       };
     });
   }
@@ -164,9 +181,14 @@
   }
   function tbLaden(id) {
     const t = TB().liste.find(x => x.id === id); if (!t) return;
+    /* beschriebene Tafelseiten, die in keinem Tafelbild stecken, gingen sonst verloren: sie bleiben hinter den gesicherten Seiten */
+    const gesichert = new Set(TB().liste.flatMap(x => Object.values(x.einst || {}).flatMap(o => Array.isArray(o?.seiten) ? o.seiten.map(s => s.id) : [])));
     const e = E(); e.art = t.art; e.felder = [...t.felder];
     if (t.teil) (e.teil ||= {})[t.art] = kopie(t.teil); else if (e.teil) delete e.teil[t.art];
-    for (const [k, v] of Object.entries(t.einst || {})) { const o = einst(k, {}); Object.keys(o).forEach(x => delete o[x]); Object.assign(o, kopie(v)); }
+    for (const [k, v] of Object.entries(t.einst || {})) { 
+      const o = einst(k, {}), behalten = /^brett\d*$/.test(k) ? (o.seiten || []).filter(s => !gesichert.has(s.id) && KL.stift?.hat("brett:" + s.id)) : [];
+      Object.keys(o).forEach(x => delete o[x]); Object.assign(o, kopie(v)); if (behalten.length) o.seiten = [...(o.seiten || []), ...behalten];
+    }
     speichern(); $(".kw-pop")?.remove();
     if (KL.aktiv === "raster" && el) { zeichne(); dispatchEvent(new Event("resize")); } else KL.geh("#/klasse/raster");
   }
@@ -186,7 +208,9 @@
         const b = ev.target.closest("[data-a]");
         if (b) { e.art = b.dataset.a; speichern(); p.remove(); if (KL.aktiv === "raster" && el) zeichne(); else KL.geh("#/klasse/raster"); return; }
         const t = ev.target.closest("[data-tb]"); if (t) return tbLaden(t.dataset.tb);
-        const x = ev.target.closest("[data-tbx]"); if (x) { const l = TB().liste; l.splice(l.findIndex(y => y.id === x.dataset.tbx), 1); speichern(); return neu(); }
+        const x = ev.target.closest("[data-tbx]"); if (x) {
+          if (!x.classList.contains("sicher")) { x.classList.add("sicher"); x.textContent = "Löschen?"; return; }
+          const l = TB().liste; l.splice(l.findIndex(y => y.id === x.dataset.tbx), 1); speichern(); return neu(); }
         if (ev.target.closest("[data-tbneu]")) {
           const k = ev.target.closest("[data-tbneu]"), f = document.createElement("input");
           f.className = "kw-tb-name"; f.value = "Tafelbild " + (TB().liste.length + 1); f.maxLength = 40;

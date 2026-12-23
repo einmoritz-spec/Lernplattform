@@ -105,8 +105,8 @@
         v = k === "gelb" ? Math.max(5, Math.min(E().rot - 5, v)) : Math.max(E().gelb + 5, Math.min(98, v));
         E()[k] = v; m.style.left = v + "%";
       };
-      const up = () => { removeEventListener("pointermove", mv); removeEventListener("pointerup", up); speichern(); };
-      addEventListener("pointermove", mv); addEventListener("pointerup", up);
+      const up = () => { removeEventListener("pointermove", mv); removeEventListener("pointerup", up); removeEventListener("pointercancel", up); speichern(); };
+      addEventListener("pointermove", mv); addEventListener("pointerup", up); addEventListener("pointercancel", up);
     });
   }
 
