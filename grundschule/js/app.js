@@ -1700,12 +1700,13 @@ async function zsZeige(heftId, seite) {
   const a = zsFinde(heftId, seite); if (!a) return;
   const h = a.heft, thema = (location.hash.match(/^#\/thema\/[^/]+\/([^/]+)/) || [])[1];
   const andere = h.artikel.filter(x => x !== a && x.art !== "Eltern" && x.art !== "Knobelei").length;
+  const lesbar = h.pdf || h.drive || await pdfHat("heft", h.id);   // ohne PDF gäbe es nichts zu öffnen
   let v = null;
   if (a.voll) v = Z.voll[`${h.id}/${a.seite}`] ||= await fetch(`daten/volltext/${h.id}/${a.seite}.json`).then(r => r.ok ? r.json() : null).catch(() => null);
   const kopf = `
     <div class="zs-d-kopf" style="--zs:var(--zs-${h.reihe})">
       <a href="#/zeitschriften/${h.id}" class="zs-d-heft">${esc(h.reihenname)} ${esc(h.heftnr || h.nr)} · ${esc(h.jahr)} · <i>${esc(h.titel)}</i></a>
-      <a href="#" class="seite-link" data-zsheft="${h.id}|${a.seite}">${zsSeiten(a)}</a></div>
+      ${lesbar ? `<a href="#" class="seite-link" data-zsheft="${h.id}|${a.seite}">${zsSeiten(a)}</a>` : `<span class="seite-link">${zsSeiten(a)}</span>`}</div>
     <h2>${esc(a.titel)}</h2>
     ${v?.untertitel ? `<p class="zs-d-unter">${esc(v.untertitel)}</p>` : ""}
     <div class="zs-d-meta"><span class="zs-art">${esc(a.art)}</span>${zsKlasse(a) ? `<span>${zsKlasse(a)}</span>` : ""}${a.ki ? `<span class="zs-ki" data-tip="Laut Bildnachweis im Heft sind Abbildungen in diesem Beitrag KI-generiert">KI-Abbildungen</span>` : ""}${(v?.autor || (a.autor !== "-" && a.autor)) ? `<span class="zs-d-autor">${esc(v?.autor || a.autor)}</span>` : ""}</div>`;
@@ -1716,7 +1717,7 @@ async function zsZeige(heftId, seite) {
     <p class="zs-d-text">${a.text}</p>
     ${a.material ? `<div class="zs-d-mat">${ICON.blatt}<span>${esc(a.material)}</span></div>` : ""}
     ${themen}
-    <div class="zs-d-fuss"><button class="knopf" data-zsheft="${h.id}|${a.seite}">${ICON.rechts}Im Heft lesen</button>
+    <div class="zs-d-fuss">${lesbar ? `<button class="knopf" data-zsheft="${h.id}|${a.seite}">${ICON.rechts}Im Heft lesen</button>` : ""}
       ${andere ? `<a class="knopf leise" href="#/zeitschriften/${h.id}">Ganzes Heft · ${andere + 1} Beiträge</a>` : ""}</div>`;
   box.dataset.zs = `${h.id}|${a.seite}`;
   box.style.setProperty("--zs", `var(--zs-${h.reihe})`);
@@ -1756,7 +1757,7 @@ async function zeigeZeitschriften(heftId) {
   const einzige = Z.hefte.filter(x => x.reihe === heftId), h = Z.hefte.find(x => x.id === heftId) || (einzige.length === 1 && !ZSStart.buehne() ? einzige[0] : null);
   const aktReihe = h ? h.reihe : (reihen.includes(heftId) ? heftId : "");
   unterleiste(`<a href="#/zeitschriften" class="ul-l ${!aktReihe ? "aktiv" : ""}">Alle</a>` + reihen.map(r => {
-    const n = Z.hefte.find(x => x.reihe === r).reihenname;
+    const n = Z.hefte.find(x => x.reihe === r).reihenname.replace(/^Die /, "").replace(/^(Fördermagazin) Grundschule$/, "$1");   // kurz, damit die Leiste einzeilig bleibt
     return `<a href="#/zeitschriften/${r}" class="ul-l ${r === aktReihe ? "aktiv" : ""}">${esc(n)}</a>`;
   }).join(""));
   if (!h) {
