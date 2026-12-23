@@ -4,23 +4,27 @@
   const { $, $$, ic, einst, speichern, gong } = KL;
   const TAU = { kurz: .35, mittel: 1, lang: 2.5 };
   const FARBE = ["gruen", "gelb", "rot"];
-  let el, mic = null, stufe = 0, kandidat = 0, seit = 0, pegel = 0, raf = 0, zuletzt = 0, rotSeit = 0;
+  let el, mic = null, anlauf = 0, stufe = 0, kandidat = 0, seit = 0, pegel = 0, raf = 0, zuletzt = 0, rotSeit = 0;
   const E = () => einst("laut", { gelb: 45, rot: 70, empf: 0, glatt: "mittel", ton: false, hand: 0 });
 
   async function micAn() {
+    const meiner = ++anlauf; // während das Mikrofon startet, kann man schon weg sein (oder noch einmal getippt haben)
     try {
       const stream = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: false, noiseSuppression: false, autoGainControl: false } });
+      if (meiner !== anlauf) { stream.getTracks().forEach(t => t.stop()); return; }
       const ac = new (window.AudioContext || window.webkitAudioContext)();
       const an = ac.createAnalyser(); an.fftSize = 2048;
       ac.createMediaStreamSource(stream).connect(an);
       mic = { stream, ac, an, buf: new Float32Array(an.fftSize) };
       zuletzt = performance.now(); schleife(); zeichne();
     } catch (e) {
+      if (meiner !== anlauf || !el) return;
       mic = null; zeichne();
       const h = $(".kw-l-hinweis", el); if (h) h.textContent = "Kein Mikrofon freigegeben – die Ampel lässt sich per Hand schalten.";
     }
   }
   function micAus() {
+    anlauf++;
     cancelAnimationFrame(raf);
     if (mic) { mic.stream.getTracks().forEach(t => t.stop()); mic.ac.close?.(); mic = null; }
   }

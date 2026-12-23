@@ -123,8 +123,26 @@
     h.innerHTML = `<div class="kw-seite kw-${id}" id="kwSeite"></div>`;
     W[id].zeige($("#kwSeite"), { klasse: klasse(), c });
     try { localStorage.setItem("gsp.kwOffen", "#/klasse/" + id); } catch { } // nach einem Neustart der App wieder hierher
-    oben(); timerChip(); wach();
+    oben(); timerChip(); wach(); bildschirmAn();
   }
+
+  /* ---------- Display wach halten ----------
+     Solange die Tafel offen ist, geht der Bildschirm nicht aus (Screen Wake Lock). Der Browser löst die Sperre, sobald die Seite
+     verdeckt ist – beim Zurückkommen wird sie neu geholt. Kennt ein Gerät das nicht, bleibt alles wie vorher. */
+  let sperre = null, sperreHolt = false;
+  async function bildschirmAn() {
+    if (!aktivW || sperre || sperreHolt || document.visibilityState !== "visible" || !navigator.wakeLock) return;
+    sperreHolt = true;
+    try {
+      const s = await navigator.wakeLock.request("screen");
+      if (!aktivW) s.release?.();
+      else { sperre = s; s.addEventListener("release", () => { if (sperre === s) sperre = null; }); }
+    } catch { /* z. B. Energiesparmodus: beim nächsten Antippen noch einmal */ }
+    sperreHolt = false;
+  }
+  const bildschirmAus = () => { const s = sperre; sperre = null; s?.release?.()?.catch?.(() => { }); };
+  document.addEventListener("visibilitychange", bildschirmAn);
+  addEventListener("pointerdown", bildschirmAn, { passive: true });
 
   /* ---------- Tafelansicht ----------
      Nur das Werkzeug. Maus an den oberen Rand (oder Antippen): Werkzeugwahl und Schließen-Knopf erscheinen.
@@ -448,7 +466,7 @@
     if ($(".kw-ov.kw-hilfe")) { ovZu(); return; }
     const kb = t => t.split(" ").map(x => `<kbd>${esc(x)}</kbd>`).join("");
     const zeile = ([t, was]) => `<div>${kb(t)}<span>${esc(was)}</span></div>`;
-    const alle = [["← →", "Werkzeug wechseln"], ["k", "Klasse wechseln"], ["a", "Wer fehlt heute?"], ["t", "Timer hier einblenden"], ["s", "Stift (z = rückgängig)"], ["v", "Vollbild"], ["?", "Diese Übersicht"]];
+    const alle = [["← →", "Werkzeug wechseln"], ["k", "Klasse wechseln"], ["a", "Wer fehlt heute?"], ["t", "Timer hier einblenden"], ["s", "Stift (z oder Strg+Z = rückgängig)"], ["v", "Vollbild"], ["?", "Diese Übersicht"]];
     if (!nurTafel()) alle.push(["Esc", "Tafeltool schließen (auch Zurück)"]);
     const tw = aktivW === "raster" ? KL.rasterFokus?.() : aktivW, eigen = W[tw]?.tasten || [];
     const o = ov(`<div class="kw-ov-kopf"><b>Tastenkürzel</b><button class="kw-ov-zu" aria-label="Schließen">${ic("M6 6l12 12M18 6 6 18")}</button></div>
@@ -530,7 +548,7 @@
   /* Seite verlassen: Werkzeug aufräumen (Mikrofon aus usw.), Tafelansicht und Vollbild beenden */
   addEventListener("hashchange", () => {
     if (!/^#\/klasse/.test(location.hash)) {
-      if (aktivW) W[aktivW].weg?.(); aktivW = null;
+      if (aktivW) W[aktivW].weg?.(); aktivW = null; bildschirmAus();
       try { localStorage.removeItem("gsp.kwOffen"); } catch { }
       document.body.classList.remove("kw-modus", "kw-voll", "kw-ruhig", "kw-oben");
       if (fsEl()) echt(false);
@@ -541,6 +559,35 @@
 
   /* ---------- Timer-Zustand (läuft über Seitenwechsel weiter) ---------- */
   const T = { dauer: 5 * 60e3, ende: 0, rest: 5 * 60e3, laeuft: false, modus: "ab", start: 0, gelaufen: 0, fertig: false, hoerer: new Set() };
+  /* Ein angefangener Timer übersteht das Neuladen und wandert mit auf den zweiten Bildschirm (js/bildschirm.js).
+     Gespeichert wird nur, wenn sich etwas ändert (nicht bei jedem Takt); nach einem halben Tag gilt er nicht mehr. */
+  const LS_T = "gsp.kwTimer", IST_TV = new URLSearchParams(location.search).has("bildschirm");
+  const angefangen = () => T.laeuft || T.fertig || (T.modus === "ab" ? T.rest < T.dauer : T.gelaufen > 0);
+  const kennung = () => angefangen() ? [T.modus, T.dauer, T.laeuft, T.fertig, T.modus === "ab" ? (T.laeuft ? T.ende : T.rest) : (T.laeuft ? T.start : T.gelaufen)].join() : "";
+  let gemerkt = "";
+  function timerSichern() {
+    const k = kennung(); if (k === gemerkt) return;
+    gemerkt = k;
+    try {
+      if (!k) localStorage.removeItem(LS_T);
+      else localStorage.setItem(LS_T, JSON.stringify({ dauer: T.dauer, ende: T.ende, rest: T.rest, laeuft: T.laeuft, modus: T.modus, start: T.start, gelaufen: T.gelaufen, fertig: T.fertig, mini: !!T.mini, bilder: T.bilder, tv: IST_TV, stand: Date.now() }));
+    } catch { }
+  }
+  /* uebergabe: vom anderen Fenster übernehmen (egal, wer ihn zuletzt hatte) */
+  function timerHolen(uebergabe) {
+    let s; try { s = JSON.parse(localStorage.getItem(LS_T)); } catch { }
+    if (!s || !(s.dauer > 0) || Date.now() - s.stand > 12 * 3600e3) return;
+    if (!uebergabe && s.tv && !IST_TV) return; // gehört dem zweiten Bildschirm – sonst liefe er doppelt
+    const { tv, stand, ...rest } = s; Object.assign(T, rest);
+    if (T.laeuft && T.modus === "ab") {
+      T.rest = Math.max(0, T.ende - Date.now());
+      if (!T.rest) { if (Date.now() - T.ende > 30 * 60e3) { zuruecksetzen(); return; } T.laeuft = false; T.fertig = true; }
+    } else if (T.laeuft) T.gelaufen = Date.now() - T.start;
+    gemerkt = ""; timerSichern(); // gleich mit „wem er jetzt gehört“ festhalten
+  }
+  const zuruecksetzen = () => { Object.assign(T, { laeuft: false, fertig: false, gelaufen: 0, rest: T.dauer, mini: false }); };
+  /* an den zweiten Bildschirm abgegeben: hier anhalten, ohne den gespeicherten Stand zu löschen */
+  function timerAbgeben() { zuruecksetzen(); gemerkt = ""; T.hoerer.forEach(f => f("tick")); timerChip(); }
   let tick = 0;
   function timerTakt() {
     clearInterval(tick);
@@ -573,6 +620,7 @@
   };
   const zielZeit = () => T.modus === "ab" && !T.fertig && (KL.timerHoch?.() ?? true) ? `<small>/ ${zeit(T.dauer)}</small>` : "";
   function timerChip() {
+    timerSichern();
     /* im Vollbild fehlt die Kopfzeile: dort zeigt eine kleine Uhr oben links den Timer – antippen öffnet die Bedienung */
     let mini = $("#kwMini");
     if (!mini) {
@@ -646,9 +694,10 @@
   const FARBEN = ["#dbe7fc", "#fde1d8", "#d7f0e0", "#fdf0c4", "#e9defb", "#d6eef6", "#fbe0ec", "#e8ecd2", "#f6e3cf", "#dfe4f2"];
   const FARB_RAND = ["#5b8fe6", "#e58466", "#4fae7a", "#d9a92c", "#9473db", "#4aa3c4", "#d9729c", "#8f9a4c", "#c98a4c", "#7182b3"];
 
-  window.KL = { sitzPruefen, D, $, $$, esc, ic, uid, heute, speichern, klasse, klasseAnlegen, klasseWechseln, ablauf, weg, wegSetzen, anwesend, niveau, jahrgang, jgZaehlt, jgNorm, jahrgaenge, einst,
+  window.KL = { timerSichern, timerAbgeben, timerUebernehmen: () => { timerHolen(true); T.hoerer.forEach(f => f("tick")); timerChip(); }, sitzPruefen, D, $, $$, esc, ic, uid, heute, speichern, klasse, klasseAnlegen, klasseWechseln, ablauf, weg, wegSetzen, anwesend, niveau, jahrgang, jgZaehlt, jgNorm, jahrgaenge, einst,
     werkzeug, zeige, W, REIHE, T, timerTakt, timerChip, zeit, gong, pop, ohneKlasse, FARBEN, FARB_RAND,
     get aktiv() { return aktivW; }, sichtbar, zeigbar, ausblenden, get ausgeblendet() { return [...ausListe()]; }, obenNeu: () => oben(), nurTafel, anwesenheit, hilfe, neu: () => zeige(aktivW, ctx), verlassen, geh, neuLaden, anzeigeZeit,
     liste: () => REIHE.filter(inLeisteZeigen).map(w => ({ w, name: W[w].name, ic: W[w].ic || "M4 4h16v16H4z" })), ICON_EINST, AUGE, AUGE_ZU };
+  timerHolen();
   timerTakt();
 })();

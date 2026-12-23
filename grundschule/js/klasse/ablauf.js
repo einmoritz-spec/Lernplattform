@@ -103,14 +103,24 @@
   }
   /* Wo stehen wir? { i: aktuelle Karte oder -1, zustand: "vor" | "jetzt" | "wechsel" | "nach" | "hand" } */
   function stand(p, liste) {
-    if (p.jetzt != null && p.jetzt >= 0 && p.jetzt < liste.length) return { i: p.jetzt, zustand: "hand" };
-    const t = jetztMin(), mitZeit = liste.filter(x => x.von != null);
+    const t = jetztMin();
+    if (p.jetzt != null && p.jetzt >= 0 && p.jetzt < liste.length && (p.bisWann == null || t < p.bisWann)) return { i: p.jetzt, zustand: "hand" };
+    const mitZeit = liste.filter(x => x.von != null);
     if (!mitZeit.length) return { i: -1, zustand: "ohne" };
     if (t < mitZeit[0].von) return { i: -1, zustand: "vor", naechste: mitZeit[0].i };
     for (const x of liste) if (x.von != null && x.bis != null && t >= x.von && t < x.bis) return { i: x.i, zustand: "jetzt" };
     const naechste = mitZeit.find(x => x.von > t);
     if (naechste) return { i: -1, zustand: "wechsel", naechste: naechste.i };
     return { i: liste.length, zustand: "nach" };
+  }
+
+  /* Wie lange gilt eine angetippte Karte? Bis zu ihrem Ende; ist das schon vorbei (überzogen), bis zum nächsten Wechsel im Plan.
+     Ohne Uhrzeiten (null) bleibt sie stehen. */
+  function haltenBis(liste, i) {
+    const t = jetztMin(), x = liste[i];
+    if (x?.bis != null && x.bis > t) return x.bis;
+    const wechsel = liste.flatMap(y => [y.von, y.bis]).filter(m => m != null && m > t);
+    return wechsel.length ? Math.min(...wechsel) : null;
   }
 
   /* ---------- Ansicht ---------- */
@@ -157,7 +167,7 @@
     const nach = i => liste[i + 1] || null;
     if (st.zustand === "ohne") return "";
     if (st.zustand === "vor") return sonderKarte("jetzt", "Guten Morgen!", "Gleich geht es los.", SONNE, "#e0901a") + fokusKarte(liste[st.naechste], "danach", liste, st);
-    if (st.zustand === "nach") return sonderKarte("jetzt", "Schulschluss", "Bis morgen!", HAUS, "#5f86d6");
+    if (st.zustand === "nach") return sonderKarte("jetzt", "Schulschluss", [5, 6].includes(tagNr()) ? "Schönes Wochenende!" : "Bis morgen!", HAUS, "#5f86d6");
     if (st.zustand === "wechsel") return sonderKarte("jetzt", "Kurze Pause", "Gleich geht es weiter.", WECHSEL, "#7c8db5") + fokusKarte(liste[st.naechste], "danach", liste, st);
     const x = liste[st.i]; if (!x) return "";
     return fokusKarte(x, "jetzt", liste, st) + (nach(st.i) ? fokusKarte(nach(st.i), "danach", liste, st) : sonderKarte("danach", "Schulschluss", "", HAUS, "#5f86d6"));
@@ -189,7 +199,9 @@
     /* Kachel antippen: diese ist jetzt dran (ohne Uhrzeit oder zum Überspringen); nochmal antippen = nächste */
     $(".kw-tp-band", el)?.addEventListener("click", ev => {
       const b = ev.target.closest(".kw-tp-kachel"); if (!b) return;
-      const p2 = plan(), i = +b.dataset.i; p2.jetzt = p2.jetzt === i ? Math.min(i + 1, p2.karten.length - 1) : i; planSpeichern(p2); zeichne();
+      const p2 = plan(), i = +b.dataset.i, l2 = aufbereiten(p2.karten), jetzt = stand(p2, l2);
+      p2.jetzt = jetzt.zustand === "hand" && jetzt.i === i ? Math.min(i + 1, p2.karten.length - 1) : i;
+      p2.bisWann = haltenBis(l2, p2.jetzt); planSpeichern(p2); zeichne();
     });
   }
   const UHR_IC = '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>';

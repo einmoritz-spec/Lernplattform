@@ -1,7 +1,7 @@
 /* Klassenwerkzeug Namen ziehen: rollende Namen, ohne Wiederholung bis alle dran waren, Abwesende werden übersprungen. */
 (() => {
   const { $, $$, ic, esc, einst, speichern, anwesend, klasse, ohneKlasse } = KL;
-  let el, taste, rollt = false, ergebnis = [];
+  let el, taste, rollt = false, rollT = 0, ergebnis = [];
   const E = () => einst("ziehen", { anzahl: 1, wiederholen: false, liste: true });
 
   /* Auswahl: erst die, die noch nicht dran waren; reicht es nicht, beginnt eine neue Runde */
@@ -12,11 +12,13 @@
     const wahl = zufall(da.filter(c => !schon.has(c.id))).slice(0, n);
     let runde = false;
     if (wahl.length < n || wahl.length === 0) {
-      runde = true; k.gezogen = [];
+      runde = true;
       wahl.push(...zufall(da.filter(c => !wahl.includes(c))).slice(0, n - wahl.length));
     }
     return { wahl, runde };
   }
+  /* weg vom Werkzeug oder neu gezeichnet: das Rollen abbrechen – niemand gilt als „dran“, den keiner gesehen hat */
+  const abbrechen = () => { clearTimeout(rollT); rollt = false; };
   function ziehen() {
     const k = klasse(); if (!k || rollt) return;
     const da = anwesend(k); if (!da.length) return;
@@ -26,8 +28,9 @@
     let t = 0, schritte = 14;
     const rollen = s => {
       karten.forEach(c => { c.textContent = da[Math.floor(Math.random() * da.length)].name; c.className = "kw-z-name rollt"; void c.offsetWidth; c.classList.add("tick"); });
-      if (s < schritte) { t = 35 + s * s * 1.1; setTimeout(() => rollen(s + 1), t); return; }
+      if (s < schritte) { t = 35 + s * s * 1.1; rollT = setTimeout(() => rollen(s + 1), t); return; }
       ergebnis = wahl;
+      if (neueRunde) k.gezogen = [];
       if (!E().wiederholen) k.gezogen.push(...wahl.map(c => c.id));
       speichern(); rollt = false; zeichne(neueRunde);
     };
@@ -71,10 +74,11 @@
   KL.werkzeug("ziehen", {
     name: "Namen ziehen", tasten: [["Leertaste", "Ziehen"]], ic: "M16 3h5v5M4 20 21 3M21 16v5h-5M15 15l6 6M4 4l5 5",
     zeige(seite) {
+      abbrechen(); document.removeEventListener("keydown", taste);
       el = seite; ergebnis = []; zeichne();
       taste = ev => { if (ev.key === " " && KL.tastenFuer("ziehen") && !ev.target.matches("input, textarea, select, [contenteditable]")) { ev.preventDefault(); ziehen(); } };
       document.addEventListener("keydown", taste);
     },
-    weg() { document.removeEventListener("keydown", taste); el = null; },
+    weg() { abbrechen(); document.removeEventListener("keydown", taste); el = null; },
   });
 })();

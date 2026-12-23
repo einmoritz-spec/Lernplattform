@@ -126,6 +126,7 @@ window.Bildschirm = (() => {
   async function starten(werkzeug) {
     const w = werkzeug || window.KL?.aktiv || (() => { try { return JSON.parse(localStorage.getItem("gsp.klasseZuletzt")); } catch { return ""; } })() || "timer";
     window.KL?.speichern?.(true);
+    window.KL?.timerSichern?.();
     const url = location.pathname + "?tafel&bildschirm#/klasse/" + w;
     let f = "popup,width=1280,height=720";
     try {
@@ -138,12 +139,14 @@ window.Bildschirm = (() => {
     fenster = window.open(url, "gspBildschirm", f);
     if (!fenster) { hinweis("Das Fenster wurde blockiert – bitte noch einmal tippen."); return false; }
     zuletzt = Date.now(); pultZeigen();
+    window.KL?.timerAbgeben?.();   // der laufende Timer gehört jetzt der Tafel
     return true;
   }
   function beenden() {
     senden({ t: "ende" });
     try { fenster?.close(); } catch { }
     fenster = null; zuletzt = 0; S = null; pultWeg();
+    setTimeout(() => window.KL?.timerUebernehmen?.(), 300);   // lief dort ein Timer, läuft er hier weiter
   }
 
   /* Was im Portal an die Tafel geht, geht jetzt auf den zweiten Bildschirm – dieses Fenster bleibt, wo es war */

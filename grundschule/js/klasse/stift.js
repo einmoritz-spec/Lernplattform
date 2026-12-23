@@ -26,6 +26,10 @@
   }, 400); };
   addEventListener("pagehide", () => { if (merkT) { clearTimeout(merkT); try { localStorage.setItem(LS, JSON.stringify(alle || {})); } catch { } } });
   let stiftGesehen = 0, leiste = null;
+  /* Rückgängig: jeder Schritt (ein Strich, ein Radierzug, „Alles löschen“) merkt sich, wie die betroffenen Karten vorher aussahen */
+  const schritte = [];
+  const vorher = e => [klasseId(), schluessel(e), [...(striche.get(schluessel(e)) || [])]];
+  const merkeSchritt = teile => { if (!teile.length) return; schritte.push(teile); if (schritte.length > 60) schritte.shift(); };
 
   const schluessel = ebene => ebene.dataset.k;
   /* Ebenen anlegen: in der Anordnung je Feld, sonst über dem ganzen Werkzeug */
@@ -79,7 +83,7 @@
       }
       ev.preventDefault(); ev.stopPropagation();
       e.setPointerCapture(ev.pointerId); id = ev.pointerId;
-      if (S.werkzeug === "radierer") { aktiv = { radier: true }; radieren(e, ev); return; }
+      if (S.werkzeug === "radierer") { aktiv = { radier: true, vor: vorher(e) }; radieren(e, ev); return; }
       const r = e.getBoundingClientRect(), basis = S.werkzeug === "marker" ? (S.dick ? 30 : 18) : (S.dick ? 7 : 3.6);
       aktiv = { werkzeug: S.werkzeug, farbe: FARBEN[S.farbe][1], b: basis / r.height, p: [pos(ev)] };
       aktiv.el = document.createElementNS("http://www.w3.org/2000/svg", "path");
@@ -94,7 +98,8 @@
     });
     const ende = ev => {
       if (!aktiv || ev.pointerId !== id) return;
-      if (!aktiv.radier) { const { el: _, ...s } = aktiv; striche.set(schluessel(e), [...(striche.get(schluessel(e)) || []), s]); }
+      if (!aktiv.radier) { const { el: _, ...s } = aktiv; merkeSchritt([vorher(e)]); striche.set(schluessel(e), [...(striche.get(schluessel(e)) || []), s]); }
+      else if (aktiv.vor[2].length !== (striche.get(schluessel(e)) || []).length) merkeSchritt([aktiv.vor]);
       aktiv = null; id = null; neu(e);
     };
     e.addEventListener("pointerup", ende); e.addEventListener("pointercancel", ende);
@@ -137,7 +142,7 @@
       else if (b.dataset.f) { S.farbe = +b.dataset.f; if (S.werkzeug === "radierer") S.werkzeug = "stift"; }
       else if ("d" in b.dataset) S.dick = !S.dick;
       else if ("u" in b.dataset) { rueck(); return; }
-      else if ("x" in b.dataset) { ebenen().forEach(e => { striche.set(schluessel(e), []); neu(e); }); return; }
+      else if ("x" in b.dataset) { const da = ebenen().filter(e => striche.get(schluessel(e))?.length); merkeSchritt(da.map(vorher)); da.forEach(e => { striche.set(schluessel(e), []); neu(e); }); return; }
       else if ("aus" in b.dataset) { schalten(false); return; }
       leisteNeu();
     };
@@ -149,7 +154,15 @@
     const d = $("[data-d]", leiste); d.classList.toggle("an", S.dick); d.dataset.tip = S.dick ? "Dünn" : "Dick";
     const svg = $("svg", d); if (svg) svg.style.strokeWidth = S.dick ? 4.5 : 2;
   }
-  function rueck() { const e = zuletztEbene(); if (!e) return; const l = (striche.get(schluessel(e)) || []).slice(0, -1); striche.set(schluessel(e), l); neu(e); }
+  function rueck() {
+    const s = schritte.pop();
+    if (s) {
+      const a = lesen();
+      s.forEach(([kl, k, liste]) => { const o = a[kl] ||= {}; if (liste.length) o[k] = liste; else delete o[k]; if (!Object.keys(o).length) delete a[kl]; });
+      merken(); ebenen().forEach(neu); return;
+    }
+    /* nach dem Neuladen gibt es keine Schritte mehr: dann der zuletzt gezeichnete Strich */
+    const e = zuletztEbene(); if (!e) return; const l = (striche.get(schluessel(e)) || []).slice(0, -1); striche.set(schluessel(e), l); neu(e); }
   let letzte = null;
   document.addEventListener("pointerup", ev => { const e = ev.target.closest?.(".kw-stift-ebene"); if (e) letzte = e; }, true);
   const zuletztEbene = () => letzte?.isConnected ? letzte : ebenen().find(e => (striche.get(schluessel(e)) || []).length);
@@ -162,9 +175,10 @@
   new MutationObserver(() => $$(".kw-feld, #kwSeite").forEach(b => { if (!b._stiftRo) { b._stiftRo = 1; ro.observe(b); } })).observe(document.body, { childList: true, subtree: true });
 
   document.addEventListener("keydown", ev => {
-    if (!KL.aktiv || ev.target.matches?.("input, textarea, select, [contenteditable]") || ev.ctrlKey || ev.altKey || ev.metaKey) return;
-    if (ev.key === "s") { ev.preventDefault(); ev.stopPropagation(); schalten(); }
-    else if (S.an && ev.key === "z") rueck();
+    if (!KL.aktiv || ev.target.matches?.("input, textarea, select, [contenteditable]") || ev.altKey) return;
+    const strg = ev.ctrlKey || ev.metaKey;
+    if (ev.key === "s" && !strg) { ev.preventDefault(); ev.stopPropagation(); schalten(); }
+    else if (S.an && ev.key === "z") { ev.preventDefault(); ev.stopPropagation(); rueck(); }
   }, true);
   addEventListener("hashchange", () => { if (!/^#\/klasse/.test(location.hash) && S.an) schalten(false); });
 

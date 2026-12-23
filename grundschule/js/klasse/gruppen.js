@@ -16,6 +16,16 @@
   /* Würfel für „Neu bilden“: abgerundetes Quadrat mit fünf Augen */
   const WUERFEL = '<rect x="3.5" y="3.5" width="17" height="17" rx="4.2"/>' + [[8.4, 8.4], [15.6, 8.4], [12, 12], [8.4, 15.6], [15.6, 15.6]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="1.55" fill="currentColor" stroke="none"/>`).join("");
   let el, warnungen = [], zieh = null;
+  /* Rückgängig: die Einteilung vor „Neu bilden“, Verschieben oder einem festen Team (nur bis zum Neuladen) */
+  const alte = [];
+  const merkeAlte = k => { if (!k.aktuell?.gruppen?.length) return; alte.push({ kl: k.id, aktuell: structuredClone(k.aktuell), warnungen: [...warnungen] }); if (alte.length > 30) alte.shift(); };
+  const hatAlte = k => alte.some(a => a.kl === k?.id);
+  function zurueck() {
+    const k = klasse(); if (!k || laeuft || !el) return;
+    const i = alte.map(a => a.kl).lastIndexOf(k.id); if (i < 0) return;
+    const [a] = alte.splice(i, 1); k.aktuell = a.aktuell; warnungen = a.warnungen; speichern(); zeichne();
+  }
+  const ZURUECK = "M9 14L4 9l5-5M4 9h10a6 6 0 0 1 0 12h-3";
   const E = () => einst("gruppen", { art: "groesse", groesse: 4, anzahl: 6, rest: "gross", misch: "zufall", spalte: "allg", namen: "nummer", nichtWieder: true });
   /* Jahrgänge zählen nur bei gemischter Klasse, in der Kinder einen Jahrgang haben; sonst verhält sich alles wie vorher */
   const jgAktiv = (k = klasse()) => !!k && KL.jahrgaenge(k).length > 1 && (k.kinder || []).some(c => KL.jgZaehlt(c));
@@ -144,7 +154,7 @@
   const flugWeg = () => { document.querySelectorAll(".kw-g-flug").forEach(x => x.remove()); laeuft = false; };
   function bilden() {
     if (laeuft || !el) return;
-    const k = klasse(); if (!k) return; merkenFuerVerlauf(k);
+    const k = klasse(); if (!k) return; merkenFuerVerlauf(k); merkeAlte(k);
     /* wo stehen die Namen jetzt (Liste oder alte Gruppen)? Von dort fliegen sie los */
     const quellen = new Map($$(".kw-g-raster [data-id]", el).map(x => [x.dataset.id, { r: x.getBoundingClientRect(), fs: parseFloat(getComputedStyle(x).fontSize), text: x.firstChild?.textContent || x.textContent }]));
     const r = E().misch === "zufall" && festAn(k) ? festEinteilen(anwesend(k), k) : einteilen(anwesend(k), k, E());
@@ -221,6 +231,7 @@
         <div class="kw-seg" id="kwGArt">${[2, 3, 4, 5].map(s => `<button data-s="${s}" class="${e.art === "groesse" && e.groesse === s ? "an" : ""}">${["", "", "Paare", "Dreier", "Vierer", "Fünfer"][s]}</button>`).join("")}<button data-s="anz" class="${e.art === "anzahl" ? "an" : ""}">${e.art === "anzahl" ? `<span class="kw-g-anz"><i data-d="-1">−</i>${e.anzahl} Gruppen<i data-d="1">+</i></span>` : "Anzahl"}</button></div>
         ${n ? `<button class="kw-knopf haupt gross wuerfel" id="kwGLos" data-tip="Neu bilden" aria-label="Neu bilden">${ic(WUERFEL)}</button>` : `<button class="kw-knopf haupt gross" id="kwGLos">Gruppen bilden</button>`}
         <div class="kw-dock-gruppe">
+          ${n && hatAlte(k) ? `<button class="kw-rund" id="kwGZurueck" data-tip="Rückgängig (Strg+Z)" aria-label="Rückgängig">${ic(ZURUECK)}</button>` : ""}
           <button class="kw-rund" id="kwGTeams" data-tip="Feste Teams">${ic("M6 3h12v18l-6-4-6 4z")}</button>
           <button class="kw-rund leise" id="kwGMehr" data-tip="Einstellungen">${ic(KL.ICON_EINST)}</button>
         </div>
@@ -247,6 +258,7 @@
     }
     $("#kwGDa", el)?.addEventListener("click", () => KL.anwesenheit());
     $("#kwGLos", el).onclick = bilden;
+    $("#kwGZurueck", el)?.addEventListener("click", zurueck);
     $("#kwGStart", el)?.addEventListener("click", bilden);
     $("#kwGArt", el).onclick = ev => {
       const d = ev.target.closest("[data-d]"); if (d) { e.anzahl = Math.max(2, Math.min(15, e.anzahl + +d.dataset.d)); speichern(); zeichne(); return; }
@@ -280,7 +292,7 @@
       ${gruppen.length ? `<div class="kw-pop-neu"><input placeholder="Name, z. B. Lesetandems" id="kwTeamName"><button class="kw-knopf haupt" data-sichern>Sichern</button></div>` : ""}`, p => {
       p.onclick = ev2 => {
         const l = ev2.target.closest("[data-laden]"), x = ev2.target.closest("[data-loeschen]");
-        if (l) { const t = k.teams.find(t => t.id === l.dataset.laden); merkenFuerVerlauf(k); k.aktuell = { gruppen: structuredClone(t.gruppen), zeit: Date.now(), misch: "fest" }; warnungen = []; speichern(); p.remove(); zeichne(true); }
+        if (l) { const t = k.teams.find(t => t.id === l.dataset.laden); merkenFuerVerlauf(k); merkeAlte(k); k.aktuell = { gruppen: structuredClone(t.gruppen), zeit: Date.now(), misch: "fest" }; warnungen = []; speichern(); p.remove(); zeichne(true); }
         if (x) { k.teams = k.teams.filter(t => t.id !== x.dataset.loeschen); speichern(); x.closest(".kw-pop-team").remove(); }
         if (ev2.target.closest("[data-sichern]")) {
           const nm = $("#kwTeamName", p).value.trim() || "Teams " + new Date().toLocaleDateString("de-DE");
@@ -304,7 +316,7 @@
         const z = ziel(e2), nach = z ? +z.dataset.g : zieh.von;
         if (nach !== zieh.von) {
           const gs = gruppen.map(g => g.filter(id => id !== zieh.id)); gs[nach] = [...gs[nach], zieh.id];
-          k.aktuell.gruppen = gs.filter(g => g.length); speichern();
+          merkeAlte(k); k.aktuell.gruppen = gs.filter(g => g.length); speichern();
         }
         zieh = null; zeichne();
       };
@@ -316,11 +328,13 @@
   const neuLayout = () => { clearTimeout(layoutT); layoutT = setTimeout(() => { if (el && !zieh && !document.querySelector(".kw-pop")) zeichne(); }, 180); };
   KL.werkzeug("gruppen", {
     name: "Gruppen", ic: "M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z",
-    tasten: [["Leertaste", "Gruppen bilden"]],
+    tasten: [["Leertaste", "Gruppen bilden"], ["Strg+Z", "Rückgängig"]],
     zeige(seite) {
       flugWeg(); el = seite; warnungen = []; zeichne(); addEventListener("resize", neuLayout);
       document.removeEventListener("keydown", taste);
-      taste = ev => { if (ev.key === " " && KL.tastenFuer("gruppen") && !ev.target.matches("input, textarea, select, [contenteditable]") && klasse()?.kinder.length) { ev.preventDefault(); bilden(); } };
+      taste = ev => {
+        if (ev.key.toLowerCase() === "z" && (ev.ctrlKey || ev.metaKey) && !ev.shiftKey && KL.tastenFuer("gruppen") && !KL.stift?.an && !ev.target.matches("input, textarea, select, [contenteditable]")) { ev.preventDefault(); zurueck(); return; }
+        if (ev.key === " " && KL.tastenFuer("gruppen") && !ev.target.matches("input, textarea, select, [contenteditable]") && klasse()?.kinder.length) { ev.preventDefault(); bilden(); } };
       document.addEventListener("keydown", taste);
     },
     weg() { const k = klasse(); if (k) { merkenFuerVerlauf(k); speichern(); } el = null; flugWeg(); removeEventListener("resize", neuLayout); document.removeEventListener("keydown", taste); },
