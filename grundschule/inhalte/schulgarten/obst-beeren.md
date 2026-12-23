@@ -6,7 +6,7 @@ kurz: Obstbäume pflanzen, schneiden und ernten, Beerenobst anbauen, Sorten verk
 lehrplan: th26-sg-4, th10-sg-2, pr-nawi-tb4, pr-ges
 bild: schulgarten/apfelbaum.svg
 laender: th
-buch: lkb 97–105 | mat 4.15, 4.16, 4.17, 4.18, 4.25 | gaf 20–23, 34–37 | slkern 1 | oss 1, 3 | nbgehoel 1 | nbobsts 1 | nbstreu 1 | bfnbiot 1 | akl 15
+buch: lkb 97–105 | mat 4.15, 4.16, 4.17, 4.18, 4.25 | gaf 20–23, 34–37 | slkern 1 | oss 1, 3 | nbgehoel 1 | nbobsts 1 | nbstreu 1 | bfnbiot 1 | akl 15 | spfrucht 1 | dwobst 1 | dwdsgem 1
 schlagworte: Obst, Apfel, Birne, Kirsche, Obstbaum, Hochstamm, Spindel, Unterlage, Veredelungsstelle, Pflanzschnitt, Erziehungsschnitt, Befruchtersorte, Fremdbestäubung, Sortenverkostung, Erdbeere, Himbeere, Brombeere, Johannisbeere, Stachelbeere, Beerenobst, Vitamin C, Streuobst, Obstbaumschnitt
 ---
 ## Sachinfo
@@ -14,6 +14,10 @@ schlagworte: Obst, Apfel, Birne, Kirsche, Obstbaum, Hochstamm, Spindel, Unterlag
 Als **Obst** bezeichnet man die essbaren Früchte oder Samen von Pflanzen. Man teilt es in **Kernobst, Steinobst, Beerenobst, Schalenobst** sowie Exoten und Zitrusfrüchte ein. [[oss 1]]
 
 Der Apfel ist **Kernobst**. Er wächst aus der Blüte heraus, deren Rest an der Frucht noch zu erkennen ist. Das **Kerngehäuse** hat fünf Kammern mit den Kernen, die der Fortpflanzung dienen. Das Fruchtfleisch umhüllt es als zusätzlicher Schutz, die Schale schützt vor dem Austrocknen. [[oss 3]]
+
+Botanisch ist der Apfel eine **Scheinfrucht**, weil nicht nur der Fruchtknoten, sondern auch die Blütenachse und andere Blütenteile fleischig verdickt am Aufbau beteiligt sind. Das Kerngehäuse bilden die **Bälge**, der Apfel gehört deshalb zu den **Sammelbalgfrüchten**. [[spfrucht 1]]
+
+Vom **Gemüse** trennt das Obst der Sprachgebrauch, nicht die Botanik: Obst sind Früchte und Beeren, die als Nahrung dienen [[dwobst 1]], Gemüse sind krautige Pflanzen (außer Kartoffel und Erdbeere), die im Garten oder auf dem Feld angebaut und roh oder gekocht gegessen werden. [[dwdsgem 1]] Tomaten und Gurken etwa sind botanisch Beeren, zählen aber zum Fruchtgemüse. [[lkb 48, 102]]
 
 ### Obstbäume und Schule [[lkb 97–98]]
 Für Unterricht, der auf Authentizität und Anschauung setzt, für naturwissenschaftliche Arbeitsweisen und für fächerübergreifende Projekte gibt es **kaum etwas Besseres als Obstbäume**; sind sie gut erreichbar, führt kein Weg an ihnen vorbei. Kinder mögen sie wegen der Früchte. Das motiviert für viele Vorhaben in verschiedenen Fächern. Häufig setzt eine Abschlussklasse einen **Jahrgangsbaum** auf das Schulgelände, meist einen Obstbaum – wie Herr von Ribbeck sorgt sie so für nachfolgende Generationen vor. Je nach Absicht und Platz pflanzt man Hochstämme (auf einer Obstwiese) oder Spindeln, und zwar bewährte, robuste, schulgeeignete Sorten, die zum Klima am Standort passen.

@@ -6,7 +6,7 @@ kurz: Mit Pflanzen färben, Fasern aus Brennnesseln gewinnen und Öl aus Samen: 
 lehrplan: th26-sg-4, th10-sg-2, pr-nawi-tb5, pr-ne
 bild: schulgarten/faerben.svg
 laender: th
-buch: lkb 105–107 | mat 4.27 | risu 30–31 | spbeizen 1 | spfarbst 1 | dmanilin 1 | ubafaser 41, 65, 65–66 | ubaklh 23
+buch: lkb 105–107 | mat 4.27 | risu 30–31 | spbeizen 1 | spfarbst 1 | dmanilin 1 | ubafaser 41, 65, 65–66 | ubaklh 23 | dwwaid 1 | ubabvt 76
 schlagworte: Färbepflanzen, Naturfarben, Färben, Beizen, Flotte, Färberröte, Krapp, Saflor, Färberwaid, Färbergarten, Faserpflanzen, Brennnessel, Fasernessel, Saat-Lein, Ölpflanzen, Sonnenblume, Raps, Olive, Fettfleckprobe, Wolle, Baumwolle
 ---
 ## Sachinfo
@@ -35,6 +35,8 @@ Bei vielen Färbepflanzen geben die deutschen und die wissenschaftlichen Namen e
 | Färber-Resede (Färber-Wau) | Reseda luteola |
 | Färber-Knöterich | Persicaria tinctoria |
 | Färber-Meier | Asperula tinctoria |
+
+Der **Färberwaid** ist ein Kreuzblütler mit kleinen gelben Blüten, bläulich grünen Blättern und Schotenfrüchten. Aus ihm wird ein blauer Farbstoff gewonnen. [[dwwaid 1]]
 
 ### Stoffe zum Färben [[lkb 106]]
 Baumwolle, Wolle und Seide eignen sich unterschiedlich gut zum Färben.
@@ -75,6 +77,7 @@ Nach dem Teil der Pflanze unterscheidet man **Samenfasern** wie Baumwolle und **
 ### Ölpflanzen [[lkb 107]]
 Samen oder Früchte vieler Kulturpflanzen werden zur Ölproduktion verwendet, zum Beispiel von **Saat-Lein, Sonnenblume, Raps, Färberdistel (Saflor), Walnuss und Olive**.
 - Die Ölgewinnung ist in der Regel **sehr aufwändig** und erfordert hochwertige Pressen. Die Ausbeute ist eher gering: **5 kg Sonnenblumenkerne ergeben höchstens einen Liter Öl.**
+- Öl wird **mechanisch** durch Pressen von Samen und Nüssen oder mit **Lösungsmitteln** wie Hexan gewonnen. In der Industrie werden ölreiche Saaten gereinigt, zerkleinert und gepresst. Enthält der Presskuchen noch viel Öl (12 bis 25 %), löst man es mit Hexan heraus (**Extraktion**); das Lösungsmittel wird zurückgewonnen. Beim **Raffinieren** entfernt man aus dem Öl unerwünschte Schleim-, Farb- und Geruchsstoffe sowie freie Fettsäuren. [[ubabvt 76]]
 - Im Schulgarten können Beete mit **Saat-Lein, Raps, Saflor und Sonnenblumen** angelegt werden. **Oliven** lassen sich im Kübel kultivieren.
 - Der Ölgehalt von Früchten oder Samen lässt sich mit einer einfachen **Fettfleckprobe** nachweisen.
 

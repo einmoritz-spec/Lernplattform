@@ -5,7 +5,7 @@ klassen: 3, 4
 kurz: Kiemen und Sauerstoff, Fische im Winter, Räuber und Friedfische, Laichen und Wanderfische, Leitfische in Bach, Fluss und See.
 lehrplan: lsa-s34-vielfalt, he-s-natur, th15-s-6, pr-nawi-tb4, pr-nawi-tb5, pr-geo-tb2, pr-ls-nawi34
 bild: sachunterricht/tpw/fische/bachforelle.webp
-buch: tpw 46–48, 130–151, 9, 14, 19–21, 24–26 | gwf 50–59, 64–65, 74–75, 80–81 | spfried 1 | nabufisch 1 | bfnrlfi 1 | ubahydro 1 | nabubitt 1
+buch: tpw 46–48, 130–151, 9, 14, 19–21, 24–26 | gwf 50–59, 64–65, 74–75, 80–81 | spfried 1 | nabufisch 1 | bfnrlfi 1 | ubahydro 1 | nabubitt 1 | dwdsrogn 1 | dwdsmilc 1 | dwdslaic 1 | nabuforel 1
 schlagworte: Fische, Kiemen, Sauerstoff, Forelle, Karpfen, Raubfisch, Friedfisch, Laichen, Winter, Winterstarre, Lachs, Aal, Wanderfische, Fischtreppe, Leitfisch, Fischregion, Hecht, Zander, Barsch, Stichling, Regenbogenforelle, Angeln, feld Wasser
 feld: wasser
 ---
@@ -86,7 +86,7 @@ Die Bezeichnung **Friedfisch** kommt im Buch nicht vor. Friedfische sind pflanze
 Das Gleichgewicht im See beschreibt das Thema [Lebensraum Gewässer](#/thema/sachunterricht/gewaesser): Kleinfische wie Brachse und Rotauge sind Beute von Hecht, Zander, Wels und Fischadler. [[gwf 83]]
 
 ### Laichen und Brutpflege
-**Laich** sind die Eier der Fische. Die Porträts zeigen viele Wege:
+**Laich** sind die Eier der Fische. Fischeier heißen auch **Rogen**, ein weiblicher Fisch mit Eiern ist ein **Rogner**. [[dwdsrogn 1]] Den männlichen, besonders den geschlechtsreifen Fisch nennt man **Milchner**; die Samenflüssigkeit der Fische heißt **Milch**. [[dwdsmilc 1]] **Laichen** bedeutet, den Laich abzulegen. [[dwdslaic 1]] Bei den Forellen schlüpft die Brut nach sechs bis acht Wochen und lebt dann noch vier bis sechs Wochen im Kies von ihrem **Dottersack**, bevor sie beginnt, Insektenlarven und Krebstiere zu jagen. [[nabuforel 1]] Die Porträts zeigen viele Wege:
 - **Laichmulden im Kies:** Bachforellen-Weibchen schlagen mit dem Schwanz Mulden ins Kiesbett; die Larven bleiben etwa 20 Tage im Lückensystem zwischen den Steinen. [[tpw 130–131]]
 - **Laichzug flussaufwärts:** Barben ziehen von Mai bis Juli in Scharen flussaufwärts und laichen über flachen Kiesstrecken mit starker Strömung. Elritzen wandern im Frühling kurz bachaufwärts bzw. ans Seeufer. [[tpw 134–135]] [[tpw 138–139]]
 - **Eier an Pflanzen oder Steinen:** Rotauge (klebrige Eier an Wasserpflanzen), Gründling (Mai–Juni; Männchen mit Laichausschlag, Eier klumpenweise an Steinen und Pflanzen). [[tpw 136–139]]

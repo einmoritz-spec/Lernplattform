@@ -6,7 +6,7 @@ kurz: Was ein Samen zum Keimen braucht, wie man richtig sät und Pflanzen vorzie
 lehrplan: th26-sg-4, th10-sg-2, pr-nawi-tb4, pr-nawi-tb5, pr-nawi-dah2
 bild: schulgarten/keimung.svg
 laender: th
-buch: lkb 32–36 | mat 1.10–1.11, 5.1–5.3 | gaf 18, 41, 43 | spsruhe 1 | dwdlex 1 | ods 7
+buch: lkb 32–36 | mat 1.10–1.11, 5.1–5.3 | gaf 18, 41, 43 | spsruhe 1 | dwdlex 1 | ods 7 | spsakei 1
 schlagworte: Samen, Saatgut, Keimung, Keimling, Keimblätter, Aussaat, Saattiefe, Reihensaat, Breitsaat, Vorziehen, Pikieren, Lichtkeimer, Dunkelkeimer, Kresse, Bohne
 ---
 ## Sachinfo
@@ -17,6 +17,8 @@ Viele Sommerblumen und Gemüsearten sind **einjährig**: Sie durchlaufen in eine
 Der trockene Samen enthält den pflanzlichen Embryo im Zustand ruhenden Lebens. Für die meisten Pflanzen braucht er zum Keimen **Wasser**, eine bestimmte **Temperatur** und **Luftsauerstoff**. Es gibt **Wärme- und Kältekeimer** sowie **Licht- und Dunkelkeimer**; Angaben dazu stehen auf den Samentüten oder lassen sich mit den Stichworten „Aussaat“ oder „Keimbedingungen“ und dem Pflanzennamen im Internet finden. Lichtkeimer wie Basilikum, Sellerie oder Männertreu bleiben unbedeckt, alle anderen werden etwa fingerdick mit Erde bedeckt, größere Samen noch etwas tiefer. Aus dem Nährstoffvorrat im Samen bilden sich zuerst die Grundorgane: **Wurzel**, dann **Sprossachse**, dann **Blätter**. Erst danach ernährt sich die Pflanze selbst durch Fotosynthese (**Autotrophie**). Samen haben ein „Verfallsdatum“, das selten mit dem Aufdruck auf der Tüte übereinstimmt. Die **Keimschutzpackung**, in der Saatgut verkauft wird, verhindert den Gasaustausch, sodass die Samen in der Regel länger keimfähig bleiben. [[lkb 53]]
 
 Äußerlich beginnt die Keimung so: Der Samen nimmt Wasser auf, die **Keimwurzel** durchbricht die Samenschale, und die Keimpflanze entwickelt sich. [[lkb 51]] Bei der Wasseraufnahme quillt die Stärke im Samen, sodass die Samenschale aufreißt. [[ods 7]]
+
+Nach der Wasseraufnahme werden im Samen vorhandene **Enzyme** aktiv und bauen die Reservestoffe ab. Davon lebt der Keimling, bis er selbst Fotosynthese betreibt. Pflanzenhormone steuern den Vorgang: **Gibberelline** fördern das Wachstum, **Abscisinsäure** hemmt die Keimung und erhält die Samenruhe. [[spsakei 1]]
 
 Die **Samenruhe** ist ein Ruhezustand, der nach der Ausbildung des Embryos mit dem Wasserverlust des Samens beginnt, je nach Art verschieden lang dauert und mit der Keimung endet. Fehlen nur äußere Bedingungen wie Wasser, spricht man von **exogener** Samenruhe. Keimt ein Samen trotz günstiger Bedingungen nicht, liegt eine **endogene** Samenruhe (**Dormanz**) vor. Sie geht vom Embryo aus, der etwa noch unreif ist oder Hemmstoffe enthält, oder von einer Samenschale, die Wasser oder Sauerstoff nicht durchlässt. Beendet wird sie je nach Art zum Beispiel durch eine Kälteperiode im gequollenen Zustand (**Stratifikation**) oder durch Licht. [[spsruhe 1]] Auch Pflanzenhormone beeinflussen die Samenruhe und das Keimverhalten. [[lkb 146]]
 

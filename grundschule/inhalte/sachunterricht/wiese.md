@@ -5,7 +5,7 @@ klassen: 1, 2
 kurz: Gräser, Wiesenblumen, Insekten und Kleintiere – die Wiese als Lebensgemeinschaft.
 lehrplan: lsa-s34-vielfalt, he-s-natur, th26-s-2, th15-s-6, pr-nawi-tb4, pr-nawi-tb5
 bild: sachunterricht/wiese.svg
-buch: bfp 15 | lkb 12, 78, 127, 133 | nlgazk 1 | kill09 98–102 | hewies 2–3 | lnvbr 10–11 | laf 30 | blaseio15 82 | spwie 1 | spsue 1 | spint 1 | ubagru 1 | spast 1 | nabumahd 1
+buch: bfp 15 | lkb 12, 78, 127, 133 | nlgazk 1 | kill09 98–102 | hewies 2–3 | lnvbr 10–11 | laf 30 | blaseio15 82 | spwie 1 | spsue 1 | spint 1 | ubagru 1 | spast 1 | nabumahd 1 | nabheup 1 | spholo 1
 schlagworte: Wiese, Gräser, Löwenzahn, Gänseblümchen, Klee, Margerite, Insekten, Heuschrecke, Schmetterling, Regenwurm, Mähen, Blühwiese, Becherlupe
 ---
 ## Sachinfo
@@ -25,6 +25,8 @@ Eine Wiese hat **Stockwerke** mit eigenen Bewohnern. Unten ist es relativ feucht
 - **Bodenschicht** (Wurzelschicht, der „Keller“): Bodentiere und Pilze zersetzen totes Pflanzenmaterial zu Humus [[hewies 2–3]]
 
 Auf Äckern, Weiden und Wiesen leben auch **Feldhase, Feldmaus und Feldlerche**. [[laf 30]]
+
+Insekten entwickeln sich auf zwei Wegen. Beim Grünen Heupferd, einer Heuschrecke, schlüpfen aus den Eiern **Larven**, die sich mehrfach häuten und dabei dem erwachsenen Tier immer ähnlicher werden. [[nabheup 1]] Bei der **vollkommenen Verwandlung** folgt dagegen auf die Larve eine **Puppe**, in der der Körper grundlegend umgebaut wird, bevor das erwachsene Insekt schlüpft. [[spholo 1]]
 
 ### Nahrungsbeziehungen und Stoffkreislauf
 Die Pflanzen sind die **Produzenten**: Sie bauen mit Sonnenenergie Biomasse auf. Von ihr leben die **Konsumenten**: Pflanzenfresser wie Raupen, Schnecken oder Zikaden (Konsumenten 1. Ordnung) und räuberische Tiere wie Spinnen, Laufkäfer oder Singvögel (2. Ordnung), die wiederum von Greifvögeln oder Mardern gefressen werden können (3. Ordnung). **Destruenten** wie Bakterien und Pilze bauen abgestorbene organische Substanz zu Kohlenstoffdioxid, Wasser und Mineralstoffen ab, die den Pflanzen wieder zur Verfügung stehen. [[lkb 133]]

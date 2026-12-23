@@ -47003,5 +47003,1356 @@
       "ohneJahr": true
     },
     "web": true
+  },
+  {
+    "id": "bpbemil",
+    "kurz": "Reich: Emil und die Detektive",
+    "titel": "Emil und die Detektive",
+    "autoren": "Reich, U.",
+    "verlag": "Bundeszentrale für politische Bildung",
+    "jahr": "2010",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.bpb.de/lernen/filmbildung/filmkanon/43544/emil-und-die-detektive/",
+    "apa": {
+      "url": "https://www.bpb.de/lernen/filmbildung/filmkanon/43544/emil-und-die-detektive/",
+      "zusatz": "abgerufen am 23.12.2026",
+      "autoren": [
+        "Reich, U."
+      ],
+      "verlag": "Bundeszentrale für politische Bildung"
+    },
+    "web": true
+  },
+  {
+    "id": "dwvirgel",
+    "kurz": "DWDS Etymologisches Wörterbuch: Virgel",
+    "titel": "Virgel",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "1993",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Virgel",
+    "apa": {
+      "url": "https://www.dwds.de/wb/Virgel",
+      "zusatz": "Etymologisches Wörterbuch des Deutschen; abgerufen am 23.12.2026",
+      "verlag": "Digitales Wörterbuch der deutschen Sprache",
+      "org": "Pfeifer, W. u. a."
+    },
+    "web": true
+  },
+  {
+    "id": "dwkomma",
+    "kurz": "DWDS Etymologisches Wörterbuch: Komma",
+    "titel": "Komma",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "1993",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/etymwb/Komma",
+    "apa": {
+      "url": "https://www.dwds.de/wb/etymwb/Komma",
+      "zusatz": "Etymologisches Wörterbuch des Deutschen; abgerufen am 23.12.2026",
+      "verlag": "Digitales Wörterbuch der deutschen Sprache",
+      "org": "Pfeifer, W. u. a."
+    },
+    "web": true
+  },
+  {
+    "id": "philipp25",
+    "kurz": "Philipp: Lesen digital",
+    "titel": "Lesen digital. Komponenten und Prozesse einer sich wandelnden Kompetenz",
+    "autoren": "Philipp, M.",
+    "verlag": "Beltz Juventa",
+    "jahr": "2025",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 660,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.pedocs.de/volltexte/2025/33093/pdf/Philipp_2025_Lesen_digital_Komponenten_und_Prozesse.pdf",
+    "apa": {
+      "url": "https://www.pedocs.de/volltexte/2025/33093/pdf/Philipp_2025_Lesen_digital_Komponenten_und_Prozesse.pdf",
+      "zusatz": "abgerufen am 23.12.2026",
+      "autoren": [
+        "Philipp, M."
+      ],
+      "verlag": "Beltz Juventa"
+    },
+    "web": true
+  },
+  {
+    "id": "bpbbazil",
+    "kurz": "Bazil: Politische Sprache",
+    "titel": "Politische Sprache: Zeichen und Zunge der Macht",
+    "autoren": "Bazil, V.",
+    "verlag": "Aus Politik und Zeitgeschichte 8/2010, Bundeszentrale für politische Bildung",
+    "jahr": "2010",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 4,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.bpb.de/medien/32960/F2ZIO9.pdf",
+    "apa": {
+      "url": "https://www.bpb.de/medien/32960/F2ZIO9.pdf",
+      "zusatz": "abgerufen am 23.12.2026",
+      "autoren": [
+        "Bazil, V."
+      ],
+      "verlag": "Aus Politik und Zeitgeschichte 8/2010, Bundeszentrale für politische Bildung"
+    },
+    "web": true
+  },
+  {
+    "id": "dwwinkm",
+    "kurz": "DWDS: Winkelmesser",
+    "titel": "Winkelmesser",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Winkelmesser",
+    "apa": {
+      "url": "https://www.dwds.de/wb/Winkelmesser",
+      "zusatz": "abgerufen am 23.12.2026",
+      "org": "DWDS",
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "dwminute",
+    "kurz": "DWDS Etymologisches Wörterbuch: Minute",
+    "titel": "Minute",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "1993",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/etymwb/Minute",
+    "apa": {
+      "url": "https://www.dwds.de/wb/etymwb/Minute",
+      "zusatz": "Etymologisches Wörterbuch des Deutschen; abgerufen am 23.12.2026",
+      "verlag": "Digitales Wörterbuch der deutschen Sprache",
+      "org": "Pfeifer, W. u. a."
+    },
+    "web": true
+  },
+  {
+    "id": "dwsekund",
+    "kurz": "DWDS Etymologisches Wörterbuch: Sekunde",
+    "titel": "Sekunde",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "1993",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/etymwb/Sekunde",
+    "apa": {
+      "url": "https://www.dwds.de/wb/etymwb/Sekunde",
+      "zusatz": "Etymologisches Wörterbuch des Deutschen; abgerufen am 23.12.2026",
+      "verlag": "Digitales Wörterbuch der deutschen Sprache",
+      "org": "Pfeifer, W. u. a."
+    },
+    "web": true
+  },
+  {
+    "id": "nabubmol",
+    "kurz": "NABU: Bergmolch",
+    "titel": "Leuchtende Farben: Artenporträt Bergmolch",
+    "autoren": "",
+    "verlag": "NABU",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.nabu.de/tiere-und-pflanzen/amphibien-und-reptilien/amphibien/artenportraets/25926.html",
+    "apa": {
+      "org": "NABU",
+      "zusatz": "abgerufen am 23.12.2026",
+      "url": "https://www.nabu.de/tiere-und-pflanzen/amphibien-und-reptilien/amphibien/artenportraets/25926.html",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "dwdtm9120",
+    "kurz": "DWD: Temperaturmittel 1991–2020",
+    "titel": "Lufttemperatur: vieljährige Mittelwerte 1991–2020",
+    "autoren": "",
+    "verlag": "Deutscher Wetterdienst",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwd.de/DE/leistungen/klimadatendeutschland/mittelwerte/temp_9120_SV_html.html?view=nasPublication&nn=16102",
+    "apa": {
+      "org": "Deutscher Wetterdienst",
+      "verlag": "Deutscher Wetterdienst",
+      "zusatz": "abgerufen am 23.12.2026",
+      "url": "https://www.dwd.de/DE/leistungen/klimadatendeutschland/mittelwerte/temp_9120_SV_html.html?view=nasPublication&nn=16102",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "dwdjahr25",
+    "kurz": "DWD: Deutschlandwetter im Jahr 2025",
+    "titel": "Deutschlandwetter im Jahr 2025 [Pressemitteilung]",
+    "autoren": "",
+    "verlag": "Deutscher Wetterdienst",
+    "jahr": "2025",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 7,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwd.de/DE/presse/pressemitteilungen/DE/2025/20251230_pm_jahr-2025.pdf?__blob=publicationFile&v=4",
+    "apa": {
+      "org": "Deutscher Wetterdienst",
+      "verlag": "Deutscher Wetterdienst",
+      "zusatz": "30.12.2025; abgerufen am 23.12.2026",
+      "url": "https://www.dwd.de/DE/presse/pressemitteilungen/DE/2025/20251230_pm_jahr-2025.pdf?__blob=publicationFile&v=4"
+    },
+    "web": true
+  },
+  {
+    "id": "ubapevab",
+    "kurz": "UBA: PEV nach Energieträgern (Abbildung)",
+    "titel": "Primärenergieverbrauch nach Energieträgern 1990 und 2024 [Abbildung]",
+    "autoren": "",
+    "verlag": "Umweltbundesamt",
+    "jahr": "2025",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.umweltbundesamt.de/system/files/medien/384/bilder/dateien/3_abb_pev-energietraeger_2025-12-18.pdf",
+    "apa": {
+      "org": "Umweltbundesamt",
+      "verlag": "Umweltbundesamt",
+      "zusatz": "abgerufen am 23.12.2026",
+      "url": "https://www.umweltbundesamt.de/system/files/medien/384/bilder/dateien/3_abb_pev-energietraeger_2025-12-18.pdf"
+    },
+    "web": true
+  },
+  {
+    "id": "dwdampfm",
+    "kurz": "DWDS: Dampfmaschine",
+    "titel": "Dampfmaschine",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Dampfmaschine",
+    "apa": {
+      "org": "Digitales Wörterbuch der deutschen Sprache",
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "abgerufen am 23.12.2026",
+      "url": "https://www.dwds.de/wb/Dampfmaschine",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "dwpleuel",
+    "kurz": "DWDS: Pleuelstange",
+    "titel": "Pleuelstange",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Pleuelstange",
+    "apa": {
+      "org": "Digitales Wörterbuch der deutschen Sprache",
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "abgerufen am 23.12.2026",
+      "url": "https://www.dwds.de/wb/Pleuelstange",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "dwglueh",
+    "kurz": "DWDS: Glühlampe",
+    "titel": "Glühlampe",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Gl%C3%BChlampe",
+    "apa": {
+      "org": "Digitales Wörterbuch der deutschen Sprache",
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "abgerufen am 23.12.2026",
+      "url": "https://www.dwds.de/wb/Gl%C3%BChlampe",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "dwtel",
+    "kurz": "DWDS: Telefon",
+    "titel": "Telefon",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Telefon",
+    "apa": {
+      "org": "Digitales Wörterbuch der deutschen Sprache",
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "abgerufen am 23.12.2026",
+      "url": "https://www.dwds.de/wb/Telefon",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "dwmikro",
+    "kurz": "DWDS: Mikrofon",
+    "titel": "Mikrofon",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Mikrofon",
+    "apa": {
+      "org": "Digitales Wörterbuch der deutschen Sprache",
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "abgerufen am 23.12.2026",
+      "url": "https://www.dwds.de/wb/Mikrofon",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "dwlautsp",
+    "kurz": "DWDS: Lautsprecher",
+    "titel": "Lautsprecher",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Lautsprecher",
+    "apa": {
+      "org": "Digitales Wörterbuch der deutschen Sprache",
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "abgerufen am 23.12.2026",
+      "url": "https://www.dwds.de/wb/Lautsprecher",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "dwdsrogn",
+    "kurz": "DWDS: Rogner",
+    "titel": "Rogner",
+    "autoren": "",
+    "verlag": "Digitales Wörterbuch der deutschen Sprache (DWDS)",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Rogner",
+    "apa": {
+      "org": "Digitales Wörterbuch der deutschen Sprache (DWDS)",
+      "zusatz": "abgerufen am 23.12.2026",
+      "url": "https://www.dwds.de/wb/Rogner",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "dwdsmilc",
+    "kurz": "DWDS: Milchner",
+    "titel": "Milchner",
+    "autoren": "",
+    "verlag": "Digitales Wörterbuch der deutschen Sprache (DWDS)",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Milchner",
+    "apa": {
+      "org": "Digitales Wörterbuch der deutschen Sprache (DWDS)",
+      "zusatz": "abgerufen am 23.12.2026",
+      "url": "https://www.dwds.de/wb/Milchner",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "dwdslaic",
+    "kurz": "DWDS: laichen",
+    "titel": "laichen",
+    "autoren": "",
+    "verlag": "Digitales Wörterbuch der deutschen Sprache (DWDS)",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/laichen",
+    "apa": {
+      "org": "Digitales Wörterbuch der deutschen Sprache (DWDS)",
+      "zusatz": "abgerufen am 23.12.2026",
+      "url": "https://www.dwds.de/wb/laichen",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "nabuforel",
+    "kurz": "NABU: Forellen",
+    "titel": "Die Forellen",
+    "autoren": "",
+    "verlag": "NABU",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.nabu.de/tiere-und-pflanzen/sonstige-arten/fische/15403.html",
+    "apa": {
+      "org": "NABU",
+      "zusatz": "abgerufen am 23.12.2026",
+      "url": "https://www.nabu.de/tiere-und-pflanzen/sonstige-arten/fische/15403.html",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "dwdksb",
+    "kurz": "Maier 2009: Klima und Landwirtschaft",
+    "titel": "Das Klima und die Landwirtschaft (Klimastatusbericht 2009)",
+    "autoren": "Maier, H.",
+    "verlag": "Deutscher Wetterdienst",
+    "jahr": "2009",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 6,
+    "versatz": -5,
+    "drive": "",
+    "pdf": "https://www.dwd.de/DE/leistungen/klimastatusbericht/publikationen/ksb2009_pdf/artikel1.pdf?__blob=publicationFile&v=1",
+    "apa": {
+      "url": "https://www.dwd.de/DE/leistungen/klimastatusbericht/publikationen/ksb2009_pdf/artikel1.pdf?__blob=publicationFile&v=1",
+      "zusatz": "abgerufen am 23.12.2026",
+      "autoren": [
+        "Maier, H."
+      ],
+      "verlag": "Deutscher Wetterdienst"
+    },
+    "web": true
+  },
+  {
+    "id": "dwpromet",
+    "kurz": "Menzel 2007: Phänologische Modelle",
+    "titel": "Phänologische Modelle (promet 33, Heft 1/2)",
+    "autoren": "Menzel, A.",
+    "verlag": "Deutscher Wetterdienst",
+    "jahr": "2007",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 82,
+    "versatz": 2,
+    "drive": "",
+    "pdf": "https://www.dwd.de/DE/leistungen/pbfb_verlag_promet/pdf_promethefte/33_1_2_pdf.pdf?__blob=publicationFile&v=3",
+    "apa": {
+      "url": "https://www.dwd.de/DE/leistungen/pbfb_verlag_promet/pdf_promethefte/33_1_2_pdf.pdf?__blob=publicationFile&v=3",
+      "zusatz": "abgerufen am 23.12.2026",
+      "autoren": [
+        "Menzel, A."
+      ],
+      "verlag": "Deutscher Wetterdienst"
+    },
+    "web": true
+  },
+  {
+    "id": "dwgewaes",
+    "kurz": "DWDS: Gewässer",
+    "titel": "Gewässer",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Gew%C3%A4sser",
+    "apa": {
+      "org": "Digitales Wörterbuch der deutschen Sprache",
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "abgerufen am 23.12.2026",
+      "url": "https://www.dwds.de/wb/Gew%C3%A4sser",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "bpbwasg",
+    "kurz": "Reinhold: Tiere, Menschen und Umwelt",
+    "titel": "Was geht? Das Heft über Tiere, Menschen und Umwelt",
+    "autoren": "Reinhold, K.",
+    "verlag": "Bundeszentrale für politische Bildung",
+    "jahr": "2022",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 26,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.bpb.de/system/files/dokument_pdf/BPB_Wasgeht_Tier_SH_web_einzeln_0.pdf",
+    "apa": {
+      "autoren": [
+        "Reinhold, K."
+      ],
+      "verlag": "Bundeszentrale für politische Bildung",
+      "zusatz": "EINS 22; abgerufen am 23.12.2026",
+      "url": "https://www.bpb.de/system/files/dokument_pdf/BPB_Wasgeht_Tier_SH_web_einzeln_0.pdf"
+    },
+    "web": true
+  },
+  {
+    "id": "dwdsdomz",
+    "kurz": "DWDS: Domestizierung",
+    "titel": "Domestizierung",
+    "autoren": "",
+    "verlag": "Digitales Wörterbuch der deutschen Sprache (DWDS)",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Domestizierung",
+    "apa": {
+      "org": "Digitales Wörterbuch der deutschen Sprache (DWDS)",
+      "zusatz": "abgerufen am 23.12.2026",
+      "url": "https://www.dwds.de/wb/Domestizierung",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "dwdsfac",
+    "kurz": "DWDS: Facettenauge",
+    "titel": "Facettenauge",
+    "autoren": "",
+    "verlag": "Digitales Wörterbuch der deutschen Sprache (DWDS)",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Facettenauge",
+    "apa": {
+      "org": "Digitales Wörterbuch der deutschen Sprache (DWDS)",
+      "zusatz": "abgerufen am 23.12.2026",
+      "url": "https://www.dwds.de/wb/Facettenauge",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "nabumosa",
+    "kurz": "NABU: Blaugrüne Mosaikjungfer",
+    "titel": "Die Blaugrüne Mosaikjungfer im Porträt",
+    "autoren": "",
+    "verlag": "NABU",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.nabu.de/tiere-und-pflanzen/insekten-und-spinnen/libellen/24350.html",
+    "apa": {
+      "org": "NABU",
+      "zusatz": "abgerufen am 23.12.2026",
+      "url": "https://www.nabu.de/tiere-und-pflanzen/insekten-und-spinnen/libellen/24350.html",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "valtin20",
+    "kurz": "Valtin 2020: Freundschaft und Streit",
+    "titel": "Zur Entwicklung sozialkognitiver und moralischer Konzepte II. Was Kinder und Jugendliche über Freundschaft und Streit denken",
+    "autoren": "Valtin, R.",
+    "verlag": "peDOCS",
+    "jahr": "2020",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 116,
+    "versatz": 1,
+    "drive": "",
+    "pdf": "https://www.pedocs.de/volltexte/2020/20441/pdf/Valtin_2020_Was_Kinder_und_Jugendliche.pdf",
+    "apa": {
+      "autoren": [
+        "Valtin, R."
+      ],
+      "verlag": "peDOCS",
+      "zusatz": "Berlin; DOI 10.25656/01:20441",
+      "url": "https://www.pedocs.de/volltexte/2020/20441/pdf/Valtin_2020_Was_Kinder_und_Jugendliche.pdf"
+    },
+    "web": true
+  },
+  {
+    "id": "ubamzb",
+    "kurz": "Schmidt-Kloiber u. a.: Typisierung der Makrofauna",
+    "titel": "Ökologische Typisierung der aquatischen Makrofauna und Flora Deutschlands",
+    "autoren": "Schmidt-Kloiber, A.; Hartmann, A.; Vogl, R.",
+    "verlag": "Umweltbundesamt",
+    "jahr": "2021",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 52,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.umweltbundesamt.de/system/files/medien/479/publikationen/texte_139-2021_oekologische_typisierung_der_aquatischen_makrofauna_und_flora_deutschlands.pdf",
+    "apa": {
+      "autoren": [
+        "Schmidt-Kloiber, A.",
+        "Hartmann, A.",
+        "Vogl, R."
+      ],
+      "verlag": "Umweltbundesamt",
+      "zusatz": "TEXTE 139/2021; abgerufen am 23.12.2026",
+      "url": "https://www.umweltbundesamt.de/system/files/medien/479/publikationen/texte_139-2021_oekologische_typisierung_der_aquatischen_makrofauna_und_flora_deutschlands.pdf"
+    },
+    "web": true
+  },
+  {
+    "id": "ubaneo",
+    "kurz": "Geiter u. a.: Neozoen in Deutschland",
+    "titel": "Bestandsaufnahme und Bewertung von Neozoen in Deutschland",
+    "autoren": "Geiter, O.; Homma, S.; Kinzelbach, R.",
+    "verlag": "Umweltbundesamt",
+    "jahr": "2002",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 307,
+    "versatz": 10,
+    "drive": "",
+    "pdf": "https://www.umweltbundesamt.de/system/files/medien/publikation/long/2141.pdf",
+    "apa": {
+      "autoren": [
+        "Geiter, O.",
+        "Homma, S.",
+        "Kinzelbach, R."
+      ],
+      "verlag": "Umweltbundesamt",
+      "zusatz": "Texte 25/02; abgerufen am 23.12.2026",
+      "url": "https://www.umweltbundesamt.de/system/files/medien/publikation/long/2141.pdf"
+    },
+    "web": true
+  },
+  {
+    "id": "spcasein",
+    "kurz": "Lexikon der Ernährung: Caseine",
+    "titel": "Caseine",
+    "autoren": "",
+    "verlag": "Spektrum Akademischer Verlag, Heidelberg",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.spektrum.de/lexikon/ernaehrung/caseine/1546",
+    "apa": {
+      "org": "Lexikon der Ernährung",
+      "verlag": "Spektrum Akademischer Verlag, Heidelberg",
+      "zusatz": "Online-Ausgabe auf spektrum.de; abgerufen am 23.12.2026",
+      "url": "https://www.spektrum.de/lexikon/ernaehrung/caseine/1546",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "spnutz",
+    "kurz": "Lexikon der Biologie: Nutzpflanzen",
+    "titel": "Nutzpflanzen",
+    "autoren": "",
+    "verlag": "Spektrum Akademischer Verlag, Heidelberg",
+    "jahr": "1999",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.spektrum.de/lexikon/biologie/nutzpflanzen/47047",
+    "apa": {
+      "url": "https://www.spektrum.de/lexikon/biologie/nutzpflanzen/47047",
+      "zusatz": "Online-Ausgabe auf spektrum.de; abgerufen am 23.12.2026",
+      "org": "Lexikon der Biologie",
+      "verlag": "Spektrum Akademischer Verlag, Heidelberg"
+    },
+    "web": true
+  },
+  {
+    "id": "spfrucht",
+    "kurz": "Kompaktlexikon der Biologie: Frucht",
+    "titel": "Frucht",
+    "autoren": "",
+    "verlag": "Spektrum Akademischer Verlag, Heidelberg",
+    "jahr": "2001",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.spektrum.de/lexikon/biologie-kompakt/frucht/4416",
+    "apa": {
+      "url": "https://www.spektrum.de/lexikon/biologie-kompakt/frucht/4416",
+      "zusatz": "Online-Ausgabe auf spektrum.de; abgerufen am 23.12.2026",
+      "org": "Kompaktlexikon der Biologie",
+      "verlag": "Spektrum Akademischer Verlag, Heidelberg"
+    },
+    "web": true
+  },
+  {
+    "id": "dwhaufen",
+    "kurz": "DWDS: Haufendorf",
+    "titel": "Haufendorf",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Haufendorf",
+    "apa": {
+      "org": "Digitales Wörterbuch der deutschen Sprache",
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "abgerufen am 23.12.2026",
+      "url": "https://www.dwds.de/wb/Haufendorf",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "dwstrdorf",
+    "kurz": "DWDS: Straßendorf",
+    "titel": "Straßendorf",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Stra%C3%9Fendorf",
+    "apa": {
+      "org": "Digitales Wörterbuch der deutschen Sprache",
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "abgerufen am 23.12.2026",
+      "url": "https://www.dwds.de/wb/Stra%C3%9Fendorf",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "dwangerd",
+    "kurz": "DWDS: Angerdorf",
+    "titel": "Angerdorf",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Angerdorf",
+    "apa": {
+      "org": "Digitales Wörterbuch der deutschen Sprache",
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "abgerufen am 23.12.2026",
+      "url": "https://www.dwds.de/wb/Angerdorf",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "dwanger",
+    "kurz": "DWDS: Anger",
+    "titel": "Anger",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Anger",
+    "apa": {
+      "org": "Digitales Wörterbuch der deutschen Sprache",
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "abgerufen am 23.12.2026",
+      "url": "https://www.dwds.de/wb/Anger",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "bpbschott",
+    "kurz": "Schott 2017: Europäische Stadt",
+    "titel": "Kleine Geschichte der europäischen Stadt",
+    "autoren": "Schott, D.",
+    "verlag": "Bundeszentrale für politische Bildung",
+    "jahr": "2017",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.bpb.de/shop/zeitschriften/apuz/260058/kleine-geschichte-der-europaeischen-stadt/",
+    "apa": {
+      "autoren": [
+        "Schott, D."
+      ],
+      "verlag": "Bundeszentrale für politische Bildung",
+      "zusatz": "Aus Politik und Zeitgeschichte, 24.11.2017; abgerufen am 23.12.2026",
+      "url": "https://www.bpb.de/shop/zeitschriften/apuz/260058/kleine-geschichte-der-europaeischen-stadt/"
+    },
+    "web": true
+  },
+  {
+    "id": "spmono",
+    "kurz": "Lexikon der Biologie: Einkeimblättrige Pflanzen",
+    "titel": "Einkeimblättrige Pflanzen",
+    "autoren": "",
+    "verlag": "Spektrum Akademischer Verlag, Heidelberg",
+    "jahr": "1999",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.spektrum.de/lexikon/biologie/einkeimblaettrige-pflanzen/20383",
+    "apa": {
+      "url": "https://www.spektrum.de/lexikon/biologie/einkeimblaettrige-pflanzen/20383",
+      "zusatz": "Online-Ausgabe auf spektrum.de; abgerufen am 23.12.2026",
+      "org": "Lexikon der Biologie",
+      "verlag": "Spektrum Akademischer Verlag, Heidelberg"
+    },
+    "web": true
+  },
+  {
+    "id": "ubaknall",
+    "kurz": "UBA 2008: Knall und Schall",
+    "titel": "Knall und Schall. Physikalische & biologische Phänomene im Ohr beim Hören",
+    "autoren": "Neyen, S.",
+    "verlag": "Umweltbundesamt",
+    "jahr": "2008",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 36,
+    "versatz": 2,
+    "drive": "",
+    "pdf": "https://www.umweltbundesamt.de/system/files/medien/publikation/long/3683.pdf",
+    "apa": {
+      "autoren": [
+        "Neyen, S."
+      ],
+      "verlag": "Umweltbundesamt",
+      "zusatz": "abgerufen am 23.12.2026",
+      "url": "https://www.umweltbundesamt.de/system/files/medien/publikation/long/3683.pdf"
+    },
+    "web": true
+  },
+  {
+    "id": "dguvbus",
+    "kurz": "DGUV Information 202-046: Mit dem Bus zur Schule",
+    "titel": "Mit dem Bus zur Schule (DGUV Information 202-046)",
+    "autoren": "",
+    "verlag": "DGUV",
+    "jahr": "2024",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 20,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://publikationen.dguv.de/widgets/pdf/download/article/1408",
+    "apa": {
+      "org": "Deutsche Gesetzliche Unfallversicherung",
+      "verlag": "DGUV",
+      "zusatz": "abgerufen am 23.12.2026",
+      "url": "https://publikationen.dguv.de/widgets/pdf/download/article/1408"
+    },
+    "web": true
+  },
+  {
+    "id": "dwelast",
+    "kurz": "DWDS: Elastomer",
+    "titel": "Elastomer",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Elastomer",
+    "apa": {
+      "org": "Digitales Wörterbuch der deutschen Sprache",
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "zusatz": "abgerufen am 23.12.2026",
+      "url": "https://www.dwds.de/wb/Elastomer",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "dwdsluft",
+    "kurz": "DWDS: Luftsack",
+    "titel": "Luftsack",
+    "autoren": "",
+    "verlag": "Digitales Wörterbuch der deutschen Sprache (DWDS)",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Luftsack",
+    "apa": {
+      "org": "Digitales Wörterbuch der deutschen Sprache (DWDS)",
+      "zusatz": "abgerufen am 23.12.2026",
+      "url": "https://www.dwds.de/wb/Luftsack",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "ubaklaer",
+    "kurz": "UBA: Öffentliche Abwasserentsorgung",
+    "titel": "Öffentliche Abwasserentsorgung",
+    "autoren": "",
+    "verlag": "Umweltbundesamt",
+    "jahr": "2026",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.umweltbundesamt.de/daten/wasser/wasserwirtschaft/oeffentliche-abwasserentsorgung",
+    "apa": {
+      "org": "Umweltbundesamt",
+      "verlag": "Umweltbundesamt",
+      "zusatz": "17.04.2026; abgerufen am 23.12.2026",
+      "url": "https://www.umweltbundesamt.de/daten/wasser/wasserwirtschaft/oeffentliche-abwasserentsorgung"
+    },
+    "web": true
+  },
+  {
+    "id": "nabheup",
+    "kurz": "NABU: Grünes Heupferd",
+    "titel": "Artenporträt Grünes Heupferd",
+    "autoren": "",
+    "verlag": "NABU (Naturschutzbund Deutschland)",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.nabu.de/tiere-und-pflanzen/insekten-und-spinnen/heuschrecken/24538.html",
+    "apa": {
+      "url": "https://www.nabu.de/tiere-und-pflanzen/insekten-und-spinnen/heuschrecken/24538.html",
+      "zusatz": "abgerufen am 23.12.2026",
+      "org": "NABU (Naturschutzbund Deutschland)",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "spholo",
+    "kurz": "Lexikon der Biologie: Holometabola",
+    "titel": "Holometabola",
+    "autoren": "",
+    "verlag": "Spektrum Akademischer Verlag, Heidelberg",
+    "jahr": "1999",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.spektrum.de/lexikon/biologie/holometabola/32259",
+    "apa": {
+      "url": "https://www.spektrum.de/lexikon/biologie/holometabola/32259",
+      "zusatz": "Online-Ausgabe auf spektrum.de; abgerufen am 23.12.2026",
+      "org": "Lexikon der Biologie",
+      "verlag": "Spektrum Akademischer Verlag, Heidelberg"
+    },
+    "web": true
+  },
+  {
+    "id": "giuhr",
+    "kurz": "IQWiG: Wie wird der Schlaf gesteuert?",
+    "titel": "Wie wird der Schlaf gesteuert?",
+    "autoren": "",
+    "verlag": "gesundheitsinformation.de",
+    "jahr": "2024",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.gesundheitsinformation.de/wie-wird-der-schlaf-gesteuert.html",
+    "apa": {
+      "org": "Institut für Qualität und Wirtschaftlichkeit im Gesundheitswesen",
+      "verlag": "gesundheitsinformation.de",
+      "zusatz": "aktualisiert am 03.07.2024; abgerufen am 23.12.2026",
+      "url": "https://www.gesundheitsinformation.de/wie-wird-der-schlaf-gesteuert.html"
+    },
+    "web": true
+  },
+  {
+    "id": "spsakei",
+    "kurz": "Kompaktlexikon der Biologie: Samenkeimung",
+    "titel": "Samenkeimung",
+    "autoren": "",
+    "verlag": "Spektrum Akademischer Verlag, Heidelberg",
+    "jahr": "2001",
+    "isbn": "",
+    "fach": "schulgarten",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.spektrum.de/lexikon/biologie-kompakt/samenkeimung/10194",
+    "apa": {
+      "url": "https://www.spektrum.de/lexikon/biologie-kompakt/samenkeimung/10194",
+      "zusatz": "Online-Ausgabe auf spektrum.de; abgerufen am 23.12.2026",
+      "org": "Kompaktlexikon der Biologie",
+      "verlag": "Spektrum Akademischer Verlag, Heidelberg"
+    },
+    "web": true
+  },
+  {
+    "id": "spzier",
+    "kurz": "Lexikon der Biologie: Zierpflanzen",
+    "titel": "Zierpflanzen",
+    "autoren": "",
+    "verlag": "Spektrum Akademischer Verlag, Heidelberg",
+    "jahr": "1999",
+    "isbn": "",
+    "fach": "schulgarten",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.spektrum.de/lexikon/biologie/zierpflanzen/71737",
+    "apa": {
+      "url": "https://www.spektrum.de/lexikon/biologie/zierpflanzen/71737",
+      "zusatz": "Online-Ausgabe auf spektrum.de; abgerufen am 23.12.2026",
+      "org": "Lexikon der Biologie",
+      "verlag": "Spektrum Akademischer Verlag, Heidelberg"
+    },
+    "web": true
+  },
+  {
+    "id": "ubabvt",
+    "kurz": "UBA: BVT-Merkblatt Nahrungsmittelindustrie",
+    "titel": "Merkblatt über die besten verfügbaren Techniken in der Nahrungsmittel-, Getränke- und Milchindustrie",
+    "autoren": "",
+    "verlag": "Umweltbundesamt, Dessau",
+    "jahr": "2005",
+    "isbn": "",
+    "fach": "schulgarten",
+    "seiten": 704,
+    "versatz": 60,
+    "drive": "",
+    "pdf": "https://www.umweltbundesamt.de/system/files/medien/419/dokumente/bvt_nahrungsmittelindustrie_vv.pdf",
+    "apa": {
+      "url": "https://www.umweltbundesamt.de/system/files/medien/419/dokumente/bvt_nahrungsmittelindustrie_vv.pdf",
+      "zusatz": "abgerufen am 23.12.2026",
+      "org": "Umweltbundesamt",
+      "verlag": "Umweltbundesamt, Dessau"
+    },
+    "web": true
+  },
+  {
+    "id": "dwwelk",
+    "kurz": "DWDS: welk",
+    "titel": "welk",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "schulgarten",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/welk",
+    "apa": {
+      "url": "https://www.dwds.de/wb/welk",
+      "zusatz": "abgerufen am 23.12.2026",
+      "org": "Digitales Wörterbuch der deutschen Sprache",
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "dwwaid",
+    "kurz": "DWDS: Waid",
+    "titel": "Waid",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "schulgarten",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Waid",
+    "apa": {
+      "url": "https://www.dwds.de/wb/Waid",
+      "zusatz": "abgerufen am 23.12.2026",
+      "org": "Digitales Wörterbuch der deutschen Sprache",
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "spspra",
+    "kurz": "Lexikon der Biologie: Sproßachse",
+    "titel": "Sproßachse",
+    "autoren": "",
+    "verlag": "Spektrum Akademischer Verlag, Heidelberg",
+    "jahr": "1999",
+    "isbn": "",
+    "fach": "schulgarten",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.spektrum.de/lexikon/biologie/sprossachse/63067",
+    "apa": {
+      "url": "https://www.spektrum.de/lexikon/biologie/sprossachse/63067",
+      "zusatz": "Online-Ausgabe auf spektrum.de; abgerufen am 23.12.2026",
+      "org": "Lexikon der Biologie",
+      "verlag": "Spektrum Akademischer Verlag, Heidelberg"
+    },
+    "web": true
+  },
+  {
+    "id": "spblatt",
+    "kurz": "Lexikon der Biologie: Blatt",
+    "titel": "Blatt",
+    "autoren": "",
+    "verlag": "Spektrum Akademischer Verlag, Heidelberg",
+    "jahr": "1999",
+    "isbn": "",
+    "fach": "schulgarten",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.spektrum.de/lexikon/biologie/blatt/9145",
+    "apa": {
+      "url": "https://www.spektrum.de/lexikon/biologie/blatt/9145",
+      "zusatz": "Online-Ausgabe auf spektrum.de; abgerufen am 23.12.2026",
+      "org": "Lexikon der Biologie",
+      "verlag": "Spektrum Akademischer Verlag, Heidelberg"
+    },
+    "web": true
+  },
+  {
+    "id": "sprankb",
+    "kurz": "Lexikon der Biologie: Rankenbewegungen",
+    "titel": "Rankenbewegungen",
+    "autoren": "",
+    "verlag": "Spektrum Akademischer Verlag, Heidelberg",
+    "jahr": "1999",
+    "isbn": "",
+    "fach": "schulgarten",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.spektrum.de/lexikon/biologie/rankenbewegungen/55621",
+    "apa": {
+      "url": "https://www.spektrum.de/lexikon/biologie/rankenbewegungen/55621",
+      "zusatz": "Online-Ausgabe auf spektrum.de; abgerufen am 23.12.2026",
+      "org": "Lexikon der Biologie",
+      "verlag": "Spektrum Akademischer Verlag, Heidelberg"
+    },
+    "web": true
+  },
+  {
+    "id": "spaether",
+    "kurz": "Lexikon der Biologie: etherische Öle",
+    "titel": "etherische Öle",
+    "autoren": "",
+    "verlag": "Spektrum Akademischer Verlag, Heidelberg",
+    "jahr": "1999",
+    "isbn": "",
+    "fach": "schulgarten",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.spektrum.de/lexikon/biologie/etherische-oele/22682",
+    "apa": {
+      "url": "https://www.spektrum.de/lexikon/biologie/etherische-oele/22682",
+      "zusatz": "Online-Ausgabe auf spektrum.de; abgerufen am 23.12.2026",
+      "org": "Lexikon der Biologie",
+      "verlag": "Spektrum Akademischer Verlag, Heidelberg"
+    },
+    "web": true
+  },
+  {
+    "id": "dwdlf6",
+    "kurz": "Löffler: Meteorologische Bodenmesstechnik",
+    "titel": "Meteorologische Bodenmesstechnik (Leitfäden für die Ausbildung im Deutschen Wetterdienst Nr. 6)",
+    "autoren": "Löffler, H.",
+    "verlag": "Selbstverlag des Deutschen Wetterdienstes",
+    "jahr": "2012",
+    "isbn": "",
+    "fach": "werken",
+    "seiten": 200,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwd.de/DE/leistungen/pbfb_verlag_leitfaeden/pdf_einzelbaende/leitfaden6_pdf.pdf?__blob=publicationFile&v=3",
+    "apa": {
+      "url": "https://www.dwd.de/DE/leistungen/pbfb_verlag_leitfaeden/pdf_einzelbaende/leitfaden6_pdf.pdf?__blob=publicationFile&v=3",
+      "zusatz": "abgerufen am 23.12.2026",
+      "autoren": [
+        "Löffler, H."
+      ],
+      "verlag": "Selbstverlag des Deutschen Wetterdienstes"
+    },
+    "web": true
+  },
+  {
+    "id": "dwpara",
+    "kurz": "DWDS: Parallaxe",
+    "titel": "Parallaxe",
+    "autoren": "",
+    "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+    "jahr": "",
+    "isbn": "",
+    "fach": "werken",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dwds.de/wb/Parallaxe",
+    "apa": {
+      "url": "https://www.dwds.de/wb/Parallaxe",
+      "zusatz": "abgerufen am 23.12.2026",
+      "org": "DWDS",
+      "verlag": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "bpbost315",
+    "kurz": "Osterhammel: Das 19. Jahrhundert",
+    "titel": "Das 19. Jahrhundert (1800–1914) (Informationen zur politischen Bildung 315)",
+    "autoren": "Osterhammel, J.",
+    "verlag": "Bundeszentrale für politische Bildung",
+    "jahr": "2012",
+    "isbn": "",
+    "fach": "werken",
+    "seiten": 84,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.bpb.de/system/files/dokument_pdf/19.%20Jahrhundert_Barrierefrei_5_optimiert.pdf",
+    "apa": {
+      "url": "https://www.bpb.de/system/files/dokument_pdf/19.%20Jahrhundert_Barrierefrei_5_optimiert.pdf",
+      "zusatz": "abgerufen am 23.12.2026",
+      "autoren": [
+        "Osterhammel, J."
+      ],
+      "verlag": "Bundeszentrale für politische Bildung"
+    },
+    "web": true
+  },
+  {
+    "id": "bpbindrev",
+    "kurz": "bpb Lexikon der Wirtschaft: industrielle Revolution",
+    "titel": "industrielle Revolution",
+    "autoren": "",
+    "verlag": "Bundeszentrale für politische Bildung",
+    "jahr": "",
+    "isbn": "",
+    "fach": "werken",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.bpb.de/nachschlagen/lexika/lexikon-der-wirtschaft/19719/industrielle-revolution",
+    "apa": {
+      "url": "https://www.bpb.de/nachschlagen/lexika/lexikon-der-wirtschaft/19719/industrielle-revolution",
+      "zusatz": "Lexikon der Wirtschaft; abgerufen am 23.12.2026",
+      "org": "Bundeszentrale für politische Bildung",
+      "verlag": "Bundeszentrale für politische Bildung",
+      "ohneJahr": true
+    },
+    "web": true
   }
 ]

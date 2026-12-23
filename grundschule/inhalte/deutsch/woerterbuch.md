@@ -6,7 +6,7 @@ kurz: Nach dem Abc ordnen, Wörter nachschlagen, Grundformen finden, digitale W�
 lehrplan: lsa-d12-strukturen, lsa-d34-rs, lsa-d34-strukturen, he-d-schreibnormen, th26-d-11, th26-d-betrachten, th10-d-8, kmk-d-sc2, kmk-d-su2
 bild: deutsch/woerterbuch.svg
 werkzeug: abc
-buch: gwb 3–7, 204–205 | ssf 44–58 | dwdswb 1 | dwdslem 1 | gramlexw 1 | dwdsabc 1 | rdrreg 31, 16, 17, 18 | dwdsdwb 1 | dwdswbs 1 | brekle05 1
+buch: gwb 3–7, 204–205 | ssf 44–58 | dwdswb 1 | dwdslem 1 | gramlexw 1 | dwdsabc 1 | rdrreg 31, 16, 17, 18 | dwdsdwb 1 | dwdswbs 1 | brekle05 1 | roeber15 303
 schlagworte: Alphabet, Abc, nachschlagen, Wörterbuch, Grundform, Leitwort, Haupteintrag, Nebeneintrag, Grundstufe, zerlegen, alphabetisch ordnen, Wörterliste, Duden
 ---
 ## Sachinfo
@@ -27,6 +27,8 @@ Alle 11 500 Wörter, die im Grundschulwörterbuch stehen, hat niemand im Kopf. M
 Die Norm der deutschen Schreibung wird durch den Regelteil und das **Amtliche Wörterverzeichnis** des Rats für deutsche Rechtschreibung festgelegt, die einander ergänzen. Die Schreibung vieler Einzelwörter lässt sich nur im Verzeichnis festhalten. [[rdrreg 16]] Das Verzeichnis ist alphabetisch angelegt, beschränkt sich auf den zentralen orthografischen Wortschatz und gibt Flexion und Bedeutung nur an, wenn die Rechtschreibung das verlangt. [[rdrreg 17]] An einigen Stellen weicht es von der strengen alphabetischen Ordnung ab, um zusammengehörige Formen gemeinsam zu zeigen. Eigennamen führt es in der Regel nicht auf. [[rdrreg 18]]
 
 ### Aus der Geschichte und digital
+Der Name **Duden** geht auf **Konrad Duden** zurück, von 1859 bis 1905 Lehrer und Direktor an Gymnasien. Er war maßgeblich an dem Regelwerk der 2. Orthographischen Konferenz von 1901 beteiligt und hatte schon zuvor Regelwerke verfasst. [[roeber15 303]]
+
 Das umfangreichste je gedruckte Wörterbuch des Deutschen ist das **Deutsche Wörterbuch** von Jacob und Wilhelm Grimm. Die erste Lieferung erschien 1852, der erste Band wurde 1854 vollendet, die letzte Lieferung kam Anfang 1961 heraus. Die 32 Teilbände enthalten etwa 330 000 alphabetisch geordnete Stichwörter und verfolgen die Geschichte jedes Wortes von seinem ersten schriftlichen Beleg an. Zwischen 1998 und 2003 wurde das Werk digitalisiert. [[dwdsdwb 1]]
 
 Das **Digitale Wörterbuch der deutschen Sprache** (DWDS) führt im Internet mehrere Wörterbücher zusammen, darunter Wörterbücher zur heutigen Sprache und solche zur Sprachgeschichte wie das Grimmsche. [[dwdswbs 1]]

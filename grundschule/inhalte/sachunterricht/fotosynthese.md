@@ -5,7 +5,7 @@ klassen: 3, 4
 kurz: Mit Licht, Wasser und Luft stellen grüne Pflanzen Zucker her – und geben dabei Sauerstoff ab.
 lehrplan: lsa-s12-tiere, lsa-s34-vielfalt, th15-s-g2, th15-s-6, he-s-natur
 bild: sachunterricht/fotosynthese-karte.svg
-buch: lkb 21, 33, 53, 62, 83, 132–133 | splkp 1 | spetio 1 | wb 12, 24–25 | wf 82 | schrenk18 96 | spfot 1 | botol 1 | nabuhf 1 | ubastom 14 | ubaforst 1
+buch: lkb 21, 33, 53, 62, 83, 132–133 | splkp 1 | spetio 1 | wb 12, 24–25 | wf 82 | schrenk18 96 | spfot 1 | botol 1 | nabuhf 1 | ubastom 14 | ubaforst 1 | dwdksb 7, 8
 schlagworte: Fotosynthese, Photosynthese, Blattgrün, Chlorophyll, Sauerstoff, Kohlenstoffdioxid, Zucker, Traubenzucker, Stärke, Licht, Blatt, Spaltöffnungen, Wasserpest, Pflanzenernährung, Erzeuger
 ---
 ## Sachinfo
@@ -30,6 +30,8 @@ Der freigesetzte Sauerstoff stammt also aus dem Wasser und nicht aus dem Kohlens
 
 ### Wovon die Fotosyntheseleistung abhängt
 Bei wenig Licht begrenzt das Licht die Leistung. Bei starker Beleuchtung setzen die Enzyme des Calvin-Zyklus die Grenze, und sehr starkes Licht kann die Fotosynthese sogar hemmen. Auch der Gehalt der Luft an Kohlenstoffdioxid kann begrenzend wirken. Von der einfallenden Sonnenenergie wird nur ein kleiner Teil, etwa 5 %, chemisch gebunden. [[spfot 1]]
+
+Auch die **Temperatur** beeinflusst die Fotosynthese stark. [[dwdksb 7]] Schließt eine Pflanze bei Trockenheit ihre Spaltöffnungen, entsteht weniger Verdunstungskälte und ihr Gewebe wird wärmer. Sie nimmt dann weniger Kohlenstoffdioxid auf und veratmet bei höherer Temperatur mehr Kohlenstoff, sodass die **Nettofotosynthese** (Fotosyntheseleistung abzüglich Atmung) sinkt. [[dwdksb 8]]
 
 ### Entdeckungsgeschichte
 Joseph Priestley beobachtete 1771, dass grüne Pflanzen Sauerstoff abgeben und so die Luft „verbessern“. Jan Ingenhousz (1730–1799) erkannte die Bedeutung des Lichts und dass der Kohlenstoff der Pflanzen aus der Luft stammt. Nicolas Théodore de Saussure zeigte 1804, dass die Gewichtszunahme der Pflanzen nicht allein durch die Aufnahme von Kohlenstoff und Mineralstoffen erklärt werden kann. Julius Robert Mayer formulierte in den 1840er Jahren, dass Pflanzen die Energie des Lichts in chemische Energie umwandeln. [[botol 1]]

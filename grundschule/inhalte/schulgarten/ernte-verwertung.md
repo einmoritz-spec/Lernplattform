@@ -6,7 +6,7 @@ kurz: Richtig ernten, lagern, trocknen und aus der Ernte Speisen zubereiten.
 lehrplan: th26-sg-6, th10-sg-2, pr-ges, pr-ne, pr-nawi-tb5
 bild: schulgarten/ernte.svg
 laender: th
-buch: lkb 47–50, 166–168 | spkons 1 | bfrkraut 1 | mat 4.6, 4.10, 4.11, 4.13, 4.18, 4.19, 4.20, 4.21, 4.22, 4.28, 5.4 | mfj 16 | gaf 15 | lef 19, 21 | bfrsol 1 | zgt 8 | nbdoerr 1 | oss 3
+buch: lkb 47–50, 166–168 | spkons 1 | bfrkraut 1 | mat 4.6, 4.10, 4.11, 4.13, 4.18, 4.19, 4.20, 4.21, 4.22, 4.28, 5.4 | mfj 16 | gaf 15 | lef 19, 21 | bfrsol 1 | zgt 8 | nbdoerr 1 | oss 3 | ubabvt 46 | dwwelk 1
 schlagworte: Ernte, Erntezeit, Erntetermin, lagern, überwintern, trocknen, Apfelringe, Apfelkompott, einkochen, Flammkuchen, Holzbackofen, Brötchen, Vitamin C, Solanin, Saisonkalender, nachhaltig, Gemüse waschen
 ---
 ## Sachinfo
@@ -60,6 +60,8 @@ Es kommt auf den richtigen Reifezustand an. Die Früchte werden nacheinander rei
 - Wer Möglichkeiten zum Lagern hat, kann im Winter auf eigene Produkte zurückgreifen. Vorräte anzulegen war früher selbstverständlich; im Sinne der **Bildung für nachhaltige Entwicklung** ist die Verwendung **saisonaler Produkte** ein wichtiges Thema.
 
 ### Lagern
+Frisches Obst und Gemüse atmet auch nach der Ernte und erzeugt dabei Wärme. [[ubabvt 46]] **Welk** nennt man Pflanzenteile, die infolge eines gestörten Wasserhaushalts schlaff geworden sind. [[dwwelk 1]]
+
 - **Wurzelgemüse** überwintert in **Eimern in feuchtem Sand** an einem **kühlen, frostfreien Ort**, ideal ist ein **ungeheizter Keller**. Dort lassen sich auch **Kohlköpfe an den Strünken aufhängen**. [[lkb 49]]
 - **Kartoffeln** müssen **dunkel** lagern, sonst werden sie grün und durch **Solanin giftig**. [[lkb 50]]
 - Überwintertes Gemüse wie Karotten und Kartoffeln kann im Frühling wieder ins Beet gepflanzt und zum **Blühen** gebracht werden. [[lkb 50]]

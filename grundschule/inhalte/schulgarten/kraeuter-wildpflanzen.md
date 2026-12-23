@@ -6,7 +6,7 @@ kurz: Küchenkräuter anbauen, Kräuterspirale und Kräuterturm bauen, Düfte er
 lehrplan: th26-sg-4, th26-sg-6, th10-sg-2, pr-nawi-tb4, pr-nawi-tb5
 bild: schulgarten/kraeuter.svg
 laender: th
-buch: lkb 90–98, 115–119 | mat 4.6, 4.7, 4.8, 4.9, 4.10, 4.11, 4.12, 4.14 | gaf 24–29, 38–39 | bfrgp 1 | nbthym 1 | nbgift 1 | tpw 276 | nabubarl 1 | nabuheid 1 | wf 47 | dguvpfl 12, 34, 39, 64, 67
+buch: lkb 90–98, 115–119 | mat 4.6, 4.7, 4.8, 4.9, 4.10, 4.11, 4.12, 4.14 | gaf 24–29, 38–39 | bfrgp 1 | nbthym 1 | nbgift 1 | tpw 276 | nabubarl 1 | nabuheid 1 | wf 47 | dguvpfl 12, 34, 39, 64, 67 | spaether 1
 schlagworte: Kräuter, Schnittlauch, Petersilie, Pfefferminze, Zitronenmelisse, Thymian, Salbei, Rosmarin, Lavendel, Basilikum, Dill, Pesto, ätherisches Öl, Öldrüsen, Kräuterspirale, Kräuterturm, Mittelmeerkräuter, Wildpflanzen, Unkraut, Zeigerpflanzen, Giersch, Vogelmiere, Bärlauch, Giftpflanzen, Duft, Tee
 ---
 ## Sachinfo
@@ -91,6 +91,8 @@ Das schneckenartig gewendelte Beet ist **äußerst beliebt**: Es sieht dekorativ
 
 ### Duft und ätherische Öle [[mat 4.8]]
 Viele Küchenkräuter stammen aus den **Ländern rund um das Mittelmeer**. An heißen, sonnigen Tagen verströmen sie einen intensiven Duft. Jedes Mittelmeerkraut duftet anders, daran kann man es erkennen: **Rosmarin, Lavendel, Salbei, Ysop, Thymian und Bohnenkraut**. Die Quelle des Duftes sieht man auf der **Blattunterseite**: Dort sitzen **Öldrüsen**, in denen ätherische Öle gebildet und abgegeben werden. [[mat 4.12]]
+
+Für die Pflanze haben ätherische Öle mehrere Aufgaben: In Blüten dienen sie Insekten als Erkennungszeichen, in Blättern und Stängeln schützen sie vor Zerstörung, etwa durch Fraß, und in Wurzeln wehren sie Mikroorganismen ab. Gelagert werden sie in der Regel in besonderen **Sekretbehältern**. [[spaether 1]]
 
 Beim Echten Thymian, einem Halbstrauch aus der Familie der **Lippenblütler**, beruhen alle Verwendungen auf den ätherischen Ölen in Blättern und Blüten. Ihre Hauptbestandteile sind **Thymol** und **Carvacrol**. Gehalt und Zusammensetzung des Öls hängen von der Sorte ab und schwanken mit der Jahreszeit. [[nbthym 1]]
 

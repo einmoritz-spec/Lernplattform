@@ -6,7 +6,7 @@ kurz: Wie Pflanzen nach oben kommen: Kletterstrategien, Wandbegrünung, Bohnenti
 lehrplan: th26-sg-2, th26-sg-4, pr-nawi-tb4, pr-nawi-tb5
 bild: schulgarten/klettern.svg
 laender: th
-buch: lkb 107–110 | mat 4.23, 4.24, 4.25 | splbr 1 | risu 47–48 | kill09 102 | nbfassad 1 | nbwand 1 | uniulm 1
+buch: lkb 107–110 | mat 4.23, 4.24, 4.25 | splbr 1 | risu 47–48 | kill09 102 | nbfassad 1 | nbwand 1 | uniulm 1 | sprankb 1
 schlagworte: Kletterpflanzen, Kletterstrategien, Winder, Schlinger, Ranke, Haftwurzel, Haftscheibe, Spreizklimmer, Spaltenkletterer, Efeu, Hopfen, Bohne, Wandbegrünung, Bohnentipi, Rosenbogen, Rankgerüst, Spalier, Thigmonastie, Kletterhilfe
 ---
 ## Sachinfo
@@ -18,6 +18,8 @@ Kletterpflanzen erobern mit ihrer Überlebensstrategie **vertikale Strukturen** 
 
 ### Wie Pflanzen klettern
 Kletterpflanzen heißen auch **Lianen**. Sie streben zum Licht und nutzen dafür verschiedene Mechanismen: **Schlingpflanzen** wie Bohne, Hopfen und Winde finden mit Windebewegungen Halt an benachbarten Stützen. **Rankenpflanzen** haben Sprossachsen (Wein) oder Blätter (Erbse, Wicke, Waldrebe) zu Ranken umgewandelt. **Wurzelkletterer** wie der Efeu bilden an ihren Zweigen Haftwurzeln aus. [[kill09 102]] **Spreizklimmer** wie die Kletterrose haken sich mit ihren Stacheln an Stützen fest oder müssen angebunden werden. [[mat 4.24]]
+
+Eine **Ranke** sucht zunächst mit kreisenden Bewegungen. Die Stütze erkennt sie an der mechanischen Reizung bei Berührung, die Ionenkanäle in den Zellen aktiviert. Auf der berührten Seite sinkt dann der **Turgor** (Zellinnendruck), auf der gegenüberliegenden steigt er, und die Ranke krümmt sich. Hormonell gesteuerte Wachstumsunterschiede machen die Krümmung dauerhaft, sodass sich die Ranke um die Stütze wickelt. Bestimmt der Reizort die Richtung der Bewegung, spricht man von **Thigmotropismus**. Krümmt sich eine Ranke dagegen immer nur zu einer bestimmten Flanke hin, heißt das **Thigmonastie**. [[sprankb 1]]
 
 Bei den **Windepflanzen** kreist die Sprossspitze, weil sie ungleichmäßig in die Länge wächst, bis sie eine passende, nicht zu dicke Stütze findet; an ihr windet sich der Spross dann schraubig empor. Die meisten Arten sind **Linkswinder**, zum Beispiel Stangenbohne, Ackerwinde, Prunkwinde und Blauregen: Von oben betrachtet drehen sie sich gegen den Uhrzeigersinn. Hopfen und windende Geißblätter sind dagegen **Rechtswinder**. Nur wenige Arten wie der Windenknöterich können die Drehrichtung wechseln. [[uniulm 1]]
 

@@ -5,12 +5,14 @@ klassen: 3, 4
 kurz: Vom Korn zum Brot, von der Knolle auf den Teller – Anbau, Herkunft und Verarbeitung.
 lehrplan: lsa-s12-tiere, lsa-s34-konsum, he-s-natur, th26-s-2, th15-s-6, pr-nawi-tb4, pr-nawi-tb5, pr-ne
 bild: sachunterricht/getreide.svg
-buch: mhf 2, 4–7 | laf 8–23, 50–75 | lef 14–35 | bfrsol 1–2 | lkb 39, 47–48, 50–53, 73, 156, 183 | gaf 76 | mgt 2, 4, 6 | mfj 8, 35 | spstae 1 | lsawill 16 | boeschl18 99
+buch: mhf 2, 4–7 | laf 8–23, 50–75 | lef 14–35 | bfrsol 1–2 | lkb 39, 47–48, 50–53, 73, 156, 183 | gaf 76 | mgt 2, 4, 6 | mfj 8, 35 | spstae 1 | lsawill 16 | boeschl18 99 | spnutz 1 | spfrucht 1 | dwobst 1 | dwdsgem 1
 schlagworte: Getreide, Weizen, Roggen, Gerste, Hafer, Mais, Korn, Mehl, Brot, Mühle, Kartoffel, Knolle, Ernte, Landwirtschaft, Saatgut, regional, saisonal, Hülsenfrüchte, Linsen, Bohnen, Erbsen, Kichererbsen, Sojabohnen, Erdnüsse
 ---
 ## Sachinfo
 ### Von der Pflanze zur Nahrung
 Neben dem Getreide gibt es noch andere **Nutzpflanzen**, die wichtig sind für die Versorgung der Menschen und der Tiere. Aus den Pflanzen vom Feld entstehen Lebensmittel, Futter oder Rohstoffe für die Industrie. [[laf 16]] Pflanzen wie Raps oder Mais dienen als Nahrungsmittel, als Futtermittel für Tiere oder als Energielieferant. [[laf 21]]
+
+Als Nutzpflanzen gelten alle Pflanzen, die der Mensch direkt verwendet, etwa als Nahrungs-, Genuss- oder Heilmittel, für technische Zwecke oder als nachwachsenden Rohstoff, oder indirekt als Viehfutter. Dazu zählen Kulturpflanzen und auch viele Wildpflanzen. Nach der Nutzung bildet man Gruppen wie Stärke-, Zucker-, Eiweiß-, Öl-, Gewürz- und Faserpflanzen, Genussmittelpflanzen, Gemüse und Obst. [[spnutz 1]]
 
 ### Von der Wildpflanze zur Nutzpflanze
 Nutzpflanzen haben Eigenschaften, die Menschen ausgewählt haben. Wahrscheinlich wählten schon die ersten sesshaften Bauern gezielt Pflanzen mit erwünschten Merkmalen aus, säten ihre Samen wieder aus und wiederholten das über viele Generationen. Diese **Auslese** ist der Anfang der **Züchtung**. So stammen alle Kohlsorten, etwa Kohlrabi, Brokkoli und Rosenkohl, von einer unscheinbaren Wildpflanze ab, dem **Klippenkohl**. [[lkb 51]] Diese ersten Bauern lebten vor etwa 10 000 Jahren in der Jungsteinzeit. [[lkb 183]]
@@ -72,6 +74,8 @@ Wird immer dieselbe Art auf derselben Fläche angebaut (**Monokultur**), entzieh
 Wenn man beim Anbau die richtige Fruchtfolge berücksichtigt, werden Nähr- und Mineralstoffe des Bodens optimal genutzt. Der Boden wird weniger ausgelaugt, benötigt weniger Dünger und ist vor Erosionen geschützt. Daher ist es wichtig, auf die richtige Fruchtfolge, also die zeitliche Aufeinanderfolge verschiedener Kulturpflanzen auf einem Feld, zu achten. [[laf 57]]
 
 Die Einteilung in **Obst** und **Gemüse** stammt aus dem Alltag. Die **Botanik** (Pflanzenkunde) ordnet Pflanzen nach eigenen Merkmalen, deshalb passen beide Ordnungen nicht immer zusammen. [[boeschl18 99]]
+
+Botanisch ist die **Frucht** das Organ, das die Samen bis zur Reife umschließt und dann ihrer Ausbreitung dient. [[spfrucht 1]] **Obst** heißen im Alltag Früchte und Beeren, die als Nahrung dienen. [[dwobst 1]] **Gemüse** ist die Sammelbezeichnung für krautige Pflanzen (außer Kartoffel und Erdbeere), die im Garten oder auf dem Feld angebaut und roh oder gekocht gegessen werden. [[dwdsgem 1]] So sind Tomaten und Gurken botanisch Beeren und zählen trotzdem zum Fruchtgemüse. [[lkb 48, 102]]
 
 ### Obst
 Etwa 1.500 Apfelsorten wachsen in Deutschland, davon rund 40 im Erwerbsobstbau. Die meisten dieser Sorten sind Züchtungen, entstanden durch Kreuzung. Leitern benötigt man für die erwerbsmäßige Apfelernte übrigens meistens nicht mehr. Im heute üblichen Anbau stehen spindelförmige kleine Bäume dicht an dicht, bis zu 35-mal so viele wie früher. [[laf 69–70]]

@@ -6,7 +6,7 @@ kurz: Das grüne Herz Deutschlands: Landkreise, Städte, Flüsse, Thüringer Wal
 laender: th
 lehrplan: th26-s-15, th26-s-17, th15-s-18, pr-geo-tb3, pr-geo-tb4, pr-geo-dah4
 bild: sachunterricht/bundesland-th.svg
-buch: thheu21 1 | thjb23 1, 30 | thwap 1 | lpsth26 1 | unmpl 1 | unwar 1 | unerf 1 | thkre19 1 | bauko 1 | mvtku 1 | unlau 1 | thstatk 1 | thstatg 1 | thfluss 1 | rpmit 1, 19 | thhnz 1 | thtals 1 | kydenk 1 | thmh26 1 | bpbth22 1 | bpbbuch 1 | buchwvb 1 | thbrat 1 | mvpth 1 | adaerde18 224–225 | schubert18 150 | thbev25 1 | thgeol 2, 3 | thverf 1, 17, 18, 19, 24, 27, 28 | dsstadt 1 | ubathb 1 | bfnkyff 1 | bfnrhoen 1 | bfnthb 1 | bfnbuche 1
+buch: thheu21 1 | thjb23 1, 30 | thwap 1 | lpsth26 1 | unmpl 1 | unwar 1 | unerf 1 | thkre19 1 | bauko 1 | mvtku 1 | unlau 1 | thstatk 1 | thstatg 1 | thfluss 1 | rpmit 1, 19 | thhnz 1 | thtals 1 | kydenk 1 | thmh26 1 | bpbth22 1 | bpbbuch 1 | buchwvb 1 | thbrat 1 | mvpth 1 | adaerde18 224–225 | schubert18 150 | thbev25 1 | thgeol 2, 3 | thverf 1, 17, 18, 19, 24, 27, 28 | dsstadt 1 | ubathb 1 | bfnkyff 1 | bfnrhoen 1 | bfnthb 1 | bfnbuche 1 | dwdtm9120 1 | dwdjahr25 6
 schlagworte: Thüringen, Erfurt, Jena, Weimar, Gera, Gotha, Eisenach, Wartburg, Saale, Werra, Unstrut, Ilm, Thüringer Wald, Rennsteig, Großer Beerberg, Hainich, Kyffhäuser, grünes Herz, Landkreise
 ---
 ## Sachinfo
@@ -32,6 +32,8 @@ Der **Thüringer Wald** besteht überwiegend aus Gesteinen des obersten Karbons 
 
 ### Klima
 Große Teile Mittelthüringens sind regenarm: Im Zentrum des Thüringer Beckens fallen im langjährigen Mittel weniger als 480 mm Niederschlag im Jahr. Der Thüringer Wald ist dagegen niederschlagsreich, in den Höhenlagen mit durchschnittlich bis zu 1 200 mm im Jahr. [[rpmit 19]]
+
+Im Mittel der Jahre 1991 bis 2020 betrug die Jahresmitteltemperatur an der Wetterstation Erfurt-Weimar (316 m) 9,0 °C, in Jena (155 m) 10,3 °C und auf der Schmücke im Thüringer Wald (938 m) nur 5,4 °C. [[dwdtm9120 1]] Für ganz Thüringen meldete der Deutsche Wetterdienst für 2025 eine Mitteltemperatur von 9,5 °C, gegenüber 7,6 °C im Mittel der Jahre 1961 bis 1990. [[dwdjahr25 6]]
 
 ### Natur und Kultur
 - **Nationalpark Hainich** (alte Buchenwälder, UNESCO-Weltnaturerbe) [[unmpl 1]] mit Baumkronenpfad [[mvpth 1]]; zum Welterbe zählen ausgewählte Flächen des Nationalparks [[bfnbuche 1]]

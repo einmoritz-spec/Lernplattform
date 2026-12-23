@@ -6,11 +6,13 @@ kurz: Blumenbeete und Rabatten planen: Sommerblumen, Zweijährige, Stauden und Z
 lehrplan: th26-sg-2, th26-sg-4, th10-sg-6, pr-nawi-tb4
 bild: schulgarten/blumen.svg
 laender: th
-buch: lkb 54, 109–115 | mat 1.13 | gaf 10–13, 30–33 | nbbiene 1 | nbfrueh 1
+buch: lkb 54, 109–115 | mat 1.13 | gaf 10–13, 30–33 | nbbiene 1 | nbfrueh 1 | spzier 1
 schlagworte: Blumen, Zierpflanzen, Rabatte, Sommerblumen, einjährig, zweijährig, Staude, Zwiebel, Knolle, Tulpe, Narzisse, Krokus, Dahlie, Sonnenblume, Ringelblume, Kapuzinerkresse, Löwenmäulchen, Tastpflanze, Duftpflanze, Trockenblume, Schnittblume, ungefüllt, Vorkultur, Samentüte
 ---
 ## Sachinfo
 ### Blumenbeete und Rabatten
+**Zierpflanzen** sind Kulturpflanzen, die wegen ihres Schmuckwerts gehalten werden. Viele von ihnen stammen aus den Tropen oder Subtropen. [[spzier 1]]
+
 Wie in alten Bauerngärten blühen im Schulgarten vielgestaltige **Sommerblumen und Stauden** die ganze Saison hindurch. Sie stehen in Zierpflanzenbeeten oder umranden als **Rabatten** die Nutzpflanzenbeete. [[lkb 109]]
 - Die Vielfalt der Pflanzen lockt eine Vielfalt von Tieren an: Blüten sind **Nahrungsquelle für Bestäuber**. [[lkb 109]]
 - Rabattenpflanzen, die bestimmte Schädlinge anlocken, **lenken** diese von den Nutzpflanzenbeeten **ab**. [[lkb 109]]
@@ -30,6 +32,8 @@ Sie durchlaufen **Keimung, Blüte und Samenbildung innerhalb eines Gartenjahres*
 - Im Jahreslauf kann man den **Entwicklungszyklus** verfolgen, im Herbst Samen sammeln, trocknen und im Frühjahr wieder aussäen. Übrige Samen kann man in **selbst gestalteten Samentüten** aufbewahren, verkaufen oder verschenken. [[mat 1.13]]
 - Viele sind **kälteempfindlich** und stammen aus wärmeren Regionen: Im **März** legt man eine **Vorkultur** im Gewächshaus oder auf der sonnigen Fensterbank an. **Mitte Mai** kommen sie ins Beet und blühen noch vor den Sommerferien.
 - Sie bevorzugen meist einen sonnigen, nährstoffreichen Standort. Werden **abgeblühte Teile entfernt**, bilden sie neue Blüten.
+
+An Pflanzen, deren verwelkte Blüten stehen bleiben, entstehen Früchte, während regelmäßiges Ausputzen zu weiteren Knospen und Blüten führt. [[lkb 148]] Dass Fruchtbildung auf Kosten des weiteren Wachstums gehen kann, zeigt das Basilikum: Blüht es, bildet es keine neuen Blätter mehr und „investiert“ vermehrt in Früchte und Samen. [[lkb 147]]
 
 ### Zweijährige [[lkb 113]]
 Sie werden **im Sommer ausgesät** und überwintern als **Rosette**. Erst im **zweiten Jahr** entwickelt sich der Blütenstand. Nach der Samenreife sterben sie ab. Sät man sie jährlich aus, hat man immer Pflanzen im Rosetten- und im blühenden Stadium. Entfernt man abgeblühte Teile, bilden sie neue Blüten.

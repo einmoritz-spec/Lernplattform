@@ -5,7 +5,7 @@ klassen: 1, 2
 kurz: Wurzel, Stängel, Blatt, Blüte – und was Pflanzen zum Wachsen brauchen.
 lehrplan: lsa-s12-tiere, he-s-natur, th26-s-2, th15-s-5, th15-s-6, he-s-dokumentieren, he-s-erkunden, pr-nawi-tb4, pr-nawi-tb5, pr-nawi-dah2, pr-ls-nawi12
 bild: sachunterricht/keimling.svg
-buch: lkb 21, 32–36, 62, 133 | splgo 1 | skblu 1 | schrenk18 95–97 | spwur 1 | spwtr 1 | wb 12, 24, 24–25 | spkeim 1 | spwz 1 | ubastom 14
+buch: lkb 21, 32–36, 62, 133 | splgo 1 | skblu 1 | schrenk18 95–97 | spwur 1 | spwtr 1 | wb 12, 24, 24–25 | spkeim 1 | spwz 1 | ubastom 14 | spmono 1
 schlagworte: Pflanze, Fotosynthese, Photosynthese, Wurzel, Stängel, Blatt, Blüte, Samen, keimen, Keimversuch, Kresse, Bohne, Wasser, Licht, Wärme, Wachstumsprotokoll
 ---
 ## Sachinfo
@@ -15,6 +15,8 @@ Alle Sprosspflanzen haben drei **Grundorgane**: Wurzel, Sprossachse (Stängel) u
 - **Stängel:** enthält die Leitungsbahnen, in denen das Wasser von der Wurzel nach oben gelangt. [[spwtr 1]]
 - **Blätter:** In ihnen findet die [Fotosynthese](#/thema/sachunterricht/fotosynthese) statt, bei der Kohlenhydrate entstehen. [[wb 12]]
 - **Blüte:** Aus ihr gehen nach Bestäubung und Befruchtung Samen und Frucht hervor. [[lkb 50–51]]
+
+Nach der Zahl der Keimblätter unterscheidet man **Einkeimblättrige** und **Zweikeimblättrige**. Die Einkeimblättrigen legen am Embryo nur ein Keimblatt an. Ihre Hauptwurzel stirbt früh ab und wird durch Wurzeln ersetzt, die aus dem Spross wachsen. Die Leitbündel sind über den Stängelquerschnitt verteilt und enthalten kein **Kambium** (teilungsfähiges Gewebe), sodass ein normales Dickenwachstum nicht möglich ist. Die Blätter haben meist streifenförmig angeordnete Nerven, die Blüten sind überwiegend dreizählig. [[spmono 1]]
 
 Kinder zeichnen und beschriften Pflanzen und erkennen, wie die Teile zusammenarbeiten.
 
