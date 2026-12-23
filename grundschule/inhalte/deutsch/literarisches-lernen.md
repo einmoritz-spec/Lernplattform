@@ -17,6 +17,13 @@ Mit **literarischem Lernen** sind Lernprozesse gemeint, die sich speziell auf fi
 - **Mehr als Lesefreude, aber kein Gegensatz dazu:** Ein genaueres Verstehen literarischer Ausdrucksweisen kann die Einstellung zum Lesen gerade verbessern. Analyse von Stilmitteln, Versmaß und Erzähltechnik allein greift zu kurz, weil Vorstellungsbildung und Perspektivenübernahme dabei fehlen. [[spin06ll 7]]
 - **Von Anfang an:** Literarisches Lernen ist nicht erst Sache höherer Klassen, sondern beginnt in der Grundschule und wird durch Vorlesen vor der Schule vorbereitet. [[spin06ll 7]]
 
+### Was literarisches Lesen verlangt [[zabka22 38, 121]]
+Literarische Texte stellen durch ihre **ästhetische Verfasstheit**, also ihre künstlerische Gestaltung, besondere Anforderungen an das Verstehen: Vieles wird nur angedeutet, bleibt unbestimmt oder mehrdeutig, und Gestaltung und Bedeutung sind oft besonders eng verknüpft. [[zabka22 38]]
+
+Louise Rosenblatt unterscheidet dabei zwei Lesehaltungen. Wer **efferent** liest, sucht Informationen und verfolgt einen Zweck. Wer **ästhetisch** liest, nimmt intensiv wahr, was der Text beim Lesen auslöst, etwa an Vorstellungen und Gefühlen. Die Unterscheidung ist idealtypisch; Lesende können sich zwischen beiden Polen bewegen. Ästhetisches Lesen ist nicht an literarische Texte gebunden, auffällige Gestaltungsmittel regen aber dazu an. [[zabka22 121]]
+
+Zur literarischen Kommunikation gehört außerdem, dass von einem Text erwartet wird, etwas darzustellen, das nicht der Fall ist oder war. Umberto Eco nennt diese stillschweigende Übereinkunft zwischen Autor und Leser den **Fiktionsvertrag**. [[zabka22 57]] Für die Bedeutung über das Fach hinaus sprechen empirische Befunde, nach denen literarisches Verstehen die Empathie, also die Fähigkeit mitzufühlen, positiv beeinflusst. [[zabka22 57]]
+
 ### Ziele: Erziehung zur und durch Literatur [[zabka24 1–4]]
 Ziele im Literaturunterricht sind Lernergebnisse, die gerade durch das Hören, Lesen, Verarbeiten und Gestalten literarischer Texte und Medien erreicht werden sollen. [[zabka24 1]] Zabka ordnet sie zwei großen Bereichen zu, die beide **Wissen, Fähigkeiten und Einstellungen** umfassen: [[zabka24 1–3]]
 

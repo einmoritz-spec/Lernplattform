@@ -6,7 +6,7 @@ klassen: 1, 2, 3, 4
 kurz: Wie Bild und Text gemeinsam erzählen – Bilderbücher genau ansehen, besprechen und analysieren.
 lehrplan: lsa-d12-erschliessen, lsa-d34-erschliessen, lsa-d12-textwissen, he-d-textformen, he-d-rezipieren, th26-d-textwissen, th10-d-6, kmk-d-tm1, kmk-d-tm3
 bild: deutsch/bilderbuch.svg
-buch: staiger22 3–23 | thi 217–229 | spin10 219–220 | eder17 9–47
+buch: staiger22 3–23 | thi 217–229 | spin10 219–220 | eder17 9–47 | tlgus 20–21 | zoehrer21 20–21 | richter05 127–130
 schlagworte: Bilderbuch, Bild-Text-Beziehung, multimodal, Sachbilderbuch, textloses Bilderbuch, Wimmelbuch, Spielbilderbuch, Problembilderbuch, Lyrik-Bilderbuch, monoszenisch, pluriszenisch, kontrapunktisch, Bilderbuchanalyse, Bilderbuchkino, Visual Literacy, textfreies Bilderbuch, wortloses Bilderbuch, Simultanbild, Bildfolge, Kamishibai, Lupe, Detailkärtchen, korrektives Feedback
 ---
 ## Sachinfo
@@ -91,6 +91,7 @@ Staigers Modell betrachtet ein Bilderbuch in sechs eng verbundenen Dimensionen. 
 Ein Beispiel für das Zusammenspiel: Eine Figur wird durch Mimik, Gestik und Kleidung im Bild **und** durch Figurenrede oder Erzählerkommentar im Text charakterisiert; beides kann sich ergänzen oder widersprechen. [[staiger22 7]]
 
 ### Bilderbücher im Wandel [[thi 218–222]]
+- **1658:** Comenius veröffentlicht den *Orbis sensualium pictus* („Die sichtbare Welt“), der Kindern die wichtigsten Dinge der Welt und Tätigkeiten des Lebens in Bildern und mit Namen zeigt. Das Buch wurde bis ins späte 19. Jahrhundert vor allem als Fibel für Latein und Muttersprache genutzt. [[tlgus 20–21]]
 - **19. Jahrhundert:** Das illustrierte Buch wird zum Massenartikel mit verklärter Kindheit; daneben erfolgreiche Außenseiter wie *Struwwelpeter* und *Max und Moritz*.
 - **Um 1900:** Elsa Beskow und Sibylle von Olfers (*Etwas von den Wurzelkindern*) prägen die fantastische Bilderbucherzählung mit der Natur als Erlebnisraum.
 - **1960er-Jahre:** Maurice Sendak erzählt in *Wo die wilden Kerle wohnen* aus der Innensicht eines Kindes; Leo Lionni (*Das kleine Blau und das kleine Gelb*) und Eric Carle (*Die kleine Raupe Nimmerstatt*) bringen eine reduzierte, malerische Bildsprache.

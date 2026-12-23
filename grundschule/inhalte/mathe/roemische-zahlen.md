@@ -5,10 +5,13 @@ klassen: 3, 4
 kurz: Zahlen der Römer, Ägypter und das Zweiersystem – Stellenwertsysteme im Vergleich.
 lehrplan: lsa-m34-zahl, he-m-zahl, th10-m-2, kmk-m-zo1
 bild: mathe/roemisch.svg
-buch: adfrz 1 | mactaeg 1 | maaaeg 1 | hemmerz 1 | duhvier 1 | csubin 1
+buch: adfrz 1 | mactaeg 1 | maaaeg 1 | hemmerz 1 | duhvier 1 | csubin 1 | padbenz21 73 | padbue15 106, 108, 107–108 | splromm 1
 schlagworte: römische Zahlen, Abakus, Rechnen auf Linien, Adam Ries, I V X L C D M, ägyptische Zahlen, Binärsystem, Zweiersystem, Stellenwert, Zahlschrift
 ---
 ## Sachinfo
+### Zahlschrift und Stellenwertsystem
+Eine **Zahlschrift** legt fest, wie Zahlen mit Zeichen notiert werden; unsere ist das dezimale Stellenwertsystem. [[padbenz21 73]] Sein erstes Merkmal ist das **Bündeln** nach Zehnerpotenzen (Einer, Zehner, Hunderter, …), sein zweites die **Stellenwertschreibweise**: Dieselbe Ziffer hat je nach Stelle einen anderen Wert, in 2222 bedeutet die 2 von rechts 2, 20, 200 und 2000. Jede Ziffer teilt also zweierlei mit: durch ihre Stelle die Bündelungseinheit (**Stellenwert**) und durch sich selbst deren Anzahl (**Zahlenwert**). Deshalb müssen nicht besetzte Stellen durch Nullen gekennzeichnet werden. [[padbue15 106]]
+
 ### Zahlensysteme im Vergleich
 Die ägyptischen Hieroglyphenzahlen sind wie die frühen römischen Zahlen ein **additives System** zur Basis zehn und **kein Stellenwertsystem**. Wer sie mit unserem indisch-arabischen System vergleicht, versteht unser dezimales **Stellenwertsystem** besser. [[maaaeg 1]]
 
@@ -20,6 +23,9 @@ Die Zeichen stehen von links nach rechts nach absteigendem Wert, ihre Werte werd
 Auf Zifferblättern steht oft **IIII** statt IV: IIII war lange die übliche Schreibweise der Vier, entspricht dem Zählen (1 + 1 + 1 + 1) und lässt sich nicht mit VI verwechseln. [[duhvier 1]]
 
 Die elementarsten Berechnungen mit römischen Ziffern sind mühsam. Die komplizierte Handhabung macht das römische System als Medium für Berechnungen praktisch unbrauchbar. Deswegen werden Rechnungen am **Abakus** ausgeführt. [[adfrz 1]]
+
+### Herkunft und Gebrauch der römischen Zahlzeichen
+Der Ursprung der Zeichen ist umstritten: Eine Vermutung führt sie auf Kerbzeichen vorrömischer Völker zurück, eine andere auf ein westgriechisches Alphabet. Die heute bekannte Form haben sie erst seit dem 1. Jahrhundert v. Chr. Für große Zahlen gab es Zusatzzeichen wie Querstriche, die einen Wert vervielfachen. Zum Rechnen dienten Finger, Rechensteine und das Rechenbrett. [[splromm 1]] In Deutschland war die römische Zahlschrift bis in das 16. Jahrhundert in Gebrauch. [[padbenz21 73]]
 
 ### Wie unsere Ziffern die römischen ablösten
 Zahlen werden in Handschriften des abendländischen Mittelalters bis ins 13. Jahrhundert ausschliesslich in antik-römischen Zahlzeichen geschrieben. Die Null und das Stellenwertsystem werden durch arabische Rechenlehren im 12. Jahrhundert verbreitet. Noch 1299 verbieten die Behörden in Florenz den Kaufleuten die Verwendung der neuen Ziffern in ihren Büchern wegen einfacherer Fälschungsmöglichkeit. [[adfrz 1]]
@@ -40,7 +46,9 @@ Für 1, 10, 100, 1000 … gab es eigene Bildzeichen (Strich, Bügel, Seil, Lotus
 
 Computer stellen Daten im **Binärsystem** mit nur zwei Ziffern (0 und 1) dar. Jede Stelle hat den Wert 1, 2, 4, 8, 16 … Die Zahl 13 = 8 + 4 + 1 wird als 1101 geschrieben. [[csubin 1]]
 
-> Römische Zahlen findest du heute noch auf Uhren, Gebäuden und in Buchkapiteln.
+Jede natürliche Zahl größer als 1 kann **Basis** eines Stellenwertsystems sein, und jede Zahl lässt sich darin auf genau eine Weise schreiben. [[padbue15 108]] Bei der Basis b kommt man mit den Ziffern 0 bis b − 1 aus; je kleiner die Basis, desto weniger Ziffern braucht man, aber desto länger werden die Zahlen (dezimal 50 = 110010 im Zweiersystem). [[padbue15 107–108]]
+
+> Römische Zahlen findest du heute noch auf vielen Zifferblättern. [[duhvier 1]]
 
 ## Typische Fehler
 - IIII statt IV (auf Uhren ist IIII allerdings üblich). [[hemmerz 1]] [[duhvier 1]]

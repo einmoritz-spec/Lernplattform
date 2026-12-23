@@ -6,7 +6,7 @@ klassen: 1, 2, 3, 4
 kurz: Offen über Texte sprechen – das Heidelberger Modell mit Haltung, Textauswahl, sechs Phasen und Impulsen.
 lehrplan: lsa-d12-erschliessen, lsa-d34-erschliessen, lsa-d12-sprechen-zu, he-d-lesarten, he-d-gespraeche, th26-d-2, th10-d-6, kmk-d-tm3, kmk-d-sz1
 bild: deutsch/literarisches-gespraech.svg
-buch: steinb10 2–12 | spin06ll 12–15 | ohlsen17 25–29 | spin10 202–205 | zabka22 155–162
+buch: steinb10 2–12 | spin06ll 12–15 | ohlsen17 25–29 | spin10 202–205 | zabka22 155–162 | haerste14 1, 5, 11 | karst21 30
 schlagworte: literarisches Gespräch, literarisches Unterrichtsgespräch, Heidelberger Modell, Härle, Steinbrenner, Gesprächskreis, Sitzkreis, erste Runde, Schlussrunde, Impuls, Nicht-Verstehen, Anschlusskommunikation, Themenzentrierte Interaktion, partizipierende Leitung, Lyrikgespräch, Schreibgespräch, Innenkreis, Außenkreis, fragend-entwickelnd, initiierender Impuls, steuernder Impuls, Reflexionsimpuls
 ---
 ## Sachinfo
@@ -16,6 +16,11 @@ Im Deutschunterricht wird viel über Literatur gesprochen – ob das echte Gespr
 - **Verstehen ist ein Gespräch:** Literarisches Verstehen wird als Selbstgespräch, als Gespräch mit dem Text und als Gespräch mit einem Gegenüber gedacht – individuell und nie ganz abgeschlossen: Es kennt „kein endgültiges Wort“. [[steinb10 2]]
 - **Formate wie in der Familie:** Das Modell knüpft an Vorlesegespräche in der Familie an. Wiederkehrende Abläufe, eine warme Beziehung und ein kompetenter Erwachsener als Vorbild geben Sicherheit, um Neues zu wagen. [[steinb10 2–3]]
 - **Partizipierende Leitung:** Nach der Themenzentrierten Interaktion leitet die Lehrkraft das Gespräch und bringt sich zugleich mit eigenen echten Wahrnehmungen und Fragen ein. [[steinb10 3–4]]
+
+### Herkunft und theoretische Grundlagen [[haerste14 1, 5, 11]]
+Über Literatur wird seit Langem gesprochen. Seine höchste gesellschaftliche Ausprägung fand das im **literarischen Salon** der Romantik um 1800. [[haerste14 5]] Ein lange verbreitetes Muster des Unterrichtsgesprächs geht auf die **sokratische**, auf Platon zurückgehende und seit der Aufklärung bevorzugte Idee zurück, die Lehrperson könne durch gezielte Fragen zur richtigen Antwort führen. Bis in die 1980er-Jahre galt das Gespräch als die Methode der Wahl im Literaturunterricht der Oberstufe. [[haerste14 1]]
+
+Das Heidelberger Modell begründet das Gespräch dagegen verstehenstheoretisch. Wichtige Impulse gibt Manfred Frank, der zwischen der **Hermeneutik** (Lehre vom Verstehen) Schleiermachers und der Dekonstruktion Derridas vermittelt. Der Begriff des Verstehens steht damit im Zentrum der Begründung. [[haerste14 11]]
 
 ### Was Kinder im Gespräch lernen [[steinb10 4–6]]
 Gerade in der Grundschule werden die grundlegenden Einstellungen zum Lesen und zur Literatur erworben. [[steinb10 4]] Im literarischen Gespräch können Kinder lernen,

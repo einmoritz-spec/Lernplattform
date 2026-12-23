@@ -6,7 +6,7 @@ klassen: 1, 2, 3, 4
 kurz: Weiterschreiben, umschreiben, malen, vertonen, spielen – handlungs- und produktionsorientierter Literaturunterricht mit Zielen und Grenzen.
 lehrplan: lsa-d12-erschliessen, lsa-d34-erschliessen, he-d-rezipieren, he-d-lesarten, th26-d-praesentieren, th10-d-6, kmk-d-tm3, kmk-d-tm5
 bild: deutsch/handlungs-produktionsorientiert.svg
-buch: spin06hpo 247–257 | spin10 220–232 | richter05 116–123 | karst21 28–29
+buch: spin06hpo 247–257 | spin10 220–232 | richter05 116–123 | karst21 28–29 | spin06ll 15–16
 schlagworte: handlungsorientiert, produktionsorientiert, handelnder Umgang mit Texten, kreatives Schreiben, Leerstelle, Perspektivwechsel, Rollenübernahme, Parallelgeschichte, Vorgeschichte, Fortsetzung, szenische Interpretation, Klangcollage, Rezeptionsästhetik, Haas, Waldmann
 ---
 ## Sachinfo
@@ -19,6 +19,7 @@ Im handlungs- und produktionsorientierten Literaturunterricht lesen und analysie
 ### Woher der Ansatz kommt [[spin06hpo 248–251]]
 - **Lessing** wollte im 18. Jahrhundert, dass Schüler selbst Fabeln erfinden, und machte es vor: In seiner Fassung von Fuchs und Rabe ist das Fleisch im Schnabel vergiftet. [[spin06hpo 248]]
 - Die **Reformpädagogik** betonte das Schöpferische im Kind und kritisierte das Frage-Antwort-Spiel der Lehrerfrage. [[spin06hpo 249]]
+- In den **1960er- und 1970er-Jahren** gab die pädagogische Diskussion über Kreativität Anstöße zu spielerischen und experimentellen Formen. Die kritische Literaturdidaktik ließ **Gegentexte** schreiben, um Distanz zu den Normen der besprochenen Texte zu schaffen. Waldmann entwickelte produktive Verfahren zur Trivialliteratur und prägte 1979 den Begriff einer „produktionsorientierten Didaktik textueller Kommunikation“. [[spin06hpo 250]]
 - Entscheidend wurde die **Rezeptionsästhetik**: Wer liest, schafft den Sinn mit – der Text ist wie eine Partitur, die erst in der Vorstellung erklingt. Kinder, die fehlende Textstellen füllen, einen inneren Monolog einfügen oder eine Überschrift erfinden, sind selbst produktiv und machen ihren Zugang für andere sichtbar. [[spin06hpo 250]]
 - Der Begriff ist seit dem gleichnamigen Band von **Gerhard Haas** (1984) geläufig; im selben Jahr erschien der einflussreiche Aufsatz von **Günter Waldmann**. [[spin06hpo 251]]
 
@@ -66,6 +67,12 @@ Die Schülertexte können zum Gespräch hinführen oder ihm folgen; der Vergleic
 ### Bildnerisch und musikalisch gestalten [[spin10 228–230]]
 Literatur weckt innere Bilder und Klänge – „Kino im Kopf“. Bildnerische und akustische Verfahren unterstützen das und verbinden den Literaturunterricht mit ästhetischer Bildung. [[spin10 228]] Möglich sind Skizzen und Karten der Schauplätze, Bilder zu Figuren oder Landschaften, abstrakte Farbkompositionen zu einem Gedicht, Collagen oder ein Comic zum Text. [[spin10 228–229]] Beim **Strukturlegen** stellen Gruppen mit Spielfiguren, Gegenständen oder Knetfiguren eine Szene abbildhaft oder symbolisch auf einem Tisch dar und besprechen sie. [[spin10 229]] In der Grundschule werden vor allem **Orff-Instrumente** zu literarischen Texten eingesetzt. [[spin10 229]]
 
+### Szenische Interpretation [[spin10 231–232]]
+Die **szenische Interpretation** erschließt Texte durch Darstellen. Geprägt hat sie vor allem Ingo Scheller, der Anregungen aus dem Psychodrama von Moreno, dem Theater der Unterdrückten von Boal, der Einfühlungstechnik Stanislawskis und dem epischen Theater Brechts verarbeitet hat. [[spin10 231]]
+- Ein **Standbild** stellt eine Textstelle unbewegt und stumm nach, als hätte ein Fotograf in diesem Augenblick ein Bild gemacht. [[spin10 231–232]]
+- Eine **Statue** ist dem Standbild verwandt, aber stärker symbolisch: Sie löst sich von der einzelnen Textstelle und zielt auf eine Gesamtaussage, etwa auf die Beziehungen der Figuren. [[spin10 232]]
+- **Schatten- und Puppenspiel** entlasten davon, den eigenen Körper zur Schau stellen zu müssen. [[spin10 231]]
+
 ### Verfahren im Überblick
 | Zugang | Beispiele |
 |---|---|
@@ -104,6 +111,7 @@ Literatur weckt innere Bilder und Klänge – „Kino im Kopf“. Bildnerische u
 - die Rezeptionsästhetik: Wer liest, schafft den Sinn mit – der Text ist wie eine Partitur, die erst in der Vorstellung erklingt [[spin06hpo 250]]
 - die Reformpädagogik: betonte das Schöpferische im Kind und kritisierte das Frage-Antwort-Spiel der Lehrerfrage [[spin06hpo 249]]
 - die szenische Interpretation: gehört zu diesem Ansatz [[spin06hpo 254–255]]
+- das Standbild: unbewegte, stumme Darstellung einer Textstelle mit dem eigenen Körper [[spin10 231–232]]
 - die Gemachtheit von Texten: Wer weggelassene Wörter einsetzt oder aus einer anderen Perspektive umschreibt, kommt ihr auf die Spur [[spin06hpo 252–253]]
 ### Operative Verfahren
 - das operative Verfahren: durch einfache Eingriffe ins sprachliche Material gewinnen Kinder Einsichten; passt zum entdeckenden Lernen [[spin10 220]]

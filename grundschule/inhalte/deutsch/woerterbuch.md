@@ -6,14 +6,30 @@ kurz: Nach dem Abc ordnen, Wörter nachschlagen, Grundformen finden, digitale W�
 lehrplan: lsa-d12-strukturen, lsa-d34-rs, lsa-d34-strukturen, he-d-schreibnormen, th26-d-11, th26-d-betrachten, th10-d-8, kmk-d-sc2, kmk-d-su2
 bild: deutsch/woerterbuch.svg
 werkzeug: abc
-buch: gwb 3–7, 204–205 | ssf 44–58
+buch: gwb 3–7, 204–205 | ssf 44–58 | dwdswb 1 | dwdslem 1 | gramlexw 1 | dwdsabc 1 | rdrreg 31, 16, 17, 18 | dwdsdwb 1 | dwdswbs 1
 schlagworte: Alphabet, Abc, nachschlagen, Wörterbuch, Grundform, Leitwort, Haupteintrag, Nebeneintrag, Grundstufe, zerlegen, alphabetisch ordnen, Wörterliste, Duden
 ---
 ## Sachinfo
+### Was ein Wörterbuch ist
+Ein **Wörterbuch** ist ein gedrucktes oder elektronisch veröffentlichtes Nachschlagewerk mit nach bestimmten Gesichtspunkten ausgewählten und erläuterten **Stichwörtern**, meist mit Angaben zu ihrer Form, ihrer Bedeutung und ihrem Gebrauch. Nach Zweck und Anlage unterscheidet man zum Beispiel ein- und zweisprachige, orthografische, etymologische (die Herkunft erklärende), historische und rückläufige (vom Wortende her geordnete) Wörterbücher. [[dwdswb 1]]
+
+Ein Stichwort heißt auch **Lemma**. [[dwdslem 1]] Es steht für ein **Lexem**, also für ein Wort mit allen seinen Formen, und wird nach Konventionen angesetzt: Nomen stehen im Nominativ Singular, Verben im Infinitiv. [[gramlexw 1]] Wer eine gebeugte Form wie *lief* oder *Äpfel* sucht, muss deshalb zuerst die Grundform (*laufen, Apfel*) bilden. [[gramlexw 1]] [[gwb 5–6]]
+
+### Das Alphabet
+Das **Alphabet** ist die festgelegte Abfolge der Buchstaben einer Sprache. Das Wort ist aus den Namen der ersten beiden griechischen Buchstaben, *alpha* und *beta*, gebildet. Die Griechen hatten die Buchstabenschrift durch Vermittlung der Phönizier aus dem Semitischen übernommen. [[dwdsabc 1]] Zum deutschen Alphabet gehören die Buchstaben *a* bis *z*, die Umlaute *ä, ö, ü* und das *ß*, jeweils auch als Großbuchstaben. Im Amtlichen Regelwerk werden *ä, ö, ü* zusammen mit *a, o, u* eingeordnet und *ß* nach *ss*. [[rdrreg 31]] Alphabetisch ordnen heißt, zuerst nach dem ersten Buchstaben zu ordnen und bei Gleichheit nach dem zweiten, dritten und den folgenden. [[gwb 5]]
+
 ### Wörterbücher sind nützlich
 > Nachschlagen im Wörterbuch hilft mir, wenn ich unsicher bin, wie ein Wort geschrieben wird. [[ssf 44]]
 
 Alle 11 500 Wörter, die im Grundschulwörterbuch stehen, hat niemand im Kopf. Mit den Rechtschreibstrategien kann man sich bei sehr vielen Wörtern selbst herleiten, wie man sie richtig schreibt – aber **ohne Wörterbuch kommt man nicht aus**. Das Wichtigste an einem Wörterbuch ist, dass man sich beim Schreiben **immer selbst helfen** kann. Nur wer viel mit dem Wörterbuch arbeitet, wird ein **schneller Nachschlager** – wie beim Training im Sport. Das richtige Nachschlagen muss aber nicht nur geübt werden: Erst einmal muss man wissen, wie es geht. [[gwb 4]]
+
+### Wörterbuch, Wörterverzeichnis und Regel
+Die Norm der deutschen Schreibung wird durch den Regelteil und das **Amtliche Wörterverzeichnis** des Rats für deutsche Rechtschreibung festgelegt, die einander ergänzen. Die Schreibung vieler Einzelwörter lässt sich nur im Verzeichnis festhalten. [[rdrreg 16]] Das Verzeichnis ist alphabetisch angelegt, beschränkt sich auf den zentralen orthografischen Wortschatz und gibt Flexion und Bedeutung nur an, wenn die Rechtschreibung das verlangt. [[rdrreg 17]] An einigen Stellen weicht es von der strengen alphabetischen Ordnung ab, um zusammengehörige Formen gemeinsam zu zeigen. Eigennamen führt es in der Regel nicht auf. [[rdrreg 18]]
+
+### Aus der Geschichte und digital
+Das umfangreichste je gedruckte Wörterbuch des Deutschen ist das **Deutsche Wörterbuch** von Jacob und Wilhelm Grimm. Die erste Lieferung erschien 1852, der erste Band wurde 1854 vollendet, die letzte Lieferung kam Anfang 1961 heraus. Die 32 Teilbände enthalten etwa 330 000 alphabetisch geordnete Stichwörter und verfolgen die Geschichte jedes Wortes von seinem ersten schriftlichen Beleg an. Zwischen 1998 und 2003 wurde das Werk digitalisiert. [[dwdsdwb 1]]
+
+Das **Digitale Wörterbuch der deutschen Sprache** (DWDS) führt im Internet mehrere Wörterbücher zusammen, darunter Wörterbücher zur heutigen Sprache und solche zur Sprachgeschichte wie das Grimmsche. [[dwdswbs 1]]
 
 ### Nachschlagen und Kontrollieren
 **Nachschlagen** ist die vierte der fünf Rechtschreibstrategien (Mitsprechen, Nachdenken, Merken, Nachschlagen, Kontrollieren): Bist du unsicher, wie ein Wort geschrieben wird, hilft dir das Nachschlagen im Wörterbuch. Hier findest du alle wichtigen Wörter in korrekter Schreibweise. [[gwb 204]]
