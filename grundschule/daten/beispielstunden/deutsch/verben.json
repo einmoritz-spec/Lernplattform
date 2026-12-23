@@ -1,0 +1,365 @@
+{
+ "thema": "deutsch/verben",
+ "titel": "Erzählt oder aufgeschrieben? Perfekt und Präteritum",
+ "kurz": "Die Kinder hören dieselbe Geschichte erzählt und geschrieben, vergleichen die Verbformen und schreiben Erzähltes im Präteritum auf.",
+ "klasse": "3",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Verben in ausgewählte Tempusformen setzen",
+  "grobMeta": {
+   "th": [
+    "sach"
+   ],
+   "kb": "Sprache und Sprachgebrauch untersuchen",
+   "quelle": {
+    "id": "th26-d-einsichten",
+    "t": "Verben in ausgewählte Tempusformen setzen"
+   }
+  },
+  "grobziel2": "Verbformen in Gesprächssituationen bewusst anwenden",
+  "grobMeta2": {
+   "th": [
+    "sach",
+    "selbst"
+   ],
+   "kb": "Sprechen",
+   "quelle": {
+    "id": "th10-d-10",
+    "t": "über Sprache bewusst nachdenken und in vorgegebenen Sprachhandlungssituationen anwenden"
+   }
+  },
+  "kinderziel": "Heute finden wir heraus, wie Verben klingen, wenn wir erzählen, und wie sie in einer geschriebenen Geschichte aussehen.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Vergleich der erzählten und der aufgeschriebenen Geschichte",
+     "mass": "richtig",
+     "inhalt": "die Verbformen im Perfekt und im Präteritum",
+     "op": "zuordnen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "mit Verbkarten, die nebeneinander gelegt werden",
+     "erw": "mit einer Erklärung, welches Hilfsverb (haben oder sein) zum Perfekt gehört"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Hilfe des Merkkastens",
+     "mass": "in richtiger Form",
+     "inhalt": "erzählte Sätze ins Präteritum",
+     "op": "umschreiben"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "mit den verbundenen Verbpaaren auf dem Blatt als Nachschlagehilfe",
+     "erw": "mit unregelmäßigen Verben aus einem eigenen Erlebnis"
+    },
+    "quelle": {
+     "id": "th26-d-einsichten",
+     "t": "Verben in ausgewählte Tempusformen setzen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "im Partnerinterview",
+     "mass": "verständlich in ganzen Sätzen",
+     "inhalt": "ein eigenes Erlebnis im Perfekt",
+     "op": "erzählen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "II",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "mit den Satzanfängen „Ich habe …“ und „Ich bin …“",
+     "erw": "mit mindestens drei verschiedenen Verben, darunter eines mit „sein“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Beispiel der beiden Geschichtenfassungen",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum dieselbe Handlung verschiedene Verbformen haben kann"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "mit der Wahl zwischen „beim Erzählen“ und „in der geschriebenen Geschichte“",
+     "erw": "mit einem eigenen Beispiel aus einem Buch oder Märchen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Erzählen",
+     "Stummer Impuls"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Erzählt frei und lebhaft: „Gestern habe ich im Garten gearbeitet. Ich habe Laub gerecht. Dann ist ein Igel gekommen. Er hat sich im Laub versteckt.“\nLiest danach von einem Blatt wie aus einem Buch: „Gestern arbeitete ich im Garten. Ich rechte Laub. Dann kam ein Igel. Er versteckte sich im Laub.“\nFragt: „Dieselbe Geschichte. Was war anders?“",
+    "kinder": "Hören beide Fassungen.\nBeschreiben den Unterschied mit eigenen Worten, zum Beispiel „Beim ersten Mal hast du immer habe gesagt.“ oder „Das zweite klang wie ein Buch.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Blatt der Lehrkraft mit der aufgeschriebenen Fassung"
+     },
+     {
+      "typ": "frei",
+      "name": "Foto oder Stofftier Igel"
+     }
+    ],
+    "kommentar": "Beide Fassungen erzählen dasselbe, nur die Verbformen ändern sich. So wird der Unterschied hörbar, bevor Fachbegriffe fallen.",
+    "kommentarAp": "Eine persönliche Geschichte weckt Aufmerksamkeit. Jede Beobachtung zählt, auch eine ungenaue."
+   },
+   {
+    "phase": "Erarbeitung",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Tafelbild entwickeln",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Legt vier Streifenpaare an die Tafel: „habe gearbeitet“ und „arbeitete“, „habe gerecht“ und „rechte“, „ist gekommen“ und „kam“, „hat sich versteckt“ und „versteckte sich“.\nFragt: „Wie viele Teile hat die Verbform links? Wie viele rechts?“\nBenennt: Perfekt (zwei Teile, mit haben oder sein) und Präteritum (rechts).\nFragt: „Wann benutzt man was?“ und sammelt Vermutungen. Bestätigt: Beim Erzählen nehmen wir meist das Perfekt, in geschriebenen Geschichten steht oft das Präteritum.",
+    "kinder": "Ordnen die Streifen paarweise zu.\nRahmen haben und ist ein und zählen die Teile.\nVermuten: „Wenn man redet, sagt man die linke.“ und „In Märchen steht es war.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "acht Verbstreifen"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel mit den Spalten Perfekt und Präteritum"
+     }
+    ],
+    "kommentar": "Die Formen stehen nebeneinander und lassen sich vergleichen. Die Regel zur Verwendung wird aus den Beobachtungen gewonnen und nur als Regelfall formuliert, weil beide Formen Vergangenes ausdrücken.",
+    "kommentarAp": "Kinder, die sich sprachlich noch unsicher fühlen, können Streifen legen und zeigen."
+   },
+   {
+    "phase": "Arbeitsphase",
+    "min": 19,
+    "soz": [
+     "pa",
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Partnerinterview",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Stellt den Ablauf vor: erst Interview (5 Minuten), dann das Blatt.\nMacht das Interview mit einem Kind vor: „Was hast du gestern Nachmittag gemacht?“\nHilft bei Formen wie „ich bin gerannt“ und fragt nach: „Wie würde das in einem Buch stehen?“",
+    "kinder": "Befragen sich gegenseitig: „Was hast du gestern gemacht?“ und antworten im Perfekt.\nBearbeiten das Blatt: verbinden die Verbpaare und schreiben Noras Sätze ins Präteritum.\nSchnelle schreiben das Erlebnis des Partnerkindes im Präteritum auf.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     },
+     {
+      "typ": "frei",
+      "name": "Verbstreifen an der Tafel als Hilfe"
+     }
+    ],
+    "kommentar": "Im Interview entsteht das Perfekt von allein. Das Umschreiben verlangt, die Form bewusst zu wechseln. Die Sternaufgabe macht aus dem Gesprochenen einen geschriebenen Text.",
+    "kommentarAp": "Das Partnerkind ist als Zuhörer wichtig. Die Sterne erlauben eine Wahl nach eigener Sicherheit.",
+    "auftrag": [
+     "19 Minuten",
+     "Befragt euch und schreibt dann Erzähltes im Präteritum auf.",
+     "Zuerst zu zweit, dann allein",
+     "Verbpaare aus Aufgabe 1, Streifen an der Tafel",
+     "Fertig, wenn die ersten beiden Aufgaben gelöst sind.",
+     "Lest euch die Sätze gegenseitig vor und vergleicht.",
+     "Blatt „Erzählt und aufgeschrieben“"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Liest zwei Kindersätze vor, einen im Perfekt, einen im Präteritum: „Welcher klingt nach Erzählen, welcher nach Buch? Warum?“\nFragt: „Was ist in beiden Sätzen gleich?“\nDaumenprobe: „Ich kann aus einem erzählten Satz einen Buchsatz machen.“",
+    "kinder": "Ordnen die Sätze ein und begründen, zum Beispiel „Kam ist nur ein Wort, das steht in Geschichten.“\nStellen fest: Beides ist schon passiert.\nSchätzen sich ein.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Die Kinder sagen, dass beide Formen Vergangenes ausdrücken und sich in der Verwendung unterscheiden. Die Daumenprobe zeigt, wer in der nächsten Stunde noch Verbpaare üben sollte.",
+    "kommentarAp": "Die eigenen Sätze der Kinder werden vorgelesen. Das zeigt Wertschätzung für ihre Texte."
+   }
+  ],
+  "material": "Für jedes Kind: Blatt „Erzählt und aufgeschrieben“, Stift\nFür die Lehrkraft: aufgeschriebene Fassung der Gartengeschichte, acht Verbstreifen, Magnete, Timer, Foto oder Stofftier Igel",
+  "notizen": "Didaktischer Schwerpunkt\n– Im Mittelpunkt steht ein Zusammenhang: dieselbe vergangene Handlung, zwei Zeitformen mit verschiedener Verwendung.\n– Futur und Passiv sind nicht Thema dieser Stunde.\n\nDifferenzierung\n– Basis: Verbpaare verbinden, Verbstreifen und Satzanfänge „Ich habe …“, „Ich bin …“.\n– Erweitert: eigenes Erlebnis mit unregelmäßigen Verben im Präteritum aufschreiben.\n– Sprache: Kinder mit Deutsch als Zweitsprache bekommen die Formen von haben und sein an der Tafel.\n\nWenn die Zeit knapp wird\n– Das Interview wird auf eine Frage je Kind gekürzt, die Sternaufgabe zur Hausaufgabe.",
+  "sachanalyse": "Zeitformen der Vergangenheit\n– Das Perfekt wird meistens verwendet, wenn man über Vergangenes spricht, man nennt es auch Sprechvergangenheit [[gsg 45]]\n– Das Präteritum drückt Vergangenes aus und steht vor allem in Märchen, Geschichten und Erzählungen (Erzählzeit) [[gsg 43]]\n– Die Zeitstufe früher kann man mit „ich malte“ oder „ich habe gemalt“ ausdrücken [[gsg 40]]\n\nBildung der Formen\n– Das Perfekt ist eine zusammengesetzte Zeitform mit den Hilfsverben haben oder sein [[gsg 46]]\n– Verben der Bewegung oder Veränderung bilden das Perfekt mit sein, zum Beispiel laufen, rennen, fallen [[gsg 46]]\n– Regelmäßige Verben bilden das Präteritum aus Wortstamm und den Endungen -te, -test, -te, -ten, -tet, -ten [[gsg 44]]\n– Unregelmäßige Verben verändern sich im Präteritum stark, zum Beispiel kommen: er kam, lesen: sie las [[gsg 44]]\n\nGrundlagen zum Verb\n– Verben bestehen aus mindestens Wortstamm und Endung, im Wörterbuch steht die Grundform [[gsg 35]]\n– Das Verb verändert seine Form danach, wer etwas tut und wann es geschieht (Konjugation) [[gsg 35]]",
+  "lernvoraussetzungen": "Die Kinder kennen das Verb als Tunwort, die Grundform und die Personalformen im Präsens. Sie erzählen im Alltag bereits im Perfekt, ohne die Form zu benennen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Verben in einem Satz finden",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "zu zweit abwechselnd fragen und antworten",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "kurze Sätze richtig abschreiben",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Das Perfekt wird nur als „habe“ und ein zweites Wort ohne Zusammenhang gesehen."
+    },
+    {
+     "t": "Bei unregelmäßigen Verben entstehen Formen wie „kommte“ oder „geht gegangen“."
+    },
+    {
+     "t": "Kinder halten die geschriebene Fassung für „richtiger“ als die erzählte."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Verbpaare zum Verbinden und Satzanfänge für die Basis anbieten",
+     "art": "diff"
+    },
+    {
+     "t": "Sternaufgabe mit eigenem Erlebnis für Sichere",
+     "art": "diff"
+    },
+    {
+     "t": "haben und sein in allen Personen sichtbar aufhängen",
+     "art": "sprache"
+    },
+    {
+     "t": "Verbstreifen vorher beschriften",
+     "art": "material"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können beim Vergleich der erzählten und der aufgeschriebenen Geschichte richtig die Verbformen im Perfekt und im Präteritum zuordnen.",
+   "Die Schülerinnen und Schüler können mit Hilfe des Merkkastens in richtiger Form erzählte Sätze ins Präteritum umschreiben.",
+   "Die Schülerinnen und Schüler können im Partnerinterview verständlich in ganzen Sätzen ein eigenes Erlebnis im Perfekt erzählen.",
+   "Die Schülerinnen und Schüler können am Beispiel der beiden Geschichtenfassungen mit eigenen Worten begründen, warum dieselbe Handlung verschiedene Verbformen haben kann."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Erzählt und aufgeschrieben",
+   "s": {
+    "titel": "Erzählt und aufgeschrieben",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "typ": "kasten",
+     "titel": "Merke",
+     "text": "**Perfekt** (erzählen): haben oder sein + Verb: Ich habe gespielt.\n**Präteritum** (Geschichten schreiben): ein Wort: Ich spielte.",
+     "stil": "merk"
+    },
+    {
+     "typ": "zuordnen",
+     "anw": "Verbinde, was zusammengehört.",
+     "niveau": 1,
+     "text": "ich habe gespielt = ich spielte\nich habe gelacht = ich lachte\nich habe gemalt = ich malte\nich bin gelaufen = ich lief\nich bin gekommen = ich kam\nich habe gesehen = ich sah",
+     "reihe": [
+      3,
+      0,
+      5,
+      1,
+      2,
+      4
+     ]
+    },
+    {
+     "typ": "umschreiben",
+     "anw": "Nora erzählt. Schreibe ihre Sätze im Präteritum auf, so wie in einem Buch.",
+     "niveau": 2,
+     "text": "Ich habe einen Turm gebaut. = Ich baute einen Turm.\nMein Bruder hat gelacht. = Mein Bruder lachte.\nDann sind wir in den Garten gerannt. = Dann rannten wir in den Garten.\nDort haben wir gespielt. = Dort spielten wir.",
+     "zeilen": 1,
+     "nummern": true
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Schreibe im Präteritum auf, was dein Partnerkind erzählt hat.",
+     "niveau": 3,
+     "z": 2,
+     "loesung": "Zum Beispiel: Ben spielte Fußball."
+    }
+   ]
+  }
+ ]
+}

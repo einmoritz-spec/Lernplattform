@@ -1,0 +1,448 @@
+{
+ "thema": "deutsch/literarisches-lernen",
+ "titel": "Kopfkino: Was sitzt da im Schrank?",
+ "kurz": "Die Kinder hören eine spannende Geschichte, malen ihr Kopfkino und prüfen, was im Text steht und was sie selbst dazudenken.",
+ "klasse": "2",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Lebendige Vorstellungen zu einer vorgelesenen Geschichte äußern",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "selbst"
+   ],
+   "kb": "Lesen",
+   "quelle": {
+    "id": "th10-d-6",
+    "t": "lebendige Vorstellungen zum Gelesenen äußern"
+   }
+  },
+  "grobziel2": "Vorstellungen zu Figur, Raum und Handlung in einem Bild zur Geschichte darstellen",
+  "grobMeta2": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+   "quelle": {
+    "id": "kmk-d-tm3",
+    "t": "setzen Informationen zu Raum, Zeit, Handlung, Figuren und Atmosphäre in Vorstellungen um"
+   }
+  },
+  "kinderziel": "Heute schauen wir, welchen Film eine Geschichte in unserem Kopf macht.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach dem Vorlesen der Geschichte mit geschlossenen Augen",
+     "mass": "mit eigenen Worten",
+     "inhalt": "zwei Dinge aus ihrem Kopfkino",
+     "op": "nennen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "I",
+    "kb": "Lesen",
+    "diff": {
+     "an": true,
+     "basis": "mit den Satzanfängen „Ich sehe …“ und „Ich höre …“",
+     "erw": "mit einem Gefühl, das zu der Stelle passt"
+    },
+    "quelle": {
+     "id": "th10-d-6",
+     "t": "lebendige Vorstellungen zum Gelesenen äußern"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit dem Textblatt",
+     "mass": "passend zum Text",
+     "inhalt": "ein Bild zur Geschichte mit Schrank, Türspalt und grünen Punkten",
+     "op": "zeichnen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+    "diff": {
+     "an": true,
+     "basis": "mit den drei im Text markierten Wörtern und erneutem Hören der Stelle",
+     "erw": "mit einer eigenen Ergänzung, die zum Text passt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an fünf Sätzen",
+     "mass": "richtig",
+     "inhalt": "zwischen Aussagen aus dem Text und Dazugedachtem",
+     "op": "unterscheiden"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "kb": "Lesen",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Partnerkind und dem Finger in den Zeilen des Textes",
+     "erw": "mit der Zeilennummer als Beleg"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Vergleich zweier Bilder",
+     "mass": "mit einem Hinweis auf den Text",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum ein Bild zur Geschichte passt oder nicht"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "III",
+    "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+    "diff": {
+     "an": true,
+     "basis": "mündlich mit dem Satzanfang „Das passt, weil im Text steht …“",
+     "erw": "mit der Erklärung, warum zwei verschiedene Bilder beide passen können"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Aktivierungs- und Hinführungsphase",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Kratzt leise mit dem Fingernagel an einem Karton, ohne etwas zu sagen. Fragt: „Augen zu. Was war das? Was siehst du gerade vor dir?“\nSammelt drei Antworten ohne Wertung und erklärt: „Beim Zuhören läuft in deinem Kopf ein Film. Heute schauen wir uns dein Kopfkino genau an.“",
+    "kinder": "Lauschen mit geschlossenen Augen und beschreiben, was sie sich vorstellen, zum Beispiel „eine Maus im Karton“ oder „jemand an der Tür“.\nBemerken, dass alle etwas anderes sehen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Pappkarton zum Kratzen"
+     }
+    ],
+    "kommentar": "Das Geräusch zeigt sofort, dass Vorstellungen von selbst entstehen und verschieden sind. Damit ist der Gegenstand der Stunde erfahrbar, bevor ein Wort über ihn fällt.",
+    "kommentarAp": "Ein kleines Geheimnis am Anfang sammelt die Aufmerksamkeit. Niemand kann falsch raten, deshalb trauen sich auch stille Kinder."
+   },
+   {
+    "phase": "Verstehensphase: Hören und Vorstellen",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vorlesen",
+     "Blitzlicht"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Liest die Geschichte „Der Schrank im Treppenhaus“ langsam vor, die Kinder haben die Augen zu. Macht nach „Nele hört ein Kratzen“ und nach „Zwei grüne Punkte leuchten darin“ eine lange Pause.\nLiest ein zweites Mal und fragt dann: „Was siehst du? Was hörst du? Sag nur eine Sache.“\nFragt nach: „An welcher Stelle hast du das gesehen?“",
+    "kinder": "Hören mit geschlossenen Augen und nennen reihum je ein Bild oder Geräusch, zum Beispiel „Ich sehe zwei Augen“, „Ich höre die Treppe knarren“.\nNennen, soweit sie es wissen, die Stelle aus der Geschichte.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Text der Geschichte für die Lehrkraft"
+     },
+     {
+      "typ": "werkz",
+      "ref": "ziehen",
+      "name": "Kinder ziehen"
+     }
+    ],
+    "kommentar": "Die Pausen geben Zeit, Bilder entstehen zu lassen. Die Nachfrage nach der Stelle bereitet den Blick vom eigenen Bild zurück zum Text vor.",
+    "kommentarAp": "Die geschlossenen Augen schaffen Ruhe. Das Blitzlicht gibt jedem Kind einen kurzen, sicheren Beitrag."
+   },
+   {
+    "phase": "Gestaltungsphase",
+    "min": 14,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Verteilt das Blatt „Mein Kopfkino“ und liest die Aufgaben vor: „Male, was du gesehen hast. Drei Dinge aus der Geschichte müssen im Bild sein.“\nZeigt die Wörter Schrank, Türspalt und Punkte an der Tafel.\nGeht herum und fragt: „Wo steht das im Text?“",
+    "kinder": "Lesen den Text noch einmal, suchen die drei Dinge und malen ihr Bild.\nSchreiben Geräusche dazu oder ergänzen etwas Eigenes und kreisen es gelb ein.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Beim Malen müssen die Kinder entscheiden, wie etwas aussieht. So wird die Vorstellung genauer. Die drei Vorgaben binden das freie Bild an den Text.",
+    "kommentarAp": "Malen lässt jedem Kind sein eigenes Tempo. Wer schnell ist, findet in der dritten Aufgabe eine neue Frage statt mehr vom Gleichen.",
+    "auftrag": [
+     "14 Minuten",
+     "Lies den Text, male dein Kopfkino und schreibe dazu.",
+     "Allein",
+     "Markierte Wörter an der Tafel, Lehrkraft liest auf Wunsch noch einmal vor",
+     "Fertig, wenn Schrank, Türspalt und grüne Punkte im Bild sind.",
+     "Zeig mit dem Finger im Text, wo die drei Dinge stehen.",
+     "Blatt „Mein Kopfkino“"
+    ]
+   },
+   {
+    "phase": "Vergleichsphase: Text oder Kopfkino",
+    "min": 8,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Partnerkontrolle",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Lässt je zwei Kinder ihre Bilder nebeneinanderlegen: „Was ist bei euch gleich, was ist verschieden?“\nTeilt das Blatt „Steht das da?“ aus und gibt den Hinweis: „Zeigt bei jedem Satz mit dem Finger auf die Zeile.“",
+    "kinder": "Vergleichen ihre Bilder, zum Beispiel „Bei dir ist die Katze schwarz, bei mir ist sie weiß.“\nEntscheiden bei fünf Sätzen, ob sie im Text stehen, und begründen die beiden Zusatzaufgaben.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Erst der Vergleich macht sichtbar, was aus dem Text stammt und was jede Person selbst ergänzt. Das ist der Kern der Stunde.",
+    "kommentarAp": "Die Bilder des anderen Kindes werden zum Gesprächsanlass. Keines wird als falsch abgetan, solange es zum Text passt.",
+    "auftrag": [
+     "8 Minuten",
+     "Vergleicht eure Bilder und löst dann die Sätze.",
+     "Zu zweit",
+     "Der Text auf dem ersten Blatt, Zeilennummern",
+     "Fertig, wenn alle fünf Sätze angekreuzt sind und eine Sternfrage beantwortet ist.",
+     "Sucht bei Streit die Zeile im Text.",
+     "Blatt „Steht das da?“"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Hängt zwei Bilder von Kindern auf, die sich deutlich unterscheiden, und fragt: „Dürfen beide so aussehen?“\nZeigt ein selbst gemaltes Bild mit blauem Schrank: „Und dieses?“\nSchreibt an die Tafel: Der Text gibt etwas vor. Den Rest male ich dazu.\nFragt zum Schluss: „Ich kann sagen, was im Text steht und was ich dazudenke.“",
+    "kinder": "Entscheiden und begründen, zum Beispiel „Die Katzenfarbe steht nicht da, also geht beides.“ oder „Der Schrank muss braun sein.“\nWiederholen den Satz an der Tafel in eigenen Worten.\nSchätzen sich mit dem Daumen ein.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "zwei Kinderbilder"
+     },
+     {
+      "typ": "frei",
+      "name": "vorbereitetes Bild mit blauem Schrank"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel mit dem Merksatz"
+     }
+    ],
+    "kommentar": "Das Gegenbild mit blauem Schrank zeigt die Grenze: Nicht jedes Bild passt. Gleichzeitig wird sichtbar, dass der Text Stellen offen lässt, die jede Person selbst füllt.",
+    "kommentarAp": "Die eigenen Bilder stehen im Mittelpunkt, das macht stolz. Die Daumenprobe zeigt schnell, wer beim nächsten Vorlesen noch Unterstützung braucht."
+   }
+  ],
+  "material": "Für jedes Kind: Blatt „Mein Kopfkino“, Blatt „Steht das da?“, Buntstifte und ein gelber Stift\nFür die Lehrkraft: Pappkarton, Geschichte „Der Schrank im Treppenhaus“ (eigens für diese Stunde geschrieben), vorbereitetes Bild mit blauem Schrank, Timer\nTafel: die Wörter Schrank, Türspalt, Punkte, die Satzanfänge „Ich sehe …“ und „Ich höre …“, Merksatz",
+  "notizen": "Didaktischer Schwerpunkt\n– Ein Aspekt literarischen Lernens steht im Mittelpunkt: beim Hören Vorstellungen entwickeln und sie am Text überprüfen.\n– Die Geschichte lässt bewusst offen, welches Tier im Schrank sitzt und wie es aussieht.\n\nDifferenzierung\n– Basis: Geschichte zweimal hören, Satzanfänge, drei markierte Wörter, Bild statt Schreiben, Partnerkind beim zweiten Blatt.\n– Erweitert: Geräusche aufschreiben, eigene Ergänzung mit Begründung, Zeilennummer als Beleg, beide Bilder begründen.\n– Sprache: Spalt, leuchten und maunzen werden beim zweiten Vorlesen mit einer Geste gezeigt.\n– Kinder, die sich im Dunkeln unwohl fühlen, dürfen die Augen offen lassen und auf den Boden schauen.\n\nWenn die Zeit knapp wird\n– Vom zweiten Blatt nur die fünf Sätze bearbeiten, die Sternfragen mündlich in der Reflexion besprechen.",
+  "sachanalyse": "Vorstellungen beim Lesen und Hören\n– Literarische Texte regen dazu an, sich Räume, Figuren, Geräusche und Stimmungen mit allen Sinnen vorzustellen [[spin06ll 8]]\n– Das Vorstellen ist nicht beliebig, sondern entfaltet, was im Text angelegt ist [[spin06ll 8]]\n– Kinder neigen dazu, den Text mit eigenen Alltagserfahrungen gleichzusetzen [[spin06ll 8]]\n– Ziel ist, die intensive Vorstellungsbildung zu erhalten und zunehmend genauer und textnäher zu machen [[spin06ll 8]]\n– Kreativ-produktive Verfahren unterstützen das besonders [[spin06ll 8]]\nLiterarisches Lernen\n– Gemeint sind Lernprozesse, die sich auf fiktionale, poetische Texte beziehen [[spin06ll 6–7]]\n– Dazu gehören Hören und Sehen, Kinder begegnen Literatur schon vor dem Lesenlernen [[spin06ll 6–7]]\n– Es geht weniger um die „richtige“ Deutung als um Fähigkeiten, die beim nächsten Text wieder helfen [[spin06ll 7]]\n– Es beginnt in der Grundschule und wird durch Vorlesen vor der Schule vorbereitet [[spin06ll 7]]\nBeteiligung und Vorlesen\n– Persönliches Angesprochensein und Aufmerksamkeit für den Text steigern sich gegenseitig [[spin06ll 8–9]]\n– Fragen nach Intimem verbieten sich [[spin06ll 8–9]]\n– Beim Vorlesen lassen Tempo und Pausen Vorstellungen entstehen [[spin06ll 16]]",
+  "lernvoraussetzungen": "Die Kinder kennen das Vorlesen und können einer kurzen Geschichte folgen. Sie lesen einfache Sätze selbst. Dass man zwischen dem Text und den eigenen Bildern unterscheiden kann, ist neu.",
+  "lv": {
+   "vw": [
+    {
+     "t": "einer kurzen vorgelesenen Geschichte ruhig zuhören",
+     "kb": "selbst",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "kurze Sätze selbst lesen",
+     "kb": "sach",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "mit einfachen Zeichnungen etwas darstellen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "eine Meinung mit „weil“ sagen",
+     "kb": "methode",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Der Text wird mit den eigenen Alltagserfahrungen gleichgesetzt, zum Beispiel „Im Schrank ist unsere Katze“.",
+     "b": [
+      "spin06ll",
+      "8"
+     ]
+    },
+    {
+     "t": "Nur ein Bild kann richtig sein."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Geschichte zweimal vorlesen und drei Wörter markiert an die Tafel schreiben",
+     "art": "diff"
+    },
+    {
+     "t": "Sternaufgabe mit eigener Ergänzung für schnelle Kinder bereithalten",
+     "art": "diff"
+    },
+    {
+     "t": "Schwierige Wörter mit Gesten zeigen",
+     "art": "sprache"
+    },
+    {
+     "t": "Ruhigen Sitzkreis und Arbeitsplätze mit Buntstiften vorbereiten",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können nach dem Vorlesen der Geschichte mit geschlossenen Augen mit eigenen Worten zwei Dinge aus ihrem Kopfkino nennen.",
+   "Die Schülerinnen und Schüler können mit dem Textblatt passend zum Text ein Bild zur Geschichte mit Schrank, Türspalt und grünen Punkten zeichnen.",
+   "Die Schülerinnen und Schüler können an fünf Sätzen richtig zwischen Aussagen aus dem Text und Dazugedachtem unterscheiden.",
+   "Die Schülerinnen und Schüler können beim Vergleich zweier Bilder mit einem Hinweis auf den Text begründen, warum ein Bild zur Geschichte passt oder nicht."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Mein Kopfkino",
+   "s": {
+    "titel": "Der Schrank im Treppenhaus: Mein Kopfkino",
+    "groesse": 15,
+    "lin": "2"
+   },
+   "bs": [
+    {
+     "typ": "text",
+     "text": "Abends muss Nele die Zeitung holen.\nDas Licht im Treppenhaus geht nicht.\nUnten neben der Tür steht der alte, braune Schrank.\nNele hört ein Kratzen.\nDie Schranktür ist einen Spalt offen.\nZwei grüne Punkte leuchten darin.\nNele hält die Luft an.\nDa maunzt es.",
+     "gr": "gross",
+     "zeilenNr": true
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Male dein Kopfkino. Der Schrank, der Türspalt und die zwei grünen Punkte müssen zu sehen sein.",
+     "niveau": 1,
+     "z": 0,
+     "loesung": ""
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       ""
+      ]
+     ],
+     "zl": 1,
+     "sp": 1,
+     "kopf": false,
+     "zh": 38
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Was hörst du in deinem Kopf? Schreibe ein oder zwei Geräusche.",
+     "niveau": 2,
+     "z": 1,
+     "loesung": "Zum Beispiel: Kratzen, Maunzen, Neles Schritte."
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Male etwas dazu, das nicht im Text steht. Kreise es gelb ein. Schreibe auf, warum es passt.",
+     "niveau": 3,
+     "z": 2,
+     "loesung": "Zum Beispiel: Ein Besen lehnt am Schrank. Das passt, weil Treppenhäuser oft geputzt werden."
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Steht das da?",
+   "s": {
+    "titel": "Steht das da?",
+    "groesse": 15,
+    "lin": "2"
+   },
+   "bs": [
+    {
+     "typ": "auswahl",
+     "anw": "Steht das im Text, oder hat das jemand dazugedacht? Kreuze an.",
+     "text": "Der Schrank ist alt.\n+ steht im Text\n- dazugedacht\nNele trägt eine rote Jacke.\n- steht im Text\n+ dazugedacht\nDie Schranktür ist einen Spalt offen.\n+ steht im Text\n- dazugedacht\nNele hört ein Kratzen.\n+ steht im Text\n- dazugedacht\nIm Schrank sitzt eine schwarze Katze.\n- steht im Text\n+ dazugedacht",
+     "nebeneinander": true
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Im Kopfkino von Ali ist der Schrank blau. Darf das sein? Begründe mit dem Text.",
+     "niveau": 2,
+     "z": 1,
+     "loesung": "Nein, er ist braun."
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Bei Mia ist die Katze weiß, bei Ben grau. Wer hat recht? Begründe.",
+     "niveau": 3,
+     "z": 2,
+     "loesung": "Beide. Der Text nennt keine Farbe für die Katze."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,507 @@
+{
+ "thema": "deutsch/kinderbuch",
+ "titel": "Meine Lesekiste: Drei Dinge verraten mein Buch",
+ "kurz": "Die Kinder stellen ein selbst gelesenes Buch mit einer Lesekiste vor und begründen ihre Dinge, ohne das Ende zu verraten.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Ein Kinder- oder Sachbuch auswählen und adressatengerecht vorstellen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+   "quelle": {
+    "id": "th26-d-praesentieren",
+    "t": "ein Kinder- oder Sachbuch auswählen und unter Verwendung geeigneter analoger oder digitaler Präsentationsformen adressatengerecht vorstellen"
+   }
+  },
+  "grobziel2": "Sich mit anderen über Texte verständigen",
+  "grobMeta2": {
+   "th": [
+    "sozial"
+   ],
+   "kb": "Sprechen",
+   "quelle": {
+    "id": "th10-d-6",
+    "t": "sich mit anderen über Texte verständigen"
+   }
+  },
+  "kinderziel": "Heute stelle ich mein Buch so vor, dass andere Lust bekommen, es zu lesen.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Hilfe des Steckbriefs",
+     "mass": "vollständig",
+     "inhalt": "Titel, Autorin oder Autor, Figuren und Handlung eines selbst gewählten Buchs",
+     "op": "zusammenstellen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+    "diff": {
+     "an": true,
+     "basis": "mit Bilderbuch oder kurzem Erstlesebuch und dem Klappentext als Hilfe",
+     "erw": "mit Verlag, Illustration und Schauplätzen auf der Rückseite"
+    },
+    "quelle": {
+     "id": "th10-d-6",
+     "t": "ein Kinderbuch nach festgelegten Kriterien vorstellen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "anhand der Lesekiste",
+     "mass": "mit Seitenangabe",
+     "inhalt": "die Wahl von drei wichtigen Dingen aus dem Buch",
+     "op": "begründen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "III",
+    "kb": "Schreiben",
+    "diff": {
+     "an": true,
+     "basis": "mit zwei Dingen und dem Satzanfang „Es ist wichtig, weil …“",
+     "erw": "mit der Frage, was eine Figur beim Ding fühlt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in einer Gruppe von vier Kindern",
+     "mass": "adressatengerecht und ohne das Ende zu verraten",
+     "inhalt": "das eigene Buch",
+     "op": "vorstellen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "II",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Redeplan in fester Reihenfolge und einem Satz zum Vorlesen",
+     "erw": "frei sprechend mit einer geübten Vorlesestelle"
+    },
+    "quelle": {
+     "id": "th26-d-praesentieren",
+     "t": "ein Kinder- oder Sachbuch auswählen und unter Verwendung geeigneter analoger oder digitaler Präsentationsformen adressatengerecht vorstellen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit dem Zuhörbogen",
+     "mass": "fair",
+     "inhalt": "eine Rückmeldung zur Buchvorstellung",
+     "op": "geben"
+    },
+    "th": [
+     "sozial"
+    ],
+    "ab": "III",
+    "kb": "Zuhören",
+    "diff": {
+     "an": true,
+     "basis": "durch Ankreuzen und einen Satz „Mir hat gefallen, dass …“",
+     "erw": "mit einer Frage an das vorstellende Kind"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Stellt eine Kiste mit drei Gegenständen aus einem eigenen, vorher gelesenen Kinderbuch in die Mitte.\nHolt ein Ding nach dem anderen heraus und fragt: „Was hat das wohl mit dem Buch zu tun?“\nVerrät erst danach Titel und Autorin oder Autor und lässt ein Ding selbst begründen: „Das ist wichtig, weil …“",
+    "kinder": "Vermuten, welche Rolle die Dinge in der Geschichte spielen.\nHören die Begründung und vergleichen mit den eigenen Vermutungen.\nÄußern, ob sie Lust auf das Buch bekommen haben.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Kiste mit drei Gegenständen aus einem Buch der Lehrkraft"
+     },
+     {
+      "typ": "frei",
+      "name": "das passende Buch"
+     }
+    ],
+    "kommentar": "Die Kiste macht Neugier und zeigt das Ziel der Stunde an einem Beispiel: Ein Ding steht für eine Stelle im Buch. Das Auswählen ist wichtiger als das fertige Produkt [[spin10 229]].",
+    "kommentarAp": "Gegenstände zum Anfassen ziehen auch Kinder an, die ungern über Bücher sprechen."
+   },
+   {
+    "phase": "Hinführung",
+    "min": 12,
+    "soz": [
+     "kl",
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Brainstorming"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Sammelt mit den Kindern: „Was wollt ihr über ein Buch wissen, bevor ihr es selbst lest?“\nOrdnet die Antworten an der Tafel: Titel, Autorin oder Autor, Figuren, Ort, worum es geht, warum gefällt es.\nVereinbart als Regel: Das Ende wird nicht verraten.",
+    "kinder": "Nennen Fragen wie „Wer spielt mit?“ oder „Ist es spannend?“.\nHolen ihr Buch, das sie vorher gewählt und gelesen haben, und suchen Titel und Autorin oder Autor auf dem Cover.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Buch jedes Kindes aus Klassenbücherei oder von zu Hause"
+     }
+    ],
+    "kommentar": "Die Kriterien entstehen aus den Fragen der Kinder und sind deshalb verständlich. Die Regel schützt die Neugier der Zuhörenden.",
+    "kommentarAp": "Jedes Kind arbeitet mit seinem eigenen Buch. Damit wird die Wahl wertgeschätzt, auch bei Comic oder Sachbuch."
+   },
+   {
+    "phase": "Erarbeitung",
+    "min": 30,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Textarbeit"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Erklärt Steckbrief und Lesekiste und gibt als Richtwert zehn Minuten für den Steckbrief.\nBittet: „Suche zu jedem Ding die Seite im Buch.“ Geht herum und fragt: „Warum gerade dieses Ding?“\nLässt kurz einen Probedurchlauf mit dem Nachbarkind machen.",
+    "kinder": "Füllen den Steckbrief aus, schreiben Verlag, Illustration und Schauplätze bei Bedarf auf die Rückseite und blättern dafür im Buch zurück.\nWählen drei Dinge, malen sie und begründen sie mit Seitenzahl.\nWer fertig ist, beantwortet die Zusatzaufgaben und übt eine Vorlesestelle.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die Kinder kehren in den Text zurück und prüfen ihre Aussagen am Buch. Die Begründung mit Seite macht das Verstehen sichtbar.",
+    "kommentarAp": "Die Klasse arbeitet im eigenen Tempo, ohne Vergleich. Wer wenig schreibt, kann mehr malen.",
+    "auftrag": [
+     "30 Minuten",
+     "Fülle den Steckbrief aus und suche drei wichtige Dinge aus deinem Buch.",
+     "Allein, Probedurchlauf zu zweit",
+     "Klappentext und Inhaltsverzeichnis, Satzanfang „Es ist wichtig, weil …“",
+     "Fertig, wenn drei Dinge mit Begründung und Seite dastehen.",
+     "Prüft zu zweit, ob die Seite zum Ding passt.",
+     "Steckbrief und Blatt „Drei Dinge aus meinem Buch“"
+    ]
+   },
+   {
+    "phase": "Bewegungspause",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [],
+    "lehrer": "Nennt Dinge aus bekannten Geschichten und sagt: „Stellt das Ding mit dem Körper dar, ohne zu sprechen.“",
+    "kinder": "Stellen zum Beispiel einen Schlüssel, ein Schiff oder einen Baum als Pantomime dar und raten.",
+    "medien": [],
+    "kommentar": "Die Bewegung lockert auf und bleibt beim Gedanken, dass Dinge für Geschichten stehen können.",
+    "kommentarAp": "Kurzes Spiel ohne Gewinner, danach fällt das Zuhören leichter."
+   },
+   {
+    "phase": "Präsentationsphase",
+    "min": 25,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Präsentation",
+     "Galeriegang"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Bildet Gruppen mit vier Kindern, teilt das Blatt mit Redeplan und Zuhörbogen aus und nennt vier Minuten pro Buch.\nAchtet auf die Reihenfolge: vorstellen, vorlesen, Rückmeldung, Frage.\nHört zu und notiert gute Begründungen für die Reflexion.",
+    "kinder": "Stellen nacheinander ihr Buch mit den Dingen vor und lesen eine kurze Stelle vor.\nKreuzen beim Zuhören ihren Bogen für das Kind rechts von ihnen an und stellen eine Frage.\nSagen, was gefallen hat.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b3"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     },
+     {
+      "typ": "werkz",
+      "ref": "laut",
+      "name": "Lautstärke-Ampel"
+     }
+    ],
+    "kommentar": "In der kleinen Gruppe sprechen alle Kinder, und die Zuhörerinnen und Zuhörer haben eine klare Aufgabe. So bleibt die Aufmerksamkeit hoch.",
+    "kommentarAp": "Die Gruppe ist ein geschützter Raum. Kinder, die ungern vor der Klasse sprechen, trauen sich hier mehr zu.",
+    "auftrag": [
+     "25 Minuten",
+     "Stellt euer Buch mit der Kiste vor, lest kurz vor und gebt Rückmeldung.",
+     "In Vierergruppen, reihum",
+     "Redeplan und Zuhörbogen, jedes Kind bewertet das Kind rechts neben sich",
+     "Fertig, wenn alle vorgestellt und eine Rückmeldung bekommen haben.",
+     "Der Zuhörbogen wird dem vorstellenden Kind gegeben.",
+     "Blatt „Vorstellen und zuhören“"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Fragt: „Welches Buch möchtest du jetzt lesen und warum?“\nLiest zwei Begründungen aus den Gruppen vor und fragt: „Woran erkennen wir, dass jemand wirklich im Buch gelesen hat?“\nLegt ein Tauschregal oder eine Leseliste an.",
+    "kinder": "Nennen ein Buch und eine Begründung.\nSchreiben ihren Buchtitel auf die Leseliste.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Klassenbücherei mit Leseliste"
+     },
+     {
+      "typ": "thema",
+      "ref": "deutsch/kinderbuch?abschnitt=ideen",
+      "name": "Ideen zur Lesekultur"
+     }
+    ],
+    "kommentar": "Die Rückfrage verbindet Vorstellung und Lesen: Überzeugen kann, wer sich auf das Buch bezieht. Die Leseliste führt ins Weiterlesen.",
+    "kommentarAp": "Bücher, die andere empfehlen, werden interessant. So wächst Lust auf mehr."
+   }
+  ],
+  "material": "Kiste mit drei Gegenständen aus einem Buch, das die Lehrkraft vorher gelesen hat, und das Buch dazu\nJedes Kind bringt ein Buch mit, das es vor der Stunde gelesen oder angelesen hat, oder wählt eines aus der Klassenbücherei\nSteckbrief „Mein Buch“, Blatt „Drei Dinge aus meinem Buch“ und Blatt „Vorstellen und zuhören“\nWer möchte, sammelt die echten Dinge zu Hause in einem Schuhkarton",
+  "notizen": "Didaktischer Schwerpunkt\n– Im Mittelpunkt steht eine Fertigkeit: ein Buch begründet und ohne Ende vorstellen.\n– Die Kinder wählen ihr Buch selbst. Das Buch muss vor der Stunde gelesen oder angelesen sein, deshalb wird es eine Woche vorher angekündigt.\n\nDifferenzierung\n– Basis: Bilderbuch oder Erstlesebuch, zwei Dinge statt drei, Satzanfänge und Redeplan in fester Reihenfolge.\n– Erweitert: Figur und Gefühl zum Ding, frei sprechen, eine Vorlesestelle mit Betonung üben.\n– Sprache: Die Wörter Titel, Autorin, Figur, Ort, Handlung, Seite stehen mit Beispiel an der Tafel.\n– Kinder ohne eigenes Buch wählen aus der Klassenbücherei, niemand muss etwas von zu Hause mitbringen.\n\nWenn die Zeit knapp wird\n– Gruppen aus drei Kindern bilden oder die Vorlesestelle weglassen. Die restlichen Vorstellungen folgen in der Lesestunde.",
+  "sachanalyse": "Kinder lesen und wählen\n– Kinder lesen gemeinsam oder wählen selbst ein Buch, begründen die Wahl und stellen es vor [[kmkdp22 18–19]]\n– Der Unterricht soll Freude, Interesse und Bereitschaft wecken, sich mit Texten zu beschäftigen [[lpdth26 26]]\n– Kinder wählen Bücher nach Interessen und Vorlieben aus [[kmkdp22 18]]\n– Ab Klasse 3 kommen Buchwissen wie Verlag, Kapitel, Illustration und Klappentext hinzu [[lpdlsa26 29]]\n\nEin Buch vorstellen\n– Die Buchpräsentation zielt darauf, sich intensiver auf ein Buch einzulassen und anschaulich zu sprechen und vorzulesen [[spin10 201]]\n– Kinder können in Gruppen ein gemeinsam gewähltes Buch vorstellen, etwa mit szenischem Vorlesen, ohne dass der Aufwand ausufert [[spin10 201]]\n– Für eine Lesekiste werden Gegenstände aus der Geschichte ausgewählt, das Auswählen regt zum Nachdenken über den Text an [[spin10 229]]\n– Deutungen werden mit Textstellen belegt und im literarischen Gespräch ausgetauscht [[kmkdp22 19]]\n\nLesekultur\n– Leseanimation wirkt nur mit echten Büchern, nicht nur mit Lesebuch und Kopien [[spin10 192]]\n– Lesemotivation, Leseumfeld und Austausch prägen, wie gut Kinder lesen lernen [[lpdth26 23]]",
+  "lernvoraussetzungen": "Die Kinder haben Erfahrung mit selbst gewählten Büchern und kurzen Gesprächen darüber. Einen Steckbrief haben sie meist schon ausgefüllt. Ein Buch begründet vorzustellen und dabei eine Stelle zu belegen, ist noch nicht sicher.",
+  "lv": {
+   "vw": [
+    {
+     "t": "ein Buch oder einen längeren Abschnitt selbstständig lesen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "eine Stelle im Buch wiederfinden und die Seitenzahl notieren",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "vor einer kleinen Gruppe in ganzen Sätzen sprechen",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "eine Rückmeldung freundlich formulieren",
+     "kb": "selbst",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Eine Buchvorstellung ist eine vollständige Nacherzählung mit Ende."
+    },
+    {
+     "t": "Nur dicke Romane sind richtiges Lesen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Bücher unterschiedlicher Länge und Art aus der Klassenbücherei bereithalten",
+     "art": "diff"
+    },
+    {
+     "t": "Redeplan und Satzanfänge für Kinder, die unsicher sprechen",
+     "art": "diff"
+    },
+    {
+     "t": "Fachwörter Titel, Figur und Handlung an der Tafel sichtbar machen",
+     "art": "sprache"
+    },
+    {
+     "t": "Kiste, Buch und Gruppeneinteilung vor der Stunde vorbereiten",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können mit Hilfe des Steckbriefs vollständig Titel, Autorin oder Autor, Figuren und Handlung eines selbst gewählten Buchs zusammenstellen.",
+   "Die Schülerinnen und Schüler können anhand der Lesekiste mit Seitenangabe die Wahl von drei wichtigen Dingen aus dem Buch begründen.",
+   "Die Schülerinnen und Schüler können in einer Gruppe von vier Kindern adressatengerecht und ohne das Ende zu verraten das eigene Buch vorstellen.",
+   "Die Schülerinnen und Schüler können mit dem Zuhörbogen fair eine Rückmeldung zur Buchvorstellung geben."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Buch-Steckbrief",
+   "s": {
+    "titel": "Mein Buch",
+    "groesse": 13,
+    "lin": "3"
+   },
+   "bs": [
+    {
+     "typ": "steckbrief",
+     "art": "buch",
+     "modus": "ausfuellen",
+     "bild": false
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Meine Lesekiste",
+   "s": {
+    "titel": "Drei Dinge aus meinem Buch",
+    "groesse": 13,
+    "lin": "3"
+   },
+   "bs": [
+    {
+     "typ": "text",
+     "text": "Wähle drei Dinge, die in deinem Buch wichtig sind. Verrate das Ende nicht."
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Mein Ding (male es)",
+       "Es ist wichtig, weil …",
+       "Seite"
+      ],
+      [
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 4,
+     "sp": 3,
+     "kopf": true,
+     "zh": 30,
+     "breiten": "inhalt",
+     "senk": "mitte"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Welches deiner drei Dinge ist am wichtigsten? Begründe.",
+     "niveau": 2,
+     "z": 2,
+     "loesung": "Zum Beispiel: der Schlüssel, weil ohne ihn die Geschichte nicht beginnen würde."
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Welche Figur passt zu diesem Ding? Schreibe, was sie fühlt.",
+     "niveau": 3,
+     "z": 2,
+     "loesung": "Zum Beispiel: Die Hauptfigur ist aufgeregt, weil sie nicht weiß, was hinter der Tür ist."
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "name": "Vorstellen und zuhören",
+   "s": {
+    "titel": "Vorstellen und zuhören",
+    "groesse": 13,
+    "lin": "3"
+   },
+   "bs": [
+    {
+     "typ": "kasten",
+     "titel": "So stellst du dein Buch vor",
+     "text": "1. Mein Buch heißt … Geschrieben hat es …\n2. Die Hauptfigur ist …\n3. In meiner Kiste liegt …, weil … (Seite …)\n4. Ich lese eine kurze Stelle vor.\n5. Ich empfehle das Buch allen, die …\n**Das Ende verrate ich nicht!**",
+     "stil": "tipp"
+    },
+    {
+     "typ": "bewertung",
+     "thema": "eigen",
+     "form": "smiley",
+     "name": false,
+     "punkte": false,
+     "text": "Ich habe den Titel und die Hauptfigur erfahren.\nDie Dinge wurden gut erklärt.\nDas Vorlesen war gut zu verstehen.\nIch habe Lust auf das Buch bekommen.\nDas Ende wurde nicht verraten."
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Dieses hat mir gefallen und diese Frage habe ich noch:",
+     "z": 2,
+     "niveau": 0,
+     "loesung": ""
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,440 @@
+{
+ "thema": "sachunterricht/zaehne",
+ "titel": "Abbeißen oder kauen? Jeder Zahn hat seine Aufgabe",
+ "kurz": "Die Kinder beißen in ein Möhrenstück, schauen in den Spiegel und finden heraus, was Schneide-, Eck- und Backenzähne tun.",
+ "klasse": "2",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Körperliche Gemeinsamkeiten und Unterschiede am Gebiss und an der Funktion der Zähne vergleichen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-1",
+    "t": "körperliche Gemeinsamkeiten und Unterschiede zwischen Menschen vergleichen in Bezug auf:"
+   }
+  },
+  "kinderziel": "Heute finden wir heraus, welcher Zahn was tut.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Hilfe des Gebissbildes und des Handspiegels",
+     "mass": "richtig",
+     "inhalt": "Schneidezähne, Eckzähne und Backenzähne im eigenen Mund",
+     "op": "zeigen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit Bildkarten, auf denen Form und Name stehen",
+     "erw": "zusätzlich mit dem Zählen der Zähne oben und unten und dem Vergleich mit einem Partnerkind"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Abbeißen und Kauen eines Möhrenstücks",
+     "mass": "genau",
+     "inhalt": "die Arbeit der einzelnen Zähne",
+     "op": "beobachten"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit einem Partnerkind, das beim Abbeißen mitschaut",
+     "erw": "mit einer vorher aufgeschriebenen oder gemalten Vermutung, welche Zähne beißen und welche kauen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Hilfe des Zahnforscherblattes",
+     "mass": "in eigenen Worten",
+     "inhalt": "die Form und die Aufgabe jeder Zahnart",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Wortspeicher schmal, spitz, breit, abbeißen, kauen",
+     "erw": "mit dem Vergleich zu einem passenden Werkzeug, etwa Messer, Gabel oder Mörser"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Beispiel eines Kindes mit fehlenden Schneidezähnen",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum ihm das Abbeißen schwerfällt"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Das Abbeißen ist schwer, weil …“ und dem Bild eines Gebisses mit Lücke",
+     "erw": "mit einem Vorschlag, was das Kind stattdessen essen kann und wie es die neuen Zähne pflegt"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt eine Möhre in die Mitte und sagt: „Ich darf nur mit den Zähnen ganz hinten hineinbeißen.“ Macht es pantomimisch vor.\nFragt: „Warum macht das niemand so?“\nHält die Vermutungen fest und nennt die Forscherfrage: Wozu sind unsere Zähne verschieden?",
+    "kinder": "Lachen, vermuten und erzählen, zum Beispiel „Hinten kann man schlecht beißen“ oder „Vorne sind sie flacher“.\nBerichten von ihren Wackelzähnen und Zahnlücken.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "eine große Möhre"
+     }
+    ],
+    "kommentar": "Die ungewohnte Art zu beißen weckt die Erfahrung, dass nicht jeder Zahn dasselbe tut. Zahnlücken werden als normales Zeichen des Wachsens besprochen."
+   },
+   {
+    "phase": "Erarbeitung",
+    "min": 16,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden",
+     "Beobachten"
+    ],
+    "tz": [
+     1,
+     2,
+     3
+    ],
+    "lehrer": "Teilt Handspiegel und je ein Stück Möhre aus.\nStellt den Auftrag vor und zeigt am Gebissbild die drei Zahnarten.\nGeht herum und fragt: „Welcher Zahn hat die schmale Kante?“ „Wo wandert das Stück beim Kauen hin?“",
+    "kinder": "Betrachten im Spiegel ihre Zähne und zählen auf Wunsch.\nBeißen ab und kauen, beobachten, welche Zähne arbeiten, und tragen Form und Aufgabe in die Tabelle ein.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Kind: Handspiegel, gewaschenes Möhren- oder Gurkenstück"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Am eigenen Körper wird Form und Aufgabe verbunden. Das Abbeißen mit den vorderen und das Kauen mit den hinteren Zähnen ist sofort zu spüren. Erwartete Schwierigkeit: Eckzähne und Schneidezähne werden verwechselt, die spitze Form hilft.",
+    "auftrag": [
+     "12 Minuten",
+     "Beißt ein Möhrenstück ab, kaut es, schaut dabei in den Spiegel und schreibt oder malt in die Tabelle.",
+     "Zu zweit, jedes Kind mit eigenem Spiegel und eigenem Stück",
+     "Gebissbild auf dem Blatt, Wortspeicher",
+     "Fertig, wenn alle drei Zahnarten in der Tabelle beschrieben sind.",
+     "Vergleicht eure Tabellen und zeigt euch die Zähne.",
+     "Zahnforscherblatt „Jeder Zahn hat seine Aufgabe“"
+    ]
+   },
+   {
+    "phase": "Sicherung",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Tafelbild entwickeln",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Hängt das Gebissbild auf und ordnet Werkzeuge zu: „Was arbeitet wie ein Messer, was wie ein Mörser?“\nSchreibt an: Schneidezähne und Eckzähne beißen ab. Backenzähne zerkauen.\nErklärt kurz: Ab etwa sechs Jahren fallen die Milchzähne aus, weil Zähne nicht mitwachsen. Die neuen bleiben.",
+    "kinder": "Nennen ihre Ergebnisse, zeigen die Zähne im Bild und am eigenen Mund.\nOrdnen die Werkzeuge zu und begründen mit der Form: schmal, spitz, breit.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Gebissbild (Bild der App) groß an der Tafel"
+     },
+     {
+      "typ": "frei",
+      "name": "Messer aus Pappe, Mörser mit Stößel"
+     }
+    ],
+    "kommentar": "Die Werkzeuge machen aus der Beobachtung eine Regel zur Form und Aufgabe. Der Hinweis auf den Zahnwechsel nimmt Sorgen um lockere Zähne auf."
+   },
+   {
+    "phase": "Übung",
+    "min": 6,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Erklärt das Blatt und lässt eine Sternaufgabe wählen.",
+    "kinder": "Setzen die Wörter in die Lücken und lösen eine Sternaufgabe.\nLesen sich die Sätze gegenseitig vor.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     }
+    ],
+    "kommentar": "Die Lücken sichern die Fachwörter. Die Sternaufgabe mit den fehlenden Vorderzähnen verlangt, Form und Aufgabe auf eine Alltagssituation zu übertragen.",
+    "auftrag": [
+     "6 Minuten",
+     "Setze die Wörter ein und löse dann eine Aufgabe mit Stern.",
+     "Allein, dann mit dem Nachbarkind",
+     "Wortspeicher auf dem Blatt, Tafelbild",
+     "Fertig, wenn der Text voll ist und eine Sternaufgabe gelöst ist.",
+     "Lest euch die Sätze vor.",
+     "Blatt „Meine Zähne“"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Zeigt die Möhre vom Anfang und fragt: „Warum beißt du vorne ab und kaust hinten?“\nLässt mit dem Daumen einschätzen: „Ich weiß, was meine Zähne tun.“\nErinnert an das Zähneputzen: morgens und abends mit Fluorid-Zahnpasta.",
+    "kinder": "Antworten in einem Satz und schätzen sich ein.\nNennen, wann sie ihre Zähne putzen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Möhre vom Anfang"
+     }
+    ],
+    "kommentar": "Die Antwort auf die Eingangsfrage zeigt den Lernzuwachs. Die kurze Erinnerung verbindet die Zahnformen mit der Pflege, die eine eigene Stunde bekommt."
+   }
+  ],
+  "material": "Für jedes Kind: Handspiegel, ein gewaschenes Möhren- oder Gurkenstück, Zahnforscherblatt, Blatt „Meine Zähne“\nFür die Lehrkraft: große Möhre, Gebissbild (Bild der App), Messer aus Pappe, Mörser mit Stößel, Bildkarten Schneidezahn, Eckzahn, Backenzahn\nVorher: Allergien und lockere Zähne abfragen.",
+  "notizen": "Didaktischer Schwerpunkt\n– Die eine Einsicht lautet: Die Form eines Zahns passt zu seiner Aufgabe. Putztechnik und Karies folgen in eigenen Stunden.\n– Zahnlücken sind ein normales Zeichen des Wachsens und werden wertschätzend besprochen.\n\nErwartete Tabelle im Zahnforscherblatt\n– Schneidezahn: schmale Kante, beißt Stücke ab.\n– Eckzahn: spitz, hilft beim Abbeißen.\n– Backenzahn: breit, zerkaut die Nahrung.\n\nDifferenzierung\n– Basis: Partnerkind hilft, Wortspeicher, Bildkarten, Satzanfang.\n– Erweitert: Zähne oben und unten zählen, Werkzeug zuordnen, Vorschlag für ein Kind mit Lücke.\n– Sprache: Die Wörter Schneidezahn, Eckzahn, Backenzahn, schmal, spitz, breit, abbeißen und kauen hängen mit Bild an der Tafel.\n\nWenn die Zeit knapp wird\n– Das Zählen entfällt. In der Übung reicht der Lückentext.\n\nSicherheit\n– Vorab Allergien erfragen. Die Stücke sind gewaschen, die Hände vor dem Essen gewaschen.\n– Kinder mit lockeren oder schmerzenden Zähnen beißen nicht ab, sondern beobachten beim Partnerkind.\n– Spiegel nicht in den Mund stecken. Sorge vor dem Zahnarzt ernst nehmen.",
+  "sachanalyse": "Zahnformen und Aufgaben\n– Schneidezähne haben eine schmale Kante, Eckzähne enden spitz, mit ihnen beißt man Stücke ab, Backenzähne sind breit [[iqgeb]]\n– Mit den Backenzähnen zerkaut man die Nahrung [[bzgm18 5]]\n– Zähne sind weder Nussknacker noch Flaschenöffner [[bzgm18 3]] [[bzgm18 5]]\n\nGebiss und Zahnwechsel\n– Das Milchgebiss hat 20 Milchzähne [[kzgeb]]\n– Das bleibende Gebiss hat 32 Zähne mit den Weisheitszähnen, ohne sie 28 [[iqgeb]]\n– Ab etwa 6 Jahren beginnt der Zahnwechsel, weil Zähne nicht mitwachsen [[iqgeb]]\n– Die Wurzeln der Milchzähne lösen sich nach und nach auf, die Milchzähne fallen aus und die bleibenden rücken nach [[kzgeb]]\n– Milchzähne halten den Platz für die bleibenden Zähne frei [[kgmil]]\n\nAufbau eines Zahns\n– Der Zahnschmelz ist die härteste Substanz im Körper und wächst nicht nach [[kzbau]]\n– Die Zahnkrone ist der sichtbare Teil, die Zahnwurzel steckt im Kieferknochen [[iqzah]]\n\nPflege\n– Karies entsteht, wenn Bakterien im Zahnbelag Zucker in Säure umwandeln [[iqkar]]\n– Mindestens zweimal täglich mit Fluorid-Zahnpasta putzen und wenig Süßes essen [[iqkar]]\n– Bis zum Ende der zweiten Klasse putzen Erwachsene nach [[bzelt]]",
+  "lernvoraussetzungen": "Die Kinder haben Erfahrungen mit Wackelzähnen und dem Zähneputzen und kennen den Zahnarztbesuch. Sie lesen kurze Wörter und schreiben einzelne Wörter. Partnerarbeit mit Spiegel wird in der Stunde angeleitet.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Zähne im eigenen Mund im Spiegel betrachten",
+     "kb": "methode",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "die Wörter schmal, spitz und breit verwenden",
+     "kb": "sach",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "beim Beobachten mit einem Partnerkind zusammenarbeiten",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "einen Grund in einem Satz sagen",
+     "kb": "sach",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Alle Zähne machen dasselbe, nur an verschiedenen Stellen."
+    },
+    {
+     "t": "Milchzähne sind unwichtig, weil sie ohnehin ausfallen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Wortspeicher, Bildkarten und Satzanfang bereitstellen",
+     "art": "diff"
+    },
+    {
+     "t": "Für schnelle Kinder Zählen der Zähne und Werkzeugvergleich anbieten",
+     "art": "diff"
+    },
+    {
+     "t": "Fachwörter mit Bild an der Tafel aufhängen",
+     "art": "sprache"
+    },
+    {
+     "t": "Allergien und lockere Zähne vor der Stunde erfragen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann mit Hilfe des Gebissbildes und des Handspiegels richtig Schneidezähne, Eckzähne und Backenzähne im eigenen Mund zeigen.",
+   "Der Schüler kann beim Abbeißen und Kauen eines Möhrenstücks genau die Arbeit der einzelnen Zähne beobachten.",
+   "Der Schüler kann mit Hilfe des Zahnforscherblattes in eigenen Worten die Form und die Aufgabe jeder Zahnart beschreiben.",
+   "Der Schüler kann am Beispiel eines Kindes mit fehlenden Schneidezähnen mit eigenen Worten begründen, warum ihm das Abbeißen schwerfällt."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Zahnforscherblatt: Jeder Zahn hat seine Aufgabe",
+   "s": {
+    "titel": "Jeder Zahn hat seine Aufgabe",
+    "groesse": 15,
+    "lin": "2"
+   },
+   "bs": [
+    {
+     "typ": "bild",
+     "src": "bilder/sachunterricht/gebiss.svg",
+     "ratio": 0.57,
+     "breite": 90,
+     "align": "mitte"
+    },
+    {
+     "typ": "kasten",
+     "titel": "Wortspeicher",
+     "stil": "tipp",
+     "text": "schmal · spitz · breit · abbeißen · kauen"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Schau in den Spiegel, beiß ab und kau. Trage ein.",
+     "z": 0
+    },
+    {
+     "typ": "tabelle",
+     "zl": 4,
+     "sp": 3,
+     "kopf": true,
+     "kopfSp": true,
+     "zh": 22,
+     "zellen": [
+      [
+       "Zahn",
+       "So sieht er aus",
+       "Das macht er beim Essen"
+      ],
+      [
+       "Schneidezahn",
+       "",
+       ""
+      ],
+      [
+       "Eckzahn",
+       "",
+       ""
+      ],
+      [
+       "Backenzahn",
+       "",
+       ""
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Meine Zähne",
+   "s": {
+    "titel": "Meine Zähne",
+    "groesse": 15,
+    "lin": "2"
+   },
+   "bs": [
+    {
+     "typ": "lueckentext",
+     "anw": "Setze die Wörter ein.",
+     "text": "Die [Schneidezähne] haben eine schmale Kante. Die [Eckzähne] sind spitz. Mit ihnen beiße ich [ab]. Die [Backenzähne] sind breit. Mit ihnen [kaue] ich.",
+     "speicher": true,
+     "laenge": "gleich"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Male deine Zahnlücke oder deinen Wackelzahn.",
+     "niveau": 1,
+     "z": 0
+    },
+    {
+     "typ": "tabelle",
+     "zl": 1,
+     "sp": 1,
+     "kopf": false,
+     "zh": 30,
+     "zellen": [
+      [
+       ""
+      ]
+     ]
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Mia fehlen vorne zwei Zähne. Warum ist das Abbeißen schwer für sie?",
+     "niveau": 2,
+     "z": 2,
+     "loesung": "Die Schneidezähne beißen Stücke ab. Ihr fehlen welche."
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Was kann Mia essen? Wie pflegt sie die neuen Zähne?",
+     "niveau": 3,
+     "z": 2,
+     "loesung": "Zum Beispiel kleine Stücke, die sie hinten kaut. Sie putzt morgens und abends mit Fluorid-Zahnpasta."
+    }
+   ]
+  }
+ ]
+}

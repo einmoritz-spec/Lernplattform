@@ -1,0 +1,448 @@
+{
+ "thema": "deutsch/lesen-lernen",
+ "titel": "Mmm-aaa wird Ma: Silben rutschen zu Wörtern",
+ "kurz": "Die Kinder schleifen Laute zu Silben zusammen, hüpfen Wörter auf Silbenkarten und prüfen beim Malen, ob sie das Gelesene verstanden haben.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Einzellaute zu Silben und Wörtern zusammenziehen und sinnverstehend lesen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Lesen",
+   "quelle": {
+    "id": "th26-d-14",
+    "t": "Einzellaute zu Silben und Wörtern zusammenziehen"
+   }
+  },
+  "grobziel2": "Silben als Bausteine von Wörtern untersuchen und zu Wörtern zusammensetzen",
+  "grobMeta2": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Sprache und Sprachgebrauch untersuchen",
+   "quelle": {
+    "id": "th26-d-14",
+    "t": "Silben und Morpheme (z. B. Vor- und Nachsilben) zum Lesen nutzen"
+   }
+  },
+  "kinderziel": "Heute rutschen wir mit den Lauten zusammen und lesen daraus Wörter.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Gleiten mit dem Finger auf der Silbenrutsche",
+     "mass": "ohne abzusetzen",
+     "inhalt": "zwei Laute zu einer Silbe",
+     "op": "verschleifen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "kb": "Lesen",
+    "diff": {
+     "an": true,
+     "basis": "mit nur wenigen Buchstaben und dem Vorsprechen im Chor",
+     "erw": "mit drei Lauten wie bei am, im und Ast"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Hilfe der Silbenkarten",
+     "mass": "richtig",
+     "inhalt": "zwei oder drei Silben zu einem Wort",
+     "op": "zusammensetzen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "mit zwei Silben wie bei Ma|ma und La|ma",
+     "erw": "mit drei Silben wie bei Sa|la|mi und einem selbst gelegten Wort"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Silbenhüpfen",
+     "mass": "sicher",
+     "inhalt": "ein sinnvolles Wort von einem Quatschwort",
+     "op": "unterscheiden"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "II",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "mit Bildern zu den Wörtern als Stütze",
+     "erw": "mit der Begründung, warum es ein Quatschwort ist"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "zum gelesenen Wort oder Satz",
+     "mass": "durch ein passendes Bild",
+     "inhalt": "den Sinn",
+     "op": "darstellen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "kb": "Lesen",
+    "diff": {
+     "an": true,
+     "basis": "bei einzelnen Wörtern mit Silbenbögen",
+     "erw": "bei ganzen Sätzen wie „Lola ist nass.“"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Aktivierungs- und Hinführungsphase",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Erzählen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Stellt die Handpuppe Lau-Lau vor. Sie liest die Buchstaben M und A einzeln: „M. A.“ Sie fragt: „Was habe ich gelesen? Ich verstehe es nicht.“\nLässt die Kinder helfen: „Wie muss Lau-Lau lesen?“\nMacht es richtig vor: „Mmmmaaa“, lange und ohne Pause.\nLegt das Kinderziel dazu: „Heute rutschen die Laute zusammen.“",
+    "kinder": "Lachen mit, raten das Wort und merken, dass man einzeln Gesprochenes nicht versteht.\nRufen: „Nicht absetzen!“, „Zusammen sagen!“\nSprechen mit der Puppe im Chor „Mmmaaa“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Handpuppe oder Stofftier „Lau-Lau“"
+     },
+     {
+      "typ": "frei",
+      "name": "zwei große Buchstabenkarten M und A"
+     }
+    ],
+    "kommentar": "Beim Sprechen verschmelzen die Laute. Die Kinder hören an der Puppe, dass einzelne Laute noch kein Wort sind, und sagen selbst, was fehlt [[schnitzler13 14]].",
+    "kommentarAp": "Die Puppe macht den Fehler, nicht ein Kind. So helfen alle gern und niemand wird bloßgestellt."
+   },
+   {
+    "phase": "Erarbeitung: Silbenrutsche",
+    "min": 10,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Lernspiel"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zieht an der Tafel eine Rutsche und schiebt die Buchstabenkarte M vom oberen Ende zum Vokal. Spricht dabei „mmm“, bis die Karten sich berühren: „Ma“.\nÜbt mit ma, mo, mi, la, li, lo, sa, so, na, ni und to. Lässt zuerst im Chor, dann paarweise lesen.\nHilft, wenn abgesetzt wird: „Halte den ersten Laut, bis du beim zweiten bist.“",
+    "kinder": "Fahren mit dem Finger auf der Tafelrutsche oder in der Luft mit und halten den ersten Laut.\nLesen sich im Partnerwechsel die Silbe vor.\nWer sicher ist, liest am, im, is und ist.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafelbild Silbenrutsche"
+     },
+     {
+      "typ": "frei",
+      "name": "Buchstabenkarten M, L, S, N, T, A, O, I"
+     }
+    ],
+    "kommentar": "Nur wenige Buchstaben entlasten das Gedächtnis, damit die ganze Aufmerksamkeit dem Zusammenschleifen gilt [[schruender13 51]].",
+    "kommentarAp": "Alle machen mit dem Finger mit, so ist jedes Kind beschäftigt, auch wenn es noch leise liest."
+   },
+   {
+    "phase": "Verstehensphase: Silbenhüpfen",
+    "min": 10,
+    "soz": [
+     "ga"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Lernspiel",
+     "Beobachten"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Legt die Silbenkarten auf den Boden. Stellt ein Bild oder einen Gegenstand zu Lama, Salami, Limo und Oma dazu. Liest ein Wort vor: „Li-mo“. Ein Kind hüpft die Silben in der richtigen Reihenfolge und liest beim Landen.\nLässt Vierergruppen selbst Wörter legen und hüpfen.\nFragt nach jedem Wort: „Ist das ein richtiges Wort oder ein Quatschwort?“",
+    "kinder": "Hüpfen Silbe für Silbe, lesen dabei laut und setzen das Wort zusammen.\nLegen eigene Wörter wie La-ma, Ma-ma, Sa-la-mi oder ein Quatschwort.\nEntscheiden und begründen: „Lama ist ein Tier. Nina ist ein Name. So-mo ist Quatsch.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Bilder oder Gegenstände zu Lama, Salami, Limo, Oma"
+     },
+     {
+      "typ": "werkz",
+      "ref": "gruppen",
+      "name": "Gruppen bilden"
+     }
+    ],
+    "kommentar": "Die Silbe ist eine handliche Leseeinheit. Das Hüpfen verbindet jede Silbe mit einer Bewegung. Die Frage nach dem Quatschwort sorgt dafür, dass Kinder nicht nur Laute aneinanderreihen, sondern nach dem Sinn fragen.",
+    "kommentarAp": "Die Bewegung gibt allen Schwung. In der Gruppe wechseln sich Hüpfen und Legen ab, damit jeder drankommt.",
+    "auftrag": [
+     "10 Minuten",
+     "Legt ein Wort aus Silbenkarten, hüpft es und lest beim Landen.",
+     "In der Vierergruppe, abwechselnd",
+     "Vorsprechen im Chor, Bilder zu den Wörtern",
+     "Fertig, wenn jedes Kind mindestens ein Wort gehüpft hat.",
+     "Sagt: richtiges Wort oder Quatschwort?",
+     "Silbenkarten"
+    ]
+   },
+   {
+    "phase": "Übungsphase: Lesen und Malen",
+    "min": 10,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Teilt Blatt 1 oder Blatt 2 aus. Zeigt an einem Wort, wie man mit dem Finger unter den Silben mitliest.\nSagt: „Erst lesen, dann malen, dann dem Nachbarkind zeigen.“\nHört bei zwei bis drei Kindern beim Lesen zu und lässt sie erklären, was sie gemalt haben.",
+    "kinder": "Lesen die Wörter oder Sätze leise mit dem Finger und malen dazu ein Bild.\nZeigen dem Nachbarkind ihr Bild und lesen das Wort noch einmal vor.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b3"
+     },
+     {
+      "typ": "frei",
+      "name": "Buntstifte"
+     }
+    ],
+    "kommentar": "Das Bild zeigt, ob das Gelesene verstanden wurde. In der Phase des Erlesens tritt der Inhalt leicht in den Hintergrund, deshalb wird nach jedem Lesen nach dem Sinn gefragt [[scheer06 520]].",
+    "kommentarAp": "Zwei Blätter lassen jedes Kind an seinem Stand arbeiten, ohne dass Gruppen benannt werden.",
+    "auftrag": [
+     "10 Minuten",
+     "Lies und male ein Bild dazu.",
+     "Zuerst allein, dann mit dem Nachbarkind",
+     "Silbenbögen unter den Wörtern, Fingerlesen",
+     "Fertig, wenn zu jedem Wort oder Satz ein Bild da ist.",
+     "Zeig dem Nachbarkind dein Bild und lies vor.",
+     "Blatt „Silben lesen“ oder „Sätze lesen“"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Zeigt noch einmal die Puppe: „Wie liest Lau-Lau jetzt richtig?“\nLässt ein Kind „Ni-na“ vorlesen und fragen, was es bedeutet.\nLässt mit dem Daumen einschätzen: „Ich kann zwei Laute zusammenziehen.“\nSagt: „Zu Hause könnt ihr ein Wort für jemanden hüpfen.“",
+    "kinder": "Zeigen an der Puppe, wie die Laute rutschen.\nNennen ein Wort, das sie heute gelesen haben.\nSchätzen sich mit dem Daumen ein.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Handpuppe „Lau-Lau“"
+     },
+     {
+      "typ": "frei",
+      "name": "Buchstabenkarten"
+     }
+    ],
+    "kommentar": "Die Kinder zeigen die neue Technik selbst. Die Daumenprobe zeigt, wer in der Förderzeit noch mit weniger Buchstaben üben sollte.",
+    "kommentarAp": "Alle kommen kurz zu Wort. Ein Lob für das Durchhalten zählt so viel wie ein richtiges Wort."
+   }
+  ],
+  "material": "Für die Lehrkraft: Handpuppe „Lau-Lau“, Buchstabenkarten M, L, S, N, T, A, O, I, Tafelbild Silbenrutsche, Bilder oder Gegenstände zu Lama, Salami, Limo und Oma\nFür das Silbenhüpfen: ausgedruckte Silbenkarten (Blatt „Silbenkarten“), für jede Gruppe ein Satz\nFür jedes Kind: Blatt „Silben lesen“ (Basis) oder „Sätze lesen“ (Erweitert), Buntstifte\nWerkzeug der App: Gruppen bilden",
+  "notizen": "Didaktischer Schwerpunkt\n– Im Mittelpunkt steht das Zusammenschleifen. Deshalb nur die acht Buchstaben M, L, S, N, T, A, O, I; vorher prüfen, ob diese in der Klasse sicher sind.\n– Kinder, die nur Laute aneinanderreihen, brauchen die Frage: Was bedeutet das Wort?\n\nDifferenzierung\n– Basis: Blatt „Silben lesen“ mit Silbenbögen, Chorlesen, Partnerkind spricht vor, nur zwei Silben beim Hüpfen.\n– Erweitert: Blatt „Sätze lesen“, drei Silben beim Hüpfen, eigene Wörter legen.\n– Sprache: Wörter mit Gegenstand oder Bild zeigen (Lama, Salami, Limo).\n– Wer nur die ersten Laute behält oder rät, bekommt in der Förderzeit dieselben Silben noch einmal mit weniger Buchstaben.\n\nWenn die Zeit knapp wird\n– Silbenhüpfen nur als Vorführung mit zwei Kindern, die Übung genügt mit zwei Wörtern.\n\nSicherheit\n– Karten auf dem Boden festkleben oder nur auf rutschfestem Untergrund legen, nicht auf Teppichkanten.",
+  "sachanalyse": "Zusammenschleifen\n– Beim Sprechen verschmelzen die Laute miteinander, einzeln Gelautetes ergibt noch nicht von selbst das Wort [[schnitzler13 14]]\n– Das Kind muss vom ungewohnten Klang der Lautfolge zu einem Wort finden, das es kennt [[senbjs05 13]]\n– Kinder ordnen zuerst Laute und Buchstaben einander zu und ziehen sie zu Silben und Wörtern zusammen [[lpdth26 24]]\nSilben als Leseeinheiten\n– Unbekannte Wörter erlesen Kinder mit größeren Einheiten wie Silbe oder Morphem [[kmkdp22 16]]\n– Markierte Silben helfen beim Lesen, Farben sind oft günstiger als Bögen unter der Schrift [[sks 35]]\n– Vor allem schwache Leser holten auf, wenn die Silben sichtbar getrennt waren [[forster 108]]\nWege zum Wort\n– Wörter werden erlesen oder als Sichtwort direkt erkannt [[scheer06 515]]\n– In der Phase des Erlesens, meist zwischen Weihnachten und Ostern in Klasse 1, tritt der Inhalt leicht in den Hintergrund [[scheer06 520]]\n– Stufenmodelle beschreiben, was gerade vorherrscht, ein Kind verhält sich je nach Kontext verschieden [[scheer06 514]]\nBeobachten und fördern\n– Gefährdet ist, wer am Ende von Klasse 1 unbekannte Wörter noch nicht ohne Hilfe lesen kann [[schruender13 47]]\n– Gelingt das Zusammenschleifen nicht, hilft Üben mit nur sieben bis acht Buchstaben [[schruender13 51]]\n– Wörter werden manchmal erlesen, aber nicht verstanden, deshalb wird nach dem Sinn gefragt [[schruender13 50]]",
+  "lernvoraussetzungen": "Die Kinder kennen die Buchstaben M, L, S, N, T, A, O und I und können die zugehörigen Laute nennen. Das Zusammenschleifen gelingt noch unterschiedlich sicher.",
+  "lv": {
+   "vw": [
+    {
+     "t": "den Buchstaben M, L, S, N, T, A, O, I den passenden Laut zuordnen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "Wörter in Silben klatschen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "Bilder zu bekannten Wörtern benennen",
+     "kb": "sach",
+     "tz": [
+      3,
+      4
+     ]
+    },
+    {
+     "t": "in der Gruppe abwechseln und warten",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Buchstaben werden einzeln genannt, aber nicht zusammengeschleift."
+    },
+    {
+     "t": "Nach dem Anfangsbuchstaben wird geraten."
+    },
+    {
+     "t": "Ein Wort wird erlesen, aber nicht verstanden.",
+     "b": [
+      "schruender13",
+      "50"
+     ]
+    }
+   ],
+   "kons": [
+    {
+     "t": "Zwei Blätter: einzelne Wörter mit Silbenbögen oder ganze Sätze",
+     "art": "diff"
+    },
+    {
+     "t": "Partnerkind und Chorlesen für unsichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter mit Bild oder Gegenstand zeigen",
+     "art": "sprache"
+    },
+    {
+     "t": "Silbenkarten vorher ausschneiden und in Tüten je Gruppe packen",
+     "art": "material"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können beim Gleiten mit dem Finger auf der Silbenrutsche ohne abzusetzen zwei Laute zu einer Silbe verschleifen.",
+   "Die Schülerinnen und Schüler können mit Hilfe der Silbenkarten richtig zwei oder drei Silben zu einem Wort zusammensetzen.",
+   "Die Schülerinnen und Schüler können beim Silbenhüpfen sicher ein sinnvolles Wort von einem Quatschwort unterscheiden.",
+   "Die Schülerinnen und Schüler können zum gelesenen Wort oder Satz durch ein passendes Bild den Sinn darstellen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Silbenkarten",
+   "s": {
+    "titel": "Silbenkarten",
+    "groesse": 16,
+    "lin": "1"
+   },
+   "bs": [
+    {
+     "typ": "wortkarten",
+     "woerter": "Ma, ma, La, Li, mo, Sa, la, mi, O, Ni, na, so",
+     "art": "karte",
+     "proZeile": 3,
+     "artikel": false,
+     "groesse": 3.6
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Silben lesen",
+   "s": {
+    "titel": "Silben lesen",
+    "groesse": 16,
+    "lin": "1"
+   },
+   "bs": [
+    {
+     "typ": "silben",
+     "anw": "Lies die Wörter in Silben.",
+     "text": "Ma|ma  O|ma  La|ma\nLi|mo  Ni|na  Sa|la|mi",
+     "art": "boegen",
+     "gr": "riesig"
+    },
+    {
+     "typ": "lesemal",
+     "anw": "Lies das Wort. Male.",
+     "modus": "malen",
+     "n": 4,
+     "items": [
+      "Lama",
+      "Salami",
+      "Limo",
+      "Oma"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "name": "Sätze lesen",
+   "s": {
+    "titel": "Sätze lesen",
+    "groesse": 16,
+    "lin": "1"
+   },
+   "bs": [
+    {
+     "typ": "lesemal",
+     "anw": "Lies den Satz. Male.",
+     "modus": "malen",
+     "n": 4,
+     "items": [
+      "Lola ist nass.",
+      "Oma isst Salami.",
+      "Mimi ist am Ast.",
+      "Toni malt Lama Lola."
+     ]
+    }
+   ]
+  }
+ ]
+}

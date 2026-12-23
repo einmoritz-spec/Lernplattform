@@ -1,0 +1,388 @@
+{
+ "thema": "sachunterricht/nahrungskette",
+ "titel": "Wer wird hier von wem gefressen? Der Pfeil zeigt den Weg",
+ "kurz": "Die Kinder legen und spielen Nahrungsketten, lesen den Pfeil als „wird gefressen von“ und überlegen, was fehlende Glieder bewirken.",
+ "klasse": "3",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Nahrungsbeziehungen zwischen Lebewesen in Nahrungsketten darstellen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-3",
+    "t": "Beziehungen zwischen Lebewesen im Ökosystem Wald erkennen und darstellen"
+   }
+  },
+  "kinderziel": "Heute legen wir Ketten und lesen, wer von wem gefressen wird.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "anhand dreier Bildkarten",
+     "mass": "mit eigenen Worten",
+     "inhalt": "eine Vermutung zu den Nahrungsbeziehungen",
+     "op": "formulieren"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Ich glaube, die … frisst …“",
+     "erw": "mit einer Begründung aus eigenen Beobachtungen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Bild- und Pfeilkarten",
+     "mass": "richtig",
+     "inhalt": "Nahrungsketten",
+     "op": "legen",
+     "indem": "den Pfeil als „wird gefressen von“ liest"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit der Kette aus Salat, Schnecke und Amsel",
+     "erw": "mit der Kette aus Haselnuss, Maus und Waldkauz ohne Vorlage"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Beispiel einer Kette",
+     "mass": "sachlich richtig",
+     "inhalt": "die Bedeutung des Pfeils",
+     "op": "erklären"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Der Salat …“",
+     "erw": "mit einem eigenen Beispiel und der Umkehrprobe"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Hilfe der Sternaufgabe",
+     "mass": "nachvollziehbar",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "was passieren kann, wenn ein Glied der Kette fehlt"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit der Frage nach dem Salat und den Karten zum Anschauen",
+     "erw": "mit der Folge für die Amsel, wenn die Schnecken fehlen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt Salat, Schnecke und Amsel als große Bildkarten ungeordnet in die Mitte und wartet.\nFragt: „Was haben die drei miteinander zu tun?“\nSammelt Sätze und hält die Leitfrage fest: Wer wird von wem gefressen?",
+    "kinder": "Beschreiben die Bilder und stellen Zusammenhänge her, zum Beispiel „Die Schnecke frisst den Salat“.\nOrdnen die Karten probeweise.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "drei große Bildkarten (Salat, Schnecke, Amsel)"
+     }
+    ],
+    "kommentar": "Die Kinder bringen Alltagswissen aus Garten und Zoo mit. Die ungeordneten Karten fordern dazu auf, selbst eine Ordnung zu finden."
+   },
+   {
+    "phase": "Erarbeitung",
+    "min": 15,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Rollenspiel",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Gibt je Gruppe die Bild- und Pfeilkarten aus Blatt 1 und sagt: „Legt eine Kette. Der Pfeil bedeutet: wird gefressen von.“\nLässt drei Kinder sich als Salat, Schnecke und Amsel aufstellen. Ein viertes Kind hält die Pfeilkarten und prüft: „Wird der Salat von der Schnecke gefressen?“\nDreht einen Pfeil absichtlich um und fragt: „Stimmt das jetzt noch?“\nLässt die zweite Kette mit Haselnuss, Maus und Waldkauz legen.",
+    "kinder": "Legen die Kette mit Karten, sprechen laut „Der Salat wird von der Schnecke gefressen“ und prüfen jeden Pfeil.\nBemerken am umgedrehten Pfeil, dass der Satz unsinnig wird.\nBeginnen die zweite Kette wieder bei der Pflanze.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe eine Schere, zwei Pfeilkarten"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die falsche Pfeilrichtung ist die häufigste Fehlvorstellung. Den Pfeil laut als „wird gefressen von“ zu sprechen und eine Umkehrung zu prüfen, macht die Richtung sinnvoll. Die Kette beginnt in diesen Beispielen mit einer Pflanze."
+   },
+   {
+    "phase": "Übung",
+    "min": 14,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2,
+     3,
+     4
+    ],
+    "lehrer": "Stellt das Blatt vor und sagt: „Schreibt beide Ketten auf und wählt mindestens eine Sternaufgabe.“\nUnterstützt mit den Karten als Vorlage und fragt: „Lies deinen Pfeil vor.“",
+    "kinder": "Füllen die Ketten aus, lesen sie dem Nachbarkind als Sätze vor und bearbeiten eine Sternaufgabe.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "Bildkarten als Nachschlagehilfe"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Vom Legen zum Schreiben bleibt die Ordnung gleich, deshalb ist die Hürde klein. Die Sternaufgaben führen vom Pfeil über eine neue Kette zu den Folgen, wenn Glieder fehlen.",
+    "auftrag": [
+     "12 Minuten",
+     "Schreibe zwei Nahrungsketten auf und löse eine Sternaufgabe.",
+     "Allein, dann mit dem Nachbarkind",
+     "Wörterkasten und Bildkarten",
+     "Fertig, wenn beide Ketten stehen und eine Aufgabe gelöst ist.",
+     "Lies deine Kette als Satz vor, das Nachbarkind prüft die Pfeile.",
+     "Blatt „Wer wird von wem gefressen?“"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Legt Igel und Amsel an die Schnecke und fragt: „Gehört die Schnecke nur zu einer Kette?“\nFragt: „Was wäre, wenn die Schnecken ganz verschwinden?“\nLässt mit dem Daumen einschätzen: „Ich weiß, in welche Richtung der Pfeil zeigt.“\nGibt einen Ausblick: Aus vielen Ketten wird ein Netz.",
+    "kinder": "Erklären, dass Amsel und Igel beide Schnecken fressen.\nVermuten Folgen, zum Beispiel „Die Amsel findet weniger Futter“.\nSchätzen sich ein.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "die großen Bildkarten und die Igelkarte"
+     }
+    ],
+    "kommentar": "Der Ausblick auf das Netz zeigt, dass eine Kette nur ein Ausschnitt ist. Die Daumenprobe gibt der Lehrkraft Rückmeldung zur Pfeilrichtung."
+   }
+  ],
+  "material": "Bild- und Pfeilkarten (Blatt 1) je Gruppe, Arbeitsblatt (Blatt 2) im Klassensatz\nFür die Lehrkraft: drei große Bildkarten (Salat, Schnecke, Amsel) und Igelkarte, auf DIN A4 vergrößert\nJe Gruppe eine Schere, die zwei Pfeilkarten sind auf Blatt 1",
+  "notizen": "Didaktischer Schwerpunkt\n– Der Pfeil wird immer als „wird gefressen von“ gesprochen. Alles andere hängt an dieser Leserichtung.\n– Netz, Destruenten und Gleichgewicht werden hier nur angebahnt und brauchen eigene Stunden.\n\nDifferenzierung\n– Basis: Kette mit Salat, Schnecke und Amsel, Wörterkasten, erste Sternaufgabe.\n– Erweitert: Waldkette ohne Vorlage, Igelkette, Folgen begründen.\n– Sprache: Der Satz „… wird von … gefressen“ hängt an der Tafel.\n\nSensibilität\n– Fressen und gefressen werden kann Kinder bewegen. Räuber sind nicht böse, sie gehören zum Zusammenleben in der Natur.\n\nWenn die Zeit knapp wird\n– Die zweite Kette wird nur gemeinsam gelegt, die dritte Sternaufgabe wird mündlich in der Reflexion besprochen.",
+  "sachanalyse": "Die Nahrungskette\n– Eine Nahrungskette ist eine Abfolge von Lebewesen, die bei der Ernährung direkt voneinander abhängen [[sglnk]]\n– Grüne Pflanzen ernähren sich durch Fotosynthese selbst, sind Produzenten und werden von Konsumenten verwertet [[sglnk]]\n– Destruenten-Nahrungsketten beginnen nicht bei einer lebenden Pflanze, sondern beim abgestorbenen Bestandsabfall [[sknn]]\n– Die Glieder sind über den Energiefluss verbunden [[sglnk]]\nBeispiele für die Stunde\n– Im Herbst stürzen sich Mäuse, Eichhörnchen und Vögel auf Haselnüsse [[wf 17, 21, 33, 37, 41, 53, 55, 57, 61, 65, 71, 73, 75]]\n– Für den Waldkauz sind Mäuse die Lieblingsspeise [[wf 17, 21, 33, 37, 41, 53, 55, 57, 61, 65, 71, 73, 75]]\n– Die Spanische Wegschnecke frisst gern junge Salatpflanzen [[gaf 55]]\n– Die Wegschnecke dient Igel, Käfern, Kröten, Schlangen und Vögeln als Nahrung [[gaf 55]]\n– Die Amsel ist als Schneckenfresserin im Garten nützlich [[gaf 65]]\nNetz und Gleichgewicht\n– Ein Nahrungsnetz besteht aus vielen verbundenen Ketten, weil Räuber und Pflanzenfresser meist mehrere Nahrungsquellen haben [[sknn]]\n– Zwischen Produzenten und Konsumenten stellt sich in der Regel ein ökologisches Gleichgewicht ein [[sglnk]]\n– Blätter fressende Raupen, Käfer und Schnecken sind Konsumenten 1. Ordnung [[lkb 133]]",
+  "lernvoraussetzungen": "Die Kinder kennen Tiere und Pflanzen aus Garten und Wald und wissen, dass Tiere fressen müssen. Viele lesen einen Pfeil als „frisst“ und zeichnen ihn falsch herum. Lesen und Abschreiben einzelner Wörter gelingt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Tiere und Pflanzen aus Garten und Wald benennen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "einen Satz mit „wird von … gefressen“ bilden",
+     "kb": "methode",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "in der Gruppe Karten gemeinsam legen",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Pfeile werden in die falsche Richtung gezeichnet."
+    },
+    {
+     "t": "Räuber sind böse."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Wörterkasten und Bildkarten als Vorlage anbieten",
+     "art": "diff"
+    },
+    {
+     "t": "Sternaufgabe zum Fehlen eines Glieds für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Satzmuster „… wird von … gefressen“ an der Tafel",
+     "art": "sprache"
+    },
+    {
+     "t": "Karten vor der Stunde drucken und bereitlegen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann anhand dreier Bildkarten mit eigenen Worten eine Vermutung zu den Nahrungsbeziehungen formulieren.",
+   "Der Schüler kann mit Bild- und Pfeilkarten richtig Nahrungsketten legen, indem er den Pfeil als „wird gefressen von“ liest.",
+   "Der Schüler kann am Beispiel einer Kette sachlich richtig die Bedeutung des Pfeils erklären.",
+   "Der Schüler kann mit Hilfe der Sternaufgabe nachvollziehbar begründen, was passieren kann, wenn ein Glied der Kette fehlt."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Karten für die Nahrungsketten",
+   "s": {
+    "titel": "Wer gehört in die Kette?",
+    "groesse": 15
+   },
+   "bs": [
+    {
+     "typ": "begriffskarten",
+     "karten": "der Salat |  | bilder/sachunterricht/ernaehrung/salat.webp | \ndie Schnecke |  | bilder/schulgarten/fibel/schnecke.webp | \ndie Amsel |  | bilder/schulgarten/fibel/amsel.webp | \ndie Haselnuss |  | bilder/sachunterricht/baeume/haselnuss.webp | \ndie Maus |  | bilder/schulgarten/fibel/feldmaus.webp | \nder Waldkauz |  | bilder/sachunterricht/wald/waldkauz.webp | \nder Igel |  | bilder/schulgarten/fibel/igel.webp | \nwird gefressen von → |  |  | \nwird gefressen von → |  |  | ",
+     "inhalt": "wortbild",
+     "proSeite": "9",
+     "artikel": false,
+     "schnitt": true,
+     "quelle": false
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Wer wird von wem gefressen?",
+   "s": {
+    "titel": "Wer wird von wem gefressen?",
+    "groesse": 14,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "typ": "ueberschrift",
+     "text": "Schreibe zwei Nahrungsketten auf.",
+     "stufe": "3"
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "[Salat]",
+       "→",
+       "[Schnecke]",
+       "→",
+       "[Amsel]"
+      ],
+      [
+       "[Haselnuss]",
+       "→",
+       "[Maus]",
+       "→",
+       "[Waldkauz]"
+      ]
+     ],
+     "zl": 2,
+     "sp": 5,
+     "kopf": false,
+     "zh": 14,
+     "align": "mitte",
+     "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "gruen"
+    },
+    {
+     "typ": "kasten",
+     "titel": "Wörter",
+     "stil": "tipp",
+     "text": "Waldkauz · Schnecke · Salat · Maus · Amsel · Haselnuss"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Was bedeutet der Pfeil? Schreibe den Satz zu Ende: Der Salat …",
+     "niveau": 1,
+     "z": 2,
+     "lin": "4",
+     "loesung": "Der Salat wird von der Schnecke gefressen."
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Der Igel frisst auch Schnecken. Schreibe eine Kette mit dem Igel.",
+     "niveau": 2,
+     "z": 2,
+     "lin": "4",
+     "loesung": "Salat → Schnecke → Igel"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Stell dir vor, im Garten gibt es keine Amseln und keine Igel mehr. Was kann mit dem Salat passieren? Begründe.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "4",
+     "loesung": "Weniger Tiere fressen die Schnecken. Dann kann es mehr Schnecken geben und sie fressen mehr Salat."
+    }
+   ]
+  }
+ ]
+}

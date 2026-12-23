@@ -1,0 +1,495 @@
+{
+ "thema": "deutsch/satzarten",
+ "titel": "Du kommst mit? Stimme und Zeichen zeigen, was ich will",
+ "kurz": "Die Kinder sprechen dieselben Wörter als Aussage, Frage und Aufforderung, setzen die Satzschlusszeichen und schreiben eigene Sätze zu einem Bild.",
+ "klasse": "3",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Satzarten unterscheiden und Satzschlusszeichen setzen",
+  "grobMeta": {
+   "th": [
+    "sach"
+   ],
+   "kb": "Sprache und Sprachgebrauch untersuchen",
+   "quelle": {
+    "id": "th10-d-10",
+    "t": "Satzarten sicher unterscheiden und Satzschlusszeichen setzen"
+   }
+  },
+  "grobziel2": "Beim Sprechen Absicht und sprachliche Merkmale in ihrer Wirkung untersuchen",
+  "grobMeta2": {
+   "th": [
+    "sach",
+    "sozial"
+   ],
+   "kb": "Sprechen",
+   "quelle": {
+    "id": "th10-d-10",
+    "t": "Beziehungen zwischen Absicht, sprachlichen Merkmalen und Wirkungen"
+   }
+  },
+  "kinderziel": "Heute finden wir heraus, wie Stimme und Zeichen zeigen, was wir mit einem Satz wollen.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit den Satzzeichenkarten",
+     "mass": "passend",
+     "inhalt": "die Satzschlusszeichen Punkt, Fragezeichen und Ausrufezeichen",
+     "op": "setzen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "mit den Satzzeichenkarten und dem Vorlesen durch das Partnerkind",
+     "erw": "mit Sätzen, bei denen mehrere Zeichen möglich sind, und einer Erklärung dazu"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Satzschlusszeichen und an der Absicht",
+     "mass": "richtig",
+     "inhalt": "die Satzart eines Satzes",
+     "op": "bestimmen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "bei Aussage- und Fragesätzen mit dem Merkkasten",
+     "erw": "bei allen vier Satzarten und mit der Stellung des Verbs als Hilfe"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit den gleichen Wörtern",
+     "mass": "mit passender Stimme",
+     "inhalt": "eine Aussage, eine Frage und eine Aufforderung",
+     "op": "sprechen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "mit Vorbild durch das Partnerkind und der Karte mit dem Zeichen",
+     "erw": "mit Mimik und Gestik und einem eigenen Beispiel"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "zum Bild mit der zerbrochenen Schale",
+     "mass": "verständlich",
+     "inhalt": "zu jeder Satzart einen eigenen Satz",
+     "op": "schreiben"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "mit Wörtern aus dem Wortspeicher und Satzanfängen",
+     "erw": "mit Ausrufewörtern wie „aber“ oder „so“ und einem Dialog"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an Sätzen aus dem Gespräch",
+     "mass": "nachvollziehbar",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum ein Satz eine Frage, eine Aussage oder eine Aufforderung ist"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Das ist eine Frage, weil …“",
+     "erw": "mit der Absicht und der Stellung des Verbs"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Aktivierungs- und Hinführungsphase",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Rollenspiel",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3,
+     5
+    ],
+    "lehrer": "Sagt zu einem Kind dreimal die gleichen Wörter: „Du kommst mit.“ als Aussage, „Du kommst mit?“ als Frage und „Du kommst mit!“ als Aufforderung.\nFragt: „Was will ich jedes Mal? Was hat sich geändert?“\nNennt das Ziel und hängt die Karten Punkt, Fragezeichen, Ausrufezeichen auf.",
+    "kinder": "Hören zu und raten die Absicht: „Du erzählst es.“ „Du willst es wissen.“ „Du befiehlst es.“\nSagen: „Die Stimme ging nach oben.“ und wiederholen das Ziel.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Karten mit . ? ! an der Tafel"
+     }
+    ],
+    "kommentar": "Die gleichen Wörter zeigen, dass nicht die Wörter allein die Satzart ausmachen, sondern die Absicht, die man an Stimme und Zeichen hört und sieht.",
+    "kommentarAp": "Das kleine Spiel beginnt mit Lachen und Zuhören. Jedes Kind kann mitraten, ohne Fachwörter zu kennen."
+   },
+   {
+    "phase": "Erarbeitungsphase: Stimme und Zeichen",
+    "min": 15,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Think-Pair-Share",
+     "Aufgaben bearbeiten",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     1,
+     2,
+     3
+    ],
+    "lehrer": "Teilt das Blatt aus. Spricht den ersten Satz vor und zeigt die Karte.\nGeht herum: „Was will der Sprecher? Wohin geht deine Stimme?“\nSammelt an der Tafel die vier Satzarten mit Zeichen und Absicht. Fragt beim Ausrufesatz: „Wann staunst du?“",
+    "kinder": "Sprechen jeden Satz, setzen das Zeichen und bestimmen die Satzart.\nErklären: „Magst du Kakao? Die Stimme geht hoch, also ein Fragezeichen.“\nNennen für die Aufforderung: „Punkt oder Ausrufezeichen, je nachdem wie streng.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafelbild: vier Satzarten mit Zeichen"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die Frage geht am Ende hoch, die Aussage geht runter [[gsg 107]] [[gsg 109]]. Die Aufforderung darf mit Punkt oder Ausrufezeichen enden, je nach Nachdruck [[gsg 112]].",
+    "kommentarAp": "Zu zweit sprechen die Kinder mit mehr Mut. Das gemeinsame Tafelbild nimmt ihre Beiträge auf.",
+    "auftrag": [
+     "12 Minuten",
+     "Spielt die Sätze und setzt die Zeichen ein.",
+     "Zu zweit",
+     "Satzzeichenkarten und Merkkasten auf dem Blatt",
+     "Fertig, wenn hinter jedem Satz ein Zeichen steht.",
+     "Lest euch die Sätze mit passender Stimme vor.",
+     "Blatt „Wie sagst du das?“"
+    ]
+   },
+   {
+    "phase": "Anwendungsphase: Sätze zum Bild",
+    "min": 14,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     4,
+     5
+    ],
+    "lehrer": "Zeigt das Bild: „Die Schale ist zerbrochen. Was fragen, rufen und bitten die Kinder?“\nSammelt Wörter für den Wortspeicher.\nUnterstützt beim Satzschlusszeichen und bietet der Gruppe mit Hilfebedarf Satzanfänge an.",
+    "kinder": "Schreiben Sätze zum Bild und wählen die Aufgaben mit Sternen.\nLesen die Sätze dem Partnerkind vor, das die Satzart rät und das Zeichen prüft.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     }
+    ],
+    "kommentar": "Eigene Sätze zeigen, ob die Satzarten zu einer Absicht passend gebildet werden. Aufforderungen werden sonst leicht als Aussagen formuliert, deshalb gibt das Partnerkind gleich Rückmeldung.",
+    "kommentarAp": "Das Bild liefert eine Situation, die alle kennen. Jedes Kind wählt den Sternenweg, der zu ihm passt.",
+    "auftrag": [
+     "12 Minuten",
+     "Schreibe zum Bild Sätze mit verschiedenen Satzarten.",
+     "Allein, dann in der Schreibkonferenz zu zweit",
+     "Wortspeicher auf dem Blatt, Merkkasten",
+     "Fertig, wenn zu jeder Satzart ein Satz steht.",
+     "Das Partnerkind errät die Satzart und prüft das Zeichen.",
+     "Blatt „Oje, die Schale!“"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     5
+    ],
+    "lehrer": "Liest drei Sätze vor, die Kinder zeigen die Karte: „Wo ist Mama?“ „Mama ist im Garten.“ „Komm bitte her!“\nFragt: „Warum ist der erste eine Frage?“\nLässt einschätzen: „Ich kann sagen, welche Satzart ich brauche.“",
+    "kinder": "Halten die Karte hoch und begründen.\nSchätzen sich mit dem Daumen ein.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Satzzeichenkarten für jedes Kind"
+     }
+    ],
+    "kommentar": "Die drei Sätze prüfen Unterscheidung und Begründung in einem. Die Karten geben der Lehrkraft sofort ein Bild.",
+    "kommentarAp": "Die stumme Antwort mit Karten beteiligt alle gleichzeitig und ohne Scheu."
+   }
+  ],
+  "material": "Große Karten mit Punkt, Fragezeichen und Ausrufezeichen an der Tafel und je Kind ein kleiner Satz Karten\nFür jedes Kind: Blatt „Wie sagst du das?“ und Blatt „Oje, die Schale!“\nTimer, Tafel für die vier Satzarten",
+  "notizen": "Didaktischer Schwerpunkt\n– Die Kinder nehmen mit: Die Absicht entscheidet über die Satzart, Stimme und Zeichen machen sie sichtbar.\n– Das Komma bei Aufzählungen und die wörtliche Rede gehören in eigene Stunden.\n\nDifferenzierung\n– Basis: zuerst Aussage und Frage, Satzzeichenkarten, Vorlesen durch das Partnerkind, Satzanfänge und Wortspeicher.\n– Erweitert: alle vier Satzarten, Verbstellung als Hilfe, mehrere mögliche Zeichen begründen, Dialog zum Bild.\n– Sprache: Kinder mit anderer Erstsprache hören die Satzmelodie besonders oft und sprechen sie nach.\n\nWenn die Zeit knapp wird\n– Auf dem zweiten Blatt genügen Frage und Ausruf, die dritte Sternaufgabe wird zur freien Aufgabe.",
+  "sachanalyse": "Vier Satzarten\n– Es gibt vier Satzarten, sie haben verschiedene Satzschlusszeichen und drücken verschiedene Absichten aus [[gsg 106]]\n– Der Aussagesatz teilt etwas mit, endet mit einem Punkt und die Stimme senkt sich [[gsg 107]]\n– Im Aussagesatz steht die gebeugte Verbform an zweiter Stelle [[gsg 107]]\nFragesatz\n– Mit dem Fragesatz erfragt man, was man noch nicht weiß, er endet mit einem Fragezeichen [[gsg 108]]\n– Am Ende eines Fragesatzes hebt sich die Stimme [[gsg 109]]\n– Bei Entscheidungsfragen steht die Verbform meist an erster Stelle [[gsg 108]]\n– Ergänzungsfragen beginnen mit Fragewörtern wie was oder wem [[gsg 109]]\nAufforderung und Ausruf\n– Der Aufforderungssatz spricht Personen an und drückt Befehle, Bitten oder Wünsche aus [[gsg 112]]\n– Er endet mit Punkt oder mit Ausrufezeichen, wenn man es sehr bestimmt sagen will [[gsg 112]]\n– Der Ausrufesatz drückt Verwunderung und Bewunderung aus und endet immer mit Ausrufezeichen [[gsg 113]]\n– Kleine Wörter wie aber, so, ja verstärken den Ausruf [[gsg 113]]",
+  "lernvoraussetzungen": "Die Kinder lesen und schreiben einfache Sätze und kennen Punkt und Fragezeichen aus eigenen Texten. Die Satzarten nach Absicht zu unterscheiden und die Zeichen begründet zu setzen ist für viele neu.",
+  "lv": {
+   "vw": [
+    {
+     "t": "kurze Sätze lesen und abschreiben",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "Sätze deutlich und mit Betonung sprechen",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "zu zweit einander zuhören und Rückmeldung geben",
+     "kb": "selbst",
+     "tz": [
+      4,
+      5
+     ]
+    },
+    {
+     "t": "eigene Sätze mit Punkt am Ende schreiben",
+     "kb": "sach",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Das Fragezeichen wird bei Fragen mit Fragewort vergessen."
+    },
+    {
+     "t": "Aufforderungen werden als Aussagen formuliert."
+    },
+    {
+     "t": "Jeder Satz mit Ausrufezeichen ist ein Ausruf."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Zuerst nur Aussage und Frage für die Basisgruppe anbieten",
+     "art": "diff"
+    },
+    {
+     "t": "Sternaufgaben mit Dialog und Verbstellung für schnelle Kinder bereitlegen",
+     "art": "diff"
+    },
+    {
+     "t": "Satzmelodie immer mit Handbewegung begleiten",
+     "art": "sprache"
+    },
+    {
+     "t": "Satzzeichenkarten für jedes Kind vorbereiten",
+     "art": "material"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können mit den Satzzeichenkarten passend die Satzschlusszeichen Punkt, Fragezeichen und Ausrufezeichen setzen.",
+   "Die Schülerinnen und Schüler können am Satzschlusszeichen und an der Absicht richtig die Satzart eines Satzes bestimmen.",
+   "Die Schülerinnen und Schüler können mit den gleichen Wörtern mit passender Stimme eine Aussage, eine Frage und eine Aufforderung sprechen.",
+   "Die Schülerinnen und Schüler können zum Bild mit der zerbrochenen Schale verständlich zu jeder Satzart einen eigenen Satz schreiben.",
+   "Die Schülerinnen und Schüler können an Sätzen aus dem Gespräch nachvollziehbar begründen, warum ein Satz eine Frage, eine Aussage oder eine Aufforderung ist."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Wie sagst du das?",
+   "s": {
+    "titel": "Wie sagst du das?",
+    "groesse": 14,
+    "lin": "3"
+   },
+   "bs": [
+    {
+     "titel": "So merkst du es",
+     "text": "Aussage: Ich erzähle etwas. Punkt.\nFrage: Ich will etwas wissen. Fragezeichen.\nAufforderung: Jemand soll etwas tun. Punkt oder Ausrufezeichen.\nAusruf: Ich staune. Ausrufezeichen.",
+     "stil": "merk",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Sprich jeden Satz. Setze das Zeichen ein.",
+     "modus": "einsetzen",
+     "arten": "vier",
+     "n": 8,
+     "items": [
+      [
+       "Ich habe einen Hund",
+       "."
+      ],
+      [
+       "Magst du Kakao",
+       "?"
+      ],
+      [
+       "Gib mir bitte den Stift",
+       "."
+      ],
+      [
+       "Wie schön der Schnee glitzert",
+       "!"
+      ],
+      [
+       "Wo wohnt deine Oma",
+       "?"
+      ],
+      [
+       "Mama kocht heute Suppe",
+       "."
+      ],
+      [
+       "Hör mir sofort zu",
+       "!"
+      ],
+      [
+       "Was für ein riesiger Turm",
+       "!"
+      ]
+     ],
+     "wafarb": true,
+     "typ": "satzzeichen",
+     "eigenAn": true,
+     "eigenSatz": "Ich habe einen Hund.\nMagst du Kakao?\nGib mir bitte den Stift.\nWie schön der Schnee glitzert!\nWo wohnt deine Oma?\nMama kocht heute Suppe.\nHör mir sofort zu!\nWas für ein riesiger Turm!"
+    },
+    {
+     "anw": "Welche Satzart hat „Hör mir sofort zu!“? Begründe.",
+     "loesung": "Aufforderungssatz, denn jemand soll etwas tun.",
+     "niveau": 2,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Schreibe eine Frage an dein Nachbarkind.",
+     "loesung": "Zum Beispiel: Was spielst du gern?",
+     "niveau": 1,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Geht bei „Gib mir bitte den Stift“ auch ein Ausrufezeichen? Erkläre.",
+     "loesung": "Ja, wenn man es sehr bestimmt sagt.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Oje, die Schale!",
+   "s": {
+    "titel": "Oje, die Schale!",
+    "groesse": 14,
+    "lin": "3"
+   },
+   "bs": [
+    {
+     "src": "bilder/deutsch/bwgs/kaputte-schale.webp",
+     "ratio": 0.79,
+     "breite": 30,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
+    },
+    {
+     "titel": "Wortspeicher",
+     "text": "Schale · kaputt · Scherben · kleben · Mama · aufheben · Oje · aber · so",
+     "stil": "strich",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Schreibe eine Frage, die ein Kind stellt.",
+     "loesung": "Wie konnte das nur passieren?",
+     "niveau": 1,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Schreibe einen Ausruf.",
+     "loesung": "So ein Pech!",
+     "niveau": 1,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Schreibe eine Aufforderung und eine Aussage.",
+     "loesung": "Hol bitte den Besen. Die Schale ist kaputt.",
+     "niveau": 2,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Ein Satz, drei Arten: Schreibe „du hilfst mir“ als Aussage, Frage und Aufforderung.",
+     "loesung": "Du hilfst mir. Hilfst du mir? Hilf mir!",
+     "niveau": 3,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,433 @@
+{
+ "thema": "deutsch/kleine-wortarten",
+ "titel": "Auf dem Stuhl oder auf den Stuhl? Wo und wohin",
+ "kurz": "Die Kinder setzen ein Kuscheltier, sprechen dazu und entdecken: Bei Wo heißt es dem oder der, bei Wohin den, die oder das.",
+ "klasse": "4",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Den Fall nach Präpositionen mit den Fragen Wo und Wohin bestimmen und begründen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Sprache und Sprachgebrauch untersuchen",
+   "quelle": {
+    "id": "th10-d-10",
+    "t": "Substantiv – Kasus"
+   }
+  },
+  "grobziel2": "Die Lage und den Weg von Dingen mit passenden Präpositionen mündlich genau beschreiben",
+  "grobMeta2": {
+   "th": [
+    "sach"
+   ],
+   "kb": "Sprechen",
+   "quelle": {
+    "id": "th10-d-10",
+    "t": "mit Sprache spielerisch und experimentell umgehen"
+   }
+  },
+  "kinderziel": "Heute finden wir heraus, wann es „auf dem Stuhl“ und wann es „auf den Stuhl“ heißt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Verstecken eines Kuscheltiers",
+     "mass": "treffend",
+     "inhalt": "die Lage mit Präpositionen",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "mit Bildkarten zu auf, unter, neben, hinter, vor und in",
+     "erw": "mit zwei Präpositionen in einem Satz, zum Beispiel „neben dem Schrank und vor der Tür“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Hilfe der Fragen „Wo?“ und „Wohin?“",
+     "mass": "richtig",
+     "inhalt": "den Fall nach Präpositionen",
+     "op": "bestimmen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "mit Punkt und Pfeil als Zeichen für Wo und Wohin und der Tabelle auf Blatt 1",
+     "erw": "bei Sätzen aus dem Bild vom Haus ohne Tabelle"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in schriftlichen Sätzen",
+     "mass": "korrekt",
+     "inhalt": "den Artikel nach der Präposition",
+     "op": "einsetzen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "im Lückentext mit Wortspeicher",
+     "erw": "in selbst geschriebenen Sätzen zum Haus"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an einem fehlerhaften Satz",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum es „auf den Tisch“ oder „auf dem Tisch“ heißen muss"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Hier ist die Frage Wo, also …“",
+     "erw": "mit zwei eigenen Sätzen, die den Unterschied zeigen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Wo steckt Struppi?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Lernspiel",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Versteckt den Stoffhund Struppi, während ein Kind die Augen schließt.\nLässt fragen: „Ist Struppi hinter dem Schrank?“\nSchreibt die genannten kleinen Wörter (unter, neben, hinter, auf, in, vor) an die Tafel und fragt: „Was verraten uns diese Wörter?“",
+    "kinder": "Stellen Fragen, bis Struppi gefunden ist: „Ist er unter dem Tisch?“\nSammeln die kleinen Wörter.\nSagen: „Sie verraten, wo etwas ist.“ Lernen den Namen Präposition.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Stofftier Struppi"
+     },
+     {
+      "typ": "frei",
+      "name": "Wortkarten: auf, unter, neben, hinter, vor, in"
+     }
+    ],
+    "kommentar": "Die Kinder gebrauchen Präpositionen im Spiel schon richtig. An diese Sicherheit knüpft die Stunde an und gibt den Wörtern dann erst ihren Namen.",
+    "kommentarAp": "Alle dürfen raten. Das Spiel schafft einen leichten Anfang, auch für Kinder, die sich sonst zurückhalten."
+   },
+   {
+    "phase": "Erarbeitung: Sitzen oder setzen?",
+    "min": 14,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Think-Pair-Share",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Setzt Struppi vor den Augen aller auf den Stuhl und sagt: „Ich setze Struppi auf den Stuhl.“ Lässt ihn sitzen und sagt: „Struppi sitzt auf dem Stuhl.“\nSchreibt beide Sätze untereinander und fragt: „Was ist gleich? Was ist anders?“\nZeichnet einen Pfeil zum ersten und einen Punkt zum zweiten Satz. Gibt den Partnern den Auftrag: „Macht es mit Radiergummi und Mäppchen nach.“\nHält mit den Kindern fest: Wo fragt nach dem Ort, dann dem oder der. Wohin fragt nach der Richtung, dann den, die oder das.",
+    "kinder": "Vergleichen die Sätze: „Einmal heißt es den, einmal dem.“\nErkennen den Unterschied in der Handlung: Einmal bewegt sich etwas, einmal liegt es still.\nHandeln zu zweit und sprechen: „Ich lege den Radiergummi in die Ecke. Er liegt in der Ecke.“\nFormulieren die Regel in eigenen Worten.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Stofftier, Stuhl, Kiste"
+     },
+     {
+      "typ": "frei",
+      "name": "Radiergummi und Mäppchen für jedes Paar"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel mit zwei Spalten „Wo?“ (Punkt) und „Wohin?“ (Pfeil)"
+     }
+    ],
+    "kommentar": "Gleiche Gegenstände, gleiche Präposition, nur die Handlung ändert sich. So wird sichtbar, dass nicht das kleine Wort, sondern die Frage den Fall bestimmt.",
+    "kommentarAp": "Das Handeln mit eigenen Dingen gibt jedem Paar eine Aufgabe. Das Sprechen beim Tun entlastet Kinder, die noch nach dem Fall suchen."
+   },
+   {
+    "phase": "Übung: Im Haus und auf dem Blatt",
+    "min": 15,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Teilt Blatt 1 aus und zeigt die Tabelle als Hilfe. Fragt beim ersten Satz: „Bewegt sich etwas oder liegt es still?“\nHilft unsicheren Kindern mit Handbewegung und Gegenstand.\nGibt schnellen Kindern Blatt 2 mit dem Bild vom Haus.",
+    "kinder": "Setzen den passenden Artikel ein und prüfen mit Wo oder Wohin.\nKorrigieren im Stern-Satz den Fehler.\nSchnelle Kinder beschreiben auf Blatt 2, wo jemand im Haus ist und wohin jemand geht.\nVergleichen mit dem Nachbarkind.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Der Lückentext sichert den Wechsel zwischen den zwei Fällen. Das Haus verlangt, die Frage selbst zu stellen, und bietet zugleich offene Sätze.",
+    "kommentarAp": "Jedes Kind arbeitet in seinem Tempo. Blatt 2 wird wie ein nächster Schritt angeboten, nicht als Gruppeneinteilung.",
+    "auftrag": [
+     "12 Minuten",
+     "Setze die Wörter ein und frage bei jedem Satz: Wo oder wohin?",
+     "Zuerst allein, dann mit dem Nachbarkind",
+     "Tabelle und Merkkasten auf Blatt 1",
+     "Fertig, wenn alle Lücken gefüllt sind und der Stern-Satz verbessert ist.",
+     "Vergleiche mit dem Nachbarkind und zeigt die Handlung mit dem Mäppchen.",
+     "Blatt 1 „Wo oder wohin?“, danach Blatt 2 „Im Haus“"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Schreibt an die Tafel: „Ich lege das Buch auf dem Tisch.“ und fragt: „Stimmt das? Warum?“\nLässt ein Kind den Satz mit Buch und Tisch nachspielen.\nBittet um Daumen zum Satz „Ich weiß, wann es dem und wann es den heißt.“\nGibt einen Ausblick: „Morgen suchen wir Präpositionen, die immer den gleichen Fall verlangen.“",
+    "kinder": "Verbessern: „Ich lege das Buch auf den Tisch, weil ich das Buch bewege.“\nBegründen mit der Frage Wohin und zeigen die Bewegung.\nSchätzen sich mit dem Daumen ein.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Buch und Tisch zum Nachspielen"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel mit dem Fehlersatz"
+     }
+    ],
+    "kommentar": "Der Fehlersatz prüft, ob die Kinder die Regel begründen können, statt nur richtig einzusetzen. Die Handlung zum Satz bleibt als Stütze.",
+    "kommentarAp": "Die Kinder dürfen den Fehler eines ausgedachten Satzes erklären, niemand wird mit dem eigenen Fehler vorgeführt."
+   }
+  ],
+  "material": "Stofftier Struppi, Stuhl, Kiste, je Paar ein Radiergummi und ein Mäppchen, Buch\nWortkarten mit Präpositionen, Tafel mit den Spalten Wo (Punkt) und Wohin (Pfeil)\nFür jedes Kind Blatt 1 „Wo oder wohin?“, für schnelle Kinder Blatt 2 „Im Haus“ (Bild aus der App)\nWerkzeug der App: Timer",
+  "notizen": "Didaktischer Schwerpunkt\n– Es geht nur um die Wechselpräpositionen auf, an, hinter, neben, in, vor, über, unter. Die anderen kleinen Wortarten folgen in eigenen Stunden.\n– Die Frage Wo oder Wohin entscheidet über den Fall, nicht das Wort selbst.\n\nDifferenzierung\n– Basis: Blatt 1 mit Tabelle, Wortspeicher und Zeichen Punkt und Pfeil, Handlung mit dem Mäppchen.\n– Erweitert: Blatt 2 mit eigenen Sätzen zum Haus und Sätzen zum Fragen Wohin.\n– Sprache: Kinder mit wenig Deutsch üben zuerst die Ortswörter mit Handlung und sprechen die Satzpaare nach.\n\nWenn die Zeit knapp wird\n– Auf Blatt 1 reicht der Lückentext. Blatt 2 wird in der nächsten Stunde genutzt.",
+  "sachanalyse": "Präposition und Fall\n– Präpositionen treten immer mit einem anderen Wort auf und beschreiben, in welchem Verhältnis Menschen oder Dinge zueinander stehen [[gsg 62–65]]\n– Sie verändern ihre Form nie, bestimmen aber den Fall des folgenden Wortes [[gsg 62–65]]\n– Bei auf, an, hinter, neben, zwischen, vor, über und unter entscheidet die Frage: Wo? verlangt den 3. Fall, Wohin? den 4. Fall [[gsg 62–65]]\n– Beispiel: Tim klettert auf den Turm. Er steht auf dem Turm [[gsg 62–65]]\nWas Präpositionen ausdrücken und welche Fälle fest sind\n– Sie beschreiben Verhältnisse nach Ort und Richtung, Zeit, Grund oder Art und Weise [[gsg 62–65]]\n– Aus, bei, mit, von, zu und nach stehen mit dem 3. Fall, für, durch, um, ohne und gegen mit dem 4. Fall [[gsg 62–65]]\n– Trotz, wegen, während und dank stehen mit dem 2. Fall [[gsg 62–65]]\nEinordnung in die kleinen Wortarten\n– Präpositionen gehören wie Adverbien, Konjunktionen und Fragewörter zu den Wörtern, die ihre Form nicht verändern [[gsg 125]]\n– Adverbien geben Ort, Zeit, Grund und Art und Weise an und stehen oft beim Verb [[gsg 67]]",
+  "lernvoraussetzungen": "Die Kinder kennen die Artikel der, die und das und können einfache Sätze mit Nomen bilden. Ortswörter wie auf und unter verwenden sie im Alltag. Die Fälle sind erst angebahnt, die Fragen Wo und Wohin sind bekannt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Nomen mit dem passenden Artikel nennen",
+     "kb": "sach",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "die Fragen Wo und Wohin stellen",
+     "kb": "methode",
+     "tz": [
+      2,
+      4
+     ]
+    },
+    {
+     "t": "beim Zweier-Arbeiten abwechselnd handeln und sprechen",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "Ortswörter wie auf und unter im Alltag gebrauchen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Wo und Wohin werden verwechselt: Ich lege das Buch auf dem Tisch."
+    },
+    {
+     "t": "Dem und den klingen ähnlich und werden beim Sprechen nicht unterschieden."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Punkt und Pfeil als Zeichen für Wo und Wohin und Tabelle als Hilfe",
+     "art": "diff"
+    },
+    {
+     "t": "Blatt 2 mit dem Haus für schnelle Kinder bereitlegen",
+     "art": "diff"
+    },
+    {
+     "t": "Dem und den deutlich sprechen und mit Gesten begleiten",
+     "art": "sprache"
+    },
+    {
+     "t": "Stofftier und Gegenstände vorher bereitlegen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können beim Verstecken eines Kuscheltiers treffend die Lage mit Präpositionen beschreiben.",
+   "Die Schülerinnen und Schüler können mit Hilfe der Fragen „Wo?“ und „Wohin?“ richtig den Fall nach Präpositionen bestimmen.",
+   "Die Schülerinnen und Schüler können in schriftlichen Sätzen korrekt den Artikel nach der Präposition einsetzen.",
+   "Die Schülerinnen und Schüler können an einem fehlerhaften Satz mit eigenen Worten begründen, warum es „auf den Tisch“ oder „auf dem Tisch“ heißen muss."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Wo oder wohin?",
+   "s": {
+    "titel": "Wo oder wohin?",
+    "groesse": 14,
+    "lin": "3"
+   },
+   "bs": [
+    {
+     "typ": "kasten",
+     "titel": "Merke",
+     "stil": "merk",
+     "text": "**Wo** ist etwas? Dann heißt es **dem** oder **der**.\n**Wohin** kommt etwas? Dann heißt es **den**, **die** oder **das**."
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Nomen",
+       "Wo?",
+       "Wohin?"
+      ],
+      [
+       "der Stuhl",
+       "auf dem Stuhl",
+       "auf den Stuhl"
+      ],
+      [
+       "die Kiste",
+       "in der Kiste",
+       "in die Kiste"
+      ],
+      [
+       "das Bett",
+       "unter dem Bett",
+       "unter das Bett"
+      ]
+     ],
+     "zl": 4,
+     "sp": 3,
+     "kopf": true,
+     "align": "links"
+    },
+    {
+     "typ": "lueckentext",
+     "anw": "Setze ein: den, dem, die, der oder das.",
+     "niveau": 1,
+     "speicher": true,
+     "einmal": false,
+     "reihe": [
+      2,
+      0,
+      4,
+      1,
+      5,
+      3
+     ],
+     "text": "Die Katze springt auf [den] Tisch.\nJetzt sitzt die Katze auf [dem] Tisch.\nPapa stellt die Tasche in [die] Ecke.\nNun steht die Tasche in [der] Ecke.\nDer Hund läuft unter [das] Sofa.\nDort liegt er unter [dem] Sofa."
+    },
+    {
+     "typ": "aufgabe",
+     "niveau": 2,
+     "z": 3,
+     "anw": "Hier ist ein Fehler: Ich lege das Buch auf dem Tisch. Schreibe den Satz richtig und erkläre.",
+     "loesung": "Ich lege das Buch auf den Tisch. Das Buch bewegt sich, ich frage Wohin?, darum heißt es den."
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Im Haus",
+   "s": {
+    "titel": "Im Haus: Wo und wohin?",
+    "groesse": 14,
+    "lin": "3"
+   },
+   "bs": [
+    {
+     "typ": "bild",
+     "src": "bilder/deutsch/bwgs/haus-schnitt.webp",
+     "ratio": 1.1,
+     "breite": 55,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "Bild: Duden – Basiswissen Grundschule Deutsch"
+    },
+    {
+     "typ": "aufgabe",
+     "niveau": 2,
+     "z": 3,
+     "anw": "Wo ist jemand im Haus? Schreibe drei Sätze mit Wo, zum Beispiel: Der Hund sitzt neben …",
+     "loesung": "Zum Beispiel: Der Hund sitzt neben der Frau. Die Eltern schlafen unter dem Dach. Der Mann sitzt in dem Sessel."
+    },
+    {
+     "typ": "aufgabe",
+     "niveau": 3,
+     "z": 3,
+     "anw": "Stell dir vor, jemand geht los. Schreibe zwei Sätze mit Wohin.",
+     "loesung": "Zum Beispiel: Der Mann geht in den Garten. Der Hund läuft in die Küche."
+    }
+   ]
+  }
+ ]
+}

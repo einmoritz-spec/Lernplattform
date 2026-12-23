@@ -1,0 +1,469 @@
+{
+ "thema": "deutsch/literarisches-gespraech",
+ "titel": "„Nicht diese.“ Ein Gespräch über eine rätselhafte Jacke",
+ "kurz": "Die Kinder sprechen im Sitzkreis offen über eine Geschichte mit Leerstellen, verknüpfen ihre Vermutungen und halten Mehrdeutigkeit aus.",
+ "klasse": "4",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Zu einem Text Stellung nehmen und mit anderen über Texte sprechen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "sozial"
+   ],
+   "kb": "Lesen",
+   "quelle": {
+    "id": "th10-d-6",
+    "t": "zu Texten Stellung nehmen und mit anderen über Texte sprechen"
+   }
+  },
+  "grobziel2": "Eine respektvolle und von Toleranz geprägte Gesprächskultur gestalten",
+  "grobMeta2": {
+   "th": [
+    "sozial",
+    "selbst"
+   ],
+   "kb": "Sprechen",
+   "quelle": {
+    "id": "th26-d-2",
+    "t": "eine respektvolle und von Toleranz geprägte Gesprächskultur gestalten"
+   }
+  },
+  "kinderziel": "Heute suchen wir gemeinsam, was eine rätselhafte Geschichte bedeuten könnte.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach dem stillen Lesen",
+     "mass": "mit genauem Wortlaut",
+     "inhalt": "eine Textstelle, die sie anspricht oder irritiert,",
+     "op": "vorlesen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "I",
+    "kb": "Lesen",
+    "diff": {
+     "an": true,
+     "basis": "mit einer unterstrichenen Stelle und ohne Begründung",
+     "erw": "mit dem Grund, warum die Stelle irritiert"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "im Gespräch im Sitzkreis",
+     "mass": "in eigenen Worten",
+     "inhalt": "eine Vermutung zum Zettel mit den Worten „Nicht diese“",
+     "op": "äußern"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Vielleicht bedeutet es …“",
+     "erw": "mit zwei verschiedenen Vermutungen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Hilfe der Gesprächsbrücken",
+     "mass": "respektvoll",
+     "inhalt": "an den Beitrag eines anderen Kindes",
+     "op": "anknüpfen"
+    },
+    "th": [
+     "sozial",
+     "methode"
+    ],
+    "ab": "II",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "durch das Wiederholen des Gehörten vor der eigenen Aussage",
+     "erw": "durch eine Rückfrage, die das Gespräch weiterbringt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "im Rückblick auf das Gespräch",
+     "mass": "anhand einer Textstelle",
+     "inhalt": "zwei verschiedene Deutungen der Geschichte",
+     "op": "vergleichen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+    "diff": {
+     "an": true,
+     "basis": "mündlich mit dem Satzanfang „Dafür spricht …, dagegen spricht …“",
+     "erw": "schriftlich mit einer offenen Frage, die bleibt"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg in den Gesprächskreis",
+    "min": 4,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Schlägt einen Gong, legt die leere Jacke in die Kreismitte und fragt: „Warum sitzen wir heute so? Was brauchen wir, damit wir gut reden können?“\nErklärt: „Heute suchen wir gemeinsam, was eine Geschichte bedeuten könnte. Es gibt nicht die eine richtige Antwort, auch ich weiß sie nicht.“",
+    "kinder": "Setzen sich so, dass alle einander sehen. Nennen Regeln, zum Beispiel „Wir hören zu“ oder „Schweigen ist erlaubt“.\nSchauen auf die Jacke.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "blaue Jacke in der Kreismitte"
+     },
+     {
+      "typ": "frei",
+      "name": "Gong oder Klangschale"
+     }
+    ],
+    "kommentar": "Der gleiche Beginn und die klaren Regeln geben Sicherheit, damit Kinder auch vorsichtige Vermutungen wagen [[steinb10 7–8]].",
+    "kommentarAp": "Die Lehrkraft zeigt offen, dass sie selbst sucht. Das lädt ein, ohne Angst vor Fehlern mitzusprechen."
+   },
+   {
+    "phase": "Textbegegnung",
+    "min": 7,
+    "soz": [
+     "kl",
+     "ea"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vorlesen",
+     "Textarbeit"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Liest „Die Jacke am Haken“ gut vorbereitet zweimal vor.\nTeilt das Textblatt aus und gibt den Auftrag: „Lies still und unterstreiche eine Stelle.“",
+    "kinder": "Hören zu, lesen still und unterstreichen eine Stelle. Schnelle Kinder schreiben eine Frage oder zwei Vermutungen auf.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Vorlesen und stilles Nachlesen machen den Text für alle präsent. Die eigene Notiz sorgt dafür, dass jedes Kind schon vor dem Gespräch etwas in der Hand hat.",
+    "kommentarAp": "Alle haben Zeit, in Ruhe zu denken. Die Sterne erlauben unterschiedliches Tempo, ohne dass jemand warten muss.",
+    "auftrag": [
+     "5 Minuten",
+     "Lies still, unterstreiche eine Stelle und schreibe, wenn du magst, eine Frage.",
+     "Allein",
+     "Vorlesen der Lehrkraft, Zeilennummern",
+     "Fertig, wenn eine Stelle unterstrichen ist.",
+     "Du liest deine Stelle in der ersten Runde vor.",
+     "Blatt „Die Jacke am Haken“"
+    ]
+   },
+   {
+    "phase": "Erste Runde",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Fragt: „Welche Stelle hat uns besonders angesprochen oder auch irritiert?“\nNotiert jeden Beitrag kurz auf eine Karte und legt sie in die Mitte. Schließt die Runde mit der eigenen Stelle ab: „Mich irritiert, dass das Kind selbst eine Kastanie dazulegt.“",
+    "kinder": "Lesen reihum ihre Stelle vor, ohne sie begründen zu müssen. Wer möchte, gibt weiter.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "leere Karten und Stift"
+     }
+    ],
+    "kommentar": "Jede Stimme kommt einmal vor. Die Karten in der Mitte dienen später als Einstieg, wenn das Gespräch ins Stocken gerät [[ohlsen17 28]].",
+    "kommentarAp": "Ohne Begründung ist die Schwelle niedrig. Auch zurückhaltende Kinder haben sicher einen Beitrag."
+   },
+   {
+    "phase": "Offenes Gespräch",
+    "min": 15,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Legt das Blatt „Gesprächsbrücken“ in den Kreis: „Diese Sätze dürfen euch helfen.“\nBeginnt mit einer Karte: „Wir haben mehrmals den Zettel gehört. Was könnte „Nicht diese“ bedeuten?“\nSteuert zum Text: „Wo steht das?“, zur Gruppe: „Wer hat eine ähnliche oder ganz andere Idee?“, zum Kind: „Überzeugt dich das oder geht es dir zu weit?“\nHält Schweigen aus und bündelt: „Manche denken an die Kastanie, andere an die Jacke.“\nBietet bei Stocken an: „Habt ihr manchmal etwas getan und wusstet nicht warum?“",
+    "kinder": "Äußern Vermutungen und gehen aufeinander ein, zum Beispiel „Ich sehe das wie du, aber der Zettel hing an meinem Haken“ oder „Vielleicht ist die Jacke von jemandem, der fortgezogen ist“.\nFragen nach und sagen, was sie nicht verstehen.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "Karten aus der ersten Runde"
+     }
+    ],
+    "kommentar": "Die Leitung lenkt nicht auf eine Deutung hin, sondern verknüpft Beiträge. Gute Ideen werden mit „noch mehr“ weitergeführt und abweichende Sichtweisen erfragt [[zabka22 162–163]].",
+    "kommentarAp": "Die Kinder erleben, dass ihre Gedanken ernst genommen werden. Die eigenen Erfahrungen werden nur vorsichtig mit „manchmal“ erfragt, niemand muss etwas Persönliches erzählen."
+   },
+   {
+    "phase": "Schlussrunde",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Erzählkreis"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Kündigt an: „Jetzt kommt die Schlussrunde. Was nimmst du mit, was bleibt offen?“\nBeendet sie mit dem eigenen Satz: „Ich frage mich noch immer, wer den Zettel geschrieben hat.“",
+    "kinder": "Sagen reihum einen Satz, auch offene Fragen, zum Beispiel „Ich weiß noch nicht, ob das Kind traurig ist.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Karten aus der ersten Runde"
+     }
+    ],
+    "kommentar": "Die Schlussrunde spiegelt die erste Runde. Offene Fragen gelten als Ergebnis, es wird keine gemeinsame Deutung festgelegt.",
+    "kommentarAp": "Jeder Beitrag bekommt nochmals Raum. So endet das Gespräch ruhig und erkennbar."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "ea",
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Fragt: „Was ist uns gut gelungen? Was müssen wir noch üben?“\nLässt die Aufgaben auf dem zweiten Blatt bearbeiten und mit dem Daumen einschätzen: „Ich habe an einen anderen Beitrag angeknüpft.“",
+    "kinder": "Schreiben ihre Antworten auf, nennen ein Beispiel für eine gute Brücke, zum Beispiel „Nils hat auf meine Idee geantwortet“, und zeigen den Daumen.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     }
+    ],
+    "kommentar": "Der Rückblick auf Inhalt und Gesprächsweise macht das Lernen bewusst und bereitet das nächste Gespräch vor.",
+    "kommentarAp": "Die Kinder dürfen ihren Anteil selbst einschätzen, das stärkt das Gefühl, Teil der Gesprächsgruppe zu sein."
+   }
+  ],
+  "material": "Für jedes Kind: Blatt „Die Jacke am Haken“, Blatt „Gesprächsbrücken“, Bleistift\nFür die Lehrkraft: Geschichte (eigens für diese Stunde geschrieben), blaue Jacke, Gong, leere Karten, eigener Vorbereitungszettel mit Impulsen\nSitzkreis vorbereiten, bei mehr als 25 Kindern Innen- und Außenkreis",
+  "notizen": "Didaktischer Schwerpunkt\n– Das Gespräch sucht gemeinsam nach Bedeutungen, es führt nicht zu einer vorgegebenen Lösung.\n– Die Geschichte lässt offen, wem die Jacke gehört, wer den Zettel schrieb und was „Nicht diese“ meint.\n– Die Lehrkraft beteiligt sich mit eigenen Fragen und spricht mit „wir“ und „ich“.\n\nDifferenzierung\n– Basis: Eine Stelle unterstreichen und vorlesen, Satzanfänge, Beitrag nach Zuhören, mündlicher Rückblick.\n– Erweitert: Frage und zwei Vermutungen notieren, nachfragen, zwei Deutungen am Text vergleichen.\n– Große Klasse: Innenkreis spricht, Außenkreis führt die Strichliste und kommt danach zu Wort.\n– Sprache: Kastanie und Haken mit Gegenstand oder Geste zeigen, Gesprächsbrücken sichtbar im Kreis.\n\nWenn die Zeit knapp wird\n– Das Blatt zum Rückblick wird mündlich im Kreis beantwortet.",
+  "sachanalyse": "Das literarische Gespräch\n– Das Heidelberger Modell ist ein erprobter Ansatz, um Gespräche über Literatur zu planen, zu leiten und auszuwerten [[steinb10 2]]\n– Statt eine vorher festgelegte Deutung zu erarbeiten, gehen Lehrkraft und Kinder gemeinsam auf Sinnsuche [[ohlsen17 28]]\n– Verstehen wird als Gespräch gedacht, es kennt „kein endgültiges Wort“ [[steinb10 2]]\n– Die Lehrkraft leitet und bringt zugleich eigene echte Wahrnehmungen und Fragen ein [[steinb10 3–4]]\nText und Ablauf\n– Geeignet sind Texte, die durch Mehrdeutigkeit, Rätselhaftigkeit und ungewöhnliche Sprache anregen, nicht nur eine Botschaft tragen [[ohlsen17 28]]\n– In der ersten Runde erhalten alle, auch die Lehrkraft, Gelegenheit zu einem kurzen Beitrag [[steinb10 8]]\n– Im offenen Gespräch ist Raum für Deutungen, Irritationen und Nicht-Verstehen [[steinb10 8]]\n– In der Schlussrunde kommen noch einmal alle zu Wort, offene Fragen dürfen einfließen [[steinb10 9]]\n– Ziel ist keine geschlossene Interpretation, sondern gemeinsames Suchen nach Sinnmöglichkeiten [[steinb10 9]]\nImpulse und Lernchancen\n– Steuernde Impulse können zum Text, zur Gruppe, zum Kind selbst oder zur Sprache lenken [[zabka22 156–157]]\n– Aussagen werden gespiegelt, gebündelt und verknüpft, solange die Kinder das noch nicht selbst können [[steinb10 9]]\n– Die Kinder lernen, sich über unterschiedliche Lesarten zu verständigen und Nicht-Verstehen zu äußern [[steinb10 4–6]]\n– Verschiedene Auffassungen dürfen nebeneinander stehen bleiben [[spin10 202]]",
+  "lernvoraussetzungen": "Die Kinder kennen den Sitzkreis und einfache Gesprächsregeln. Sie können einen kurzen Text selbst lesen und sich in mehreren Sätzen äußern. Ein Gespräch ohne richtige Antwort ist für viele ungewohnt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "einen kurzen Text sinnverstehend still lesen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "eine Vermutung in ganzen Sätzen äußern",
+     "kb": "methode",
+     "tz": [
+      2,
+      4
+     ]
+    },
+    {
+     "t": "anderen zuhören und warten, bis man an der Reihe ist",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Es gibt eine richtige Lösung, die die Lehrkraft hören will.",
+     "b": [
+      "spin10",
+      "204–205"
+     ]
+    },
+    {
+     "t": "Ein Beitrag muss vollständig und sicher sein, bevor man ihn äußert."
+    },
+    {
+     "t": "Wer etwas nicht versteht, hat nicht gut gelesen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Gesprächsbrücken mit Satzanfängen auf dem Blatt und im Kreis anbieten",
+     "art": "diff"
+    },
+    {
+     "t": "Sternaufgaben mit Frage und zwei Vermutungen für Schnelle vorbereiten",
+     "art": "diff"
+    },
+    {
+     "t": "Eine eigene Stelle ohne Begründung nennen lassen",
+     "art": "methode"
+    },
+    {
+     "t": "Sitzkreis so stellen, dass alle einander sehen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können nach dem stillen Lesen mit genauem Wortlaut eine Textstelle, die sie anspricht oder irritiert, vorlesen.",
+   "Die Schülerinnen und Schüler können im Gespräch im Sitzkreis in eigenen Worten eine Vermutung zum Zettel mit den Worten „Nicht diese“ äußern.",
+   "Die Schülerinnen und Schüler können mit Hilfe der Gesprächsbrücken respektvoll an den Beitrag eines anderen Kindes anknüpfen.",
+   "Die Schülerinnen und Schüler können im Rückblick auf das Gespräch anhand einer Textstelle zwei verschiedene Deutungen der Geschichte vergleichen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Die Jacke am Haken",
+   "s": {
+    "titel": "Die Jacke am Haken",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "typ": "text",
+     "text": "Seit Montag hängt am Haken neben meinem eine blaue Jacke.\nSie gehört keinem aus unserer Klasse. Ich habe alle gefragt.\nAm Dienstag lag eine Kastanie in der Tasche.\nAm Mittwoch waren es zwei.\nAm Donnerstag habe ich selbst eine dazugelegt, eine besonders glatte.\nWarum, weiß ich nicht.\nAm Freitag war die Jacke weg.\nAn meinem Haken hing ein kleiner Zettel.\nDarauf stand nur: „Nicht diese.“\nSeitdem schaue ich jeden Morgen zuerst auf die Haken.",
+     "gr": "normal",
+     "zeilenNr": true
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Unterstreiche eine Stelle, die dir gefällt oder die dir seltsam vorkommt.",
+     "niveau": 1,
+     "z": 0,
+     "loesung": ""
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Schreibe eine Frage auf, die du an die Geschichte hast.",
+     "niveau": 2,
+     "z": 3,
+     "loesung": "Zum Beispiel: Wem gehört die Jacke? Was bedeutet „Nicht diese“?"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Was könnte „Nicht diese“ bedeuten? Schreibe zwei verschiedene Vermutungen auf.",
+     "niveau": 3,
+     "z": 6,
+     "loesung": "Zum Beispiel: Nicht diese Kastanie, weil sie nicht zu den anderen passt. Oder: Nicht diese Jacke, jemand hat nach einer anderen gesucht."
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Gesprächsbrücken",
+   "s": {
+    "titel": "Gesprächsbrücken und Rückblick",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "typ": "kasten",
+     "titel": "Gesprächsbrücken",
+     "stil": "tipp",
+     "text": "Ich sehe das auch so, weil im Text steht …\nIch habe etwas anderes gedacht: …\nZu dem, was du gesagt hast, möchte ich fragen: …\nDas verstehe ich noch nicht: …"
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Für den Außenkreis: Mache einen Strich, wenn …",
+       "Striche"
+      ],
+      [
+       "jemand an einen Beitrag anknüpft",
+       ""
+      ],
+      [
+       "jemand eine Stelle aus dem Text nennt",
+       ""
+      ],
+      [
+       "jemand sagt: Das verstehe ich noch nicht",
+       ""
+      ]
+     ],
+     "zl": 4,
+     "sp": 2,
+     "kopf": true,
+     "breiten": "inhalt",
+     "zh": 9
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Worüber haben wir gesprochen?",
+     "niveau": 1,
+     "z": 2,
+     "loesung": "Zum Beispiel: über den Zettel und darüber, warum das Kind eine Kastanie dazulegt."
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Welche Deutung hat dich überrascht? Was spricht im Text dafür?",
+     "niveau": 2,
+     "z": 3,
+     "loesung": "Zum Beispiel: Jemand meinte, der Zettel ist eine Antwort auf die Kastanie. Dafür spricht, dass er am selben Haken hing."
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Worüber möchtest du noch weiter nachdenken? Warum geht die Frage nicht so leicht auf?",
+     "niveau": 3,
+     "z": 3,
+     "loesung": "Zum Beispiel: Wer hat den Zettel geschrieben? Der Text nennt keinen Namen, deshalb können mehrere Antworten passen."
+    },
+    {
+     "typ": "selbst",
+     "text": "So gut habe ich an andere angeknüpft:",
+     "art": "smileys"
+    }
+   ]
+  }
+ ]
+}

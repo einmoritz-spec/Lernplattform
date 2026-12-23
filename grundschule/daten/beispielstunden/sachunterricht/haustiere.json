@@ -1,0 +1,463 @@
+{
+ "thema": "sachunterricht/haustiere",
+ "titel": "Welches Tier passt zu uns? Familien suchen ein Haustier",
+ "kurz": "Die Kinder wägen für drei Familien Zeit, Geld und Wünsche ab und begründen, welches Haustier passt.",
+ "klasse": "4",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Maßnahmen zur artgerechten Haltung und zum verantwortungsvollen Umgang ableiten",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "selbst"
+   ],
+   "quelle": {
+    "id": "th26-s-2",
+    "t": "Maßnahmen zur artgerechten Haltung und zum verantwortungsvollen Umgang ableiten"
+   }
+  },
+  "kinderziel": "Heute finden wir heraus, welches Tier zu welcher Familie passt und was man vorher klären muss.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "aus der Vergleichstabelle",
+     "mass": "richtig",
+     "inhalt": "die Bewertungen von Tieren zu Zeit, Geld und Wünschen",
+     "op": "ablesen"
+    },
+    "th": [
+     "methode",
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit farbig markierten Zeilen und nur den drei wichtigen Angaben der Familie",
+     "erw": "mit allen Angaben der Familie und einer weiteren Zeile nach eigener Wahl"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "für eine Beispielfamilie",
+     "mass": "mit Hilfe der Tabelle",
+     "inhalt": "ein passendes Haustier",
+     "op": "auswählen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "für die Familie mit einem Stern, bei der ein Tier in allen Zeilen „gut“ hat",
+     "erw": "für die Familie mit drei Sternen, bei der kein Tier in allen Zeilen „gut“ hat"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "vor der Klasse",
+     "mass": "mit mindestens zwei Angaben aus der Tabelle",
+     "inhalt": "die Empfehlung der Gruppe",
+     "op": "begründen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Wir empfehlen …, weil …“",
+     "erw": "mit einem Grund, warum ein anderes Tier nicht passt"
+    },
+    "quelle": {
+     "id": "th26-s-2",
+     "t": "Maßnahmen zur artgerechten Haltung und zum verantwortungsvollen Umgang ableiten"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Beispiel der Familienkarten",
+     "mass": "verantwortungsbewusst",
+     "inhalt": "zwei Fragen für die Zeit vor der Anschaffung eines Tieres",
+     "op": "nennen"
+    },
+    "th": [
+     "selbst",
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den Bildfragen Zeit und Geld",
+     "erw": "mit Fragen zu Urlaub und Tierarzt"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Zeigt eine selbst geschriebene Anzeige: „Süße Welpen, günstig und sofort!“\nFragt: „Würdet ihr hier zugreifen? Was würdet ihr vorher wissen wollen?“\nSammelt die Fragen an der Tafel und stellt die Leitfrage: Welches Tier passt zu welcher Familie?",
+    "kinder": "Äußern sich zur Anzeige und nennen Fragen, zum Beispiel „Wer geht mit dem Hund raus?“\nHören, dass nicht alle zu Hause ein Tier haben müssen, um mitzureden.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Anzeige „Süße Welpen, günstig und sofort“"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel mit der Leitfrage"
+     }
+    ],
+    "kommentar": "Die Anzeige weckt Lust und Zweifel zugleich. Die Kinder erzeugen die Kriterien selbst, bevor die Tabelle sie ordnet."
+   },
+   {
+    "phase": "Erarbeitung",
+    "min": 18,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Textarbeit",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1,
+     2,
+     4
+    ],
+    "lehrer": "Erklärt die Tabelle an einer Zeile: „Lest bei eurer Familie nur die Zeilen, die zu ihr passen.“\nVerteilt die Familienkarten A, B und C und berät die Gruppen.\nFragt bei C: „Was ist euch für diese Familie am wichtigsten und warum?“",
+    "kinder": "Markieren in der Tabelle die passenden Zeilen, streichen ungeeignete Tiere und wählen aus.\nSchreiben die Empfehlung mit Gründen auf das zweite Blatt.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die Tabelle entlastet das Lesen und zwingt zum Abwägen. Familie C hat keine perfekte Lösung, das ist gewollt und zeigt, dass Verantwortung auch Verzicht heißen kann.",
+    "auftrag": [
+     "18 Minuten",
+     "Lest die Familienkarte, streicht in der Tabelle, was nicht passt, und schreibt eure Empfehlung.",
+     "In der Gruppe zu viert",
+     "Familienkarten, Tabelle, Satzanfänge auf dem Blatt",
+     "Fertig, wenn ein Tier und zwei Gründe auf dem Blatt stehen.",
+     "Prüft jede Zeile der Tabelle noch einmal.",
+     "Blätter „Welches Tier passt?“ und „Unsere Empfehlung“"
+    ]
+   },
+   {
+    "phase": "Sicherung",
+    "min": 11,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Bittet je eine Gruppe zu Familie A, B und C um ihre Empfehlung.\nFragt die anderen: „Überzeugt euch das? Was habt ihr anders entschieden?“\nErgänzt zu C: Eine Katze braucht in der Wohnung mindestens sechs Stunden am Tag jemanden, Meerschweinchen leben zu zweit oder in Gruppen.\nHält fest: Erst die Familie, dann das Tier.",
+    "kinder": "Stellen die Empfehlung mit zwei Gründen vor.\nStellen Rückfragen und vergleichen die Lösungen zu Familie C.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel mit den drei Familienkarten"
+     }
+    ],
+    "kommentar": "Die Gegenfragen zwingen zum Begründen statt zum Wünschen. Die Zusatzinformation zur Katze zeigt, dass eine Tabelle nicht alles enthält."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Zeigt wieder die Anzeige: „Was rätst du nun?“\nFragt: „Warum ist ein Tier kein Überraschungsgeschenk?“\nLässt mit dem Daumen einschätzen: „Ich kann sagen, was eine Familie vor dem Tier klären muss.“",
+    "kinder": "Beantworten die Fragen, zum Beispiel „Erst klären, wer Zeit hat“, und schätzen sich ein.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Anzeige aus dem Einstieg"
+     }
+    ],
+    "kommentar": "Die Anzeige wird neu bewertet und macht den Lernzuwachs hörbar. Der Geschenkgedanke ist in der Weihnachts- und Osterzeit besonders wichtig."
+   }
+  ],
+  "material": "Für jede Gruppe: Blatt „Welches Tier passt?“, Blatt „Unsere Empfehlung“, zwei Buntstifte\nFür die Lehrkraft: Anzeige „Süße Welpen, günstig und sofort“, die drei Familienkarten groß an der Tafel",
+  "notizen": "Didaktischer Schwerpunkt\n– Die Kinder entscheiden nach Bedürfnissen und Möglichkeiten statt nach Vorliebe. Körpersprache von Hund und Katze gehört in eine eigene Stunde.\n– Die Tabelle stammt aus der Haustierfibel und ist eine Orientierung, keine Regel für jedes Tier.\n– Nicht alle Kinder haben oder dürfen ein Haustier, manche haben Angst oder Allergien. Niemand muss vom eigenen Zuhause erzählen.\n\nDifferenzierung\n– Basis: Familie A, markierte Zeilen, Satzanfang.\n– Erweitert: Familie C ohne perfekte Lösung, Gegenargumente, weitere Fragen vor der Anschaffung.\n– Sprache: Die Wörter gut, mittel und nein werden vorab an einer Zeile erklärt.\n\nWenn die Zeit knapp wird\n– Nur Familie A und C vorstellen.",
+  "sachanalyse": "Entscheidung für ein Haustier\n– Ein Haustier tut gut, bedeutet aber immer Verantwortung, darum klärt die Familie vorher Alltag, Zuständigkeit und Pflege [[htf 3]]\n– Drei Fragen helfen bei der Wahl: Was will ich mit dem Tier tun, wie viel Zeit und wie viel Geld haben wir [[htf 10–11]]\n– Zum Toben eignet sich laut Fibel nur der Hund, für eine halbe Stunde am Tag nur der Fisch [[htf 10–11]]\n– Je nach Alter, Rasse und Charakter kann ein Tier mehr Zeit und Geld brauchen [[htf 10–11]]\n\nBedürfnisse der Tiere\n– Kaninchen, Meerschweinchen, Ratten, Degus und Farbmäuse sind gesellig und leben zu zweit oder in Gruppen [[htf 7]] [[htf 13]] [[htf 17]]\n– Ein Hund braucht täglich Spaziergänge und lebt 12 bis 16 Jahre [[htp 1]]\n– Bei Wohnungskatzen sollte mindestens sechs Stunden am Tag ein Mensch da sein, am besten leben sie zu zweit [[htf 45]] [[htp 2]]\n– Nachtaktive Tiere wie Hamster schlafen, wenn Kinder wach sind, und passen eher zu Erwachsenen [[htf 15]] [[htf 17]]\n– Fische dürfen nur so viel bekommen, wie sie in zwei bis drei Minuten fressen [[htf 33]] [[htf 35]] [[htf 37]] [[htf 39]]\n\nVor der Anschaffung\n– Hinter Angeboten wie „süße Welpen, günstig und sofort“ stecken manchmal Kriminelle, man besucht den Anbieter zuerst [[htf 23]] [[htf 31]]\n– Kleintiere und Katzen können im Urlaub Nachbarn versorgen, Hunde kommen oft mit [[htf 7]]",
+  "lernvoraussetzungen": "Die Kinder haben eigene Erfahrungen mit Tieren oder kennen Tiere aus ihrem Umfeld und Medien. Sie können eine einfache Tabelle lesen. Das Abwägen mehrerer Kriterien gleichzeitig ist für viele neu und wird an den Familienkarten angeleitet.",
+  "lv": {
+   "vw": [
+    {
+     "t": "eine Tabelle mit Zeilen und Spalten lesen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "eine Meinung mit „weil“ begründen",
+     "kb": "sach",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "in der Gruppe Rollen verteilen und abwägen",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "Bedürfnisse wie Futter, Platz und Gesellschaft benennen",
+     "kb": "sach",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Wer ein Tier gern hat, kann es auch halten."
+    },
+    {
+     "t": "Kleine Tiere machen wenig Arbeit und können allein leben."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Drei Familienkarten mit steigender Schwierigkeit",
+     "art": "diff"
+    },
+    {
+     "t": "Satzanfänge für die Empfehlung und das Gegenargument",
+     "art": "diff"
+    },
+    {
+     "t": "Zeichen für gut, mittel und nein an einer Zeile erklären",
+     "art": "sprache"
+    },
+    {
+     "t": "Familienkarten als große Bilder vorbereiten",
+     "art": "material"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann aus der Vergleichstabelle richtig die Bewertungen von Tieren zu Zeit, Geld und Wünschen ablesen.",
+   "Der Schüler kann für eine Beispielfamilie mit Hilfe der Tabelle ein passendes Haustier auswählen.",
+   "Der Schüler kann vor der Klasse mit mindestens zwei Angaben aus der Tabelle die Empfehlung der Gruppe begründen.",
+   "Der Schüler kann am Beispiel der Familienkarten verantwortungsbewusst zwei Fragen für die Zeit vor der Anschaffung eines Tieres nennen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Welches Tier passt?",
+   "s": {
+    "titel": "Welches Tier passt?",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "typ": "kasten",
+     "titel": "Familie A ★",
+     "text": "Wir haben 1 Stunde am Tag. Tagsüber ist oft keiner da. Wir haben 50 Euro im Monat. Wir wollen das Tier beobachten.",
+     "stil": "rahmen"
+    },
+    {
+     "typ": "kasten",
+     "titel": "Familie B ★★",
+     "text": "Wir haben 2 Stunden und mehr. Wir haben 100 Euro im Monat. Wir wollen mit dem Tier toben.",
+     "stil": "rahmen"
+    },
+    {
+     "typ": "kasten",
+     "titel": "Familie C ★★★",
+     "text": "Wir haben 1 Stunde am Tag. Tagsüber ist oft keiner da. Wir haben 50 Euro im Monat. Wir wollen das Tier streicheln.",
+     "stil": "rahmen"
+    },
+    {
+     "typ": "text",
+     "text": "Lest nur die Zeilen, die zu eurer Familie passen. Streicht die Tiere, bei denen dort „nein“ steht."
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Das zählt",
+       "Hund",
+       "Katze",
+       "Meerschw. / Kaninchen",
+       "Maus",
+       "Fisch"
+      ],
+      [
+       "Beobachten",
+       "gut",
+       "gut",
+       "gut",
+       "gut",
+       "gut"
+      ],
+      [
+       "Streicheln",
+       "gut",
+       "gut",
+       "mittel",
+       "nein",
+       "nein"
+      ],
+      [
+       "Toben",
+       "gut",
+       "nein",
+       "nein",
+       "nein",
+       "nein"
+      ],
+      [
+       "1 Stunde am Tag",
+       "nein",
+       "mittel",
+       "gut",
+       "gut",
+       "gut"
+      ],
+      [
+       "2 Stunden und mehr",
+       "gut",
+       "gut",
+       "gut",
+       "gut",
+       "gut"
+      ],
+      [
+       "Tagsüber oft keiner da",
+       "nein",
+       "mittel",
+       "gut",
+       "gut",
+       "gut"
+      ],
+      [
+       "50 Euro im Monat",
+       "nein",
+       "mittel",
+       "mittel",
+       "gut",
+       "gut"
+      ],
+      [
+       "100 Euro im Monat",
+       "gut",
+       "gut",
+       "gut",
+       "gut",
+       "gut"
+      ]
+     ],
+     "zl": 9,
+     "sp": 6,
+     "kopf": true,
+     "kopfSp": true,
+     "breiten": "inhalt",
+     "align": "mitte",
+     "zh": 8
+    },
+    {
+     "typ": "text",
+     "text": "Die Bewertung stammt aus der Haustierfibel. Je nach Tier kann mehr Zeit und Geld nötig sein."
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Unsere Empfehlung",
+   "s": {
+    "titel": "Unsere Empfehlung",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "typ": "aufgabe",
+     "anw": "Unsere Familie: A, B oder C? Welche Zeilen der Tabelle passen zu ihr?",
+     "z": 2,
+     "loesung": "Zum Beispiel Familie A: 1 Stunde am Tag, tagsüber oft keiner da, 50 Euro, Beobachten."
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Wir empfehlen dieses Tier, weil … Schreibt zwei Gründe auf.",
+     "z": 4,
+     "loesung": "A: Maus oder Fisch, denn sie haben in allen passenden Zeilen „gut“. B: Hund, denn nur er passt zum Toben. C: Meerschweinchen oder Katze. Beide haben aber Zeilen mit „mittel“."
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Welches Tier passt nicht? Nennt den Grund.",
+     "niveau": 2,
+     "z": 2,
+     "loesung": "Zum Beispiel: Der Hund passt nicht, weil tagsüber oft keiner da ist."
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Was muss die Familie vor dem Kauf noch klären? Schreibt zwei Fragen.",
+     "niveau": 3,
+     "z": 3,
+     "loesung": "Zum Beispiel: Wer versorgt das Tier im Urlaub? Wer bringt es zum Tierarzt?"
+    },
+    {
+     "typ": "selbst",
+     "text": "So gut konnten wir abwägen:",
+     "art": "ampel"
+    }
+   ]
+  }
+ ]
+}

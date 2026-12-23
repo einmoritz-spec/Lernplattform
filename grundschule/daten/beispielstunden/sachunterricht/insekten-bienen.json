@@ -1,0 +1,480 @@
+{
+ "thema": "sachunterricht/insekten-bienen",
+ "titel": "Die Biene will nur Nektar: Wie wandert der Pollen?",
+ "kurz": "Als Bienen holen die Kinder Nektar aus Papierblüten und entdecken, dass dabei nebenbei Pollen mitwandert und die nächste Blüte bestäubt.",
+ "klasse": "3",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Die Bedeutung von Nutztieren für den Menschen erfassen (BNE)",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-2",
+    "t": "die Bedeutung von Nutztieren für den Menschen erfassen (BNE)"
+   }
+  },
+  "kinderziel": "Heute spielen wir Biene und finden heraus, wie der Pollen von Blüte zu Blüte kommt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Pfeifenputzer-Biene und Papierblüten",
+     "mass": "genau nach Auftrag",
+     "inhalt": "den Blütenbesuch einer Biene im Modellversuch",
+     "op": "durchführen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit Bildkarten zu den drei Schritten und fester Rolle im Team",
+     "erw": "mit einer dritten Blüte in einer weiteren Farbe und einer eigenen Vermutung dazu"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "anhand der beiden Kreidefarben",
+     "mass": "genau",
+     "inhalt": "die Veränderung in den Blüten und an der Biene",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Ankreuzen und Ausmalen der Farben in der Tabelle",
+     "erw": "mit ganzen Sätzen und der Reihenfolge der Besuche"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Hilfe des Versuchsergebnisses",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "wie der Pollen nebenbei von einer Blüte zur nächsten gelangt"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Lückentext und dem Wortkasten",
+     "erw": "frei in eigenen Sätzen mit den Wörtern Nektar, Pollen und bestäuben"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Hilfe der Zuordnung Versuch und Wiese",
+     "mass": "sachlich richtig",
+     "inhalt": "das Modell mit der Wirklichkeit",
+     "op": "vergleichen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit den vier vorgegebenen Paaren",
+     "erw": "mit einer Grenze des Modells, zum Beispiel dass die echte Biene den Nektar mit dem Rüssel saugt"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Stellt zwei Papierblüten mit gelbem und blauem Staub weit auseinander in die Kreismitte und legt einen Apfel dazu.\nSagt: „Damit es Früchte gibt, muss Pollen von einer Blüte auf die Narbe einer anderen kommen. Blumen können nicht laufen.“\nFragt: „Wie kommt der Pollen dorthin?“\nHält die Vermutungen der Kinder mit Namenszeichen an der Tafel fest, auch „Die Biene bringt ihn hin“.",
+    "kinder": "Vermuten, zum Beispiel „Der Wind“, „Die Bienen tragen ihn rüber“ oder „Die wollen das für die Blume machen“.\nBeziehen sich aufeinander: „Ich glaube wie … / anders, weil …“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "zwei Papierblüten in Bechern mit gelbem und blauem Kreidestaub"
+     },
+     {
+      "typ": "frei",
+      "name": "Apfel"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel"
+     }
+    ],
+    "kommentar": "Die Frage holt die verbreitete Vorstellung hervor, Bienen bestäubten mit Absicht. So denken noch Kinder in Klasse 5 [[kater20 80]]. Sie bleibt stehen, bis der Versuch sie prüft."
+   },
+   {
+    "phase": "Erarbeitung im Modellversuch",
+    "min": 15,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch",
+     "Beobachten"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Verteilt Auftragskarten: „Du bist eine Biene. Du willst nur Nektar. Hole den Glasstein aus der gelben Blüte, dann aus der blauen.“ Vom Staub sagt die Lehrkraft nichts.\nBeobachtet, erinnert: „Erst in die Tabelle schauen und ankreuzen, dann der nächste Besuch.“\nFragt leise nach: „Was siehst du jetzt in der blauen Blüte?“",
+    "kinder": "Schreiben eine Vermutung auf.\nFühren nacheinander mit der Pfeifenputzer-Biene den Besuch in der gelben und dann in der blauen Blüte durch.\nSchauen mit der Lupe in Blüte und Biene und tragen die Farben in die Tabelle ein.\nWechseln die Rollen Biene, Beobachter, Schreiber und wiederholen den Flug.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe: 2 Becher mit Papierblüte, gelber und blauer Kreidestaub, 2 Glassteine, Pfeifenputzer-Biene, Lupe, Tablett"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die Kinder bekommen nur den Auftrag, Nektar zu holen. Dass der Staub trotzdem mitwandert, erleben sie als Nebenwirkung. Das ist die Einsicht, die ein Erklären allein nicht liefert [[bfp 19]].",
+    "auftrag": [
+     "12 Minuten",
+     "Vermutet, spielt die Biene und tragt nach jedem Besuch ein, was ihr seht.",
+     "Zu dritt: Biene, Beobachterin oder Beobachter, Schreiber",
+     "Auftragskarte, Farbkästchen in der Tabelle",
+     "Fertig, wenn alle drei Zeilen der Tabelle ausgefüllt sind.",
+     "Vergleicht eure Tabelle mit einer anderen Gruppe.",
+     "Forscherbogen „Die Biene im Versuch“"
+    ]
+   },
+   {
+    "phase": "Sicherung",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Tafelbild entwickeln",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2,
+     3,
+     4
+    ],
+    "lehrer": "Zeigt eine benutzte blaue Blüte: „Was liegt hier?“ Fragt: „Wollte deine Biene den gelben Staub zur blauen Blüte tragen?“\nErgänzt: „Die echte Biene sammelt Nektar und Pollen zum Fressen. Dabei bleibt Pollen an ihr hängen.“\nZeichnet mit den Kindern die Reihenfolge an: Blüte 1, Pollen an der Biene, Blüte 2.\nFragt: „Was ist im Versuch anders als bei der echten Biene?“",
+    "kinder": "Stellen fest: „Die gelbe Farbe ist in der blauen Blüte.“ und „Ich wollte nur den Stein.“\nNehmen die Vermutung vom Anfang zurück oder verändern sie.\nNennen Unterschiede: Die echte Biene saugt Nektar mit dem Rüssel und ist viel kleiner.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "benutzte Blüten"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafelbild „Blüte, Biene, nächste Blüte“"
+     }
+    ],
+    "kommentar": "Die Frage nach der Absicht trennt das Ziel der Biene vom Ergebnis für die Pflanze. Die Grenzen des Modells werden ausdrücklich besprochen, damit niemand Kreide mit Pollen gleichsetzt."
+   },
+   {
+    "phase": "Übung",
+    "min": 7,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Stellt das Blatt „So wandert der Pollen“ vor. Wer den Lückentext fertig hat, wählt eine Sternaufgabe.\nBietet Kindern mit Unterstützungsbedarf die Tafelzeichnung zum Mitschauen an.",
+    "kinder": "Verbinden auf dem Forscherbogen Versuch und Wiese und ergänzen den Lückentext.\nWählen eine Sternaufgabe und vergleichen mit dem Partner.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     }
+    ],
+    "kommentar": "Der Lückentext sichert die Fachwörter, die Sternaufgabe verlangt eine Übertragung auf eine Wiese ohne Bienen.",
+    "auftrag": [
+     "6 Minuten",
+     "Verbinde auf dem Forscherbogen, ergänze den Text und löse dann eine Sternaufgabe.",
+     "Allein, dann Partnervergleich",
+     "Wortkasten und Tafelzeichnung",
+     "Fertig, wenn alle Paare verbunden sind, der Text voll ist und eine Sternaufgabe gelöst ist.",
+     "Lest euch die Sätze gegenseitig vor und prüft die Reihenfolge.",
+     "Blatt „So wandert der Pollen“"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Zeigt wieder die Vermutungen vom Anfang: „Welche stimmt jetzt, welche würdest du ändern?“\nLässt mit dem Daumen einschätzen: „Ich kann erklären, wie Pollen ohne Absicht wandert.“\nFragt zum Schluss: „Was wäre auf unserer Wiese, wenn keine Insekten mehr kämen?“",
+    "kinder": "Ändern zum Beispiel „Die Biene will helfen“ in „Die Biene will Nahrung, der Pollen bleibt nebenbei hängen“.\nSchätzen sich ein und überlegen, was fehlen könnte.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel mit den Vermutungen"
+     }
+    ],
+    "kommentar": "Der Rückblick macht den Lernweg sichtbar. Die letzte Frage führt behutsam zum Insektenschutz, ohne Vorhersagen zu versprechen."
+   }
+  ],
+  "material": "Für jede Dreiergruppe: Tablett, 2 Becher mit Papierblüte, gelber und blauer Kreidestaub, 2 Glassteine (Nektar), Pfeifenputzer-Biene, Lupe, Auftragskarte, Bildkarten zu den drei Schritten, Forscherbogen „Die Biene im Versuch“\nFür jedes Kind: Blatt „So wandert der Pollen“\nFür die Lehrkraft: Apfel, zwei Vorführblüten, Tafel, Wortkarten Blüte, Pollen, Nektar, Narbe, bestäuben mit Bild\nVorher ausprobieren: Der Kreidestaub muss am Pfeifenputzer haften. Alternative mit echter Blüte: Pollen mit dem Wattestäbchen übertragen.",
+  "notizen": "Didaktischer Schwerpunkt\n– Kern ist eine einzige Einsicht: Die Biene sucht Nahrung. Die Bestäubung geschieht dabei nebenbei.\n– Körperbau und Bienenvolk gehören in andere Stunden. Die Honigbiene steht hier für viele Bestäuber.\n– Angst vor Insekten kann bei harmlosen Tieren vorkommen [[schrenk18 93]]. Deshalb wird zuerst mit dem Modell gearbeitet.\n\nDifferenzierung\n– Basis: Bildkarten zu den Schritten, Farbkästchen statt Sätze, Wortkasten, feste Rolle.\n– Erweitert: dritte Blüte, Grenzen des Modells nennen, Sternaufgaben zur Wiese ohne Bienen.\n– Sprache: Die Wörter Blüte, Pollen, Nektar, Narbe und bestäuben hängen mit Bild an der Tafel.\n\nSicherheit\n– Kreidestaub nicht pusten und danach Hände waschen. Bei einem Unterrichtsgang zu echten Bienen Allergien gegen Bienen- und Wespengift vorher klären und Notfallmedikamente mitnehmen.\n\nWenn die Zeit knapp wird\n– Nur ein Flug je Gruppe, die Sternaufgabe wird Hausaufgabe.",
+  "sachanalyse": "Bestäubung\n– Bestäubung heißt: Pollen gelangt auf die Narbe einer Blüte derselben Pflanzenart, durch Wind oder durch Tiere [[dibbe]]\n– Beim Blütenbesuch bleibt Pollen am Körper hängen, Reste davon bestäuben die nächste Blüte [[bfp 19]]\n– Bienen sammeln Nektar und Pollen, um sich und ihren Nachwuchs zu ernähren [[bfp 18]]\n– Den Nektar saugen Bestäuber mit dem Rüssel vom Blütenboden auf, bei Honigbienen gelangt er in den Honigmagen [[bfp 18]]\n– Aus dem Nektar machen Honigbienen Honig als Vorrat für den Winter [[bfp 19]]\nWer bestäubt und warum das zählt\n– Neben Honigbienen gibt es in Deutschland fast 600 Wildbienenarten, die meisten leben allein [[bfp 4]]\n– Auch Hummeln, Schwebfliegen, Schmetterlinge und manche Käfer bestäuben [[bfp 4]]\n– Rund 80 Prozent der Pflanzenarten, die uns Nahrung liefern, sind auf Bestäubung durch Insekten angewiesen [[bfp 10]]\n– Ohne Bestäuber gäbe es viel weniger Obst, Gemüse und Raps [[bfp 3]]\n– Etwa die Hälfte der heimischen Wildbienenarten ist bedroht, es fehlen Blühflächen und Pflanzenschutzmittel setzen ihnen zu [[bfp 10]]\nTier und Vorstellungen\n– Insekten haben sechs Beine, drei Körperabschnitte, Fühler und meist zwei bis vier Flügel [[lhins]]\n– Noch Kinder in Klasse 5 meinen, Bienen bestäubten Blüten mit Absicht [[kater20 80]]\n– Drittklässlerinnen und Drittklässler halten harmlose Tiere wie Schwebfliegen nicht selten für sehr gefährlich [[schrenk18 93]]",
+  "lernvoraussetzungen": "Die Kinder haben Bienen und Blüten schon beobachtet und wissen, dass Honig von Bienen kommt. Den Zusammenhang zwischen Blütenbesuch und Früchten kennen die meisten noch nicht sicher. Das Arbeiten mit Rollen in kleinen Gruppen und das Ankreuzen in Tabellen sind geübt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "die Wörter Blüte, Biene und Honig sicher verwenden",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "einen Auftrag genau befolgen und beobachten",
+     "tz": [
+      1,
+      2
+     ],
+     "kb": "methode"
+    },
+    {
+     "t": "eine Tabelle ausfüllen",
+     "tz": [
+      2
+     ],
+     "kb": "methode"
+    },
+    {
+     "t": "in der Gruppe die Rollen tauschen",
+     "tz": [
+      1
+     ],
+     "kb": "selbst"
+    }
+   ],
+   "vst": [
+    {
+     "t": "Die Biene bestäubt die Blüte mit Absicht, um ihr zu helfen.",
+     "b": [
+      "kater20",
+      "80"
+     ]
+    },
+    {
+     "t": "Jede Biene macht Honig."
+    },
+    {
+     "t": "Alle gestreiften Insekten stechen und sind gefährlich."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Bildkarten zu den Versuchsschritten und Farbkästchen zum Ankreuzen",
+     "art": "diff"
+    },
+    {
+     "t": "Sternaufgaben mit dritter Blüte und Modellgrenze für schnelle Gruppen",
+     "art": "diff"
+    },
+    {
+     "t": "Fachwörter Pollen, Nektar und Narbe mit Bild an die Tafel hängen",
+     "art": "sprache"
+    },
+    {
+     "t": "Tabletts je Gruppe mit Blüten und Kreide vorbereiten",
+     "art": "material"
+    },
+    {
+     "t": "Kinder mit Insektengiftallergie vorab erfragen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann mit Pfeifenputzer-Biene und Papierblüten genau nach Auftrag den Blütenbesuch einer Biene im Modellversuch durchführen.",
+   "Der Schüler kann anhand der beiden Kreidefarben genau die Veränderung in den Blüten und an der Biene beschreiben.",
+   "Der Schüler kann mit Hilfe des Versuchsergebnisses mit eigenen Worten erklären, wie der Pollen nebenbei von einer Blüte zur nächsten gelangt.",
+   "Der Schüler kann mit Hilfe der Zuordnung Versuch und Wiese sachlich richtig das Modell mit der Wirklichkeit vergleichen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Forscherbogen: Die Biene im Versuch",
+   "s": {
+    "titel": "Die Biene im Versuch",
+    "groesse": 14,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "anw": "Vermute: Was ist nach dem Besuch in der blauen Blüte?",
+     "loesung": "In der blauen Blüte liegt auch gelber Staub.",
+     "niveau": 0,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Schau genau nach",
+       "vorher",
+       "nachher (welche Farbe?)"
+      ],
+      [
+       "Blüte 1 (gelb)",
+       "gelb",
+       ""
+      ],
+      [
+       "Blüte 2 (blau)",
+       "blau",
+       ""
+      ],
+      [
+       "Pfeifenputzer-Biene",
+       "keine",
+       ""
+      ]
+     ],
+     "zl": 4,
+     "sp": 3,
+     "kopf": true,
+     "zh": 16,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "anw": "Was wolltest du als Biene holen? Was hast du nebenbei mitgenommen?",
+     "loesung": "Ich wollte Nektar holen. Nebenbei habe ich Pollen mitgenommen.",
+     "niveau": 1,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Verbinde: Was im Versuch steht für was auf der Wiese?",
+     "text": "Pfeifenputzer = Biene mit Haaren\nKreidestaub = Pollen\nGlasstein = Nektar\nPapierblüte = Blüte",
+     "reihe": [
+      2,
+      0,
+      3,
+      1
+     ],
+     "typ": "zuordnen"
+    },
+    {
+     "anw": "Was ist bei der echten Biene anders als im Versuch?",
+     "loesung": "Die echte Biene saugt den Nektar mit dem Rüssel. Pollen sammelt sie auch als Nahrung.",
+     "niveau": 2,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "So wandert der Pollen",
+   "s": {
+    "titel": "So wandert der Pollen",
+    "groesse": 14,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "anw": "Setze die Wörter ein.",
+     "text": "Die Biene sucht in der Blüte [Nektar] und Pollen als Nahrung. Dabei bleibt [Pollen] an ihrem Körper hängen. Sie fliegt zur nächsten [Blüte]. Etwas Pollen kommt auf die [Narbe]. Das heißt [Bestäubung]. Die Biene macht das nicht mit Absicht.",
+     "speicher": true,
+     "laenge": "gleich",
+     "reihe": [
+      2,
+      3,
+      4,
+      0,
+      1
+     ],
+     "extra": false,
+     "extraAnz": 3,
+     "extraText": "",
+     "gsgl": "",
+     "lzahl": 4,
+     "typ": "lueckentext"
+    },
+    {
+     "anw": "Erkläre einem jüngeren Kind: Wie hilft die Biene der Blume, ohne es zu wollen?",
+     "loesung": "Die Biene sucht Futter. Pollen bleibt an ihr hängen und kommt in die nächste Blüte. So wird die Blume bestäubt.",
+     "niveau": 2,
+     "z": 4,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Stell dir eine Wiese ohne Insekten vor. Was könnte fehlen? Begründe.",
+     "loesung": "Viele Früchte und Samen würden fehlen, weil weniger Pollen von Blüte zu Blüte kommt. Niemand weiß genau, was passiert.",
+     "niveau": 3,
+     "z": 4,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

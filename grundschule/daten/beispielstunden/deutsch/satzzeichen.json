@@ -1,0 +1,565 @@
+{
+ "thema": "deutsch/satzzeichen",
+ "titel": "Wer spricht was? Die Redezeichen machen Gespräche lesbar",
+ "kurz": "Die Kinder lesen mit verteilten Rollen, setzen die Zeichen der wörtlichen Rede und schreiben ein eigenes Gespräch.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Zeichen der wörtlichen Rede in eigenen Texten richtig verwenden",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Schreiben",
+   "quelle": {
+    "id": "th10-d-8",
+    "t": "Zeichen der wörtlichen Rede richtig verwenden"
+   }
+  },
+  "grobziel2": "Die Wirkung von Satzzeichen beim Vorlesen untersuchen",
+  "grobMeta2": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Sprache und Sprachgebrauch untersuchen",
+   "quelle": {
+    "id": "th26-d-experimentieren",
+    "t": "die Wirkung von Satzzeichen auf Bedeutung und Betonung erfassen (Prosodie)"
+   }
+  },
+  "kinderziel": "Heute sorgen wir dafür, dass jeder Leser sofort weiß, wer gerade spricht.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Lesen mit verteilten Rollen",
+     "mass": "sicher",
+     "inhalt": "das Gesprochene und den Begleitsatz",
+     "op": "unterscheiden"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "mit zwei Farben und einem Partnerkind als zweite Stimme",
+     "erw": "an einem Text mit Begleitsatz in der Mitte"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "bei vorangestelltem und nachgestelltem Begleitsatz",
+     "mass": "richtig",
+     "inhalt": "die Zeichen der wörtlichen Rede",
+     "op": "setzen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "kb": "Schreiben",
+    "diff": {
+     "an": true,
+     "basis": "mit der Zeichenkarte und nur vorangestelltem Begleitsatz",
+     "erw": "mit nachgestelltem Begleitsatz und Frage- oder Ausrufezeichen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in einem eigenen kurzen Gespräch",
+     "mass": "verständlich",
+     "inhalt": "wörtliche Rede mit Begleitsätzen",
+     "op": "verwenden"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "kb": "Schreiben",
+    "diff": {
+     "an": true,
+     "basis": "mit drei Sätzen und Satzbausteinen aus dem Wortkasten",
+     "erw": "mit fünf Sätzen und Begleitsätzen an verschiedenen Stellen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Schreibkonferenz",
+     "mass": "freundlich",
+     "inhalt": "einem Partnerkind eine Rückmeldung zu den Zeichen",
+     "op": "geben"
+    },
+    "th": [
+     "sozial",
+     "methode"
+    ],
+    "ab": "II",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "mit der Prüffrage „Wo beginnt und endet das Gesprochene?“",
+     "erw": "mit einem Verbesserungsvorschlag für den Begleitsatz"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Ein Text ohne Zeichen",
+    "min": 10,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Schreibt ohne Zeichen an die Tafel: „Lea fragt kommst du mit Tim ruft nein ich habe keine Lust“\nBittet zwei Kinder, das Gespräch mit verteilten Rollen zu lesen.\nFragt: „Wo wart ihr unsicher? Was fehlt den Lesenden?“",
+    "kinder": "Versuchen zu lesen und geraten ins Stocken: „Wer sagt ich habe keine Lust?“\nVermuten: „Da fehlen Zeichen.“\nNennen, was sie über Redezeichen schon wissen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel mit dem Text ohne Zeichen"
+     }
+    ],
+    "kommentar": "Satzzeichen helfen Lesenden, den Bau eines Satzes schnell zu erfassen [[hgr 10]]. Am Text ohne Zeichen erleben die Kinder selbst, was diese Hilfe leistet.",
+    "kommentarAp": "Die Leserollen machen den Einstieg spielerisch und geben ängstlichen Kindern eine klare Aufgabe."
+   },
+   {
+    "phase": "Erarbeitung: Zeichen erforschen",
+    "min": 20,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Textarbeit",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Teilt Blatt 1 aus: „Unterstreicht, was gesprochen wird, blau und den Begleitsatz grün.“\nFragt: „Was steht vor und nach dem blauen Teil? Wo steht der Doppelpunkt, wo das Komma?“\nEntwickelt mit den Kindern zwei Muster an der Tafel: „Lea fragt: „…?““ und „„…?“, fragt Lea.“",
+    "kinder": "Lesen zu zweit, markieren mit zwei Farben.\nEntdecken: Die Redezeichen beginnen unten und enden oben, der Doppelpunkt steht nach dem Begleitsatz vorne.\nErklären: „Steht der Begleitsatz hinten, kommt ein Komma nach dem Redezeichen.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel mit den zwei Mustern"
+     }
+    ],
+    "kommentar": "Die Kinder erforschen Zeichen an geschriebenen Texten, bevor sie eine Regel anwenden [[hgr 11]]. Zwei Farben trennen Gesprochenes und Begleitsatz sichtbar.",
+    "kommentarAp": "In der Tischgruppe darf jedes Kind eine Beobachtung beisteuern, erst dann wird sie gesammelt.",
+    "auftrag": [
+     "12 Minuten",
+     "Unterstreiche das Gesprochene blau und den Begleitsatz grün.",
+     "Zu zweit, dann in der Tischgruppe",
+     "Farbstifte und Fragen auf dem Blatt",
+     "Fertig, wenn alle Sätze markiert sind und die Fragen beantwortet sind.",
+     "Vergleicht in der Gruppe.",
+     "Blatt „Wer spricht was?“"
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Zeichen mit den Händen",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Liest Sätze vor. Die Kinder zeigen mit den Händen die Redezeichen: unten beim Start, oben am Ende.",
+    "kinder": "Stehen auf, formen die Zeichen mit den Fingern und sprechen das Gesprochene mit der passenden Stimme.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "zwei bis drei Sätze zum Vorlesen"
+     }
+    ],
+    "kommentar": "Die Bewegung verbindet Stimme und Zeichen und hält die Kinder wach.",
+    "kommentarAp": "Gemeinsames Mitsprechen macht Freude und gelingt jedem Kind."
+   },
+   {
+    "phase": "Übung: Zeichen einsetzen",
+    "min": 18,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Teilt Blatt 2 aus und erklärt die Kästchen: Jedes Kästchen ist eine Zeichengruppe.\nFragt bei Unsicherheit: „Wo beginnt das Gesprochene? Wo endet es?“\nLässt schnelle Kinder den Begleitsatz umstellen.",
+    "kinder": "Setzen die Zeichen in die Kästchen, zuerst allein.\nVergleichen mit dem Partnerkind und begründen die Zeichen.\nLesen die fertigen Sätze mit verteilter Stimme.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Zuerst kommen Sätze mit vorangestelltem, dann mit nachgestelltem Begleitsatz. Dort bleiben Frage- und Ausrufezeichen vor dem Redezeichen, nur der Punkt entfällt [[gramanf]]. Das Komma danach ist die erwartete Schwierigkeit.",
+    "kommentarAp": "Die Partnerkontrolle stärkt das Erklären und entlastet die Lehrkraft für Einzelhilfe.",
+    "auftrag": [
+     "15 Minuten",
+     "Setze die Zeichen der wörtlichen Rede in die Kästchen.",
+     "Zuerst allein, dann mit dem Nachbarkind",
+     "Tafelbild mit den zwei Mustern",
+     "Fertig, wenn jedes Kästchen ausgefüllt ist.",
+     "Sprecht jeden Satz mit verteilter Stimme und vergleicht.",
+     "Blatt „Zeichen einsetzen“"
+    ]
+   },
+   {
+    "phase": "Schreiben: Unser Gespräch",
+    "min": 22,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Zeigt die Bildfelder auf Blatt 3 und den Wortkasten: „Zwei Kinder finden eine Katze. Was sagen sie?“\nErinnert: erst Sprechblasen füllen, dann als Text mit Begleitsätzen abschreiben.\nUnterstützt mit dem Satzbaustein „… fragt: „…?““",
+    "kinder": "Zeichnen zwei Szenen und schreiben Sprechblasen.\nSchreiben das Gespräch als Text mit Redezeichen.\nLesen ihren Text leise und prüfen die Zeichen.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b3"
+     },
+     {
+      "typ": "frei",
+      "name": "Wortkasten mit Verben: fragt, ruft, sagt, antwortet, flüstert"
+     }
+    ],
+    "kommentar": "Die Kinder wechseln von der Sprechblase zur wörtlichen Rede und verwenden die Zeichen im eigenen Text.",
+    "kommentarAp": "Ein eigenes Gespräch ist persönlich und motiviert auch Kinder, die sonst wenig schreiben.",
+    "auftrag": [
+     "20 Minuten",
+     "Schreibe ein Gespräch mit wörtlicher Rede.",
+     "Allein, bei Fragen mit dem Nachbarkind",
+     "Wortkasten, Zeichenkarte, Tafelbild",
+     "Fertig, wenn dein Gespräch mindestens drei Sätze hat und die Zeichen stimmen.",
+     "Lies laut und hake jedes Zeichenpaar ab.",
+     "Blatt „Unser Gespräch“"
+    ]
+   },
+   {
+    "phase": "Sicherung: Schreibkonferenz",
+    "min": 7,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Gibt die Prüffragen vor: „Wo beginnt das Gesprochene, wo endet es? Weiß ich, wer spricht?“",
+    "kinder": "Tauschen die Texte, lesen mit verteilter Stimme und geben eine Rückmeldung.\nVerbessern eine Stelle mit Buntstift.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Prüffragen an der Tafel"
+     }
+    ],
+    "kommentar": "Beim Vorlesen wird hörbar, ob die Zeichen stimmen [[hgr 11]]. Überarbeiten gehört zum Schreiben.",
+    "kommentarAp": "Die Kinder geben eine freundliche Rückmeldung und erfahren, dass ihr Text gelesen wird."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Liest mit zwei Freiwilligen den Text vom Anfang mit Zeichen.\nFragt: „Was ist jetzt anders? Was hast du verbessert?“\nLässt mit dem Daumen einschätzen: „Ich kann die Zeichen der wörtlichen Rede setzen.“",
+    "kinder": "Vergleichen den Anfang mit dem Ende: „Jetzt weiß ich, wer spricht.“\nNennen eine Verbesserung und schätzen sich ein.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Text vom Anfang mit Zeichen"
+     }
+    ],
+    "kommentar": "Die Rückkehr zum ersten Text macht den Zuwachs sichtbar. Die Selbsteinschätzung zeigt, wer weitere Übung braucht.",
+    "kommentarAp": "Im Kreis würdigen die Kinder gegenseitig ihre Fortschritte."
+   }
+  ],
+  "material": "Tafelbild mit den beiden Mustern, Zeichenkarte mit „ und “\nFür jedes Kind: Blatt 1 „Wer spricht was?“, Blatt 2 „Zeichen einsetzen“, Blatt 3 „Unser Gespräch“, Farbstifte in Blau und Grün\nWerkzeug der App: Timer",
+  "notizen": "Didaktischer Schwerpunkt\n– Redezeichen schließen genau das Gesprochene ein, der Begleitsatz steht vorne oder hinten.\n– Kommas bei Aufzählungen und im Satzgefüge folgen in eigenen Stunden. Der Begleitsatz in der Mitte bleibt Zusatzaufgabe.\n\nDifferenzierung\n– Basis: Zeichenkarte, zuerst vorangestellter Begleitsatz, Gespräch mit drei Sätzen.\n– Erweitert: Begleitsatz hinten und in der Mitte, Gespräch mit fünf Sätzen.\n– Sprache: Verben des Sagens mit Stimme vormachen. Kinder mit wenig Deutsch nutzen die Satzbausteine.\n\nWenn die Zeit knapp wird\n– Die Schreibkonferenz wird zur Hausaufgabe, Blatt 2 wird nur halb bearbeitet.",
+  "sachanalyse": "Wozu Satzzeichen\n– Satzzeichen gliedern Texte und zeigen Satzende, Satzart und wer spricht, damit Lesende den Bau schnell erfassen [[hgr 10]]\n– In der Grundschule sind vor allem Satzschlusszeichen, Zeichen der wörtlichen Rede und Kommas bei Aufzählungen und festen Satzgefügen wichtig [[hgr 11]]\n\nWörtliche Rede\n– Redezeichen schließen das Gesprochene ein, der Begleitsatz sagt, wer spricht [[rdrreg]]\n– Zeichen, die zum Gesprochenen gehören, stehen vor dem schließenden Redezeichen, Frage- und Ausrufezeichen bleiben auch vor dem Begleitsatz, nur der Punkt entfällt [[gramanf]]\n– Wörtliche Rede sollte beim Vorlesen durch Stimme oder verteilte Rollen hörbar gemacht werden [[hgr 11]]\n\nSatzschlusszeichen\n– Ein Fragezeichen macht eine Äußerung zur Frage, auch wenn sie wie eine Aussage gebaut ist [[grampunkt]] [[betzdroll20 138–139]]\n– Das Ausrufezeichen verleiht Nachdruck [[grampunkt]] [[betzdroll20 138–139]]\n\nLernen\n– Kinder reihen oft Gedanken aneinander und setzen Satzgrenzen nicht, manchmal fehlen Punkte bis zum Textende [[frankei]]\n– Fehlen Punkte, bauen Lesende den ersten Satz zu weit und stolpern [[betzdroll20 143]]",
+  "lernvoraussetzungen": "Die Kinder setzen Punkt, Frage- und Ausrufezeichen und kennen wörtliche Rede aus Büchern. Die Regeln für vorangestellte und nachgestellte Begleitsätze sind noch unsicher.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Satzschlusszeichen setzen",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "einen Dialog mit verteilten Rollen lesen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "kurze zusammenhängende Sätze schreiben",
+     "kb": "sach",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "Rückmeldung freundlich geben und annehmen",
+     "kb": "selbst",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Die Redezeichen kommen um den ganzen Satz samt Begleitsatz."
+    },
+    {
+     "t": "Ein Fragezeichen der Rede fällt weg, wenn der Begleitsatz folgt."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Blatt 2 und 3 mit Sternaufgaben für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Zeichenkarte und Satzbausteine für unsichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Verben des Sagens mit Stimme vormachen",
+     "art": "sprache"
+    },
+    {
+     "t": "Farbstifte und Blätter bereitlegen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können beim Lesen mit verteilten Rollen sicher das Gesprochene und den Begleitsatz unterscheiden.",
+   "Die Schülerinnen und Schüler können bei vorangestelltem und nachgestelltem Begleitsatz richtig die Zeichen der wörtlichen Rede setzen.",
+   "Die Schülerinnen und Schüler können in einem eigenen kurzen Gespräch verständlich wörtliche Rede mit Begleitsätzen verwenden.",
+   "Die Schülerinnen und Schüler können in der Schreibkonferenz freundlich einem Partnerkind eine Rückmeldung zu den Zeichen geben."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Wer spricht was?",
+   "s": {
+    "titel": "Wer spricht was?",
+    "groesse": 14,
+    "lin": "3"
+   },
+   "bs": [
+    {
+     "typ": "markieren",
+     "anw": "Unterstreiche das Gesprochene blau und den Begleitsatz grün.",
+     "art": "unter",
+     "text": "[g:Lea fragt:] „[b:Kommst du mit?]“\n„[b:Nein, ich habe keine Lust!]“, [g:ruft Tim.]\n[g:Mama sagt:] „[b:Dann gehe ich allein.]“\n„[b:Warte auf mich!]“, [g:ruft Tim.]"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Was steht direkt vor und nach dem Gesprochenen?",
+     "loesung": "Vor dem Gesprochenen steht „ unten, danach “ oben. Frage- und Ausrufezeichen bleiben davor.",
+     "z": 2,
+     "niveau": 1
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Vergleiche den ersten und den zweiten Satz: Wo steht der Doppelpunkt, wo das Komma?",
+     "loesung": "Steht der Begleitsatz vorne, folgt ein Doppelpunkt. Steht er hinten, folgt nach dem Redezeichen ein Komma.",
+     "z": 3,
+     "niveau": 2
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Zeichen einsetzen",
+   "s": {
+    "titel": "Zeichen einsetzen",
+    "groesse": 14,
+    "lin": "3"
+   },
+   "bs": [
+    {
+     "typ": "rede",
+     "modus": "zeichen",
+     "stellung": "gemischt",
+     "anw": "Setze die Satzzeichen der wörtlichen Rede ein.",
+     "items": [
+      {
+       "r": [
+        "Mia",
+        "sagt",
+        "Ich habe eine Katze gefunden",
+        "."
+       ],
+       "vorn": true
+      },
+      {
+       "r": [
+        "Ben",
+        "fragt",
+        "Wo ist sie jetzt",
+        "?"
+       ],
+       "vorn": true
+      },
+      {
+       "r": [
+        "Mia",
+        "ruft",
+        "Komm schnell her",
+        "!"
+       ],
+       "vorn": true
+      },
+      {
+       "r": [
+        "Ben",
+        "fragt",
+        "Darf ich sie streicheln",
+        "?"
+       ],
+       "vorn": false
+      },
+      {
+       "r": [
+        "Mia",
+        "flüstert",
+        "Sie schläft gerade",
+        "."
+       ],
+       "vorn": false
+      },
+      {
+       "r": [
+        "Ben",
+        "ruft",
+        "Wie süß sie ist",
+        "!"
+       ],
+       "vorn": false
+      }
+     ]
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Stelle den Begleitsatz in Satz 2 nach hinten. Schreibe neu.",
+     "loesung": "„Wo ist sie jetzt?“, fragt Ben.",
+     "z": 2,
+     "niveau": 2
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Schreibe Satz 1 so, dass der Begleitsatz in der Mitte steht.",
+     "loesung": "„Ich habe“, sagt Mia, „eine Katze gefunden.“",
+     "z": 2,
+     "niveau": 3
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "name": "Unser Gespräch",
+   "s": {
+    "titel": "Unser Gespräch",
+    "groesse": 14,
+    "lin": "3"
+   },
+   "bs": [
+    {
+     "typ": "kasten",
+     "titel": "Wortkasten",
+     "text": "fragt · ruft · sagt · antwortet · flüstert · meint · jubelt",
+     "stil": "tipp"
+    },
+    {
+     "typ": "comic",
+     "modus": "blasen",
+     "n": 2,
+     "anw": "Zwei Kinder finden eine Katze. Zeichne. Was sagt ein Kind, was denkt das andere?"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Schreibe das Gespräch als Text. Setze die Zeichen der wörtlichen Rede. (Mindestens 3 Sätze)",
+     "loesung": "Zum Beispiel: Mia ruft: „Schau mal, eine Katze!“ „Ist sie allein?“, fragt Ben. Mia sagt: „Wir holen Mama.“",
+     "z": 4,
+     "niveau": 1
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Schreibe noch einen Satz mit dem Begleitsatz in der Mitte.",
+     "loesung": "„Wenn du still bist“, flüstert Mia, „kommt sie näher.“",
+     "z": 2,
+     "niveau": 3
+    }
+   ]
+  }
+ ]
+}

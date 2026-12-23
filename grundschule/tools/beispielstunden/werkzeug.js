@@ -47,7 +47,7 @@ async function teil(liste, bilder, fest, alles) {
     if (fest && !r.f.length) { for (const x of b.blaetter) if (r.fest[x.id]) x.bs = r.fest[x.id]; fs.writeFileSync(path.join(DATEN, t + ".json"), JSON.stringify(b, null, 1) + "\n"); }
     if (bilder) for (const x of r.svg) {
       const f = path.join(bilder, `${t.replace("/", "-")}-${x.name}.png`); fs.mkdirSync(bilder, { recursive: true });
-      await g.evaluate(s => { const d = document.createElement("div"); d.id = "bspBild"; d.style.cssText = "position:fixed;left:0;top:0;width:660px;background:#fff;z-index:99999"; d.innerHTML = s; document.body.append(d); d.firstElementChild.style.cssText = "width:660px;height:auto;display:block;fill:revert;stroke:revert;stroke-width:revert;stroke-linecap:revert;stroke-linejoin:revert"; }, x.svg);
+      await g.evaluate(async s => { const d = document.createElement("div"); d.id = "bspBild"; d.style.cssText = "position:fixed;left:0;top:0;width:660px;background:#fff;z-index:99999"; d.innerHTML = s; document.body.append(d); d.firstElementChild.style.cssText = "width:660px;height:auto;display:block;fill:revert;stroke:revert;stroke-width:revert;stroke-linecap:revert;stroke-linejoin:revert"; await Promise.all([...d.querySelectorAll("image, img")].map(b => { const u = b.getAttribute("href") || b.getAttribute("xlink:href") || b.src; if (!u) return; const q = new Image(); q.src = u; return q.decode().catch(() => { }); })); await new Promise(f => requestAnimationFrame(() => requestAnimationFrame(f))); }, x.svg);
       await (await g.$("#bspBild")).screenshot({ path: f }); await g.evaluate(() => document.getElementById("bspBild").remove()); console.log("   Bild " + f);
     }
   }

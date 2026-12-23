@@ -1,0 +1,540 @@
+{
+ "thema": "sachunterricht/voegel",
+ "titel": "Pinzette, Zange, Löffel: Welcher Schnabel passt?",
+ "kurz": "Die Kinder testen Werkzeuge als Schnabelmodelle und erklären, warum Schnabelform und Nahrung zusammenpassen.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Lebensbedingungen ausgewählter Tiere analysieren und beurteilen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-2",
+    "t": "Lebensbedingungen ausgewählter Tiere analysieren und beurteilen"
+   }
+  },
+  "kinderziel": "Heute erforschen wir, warum Vogelschnäbel so verschieden aussehen.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "vor dem Versuch",
+     "mass": "begründet",
+     "inhalt": "eine Vermutung zum passenden Werkzeug für jedes Futter",
+     "op": "formulieren"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Ich vermute, dass …, weil …“",
+     "erw": "mit einer Vermutung zu allen drei Futterarten"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit den vier Werkzeugen",
+     "mass": "nach gleichen Regeln für alle",
+     "inhalt": "den Schnabelversuch",
+     "op": "durchführen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit festen Rollen im Team und der Bildkarte zur Reihenfolge",
+     "erw": "mit einer selbst geplanten Wiederholung, um ein unklares Ergebnis zu prüfen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Hilfe der Tabelle",
+     "mass": "sachlich richtig",
+     "inhalt": "die Ergebnisse der Werkzeuge",
+     "op": "vergleichen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Kreis um das beste Werkzeug je Futter",
+     "erw": "mit der Aussage, ob ein Werkzeug für alles taugt, und einem Grund"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Hilfe der Beschreibungen",
+     "mass": "richtig",
+     "inhalt": "fünf Schnabelformen den passenden Vögeln und ihrer Nahrung",
+     "op": "zuordnen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "an drei Schnabelformen mit Wortspeicher",
+     "erw": "an allen fünf Schnabelformen und mit einem eigenen Beispiel"
+    },
+    "quelle": {
+     "id": "th26-s-2",
+     "t": "Lebensbedingungen ausgewählter Tiere analysieren und beurteilen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Beispiel eines Vogels",
+     "mass": "mit Bezug auf den Versuch",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum sein Schnabel zu seiner Nahrung passt"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Der Schnabel passt, weil …“",
+     "erw": "mit dem Vergleich zweier Schnäbel und einer Grenze des Werkzeugmodells"
+    },
+    "quelle": {
+     "id": "th26-s-2",
+     "t": "Lebensbedingungen ausgewählter Tiere analysieren und beurteilen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt Pinzette, Zange, Löffel und Sieb in die Mitte und dazu das Bild eines Rotkehlchens.\nFragt: „Was haben diese Dinge mit dem Vogel zu tun?“\nSchreibt die Forscherfrage an die Tafel: Warum sehen Vogelschnäbel so verschieden aus?",
+    "kinder": "Beschreiben die Werkzeuge und entdecken Ähnlichkeiten zum Schnabel, zum Beispiel „Die Pinzette ist spitz wie der Schnabel“.\nLesen die Forscherfrage und nennen erste Ideen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Pinzette, Zange, Löffel, Sieb"
+     },
+     {
+      "typ": "frei",
+      "name": "Bild eines Rotkehlchens"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel mit der Forscherfrage"
+     }
+    ],
+    "kommentar": "Die Werkzeuge stehen für Schnäbel. So wird aus einer Sachfrage etwas, das man anfassen und prüfen kann."
+   },
+   {
+    "phase": "Vermutung",
+    "min": 8,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zeigt die drei Futterschalen und erklärt, dass jede Schale eine Nahrung nachstellt.\nFragt: „Mit welchem Werkzeug bekommst du welches Futter am besten?“\nLässt Vermutungen sammeln, ohne sie zu bewerten.",
+    "kinder": "Vermuten erst allein, dann mit dem Nachbarkind und schreiben die Vermutung auf den Bogen.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "drei Futterschalen"
+     }
+    ],
+    "kommentar": "Die eigene Vermutung schafft Spannung für den Versuch und macht später sichtbar, ob sich die Vorstellung geändert hat."
+   },
+   {
+    "phase": "Versuch",
+    "min": 25,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Erklärt die Regeln: Jede Runde dauert 20 Sekunden, das Futter wandert nur mit dem Werkzeug in den Becher, jedes Kind nimmt ein anderes Werkzeug.\nStartet die Runden mit dem Timer und hilft beim Zählen.\nFragt: „Welches Werkzeug hat bei den Körnern gut geklappt, welches gar nicht?“",
+    "kinder": "Probieren jedes Werkzeug an Reiskörnern, Gummiwürmern und Futter im Wasser.\nZählen die Stücke im Becher und tragen die Zahlen in die Tabelle ein.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe: vier Werkzeuge, drei Futterschalen, vier Becher"
+     },
+     {
+      "typ": "frei",
+      "name": "Lappen für das Wasser"
+     }
+    ],
+    "kommentar": "Feste Zeit und gleiche Regeln machen die Ergebnisse vergleichbar. Kein Werkzeug kann alles gut, und genau das führt zur Einsicht.",
+    "auftrag": [
+     "20 Minuten",
+     "Holt mit jedem Werkzeug 20 Sekunden lang Futter in den Becher und zählt.",
+     "In der Tischgruppe, jedes Kind hat ein Werkzeug",
+     "Regeln an der Tafel, Bildkarte zur Reihenfolge",
+     "Fertig, wenn die Tabelle voll ist.",
+     "Vergleicht in der Gruppe, welches Werkzeug je Futter vorne liegt.",
+     "Versuch „Schnabelmodelle“ und Forscherbogen"
+    ]
+   },
+   {
+    "phase": "Bewegungspause",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [],
+    "lehrer": "Ruft Schnabelformen: „Pinzette!“ Die Kinder picken mit den Fingern. „Meißel!“ Sie klopfen auf den Tisch. „Haken!“ Sie ziehen mit gekrümmten Fingern.",
+    "kinder": "Stellen die Schnabelformen mit den Händen dar.",
+    "medien": [],
+    "kommentar": "Die Bewegung bereitet die Namen der Schnabelformen vor, die gleich im Blatt gebraucht werden."
+   },
+   {
+    "phase": "Auswertung",
+    "min": 12,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     3,
+     5
+    ],
+    "lehrer": "Lässt zwei Gruppen ihre besten Werkzeuge nennen und hält sie an der Tafel fest.\nFragt: „Gibt es ein Werkzeug, das für alles taugt?“ und „Was bedeutet das für die Vögel?“\nErgänzt an der Tafel: Die Schnabelform passt zur Nahrung.",
+    "kinder": "Stellen die Ergebnisse vor und vergleichen sie mit ihren Vermutungen.\nÜbertragen auf Vögel: Jeder Schnabel ist für etwas besonders gut.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel mit Tabelle und Merksatz"
+     },
+     {
+      "typ": "thema",
+      "ref": "sachunterricht/voegel?abschnitt=versuche",
+      "name": "Versuch „Schnabelmodelle“"
+     }
+    ],
+    "kommentar": "Das Tafelbild führt vom Werkzeug zum Vogel. Unterschiedliche Zahlen der Gruppen werden besprochen, weil sie zeigen, dass ein Versuch auch wiederholt werden muss."
+   },
+   {
+    "phase": "Übertragung",
+    "min": 22,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     4,
+     5
+    ],
+    "lehrer": "Gibt das zweite Blatt aus und liest die Beschreibungen der fünf Vögel vor.\nBerät Paare, die beim Stieglitz oder Neuntöter unsicher sind, mit der Frage: „Was würde dieser Vogel mit seinem Schnabel gut machen?“\nZeigt zum Schluss die Schnabelbilder der App am Beamer und lässt vergleichen.",
+    "kinder": "Ordnen Vögel, Schnabelformen und Nahrung zu und begründen an einem Beispiel.\nVergleichen mit dem Nachbarpaar.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "Schnabelbilder aus der App am Beamer"
+     }
+    ],
+    "kommentar": "Die Übertragung prüft, ob die Kinder die Einsicht auf Vögel anwenden, die sie nicht ausprobiert haben. Die Beschreibungen geben genug Hinweise für eine Begründung.",
+    "auftrag": [
+     "18 Minuten",
+     "Ordne die Schnäbel zu und begründe.",
+     "Zu zweit",
+     "Beschreibungen auf dem Blatt, Tafelbild, Werkzeuge",
+     "Fertig, wenn alle Paare verbunden und eine Aufgabe mit Stern gelöst sind.",
+     "Vergleicht mit dem Nachbarpaar und klärt Unterschiede.",
+     "Blatt „Schnabel und Futter“"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     5
+    ],
+    "lehrer": "Zeigt noch einmal die Werkzeuge: „Was antwortest du jetzt auf unsere Forscherfrage?“\nFragt: „Was kann ein echter Schnabel, was unser Werkzeug nicht kann?“\nLässt mit dem Daumen einschätzen: „Ich kann erklären, warum Schnäbel verschieden sind.“",
+    "kinder": "Beantworten die Forscherfrage in einem Satz, nennen Grenzen des Modells und schätzen sich ein.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Werkzeuge aus dem Einstieg"
+     }
+    ],
+    "kommentar": "Die Frage nach den Grenzen schützt vor der Vorstellung, der Schnabel sei nur eine Pinzette. Er baut Nester, pflegt das Gefieder und verteidigt."
+   }
+  ],
+  "material": "Für jede Tischgruppe: Pinzette, Zange, Löffel, kleines Sieb, vier Becher, eine Bildkarte zur Reihenfolge der Schritte, eine Schale mit Reiskörnern, eine Schale mit Gummiwürmern unter Papierschnipseln, eine flache Schüssel mit Wasser und schwimmenden Korkstückchen, Lappen\nFür jedes Kind: Forscherbogen „Welcher Schnabel passt?“, Blatt „Schnabel und Futter“\nFür die Lehrkraft: Bild eines Rotkehlchens, Timer, Beamer für die Schnabelbilder der App\nVorher ausprobieren: Wie gut lassen sich die Körner in 20 Sekunden greifen?",
+  "notizen": "Didaktischer Schwerpunkt\n– Die eine Einsicht lautet: Die Form des Schnabels passt zur Nahrung. Körperbau, Federn und Vogelzug gehören in andere Stunden.\n– Der Versuch ist ein Modell. Am Ende wird besprochen, was ein echter Schnabel zusätzlich kann.\n\nDifferenzierung\n– Basis: feste Rollen, Satzanfänge, Zuordnung an drei Vögeln, Kreis um das beste Werkzeug.\n– Erweitert: eigene Wiederholung im Versuch, alle fünf Vögel, Vergleich zweier Schnäbel.\n– Sprache: Die Namen der Schnabelformen stehen mit Skizze an der Tafel.\n\nSicherheit\n– Gummiwürmer aus dem Versuch werden nicht gegessen.\n– Verschüttetes Wasser sofort aufwischen.\n\nWenn die Zeit knapp wird\n– Nur zwei Futterarten testen.\n– Die Sternaufgabe auf dem zweiten Blatt entfällt.",
+  "sachanalyse": "Der Schnabel als Werkzeug\n– Vögel haben unterschiedlich geformte Schnäbel, weil sie verschiedene Arten von Nahrung fressen [[wrb 129]]\n– Mit dem Schnabel finden und fressen Vögel Nahrung, bauen Nester, pflegen das Gefieder und verteidigen sich [[wrb 129]]\n– Die Schnabelform verrät, was ein Vogel frisst [[wrb 129, 136, 138, 140, 142]]\n\nFünf Schnabelformen\n– Das Rotkehlchen hat einen spitzen Pinzetten-Schnabel und spießt damit Würmer und Beeren auf [[wrb 136]]\n– Der Stieglitz nimmt mit seinem kegelförmigen Finken-Schnabel auch verborgene Samen auf [[wrb 138]]\n– Die Blaumeise hat einen kräftigen kurzen Schnabel und frisst Insekten, Spinnen, Blattläuse und Sämereien [[wrb 140]]\n– Der Neuntöter fängt und zerteilt Beute mit seinem scharfen, gekrümmten Haken-Schnabel [[wrb 142]]\n– Der Grünspecht stochert mit seinem Meißelschnabel im Boden und in Ameisenhaufen [[wrb 130]]\n\nZur Einordnung\n– Vögel sind gleichwarme Tiere [[bwvog]]\n– Das Rotkehlchen frisst Insekten, Spinnen und Würmer, ab Sommer auch Früchte und Beeren [[wrb 48]]\n– Finken und Spatzen sind Körnerfresser, Amsel und Rotkehlchen mögen weicheres Futter [[gaf 51]]",
+  "lernvoraussetzungen": "Die Kinder kennen einige Vögel aus Garten und Schulhof und haben beim Füttern Erfahrungen gemacht. Versuche mit Vermuten und Beobachten sind bekannt, das Arbeiten mit Zählergebnissen in einer Tabelle wird in dieser Stunde angeleitet.",
+  "lv": {
+   "vw": [
+    {
+     "t": "eine Vermutung formulieren und später überprüfen",
+     "kb": "methode",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "in der Gruppe Rollen und Regeln einhalten",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "Zahlen in einer Tabelle vergleichen",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "Wörter wie spitz, kurz, kräftig und gekrümmt verstehen",
+     "kb": "sach",
+     "tz": [
+      4,
+      5
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Alle Schnäbel können dasselbe, nur sind sie verschieden groß."
+    },
+    {
+     "t": "Ein Vogel sucht sich den Schnabel aus, der zu seinem Futter passt."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Feste Rollen und Bildkarte zur Reihenfolge für die Gruppen",
+     "art": "diff"
+    },
+    {
+     "t": "Wiederholungsauftrag und Vergleich zweier Schnäbel für schnelle Paare",
+     "art": "diff"
+    },
+    {
+     "t": "Wortspeicher zu den Schnabelformen mit Skizzen",
+     "art": "sprache"
+    },
+    {
+     "t": "Futterschalen vor der Stunde an jedem Tisch bereitstellen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann vor dem Versuch begründet eine Vermutung zum passenden Werkzeug für jedes Futter formulieren.",
+   "Der Schüler kann mit den vier Werkzeugen nach gleichen Regeln für alle den Schnabelversuch durchführen.",
+   "Der Schüler kann mit Hilfe der Tabelle sachlich richtig die Ergebnisse der Werkzeuge vergleichen.",
+   "Der Schüler kann mit Hilfe der Beschreibungen richtig fünf Schnabelformen den passenden Vögeln und ihrer Nahrung zuordnen.",
+   "Der Schüler kann am Beispiel eines Vogels mit Bezug auf den Versuch begründen, warum sein Schnabel zu seiner Nahrung passt."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Forscherbogen: Welcher Schnabel passt?",
+   "s": {
+    "titel": "Welcher Schnabel passt?",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "typ": "aufgabe",
+     "anw": "Welches Werkzeug ist für welches Futter am besten? Schreibe deine Vermutung.",
+     "z": 3,
+     "loesung": "Ich vermute, dass die Pinzette am besten für die Würmer ist, weil sie spitz zugreift."
+    },
+    {
+     "typ": "text",
+     "text": "Jede Runde dauert 20 Sekunden. Zähle die Stücke in deinem Becher."
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Werkzeug",
+       "Reiskörner",
+       "Gummiwürmer",
+       "Futter im Wasser"
+      ],
+      [
+       "Pinzette",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Zange",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Löffel",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Sieb",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 5,
+     "sp": 4,
+     "kopf": true,
+     "kopfSp": true,
+     "zh": 13,
+     "align": "mitte"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Kreise in jeder Spalte die größte Zahl ein. Welches Werkzeug war wofür am besten?",
+     "niveau": 1,
+     "z": 3,
+     "loesung": "Zum Beispiel: Löffel für Reiskörner, Pinzette für Würmer, Sieb für Futter im Wasser."
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Gibt es ein Werkzeug, das für alles gut ist? Begründe.",
+     "niveau": 2,
+     "z": 3,
+     "loesung": "Nein. Jedes Werkzeug ist nur für manches Futter gut, weil seine Form nicht zu allem passt."
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Schnabel und Futter",
+   "s": {
+    "titel": "Schnabel und Futter",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "typ": "text",
+     "text": "**Rotkehlchen:** Sein spitzer Schnabel spießt Würmer und Beeren auf.\n**Stieglitz:** Mit seinem kegelförmigen Schnabel holt er verborgene Samen heraus.\n**Blaumeise:** Sie frisst Insekten und Sämereien. Ihr Schnabel ist kurz und kräftig.\n**Neuntöter:** Sein scharfer, gekrümmter Schnabel zerteilt Beute.\n**Grünspecht:** Er stochert mit seinem starken Schnabel in Ameisenhaufen."
+    },
+    {
+     "typ": "zuordnen",
+     "anw": "Lies oben nach. Verbinde jeden Vogel mit dem Namen seines Schnabels.",
+     "text": "Rotkehlchen = Pinzetten-Schnabel\nStieglitz = Finken-Schnabel\nBlaumeise = Kompakt-Schnabel\nNeuntöter = Haken-Schnabel\nGrünspecht = Meißelschnabel",
+     "reihe": [
+      2,
+      4,
+      0,
+      1,
+      3
+     ]
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Welches Werkzeug aus dem Versuch passt am besten zum Schnabel des Rotkehlchens?",
+     "niveau": 1,
+     "z": 2,
+     "loesung": "Die Pinzette, denn beide sind spitz."
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Wähle einen Vogel. Warum passt sein Schnabel zu seinem Futter?",
+     "niveau": 2,
+     "z": 3,
+     "loesung": "Zum Beispiel: Der Schnabel des Neuntöters passt, weil er gekrümmt und scharf ist. Damit kann er Beute festhalten und zerteilen."
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Vergleiche zwei Schnäbel. Was ist verschieden und warum?",
+     "niveau": 3,
+     "z": 3,
+     "loesung": "Zum Beispiel: Der Pinzetten-Schnabel ist dünn und spitz, der Meißelschnabel stark. Der Grünspecht stochert damit im Boden."
+    }
+   ]
+  }
+ ]
+}

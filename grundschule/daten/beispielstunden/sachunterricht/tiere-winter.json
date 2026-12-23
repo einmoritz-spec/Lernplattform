@@ -1,0 +1,433 @@
+{
+ "thema": "sachunterricht/tiere-winter",
+ "titel": "Schlafen, ruhen oder wach sein? Tiere im Winter",
+ "kurz": "Die Kinder hören von Igel, Eichhörnchen und Fuchs, ordnen Bildkarten zu und spielen die Winterarten.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "am Beispiel eines Tieres aus ihrem Nahraum dessen Lebensbedingungen untersuchen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-2",
+    "t": "am Beispiel eines Tieres aus ihrem Nahraum dessen Lebensbedingungen untersuchen"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, was Igel, Eichhörnchen und Fuchs im Winter machen.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Hilfe der Bildkarten",
+     "mass": "richtig",
+     "inhalt": "Igel, Eichhörnchen und Fuchs den Gruppen „schläft“, „ruht“ und „ist wach“",
+     "op": "zuordnen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit den drei Tieren der Erzählung und Bewegungen als Erinnerungshilfe",
+     "erw": "mit allen acht Karten und der Gruppe Winterstarre"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "durch Bewegungen im Spiel",
+     "mass": "deutlich",
+     "inhalt": "den Unterschied zwischen Winterschlaf, Winterruhe und Wachsein",
+     "op": "darstellen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "durch Nachmachen der Bewegung eines Partnerkindes",
+     "erw": "mit der zusätzlichen Bewegung zur Winterstarre und eigenen Tierbeispielen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Beispiel des Igels",
+     "mass": "in eigenen Worten",
+     "inhalt": "",
+     "op": "beschreiben",
+     "nach": "wie er sich auf den Winter vorbereitet und ihn verbringt"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den Bildern und dem Satzanfang „Im Herbst …“",
+     "erw": "mit dem Zusammenhang von Fettschicht, Laubhaufen und langem Schlaf"
+    },
+    "quelle": {
+     "id": "th26-s-2",
+     "t": "am Beispiel eines Tieres aus ihrem Nahraum dessen Lebensbedingungen untersuchen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Beispiel eines aufgescheuchten Tieres",
+     "mass": "nachvollziehbar",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum man Tiere im Winter nicht stören soll"
+    },
+    "th": [
+     "selbst",
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Ich störe nicht, weil …“",
+     "erw": "mit zwei Regeln für den nächsten Winterspaziergang"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [],
+    "lehrer": "Legt Mütze und Schal in die Mitte und wartet.\nFragt: „Was macht ihr, wenn euch kalt ist?“ Alle reiben die Hände und laufen kurz auf der Stelle.\nZeigt Bilder von Igel, Eichhörnchen und Fuchs und fragt: „Die Tiere haben keine Mütze. Wie kommen sie durch den Winter?“",
+    "kinder": "Nennen eigene Wege gegen die Kälte, zum Beispiel „Ich ziehe eine Jacke an“.\nÄußern Vermutungen zu den Tieren, zum Beispiel „Der Igel schläft“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Mütze und Schal"
+     },
+     {
+      "typ": "frei",
+      "name": "Bilder von Igel, Eichhörnchen und Fuchs"
+     }
+    ],
+    "kommentar": "Die eigene Erfahrung mit Kälte ist der Anknüpfungspunkt. Die Vermutungen bleiben stehen und werden später geprüft."
+   },
+   {
+    "phase": "Erarbeitung",
+    "min": 14,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Erzählen",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Erzählt kurz zu jedem Tier: Der Igel frisst im Herbst viel und schläft dann unter dem Laub. Das Eichhörnchen ruht im Kobel, wacht manchmal auf und frisst seine Vorräte. Der Fuchs bleibt wach und hat ein dichtes Winterfell.\nLegt drei Matten mit den Wörtern „schläft“, „ruht“, „ist wach“ aus und für schnelle Paare eine vierte mit „erstarrt“.\nSagt zu den weiteren Karten je einen Satz: Der Dachs ruht. Reh, Wildschwein und Amsel sind wach. Die Kröte erstarrt.\nVerteilt die Karten und fragt: „Zu welcher Matte gehört euer Tier? Warum?“",
+    "kinder": "Hören zu und ordnen dann in Partnerarbeit ihre Bildkarten den drei Matten zu.\nBegründen, zum Beispiel „Der Fuchs ist wach, weil er auch im Winter jagt“.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "drei Matten mit den Wörtern „schläft“, „ruht“, „ist wach“"
+     },
+     {
+      "typ": "frei",
+      "name": "eine vierte Matte „erstarrt“"
+     }
+    ],
+    "kommentar": "Die Geschichte gibt jedem Tier ein Bild. Die Karten machen das Ordnen zum Handeln und zeigen sofort, wo ein Kind noch unsicher ist.",
+    "auftrag": [
+     "8 Minuten",
+     "Legt eure Tierkarten auf die passende Matte.",
+     "Zu zweit",
+     "Bildkarten, die Erzählung, Bewegungen",
+     "Fertig, wenn alle Karten auf einer Matte liegen.",
+     "Die Klasse schaut gemeinsam auf die Matten.",
+     "Bildkarten „Tiere im Winter“"
+    ]
+   },
+   {
+    "phase": "Bewegungsspiel",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Lernspiel",
+     "Bewegungspause"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Erklärt die Bewegungen: schläft heißt hinhocken und zusammenrollen, ruht heißt mit beiden Händen graben, wach heißt auf der Stelle laufen.\nGibt den Takt mit einer Rassel und ruft bei Stille ein Tier.\nRuft zuletzt die Erdkröte: Sie erstarrt und bleibt stehen.",
+    "kinder": "Laufen zum Rascheln, stoppen bei Stille und zeigen die Bewegung zum genannten Tier.\nRufen sich nach einigen Runden selbst Tiere zu.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Rassel"
+     }
+    ],
+    "kommentar": "Das Laufspiel verbindet die drei Wörter mit dem Körper. Die Lehrkraft sieht an den Bewegungen, wer die Zuordnung schon sicher hat."
+   },
+   {
+    "phase": "Übung",
+    "min": 8,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Liest die Sätze vor und zeigt, wo das Kreuz hingehört.\nGeht herum und fragt: „Erzähl mir, was der Igel im Winter macht.“",
+    "kinder": "Kreuzen zu jedem Tier an, was es im Winter macht, und malen das Winterversteck des Igels.\nVergleichen mit dem Nachbarkind.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die Bilder ersetzen das Lesen weitgehend. Die Malaufgabe lässt Raum für die Kinder, die schnell fertig sind.",
+    "auftrag": [
+     "8 Minuten",
+     "Kreuze an, was jedes Tier macht.",
+     "Zuerst allein, dann mit dem Nachbarkind",
+     "Vorlesen der Sätze, Bildkarten",
+     "Fertig, wenn bei jedem Tier ein Kreuz steht.",
+     "Vergleiche mit dem Nachbarkind.",
+     "Blatt „Wer macht was im Winter?“"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Zeigt das Bild vom Igel und fragt: „Stimmt unsere Vermutung? Was macht er wirklich?“\nErzählt: Ein Hund stöbert im Laub. „Was passiert mit dem Igel?“\nLässt mit dem Daumen zeigen: „Ich weiß, warum wir schlafende Tiere nicht stören.“",
+    "kinder": "Berichten vom Igel und nennen die Folge der Störung: Er wacht auf und braucht viel Kraft.\nSagen, was sie bei einem Spaziergang tun, zum Beispiel auf dem Weg bleiben.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Bild vom Igel"
+     }
+    ],
+    "kommentar": "Die Rückkehr zur Vermutung sichert den Lernweg. Der Rücksichtsgedanke macht aus dem Wissen eine Haltung."
+   }
+  ],
+  "material": "Für jedes Zweierteam: die acht Bildkarten, ausgeschnitten\nFür jedes Kind: Blatt „Wer macht was im Winter?“, Stift und Buntstifte\nFür die Lehrkraft: Mütze und Schal, Bilder von Igel, Eichhörnchen und Fuchs, drei Matten mit den Wörtern „schläft“, „ruht“, „ist wach“, eine vierte für „erstarrt“, Rassel",
+  "notizen": "Didaktischer Schwerpunkt\n– Die Kinder lernen an drei Tieren, dass der Winter verschieden überstanden wird: schlafen, ruhen, wach bleiben. Die Winterstarre kommt nur als Zusatz vor, Zugvögel folgen später.\n– Die Begriffe Winterschlaf und Winterruhe werden gesprochen, müssen aber nicht geschrieben werden.\n\nDifferenzierung\n– Basis: drei Tiere, Bewegungen als Erinnerung, Sätze werden vorgelesen.\n– Erweitert: alle Karten, vierte Matte für die Winterstarre, Malaufgabe mit Versteck.\n– Sprache: Bild und Wort auf den Matten, Satzanfang „Der … macht im Winter …“.\n\nWenn die Zeit knapp wird\n– Das Bewegungsspiel auf zwei Runden kürzen.\n– Die Malaufgabe entfällt.",
+  "sachanalyse": "Überwinterungsstrategien\n– Winterschlaf hält der Igel: Er frisst im Herbst viel, bekommt eine Fettschicht und schläft unter einem Laubhaufen [[hdw 6]]\n– Eichhörnchen sammeln Vorräte, ruhen im Nest und wachen ab und zu auf, um zu fressen [[hdw 7]]\n– Wildschwein, Hirsch, Reh, Fuchs, Maus und Hase sind auch im Winter wach und sparen Energie [[hdw 8]]\n– Frösche, Kröten, Eidechsen und Insekten fallen in eine Winterstarre [[hdw 9]]\n– Zugvögel fliegen in wärmere Gebiete, wenn die Nahrung knapp wird [[hdw 10]]\n\nTiere genauer\n– Der Winterschlaf der Igel kann bis zu fünf Monate dauern [[wrb 277]]\n– Eichhörnchen holen sich beim Aufwachen Futter aus ihren Verstecken und finden nicht alle wieder [[wrb 276]]\n– Der Fuchs ist auch im kalten Winter aktiv, sein dichtes Winterfell hilft ihm [[wrb 286, 289]]\n\nSchutz vor Kälte\n– Zwischen Federn oder Fellhaaren ist Luft, die vom Körper gewärmt wird und die Wärme festhält [[hdw 3]]\n\nRücksicht\n– Werden Wildtiere aufgescheucht, fliehen sie wie im Sommer und verbrauchen viel Kraft [[hdw 13]]\n– Störungen können Winterschläfer zu einem ungeplanten Aufwachen bringen [[nabuwi]]",
+  "lernvoraussetzungen": "Die Kinder erleben den Winter mit Kälte und warmer Kleidung. Igel, Eichhörnchen und Fuchs sind aus Büchern und der Umgebung bekannt. Lesen gelingt noch langsam, darum tragen Bilder, Vorlesen und Bewegungen die Stunde.",
+  "lv": {
+   "vw": [
+    {
+     "t": "eine Geschichte hören und Einzelheiten nennen",
+     "kb": "sach",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "Regeln eines Bewegungsspiels befolgen",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "mit dem Nachbarkind Karten zuordnen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Alle Tiere schlafen im Winter."
+    },
+    {
+     "t": "Das Eichhörnchen hält Winterschlaf.",
+     "b": [
+      "wrb",
+      "276"
+     ]
+    }
+   ],
+   "kons": [
+    {
+     "t": "Bildkarten und Bewegungen statt langer Texte",
+     "art": "diff"
+    },
+    {
+     "t": "Für schnelle Kinder die Gruppe Winterstarre und die Malaufgabe",
+     "art": "diff"
+    },
+    {
+     "t": "Die drei Wörter mit Bild an den Matten und gemeinsam gesprochen",
+     "art": "sprache"
+    },
+    {
+     "t": "Karten vorher ausschneiden und in Umschläge legen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann mit Hilfe der Bildkarten richtig Igel, Eichhörnchen und Fuchs den Gruppen „schläft“, „ruht“ und „ist wach“ zuordnen.",
+   "Der Schüler kann durch Bewegungen im Spiel deutlich den Unterschied zwischen Winterschlaf, Winterruhe und Wachsein darstellen.",
+   "Der Schüler kann am Beispiel des Igels in eigenen Worten beschreiben, wie er sich auf den Winter vorbereitet und ihn verbringt.",
+   "Der Schüler kann am Beispiel eines aufgescheuchten Tieres nachvollziehbar begründen, warum man Tiere im Winter nicht stören soll."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Bildkarten: Tiere im Winter",
+   "s": {
+    "titel": "Tiere im Winter",
+    "groesse": 16
+   },
+   "bs": [
+    {
+     "karten": "der Igel |  | bilder/schulgarten/fibel/igel.webp\ndas Eichhörnchen |  | bilder/sachunterricht/wald/eichhoernchen.webp\nder Fuchs |  | bilder/sachunterricht/wald/rotfuchs.webp\ndas Reh |  | bilder/sachunterricht/wald/reh.webp\ndas Wildschwein |  | bilder/sachunterricht/wald/wildschwein.webp\nder Dachs |  | bilder/sachunterricht/wald/dachs.webp\ndie Amsel |  | bilder/schulgarten/fibel/amsel.webp\ndie Kröte |  | bilder/sachunterricht/wald/erdkroete.webp",
+     "inhalt": "wortbild",
+     "proSeite": "8",
+     "artikel": true,
+     "schnitt": true,
+     "quelle": false,
+     "typ": "begriffskarten"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Wer macht was im Winter?",
+   "s": {
+    "titel": "Wer macht was im Winter?",
+    "groesse": 16,
+    "lin": "1"
+   },
+   "bs": [
+    {
+     "src": "bilder/schulgarten/fibel/igel.webp",
+     "ratio": 0.65,
+     "breite": 22,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
+    },
+    {
+     "anw": "Was macht der Igel im Winter? Kreuze an.",
+     "text": "Der Igel\n+ schläft.\n- ruht und frisst.\n- ist wach.",
+     "nebeneinander": true,
+     "typ": "auswahl"
+    },
+    {
+     "src": "bilder/sachunterricht/wald/eichhoernchen.webp",
+     "ratio": 0.65,
+     "breite": 22,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
+    },
+    {
+     "anw": "Was macht das Eichhörnchen?",
+     "text": "Das Eichhörnchen\n- schläft.\n+ ruht und frisst.\n- ist wach.",
+     "nebeneinander": true,
+     "typ": "auswahl"
+    },
+    {
+     "src": "bilder/sachunterricht/wald/rotfuchs.webp",
+     "ratio": 0.65,
+     "breite": 22,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
+    },
+    {
+     "anw": "Was macht der Fuchs?",
+     "text": "Der Fuchs\n- schläft.\n- ruht und frisst.\n+ ist wach.",
+     "nebeneinander": true,
+     "typ": "auswahl"
+    },
+    {
+     "anw": "Male: Wo schläft der Igel?",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       ""
+      ]
+     ],
+     "zl": 1,
+     "sp": 1,
+     "kopf": false,
+     "zh": 24,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    }
+   ]
+  }
+ ]
+}

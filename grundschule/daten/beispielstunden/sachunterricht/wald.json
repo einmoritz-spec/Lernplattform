@@ -1,0 +1,605 @@
+{
+ "thema": "sachunterricht/wald",
+ "titel": "Keiner fegt den Wald: Wohin verschwindet das Laub?",
+ "kurz": "Die Kinder untersuchen Waldboden, ordnen Blätter vom frischen Laub bis zu den Krümeln und stellen den Kreislauf der Nährstoffe dar.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Beziehungen zwischen Lebewesen im Ökosystem Wald erkennen und darstellen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-3",
+    "t": "Beziehungen zwischen Lebewesen im Ökosystem Wald erkennen und darstellen"
+   }
+  },
+  "kinderziel": "Heute finden wir heraus, warum der Wald nicht im Laub versinkt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Lupe, weißem Tuch und Pinsel",
+     "mass": "behutsam",
+     "inhalt": "die Tiere in der Laubstreu",
+     "op": "untersuchen"
+    },
+    "th": [
+     "methode",
+     "selbst",
+     "sozial"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit der Bilderhilfe und fester Aufgabe in der Gruppe",
+     "erw": "mit Strichliste nach Tierarten und einer Vermutung, was die Tiere fressen"
+    },
+    "quelle": {
+     "id": "th26-s-3",
+     "t": "den Wald als Lebensraum erkunden"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "anhand von Löchern, Farbe und Festigkeit",
+     "mass": "nachvollziehbar",
+     "inhalt": "die gefundenen Blätter nach dem Grad ihrer Zersetzung",
+     "op": "ordnen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "in drei vorgegebene Fächer mit Beispielblatt",
+     "erw": "in vier selbst benannte Stufen mit einer Begründung der Reihenfolge"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit den Stationskärtchen und dem Wortspeicher",
+     "mass": "fachlich richtig",
+     "inhalt": "den Kreislauf vom fallenden Blatt bis zum neuen Blatt",
+     "op": "darstellen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Wortspeicher und der ersten Station als Start",
+     "erw": "zusätzlich mit dem Pilzgeflecht als Partner der Baumwurzeln in einem eigenen Satz"
+    },
+    "quelle": {
+     "id": "th26-s-3",
+     "t": "Beziehungen zwischen Lebewesen im Ökosystem Wald erkennen und darstellen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Kreislaufbild",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum die Bäume ohne Bodentiere und Pilze auf Dauer Nährstoffe verlieren würden"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Ohne Bodentiere und Pilze würde …, weil …“",
+     "erw": "mit den Folgen für Bäume und Tiere und einer Regel für das eigene Verhalten im Wald"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Brainstorming"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Schüttet einen Korb Laub vom Waldboden auf ein Tuch und wartet.\nSagt: „Jeden Herbst fallen im Wald Blätter, Jahr für Jahr, seit sehr langer Zeit. Keiner fegt.“\nFragt: „Warum versinkt der Wald nicht meterhoch im Laub?“\nSchreibt die Vermutungen mit Namenszeichen an die Tafel.",
+    "kinder": "Betrachten und befühlen das Laub.\nVermuten, zum Beispiel „Der Wind weht es weg“, „Es verfault“, „Die Würmer fressen es“.\nBegründen ihre Vermutung und hören, was andere dazu meinen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Korb mit Waldlaub samt Streu und Tuch"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel mit der Forscherfrage"
+     }
+    ],
+    "kommentar": "Die Frage widerspricht der Alltagserfahrung vom Fegen und macht neugierig. Die Vermutungen bleiben stehen und werden am Ende geprüft."
+   },
+   {
+    "phase": "Hinführung",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zeigt, wie man eine Handvoll Streu auf dem weißen Tuch ausbreitet und mit dem Pinsel Tiere in die Lupenschale schiebt.\nFragt: „Was braucht ein Tier, damit ihm nichts passiert?“\nStellt die drei Blattfächer vor und lässt die Gruppen die Aufgaben verteilen.",
+    "kinder": "Nennen Regeln: nicht drücken, nicht in die Sonne, am Ende zurückbringen.\nVerteilen die Aufgaben Ausbreiten, Lupe, Schreiben, Ordnen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "weißes Tuch, Pinsel, Lupenschale"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Die Regeln werden vor dem Versuch aus den Bedürfnissen der Tiere abgeleitet. So werden sie nicht zu bloßen Verboten."
+   },
+   {
+    "phase": "Erarbeitung",
+    "min": 25,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden",
+     "Versuch"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Gibt jeder Gruppe Streu und Humus. Geht herum und fragt: „Was ist an diesem Blatt anders als an jenem?“ und „Was ist aus dem fehlenden Teil geworden?“\nWeist auf weiße Fäden hin: „Das gehört zum Pilz.“\nErinnert an den Schutz der Tiere.",
+    "kinder": "Breiten die Streu aus, suchen Tiere und bestimmen sie mit der Bilderhilfe.\nOrdnen die Blätter in Fächer und kleben je ein Beispiel auf den Bogen.\nNotieren die Tiere und halten fest, was sie an den Blättern sehen.\nFüllen die Lupenschale vorsichtig zurück in die Sammelschale.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "thema",
+      "ref": "sachunterricht/wald?abschnitt=versuche",
+      "name": "Waldboden untersuchen"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe: Schale Laubstreu mit Humus, weißes Tuch, 2 Lupen, Pinsel, Klebestreifen, Handschuhe"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Am echten Waldboden sehen die Kinder alle Zwischenstufen nebeneinander. So wird aus „Das Laub ist weg“ ein beobachtbarer Vorgang. Einzelwissen über Tiere wird auf eine Frage bezogen [[schrenk18 90–91]].",
+    "auftrag": [
+     "20 Minuten",
+     "Untersucht die Streu und ordnet die Blätter nach ihrem Zustand.",
+     "In der Tischgruppe mit vier Aufgaben",
+     "Bilderhilfe auf dem Bogen, Beispielblatt je Fach",
+     "Fertig, wenn in jedem Fach ein Blatt klebt und mindestens zwei Tiere notiert sind.",
+     "Die Nachbargruppe prüft, ob eure Reihenfolge stimmen kann.",
+     "Forscherbogen „Was passiert im Waldboden?“"
+    ]
+   },
+   {
+    "phase": "Zwischensicherung",
+    "min": 12,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Galeriegang",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Lässt die Gruppen ihre Fächer auf den Tischen ausstellen und kurz herumgehen.\nLegt drei Beispiele in die Mitte: „Bringt sie in eine Reihenfolge. Was geschieht zuerst?“\nSammelt die Tiernamen und fragt: „Wo ist der fehlende Teil des Blattes geblieben?“",
+    "kinder": "Vergleichen die Reihenfolgen und begründen: „Zuerst ist das Blatt ganz, dann hat es Löcher, dann bleiben nur die Adern.“\nVermuten: „Die Tiere haben ihn gefressen, der Rest wird Erde.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "die ausgestellten Fächer"
+     },
+     {
+      "typ": "frei",
+      "name": "drei Blätter in unterschiedlichem Zustand"
+     }
+    ],
+    "kommentar": "Die gemeinsame Reihenfolge ordnet die Beobachtungen und führt zur nächsten Frage, was mit den Stoffen aus dem Blatt geschieht."
+   },
+   {
+    "phase": "Erarbeitung des Kreislaufs",
+    "min": 20,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Textarbeit",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Liest mit den Kindern den Infokasten und klärt die Wörter zersetzen und Nährstoffe.\nFragt: „Was passiert mit den Nährstoffen? Wer holt sie sich zurück?“\nGibt Gruppen, die fertig sind, den Auftrag zum Pilzgeflecht.",
+    "kinder": "Lesen den Kasten und unterstreichen, wer das Laub zersetzt.\nSchreiben die Stationen in den Kreislauf und vergleichen mit dem Partner.\nBearbeiten eine oder zwei Sternaufgaben.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "Wortkarten zersetzen, Nährstoffe, Wurzeln, Pilzgeflecht"
+     }
+    ],
+    "kommentar": "Erst nach der Beobachtung bekommt der Vorgang Namen. Die Kreisform zeigt, dass es kein Ende gibt und das neue Blatt wieder fallen wird.",
+    "auftrag": [
+     "16 Minuten",
+     "Schreibe die Stationen in den Kreislauf und löse dann eine Sternaufgabe.",
+     "Zuerst allein, dann mit dem Nachbarkind",
+     "Infokasten, Wortspeicher, Tafelwörter",
+     "Fertig, wenn alle Stationen beschriftet sind und eine Sternaufgabe gelöst ist.",
+     "Fahrt den Kreis mit dem Finger nach und erzählt ihn euch.",
+     "Blatt „Der Kreislauf im Wald“"
+    ]
+   },
+   {
+    "phase": "Sicherung",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Rollenspiel",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Stellt sechs Kinder mit den Stationskarten im Kreis auf, ein Band verbindet sie.\nNimmt die Karte „Bodentiere“ und die Karte „Pilze“ weg und fragt: „Was geschieht jetzt im Kreis?“\nLässt das Band an der Lücke fallen und das Laub am Platz liegen.",
+    "kinder": "Stellen sich nach dem Kreislauf auf und sagen ihre Station in einem Satz.\nBegründen: „Ohne Zersetzer bleibt das Laub liegen, die Nährstoffe kommen nicht zu den Wurzeln zurück.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Stationskarten, ein langes Band, das Laub vom Anfang"
+     }
+    ],
+    "kommentar": "Das Wegnehmen einer Station macht die Abhängigkeit körperlich sichtbar. Die Kinder begründen die Folge, statt sie nur zu hören."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Zielscheibe"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Zeigt die Vermutungen vom Anfang: „Welche trifft zu, was musst du ergänzen?“\nBittet um eine Einschätzung auf der Zielscheibe: „Ich kann den Kreislauf erklären.“\nFragt: „Was heißt das für Laub, das wir beim nächsten Waldgang finden?“",
+    "kinder": "Beantworten die Forscherfrage in zwei Sätzen.\nSetzen einen Punkt auf die Zielscheibe.\nSagen zum Beispiel: „Laub ist kein Müll, es wird gebraucht.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel mit den Vermutungen, Zielscheibe mit Klebepunkten"
+     }
+    ],
+    "kommentar": "Die Rückkehr zur Frage zeigt den Lernzuwachs. Die Antwort „Laub ist kein Müll“ wendet das Gelernte auf das eigene Verhalten an."
+   }
+  ],
+  "material": "Für jede Tischgruppe: Schale mit Laubstreu und etwas Humus aus dem Wald, weißes Tuch, 2 Lupen, 2 Lupenschalen, weiche Pinsel, Klebestreifen, Einweghandschuhe, je Fach ein Beispielblatt, Sammelschale, Forscherbogen „Was passiert im Waldboden?“\nFür jedes Kind: Blatt „Der Kreislauf im Wald“\nFür die Lehrkraft: Korb Waldlaub, Tuch, Stationskarten zum Kreislauf (Laub fällt, Bodentiere, Pilze, Nährstoffe im Boden, Wurzeln, neue Blätter), langes Band, Zielscheibe mit Klebepunkten, Wortkarten zersetzen, Nährstoffe, Wurzeln, Pilzgeflecht\nVorher: Erlaubnis für die Entnahme klären, nur wenig Streu holen, kühl und feucht in einer offenen Schale lagern und am selben oder nächsten Tag zurückbringen.",
+  "notizen": "Didaktischer Schwerpunkt\n– Ein Kern: Bodentiere und Pilze zersetzen das Laub, die Nährstoffe kommen zurück zu den Bäumen. Die Stockwerke und Nahrungsketten sind eigene Stunden.\n– Die Beobachtung an echten Blättern kommt vor dem Schema.\n– Pilze sind keine Pflanzen. Das wird beim Blick auf die weißen Fäden angesprochen.\n\nDifferenzierung\n– Basis: drei Fächer mit Beispielblatt, Bilderhilfe, Wortspeicher, Satzanfänge, feste Aufgabe in der Gruppe.\n– Erweitert: vier eigene Stufen, Pilzgeflecht als Partner der Bäume, Folgen für Tiere, eigene Verhaltensregel.\n– Sprache: Die Wörter zersetzen, Nährstoffe, Streu, Humus und Wurzel stehen mit Bild an der Tafel.\n\nSicherheit\n– Handschuhe tragen oder Hände gründlich waschen, nichts in den Mund nehmen.\n– Keine Pilze anfassen oder probieren, denn der Knollenblätterpilz ist tödlich giftig [[wf 48–49]].\n– Allergien gegen Schimmelpilze vorher erfragen. Tiere nicht drücken und am Ende zurückbringen.\n\nWenn die Zeit knapp wird\n– Die Gruppen untersuchen nur die Blätter, ein Tier je Gruppe reicht. Das Rollenspiel wird durch das Tafelbild ersetzt.",
+  "sachanalyse": "Der Kreislauf im Wald\n– Laub fällt, Bodenlebewesen wie Würmer, Asseln und Pilze zersetzen es, die Nährstoffe gelangen zurück zu den Bäumen [[wf 49]]\n– Unzählige Kleinlebewesen in unseren Wäldern zersetzen die Laub- und Nadelstreu [[tiw 8]]\n– In der Wurzelschicht, dem „Keller“ des Waldes, liegen die Wurzeln aller Pflanzen und leben Regenwürmer und Tausendfüßler [[wf 8–9]]\n– In der Moosschicht wachsen Moose und Pilze, hier leben auch Ameisen, Spinnen und Käfer [[wf 8–9]]\nPilze als Partner der Bäume\n– Das Pilzgeflecht im Boden versorgt die Bäume mit Wasser und Nährstoffen, die Bäume geben dem Pilz Kohlenhydrate [[sglmyk]] [[wf 49]]\n– Diese Symbiose von Pilzen und Wurzeln heißt Mykorrhiza; sie begünstigt die Wasser- und Mineralstoffaufnahme des Baums [[sglmyk]] [[wf 49]]\nWald als Ganzes\n– Unter dem Kronendach entsteht ein eigenes Waldinnenklima: kühler, feuchter und windstiller [[wb 10]]\n– Der Wald reinigt Wasser und Luft, schützt den Boden, erzeugt Sauerstoff, speichert Kohlenstoff, liefert Holz und dient der Erholung [[wf 3]] [[wb 89]] [[tiw 5]]\n– Zu den Waldregeln gehört, die Natur zu bewahren und nichts liegen zu lassen [[wf 10–11]]\nVorwissen der Kinder\n– Schulanfänger wissen über den Wald oft viele Einzelheiten, ordnen sie aber nicht von selbst in Zusammenhänge ein [[schrenk18 90–91]]",
+  "lernvoraussetzungen": "Die Kinder waren schon im Wald und kennen einzelne Tiere wie Regenwurm, Assel und Käfer. Die Stockwerke des Waldes sind bekannt oder lassen sich knapp auffrischen. Versuche in der Gruppe mit festen Aufgaben, der Umgang mit der Lupe und Sachtexte mit wenigen Sätzen sind geübt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "mit der Lupe genau beobachten",
+     "tz": [
+      1
+     ],
+     "kb": "methode"
+    },
+    {
+     "t": "Unterschiede an Blättern beschreiben",
+     "tz": [
+      2
+     ],
+     "kb": "sach"
+    },
+    {
+     "t": "einen kurzen Sachtext lesen und Informationen entnehmen",
+     "tz": [
+      3
+     ],
+     "kb": "methode"
+    },
+    {
+     "t": "Ursache und Folge mit „weil“ verbinden",
+     "tz": [
+      4
+     ],
+     "kb": "sach"
+    },
+    {
+     "t": "in der Gruppe Aufgaben verlässlich übernehmen",
+     "tz": [
+      1
+     ],
+     "kb": "selbst"
+    }
+   ],
+   "vst": [
+    {
+     "t": "Der Wind weht das Laub einfach weg."
+    },
+    {
+     "t": "Pilze sind Pflanzen."
+    },
+    {
+     "t": "Totes Laub und Totholz sind Unordnung, die man aufräumen sollte."
+    },
+    {
+     "t": "Die Erde im Wald war schon immer da."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Bilderhilfe, Beispielblätter und Wortspeicher für Kinder, die Unterstützung brauchen",
+     "art": "diff"
+    },
+    {
+     "t": "Zusatzauftrag zum Pilzgeflecht für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Fachwörter zersetzen und Nährstoffe mit Geste und Bild klären",
+     "art": "sprache"
+    },
+    {
+     "t": "Waldstreu rechtzeitig holen und feucht lagern",
+     "art": "material"
+    },
+    {
+     "t": "Rückgabe der Tiere und Händewaschen fest einplanen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann mit Lupe, weißem Tuch und Pinsel behutsam die Tiere in der Laubstreu untersuchen.",
+   "Der Schüler kann anhand von Löchern, Farbe und Festigkeit nachvollziehbar die gefundenen Blätter nach dem Grad ihrer Zersetzung ordnen.",
+   "Der Schüler kann mit den Stationskärtchen und dem Wortspeicher fachlich richtig den Kreislauf vom fallenden Blatt bis zum neuen Blatt darstellen.",
+   "Der Schüler kann am Kreislaufbild mit eigenen Worten begründen, warum die Bäume ohne Bodentiere und Pilze auf Dauer Nährstoffe verlieren würden."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Forscherbogen: Was passiert im Waldboden?",
+   "s": {
+    "titel": "Was passiert im Waldboden?",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "anw": "Klebe in jedes Fach ein Blatt. Ordne von frisch zu fast verschwunden.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "1: fast ganz",
+       "2: mit Löchern",
+       "3: nur Adern und Krümel"
+      ],
+      [
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 2,
+     "sp": 3,
+     "kopf": true,
+     "zh": 24,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Findet ihr eine Zwischenstufe? Beschreibt sie und sagt, wohin sie gehört.",
+     "loesung": "zum Beispiel: kleine Löcher am Rand, sie gehört zwischen 1 und 2.",
+     "niveau": 3,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "So sehen Bodentiere aus. Schreibt die Namen darunter.",
+     "sym": [
+      "schreiben"
+     ],
+     "modus": "bild",
+     "n": 3,
+     "items": [
+      "Regenwurm",
+      "Kugelassel",
+      "Schnurfüßer"
+     ],
+     "fest": false,
+     "was": "nisthilfe",
+     "pro": 3,
+     "gruppe": "boden",
+     "korr": false,
+     "speicher": true,
+     "pflanze": "stockrose",
+     "zeilen": 2,
+     "loesText": true,
+     "typ": "nuetzlinge",
+     "perm": [
+      1,
+      0,
+      2
+     ],
+     "perm2": [
+      2,
+      1,
+      0
+     ],
+     "mix": [
+      0.4136700592999497,
+      0.37188073285522893,
+      0.9892844515924016,
+      0.9325835179134818,
+      0.4081991056231099,
+      0.04938954269844942,
+      0.3619522389567956,
+      0.7634676819627998,
+      0.8566504894699837,
+      0.20580415293082688,
+      0.011998395896754888,
+      0.4502946801064499,
+      0.7468552193812279,
+      0.7899748448289916,
+      0.9375973004926542,
+      0.46930439756352305,
+      0.7515741082705798,
+      0.15756656886438036,
+      0.0164567368081191,
+      0.6476718767092422,
+      0.7672817754706794,
+      0.6371976311021476,
+      0.8319505732705899,
+      0.32252526623620414,
+      0.6622569609884438,
+      0.3702652920942673,
+      0.6552790495467009,
+      0.5830758326258725,
+      0.07097890498865023,
+      0.14360508650472414
+     ],
+     "_items": [
+      "Regenwurm",
+      "Kugelassel",
+      "Schnurfüßer"
+     ],
+     "_n": 3,
+     "_sig": "[[\"Regenwurm\",\"Kugelassel\",\"Schnurfüßer\"],\"bild\",3,false,\"nisthilfe\",\"boden\"]"
+    },
+    {
+     "anw": "Welche Tiere habt ihr gefunden? Schreibt sie auf und zählt.",
+     "loesung": "Eigene Funde, zum Beispiel: 3 Asseln, 2 Regenwürmer.",
+     "niveau": 0,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Was vermutet ihr: Wohin ist der fehlende Teil der Blätter gekommen?",
+     "loesung": "Tiere und Pilze haben ihn gefressen und zersetzt. Der Rest wird zu Erde.",
+     "niveau": 2,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Der Kreislauf im Wald",
+   "s": {
+    "titel": "Der Kreislauf im Wald",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "titel": "Das passiert im Waldboden",
+     "text": "Im Herbst fällt das Laub. Würmer, Asseln und Pilze zersetzen es. So gelangen die Nährstoffe zurück zu den Bäumen.\nPilzfäden im Boden bringen den Bäumen Wasser und Nährstoffe. Die Bäume geben dem Pilz Kohlenhydrate.",
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Schreibe die Stationen in der richtigen Reihenfolge in den Kreis.",
+     "vorlage": "eigen",
+     "modus": "beschriften",
+     "wortspeicher": true,
+     "mitte": true,
+     "farbig": true,
+     "farbe": "salbei",
+     "mix": [],
+     "lin": "4",
+     "typ": "kreislauf",
+     "eigenSt": "Laub fällt, Tiere und Pilze zersetzen es, Nährstoffe sind im Boden, Wurzeln nehmen sie auf, Neue Blätter wachsen",
+     "anzahl": "5",
+     "titelText": "Waldkreislauf"
+    },
+    {
+     "anw": "Was geschieht, wenn es keine Bodentiere und Pilze gäbe? Begründe.",
+     "loesung": "Das Laub bliebe liegen. Die Nährstoffe kämen nicht zu den Wurzeln zurück, den Bäumen würden sie fehlen.",
+     "niveau": 2,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Im Boden helfen Pilzfäden den Bäumen. Was geben sie dem Baum und was bekommen sie?",
+     "loesung": "Sie bringen dem Baum Wasser und Nährstoffe. Vom Baum bekommen sie Kohlenhydrate.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

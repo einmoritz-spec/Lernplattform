@@ -1,0 +1,551 @@
+{
+ "thema": "deutsch/gedichte",
+ "titel": "Leise, frech, froh: So wird ein Gedicht hörbar",
+ "kurz": "Die Kinder erschließen zwei Gedichte, probieren Sprechweisen aus, setzen Sprechzeichen und tragen in Dreiergruppen mit Souffleur vor.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Die Fachbegriffe Vers, Strophe und Reim beim Lesen von Gedichten verwenden",
+  "grobMeta": {
+   "th": [
+    "sach"
+   ],
+   "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+   "quelle": {
+    "id": "th26-d-textwissen",
+    "t": "Fachbegriffe in der Auseinandersetzung mit Texten und Medien verwenden"
+   }
+  },
+  "grobziel2": "Ein Gedicht nach Vorbereitung sinngestaltend vortragen",
+  "grobMeta2": {
+   "th": [
+    "sach",
+    "methode",
+    "selbst"
+   ],
+   "kb": "Sprechen",
+   "quelle": {
+    "id": "th26-d-praesentieren",
+    "t": "einen selbst gewählten, altersgerechten Text nach Vorbereitung verständlich, flüssig und sinngestaltend vorlesen"
+   }
+  },
+  "kinderziel": "Heute machen wir ein Gedicht so hörbar, dass alle die Stimmung spüren.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Gedicht „Die drei Spatzen“",
+     "mass": "richtig",
+     "inhalt": "die Verse, die Strophen und die Reimwörter",
+     "op": "benennen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Merkkasten auf dem Blatt und zwei gemeinsam gesuchten Reimwörtern",
+     "erw": "mit den Fachwörtern Paarreim und Reimschema aabb"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Blick auf eine Textstelle",
+     "mass": "nachvollziehbar",
+     "inhalt": "die Stimmung eines Gedichts",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+    "diff": {
+     "an": true,
+     "basis": "mit den Wörtern aus dem Wortspeicher (gemütlich, frech, froh, gespannt, leise, fröhlich)",
+     "erw": "mit zwei Textstellen und dem Hinweis, wo sich die Stimmung verändert"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit vier Sprechzeichen",
+     "mass": "passend zur Stimmung",
+     "inhalt": "den Sprechplan für ein gewähltes Gedicht",
+     "op": "gestalten"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "II",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Gedicht „Die drei Spatzen“ und nur zwei Zeichen (Pause und betontes Wort)",
+     "erw": "mit allen vier Zeichen und einer zweiten, bewusst anderen Sprechweise"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach dem Üben in der Dreiergruppe",
+     "mass": "mit Betonung, Pausen, Lautstärke und Tempo",
+     "inhalt": "das gewählte Gedicht",
+     "op": "vortragen"
+    },
+    "th": [
+     "sach",
+     "methode",
+     "selbst"
+    ],
+    "ab": "II",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Blatt in der Hand, abschnittsweise im Wechsel mit dem Partnerkind und mit Hilfe des Souffleurs",
+     "erw": "auswendig und mit Gestik oder Mimik"
+    },
+    "quelle": {
+     "id": "th26-d-praesentieren",
+     "t": "einen selbst gewählten, altersgerechten Text nach Vorbereitung verständlich, flüssig und sinngestaltend vorlesen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Hilfe des Rückmeldebogens",
+     "mass": "an einem Beispiel aus dem Vortrag",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum eine Sprechweise zum Gedicht passt"
+    },
+    "th": [
+     "sozial",
+     "sach"
+    ],
+    "ab": "III",
+    "kb": "Zuhören",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Mir hat gefallen, dass du …“",
+     "erw": "mit einem Tipp: „Probiere einmal, bei … leiser zu sprechen, weil …“"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Aktivierungs- und Hinführungsphase",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vorlesen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Liest „Die drei Spatzen“ zuerst absichtlich eintönig und ohne Pausen vor, dann ein zweites Mal mit Pausen, Flüstern und Betonung.\nFragt: „Was war beim zweiten Mal anders?“\nSammelt an der Tafel die vier Wörter Betonung, Pausen, Lautstärke, Tempo und nennt das Ziel.",
+    "kinder": "Hören zweimal zu und vergleichen.\nAntworten: „Beim zweiten Mal war es leiser, wo die Spatzen schlafen.“ „Ich konnte es mir vorstellen.“\nLesen das Ziel vor.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Gedicht „Die drei Spatzen“ von Christian Morgenstern zum Vorlesen"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel mit den vier Wörtern Betonung, Pausen, Lautstärke, Tempo"
+     }
+    ],
+    "kommentar": "Der Unterschied zwischen den beiden Lesungen macht in einer Minute hörbar, dass die Sprechweise den Sinn trägt. Die vier Wörter bilden das Werkzeug der ganzen Stunde [[kmkdp22 11]].",
+    "kommentarAp": "Ein kleiner Witz beim eintönigen Lesen nimmt die Scheu. Alle können etwas hören, niemand muss Fachwissen haben."
+   },
+   {
+    "phase": "Verstehensphase",
+    "min": 17,
+    "soz": [
+     "ea",
+     "pa",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Textarbeit",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Teilt das Blatt aus. Lässt die Kinder die Augen schließen, liest noch einmal und fragt: „Was siehst du im Kopf?“\nKlärt Haselstrauch, Gepoch und „niemand nicht“.\nFragt nach dem Bearbeiten: „Welche Stimmung hat das Gedicht? Zeig mir die Stelle.“\nSichert an der Tafel: Vers, Strophe, Reim.",
+    "kinder": "Beschreiben ihre Bilder: „Drei Vögel im Schnee, ganz eng.“\nBearbeiten das Blatt und nennen Verse, Strophen und Reimpaare.\nZeigen Belege: „Es ist gemütlich, denn sie rücken zusammen.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Erst die Vorstellungsbilder, dann die Fachwörter: So bleibt das Gedicht Erlebnis und wird nicht gleich zerlegt. Die Stimmung mit einer Stelle zu belegen bereitet die Sprechzeichen vor.",
+    "kommentarAp": "Die stille Vorstellungsminute gibt allen Zeit. Unbekannte Wörter werden ohne Bloßstellen geklärt.",
+    "auftrag": [
+     "17 Minuten",
+     "Lest das Gedicht und löst die Aufgaben.",
+     "Erst allein, dann zu zweit",
+     "Merkkasten auf dem Blatt, Vorlesen in der Lehrergruppe",
+     "Fertig, wenn Aufgabe 1 und 2 gelöst sind.",
+     "Vergleicht zu zweit.",
+     "Blatt „Die drei Spatzen“"
+    ]
+   },
+   {
+    "phase": "Erarbeitungsphase: Sprechweisen ausprobieren",
+    "min": 20,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Vormachen",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Spricht „Und obendrüber, da schneit es, hu!“ frech, müde und zitternd vor und lässt raten.\nErklärt die vier Sprechzeichen am Tafelbild und legt das zweite Gedicht „Er ist’s“ dazu. Jedes Paar wählt ein Gedicht.\nGeht herum und fragt: „Warum gerade hier eine Pause?“",
+    "kinder": "Probieren den Vers in verschiedenen Sprechweisen und erraten die Stimmung.\nWählen ein Gedicht, probieren Verse laut und leise aus und zeichnen ihre Zeichen ein.\nBegründen: „Hier flüstere ich, weil es schneit.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     }
+    ],
+    "kommentar": "Verschiedene Sprechweisen auszuprobieren, wird zum Anlass, über die Deutung nachzudenken [[spin10 198]]. Die Wahl aus zwei Vorschlägen fördert die Freude am Vortragen [[spin10 199]].",
+    "kommentarAp": "Zu zweit traut sich jedes Kind zu experimentieren. Die eigene Wahl gibt Verantwortung und Lust.",
+    "auftrag": [
+     "18 Minuten",
+     "Probiert aus, wie es klingt, und zeichnet eure Sprechzeichen ein.",
+     "Zu zweit",
+     "Zeichenkasten auf dem Blatt, Wortspeicher an der Tafel",
+     "Fertig, wenn euer Gedicht Zeichen hat und jedes Kind es einmal mit den Zeichen gesprochen hat.",
+     "Sprecht es der Nachbargruppe vor und fragt, ob man die Zeichen hört.",
+     "Gedicht wählen und Sprechplan machen"
+    ]
+   },
+   {
+    "phase": "Bewegungspause",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [],
+    "lehrer": "Lässt alle aufstehen und spricht die Spatzenverse im Chor vor: Die Kinder rücken wie die Spatzen zusammen.",
+    "kinder": "Sprechen im Chor, rücken zusammen, zittern bei „hu!“ und recken sich beim Frühlingsruf.",
+    "medien": [],
+    "kommentar": "Die Bewegung prägt Rhythmus und Bild ein und lockert vor dem konzentrierten Üben.",
+    "kommentarAp": "Der Chor schützt jedes Kind, denn niemand spricht allein."
+   },
+   {
+    "phase": "Übungsphase",
+    "min": 20,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Lernwerkstatt",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     4,
+     5
+    ],
+    "lehrer": "Teilt die Rollen Sprecher, Souffleur und Zuhörer zu und zeigt den Rückmeldebogen.\nGeht herum und lobt konkret: „Deine Pause vor hu war spannend.“\nErmutigt Kinder, die auswendig sprechen wollen, ohne es zu verlangen.",
+    "kinder": "Üben zu dritt, wechseln die Rollen und geben Rückmeldung mit dem Bogen.\nDer Souffleur hilft leise, wenn jemand stecken bleibt.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b3"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Der Souffleur nimmt die Angst vor dem Steckenbleiben [[spin10 199]]. Kleine Gruppen geben jedem Kind viele Sprechversuche.",
+    "kommentarAp": "Feste Rollen sorgen für ruhiges Arbeiten. Rückmeldungen beginnen immer mit etwas Gelungenem.",
+    "auftrag": [
+     "20 Minuten",
+     "Übt euren Vortrag und gebt euch Rückmeldung.",
+     "Zu dritt: Sprecher, Souffleur, Zuhörer, dann wechseln",
+     "Sprechplan, Souffleur, Rückmeldebogen",
+     "Fertig, wenn jedes Kind zweimal vorgetragen hat.",
+     "Kreuzt auf dem Bogen an und sagt einen Satz dazu.",
+     "Üben in der Dreiergruppe"
+    ]
+   },
+   {
+    "phase": "Präsentationsphase",
+    "min": 12,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation"
+    ],
+    "tz": [
+     4,
+     5
+    ],
+    "lehrer": "Bittet freiwillige Kinder oder Gruppen vorzutragen. Wer nicht allein möchte, spricht im Chor oder mit Partner.\nFragt danach: „Welche Sprechweise hat zum Gedicht gepasst? Woran hast du das gehört?“",
+    "kinder": "Tragen vor, auch auswendig oder mit verteilten Versen.\nGeben eine Rückmeldung: „Leise bei schneit passt, weil man den Schnee kaum hört.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "kleines Lesepult oder Stuhl als Bühne"
+     }
+    ],
+    "kommentar": "Wer die gleiche Strophe auf zwei Arten hört, erlebt, dass Gedichte verschieden gelesen werden können [[ajum21 4]].",
+    "kommentarAp": "Freiwilligkeit schützt ängstliche Kinder und macht den Auftritt zu etwas Besonderem. Applaus gehört dazu."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3,
+     5
+    ],
+    "lehrer": "Fragt: „Was hat dein Gedicht schöner gemacht?“\nLässt einschätzen: „Ich weiß, wie ich beim Vortragen Stimmung zeigen kann.“\nGibt Ausblick: Wer mag, lernt sein Gedicht auswendig.",
+    "kinder": "Nennen: „Die Pause.“ „Das Flüstern.“\nZeigen mit dem Daumen ihre Einschätzung.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel mit den vier Wörtern"
+     }
+    ],
+    "kommentar": "Die Rückschau auf die vier Werkzeuge verbindet Erleben und Begriff. Die Daumenprobe zeigt, wer beim nächsten Mal noch Unterstützung braucht.",
+    "kommentarAp": "Jedes Kind darf einen kurzen Satz sagen. Zum Schluss bleibt ein gemeinsames Erfolgserlebnis."
+   }
+  ],
+  "material": "Für jedes Kind: Blatt „Die drei Spatzen“, Blatt „Er ist’s“, Rückmeldebogen\nTafel: die vier Wörter Betonung, Pausen, Lautstärke, Tempo und die Sprechzeichen, Wortspeicher zur Stimmung: gemütlich, frech, froh, gespannt, leise, fröhlich\nTimer, ein Stuhl als Bühne, Platz für den Sprechchor",
+  "notizen": "Didaktischer Schwerpunkt\n– Die Kinder nehmen mit: Die Art, wie ich spreche, zeigt die Stimmung eines Gedichts.\n– Beide Gedichte sind gemeinfrei: Christian Morgenstern (1871 bis 1914) und Eduard Mörike (1804 bis 1875).\n– Benotet wird der Vortrag nicht.\n\nDifferenzierung\n– Basis: „Die drei Spatzen“ mit kurzen Strophen, nur zwei Sprechzeichen, Sprechen mit Blatt und im Wechsel mit dem Partnerkind, Satzanfang für die Rückmeldung.\n– Erweitert: „Er ist’s“ ohne Strophen, vier Sprechzeichen, zweite Sprechweise, auswendig mit Gestik.\n– Sprache: Haselstrauch, Gepoch und ahnungsvoll mit Geste oder Bild klären.\n– Kinder mit Sprechängsten sprechen im Chor oder sind Souffleur.\n\nWenn die Zeit knapp wird\n– Die Präsentation wird auf drei Vorträge gekürzt, die anderen folgen als tägliches Gedicht in den nächsten Tagen.",
+  "sachanalyse": "Vortragen und Gestalten\n– Beim Vortragen achten Kinder auf Betonung, Pausen, Lautstärke und Tempo [[kmkdp22 11]]\n– Wird ein Gedicht zuerst laut gelesen, kann die Sprechweise zum Anlass werden, über seine Deutung nachzudenken [[spin10 198]]\n– Ein Souffleur nimmt die Angst, stecken zu bleiben, und die Wahl aus Vorschlägen ist günstig [[spin10 199]]\n– Beim szenischen Lesen teilen Gruppen Strophen oder Verse auf und verabreden Lautstärke und Tempo [[spin10 200]]\nFachbegriffe\n– Ein Vers ist eine Zeile und eine Strophe ein Abschnitt aus mehreren Versen [[dudlyr]]\n– Reim bedeutet gleicher Klang ab dem letzten betonten Vokal [[dudlyr]]\n– Beim Paarreim folgt das Reimschema aabb [[kjmrei]]\n– Rhythmus gestalten beim Vortragen Betonung, Tempo und Pausen [[lhrhy]]\nGedichte erleben\n– Ein Gedicht ist meist in Verse und Strophen gegliedert, es gibt Gedichte mit und ohne Reim [[lhged]]\n– An Gedichten erleben Kinder, dass Texte verschiedene Lesarten haben [[ajum21 4]]\n– Gedichte sollen gelesen, gehört und erlebt werden und nicht nur als Schreibmuster dienen [[ajum21 5]]\n– Für alle Schuljahre haben Erlebnislyrik und Sprachspiele Vorrang, in Klasse 3 und 4 auch Gedichte zum Nachdenken [[reger00 112]]",
+  "lernvoraussetzungen": "Die Kinder können kurze Texte lesen, haben Reime und Lieder gehört und kennen Partner- und Gruppenarbeit. Die Begriffe Vers und Strophe sind teils bekannt, das bewusste Gestalten der Stimme ist für viele neu.",
+  "lv": {
+   "vw": [
+    {
+     "t": "ein Gedicht mit kurzen Versen sinnverstehend lesen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "deutlich sprechen und einander zuhören",
+     "kb": "methode",
+     "tz": [
+      4,
+      5
+     ]
+    },
+    {
+     "t": "zu dritt Rollen verteilen und abwechseln",
+     "kb": "selbst",
+     "tz": [
+      4,
+      5
+     ]
+    },
+    {
+     "t": "Reimwörter an ihrem Klang hören",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Vers und Strophe werden verwechselt."
+    },
+    {
+     "t": "Gedichte werden eintönig und ohne Pausen aufgesagt."
+    },
+    {
+     "t": "Jedes Gedicht muss sich reimen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Kurzes und langes Gedicht zur Wahl anbieten",
+     "art": "diff"
+    },
+    {
+     "t": "Für die Basisgruppe nur zwei Sprechzeichen und Sprechen im Wechsel anbieten",
+     "art": "diff"
+    },
+    {
+     "t": "Schwere Wörter vorab klären",
+     "art": "sprache"
+    },
+    {
+     "t": "Feste Gruppenrollen und eine ruhige Übungsecke vorbereiten",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können am Gedicht „Die drei Spatzen“ richtig die Verse, die Strophen und die Reimwörter benennen.",
+   "Die Schülerinnen und Schüler können mit Blick auf eine Textstelle nachvollziehbar die Stimmung eines Gedichts beschreiben.",
+   "Die Schülerinnen und Schüler können mit vier Sprechzeichen passend zur Stimmung den Sprechplan für ein gewähltes Gedicht gestalten.",
+   "Die Schülerinnen und Schüler können nach dem Üben in der Dreiergruppe mit Betonung, Pausen, Lautstärke und Tempo das gewählte Gedicht vortragen.",
+   "Die Schülerinnen und Schüler können mit Hilfe des Rückmeldebogens an einem Beispiel aus dem Vortrag begründen, warum eine Sprechweise zum Gedicht passt."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Die drei Spatzen",
+   "s": {
+    "titel": "Die drei Spatzen",
+    "groesse": 13,
+    "lin": "3"
+   },
+   "bs": [
+    {
+     "text": "In einem leeren Haselstrauch,\nda sitzen drei Spatzen, Bauch an Bauch.\n\nDer Erich rechts und links der Franz\nund mittendrin der freche Hans.\n\nSie haben die Augen zu, ganz zu,\nund obendrüber, da schneit es, hu!\n\nSie rücken zusammen dicht an dicht.\nSo warm wie der Hans hat’s niemand nicht.\n\nSie hör’n alle drei ihrer Herzlein Gepoch.\nUnd wenn sie nicht weg sind, so sitzen sie noch.\n\nChristian Morgenstern (1871–1914)",
+     "align": "links",
+     "gr": "gross",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "titel": "Merke",
+     "text": "Ein **Vers** ist eine Zeile. Eine **Strophe** ist ein Abschnitt aus mehreren Versen.",
+     "stil": "merk",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Wie viele Strophen hat das Gedicht? Wie viele Verse hat jede Strophe?",
+     "loesung": "5 Strophen, jede hat 2 Verse.",
+     "niveau": 1,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Schreibe zwei Reimpaare aus dem Gedicht auf.",
+     "loesung": "Zum Beispiel: Franz und Hans, zu und hu",
+     "niveau": 1,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Welche Stimmung hat das Gedicht? Schreibe eine Stelle auf, die es zeigt.",
+     "loesung": "gemütlich und warm: „Sie rücken zusammen dicht an dicht.“",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Er ist’s",
+   "s": {
+    "titel": "Er ist’s",
+    "groesse": 13,
+    "lin": "3"
+   },
+   "bs": [
+    {
+     "titel": "Meine Sprechzeichen",
+     "text": "Senkrechter Strich: Pause\nUnterstreichen: Wort betonen\np: leise, f: laut\nl: langsam, s: schnell",
+     "stil": "tipp",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "text": "Frühling lässt sein blaues Band\nWieder flattern durch die Lüfte;\nSüße, wohlbekannte Düfte\nStreifen ahnungsvoll das Land.\nVeilchen träumen schon,\nWollen balde kommen.\nHorch, von fern ein leiser Harfenton!\nFrühling, ja du bist’s!\nDich hab ich vernommen!\n\nEduard Mörike (1804–1875)",
+     "align": "links",
+     "gr": "riesig",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Welche Stimmung hat dieses Gedicht? Wo ändert sie sich?",
+     "loesung": "froh und gespannt, am Ende jubelnd ab „Horch“",
+     "niveau": 2,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "name": "Rückmeldung zum Vortrag",
+   "s": {
+    "titel": "Rückmeldung zum Vortrag",
+    "groesse": 13,
+    "lin": "3"
+   },
+   "bs": [
+    {
+     "thema": "eigen",
+     "form": "smiley",
+     "punkte": false,
+     "name": true,
+     "spalten": 12,
+     "typ": "bewertung",
+     "text": "macht Pausen\nbetont wichtige Wörter\nspricht leise und laut passend\nspricht nicht zu schnell\nman spürt die Stimmung\nist gut zu verstehen"
+    },
+    {
+     "anw": "Mir hat gefallen, dass du … Schreibe den Satz zu Ende und begründe.",
+     "loesung": "Zum Beispiel: … bei „hu!“ gezittert hast, weil es dort kalt ist.",
+     "niveau": 0,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}
