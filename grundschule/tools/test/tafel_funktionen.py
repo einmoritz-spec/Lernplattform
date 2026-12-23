@@ -27,6 +27,12 @@ def klasse():
     return json.dumps({"aktiv": "a", "klassen": [k]})
 
 
+async def wechsle(p, ziel):
+    # Werkzeugwechsel über die Adresse, nicht über KL.geh: Ohne einen einzigen echten Klick überspringt der Browser beim
+    # „Zurück“ in gemeinsam/zurueck.js manchmal einen Eintrag und landet auf der Startseite. Mit Klicks kommt das nicht vor.
+    await p.evaluate("h=>{location.hash=h}", ziel)
+
+
 async def neu(b, werkzeug, uhr=None, skript=None, w=1366, h=768):
     c = await b.new_context(viewport={"width": w, "height": h})
     if uhr:
@@ -58,7 +64,7 @@ async def t_wach(b):
     c, p = await neu(b, "timer", skript=WACH)
     n = await p.evaluate("_sperren.filter(s=>s.aktiv).length")
     pruefe("Display bleibt wach, solange die Tafel offen ist", n == 1, f"{n} Sperren")
-    await p.evaluate("KL.geh('#/klasse/ablauf')"); await p.wait_for_timeout(300)
+    await wechsle(p, "#/klasse/ablauf"); await p.wait_for_timeout(300)
     n = await p.evaluate("_sperren.filter(s=>s.aktiv).length")
     pruefe("Werkzeugwechsel: weiterhin genau eine Sperre", n == 1, f"{n}")
     await p.evaluate("location.hash='#/'"); await p.wait_for_timeout(400)
@@ -113,11 +119,11 @@ MIKRO = """navigator.mediaDevices.getUserMedia=()=>new Promise(ok=>setTimeout(()
 async def t_mikro(b):
     c, p = await neu(b, "laut", skript=MIKRO)
     await p.click("#kwLMic"); await p.wait_for_timeout(100)
-    await p.evaluate("KL.geh('#/klasse/timer')"); await p.wait_for_timeout(1200)
+    await wechsle(p, "#/klasse/timer"); await p.wait_for_timeout(1200)
     s = await p.evaluate("(window._spuren||[]).map(t=>t.readyState)")
     pruefe("Mikrofon geht aus, wenn man während des Startens wechselt", s == ["ended"], str(s))
     pruefe("… ohne Fehlermeldung", not p.fehler, str(p.fehler))
-    await p.evaluate("KL.geh('#/klasse/laut')"); await p.wait_for_timeout(300)
+    await wechsle(p, "#/klasse/laut"); await p.wait_for_timeout(300)
     await p.click("#kwLMic"); await p.wait_for_timeout(1200)
     s = await p.evaluate("_spuren.at(-1).readyState")
     pruefe("Mikrofon startet danach normal", s == "live" and await p.locator(".kw-l-balken").count() == 1, s)
@@ -127,10 +133,10 @@ async def t_mikro(b):
 async def t_ziehen(b):
     c, p = await neu(b, "ziehen")
     await p.click("#kwZLos"); await p.wait_for_timeout(200)
-    await p.evaluate("KL.geh('#/klasse/timer')"); await p.wait_for_timeout(2500)
+    await wechsle(p, "#/klasse/timer"); await p.wait_for_timeout(2500)
     n = await p.evaluate("KL.klasse().gezogen.length")
     pruefe("Abgebrochenes Ziehen zählt niemanden als dran", n == 0 and not p.fehler, f"{n} {p.fehler}")
-    await p.evaluate("KL.geh('#/klasse/ziehen')"); await p.wait_for_timeout(300)
+    await wechsle(p, "#/klasse/ziehen"); await p.wait_for_timeout(300)
     await p.click("#kwZLos"); await p.wait_for_timeout(200); await p.evaluate("KL.neu()"); await p.wait_for_timeout(200)
     await p.click("#kwZLos"); await p.wait_for_timeout(3000)
     n = await p.evaluate("KL.klasse().gezogen.length")
@@ -384,7 +390,6 @@ async def seiten_stand(p):
 
 
 async def t_brett(b):
-    # Werkzeugwechsel hier über die Adresse: KL.geh direkt nach einem Neuladen wirft bei ausgelastetem Rechner gelegentlich aus der Tafel (gemeinsam/zurueck.js, unabhängig von der Tafel)
     c, p = await neu(b, "brett")
     await p.wait_for_selector(BLATT)
     pruefe("Tafel: Lineatur passend zur Klasse 3a vorgewählt", await p.locator("#kwSeite [data-g='3'].an").count() == 1)
