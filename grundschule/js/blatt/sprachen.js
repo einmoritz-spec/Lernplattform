@@ -75,7 +75,7 @@ const saetze = t => norm(t.replace(/\*\*|__|==|\\/g, "")).split(/(?<=[.?!])\s+/)
 AB.uebersetze = (text, code) => {
   const sp = SP[code]; if (!sp || !text) return null;
   if (!datenDa) { AB.sprachDatenLaden(true).catch(() => {}); return null; }
-  const W = woerterbuch(), ganz = W.get(norm(text));
+  const W = woerterbuch(), ganz = W.get(norm(text)) || W.get(norm(text.replace(/\*\*|__|==/g, "")));   // ganze Absätze auch mit Fettmarken finden
   if (ganz?.[code]) return { t: ganz[code], fam: sp.f, rtl: sp.rtl, voll: true };
   const teile = saetze(text).map(s => W.get(s)?.[code] || null);
   if (!teile.some(Boolean)) return null;

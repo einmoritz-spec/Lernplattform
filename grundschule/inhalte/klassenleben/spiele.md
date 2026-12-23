@@ -1629,3 +1629,91 @@ quelle: eigene Spielesammlung „Wahrnehmung – Spielbeschreibungen“
 
 ### Wozu
 - Zahlen in Ziffern zerlegen und richtig aufschreiben
+
+## Montagsmaler {#montagsmaler}
+unter: Kurzspiele
+kurz: Ein Kind zeichnet einen Begriff an die Tafel, die Klasse rät.
+dauer: 5–10
+klassen: 1–4
+sozialform: Plenum
+bewegung: ruhig
+platz: wenig
+material: Tafel, Begriffskarten
+wirkung: aktivierend
+quelle: eigene Ideensammlung „Klassenleben“
+
+### So geht's
+1. Ein Kind zieht eine Karte und zeigt sie niemandem.
+2. Es zeichnet den Begriff an die Tafel, ohne zu sprechen, zu schreiben oder Zahlen zu benutzen.
+3. Wer den Begriff errät, zeichnet als Nächstes.
+
+### Für die Kinder
+- **Zeichne** den Begriff.
+- Nicht sprechen, nicht schreiben!
+- Wer es errät, ist dran.
+
+### Varianten
+- **Zwei Teams** raten abwechselnd, jede Runde dauert eine Minute.
+- **Zum Thema:** nur Begriffe aus der letzten Einheit.
+
+### Wozu
+- Fachwörter wiederholen und sich ein Bild dazu machen.
+
+## Käsekästchen {#kaesekaestchen}
+unter: Kurzspiele
+kurz: Zu zweit abwechselnd Striche ziehen: Wer ein Kästchen schließt, bekommt es.
+dauer: 5–10
+klassen: 2–4
+sozialform: Partnerarbeit
+bewegung: ruhig
+platz: wenig
+material: Karopapier, zwei Stifte in verschiedenen Farben
+wirkung: beruhigend
+quelle: eigene Ideensammlung „Klassenleben“
+
+### So geht's
+1. Auf Karopapier ein Feld umranden, zum Beispiel 6 mal 6 Kästchen.
+2. Abwechselnd zieht jedes Kind einen Strich an einer Kästchenseite.
+3. Wer die vierte Seite schließt, malt das Kästchen in seiner Farbe aus und zieht noch einmal.
+4. Am Ende gewinnt, wer mehr Kästchen hat.
+
+### Für die Kinder
+- Zieh **einen Strich**.
+- Schließt du ein Kästchen, gehört es dir und du bist **noch einmal** dran.
+
+### Varianten
+- **Mit Rechnen:** In jedem Kästchen steht eine Aufgabe. Nur wer sie löst, bekommt das Kästchen.
+
+## Punktequiz {#punktequiz}
+unter: Kurzspiele
+kurz: Teams wählen Fragen nach Thema und Schwierigkeit: Je schwerer, desto mehr Punkte.
+dauer: 15–30
+klassen: 3–4
+sozialform: Gruppenarbeit → Plenum
+bewegung: ruhig
+platz: wenig
+material: Tafelraster, Fragekarten
+wirkung: aktivierend
+quelle: eigene Ideensammlung „Klassenleben“
+
+### So geht's
+1. An die Tafel ein Raster zeichnen: oben drei bis fünf Themen, darunter je 10, 20 und 30 Punkte.
+2. Ein Team wählt ein Feld, zum Beispiel „Wasser für 20“.
+3. Es berät sich kurz und antwortet. Stimmt die Antwort, bekommt es die Punkte.
+4. Stimmt sie nicht, darf das nächste Team antworten.
+5. Das Feld wird gestrichen, dann wählt das nächste Team.
+
+### Für die Kinder
+- Wählt ein **Thema** und **Punkte**.
+- **Beratet** euch leise.
+- Ein Kind antwortet für das Team.
+
+### Varianten
+- **Selbst gemacht:** Die Kinder schreiben die Fragen vorher in Gruppen.
+- **Wiederholung vor dem Test:** Die Themen sind die Lernziele der Einheit.
+
+### Tipps
+- Reihum antwortet immer ein anderes Kind, damit nicht nur die Schnellsten sprechen.
+
+### Wozu
+- Wissen abrufen und wiederholen.

@@ -62,6 +62,7 @@ Das Unterrichtsmaterial der Gedenkstätte zu Kindern und Jugendlichen im Lager i
 
 ## Unterrichtsideen
 - **Meine Orte in Thüringen:** Jedes Kind markiert auf einer Umrisskarte Orte, die es kennt. Gemeinsam sucht die Klasse, was dazwischenliegt, und wiederholt die Aufgabe nach einigen Wochen. So wachsen die einzelnen Ortsinseln zusammen. [[adaerde18 224–225]]
+- **Stumme Karte von Thüringen** (Kl. 4): Mit dem Atlas Erfurt, Weimar, Jena und zwei Städte nach Wahl, drei Flüsse, zwei Stauseen, zwei Berge und den Hainich eintragen und eine Legende anlegen. Bei der Auswertung beschreiben die Kinder die Lage mit Himmelsrichtungen, ohne den Namen zu nennen, und die anderen raten. [[ohne Beleg]]
 - **Thüringenpuzzle:** Die 17 Landkreise [[thheu21 1]] und 5 kreisfreien Städte [[thstatk 1]] ausschneiden, zusammenlegen und den eigenen Kreis farbig hervorheben.
 - **Der Saale nach:** Den längsten Fluss des Landes [[thfluss 1]] auf der physischen Karte verfolgen und Städte und Stauseen am Weg eintragen.
 - **Wappen lesen:** Die acht Sterne zählen, vermuten, wofür sie stehen, und dann den achten Stern klären. [[thwap 1]] Danach entwirft jedes Kind ein Wappen für die Klasse.
