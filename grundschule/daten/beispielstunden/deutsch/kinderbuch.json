@@ -400,7 +400,8 @@
    "s": {
     "titel": "Mein Buch",
     "groesse": 13,
-    "lin": "3"
+    "lin": "3",
+    "klasse": "3"
    },
    "bs": [
     {
@@ -423,7 +424,8 @@
    "s": {
     "titel": "Drei Dinge aus meinem Buch",
     "groesse": 13,
-    "lin": "3"
+    "lin": "3",
+    "klasse": "3"
    },
    "bs": [
     {
@@ -491,7 +493,8 @@
    "s": {
     "titel": "Vorstellen und zuhören",
     "groesse": 13,
-    "lin": "3"
+    "lin": "3",
+    "klasse": "3"
    },
    "bs": [
     {

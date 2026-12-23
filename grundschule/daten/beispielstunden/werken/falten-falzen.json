@@ -420,7 +420,9 @@
    "name": "Bildanleitung: Mein Schatzbecher",
    "s": {
     "titel": "Mein Schatzbecher",
-    "groesse": 15
+    "groesse": 15,
+    "klasse": "2",
+    "lin": "2"
    },
    "bs": [
     {
@@ -498,7 +500,8 @@
    "s": {
     "titel": "Mein Knick und mein Becher",
     "groesse": 15,
-    "lin": "2"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {

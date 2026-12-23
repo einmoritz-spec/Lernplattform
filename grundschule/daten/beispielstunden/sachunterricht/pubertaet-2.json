@@ -385,7 +385,8 @@
    "s": {
     "titel": "Post an die Redaktion",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {
@@ -469,7 +470,8 @@
    "s": {
     "titel": "Die Ratgeber-Redaktion antwortet",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {

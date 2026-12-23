@@ -607,7 +607,8 @@
    "s": {
     "titel": "Unser Quartett im Test",
     "groesse": 15,
-    "lin": "3"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {
@@ -658,7 +659,7 @@
      "loesung": "Alle Karten mischen und verteilen.\nFrage ein Kind nach einer Zahl. Hat es die Karte, bekommst du sie.\nLege vier Karten zur gleichen Zahl ab.",
      "z": 5,
      "niveau": 0,
-     "lin": "3"
+     "lin": "2"
     }
    ]
   }

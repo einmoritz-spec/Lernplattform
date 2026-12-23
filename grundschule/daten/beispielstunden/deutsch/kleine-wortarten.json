@@ -332,7 +332,8 @@
    "s": {
     "titel": "Wo oder wohin?",
     "groesse": 14,
-    "lin": "3"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {
@@ -413,7 +414,8 @@
    "s": {
     "titel": "Im Haus: Wo und wohin?",
     "groesse": 14,
-    "lin": "3"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {

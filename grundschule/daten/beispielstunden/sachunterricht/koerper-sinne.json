@@ -389,7 +389,8 @@
    "s": {
     "titel": "Die geheimen Dosen",
     "groesse": 16,
-    "lin": "1"
+    "lin": "1",
+    "klasse": "1"
    },
    "bs": [
     {
@@ -456,7 +457,8 @@
    "s": {
     "titel": "Meine Sinne",
     "groesse": 16,
-    "lin": "1"
+    "lin": "1",
+    "klasse": "1"
    },
    "bs": [
     {

@@ -413,7 +413,8 @@
    "s": {
     "titel": "Was passiert, wenn etwas klingt?",
     "groesse": 15,
-    "lin": "2"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {
@@ -478,7 +479,8 @@
    "s": {
     "titel": "Was schwingt?",
     "groesse": 15,
-    "lin": "3"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {

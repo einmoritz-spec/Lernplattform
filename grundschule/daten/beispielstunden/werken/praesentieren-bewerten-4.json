@@ -421,7 +421,8 @@
    "s": {
     "titel": "Prüfstelle: die Rassel",
     "groesse": 15,
-    "lin": "4"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {
@@ -503,7 +504,8 @@
    "s": {
     "titel": "Prüfstelle: die Rassel",
     "groesse": 16,
-    "lin": "4"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {

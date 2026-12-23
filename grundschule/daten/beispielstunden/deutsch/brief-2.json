@@ -442,7 +442,8 @@
    "s": {
     "titel": "Gründe auf die Waage",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {
@@ -488,7 +489,8 @@
    "s": {
     "titel": "Unser Brief an die Schulleitung",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {
@@ -562,7 +564,8 @@
    "s": {
     "titel": "Unser Brief an die Schulleitung ★",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {

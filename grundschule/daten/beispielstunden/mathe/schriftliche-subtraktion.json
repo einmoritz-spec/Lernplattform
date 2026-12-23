@@ -474,7 +474,8 @@
    "s": {
     "titel": "Wie viele fehlen noch?",
     "groesse": 13,
-    "lin": "3"
+    "lin": "3",
+    "klasse": "3"
    },
    "bs": [
     {
@@ -545,7 +546,8 @@
    "s": {
     "titel": "Auffüllen mit Sternen",
     "groesse": 13,
-    "lin": "3"
+    "lin": "3",
+    "klasse": "3"
    },
    "bs": [
     {

@@ -429,7 +429,9 @@
    "name": "Ansichtskarten",
    "s": {
     "titel": "Ansichtskarten",
-    "groesse": 15
+    "groesse": 15,
+    "klasse": "2",
+    "lin": "2"
    },
    "bs": [
     {
@@ -470,7 +472,8 @@
    "s": {
     "titel": "Mein Haus aus zwei Richtungen",
     "groesse": 15,
-    "lin": "2"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {

@@ -397,7 +397,8 @@
    "s": {
     "titel": "Wie leuchtet das Lämpchen?",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "3"
    },
    "bs": [
     {
@@ -458,7 +459,8 @@
    "s": {
     "titel": "Leuchtet die Lampe?",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "3"
    },
    "bs": [
     {

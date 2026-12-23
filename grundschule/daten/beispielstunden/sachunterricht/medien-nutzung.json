@@ -285,7 +285,8 @@
    "s": {
     "titel": "Linas Nachmittag",
     "groesse": 15,
-    "lin": "2"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {
@@ -385,7 +386,8 @@
    "s": {
     "titel": "Linas neuer Nachmittag",
     "groesse": 15,
-    "lin": "2"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {

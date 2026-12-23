@@ -325,7 +325,8 @@
    "s": {
     "titel": "Welches Tier ruft da?",
     "groesse": 15,
-    "lin": "3"
+    "lin": "3",
+    "klasse": "3"
    },
    "bs": [
     {
@@ -348,7 +349,8 @@
    "s": {
     "titel": "Mein Tierruf",
     "groesse": 15,
-    "lin": "3"
+    "lin": "3",
+    "klasse": "3"
    },
    "bs": [
     {

@@ -392,7 +392,8 @@
    "s": {
     "titel": "Ist das Glas wirklich leer?",
     "groesse": 13,
-    "lin": "2"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {
@@ -419,7 +420,9 @@
    "id": "b2",
    "name": "Luft braucht Platz",
    "s": {
-    "titel": "Luft braucht Platz"
+    "titel": "Luft braucht Platz",
+    "klasse": "2",
+    "lin": "2"
    },
    "bs": [
     {

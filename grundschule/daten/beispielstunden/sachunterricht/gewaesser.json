@@ -346,7 +346,8 @@
    "s": {
     "titel": "Steht es oder fließt es?",
     "groesse": 14,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "3"
    },
    "bs": [
     {
@@ -443,7 +444,8 @@
    "s": {
     "titel": "Leben im Wasser",
     "groesse": 14,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "3"
    },
    "bs": [
     {

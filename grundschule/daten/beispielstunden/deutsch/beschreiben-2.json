@@ -426,7 +426,9 @@
    "name": "Schrittstreifen mit Lücke",
    "s": {
     "titel": "Unser Kräuterbrot-Plan",
-    "groesse": 16
+    "groesse": 16,
+    "klasse": "2",
+    "lin": "2"
    },
    "bs": [
     {
@@ -514,7 +516,9 @@
    "name": "Eigene Schrittstreifen",
    "s": {
     "titel": "Unser Kräuterbrot-Plan",
-    "groesse": 16
+    "groesse": 16,
+    "klasse": "2",
+    "lin": "2"
    },
    "bs": [
     {

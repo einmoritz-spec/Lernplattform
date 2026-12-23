@@ -443,7 +443,8 @@
    "s": {
     "titel": "Die drei Spatzen",
     "groesse": 13,
-    "lin": "3"
+    "lin": "3",
+    "klasse": "3"
    },
    "bs": [
     {
@@ -492,7 +493,8 @@
    "s": {
     "titel": "Er ist’s",
     "groesse": 13,
-    "lin": "3"
+    "lin": "3",
+    "klasse": "3"
    },
    "bs": [
     {
@@ -525,7 +527,8 @@
    "s": {
     "titel": "Rückmeldung zum Vortrag",
     "groesse": 13,
-    "lin": "3"
+    "lin": "3",
+    "klasse": "3"
    },
    "bs": [
     {

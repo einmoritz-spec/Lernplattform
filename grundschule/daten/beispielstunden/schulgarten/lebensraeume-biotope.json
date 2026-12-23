@@ -390,7 +390,8 @@
    "s": {
     "titel": "Wer wohnt im toten Holz?",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "3"
    },
    "bs": [
     {
@@ -475,7 +476,8 @@
    "s": {
     "titel": "Unsere Bauregeln",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "3"
    },
    "bs": [
     {

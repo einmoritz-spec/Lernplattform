@@ -299,7 +299,8 @@
    "s": {
     "titel": "Die vier Frühstücksbausteine",
     "groesse": 15,
-    "lin": "2"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {
@@ -351,7 +352,7 @@
      "eigenSpalten": "Brot oder Flocken, Obst oder Gemüse, Milchprodukt, Getränk",
      "eigenItems": "Vollkornbrot = 1\nApfel = 2\nKäse = 3\nWasser = 4\nHaferflocken = 1\nGurke = 2\nNaturjoghurt = 3\nungesüßter Tee = 4",
      "typ": "gruppen",
-     "lin": "4"
+     "lin": "2"
     },
     {
      "anw": "Ist Milch ein Getränk zum Durstlöschen? Schreibe ja oder nein.",
@@ -369,7 +370,8 @@
    "s": {
     "titel": "Brotdosen-Check",
     "groesse": 15,
-    "lin": "2"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {

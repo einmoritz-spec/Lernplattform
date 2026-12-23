@@ -393,7 +393,9 @@
    "name": "Expertenkarten: Wer hilft in Lindenbach?",
    "s": {
     "titel": "Expertenkarten",
-    "groesse": 13
+    "groesse": 13,
+    "klasse": "3",
+    "lin": "3"
    },
    "bs": [
     {
@@ -444,7 +446,8 @@
    "s": {
     "titel": "Hochwasser in Lindenbach",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "3"
    },
    "bs": [
     {

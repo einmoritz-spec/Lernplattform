@@ -462,7 +462,8 @@
    "s": {
     "titel": "Experten A: Tauschen",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {
@@ -553,7 +554,8 @@
    "s": {
     "titel": "Experten B: Auffüllen",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {
@@ -606,7 +608,8 @@
    "s": {
     "titel": "Experten C: Erweitern",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {

@@ -132,8 +132,21 @@ window.BSP = (() => {
     for (const x of lv.vst || []) if (x.b) F([...erlaubt].some(m => m === [x.b[0], x.b[1]].filter(Boolean).join(" ")), `lv.vst: Quelle ${x.b} steht nicht auf der Themenseite`);
     F(lv.kons?.filter(x => x.art === "diff").length >= 2, "lv.kons: mindestens 2 Folgen mit art „diff“"); for (const x of lv.kons || []) F(["diff", "sprache", "material", "methode", "orga"].includes(x.art), `lv.kons: art „${x.art}“ ungültig`);
     for (const x of pl.lv?.vw || []) F(!x.kb || ["sach", "methode", "selbst"].includes(x.kb), `lv.vw: kb „${x.kb}“ gibt es nicht (sach, methode, selbst)`);
-    F(/Differenzierung/.test(pl.notizen || ""), "notizen: Abschnitt „Differenzierung“ fehlt"); F(voll(pl.material), "material fehlt"); F(voll(pl.lernvoraussetzungen), "lernvoraussetzungen fehlen");
+    W(!/^Differenzierung/m.test(pl.notizen || ""), "notizen: Differenzierung gehört nach dida.diff"); W((pl.notizen || "").length <= 1200, "notizen: länger als 1200 Zeichen, Wortlaut gehört auf Karten und Texte, Begründungen nach dida"); F(voll(pl.material), "material fehlt"); F(voll(pl.lernvoraussetzungen), "lernvoraussetzungen fehlen");
+    /* Didaktische Reserve: eigene Zeile unter dem Verlauf, zählt nicht zur Dauer */
+    const R = pl.reserve; F(R, "reserve (didaktische Reserve) fehlt"); if (R) { for (const x of ["lehrer", "kinder", "kommentar"]) F(voll(R[x]), `reserve: ${x} fehlt`); F(R.min >= 3 && R.min <= 15, "reserve: min 3 bis 15"); F(R.soz?.length && R.soz.every(y => ["kl", "ea", "pa", "ga"].includes(y)), "reserve: soz ungültig"); F(!R.ort || ORTE.includes(R.ort), "reserve: ort unbekannt"); F(R.methoden?.length && R.methoden.every(gibt), "reserve: methoden fehlen oder gibt es nicht"); F(R.tz?.length && R.tz.every(y => y >= 1 && y <= Z.length), "reserve: tz fehlt oder zeigt auf kein Teilziel");
+      for (const m of R.medien || []) F(m.typ === "karten" ? (pl.karten || []).some(y => y.id === m.ref) : m.typ === "blatt" ? blaetter.has(m.ref) : voll(m.name), `reserve: Material ${m.ref || m.name} fehlt`); }
+    /* Didaktische Überlegungen: jedes Feld begründet diese Stunde */
+    const D = pl.dida || {}, soll = PlanDida.felder(fach); for (const [q, n] of soll) { const x = String(D[q] || ""); F(x.trim().length >= 120, `dida.${q} (${n}): fehlt oder ist kürzer als 120 Zeichen`); W(x.length <= 900, `dida.${q}: länger als 900 Zeichen`); } for (const q of Object.keys(D)) F(soll.some(x => x[0] === q), `dida.${q} gibt es für dieses Fach nicht`);
+    for (const [aid, a] of Object.entries(andere || {})) for (const [q, x] of Object.entries(a.plan?.dida || {})) F(!D[q] || D[q].trim() !== String(x).trim(), `dida.${q} ist wörtlich wie in ${aid}`);
+    /* Aktueller Thüringer Lehrplan: Wer nur ihn eingeschaltet hat, muss einen Bezug sehen */
+    const neuTh = i => { const q = PL.C.Z.knoten[i]; return q?.land === "th" && !String(q.key).includes("~"); }; if ((t.lehrplan || []).some(neuTh)) F(neuTh(pl.grobMeta?.quelle?.id) || fach === "deutsch" && neuTh(pl.grobMeta2?.quelle?.id), "grobMeta.quelle: Das Thema hat einen Knoten im aktuellen Thüringer Lehrplan, bitte diesen nehmen"); F((t.lehrplan || []).filter(neuTh).every(i => !(pl.bezugAus || []).includes(i)) || (t.lehrplan || []).filter(neuTh).some(i => !(pl.bezugAus || []).includes(i)), "bezugAus blendet alle aktuellen Thüringer Bezüge aus");
     /* Arbeitsblätter */
+    F(Array.isArray(b.blaetter), "blaetter fehlt (leere Liste, wenn die Stunde kein Blatt braucht)");
+    /* Lineatur wie in den Heften der Klassenstufe; Häuser am Zeilenanfang nur in Klasse 1 */
+    const LIN = { 1: ["1"], 2: ["2"], 3: ["3", "4"], 4: ["4", "5"] }[b.klasse] || [], linOk = l => LIN.includes(String(l)) || ["k5", "k7", "0"].includes(String(l));
+    for (const x of b.blaetter || []) { F(String(x.s?.klasse) === String(b.klasse), `Blatt ${x.id}: s.klasse muss „${b.klasse}“ sein`); F(linOk(x.s?.lin), `Blatt ${x.id}: s.lin „${x.s?.lin ?? "fehlt"}“ passt nicht zu Klasse ${b.klasse} (${LIN.join(" oder ")}; Karo oder „0“ gehen immer)`); if (+b.klasse > 1) F(x.s?.haus !== true && x.s?.haus !== "an" && !(x.bs || []).some(y => y.haus === "an"), `Blatt ${x.id}: Schreibhäuser nur in Klasse 1`);
+      (x.bs || []).forEach((y, i) => { if (y.lin) F(linOk(y.lin), `Blatt ${x.id}, Baustein ${i + 1} (${y.typ}): lin „${y.lin}“ passt nicht zu Klasse ${b.klasse}`); }); }
     F(weitere || (b.blaetter || []).length >= 1, "kein Arbeitsblatt");
     /* Weitere Stunden: anderer Kern, anderer Weg als jede andere Stunde des Themas */
     if (weitere) for (const [aid, a] of Object.entries(andere || {})) {
@@ -146,7 +159,7 @@ window.BSP = (() => {
       W((P[0]?.methoden || []).join() !== (a.plan.phasen[0].methoden || []).join(), `Einstieg mit denselben Methoden wie in ${aid}`);
     }
     for (const x of b.blaetter || []) {
-      const n = `Blatt ${x.id}`; F(voll(x.name), n + ": name fehlt"); F(voll(x.s?.titel), n + ": s.titel fehlt"); const d0 = ABSpeicher.leer().s; for (const y of Object.keys(x.s || {})) F(y in d0, `${n}: Einstellung s.${y} gibt es nicht`);
+      const n = `Blatt ${x.id}`; F(voll(x.name), n + ": name fehlt"); F(voll(x.s?.titel), n + ": s.titel fehlt"); const d0 = ABSpeicher.leer().s; for (const y of Object.keys(x.s || {})) F(y in d0 || ["klasse", "haus", "band"].includes(y), `${n}: Einstellung s.${y} gibt es nicht`);
       let ok = true; (x.bs || []).forEach((y, i) => { const B = AB.B[y.typ], m = `${n}, Baustein ${i + 1} (${y.typ})`; if (!B) { ok = false; f.push(m + ": gibt es nicht"); return; } F(!WEG.includes(y.typ) && !SCHWACH[y.typ]?.includes(y.modus), m + ": wird nicht mehr angeboten");
         F(!(y.typ === "gruppen" && y.vorlage === "eigen" && !y.items?.length), m + ": eigene Vorlage braucht items, sonst bleibt die Tabelle leer");
         const da = { ...neu(y.typ), ...y }, fl = felder(B, da), erl = new Set([...Object.keys(neu(y.typ)), ...fl.map(q => q.k), "typ", "breite", "auf", "titel", "stil", "schrift", "groesse", "seed", "niveau", "bf", "items", "reihe", "mix", "sym"]); for (const q of Object.keys(y)) W(q[0] === "_" || erl.has(q) || new RegExp(`\\b${q}\\b`).test(CODE), `${m}: Feld „${q}“ ist unbekannt`);

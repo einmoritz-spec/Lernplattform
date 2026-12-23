@@ -613,7 +613,8 @@
    "s": {
     "titel": "Unser Strandschild",
     "groesse": 15,
-    "lin": "2"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {
@@ -631,7 +632,7 @@
      "anw": "Schreibe zwei Regeln unter dein Schild.",
      "loesung": "Bleib weit weg. Nimm den Hund an die Leine.",
      "z": 2,
-     "lin": "3"
+     "lin": "2"
     },
     {
      "typ": "aufgabe",
@@ -639,7 +640,7 @@
      "loesung": "Bleib weit weg, weil das Junge auf seine Mutter wartet.",
      "niveau": 3,
      "z": 2,
-     "lin": "3"
+     "lin": "2"
     }
    ]
   }

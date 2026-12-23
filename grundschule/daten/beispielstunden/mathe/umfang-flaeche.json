@@ -352,7 +352,8 @@
    "s": {
     "titel": "Zwölf Stäbchen, drei Gehege",
     "groesse": 13,
-    "lin": "k5"
+    "lin": "k5",
+    "klasse": "4"
    },
    "bs": [
     {
@@ -430,7 +431,8 @@
    "s": {
     "titel": "Umfang oder Flächeninhalt?",
     "groesse": 13,
-    "lin": "k5"
+    "lin": "k5",
+    "klasse": "4"
    },
    "bs": [
     {

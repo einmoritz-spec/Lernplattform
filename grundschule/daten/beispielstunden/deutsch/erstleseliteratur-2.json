@@ -445,7 +445,8 @@
    "s": {
     "titel": "Leicht oder schwer?",
     "groesse": 15,
-    "lin": "2"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {
@@ -478,7 +479,8 @@
    "s": {
     "titel": "Unsere Schreibstreifen",
     "groesse": 15,
-    "lin": "2"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {

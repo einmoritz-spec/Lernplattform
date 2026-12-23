@@ -442,7 +442,8 @@
    "s": {
     "titel": "Mein Spannungsplan",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {
@@ -515,7 +516,8 @@
    "s": {
     "titel": "Meine Geschichte",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {
@@ -554,7 +556,8 @@
    "s": {
     "titel": "Textlupe: Ist es spannend?",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {

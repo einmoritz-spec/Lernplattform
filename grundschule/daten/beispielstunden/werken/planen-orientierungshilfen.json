@@ -410,7 +410,8 @@
    "s": {
     "titel": "Mein Namensaufsteller: die Planungsunterlagen",
     "groesse": 14,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "3"
    },
    "bs": [
     {
@@ -496,7 +497,9 @@
    "name": "Schrittkarten zum Ausschneiden",
    "s": {
     "titel": "Schrittkarten: In welcher Reihenfolge?",
-    "groesse": 14
+    "groesse": 14,
+    "klasse": "3",
+    "lin": "3"
    },
    "bs": [
     {
@@ -523,7 +526,8 @@
    "s": {
     "titel": "Mein Arbeitsablaufplan",
     "groesse": 14,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "3"
    },
    "bs": [
     {

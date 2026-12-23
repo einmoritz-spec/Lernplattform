@@ -458,7 +458,8 @@
    "s": {
     "titel": "Geld gerecht verteilen",
     "groesse": 13,
-    "lin": "k5"
+    "lin": "k5",
+    "klasse": "4"
    },
    "bs": [
     {
@@ -592,7 +593,8 @@
    "s": {
     "titel": "Timo und Aiko teilen 852 durch 3",
     "groesse": 13,
-    "lin": "k5"
+    "lin": "k5",
+    "klasse": "4"
    },
    "bs": [
     {
@@ -644,7 +646,8 @@
    "s": {
     "titel": "Schriftlich dividieren",
     "groesse": 13,
-    "lin": "k5"
+    "lin": "k5",
+    "klasse": "4"
    },
    "bs": [
     {

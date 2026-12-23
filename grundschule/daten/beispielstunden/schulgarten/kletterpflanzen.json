@@ -294,7 +294,9 @@
    "name": "Womit hält sie sich fest? Fotos und Erklärungen",
    "s": {
     "titel": "Womit hält sie sich fest?",
-    "groesse": 13
+    "groesse": 13,
+    "klasse": "3",
+    "lin": "3"
    },
    "bs": [
     {
@@ -353,7 +355,8 @@
    "s": {
     "titel": "Die richtige Kletterhilfe",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "3"
    },
    "bs": [
     {

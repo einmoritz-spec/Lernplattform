@@ -374,7 +374,8 @@
    "s": {
     "titel": "Wo wohnt welches s?",
     "groesse": 14,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "3"
    },
    "bs": [
     {
@@ -439,7 +440,8 @@
    "s": {
     "titel": "Garten-Sätze",
     "groesse": 14,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "3"
    },
    "bs": [
     {

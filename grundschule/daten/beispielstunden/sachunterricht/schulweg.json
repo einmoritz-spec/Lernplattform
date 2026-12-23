@@ -365,7 +365,8 @@
    "s": {
     "titel": "So gehe ich hinüber",
     "groesse": 16,
-    "lin": "2"
+    "lin": "1",
+    "klasse": "1"
    },
    "bs": [
     {
@@ -407,7 +408,7 @@
      "loesung": "Bei A stehen Autos. Man sieht nichts.",
      "niveau": 3,
      "z": 1,
-     "lin": "4",
+     "lin": "1",
      "typ": "aufgabe"
     }
    ]

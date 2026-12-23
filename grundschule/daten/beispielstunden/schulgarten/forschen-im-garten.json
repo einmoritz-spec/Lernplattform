@@ -402,7 +402,8 @@
    "s": {
     "titel": "Schneiden oder lassen?",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {
@@ -447,7 +448,8 @@
    "s": {
     "titel": "Planen wie Forscher",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {
@@ -525,7 +527,8 @@
    "s": {
     "titel": "Unser Versuchstagebuch",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {

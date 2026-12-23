@@ -368,7 +368,9 @@
      "datum": false,
      "klasse": false,
      "nr": false
-    }
+    },
+    "klasse": "1",
+    "lin": "1"
    },
    "bs": [
     {
@@ -514,7 +516,9 @@
      "datum": false,
      "klasse": false,
      "nr": false
-    }
+    },
+    "klasse": "1",
+    "lin": "1"
    },
    "bs": [
     {
@@ -627,7 +631,9 @@
      "klasse": false,
      "nr": false
     },
-    "seitenzahl": false
+    "seitenzahl": false,
+    "klasse": "1",
+    "lin": "1"
    },
    "bs": [
     {

@@ -404,7 +404,8 @@
    "s": {
     "titel": "Startklar?",
     "groesse": 14,
-    "lin": "3"
+    "lin": "3",
+    "klasse": "3"
    },
    "bs": [
     {
@@ -498,7 +499,9 @@
    "name": "Rezept Knabbergemüse",
    "s": {
     "titel": "Unser Knabbergemüse",
-    "groesse": 14
+    "groesse": 14,
+    "klasse": "3",
+    "lin": "3"
    },
    "bs": [
     {
@@ -517,7 +520,9 @@
    "name": "Rezept Schnittlauchquark",
    "s": {
     "titel": "Unser Schnittlauchquark",
-    "groesse": 14
+    "groesse": 14,
+    "klasse": "3",
+    "lin": "3"
    },
    "bs": [
     {

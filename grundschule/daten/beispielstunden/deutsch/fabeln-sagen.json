@@ -359,7 +359,8 @@
    "s": {
     "titel": "Der Löwe und die Maus",
     "groesse": 13,
-    "lin": "3"
+    "lin": "3",
+    "klasse": "3"
    },
    "bs": [
     {
@@ -411,7 +412,8 @@
    "s": {
     "titel": "Was lernen wir daraus?",
     "groesse": 13,
-    "lin": "3"
+    "lin": "3",
+    "klasse": "3"
    },
    "bs": [
     {

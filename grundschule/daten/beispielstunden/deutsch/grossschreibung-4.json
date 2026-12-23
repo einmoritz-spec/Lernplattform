@@ -370,7 +370,8 @@
    "s": {
     "titel": "Bandwurmbrief 1",
     "groesse": 16,
-    "lin": "2"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {
@@ -438,7 +439,8 @@
    "s": {
     "titel": "Bandwurmbrief 2",
     "groesse": 16,
-    "lin": "2"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {

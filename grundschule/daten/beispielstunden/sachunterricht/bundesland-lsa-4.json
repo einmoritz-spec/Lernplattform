@@ -549,7 +549,8 @@
    "s": {
     "titel": "Vom Loch zum See",
     "groesse": 15,
-    "lin": "3"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {
@@ -585,14 +586,14 @@
      "typ": "aufgabe",
      "anw": "Male in jedes Feld, wie es aussah. Schreibe dann dazu.",
      "z": 3,
-     "lin": "3",
+     "lin": "2",
      "loesung": "Zuerst war hier Land mit Häusern. Dann wurde Kohle geholt. Heute ist dort ein See."
     },
     {
      "typ": "aufgabe",
      "anw": "Ich wünsche mir am See … , weil …",
      "z": 2,
-     "lin": "3",
+     "lin": "2",
      "loesung": "Ich wünsche mir am See einen Weg, weil man dort spazieren kann."
     },
     {
@@ -600,7 +601,7 @@
      "anw": "Wer freut sich heute über den See? Wer hatte früher dort etwas anderes?",
      "niveau": 3,
      "z": 2,
-     "lin": "3",
+     "lin": "2",
      "loesung": "Badegäste freuen sich. Früher hatten Menschen dort Häuser oder Felder."
     }
    ]

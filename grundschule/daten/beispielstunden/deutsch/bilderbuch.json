@@ -392,7 +392,8 @@
    "s": {
     "titel": "Tom räumt auf",
     "groesse": 15,
-    "lin": "2"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {
@@ -483,7 +484,8 @@
    "s": {
     "titel": "Mein Bild weiß mehr",
     "groesse": 15,
-    "lin": "2"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {

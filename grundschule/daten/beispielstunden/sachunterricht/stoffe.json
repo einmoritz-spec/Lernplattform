@@ -345,7 +345,8 @@
    "s": {
     "titel": "Woraus ist das?",
     "groesse": 16,
-    "lin": "1"
+    "lin": "1",
+    "klasse": "1"
    },
    "bs": [
     {
@@ -451,7 +452,8 @@
    "s": {
     "titel": "Material-Detektive",
     "groesse": 16,
-    "lin": "1"
+    "lin": "1",
+    "klasse": "1"
    },
    "bs": [
     {

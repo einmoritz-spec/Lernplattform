@@ -405,7 +405,9 @@
    "name": "Fliesenjagd",
    "s": {
     "titel": "Fliesenjagd",
-    "groesse": 15
+    "groesse": 15,
+    "klasse": "2",
+    "lin": "2"
    },
    "bs": [
     {

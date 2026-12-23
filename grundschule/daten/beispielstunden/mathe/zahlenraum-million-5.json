@@ -397,10 +397,26 @@
     "stufe": "",
     "saetze": 1,
     "liste": [
-     {"v":"Rund 300 Kinder beim Sportfest","r":"","bild":""},
-     {"v":"Es waren 297.","r":"","bild":""},
-     {"v":"Nein, 340.","r":"","bild":""},
-     {"v":"Ich habe 251 gezählt.","r":"","bild":""}
+     {
+      "v": "Rund 300 Kinder beim Sportfest",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Es waren 297.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Nein, 340.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ich habe 251 gezählt.",
+      "r": "",
+      "bild": ""
+     }
     ]
    },
    {
@@ -417,10 +433,26 @@
     "stufe": "",
     "saetze": 3,
     "liste": [
-     {"v":"Sponsorenlauf: 468 Runden gelaufen","r":"","bild":""},
-     {"v":"Herbstaktion: 735 Kastanien gesammelt","r":"","bild":""},
-     {"v":"Schulfest: 614 Besucher","r":"","bild":""},
-     {"v":"Lesewoche: 889 Seiten gelesen","r":"","bild":""}
+     {
+      "v": "Sponsorenlauf: 468 Runden gelaufen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Herbstaktion: 735 Kastanien gesammelt",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Schulfest: 614 Besucher",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Lesewoche: 889 Seiten gelesen",
+      "r": "",
+      "bild": ""
+     }
     ]
    }
   ]
@@ -431,7 +463,9 @@
    "name": "Redaktionsbogen",
    "s": {
     "titel": "Redaktionsbogen",
-    "groesse": 13
+    "groesse": 13,
+    "klasse": "3",
+    "lin": "3"
    },
    "bs": [
     {
@@ -546,7 +580,9 @@
    "name": "Unsere Meldung",
    "s": {
     "titel": "Unsere Meldung",
-    "groesse": 14
+    "groesse": 14,
+    "klasse": "3",
+    "lin": "3"
    },
    "bs": [
     {

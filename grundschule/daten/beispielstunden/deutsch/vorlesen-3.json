@@ -511,7 +511,9 @@
    "name": "Leo im Radio",
    "s": {
     "titel": "Leo im Radio",
-    "groesse": 16
+    "groesse": 16,
+    "klasse": "1",
+    "lin": "1"
    },
    "bs": [
     {
@@ -545,7 +547,9 @@
    "name": "Leo im Radio ★",
    "s": {
     "titel": "Leo im Radio ★",
-    "groesse": 16
+    "groesse": 16,
+    "klasse": "1",
+    "lin": "1"
    },
    "bs": [
     {

@@ -343,7 +343,9 @@
    "name": "Satzbaustelle",
    "s": {
     "titel": "Satzbaustelle",
-    "groesse": 14
+    "groesse": 14,
+    "klasse": "4",
+    "lin": "4"
    },
    "bs": [
     {
@@ -384,7 +386,8 @@
    "s": {
     "titel": "Grund gesucht",
     "groesse": 14,
-    "lin": "3"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {

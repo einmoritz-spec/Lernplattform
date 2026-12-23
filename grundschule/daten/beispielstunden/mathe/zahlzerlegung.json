@@ -407,7 +407,9 @@
    "name": "Forscherblatt: Ich zerlege die 7",
    "s": {
     "titel": "Ich zerlege die 7",
-    "groesse": 16
+    "groesse": 16,
+    "klasse": "1",
+    "lin": "1"
    },
    "bs": [
     {
@@ -491,7 +493,9 @@
    "name": "Zerlegungshäuser",
    "s": {
     "titel": "Zerlegungshäuser",
-    "groesse": 16
+    "groesse": 16,
+    "klasse": "1",
+    "lin": "1"
    },
    "bs": [
     {
@@ -678,7 +682,9 @@
      "klasse": false,
      "nr": false
     },
-    "seitenzahl": false
+    "seitenzahl": false,
+    "klasse": "1",
+    "lin": "1"
    },
    "bs": [
     {

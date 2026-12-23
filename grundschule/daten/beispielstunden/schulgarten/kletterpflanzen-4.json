@@ -519,7 +519,9 @@
    "name": "Kühle Wand?",
    "s": {
     "titel": "Hält eine grüne Wand kühler?",
-    "groesse": 13
+    "groesse": 13,
+    "klasse": "4",
+    "lin": "4"
    },
    "bs": [
     {

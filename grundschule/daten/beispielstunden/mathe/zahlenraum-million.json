@@ -369,7 +369,8 @@
    "s": {
     "titel": "Immer die Mitte",
     "groesse": 13,
-    "lin": "3"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {
@@ -434,7 +435,8 @@
    "s": {
     "titel": "Zahlen finden ihren Platz",
     "groesse": 13,
-    "lin": "3"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {
@@ -499,7 +501,9 @@
      "klasse": false,
      "nr": false
     },
-    "seitenzahl": false
+    "seitenzahl": false,
+    "klasse": "4",
+    "lin": "4"
    },
    "bs": [
     {

@@ -331,7 +331,9 @@
    "name": "Befehlskarten zum Ausschneiden",
    "s": {
     "titel": "Unsere Roboter-Befehle",
-    "groesse": 16
+    "groesse": 16,
+    "klasse": "2",
+    "lin": "2"
    },
    "bs": [
     {
@@ -359,7 +361,8 @@
    "s": {
     "titel": "Unser Tanz-Roboter",
     "groesse": 15,
-    "lin": "4"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {

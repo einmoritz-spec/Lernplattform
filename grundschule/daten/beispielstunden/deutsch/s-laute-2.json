@@ -368,7 +368,8 @@
    "s": {
     "titel": "Familienkarten zum Ausschneiden",
     "groesse": 14,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {
@@ -387,7 +388,8 @@
    "s": {
     "titel": "Unsere Wortfamilie",
     "groesse": 14,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {

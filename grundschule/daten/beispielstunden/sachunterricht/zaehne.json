@@ -333,7 +333,8 @@
    "s": {
     "titel": "Jeder Zahn hat seine Aufgabe",
     "groesse": 15,
-    "lin": "2"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {
@@ -402,7 +403,8 @@
    "s": {
     "titel": "Meine Zähne",
     "groesse": 15,
-    "lin": "2"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {

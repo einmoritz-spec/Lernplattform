@@ -429,7 +429,8 @@
    "s": {
     "titel": "Unsere Umfrage",
     "groesse": 15,
-    "lin": "4"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {
@@ -512,7 +513,8 @@
    "s": {
     "titel": "Die Klasse nebenan",
     "groesse": 15,
-    "lin": "4"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {

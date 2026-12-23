@@ -445,7 +445,9 @@
    "name": "Apfelringe herstellen",
    "s": {
     "titel": "Apfelringe herstellen",
-    "groesse": 14
+    "groesse": 14,
+    "klasse": "4",
+    "lin": "4"
    },
    "bs": [
     {
@@ -534,7 +536,8 @@
    "s": {
     "titel": "Frisch oder getrocknet?",
     "groesse": 14,
-    "lin": "3"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {
@@ -619,7 +622,8 @@
    "s": {
     "titel": "Wohin mit der Ernte?",
     "groesse": 14,
-    "lin": "3"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {

@@ -438,7 +438,9 @@
    "name": "Szenenkarten: Der rote Drachen",
    "s": {
     "titel": "Der rote Drachen",
-    "groesse": 16
+    "groesse": 16,
+    "klasse": "2",
+    "lin": "2"
    },
    "bs": [
     {
@@ -458,7 +460,8 @@
    "s": {
     "titel": "Meine Figur",
     "groesse": 15,
-    "lin": "2"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {

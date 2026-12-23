@@ -469,7 +469,8 @@
    "s": {
     "titel": "Mein Packzettel",
     "groesse": 14,
-    "lin": "3"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {
@@ -502,7 +503,8 @@
    "s": {
     "titel": "Mein Packzettel",
     "groesse": 14,
-    "lin": "3"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {

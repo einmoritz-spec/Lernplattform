@@ -284,7 +284,8 @@
    "s": {
     "titel": "Schau hinein!",
     "groesse": 14,
-    "lin": "3"
+    "lin": "3",
+    "klasse": "3"
    },
    "bs": [
     {
@@ -345,7 +346,9 @@
    "name": "Merkkarte: Drei Gruppen",
    "s": {
     "titel": "Merkkarte",
-    "groesse": 15
+    "groesse": 15,
+    "klasse": "3",
+    "lin": "3"
    },
    "bs": [
     {
@@ -377,7 +380,8 @@
    "s": {
     "titel": "Sortiere die Früchte",
     "groesse": 14,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "3"
    },
    "bs": [
     {

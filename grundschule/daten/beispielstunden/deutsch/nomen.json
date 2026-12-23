@@ -379,7 +379,8 @@
    "s": {
     "titel": "Nomen-Detektive",
     "groesse": 15,
-    "lin": "2"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {
@@ -554,7 +555,8 @@
    "s": {
     "titel": "Nomen-Profis",
     "groesse": 15,
-    "lin": "2"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {

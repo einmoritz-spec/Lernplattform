@@ -529,7 +529,8 @@
    "s": {
     "titel": "Nah oder fern?",
     "groesse": 15,
-    "lin": "3"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {
@@ -587,14 +588,14 @@
      "anw": "Vergleiche zwei Orte. Schreibe: … ist näher an unserer Schule als … .",
      "loesung": "Ein richtiger Satz passt zu den Fäden der Gruppe.",
      "z": 2,
-     "lin": "3"
+     "lin": "2"
     },
     {
      "typ": "aufgabe",
      "anw": "Ordne alle sechs Orte. Beginne mit dem nächsten.",
      "loesung": "Die Reihenfolge entspricht den Fadenlängen.",
      "z": 3,
-     "lin": "3",
+     "lin": "2",
      "niveau": 3
     },
     {
@@ -602,7 +603,7 @@
      "anw": "Wohin möchtest du fahren? Schreibe: Ich fahre gern nach … .",
      "loesung": "Freie Wahl.",
      "z": 2,
-     "lin": "3"
+     "lin": "2"
     }
    ]
   }

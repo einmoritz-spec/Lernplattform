@@ -320,7 +320,8 @@
    "s": {
     "titel": "Was zieht ein Magnet an?",
     "groesse": 15,
-    "lin": "2"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {
@@ -350,7 +351,8 @@
    "s": {
     "titel": "Münzen am Magneten",
     "groesse": 15,
-    "lin": "2"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {

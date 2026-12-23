@@ -447,7 +447,8 @@
    "s": {
     "titel": "Wie sieht der Räuber aus?",
     "groesse": 15,
-    "lin": "3"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {

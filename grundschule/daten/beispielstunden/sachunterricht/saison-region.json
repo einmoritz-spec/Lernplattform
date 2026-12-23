@@ -288,7 +288,8 @@
    "s": {
     "titel": "Wann gibt es Obst von hier?",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {
@@ -347,7 +348,8 @@
    "s": {
     "titel": "Unser Obstsalat",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {

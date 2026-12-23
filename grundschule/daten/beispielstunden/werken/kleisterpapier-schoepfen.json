@@ -434,7 +434,9 @@
    "name": "Spurenkarte",
    "s": {
     "titel": "Welche Spur?",
-    "groesse": 16
+    "groesse": 16,
+    "klasse": "1",
+    "lin": "1"
    },
    "bs": [
     {
@@ -491,7 +493,8 @@
    "s": {
     "titel": "Mein Plan",
     "groesse": 16,
-    "lin": "2"
+    "lin": "1",
+    "klasse": "1"
    },
    "bs": [
     {

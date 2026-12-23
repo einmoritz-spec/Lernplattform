@@ -67,10 +67,11 @@
   const text = html => { const d = document.createElement("div"); d.innerHTML = html; $$(".seite-link, .quelle, button", d).forEach(x => x.remove()); return d.innerText.replace(/\n{3,}/g, "\n\n").trim(); };
 
   /* Lehrplan-, KMK- und Perspektivrahmen-Bezüge eines Themas (Land wie im Portal gewählt) */
+  const gilt = r => (!C.planAn || C.planAn(r.land, r.key)) && (r.land === "kmk" || r.land === "pr" || C.Z.land === "alle" || r.land === C.Z.land); // nur, was in den Einstellungen an ist
   function bezuege(t) {
     if (!t) return [];
     return (t.lehrplan || []).map(id => C.Z.knoten[id] && { ...C.Z.knoten[id], id }).filter(Boolean)
-      .filter(r => r.land === "kmk" || r.land === "pr" || C.Z.land === "alle" || r.land === C.Z.land)
+      .filter(gilt)
       .map(r => ({ id: r.id, kurz: r.land === "kmk" ? "KMK" : r.land === "pr" ? "PR" : (C.LAENDER[r.land]?.[1] || r.land) + (r.plan?.fassung ? " " + r.plan.fassung : ""),
         titel: r.k.titel, info: [r.stufe, r.bereich].filter(Boolean).join(" · ") + (r.k.seite ? ` · S. ${r.k.seite}` : ""), href: `#/lehrplan/${r.key}/${r.land}/${r.k.id}` }));
   }
@@ -182,7 +183,9 @@
   }, true);
 
   let zuletzt = null; // andere Stunde geöffnet: wieder mit der Planung beginnen
-  async function editor(el, p) {
+  /* Ein Layout für alles: lesen = { kopf, knopf, blatt(ref), oeffneBlatt(ref) } zeigt dieselbe Seite nur zum Ansehen (Beispielstunden).
+     Alles, was hier oder im CSS geändert wird, gilt damit für eigene Planungen und Beispiele zugleich. */
+  async function editor(el, p, lesen = null) {
     if (zuletzt !== p.id) { zuletzt = p.id; ansicht = "planung"; }
     const t = themaVon(p);
     let td = null; if (t) { try { td = await C.thema(t.fach, t.id); } catch { } }
@@ -197,7 +200,7 @@
     const hzListe = [{ k: "grob", name: !sem ? "Stundenziel" : zweiHz ? "Hauptziel 1" : "Hauptziel", feld: "plGrob", text: "grobziel", meta: "grobMeta", rolle: zweiHz ? "im Mittelpunkt" : "", leer: sem ? (fachP === "mathe" ? "Hauptanliegen der Stunde …" : ZW.platzhalter(fachP)) : "Die Kinder können …" },
       ...(zweiHz ? [{ k: "grob2", name: "Hauptziel 2", feld: "plGrob2", text: "grobziel2", meta: "grobMeta2", rolle: "dient Hauptziel 1", leer: ZW.platzhalter(fachP) }] : [])];
     const bereichHtml = h => { if (!sem) return ""; const b = ZW.bereich(p[h.meta], p[h.text], fachP); if (!b.name && !b.seite) return h.rolle ? `<div class="pl-lb"><small>${esc(h.rolle)}</small></div>` : "";
-      return `<div class="pl-lb"><b>${esc(b.name)}</b>${h.rolle ? `<small>${b.name ? "· " : ""}${esc(h.rolle)}</small>` : ""}${b.seite ? `<a class="pl-s" href="#" data-pdf="${esc(b.lp)}|${esc(b.seite)}" data-tip="${b.zitat ? "Zitat aus dem Lehrplan" : "Lehrplanbezug des Hauptziels"}">${b.zitat ? "" : "vgl. "}LP S. ${esc(b.seite)}</a>` : ""}</div>`; };
+      return `<div class="pl-lb"><b>${esc(b.name)}</b>${h.rolle ? `<small>${b.name ? "· " : ""}${esc(h.rolle)}</small>` : ""}${b.seite && gilt(C.Z.knoten[p[h.meta].quelle.id]) ? `<a class="pl-s" href="#" data-pdf="${esc(b.lp)}|${esc(b.seite)}" data-tip="${b.zitat ? "Zitat aus dem Lehrplan" : "Lehrplanbezug des Hauptziels"}">${b.zitat ? "" : "vgl. "}LP S. ${esc(b.seite)}</a>` : ""}</div>`; };
     const zieleAlle = () => [...hzListe.map(h => ({ text: p[h.text], meta: p[h.meta] })), ...p.ziele.map((z, i) => ({ text: z, meta: meta[i] }))];
     const abd = () => ZW.abdeckung(zieleAlle(), fachP, { haupt: hzListe.length, amk: p.amk || [], lb: hzListe.map(h => p[h.meta]?.kb) });
     const KL = window.PlanKlassen, kl = p.kl ? KL?.fuer(p.kl) : null;
@@ -205,16 +208,16 @@
     const terminText = p.datum ? [new Date(p.datum + "T12:00").toLocaleDateString("de-DE", { weekday: "short", day: "numeric", month: "numeric" }).replace(",", ""), slot ? slot.nr + ". Std." : "", p.beginn].filter(Boolean).join(" · ") : "Termin wählen";
     const nav = navEintraege(p, t, bz, sachHtml);
     if (p.bsp) window.Beispielstunden?.merken(p.bsp);
-    const bsp = t && window.Beispielstunden?.leer(p) ? (l => { const k = l.filter(x => String(x.klasse) === String(p.klasse)); return k.length ? k : l; })(await window.Beispielstunden.eintraege(p.thema)) : []; // fertige Stunden zum Thema (zur gewählten Klasse), solange hier noch nichts steht
-    const navZu = (() => { try { return localStorage.getItem("gsp.planung.navzu") === "1"; } catch { return false; } })();
-    el.innerHTML = `<div class="seite pl-ed" style="--f:var(--${t?.fach || "zs-fm"})">
-      <div class="pl-kopf">
+    const DI = window.PlanDida, bsp = !lesen && t && window.Beispielstunden?.leer(p) ? (l => { const k = l.filter(x => String(x.klasse) === String(p.klasse)); return k.length ? k : l; })(await window.Beispielstunden.eintraege(p.thema)) : []; // fertige Stunden zum Thema (zur gewählten Klasse), solange hier noch nichts steht
+    const navZu = (() => { try { const v = localStorage.getItem("gsp.planung.navzu"); return v ? v === "1" : fachP === "deutsch" && innerWidth < 1500; /* zwei Kommentarspalten brauchen den Platz */ } catch { return false; } })();
+    el.innerHTML = `<div class="seite pl-ed ${lesen ? "pl-lesen" : ""}" style="--f:var(--${t?.fach || "zs-fm"})">
+      ${lesen?.kopf || ""}<div class="pl-kopf">
         <div class="pl-titelzeile">
           <h1 contenteditable="plaintext-only" spellcheck="true" data-leer="${esc(t?.titel || "Titel der Stunde")}" id="plTitel">${esc(p.titel)}</h1>
           <div class="pl-seg pl-ansicht" id="plAnsicht"><button data-a="planung" class="${ansicht === "planung" ? "an" : ""}">Planung</button><button data-a="reflexion" class="${ansicht === "reflexion" ? "an" : ""}">Reflexion</button></div>
           <button class="pl-knopf pl-halten" id="plHalten" data-tip="Phasen mit Timer an der Tafel zeigen">${IC.play}<span>An der Tafel halten</span></button>
           <button class="pl-knopf haupt pl-exp" id="plExport">Exportieren${IC.zu}</button>
-          <button class="pl-rund pl-mehr" id="plMehr" aria-label="Exportieren und Teilen">${IC.mehr}</button>
+          <button class="pl-rund pl-mehr" id="plMehr" aria-label="Exportieren und Teilen">${IC.mehr}</button>${lesen?.knopf || ""}
         </div>
         <div class="pl-meta">
           <button class="pl-thema ${t ? "da" : ""}" id="plThema">${IC.buch}${t ? `<span><small>${esc(FACHNAME[t.fach] || t.fach)}</small>${esc(t.titel)}</span>` : "<span>Thema wählen</span>"}${IC.zu}</button>
@@ -231,37 +234,40 @@
           ${nav.map(n => `<a href="#" data-n="${n.id}" class="${n.id === "reflexion" ? (ansicht === "reflexion" ? "an" : "") : ansicht === "planung" && n === nav[0] ? "an" : ""}"><i class="pl-st ${n.st}" role="checkbox" aria-checked="${n.st === "ok"}" data-tip="${n.st === "ok" ? "Haken entfernen" : "Als erledigt abhaken"}">${n.st === "ok" ? IC.haken : ""}</i><span>${esc(n.name)}</span></a>${n.unter ? `<div class="pl-nav-unter" data-u="${n.id}">${n.unter.map(esc).join(" · ")}</div>` : ""}`).join("")}
           <div class="pl-nav-fort" data-tip="Von dir abgehakte Teile des Unterrichtsentwurfs">Unterrichtsentwurf: ${nav.filter(n => n.st === "ok").length} von ${nav.length}<i><i style="width:${Math.round(nav.filter(n => n.st === "ok").length / nav.length * 100)}%"></i></i></div></nav>
         <button class="pl-nav-auf" data-navauf data-tip="Seitenleiste (<)">${IC.links}</button>
-      <div id="plKoerper">${ansicht === "reflexion" ? "" : `<nav class="pl-sprung" id="plSprung">${[["plZielBox", "Ziele"], ["svVerlauf", "Verlauf"], ["plSachBox", "Analyse"], ["plNotizBox", "Notizen"]].map(([i, n], k) => `<a href="#" data-s="${i}" class="${k ? "" : "an"}">${n}</a>`).join("")}</nav><div class="pl-koerper">
-      <div class="pl-drei">
-        <section class="pl-box pl-lz ${zweiHz ? "zwei-hz" : ""}" id="plZielBox"><h3>Lernziele</h3>
+      <div id="plKoerper">${ansicht === "reflexion" ? "" : `<nav class="pl-sprung" id="plSprung">${[["plZielBox", "Ziele"], ["svVerlauf", "Verlauf"], ["plSachBox", "Analyse"], ["plDidaBox", "Didaktik"]].map(([i, n], k) => `<a href="#" data-s="${i}" class="${k ? "" : "an"}">${n}</a>`).join("")}</nav><div class="pl-koerper">
+        <section class="pl-box pl-lz" id="plZielBox"><h3>Lernziele</h3><div class="pl-lz-g"><div class="pl-lz-haupt">
           ${sem && fachP === "mathe" ? `<div class="pl-lz-k pl-lz-kz">Allg. math. Kompetenzen<i>i. d. R. 2</i>${sLink(ZW.LZ.seminar.mathe.amk.buch, ZW.LZ.seminar.mathe.amk.seite, "Hinweise zur Unterrichtsplanung: allgemeine mathematische Kompetenzen")}</div>
             <div class="zw-chips klein pl-amk">${ZW.LZ.mathe.pk.liste.map(k => `<button class="zw-chip ${(p.amk || []).includes(k.name) ? "an" : ""}" data-amk="${esc(k.name)}" data-tip="${esc(k.name)}">${esc(k.kurz)}</button>`).join("")}</div>` : ""}
           <div class="pl-hz">${hzListe.map(h => `<div>
             <div class="pl-lz-k">${esc(h.name)}</div>${bereichHtml(h)}
             <div class="pl-ziel grob"><div contenteditable="plaintext-only" id="${h.feld}" data-g="${h.k}" data-leer="${esc(h.leer)}">${esc(p[h.text] || "")}</div><span class="pl-lz-r" data-r="${h.k}">${ZW.ring(p[h.text], fachP, { art: "haupt", meta: p[h.meta] })}</span><button class="pl-zw" data-zw="${h.k}" data-tip="Lernziel-Werkstatt">${IC.zauber}</button></div></div>`).join("")}</div>
           <div class="pl-lz-k pl-kz-k" data-tip="${esc(ZW.LZ.transparenz.tip)}">Für die Kinder</div>
-          <div class="pl-ziel pl-kz"><div contenteditable="plaintext-only" id="plKinderziel" data-leer="Ziel oder Frage der Stunde für die Kinder …">${esc(p.kinderziel || "")}</div></div>
-          <div class="pl-lz-k">Teilziele</div>
+          <div class="pl-ziel pl-kz"><div contenteditable="plaintext-only" id="plKinderziel" data-leer="Ziel oder Frage der Stunde für die Kinder …">${esc(p.kinderziel || "")}</div></div></div>
+          <div class="pl-lz-teil"><div class="pl-lz-k">Teilziele</div>
           <div class="pl-ziele" id="plZiele">${p.ziele.map((z, i) => { const m = meta[i], drin = p.phasen.some(x => (x.tz || []).includes(m.id)); const kk = sem ? ZW.kuerzel(m) : "", lbk = sem && fachP === "deutsch" && m.kb ? m.kb : "";
             return `<div class="pl-ziel pl-tz ${lbk ? "mit-lb" : ""}"><span>${i + 1}</span><div contenteditable="plaintext-only" data-z="${i}" data-leer="${esc(ZW.platzhalter(fachP))}">${esc(z)}</div>${kk || lbk ? `<span class="pl-tz-m">${lbk ? `<i class="pl-tz-lb" data-tip="Lernbereich: ${esc(lbk)}">${esc(LBKURZ[lbk] || lbk)}</i>` : ""}${kk ? `<i class="pl-tz-k">${esc(kk)}</i>` : ""}</span>` : ""}${z && !drin ? `<i class="pl-lz-frei" data-tip="Kommt im Verlauf noch nicht vor"></i>` : ""}<span class="pl-lz-r" data-r="${i}">${ZW.ring(z, fachP, { art: "teil", meta: m })}</span><button class="pl-zw" data-zw="${i}" data-tip="Lernziel-Werkstatt">${IC.zauber}</button></div>`; }).join("")}</div>
-          <div class="pl-lz-fuss"><button class="pl-klein" id="plZielNeu">${IC.plus}Teilziel</button>${abd()}</div></section>
+          <div class="pl-lz-fuss"><button class="pl-klein" id="plZielNeu">${IC.plus}Teilziel</button>${abd()}</div></div></div></section>
+      <div class="pl-zwei pl-bezugmat">
         <section class="pl-box" id="plLpBox"><h3>Lehrplanbezug</h3>${bz.length ? `<div class="pl-bezug">${bz.map(b => `<div class="pl-bz"><a href="${b.href}"><i>${esc(b.kurz)}</i><span><b>${esc(b.titel)}</b><small>${esc(b.info)}</small></span></a><button data-bzaus="${esc(b.id)}" aria-label="Passt nicht zu dieser Stunde" title="Passt nicht zu dieser Stunde">${IC.weg}</button></div>`).join("")}</div>` : bzAus ? "" : `<div class="pl-hinweis">${t ? "Zu diesem Thema sind keine Bezüge hinterlegt." : "Kommt mit dem Thema."}</div>`}${bzAus ? `<button class="pl-klein" id="plBzAlle">${bzAus} ausgeblendet · alle zeigen</button>` : ""}</section>
-        <section class="pl-box" id="plMatBox"><h3>Material</h3><div class="pl-material">${[...new Map(p.phasen.flatMap(x => x.medien).map(m => [m.typ + m.ref + m.name, m])).values()].map(m => chip(m)).join("")}</div>
+        <section class="pl-box" id="plMatBox"><h3>Material</h3><div class="pl-material">${[...new Map(alleMedien(p).map(m => [m.typ + m.ref + m.name, m])).values()].map(m => chip(m)).join("")}</div>
           <div contenteditable="plaintext-only" class="pl-frei" id="plMaterial" data-leer="Weiteres Material …">${esc(p.material)}</div></section>
       </div>
       <section class="pl-verlauf sv" id="svVerlauf"></section>
       ${window.PlanKarten.kaesten(p)}
+      ${DI.blaetterBox(p)}
       <div class="pl-zwei">
         <section class="pl-box" id="plSachBox"><h3>Sachanalyse</h3>
           ${sachHtml ? `<details class="pl-sach"><summary>Sachinformation aus dem Thema</summary><div class="text">${sachTeile(sachHtml).map((x, i) => `<section class="pl-sa ${(p.sachTeile || []).includes(x.titel) ? "an" : ""}"><button class="pl-sa-k" data-sa="${i}" aria-pressed="${(p.sachTeile || []).includes(x.titel)}"></button>${x.html}</section>`).join("")}</div></details><div class="pl-sa-stand" id="plSaStand"></div>` : ""}
           <div contenteditable="plaintext-only" class="pl-frei gross" id="plSach" data-leer="Eigene Sachanalyse …">${esc(p.sachanalyse)}</div></section>
         <div class="pl-spalte">
           <section class="pl-box pl-lv-box" id="plLvBox"><h3>Lernvoraussetzungen<button class="pl-zw" data-lvtab="gruppe" data-tip="Lernvoraussetzungen-Werkstatt">${IC.zauber}</button></h3>${LVW.box(p, esc, IC)}<div contenteditable="plaintext-only" class="pl-frei" id="plLv" data-leer="Weitere Überlegungen …">${esc(p.lernvoraussetzungen || "")}</div></section>
-          <section class="pl-box" id="plNotizBox"><h3>Notizen</h3><div contenteditable="plaintext-only" class="pl-frei gross" id="plNotizen" data-leer="Didaktische Überlegungen, Differenzierung …">${esc(p.notizen)}</div></section>
         </div>
-      </div></div>`}</div></div>
+      </div>
+      ${DI.box(p, fachP)}
+      <section class="pl-box" id="plNotizBox"><h3>Notizen</h3><div contenteditable="plaintext-only" class="pl-frei gross" id="plNotizen" data-leer="Organisation, Plan B, Beobachtungen …">${esc(p.notizen)}</div></section></div>`}</div></div>
     </div>`;
 
+    if (lesen) return nurLesen(el, p, t, bz, meta, lesen);
     { const h = histVon(p); if (!h.t) h.cur = JSON.stringify(p); }
     AKTIV = { el, p, neuZeichnen: () => editor(el, p) };
     const aendern = (neuZeichnen) => { histErfassen(p); p.geaendert = Date.now(); if (ei) ei.geaendert = p.geaendert; speichern(); return neuZeichnen ? editor(el, p) : Promise.resolve(); };
@@ -328,8 +334,37 @@
     });
     $("#plSach", el).oninput = e => { p.sachanalyse = e.target.innerText.trim(); aendern(); saStand(); };
     $("#plNotizen", el).oninput = e => { p.notizen = e.target.innerText.trim(); aendern(); };
+    DI.binden(el, p, fachP, { aendern: () => aendern() }); DI.blaetterZeichnen(el, r => window.ABSpeicher?.holen?.(r) || window.ABSpeicher?.liste?.().find(d => d.id === r), r => { location.hash = "#/arbeitsblatt/" + r; });
     window.PlanKarten.binden(el, p, { aendern: () => aendern(), voll: () => { const y = scrollY; return editor(el, p).then(() => scrollTo(0, y)); } });
     window.PlanungVerlauf.zeigen($("#svVerlauf", el), p, { meta, aendern: () => aendern(), voll: () => { const y = scrollY; editor(el, p).then(() => scrollTo(0, y)); } });
+  }
+  const alleMedien = p => [...p.phasen, ...(p.reserve ? [p.reserve] : [])].flatMap(x => x.medien || []);
+  /* Dieselbe Seite nur zum Ansehen: Felder sind gesperrt, Leeres und reine Bearbeiten-Knöpfe verschwinden.
+     Es gilt eine allgemeine Regel statt einer Liste, damit neue Knöpfe und Felder von selbst passen:
+     Sichtbar bleibt, was einen Zustand zeigt (an, da, voll …), was im Kopf steht oder data-ansehen trägt. */
+  function nurLesen(el, p, t, bz, meta, o) {
+    window.PlanungVerlauf.zeigen($("#svVerlauf", el), p, { meta, lesen: true });
+    const w = $(".pl-ed", el), frei = "[data-ansehen],[data-karten],[data-auftrag].teil,[data-auftrag].voll,[data-auf],[data-navzu],[data-navauf],#plHalten,#plExport,#plMehr,#plThema,#pkAlle,.pl-ab,.pl-bk *", zustand = ".pk-wann,.an,.da,.teil,.voll,.ok,.pl-mchip:not(.leer)";
+    $("#plAnsicht", w)?.remove(); $$('[data-n="reflexion"],.pl-nav-fort,.pl-nav i.pl-st,.sv-pr,.zw-abd,.pl-lz-r,.pl-lz-frei', w).forEach(x => x.remove());
+    $$("[contenteditable]", w).forEach(x => { x.setAttribute("contenteditable", "false"); if (!x.textContent.trim()) x.hidden = true; });
+    $$("input", w).forEach(x => { x.readOnly = true; x.tabIndex = -1; }); $$("td[tabindex]", w).forEach(x => x.removeAttribute("tabindex"));
+    $$("button", w).forEach(b => { if (b.matches(frei)) return; if (b.matches(zustand)) { b.tabIndex = -1; b.classList.add("fest"); } else b.hidden = true; });
+    $$(".pl-lv-z", w).forEach(b => { if (b.classList.contains("leer")) return; b.hidden = false; b.classList.add("fest"); });
+    const belegt = x => [...x.querySelectorAll("*")].some(y => !y.children.length && !y.closest("h3,[hidden]") && y.textContent.trim());
+    $$(".pl-box", w).forEach(b => { if (belegt(b) || $("img,svg.da,.pl-ab", b)) return; b.hidden = true; $(`[data-n="${b.id}"]`, w)?.remove(); $(`[data-s="${b.id}"]`, w)?.remove(); });
+    $$(".pl-zwei,.pl-spalte", w).forEach(z => { const n = [...z.children].filter(x => !x.hidden && !(x.matches(".pl-spalte") && ![...x.children].some(y => !y.hidden))).length; z.hidden = !n; z.classList.toggle("eine", n === 1); });
+    const a = aktionen(el, p, t, bz, () => { });
+    $("#plHalten", w).onclick = () => a.halten(); $("#plExport", w).onclick = e => exportMenue(e.currentTarget, p, a, true); $("#plMehr", w).onclick = () => mehrBlatt(p, a, true);
+    $("#plThema", w).onclick = () => { if (p.thema) location.hash = "#/thema/" + p.thema; };
+    sprungBinden(el); navBinden(el, p);
+    w.addEventListener("click", e => {
+      const k = e.target.closest("[data-karten]"), b = e.target.closest('a[href^="#/arbeitsblatt/"]');
+      if (k) { e.preventDefault(); const x = (p.karten || []).find(y => y.id === k.dataset.karten); if (x) window.PlanKarten.oeffnen(x); }
+      else if (e.target.closest("#pkAlle")) window.PlanKarten.drucken(p.karten);
+      else if (b) { e.preventDefault(); o.oeffneBlatt(b.getAttribute("href").slice(15)); }
+      else if (e.target.closest(".fest")) e.preventDefault();
+    });
+    window.PlanDida.blaetterZeichnen(el, o.blatt, o.oeffneBlatt);
   }
   function chip(m, mi) {
     const icon = m.typ === "blatt" ? IC.blatt : m.typ === "heft" ? IC.heft : m.typ === "karten" ? IC.karten : m.typ === "werkz" ? IC.werkz : m.typ === "kl" ? IC.stern : m.typ === "thema" ? IC.buch : "";
@@ -510,8 +545,10 @@
       { id: "svVerlauf", name: "Verlauf", st: ok("svVerlauf"), unter: phasen.map(x => x.phase || "Phase") },
       { id: "plVorherBox", name: "Vorher erledigen", st: ok("plVorherBox") },
       { id: "plKartenBox", name: "Karten und Texte", st: ok("plKartenBox") },
+      ...(alleMedien(p).some(m => m.typ === "blatt") ? [{ id: "plBlattBox", name: "Arbeitsblätter", st: ok("plBlattBox") }] : []),
       { id: "plSachBox", name: "Sachanalyse", st: ok("plSachBox") },
       { id: "plLvBox", name: "Lernvoraussetzungen", st: ok("plLvBox") },
+      { id: "plDidaBox", name: "Didaktische Überlegungen", st: ok("plDidaBox") },
       { id: "plNotizBox", name: "Notizen", st: ok("plNotizBox") },
       { id: "reflexion", name: "Reflexion", st: ok("reflexion") },
     ];
@@ -579,28 +616,28 @@
     };
   }
   const MENUE = [["ueber", "ueber", "Übersicht", "PDF"], ["druck", "tabelle", "Verlaufsplan", "PDF"], ["word", "word", "Verlaufsplan", "Word"], ["entwurf", "entwurf", "Unterrichtsentwurf", "Word"]];
-  function exportMenue(knopf, p, a) {
-    pop(knopf, `${MENUE.map(([k, i, n, f]) => `<button class="pl-pop-eintrag pl-exp-e" data-a="${k}">${IC[i]}<span>${n}</span><small>${f}</small></button>`).join("")}
+  function exportMenue(knopf, p, a, nur) {
+    pop(knopf, `${MENUE.map(([k, i, n, f]) => `<button class="pl-pop-eintrag pl-exp-e" data-a="${k}">${IC[i]}<span>${n}</span><small>${f}</small></button>`).join("")}${nur ? "" : `
       <div class="pw-trenn"></div>
       <button class="pl-pop-eintrag pl-exp-e" data-a="teilen">${IC.teilen}<span>Teilen</span></button>
       ${p.datum ? `<button class="pl-pop-eintrag pl-exp-e" data-a="gkal">${IC.kal}<span>In Google Kalender eintragen</span></button>` : ""}
       <button class="pl-pop-eintrag pl-exp-e" data-a="vorlage">${IC.kopie}<span>Als Vorlage kopieren</span></button>
       ${a.kannVerschieben() ? `<div class="pw-trenn"></div><button class="pl-pop-eintrag pl-exp-e" data-v="alle">${IC.runter}<span>Fällt aus<small class="pl-exp-u">diese und folgende Stunden verschieben</small></span></button>
       <button class="pl-pop-eintrag pl-exp-e" data-v="eine">${IC.kal}<span>Auf die nächste freie Stunde</span></button>` : ""}
-      <div class="pw-trenn"></div><button class="pl-pop-eintrag pl-exp-e" data-a="loeschen">${IC.muell}<span>Stunde löschen</span></button>`, pp => {
+      <div class="pw-trenn"></div><button class="pl-pop-eintrag pl-exp-e" data-a="loeschen">${IC.muell}<span>Stunde löschen</span></button>`}`, pp => {
       pp.classList.add("pl-exp-pop");
       pp.onclick = e => { const b = e.target.closest("[data-a]"), v = e.target.closest("[data-v]"); if (!b && !v) return; pp.remove(); if (v) a.verschieben(v.dataset.v); else a[b.dataset.a](); };
     });
   }
   /* Handy: „⋯“ als Blatt von unten */
-  function mehrBlatt(p, a) {
+  function mehrBlatt(p, a, nur) {
     const z = (id, ic, n, k) => `<button class="m-zeile pl-m-zeile" data-z="${id}">${ic}<span>${n}${k ? `<small>${k}</small>` : ""}</span></button>`;
     const b = Mobil.blatt("Stunde", `<div class="m-liste">
       ${z("halten", IC.play, "An der Tafel halten", "Phasen mit Timer zeigen")}<div class="m-trenn"></div>
       ${z("ueber", IC.ueber, "Übersicht als PDF", "Ziele, Analyse, Verlauf auf A4")}${z("druck", IC.tabelle, "Verlaufsplan als PDF", "Artikulationstabelle, A4 quer")}
-      ${z("word", IC.word, "Verlaufsplan als Word", "zum Weiterbearbeiten")}${z("entwurf", IC.entwurf, "Entwurf als Word", "Unterrichtsentwurf mit Gliederung")}
+      ${z("word", IC.word, "Verlaufsplan als Word", "zum Weiterbearbeiten")}${z("entwurf", IC.entwurf, "Entwurf als Word", "Unterrichtsentwurf mit Gliederung")}${nur ? "" : `
       <div class="m-trenn"></div>${z("teilen", IC.teilen, "Teilen", "nur die Stundenplanung, mit oder ohne Stunden")}${p.datum ? z("gkal", IC.kal, "In Google Kalender eintragen", "öffnet Google Kalender mit dieser Stunde") : ""}${z("vorlage", IC.kopie, "Als Vorlage kopieren", "ohne Termin und Reflexion")}
-      ${a.kannVerschieben() ? `<div class="m-trenn"></div>${z("v:alle", IC.runter, "Fällt aus", "diese und folgende Stunden verschieben")}${z("v:eine", IC.kal, "Auf die nächste freie Stunde")}` : ""}<div class="m-trenn"></div>${z("loeschen", IC.muell, "Stunde löschen")}</div>`, { klasse: "pl-blatt" });
+      ${a.kannVerschieben() ? `<div class="m-trenn"></div>${z("v:alle", IC.runter, "Fällt aus", "diese und folgende Stunden verschieben")}${z("v:eine", IC.kal, "Auf die nächste freie Stunde")}` : ""}<div class="m-trenn"></div>${z("loeschen", IC.muell, "Stunde löschen")}`}</div>`, { klasse: "pl-blatt" });
     b.onclick = e => { const k = e.target.closest("[data-z]"); if (!k) return; Mobil.blattZu(true); const id = k.dataset.z; if (id.startsWith("v:")) a.verschieben(id.slice(2)); else a[id](); };
   }
 
@@ -784,9 +821,10 @@
       ${kasten("Lernvoraussetzungen", window.LernVoraussetzungen ? window.LernVoraussetzungen.uebersicht(p, esc) : p.lernvoraussetzungen ? absaetze(p.lernvoraussetzungen) : "")}
       ${kasten("Sachanalyse", sachThema + (p.sachanalyse ? absaetze(p.sachanalyse) : ""))}
       <section class="pl-u-k"><h2>Verlauf</h2>${verlaufTabelle(p)}</section>
-      ${kasten("Material", [...new Set(p.phasen.flatMap(x => x.medien.map(m => m.name)))].length || p.material ? `<p>${[...new Set(p.phasen.flatMap(x => x.medien.map(m => m.name)))].map(esc).join(" · ")}${p.material ? (p.phasen.some(x => x.medien.length) ? "<br>" : "") + esc(p.material).replace(/\n/g, "<br>") : ""}</p>` : "")}
+      ${kasten("Material", alleMedien(p).length || p.material ? `<p>${[...new Set(alleMedien(p).map(m => m.name))].map(esc).join(" · ")}${p.material ? (alleMedien(p).length ? "<br>" : "") + esc(p.material).replace(/\n/g, "<br>") : ""}</p>` : "")}
       ${kasten("Vorher erledigen", window.PlanKarten.vorherListe(p))}
       ${kasten("Arbeitsaufträge", window.PlanungVerlauf.auftraegeHtml(p))}
+      ${kasten("Didaktische Überlegungen", window.PlanDida.liste(p, t?.fach).map(([n, x]) => `<p><b>${esc(n)}:</b> ${esc(x).replace(/\n/g, "<br>")}</p>`).join(""))}
       ${kasten("Notizen", p.notizen ? absaetze(p.notizen) : "")}
       ${ref}
     </div>`, true);
@@ -795,7 +833,7 @@
   window.PL = {
     get C() { return C; }, get P() { return P; }, get E() { return E; }, get LIT() { return LIT; },
     esc, uid, ic, IC, $, $$, FACHNAME, speichern, fuer, neu, themaVon, einheitVon, fachVon, reflektiert, themaWaehlen, bezuege, litLaden, sLink, datumDe, uhr,
-    druckeHtml, absaetze, docxLaden, herunterladen, dateiname, pop, zielMeta, tzText, chip, mediumWaehlen, twips, teilen, klasseWaehlen, loeschen, bezugGilt, sachGewaehlt, verlaufTabelle,
+    druckeHtml, absaetze, docxLaden, herunterladen, dateiname, pop, zielMeta, tzText, chip, mediumWaehlen, twips, teilen, klasseWaehlen, loeschen, bezugGilt, gilt, sachGewaehlt, verlaufTabelle, editor, alleMedien,
   };
 
   window.Planung = {

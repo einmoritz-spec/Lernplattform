@@ -404,7 +404,8 @@
    "s": {
     "titel": "Vom Schaf zum Faden",
     "groesse": 15,
-    "lin": "2"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {
@@ -480,7 +481,8 @@
    "s": {
     "titel": "Faden-Forscher",
     "groesse": 15,
-    "lin": "2"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {

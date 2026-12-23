@@ -308,7 +308,8 @@
    "s": {
     "titel": "Turmkarten",
     "groesse": 15,
-    "lin": "4"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {
@@ -342,7 +343,8 @@
    "s": {
     "titel": "Alle Türme",
     "groesse": 15,
-    "lin": "4"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {

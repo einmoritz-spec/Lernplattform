@@ -442,7 +442,9 @@
    "name": "Mein Klapptier",
    "s": {
     "titel": "Mein Klapptier",
-    "groesse": 16
+    "groesse": 16,
+    "klasse": "1",
+    "lin": "1"
    },
    "bs": [
     {

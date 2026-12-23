@@ -406,7 +406,9 @@
    "name": "Stadienkarten: Vom Samen zum Samen",
    "s": {
     "titel": "Stadienkarten",
-    "groesse": 16
+    "groesse": 16,
+    "klasse": "2",
+    "lin": "2"
    },
    "bs": [
     {
@@ -444,7 +446,8 @@
    "s": {
     "titel": "Vom Samen zum Samen",
     "groesse": 15,
-    "lin": "2"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {
@@ -482,7 +485,7 @@
      "modus": "wort",
      "ratio": 0.8,
      "typ": "beschriften",
-     "lin": "4"
+     "lin": "2"
     },
     {
      "anw": "Lea sagt: „Wenn die Hülsen da sind, ist Schluss.“ Stimmt das? Erkläre.",
@@ -500,7 +503,8 @@
    "s": {
     "titel": "Mein Bohnentagebuch",
     "groesse": 15,
-    "lin": "2"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {

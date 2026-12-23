@@ -206,7 +206,7 @@
       if (ei.felder?.artikulation) did.push(...absaetze(ei.felder.artikulation));
     }
     /* Lehrplanbezug: Thüringen (aktuelle Fassung), Perspektivrahmen, KMK – nicht Sachsen-Anhalt/Hessen */
-    const refs = (td?.lehrplan || t?.lehrplan || []).filter(id => L().bezugGilt(p, id)).map(id => C.Z.knoten[id]).filter(r => r && ((r.land === "th" && !String(r.key).includes("~")) || r.land === "pr" || r.land === "kmk"));
+    const refs = (td?.lehrplan || t?.lehrplan || []).filter(id => L().bezugGilt(p, id)).map(id => C.Z.knoten[id]).filter(r => r && (!C.planAn || C.planAn(r.land, r.key)) && ((r.land === "th" && !String(r.key).includes("~")) || r.land === "pr" || r.land === "kmk"));
     const kompetenzen = (ei?.kompetenzen || []).map(id => C.Z.knoten[id]).filter(Boolean);
     if (refs.length || kompetenzen.length) {
       unter("Lehrplanbezug");
@@ -232,7 +232,10 @@
         }
       }
     }
-    if (p.notizen) { unter("Didaktische Überlegungen"); did.push(...absaetze(p.notizen)); }
+    const DI = window.PlanDida, dida = (g, q) => DI.liste(p, L().fachVon(p), g).map(([n, x]) => abs([run(n + ": ", { bold: true }), run(x)]));
+    { const l = dida("bedeutung"); if (l.length) { unter("Bedeutung des Lerngegenstandes"); did.push(...l); } }
+    { const l = dida("entscheidung"); if (l.length) { unter("Didaktische und methodische Entscheidungen"); did.push(...l); } }
+    if (p.notizen) { unter("Weitere Überlegungen"); did.push(...absaetze(p.notizen)); }
     kapitel("Didaktische Analyse", did);
 
     /* 4 Lernziele: Stundenziel, Teilziele mit Einordnung, Differenzierung und Lehrplanbezug */
@@ -438,6 +441,8 @@
         }
       }
       const kl = ei ? LIT.gus.klafki.fragen.filter(q => ei.klafki?.[q.id]?.text) : [];
+      { const l = dida("bedeutung"); if (l.length) { const SK = ZW.sem() && ZW.LZ.seminar.einheit.klafki; H2("Bedeutung des Themas der Stunde"); k.push(abs(SK ? mitBeleg("Orientierend werden die „Fünf Fragen an das Stundenthema“ nach W. Klafki genutzt.", Q.buch(SK.buch, SK.seite)) : mitBeleg("Orientierung geben die Grundfragen der Didaktischen Analyse nach Klafki.", Q.buch("tlgus", LIT.gus.klafki.seite))), ...l); }
+        const r = dida("reduktion"); if (r.length) { H2("Auswahl und Reduktion"); k.push(...r); } }
       if (ei && (kl.length || ei.felder?.anlass || ei.felder?.bildungsinhalte || (ei.anlass || []).length)) {
         H2("Bedeutung des Lerngegenstandes");
         if ((ei.anlass || []).length) k.push(abs(mitBeleg(`Anlass der Auswahl: ${ei.anlass.join(", ")}.`, Q.buch("tlgus", "54"))));
@@ -469,6 +474,7 @@
         arten.forEach(a => { if (arten.length > 1) k.push(abs((a || "Weitere") + ":", { italics: true, keepNext: true, after: 40 })); SEM.kons.filter(x => x.art === a).forEach(x => k.push(punkt(x.t))); });
         me++;
       }
+      { const l = dida("methodik"); if (l.length) { k.push(...l); me++; } }
       if (ei) for (const [id, nn] of [["methoden", "Unterrichtsmethoden"], ["medien", "Medien"], ["situationen", "Unterrichtssituationen"]]) if (ei.felder?.[id]) { k.push(h3(nn)); k.push(...absaetze(ei.felder[id])); me++; }
       if (!me) k.push(leer());
 
@@ -495,12 +501,12 @@
       /* 6 Unterrichtsverlauf (Studienseminar: Zeit | Artikulation | Lehrerverhalten / Schülertätigkeit | organisatorisches, Bemerkungen, Medien) */
       const QUER = 14570, brV = [1250, 2100, 6420, QUER - 9770];
       let zeit = 0;
-      const verlauf = p.phasen.map(x => {
-        const von = zeit; zeit += +x.min || 0;
+      const verlauf = [...p.phasen, ...(p.reserve ? [p.reserve] : [])].map(x => {
+        const von = zeit, res = x === p.reserve; if (!res) zeit += +x.min || 0;
         const tzx = L().tzText(p, x), soz = window.PlanungVerlauf.sozialText(x);
         const ls = [...String(x.lehrer || "").split("\n").filter(Boolean).map(s => "• LAA: " + s), ...window.PlanungVerlauf.kinderText(x).split("\n").filter(Boolean).map(s => "• SuS: " + s)].join("\n");
         const bem = [x.kommentar && x.kommentarAp ? "Fachdidaktisch: " + x.kommentar : x.kommentar, x.kommentarAp ? "Allgemeinpädagogisch: " + x.kommentarAp : "", soz, (x.methoden || []).join(", "), (x.medien || []).length ? "Material: " + x.medien.map(m => m.name).join(", ") : ""].filter(Boolean).join("\n");
-        return [`${uhr(p.beginn, von)} Uhr\n(${x.min}′)`, [x.phase, tzx && `(${tzx})`].filter(Boolean).join("\n"), ls, bem];
+        return [res ? `Reserve\n(+${x.min}′)` : `${uhr(p.beginn, von)} Uhr\n(${x.min}′)`, [x.phase, tzx && `(${tzx})`].filter(Boolean).join("\n"), ls, bem];
       });
 
       /* 9 Anlagen: Abweichungen vom allgemeinen Lernstand je Kompetenzbereich */

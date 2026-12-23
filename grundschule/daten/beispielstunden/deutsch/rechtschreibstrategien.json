@@ -308,7 +308,8 @@
    "s": {
     "titel": "Wort-Detektive",
     "groesse": 15,
-    "lin": "2"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {
@@ -348,7 +349,8 @@
    "s": {
     "titel": "Profi-Detektive",
     "groesse": 15,
-    "lin": "2"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {

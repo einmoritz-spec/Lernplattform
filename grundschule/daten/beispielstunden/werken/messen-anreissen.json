@@ -384,7 +384,8 @@
    "s": {
     "titel": "Messfehler-Detektive",
     "groesse": 14,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {
@@ -447,7 +448,8 @@
    "s": {
     "titel": "Anreißen: zwei Dominosteine",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {

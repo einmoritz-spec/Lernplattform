@@ -428,7 +428,8 @@
    "s": {
     "titel": "Ist die Wahl fair?",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {
@@ -521,7 +522,8 @@
    "s": {
     "titel": "Unser Wahlprotokoll",
     "groesse": 14,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {
@@ -599,7 +601,9 @@
      "nr": false
     },
     "titel": "Wahlzettel",
-    "groesse": 14
+    "groesse": 14,
+    "klasse": "4",
+    "lin": "4"
    },
    "bs": [
     {

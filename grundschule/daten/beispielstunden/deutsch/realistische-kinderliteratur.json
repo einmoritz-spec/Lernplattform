@@ -367,7 +367,8 @@
    "s": {
     "titel": "Die Ausrede",
     "groesse": 13,
-    "lin": "3"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {
@@ -394,7 +395,8 @@
    "s": {
     "titel": "In Pauls Haut",
     "groesse": 13,
-    "lin": "3"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {

@@ -446,7 +446,9 @@
    "name": "Streifenvorlage zum Ausfüllen",
    "s": {
     "titel": "Meine Malmaschine",
-    "groesse": 13
+    "groesse": 13,
+    "klasse": "4",
+    "lin": "4"
    },
    "bs": [
     {
@@ -478,7 +480,9 @@
      "datum": false,
      "klasse": false,
      "nr": false
-    }
+    },
+    "klasse": "4",
+    "lin": "4"
    },
    "bs": [
     {
@@ -505,7 +509,8 @@
    "s": {
     "titel": "So rechnet die Malmaschine",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {

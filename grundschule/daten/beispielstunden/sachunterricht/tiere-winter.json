@@ -335,7 +335,9 @@
    "name": "Bildkarten: Tiere im Winter",
    "s": {
     "titel": "Tiere im Winter",
-    "groesse": 16
+    "groesse": 16,
+    "klasse": "1",
+    "lin": "1"
    },
    "bs": [
     {
@@ -355,7 +357,8 @@
    "s": {
     "titel": "Wer macht was im Winter?",
     "groesse": 16,
-    "lin": "1"
+    "lin": "1",
+    "klasse": "1"
    },
    "bs": [
     {

@@ -387,7 +387,9 @@
    "s": {
     "titel": "Unser Revier",
     "groesse": 14,
-    "format": "quer"
+    "format": "quer",
+    "klasse": "3",
+    "lin": "3"
    },
    "bs": [
     {
@@ -441,7 +443,8 @@
    "s": {
     "titel": "Mein Revierbuch",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "3"
    },
    "bs": [
     {

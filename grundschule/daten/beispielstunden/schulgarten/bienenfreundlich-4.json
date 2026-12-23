@@ -491,7 +491,9 @@
    "name": "Kinderzimmer für Wildbienen",
    "s": {
     "titel": "Kinderzimmer für Wildbienen",
-    "groesse": 15
+    "groesse": 15,
+    "klasse": "2",
+    "lin": "2"
    },
    "bs": [
     {
@@ -573,7 +575,7 @@
      "anw": "Unser Schild: Warum pflanzen wir im Sandkübel nichts?",
      "niveau": 3,
      "z": 3,
-     "lin": "4",
+     "lin": "2",
      "loesung": "Viele Wildbienen graben im Boden. Sie brauchen freie, sonnige Stellen."
     },
     {

@@ -361,7 +361,8 @@
    "s": {
     "titel": "Schokofelder 4 mal 6",
     "groesse": 15,
-    "lin": "3"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {
@@ -382,7 +383,8 @@
    "s": {
     "titel": "Schokofelder 3 mal 4",
     "groesse": 15,
-    "lin": "3"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {
@@ -403,7 +405,8 @@
    "s": {
     "titel": "Schokofelder 6 mal 8",
     "groesse": 15,
-    "lin": "3"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {

@@ -402,7 +402,8 @@
    "s": {
     "titel": "Drei Blumenleben",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "3"
    },
    "bs": [
     {
@@ -464,7 +465,8 @@
    "s": {
     "titel": "Lebenskärtchen zum Ausschneiden",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "3"
    },
    "bs": [
     {

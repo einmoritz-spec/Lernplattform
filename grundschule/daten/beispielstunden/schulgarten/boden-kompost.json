@@ -401,7 +401,8 @@
    "s": {
     "titel": "Wer wohnt im Kompost?",
     "groesse": 15,
-    "lin": "2"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {
@@ -504,7 +505,8 @@
    "s": {
     "titel": "Darf das auf den Kompost?",
     "groesse": 15,
-    "lin": "2"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {
@@ -549,7 +551,7 @@
      "eigenSpalten": "darf drauf, darf nicht drauf",
      "eigenItems": "Apfelschale = 1\nEierschale = 1\nTeebeutel = 1\nUnkraut = 1\ngekochte Nudeln = 2\nWurst = 2\nPlastiktüte = 2\nGlasflasche = 2",
      "typ": "gruppen",
-     "lin": "4"
+     "lin": "2"
     },
     {
      "anw": "Male oder schreibe eine Sache, die nicht auf den Kompost darf.",
@@ -583,7 +585,8 @@
    "s": {
     "titel": "Der Weg der Apfelschale",
     "groesse": 15,
-    "lin": "2"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {
@@ -595,7 +598,7 @@
      "farbig": true,
      "farbe": "salbei",
      "mix": [],
-     "lin": "4",
+     "lin": "2",
      "typ": "kreislauf",
      "eigenSt": "Apfel wächst, Wir essen den Apfel, Schale auf den Kompost, Tiere fressen die Schale, Neue Erde",
      "anzahl": "5",

@@ -330,7 +330,9 @@
    "name": "Wie bei mir, anders als bei mir",
    "s": {
     "titel": "Sami und ich",
-    "groesse": 16
+    "groesse": 16,
+    "klasse": "1",
+    "lin": "1"
    },
    "bs": [
     {

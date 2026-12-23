@@ -376,7 +376,9 @@
      "klasse": false,
      "nr": false
     },
-    "seitenzahl": false
+    "seitenzahl": false,
+    "klasse": "1",
+    "lin": "1"
    },
    "bs": [
     {
@@ -395,7 +397,9 @@
    "name": "Sortierblatt",
    "s": {
     "titel": "Wie viele Ecken?",
-    "groesse": 16
+    "groesse": 16,
+    "klasse": "1",
+    "lin": "1"
    },
    "bs": [
     {
@@ -486,7 +490,9 @@
    "name": "Spannblatt Geobrett",
    "s": {
     "titel": "Spanne die Figuren",
-    "groesse": 16
+    "groesse": 16,
+    "klasse": "1",
+    "lin": "1"
    },
    "bs": [
     {

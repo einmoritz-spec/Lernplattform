@@ -459,7 +459,8 @@
    "s": {
     "titel": "Mein Plan für das Klemmbrett",
     "groesse": 15,
-    "lin": "3"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {

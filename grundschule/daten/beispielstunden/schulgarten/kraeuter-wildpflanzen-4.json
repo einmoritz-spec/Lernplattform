@@ -410,7 +410,8 @@
    "s": {
     "titel": "Wer wohnt wo in der Spirale?",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {
@@ -488,7 +489,8 @@
    "s": {
     "titel": "Kräuterkarten und Fähnchen",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {

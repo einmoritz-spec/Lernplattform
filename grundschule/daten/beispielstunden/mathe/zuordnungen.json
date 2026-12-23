@@ -368,7 +368,8 @@
    "s": {
     "titel": "Am Waffelstand",
     "groesse": 14,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "3"
    },
    "bs": [
     {
@@ -479,7 +480,8 @@
    "s": {
     "titel": "Weiterrechnen",
     "groesse": 14,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "3"
    },
    "bs": [
     {
@@ -572,7 +574,9 @@
      "klasse": false,
      "nr": false
     },
-    "seitenzahl": false
+    "seitenzahl": false,
+    "klasse": "3",
+    "lin": "3"
    },
    "bs": [
     {

@@ -449,7 +449,8 @@
    "s": {
     "titel": "Montageplan: Seilwinde mit Sperre",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {
@@ -527,7 +528,8 @@
    "s": {
     "titel": "Warum bleibt die Last oben?",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {

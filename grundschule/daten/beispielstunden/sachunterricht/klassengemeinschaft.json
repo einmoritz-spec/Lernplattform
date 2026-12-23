@@ -309,7 +309,9 @@
    "name": "Situationskarten",
    "s": {
     "titel": "Situationskarten zum Ausschneiden",
-    "groesse": 16
+    "groesse": 16,
+    "klasse": "2",
+    "lin": "2"
    },
    "bs": [
     {
@@ -329,7 +331,8 @@
    "s": {
     "titel": "Unsere Regelwerkstatt",
     "groesse": 15,
-    "lin": "2"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {

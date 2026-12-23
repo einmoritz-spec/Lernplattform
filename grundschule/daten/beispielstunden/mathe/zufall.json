@@ -405,7 +405,8 @@
    "s": {
     "titel": "Bank gegen Spieler",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {
@@ -545,7 +546,8 @@
    "s": {
     "titel": "Alle Würfe mit zwei Würfeln",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {

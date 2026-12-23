@@ -647,7 +647,8 @@
    "s": {
     "titel": "Vom Feld zu uns",
     "groesse": 15,
-    "lin": "4"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {

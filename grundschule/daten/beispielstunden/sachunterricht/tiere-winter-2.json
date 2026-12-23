@@ -346,7 +346,8 @@
    "s": {
     "titel": "Anrufe beim Tier-Notruf",
     "groesse": 15,
-    "lin": "3"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {

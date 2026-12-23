@@ -513,7 +513,9 @@
    "name": "Unser Beet für alle",
    "s": {
     "titel": "Ein Beet für alle",
-    "groesse": 13
+    "groesse": 13,
+    "klasse": "4",
+    "lin": "4"
    },
    "bs": [
     {

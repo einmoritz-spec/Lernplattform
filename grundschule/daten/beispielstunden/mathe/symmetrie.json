@@ -395,7 +395,9 @@
    "name": "Schneidevorlagen",
    "s": {
     "titel": "Schneidevorlagen",
-    "groesse": 15
+    "groesse": 15,
+    "klasse": "2",
+    "lin": "2"
    },
    "bs": [
     {
@@ -421,7 +423,9 @@
    "name": "Welche Figur gehört dazu?",
    "s": {
     "titel": "Welche Figur gehört dazu?",
-    "groesse": 15
+    "groesse": 15,
+    "klasse": "2",
+    "lin": "2"
    },
    "bs": [
     {
@@ -456,7 +460,9 @@
    "name": "Spiegelblatt",
    "s": {
     "titel": "Spiegeln",
-    "groesse": 15
+    "groesse": 15,
+    "klasse": "2",
+    "lin": "2"
    },
    "bs": [
     {

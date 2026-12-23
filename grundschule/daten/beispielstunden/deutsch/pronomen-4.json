@@ -446,7 +446,8 @@
    "s": {
     "titel": "Mein Klapprätsel",
     "groesse": 15,
-    "lin": "2"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {

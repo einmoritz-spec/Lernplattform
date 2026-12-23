@@ -419,7 +419,9 @@
    "name": "Anleitung: So filzt du eine Kugel",
    "s": {
     "titel": "Meine Filzkugel",
-    "groesse": 16
+    "groesse": 16,
+    "klasse": "1",
+    "lin": "1"
    },
    "bs": [
     {
@@ -497,7 +499,8 @@
    "s": {
     "titel": "Trocken oder nass?",
     "groesse": 16,
-    "lin": "1"
+    "lin": "1",
+    "klasse": "1"
    },
    "bs": [
     {

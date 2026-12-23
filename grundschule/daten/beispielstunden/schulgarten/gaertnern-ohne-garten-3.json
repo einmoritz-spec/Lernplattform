@@ -493,7 +493,9 @@
    "name": "Meine Eimerkartoffel",
    "s": {
     "titel": "Meine Eimerkartoffel",
-    "groesse": 15
+    "groesse": 15,
+    "klasse": "2",
+    "lin": "2"
    },
    "bs": [
     {
@@ -561,7 +563,7 @@
      "typ": "aufgabe",
      "anw": "Warum füllen wir Erde nach? Schreibe mit weil.",
      "z": 3,
-     "lin": "4",
+     "lin": "2",
      "loesung": "Wir füllen Erde nach, weil so mehr Kartoffeln wachsen und sie im Dunkeln bleiben."
     },
     {
@@ -569,7 +571,7 @@
      "anw": "In welcher Woche können wir ernten? Es dauert etwa 90 Tage.",
      "niveau": 3,
      "z": 3,
-     "lin": "4",
+     "lin": "2",
      "loesung": "13 · 7 = 91 Tage. In der 13. Woche."
     }
    ]

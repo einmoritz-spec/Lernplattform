@@ -148,7 +148,7 @@
   const ALT = { Plenum: [["kl"]], Sitzkreis: [["kl"], "Sitzkreis"], Unterrichtsgespräch: [["kl"], "", "Unterrichtsgespräch"], Lehrervortrag: [["kl"], "", "Lehrervortrag"],
     Einzelarbeit: [["ea"]], Partnerarbeit: [["pa"]], Gruppenarbeit: [["ga"]], Stationen: [[], "an Stationen", "Stationenlernen"] };
   function migrieren(p) {
-    for (const x of p.phasen || []) {
+    for (const x of [...(p.phasen || []), ...(p.reserve ? [p.reserve] : [])]) {
       if (!Array.isArray(x.soz)) {
         const a = ALT[x.sozial]; x.soz = a ? [...a[0]] : []; x.ort = x.ort || a?.[1] || ""; x.methoden ||= [];
         if (a?.[2] && !x.methoden.includes(a[2])) x.methoden.push(a[2]);
@@ -173,18 +173,19 @@
   const kinderText = x => [x.kinder, ...teileText(x)].filter(Boolean).join("\n");
   /* ausgeschriebene Arbeitsaufträge: „Was?“ zuerst */
   const auftragListe = x => [6, 0, 1, 2, 3, 4, 5].filter(i => typeof x.auftrag?.[i] === "string" && x.auftrag[i].trim()).map(i => [AUFTRAG[i], x.auftrag[i]]);
-  const auftraegeHtml = p => { const { esc } = L(); return p.phasen.filter(x => auftragListe(x).length).map(x => `<div class="pl-auf"><b>${esc(x.phase)}</b><dl>${auftragListe(x).map(([n, t]) => `<dt>${esc(n)}</dt><dd>${esc(t)}</dd>`).join("")}</dl></div>`).join(""); };
+  const auftraegeHtml = p => { const { esc } = L(); return [...p.phasen, ...(p.reserve ? [p.reserve] : [])].filter(x => auftragListe(x).length).map(x => `<div class="pl-auf"><b>${esc(x.phase)}</b><dl>${auftragListe(x).map(([n, t]) => `<dt>${esc(n)}</dt><dd>${esc(t)}</dd>`).join("")}</dl></div>`).join(""); };
   const neuePhase = (phase = "", min = 5) => ({ id: L().uid(), phase, min, lehrer: "", kinder: "", soz: [], ort: "", methoden: [], medien: [], kommentar: "", kommentarAp: "" });
 
   /* Tabelle für die Exporte: gleiche Spalten wie im Editor */
+  const RESERVE = "Didaktische Reserve";
   function artikulation(p) {
     const sp = spalten(p), [lk, ki] = BESCHRIFTUNG[sp.beschriftung] || BESCHRIFTUNG.kurz, { uhr, tzText } = L();
     const sps = [["zeit", "Zeit", 1], ["phase", "Phase", 1.45], ["lehrer", lk, 3], ["kinder", ki, 3], ["sozial", "Sozialform", 1.35],
       sp.methode && ["methode", "Methode", 1.55], sp.medien && ["medien", "Medien / Material", 1.75], sp.kommentar && ["kommentar", koName(), 2.4], sp.kommentarAp && ["kommentarAp", "Allgemeinpädagogischer Kommentar", 2.4]].filter(Boolean);
     let z = 0;
-    const zeilen = p.phasen.map(x => {
-      const von = z; z += +x.min || 0;
-      const w = { zeit: `${uhr(p.beginn, von)}\n${x.min} Min.`, phase: [x.phase, tzText(p, x), jgText(x, p)].filter(Boolean).join("\n"), lehrer: x.lehrer, kinder: kinderText(x),
+    const zeilen = [...p.phasen, ...(p.reserve ? [p.reserve] : [])].map(x => {
+      const von = z, res = x === p.reserve; if (!res) z += +x.min || 0;
+      const w = { zeit: res ? `Reserve\n+${x.min} Min.` : `${uhr(p.beginn, von)}\n${x.min} Min.`, phase: [x.phase, tzText(p, x), jgText(x, p)].filter(Boolean).join("\n"), lehrer: x.lehrer, kinder: kinderText(x),
         sozial: sozialText(x, sp.kurz), methode: x.methoden.join("\n"), medien: x.medien.map(m => m.name).join("\n"), kommentar: x.kommentar, kommentarAp: x.kommentarAp || "" };
       return sps.map(([k]) => w[k] || "");
     });
@@ -194,6 +195,7 @@
   }
 
   /* ---------- Editor ---------- */
+  const ZEILEN = "tbody tr[data-i]:not(.sv-res)"; // Phasen ohne die didaktische Reserve
   let S; // { sec, p, aendern, voll, meta }
   let offen = null; // Handy: aufgeklappte Phase (id)
   const fmt = n => n + " Min.";
@@ -201,40 +203,41 @@
     const { esc, IC, uhr } = L(), sp = spalten(p), [lk, ki] = BESCHRIFTUNG[sp.beschriftung] || BESCHRIFTUNG.kurz;
     const summe = p.phasen.reduce((a, x) => a + (+x.min || 0), 0), spaltenZahl = 7 + !!sp.methode + !!sp.medien + !!sp.kommentar + !!sp.kommentarAp, S2 = sem();
     const koLeer = fachVon(p) === "deutsch" && S2 ? "z. B. Textbegegnung, stilles Erlesen …" : S2 ? "Fachliche Schwerpunktsetzung …" : "Begründung …";
+    const eng = spaltenZahl >= 9, breit = spaltenZahl - (eng && sp.methode ? 1 : 0), methodeHtml = x => `<div class="sv-chips">${x.methoden.map((m, mi) => `<span class="sv-m" data-mi="${mi}"><span>${esc(m)}</span><button class="sv-m-weg" aria-label="Entfernen">${IC.weg}</button></span>`).join("")}<button class="pl-plus" data-methode data-tip="Methode wählen">${IC.plus}</button></div>`;
     let zeit = 0;
     const zeile = (x, i) => {
-      const von = zeit; zeit += +x.min || 0;
+      const res = i === "r", von = zeit; if (!res) zeit += +x.min || 0;
       const tz = p.ziele.some(Boolean) ? `<div class="sv-tz">${p.ziele.map((z, j) => z ? `<button data-tz="${meta[j].id}" class="${(x.tz || []).includes(meta[j].id) ? "an" : ""}" data-tip="Teilziel ${j + 1}">${j + 1}</button>` : "").join("")}</div>` : "";
       const soz = SOZ.map(([k, n, s, t]) => { const pos = x.soz.indexOf(k); return `<button data-soz="${k}" class="${pos >= 0 ? "an" : ""}" data-tip="${esc(t || n)}">${s}${pos >= 0 && x.soz.length > 1 ? `<sup>${pos + 1}</sup>` : ""}</button>`; }).join("");
       const jgs = jgListe(p), jgx = jgText(x, p);
       const jg = jgs.length ? `<div class="sv-jg">${[...jgs].sort((a, b) => (x.jg || []).includes(String(b)) - (x.jg || []).includes(String(a))).map(n => { const an = (x.jg || []).includes(String(n)); return `<button data-jg="${n}" class="${an ? "an" : ""}" data-tip="${an ? "Nur für Klasse " + n + " – antippen zum Ändern" : "Phase nur für Klasse " + n}">${an ? "" : IC.plus}Kl. ${n}</button>`; }).join("")}</div>` : "";
       const vorschau = [x.lehrer, x.kinder].filter(Boolean).join(" → "), tags = [jgx, sozialText(x, true), ...x.methoden].filter(Boolean);
-      return `<tr data-i="${i}" data-art="${art(x.phase)}" class="${offen === x.id ? "offen" : ""}">
-        <td class="sv-kurz"><button class="sv-kurz-b" data-auf aria-expanded="false"><span class="sv-k-zeit"><b>${uhr(p.beginn, von)}</b><small>${x.min} Min.</small></span>
+      return `<tr data-i="${i}" data-art="${res ? "reserve" : art(x.phase)}" class="${res ? "sv-res " : ""}${offen === x.id ? "offen" : ""}">
+        <td class="sv-kurz"><button class="sv-kurz-b" data-auf aria-expanded="false"><span class="sv-k-zeit"><b>${res ? "+" + x.min : uhr(p.beginn, von)}</b><small>${res ? "" : x.min + " "}Min.</small></span>
           <span class="sv-k-mitte"><b>${esc(x.phase || "Phase")}</b>${vorschau ? `<span class="sv-k-text">${esc(vorschau)}</span>` : `<span class="sv-k-text leer">Antippen zum Planen</span>`}${tags.length ? `<span class="sv-k-tags">${tags.map(t => `<i>${esc(t)}</i>`).join("")}</span>` : ""}</span>
           <span class="sv-k-pfeil">${IC.zu}</span></button></td>
-        <td class="sv-g"><button class="sv-zieh" data-tip="Ziehen zum Verschieben" aria-label="Verschieben">${IC.griff}</button></td>
-        <td class="sv-z"><div class="sv-min"><button class="sv-step" data-step="-1" aria-label="Eine Minute weniger">−</button><input type="number" inputmode="numeric" min="1" max="240" value="${x.min}" data-f="min" aria-label="Minuten"><span>Min.</span><button class="sv-step" data-step="1" aria-label="Eine Minute mehr">+</button></div><small>${uhr(p.beginn, von)}–${uhr(p.beginn, von + (+x.min || 0))}</small></td>
-        <td class="sv-ph"><div contenteditable="plaintext-only" class="sv-ph-n" spellcheck="false" data-f="phase" data-leer="Phase" role="textbox" aria-label="Phase">${esc(x.phase)}</div>${tz}${jg}</td>
+        <td class="sv-g">${res ? "" : `<button class="sv-zieh" data-tip="Ziehen zum Verschieben" aria-label="Verschieben">${IC.griff}</button>`}</td>
+        <td class="sv-z"><div class="sv-min"><button class="sv-step" data-step="-1" aria-label="Eine Minute weniger">−</button><input type="number" inputmode="numeric" min="1" max="240" value="${x.min}" data-f="min" aria-label="Minuten"><span>Min.</span><button class="sv-step" data-step="1" aria-label="Eine Minute mehr">+</button></div><small>${res ? "wenn Zeit bleibt" : `${uhr(p.beginn, von)}–${uhr(p.beginn, von + (+x.min || 0))}`}</small></td>
+        <td class="sv-ph"><div contenteditable="plaintext-only" class="sv-ph-n" spellcheck="false" data-f="phase" data-leer="Phase" role="textbox" aria-label="Phase">${esc(x.phase || (res ? RESERVE : ""))}</div>${tz}${jg}</td>
         <td class="sv-lk" data-l="${esc(lk)}"><div contenteditable="plaintext-only" data-f="lehrer" data-leer="${esc(lk)} …">${esc(x.lehrer)}</div>${auftragKnopf(x)}</td>
         <td class="sv-ki" data-l="${esc(ki)}"><div contenteditable="plaintext-only" data-f="kinder" data-leer="${esc(ki)} …">${esc(x.kinder)}</div>${x.teile?.length ? "" : `<button class="sv-7 sv-tl-neu" data-teileneu data-tip="Basis und Erweitert, Stationen, Rollen">${IC.plus}Gruppen</button>`}</td>
-        <td class="sv-so" data-l="Sozialform" tabindex="0"><button class="sv-soz-k ${x.soz.length || x.ort ? "da" : ""}" data-sozwahl>${x.soz.length || x.ort ? esc(sozialText(x, true)) : `${IC.plus}<span>Sozialform</span>`}</button><div class="sv-soz">${soz}</div><button class="sv-ort ${x.ort ? "da" : ""}" data-ort>${x.ort ? esc(x.ort) : `${IC.plus}Raum`}</button></td>
-        ${sp.methode ? `<td class="sv-mt" data-l="Methode" tabindex="0"><div class="sv-chips">${x.methoden.map((m, mi) => `<span class="sv-m" data-mi="${mi}"><span>${esc(m)}</span><button class="sv-m-weg" aria-label="Entfernen">${IC.weg}</button></span>`).join("")}<button class="pl-plus" data-methode data-tip="Methode wählen">${IC.plus}</button></div></td>` : ""}
+        <td class="sv-so" data-l="${eng && sp.methode ? "Sozialform und Methode" : "Sozialform"}" tabindex="0"><button class="sv-soz-k ${x.soz.length || x.ort ? "da" : ""}" data-sozwahl>${x.soz.length || x.ort ? esc(sozialText(x, true)) : `${IC.plus}<span>Sozialform</span>`}</button><div class="sv-soz">${soz}</div><button class="sv-ort ${x.ort ? "da" : ""}" data-ort>${x.ort ? esc(x.ort) : `${IC.plus}Raum`}</button>${eng && sp.methode ? `<div class="sv-mt-in">${methodeHtml(x)}</div>` : ""}</td>
+        ${sp.methode && !eng ? `<td class="sv-mt" data-l="Methode" tabindex="0">${methodeHtml(x)}</td>` : ""}
         ${sp.medien ? `<td class="sv-me" data-l="Material" tabindex="0"><div class="pl-chips">${x.medien.map((m, mi) => L().chip(m, mi)).join("")}<button class="pl-plus" data-medium data-tip="Material hinzufügen">${IC.plus}</button></div></td>` : ""}
         ${sp.kommentar ? `<td class="sv-ko" data-l="${koName()}"><div contenteditable="plaintext-only" data-f="kommentar" data-leer="${koLeer}">${esc(x.kommentar)}</div></td>` : ""}
         ${sp.kommentarAp ? `<td class="sv-ko" data-l="Allgemeinpädagogischer Kommentar"><div contenteditable="plaintext-only" data-f="kommentarAp" data-leer="z. B. Motivation aufbauen …">${esc(x.kommentarAp || "")}</div></td>` : ""}
-        <td class="sv-ak"><button class="sv-m-nur" data-schieb="-1" aria-label="Nach oben">${IC.hoch}</button><button class="sv-m-nur" data-schieb="1" aria-label="Nach unten">${IC.runter}</button><button data-kopie data-tip="Duplizieren" aria-label="Duplizieren">${IC.kopie}</button><button data-weg data-tip="Entfernen" aria-label="Entfernen">${IC.muell}</button><button class="sv-m-nur sv-fertig" data-auf>Fertig</button></td></tr>
-        ${x.teile?.length ? `<tr class="sv-tl ${offen === x.id ? "offen" : ""}" data-tl="${i}"><td colspan="${spaltenZahl}"><div class="sv-teile">${x.teile.map((y, j) => `<div class="sv-teil" data-j="${j}"><div contenteditable="plaintext-only" class="sv-teil-n" data-tf="n" data-leer="Gruppe">${esc(y.n)}</div><div contenteditable="plaintext-only" data-tf="t" data-leer="Was tut diese Gruppe?">${esc(y.t)}</div><button class="sv-m-weg" data-teilweg aria-label="Gruppe entfernen">${IC.weg}</button></div>`).join("")}<button class="pl-plus" data-teilplus aria-label="Gruppe hinzufügen" data-tip="Gruppe">${IC.plus}</button></div></td></tr>` : ""}
-        <tr class="sv-zw" data-nach="${i}"><td colspan="${spaltenZahl}"><button data-einfuegen="${i}" aria-label="Phase einfügen">${IC.plus}</button></td></tr>`;
+        <td class="sv-ak">${res ? "" : `<button class="sv-m-nur" data-schieb="-1" aria-label="Nach oben">${IC.hoch}</button><button class="sv-m-nur" data-schieb="1" aria-label="Nach unten">${IC.runter}</button><button data-kopie data-tip="Duplizieren" aria-label="Duplizieren">${IC.kopie}</button>`}<button data-weg data-tip="Entfernen" aria-label="Entfernen">${IC.muell}</button><button class="sv-m-nur sv-fertig" data-auf>Fertig</button></td></tr>
+        ${x.teile?.length ? `<tr class="sv-tl ${offen === x.id ? "offen" : ""}" data-tl="${i}"><td colspan="${breit}"><div class="sv-teile">${x.teile.map((y, j) => `<div class="sv-teil" data-j="${j}"><div contenteditable="plaintext-only" class="sv-teil-n" data-tf="n" data-leer="Gruppe">${esc(y.n)}</div><div contenteditable="plaintext-only" data-tf="t" data-leer="Was tut diese Gruppe?">${esc(y.t)}</div><button class="sv-m-weg" data-teilweg aria-label="Gruppe entfernen">${IC.weg}</button></div>`).join("")}<button class="pl-plus" data-teilplus aria-label="Gruppe hinzufügen" data-tip="Gruppe">${IC.plus}</button></div></td></tr>` : ""}
+        ${res ? "" : `<tr class="sv-zw" data-nach="${i}"><td colspan="${breit}"><button data-einfuegen="${i}" aria-label="Phase einfügen">${IC.plus}</button></td></tr>`}`;
     };
-    const kopf = [["sv-g", ""], ["sv-z", "Zeit"], ["sv-ph", "Phase"], ["", lk], ["", ki], ["sv-so", "Sozialform", "Plenum, Einzel-, Partner- oder Gruppenarbeit"],
-      sp.methode && ["sv-mt", "Methode", "Handlungsmuster, z. B. Unterrichtsgespräch, Versuch"], sp.medien && ["sv-me", "Medien / Material"], sp.kommentar && ["sv-ko", koName(), S2 ? "Schwerpunktsetzung der Fachlichkeit" : "Didaktisch-methodische Begründung"], sp.kommentarAp && ["sv-ko", "Allgemeinpädagogischer Kommentar", "Allgemeinpädagogische Bezüge"], ["sv-ak", ""]].filter(Boolean);
+    const kopf = [["sv-g", ""], ["sv-z", "Zeit"], ["sv-ph", "Phase"], ["", lk], ["", ki], ["sv-so", eng && sp.methode ? "Sozialform / Methode" : "Sozialform", "Plenum, Einzel-, Partner- oder Gruppenarbeit"],
+      sp.methode && !eng && ["sv-mt", "Methode", "Handlungsmuster, z. B. Unterrichtsgespräch, Versuch"], sp.medien && ["sv-me", "Medien / Material"], sp.kommentar && ["sv-ko", koName(), S2 ? "Schwerpunktsetzung der Fachlichkeit" : "Didaktisch-methodische Begründung"], sp.kommentarAp && ["sv-ko", "Allgemeinpädagogischer Kommentar", "Allgemeinpädagogische Bezüge"], ["sv-ak", ""]].filter(Boolean);
     return `<div class="sv-kopf"><h3>Verlauf</h3><span class="pl-summe ${summe === p.dauer ? "ok" : "ab"}" data-tip="${summe < p.dauer ? `Noch ${p.dauer - summe} Min. frei` : summe > p.dauer ? `${summe - p.dauer} Min. zu viel` : "Passt genau"}">${summe} / ${p.dauer} Min.</span>
         <span class="sv-knoepfe"><button class="sv-k" id="svVorlage" data-tip="Artikulation aus Vorlage">${IC.vorlage}<span>Vorlage</span></button><button class="sv-k" id="svSpalten" data-tip="Spalten und Beschriftung">${IC.spalten}<span>Spalten</span></button></span></div>
       ${leiste(p, summe)}
-      <div class="sv-tab"><table class="sv-t ${spaltenZahl >= 9 ? "eng" : ""}"><thead><tr>${kopf.map(([c, n, t]) => `<th class="${c}">${t ? `<span data-tip="${t}">${n}</span>` : n}</th>`).join("")}</tr></thead>
-      <tbody>${p.phasen.map(zeile).join("")}</tbody></table></div>
-      <div class="sv-fuss"><button class="pl-klein" id="svNeu">${IC.plus}Phase</button>${S2 ? pruefpunkte(p, meta) : ""}</div>`;
+      <div class="sv-tab"><table class="sv-t ${eng ? "eng" : ""}"><thead><tr>${kopf.map(([c, n, t]) => `<th class="${c}">${t ? `<span data-tip="${t}">${n}</span>` : n}</th>`).join("")}</tr></thead>
+      <tbody>${p.phasen.map(zeile).join("")}${p.reserve ? zeile(p.reserve, "r") : ""}</tbody></table></div>
+      <div class="sv-fuss"><button class="pl-klein" id="svNeu">${IC.plus}Phase</button>${p.reserve ? "" : `<button class="pl-klein" id="svReserve" data-tip="Zählt nicht zur Dauer">${IC.plus}Didaktische Reserve</button>`}${S2 ? pruefpunkte(p, meta) : ""}</div>`;
   }
   /* Vollständiger Arbeitsauftrag: 7 Aspekte zum Ausschreiben oder Abhaken (Fachseminar Mathematik, S. 15) */
   const auftragZahl = x => (x.auftrag || []).filter(Boolean).length;
@@ -263,19 +266,19 @@
       ${p.phasen.map((x, i) => `<div class="sv-seg" data-i="${i}" data-art="${art(x.phase)}" style="flex:${+x.min || 0.0001} 1 0"><span><b>${esc(x.phase || "Phase")}</b><small>${x.min}</small></span><i class="sv-grenze" data-g="${i}"></i></div>`).join("")}
       ${summe < p.dauer ? `<div class="sv-seg frei" style="flex:${p.dauer - summe} 1 0"><span><small>${p.dauer - summe} frei</small></span></div>` : ""}
       ${summe > p.dauer ? `<div class="sv-ende" style="left:${p.dauer / gesamt * 100}%" data-tip="Stundenende"></div>` : ""}
-      </div><span class="sv-uhr">${uhr(p.beginn, p.dauer)}</span></div>`;
+      </div><span class="sv-uhr">${uhr(p.beginn, p.dauer)}</span>${p.reserve ? `<div class="sv-leiste-res" data-res style="flex:0 1 ${Math.min(25, (+p.reserve.min || 5) / gesamt * 100).toFixed(1)}%" data-tip="Didaktische Reserve, wenn Zeit bleibt"><span><b>Reserve</b><small>${+p.reserve.min || 0}</small></span></div>` : ""}</div>`;
   }
 
   function zeigen(sec, p, opt) {
     S = { sec, p, ...opt };
     sec.innerHTML = html(p, opt.meta);
-    binden();
+    if (opt.lesen) lesenBinden(); else binden();
   }
   const neu = () => zeigen(S.sec, S.p, S);
   const geaendert = (neuZeichnen) => { S.aendern(); if (neuZeichnen) neu(); };
   const zeitNachziehen = () => {
     const { uhr } = L(), p = S.p; let z = 0;
-    L().$$("tbody tr[data-i]", S.sec).forEach((tr, i) => { const m = +p.phasen[i].min || 0; L().$(".sv-z small", tr).textContent = `${uhr(p.beginn, z)}–${uhr(p.beginn, z + m)}`; const k = L().$(".sv-k-zeit", tr); if (k) k.innerHTML = `<b>${uhr(p.beginn, z)}</b><small>${m} Min.</small>`; z += m; });
+    L().$$(ZEILEN, S.sec).forEach((tr, i) => { const m = +p.phasen[i].min || 0; L().$(".sv-z small", tr).textContent = `${uhr(p.beginn, z)}–${uhr(p.beginn, z + m)}`; const k = L().$(".sv-k-zeit", tr); if (k) k.innerHTML = `<b>${uhr(p.beginn, z)}</b><small>${m} Min.</small>`; z += m; });
     const s = L().$(".pl-summe", S.sec); s.textContent = `${z} / ${p.dauer} Min.`; s.className = `pl-summe ${z === p.dauer ? "ok" : "ab"}`;
     const alt = L().$(".sv-leiste-w", S.sec); const d = document.createElement("div"); d.innerHTML = leiste(p, z); alt.replaceWith(d.firstElementChild); leisteBinden(); pruefNachziehen();
   };
@@ -286,31 +289,41 @@
     if (alt) alt.replaceWith(...d.childNodes); else f.append(...d.childNodes);
   };
 
+  /* Nur ansehen: Zeitleiste springt zur Phase, Handy klappt auf, Aufträge lassen sich lesen */
+  function lesenBinden() {
+    const { $, $$ } = L(), sec = S.sec, p = S.p, von = i => i === "r" ? p.reserve : p.phasen[+i];
+    $("tbody", sec).onclick = e => {
+      const tr = e.target.closest("tr[data-i]"), x = tr && von(tr.dataset.i); if (!x) return;
+      if (e.target.closest("[data-auf]")) { const auf = offen !== x.id; offen = auf ? x.id : null; $$("tbody tr", sec).forEach(r => r.classList.toggle("offen", auf && (r === tr || r.dataset.tl === tr.dataset.i))); }
+      else if (e.target.closest("[data-auftrag]")) auftragLesen(e.target.closest("[data-auftrag]"), x);
+    };
+    leisteBinden();
+  }
   function binden() {
     const { $, $$ } = L(), sec = S.sec, p = S.p, tb = $("tbody", sec);
     const fuss = $(".sv-fuss", sec);
     if (fuss) { const haken = e => { const h = e.target.closest("[data-haken]"); if (!h) return; p.haken = { ...(p.haken || {}) }; if (p.haken[h.dataset.haken]) delete p.haken[h.dataset.haken]; else p.haken[h.dataset.haken] = true; S.aendern(); pruefNachziehen(); };
       fuss.onclick = haken; fuss.onkeydown = e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); haken(e); } }; }
-    const zeileVon = e => { const tr = e.target.closest("tr[data-i]"); return tr ? [+tr.dataset.i, p.phasen[+tr.dataset.i], tr] : [-1]; };
+    const zeileVon = e => { const tr = e.target.closest("tr[data-i]"); return !tr ? [-1] : tr.dataset.i === "r" ? [-1, p.reserve, tr] : [+tr.dataset.i, p.phasen[+tr.dataset.i], tr]; };
     tb.oninput = e => {
-      const tf = e.target.dataset.tf; if (tf) { p.phasen[+e.target.closest("[data-tl]").dataset.tl].teile[+e.target.closest("[data-j]").dataset.j][tf] = e.target.innerText.trim(); S.aendern(); return; }
+      const tf = e.target.dataset.tf; if (tf) { (k => k === "r" ? p.reserve : p.phasen[+k])(e.target.closest("[data-tl]").dataset.tl).teile[+e.target.closest("[data-j]").dataset.j][tf] = e.target.innerText.trim(); S.aendern(); return; }
       const f = e.target.dataset.f, [, x, tr] = zeileVon(e); if (!f || !x) return;
       if (f === "min") { x.min = Math.max(0, Math.round(+e.target.value) || 0); S.aendern(); zeitNachziehen(); return; }
       x[f] = e.target.isContentEditable ? e.target.innerText.trim() : e.target.value;
-      if (f === "phase") { tr.dataset.art = art(x.phase); const seg = $(`.sv-seg[data-i="${tr.dataset.i}"]`, sec); if (seg) { seg.dataset.art = tr.dataset.art; $("b", seg).textContent = x.phase || "Phase"; } pruefNachziehen(); }
+      if (f === "phase" && x !== p.reserve) { tr.dataset.art = art(x.phase); const seg = $(`.sv-seg[data-i="${tr.dataset.i}"]`, sec); if (seg) { seg.dataset.art = tr.dataset.art; $("b", seg).textContent = x.phase || "Phase"; } pruefNachziehen(); }
       S.aendern();
     };
     tb.onclick = e => {
       const [i, x] = zeileVon(e), nimm = a => e.target.closest(`[data-${a}]`);
       let b;
       if ((b = nimm("einfuegen"))) { const n = +b.dataset.einfuegen, np = neuePhase("", 5); p.phasen.splice(n + 1, 0, np); offen = np.id; geaendert(true); fokus(n + 1, "phase"); return; }
-      const tl = e.target.closest("[data-tl]"); if (tl) { const y = p.phasen[+tl.dataset.tl];
+      const tl = e.target.closest("[data-tl]"); if (tl) { const y = tl.dataset.tl === "r" ? p.reserve : p.phasen[+tl.dataset.tl];
         if (nimm("teilplus")) { y.teile.push({ n: "", t: "" }); geaendert(true); L().$$(`[data-tl="${tl.dataset.tl}"] .sv-teil-n`, S.sec).at(-1)?.focus(); }
         else if (nimm("teilweg")) { y.teile.splice(+e.target.closest("[data-j]").dataset.j, 1); if (!y.teile.length) delete y.teile; geaendert(true); }
         return; }
       if (!x) return;
       if (nimm("teileneu")) { teileWaehlen(nimm("teileneu"), x, i); return; }
-      if (nimm("auf")) { offen = offen === x.id ? null : x.id; neu(); if (offen) { const tr = L().$$("tbody tr[data-i]", S.sec)[i]; tr?.scrollIntoView({ block: "start", behavior: "smooth" }); } return; }
+      if (nimm("auf")) { offen = offen === x.id ? null : x.id; neu(); if (offen) { const tr = L().$(`tbody tr[data-i="${i < 0 ? "r" : i}"]`, S.sec); tr?.scrollIntoView({ block: "start", behavior: "smooth" }); } return; }
       if ((b = nimm("step"))) { x.min = Math.max(1, Math.min(240, (+x.min || 0) + +b.dataset.step)); L().$('[data-f="min"]', b.closest("tr")).value = x.min; S.aendern(); zeitNachziehen(); return; }
       if ((b = nimm("schieb"))) { const j = i + +b.dataset.schieb; if (j < 0 || j >= p.phasen.length) return; p.phasen.splice(j, 0, p.phasen.splice(i, 1)[0]); geaendert(true); return; }
       if ((b = nimm("soz"))) { const k = b.dataset.soz; x.soz = x.soz.includes(k) ? x.soz.filter(y => y !== k) : [...x.soz, k]; geaendert(true); }
@@ -324,14 +337,16 @@
       else if (nimm("medium")) L().mediumWaehlen(nimm("medium"), p, x, () => { S.aendern(); S.voll(); });
       else if (e.target.closest(".pl-chip-weg")) { e.preventDefault(); x.medien.splice(+e.target.closest(".pl-chip").dataset.mi, 1); S.aendern(); S.voll(); }
       else if (nimm("kopie")) { const k = structuredClone(x); k.id = L().uid(); p.phasen.splice(i + 1, 0, k); geaendert(true); }
+      else if (nimm("weg") && x === p.reserve) { delete p.reserve; geaendert(true); hinweis("Didaktische Reserve entfernt", () => { p.reserve = x; geaendert(true); }); }
       else if (nimm("weg")) { const weg = p.phasen.splice(i, 1)[0]; geaendert(true); hinweis(`„${weg.phase || "Phase"}“ entfernt`, () => { p.phasen.splice(i, 0, weg); geaendert(true); }); }
       /* Auswahlfelder (Sozialform, Methode, Material): ein Klick irgendwo in die Zelle öffnet die Auswahl */
-      else if (!e.target.closest("a,input,.sv-m,.pl-chip")) { const td = e.target.closest("td.sv-so,td.sv-mt,td.sv-me"); if (td) zelleOeffnen(td, x); else fokusZelle(e.target); }
+      else if (!e.target.closest("a,input,.sv-m,.pl-chip")) { const td = e.target.closest("td.sv-so,td.sv-mt,td.sv-me"); if (td) zelleOeffnen(td, x, "", !!e.target.closest(".sv-mt-in")); else fokusZelle(e.target); }
     };
     /* Klick neben das Textfeld einer Zelle (Rand, Leerraum): Cursor ins Feld */
     const fokusZelle = ziel => { const td = ziel.closest("td.sv-lk,td.sv-ki,td.sv-ko"); const d = td && !ziel.closest("[contenteditable],button") && td.querySelector("[contenteditable]"); if (d) { d.focus(); const r = document.createRange(); r.selectNodeContents(d); r.collapse(false); getSelection().removeAllRanges(); getSelection().addRange(r); } };
     /* Auswahlzelle öffnen; mit „taste“ (erstes getipptes Zeichen) landet es direkt im Suchfeld der Auswahl */
-    const zelleOeffnen = (td, x, taste) => {
+    const zelleOeffnen = (td, x, taste, inMethode) => {
+      if (inMethode) { methodeWaehlen(td, x); return; }
       if (td.classList.contains("sv-so")) { if (matchMedia("(max-width:700px)").matches) return; sozWaehlen(td, x); return; }
       if (td.classList.contains("sv-mt")) methodeWaehlen(td, x);
       else L().mediumWaehlen(td, S.p, x, () => { S.aendern(); S.voll(); });
@@ -353,17 +368,19 @@
     tb.addEventListener("focusin", e => { const n = e.target.closest(".sv-ph-n"); if (n && !window.Mobil?.handy?.()) phaseVorschlag(n, false); });
     tb.addEventListener("input", e => { const n = e.target.closest(".sv-ph-n"); if (n && document.querySelector(".pl-pop.sv-pop-ph")) phaseVorschlag(n, true); });
     $("#svNeu", sec).onclick = () => { const r = Math.max(5, p.dauer - p.phasen.reduce((a, x) => a + (+x.min || 0), 0)), np = neuePhase("", Math.min(r, 20)); p.phasen.push(np); offen = np.id; geaendert(true); fokus(p.phasen.length - 1, "phase"); };
+    $("#svReserve", sec)?.addEventListener("click", () => { p.reserve = neuePhase(RESERVE, 5); offen = p.reserve.id; geaendert(true); $('tr.sv-res [data-f="kinder"]', sec)?.focus(); });
     $("#svVorlage", sec).onclick = e => vorlageWaehlen(e.currentTarget);
     $("#svSpalten", sec).onclick = e => spaltenWaehlen(e.currentTarget);
     leisteBinden();
   }
-  const fokus = (i, f) => { const tr = L().$$("tbody tr[data-i]", S.sec)[i]; const el = tr && L().$(`[data-f="${f || "phase"}"]`, tr); if (el) { el.focus(); if (el.isContentEditable) { const r = document.createRange(); r.selectNodeContents(el); r.collapse(false); getSelection().removeAllRanges(); getSelection().addRange(r); } } };
+  const fokus = (i, f) => { const tr = L().$$(ZEILEN, S.sec)[i]; const el = tr && L().$(`[data-f="${f || "phase"}"]`, tr); if (el) { el.focus(); if (el.isContentEditable) { const r = document.createRange(); r.selectNodeContents(el); r.collapse(false); getSelection().removeAllRanges(); getSelection().addRange(r); } } };
 
   /* Zeitleiste: Grenze ziehen (verschiebt Minuten zwischen zwei Phasen; die letzte Grenze verlängert/verkürzt), Klick auf Abschnitt springt zur Zeile */
   function leisteBinden() {
     const { $, $$ } = L(), p = S.p, bar = $("#svLeiste", S.sec); if (!bar) return;
-    bar.onclick = e => { if (e.target.closest(".sv-grenze")) return; const s = e.target.closest(".sv-seg[data-i]"); if (!s) return; if (window.Mobil?.handy?.()) { offen = p.phasen[+s.dataset.i]?.id; neu(); } const tr = $$("tbody tr[data-i]", S.sec)[+s.dataset.i]; tr?.scrollIntoView({ block: "nearest", behavior: "smooth" }); tr?.classList.add("blink"); setTimeout(() => tr?.classList.remove("blink"), 900); };
-    bar.onpointerdown = e => {
+    const resB = $("[data-res]", S.sec); if (resB) resB.onclick = () => { if (window.Mobil?.handy?.()) { offen = p.reserve.id; $("tr.sv-res", S.sec)?.classList.add("offen"); } const tr = $("tr.sv-res", S.sec); tr?.scrollIntoView({ block: "nearest", behavior: "smooth" }); tr?.classList.add("blink"); setTimeout(() => tr?.classList.remove("blink"), 900); };
+    bar.onclick = e => { if (e.target.closest(".sv-grenze")) return; const s = e.target.closest(".sv-seg[data-i]"); if (!s) return; if (window.Mobil?.handy?.()) { offen = p.phasen[+s.dataset.i]?.id; if (S.lesen) $$("tbody tr", S.sec).forEach(r => r.classList.toggle("offen", r.dataset.i === s.dataset.i || r.dataset.tl === s.dataset.i)); else neu(); } const tr = $$(ZEILEN, S.sec)[+s.dataset.i]; tr?.scrollIntoView({ block: "nearest", behavior: "smooth" }); tr?.classList.add("blink"); setTimeout(() => tr?.classList.remove("blink"), 900); };
+    if (!S.lesen) bar.onpointerdown = e => {
       const g = e.target.closest(".sv-grenze"); if (!g) return;
       e.preventDefault(); g.setPointerCapture(e.pointerId);
       const i = +g.dataset.g, letzte = i === p.phasen.length - 1, a0 = +p.phasen[i].min || 0, b0 = letzte ? 0 : +p.phasen[i + 1].min || 0;
@@ -374,7 +391,7 @@
         const d = Math.round((ev.clientX - x0) / proMin);
         const a = letzte ? Math.max(1, Math.min(240, a0 + d)) : Math.max(1, Math.min(a0 + b0 - 1, a0 + d));
         p.phasen[i].min = a; if (!letzte) p.phasen[i + 1].min = a0 + b0 - a;
-        [i, i + 1].forEach(k => { if (!segs[k]) return; segs[k].style.flexGrow = p.phasen[k].min; $("small", segs[k]).textContent = p.phasen[k].min; const inp = $$("tbody tr[data-i]", S.sec)[k]?.querySelector('[data-f="min"]'); if (inp) inp.value = p.phasen[k].min; });
+        [i, i + 1].forEach(k => { if (!segs[k]) return; segs[k].style.flexGrow = p.phasen[k].min; $("small", segs[k]).textContent = p.phasen[k].min; const inp = $$(ZEILEN, S.sec)[k]?.querySelector('[data-f="min"]'); if (inp) inp.value = p.phasen[k].min; });
         const frei = $(".sv-seg.frei", bar); if (frei && letzte) { const r = p.dauer - p.phasen.reduce((s, x) => s + (+x.min || 0), 0); frei.style.flexGrow = Math.max(0, r); $("small", frei).textContent = r > 0 ? r + " frei" : ""; }
       };
       g.onpointerup = () => { g.onpointermove = g.onpointerup = null; bar.classList.remove("zieht"); document.body.style.cursor = ""; S.aendern(); zeitNachziehen(); };
@@ -385,7 +402,7 @@
   function ziehenStart(e) {
     const h = e.target.closest(".sv-zieh"); if (!h) return;
     e.preventDefault();
-    const { $$ } = L(), p = S.p, tr = h.closest("tr"), von = +tr.dataset.i, zeilen = $$("tbody tr[data-i]", S.sec);
+    const { $$ } = L(), p = S.p, tr = h.closest("tr"), von = +tr.dataset.i, zeilen = $$(ZEILEN, S.sec);
     const mitten = zeilen.map(z => { const r = z.getBoundingClientRect(); return r.top + r.height / 2; });
     const linie = document.createElement("div"); linie.className = "sv-ziel"; S.sec.append(linie);
     tr.classList.add("zieht"); let nach = von;
@@ -467,6 +484,10 @@
     pop(knopf, `<div class="pl-pop-titel">Nicht alle tun dasselbe</div>${V.map((v, j) => `<button class="pl-pop-eintrag" data-v="${j}">${esc(v.join(" · "))}</button>`).join("")}`, pp => {
       pp.onclick = e => { const b = e.target.closest("[data-v]"); if (!b) return; x.teile = V[+b.dataset.v].map(n => ({ n, t: "" })); pp.remove(); geaendert(true); L().$(`[data-tl="${i}"] [data-tf="t"]`, S.sec)?.focus(); };
     });
+  }
+  function auftragLesen(knopf, x) {
+    const { pop, esc } = L();
+    pop(knopf, `<div class="pl-pop-titel sv-pop-k">Arbeitsauftrag</div><dl class="sv-7l">${auftragListe(x).map(([n, t]) => `<dt>${esc(n)}</dt><dd>${esc(t)}</dd>`).join("")}</dl>`, pp => pp.classList.add("sv-pop-7"));
   }
   function auftragWaehlen(knopf, x) {
     const { pop, esc } = L(), wert = i => x.auftrag?.[i] || "";

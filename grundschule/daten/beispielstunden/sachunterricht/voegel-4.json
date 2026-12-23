@@ -365,7 +365,8 @@
    "s": {
     "titel": "Forscherbogen: Was kann die Feder?",
     "groesse": 15,
-    "lin": "3"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {
@@ -391,7 +392,7 @@
      "loesung": "Unter den anderen Federn. Sie hält warm.",
      "niveau": 0,
      "z": 2,
-     "lin": "4"
+     "lin": "2"
     }
    ]
   },
@@ -401,7 +402,8 @@
    "s": {
     "titel": "Wörter zum Ausschneiden (für zwei Kinder)",
     "groesse": 16,
-    "lin": "3"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {

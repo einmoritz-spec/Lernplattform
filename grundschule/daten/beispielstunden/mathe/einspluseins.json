@@ -356,7 +356,9 @@
    "name": "Verdoppeln hilft",
    "s": {
     "titel": "Verdoppeln hilft",
-    "groesse": 15
+    "groesse": 15,
+    "klasse": "1",
+    "lin": "1"
    },
    "bs": [
     {
@@ -443,7 +445,9 @@
      "klasse": false,
      "nr": false
     },
-    "seitenzahl": false
+    "seitenzahl": false,
+    "klasse": "1",
+    "lin": "1"
    },
    "bs": [
     {

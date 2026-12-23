@@ -385,7 +385,8 @@
    "s": {
     "titel": "Wiese oder Rasen?",
     "groesse": 15,
-    "lin": "2"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {
@@ -468,7 +469,8 @@
    "s": {
     "titel": "Die Wiese als Zuhause",
     "groesse": 15,
-    "lin": "2"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {

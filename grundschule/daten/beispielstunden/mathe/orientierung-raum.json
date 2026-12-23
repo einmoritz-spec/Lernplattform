@@ -369,7 +369,9 @@
      "klasse": false,
      "nr": false
     },
-    "seitenzahl": false
+    "seitenzahl": false,
+    "klasse": "1",
+    "lin": "1"
    },
    "bs": [
     {
@@ -395,7 +397,9 @@
      "klasse": false,
      "nr": false
     },
-    "seitenzahl": false
+    "seitenzahl": false,
+    "klasse": "1",
+    "lin": "1"
    },
    "bs": [
     {
@@ -413,7 +417,9 @@
    "name": "Wo liegt was?",
    "s": {
     "titel": "Wo liegt was?",
-    "groesse": 16
+    "groesse": 16,
+    "klasse": "1",
+    "lin": "1"
    },
    "bs": [
     {

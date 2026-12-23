@@ -390,7 +390,8 @@
    "s": {
     "titel": "Unser fairer Versuch",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {
@@ -496,7 +497,8 @@
    "s": {
     "titel": "Fair oder unfair?",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {

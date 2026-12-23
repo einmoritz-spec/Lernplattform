@@ -508,7 +508,8 @@
    "s": {
     "titel": "Welchen Hund meinst du?",
     "groesse": 14,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "3"
    },
    "bs": [
     {

@@ -386,7 +386,8 @@
    "s": {
     "titel": "Mein Webplan",
     "groesse": 14,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "3"
    },
    "bs": [
     {
@@ -519,7 +520,8 @@
    "s": {
     "titel": "Mein Gewebe",
     "groesse": 14,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "3"
    },
    "bs": [
     {

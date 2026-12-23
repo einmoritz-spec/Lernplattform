@@ -451,7 +451,8 @@
    "s": {
     "titel": "Unsere Nachbarn",
     "groesse": 15,
-    "lin": "3"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {

@@ -396,7 +396,8 @@
    "s": {
     "titel": "Mikas Budgetplan für vier Wochen",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {
@@ -505,7 +506,8 @@
    "s": {
     "titel": "Spielkarten",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {

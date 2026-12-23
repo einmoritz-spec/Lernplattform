@@ -389,7 +389,8 @@
    "s": {
     "titel": "Würfelwörter: drei Vorsilben",
     "groesse": 14,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "3"
    },
    "bs": [
     {
@@ -490,7 +491,8 @@
    "s": {
     "titel": "Würfelwörter: fünf Vorsilben",
     "groesse": 14,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "3"
    },
    "bs": [
     {

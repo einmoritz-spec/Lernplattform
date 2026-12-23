@@ -301,7 +301,9 @@
    "name": "Tierkarten für die Übungsschüssel",
    "s": {
     "titel": "Tierkarten zum Fangen",
-    "groesse": 16
+    "groesse": 16,
+    "klasse": "2",
+    "lin": "2"
    },
    "bs": [
     {
@@ -321,7 +323,8 @@
    "s": {
     "titel": "So forschen wir",
     "groesse": 15,
-    "lin": "4"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {

@@ -461,7 +461,8 @@
    "s": {
     "titel": "Das Malkreuz verrät alles",
     "groesse": 13,
-    "lin": "3"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {
@@ -535,7 +536,8 @@
    "s": {
     "titel": "Untereinander mit Sternen",
     "groesse": 13,
-    "lin": "3"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {

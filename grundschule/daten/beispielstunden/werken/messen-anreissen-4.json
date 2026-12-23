@@ -554,7 +554,8 @@
    "s": {
     "titel": "Bestellzettel für das Wichtelzimmer",
     "groesse": 15,
-    "lin": "3"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {

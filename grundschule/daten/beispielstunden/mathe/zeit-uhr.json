@@ -336,7 +336,8 @@
    "s": {
     "titel": "Unser Zooausflug",
     "groesse": 14,
-    "lin": "k7"
+    "lin": "k7",
+    "klasse": "3"
    },
    "bs": [
     {
@@ -433,7 +434,8 @@
    "s": {
     "titel": "Weiterdenken",
     "groesse": 14,
-    "lin": "k7"
+    "lin": "k7",
+    "klasse": "3"
    },
    "bs": [
     {
@@ -500,7 +502,9 @@
      "klasse": false,
      "nr": false
     },
-    "seitenzahl": false
+    "seitenzahl": false,
+    "klasse": "3",
+    "lin": "3"
    },
    "bs": [
     {

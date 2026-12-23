@@ -444,7 +444,8 @@
    "s": {
     "titel": "Was braucht ein Samen?",
     "groesse": 15,
-    "lin": "2"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {
@@ -530,7 +531,8 @@
    "s": {
     "titel": "Denken wie ein Gärtner",
     "groesse": 15,
-    "lin": "2"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {
@@ -578,7 +580,9 @@
    "name": "Schrittkarte: So setzt ihr die Becher an",
    "s": {
     "titel": "Schrittkarte",
-    "groesse": 16
+    "groesse": 16,
+    "klasse": "2",
+    "lin": "2"
    },
    "bs": [
     {

@@ -374,7 +374,8 @@
    "s": {
     "titel": "Immer 7 Euro",
     "groesse": 16,
-    "lin": "1"
+    "lin": "1",
+    "klasse": "1"
    },
    "bs": [
     {
@@ -462,7 +463,8 @@
    "s": {
     "titel": "Wie viel ist es?",
     "groesse": 16,
-    "lin": "1"
+    "lin": "1",
+    "klasse": "1"
    },
    "bs": [
     {

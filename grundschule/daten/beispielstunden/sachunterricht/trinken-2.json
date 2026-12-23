@@ -391,7 +391,8 @@
    "s": {
     "titel": "Mein Zauberwasser",
     "groesse": 16,
-    "lin": "1"
+    "lin": "1",
+    "klasse": "1"
    },
    "bs": [
     {
@@ -444,7 +445,8 @@
    "s": {
     "titel": "Zwei Kannen ★",
     "groesse": 15,
-    "lin": "1"
+    "lin": "1",
+    "klasse": "1"
    },
    "bs": [
     {

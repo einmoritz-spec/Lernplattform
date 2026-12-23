@@ -311,7 +311,9 @@
    "name": "Karten: Wunsch oder Recht?",
    "s": {
     "titel": "Wunsch oder Recht?",
-    "groesse": 14
+    "groesse": 14,
+    "klasse": "3",
+    "lin": "3"
    },
    "bs": [
     {
@@ -330,7 +332,8 @@
    "s": {
     "titel": "Welches Recht ist das?",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "3"
    },
    "bs": [
     {

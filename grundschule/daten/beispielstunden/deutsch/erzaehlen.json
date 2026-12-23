@@ -440,7 +440,9 @@
      "datum": false,
      "klasse": false,
      "nr": false
-    }
+    },
+    "klasse": "2",
+    "lin": "2"
    },
    "bs": [
     {
@@ -460,7 +462,8 @@
    "s": {
     "titel": "Meine Geschichtenmaus",
     "groesse": 15,
-    "lin": "2"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {
@@ -533,7 +536,8 @@
    "s": {
     "titel": "Meine Zuhörerkarte",
     "groesse": 15,
-    "lin": "2"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {

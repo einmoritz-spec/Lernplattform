@@ -630,7 +630,8 @@
    "s": {
     "titel": "Anruf wegen der Anzeige",
     "groesse": 13,
-    "lin": "3"
+    "lin": "3",
+    "klasse": "3"
    },
    "bs": [
     {

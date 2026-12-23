@@ -344,7 +344,8 @@
    "s": {
     "titel": "Mein Werkzeug-Führerschein",
     "groesse": 16,
-    "lin": "2"
+    "lin": "1",
+    "klasse": "1"
    },
    "bs": [
     {
@@ -416,7 +417,8 @@
    "s": {
     "titel": "Sicher oder gefährlich?",
     "groesse": 16,
-    "lin": "2"
+    "lin": "1",
+    "klasse": "1"
    },
    "bs": [
     {

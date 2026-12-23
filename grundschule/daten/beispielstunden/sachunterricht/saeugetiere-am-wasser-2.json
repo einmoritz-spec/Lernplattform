@@ -377,7 +377,8 @@
    "s": {
     "titel": "Verdächtigenkartei",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {
@@ -465,7 +466,8 @@
    "s": {
     "titel": "Ermittlerbogen: Die Akte vom Mühlteich",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {

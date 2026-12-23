@@ -357,7 +357,9 @@
    "name": "Woher kommt die Milch? (Karten)",
    "s": {
     "titel": "Schneide aus und ordne",
-    "groesse": 15
+    "groesse": 15,
+    "klasse": "2",
+    "lin": "2"
    },
    "bs": [
     {
@@ -377,7 +379,8 @@
    "s": {
     "titel": "Milch ist kostbar",
     "groesse": 16,
-    "lin": "3"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {

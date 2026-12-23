@@ -509,7 +509,8 @@
    "s": {
     "titel": "Unser Orientierungslauf",
     "groesse": 13,
-    "lin": "3"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {
@@ -552,7 +553,7 @@
     {
      "typ": "linien",
      "z": 4,
-     "lin": "3",
+     "lin": "4",
      "modus": "leer",
      "text": ""
     },

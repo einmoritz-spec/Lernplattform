@@ -326,7 +326,8 @@
    "s": {
     "titel": "Nur die letzte Ziffer?",
     "groesse": 13,
-    "lin": "k5"
+    "lin": "k5",
+    "klasse": "4"
    },
    "bs": [
     {
@@ -426,7 +427,8 @@
    "s": {
     "titel": "Spalten auf der Hundertertafel",
     "groesse": 13,
-    "lin": "k5"
+    "lin": "k5",
+    "klasse": "4"
    },
    "bs": [
     {

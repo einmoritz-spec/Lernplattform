@@ -404,7 +404,8 @@
    "s": {
     "titel": "Unsere Karte von Sachsen-Anhalt",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "3"
    },
    "bs": [
     {
@@ -448,7 +449,9 @@
    "name": "Landschaftskarten",
    "s": {
     "titel": "Vier Landschaftskarten",
-    "groesse": 14
+    "groesse": 14,
+    "klasse": "3",
+    "lin": "3"
    },
    "bs": [
     {

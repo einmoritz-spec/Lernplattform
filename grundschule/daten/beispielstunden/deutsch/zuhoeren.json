@@ -394,7 +394,8 @@
    "s": {
     "titel": "Hörzettel A: Wandertag",
     "groesse": 13,
-    "lin": "3"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {
@@ -427,7 +428,8 @@
    "s": {
     "titel": "Hörzettel B: Wandertag",
     "groesse": 13,
-    "lin": "3"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {
@@ -514,7 +516,8 @@
    "s": {
     "titel": "Hörstation: Noch einmal hören",
     "groesse": 14,
-    "lin": "3"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {

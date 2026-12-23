@@ -369,7 +369,8 @@
    "s": {
     "titel": "Der Schrank im Treppenhaus: Mein Kopfkino",
     "groesse": 15,
-    "lin": "2"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {
@@ -427,7 +428,8 @@
    "s": {
     "titel": "Steht das da?",
     "groesse": 15,
-    "lin": "2"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {

@@ -584,7 +584,8 @@
    "s": {
     "titel": "Reisefrüchte vom Ufer",
     "groesse": 15,
-    "lin": "4"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {

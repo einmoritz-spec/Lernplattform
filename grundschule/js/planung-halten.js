@@ -15,7 +15,7 @@
   async function start(p, t) {
     await bilderLaden();
     const { esc, IC, uhr } = L(), V = window.PlanungVerlauf;
-    const phasen = p.phasen.filter(x => +x.min > 0); if (!phasen.length) return;
+    const phasen = [...p.phasen, ...(p.reserve ? [p.reserve] : [])].filter(x => +x.min > 0); if (!phasen.length) return;
     let i = 0, pause = false, notizen = false, start = performance.now(), vorher = 0; // vorher: bereits gelaufene ms der Phase
     document.querySelector(".ph")?.remove();
     el = document.createElement("div"); el.className = "ph"; el.style.setProperty("--f", `var(--${t?.fach || "zs-fm"})`);
@@ -43,7 +43,7 @@
         </div>
         <div class="ph-zeit"><div class="ph-balken"><i id="phFuell"></i></div><div class="ph-zt"><b id="phText"></b><button class="ph-k" data-pause aria-label="Pause">${pause ? IC.play : `<svg viewBox="0 0 24 24"><path d="M8 5v14M16 5v14"/></svg>`}</button></div></div>
         ${notizen ? `<div class="ph-notiz"><div><small>Lehrkraft</small>${esc(x.lehrer || "–")}</div><div><small>Kinder</small>${esc(x.kinder || "–")}</div>${(x.teile || []).map(y => `<div><small>${esc(y.n)}</small>${esc(y.t)}</div>`).join("")}${V.auftragListe(x).length ? `<div><small>Arbeitsauftrag</small>${V.auftragListe(x).map(([n, t]) => `<b>${esc(n)}</b> ${esc(t)}`).join("<br>")}</div>` : ""}${x.methoden.length ? `<div><small>Methode</small>${esc(x.methoden.join(", "))}</div>` : ""}</div>` : ""}
-        <div class="ph-leiste">${phasen.map((y, j) => `<button class="${j < i ? "vorbei" : j === i ? "jetzt" : ""}" data-gehe="${j}" style="flex:${+y.min} 1 0" data-art="${V.art(y.phase)}"><b>${esc(y.phase || "Phase")}</b><small>${y.min}'</small></button>`).join("")}</div>`;
+        <div class="ph-leiste">${phasen.map((y, j) => `<button class="${j < i ? "vorbei" : j === i ? "jetzt" : ""}" data-gehe="${j}" style="flex:${+y.min} 1 0" data-art="${y === p.reserve ? "reserve" : V.art(y.phase)}"><b>${esc(y.phase || "Phase")}</b><small>${y.min}'</small></button>`).join("")}</div>`;
     };
     const ms = () => (+phasen[i].min || 1) * 60000;
     const gelaufen = () => vorher + (pause ? 0 : performance.now() - start);

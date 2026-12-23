@@ -369,7 +369,9 @@
    "name": "Haus und Schwan mit Linien",
    "s": {
     "titel": "Haus und Schwan",
-    "groesse": 15
+    "groesse": 15,
+    "klasse": "2",
+    "lin": "2"
    },
    "bs": [
     {
@@ -408,7 +410,9 @@
    "name": "Haus und Schwan ohne Linien",
    "s": {
     "titel": "Haus und Schwan für Profis",
-    "groesse": 15
+    "groesse": 15,
+    "klasse": "2",
+    "lin": "2"
    },
    "bs": [
     {
@@ -447,7 +451,9 @@
    "name": "Tangram-Vorlage",
    "s": {
     "titel": "Tangram zum Ausschneiden",
-    "groesse": 15
+    "groesse": 15,
+    "klasse": "2",
+    "lin": "2"
    },
    "bs": [
     {

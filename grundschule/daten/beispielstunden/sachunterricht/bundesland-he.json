@@ -287,7 +287,9 @@
    "name": "Städte in Hessen",
    "s": {
     "titel": "Städte in Hessen",
-    "groesse": 13
+    "groesse": 13,
+    "klasse": "3",
+    "lin": "3"
    },
    "bs": [
     {

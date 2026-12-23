@@ -371,7 +371,9 @@
    "name": "Forscherkarten: Vier Atemtricks",
    "s": {
     "titel": "Forscherkarten",
-    "groesse": 13
+    "groesse": 13,
+    "klasse": "4",
+    "lin": "4"
    },
    "bs": [
     {
@@ -473,7 +475,8 @@
    "s": {
     "titel": "Muss das Tier nach oben?",
     "groesse": 14,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {

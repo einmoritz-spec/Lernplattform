@@ -364,7 +364,8 @@
    "s": {
     "titel": "Mein Möhren-Test",
     "groesse": 16,
-    "lin": "2"
+    "lin": "1",
+    "klasse": "1"
    },
    "bs": [
     {

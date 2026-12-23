@@ -384,7 +384,8 @@
    "s": {
     "titel": "Führerschein Teil 1",
     "groesse": 13,
-    "lin": "3"
+    "lin": "3",
+    "klasse": "3"
    },
    "bs": [
     {
@@ -493,7 +494,8 @@
    "s": {
     "titel": "Führerschein Teil 2",
     "groesse": 13,
-    "lin": "3"
+    "lin": "3",
+    "klasse": "3"
    },
    "bs": [
     {
@@ -603,7 +605,8 @@
    "s": {
     "titel": "Profistation",
     "groesse": 13,
-    "lin": "3"
+    "lin": "3",
+    "klasse": "3"
    },
    "bs": [
     {

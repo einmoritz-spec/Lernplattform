@@ -445,7 +445,8 @@
    "s": {
     "titel": "Meine Schrift, je nach Leser",
     "groesse": 14,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {

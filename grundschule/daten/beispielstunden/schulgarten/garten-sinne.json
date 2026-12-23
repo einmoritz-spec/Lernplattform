@@ -334,7 +334,8 @@
    "s": {
     "titel": "Nasenforscher",
     "groesse": 16,
-    "lin": "2"
+    "lin": "1",
+    "klasse": "1"
    },
    "bs": [
     {
@@ -496,7 +497,8 @@
    "s": {
     "titel": "Mein Lieblingsduft",
     "groesse": 16,
-    "lin": "2"
+    "lin": "1",
+    "klasse": "1"
    },
    "bs": [
     {

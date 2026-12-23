@@ -465,7 +465,8 @@
    "s": {
     "titel": "Unsere Maße",
     "groesse": 15,
-    "lin": "2"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {
@@ -529,7 +530,8 @@
    "s": {
     "titel": "Messen mit dem Lineal",
     "groesse": 15,
-    "lin": "2"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {

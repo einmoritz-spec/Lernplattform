@@ -436,7 +436,9 @@
    "name": "So lese ich den Kompass",
    "s": {
     "titel": "So lese ich den Kompass",
-    "groesse": 13
+    "groesse": 13,
+    "klasse": "3",
+    "lin": "3"
    },
    "bs": [
     {
@@ -483,7 +485,9 @@
    "name": "Kompass-Rallye",
    "s": {
     "titel": "Kompass-Rallye auf dem Schulhof",
-    "groesse": 13
+    "groesse": 13,
+    "klasse": "3",
+    "lin": "3"
    },
    "bs": [
     {

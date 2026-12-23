@@ -1,0 +1,78 @@
+/* Stundenplanung: Kopfbereich der Ziele, „Didaktische Überlegungen“, „Arbeitsblätter“ (js/planung-dida.js), didaktische Reserve
+   und die Nur-Ansehen-Fassung derselben Seite (.pl-lesen, js/planung.js nurLesen) */
+/* Ziele über die ganze Breite: links Hauptziel und Kinderziel, rechts die Teilziele. So steht neben langen Zielen nichts leer. */
+.pl-lz-g{display:grid;gap:4px 28px}
+@container (min-width:760px){.pl-lz-g{grid-template-columns:minmax(0,2fr) minmax(0,3fr)}.pl-lz-teil{border-left:1px solid var(--linie);padding-left:28px}}
+.pl-lz-haupt,.pl-lz-teil{min-width:0}
+.pl-lz-teil>.pl-lz-k:first-child,.pl-lz-haupt>:first-child .pl-lz-k:first-child{margin-top:0}
+.pl-zwei.pl-bezugmat{align-items:stretch}
+.pl-bezugmat .pl-bezug{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:2px 14px}
+/* Didaktische Überlegungen: Spaltensatz füllt ungleich lange Felder ohne Lücken */
+.pd-felder{columns:2 380px;column-gap:28px}
+.pd-f{break-inside:avoid;padding:0 0 12px}
+.pd-f h4{display:flex;align-items:baseline;gap:8px;margin:0 0 2px;font-size:13.5px;font-weight:800;color:color-mix(in srgb,var(--f) 75%,var(--tinte))}
+.pd-f h4 .pl-s{font-size:11px}
+.pd-f .pl-frei{min-height:0}
+.pd-neu{display:flex;flex-wrap:wrap;gap:4px 14px}
+.pd-gus{margin-left:8px;font-size:11.5px;font-weight:700;text-transform:none;letter-spacing:0}
+/* Arbeitsblätter */
+.pl-abl{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px}
+.pl-ab{display:flex;flex-direction:column;gap:7px;border:0;background:none;padding:0;text-align:left;font:inherit;color:var(--tinte);cursor:pointer;min-width:0}
+.pl-ab-s{display:grid;place-items:center;aspect-ratio:210/297;overflow:hidden;border:1px solid var(--linie);border-radius:8px;background:#fff;transition:box-shadow .15s}
+.pl-ab-s svg{display:block;width:100%;height:auto}
+.pl-ab-s i{color:#7a8290;font-style:normal;font-size:13px}
+.pl-ab:hover .pl-ab-s,.pl-ab:focus-visible .pl-ab-s{box-shadow:0 0 0 2px var(--f)}
+.pl-ab b{font-size:13.5px;line-height:1.3;overflow-wrap:anywhere}
+/* Didaktische Reserve: abgesetzte Zeile und gestrichelter Abschnitt hinter dem Stundenende */
+.sv [data-art="reserve"]{--ton:var(--f)}
+.sv-t tr.sv-res td{background:color-mix(in srgb,var(--f) 6%,var(--karte));border-top:2px dashed color-mix(in srgb,var(--f) 45%,var(--linie));border-bottom:0}
+.sv-leiste-res{min-width:64px;height:40px;box-sizing:border-box;display:flex;align-items:center;justify-content:center;border:2px dashed color-mix(in srgb,var(--f) 45%,var(--linie));border-radius:10px;cursor:pointer;overflow:hidden}
+.sv-leiste-res span{display:flex;align-items:baseline;gap:5px;overflow:hidden;padding:0 6px;white-space:nowrap;font-size:12.5px;color:var(--tinte)}
+.sv-leiste-res b{font-weight:800;overflow:hidden;text-overflow:ellipsis}
+.sv-leiste-res small{font-weight:800;opacity:.6}
+.sv-leiste-res small:after{content:"′"}
+.sv-7l{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;margin:0;padding:4px 8px 8px;font-size:14px;line-height:1.4}
+.sv-7l dt{font-weight:800}.sv-7l dd{margin:0}
+/* Nur ansehen */
+.pl-lesen [hidden]{display:none!important}
+.pl-lesen [contenteditable]{cursor:auto}
+.pl-lesen [contenteditable]:hover{background:none!important}
+.pl-lesen .fest{pointer-events:none}
+.pl-lesen .pl-mchip.fest svg,.pl-lesen .pl-thema svg:last-child{display:none}
+.pl-lesen .sv-min input{pointer-events:none;border-color:transparent;background:none}
+.pl-lesen .pl-zwei.eine{grid-template-columns:1fr}
+.pl-lesen .pl-exp{background:var(--karte);color:var(--tinte);border-color:var(--linie)}
+.pb-oben{display:flex;align-items:center;gap:12px;margin:0 0 14px;min-width:0}
+.pb-oben>a{flex:none}
+.pb-oben nav{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;min-width:0}
+.pb-oben nav a{flex:0 1 auto;min-width:110px;max-width:240px;padding:5px 12px;border-radius:10px;background:var(--karte);box-shadow:var(--schatten);color:var(--tinte);text-decoration:none;font-size:13px;font-weight:700;line-height:1.3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pb-oben nav a small{display:block;font-size:11px;color:var(--hell);font-weight:800}
+.pb-oben nav a.an{box-shadow:inset 0 0 0 2px var(--f)}
+@media (max-width:700px){
+  .pl-lz-g{gap:0}
+  .pb-oben{flex-wrap:wrap}.pb-oben nav{flex:1 1 100%}
+  .pl-abl{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .sv-t tr.sv-res{border:2px dashed color-mix(in srgb,var(--f) 45%,var(--linie))}
+  .sv-t tr.sv-res td{background:none;border:0}
+  .sv-leiste-res{height:34px;min-width:44px}.sv-leiste-res b{display:none}
+}
+/* Volle Tabelle (mit Kommentarspalten): Methode steht unter der Sozialform, der Platz geht an Lehrkraft und Kinder */
+.sv-mt-in{margin-top:6px}
+.sv-mt-in .sv-chips{gap:4px}
+@media (min-width:701px){
+  .sv-t.sv-t.eng th.sv-g{width:16px}.sv-t.sv-t.eng th.sv-z{width:78px}.sv-t.sv-t.eng th.sv-ph{width:116px}.sv-t.sv-t.eng th.sv-so{width:104px!important}.sv-t.sv-t.eng th.sv-me{width:112px}.sv-t.sv-t.eng th.sv-ko{width:13%}.sv-t.sv-t.eng th.sv-ak{width:30px}
+  .sv-t.eng .sv-ak{padding-left:0;padding-right:0}
+  .sv-t.eng .sv-m,.sv-t.eng .pl-chip{max-width:100%;box-sizing:border-box}
+  .sv-t.eng .pl-chip span,.sv-t.eng .sv-m span{overflow-wrap:anywhere;hyphens:auto;min-width:0}
+}
+.pl-lesen .sv-t.sv-t th.sv-g,.pl-lesen .sv-t.sv-t.eng th.sv-g{width:4px}
+.pl-lesen .sv-t.sv-t th.sv-ak{width:4px}
+.pl-lesen .sv-min{background:none;box-shadow:none}
+@media (min-width:701px){.sv-t.sv-t.eng td.sv-ko div[contenteditable]{font-size:13px;line-height:1.4}.sv-t.eng .sv-soz-k{padding-inline:7px;overflow-wrap:anywhere;hyphens:auto}}
+.pl-lv-l{margin:0 0 6px;padding:0 8px 0 26px;font-size:13.5px;line-height:1.4;color:var(--tinte)}
+.pl-lv-l li{margin:0 0 3px}
+@media (min-width:1000px){#plNotizen{columns:2;column-gap:28px}#plNotizen:focus{columns:auto}}
+.pl-tz-lb[data-tip]::after{left:auto;right:0;transform:none}
+.pl-lesen .pk-v{display:flex;gap:12px;align-items:baseline}.pl-lesen .pk-v>div{flex:1;min-width:0}
+#svReserve{margin-right:auto;margin-left:14px}
+.pl-lz-fuss .zw-abd [data-tip]::after{left:auto;right:0;transform:none;white-space:normal;width:max-content;max-width:280px;text-align:right}

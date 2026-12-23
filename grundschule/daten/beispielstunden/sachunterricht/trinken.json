@@ -380,7 +380,8 @@
    "s": {
     "titel": "Schmeckst du den Zucker?",
     "groesse": 14,
-    "lin": "3"
+    "lin": "3",
+    "klasse": "3"
    },
    "bs": [
     {
@@ -410,7 +411,8 @@
    "s": {
     "titel": "So viele Zuckerwürfel",
     "groesse": 13,
-    "lin": "3"
+    "lin": "3",
+    "klasse": "3"
    },
    "bs": [
     {

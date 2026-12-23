@@ -303,7 +303,8 @@
    "s": {
     "titel": "Senkrecht oder nur fast?",
     "groesse": 14,
-    "lin": "k5"
+    "lin": "k5",
+    "klasse": "3"
    },
    "bs": [
     {
@@ -355,7 +356,9 @@
    "name": "Parallelen und Rechteck",
    "s": {
     "titel": "Für Schnelle: Parallelen und Rechteck",
-    "groesse": 14
+    "groesse": 14,
+    "klasse": "3",
+    "lin": "3"
    },
    "bs": [
     {

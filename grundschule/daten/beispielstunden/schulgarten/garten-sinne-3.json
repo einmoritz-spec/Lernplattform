@@ -427,7 +427,8 @@
    "s": {
     "titel": "Meine Geräuschelandkarte",
     "groesse": 15,
-    "lin": "4"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {
@@ -488,7 +489,8 @@
    "s": {
     "titel": "Geräuschekärtchen",
     "groesse": 15,
-    "lin": "3"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {

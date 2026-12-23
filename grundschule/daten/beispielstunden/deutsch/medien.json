@@ -397,7 +397,8 @@
    "s": {
     "titel": "Wann öffnet das Freibad?",
     "groesse": 14,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {
@@ -443,7 +444,8 @@
    "s": {
     "titel": "Der Treffer-Check",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {
@@ -522,7 +524,8 @@
    "s": {
     "titel": "Unser Übungs-Treffer",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {

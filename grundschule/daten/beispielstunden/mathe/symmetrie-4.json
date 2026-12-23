@@ -466,7 +466,9 @@
      "datum": false,
      "klasse": false,
      "nr": false
-    }
+    },
+    "klasse": "4",
+    "lin": "4"
    },
    "bs": [
     {
@@ -519,7 +521,9 @@
    "name": "Halber Bauplan",
    "s": {
     "titel": "Halber Bauplan",
-    "groesse": 14
+    "groesse": 14,
+    "klasse": "4",
+    "lin": "4"
    },
    "bs": [
     {
@@ -528,7 +532,7 @@
      "loesung": "Rechte Hälfte wie die linke, gespiegelt: zwei Seiten des Achtecks mit allen Ecken, vier Türme und der Innenhof.",
      "niveau": 1,
      "z": 0,
-     "lin": "3"
+     "lin": "4"
     },
     {
      "typ": "bild",
@@ -545,7 +549,7 @@
      "loesung": "Senkrecht, waagerecht und die zwei schrägen Linien durch die Mitte.",
      "niveau": 1,
      "z": 0,
-     "lin": "3"
+     "lin": "4"
     }
    ]
   }

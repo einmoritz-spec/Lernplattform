@@ -418,7 +418,8 @@
    "s": {
     "titel": "Die Schnecke an der Mauer",
     "groesse": 13,
-    "lin": "k5"
+    "lin": "k5",
+    "klasse": "3"
    },
    "bs": [
     {
@@ -477,7 +478,8 @@
    "s": {
     "titel": "Schnecken und Frösche",
     "groesse": 13,
-    "lin": "k5"
+    "lin": "k5",
+    "klasse": "3"
    },
    "bs": [
     {

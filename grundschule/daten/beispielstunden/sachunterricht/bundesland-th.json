@@ -372,7 +372,9 @@
    "name": "Expertenkarten",
    "s": {
     "titel": "Expertenkarten zum Ausschneiden",
-    "groesse": 14
+    "groesse": 14,
+    "klasse": "4",
+    "lin": "4"
    },
    "bs": [
     {
@@ -410,7 +412,9 @@
    "name": "Reiseheft Thüringen",
    "s": {
     "titel": "Reiseheft Thüringen",
-    "groesse": 13
+    "groesse": 13,
+    "klasse": "4",
+    "lin": "4"
    },
    "bs": [
     {

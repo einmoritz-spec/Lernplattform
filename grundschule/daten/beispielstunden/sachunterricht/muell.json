@@ -337,7 +337,8 @@
    "s": {
     "titel": "Wohin gehört das?",
     "groesse": 15,
-    "lin": "3"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {
@@ -382,7 +383,7 @@
      "eigenSpalten": "Gelbe Tonne, Blaue Tonne, Biotonne, Glas­container, Rest­müll",
      "eigenItems": "",
      "typ": "gruppen",
-     "lin": "4"
+     "lin": "2"
     },
     {
      "anw": "Wähle ein Ding. Schreibe: Es gehört dorthin, weil …",
@@ -400,7 +401,8 @@
    "s": {
     "titel": "Knifflige Fälle",
     "groesse": 15,
-    "lin": "3"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {

@@ -510,7 +510,9 @@
    "name": "Mein Bilderrezept",
    "s": {
     "titel": "Mein Joghurt-Rezept",
-    "groesse": 15
+    "groesse": 15,
+    "klasse": "1",
+    "lin": "1"
    },
    "bs": [
     {

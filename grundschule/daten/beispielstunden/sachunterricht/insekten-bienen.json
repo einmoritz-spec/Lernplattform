@@ -356,7 +356,8 @@
    "s": {
     "titel": "Die Biene im Versuch",
     "groesse": 14,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "3"
    },
    "bs": [
     {
@@ -436,7 +437,8 @@
    "s": {
     "titel": "So wandert der Pollen",
     "groesse": 14,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "3"
    },
    "bs": [
     {

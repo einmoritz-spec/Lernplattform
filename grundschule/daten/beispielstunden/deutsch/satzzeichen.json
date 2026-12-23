@@ -412,7 +412,8 @@
    "s": {
     "titel": "Wer spricht was?",
     "groesse": 14,
-    "lin": "3"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {
@@ -449,7 +450,8 @@
    "s": {
     "titel": "Zeichen einsetzen",
     "groesse": 14,
-    "lin": "3"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {
@@ -539,7 +541,8 @@
    "s": {
     "titel": "Unser Gespräch",
     "groesse": 14,
-    "lin": "3"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {

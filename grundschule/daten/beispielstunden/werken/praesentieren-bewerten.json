@@ -359,7 +359,8 @@
    "s": {
     "titel": "Welche Rückmeldung hilft?",
     "groesse": 14,
-    "lin": "3"
+    "lin": "3",
+    "klasse": "3"
    },
    "bs": [
     {
@@ -399,7 +400,8 @@
    "s": {
     "titel": "Mein Museumsschild",
     "groesse": 14,
-    "lin": "3"
+    "lin": "3",
+    "klasse": "3"
    },
    "bs": [
     {
@@ -482,7 +484,9 @@
    "name": "Rückmeldekarten: Zwei Sterne und ein Wunsch",
    "s": {
     "titel": "Zwei Sterne und ein Wunsch",
-    "groesse": 14
+    "groesse": 14,
+    "klasse": "3",
+    "lin": "3"
    },
    "bs": [
     {

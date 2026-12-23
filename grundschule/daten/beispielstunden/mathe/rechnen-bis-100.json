@@ -360,7 +360,8 @@
    "s": {
     "titel": "Fast ein Zehner",
     "groesse": 15,
-    "lin": "2"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {
@@ -448,7 +449,9 @@
      "klasse": false,
      "nr": false
     },
-    "seitenzahl": false
+    "seitenzahl": false,
+    "klasse": "2",
+    "lin": "2"
    },
    "bs": [
     {

@@ -442,7 +442,9 @@
    "name": "Läusejäger-Karten",
    "s": {
     "titel": "Läusejäger-Karten",
-    "groesse": 16
+    "groesse": 16,
+    "klasse": "2",
+    "lin": "2"
    },
    "bs": [
     {
@@ -536,7 +538,8 @@
    "s": {
     "titel": "Wer jagt die Läuse?",
     "groesse": 15,
-    "lin": "2"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {
@@ -671,7 +674,9 @@
    "name": "Ohrwurmtopf und Sternaufgaben",
    "s": {
     "titel": "Unser Ohrwurmtopf",
-    "groesse": 16
+    "groesse": 16,
+    "klasse": "2",
+    "lin": "2"
    },
    "bs": [
     {

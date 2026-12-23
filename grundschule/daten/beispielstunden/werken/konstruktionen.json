@@ -422,7 +422,8 @@
    "s": {
     "titel": "Fest oder wacklig?",
     "groesse": 15,
-    "lin": "4"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {
@@ -495,7 +496,8 @@
    "s": {
     "titel": "Das Tor steht wieder",
     "groesse": 15,
-    "lin": "4"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {

@@ -439,7 +439,8 @@
    "s": {
     "titel": "Wer bekommt den Brief?",
     "groesse": 13,
-    "lin": "3"
+    "lin": "3",
+    "klasse": "3"
    },
    "bs": [
     {
@@ -469,7 +470,8 @@
    "s": {
     "titel": "Mein Brief",
     "groesse": 13,
-    "lin": "3"
+    "lin": "3",
+    "klasse": "3"
    },
    "bs": [
     {
@@ -514,7 +516,8 @@
    "s": {
     "titel": "Der Umschlag",
     "groesse": 13,
-    "lin": "3"
+    "lin": "3",
+    "klasse": "3"
    },
    "bs": [
     {

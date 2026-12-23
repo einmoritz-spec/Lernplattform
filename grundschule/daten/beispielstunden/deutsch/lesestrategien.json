@@ -417,7 +417,8 @@
    "s": {
     "titel": "Lese-Crew: Wasser",
     "groesse": 14,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {
@@ -444,7 +445,8 @@
    "s": {
     "titel": "Strategiekarten",
     "groesse": 14,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {
@@ -463,7 +465,8 @@
    "s": {
     "titel": "Protokoll der Lese-Crew",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {

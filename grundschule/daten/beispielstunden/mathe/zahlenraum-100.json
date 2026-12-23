@@ -413,7 +413,8 @@
    "s": {
     "titel": "Bündeln und aufschreiben",
     "groesse": 15,
-    "lin": "2"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {
@@ -498,7 +499,8 @@
    "s": {
     "titel": "Zehner und Einer",
     "groesse": 15,
-    "lin": "2"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {
@@ -586,7 +588,9 @@
      "klasse": false,
      "nr": false
     },
-    "seitenzahl": false
+    "seitenzahl": false,
+    "klasse": "2",
+    "lin": "2"
    },
    "bs": [
     {

@@ -470,7 +470,8 @@
    "s": {
     "titel": "Bauplan für den Strom",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {
@@ -524,7 +525,8 @@
    "s": {
     "titel": "Fehler-Detektive",
     "groesse": 12,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {

@@ -386,7 +386,9 @@
    "name": "Erfindungskarten",
    "s": {
     "titel": "Erfindungskarten zum Ausschneiden",
-    "groesse": 14
+    "groesse": 14,
+    "klasse": "4",
+    "lin": "4"
    },
    "bs": [
     {
@@ -406,7 +408,8 @@
    "s": {
     "titel": "Unser Platz auf der Zeitschnur",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {
@@ -472,7 +475,8 @@
    "s": {
     "titel": "Die Lupe: die letzten Jahrhunderte",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {

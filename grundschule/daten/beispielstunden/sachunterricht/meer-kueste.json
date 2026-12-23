@@ -379,7 +379,9 @@
    "name": "Wattkarten",
    "s": {
     "titel": "Wattkarten: Wer lebt wo?",
-    "groesse": 14
+    "groesse": 14,
+    "klasse": "3",
+    "lin": "3"
    },
    "bs": [
     {
@@ -399,7 +401,8 @@
    "s": {
     "titel": "Ebbe, Flut und Watt",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "3"
    },
    "bs": [
     {

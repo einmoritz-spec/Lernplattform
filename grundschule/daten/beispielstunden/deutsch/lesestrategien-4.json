@@ -480,7 +480,8 @@
    "s": {
     "titel": "Halt, Stolperstelle! ●",
     "groesse": 15,
-    "lin": "3"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {
@@ -578,7 +579,8 @@
    "s": {
     "titel": "Halt, Stolperstelle! ●●",
     "groesse": 15,
-    "lin": "3"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {
@@ -667,7 +669,7 @@
      "loesung": "Ein Kobel ist das Nest eines Eichhörnchens.",
      "niveau": 3,
      "z": 1,
-     "lin": "4"
+     "lin": "2"
     },
     {
      "typ": "kasten",

@@ -445,14 +445,16 @@
    "name": "Schreibplatz-Test",
    "s": {
     "titel": "Mein Schreibplatz-Test",
-    "groesse": 15
+    "groesse": 15,
+    "klasse": "2",
+    "lin": "2"
    },
    "bs": [
     {
      "typ": "aufgabe",
      "anw": "Ganz am Anfang, krumm: Schreibe: Im Winter schlafen Igel.",
      "z": 1,
-     "lin": "3",
+     "lin": "2",
      "loesung": "Im Winter schlafen Igel."
     },
     {
@@ -510,7 +512,7 @@
      "typ": "aufgabe",
      "anw": "Jetzt an deinem Platz: Schreibe den Satz noch einmal.",
      "z": 1,
-     "lin": "3",
+     "lin": "2",
      "loesung": "Im Winter schlafen Igel."
     },
     {

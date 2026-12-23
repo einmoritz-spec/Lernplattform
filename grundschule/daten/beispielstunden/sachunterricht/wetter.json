@@ -390,7 +390,8 @@
    "s": {
     "titel": "Wie warm ist es?",
     "groesse": 15,
-    "lin": "2"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {
@@ -435,7 +436,8 @@
    "s": {
     "titel": "Sonne oder Schatten?",
     "groesse": 15,
-    "lin": "2"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {

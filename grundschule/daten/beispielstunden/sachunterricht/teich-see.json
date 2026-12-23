@@ -388,7 +388,9 @@
    "name": "Forscherkarten: Vier Pflanzengürtel",
    "s": {
     "titel": "Forscherkarten: Die Pflanzengürtel am See",
-    "groesse": 14
+    "groesse": 14,
+    "klasse": "4",
+    "lin": "4"
    },
    "bs": [
     {
@@ -408,7 +410,8 @@
    "s": {
     "titel": "Die Pflanzengürtel am See",
     "groesse": 12.5,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {

@@ -649,7 +649,8 @@
    "s": {
     "titel": "Stimmt die Regel?",
     "groesse": 13,
-    "lin": "3"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {

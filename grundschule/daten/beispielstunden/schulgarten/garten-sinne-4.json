@@ -406,7 +406,8 @@
    "s": {
     "titel": "Unser Duftbeet für Herrn Krause",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {
@@ -496,7 +497,8 @@
    "s": {
     "titel": "Pflanzenkarten",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {

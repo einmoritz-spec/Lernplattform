@@ -345,7 +345,8 @@
    "s": {
     "titel": "Zwei Dreiecke, neue Figuren",
     "groesse": 15,
-    "lin": "3"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {

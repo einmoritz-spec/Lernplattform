@@ -315,7 +315,8 @@
    "s": {
     "titel": "Silbenhäuser",
     "groesse": 15,
-    "lin": "2"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {
@@ -336,7 +337,8 @@
    "s": {
     "titel": "Häuser für Profis",
     "groesse": 15,
-    "lin": "2"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {

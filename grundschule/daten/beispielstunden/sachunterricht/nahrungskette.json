@@ -306,7 +306,9 @@
    "name": "Karten für die Nahrungsketten",
    "s": {
     "titel": "Wer gehört in die Kette?",
-    "groesse": 15
+    "groesse": 15,
+    "klasse": "3",
+    "lin": "3"
    },
    "bs": [
     {
@@ -326,7 +328,8 @@
    "s": {
     "titel": "Wer wird von wem gefressen?",
     "groesse": 14,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "3"
    },
    "bs": [
     {

@@ -684,7 +684,8 @@
    "s": {
     "titel": "Meine Einladung zur Spielestunde",
     "groesse": 15,
-    "lin": "3"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {
@@ -697,7 +698,7 @@
      "typ": "aufgabe",
      "anw": "Schreibe deine Einladung. Beginne mit der Anrede.",
      "z": 8,
-     "lin": "3",
+     "lin": "2",
      "loesung": "Liebe Ela, komm zu unserer Spielestunde. Sie ist am Freitag von 10 bis 11 Uhr in Raum 3. Bring ein Spiel und Hausschuhe mit. Viele Grüße von Tom"
     },
     {
@@ -705,7 +706,7 @@
      "anw": "Bitte um Antwort bis zu einem Tag.",
      "niveau": 3,
      "z": 2,
-     "lin": "3",
+     "lin": "2",
      "loesung": "Bitte antworte mir bis Montag."
     },
     {
@@ -722,7 +723,8 @@
    "s": {
     "titel": "Meine Einladung",
     "groesse": 16,
-    "lin": "3"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {
@@ -775,7 +777,7 @@
      "typ": "aufgabe",
      "anw": "Schreibe den Gruß und deinen Namen.",
      "z": 2,
-     "lin": "3",
+     "lin": "2",
      "loesung": "Viele Grüße von Ela"
     }
    ]

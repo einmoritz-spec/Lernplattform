@@ -406,7 +406,8 @@
    "s": {
     "titel": "Von oben gesehen",
     "groesse": 15,
-    "lin": "3"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {
@@ -425,7 +426,8 @@
    "s": {
     "titel": "Unser Plan",
     "groesse": 15,
-    "lin": "3"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {
@@ -486,7 +488,8 @@
    "s": {
     "titel": "Welcher Plan passt?",
     "groesse": 15,
-    "lin": "3"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {
@@ -511,7 +514,7 @@
      "loesung": "Bei A ist der runde Klotz von der Seite gezeichnet. Bei C sind links und rechts vertauscht.",
      "niveau": 3,
      "z": 3,
-     "lin": "4",
+     "lin": "2",
      "typ": "aufgabe"
     }
    ]

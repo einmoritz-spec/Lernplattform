@@ -491,7 +491,8 @@
    "s": {
     "titel": "Leseheft 1: Tom und das Boot",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "3"
    },
    "bs": [
     {
@@ -560,7 +561,8 @@
    "s": {
     "titel": "Leseheft 2: Linas Schal",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "3"
    },
    "bs": [
     {

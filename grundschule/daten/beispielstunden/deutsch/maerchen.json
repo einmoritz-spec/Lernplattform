@@ -409,7 +409,8 @@
    "s": {
     "titel": "Rumpelstilzchen",
     "groesse": 15,
-    "lin": "3"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {
@@ -443,7 +444,8 @@
    "s": {
     "titel": "Märchenzeichen finden",
     "groesse": 15,
-    "lin": "2"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {
@@ -509,7 +511,8 @@
    "s": {
     "titel": "Märchen oder nicht?",
     "groesse": 15,
-    "lin": "2"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {

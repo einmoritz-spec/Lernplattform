@@ -409,7 +409,8 @@
    "s": {
     "titel": "Doppelt so groß",
     "groesse": 13,
-    "lin": "k5"
+    "lin": "k5",
+    "klasse": "4"
    },
    "bs": [
     {
@@ -524,7 +525,8 @@
    "s": {
     "titel": "Wie viele Winkel passen hinein?",
     "groesse": 13,
-    "lin": "k5"
+    "lin": "k5",
+    "klasse": "4"
    },
    "bs": [
     {
@@ -568,7 +570,8 @@
    "s": {
     "titel": "Weiterforschen",
     "groesse": 13,
-    "lin": "k5"
+    "lin": "k5",
+    "klasse": "4"
    },
    "bs": [
     {

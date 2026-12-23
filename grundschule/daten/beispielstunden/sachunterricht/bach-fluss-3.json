@@ -499,7 +499,9 @@
    "name": "Fährt oder bleibt?",
    "s": {
     "titel": "Fährt oder bleibt?",
-    "groesse": 16
+    "groesse": 16,
+    "klasse": "1",
+    "lin": "1"
    },
    "bs": [
     {

@@ -474,7 +474,8 @@
    "s": {
     "titel": "Keine Lust",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "3"
    },
    "bs": [
     {
@@ -516,7 +517,8 @@
    "s": {
     "titel": "Was Ben denkt",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "3"
    },
    "bs": [
     {
@@ -551,7 +553,8 @@
    "s": {
     "titel": "Ben auf der Bank",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "3"
    },
    "bs": [
     {

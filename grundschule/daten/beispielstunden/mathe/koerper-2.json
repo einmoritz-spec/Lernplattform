@@ -340,7 +340,9 @@
    "name": "Rollt es?",
    "s": {
     "titel": "Rollt es?",
-    "groesse": 16
+    "groesse": 16,
+    "klasse": "1",
+    "lin": "1"
    },
    "bs": [
     {
@@ -364,7 +366,7 @@
      "loesung": "Zum Beispiel Ball, Dose oder Murmel. Probe: Die Kugel rollt. Würfel und Quader bleiben liegen. Zylinder und Kegel: beide Kreuze.",
      "niveau": 0,
      "z": 3,
-     "lin": "4",
+     "lin": "1",
      "typ": "aufgabe"
     }
    ]

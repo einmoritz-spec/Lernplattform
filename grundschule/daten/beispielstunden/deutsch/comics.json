@@ -345,7 +345,8 @@
    "s": {
     "titel": "Was passiert dazwischen?",
     "groesse": 15,
-    "lin": "2"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {
@@ -398,7 +399,8 @@
    "s": {
     "titel": "Die Lücke im Comic",
     "groesse": 15,
-    "lin": "2"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {

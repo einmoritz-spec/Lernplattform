@@ -170,7 +170,7 @@ window.PlanKarten = (() => {
       <section class="pl-box" id="plKartenBox"><h3>Karten und Texte</h3>${p.karten?.length ? `<div class="pk-kacheln">${p.karten.map(kachel).join("")}</div>` : ""}<div class="pk-fuss"><button class="pl-klein" data-kneu="karten">${IC.plus}Karten</button><button class="pl-klein" data-kneu="text">${IC.plus}Text</button>${p.karten?.length > 1 ? `<button class="pl-klein" id="pkAlle">${IC.druck}Alle drucken</button>` : ""}</div></section></div>`; };
   function bearbeiten(p, id, aendern, voll) {
     const k = (p.karten || []).find(x => x.id === id); if (!k) return;
-    const medien = f => p.phasen.forEach(x => { x.medien = f(x.medien); });
+    const medien = f => [...p.phasen, ...(p.reserve ? [p.reserve] : [])].forEach(x => { x.medien = f(x.medien); });
     oeffnen(k, { aendern, fertig: voll, name: () => medien(l => l.map(m => m.typ === "karten" && m.ref === id ? { ...m, name: k.name || "Karten" } : m)),
       loeschen: () => { p.karten = p.karten.filter(x => x.id !== id); medien(l => l.filter(m => !(m.typ === "karten" && m.ref === id))); aendern(); } });
   }

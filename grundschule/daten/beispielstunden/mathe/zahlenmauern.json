@@ -372,7 +372,8 @@
    "s": {
     "titel": "Die Karten wandern",
     "groesse": 15,
-    "lin": "2"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {
@@ -528,7 +529,8 @@
    "s": {
     "titel": "Weiterforschen",
     "groesse": 15,
-    "lin": "2"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {
@@ -715,7 +717,9 @@
      "klasse": false,
      "nr": false
     },
-    "seitenzahl": false
+    "seitenzahl": false,
+    "klasse": "2",
+    "lin": "2"
    },
    "bs": [
     {

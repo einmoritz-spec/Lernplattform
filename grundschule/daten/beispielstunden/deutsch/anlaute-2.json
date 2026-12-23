@@ -353,7 +353,9 @@
    "name": "Laute legen: Start",
    "s": {
     "titel": "Laute legen: Start",
-    "groesse": 16
+    "groesse": 16,
+    "klasse": "1",
+    "lin": "1"
    },
    "bs": [
     {
@@ -406,7 +408,9 @@
    "name": "Laute legen: Profis",
    "s": {
     "titel": "Laute legen: Profis",
-    "groesse": 16
+    "groesse": 16,
+    "klasse": "1",
+    "lin": "1"
    },
    "bs": [
     {

@@ -421,7 +421,8 @@
    "s": {
     "titel": "Geräte im Garten",
     "groesse": 16,
-    "lin": "2"
+    "lin": "1",
+    "klasse": "1"
    },
    "bs": [
     {
@@ -645,7 +646,8 @@
    "s": {
     "titel": "Mein Geräte-Führerschein",
     "groesse": 16,
-    "lin": "2"
+    "lin": "1",
+    "klasse": "1"
    },
    "bs": [
     {

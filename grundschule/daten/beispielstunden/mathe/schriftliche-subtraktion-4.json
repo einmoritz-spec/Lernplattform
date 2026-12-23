@@ -396,7 +396,8 @@
    "s": {
     "titel": "Spiel mit der Wechselbank",
     "groesse": 15,
-    "lin": "4"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {

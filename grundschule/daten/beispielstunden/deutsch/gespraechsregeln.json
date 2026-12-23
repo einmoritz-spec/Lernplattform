@@ -375,7 +375,8 @@
    "s": {
     "titel": "Die Pausenkiste: Was kommt hinein?",
     "groesse": 14,
-    "lin": "3"
+    "lin": "3",
+    "klasse": "3"
    },
    "bs": [
     {
@@ -417,7 +418,8 @@
    "s": {
     "titel": "Beobachtungsbogen: Wer knüpft an?",
     "groesse": 13,
-    "lin": "3"
+    "lin": "3",
+    "klasse": "3"
    },
    "bs": [
     {

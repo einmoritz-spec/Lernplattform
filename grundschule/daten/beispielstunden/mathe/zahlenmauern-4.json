@@ -514,7 +514,8 @@
    "s": {
     "titel": "Alle Gitter zur 20",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {
@@ -628,7 +629,8 @@
    "s": {
     "titel": "Unser Forscherbericht",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {

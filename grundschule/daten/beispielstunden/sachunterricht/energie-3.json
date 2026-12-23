@@ -482,7 +482,9 @@
    "name": "Forscherblatt: Wer kann was?",
    "s": {
     "titel": "Wer kann was?",
-    "groesse": 15
+    "groesse": 15,
+    "klasse": "1",
+    "lin": "1"
    },
    "bs": [
     {

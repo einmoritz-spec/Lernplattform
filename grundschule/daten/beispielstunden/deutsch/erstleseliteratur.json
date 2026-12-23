@@ -349,7 +349,8 @@
    "s": {
     "titel": "Mein Lesebuch",
     "groesse": 16,
-    "lin": "1"
+    "lin": "1",
+    "klasse": "1"
    },
    "bs": [
     {
@@ -551,7 +552,8 @@
    "s": {
     "titel": "Mein Lesebuch",
     "groesse": 16,
-    "lin": "1"
+    "lin": "1",
+    "klasse": "1"
    },
    "bs": [
     {
@@ -601,7 +603,9 @@
      "datum": false,
      "klasse": false,
      "nr": false
-    }
+    },
+    "klasse": "1",
+    "lin": "1"
    },
    "bs": [
     {

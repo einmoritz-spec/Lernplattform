@@ -419,7 +419,8 @@
    "s": {
     "titel": "Was zeigt sich am Ufer?",
     "groesse": 14,
-    "lin": "3"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {
@@ -502,7 +503,8 @@
    "s": {
     "titel": "Protokoll vom Ufer",
     "groesse": 14,
-    "lin": "3"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {

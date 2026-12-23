@@ -341,7 +341,8 @@
    "s": {
     "titel": "Nach Plan bauen",
     "groesse": 14,
-    "lin": "3"
+    "lin": "3",
+    "klasse": "3"
    },
    "bs": [
     {
@@ -555,7 +556,8 @@
    "s": {
     "titel": "Schreibe den Bauplan",
     "groesse": 14,
-    "lin": "3"
+    "lin": "3",
+    "klasse": "3"
    },
    "bs": [
     {
@@ -769,7 +771,8 @@
    "s": {
     "titel": "Welche Pläne passen?",
     "groesse": 14,
-    "lin": "3"
+    "lin": "3",
+    "klasse": "3"
    },
    "bs": [
     {

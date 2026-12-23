@@ -381,7 +381,8 @@
    "s": {
     "titel": "Was braucht die Kerze zum Brennen?",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {
@@ -469,7 +470,8 @@
    "s": {
     "titel": "Wie geht ein Feuer aus?",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {

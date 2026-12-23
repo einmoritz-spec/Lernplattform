@@ -364,7 +364,8 @@
    "s": {
     "titel": "Die Jacke am Haken",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {
@@ -406,7 +407,8 @@
    "s": {
     "titel": "Gesprächsbrücken und Rückblick",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {

@@ -398,7 +398,9 @@
    "name": "Profikarten",
    "s": {
     "titel": "Profikarten und Fallkarten",
-    "groesse": 13
+    "groesse": 13,
+    "klasse": "4",
+    "lin": "4"
    },
    "bs": [
     {
@@ -479,7 +481,8 @@
    "s": {
     "titel": "Meine Helferkarte",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {

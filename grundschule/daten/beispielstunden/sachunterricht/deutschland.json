@@ -315,7 +315,9 @@
    "name": "Deutschlandplakat",
    "s": {
     "titel": "Deutschlandplakat",
-    "groesse": 12
+    "groesse": 12,
+    "klasse": "4",
+    "lin": "4"
    },
    "bs": [
     {
@@ -334,7 +336,9 @@
    "name": "Unterwegs auf dem Deutschlandplakat",
    "s": {
     "titel": "Unterwegs auf dem Deutschlandplakat",
-    "groesse": 13
+    "groesse": 13,
+    "klasse": "4",
+    "lin": "4"
    },
    "bs": [
     {
@@ -396,7 +400,9 @@
    "name": "Exit-Ticket Deutschland",
    "s": {
     "titel": "Exit-Ticket",
-    "groesse": 13
+    "groesse": 13,
+    "klasse": "4",
+    "lin": "4"
    },
    "bs": [
     {

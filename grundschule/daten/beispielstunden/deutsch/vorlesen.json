@@ -435,7 +435,8 @@
    "s": {
     "titel": "Der Apfel unter dem Baum",
     "groesse": 15,
-    "lin": "2"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {
@@ -516,7 +517,8 @@
    "s": {
     "titel": "Mein Übepass",
     "groesse": 15,
-    "lin": "2"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {

@@ -450,7 +450,8 @@
    "s": {
     "titel": "So gelingt der Steckling",
     "groesse": 14,
-    "lin": "3"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {
@@ -546,7 +547,8 @@
    "s": {
     "titel": "Wo wurzelt der Salbei?",
     "groesse": 14,
-    "lin": "3"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {
@@ -589,7 +591,8 @@
    "s": {
     "titel": "Gleich oder neu gemischt?",
     "groesse": 14,
-    "lin": "3"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {

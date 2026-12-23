@@ -359,7 +359,8 @@
    "s": {
     "titel": "Wo hebst du den Stift?",
     "groesse": 13,
-    "lin": "3"
+    "lin": "3",
+    "klasse": "3"
    },
    "bs": [
     {
@@ -394,7 +395,8 @@
    "s": {
     "titel": "Schau auf deine Schrift",
     "groesse": 13,
-    "lin": "3"
+    "lin": "3",
+    "klasse": "3"
    },
    "bs": [
     {

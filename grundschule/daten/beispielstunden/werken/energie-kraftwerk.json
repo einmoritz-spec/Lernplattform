@@ -348,7 +348,9 @@
    "name": "Wegkarten: Vom Kraftwerk ins Haus",
    "s": {
     "titel": "Der Weg des Stroms",
-    "groesse": 14
+    "groesse": 14,
+    "klasse": "3",
+    "lin": "3"
    },
    "bs": [
     {
@@ -383,7 +385,8 @@
    "s": {
     "titel": "Woher kommt der Strom?",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "3"
    },
    "bs": [
     {

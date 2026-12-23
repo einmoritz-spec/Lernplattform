@@ -412,7 +412,8 @@
    "s": {
     "titel": "Meine Stichwortkarten",
     "groesse": 14,
-    "lin": "3"
+    "lin": "3",
+    "klasse": "3"
    },
    "bs": [
     {
@@ -445,7 +446,8 @@
    "s": {
     "titel": "So war dein Vortrag",
     "groesse": 13,
-    "lin": "3"
+    "lin": "3",
+    "klasse": "3"
    },
    "bs": [
     {

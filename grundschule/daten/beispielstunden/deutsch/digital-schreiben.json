@@ -325,7 +325,8 @@
    "s": {
     "titel": "Prüfe die Prüfung",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {
@@ -395,7 +396,8 @@
    "s": {
     "titel": "Mein Prüftipp",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {
