@@ -164,9 +164,13 @@
   }
 
   /* ---------- Neue Stunde in einem Platz ---------- */
+  /* Länge einer Unterrichtsstunde laut Klingelzeiten (sonst 45) und Zahl der Plätze, die eine Planung belegt */
+  const laenge = x => { const d = (minuten(x?.bis) ?? 0) - (minuten(x?.von) ?? 0); return minuten(x?.von) != null && d >= 30 && d <= 65 ? d : 45; };
+  const plaetze = (p, x) => Math.max(1, Math.round((+p.dauer || 45) / laenge(x)));
   function stundeNeu(k, slot, o = {}) {
     const P = L().P, p = L().neu();
     Object.assign(p, { kl: k.id, klasse: k.stufe || "", datum: slot.datum, std: slot.nr, beginn: slot.von || p.beginn, thema: o.thema || "", fach: slot.fach });
+    const min = laenge(slot) * (o.doppel ? 2 : 1); if (min !== p.dauer) { p.dauer = min; window.PlanungVerlauf.skalieren(p.phasen, min); }
     if (o.einheit) { p.einheit = o.einheit; const e = L().E.find(x => x.id === o.einheit); if (e && !e.stunden.includes(p.id)) e.stunden.push(p.id); }
     P.push(p); L().speichern(); return p;
   }
@@ -351,7 +355,7 @@
 
   /* ---------- Wochenansicht ---------- */
   let wocheMo = null; try { wocheMo = sessionStorage.getItem(LS_WOCHE); } catch { }
-  let handyTag = null;
+  let handyTag = null, wocheTaste = null;
   async function zeige(el) {
     const { esc, IC, $, $$, themaVon, reflektiert, P, E } = L();
     await kalender();
@@ -375,7 +379,7 @@
       if (p) {
         const vorbei = s < hHeute || (s === hHeute && minuten(x.bis) != null && minuten(x.bis) <= jetztMin);
         const laeuft = s === hHeute && minuten(x.von) <= jetztMin && jetztMin < minuten(x.bis);
-        const ref = reflektiert(p), lang = Math.max(1, Math.round((+p.dauer || 45) / 45));
+        const ref = reflektiert(p), lang = plaetze(p, x);
         const status = ref ? `<span class="pw-st ok" data-tip="Reflektiert">${IC.haken}</span>` : vorbei ? `<span class="pw-st offen" data-tip="Reflexion offen"></span>` : "";
         return `<a class="pw-s plan ${portal ? "" : "andere"} ${vorbei ? "vorbei" : ""} ${laeuft ? "laeuft" : ""}" href="#/gestalten/planung/${p.id}" data-p="${p.id}" style="${stil};grid-row:span ${Math.min(lang, n - x.nr + 1)}">
           <b>${esc(p.titel || t?.titel || fachName(f) || "Stunde")}</b><small>${esc(p.titel && t ? t.titel : fachName(f))}</small>${laeuft ? `<span class="pw-jetzt">läuft</span>` : status}
@@ -391,7 +395,7 @@
         ${fr ? `<div class="pw-frei" style="grid-row:1/-1">${esc(fr)}</div>` : Array.from({ length: n }, (_, i) => {
           if (ueber.has(i + 1)) return "";
           const x = plan[d].find(y => y.nr === i + 1) || { nr: i + 1, fach: "" };
-          const p = belegt(k, s, x.nr, alle); if (p) for (let j = 1; j < Math.round((+p.dauer || 45) / 45); j++) ueber.add(i + 1 + j);
+          const p = belegt(k, s, x.nr, alle); if (p) for (let j = 1; j < plaetze(p, x); j++) ueber.add(i + 1 + j);
           return zelle(s, d, x);
         }).join("")}</div>`;
     };
@@ -443,11 +447,12 @@
     $(".pw-lauf", el)?.addEventListener("click", e => { const b = e.target.closest("[data-lauf]"); if (b) window.Jahresplan?.balkenPop?.(b, k, b.dataset.lauf, neu); });
     /* ←/→ blättern die Wochen (Unterleiste bleibt bei Strg+Pfeil) */
     const taste = e => {
-      if (!el.isConnected || !el.querySelector(".pw")) return removeEventListener("keydown", taste);
+      if (!el.isConnected || !el.querySelector(".pw")) return removeEventListener("keydown", taste, true);
       if (e.ctrlKey || e.metaKey || e.altKey || e.target.closest("input, textarea, select, [contenteditable]") || document.querySelector(".pl-pop, .zw")) return;
-      if (e.key === "ArrowLeft" || e.key === "ArrowRight") { e.preventDefault(); e.stopPropagation(); wocheMo = plusTage(mo, e.key === "ArrowLeft" ? -7 : 7); try { sessionStorage.setItem(LS_WOCHE, wocheMo); } catch { } removeEventListener("keydown", taste, true); neu(); }
+      if (e.key === "ArrowLeft" || e.key === "ArrowRight") { e.preventDefault(); e.stopPropagation(); wocheMo = plusTage(mo, e.key === "ArrowLeft" ? -7 : 7); try { sessionStorage.setItem(LS_WOCHE, wocheMo); } catch { } neu(); }
     };
-    addEventListener("keydown", taste, true);
+    if (wocheTaste) removeEventListener("keydown", wocheTaste, true);   // je Wochenansicht nur einmal lauschen
+    addEventListener("keydown", wocheTaste = taste, true);
   }
 
   /* Neue Stunde: im Platz (vorbefüllt) oder frei; wahlweise als Kopie einer früheren Stunde */
@@ -455,18 +460,26 @@
     const { esc, IC, pop, themaVon, P } = L();
     const fach = slot?.fach;
     const fruehere = P.filter(p => !fach || fachVon(p) === fach).sort((a, b) => (b.datum || "").localeCompare(a.datum || "")).slice(0, 40);
+    /* Doppelstunde: das Fach steht direkt danach noch einmal im Plan und der Platz ist frei */
+    const danach = slot && tagesStunden(k, slot.datum).find(x => x.nr === slot.nr + 1), doppel = !!danach && istPortal(fach) && danach.fach === fach && !belegt(k, slot.datum, danach.nr);
+    /* ohne Platz (Knopf „Neue Stunde“): je Fach die nächste freie Stunde laut Stundenplan */
+    const jetzt = new Date(), jm = jetzt.getHours() * 60 + jetzt.getMinutes(), hh = heute(), ab = wocheMo && wocheMo > hh ? wocheMo : hh;
+    const naechste = slot || !k ? [] : PORTAL.map(f => naechsteFrei(k, f, ab, ab === hh ? tagesStunden(k, hh).filter(x => minuten(x.von) != null && minuten(x.von) <= jm).length : 0)).filter(Boolean).sort((a, b) => a.datum.localeCompare(b.datum) || a.nr - b.nr);
     const oeffne = p => { location.hash = "#/gestalten/planung/" + p.id; };
     const kopf = slot ? `${WT_LANG[(datum(slot.datum).getDay() + 6) % 7]}, ${kurz(slot.datum)} · ${slot.nr}. Stunde · ${esc(fachName(fach))}` : `Neue Stunde · ${esc(k?.name || "")}`;
     pop(knopf, `<div class="pl-pop-titel">${kopf}</div>
       ${lauf.map(b => `<button class="pl-pop-eintrag pw-neu-t" data-lauf="${esc(b.id)}" style="--f:var(--${b.fach})">${IC.plus}<span><b>${esc(b.titel)}</b><small>${b.einheit ? "Einheit · " : ""}Stunde ${b.stunden.length + 1}${b.gesamt ? " von " + b.gesamt : ""}</small></span></button>`).join("")}
-      <button class="pl-pop-eintrag ${lauf.length ? "leise" : "pw-neu-t"}" data-leer>${IC.plus}<span><b>${lauf.length ? "Andere Stunde" : "Neue Stunde"}</b>${lauf.length ? "" : `<small>${slot && istPortal(fach) ? "Thema danach wählen" : "Thema, Termin und Ziele danach festlegen"}</small>`}</span></button>
+      ${naechste.map((x, i) => `<button class="pl-pop-eintrag pw-neu-t" data-naechste="${i}" style="--f:var(--${x.fach})">${IC.plus}<span><b>${esc(fachName(x.fach))}</b><small>${WT[(datum(x.datum).getDay() + 6) % 7]}, ${kurz(x.datum)} · ${x.nr}. Stunde</small></span></button>`).join("")}
+      <button class="pl-pop-eintrag ${lauf.length || naechste.length ? "leise" : "pw-neu-t"}" data-leer>${IC.plus}<span><b>${lauf.length ? "Andere Stunde" : naechste.length ? "Ohne festen Platz" : "Neue Stunde"}</b>${lauf.length ? "" : `<small>${slot && istPortal(fach) ? "Thema danach wählen" : "Thema, Termin und Ziele danach festlegen"}</small>`}</span></button>
+      ${doppel ? `<label class="sv-sch pw-doppel"><input type="checkbox" id="pwDoppel"><span></span>Doppelstunde (${laenge(slot) * 2} Min.)</label>` : ""}
       ${fruehere.length ? `<details><summary>Kopie einer früheren Stunde<small>${fruehere.length}</small></summary><div class="pl-pop-such pw-kop-such">${IC.such}<input placeholder="Suchen …" id="pwKSuch"></div>${fruehere.map(p => { const t = themaVon(p); return `<button class="pl-pop-eintrag" data-kopie="${p.id}" data-such="${esc(((p.titel || "") + " " + (t?.titel || "")).toLowerCase())}">${IC.kopie}<span><b>${esc(p.titel || t?.titel || "Stunde")}</b><small>${esc([p.titel && t ? t.titel : "", p.datum ? L().datumDe(p.datum) : ""].filter(Boolean).join(" · "))}</small></span></button>`; }).join("")}</details>` : ""}`, pp => {
       pp.classList.add("pw-neu-pop");
       pp.oninput = e => { if (e.target.id !== "pwKSuch") return; const q = e.target.value.trim().toLowerCase(); pp.querySelectorAll("[data-such]").forEach(b => { b.hidden = q && !b.dataset.such.includes(q); }); };
       pp.onclick = e => {
-        const b = e.target.closest("[data-lauf]"), lr = e.target.closest("[data-leer]"), kp = e.target.closest("[data-kopie]");
-        if (b) { const x = lauf.find(y => y.id === b.dataset.lauf); pp.remove(); oeffne(stundeNeu(k, slot, { thema: x.thema, einheit: x.einheit })); }
-        else if (lr) { pp.remove(); if (slot) oeffne(stundeNeu(k, slot)); else { const p = L().neu(); if (k) { p.kl = k.id; p.klasse = k.stufe || ""; } P.push(p); L().speichern(); oeffne(p); } }
+        const b = e.target.closest("[data-lauf]"), lr = e.target.closest("[data-leer]"), kp = e.target.closest("[data-kopie]"), nx = e.target.closest("[data-naechste]"), zwei = !!pp.querySelector("#pwDoppel")?.checked;
+        if (nx) { pp.remove(); oeffne(stundeNeu(k, naechste[+nx.dataset.naechste])); return; }
+        if (b) { const x = lauf.find(y => y.id === b.dataset.lauf); pp.remove(); oeffne(stundeNeu(k, slot, { thema: x.thema, einheit: x.einheit, doppel: zwei })); }
+        else if (lr) { pp.remove(); if (slot) oeffne(stundeNeu(k, slot, { doppel: zwei })); else { const p = L().neu(); if (k) { p.kl = k.id; p.klasse = k.stufe || ""; } P.push(p); L().speichern(); oeffne(p); } }
         else if (kp) { pp.remove(); oeffne(kopieIn(k, slot, L().fuer(kp.dataset.kopie))); }
       };
     });
@@ -476,10 +489,12 @@
     const { IC, pop } = L(); if (!p) return;
     pop(knopf, `<button class="pl-pop-eintrag leise" data-v="alle">${IC.runter}<span><b>Fällt aus</b><small>diese und alle folgenden Stunden des Fachs rücken eine Stunde weiter</small></span></button>
       <button class="pl-pop-eintrag leise" data-v="eine">${IC.kal}<span><b>Auf die nächste freie Stunde</b><small>nur diese Stunde verschieben</small></span></button>
-      <button class="pl-pop-eintrag leise" data-v="kopie">${IC.kopie}<span><b>Als Vorlage kopieren</b><small>ohne Termin und Reflexion</small></span></button>`, pp => {
+      <button class="pl-pop-eintrag leise" data-v="kopie">${IC.kopie}<span><b>Als Vorlage kopieren</b><small>ohne Termin und Reflexion</small></span></button>
+      <button class="pl-pop-eintrag leise" data-v="weg">${IC.muell}<span><b>Löschen</b><small>bleibt 30 Tage im Papierkorb</small></span></button>`, pp => {
       pp.classList.add("pw-st-pop");
       pp.onclick = e => {
         const b = e.target.closest("[data-v]"); if (!b) return; pp.remove();
+        if (b.dataset.v === "weg") return L().loeschen(p, nachher, nachher);
         if (b.dataset.v === "kopie") { const q = kopieIn(null, null, p); location.hash = "#/gestalten/planung/" + q.id; return; }
         const r = verschieben(p, b.dataset.v);
         if (!r.ok) return hinweis(r.grund);
