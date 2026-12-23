@@ -218,7 +218,7 @@ figure.bild figcaption{font-size:13px;color:var(--grau);margin-top:8px;text-alig
 .lp-ref b{display:block;font-size:14.5px}
 .lp-ref small{color:var(--hell)}
 .seite-link{color:var(--hell);font-size:12px;font-weight:700;text-decoration:none;white-space:nowrap}
-.seite-link:hover{color:var(--akzent);text-decoration:underline}
+.seite-link:not(span):hover{color:var(--akzent);text-decoration:underline}
 
 /* Aufgaben */
 .aufgaben-kopf{display:flex;align-items:center;gap:8px;margin:-4px 0 14px}

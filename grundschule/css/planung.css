@@ -246,3 +246,17 @@ html.gs-dunkel .pl-abb-bild{box-shadow:0 0 0 1px rgba(255,255,255,.06)}
   .pl-abb-liste{padding:4px 14px 16px}
   .pl-abb-raster{grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:12px 10px}
 }
+
+/* Lehrplanbezug ausblenden, Abschnitte der Sachinformation für den Entwurf wählen */
+.pl-bz{display:flex;align-items:flex-start;gap:2px}.pl-bz>a{flex:1;min-width:0}
+.pl-bz>button{flex:none;border:0;background:none;color:var(--hell);cursor:pointer;width:28px;height:28px;border-radius:8px;display:grid;place-items:center;padding:0;opacity:0}
+.pl-bz:hover>button,.pl-bz>button:focus-visible{opacity:1}.pl-bz>button:hover{background:var(--flaeche);color:var(--tinte)}
+.pl-bz svg{width:13px;height:13px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round}
+.pl-sa{position:relative;padding:4px 10px 6px;margin:0 -4px 6px;border-radius:10px;border:1.5px solid transparent}
+.pl-sa.an{border-color:color-mix(in srgb,var(--f) 45%,transparent);background:color-mix(in srgb,var(--f) 6%,transparent)}
+.pl-sa-k{float:right;margin:2px 0 4px 10px;display:inline-flex;align-items:center;gap:5px;border:0;border-radius:8px;background:var(--flaeche);color:var(--grau);font:700 12px Nunito,sans-serif;padding:5px 9px;cursor:pointer}
+.pl-sa-k:hover{color:var(--tinte)}.pl-sa.an>.pl-sa-k{background:var(--f);color:#fff}
+.pl-sa-k svg{width:13px;height:13px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.pl-sa>h4{margin-top:4px}
+.pl-sa-stand{font-size:12.5px;font-weight:700;color:var(--grau);padding:0 6px 6px}
+@media (hover:none){.pl-bz>button{opacity:1;width:40px;height:40px}.pl-sa-k{min-height:36px}}

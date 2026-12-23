@@ -76,6 +76,7 @@
       AN = { key, re: new RegExp(`(?<![\\p{L}\\p{N}])(${alle.map(reEsc).join("|")})(s)?(?![\\p{L}\\p{N}])`, "gu"), echt: new Set(echte) };
     }
     const schutz = []; (LV.vornamenAusnahmen || []).forEach(a => { s = s.split(a).join(`\u0001${schutz.push(a) - 1}\u0002`); });
+    s = s.replace(/\d{1,2}\. ?Jan(?![\p{L}-])/gu, m => `\u0001${schutz.push(m) - 1}\u0002`); // Datum „4. Jan. 2027“ ist kein Vorname
     /* Kürzel; steht direkt danach schon ein Punkt (Satzende), entfällt der eigene */
     const kurz = (n, rest, str, ende) => { const k = initial(n) + rest; return str[ende] === "." && k.endsWith(".") ? k.slice(0, -1) : k; };
     s = s.replace(/(klässler(?:in|innen)?)\s+([A-ZÄÖÜ][\p{L}]+(?:-[A-ZÄÖÜ][\p{L}]+)*)(?![\p{L}-])/gu, (m, rolle, n, off, str) => `${rolle} ${kurz(n, "", str, off + m.length)}`);
@@ -757,8 +758,8 @@
     const kindInfo = (id, fn) => gAendern(g => { g.kinder ||= {}; g.kinder[id] ||= {}; fn(g.kinder[id]); });
     const gruppeNeu = (kl) => {
       const k = kl ? tafelKlassen().find(x => x.id === kl) : null;
-      const G = gruppen(), g = { id: uid(), name: k ? k.name.replace(/^klasse\s+/i, "") : "", stufe: +(k?.name.match(/[1-4]/)?.[0]) || +(String(p.klasse || "").match(/[1-4]/)?.[0]) || "", anzahl: "", mae: "", f: {}, fk: {}, r: {}, kl: k?.id || "", kinder: {}, eigene: [] };
-      G.push(g); gruppenSichern(G); v.lg = g.id; if (g.stufe) p.klasse = String(g.stufe); sichern(); zeichne(true);
+      const G = gruppen(), g = { id: uid(), name: k ? k.name.replace(/^klasse\s+/i, "") : window.PlanKlassen?.fuer(p.kl)?.name || "", stufe: +(k?.name.match(/[1-4]/)?.[0]) || +(String(p.klasse || "").match(/[1-4]/)?.[0]) || "", anzahl: "", mae: "", f: {}, fk: {}, r: {}, kl: k?.id || "", kinder: {}, eigene: [] };
+      G.push(g); gruppenSichern(G); v.lg = g.id; if (g.stufe && !String(p.klasse || "").includes(g.stufe)) p.klasse = String(g.stufe); sichern(); zeichne(true);
       if (!k) setTimeout(() => $('[data-gk="name"]', el)?.focus(), 50);
     };
 
