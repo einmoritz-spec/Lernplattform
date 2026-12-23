@@ -30011,5 +30011,123 @@
       "ohneJahr": true
     },
     "web": true
+  },
+  {
+    "id": "ksmobb",
+    "kurz": "klicksafe: Was tun bei Cybermobbing?",
+    "titel": "Was tun bei Cybermobbing? Tipps für Jugendliche",
+    "autoren": "",
+    "verlag": "klicksafe",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.klicksafe.de/fileadmin/cms/download/Material/Was-tun-bei-Cybermobbing_Tipps-Jugendliche_klicksafe.pdf",
+    "apa": {
+      "org": "klicksafe",
+      "url": "https://www.klicksafe.de/fileadmin/cms/download/Material/Was-tun-bei-Cybermobbing_Tipps-Jugendliche_klicksafe.pdf",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "shsucht",
+    "kurz": "SCHAU HIN!: Mediensucht",
+    "titel": "Mediensucht – wann ist viel zu viel?",
+    "autoren": "",
+    "verlag": "SCHAU HIN!",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.schau-hin.info/sicherheit-risiken/mediensucht-wann-ist-viel-zu-viel",
+    "apa": {
+      "org": "SCHAU HIN!",
+      "url": "https://www.schau-hin.info/sicherheit-risiken/mediensucht-wann-ist-viel-zu-viel",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "vzinflu",
+    "kurz": "Verbraucherzentrale: Werbung in Social Media",
+    "titel": "Influencer:in oder nicht? Wann ein Beitrag in Social Media Werbung ist",
+    "autoren": "",
+    "verlag": "Verbraucherzentrale",
+    "jahr": "2025",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.verbraucherzentrale.de/wissen/digitale-welt/soziale-netzwerke/influencerin-oder-nicht-wann-ein-beitrag-in-social-media-werbung-ist-39954",
+    "apa": {
+      "org": "Verbraucherzentrale",
+      "url": "https://www.verbraucherzentrale.de/wissen/digitale-welt/soziale-netzwerke/influencerin-oder-nicht-wann-ein-beitrag-in-social-media-werbung-ist-39954"
+    },
+    "web": true
+  },
+  {
+    "id": "hhholz",
+    "kurz": "LI Hamburg: Tipps Holzwerkzeuge",
+    "titel": "Tippliste Holzwerkzeuge",
+    "autoren": "",
+    "verlag": "Landesinstitut für Lehrerbildung und Schulentwicklung Hamburg",
+    "jahr": "",
+    "isbn": "",
+    "fach": "werken",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://li.hamburg.de/resource/blob/652662/b5de83e636170edaeb28f0f5d8a9f41d/pdf-tippliste-holzwerkzeuge-data.pdf",
+    "apa": {
+      "org": "Landesinstitut für Lehrerbildung und Schulentwicklung Hamburg",
+      "url": "https://li.hamburg.de/resource/blob/652662/b5de83e636170edaeb28f0f5d8a9f41d/pdf-tippliste-holzwerkzeuge-data.pdf",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "krauter20",
+    "kurz": "Krauter 2020: Kleisterpapier",
+    "titel": "Die „Digitale Kunstpforte“ und ein altes Rezept zum Nachmachen",
+    "autoren": "",
+    "verlag": "Anne Krauter, in: Arts in Context (transcript)",
+    "jahr": "2020",
+    "isbn": "",
+    "fach": "werken",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://arbor.bfh.ch/bitstreams/3bdd437d-bee0-4f98-b179-cf1b5d9221ab/download",
+    "apa": {
+      "org": "Anne Krauter, in: Arts in Context (transcript)",
+      "url": "https://arbor.bfh.ch/bitstreams/3bdd437d-bee0-4f98-b179-cf1b5d9221ab/download"
+    },
+    "web": true
+  },
+  {
+    "id": "klxkunst",
+    "kurz": "Klexikon: Kunststoff",
+    "titel": "Kunststoff",
+    "autoren": "",
+    "verlag": "Klexikon",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://klexikon.zum.de/wiki/Kunststoff",
+    "apa": {
+      "org": "Klexikon",
+      "url": "https://klexikon.zum.de/wiki/Kunststoff",
+      "ohneJahr": true
+    },
+    "web": true
   }
 ]
