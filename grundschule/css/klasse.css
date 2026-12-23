@@ -460,6 +460,10 @@ body.kw-voll .n3 .kw-z-name{font-size:clamp(40px,5.4cqw,120px)}
 .kw-g-anz{display:inline-flex;align-items:center;gap:8px}
 .kw-g-anz i{font-style:normal;width:22px;height:22px;border-radius:6px;display:grid;place-items:center;background:var(--flaeche);color:var(--tinte)}
 .kw-g-warn{flex:none;align-self:center;display:flex;align-items:center;gap:8px;background:#fdf0c4;color:#7a5600;border-radius:12px;padding:8px 14px;font-weight:700;font-size:14.5px}
+.kw-g-offen{flex:none;align-self:center;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px;max-width:100%;border:2px dashed var(--linie);border-radius:14px;padding:7px 14px;font-size:15px;color:var(--grau)}
+.kw-g-offen b{font-weight:800}
+.kw-g-offen span{font:700 20px/1.2 Andika,Nunito,sans-serif;color:var(--tinte);background:var(--karte);border-radius:10px;padding:5px 12px;box-shadow:0 1px 3px rgba(30,38,51,.12);cursor:grab;touch-action:none;user-select:none}
+.kw-g-offen span.weg{opacity:.3}
 .kw-g-warn svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
 .kw-g-raster{display:grid;grid-template-columns:repeat(auto-fit,minmax(clamp(180px,15cqw,260px),1fr));gap:clamp(10px,1.4cqw,22px);align-content:center}
 .kw-g-raster.leer{display:flex;justify-content:center}
@@ -1111,6 +1115,7 @@ body.kw-stift-an:not(.kw-stift-hand) :is(.kw-feld-kopf,.kw-dock,.kw-mini-timer){
 .kw-tb button[data-tbx]{padding:7px 8px 7px 2px;color:var(--hell);display:grid;place-items:center}
 .kw-tb button[data-tbx]:hover{color:var(--tinte)}
 .kw-tb button[data-tbx] svg{width:13px;height:13px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round}
+.kw-tb button[data-tbx].sicher{color:#c2412d;font-weight:800;padding-left:6px}
 .kw-tb:hover{background:var(--akzent-hell)}
 .kw-tb-neu{display:inline-flex;align-items:center;gap:5px;border:1.5px dashed var(--linie);background:none;border-radius:10px;padding:6px 11px;cursor:pointer;font:700 13px Nunito,sans-serif;color:var(--grau)}
 .kw-tb-neu:hover{color:var(--akzent);border-color:var(--akzent)}
@@ -1292,3 +1297,5 @@ body.kw-stift-an:not(.kw-stift-fern) .kw-seite>.kw-brett .kw-br-raum{inset:0 48p
   body.kw-stift-an:not(.kw-stift-fern) .kw-seite>.kw-brett .kw-br-raum{inset:0}
   body.kw-stift-an:not(.kw-stift-fern) .kw-seite>.kw-brett{padding-bottom:58px}
 }
+/* Tafel in der Anordnung: neben der Stiftleiste beginnen, damit sie den linken Rand der Tafel nicht verdeckt */
+@media (min-width:601px){body.kw-stift-an:not(.kw-stift-fern) .kw-ra-raster:has(.kw-brett){margin-left:62px}}

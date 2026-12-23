@@ -16,16 +16,29 @@
   const klasseId = () => KL.klasse?.()?.id || "_";
   const striche = {
     get: k => lesen()[klasseId()]?.[k],
-    set: (k, v) => { const a = lesen(), o = a[klasseId()] ||= {}; if (v?.length) o[k] = v; else delete o[k]; if (!Object.keys(o).length) delete a[klasseId()]; merken(); },
+    set: (k, v) => { const a = lesen(), o = a[klasseId()] ||= {}; if (v?.length) o[k] = v; else delete o[k]; if (!Object.keys(o).length) delete a[klasseId()]; geaendert(klasseId(), k); },
     get size() { return Object.keys(lesen()[klasseId()] || {}).length; },
   };
-  let merkT = 0;
-  const merken = () => { clearTimeout(merkT); merkT = setTimeout(() => {
+  /* Gespeichert werden nur die Karten, die dieses Fenster geändert hat; alles andere kommt aus dem Speicher –
+     sonst überschriebe das Portal die Striche, die auf dem zweiten Bildschirm entstanden sind. */
+  let merkT = 0, malt = false, nachholen = false;
+  const neuHier = new Set();
+  const geaendert = (kl, k) => { neuHier.add(JSON.stringify([kl, k])); clearTimeout(merkT); merkT = setTimeout(sichern, 400); };
+  function mischen() {
+    const hier = alle || {}; let da; try { da = JSON.parse(localStorage.getItem(LS)) || {}; } catch { da = {}; }
+    for (const x of neuHier) { const [kl, k] = JSON.parse(x), l = hier[kl]?.[k]; if (l) (da[kl] ||= {})[k] = l; else if (da[kl]) { delete da[kl][k]; if (!Object.keys(da[kl]).length) delete da[kl]; } }
+    alle = da;
+  }
+  function sichern() {
+    clearTimeout(merkT); if (!neuHier.size) return;
     const r4 = v => Math.round(v * 1e4) / 1e4;
-    for (const o of Object.values(alle || {})) for (const l of Object.values(o)) l.forEach(x => { x.p = x.p.map(([a, b]) => [r4(a), r4(b)]); x.b = r4(x.b); });
-    try { localStorage.setItem(LS, JSON.stringify(alle || {})); } catch { /* voll: dann bleibt es bis zum Neuladen */ }
-  }, 400); };
-  addEventListener("pagehide", () => { if (merkT) { clearTimeout(merkT); try { localStorage.setItem(LS, JSON.stringify(alle || {})); } catch { } } });
+    mischen();
+    for (const x of neuHier) { const [kl, k] = JSON.parse(x); (alle[kl]?.[k] || []).forEach(s => { s.p = s.p.map(([a, b]) => [r4(a), r4(b)]); s.b = r4(s.b); }); }
+    try { localStorage.setItem(LS, JSON.stringify(alle)); neuHier.clear(); } catch { /* voll: dann bleibt es bis zum Neuladen */ }
+  }
+  addEventListener("pagehide", sichern);
+  const auffrischen = () => { nachholen = false; if (KL.aktiv) ebenen().forEach(neu); };
+  addEventListener("storage", ev => { if (ev.key !== LS && ev.key !== null) return; mischen(); if (malt) nachholen = true; else auffrischen(); });
   let stiftGesehen = 0, leiste = null;
   /* Rückgängig: jeder Schritt (ein Strich, ein Radierzug, „Alles löschen“) merkt sich, wie die betroffenen Karten vorher aussahen */
   const schritte = [];
@@ -83,7 +96,7 @@
         if (z) { ev.preventDefault(); ev.stopPropagation(); const n = new PointerEvent("pointerdown", ev); n._weiter = true; z.dispatchEvent(n); return; }
       }
       ev.preventDefault(); ev.stopPropagation();
-      e.setPointerCapture(ev.pointerId); id = ev.pointerId;
+      e.setPointerCapture(ev.pointerId); id = ev.pointerId; malt = true;
       if (S.werkzeug === "radierer") { aktiv = { radier: true, vor: vorher(e) }; radieren(e, ev); return; }
       const r = e.getBoundingClientRect(), basis = S.werkzeug === "marker" ? (S.dick ? 30 : 18) : (S.dick ? 7 : 3.6);
       aktiv = { werkzeug: S.werkzeug, farbe: FARBEN[S.farbe][1], b: basis / r.height, p: [pos(ev)] };
@@ -101,7 +114,7 @@
       if (!aktiv || ev.pointerId !== id) return;
       if (!aktiv.radier) { const { el: _, ...s } = aktiv; merkeSchritt([vorher(e)]); striche.set(schluessel(e), [...(striche.get(schluessel(e)) || []), s]); }
       else if (aktiv.vor[2].length !== (striche.get(schluessel(e)) || []).length) merkeSchritt([aktiv.vor]);
-      aktiv = null; id = null; neu(e);
+      aktiv = null; id = null; malt = false; neu(e); if (nachholen) auffrischen();
     };
     e.addEventListener("pointerup", ende); e.addEventListener("pointercancel", ende);
     function zeichneAktiv(e) {
@@ -174,11 +187,13 @@
     const svg = $("svg", d); if (svg) svg.style.strokeWidth = S.dick ? 4.5 : 2;
   }
   function rueck() {
-    const s = schritte.pop();
-    if (s) {
+    /* nur Schritte, die man gerade sieht – nicht unbemerkt auf einer anderen Seite oder in einer anderen Klasse */
+    const da = new Set(ebenen().map(schluessel)), i = schritte.findLastIndex(t => t.some(([kl, k]) => kl === klasseId() && da.has(k)));
+    if (i >= 0) {
+      const [s] = schritte.splice(i, 1);
       const a = lesen();
-      s.forEach(([kl, k, liste]) => { const o = a[kl] ||= {}; if (liste.length) o[k] = liste; else delete o[k]; if (!Object.keys(o).length) delete a[kl]; });
-      merken(); ebenen().forEach(neu); return;
+      s.forEach(([kl, k, liste]) => { const o = a[kl] ||= {}; if (liste.length) o[k] = liste; else delete o[k]; if (!Object.keys(o).length) delete a[kl]; geaendert(kl, k); });
+      ebenen().forEach(neu); return;
     }
     /* nach dem Neuladen gibt es keine Schritte mehr: dann der zuletzt gezeichnete Strich */
     const e = zuletztEbene(); if (!e) return; const l = (striche.get(schluessel(e)) || []).slice(0, -1); striche.set(schluessel(e), l); neu(e); }
