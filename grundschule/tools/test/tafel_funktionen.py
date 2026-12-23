@@ -3,7 +3,8 @@ Mikrofon, Namen ziehen, Tagesplan (Wochenende, angetippte Stunde), Rückgängig 
 Hand beim Stift, Schreiben und Ziehen vom Pult aus, Teilen mit Arbeitsblättern und Bildern,
 leere Tafel (Lineatur, Karo, Seiten) und Tagesplan, der dem Stundenplan folgt.
 
-Aufruf (Server im Wurzelordner des Repos):  python3 -m http.server 8765  &  python3 grundschule/tools/test/tafel_funktionen.py
+Aufruf (Server im Wurzelordner des Repos):  python3 -m http.server 8765  &  python3 grundschule/tools/test/tafel_funktionen.py [brett folgt …]
+(mit Namen laufen nur diese Teile – so lassen sich mehrere gleichzeitig starten)
 """
 import asyncio, json, datetime, sys
 from playwright.async_api import async_playwright
@@ -534,11 +535,101 @@ async def t_folgt(b):
     await c.close()
 
 
+async def einst(p, werte):
+    """Einstellungen der Klasse setzen und das Werkzeug neu zeichnen"""
+    await p.evaluate("w=>{for(const k in w)Object.assign(KL.einst(k,{}),w[k]);KL.speichern(true);KL.neu()}", werte)
+    await p.wait_for_timeout(500)
+
+
+async def t_felder(b):
+    c, p = await neu(b, "raster")
+    auftrag = "i=>document.querySelector(`.kw-feld[data-i='${i}'] .kw-a-auftrag`)?.innerText"
+    start = {"raster": {"art": "drei", "felder": ["arbeit", "arbeit", "arbeit"]}, "arbeitsform": {"auftrag": "A"}, "arbeitsform2": {"auftrag": "B"}, "arbeitsform3": {"auftrag": "C"}}
+    await einst(p, start)
+    await p.click("#kwFeld0"); await p.click(".kw-pop [data-w='timer']"); await p.wait_for_timeout(400)
+    r = [await p.evaluate(auftrag, i) for i in (1, 2)]
+    pruefe("Linkes Feld gewechselt: die anderen behalten ihren Inhalt", r == ["B", "C"], str(r))
+    await p.click("#kwFeld0"); await p.click(".kw-pop [data-w='arbeit']"); await p.wait_for_timeout(400)
+    r = [await p.evaluate(auftrag, i) for i in (0, 1, 2)]
+    pruefe("… und wieder dazu: nichts vertauscht, der alte Inhalt ist zurück", r == ["A", "B", "C"], str(r))
+    await p.click("#kwFeld0"); await p.click(".kw-pop [data-ausblenden]"); await p.wait_for_timeout(400)
+    r = [await p.evaluate(auftrag, i) for i in (0, 1)]
+    pruefe("Feld ausgeblendet: die übrigen behalten ihren Inhalt", r == ["B", "C"], str(r))
+    await einst(p, {"raster": {"art": "zwei", "felder": ["brett", "timer"]}})
+    wahl = "KL.rasterWahl(document.querySelector('#kwRaWahl'))"
+    await p.evaluate(wahl); await p.click("[data-tbneu]"); await p.keyboard.press("Enter"); await p.keyboard.press("Escape")
+    await p.keyboard.press("s"); await p.wait_for_timeout(500)
+    frei = await p.evaluate("document.querySelector('.kw-br-blatt').getBoundingClientRect().left-document.querySelector('.kw-stift-leiste').getBoundingClientRect().right")
+    pruefe("Anordnung: Stiftleiste verdeckt die Tafel nicht", frei >= 0, str(frei))
+    await male_brett(p); await p.keyboard.press("s")
+    await p.mouse.move(300, 400); await p.click("#kwSeite [data-s='neu']"); await p.wait_for_timeout(400)
+    await p.keyboard.press("s"); await male_brett(p); await p.keyboard.press("s")
+    await p.evaluate(wahl); await p.click(".kw-pop [data-tb]"); await p.wait_for_timeout(500)
+    pruefe("Tafelbild geladen: später beschriebene Tafelseite bleibt erhalten", await seiten_stand(p) == "1 / 2", await seiten_stand(p))
+    await p.evaluate(wahl); await p.click(".kw-pop [data-tbx]")
+    n = await p.locator(".kw-pop [data-tb]").count(); await p.click(".kw-pop [data-tbx]"); await p.wait_for_timeout(200)
+    pruefe("Tafelbild löschen fragt einmal nach", n == 1 and await p.locator(".kw-pop [data-tb]").count() == 0, str(n))
+    pruefe("Anordnung ohne Fehlermeldungen", not p.fehler, str(p.fehler))
+    await c.close()
+
+
+async def t_kleines(b):
+    c, p = await neu(b, "brett")
+    await p.wait_for_selector(BLATT); await male_brett(p)
+    await p.click("#kwSeite [data-s='neu']"); await p.click("#kwSeite [data-s='neu']"); await p.wait_for_timeout(300)
+    pruefe("Neue Seite auf leerer Seite: keine weitere leere", await seiten_stand(p) == "2 / 2", await seiten_stand(p))
+    await p.keyboard.press("z"); await p.keyboard.press("ArrowLeft"); await p.wait_for_timeout(400)
+    n = await p.locator(BLATT + " .kw-stift-ebene path").count()
+    pruefe("Pfeiltaste blättert, Rückgängig löscht nichts auf anderen Seiten", n == 1 and (await seiten_stand(p)).startswith("1 /"), f"{n} {await seiten_stand(p)}")
+    q = await c.new_page(); await q.goto(U + "#/klasse/timer"); await q.wait_for_function("window.KL&&KL.aktiv"); await q.wait_for_timeout(500)
+    await q.keyboard.press("s"); await strich(q, 150, 200); await q.wait_for_timeout(600)
+    await p.bring_to_front(); await male_brett(p, .5, .5)
+    n = await p.evaluate("Object.values(" + BRETT_STRICHE + ").flat().length")
+    pruefe("Zwei Fenster: keins überschreibt die Striche des anderen", n == 3, str(n))
+    await c.close()
+    c, p = await neu(b, "timer")
+    await p.click("[data-modus='auf']"); await p.evaluate("KL.T.gelaufen=59500;KL.T.hoerer.forEach(f=>f('tick'))")
+    t = await p.evaluate("[document.querySelector('.kw-t-zahl').textContent,KL.anzeigeZeit()]")
+    pruefe("Stoppuhr zählt volle Sekunden", t == ["0:59", "0:59"], str(t))
+    await p.click("[data-modus='ab']"); await p.click("#kwTEinst"); await p.click(".kw-pop [data-d='leise']"); await p.keyboard.press("Escape"); await p.click("#kwTEinst")
+    pruefe("Timer-Menü zeigt das gewählte Bild an", await p.locator(".kw-pop [data-d='leise'].an").count() == 1)
+    await c.close()
+    c, p = await neu(b, "ablauf", uhr=DO)
+    await p.evaluate("KL.ablauf().vorlagen[4]=['deutsch','mathe','fruehstueck','pause','bewegung','sport'].map(s=>({s}));KL.speichern(true);KL.neu()"); await p.wait_for_timeout(300)
+    t = await p.evaluate("[...document.querySelectorAll('.kw-tp-kachel.pause')].map(x=>x.dataset.tip.split(' · ')[1])")
+    pruefe("Drei Pausen hintereinander füllen die Lücke ganz", t == ["09:35 – 09:42", "09:42 – 09:48", "09:48 – 09:55"], str(t))
+    await c.close()
+    c, p = await neu(b, "bild")
+    await p.evaluate("""async()=>{const cv=document.createElement('canvas');cv.width=cv.height=40;const s=await TafelBild.ablegen('idb:x1',cv.toDataURL());
+      TafelBild.aufnehmen({src:s,titel:'x'});Object.assign(KL.einst('bild',{}),{src:s,titel:'x'});KL.speichern(true);TafelBild.entfernen(s)}""")
+    await p.reload(); await p.wait_for_function("window.KL&&KL.aktiv"); await p.wait_for_timeout(900)
+    pruefe("Aus „Zuletzt“ entferntes Bild bleibt in seinem Feld", (await p.evaluate("document.querySelector('.kw-bi-rahmen img')?.naturalWidth")) == 40)
+    await c.close()
+
+
+async def t_nachzuegler(b):
+    c, p = await neu(b, "gruppen")
+    await einst(p, {"gruppen": {"art": "groesse", "groesse": 3, "namen": "farbe"}})
+    await p.evaluate("KL.wegSetzen('k0',true)"); await p.click("#kwGLos"); await p.wait_for_timeout(2600)
+    await p.evaluate("KL.wegSetzen('k0',false);KL.neu()"); await p.wait_for_timeout(300)
+    pruefe("Später gekommenes Kind steht unter „Noch ohne Gruppe“", await p.locator(".kw-g-offen [data-id='k0']").count() == 1)
+    await p.click(".kw-g-offen [data-id='k0']"); await p.wait_for_timeout(300)
+    pruefe("Antippen setzt es in eine Gruppe", await p.locator(".kw-g-karte [data-id='k0']").count() == 1 and await p.locator(".kw-g-offen").count() == 0)
+    await p.evaluate("KL.wegSetzen('k1',true);KL.neu()"); await p.wait_for_timeout(300)
+    vor = json.loads(await p.evaluate(GRUPPEN)); vk = next(i for i, g in enumerate(vor) if "k1" in g)
+    a = await p.locator(".kw-g-karte li").first.bounding_box(); z = await p.locator(".kw-g-karte").nth(2).bounding_box()
+    await p.mouse.move(a["x"] + 20, a["y"] + 10); await p.mouse.down(); await p.mouse.move(z["x"] + 30, z["y"] + 20, steps=5); await p.mouse.up(); await p.wait_for_timeout(300)
+    nach = json.loads(await p.evaluate(GRUPPEN))
+    pruefe("Verschieben: fehlendes Kind behält seine Gruppe", nach != vor and "k1" in nach[vk], f"{vor} {nach}")
+    pruefe("Gruppen ohne Fehlermeldungen", not p.fehler, str(p.fehler))
+    await c.close()
+
+
 async def main():
     nur = sys.argv[1:]
     async with async_playwright() as pw:
         b = await pw.chromium.launch(args=["--autoplay-policy=no-user-gesture-required"])
-        for f in (t_wach, t_timer, t_zweiter, t_mikro, t_ziehen, t_tagesplan, t_stift, t_gruppen, t_hand, t_pult, t_teilen, t_brett, t_folgt):
+        for f in (t_wach, t_timer, t_zweiter, t_mikro, t_ziehen, t_tagesplan, t_stift, t_gruppen, t_hand, t_pult, t_teilen, t_brett, t_folgt, t_felder, t_kleines, t_nachzuegler):
             if nur and f.__name__[2:] not in nur:
                 continue
             try:

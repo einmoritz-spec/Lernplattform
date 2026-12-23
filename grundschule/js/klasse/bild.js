@@ -21,7 +21,7 @@
           <button class="kw-knopf leise" data-q="eigen">${ic("M12 16V4M7 9l5-5 5 5M4 17v2h16v-2")}Vom Gerät</button>
         </div>
         ${l.length ? `<h3>Zuletzt an der Tafel</h3><div class="kw-bi-raster">${l.map((b, i) => `<div class="kw-bi-kachel" data-i="${i}"><img alt="" data-s="${esc(b.src)}"><span>${esc(b.titel || "")}</span><button data-x="${i}" data-tip="Aus der Liste">${ic("M6 6l12 12M18 6 6 18")}</button></div>`).join("")}</div>`
-          : `<p class="kw-bl-nix">Bilder kommen von überall in der App an die Tafel: Bild überfahren (auf dem Tablet lange drücken) und ${TB().IC.replace("<svg", '<svg class="kw-bi-inline"')} tippen.</p>`}</div>`;
+          : `<p class="kw-bl-nix">Auch aus jedem Thema: im Abschnitt „Bilder“ ein Bild überfahren (auf dem Tablet lange drücken) und ${TB().IC.replace("<svg", '<svg class="kw-bi-inline"')} tippen.</p>`}</div>`;
       $$("img[data-s]", el).forEach(async im => { im.src = await TB().url(im.dataset.s); });
       el.querySelector(".kla-wahl").onclick = async ev => {
         const x = ev.target.closest("[data-x]");

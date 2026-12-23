@@ -557,7 +557,7 @@
     if ($(".kw-ov.kw-hilfe")) { ovZu(); return; }
     const kb = t => t.split(" ").map(x => `<kbd>${esc(x)}</kbd>`).join("");
     const zeile = ([t, was]) => `<div>${kb(t)}<span>${esc(was)}</span></div>`;
-    const alle = [["← →", "Werkzeug wechseln"], ["k", "Klasse wechseln"], ["a", "Wer fehlt heute?"], ["t", "Timer hier einblenden"], ["s", "Stift (z oder Strg+Z = rückgängig)"], ["v", "Vollbild"], ["?", "Diese Übersicht"]];
+    const alle = [["k", "Klasse wechseln"], ["a", "Wer fehlt heute?"], ["t", "Timer hier einblenden"], ["s", "Stift (z oder Strg+Z = rückgängig)"], ["v", "Vollbild"], ["?", "Diese Übersicht"]];
     if (!nurTafel()) alle.push(["Esc", "Tafeltool schließen (auch Zurück)"]);
     const tw = aktivW === "raster" ? KL.rasterFokus?.() : aktivW, eigen = W[tw]?.tasten || [];
     const o = ov(`<div class="kw-ov-kopf"><b>Tastenkürzel</b><button class="kw-ov-zu" aria-label="Schließen">${ic("M6 6l12 12M18 6 6 18")}</button></div>
@@ -705,7 +705,7 @@
   }
   /* Timer-Zeit für kleine Uhr und Kopfzeile: hochzählend die vergangene Zeit (dazu klein die Dauer), ablaufend die Restzeit */
   const anzeigeZeit = () => {
-    if (T.modus !== "ab") return zeit(T.gelaufen);
+    if (T.modus !== "ab") return zeit(Math.floor(T.gelaufen / 1000) * 1000);
     if (KL.timerHoch?.() ?? true) return zeit(Math.floor((T.fertig ? T.dauer : Math.max(0, T.dauer - T.rest)) / 1000) * 1000);
     return T.fertig ? "0:00" : zeit(T.rest);
   };
@@ -744,9 +744,12 @@
   /* ---------- Kleinteile für die Werkzeuge ---------- */
   /* ruhiger Gong (Web Audio), keine Tondatei nötig */
   let ac;
+  /* iPad und iPhone lassen Töne nur zu, wenn der Ton bei einer Berührung geweckt wurde – der Gong kommt aber erst Minuten später */
+  function tonWecken() { try { ac ||= new (window.AudioContext || window.webkitAudioContext)(); if (ac.state !== "running") ac.resume()?.catch?.(() => { }); } catch { } }
+  addEventListener("pointerup", () => { if (aktivW && ac?.state !== "running") tonWecken(); }, { passive: true, capture: true });
   function gong(stark = 1) {
     try {
-      ac ||= new (window.AudioContext || window.webkitAudioContext)();
+      tonWecken();
       const t = ac.currentTime;
       [[523.25, 0], [659.25, .18], [783.99, .36]].forEach(([f, d]) => {
         const o = ac.createOscillator(), g = ac.createGain();
