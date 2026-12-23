@@ -44,6 +44,7 @@ function docxText(b) {
         if (r.fehlt.length) f.push("Blatt im Verlauf fehlt: " + r.fehlt);
         if (/\[\[/.test(JSON.stringify({ ...p, belege: 0 }).replace(/:\[\[/g, ""))) f.push("Quellenmarke in der Planung");
         if (/\[\[|undefined|\[object/.test(x)) f.push("Entwurf: " + x.match(/.{0,40}(\[\[|undefined|\[object).{0,40}/)[0]);
+        const seite = x.match(/S\.\s*(?:[\w-]+:\d+|\d+\.\d+)/); if (seite) f.push("keine Seitenzahl: " + seite[0]);
         for (const z of p.ziele) if (!x.includes(z.slice(0, 60))) f.push("Ziel fehlt im Entwurf: " + z.slice(0, 60));
         const sa = b.plan.sachanalyse.split("\n").filter(y => /^–/.test(y)).map(y => y.replace(/^–\s*/, "").replace(/\s*\[\[.*/, "").replace(/\*/g, "").slice(0, 45)); for (const y of sa) if (!x.includes(y)) f.push("Sachanalyse fehlt im Entwurf: " + y);
         if (!/Literatur|Quellen/.test(x)) f.push("Literaturverzeichnis fehlt");

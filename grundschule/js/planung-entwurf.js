@@ -49,9 +49,12 @@
     if (!w) { w = {}; try { w = JSON.parse(localStorage.getItem(WAHL)) || {}; } catch { } }
     return w.zitat || ((w.vorlage || "th") === "th" ? "din" : "apa");
   }
-  function quellen(C, stil = zitierStil()) {
+  function quellen(C, stil = zitierStil(), zusatz = {}) {
     const din = stil === "din" && window.DIN, S = din ? window.DIN : window.APA;
-    const werke = new Map(), genutzt = new Set();
+    const werke = new Map(), genutzt = new Set(), buchstaben = {};
+    /* gleicher Name und gleiches Jahr: Buchstabe wie im Literaturverzeichnis („2016a“, „o. J.-b“); steht erst fest, wenn alle Werke bekannt sind (erstellen läuft dann ein zweites Mal) */
+    const jahrMit = (j, key) => { const b = zusatz[key], t = String(j ?? "").trim() || "o. J."; return !b ? t : /^o\./.test(t) ? `${t}-${b}` : t + b; };
+    const mitJahr = (k, key) => ({ ...k, jahr: jahrMit(k.jahr, key) });
     const lit = id => (C.Z.lit || []).find(b => b.id === id);
     const nachnamen = (a, b) => {
       if (a.org) return a.org;
@@ -65,32 +68,35 @@
       const a = h.artikel.filter(x => x.seite <= s).sort((x, y) => y.seite - x.seite)[0]; if (!a) return "";
       const key = "z:" + h.id + "/" + a.seite; werke.set(key, { art: "zs", a: Object.assign(a, { heft: a.heft || h }) }); genutzt.add(key);
       const k = S.kurzArtikel(a, h), nr = h.nur ? "" : String(s);   // Begleitmaterial hat keine Heftseite
-      if (din) return S.beleg(k, nr);
-      return `(${k.wer}, ${k.jahr}${nr ? ", S. " + nr : ""})`;
+      if (din) return S.beleg(mitJahr(k, key), nr);
+      return `(${k.wer}, ${jahrMit(k.jahr, key)}${nr ? ", S. " + nr : ""})`;
     };
-    const buch = (id, seite) => {
-      const b = lit(id); if (!b) return heftBeleg(id, seite);
+    const buch = (id, stelle) => {
+      const b = lit(id); if (!b) return heftBeleg(id, stelle);
+      /* „mot:4“ ist nur ein Verweis auf ein Blatt in der App, keine Seite; „3.2“ ist bei Materialbänden die Nummer des Blatts */
+      let seite = /:\d+$/.test(stelle || "") ? "" : stelle;
+      if (b.material && /^\d+\.\d/.test(seite || "")) { const nr = seite; seite = ""; return buch(id, "").replace(/\)$/, `, Mat. ${nr})`); }
       werke.set("b:" + id, { art: "buch", b }); genutzt.add("b:" + id);
-      if (din) return S.beleg(S.kurzBuch(b), seite);
+      if (din) return S.beleg(mitJahr(S.kurzBuch(b), "b:" + id), seite);
       const a = b.apa || {}, wer = nachnamen(a, b) || `„${a.titel || b.kurz || b.titel}“`, jahr = a.jahr ?? b.jahr ?? "";
-      return `(${wer}, ${String(jahr).trim() || "o. J."}${seite ? ", S. " + seite : ""})`;
+      return `(${wer}, ${jahrMit(jahr, "b:" + id)}${seite ? ", S. " + seite : ""})`;
     };
     const lehrplan = (r, seite) => {
       const p = r.plan; if (!p?.apa_hrsg) return "";
       const key = "l:" + r.land + "/" + r.key; werke.set(key, { art: "lp", p }); genutzt.add(key);
-      if (din) return S.beleg(S.kurzLehrplan(p), seite);
-      return `(${p.apa_hrsg.replace(/\s*\(Hrsg\.\)$/, "")}, ${p.apa_jahr || "o. J."}${seite ? ", S. " + seite : ""})`;
+      if (din) return S.beleg(mitJahr(S.kurzLehrplan(p), key), seite);
+      return `(${p.apa_hrsg.replace(/\s*\(Hrsg\.\)$/, "")}, ${jahrMit(p.apa_jahr, key)}${seite ? ", S. " + seite : ""})`;
     };
     const vormerken = (key, w) => { if (!werke.has(key)) werke.set(key, w); };
     const verzeichnis = () => {
       const e = [];
       for (const [k, w] of werke) {
         const x = w.art === "buch" ? S.buch(w.b) : w.art === "lp" ? S.lehrplan(w.p) : S.artikel(w.a, w.a.heft);
-        e.push(Object.assign(x, { genutzt: genutzt.has(k) }));
+        e.push(Object.assign(x, { genutzt: genutzt.has(k), key: k }));
       }
-      return S.verzeichnis(e);
+      const l = S.verzeichnis(e); l.forEach(x => { if (x.buchstabe) buchstaben[x.key] = x.buchstabe; }); return l;
     };
-    return { lit, buch, lehrplan, vormerken, verzeichnis, stil: din ? "din" : "apa" };
+    return { buchstaben, lit, buch, lehrplan, vormerken, verzeichnis, stil: din ? "din" : "apa" };
   }
 
   /* ---------- Word ---------- */
@@ -99,7 +105,7 @@
     const D = await docxLaden(); if (p.bsp) await window.Beispielstunden?.merken(p.bsp);
     const t = themaVon(p), ei = einheitVon(p);
     let td = null; if (t) { try { td = await C.thema(t.fach, t.id); } catch { } }
-    const Q = quellen(C, zitierStil(wahl));
+    const Q = quellen(C, zitierStil(wahl), wahl.zusatz);
 
     /* Bausteine */
     /* Datenschutz: aller Text ohne Vornamen (Anfangsbuchstabe), nur Literaturtitel bleiben wörtlich (roh) */
@@ -374,6 +380,7 @@
       ],
     });
     if (wahl.vorlage === "th") { await seminarEntwurf(); return; }
+      if (!wahl.zusatz && Object.keys(Q.buchstaben).length) return erstellen(p, name, { ...wahl, zusatz: Q.buchstaben });
     herunterladen(await D.Packer.toBlob(doc), `Unterrichtsentwurf ${dateiname(titel)}.docx`);
 
     /* ---------- Gliederung des Studienseminars Erfurt ---------- */
@@ -549,6 +556,7 @@
           ...(anl.length ? [{ properties: { page: quer }, footers: { default: fussA }, children: [h1("9 Anlagen"), ...anl] }] : []),
         ],
       });
+      if (!wahl.zusatz && Object.keys(Q.buchstaben).length) return erstellen(p, name, { ...wahl, zusatz: Q.buchstaben });
       herunterladen(await D.Packer.toBlob(docTh), `Unterrichtsentwurf ${dateiname(titel)}.docx`);
     }
   }

@@ -124,7 +124,7 @@
     for (const g of Object.values(gruppen)) if (g.length > 1) g.forEach((e, i) => {
       const b = String.fromCharCode(97 + i), j = e.kurz.jahr, neu = j === jahrVon("") ? `${j}-${b}` : j + b;
       const ers = s => { const u = s.indexOf(" – URL"), k = s.slice(0, u < 0 ? s.length : u).lastIndexOf(j); return k < 0 ? s : s.slice(0, k) + neu + s.slice(k + j.length); };
-      e.text = ers(e.text); e.html = ers(e.html);
+      e.text = ers(e.text); e.html = ers(e.html); e.buchstabe = b;
     });
     return out;
   }
