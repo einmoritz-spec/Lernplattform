@@ -33,7 +33,7 @@
     const ph = G.phasen.find(x => x.nr === e.phase) || G.phasen[0];
     const boxen = ph.boxen.map(k => G.boxen.find(b => b.kap === k)).filter(Boolean);
     const stunden = (e.stunden || []).map(L().fuer).filter(Boolean);
-    const aendern = neuZeichnen => { e.geaendert = Date.now(); speichern(); if (neuZeichnen) editor(el, e); };
+    const aendern = neuZeichnen => { e.geaendert = Date.now(); speichern(); return neuZeichnen ? editor(el, e) : Promise.resolve(); };
     try { await window.Jahresplan?.kalLaden?.(); } catch { }
     const zr = window.Jahresplan?.zeitraumVon?.(e.id) || "";
 
@@ -91,15 +91,15 @@
       const li = x.target.closest("[data-li]"); if (!li) return;
       const [id, i] = li.dataset.li.split("|"), l = liste(e, id);
       const lm = id === "lernziele" ? ((e.listenMeta ||= {}).lernziele ||= []) : null;
-      if (x.key === "Enter") { x.preventDefault(); l.splice(+i + 1, 0, ""); lm?.splice(+i + 1, 0, {}); aendern(true); $$(`[data-li^="${id}|"]`, el)[+i + 1]?.focus(); }
-      if (x.key === "Backspace" && !li.innerText.trim() && l.length > 1) { x.preventDefault(); l.splice(+i, 1); lm?.splice(+i, 1); aendern(true); $$(`[data-li^="${id}|"]`, el)[Math.max(0, +i - 1)]?.focus(); }
+      if (x.key === "Enter") { x.preventDefault(); l.splice(+i + 1, 0, ""); lm?.splice(+i + 1, 0, {}); aendern(true).then(() => $$(`[data-li^="${id}|"]`, el)[+i + 1]?.focus()); }
+      if (x.key === "Backspace" && !li.innerText.trim() && l.length > 1) { x.preventDefault(); l.splice(+i, 1); lm?.splice(+i, 1); aendern(true).then(() => $$(`[data-li^="${id}|"]`, el)[Math.max(0, +i - 1)]?.focus()); }
     };
     felder.onclick = x => {
       const nimm = a => x.target.closest(`[data-${a}]`);
       let b;
       if ((b = nimm("anlass"))) { const a = b.dataset.anlass; e.anlass = e.anlass.includes(a) ? e.anlass.filter(y => y !== a) : [...e.anlass, a]; aendern(true); }
       else if ((b = nimm("haken"))) { const k = b.dataset.haken; (e.klafki[k] ||= {}).ok = !e.klafki[k].ok; aendern(true); }
-      else if ((b = nimm("linew"))) { liste(e, b.dataset.linew).push(""); aendern(true); $$(`[data-li^="${b.dataset.linew}|"]`, el).pop()?.focus(); }
+      else if ((b = nimm("linew"))) { liste(e, b.dataset.linew).push(""); aendern(true).then(() => $$(`[data-li^="${b.dataset.linew}|"]`, el).pop()?.focus()); }
       else if ((b = nimm("kompweg"))) { e.kompetenzen = e.kompetenzen.filter(y => y !== b.dataset.kompweg); aendern(true); }
       else if ((b = nimm("kompvor"))) { e.kompetenzen.push(b.dataset.kompvor); aendern(true); }
       else if ((b = nimm("kompneu"))) kompetenzWaehlen(b, e, () => aendern(true));
@@ -109,8 +109,8 @@
         const i = +b.dataset.zwl, l = liste(e, "lernziele"), lm = ((e.listenMeta ||= {}).lernziele ||= []);
         window.ZielWerkstatt.oeffnen({ titel: `Lernziel ${i + 1}`, text: l[i], meta: lm[i], fach, td, klasse: e.klasse, speichern: (txt, m) => { l[i] = txt; lm[i] = m; aendern(true); } });
       }
-      else if ((b = nimm("sthoch")) && +b.dataset.sthoch > 0) { const i = +b.dataset.sthoch; [e.stunden[i - 1], e.stunden[i]] = [e.stunden[i], e.stunden[i - 1]]; aendern(true); }
-      else if ((b = nimm("strunter")) && +b.dataset.strunter < e.stunden.length - 1) { const i = +b.dataset.strunter; [e.stunden[i + 1], e.stunden[i]] = [e.stunden[i], e.stunden[i + 1]]; aendern(true); }
+      else if ((b = nimm("sthoch")) && +b.dataset.sthoch > 0) { const i = +b.dataset.sthoch; tauschen(e, i, i - 1); aendern(true); }
+      else if ((b = nimm("strunter")) && +b.dataset.strunter < e.stunden.length - 1) { const i = +b.dataset.strunter; tauschen(e, i, i + 1); aendern(true); }
       else if ((b = nimm("stlos"))) { x.preventDefault(); const id = b.dataset.stlos; e.stunden = e.stunden.filter(y => y !== id); const p = L().fuer(id); if (p) p.einheit = ""; aendern(true); }
     };
 
@@ -166,8 +166,8 @@
       if ((b = nimm("stneu"))) { stundeAnlegen(e); aendern(true); }
       else if ((b = nimm("pr"))) { e.pruefung = e.pruefung === b.dataset.pr ? "" : b.dataset.pr; aendern(true); }
       else if ((b = nimm("mf"))) { const l = e.mittelfristig || []; e.mittelfristig = l.includes(b.dataset.mf) ? l.filter(y => y !== b.dataset.mf) : [...l, b.dataset.mf]; aendern(true); }
-      else if ((b = nimm("sthoch")) && +b.dataset.sthoch > 0) { const i = +b.dataset.sthoch; [e.stunden[i - 1], e.stunden[i]] = [e.stunden[i], e.stunden[i - 1]]; aendern(true); }
-      else if ((b = nimm("strunter")) && +b.dataset.strunter < e.stunden.length - 1) { const i = +b.dataset.strunter; [e.stunden[i + 1], e.stunden[i]] = [e.stunden[i], e.stunden[i + 1]]; aendern(true); }
+      else if ((b = nimm("sthoch")) && +b.dataset.sthoch > 0) { const i = +b.dataset.sthoch; tauschen(e, i, i - 1); aendern(true); }
+      else if ((b = nimm("strunter")) && +b.dataset.strunter < e.stunden.length - 1) { const i = +b.dataset.strunter; tauschen(e, i, i + 1); aendern(true); }
       else if ((b = nimm("stlos"))) { const id = b.dataset.stlos; e.stunden = e.stunden.filter(y => y !== id); const p = L().fuer(id); if (p) p.einheit = ""; if (e.pruefung === id) e.pruefung = ""; aendern(true); }
       else if ((b = nimm("fk"))) {
         const p = L().fuer(b.dataset.fk); if (!p) return;
@@ -195,6 +195,13 @@
     </div>`, true);
   }
 
+  /* Zwei Stunden der Einheit tauschen: die Termine bleiben an ihrem Platz, damit die Reihenfolge zum Kalender passt */
+  function tauschen(e, i, j) {
+    const a = L().fuer(e.stunden[i]), b = L().fuer(e.stunden[j]);
+    [e.stunden[i], e.stunden[j]] = [e.stunden[j], e.stunden[i]];
+    if (!a?.datum || !b?.datum || (a.kl || "") !== (b.kl || "")) return;
+    const t = x => ({ datum: x.datum, std: x.std, beginn: x.beginn }), ta = t(a); Object.assign(a, t(b), { geaendert: Date.now() }); Object.assign(b, ta, { geaendert: Date.now() });
+  }
   const liste = (e, id) => { const l = (e.listen ||= {})[id] ||= [""]; return l; };
   function gefuellt(e, f) {
     if (f.art === "anlass") return e.anlass.length > 0;

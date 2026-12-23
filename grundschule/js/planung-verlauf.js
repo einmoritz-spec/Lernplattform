@@ -548,6 +548,14 @@
       };
     });
   }
+  /* Minuten der Phasen im gleichen Verhältnis auf eine neue Summe bringen */
+  function skalieren(phasen, ziel) {
+    const f = ziel / (phasen.reduce((a, x) => a + (+x.min || 0), 0) || 1), mins = phasen.map(x => Math.max(1, Math.round((+x.min || 0) * f)));
+    let diff = ziel - mins.reduce((a, b) => a + b, 0);
+    const reihe = mins.map((m, i) => i).sort((a, b) => mins[b] - mins[a]);
+    for (let k = 0; diff !== 0 && k < 500; k++) { const i = reihe[k % reihe.length]; if (diff > 0) { mins[i]++; diff--; } else if (mins[i] > 1) { mins[i]--; diff++; } }
+    phasen.forEach((x, i) => x.min = mins[i]);
+  }
   /* Dauer geändert, Verlauf stammt aus einer Vorlage: kurz nachfragen, ob die Minuten mitgehen sollen */
   function dauerGeaendert(p, alt, fertig) {
     if (!p.vorlage || !p.phasen?.length || alt === p.dauer) return;
@@ -561,12 +569,7 @@
     t.querySelector("[data-nein]").onclick = () => { clearTimeout(zeit); weg(); };
     t.querySelector("[data-ja]").onclick = () => {
       clearTimeout(zeit); weg();
-      const vorher = p.phasen.map(x => x.min), f = ziel / summe;
-      const mins = p.phasen.map(x => Math.max(1, Math.round((+x.min || 0) * f)));
-      let diff = ziel - mins.reduce((a, b) => a + b, 0);
-      const reihe = mins.map((m, i) => i).sort((a, b) => mins[b] - mins[a]);
-      for (let k = 0; diff !== 0 && k < 500; k++) { const i = reihe[k % reihe.length]; if (diff > 0) { mins[i]++; diff--; } else if (mins[i] > 1) { mins[i]--; diff++; } }
-      p.phasen.forEach((x, i) => x.min = mins[i]); fertig();
+      const vorher = p.phasen.map(x => x.min); skalieren(p.phasen, ziel); fertig();
       setTimeout(() => hinweis("Phasen angepasst", () => { p.phasen.forEach((x, i) => x.min = vorher[i]); fertig(); }), 260);
     };
   }
@@ -580,5 +583,5 @@
     setTimeout(weg, 6000);
   }
 
-  window.PlanungVerlauf = { zeigen, dauerGeaendert, migrieren, sozialText, artikulation, neuePhase, art, SOZ_NAME, METHODE };
+  window.PlanungVerlauf = { zeigen, dauerGeaendert, skalieren, migrieren, sozialText, artikulation, neuePhase, art, SOZ_NAME, METHODE };
 })();
