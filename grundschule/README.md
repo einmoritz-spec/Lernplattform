@@ -158,7 +158,7 @@ material: …
 
 Arten: Grundlagen, Unterrichtsidee, Leistung & Beurteilung, Eltern, Knobelei. `versatz` im Kopf = PDF-Seite minus Heftseite. Die Beiträge erscheinen auf jeder zugeordneten Themenseite unter „Aus Zeitschriften“ und gesammelt unter Menü → Zeitschriften; das Heft-PDF lässt sich dort lokal hinterlegen, „S.“-Links öffnen dann die richtige Seite.
 
-**Startseite** (`js/zeitschriften.js`, `css/zeitschriften.css`, Plan: `plan/ZEITSCHRIFTEN_START_PLAN.md`): Handy und Tablet „Bühne“, größere Bildschirme „Alle“ als Zeitstrahl und einzelne Reihen als Cover-Wand. Titelseiten in `bilder/zeitschriften/cover/`, Farben in `daten/cover.json`. **Nach neuen Heften** (PDF in `lernplattform-privat/dateien/grundschule/zeitschriften/pdf/`, Eintrag in `daten/zeitschriften.json`): `python3 tools/bauen.py --bilder`. Hefte ohne Titelseite in der PDF zeigen eine schlichte Ersatzseite; eigenes Bild: `python3 tools/bauen.py --bilder gm-73=titel.jpg`.
+**Startseite** (`js/zeitschriften.js`, `css/zeitschriften.css`, Plan: `plan/ZEITSCHRIFTEN_START_PLAN.md`): Handy und Tablet „Bühne“, größere Bildschirme „Regal“ (je Zeitschrift eine lückenlose Reihe, neueste zuerst; mit Suche oder Klasse gleich die passenden Beiträge). Heftseite: `js/zeitschriften-heft.js`, `css/zeitschriften-heft.css`. Titelseiten in `bilder/zeitschriften/cover/`, Farben in `daten/cover.json`. **Nach neuen Heften** (PDF in `lernplattform-privat/dateien/grundschule/zeitschriften/pdf/`, Eintrag in `daten/zeitschriften.json`): `python3 tools/bauen.py --bilder`. Hefte ohne Titelseite in der PDF zeigen eine schlichte Ersatzseite; eigenes Bild: `python3 tools/bauen.py --bilder gm-73=titel.jpg`.
 
 ## Bewertungsbögen (Arbeitsblatt-Tool)
 

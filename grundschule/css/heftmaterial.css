@@ -1,5 +1,5 @@
 /* Begleitmaterial der Zeitschriften: Knopf im Heft und auf der Heftseite, Liste */
-.hm-knopf{display:inline-flex;align-items:center;gap:5px;height:26px;padding:0 11px 0 8px;border:0;border-radius:99px;background:var(--akzent);color:#fff;font:700 12.5px/1 inherit;font-family:inherit;white-space:nowrap;cursor:pointer;font-variant-numeric:tabular-nums}
+.hm-knopf{display:inline-flex;align-items:center;gap:5px;height:26px;padding:0 11px 0 8px;border:0;border-radius:99px;background:var(--akzent);color:#fff;font-size:13px;font-weight:800;line-height:1;white-space:nowrap;cursor:pointer;font-variant-numeric:tabular-nums}
 .hm-knopf svg,.hm-k svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;flex:none}
 .hm-knopf:hover,.hm-knopf.an{filter:brightness(.92)}
 .hm-knopf:focus-visible,.hm-k:focus-visible,.hm-z:focus-visible{outline:2px solid var(--akzent);outline-offset:2px}
@@ -31,7 +31,4 @@
 /* Heftseite: ruhig getönt statt voll */
 .hm-knopf:not(.imheft){background:color-mix(in srgb,var(--akzent) 11%,transparent);color:var(--akzent)}
 .hm-knopf:not(.imheft):is(:hover,.an){background:color-mix(in srgb,var(--akzent) 19%,transparent);filter:none}
-.zs-z-meta:has(.hm-knopf){display:flex;align-items:center;gap:12px}
-.zs-z-kopf:has(.hm-knopf){align-items:center}
-.zs-z-s{min-width:66px;text-align:right}
 @media print{.hm-knopf,.hm-liste{display:none}}

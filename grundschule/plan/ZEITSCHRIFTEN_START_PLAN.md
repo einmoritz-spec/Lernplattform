@@ -1,22 +1,25 @@
-# Zeitschriften: Startseite mit Titelseiten
+# Zeitschriften: Übersicht und Heftseite
 
-Stand 21. Dez. 2026, umgesetzt.
+Stand 23. Dez. 2026, umgesetzt. Ersetzt Zeitstrahl und Cover-Wand mit Aufklappen (21. Dez. 2026).
 
-## Entscheidung
-Aus drei Entwürfen gewählt:
-- **Handy und Tablet: Bühne** (B) – eine Titelseite groß, durchblättern, Seite in der Farbe des Hefts.
-- **Größere Bildschirme: Zeitstrahl für „Alle“** (C) und **Cover-Wand mit Aufklappen für einzelne Reihen** (A).
+## Warum neu
+Rückmeldung zum Zeitstrahl: zu viel Bewegung unter der Maus, große Lücken bei wenigen Heften, Material und Hefte getrennt, links mal Heftanzahl, mal Jahr; Heftseite mit Textliste links und Kapiteln rechts unaufgeräumt.
 
-Nur C hätte für eine einzelne Reihe viel leeren Platz gelassen, nur A für „Alle“ zu langes Scrollen, B zeigt am großen Bildschirm zu wenige Hefte gleichzeitig.
+## Regeln
+- **Beim Überfahren bewegt sich nichts**, nur die Schriftfarbe ändert sich.
+- **Keine Lücken:** Hefte stehen dicht nebeneinander, neueste zuerst, nie nach Datum verteilt. Zeitschriften mit weniger Heften, als in eine Reihe passen, teilen sich eine Zeile.
+- **Eine Reihe je Zeitschrift**, Hefte und reines Material zusammen. Nur Material: kleiner Pfeil unter dem Cover.
+- **Überall dieselben Angaben:** über der Reihe Name, Anzahl, Jahre; unter dem Cover Nummer, Jahr, Titel.
+- **Eine Ebene:** Klick auf ein Heft öffnet die Heftseite, kein Aufklappen dazwischen.
 
-## Verhalten
-- Welche Ansicht: Touchgeräte oder Fenster bis 1100 px → Bühne; mit „Desktop-Ansicht“ im Menü immer Zeitstrahl/Wand.
-- Suche über Titel, Untertitel, Hefttitel und Themen; erst wenn dort nichts passt, auch über Kurztexte. Dazu Klasse 1–4. Bleibt beim Wechsel der Reihe erhalten, ist nach dem Verlassen der Zeitschriften leer.
-- Beitrag → Heft im Leser auf der richtigen Seite, „Details“ → Heftseite mit Kurztexten, Material und Themen. Zurück führt dorthin, wo man war, das Heft ist wieder aufgeklappt.
-- ←/→ nächstes Heft, Esc/Zurück schließt erst das Aufgeklappte, dann die Suche.
-- Bühne: ab 9 Heften im Kreis, damit am neuesten Heft keine leere Hälfte entsteht. Titelseiten laden erst in der Nähe der Mitte; die Leiste nutzt ein gemeinsames Bild (`streifen.webp`).
-- Wischen auf der Bühne: einmal wischen = genau ein Heft, egal wie schnell; schnelles Blättern über die Leiste. Cover, Farbe, Leiste und Inhaltsverzeichnis hängen alle an einer Kommazahl (`pos`) und werden höchstens einmal je Bild gezeichnet; das Ausrollen übernimmt das Tempo des Fingers.
+## Ansichten
+- **Handy und Tablet, Fenster bis 1100 px: Bühne** (unverändert). Mit „Desktop-Ansicht“ immer Regal.
+- **Regal „Alle“:** je Zeitschrift eine Reihe, „Alle ansehen“ rechts. **Eine Zeitschrift:** alle Hefte. Nur ein Heft vorhanden: gleich die Heftseite.
+- **Suche oder Klasse:** statt der Cover die passenden Beiträge je Heft, mit Seite, Klasse, Material. Suche über Titel, Untertitel, Hefttitel, Themen; nur wenn dort nichts passt, auch über Kurztexte.
+- **Heftseite:** links Titelseite und „Heft öffnen“, rechts der Inhalt in 1–3 Spalten (Rubriken bleiben möglichst zusammen, sonst steht ihr Name noch einmal oben), darunter die Themen und die Nachbarhefte. Jede Zeile: Seite und Klasse, Titel und Kurztext, Material. Aus der Materialangabe steht nur da, was man außer den Dateien braucht.
+- Beitrag → Heft im Leser auf der richtigen Seite. ←/→ nächstes Heft. Zurück/Esc führt an dieselbe Stelle der Übersicht.
+
+## Bühne
+- Ab 9 Heften im Kreis. Titelseiten laden erst in der Nähe der Mitte; die Leiste nutzt ein gemeinsames Bild (`streifen.webp`).
+- Einmal wischen = genau ein Heft, egal wie schnell; schnelles Blättern über die Leiste. Alles hängt an einer Kommazahl (`pos`) und wird höchstens einmal je Bild gezeichnet; das Ausrollen übernimmt das Tempo des Fingers.
 - Dunkler Modus: dunkle Fassung der Coverfarbe.
-
-## Titelseiten
-Vollständig (111 von 111). Grundschule Mathematik 73 und Praxis Grundschule 4/25 stammen aus eigenen Bildern statt aus der PDF.

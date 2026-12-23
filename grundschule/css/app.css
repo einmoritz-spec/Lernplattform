@@ -591,23 +591,6 @@ a.zs-chip:hover{background:#e9e5dc}
 
 .bereich-titel .n{font-size:13px;color:var(--hell);font-weight:700}
 
-.zs-baum .eintrag{display:flex;flex-direction:column;line-height:1.25}
-.zs-baum .eintrag small{font-size:11.5px;color:var(--hell);font-weight:600}
-.zs-h-kopf{display:flex;align-items:center;gap:16px;margin-bottom:8px}
-.zs-h-kopf .nr{flex:none;width:52px;height:52px;border-radius:12px;background:var(--zs);color:#fff;font-weight:800;font-size:20px;display:grid;place-items:center}
-.zs-h-kopf h1{margin:0;font-size:26px;line-height:1.2}
-.zs-h-sub{font-size:13px;color:var(--grau);font-weight:700}
-.zs-h-kopf .rechts{margin-left:auto;display:flex;gap:8px;flex:none}
-.zs-gruppe h3{font-size:12px;font-weight:800;color:var(--hell);letter-spacing:.06em;text-transform:uppercase;margin:26px 0 6px}
-.zs-zeile{padding:12px 0;border-bottom:1px solid var(--linie);cursor:pointer}
-.zs-zeile:hover b{color:var(--akzent)}
-.zs-z-kopf{display:flex;align-items:baseline;gap:12px}
-.zs-z-kopf b{font-size:16px}
-.zs-z-meta{margin-left:auto;display:flex;gap:10px;font-size:12px;font-weight:700;color:var(--grau);flex:none}
-.zs-zeile p{margin:3px 0 6px;font-size:14.5px;color:var(--grau);line-height:1.5}
-.zs-zeile .zs-d-mat{margin:0 0 4px}
-@media (max-width:700px){.zs-h-kopf{flex-wrap:wrap}.zs-h-kopf .rechts{margin-left:0}}
-
 /* Unterricht gestalten */
 .gs-raster{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px;margin-bottom:24px}
 .gs-karte{display:flex;flex-direction:column;gap:6px;padding:18px 18px 16px;background:#fff;border-radius:12px;border-left:4px solid var(--zs-fm);box-shadow:0 1px 3px rgba(0,0,0,.08);color:inherit;text-decoration:none}

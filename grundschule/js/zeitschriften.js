@@ -1,7 +1,8 @@
-/* Startseite der Zeitschriften (Plan: plan/ZEITSCHRIFTEN_START_PLAN.md)
+/* Zeitschriften: Übersicht (Plan: plan/ZEITSCHRIFTEN_START_PLAN.md)
    - Handy und Tablet: Bühne – ein Cover groß in der Mitte, durchblättern mit dem Finger oder über die Leiste darunter
-   - größere Bildschirme: „Alle“ als Zeitstrahl (eine Zeile je Reihe, Cover fächern unter der Maus auf),
-     einzelne Reihen als Cover-Wand; ein Klick klappt das Inhaltsverzeichnis in der Coverfarbe auf
+   - größere Bildschirme: Regal – „Alle“ mit einer Reihe Hefte je Zeitschrift (neueste zuerst, lückenlos), eine Zeitschrift mit allen Heften;
+     mit Suche oder Klasse stattdessen gleich die passenden Beiträge. Nichts bewegt sich beim Überfahren.
+   Ein Klick auf ein Heft öffnet die Heftseite (js/zeitschriften-heft.js), die Kachel, Reihe und Zeile von hier nutzt.
    Titelseiten und Farben: tools/cover_erzeugen.py → bilder/zeitschriften/cover/, daten/cover.json.
    Beiträge öffnen über data-zs, Hefte über data-zsheft (beides app.js). */
 (() => {
@@ -51,11 +52,31 @@
   const hell = h => COVER[h.id]?.s ? "hell" : "";
   const ersatz = h => `<span class="zc-e"><small>${esc(h.reihenname)}</small><em>${esc(h.heftnr || h.nr)}</em><b lang="de">${esc(h.titel)}</b></span>`;
   const bild = (h, gross) => gross ? PFAD + h.id + ".webp" : window.kleinBild(PFAD + h.id + ".webp");
-  const cover = (h, { gross = false, spaeter = false } = {}) => `<span class="zc" style="--zs:var(--zs-${h.reihe})">${ersatz(h)}${COVER[h.id]?.b ? `<img ${spaeter ? "data-src" : "src"}="${bild(h, gross)}" alt="" draggable="false" decoding="async" onerror="this.remove()">` : ""}</span>`;
+  const cover = (h, { gross = false, spaeter = false } = {}) => `<span class="zc" style="--zs:var(--zs-${h.reihe})">${ersatz(h)}${COVER[h.id]?.b ? `<img ${spaeter ? "data-src" : "src"}="${bild(h, gross)}" alt="" draggable="false" decoding="async" ${gross || spaeter ? "" : 'loading="lazy"'} onerror="this.remove()">` : ""}</span>`;
   const verzeichnis = h => `<div class="zi-kopf"><div><h2>${esc(h.titel)}</h2><p>${esc(h.reihenname)} ${esc(nummer(h))}</p></div>
       <div class="zi-knoepfe"><a class="zi-knopf leise" href="#/zeitschriften/${h.id}">Details</a>${h.nur ? "" : `<button class="zi-knopf" data-zsheft="${h.id}|1">Heft öffnen</button>`}</div></div>
     <div class="zi-liste ${gefiltert() ? "sucht" : ""}">${ARTEN.map(([art, name]) => [name || art, h.artikel.filter(a => a.art === art)]).filter(g => g[1].length).map(([name, l]) => `<h3>${esc(name)}</h3>${l.map(a => `<button class="zi-a ${treffer.get(h)?.has(a) ? "tr" : ""}" data-zs="${h.id}|${a.seite}"><span lang="de">${esc(a.titel)}</span>${a.klassen ? `<small>Kl. ${esc(a.klassen.replace(/\s*[–-]\s*/, "–"))}</small>` : ""}${a.os ? "" : `<small>S. ${a.seite}</small>`}</button>`).join("")}`).join("")}</div>`;
-  const klappe = h => `<div class="zk zi ${hell(h)}" data-klappe="${h.id}" style="${farbe(h)}"><div>${verzeichnis(h)}</div>${cover(h, { gross: true })}</div>`;
+  /* Kennung überall gleich: Heftnummer, dann Jahr */
+  const nr = h => folge(h) || (/^\d+$/.test(h.nr) ? h.nr : "");
+  const lfd = h => +h.jahr * 1000 + (folge(h) || +String(h.nr).split("-").pop() || 0);
+  const neueste = (a, b) => lfd(b) - lfd(a);
+  const LADEN = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7.5 11l4.5 4.5 4.5-4.5M5 19.5h14"/></svg>';
+  const kachel = (h, akt) => `<a class="zh ${akt === h ? "akt" : ""}" href="#/zeitschriften/${h.id}" ${akt === h ? 'aria-current="page"' : ""}>${cover(h)}<small>${nr(h) ? `<i>${nr(h)}</i>` : ""}${esc(h.jahr)}${h.nur ? `<em role="img" aria-label="Nur Material" data-tip="Nur Material">${LADEN}</em>` : ""}</small><b lang="de">${esc(h.titel).replace(/ –/g, "\u00a0–")}</b></a>`;
+  const jahre = l => { const j = l.map(h => +h.jahr), a = Math.min(...j), b = Math.max(...j); return a === b ? a : `${a}–${b}`; };
+  const kopf = l => `<header class="zr-kopf"><h2><a href="#/zeitschriften/${l[0].reihe}">${esc(l[0].reihenname)}</a></h2><span>${l.length} ${l.length === 1 ? "Heft" : "Hefte"}, ${jahre(l)}</span></header>`;
+  /* wie viele Kacheln nebeneinander passen; die Breite kommt aus --kachel (css/zeitschriften.css) */
+  function spalten(el, art = "") {
+    const m = document.createElement("i"); m.className = "zr-mass " + art; el.append(m); const s = getComputedStyle(m), k = m.offsetWidth, g = parseFloat(s.marginRight); m.remove();
+    return Math.max(2, Math.floor((el.clientWidth + g) / (k + g)));
+  }
+  /* eine Zeile einer Zeitschrift; mit Heft in der Mitte (Heftseite) statt ab dem neuesten */
+  function reihe(l, n, mitte) {
+    const i = mitte ? Math.max(0, Math.min(l.length - n, l.indexOf(mitte) - Math.floor(n / 2))) : 0, b = Math.min(n, Math.max(2, l.length));
+    return `<section class="zr" style="--b:${b}">${kopf(l)}${l.length > n ? `<a class="zr-alle" href="#/zeitschriften/${l[0].reihe}" aria-label="Alle Hefte: ${esc(l[0].reihenname)}">Alle ansehen</a>` : ""}<div class="zr-h">${l.slice(i, i + n).map(h => kachel(h, mitte)).join("")}</div></section>`;
+  }
+  /* ein Beitrag: links Seite und Klasse, dann Titel, rechts das Material */
+  const seiten = a => a.os ? "" : `S. ${a.seite}${a.bis > a.seite ? "–" + a.bis : ""}`;
+  const beitrag = (h, a, mehr = "") => `<div class="zs-zeile" data-zs="${h.id}|${a.seite}"><span class="zb-o">${seiten(a)}${a.klassen ? `<small>Kl. ${esc(a.klassen.replace(/\s*[–-]\s*/, "–"))}</small>` : ""}</span><div><a href="#" data-zs="${h.id}|${a.seite}" lang="de">${esc(a.titel)}</a>${mehr}</div>${h.mat?.[a.seite] ? HeftMaterial.knopfHtml(h.id, a.seite, h.mat[a.seite]) : ""}</div>`;
   const leer = () => `<p class="zp-leer">Nichts gefunden</p>`;
 
   const werkzeug = () => `<div class="zp-werk"><label class="zp-such">${LUPE}<input type="text" enterkeyhint="search" autocomplete="off" spellcheck="false" aria-label="Thema oder Beitrag" value="${esc(S.q)}"><button class="zp-weg" aria-label="Suche leeren" ${S.q ? "" : "hidden"}>${KREUZ}</button></label>
@@ -73,125 +94,31 @@
     weg.onclick = e => { e.preventDefault(); i.value = S.q = ""; neu(); };
     $$("[data-zkl]", wurzel).forEach(b => b.onclick = () => { S.kl = S.kl === +b.dataset.zkl ? 0 : +b.dataset.zkl; $$("[data-zkl]", wurzel).forEach(x => { const an = +x.dataset.zkl === S.kl; x.classList.toggle("an", an); x.setAttribute("aria-pressed", an); }); neu(); });
   }
-  const aufklappen = el => { if (!ruhig.matches) el.animate([{ clipPath: "inset(-14px 0 100% 0 round 16px)" }, { clipPath: "inset(-14px 0 0 0 round 16px)" }], { duration: 280, easing: "cubic-bezier(.2,.8,.2,1)" }); };
-  const pfeil = (el, k) => { const r = k.getBoundingClientRect(), e = el.getBoundingClientRect(); el.style.setProperty("--px", Math.max(24, Math.min(e.width - 24, r.left + r.width / 2 - e.left)) + "px"); };
-  /* Klappe samt Cover darüber ins Bild holen, ohne unnötig zu springen */
-  function insBild(oben, unten) {
-    const kopf = ($("#kopf", document)?.getBoundingClientRect().bottom || 0) + 14, o = oben.getBoundingClientRect().top, u = unten.getBoundingClientRect().bottom;
-    if (u > innerHeight - 16 || o < kopf) scrollBy({ top: Math.min(u - innerHeight + 24, o - kopf) || 0, behavior: ruhig.matches ? "auto" : "smooth" });
-  }
 
-  /* ---------- Cover-Wand (eine Reihe) ---------- */
-  function wand() {
-    const feld = $(".zp-feld", wurzel); let liste = [];
-    const zuletzt = h => +h.jahr * 1000 + (folge(h) || +h.nr || 0);
-    function neu(animiert) {
-      liste = passend().sort((a, b) => anzahl(b) - anzahl(a) || zuletzt(b) - zuletzt(a));
-      if (liste.length === 1 && !S.offen) S.offen = liste[0].id;
-      feld.innerHTML = liste.length ? `<div class="zw">${liste.map(h => `<button class="zw-h ${S.offen === h.id ? "offen" : ""}" data-h="${h.id}" aria-expanded="${S.offen === h.id}" style="${farbe(h)}">${cover(h)}${gefiltert() ? `<i class="zw-n">${anzahl(h)}</i>` : ""}<b>${esc(h.titel)}</b><small>${esc(nummer(h))}</small></button>`).join("")}</div>` : leer();
-      klappen(animiert);
+  /* ---------- Regal ---------- */
+  function regal() {
+    const feld = $(".zp-feld", wurzel);
+    function alle() {
+      const n = spalten(feld), gruppen = Object.keys(KURZ).map(r => D.filter(h => h.reihe === r).sort(neueste)).filter(l => l.length);
+      /* volle Reihen zuerst, kleine Zeitschriften teilen sich danach eine Zeile */
+      const voll = gruppen.filter(l => l.length >= n), rest = gruppen.filter(l => l.length < n).sort((a, b) => b.length - a.length);
+      return `<div class="zr-alles" style="--n:${n}">${[...voll, ...rest].map(l => reihe(l, n)).join("")}</div>`;
     }
-    function klappen(animiert) {
-      const alt = $(".zk", feld), k = S.offen && $(`[data-h="${S.offen}"]`, feld); alt?.remove();
-      $$(".zw-h", feld).forEach(x => { x.classList.toggle("offen", x === k); x.setAttribute("aria-expanded", x === k); });
-      if (!k) return;
-      let z = k; while (z.nextElementSibling && z.nextElementSibling.offsetTop === k.offsetTop) z = z.nextElementSibling;
-      z.insertAdjacentHTML("afterend", klappe(D.find(h => h.id === S.offen)));
-      const el = $(".zk", feld); pfeil(el, k);
-      if (animiert) { aufklappen(el); insBild(k, el); }
+    const eine = () => `<div class="zr-wand" style="--n:${spalten(feld, "gross")}">${basis().sort(neueste).map(h => kachel(h)).join("")}</div>`;
+    /* Treffer: je Heft das Cover mit den passenden Beiträgen; jedes Heft kommt in die gerade kürzeste Spalte */
+    function ergebnisse() {
+      const l = passend().sort((a, b) => (S.q.trim() ? anzahl(b) - anzahl(a) : 0) || neueste(a, b)); if (!l.length) return leer();
+      const n = Math.max(1, Math.floor((feld.clientWidth + 48) / 508)), sp = Array.from({ length: n }, () => ({ hoch: 0, html: "" }));
+      l.forEach(h => {
+        const as = h.artikel.filter(a => treffer.get(h).has(a)), z = sp.reduce((m, x) => x.hoch < m.hoch ? x : m);
+        z.hoch += Math.max(150, 60 + as.length * 45) + 32;
+        z.html += `<article class="ze"><a class="ze-c" href="#/zeitschriften/${h.id}" tabindex="-1" aria-hidden="true">${cover(h)}</a><div><h2><a href="#/zeitschriften/${h.id}">${esc(h.titel)}</a></h2><p>${esc(h.reihenname)}${nr(h) ? " " + nr(h) : ""}, ${esc(h.jahr)}</p>${as.map(a => beitrag(h, a)).join("")}</div></article>`;
+      });
+      return `<div class="ze-sp">${sp.map(x => `<div>${x.html}</div>`).join("")}</div>`;
     }
-    feld.onclick = e => { const k = e.target.closest("[data-h]"); if (!k) return; S.offen = S.offen === k.dataset.h ? null : k.dataset.h; klappen(true); };
+    const neu = () => { feld.innerHTML = gefiltert() ? ergebnisse() : S.reihe ? eine() : alle(); };
     neu();
-    return { neu, zu: () => { const id = S.offen; S.offen = null; klappen(); $(`[data-h="${id}"]`, feld)?.focus({ preventScroll: true }); }, breite: () => klappen(),
-      blaettern: r => { const i = liste.findIndex(h => h.id === S.offen), n = liste[i + r]; if (i >= 0 && n) { S.offen = n.id; klappen(); const k = $(`[data-h="${n.id}"]`, feld); insBild(k, $(".zk", feld)); } return i >= 0; } };
-  }
-
-  /* ---------- Zeitstrahl (alle Reihen) ---------- */
-  function zeitstrahl() {
-    const feld = $(".zp-feld", wurzel), reihen = Object.keys(KURZ).filter(r => D.some(h => h.reihe === r));
-    /* Erscheinungszeit: Heftnummer im Jahr; bei fortlaufend nummerierten Heften nach der Reihenfolge (erstes Jahr endet mit dem letzten Heft) */
-    const zeit = new Map();
-    reihen.forEach(r => {
-      const voll = HEFTE_IM_JAHR[r] || 4, hs = D.filter(h => h.reihe === r), erstes = Math.min(...hs.map(h => +h.jahr));
-      hs.forEach(h => {
-        const g = hs.filter(x => x.jahr === h.jahr).sort((a, b) => +a.nr - +b.nr);
-        const n = platz(h) || g.indexOf(h) + 1 + (+h.jahr === erstes ? Math.max(0, voll - g.length) : 0);
-        zeit.set(h, +h.jahr + (n - .5) / Math.max(voll, g.length));
-      });
-    });
-    const ganze = D.filter(h => !h.nur).map(h => zeit.get(h)), T0 = Math.min(...ganze), T1 = Math.max(...ganze);
-    /* Hefte, von denen nur das Material da ist (älter als die Zeitachse): eigene Zeile unter ihrer Reihe, von links gleichmäßig */
-    const zeilenVon = reihen.flatMap(r => {
-      const nach = l => l.sort((a, b) => zeit.get(a) - zeit.get(b)), voll = nach(D.filter(h => h.reihe === r && !h.nur)), nur = nach(D.filter(h => h.reihe === r && h.nur));
-      nur.forEach((h, i) => zeit.set(h, T0 + i / Math.max(nur.length - 1, 11) * (T1 - T0)));   // wenige Hefte links zusammen statt weit auseinander
-      return [[r, voll, voll.length], [r, nur, `Material ${[...new Set([nur[0]?.jahr, nur.at(-1)?.jahr])].join("–")}`]].filter(z => z[1].length);
-    });
-    let zeilen = [], tip, strahl, cw = 0, hoch = 0, lauf = 0;
-    const GROSS = 2.15;
-    const breite = () => zeilen[0].el.clientWidth, bx = t => cw / 2 + (t - T0) / (T1 - T0) * (breite() - cw);
-
-    function bauen() {
-      hoch = Math.round(Math.max(98, Math.min(176, (innerHeight - 262) / zeilenVon.length))); cw = (hoch - 20) * .708;
-      feld.innerHTML = `<div class="zz" style="--zh:${hoch}px;--cw:${cw}px"><div class="zz-j"></div>${zeilenVon.map(([r, hs, klein]) => { return `<div class="zz-r" data-r="${r}" style="--zs:var(--zs-${r})"><a class="zz-name" href="#/zeitschriften/${r}">${esc(hs[0].reihenname)}<small>${klein}</small></a><div class="zz-z">${hs.map(h => `<button class="zz-h" data-h="${h.id}" aria-label="${esc(h.titel)}, ${esc(KURZ[r])} ${esc(nummer(h))}">${cover(h)}</button>`).join("")}</div></div>`; }).join("")}<div class="zz-t" hidden></div></div>`;
-      strahl = $(".zz", feld); tip = $(".zz-t", feld);
-      zeilen = $$(".zz-r", feld).map(r => { const el = $(".zz-z", r); return { r, el, k: $$(".zz-h", el).map(b => ({ b, h: D.find(h => h.id === b.dataset.h) })), kraft: 0, ziel: 0, f: 0, n: null }; });
-      const jahre = []; for (let j = Math.ceil(T0); j <= T1; j++) jahre.push(j);
-      $(".zz-j", feld).innerHTML = (bx(jahre[0]) > 60 ? `<span style="left:0">${jahre[0] - 1}</span>` : "") + jahre.map(j => `<span class="l" style="left:${bx(j)}px">${j}</span>`).join("");
-      zeilen.forEach(z => {
-        z.el.onpointermove = z.el.onpointerdown = e => fokus(z, e.clientX - z.el.getBoundingClientRect().left);
-        z.k.forEach(o => { o.b.onfocus = () => { if (o.b.matches(":focus-visible")) fokus(z, bx(zeit.get(o.h))); }; });
-        z.el.onclick = e => { const o = e.detail === 0 ? z.k.find(o => o.b === e.target.closest(".zz-h")) : z.n; if (!o) return; S.offen = S.offen === o.h.id ? null : o.h.id; klappen(true); };
-      });
-      strahl.onpointerleave = () => fokus(null);
-      neu(); klappen();
-    }
-    /* Fischauge: um den Mauszeiger rücken die Cover auseinander und werden größer, die Enden der Zeile bleiben stehen */
-    function legen(z) {
-      const w = breite();
-      z.k.forEach(o => {
-        const x = bx(zeit.get(o.h)); let nx = x, g = 1;
-        if (z.kraft > .001) {
-          const d = x - z.f, m = d < 0 ? z.f : w - z.f, t = Math.min(1, Math.abs(d) / Math.max(m, 1)), v = 1.9 * z.kraft * Math.min(1, m / (cw * 2.5));
-          nx = z.f + Math.sign(d) * m * ((v + 1) * t / (v * t + 1)); g = 1 + (GROSS - 1) * z.kraft * Math.exp(-((d / (cw * .8)) ** 2));
-        }
-        const halb = cw * g / 2; o.x = Math.max(halb, Math.min(w - halb, nx));
-        o.b.style.transform = `translateX(${(o.x - cw / 2).toFixed(1)}px) scale(${g.toFixed(3)})`;
-        o.b.style.zIndex = 10 + Math.round((g - 1) * 200) + (anzahl(o.h) ? 5 : 0) + (S.offen === o.h.id ? 3 : 0);
-      });
-      z.r.style.zIndex = z.kraft > .05 ? 50 : "";
-    }
-    function gang() {
-      let weiter = false;
-      zeilen.forEach(z => { if (z.kraft === z.ziel) return; z.kraft = Math.abs(z.ziel - z.kraft) < .004 || ruhig.matches ? z.ziel : z.kraft + (z.ziel - z.kraft) * .24; if (z.kraft !== z.ziel) weiter = true; legen(z); if (z.ziel) schild(z); });
-      lauf = weiter ? requestAnimationFrame(gang) : 0;
-    }
-    function schild(z) {
-      const h = z.n.h, n = anzahl(h);
-      tip.hidden = false; tip.innerHTML = `${esc(h.titel)}<small>${esc(KURZ[h.reihe])} ${esc(nummer(h))}${n ? ` · ${n} ${n === 1 ? "Beitrag" : "Beiträge"}` : ""}</small>`;
-      const tw = tip.offsetWidth / 2; tip.style.left = Math.max(tw, Math.min(strahl.clientWidth - tw, z.el.offsetLeft + z.n.x)) + "px"; tip.style.top = z.r.offsetTop + hoch - 5 + "px";
-    }
-    function fokus(z, x) {
-      zeilen.forEach(o => { o.ziel = o === z ? 1 : 0; });
-      if (z) {
-        z.f = Math.max(0, Math.min(breite(), x));
-        const nah = l => l.reduce((a, b) => !a || Math.abs(bx(zeit.get(b.h)) - z.f) < Math.abs(bx(zeit.get(a.h)) - z.f) ? b : a, null);
-        const tr = gefiltert() ? nah(z.k.filter(o => anzahl(o.h))) : null;   // beim Suchen rasten Treffer in der Nähe ein
-        z.n = tr && Math.abs(bx(zeit.get(tr.h)) - z.f) < cw * .8 ? tr : nah(z.k); if (z.n === tr && tr) z.f = bx(zeit.get(tr.h));
-        legen(z); schild(z);
-      } else tip.hidden = true;
-      if (!lauf) lauf = requestAnimationFrame(gang);
-    }
-    function klappen(animiert) {
-      $(".zk", feld)?.remove(); zeilen.forEach(z => z.k.forEach(o => { o.b.classList.toggle("offen", S.offen === o.h.id); o.b.setAttribute("aria-expanded", S.offen === o.h.id); }));
-      const z = S.offen && zeilen.find(z => z.k.some(o => o.h.id === S.offen)); if (!z) return;
-      z.r.insertAdjacentHTML("afterend", klappe(D.find(h => h.id === S.offen))); fokus(null);
-      const el = $(".zk", feld), x = bx(zeit.get(D.find(h => h.id === S.offen))) + z.el.offsetLeft; el.style.setProperty("--px", x + "px");
-      if (animiert) { aufklappen(el); insBild(z.r, el); }
-    }
-    function neu() { if (!S.offen) klappen(); zeilen.forEach(z => { z.r.classList.toggle("ohne", gefiltert() && !z.k.some(o => anzahl(o.h))); z.k.forEach(o => o.b.classList.toggle("weg", gefiltert() && !anzahl(o.h))); legen(z); }); }
-    bauen();
-    return { neu, zu: () => { S.offen = null; klappen(); }, breite: bauen,
-      blaettern: r => { const z = S.offen && zeilen.find(z => z.k.some(o => o.h.id === S.offen)); if (!z) return false; const l = z.k.filter(o => !gefiltert() || anzahl(o.h) || o.h.id === S.offen), n = l[l.findIndex(o => o.h.id === S.offen) + r]; if (n) { S.offen = n.h.id; klappen(); insBild(z.r, $(".zk", feld)); } return true; } };
+    return { neu, zu: null, breite: neu, blaettern: () => false };
   }
 
   /* ---------- Bühne (Handy, Tablet) ----------
@@ -320,11 +247,11 @@
 
   /* ---------- Seite ---------- */
   let modus = "";
-  const welcher = () => buehne() ? "buehne" : S.reihe ? "wand" : "strahl";
+  const welcher = () => buehne() ? "buehne" : "regal";
   function bauen() {
     modus = welcher();
     wurzel.innerHTML = `<div class="zp zp-${modus}">${werkzeug()}<div class="zp-feld"></div></div>`;
-    suchen(); ansicht = { buehne: buehneBauen, wand, strahl: zeitstrahl }[modus](); werkzeugBinden(); zaehlen();
+    suchen(); ansicht = { buehne: buehneBauen, regal }[modus](); werkzeugBinden(); zaehlen();
   }
   const da = () => wurzel && $(".zp", wurzel)?.isConnected;
   let bt = 0, letzteBreite = 0, letzteHoehe = 0;
@@ -338,24 +265,27 @@
     const halt = () => { e.preventDefault(); e.stopImmediatePropagation(); };
     if (e.key === "Escape") {
       if (e.target.matches?.(".zp-such input") && !window.GSP_ZURUECK?.aktiv) { halt(); e.target.blur(); return; }
-      if (ansicht.zu && S.offen && $(".zk", wurzel)) { halt(); ansicht.zu(); return; }
       if (S.q) { halt(); $(".zp-weg", wurzel).click(); return; }
     }
     if ((e.key === "ArrowLeft" || e.key === "ArrowRight") && !e.target.matches?.("input, textarea") && ansicht.blaettern(e.key === "ArrowRight" ? 1 : -1)) halt();
   }, true);
 
+  /* vor dem Öffnen eines Hefts die Stelle merken: Zurück landet genau dort */
+  document.addEventListener("click", e => { if (da() && e.target.closest?.('a[href^="#/zeitschriften/"]')) S.y = scrollY; }, true);
+
+  const ladeCover = async () => { COVER ||= await fetch("daten/cover.json").then(r => r.json()).catch(() => ({})); };
   window.ZSStart = {
+    buehne, ladeCover, cover, farbe, hell, nr, neueste, spalten, reihe, beitrag, ARTEN,
     /* Seite, von der aus „Details“ geöffnet wurde (für Zurück) */
     get adresse() { return S ? "#/zeitschriften" + (S.reihe ? "/" + S.reihe : "") : null; },
     async zeige(el, { hefte, reihe, themen }) {
-      COVER ||= await fetch("daten/cover.json").then(r => r.json()).catch(() => ({}));
+      await ladeCover();
       if (!/^#\/zeitschriften/.test(location.hash)) return;
       D = hefte; themaName = themen; wurzel = el; S ||= neuerStand();
       S.reihe = reihe; letzteBreite = innerWidth; letzteHoehe = innerHeight;
-      if (S.offen && !buehne() && !S.vonDetails) S.offen = null;   // nach „Details“ ist das Heft wieder aufgeklappt
-      S.vonDetails = false;
+      const y = S.vonDetails ? S.y : 0; S.vonDetails = false; if (!buehne()) S.offen = null;
       if (S.offen && !basis().some(h => h.id === S.offen)) S.offen = null;
-      bauen();
+      bauen(); if (y && !buehne()) scrollTo(0, y);
     }
   };
 })();

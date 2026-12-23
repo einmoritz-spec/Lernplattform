@@ -1726,44 +1726,29 @@ async function zeigeZeitschriften(heftId) {
   kopf(""); 
   if (!Z.hefte.length) { hefteSchloss(); return; }
   const reihen = Object.keys(ZS_KURZ).filter(r => Z.hefte.some(h => h.reihe === r));
-  const h = Z.hefte.find(x => x.id === heftId);
+  try { await Promise.all([cssLaden("css/zeitschriften.css"), cssLaden("css/zeitschriften-heft.css"), ladeSkript("js/zeitschriften.js"), ladeSkript("js/zeitschriften-heft.js")]); }
+  catch { haupt().innerHTML = `<div class="seite leer">Die Zeitschriften konnten nicht geladen werden.</div>`; return; }
+  /* Zeitschriften mit nur einem Heft zeigen es gleich */
+  const einzige = Z.hefte.filter(x => x.reihe === heftId), h = Z.hefte.find(x => x.id === heftId) || (einzige.length === 1 && !ZSStart.buehne() ? einzige[0] : null);
   const aktReihe = h ? h.reihe : (reihen.includes(heftId) ? heftId : "");
   unterleiste(`<a href="#/zeitschriften" class="ul-l ${!aktReihe ? "aktiv" : ""}">Alle</a>` + reihen.map(r => {
     const n = Z.hefte.find(x => x.reihe === r).reihenname;
     return `<a href="#/zeitschriften/${r}" class="ul-l ${r === aktReihe ? "aktiv" : ""}">${esc(n)}</a>`;
   }).join(""));
   if (!h) {
-    /* Startseite mit den Titelseiten: Bühne (Handy, Tablet), Zeitstrahl und Cover-Wand (größere Bildschirme) */
-    try { await Promise.all([cssLaden("css/zeitschriften.css"), ladeSkript("js/zeitschriften.js")]); }
-    catch { haupt().innerHTML = `<div class="seite leer">Die Zeitschriften konnten nicht geladen werden.</div>`; return; }
     const themen = new Map(Z.index.map(t => [t.id, t.titel]));
     await ZSStart.zeige(haupt(), { hefte: Z.hefte, reihe: aktReihe, themen: t => t.startsWith("didaktik:") ? ZS_DIDAKTIK[t.slice(9)] || "" : themen.get(t) || "" });
     return;
   }
-  const hs = Z.hefte.filter(x => x.reihe === h.reihe).slice().reverse();
-  const hatPdf = await pdfHat("heft", h.id);
-  const gruppen = ZS_ART_REIHE.map(art => [art, h.artikel.filter(a => a.art === art)]).filter(g => g[1].length);
-  haupt().innerHTML = `
-    <div class="mit-leiste ${Z.leisteZu ? "zu" : ""}" id="mitLeiste" style="padding-top:28px">
-      <nav class="seitenleiste baum zs-baum" id="leiste" style="--lt:28px"></nav>
-      <div class="inhalt">
-        <div class="zs-h-kopf" style="--zs:var(--zs-${h.reihe})"><span class="nr">${esc(h.heftnr || h.nr)}</span>
-          <div><h1>${esc(h.titel)}</h1><div class="zs-h-sub">${esc(h.reihenname)} · ${esc(h.jahr)}${h.nur ? " · nur Material" : ""}</div></div>
-          ${h.nur ? "" : `<div class="rechts">${h.pdf ? "" : `<button class="knopf" id="heftPdf" data-tip="${hatPdf ? "Eigenes PDF ersetzen" : "Heft-PDF lokal hinterlegen"}">${hatPdf ? ICON.haken + "PDF hinterlegt" : ICON.hoch + "PDF hinterlegen"}</button>`}
-          <button class="knopf" data-zsheft="${h.id}|1">Heft öffnen</button></div>`}</div>
-        ${gruppen.map(([art, as]) => `<section class="zs-gruppe" id="g-${art.replace(/\W/g, "")}">${h.nur ? "" : `<h3>${esc(art === "Unterrichtsidee" ? "Unterrichtsideen" : art === "Grundlagen" ? "Zur Sache" : art)}</h3>`}
-          ${as.map(a => `<div class="zs-zeile" data-zs="${h.id}|${a.seite}"><div class="zs-z-kopf"><b>${esc(a.titel)}</b>
-            <span class="zs-z-meta">${h.mat?.[a.seite] ? HeftMaterial.knopfHtml(h.id, a.seite, h.mat[a.seite], true) : ""}${zsKlasse(a) ? `<span>${zsKlasse(a)}</span>` : ""}${h.nur ? `<span class="zs-z-s">${zsSeiten(a)}</span>` : `<a href="#" class="seite-link" data-zsheft="${h.id}|${a.seite}">${zsSeiten(a)}</a>`}</span></div>
-            <p>${a.text}</p>${a.material ? `<div class="zs-d-mat">${ICON.blatt}<span>${esc(a.material)}</span></div>` : ""}<div class="zs-d-themen">${zsThemenChips(a)}</div></div>`).join("")}</section>`).join("")}
-      </div></div>`;
-  const leiste = $("#leiste");
-  leiste.innerHTML = `<button class="einklapp aufklapp" data-tip="Seitenleiste">${ICON.rechts}</button>` + hs.map((x, i) => {
-    const a = `<a href="#/zeitschriften/${x.id}" class="eintrag ${x === h ? "aktiv" : ""}">${esc(x.titel.split(" – ")[0])}<small>${esc(x.heftnr || x.nr)} · ${esc(x.jahr)}</small></a>`;
-    return i === 0 ? `<div class="erste">${a}<button class="einklapp zuklapp" data-tip="Einklappen">${ICON.links}</button></div>` : a;
-  }).join("");
-  leiste.onclick = ev => { if (ev.target.closest(".zuklapp, .aufklapp")) { const w = $("#mitLeiste"); Z.leisteZu = !w.classList.contains("zu"); w.classList.toggle("zu", Z.leisteZu); ls.set("leisteZu", Z.leisteZu); } };
-  $(".eintrag.aktiv", leiste)?.scrollIntoView({ block: "nearest" });
-  if ($("#heftPdf")) $("#heftPdf").onclick = () => { const f = $("#pdfDatei"); f.onchange = async () => { if (f.files[0]) { await pdfSpeichern("heft", h.id, f.files[0]); zeigeZeitschriften(h.id); } f.value = ""; }; f.click(); };
+  const hatPdf = !h.pdf && !h.nur && await pdfHat("heft", h.id);
+  await ZSHeft.zeige(haupt(), {
+    heft: h, hefte: Z.hefte,
+    thema: t => {
+      if (t.startsWith("didaktik:")) return ZS_DIDAKTIK[t.slice(9)] && { titel: ZS_DIDAKTIK[t.slice(9)], href: "#/gestalten/didaktik/" + t.slice(9) };
+      const th = Z.index.find(x => x.id === t); return th && { titel: th.titel, href: `#/thema/${th.fach}/${th.id}` };
+    },
+    pdf: { da: hatPdf, waehlen: () => { const f = $("#pdfDatei"); f.onchange = async () => { if (f.files[0]) { await pdfSpeichern("heft", h.id, f.files[0]); zeigeZeitschriften(h.id); } f.value = ""; }; f.click(); } }
+  });
   if (Z.matAuf) zsMatAuf();
 }
 
