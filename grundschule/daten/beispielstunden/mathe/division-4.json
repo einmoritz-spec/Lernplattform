@@ -1,0 +1,499 @@
+{
+ "thema": "mathe/division",
+ "titel": "30 : 4 und vier verschiedene Antworten, alle richtig",
+ "kurz": "Dieselbe Rechnung, vier Sachfragen: Die Kinder entscheiden in der Mathekonferenz, was mit dem Rest geschieht, und erfinden eigene Geschichten.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "quellenThemen": [
+  "mathe/geld"
+ ],
+ "plan": {
+  "grobziel": "die Bedeutung des Rests aus der Sachsituation erschließen, begründen und in eigenen Rechengeschichten darstellen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Zahl und Operation",
+   "quelle": {
+    "id": "th26-m-3",
+    "t": "Darstellungswechsel vornehmen (z. B. von einer Handlungssituation in eine bildhafte Darstellung oder symbolische Notation und umgekehrt)"
+   }
+  },
+  "amk": [
+   "Mathematisch modellieren",
+   "Mathematisch argumentieren"
+  ],
+  "kinderziel": "Heute entscheiden wir, was beim Teilen mit dem Rest passiert.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "zu vier Sachfragen mit der Rechnung 30 : 4",
+     "mass": "richtig",
+     "inhalt": "die passende Antwort",
+     "op": "bestimmen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch modellieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit 30 Plättchen und Antwortkarten",
+     "erw": "mit allen vier Antworten ohne Material und der Sternaufgabe"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in der Mathekonferenz an den vier Fragen",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum dieselbe Rechnung zu verschiedenen Antworten führt"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satz „Ich runde auf, weil …“ am Plättchenbild",
+     "erw": "mit dem Vergleich zweier Fragen, die verschieden mit dem Rest umgehen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in der Vierergruppe zur Aufgabe 45 : 6",
+     "mass": "sachlich passend",
+     "inhalt": "vier Rechengeschichten mit verschiedenen Antworten",
+     "op": "formulieren"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch modellieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit einer Satzhilfe zur Art „Weglassen“ oder „Rest“",
+     "erw": "mit einer Geschichte zum Aufrunden oder Weiterteilen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "nach vier Merkmalen",
+     "mass": "begründet",
+     "inhalt": "die Geschichten der Nachbargruppe",
+     "op": "ordnen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit den vier Merkkarten als Sortierfeld",
+     "erw": "mit einer Rückmeldung zu einer Geschichte, die nicht genau passt"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [],
+    "lehrer": "Schreibt 30 : 4 an die Tafel und hängt stumm vier Karten dazu: 8, 7, 2 und 7,50 €.\nWartet. Sagt dann: „Vier Kinder haben gerechnet. Jedes hat eine andere Antwort, und alle haben recht.“\nFragt: „Wie kann das sein?“ Sammelt Vermutungen und lässt sie stehen.\nNennt das Ziel: „Wir finden heraus, was mit dem passiert, was beim Teilen übrig bleibt.“",
+    "kinder": "Rechnen leise und stutzen.\nWidersprechen etwa: „30 : 4 ist 7 Rest 2, mehr nicht!“\nVermuten: „Vielleicht sind es verschiedene Aufgaben.“ „7,50 ist Geld.“\nWiederholen die Forscherfrage: Was passiert mit dem Rest?",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel, vier große Antwortkarten"
+     }
+    ],
+    "kommentar": "Der Widerspruch, dass vier Ergebnisse gleichzeitig stimmen sollen, lässt sich nicht durch Rechnen lösen. Er lenkt den Blick auf die Sache hinter der Aufgabe."
+   },
+   {
+    "phase": "Allein an vier Fragen",
+    "min": 15,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Teilt das Blatt aus und liest die vier Fragen einmal vor.\nSagt: „Rechne, schreibe die Antwort und was du mit dem Rest machst. Stell dir jede Sache genau vor.“\nFragt am Platz: „Wo sind die zwei übrigen Kinder?“ „Was ist eine volle Packung?“\nWeist auf die Sternaufgabe hin, wenn die Tabelle steht.",
+    "kinder": "Lesen leise mit.\nRechnen 30 : 4 = 7 R 2 und entscheiden bei jeder Frage neu.\nErklären etwa: „Die zwei brauchen auch ein Bett, also 8 Zimmer.“ Basiskinder legen 30 Plättchen in Vierergruppen und wählen die Antwortkarte.\nPrüfen mit 7 · 4 + 2 = 30. Schnelle lösen die Sternaufgabe.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "für Basiskinder 30 Plättchen und Antwortkarten"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Jedes Kind legt sich zuerst allein fest und hat in der Konferenz etwas zu vertreten. Die Spalte zum Rest zwingt dazu, die Entscheidung in Worte zu fassen.",
+    "auftrag": [
+     "15 Minuten",
+     "Beantworte die vier Fragen und prüfe mit Mal und Plus.",
+     "Allein",
+     "Plättchen und Antwortkarten, erste Zeile gemeinsam",
+     "Fertig, wenn die Tabelle gefüllt ist.",
+     "Prüfe: 7 · 4 + 2 = 30. Passt deine Antwort zur Frage?",
+     "Blatt „30 : 4, vier Fragen“"
+    ]
+   },
+   {
+    "phase": "Mathekonferenz",
+    "min": 18,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Mathekonferenz"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Gibt jeder Gruppe die Konferenzkarte und vier leere Streifen.\nLässt reihum je ein Kind eine Frage erklären. Die anderen haken nach: „Warum nicht 7?“\nStellt nach 8 Minuten die Frage: „Warum steht nirgends einfach 7 Rest 2 als Antwort?“\nGibt den Auftrag: „Findet für jede Frage einen kurzen Namen für das, was mit dem Rest passiert.“ Gibt keine Wörter vor.",
+    "kinder": "Verteilen die Fragen A bis D.\nErklären und widersprechen: „Bei den Eiern wird die halb volle Packung nicht gezählt.“\nAntworten etwa: „Weil die Frage nach Zimmern oder Karten fragt, nicht nach der Rechnung.“\nSchreiben Namen auf die Streifen, etwa „eins mehr“, „nur volle“, „was übrig ist“, „auch den Rest teilen“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe Konferenzkarte, 4 Papierstreifen, dicker Stift"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Im Streit um die richtige Antwort müssen die Kinder von der Rechnung zur Sache zurück. Eigene Namen zeigen, ob die vier Fälle wirklich unterschieden werden.",
+    "auftrag": [
+     "18 Minuten",
+     "Erklärt eure Antworten und gebt jeder Art mit dem Rest einen Namen.",
+     "Vierergruppe, jedes Kind erklärt eine Frage",
+     "Konferenzkarte",
+     "Fertig, wenn vier Streifen beschriftet sind und alle sie erklären können.",
+     "Ein Kind erklärt einen fremden Streifen an einem Beispiel.",
+     "Mathekonferenz zum Rest"
+    ]
+   },
+   {
+    "phase": "Vier Arten sichern",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Tafelbild entwickeln",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Hängt die Streifen der Gruppen zu den vier Fragen.\nFragt: „Welche Namen meinen dasselbe?“ Einigt sich mit der Klasse auf vier Merkwörter: aufrunden, weglassen, Rest gefragt, weiterteilen.\nSchreibt je ein Beispiel dazu und die Probe 7 · 4 + 2 = 30.\nFragt: „Bei welcher Sache darf man nicht weiterteilen?“",
+    "kinder": "Ordnen ihren Streifen zu.\nVergleichen und einigen sich.\nSchreiben das Tafelbild mit.\nAntworten: „Kinder und Eier kann man nicht teilen, Euro in Cent schon.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel, Streifen der Gruppen, vier Merkkarten"
+     }
+    ],
+    "kommentar": "Die gemeinsamen Wörter geben der nächsten Phase ein Werkzeug. Die Frage nach dem Weiterteilen klärt, dass die Sache bestimmt, ob eine Zahl zerlegbar ist."
+   },
+   {
+    "phase": "Bewegungspause",
+    "min": 4,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [],
+    "lehrer": "Ruft Sachen: „Boote für Kinder“, „volle Schachteln“, „Geld teilen“. Die Kinder zeigen: hoch recken für aufrunden, ducken für weglassen, Arme breit für weiterteilen.",
+    "kinder": "Bewegen sich und erklären bei Zweifeln kurz.",
+    "medien": [],
+    "kommentar": "Kurze Bewegung, die die drei häufigsten Entscheidungen noch einmal abruft."
+   },
+   {
+    "phase": "Geschichten zu 45 : 6",
+    "min": 20,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Schreiben"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Gibt jeder Gruppe vier Zettel mit den Nummern 1 bis 4 und eine Geheimliste.\nSagt: „Erfindet zu 45 : 6 für jede Art eine Geschichte mit Frage. Schreibt die Antwort nicht auf den Zettel, nur auf die Geheimliste.“\nLässt jedes Kind eine Art ziehen.\nFragt beim Lesen: „Geht es wirklich um 45 durch 6? Was passiert mit den 3?“",
+    "kinder": "Ziehen eine Art.\nJedes Kind schreibt eine Geschichte, zum Beispiel: „45 Kinder fahren Boot, 6 passen in ein Boot. Wie viele Boote braucht man?“\nLesen sich die Geschichten vor und verbessern sie.\nTragen Nummer, Art und Antwort auf der Geheimliste ein.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe 4 Zettel A6, 1 Geheimliste, 4 Ziehkärtchen mit den Arten"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Erfinden ist schwerer als Lösen: Die Kinder müssen die Sache so bauen, dass nur eine Antwort passt. Die gezogene Art sichert, dass alle vier Fälle vorkommen.",
+    "auftrag": [
+     "20 Minuten",
+     "Erfinde eine Geschichte zu 45 : 6 für deine Art.",
+     "Vierergruppe, jedes Kind eine Art",
+     "Merkwörter an der Tafel, Satzhilfe",
+     "Fertig, wenn vier Geschichten und die Geheimliste da sind.",
+     "Lest euch vor: Passt nur eine Antwort?",
+     "Vier Geschichten zu 45 : 6"
+    ]
+   },
+   {
+    "phase": "Nachbargruppe sortiert",
+    "min": 8,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Partnerkontrolle",
+     "Präsentation"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Lässt die vier Zettel zur Nachbargruppe wandern und gibt ein A3-Blatt mit vier Feldern.\nSagt: „Legt jede Geschichte in ein Feld. Rechnet die Antwort.“\nLässt die Gruppen mit der Geheimliste vergleichen. Fragt bei Streit: „Welcher Satz in der Geschichte entscheidet?“",
+    "kinder": "Lesen die fremden Geschichten.\nSortieren in die Felder und notieren die Antwort.\nVergleichen, begründen und kleben die Zettel auf.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe ein A3-Blatt mit den vier Merkwörtern, Klebestift"
+     }
+    ],
+    "kommentar": "Ob eine Geschichte eindeutig ist, zeigt sich erst an fremden Lesern. Aus den sortierten Zetteln entsteht nebenbei das Plakat „Eine Rechnung, vier Geschichten“.",
+    "auftrag": [
+     "8 Minuten",
+     "Sortiert die vier Geschichten und rechnet die Antworten.",
+     "Vierergruppe",
+     "Merkwörter in den Feldern",
+     "Fertig, wenn alle vier Zettel kleben.",
+     "Vergleicht mit der Geheimliste der anderen Gruppe.",
+     "Plakat mit vier Feldern"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "ea",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Exit-Ticket",
+     "Blitzlicht"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Verteilt kleine Zettel: „Erfinde zu 26 : 3 eine Frage, bei der die Antwort 9 ist.“\nLiest zwei Zettel ohne Namen vor und fragt: „Stimmt die 9? Warum?“\nFragt: „Worauf achtest du ab jetzt, wenn beim Teilen etwas übrig bleibt?“",
+    "kinder": "Schreiben, zum Beispiel: „26 Kinder, 3 in jedem Zelt. Wie viele Zelte?“\nPrüfen: „8 Zelte reichen nicht, 2 Kinder hätten keins.“\nSagen reihum einen Satz oder geben weiter.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Kind ein kleiner Zettel"
+     }
+    ],
+    "kommentar": "Rückwärts von der Antwort zur Frage zeigt sofort, ob ein Kind das Aufrunden als Entscheidung aus der Sache verstanden hat."
+   }
+  ],
+  "material": "Tafel, 4 große Antwortkarten: „8“, „7“, „2“, „7,50 €“; 4 Merkkarten: „aufrunden“, „weglassen“, „Rest gefragt“, „weiterteilen“\n24 mal Blatt „30 : 4, vier Fragen“\nBasis: je Kind 30 Plättchen und 6 Antwortkarten: „8 Zimmer“, „7 Zimmer“, „7 Packungen“, „2 Karten“, „7,50 €“, „7 Rest 2“\nJe Gruppe (6): Konferenzkarte, 4 Papierstreifen, 1 dicker Stift, 4 Zettel A6 (nummeriert), 1 Geheimliste mit den Spalten Nummer, Art, Antwort, 4 Ziehkärtchen mit den Arten, 1 A3-Blatt mit vier Feldern, Klebestift\nKonferenzkarte: „1. Jedes Kind erklärt eine Frage (A bis D). 2. Die anderen fragen nach: Warum nicht 7? 3. Warum steht nirgends einfach 7 Rest 2? 4. Gebt jeder Art mit dem Rest einen Namen.“\nSatzhilfe (Basis): „45 … kommen in … zu je 6. Wie viele … werden voll?“ oder „6 Kinder teilen 45 … Wie viele bleiben übrig?“\nJe Kind 1 kleiner Zettel, Timer",
+  "notizen": "Didaktischer Schwerpunkt\n– Die Rechnung ist leicht. Gelernt wird, die Antwort aus der Sache zu entscheiden.\n– „7 Rest 2“ ist als Rechenergebnis richtig, als Antwort auf eine Sachfrage fast nie vollständig.\nLösungen\n– A: 8 Zimmer (7 volle und 1 Zimmer mit 2 Kindern). B: 7 Packungen. C: 2 Karten (jedes Kind hat 7). D: 7,50 €, denn 4 · 7,50 € = 30 €.\n– Sternaufgabe: jede Zahl der Viererreihe, etwa 28 oder 32. Nur ohne Rest stimmen Aufrunden und Weglassen überein.\n– 45 : 6 = 7 R 3, Probe 7 · 6 + 3 = 45. Aufrunden 8, weglassen 7, Rest 3, weiterteilen 7,50 (zum Beispiel 45 € für 6 Personen).\n– Exit-Ticket: 26 : 3 = 8 R 2, die Antwort 9 braucht das Aufrunden.\nTafelbild\n– 30 : 4 = 7 R 2 in der Mitte, rundherum die vier Merkwörter mit Beispiel und Antwort, darunter die Probe.\nDifferenzierung\n– Basis: spielt jede Frage mit 30 Plättchen nach und wählt aus den Antwortkarten. Beim Erfinden: Art „weglassen“ oder „Rest gefragt“ mit Satzhilfe.\n– Erweitert: Sternaufgabe, beim Erfinden „aufrunden“ oder „weiterteilen“.\nWenn die Zeit knapp wird\n– Die Bewegungspause auf eine Runde kürzen.\n– Beim Sortieren nur ordnen und vergleichen, das Kleben später.",
+  "sachanalyse": "Was beim Teilen übrig bleibt\n– Bleibt beim Teilen etwas übrig, schreibt man in der Mathesprache ein R mit der übrigen Menge, etwa R 2 [[pkemhdvw]]\n– Auch beim halbschriftlichen Dividieren wird der Rest so angegeben, etwa 123 : 4 = 30 R 3 [[pkemhdvw]]\n– Geld lässt sich nicht beliebig teilen, 1 Cent ist die kleinste Einheit; beim Aufteilen eines Betrags kann ein Rest bleiben oder gerundet werden [[pkemige1]]\n– Die Division mit Rest bahnt an, später Brüche und Dezimalzahlen zu verstehen [[pkemhdvw]]\nSache und Rechnung\n– Beim Aufteilen ist die Gruppengröße bekannt wie beim Zimmer, beim Verteilen die Zahl der Gruppen wie bei den Personen, die zahlen [[pkarsv 24]]\n– Kinder erfinden manchmal Geschichten, die zu einer anderen Rechenart passen oder eine der Zahlen nicht nennen [[pkemhdvw]]\n– Ein tragfähiges Verständnis der Division zeigt sich im flexiblen Wechsel zwischen Sache, Material und Aufgabe [[pka1d1 1]]\n– Situationen zum Teilen werden gespielt, gezeichnet und als Rechnung notiert; dabei werden Vorgehensweisen besprochen [[pkarsv 45]]\nPrüfen\n– Die Multiplikation kehrt die Division um und hilft beim Lösen und Prüfen von Geteiltaufgaben [[pkarsv 28]]",
+  "lernvoraussetzungen": "Die Kinder rechnen die Grundaufgaben der Division sicher, schreiben die Division mit Rest und haben in Vierergruppen über Rechenwege gesprochen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Grundaufgaben der Division lösen",
+     "kb": "sach",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "die Schreibweise mit R kennen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "in der Gruppe nacheinander erklären und nachfragen",
+     "kb": "selbst",
+     "tz": [
+      2,
+      4
+     ]
+    },
+    {
+     "t": "eine kurze Rechengeschichte aufschreiben",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Manche Kinder antworten immer mit „7 Rest 2“, egal wonach gefragt ist."
+    },
+    {
+     "t": "Manche Kinder runden nach der Größe des Rests statt nach der Sache."
+    },
+    {
+     "t": "Manche Kinder erfinden Geschichten, die zu Minus oder Mal passen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Plättchen und Antwortkarten",
+     "art": "diff"
+    },
+    {
+     "t": "Sternaufgabe und schwerere Arten beim Erfinden",
+     "art": "diff"
+    },
+    {
+     "t": "Merkwörter und Satzhilfe sichtbar",
+     "art": "sprache"
+    },
+    {
+     "t": "Zettel, Geheimliste und A3-Blätter vorher je Gruppe stapeln",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann zu vier Sachfragen mit der Rechnung 30 : 4 richtig die passende Antwort bestimmen.",
+   "Der Schüler kann in der Mathekonferenz an den vier Fragen mit eigenen Worten begründen, warum dieselbe Rechnung zu verschiedenen Antworten führt.",
+   "Der Schüler kann in der Vierergruppe zur Aufgabe 45 : 6 sachlich passend vier Rechengeschichten mit verschiedenen Antworten formulieren.",
+   "Der Schüler kann nach vier Merkmalen begründet die Geschichten der Nachbargruppe ordnen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "30 : 4, vier Fragen",
+   "s": {
+    "titel": "30 : 4, vier Fragen",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "typ": "text",
+     "text": "Rechne immer **30 : 4**. Antworte so, wie es zur Sache passt."
+    },
+    {
+     "typ": "tabelle",
+     "sp": 3,
+     "zl": 5,
+     "kopf": true,
+     "kopfSp": false,
+     "breiten": "inhalt",
+     "zh": 24,
+     "zellen": [
+      [
+       "Frage",
+       "Antwortsatz",
+       "Das mache ich mit dem Rest"
+      ],
+      [
+       "**A** 30 Kinder schlafen in Viererzimmern. Wie viele Zimmer braucht die Klasse?",
+       "[Sie braucht 8 Zimmer.]",
+       "[ein Zimmer mehr]"
+      ],
+      [
+       "**B** 30 Eier kommen in Viererpackungen. Wie viele Packungen werden voll?",
+       "[7 Packungen werden voll.]",
+       "[weglassen]"
+      ],
+      [
+       "**C** 4 Kinder teilen 30 Karten gerecht. Wie viele Karten bleiben übrig?",
+       "[2 Karten bleiben.]",
+       "[der Rest ist gefragt]"
+      ],
+      [
+       "**D** 4 Personen zahlen zusammen 30 €. Alle zahlen gleich viel. Wie viel zahlt jede?",
+       "[Jede zahlt 7,50 €.]",
+       "[auch den Rest teilen]"
+      ]
+     ]
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Prüfe die Rechnung mit Mal und Plus.",
+     "loesung": "7 · 4 + 2 = 30",
+     "z": 2
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Finde statt 30 eine Zahl, bei der A und B dieselbe Antwort haben. Erkläre.",
+     "loesung": "Zum Beispiel 32: 32 : 4 = 8. Es bleibt kein Rest, also 8 Zimmer und 8 volle Packungen.",
+     "niveau": 3,
+     "z": 4
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,311 @@
+{
+ "thema": "schulgarten/aussaat-keimung",
+ "titel": "Loch, Samen, Decke, Schluck: Unsere Erbsen gehen ins Bett",
+ "kurz": "Mit einem Säreim lernen die Kinder die Schritte des Säens, säen zu zweit drei Erbsen in den eigenen Topf und prüfen mit Bildkarten.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "große Samen in den Schritten Loch, Samen, Erde, Wasser und Schild in einen Topf säen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-sg-4",
+    "t": "Beete nach Plan bestellen (säen und bepflanzen)"
+   }
+  },
+  "kinderziel": "Heute säen wir Erbsen so, dass sie gut aufwachen können.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Säreim mit passenden Bewegungen",
+     "mass": "in der richtigen Reihenfolge",
+     "inhalt": "die Schritte des Säens",
+     "op": "zeigen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit den Bewegungen im Chor und den vier Bildzeichen an der Tafel",
+     "erw": "allein als Vorsprecherin oder Vorsprecher für das Partnerkind"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Topf, Erde und Sprühflasche",
+     "mass": "sorgfältig",
+     "inhalt": "drei Erbsen",
+     "op": "säen"
+    },
+    "th": [
+     "methode",
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Lochholz, dessen roter Strich die Tiefe zeigt",
+     "erw": "mit dem Finger bis zum ersten Knick und danach zusätzlich Basilikum ohne Erddecke"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit drei Bildkarten",
+     "mass": "Karte für Karte",
+     "inhalt": "den gesäten Topf des Partnerkindes",
+     "op": "prüfen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit Zeigen auf die Karte und auf den Topf",
+     "erw": "mit einem gesprochenen Satz zu jeder Karte"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Beispiel der obenauf liegenden Erbse",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum der Samen eine Decke aus Erde braucht"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Die Erbse braucht eine Decke, weil …“",
+     "erw": "mit dem Vergleich zum Basilikum, das ohne Decke bleibt"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Halt, so nicht!",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Stellt zwei flache Töpfe mit Erde in die Mitte und sät schweigend. Topf 1: Loch mit dem Finger, Erbse hinein, zudecken, wenige Sprühstöße.\nTopf 2: legt die Erbse obenauf und kippt aus einem Becher von hoch oben einen Schwall Wasser darauf.\nWartet auf die Rufe. Fragt: „Was habt ihr gesehen? Was würdet ihr anders machen?“\nSagt: „Heute legt jeder drei Erbsen richtig ins Bett. Dann können sie aufwachen.“ Zeigt dazu eine trockene Erbse.",
+    "kinder": "Schauen zu und vergleichen die beiden Töpfe.\nRufen zum Beispiel „Halt!“, „Die schwimmt ja weg!“\nSagen: „Die muss in die Erde.“, „Nicht so viel Wasser.“\nNehmen reihum die Erbse kurz in die Hand und geben sie zurück.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "2 flache Töpfe mit Erde, 2 Erbsen, 1 Sprühflasche, 1 Becher Wasser, Tablett"
+     }
+    ],
+    "kommentar": "Der sichtbare Fehler ist für Schulanfänger verständlicher als jede Regel. Sie sagen selbst, was eine gute Aussaat braucht, und haben für die folgenden Schritte einen Grund."
+   },
+   {
+    "phase": "Der Säreim",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Erzählen"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Spricht den Reim einmal ganz und macht zu jeder Zeile die Bewegung vor (Text in den Notizen).\nSpricht Zeile für Zeile, alle sprechen nach und bewegen mit. Dann zweimal gemeinsam.\nHängt die vier Bildzeichen Finger, Erbse, Hand (Decke), Tropfen und als fünftes das Schild an die Tafel.\nZum Schluss nur stumme Bewegungen: „Welche Zeile ist das?“",
+    "kinder": "Hören zu und schauen auf die Hände.\nSprechen nach und machen die Bewegungen mit.\nZeigen beim Sprechen auf das passende Bild.\nRaten die Zeile und sprechen sie.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "5 große Bildzeichen an der Tafel: Finger, Erbse, Hand, Tropfen, Schild"
+     }
+    ],
+    "kommentar": "Der Reim legt die Reihenfolge ins Ohr und in die Hände. Die Kinder brauchen beim Säen keine Schrift und keine Nachfrage, weil sie sich den nächsten Schritt selbst sagen können."
+   },
+   {
+    "phase": "Säen zu zweit",
+    "min": 12,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Vormachen",
+     "Versuch"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Macht einmal am Tisch vor: Ein Kind (eine Freiwillige oder ein Freiwilliger) spricht Zeile 1, die Lehrkraft bohrt, dann Zeile 2 und so weiter. Drei Erbsen, drei Löcher.\nSagt: „Eins spricht, eins sät. Wenn das Schälchen leer ist, tauscht ihr.“\nVerteilt Töpfe und Schälchen mit je 3 Erbsen. Gibt Kindern, die bei der Tiefe unsicher sind, das Lochholz.\nGeht herum und fragt: „Wo ist deine Erbse jetzt? Kannst du sie noch sehen?“\nGibt schnellen Paaren die Basilikumtöpfe: „Diese Samen bekommen keine Decke. Sie brauchen Licht.“",
+    "kinder": "Sehen zu und sprechen den Reim mit.\nEinigen sich, wer beginnt, zum Beispiel mit Schere, Stein, Papier.\nBohren mit dem Finger bis zum ersten Knick, legen die Erbse hinein, decken zu, drücken leicht an und sprühen zehnmal. Dann wird getauscht.\nZeigen auf die Stelle: „Hier drunter.“\nStreuen wenige Basilikumsamen auf die Erde, sprühen und sagen dem Nachbarpaar: „Die brauchen Licht.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Kind 1 Topf mit Erde und 1 Schälchen mit 3 Erbsen, je 2 Paare 1 Sprühflasche, 8 Lochhölzer, 6 Töpfchen und Basilikumsamen"
+     }
+    ],
+    "kommentar": "Sprechen und Tun sind auf zwei Kinder verteilt, so überfordert nichts, und jedes Kind hat eine klare Aufgabe. Zehn Sprühstöße sind zählbar und verhindern, dass die Erbsen weggeschwemmt werden.",
+    "auftrag": [
+     "12 Minuten",
+     "Sät drei Erbsen, jede in ein eigenes Loch.",
+     "Zu zweit: eins spricht, eins sät, dann Wechsel.",
+     "Säreim, Bildzeichen an der Tafel, Lochholz",
+     "Fertig, wenn keine Erbse mehr zu sehen ist.",
+     "Das sprechende Kind schaut nach jeder Zeile nach.",
+     "Eigener Topf mit drei Erbsen"
+    ]
+   },
+   {
+    "phase": "Schild und Partnerprüfung",
+    "min": 11,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Schreiben",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Zeigt ein fertiges Schild: eigenes Zeichen und eine gemalte Erbse. „Wer kann, schreibt seinen Namen dazu.“\nVerteilt Schilder und weiche Bleistifte. Schreibt auf die Rückseite Namen und Datum, wo ein Kind das möchte.\nZeigt nach 5 Minuten die drei Bildkarten und macht die Prüfung an Topf 2 vom Anfang vor: „Sehe ich die Erbse? Ja. Also noch nicht gut.“\nSagt: „Prüft den Topf eures Partners. Legt jede Karte, die stimmt, neben den Topf.“",
+    "kinder": "Sehen sich das Schild an.\nMalen Zeichen und Erbse, schreiben, was sie können, und stecken das Schild an den Topfrand.\nSchauen bei der Probeprüfung zu und rufen, was fehlt.\nPrüfen mit Augen und einem Finger: Erbse versteckt? Erde dunkel, keine Pfütze? Schild fest? Bessern gemeinsam nach.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "24 Schilder, weiche Bleistifte, 12 Sätze Prüfkarten (Auge, Tropfen, Schild)"
+     }
+    ],
+    "kommentar": "Das Schild macht aus irgendeinem Topf den eigenen und verhindert Verwechslungen. Die drei Karten geben der Partnerkontrolle feste Punkte, die auch ohne Lesen verstanden werden.",
+    "auftrag": [
+     "11 Minuten",
+     "Male dein Schild und prüfe dann den Topf deines Partners.",
+     "Erst allein, dann zu zweit",
+     "Beispielschild, drei Bildkarten",
+     "Fertig, wenn drei Karten neben jedem Topf liegen.",
+     "Partnerprüfung mit den Karten",
+     "Schild und geprüfter Topf"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Jedes Paar stellt seine Töpfe vor sich. Spricht mit allen noch einmal den Reim, nur mit den Händen und Stimme.\nZeigt auf eine Erbse, die oben auf der Erde liegt: „Warum reicht das nicht? Die Erbse braucht eine Decke, weil …“\nFragt: „Wann wacht sie auf?“ Sagt: „Das dauert Tage. Wir schauen jeden Morgen nach.“\nLässt den Daumen zeigen: „Ich kann allein säen.“ Stellt die Töpfe mit den Kindern ans helle Fenster, stülpt Tüten darüber und bestimmt den Sprühdienst.",
+    "kinder": "Sprechen und bewegen den Reim.\nAntworten: „weil sie sonst austrocknet.“ Wer Basilikum gesät hat, erklärt: „Unser Samen braucht keine.“\nVermuten, wie lange es dauert.\nZeigen den Daumen, tragen ihren Topf vorsichtig zum Fenster und waschen die Hände.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "die gesäten Töpfe, durchsichtige Tüten, Dienstplan mit Bildzeichen"
+     }
+    ],
+    "kommentar": "Am Ende steht die Begründung, nicht nur die Handfolge. Der Sprühdienst zeigt, dass die Arbeit mit dem Säen nicht vorbei ist."
+   }
+  ],
+  "material": "24 Kinder: 24 Töpfe (etwa 8 cm), mit angefeuchteter torffreier Aussaaterde gefüllt, oben ein Finger breit Rand; 72 Erbsen (unbehandeltes Saatgut, keine gebeizten Samen) und einige Ersatzerbsen in 24 Schälchen\n12 Sprühflaschen oder 6 zum Teilen, 8 Lochhölzer (Rundholz, roter Strich 2 cm über der Spitze), 24 Stecketiketten, 24 weiche Bleistifte, 6 Töpfchen mit Erde und 1 Tüte Basilikum\n12 Sätze Prüfkarten: Karte Auge („Erbse versteckt“), Karte Tropfen („Erde feucht, keine Pfütze“), Karte Schild („Schild steckt“), nur als Bild\nFür die Lehrkraft: 2 flache Töpfe, 1 Becher, 5 große Bildzeichen (Finger, Erbse, Hand, Tropfen, Schild), 1 fertiges Beispielschild\nDanach: 30 durchsichtige Tüten mit Gummiring, Tablett, Zeitungspapier, Eimer Wasser zum Händewaschen",
+  "notizen": "Didaktischer Schwerpunkt\n– Säen als sichere Handfolge: Loch, Samen, Decke, Schluck, Schild. Keim- und Versuchsfragen kommen erst später.\n– Tiefe: bis zum ersten Fingerknick, bei Erbsen im Topf also etwa 2 cm.\nSäreim mit Bewegungen (zum Vorsprechen)\n– „Mit dem Finger bohr ein Loch,“ (Zeigefinger in die Handfläche bohren)\n– „Erbse rein, sie schläft ja noch.“ (Faust in die Handschale legen, Kopf auf die Hände)\n– „Erde drüber, drücke sacht,“ (eine Hand deckt die andere zu)\n– „gieße leise, bis sie wacht.“ (Finger rieseln wie Regen)\n– „Steck dein Schild am Rand dazu, dann weiß jeder: Das bist du.“ (Arm als Schild heben, auf sich zeigen)\nVorher ausprobieren\n– Topf 2: Der Wasserschwall muss die obenauf liegende Erbse sichtbar wegrollen oder wegschwemmen. Sonst höher gießen oder weniger Erde nehmen.\n– Erbsen zwei Wochen vorher in einem Probetopf säen: Sie müssen keimen.\nDifferenzierung\n– Basis: Lochholz mit rotem Strich, Bildzeichen zum Mitzeigen, bei der Begründung Satzanfang.\n– Erweitert: allein vorsprechen, Tiefe mit dem Finger treffen, danach Basilikum obenauf streuen, nicht zudecken und weitersagen, dass dieser Samen Licht zum Aufwachen braucht.\n– Alle säen ihren eigenen Topf und prüfen beim Partnerkind.\nSicherheit\n– Keine Samen in Mund, Nase oder Ohren. Gebeiztes (gefärbtes) Saatgut nicht verwenden.\n– Nach dem Säen Hände waschen. Nasse Stellen am Boden sofort wischen.\nDanach\n– Jeden Morgen schaut der Sprühdienst nach: Die Erde darf nicht austrocknen. Sind die Keime da, kommen die Tüten ab.\nWenn die Zeit knapp wird\n– Schild nur mit dem eigenen Zeichen; die Basilikumtöpfe sät die Lehrkraft in der Pause mit zwei Kindern.",
+  "sachanalyse": "Säen im Topf\n– Man füllt Erde ein, drückt sie leicht an, lässt einen Gießrand von etwa einem halben Zentimeter und sät nicht zu dicht [[lkb 33]]\n– Mit der Sprühflasche wird befeuchtet, damit die Samen weder ertrinken noch verschwemmen [[lkb 33]]\n– Jeder Topf bekommt ein Schild mit Pflanze, Aussaatdatum und Name, denn Kindern ist wichtig, welche Pflanzen ihre sind [[lkb 33]]\n– Torffreie Aussaaterde ist mineralstoffarm, dadurch bilden die Keimlinge kräftige Wurzeln [[lkb 33]]\n– Während des Keimens darf die Erde nicht austrocknen, eine durchsichtige Tüte oder Folie hilft dabei [[lkb 33]]\nTief oder obenauf\n– Bei der Lochsaat drückt man große Samen etwa doppelt so tief ein, wie sie dick sind, und schließt das Loch [[lkb 36]]\n– Lichtkeimer wie Basilikum bleiben unbedeckt, die meisten anderen Samen kommen unter Erde [[lkb 32–33]]\n– Liegt ein Samen zu flach, trocknet er leicht aus, liegt er zu tief, erreicht der Keim die Oberfläche nicht [[lkbm 5.2]]",
+  "lernvoraussetzungen": "Die Kinder haben schon mit Erde oder Sand gespielt und wissen oft, dass Pflanzen Wasser brauchen. Gesät haben die wenigsten selbst. Kurze Reime mit Bewegungen und das Arbeiten zu zweit werden angebahnt. Lesen ist nicht nötig.",
+  "lv": {
+   "vw": [
+    {
+     "t": "einen kurzen Reim nachsprechen und Bewegungen nachmachen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "mit den Händen vorsichtig mit Erde und kleinen Dingen umgehen",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "sich mit einem Partnerkind abwechseln",
+     "kb": "selbst",
+     "tz": [
+      1,
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Samen kann man einfach auf die Erde legen."
+    },
+    {
+     "t": "Je mehr Wasser, desto besser für den Samen."
+    },
+    {
+     "t": "Am nächsten Tag ist schon eine Pflanze da."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Lochholz und Satzanfang für Kinder, die Unterstützung brauchen",
+     "art": "diff"
+    },
+    {
+     "t": "Basilikum als Zusatzauftrag für schnelle Paare",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter Loch, Samen, Erde, gießen, Schild mit Bildzeichen aufhängen",
+     "art": "sprache"
+    },
+    {
+     "t": "Töpfe vorher füllen und anfeuchten, Tische mit Zeitung abdecken",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können beim Säreim mit passenden Bewegungen in der richtigen Reihenfolge die Schritte des Säens zeigen.",
+   "Die Schülerinnen und Schüler können mit Topf, Erde und Sprühflasche sorgfältig drei Erbsen säen.",
+   "Die Schülerinnen und Schüler können mit drei Bildkarten Karte für Karte den gesäten Topf des Partnerkindes prüfen.",
+   "Die Schülerinnen und Schüler können am Beispiel der obenauf liegenden Erbse mit eigenen Worten begründen, warum der Samen eine Decke aus Erde braucht."
+  ]
+ },
+ "blaetter": []
+}

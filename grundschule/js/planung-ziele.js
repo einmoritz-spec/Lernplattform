@@ -143,7 +143,8 @@
   function pruefen(text, fach, o = {}) {
     const P = LZ?.pruefung; if (!P || !norm(text)) return [];
     const sem = SEM(), haupt = o.art === "haupt";
-    const t = norm(text), tl = zerlegen(t, sem && haupt), op = norm(tl.op).toLowerCase(), prf = PRF(fach);
+    /* aus Bausteinen gebaut und nicht umgeschrieben: die Teile gelten, statt den Satz neu zu zerlegen (Zitate und Nebensätze im Inhalt) */
+    const roh = o.meta?.teile, t = norm(text), tl = roh && norm(roh.op) && norm(satz({ form: "k", ...roh })) === t ? { inhalt: "", nach: "", indem: "", ...roh } : zerlegen(t, sem && haupt), op = norm(tl.op).toLowerCase(), prf = PRF(fach);
     if (!op && !norm(tl.inhalt) && !norm(tl.nach)) return [];
     const m = t.match(SUBJ), lehr = /^(die lehrkraft|die lehrerin|der lehrer|die lehrperson|l\b|ich\b)/i.test(t);
     const indem = !!norm(tl.indem);

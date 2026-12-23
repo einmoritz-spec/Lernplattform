@@ -1,0 +1,323 @@
+{
+ "thema": "sachunterricht/nahrungskette",
+ "titel": "Gasthaus zur Hecke: Was bestellt der Igel und was die Schnecke?",
+ "kurz": "Als Köche, Kellner und Gäste finden die Kinder heraus, welches Tier welches Futter braucht und was passiert, wenn es fehlt.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Die Nahrung von Tieren aus Garten und Hecke als Lebensbedingung untersuchen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th26-s-2",
+    "t": "am Beispiel eines Tieres aus ihrem Nahraum dessen Lebensbedingungen untersuchen"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, welches Tier was zum Fressen braucht.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Gasthaustisch",
+     "mass": "passend",
+     "inhalt": "einem Tier sein Futter",
+     "op": "zuordnen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "durch Wählen zwischen zwei Bildkarten",
+     "erw": "durch Aussuchen aus allen Karten, auch zwei Speisen für den Igel"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "als Gast beim Essen",
+     "mass": "mit einem ganzen Satz",
+     "inhalt": "das Annehmen oder Zurückschicken des Futters",
+     "op": "begründen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit „Ja, ich fresse …“ oder „Nein, ich bin eine …“",
+     "erw": "mit einem eigenen Satz mit „weil“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "im Gasthaus",
+     "mass": "zuverlässig",
+     "inhalt": "die Aufgabe als Gast, Koch, Kellner oder Prüfer",
+     "op": "ausführen"
+    },
+    "th": [
+     "sozial",
+     "selbst"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "als Koch mit dem Zweier-Teller",
+     "erw": "als Koch oder Kellner mit freier Wahl aus der Küche"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an der Panne in der Küche",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "vermuten",
+     "nach": "was ein Tier tut, wenn sein Futter fehlt"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf eine andere Karte oder auf die Tür",
+     "erw": "mit der Idee, wo im Garten das Tier neues Futter suchen könnte"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Das Gasthaus zur Hecke öffnet",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Erzählen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt das Schild „Gasthaus zur Hecke“ und einen leeren Pappteller in die Mitte.\nErzählt „Sechs Gäste haben Hunger“ (Notizen) und hängt bei jedem Gast die Tierkarte um den Hals eines Kindes.\nFragt: „Was bekommst du, wenn du Hunger hast? Und diese Gäste?“\nKündigt an: „Ihr seid heute Köche, Kellner und Gäste.“",
+    "kinder": "Hören zu. Sechs Kinder spielen die Gäste und machen eine passende Bewegung.\nVermuten: „Die Schnecke mag Salat“, „Das Eichhörnchen will Nüsse“.\nMerken: Nicht alle wollen dasselbe.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Schild „Gasthaus zur Hecke“"
+     },
+     {
+      "typ": "frei",
+      "name": "6 Tierkarten mit Band"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Pappteller"
+     }
+    ],
+    "kommentar": "Die eigene Erfahrung mit dem Hunger ist der Zugang. Dass sechs Gäste verschiedene Wünsche haben, steht von Beginn an im Raum."
+   },
+   {
+    "phase": "So geht es in der Küche",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Spielt mit drei Kindern eine Runde vor: Gast Amsel sitzt, Koch holt in der Küche eine Karte, Kellner serviert.\nMacht vor, wie man ein falsches Essen zurückschickt: „Nein danke, ich kann das nicht essen.“\nZeigt die Bildkarten in der Küche und benennt jede mit den Kindern.",
+    "kinder": "Schauen zu, sprechen die Namen der Speisen nach.\nWiederholen den Ablauf mit den Fingern: bestellen, kochen, servieren, essen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Küchentisch mit Futterkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "6 Pappteller"
+     }
+    ],
+    "kommentar": "Ein vorgespielter Durchgang erklärt den Ablauf ohne Lesen. Das Zurückschicken wird geübt, damit niemand aus Höflichkeit alles annimmt."
+   },
+   {
+    "phase": "Das Gasthaus ist geöffnet",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Rollenspiel"
+    ],
+    "tz": [
+     1,
+     2,
+     3
+    ],
+    "lehrer": "Setzt je einen Gast an sechs Tische. Gibt das Startzeichen.\nGeht herum und fragt die Köche: „Warum dieses Futter für diesen Gast?“\nNach 6 Minuten Glocke: „Jetzt tauscht ihr am Tisch die Rollen!“\nBietet den Köchen mit zwei Karten nur diese Auswahl an.",
+    "kinder": "Ein Kind ist Gast, eines Koch, eines Kellner, eines Prüfer.\nKoch holt eine Karte, Kellner serviert, der Gast sagt „Ja, ich fresse Salat“ oder „Nein, ich bin eine Schnecke“ und schickt zurück.\nPrüfer schaut auf die Gästekarte und nickt oder fragt nach.\nBei der Glocke wandern die Rollen weiter. Der Teller wird abgeräumt und neu gedeckt.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Tisch Tierkarte, Pappteller, Rollenzeichen"
+     },
+     {
+      "typ": "frei",
+      "name": "Küchentisch mit Futterkarten, Salatblätter, Glocke"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die Gäste lehnen falsches Futter ab, darum müssen Köche genau überlegen. Jede Rolle hat eine Handlung, sodass keines nur zusieht.",
+    "auftrag": [
+     "12 Minuten, nach 6 Minuten Rollentausch",
+     "Bringt eurem Gast sein Essen.",
+     "In der Vierergruppe: Gast, Koch, Kellner, Prüfer",
+     "Bildkarten, Lehrkraft, Prüferkind",
+     "Fertig, wenn euer Teller ein passendes Futter hat.",
+     "Der Gast sagt, ob es schmeckt",
+     "Rollenspiel „Gasthaus zur Hecke“"
+    ]
+   },
+   {
+    "phase": "Panne in der Küche",
+    "min": 9,
+    "soz": [
+     "kl",
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Rollenspiel",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Klingelt: „Panne! Heute gibt es keine Schnecken.“ Räumt die Schneckenkarten vom Küchentisch und von den Tellern.\nFragt die Tische nacheinander: „Wer bleibt hungrig? Was macht euer Gast?“\nZweite Panne: „Heute gibt es keine Blattläuse.“",
+    "kinder": "Prüfen ihren Teller: Fehlt etwas?\nDer Igel zeigt: „Ich habe noch Käfer.“ Die Amsel sagt: „Ich muss woanders suchen.“\nDer Marienkäfer steht auf und spielt, dass er wegfliegt.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "die gedeckten Teller"
+     },
+     {
+      "typ": "frei",
+      "name": "Glocke"
+     }
+    ],
+    "kommentar": "Wenn etwas fehlt, zeigt sich, dass Tiere nicht beliebig alles fressen. Manche haben eine zweite Wahl, andere müssen weiter."
+   },
+   {
+    "phase": "Reflexion: Wer war vorher selbst Gast?",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Legt die sechs Teller in die Mitte. Jedes Tier sagt sein Essen.\nHebt den Teller der Amsel: „Auf ihrem Teller liegt die Schnecke. Was hat die Schnecke gegessen?“\nFragt: „Kann ein Tier dort leben, wo es nichts zu fressen findet?“\nDaumenprobe: „Ich weiß, was ein Tier aus unserem Garten frisst.“",
+    "kinder": "Sagen ihr Essen.\nMerken: „Die Schnecke hat Salat gefressen. Jetzt frisst die Amsel die Schnecke.“\nAntworten: „Nein, dann muss es weg oder hat Hunger.“\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "6 gedeckte Teller"
+     }
+    ],
+    "kommentar": "Der Teller der Amsel zeigt ohne Pfeile und Fachwörter, dass ein Tier selbst Nahrung für ein anderes sein kann. Die Frage zum Leben bündelt den Kern."
+   }
+  ],
+  "material": "Schild „Gasthaus zur Hecke“, 1 Glocke, Timer\n6 Tierkarten mit Band (Bild): Schnecke, Amsel, Igel, Marienkäfer, Eichhörnchen, Spinne\nFutterkarten mit Bild: je 4 Salat, Schnecke, Käfer (dunkler Laufkäfer), Blattlaus, Haselnuss, Fliege. Dazu 6 echte Salatblätter.\n12 Pappteller (6 für das Spiel, 6 Reserve), je Tisch Rollenzeichen: Gast (Tierkarte), Koch (Löffel), Kellner (Tuch), Prüfer (Lupe)\nJe Tisch eine Gästekarte mit dem richtigen Futter als Bild für den Prüfer (Notizen)\nBasis: Koch bekommt am Tisch zwei Karten zur Wahl (eine passend, eine nicht). Erweitert: freie Auswahl in der Küche.",
+  "notizen": "Didaktischer Schwerpunkt\n– Kern: Jedes Tier braucht sein eigenes Futter. Nur wo es das findet, kann es leben.\n– Keine Pfeilketten, keine Fachwörter.\nText zum Erzählen\n– „Am Rand des Gartens steht eine dichte Hecke. Darunter hat heute ein Gasthaus geöffnet. Sechs Gäste klopfen an: eine Schnecke, eine Amsel, ein Igel, ein Marienkäfer, ein Eichhörnchen und eine Spinne. Alle haben Hunger. Aber nicht alle wollen dasselbe essen.“\nGästekarten für den Prüfer\n– Schnecke: Salat. Amsel: Schnecke. Igel: Schnecke, Käfer.\n– Marienkäfer: Blattlaus. Eichhörnchen: Haselnuss. Spinne: Fliege.\n– Die Tiere fressen noch mehr. Schlägt ein Kind etwas Richtiges vor, zum Beispiel Regenwürmer für die Amsel, gilt das.\nDie vier Rollen\n– Nach 6 Minuten tauschen Gast und Kellner, Koch und Prüfer. Die Tierkarte bleibt am Tisch.\n– Gastsätze: „Ja, ich fresse Salat.“ „Nein, Nüsse fresse ich nicht, ich bin eine Schnecke.“\nDifferenzierung\n– Basis: Zweier-Teller zur Wahl, kurzer Gastsatz.\n– Erweitert: freie Wahl, zwei Speisen für den Igel, sagen, wo man sie im Garten findet (unter Laub, an Pflanzen).\n– Alle spielen mindestens zwei Rollen.\nSicherheit\n– Echte Nüsse bleiben weg (Allergie), Haselnuss nur als Bild. Salatblätter nicht essen.\nWenn die Zeit knapp wird\n– Nur eine Panne (Schnecken), die Rollen wechseln nicht.",
+  "sachanalyse": "Wer frisst was?\n– Spinnen fangen große Mengen Insekten [[gaf 57]]\n– Ein Marienkäfer frisst am Tag im Durchschnitt 50 Blattläuse [[gaf 76–77]]\n– Eichhörnchen fressen Samen und Nüsse, vor allem Eicheln, Bucheckern und Fichtenzapfen [[wf 17, 21, 33, 37, 41, 53, 55, 57, 61, 65, 71, 73, 75]]\n– Maulwürfe fressen Schnecken und Engerlinge [[gaf 58]]\n– Schnecken fressen gern junge Salatpflanzen und sind selbst Nahrung für Igel, Kröten und Vögel [[gaf 55]]\n– Amseln vertilgen im Garten Schnecken [[gaf 65]]\nEin Tier, das viele Wege hat\n– Ein Räuber ernährt sich meist von verschiedenen Beutetieren, ein Pflanzenfresser von mehreren Pflanzenarten [[sknn]]\n– Ein Dachs ist ein Allesfresser, der zum Beispiel Regenwürmer und Früchte frisst [[wf 17, 21, 33, 37, 41, 53, 55, 57, 61, 65, 71, 73, 75]]\nFressen und gefressen werden\n– Blattläuse saugen Pflanzensaft und sind Verbraucher, die direkt von Pflanzen leben [[lkb 133]]",
+  "lernvoraussetzungen": "Die Kinder kennen einige Gartentiere vom Sehen und aus Büchern. Rollenspiele mit einfachen Sätzen sind möglich, Lesen ist nicht nötig. Pfeile und Fachwörter sind nicht bekannt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Tiere aus Garten und Wiese benennen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "in einer Rolle einen kurzen Satz sprechen",
+     "kb": "sozial",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "warten, bis man an der Reihe ist",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Alle Tiere essen das Gleiche wie wir oder einfach alles."
+    },
+    {
+     "t": "Fehlt das Futter, holt sich das Tier eben irgendetwas."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Zwei Futterkarten zur Wahl für Kinder, die Halt brauchen",
+     "art": "diff"
+    },
+    {
+     "t": "Freie Wahl und zweite Speise für sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Speisen beim Zeigen mehrmals benennen",
+     "art": "sprache"
+    },
+    {
+     "t": "Karten und Teller je Tisch vorher bündeln",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann am Gasthaustisch passend einem Tier sein Futter zuordnen.",
+   "Der Schüler kann als Gast beim Essen mit einem ganzen Satz das Annehmen oder Zurückschicken des Futters begründen.",
+   "Der Schüler kann im Gasthaus zuverlässig die Aufgabe als Gast, Koch, Kellner oder Prüfer ausführen.",
+   "Der Schüler kann an der Panne in der Küche mit eigenen Worten vermuten, was ein Tier tut, wenn sein Futter fehlt."
+  ]
+ },
+ "blaetter": []
+}

@@ -1,0 +1,306 @@
+{
+ "thema": "sachunterricht/voegel",
+ "titel": "Wer singt denn da? Findet eure Vogelfamilie mit den Ohren",
+ "kurz": "Die Kinder hören Vogelgesänge, ahmen sie in vier Familien nach, finden sich nur mit den Ohren und führen ein Morgenkonzert auf.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Vogelarten der Umgebung an ihrem Gesang unterscheiden",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-2",
+    "t": "verschiedene Tier- und Pflanzenarten der Schul- oder Wohnumgebung unterscheiden"
+   }
+  },
+  "kinderziel": "Heute hören wir, welcher Vogel singt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Hören mit geschlossenen Augen",
+     "mass": "mit der Hand",
+     "inhalt": "den Gesang von Amsel, Spatz, Rotkehlchen und Blaumeise als hoch oder tief, lang oder kurz",
+     "op": "anzeigen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "bei Amsel und Spatz",
+     "erw": "bei allen vier Arten"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in der Vogelfamilie mit der eigenen Stimme",
+     "mass": "wiedererkennbar",
+     "inhalt": "den Ruf des eigenen Vogels",
+     "op": "nachahmen"
+    },
+    "th": [
+     "sach",
+     "selbst",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit der gemeinsam gefundenen Silbe",
+     "erw": "mit einem Ruf aus mehreren Tönen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "ohne die Karten der anderen zu sehen",
+     "mass": "sicher",
+     "inhalt": "die eigene Vogelfamilie mit den Ohren",
+     "op": "finden"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit nur zwei Familien im Raum",
+     "erw": "auch wenn alle vier Familien gleichzeitig rufen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Ende mit den Vogelbildern",
+     "mass": "nachvollziehbar",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum man Vögel auch dann unterscheiden kann, wenn man sie nicht sieht"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf das Bild und ein Merkmal",
+     "erw": "mit dem Satz, warum man Vögel auch ohne Sehen erkennen kann"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Augen zu: Wer singt?",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Erzählen",
+     "Beobachten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Erzählt: „Es ist früh am Morgen. Die Vögel wachen auf. Wir sehen sie nicht, wir hören sie nur.“\nSpielt nacheinander vier Aufnahmen ab, je 20 Sekunden: Amsel, Haussperling, Rotkehlchen, Blaumeise.\nSagt: „Zeigt mit der Hand mit: hoch oder tief, lang oder kurz.“ Macht die Bewegungen bei der ersten Aufnahme vor.\nSpielt jede Aufnahme noch einmal und legt dann das Bild dazu. Nennt ein Merkmal: „Die Amsel: Männchen schwarz mit gelbem Schnabel.“",
+    "kinder": "Schließen die Augen.\nFühren die Hand hoch, tief, lang gezogen oder kurz hackend.\nFlüstern, was sie gehört haben: „Pfeifen“, „tschilp“.\nSchauen auf die Bilder und zeigen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Vier Aufnahmen (Amsel, Haussperling, Rotkehlchen, Blaumeise), Lautsprecher"
+     },
+     {
+      "typ": "frei",
+      "name": "vier Vogelbilder A4"
+     }
+    ],
+    "kommentar": "Die Hand macht das Gehörte sichtbar. So müssen die Kinder genau hinhören, bevor ein Name dazukommt."
+   },
+   {
+    "phase": "Vier Vogelrufe lernen",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Lernspiel"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Hängt die vier Vogelbilder auf. Spielt zu jedem Bild den Gesang noch einmal und sagt: „Sucht mit mir eine Silbe, die so klingt.“\nEinigt die Klasse auf eine Silbe je Vogel. Fehlt eine Idee, schlägt sie vor: Amsel „düü-da-dio“, Spatz „tschilp“, Rotkehlchen „tik-tik-ti“, Blaumeise „zi-zi-zi“.\nZeigt auf ein Bild, alle rufen. Wechselt schnell die Bilder.\nFragt: „Welche zwei Rufe verwechselt man leicht? Wie machen wir sie verschiedener?“",
+    "kinder": "Hören und probieren Silben.\nEinigen sich auf vier Rufe.\nRufen beim Zeigen den passenden Vogel.\nVerändern Tempo oder Tonhöhe: „Die Meise ganz hoch.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "4 Vogelbilder A4, Lautsprecher"
+     }
+    ],
+    "kommentar": "Alle lernen alle vier Rufe, denn im Suchspiel weiß vorher niemand, zu welcher Familie das Kind gehört. Beim Nachahmen hören die Kinder genau hin.",
+    "auftrag": [
+     "9 Minuten",
+     "Die Lehrkraft sagt: „Zeige ich auf den Vogel, ruft ihr ihn.“ Sie macht es mit dem Spatz vor.",
+     "Alle zusammen",
+     "Vier Bilder an der Tafel",
+     "Fertig, wenn alle vier Rufe auf Zeigen klappen.",
+     "Die Lehrkraft zeigt schnell durcheinander und hört zu.",
+     "Vier Vogelrufe"
+    ]
+   },
+   {
+    "phase": "Familie gesucht!",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Lernspiel"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Räumt in der Mitte Platz. Verteilt verdeckt 24 Vogelkarten, je 6 pro Art.\nErklärt die Regel: Karte ansehen, verdeckt halten, nur rufen, nicht reden, langsam gehen.\nKlatscht zum Start, ruft bei Lärm „Stille“.\nWiederholt das Spiel mit neu gemischten Karten. Die Familien aus der zweiten Runde bleiben für das Konzert.",
+    "kinder": "Schauen heimlich ihre Karte an.\nGehen leise umher und rufen ihren Vogel.\nStellen sich zu den Kindern, die gleich klingen.\nZeigen die Karten gemeinsam und prüfen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "24 Vogelkarten (6 je Art)"
+     }
+    ],
+    "kommentar": "Jedes Kind muss aus dem Stimmengewirr seinen Vogel heraushören. Die Bewegung lockert auf, und der Vergleich der Karten zeigt sofort, ob es geklappt hat."
+   },
+   {
+    "phase": "Das Morgenkonzert",
+    "min": 11,
+    "soz": [
+     "kl",
+     "ga"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Rollenspiel"
+    ],
+    "tz": [
+     1,
+     2,
+     3
+    ],
+    "lehrer": "Lässt jede gefundene Familie 2 Minuten ihren Ruf zusammen üben.\nStellt die vier Familien im Halbkreis auf und erklärt: „Erst singt eine Familie, dann kommt die nächste dazu.“\nDirigiert mit den Händen: Zeigt auf eine Familie, hebt die Hand für lauter, senkt sie für leiser, ballt die Faust für Stopp.\nLässt ein Kind die Einsätze geben.\nSpielt zum Schluss eine der Aufnahmen und fragt: „Welche Familie ist das? Steht auf!“\nSpielt für die Erweiterten Amsel und Spatz gleichzeitig: „Welche zwei hört ihr? Haltet beide Karten hoch.“",
+    "kinder": "Üben in der Familie ihren Ruf gemeinsam.\nRufen, wenn die Hand auf sie zeigt, und hören, wenn andere singen.\nFolgen den Zeichen.\nStehen bei der passenden Aufnahme auf.\nZeigen bei zwei Gesängen zwei Karten.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Lautsprecher, Aufnahmen"
+     }
+    ],
+    "kommentar": "Beim gestuften Einsatz hören die Kinder, wie viele verschiedene Stimmen zugleich klingen können. Die Rückfrage am Ende verlangt, die echte Aufnahme dem eigenen Ruf zuzuordnen."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Spielt leise eine Aufnahme und fragt: „Wer war es? Woran habt ihr es gehört?“\nFragt: „Warum kann man Vögel auch erkennen, wenn man sie nicht sieht?“\nErzählt: „Meist singen die Männchen. Sie wollen Weibchen beeindrucken. Beim Rotkehlchen singen beide.“\nGibt den Hörauftrag mit: „Morgen früh eine Minute still sein und lauschen.“",
+    "kinder": "Nennen Vogel und Merkmal: „Es war kurz und klang wie tschilp.“\nAntworten: „Jeder Vogel singt anders.“\nHören zu.\nZeigen mit dem Daumen: „Ich habe heute besser gehört.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Lautsprecher, vier Vogelbilder"
+     }
+    ],
+    "kommentar": "Die Kernaussage kommt aus dem Mund der Kinder. Der Hörauftrag verlängert das Gelernte in den Alltag."
+   }
+  ],
+  "material": "Vier Aufnahmen: Amsel, Haussperling, Rotkehlchen, Blaumeise (etwa je 20 Sekunden, aus einer Quelle, die die Schule nutzen darf), Lautsprecher\n4 Vogelbilder A4 mit Merkmal: Amsel (Männchen schwarz, gelber Schnabel), Haussperling (brauner Vogel, lebt bei Menschen), Rotkehlchen (orangerote Brust), Blaumeise (blau-gelb)\n24 Vogelkarten (6 je Art) mit kleinem Bild, verdeckt zu halten\nAmsel, Rotkehlchen und Blaumeise gibt es als Zeichnungen im Schulgartenteil der App, ein Spatzenbild selbst besorgen\nZweites Abspielgerät; Zeigekarten: je Basiskind 2 (Amsel, Spatz), je erweitertem Kind 4\nPlatz ohne Stolperfallen für das Suchspiel; Tafel für die vier Silben mit Bild",
+  "notizen": "Didaktischer Schwerpunkt\n– Jede Art singt anders. Man kann sie mit den Ohren erkennen. Keine Schrift nötig.\n– Die Silbe ist eine Hilfe, nicht die „richtige Lösung“. Sie muss sich nur von den anderen unterscheiden.\nVorher ausprobieren\n– Alle vier Aufnahmen anhören: Die Ohren müssen sie klar unterscheiden. Sonst andere Aufnahme derselben Art wählen.\n– Die Aufnahmen nur drinnen abspielen, damit draußen kein Vogel gestört wird.\nSilbenvorschläge (wenn die Kinder keine eigene finden)\n– Amsel „düü-da-dio“ (flötend, langsam), Spatz „tschilp“ (kurz, immer wieder), Rotkehlchen „tik-tik-ti“, Blaumeise „zi-zi-zi“ (hoch, schnell).\nErweitert: zwei Gesänge zugleich\n– Zwei Geräte spielen Amsel und Spatz gleichzeitig. Die erweiterten Kinder halten beide Zeigekarten hoch.\nDifferenzierung\n– Basis: unterscheidet Amsel und Spatz und zeigt das Bild; ruft mit der eigenen Familie.\n– Erweitert: hört alle vier heraus, erkennt zwei gleichzeitige Gesänge und darf im Konzert dirigieren.\n– Alle gehören zu einer Familie und suchen mit.\nSicherheit\n– Beim Suchspiel wird gegangen, nicht gerannt. Niemand schreit einem anderen ins Ohr.\nWenn die Zeit knapp wird\n– Das Suchspiel nur einmal spielen und im Konzert kein Kind dirigieren lassen.",
+  "sachanalyse": "Singen im Frühling\n– Im Frühling suchen Vögel Partner und bauen Nester, überall ist ihr Gezwitscher zu hören [[wrb 37]]\n– Meist sind es die Männchen, die singen, um die Weibchen zu beeindrucken [[wrb 37]]\n– Jede Vogelart hat einen eigenen Gesang, der zu einer anderen Tages- oder Nachtzeit beginnt [[wrb 37]]\n– Beim Rotkehlchen singen Männchen und Weibchen, was nicht bei allen Vögeln so ist [[wrb 48]]\nDie vier Familien\n– Bei der Amsel ist das Männchen schwarz mit gelbem Schnabel, das Weibchen dunkelbraun [[klxamsel]]\n– Beim Haussperling, dem Spatz, gehört das Leben in Gesellschaft und in der Nähe von Menschen dazu [[klxsperl]]\n– Das Rotkehlchen lebt in Wäldern, Hecken und naturnahen Gärten [[wrb 48]]\n– Die Blaumeise hat auffällig blau-gelbe Federn und ist eine der häufigsten Singvogelarten [[wrb 49]]\nHören üben\n– Ein Vogelkonzert im Kreis mit geschlossenen Augen, danach den Gesang nachahmen und die Vogelfamilie finden, ist eine bewährte Idee [[wrb 36–37]]",
+  "lernvoraussetzungen": "Die Kinder kennen Vögel aus dem Garten, vom Balkon oder vom Schulhof und haben schon einen Vogel zwitschern gehört. Die meisten unterscheiden die Arten noch nicht nach Klang. Sie können einen Sitzkreis bilden und auf Handzeichen reagieren.",
+  "lv": {
+   "vw": [
+    {
+     "t": "ruhig zuhören und eine Bewegung zum Gehörten ausführen",
+     "kb": "selbst",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "hoch und tief, lang und kurz als Klangwörter verstehen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "Regeln für ein Spiel im Raum einhalten",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Alle Vögel piepsen gleich."
+    },
+    {
+     "t": "Nur Vögel, die man sieht, kann man erkennen."
+    },
+    {
+     "t": "Der Gesang klingt immer nur nach „piep“."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Basis startet mit zwei deutlich verschiedenen Arten",
+     "art": "diff"
+    },
+    {
+     "t": "Erweitert hört vier Arten und gleichzeitige Gesänge heraus",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter hoch, tief, lang, kurz mit Handbewegung einführen",
+     "art": "sprache"
+    },
+    {
+     "t": "Aufnahmen und Bilder vorbereiten und vorher anhören",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann beim Hören mit geschlossenen Augen mit der Hand den Gesang von Amsel, Spatz, Rotkehlchen und Blaumeise als hoch oder tief, lang oder kurz anzeigen.",
+   "Der Schüler kann in der Vogelfamilie mit der eigenen Stimme wiedererkennbar den Ruf des eigenen Vogels nachahmen.",
+   "Der Schüler kann ohne die Karten der anderen zu sehen sicher die eigene Vogelfamilie mit den Ohren finden.",
+   "Der Schüler kann am Ende mit den Vogelbildern nachvollziehbar begründen, warum man Vögel auch dann unterscheiden kann, wenn man sie nicht sieht."
+  ]
+ },
+ "blaetter": []
+}

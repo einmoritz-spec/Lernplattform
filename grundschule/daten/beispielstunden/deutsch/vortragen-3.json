@@ -1,0 +1,337 @@
+{
+ "thema": "deutsch/vortragen",
+ "titel": "Mein Knettier steigt aufs Podest",
+ "kurz": "Jedes Kind knetet ein erfundenes Tier, lernt drei Vortragszeichen aus einer missglückten Vorführung und stellt sein Tier in der Kleingruppe vor.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Einfache Dinge verständlich beschreiben und dabei gezielt zeigen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Sprechen",
+   "quelle": {
+    "id": "th26-d-2",
+    "t": "einfache Sachverhalte beschreiben"
+   }
+  },
+  "grobziel2": "Anderen beim Beschreiben aufmerksam zuhören und Rückmeldung geben",
+  "grobMeta2": {
+   "th": [
+    "sozial",
+    "selbst"
+   ],
+   "kb": "Zuhören",
+   "quelle": {
+    "id": "th26-d-6",
+    "t": "jemanden verstehen, der etwas mündlich beschreibt oder erzählt"
+   }
+  },
+  "kinderziel": "Heute stellen wir unser Tier vor: Wir schauen, sprechen laut und zeigen.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "vor ihrer Kleingruppe",
+     "mass": "gut hörbar",
+     "inhalt": "ihr Tier mit ein bis drei Sätzen",
+     "op": "vorstellen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "II",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satz „Das ist …“ und dem Zeigen aufs Tier, auch nur zu einem Partnerkind",
+     "erw": "mit drei Sätzen, einer kleinen Geschichte und einer Antwort auf eine Frage"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "als Zeigekind",
+     "mass": "passend zum Gehörten",
+     "inhalt": "auf die genannten Teile des Tieres",
+     "op": "zeigen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "kb": "Zuhören",
+    "diff": {
+     "an": true,
+     "basis": "auf das ganze Tier oder ein großes Teil zeigen",
+     "erw": "auf ein kleines Teil zeigen und nachfragen, wenn es unklar war"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "als Hörerin oder Hörer",
+     "mass": "freundlich",
+     "inhalt": "mit einem Lobsatz eine Rückmeldung",
+     "op": "formulieren"
+    },
+    "th": [
+     "sozial",
+     "selbst"
+    ],
+    "ab": "II",
+    "kb": "Zuhören",
+    "diff": {
+     "an": true,
+     "basis": "auf etwas zeigen, was gefällt, und ein Wort sagen",
+     "erw": "einen ganzen Satz sagen und eine Frage zum Tier stellen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Kneten: Ein Tier, das es nicht gibt",
+    "min": 12,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Erkunden",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zeigt eine Kugel Knete und sagt: „Heute erfindet jedes Kind ein Tier, das es noch nicht gibt.“\nSagt: „Gib ihm eine Sache, die kein anderes Tier hat.“\nGeht herum und fragt: „Was kann dein Tier? Zeig mir das Besondere.“\nGibt nach zehn Minuten das Zeichen zum Aufräumen und lässt jedes Tier auf ein Stück Pappe setzen.",
+    "kinder": "Kneten ihr Tier.\nErfinden etwas Besonderes, etwa einen Schwanz wie eine Leiter.\nErzählen der Lehrkraft in einem Satz, was das Tier kann.\nWer schnell ist, gibt dem Tier einen Namen oder ein Nest.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Kind Knete in einer Farbe, ein Stück Pappe"
+     },
+     {
+      "typ": "frei",
+      "name": "feuchte Tücher"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Ein selbst gemachtes Tier gibt jedem Kind etwas Eigenes, über das es sicher sprechen kann, weil es alles selbst entschieden hat.",
+    "kommentarAp": "Kneten ist für alle möglich und beruhigt. Es gibt kein falsches Tier.",
+    "auftrag": [
+     "12 Minuten",
+     "Knete ein Tier, das es noch nicht gibt, mit etwas Besonderem.",
+     "Allein, am Platz",
+     "Knete und dein Kopf",
+     "Fertig, wenn dein Tier auf der Pappe steht.",
+     "Zeige es der Lehrkraft und sag, was es kann.",
+     "Ein Knettier auf Pappe"
+    ]
+   },
+   {
+    "phase": "Die Vorführung, die schiefgeht",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Stellt das eigene Tier mit dem Rücken zur Klasse vor und flüstert.\nFragt: „Was habt ihr gesehen? Was habt ihr gehört? Was soll ich anders machen?“\nMalt zu jedem Tipp ein Bildzeichen an die Tafel: ein Auge, ein Mund, ein Zeigefinger.\nStellt das Tier noch einmal richtig vor und lässt die Kinder auf die Zeichen zeigen, die gelingen.",
+    "kinder": "Sehen den Rücken und hören nichts, sie protestieren.\nSagen: „Dreh dich um!“, „Lauter!“, „Zeig doch, wo!“\nOrdnen jeden Tipp dem Zeichen zu.\nNicken und zeigen den Daumen bei jedem gelungenen Zeichen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Knettier der Lehrkraft"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel mit den drei Bildzeichen"
+     }
+    ],
+    "kommentar": "Die Fehlervorführung macht die drei Regeln erlebbar, ohne sie nur zu verkünden. Die Zeichen bleiben als Gedächtnishilfe ohne Lesen.",
+    "kommentarAp": "Der komische Anfang lockert auf. Niemand wird bloßgestellt, weil die Lehrkraft selbst den Fehler macht."
+   },
+   {
+    "phase": "Sechserkreise: Sprecher, Zeiger, Hörer",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Lernspiel",
+     "Präsentation"
+    ],
+    "tz": [
+     1,
+     2,
+     3
+    ],
+    "lehrer": "Setzt vier Gruppen zu sechs an je einen Kreis mit einem Stuhl als Sprecherthron.\nVerteilt drei Karten: Mund (Sprecher), Zeigefinger (Zeiger), Ohr (Hörer).\nMacht die Reihenfolge vor: Sprecher sagt „Das ist … . Es kann … . Besonders ist … .“, Zeiger zeigt, ein Hörer sagt „Mir gefällt, dass …“.\nGibt ein Klangzeichen: Die Karten wandern im Uhrzeigersinn weiter.\nGeht herum, hört bei den Stillen mit und hilft mit dem Satzanfang.",
+    "kinder": "Setzen sich in den Kreis.\nDas Sprecherkind setzt sich auf den Thron und stellt sein Tier vor.\nDas Zeigekind zeigt auf den genannten Teil.\nEin Hörer lobt, die Karten wandern, alle sechs kommen dran.\nErweitert-Kinder werden danach gefragt und antworten.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe ein Stuhl mit Tuch, Karten „Mund, Finger, Ohr“"
+     },
+     {
+      "typ": "frei",
+      "name": "Klangschale oder Triangel"
+     },
+     {
+      "typ": "frei",
+      "name": "Fragekarte für Erweitert"
+     }
+    ],
+    "kommentar": "Feste Rollen mit Karten geben jedem Kind eine Aufgabe, auch beim Zuhören. Die drei Zeichen werden sofort geübt.",
+    "kommentarAp": "Der kleine Kreis nimmt die Angst vor der großen Gruppe. Reihum kommt jedes Kind dran, niemand wird nach der Sitzordnung unter Druck gesetzt, die Karte kann man einmal weiterreichen.",
+    "auftrag": [
+     "12 Minuten",
+     "Stell dein Tier vor. Ein Kind zeigt, eines lobt.",
+     "In der Gruppe zu sechst",
+     "Drei Bildzeichen, Satzanfänge als Karte mit Bild",
+     "Fertig, wenn jedes Kind einmal gesprochen hat oder die Karte weitergegeben hat.",
+     "Die Hörer sagen, ob sie das Tier verstanden haben.",
+     "Drei Sätze zu deinem Tier"
+    ]
+   },
+   {
+    "phase": "Das Podest",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Stellt einen Schuhkarton mit Tuch als Podest in die Mitte.\nFragt: „Wer mag sein Tier aufs Podest stellen?“\nRuft zwei oder drei Freiwillige auf und stellt jedem eine Frage: „Was frisst es?“\nSagt: „Alle Tiere kommen nachher ins Regal.“",
+    "kinder": "Sehen auf das Podest.\nMelden sich freiwillig.\nStellen ihr Tier vor und antworten.\nDie anderen sagen „Mir gefällt, dass …“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Schuhkarton mit Tuch"
+     }
+    ],
+    "kommentar": "Das erhöhte Werk lenkt die Blicke auf das Tier und nimmt sie vom Kind. Wer mag, erlebt die große Runde.",
+    "kommentarAp": "Freiwilligkeit ist entscheidend. Kein Kind muss vor die ganze Klasse."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Zeigt auf die drei Zeichen: „Welches ist dir heute gut gelungen? Lege deinen Stein dort hin.“\nFragt: „Was hat dir beim Zuhören geholfen?“\nFragt: „Was nimmst du für nächstes Mal mit?“",
+    "kinder": "Legen einen Muggelstein auf das Zeichen.\nSagen: „Er hat mich angeschaut.“, „Sie hat gezeigt.“\nAntworten in einem Wort.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "drei Blätter mit den Zeichen am Boden"
+     },
+     {
+      "typ": "frei",
+      "name": "24 Muggelsteine"
+     }
+    ],
+    "kommentar": "Mit dem Stein schätzt jedes Kind sein Sprechen ohne Lesen ein. Die Lehrkraft sieht, welches Zeichen noch geübt werden muss.",
+    "kommentarAp": "Jedes Kind entscheidet selbst. Die Steine sind still und sicher."
+   }
+  ],
+  "material": "Knete (je Kind eine Portion), 24 Pappstücke, feuchte Tücher\nEigenes Knettier der Lehrkraft, Tafel mit Auge, Mund, Zeigefinger\nJe Gruppe ein Stuhl mit Tuch, Karten „Mund, Finger, Ohr“, Fragekarte mit Bildern; Klangschale\nSchuhkarton mit Tuch, 24 Muggelsteine, drei Zeichenblätter; Werkzeug der App: Timer",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine Fertigkeit: Beim Vorstellen die anderen anschauen, laut genug sprechen und auf das zeigen, wovon man redet.\nSprechsätze\n– „Das ist … .“ – „Es kann … .“ – „Besonders ist … .“\n– Lob: „Mir gefällt, dass …“\nDie drei Karten je Gruppe\n– Mund (Sprecher), Zeigefinger (Zeiger), Ohr (Hörer). Vier Hörer bleiben übrig und hören zu, einer lobt.\nDie Fragekarte für Erweitert (mit Bild)\n– Was frisst dein Tier? Wo schläft es? Was macht es am liebsten?\nAblauf in der Gruppe\n– Sechs Runden mit je etwa eineinhalb Minuten. Sprecher wandert im Uhrzeigersinn, Zeiger ist der linke Nachbar.\nRücksicht\n– Stottert ein Kind oder spricht es nicht vor anderen, darf es nur im Zweiergespräch sprechen oder nur zeigen. Nie drängen und nicht nach Sitzordnung aufrufen.\nDifferenzierung\n– Basis: ein Satz und Zeigen, auch nur in der Zweiergruppe.\n– Erweitert: eine Frage beantworten und das Tier in einer kleinen Geschichte vorstellen.\nWenn die Zeit knapp wird\n– Podest nur mit einem Kind, das Kneten auf 10 Minuten kürzen.",
+  "sachanalyse": "Was das Vorstellen leisten kann\n– Beim Vorstellen werden Werke gewürdigt und zum Gespräch gemacht [[sks 76]]\n– Zwischen Gestaltenden und Betrachtenden entsteht ein Austausch, der Toleranz und Akzeptanz fordert [[sks 76]]\n– Sprachliche Hilfen können dabei eine wertvolle Unterstützung sein [[sks 76]]\nRollen und Hilfen\n– Ein Werk in der Mitte erhöht zu platzieren, bündelt die Aufmerksamkeit [[sks 77]]\n– Mit Auftragskarten für Sprecher, Zeiger und Hörer lässt sich eine Präsentation aufteilen [[sks 77]]\n– Das Sprecherkind darf auf dem Sprecherthron Satzanfänge nutzen [[sks 77]]\n– Hörerkinder prüfen, ob alles stimmt und ob die Regeln eingehalten werden [[sks 77]]\nKinder, denen das Sprechen schwerfällt\n– Bei Stottern Methoden mit hohem Erwartungsdruck vermeiden, zu zweit oder in Kleingruppen üben [[sks 82]]\n– Kinder mit selektivem Mutismus nicht unter Druck setzen und nicht in den Mittelpunkt stellen [[sks 83]]",
+  "lernvoraussetzungen": "Die Kinder kennen den Sitzkreis und erzählen gern kurz von sich. Vor anderen zusammenhängend zu sprechen, ist ihnen noch wenig vertraut. Lesen wird nicht gebraucht, Kneten haben sie schon gemacht.",
+  "lv": {
+   "vw": [
+    {
+     "t": "etwas mit Knete formen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "kurz einem Partnerkind zuhören",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "auf einen genannten Teil zeigen",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Wer leise spricht, spricht höflich."
+    },
+    {
+     "t": "Zeigen ist nicht nötig, die anderen sehen ja das Tier."
+    },
+    {
+     "t": "Man muss viel erzählen, damit es gut ist."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Ein Satz und Zeigen, auch nur zu zweit, für Basis",
+     "art": "diff"
+    },
+    {
+     "t": "Fragen und Geschichte für Erweitert",
+     "art": "diff"
+    },
+    {
+     "t": "Drei Satzanfänge mit Bildzeichen",
+     "art": "sprache"
+    },
+    {
+     "t": "Knete und Karten vor der Stunde verteilen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können vor ihrer Kleingruppe gut hörbar ihr Tier mit ein bis drei Sätzen vorstellen.",
+   "Die Schülerinnen und Schüler können als Zeigekind passend zum Gehörten auf die genannten Teile des Tieres zeigen.",
+   "Die Schülerinnen und Schüler können als Hörerin oder Hörer freundlich mit einem Lobsatz eine Rückmeldung formulieren."
+  ]
+ },
+ "blaetter": []
+}

@@ -10,7 +10,7 @@
   const L = () => window.PL;
   const SOZ = [["kl", "Plenum", "Plenum", "Klassenunterricht – die ganze Klasse gemeinsam"], ["ea", "Einzelarbeit", "EA"], ["pa", "Partnerarbeit", "PA"], ["ga", "Gruppenarbeit", "GA"]];
   const SOZ_NAME = Object.fromEntries(SOZ.map(([k, n]) => [k, n])), SOZ_KURZ = Object.fromEntries(SOZ.map(([k, , s]) => [k, s]));
-  const ORTE = ["Sitzkreis", "Halbkreis", "Kinositz", "am Platz", "Tischgruppen", "an Stationen", "draußen"];
+  const ORTE = ["Sitzkreis", "Halbkreis", "Kinositz", "am Platz", "Tischgruppen", "an Stationen", "im Schulhaus", "draußen"];
 
   /* Methoden (Handlungsmuster und Lernformen): [Name, kurze Beschreibung, vorgeschlagene Sozialform(en), Raum] */
   const METHODEN = [
@@ -27,24 +27,31 @@
       ["Stummer Impuls", "Bild, Gegenstand oder Wort wortlos zeigen", ["kl"]],
       ["Brainstorming", "Ideen sammeln, zunächst ohne Bewertung", ["kl"]],
       ["Blitzlicht", "jedes Kind äußert sich kurz in einem Satz", ["kl"], "Sitzkreis"],
+      ["Philosophisches Gespräch", "gemeinsam über eine offene Frage nachdenken und Gründe prüfen", ["kl"], "Sitzkreis"],
       ["Mathekonferenz", "Kinder vergleichen und besprechen ihre Lösungswege", ["ga"]]]],
     ["Selbsttätig arbeiten", [
       ["Aufgaben bearbeiten", "Arbeitsblatt, Buch oder Heft", ["ea"]],
       ["Versuch", "vermuten, ausprobieren, beobachten, auswerten", ["ga"]],
       ["Beobachten", "Lebewesen, Dinge oder Vorgänge genau betrachten", []],
       ["Erkunden", "Ort, Gegenstand oder Material untersuchen", []],
+      ["Lerngang", "die Klasse sucht einen Ort im Schulhaus oder draußen auf", ["kl"]],
+      ["Interview", "eine Person befragen, z. B. einen Gast", ["kl"]],
       ["Recherche", "Informationen in Büchern oder Medien suchen", []],
       ["Textarbeit", "Text lesen und erschließen", ["ea"]],
       ["Schreiben", "eigenen Text verfassen", ["ea"]],
       ["Zeichnen und Gestalten", "", []],
       ["Bauen und Werken", "", []],
       ["Lernspiel", "Inhalte spielerisch üben", []],
-      ["Rollenspiel", "Situation darstellen und nachspielen", ["ga"]]]],
+      ["Rollenspiel", "Situation darstellen und nachspielen", ["ga"]],
+      ["Standbild", "eine Szene mit dem Körper stellen, die anderen deuten sie", ["ga"]],
+      ["Singen und Musizieren", "Lied, Sprechgesang, Klanggeschichte", ["kl"]]]],
     ["Kooperative Lernformen", [
       ["Think-Pair-Share", "allein nachdenken, mit Partner austauschen, in der Klasse vorstellen", ["ea", "pa", "kl"]],
       ["Lerntempoduett", "wer fertig ist, tauscht sich mit dem nächsten fertigen Kind aus", ["ea", "pa"]],
       ["Partnerinterview", "sich gegenseitig befragen", ["pa"]],
       ["Kugellager", "Innen- und Außenkreis, Gesprächspartner wechseln", ["pa"]],
+      ["Vier Ecken", "Kinder stellen sich zu einer Antwort oder Meinung und tauschen sich dort aus", ["ga"]],
+      ["Gruppentausch", "zwei Gruppen tauschen Ergebnisse und prüfen sie", ["ga"]],
       ["Placemat", "erst allein ins eigene Feld, dann in der Mitte einigen", ["ea", "ga"]],
       ["Gruppenpuzzle", "Expertengruppen erarbeiten Teile, Stammgruppen setzen zusammen", ["ga"]],
       ["Galeriegang", "Gruppen betrachten nacheinander die Ergebnisse der anderen", ["ga"]]]],
@@ -149,6 +156,8 @@
       }
       x.methoden ||= []; x.ort ||= ""; x.kommentar ||= ""; x.kommentarAp ||= ""; x.medien ||= []; x.id ||= L().uid();
       delete x.sozial;
+      /* früher: Liste abgehakter Aspekte (Zahlen); jetzt je Aspekt Text oder true (nur abgehakt) */
+      if (x.auftrag?.length && x.auftrag.every(y => typeof y === "number")) { const an = new Set(x.auftrag); x.auftrag = AUFTRAG.map((_, i) => an.has(i) || ""); }
     }
     return p;
   }
@@ -159,6 +168,12 @@
   /* Jahrgänge der Klasse der Stunde (nur bei gemischter Klasse, sonst []) und Phasen „nur für Kl. 1“ (x.jg = ["1"], fehlt = alle) – Plan: plan/JAHRGANG_PLAN.md, Etappe 4 */
   const jgListe = p => { const PK = window.PlanKlassen, st = p?.klasse || (p?.kl && PK?.fuer(p.kl)?.stufe) || "", l = PK ? PK.stufenVon(st) : []; return l.length > 1 ? l : []; };
   const jgText = (x, p) => { const l = jgListe(p), a = (x.jg || []).filter(n => l.includes(+n)); return a.length && a.length < l.length ? "nur Kl. " + a.join("/") : ""; };
+  /* Teilgruppen einer Phase (Basis/Erweitert, Stationen, Rollen): x.teile = [{ n, t }]; für Ausgaben hinter der Kindertätigkeit */
+  const teileText = x => (x.teile || []).filter(y => y.n || y.t).map(y => [y.n, y.t].filter(Boolean).join(": "));
+  const kinderText = x => [x.kinder, ...teileText(x)].filter(Boolean).join("\n");
+  /* ausgeschriebene Arbeitsaufträge: „Was?“ zuerst */
+  const auftragListe = x => [6, 0, 1, 2, 3, 4, 5].filter(i => typeof x.auftrag?.[i] === "string" && x.auftrag[i].trim()).map(i => [AUFTRAG[i], x.auftrag[i]]);
+  const auftraegeHtml = p => { const { esc } = L(); return p.phasen.filter(x => auftragListe(x).length).map(x => `<div class="pl-auf"><b>${esc(x.phase)}</b><dl>${auftragListe(x).map(([n, t]) => `<dt>${esc(n)}</dt><dd>${esc(t)}</dd>`).join("")}</dl></div>`).join(""); };
   const neuePhase = (phase = "", min = 5) => ({ id: L().uid(), phase, min, lehrer: "", kinder: "", soz: [], ort: "", methoden: [], medien: [], kommentar: "", kommentarAp: "" });
 
   /* Tabelle für die Exporte: gleiche Spalten wie im Editor */
@@ -169,7 +184,7 @@
     let z = 0;
     const zeilen = p.phasen.map(x => {
       const von = z; z += +x.min || 0;
-      const w = { zeit: `${uhr(p.beginn, von)}\n${x.min} Min.`, phase: [x.phase, tzText(p, x), jgText(x, p)].filter(Boolean).join("\n"), lehrer: x.lehrer, kinder: x.kinder,
+      const w = { zeit: `${uhr(p.beginn, von)}\n${x.min} Min.`, phase: [x.phase, tzText(p, x), jgText(x, p)].filter(Boolean).join("\n"), lehrer: x.lehrer, kinder: kinderText(x),
         sozial: sozialText(x, sp.kurz), methode: x.methoden.join("\n"), medien: x.medien.map(m => m.name).join("\n"), kommentar: x.kommentar, kommentarAp: x.kommentarAp || "" };
       return sps.map(([k]) => w[k] || "");
     });
@@ -201,14 +216,15 @@
         <td class="sv-g"><button class="sv-zieh" data-tip="Ziehen zum Verschieben" aria-label="Verschieben">${IC.griff}</button></td>
         <td class="sv-z"><div class="sv-min"><button class="sv-step" data-step="-1" aria-label="Eine Minute weniger">−</button><input type="number" inputmode="numeric" min="1" max="240" value="${x.min}" data-f="min" aria-label="Minuten"><span>Min.</span><button class="sv-step" data-step="1" aria-label="Eine Minute mehr">+</button></div><small>${uhr(p.beginn, von)}–${uhr(p.beginn, von + (+x.min || 0))}</small></td>
         <td class="sv-ph"><div contenteditable="plaintext-only" class="sv-ph-n" spellcheck="false" data-f="phase" data-leer="Phase" role="textbox" aria-label="Phase">${esc(x.phase)}</div>${tz}${jg}</td>
-        <td class="sv-lk" data-l="${esc(lk)}"><div contenteditable="plaintext-only" data-f="lehrer" data-leer="${esc(lk)} …">${esc(x.lehrer)}</div>${S2 ? auftragKnopf(x) : ""}</td>
-        <td class="sv-ki" data-l="${esc(ki)}"><div contenteditable="plaintext-only" data-f="kinder" data-leer="${esc(ki)} …">${esc(x.kinder)}</div></td>
+        <td class="sv-lk" data-l="${esc(lk)}"><div contenteditable="plaintext-only" data-f="lehrer" data-leer="${esc(lk)} …">${esc(x.lehrer)}</div>${auftragKnopf(x)}</td>
+        <td class="sv-ki" data-l="${esc(ki)}"><div contenteditable="plaintext-only" data-f="kinder" data-leer="${esc(ki)} …">${esc(x.kinder)}</div>${x.teile?.length ? "" : `<button class="sv-7 sv-tl-neu" data-teileneu data-tip="Basis und Erweitert, Stationen, Rollen">${IC.plus}Gruppen</button>`}</td>
         <td class="sv-so" data-l="Sozialform" tabindex="0"><button class="sv-soz-k ${x.soz.length || x.ort ? "da" : ""}" data-sozwahl>${x.soz.length || x.ort ? esc(sozialText(x, true)) : `${IC.plus}<span>Sozialform</span>`}</button><div class="sv-soz">${soz}</div><button class="sv-ort ${x.ort ? "da" : ""}" data-ort>${x.ort ? esc(x.ort) : `${IC.plus}Raum`}</button></td>
         ${sp.methode ? `<td class="sv-mt" data-l="Methode" tabindex="0"><div class="sv-chips">${x.methoden.map((m, mi) => `<span class="sv-m" data-mi="${mi}"><span>${esc(m)}</span><button class="sv-m-weg" aria-label="Entfernen">${IC.weg}</button></span>`).join("")}<button class="pl-plus" data-methode data-tip="Methode wählen">${IC.plus}</button></div></td>` : ""}
         ${sp.medien ? `<td class="sv-me" data-l="Material" tabindex="0"><div class="pl-chips">${x.medien.map((m, mi) => L().chip(m, mi)).join("")}<button class="pl-plus" data-medium data-tip="Material hinzufügen">${IC.plus}</button></div></td>` : ""}
         ${sp.kommentar ? `<td class="sv-ko" data-l="${koName()}"><div contenteditable="plaintext-only" data-f="kommentar" data-leer="${koLeer}">${esc(x.kommentar)}</div></td>` : ""}
         ${sp.kommentarAp ? `<td class="sv-ko" data-l="Allgemeinpädagogischer Kommentar"><div contenteditable="plaintext-only" data-f="kommentarAp" data-leer="z. B. Motivation aufbauen …">${esc(x.kommentarAp || "")}</div></td>` : ""}
         <td class="sv-ak"><button class="sv-m-nur" data-schieb="-1" aria-label="Nach oben">${IC.hoch}</button><button class="sv-m-nur" data-schieb="1" aria-label="Nach unten">${IC.runter}</button><button data-kopie data-tip="Duplizieren" aria-label="Duplizieren">${IC.kopie}</button><button data-weg data-tip="Entfernen" aria-label="Entfernen">${IC.muell}</button><button class="sv-m-nur sv-fertig" data-auf>Fertig</button></td></tr>
+        ${x.teile?.length ? `<tr class="sv-tl ${offen === x.id ? "offen" : ""}" data-tl="${i}"><td colspan="${spaltenZahl}"><div class="sv-teile">${x.teile.map((y, j) => `<div class="sv-teil" data-j="${j}"><div contenteditable="plaintext-only" class="sv-teil-n" data-tf="n" data-leer="Gruppe">${esc(y.n)}</div><div contenteditable="plaintext-only" data-tf="t" data-leer="Was tut diese Gruppe?">${esc(y.t)}</div><button class="sv-m-weg" data-teilweg aria-label="Gruppe entfernen">${IC.weg}</button></div>`).join("")}<button class="pl-plus" data-teilplus aria-label="Gruppe hinzufügen" data-tip="Gruppe">${IC.plus}</button></div></td></tr>` : ""}
         <tr class="sv-zw" data-nach="${i}"><td colspan="${spaltenZahl}"><button data-einfuegen="${i}" aria-label="Phase einfügen">${IC.plus}</button></td></tr>`;
     };
     const kopf = [["sv-g", ""], ["sv-z", "Zeit"], ["sv-ph", "Phase"], ["", lk], ["", ki], ["sv-so", "Sozialform", "Plenum, Einzel-, Partner- oder Gruppenarbeit"],
@@ -220,8 +236,9 @@
       <tbody>${p.phasen.map(zeile).join("")}</tbody></table></div>
       <div class="sv-fuss"><button class="pl-klein" id="svNeu">${IC.plus}Phase</button>${S2 ? pruefpunkte(p, meta) : ""}</div>`;
   }
-  /* Vollständiger Arbeitsauftrag: 7 Aspekte zum Abhaken (Fachseminar Mathematik, S. 15) */
-  const auftragKnopf = x => { const n = (x.auftrag || []).length; return `<button class="sv-7 ${n && n < 7 ? "teil" : n === 7 ? "voll" : ""}" data-auftrag data-tip="Vollständiger Arbeitsauftrag (7 Aspekte)">${n ? n + "/7" : "7"}</button>`; };
+  /* Vollständiger Arbeitsauftrag: 7 Aspekte zum Ausschreiben oder Abhaken (Fachseminar Mathematik, S. 15) */
+  const auftragZahl = x => (x.auftrag || []).filter(Boolean).length;
+  const auftragKnopf = x => { const n = auftragZahl(x); return `<button class="sv-7 ${n && n < 7 ? "teil" : n === 7 ? "voll" : ""}" data-auftrag data-tip="Vollständiger Arbeitsauftrag (7 Aspekte)">Auftrag${n ? ` ${n}/7` : ""}</button>`; };
   /* Prüfpunkte nach den Hinweisen des Studienseminars */
   function pruefpunkte(p, meta) {
     const { esc, sLink } = L(), f = fachVon(p), ph = p.phasen.filter(x => norm(x.phase) || +x.min), aus = [];
@@ -276,6 +293,7 @@
       fuss.onclick = haken; fuss.onkeydown = e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); haken(e); } }; }
     const zeileVon = e => { const tr = e.target.closest("tr[data-i]"); return tr ? [+tr.dataset.i, p.phasen[+tr.dataset.i], tr] : [-1]; };
     tb.oninput = e => {
+      const tf = e.target.dataset.tf; if (tf) { p.phasen[+e.target.closest("[data-tl]").dataset.tl].teile[+e.target.closest("[data-j]").dataset.j][tf] = e.target.innerText.trim(); S.aendern(); return; }
       const f = e.target.dataset.f, [, x, tr] = zeileVon(e); if (!f || !x) return;
       if (f === "min") { x.min = Math.max(0, Math.round(+e.target.value) || 0); S.aendern(); zeitNachziehen(); return; }
       x[f] = e.target.isContentEditable ? e.target.innerText.trim() : e.target.value;
@@ -286,7 +304,12 @@
       const [i, x] = zeileVon(e), nimm = a => e.target.closest(`[data-${a}]`);
       let b;
       if ((b = nimm("einfuegen"))) { const n = +b.dataset.einfuegen, np = neuePhase("", 5); p.phasen.splice(n + 1, 0, np); offen = np.id; geaendert(true); fokus(n + 1, "phase"); return; }
+      const tl = e.target.closest("[data-tl]"); if (tl) { const y = p.phasen[+tl.dataset.tl];
+        if (nimm("teilplus")) { y.teile.push({ n: "", t: "" }); geaendert(true); L().$$(`[data-tl="${tl.dataset.tl}"] .sv-teil-n`, S.sec).at(-1)?.focus(); }
+        else if (nimm("teilweg")) { y.teile.splice(+e.target.closest("[data-j]").dataset.j, 1); if (!y.teile.length) delete y.teile; geaendert(true); }
+        return; }
       if (!x) return;
+      if (nimm("teileneu")) { teileWaehlen(nimm("teileneu"), x, i); return; }
       if (nimm("auf")) { offen = offen === x.id ? null : x.id; neu(); if (offen) { const tr = L().$$("tbody tr[data-i]", S.sec)[i]; tr?.scrollIntoView({ block: "start", behavior: "smooth" }); } return; }
       if ((b = nimm("step"))) { x.min = Math.max(1, Math.min(240, (+x.min || 0) + +b.dataset.step)); L().$('[data-f="min"]', b.closest("tr")).value = x.min; S.aendern(); zeitNachziehen(); return; }
       if ((b = nimm("schieb"))) { const j = i + +b.dataset.schieb; if (j < 0 || j >= p.phasen.length) return; p.phasen.splice(j, 0, p.phasen.splice(i, 1)[0]); geaendert(true); return; }
@@ -439,13 +462,22 @@
       pp.onclick = e => { const b = e.target.closest("[data-m]"); if (b) nimm(b.dataset.m); if (e.target.closest("#svMFrei")) nimm(inp.value.trim()); };
     });
   }
+  function teileWaehlen(knopf, x, i) {
+    const { pop, esc } = L(), V = [["Basis", "Erweitert"], ["Station 1", "Station 2", "Station 3"], ["Halbe Klasse A", "Halbe Klasse B"], ["Gruppe 1", "Gruppe 2"]];
+    pop(knopf, `<div class="pl-pop-titel">Nicht alle tun dasselbe</div>${V.map((v, j) => `<button class="pl-pop-eintrag" data-v="${j}">${esc(v.join(" · "))}</button>`).join("")}`, pp => {
+      pp.onclick = e => { const b = e.target.closest("[data-v]"); if (!b) return; x.teile = V[+b.dataset.v].map(n => ({ n, t: "" })); pp.remove(); geaendert(true); L().$(`[data-tl="${i}"] [data-tf="t"]`, S.sec)?.focus(); };
+    });
+  }
   function auftragWaehlen(knopf, x) {
-    const { pop, esc } = L();
+    const { pop, esc } = L(), wert = i => x.auftrag?.[i] || "";
     pop(knopf, `<div class="pl-pop-titel sv-pop-k">Arbeitsauftrag${L().sLink("ref-ma-fachseminar-1", "15", "Fachseminar Mathematik: vollständige Arbeitsaufträge/Instruktionen beinhalten folgende 7 Aspekte")}</div>
-      ${AUFTRAG.map((a, i) => `<label class="sv-sch sv-7z"><input type="checkbox" data-a="${i}" ${(x.auftrag || []).includes(i) ? "checked" : ""}><span></span>${i + 1}. ${esc(a)}</label>`).join("")}`, pp => {
+      ${[6, 0, 1, 2, 3, 4, 5].map(i => `<div class="sv-7z"><label class="sv-sch"><input type="checkbox" data-a="${i}" ${wert(i) ? "checked" : ""}><span></span>${esc(AUFTRAG[i])}</label><textarea rows="1" data-at="${i}" aria-label="${esc(AUFTRAG[i])}">${esc(typeof wert(i) === "string" ? wert(i) : "")}</textarea></div>`).join("")}`, pp => {
       pp.classList.add("sv-pop-7");
-      pp.onchange = e => { const i = +e.target.dataset.a; const l = new Set(x.auftrag || []); e.target.checked ? l.add(i) : l.delete(i); x.auftrag = [...l].sort(); S.aendern();
-        const b = knopf, n = x.auftrag.length; b.textContent = n ? n + "/7" : "7"; b.className = `sv-7 ${n && n < 7 ? "teil" : n === 7 ? "voll" : ""}`; };
+      const hoehe = t => { t.style.height = "auto"; t.style.height = t.scrollHeight + 2 + "px"; }; L().$$("textarea", pp).forEach(hoehe);
+      const setze = (i, w) => { const l = AUFTRAG.map((_, j) => j === i ? w : wert(j)); if (l.some(Boolean)) x.auftrag = l; else delete x.auftrag; S.aendern();
+        const n = auftragZahl(x); knopf.textContent = "Auftrag" + (n ? ` ${n}/7` : ""); knopf.className = `sv-7 ${n && n < 7 ? "teil" : n === 7 ? "voll" : ""}`; };
+      pp.oninput = e => { const i = e.target.dataset.at; if (i == null) return; hoehe(e.target); setze(+i, e.target.value.trim()); pp.querySelector(`[data-a="${i}"]`).checked = !!e.target.value.trim(); };
+      pp.onchange = e => { const i = e.target.dataset.a; if (i == null) return; const t = pp.querySelector(`[data-at="${i}"]`); if (e.target.checked) { setze(+i, t.value.trim() || true); if (!t.value.trim()) t.focus(); } else { t.value = ""; hoehe(t); setze(+i, ""); } };
     });
   }
   /* Phasennamen: HSK-Begriffe (Sachunterricht/Schulgarten) gruppiert, sonst die Phasen der Fach-Vorlagen und die allgemeinen */
@@ -583,5 +615,5 @@
     setTimeout(weg, 6000);
   }
 
-  window.PlanungVerlauf = { zeigen, dauerGeaendert, skalieren, migrieren, sozialText, artikulation, neuePhase, art, SOZ_NAME, METHODE };
+  window.PlanungVerlauf = { kinderText, auftragListe, auftraegeHtml, zeigen, dauerGeaendert, skalieren, migrieren, sozialText, artikulation, neuePhase, art, SOZ_NAME, METHODE };
 })();

@@ -1,0 +1,498 @@
+{
+ "thema": "werken/ton",
+ "titel": "Wurst auf Wurst: Höher bauen, als eine Daumenschale reicht",
+ "kurz": "Die Kinder vergleichen gestapelte und verstrichene Ringe, bauen aus Tonwürsten einen Stiftebecher und messen, wie Ton beim Trocknen schrumpft.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Die Aufbaumethode anwenden, um einen haltbaren Stiftebecher zu bauen, und das Schrumpfen messen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-we-g4",
+    "t": "technische Probleme analysieren und lösen,"
+   }
+  },
+  "kinderziel": "Ich baue aus Tonwürsten einen Becher, dessen Wand zusammenhält.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Vergleich von zwei Probetürmen",
+     "mass": "mit dem Wort verstreichen",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum nur verstrichene Ringe zusammenhalten"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "daw": "erkunden",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Zeigen auf die Fuge und dem Satzanfang",
+     "erw": "mit einer Übertragung auf die eigene Becherwand"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit dem Bauplan auf dem Blatt",
+     "mass": "nachvollziehbar",
+     "inhalt": "Form, Boden und Zahl der Lagen für einen eigenen Becher",
+     "op": "planen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "II",
+    "daw": "planen",
+    "diff": {
+     "an": true,
+     "basis": "mit gerader Form, Bodenschablone und vier Würsten",
+     "erw": "mit bauchiger Form und versetzten Ringen in der Skizze"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "aus Bodenscheibe und daumendicken Würsten",
+     "mass": "mit innen und außen verstrichenen Lagen",
+     "inhalt": "einen Stiftebecher",
+     "op": "aufbauen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "daw": "ausfuehren",
+    "diff": {
+     "an": true,
+     "basis": "mit vier dickeren Würsten",
+     "erw": "mit sechs Lagen und einer Ausbauchung"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Schwundstreifen mit dem Lineal",
+     "mass": "auf den Millimeter genau",
+     "inhalt": "die Länge der Ritzlinie",
+     "op": "messen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "I",
+    "daw": "erkunden",
+    "diff": {
+     "an": true,
+     "basis": "mit angelegtem Lineal und Partnerhilfe",
+     "erw": "mit dem Ausrechnen des Unterschieds und einem Vergleich im Tisch"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach dem Bauen",
+     "mass": "mit Hilfe der drei Prüffragen",
+     "inhalt": "den eigenen Becher und den eines Partnerkindes",
+     "op": "beurteilen"
+    },
+    "th": [
+     "selbst",
+     "sozial"
+    ],
+    "ab": "III",
+    "daw": "praesentieren",
+    "diff": {
+     "an": true,
+     "basis": "mit Ankreuzen am Tisch: hält, steht, Rand",
+     "erw": "mit einem Verbesserungsvorschlag und Begründung"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Zwei Türme",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Beobachten",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Stellt zwei frisch gebaute Türme aus je drei Ringen auf: Turm A nur gestapelt, Turm B innen und außen verstrichen.\nFragt: „Beide sehen ähnlich aus. Was passiert, wenn ich am oberen Ring ziehe?“ Sammelt Vermutungen.\nHebt bei A, dann bei B den oberen Ring an.\nFragt: „Was wurde bei B gemacht? Woran sieht man es?“",
+    "kinder": "Vermuten und begründen.\nBeobachten: Bei A geht der Ring ab, bei B nicht.\nErklären: „Bei B ist Ton in die Fuge gestrichen.“\nSchreiben die Beobachtung in Aufgabe 1.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "2 Probetürme A und B"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Ein handfester Unterschied zeigt, warum die Fuge verstrichen werden muss. Die Kinder finden die Regel selbst, bevor sie sie anwenden."
+   },
+   {
+    "phase": "Planen mit Skizze",
+    "min": 8,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Zeigt: Bodenscheibe mit 8 cm Durchmesser, Würste so dick wie dein Daumen.\nSagt: „Zeichne deinen Becher. Wie viele Lagen brauchst du?“\nErklärt Basis: gerade Form, Schablonenkreis, vier Würste. Erweitert: bauchige Form, Ringe nach außen und innen versetzt.\nFragt: „Wo wird dein Becher am schwächsten sein?“",
+    "kinder": "Zeichnen eine Skizze und notieren die Zahl der Lagen.\nZeigen dem Partnerkind: „Hier wird es eng.“\nEntscheiden sich für die gerade oder die bauchige Form.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Kreisschablone 8 cm"
+     }
+    ],
+    "kommentar": "Die Skizze zwingt zur Entscheidung vor dem Formen. Die Frage nach der Schwachstelle lenkt den Blick auf die Fugen.",
+    "auftrag": [
+     "8 Minuten",
+     "Zeichne deinen Becher und lege die Lagen fest.",
+     "Allein, dann Austausch zu zweit",
+     "Kreisschablone, Becher als Vorbild",
+     "Fertig, wenn Skizze und Lagenzahl stehen.",
+     "Partnerkind fragt: Wo verstreichst du?",
+     "Skizze auf dem Blatt"
+    ]
+   },
+   {
+    "phase": "Vormachen: Boden, Wurst, verstreichen",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Vormachen",
+     "Beobachten"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Drückt eine Bodenscheibe flach, etwa 1 cm dick, schneidet sie nach der Schablone.\nRollt mit flachen Fingern eine daumendicke Wurst, legt sie auf den Rand.\nStreicht innen von der Wurst nach unten, dann außen nach unten. Sagt: „Wurst verschwindet in Wurst.“\nZeigt: Riss oder trockene Stelle mit nassen Fingern.",
+    "kinder": "Schauen zu und zeigen in der Luft die Streichrichtung.\nWiederholen die Reihenfolge: Boden, Wurst, innen, außen.\nFragen nach, was bei Rissen hilft.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Vorführplatz, Ton, Schablone, Modellierholz, Wasserschälchen"
+     }
+    ],
+    "kommentar": "Die Bewegung des Verstreichens ist schwer zu erklären, aber leicht zu zeigen. Ein kurzes Vormachen spart lange Korrekturen."
+   },
+   {
+    "phase": "Aufbauen",
+    "min": 35,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Gibt Ton und Werkzeug aus.\nGeht reihum und fragt: „Ist diese Fuge innen noch zu sehen?“\nNach der zweiten Lage: „Dreht den Becher und prüft die Außenseite.“\nBei Erweiterung: „Wird die Wand beim Ausbauchen dünn?“\nWer früher fertig ist, drückt ein Muster ein oder glättet mit nassen Händen.",
+    "kinder": "Formen den Boden, rollen Würste, legen Lage für Lage und streichen innen und außen.\nPartnerkind fährt mit dem Finger innen über die Fuge.\nVerbessern Risse mit feuchten Fingern.\nZeichnen Muster oder glätten.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Kind Ton, Unterlage, Modellierholz, Schablone, Wasserschälchen"
+     }
+    ],
+    "kommentar": "Die Aufgabe ist groß genug zum Üben vieler Lagen. Nach jeder Lage zu prüfen verhindert, dass Fehler unsichtbar eingebaut werden.",
+    "auftrag": [
+     "35 Minuten",
+     "Baue deinen Becher Lage für Lage und verstreiche jede Fuge.",
+     "Allein, das Partnerkind prüft nach jeder zweiten Lage",
+     "Skizze, Schablone, Vormachen",
+     "Fertig, wenn keine Fuge mehr sichtbar ist und der Becher steht.",
+     "Fahre innen und außen mit dem Finger über die Wand.",
+     "Stiftebecher"
+    ]
+   },
+   {
+    "phase": "Schwundstreifen anlegen",
+    "min": 12,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Selbstkontrolle"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Teilt je Kind einen Streifen Ton (etwa 12 × 3 cm, 1 cm dick) aus.\nMacht vor: Lineal flach auflegen, bei 0 und bei 100 mm je einen Querstrich ritzen, dazwischen eine gerade Linie.\nSagt: „Ritzt eure Zeichen ein. Vermutet: Wie lang ist die Linie in einer Woche?“",
+    "kinder": "Messen und ritzen, das Partnerkind kontrolliert mit dem Lineal.\nSchreiben Zeichen und Vermutung auf.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Kind 1 Tonstreifen, Lineal, Modellierholz"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Die Messung macht das unsichtbare Schrumpfen zu einer Zahl. Die Vermutung zuvor sorgt dafür, dass das Nachmessen interessiert.",
+    "auftrag": [
+     "12 Minuten",
+     "Ritze eine Linie von genau 100 mm.",
+     "Allein, Kontrolle zu zweit",
+     "Lineal und Vormachen",
+     "Fertig, wenn Linie, Zeichen und Vermutung da sind.",
+     "Miss noch einmal nach.",
+     "Schwundstreifen"
+    ]
+   },
+   {
+    "phase": "Aufräumen",
+    "min": 10,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     5
+    ],
+    "lehrer": "Stellt ein Trockenbrett an einen zugfreien Platz.\nVerteilt Dienste: Ton in die Kiste, Werkzeug wässern, Tische nass wischen.\nSagt: „Die Becher bleiben auf ihrer Unterlage.“",
+    "kinder": "Tragen Becher und Streifen auf das Brett, mit Namen.\nErledigen den Dienst, waschen und eincremen die Hände.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Trockenbrett, Eimer, Lappen, luftdichte Kiste, Hautcreme"
+     }
+    ],
+    "kommentar": "Das Aufräumen mit festen Diensten hält den Raum sicher. Der zugfreie Platz schützt die Becher vor Rissen."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     5
+    ],
+    "lehrer": "Fragt: „Prüft euren Becher mit dem Partnerkind: Hält die Wand? Steht er? Ist der Rand gleich hoch?“\nFragt: „Was würdest du beim nächsten Becher anders machen?“\nKündigt an: In einer Woche messen wir nach und lösen Aufgabe 3.",
+    "kinder": "Prüfen und nennen eine Stelle, die sie verbessern würden.\nAntworten: „Ich verstreiche früher.“\nLegen das Blatt in die Mappe.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Prüffragen an der Tafel"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Die drei Prüffragen beziehen sich auf die Funktion. Das Nachmessen gibt der Stunde eine Fortsetzung."
+   }
+  ],
+  "material": "Je Kind: etwa 900 g Ton (insgesamt drei Stränge zu je 10 kg), Unterlage, Modellierholz oder Stäbchen, Blatt, Lineal mit mm-Einteilung, Tonstreifen (etwa 100 g zusätzlich)\nJe Paar: Wasserschälchen, Schwämmchen\nJe Tischgruppe: Kreisschablone 8 cm Durchmesser (Basis: Schablone zum Anlegen beim Boden)\nLehrkraft: 2 Probetürme A (nur gestapelt) und B (verstrichen) aus je drei Ringen, Vorführton, ein fertiger Becher\nAufräumen: Trockenbrett, Eimer, Lappen, luftdichte Kiste, feuchte Tücher, Hautcreme\nVorher ausprobieren: Probetürme bauen und prüfen, dass der obere Ring bei A abgeht und bei B nicht. Einen Teststreifen eine Woche vorher anlegen: Die Linie muss messbar kürzer geworden sein.",
+  "notizen": "Didaktischer Schwerpunkt\n– Aufbauen aus Würsten: Jede Lage wird innen und außen mit der darunter verstrichen.\n– Ton wird beim Trocknen kleiner. Die Messung macht das sichtbar.\nAblauf\n– Die Türme unmittelbar vor der Stunde bauen und abdecken.\n– Nach etwa einer Woche 5 Minuten nachmessen: Linie messen, Unterschied ausrechnen, Aufgabe 3 beantworten.\n– Becher sind ungebrannt nur für Stifte, nicht für Wasser.\nDifferenzierung\n– Basis: gerader Becher mit vier dickeren Würsten, Schablone für den Boden.\n– Erweitert: bauchige Form mit versetzten Ringen, vorher als Skizze geplant.\n– Sprache: Wörter Wurst, Bodenscheibe, verstreichen, Fuge, schrumpfen an der Tafel.\nSicherheit\n– Modellierhölzer beim Weitergeben mit dem stumpfen Ende zuerst.\n– Heruntergefallenen Ton aufheben und feucht wischen, nicht trocken kehren.\n– Offene Stellen an den Händen mit Handschuhen schützen. Nach der Arbeit waschen und eincremen.\nWenn die Zeit knapp wird\n– Becher mit nur vier Lagen abschließen.\n– Die Prüffragen nur am eigenen Becher beantworten.",
+  "sachanalyse": "Aufbaumethode\n– Für das Aufbauen rollt man den Ton zu etwa daumendicken Würsten [[dgk 11]]\n– Die erste Wurst wird mit der Bodenscheibe fest verstrichen, jede weitere mit der darunter [[dgk 11]]\n– Vor dem Trocknen glätten nasse Hände die Wand, danach ein trockener Schwamm oder feines Schleifpapier [[dgk 11]]\n– Das Wasser um die Tonplättchen macht sie verschiebbar und hält die Masse zusammen [[dgk 7]]\nTrocknen und Schrumpfen\n– Beim Trocknen schrumpft der Ton spürbar in seinen Maßen [[dgk 8]]\n– Sand oder Schamotte verringern das Schrumpfen, machen den Ton aber weniger formbar [[dgk 8]]\n– Zum Trocknen kommen die Stücke in einen warmen Raum, der zugfrei gelüftet wird [[dgk 16]]\n– Einseitige Zugluft trocknet ungleich und führt zu Rissen [[dgk 16]]\n– Getrocknete Stücke lassen sich noch mit Schleifpapier nachbearbeiten oder gravieren [[dgk 16]]",
+  "lernvoraussetzungen": "Die Kinder haben Ton schon gerollt oder gedrückt, das Aufbauen aus Würsten ist neu. Sie können mit dem Lineal in cm messen, das Messen in mm üben sie erst.",
+  "lv": {
+   "vw": [
+    {
+     "t": "mit dem Lineal in mm messen",
+     "kb": "methode",
+     "tz": [
+      4
+     ]
+    },
+    {
+     "t": "eine einfache Skizze zeichnen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "Ton rollen und drücken",
+     "kb": "sach",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "sich gegenseitig ehrlich und freundlich Rückmeldung geben",
+     "kb": "selbst",
+     "tz": [
+      5
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Die Würste halten von allein, wenn man sie fest aufeinanderlegt."
+    },
+    {
+     "t": "Ton bleibt beim Trocknen gleich groß."
+    },
+    {
+     "t": "Glatt außen heißt auch innen fest."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Schablonenkreis und dickere Würste für Kinder mit Unterstützungsbedarf",
+     "art": "diff"
+    },
+    {
+     "t": "Bauchige Form für schnelle und sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Ton portionieren, Türme vorbereiten und abdecken",
+     "art": "material"
+    },
+    {
+     "t": "Fachwörter mit Beispielen am Ton zeigen",
+     "art": "sprache"
+    },
+    {
+     "t": "Nachmesstermin in den Wochenplan eintragen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können am Vergleich von zwei Probetürmen mit dem Wort verstreichen begründen, warum nur verstrichene Ringe zusammenhalten.",
+   "Die Schülerinnen und Schüler können mit dem Bauplan auf dem Blatt nachvollziehbar Form, Boden und Zahl der Lagen für einen eigenen Becher planen.",
+   "Die Schülerinnen und Schüler können aus Bodenscheibe und daumendicken Würsten mit innen und außen verstrichenen Lagen einen Stiftebecher aufbauen.",
+   "Die Schülerinnen und Schüler können am Schwundstreifen mit dem Lineal auf den Millimeter genau die Länge der Ritzlinie messen.",
+   "Die Schülerinnen und Schüler können nach dem Bauen mit Hilfe der drei Prüffragen den eigenen Becher und den eines Partnerkindes beurteilen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Aufbau-Protokoll",
+   "s": {
+    "titel": "Wurst auf Wurst: Mein Protokoll",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "typ": "aufgabe",
+     "anw": "Turmprobe: Was passiert beim Anheben?",
+     "loesung": "Beim gestapelten Turm lässt sich der obere Ring abheben. Beim verstrichenen Turm hängen die Ringe zusammen.",
+     "niveau": 0,
+     "z": 2,
+     "lin": ""
+    },
+    {
+     "typ": "bild",
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20660%20330%22%20width=%22660%22%20height=%22330%22%20font-family=%22Arial,%20sans-serif%22%3E%3Crect%20x=%224%22%20y=%224%22%20width=%22652%22%20height=%22322%22%20rx=%228%22%20fill=%22%23fff%22%20stroke=%22%23888%22%20stroke-width=%222%22/%3E%3Ctext%20x=%2220%22%20y=%2232%22%20font-size=%2220%22%20text-anchor=%22start%22%20fill=%22%23222%22%20font-weight=%22bold%22%3EMeine%20Skizze:%20So%20soll%20mein%20Becher%20aussehen.%3C/text%3E%3C/svg%3E",
+     "ratio": 0.5,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": ""
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Schwundstreifen: Deine Ritzlinie ist genau 100 mm lang.",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": ""
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Wann?",
+       "Länge in mm"
+      ],
+      [
+       "heute, feucht",
+       "100"
+      ],
+      [
+       "meine Vermutung, trocken",
+       ""
+      ],
+      [
+       "nachgemessen, trocken",
+       ""
+      ],
+      [
+       "Unterschied",
+       ""
+      ]
+     ],
+     "zl": 5,
+     "sp": 2,
+     "kopf": true,
+     "zh": 10,
+     "align": "links",
+     "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "grau",
+     "kopfSp": true
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Nach dem Nachmessen: Warum ist die Linie jetzt anders?",
+     "loesung": "Beim Trocknen verdunstet das Wasser. Der Ton wird kleiner, die Linie kürzer.",
+     "niveau": 0,
+     "z": 2,
+     "lin": ""
+    }
+   ]
+  }
+ ]
+}

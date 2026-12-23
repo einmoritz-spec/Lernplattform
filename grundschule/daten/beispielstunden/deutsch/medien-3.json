@@ -1,0 +1,373 @@
+{
+ "thema": "deutsch/medien",
+ "titel": "Nur die Nase! Was ein Foto zeigt und was es weglässt",
+ "kurz": "Mit Papprahmen und Kamera entdecken die Kinder, dass ein Bild nur einen Teil zeigt, und üben, vor dem Fotografieren zu fragen.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "quellenThemen": [
+  "deutsch/bilderbuch"
+ ],
+ "plan": {
+  "grobziel": "Eigene Bilder gestalten und sich über das Sehen und Deuten von Bildern austauschen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+   "quelle": {
+    "id": "th26-d-mediennutzen",
+    "t": "sich mit anderen über Wahrnehmung, Deutung und Bewertung austauschen und dabei Fachbegriffe nutzen"
+   }
+  },
+  "grobziel2": "Im Gespräch eine Bitte höflich vortragen und auf Gehörtes und Gesehenes reagieren",
+  "grobMeta2": {
+   "th": [
+    "sozial",
+    "sach"
+   ],
+   "kb": "Sprechen",
+   "quelle": {
+    "id": "th26-d-3",
+    "t": "auf Gehörtes/Gesehenes reagieren und Verstehen bzw. Nichtverstehen zum Ausdruck bringen"
+   }
+  },
+  "kinderziel": "Heute machen wir Rätselbilder und fragen vorher, ob wir dürfen.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit dem Papprahmen",
+     "mass": "gezielt",
+     "inhalt": "einen Teil eines Dings als Rätsel",
+     "op": "auswählen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+    "diff": {
+     "an": true,
+     "basis": "mit einem einzelnen Teil, den es ganz nah zeigt",
+     "erw": "mit zwei Ansichten derselben Spielfiguren, die Verschiedenes erzählen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "vor jedem Bild von einem Menschen",
+     "mass": "höflich",
+     "inhalt": "um Erlaubnis",
+     "op": "bitten"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "I",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satz „Darf ich?“",
+     "erw": "mit dem Satz „Darf ich dich fotografieren?“ und einer Antwort auf ein Nein"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am eigenen Rätselbild",
+     "mass": "verständlich",
+     "inhalt": "",
+     "op": "sagen",
+     "nach": "was man sieht und was fehlt"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satz „Man sieht nur …“",
+     "erw": "mit einem Vergleich der beiden Bilder: allein oder mit allen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Raten der Bilder der anderen",
+     "mass": "freundlich",
+     "inhalt": "eine Vermutung mit einem Grund",
+     "op": "nennen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "II",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satz „Ich glaube, das ist …“",
+     "erw": "mit „weil ich … sehe“"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Was versteckt sich da?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Zeigt das erste Foto: nur die Nase des Kuscheltiers, groß und ganz nah. Wartet.\nSagt: „Rätselt. Was ist das?“ und lässt drei Vermutungen mit „Ich glaube …“ nennen.\nZeigt das zweite Foto mit dem ganzen Tier und holt das Kuscheltier dazu.\nFragt: „Warum haben wir uns geirrt?“\nSagt: „Heute macht ihr selbst solche Rätselbilder.“",
+    "kinder": "Schauen und vermuten: „Ein Stein!“, „Ein Knopf!“\nRufen beim zweiten Foto: „Das ist ja der Bär!“\nErklären: „Man hat nur die Nase gesehen.“\nFreuen sich auf das Rätseln.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "zwei Fotos desselben Kuscheltiers (nur Nase, ganz), groß am Bildschirm oder als A4-Druck, das Kuscheltier"
+     }
+    ],
+    "kommentar": "Der Irrtum macht erlebbar, was am Ende behalten werden soll: Ein Bild zeigt nur einen Teil.",
+    "kommentarAp": "Raten ist erlaubt und niemand liegt blamiert falsch. Das Kuscheltier schafft Nähe."
+   },
+   {
+    "phase": "Rahmenforschen",
+    "min": 9,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Vormachen",
+     "Erkunden"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Macht vor: Hält den Rahmen ganz nah an den Tafelschwamm, ein Kind schaut durch und rät. Geht dann weit weg: „Und jetzt?“\nZeigt das Bildzeichen: Auge am Rahmen heißt schauen, Mund heißt raten.\nSagt: „Ein Kind sucht, das andere rät. Dann tauscht ihr.“\nGeht herum und fragt: „Was sieht man jetzt nicht mehr?“",
+    "kinder": "Schauen beim Vormachen zu und rufen: „Jetzt erkennt man es!“\nSuchen ein Ding im Raum und halten den Rahmen ganz nah davor.\nLassen das Partnerkind durchschauen und raten.\nGehen ein paar Schritte zurück und zeigen das Ganze.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Kind 1 Papprahmen"
+     }
+    ],
+    "kommentar": "Nah und fern mit dem eigenen Körper auszuprobieren zeigt, dass der Mensch hinter dem Rahmen entscheidet, was zu sehen ist.",
+    "kommentarAp": "Zu zweit mit klarem Wechsel kommt jedes Kind schnell ins Tun. Bewegung im Raum ist erwünscht.",
+    "auftrag": [
+     "9 Minuten",
+     "Such ein Ding und lass dein Partnerkind durch den Rahmen raten.",
+     "Zu zweit",
+     "Bildzeichen Auge und Mund",
+     "Fertig, wenn beide einmal gesucht und einmal geraten haben.",
+     "Geh zurück und zeig das ganze Ding.",
+     "Rahmenrätsel"
+    ]
+   },
+   {
+    "phase": "Die Frage-Regel",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Rollenspiel",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Hält den Rahmen vor das eigene Gesicht eines freiwilligen Kindes, ohne zu fragen, und stoppt sofort: „Halt. Was habe ich vergessen?“\nMacht es richtig: „Darf ich dich fotografieren?“ Wartet auf die Antwort.\nZeigt die Stopphand: „Nein ist in Ordnung. Niemand muss erklären, warum.“\nLässt zwei, drei Paare üben, eines mit Nein.\nSagt: „Heute fotografiert ihr nur Dinge.“",
+    "kinder": "Antworten: „Du musst erst fragen!“\nÜben die Frage und antworten Ja oder mit der Stopphand Nein.\nAntworten auf ein Nein: „Okay“, und drehen den Rahmen weg.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "ein Papprahmen"
+     }
+    ],
+    "kommentar": "Die Regel wird geübt, bevor die erste Kamera läuft. So gilt sie von Anfang an, auch wenn heute nur Dinge fotografiert werden.",
+    "kommentarAp": "Kinder erleben, dass ihr Nein zählt. Das stärkt jedes einzelne Kind."
+   },
+   {
+    "phase": "Fotowerkstatt",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Lernwerkstatt",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Gibt jeder Vierergruppe ein Tablet. Zwei Kinder fotografieren, zwei suchen mit dem Rahmen ihr Ding aus.\nZeigt die zwei Bilder: erst das Rätsel ganz nah, dann die Lösung von weiter weg.\nGibt dem erweiterten Paar die Spielfiguren: „Mach ein Bild, auf dem der Bär allein ist, und eins, auf dem er bei allen ist.“\nRuft nach 6 Minuten: „Wechsel!“\nFragt an den Tischen: „Sag mir: Was fehlt auf deinem Bild?“",
+    "kinder": "Suchen zu zweit ein Ding und wählen mit dem Rahmen das Teil.\nFotografieren Rätselbild und Lösungsbild, abwechselnd drückt jedes Kind.\nBauen die Figuren auf und machen „allein“ und „mit allen“.\nSagen: „Man sieht nur den Henkel.“\nTauschen die Rollen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 Tablet und 5 Spielfiguren, je Kind 1 Papprahmen"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Jedes Paar macht selbst die Wahl des Ausschnitts. Das zweite Bild zwingt dazu, das Ganze mitzudenken.",
+    "kommentarAp": "Feste Paare innerhalb der Gruppe vermeiden Streit um das Tablet. Wer wartet, hat mit dem Rahmen eine eigene Aufgabe.",
+    "auftrag": [
+     "12 Minuten",
+     "Mach ein Rätselbild und ein Lösungsbild.",
+     "Zu zweit in der Vierergruppe",
+     "Papprahmen, Bildzeichen nah und weit",
+     "Fertig, wenn jedes Paar zwei Bilder hat.",
+     "Zeig deinem Gruppenpaar das Rätsel und lass raten.",
+     "Rätselfotos"
+    ]
+   },
+   {
+    "phase": "Rätselschau",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Präsentation"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Zeigt je Gruppe ein Rätselbild groß, wartet, lässt raten, zeigt dann die Lösung.\nErinnert an den Satz „Ich glaube, das ist …“.\nFragt einmal: „Was hat das Fotopaar versteckt?“",
+    "kinder": "Raten mit ihrem Satz, die Fotografen sagen Ja oder Nein.\nAntworten: „Den ganzen Stuhl!“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "die Fotos am Bildschirm oder auf den Tablets im Kreis"
+     }
+    ],
+    "kommentar": "Das Publikum ergänzt im Kopf, was fehlt, und merkt beim Auflösen, wie weit die Vorstellung davon abweichen kann.",
+    "kommentarAp": "Jede Gruppe ist mit einem Bild vertreten und bekommt die Aufmerksamkeit der Klasse."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Zeigt das Foto mit dem ganzen Tier und hält den großen Rahmen so davor, dass nur ein Ohr zu sehen ist.\nFragt: „Was zeigt ein Foto? Was zeigt es nicht?“\nSpricht mit den Kindern den Merksatz: „Ein Bild zeigt nur ein Stück.“\nFragt: „Was sagst du, bevor du ein Kind fotografierst?“\nDaumenprobe: „Ich kann ein Rätselbild machen.“",
+    "kinder": "Antworten: „Nur ein Stück“, „Das andere muss man sich denken.“\nSprechen den Merksatz mit und zeigen dabei den Rahmen mit den Händen.\nRufen: „Darf ich?“\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Foto vom Anfang, großer Papprahmen, Merksatzstreifen mit Bildzeichen Rahmen"
+     }
+    ],
+    "kommentar": "Der Merksatz mit Handzeichen ist auch ohne Lesen behaltbar und verbindet Bild und Frage-Regel.",
+    "kommentarAp": "Der ruhige Kreis gibt nach der Bewegung Halt und lässt jedes Kind noch einmal mitsprechen."
+   }
+  ],
+  "material": "Für die Klasse: ein Kuscheltier, zwei Fotos davon (nur die Nase, das ganze Tier), Bildschirm oder A4-Ausdrucke, Bildzeichen (Auge, Mund, Rahmen), Merksatzstreifen, ein großer Papprahmen, Timer\nJe Kind: 1 Papprahmen (Fenster etwa 6 mal 9 cm, Rand 3 cm)\nJe Gruppe (6 Gruppen): 1 Tablet mit Kamera. Ohne Tablet: 4 A6-Karten und Buntstifte, das Kind malt ab, was es durch den Rahmen sieht\nBasis: der Papprahmen für ein Teil eines Dings\nErweitert: je Gruppe 5 Spielfiguren (ein Bär, vier andere)",
+  "notizen": "Didaktischer Schwerpunkt\n– Ein Bild zeigt nur einen Ausschnitt. Wer es macht, entscheidet, was man sieht.\n– Die Kinder brauchen keine Fachwörter und müssen nichts lesen. Alles läuft über Zeigen, Sprechen und Bildzeichen.\n– Die Frage-Regel ist fest: Menschen werden vorher gefragt, ein Nein gilt ohne Begründung.\nVorbereitung\n– Die zwei Fotos vorher selbst aufnehmen. Die Nase so nah, dass man das Tier wirklich nicht erkennt, erst mit einer Person testen.\n– Tablets laden, Kamera öffnen, Fotos nach der Stunde nach den Regeln der Schule speichern oder löschen. Nichts veröffentlichen.\n– Ein Weiterreichen der Papprahmen einüben: Rahmen ist kein Wurfring.\nRitual\n– Das Stoppzeichen der Klasse beendet jede Phase. Vor dem Wechsel liegen die Tablets mit dem Bildschirm nach oben auf dem Tisch.\nImpulse für die Rätselschau\n– „Was könnte daneben sein?“ · „Was hast du dir vorgestellt?“\nDifferenzierung\n– Basis: wählt ein einzelnes Teil, zeigt es ganz nah und lässt raten. Satz: „Man sieht nur …“\n– Erweitert: baut mit den Spielfiguren zwei Ansichten, „allein“ und „mit allen“, und erklärt den Unterschied.\n– Alle suchen, fragen, raten und machen zwei Bilder.\nWenn die Zeit knapp wird\n– Die Frage-Regel als kurzes Vormachen in zwei Minuten, in der Rätselschau nur drei Gruppen zeigen und den Rest im Morgenkreis.",
+  "sachanalyse": "Medien im Leben der Kinder\n– Kinder kommen mit vielen Medienerfahrungen in die Schule, vom Bilderbuch bis zu Tablet und Smartphone [[lpdth26 26]]\n– Sie erzählen von ihren Erfahrungen mit digitalen Angeboten und denken kritisch darüber nach [[kmkdp22 19]]\n– Zum Gestalten dienen Bild, Wort, Ton und Abbildung [[lpdlsa26 30]]\n– Kinder stellen selbst etwas her, etwa Filme oder Präsentationen [[lpdlsa26 30]]\n– Wer eigene Ergebnisse zeigt und veröffentlicht, achtet auf Datenschutz und Urheberrecht [[lpdth26 22]]\nBilder genau ansehen\n– Ein Bild zeigt alles auf einmal und gibt keine feste Reihenfolge vor, erst ein zweiter, langsamer Blick fragt genauer nach [[eder17 10]]\n– Mit einem Ausschnittsucher aus Pappe lassen sich Suchaufträge lösen oder Einzelheiten beschreiben [[eder17 26, 33–34]]\n– Kinder können einen Bildausschnitt beschreiben und im Ganzen wiedersuchen [[eder17 25]]",
+  "lernvoraussetzungen": "Die Kinder haben zu Hause Fotos gesehen oder selbst geknipst. Lesen ist nicht nötig. Arbeiten zu zweit und das Stoppzeichen sind bekannt. Ein Tablet bedienen manche, andere zum ersten Mal.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Dinge im Raum benennen und beschreiben",
+     "kb": "sach",
+     "tz": [
+      3,
+      4
+     ]
+    },
+    {
+     "t": "zu zweit die Rollen tauschen",
+     "kb": "selbst",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "warten, bis ein anderes Kind geantwortet hat",
+     "kb": "selbst",
+     "tz": [
+      2,
+      4
+     ]
+    },
+    {
+     "t": "mit Zeigen und Bildzeichen Aufträge verstehen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Ein Foto zeigt genau, wie alles ist."
+    },
+    {
+     "t": "Ein fotografiertes Ding sieht immer so groß aus, wie es ist."
+    },
+    {
+     "t": "Fragen muss man nur, wenn man ein Foto weitergibt."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Spielfiguren für zwei Ansichten",
+     "art": "diff"
+    },
+    {
+     "t": "Satzanfang „Man sieht nur …“ für Kinder, die noch leise sind",
+     "art": "diff"
+    },
+    {
+     "t": "Sätze mit Bildzeichen zeigen und vorsprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Fotos und Tablets vor der Stunde prüfen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können mit dem Papprahmen gezielt einen Teil eines Dings als Rätsel auswählen.",
+   "Die Schülerinnen und Schüler können vor jedem Bild von einem Menschen höflich um Erlaubnis bitten.",
+   "Die Schülerinnen und Schüler können am eigenen Rätselbild verständlich sagen, was man sieht und was fehlt.",
+   "Die Schülerinnen und Schüler können beim Raten der Bilder der anderen freundlich eine Vermutung mit einem Grund nennen."
+  ]
+ },
+ "blaetter": []
+}

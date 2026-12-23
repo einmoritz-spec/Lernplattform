@@ -1,0 +1,338 @@
+{
+ "thema": "sachunterricht/hebel",
+ "titel": "Welches Werkzeug hilft, wenn die Finger zu schwach sind?",
+ "kurz": "Die Kinder probieren an vier Stationen dieselbe Aufgabe ohne und mit Gerät und ordnen die Helfer nach ihrem Zweck.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Alltagsgeräte für die Hände ausprobieren und nach ihrem Zweck unterscheiden",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-11",
+    "t": "ausgewählte technische Geräte aus ihrem Alltag funktional unterscheiden"
+   }
+  },
+  "kinderziel": "Heute finde ich Helfer, mit denen meine Hände mehr schaffen.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an vier Stationen",
+     "mass": "erst ohne und dann mit dem Gerät",
+     "inhalt": "eine Aufgabe",
+     "op": "ausprobieren"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Partnerkind, das beim Ansetzen des Geräts hilft",
+     "erw": "zusätzlich mit zwei Griffstellen, weit vorn und weit hinten"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit den beiden Gesichterkarten",
+     "mass": "nach dem eigenen Erleben",
+     "inhalt": "die Anstrengung ohne und mit Gerät",
+     "op": "vergleichen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Legen der zwei Steine auf „schwer“ oder „leicht“",
+     "erw": "mit dem Satz „Vorn war es schwerer als hinten“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Werkzeug-Rätsel",
+     "mass": "ohne Worte",
+     "inhalt": "die Bedienung eines Geräts",
+     "op": "vormachen"
+    },
+    "th": [
+     "sozial",
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "zu zweit mit einem Gerät, das schon an den Stationen benutzt wurde",
+     "erw": "allein und auch mit einem Gerät von zu Hause, zum Beispiel einer Türklinke"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an der Helferkiste",
+     "mass": "passend",
+     "inhalt": "die Geräte nach ihrem Zweck aufmachen, festhalten und drücken",
+     "op": "ordnen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit drei Bildkärtchen an den Fächern",
+     "erw": "mit einer Begründung und einem eigenen Beispiel von zu Hause"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Die Dose will nicht auf",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Stellt vier Blechdosen mit fest sitzendem Deckel in die Mitte und wartet.\nLässt die Dosen reihum gehen: „Zieh kurz am Deckel. Nur mit den Fingern.“\nFragt: „Was habt ihr gemerkt?“ Holt dann einen Löffel, setzt den Stiel unter den Rand und drückt. Der Deckel springt auf.\nFragt: „Was war jetzt anders?“ und sagt: „Heute suchen wir Helfer für unsere Hände.“",
+    "kinder": "Ziehen nacheinander am Deckel und geben die Dose weiter.\nSagen: „Geht nicht“, „Zu fest“, „Meine Finger tun weh“.\nVermuten: „Der Löffel ist stärker“, „Er ist lang“, „Er kommt unter den Rand“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "4 Blechdosen mit fest sitzendem Deckel"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Esslöffel aus Metall"
+     }
+    ],
+    "kommentar": "Alle Kinder spüren zuerst, dass die Finger nicht reichen. Aus diesem Gefühl entsteht die Frage, was der Helfer besser kann."
+   },
+   {
+    "phase": "So forschen wir: erst ohne, dann mit",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Macht an der Wäscheklammer vor: ein nasses Tuch mit zwei Fingern an die Leine halten und bis zehn zählen, dann mit Klammer.\nZeigt die Gesichterkarten „schwer“ und „leicht“. Legt den roten Stein für „ohne“ und den grünen für „mit“.\nZeigt das Wechselzeichen (Klingel) und nennt die Regeln: „Nur an deiner Station. Nichts in den Mund.“",
+    "kinder": "Zählen laut mit.\nSagen, welcher Stein wohin kommt, und begründen kurz: „Ohne Klammer wird der Arm müde.“\nWiederholen das Wechselzeichen und die Regeln.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Leine, nasses Tuch, Wäscheklammer"
+     },
+     {
+      "typ": "frei",
+      "name": "Gesichterkarten, roter und grüner Stein"
+     },
+     {
+      "typ": "frei",
+      "name": "Klingel"
+     }
+    ],
+    "kommentar": "Das Vormachen ersetzt geschriebene Anweisungen. Zwei Farben halten fest, welcher Stein zu welchem Versuch gehört."
+   },
+   {
+    "phase": "Vier Stationen für starke Hände",
+    "min": 12,
+    "soz": [
+     "pa"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Stationenlernen",
+     "Erkunden"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Klebt den Kindern mit dem weiterführenden Auftrag vorher einen roten Punkt auf den Handrücken. Schickt je drei Paare an eine Station. Gibt alle 2 Minuten und 30 Sekunden das Wechselzeichen.\nFragt leise: „Wo hast du gedrückt? Ging es leichter?“\nGibt Kindern mit dem roten Punkt den Auftrag: „Fass einmal ganz vorn an und einmal ganz hinten. Was merkst du?“",
+    "kinder": "Probieren an jeder Station erst ohne, dann mit Gerät. Beide Kinder sind dran.\nLegen nach jedem Versuch den Stein auf „schwer“ oder „leicht“.\nStation 1: Knete durch ein Loch drücken. Station 2: ein Loch ins Blatt machen. Station 3: Perlen aus dem engen Glas holen. Station 4: nasses Tuch an der Leine halten.\nKinder mit rotem Punkt vergleichen zwei Griffstellen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Stationen mit je drei Sätzen Material"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar Gesichterkarten und zwei Steine"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Der direkte Vergleich am selben Auftrag macht die Wirkung des Geräts am eigenen Körper spürbar. Drei Sätze je Station verhindern Warten.",
+    "auftrag": [
+     "12 Minuten",
+     "Probiere erst mit den Fingern, dann mit dem Helfer.",
+     "Zu zweit",
+     "Bildkarte an der Station, Lehrkraft",
+     "Fertig, wenn ihr an allen vier Stationen gelegt habt.",
+     "Zeigt eure Steine",
+     "„Stationen für starke Hände“"
+    ]
+   },
+   {
+    "phase": "Werkzeug-Rätsel",
+    "min": 12,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Lernspiel",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Gibt jedem Paar heimlich eine Bildkarte mit einem Gerät.\nRuft nacheinander sechs Paare auf: „Zeigt ohne Worte, was ihr damit tut.“\nFragt nach jedem Treffer: „Wozu hilft es: aufmachen, festhalten oder drücken?“ und lässt das Paar das Gerät oder die Bildkarte in das Fach der Kiste legen.\nRuft dann die übrigen sechs Paare auf.",
+    "kinder": "Schauen auf ihre Karte und üben leise die Bewegung.\nZeigen die Bewegung, die anderen raten den Namen.\nLegen Gerät oder Karte in das passende Fach und sagen: „Das hilft beim …“\nDie ratende Klasse zeigt „ja“ oder „nein“ mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "12 Bildkarten mit Geräten (Notizen)"
+     },
+     {
+      "typ": "frei",
+      "name": "Helferkiste mit drei Fächern und Bildzeichen"
+     },
+     {
+      "typ": "frei",
+      "name": "die Geräte aus den Stationen"
+     }
+    ],
+    "kommentar": "Pantomime verlangt, die Handbewegung genau nachzudenken. Beim Einordnen wird aus dem Ausprobieren eine Ordnung nach dem Zweck."
+   },
+   {
+    "phase": "Reflexion: Wer hilft meinen Händen?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Hält die Dose noch einmal hoch: „Welchen Helfer nimmst du?“\nZeigt die Steine an einem Tisch: „Wo liegen die roten, wo die grünen?“\nFragt: „Was benutzt ihr zu Hause, damit die Hände es leichter haben?“\nDaumenprobe: „Ich kenne einen Helfer für meine Hände.“",
+    "kinder": "Antworten: „Den Löffel.“\nSehen: Rot liegt meist bei „schwer“, Grün meist bei „leicht“.\nNennen zum Beispiel Nussknacker, Türklinke, Flaschenöffner, Schere.\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Dose, Löffel"
+     },
+     {
+      "typ": "frei",
+      "name": "ein Satz Gesichterkarten mit Steinen"
+     },
+     {
+      "typ": "frei",
+      "name": "Helferkiste"
+     }
+    ],
+    "kommentar": "Die Dose schließt den Kreis. Das Gespräch holt Geräte aus dem Alltag dazu, die die Kinder oft schon benutzt haben, ohne darauf zu achten [[moelkg 50]]."
+   }
+  ],
+  "material": "Einstieg: 4 Blechdosen mit fest sitzendem Pressdeckel (zum Beispiel Kakaodosen), 1 Metalllöffel\nVormachen: Schnur als Leine, nasses Tuch, Wäscheklammer, Klingel\nStation 1, dreimal: weiche Knete, Pappe mit einem 5 mm großen Loch, Knoblauchpresse\nStation 2, dreimal: Blätter, Locher\nStation 3, dreimal: enges hohes Glas aus Kunststoff, 5 Holzperlen (2 cm), Zuckerzange\nStation 4, dreimal: gespannte Schnur, kleines nasses Tuch, 2 Wäscheklammern, Unterlage gegen Tropfen\nJe Paar: Karte „schwer“ (angestrengtes Gesicht), Karte „leicht“ (frohes Gesicht), 1 roter und 1 grüner Stein. Erweitert: ein roter Klebepunkt auf dem Handrücken.\n12 Bildkarten fürs Rätsel, Kiste mit drei Fächern und Bildzeichen (offene Dose, haltende Hand, drückender Daumen), 3 Bildkärtchen für Basis\nVorher ausprobieren: Deckel mit den Fingern kaum, mit dem Löffelstiel gut zu öffnen. Knete weich genug für die Presse.",
+  "notizen": "Didaktischer Schwerpunkt\n– Kern: Manche Geräte helfen den Händen, fester zu drücken, zu halten oder etwas aufzubekommen.\n– Vorstufe zum Hebel: Die Wörter Hebel und Drehpunkt kommen nicht vor.\n– Nicht jedes Gerät spart Kraft: Die Zange hilft vor allem, weil die Finger nicht bis unten kommen.\nRätselkarten (Bild und Gerät)\n– Knoblauchpresse, Locher, Zuckerzange, Wäscheklammer, Löffel an der Dose, Schere\n– Nussknacker, Flaschenöffner, Türklinke, Zange, Schubkarre, Schraubenschlüssel\nZuordnung in der Kiste\n– Aufmachen: Löffel, Flaschenöffner, Türklinke, Schraubenschlüssel\n– Festhalten: Wäscheklammer, Zuckerzange, Schubkarre (hält und trägt), Zange\n– Drücken: Knoblauchpresse, Locher, Nussknacker, Schere (drückt die Schneiden zusammen)\n– Andere Einordnungen mit gutem Grund gelten.\nDifferenzierung\n– Basis: Gerät benutzen, „schwer“ oder „leicht“ legen, beim Sortieren drei Bildkärtchen nutzen.\n– Erweitert (roter Punkt): Griff vorn und hinten vergleichen, beim Löffel, am Locher und an der Presse. Weiter hinten geht es meist leichter [[moelkg 50]].\n– Alle probieren an allen Stationen und spielen im Rätsel mit.\nSicherheit\n– Dosen ohne scharfe Ränder. Finger nicht in Presse, Locher oder Nussknacker.\n– Perlen und Knete gehören nicht in den Mund. Nasse Stellen sofort aufwischen.\n– Nüsse bleiben weg (Allergie).\nWenn die Zeit knapp wird\n– Station 4 entfällt, beim Rätsel nur sechs Paare.",
+  "sachanalyse": "Geräte, die helfen\n– Mit Nussknacker, Knoblauchpresse oder Flaschenöffner haben die meisten Kinder schon einen Hebel benutzt, ohne es zu bemerken [[moelkg 50]]\n– Manchen ist aufgefallen, dass es leichter geht, wenn man den Griff weiter hinten anfasst [[moelkg 50]]\n– Locher, Wäscheklammer sowie Tür- und Fenstergriffe sind Hebel im Alltag [[moelkg 45]]\nEinordnung für die Lehrkraft\n– Bei Schere und Zange liegen Kraftarm und Lastarm auf verschiedenen Seiten des Drehpunkts [[moelkg 44]]\n– Beim Nussknacker und beim Flaschenöffner liegen beide Arme auf derselben Seite [[leieh]] [[moelkg 44]]\n– Auch der Unterarm arbeitet als Hebel [[leieh]] [[prsu13 66]]\n– Ein langer Arm auf der Seite der Hand spart Kraft, dafür wird der Weg länger [[leigr]]\n– An Zange, Locher und Wäscheklammer lässt sich zu zweit ausprobieren, wo man weniger Kraft braucht [[moelkg 45, 163]]",
+  "lernvoraussetzungen": "Die Kinder haben viele Küchen- und Haushaltsgeräte schon gesehen oder benutzt. Die Namen kennen sie nicht alle. Stationenwechsel nach Zeichen wird kurz geübt. Lesen ist nicht nötig.",
+  "lv": {
+   "vw": [
+    {
+     "t": "die Wörter schwer und leicht für Anstrengung verwenden",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "ein Gerät mit beiden Händen vorsichtig bedienen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "an der Station teilen und sich abwechseln",
+     "kb": "selbst",
+     "tz": [
+      1,
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Kraft ist etwas, das man hat oder nicht hat.",
+     "b": [
+      "moelkg",
+      "49"
+     ]
+    },
+    {
+     "t": "Das Werkzeug ist selbst stark, die Hand tut nichts mehr."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Partnerhilfe beim Ansetzen und Bildkärtchen an der Kiste",
+     "art": "diff"
+    },
+    {
+     "t": "Zwei Griffstellen vergleichen für Kinder, die schnell fertig sind",
+     "art": "diff"
+    },
+    {
+     "t": "Gerätenamen beim Benutzen mehrmals nennen",
+     "art": "sprache"
+    },
+    {
+     "t": "Jede Station dreifach bestücken",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann an vier Stationen erst ohne und dann mit dem Gerät eine Aufgabe ausprobieren.",
+   "Der Schüler kann mit den beiden Gesichterkarten nach dem eigenen Erleben die Anstrengung ohne und mit Gerät vergleichen.",
+   "Der Schüler kann beim Werkzeug-Rätsel ohne Worte die Bedienung eines Geräts vormachen.",
+   "Der Schüler kann an der Helferkiste passend die Geräte nach ihrem Zweck aufmachen, festhalten und drücken ordnen."
+  ]
+ },
+ "blaetter": []
+}

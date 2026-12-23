@@ -1,0 +1,347 @@
+{
+ "thema": "werken/oberflaechen",
+ "titel": "Matschfinger-Alarm: Welches Türschild bleibt sauber?",
+ "kurz": "Die Kinder testen mit Erde und Wasser, wie Hülle und Klebefolie ein Filzstiftbild schützen, und machen damit ihr Garderobenschild haltbar.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Werkstoffeigenschaften in einem einfachen Versuch feststellen und eine passende Schutzschicht für ein Schild anwenden",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-we-2",
+    "t": "einfache Experimente zum Feststellen der Materialeigenschaften von ausgewählten Papierwerkstoffen unter Anleitung durchführen,"
+   }
+  },
+  "kinderziel": "Ich finde heraus, wie mein Schild sauber bleibt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an drei Testkärtchen",
+     "mass": "durch Zeigen und in Worten",
+     "inhalt": "das Aussehen nach Erde, Wasser und Wischen",
+     "op": "vergleichen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "daw": "erkunden",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Vergleich von nacktem Kärtchen und Kärtchen in der Hülle",
+     "erw": "mit der Suche nach der Stelle, an der Wasser in die Hülle läuft"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach dem Test am eigenen Kärtchen",
+     "mass": "mit dem Satzanfang „Meine Schutzschicht ist wie eine Regenjacke, weil …“",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum eine Schutzschicht das Bild sauber hält"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "daw": "erkunden",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Zeigen auf sauber oder verschmiert und einem Wort",
+     "erw": "mit einem ganzen Satz und einem Beispiel aus dem Klassenraum"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Hülle oder Klebefolie und Hilfe des Partnerkindes",
+     "mass": "ohne offene Stelle",
+     "inhalt": "das eigene Garderobenschild",
+     "op": "schützen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "daw": "ausfuehren",
+    "diff": {
+     "an": true,
+     "basis": "mit der fertig zugeschnittenen Hülle",
+     "erw": "mit Folie und selbst geprüften Rändern"
+    },
+    "quelle": {
+     "id": "th26-we-2",
+     "t": "ausgeführte Arbeitsschritte kontrollieren und Fehler korrigieren."
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Test mit Erde und Wasser",
+     "mass": "sorgfältig",
+     "inhalt": "den Tisch und die eigenen Hände",
+     "op": "säubern"
+    },
+    "th": [
+     "selbst"
+    ],
+    "ab": "I",
+    "daw": "ausfuehren",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Bildzeichen für Wischen und Waschen",
+     "erw": "mit dem selbstständigen Einsammeln der Schälchen"
+    },
+    "quelle": {
+     "id": "th26-we-3",
+     "t": "den Arbeitsplatz zweckmäßig und unfallsicher einrichten sowie aufräumen (BO),"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Zwei alte Schilder",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Beobachten",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Legt zwei Schilder mit dem gleichen Bild in die Mitte: eines fleckig und gewellt, eines sauber in einer Hülle. Wartet.\nGibt beide zum Fühlen herum. Fragt: „Was ist passiert? Was spürt ihr?“\nFragt: „Warum sieht eines noch wie neu aus?“ Sammelt Vermutungen.\nStellt die Forscherfrage: „Wie bleibt unser Schild sauber?“",
+    "kinder": "Schauen, fühlen und erzählen: „Da ist Schmutz. Das ist wellig.“\nVermuten: „Weil Plastik drum ist.“\nWiederholen die Frage.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "2 Schilder (eines fleckig und gewellt, eines in einer Hülle)"
+     }
+    ],
+    "kommentar": "Der Unterschied ist mit Augen und Händen zu fassen. Die Vermutung zur Hülle gibt dem Test seinen Grund."
+   },
+   {
+    "phase": "Unsere Zeichen",
+    "min": 9,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Zeigt ein Schild mit Sonne: „Jedes Kind malt sein Zeichen. Es kommt an deinen Haken.“\nVerteilt je Kind ein Schild aus Karton und je Paar drei Testkärtchen.\nSagt: „Auf jedes Testkärtchen malt ihr dieselbe dicke Sonne, mit dem blauen Filzstift.“\nHilft beim Schreiben des Namens, wenn gewünscht.",
+    "kinder": "Malen ihr Zeichen auf das Schild, zum Beispiel Igel, Stern, Ball.\nMalen zu zweit die drei Sonnen: eine das eine Kind, eine das andere, die dritte gemeinsam.\nLegen Schild und Kärtchen getrennt ab.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Kind 1 Karton (A6), je Paar 3 Testkärtchen, wasserlösliche Filzstifte"
+     }
+    ],
+    "kommentar": "Die drei Kärtchen haben dasselbe Bild, deshalb ist der Vergleich fair. Das eigene Schild bleibt für später sauber."
+   },
+   {
+    "phase": "Schutz anziehen",
+    "min": 7,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Vormachen",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Zeigt: „Kärtchen 1 bleibt nackt. Kärtchen 2 kommt in die Hülle. Kärtchen 3 bekommt die Folie.“\nMacht die Folie vor: Folie mit der Klebeseite nach oben festkleben, Karte drauflegen, Folie darüber klappen und glatt streichen.\nSagt: „Ein Kind hält die Folie, das andere legt die Karte.“",
+    "kinder": "Legen Kärtchen 1 auf den Tisch.\nSchieben Kärtchen 2 in die Hülle.\nKleben Kärtchen 3 zu zweit ein und streichen mit der Hand über die Ränder.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Paar 1 Hülle, 1 Stück Klebefolie (etwa 9 × 22 cm), Klebestreifen"
+     }
+    ],
+    "kommentar": "Beide Schutzarten werden selbst hergestellt. Zu zweit gelingt das Folieren, das allein für die Hände zu schwer wäre."
+   },
+   {
+    "phase": "Der Matschfinger-Test",
+    "min": 10,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch",
+     "Beobachten"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Macht vor: Finger in die feuchte Erde, einmal auf das Kärtchen tupfen, drei Tropfen Wasser daneben, bis zehn zählen, einmal mit dem feuchten Tuch wischen.\nFragt vor dem Test: „Welches Kärtchen bleibt sauber? Zeigt es.“\nLässt jedes Paar die drei Kärtchen testen und darunter ein lachendes oder weinendes Gesicht legen.\nErweitert: „Tropft an den Rand der Hülle. Kommt etwas hinein? Macht die Stelle zu.“",
+    "kinder": "Zeigen ihre Vermutung.\nTupfen, tropfen, zählen und wischen nacheinander.\nVergleichen und legen Gesichter: „Nackt ist verschmiert, Folie ist sauber.“\nWer mehr prüft, sucht die offene Seite der Hülle und klebt sie zu.\nWischen den Tisch.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Paar 1 Schälchen mit feuchter Blumenerde, Pipette, Wasserbecher, feuchtes Tuch, Gesichterkarten"
+     }
+    ],
+    "kommentar": "Jede Karte wird gleich behandelt, das macht den Vergleich fair. Die offene Hülle zeigt: Schutz hilft nur, wo er wirklich dicht ist.",
+    "auftrag": [
+     "10 Minuten",
+     "Teste deine drei Kärtchen mit Erde und Wasser.",
+     "Zu zweit",
+     "Vormachen, Gesichterkarten",
+     "Fertig, wenn unter jedem Kärtchen ein Gesicht liegt.",
+     "Zeigt einander: Ist das Bild noch wie vorher?",
+     "Schmutztest"
+    ]
+   },
+   {
+    "phase": "Mein Schild bekommt Schutz",
+    "min": 5,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Fragt: „Welcher Schutz für dein Schild?“ und lässt Hülle oder Folie wählen.\nHilft beim Verschließen.\nFragt ein Kind: „Deine Schutzschicht ist wie eine Regenjacke, weil …?“",
+    "kinder": "Wählen und verpacken das eigene Schild, mit Hilfe des Partnerkindes.\nSagen zueinander: „Meine Schutzschicht ist wie eine Regenjacke, weil kein Wasser durchkommt.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Hüllen und Folienstücke für 24 Schilder"
+     }
+    ],
+    "kommentar": "Die Entscheidung überträgt das Testergebnis auf ein echtes Ding, das im Alltag angefasst wird."
+   },
+   {
+    "phase": "Reflexion: Wo gibt es Regenjacken für Dinge?",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Smileys"
+    ],
+    "tz": [
+     1,
+     2,
+     4
+    ],
+    "lehrer": "Legt die drei Kärtchen eines Paares in die Mitte. Fragt: „Was hat die Hülle gemacht?“\nFragt: „Wo gibt es hier noch eine Schutzschicht?“ Zeigt auf Tisch, Buch, Tür.\nLässt mit Smileys sagen: „Ich habe den Test sauber gemacht.“",
+    "kinder": "Sagen: „Die Hülle hält das Wasser draußen.“\nZeigen: Buchumschlag, lackierter Tisch, Brotdose.\nHeben den passenden Smiley.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Smiley-Karten, fertige Testkärtchen"
+     }
+    ],
+    "kommentar": "Der Blick in den Raum verbindet den Versuch mit Lack und Folie an Alltagsdingen, ohne Fachwörter zu verlangen."
+   }
+  ],
+  "material": "Für jedes Kind: 1 Karton A6 als Schild (mit Loch zum Aufhängen), Filzstifte (wasserlöslich)\nFür jedes Paar (12): 3 Testkärtchen (etwa 7 × 10 cm), 3 kleine Hüllen (aus Prospekthüllen geschnitten: 1 für das Testkärtchen, 2 für die Schilder), Klebefolie (1 Stück 9 × 22 cm für das Testkärtchen, 2 Stücke 12 × 32 cm für die Schilder), Klebestreifen, 1 Schälchen mit angefeuchteter Blumenerde, 1 Pipette, 1 Becher Wasser, 2 feuchte Tücher, je 3 lachende und 3 weinende Gesichter\nLehrkraft: zwei Vorführschilder, Smileys, Eimer mit Wasser, Seife und Handtuch\nVorher ausprobieren: Nach einmal Wischen muss das nackte Kärtchen verschmiert sein. Die Kärtchen in Hülle und Folie müssen fast sauber und das Bild unverändert sein. Filzstift muss wasserlöslich sein.",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine Schutzschicht liegt über dem Bild. Wasser und Schmutz kommen nicht hinein und lassen sich abwischen.\n– Kein Holz, kein Wachs, kein Schleifen. Hülle und Folie stehen für Schutzschichten wie Lack.\nAblauf zum Test\n– Immer gleich: ein Fingerabdruck aus Erde, drei Tropfen Wasser, bis zehn zählen, einmal wischen.\n– Kärtchen nach der Behandlung nicht verwechseln: nackt links, Hülle Mitte, Folie rechts.\nDifferenzierung\n– Basis: nur nacktes Kärtchen und Hülle vergleichen, Gesichter legen, ein Wort sagen.\n– Erweitert: offene Seite der Hülle finden und verschließen, ganzen Satz mit „weil“ sagen.\n– Sprache: Wörter sauber, schmutzig, dicht, Schutz mit Gesten begleiten.\nSicherheit\n– Frische Blumenerde verwenden, nicht essen und nicht ins Gesicht fassen. Kinder mit Wunden an den Händen tupfen mit einem Wattestäbchen.\n– Nach dem Test Hände mit Seife waschen. Verschüttetes Wasser sofort wischen.\n– Folie und Hüllen sind fertig zugeschnitten, die Kinder brauchen dafür keine Schere.\nWenn die Zeit knapp wird\n– Jedes Paar testet nur nackt und Hülle, die Folie zeigt die Lehrkraft.\n– Die Frage zum Raum entfällt.",
+  "sachanalyse": "Beschichten\n– Zur Oberflächenbearbeitung gehört neben dem Schleifen und Entgraten auch das Beschichten [[swk 28, 29]]\n– Beschichtet wird zum Beispiel mit Pinsel und Farbe oder mit Lappen und Wachs [[swk 28, 29]]\n– Leinöl, Wachs und farbloser Lack auf Wasserbasis passen zum Charakter von Holz [[lihhwz]]\n– In Innenräumen sollen keine lösungsmittelhaltigen Farben benutzt werden [[lihhwz]]\n– Eine einfarbig bemalte Laubsägearbeit kann man danach wachsen oder ölen [[lihhwz]]\nBeispiele aus der Handreichung\n– Beim Wasserrad folgt nach Schleifen, Wässern und Trocknen ein wasserlöslicher Lack [[swk 22]]\n– Beim Labyrinth wählen die Lernenden selbst, wie sie es beschichten [[swk 30]]",
+  "lernvoraussetzungen": "Die Kinder kennen Alltagsdinge mit Hüllen und Umschlägen. Ein Filzstiftbild verläuft mit Wasser, das haben viele schon erlebt. Lesen ist nicht vorausgesetzt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "mit Filzstift ein einfaches Zeichen malen",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "sauber und schmutzig unterscheiden",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "zu zweit etwas festhalten und kleben",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "einem Vormachen in Schritten folgen",
+     "kb": "methode",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Schmutz bleibt nur außen und geht immer wieder ganz ab."
+    },
+    {
+     "t": "Jede Hülle schützt, auch wenn sie offen ist."
+    },
+    {
+     "t": "Plastik und Lack sind etwas ganz anderes, sie schützen nicht auf dieselbe Weise."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Gesichterkarten und zwei Kärtchen für den einfachen Vergleich",
+     "art": "diff"
+    },
+    {
+     "t": "Zusatzauftrag offene Stelle für schnelle Paare",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter sauber, schmutzig, dicht mit Gesten einführen",
+     "art": "sprache"
+    },
+    {
+     "t": "Folie und Hüllen vorher zuschneiden",
+     "art": "material"
+    },
+    {
+     "t": "Waschplatz und Eimer bereitstellen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können an drei Testkärtchen durch Zeigen und in Worten das Aussehen nach Erde, Wasser und Wischen vergleichen.",
+   "Die Schülerinnen und Schüler können nach dem Test am eigenen Kärtchen mit dem Satzanfang „Meine Schutzschicht ist wie eine Regenjacke, weil …“ begründen, warum eine Schutzschicht das Bild sauber hält.",
+   "Die Schülerinnen und Schüler können mit Hülle oder Klebefolie und Hilfe des Partnerkindes ohne offene Stelle das eigene Garderobenschild schützen.",
+   "Die Schülerinnen und Schüler können beim Test mit Erde und Wasser sorgfältig den Tisch und die eigenen Hände säubern."
+  ]
+ },
+ "blaetter": []
+}

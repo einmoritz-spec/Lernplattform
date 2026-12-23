@@ -1,0 +1,446 @@
+{
+ "thema": "deutsch/sprachvielfalt",
+ "titel": "Banane, banana, muz: Welche Wörter sind Zwillinge?",
+ "kurz": "Die Kinder hören Wörter in mehreren Sprachen, ordnen sie nach Klang und bauen daraus ein eigenes Zwillings-Memory.",
+ "klasse": "2",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Wörter in Deutsch und anderen Sprachen der Umgebung genau anhören und ihren Klang wahrnehmen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Zuhören",
+   "quelle": {
+    "id": "th26-d-5",
+    "t": "neben der eigenen auch andere Sprachen wahrnehmen"
+   }
+  },
+  "grobziel2": "Wörter verschiedener Sprachen nach ihrem Klang sammeln, ordnen und vergleichen",
+  "grobMeta2": {
+   "th": [
+    "sach",
+    "sozial"
+   ],
+   "kb": "Sprache und Sprachgebrauch untersuchen",
+   "quelle": {
+    "id": "th10-d-10",
+    "t": "Wörter nach vorgegebenen Aspekten sammeln und ordnen"
+   }
+  },
+  "kinderziel": "Heute finden wir heraus, welche Wörter in verschiedenen Sprachen wie Zwillinge klingen.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Vorsprechen",
+     "mass": "genau",
+     "inhalt": "Wörter in Deutsch, Englisch und Türkisch",
+     "op": "nachsprechen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "kb": "Zuhören",
+    "diff": {
+     "an": true,
+     "basis": "mit den Bildkarten zu drei Wörtern",
+     "erw": "mit den Bildkarten und einem Wort aus einer weiteren Sprache, das sie selbst oder die Lehrkraft kennt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit den Wortkarten in der Gruppe",
+     "mass": "begründet",
+     "inhalt": "ähnlich und verschieden klingende Wörter",
+     "op": "ordnen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "mit den Karten zu Banane, Tomate und Schmetterling",
+     "erw": "mit allen sechs Wörtern und den Teekarten in zwei Gruppen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "für das eigene Memory",
+     "mass": "sorgfältig",
+     "inhalt": "zwei Kartenpaare mit Bild und Wort",
+     "op": "herstellen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "mit Wörtern aus dem Wortspeicher, die abgeschrieben werden",
+     "erw": "mit einem Wort aus einer anderen Sprache, nach Gehör geschrieben"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Memory",
+     "mass": "mit beiden Wörtern",
+     "inhalt": "ein gefundenes Paar",
+     "op": "vorsprechen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "I",
+    "kb": "Zuhören",
+    "diff": {
+     "an": true,
+     "basis": "mit Hilfe des Partnerkinds, das vorspricht",
+     "erw": "mit einem Satz, ob das Paar Zwillinge sind"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Zwillinge oder nicht?",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Lernspiel",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Zeigt das Bild einer Tomate und spielt oder spricht: „Tomate, tomato, domates.“\nFragt: „Sind das Zwillinge? Warum?“\nZeigt das Bild eines Schmetterlings: „Schmetterling, butterfly, kelebek.“ Fragt: „Und hier?“\nErklärt: „Zwillingswörter bedeuten dasselbe und klingen ähnlich.“\nFragt: „Kennst du ein Wort aus einer anderen Sprache? Du darfst, du musst nicht.“",
+    "kinder": "Hören zu und sprechen die Wörter leise nach.\nAntworten: „Tomate und tomato klingen gleich.“\nStellen fest: „Schmetterling klingt ganz anders.“\nNennen freiwillig Wörter, die sie kennen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Bild Tomate, Bild Schmetterling, Sprachausgabe oder Sprachaufnahmen"
+     }
+    ],
+    "kommentar": "Zwei deutliche Fälle legen das Kriterium fest, bevor die Gruppen selbst urteilen. Gleiche Bedeutung und ähnlicher Klang gehören zusammen.",
+    "kommentarAp": "Wer eine weitere Sprache kann, wird zum Experten. Freiwilligkeit schützt vor Vorführen."
+   },
+   {
+    "phase": "Wörter nah oder weit",
+    "min": 18,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Gibt jeder Vierergruppe die Karten zu sechs Wörtern: Banane, Nase, Tee, Telefon, Tomate, Schmetterling (je Deutsch, Englisch, Türkisch).\nSpricht oder spielt jedes Wort dreimal für alle gemeinsam, die Gruppen heben die passende Karte hoch.\nSagt: „Legt Zwillinge dicht zusammen, ganz andere weit weg.“\nGeht herum und fragt: „Sprich beide Wörter. Was ist gleich, was ist anders?“\nLässt je Gruppe ein Beispiel vorstellen und hält an der Tafel „nah“ und „weit“ fest.",
+    "kinder": "Sprechen jedes Wort nach und heben die Karte.\nLegen die drei Karten eines Wortes nah oder weit auseinander.\nSprechen und vergleichen, etwa: „Nase und nose sind nah, burun ist weit.“\nZeigen ein Beispiel und erklären.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe 18 Wortkarten mit Bild (rot, blau, grün je Sprache)"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die Kinder urteilen nach dem, was sie hören, und dürfen uneinig sein. Die Abstände auf dem Tisch machen aus Ja und Nein eine abgestufte Meinung.",
+    "kommentarAp": "Alle sprechen mit. Abstände legen lässt Raum für „ein bisschen ähnlich“.",
+    "auftrag": [
+     "18 Minuten",
+     "Legt die Wörter nah zusammen oder weit auseinander.",
+     "In der Vierergruppe",
+     "Bilder auf den Karten, Sprachausgabe",
+     "Fertig, wenn alle sechs Wörter liegen und ein Beispiel bereit ist.",
+     "Vergleicht euren Tisch mit dem Nachbartisch.",
+     "Wörter ordnen"
+    ]
+   },
+   {
+    "phase": "Die Teekarten auf Reisen",
+    "min": 10,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden",
+     "Erzählen"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Gibt jeder Gruppe sechs Teekarten: Tee, tea, thé, té, çay, чай. Spricht sie einmal vor.\nSagt: „Zwei Familien. Welche Wörter gehören zusammen?“\nErzählt dann: „Tee kommt aus China. Das Wort ‚te‘ kam mit Schiffen nach Europa, das Wort ‚cha‘ vor allem über Land.“ Zeigt Schiff und Karren.\nFragt die Schnellen: „Welche Familie kam mit dem Schiff?“",
+    "kinder": "Sprechen die Wörter nach und legen zwei Stapel.\nStellen fest: „Tee, tea, thé und té klingen wie te.“\nHören die Reise und zeigen auf Schiff oder Karren.\nErzählen: „Tee ist mit dem Schiff gekommen, çay eher über Land.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe 6 Teekarten, Bilder von Schiff und Karren"
+     }
+    ],
+    "kommentar": "Die Teewörter zeigen, dass Ähnlichkeit kein Zufall sein muss: Wörter können mit Menschen und Waren reisen.",
+    "kommentarAp": "Eine kleine Reisegeschichte mit Gesten gibt dem Sortieren einen Grund und lockert auf."
+   },
+   {
+    "phase": "Bewegungspause: Wort und Weg",
+    "min": 4,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Ruft Teewörter. Bei „te“ machen alle Wellen wie ein Schiff, bei „tschai“ rollen die Hände wie Räder.",
+    "kinder": "Rufen die Wörter nach und machen die Bewegung.",
+    "medien": [],
+    "kommentar": "Die Bewegung festigt die zwei Wortfamilien und gibt nach der Kartenarbeit Luft.",
+    "kommentarAp": "Alle tun mit, niemand wird bewertet."
+   },
+   {
+    "phase": "Mein Memory",
+    "min": 22,
+    "soz": [
+     "ea",
+     "ga"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Schreiben"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Teilt das Blatt mit vier Kartenfeldern aus und hängt den Wortspeicher auf.\nSagt: „Jede Gruppe verteilt die acht Wörter. Jedes Kind macht zwei Paare: zweimal dasselbe Bild, einmal das deutsche Wort, einmal ein anderes.“\nErlaubt Familiensprachen: „Schreib, wie du es hörst, und male einen Punkt in der Sprachfarbe dazu.“\nHilft beim Ausschneiden. Wer fertig ist, prüft beim Nachbarn oder füllt das Zusatzpaar mit Milch oder Haus.",
+    "kinder": "Verteilen die acht Wörter und wählen die Sprache.\nMalen zwei Bilder doppelt.\nSchreiben das deutsche Wort und das zweite Wort ab oder nach Gehör.\nSetzen die Sprachpunkte, schneiden aus und legen alle 16 Karten zusammen.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Wortspeicher, Scheren, Buntstifte"
+     }
+    ],
+    "kommentar": "Beim Abschreiben und Malen wird jedes Wort mehrfach gesehen und gesprochen. Der Sprachpunkt hält fest, aus welcher Sprache es kommt.",
+    "kommentarAp": "Jedes Kind stellt selbst etwas her, das die Gruppe zum Spielen braucht. Familiensprachen sind willkommen, aber nie Pflicht.",
+    "auftrag": [
+     "22 Minuten",
+     "Male und schreibe zwei Kartenpaare.",
+     "Allein, in der Gruppe die Wörter verteilen",
+     "Wortspeicher, Nachbarkind",
+     "Fertig, wenn vier Karten bemalt, beschriftet und ausgeschnitten sind.",
+     "Sprich deine vier Wörter dem Nachbarkind vor.",
+     "Memory-Karten"
+    ]
+   },
+   {
+    "phase": "Wir spielen Zwillings-Memory",
+    "min": 18,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Lernspiel",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Erklärt die Regel: „Zwei Karten aufdecken. Passt das Bild, sprichst du beide Wörter. Erst dann gehört dir das Paar. Sonst wieder umdrehen.“\nSagt: „Hilfe holen ist erlaubt: Frag das Kind, das die Karte gemacht hat.“\nGibt nach 9 Minuten das Zeichen zum Tisch wechseln: Die Gruppen spielen mit fremden Karten, ein Kind bleibt als Experte sitzen und hilft, danach spielt es mit.",
+    "kinder": "Decken abwechselnd auf, sprechen die Wörter.\nFragen die Macher, wenn sie ein Wort nicht kennen.\nSagen dazu: „Zwillinge“ oder „keine Zwillinge“.\nWechseln zum nächsten Tisch.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "die 16 selbst gemachten Karten je Gruppe, mit dem Bild nach unten"
+     }
+    ],
+    "kommentar": "Die Sprechregel macht das Spiel zur Hör- und Sprechübung. Ohne sie wäre es reines Bildermerken.",
+    "kommentarAp": "Die Macher werden Helfer. Jedes Kind ist einmal der, den man fragt.",
+    "auftrag": [
+     "18 Minuten",
+     "Findet Paare und sprecht beide Wörter.",
+     "In der Vierergruppe",
+     "Macher der Karte",
+     "Fertig, wenn alle Paare gefunden sind, dann neu mischen.",
+     "Die Gruppe hört zu, ob beide Wörter gesprochen werden.",
+     "Zwillings-Memory"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Smileys"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Legt drei Paare in die Mitte: „Welche sind Zwillinge? Woran hörst du es?“\nFragt: „Woher kennst du Wörter, die andere nicht kennen?“\nSagt: „Jede Sprache kann helfen, neue Wörter zu verstehen.“\nLässt mit Smiley zeigen: „Ich kann ein neues Wort aus einer anderen Sprache nachsprechen.“",
+    "kinder": "Ordnen die Paare und begründen mit dem Klang.\nErzählen freiwillig: „Meine Oma sagt das auf Polnisch.“\nZeigen den Smiley.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "drei Memory-Paare, Smileys"
+     }
+    ],
+    "kommentar": "Am Ende wird das Kriterium an neuen Paaren angewendet, die die Kinder selbst gemacht haben.",
+    "kommentarAp": "Das Gespräch wertet jede Sprache. Niemand muss etwas Privates erzählen."
+   }
+  ],
+  "material": "Für die Klasse: Bilder von Tomate und Schmetterling, Sprachausgabe oder Aufnahmen für Deutsch, Englisch, Türkisch, Bilder von Schiff und Karren, Wortspeicher, Smileys, Timer\nJe Gruppe (6 Gruppen): 18 Wortkarten mit Bild: Banane/banana/muz, Nase/nose/burun, Tee/tea/çay, Telefon/telephone/telefon, Tomate/tomato/domates, Schmetterling/butterfly/kelebek (Deutsch blau, Englisch rot, Türkisch grün)\nJe Gruppe: 6 Teekarten: Tee, tea, thé, té, çay, чай\nJe Kind: Blatt „Meine Memory-Karten“ auf festem Papier, Schere, Buntstifte\nZusatzpaar unten auf dem Blatt für schnelle Kinder (Milch oder Haus)\nBasis: die Karten Banane, Tomate, Schmetterling zuerst, Wortspeicher zum Abschreiben\nErweitert: alle sechs Wörter, die Teekarten, ein Wort nach Gehör aus einer anderen Sprache",
+  "notizen": "Didaktischer Schwerpunkt\n– Manche Wörter klingen in mehreren Sprachen ähnlich, andere ganz verschieden. Entscheidend ist das Hören.\n– Keine Sprache ist besser. Kein Kind wird wegen seiner Sprache vorgestellt, alles ist freiwillig.\n– Schreibweisen aus anderen Sprachen müssen nicht gelernt werden, sie dürfen nach Gehör geschrieben sein.\nAussprache zum Vorsprechen\n– Türkisch: muz wie „mus“ mit weichem s, burun „bu-run“, domates „do-ma-tes“, kelebek „ke-le-bek“, çay „tschai“, telefon „te-le-fon“, süt „süt“, ev „ew“\n– Am sichersten ist eine Sprachausgabe oder eine Aufnahme von Eltern. Vorher anhören.\nWortspeicher für das Memory (Deutsch, Englisch, Türkisch)\n– Banane, banana, muz · Nase, nose, burun · Tee, tea, çay · Telefon, telephone, telefon\n– Tomate, tomato, domates · Schmetterling, butterfly, kelebek · Milch, milk, süt · Haus, house, ev\nZu erwarten, aber nicht Pflicht\n– Nah: Banane und banana, Nase und nose, Tee und tea, Milch und milk, Haus und house. Alle drei nah: Telefon, Tomate.\n– Weit: muz, burun, süt, ev, und alle drei Wörter für Schmetterling. çay klingt anders als Tee.\n– Streiten Kinder, zählt die Begründung mit dem Klang.\nTee-Reise\n– te-Wörter: Tee, tea, thé, té. cha-Wörter: çay, чай (sprich „tschai“).\n– Portugiesisch sagt chá, obwohl es mit dem Schiff kam. Nur erwähnen, wenn jemand fragt.\nDifferenzierung\n– Basis: beginnt mit drei Wörtern und schreibt Wörter vom Wortspeicher ab.\n– Erweitert: sortiert alle Karten, erzählt die Reise und schreibt ein Wort nach Gehör.\n– Alle sprechen nach, ordnen, basteln und spielen.\nWenn die Zeit knapp wird\n– Zusatzpaar weglassen, Teekarten nur gemeinsam an der Tafel ordnen, beim Memory ein Paar statt zwei.",
+  "sachanalyse": "Wörter in mehreren Sprachen\n– Zwillingswörter sind Wörter verschiedener Sprachen, die etwas Ähnliches bedeuten und sehr ähnlich geformt sind [[sks 61]]\n– Kinder ordnen neuen Wörtern Bezeichnungen aus ihrer anderen Sprache zu und fragen nach [[sks 61]]\n– Manche mehrsprachige Kinder kennen Wörter für Familie oder Wohnen in der Familiensprache besser, für Schuldinge eher auf Deutsch [[sks 15]]\n– Wörter und Satzbau verschiedener Sprachen kann man vergleichen, auch wenn die Lehrkraft die Sprachen nicht spricht [[bredth21 1–3]]\n– Mehrsprachiges Arbeiten kommt eher zustande, wenn die Lehrkraft ausdrücklich dazu einlädt [[gantefort20 7]]\nWie Wörter reisen\n– Fast alle Sprachen haben eines von zwei Wörtern für Tee, beide stammen aus China [[wals138]]\n– Die Form „te“ kam mit niederländischen Händlern auf dem Seeweg nach Europa [[jurtee]]\n– Die Form „cha“ oder „chai“ verbreitete sich vor allem über Land, etwa als türkisches çay [[jurtee]]",
+  "lernvoraussetzungen": "Die Kinder lesen kurze Wörter und schreiben sie ab. Manche sprechen zu Hause eine weitere Sprache, andere hören Englisch aus Liedern. Vierergruppen und das Memory-Spiel sind bekannt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Wörter genau anhören und nachsprechen",
+     "kb": "sach",
+     "tz": [
+      1,
+      4
+     ]
+    },
+    {
+     "t": "kurze Wörter abschreiben",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "in der Gruppe einigen oder Unterschiede stehen lassen",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "Memory-Regeln einhalten",
+     "kb": "selbst",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Wörter in anderen Sprachen klingen alle ganz anders als auf Deutsch."
+    },
+    {
+     "t": "Klingt ein Wort ähnlich, bedeutet es sicher dasselbe."
+    },
+    {
+     "t": "Nur Kinder mit anderer Familiensprache können mitreden."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Drei Wörter und Wortspeicher zum Abschreiben als Basis",
+     "art": "diff"
+    },
+    {
+     "t": "Teekarten und Gehörschreibung für Erweitert",
+     "art": "diff"
+    },
+    {
+     "t": "Aussprache vorher anhören, Sprachausgabe bereitlegen",
+     "art": "sprache"
+    },
+    {
+     "t": "Wortkarten und Blätter auf festem Papier vorbereiten",
+     "art": "material"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können beim Vorsprechen genau Wörter in Deutsch, Englisch und Türkisch nachsprechen.",
+   "Die Schülerinnen und Schüler können mit den Wortkarten in der Gruppe begründet ähnlich und verschieden klingende Wörter ordnen.",
+   "Die Schülerinnen und Schüler können für das eigene Memory sorgfältig zwei Kartenpaare mit Bild und Wort herstellen.",
+   "Die Schülerinnen und Schüler können beim Memory mit beiden Wörtern ein gefundenes Paar vorsprechen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Meine Memory-Karten",
+   "s": {
+    "titel": "Meine Memory-Karten",
+    "groesse": 15,
+    "lin": "3"
+   },
+   "bs": [
+    {
+     "typ": "text",
+     "text": "Male auf beide Karten eines Paares dasselbe Bild. Schreibe ein Wort dazu. Schneide aus."
+    },
+    {
+     "typ": "text",
+     "text": "Punkte: Deutsch blau, Englisch rot, Türkisch grün, andere Sprache gelb."
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Paar 1: Deutsch",
+       "Paar 1: andere Sprache"
+      ],
+      [
+       "Paar 2: Deutsch",
+       "Paar 2: andere Sprache"
+      ],
+      [
+       "Zusatzpaar: Deutsch",
+       "Zusatzpaar: andere Sprache"
+      ]
+     ],
+     "zl": 3,
+     "sp": 2,
+     "kopf": false,
+     "zh": 40,
+     "senk": "oben",
+     "align": "mitte"
+    }
+   ]
+  }
+ ]
+}

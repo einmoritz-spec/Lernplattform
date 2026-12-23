@@ -1,0 +1,555 @@
+{
+ "thema": "mathe/vergroessern-parkette",
+ "titel": "Schieben, spiegeln oder beides? Unser Museum der Borten",
+ "kurz": "Mit Transparentpapier und Spiegel untersuchen die Kinder sechs Borten, ordnen sie und entwerfen eigene Bänder für ein Ratemuseum.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Verschiebungen und Achsenspiegelungen in Bandornamenten erkennen, Bänder danach ordnen und eigene Bänder nach Vorgabe entwerfen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Raum und Form",
+   "quelle": {
+    "id": "th26-m-18",
+    "t": "geometrische Abbildungen in Mustern (z. B. in Bandornamenten) erkennen und beschreiben"
+   }
+  },
+  "amk": [
+   "Mathematisch argumentieren",
+   "Mathematisch darstellen"
+  ],
+  "kinderziel": "Heute finden wir heraus, ob ein Band nur geschoben oder auch gespiegelt ist.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Transparentpapier",
+     "mass": "genau",
+     "inhalt": "das Stück, um das sich ein Band verschieben lässt,",
+     "op": "markieren"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mit mathematischen Objekten und Werkzeugen arbeiten"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "an den Bändern A bis C",
+     "erw": "auch am Band F"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit dem Spiegel",
+     "mass": "nachprüfbar",
+     "inhalt": "die Spiegelachsen quer und längs in Bändern",
+     "op": "bestimmen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "nur die Achsen quer, an den Bändern A bis C",
+     "erw": "Achsen quer und längs, an den Bändern A bis F"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in der Dreiergruppe nach den Merkmalen „Spiegel quer“ und „Spiegel längs“",
+     "mass": "begründet",
+     "inhalt": "die Bänder",
+     "op": "ordnen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "in zwei Gruppen: „mit Spiegel quer“ und „nur geschoben“",
+     "erw": "in vier Gruppen mit der Sonderfrage zu Band F"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "auf einem Streifen Karopapier",
+     "mass": "zu einer vorgegebenen Gruppe passend",
+     "inhalt": "ein eigenes Band",
+     "op": "entwerfen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "für die Gruppe „nur geschoben“ oder „Spiegel quer“",
+     "erw": "für „längs und quer“ oder ein Band, das erst beim Verschieben mit Umklappen wieder passt"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt unter die Dokumentenkamera Band A als Folienstreifen auf einen zweiten, gleichen Streifen und schiebt ihn langsam nach rechts.\nStoppt, als es noch nicht passt: „Passt es?“ Schiebt weiter bis zur Deckung.\nFragt: „Wie weit musste ich schieben?“ Lässt ein Kind die Strecke zeigen.\nKündigt an: „Heute eröffnen wir ein Museum für Borten. Dafür müssen wir wissen, welche Bänder was können.“",
+    "kinder": "Schauen still zu.\nSagen „Nein“, dann „Jetzt!“\nZeigen: „Von einer Fahne bis zur nächsten.“\nFragen: „Was sollen die Bänder denn können?“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "zwei Folienstreifen mit Band A, Dokumentenkamera"
+     }
+    ],
+    "kommentar": "Das Schieben wird als Prüfhandlung eingeführt: Ein Band passt nach einer bestimmten Strecke wieder auf sich. Die Enden bleiben dabei außer Acht."
+   },
+   {
+    "phase": "Bänder untersuchen",
+    "min": 22,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1,
+     2,
+     3
+    ],
+    "lehrer": "Gibt jeder Dreiergruppe das Blatt, je einen Streifen Transparentpapier und einen kleinen Spiegel. Rollen: Schieben, Spiegeln, Eintragen. Nach jedem Band wechseln.\nZeigt an Band B: Spiegel senkrecht auf das Band stellen. Sieht das Spiegelbild genauso aus wie der verdeckte Teil, ist dort eine Achse.\nFragt: „Wo genau steht dein Spiegel? Gibt es noch eine Stelle?“\nErinnert nach 15 Minuten: „Jetzt die Tabelle füllen und Gruppen bilden.“",
+    "kinder": "Verteilen Rollen.\nPausen ein Motiv ab, schieben und markieren die Strecke mit zwei Strichen.\nStellen den Spiegel quer und auf die Mittellinie und vergleichen.\nTragen ja oder nein ein und bilden Gruppen. Basis bearbeitet A bis C, Erweitert A bis F.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe Transparentpapier und 1 Spiegel"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Zwei Werkzeuge ersetzen das Raten: Schieben prüft die Wiederholung, der Spiegel die Achsen. Band C ist absichtlich tückisch, weil ein symmetrisches Motiv Achsen mitbringt, die man beim bloßen Hinsehen leicht übersieht.",
+    "auftrag": [
+     "22 Minuten",
+     "Prüft die Bänder mit Schieben und Spiegel und ordnet sie.",
+     "Dreiergruppe mit Rollenwechsel",
+     "Spiegel, Transparentpapier, Mittellinie",
+     "Fertig, wenn die Tabelle gefüllt ist und jede Gruppe ein Band hat.",
+     "Eine Nachbargruppe prüft ein Band nach.",
+     "Untersuchungsbänder"
+    ]
+   },
+   {
+    "phase": "Gruppen und Regeln",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Legt die sechs Bänder groß an die Tafel und lässt Gruppen nacheinander sortieren.\nFragt bei Band C: „Warum hat ein Tannenband Spiegel, obwohl niemand gespiegelt hat?“\nFasst vier Gruppenschilder: „nur geschoben“, „Spiegel quer“, „Spiegel längs“, „längs und quer“.\nFragt zu F: „Schieben klappt. Aber was passiert, wenn du nur halb schiebst und umklappst?“",
+    "kinder": "Legen und begründen.\nErklären: „Die Tanne ist schon selbst spiegelgleich.“\nSchreiben die Schilder ab.\nErweitert zeigt: „Halb schieben, umklappen, dann passt es.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "6 große Bänder, 4 Schilder, Spiegel"
+     }
+    ],
+    "kommentar": "Das Gespräch klärt den häufigsten Irrtum: Das Muster hat eine Achse, wenn der Spiegel passt, gleich wie das Band entstanden ist."
+   },
+   {
+    "phase": "Bewegungspause",
+    "min": 4,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [],
+    "lehrer": "Sagt an: „Ein Kind ist Band, eines ist Spiegelbild. Macht langsame Bewegungen mit den Armen nach. Dann schiebt euch: ein Schritt zur Seite, ohne zu drehen.“",
+    "kinder": "Bewegen sich zu zweit und tauschen.",
+    "medien": [],
+    "kommentar": "Spiegeln und Schieben werden kurz mit dem Körper erlebt."
+   },
+   {
+    "phase": "Eigenes Band entwerfen",
+    "min": 22,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Freiarbeit",
+     "Selbstkontrolle"
+    ],
+    "tz": [
+     4,
+     2
+    ],
+    "lehrer": "Lässt jedes Kind einen Gruppenzettel ziehen und gibt das Blatt „Mein Band“.\nZeigt: ein Motiv von höchstens 4 mal 4 Kästchen, dann weiterschieben. Für Spiegel längs zeichnet man oben und klappt nach unten.\nFragt am Platz: „Prüfe mit dem Spiegel. Passt dein Band zu deinem Zettel?“\nLässt Namen und Gruppe unten eintragen und die Gruppe nach hinten knicken.",
+    "kinder": "Lesen den Zettel.\nZeichnen und färben mindestens vier Wiederholungen.\nPrüfen selbst mit Spiegel und bessern nach.\nSchreiben den Namen, etwa „Zackenband“, und knicken die Gruppe weg.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "je Kind 1 Gruppenzettel, Buntstifte, Spiegel"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Entwerfen nach Vorgabe ist die Umkehrung des Untersuchens. Wer das Band baut, muss vorher wissen, woran man die Gruppe erkennt.",
+    "auftrag": [
+     "22 Minuten",
+     "Entwirf ein Band für deine Gruppe und prüfe es.",
+     "Allein",
+     "Gestrichelte Mittellinie, Spiegel, Zettel",
+     "Fertig, wenn mindestens vier Wiederholungen und ein Name da sind.",
+     "Prüfe mit dem Spiegel, ob dein Band zur Gruppe passt.",
+     "Mein Band für das Museum"
+    ]
+   },
+   {
+    "phase": "Museum",
+    "min": 14,
+    "soz": [
+     "ga"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Galeriegang",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Teilt in zwei Hälften: Die einen lassen ihre Bänder am Platz liegen, die anderen besuchen mit Spiegel. Nach 6 Minuten Wechsel.\nGibt den Auftrag: „Rate die Gruppe, prüfe mit dem Spiegel, dann klappe den Knick auf.“\nFragt nach: „Was habt ihr falsch geraten? Warum?“",
+    "kinder": "Bleiben als Museumsführer oder gehen als Besucher.\nRaten, prüfen, lesen die Lösung.\nSagen etwa: „Ich dachte, nur geschoben, aber der Spiegel passt quer.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "die Bänder, Spiegel"
+     }
+    ],
+    "kommentar": "Die Besucher müssen prüfen, nicht nur raten. So zeigt das Museum, ob die eigenen Bänder wirklich zur Gruppe passen."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Legt ein neues Band hin: lauter Buchstaben „T“. „Welche Gruppe? Wie prüft ihr das?“\nLässt Daumen zeigen: „Spiegel längs? Spiegel quer?“\nFragt: „Wo im Alltag habt ihr Bänder dieser Art gesehen?“\nFragt: „Was war beim Prüfen am schwersten?“",
+    "kinder": "Prüfen im Kopf und mit dem Spiegel: quer ja, längs nein.\nZeigen Daumen.\nNennen Borten am Pullover, Zäune, Fliesenkanten.\nSagen, zum Beispiel: „Den Spiegel genau in die Mitte stellen.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "ein Band aus T-Buchstaben, Spiegel"
+     }
+    ],
+    "kommentar": "Ein bekannter Buchstabe überträgt die Prüfung auf ein neues Motiv: Er hat nur eine Achse, und sie steht quer zum Band."
+   }
+  ],
+  "material": "Einstieg: Band A auf 2 Folien kopiert, Dokumentenkamera\n8 mal Blatt „Untersuchungsbänder“ (je Dreiergruppe eins, plus Reserve für die Tafel als Vergrößerung)\nJe Dreiergruppe: 2 Streifen Transparentpapier, 1 kleiner Spiegel (Schulspiegel), 1 Bleistift\nTafel: 6 Bänder auf A3 vergrößert, 4 Schilder „nur geschoben“, „Spiegel quer“, „Spiegel längs“, „längs und quer“\nJe Kind: 1 mal Blatt „Mein Band“, Buntstifte; je 2 Kinder 1 Spiegel\nGruppenzettel: 8 mal „nur geschoben“, 8 mal „Spiegel quer“, 4 mal „Spiegel längs“, 4 mal „längs und quer“; Basiskinder bekommen die ersten beiden, sichere Kinder die anderen\nReflexion: 1 Band aus 6 gleichen T-Buchstaben\nTimer",
+  "notizen": "Didaktischer Schwerpunkt\n– Jedes Band lässt sich verschieben. Manche haben zusätzlich Achsen quer oder längs, und das lässt sich nachprüfen.\n– Wo das Stück beginnt, ist nicht festgelegt. Die Schiebestrecke ist trotzdem immer gleich.\nLösungen\n– A (Fahnen): nur geschoben. B (Fahnen, abwechselnd gewendet): quer. C (Tannen): quer. D (Dreiecke oben und unten): längs. E (oben und unten, abwechselnd gewendet): längs und quer. F (abwechselnd oben und unten): weder quer noch längs; nach halbem Schieben und Umklappen passt es.\n– Schiebestrecke: A, C und D um ein Motiv, B, E und F um zwei.\n– T-Band: quer ja, längs nein.\nTypisches auffangen\n– Spiegel schräg: senkrecht zum Band oder genau auf die gestrichelte Linie stellen.\n– „C ist nur geschoben“: den Spiegel durch eine Tanne stellen.\nDifferenzierung\n– Basis: Bänder A bis C, unterscheidet nur „Spiegel quer“ und „nur geschoben“.\n– Erweitert: D bis F, beim Entwerfen ein Band, das erst beim Verschieben mit Umklappen passt.\nSicherheit\n– Kunststoffspiegel verwenden, keine Glasscherben.\nWenn die Zeit knapp wird\n– Die Bewegungspause verkürzen und das Museum auf einen Wechsel begrenzen.",
+  "sachanalyse": "Bänder und ihre Bewegungen\n– Bandornamente sind streifenförmige Muster, die durch regelmäßiges Verschieben eines Motivs entstehen [[pkcsy2 2–3]]\n– Bei manchen Bändern liegt eine Spiegelachse auf der Mittellinie, das ist die Längsspiegelung [[pkcsy2 3]]\n– Bei der Querspiegelung stehen die Spiegelachsen senkrecht zur Richtung des Bandes [[pkcsy2 3]]\n– Bei der Schubspiegelung wird verschoben und zugleich an der Mittellinie gespiegelt [[pkcsy2 3]]\n– Insgesamt gibt es nur sieben verschiedene Symmetrie-Typen von Bandornamenten [[pkcsy2 3]]\nPrüfen und Einteilen\n– Der gleichbleibende Abstand der Wiederholung heißt Elementarabstand [[siemsym3 2]]\n– Verschiedene Einteilungen eines Bandes können richtig sein [[siemsym3 2, 5]]\n– Mit Transparentpapier einen Abschnitt abpausen und weiterschieben macht das Verschieben sichtbar [[siemsym4 3]]\nUmwelt\n– Friese, Borten, Schlüsselbänder und Zopfmuster sind Bandornamente aus dem Alltag [[pkcsy2 2–3]]",
+  "lernvoraussetzungen": "Die Kinder kennen die Achsensymmetrie bei einzelnen Figuren, haben mit dem Spiegel gearbeitet und Muster fortgesetzt. Ganze Bänder haben sie noch nicht untersucht.",
+  "lv": {
+   "vw": [
+    {
+     "t": "eine Spiegelachse mit dem Spiegel finden",
+     "kb": "sach",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "genau abpausen und zeichnen",
+     "kb": "methode",
+     "tz": [
+      1,
+      4
+     ]
+    },
+    {
+     "t": "in der Dreiergruppe Rollen wechseln",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "Ergebnisse in eine Tabelle eintragen",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Manche Kinder halten den Spiegel schräg und sehen Achsen, wo keine sind."
+    },
+    {
+     "t": "Manche Kinder übersehen Achsen, die schon im Motiv stecken."
+    },
+    {
+     "t": "Manche Kinder verwechseln längs und quer."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Bänder A bis C und nur zwei Gruppen",
+     "art": "diff"
+    },
+    {
+     "t": "Bänder D bis F und anspruchsvollere Entwürfe",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter quer, längs, verschieben mit Pfeilbild",
+     "art": "sprache"
+    },
+    {
+     "t": "Folien und Bänder vorher vorbereiten",
+     "art": "material"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann mit Transparentpapier genau das Stück, um das sich ein Band verschieben lässt, markieren.",
+   "Der Schüler kann mit dem Spiegel nachprüfbar die Spiegelachsen quer und längs in Bändern bestimmen.",
+   "Der Schüler kann in der Dreiergruppe nach den Merkmalen „Spiegel quer“ und „Spiegel längs“ begründet die Bänder ordnen.",
+   "Der Schüler kann auf einem Streifen Karopapier zu einer vorgegebenen Gruppe passend ein eigenes Band entwerfen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Untersuchungsbänder",
+   "s": {
+    "titel": "Untersuchungsbänder",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "typ": "text",
+     "text": "Schiebt mit Transparentpapier. Stellt den Spiegel **quer** über das Band und **längs** auf die gestrichelte Linie. Alle: A bis C. Stern: D bis F."
+    },
+    {
+     "typ": "bild",
+     "src": "data:image/svg+xml;charset=utf-8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 770 84' width='770' height='84'><text x='14' y='52' font-family='Arial' font-size='30' font-weight='bold'>A</text><path stroke='%23222' stroke-width='2' d='M44 2h722M44 82h722'/><path stroke='%23bbb' stroke-dasharray='4 4' d='M44 42h722'/><path fill='%23444' d='M72 10h5v64h-5zM75 10 117 23 75 36zM162 10h5v64h-5zM165 10 207 23 165 36zM252 10h5v64h-5zM255 10 297 23 255 36zM342 10h5v64h-5zM345 10 387 23 345 36zM432 10h5v64h-5zM435 10 477 23 435 36zM522 10h5v64h-5zM525 10 567 23 525 36zM612 10h5v64h-5zM615 10 657 23 615 36zM702 10h5v64h-5zM705 10 747 23 705 36z'/></svg>",
+     "ratio": 0.10909090909090909,
+     "breite": 100
+    },
+    {
+     "typ": "bild",
+     "src": "data:image/svg+xml;charset=utf-8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 770 84' width='770' height='84'><text x='14' y='52' font-family='Arial' font-size='30' font-weight='bold'>B</text><path stroke='%23222' stroke-width='2' d='M44 2h722M44 82h722'/><path stroke='%23bbb' stroke-dasharray='4 4' d='M44 42h722'/><path fill='%23444' d='M73 10h5v64h-5zM75 10 117 23 75 36zM193 10h5v64h-5zM195 36 153 23 195 10zM253 10h5v64h-5zM255 10 297 23 255 36zM373 10h5v64h-5zM375 36 333 23 375 10zM433 10h5v64h-5zM435 10 477 23 435 36zM553 10h5v64h-5zM555 36 513 23 555 10zM613 10h5v64h-5zM615 10 657 23 615 36zM733 10h5v64h-5zM735 36 693 23 735 10z'/></svg>",
+     "ratio": 0.10909090909090909,
+     "breite": 100
+    },
+    {
+     "typ": "bild",
+     "src": "data:image/svg+xml;charset=utf-8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 770 84' width='770' height='84'><text x='14' y='52' font-family='Arial' font-size='30' font-weight='bold'>C</text><path stroke='%23222' stroke-width='2' d='M44 2h722M44 82h722'/><path stroke='%23bbb' stroke-dasharray='4 4' d='M44 42h722'/><path fill='%23444' d='M86 56h8v22h-8zM90 8 113 58 67 58zM176 56h8v22h-8zM180 8 203 58 157 58zM266 56h8v22h-8zM270 8 293 58 247 58zM356 56h8v22h-8zM360 8 383 58 337 58zM446 56h8v22h-8zM450 8 473 58 427 58zM536 56h8v22h-8zM540 8 563 58 517 58zM626 56h8v22h-8zM630 8 653 58 607 58zM716 56h8v22h-8zM720 8 743 58 697 58z'/></svg>",
+     "ratio": 0.10909090909090909,
+     "breite": 100
+    },
+    {
+     "typ": "bild",
+     "src": "data:image/svg+xml;charset=utf-8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 770 84' width='770' height='84'><text x='14' y='52' font-family='Arial' font-size='30' font-weight='bold'>D</text><path stroke='%23222' stroke-width='2' d='M44 2h722M44 82h722'/><path stroke='%23bbb' stroke-dasharray='4 4' d='M44 42h722'/><path fill='%23444' d='M115 34 67 34 67 8zM67 76 67 50 115 50zM205 34 157 34 157 8zM157 76 157 50 205 50zM295 34 247 34 247 8zM247 76 247 50 295 50zM385 34 337 34 337 8zM337 76 337 50 385 50zM475 34 427 34 427 8zM427 76 427 50 475 50zM565 34 517 34 517 8zM517 76 517 50 565 50zM655 34 607 34 607 8zM607 76 607 50 655 50zM745 34 697 34 697 8zM697 76 697 50 745 50z'/></svg>",
+     "ratio": 0.10909090909090909,
+     "breite": 100
+    },
+    {
+     "typ": "bild",
+     "src": "data:image/svg+xml;charset=utf-8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 770 84' width='770' height='84'><text x='14' y='52' font-family='Arial' font-size='30' font-weight='bold'>E</text><path stroke='%23222' stroke-width='2' d='M44 2h722M44 82h722'/><path stroke='%23bbb' stroke-dasharray='4 4' d='M44 42h722'/><path fill='%23444' d='M115 34 67 34 67 8zM67 76 67 50 115 50zM203 8 203 34 155 34zM155 50 203 50 203 76zM295 34 247 34 247 8zM247 76 247 50 295 50zM383 8 383 34 335 34zM335 50 383 50 383 76zM475 34 427 34 427 8zM427 76 427 50 475 50zM563 8 563 34 515 34zM515 50 563 50 563 76zM655 34 607 34 607 8zM607 76 607 50 655 50zM743 8 743 34 695 34zM695 50 743 50 743 76z'/></svg>",
+     "ratio": 0.10909090909090909,
+     "breite": 100
+    },
+    {
+     "typ": "bild",
+     "src": "data:image/svg+xml;charset=utf-8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 770 84' width='770' height='84'><text x='14' y='52' font-family='Arial' font-size='30' font-weight='bold'>F</text><path stroke='%23222' stroke-width='2' d='M44 2h722M44 82h722'/><path stroke='%23bbb' stroke-dasharray='4 4' d='M44 42h722'/><path fill='%23444' d='M115 34 67 34 67 8zM157 76 157 50 205 50zM295 34 247 34 247 8zM337 76 337 50 385 50zM475 34 427 34 427 8zM517 76 517 50 565 50zM655 34 607 34 607 8zM697 76 697 50 745 50z'/></svg>",
+     "ratio": 0.10909090909090909,
+     "breite": 100
+    },
+    {
+     "typ": "tabelle",
+     "sp": 5,
+     "zl": 7,
+     "kopf": true,
+     "kopfSp": true,
+     "align": "mitte",
+     "zh": 9,
+     "breiten": "inhalt",
+     "zellen": [
+      [
+       "Band",
+       "Schieben passt",
+       "Spiegel quer",
+       "Spiegel längs",
+       "Gruppe"
+      ],
+      [
+       "A",
+       "[ja]",
+       "[nein]",
+       "[nein]",
+       "[nur geschoben]"
+      ],
+      [
+       "B",
+       "[ja]",
+       "[ja]",
+       "[nein]",
+       "[quer]"
+      ],
+      [
+       "C",
+       "[ja]",
+       "[ja]",
+       "[nein]",
+       "[quer]"
+      ],
+      [
+       "D",
+       "[ja]",
+       "[nein]",
+       "[ja]",
+       "[längs]"
+      ],
+      [
+       "E",
+       "[ja]",
+       "[ja]",
+       "[ja]",
+       "[längs und quer]"
+      ],
+      [
+       "F",
+       "[ja]",
+       "[nein]",
+       "[nein]",
+       "[nur geschoben]"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Mein Band",
+   "s": {
+    "titel": "Mein Band",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "typ": "text",
+     "text": "Meine Gruppe steht auf meinem Zettel. Ein Motiv ist höchstens **4 Kästchen** breit. Zeichne es immer wieder."
+    },
+    {
+     "typ": "text",
+     "text": "**Probe**"
+    },
+    {
+     "typ": "bild",
+     "src": "data:image/svg+xml;charset=utf-8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 722 162' width='722' height='162'><path stroke='%23aaa' d='M1 1v160M21 1v160M41 1v160M61 1v160M81 1v160M101 1v160M121 1v160M141 1v160M161 1v160M181 1v160M201 1v160M221 1v160M241 1v160M261 1v160M281 1v160M301 1v160M321 1v160M341 1v160M361 1v160M381 1v160M401 1v160M421 1v160M441 1v160M461 1v160M481 1v160M501 1v160M521 1v160M541 1v160M561 1v160M581 1v160M601 1v160M621 1v160M641 1v160M661 1v160M681 1v160M701 1v160M721 1v160M1 1h720M1 21h720M1 41h720M1 61h720M1 81h720M1 101h720M1 121h720M1 141h720M1 161h720'/><path stroke='%23444' stroke-width='2' stroke-dasharray='8 6' d='M1 81h720'/></svg>",
+     "ratio": 0.22437673130193905,
+     "breite": 100
+    },
+    {
+     "typ": "text",
+     "text": "**Mein Band für das Museum**"
+    },
+    {
+     "typ": "bild",
+     "src": "data:image/svg+xml;charset=utf-8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 722 162' width='722' height='162'><path stroke='%23aaa' d='M1 1v160M21 1v160M41 1v160M61 1v160M81 1v160M101 1v160M121 1v160M141 1v160M161 1v160M181 1v160M201 1v160M221 1v160M241 1v160M261 1v160M281 1v160M301 1v160M321 1v160M341 1v160M361 1v160M381 1v160M401 1v160M421 1v160M441 1v160M461 1v160M481 1v160M501 1v160M521 1v160M541 1v160M561 1v160M581 1v160M601 1v160M621 1v160M641 1v160M661 1v160M681 1v160M701 1v160M721 1v160M1 1h720M1 21h720M1 41h720M1 61h720M1 81h720M1 101h720M1 121h720M1 141h720M1 161h720'/><path stroke='%23444' stroke-width='2' stroke-dasharray='8 6' d='M1 81h720'/></svg>",
+     "ratio": 0.22437673130193905,
+     "breite": 100
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "So heißt mein Band:",
+     "loesung": "zum Beispiel: Zackenband",
+     "z": 2
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Seine Gruppe (nach hinten knicken):",
+     "loesung": "die Gruppe vom Zettel",
+     "z": 2
+    }
+   ]
+  }
+ ]
+}

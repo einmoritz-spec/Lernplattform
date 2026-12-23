@@ -1,0 +1,316 @@
+{
+ "thema": "schulgarten/blumen-zierpflanzen",
+ "titel": "„Die Gelbe mit der dunklen Mitte, bitte!“ im Blumenladen",
+ "kurz": "Die Kinder lernen vier Sommerblumen an Farbe, Blüte und Blättern kennen und kaufen im Blumenladen ihren eigenen Strauß.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Sommerblumen nach Farbe, Blütenform und Größe unterscheiden und für einen kleinen Strauß auswählen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th10-sg-6",
+    "t": "geeignete Pflanzen für Sträuße und Gestecke sowie Pflanzgefäße hinsichtlich Farbe und Größe auswählen"
+   }
+  },
+  "kinderziel": "Heute kaufe ich im Blumenladen drei Blumen und sage, wie sie heißen.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an den echten Blumen",
+     "mass": "richtig",
+     "inhalt": "mindestens drei Sommerblumen",
+     "op": "benennen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit zwei sehr verschiedenen Blumen und der Bildkarte daneben",
+     "erw": "alle vier Blumen ohne Bildkarte"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "im Blumenladen",
+     "mass": "ohne Nennung des Namens",
+     "inhalt": "eine gewünschte Blume mit zwei Merkmalen",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit Farbe und Größe, dazu auf die Bildkarte zeigen",
+     "erw": "mit Farbe, Blüte und Blatt, als Verkäuferin auch mit geschlossenen Augen nachfühlen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "als Verkäuferin oder Verkäufer",
+     "mass": "passend zur Beschreibung",
+     "inhalt": "die richtige Blume aus den Gläsern",
+     "op": "auswählen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "aus zwei Gläsern, mit der Rückfrage „Diese?“",
+     "erw": "aus vier Gläsern, mit eigener Nachfrage und Beratung zum Stiel für die Vase"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Lernspiel"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Stellt vier Gläser mit je einer Sorte Blumen in die Mitte, noch ohne Schild. Legt den Finger auf den Mund und wartet.\nSagt: „Ich denke an eine Blume. Sie ist gelb. Sie ist groß. In der Mitte ist sie dunkel. Zeig mit dem Finger, sag noch nichts.“\nNimmt die Blume heraus: „Diese Blume heißt Sonnenblume.“\nMacht drei weitere Rätsel zu Ringelblume, Studentenblume und Schmuckkörbchen (Wortlaut in den Notizen) und nennt jedes Mal erst nach dem Zeigen den Namen.",
+    "kinder": "Schauen still.\nHören das Rätsel und zeigen auf ein Glas.\nSprechen den Namen im Chor nach.\nZeigen bei jedem neuen Rätsel wieder und sagen, woran sie es gemerkt haben, zum Beispiel „Die ist rosa“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "4 bis 6 Gläser oder kleine Eimer mit Ringelblumen, Sonnenblumen, Studentenblumen und Schmuckkörbchen"
+     }
+    ],
+    "kommentar": "Das Rätsel zwingt zum genauen Hinschauen, bevor ein Name da ist. Erst sehen, dann benennen: So hängt der neue Name an einem Merkmal."
+   },
+   {
+    "phase": "Namen klatschen",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Klatscht vor: „Son-nen-blu-me“, dann „Rin-gel-blu-me“, „Stu-den-ten-blu-me“, „Schmuck-körb-chen“.\nHält zu jedem Namen die Blume hoch.\nZeigt ein Blatt jeder Sorte und lässt fühlen: „Rau oder glatt? Breit wie eine Hand oder fein wie Fäden?“\nLegt zu jedem Glas eine große Bildkarte mit gemalter Blüte. Lässt vier Kinder die Karten zuordnen.\nSpielt kurz „Welche ist weg?“: Alle schließen die Augen, ein Glas verschwindet hinter dem Rücken.",
+    "kinder": "Stehen auf und klatschen jeden Namen mit.\nFühlen reihum ein Blatt und sagen ein Wort: „rau“, „fein“.\nVier Kinder legen die Bildkarten an die Gläser.\nÖffnen die Augen und rufen den Namen der fehlenden Blume.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "4 große Bildkarten mit je einer gemalten Blüte (DIN A5)"
+     },
+     {
+      "typ": "frei",
+      "name": "4 bis 6 Gläser oder kleine Eimer mit Ringelblumen, Sonnenblumen, Studentenblumen und Schmuckkörbchen"
+     }
+    ],
+    "kommentar": "Klatschen trennt die langen Namen in Silben, die auch Kinder mit wenig Deutsch mitsprechen können. Das Blatt ist das zweite Merkmal, wenn die Farbe allein nicht reicht."
+   },
+   {
+    "phase": "Blumenladen vormachen",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Rollenspiel"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Spielt mit einem Kind vor. Ist erst die Kundin: „Guten Tag. Ich möchte die Gelbe mit der dunklen Mitte, bitte.“ Der Name wird nicht gesagt.\nHilft dem Kind als Verkäufer: Es reicht die Blume, sagt „Bitte, eine Sonnenblume“, die Kundin sagt „Danke“.\nHängt zwei Bildzeichen auf: Mund (beschreiben), Hand (Blume geben).\nZeigt, wie man eine Blume unten am Stiel hält, nicht am Kopf.",
+    "kinder": "Schauen zu.\nEin Kind spielt den Verkäufer.\nSprechen die drei Sätze gemeinsam nach.\nZeigen mit der leeren Hand den Griff am Stiel.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Zwei Bildzeichen: Mund und Hand"
+     },
+     {
+      "typ": "frei",
+      "name": "4 bis 6 Gläser oder kleine Eimer mit Ringelblumen, Sonnenblumen, Studentenblumen und Schmuckkörbchen"
+     }
+    ],
+    "kommentar": "Ein fester Sprechrahmen aus drei Sätzen entlastet. Die Kinder müssen nur noch das Merkmal selbst finden."
+   },
+   {
+    "phase": "Im Blumenladen",
+    "min": 12,
+    "soz": [
+     "pa",
+     "ga"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Rollenspiel",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     1,
+     2,
+     3
+    ],
+    "lehrer": "Verteilt die Kinder auf 6 Läden (Tische) mit je 4 Gläsern. In jedem Laden sind zwei Paare: eine Kundin oder ein Kunde, eine Verkäuferin oder ein Verkäufer.\nSagt: „Kauft drei verschiedene Blumen. Sag nie den Namen. Sag, wie sie aussieht.“\nGibt nach 6 Minuten das Klangzeichen: „Tausch!“ Die Sträuße wandern in die eigenen Trinkbecher mit wenig Wasser.\nGeht herum, hilft mit Fragen: „Welche Farbe? Wie sieht die Mitte aus?“ Füllt leere Gläser aus dem Nachschubeimer auf.",
+    "kinder": "Die Kundin beschreibt eine Blume. Die Verkäuferin reicht eine Blume und fragt „Diese?“.\nBei Ja sagt die Verkäuferin den Namen. Die Kundin spricht ihn nach.\nDrei Mal, dann steht der Strauß im Becher mit dem eigenen Namensschild.\nNach dem Klangzeichen tauschen die beiden Kinder die Rollen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "6 Läden mit je 4 Gläsern und je 4 Blumen jeder Sorte, Nachschubeimer, 24 Becher mit wenig Wasser und Namensschild, 6 Sätze Bildkärtchen"
+     }
+    ],
+    "kommentar": "Zwei Paare je Laden heißt: Zwölf Kinder sprechen gleichzeitig. Wer beschreibt, muss hinsehen, und wer verkauft, muss zuhören.",
+    "auftrag": [
+     "12 Minuten",
+     "Beschreibe die Blume, ohne den Namen zu sagen.",
+     "Zu zweit, zwei Paare in einem Laden",
+     "Bildkärtchen der vier Blumen auf dem Tisch",
+     "Fertig, wenn drei verschiedene Blumen in deinem Becher stehen.",
+     "Die Verkäuferin fragt „Diese?“ und du schaust genau hin.",
+     "Blumenladen mit Rollentausch"
+    ]
+   },
+   {
+    "phase": "Mein Strauß",
+    "min": 4,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Sagt: „Zeig dem Nachbarkind jede Blume und sag ihren Namen.“\nRuft dabei leise einzelne Kinder auf und lässt sie ihre Blumen nennen. Hilft mit dem ersten Klatschen.\nLässt früher Fertige ihren Becher malen.",
+    "kinder": "Zeigen und nennen ihre drei Blumen.\nDas Nachbarkind nickt oder sagt: „Klatsch noch mal.“\nWer fertig ist, malt eine Blume mit der richtigen Farbe.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Sträuße in den Bechern, Zeichenpapier und Buntstifte"
+     }
+    ],
+    "kommentar": "Jedes Kind nennt seine Namen noch einmal am eigenen Strauß. Die Lehrkraft hört dabei, wer welche Blume sicher kennt."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Fragt: „Welche Blume war leicht zu beschreiben? Welche war schwer?“\nHält Ringelblume und Studentenblume nebeneinander: „Beide sind gelb oder orange. Woran merkst du den Unterschied?“\nSpielt ein letztes Rätsel, diesmal gibt ein Kind den Hinweis.\nLässt mit dem Daumen zeigen: „Ich weiß, wie meine Blumen heißen.“ Sagt, wo die Sträuße stehen und dass jedes Kind seinen heute mitnehmen darf.",
+    "kinder": "Erzählen, zum Beispiel „Die Sonnenblume war leicht, weil sie so groß ist“.\nVergleichen die Blätter und die Größe.\nRaten das Rätsel eines Kindes.\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Je eine Ringelblume und Studentenblume"
+     }
+    ],
+    "kommentar": "Der Vergleich der zwei ähnlich gefärbten Blumen zeigt, dass die Farbe allein nicht genügt. So bleibt die Einsicht der Stunde hängen."
+   }
+  ],
+  "material": "Blumen aus dem Schulgarten oder vom Markt: etwa 28 Stiele je Sorte (24 für die Läden, 4 zum Nachlegen): Ringelblume, kleinblütige Sonnenblume, Studentenblume, Schmuckkörbchen, Stiele etwa 25 cm, vorher zugeschnitten\n24 Gläser oder Eimer für 6 Läden (je 4), 1 Nachschubeimer, 4 bis 6 Gläser für den Sitzkreis\n4 große Bildkarten (A5, je eine gemalte Blüte: große gelbe Blüte mit dunkler Mitte, orange Blüte mit vielen Blättchen, kleine dicht gefüllte gelbe Blüte, rosa Blüte mit gelber Mitte)\n6 Sätze Bildkärtchen (je Laden die vier Bilder klein)\n24 Becher mit wenig Wasser und Namensschild (auf einem Tablett vorbereitet)\n2 Bildzeichen (Mund, Hand), Klangschale, Zeichenpapier, Buntstifte\nVorher: nach Allergien gegen Korbblütler fragen (alle vier Blumen sind Korbblütler)",
+  "notizen": "Didaktischer Schwerpunkt\n– Ein Name wird gebraucht, um etwas zu unterscheiden. Die Kinder kommen vom Merkmal zum Namen.\n– Die Namen nie abfragen, bevor die Kinder sie mehrmals an der echten Blume gehört haben.\n– Vorhandene Sommerblumen nehmen. Vier deutlich verschiedene Sorten sind wichtiger als genau diese.\n\nRätsel zum Vorsprechen\n– Sonnenblume: „Sie ist gelb. Sie ist groß. In der Mitte ist sie dunkel.“\n– Ringelblume: „Sie ist orange oder gelb. Sie ist so groß wie ein Keks. Sie hat viele schmale Blütenblätter.“\n– Studentenblume: „Sie ist klein. Ihre Blüte ist dick und kraus. Ihre Blätter sind in viele kleine Teile geschnitten. Sie riecht stark.“\n– Schmuckkörbchen: „Sie ist rosa oder weiß. In der Mitte ist sie gelb. Ihre Blätter sind fein wie Fäden.“\n– Wenn die eigenen Blumen anders aussehen, die Rätsel an die echte Blume anpassen.\n\nSprechrahmen im Laden\n– Kundin: „Ich möchte die …, bitte.“ Verkäuferin: „Diese?“ Bei Ja: „Bitte, eine …“ Kundin: „Danke, eine …“\n\nDifferenzierung\n– Basis: Laden mit zwei sehr verschiedenen Blumen beginnen (Sonnenblume und Schmuckkörbchen), Bildkärtchen in der Hand, Kundin darf zuerst auf das Kärtchen zeigen. Danach die anderen zwei dazunehmen.\n– Erweitert: Die Verkäuferin schließt einmal die Augen, erfühlt Blüte und Blatt und rät den Namen. Sie berät: „Welche Blume hat einen langen Stiel für die Vase?“ (an den eigenen Blumen vergleichen).\n– Kinder mit wenig Deutsch klatschen die Silben mit und zeigen auf die Bildkarte.\n\nSicherheit\n– Vorher Allergien erfragen. Wer betroffen ist, spielt nur mit den Bildkärtchen.\n– Nichts in den Mund nehmen, auch wenn manche Blüten essbar sind. Nach der Stunde Hände waschen.\n– Keine Blumen mit Stacheln, keine giftigen Arten (zum Beispiel Rittersporn oder Maiglöckchen).\n\nWenn die Zeit knapp wird\n– Das Spiel „Welche ist weg?“ streichen.\n– „Mein Strauß“ in die Reflexion nehmen.",
+  "sachanalyse": "Vier Blumen und ihre Namen\n– Die Garten-Ringelblume blüht gelb oder orange von April bis Oktober, wird 40 bis 60 cm hoch und eignet sich als Schnittblume [[lkb 112]]\n– Die Sonnenblume blüht gelb oder rot von Juli bis Oktober und wird je nach Sorte 30 bis 400 cm hoch [[lkb 112]]\n– Die Studentenblume blüht gelb oder orange, wird nur 20 bis 30 cm hoch und ist eine Schnitt- und Duftblume [[lkb 112]]\n– Das Schmuckkörbchen blüht rosa, rot oder weiß von Juli bis Oktober und wird 30 bis 120 cm hoch [[lkb 112]]\nBlumen unterscheiden\n– Durch Vergleichen und Ordnen entdeckt man Unterschiede und Gemeinsamkeiten von Pflanzen [[lkb 150]]\n– Für den Schulgarten zählen neben der Blütenpracht auch Auffälligkeiten und Besonderheiten der Blumen [[lkb 111]]\nSommerblumen im Schulgarten\n– Sommerblumen und Stauden stehen im Schulgarten in Zierbeeten oder als Rand um die Nutzbeete [[lkb 109]]\n– Viele Sommerblumen werden im März vorgezogen, kommen Mitte Mai ins Beet und blühen noch vor den Sommerferien [[lkb 111–113]]",
+  "lernvoraussetzungen": "Die Kinder kennen Blumen aus dem Alltag und nennen oft nur das Wort „Blume“ oder eine Farbe. Zuhören, reihum sprechen und zu zweit spielen gelingt mit festen Sätzen und Zeichen. Lesen wird nicht vorausgesetzt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "die Grundfarben benennen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "einem Partnerkind zuhören und eine Antwort geben",
+     "kb": "selbst",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "die Wörter groß, klein, Mitte und Blatt verstehen",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Alle Blumen heißen für die Kinder einfach „Blume“ oder nach ihrer Farbe."
+    },
+    {
+     "t": "Zwei gelbe Blumen werden für dieselbe Sorte gehalten."
+    },
+    {
+     "t": "Beim Beschreiben rutscht der Name heraus, weil das Kind ihn zeigen will."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Zwei sehr verschiedene Blumen und Bildkärtchen für den Start",
+     "art": "diff"
+    },
+    {
+     "t": "Nachfühlen mit geschlossenen Augen und Beratung für sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Namen klatschen und Sprechrahmen aus drei Sätzen",
+     "art": "sprache"
+    },
+    {
+     "t": "Blumen schneiden, Läden aufbauen, Becher mit Wasser vorab füllen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können an den echten Blumen richtig mindestens drei Sommerblumen benennen.",
+   "Die Schülerinnen und Schüler können im Blumenladen ohne Nennung des Namens eine gewünschte Blume mit zwei Merkmalen beschreiben.",
+   "Die Schülerinnen und Schüler können als Verkäuferin oder Verkäufer passend zur Beschreibung die richtige Blume aus den Gläsern auswählen."
+  ]
+ },
+ "blaetter": []
+}

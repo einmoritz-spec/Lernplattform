@@ -1,0 +1,385 @@
+{
+ "thema": "mathe/daten-diagramme",
+ "titel": "Unsere Schuhe stehen Schlange: Wovon gibt es am meisten?",
+ "kurz": "Die Kinder bauen aus ihren eigenen Schuhen ein Bodendiagramm und entdecken an großen Stiefeln, warum es eine Startlinie und gleiche Felder braucht.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Strichlisten, Tabellen und einfache Diagramme anfertigen und die erhobenen Daten auswerten",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Daten und Zufall",
+   "quelle": {
+    "id": "th26-m-21",
+    "t": "Strichlisten, Tabellen und einfache Diagramme anfertigen und die erhobenen Daten auswerten"
+   }
+  },
+  "amk": [
+   "Mathematisch darstellen",
+   "Mathematisch argumentieren"
+  ],
+  "kinderziel": "Heute zeigen uns unsere Schuhe, wovon es am meisten gibt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Bau des Bodendiagramms",
+     "mass": "am richtigen Platz",
+     "inhalt": "den eigenen Schuh in das nächste freie Feld seiner Sorte",
+     "op": "stellen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit der Bildkarte seiner Schuhsorte in der Hand, die neben die Reihe passen muss",
+     "erw": "und dabei bei einem anderen Kind prüfen, ob Startseil und Feld stimmen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an den Schuhreihen",
+     "mass": "richtig",
+     "inhalt": "die Sorte mit den meisten und die mit den wenigsten Schuhen",
+     "op": "benennen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf die längste Reihe und Mitzählen der Schuhe",
+     "erw": "mit der Zahl, um wie viele Schuhe eine Reihe länger ist, belegt mit roten Zusatzpappen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Beispiel der großen Stiefel",
+     "mass": "in eigenen Worten",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum die längere Reihe nicht immer mehr Schuhe hat"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen, welche Stiefel und Schuhe keinen Partner haben",
+     "erw": "mit beiden Regeln, gleicher Anfang und gleich große Felder"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "zum eigenen Schuh",
+     "mass": "genau",
+     "inhalt": "einen Klebepunkt in das nächste Kästchen der passenden Reihe",
+     "op": "kleben"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Finger eines Partnerkindes auf dem richtigen Kästchen",
+     "erw": "und danach am Punktebild zeigen, welcher Punkt für welchen Schuh steht"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Der Schuhhaufen",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Blitzlicht"
+    ],
+    "tz": [],
+    "lehrer": "Lässt jedes Kind einen Straßenschuh von der Garderobe holen und auf die Zeitung in der Mitte legen. Schweigt und wartet.\nFragt: „Was gibt es in unserem Haufen am meisten?“\nLegt drei Bildkarten aus: Klettverschluss, Schnürsenkel, anderer Schuh.\nGibt jedem Kind einen Muggelstein: „Lege ihn auf die Karte, die du für die häufigste hältst.“",
+    "kinder": "Holen einen Schuh und legen ihn auf den Haufen.\nÄußern sich frei, zum Beispiel: „Viele Klettschuhe!“ oder „Da sind große Stiefel.“\nBenennen die drei Karten.\nLegen reihum den Muggelstein auf eine Karte und sagen: „Ich glaube, …“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "eine alte Zeitung"
+     },
+     {
+      "typ": "frei",
+      "name": "drei Bildkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "24 Muggelsteine"
+     }
+    ],
+    "kommentar": "Der Haufen ist eine echte Unordnung, die die Kinder selbst erzeugt haben. Die Vermutung mit dem Stein gibt jedem Kind einen Grund, später genau hinzusehen."
+   },
+   {
+    "phase": "Problem: Der Stiefelstreich",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Erzählen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Stellt neben den Haufen zwei eigene Reihen: 3 große Stiefel mit je einer großen Lücke und 5 kleine Hausschuhe dicht an dicht.\nBehauptet: „Die Stiefelreihe ist länger. Also sind es mehr Stiefel!“\nFragt: „Wie können wir das prüfen?“ Lässt je einen Stiefel neben einen Hausschuh stellen.\nLegt das Startseil und gleich große Pappen aus: „Jeder Schuh bekommt ein Feld. Alle fangen am Seil an.“ Lässt zwei Kinder die Reihen neu stellen.",
+    "kinder": "Schauen die beiden Reihen an.\nWidersprechen: „Da sind Lücken!“ oder „Die Stiefel sind so dick.“\nStellen Paare und sehen: Zwei Hausschuhe haben keinen Partner.\nStellen die Schuhe in die Felder und zählen: 3 Stiefel, 5 Hausschuhe.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "3 große Stiefel und 5 kleine Schuhe der Lehrkraft"
+     },
+     {
+      "typ": "frei",
+      "name": "ein Seil"
+     },
+     {
+      "typ": "frei",
+      "name": "10 Pappen im Format A4"
+     }
+    ],
+    "kommentar": "Der absichtliche Fehler macht sichtbar, wofür Startlinie und gleiche Felder gut sind. Weil die Kinder widersprechen, ist die Regel ihre eigene Lösung und keine Vorschrift."
+   },
+   {
+    "phase": "Erarbeitung: Unser Schuhdiagramm",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Erkunden",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Legt die drei Bildkarten untereinander ans Startseil und daneben je eine Reihe leerer Pappen.\nRuft Sorte für Sorte: „Wer einen Klettschuh hat, kommt nacheinander.“\nFragt bei jedem dritten Kind: „Steht der Schuh richtig?“\nZählt mit allen jede Reihe und lässt die Zahlenkarte ans Reihenende legen.\nFotografiert das fertige Diagramm von oben.",
+    "kinder": "Suchen ihren Schuh im Haufen und behalten ihn in der Hand.\nStellen ihn in das nächste freie Feld, die Spitze zeigt immer in dieselbe Richtung.\nAntworten: „Ja“ oder „Da ist ein Feld frei geblieben.“\nZählen laut mit und legen die passende Zahlenkarte.\nSchauen ihr Werk an.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "drei Bildkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "48 Pappen im Format A4"
+     },
+     {
+      "typ": "frei",
+      "name": "Zahlenkarten 0 bis 20"
+     },
+     {
+      "typ": "frei",
+      "name": "Kamera oder Schultablet"
+     }
+    ],
+    "kommentar": "Jedes Kind ist mit seinem eigenen Ding Teil der Darstellung. Ein Schuh je Feld ist die einfachste Form von einem Kästchen für ein Kind.",
+    "auftrag": [
+     "10 Minuten",
+     "Stelle deinen Schuh in ein Feld.",
+     "Alle zusammen, nacheinander",
+     "Bildkarte am Anfang der Reihe",
+     "Fertig, wenn kein Schuh mehr im Haufen liegt.",
+     "Das Kind nach dir prüft Seil und Feld.",
+     "Unser Schuhdiagramm am Boden"
+    ]
+   },
+   {
+    "phase": "Auswertung: Die Reihen erzählen",
+    "min": 8,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Think-Pair-Share",
+     "Lernspiel"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Fragt und lässt zuerst ins Ohr des Nachbarkinds flüstern: „Wovon gibt es die meisten? Wovon die wenigsten?“\nSagt: „Wer einen Schuh aus der längsten Reihe hat, steht auf.“\nFragt: „Wie viele Schuhe fehlen der kurzen Reihe, bis sie so lang ist wie die lange?“ Gibt Erweitertkindern rote Pappen zum Anlegen.\nGeht zu den Muggelsteinen: „Stimmt, was ihr vermutet habt?“",
+    "kinder": "Flüstern ihre Antwort, dann nennt ein Paar sie laut und zeigt die Reihe.\nStehen auf und setzen sich wieder.\nLegen rote Pappen an die kurze Reihe, bis beide gleich lang sind, und zählen nur die roten.\nVergleichen: „Ich habe richtig getippt“ oder „Es sind mehr Klettschuhe, als ich dachte.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "rote Pappen im Format A4, etwa 20 Stück"
+     }
+    ],
+    "kommentar": "Erst flüstern, dann sagen: So spricht jedes Kind. Die roten Pappen machen aus dem Unterschied etwas, das man anfassen und zählen kann."
+   },
+   {
+    "phase": "Sicherung: Der Schuh geht, der Punkt bleibt",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vormachen",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Legt das Plakat mit drei Kästchenreihen und denselben Bildkarten neben das Diagramm.\nMacht es mit einem Stiefel vor: erstes Kästchen am Strich, Punkt kleben, Schuh wegnehmen.\nRuft die drei Sorten gleichzeitig an ihre Reihe.\nSchickt fertige Kinder mit dem Schuh zur Garderobe und zurück auf ihren Platz.",
+    "kinder": "Vergleichen Plakat und Boden.\nSchauen zu und sagen die Schritte nach.\nKleben nacheinander in ihrer Reihe einen Punkt und nehmen ihren Schuh.\nBringen den Schuh weg und setzen sich wieder.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "ein Plakat mit 3 Reihen zu je 20 Kästchen von 5 cm"
+     },
+     {
+      "typ": "frei",
+      "name": "24 Klebepunkte"
+     }
+    ],
+    "kommentar": "Aus den Dingen wird ein Bild, das bleibt. Weil Schuh für Schuh durch Punkt für Punkt ersetzt wird, sehen die Kinder, dass beides dasselbe erzählt."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Hängt das Punktebild auf und fragt: „Welcher Punkt ist deiner? Was zeigt das Bild über unsere Schuhe?“\nZeichnet zwei Punktreihen an die Tafel: oben 6 Punkte ab einem Strich, unten 5 Punkte, die erst weiter rechts beginnen und weiter nach rechts reichen.\nSagt: „Tilo sagt, unten sind mehr. Daumen hoch, wenn er recht hat.“\nFragt: „Was muss Tilo ändern?“",
+    "kinder": "Zeigen ihren Punkt und nennen die längste Reihe.\nZählen still.\nZeigen den Daumen nach unten und begründen: „Oben sind 6, unten nur 5.“\nAntworten: „Am Strich anfangen und die Punkte untereinander kleben.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "das Punktebild"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel und Kreide"
+     }
+    ],
+    "kommentar": "Die neue Aufgabe prüft, ob die Kinder die Regel auch ohne Schuhe anwenden. Die Daumenprobe zeigt der Lehrkraft in Sekunden, wer noch nach der Länge urteilt."
+   }
+  ],
+  "material": "Je Kind: ein Straßenschuh aus der Garderobe, 1 Muggelstein, 1 Klebepunkt\nFür den Boden: alte Zeitung, ein Seil von etwa 2 m als Startlinie, 58 Pappen im Format A4 (48 für das Diagramm, 10 für den Stiefelstreich)\nDifferenzierung: Basis hält eine kleine Bildkarte der eigenen Schuhsorte (24 Stück, je 8 pro Sorte), Erweitert bekommt etwa 20 rote Pappen\nLehrkraft: 3 große Stiefel, 5 kleine Hausschuhe, 3 große Bildkarten (Klettverschluss, Schnürsenkel, anderer Schuh), Zahlenkarten 0 bis 20, Plakat mit 3 Kästchenreihen, Kamera\nRaum: eine freie Fläche von etwa 5 m mal 3 m, zum Beispiel im Flur",
+  "notizen": "Didaktischer Schwerpunkt\n– Nur eine Einsicht: Wer Anzahlen an Reihen ablesen will, braucht eine gemeinsame Startlinie und gleich große Felder.\n– Die Schuhe selbst sind das Diagramm. Fachwörter wie Säule oder Achse kommen nicht vor.\n\nAblauf im Raum\n– Alle sitzen um die freie Fläche. Die Reihen liegen nebeneinander, die Pappen stoßen mit der langen Seite aneinander.\n– Die Pappen vor der Stunde stapelweise neben die Fläche legen.\n– Wird eine Sorte größer als 20, die Sorte teilen, zum Beispiel Klettschuhe mit einem und mit zwei Riemen.\n\nBildkarten\n– Groß (A5), je ein gezeichneter Schuh: Klett mit zwei Riemen, Schnürschuh mit Schleife, Stiefel für „anderer Schuh“.\n– Unter den drei Karten an der Tafel stehen dieselben Bilder auf dem Plakat.\n\nDifferenzierung\n– Basis: kleine Bildkarte der eigenen Sorte in der Hand, legt sie neben die große Karte und findet so die Reihe. Zeigt die längste Reihe mit dem Finger.\n– Erweitert: prüft beim Nachbarkind Seil und Feld, ermittelt mit roten Pappen, wie viele Schuhe fehlen.\n– Alle Kinder stellen einen Schuh, kleben einen Punkt und flüstern ihre Antwort.\n\nWenn die Zeit knapp wird\n– Auswertung auf die Frage nach den meisten und wenigsten kürzen.\n– Die Punkte später am Tag kleben, dafür das Foto als Vorlage nutzen.\n\nSicherheit\n– Schuhe nur am Boden bewegen, niemand wirft. Die Pappen liegen auf rutschfestem Boden, niemand läuft darüber.",
+  "sachanalyse": "Warum eine Ordnung nötig ist\n– Eine ungeordnete Sammlung wie eine Urliste unterscheidet sich von geordneten Formen wie Tabelle und Diagramm [[pkdfm15 17]]\n– Dass alle Säulen an der Grundlinie beginnen und von dort nach oben wachsen, soll ausdrücklich besprochen werden [[pkdcheck pkdcheck:1]]\n– Typisch sind Säulen ohne gemeinsame Grundlinie, ungleiche Abstände und fehlende Beschriftung [[pkdfehler pkdfehler:1]]\n\nVom Ding zum Bild\n– Mit Steckwürfeln, Perlen oder Klebezetteln wird zuerst gehandelt, das sichert das Verständnis und wird dann schrittweise abstrakter [[pkdcheck pkdcheck:1]]\n– Antworten lassen sich mit Gegenständen wie Muggelsteinen oder Klebezetteln sammeln und in verschiedenen Darstellungen vergleichen [[pkdkosammeln 5–6]]\n– Die Fragen sollen das Interesse der Kinder treffen, in Klasse 1 zum Beispiel zur eigenen Familie [[pkdfm15 13]]\n\nAblesen\n– Am Anfang hilft es, die Säulen zuerst einzeln zu betrachten [[pkdkolesen 3–6]]\n– Bei „Wie viel mehr?“ denken manche Kinder nur an die höchste Säule, gemeint ist aber der Unterschied zwischen zwei Säulen [[pkdkolesen 3]]\n– Zum Einstieg reichen wenige Merkmale und kleine Zahlen [[pkdkosammeln 3]]",
+  "lernvoraussetzungen": "Die Kinder können Gegenstände nach einem sichtbaren Merkmal sortieren, bis 20 zählen und zwei Anzahlen durch Zuordnen vergleichen. Lesen und Schreiben werden nicht vorausgesetzt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Schuhe nach dem Verschluss unterscheiden",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "bis 20 zählen und Zahlen auf Karten wiedererkennen",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "im Kreis warten, bis die eigene Sorte dran ist",
+     "kb": "selbst",
+     "tz": [
+      1,
+      4
+     ]
+    },
+    {
+     "t": "zwei Mengen Stück für Stück zuordnen",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Manche Kinder halten die längere Reihe für die größere Anzahl, auch wenn die Dinge verschieden groß sind oder Lücken haben."
+    },
+    {
+     "t": "Manche Kinder antworten auf „Wie viele mehr?“ mit der Anzahl der größeren Reihe.",
+     "b": [
+      "pkdkolesen",
+      "3"
+     ]
+    }
+   ],
+   "kons": [
+    {
+     "t": "Bildkarte der eigenen Sorte für unsichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Rote Pappen zum Ergänzen für Kinder, die schon Unterschiede bestimmen",
+     "art": "diff"
+    },
+    {
+     "t": "Satzanfänge „Am meisten …“ und „Ich glaube …“ vorsprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Freie Fläche und Pappstapel vor der Stunde vorbereiten",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann beim Bau des Bodendiagramms am richtigen Platz den eigenen Schuh in das nächste freie Feld seiner Sorte stellen.",
+   "Der Schüler kann an den Schuhreihen richtig die Sorte mit den meisten und die mit den wenigsten Schuhen benennen.",
+   "Der Schüler kann am Beispiel der großen Stiefel in eigenen Worten begründen, warum die längere Reihe nicht immer mehr Schuhe hat.",
+   "Der Schüler kann zum eigenen Schuh genau einen Klebepunkt in das nächste Kästchen der passenden Reihe kleben."
+  ]
+ },
+ "blaetter": []
+}

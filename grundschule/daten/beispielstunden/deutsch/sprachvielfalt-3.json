@@ -1,0 +1,341 @@
+{
+ "thema": "deutsch/sprachvielfalt",
+ "titel": "Ganz ohne Stimme: Wir begrüßen uns mit den Händen",
+ "kurz": "Die Kinder erleben still, dass Deutsche Gebärdensprache eine richtige Sprache ist, und lernen Gebärden für ein Begrüßungsritual.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "quellenThemen": [
+  "deutsch/zuhoeren"
+ ],
+ "plan": {
+  "grobziel": "Neben der eigenen Sprache die Gebärdensprache mit den Augen aufmerksam wahrnehmen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "selbst"
+   ],
+   "kb": "Zuhören",
+   "quelle": {
+    "id": "th26-d-5",
+    "t": "neben der eigenen auch andere Sprachen wahrnehmen"
+   }
+  },
+  "grobziel2": "Sprachliche Mittel ohne Stimme wie Gebärden und Mimik angeleitet wahrnehmen und zum Grüßen nutzen",
+  "grobMeta2": {
+   "th": [
+    "sach",
+    "sozial"
+   ],
+   "kb": "Sprache und Sprachgebrauch untersuchen",
+   "quelle": {
+    "id": "th10-d-10",
+    "t": "sprachliche und nicht sprachliche Mittel, z. B. Mimik und Gestik, angeleitet wahrnehmen"
+   }
+  },
+  "kinderziel": "Heute grüßen wir uns ohne Stimme, mit Händen und Gesicht.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "im stillen Kreis",
+     "mass": "genau",
+     "inhalt": "auf Hände und Gesicht eines anderen Menschen",
+     "op": "achten"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "I",
+    "kb": "Zuhören",
+    "diff": {
+     "an": true,
+     "basis": "beim Spiegeln von zwei Gebärden des Partnerkinds",
+     "erw": "beim Ablesen von vier Gebärden in einem kleinen stillen Gespräch"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach dem Vormachen und dem Lexikonvideo",
+     "mass": "erkennbar",
+     "inhalt": "Gebärden zur Begrüßung",
+     "op": "nachmachen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "kb": "Zuhören",
+    "diff": {
+     "an": true,
+     "basis": "mit den zwei Gebärden für „Hallo“ und „danke“",
+     "erw": "mit vier Gebärden und einer fünften aus einem vorbereiteten Video"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "bei der stillen Begrüßung mit dem Partnerkind",
+     "mass": "freundlich",
+     "inhalt": "mit Händen und Gesicht",
+     "op": "grüßen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "im Spiegelbild mit einer Gebärde nach der anderen",
+     "erw": "mit einem kleinen Gespräch aus vier Gebärden"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach dem Video und den Versuchen",
+     "mass": "mit einem Beispiel",
+     "inhalt": "",
+     "op": "sagen",
+     "nach": "dass man Gebärdensprache mit den Augen versteht"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satz „Gebärdensprache sieht man.“",
+     "erw": "mit dem Vergleich zum Zeigen: Was konnte man nicht erraten?"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Stumm wie ein Fisch",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Lernspiel"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Legt den Finger auf den Mund und zeigt das Bildzeichen „ohne Stimme“. Spricht ab jetzt nicht.\nZeigt mit Gesten: „Komm her“, „Setz dich“, „Ich habe Durst“. Wartet, bis ein Kind es tut oder zeigt, dass es verstanden hat.\nVersucht dann etwas Schweres: „Gestern hat meine Oma mich besucht.“ Zuckt freundlich mit den Schultern.\nHebt die Hand: Jetzt darf wieder gesprochen werden. Fragt: „Was habt ihr verstanden? Was nicht? Wohin habt ihr geschaut?“",
+    "kinder": "Schauen und machen still mit.\nBefolgen die Gesten und zeigen „Trinken“.\nRaten beim schweren Satz und geben auf.\nSagen: „Trinken war leicht, das mit Oma nicht.“, „Auf die Hände geschaut.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Bildzeichen „ohne Stimme“"
+     }
+    ],
+    "kommentar": "Gesten reichen für Einfaches, für mehr braucht es eine Sprache. Diese Erfahrung bereitet das Lernen von Gebärden vor.",
+    "kommentarAp": "Das Stille ist ein Spiel mit klarem Anfang und Ende. Niemand muss vorn etwas allein zeigen."
+   },
+   {
+    "phase": "Eine Person erzählt mit den Händen",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Beobachten",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Zeigt das kurze Video in Deutscher Gebärdensprache einmal ohne Ton und fragt: „Worum könnte es gehen?“\nZeigt es noch einmal: „Schaut auf Hände, Augen und Mund.“\nErklärt: „Das ist Deutsche Gebärdensprache. Das ist eine richtige Sprache. Manche Menschen, die nicht hören, sprechen so.“\nFragt: „Ist das wie euer Zeigen vorhin?“",
+    "kinder": "Raten das Thema, zum Beispiel „Es geht um ein Tier“.\nAchten beim zweiten Mal auf das Gesicht und sagen: „Die Augen machen auch mit.“\nAntworten: „Das kann viel mehr als Zeigen.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "kurzes DGS-Video (etwa 1 Minute), Bildschirm"
+     }
+    ],
+    "kommentar": "Die Kinder raten zuerst und erfahren danach, dass es eine eigene Sprache ist. So wird Gebärdensprache nicht für Pantomime gehalten.",
+    "kommentarAp": "Raten ist erlaubt, jede Vermutung zählt. Das Video zeigt eine echte Person und weckt Respekt."
+   },
+   {
+    "phase": "Vier Gebärden lernen",
+    "min": 12,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vormachen",
+     "Lernspiel"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Spielt für jede Gebärde (Hallo, danke, Freund, Schule) das Lexikonvideo, macht sie dann zweimal langsam vor, wartet und spricht das Wort erst danach.\nLässt die Kinder nachmachen und hilft nur durch Zeigen, nicht durch Anfassen ohne Frage.\nGibt die Gebärde im Kreis weiter: Ein Kind zeigt sie dem nächsten und so weiter.\nNach der zweiten und vierten Gebärde kurz aufstehen und eine wiederholen.\nSpielt „Was meine ich?“: zeigt eine der vier, die Kinder zeigen auf die Bildkarte.",
+    "kinder": "Schauen dem Video zu und machen mit.\nGeben die Gebärde an das Nachbarkind weiter.\nStehen auf und zeigen noch einmal.\nZeigen auf die passende Bildkarte.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "vier Videos aus einem Gebärdensprachlexikon, vier Bildkarten (winkende Hand, Geschenk, zwei Kinder, Schulhaus)"
+     }
+    ],
+    "kommentar": "Video und Lehrkraft zeigen dieselbe Bewegung. Die Bildkarten halten die Bedeutung fest, ohne dass gelesen werden muss.",
+    "kommentarAp": "Der Kreis macht Fehler unauffällig. Alle üben gleichzeitig, niemand wartet lange."
+   },
+   {
+    "phase": "Unsere stille Begrüßung",
+    "min": 12,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Rollenspiel",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Zeigt zwei Bildzeichen: Auge (erst schauen) und Hand (dann zeigen). Macht mit einem Kind eine Begrüßung vor.\nSagt: „Ein Kind zeigt, das andere spiegelt. Dann tauschen.“\nLegt am Tisch mit dem Tablet drei Videos (Haus, Hund, spielen) mit Bildkarten bereit: Paare, die sicher sind, holen sich eine fünfte Gebärde.\nGibt Rückmeldung mit Daumen und Lächeln, ohne zu reden.\nRuft die Paare nach 8 Minuten in zwei Halbkreise: Jedes Paar zeigt sich der anderen Hälfte.",
+    "kinder": "Üben still zu zweit, erst schauen, dann zeigen.\nSpiegeln „Hallo“ und „danke“.\nSichere Paare verbinden vier Gebärden zu einem kleinen Gespräch und lernen eine fünfte, die sie später zeigen.\nZeigen sich im Halbkreis und winken.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Bildzeichen Auge und Hand, Bildkarten, 1 Tablet mit drei Videos"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Das Ritual braucht Wiederholung zu zweit, damit es morgens ohne Hilfe gelingt. Die fünfte Gebärde gibt schnellen Paaren eine echte Aufgabe.",
+    "kommentarAp": "Ohne Stimme sind auch Kinder sicher, die wenig Deutsch sprechen. Sie können hier als Erste gelingen.",
+    "auftrag": [
+     "12 Minuten",
+     "Begrüßt euch ohne Stimme mit Händen und Gesicht.",
+     "Zu zweit",
+     "Bildkarten, Videos am Tablet",
+     "Fertig, wenn beide einmal gezeigt und einmal gespiegelt haben.",
+     "Zeigt eure Begrüßung einem anderen Paar.",
+     "Stille Begrüßung"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Fragt: „Wohin musstet ihr schauen? Was macht das Gesicht dabei?“\nSagt: „In anderen Ländern gebärden die Menschen anders. In den USA gibt es eine eigene Gebärdensprache.“\nFragt: „Habt ihr schon einmal jemanden gebärden sehen?“ (freiwillig)\nVereinbart: „Jeden Montag beginnen wir mit unserem stillen Gruß.“\nÜbt ihn einmal alle gemeinsam und lässt mit Daumen zeigen: „Ich kann ohne Stimme grüßen.“",
+    "kinder": "Antworten: „Auf die Hände und ins Gesicht.“, „Mit dem Gesicht sieht man, ob es nett ist.“\nHören zu und fragen nach.\nErzählen nur, wenn sie möchten.\nGrüßen gemeinsam und zeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "die vier Bildkarten an der Tafel"
+     }
+    ],
+    "kommentar": "Zum Schluss wird aus dem Erlebten eine Aussage: Gebärdensprache sieht man, und sie ist von Land zu Land verschieden. Das Ritual hält die Gebärden wach.",
+    "kommentarAp": "Ein Ritual, das bleibt, zeigt den Kindern, dass ihre neue Sprache wichtig ist."
+   }
+  ],
+  "material": "Für die Klasse: Bildzeichen „ohne Stimme“, Auge und Hand, 4 große Bildkarten (winkende Hand, Geschenk, zwei Kinder, Schulhaus), Bildschirm, Timer\nVideos, vorher geprüft: 1 kurzes Video in Deutscher Gebärdensprache für Kinder (etwa 1 Minute), 4 Lexikonvideos zu Hallo, danke, Freund, Schule\nBasis: die Bildkarten Hallo und danke\nErweitert: 1 Tablet mit 3 Lexikonvideos (Haus, Hund, spielen) und 3 passenden Bildkarten\nJe Kind: nichts weiter, die Hände reichen",
+  "notizen": "Didaktischer Schwerpunkt\n– Deutsche Gebärdensprache ist eine richtige Sprache mit eigener Grammatik. Zeigen und Pantomime sind das nicht.\n– Alles läuft über Sehen und Tun, Lesen ist nicht nötig.\n– Die vier Gebärden stehen für die Begrüßung der Klasse, nicht für das Können der Sprache. Das so sagen.\nVorbereitung\n– Gebärden nur aus einem geprüften Gebärdensprachlexikon nehmen, nicht selbst erfinden. Vorher vor dem Spiegel üben.\n– Video für Kinder vorher ansehen und das Thema wissen, damit man die Vermutungen aufnehmen kann.\n– Falls ein Gast oder eine gehörlose Person kommen kann, übernimmt sie das Vormachen. Ein Gast braucht vorher den Ablauf und gegebenenfalls eine Dolmetschung.\nSprache der Lehrkraft\n– Vor jedem Auftrag die Kinder antippen oder die Hand heben, Gesicht zur Klasse.\n– Gibt es ein Kind mit Hörgerät oder Gebärdensprache zu Hause, vorher mit ihm und den Eltern sprechen. Es wird nicht vorgeführt und darf selbst entscheiden.\nDifferenzierung\n– Basis: zwei Gebärden im Spiegelbild zum Partnerkind, mit Bildkarten als Stütze.\n– Erweitert: vier Gebärden zu einem kleinen stillen Gespräch verbinden und am Tablet eine fünfte lernen und zeigen.\n– Alle üben, grüßen und raten.\nWenn die Zeit knapp wird\n– Nur Hallo, danke und Freund lernen, das Video nur einmal zeigen, die Halbkreise am Ende durch ein gemeinsames Winken ersetzen.",
+  "sachanalyse": "Gebärdensprache ist eine Sprache\n– Deutschland erkennt die Deutsche Gebärdensprache als eigene Sprache an [[bggs6]]\n– Gebärdensprachen haben eigene grammatische Regeln und so viele Wörter wie gesprochene Sprachen [[idgsdgs]]\n– Sie sind nicht international, jedes Land hat eine eigene, zum Beispiel die ASL in den USA oder die LSF in Frankreich [[idgsdgs]]\n– Gehörlose Kinder sprechen häufig Gebärdensprache und werden in der Schule von einer Dolmetscherin oder einem Dolmetscher unterstützt [[sks 13]]\nGebärden im Unterricht\n– Gebärden und Pantomime können auch sonst helfen, Wörter zu verstehen [[sks 13]]\n– Alle Sprachmittel eines Menschen bilden ein gemeinsames Repertoire, aus dem er je nach Lage wählt [[gantefort20 2–4]]\n– Vor wichtigen Ansagen sichert man die Aufmerksamkeit auch ohne Ton, etwa durch Antippen [[sks 84]]\n– Das Mundbild der Lehrkraft soll für die Kinder immer sichtbar sein [[sks 84]]",
+  "lernvoraussetzungen": "Die Kinder kennen den Sitzkreis, Rituale und Arbeiten zu zweit. Gebärden haben manche schon gesehen, gelernt aber meist nicht. Lesen ist nicht nötig.",
+  "lv": {
+   "vw": [
+    {
+     "t": "still zuschauen und nachmachen",
+     "kb": "methode",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "Gesten im Alltag verstehen, etwa Komm her",
+     "kb": "sach",
+     "tz": [
+      4
+     ]
+    },
+    {
+     "t": "zu zweit abwechselnd zeigen und schauen",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "warten, bis das Gegenüber fertig ist",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Gebärdensprache ist Pantomime, die jeder errät."
+    },
+    {
+     "t": "Gebärdensprache ist überall auf der Welt gleich."
+    },
+    {
+     "t": "Wer nicht hört, kann sich nicht unterhalten."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Zwei Gebärden mit Bildkarten für die Basis",
+     "art": "diff"
+    },
+    {
+     "t": "Fünfte Gebärde am Tablet für sichere Paare",
+     "art": "diff"
+    },
+    {
+     "t": "Vor jedem Auftrag Aufmerksamkeit ohne Ton sichern",
+     "art": "sprache"
+    },
+    {
+     "t": "Videos aus dem Gebärdensprachlexikon vorher prüfen",
+     "art": "material"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können im stillen Kreis genau auf Hände und Gesicht eines anderen Menschen achten.",
+   "Die Schülerinnen und Schüler können nach dem Vormachen und dem Lexikonvideo erkennbar Gebärden zur Begrüßung nachmachen.",
+   "Die Schülerinnen und Schüler können bei der stillen Begrüßung mit dem Partnerkind freundlich mit Händen und Gesicht grüßen.",
+   "Die Schülerinnen und Schüler können nach dem Video und den Versuchen mit einem Beispiel sagen, dass man Gebärdensprache mit den Augen versteht."
+  ]
+ },
+ "blaetter": []
+}

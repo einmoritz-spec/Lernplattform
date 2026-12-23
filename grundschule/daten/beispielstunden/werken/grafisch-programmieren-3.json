@@ -1,0 +1,359 @@
+{
+ "thema": "werken/grafisch-programmieren",
+ "titel": "Die Katze tanzt, wenn wir die Bilder richtig stecken",
+ "kurz": "Die Kinder tanzen nach Bildkarten und stecken in ScratchJr Bildblöcke so zusammen, dass die Katze in der gewünschten Reihenfolge tanzt.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Einfache grafische Programmierbefehle in der richtigen Reihenfolge zu einem Katzentanz zusammenstecken",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th26-we-17",
+    "t": "einfache, grafische Programmierbefehle zur Lösung konkreter Aufgaben anwenden,"
+   }
+  },
+  "kinderziel": "Ich stecke Bilder aneinander, und die Katze tanzt genau so.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Tanzen nach gelegten Bildkarten",
+     "mass": "in der gelegten Reihenfolge",
+     "inhalt": "vier Bewegungen",
+     "op": "ausführen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "daw": "erkundenT",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Blick auf die Finger, die auf die aktuelle Karte zeigen",
+     "erw": "mit dem Ansagen der nächsten Karte vor der Bewegung"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "zu zweit am Tablet mit Bildblöcken",
+     "mass": "in der passenden Reihenfolge",
+     "inhalt": "einen kurzen Katzentanz",
+     "op": "zusammenstecken"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "daw": "konstruieren",
+    "diff": {
+     "an": true,
+     "basis": "mit drei Blöcken nach der Auftragskarte",
+     "erw": "mit sechs Blöcken nach einem vorgetanzten Tanz"
+    },
+    "quelle": {
+     "id": "th26-we-17",
+     "t": "einfache, grafische Programmierbefehle zur Lösung konkreter Aufgaben anwenden,"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "vor dem Antippen der grünen Fahne",
+     "mass": "mit Zeigen und Worten",
+     "inhalt": "die Bewegungen der Katze",
+     "op": "vorhersagen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "daw": "praesentierenT",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Zeigen auf jeden Block und einem Wort",
+     "erw": "mit dem Vortanzen der ganzen Folge ohne Hilfe"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Tauschen der Aufgaben am Tablet",
+     "mass": "abwechselnd",
+     "inhalt": "das Tippen und das Vorhersagen",
+     "op": "übernehmen"
+    },
+    "th": [
+     "sozial",
+     "selbst"
+    ],
+    "ab": "I",
+    "daw": "konstruieren",
+    "diff": {
+     "an": true,
+     "basis": "mit einem Zeigeplättchen für das Kind, das gerade tippt",
+     "erw": "mit selbstständigem Wechsel nach jedem fertigen Tanz"
+    },
+    "quelle": {
+     "id": "th26-we-18",
+     "t": "mit einem Lernpartner kooperativ unter Einhaltung von Absprachen arbeiten (DB)."
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Der Bildertanz",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Lernspiel",
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Hängt vier große Karten nebeneinander: rechts (blauer Pfeil), links, hüpfen, drehen. Zeigt jede und macht die Bewegung vor.\nTanzt mit allen die Reihe von links nach rechts und zeigt dabei auf die Karte.\nVertauscht zwei Karten. Fragt: „Was ändert sich beim Tanzen?“\nLässt ein Kind eine neue Reihe stecken und alle danach tanzen.\nSagt: „So eine Reihe kann auch eine Katze auf dem Tablet tanzen.“",
+    "kinder": "Sehen die Karten an und machen jede Bewegung nach.\nTanzen mit: rechts, links, hüpfen, drehen.\nSagen: „Jetzt kommt Hüpfen zuerst.“\nLegen eine eigene Reihe und tanzen sie.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "4 große Tanzkarten mit Magneten, freie Fläche"
+     }
+    ],
+    "kommentar": "Die Reihenfolge wird zuerst mit dem Körper erlebt. Das Vertauschen zeigt, dass dieselben Karten einen anderen Tanz ergeben, noch bevor ein Gerät stört."
+   },
+   {
+    "phase": "Die Fahne und die Blöcke",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Vormachen",
+     "Präsentation"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Zeigt am großen Bildschirm die Katze, die gelbe Startleiste mit der grünen Fahne und zwei blaue Bewegungsblöcke.\nSteckt Fahne und „rechts“ zusammen. Fragt: „Was wird passieren?“ und tippt die Fahne an.\nHängt „hüpfen“ an. Fragt wieder vorher.\nZeigt, wie man einen Block nach unten aus der Leiste zieht, wenn er falsch ist.\nTeilt: Blau an die Tablets, Gelb zu den Tanzkarten.",
+    "kinder": "Sehen zu und sagen voraus: „Die Katze geht da rüber.“\nVergleichen: „Ja, und dann hüpft sie.“\nZeigen in der Luft, wie man einen Block wegzieht.\nGehen mit ihrem Partnerkind an den Platz.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Lehrkraft-Tablet am Beamer"
+     }
+    ],
+    "kommentar": "Zwei Blöcke reichen für das Prinzip: anstecken, vorhersagen, starten. Das Wegziehen wird gezeigt, damit Fehler kein Grund zum Abbrechen sind."
+   },
+   {
+    "phase": "Werkstatt: Runde 1",
+    "min": 12,
+    "soz": [
+     "pa",
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "lehrer": "Blau (6 Paare): Sitzt bei den Tablets. Gibt die Auftragskarte: „Deine Katze soll hüpfen, sich drehen und zurückkommen.“\nFragt vor jedem Start: „Was macht sie zuerst?“\nErinnert: Nach jedem Tanz tauschen, das Plättchen wandert.\nGelb (4 Dreiergruppen): Ein Kind legt vier Karten, zwei tanzen, dann rücken alle eine Rolle weiter.\nAm Schluss: Ein Paar lässt seine Katze laufen, die Kinder von Gelb tanzen mit.",
+    "kinder": "Blau: Ziehen Blöcke an die Fahne, sagen voraus, starten, verbessern.\nEin Kind tippt, das andere sagt voraus, dann wird getauscht.\nGelb: Legen, tanzen, wechseln die Rollen.\nWer fertig ist, baut einen zweiten Tanz mit anderer Reihenfolge.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "6 Tablets mit ScratchJr, Auftragskarten Katzentanz"
+     },
+     {
+      "typ": "frei",
+      "name": "4 Sätze Tanzkarten"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die Lehrkraft ist dort, wo die neue Technik ist. Die Kartengruppen üben dasselbe Prinzip ohne Gerät und brauchen keine Hilfe.",
+    "auftrag": [
+     "12 Minuten",
+     "Baue einen Katzentanz oder tanze nach Karten.",
+     "Am Tablet zu zweit, mit Karten zu dritt",
+     "Auftragskarte, große Bildkarten an der Tafel",
+     "Fertig, wenn die Katze hüpft, sich dreht und zurück ist.",
+     "Sag vorher, was passiert, dann tippe die grüne Fahne an.",
+     "Katzentanz"
+    ]
+   },
+   {
+    "phase": "Werkstatt: Runde 2",
+    "min": 12,
+    "soz": [
+     "pa",
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Lernspiel"
+    ],
+    "tz": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "lehrer": "Tauscht die Gruppen: Gelb an die Tablets, Blau zu den Karten. Löscht die alten Blöcke nicht, die neuen Paare ziehen sie selbst weg.\nZeigt Erweitert: Ein Kind tanzt vor, das andere programmiert es mit sechs Blöcken.\nFragt bei Fehlern: „Welche Bewegung war anders als gedacht? Welcher Block ist das?“\nAm Schluss tanzt Gelb den Tanz eines Paares mit.",
+    "kinder": "Gelb: Stecken zuerst die Blöcke weg, bauen den eigenen Tanz.\nSagen voraus, starten und suchen den falschen Block.\nBlau: Legen Karten und tanzen.\nAlle tanzen am Ende zur Katze mit.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "6 Tablets mit ScratchJr, Auftragskarten Katzentanz"
+     },
+     {
+      "typ": "frei",
+      "name": "4 Sätze Tanzkarten"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Alle arbeiten einmal am Gerät. Das Suchen des falschen Blocks macht aus dem Fehler eine Aufgabe und nicht ein Neuanfangen.",
+    "auftrag": [
+     "12 Minuten",
+     "Baue einen Katzentanz oder tanze nach Karten.",
+     "Am Tablet zu zweit, mit Karten zu dritt",
+     "Auftragskarte, große Bildkarten an der Tafel",
+     "Fertig, wenn die Katze hüpft, sich dreht und zurück ist.",
+     "Sag vorher, was passiert, dann tippe die grüne Fahne an.",
+     "Katzentanz"
+    ]
+   },
+   {
+    "phase": "Reflexion: Wer bestimmt den Tanz?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Legt die Karten rechts, hüpfen, drehen, links in die Mitte. Lässt alle tanzen.\nVertauscht „hüpfen“ und „drehen“. Fragt: „Tanzt die Katze jetzt gleich?“\nFragt: „Woher weiß die Katze, was zuerst kommt?“\nSagt: „Ich kann vorher sagen, was die Katze tut.“ Daumen zeigen.\nErinnert: Beim Arbeiten am Tablet wird niemand fotografiert.",
+    "kinder": "Tanzen die Reihe.\nSagen: „Nein, erst dreht sie, dann hüpft sie.“\nErklären: „Von den Bildern, eins nach dem anderen.“\nZeigen den Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "4 große Tanzkarten"
+     }
+    ],
+    "kommentar": "Die Frage „Woher weiß die Katze das?“ führt zur Kernidee: Sie weiß nichts, sie führt die Bilder in der Reihenfolge aus."
+   }
+  ],
+  "material": "Geräte: 6 Tablets mit ScratchJr (geladen, neues Projekt mit Katze), 1 Tablet oder Rechner mit Beamer\nTanzkarten groß (A4, je 1): rechts, links, hüpfen, drehen, mit Magneten für die Tafel\nTanzkarten klein, 4 Sätze: je 2 Karten rechts, links, hüpfen, drehen (8 Karten je Satz)\nAuftragskarte je Paar, vorne Basis: drei Bilder in einer Reihe „rechts, hüpfen, links“; hinten Stern-Aufgabe: „Hüpfen, drehen, zurückkommen“ als Bild\n6 Zeigeplättchen (wer gerade tippt), Farbpunkte Blau und Gelb für die Gruppen\nBeispiellösung: Fahne, rechts 2, hüpfen, drehen (Zahl 12), links 2\nVorher ausprobieren: Blöcke der App-Version kennen, Zahl unter dem Drehblock prüfen (eine ganze Drehung ist üblich 12) und die Beispiellösung einmal laufen lassen. Ton leise stellen.",
+  "notizen": "Didaktischer Schwerpunkt\n– Nur Reihenfolge: Die Figur macht, was in der Leiste steht, von links nach rechts. Keine Schleife, keine Bedingung.\n– Kein Lesen: Alle Aufträge werden gesagt, gezeigt und als Bild gegeben.\nOrganisation\n– Halbe Klasse am Tablet (6 Paare), halbe Klasse an den Tanzkarten (4 Dreiergruppen). Nach 12 Minuten tauschen.\n– Gleiche Karte, gleiche Bewegung: „drehen“ ist immer eine ganze Drehung, „rechts“ zwei Schritte zur Seite.\n– Vorher klären, was rechts ist: Alle schauen beim Tanzen in Richtung Tafel.\nDifferenzierung\n– Basis: drei Blöcke nach der Auftragskarte nachstecken, Zeigeplättchen für den Wechsel.\n– Erweitert: Partnerkind tanzt sechs Bewegungen vor, das andere programmiert sie, dann vergleichen beide.\n– Sprache: Die vier Wörter werden bei jeder Karte mitgesprochen.\nSicherheit\n– Beim Tanzen Abstand von einer Armlänge, Taschen und Stühle aus der Tanzfläche.\n– Keine Fotos und keine Tonaufnahmen von Kindern, keine Namen in der App.\nWenn die Zeit knapp wird\n– Am Ende der Runden nur ein Paar zeigen lassen.\n– Die Stern-Aufgabe in die Freiarbeit verlegen.",
+  "sachanalyse": "ScratchJr\n– ScratchJr ist eine kostenlose App für Kinder von etwa fünf bis sieben Jahren mit Blöcken aus Bildern [[scrtool]]\n– Die Bildblöcke lassen sich auch ohne Lesen verwenden [[scrtool]]\n– Kinder setzen damit Figuren in Bewegung und erfinden eigene Geschichten und Spiele [[scrjr]]\nReihenfolge und Fehler\n– Ein Programm arbeitet Befehl für Befehl ab, deshalb kommt es auf die Reihenfolge an [[calab]]\n– Vor dem Start sagt jedes Kind, was das Programm tun wird [[evidokunz]]\n– Bei Befehlen wie „drehe“ muss klar sein, wie weit gedreht wird [[hsecal]]\n– Wer nur ausprobiert, baut leicht neue Fehler ein und wird schnell mutlos [[mdbg]]\nVerantwortung\n– Zum verantwortungsvollen Umgang mit digitaler Technik gehört der Datenschutz [[lpwe26 20]]\n– Kinder schicken Fremden im Netz keine Fotos von sich [[iabcds]]",
+  "lernvoraussetzungen": "Die Kinder lesen noch nicht sicher. Viele haben Tablets schon benutzt, aber nicht programmiert. Rechts und links sind für manche noch unsicher.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Bewegungen nach einem Bild nachmachen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "auf dem Tablet tippen und ziehen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "mit einem Partnerkind abwechseln",
+     "kb": "selbst",
+     "tz": [
+      4
+     ]
+    },
+    {
+     "t": "rechts und links mit Hilfe zeigen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Die Katze weiß selbst, welchen Tanz man meint."
+    },
+    {
+     "t": "Die Reihenfolge der Blöcke ist egal, Hauptsache alle sind da."
+    },
+    {
+     "t": "Wenn etwas falsch ist, muss man alles neu bauen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Auftragskarte mit drei Bildern für den sicheren Einstieg",
+     "art": "diff"
+    },
+    {
+     "t": "Vortanzen und Nachprogrammieren für schnelle Paare",
+     "art": "diff"
+    },
+    {
+     "t": "Bewegungswörter mit Karte und Geste gleichzeitig einführen",
+     "art": "sprache"
+    },
+    {
+     "t": "Tablets laden, Gruppen und Plätze vorher festlegen",
+     "art": "orga"
+    },
+    {
+     "t": "Kartensätze drucken und in Umschläge sortieren",
+     "art": "material"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können beim Tanzen nach gelegten Bildkarten in der gelegten Reihenfolge vier Bewegungen ausführen.",
+   "Die Schülerinnen und Schüler können zu zweit am Tablet mit Bildblöcken in der passenden Reihenfolge einen kurzen Katzentanz zusammenstecken.",
+   "Die Schülerinnen und Schüler können vor dem Antippen der grünen Fahne mit Zeigen und Worten die Bewegungen der Katze vorhersagen.",
+   "Die Schülerinnen und Schüler können beim Tauschen der Aufgaben am Tablet abwechselnd das Tippen und das Vorhersagen übernehmen."
+  ]
+ },
+ "blaetter": []
+}

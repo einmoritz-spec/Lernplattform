@@ -1,0 +1,465 @@
+{
+ "thema": "mathe/vergroessern-parkette",
+ "titel": "Lücke oder keine? Auf Fliesenjagd durchs Schulhaus",
+ "kurz": "Die Kinder suchen Parkette im Schulhaus, zeichnen sie ab und prüfen am Tisch, welche Formen eine Fläche ohne Lücken füllen.",
+ "klasse": "2",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "ebene Figuren legend untersuchen und in der Umwelt wiederfinden und begründen, welche Formen eine Fläche ohne Lücken und Überlappungen füllen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Raum und Form",
+   "quelle": {
+    "id": "th26-m-17",
+    "t": "im handelnden Umgang die Eigenschaften der Körper und ebenen Figuren entdecken, mit dem Fachwortschatz benennen und die Eigenschaften bezogen auf Gemeinsamkeiten und Unterschiede vergleichen"
+   }
+  },
+  "amk": [
+   "Mathematisch argumentieren",
+   "Mit mathematischen Objekten und Werkzeugen arbeiten"
+  ],
+  "kinderziel": "Heute finden wir heraus, welche Formen ohne Lücken zusammenpassen.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Quadraten, Dreiecken, Sechsecken und Kreisen",
+     "mass": "sorgfältig",
+     "inhalt": "eine Fläche",
+     "op": "auslegen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mit mathematischen Objekten und Werkzeugen arbeiten"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit Quadraten und Kreisen",
+     "erw": "mit zwei Formen zugleich"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an den gelegten Flächen",
+     "mass": "richtig",
+     "inhalt": "nach „passt“ und „passt nicht“",
+     "op": "entscheiden"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Finger auf jeder Lücke",
+     "erw": "auch am Muster aus zwei Formen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Beispiel der Kreise",
+     "mass": "in einem ganzen Satz",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum manche Formen kein Parkett ergeben"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Kreise passen nicht, weil …“",
+     "erw": "mit dem Vergleich zwischen Kreis und Sechseck"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Rundgang im Schulhaus",
+     "mass": "genau",
+     "inhalt": "die Form eines gefundenen Parketts",
+     "op": "abzeichnen"
+    },
+    "th": [
+     "methode",
+     "selbst",
+     "sozial"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit drei Steinen nebeneinander auf dem Karofeld",
+     "erw": "mit einem größeren Stück aus verschiedenen Formen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vormachen",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Legt ohne Worte 9 Papierquadrate dicht zu einem großen Quadrat auf ein dunkles Tuch, daneben 9 Deckel so dicht wie möglich.\nWartet. Fragt: „Wo blitzt das Tuch durch?“\nFührt das Wort Parkett ein: „Eine Fläche ist ganz bedeckt. Keine Lücke, nichts liegt übereinander.“\nSagt: „Wir suchen Parkette im Schulhaus und probieren, welche Formen passen.“",
+    "kinder": "Schauen still.\nZeigen zwischen die Deckel: „Da, da, überall!“\nSprechen nach und zeigen an den Quadraten: keine Lücke, nicht übereinander.\nNennen Ideen: „Im Klo sind Fliesen.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "9 Papierquadrate (8 cm), 9 gleiche Deckel, dunkles Tuch"
+     }
+    ],
+    "kommentar": "Der direkte Vergleich macht den Unterschied sichtbar, bevor ein Wort fällt. Damit haben die Kinder einen Maßstab für alles Weitere."
+   },
+   {
+    "phase": "Fliesenjagd",
+    "min": 20,
+    "soz": [
+     "pa"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Erkunden",
+     "Beobachten"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Führt die Klasse an drei vorher ausgesuchte Orte im Schulhaus und auf dem Hof (Flur, Waschraum, Pflaster). Zeigt an jedem die Grenze, in der gesucht wird.\nGibt je Paar das Suchblatt auf einem Klemmbrett: „Sucht zwei Parkette. Zeichnet mindestens drei Steine nebeneinander ab.“\nFragt am Ort: „Wo stoßen zwei Steine aneinander? Ist die Fuge eine Lücke?“\nZählt vor jedem Weitergehen die Paare.",
+    "kinder": "Gehen in der Reihe mit dem Partnerkind.\nSuchen, streichen mit der Hand über die Fugen und zeichnen.\nAntworten: „Die Fuge ist nur der Kleber dazwischen. Die Steine gehören zusammen.“\nMelden sich beim Zählen.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar 1 Klemmbrett und Bleistift"
+     }
+    ],
+    "kommentar": "Die Kinder finden das Prinzip in ihrer eigenen Umgebung. Das Abzeichnen zwingt zum genauen Hinsehen auf Form und Lage, und die Fugenfrage klärt, was hier mit Lücke gemeint ist.",
+    "auftrag": [
+     "20 Minuten",
+     "Sucht zwei Parkette, zeichnet drei Steine und kreuzt an.",
+     "Zu zweit",
+     "Suchblatt, Grenze am Ort",
+     "Fertig, wenn zwei Funde auf dem Blatt stehen.",
+     "Zeigt eurem Nachbarpaar am Boden euren Fund.",
+     "Fliesenjagd"
+    ]
+   },
+   {
+    "phase": "Rückkehr und Zeigen",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Lässt einige Paare eine Zeichnung zeigen: „Welche Form habt ihr gefunden? Wo?“\nOrdnet die Formen an der Tafel: Quadrat, Rechteck, Sechseck, andere.\nFragt: „Habt ihr ein Parkett aus Kreisen gefunden?“\nSammelt Vermutungen: „Passen Kreise? Dreiecke?“",
+    "kinder": "Halten das Blatt hoch und sagen: „Im Flur sind Quadrate.“\nOrdnen ihre Zeichnung zu.\nSagen: „Nein.“\nVermuten: „Kreise gehen nicht.“ „Dreiecke vielleicht.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "die Suchblätter, Tafel"
+     }
+    ],
+    "kommentar": "Die Funde liefern eine erste Liste und eine offene Frage, die der Legeversuch prüft."
+   },
+   {
+    "phase": "Legeversuch",
+    "min": 22,
+    "soz": [
+     "pa",
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1,
+     2,
+     3
+    ],
+    "lehrer": "Gibt jedem Tisch vier Beutel: Quadrate, Dreiecke, Sechsecke, Kreise. Ein Paar nimmt zwei Beutel, nach 10 Minuten wird getauscht.\nSagt: „Legt jede Form so dicht wie möglich. Findet heraus, welche passt. Legt die Handfläche darauf und schaut.“\nFragt: „Wo ist eine Lücke? Kannst du die Steine so drehen, dass sie verschwindet?“\nLässt schnelle Paare ein Muster aus Quadraten und Dreiecken bauen und dem Partner zum Weiterlegen geben.",
+    "kinder": "Verteilen die Beutel.\nLegen, drehen und schieben. Basis legt Quadrate und Kreise.\nZeigen mit dem Finger auf Lücken: „Beim Kreis bleibt immer etwas frei.“\nErweitert legt Reihen aus Quadraten und Reihen aus Dreiecken und lässt fortsetzen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Tisch 4 Beutel mit je 12 Formen"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Erst Legen, dann Urteilen: Die Kinder probieren Drehungen selbst aus. Jede Form bekommt dieselbe Chance, und die Kreise bilden den klaren Gegenfall.",
+    "auftrag": [
+     "22 Minuten",
+     "Legt jede Form dicht und findet, welche passt.",
+     "Zu zweit am Vierertisch",
+     "Begriffe „Lücke“, „übereinander“",
+     "Fertig, wenn alle vier Formen probiert sind.",
+     "Das andere Paar schaut auf eure Lücken.",
+     "Legeversuch"
+    ]
+   },
+   {
+    "phase": "Plakat",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Schreiben",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Gibt je Tisch ein A3-Blatt mit den Feldern „Passt“ und „Passt nicht“ und Papierformen zum Kleben.\nSagt: „Klebt die Formen ein. Schreibt einen Satz zu den Kreisen.“\nLiest mit: „Ist dein Satz wahr? Sieht man das am Bild?“",
+    "kinder": "Legen die Formen in die Felder.\nKleben und schreiben: „Kreise passen nicht, weil Lücken bleiben.“\nPrüfen den Satz am Bild.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Tisch 1 A3-Blatt, Klebestift, Papierformen"
+     }
+    ],
+    "kommentar": "Die Ergebnisse werden als Bild und Satz festgehalten. Der Satzanfang trägt die Begründung.",
+    "auftrag": [
+     "12 Minuten",
+     "Klebt die Formen ein und schreibt den Satz.",
+     "Vierergruppe",
+     "Satzanfang an der Tafel",
+     "Fertig, wenn alle Formen kleben und der Satz steht.",
+     "Lest den Satz dem Nachbartisch vor.",
+     "Plakat „Passt“ und „Passt nicht“"
+    ]
+   },
+   {
+    "phase": "Galerie",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Galeriegang"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Lässt die Plakate liegen und die Tische rundum besuchen, je eine Minute.\nGibt den Blick: „Liest sich der Satz? Sind die Dreiecke auf der richtigen Seite?“\nSammelt Unterschiede.",
+    "kinder": "Gehen gruppenweise weiter.\nVergleichen und zeigen auf Unstimmiges.\nSagen: „Die haben Dreiecke bei Passt, wir auch.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "die 6 Plakate"
+     }
+    ],
+    "kommentar": "Beim Vergleich sehen die Kinder, dass verschiedene Gruppen dasselbe Ergebnis fanden, und prüfen Abweichungen am Legen nach."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Legt ein Fünfeck aus Papier dazu: „Passt es? Vermutet.“ Legt fünf Stück, eine Lücke bleibt.\nFragt: „Wann ist etwas ein Parkett? Sagt es mit eigenen Worten.“\nDaumenprobe: „Ich kann erklären, warum Kreise nicht passen.“\nSchließt den Kreis: „Wo im Schulhaus seht ihr morgen ein Parkett?“",
+    "kinder": "Vermuten und schauen zu.\nSagen: „Keine Lücke, nichts liegt übereinander.“\nZeigen den Daumen.\nNennen Orte.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "6 regelmäßige Fünfecke aus Pappe"
+     }
+    ],
+    "kommentar": "Eine neue Form prüft, ob das Merkmal verstanden ist. Das regelmäßige Fünfeck lässt sich nicht lückenlos legen."
+   }
+  ],
+  "material": "Einstieg: 9 Papierquadrate 8 cm, 9 gleiche Deckel, 1 dunkles Tuch\n12 Klemmbretter, Bleistifte, 12 mal Blatt „Fliesenjagd“\nJe Tisch (6 Tische): 4 Beutel mit je 12 Formen aus Pappe oder Legematerial: Quadrate, gleichseitige Dreiecke, regelmäßige Sechsecke (alle Seiten 3 cm), Kreise (3 cm)\nJe Tisch 1 A3-Blatt mit den Feldern „Passt“ und „Passt nicht“, Papierformen (je Sorte 6), Klebestift\nReflexion: 6 regelmäßige Fünfecke aus Pappe\nBasis: nur die Beutel Quadrate und Kreise\nErweitert: Quadrate und Dreiecke zusammen, dazu das Kärtchen „Baut ein Parkett aus zwei Formen. Euer Partner legt weiter.“\nTimer",
+  "notizen": "Didaktischer Schwerpunkt\n– Parkett heißt: keine Lücke und nichts übereinander. Mit manchen Formen geht das, mit anderen nicht.\n– Die Fuge zwischen echten Fliesen zählt nicht als Lücke. Die Steine gehören so zusammen, als stießen sie aneinander.\nErgebnisse\n– Quadrate, gleichseitige Dreiecke und regelmäßige Sechsecke passen. Kreise lassen Lücken. Regelmäßige Fünfecke passen nicht.\n– Bei Dreiecken muss jedes zweite gedreht werden. Wer das nicht findet, bekommt die Hilfe: „Dreh eines um.“\nVorbereiten\n– Die drei Orte vorher abgehen: mindestens zwei verschiedene Formen sollten zu finden sein. Fehlen Sechsecke, ein Foto oder ein Wabenstück mitbringen.\nDifferenzierung\n– Basis: Quadrate und Kreise, Lücken mit dem Finger zeigen.\n– Erweitert: Parkett aus zwei Formen erfinden und das des Partners fortsetzen.\nSicherheit\n– Beim Rundgang bleibt die Klasse zusammen und in Sichtweite. Auf dem Hof nicht an Einfahrten suchen. Gesperrte Räume sind vorher geklärt.\nWenn die Zeit knapp wird\n– Galerie kürzen: nur zwei Plakate vergleichen.\n– Im Rundgang zwei Orte statt drei.",
+  "sachanalyse": "Parkett und seine Regeln\n– Beim Parkettieren wird eine Fläche mit Formen gefüllt, ohne dass Lücken entstehen und ohne dass Formen übereinanderliegen [[mrdk 241–242]]\n– Rechtecke, Quadrate und Sechsecke sind Beispiele für Formen, mit denen man parkettieren kann [[mrdk 241–242]]\n– Ein Parkett lässt sich beliebig fortsetzen und enthält Verschiebungen [[pkcsy2 1]]\nParkette entdecken\n– Fliesen im Bad, Schachbrettfelder oder Pflaster auf dem Gehweg sind Parkette aus dem Alltag [[siemsym3 1, 4]]\n– Auch verzierte Decken bestehen oft aus wenigen Teilen, die sich wiederholen [[siemsym3 1, 4]]\n– Eine Parkettsuche in und um die Schule lässt Kinder Parkette skizzieren und ihre Formen benennen [[mrdk 241–242]]\n– Zu den Aktivitäten gehören Nachlegen, Fortsetzen und das Finden der wiederkehrenden Grundeinheit [[pkcwmu]]",
+  "lernvoraussetzungen": "Die Kinder benennen Quadrat, Rechteck, Dreieck, Kreis und Sechseck und haben Figuren gelegt. Die Frage, ob Formen eine Fläche lückenlos bedecken, ist ihnen noch nicht gestellt worden.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Quadrat, Dreieck, Kreis und Sechseck benennen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "Plättchen sorgfältig aneinanderlegen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "auf einem Rundgang in der Gruppe bleiben",
+     "kb": "selbst",
+     "tz": [
+      4
+     ]
+    },
+    {
+     "t": "einen kurzen Begründungssatz schreiben",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Manche Kinder halten kleine Lücken zwischen Kreisen für unwichtig."
+    },
+    {
+     "t": "Manche Kinder legen Dreiecke nur in eine Richtung und glauben, sie passen nicht."
+    },
+    {
+     "t": "Manche Kinder halten die Fugen echter Fliesen für Lücken."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Quadrate und Kreise",
+     "art": "diff"
+    },
+    {
+     "t": "Parkett aus zwei Formen",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter Lücke, übereinander, Parkett an die Tafel",
+     "art": "sprache"
+    },
+    {
+     "t": "Orte vorher abgehen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann mit Quadraten, Dreiecken, Sechsecken und Kreisen sorgfältig eine Fläche auslegen.",
+   "Der Schüler kann an den gelegten Flächen richtig nach „passt“ und „passt nicht“ entscheiden.",
+   "Der Schüler kann am Beispiel der Kreise in einem ganzen Satz begründen, warum manche Formen kein Parkett ergeben.",
+   "Der Schüler kann beim Rundgang im Schulhaus genau die Form eines gefundenen Parketts abzeichnen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Fliesenjagd",
+   "s": {
+    "titel": "Fliesenjagd",
+    "groesse": 15
+   },
+   "bs": [
+    {
+     "typ": "tabelle",
+     "sp": 3,
+     "zl": 4,
+     "kopf": true,
+     "kopfSp": true,
+     "breiten": "inhalt",
+     "zh": 11,
+     "zellen": [
+      [
+       "",
+       "Fund 1",
+       "Fund 2"
+      ],
+      [
+       "Wo?",
+       "",
+       ""
+      ],
+      [
+       "Welche Form?\nKreuze an.",
+       "○ Quadrat\n○ Rechteck\n○ Sechseck\n○ andere",
+       "○ Quadrat\n○ Rechteck\n○ Sechseck\n○ andere"
+      ],
+      [
+       "Lücken?\nKreuze an.",
+       "○ nein\n○ ja",
+       "○ nein\n○ ja"
+      ]
+     ]
+    },
+    {
+     "typ": "text",
+     "text": "**Fund 1:** Zeichne drei Steine nebeneinander."
+    },
+    {
+     "typ": "bild",
+     "src": "data:image/svg+xml;charset=utf-8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 402 182' width='402' height='182'><path stroke='%23aaa' d='M1 1v180M21 1v180M41 1v180M61 1v180M81 1v180M101 1v180M121 1v180M141 1v180M161 1v180M181 1v180M201 1v180M221 1v180M241 1v180M261 1v180M281 1v180M301 1v180M321 1v180M341 1v180M361 1v180M381 1v180M401 1v180M1 1h400M1 21h400M1 41h400M1 61h400M1 81h400M1 101h400M1 121h400M1 141h400M1 161h400M1 181h400'/></svg>",
+     "ratio": 0.453,
+     "breite": 55
+    },
+    {
+     "typ": "text",
+     "text": "**Fund 2:** Zeichne drei Steine nebeneinander."
+    },
+    {
+     "typ": "bild",
+     "src": "data:image/svg+xml;charset=utf-8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 402 182' width='402' height='182'><path stroke='%23aaa' d='M1 1v180M21 1v180M41 1v180M61 1v180M81 1v180M101 1v180M121 1v180M141 1v180M161 1v180M181 1v180M201 1v180M221 1v180M241 1v180M261 1v180M281 1v180M301 1v180M321 1v180M341 1v180M361 1v180M381 1v180M401 1v180M1 1h400M1 21h400M1 41h400M1 61h400M1 81h400M1 101h400M1 121h400M1 141h400M1 161h400M1 181h400'/></svg>",
+     "ratio": 0.453,
+     "breite": 55
+    }
+   ]
+  }
+ ]
+}

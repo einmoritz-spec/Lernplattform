@@ -1,0 +1,341 @@
+{
+ "thema": "mathe/vergroessern-parkette",
+ "titel": "Stern, Mond, Stern, Mond: Wir drucken unser eigenes Geschenkband",
+ "kurz": "Die Kinder befühlen Borten, finden das wiederkehrende Stück, drucken ein eigenes Band und prüfen das Band ihres Partners.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Muster in Bändern erkennen, das wiederkehrende Stück beschreiben und durch Drucken selbst ein fortsetzbares Band gestalten",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Muster, Strukturen und funktionaler Zusammenhang",
+   "quelle": {
+    "id": "th26-m-7",
+    "t": "in arithmetischen und geometrischen Darstellungen (z. B. in Zahlenfolgen, strukturierten Aufgabenpäckchen, Aufgabenformaten wie Zahlenmauer oder Rechendreieck, Bandornamenten) Muster erkennen, beschreiben, fortsetzen"
+   }
+  },
+  "amk": [
+   "Mathematisch darstellen",
+   "Mathematisch kommunizieren"
+  ],
+  "kinderziel": "Heute drucken wir ein Band, in dem immer das Gleiche wiederkommt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an Geschenkbändern und Borten",
+     "mass": "sicher durch Zeigen",
+     "inhalt": "das Stück, das immer wiederkommt,",
+     "op": "markieren"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "an einem Band mit einem einzigen Bild",
+     "erw": "an einem Band mit drei Bildern"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Stempeln auf einem Papierstreifen",
+     "mass": "in gleichem Abstand",
+     "inhalt": "ein Band",
+     "op": "drucken"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mit mathematischen Objekten und Werkzeugen arbeiten"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit einem Sternstempel in vorgefaltete Felder",
+     "erw": "mit Stern, Mond und gedrehtem Mond als Dreierstück"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am fertigen Band des Partnerkindes",
+     "mass": "mit dem Finger und einem Satz",
+     "inhalt": "eine passende oder eine falsche Stelle",
+     "op": "zeigen"
+    },
+    "th": [
+     "sozial",
+     "methode"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satz „Hier passt es nicht.“",
+     "erw": "mit dem Grund „gedreht“ oder „zu großer Abstand“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Vergleich von zwei Bändern",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum nur in einem Band immer dasselbe Stück kommt"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit den Wörtern „gleich“ und „anders“ am Tafelbild",
+     "erw": "mit den Wörtern Abstand und Lage"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Erkunden",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt Geschenkbänder, Borten und ein Freundschaftsband in die Mitte: „Fühlt und schaut. Was kommt immer wieder?“\nLässt ein Kind mit dem Finger ein Band entlangfahren und bei jeder Wiederholung klatschen.\nFragt: „Wo ist das Stück, das immer wiederkommt?“ Legt eine Wollschlaufe darum.\nZeigt ein Päckchen ohne Band: „Heute druckt jeder ein eigenes Band dafür.“",
+    "kinder": "Befühlen und geben weiter.\nFahren entlang und klatschen.\nZeigen: „Das Blümchen, dann wieder das Blümchen.“\nFreuen sich und nennen Ideen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "6 verschiedene Geschenkbänder und Borten, 1 Freundschaftsband, Wollschlaufen, 1 Päckchen"
+     }
+    ],
+    "kommentar": "Die Kinder begegnen dem Muster zuerst mit Händen und Augen. Das Klatschen macht die Wiederholung hörbar, die Schlaufe zeigt das Stück."
+   },
+   {
+    "phase": "Lückenband an der Tafel",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Vormachen"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Hängt Bildkarten Stern, Mond, Stern, Mond, leer, leer auf. Fragt: „Was fehlt? Woher weißt du das?“\nHängt darunter ein zweites Band: Stern, Mond, Stern, Stern, Mond. „Ist das auch ein Band mit Muster?“\nDreht einen Mond um: „Was ist jetzt anders?“ Dann schiebt sie eine Karte weit weg: „Und jetzt?“\nFasst mit den Kindern drei Wörter in Gesten: gleiches Stück, gleicher Abstand, gleiche Lage.",
+    "kinder": "Hängen die passenden Karten an und sagen: „Stern, Mond, immer wieder.“\nSagen: „Nein, da kommen zwei Sterne.“\nSagen: „Der Mond guckt falsch herum.“ „Die sind zu weit auseinander.“\nMachen die Gesten mit: Fäuste, Hände gleich weit, Hand gerade.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "8 Stern- und 8 Mondkarten (A5), Magnete"
+     }
+    ],
+    "kommentar": "Falsche Bänder zeigen, worauf es ankommt. Die drei Gesten sind der Prüfmaßstab für das eigene Drucken."
+   },
+   {
+    "phase": "Druckwerkstatt",
+    "min": 12,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Lernwerkstatt",
+     "Vormachen"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Zeigt: Stempel ins Kissen, gerade aufsetzen, einen Finger breit Platz lassen. Der Punkt auf der Stempelrückseite zeigt nach oben.\nLässt zuerst zwei Probedrucke auf Zeitungspapier machen, dann den Streifen beginnen.\nGeht herum: „Was kommt als Nächstes? Zeig mit dem Finger.“\nSagt 2 Minuten vor Schluss: „Noch ein Stück fertig drucken.“",
+    "kinder": "Schauen zu und zeigen die Fingerbreite.\nDrucken zwei Proben.\nDrucken: Stern, Finger, Mond, Finger, Stern. Basis druckt nur Sterne in die Felder. Erweitert druckt Stern, Mond, gedrehten Mond.\nDrucken zu Ende. Wer fertig ist, verziert den Streifenrand mit Punkten in gleichem Abstand.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Kind 1 Papierstreifen 42 cm mal 5 cm, je Tisch 4 Sternstempel, 4 Mondstempel, 2 Stempelkissen, Zeitungspapier"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Das Drucken ist das Verschieben selbst: derselbe Stempel an neuer Stelle. Die Fingerbreite ersetzt das Messen, das Klasse 1 noch nicht leisten kann.",
+    "auftrag": [
+     "12 Minuten",
+     "Drucke ein Band mit gleichem Abstand.",
+     "Allein am Tisch mit geteilten Stempeln",
+     "Stempelpunkt, Finger, Bandbild an der Tafel",
+     "Fertig, wenn der Streifen voll ist.",
+     "Fahre mit dem Finger entlang und sprich die Bilder.",
+     "Mein Geschenkband"
+    ]
+   },
+   {
+    "phase": "Bandtausch",
+    "min": 9,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Partnerkontrolle",
+     "Beobachten"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Lässt die Streifen kurz trocknen und gibt jedem Paar zwei Wollschlaufen: „Lege die Schlaufe um das Stück, das immer wiederkommt. Lege sie nicht auf nasse Farbe.“\nSagt: „Suche eine Stelle, die nicht passt. Findest du keine, sag: Alles passt.“\nFragt am Platz: „Warum passt diese Stelle nicht?“\nLobt genaues Hinschauen, nicht fehlerfreies Drucken.",
+    "kinder": "Legen die Schlaufe um Stern und Mond.\nZeigen mit dem Finger und sagen: „Alles passt.“ oder „Hier passt es nicht.“\nAntworten: „Da ist der Mond gedreht.“ „Da ist zu viel Platz.“\nZeigen dem Partner eine Stelle, die ihnen gut gelungen ist.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "die Bänder, je Paar 2 Wollschlaufen"
+     }
+    ],
+    "kommentar": "Das fremde Band lesen heißt, die Regel anwenden. Druckfehler sind dabei keine Misserfolge, sondern Untersuchungsmaterial.",
+    "auftrag": [
+     "9 Minuten",
+     "Finde im Band das Stück, das wiederkommt, und prüfe es.",
+     "Zu zweit",
+     "Wollschlaufe, drei Gesten",
+     "Fertig, wenn beide Bänder untersucht sind.",
+     "Das Kind, das gedruckt hat, sagt, ob es stimmt.",
+     "Bandtausch"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Präsentation",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Hält zwei Kinderbänder hoch, eins regelmäßig und eins mit unregelmäßigem Abstand: „Bei welchem kommt immer dasselbe? Warum beim anderen nicht?“\nLässt drei Kinder ihre Stelle zeigen, die nicht passt, oder sagen „Alles passt“.\nWickelt ein Band um das Päckchen und fragt: „Wo habt ihr heute oder zu Hause so ein Band gesehen?“\nDaumenprobe: „Ich kann zeigen, was immer wiederkommt.“",
+    "kinder": "Vergleichen: „Da ist manchmal eine große Lücke.“\nZeigen und erklären mit den Gesten.\nNennen: Tapetenrand, Pullover, Zopf.\nZeigen den Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "2 Kinderbänder, das Päckchen"
+     }
+    ],
+    "kommentar": "Der Vergleich sichert die drei Merkmale an eigenen Produkten. Das Päckchen gibt dem Band einen Zweck."
+   }
+  ],
+  "material": "6 Geschenkbänder und Borten mit deutlich wiederkehrendem Motiv, 1 Freundschaftsband, 1 Päckchen\nTafel: 8 Sternkarten, 8 Mondkarten (A5), Magnete\n24 Papierstreifen 42 cm mal 5 cm (aus A3 der Länge nach geschnitten), 6 Reserve\nJe Tisch (6 Tische): 4 Sternstempel, 4 Mondstempel (selbstklebende Moosgummiformen auf Korken oder Bauklötzen, auf der Rückseite ein Punkt für oben), 2 Stempelkissen, Zeitungspapier\nJe Paar 2 Wollschlaufen\nBasis: der Streifen ist dreimal gefaltet und hat 8 Felder, dazu nur der Sternstempel\nErweitert: Streifen ohne Faltung, Auftrag mündlich und als Bild: Stern, Mond, Mond auf dem Kopf\nTimer",
+  "notizen": "Didaktischer Schwerpunkt\n– In einem Band kommt dasselbe Stück immer wieder, im gleichen Abstand und in derselben Lage.\n– Wo das Stück anfängt, ist nicht festgelegt. „Mond, Stern“ ist als Stück genauso richtig wie „Stern, Mond“.\nVorbereiten\n– Stempel ankleben und jeden einmal probedrucken. Der Mond muss erkennbar eine Richtung haben.\n– Bei Erweitert heißt das Stück: Stern, Mond, gedrehter Mond. Das Ganze wiederholt sich wieder gleich.\nTypisches auffangen\n– Stempel drehen: auf den Punkt zeigen lassen.\n– Ein neues Motiv mitten im Band: „Kommt das noch einmal? Lass es wiederkommen oder sage, dass es der Abschluss ist.“\nDifferenzierung\n– Basis: ein Stempel, Felder als Abstandshilfe.\n– Erweitert: Dreierstück mit gedrehtem Stempel.\nSicherheit\n– Stempel sind vorbereitet, die Kinder schneiden nichts mit dem Messer. Wasservermalbare Farbe verwenden, Ärmel hochschieben.\nWenn die Zeit knapp wird\n– Der Randschmuck entfällt. Beim Bandtausch reicht das Umlegen der Schlaufe.",
+  "sachanalyse": "Was ein Bandornament ist\n– Ein Bandornament ist ein streifenförmiges Muster, in dem ein Grundmotiv regelmäßig durch Verschieben wiederholt wird [[pkcsy2 2–3]]\n– Geschenkbänder, Borten, gewebte Bänder und Freundschaftsbänder sind Beispiele aus dem Alltag [[pkcsy2 2–3]]\n– Verschoben wird immer in dieselbe Richtung und gleich weit, das Eisenbahngleis zeigt das einfach [[siemsym3 1]]\n– Abschlüsse an den Enden eines Schmuckbands gehören oft nicht zum Muster [[siemsym3 2]]\n– Das Motiv kann an verschiedenen Stellen beginnen; gleich bleibt nur der Abstand [[siemsym3 2, 5]]\nDrucken und Untersuchen\n– Mit Stempeln, die man immer im selben Abstand aufsetzt, entsteht ein Band [[siemsym4 1–2]]\n– Beim Untersuchen von Bändern wird die wiederkehrende Grundeinheit gesucht [[pkcwmu]]\n– Angefangene Muster und solche mit Lücken kann man ergänzen [[pkcwmu]]",
+  "lernvoraussetzungen": "Die Kinder haben einfache Muster mit Klatschen oder Farben fortgesetzt und kennen Stempeln vom Malen. Mit dem Begriff Band verbinden sie Geschenkbänder.",
+  "lv": {
+   "vw": [
+    {
+     "t": "zwei Bilder unterscheiden und benennen",
+     "kb": "sach",
+     "tz": [
+      1,
+      4
+     ]
+    },
+    {
+     "t": "eine Reihe von links nach rechts verfolgen",
+     "kb": "methode",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "Stempel und Kissen sorgfältig benutzen",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "dem Partnerkind eine Rückmeldung geben",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Manche Kinder setzen den Stempel beliebig und nennen das trotzdem ein Muster."
+    },
+    {
+     "t": "Manche Kinder achten auf das Motiv, aber nicht auf Abstand oder Lage."
+    },
+    {
+     "t": "Manche Kinder drehen den Stempel beim Drucken unbemerkt."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Felder und ein Stempel",
+     "art": "diff"
+    },
+    {
+     "t": "Dreierstück mit gedrehtem Stempel",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter gleich, Abstand, Lage mit Gesten",
+     "art": "sprache"
+    },
+    {
+     "t": "Stempel und Streifen vorher vorbereiten",
+     "art": "material"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann an Geschenkbändern und Borten sicher durch Zeigen das Stück, das immer wiederkommt, markieren.",
+   "Der Schüler kann mit Stempeln auf einem Papierstreifen in gleichem Abstand ein Band drucken.",
+   "Der Schüler kann am fertigen Band des Partnerkindes mit dem Finger und einem Satz eine passende oder eine falsche Stelle zeigen.",
+   "Der Schüler kann am Vergleich von zwei Bändern mit eigenen Worten erklären, warum nur in einem Band immer dasselbe Stück kommt."
+  ]
+ },
+ "blaetter": []
+}

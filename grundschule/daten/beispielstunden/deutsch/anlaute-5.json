@@ -1,0 +1,423 @@
+{
+ "thema": "deutsch/anlaute",
+ "titel": "Ein Laut, ein Zeichen: Erfindet die ehrlichste Schrift der Welt",
+ "kurz": "Die Kinder zählen Laute und Buchstaben, erfinden eine Schrift mit einem Zeichen je Laut und testen sie an einer anderen Gruppe.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "quellenThemen": [
+  "deutsch/sprachvielfalt"
+ ],
+ "plan": {
+  "grobziel": "Die Lautstruktur von Wörtern analysieren und dabei Laute von Buchstaben unterscheiden",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Zuhören",
+   "quelle": {
+    "id": "th26-d-5",
+    "t": "Laute analysieren und für die richtige Schreibung nutzen"
+   }
+  },
+  "grobziel2": "Die Beziehung zwischen Lauten und Zeichen an einer selbst erfundenen Schrift untersuchen und mit der deutschen Schreibung vergleichen",
+  "grobMeta2": {
+   "th": [
+    "sach",
+    "sozial"
+   ],
+   "kb": "Sprache und Sprachgebrauch untersuchen",
+   "quelle": {
+    "id": "th26-d-betrachten",
+    "t": "die Phonem-Graphem-Korrespondenz verstehen"
+   }
+  },
+  "kinderziel": "Heute erfinden wir eine Schrift, in der jeder Laut genau ein Zeichen hat.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Zählrätsel mit fünf Wörtern",
+     "mass": "richtig",
+     "inhalt": "die Zahl der Laute und der Buchstaben",
+     "op": "vergleichen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "kb": "Zuhören",
+    "diff": {
+     "an": true,
+     "basis": "durch Legen eines Steins für jeden Laut",
+     "erw": "mit je einem selbst gefundenen Wort mit mehr Lauten und mit weniger Lauten als Buchstaben"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit selbst erfundenen Zeichen in der Gruppe",
+     "mass": "lautgetreu",
+     "inhalt": "eine Nachricht",
+     "op": "verschlüsseln"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "mit der Starterkarte, auf der zehn Zeichen schon feststehen",
+     "erw": "mit ganz eigenem Schlüssel und der Entscheidung über x, z und qu"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Entschlüsseln einer fremden Nachricht",
+     "mass": "genau",
+     "inhalt": "fehlende oder doppelte Zeichen im Schlüssel",
+     "op": "ermitteln"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "kb": "Zuhören",
+    "diff": {
+     "an": true,
+     "basis": "durch Antippen jedes Zeichens beim lauten Lesen",
+     "erw": "mit einem Verbesserungsvorschlag für jede Stolperstelle"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "im Gespräch über die ehrlichste Schrift",
+     "mass": "mit je einem Beispiel",
+     "inhalt": "Vorteile und Nachteile einer Schrift mit einem Zeichen je Laut",
+     "op": "abwägen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "mit den Satzanfängen „Leichter wäre …“ und „Schwerer wäre …“",
+     "erw": "mit dem Blick auf Wörter wie Hund und Hunde, die ihre Verwandtschaft zeigen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Das Zählrätsel",
+    "min": 10,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Think-Pair-Share",
+     "Stummer Impuls"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Schreibt Schuh, Hexe, Eule, Fuchs, Vase an und sagt nur: „Wie viele Laute? Wie viele Buchstaben?“\nVerteilt je Paar 6 Plättchen: „Legt für jeden Laut eins.“\nLässt vergleichen und trägt zwei Spalten in die Tafel ein (Lösungen in den Notizen).\nFragt bei Hexe: „Was hört ihr zwischen e und e?“\nFragt bei Vase und Vogel: „Wie klingt das V?“",
+    "kinder": "Sprechen die Wörter leise und gedehnt.\nLegen Plättchen und zählen die Buchstaben.\nNennen Ergebnisse, etwa: „Schuh hat fünf Buchstaben und nur zwei Laute.“\nEntdecken: „Bei Hexe höre ich k und s.“\nStellen fest: „Bei Vase wie w, bei Vogel wie f.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel, je Paar 6 Plättchen"
+     }
+    ],
+    "kommentar": "Die fünf Wörter zeigen alle Fälle: mehr Buchstaben als Laute, mehr Laute als Buchstaben, gleich viele mit anderem Klang. Die Plättchen machen die Zahl der Laute greifbar.",
+    "kommentarAp": "Ein Rätsel ohne richtige Antwort vorab weckt Lust zu streiten. Zu zweit traut sich jedes Kind eine Zahl zu nennen."
+   },
+   {
+    "phase": "Das Gesetz der ehrlichsten Schrift",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Fragt: „Was müsste eine Schrift tun, die nie schwindelt?“ und hält das Gesetz an der Tafel fest: Für jeden Laut genau ein Zeichen.\nFragt: „Brauchen sch, au, ei, ch wie in ‚ich‘ und ch wie in ‚ach‘ eigene Zeichen?“\nLässt ‚ich‘ und ‚ach‘ sprechen und die Zunge spüren.\nVereinbart: Lang und kurz schreiben wir gleich, große Buchstaben gibt es nicht.\nSagt: „Jede Gruppe erfindet jetzt ihre Schrift und schreibt damit eine geheime Nachricht.“",
+    "kinder": "Formulieren das Gesetz in eigenen Worten.\nBegründen, etwa: „sch ist ein Laut, also nur ein Zeichen.“\nSprechen ich und ach: „Bei ach ist es hinten.“\nFragen nach, etwa: „Und das ie in Die?“, und klären: ein Laut, ein Zeichen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel"
+     }
+    ],
+    "kommentar": "Das Gesetz ist eine klare Messlatte. An ihm lässt sich jede Schwierigkeit festmachen, und zugleich wird sichtbar, dass unsere Schrift es nicht einhält.",
+    "kommentarAp": "Die Kinder bekommen die Rolle der Erfinder. Sie dürfen Regeln setzen, die sie sonst nur befolgen."
+   },
+   {
+    "phase": "Erfinderwerkstatt",
+    "min": 18,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Lernwerkstatt",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Gibt jeder Vierergruppe verdeckt eine Nachrichtenkarte, ein A3-Blatt für den Schlüssel und einen Laute-Zettel.\nSagt: „Erst Laute zählen, dann für jeden Laut ein Zeichen erfinden. Zeichen müssen sich klar unterscheiden.“\nGibt Gruppe 4 und 5 die Starterkarte.\nFragt beim Herumgehen: „Zeig mir im Wort, welche Buchstaben zusammen ein Laut sind.“\nFragt: „Steht dein Zeichen schon für einen anderen Laut?“",
+    "kinder": "Lesen die Nachricht still und sprechen sie gemeinsam gedehnt.\nTeilen die Laute auf, jedes Kind erfindet Zeichen für seine Laute.\nEinigen sich, wenn zwei ähnlich aussehen.\nSchreiben Laut und Zeichen nebeneinander in den Schlüssel.\nProfis entscheiden über x, z und qu.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe: Nachrichtenkarte, A3-Blatt, Laute-Zettel, Bleistifte; Starterkarten; Richterkarte x, z, qu"
+     }
+    ],
+    "kommentar": "Beim Erfinden muss jede Gruppe entscheiden, was ein Laut ist. Die verdeckte Nachricht sorgt dafür, dass das Entschlüsseln später eine echte Prüfung ist.",
+    "kommentarAp": "Jedes Kind erfindet eigene Zeichen und hat damit einen Anteil, den die Gruppe braucht.",
+    "auftrag": [
+     "18 Minuten",
+     "Zerlege die Nachricht in Laute und erfinde Zeichen.",
+     "In der Vierergruppe",
+     "Laute-Zettel, Starterkarte, Tafelgesetz",
+     "Fertig, wenn jeder Laut genau ein Zeichen hat.",
+     "Lest den Schlüssel: Kommt ein Zeichen doppelt vor?",
+     "Schlüssel erfinden"
+    ]
+   },
+   {
+    "phase": "Verschlüsseln",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Schreiben",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Sagt: „Schreibt die Nachricht nur mit euren Zeichen auf ein neues Blatt. Zwischen zwei Wörtern lasst ihr eine Lücke.“\nLässt zu zweit kontrollieren: Ein Kind spricht die Laute, das andere tippt auf die Zeichen.\nErinnert: „Nicht Buchstabe für Buchstabe übersetzen, sondern Laut für Laut.“",
+    "kinder": "Schreiben die Nachricht abwechselnd Wort für Wort.\nSprechen und tippen zu zweit nach.\nVerbessern, wenn bei Fischsuppe oder Sechs noch Buchstaben übersetzt wurden.\nFalten die Nachricht und bewahren den Schlüssel daneben auf.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Blätter, Schlüssel"
+     }
+    ],
+    "kommentar": "Erst beim Schreiben zeigt sich, ob jemand Buchstaben ersetzt statt Laute. Die Kontrolle durch lautes Sprechen holt diese Fehler hervor.",
+    "kommentarAp": "Abwechselndes Schreiben bindet alle vier ein. Der Partner prüft freundlich, bevor die fremde Gruppe liest.",
+    "auftrag": [
+     "12 Minuten",
+     "Schreibe die Nachricht in eurer Geheimschrift.",
+     "In der Vierergruppe, Kontrolle zu zweit",
+     "Schlüssel",
+     "Fertig, wenn alle Wörter geschrieben und einmal nachgesprochen sind.",
+     "Ein Kind spricht Laute, eines tippt auf die Zeichen.",
+     "Geheimbotschaft"
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Laute zeigen",
+    "min": 4,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Spricht Wörter Laut für Laut: „F, u, k, s.“\nSagt: „Macht für jeden Laut einen Schritt auf der Stelle. Ruft dann das Wort.“",
+    "kinder": "Gehen für jeden Laut einen Schritt, rufen das Wort.\nGeben selbst ein Wort vor.",
+    "medien": [],
+    "kommentar": "Die Kinder bewegen sich und hören noch einmal Laute statt Buchstaben.",
+    "kommentarAp": "Alle tun dasselbe. Wer sich verzählt, fällt dabei nicht auf."
+   },
+   {
+    "phase": "Entschlüsseln und Stolperstellen",
+    "min": 16,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Lässt tauschen: Gruppe 1 mit 2, Gruppe 3 mit 6, Gruppe 4 mit 5 (Nachricht und Schlüssel, nicht die Karte).\nSagt: „Lest laut. Wo ihr stockt, klebt einen Zettel: Was fehlt oder ist doppelt?“\nLässt nach 9 Minuten die beiden Gruppen zusammen die Zettel besprechen.\nFragt: „Lag es am Zeichen oder am Laut?“",
+    "kinder": "Lesen Zeichen für Zeichen und setzen die Laute zusammen.\nNotieren Stolperstellen, etwa „Zwei Zeichen sehen gleich aus“.\nBesprechen sie mit den Erfindern.\nVerbessern den Schlüssel an einer Stelle.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "getauschte Nachrichten und Schlüssel, Klebezettel"
+     }
+    ],
+    "kommentar": "Die fremde Gruppe ist der Test für das Gesetz. Jede Stolperstelle zeigt einen Laut ohne Zeichen oder ein Zeichen für zwei Laute.",
+    "kommentarAp": "Rückmeldungen gehen an die Schrift, nicht an die Kinder. Beide Gruppen verbessern gemeinsam.",
+    "auftrag": [
+     "16 Minuten",
+     "Lies die fremde Nachricht laut und markiere Stolperstellen.",
+     "Zwei Gruppen im Tausch",
+     "Fremder Schlüssel",
+     "Fertig, wenn die Nachricht gelesen und besprochen ist.",
+     "Die Erfinder sagen, ob richtig gelesen wurde.",
+     "Entschlüsseln"
+    ]
+   },
+   {
+    "phase": "Gespräch: Wäre das besser?",
+    "min": 12,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Placemat",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Legt je Gruppe ein Placemat: „Was wäre besser, was schlechter, wenn wir so schrieben wie ihr heute?“\nBittet Kinder, die noch eine andere Sprache kennen, freiwillig um einen Laut daraus, den es im Deutschen nicht gibt.\nZeigt Hund und Hunde: „Man hört t und d. Was verrät uns die Schreibung?“\nSammelt an der Tafel zwei Spalten.",
+    "kinder": "Schreiben erst in ihr Feld, dann in die Mitte.\nAntworten, etwa: „Wir müssten weniger Regeln lernen“, „Alte Bücher könnte man nicht mehr lesen.“\nSprechen freiwillig einen Laut vor, die anderen ahmen ihn nach.\nStellen fest: „An Hunde sieht man, dass Hund mit d geschrieben wird.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Placemat-Blätter, Tafel"
+     }
+    ],
+    "kommentar": "Die Kinder urteilen aus der eigenen Erfahrung mit ihrer Schrift. Das Beispiel Hund und Hunde verhindert das Urteil, unsere Schreibung sei bloß unlogisch.",
+    "kommentarAp": "Andere Sprachen sind hier Expertenwissen. Niemand muss etwas erzählen."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Zeigt wieder die fünf Wörter vom Anfang: „Welches Wort ist am unehrlichsten? Warum?“\nFragt: „Was hat eure Schrift besser gemacht als unsere? Was schlechter?“\nLässt mit dem Daumen einschätzen: „Ich kann Laute und Buchstaben unterscheiden.“\nSammelt die Schlüssel für eine Ausstellung.",
+    "kinder": "Nennen ein Wort und begründen.\nAntworten in einem Satz.\nZeigen mit dem Daumen.\nGeben die Schlüssel ab.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel mit den fünf Wörtern"
+     }
+    ],
+    "kommentar": "Die Rückkehr zum Zählrätsel zeigt den Zuwachs: Die Kinder können die Abweichungen jetzt benennen.",
+    "kommentarAp": "Jedes Kind kommt mit einem Satz zu Wort, ohne bewertet zu werden."
+   }
+  ],
+  "material": "Für die Klasse: je Paar 6 Plättchen, Tafel, Klebezettel\nJe Gruppe (6 Gruppen): 1 Nachrichtenkarte, 2 A3-Blätter (Schlüssel und Placemat), 2 A4-Blätter, Bleistifte, 1 Laute-Zettel mit dem Gesetz und den Zeichen-Fragen\nNachrichtenkarten: 1 „Die Hexe kocht Fischsuppe.“ · 2 „Acht Eulen schauen ins Licht.“ · 3 „Mein Fuchs lacht nicht.“ · 4 „Die Maus sucht ein Buch.“ · 5 „Ich tauche im Teich.“ · 6 „Sechs Frösche quaken leise.“\nLaute-Zettel: „1. Nachricht gedehnt sprechen. 2. Laute abtrennen. 3. Für jeden Laut ein Zeichen. 4. Kein Zeichen zweimal.“\nBasis: Starterkarte für Gruppe 4 und 5 mit zehn Zeichen: a Kreis, e Dreieck, i Strich, o Kreis mit Punkt, u Bogen, m zwei Berge, n ein Berg, l Winkel, s Schlange, t Kreuz\nErweitert: Richterkarte: „Bekommen x, z und qu eigene Zeichen? Sprecht Hexe, Zahn, Quark und begründet.“",
+  "notizen": "Didaktischer Schwerpunkt\n– Die Geheimschrift ist nur das Werkzeug. Gelernt wird: Ein Laut kann aus mehreren Buchstaben bestehen, ein Buchstabe kann für zwei Laute stehen.\n– Immer fragen „Welcher Laut?“, nicht „Welcher Buchstabe?“.\n– Unsere Schreibung nicht als falsch darstellen. Sie zeigt auch Verwandtschaft, wie bei Hund und Hunde.\nZählrätsel (Buchstaben / Laute)\n– Schuh 5 / 2 (sch, u) · Hexe 4 / 5 (h, e, k, s, e) · Eule 4 / 3 (eu, l, e) · Fuchs 5 / 4 (f, u, k, s)\n– Vase 4 / 4, V klingt wie w. Zum Vergleich Vogel: V klingt wie f.\nLaute der Nachrichten\n– 1: d i · h e k s e · k o ch(ach) t · f i sch s u p e\n– 2: a ch(ach) t · eu l e n · sch au e n · i n s · l i ch(ich) t\n– 3: m ei n · f u k s · l a ch(ach) t · n i ch(ich) t\n– 4: d i · m au s · s u ch(ach) t · ei n · b u ch(ach)\n– 5: i ch(ich) · t au ch(ach) e · i m · t ei ch(ich)\n– 6: s e k s · f r ö sch e · k w a k e n · l ei s e\n– Die beiden e in Hexe klingen verschieden. Ob sie zwei Zeichen bekommen, darf die Gruppe entscheiden und begründen.\n– Auch das s klingt in Sechs anders als in Maus. Fällt das auf, loben und die Gruppe entscheiden lassen.\nx, z und qu\n– Sie stehen jeweils für zwei Laute (k s, t s, k w). In einer ehrlichen Lautschrift brauchen sie kein eigenes Zeichen.\nDifferenzierung\n– Basis: Gruppen 4 und 5 bekommen die Starterkarte und kurze Nachrichten. Sie erfinden nur die Zeichen für die übrigen Laute.\n– Erweitert: Gruppen 2 und 6 bekommen die Richterkarte und begründen ihre Entscheidung im Gespräch.\n– Jede Gruppe erfindet, verschlüsselt und entschlüsselt.\nWenn die Zeit knapp wird\n– Verschlüsseln auf den ersten Teil der Nachricht kürzen, Placemat weglassen und gleich im Kreis sprechen.",
+  "sachanalyse": "Schrift bildet Laute nicht eins zu eins ab\n– Manche Laute werden mit mehreren Buchstaben geschrieben, etwa sch und au [[senbjs05 15]]\n– Ein x steht für die beiden Laute k und s [[senbjs05 26]]\n– Bei v, sp, st und qu verrät der Klang nicht, wie man schreibt [[senbjs05 26]]\n– Es zählt, was man hört: Wer am Ende von Ofen nur Ofn hört, also drei Laute, hat recht [[forster 62]]\n– Die Schrift gibt Laute wieder, und Kinder entdecken das leichter, wenn sie Sprache in Silben und Laute zerlegen können [[scheer06 514–515]]\n– Das Hören einzelner Laute bildet sich meist erst im Umgang mit der Schrift ganz aus [[forster 8]]\nSprachen untersuchen\n– Kinder untersuchen Laute und Silben und lernen Begriffe wie Selbstlaut, Zwielaut und Mitlaut [[lpdlsa26 23]]\n– Wörter und Satzbau verschiedener Sprachen lassen sich vergleichen, auch wenn die Lehrkraft die Sprachen nicht spricht [[bredth21 1–3]]\n– Jede Sprache hat eigene Laute, deshalb schreibt man Tierrufe je nach Sprache verschieden [[duotier]]",
+  "lernvoraussetzungen": "Die Kinder lesen und schreiben sicher, kennen Selbstlaute, Mitlaute und Zwielaute und haben schon Wörter in Laute zerlegt. In Vierergruppen können sie Aufgaben verteilen und Einigungen finden.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Wörter gedehnt sprechen und in Laute zerlegen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "die Begriffe Laut, Buchstabe und Zwielaut verwenden",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "einen Schlüssel als Tabelle anlegen",
+     "kb": "methode",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "sich in der Gruppe auf ein Zeichen einigen",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Zu jedem Buchstaben gehört genau ein Laut."
+    },
+    {
+     "t": "Verschlüsseln heißt, jeden Buchstaben durch ein Zeichen zu ersetzen."
+    },
+    {
+     "t": "Unsere Schreibung ist willkürlich und bloß schwierig."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Starterkarte mit zehn Zeichen für zwei Gruppen",
+     "art": "diff"
+    },
+    {
+     "t": "Richterkarte zu x, z und qu",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter Laut und Buchstabe an der Tafel mit je einem Beispiel",
+     "art": "sprache"
+    },
+    {
+     "t": "Nachrichtenkarten vorher zuschneiden und verdeckt ausgeben",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können am Zählrätsel mit fünf Wörtern richtig die Zahl der Laute und der Buchstaben vergleichen.",
+   "Die Schülerinnen und Schüler können mit selbst erfundenen Zeichen in der Gruppe lautgetreu eine Nachricht verschlüsseln.",
+   "Die Schülerinnen und Schüler können beim Entschlüsseln einer fremden Nachricht genau fehlende oder doppelte Zeichen im Schlüssel ermitteln.",
+   "Die Schülerinnen und Schüler können im Gespräch über die ehrlichste Schrift mit je einem Beispiel Vorteile und Nachteile einer Schrift mit einem Zeichen je Laut abwägen."
+  ]
+ },
+ "blaetter": []
+}

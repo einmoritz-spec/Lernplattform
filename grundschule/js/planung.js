@@ -8,6 +8,7 @@
   const uid = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
   const ic = d => `<svg viewBox="0 0 24 24" aria-hidden="true">${d.startsWith("<") ? d : `<path d="${d}"/>`}</svg>`;
   const IC = {
+    karten: ic("M4 7h11v13H4zM8 7V4h12v13h-5"),
     plus: ic("M12 5v14M5 12h14"), weg: ic("M6 6l12 12M18 6L6 18"), hoch: ic("M6 15l6-6 6 6"), runter: ic("M6 9l6 6 6-6"),
     kopie: ic("M8 8h12v12H8zM4 16V4h12"), muell: ic("M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3"),
     word: ic("M6 2h9l5 5v15H6zM14 2v6h6M8.5 12l1.5 6 2-4.5 2 4.5 1.5-6"), druck: ic("M6 9V3h12v6M6 18H4v-7h16v7h-2M7 14h10v7H7z"),
@@ -120,11 +121,13 @@
           <span class="pl-karte-k"><button data-weg="${e.id}" data-tip="Löschen">${IC.muell}</button></span></a>`; };
     el.innerHTML = `<div class="seite pl-ueber">
       <div class="pl-ue-kopf"><a class="pl-knopf pl-ue-woche" href="#/gestalten/planung">${IC.links}Meine Woche</a><span style="flex:1"></span><a class="pl-knopf" href="#/gestalten/planung/beispiele">${IC.vorlage}Beispielstunden</a><button class="pl-knopf" id="plNeuE">${IC.einheit}Neue Einheit</button><button class="pl-knopf haupt" id="plNeu">${IC.plus}Neue Stunde</button><button class="pl-rund" id="plTeilenU" data-tip="Stundenplanung teilen">${IC.teilen}</button></div>
+      ${window.PlanKarten.faelligHtml(P, window.PlanKlassen?.heute() || new Date().toISOString().slice(0, 10))}
       ${einheiten.length ? `<h3 class="pl-ue-h">Einheiten</h3><div class="pl-raster">${einheiten.map(karteEinheit).join("")}</div>${liste.length ? `<h3 class="pl-ue-h">Stunden</h3>` : ""}` : ""}
       ${liste.length ? `<div class="pl-raster">${liste.map(karteStunde).join("")}</div>`
         : einheiten.length ? "" : `<button class="pl-leer" id="plNeu2">${IC.plus}<b>Erste Stunde planen</b></button>`}</div>`;
     const anlegen = () => { const p = neu(), k = window.PlanKlassen?.aktiv(); if (k) { p.kl = k.id; p.klasse = k.stufe || ""; } P.push(p); speichern(); location.hash = "#/gestalten/planung/" + p.id; };
     $("#plNeu", el).onclick = anlegen; $("#plNeu2", el)?.addEventListener("click", anlegen);
+    window.PlanKarten.faelligBinden(el, () => uebersicht(el));
     $("#plTeilenU", el).onclick = () => teilen(null);
     $("#plNeuE", el).onclick = () => { const e = window.PlanungEinheit.neu(); E.push(e); speichern(); location.hash = "#/gestalten/planung/" + e.id; };
     el.onclick = e => {
@@ -247,6 +250,7 @@
           <div contenteditable="plaintext-only" class="pl-frei" id="plMaterial" data-leer="Weiteres Material …">${esc(p.material)}</div></section>
       </div>
       <section class="pl-verlauf sv" id="svVerlauf"></section>
+      ${window.PlanKarten.kaesten(p)}
       <div class="pl-zwei">
         <section class="pl-box" id="plSachBox"><h3>Sachanalyse</h3>
           ${sachHtml ? `<details class="pl-sach"><summary>Sachinformation aus dem Thema</summary><div class="text">${sachTeile(sachHtml).map((x, i) => `<section class="pl-sa ${(p.sachTeile || []).includes(x.titel) ? "an" : ""}"><button class="pl-sa-k" data-sa="${i}" aria-pressed="${(p.sachTeile || []).includes(x.titel)}"></button>${x.html}</section>`).join("")}</div></details><div class="pl-sa-stand" id="plSaStand"></div>` : ""}
@@ -324,13 +328,14 @@
     });
     $("#plSach", el).oninput = e => { p.sachanalyse = e.target.innerText.trim(); aendern(); saStand(); };
     $("#plNotizen", el).oninput = e => { p.notizen = e.target.innerText.trim(); aendern(); };
+    window.PlanKarten.binden(el, p, { aendern: () => aendern(), voll: () => { const y = scrollY; return editor(el, p).then(() => scrollTo(0, y)); } });
     window.PlanungVerlauf.zeigen($("#svVerlauf", el), p, { meta, aendern: () => aendern(), voll: () => { const y = scrollY; editor(el, p).then(() => scrollTo(0, y)); } });
   }
   function chip(m, mi) {
-    const icon = m.typ === "blatt" ? IC.blatt : m.typ === "heft" ? IC.heft : m.typ === "werkz" ? IC.werkz : m.typ === "kl" ? IC.stern : m.typ === "thema" ? IC.buch : "";
+    const icon = m.typ === "blatt" ? IC.blatt : m.typ === "heft" ? IC.heft : m.typ === "karten" ? IC.karten : m.typ === "werkz" ? IC.werkz : m.typ === "kl" ? IC.stern : m.typ === "thema" ? IC.buch : "";
     const href = m.typ === "blatt" ? `#/arbeitsblatt/${m.ref}` : m.typ === "heft" ? `#/zeitschriften/${m.ref.split("|")[0]}` : m.typ === "werkz" ? `#/klasse/${m.ref}` : m.typ === "kl" ? `#/gestalten/klassenleben/${m.ref}` : m.typ === "thema" ? `#/thema/${m.ref}` : "";
     const inhalt = `${icon}<span>${esc(m.name)}</span>`;
-    return `<span class="pl-chip" data-mi="${mi ?? ""}">${href ? `<a href="${href}">${inhalt}</a>` : inhalt}${mi != null ? `<button class="pl-chip-weg" aria-label="Entfernen">${IC.weg}</button>` : ""}</span>`;
+    return `<span class="pl-chip" data-mi="${mi ?? ""}">${m.typ === "karten" ? `<a href="#" data-karten="${esc(m.ref)}">${inhalt}</a>` : href ? `<a href="${href}">${inhalt}</a>` : inhalt}${mi != null ? `<button class="pl-chip-weg" aria-label="Entfernen">${IC.weg}</button>` : ""}</span>`;
   }
 
   /* ---------- Auswahl-Popover (Thema, Material) ---------- */
@@ -466,6 +471,7 @@
     pop(knopf, `<div class="pl-pop-titel">Material</div>
       <div class="pl-pop-neu"><input id="plMFrei" placeholder="Eigenes Material, z. B. Wendeplättchen"><button class="pl-knopf haupt" data-frei>${IC.plus}</button></div>
       ${blaetter.length ? `<button class="pl-pop-eintrag pl-ab-auf" data-abb>${IC.blatt}<b>Meine Arbeitsblätter</b><small>${blaetter.length}</small>${IC.links}</button>` : ""}
+      <details class="pl-karten-w" ${p.karten?.length ? "open" : ""}><summary>Karten und Texte${p.karten?.length ? `<small>${p.karten.length}</small>` : ""}</summary>${(p.karten || []).filter(k => !phase.medien.some(m => m.typ === "karten" && m.ref === k.id)).map(k => `<button class="pl-pop-eintrag" data-m="karten|${esc(k.id)}|${esc(k.name || "Karten")}">${IC.karten}${esc(k.name || "Karten")}</button>`).join("")}<button class="pl-pop-eintrag leise" data-kneu="karten">${IC.plus}Neue Karten</button><button class="pl-pop-eintrag leise" data-kneu="text">${IC.plus}Neuer Text</button></details>
       ${t ? `<div data-austhema></div>` : ""}
       ${hefte.length ? `<details><summary>Zeitschriften zum Thema<small>${hefte.length}</small></summary>${hefte.map(a => `<button class="pl-pop-eintrag" data-m="heft|${a.heft.id}|${esc(a.titel)}">${IC.heft}${esc(a.titel)}</button>`).join("")}</details>` : ""}
       <details><summary>Klassenwerkzeuge<small>${WERKZEUGE.length}</small></summary>${WERKZEUGE.map(([k, n]) => `<button class="pl-pop-eintrag" data-m="werkz|${k}|${n}">${IC.werkz}${n}</button>`).join("")}</details>
@@ -485,6 +491,7 @@
       pp.onclick = e => {
         if (e.target.closest("[data-frei]")) { frei(); return; }
         if (e.target.closest("[data-abb]")) { pp.remove(); blattBrowser(p, phase, fertig); return; }
+        const kn = e.target.closest("[data-kneu]"); if (kn) { const k = window.PlanKarten.anlegen(p, kn.dataset.kneu); phase.medien.push({ typ: "karten", ref: k.id, name: kn.dataset.kneu === "text" ? "Text" : "Karten" }); pp.remove(); window.PlanKarten.bearbeiten(p, k.id, () => { p.geaendert = Date.now(); speichern(); }, fertig); return; }
         const b = e.target.closest("[data-m]"); if (!b) return;
         const [typ, ref, ...n] = b.dataset.m.split("|"); phase.medien.push({ typ, ref, name: n.join("|") }); pp.remove(); fertig();
       };
@@ -501,6 +508,8 @@
       { id: "plLpBox", name: "Lehrplanbezug", st: ok("plLpBox") },
       { id: "plMatBox", name: "Material", st: ok("plMatBox") },
       { id: "svVerlauf", name: "Verlauf", st: ok("svVerlauf"), unter: phasen.map(x => x.phase || "Phase") },
+      { id: "plVorherBox", name: "Vorher erledigen", st: ok("plVorherBox") },
+      { id: "plKartenBox", name: "Karten und Texte", st: ok("plKartenBox") },
       { id: "plSachBox", name: "Sachanalyse", st: ok("plSachBox") },
       { id: "plLvBox", name: "Lernvoraussetzungen", st: ok("plLvBox") },
       { id: "plNotizBox", name: "Notizen", st: ok("plNotizBox") },
@@ -734,7 +743,7 @@
     const basis = new URL(".", location.href).href;
     const name = titel || (d.querySelector("h1")?.textContent || "Planung").trim();
     f.srcdoc = `<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><base href="${esc(basis)}"><title>${esc(name)}</title>
-      <link rel="stylesheet" href="css/app.css"><link rel="stylesheet" href="css/planung.css"><link rel="stylesheet" href="css/planung-gus.css">
+      <link rel="stylesheet" href="css/app.css"><link rel="stylesheet" href="css/planung.css"><link rel="stylesheet" href="css/planung-gus.css"><style>.pk-vorher-l{list-style:none;padding:0}.pk-vorher-l b{display:inline-block;min-width:34mm}.pl-auf dl{display:grid;grid-template-columns:34mm 1fr;margin:1mm 0 4mm}.pl-auf dt{font-weight:700}.pl-auf dd{margin:0}</style>
       <style>/* Seitenrand 0: dann druckt der Browser keine Kopf-/Fußzeile (Titel, Adresse, Seitenzahl, Datum). Den Rand halten oben/unten wiederholte Abstandszeilen, seitlich ein Innenabstand. */
       @page{size:A4 ${hoch ? "portrait" : "landscape"};margin:0}html,body{background:#fff!important;margin:0}
       table.pl-rand{width:100%;border-collapse:collapse;border-spacing:0}
@@ -776,6 +785,8 @@
       ${kasten("Sachanalyse", sachThema + (p.sachanalyse ? absaetze(p.sachanalyse) : ""))}
       <section class="pl-u-k"><h2>Verlauf</h2>${verlaufTabelle(p)}</section>
       ${kasten("Material", [...new Set(p.phasen.flatMap(x => x.medien.map(m => m.name)))].length || p.material ? `<p>${[...new Set(p.phasen.flatMap(x => x.medien.map(m => m.name)))].map(esc).join(" · ")}${p.material ? (p.phasen.some(x => x.medien.length) ? "<br>" : "") + esc(p.material).replace(/\n/g, "<br>") : ""}</p>` : "")}
+      ${kasten("Vorher erledigen", window.PlanKarten.vorherListe(p))}
+      ${kasten("Arbeitsaufträge", window.PlanungVerlauf.auftraegeHtml(p))}
       ${kasten("Notizen", p.notizen ? absaetze(p.notizen) : "")}
       ${ref}
     </div>`, true);

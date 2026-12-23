@@ -334,3 +334,26 @@
 /* Prüfpunkte rechts unten: lange Hinweise umbrechen, unsichtbar nicht anlegen (sonst wird die Seite breiter als der Bildschirm) */
 .sv-pr [data-tip]:not(:hover):not(:focus-visible)::after{content:none}
 .sv-pr .zw-p[data-tip]::after{left:auto;right:0;transform:none;white-space:normal;width:max-content;max-width:300px;text-align:left;top:auto;bottom:calc(100% + 4px)}
+/* Teilgruppen einer Phase und ausgeschriebener Arbeitsauftrag */
+.sv-7 svg{width:10px;height:10px;fill:none;stroke:currentColor;stroke-width:3;stroke-linecap:round;vertical-align:-1px;margin-right:2px}
+.sv-t td.sv-ki{position:relative}
+.sv-t td.sv-ki:has(.sv-7) div[contenteditable]{padding-bottom:18px}
+.sv-tl td{padding:0 6px 12px!important}
+.sv-t tr[data-i]:has(+.sv-tl) td{border-bottom:0}
+.sv-teile{display:flex;flex-wrap:wrap;gap:8px;align-items:stretch;padding-left:28px}
+.sv-teil{position:relative;flex:1 1 210px;min-width:0;padding:6px 26px 6px 6px;border-radius:10px;background:var(--flaeche)}
+.sv-t .sv-teil div[contenteditable]{min-height:0;padding:2px 6px}
+.sv-t .sv-teil .sv-teil-n{font-weight:800;color:color-mix(in srgb,var(--f) 75%,var(--tinte))}
+.sv-teil .sv-m-weg{position:absolute;right:4px;top:5px}
+.sv-t td div[contenteditable][data-tf]:empty::before{content:attr(data-leer);color:var(--hell)}
+.pl-pop.sv-pop-7{width:min(420px,calc(100vw - 16px));max-height:min(620px,80vh);overflow:auto}
+.sv-7z textarea{display:block;width:calc(100% - 12px);margin:2px 6px 4px;box-sizing:border-box;border:0;border-bottom:1.5px solid var(--linie);background:none;resize:none;overflow:hidden;outline:0;font:500 14.5px/1.45 Nunito,sans-serif;color:var(--tinte);padding:3px 4px}
+.sv-7z textarea:focus{border-color:var(--akzent)}
+@media (max-width:700px){
+  .sv-t tr.sv-tl{display:none}
+  .sv-t tr.sv-tl.offen{display:block!important;margin:-6px 0 10px;padding:0;box-shadow:none}
+  .sv-t tr.sv-tl td{display:block;padding:0!important}
+  .sv-teile{padding-left:0}.sv-teil{flex-basis:100%;background:var(--karte)}
+  .sv-7{font-size:13px;padding:3px 8px}
+  .sv-t td.sv-lk:has(.sv-7) div[contenteditable],.sv-t td.sv-ki:has(.sv-7) div[contenteditable]{padding-bottom:34px!important}
+}

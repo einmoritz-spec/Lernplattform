@@ -1204,7 +1204,7 @@ function mehrMenue(knopf) {
       else if (m === "vor") vor(); else if (m === "wuerfel") alleWuerfeln();
       else if (m === "blaetter" || m === "neu" || m === "bausteine") dateiZeigen(m);
       else if (m === "laden") laden(); else if (m === "sichern") sichern();
-      else if (m === "zu") location.hash = "#/";
+      else if (m === "zu") window.abSchliessen();
     }, "ab-blaetterpop ab-mehrpop");
 }
 const datum = t => t ? new Date(t).toLocaleDateString("de-DE", { day: "numeric", month: "short", year: "numeric" }) : "";
@@ -5125,7 +5125,7 @@ function binden() {
       case "abDruck": ausgabeMenue(b, drucken); break;
       case "abPdf": ausgabeMenue(b, art => exportieren("pdf", art)); break;
       case "abWord": ausgabeMenue(b, art => exportieren("word", art)); break;
-      case "abSchliessen": location.hash = "#/"; break;
+      case "abSchliessen": window.abSchliessen(); break;
     }
   };
   $("#abFab")?.addEventListener("click", () => { bandAuf = false; bibUmschalten(); });

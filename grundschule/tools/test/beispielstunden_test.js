@@ -41,6 +41,11 @@ function docxText(b) {
         if (p.titel !== b.titel || p.dauer !== b.dauer || p.phasen.length !== b.plan.phasen.length || p.ziele.length !== b.plan.ziele.length) f.push("Angaben unvollständig");
         if (p.phasen.reduce((a, y) => a + y.min, 0) !== b.dauer) f.push("Zeiten passen nicht");
         if (r.n !== b.blaetter.length) f.push(`${r.n} statt ${b.blaetter.length} Blätter`);
+        for (const k of ["vorher", "karten"]) if ((p[k] || []).length !== (b.plan[k] || []).length) f.push(`${k}: ${(p[k] || []).length} statt ${(b.plan[k] || []).length}`);
+        const kid = new Set((p.karten || []).map(y => y.id)), tot = p.phasen.flatMap(y => y.medien || []).filter(m => m.typ === "karten" && !kid.has(m.ref)); if (tot.length) f.push("Karten im Verlauf fehlen: " + tot.map(m => m.name));
+        b.plan.phasen.forEach((y, i) => { if ((y.teile || []).length !== (p.phasen[i]?.teile || []).length) f.push("Gruppen fehlen in: " + y.name); if (!y.auftrag !== !p.phasen[i]?.auftrag) f.push("Arbeitsauftrag fehlt in: " + y.name); });
+        for (const k of ["notizen", "material", "ziel"]) if (b.plan[k] && !p[k]) f.push(k + " leer");
+        if (!p.spalten?.kommentar) f.push("Kommentarspalte ausgeblendet");
         if (r.fehlt.length) f.push("Blatt im Verlauf fehlt: " + r.fehlt);
         if (/\[\[/.test(JSON.stringify({ ...p, belege: 0 }).replace(/:\[\[/g, ""))) f.push("Quellenmarke in der Planung");
         if (/\[\[|undefined|\[object/.test(x)) f.push("Entwurf: " + x.match(/.{0,40}(\[\[|undefined|\[object).{0,40}/)[0]);

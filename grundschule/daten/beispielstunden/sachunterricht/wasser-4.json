@@ -1,0 +1,382 @@
+{
+ "thema": "sachunterricht/wasser",
+ "titel": "Hahn auf, Hahn zu: Wie viel Wasser rauscht beim Waschen davon?",
+ "kurz": "Die Kinder messen beim Händewaschen mit laufendem und zugedrehtem Hahn, rechnen den Unterschied aus und gestalten Spar-Schilder.",
+ "klasse": "2",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Den eigenen Umgang mit Trinkwasser beim Händewaschen messen und beurteilen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "selbst"
+   ],
+   "quelle": {
+    "id": "th26-s-9",
+    "t": "an Beispielen aus dem eigenen Alltag den Umgang mit Trinkwasser beurteilen"
+   }
+  },
+  "kinderziel": "Heute messen wir, wie viel Wasser beim Waschen davonrauscht.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Turm aus zwölf Eimern",
+     "mass": "nach einer eigenen Schätzung richtig",
+     "inhalt": "den Trinkwasserverbrauch eines Menschen an einem Tag",
+     "op": "nennen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit Zeigen auf die Eimer und dem halben Eimer für Trinken und Kochen",
+     "erw": "mit der Zahl 120 und 5 Litern und dem Vergleich beider"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Messbecher",
+     "mass": "auf ganze oder halbe Liter genau",
+     "inhalt": "das aufgefangene Wasser",
+     "op": "messen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit Farbstrichen an den ganzen und halben Litern",
+     "erw": "ohne Farbstriche, mit Strichliste und Unterschied"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit den Messergebnissen",
+     "mass": "mit einer Rechnung oder mit Literkärtchen",
+     "inhalt": "den Unterschied zwischen Hahn offen und Hahn zu",
+     "op": "vergleichen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Nebeneinanderlegen von Literkärtchen",
+     "erw": "auch für 20 Kinder"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "auf dem Spar-Schild",
+     "mass": "mit einem passenden Satz",
+     "inhalt": "andere zum Zudrehen beim Einseifen",
+     "op": "auffordern"
+    },
+    "th": [
+     "selbst",
+     "sozial"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem vorgegebenen Satz „Beim Einseifen Hahn zu!“",
+     "erw": "mit eigener Aufforderung und der Zahl, die das Sparen begründet"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Ein Turm aus Eimern",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Stellt zwölf Zehnlitereimer als Turm auf und wartet.\nFragt: „Wofür könnte dieser Turm stehen?“ Lässt erst zu zweit flüstern.\nSagt: „So viel Trinkwasser braucht ein Mensch in Deutschland an einem Tag, etwa 120 Liter.“\nFragt: „Wie viel davon trinken und kochen wir wohl?“ Nimmt nach den Vermutungen einen halben Eimer heraus: etwa 5 Liter.",
+    "kinder": "Schätzen: „Wasser zum Trinken für eine Woche“, „Badewanne“.\nStaunen und vermuten, wofür das übrige Wasser gebraucht wird: Waschen, Toilette, Wäsche, Putzen.\nZeigen auf den halben Eimer.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "12 Zehnlitereimer"
+     }
+    ],
+    "kommentar": "Die Menge wird zu etwas, das man sehen und umfassen kann. Der kleine Teil zum Trinken überrascht und wirft die Frage nach dem Rest auf."
+   },
+   {
+    "phase": "Woher kommt unser Wasser?",
+    "min": 10,
+    "soz": [
+     "kl",
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Lehrervortrag",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zeigt die vier Bildkarten und erzählt die Geschichte „Ein Tropfen auf Reisen“ (Notizen).\nLässt jede Gruppe die Karten in die Reihenfolge legen.\nFragt: „Kommt das Wasser aus dem Hahn einfach so? Was muss vorher und nachher passieren?“",
+    "kinder": "Hören zu und zeigen bei jeder Station auf die Karte.\nLegen: Grundwasser, Wasserwerk, Wasserhahn, Kläranlage.\nAntworten: „Es wird sauber gemacht“ und „Schmutziges Wasser wird gereinigt“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe 4 Bildkarten (Notizen)"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafelbild mit den vier Stationen"
+     }
+    ],
+    "kommentar": "Die Kinder erfahren, dass Trinkwasser mit Aufwand gewonnen und gereinigt wird. Das ist der Grund, sparsam damit umzugehen [[ubatw 10–11]] [[ubatw 8–9]]."
+   },
+   {
+    "phase": "Messstationen am Waschbecken",
+    "min": 30,
+    "soz": [
+     "ga"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Versuch",
+     "Beobachten",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Macht die Händewasch-Regel vor: nass machen, mit etwas Seife 20 Sekunden reiben, abspülen.\nSchickt drei Gruppen an die drei Waschbecken, die anderen drei malen die vier Stationen des Wassers. Nach 14 Minuten wird getauscht.\nFragt am Becken: „Was ist in beiden Durchgängen gleich? Was ist anders?“\nHilft beim Umschütten in den Messbecher und beim Ablesen.",
+    "kinder": "Ein Kind wäscht zweimal: erst mit laufendem Hahn, dann mit Zudrehen beim Einseifen. Ein Kind zählt bis 20, eines misst, eines schreibt. Danach wäscht ein zweites Kind.\nSchütten das Wasser aus der Schüssel in den Messbecher und machen für jeden Liter einen Strich.\nAn den Tischen malen sie den Weg des Wassers mit Pfeilen aus den vier Karten.\nSchnelle Gruppen überlegen, wo sie selbst noch Wasser sparen könnten.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "3 Waschbecken mit je Schüssel, Messbecher, Seife, Handtuch"
+     },
+     {
+      "typ": "frei",
+      "name": "Strichlisten-Zettel"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Derselbe Händewasch-Ablauf in beiden Durchgängen macht den Vergleich fair. Nur der Hahn ändert sich.",
+    "auftrag": [
+     "14 Minuten je Hälfte",
+     "Wascht zweimal, fangt das Wasser auf und messt es.",
+     "In der Vierergruppe mit festen Aufgaben",
+     "Vormachen, Messbecher mit Farbstrichen, Lehrkraft",
+     "Fertig, wenn zwei Kinder gewaschen haben und die Striche auf dem Zettel stehen.",
+     "Die Gruppe liest ihre Striche vor",
+     "„Messstationen am Waschbecken“"
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Wasser auf Reisen",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [],
+    "lehrer": "Ruft Stationen: „Grundwasser“: hocken. „Wasserwerk“: Arme reiben. „Hahn“: aufspringen. „Kläranlage“: drehen.",
+    "kinder": "Bewegen sich nach dem Ruf.",
+    "medien": [],
+    "kommentar": "Die Bewegung wiederholt die Stationen und entspannt nach dem Messen."
+   },
+   {
+    "phase": "Wie viel sparen wir?",
+    "min": 15,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Trägt je Gruppe die zwei Literzahlen in die Tafeltabelle ein.\nZeigt mit Literkärtchen: oben offen, unten zu. „Wie viele Liter weniger?“\nFragt: „Wenn 20 Kinder so waschen?“ Legt für ein Kind 2 Liter als Kärtchenreihe und zählt in Zweiern.\nFragt: „Warum ist das Zudrehen beim Einseifen ein guter Plan?“",
+    "kinder": "Lesen die Zahlen vor und legen die Kärtchen.\nRechnen den Unterschied, zum Beispiel 3 Liter minus 1 Liter gleich 2 Liter.\nZählen in Zweiern bis 40. Schnelle Gruppen rechnen auch für 10 Kinder.\nAntworten: „Weil dabei kein Wasser gebraucht wird.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafeltabelle"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe 40 Literkärtchen (oder Plättchen)"
+     }
+    ],
+    "kommentar": "Erst messen, dann rechnen: Die Zahl hat einen echten Hintergrund. Das Zählen in Zweiern bleibt im Zahlenraum bis 40.",
+    "auftrag": [
+     "15 Minuten",
+     "Rechnet den Unterschied und dann für 20 Kinder.",
+     "In der Vierergruppe",
+     "Literkärtchen, Tafeltabelle",
+     "Fertig, wenn zwei Zahlen dastehen.",
+     "Eine Gruppe erklärt an der Tafel",
+     "„Wie viel sparen wir?“"
+    ]
+   },
+   {
+    "phase": "Unser Spar-Schild",
+    "min": 12,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Schreiben"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Zeigt ein Muster: Bild eines Hahns, darunter der Satz „Beim Einseifen Hahn zu!“\nGibt für jedes Waschbecken einen Karton und Stifte.\nFragt: „Welches Wort oder Bild hilft auch Kindern, die noch nicht lesen?“",
+    "kinder": "Malen Hahn und Hände und schreiben die Aufforderung.\nSchreiben als Erweiterung eine Zahl dazu: „So sparen wir 2 Liter.“\nZeigen ihr Schild dem Nachbarpaar.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "6 bis 12 Schildkartons, Stifte"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Das Schild hängt am Waschbecken, wo die Entscheidung täglich fällt. So wird aus der Messung eine Handlung.",
+    "auftrag": [
+     "12 Minuten",
+     "Gestaltet ein Schild fürs Waschbecken.",
+     "Zu zweit",
+     "Muster an der Tafel, Wörter",
+     "Fertig, wenn Bild und Satz auf dem Schild sind.",
+     "Nachbarpaar liest",
+     "„Unser Spar-Schild“"
+    ]
+   },
+   {
+    "phase": "Reflexion: Und bei dir?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Zeigt noch einmal den Turm: „Was weißt du jetzt über den Turm?“\nFragt: „Wann kannst du den Hahn zudrehen, ohne dass die Hände schmutzig bleiben?“\nNennt, wohin das aufgefangene Wasser kommt: ohne Seife in die Pflanzen, mit Seife zum Putzen.\nDaumenprobe: „Ich drehe den Hahn beim Einseifen zu.“",
+    "kinder": "Antworten: „Das sind 120 Liter, nur wenig davon trinken wir.“\nNennen Beispiele: Zähneputzen, Einseifen, Duschen.\nSchätzen sich ein.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "12 Eimer als Turm"
+     },
+     {
+      "typ": "frei",
+      "name": "die Spar-Schilder"
+     }
+    ],
+    "kommentar": "Die Kinder prüfen ihr eigenes Verhalten, ohne dass jemand etwas über zu Hause erzählen muss."
+   }
+  ],
+  "material": "12 Zehnlitereimer (beim Hausmeister ausleihen), Kärtchen oder Plättchen: je Gruppe 40 (1 Kärtchen = 1 Liter)\nJe Gruppe 4 Bildkarten: Grundwasser (Wasser zwischen Sand und Steinen unter der Erde), Wasserwerk, Wasserhahn, Kläranlage\n3 Waschbecken: je 1 Schüssel (mindestens 6 Liter), 1 Messbecher 1 Liter mit Strich bei halb und voll, Seife, Handtuch, Strichlisten-Zettel\nJe Gruppe 1 Blatt A4 zum Malen des Wasserwegs\n3 Aufnehmer und 1 Eimer für das gebrauchte Wasser, 6 bis 12 Kartons für Schilder, Stifte\nBasis: Messbecher mit farbigen Strichen, Literkärtchen. Erweitert: Zettel mit „Für 10 Kinder, für 20 Kinder“.\nVorher an einem Becken ausprobieren: Der Hahn bleibt bei beiden Durchgängen gleich weit offen (mit Klebeband markiert), der Unterschied beträgt mindestens 1 Liter.",
+  "notizen": "Didaktischer Schwerpunkt\n– Kern: Trinkwasser wird mit Aufwand gewonnen und gereinigt. Wer beim Einseifen zudreht, spart messbar.\n– Gründlich waschen bleibt: 20 Sekunden einseifen. Gespart wird am laufenden Hahn, nicht an der Hygiene.\nGeschichte „Ein Tropfen auf Reisen“\n– „Ich bin ein Tropfen. Lange war ich tief unter der Erde, zwischen Sand und Steinen. Das nennt man Grundwasser. Dann wurde ich hochgepumpt und im Wasserwerk sauber gemacht. Durch dicke Rohre kam ich zu eurem Hahn. Nach dem Waschen fließe ich als Abwasser weg. In der Kläranlage werde ich wieder gereinigt, und dann geht es zurück in einen Fluss.“\nLösung Messung\n– Die Werte hängen vom Hahn ab. Zum Beispiel offen 3 Liter, zu 1 Liter: Unterschied 2 Liter, für 20 Kinder 40 Liter.\n– Bei halben Litern vor dem Rechnen für 20 Kinder auf ganze Liter runden. Liegen die Gruppen weit auseinander, den mittleren Wert nehmen.\nDifferenzierung\n– Basis: Messbecher mit Farbstrichen, Kärtchen legen, Satz fürs Schild übernehmen.\n– Erweitert: Unterschied für 10 und 20 Kinder, eigener Spartipp mit Begründung.\n– Jedes Kind hat in der Gruppe eine Aufgabe: waschen, zählen, messen, schreiben.\nSicherheit\n– Die Maltische stehen so, dass du sie vom Waschbecken aus siehst, oder eine zweite erwachsene Person hilft.\n– Nasser Boden: Aufnehmer bereit, nicht rennen. Das gebrauchte Wasser wird nicht getrunken.\n– Seife sparsam, bei Hautproblemen ohne Seife mit klarem Wasser.\nWenn die Zeit knapp wird\n– Nur ein Kind je Gruppe wäscht, dann wird schon nach 9 Minuten getauscht.",
+  "sachanalyse": "Trinkwasser im Alltag\n– Ein Mensch in Deutschland verbraucht rund 120 Liter Trinkwasser am Tag [[ubatw 12–13]]\n– Zum Trinken und Kochen sind es davon nur etwa 5 Liter [[ubatw 12–13]]\nWoher und wohin\n– Rund 70 % unseres Trinkwassers stammen aus Grund- und Quellwasser [[ubatw 8–9]]\n– Im Wasserwerk wird das Wasser aufbereitet [[ubatw 10–11]]\n– Versorger und Gesundheitsämter kontrollieren das Trinkwasser [[ubatw 20–21]]\n– Abwasser fließt durch die Kanalisation zur Kläranlage [[ubaabw]]\n– Eine wichtige Trinkwasserquelle in Thüringen ist die Ohratalsperre [[zfkohra]]\nKostbar\n– Süßwasser macht nur etwa 2,5 % der Wasservorräte der Erde aus [[tpw 5]]\n– Der Zugang zu sauberem Wasser ist seit 2010 als Menschenrecht anerkannt [[rieckm20 107]]",
+  "lernvoraussetzungen": "Die Kinder waschen sich täglich die Hände und kennen Hahn und Abfluss. Messen mit dem Messbecher in ganzen Litern wird kurz gezeigt. Rechnen bis 100 gelingt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Liter als Maß für Flüssigkeiten kennen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "Unterschiede zweier Zahlen bis 20 bestimmen",
+     "kb": "sach",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "in der Gruppe feste Aufgaben übernehmen",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Wasser kommt einfach aus dem Hahn und ist nie knapp."
+    },
+    {
+     "t": "Beim Händewaschen läuft nur ganz wenig Wasser davon."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Messbecher mit Farbstrichen und Literkärtchen als Stütze",
+     "art": "diff"
+    },
+    {
+     "t": "Rechnen für 10 und 20 Kinder und eigener Spartipp",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter Liter, Grundwasser, Kläranlage an der Tafel",
+     "art": "sprache"
+    },
+    {
+     "t": "Waschbecken, Schüsseln und Messbecher vorher aufbauen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann am Turm aus zwölf Eimern nach einer eigenen Schätzung richtig den Trinkwasserverbrauch eines Menschen an einem Tag nennen.",
+   "Der Schüler kann am Messbecher auf ganze oder halbe Liter genau das aufgefangene Wasser messen.",
+   "Der Schüler kann mit den Messergebnissen mit einer Rechnung oder mit Literkärtchen den Unterschied zwischen Hahn offen und Hahn zu vergleichen.",
+   "Der Schüler kann auf dem Spar-Schild mit einem passenden Satz andere zum Zudrehen beim Einseifen auffordern."
+  ]
+ },
+ "blaetter": []
+}

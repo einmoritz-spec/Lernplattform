@@ -1,0 +1,524 @@
+{
+ "thema": "deutsch/handlungs-produktionsorientiert",
+ "titel": "Gift im Schnabel: Wir drehen eine Fabel um",
+ "kurz": "Die Kinder lernen Lessings Kniff kennen, stellen in „Rabe und Fuchs“ eine eigene Weiche, schreiben neu und prüfen die neue Lehre in der Konferenz.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Eine Fabel handelnd und produktiv umgestalten und die Wirkung am Text begründen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+   "quelle": {
+    "id": "th10-d-6",
+    "t": "Texte umgestalten,"
+   }
+  },
+  "grobziel2": "Die neue Fassung mit der Vorlage nach festgelegten Aspekten vergleichen",
+  "grobMeta2": {
+   "th": [
+    "sach",
+    "sozial"
+   ],
+   "kb": "Lesen",
+   "quelle": {
+    "id": "th10-d-6",
+    "t": "Texte nach festgelegten Aspekten vergleichen,"
+   }
+  },
+  "kinderziel": "Heute drehen wir eine Fabel um und prüfen, was sie danach lehrt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach dem Lesen der Fabel",
+     "mass": "in einem eigenen Satz",
+     "inhalt": "die Lehre",
+     "op": "formulieren"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Wer dir schmeichelt, …“",
+     "erw": "als Sprichwort ohne Tiernamen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "von einer selbst gewählten Weiche aus",
+     "mass": "stimmig zu den beiden Figuren",
+     "inhalt": "einen neuen Verlauf der Fabel",
+     "op": "schreiben"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "III",
+    "kb": "Schreiben",
+    "diff": {
+     "an": true,
+     "basis": "eine Weiche wählen und mit den Satzanfängen den Schluss schreiben",
+     "erw": "die ganze Fabel aus der neuen Ausgangslage schreiben"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Schreibkonferenz",
+     "mass": "mit einer Stelle aus dem eigenen Text",
+     "inhalt": "die Folgerichtigkeit der neuen Lehre",
+     "op": "prüfen"
+    },
+    "th": [
+     "sach",
+     "methode",
+     "sozial"
+    ],
+    "ab": "III",
+    "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+    "diff": {
+     "an": true,
+     "basis": "mit den beiden Prüffragen auf dem Blatt",
+     "erw": "zusätzlich eine Stelle nennen, die geändert werden muss, und warum"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "im Vergleich von alter und neuer Fassung",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "wie die Änderung die Lehre verschiebt"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "II",
+    "kb": "Lesen",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satz „Vorher war … der Dumme, jetzt ist es …“",
+     "erw": "die verschobene Lehre als Sprichwort gegenüberstellen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Die alte Fabel: Lesen und Lehre finden",
+    "min": 12,
+    "soz": [
+     "kl",
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Vorlesen",
+     "Textarbeit"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Teilt das Blatt aus und liest die Fabel mit verteilten Stimmen für Rabe und Fuchs vor.\nFragt: „Was will der Fuchs? Womit bekommt er es?“\nBittet, die Lehre allein in einem Satz aufzuschreiben.\nSammelt drei Sätze an der Tafel: „Welche passen auch ohne Tiere?“",
+    "kinder": "Lesen leise mit.\nAntworten: „Den Käse.“, „Er lobt ihn, damit er singt.“\nSchreiben ihre Lehre.\nVergleichen und prüfen, ob der Satz auch für Menschen gilt.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel"
+     }
+    ],
+    "kommentar": "Ohne gesicherte alte Lehre lässt sich keine Änderung messen. Die Sätze bleiben an der Tafel als Vergleich stehen.",
+    "kommentarAp": "Vorlesen mit zwei Stimmen macht die Figuren lebendig. Niemand muss vorlesen, der nicht will."
+   },
+   {
+    "phase": "Lessings Kniff: Gift im Schnabel",
+    "min": 8,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Think-Pair-Share",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Erzählt: „Vor über 250 Jahren hat Gotthold Ephraim Lessing diese Fabel verändert. Er wollte, dass Schüler selbst Fabeln erfinden.“\nSagt: „Bei Lessing ist das Fleisch im Schnabel vergiftet.“ Lässt murmeln: „Wer ist jetzt der Dumme, was lernt man nun?“\nSammelt Antworten und schreibt die neue Lehre neben die alte: „Ein Kniff, zwei Lehren.“",
+    "kinder": "Staunen.\nFlüstern und streiten: „Jetzt hat der Fuchs das Problem.“\nNennen: „Wer mit Tricks stiehlt, kann sich selbst schaden.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel"
+     }
+    ],
+    "kommentar": "Ein einziger Eingriff dreht die Lehre um. Damit ist das Ziel für die eigene Fassung klar: nicht schmücken, sondern an der Handlung drehen.",
+    "kommentarAp": "Die Überraschung weckt die Lust, selbst zu ändern. Das Murmeln lässt auch leise Kinder mitdenken."
+   },
+   {
+    "phase": "Weiche stellen und planen",
+    "min": 10,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Zeigt die drei Weichen A, B, C und spielt jede in zwei Sätzen an.\nFordert: „Wähle eine Weiche. Erzähle deinem Partnerkind in drei Sätzen, was dann passiert und was man daraus lernt.“\nFragt beim Herumgehen: „Würde der Fuchs das wirklich tun?“",
+    "kinder": "Kreisen eine Weiche ein.\nErzählen ihren Plan und notieren Stichwörter.\nBekommen die Frage: „Passt das noch zu den Tieren?“ und ändern den Plan, falls nicht.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Mündliches Erzählen vor dem Schreiben deckt früh auf, wenn eine Lehre nicht aus der Handlung folgt. Das spart späteres Umschreiben.",
+    "kommentarAp": "Jedes Kind entscheidet selbst, die Wahl steigert die Motivation. Ein Partner hört zu und gibt Sicherheit.",
+    "auftrag": [
+     "10 Minuten",
+     "Kreise eine Weiche ein und erzähle deinen Plan in drei Sätzen, dann Stichwörter bei Nummer 3.",
+     "Zu zweit",
+     "Die drei Weichen auf dem Blatt",
+     "Fertig, wenn beide ihren Plan erzählt haben.",
+     "Das Partnerkind fragt: „Was lernt man?“",
+     "Eine Weiche und ein Stichwortplan"
+    ]
+   },
+   {
+    "phase": "Schreiben: Meine neue Fassung",
+    "min": 22,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Stellt den Timer auf 22 Minuten und erinnert an Rabe schmeichelbar, Fuchs schlau, außer die Weiche ändert das.\nSetzt sich zuerst zu den Basis-Kindern und beginnt mit ihnen den ersten Satz.\nGibt Erweitert die Aufgabe, ganz von vorn zu schreiben und die Lehre als Sprichwort zu fassen.",
+    "kinder": "Schreiben ihre Fassung.\nNutzen die Satzanfänge oder beginnen frei.\nSchreiben darunter die neue Lehre.\nWer fertig ist, liest halblaut und markiert eine Stelle, die stimmiger werden soll.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     },
+     {
+      "typ": "werkz",
+      "ref": "laut",
+      "name": "Lautstärke-Anzeige"
+     }
+    ],
+    "kommentar": "Die Fabel ist kurz, so kann in der Zeit eine vollständige Fassung entstehen. Die Lehre muss am Ende selbst ausgesprochen werden.",
+    "kommentarAp": "Ruhe und klare Zeit geben Sicherheit. Rechtschreibung wird jetzt nicht angemahnt, erst beim Überarbeiten.",
+    "auftrag": [
+     "22 Minuten",
+     "Schreibe die neue Fassung und darunter die neue Lehre.",
+     "Allein",
+     "Satzanfänge im Kasten",
+     "Fertig, wenn Fabel und Lehre stehen und du einmal halblaut gelesen hast.",
+     "Prüfe: Folgt deine Lehre aus dem, was passiert?",
+     "Deine neue Fabel"
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Rabe und Fuchs",
+    "min": 4,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Ruft: „Raben auf den Ast!“ (auf Zehenspitzen), „Füchse schleichen!“, „Der Käse fällt!“ (in die Hocke).\nWechselt schneller und schließt mit dreimal tief atmen.",
+    "kinder": "Bewegen sich nach den Rufen.\nLachen, atmen und setzen sich.",
+    "medien": [],
+    "kommentar": "Nach 22 Minuten Schreiben braucht der Körper Bewegung, bevor das Prüfen beginnt.",
+    "kommentarAp": "Ein kleines Spiel zur Fabel hält die Laune hoch und trennt Schreiben und Besprechen."
+   },
+   {
+    "phase": "Schreibkonferenz zu dritt",
+    "min": 14,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Textarbeit",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Bildet acht Dreiergruppen mit verschiedenen Weichen, wo möglich.\nErklärt die Rollen: Autorin liest, Figurenprüfer fragt nach Rabe und Fuchs, Lehrenprüfer fragt nach der Lehre. Nach vier Minuten wechseln.\nFragt an den Tischen: „Welche Stelle im Text beweist die Lehre?“",
+    "kinder": "Verteilen die Rollen.\nLesen vor, fragen mit den Prüffragen und zeigen auf Stellen.\nNotieren unten, was sie ändern.\nÄndern die wichtigste Stelle, wenn Zeit bleibt.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Rollenkärtchen Autor, Figurenprüfer, Lehrenprüfer"
+     }
+    ],
+    "kommentar": "Zwei feste Prüffragen halten das Feedback am Text statt bei „gefällt mir“. Wer eine Stelle zeigen muss, kann begründen.",
+    "kommentarAp": "Rollenkärtchen geben jedem Kind eine Stimme. Kritik geht an den Text, nicht an die Person.",
+    "auftrag": [
+     "14 Minuten",
+     "Lest reihum vor und prüft Figuren und Lehre.",
+     "In der Dreiergruppe mit Rollenkärtchen",
+     "Prüffragen auf dem Blatt",
+     "Fertig, wenn jede Fassung geprüft ist und jedes Kind eine Änderung notiert hat.",
+     "Zeigt zu jeder Antwort eine Stelle im Text.",
+     "Deine Fassung und eine Notiz zur Änderung"
+    ]
+   },
+   {
+    "phase": "Vorlesen: Welche Lehre ist das?",
+    "min": 12,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Lernspiel"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Wählt drei Freiwillige mit verschiedenen Weichen. Die Autorin liest ohne die Lehre vor.\nFragt: „Welche Lehre steckt darin? Erklärt, woran ihr es merkt.“\nLässt die Autorin ihre Lehre aufdecken und vergleicht sie mit der alten an der Tafel.",
+    "kinder": "Lesen vor.\nRaten und begründen: „Der Rabe hat aufgepasst, also: Erst denken.“\nVergleichen: „Vorher war der Rabe der Dumme, jetzt der Fuchs.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel mit der alten Lehre"
+     }
+    ],
+    "kommentar": "Das Erraten ist der härteste Test: Wird die Lehre aus der Handlung klar, folgt sie wirklich. Der Vergleich mit der Tafel verbindet neu und alt.",
+    "kommentarAp": "Nur Freiwillige lesen. Das Publikum hört genau, weil es selbst etwas herausfinden will."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Fragt: „Welche kleine Änderung hat die Lehre am stärksten gedreht?“\nFragt: „Kann man jede Lehre erfinden? Wann glaubt man sie nicht?“\nHält fest: „Wer die Handlung ändert, ändert die Lehre.“ Heftet die Blätter als „Alt und neu“ an die Pinnwand.",
+    "kinder": "Nennen Änderungen, zum Beispiel „die Krähe“.\nÜberlegen: „Wenn der Rabe auf einmal fliegt wie ein Flugzeug, glaubt man es nicht.“\nZeigen mit dem Daumen, ob ihre Lehre zu ihrer Handlung passt, und hängen auf.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Pinnwand"
+     },
+     {
+      "typ": "frei",
+      "name": "die Blätter"
+     }
+    ],
+    "kommentar": "Die Frage nach Grenzen verhindert Beliebigkeit. Die Pinnwand sorgt dafür, dass jede Fassung Leserinnen und Leser findet.",
+    "kommentarAp": "Mit dem Daumen urteilt jeder über die eigene Arbeit. Alle Werke werden gezeigt."
+   }
+  ],
+  "material": "Je Kind Blatt „Alt und neu: Rabe und Fuchs“\nJe Dreiergruppe drei Rollenkärtchen (Autorin, Figurenprüfer, Lehrenprüfer)\nTafel, Pinnwand; Werkzeuge der App: Timer, Lautstärke-Anzeige",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Eine kleine Änderung der Handlung kann die Lehre umkehren. Ob die neue Fassung trägt, zeigt der Vergleich mit der Vorlage.\n– Die Fabel auf dem Blatt ist eine eigene Nacherzählung. Bei Lessing ist es Fleisch und kein Käse, das sagt die Lehrkraft so.\nDie drei Weichen\n– A Der Rabe durchschaut die Schmeichelei.\n– B Der Fuchs meint sein Lob ernst.\n– C Eine Krähe mischt sich ein und warnt oder stiftet Streit.\nBeispiele für die neue Lehre\n– A: Erst sichern, dann singen. – B: Nicht jedes Lob ist eine Falle. – C: Ein guter Rat zur rechten Zeit hilft.\nRollen in der Konferenz\n– Autorin liest; Figurenprüfer: „Sind Rabe und Fuchs noch zu erkennen?“; Lehrenprüfer: „Folgt die Lehre aus der Handlung?“\nBewertung\n– Zählt, dass Handlung und Lehre zusammenpassen, nicht, ob die Lehre einer bestimmten entspricht.\nDifferenzierung\n– Basis: eine Weiche wählen, mit den Satzanfängen nur den neuen Schluss schreiben.\n– Erweitert: die ganze Fabel aus der neuen Ausgangslage schreiben und die Lehre als Sprichwort fassen.\nWenn die Zeit knapp wird\n– In der Konferenz nur die Frage nach der Lehre stellen. Beim Vorlesen nur zwei Fassungen.",
+  "sachanalyse": "Fabeln verändern\n– Lessing wollte, dass Schüler selbst Fabeln erfinden, und machte es vor: In seiner Fassung ist das Fleisch des Raben vergiftet [[spin06hpo 248]]\n– Wer aus einer anderen Perspektive umschreibt oder Wörter einsetzt, kommt der Gemachtheit von Texten auf die Spur [[spin06hpo 252–253]]\n– Für die Grundschule eignet sich eine Fortsetzung an einer Wendestelle oder ein anderer Schluss [[spin10 224–227]]\n– Nach dem Muster eines Textes einen eigenen zu schreiben gelingt oft auch ohne vorherige Analyse [[spin10 224–227]]\nSchreiben und Prüfen\n– Lesen und Schreiben greifen dabei ineinander, die Grenze zum kreativen Schreiben ist fließend [[spin06hpo 252–253]]\n– Produktion soll mit Analyse verbunden werden, damit Texte nicht vereinnahmt werden [[spin06hpo 254–255]]\n– Ob nach festen Kriterien oder offen bewertet wird, ist umstritten [[spin06hpo 255–257]]\nLeserinnen und Leser\n– Texte finden Leser durch Tauschen, Gruppenlesen oder Aushängen [[spin10 228]]",
+  "lernvoraussetzungen": "Die Kinder kennen Fabeln als kurze Tiergeschichten mit Lehre und schreiben eigene Texte mit mehreren Sätzen. Eine Schreibkonferenz haben sie schon erlebt oder lernen sie mit Rollenkärtchen kennen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "eine kurze Fabel selbstständig lesen und die Figuren benennen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "eigene Texte in zusammenhängenden Sätzen schreiben",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "eine Rückmeldung annehmen und geben",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Die Lehre steht fest und kann nicht anders lauten."
+    },
+    {
+     "t": "Beim Umschreiben darf alles passieren, auch wenn die Figuren nicht mehr passen."
+    },
+    {
+     "t": "Die neue Lehre ist einfach das Gegenteil der alten."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Satzanfänge und Schluss statt ganzer Fabel für Basis",
+     "art": "diff"
+    },
+    {
+     "t": "Ganze Fassung und Sprichwort für Erweitert",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter „Schmeichelei“ und „durchschauen“ vorab erklären",
+     "art": "sprache"
+    },
+    {
+     "t": "Blätter und Rollenkärtchen bereitlegen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können nach dem Lesen der Fabel in einem eigenen Satz die Lehre formulieren.",
+   "Die Schülerinnen und Schüler können von einer selbst gewählten Weiche aus stimmig zu den beiden Figuren einen neuen Verlauf der Fabel schreiben.",
+   "Die Schülerinnen und Schüler können in der Schreibkonferenz mit einer Stelle aus dem eigenen Text die Folgerichtigkeit der neuen Lehre prüfen.",
+   "Die Schülerinnen und Schüler können im Vergleich von alter und neuer Fassung mit eigenen Worten erklären, wie die Änderung die Lehre verschiebt."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Alt und neu",
+   "s": {
+    "titel": "Alt und neu: Rabe und Fuchs",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "typ": "kasten",
+     "titel": "Die alte Fabel",
+     "text": "Auf einem Ast saß ein Rabe. Im Schnabel hielt er ein großes Stück Käse. Ein Fuchs roch den Käse und blieb unter dem Baum stehen. „Guten Morgen, Herr Rabe“, rief er. „Wie glänzen deine Federn! Wenn deine Stimme so herrlich ist wie dein Kleid, dann bist du der König aller Vögel. Sing mir doch ein Lied!“ Der Rabe wollte zeigen, wie schön er singen konnte, und riss den Schnabel auf. „Kra!“ Da fiel der Käse ins Gras. Der Fuchs schnappte ihn sich und lief davon. Im Laufen rief er noch: „Eine Stimme hast du. Nur der Verstand, der fehlt dir.“",
+     "stil": "rahmen"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Die Lehre der alten Fabel in einem Satz:",
+     "loesung": "Zum Beispiel: Trau niemandem, der dich nur lobt, um etwas zu bekommen.",
+     "niveau": 0,
+     "z": 2
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Lessing ändert etwas: Das Fleisch, das der Rabe trägt, ist vergiftet. Wer ist jetzt der Dumme und was lernt man nun?",
+     "loesung": "Zum Beispiel: Der Fuchs bekommt das Gift. Wer durch Schmeicheln stiehlt, kann sich selbst schaden.",
+     "niveau": 0,
+     "z": 3
+    },
+    {
+     "typ": "ueberschrift",
+     "text": "Meine Weiche",
+     "stufe": "2"
+    },
+    {
+     "typ": "text",
+     "text": "Kreise eine Weiche ein: **A** Der Rabe durchschaut die Schmeichelei. **B** Der Fuchs meint sein Lob ernst. **C** Eine Krähe mischt sich ein.",
+     "gr": "normal"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Mein Plan in Stichwörtern: Was passiert? Was lernt man?",
+     "loesung": "Zum Beispiel (A): Rabe merkt den Trick, hält den Käse fest; Fuchs geht leer aus; erst sichern, dann singen.",
+     "niveau": 0,
+     "z": 3
+    },
+    {
+     "typ": "umbruch"
+    },
+    {
+     "typ": "kasten",
+     "titel": "★ Satzanfänge",
+     "text": "Doch diesmal … / „Mein lieber Fuchs“, dachte der Rabe, … / Als der Fuchs das hörte, …",
+     "stil": "tipp"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "★ Schreibe den neuen Schluss ab der Stelle, an der sich etwas ändert. ★★★ Schreibe die ganze Fabel aus der neuen Ausgangslage.",
+     "loesung": "Zum Beispiel (A): Doch der Rabe klemmte den Käse fest unter seine Kralle. „Ich singe erst, wenn du gegangen bist“, sagte er.",
+     "niveau": 0,
+     "z": 11
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Die neue Lehre (★★★ als Sprichwort):",
+     "loesung": "Zum Beispiel: Erst sichern, dann singen.",
+     "niveau": 0,
+     "z": 1
+    },
+    {
+     "typ": "kasten",
+     "titel": "Prüffragen für die Konferenz",
+     "text": "1. Sind Rabe und Fuchs noch zu erkennen?\n2. Folgt die neue Lehre wirklich aus dem, was passiert?",
+     "stil": "merk"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Das ändere ich nach der Konferenz:",
+     "loesung": "Zum Beispiel: Der Fuchs soll am Ende etwas sagen, das zeigt, wie er sich ärgert.",
+     "niveau": 0,
+     "z": 2
+    }
+   ]
+  }
+ ]
+}

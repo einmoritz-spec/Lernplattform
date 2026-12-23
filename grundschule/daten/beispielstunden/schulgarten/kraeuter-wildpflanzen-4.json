@@ -1,0 +1,533 @@
+{
+ "thema": "schulgarten/kraeuter-wildpflanzen",
+ "titel": "Oben Wüste, unten Sumpf: Die Kräuterspirale im Kleinformat",
+ "kurz": "Die Kinder bauen eine Modellspirale, prüfen Feuchte und Licht und setzen jedes Kraut begründet an seinen Platz.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Standortansprüche von Küchenkräutern mit den feuchten, trockenen, warmen und kühlen Plätzen einer Kräuterspirale verbinden",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-sg-4",
+    "t": "Experimente zur Pflanzenentwicklung (z. B. Wachstumsbedingungen) durchführen und protokollieren sowie aus ihren Erkenntnissen gärtnerische Maßnahmen ableiten und umsetzen"
+   }
+  },
+  "kinderziel": "Heute baue ich eine kleine Kräuterspirale und finde heraus, wo welches Kraut wohnen will.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am eigenen Modell",
+     "mass": "mit den Wörtern Schotter, Sand und Erde",
+     "inhalt": "den Aufbau einer Kräuterspirale",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit den drei Schichtkarten in der richtigen Reihenfolge",
+     "erw": "mit Begründung, warum innen oben der Schotter liegt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Küchenpapier und Taschenlampe",
+     "mass": "an drei Stellen",
+     "inhalt": "Feuchte und Sonne am Modell",
+     "op": "vergleichen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den Zeichen Tropfen und Sonne",
+     "erw": "mit einem Protokoll und einer Vermutung zur Ursache"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit den Kräuterkarten",
+     "mass": "nach Standortansprüchen",
+     "inhalt": "Kräuter den Plätzen der Spirale",
+     "op": "zuordnen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "vier Kräuter mit den Zeichen Sonne und Tropfen",
+     "erw": "acht Kräuter einschließlich der Teichpflanzen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Prüfen eines anderen Teams",
+     "mass": "mit einem passenden Grund",
+     "inhalt": "den Fehler im Plan",
+     "op": "begründen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "an einem Kraut mit dem Satzanfang „… passt nicht, weil …“",
+     "erw": "mit einem besseren Platz und zwei Gründen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Zwei Nachbarn",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Stellt einen Rosmarin und eine Wasserminze (oder Fotos) in die Mitte. Sagt: „Rosmarin mag es trocken. Wasserminze steht am liebsten nass.“\nFragt: „Wie bekommen beide Platz auf 2,50 Metern?“\nLässt still überlegen, dann zu zweit sprechen, dann drei Ideen an die Tafel malen.\nZeigt danach eine Skizze der Spirale von oben mit dem Teich unten.",
+    "kinder": "Überlegen und tauschen sich aus.\nSchlagen vor: „Zwei Beete“, „Einer in den Topf“, „Ein Hügel“.\nBetrachten die Skizze und vermuten, wo es nass und wo trocken ist.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Rosmarin, Wasserminze oder Fotos, Skizze der Spirale an der Tafel"
+     }
+    ],
+    "kommentar": "Die Frage erzeugt den Widerspruch: Beide Kräuter brauchen Gegensätzliches und sollen doch nah beieinander wachsen."
+   },
+   {
+    "phase": "Spirale bauen",
+    "min": 25,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Vormachen",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Teilt 6 Teams zu 4 ein mit Rollen: Steinsetzer, Schotter- und Sandmeister, Erdmeister, Teichbauer.\nMacht am Vorzeigemodell vor: In der Wanne S und N markieren. Die Mauer beginnt in der Mitte oben und windet sich nach außen, immer niedriger.\nSagt: „Innen oben kommt Schotter, darüber Sand, zuletzt Erde. Unten am Ende eine Schale als Teich mit einem Ausstiegsstein.“\nFragt: „Warum braucht der Teich einen Stein?“",
+    "kinder": "Markieren Süd und Nord.\nLegen die Spirale aus Kieseln.\nFüllen Schotter, Sand und Erde ein, setzen die Schale als Teich und den flachen Stein hinein.\nAntworten: „Damit Tiere wieder herauskommen.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "6 Wannen, Kiesel, Schotter, Sand, Erde, Schalen, flache Steine, Handschuhe, Zeitung als Unterlage"
+     }
+    ],
+    "kommentar": "Beim Bauen entsteht der Unterschied der Plätze mit den eigenen Händen. Die Rollen halten alle vier beschäftigt.",
+    "auftrag": [
+     "25 Minuten",
+     "Baut die Spirale mit Schotter, Sand, Erde und Teich.",
+     "Im Team zu viert mit Rollen",
+     "Vorzeigemodell, Skizze",
+     "Fertig, wenn Mauer, drei Schichten und Teich da sind.",
+     "Die Lehrkraft fragt nach den Schichten.",
+     "Modellbau"
+    ]
+   },
+   {
+    "phase": "Regen und Kräuterkarten",
+    "min": 15,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch",
+     "Textarbeit"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Gießt mit jedem Team gleichmäßig etwa einen halben Liter von oben. Startet den Timer für 10 Minuten.\nVerteilt „Kräuterkarten und Fähnchen“ und sagt: „Lest die Karten. Was braucht jedes Kraut?“\nZeigt an der Tafel die Zeichen: Tropfen für feucht, Sonne für warm und sonnig.\nStellt nach der Wartezeit Küchenpapier bereit.",
+    "kinder": "Gießen vorsichtig.\nLesen die Karten, jedes Kind zwei.\nSchneiden die Karten aus und kleben sie an Stäbchen.\nZeichnen Sonne oder Tropfen auf die Rückseite.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     },
+     {
+      "typ": "frei",
+      "name": "Gießkannen mit 0,5 l, 6 Scheren, 48 Holzstäbchen, Klebeband"
+     }
+    ],
+    "kommentar": "Die Wartezeit wird zum Lesen genutzt. So hat das Messen danach schon eine Frage.",
+    "auftrag": [
+     "15 Minuten",
+     "Gießt die Spirale, lest die Karten und bastelt Fähnchen.",
+     "Im Team zu viert, jedes Kind zwei Karten",
+     "Zeichen an der Tafel",
+     "Fertig, wenn acht Fähnchen fertig sind.",
+     "Jedes Kind erzählt eine Karte.",
+     "Regenversuch und Kräuterkarten"
+    ]
+   },
+   {
+    "phase": "Messen: Nass und Sonne",
+    "min": 10,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch",
+     "Beobachten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Sagt: „Drückt ein Blatt Küchenpapier oben, in der Mitte und unten auf die Erde. Zählt bis zehn.“\nStellt die Papiere nebeneinander: „Wo ist der Fleck am größten?“\nZeigt mit der Taschenlampe von Süden, flach gehalten: „Wo liegt Schatten?“\nFragt: „Warum ist es oben trockener?“",
+    "kinder": "Drücken drei Papiere auf die Erde und beschriften sie.\nVergleichen die Flecken.\nBeleuchten von Süden und zeigen die Schattenseite.\nVermuten: „Das Wasser läuft nach unten durch.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Küchenpapier, Stifte, 6 Taschenlampen"
+     }
+    ],
+    "kommentar": "Die Beobachtung macht die Behauptung prüfbar. Das Modell zeigt nur das Prinzip, eine echte Spirale verhält sich nicht genauso.",
+    "auftrag": [
+     "10 Minuten",
+     "Messt Feuchte und Schatten an drei Stellen.",
+     "Im Team, jeder eine Stelle oder die Lampe",
+     "Zeichen Tropfen und Sonne",
+     "Fertig, wenn drei Papiere und der Schatten notiert sind.",
+     "Die Papiere nebeneinander vergleichen.",
+     "Feuchte- und Schattenprobe"
+    ]
+   },
+   {
+    "phase": "Fähnchen setzen",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Hefteintrag"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Sagt: „Setzt jedes Kraut an einen Platz und sagt warum. Schreibt dann den Plan.“\nVerteilt den Standortplan.\nFragt nach: „Warum steht dieser Rosmarin unten?“\nBittet am Ende: „Setzt ein einziges Fähnchen absichtlich falsch. Schreibt den Namen nirgends auf.“",
+    "kinder": "Setzen die Fähnchen und begründen mit den Karten.\nTragen die Kräuter in den Plan ein.\nErweiterte bearbeiten den Bauplan.\nStecken am Ende ein Fähnchen absichtlich falsch.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     }
+    ],
+    "kommentar": "Erst nach Bauen und Messen wird zugeordnet. So kommen Begründungen aus der eigenen Beobachtung und der Karte.",
+    "auftrag": [
+     "12 Minuten",
+     "Setzt die Fähnchen, begründet und füllt den Plan aus.",
+     "Im Team zu viert",
+     "Karten, Zeichen, Skizze",
+     "Fertig, wenn alle Fähnchen stehen und eines versteckt falsch ist.",
+     "Jedes Kind begründet ein Kraut.",
+     "Standortplan"
+    ]
+   },
+   {
+    "phase": "Fehlersuche bei den Nachbarn",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Galeriegang",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Lässt die Teams um eine Station weiterrücken. Die Pläne werden umgedreht.\nSagt: „Ein Kraut steht falsch. Findet es und sagt, warum.“\nLässt nach 5 Minuten das Gastgeberteam bestätigen und die Fähnchen zurücksetzen.\nSammelt zwei Fälle an der Tafel.",
+    "kinder": "Gehen zum Nachbarteam, lesen die Fähnchen und suchen den Fehler.\nBegründen: „Die Brunnenkresse steht oben, dort ist es zu trocken.“\nDas Gastgeberteam bestätigt oder widerspricht mit der Karte.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Modelle, Kräuterkarten"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Einen versteckten Fehler zu finden verlangt, alle Plätze im Kopf zu vergleichen. Das ist anspruchsvoller als der eigene Plan.",
+    "auftrag": [
+     "12 Minuten",
+     "Findet das falsch gesetzte Kraut und begründet.",
+     "Im Team, danach Gespräch mit dem Gastgeberteam",
+     "Kräuterkarten",
+     "Fertig, wenn das Kraut gefunden und begründet ist.",
+     "Das Gastgeberteam bestätigt mit der Karte.",
+     "Fehlersuche"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Exit-Ticket"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Fragt: „Was macht die Spirale mit Wasser und Sonne?“\nFragt: „Was würde sich ändern, wenn der Schotter fehlt?“\nVerteilt Zettel: „Schreib ein Kraut, seinen Platz und einen Grund.“\nKündigt an: „Eine echte Spirale braucht viele Steine. Das planen wir mit Erwachsenen.“",
+    "kinder": "Antworten: „Oben läuft das Wasser ab, unten bleibt es nass.“\nVermuten Folgen ohne Schotter.\nSchreiben ein Kraut, seinen Platz und den Grund.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Zettel, Stifte"
+     }
+    ],
+    "kommentar": "Der Zettel zeigt, ob jedes Kind allein Kraut, Platz und Grund verbinden kann."
+   }
+  ],
+  "material": "6 Wannen (etwa 40 mal 60 cm), 1 Vorzeigemodell\nJe Team: etwa 2 l Kiesel, 1 l groben Schotter oder Kies, 1 l Sand, 2 l Erde, 1 flache Schale als Teich, 1 flacher Stein\n6 Gießkannen mit je 0,5 l, Küchenpapier, 6 Taschenlampen, Zeitung, Handschuhe\n24 Standortpläne und 6 Blätter Kräuterkarten, 6 Scheren, 48 Holzstäbchen, Klebeband\nRosmarin und Wasserminze (oder Fotos), Zettel\nVorher ausprobieren: Nach dem Gießen und zehn Minuten Warten muss das Küchenpapier unten deutlich nasser werden als oben. Sonst oben mehr Sand und Schotter und weniger Wasser nehmen",
+  "notizen": "Didaktischer Schwerpunkt\n– Auf wenig Fläche entstehen verschiedene Plätze. Jedes Kraut kommt dorthin, wo es passt.\n– Das Modell zeigt das Prinzip. Die echte Spirale ist viel größer, die Unterschiede dort sind stärker.\n\nBau am Modell\n– Wanne beschriften: S an einer langen Seite, N gegenüber.\n– Mauer von der Mitte nach außen, innen höher als außen. Am Ende die Schale als Teich.\n– Schotter nur innen im hohen Teil, darüber Sand, oben etwas Erde mit viel Sand, unten mehr Erde.\n\nLösung der Plätze\n– Oben Süden: Rosmarin, Thymian. Mitte Süden: Salbei. Unten Süden: Schnittlauch. Unten Norden: Kerbel, Petersilie. Teich: Brunnenkresse, Wasserminze.\n– Andere Plätze sind richtig, wenn die Begründung zur Karte passt, zum Beispiel Salbei ganz oben.\n\nDifferenzierung\n– Basis: vier Kräuter (Rosmarin, Thymian, Petersilie, Wasserminze) mit Sonne und Tropfen setzen, ein Satz mit „weil“.\n– Erweitert: alle acht Kräuter, Protokoll zum Messen, Bauplan für die echte Spirale mit 2,50 m Durchmesser und 70 cm Höhe.\n– Bei anderer Kinderzahl Teams zu dritt oder zu fünft, Teichbauer und Erdmeister zusammenlegen.\n\nSicherheit\n– Handschuhe beim Schotter. Steine nicht werfen.\n– Lampe nur mit Batterie, nicht ans Stromnetz neben Wasser.\n– Nichts aus den Schalen trinken, Hände waschen.\n\nWenn die Zeit knapp wird\n– Die Lehrkraft baut das Schotterbett vor.\n– Die Fehlersuche nur an einem Modell gemeinsam.",
+  "sachanalyse": "Die Kräuterspirale\n– Auf engstem Raum entstehen sehr verschiedene Lebensbedingungen, vom feuchten bis zum trockenen Standort [[lkb 93]]\n– Die Spirale braucht mindestens 2,50 m Durchmesser und 70 cm Höhe, damit verschiedene Feuchtegrade entstehen [[lkb 93]]\n– Sie steht sonnig und windgeschützt, die Sonneneinstrahlung ist am wichtigsten [[lkb 93]]\n– Innen liegt eine Drainage aus Schotter oder Bauschutt, darüber Sand und komposthaltige Erde [[lkb 96]]\nPlätze für Kräuter\n– Im Süden stehen die wärmebedürftigen Mittelmeerkräuter, im Norden Arten gemäßigter Gebiete [[lkb 96]]\n– Im Teich am Fuß wachsen Brunnenkresse und Wasserminze in einer Sandschicht, ein Stein hilft Tieren heraus [[lkb 97]]\n– Rosmarin, Thymian und Salbei lieben sonnige, mäßig trockene Plätze [[lkb 94–95]]\n– Gartenkerbel mag es frisch und halbschattig [[lkb 94–95]]",
+  "lernvoraussetzungen": "Die Kinder kennen einige Küchenkräuter und wissen, dass Pflanzen Wasser und Licht brauchen. Arbeiten in Teams mit Rollen, kurze Texte lesen und eine Vermutung begründen ist geübt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "kurze Sachtexte lesen und Wichtiges nennen",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "in Rollen arbeiten und sich absprechen",
+     "kb": "selbst",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "wissen, dass Wasser in Erde versickert",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "eine Meinung mit „weil“ begründen",
+     "kb": "sach",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Alle Kräuter brauchen viel Wasser."
+    },
+    {
+     "t": "Trocken und feucht kann es auf so kleiner Fläche nicht gleichzeitig geben."
+    },
+    {
+     "t": "Das Wasser bleibt oben, wenn man von oben gießt."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Basis mit vier Kräutern und Zeichen",
+     "art": "diff"
+    },
+    {
+     "t": "Erweitert mit Teichpflanzen, Protokoll und Bauplan",
+     "art": "diff"
+    },
+    {
+     "t": "Rollenkarten und Skizze entlasten",
+     "art": "methode"
+    },
+    {
+     "t": "Material in Wannen vorpacken, Zeitung auslegen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können am eigenen Modell mit den Wörtern Schotter, Sand und Erde den Aufbau einer Kräuterspirale beschreiben.",
+   "Die Schülerinnen und Schüler können mit Küchenpapier und Taschenlampe an drei Stellen Feuchte und Sonne am Modell vergleichen.",
+   "Die Schülerinnen und Schüler können mit den Kräuterkarten nach Standortansprüchen Kräuter den Plätzen der Spirale zuordnen.",
+   "Die Schülerinnen und Schüler können beim Prüfen eines anderen Teams mit einem passenden Grund den Fehler im Plan begründen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Standortplan",
+   "s": {
+    "titel": "Wer wohnt wo in der Spirale?",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "typ": "text",
+     "text": "Oben und im **Süden** ist es trocken und warm. Unten und im **Norden** bleibt es feuchter und kühler.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Platz",
+       "So ist es dort",
+       "Diese Kräuter"
+      ],
+      [
+       "oben, Süden",
+       "trocken, warm, sonnig",
+       "[Rosmarin, Thymian]"
+      ],
+      [
+       "Mitte, Süden",
+       "eher trocken, sonnig",
+       "[Salbei]"
+      ],
+      [
+       "unten, Süden",
+       "mal feucht, mal trocken, sonnig",
+       "[Schnittlauch]"
+      ],
+      [
+       "unten, Norden",
+       "frisch, halbschattig",
+       "[Kerbel, Petersilie]"
+      ],
+      [
+       "Teich",
+       "nass",
+       "[Brunnenkresse, Wasserminze]"
+      ]
+     ],
+     "zl": 6,
+     "sp": 3,
+     "kopf": true,
+     "kopfSp": true,
+     "zh": 14,
+     "align": "links",
+     "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "grau"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Begründe für **ein** Kraut: Ich setze … an diesen Platz, weil …",
+     "loesung": "Ich setze den Rosmarin nach oben in den Süden, weil er es sonnig und eher trocken mag.",
+     "niveau": 1,
+     "z": 2,
+     "lin": ""
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Bauplan für die echte Spirale (2,50 m breit, 70 cm hoch): Was kommt von innen und unten nach oben? Wohin kommt der Teich? Wie liegt die Spirale zur Sonne?",
+     "loesung": "Schotter, darüber Sand, dann Erde mit Kompost. Der Teich liegt am Fuß. Die Mauern sollen lange Sonne bekommen: sonniger, windgeschützter Platz, Mittelmeerkräuter im Süden.",
+     "niveau": 3,
+     "z": 5,
+     "lin": ""
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Kräuterkarten",
+   "s": {
+    "titel": "Kräuterkarten und Fähnchen",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "typ": "text",
+     "text": "Schneidet die Karten aus. Klebt jede an ein Holzstäbchen und setzt das Fähnchen in eure Spirale.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "**Rosmarin**\nsonnig, mäßig trocken\nHerkunft: Mittelmeer",
+       "**Thymian**\nsonnig, mäßig trocken\nHerkunft: Mittelmeer"
+      ],
+      [
+       "**Salbei**\nsonnig, mäßig trocken\nHerkunft: Mittelmeer",
+       "**Schnittlauch**\nsonnig\nmal feucht, mal trocken"
+      ],
+      [
+       "**Gartenkerbel**\nhalbschattig\nfrisch",
+       "**Petersilie**\nfrisch\nhalbschattig geht gut"
+      ],
+      [
+       "**Brunnenkresse**\nwächst im Teich\nin einer Sandschicht",
+       "**Wasserminze**\nwächst im Teich\nin einer Sandschicht"
+      ]
+     ],
+     "zl": 4,
+     "sp": 2,
+     "kopf": false,
+     "zh": 34,
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau"
+    }
+   ]
+  }
+ ]
+}

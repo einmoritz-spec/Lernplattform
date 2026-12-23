@@ -1,0 +1,618 @@
+{
+ "thema": "sachunterricht/baeume",
+ "titel": "Sturm, Dürre, Käfer: Welcher Wald steht in 50 Jahren noch?",
+ "kurz": "Die Kinder spielen 50 Jahre Wald mit Ereigniskarten, zeichnen Balken, prüfen ihr Modell und raten einer Försterin, was sie pflanzen soll.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Die Bedeutung eines vielfältigen Waldes erkennen und geeignete Schutzmaßnahmen ableiten",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-3",
+    "t": "die Bedeutung des Waldes für Tiere, Pflanzen und Menschen erkennen und geeignete Schutzmaßnahmen ableiten"
+   }
+  },
+  "kinderziel": "Heute finden wir heraus, welcher Wald Sturm, Hitze und Käfer besser übersteht.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit den Artenkarten",
+     "mass": "mit einem Grund",
+     "inhalt": "eine Wette zum Wald mit den meisten überlebenden Bäumen",
+     "op": "formulieren"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Wir wetten auf …, weil diese Bäume …“",
+     "erw": "mit einem Grund, der auch eine Gefahr nennt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "nach den sechs Ereigniskarten",
+     "mass": "genau",
+     "inhalt": "den Baumbestand in Tabelle und Balkendiagramm",
+     "op": "darstellen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit Baumplättchen, die bei jeder Karte weggelegt werden",
+     "erw": "zusätzlich mit dem Verlust als Bruchteil des Anfangsbestands"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Spiel",
+     "mass": "an mindestens zwei Stellen",
+     "inhalt": "die Vereinfachungen des Modells",
+     "op": "benennen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit den zwei Fragen „Was passiert im Spiel nie?“ und „Wer hat die Zahlen ausgedacht?“",
+     "erw": "mit einem Änderungsvorschlag, der das Modell näher an einen Wald bringt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in einem Brief an die Försterin",
+     "mass": "mit zwei Gründen",
+     "inhalt": "eine Pflanzempfehlung",
+     "op": "begründen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit den Satzanfängen „Wir empfehlen …“ und „Erstens …, zweitens …“",
+     "erw": "mit einer selbst geplanten Mischung, die nachgespielt wurde, und mit einem Nachteil oder offenen Punkt"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Post aus dem Forst",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vorlesen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Liest den „Brief der Försterin“ vor (Notizen).\nSagt dazu: „Laut Waldzählung hat die Fichte in Deutschland seit 2012 rund 460000 Hektar verloren.“\nFragt: „Was würdet ihr ihr raten? Und was müsstet ihr dafür wissen?“ Hält die Fragen an der Tafel fest.\nKündigt an: „Ihr spielt 50 Jahre Wald im Zeitraffer und schreibt der Försterin eine Antwort.“",
+    "kinder": "Hören zu und nennen, was passiert ist: Sturm, Käfer, kahler Hang.\nRaten spontan, zum Beispiel „wieder Fichten“ oder „etwas, das Sturm aushält“.\nSammeln Fragen: Welcher Baum hält Hitze aus? Was mag der Käfer nicht?",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Brief der Försterin (Notizen)"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel für die Forscherfragen"
+     }
+    ],
+    "kommentar": "Ein konkreter Auftrag gibt dem Spiel ein Ziel. Die Kinder merken, dass sie für einen guten Rat etwas über die Baumarten wissen müssen."
+   },
+   {
+    "phase": "Artenkarten lesen und wetten",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Textarbeit",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Bildet 6 Vierergruppen. Je zwei Gruppen bekommen den Fichtenwald, den Kiefernwald oder den Mischwald.\nVerteilt die fünf Artenkarten und das Blatt. Jedes Kind liest eine oder zwei Karten und berichtet.\nZeigt die Spielplättchen: 20 Stück je Wald, der Mischwald hat von jeder Art 4.\nFragt: „Welcher der drei Wälder hat am Ende die meisten Bäume? Wettet mit Grund.“",
+    "kinder": "Lesen die Karten reihum und sagen zu jeder Art eine Stärke und eine Gefahr.\nLegen ihre 20 Plättchen aus.\nEinigen sich auf eine Wette und schreiben sie in Aufgabe 1.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe 5 Artenkarten (Notizen)"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe 20 Baumplättchen"
+     }
+    ],
+    "kommentar": "Erst das Wissen, dann die Wette: So ist die Vermutung begründet und nicht geraten. Zwei Gruppen je Wald erlauben nachher einen Vergleich."
+   },
+   {
+    "phase": "Sechs Ereignisse: 50 Jahre Wald",
+    "min": 18,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Lernspiel",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Erklärt die Regel: „Trifft eine Karte eure Art, legt ihr die Hälfte davon weg. Bei ungerader Zahl wird abgerundet.“\nLässt ein Kind eine der sechs verdeckten Ereigniskarten ziehen, liest sie vor und hängt sie an die Tafel.\nWartet, bis alle Gruppen gezählt haben: „Wie viele Bäume stehen bei euch noch?“\nLässt nach der dritten Karte die Wette prüfen: „Bleibt ihr dabei?“",
+    "kinder": "Legen bei Treffern Plättchen weg.\nEin Kind liest die Plättchen ab, eines trägt Karte und Bestand in die Tabelle ein, zwei prüfen.\nWechseln die Aufgaben nach jeder Karte.\nSchnelle Gruppen beginnen die Verluste als Bruchteil des Anfangs zu notieren.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "6 Ereigniskarten (Notizen), verdeckt"
+     },
+     {
+      "typ": "frei",
+      "name": "Baumplättchen"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel mit den gezogenen Karten"
+     }
+    ],
+    "kommentar": "Alle Wälder erleben dieselben Ereignisse, darum ist der Vergleich fair. Die Tabelle hält jeden Schritt fest, sodass man später sieht, welche Karte welchen Wald getroffen hat.",
+    "auftrag": [
+     "18 Minuten",
+     "Spielt sechs Ereignisse und führt die Tabelle.",
+     "In der Vierergruppe, Aufgaben wechseln",
+     "Plättchen, Regel an der Tafel",
+     "Fertig, wenn nach Karte 6 eine Summe steht.",
+     "Gruppen mit gleichem Wald vergleichen ihre Summe",
+     "Blatt Aufgabe 2"
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Sturm im Wald",
+    "min": 4,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [],
+    "lehrer": "Sagt an: „Ihr seid Bäume. Flache Wurzeln: Füße eng, wir schwanken. Tiefe Wurzeln: Füße breit, wir stehen.“\nWechselt zwischen „Sturm“, „Stille“ und „Sonne“.",
+    "kinder": "Stehen auf, schwanken oder stehen fest und strecken sich zur Sonne.",
+    "medien": [],
+    "kommentar": "Die Pause nimmt das Bild der flachen und tiefen Wurzeln in den Körper auf."
+   },
+   {
+    "phase": "Balken für den ganzen Wald",
+    "min": 12,
+    "soz": [
+     "kl",
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Präsentation",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Fragt jede Gruppe nach ihrer Endzahl und schreibt sie in eine Tabelle an der Tafel: Fichtenwald, Kiefernwald, Mischwald.\nZeigt, wie man im Raster je Baum ein Kästchen ausmalt.\nFragt: „Warum haben beide Fichtengruppen genau gleich viele?“\nFragt: „Welcher Wald hat gewonnen, und um wie viele Bäume?“",
+    "kinder": "Nennen ihre Zahlen und vergleichen sie mit der Gruppe, die denselben Wald hatte.\nMalen die drei Balken in Aufgabe 3 aus.\nAntworten: „Sie hatten dieselben Karten. Der Mischwald hat doppelt so viele wie die anderen.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafeltabelle"
+     }
+    ],
+    "kommentar": "Aus den sechs Einzelergebnissen wird ein Bild. Die Frage nach gleichen Zahlen zeigt, dass hier die Regel entscheidet und nicht das Glück."
+   },
+   {
+    "phase": "Modell unter der Lupe",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Zeigt auf die Tafel: „Keine Karte hat die Eiche getroffen. Sollen wir also nur Eichen pflanzen?“\nGibt zwei Minuten zu zweit: „Was macht unser Spiel zu einfach?“\nSammelt und ergänzt: Auch die Eiche leidet unter Dürre und Hitze. Die Hälfte ist eine ausgedachte Zahl.\nSagt: „Ein Modell hilft beim Denken. Es ist nicht der Wald.“",
+    "kinder": "Überlegen zu zweit, dann notiert die Gruppe zwei Punkte in Aufgabe 4.\nNennen zum Beispiel: „Bäume wachsen nicht nach.“, „Es gibt nur sechs Ereignisse.“, „Die Eiche trifft nie etwas.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel mit den sechs Karten"
+     }
+    ],
+    "kommentar": "Ohne diesen Schritt hielten die Kinder das Spielergebnis für eine Vorhersage. Die ungetroffene Eiche macht die Grenze des Modells sichtbar."
+   },
+   {
+    "phase": "Antwort an die Försterin",
+    "min": 16,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Schreiben",
+     "Lernspiel"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Stellt den Auftrag vor: „Empfehlt ihr, was sie pflanzen soll, mit zwei Gründen aus Karten oder Spiel.“\nFragt bei den Tischen: „Woher weißt du das? Vom Spiel oder von der Artenkarte?“\nGibt Gruppen mit sicherem Text den Profiauftrag: eigene Mischung mit 20 Bäumen und höchstens 8 je Art, mit denselben Karten nachrechnen.",
+    "kinder": "Besprechen und schreiben die Empfehlung in Aufgabe 5.\nBasisgruppen nutzen die Satzanfänge und wählen zwei Gründe von den Karten.\nSchnelle Gruppen planen eine eigene Mischung, rechnen sie nach und ergänzen einen Nachteil.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "die sechs Ereigniskarten an der Tafel"
+     }
+    ],
+    "kommentar": "Die Empfehlung verlangt ein Urteil mit Gründen. Die eigene Mischung zeigt, dass man im Modell etwas ausprobieren kann, was im Wald viele Jahre dauern würde.",
+    "auftrag": [
+     "16 Minuten",
+     "Schreibt der Försterin, was sie pflanzen soll, mit zwei Gründen.",
+     "In der Vierergruppe, ein Kind schreibt, alle reden mit",
+     "Satzanfänge auf dem Blatt, Artenkarten, Tafel",
+     "Fertig, wenn Empfehlung und zwei Gründe dastehen.",
+     "Eine Nachbargruppe liest und fragt nach",
+     "Blatt Aufgabe 5"
+    ]
+   },
+   {
+    "phase": "Reflexion: Was raten wir?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Lässt zwei Gruppen ihren Brief vorlesen.\nFragt: „Welcher Grund überzeugt euch am meisten? Was wissen wir noch nicht?“\nDaumenprobe: „Ich kann sagen, warum ein Mischwald Störungen oft besser übersteht.“",
+    "kinder": "Hören zu und nennen den stärksten Grund.\nNennen eine offene Frage, zum Beispiel „Wie lange dauert es, bis eine Eiche groß ist?“\nSchätzen sich mit dem Daumen ein.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "die Briefe der Gruppen"
+     }
+    ],
+    "kommentar": "Die offene Frage hält fest, dass ein Spiel keine sichere Zukunft zeigt. Die Daumenprobe gibt Auskunft, ob der Kern angekommen ist."
+   }
+  ],
+  "material": "Je Gruppe 1 Blatt „Wald im Zeitraffer“, das gemeinsam ausgefüllt wird\nJe Gruppe: 20 Baumplättchen (Kärtchen 2 mal 2 cm). Zusammen 48 mit „F“, 48 mit „K“, je 8 mit „B“, „E“ und „T“\nJe Gruppe 1 Satz Artenkarten (5 Karten), 1 Satz Ereigniskarten (6 Karten) für die Lehrkraft, groß\nTafel: Spielregel, Tabelle der Endzahlen, gezogene Karten\nBasis: Satzanfänge auf dem Blatt und Plättchen zum Wegnehmen. Erweitert: Profikarte „Eigene Mischung: 20 Bäume, höchstens 8 je Art, dieselben sechs Karten“ und ein Zusatzblatt kariert zum Nachrechnen.",
+  "notizen": "Didaktischer Schwerpunkt\n– Kern: Jede Baumart hat Stärken und Schwächen, darum übersteht ein Mischwald Störungen oft besser.\n– „Oft“ bleibt stehen. Das Spiel beweist nichts, es veranschaulicht. Die Zahlen sind ausgedacht.\nBrief der Försterin\n– „Liebe Klasse, ich bin Frau Berg und betreue einen Wald. Am Hang standen nur Fichten. Erst kam ein Sturm, dann der Borkenkäfer. Jetzt ist der Hang fast kahl. Was soll ich pflanzen? Bitte schreibt mir euren Rat mit Gründen.“\nArtenkarten\n– Fichte: wächst schnell, gutes Bauholz. Auf nassem Boden flache Wurzeln. Wehrt den Käfer nur gesund mit Harz gut ab.\n– Kiefer: tiefe Pfahlwurzel, kommt mit Hitze und Trockenheit zurecht. Nadeln voller Harz brennen leicht.\n– Buche: dichte Krone, der Boden bleibt feucht. Dünne Rinde bekommt leicht Sonnenbrand.\n– Eiche: mag es warm, braucht viel Licht. Wird sehr alt.\n– Weißtanne: wartet lange im Schatten auf Licht. Rehe fressen gern ihre Knospen.\nEreigniskarten\n– Herbststurm nach Dauerregen: trifft die Fichte.\n– Sehr heißer Sommer: trifft die Buche.\n– Borkenkäfer: trifft die Fichte.\n– Waldbrand im trockenen Frühling: trifft die Kiefer.\n– Hungrige Rehe: treffen die Tanne.\n– Waldbrand im heißen Sommer: trifft die Kiefer.\nEndzahlen, in jeder Reihenfolge gleich\n– Fichtenwald 5, Kiefernwald 5, Mischwald 10 (Fichte 1, Kiefer 1, Buche 2, Eiche 4, Tanne 2).\n– Verluste: Fichten und Kiefern drei Viertel, Mischwald die Hälfte.\n– Profiauftrag, Beispiel: 8 Eichen, 4 Buchen, 4 Tannen, 4 Kiefern ergibt 8 und 2 und 2 und 1, zusammen 13.\nDifferenzierung\n– Basis: Plättchen legen, Anfang und Ende vergleichen, Satzanfänge.\n– Erweitert: Bruchteile, eigene Mischung, Nachteil der Empfehlung.\n– Alle wetten, spielen und entscheiden mit.\nWenn die Zeit knapp wird\n– Die Balken malt nur ein Kind je Gruppe, der Profiauftrag entfällt.",
+  "sachanalyse": "Was Bäumen zusetzt\n– Trockenheit und Hitze stressen Bäume und schwächen ihre Abwehr gegen Schädlinge [[wf 80]]\n– Gesunde Fichten wehren den Borkenkäfer mit klebrigem Harz leichter ab [[wf 80]]\n– Auf nassen Böden hat die Fichte flache Tellerwurzeln und wird leicht vom Sturm umgeworfen [[wb 7–78]]\n– Die harzreichen Nadeln der Kiefer brennen bei Hitze leicht [[wb 7–78]]\nStärken der Arten\n– Die Waldkiefer reicht mit einer Pfahlwurzel tief und kommt mit Hitze und Trockenheit zurecht [[wb 7–78]]\n– Die Weißtanne kann bis zu 100 Jahre im Schatten warten, leidet aber unter Rehen, die ihre Knospen fressen [[wb 7–78]]\n– Die Eiche wächst nur mit genug Licht und mag es warm [[wb 7–78]]\nMischwald und Entwicklung\n– Weil die Arten verschieden überleben, halten Mischwälder Dürre, Sturm und Schädlingen besser stand [[wf 80–81]]\n– Försterinnen und Förster helfen mit Waldumbau und Pflanzungen [[wf 80–81]]\n– Seit 2012 hat die Fichte rund 460000 Hektar verloren [[thbwipm]]\n– Die Kiefer ist inzwischen die häufigste Baumart, vor Fichte, Buche und Eiche [[bwi22]]",
+  "lernvoraussetzungen": "Die Kinder kennen einige Waldbäume mit Namen und haben von Sturm, Dürre oder Borkenkäfern gehört. Tabellen ausfüllen und Säulen lesen ist bekannt. Die Hälfte einer geraden Zahl bilden sie sicher.",
+  "lv": {
+   "vw": [
+    {
+     "t": "die Hälfte von Zahlen bis 20 bilden",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "eine Tabelle Zeile für Zeile führen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "in der Gruppe eine gemeinsame Meinung mit Gründen finden",
+     "kb": "selbst",
+     "tz": [
+      1,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Der schnell wachsende Baum ist immer die beste Wahl."
+    },
+    {
+     "t": "Was im Spiel passiert, passiert genauso im Wald."
+    },
+    {
+     "t": "Schädlinge und Sturm treffen alle Bäume gleich stark."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Plättchen und Satzanfänge für Kinder, die Unterstützung brauchen",
+     "art": "diff"
+    },
+    {
+     "t": "Eigene Mischung und Bruchteile für schnelle Gruppen",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter Mischwald, Modell, Bestand an der Tafel erklären",
+     "art": "sprache"
+    },
+    {
+     "t": "Plättchen nach Waldart in Tütchen vorsortieren",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann mit den Artenkarten mit einem Grund eine Wette zum Wald mit den meisten überlebenden Bäumen formulieren.",
+   "Der Schüler kann nach den sechs Ereigniskarten genau den Baumbestand in Tabelle und Balkendiagramm darstellen.",
+   "Der Schüler kann am Spiel an mindestens zwei Stellen die Vereinfachungen des Modells benennen.",
+   "Der Schüler kann in einem Brief an die Försterin mit zwei Gründen eine Pflanzempfehlung begründen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Wald im Zeitraffer",
+   "s": {
+    "titel": "Welcher Wald steht in 50 Jahren noch?",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "typ": "aufgabe",
+     "anw": "Welchen Wald habt ihr? Auf welchen Wald wettet ihr? Warum?",
+     "loesung": "Zum Beispiel: Wir haben den Fichtenwald. Wir wetten auf den Mischwald, weil nicht jedes Ereignis alle Arten trifft.",
+     "niveau": 0,
+     "z": 3,
+     "lin": ""
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Tragt nach jeder Karte ein, wie viele Bäume noch stehen.",
+     "loesung": "Die Lösung zeigt den Mischwald mit den Karten in der Reihenfolge der Liste.",
+     "niveau": 0,
+     "z": 0,
+     "lin": ""
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Ereignis",
+       "Fichte",
+       "Kiefer",
+       "Buche",
+       "Eiche",
+       "Tanne",
+       "zusammen"
+      ],
+      [
+       "Anfang",
+       "[4]",
+       "[4]",
+       "[4]",
+       "[4]",
+       "[4]",
+       "20"
+      ],
+      [
+       "Karte 1",
+       "[2]",
+       "[4]",
+       "[4]",
+       "[4]",
+       "[4]",
+       "[18]"
+      ],
+      [
+       "Karte 2",
+       "[2]",
+       "[4]",
+       "[2]",
+       "[4]",
+       "[4]",
+       "[16]"
+      ],
+      [
+       "Karte 3",
+       "[1]",
+       "[4]",
+       "[2]",
+       "[4]",
+       "[4]",
+       "[15]"
+      ],
+      [
+       "Karte 4",
+       "[1]",
+       "[2]",
+       "[2]",
+       "[4]",
+       "[4]",
+       "[13]"
+      ],
+      [
+       "Karte 5",
+       "[1]",
+       "[2]",
+       "[2]",
+       "[4]",
+       "[2]",
+       "[11]"
+      ],
+      [
+       "Karte 6",
+       "[1]",
+       "[1]",
+       "[2]",
+       "[4]",
+       "[2]",
+       "[10]"
+      ]
+     ],
+     "zl": 8,
+     "sp": 7,
+     "kopf": true,
+     "align": "mitte",
+     "breiten": "gleich",
+     "zh": 7
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Malt für jeden Wald so viele Kästchen aus, wie am Ende Bäume stehen.",
+     "loesung": "Fichtenwald 5, Kiefernwald 5, Mischwald 10.",
+     "niveau": 0,
+     "z": 0,
+     "lin": ""
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Wald",
+       "1",
+       "2",
+       "3",
+       "4",
+       "5",
+       "6",
+       "7",
+       "8",
+       "9",
+       "10"
+      ],
+      [
+       "Fichtenwald",
+       "[X]",
+       "[X]",
+       "[X]",
+       "[X]",
+       "[X]",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Kiefernwald",
+       "[X]",
+       "[X]",
+       "[X]",
+       "[X]",
+       "[X]",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Mischwald",
+       "[X]",
+       "[X]",
+       "[X]",
+       "[X]",
+       "[X]",
+       "[X]",
+       "[X]",
+       "[X]",
+       "[X]",
+       "[X]"
+      ]
+     ],
+     "zl": 4,
+     "sp": 11,
+     "kopf": true,
+     "align": "mitte",
+     "breiten": "inhalt",
+     "zh": 9
+    },
+    {
+     "typ": "umbruch"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Was macht unser Spiel zu einfach? Schreibt zwei Punkte.",
+     "loesung": "Zum Beispiel: Die Eiche trifft nie etwas, obwohl sie auch unter Dürre leidet. Es wachsen keine Bäume nach. Dass immer die Hälfte fällt, ist ausgedacht.",
+     "niveau": 0,
+     "z": 5,
+     "lin": ""
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Liebe Frau Berg, wir empfehlen … Erstens … Zweitens …",
+     "loesung": "Zum Beispiel: Wir empfehlen einen Mischwald. Erstens trifft ein Sturm dann nicht alle Bäume. Zweitens hat jede Art andere Stärken.",
+     "niveau": 0,
+     "z": 9,
+     "lin": ""
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Für Schnelle: Plant 20 Bäume, höchstens 8 je Art. Spielt dieselben sechs Karten. Wie viele bleiben? Welchen Nachteil hat eure Idee?",
+     "loesung": "Je nach Mischung. Beispiel: 8 Eichen, 4 Buchen, 4 Tannen, 4 Kiefern: 13 bleiben.",
+     "niveau": 3,
+     "z": 5,
+     "lin": ""
+    }
+   ]
+  }
+ ]
+}

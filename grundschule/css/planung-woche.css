@@ -250,7 +250,7 @@ body.ph-auf{overflow:hidden}
 .ph-dann svg{width:34px;height:34px;transform:rotate(180deg);color:var(--hell)}
 .ph-ort{font-size:clamp(16px,1.6vw,22px);font-weight:700;color:var(--grau)}
 .ph-mat{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
-.ph-mat span{background:var(--karte);box-shadow:var(--schatten);border-radius:10px;padding:6px 14px;font-weight:800;font-size:clamp(14px,1.4vw,19px)}
+.ph-mat span,.ph-mat button{border:0;color:inherit;font-family:inherit;background:var(--karte);box-shadow:var(--schatten);border-radius:10px;padding:6px 14px;font-weight:800;font-size:clamp(14px,1.4vw,19px)}
 .ph-pfeil{border:0;background:var(--karte);box-shadow:var(--schatten);width:56px;height:56px;border-radius:50%;display:grid;place-items:center;color:var(--tinte);cursor:pointer;flex:none}
 .ph-pfeil svg{width:26px;height:26px}
 .ph-pfeil.rechts svg{transform:rotate(180deg)}
@@ -371,3 +371,4 @@ body.ph-auf{overflow:hidden}
 .pw-stufen.misch button[data-s].an{box-shadow:none;background:color-mix(in srgb,var(--akzent) 14%,var(--karte))}
 .pw-stufen.misch button[data-s].anl{border-top-left-radius:0;border-bottom-left-radius:0;margin-left:-2px;padding-left:13px}
 .pw-stufen.misch button[data-s].anr{border-top-right-radius:0;border-bottom-right-radius:0}
+.ph-mat button{cursor:pointer;color:var(--f)}

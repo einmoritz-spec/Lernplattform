@@ -1,0 +1,391 @@
+{
+ "thema": "mathe/umfang-flaeche",
+ "titel": "Welcher Teppich ist größer? Hase und Igel legen nach",
+ "kurz": "Wenn Aufeinanderlegen nicht reicht, belegen die Kinder Papierteppiche mit gleichen Kärtchen, zählen und entlarven einen Zähltrick.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Ebene Figuren hinsichtlich des Flächeninhaltes mit Einheitsflächen untersuchen und vergleichen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Raum und Form",
+   "quelle": {
+    "id": "th26-m-17",
+    "t": "ebene Figuren hinsichtlich des Flächeninhaltes untersuchen (z. B. Flächeninhalt mit Einheitsflächen bestimmen und vergleichen, Flächen mit gegebenem Flächeninhalt (zer-)legen)"
+   }
+  },
+  "amk": [
+   "Mathematisch argumentieren",
+   "Mit mathematischen Objekten und Werkzeugen arbeiten"
+  ],
+  "kinderziel": "Heute finden wir heraus, welcher Teppich mehr Platz hat.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "durch Aufeinanderlegen zweier Teppiche",
+     "mass": "richtig",
+     "inhalt": "",
+     "op": "entscheiden",
+     "nach": "ob durch das Auflegen schon feststeht, welcher größer ist"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "an zwei Teppichen, von denen einer ganz in den anderen passt",
+     "erw": "an zwei Teppichen, die beide überstehen, mit der Begründung, warum man so nicht entscheiden kann"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit gleich großen Kärtchen",
+     "mass": "ohne Lücken und ohne Übereinander",
+     "inhalt": "einen Papierteppich",
+     "op": "auslegen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mit mathematischen Objekten und Werkzeugen arbeiten"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "auf einem Teppich mit vorgezeichneten Feldern",
+     "erw": "auf leerem Papier und danach einen eigenen Teppich mit 12 Kärtchen in anderer Form"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "anhand der gezählten Kärtchen",
+     "mass": "richtig",
+     "inhalt": "drei Teppiche vom kleinsten zum größten",
+     "op": "ordnen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "indem Kärtchen und Strich immer einzeln zusammengehören",
+     "erw": "und dabei sagen, um wie viele Kärtchen ein Teppich größer ist"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Beispiel großer und kleiner Kärtchen",
+     "mass": "in eigenen Worten",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum 9 kleine Kärtchen weniger Platz bedecken können als 3 große"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "durch Aufeinanderlegen von vier kleinen auf ein großes Kärtchen",
+     "erw": "mit der Regel, dass nur gleich große Kärtchen gezählt und verglichen werden dürfen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Zwei Teppiche",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Erzählen",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Erzählt: „Hase und Igel wollen beide den größeren Teppich. Der Hase hat den blauen, der Igel den roten.“\nLegt den blauen (20 mal 60 cm) und den roten (30 mal 30 cm) Teppich nebeneinander.\nFragt: „Welcher ist größer? Auf welchem hat man mehr Platz?“\nLässt tippen: Daumen nach links für Blau, nach rechts für Rot. Zählt und malt zwei Strichreihen an die Tafel.",
+    "kinder": "Hören zu.\nVermuten: „Der blaue, der ist so lang!“ oder „Der rote ist dicker.“\nTippen mit dem Daumen und halten ihn kurz still.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "ein blauer und ein roter Teppich für den Kreis"
+     }
+    ],
+    "kommentar": "Lang und schmal gegen kurz und breit: Das Auge ist sich nicht einig, deshalb lohnt das Nachprüfen. Die Tipps bleiben an der Tafel stehen."
+   },
+   {
+    "phase": "Problem: Aufeinanderlegen",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt erst ein kleines grünes Quadrat (20 mal 20 cm) auf den roten: „Passt ganz hinein. Wer ist größer?“\nLegt dann den roten auf den blauen und fragt: „Und jetzt?“\nFragt: „Beide stehen über. Was können wir tun?“ Sammelt Ideen, auch Zerschneiden, und nimmt sie ernst.\nZeigt ein Kärtchen: „Damit kann man die Teppiche belegen.“",
+    "kinder": "Sagen: „Rot ist größer, Grün passt drauf.“\nZeigen die überstehenden Teile: „Da schaut Blau raus, und da Rot.“\nSchlagen vor: abschneiden und anlegen, abmessen, mit etwas belegen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Teppiche in Blau, Rot und Grün"
+     },
+     {
+      "typ": "frei",
+      "name": "große Kärtchen von 10 mal 10 cm"
+     }
+    ],
+    "kommentar": "Beim ersten Paar reicht das Auflegen, beim zweiten nicht mehr. Aus diesem Ärger entsteht der Wunsch nach einem gemeinsamen Maß."
+   },
+   {
+    "phase": "Erarbeitung: Teppiche auslegen",
+    "min": 12,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Erkunden",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Macht es an einem Teppich vor: Kärtchen Kante an Kante, keines übereinander, keines ragt hinaus. Für jedes Kärtchen ein Strich im farbigen Kasten.\nVerteilt je Paar ein Päckchen: blauer, roter, gelber Teppich, 14 Kärtchen, Strichzettel.\nBasispaare bekommen zuerst einen grünen Teppich (10 mal 10 cm) und Teppiche mit vorgezeichneten Feldern.\nGeht herum und fragt: „Ist da noch eine Lücke? Liegt etwas übereinander?“\nSagt nach 8 Minuten: „Ordnet die Teppiche, der kleinste zuerst.“ Erweitertpaare bauen dann einen eigenen Teppich mit 12 Kärtchen.",
+    "kinder": "Schauen zu und sagen „Stopp“, wenn eine Lücke bleibt.\nLegen abwechselnd Kärtchen, bis der Teppich voll ist.\nMachen für jedes Kärtchen einen Strich, ein Kind legt, eines strichelt.\nZählen: Gelb 8, Rot 9, Blau 12.\nOrdnen: Gelb, Rot, Blau. Schnelle Paare bauen zum Beispiel 3 mal 4.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Paar 3 Papierteppiche, 14 Kärtchen von 5 mal 5 cm, 1 Strichzettel"
+     },
+     {
+      "typ": "frei",
+      "name": "für Basispaare 1 grüner Teppich"
+     },
+     {
+      "typ": "frei",
+      "name": "für Erweitertpaare leeres Papier und Stift"
+     }
+    ],
+    "kommentar": "Zu zweit mit einem Satz Kärtchen müssen die Teppiche nacheinander belegt werden, die Striche halten das Ergebnis fest. Lange gegen kurze Form sieht man nun an einer Zahl.",
+    "auftrag": [
+     "12 Minuten",
+     "Belege jeden Teppich, zähle und mache Striche.",
+     "Zu zweit, eines legt, eines strichelt",
+     "Vorgemachter Teppich, Frage nach Lücken",
+     "Fertig, wenn drei Striche-Kästen voll sind und die Teppiche geordnet liegen.",
+     "Tauscht Platz mit dem Nachbarpaar und zählt einen Teppich nach.",
+     "Teppiche mit Kärtchen auslegen"
+    ]
+   },
+   {
+    "phase": "Präsentation: Unsere Teppich-Ausstellung",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Präsentation",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Lässt ein Paar die großen Teppiche in der Reihenfolge ins Kreisinnere legen und Kärtchen von 10 mal 10 cm darauflegen.\nFragt: „Wer war größer, Blau oder Rot? Um wie viele Kärtchen?“\nKehrt zu den Strichreihen vom Anfang zurück.\nZeigt zwei selbst gebaute Teppiche aus 12 Kärtchen: „Sind sie gleich groß?“",
+    "kinder": "Belegen Gelb, Rot und Blau mit Kärtchen von 10 cm und zählen laut mit: 8, 9, 12.\nAntworten: „Blau, 3 Kärtchen mehr als Rot.“\nVergleichen mit ihrem Tipp.\nAntworten: „Ja, beide 12, obwohl sie anders aussehen.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "große Teppiche"
+     },
+     {
+      "typ": "frei",
+      "name": "30 Kärtchen von 10 mal 10 cm"
+     },
+     {
+      "typ": "frei",
+      "name": "die Teppiche der Erweitertpaare"
+     }
+    ],
+    "kommentar": "Gleiche Zahlen bei verschiedenen Formen zeigen, dass nicht die Form zählt, sondern wie viele gleich große Kärtchen hineinpassen."
+   },
+   {
+    "phase": "Vertiefung: Die Kärtchen-Falle",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Legt schweigend 3 sehr große Kärtchen (20 mal 20 cm) auf den blauen Teppich und 9 kleine (10 mal 10 cm) auf den roten.\nSagt: „3 und 9. Dann ist Rot viel größer!“\nFragt: „Stimmt das? Flüstert erst mit eurem Nachbarkind.“\nLässt ein Paar ein großes Kärtchen mit vier kleinen belegen.",
+    "kinder": "Schauen zuerst still.\nProtestieren: „Die blauen Kärtchen sind viel größer!“\nFlüstern und erklären: „Man muss gleich große nehmen.“\nBelegen und zählen: 4 kleine sind 1 großes, also wären 3 große 12 kleine.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "3 Kärtchen von 20 mal 20 cm"
+     },
+     {
+      "typ": "frei",
+      "name": "9 Kärtchen von 10 mal 10 cm"
+     },
+     {
+      "typ": "frei",
+      "name": "blauer und roter Teppich"
+     }
+    ],
+    "kommentar": "Die Falle greift den Fehler auf, nur die Anzahl zu vergleichen. Die Kinder widerlegen ihn selbst, weil sie vier kleine auf ein großes legen können."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Smileys"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Fragt: „Du willst wissen, ob dein Heft oder dein Lesebuch größer ist. Was machst du?“\nSammelt die Schritte und lässt sie mit Gesten zeigen: aufeinanderlegen, sonst gleiche Kärtchen, keine Lücken, zählen.\nFragt: „Darf man mit großen und kleinen Kärtchen zugleich zählen?“\nLässt auf drei Smileys zeigen: „So gut kann ich Teppiche auslegen.“",
+    "kinder": "Antworten: „Erst drauflegen. Wenn beide überstehen, Kärtchen nehmen.“\nZeigen die Schritte mit den Händen.\nAntworten: „Nein, sie müssen gleich groß sein.“\nZeigen auf ein Smiley.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "ein Heft"
+     },
+     {
+      "typ": "frei",
+      "name": "ein Lesebuch"
+     },
+     {
+      "typ": "frei",
+      "name": "drei Smileykarten"
+     }
+    ],
+    "kommentar": "Die Frage zu Heft und Buch überträgt das Vorgehen auf eigene Dinge. Die Lehrkraft hört, ob die Kinder die Reihenfolge der Schritte schon nennen."
+   }
+  ],
+  "material": "Je Paar (12 Paare): 3 Papierteppiche aus farbigem Karton (Blau 10 mal 30 cm, Rot 15 mal 15 cm, Gelb 10 mal 20 cm), 14 Kärtchen von 5 mal 5 cm, 1 Strichzettel mit 3 farbigen Kästen\nBasis: je Paar 1 grünes Quadrat von 10 mal 10 cm und Teppiche, auf denen die 5-cm-Felder vorgezeichnet sind\nErweitert: je Paar 1 Blatt leeres Papier und Stift\nFür den Kreis: Teppiche in Blau 20 mal 60 cm, Rot 30 mal 30 cm, Gelb 20 mal 40 cm, Grün 20 mal 20 cm; 30 Kärtchen 10 mal 10 cm (9 davon auch für die Falle), 3 Kärtchen 20 mal 20 cm\nTafel, Heft, Lesebuch, drei Smileykarten",
+  "notizen": "Didaktischer Schwerpunkt\n– Vom direkten Vergleich zum Auslegen mit gleichen Kärtchen. Das Wort Flächeninhalt und Maßeinheiten werden nicht gebraucht, die Kinder sagen „größer“ und „mehr Platz“.\n– Zählen bis 12.\n\nZahlen\n– Kleine Teppiche (5-cm-Felder): Blau 2 mal 6 = 12, Rot 3 mal 3 = 9, Gelb 2 mal 4 = 8 Kärtchen.\n– Große Teppiche (10-cm-Felder) haben dieselben Zahlen. Ein großes Kärtchen von 20 cm deckt 4 kleine von 10 cm.\n\nDifferenzierung\n– Basis: zuerst Grün auf Rot (passt ganz hinein), dann Teppiche mit vorgezeichneten Feldern.\n– Erweitert: eigener Teppich mit 12 Kärtchen, der anders aussieht als Blau, zum Beispiel 3 mal 4. Er wird umfahren.\n– Alle belegen selbst und zählen.\n\nWenn die Zeit knapp wird\n– Nur Blau und Rot auslegen. Ausstellung auf die Frage „Welcher ist größer?“ kürzen.\n\nSicherheit\n– Kärtchen und Teppiche sind aus Karton, keine Scheren im Verlauf.",
+  "sachanalyse": "Vergleichen, dann messen\n– Flächen lassen sich direkt durch Aufeinanderlegen vergleichen [[pkcwfl]]\n– Geht das nicht, legt man sie mit Einheitsquadraten aus und ordnet nach deren Anzahl [[pkcwfl]]\n– Wird die Fläche in vergleichbare Teile zerlegt, kann man sie ebenfalls vergleichen [[pkcwfl]]\n\nGleiche Einheiten\n– Die Auslegeeinheit soll gerade Ränder haben, sich gut aneinanderlegen lassen und weder zu groß noch zu klein sein [[lisumpl4 13–14]]\n– Beim Auslegen achten manche nur auf die Anzahl der Plättchen und nicht auf deren Größe [[assm24 551–552]]\n\nWas Kinder irritiert\n– Eine Fläche ist schwer greifbar, denn es gibt kein Messgerät wie Zollstock oder Waage [[mskfl 21]]\n– Manche urteilen nach der Form und halten eine lange, schmale Fläche für nicht groß [[mskfl 23]]",
+  "lernvoraussetzungen": "Die Kinder kennen Viereck und Quadrat als Formen, zählen bis 12 und vergleichen Größen nach Augenmaß. Lesen wird nicht vorausgesetzt, die Aufträge werden vorgemacht.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Kärtchen Kante an Kante legen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "bis 12 zählen und Striche machen",
+     "kb": "sach",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "sich beim Legen mit dem Partnerkind abwechseln",
+     "kb": "selbst",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "eine Vermutung mit dem Daumen zeigen und später prüfen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Manche Kinder halten den langen Teppich für größer, weil er weiter reicht, oder den breiten, weil er „dick“ aussieht.",
+     "b": [
+      "mskfl",
+      "23"
+     ]
+    },
+    {
+     "t": "Manche Kinder vergleichen beim Auslegen nur die Anzahl, auch wenn die Kärtchen verschieden groß sind.",
+     "b": [
+      "assm24",
+      "551–552"
+     ]
+    }
+   ],
+   "kons": [
+    {
+     "t": "Vorgezeichnete Felder und grünes Quadrat für Basispaare",
+     "art": "diff"
+    },
+    {
+     "t": "Eigener Teppich mit 12 Kärtchen für schnelle Paare",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter größer, mehr Platz, Lücke und übereinander mit Gesten vorsprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Teppiche und Kärtchen je Paar in einen Umschlag zählen",
+     "art": "material"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann durch Aufeinanderlegen zweier Teppiche richtig entscheiden, ob durch das Auflegen schon feststeht, welcher größer ist.",
+   "Der Schüler kann mit gleich großen Kärtchen ohne Lücken und ohne Übereinander einen Papierteppich auslegen.",
+   "Der Schüler kann anhand der gezählten Kärtchen richtig drei Teppiche vom kleinsten zum größten ordnen.",
+   "Der Schüler kann am Beispiel großer und kleiner Kärtchen in eigenen Worten erklären, warum 9 kleine Kärtchen weniger Platz bedecken können als 3 große."
+  ]
+ },
+ "blaetter": []
+}

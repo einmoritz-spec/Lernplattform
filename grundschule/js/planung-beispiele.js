@@ -56,15 +56,19 @@
     if (!window.APA) await ladeSkript("js/apa.js");
     const Q = window.PlanungEntwurf.quellen(C), belege = [], t = s => aufloesen(s, Q, belege), pl = b.plan;
     const zieleMeta = (pl.zieleMeta || []).map(m => ({ ...structuredClone(m), id: uid() })), tz = l => (l || []).map(n => zieleMeta[n - 1]?.id).filter(Boolean);
+    const karten = new Map((pl.karten || []).map(k => [k.id, uid()]));
     const p = {
       titel: b.titel, thema: b.thema, fach: b.thema.split("/")[0], klasse: String(b.klasse), dauer: b.dauer, funktion: b.funktion || "",
       grobziel: pl.grobziel, grobMeta: structuredClone(pl.grobMeta || {}), kinderziel: pl.kinderziel || "", ziele: [...pl.ziele], zieleMeta,
       phasen: pl.phasen.map(x => ({ ...window.PlanungVerlauf.neuePhase(x.phase, x.min), lehrer: t(x.lehrer), kinder: t(x.kinder), soz: [...(x.soz || [])], ort: x.ort || "", methoden: [...(x.methoden || [])],
-        medien: (x.medien || []).map(m => m.typ === "blatt" ? { typ: "blatt", ref: blatt.get(m.ref)?.id || "", name: b.blaetter.find(y => y.id === m.ref)?.name || m.name } : { typ: m.typ, ref: m.ref || "", name: m.name }),
-        kommentar: t(x.kommentar), kommentarAp: t(x.kommentarAp), tz: tz(x.tz), auftrag: [...(x.auftrag || [])] })),
+        medien: (x.medien || []).map(m => m.typ === "karten" ? { typ: "karten", ref: karten.get(m.ref) || "", name: (pl.karten || []).find(y => y.id === m.ref)?.name || m.name } : m.typ === "blatt" ? { typ: "blatt", ref: blatt.get(m.ref)?.id || "", name: b.blaetter.find(y => y.id === m.ref)?.name || m.name } : { typ: m.typ, ref: m.ref || "", name: m.name }),
+        kommentar: t(x.kommentar), kommentarAp: t(x.kommentarAp), tz: tz(x.tz), auftrag: [...(x.auftrag || [])], ...(x.teile?.length ? { teile: x.teile.map(y => ({ n: y.n, t: t(y.t) })) } : {}) })),
       vorlage: "beispiel", material: pl.material || "", notizen: t(pl.notizen), sachanalyse: t(pl.sachanalyse), lernvoraussetzungen: t(pl.lernvoraussetzungen), bsp: b.id || b.thema,
     };
     if (pl.grobziel2) { p.grobziel2 = pl.grobziel2; p.grobMeta2 = structuredClone(pl.grobMeta2 || {}); }
+    if (pl.vorher?.length) p.vorher = pl.vorher.map(x => ({ id: uid(), t: t(x.t), tage: +x.tage || 0 }));
+    if (pl.karten?.length) p.karten = pl.karten.map(k => ({ ...structuredClone(k), id: karten.get(k.id) }));
+    if (pl.phasen.some(x => x.kommentar || x.kommentarAp)) p.spalten = { kommentar: true };
     if (pl.amk?.length) p.amk = [...pl.amk];
     if (pl.bezugAus?.length) p.bezugAus = [...pl.bezugAus];
     const v = pl.lv || {};
@@ -174,6 +178,7 @@
       <div class="pb-zwei">${kasten("Lernziele", `<p class="pb-hz">${esc(p.grobziel)}</p>${p.grobziel2 ? `<p class="pb-hz">${esc(p.grobziel2)}</p>` : ""}${p.kinderziel ? `<p class="pb-kz"><small>Für die Kinder</small>${esc(p.kinderziel)}</p>` : ""}<ol class="pb-tz">${p.ziele.map((z, i) => `<li>${esc(z)}${kz(p.zieleMeta[i])}${diff(p.zieleMeta[i])}</li>`).join("")}</ol>`)}
         ${kasten("Lernvoraussetzungen", lv)}</div>
       ${kasten("Verlauf", `<div class="pb-tab">${verlaufTabelle(p)}</div>`)}
+      ${p.vorher?.length || p.karten?.length ? `<div class="pb-zwei">${kasten("Vorher erledigen", PlanKarten.vorherListe(p))}${kasten("Karten und Texte", p.karten?.length ? `<div class="pk-kacheln">${p.karten.map(PlanKarten.kachel).join("")}</div>` : "")}</div>` : ""}
       ${p.phasen.some(x => x.auftrag?.some(Boolean)) ? kasten("Arbeitsaufträge", `<div class="pb-auf">${p.phasen.filter(x => x.auftrag?.some(Boolean)).map(x => `<div><b>${esc(x.phase)}</b><dl>${[6, 0, 1, 2, 3, 4, 5].filter(i => x.auftrag[i]).map(i => `<dt>${AUFTRAG[i]}</dt><dd>${esc(x.auftrag[i])}</dd>`).join("")}</dl></div>`).join("")}</div>`) : ""}
       ${b.blaetter?.length ? kasten("Arbeitsblätter", `<div class="pb-blaetter">${b.blaetter.map((x, i) => `<button class="pb-blatt" data-bl="${i}"><span class="pb-seite"></span><b>${esc(x.name)}</b></button>`).join("")}</div>`) : ""}
       <div class="pb-zwei">${kasten("Sachanalyse", p.sachanalyse ? absaetze(p.sachanalyse) : "")}<div>${kasten("Didaktische Überlegungen und Differenzierung", p.notizen ? absaetze(p.notizen) : "")}
@@ -182,20 +187,23 @@
       const k = e.currentTarget; k.disabled = true;
       try { const q = await uebernehmen(id); location.hash = "#/gestalten/planung/" + q.id; window.PlanKlassen?.hinweis(b.blaetter?.length ? "Übernommen, die Blätter liegen unter „Meine Blätter“" : "Übernommen"); } catch (err) { console.error(err); k.disabled = false; window.PlanKlassen?.hinweis("Das Übernehmen hat nicht geklappt"); }
     };
+    el.querySelector(".pb-an").addEventListener("click", e => { const k = e.target.closest("[data-karten]"); if (k) PlanKarten.oeffnen(p.karten.find(x => x.id === k.dataset.karten)); });
     if (!b.blaetter?.length) return;
-    try { await window.Portal.blattKern(); } catch (e) { console.error(e); return; }
-    const docs = b.blaetter.map(x => blattDoc(x));
-    for (const d of docs) try { await AB.sprachenBereit?.(d); } catch { }
-    $$(".pb-blatt", el).forEach((k, i) => { k.querySelector(".pb-seite").innerHTML = seiten(docs[i], "pb" + i)[0] || ""; k.onclick = () => gross(docs[i], b.blaetter[i].name); });
+    const docs = (async () => { await window.Portal.blattKern(); const l = b.blaetter.map(x => blattDoc(x)); for (const d of l) try { await AB.sprachenBereit?.(d); } catch { } return l; })();
+    const bearbeiten = async x => { const m = await blaetterAnlegen({ ...b, blaetter: [x] }, b.titel); location.hash = "#/arbeitsblatt/" + m.get(x.id).id; };
+    /* gleich bedienbar: Wer tippt, bevor die Vorschau steht, bekommt das Blatt, sobald es geladen ist */
+    $$(".pb-blatt", el).forEach((k, i) => { k.onclick = async () => { try { const l = await docs; if (k.isConnected) gross(l[i], b.blaetter[i].name, () => bearbeiten(b.blaetter[i])); } catch { window.PlanKlassen?.hinweis("Das Blatt konnte nicht geladen werden"); } }; });
+    try { const l = await docs; $$(".pb-blatt", el).forEach((k, i) => { k.querySelector(".pb-seite").innerHTML = seiten(l[i], "pb" + i)[0] || ""; }); } catch (e) { console.error(e); }
   }
   const blattDoc = x => { const d = ABSpeicher.leer(x.name); Object.assign(d.s, structuredClone(x.s || {})); d.bs = structuredClone(x.bs).map((y, i) => ({ ...y, id: "b" + i })); return d; };
   function seiten(d, id, loes = false) { try { const Lx = AB.layout(d, { loes }); return Lx.seiten.map((s, i) => AB.seiteSvg(Lx, s, d, { id: id + "s" + i })); } catch (e) { console.error(e); return []; } }
-  function gross(d, name) {
+  function gross(d, name, bearbeiten) {
     const { esc, IC } = L(), h = document.createElement("div"); h.className = "pb-gross";
-    h.innerHTML = `<div class="pb-gross-k"><b>${esc(name)}</b><div class="pl-seg"><button data-l="0" class="an">Blatt</button><button data-l="1">Lösung</button></div><button class="pl-rund" data-zu aria-label="Schließen">${IC.weg}</button></div><div class="pb-gross-s"></div>`;
+    h.innerHTML = `<div class="pb-gross-k"><b>${esc(name)}</b><div class="pl-seg"><button data-l="0" class="an">Blatt</button><button data-l="1">Lösung</button></div><button class="pl-knopf haupt" data-bearbeiten>Bearbeiten</button><button class="pl-rund" data-zu aria-label="Schließen">${IC.weg}</button></div><div class="pb-gross-s"></div>`;
     const zeig = l => { h.querySelector(".pb-gross-s").innerHTML = seiten(d, "pg" + l, !!l).map(s => `<div class="pb-seite">${s}</div>`).join(""); };
     const zu = () => { h.remove(); removeEventListener("keydown", taste, true); }, taste = e => { if (e.key === "Escape") { e.stopPropagation(); e.preventDefault(); zu(); } };
-    h.onclick = e => { const l = e.target.closest("[data-l]"); if (l) { h.querySelectorAll("[data-l]").forEach(x => x.classList.toggle("an", x === l)); zeig(+l.dataset.l); } else if (e.target === h || e.target.closest("[data-zu]")) zu(); };
+    h.onclick = e => { const bb = e.target.closest("[data-bearbeiten]"); if (bb) { bb.disabled = true; bearbeiten().then(zu, err => { console.error(err); bb.disabled = false; window.PlanKlassen?.hinweis("Das Blatt ließ sich nicht öffnen"); }); return; }
+      const l = e.target.closest("[data-l]"); if (l) { h.querySelectorAll("[data-l]").forEach(x => x.classList.toggle("an", x === l)); zeig(+l.dataset.l); } else if (e.target === h || e.target.closest("[data-zu]")) zu(); };
     addEventListener("keydown", taste, true); document.body.append(h); zeig(0);
   }
 

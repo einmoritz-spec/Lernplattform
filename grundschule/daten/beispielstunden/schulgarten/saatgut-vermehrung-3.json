@@ -1,0 +1,331 @@
+{
+ "thema": "schulgarten/saatgut-vermehrung",
+ "titel": "Sockengänger: Welche Samen reisen heimlich mit uns mit?",
+ "kurz": "Mit Socken über den Schuhen sammeln die Kinder Samen, entdecken Flügel und Haken und legen ein Sockenbeet an.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "quellenThemen": [
+  "schulgarten/forschen-im-garten",
+  "schulgarten/kraeuter-wildpflanzen"
+ ],
+ "plan": {
+  "grobziel": "Samen auf der Wiese suchen und beobachten, wie sie sich verbreiten",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-sg-8",
+    "t": "Naturvorgänge im Schulgarten beobachten und jahreszeitliche Veränderungen erkennen, benennen und dokumentieren (Gartentagebuch)"
+   }
+  },
+  "kinderziel": "Heute suchen wir Samen, die mit uns mitreisen.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an den gefundenen Samen",
+     "mass": "mit Zeigen und einem Wort",
+     "inhalt": "die Reise mit dem Wind, mit Tieren und durch Wegschleudern",
+     "op": "unterscheiden"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit einem Samen und dem passenden Bewegungszeichen",
+     "erw": "mit drei Funden in drei Schälchen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Wiesengang mit der Socke",
+     "mass": "achtsam",
+     "inhalt": "Samen aus der Wiese",
+     "op": "sammeln"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "an der Hand des Partnerkindes auf dem vorgegebenen Weg",
+     "erw": "und unterwegs auf eine neue Sorte von Samen achten"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an Klettfrucht, Ahornflügel und Schirmchen",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum ein Samen so reisen kann"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Der Samen kann … , weil er … hat.“ und Fühlen",
+     "erw": "mit Vergleich zweier Samenformen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "bei der Sockensaat in der Schale",
+     "mass": "sorgfältig",
+     "inhalt": "die Erde",
+     "op": "befeuchten"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit der Sprühflasche und zählenden Stößen",
+     "erw": "und das Sockenbeet für die nächsten Tage beobachten"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Wohin fliegt der Schirm?",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Brainstorming"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Pustet leicht gegen einen Löwenzahn-Schirm oder Distelflaum und schaut ihm nach. Wartet.\nFragt: „Wohin fliegt er? Und warum will er weg von seiner Pflanze?“\nSagt: „Heute gehen wir Samen suchen, die mit uns reisen wollen.“",
+    "kinder": "Schauen dem Schirm nach.\nVermuten: „weit weg“, „Er sucht einen Platz.“, „Der Wind trägt ihn.“\nFreuen sich auf den Gang.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Glas mit Löwenzahn-Schirmchen oder Distelflaum"
+     }
+    ],
+    "kommentar": "Ein sichtbarer Flug weckt Neugier und die Frage, wie Samen ohne Füße fortkommen."
+   },
+   {
+    "phase": "Sockengang über die Wiese",
+    "min": 12,
+    "soz": [
+     "kl"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Erkunden",
+     "Beobachten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Zieht jedem Kind eine alte große Socke über einen Schuh (vorher geholfen, mit Paten oder Eltern).\nErklärt die Regeln: Auf dem abgesteckten Stück bleiben, langsam gehen, nichts essen, Hände weg von unbekannten Früchten.\nGeht voran durch die hohe Wiese. Ruft zwischendurch: „Stopp! Schau auf deine Socke.“\nSammelt am Ende die Socken in einer Kiste ein. Schaut in Kniekehlen und an den Socken nach Zecken.",
+    "kinder": "Ziehen die Socke an.\nHören zu und wiederholen die Regeln.\nGehen langsam, bleiben bei Stopp stehen und zeigen, was hängt.\nZiehen die Socke aus und legen sie in die Kiste.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "24 alte große Socken, Flatterband, Kiste, Zeckenkarte"
+     }
+    ],
+    "kommentar": "Die Socke zeigt, was sonst unsichtbar bleibt: Manche Samen reisen an Fell und Kleidung. Das Stück Wiese ist abgesteckt, damit die Gruppe zusammenbleibt."
+   },
+   {
+    "phase": "Sockenschau mit der Lupe",
+    "min": 10,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Beobachten",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Verteilt je Gruppe zwei Socken aus der Kiste auf weißes Papier und Lupen. Sagt: „Was hängt dran? Fühlt vorsichtig.“\nGibt jeder Gruppe zusätzlich eine Klettfrucht, einen Ahornflügel, ein Schirmchen und zeigt unter einem Glas eine trockene Hülse.\nFragt: „Woran hält sich die Klette fest? Was hat der Ahorn?“\nStellt drei Schälchen mit Bild hin: Wind (Flügel, Schirm), Tier (Haken), Schleudern (Hülse). Gibt schnellen Gruppen den Sortierauftrag.",
+    "kinder": "Legen die Socken auf das Papier und schauen mit der Lupe.\nFühlen Haken, Haare und Flügel und sagen: „Das piekt!“, „Der ist ganz leicht.“\nAntworten: „Die hat Häkchen.“, „Der dreht sich beim Fallen.“\nSortieren Funde in die Schälchen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe: weißes Papier, 4 Lupen, 1 Klette, 1 Ahornflügel, 1 Schirmchen, 3 Schälchen mit Bildkarte; 1 trockene Hülse im Glas"
+     }
+    ],
+    "kommentar": "Die Kinder begreifen den Zusammenhang zwischen Form und Reise mit den Fingern. Das Sortieren zeigt, wer die Merkmale schon sicher sieht.",
+    "auftrag": [
+     "10 Minuten",
+     "Sucht auf der Socke Samen und fühlt sie.",
+     "Zu viert",
+     "Lupe, Bildkarten an den Schälchen",
+     "Fertig, wenn jedes Kind einen Samen gezeigt hat.",
+     "Zeigt eurem Tisch, wie euer Samen reist.",
+     "Sockenschau"
+    ]
+   },
+   {
+    "phase": "Bewegungsspiel: So reist du",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Bewegungspause",
+     "Lernspiel"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Ruft eine Reise: „Ahorn fliegt“, „Klette klammert“, „Hülse springt“. Zeigt jede Bewegung einmal vor.\nHält dann nur die Karte oder den Samen hoch, ohne Wort.",
+    "kinder": "Drehen sich wie Flügel, haken sich leicht beim Nachbarn ein oder springen wie aus der Hülse.\nErkennen den Samen und machen die Bewegung.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "3 Bildkarten: Ahornflügel, Klette, Hülse"
+     }
+    ],
+    "kommentar": "Die Bewegung festigt die drei Wege und gibt nach dem Stillsitzen Raum. Die stumme Karte prüft nebenbei, ob die Wege verbunden sind."
+   },
+   {
+    "phase": "Sockenbeet anlegen",
+    "min": 5,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Vormachen",
+     "Versuch"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Zeigt: eine Socke flach in eine Schale mit Erde drücken, dünn mit Erde bestreuen, sprühen.\nVerteilt je Gruppe eine Schale und eine Socke. Sagt: „Jedes Kind darf fünfmal sprühen.“",
+    "kinder": "Sehen zu.\nLegen die Socke in die Erde, bestreuen sie und sprühen der Reihe nach.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "6 flache Schalen mit Erde, 6 Socken, 6 Sprühflaschen, Schilder"
+     }
+    ],
+    "kommentar": "Die Kinder sehen später, ob aus den Mitreisenden Pflanzen werden. Jede Gruppe hat dafür eine eigene Schale."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Hält einen Samen hoch und fragt: „Wie reist der? Woran siehst du das?“\nFragt: „Was wird wohl in unseren Schalen wachsen?“ Sagt: „Es kann lange dauern. Vielleicht passiert erst im Frühling etwas.“\nLässt die Kinder ein Reisebild malen: Ein Samen und sein Weg. Lässt mit dem Daumen zeigen: „Ich kenne drei Wege.“",
+    "kinder": "Zeigen und erklären: „Der hat Flügel.“\nVermuten: „Gras“, „Blumen“, „nichts“.\nMalen und zeigen den Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Samen, Malblätter, Wachsstifte"
+     }
+    ],
+    "kommentar": "Die offene Frage hält das Sockenbeet lebendig. Das Reisebild zeigt, ob ein Kind Weg und Form verbindet."
+   }
+  ],
+  "material": "24 alte große Socken (je Kind eine, vorher von Eltern sammeln; 6 davon kommen später in die Schalen), Kiste, Flatterband für ein Stück hohe Wiese (vorher prüfen: kein Müll, keine Scherben, kein Hundekot)\nVorrat für die Lehrkraft: Glas mit Löwenzahn-Schirmchen oder Distelflaum, 6 Kletten, 6 Ahornflügel, 6 Schirmchen, 1 trockene noch geschlossene Hülse im Glas\nJe Gruppe: weißes Papier, 4 Lupen, 3 Schälchen mit Bildkarte Flügel, Haken, Hülse\n6 flache Schalen mit Erde, 6 volle Sprühflaschen, 6 Schilder, 6 Tüten zum Abdecken\n3 große Bildkarten (Ahornflügel, Klette, Hülse), 24 Malblätter, Wachsstifte, Zeckenkarte für die Lehrkraft, Elternbrief zur Zeckenkontrolle",
+  "notizen": "Didaktischer Schwerpunkt\n– Samen reisen auf verschiedenen Wegen: mit dem Wind, mit Tieren, durch Wegschleudern. Die Form zeigt, wie.\n– Jahreszeit: Spätsommer oder früher Herbst an einem trockenen Tag.\nVorbereiten\n– Elternbrief: alte Socke mitgeben, lange Hose und feste Schuhe, abends nach Zecken schauen.\n– Probegang: Hängen wirklich Samen an einer Socke? Sonst eine andere Wiese wählen.\n– Die Hülse vorher testen: Springt sie beim Drücken auf? Sonst nur zeigen, was Samen herausschleudert, zum Beispiel an reifem Springkraut.\nDifferenzierung\n– Basis: an der Hand eines Partnerkindes gehen, einen Samen zeigen und seine Reise vormachen.\n– Erweitert: Funde in die drei Schälchen sortieren und mit „weil“ begründen.\n– Alle sammeln, malen und sprühen.\nSicherheit\n– Lange Hose, festes Schuhwerk, Socke über den Schuh ziehen, nur gehen, nicht rennen.\n– Nichts in den Mund stecken, unbekannte Früchte nicht anfassen. Auf Allergien (Gräser) und Bienen achten.\n– Zecken nach dem Gang kontrollieren, Eltern informieren. Danach Hände waschen.\nWenn die Zeit knapp wird\n– Das Malen auf die nächste Stunde verschieben, das Sockenbeet mit nur 3 Schalen anlegen.",
+  "sachanalyse": "Wie Samen fortkommen\n– Manche Pflanzen schleudern ihre Samen weg, andere haben Flugorgane, andere nutzen Tiere [[lkb 51]]\n– Samen und Früchte verbreiten sich mit Wind, Tieren und Wasser [[lkb 141]]\n– Viele ein- und zweijährige Pflanzen wandern durch den Garten, wenn ihre Samenstände ausreifen dürfen [[gaf 13]]\n– Welche Wildpflanzensamen im Boden stecken, zeigt eine Bodenprobe in Töpfen, die Samen keimen nach und nach [[lkb 118–119]]\nVom Samen zur Pflanze\n– Kinder sagen oft, eine neue Pflanze müsse man kaufen. Dass auch Samen aus der Tüte von Pflanzen stammen, erfahren sie erst im Garten [[lkb 50]]\n– In der Frucht entstehen ein oder viele Samen mit Embryo, Nährstoffvorrat und Samenschale [[lkb 51]]\n– Am Senf sieht man den Kreislauf von Samen, Keimung, Pflanze, Blüte und Frucht mit neuen Samen [[lkb 51]]",
+  "lernvoraussetzungen": "Die Kinder kennen Samen vom Säen oder von Pusteblumen. Dass Samen selbst fortkommen, haben viele noch nicht bemerkt. Kurze Gänge in der Gruppe und das Sprechen im Kreis sind bekannt. Lesen ist nicht nötig.",
+  "lv": {
+   "vw": [
+    {
+     "t": "auf dem Weg bei der Gruppe bleiben und Regeln hören",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "Dinge mit der Lupe betrachten",
+     "kb": "methode",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "Wörter wie fliegen und hängen bleiben benutzen",
+     "kb": "sach",
+     "tz": [
+      1,
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Samen bleiben einfach unter der Mutterpflanze liegen."
+    },
+    {
+     "t": "Nur Menschen verteilen Samen."
+    },
+    {
+     "t": "Was an der Socke hängt, ist Schmutz."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Samen mit dem Bewegungszeichen verbinden als Basis",
+     "art": "diff"
+    },
+    {
+     "t": "Sortieren in drei Schälchen für schnelle Gruppen",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter Wind, Haken, Flügel mit Zeigen einführen",
+     "art": "sprache"
+    },
+    {
+     "t": "Wiese, Socken, Zeckenbrief und Probefunde vorbereiten",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können an den gefundenen Samen mit Zeigen und einem Wort die Reise mit dem Wind, mit Tieren und durch Wegschleudern unterscheiden.",
+   "Die Schülerinnen und Schüler können beim Wiesengang mit der Socke achtsam Samen aus der Wiese sammeln.",
+   "Die Schülerinnen und Schüler können an Klettfrucht, Ahornflügel und Schirmchen mit eigenen Worten begründen, warum ein Samen so reisen kann.",
+   "Die Schülerinnen und Schüler können bei der Sockensaat in der Schale sorgfältig die Erde befeuchten."
+  ]
+ },
+ "blaetter": []
+}

@@ -1,0 +1,375 @@
+{
+ "thema": "sachunterricht/nahrungskette",
+ "titel": "50 Blattläuse am Tag: Wer hilft Frau Krauses Rosen?",
+ "kurz": "Die Kinder suchen Läuse und Jäger im Schulgarten, legen 50 Läuse in Zehnern und raten Frau Krause, wie sie die Helfer schützt.",
+ "klasse": "2",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Tiere im Schulgarten unterscheiden und ihre Bedeutung als Helfer für die Pflanzen untersuchen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th26-s-2",
+    "t": "verschiedene Tier- und Pflanzenarten der Schul- oder Wohnumgebung unterscheiden"
+   }
+  },
+  "kinderziel": "Heute finden wir heraus, welche Tiere Frau Krause bei den Läusen helfen.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Forschergang",
+     "mass": "behutsam",
+     "inhalt": "Spuren und Tiere an den Pflanzen",
+     "op": "beobachten"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit der Suchkarte aus vier Bildern",
+     "erw": "mit einer eigenen Zeichnung einer Fundstelle und der Angabe, an welcher Pflanze"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit den Helferkarten",
+     "mass": "richtig",
+     "inhalt": "jedem Helfer sein Futter",
+     "op": "zuordnen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "durch Aneinanderlegen von Bildkarten",
+     "erw": "und nennt den Helfer, der bei Blattläusen nicht hilft"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit 50 Erbsen als Blattläusen",
+     "mass": "in Zehnerhäufchen",
+     "inhalt": "die Menge für zwei Marienkäfer",
+     "op": "zusammenlegen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Zehnerfeld als Unterlage",
+     "erw": "mit der Überlegung, wie viele Läuse ein Käfer in zwei Tagen frisst"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "für Frau Krause",
+     "mass": "mit einem Grund",
+     "inhalt": "einen Rat zum Schutz der Helfer",
+     "op": "geben"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Schild aus Bild und dem Satzanfang „Lass … sitzen, denn …“",
+     "erw": "mit zwei eigenen Sätzen, warum Wegspritzen keine gute Idee ist"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Ein Brief von Frau Krause",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vorlesen",
+     "Brainstorming"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Liest den Brief vor (Notizen) und zeigt ein Foto oder eine Zeichnung eines Rosenzweigs voller Blattläuse.\nFragt: „Was könnte Frau Krause helfen?“ Sammelt alle Ideen an der Tafel, auch „wegspritzen“.\nKündigt an: „Wir suchen draußen nach Helfern und schreiben Frau Krause zurück.“",
+    "kinder": "Hören zu und sehen das Bild an.\nNennen Ideen, zum Beispiel „Abwaschen“, „Marienkäfer holen“, „Spritzen“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Brief von Frau Krause (Notizen)"
+     },
+     {
+      "typ": "frei",
+      "name": "Bild eines Rosenzweigs mit Blattläusen"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel"
+     }
+    ],
+    "kommentar": "Ein echtes Anliegen macht die Frage dringend. Die Ideen bleiben stehen und werden am Ende mit dem neuen Wissen geprüft."
+   },
+   {
+    "phase": "Forschergang im Schulgarten",
+    "min": 20,
+    "soz": [
+     "pa"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Erkunden",
+     "Beobachten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Nennt die Regeln: nur ansehen, nichts abreißen, Tiere in der Becherlupe höchstens kurz und am selben Ort freilassen. Wespen und Bienen in Ruhe lassen.\nWeist jedem Paar einen Platz zu und verteilt Suchkarte, Becherlupe, Pinsel.\nGeht von Paar zu Paar: „Wo sitzen die Tiere? Was seht ihr am Blatt?“",
+    "kinder": "Suchen angefressene Blätter, Blattläuse, Marienkäfer und ihre Larven, Spinnen und Netze.\nSetzen ein Tier mit dem Pinsel vorsichtig in die Lupe, schauen und setzen es zurück.\nHaken auf der Suchkarte ab. Schnelle Paare zeichnen eine Fundstelle.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Paar Becherlupe, weicher Pinsel, Suchkarte mit vier Bildern, Klemmbrett, Stift"
+     }
+    ],
+    "kommentar": "Draußen begegnen die Kinder den Tieren an ihrem Ort und sehen, dass Läuse und Jäger nah beieinander leben. Die Suchkarte lenkt die Augen, ohne Lesen zu verlangen.",
+    "auftrag": [
+     "20 Minuten",
+     "Suche Tiere und Fraßspuren, schaue genau und setze alles zurück.",
+     "Zu zweit",
+     "Suchkarte mit Bildern, Lehrkraft",
+     "Fertig, wenn ihr mindestens zwei Dinge auf der Karte abgehakt habt.",
+     "Zeigt es eurem Nachbarpaar",
+     "Forschergang im Schulgarten"
+    ]
+   },
+   {
+    "phase": "Funde erzählen und Helfer kennenlernen",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Fragt: „Was habt ihr gefunden? Wo war es?“ Legt zu jeder Nennung eine Karte in die Mitte.\nStellt die vier Helfer vor und erzählt, was sie fressen.\nFragt: „Wer hilft bei Blattläusen? Und wer eher nicht?“",
+    "kinder": "Berichten von ihren Funden.\nLegen Helfer und Futter nebeneinander.\nStellen fest: Marienkäfer und Florfliegenlarve fressen Blattläuse. Spinne fängt Insekten. Die Amsel frisst Schnecken.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "4 Helferkarten und 4 Futterkarten (Notizen)"
+     }
+    ],
+    "kommentar": "Die Erklärung knüpft an die eigenen Funde an. Die Amsel als Helfer, der bei Rosenläusen nicht zählt, schärft das Zuordnen."
+   },
+   {
+    "phase": "Bewegungspause: Käfer und Läuse",
+    "min": 4,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [],
+    "lehrer": "Ruft „Marienkäfer!“: Die Kinder flattern auf der Stelle. „Blattlaus!“: Sie hocken still. „Spinne!“: Sie machen ein Netz mit den Armen.",
+    "kinder": "Bewegen sich nach dem Ruf.",
+    "medien": [],
+    "kommentar": "Nach dem Sitzen lockert die Bewegung auf und wiederholt drei Tiernamen."
+   },
+   {
+    "phase": "50 Läuse an einem Tag",
+    "min": 16,
+    "soz": [
+     "pa",
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Mathekonferenz"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Erzählt: „Ein Marienkäfer frisst an einem Tag etwa 50 Blattläuse.“\nLässt jedes Paar 50 Erbsen abzählen und in Zehnerhäufchen legen.\nFragt: „Und zwei Käfer?“ Lässt zwei Paare zusammenlegen.\nFragt: „Wie viele Häufchen sind das? Warum hilft das Frau Krause?“",
+    "kinder": "Zählen ab und legen fünf Häufchen.\nSchieben mit dem Nachbarpaar zusammen und zählen in Zehnern bis 100.\nAntworten: „Zwei Käfer schaffen 100 Läuse.“\nSchnelle Gruppen überlegen, was ein Käfer in zwei Tagen frisst.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Paar 55 getrocknete Erbsen, 1 Blatt mit 5 Kreisen oder Zehnerfeld, 1 Marienkäfer-Spielfigur oder Bild"
+     }
+    ],
+    "kommentar": "Eine anschauliche Menge macht klar, wie stark ein Jäger eine Tierart in Grenzen halten kann. Zehnerhäufchen helfen beim Zählen bis 100.",
+    "auftrag": [
+     "16 Minuten",
+     "Legt 50 Läuse in Zehnern und dann die Läuse für zwei Käfer.",
+     "Erst zu zweit, dann zu viert",
+     "Zehnerfeld, Zahlenband an der Tafel",
+     "Fertig, wenn 10 Häufchen zu sehen sind.",
+     "Die Vierergruppe zählt in Zehnern vor",
+     "„50 Läuse an einem Tag“"
+    ]
+   },
+   {
+    "phase": "Helferschild und Antwort an Frau Krause",
+    "min": 22,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Schreiben",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Gibt jeder Gruppe eine Helferkarte, einen Karton für das Schild und Stifte.\nZeigt ein Muster: „Lass die Spinne sitzen. Sie fängt Insekten.“\nBittet Kinder, die schnell fertig sind, Frau Krause zwei Sätze zu schreiben.\nFragt am Tisch: „Warum soll Frau Krause nicht alles wegspritzen?“",
+    "kinder": "Malen ihr Tier groß und schreiben den Rat in einem Satz.\nAlle tragen bei: malen, Satz sagen, schreiben, vorlesen.\nErweitert schreiben Frau Krause, Basis klebt Bild zu Futter und schreibt das Schild mit Satzanfang.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 Karton, Stifte, 1 Helferkarte, 1 Holzstab"
+     },
+     {
+      "typ": "frei",
+      "name": "Satzanfang an der Tafel"
+     },
+     {
+      "typ": "frei",
+      "name": "zwei zusätzliche Helferkarten (Marienkäfer, Florfliege) für sechs Gruppen"
+     }
+    ],
+    "kommentar": "Das Schild verlangt einen Rat mit Grund, also Nachdenken über das Wozu. Es wird am Beet aufgestellt und bekommt einen echten Zweck.",
+    "auftrag": [
+     "22 Minuten",
+     "Macht ein Schild: Wie können wir diesem Helfer einen Platz lassen?",
+     "In der Vierergruppe",
+     "Helferkarte, Satzanfang, Wörter an der Tafel",
+     "Fertig, wenn Bild, Satz und Name des Helfers auf dem Schild sind.",
+     "Eine andere Gruppe liest und fragt nach",
+     "Helferschild und Brief"
+    ]
+   },
+   {
+    "phase": "Reflexion: Und ohne Läuse?",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Lässt drei Schilder vorstellen. Liest einen Brief an Frau Krause vor.\nFragt: „Was wird aus den Marienkäfern, wenn es gar keine Blattläuse mehr gibt?“\nGeht die Ideen vom Anfang durch: „Was raten wir jetzt?“\nDaumenprobe: „Ich kann sagen, warum wir Helfern einen Platz lassen.“",
+    "kinder": "Stellen ihr Schild vor.\nÜberlegen: „Dann finden sie kein Futter und müssen weg.“\nSagen: „Nicht alles wegspritzen, erst schauen, wer schon da ist.“\nSchätzen sich mit dem Daumen ein.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "die Schilder"
+     },
+     {
+      "typ": "frei",
+      "name": "Ideen an der Tafel"
+     }
+    ],
+    "kommentar": "Die Frage ohne Läuse führt den Gedanken weiter: Jäger brauchen Beute. So wird aus „Schädling weg“ ein Zusammenhang."
+   }
+  ],
+  "material": "Brief von Frau Krause, Bild eines Rosenzweigs mit Blattläusen (selbst fotografiert oder gezeichnet)\nJe Paar: Becherlupe, weicher Pinsel, Klemmbrett, Suchkarte mit vier Bildern (angefressenes Blatt, Blattlaus, Marienkäfer oder Larve, Spinne oder Netz)\nFür den Kreis: 4 Helferkarten (Marienkäfer, Florfliegenlarve, Spinne, Amsel) und 4 Futterkarten (Blattläuse zweimal, Insekten, Schnecke)\nJe Paar 55 getrocknete Erbsen, 1 Blatt mit Zehnerfeld oder 5 Kreisen, 1 Marienkäfer als Figur oder Bild. An der Tafel ein Zahlenband in Zehnern bis 100.\nFür das Schild 2 weitere Helferkarten (Marienkäfer, Florfliege), damit jede der 6 Gruppen eine hat. Je Gruppe 1 Karton, Holzstab, Klebeband, Klebestift, Stifte. Je 1 Briefbogen für schnelle Kinder. Basis: Bildkarten zum Zuordnen und Satzanfang. Erweitert: Zeichenblatt für die Fundstelle, Briefbogen.\nVorher im Mai oder Juni den Schulgarten ansehen: Gibt es Läuse oder Fraßspuren? Sonst Fotos auslegen.",
+  "notizen": "Didaktischer Schwerpunkt\n– Kern: Manche Tiere halten andere in Grenzen. Darum hilft es, wenn die Jäger einen Platz haben.\n– „Helfer“ und „Schädling“ sind Wörter aus Sicht des Gartens. Auch Blattläuse sind Nahrung.\nBrief von Frau Krause\n– „Liebe Klasse, an meinen Rosen sitzen ganz viele kleine grüne Tiere. Die Blätter rollen sich ein. Ich überlege, Gift zu sprühen. Habt ihr eine bessere Idee? Viele Grüße, Frau Krause“\nHelferkarten\n– Marienkäfer: „Ich fresse Blattläuse, etwa 50 am Tag.“\n– Florfliegenlarve: „Ich habe Blattläuse zum Fressen gern.“\n– Spinne: „Ich fange mit dem Netz viele Insekten.“\n– Amsel: „Ich fresse Schnecken.“\nLösungen\n– Blattläuse: Marienkäfer und Florfliegenlarve helfen. Die Amsel hilft hier nicht.\n– Zwei Käfer: 100 Läuse an einem Tag. Ein Käfer in zwei Tagen: auch 100.\nDifferenzierung\n– Basis: Bilder zuordnen, Schild mit Satzanfang.\n– Erweitert: Zeichnung der Fundstelle, zwei Sätze an Frau Krause.\n– Alle beobachten, zählen und gestalten.\nSicherheit\n– Nur dort suchen, wo nicht gespritzt wurde. Nichts essen. Wespen, Bienen und Brennnesseln nicht anfassen.\n– Nach dem Garten Hände waschen und auf Zecken achten. Erbsen nicht in Mund oder Nase.\nWenn die Zeit knapp wird\n– Der Brief an Frau Krause entfällt, die Schilder werden in der nächsten Stunde fertig.",
+  "sachanalyse": "Jäger im Garten\n– Marienkäfer fressen Blattläuse, im Durchschnitt 50 am Tag [[gaf 76–77]]\n– Auch die Larven der Florfliege fressen gern Blattläuse [[gaf 76–77]]\n– Die Schlupfwespe legt ihre Eier in Blattläuse, die Larve frisst die Laus von innen [[gaf 76–77]]\n– Spinnen fangen große Mengen lästiger Insekten [[gaf 57]]\n– Ein Wespenstaat kann bis zu einem halben Kilogramm Insekten am Tag jagen [[gaf 69]]\nWer frisst wen\n– Blattläuse saugen Pflanzensaft und leben damit direkt von den Pflanzen [[lkb 133]]\n– Spinnen, Laufkäfer und Singvögel leben räuberisch von anderen Tieren [[lkb 133]]\nGleichgewicht\n– Zwischen Pflanzen und Tieren, die von ihnen leben, stellt sich meist ein Gleichgewicht ein [[sglnk]]\n– Die Wegschnecke ist Schädling am Salat und zugleich Nahrung für viele Tiere [[gaf 55]]",
+  "lernvoraussetzungen": "Die Kinder kennen Marienkäfer, Spinne und Amsel. Sie zählen in Zehnern bis 100, lesen kurze Sätze und schreiben einfache Sätze. Zu zweit nach Regeln zu beobachten, ist bekannt oder wird angeleitet.",
+  "lv": {
+   "vw": [
+    {
+     "t": "in Zehnerschritten bis 100 zählen",
+     "kb": "sach",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "Tiere vorsichtig mit Becherlupe ansehen und zurücksetzen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "einen kurzen Satz mit „denn“ oder „weil“ sagen",
+     "kb": "sach",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Alle Insekten an Pflanzen sind schlecht und sollen weg."
+    },
+    {
+     "t": "Gegen Läuse hilft jedes Tier, auch die Amsel."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Bildkarten und Satzanfang für Kinder mit Unterstützungsbedarf",
+     "art": "diff"
+    },
+    {
+     "t": "Brief an Frau Krause und Zeichnung für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Tiernamen mit Bild an die Tafel",
+     "art": "sprache"
+    },
+    {
+     "t": "Schulgarten vorher ansehen und Ersatzfotos bereitlegen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann beim Forschergang behutsam Spuren und Tiere an den Pflanzen beobachten.",
+   "Der Schüler kann mit den Helferkarten richtig jedem Helfer sein Futter zuordnen.",
+   "Der Schüler kann mit 50 Erbsen als Blattläusen in Zehnerhäufchen die Menge für zwei Marienkäfer zusammenlegen.",
+   "Der Schüler kann für Frau Krause mit einem Grund einen Rat zum Schutz der Helfer geben."
+  ]
+ },
+ "blaetter": []
+}

@@ -1,0 +1,568 @@
+{
+ "thema": "mathe/laengen",
+ "titel": "Wie weit ist 1 Kilometer? Unsere Schritte und die Uhr verraten es",
+ "kurz": "Mit selbst abgesteckten 100 Metern, eigenen Doppelschritten und Gehzeiten rechnen die Kinder auf 1 km hoch und gestalten einen Wegweiser-Aushang.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Wichtige Bezugsgrößen aus der Erfahrungswelt zum Schätzen und Kontrollieren von Längen nutzen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Größen und Messen",
+   "quelle": {
+    "id": "th26-m-13",
+    "t": "wichtige Bezugsgrößen aus der Erfahrungswelt beim Lösen von Sach- und Problemaufgaben anwenden und zur Kontrolle von Ergebnissen nutzen"
+   }
+  },
+  "amk": [
+   "Probleme mathematisch lösen",
+   "Mathematisch argumentieren"
+  ],
+  "kinderziel": "Heute finden wir heraus, wie weit 1 Kilometer ist und wie lange du dafür brauchst.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "im Team auf dem Schulhof",
+     "mass": "auf wenige Zentimeter genau",
+     "inhalt": "eine 50-Meter-Strecke durch wiederholtes Anlegen eines 10-Meter-Maßbandes",
+     "op": "abstecken"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mit mathematischen Objekten und Werkzeugen arbeiten"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit der Aufgabe, Anfang und Ende des Maßbandes zu markieren",
+     "erw": "mit der Kontrolle der Strecke eines anderen Teams und der Angabe der Abweichung"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "auf der 100 m langen Strecke",
+     "mass": "sorgfältig und zweimal",
+     "inhalt": "die eigenen Doppelschritte und die Gehzeit",
+     "op": "messen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mit mathematischen Objekten und Werkzeugen arbeiten"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Zählen in Zehnern und Fingern als Merkhilfe",
+     "erw": "mit dem Vergleich beider Versuche und einer begründeten Wahl des typischen Werts"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "aus den Werten für 100 m",
+     "mass": "rechnerisch richtig",
+     "inhalt": "Schrittzahl und Gehzeit für 1 km",
+     "op": "berechnen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "pk": [
+     "Probleme mathematisch lösen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit der Tabelle, in der er 100 m Stück für Stück weiterzählt",
+     "erw": "mit Wegen aus mehreren Teilstrecken in m und in km mit Komma"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "auf dem Ortsplan",
+     "mass": "mit dem 1-km-Streifen",
+     "inhalt": "",
+     "op": "überprüfen",
+     "nach": "ob das am Anfang genannte Ziel wirklich etwa 1 km entfernt ist"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "durch Anlegen des Streifens an die Schule und das Ziel",
+     "erw": "mit der Erklärung, warum der Fußweg länger ist als der Streifen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "für den Aushang",
+     "mass": "verständlich für jüngere Kinder",
+     "inhalt": "eine Entfernungsangabe mit Metern und Gehzeit",
+     "op": "formulieren"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzmuster „Zum … sind es etwa … m, das sind etwa … Minuten.“",
+     "erw": "mit einer zweiten Angabe, die auch eine kurze Begründung zum Gehtempo enthält"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Unsere 1-km-Tipps",
+    "min": 10,
+    "soz": [
+     "kl",
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Brainstorming",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Fragt: „Wohin kommst du von unserer Schule, wenn du genau 1 km gehst?“\nLässt jedes Team ein Ziel im Ort auf einen Zettel schreiben und an die Tafel kleben.\nFragt: „Wie könnten wir das prüfen, ohne 1 km abzumessen?“\nSammelt Ideen und führt zur Strecke von 100 m und zum Hochrechnen.",
+    "kinder": "Überlegen und streiten: „Zum Bäcker!“ „Nein, viel weiter, bis zur Kirche.“\nSchreiben das Ziel des Teams auf und tragen es auch auf dem Blatt ein.\nSchlagen vor: mit Schritten, mit der Uhr, mit dem Plan.\nÜberlegen: „Wenn wir 100 m kennen, nehmen wir das zehnmal.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "6 Klebezettel"
+     },
+     {
+      "typ": "frei",
+      "name": "Ortsplan"
+     }
+    ],
+    "kommentar": "Die Tipps streuen weit und machen neugierig. Die Kinder finden selbst den Umweg über ein kurzes, messbares Stück."
+   },
+   {
+    "phase": "Strecke abstecken: unsere 100 Meter",
+    "min": 18,
+    "soz": [
+     "ga"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Erkunden",
+     "Vormachen"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Erklärt: „Wir bauen 6 Bahnen zu 50 m. Hin und zurück sind es 100 m.“\nMacht an einer Bahn vor, wie das 10-Meter-Maßband fünfmal hintereinander angelegt wird, ohne Lücke: Ende markieren, dort neu anlegen.\nTeilt jedem Team eine Bahn zu und zeigt die Startlinie.\nLässt nach dem Abstecken die Nachbarteams die Bahn nachmessen. Fragt bei Abweichung: „Wo könnte es passiert sein?“",
+    "kinder": "Hören zu und wiederholen die Schritte.\nVerteilen Aufgaben: zwei halten das Band, eines markiert mit Kreide, eines zählt die Stücke.\nMessen die Bahn in fünf Stücken und markieren alle 10 m.\nMessen die Nachbarbahn nach und vergleichen: „Bei uns sind es 20 cm mehr.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Team 1 Maßband von 10 m, Kreide, 2 Hütchen"
+     }
+    ],
+    "kommentar": "Wiederholtes Anlegen ist das Grundprinzip des Messens. Die Gegenkontrolle zeigt, dass Messen Sorgfalt braucht und kleine Abweichungen normal sind.",
+    "auftrag": [
+     "18 Minuten",
+     "Messt eure Bahn und prüft die Nachbarbahn.",
+     "Im Team zu viert",
+     "Vorgemachtes Anlegen, Stückzähler",
+     "Fertig, wenn 50 m markiert sind und eine Bahn nachgemessen ist.",
+     "Das Nachbarteam prüft eure Bahn.",
+     "50-Meter-Bahn auf dem Hof"
+    ]
+   },
+   {
+    "phase": "Gehen, zählen, stoppen",
+    "min": 18,
+    "soz": [
+     "pa"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Vormachen",
+     "Beobachten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Zeigt den Doppelschritt: Nur jedes Mal mitzählen, wenn der linke Fuß aufsetzt.\nErklärt: „Ein Kind geht normal 50 m hin und zurück und zählt, das andere stoppt. Dann wechselt ihr. Alles zweimal.“\nErinnert: „Gehen, nicht rennen, wie auf dem Schulweg.“\nFragt: „Sind deine zwei Versuche ähnlich? Welchen Wert nimmst du als typisch?“",
+    "kinder": "Probieren das Zählen auf wenigen Metern.\nGehen abwechselnd, stoppen und zählen. Zwei Paare eines Teams starten kurz nacheinander.\nTragen die Werte ein.\nWählen den typischen Wert, zum Beispiel aus 82 und 86 die Zahl in der Mitte, 84.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar 1 Stoppuhr, Klemmbrett, Stift"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Jedes Kind misst seine eigene Schrittzahl und Zeit, denn Schrittlängen sind verschieden. Zwei Versuche zeigen, dass ein Wert allein Zufall sein kann.",
+    "auftrag": [
+     "18 Minuten",
+     "Gehe 100 m, zähle Doppelschritte und lass die Zeit stoppen.",
+     "Zu zweit, abwechselnd gehen und stoppen",
+     "Doppelschritt-Probe, Zählen in Zehnern",
+     "Fertig, wenn beide zweimal gegangen sind.",
+     "Vergleicht eure beiden Versuche.",
+     "Schritte und Sekunden für 100 m"
+    ]
+   },
+   {
+    "phase": "Hochrechnen auf 1 Kilometer",
+    "min": 18,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Fragt: „Wenn du 100 m kennst, wie kommst du zu 1000 m?“\nRechnet ein Beispiel an der Tafel vor: 84 Doppelschritte und 80 Sekunden für 100 m.\nGeht herum und lässt einzelne Kinder ihren Weg erklären.\nFragt Basiskinder: „Wie viele sind es bei 200 m? Zähle weiter.“",
+    "kinder": "Antworten: „Das sind zehn Stücke zu 100 m.“\nRechnen mit: 840 Doppelschritte, 800 Sekunden, etwa 13 Minuten.\nFüllen die Tabelle mit den eigenen Werten aus und rechnen um.\nVergleichen im Paar: „Du brauchst länger, weil du kleinere Schritte machst.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel"
+     }
+    ],
+    "kommentar": "Die Rechnung 10 mal 100 m macht 1 km aus eigenen Werten statt aus einer Regel. Verschiedene Ergebnisse zeigen, dass die Gehzeit von Person zu Person verschieden ist."
+   },
+   {
+    "phase": "Aushang: Von unserer Schule 1 km",
+    "min": 18,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Recherche",
+     "Präsentation"
+    ],
+    "tz": [
+     4,
+     5
+    ],
+    "lehrer": "Legt je Team einen Ortsplan mit dem 1-km-Streifen und eine Liste mit Fußwegen zu 6 Orten hin.\nSagt: „Prüft zuerst euren Tipp. Schreibt dann eine Zeile für den Aushang.“\nFragt: „Ist der Streifen auf dem Plan so lang wie dein Weg?“\nLässt jedes Team seine Zeile vorlesen und klebt die Zeilen auf das Plakat.",
+    "kinder": "Legen den Streifen an Schule und Ziel.\nBeurteilen den Tipp: „Zum Bäcker sind es nur 400 m.“\nRechnen: 4 mal 80 Sekunden sind 320 Sekunden, etwa 5 Minuten.\nSchreiben: „Zum Bäcker sind es etwa 400 m, das sind für mich etwa 5 Minuten.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "6 Ortspläne mit 1-km-Streifen"
+     },
+     {
+      "typ": "frei",
+      "name": "Liste mit 6 Orten und Fußwegen in Metern"
+     },
+     {
+      "typ": "frei",
+      "name": "großes Plakat, Klebestift"
+     }
+    ],
+    "kommentar": "Erst der Plan verbindet die Zahl mit einem Ort. Der Aushang gibt den Zahlen einen Zweck, und jüngere Kinder sollen ihn verstehen.",
+    "auftrag": [
+     "18 Minuten",
+     "Prüft euren Tipp und schreibt eine Zeile für den Aushang.",
+     "Im Team zu viert",
+     "Ortsplan, Streifen, Satzmuster",
+     "Fertig, wenn der Tipp beurteilt und eine Zeile geschrieben ist.",
+     "Ein anderes Team liest die Zeile und rechnet nach.",
+     "Zeile für den Aushang"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl",
+     "ea"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Exit-Ticket"
+    ],
+    "tz": [
+     3,
+     5
+    ],
+    "lehrer": "Fragt: „Wessen Tipp war gut, wessen weit daneben?“\nFragt: „Was weißt du jetzt über 1 km, das du heute Morgen nicht wusstest?“\nZettel: „Bis zur Oma sind es 3 km. Wie lange gehst du ungefähr?“\nSammelt die Zettel ein.",
+    "kinder": "Vergleichen Tipps und Ergebnis.\nAntworten: „1 km sind zehn mal 100 m.“ „Ich brauche etwa eine Viertelstunde.“\nRechnen: 3 mal die eigene Zeit für 1 km.\nSchreiben ihre Antwort.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Zettel"
+     },
+     {
+      "typ": "frei",
+      "name": "Plakat mit den Zeilen"
+     }
+    ],
+    "kommentar": "Der Transfer zu 3 km zeigt, ob die Kinder die eigene Zeit für 1 km als Maß nutzen. Das Blitzlicht macht den Lernzuwachs zum Einstieg sichtbar."
+   }
+  ],
+  "material": "Je Team (6 Teams): 1 Maßband von 10 m, Kreide, 2 Hütchen, 1 Ortsplan mit einem Streifen, der im Plan 1 km lang ist\nJe Paar (12 Paare): 1 Stoppuhr, Klemmbrett, Stift. Je Kind: 1 Blatt „Mein Kilometer“\nLehrkraft: 6 Klebezettel, Liste mit 6 Orten und Fußwegen (vorher mit Karte oder Messrad ermittelt), Plakat „Von unserer Schule 1 km“\nOrt: ein ebenes Gelände auf dem Schulhof, etwa 50 m lang und 9 m breit, oder weniger Bahnen",
+  "notizen": "Didaktischer Schwerpunkt\n– 1 km wird aus dem eigenen Körper greifbar: 10 mal 100 m. Die Stützpunkte sind eigene Werte, keine auswendig gelernten.\n– Komma-Schreibweise nur bei den Erweitertaufgaben.\n\nVorbereitung\n– Vorher Bahnen und Fußwege prüfen. Die Fußwege auf volle 100 m runden.\n– Streifen: am Maßstab des Plans 1 km abtragen, zum Beispiel bei 1 : 10 000 genau 10 cm.\n– Ist kein Platz für 6 Bahnen, teilen sich je 2 Teams eine Bahn und gehen nacheinander.\n\nBeispielrechnung\n– 100 m: 84 Doppelschritte, 80 Sekunden.\n– 1 km: 840 Doppelschritte, 800 Sekunden = 13 Minuten 20 Sekunden.\n– 400 m: 320 Sekunden, etwa 5 Minuten.\n\nDifferenzierung\n– Basis: bei der Strecke die Markierungen übernehmen, in der Tabelle Stück für Stück weiterzählen.\n– Erweitert: Abweichung der Nachbarbahn angeben, Teilstrecken in m und km, Luftlinie erklären.\n– Alle gehen selbst und rechnen mit den eigenen Werten.\n\nWenn die Zeit knapp wird\n– Nur 4 Bahnen oder die Bahnen schon vorher abstecken. Beim Gehen nur ein Versuch.\n\nSicherheit\n– Nur auf dem abgesperrten Schulgelände, nicht an Zufahrten. Gehen, nicht rennen. Wetterfeste Kleidung, bei Glätte verschieben.",
+  "sachanalyse": "Stützpunkt Kilometer\n– Ein Ort in passender Entfernung von der Schule dient als Stützpunkt für 1 km, zu Fuß sind das ungefähr 15 Minuten [[pkemila4]]\n– Stützpunktvorstellungen entstehen aus eigenen Messerfahrungen und sind deshalb bei jedem etwas anders [[pkemila4]]\n– Schrittlängen unterscheiden sich von Kind zu Kind, die Repräsentanten werden deshalb gemeinsam geprüft [[pkemila4]]\n– Stützpunkte können in einem Größenbuch über die Grundschulzeit festgehalten werden [[pkepkgvu]]\n\nMessen und Schätzen\n– Beim Messen wird eine Einheit ohne Lücken und Überlappungen wiederholt abgetragen [[pkemila2]]\n– Schätzen ist gedankliches Vergleichen mit Stützpunkten und kein Raten [[pkepkmk]]\n– Ein Schätzergebnis verliert an Wert, wenn das genaue Ergebnis als besser erscheint [[pkemila4]]\n– Kinder vergleichen beim Thema Laufspuren ihre eigene Schrittlänge mit Angaben aus einem Text [[pkddinohinw 3]]\n\nRechnen mit Längen\n– Längen in verschiedenen Einheiten werden vor dem Rechnen in eine gemeinsame Einheit gebracht, zum Beispiel 2,4 km minus 620 m [[pkemila3]]\n– Je größer die Einheit, desto kleiner die Maßzahl [[pkemila5]]",
+  "lernvoraussetzungen": "Die Kinder messen mit dem Maßband in Metern und Zentimetern, rechnen mit Zahlen bis zur Million und kennen 1 km = 1000 m.",
+  "lv": {
+   "vw": [
+    {
+     "t": "ein Maßband am Nullpunkt anlegen und ablesen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "mit 10 und 100 multiplizieren",
+     "kb": "sach",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "im Team Aufgaben aufteilen und sich absprechen",
+     "kb": "selbst",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "Zahlen in eine Tabelle eintragen",
+     "kb": "methode",
+     "tz": [
+      2,
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Manche Kinder halten 1 km für viel kürzer oder länger, als es ist, weil sie nur Fahrten im Auto kennen."
+    },
+    {
+     "t": "Manche Kinder glauben, alle müssten für dieselbe Strecke dieselbe Schrittzahl haben.",
+     "b": [
+      "pkemila4"
+     ]
+    }
+   ],
+   "kons": [
+    {
+     "t": "Tabelle zum Weiterzählen in 100-m-Stücken für Basiskinder",
+     "art": "diff"
+    },
+    {
+     "t": "Teilstrecken in km mit Komma für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter Doppelschritt, typisch, Maßstabsstreifen klären",
+     "art": "sprache"
+    },
+    {
+     "t": "Bahnen, Stoppuhren und Ortspläne vorher vorbereiten",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann im Team auf dem Schulhof auf wenige Zentimeter genau eine 50-Meter-Strecke durch wiederholtes Anlegen eines 10-Meter-Maßbandes abstecken.",
+   "Der Schüler kann auf der 100 m langen Strecke sorgfältig und zweimal die eigenen Doppelschritte und die Gehzeit messen.",
+   "Der Schüler kann aus den Werten für 100 m rechnerisch richtig Schrittzahl und Gehzeit für 1 km berechnen.",
+   "Der Schüler kann auf dem Ortsplan mit dem 1-km-Streifen überprüfen, ob das am Anfang genannte Ziel wirklich etwa 1 km entfernt ist.",
+   "Der Schüler kann für den Aushang verständlich für jüngere Kinder eine Entfernungsangabe mit Metern und Gehzeit formulieren."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Mein Kilometer",
+   "s": {
+    "titel": "Wie weit ist 1 Kilometer?",
+    "groesse": 13,
+    "lin": "k5"
+   },
+   "bs": [
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Mein 1-km-Tipp: So weit ist es bis",
+       ""
+      ]
+     ],
+     "zl": 1,
+     "sp": 2,
+     "kopf": false,
+     "zh": 10,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle"
+    },
+    {
+     "typ": "text",
+     "text": "**Mein 100-m-Gang** (50 m hin und 50 m zurück)"
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "",
+       "Doppelschritte",
+       "Sekunden"
+      ],
+      [
+       "Versuch 1",
+       "",
+       ""
+      ],
+      [
+       "Versuch 2",
+       "",
+       ""
+      ],
+      [
+       "typisch",
+       "",
+       ""
+      ]
+     ],
+     "zl": 4,
+     "sp": 3,
+     "kopf": true,
+     "zh": 9,
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle"
+    },
+    {
+     "typ": "text",
+     "text": "**Von 100 m zu 1 km:** 1 Minute hat 60 Sekunden."
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Stücke zu 100 m",
+       "Meter",
+       "Doppelschritte",
+       "Sekunden"
+      ],
+      [
+       "1",
+       "100",
+       "",
+       ""
+      ],
+      [
+       "2",
+       "[200]",
+       "",
+       ""
+      ],
+      [
+       "3",
+       "[300]",
+       "",
+       ""
+      ],
+      [
+       "5",
+       "[500]",
+       "",
+       ""
+      ],
+      [
+       "10",
+       "[1000]",
+       "",
+       ""
+      ]
+     ],
+     "zl": 6,
+     "sp": 4,
+     "kopf": true,
+     "zh": 9,
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Für 1 km brauche ich etwa wie viele Minuten?",
+     "loesung": "Zum Beispiel: 800 Sekunden sind 13 Minuten 20 Sekunden, also etwa 13 Minuten.",
+     "niveau": 1,
+     "z": 2,
+     "lin": ""
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Zum Sportplatz sind es 650 m, von dort zum Park noch 700 m. Wie weit ist der ganze Weg? Schreibe in m und in km mit Komma.",
+     "loesung": "650 m + 700 m = 1350 m = 1,35 km",
+     "niveau": 2,
+     "z": 2,
+     "lin": ""
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Warum ist der 1-km-Streifen auf dem Plan kürzer als dein Fußweg zum Ziel?",
+     "loesung": "Der Streifen geht gerade, der Weg macht Kurven und Umwege um Häuser.",
+     "niveau": 3,
+     "z": 2,
+     "lin": ""
+    }
+   ]
+  }
+ ]
+}

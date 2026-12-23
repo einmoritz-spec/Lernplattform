@@ -1,0 +1,461 @@
+{
+ "thema": "werken/bohren-nageln-leimen",
+ "titel": "Warum muss das Holztier in der Zwinge warten?",
+ "kurz": "Die Kinder vergleichen drei Leimproben, leiten die Leimschritte ab und bauen aus Holzresten ein Tier, das über Nacht in der Zwinge abbindet.",
+ "klasse": "2",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Holzteile nach einer Arbeitsfolge mit Holzleim verbinden und die Verbindung prüfen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-we-2",
+    "t": "ausgeführte Arbeitsschritte kontrollieren und Fehler korrigieren."
+   }
+  },
+  "kinderziel": "Ich leime ein Tier so, dass es zusammenbleibt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an drei vorbereiteten Leimproben",
+     "mass": "nach Ziehen und Anschauen mit eigenen Worten",
+     "inhalt": "die Unterschiede der Verbindungen",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "daw": "erkunden",
+    "diff": {
+     "an": true,
+     "basis": "mit den Wörtern fest, lose und schief zum Zeigen",
+     "erw": "mit einer Vermutung, woran es bei jeder Probe liegt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit dem Blatt „So leimst du“",
+     "mass": "in der richtigen Reihenfolge",
+     "inhalt": "die vier Leimschritte",
+     "op": "ordnen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "daw": "planen",
+    "diff": {
+     "an": true,
+     "basis": "mit den vier Bildern und Wörtern",
+     "erw": "mit einem eigenen Satz, warum das Warten am Schluss kommt"
+    },
+    "quelle": {
+     "id": "th26-we-2",
+     "t": "einen Arbeitsplan zunächst mit Hilfe, dann zunehmend selbstständig ordnen:"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Trockenbau aus Holzresten",
+     "mass": "standfest",
+     "inhalt": "ein Tier mit sichtbar markierten Leimstellen",
+     "op": "entwerfen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "II",
+    "daw": "planen",
+    "diff": {
+     "an": true,
+     "basis": "mit drei großen Teilen und breiten Leimflächen",
+     "erw": "mit fünf Teilen und einer festgelegten Spannreihenfolge"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "zu zweit mit Holzleim und Zwinge",
+     "mass": "sachgerecht und sparsam",
+     "inhalt": "die Teile des eigenen Tieres",
+     "op": "verbinden"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "daw": "ausfuehren",
+    "diff": {
+     "an": true,
+     "basis": "mit einer Zwinge für die Reihe aus Füßen, Rumpf und Kopf",
+     "erw": "mit zwei Zwingen nacheinander für Seitenteile und Reihe"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am eigenen eingespannten Tier und an den Leimproben",
+     "mass": "in einem Satz mit „weil“",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum eine Leimverbindung Druck und Ruhe braucht"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "daw": "praesentieren",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Mein Tier muss warten, weil …“",
+     "erw": "mit dem Vergleich zu allen drei Proben"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Drei Leimproben",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Versuch",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt drei am Vortag geleimte Klotzpaare hin: A dicker Leimklecks, nur aufgelegt. B ein winziger Punkt, nur aufgelegt. C dünn auf der ganzen Fläche, mit Zwinge gespannt. Sagt noch nichts dazu.\nFragt: „Alle wurden gestern geleimt. Welche hält? Vermutet.“\nLässt für jede Probe zwei Kinder vorsichtig ziehen. Fragt: „Was seht und spürt ihr?“\nVerrät erst jetzt, wie jede Probe gemacht wurde.\nFragt: „Was hat C bekommen, was die anderen nicht hatten?“",
+    "kinder": "Betrachten und vermuten, zum Beispiel „Die mit viel Leim“.\nZiehen und berichten: „A ist verrutscht, da klebt Leim an der Seite.“ „B geht ab.“ „C bleibt fest und gerade.“\nVergleichen Vermutung und Ergebnis.\nAntworten: „Wenig Leim überall und die Zwinge.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "3 Klotzpaare A, B, C mit Buchstaben"
+     }
+    ],
+    "kommentar": "Die verbreitete Vermutung „viel hilft viel“ trifft auf einen Gegenstand, den die Kinder anfassen können. Aus dem Vergleich entstehen die Regeln, sie werden nicht vorgegeben."
+   },
+   {
+    "phase": "Leimregel als Bildfolge",
+    "min": 10,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Verteilt das Blatt und liest die vier Wörter mit den Kindern: streichen, drücken, spannen, warten.\nFragt: „Was macht ihr zuerst?“ und lässt nummerieren.\nMacht die vier Schritte an einem Klotzpaar vor: Leim dünn mit dem Finger oder Pinsel verstreichen, Teile andrücken, Zwinge anlegen, nicht mehr bewegen.\nZeigt die Zwinge: „Die Schiene liegt unten auf dem Tisch. Ein Kind hält, eins dreht.“\nLässt jedes Paar die Zwinge einmal trocken an zwei Klötzen üben.",
+    "kinder": "Lesen die Wörter mit.\nNummerieren die Bilder und vergleichen mit dem Partnerkind.\nSchauen zu und sagen die Schritte mit.\nSpannen zu zweit zwei Klötze ohne Leim und lösen sie wieder.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar 1 Zwinge und 2 Klötze"
+     }
+    ],
+    "kommentar": "Die Reihenfolge wird vor dem Leimen gesichert, denn danach lässt sich nichts mehr in Ruhe nachfragen. Das Spannen ohne Leim nimmt der schwierigsten Bewegung den Zeitdruck.",
+    "auftrag": [
+     "10 Minuten",
+     "Nummeriere die vier Leimschritte.",
+     "Allein, dann Vergleich zu zweit",
+     "Bilder und Wörter, Vormachen",
+     "Fertig, wenn alle vier Kästen eine Zahl haben.",
+     "Vergleicht eure Zahlen.",
+     "Blatt, oberer Teil"
+    ]
+   },
+   {
+    "phase": "Mein Tier trocken bauen",
+    "min": 20,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Stellt je Tischgruppe eine Kiste mit Holzresten hin und zeigt ein Beispiel: breite Fußplatte, Rumpfklotz, Kopfklotz.\nSagt: „Erst ohne Leim legen. Wo sich zwei Teile berühren, muss es flach auf flach sein.“\nErklärt Basis: drei große Teile. Erweitert: fünf Teile, mit Flügeln oder Ohren an den Seiten. „Was spannt ihr zuerst?“\nGeht herum, fragt: „Wackelt dein Tier schon ohne Leim? Wo ist die Fläche zu klein?“\nLässt die Berührflächen mit Bleistift umfahren und im Blatt zeichnen, Leimstellen rot.",
+    "kinder": "Wählen Teile und legen ein Tier.\nTauschen wacklige Teile gegen flache.\nEntscheiden sich für drei oder fünf Teile und geben die Reihenfolge an, etwa „erst die Flügel, dann Kopf und Füße“.\nUmfahren die Flächen am Holz und zeichnen ihr Tier.\nWer früher fertig ist, malt dem Tier auf dem Blatt ein Zuhause.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Kisten mit Fußplatten, Klötzen, Leistenstücken mit glatten Flächen"
+     },
+     {
+      "typ": "frei",
+      "name": "rote Stifte, Bleistifte"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Beim Legen zeigt sich ohne Folgen, ob die Flächen passen. Die umfahrenen Umrisse sagen später, wohin der Leim gehört.",
+    "auftrag": [
+     "20 Minuten",
+     "Lege dein Tier ohne Leim und zeichne es.",
+     "Allein, das Partnerkind berät",
+     "Beispieltier, Blatt",
+     "Fertig, wenn das Tier steht und die Leimstellen rot sind.",
+     "Das Partnerkind tippt dein Tier vorsichtig an.",
+     "Trockenmodell und Zeichnung"
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Menschenzwinge",
+    "min": 5,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [],
+    "lehrer": "Sagt an: „Legt die Handflächen aneinander. Lose: Sie wackeln. Drücken: Sie liegen fest. Spannen: Finger verschränken. Warten: ganz still, bis ich bis zehn gezählt habe.“\nRuft die vier Wörter durcheinander.",
+    "kinder": "Machen die Bewegungen zu zweit oder allein und halten beim Warten still.",
+    "medien": [],
+    "kommentar": "Lockerung nach dem Sitzen, die vier Schritte werden dabei noch einmal in Bewegung wiederholt."
+   },
+   {
+    "phase": "Leimen und Spannen",
+    "min": 25,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Gibt je Tisch Backpapier, Leimflaschen und Zwingen mit zwei Pappstücken als Schutz aus.\nSagt: „Nacheinander. Erst dein Tier mit zwei Kindern, dann das andere.“\nAchtet darauf: Leim nur auf die roten Stellen, dünn verstreichen, Teile liegend in die Zwinge, Schiene unten, Pappe zwischen Backe und Holz.\nFragt: „Ist etwas verrutscht? Wie weit drehst du noch?“ Fest, aber nicht mit ganzer Kraft.\nZeigt Basisgruppen das Spannen in einer Reihe, hilft Erweitert bei der zweiten Zwinge.",
+    "kinder": "Legen die Teile in der Reihenfolge bereit.\nStreichen dünn Leim auf, drücken die Teile zusammen und zählen bis zehn.\nEin Kind hält Tier und Pappen, das andere dreht. Dann wird getauscht.\nWischen herausgequollenen Leim mit dem feuchten Lappen ab.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Kind 1 Zwinge (Erweitert 2), 2 Pappstücke, Backpapier, Holzleim, feuchter Lappen"
+     }
+    ],
+    "kommentar": "Jedes Kind leimt sein eigenes Tier, braucht aber zwei Hände mehr. So hat jedes Kind beide Rollen. Die liegende Reihe verhindert, dass ein Turm beim Spannen umkippt.",
+    "auftrag": [
+     "25 Minuten",
+     "Leime dein Tier in vier Schritten und spanne es ein.",
+     "Zu zweit, jedes Tier nacheinander",
+     "Bildfolge, rote Leimstellen",
+     "Fertig, wenn alle Teile gerade in der Zwinge liegen.",
+     "Das Partnerkind prüft: Ist etwas verrutscht?",
+     "Eingespanntes Holztier"
+    ]
+   },
+   {
+    "phase": "Schlafplatz und Aufräumen",
+    "min": 10,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     5
+    ],
+    "lehrer": "Zeigt das Regal: „Hier schlafen die Tiere bis morgen.“\nTeilt Schlafschilder aus: Name und „Bitte nicht anfassen“ steht schon halb da, der Name wird ergänzt.\nVerteilt Dienste: Leim zudrehen, Lappen auswaschen, Reste sortieren, Tisch wischen.\nTrägt mit den Kindern die Tiere samt Backpapier und Zwinge hin.",
+    "kinder": "Schreiben ihren Namen aufs Schild.\nTragen ihr Tier mit zwei Händen, ohne die Zwinge zu lösen.\nErledigen den Dienst und waschen die Hände.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "24 Schlafschilder, Regalfläche, Eimer, Lappen"
+     }
+    ],
+    "kommentar": "Das Ruhen ist ein Arbeitsschritt und bekommt einen sichtbaren Ort. So wird Warten nicht als Ende der Arbeit erlebt."
+   },
+   {
+    "phase": "Reflexion: Warum warten?",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     5
+    ],
+    "lehrer": "Zeigt noch einmal A, B und C. Fragt: „Ein Kind will sein Tier jetzt gleich mitnehmen. Was sagst du?“\nLässt den Satz vervollständigen: „Mein Tier muss warten, weil …“\nFragt: „Welcher Schritt war am schwersten?“\nDaumenprobe: „Ich kann die vier Leimschritte nennen.“\nKündigt die Wackelprobe an: Morgen Zwinge lösen, sanft wackeln, auf dem Blatt ankreuzen.",
+    "kinder": "Begründen: „Der Leim ist noch nicht fest. Wenn man wackelt, verrutscht es.“\nErgänzen den Satz.\nNennen ihren Schritt, oft das Spannen.\nZeigen den Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "die drei Leimproben"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Die Begründung verbindet die Proben vom Anfang mit dem eigenen Werkstück. Die Wackelprobe am Folgetag gibt jedem Kind eine ehrliche Rückmeldung."
+   }
+  ],
+  "material": "Leimproben (am Vortag): 3 Klotzpaare mit glatten Flächen, beschriftet A, B, C, dazu je ein Ersatzpaar\nFür jedes Kind: Blatt „Mein Holztier“, rote Stifte, Bleistift, Schlafschild (Karte mit „Bitte nicht anfassen“ und Namenszeile), 1 Leim- oder Klemmzwinge (Erweitert: 2), 2 Pappstücke als Zulage, 1 Stück Backpapier\nJe Tischgruppe: Kiste mit Holzresten mit glatten, rechtwinkligen Flächen (Fußplatten etwa 10 × 4 × 2 cm, Rumpfklötze 8 × 4 × 4 cm, Kopfklötze 4 × 4 × 3 cm, Seitenteile 5 × 3 × 1 cm), 2 Flaschen Holzleim (lösemittelfrei), feuchter Lappen, Übungsklötze je Paar\nGesamt: etwa 32 Zwingen, Holzreste für 24 Tiere und Ersatz\nVorher ausprobieren: Probe B muss sich von Hand lösen lassen, C darf sich nicht lösen, A soll verrutscht sein und herausgequollenen Leim zeigen. Reihe aus drei Teilen und die Seitenteile einmal selbst spannen. Reichen die Zwingen nicht, baut je ein Paar gemeinsam ein Tier.",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine Leimverbindung braucht passende Flächen, dünnen Leim, Druck und Ruhe. Hämmern, Schrauben und Bohren kommen nicht vor.\n– Das Tier ist frei gestaltet. Bewertet wird, ob es hält, nicht, wie es aussieht.\nDie Leimproben\n– A: dicker Klecks, Teile nur aufgelegt. B: kleiner Punkt, nur aufgelegt. C: dünn auf der ganzen Fläche, in der Zwinge.\n– Hält A wider Erwarten, gilt trotzdem der Vergleich: schief, Leim an den Seiten, lange feucht.\nSpannen\n– Teile liegen als Reihe: Fußplatte, Rumpf, Kopf. Die Schiene liegt unten.\n– Erweitert: Vorschlag „erst Seitenteile und Rumpf spannen, dann Fußplatte und Kopf quer dazu“. Andere Wege, die vorher trocken klappen, sind richtig.\nDifferenzierung\n– Basis: drei große Teile, eine Zwinge, Satzanfang zum Begründen.\n– Erweitert: fünf Teile, zwei Zwingen, eigene Reihenfolge des Spannens.\n– Sprache: Die vier Wörter hängen mit den Bildern an der Tafel.\nSicherheit\n– Finger nicht zwischen die Backen der Zwinge. Zwinge mit zwei Händen tragen.\n– Nur Holzleim auf Wasserbasis, nicht in den Mund oder die Augen, nach der Arbeit Hände waschen.\n– Holzreste ohne Splitter und ohne Nägel aussuchen.\nWenn die Zeit knapp wird\n– Die Zeichnung auf drei Striche und rote Leimstellen kürzen.\n– Die Regalwege bündeln: Ein Kind je Tisch trägt die Schilder, die Tiere bleiben bis zum Schluss am Platz.",
+  "sachanalyse": "Spannen beim Leimen\n– Kleine geleimte Teile bleiben in der Zwinge, bis der Kleber abgebunden hat [[lihhwz]] [[swk 40]]\n– Die Metallschiene der Zwinge soll beim Spannen nach unten zeigen [[lihhwz]] [[swk 40]]\n– Zu zweit gelingt es besser: Backen weit zusammenschieben, dann festdrehen oder den Hebel umlegen [[lihhwz]] [[swk 40]]\n– Zwingen aus Holz drücken schwächer. Die Metallschienen sollen sauber und ohne Fett sein [[lihhwz]] [[swk 40]]\n– Leim- oder Klemmzwingen eignen sich für kleine Teile, Schraubzwingen für einzelne Werkstückteile [[swk 39–43]]\nLeimen in Werkaufgaben\n– Beim Wasserrad der Handreichung werden Teile mit Unterlage, Holzleim, Pinsel und Schraubzwingen verbunden [[swk 22]]\n– Vor dem Verbinden stehen dort beim Kraftwerksbau das Prüfen des Materials und das Schleifen der Kanten [[swk 26]]\n– An der Station zur Fügbarkeit liegen neben Holzleim und Zwingen auch Alleskleber und Heißklebepistole, bei Klebstoffen ist die Gefahrstoffverordnung zu beachten [[swk 28]]",
+  "lernvoraussetzungen": "Die Kinder haben mit Klebestift Papier geklebt und erwarten, dass Klebstoff sofort hält. Sie arbeiten zu zweit nach wenigen klaren Schritten.",
+  "lv": {
+   "vw": [
+    {
+     "t": "vier kurze Wörter lesen und Bildern zuordnen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "wissen, dass Klebstoff trocknen muss oder dies vermuten",
+     "kb": "sach",
+     "tz": [
+      1,
+      5
+     ]
+    },
+    {
+     "t": "sich beim Halten und Drehen abwechseln",
+     "kb": "selbst",
+     "tz": [
+      4
+     ]
+    },
+    {
+     "t": "Flächen mit dem Stift umfahren",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Viel Leim hält am besten."
+    },
+    {
+     "t": "Sobald die Teile aneinanderkleben, ist man fertig."
+    },
+    {
+     "t": "Die Zwinge muss man so fest drehen wie möglich."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Teile für drei und für fünf Teile in getrennten Kisten anbieten",
+     "art": "diff"
+    },
+    {
+     "t": "Satzanfang und Partnerhilfe beim Spannen für unsichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Leimproben am Vortag herstellen und Zwingen zählen",
+     "art": "material"
+    },
+    {
+     "t": "Wörter Zwinge, spannen, abbinden mit Gegenstand einführen",
+     "art": "sprache"
+    },
+    {
+     "t": "Regal für die ruhenden Tiere frei räumen und Blatt für die Wackelprobe bereitlegen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können an drei vorbereiteten Leimproben nach Ziehen und Anschauen mit eigenen Worten die Unterschiede der Verbindungen beschreiben.",
+   "Die Schülerinnen und Schüler können mit dem Blatt „So leimst du“ in der richtigen Reihenfolge die vier Leimschritte ordnen.",
+   "Die Schülerinnen und Schüler können beim Trockenbau aus Holzresten standfest ein Tier mit sichtbar markierten Leimstellen entwerfen.",
+   "Die Schülerinnen und Schüler können zu zweit mit Holzleim und Zwinge sachgerecht und sparsam die Teile des eigenen Tieres verbinden.",
+   "Die Schülerinnen und Schüler können am eigenen eingespannten Tier und an den Leimproben in einem Satz mit „weil“ begründen, warum eine Leimverbindung Druck und Ruhe braucht."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Leimplan",
+   "s": {
+    "titel": "Mein Holztier: So leimst du",
+    "groesse": 15,
+    "lin": "2"
+   },
+   "bs": [
+    {
+     "typ": "aufgabe",
+     "anw": "Was kommt zuerst? Schreibe 1, 2, 3, 4 in die Kästen.",
+     "loesung": "streichen 1, drücken 2, spannen 3, warten 4",
+     "niveau": 0,
+     "z": 0,
+     "lin": ""
+    },
+    {
+     "typ": "bild",
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20660%20204%22%20width=%22660%22%20height=%22204%22%20font-family=%22Arial,%20sans-serif%22%3E%3Crect%20x=%224%22%20y=%224%22%20width=%22157%22%20height=%22196%22%20rx=%228%22%20fill=%22%23fff%22%20stroke=%22%23888%22%20stroke-width=%222%22/%3E%3Cg%20transform=%22translate%280,0%29%22%3E%3Crect%20x=%2252%22%20y=%2262%22%20width=%2260%22%20height=%2234%22%20rx=%220%22%20fill=%22%23d9b98a%22%20stroke=%22%23333%22%20stroke-width=%222%22/%3E%3Crect%20x=%2234%22%20y=%2254%22%20width=%2214%22%20height=%2250%22%20rx=%220%22%20fill=%22%23777%22%20stroke=%22%23333%22%20stroke-width=%222%22/%3E%3Crect%20x=%22116%22%20y=%2254%22%20width=%2214%22%20height=%2250%22%20rx=%220%22%20fill=%22%23777%22%20stroke=%22%23333%22%20stroke-width=%222%22/%3E%3Crect%20x=%2220%22%20y=%22104%22%20width=%22125%22%20height=%228%22%20rx=%220%22%20fill=%22%23aaa%22%20stroke=%22%23333%22%20stroke-width=%222%22/%3E%3Crect%20x=%22130%22%20y=%2270%22%20width=%2222%22%20height=%2216%22%20rx=%220%22%20fill=%22%23c33%22%20stroke=%22%23333%22%20stroke-width=%222%22/%3E%3C/g%3E%3Ctext%20x=%2282%22%20y=%22144%22%20font-size=%2219%22%20text-anchor=%22middle%22%20fill=%22%23222%22%20font-weight=%22bold%22%3Espannen%3C/text%3E%3Crect%20x=%2262%22%20y=%22156%22%20width=%2240%22%20height=%2236%22%20rx=%220%22%20fill=%22%23fff%22%20stroke=%22%23333%22%20stroke-width=%222.5%22/%3E%3Crect%20x=%22169%22%20y=%224%22%20width=%22157%22%20height=%22196%22%20rx=%228%22%20fill=%22%23fff%22%20stroke=%22%23888%22%20stroke-width=%222%22/%3E%3Cg%20transform=%22translate%28165,0%29%22%3E%3Crect%20x=%2230%22%20y=%2284%22%20width=%22105%22%20height=%2234%22%20rx=%220%22%20fill=%22%23d9b98a%22%20stroke=%22%23333%22%20stroke-width=%222%22/%3E%3Crect%20x=%2236%22%20y=%2280%22%20width=%2266%22%20height=%225%22%20rx=%220%22%20fill=%22%23fff%22%20stroke=%22%23333%22%20stroke-width=%221.5%22/%3E%3Crect%20x=%2296%22%20y=%2244%22%20width=%2212%22%20height=%2238%22%20rx=%220%22%20fill=%22%23555%22%20stroke=%22%23333%22%20stroke-width=%222%22/%3E%3Crect%20x=%2290%22%20y=%2270%22%20width=%2224%22%20height=%2212%22%20rx=%220%22%20fill=%22%23999%22%20stroke=%22%23333%22%20stroke-width=%222%22/%3E%3Ctext%20x=%2282%22%20y=%2234%22%20font-size=%2214%22%20text-anchor=%22middle%22%20fill=%22%23222%22%3Ed%C3%BCnn%3C/text%3E%3C/g%3E%3Ctext%20x=%22247%22%20y=%22144%22%20font-size=%2219%22%20text-anchor=%22middle%22%20fill=%22%23222%22%20font-weight=%22bold%22%3Estreichen%3C/text%3E%3Crect%20x=%22227%22%20y=%22156%22%20width=%2240%22%20height=%2236%22%20rx=%220%22%20fill=%22%23fff%22%20stroke=%22%23333%22%20stroke-width=%222.5%22/%3E%3Crect%20x=%22334%22%20y=%224%22%20width=%22157%22%20height=%22196%22%20rx=%228%22%20fill=%22%23fff%22%20stroke=%22%23888%22%20stroke-width=%222%22/%3E%3Cg%20transform=%22translate%28330,0%29%22%3E%3Crect%20x=%2248%22%20y=%2266%22%20width=%2268%22%20height=%2226%22%20rx=%220%22%20fill=%22%23d9b98a%22%20stroke=%22%23333%22%20stroke-width=%222%22/%3E%3Crect%20x=%2248%22%20y=%2292%22%20width=%2268%22%20height=%2226%22%20rx=%220%22%20fill=%22%23d9b98a%22%20stroke=%22%23333%22%20stroke-width=%222%22/%3E%3Cline%20x1=%2282%22%20y1=%2226%22%20x2=%2282%22%20y2=%2258%22%20stroke=%22%23333%22%20stroke-width=%227%22%20stroke-linecap=%22round%22/%3E%3Cpath%20d=%22M70%2048%20L82%2062%20L94%2048%22%20fill=%22none%22%20stroke=%22%23333%22%20stroke-width=%226%22/%3E%3Cline%20x1=%2220%22%20y1=%22122%22%20x2=%22145%22%20y2=%22122%22%20stroke=%22%23333%22%20stroke-width=%223%22%20stroke-linecap=%22round%22/%3E%3C/g%3E%3Ctext%20x=%22412%22%20y=%22144%22%20font-size=%2219%22%20text-anchor=%22middle%22%20fill=%22%23222%22%20font-weight=%22bold%22%3Edr%C3%BCcken%3C/text%3E%3Crect%20x=%22392%22%20y=%22156%22%20width=%2240%22%20height=%2236%22%20rx=%220%22%20fill=%22%23fff%22%20stroke=%22%23333%22%20stroke-width=%222.5%22/%3E%3Crect%20x=%22499%22%20y=%224%22%20width=%22157%22%20height=%22196%22%20rx=%228%22%20fill=%22%23fff%22%20stroke=%22%23888%22%20stroke-width=%222%22/%3E%3Cg%20transform=%22translate%28495,0%29%22%3E%3Ccircle%20cx=%2282%22%20cy=%2270%22%20r=%2242%22%20fill=%22%23fff%22%20stroke=%22%23333%22%20stroke-width=%222%22/%3E%3Cline%20x1=%2282%22%20y1=%2270%22%20x2=%2282%22%20y2=%2240%22%20stroke=%22%23333%22%20stroke-width=%224%22%20stroke-linecap=%22round%22/%3E%3Cline%20x1=%2282%22%20y1=%2270%22%20x2=%22104%22%20y2=%2270%22%20stroke=%22%23333%22%20stroke-width=%224%22%20stroke-linecap=%22round%22/%3E%3Ctext%20x=%2282%22%20y=%22124%22%20font-size=%2216%22%20text-anchor=%22middle%22%20fill=%22%23222%22%3Ez%20z%20z%3C/text%3E%3C/g%3E%3Ctext%20x=%22577%22%20y=%22144%22%20font-size=%2219%22%20text-anchor=%22middle%22%20fill=%22%23222%22%20font-weight=%22bold%22%3Ewarten%3C/text%3E%3Crect%20x=%22557%22%20y=%22156%22%20width=%2240%22%20height=%2236%22%20rx=%220%22%20fill=%22%23fff%22%20stroke=%22%23333%22%20stroke-width=%222.5%22/%3E%3C/svg%3E",
+     "ratio": 0.309,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": ""
+    },
+    {
+     "typ": "bild",
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20660%20420%22%20width=%22660%22%20height=%22420%22%20font-family=%22Arial,%20sans-serif%22%3E%3Crect%20x=%224%22%20y=%224%22%20width=%22652%22%20height=%22412%22%20rx=%228%22%20fill=%22%23fff%22%20stroke=%22%23888%22%20stroke-width=%222%22/%3E%3Ctext%20x=%2220%22%20y=%2232%22%20font-size=%2220%22%20text-anchor=%22start%22%20fill=%22%23222%22%3EZeichne%20dein%20Tier.%20Male%20die%20Leimstellen%20rot.%3C/text%3E%3C/svg%3E",
+     "ratio": 0.636,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": ""
+    },
+    {
+     "typ": "bild",
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20660%20108%22%20width=%22660%22%20height=%22108%22%20font-family=%22Arial,%20sans-serif%22%3E%3Crect%20x=%224%22%20y=%224%22%20width=%22652%22%20height=%22100%22%20rx=%228%22%20fill=%22%23fff%22%20stroke=%22%23888%22%20stroke-width=%222%22/%3E%3Ctext%20x=%2220%22%20y=%2234%22%20font-size=%2220%22%20text-anchor=%22start%22%20fill=%22%23222%22%20font-weight=%22bold%22%3EWackelprobe%20am%20n%C3%A4chsten%20Tag:%20Kreuze%20an.%3C/text%3E%3Crect%20x=%2224%22%20y=%2256%22%20width=%2228%22%20height=%2228%22%20rx=%220%22%20fill=%22none%22%20stroke=%22%23333%22%20stroke-width=%222%22/%3E%3Ctext%20x=%2264%22%20y=%2278%22%20font-size=%2220%22%20text-anchor=%22start%22%20fill=%22%23222%22%3EMein%20Tier%20h%C3%A4lt.%3C/text%3E%3Crect%20x=%22330%22%20y=%2256%22%20width=%2228%22%20height=%2228%22%20rx=%220%22%20fill=%22none%22%20stroke=%22%23333%22%20stroke-width=%222%22/%3E%3Ctext%20x=%22370%22%20y=%2278%22%20font-size=%2220%22%20text-anchor=%22start%22%20fill=%22%23222%22%3EEin%20Teil%20wackelt.%3C/text%3E%3C/svg%3E",
+     "ratio": 0.164,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": ""
+    }
+   ]
+  }
+ ]
+}

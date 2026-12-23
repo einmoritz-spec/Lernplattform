@@ -1,0 +1,571 @@
+{
+ "thema": "schulgarten/aussaat-keimung",
+ "titel": "Wann müssen wir säen, um noch vor dem Abschied zu ernten?",
+ "kurz": "Die Kinder rechnen vom Abschiedsfest rückwärts, legen Wochenstreifen auf einen Zeitstrahl und planen, wann die Klasse was sät.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "quellenThemen": [
+  "schulgarten/gemueseanbau"
+ ],
+ "plan": {
+  "grobziel": "eine Anbauplanung mit Aussaatterminen erstellen, die Kulturdauer, Frost und Ferien berücksichtigt",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-sg-4",
+    "t": "eine Anbauplanung unter Beachtung von Mischkultur und Fruchtfolge erstellen"
+   }
+  },
+  "kinderziel": "Heute rechnen wir aus, wann wir spätestens säen müssen, damit wir beim Fest ernten können.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit den Angaben der Samentüten",
+     "mass": "richtig",
+     "inhalt": "die Tage bis zur Ernte in Wochen",
+     "op": "umrechnen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit der Siebener-Reihe auf der Hilfekarte",
+     "erw": "auch für Angaben, die als Spanne auf echten Tüten stehen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Wochenstreifen auf dem Zeitstrahl",
+     "mass": "vom Festtag aus rückwärts",
+     "inhalt": "für jedes Gemüse die späteste Aussaatwoche",
+     "op": "bestimmen"
+    },
+    "th": [
+     "methode",
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit zwei fertig geschnittenen Streifen für Radieschen und Pflücksalat",
+     "erw": "mit selbst abgemessenen Streifen und zusätzlich zwei Staffelsaaten oder den Schritten der Tomate"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Rechenkonferenz",
+     "mass": "nachvollziehbar",
+     "inhalt": "den Weg zu einem Aussaattermin",
+     "op": "erklären"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den Satzanfängen „Wir brauchen … Wochen“ und „Wir zählen vom Fest zurück“",
+     "erw": "mit einer Begründung zu Frost und frühestem Termin"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Beispiel von Kürbis und Tomate",
+     "mass": "mit Zahlen",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "ob die Ernte bis zum Fest gelingen kann"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Vergleich von Streifenlänge und Zeitstrahl",
+     "erw": "mit Abwägen von Risiko, Wetter und Vorziehen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Schaffen wir das?",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Stummer Impuls",
+     "Blitzlicht"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Zeigt an der Tafel: „Abschiedsfest am 5. Juli. Wir wollen etwas aus unserem Garten essen. Heute ist der 1. März.“ Legt eine Radieschentüte, eine Tomatentüte und eine Kürbistüte dazu.\nFragt: „Reicht die Zeit für Radieschen, Tomaten und Kürbis? Tippt.“ Sammelt die Tipps in einer Tabelle mit ja, nein, vielleicht.\nFragt: „Was müsstet ihr wissen, um sicher zu sein?“\nSchreibt die Leitfrage an: Wann müssen wir spätestens säen? Zählt mit den Kindern die 18 Wochen am Kalender ab.",
+    "kinder": "Lesen den Auftrag und sehen sich die Tüten an.\nTippen mit Handzeichen und nennen Gründe, zum Beispiel „Kürbisse sieht man erst im Herbst“.\nAntworten: „wie lange sie wachsen“, „ob es draußen zu kalt ist“.\nZählen die Wochen mit.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "3 echte Samentüten (Radieschen, Tomate, Kürbis), Jahreskalender, Tafel"
+     }
+    ],
+    "kommentar": "Der Tipp macht eine Erwartung fest, die später an Zahlen geprüft wird. Die Frage nach dem Wissen lässt die Kinder selbst die Größen finden, mit denen sie rechnen müssen."
+   },
+   {
+    "phase": "Samentüten lesen",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden",
+     "Textarbeit"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Gibt jeder Gruppe zwei echte Samentüten und den Auftrag: „Sucht: Wann darf man säen? Drinnen oder draußen? Wie lange dauert es bis zur Ernte?“\nLässt auf Seite 2 des Blattes eine Tüte eintragen. Sammelt, wo die Angaben stehen. Fragt: „Auf zwei Tüten steht für dasselbe Gemüse etwas anderes. Warum?“\nTeilt den Aussaatfahrplan aus und sagt: „Damit alle gleich rechnen, nehmen wir diese Richtwerte.“ Klärt „frostempfindlich“ und „vorziehen“.\nRechnet eine Zeile gemeinsam: Radieschen, 56 Tage, 56 : 7 = 8 Wochen.",
+    "kinder": "Suchen die Angaben auf den Tüten, zeigen sie sich und tragen eine Tüte auf Seite 2 ein.\nNennen: „Sorte“, „Wetter“, „Richtwert“.\nLesen die Tabelle auf dem Blatt und fragen nach.\nRechnen mit und tragen die 8 ein.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "12 bis 14 echte Samentüten von Radieschen, Salat, Kohlrabi, Zuckererbse, Tomate, Kürbis"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Echte Tüten zeigen, wo ein Gärtner nachsieht. Die einheitlichen Richtwerte machen die Ergebnisse der Gruppen vergleichbar, ohne so zu tun, als sei die Zahl für jede Sorte fest."
+   },
+   {
+    "phase": "Rückwärts planen",
+    "min": 25,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Zeigt am großen Zeitstrahl: Jedes Kästchen ist eine Woche. „Der Streifen endet beim Fest. Wo er anfängt, müssen wir spätestens säen.“\nVerteilt je Gruppe Zeitstrahl und Papier. Die Gruppe misst die Streifen selbst: 2 cm je Woche.\nFragt in den Gruppen: „Darf man in dieser Woche schon säen? Schaut auf die Spalte ‚frühestens‘.“\nFragt Gruppen mit Vorsprung: „Warum säen wir Radieschen nicht schon heute?“\nGibt Erweitert-Aufgabe: zwei Staffelsaaten für Radieschen oder Säen, Abhärten, Auspflanzen für Tomaten eintragen.",
+    "kinder": "Hören zu und wiederholen die Regel: „vom Ende zurück“.\nVerteilen die Pflanzen, messen und schneiden Streifen, legen sie an Woche 18 an und lesen den Anfang ab.\nPrüfen: Kohlrabi Woche 6, also 12. April, nicht vor Woche 2.\nÜberlegen: „Dann sind sie lange vor dem Fest reif.“\nPlanen die Zusatzaufgabe und tragen sie ins Blatt ein.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 Zeitstrahl 0 bis 18 auf A3, Papierstreifen, Lineal, Schere, Hilfekarte Siebener-Reihe"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die Streifen machen aus „18 minus Wochen“ eine sichtbare Länge. Wer den Kürbisstreifen anlegt, sieht sofort, dass er nicht auf den Zeitstrahl passt, bevor er es als Zahl begründet.",
+    "auftrag": [
+     "25 Minuten",
+     "Rechnet, schneidet die Streifen und tragt die späteste Aussaatwoche ein.",
+     "In der Vierergruppe: messen, rechnen, legen, prüfen",
+     "Zeitstrahl, Blatt, Siebener-Reihe, fertige Streifen für Radieschen und Salat",
+     "Fertig, wenn alle sechs Zeilen ausgefüllt und begründet sind.",
+     "Vergleicht jeden Streifen mit der Rechnung.",
+     "Aussaatfahrplan"
+    ]
+   },
+   {
+    "phase": "Bewegungspause",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [],
+    "lehrer": "Sagt: „Ich nenne eine Woche, ihr zeigt: Ducken heißt Frost, Strecken heißt Draußen erlaubt.“ Nennt März, April, Ende Mai.",
+    "kinder": "Ducken oder strecken sich je nach Monat, lockern Arme und Beine.",
+    "medien": [],
+    "kommentar": "Die kurze Bewegung unterbricht das Rechnen und wiederholt nebenbei, dass Frostempfindliches erst ab Mitte Mai hinaus darf."
+   },
+   {
+    "phase": "Rechenkonferenz",
+    "min": 15,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Mathekonferenz"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Setzt je zwei Gruppen zusammen. Auftrag: „Vergleicht Zeile für Zeile. Wo ihr verschieden seid, erklärt ihr euren Weg mit den Streifen.“\nGibt die Streitfrage: „Tomate und Kürbis: ja, nein oder wackelt?“\nHört zu und notiert zwei Lösungswege, die vorgestellt werden sollen.",
+    "kinder": "Legen beide Zeitstrahle nebeneinander.\nErklären: „Wir haben 18 minus 17 gerechnet, das ist Woche 1.“\nPrüfen Fehler: Tage falsch geteilt, Streifen vom Anfang statt vom Ende gelegt.\nEinigen sich auf ein Urteil und schreiben den Grund auf.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "die Zeitstrahle mit Streifen"
+     }
+    ],
+    "kommentar": "Zwei Gruppen prüfen dieselben Zahlen. Unterschiede entstehen meist beim Zählen am Zeitstrahl und werden mit dem Streifen selbst geklärt, nicht durch die Lehrkraft.",
+    "auftrag": [
+     "15 Minuten",
+     "Vergleicht eure Fahrpläne und klärt Unterschiede.",
+     "Zwei Gruppen zusammen",
+     "Streifen, Satzanfänge an der Tafel",
+     "Fertig, wenn zu Tomate und Kürbis ein Urteil mit Grund steht.",
+     "Die Nachbargruppe wiederholt euren Weg.",
+     "Rechenkonferenz"
+    ]
+   },
+   {
+    "phase": "Unser Klassenfahrplan",
+    "min": 15,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Hängt den großen Zeitstrahl auf. Fragt nacheinander: „Wann säen wir Kohlrabi spätestens? Wer erklärt den Weg?“\nFragt: „Drei Gemüse passen ins Beet. Welche nehmen wir? Denkt an Ferien, Frost und Vorziehen.“ Lässt abstimmen.\nLässt die drei Gemüse, den Grund und die Sätermine auf Seite 2 festhalten, trägt die Termine ein und prüft mit dem Schulkalender: „Liegt einer in den Ferien?“\nFragt nach Sätermin-Paten und schreibt zwei Namen an jeden Termin.",
+    "kinder": "Nennen Termin und Weg.\nSchlagen vor und begründen, zum Beispiel „Radieschen und Salat sind sicher, Kohlrabi ziehen wir vor“.\nVerschieben bei Ferien auf den Schultag davor oder danach und prüfen, ob es noch reicht.\nMelden sich als Paten und notieren ihren Termin.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "großer Zeitstrahl, Magnetstreifen, Schulkalender mit Ferien"
+     }
+    ],
+    "kommentar": "Aus Rechenergebnissen wird eine Entscheidung mit Folgen. Ferien und Frost stehen oft gegen die reine Rechnung und müssen abgewogen werden."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "ea",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Exit-Ticket",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Kommt auf die Tipps vom Anfang zurück: „Wer ändert seine Meinung? Wodurch?“\nGibt den Exit-Zettel: „Unser Salat braucht 10 Wochen, das Fest ist in Woche 15. Wann säen wir spätestens?“\nFragt: „Auf eurer echten Tüte steht eine andere Zahl. Was macht ihr?“",
+    "kinder": "Vergleichen Tipp und Ergebnis.\nRechnen allein: 15 − 10 = Woche 5.\nAntworten: „Mit der Tüte rechnen“, „etwas früher säen, damit es reicht“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "24 Exit-Zettel"
+     }
+    ],
+    "kommentar": "Die Übertragung auf einen neuen Festtermin zeigt, ob das Rückwärtsrechnen verstanden ist oder nur die Tabelle abgeschrieben wurde."
+   }
+  ],
+  "material": "Arbeitsblatt „Unser Aussaatfahrplan“ (24 Stück)\n6 Zeitstrahle auf A3 quer: eine Linie mit den Marken 0 bis 18, Abstand 2 cm, darunter die Daten 0 = 1.3., 2 = 15.3., 4 = 29.3., 6 = 12.4., 8 = 26.4., 10 = 10.5., 18 = 5.7.; dazu ein großer Zeitstrahl an der Tafel\nPapierstreifen 3 cm breit, mindestens 40 cm lang (6 je Gruppe und Ersatz), 6 Lineale, 6 Scheren\nFertig geschnittene Streifen (Basis): Radieschen 16 cm, Pflücksalat 20 cm\n6 Hilfekarten „Siebener-Reihe“: 7, 14, 21 … bis 140\n12 bis 14 echte Samentüten (Radieschen, Pflücksalat, Kohlrabi, Zuckererbse, Tomate, Kürbis), Schulkalender mit Ferien, 24 Exit-Zettel",
+  "notizen": "Didaktischer Schwerpunkt\n– Den Aussaattermin vom Erntewunsch aus rückwärts bestimmen: Tage in Wochen umrechnen, abziehen, mit dem frühesten Termin und dem Frost vergleichen.\n– Die Tageszahlen sind gewählte Richtwerte innerhalb üblicher Spannen. Echte Tüten weichen ab, das wird offen gesagt.\nTermin anpassen\n– Findet die Stunde nicht am 1. März statt, die Wochen ab heute neu zählen und Fest, Zeitstrahl und Blatt ändern.\nErwartete Ergebnisse\n– Spätestens: Radieschen Woche 10 (10. Mai), Pflücksalat Woche 8 (26. April), Kohlrabi und Zuckererbse Woche 6 (12. April).\n– Tomate: Woche 1 (8. März), also knapp. Ein kühles Frühjahr kann die ersten Früchte hinter das Fest schieben. Auch „lieber nicht“ ist gut begründet.\n– Kürbis: 20 Wochen, nur 18 sind da. Vorgezogen ab Woche 7 wird er erst Anfang September reif. Ersatz: Radieschen.\nDifferenzierung\n– Basis: die zwei fertigen Streifen und die Siebener-Reihe, zuerst nur Radieschen und Pflücksalat, dann Kohlrabi und Erbse mit der Gruppe.\n– Erweitert: zwei Radieschen-Saaten oder Tomatenschritte, beides mit Wochenzahl.\n– Alle legen mindestens zwei Streifen selbst an und vertreten ein Ergebnis in der Konferenz.\nSicherheit\n– Samen aus den Tüten nicht in den Mund. Gebeiztes Saatgut nicht anfassen lassen, Tüten geschlossen lassen.\nWenn die Zeit knapp wird\n– Die Tütenerkundung auf 6 Minuten kürzen, die Sätermine in der nächsten Gartenstunde vergeben.",
+  "sachanalyse": "Vom Erntewunsch zum Aussaattermin\n– Den Zeitpunkt der Aussaat wählt man danach, wann geerntet werden soll, die Kulturdauer steht auf der Samentüte [[lkb 32]]\n– Meist beginnt man im Februar und März, damit noch vor den Sommerferien geerntet werden kann [[lkb 32]]\n– Vor der ersten Aussaat wird auch geklärt, ob vor oder nach den Ferien geerntet wird und wer sie betreut [[lkb 41]]\n– Richtwerte bis zur Ernte: Radieschen 45 bis 60, Kohlrabi 60 bis 85, Zuckererbsen 60 bis 90, Tomaten 75 bis 120, Kürbis 140 Tage [[lkb 44]]\nKälte und Vorsprung\n– Kälteunempfindliche Pflanzen wie Radieschen können schon im März ins Freiland, frostempfindliche erst ab dem 15. Mai [[lkb 35]]\n– Mit Frühbeet, Gewächshaus, Vlies oder Folie kann man früher beginnen [[lkb 35]]\n– Wer im Klassenzimmer vorzieht, lässt die Pflanzen früher blühen und reifen [[lkb 33]]\n– Vorgezogene Pflanzen werden vor dem Auspflanzen an einem frostfreien, vor direkter Sonne geschützten Ort abgehärtet [[lkb 35]]\n– Sind Keimblätter und erste Laubblätter da, werden die Pflänzchen einzeln in größere Töpfe pikiert [[lkb 34]]",
+  "lernvoraussetzungen": "Die Kinder haben schon gesät oder gepflanzt und kennen einige Gemüsearten. Teilen durch 7 und Zeitspannen am Kalender sind bekannt, das Rückwärtsrechnen über Monatsgrenzen ist für manche ungewohnt. Das Arbeiten in Vierergruppen mit verteilten Aufgaben ist geübt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "durch 7 teilen oder die Siebener-Reihe nutzen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "Wochen und Monate im Kalender finden",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "in der Gruppe Rechenwege erklären und nachfragen",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Je früher man sät, desto besser."
+    },
+    {
+     "t": "Jedes Gemüse braucht ungefähr gleich lange."
+    },
+    {
+     "t": "Man zählt die Wochen von heute nach vorn, ohne das Zielfest als Ausgangspunkt zu nehmen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Fertige Streifen und Siebener-Reihe für Kinder, die beim Umrechnen Hilfe brauchen",
+     "art": "diff"
+    },
+    {
+     "t": "Staffelsaat und Tomatenschritte für schnelle Gruppen",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter frostempfindlich, vorziehen, abhärten, spätestens an die Tafel",
+     "art": "sprache"
+    },
+    {
+     "t": "Zeitstrahle vorher zeichnen und echte Samentüten sammeln",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können mit den Angaben der Samentüten richtig die Tage bis zur Ernte in Wochen umrechnen.",
+   "Die Schülerinnen und Schüler können mit Wochenstreifen auf dem Zeitstrahl vom Festtag aus rückwärts für jedes Gemüse die späteste Aussaatwoche bestimmen.",
+   "Die Schülerinnen und Schüler können in der Rechenkonferenz nachvollziehbar den Weg zu einem Aussaattermin erklären.",
+   "Die Schülerinnen und Schüler können am Beispiel von Kürbis und Tomate mit Zahlen begründen, ob die Ernte bis zum Fest gelingen kann."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Unser Aussaatfahrplan",
+   "s": {
+    "titel": "Unser Aussaatfahrplan",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "typ": "text",
+     "text": "**Fest: 5. Juli (Woche 18). Heute: 1. März (Woche 0).** Woche 0 = 1. März, 2 = 15. März, 4 = 29. März, 6 = 12. April, 8 = 26. April, 10 = 10. Mai, 18 = 5. Juli."
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Gemüse",
+       "säen",
+       "frühestens ab Woche",
+       "Tage bis Ernte",
+       "Wochen",
+       "spätestens in Woche",
+       "Reicht es?"
+      ],
+      [
+       "Radieschen",
+       "draußen",
+       "0",
+       "56",
+       "[8]",
+       "[10]",
+       "[ja]"
+      ],
+      [
+       "Pflücksalat",
+       "draußen",
+       "4",
+       "70",
+       "[10]",
+       "[8]",
+       "[ja]"
+      ],
+      [
+       "Kohlrabi",
+       "drinnen",
+       "2",
+       "84",
+       "[12]",
+       "[6]",
+       "[ja]"
+      ],
+      [
+       "Zuckererbse",
+       "draußen",
+       "0",
+       "84",
+       "[12]",
+       "[6]",
+       "[ja]"
+      ],
+      [
+       "Tomate",
+       "drinnen",
+       "0",
+       "119",
+       "[17]",
+       "[1]",
+       "[knapp]"
+      ],
+      [
+       "Kürbis",
+       "drinnen",
+       "7",
+       "140",
+       "[20]",
+       "[geht nicht]",
+       "[nein]"
+      ]
+     ],
+     "zl": 7,
+     "sp": 7,
+     "kopf": true,
+     "kopfSp": true,
+     "zh": 10,
+     "align": "mitte",
+     "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "gruen"
+    },
+    {
+     "typ": "kasten",
+     "titel": "So rechnest du",
+     "text": "Wochen = Tage : 7. Späteste Aussaatwoche = 18 − Wochen. Tomate und Kürbis vertragen keinen Frost. Sie dürfen erst ab dem 15. Mai nach draußen (Woche 11).",
+     "stil": "tipp"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Erkläre, wie du den spätesten Termin für Kohlrabi gefunden hast.",
+     "loesung": "84 Tage sind 12 Wochen. Ich zähle vom Fest 12 Wochen zurück: 18 − 12 = 6. Woche 6 ist der 12. April.",
+     "z": 2
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Warum säen wir nicht alle Radieschen schon am 1. März?",
+     "loesung": "Nach 8 Wochen, Ende April, wären sie reif, also lange vor dem Fest.",
+     "z": 2
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "★★★ Plane zwei Radieschen-Saaten oder die Tomate: Säen, Abhärten, Auspflanzen mit Wochen.",
+     "loesung": "Zwei Saaten in Woche 9 und 10. Oder Tomate: säen in Woche 0 oder 1, abhärten ab Woche 7, auspflanzen ab Woche 11.",
+     "z": 2
+    },
+    {
+     "typ": "umbruch"
+    },
+    {
+     "typ": "ueberschrift",
+     "text": "Unsere echte Samentüte",
+     "stufe": "2"
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Gemüse auf unserer Tüte",
+       "säen von … bis …",
+       "Zeit bis zur Ernte",
+       "Ist das anders als der Richtwert?"
+      ],
+      [
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 3,
+     "sp": 4,
+     "kopf": true,
+     "zh": 14,
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "gruen"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Diese drei Gemüse soll unsere Klasse säen, weil …",
+     "loesung": "Beispiel: Radieschen, Pflücksalat und Zuckererbsen, weil die Zeit reicht und wir sie direkt draußen säen können.",
+     "z": 3
+    },
+    {
+     "typ": "ueberschrift",
+     "text": "Unsere Sätermine",
+     "stufe": "2"
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Gemüse",
+       "Datum",
+       "Wer sät?"
+      ],
+      [
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 4,
+     "sp": 3,
+     "kopf": true,
+     "zh": 12,
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "gruen"
+    }
+   ]
+  }
+ ]
+}

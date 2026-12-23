@@ -278,7 +278,7 @@
       const tzx = L().tzText(p, x);
       met.push(h3(`${x.phase || "Phase"} (${uhr(p.beginn, von)} Uhr, ${x.min} Min.${tzx ? "; " + tzx : ""})`));
       const soz = window.PlanungVerlauf.sozialText(x);
-      const teile = [x.lehrer && `Lehrkraft: ${x.lehrer}`, x.kinder && `Kinder: ${x.kinder}`, soz && `Sozialform: ${soz}`, x.methoden?.length && `Methode: ${x.methoden.join(", ")}`, x.medien.length && `Medien/Material: ${x.medien.map(m => m.name).join(", ")}`, x.kommentar && `Begründung: ${x.kommentar}`].filter(Boolean);
+      const teile = [x.lehrer && `Lehrkraft: ${x.lehrer}`, window.PlanungVerlauf.kinderText(x) && `Kinder: ${window.PlanungVerlauf.kinderText(x)}`, ...window.PlanungVerlauf.auftragListe(x).slice(0, 1).map(([, t]) => `Arbeitsauftrag: ${t}`), soz && `Sozialform: ${soz}`, x.methoden?.length && `Methode: ${x.methoden.join(", ")}`, x.medien.length && `Medien/Material: ${x.medien.map(m => m.name).join(", ")}`, x.kommentar && `Begründung: ${x.kommentar}`].filter(Boolean);
       met.push(...(teile.length ? teile.map(s => abs(s)) : [leer()]));
     });
     if (p.material) { met.push(h3("Weiteres Material")); met.push(...absaetze(p.material)); }
@@ -498,7 +498,7 @@
       const verlauf = p.phasen.map(x => {
         const von = zeit; zeit += +x.min || 0;
         const tzx = L().tzText(p, x), soz = window.PlanungVerlauf.sozialText(x);
-        const ls = [...String(x.lehrer || "").split("\n").filter(Boolean).map(s => "• LAA: " + s), ...String(x.kinder || "").split("\n").filter(Boolean).map(s => "• SuS: " + s)].join("\n");
+        const ls = [...String(x.lehrer || "").split("\n").filter(Boolean).map(s => "• LAA: " + s), ...window.PlanungVerlauf.kinderText(x).split("\n").filter(Boolean).map(s => "• SuS: " + s)].join("\n");
         const bem = [x.kommentar && x.kommentarAp ? "Fachdidaktisch: " + x.kommentar : x.kommentar, x.kommentarAp ? "Allgemeinpädagogisch: " + x.kommentarAp : "", soz, (x.methoden || []).join(", "), (x.medien || []).length ? "Material: " + x.medien.map(m => m.name).join(", ") : ""].filter(Boolean).join("\n");
         return [`${uhr(p.beginn, von)} Uhr\n(${x.min}′)`, [x.phase, tzx && `(${tzx})`].filter(Boolean).join("\n"), ls, bem];
       });

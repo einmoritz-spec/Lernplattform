@@ -1,0 +1,514 @@
+{
+ "thema": "mathe/daten-diagramme",
+ "titel": "Ein Kästchen für zehn: Unsere Schule passt aufs Blatt",
+ "kurz": "Die Kinder holen Zahlen aus dem Schulhaus, wählen dafür eine Einteilung, zeichnen Säulendiagramme und lesen fremde Diagramme ab.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Daten aus Tabellen und Diagrammen entnehmen und erhobene Daten in passend eingeteilten Säulendiagrammen darstellen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Daten und Zufall",
+   "quelle": {
+    "id": "th26-m-21",
+    "t": "Daten aus Tabellen, Schaubildern und Diagrammen entnehmen und die erhobenen Daten in den zuvor genannten Formen darstellen"
+   }
+  },
+  "amk": [
+   "Mathematisch darstellen",
+   "Probleme mathematisch lösen"
+  ],
+  "kinderziel": "Heute finden wir heraus, wie auch 140 Stühle auf ein Blatt passen.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Zählen oder Nachfragen im Schulhaus",
+     "mass": "vollständig",
+     "inhalt": "vier Zahlen zu einer Frage",
+     "op": "festhalten"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit vorbereiteter Frage und einer Tabelle, in die nur die Zahlen eingetragen werden",
+     "erw": "mit eigener Kontrollzählung oder Nachfrage, wenn eine Zahl zweifelhaft ist"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "für die eigenen Zahlen",
+     "mass": "mit Begründung",
+     "inhalt": "eine passende Einteilung der Achse",
+     "op": "auswählen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "pk": [
+     "Probleme mathematisch lösen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit der vorbereiteten Achse in Fünferschritten",
+     "erw": "und dabei eine zweite Einteilung zeichnen und beide vergleichen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit der gewählten Einteilung",
+     "mass": "genau",
+     "inhalt": "ein Säulendiagramm",
+     "op": "zeichnen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit Zahlen bis 75 und aufgeklebtem Achsenstreifen",
+     "erw": "mit selbst beschrifteter Achse und Säulen, die auch zwischen zwei Linien enden"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an einem fremden Diagramm",
+     "mass": "unter Beachtung der Einteilung",
+     "inhalt": "alle vier Werte",
+     "op": "ablesen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Lineal als Ablesehilfe und dem Satz „Ein Kästchen steht für …“",
+     "erw": "mit dem Urteil, ob die Einteilung des anderen Teams gut gewählt war"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Beispiel der 140 Stühle",
+     "mass": "in einem Satz",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum ein Kästchen für mehrere Dinge stehen kann"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen am langen Papierstreifen",
+     "erw": "mit einem eigenen Zahlenbeispiel, bei dem ein Kästchen für fünf oder zehn Dinge steht"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: 140 Stühle auf einem Blatt",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Vormachen"
+    ],
+    "tz": [
+     5
+    ],
+    "lehrer": "Sagt: „In unserem Speiseraum stehen 140 Stühle. Ich will das als Säule zeichnen: ein Kästchen für einen Stuhl.“\nFragt: „Passt das auf ein Kästchenblatt?“ Lässt schätzen.\nKlebt vor den Kindern drei Kästchenblätter zu einem Streifen und zählt die 140 Kästchen in Zehnern ab: 70 cm hoch.\nFragt: „Was können wir ändern, damit es auf ein Blatt passt?“",
+    "kinder": "Schätzen: „Ja“, „Nein, nur 50 passen.“\nZählen in Zehnern mit und staunen über die Länge.\nSchlagen vor: kleinere Kästchen, kleiner zeichnen, „ein Kästchen für zwei Stühle“, „für zehn“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "3 Kästchenblätter 5 mm, Kleber"
+     },
+     {
+      "typ": "frei",
+      "name": "Meterstab"
+     }
+    ],
+    "kommentar": "Die Idee „ein Kästchen für mehrere“ entsteht aus der Not. Das Messen der Länge macht greifbar, warum die Eins-zu-eins-Darstellung bei großen Zahlen scheitert."
+   },
+   {
+    "phase": "Erarbeitung: Die Einteilung wählen",
+    "min": 14,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Tafelbild entwickeln",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     2,
+     5
+    ],
+    "lehrer": "Zeichnet vier Achsen an die Tafel, ein Kästchen steht für 1, 2, 5 und 10. Auf jeder stehen 15 Kästchen, wie auf dem Blatt über der untersten Reihe für die Namen.\nFragt: „Bis zu welcher Zahl reicht jede Achse?“ Hält fest: 15, 30, 75, 150.\nFragt zu zweit: „Wie hoch wird die Säule für 45 Stühle bei Fünferschritten? Bei Zehnerschritten?“\nFragt: „Was nimmt man für 140, was für 24?“\nSchreibt die Regel an: „Die größte Zahl muss passen. Die Säulen sollen gut zu unterscheiden sein.“",
+    "kinder": "Zählen die Schritte an den Achsen.\nNennen die höchsten Zahlen.\nÜberlegen zu zweit: 9 Kästchen bei Fünferschritten, 4 und ein halbes bei Zehnerschritten.\nAntworten: 140 bei Zehnern (14 Kästchen), 24 bei Zweiern (12 Kästchen).\nSprechen die Regel mit.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel und Lineal"
+     },
+     {
+      "typ": "frei",
+      "name": "Karopapier zum Probieren"
+     }
+    ],
+    "kommentar": "Bevor echte Daten kommen, üben die Kinder an festen Zahlen, was eine Einteilung bewirkt. Die vier Höchstwerte geben eine Entscheidungshilfe."
+   },
+   {
+    "phase": "Daten holen",
+    "min": 15,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Recherche",
+     "Erkunden"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Bildet 6 Teams zu viert und gibt jedem Team einen Auftrag: Team 1 und 2 „Wie viele Kinder sind in Klassenstufe 1, 2, 3, 4?“ (Zettel im Sekretariat), Team 3 und 4 „Wie viele Stühle stehen in Speiseraum, Aula, Musikraum, Werkraum?“, Team 5 und 6 „Wie viele Garderobenhaken gibt es in vier Fluren?“\nSchickt immer nur zwei Teams gleichzeitig hinaus, die anderen bereiten die Frage vor und üben sie höflich.\nGibt Ersatzzahlen aus, wenn ein Ort nicht zugänglich ist (in den Notizen).\nFragt jedes Team: „Wie sicher seid ihr? Habt ihr nachgezählt?“",
+    "kinder": "Lesen ihren Auftrag und verteilen Aufgaben: fragen, zählen, schreiben, kontrollieren.\nProben die Frage: „Guten Morgen, wie viele …?“\nHolen oder zählen die Zahlen und tragen sie in die Tabelle auf dem Blatt ein.\nZählen nach, wenn zwei Kinder verschiedene Zahlen haben.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Auftragskarten für 6 Teams"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Eigene Zahlen aus dem Haus geben der Darstellung Sinn. Gestaffelt hinausgehen vermeidet Unruhe, und je zwei Teams mit denselben Zahlen können später ihre Einteilungen vergleichen.",
+    "auftrag": [
+     "15 Minuten",
+     "Holt eure vier Zahlen und tragt sie ein.",
+     "Im Team zu viert, zwei Teams draußen",
+     "Auftragskarte, Satz für die Nachfrage",
+     "Fertig, wenn vier Zahlen in der Tabelle stehen.",
+     "Ein zweites Kind zählt nach oder fragt nach.",
+     "Zahlen zu eurem Auftrag"
+    ]
+   },
+   {
+    "phase": "Zeichnen: Jedes Paar ein Diagramm",
+    "min": 22,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Teilt jedes Team in zwei Paare. Jedes Paar zeichnet ein eigenes Diagramm mit den Zahlen des Teams.\nErinnert: „Erst die Einteilung wählen und aufschreiben, dann die Achse, dann die Säulen. Die unterste Kästchenreihe bleibt für die Namen.“\nGibt Basispaaren (in Team 1 und 2) den Achsenstreifen mit 0, 5, 10 bis 75 zum Aufkleben.\nFragt bei Säulen zwischen zwei Linien: „Wie viele fehlen noch bis zur nächsten Linie?“\nGibt Erweitertpaaren ein zweites Blatt für eine andere Einteilung.",
+    "kinder": "Einigen sich auf eine Einteilung und begründen sie im Paar.\nZeichnen die Grundlinie, beschriften die Achse und zeichnen vier Säulen mit gleichem Abstand.\nLesen eine halbe Kästchenhöhe ab, zum Beispiel 45 bei Zehnerschritten.\nVergleichen mit dem anderen Paar: „Welche Einteilung zeigt den Unterschied besser?“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Lineal, Bleistift, Buntstifte"
+     },
+     {
+      "typ": "frei",
+      "name": "Achsenstreifen für Basispaare"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Zu zweit ist jedes Kind beteiligt, und zwei Einteilungen derselben Zahlen liegen nebeneinander. Die halben Kästchen zwingen zum Nachdenken über die Skala.",
+    "auftrag": [
+     "22 Minuten",
+     "Zeichnet ein Säulendiagramm mit passender Einteilung.",
+     "Zu zweit, eines zeichnet, eines misst",
+     "Regel an der Tafel, Achsenstreifen",
+     "Fertig, wenn vier Säulen beschriftet sind und die Einteilung notiert ist.",
+     "Das andere Paar im Team prüft mit dem Lineal.",
+     "Diagramm zu euren Zahlen"
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Säulen aus Kindern",
+    "min": 4,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [],
+    "lehrer": "Sagt: „Ein Schritt nach vorn zählt zehn. Zeigt mir 30, 50 und 45.“",
+    "kinder": "Gehen drei, fünf und viereinhalb Schritte, die halben Schritte sind ganz klein.",
+    "medien": [],
+    "kommentar": "Kurz bewegen und nebenbei noch einmal erleben, dass ein Schritt für mehrere steht."
+   },
+   {
+    "phase": "Tauschen und ablesen",
+    "min": 17,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Partnerkontrolle",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     4,
+     3
+    ],
+    "lehrer": "Lässt die Tabelle nach hinten knicken. Jedes Paar gibt sein Blatt an ein Paar aus einem Team mit anderem Auftrag.\nSagt: „Lest ab und schreibt die vier Zahlen auf einen Zettel. Schaut erst danach in die Tabelle.“\nLegt fest: Ein halbes Kästchen Abweichung ist in Ordnung.\nHolt zwei Paare mit denselben Zahlen und verschiedenen Einteilungen nach vorn: „Welches Blatt lest ihr leichter ab? Warum?“",
+    "kinder": "Falten die Tabelle um und geben das Blatt weiter.\nLesen ab, zum Beispiel: „Ein Kästchen steht für 10, die Säule ist 4 und ein halbes hoch, also 45.“\nKlappen auf, vergleichen und geben Rückmeldung: „Stimmt“ oder „Die Säule ist zu hoch.“\nVergleichen die beiden Einteilungen und begründen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "die fertigen Blätter"
+     },
+     {
+      "typ": "frei",
+      "name": "24 Zettel"
+     },
+     {
+      "typ": "frei",
+      "name": "Lineale"
+     }
+    ],
+    "kommentar": "Wer ablesen muss, ohne die Liste zu sehen, merkt, ob die Einteilung wirklich mitgedacht wurde. Der Vergleich zweier Blätter zeigt, dass es gute und weniger gute Wahlen gibt."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl",
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Tafelbild entwickeln",
+     "Exit-Ticket"
+    ],
+    "tz": [
+     4,
+     5
+    ],
+    "lehrer": "Fragt: „Was schaust du bei einem Diagramm zuerst an?“ Schreibt den Satz an: „Zuerst schaue ich, wofür ein Kästchen steht.“\nZeichnet eine Säule über 6 Kästchen an die Tafel, ein Kästchen steht für 5.\nSagt: „Schreibe auf deinen Zettel: Wie viele sind das? Warum nicht 6?“\nSammelt die Zettel ein und stellt die Blätter für den Eingang zusammen.",
+    "kinder": "Antworten: „Wofür ein Kästchen steht.“\nRechnen: 6 mal 5.\nSchreiben zum Beispiel: „30, weil jedes Kästchen für 5 steht.“\nGeben die Zettel ab.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel"
+     },
+     {
+      "typ": "frei",
+      "name": "Zettel"
+     },
+     {
+      "typ": "frei",
+      "name": "Plakat „Unsere Schule in Zahlen“"
+     }
+    ],
+    "kommentar": "Die Rechenfrage prüft in einem Satz, ob das Mitdenken der Einteilung angekommen ist. Das Plakat im Eingang gibt den Diagrammen echte Leser."
+   }
+  ],
+  "material": "Je Paar (12 Paare): 1 Blatt „Unsere Schule in Zahlen“, Lineal, Bleistift, Buntstift. Für Erweitertpaare ein zweites Blatt\nJe Team (6 Teams): 1 Auftragskarte mit Frage, 1 Klemmbrett. Basis: 2 Achsenstreifen aus Papier mit 0, 5, 10 bis 75 im Abstand von 1 cm\nLehrkraft: 3 Kästchenblätter (5 mm), Kleber, Meterstab, Zettel, großes Plakat „Unsere Schule in Zahlen“, Zettel für das Exit-Ticket",
+  "notizen": "Didaktischer Schwerpunkt\n– Das Neue ist die Skalierung: Ein Kästchen steht für mehrere. Wahl und Ablesen gehören zusammen.\n– Echte Zahlen aus dem Haus, kein Trickdiagramm und keine Umfrage in der Klasse.\n\nVorbereitung\n– Vorher Sekretariat, Hausmeister und Räume absprechen und alle Zahlen selbst kennen.\n– Ersatzzahlen (als Übungszahlen kennzeichnen): Kinder 45, 60, 50, 55. Stühle 140, 90, 60, 35. Garderobenhaken 24, 30, 18, 26.\n\nAuftragskarten\n– „Fragt im Sekretariat: Wie viele Kinder sind in Klassenstufe 1, 2, 3 und 4?“ (Team 1 und 2)\n– „Zählt: Wie viele Stühle stehen in Speiseraum, Aula, Musikraum, Werkraum?“ (Team 3 und 4)\n– „Zählt: Wie viele Garderobenhaken gibt es in diesen vier Fluren?“ (Team 5 und 6)\n– Raum- und Flurnamen an die Schule anpassen.\n\nPassende Einteilungen\n– Kinder: Fünfer oder Zehner. Stühle bis 150: Zehner. Haken bis 30: Zweier.\n– Tafelbild: „Die größte Zahl muss passen. Die Säulen sollen gut zu unterscheiden sein.“ und „Zuerst schaue ich, wofür ein Kästchen steht.“\n\nDifferenzierung\n– Basis: in Team 1 oder 2, Achsenstreifen in Fünferschritten, Lineal als Ablesehilfe.\n– Erweitert: zweites Blatt mit anderer Einteilung, Begründung der besseren.\n– Alle holen Zahlen, zeichnen und lesen ab.\n\nWenn die Zeit knapp wird\n– Zahlen vorher selbst holen und als Karten ausgeben, das spart 12 Minuten.\n– Nur ein Paarvergleich vor der Klasse.\n\nSicherheit\n– Teams gehen ruhig zu festen Orten, Aufsicht vorher klären, keine Treppen rennen.",
+  "sachanalyse": "Die Einteilung\n– Beim Zeichnen muss man eine sinnvolle Skalierung finden und die Werte richtig eintragen [[pkdcheck pkdcheck:1]]\n– Markierungen nach 5 und 10 Würfeln oder Zetteln führen zur Skalierung hin [[pkdkosammeln 5–6]]\n– Bei großen Datenmengen wie der ganzen Schule reichen Materialien nicht mehr, das macht den Wert des Säulendiagramms deutlich [[pkdkosammeln 5–6]]\n– Endet eine Säule zwischen zwei Hilfslinien oder sind die Schritte größer als eins, fällt das Ablesen schwer [[pkdkolesen 2]]\n\nAblesen\n– Zum Lesen gehören eine Einführung ins Diagramm und das Entnehmen einzelner und zusammenfassender Informationen [[pkdfm15 21]]\n– Ein aufgelegtes Lineal oder eine Folie mit Linie erleichtert das Ablesen [[pkdkolesen 3–6]]\n– Im Säulendiagramm lassen sich genaue Anzahlen gut ablesen, ein Piktogramm mit Eimern für 10 kg gibt sie nicht her [[pkdkolesen 6]]\n\nSchule in Zahlen\n– Daten der eigenen Schule kann man planen, in Tabellen und Säulendiagrammen festhalten und ausstellen [[pkdschulzahl 1–3]]\n– Eine Erhebung planen, durchführen und auf einem Plakat vorstellen gehört zum Sammeln und Darstellen [[pkdwsammeln]]",
+  "lernvoraussetzungen": "Die Kinder kennen Säulendiagramme mit einem Kästchen für ein Kind, rechnen mit Zahlen bis 1000 und beherrschen das Einmaleins mit 2, 5 und 10.",
+  "lv": {
+   "vw": [
+    {
+     "t": "ein Säulendiagramm mit einem Kästchen je Ding lesen",
+     "kb": "sach",
+     "tz": [
+      3,
+      4
+     ]
+    },
+    {
+     "t": "in Zweier-, Fünfer- und Zehnerschritten zählen",
+     "kb": "sach",
+     "tz": [
+      2,
+      5
+     ]
+    },
+    {
+     "t": "im Team Aufgaben verteilen und höflich fragen",
+     "kb": "selbst",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "mit Lineal gerade Linien zeichnen",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Manche Kinder lesen die Zahl der Kästchen als Anzahl und übersehen die Einteilung.",
+     "b": [
+      "pkdkolesen",
+      "2"
+     ]
+    },
+    {
+     "t": "Manche Kinder wählen eine Einteilung, bei der die Säulen kaum zu unterscheiden sind, oder machen die Schritte ungleich."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Achsenstreifen in Fünferschritten für Basispaare",
+     "art": "diff"
+    },
+    {
+     "t": "Zweites Blatt und zweite Einteilung für schnelle Paare",
+     "art": "diff"
+    },
+    {
+     "t": "Satzmuster „Ein Kästchen steht für …“ sichtbar an die Tafel",
+     "art": "sprache"
+    },
+    {
+     "t": "Orte, Zahlen und Aufsicht vorher klären",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann beim Zählen oder Nachfragen im Schulhaus vollständig vier Zahlen zu einer Frage festhalten.",
+   "Der Schüler kann für die eigenen Zahlen mit Begründung eine passende Einteilung der Achse auswählen.",
+   "Der Schüler kann mit der gewählten Einteilung genau ein Säulendiagramm zeichnen.",
+   "Der Schüler kann an einem fremden Diagramm unter Beachtung der Einteilung alle vier Werte ablesen.",
+   "Der Schüler kann am Beispiel der 140 Stühle in einem Satz erklären, warum ein Kästchen für mehrere Dinge stehen kann."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Unsere Zahlen im Diagramm",
+   "s": {
+    "titel": "Unsere Schule in Zahlen",
+    "groesse": 13,
+    "lin": "k5"
+   },
+   "bs": [
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Was haben wir gezählt?",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Anzahl",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 2,
+     "sp": 5,
+     "kopf": true,
+     "zh": 10,
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Ein Kästchen nach oben steht für … Dinge. Schreibe die Zahl auf und zeichne das Säulendiagramm.",
+     "loesung": "Zum Beispiel: Kinder 5 (oder 10), Stühle 10, Garderobenhaken 2.",
+     "niveau": 0,
+     "z": 1,
+     "lin": ""
+    },
+    {
+     "typ": "punktfeld",
+     "anw": "",
+     "art": "karo",
+     "breite": 18,
+     "hoehe": 16,
+     "achse": "keine",
+     "k": "10",
+     "modus": "spiegeln",
+     "figurArt": "motiv",
+     "motiv": ""
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Darum haben wir diese Einteilung gewählt:",
+     "loesung": "Die größte Zahl passt aufs Blatt und die Säulen sind gut zu unterscheiden.",
+     "niveau": 0,
+     "z": 1,
+     "lin": ""
+    }
+   ]
+  }
+ ]
+}

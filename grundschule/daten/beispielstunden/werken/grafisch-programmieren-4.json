@@ -1,0 +1,450 @@
+{
+ "thema": "werken/grafisch-programmieren",
+ "titel": "Daumenkino auf 25 Lämpchen",
+ "kurz": "Die Kinder entwerfen zwei Bilder, legen sie am Minicomputer in eine Dauerschleife und erleben, wie daraus Bewegung wird.",
+ "klasse": "2",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Die Wiederholung in einer Schleife nutzen, um ein eigenes Bewegtbild zu programmieren",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th26-we-17",
+    "t": "grundlegende Konzepte wie Befehle, Schleifen und Bedingungen verstehen (DS),"
+   }
+  },
+  "kinderziel": "Ich mache aus zwei Bildern einen Film, der immer weiterläuft.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am selbst gebauten Daumenkino mit zwei Blättern",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "beschreiben",
+     "nach": "dass zwei schnell wechselnde Bilder wie eine Bewegung aussehen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "daw": "erkundenT",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Zeigen auf die beiden Bilder und dem Wort „abwechselnd“",
+     "erw": "mit der Erklärung, was bei sehr langsamem Wechsel passiert"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "auf zwei Kästchenrastern",
+     "mass": "Kästchen für Kästchen genau",
+     "inhalt": "dieselbe Figur in zwei Haltungen",
+     "op": "entwerfen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "daw": "konstruieren",
+    "diff": {
+     "an": true,
+     "basis": "mit dem vorgegebenen Herz als Vorbild",
+     "erw": "mit vier Bildern für eine längere Bewegung"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "zu zweit in einem vorbereiteten Programm",
+     "mass": "richtig",
+     "inhalt": "die eigenen Bilder innerhalb der Schleife",
+     "op": "anlegen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "daw": "konstruieren",
+    "diff": {
+     "an": true,
+     "basis": "mit einem Herzprogramm, in dem ein Kästchen verändert wird",
+     "erw": "mit drei oder vier Bildblöcken und einer längeren Pause"
+    },
+    "quelle": {
+     "id": "th26-we-17",
+     "t": "einfache, grafische Programmierbefehle zur Lösung konkreter Aufgaben anwenden,"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach dem Versuch mit einem Bild vor der Schleife",
+     "mass": "in einem Satz mit „weil“",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum manche Bilder immer wiederkommen und ein Bild nur einmal"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "daw": "praesentierenT",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Das Bild kommt nur einmal, weil …“",
+     "erw": "mit der Vorhersage, was beim Drücken der Neustart-Taste passiert"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Zwei Blätter, ein Film",
+    "min": 12,
+    "soz": [
+     "ea",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Vormachen",
+     "Erkunden",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zeigt ein Daumenkino aus zwei Blättern: unten ein Strichmännchen mit Armen unten, darüber eins mit Armen oben. Rollt das obere Blatt mit dem Stift schnell auf und ab.\nFragt: „Was seht ihr? Wie viele Bilder sind es wirklich?“\nLässt jedes Kind eines bauen: Papierstreifen falten, zwei Bilder malen, fast gleich.\nFragt: „Was passiert, wenn ihr ganz langsam rollt? Und ganz schnell?“",
+    "kinder": "Sagen: „Er winkt!“ und zählen: zwei Bilder.\nFalten, malen und rollen.\nProbieren langsam und schnell: Langsam sieht man zwei Bilder, schnell winkt die Figur.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Kind 1 Papierstreifen (A4 längs halbiert) und 1 Stift, Beispiel"
+     }
+    ],
+    "kommentar": "Ein Daumenkino macht sichtbar, was gleich auf dem Gerät geschieht: Bewegung entsteht aus Wechsel. Zwei Bilder genügen."
+   },
+   {
+    "phase": "Meine zwei Bilder",
+    "min": 14,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Zeigt das Gerät: „Vorne sind 25 Lämpchen, 5 Reihen mit 5.“ Zeigt die Raster auf dem Blatt.\nSagt: „Einigt euch zu zweit auf eine Figur, die sich bewegen kann: Fisch, Männchen, Herz. Jedes Kind malt Bild 1 und Bild 2.“\nFragt: „Welches Kästchen ist in Bild 2 anders?“\nZeichnet für Basis Herz groß und Herz klein als Vorbild an die Tafel. Erweitert: Bild 3 und 4.",
+    "kinder": "Zählen die Lämpchen: 5 mal 5.\nEinigen sich und malen Kästchen aus.\nVergleichen ihre Raster Kästchen für Kästchen.\nWer fertig ist, malt Bild 3 und 4.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Stifte"
+     }
+    ],
+    "kommentar": "Der Entwurf auf Papier trennt das Gestalten vom Bedienen. Der Vergleich im Paar deckt Fehler auf, bevor sie ins Programm wandern.",
+    "auftrag": [
+     "14 Minuten",
+     "Male deine Figur zweimal.",
+     "Allein, Figur zu zweit ausgewählt",
+     "Herzbeispiel, Raster",
+     "Fertig, wenn zwei Raster ausgemalt sind.",
+     "Vergleicht Kästchen für Kästchen.",
+     "Blatt"
+    ]
+   },
+   {
+    "phase": "Die Schleife entdecken",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Öffnet das vorbereitete Projekt: Block „dauerhaft“ mit zwei leeren Bildblöcken darin.\nKlickt die Kästchen für Bild 1 und Bild 2 eines Beispiels an. Fragt vorher: „Was wird auf dem Simulator passieren?“\nFragt: „Wie oft sehen wir Bild 1?“ Lässt zählen.\nErklärt: „dauerhaft“ ist eine Schleife. Alles darin fängt immer wieder von vorn an.",
+    "kinder": "Sagen voraus: „Erst Bild 1, dann Bild 2.“\nSehen: Es wechselt und wechselt.\nZählen und merken: „Das hört nicht auf.“\nSprechen „Schleife“ nach und zeigen einen Kreis in der Luft.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Rechner am Beamer mit dem Editor und Simulator"
+     }
+    ],
+    "kommentar": "Die Kinder erleben erst das Verhalten und bekommen dann das Wort. Manche verstehen „wiederholen“ als „noch einmal“, deshalb wird gezählt."
+   },
+   {
+    "phase": "Programmieren, testen, übertragen",
+    "min": 27,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Selbstkontrolle"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Gibt je Paar einen Rechner mit dem Projekt aus: Kind 1 klickt Bild 1, Kind 2 Bild 2.\nFragt am Simulator: „Sieht es aus wie auf dem Blatt?“\nÜberträgt nacheinander die Programme per Kabel und gibt das Gerät mit Batterie zurück. Nennt die Reihenfolge an der Tafel.\nFragt: „Ist es zu schnell? Dann baut nach jedem Bild eine Pause ein.“\nErweitert: Bild 3 und 4 einbauen.",
+    "kinder": "Klicken die Kästchen an, vergleichen mit dem Blatt und dem Simulator.\nSchreiben ihren Namen auf die Warteliste.\nPrüfen am Gerät und verbessern.\nWartende Paare klicken Bild 3 oder malen ein weiteres Daumenkino.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Paar 1 Rechner oder Tablet, Minicomputer, Kabel, Batterie"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Testen am Gerät zeigt, was der Simulator nicht zeigt. Die Warteliste und die Zusatzaufgabe verhindern Leerlauf, während die Lehrkraft überträgt.",
+    "auftrag": [
+     "27 Minuten",
+     "Baut euren Film und prüft ihn am Gerät.",
+     "Zu zweit, ein Kind je Bild",
+     "Blatt, Simulator, Lehrkraft beim Übertragen",
+     "Fertig, wenn der Film auf dem Gerät läuft.",
+     "Vergleicht Gerät und Blatt.",
+     "Trickfilm auf dem Minicomputer"
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Wir sind zwei Bilder",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Sagt: „Bild 1: Arme unten. Bild 2: Arme oben. Ich bin das Gerät.“ Zählt erst langsam, dann schnell.\nRuft „Stopp“ und „dauerhaft“.",
+    "kinder": "Wechseln die Haltung im Takt, bleiben bei „Stopp“ stehen.",
+    "medien": [],
+    "kommentar": "Bewegung nach langem Sitzen, die den Wechsel zweier Bilder körperlich wiederholt."
+   },
+   {
+    "phase": "Forschen: Ein Bild außerhalb",
+    "min": 16,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch",
+     "Beobachten",
+     "Galeriegang"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Zeigt: ein drittes Bild in den Block „beim Start“ ziehen, ein Smiley. Fragt vorher: „Wie oft kommt der Smiley?“\nSammelt Vermutungen an der Tafel und lässt die Paare es am Simulator probieren.\nFragt: „Warum nur einmal? Wo liegt er?“\nLässt dann Geräte ausstellen und bildet Besuchsrunden: Ein Kind bleibt am Gerät, eines schaut bei anderen, dann Wechsel.",
+    "kinder": "Vermuten: „immer“ oder „einmal“.\nTesten und beobachten: Der Smiley kommt nur beim Start.\nErklären: „Er liegt nicht in der Schleife.“\nZeigen ihren Film und erzählen, was er zeigt, dann wird getauscht.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Rechner, Geräte"
+     }
+    ],
+    "kommentar": "Das Bild außerhalb der Schleife ist das Gegenbeispiel, an dem die Kinder die Schleife erst richtig verstehen. Der Besuch gibt jedem Kind eine Sprechrolle.",
+    "auftrag": [
+     "16 Minuten",
+     "Vermutet, testet, zeigt euren Film.",
+     "Zu zweit, dann Besuche",
+     "Vermutungen an der Tafel",
+     "Fertig, wenn ihr erklären könnt, wann das Bild kommt.",
+     "Testet mit der Neustart-Taste.",
+     "Versuch und Filmvorstellung"
+    ]
+   },
+   {
+    "phase": "Reflexion: Schleife im Alltag",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Zielscheibe"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Fragt: „Wo wiederholt sich etwas immer wieder?“\nFragt: „Ich lege Bild 2 aus der Schleife heraus. Was passiert?“\nLässt auf der Zielscheibe einen Punkt setzen: „Ich weiß, was die Schleife macht.“\nLässt Aufgabe 2 auf dem Blatt beantworten: „Warum hört der Film nicht auf?“\nLässt die Geräte ausschalten und in die Kiste legen.",
+    "kinder": "Nennen: Ampel, Blinker, Kreisel.\nErklären: „Dann blinkt nur Bild 1 immer wieder.“\nSetzen ihren Punkt.\nSchreiben, zum Beispiel „Die Bilder liegen in der Schleife“.\nLegen Gerät und Kabel zurück.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Zielscheibe, Gerätekiste"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Die Übertragung auf Alltagsdinge und auf einen neuen Fall zeigt, ob die Kinder die Schleife mehr als den Ablauf verstanden haben."
+   }
+  ],
+  "material": "Je Paar (12): 1 Rechner oder Tablet mit dem Editor, 1 Minicomputer (Calliope mini) mit Batteriefach, 1 USB-Kabel\nVorbereitetes Projekt: Block „dauerhaft“ mit zwei leeren Bildblöcken („zeige LEDs“); für Basis ein zweites Projekt mit Herz groß und Herz klein\nHerz groß (Zeilen von oben, ■ = an): □■□■□ / ■■■■■ / ■■■■■ / □■■■□ / □□■□□. Herz klein: □□□□□ / □■□■□ / □■■■□ / □□■□□ / □□□□□\nFür jedes Kind: Blatt „Mein Trickfilm“, Papierstreifen für das Daumenkino, Stift\nLehrkraft: Beamer, Daumenkino-Beispiel, Warteliste an der Tafel, Zielscheibe\nVorher ausprobieren: Übertragung auf die Schulgeräte, Blocknamen im Editor, und ob beide Bilder ohne Pause deutlich zu sehen sind. Sonst nach jedem Bild einen Warte-Block mit 500 einbauen.",
+  "notizen": "Didaktischer Schwerpunkt\n– Die Dauerschleife: zwei Bilder wechseln sich ab, ohne Ende. Keine Sensoren, keine Bedingung.\n– Die Blöcke heißen je nach Editor etwas anders. Vorher eigene Bezeichnungen notieren.\nDer Versuch außerhalb der Schleife\n– Ein Smiley im Block „beim Start“ erscheint kurz beim Einschalten oder nach der Neustart-Taste, danach läuft nur die Schleife.\n– Schiebt ein Paar Bild 2 heraus, bleibt in der Schleife nur Bild 1 und steht scheinbar still.\nÜbertragen\n– Die Lehrkraft überträgt selbst und plant je Paar etwa zwei Minuten ein. Ein zweiter Rechner zum Übertragen halbiert die Wartezeit.\nDifferenzierung\n– Basis: Herzprojekt, ein Kästchen im kleinen Herz verändern, Satzanfang.\n– Erweitert: Bild 3 und 4, längere Pause, Wirkung erklären.\n– Sprache: Wörter Schleife, dauerhaft, Bild, Neustart an der Tafel.\nSicherheit\n– Kabel nicht über Laufwege, Batteriefach nur an den Steckern anfassen.\n– Keine Namen, Fotos oder Adressen in Programme oder Projekte eingeben.\nWenn die Zeit knapp wird\n– Die Besuchsrunden weglassen, zwei Paare zeigen ihren Film.\n– Bild 3 und 4 entfallen.",
+  "sachanalyse": "Schleifen\n– Mit einer Schleife lassen sich Befehle endlos oder eine bestimmte Anzahl von Malen wiederholen [[bbfb3]]\n– Ein blinkendes Herz ist ein typisches erstes Programm: Bild zeigen, warten, löschen, warten, immer wieder [[calab]]\n– In einer Studie ließen manche Kinder eine Schleife einmal zu oft laufen, wohl weil „wiederholen“ im Alltag „noch einmal“ heißt [[icer25]]\n– Grundschulkinder bringen auch ohne Programmierunterricht eigene Vorstellungen von Wiederholungen mit [[tueprog]]\nDer Minicomputer\n– Ein Minicomputer ist ein kleiner programmierbarer Computer ohne Bildschirm [[caldoc]]\n– Der Calliope mini 3 besitzt ein Feld aus 5 × 5 roten Leuchtdioden [[caldoc]]\n– Ein neues Programm kann jederzeit über das USB-Kabel aufgespielt werden [[calfaq]]\n– Editor und Übertragungsweg sollten vorher an den Geräten der Schule erprobt werden [[calfaq]] [[calco]]\n– Manche Fehler fallen erst auf dem echten Gerät auf [[hsecal]]",
+  "lernvoraussetzungen": "Die Kinder können eine Rechneroberfläche mit Maus oder Finger bedienen und zu zweit abwechseln. Kästchen auszumalen ist ihnen vertraut, das Programmieren meist neu.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Kästchen zählen und genau ausmalen",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "auf dem Bildschirm Kästchen anklicken",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "eine Vermutung nennen und sie prüfen",
+     "kb": "methode",
+     "tz": [
+      4
+     ]
+    },
+    {
+     "t": "auf das Gerät warten und sich beschäftigen",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Wiederholen heißt, etwas genau noch ein zweites Mal zu tun."
+    },
+    {
+     "t": "Für eine Bewegung braucht man viele Bilder."
+    },
+    {
+     "t": "Jeder Block im Programm läuft immer wieder, egal wo er liegt."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Herzprojekt für Basis, Bild 3 und 4 für Erweitert",
+     "art": "diff"
+    },
+    {
+     "t": "Warteliste und Zusatzaufgabe für Paare ohne freies Gerät",
+     "art": "diff"
+    },
+    {
+     "t": "Geräte, Kabel und Batterien vorher zählen und testen",
+     "art": "material"
+    },
+    {
+     "t": "Schleife mit Armkreis und Wortkarte einführen",
+     "art": "sprache"
+    },
+    {
+     "t": "Zweiten Übertragungsrechner bereitstellen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können am selbst gebauten Daumenkino mit zwei Blättern mit eigenen Worten beschreiben, dass zwei schnell wechselnde Bilder wie eine Bewegung aussehen.",
+   "Die Schülerinnen und Schüler können auf zwei Kästchenrastern Kästchen für Kästchen genau dieselbe Figur in zwei Haltungen entwerfen.",
+   "Die Schülerinnen und Schüler können zu zweit in einem vorbereiteten Programm richtig die eigenen Bilder innerhalb der Schleife anlegen.",
+   "Die Schülerinnen und Schüler können nach dem Versuch mit einem Bild vor der Schleife in einem Satz mit „weil“ erklären, warum manche Bilder immer wiederkommen und ein Bild nur einmal."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Trickfilm-Plan",
+   "s": {
+    "titel": "Mein Trickfilm auf 25 Lämpchen",
+    "groesse": 15,
+    "lin": "2"
+   },
+   "bs": [
+    {
+     "typ": "aufgabe",
+     "anw": "Male in Bild 1 und Bild 2 dieselbe Figur. Eine Kleinigkeit ist anders.",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": ""
+    },
+    {
+     "typ": "bild",
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20660%20310%22%20width=%22660%22%20height=%22310%22%20font-family=%22Arial,%20sans-serif%22%3E%3Ctext%20x=%22155.0%22%20y=%2230%22%20font-size=%2222%22%20text-anchor=%22middle%22%20fill=%22%23222%22%20font-weight=%22bold%22%3EBild%201%3C/text%3E%3Cpath%20d=%22M30%2040h250M30%2040v250M30%2090h250M80%2040v250M30%20140h250M130%2040v250M30%20190h250M180%2040v250M30%20240h250M230%2040v250M30%20290h250M280%2040v250%22%20stroke=%22%23333%22%20stroke-width=%222%22%20fill=%22none%22/%3E%3Ctext%20x=%22505.0%22%20y=%2230%22%20font-size=%2222%22%20text-anchor=%22middle%22%20fill=%22%23222%22%20font-weight=%22bold%22%3EBild%202%3C/text%3E%3Cpath%20d=%22M380%2040h250M380%2040v250M380%2090h250M430%2040v250M380%20140h250M480%2040v250M380%20190h250M530%2040v250M380%20240h250M580%2040v250M380%20290h250M630%2040v250%22%20stroke=%22%23333%22%20stroke-width=%222%22%20fill=%22none%22/%3E%3C/svg%3E",
+     "ratio": 0.47,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": ""
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Warum hört der Film nicht auf?",
+     "loesung": "Die Bilder liegen in „dauerhaft“. Das wiederholt sie immer wieder.",
+     "niveau": 0,
+     "z": 2,
+     "lin": ""
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Für Schnelle: Male noch zwei Bilder.",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": ""
+    },
+    {
+     "typ": "bild",
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20660%20230%22%20width=%22660%22%20height=%22230%22%20font-family=%22Arial,%20sans-serif%22%3E%3Ctext%20x=%22120.0%22%20y=%2230%22%20font-size=%2222%22%20text-anchor=%22middle%22%20fill=%22%23222%22%20font-weight=%22bold%22%3E%E2%98%85%E2%98%85%20Bild%203%3C/text%3E%3Cpath%20d=%22M30%2040h180M30%2040v180M30%2076h180M66%2040v180M30%20112h180M102%2040v180M30%20148h180M138%2040v180M30%20184h180M174%2040v180M30%20220h180M210%2040v180%22%20stroke=%22%23333%22%20stroke-width=%222%22%20fill=%22none%22/%3E%3Ctext%20x=%22470.0%22%20y=%2230%22%20font-size=%2222%22%20text-anchor=%22middle%22%20fill=%22%23222%22%20font-weight=%22bold%22%3E%E2%98%85%E2%98%85%20Bild%204%3C/text%3E%3Cpath%20d=%22M380%2040h180M380%2040v180M380%2076h180M416%2040v180M380%20112h180M452%2040v180M380%20148h180M488%2040v180M380%20184h180M524%2040v180M380%20220h180M560%2040v180%22%20stroke=%22%23333%22%20stroke-width=%222%22%20fill=%22none%22/%3E%3C/svg%3E",
+     "ratio": 0.348,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": ""
+    }
+   ]
+  }
+ ]
+}

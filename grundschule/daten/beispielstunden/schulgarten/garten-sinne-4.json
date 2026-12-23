@@ -1,0 +1,541 @@
+{
+ "thema": "schulgarten/garten-sinne",
+ "titel": "Ein Duftbeet für Herrn Krause, der fast nichts mehr sieht",
+ "kurz": "Die Kinder planen für einen Menschen, der kaum sieht, ein Duftbeet, testen es mit geschlossenen Augen und schreiben eine Führung.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "quellenThemen": [
+  "schulgarten/kraeuter-wildpflanzen"
+ ],
+ "plan": {
+  "grobziel": "Ein Duftbeet für einen Menschen mit starker Sehbeeinträchtigung nach Kriterien planen, erproben und die Wahl begründen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th10-sg-6",
+    "t": "komplexere Gestaltungsvarianten aus gärtnerischer und ästhetischer Sicht auswählen, begründen und umsetzen"
+   }
+  },
+  "kinderziel": "Heute plane ich ein Duftbeet, das auch jemand erleben kann, der fast nichts sieht.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an echten Blättern mit geschlossenen Augen",
+     "mass": "mit mindestens zwei Wörtern",
+     "inhalt": "Duft und Gefühl eines Krautes",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit den Wörtern vom Wortspeicher",
+     "erw": "mit eigenen Vergleichen wie „wie Samt“ oder „wie Kaugummi“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit den Pflanzenkarten",
+     "mass": "nach den vier Regeln",
+     "inhalt": "fünf Pflanzen für das Duftbeet",
+     "op": "anordnen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit drei deutlich verschiedenen Düften, die weit auseinander liegen",
+     "erw": "mit allen fünf Plätzen und einem Fühlschild mit englischem Namen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Test mit geschlossenen Augen",
+     "mass": "behutsam und mit klarer Ansage",
+     "inhalt": "ein Partnerkind am Probebeet entlang",
+     "op": "führen"
+    },
+    "th": [
+     "sozial",
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem festen Satz „Jetzt kommt …“ und der Hand unter der Hand",
+     "erw": "mit eigenen Ansagen, die auch Abstand und Höhe nennen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Führung",
+     "mass": "mit passenden Gründen",
+     "inhalt": "die Anordnung des Beetes",
+     "op": "erläutern"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit drei Sätzen nach dem Satzanfang „Hier riechen Sie …“",
+     "erw": "mit fünf Sätzen und einem Grund für Abstand oder Höhe"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Herr Krause",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vorlesen",
+     "Brainstorming"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Liest den Text „Herr Krause“ vor (Wortlaut in den Notizen).\nFragt: „Was kann Herr Krause noch, was braucht er?“\nSammelt an der Tafel unter „riechen“ und „fühlen“.\nFragt: „Reicht es, schöne Blumen zu pflanzen?“\nStellt den Auftrag: „Wir planen ein Duftbeet. Dann probieren wir selbst aus, ob es funktioniert.“",
+    "kinder": "Hören zu.\nSagen Ideen: „Er kann riechen und tasten“, „Er braucht etwas in Griffhöhe“.\nAntworten: „Nein, er sieht die Farben nicht.“\nWiederholen den Auftrag.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Text „Herr Krause“, Tafel"
+     }
+    ],
+    "kommentar": "Die Geschichte gibt dem Planen einen Menschen. Alle Entscheidungen lassen sich daran prüfen: Kann Herr Krause das erleben?"
+   },
+   {
+    "phase": "Blätter erforschen",
+    "min": 15,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Teilt 6 Gruppen zu 4 ein. Jede Gruppe bekommt sechs Becher mit je einem Blatt: Zitronenmelisse, Salbei, Pfefferminze, Zitronen-Thymian, Lavendel, Rosmarin.\nSagt: „Augen zu. Erst riechen, dann fühlen, dann reiben. Nichts in den Mund.“\nSchreibt Wörter an die Tafel: frisch, herb, süß, Zitrone, rau, weich, glatt, nadelig.\nGeht herum: „Riecht Thymian wie Melisse? Was ist anders?“",
+    "kinder": "Riechen und fühlen reihum mit geschlossenen Augen, ein Kind reicht den Becher.\nReiben das Blatt und riechen noch einmal.\nSammeln zwei Wörter je Pflanze auf einem Zettel.\nStellen fest, dass zwei Pflanzen nach Zitrone riechen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "6 Sätze mit 6 Bechern frischer Blätter, Zettel, Wortspeicher"
+     }
+    ],
+    "kommentar": "Ohne eigene Dufterfahrung kann niemand planen. Die zwei Zitronendüfte sind die spätere Stolperstelle beim Abstand.",
+    "auftrag": [
+     "15 Minuten",
+     "Rieche, fühle und reibe. Schreibt zwei Wörter je Pflanze auf.",
+     "Zu viert, Becher reichen",
+     "Wortspeicher an der Tafel",
+     "Fertig, wenn zu jeder Pflanze zwei Wörter da sind.",
+     "Die Gruppe prüft: Haben wir dasselbe gerochen?",
+     "Duftforschung mit geschlossenen Augen"
+    ]
+   },
+   {
+    "phase": "Das Beet planen",
+    "min": 20,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Verteilt „Pflanzenkarten“ und den Plan. Stellt die vier Regeln vor.\nSagt: „Legt die Karten erst in einer Reihe, dann schreibt ihr sie in die Tabelle.“\nZeigt die Maiglöckchenkarte: „Die ist sehr giftig. Warum gehört sie nicht in Herrn Krauses Beet?“\nGeht herum: „Wo stehen die zwei Zitronendüfte? Kann er das hohe Kraut vorne greifen?“",
+    "kinder": "Schneiden die Karten aus.\nLegen eine Reihe und tauschen Plätze, bis die Regeln stimmen.\nLegen das Maiglöckchen weg und begründen: „Er darf es anfassen, ohne es zu sehen, das ist gefährlich.“\nTragen Platz, Duft und Höhe in die Tabelle ein.\nWer fertig ist, entwirft das Fühlschild.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "6 Scheren"
+     }
+    ],
+    "kommentar": "Die Regeln zwingen zum Abwägen: Verschiedene Düfte trennen, gleiche Düfte weit auseinander, die Minze in den Kübel. Karten legen ist leichter zu ändern als Schreiben.",
+    "auftrag": [
+     "20 Minuten",
+     "Legt fünf Pflanzen nach den Regeln und füllt die Tabelle aus.",
+     "In der Gruppe zu viert",
+     "Pflanzenkarten und Regelkasten",
+     "Fertig, wenn alle vier Regeln stimmen.",
+     "Prüft jede Regel mit dem Finger ab.",
+     "Pflanzplan"
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Blind zuhören",
+    "min": 4,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [],
+    "lehrer": "Sagt an: „Augen zu, streckt die Arme langsam aus, dreht euch einmal, setzt euch wieder.“",
+    "kinder": "Bewegen sich langsam und setzen sich ohne hinzusehen.",
+    "medien": [],
+    "kommentar": "Der Wechsel entspannt und bereitet den Test vor."
+   },
+   {
+    "phase": "Der Test am Probebeet",
+    "min": 16,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Vormachen",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Macht mit einem Kind vor: Führende Hand unter die Hand, langsam, sagt „Jetzt kommt die erste Pflanze“.\nSagt: „Stellt die Becher in der Reihe aus eurem Plan auf den Tisch, eine Handbreit Abstand. Der Kübel steht am Ende.“\nTauscht nach 6 Minuten: „Jetzt das andere Kind.“\nFragt: „Wo mischt sich der Duft? Wo findet ihr nichts?“",
+    "kinder": "Stellen die Becher nach Plan auf.\nZwei Paare je Gruppe: Ein Kind führt, das andere hat die Augen zu und sagt, was es riecht und fühlt.\nDas führende Kind notiert, wo es schwer war: „Bei 2 und 3 riecht alles nach Zitrone.“\nTauschen die Rollen.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Becher mit Blättern je Gruppe, Zettel"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die Probe zeigt, was der Plan auf dem Papier nicht zeigt. Wer selbst geführt wird, merkt, warum Abstand und klare Ansagen wichtig sind.",
+    "auftrag": [
+     "16 Minuten",
+     "Führe dein Partnerkind und höre, was es riecht.",
+     "Zu zweit, zwei Paare je Probebeet",
+     "Satz „Jetzt kommt …“, Hand unter der Hand",
+     "Fertig, wenn jedes Kind einmal geführt wurde.",
+     "Das geführte Kind sagt, was schwer war.",
+     "Test mit geschlossenen Augen"
+    ]
+   },
+   {
+    "phase": "Verbessern und Führung schreiben",
+    "min": 17,
+    "soz": [
+     "ga",
+     "ea"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Schreiben",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Sagt: „Ändert euren Plan, wo der Test Probleme gezeigt hat. Streicht und schreibt neu.“\nZeigt ein Beispiel: „Links neben dem rauen Salbei duftet es nach Zitrone.“\nLässt die Führung in Rollen schreiben: Jedes Kind schreibt mindestens einen Satz.\nWählt eine Gruppe zum Vorlesen und lässt eine andere mit geschlossenen Augen zuhören.",
+    "kinder": "Verbessern die Reihenfolge und begründen die Änderung.\nSchreiben die Führung in Sätzen mit links, rechts, Duft und Gefühl.\nSchnelle Kinder planen das Fühlschild mit englischem Namen.\nLesen eine Führung vor.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Stifte"
+     }
+    ],
+    "kommentar": "Die Führung muss ohne Sehen verständlich sein. Sie zwingt zu Richtungs- und Sinneswörtern statt Farbwörtern.",
+    "auftrag": [
+     "17 Minuten",
+     "Verbessert den Plan und schreibt eine Führung.",
+     "In der Gruppe, jedes Kind mindestens einen Satz",
+     "Beispielsatz, Satzanfang „Hier riechen Sie …“",
+     "Fertig, wenn fünf Sätze dastehen.",
+     "Eine andere Gruppe hört mit geschlossenen Augen zu.",
+     "Führung für Herrn Krause"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Blitzlicht"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Fragt: „Was habt ihr nach dem Test geändert? Warum?“\nFragt: „Würde Herr Krause sich in eurem Beet zurechtfinden? Was fehlt noch?“\nFragt: „Wie hat sich das Führen und Geführtwerden angefühlt?“\nKündigt an, dass die Pläne im Schulgarten aufgehängt werden.",
+    "kinder": "Nennen eine Änderung und den Grund.\nSagen, was fehlt, zum Beispiel ein Weg, eine Bank, ein Schild zum Fühlen.\nBeschreiben Gefühle in einem Satz.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Die fertigen Pläne"
+     }
+    ],
+    "kommentar": "Die Fragen führen auf die Leitfrage zurück: Plant man von der Person aus, ändern sich die Entscheidungen."
+   }
+  ],
+  "material": "Frische Blätter: Zitronenmelisse, Salbei, Pfefferminze, Zitronen-Thymian, Lavendel, Rosmarin (6 Sätze in je 6 Bechern), wenn vorhanden je ein Topf zum Anschauen\n24 Zettel, Wortspeicher an der Tafel\n24 Pflanzpläne (Blatt „Unser Duftbeet“), 6 Blätter Pflanzenkarten, 6 Scheren\nText „Herr Krause“, Tafel, Timer\nVorher: Allergien erfragen, Blätter frisch ernten und mit feuchtem Tuch abdecken",
+  "notizen": "Didaktischer Schwerpunkt\n– Ein Sinnesbeet plant man vom Menschen aus. Nicht die schönste Farbe zählt, sondern was man riecht und gefahrlos anfasst.\n– Regelkonflikte sind gewollt: Zwei Zitronendüfte, eine wuchsfreudige Minze, eine giftige Pflanze.\n\nText zum Vorlesen: Herr Krause\n– „Herr Krause hat sein Leben lang gegärtnert. Jetzt sieht er nur noch, ob es hell oder dunkel ist. Er sagt: ‚Ich möchte wieder an einem Beet stehen. Ich will wissen, was darin wächst.‘ Die Klasse soll ihm ein Hochbeet planen.“\n\nEine gute Lösung\n– Reihe von links: Zitronenmelisse, Salbei, Zitronen-Thymian, Lavendel, Rosmarin. Wird die Minze gewählt, steht sie im Kübel und im Hochbeet bleibt ein Platz frei.\n– Melisse und Thymian riechen beide nach Zitrone, also nicht nebeneinander.\n– Melisse kann hoch werden, Thymian bleibt 10 cm klein: im Hochbeet Melisse nach hinten setzen oder zurückschneiden.\n– Auch andere Reihen sind richtig, wenn die Regeln erfüllt sind.\n\nFühlschild\n– Große Form aus Wollfaden oder Pappe, darunter der englische Name: lemon balm (Melisse), sage (Salbei), mint (Minze), lemon thyme (Zitronen-Thymian), lavender (Lavendel), rosemary (Rosmarin).\n\nDifferenzierung\n– Basis: wählt drei verschiedene Düfte, führt mit festem Satz, schreibt drei Sätze.\n– Erweitert: füllt alle Plätze, plant das Fühlschild, erklärt in der Führung Abstand und Höhe.\n– Wer nicht geführt werden möchte, riecht allein mit geschlossenen Augen. Niemand muss die Augen verbinden.\n\nSicherheit\n– Nur diese Kräuter. Maiglöckchen nur als Bild oder Karte, nie als echte Pflanze.\n– Nichts essen oder in den Mund nehmen, Hände waschen. Allergien vorher klären.\n– Beim Führen langsam, Tische frei räumen, „Stopp“ heißt sofort anhalten.\n\nWenn die Zeit knapp wird\n– Führung auf drei Sätze kürzen.\n– Nur eine Rolle im Test, die zweite in der nächsten Stunde.",
+  "sachanalyse": "Duftbeete planen\n– Bei verschiedenen Duftnoten braucht es genug Abstand, damit sich die Düfte nicht vermischen [[lkb 151]]\n– Hochbeete eignen sich gut, weil die Pflanzen in Nasenhöhe stehen [[lkb 151]]\n– Mit geschlossenen Augen wird das Riechen intensiver [[lkb 151]]\n– Die Minze breitet sich mit unterirdischen Sprossen stark aus und kommt in einen Kübel [[lkb 151–153]]\nPflanzen und Sinne\n– Bei manchen Pflanzen duften die Blätter, wenn man sie berührt oder reibt [[lkbm 4.12]] [[lkb 151]]\n– Gerüche mit passenden Adjektiven zu beschreiben ist schwer, denn schnell fehlen die Worte [[lkb 151]]\n– Pflanzennamen in einer Fremdsprache lassen sich sinnvoll lernen, zum Beispiel auf einem englischen Schild [[lkb 181–182]]\nSicherheit\n– Maiglöckchen können bei Verwechslung mit Bärlauch zu schweren Vergiftungen führen [[lkb 115–116]]\n– Alle giftigen Pflanzen aus dem Garten zu entfernen ist wenig sinnvoll, Kinder sollen sie kennen [[lkb 115–116]]",
+  "lernvoraussetzungen": "Die Kinder kennen einige Kräuter aus der Küche und haben schon an Blüten gerochen. Planen in der Gruppe und kurze Texte schreiben ist geübt. Vertrauensvoll jemanden zu führen braucht Regeln.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Düfte und Oberflächen mit Wörtern beschreiben",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "in einer Gruppe entscheiden und sich einigen",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "jemanden führen und auf Zeichen achten",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "kurze Sätze mit Ortsangaben schreiben",
+     "kb": "methode",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Ein schönes Beet müsse vor allem bunt sein."
+    },
+    {
+     "t": "Alle Pflanzen duften von selbst, auch ohne Berührung.",
+     "b": [
+      "lkb",
+      "151"
+     ]
+    },
+    {
+     "t": "Viele Düfte dicht beieinander seien besonders schön."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Basis mit drei Düften und festem Führungssatz",
+     "art": "diff"
+    },
+    {
+     "t": "Erweitert mit Fühlschild, englischem Namen und Begründungen",
+     "art": "diff"
+    },
+    {
+     "t": "Wortspeicher für Duft- und Tastwörter",
+     "art": "sprache"
+    },
+    {
+     "t": "Blätter frisch ernten, Becher füllen, Tische frei räumen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können an echten Blättern mit geschlossenen Augen mit mindestens zwei Wörtern Duft und Gefühl eines Krautes beschreiben.",
+   "Die Schülerinnen und Schüler können mit den Pflanzenkarten nach den vier Regeln fünf Pflanzen für das Duftbeet anordnen.",
+   "Die Schülerinnen und Schüler können beim Test mit geschlossenen Augen behutsam und mit klarer Ansage ein Partnerkind am Probebeet entlang führen.",
+   "Die Schülerinnen und Schüler können in der Führung mit passenden Gründen die Anordnung des Beetes erläutern."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Pflanzplan",
+   "s": {
+    "titel": "Unser Duftbeet für Herrn Krause",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "typ": "kasten",
+     "titel": "Unsere Regeln",
+     "text": "1. Fünf Pflanzen, **keine giftige**.\n2. Gleiche Düfte stehen **nicht** nebeneinander.\n3. Blätter in Griffhöhe, hohe Pflanzen nicht ganz vorn.\n4. Wählt ihr die Minze, kommt sie in den **Kübel**. Dann bleibt ein Platz frei.",
+     "stil": "merk",
+     "align": "links"
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Platz",
+       "Pflanze",
+       "Duft",
+       "Höhe"
+      ],
+      [
+       "1 (links)",
+       "",
+       "",
+       ""
+      ],
+      [
+       "2",
+       "",
+       "",
+       ""
+      ],
+      [
+       "3",
+       "",
+       "",
+       ""
+      ],
+      [
+       "4",
+       "",
+       "",
+       ""
+      ],
+      [
+       "5 (rechts)",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Kübel",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 7,
+     "sp": 4,
+     "kopf": true,
+     "kopfSp": true,
+     "zh": 11,
+     "align": "links",
+     "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "grau"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Führung für Herrn Krause in fünf Sätzen:",
+     "loesung": "Links steht die Melisse. Sie duftet nach Zitrone. Daneben fühlen Sie den Salbei. Rechts wächst der Lavendel. Die Minze steht im Kübel.",
+     "niveau": 0,
+     "z": 6,
+     "lin": ""
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Plane ein Schild zum Fühlen für eine Pflanze. Schreibe auch den englischen Namen dazu.",
+     "loesung": "Zum Beispiel: Wollfaden in Blattform, darunter „lavender“.",
+     "niveau": 3,
+     "z": 2,
+     "lin": ""
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Pflanzenkarten",
+   "s": {
+    "titel": "Pflanzenkarten",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "typ": "text",
+     "text": "Schneidet die sieben Karten aus. Wählt fünf davon.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "**Zitronen-Melisse**\nBlatt duftet nach Zitrone\nHöhe: 30 bis 80 cm",
+       "**Pfefferminze**\nBlatt duftet nach Pfefferminz\nHöhe: 30 bis 90 cm\nbreitet sich stark aus"
+      ],
+      [
+       "**Salbei**\nBlatt duftet herb\nHöhe: 30 bis 80 cm",
+       "**Zitronen-Thymian**\nBlatt duftet nach Zitrone\nHöhe: 10 cm"
+      ],
+      [
+       "**Lavendel**\nBlüte und Blatt duften\nHöhe: bis 80 cm",
+       "**Rosmarin**\nBlatt duftet würzig\nHöhe: 40 bis 160 cm"
+      ],
+      [
+       "**Maiglöckchen**\nBlüte duftet süß\nHöhe: 30 cm\nACHTUNG: sehr giftig",
+       ""
+      ]
+     ],
+     "zl": 4,
+     "sp": 2,
+     "kopf": false,
+     "zh": 38,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau"
+    }
+   ]
+  }
+ ]
+}

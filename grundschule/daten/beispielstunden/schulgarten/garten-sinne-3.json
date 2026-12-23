@@ -1,0 +1,536 @@
+{
+ "thema": "schulgarten/garten-sinne",
+ "titel": "Psst! Wer macht im Garten welches Geräusch?",
+ "kurz": "Die Kinder lauschen im Garten, zeichnen eine Geräuschelandkarte, trennen Natur und Mensch und spielen ein Gartenstück.",
+ "klasse": "2",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Geräusche im Garten still wahrnehmen, ihre Richtung festhalten und Naturgeräusche von Geräuschen der Menschen unterscheiden",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode",
+    "selbst",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th26-sg-8",
+    "t": "vielfältige Sinneserfahrungen im Garten (insbesondere riechen und schmecken) machen und unterschiedliche Wettererscheinungen beschreiben"
+   }
+  },
+  "kinderziel": "Heute höre ich ganz genau hin und zeichne, woher die Geräusche kommen.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "im Garten mit geschlossenen Augen",
+     "mass": "ruhig",
+     "inhalt": "zwei Minuten lang",
+     "op": "lauschen"
+    },
+    "th": [
+     "selbst"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit einem Finger für jedes neue Geräusch und der Lehrkraft in der Nähe",
+     "erw": "und dabei bei jedem Geräusch leise die Richtung zeigen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "auf der Geräuschelandkarte",
+     "mass": "in der passenden Richtung",
+     "inhalt": "mindestens drei Geräusche mit Zeichen",
+     "op": "eintragen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit drei ausgeschnittenen Geräuschekärtchen",
+     "erw": "mit eigenen Zeichen für fünf Geräusche und Zeichen für laut und leise"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit grünen und roten Kreisen",
+     "mass": "richtig",
+     "inhalt": "die Geräusche aus Natur und von Menschen",
+     "op": "unterscheiden"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "an den drei eigenen Kärtchen",
+     "erw": "an allen Zeichen und an einem Zweifelsfall wie der Gießkanne"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Papier, Steinen, Wasser und Stimme",
+     "mass": "in der Gruppe abgestimmt",
+     "inhalt": "ein Gartenstück von etwa einer Minute",
+     "op": "spielen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit einem festen Geräusch, das auf ein Handzeichen kommt",
+     "erw": "mit Zeichen für leise, laut und Reihenfolge auf einem Spielplan"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Das Hörversteck",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Lernspiel",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Versteckt hinter einem Tuch Gießkanne, Harke, Laubkiste und Schlüsselbund.\nSagt: „Augen zu. Was hörst du?“ Gießt Wasser, harkt über eine Kiste mit Erde, raschelt mit Laub, klimpert mit den Schlüsseln.\nLässt nach jedem Geräusch raten und mit der Stimme nachmachen.\nFragt: „Welches davon kommt auch im Garten ohne Menschen vor?“",
+    "kinder": "Hören mit geschlossenen Augen.\nNennen das Geräusch: „Wasser“, „Harke“.\nMachen es mit der Stimme nach.\nVermuten: „Das Laub raschelt auch im Wind. Die Schlüssel nicht.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tuch als Sichtschutz, Gießkanne mit Wasser und Schale, Harke, Kiste mit Erde, Kiste mit Laub, Schlüsselbund"
+     }
+    ],
+    "kommentar": "Vor dem Lauschen draußen üben die Kinder das Hinhören mit geschlossenen Augen. Die Frage nach Natur und Mensch kündigt das Unterscheiden an."
+   },
+   {
+    "phase": "Regeln und Weg in den Garten",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Erklärt drei Regeln: Wir sitzen weit auseinander. Wir sprechen nicht. Bei der Klangschale hören alle auf.\nGibt jedem Kind ein Sitzkissen, ein Klemmbrett mit der Geräuschelandkarte und einen Stift.\nZeigt auf der Karte: „Du bist in der Mitte. Oben ist, wohin du schaust. Bleib so sitzen.“\nVerteilt die Sitzplätze an einer ruhigen Stelle.",
+    "kinder": "Wiederholen die drei Regeln.\nSuchen ihren Platz und setzen sich.\nZeigen auf der Karte: vorne, hinten, links, rechts.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "24 Sitzkissen, 24 Klemmbretter, Stifte, Klangschale"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Wer sich beim Lauschen nicht mehr umsetzt, kann Richtungen merken. Vorne, hinten, links und rechts werden vorher geklärt."
+   },
+   {
+    "phase": "Lauschen und zeichnen",
+    "min": 15,
+    "soz": [
+     "ea"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Beobachten",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Runde 1, 2 Minuten: „Augen zu. Für jedes neue Geräusch ein Finger.“ Schlägt die Klangschale.\nFragt leise: „Wie viele Finger?“ Lässt nur zeigen.\nRunde 2, 7 Minuten: „Augen auf. Hörst du etwas, male ein kleines Zeichen in das Feld, aus dem es kommt.“\nGeht still herum, zeigt Basiskindern die Kärtchen und flüstert: „Was war das? Woher kam es?“",
+    "kinder": "Sitzen still mit geschlossenen Augen und heben Finger.\nZeigen die Anzahl.\nMalen Zeichen, zum Beispiel Vogel, Wellenlinie für Wind, Rad für ein Auto, in das passende Feld.\nBasis: legt ausgeschnittene Kärtchen in das Feld und klebt sie fest.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     },
+     {
+      "typ": "frei",
+      "name": "Scheren und Klebestifte für die Kärtchen"
+     }
+    ],
+    "kommentar": "Erst nur hören, dann aufschreiben: So konkurrieren Zeichnen und Lauschen nicht sofort. Ein Zeichen je Geräusch genügt, Malkunst zählt nicht.",
+    "auftrag": [
+     "9 Minuten",
+     "Höre zu und male Zeichen in die Richtung, aus der es kommt.",
+     "Allein, still",
+     "Fingerzählen, Kärtchen für die Basis",
+     "Fertig, wenn mindestens drei Felder ein Zeichen haben.",
+     "Die Lehrkraft schaut die Karte an und flüstert eine Frage.",
+     "Geräuschelandkarte"
+    ]
+   },
+   {
+    "phase": "Vergleichen: Natur oder Mensch?",
+    "min": 10,
+    "soz": [
+     "pa"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Partnerinterview",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Sagt: „Zeigt euch die Karten. Hast du etwas gehört, was dein Partner nicht hat?“\nGibt jedem Kind einen grünen und einen roten Stift.\nErklärt: „Grün: Das macht die Natur. Rot: Das machen Menschen oder Technik.“\nRuft zwei Zweifelsfälle auf: Gießkanne, ein Hund an der Leine.",
+    "kinder": "Erzählen zu zweit: „Ich habe hinten ein Auto gehört.“\nKreisen grün oder rot ein.\nBeraten die Zweifelsfälle: „Das Wasser ist Natur, aber der Mensch gießt.“\nSchreiben unten ihr Lieblingsgeräusch auf.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "12 grüne und 12 rote Stifte"
+     }
+    ],
+    "kommentar": "Das Vergleichen zeigt, dass jeder anders hört. Die Zweifelsfälle zeigen, dass man begründen muss und nicht nur sortiert.",
+    "auftrag": [
+     "10 Minuten",
+     "Vergleiche und kreise grün oder rot ein.",
+     "Zu zweit",
+     "Die zwei Farben auf dem Kasten",
+     "Fertig, wenn jedes Zeichen einen Kreis hat.",
+     "Ihr nennt je ein grünes und ein rotes Geräusch.",
+     "Geräuschelandkarte mit Farben"
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Garten wachsen",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [],
+    "lehrer": "Sagt an: „Seid Gras im Wind, dann ein Vogel, der hüpft, dann ein Regenwurm.“ Alle bewegen sich ohne Geräusche.\nGeht danach gemeinsam zurück an die Tische.",
+    "kinder": "Bewegen sich lautlos und sammeln sich.",
+    "medien": [],
+    "kommentar": "Nach langem Sitzen brauchen die Kinder Bewegung, bevor sie laut spielen."
+   },
+   {
+    "phase": "Gartenstück proben",
+    "min": 18,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Erkunden"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Bildet 6 Gruppen zu 4. Jede Gruppe bekommt Papier, 2 Steine, eine Schüssel Wasser mit Becher.\nSagt: „Spielt eine Minute im Garten. Jedes Kind macht ein Geräusch aus eurer Karte.“ Zeigt: Regen mit den Fingern auf Papier, Schritte mit Steinen, Gießen mit Wasser, Vogel mit der Stimme.\nStellt für Erweiterte den Spielplan vor: Kästchen mit Zeichen für leise, laut und Reihenfolge.\nRät: „Einigt euch auf ein Handzeichen für Anfang und Ende.“",
+    "kinder": "Wählen aus ihren Karten vier Geräusche.\nProbieren die Materialien aus und verteilen die Geräusche.\nLegen die Reihenfolge fest, Erweiterte zeichnen den Spielplan.\nProben zwei Mal mit Anfangs- und Endzeichen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "6 Sets: Papier, 2 Steine, Schüssel mit etwas Wasser, Becher, Unterlage, Lappen"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die Geräusche aus der eigenen Karte werden nachgestaltet. Dabei hören die Kinder noch einmal genau hin, wie ein Geräusch klingt.",
+    "auftrag": [
+     "18 Minuten",
+     "Spielt eine Minute im Garten.",
+     "In der Gruppe zu viert",
+     "Eure Karten, Vorführen der Lehrkraft",
+     "Fertig, wenn ihr zwei Mal mit Anfang und Ende geübt habt.",
+     "Die Gruppe fragt sich: Hat jedes Kind ein Geräusch?",
+     "Gartenstück mit Spielplan"
+    ]
+   },
+   {
+    "phase": "Aufführen und zeigen",
+    "min": 17,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Beobachten"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Lässt jede Gruppe nacheinander spielen, höchstens eine Minute. Die anderen schließen die Augen.\nFragt danach: „Welches Geräusch habt ihr erkannt? Zeigt es auf eurer Karte. Natur oder Mensch?“\nStellt den Timer für je 2 Minuten und hält die Aufstellung fest.\nLobt genaues Spielen: „Ich konnte das Wasser deutlich hören.“",
+    "kinder": "Spielen ihr Stück.\nDie anderen lauschen, zeigen danach auf ein Zeichen ihrer Karte oder sagen „Das habe ich nicht“.\nSagen Natur oder Mensch.\nGeben eine freundliche Rückmeldung.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Zeigen auf der eigenen Karte hält die Zuhörenden aktiv und verbindet das Gespielte mit dem Gehörten."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Fragt: „Welches Geräusch hast du heute zum ersten Mal bemerkt?“\nFragt: „Waren mehr grüne oder mehr rote Kreise auf deiner Karte? Was meinst du, warum?“\nLässt mit dem Daumen zeigen: „Ich konnte still lauschen.“",
+    "kinder": "Nennen ein Geräusch.\nVergleichen die Farben und vermuten: „Neben der Straße ist es mehr rot.“\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Gesammelte Landkarten"
+     }
+    ],
+    "kommentar": "Die Frage nach grün und rot lenkt auf den Garten als Ort, an dem man Natur hören kann, wenn es ruhig ist."
+   }
+  ],
+  "material": "24 Geräuschelandkarten (Blatt), 6 Blätter Geräuschekärtchen für die Basis\n24 Klemmbretter, Sitzkissen, Stifte, 12 grüne und 12 rote Stifte, 6 Scheren, 6 Klebestifte, Klangschale\nHörversteck: Tuch, Gießkanne mit Wasser und Schale, Harke, Kiste mit Erde, Laubkiste, Schlüsselbund\n6 Sets Geräuschemacher: Papier, 2 Steine, Schüssel mit etwas Wasser, Becher, Lappen\nSpielplan für Erweiterte: A5-Blätter mit 4 Kästchen nebeneinander\nVorher: eine ruhige Stelle im Garten ohne Straßenlärm suchen, Allergien gegen Insektenstiche erfragen",
+  "notizen": "Didaktischer Schwerpunkt\n– Wer still ist, hört viele Quellen. Die Kinder lernen, Richtung und Herkunft eines Geräuschs festzuhalten.\n– Natur und Mensch sind nicht immer eindeutig. Solche Fälle offen lassen und begründen, zum Beispiel Gießen: Wasser ist Natur, der Mensch macht es.\n– Bei Regen oder viel Lärm: am offenen Fenster lauschen, sonst gleicher Ablauf.\n\nZeichen für die Karte\n– Vogel: kleiner Schnabel. Wind: Wellenlinie. Biene: Punkt mit Flügeln. Auto: Rad. Stimme: Mund. Wasser: Tropfen.\n– Die Kinder dürfen eigene Zeichen erfinden.\n\nSpielplan (Erweitert)\n– Vier Kästchen in Reihenfolge. Kleines Zeichen für leise, großes Zeichen für laut.\n\nDifferenzierung\n– Basis: drei Kärtchen ausschneiden und legen, ein festes Geräusch im Stück, Handzeichen der Gruppe.\n– Erweitert: fünf eigene Zeichen mit laut und leise, Zweifelsfall begründen, Spielplan führen.\n– Kinder, die nicht gern die Augen schließen, schauen auf den Boden.\n– Bei anderer Kinderzahl Gruppen zu dritt oder zu fünft, die Materialsets reichen.\n\nSicherheit\n– Sitzplätze weit weg von Bienenweide und Wasserstellen. Nichts anfassen oder essen.\n– Steine nicht werfen. Wasser vom Tisch wischen, damit niemand rutscht.\n\nWenn die Zeit knapp wird\n– Nur drei Gruppen führen auf, die anderen zeigen ihr Stück später.\n– Die Bewegungspause beim Rückweg erledigen.",
+  "sachanalyse": "Hören im Garten\n– Mit geschlossenen Augen lauscht man Naturgeräuschen wie Bienensummen, Vogelgesang, plätscherndem Wasser oder Regen [[lkb 151]]\n– Zum Lauschen eignen sich nur ruhige Stellen ohne Straßenlärm [[lkb 151]]\n– Eine Geräuschelandkarte mit Symbolen zeigt, wie viele Geräusche von Menschen und Technik stammen [[lkb 151]]\n– Aufgenommene Gartengeräusche kann man als Hörquiz verwenden [[lkb 151]]\nSinne und Gestalten\n– Je mehr Sinne aktiv sind, desto besser wird eine Erfahrung verankert [[lkb 150]]\n– Das Schulen der Sinne regt Kreativität und Fantasie an und stärkt die Konzentration [[lkb 150]]\n– Geräusche aus dem Garten regen zu Klangexperimenten an [[lkb 179]]",
+  "lernvoraussetzungen": "Die Kinder kennen Geräusche von Vögeln, Wasser und Autos aus dem Alltag. Kurze Sätze lesen und einfache Zeichen malen gelingt. Eine Weile still zu sein, ist für manche noch anstrengend.",
+  "lv": {
+   "vw": [
+    {
+     "t": "vorne, hinten, links und rechts unterscheiden",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "kurze Zeit still sitzen und zuhören",
+     "kb": "selbst",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "in einer Gruppe nacheinander spielen",
+     "kb": "methode",
+     "tz": [
+      4
+     ]
+    },
+    {
+     "t": "wissen, dass Geräusche von verschiedenen Dingen kommen",
+     "kb": "sach",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Man nimmt nur das Lauteste wahr, leise Geräusche werden überhört."
+    },
+    {
+     "t": "Alles, was im Garten klingt, sei Natur."
+    },
+    {
+     "t": "Die Richtung wird nach dem Umdrehen verwechselt, weil die Karte nicht mitgedreht wird."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Geräuschekärtchen für die Basis, eigene Zeichen und Spielplan für Erweiterte",
+     "art": "diff"
+    },
+    {
+     "t": "Feste Rollen im Stück: wer nur ein Geräusch hat, beginnt mit Handzeichen",
+     "art": "diff"
+    },
+    {
+     "t": "Richtungswörter vorher mit Zeigen sichern",
+     "art": "sprache"
+    },
+    {
+     "t": "Stelle ohne Lärm, Materialsets und Klemmbretter vorbereiten",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können im Garten mit geschlossenen Augen ruhig zwei Minuten lang lauschen.",
+   "Die Schülerinnen und Schüler können auf der Geräuschelandkarte in der passenden Richtung mindestens drei Geräusche mit Zeichen eintragen.",
+   "Die Schülerinnen und Schüler können mit grünen und roten Kreisen richtig die Geräusche aus Natur und von Menschen unterscheiden.",
+   "Die Schülerinnen und Schüler können mit Papier, Steinen, Wasser und Stimme in der Gruppe abgestimmt ein Gartenstück von etwa einer Minute spielen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Geräuschelandkarte",
+   "s": {
+    "titel": "Meine Geräuschelandkarte",
+    "groesse": 15,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "typ": "text",
+     "text": "Du sitzt in der Mitte. Oben ist **vorne**. Dahin schaust du.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "**ICH**",
+       ""
+      ],
+      [
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 3,
+     "sp": 3,
+     "kopf": false,
+     "zh": 40,
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau"
+    },
+    {
+     "typ": "kasten",
+     "titel": "Kreise ein",
+     "text": "**grün:** Das macht die Natur.\n**rot:** Das machen Menschen oder Technik.",
+     "stil": "tipp",
+     "align": "links"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Am liebsten habe ich gehört:",
+     "loesung": "Zum Beispiel: die Vögel.",
+     "niveau": 0,
+     "z": 1,
+     "lin": ""
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Geräuschekärtchen",
+   "s": {
+    "titel": "Geräuschekärtchen",
+    "groesse": 15,
+    "lin": "3"
+   },
+   "bs": [
+    {
+     "typ": "text",
+     "text": "Schneide drei Kärtchen aus, die du gehört hast. Male ein Zeichen dazu. In die leeren Kärtchen schreibst oder malst du Neues.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Vogel",
+       "Biene",
+       "Wind",
+       "Wasser"
+      ],
+      [
+       "Stimmen",
+       "Auto",
+       "Schritte",
+       "Tür"
+      ],
+      [
+       "",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 3,
+     "sp": 4,
+     "kopf": false,
+     "zh": 40,
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "senk": "oben"
+    }
+   ]
+  }
+ ]
+}
