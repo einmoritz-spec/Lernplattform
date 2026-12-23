@@ -29676,5 +29676,340 @@
       "ohneJahr": true
     },
     "web": true
+  },
+  {
+    "id": "gigesch",
+    "kurz": "gesundheitsinformation.de: Geschmackssinn",
+    "titel": "Wie funktioniert der Geschmackssinn?",
+    "autoren": "",
+    "verlag": "IQWiG, gesundheitsinformation.de",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.gesundheitsinformation.de/wie-funktioniert-der-geschmackssinn.html",
+    "apa": {
+      "org": "IQWiG, gesundheitsinformation.de",
+      "url": "https://www.gesundheitsinformation.de/wie-funktioniert-der-geschmackssinn.html",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "gigleich",
+    "kurz": "gesundheitsinformation.de: Gleichgewichtssinn",
+    "titel": "Wie funktioniert der Gleichgewichtssinn?",
+    "autoren": "",
+    "verlag": "IQWiG, gesundheitsinformation.de",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.gesundheitsinformation.de/wie-funktioniert-der-gleichgewichtssinn.html",
+    "apa": {
+      "org": "IQWiG, gesundheitsinformation.de",
+      "url": "https://www.gesundheitsinformation.de/wie-funktioniert-der-gleichgewichtssinn.html",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "aokintero",
+    "kurz": "AOK: Interozeption",
+    "titel": "Interozeption – die Wahrnehmung des Körperinneren",
+    "autoren": "",
+    "verlag": "AOK",
+    "jahr": "2026",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.aok.de/pk/magazin/koerper-psyche/psychologie/interozeption-wahrnehmung-des-koerperinneren/",
+    "apa": {
+      "org": "AOK",
+      "url": "https://www.aok.de/pk/magazin/koerper-psyche/psychologie/interozeption-wahrnehmung-des-koerperinneren/"
+    },
+    "web": true
+  },
+  {
+    "id": "dgillu",
+    "kurz": "dasGehirn.info: Geschmacksillusionen",
+    "titel": "Süß statt sauer – Illusion für den Geschmackssinn",
+    "autoren": "",
+    "verlag": "dasGehirn.info",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dasgehirn.info/wahrnehmen/truegerische-wahrnehmung/geschmacksverwirrung",
+    "apa": {
+      "org": "dasGehirn.info",
+      "url": "https://www.dasgehirn.info/wahrnehmen/truegerische-wahrnehmung/geschmacksverwirrung",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "spsinne",
+    "kurz": "Spektrum: Außergewöhnliche Sinne",
+    "titel": "Wahrnehmung: 10 außergewöhnliche Sinne",
+    "autoren": "",
+    "verlag": "Spektrum.de",
+    "jahr": "2014",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.spektrum.de/wissen/10-aussergewoehnliche-sinne/1289498",
+    "apa": {
+      "org": "Spektrum.de",
+      "url": "https://www.spektrum.de/wissen/10-aussergewoehnliche-sinne/1289498"
+    },
+    "web": true
+  },
+  {
+    "id": "bzgsonne",
+    "kurz": "BIÖG: Sonnenschutz für Kinder",
+    "titel": "Ohne Wenn und Aber: Sonnenschutz für Kinder",
+    "autoren": "",
+    "verlag": "kindergesundheit-info.de",
+    "jahr": "2015",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.kindergesundheit-info.de/fileadmin/user_upload/kindergesundheit-info.de/sonnenschutz-kinder_BZgA_kindergesundheit-info.pdf",
+    "apa": {
+      "org": "kindergesundheit-info.de",
+      "url": "https://www.kindergesundheit-info.de/fileadmin/user_upload/kindergesundheit-info.de/sonnenschutz-kinder_BZgA_kindergesundheit-info.pdf"
+    },
+    "web": true
+  },
+  {
+    "id": "ubaohr",
+    "kurz": "Umweltbundesamt: Lärm und Kinderohren",
+    "titel": "Lärm: Nichts für kleine Kinderohren",
+    "autoren": "",
+    "verlag": "Umweltbundesamt",
+    "jahr": "2014",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.umweltbundesamt.de/presse/pressemitteilungen/laerm-nichts-fuer-kleine-kinderohren",
+    "apa": {
+      "org": "Umweltbundesamt",
+      "url": "https://www.umweltbundesamt.de/presse/pressemitteilungen/laerm-nichts-fuer-kleine-kinderohren"
+    },
+    "web": true
+  },
+  {
+    "id": "gvblind",
+    "kurz": "Gesundheitsportal Österreich: Blindheit",
+    "titel": "Blindheit",
+    "autoren": "",
+    "verlag": "gesundheit.gv.at",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.gesundheit.gv.at/krankheiten/behinderung/blindheit",
+    "apa": {
+      "org": "gesundheit.gv.at",
+      "url": "https://www.gesundheit.gv.at/krankheiten/behinderung/blindheit",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "sdwkast",
+    "kurz": "SDW: Rosskastanie",
+    "titel": "Faltblatt Rosskastanie",
+    "autoren": "",
+    "verlag": "Schutzgemeinschaft Deutscher Wald",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.sdw.de/fileadmin/Bundesverband/01_Dateien/Infobl%C3%A4tter/Faltblatt_Rosskastanie.pdf",
+    "apa": {
+      "org": "Schutzgemeinschaft Deutscher Wald",
+      "url": "https://www.sdw.de/fileadmin/Bundesverband/01_Dateien/Infobl%C3%A4tter/Faltblatt_Rosskastanie.pdf",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "klxuhr",
+    "kurz": "Klexikon: Uhr",
+    "titel": "Uhr",
+    "autoren": "",
+    "verlag": "Klexikon",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://klexikon.zum.de/wiki/Uhr",
+    "apa": {
+      "org": "Klexikon",
+      "url": "https://klexikon.zum.de/wiki/Uhr",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "stvoan2",
+    "kurz": "StVO Anlage 2",
+    "titel": "Anlage 2 StVO (Vorschriftzeichen)",
+    "autoren": "",
+    "verlag": "Bundesministerium der Justiz",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.gesetze-im-internet.de/stvo_2013/anlage_2.html",
+    "apa": {
+      "org": "Bundesministerium der Justiz",
+      "url": "https://www.gesetze-im-internet.de/stvo_2013/anlage_2.html",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "nwheft2",
+    "kurz": "Hilfe-Portal: Vermutung und Verdacht",
+    "titel": "Was kann ich tun bei Vermutung und Verdacht? (Heft 02)",
+    "autoren": "",
+    "verlag": "Unabhängige Beauftragte für Fragen des sexuellen Kindesmissbrauchs",
+    "jahr": "2025",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.bmbfsfj.bund.de/resource/blob/205076/86b02cfd693f01c8e910017e7151a83d/was-kann-ich-tun-bei-vermutung-und-verdacht-heft-02-data.pdf",
+    "apa": {
+      "org": "Unabhängige Beauftragte für Fragen des sexuellen Kindesmissbrauchs",
+      "url": "https://www.bmbfsfj.bund.de/resource/blob/205076/86b02cfd693f01c8e910017e7151a83d/was-kann-ich-tun-bei-vermutung-und-verdacht-heft-02-data.pdf"
+    },
+    "web": true
+  },
+  {
+    "id": "klxamsel",
+    "kurz": "Klexikon: Amsel",
+    "titel": "Amsel",
+    "autoren": "",
+    "verlag": "Klexikon",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://klexikon.zum.de/wiki/Amsel",
+    "apa": {
+      "org": "Klexikon",
+      "url": "https://klexikon.zum.de/wiki/Amsel",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "klxrotk",
+    "kurz": "Klexikon: Rotkehlchen",
+    "titel": "Rotkehlchen",
+    "autoren": "",
+    "verlag": "Klexikon",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://klexikon.zum.de/wiki/Rotkehlchen",
+    "apa": {
+      "org": "Klexikon",
+      "url": "https://klexikon.zum.de/wiki/Rotkehlchen",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "klxsperl",
+    "kurz": "Klexikon: Haussperling",
+    "titel": "Haussperling",
+    "autoren": "",
+    "verlag": "Klexikon",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://klexikon.zum.de/wiki/Haussperling",
+    "apa": {
+      "org": "Klexikon",
+      "url": "https://klexikon.zum.de/wiki/Haussperling",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "klxspecht",
+    "kurz": "Klexikon: Spechte",
+    "titel": "Spechte",
+    "autoren": "",
+    "verlag": "Klexikon",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://klexikon.zum.de/wiki/Spechte",
+    "apa": {
+      "org": "Klexikon",
+      "url": "https://klexikon.zum.de/wiki/Spechte",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "klxmeise",
+    "kurz": "Klexikon: Meisen",
+    "titel": "Meisen",
+    "autoren": "",
+    "verlag": "Klexikon",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://klexikon.zum.de/wiki/Meisen",
+    "apa": {
+      "org": "Klexikon",
+      "url": "https://klexikon.zum.de/wiki/Meisen",
+      "ohneJahr": true
+    },
+    "web": true
   }
 ]

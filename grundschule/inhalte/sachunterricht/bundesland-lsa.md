@@ -30,18 +30,17 @@ schlagworte: Sachsen-Anhalt, Magdeburg, Halle, Dessau, Wittenberg, Quedlinburg, 
 - **Nationalpark Harz** mit dem Brocken als höchstem Punkt [[nphar 1]] und **Biosphärenreservat Mittelelbe** [[lsawill 20]]
 - **Biber** in den Wäldern und Auen an der Elbe, z. B. bei Burg [[lsakr 1]]
 - **Luchs:** Im Harz war er seit dem frühen 19. Jahrhundert ausgerottet. Von 2000 bis 2006 wurden im Nationalpark 24 Luchse freigelassen, seitdem vermehren sie sich dort. [[pwharz 1]]
-- Brockenbahn auf den Brocken [[ohne Beleg]]
 - **UNESCO-Welterbe:** Quedlinburg, Naumburger Dom, Bauhaus in Dessau, Gartenreich Dessau-Wörlitz, Luthergedenkstätten in Wittenberg und Eisleben [[lsawill 2, 5]]
 - **Himmelsscheibe von Nebra:** rund 3 600 Jahre alt, zeigt die älteste bekannte konkrete Darstellung des Himmels; im Landesmuseum in Halle [[lmhim 1]]
 - Magdeburger Dom und **Straße der Romanik**, eine rund 1200 km lange Route auf den Spuren der ottonischen Kaiser [[lsarom 1]]
-- **Harz:** Rappbode-Talsperre mit langer Hängebrücke [[lsawill 24]]; Hexentanzplatz bei Thale [[lsamal 22]]; Burg Falkenstein und Bodetal [[ohne Beleg]]
+- **Harz:** Rappbode-Talsperre mit langer Hängebrücke [[lsawill 24]]; Hexentanzplatz bei Thale [[lsamal 22]]
 
 ### Wappen und Politik
 Im **Landeswappen** stehen der preußische **Adler** und der **Bär** von Anhalt. [[ltlsaw 1]] Die **Landesflagge** ist gelb-schwarz mit dem Wappen in der Mitte. [[lsahoh 1]]
 
 Sachsen-Anhalt hat **11 Landkreise** und **3 kreisfreie Städte** (Magdeburg, Halle, Dessau-Roßlau). [[lsakk 1]]
 
-Der **Landtag** sitzt in Magdeburg. [[ltlsav 1]] „**Land der Frühaufsteher**“ ist ein bekannter Slogan. [[ohne Beleg]]
+Der **Landtag** sitzt in Magdeburg. [[ltlsav 1]]
 
 ### Geschichte
 Sachsen-Anhalt gibt es seit **1990** wieder. Zu DDR-Zeiten war es ab 1952 in die Bezirke Magdeburg und Halle geteilt. [[ltlsaw 1]] 

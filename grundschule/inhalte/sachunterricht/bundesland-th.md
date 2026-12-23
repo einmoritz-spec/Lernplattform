@@ -28,9 +28,9 @@ Weitere Städte: Jena, Gera, Weimar, Gotha, Eisenach, Suhl, Nordhausen, Altenbur
 ### Natur und Kultur
 - **Nationalpark Hainich** (alte Buchenwälder, UNESCO-Weltnaturerbe) [[unmpl 1]] mit Baumkronenpfad [[mvpth 1]]
 - **Wartburg** bei Eisenach (UNESCO): Luther übersetzte hier das Neue Testament [[unwar 1]]
-- **Weimar:** Walter Gropius gründete hier 1919 das **Bauhaus** [[bauko 1]]; Stadt von Goethe und Schiller, Gründungsort der Weimarer Republik (1919) [[thkre19 1]]; Zwiebelmarkt [[ohne Beleg]]
+- **Weimar:** Walter Gropius gründete hier 1919 das **Bauhaus** [[bauko 1]]; Stadt von Goethe und Schiller, Gründungsort der Weimarer Republik (1919) [[thkre19 1]]
 - **Erfurt:** Alte Synagoge, Mikwe (Ritualbad) und Steinernes Haus sind UNESCO-Welterbe [[unerf 1]]; **Krämerbrücke** (120 m lang) [[thkre19 1]]; Dom und Severikirche über dem Domplatz [[mvpth 1]]
-- **Jena:** Optik, Carl Zeiss [[thmh26 1]]; Zeiss-Planetarium [[ohne Beleg]]
+- **Jena:** Optik, Carl Zeiss [[thmh26 1]]
 - **Kyffhäuser:** Sage von Kaiser Barbarossa, der im Berg schläft [[kydenk 1]]
 - **Sonneberg:** Deutsches Spielzeugmuseum [[mvtku 1]]
 - **Lauscha:** mundgeblasener Christbaumschmuck aus Glas, seit 2021 immaterielles Kulturerbe [[unlau 1]]
@@ -41,15 +41,13 @@ Wappen: ein goldgekrönter, rot-silbern gestreifter **Löwe** auf blauem Grund, 
 
 Thüringen hat **17 Landkreise** [[thheu21 1]] und **5 kreisfreie Städte**: Erfurt, Gera, Jena, Suhl und Weimar. [[thstatk 1]] Eisenach gehört seit Juli 2021 wieder zum Wartburgkreis. [[thstatg 1]]
 
-Der **Landtag** sitzt in Erfurt. [[ohne Beleg]]
-
 ### Geschichte
 Das Land Thüringen wurde zum ersten Mal **1920** gegründet. In der **DDR** schaffte man die Länder 1952 praktisch ab, an die Stelle Thüringens traten die Bezirke **Erfurt, Gera und Suhl**. Mit der deutschen Einheit **1990** entstand das Land neu. [[bpbth22 1]]
 
 ### Erinnern
 Auf dem Ettersberg bei Weimar errichtete die SS 1937 das Konzentrationslager **Buchenwald**. Am 11. April 1945 befreite es die US-Armee. Heute erinnert dort eine Gedenkstätte an die Verbrechen. [[bpbbuch 1]]
 
-Das Unterrichtsmaterial der Gedenkstätte zu Kindern und Jugendlichen im Lager ist für Lernende ab etwa 15 Jahren gedacht. [[buchwvb 1]] In der Grundschule passt eher ein ruhiges Gespräch, wenn Kinder danach fragen. [[ohne Beleg]]
+Das Unterrichtsmaterial der Gedenkstätte zu Kindern und Jugendlichen im Lager ist für Lernende ab etwa 15 Jahren gedacht. [[buchwvb 1]]
 
 ## Typische Fehler
 - Kinder kennen einzelne Orte, etwa von Verwandten oder Ausflügen, aber nicht, wie sie zueinander liegen. [[adaerde18 224]] Lage und Entfernung werden sicherer, wenn solche Aufgaben mehrmals gelöst werden. [[adaerde18 224–225]]

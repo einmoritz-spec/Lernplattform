@@ -50,9 +50,9 @@ Kabel bestehen deshalb aus einem **Kupferdraht** (Leiter) mit einer **Kunststoff
 
 ### Sicherheit
 - Strom aus der **Steckdose** darf nicht für Experimente genutzt werden [[bfstrom 2]] – bereits 230 Volt Wechselspannung können tödlich sein. [[suvast 1]]
-- Batterie **nicht kurzschließen** (Pole direkt verbinden): Sie kann sich stark erhitzen und sogar explodieren, der Draht kann durchbrennen [[scilu 1]]; auslaufen kann sie auch [[ohne Beleg]].
-- Keine beschädigten Kabel oder Geräte benutzen und Geräte nicht in der Nähe von Wasser bedienen [[dshweb 1]], auch nicht mit nassen Händen [[ohne Beleg]].
-- Abstand zu Oberleitungen der Bahn und zu Hochspannungsleitungen [[vdekind 1]]; Drachen mit mehreren hundert Metern Abstand zu Freileitungen [[nbwstrom 1]] und nur auf freien Wiesen [[ohne Beleg]] steigen lassen.
+- Batterie **nicht kurzschließen** (Pole direkt verbinden): Sie kann sich stark erhitzen und sogar explodieren, der Draht kann durchbrennen [[scilu 1]].
+- Keine beschädigten Kabel oder Geräte benutzen und Geräte nicht in der Nähe von Wasser bedienen [[dshweb 1]].
+- Abstand zu Oberleitungen der Bahn und zu Hochspannungsleitungen [[vdekind 1]]; Drachen mit mehreren hundert Metern Abstand zu Freileitungen [[nbwstrom 1]] steigen lassen.
 
 ### Strom im Werkstück
 Mit dem Stromkreis werden Werkstücke lebendig: Beleuchtung in einer Puppenstube, Gespensterburg oder Schatztruhe, Laterne, Frage-Antwort-Spiel mit Signallampe, **Heißer Draht** (Geschicklichkeitsspiel), Motor an Seilwinde oder Kran. [[lpwe10 26]]

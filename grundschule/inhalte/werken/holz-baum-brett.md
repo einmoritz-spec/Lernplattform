@@ -40,8 +40,6 @@ Durch die Holzernte im Wald haben viele Menschen einen Arbeitsplatz. [[wf 84]]
 - Beim **Trocknen** schrumpft das Holz, bei Nässe quillt es wieder. [[wb 20]]
 - Auch **Reste** werden genutzt: Rinde, Späne und Sägemehl stecken z. B. in Spanplatten. [[wb 39]]
 
-Holzberufe: Tischler/in (Schreiner/in), Zimmerer/Zimmerin, Holzbearbeitungsmechaniker/in, Drechsler/in, Holzbildhauer/in. [[ohne Beleg]]
-
 ### Holz heimischer Bäume [[wf 13, 17, 23, 25, 27, 29, 31, 33, 35, 37, 39, 41, 43]]
 | Baum | Holz und Verwendung (nach der Waldfibel) |
 |---|---|

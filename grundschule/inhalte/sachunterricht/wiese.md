@@ -18,7 +18,7 @@ Eine Wiese hat **Stockwerke** mit eigenen Bewohnern. Unten ist es relativ feucht
 - **Blatt- und Streuschicht:** Heuschrecken, Käfer, Blattwanzen, Zikaden [[lnvbr 10–11]]
 - **Bodenschicht** (Wurzelschicht, der „Keller“): Bodentiere und Pilze zersetzen totes Pflanzenmaterial zu Humus [[hewies 2–3]]
 
-Auf Äckern, Weiden und Wiesen leben auch **Feldhase, Feldmaus und Feldlerche**. [[laf 30]] Dazu kommen Star und Igel. [[ohne Beleg]]
+Auf Äckern, Weiden und Wiesen leben auch **Feldhase, Feldmaus und Feldlerche**. [[laf 30]]
 
 ### Bedeutung und Gefährdung
 **Vom Rasen zur Blumenwiese:** Es genügt nicht, das häufige Mähen einzustellen – der Boden muss „ausgemagert“ werden, etwa durch konsequente, zweimal pro Jahr stattfindende Mahd, bei der das Heu entfernt wird. Auch dann kann es mehr als 10 Jahre dauern, bis sich die Artenvielfalt merklich erhöht. [[lkb 78]]

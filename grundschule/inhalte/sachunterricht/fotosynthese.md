@@ -29,7 +29,6 @@ Grüne Pflanzen stellen ihre Nahrung **selbst** her. Das nennt man **Fotosynthes
 
 ### Warum Fotosynthese für alle wichtig ist
 - Pflanzen sind die **Produzenten**: Sie bauen mit Hilfe der Sonnenenergie aus Wasser und Kohlenstoffdioxid Biomasse auf. Konsumenten – auch wer Fleisch isst – sind auf die durch Photosynthese erzeugte organische Substanz direkt oder indirekt angewiesen. [[lkb 133]]
-- Der **Sauerstoff** in der Luft, den Menschen und Tiere atmen, stammt aus der Fotosynthese von Landpflanzen und Algen. Ein großer Teil kommt von winzigen Algen im Meer. [[ohne Beleg]]
 - Bäume **binden Kohlenstoffdioxid** und lagern den Kohlenstoff im Holz ein: Die Wälder in Deutschland binden so jährlich 44 Millionen Tonnen CO₂. [[wf 82]]
 
 ### Pflanzen atmen auch

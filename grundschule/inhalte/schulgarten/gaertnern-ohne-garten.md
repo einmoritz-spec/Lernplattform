@@ -53,7 +53,7 @@ An einem gewöhnlichen Hochbeet sitzt man im Rollstuhl nur seitlich. Bequemer si
 |---|---|---|
 | Tischbeet | von allen Seiten unterfahrbar | wenig Erde, deshalb Pflanzen mit flachen Wurzeln: Salat, Kresse, Spinat, Radieschen |
 | Rollibeet mit T- oder trichterförmigem Querschnitt | unterfahrbar und in der Mitte tiefe Erde bis zum Boden | am Rand Flachwurzler, in der Mitte auch Möhren und Tomaten |
-Hohe Pflanzen wie Mais, Bohnen und Tomaten stehen besser im tiefen Beet oder im Boden. Hochbeete trocknen je nach Bauart schneller aus und müssen häufiger gegossen werden. [[fuchs22 10–11]] Ob Höhe und Beinfreiheit passen, probiert man am besten vor dem Bau mit dem Kind aus. [[ohne Beleg]]
+Hohe Pflanzen wie Mais, Bohnen und Tomaten stehen besser im tiefen Beet oder im Boden. Hochbeete trocknen je nach Bauart schneller aus und müssen häufiger gegossen werden. [[fuchs22 10–11]]
 
 ### Mini-Hochbeet und Pflanzquadrate [[mat 2.4]] [[mat 2.5]]
 Wenn für einen richtigen Garten kein Platz ist, baut man ein **Mini-Hochbeet** aus Brettern und Vierkanthölzern. Beim **Beet wie ein Schachbrett** teilt man die Fläche mit Schnur in Felder von 25 cm Kantenlänge: Ein Mini-Hochbeet von 50 cm hat **4 Felder**, ein Beet von 1 m Kantenlänge hat **16 Felder**.
