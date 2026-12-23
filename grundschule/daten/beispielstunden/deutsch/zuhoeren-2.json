@@ -1,0 +1,432 @@
+{
+ "thema": "deutsch/zuhoeren",
+ "titel": "Pssst, der Schulhof erzählt: Unsere erste Hörkarte",
+ "kurz": "Die Kinder lauschen draußen, zeichnen Geräusche nach ihrer Richtung auf, testen eine Ansage bei Lärm und Ruhe und wählen ein Ruhezeichen.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Geräusche aufmerksam wahrnehmen, unterscheiden und ihrer Richtung zuordnen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "selbst"
+   ],
+   "kb": "Zuhören",
+   "quelle": {
+    "id": "th10-d-2",
+    "t": "akustisch und rhythmisch wahrnehmen, z. B."
+   }
+  },
+  "grobziel2": "Eine gemeinsame Vereinbarung für das Zuhören treffen und beachten",
+  "grobMeta2": {
+   "th": [
+    "sozial",
+    "selbst"
+   ],
+   "kb": "Sprechen",
+   "quelle": {
+    "id": "kmk-d-sz3",
+    "t": "beachten (gemeinsam entwickelte) Gesprächsregeln; achten auf eine wertschätzende Gesprächsatmosphäre"
+   }
+  },
+  "kinderziel": "Heute hören wir ganz genau hin und zeichnen auf, woher etwas klingt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "auf dem Schulhof mit geschlossenen Augen",
+     "mass": "einzeln",
+     "inhalt": "mindestens drei Geräusche",
+     "op": "heraushören"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "I",
+    "kb": "Zuhören",
+    "diff": {
+     "an": true,
+     "basis": "mit den sechs Geräuschbildern zum Zeigen",
+     "erw": "auch sehr leise Geräusche, die erst nach einer Weile auffallen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit der Hörkarte",
+     "mass": "passend zur Richtung",
+     "inhalt": "Geräusche",
+     "op": "einzeichnen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "kb": "Zuhören",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Abmalen oder Einkreisen der Geräuschbilder und einem Kreuz an der Stelle",
+     "erw": "mit eigenen Zeichen, nah oder fern und der Reihenfolge von drei Geräuschen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Vergleich zweier Ansagen bei Lärm und bei Ruhe",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "beschreiben",
+     "nach": "wie Lärm das Verstehen stört"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "kb": "Zuhören",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Daumen „leicht“ oder „schwer“ und dem Satzanfang „Bei Lärm …“",
+     "erw": "mit einer Begründung und einer Idee, was man gegen die Störung tun kann"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Klasse",
+     "mass": "verlässlich",
+     "inhalt": "das vereinbarte Ruhezeichen",
+     "op": "anwenden"
+    },
+    "th": [
+     "sozial",
+     "selbst"
+    ],
+    "ab": "I",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "als Kind, das beim Zeichen mitmacht und still wird",
+     "erw": "als Kind, das das Zeichen gibt und wartet, bis alle schauen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Aufbruch zum Lauschen",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Flüstert: „Der Schulhof will uns etwas erzählen. Wer kann so leise sein, dass er es hört?“\nZeigt Hörkarte und Klemmbrett und vereinbart drei Regeln mit Handzeichen: zusammen bleiben, leise gehen, auf den Ruf kommen.",
+    "kinder": "Flüstern Vermutungen, was zu hören sein wird: Vögel, Autos, Kinder.\nZeigen die drei Regeln mit den Händen, nehmen Klemmbrett, Stift und Sitzkissen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Kind Klemmbrett, Stift, Sitzkissen; eine Klangschale"
+     }
+    ],
+    "kommentar": "Eine Hörerwartung vor dem Lauschen richtet die Aufmerksamkeit aus.",
+    "kommentarAp": "Das Flüstern macht neugierig und zeigt das gewünschte Verhalten, ohne zu ermahnen."
+   },
+   {
+    "phase": "Die stille Minute",
+    "min": 6,
+    "soz": [
+     "ea",
+     "kl"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Stummer Impuls",
+     "Blitzlicht"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Setzt die Kinder mit Abstand im großen Kreis, alle mit Blick zum Schulhaus.\n„Augen zu. Für jedes neue Geräusch streckst du einen Finger aus.“ Schlägt die Klangschale an und schweigt eine Minute.\nFragt: „Wie viele Finger? Was war dabei?“ Nennt nichts selbst vorweg.",
+    "kinder": "Schließen die Augen oder schauen auf den Boden, lauschen und zählen mit den Fingern.\nNennen reihum je ein Geräusch: „Ein Vogel“, „Jemand hat gehustet“, „Ein Bus“.\nWer das Gleiche hörte, legt die Hand aufs Ohr.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Klangschale"
+     }
+    ],
+    "kommentar": "Die Finger machen das Heraushören einzelner Geräusche sichtbar. Eine Minute ist kurz genug für die Schulanfänger.",
+    "kommentarAp": "Augen schließen ist freiwillig, der Blick zum Boden genügt. So fühlt sich jedes Kind sicher."
+   },
+   {
+    "phase": "Meine erste Hörkarte",
+    "min": 12,
+    "soz": [
+     "ea"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Beobachten",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Zeigt auf dem Blatt: „In der Mitte sitzt du. Oben ist vorne, das Schulhaus.“\nMacht es vor: zeigt nach links, wo ein Geräusch herkommt, und malt es links in den Kreis. Innen ist nah, außen ist fern.\nLässt lauschen und malen und hilft leise: „Zeig erst mit dem Arm, dann male.“",
+    "kinder": "Zeigen mit dem Arm in die Richtung, dann malen oder kreuzen sie auf der Karte.\nBasis: kreisen die passenden Bilder ein und machen ein Kreuz in der Richtung.\nErweitert: malen eigene Zeichen und in die drei Kästen, was nacheinander kam.\nWer fertig ist, lauscht mit geschlossenen Augen auf ein ganz leises Geräusch.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die Karte ordnet Gehörtes nach Richtung und Nähe, ohne dass die Kinder schreiben müssen.",
+    "kommentarAp": "Jedes Kind arbeitet an seinem Platz im eigenen Tempo, es gibt kein falsches Bild.",
+    "auftrag": [
+     "12 Minuten",
+     "Lausche, zeig in die Richtung und male es dort auf.",
+     "Allein und ganz leise",
+     "Geräuschbilder unten auf dem Blatt",
+     "Fertig, wenn mindestens drei Dinge auf deiner Karte sind.",
+     "Schau noch einmal: Zeigt dein Arm dorthin, wo du gemalt hast?",
+     "Deine Hörkarte"
+    ]
+   },
+   {
+    "phase": "Ohr an Ohr: Karten vergleichen",
+    "min": 6,
+    "soz": [
+     "pa"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Partnerinterview",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Fragt: „Erzählt euch: Was war nah, was fern? Was klang schön, was hat gestört?“\nHockt sich dazu und hört ein Gespräch mit.\nSagt an: „Jetzt ist das andere Kind dran.“",
+    "kinder": "Setzen sich nebeneinander, gleiche Blickrichtung.\nErzählen abwechselnd: „Hier ist ein Auto. Das war fern.“\nZeigen beim anderen Kind auf ein Bild, das sie selbst nicht haben, und lauschen noch einmal danach.\nErweitert: ahmen ein Geräusch nach, das andere Kind rät.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Das Vergleichen zeigt, dass zwei Ohren am selben Ort Verschiedenes bemerken, und regt zum nochmaligen Hinhören an.",
+    "kommentarAp": "Im Paar traut sich auch ein stilles Kind zu erzählen. Die gemalte Karte gibt Halt.",
+    "auftrag": [
+     "6 Minuten",
+     "Erzählt euch eure Karten.",
+     "Zu zweit, abwechselnd",
+     "Eure Hörkarten und die Wörter nah, fern, schön, störend",
+     "Fertig, wenn jedes Kind einmal erzählt hat.",
+     "Fragt euch: Hast du das auch gehört?",
+     "Hörkarten"
+    ]
+   },
+   {
+    "phase": "Die Lärmprobe",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Versuch",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Teilt die Klasse in zwei Hälften. Steht immer am selben Platz, spricht gleich laut und zeigt den Mund.\nRunde 1: Hälfte Blau sagt laut „Rhabarber“, Hälfte Gelb hört Ansage 1. Runde 2: alle still, Gelb hört Ansage 2. Dann Tausch mit Ansage 3 und 4 (Notizen).\nFragt: „Wann war es leicht, wann schwer? Was hat gestört?“",
+    "kinder": "Murmeln oder lauschen, führen die gehörte Ansage aus.\nZeigen mit dem Daumen: leicht oder schwer.\nSagen: „Bei Lärm habe ich nur ‚Nase‘ gehört.“ „Ich habe zu den anderen geschaut.“\nSchlagen vor: still sein, näher kommen, zum Sprecher schauen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "gelbes und blaues Band oder Tuch je Hälfte"
+     }
+    ],
+    "kommentar": "Beide Hälften erleben dieselbe Sprecherin bei Lärm und bei Ruhe. So wird der Unterschied am eigenen Ohr erfahren, nicht belehrt.",
+    "kommentarAp": "Lärm machen ist hier erlaubt und macht Spaß. Wer etwas nicht versteht, zeigt das ohne Nachteil."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Smileys"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Zurück im Klassenraum: „Wann brauchen wir Ohren, die ganz offen sind?“\nStellt drei Zeichen vor: Hand ans Ohr, Klangschale, leise Hand heben. Lässt jedes Kind auf eins zeigen.\nProbt das gewählte Zeichen zweimal, das zweite Mal gibt ein Kind es. Malt es auf ein Plakat.\nSagt: „Wer das Zeichen nicht hört, den tippt sein Nachbar sanft an.“",
+    "kinder": "Nennen Momente: beim Erklären, beim Vorlesen, bei Ansagen.\nWählen mit dem Finger.\nWerden beim Zeichen still und schauen, ein Kind gibt es selbst.\nMalen oder zeigen auf einen Smiley: „Ich habe gut gelauscht.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Klangschale, Plakat, Stift, drei Smileys"
+     }
+    ],
+    "kommentar": "Die Vereinbarung überträgt die Erfahrung vom Hof in den Unterricht.",
+    "kommentarAp": "Die Kinder wählen das Zeichen selbst und halten sich deshalb eher daran."
+   }
+  ],
+  "material": "Je Kind: Blatt „Meine Hörkarte“, Klemmbrett, Stift, Sitzkissen (24 Stück)\nKlangschale; Plakat für das Ruhezeichen, dicker Stift; drei Smileys\nFür die Lärmprobe: 12 gelbe und 12 blaue Tücher oder Bänder\nBegleitperson, falls vorhanden; Werkzeug der App: Timer",
+  "notizen": "Didaktischer Schwerpunkt\n– Zuhören heißt hier: einzelne Geräusche heraushören, ihre Richtung bestimmen und merken, was stört.\n– Es wird nicht geschrieben. Jede Karte ist richtig, wenn sie zum Ort des Kindes passt.\n\nVorbereitung\n– Vorher auf dem Hof einen Platz mit Rückwand oder Zaun suchen, Grenzen zeigen.\n– Blickrichtung für alle gleich: zum Schulhaus, dann stimmt „vorne“.\n– Bei Regen: Fenster öffnen und im Klassenraum lauschen.\n\nAnsagen der Lärmprobe (ruhig gesprochen, normale Lautstärke)\n– Ansage 1: „Tippe an deine Nase und setz dich hin.“\n– Ansage 2: „Klatsche zweimal und heb einen Fuß.“\n– Ansage 3: „Fass an dein Ohr und dreh dich um.“\n– Ansage 4: „Wink mit der Hand und mach dich klein.“\n– Versteht trotz Lärm jemand alles, fragt man: „Wie hast du das geschafft?“ Auch das ist ein Ergebnis.\n\nDifferenzierung\n– Basis: Geräuschbilder einkreisen und mit dem Arm zeigen, ein Kreuz in der Richtung.\n– Erweitert: eigene Zeichen, nah und fern, Reihenfolge von drei Geräuschen, Geräusche nachahmen und raten lassen.\n– Sprache: Vogel, Auto, Stimme, Wind, Schritte, Klingel vorher mit dem Bild benennen. Nah, fern, vorne, hinten mit Gesten zeigen.\n– Hören: Kinder mit Hörschwierigkeiten sitzen nah bei der Lehrkraft, weg von Geräuschquellen, und werden vor Ansagen angetippt. Die Lärmrunde dürfen sie auslassen.\n\nWenn die Zeit knapp wird\n– Nur Ansage 1 und 2: Gelb hört einmal bei Lärm und einmal bei Ruhe, Blau macht den Lärm.\n\nSicherheit\n– Aufsicht klären, Klasse bleibt in Sichtweite, fern von Straße und Parkplatz.\n– Beim Lärm nicht ins Ohr rufen, nicht schreien.",
+  "sachanalyse": "Hören und Unterscheiden\n– Aus der Umgebung kommen ständig Geräusche und Sprache, wichtige und unwichtige Reize müssen unterschieden werden [[sks 57]]\n– Geräusche erkennen und lokalisieren ist eine Übung zur phonologischen Bewusstheit im weiteren Sinn [[sks 57]]\n– Kurze, häufige Übungen sind besser als lange, mit Wechsel von Reiz und Ruhe [[sks 58]]\nStörungen und Hörumgebung\n– Feste Signale markieren Phasen, in denen Ruhe besonders wichtig ist [[sks 42]]\n– Teppich, offene Regale, Poster und Vorhänge verbessern die Akustik im Raum [[sks 84]]\n– Bei AVWS gelingt es manchmal nicht festzustellen, aus welcher Richtung man angesprochen wird [[sks 83]]\nUnterstützen\n– Vor wichtigen Ansagen kann die Aufmerksamkeit auch ohne Geräusch gesichert werden, etwa durch Antippen [[sks 84]]\n– Ein Kind sitzt nah bei der Lehrkraft, mit dem besseren Ohr zu ihr und fern von Geräuschquellen [[sks 84]]\n– Im Morgenkreis lässt sich Zuhörverhalten bewusst machen und besprechen [[sks 65]]",
+  "lernvoraussetzungen": "Die Kinder können eine kurze Zeit still sein und einfache Ansagen befolgen, wenn auch noch nicht immer. Sie kennen Geräusche aus ihrem Alltag und malen Dinge erkennbar. Richtungen wie vorne und hinten zeigen sie, links und rechts sind oft noch unsicher.",
+  "lv": {
+   "vw": [
+    {
+     "t": "eine kurze Zeit still sitzen und lauschen",
+     "kb": "selbst",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "vorne, hinten und daneben zeigen",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "eine kurze Ansage mit zwei Schritten befolgen",
+     "kb": "sach",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "sich an Zeichen halten",
+     "kb": "selbst",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Zuhören heißt nur, still zu sein."
+    },
+    {
+     "t": "Man hört alles gleich gut, egal wie laut es ist."
+    },
+    {
+     "t": "Ein Geräusch kommt von dort, wohin man gerade schaut."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Basis kreist Bilder ein, Erweitert hält eine Reihenfolge fest",
+     "art": "diff"
+    },
+    {
+     "t": "Schnelle suchen ein ganz leises Geräusch",
+     "art": "diff"
+    },
+    {
+     "t": "Geräuschwörter mit Bildern vorab klären",
+     "art": "sprache"
+    },
+    {
+     "t": "Platz draußen, Blätter und Klemmbretter vorbereiten",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können auf dem Schulhof mit geschlossenen Augen einzeln mindestens drei Geräusche heraushören.",
+   "Die Schülerinnen und Schüler können mit der Hörkarte passend zur Richtung Geräusche einzeichnen.",
+   "Die Schülerinnen und Schüler können beim Vergleich zweier Ansagen bei Lärm und bei Ruhe mit eigenen Worten beschreiben, wie Lärm das Verstehen stört.",
+   "Die Schülerinnen und Schüler können in der Klasse verlässlich das vereinbarte Ruhezeichen anwenden."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Meine Hörkarte",
+   "s": {
+    "titel": "Meine Hörkarte",
+    "groesse": 15,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "typ": "aufgabe",
+     "anw": "Male, **wo** du etwas hörst.",
+     "loesung": "Jede Karte ist anders.",
+     "niveau": 0,
+     "z": 0,
+     "lin": ""
+    },
+    {
+     "typ": "bild",
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20600%20575%22%20font-family%3D%22Arial%2C%20sans-serif%22%20fill%3D%22none%22%20stroke%3D%22%23333%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Ccircle%20cx%3D%22300%22%20cy%3D%22305%22%20r%3D%22265%22/%3E%3Ccircle%20cx%3D%22300%22%20cy%3D%22305%22%20r%3D%22140%22%20stroke%3D%22%23bbb%22%20stroke-dasharray%3D%228%208%22/%3E%3Ccircle%20cx%3D%22300%22%20cy%3D%22292%22%20r%3D%2220%22/%3E%3Cpath%20d%3D%22M270%20342%20Q300%20298%20330%20342%22/%3E%3Ctext%20x%3D%22300%22%20y%3D%22372%22%20font-size%3D%2222%22%20fill%3D%22%23333%22%20stroke%3D%22none%22%20text-anchor%3D%22middle%22%3Eich%3C/text%3E%3Cpath%20d%3D%22M300%2036%20L300%206%20M288%2018%20L300%204%20L312%2018%22/%3E%3Ctext%20x%3D%22355%22%20y%3D%2224%22%20font-size%3D%2222%22%20fill%3D%22%23333%22%20stroke%3D%22none%22%20text-anchor%3D%22middle%22%3Evorne%3C/text%3E%3C/svg%3E",
+     "ratio": 0.958,
+     "breite": 58,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": ""
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Diese Bilder helfen. Kreise ein, was du gehört hast.",
+     "loesung": "Je nach Ort.",
+     "niveau": 1,
+     "z": 0,
+     "lin": ""
+    },
+    {
+     "typ": "bild",
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20600%20112%22%20font-family%3D%22Arial%2C%20sans-serif%22%20fill%3D%22none%22%20stroke%3D%22%23333%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cg%20transform%3D%22translate%280%2C0%29%22%3E%3Cellipse%20cx%3D%2245%22%20cy%3D%2245%22%20rx%3D%2224%22%20ry%3D%2217%22/%3E%3Ccircle%20cx%3D%2268%22%20cy%3D%2230%22%20r%3D%2211%22/%3E%3Cpath%20d%3D%22M78%2030%20L92%2033%20L78%2037%20M22%2042%20L6%2032%20M22%2050%20L6%2056%20M40%2061%20L38%2074%20M52%2061%20L54%2074%22/%3E%3Ctext%20x%3D%2250%22%20y%3D%22104%22%20font-size%3D%2220%22%20fill%3D%22%23333%22%20stroke%3D%22none%22%20text-anchor%3D%22middle%22%3EVogel%3C/text%3E%3C/g%3E%3Cg%20transform%3D%22translate%28100%2C0%29%22%3E%3Cpath%20d%3D%22M10%2058%20L10%2042%20L26%2040%20L36%2022%20L68%2022%20L82%2040%20L92%2044%20L92%2058%20Z%22/%3E%3Ccircle%20cx%3D%2230%22%20cy%3D%2260%22%20r%3D%2210%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%2274%22%20cy%3D%2260%22%20r%3D%2210%22%20fill%3D%22%23fff%22/%3E%3Ctext%20x%3D%2250%22%20y%3D%22104%22%20font-size%3D%2220%22%20fill%3D%22%23333%22%20stroke%3D%22none%22%20text-anchor%3D%22middle%22%3EAuto%3C/text%3E%3C/g%3E%3Cg%20transform%3D%22translate%28200%2C0%29%22%3E%3Ccircle%20cx%3D%2236%22%20cy%3D%2242%22%20r%3D%2228%22/%3E%3Ccircle%20cx%3D%2228%22%20cy%3D%2234%22%20r%3D%222%22/%3E%3Ccircle%20cx%3D%2246%22%20cy%3D%2234%22%20r%3D%222%22/%3E%3Cellipse%20cx%3D%2237%22%20cy%3D%2253%22%20rx%3D%229%22%20ry%3D%227%22/%3E%3Cpath%20d%3D%22M72%2030%20Q80%2042%2072%2056%20M84%2022%20Q96%2042%2084%2064%22/%3E%3Ctext%20x%3D%2250%22%20y%3D%22104%22%20font-size%3D%2220%22%20fill%3D%22%23333%22%20stroke%3D%22none%22%20text-anchor%3D%22middle%22%3EStimme%3C/text%3E%3C/g%3E%3Cg%20transform%3D%22translate%28300%2C0%29%22%3E%3Cpath%20d%3D%22M8%2028%20L62%2028%20Q78%2028%2076%2016%20Q72%208%2064%2014%20M8%2044%20L80%2044%20Q94%2046%2090%2058%20Q84%2068%2076%2060%20M8%2060%20L52%2060%22/%3E%3Ctext%20x%3D%2250%22%20y%3D%22104%22%20font-size%3D%2220%22%20fill%3D%22%23333%22%20stroke%3D%22none%22%20text-anchor%3D%22middle%22%3EWind%3C/text%3E%3C/g%3E%3Cg%20transform%3D%22translate%28400%2C0%29%22%3E%3Cellipse%20cx%3D%2232%22%20cy%3D%2250%22%20rx%3D%2212%22%20ry%3D%2220%22/%3E%3Ccircle%20cx%3D%2232%22%20cy%3D%2220%22%20r%3D%225%22/%3E%3Cellipse%20cx%3D%2268%22%20cy%3D%2238%22%20rx%3D%2212%22%20ry%3D%2220%22/%3E%3Ccircle%20cx%3D%2268%22%20cy%3D%228%22%20r%3D%225%22/%3E%3Ctext%20x%3D%2250%22%20y%3D%22104%22%20font-size%3D%2220%22%20fill%3D%22%23333%22%20stroke%3D%22none%22%20text-anchor%3D%22middle%22%3ESchritte%3C/text%3E%3C/g%3E%3Cg%20transform%3D%22translate%28500%2C0%29%22%3E%3Cpath%20d%3D%22M22%2062%20Q30%2056%2030%2036%20Q32%2014%2050%2014%20Q68%2014%2070%2036%20Q70%2056%2078%2062%20Z%20M50%2014%20L50%206%22/%3E%3Ccircle%20cx%3D%2250%22%20cy%3D%2270%22%20r%3D%226%22/%3E%3Cpath%20d%3D%22M14%2030%20L4%2024%20M86%2030%20L96%2024%22/%3E%3Ctext%20x%3D%2250%22%20y%3D%22104%22%20font-size%3D%2220%22%20fill%3D%22%23333%22%20stroke%3D%22none%22%20text-anchor%3D%22middle%22%3EKlingel%3C/text%3E%3C/g%3E%3C/svg%3E",
+     "ratio": 0.187,
+     "breite": 86,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": ""
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Was kam zuerst, dann, zuletzt? Male.",
+     "loesung": "Eigene Folge.",
+     "niveau": 3,
+     "z": 0,
+     "lin": ""
+    },
+    {
+     "typ": "bild",
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20600%20112%22%20font-family%3D%22Arial%2C%20sans-serif%22%20fill%3D%22none%22%20stroke%3D%22%23333%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Crect%20x%3D%2240%22%20y%3D%226%22%20width%3D%22150%22%20height%3D%22100%22%20rx%3D%2210%22/%3E%3Ctext%20x%3D%2256%22%20y%3D%2232%22%20font-size%3D%2222%22%20fill%3D%22%23333%22%20stroke%3D%22none%22%20text-anchor%3D%22middle%22%3E1%3C/text%3E%3Crect%20x%3D%22230%22%20y%3D%226%22%20width%3D%22150%22%20height%3D%22100%22%20rx%3D%2210%22/%3E%3Ctext%20x%3D%22246%22%20y%3D%2232%22%20font-size%3D%2222%22%20fill%3D%22%23333%22%20stroke%3D%22none%22%20text-anchor%3D%22middle%22%3E2%3C/text%3E%3Crect%20x%3D%22420%22%20y%3D%226%22%20width%3D%22150%22%20height%3D%22100%22%20rx%3D%2210%22/%3E%3Ctext%20x%3D%22436%22%20y%3D%2232%22%20font-size%3D%2222%22%20fill%3D%22%23333%22%20stroke%3D%22none%22%20text-anchor%3D%22middle%22%3E3%3C/text%3E%3C/svg%3E",
+     "ratio": 0.187,
+     "breite": 66,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": ""
+    }
+   ]
+  }
+ ]
+}

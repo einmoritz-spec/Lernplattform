@@ -1,0 +1,329 @@
+{
+ "thema": "deutsch/kleine-wortarten",
+ "titel": "Immer, oft oder nie? Stell dich auf die Wäscheleine!",
+ "kurz": "An einer Wäscheleine erleben die Kinder, wie ein kleines Wort den Sinn ändert, ordnen Adverbien und lassen sie im Satz wandern.",
+ "klasse": "3",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Adverbien nach den Fragen Wann, Wie oft und Wo ordnen und durch Umstellen untersuchen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Sprache und Sprachgebrauch untersuchen",
+   "quelle": {
+    "id": "th10-d-10",
+    "t": "sprachliche Operationen nutzen:"
+   }
+  },
+  "grobziel2": "Eigene Gewohnheiten mit treffenden Wörtern verständlich mitteilen",
+  "grobMeta2": {
+   "th": [
+    "selbst",
+    "sozial"
+   ],
+   "kb": "Sprechen",
+   "quelle": {
+    "id": "th10-d-10",
+    "t": "mit Sprache spielerisch umgehen"
+   }
+  },
+  "kinderziel": "Heute finden wir Wörter, die sagen, wann, wie oft und wo etwas passiert.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Aufstellen an der Wäscheleine",
+     "mass": "passend",
+     "inhalt": "ein Häufigkeitswort zu einem Satz über sich",
+     "op": "auswählen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "I",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "mit vier Wortschildern und Punktbildern",
+     "erw": "mit eigenen Wörtern wie „meistens“ oder „selten“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit den Fragen „Wann?“, „Wie oft?“ und „Wo?“",
+     "mass": "richtig",
+     "inhalt": "Adverbien",
+     "op": "ordnen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "bei den Häufigkeitswörtern und Ortswörtern mit Bildzeichen",
+     "erw": "zusätzlich bei Wörtern für den Grund mit der Frage „Warum?“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "durch Umstellen der Wortkarten",
+     "mass": "nachvollziehbar",
+     "inhalt": "an einem Satz",
+     "op": "zeigen",
+     "nach": "dass ein Adverb wandern kann, ohne seine Form zu ändern"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "am Satz „Wir spielen oft draußen“, wobei das Kind selbst die wandernde Karte hält",
+     "erw": "an zwei Sätzen, die mit „deshalb“ oder „sonst“ verbunden sind"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Gruppe",
+     "mass": "verständlich",
+     "inhalt": "einen wahren Satz über die Gruppe mit einem Adverb",
+     "op": "vortragen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "III",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzmuster „Wir … oft …“",
+     "erw": "mit Begründung, was sich bei einem anderen Adverb am Sinn ändert"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Die Wäscheleine",
+    "min": 12,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Lernspiel",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Spannt eine Leine und klammert vier Schilder daran: nie (kein Punkt), manchmal (1 Punkt), oft (3 Punkte), immer (5 Punkte).\nLiest vor: „Ich singe … beim Zähneputzen.“ Alle stellen sich zu dem Schild, das für sie stimmt. „Niemand muss erklären, warum.“\nWiederholt mit: „Ich helfe … beim Kochen.“ und „Ich lese … im Bett.“\nBittet drei Kinder: „Sag deinen ganzen Satz.“ Fragt: „Nur ein Wort ist anders. Was ändert sich?“ Schreibt die vier Wörter an die Tafel: „Sie heißen Adverbien.“",
+    "kinder": "Stehen auf und stellen sich an die Leine, vergleichen leise mit den Nachbarn.\nWechseln bei jedem Satz den Platz.\nSagen zum Beispiel: „Ich singe nie beim Zähneputzen.“\nAntworten: „Bei nie passiert es gar nicht, bei immer jedes Mal.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Wäscheleine, 4 Klammern"
+     },
+     {
+      "typ": "frei",
+      "name": "4 Wortschilder mit Punktbildern"
+     }
+    ],
+    "kommentar": "Die Kinder erleben am eigenen Körper, dass ein kleines Wort die Aussage umdreht. Die Reihenfolge an der Leine stützt die Bedeutung.",
+    "kommentarAp": "Alle stehen gleichzeitig auf, harmlose Sätze und freie Wahl schützen vor Bloßstellung."
+   },
+   {
+    "phase": "Erarbeitung: Drei Körbe",
+    "min": 11,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Legt an jeden Tisch 12 Wortkarten und drei Blätter mit „Wann?“, „Wie oft?“, „Wo?“.\nMacht eines vor: „Ich spiele draußen. Wo? Also draußen zum Wo-Blatt.“\nGibt Erweitert je Gruppe 2 Karten „deshalb“, „sonst“ und das Blatt „Warum?“.\nRuft nach sieben Minuten zusammen: „Wo habt ihr gestritten?“ Klärt: „‚Wie oft?‘ gehört auch zur Zeit.“",
+    "kinder": "Lesen reihum eine Karte, bilden damit einen Satz und legen sie ab.\nPrüfen mit der Frage: „Wann gehe ich? Heute. Wo spiele ich? Draußen.“\nErweitert: bilden „Es regnet. Deshalb bleiben wir drinnen.“ und legen die Karte zu „Warum?“.\nNennen Zweifel, zum Beispiel: „Morgens kann wann sein, aber auch jeden Morgen.“ Beides darf mit Begründung gelten.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe 12 Wortkarten und 3 Fragenblätter"
+     },
+     {
+      "typ": "frei",
+      "name": "für Erweitert je Gruppe 2 Karten und das Blatt „Warum?“"
+     }
+    ],
+    "kommentar": "Die Fragen machen aus einer Wortliste eine Ordnung, die die Kinder selbst begründen können.",
+    "kommentarAp": "Das reihum Lesen gibt jedem Kind eine Stimme. Streitfälle sind willkommen.",
+    "auftrag": [
+     "7 Minuten",
+     "Bildet mit jeder Karte einen Satz und legt sie zu einer Frage.",
+     "In der Vierergruppe, reihum",
+     "Fragenblätter, Vormachsatz",
+     "Fertig, wenn keine Karte mehr in der Mitte liegt.",
+     "Lest jeden Korb laut vor: Passt die Frage?",
+     "12 Wortkarten, 3 Fragenblätter"
+    ]
+   },
+   {
+    "phase": "Forschen: Wörter auf Wanderschaft",
+    "min": 14,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden",
+     "Hefteintrag"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Gibt jeder Gruppe die Satzkarten „wir“, „spielen“, „oft“, „draußen“. „Jedes Kind hält eine Karte. Stellt euch als Satz auf.“\n„Nun tauscht die Plätze, bis wieder ein richtiger Satz entsteht. Wie viele findet ihr?“\nFragt: „Sieht ‚oft‘ jetzt anders aus?“ Gegenprobe mit den Karten „ich“ und „spiele“: „Welches Wort ändert sich?“\nLässt jede Gruppe einen wahren Satz über sich mit einem Adverb auf einen Streifen schreiben: „Alle vier müssen zustimmen.“",
+    "kinder": "Stehen auf, halten ihre Karten und sprechen den Satz.\nFinden zum Beispiel: „Oft spielen wir draußen.“, „Draußen spielen wir oft.“, „Wir spielen oft draußen.“\nStellen fest: „oft bleibt oft, nur spielen wird zu spiele.“\nEinigen sich, schreiben groß: „Wir lachen oft.“ Erweitert verbinden zwei Sätze mit „deshalb“ oder „sonst“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe 4 große Satzkarten und die Karten „ich“, „spiele“"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 Papierstreifen und Filzstift"
+     }
+    ],
+    "kommentar": "Umstellen und Ersetzen zeigen beide Merkmale: Das Adverb ist beweglich und unveränderlich. Der wahre Gruppensatz verlangt, die Bedeutung zu prüfen.",
+    "kommentarAp": "Die Karten in der Hand machen die Satzstellung körperlich. Die Zustimmung aller vier sichert, dass jede Stimme zählt.",
+    "auftrag": [
+     "12 Minuten",
+     "Stellt den Satz um und schreibt dann euren wahren Satz.",
+     "In der Vierergruppe",
+     "Satzkarten, Schilder an der Leine",
+     "Fertig, wenn ihr drei Satzstellungen gefunden und den Streifen geschrieben habt.",
+     "Lest jede Stellung laut: Klingt sie richtig?",
+     "4 Satzkarten, Streifen"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Daumenprobe"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Legt das Plakat mit drei Spalten „Wann?“, „Wie oft?“, „Wo?“ aus. Eine Gruppe nach der anderen liest ihren Satz und klebt ihn zu der Frage, die ihr Adverb beantwortet.\nDeckt bei einem Satz das Adverb ab: „Was fehlt jetzt?“ Tauscht es gegen „nie“: „Stimmt der Satz noch?“\nFragt: „Woran erkennt ihr ein Adverb?“ Lässt mit dem Daumen einschätzen.",
+    "kinder": "Lesen ihren Satz und ordnen ihn ein.\nSagen: „Man weiß nicht mehr, wie oft.“ und „Mit nie stimmt das Gegenteil.“\nAntworten: „Es sagt, wann, wo oder wie oft, und es bleibt gleich.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Plakat „Unsere Klasse“ mit drei Spalten, Klebestreifen"
+     }
+    ],
+    "kommentar": "Das Plakat sichert die Ordnung an echten Klassensätzen. Abdecken und Tauschen zeigen, was das Adverb leistet.",
+    "kommentarAp": "Die Sätze gehören den Gruppen, das macht das Plakat zu ihrem eigenen."
+   }
+  ],
+  "material": "Wäscheleine, 4 Klammern, 4 Wortschilder A4: „nie“ (kein Punkt), „manchmal“ (1 Punkt), „oft“ (3 Punkte), „immer“ (5 Punkte)\n6 Kartensätze mit je 12 Wortkarten: heute, gestern, morgens, abends / immer, oft, nie, manchmal / draußen, oben, unten, überall\nJe Gruppe 3 Blätter „Wann?“ (Uhr), „Wie oft?“ (drei Striche), „Wo?“ (Haus); für Erweitert 2 Karten „deshalb“, „sonst“ und 1 Blatt „Warum?“\nJe Gruppe 6 große Satzkarten: „wir“, „spielen“, „oft“, „draußen“, „ich“, „spiele“; 1 Papierstreifen, 1 Filzstift\nPlakat „Unsere Klasse“ mit den Spalten „Wann?“, „Wie oft?“, „Wo?“; Klebestreifen; Tafel",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Adverbien sagen, wann, wie oft oder wo etwas geschieht, ändern den Sinn und behalten ihre Form.\n– Die Häufigkeitsschilder sind keine genaue Messung; „manchmal“ und „oft“ dürfen Kinder verschieden empfinden.\n\nWeitere Sätze für die Leine\n– „Ich gehe … zu Fuß zur Schule.“\n– „Ich esse … Obst zum Frühstück.“ Sätze zu Körper, Familie oder Schlafen vermeiden.\n\nLösungen\n– Wann: heute, gestern, morgens, abends. Wie oft: immer, oft, nie, manchmal. Wo: draußen, oben, unten, überall.\n– Warum: deshalb, sonst. Beispiele: „Es regnet. Deshalb spielen wir drinnen.“ und „Ich laufe schnell, sonst verpasse ich den Bus.“\n– Nach „deshalb“ kommt gleich das Verb.\n– Richtige Stellungen: „Wir spielen oft draußen.“, „Oft spielen wir draußen.“, „Draußen spielen wir oft.“, „Wir spielen draußen oft.“ Die letzte klingt nur, wenn man „oft“ betont.\n– Frageform wie „Spielen wir oft draußen?“ ist auch richtig, hat aber ein Fragezeichen.\n\nTafelbild\n– nie, manchmal, oft, immer\n– Wann? Wie oft? Wo?\n– Adverbien bleiben gleich und können wandern.\n\nDifferenzierung\n– Basis: liest in der Gruppe zuerst die Häufigkeitskarten mit Punktbildern und die Ortskarten; beim Wandern hält das Kind die Karte „oft“ und sucht ihr neue Plätze.\n– Erweitert: Grundkarten „deshalb“, „sonst“, zwei Sätze verbinden und den Sinnunterschied bei getauschtem Adverb erklären.\n– Sprache: „nie“, „manchmal“, „überall“ mit Gesten klären.\n\nWenn die Zeit knapp wird\n– In der Leine nur zwei Sätze.\n– Beim Sortieren je Frage nur drei Karten.",
+  "sachanalyse": "Was Adverbien leisten\n– Adverbien liefern im Satz zusätzliche Informationen [[gsg 66]]\n– Sie geben den Ort, die Zeit, den Grund und die Art und Weise an und stehen oft beim Verb [[gsg 67]]\n– Adverbien der Zeit nennen Zeitpunkt, Dauer oder Wiederholung und antworten auf Wann, Wie lange und Wie oft, etwa heute, immer, niemals [[gsg 67]]\n– Adverbien des Ortes antworten auf Wo, Wohin oder Woher, etwa draußen, überall, unten [[gsg 67]]\n– Adverbien des Grundes wie deshalb oder sonst antworten auf Warum [[gsg 68]]\nForm und Verwechslung\n– Adverbien verändern ihre Form nicht, nur wenige lassen sich steigern, etwa gern, lieber, am liebsten [[gsg 69]]\n– Adjektive beziehen sich immer auf ein Nomen, deshalb kann man sie von Adverbien unterscheiden [[gsg 69]]\n– Auch ein Adjektiv kann ein Verb näher beschreiben, dann ist es ein Beiwort zum Verb, wie bei Felix singt falsch [[gsg 29]]\nEinordnung\n– Präpositionen, Adverbien, Konjunktionen und Fragewörter verändern ihre Form nicht [[gsg 125]]",
+  "lernvoraussetzungen": "Die Kinder kennen Nomen, Verben und Adjektive und bilden einfache Sätze. Wörter wie oft, nie und draußen gebrauchen sie im Alltag, aber noch nicht als eigene Wortart.",
+  "lv": {
+   "vw": [
+    {
+     "t": "einfache Sätze mit Verb mündlich bilden",
+     "kb": "sach",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "Wörter nach einer Frage sortieren",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "in der Gruppe reihum sprechen und sich einigen",
+     "kb": "selbst",
+     "tz": [
+      2,
+      4
+     ]
+    },
+    {
+     "t": "Wortkarten lesen",
+     "kb": "methode",
+     "tz": [
+      2,
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Adverbien und Adjektive werden verwechselt."
+    },
+    {
+     "t": "Ein kleines Wort wird für unwichtig gehalten, weil man den Satz auch ohne es versteht."
+    },
+    {
+     "t": "Es wird angenommen, dass sich jedes Wort im Satz verändern muss."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Punktbilder an den Häufigkeitsschildern und Bildzeichen auf den Fragenblättern",
+     "art": "diff"
+    },
+    {
+     "t": "Grundwörter „deshalb“ und „sonst“ für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter durch Gesten und Stellung an der Leine klären",
+     "art": "sprache"
+    },
+    {
+     "t": "Kartensätze vorher in sechs Umschläge packen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können beim Aufstellen an der Wäscheleine passend ein Häufigkeitswort zu einem Satz über sich auswählen.",
+   "Die Schülerinnen und Schüler können mit den Fragen „Wann?“, „Wie oft?“ und „Wo?“ richtig Adverbien ordnen.",
+   "Die Schülerinnen und Schüler können durch Umstellen der Wortkarten nachvollziehbar an einem Satz zeigen, dass ein Adverb wandern kann, ohne seine Form zu ändern.",
+   "Die Schülerinnen und Schüler können in der Gruppe verständlich einen wahren Satz über die Gruppe mit einem Adverb vortragen."
+  ]
+ },
+ "blaetter": []
+}

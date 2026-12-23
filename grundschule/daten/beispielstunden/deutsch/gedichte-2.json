@@ -1,0 +1,366 @@
+{
+ "thema": "deutsch/gedichte",
+ "titel": "Zwei Gedichte im Knoten: Welche Zeile gehört wohin?",
+ "kurz": "Gruppen trennen die Zeilen zweier Gedichte, ordnen sie und zeigen mit Wollfäden, was ein Gedicht zusammenhält.",
+ "klasse": "4",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Den Bau eines Gedichts aus Reim, Rhythmus, Thema und Sprecher beschreiben",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+   "quelle": {
+    "id": "th26-d-textwissen",
+    "t": "typische Merkmale unterschiedlicher Textsorten beschreiben und exemplarische Texte zuordnen"
+   }
+  },
+  "grobziel2": "Gedichte lesend ordnen und ihren Zusammenhang verstehen",
+  "grobMeta2": {
+   "th": [
+    "sach",
+    "sozial"
+   ],
+   "kb": "Lesen",
+   "quelle": {
+    "id": "th10-d-6",
+    "t": "Reime und Gedichte lesen und verstehen"
+   }
+  },
+  "kinderziel": "Heute entwirren wir zwei Gedichte und finden heraus, was sie zusammenhält.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an acht gemischten Verszeilen",
+     "mass": "begründet",
+     "inhalt": "die Zeilen ihrem Gedicht",
+     "op": "zuordnen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "kb": "Lesen",
+    "diff": {
+     "an": true,
+     "basis": "mit Umschlag A: zwei sehr verschiedene Gedichte, die erste Zeile ist jeweils mit einem Stern markiert",
+     "erw": "mit Umschlag B: zwei Nebelgedichte ohne markierte erste Zeile"
+    },
+    "quelle": {
+     "id": "th10-d-6",
+     "t": "Reime und Gedichte lesen und verstehen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Reim und Satzbau als Hinweisen",
+     "mass": "sinnvoll",
+     "inhalt": "die vier Verse jedes Gedichts",
+     "op": "ordnen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "kb": "Lesen",
+    "diff": {
+     "an": true,
+     "basis": "im Paarreim, bei dem die Reimzeilen untereinander stehen",
+     "erw": "im Kreuzreim, bei dem zwischen den Reimzeilen eine andere Zeile steht"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Wollfäden und Fachwörtern",
+     "mass": "anschaulich",
+     "inhalt": "den Bau ihrer Gedichte",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+    "diff": {
+     "an": true,
+     "basis": "mit den Wörtern Vers, Reim und Thema von der Wortkarte",
+     "erw": "mit den Wörtern Kreuzreim, Sprecher und Rhythmus"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Vergleich mit den Originalen",
+     "mass": "mit Beispielen",
+     "inhalt": "",
+     "op": "unterscheiden",
+     "nach": "welche Hinweise beim Ordnen sicher waren und wo auch eine andere Lösung geht"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Sicher war …, weil …“",
+     "erw": "mit einer Zeile, die auch an anderer Stelle stehen könnte, und deren Wirkung"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Ein Gedicht, das stolpert",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vorlesen",
+     "Stummer Impuls"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Liest ohne Ankündigung die vier Zeilen der „Stolperstrophe“ (Notizen) ruhig vor und wartet.\nFragt: „Was stimmt hier nicht?“\nLiest noch einmal: „Hört auf die Wörter am Zeilenende und auf ‚sie‘ und ‚er‘.“\nSchreibt an die Tafel: „Zwei Gedichte im Knoten“ und nennt das Ziel.",
+    "kinder": "Stutzen und vermuten: „Erst geht es um eine Kerze, dann plötzlich um einen Fisch.“\nZeigen: „‚Sie‘ gehört zur Kerze, ‚er‘ zum Fisch.“\nEntdecken: „Tisch und Fisch reimen sich, gehören aber zu verschiedenen Gedichten.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel"
+     },
+     {
+      "typ": "frei",
+      "name": "Stolperstrophe aus den Notizen"
+     }
+    ],
+    "kommentar": "Die Stolperstrophe zeigt sofort, dass Reim allein nicht genügt: Auch der Sinn und die Wörter „sie“ und „er“ verraten, was zusammengehört.",
+    "kommentarAp": "Ein kleines Rätsel statt einer Erklärung. Jedes Kind kann etwas bemerken, auch ohne Fachwörter."
+   },
+   {
+    "phase": "Entflechten: Zwei Stapel",
+    "min": 9,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Verteilt die Umschläge: an drei Gruppen A, an drei Gruppen B.\nGibt die Regel vor: „Jedes Kind nimmt zwei Streifen, liest sie laut und sagt, wohin sie gehören und warum.“\nSagt: „Noch nicht ordnen. Erst zwei Stapel zu je vier Zeilen.“\nFragt an den Tischen: „Welches Wort hat euch das verraten?“",
+    "kinder": "Lesen reihum ihre zwei Streifen vor.\nLegen jeden Streifen auf eine der beiden Seiten des Blattes und nennen ein Wort als Grund.\nGruppen A trennen Drachen und Igel.\nGruppen B streiten über „Nebel“, achten auf „ich“ und finden so zwei Sprecher.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 Umschlag mit 8 Zeilenstreifen, 1 Bogen A3 mit zwei Feldern"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Das Trennen vor dem Ordnen halbiert die Menge. Jeder Grund muss ausgesprochen werden und macht Thema und Sprecher zum Werkzeug.",
+    "kommentarAp": "Jedes Kind hat zwei eigene Streifen und damit eine Stimme. Niemand kann die Aufgabe allein an sich ziehen.",
+    "auftrag": [
+     "9 Minuten",
+     "Trennt die acht Zeilen in zwei Gedichte.",
+     "In der Vierergruppe, jedes Kind legt zwei Streifen",
+     "Wortkarte „Hinweise“",
+     "Fertig, wenn auf jeder Seite vier Zeilen liegen.",
+     "Ein Kind liest einen Stapel vor, die anderen rufen „Halt“, wenn etwas nicht passt.",
+     "Umschlag A oder B"
+    ]
+   },
+   {
+    "phase": "Ordnen und Beweisfäden legen",
+    "min": 11,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Sagt: „Bringt jetzt jedes Gedicht in eine Reihenfolge und lest es leise gemeinsam. Klingt es rund?“\nZeigt die Fäden: „Rot verbindet Reimwörter, blau zwei Wörter, die vom Sinn her zusammengehören.“\nPrüft an den Tischen: „Warum steht diese Zeile vor jener?“\nGibt schnellen Gruppen A den Auftrag: ein Gedicht mit zwei Stimmen sprechen. Gruppen B benennen das Reimschema mit a und b.",
+    "kinder": "Schieben die Streifen, lesen probeweise und tauschen.\nLegen auf jedes Reimpaar einen roten Faden: vier rote Fäden.\nLegen bis zu drei blaue Fäden, zum Beispiel Drachen und Wind, Igel und Laub, Nebel und zugedeckt.\nEin Kind erklärt der Gruppe einen Faden.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe 4 rote und 3 blaue Wollfäden (etwa 30 cm)"
+     },
+     {
+      "typ": "frei",
+      "name": "Wortkarte „Hinweise“ (Notizen)"
+     },
+     {
+      "typ": "werkz",
+      "ref": "laut",
+      "name": "Lautstärke-Anzeige"
+     }
+    ],
+    "kommentar": "Die Fäden machen unsichtbare Verbindungen sichtbar: Reim am Zeilenende, Sinnwörter quer durch das Gedicht.",
+    "kommentarAp": "Legen und Umlegen ist fehlerfreundlich, nichts wird geklebt oder durchgestrichen. Alle Hände sind beschäftigt.",
+    "auftrag": [
+     "11 Minuten",
+     "Ordnet beide Gedichte und legt rote und blaue Fäden.",
+     "In der Vierergruppe",
+     "Wortkarte „Hinweise“",
+     "Fertig, wenn zwei Gedichte geordnet sind und vier rote Fäden liegen.",
+     "Lest beide Gedichte im Chor: Holpert eine Stelle?",
+     "Zwei Stapel aus Schritt 1"
+    ]
+   },
+   {
+    "phase": "Vergleich mit den Originalen",
+    "min": 11,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Galeriegang",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Lässt jede Gruppe zwei Minuten lang an den Tisch einer Gruppe mit demselben Umschlag gehen: „Was ist gleich, was ist anders?“\nLiest die vier Originale vor, die Gruppen prüfen am Tisch mit.\nFragt: „Welcher Hinweis war ganz sicher?“ und sammelt an der Tafel: Reim, Sinn, „sie und er“, Sprecher, Satzbau.\nFragt: „Wo ginge es auch anders?“ und lässt beim Nebel am Bach die Zeilen 2 und 4 tauschen.",
+    "kinder": "Gehen zum Nachbartisch und zeigen auf Unterschiede.\nVergleichen Zeile für Zeile mit dem Vorlesen.\nAntworten: „Der Reim hat geholfen, aber bei ‚er schluckt das Feld‘ musste vorher der Nebel stehen.“\nSprechen die getauschte Fassung und merken: „Es reimt sich noch, aber man weiß nicht mehr gleich, wer mit ‚er‘ gemeint ist.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel"
+     },
+     {
+      "typ": "frei",
+      "name": "Originalgedichte aus den Notizen"
+     }
+    ],
+    "kommentar": "Erst der Vergleich zeigt, welche Hinweise zwingend sind und welche nur nahelegen. Eine abweichende Ordnung ist Gesprächsstoff und kein Fehler.",
+    "kommentarAp": "Das Original erscheint als eine Lösung, die man prüfen darf. Gruppen mit anderer Reihenfolge erklären sie und werden ernst genommen."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "ea",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Hefteintrag",
+     "Blitzlicht"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Fragt: „Woran erkennst du, was in einem Gedicht zusammengehört?“\nSchreibt den Merksatz an: „Ein Gedicht halten zusammen: sein Thema, sein Reim, sein Rhythmus und wer spricht.“\nLässt ins Heft schreiben: den Merksatz und eine Zeile „Mein sicherster Hinweis war …“.\nHolt vier bis sechs Kinder im Blitzlicht dran.",
+    "kinder": "Nennen Hinweise und klatschen den Rhythmus einer Zeile.\nSchreiben den Merksatz ab und ergänzen ihren Hinweis, zum Beispiel: „… das Wort ‚ich‘.“\nLesen ihren Satz vor oder sagen „weiter“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Heft"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel mit Merksatz"
+     }
+    ],
+    "kommentar": "Der eigene Satz sichert, welche Strategie das Kind beim nächsten Gedicht nutzen kann.",
+    "kommentarAp": "Weitergeben ist erlaubt. Die kurzen Beiträge zeigen, dass es mehrere gute Hinweise gibt."
+   }
+  ],
+  "material": "3 Umschläge A, 3 Umschläge B (für 6 Vierergruppen), je 8 Streifen mit den Zeilen aus den Notizen in Mischreihenfolge; bei A die beiden ersten Zeilen mit Stern\nJe Gruppe: 1 Bogen A3 mit zwei Feldern, 4 rote und 3 blaue Wollfäden, 1 Wortkarte „Hinweise“\nBasis in Umschlag A: zwei verschiedene Gedichte im Paarreim; Erweitert in Umschlag B: zwei Nebelgedichte im Kreuzreim\nTafel; Heft; Werkzeuge der App: Timer, Lautstärke-Anzeige",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Thema, Reim, Rhythmus und Sprecher halten ein Gedicht zusammen, und daran lässt es sich wiedererkennen.\n– Die Gedichte sind eigens für diese Stunde geschrieben und dürfen kopiert werden.\n\nStolperstrophe (so vorlesen)\n– Die Kerze flackert auf dem Tisch,\n– im Teich, da schwimmt ein kleiner Fisch,\n– sie macht das Zimmer hell und warm,\n– er flitzt vorbei am Entenschwarm.\n– Auflösung: Zeile 1 und 3 (Kerze), Zeile 2 und 4 (Fisch).\n\nUmschlag A, Original (Paarreim)\n– Drachen: *Ich renne los, der Wind packt zu, / mein roter Drachen steigt im Nu. / Er zerrt und ruckt an meiner Hand, / er will hinaus weit übers Land.\n– Igel: *Im Laub, da raschelt es ganz sacht, / ein Igel schnauft die halbe Nacht. / Er frisst sich rund und sucht ein Nest, / dort rollt er sich und schlummert fest.\n\nUmschlag B, Original (Kreuzreim)\n– Im Garten: Ich seh den Garten heut nicht mehr, / der Nebel hat ihn zugedeckt. / Ich taste mich am Zaun umher / und frage, wer sich da versteckt.\n– Am Bach: Der Nebel kriecht vom Bach herauf, / er schluckt das Feld, er schluckt den Baum. / Die Krähe fliegt erschrocken auf, / die Welt wird leise wie im Traum.\n\nMischreihenfolge der Streifen (Zeile und Gedicht)\n– A: Igel 3, Drachen 2, Igel 1*, Drachen 4, Drachen 1*, Igel 4, Drachen 3, Igel 2\n– B: Bach 3, Garten 2, Bach 4, Garten 1, Garten 4, Bach 1, Garten 3, Bach 2\n\nRote Fäden (Reimpaare)\n– A: zu / Nu, Hand / Land, sacht / Nacht, Nest / fest\n– B: mehr / umher, zugedeckt / versteckt, herauf / auf, Baum / Traum\n– B, Reimschema: a b a b\n\nWortkarte „Hinweise“\n– Vers = Zeile. Reim = gleicher Klang am Ende. Thema = worum es geht.\n– Sprecher = wer redet (manchmal „ich“). Rhythmus = Wechsel von betont und unbetont.\n– Frage dich: Wer ist „er“ oder „sie“?\n\nDifferenzierung\n– Gruppen nach Lesesicherheit bilden: drei mit Umschlag A, drei mit Umschlag B.\n– Basis: Sterne an den ersten Zeilen, Paarreim, Fachwörter Vers, Reim, Thema.\n– Erweitert: kein Stern, gleiches Thema, Kreuzreim benennen, Tauschprobe begründen.\n– Sprache: „flackert“, „zerrt“, „Nu“ und „sacht“ vorab mit Gesten klären.\n– Alle hören am Ende alle vier Originale, niemand verpasst eine Gedichtart.\n\nWenn die Zeit knapp wird\n– Blaue Fäden weglassen und den Tischbesuch streichen; die Originale direkt vorlesen.\n\nSicherheit\n– Wollfäden kurz halten und nicht um Finger oder Hals wickeln.",
+  "sachanalyse": "Gedichte entflechten und ordnen\n– Zwei Zeile für Zeile ineinandergeschobene Gedichte werden wieder getrennt, danach erzählen die Kinder, woran sie die Teile erkannt haben [[spin10 221–222]]\n– Vertauschte Verse werden geordnet; sind mehrere Ordnungen möglich, spricht man über die unterschiedliche Wirkung [[spin10 222]]\n– Gedichte zu einer Jahreszeit lassen sich vergleichen, der Herbst erscheint dabei sehr verschieden [[spin10 216–217]]\nBausteine eines Gedichts\n– Wichtige Begriffe sind Strophe, Reim, Verszeile, Klang und Rhythmus [[lpdlsa26 20]]\n– Zum Gedicht gehört der Sprecher, das lyrische Ich [[lpdlsa26 29]]\n– Wiederholung und bildhafter Vergleich sind Gestaltungsmittel [[lpdlsa26 30]]\n– Ein Reim ist der gleiche Klang ab dem letzten betonten Vokal [[dudlyr]]\n– Paarreim folgt dem Schema aabb, Kreuzreim abab [[kjmrei]]\nGedichte in der Grundschule\n– Zuerst geht es um sinnliche Begegnungen mit Lyrik, erste Fachbegriffe wie Reim, Vers und Strophe kommen dazu [[karst21 31]]",
+  "lernvoraussetzungen": "Die Kinder lesen kurze Verszeilen sicher, kennen Reime und haben den Begriff Vers schon gehört. Sie arbeiten in Vierergruppen mit Streifen und hören beim Vorlesen aufmerksam zu.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Reimwörter erkennen",
+     "kb": "sach",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "kurze Zeilen sinnverstehend lesen",
+     "kb": "methode",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "in der Gruppe abwechselnd sprechen und zuhören",
+     "kb": "selbst",
+     "tz": [
+      1,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Alles, was sich reimt, gehört zum selben Gedicht."
+    },
+    {
+     "t": "Es gibt immer nur eine richtige Reihenfolge."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Umschlag A mit Sternen, Umschlag B ohne",
+     "art": "diff"
+    },
+    {
+     "t": "Zusatzaufträge: zwei Stimmen oder Reimschema",
+     "art": "diff"
+    },
+    {
+     "t": "Wortkarte „Hinweise“",
+     "art": "material"
+    },
+    {
+     "t": "Schwierige Wörter mit Gesten klären",
+     "art": "sprache"
+    },
+    {
+     "t": "Streifen vorab schneiden und mischen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können an acht gemischten Verszeilen begründet die Zeilen ihrem Gedicht zuordnen.",
+   "Die Schülerinnen und Schüler können mit Reim und Satzbau als Hinweisen sinnvoll die vier Verse jedes Gedichts ordnen.",
+   "Die Schülerinnen und Schüler können mit Wollfäden und Fachwörtern anschaulich den Bau ihrer Gedichte beschreiben.",
+   "Die Schülerinnen und Schüler können beim Vergleich mit den Originalen mit Beispielen unterscheiden, welche Hinweise beim Ordnen sicher waren und wo auch eine andere Lösung geht."
+  ]
+ },
+ "blaetter": []
+}

@@ -1,0 +1,348 @@
+{
+ "thema": "deutsch/literarisches-gespraech",
+ "titel": "„Jolifanto bambla“: Quatsch oder Gedicht?",
+ "kurz": "Die Kinder hören Hugo Balls „Karawane“, tauschen stumm und im Sitzkreis Eindrücke aus und prüfen, ob sich ihr erstes Urteil ändert.",
+ "klasse": "3",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Eigene Eindrücke zu einem befremdlichen Gedicht darstellen und mit anderen über Lesarten sprechen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "selbst"
+   ],
+   "kb": "Lesen",
+   "quelle": {
+    "id": "th10-d-6",
+    "t": "eigene Gedanken und Gefühle zu Texten sprachlich/nicht sprachlich darstellen"
+   }
+  },
+  "grobziel2": "Die eigene Sicht im Gespräch begründet vertreten",
+  "grobMeta2": {
+   "th": [
+    "sozial"
+   ],
+   "kb": "Sprechen",
+   "quelle": {
+    "id": "th26-d-2",
+    "t": "eigene Anliegen und Auffassungen argumentativ vertreten"
+   }
+  },
+  "kinderziel": "Heute hören wir seltsame Wörter und finden heraus, ob sich unsere Meinung darüber ändern kann.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach dem ersten Hören",
+     "mass": "ehrlich",
+     "inhalt": "ein erstes Urteil zu dem Lautgedicht",
+     "op": "äußern"
+    },
+    "th": [
+     "selbst",
+     "sach"
+    ],
+    "ab": "I",
+    "kb": "Lesen",
+    "diff": {
+     "an": true,
+     "basis": "mit den drei Zeichen Daumen, Fragezeichen und Ohr sowie einer eingekreisten Zeile",
+     "erw": "mit einem Satz, der sagt, warum eine Zeile mag oder stört"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "im stummen Schreibgespräch",
+     "mass": "bezogen auf einen Eintrag",
+     "inhalt": "auf die Gedanken eines anderen Kindes",
+     "op": "antworten"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "kb": "Schreiben",
+    "diff": {
+     "an": true,
+     "basis": "mit einem Zeichen, einem Bild oder dem Satzanfang „Ich auch, weil …“ unter einem Eintrag",
+     "erw": "mit Antworten auf zwei Einträge und einer Frage zurück"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "im Sitzkreis",
+     "mass": "mit Rückbezug auf eine Zeile",
+     "inhalt": "die eigene Sicht auf das Gedicht",
+     "op": "vertreten"
+    },
+    "th": [
+     "sozial",
+     "sach"
+    ],
+    "ab": "II",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "mit der eingekreisten Zeile, die vorgelesen oder mit Stimme gesprochen wird",
+     "erw": "mit einer Begründung, was ein Gedicht braucht"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Schlussrunde",
+     "mass": "in eigenen Worten",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "ob und wodurch sich das eigene Urteil verändert hat"
+    },
+    "th": [
+     "selbst"
+    ],
+    "ab": "III",
+    "kb": "Lesen",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Jetzt denke ich …“ und dem Zeichen auf der Karte",
+     "erw": "mit dem Vergleich von erstem und letztem Urteil und dem Grund der Änderung"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Textbegegnung: Seltsame Wörter",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vorlesen"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt keinen Text aus. Sagt nur: „Ich lese euch etwas vor. Hört zu und sagt noch nichts.“\nTrägt das Gedicht langsam, mit deutlicher Stimme und kleinen Pausen vor.\nSchweigt kurz, verteilt dann die Karten mit Daumen, Fragezeichen, Ohr: „Zeigt, was bei euch gerade passiert.“",
+    "kinder": "Sitzen still und hören.\nHeben nach dem Vortrag eine Karte: „gefällt“, „verstehe nicht“ oder „klingt interessant“.\nLachen oder wundern sich, ohne schon zu erklären.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Gedicht „Karawane“ von Hugo Ball (Notizen), Gong"
+     },
+     {
+      "typ": "frei",
+      "name": "je Kind 3 Karten: Daumen, Fragezeichen, Ohr"
+     }
+    ],
+    "kommentar": "Ohne Erklärung bleibt das Befremden erhalten. Es ist der Anlass für die Frage, ob das überhaupt ein Gedicht ist.",
+    "kommentarAp": "Die Karten erlauben allen eine Reaktion, auch wenn die Worte noch fehlen. Lachen ist erlaubt und wird nicht gerügt."
+   },
+   {
+    "phase": "Schreibgespräch: Stumm um den Text",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Schreiben",
+     "Textarbeit",
+     "Galeriegang"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Legt je Gruppe ein Plakat mit dem Gedicht in der Mitte aus. Sagt: „Lest still. Schreibt, fragt, malt. Antwortet auch auf die anderen. Gesprochen wird nicht.“\nBittet zuerst: „Schreibt in eure Ecke: Quatsch, Gedicht oder weiß nicht.“\nGibt nach 9 Minuten das Gongsignal: „Geht leise zu den anderen Plakaten und lest, bleibt an eurer Farbe erkennbar.“\nGeht schweigend herum, zeigt auf Einträge ohne Antwort und hält eine Hilfekarte mit Satzanfängen hin.",
+    "kinder": "Lesen das Gedicht für sich oder murmeln tonlos mit.\nSchreiben ihr erstes Urteil in die eigene Ecke.\nSchreiben oder malen zu Zeilen, zum Beispiel „Ist jolifanto ein Elefant?“, „bung klingt wie Pauke“.\nAntworten darunter auf andere: „Ich sehe auch eine Karawane.“, „Wieso ein Elefant?“\nGehen die letzten 3 Minuten still zu zwei anderen Plakaten und lesen, was dort steht.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "6 Plakate A2 mit aufgeklebtem Gedicht, je Kind ein Stift in eigener Farbe"
+     },
+     {
+      "typ": "frei",
+      "name": "Hilfekarte mit Satzanfängen"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Im stummen Austausch haben alle Zeit, auch die Langsameren. Die Einträge sind später der Vorrat für das Gespräch.",
+    "kommentarAp": "Die Stille entlastet Kinder, die sich mündlich schwertun. Die eigene Stiftfarbe zeigt, dass jeder Beitrag zählt.",
+    "auftrag": [
+     "9 Minuten schreiben, 3 Minuten herumgehen",
+     "Schreibe deine Gedanken zum Gedicht, antworte auf andere und lies dann zwei fremde Plakate.",
+     "In der Vierergruppe am Plakat",
+     "Hilfekarte mit Satzanfängen",
+     "Fertig, wenn jedes Kind ein Urteil, eine Frage oder ein Bild und eine Antwort hat.",
+     "Jedes Kind liest seine Spur noch einmal.",
+     "Plakat mit dem Gedicht"
+    ]
+   },
+   {
+    "phase": "Offenes Gespräch: Quatsch oder Gedicht?",
+    "min": 14,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Legt die Plakate in die Mitte und erinnert: „Wir suchen gemeinsam. Es gibt keine richtige Lösung, und Schweigen ist erlaubt.“\nLässt reihum jedes Kind eine Zeile sagen, die es mag oder nicht mag, ohne Begründung.\nEröffnet: „Ich frage mich, ob jemand hier wirklich geht oder ob nur die Wörter gehen. Was meint ihr?“\nSteuert: „Wo steht das im Gedicht?“, „Wer sieht es anders?“, „Passt das zu der Frage auf dem Plakat?“\nSagt am Schluss einen eigenen Eindruck.",
+    "kinder": "Sagen oder sprechen mit Stimme: „blago bung“, „ü üü ü“.\nDeuten: „Das ist eine Gruppe Tiere in der Wüste.“, „Nein, das ist Zauberei.“\nFragen nach und widersprechen sich respektvoll.\nHören den Eindruck der Lehrkraft und dürfen ihn anzweifeln.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "die 6 Plakate, Gesprächskarte „Ich sehe das anders, weil …“"
+     },
+     {
+      "typ": "frei",
+      "name": "Stoffball als Redezeichen"
+     }
+    ],
+    "kommentar": "Die Zeile zum Einstieg gibt jedem Kind eine Stimme, ohne dass es sich rechtfertigen muss. Die Lehrkraft bringt eigene Fragen ein und führt nicht zu einer vorher festgelegten Deutung.",
+    "kommentarAp": "Der Ball regelt, wer spricht. Stille Kinder dürfen weitergeben.",
+    "auftrag": [
+     "14 Minuten",
+     "Sprich eine Zeile, die du magst oder nicht magst, und sprich mit den anderen.",
+     "Im Sitzkreis mit der ganzen Klasse",
+     "Plakate, Gesprächskarte",
+     "Fertig, wenn alle einmal eine Zeile gesagt haben.",
+     "Die Zeilen und Fragen liegen auf den Plakaten.",
+     "Gedicht und Plakate"
+    ]
+   },
+   {
+    "phase": "Zweiter Vortrag und Schlussrunde",
+    "min": 6,
+    "soz": [
+     "kl",
+     "ea"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vorlesen",
+     "Erzählkreis"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Liest das Gedicht noch einmal, vielleicht mit mehr Klang.\nFragt: „Schreibe neben dein erstes Urteil dein Urteil jetzt, in einer anderen Farbe oder mit Zeichen.“\nBittet reihum: „Ein Satz: Jetzt denke ich …, weil …“",
+    "kinder": "Hören mit neuem Wissen aus dem Gespräch.\nNotieren das zweite Urteil, etwa „doch Gedicht“.\nSagen reihum ein Satz oder geben weiter, zum Beispiel „Jetzt denke ich Gedicht, weil es klingt wie eine Musik.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Gedicht, Plakate, je Kind ein andersfarbiger Stift"
+     }
+    ],
+    "kommentar": "Der zweite Vortrag zeigt, dass sich Hören verändern kann. Die beiden Urteile nebeneinander machen die Veränderung sichtbar, sie ist aber nicht verpflichtend.",
+    "kommentarAp": "Wer beim ersten Urteil bleibt, wird genauso gewürdigt."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Zeigt zwei Plakate mit zwei Urteilen und fragt: „Was hat euer Urteil verändert? Was nicht?“\nFragt nach dem Gespräch: „Was hat uns gut gelungen geholfen, einander zuzuhören? Was üben wir noch?“\nDaumenprobe: „Ich habe eine Idee von einem anderen Kind gehört, die ich interessant fand.“\nKündigt an: Ein eigenes Lautgedicht kann folgen.",
+    "kinder": "Nennen Gründe: „Weil Amir sagte, es klingt wie Trommeln.“\nNennen Gesprächsverhalten: „Wir haben nicht gelacht, als Lina etwas sagte.“\nSchätzen sich mit dem Daumen ein.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "zwei Plakate"
+     }
+    ],
+    "kommentar": "Die Kinder benennen, was ein Urteil verändert: Zuhören, Nachsehen, andere Sichtweisen. So wird das Gespräch als Werkzeug bewusst.",
+    "kommentarAp": "Die Kinder erfahren, dass Umdenken kein Fehler ist."
+   }
+  ],
+  "material": "Gedicht „Karawane“ von Hugo Ball: 6 Kopien A4 aus den Notizen, auf 6 Plakate A2 in die Mitte geklebt; 1 Exemplar zum Vortragen\nJe Kind 3 Karten (Daumen, Fragezeichen, Ohr) und 1 Stift in eigener Farbe plus 1 andersfarbiger für das zweite Urteil\nHilfekarte je Gruppe: „Ich sehe …“, „Ich frage mich …“, „Ich auch, weil …“, „Ich nicht, weil …“\nBasis: Karten mit den drei Zeichen und eine Zeile einkreisen. Erweitert: Prüfkarte „Was braucht ein Gedicht?“\nGesprächskarte „Ich sehe das anders, weil …“, Stoffball, Gong, Timer",
+  "notizen": "Didaktischer Schwerpunkt\n– Das erste Urteil darf sich ändern, muss aber nicht. Entscheidend ist Zuhören, Nachsehen und Prüfen anderer Lesarten.\n– Keine Deutung wird vorgegeben. Die Frage „Ist das ein Gedicht?“ bleibt offen.\n\nText zum Vorlesen: Hugo Ball, Karawane (gemeinfrei, vor der Stunde mit einer gedruckten Ausgabe vergleichen)\n– jolifanto bambla ô falli bambla\n– grossiga m’pfa habla horem\n– égiga goramen\n– higo bloiko russula huju\n– hollaka hollala\n– anlogo bung\n– blago bung\n– blago bung\n– bosso fataka\n– ü üü ü\n– schampa wulla wussa ólobo\n– hej tatta gôrem\n– eschige zunbada\n– wulubu ssubudu uluwu ssubudu\n– tumba ba-umf\n– kusagauma\n– ba-umf\n\nLeitimpulse für die Lehrkraft\n– Zum Text: „Welche Zeile klingt für dich langsam, welche schnell?“\n– Zur Gruppe: „Stimmst du Mila zu oder siehst du es anders?“\n– Zum Kind: „Kennst du etwas, das so klingt?“\n– Die Prüfkarte: „Braucht ein Gedicht Wörter, die man versteht? Klang, Zeilen, Rhythmus, eine Überschrift?“\n\nDifferenzierung\n– Basis: Zeichenkarten, eine Zeile einkreisen, mit Stimme oder Bild reagieren, weitergeben ist erlaubt.\n– Erweitert: auf zwei Einträge antworten, begründen, was ein Gedicht braucht, die Prüfkarte nutzen.\n– Sprache: Die Zeilen sind für alle gleich fremd. Auch Kinder mit wenig Deutsch sprechen und gestalten sie.\n\nWenn die Zeit knapp wird\n– Schreibgespräch auf 8 Minuten kürzen, in der Zeilenrunde nur jedes zweite Kind, die anderen nicken oder ergänzen.\n\nHinweis\n– Lacht die Klasse, gehört das dazu. Unterbrochen wird nur, wenn sich jemand über ein Kind lustig macht.",
+  "sachanalyse": "Ein Lautgedicht im Unterricht\n– Hugo Balls Lautgedicht „Karawane“ (1916) wurde in einer Viertklasse am häufigsten negativ beurteilt, fast immer weil man es nicht verstand [[ohlsen17 25–27]]\n– Im Gespräch darüber entwickelten die Kinder Deutungen und hatten kein Problem damit, dass es keine richtige gab [[ohlsen17 26–27]]\n– Sieben von elf Kindern verstanden das Gedicht danach besser, bei allen sieben wurde das Urteil milder [[ohlsen17 29]]\n– Die Klasse war offene Gespräche seit Jahren gewohnt, solche Gespräche laufen also nicht immer so [[ohlsen17 29]]\nGesprächsform\n– Beim Schreibgespräch stehen alle um einen Papierbogen, schreiben schweigend Eindrücke und Fragen und antworten auf die Einträge anderer [[spin10 204]]\n– Damit alle zu Wort kommen, äußert sich zu Beginn jedes Kind, etwa zu einem wichtigen oder rätselhaften Satz [[spin10 204]]\n– Am Anfang kann jedes Kind eine Zeile wählen und nennen, ohne die Wahl zu begründen [[ohlsen17 28]]\nKennzeichen\n– Alle nennen eigene Leseeindrücke, die der anderen gelten als subjektive Äußerungen [[spin10 202]]\n– Die Leitung greift auch zunächst abwegig wirkende Deutungen auf, Schweigen ist erlaubt [[steinb10 7]]",
+  "lernvoraussetzungen": "Die Kinder können kurzen Texten zuhören und ihre Meinung in einem Satz sagen. Sitzkreis und Gesprächsregeln sind ihnen bekannt. Mit Lautgedichten haben sie meist noch keine Erfahrung.",
+  "lv": {
+   "vw": [
+    {
+     "t": "anderen im Kreis zuhören und warten",
+     "kb": "selbst",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "einen Gedanken in einem Satz aufschreiben oder zeichnen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "eine Zeile vorlesen oder nachsprechen",
+     "kb": "sach",
+     "tz": [
+      1,
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Was man nicht versteht, ist Quatsch und hat keinen Sinn."
+    },
+    {
+     "t": "Zu einem Gedicht gibt es eine richtige Erklärung, die die Lehrkraft kennt."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Zeichenkarten und Satzanfänge anbieten",
+     "art": "diff"
+    },
+    {
+     "t": "Prüfkarte für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Die Laute vorher selbst laut üben",
+     "art": "sprache"
+    },
+    {
+     "t": "Plakate mit dem Gedicht vorbereiten",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können nach dem ersten Hören ehrlich ein erstes Urteil zu dem Lautgedicht äußern.",
+   "Die Schülerinnen und Schüler können im stummen Schreibgespräch bezogen auf einen Eintrag auf die Gedanken eines anderen Kindes antworten.",
+   "Die Schülerinnen und Schüler können im Sitzkreis mit Rückbezug auf eine Zeile die eigene Sicht auf das Gedicht vertreten.",
+   "Die Schülerinnen und Schüler können in der Schlussrunde in eigenen Worten erklären, ob und wodurch sich das eigene Urteil verändert hat."
+  ]
+ },
+ "blaetter": []
+}

@@ -1,0 +1,426 @@
+{
+ "thema": "mathe/hohlmasse",
+ "titel": "Warum rutschen die Striche? Wir eichen eigene Messbecher",
+ "kurz": "In Teams setzen die Kinder mit 100-ml-Schritten eigene Skalen, ordnen die Streifen den Gefäßen zu und begründen, warum die Form die Abstände bestimmt.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Eine eigene Skala für ein Hohlmaß herstellen und den Einfluss der Gefäßform begründen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Größen und Messen",
+   "quelle": {
+    "id": "th26-m-12",
+    "t": "das Grundprinzip des Messens anwenden"
+   }
+  },
+  "amk": [
+   "Mit mathematischen Objekten und Werkzeugen arbeiten",
+   "Mathematisch argumentieren"
+  ],
+  "kinderziel": "Heute bauen wir eigene Messbecher und finden heraus, warum die Striche verschieden liegen.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in der Gruppe mit Eichbecher und Papierstreifen",
+     "mass": "auf Augenhöhe genau",
+     "inhalt": "eine Skala in 100-ml-Schritten",
+     "op": "herstellen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mit mathematischen Objekten und Werkzeugen arbeiten"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "an einem geraden Gefäß mit den Schritten 100 bis 500 ml",
+     "erw": "an einem nach oben weiter werdenden Gefäß mit zusätzlichen Strichen für 250 ml und 450 ml"
+    },
+    "quelle": {
+     "id": "th26-m-12",
+     "t": "das Grundprinzip des Messens anwenden"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an den aufgehängten Zwillingsstreifen",
+     "mass": "mit den Wörtern „gerade“, „schmal“, „breit“ und „weiter“",
+     "inhalt": "jedem Streifen ein Gefäß",
+     "op": "zuordnen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit den drei geraden Gefäßen und dem Vergleich der Abstände mit dem Lineal",
+     "erw": "mit allen sechs Gefäßen, auch den nach oben weiter werdenden"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Vergleich zweier Skalen",
+     "mass": "in Sätzen mit „weil“",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum die Striche nicht in jedem Gefäß gleich weit auseinanderliegen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzmuster „Hier ist es breiter, deshalb steigt das Wasser …“",
+     "erw": "mit der Begründung, warum der Strich für 250 ml nicht genau in der Mitte liegen muss"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit der selbst gebauten Skala eines anderen Teams",
+     "mass": "sorgfältig",
+     "inhalt": "300 ml abmessen und am gekauften Messbecher",
+     "op": "prüfen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mit mathematischen Objekten und Werkzeugen arbeiten"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem vorhandenen Strich bei 300 ml",
+     "erw": "mit der Angabe als Komma- und Bruchschreibweise und der Größe der Abweichung in Millilitern"
+    },
+    "quelle": {
+     "id": "th26-m-12",
+     "t": "Größen zur Länge, Zeitdauer, Masse und zum Hohlmaß mit verschiedenen Messgeräten messen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 10,
+    "soz": [
+     "kl",
+     "ga"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Stellt zwei leere, durchsichtige Gefäße nebeneinander: eines mit geraden Wänden (A), eines, das nach oben weiter wird (B). Daneben ein Krug Wasser und ein kleiner Becher mit einem Strich.\nWartet ab und sagt dann: „Ich brauche zwei Messbecher, habe aber keinen. Wo kommt der Strich für 200 ml hin?“\nGibt jedem Team zwei Klebepunkte mit seiner Nummer, je einen für A und B.\nFragt: „Warum klebt ihr den Punkt dorthin?“ Sammelt Gründe, ohne zu entscheiden.\nSchreibt an die Tafel: Wir eichen eigene Messbecher. Erklärt „eichen“: die Striche so setzen, dass sie stimmen.",
+    "kinder": "Schauen und beschreiben: „A ist gerade, B wird oben breiter.“\nVermuten in den Teams, wo 200 ml stehen, und kleben ihre Punkte.\nBegründen, zum Beispiel „Bei B muss er höher, weil es unten eng ist“.\nLesen das Ziel.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "zwei Demonstrationsgefäße A und B, Krug, Eichbecher, 12 Klebepunkte"
+     }
+    ],
+    "kommentar": "Die Punkte legen die Vermutung sichtbar fest und bleiben bis zur Auflösung kleben. Zwei verschiedene Formen lenken den Blick von Anfang an auf die Frage, ob dieselbe Menge überall gleich hoch steht."
+   },
+   {
+    "phase": "Vormachen: So wird geeicht",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zeigt an Gefäß A: Streifen von unten nach oben gerade ankleben, dann den Eichbecher bis zum Strich füllen.\nLiest den Strich bewusst falsch von oben ab und fragt: „Was mache ich falsch?“\nGießt um, wartet, bis das Wasser ruhig ist, markiert auf Augenhöhe und schreibt „100 ml“ daneben. Sagt: „Den Punkt für 200 ml prüfen wir später.“ Leert das Gefäß.\nVerteilt die Rollen: Füllen, Prüfen, Markieren, Wischen. Nach jedem Guss wandern sie weiter.",
+    "kinder": "Beobachten genau.\nVerbessern: „Du musst dich hinunterbeugen.“\nSagen die Schritte nach: füllen, prüfen, gießen, warten, markieren, beschriften.\nVerteilen die Rollen im Team.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Gefäß A, Eichbecher, Streifen, Stift, Lappen"
+     }
+    ],
+    "kommentar": "Das falsche Ablesen macht die wichtigste Messregel bewusst, bevor sie das Ergebnis verfälschen kann. Der Rollenwechsel sorgt dafür, dass jedes Kind einmal füllt und einmal markiert."
+   },
+   {
+    "phase": "Eichen in den Teams",
+    "min": 26,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Lernwerkstatt",
+     "Versuch"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Gibt jedem Team sein Gefäß: Teams 1 bis 3 gerade, Teams 4 bis 6 nach oben weiter werdend.\nFragt bei den geraden Gefäßen nach dem zweiten Strich: „Wo erwartet ihr den dritten? Zeigt mit dem Finger, bevor ihr gießt.“\nGibt den Teams 4 bis 6 die Forscherkarte für 250 ml und 450 ml: erst einen Punkt setzen und begründen, dann mit dem 50-ml-Becher prüfen.\nErinnert: Am Ende den Zwillingsstreifen anlegen und alle Striche übertragen, ohne Zahlen und ohne Teamnummer vorn. Die Nummer kommt auf die Rückseite.\nGibt frühen Teams die Zusatzfrage: „Wo läge der Strich für 1 l? Geht das bei eurem Gefäß?“",
+    "kinder": "Kleben den Streifen an und gießen fünfmal 100 ml dazu.\nSagen vorher: „Wieder zwei Finger höher“ oder „Diesmal wohl weniger hoch“.\nMarkieren jeden Wasserstand und schreiben 100 ml bis 500 ml daran.\nTeams 4 bis 6 füllen nach den 500 ml neu und setzen 250 ml (2-mal 100 ml und 50 ml) und 450 ml.\nLegen den zweiten Streifen direkt daneben und übertragen die Striche.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Team Gefäß, Eichbecher, Krug, Wanne, zwei Streifen, Lineal"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Beim wiederholten Dazugießen derselben Menge erleben die Kinder das Messprinzip selbst. Die Voraussage vor jedem Guss zwingt dazu, das Muster der Abstände zu beachten.",
+    "auftrag": [
+     "26 Minuten",
+     "Füllt, prüft, gießt, markiert und beschriftet. Übertragt danach die Striche.",
+     "Im Viererteam mit wechselnden Rollen",
+     "Ablaufkarte an der Tafel, Forscherkarte für Teams 4 bis 6",
+     "Fertig, wenn fünf beschriftete Striche am Gefäß und auf dem Zwillingsstreifen sind.",
+     "Das prüfende Kind kontrolliert jeden Eichbecher und jeden Strich auf Augenhöhe.",
+     "Messbecher und Zwillingsstreifen"
+    ]
+   },
+   {
+    "phase": "Streifengalerie",
+    "min": 16,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Galeriegang",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Hängt die sechs Zwillingsstreifen gemischt mit den Buchstaben U bis Z nebeneinander, alle mit der Unterkante auf gleicher Höhe.\nLässt die Gefäße leeren, die Striche mit einem Deckblatt zukleben und stellt alle sechs mit ihrer Nummer auf einen Tisch.\nSagt: „Welcher Streifen gehört zu welchem Gefäß? Sprecht erst im Team, 5 Minuten.“\nLässt auflösen und fragt: „Bei welchem Streifen sind die Abstände gleich? Bei welchem werden sie nach oben kleiner?“\nFragt nach: „Zwei Streifen haben gleiche Abstände, aber einmal große und einmal kleine. Woran liegt das?“",
+    "kinder": "Betrachten die Streifen aus der Nähe und messen Abstände mit dem Lineal.\nNotieren im Team Buchstabe und Gefäßnummer.\nOrdnen zu und begründen: „U hat unten große Abstände und oben kleine, das Gefäß wird oben breiter.“\nAntworten: „Im schmalen Gefäß steigt das Wasser höher.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "sechs Zwillingsstreifen, Buchstabenkarten U bis Z, sechs nummerierte Gefäße, Lineale"
+     }
+    ],
+    "kommentar": "Die Zuordnung verlangt, aus den Abständen auf die Form zu schließen. Gerade schmale, gerade breite und weiter werdende Gefäße trennen zwei Gründe: Breite bestimmt die Größe der Abstände, die Form bestimmt, ob sie gleich bleiben.",
+    "auftrag": [
+     "16 Minuten",
+     "Ordnet jedem Streifen ein Gefäß zu und begründet eine Zuordnung.",
+     "Im Viererteam, dann alle",
+     "Lineal, Satzmuster an der Tafel",
+     "Fertig, wenn euer Team sechs Paare notiert hat.",
+     "Die Nummer auf der Rückseite jedes Streifens löst auf.",
+     "Liste mit Buchstabe und Gefäßnummer"
+    ]
+   },
+   {
+    "phase": "Härtetest",
+    "min": 14,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Lässt die Deckblätter abnehmen und jedes Team sein Gefäß an das nächste Team weitergeben.\nSagt: „Füllt mit der fremden Skala genau 300 ml ab. Dann gießt in den gekauften Messbecher.“\nFragt: „Wie weit liegt ihr daneben? Woran kann das liegen?“\nNotiert die sechs Werte an der Tafel.",
+    "kinder": "Füllen bis zum 300-ml-Strich und prüfen auf Augenhöhe.\nGießen um, lesen ab und nennen den Wert, zum Beispiel „290 ml“.\nVermuten Gründe: „Der Strich war zu dick“, „Wir haben etwas verschüttet“.\nTeams 4 bis 6 schreiben auf: 300 ml = 0,3 l, 250 ml = ¼ l und den Unterschied zu 300 ml.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "gekaufter Messbecher je Team, die getauschten Gefäße, Krug, Lappen"
+     }
+    ],
+    "kommentar": "Erst wenn ein fremdes Team mit der Skala misst, zeigt sich, ob sie brauchbar ist. Abweichungen werden als Messungenauigkeit besprochen, nicht als Versagen.",
+    "auftrag": [
+     "14 Minuten",
+     "Messt 300 ml mit der fremden Skala und prüft mit dem gekauften Messbecher.",
+     "Im Viererteam",
+     "Ablaufkarte",
+     "Fertig, wenn euer Prüfwert an der Tafel steht.",
+     "Der gekaufte Messbecher zeigt die Abweichung.",
+     "Prüfwert in ml"
+    ]
+   },
+   {
+    "phase": "Sicherung",
+    "min": 8,
+    "soz": [
+     "kl",
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Tafelbild entwickeln",
+     "Hefteintrag"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Gießt in A und B je 200 ml und vergleicht mit den Klebepunkten vom Anfang.\nEntwickelt das Tafelbild: drei Gefäße (schmal, breit, nach oben weiter) mit Strichen.\nLässt zwei Gefäße ins Heft zeichnen und einen Satz dazu schreiben.",
+    "kinder": "Vergleichen ihre Punkte mit dem Wasserstand und sagen, warum sie richtig oder falsch lagen.\nFormulieren mit: „Gerade Wände: gleiche Abstände. Oben breiter: Die Abstände werden kleiner.“\nZeichnen und schreiben.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Gefäße A und B, Tafel, Hefte"
+     }
+    ],
+    "kommentar": "Die Auflösung der Punkte schließt die Eingangsfrage. Die Zeichnung hält die Einsicht ohne die Gefäße fest.",
+    "auftrag": [
+     "6 Minuten für den Hefteintrag",
+     "Zeichne zwei Gefäße mit Strichen und schreibe einen Satz mit „weil“.",
+     "Allein",
+     "Tafelbild",
+     "Fertig, wenn Zeichnung und Satz im Heft stehen.",
+     "Zeige dem Nachbarkind, wo die Abstände verschieden sind.",
+     "Hefteintrag „Unsere Striche“"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Think-Pair-Share",
+     "Daumenprobe"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Zeichnet ein Gefäß an die Tafel, das nach oben enger wird: „Wie liegen hier die Striche?“\nGibt Denkzeit und lässt zu zweit mit den Fingern Abstände zeigen.\nFragt: „Auf einem Messbecher, der oben breiter wird: Ist er halb voll, wenn das Wasser halb so hoch steht?“ Daumen hoch oder runter.\nFragt zum Schluss: „Was würdet ihr an eurer Skala beim nächsten Mal besser machen?“",
+    "kinder": "Übertragen: „Oben ist es enger, also werden die Abstände größer.“\nZeigen Daumen runter: „Unten passt weniger hinein, es ist noch nicht halb voll.“\nNennen Verbesserungen, zum Beispiel dünnere Striche oder ruhiger ablesen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafelskizze"
+     }
+    ],
+    "kommentar": "Das neue, enger werdende Gefäß ist nicht ausprobiert worden und zeigt, ob die Regel verstanden ist. Die Frage nach „halb hoch“ überträgt sie auf gekaufte Messbecher."
+   }
+  ],
+  "material": "Teams 1 bis 3 (gerade, unten flach, durchsichtig, Kunststoff, je mindestens 700 ml): ein schmales (etwa 7 cm), ein mittleres (etwa 9 cm), ein breites (etwa 12 cm) Gefäß\nTeams 4 bis 6: drei durchsichtige Kunststoffgefäße, die deutlich nach oben weiter werden (zum Beispiel Eimer, große Becher, Übertöpfe ohne Loch), möglichst verschieden steil\nVorführen: Gefäß A (gerade) und B (oben weiter), je mindestens 500 ml\nJe Team: 1 Eichbecher mit einem Strich bei genau 100 ml, 1 Krug mit 1 l Wasser, 1 Tropfpipette oder Teelöffel, 2 gleiche Papierstreifen (Kassenrolle), wasserfester dünner Stift, Klebeband, 1 Deckblatt, Lineal, Wanne, Lappen, 1 gekaufter Messbecher (erst zum Härtetest)\nTeams 4 bis 6 zusätzlich: 1 Becher mit Strich bei genau 50 ml und die Forscherkarte\nForscherkarte (3 Stück): „1. Setzt einen Punkt, wo ihr 250 ml erwartet (zwischen 200 und 300). Sagt, warum dort. 2. Prüft: Füllt neu, 2-mal 100 ml und 1-mal 50 ml. Markiert ‚250 ml = ¼ l‘. 3. Dazu 2-mal 100 ml: Markiert ‚450 ml‘. 4. Schreibt neben 500 ml: ½ l = 0,5 l.“\nTafel: Ablaufkarte „füllen, prüfen, gießen, warten, markieren, beschriften“, Satzmuster „Hier ist es …, deshalb steigt das Wasser …“\nAußerdem: 12 Klebepunkte, Buchstabenkarten U bis Z, Hefte",
+  "notizen": "Didaktischer Schwerpunkt\n– Gleiche Mengen ergeben nur in Gefäßen mit geraden Wänden gleiche Abstände. Ein breites Gefäß hat kleine, ein schmales große Abstände.\n– Umrechnen ist nur Nebensache der Forscherkarte.\nVorbereiten\n– Den Strich am Eichbecher vorher mit einem gekauften Messbecher genau setzen.\n– Jedes Gefäß einmal selbst eichen. Bei den weiter werdenden muss der oberste Abstand sichtbar kleiner sein als der unterste, sonst ein steileres Gefäß nehmen.\n– Die Abstände bei den geraden Gefäßen müssen ohne den ersten gleich aussehen. Hat der Boden eine Wölbung, ist der erste Abstand anders: dann ein anderes Gefäß nehmen.\n– Alle Streifen beginnen genau an der Standfläche, sonst lassen sie sich nicht vergleichen.\nUngefähre Abstände je 100 ml bei geraden runden Gefäßen\n– 7 cm breit: etwa 2,6 cm. 9 cm breit: etwa 1,6 cm. 12 cm breit: knapp 1 cm.\nTafelbild\n– Überschrift: Warum rutschen die Striche?\n– Skizze schmal: große gleiche Abstände. Skizze breit: kleine gleiche Abstände. Skizze oben weiter: Abstände werden nach oben kleiner.\n– Satz: Wo das Gefäß breiter ist, steigt das Wasser bei 100 ml weniger hoch.\nZum Härtetest\n– Werte zwischen etwa 270 ml und 330 ml gelten als gut getroffen. Größere Abweichungen gemeinsam suchen: Strich, Augenhöhe, Verschüttetes.\nDifferenzierung\n– Basis (Teams 1 bis 3): gerade Gefäße, 100-ml-Schritte, Abstände mit dem Lineal vergleichen, Satzmuster.\n– Erweitert (Teams 4 bis 6): weiter werdende Gefäße, Forscherkarte mit 250 ml, 450 ml und Bruch- und Kommaschreibweise, Unterschied beim Härtetest notieren.\n– Alle füllen, markieren und ordnen Streifen zu.\nSicherheit\n– Nur Gefäße aus Kunststoff, Kanten abkleben. Verschüttetes sofort aufwischen. Das Wasser wird nicht getrunken.\nWenn die Zeit knapp wird\n– Nur bis 400 ml eichen, 450 ml entfällt. Die Striche auf dem Zwillingsstreifen überträgt ein Kind, während die anderen aufräumen.\n– Der Hefteintrag besteht aus einer Skizze mit einem Satz.",
+  "sachanalyse": "Skalen und Gefäßformen\n– Viele Messbecher werden nach oben weiter, deshalb liegen die Striche nicht gleich weit auseinander [[pkepkgv]]\n– Bei solchen Bechern heißt halb hoch nicht halb voll [[pkepkgv]]\n– Am Messbecher lässt sich das Prinzip des Messens beim Volumen am besten veranschaulichen [[pkepkmk]]\nVergleichen und Erhaltung der Menge\n– Nach Piaget können Kinder von 7 bis 11 Jahren erkennen, dass das Volumen beim Umfüllen erhalten bleibt [[pkepkums 1]]\n– Wird gleich viel Wasser in ein schmales und ein breites Gefäß gefüllt, werden wohl alle drei Antworten genannt: schmal mehr, breit mehr, gleich viel [[pkepkums 1]]\n– Beim gekippten Gefäß achten manche nur auf die Höhe des Wassers, erst das Zurückkippen klärt die Menge [[pkepkums 1–2]]\nZiele beim Messen\n– Kinder sollen eine Maßeinheit systematisch in feinere und gröbere Einheiten zerlegen können [[pkdwmessen]]\n– Umgewandelte Größen sollen mit Größenvorstellungen auf Plausibilität geprüft werden [[pkdwrechnen]]\n– Brüche, Kommazahlen und Milliliter lassen sich verbinden, etwa 1¼ l = 1250 ml [[pkddomhohl pkddomhohl:1]]",
+  "lernvoraussetzungen": "Die Kinder kennen Liter und Milliliter und haben schon Flüssigkeiten mit einem gekauften Messbecher abgemessen. Sie können in Vierergruppen mit verteilten Rollen arbeiten.",
+  "lv": {
+   "vw": [
+    {
+     "t": "wissen, dass 1 l = 1000 ml sind",
+     "kb": "sach",
+     "tz": [
+      1,
+      4
+     ]
+    },
+    {
+     "t": "einen Wasserstand auf Augenhöhe ablesen",
+     "kb": "methode",
+     "tz": [
+      1,
+      4
+     ]
+    },
+    {
+     "t": "Längen in cm und mm mit dem Lineal messen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "im Team Rollen abwechseln",
+     "kb": "selbst",
+     "tz": [
+      1
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Die Striche auf einem Messbecher liegen immer gleich weit auseinander."
+    },
+    {
+     "t": "Halb hoch heißt halb voll.",
+     "b": [
+      "pkepkgv",
+      ""
+     ]
+    },
+    {
+     "t": "Wo das Wasser höher steht, ist mehr Wasser.",
+     "b": [
+      "pkepkums",
+      "1"
+     ]
+    }
+   ],
+   "kons": [
+    {
+     "t": "Gerade Gefäße und Satzmuster für Teams, die Unterstützung brauchen",
+     "art": "diff"
+    },
+    {
+     "t": "Forscherkarte mit Zwischenstrichen für schnelle Teams",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter gerade, schmal, breit, weiter, Abstand an die Tafel",
+     "art": "sprache"
+    },
+    {
+     "t": "Gefäße vorher selbst eichen, Wannen und Lappen bereitstellen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann in der Gruppe mit Eichbecher und Papierstreifen auf Augenhöhe genau eine Skala in 100-ml-Schritten herstellen.",
+   "Der Schüler kann an den aufgehängten Zwillingsstreifen mit den Wörtern „gerade“, „schmal“, „breit“ und „weiter“ jedem Streifen ein Gefäß zuordnen.",
+   "Der Schüler kann am Vergleich zweier Skalen in Sätzen mit „weil“ begründen, warum die Striche nicht in jedem Gefäß gleich weit auseinanderliegen.",
+   "Der Schüler kann mit der selbst gebauten Skala eines anderen Teams sorgfältig 300 ml abmessen und am gekauften Messbecher prüfen."
+  ]
+ },
+ "blaetter": []
+}

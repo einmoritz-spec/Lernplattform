@@ -1,0 +1,366 @@
+{
+ "thema": "deutsch/woerterbuch",
+ "titel": "Wer steht vor Mond? Das Abc als lebende Schlange",
+ "kurz": "Die Kinder werden zu Wörtern, streiten um den Platz, ordnen ein Klassen-Abc an der Leine und suchen mit „davor oder dahinter“.",
+ "klasse": "2",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Das Alphabet als Ordnungsprinzip nutzen und Wörter danach ordnen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Sprache und Sprachgebrauch untersuchen",
+   "quelle": {
+    "id": "th26-d-betrachten",
+    "t": "das Alphabet als Ordnungsprinzip nutzen"
+   }
+  },
+  "grobziel2": "Wörter nach Anleitung im Wörterbuch nachschlagen",
+  "grobMeta2": {
+   "th": [
+    "methode"
+   ],
+   "kb": "Schreiben",
+   "quelle": {
+    "id": "th10-d-8",
+    "t": "Wörter nach Anleitung nachschlagen"
+   }
+  },
+  "kinderziel": "Heute finden wir heraus, wer im Abc zuerst kommt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Wortschildern",
+     "mass": "richtig",
+     "inhalt": "Wörter nach dem ersten Buchstaben",
+     "op": "ordnen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Abc-Streifen in der Hand",
+     "erw": "ohne Streifen und als Helfer, der nur auf die Stelle zeigt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "bei gleichem Anfang",
+     "mass": "nach dem zweiten oder dritten Buchstaben",
+     "inhalt": "Wörter",
+     "op": "ordnen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "bei zwei Wörtern mit gleichem ersten Buchstaben, etwa „Dino“ und „Dose“",
+     "erw": "bis zum dritten oder vierten Buchstaben und mit ä, etwa „Wal, Wäsche, Watte“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Ordnen",
+     "mass": "mit eigenen Worten",
+     "inhalt": "die Regel für gleiche Anfänge",
+     "op": "erklären"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Bei gleichem Anfang schaue ich auf …“",
+     "erw": "mit einem Beispiel für den dritten Buchstaben und für ä"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Suchen im Wörterbuch",
+     "mass": "gezielt",
+     "inhalt": "die Richtung davor oder dahinter",
+     "op": "wählen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "kb": "Schreiben",
+    "diff": {
+     "an": true,
+     "basis": "bei Wörtern mit verschiedenen Anfangsbuchstaben und mit Abc-Streifen",
+     "erw": "auch bei gleichem Anfang wie „Kino“ und „Kilo“"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Die stumme Schlange",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Lernspiel"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt 24 Schilder verdeckt auf die Stühle. Zeigt ohne Worte auf das Abc an der Tafel und auf eine Linie am Boden.\nFlüstert: „Stellt euch ohne zu sprechen so auf wie das Abc.“\nWartet und hilft nur mit Zeigen.\nLässt nacheinander das Wort rufen und bei Fehlern fragen: „Wohin gehört es?“",
+    "kinder": "Drehen ihr Schild um, vergleichen Anfangsbuchstaben.\nStellen sich von Affe bis Zebra auf; zwei schauen am Abc nach.\nRufen ihr Wort.\nStellen sich bei einem Fehler um und rufen „Jetzt passt es“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "24 Schilder (Wörter in den Notizen)"
+     },
+     {
+      "typ": "frei",
+      "name": "Abc an der Tafel, Klebestreifen am Boden"
+     }
+    ],
+    "kommentar": "Die Kinder bewegen sich selbst als Wörter. So wird die Abc-Folge zur Ordnungsregel, die man sehen kann.",
+    "kommentarAp": "Stille Zusammenarbeit fordert Blickkontakt. Jedes Kind hat einen Platz und wird gebraucht."
+   },
+   {
+    "phase": "Streit um den Platz: Wer darf vor?",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Gibt zwei Kindern die Schilder „Milch“ und „Mond“, die zu „Maus“ drängen.\nFragt: „Alle drei beginnen mit M. Wer steht vorne?“\nSchreibt die Wörter untereinander, umkreist den zweiten Buchstaben.\nGibt „Mais“ dazu: „Ma und Ma. Was nun?“\nHält die Regel fest: „Ist der erste Buchstabe gleich, schaue ich auf den zweiten, dann den dritten.“",
+    "kinder": "Stellen sich vor und hinter „Maus“, streiten.\nEntscheiden mit dem Abc: a vor i vor o. Also Maus, Milch, Mond.\nBei „Mais“ und „Maus“ zeigen sie auf den dritten Buchstaben: i vor u, also Mais vor Maus.\nSprechen die Regel im Chor nach.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Schilder „Milch“, „Mond“, „Mais“"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel mit drei Wörtern und Kreisen um die Buchstaben"
+     }
+    ],
+    "kommentar": "Aus dem Streit entsteht die Regel für gleiche Anfänge. Sie wird an wenigen Wörtern sichtbar gemacht, bevor die Gruppen ordnen.",
+    "kommentarAp": "Zwei Kinder dürfen streiten und sich dann einigen. Das Recht haben, sich zu irren, nimmt den Druck."
+   },
+   {
+    "phase": "Gruppen: Unser Klassen-Abc",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Gibt sechs Gruppen je einen Umschlag mit 6 Schildern (Sätze 1 bis 6).\nSagt: „Legt sie nach dem Abc. Dann hängt sie mit Klammern an die Leine, erst Gruppe 1, dann 2 bis 6.“\nFragt herumgehend: „Welcher Buchstabe hat entschieden?“\nPrüft an der Leine stichprobenartig.",
+    "kinder": "Verteilen die Schilder, jedes Kind legt eins, zwei Kinder legen zwei.\nErklären beim Legen: „Kino nach Kilo, weil n hinter l kommt.“\nBasis legt erst die verschiedenen Anfänge, dann das Paar.\nSchnelle Gruppen ergänzen ein Jokerschild mit eigenem Wort an passender Stelle.\nHängen der Reihe nach auf und lesen die Schlange mit.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "6 Umschläge mit je 6 Schildern, Leine, 40 Klammern"
+     },
+     {
+      "typ": "frei",
+      "name": "6 leere Jokerschilder"
+     },
+     {
+      "typ": "frei",
+      "name": "Abc-Streifen für Basis-Gruppen"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Wörter mit und ohne gleichen Anfang liegen in jedem Umschlag anders verteilt: Die Gruppen üben auf passender Stufe und bauen ein gemeinsames Produkt.",
+    "kommentarAp": "Feste Kartenverteilung sorgt dafür, dass jedes Kind legt. Die Leine zeigt, dass die eigene Gruppe zu einem Ganzen gehört.",
+    "auftrag": [
+     "12 Minuten",
+     "Ordnet eure Schilder und hängt sie auf.",
+     "Vierergruppe",
+     "Abc-Streifen, Regel an der Tafel",
+     "Alle Schilder hängen in richtiger Folge.",
+     "Die nächste Gruppe liest eure Reihe mit dem Finger nach.",
+     "Ordnet eure Wörter nach dem Abc."
+    ]
+   },
+   {
+    "phase": "Wettsuche: Davor oder dahinter?",
+    "min": 7,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Lernspiel",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Zeigt mit einem Kind: aufschlagen, erstes Wort auf der Seite lesen, „Maus kommt davor“ oder „dahinter“.\nGibt 12 Paaren je ein Wörterbuch und nacheinander die Suchwörter Maus, Baum, Zahn, Igel.\nSagt: „Wer das Wort hat, zeigt die Seite. Dann tauscht ihr die Rollen.“\nSchnelle Paare bekommen Kino und Kilo.",
+    "kinder": "Einer schlägt auf, der andere sagt „davor“ oder „dahinter“.\nBlättern gezielt in die Richtung, bis das Wort da steht.\nZeigen die Stelle.\nWechseln die Rollen beim nächsten Wort.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "12 Grundschulwörterbücher"
+     },
+     {
+      "typ": "frei",
+      "name": "Suchwörter an der Tafel"
+     },
+     {
+      "typ": "frei",
+      "name": "Abc-Streifen für Basis"
+     }
+    ],
+    "kommentar": "Davor oder dahinter wendet die Abc-Folge beim Blättern an. So entsteht Suchen statt Blättern auf gut Glück.",
+    "kommentarAp": "Die Spielform weckt Eifer, der Rollentausch gibt beiden Verantwortung. Wer schneller ist, hilft nicht mit Lösungen.",
+    "auftrag": [
+     "7 Minuten",
+     "Schlagt auf, sagt davor oder dahinter, sucht das Wort.",
+     "Zu zweit, Rollen tauschen",
+     "Abc-Streifen",
+     "Vier Wörter sind gefunden.",
+     "Partnerkind prüft: Steht das Wort da?",
+     "Sucht die Wörter."
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl",
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Exit-Ticket",
+     "Smileys"
+    ],
+    "tz": [
+     1,
+     2,
+     3
+    ],
+    "lehrer": "Teilt Zettel mit drei Wörtern aus: „Nudel, Nase, Nest“. Sagt: „Schreibe sie in der Abc-Folge und kreise den Buchstaben ein, der entscheidet.“\nZettel für Erweitert: „Schule, Schal, Schere, Schaf“.\nFragt: „Was tust du, wenn zwei Wörter gleich anfangen?“\nLässt ein Gesicht auf den Zettel malen: sicher, halb, noch nicht.",
+    "kinder": "Schreiben: Nase, Nest, Nudel und kreisen a, e, u ein.\nErweitert: Schaf, Schal, Schere, Schule.\nSagen: „Ich schaue auf den nächsten Buchstaben.“\nMalen ein Gesicht.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Zettel mit Wörtern"
+     }
+    ],
+    "kommentar": "Das Ticket zeigt, ob jedes Kind den nächsten Buchstaben heranzieht. Das Gesicht gibt Auskunft über die eigene Sicherheit.",
+    "kommentarAp": "Alle arbeiten still und ehrlich; niemand vergleicht vor der Klasse."
+   }
+  ],
+  "material": "24 Schilder für die Schlange, 3 Extraschilder, 36 Schilder in 6 Umschlägen, 6 Jokerschilder (Wörter in den Notizen)\nWäscheleine etwa 6 m, 40 Klammern, Abc an der Tafel, Klebestreifen am Boden\n12 Grundschulwörterbücher (je Paar eins), Abc-Streifen für Basis-Kinder\nJe Kind 1 Zettel für das Exit-Ticket (Basis: Nudel, Nase, Nest; Erweitert: Schule, Schal, Schere, Schaf)\nWerkzeug der App: Timer",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Bei gleichem Anfang entscheidet der nächste Buchstabe.\n– Das Wörterbuch ist hier Übungsort für die Richtung, nicht für Rechtschreibung.\n\nSchilder der Schlange (24)\n– Affe, Ball, Clown, Dose, Esel, Fisch, Gabel, Hut, Igel, Jacke, Kerze, Löffel, Maus, Nest, Ofen, Pilz, Qualle, Rad, Sofa, Tisch, Uhr, Vogel, Wolke, Zebra\n– Weniger als 24 Kinder: Einige nehmen zwei Schilder in die Hände. Mehr: Ein Kind ist Prüfer am Abc.\n– Extraschilder: Milch, Mond, Mais.\n\nUmschläge mit richtiger Reihenfolge\n– 1 (Basis): Ampel, Birne, Clown, Dino, Dose, Ente\n– 2 (Basis): Feder, Gans, Hase, Hose, Insel, Jacke\n– 3 (Erweitert): Kamel, Kanne, Kilo, Kino, Kiosk, Koffer\n– 4: Lama, Lupe, Maus, Milch, Mond, Nest\n– 5: Ofen, Oma, Palme, Pilz, Puppe, Rad\n– 6 (Erweitert): Schaf, Schal, Wal, Wäsche, Watte, Zug\n– Die Leine liest sich dann von Ampel bis Zug. ä wird wie a eingeordnet.\n\nWettsuche\n– Wörterbücher dürfen verschieden sein. Seitenzahlen nicht vergleichen, nur das gefundene Wort zeigen. Vorher prüfen, dass Maus, Baum, Zahn, Igel darin stehen; Kino und Kilo auch.\n\nDifferenzierung\n– Basis: Umschläge 1 und 2, Abc-Streifen, verschiedene Anfänge und je ein Paar mit gleichem.\n– Erweitert: Umschläge 3 und 6, dritter und vierter Buchstabe und ä, Regel erklären.\n– Sprache: Die Wörter mit Bild oder Gegenstand kurz klären (Lupe, Lama, Kiosk, Watte).\n\nWenn die Zeit knapp wird\n– Wettsuche mit zwei Wörtern. Die Jokerschilder entfallen.\n– Die Schlange nur mit 12 Schildern, die anderen prüfen.",
+  "sachanalyse": "Reihenfolge im Wörterbuch\n– Zuerst zählt der Anfangsbuchstabe: Advent steht bei A, Karussell bei K [[gwb 5–7]]\n– Sind die ersten Buchstaben gleich, entscheiden die nächsten, manchmal bis zum vierten oder fünften: Kino steht nach Kilo und vor Kiosk [[gwb 5–7]]\n– Ahorn steht vor Ähre und Mai vor März, weil Umlaute wie Selbstlaute einsortiert werden [[gwb 5–7]]\nWarum man üben muss\n– Nur wer viel mit dem Wörterbuch arbeitet, schlägt schnell nach, ähnlich wie beim Sporttraining [[gwb 4]]\n– Vor dem Üben muss man erst wissen, wie das Nachschlagen geht [[gwb 4]]\n– Man kann sich beim Schreiben mit dem Wörterbuch immer selbst helfen [[gwb 4]]\nSpiele mit dem Abc\n– Ein Abc zu einem Thema, für jeden Buchstaben ein passendes Wort, übt das Alphabet [[ssf 46]]\n– Hinten im Buch stehen unter anderem Merkwörter und Wortfelder zum Stöbern [[gwb 3]]",
+  "lernvoraussetzungen": "Die Kinder kennen die Buchstaben und das Abc der Reihe nach. Sie lesen kurze Wörter und vergleichen Buchstaben. Sich in einer Reihe aufstellen und eine Aufgabe zu zweit teilen ist ihnen vertraut.",
+  "lv": {
+   "vw": [
+    {
+     "t": "das Abc aufsagen und Buchstaben finden",
+     "kb": "sach",
+     "tz": [
+      1,
+      4
+     ]
+    },
+    {
+     "t": "kurze Wörter sicher lesen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "sich leise in eine Reihe stellen und warten",
+     "kb": "selbst",
+     "tz": [
+      1
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Nur der erste Buchstabe wird beachtet, gleiche Anfänge bleiben ungeordnet."
+    },
+    {
+     "t": "Umlaute werden als eigener Buchstabe ans Ende gestellt.",
+     "b": [
+      "gwb",
+      "5–7"
+     ]
+    },
+    {
+     "t": "Beim Nachschlagen wird von vorn an geblättert, ohne die Richtung zu überlegen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Abc-Streifen und Umschläge mit verschiedenen Anfängen für Basis",
+     "art": "diff"
+    },
+    {
+     "t": "Umschläge mit drittem Buchstaben und ä für Erweitert",
+     "art": "diff"
+    },
+    {
+     "t": "Regel am Tafelbild mit Kreisen um die Buchstaben zeigen",
+     "art": "methode"
+    },
+    {
+     "t": "Schilder und Umschläge vorher sortiert bereitlegen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können mit Wortschildern richtig Wörter nach dem ersten Buchstaben ordnen.",
+   "Die Schülerinnen und Schüler können bei gleichem Anfang nach dem zweiten oder dritten Buchstaben Wörter ordnen.",
+   "Die Schülerinnen und Schüler können beim Ordnen mit eigenen Worten die Regel für gleiche Anfänge erklären.",
+   "Die Schülerinnen und Schüler können beim Suchen im Wörterbuch gezielt die Richtung davor oder dahinter wählen."
+  ]
+ },
+ "blaetter": []
+}

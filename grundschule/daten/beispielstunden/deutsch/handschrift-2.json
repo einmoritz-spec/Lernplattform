@@ -1,0 +1,367 @@
+{
+ "thema": "deutsch/handschrift",
+ "titel": "Riesenbuchstaben auf dem Hof: Wo fängst du an?",
+ "kurz": "Die Kinder malen, gehen und sortieren große Buchstaben und entdecken, welche mit derselben Bewegung beginnen.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Buchstaben im günstigen Bewegungsablauf schreiben",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Schreiben",
+   "quelle": {
+    "id": "th26-d-9",
+    "t": "Buchstaben und Buchstabenverbindungen im korrekten Bewegungsablauf schreiben"
+   }
+  },
+  "grobziel2": "Über eigene Schreibbewegungen mit anderen sprechen",
+  "grobMeta2": {
+   "th": [
+    "selbst",
+    "sozial"
+   ],
+   "kb": "Sprechen",
+   "quelle": {
+    "id": "th26-d-9",
+    "t": "ihre individuelle Handschrift und graphomotorischen Fähigkeiten reflektieren (z. B. in Schriftgesprächen)"
+   }
+  },
+  "kinderziel": "Heute finden wir heraus, wo ein Buchstabe anfängt und welche Buchstaben zusammen eine Familie sind.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Gehen und im Heft",
+     "mass": "vom vereinbarten Startpunkt aus in der richtigen Richtung",
+     "inhalt": "Kleinbuchstaben",
+     "op": "schreiben"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "kb": "Schreiben",
+    "diff": {
+     "an": true,
+     "basis": "mit runden Buchstaben und vorgemaltem Startpunkt",
+     "erw": "mit Buchstaben aus dem Bogenhaus und selbst gesetztem Startpunkt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an den Riesenbuchstaben",
+     "mass": "nach der ersten Bewegung",
+     "inhalt": "Buchstaben drei Familien",
+     "op": "zuordnen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "kb": "Schreiben",
+    "diff": {
+     "an": true,
+     "basis": "den eigenen Buchstaben in das Haus mit dem gleichen Zeichen",
+     "erw": "auch den Streitfall u und beim Rückenschreiben blind erkannte Buchstaben"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "im Gespräch an den Familienhäusern",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "beschreiben",
+     "nach": "welche Bewegung die Buchstaben einer Familie gemeinsam haben"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "II",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "mit den Wörtern „oben anfangen, links herum“ und einer vorgemachten Bewegung",
+     "erw": "mit dem Unterschied zwischen dem Bogen beim u und beim n"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "bei der Partnerarbeit",
+     "mass": "freundlich und genau",
+     "inhalt": "dem Partnerkind eine Rückmeldung zum Startpunkt",
+     "op": "geben"
+    },
+    "th": [
+     "sozial"
+    ],
+    "ab": "II",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "mit „Start richtig“ oder „Schau auf die Karte“",
+     "erw": "mit dem Hinweis, wohin der Weg zuerst führen muss"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Ein Kind läuft einen Buchstaben",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Erkunden",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Stellt die Klasse im Kreis auf den Hof. Zeigt einem Kind heimlich die Karte „o“, malt einen grünen Punkt auf den Boden: „Hier fängst du an. Lauf den Buchstaben.“\nFragt: „Was war das? Wo hat es angefangen? Wohin ist es zuerst gelaufen?“\nLäuft selbst ein o, beginnt aber unten und läuft andersherum: „Ist das auch ein o? Was war anders?“\nMalt das große o mit grünem Punkt und Pfeil auf und erklärt: „Punkt heißt Start, Pfeil heißt Richtung.“",
+    "kinder": "Ein Kind läuft, die anderen verfolgen den Weg mit dem Finger in der Luft.\nRaten: „Ein o!“ und zeigen den Startpunkt oben.\nEntdecken: „Es sieht gleich aus, aber du bist andersherum gelaufen.“\nSprechen die zwei Zeichen nach: Punkt ist Start, Pfeil ist Richtung.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Straßenkreide"
+     },
+     {
+      "typ": "frei",
+      "name": "12 Buchstabenkarten A5"
+     }
+    ],
+    "kommentar": "Am fertigen Buchstaben sieht man den Weg nicht. Erst das Ablaufen macht Startpunkt und Richtung sichtbar, um die es in der Stunde geht.",
+    "kommentarAp": "Raten im Freien holt alle Kinder sofort dazu. Die Lehrkraft macht den „Fehler“ selbst, damit kein Kind vorgeführt wird."
+   },
+   {
+    "phase": "Riesenbuchstaben malen und gehen",
+    "min": 14,
+    "soz": [
+     "pa"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Lernspiel",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Gibt jedem Paar eine Buchstabenkarte und Kreide. Weist jedem Paar ein Feld von etwa 2 mal 2 Metern zu.\nSagt: „Ein Kind malt groß, mit grünem Punkt und Pfeil. Das andere geht den Weg und sagt, was die Füße tun.“\nRuft nach 6 Minuten: „Tauschen! Jetzt geht das Malkind.“\nGeht zu jedem Paar, lässt zeigen: „Wo fängst du an? Stimmt das mit eurer Karte?“\nSchickt fertige Paare zu einem Nachbarbuchstaben.",
+    "kinder": "Malen den Buchstaben so groß wie möglich und setzen Punkt und Pfeil nach der Karte.\nGehen den Weg und sprechen mit: „runter, hoch, Bogen, runter“.\nDas zweite Kind schaut auf den Start und sagt: „Start richtig“ oder „Schau noch mal auf die Karte“.\nGehen danach den Buchstaben eines Nachbarpaars.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Kreide"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar eine Buchstabenkarte A5"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Zwölf verschiedene Buchstaben liefern den Stoff für das Sortieren. Das Mitsprechen verbindet die Bewegung mit Wörtern, die später am Platz helfen.",
+    "kommentarAp": "Zwei feste Rollen mit Tausch halten beide Kinder in Bewegung. Wer schnell ist, besucht Nachbarn statt zu warten.",
+    "auftrag": [
+     "13 Minuten",
+     "Malt euren Buchstaben groß und geht ihn ab.",
+     "Zu zweit, dann tauschen.",
+     "Buchstabenkarte mit Punkt und Pfeil",
+     "Fertig, wenn beide den Buchstaben einmal gegangen sind.",
+     "Das andere Kind prüft den Start.",
+     "Buchstabe, grüner Punkt, Pfeil"
+    ]
+   },
+   {
+    "phase": "Familienhäuser auf dem Pflaster",
+    "min": 10,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Tafelbild entwickeln",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Malt drei große Kreise mit je einem Zeichen: Rundbogen nach links, gerader Strich nach unten, Strich mit Bogen.\nMacht jede erste Bewegung groß vor: „In welches Haus passt euer Buchstabe? Schaut, wie er anfängt.“\nRuft die Paare nacheinander: „Geht euren Anfang vor und zieht ein.“\nFragt beim u: „Es fängt mit einem Strich an. Hat es den Bogen nach rechts oben wie das n?“\nFragt an jedem Haus: „Was machen alle in diesem Haus gleich?“",
+    "kinder": "Gehen an ihrem Buchstaben noch einmal nur den Anfang.\nBringen ihre Karte ins passende Haus und zeigen die Bewegung.\nVergleichen u und n: „Beim u geht es unten herum, beim n oben herum.“\nAntworten: „Alle im Rundhaus fangen oben an und drehen nach links.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Kreide"
+     },
+     {
+      "typ": "frei",
+      "name": "die 12 Buchstabenkarten"
+     }
+    ],
+    "kommentar": "Geordnet wird nach der Bewegung am Anfang, nicht nach dem Aussehen. Wer eine Familie kann, hat für jeden neuen Buchstaben darin schon den Start.",
+    "kommentarAp": "Einziehen ins Haus ist ein anschaulicher Abschluss für jedes Paar. Der Streitfall u ist eine Einladung zum Nachschauen, kein Fehler."
+   },
+   {
+    "phase": "Drei Familien in Luft, auf Rücken und ins Heft",
+    "min": 5,
+    "soz": [
+     "pa",
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben",
+     "Lernspiel"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Geht mit der Klasse hinein. Schreibt o, l, n mit grünem Startpunkt an die Tafel.\nSagt: „Einmal in die Luft, dann einmal auf den Rücken deines Partners, dann dreimal ins Heft.“\nGibt den schnellen Kindern das Rückenrätsel: „Schreibe einen Buchstaben, dein Partner nennt das Haus.“\nSchaut beim Schreiben auf den Start und hilft mit dem Finger auf dem Punkt.",
+    "kinder": "Schreiben groß in die Luft und sprechen die Bewegung.\nSchreiben auf den Rücken, das Partnerkind rät.\nSchreiben je Familie einen Buchstaben ins Heft, mit kleinem grünen Punkt am Start.\nSchnelle Kinder raten blind und nennen die Familie.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Heft"
+     },
+     {
+      "typ": "frei",
+      "name": "grüner Buntstift"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel"
+     }
+    ],
+    "kommentar": "Die große Bewegung wird klein. Der Punkt im Heft zeigt, ob der Start mit in die kleine Schrift gewandert ist.",
+    "kommentarAp": "Die Berührung auf dem Rücken ist freiwillig, wer nicht mag, schreibt auf den Handrücken oder die Tischplatte.",
+    "auftrag": [
+     "5 Minuten",
+     "Schreibt o, l und n in die Luft, auf den Rücken und ins Heft.",
+     "Zu zweit, im Heft allein.",
+     "Tafel mit grünen Punkten",
+     "Fertig, wenn drei Buchstaben mit Startpunkt im Heft stehen.",
+     "Vergleicht euren Startpunkt mit der Tafel.",
+     "drei Buchstaben"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl",
+     "ea"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Legt die 12 Karten durcheinander in die Mitte und drei Reifen als Häuser daneben.\nHält eine Karte hoch: „Wo fängt er an? In welchem Haus wohnt er?“\nFragt: „Wann hilft dir die Familie beim Schreiben?“\nLässt den Daumen zeigen: „Ich weiß beim o, beim l und beim n, wo ich anfange.“ Schaut danach selbst in die Hefte.",
+    "kinder": "Legen Karten in die Reifen und zeigen die Anfangsbewegung in der Luft.\nErzählen: „Beim a fange ich wie beim o an.“\nZeigen mit dem Daumen nach oben, zur Seite oder nach unten.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "12 Buchstabenkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "3 Reifen oder Seile"
+     },
+     {
+      "typ": "frei",
+      "name": "Hefte"
+     }
+    ],
+    "kommentar": "Die Karten werden ohne den Bodenbuchstaben erneut sortiert. So zeigt sich, ob die Familie im Kopf angekommen ist.",
+    "kommentarAp": "Der Kreis bringt Ruhe nach der Bewegung. Die Daumenprobe bleibt ohne Bewertung."
+   }
+  ],
+  "material": "Straßenkreide, mindestens 2 Stücke je Paar und 3 grüne Stücke mehr\n12 Buchstabenkarten A5 mit o, a, d, c, l, i, t, u, n, m, h, r, je mit grünem Startpunkt und Pfeilen (Ablauf in den Notizen)\n3 Reifen oder Seile als Häuser für die Reflexion\nJe Kind Heft, Bleistift und grüner Buntstift; Lappen für die Kreidehände\nErsatz bei Nässe: 24 Springseile, 12 Sandsäckchen, 12 Pappfigur-Pfeile, 3 Reifen (Turnhalle)\nWerkzeug der App: Timer",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Jeder Buchstabe hat einen günstigen Start und eine Richtung, und mehrere fangen mit derselben Bewegung an.\n– Gilt an eurer Schule ein anderer Bewegungsablauf, zählt dieser. Karten vorher danach zeichnen.\n\nBuchstabenkarten (je groß mit grünem Punkt und Pfeilen)\n– o: oben rechts beginnen, links herum bis zum Start.\n– a: oben rechts beginnen, links herum, dann gerade hoch und hinunter.\n– d: wie a beginnen, dann ganz nach oben und hinunter.\n– c: oben rechts beginnen, links herum, unten offen lassen.\n– l: oben beginnen, gerade hinunter.\n– i: gerade hinunter, dann Punkt.\n– t: gerade hinunter, dann Querstrich.\n– u: hinunter, unten rund nach rechts hoch, wieder hinunter.\n– n: hinunter, ein Stück hoch, Bogen nach rechts, hinunter.\n– m: wie n, mit zwei Bögen.\n– h: lang hinunter, ein Stück hoch, Bogen nach rechts, hinunter.\n– r: hinunter, ein Stück hoch, kurzer Bogen nach rechts.\n\nLösung Familienhäuser\n– Rundhaus (links herum): o, a, d, c\n– Strichhaus (gerade hinunter): l, i, t, u\n– Bogenhaus (hinunter, hoch, Bogen nach rechts): n, m, h, r\n\nDifferenzierung\n– Basis: Paare bekommen Karten aus dem Rundhaus; die Lehrkraft malt den grünen Startpunkt schon auf den Boden.\n– Erweitert: Paare bekommen Buchstaben aus dem Bogenhaus oder das u und erklären den Unterschied; im Rückenrätsel erraten sie Buchstaben blind und nennen das Haus.\n– Alle sortieren gemeinsam alle drei Familien.\n– Linkshändige Kinder: beim Malen neben dem Buchstaben knien, sodass die Hand nichts verwischt; im Heft Platz links und Heft nach rechts drehen.\n– Ungerade Kinderzahl: eine Dreiergruppe, das dritte Kind prüft den Start.\n\nWenn die Zeit knapp wird\n– Das Rückenschreiben weglassen, nur Luft und Heft.\n– Das Sortieren mündlich beginnen und in der Reflexion mit den Karten beenden.\n\nBei Regen oder Glätte\n– Turnhalle: Buchstaben mit Springseilen legen, Start mit einem Sandsäckchen, Richtung mit einem Pappfigur-Pfeil. Die Häuser sind drei Reifen.\n– Je Paar zwei Seile; i-Punkt und t-Strich als kurzes Seil.\n\nSicherheit\n– Hoffläche ohne Verkehr, ohne Eis und ohne Stolperstellen. Gehen, nicht rennen.\n– Warm anziehen, Kreidehände vor dem Heft waschen oder abwischen.\n\nText für die Kinder beim Gehen\n– „Punkt ist Start. Pfeil ist Weg. Sag, was deine Füße tun.“",
+  "sachanalyse": "Bewegungsfamilien\n– Buchstaben lassen sich nach ihrer Bewegung ordnen und zusammen üben [[bartn16 32–33]]\n– Zum Linksoval gegen den Uhrzeigersinn zählen unter anderem o, a, d und c [[bartn16 32–33]]\n– Mit einem Abstrich gehören l, i, u zusammen, auch t mit Querstrich [[bartn16 32–33]]\n– Abstrich mit Bogen im Uhrzeigersinn haben h, m, n und r [[bartn16 32–33]]\nRichtung beim Schreiben\n– Günstig ist eine Bewegung von links nach rechts und von oben nach unten [[bartn16 29]]\n– Bleibt ein Kind nach dem Ausprobieren bei seinem Weg und sind die Buchstaben klar erkennbar, kann das so bleiben [[bartn16 29]]\n– Ohne feste Bewegungsrichtung abgemalte Druckbuchstaben geraten in Form, Größe und Abstand ungleich [[siegen19 2–3]]\nEin Anfang, kein Endpunkt\n– Die Schrift verändert sich von den ersten Großbuchstaben über Druckschrift und verbundene Schrift bis zur eigenen Handschrift [[topsch05 114–115]]\n– Schwierigkeiten im Ablauf sollte man früh bemerken, weil sich Bewegungen schnell verfestigen [[ossner15 17]]",
+  "lernvoraussetzungen": "Die Kinder halten Stift und Kreide sicher genug für große Formen. Die verwendeten Buchstaben sind ihnen schon begegnet. Sie können zu zweit arbeiten und sich abwechseln.",
+  "lv": {
+   "vw": [
+    {
+     "t": "die zwölf Buchstaben als Formen wiedererkennen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "links, rechts, oben und unten in der eigenen Bewegung unterscheiden",
+     "kb": "sach",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "sich mit einem Partnerkind abwechseln",
+     "kb": "selbst",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Ein Buchstabe ist richtig, wenn er am Ende richtig aussieht, egal wie er entsteht."
+    },
+    {
+     "t": "Buchstaben, die ähnlich aussehen, gehören zur gleichen Familie."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Runde Buchstaben mit vorgemaltem Startpunkt als Einstiegsfeld",
+     "art": "diff"
+    },
+    {
+     "t": "Bogenbuchstaben und Rückenrätsel für sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "„Start“, „hoch“, „runter“, „Bogen“ mit Gesten begleiten",
+     "art": "sprache"
+    },
+    {
+     "t": "Felder auf dem Hof vorher aufteilen, Regenplan bereithalten",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können beim Gehen und im Heft vom vereinbarten Startpunkt aus in der richtigen Richtung Kleinbuchstaben schreiben.",
+   "Die Schülerinnen und Schüler können an den Riesenbuchstaben nach der ersten Bewegung Buchstaben drei Familien zuordnen.",
+   "Die Schülerinnen und Schüler können im Gespräch an den Familienhäusern mit eigenen Worten beschreiben, welche Bewegung die Buchstaben einer Familie gemeinsam haben.",
+   "Die Schülerinnen und Schüler können bei der Partnerarbeit freundlich und genau dem Partnerkind eine Rückmeldung zum Startpunkt geben."
+  ]
+ },
+ "blaetter": []
+}

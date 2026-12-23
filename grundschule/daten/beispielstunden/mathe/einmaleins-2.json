@@ -1,0 +1,438 @@
+{
+ "thema": "mathe/einmaleins",
+ "titel": "Mit der Malbrille durchs Schulhaus",
+ "kurz": "Die Kinder suchen im Schulhaus Dinge in gleich großen Gruppen und machen daraus ein Mal-Rätselbuch der Klasse.",
+ "klasse": "2",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Malaufgaben in der Umgebung entdecken, mit gleich großen Gruppen darstellen und ihre Tauschaufgaben zeigen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Zahl und Operation",
+   "quelle": {
+    "id": "th26-m-3",
+    "t": "Darstellungswechsel vornehmen"
+   }
+  },
+  "amk": [
+   "Mathematisch darstellen",
+   "Mathematisch argumentieren"
+  ],
+  "kinderziel": "Heute suchen wir im Schulhaus Dinge, zu denen eine Malaufgabe passt, und machen Rätsel daraus.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Lerngang durch das Schulhaus",
+     "mass": "treffend",
+     "inhalt": "Dinge in gleich großen Gruppen",
+     "op": "skizzieren"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit der Suchkarte für Päckchen, jede Gruppe wird eingekreist",
+     "erw": "mit der Anbaukarte: Funde mit einzelnen Dingen dazu oder mit einer Lücke"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "zu seiner eigenen Skizze",
+     "mass": "passend",
+     "inhalt": "die Malaufgabe in Gruppensprache und mit Zahlen",
+     "op": "notieren"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzstreifen „Ich sehe … Gruppen. In jeder sind …“",
+     "erw": "mit Mal und Plus oder Minus, zum Beispiel 4 · 6 + 3"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Beispiel gleich und ungleich belegter Teller",
+     "mass": "nachvollziehbar",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum eine Malaufgabe nur zu gleich großen Gruppen passt"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit den Tellern zum Nachlegen",
+     "erw": "mit einem Vorschlag, wie man ungleiche Teller gleich macht"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "durch Drehen einer Rätselseite mit Reihen und Spalten",
+     "mass": "richtig",
+     "inhalt": "die Aufgabe und die Tauschaufgabe",
+     "op": "zeigen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Finger an jeder Reihe entlang",
+     "erw": "mit einer Erklärung, warum die Zahl der Dinge gleich bleibt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "bei der Rätselrunde",
+     "mass": "rücksichtsvoll",
+     "inhalt": "die Lösung eines anderen Paares",
+     "op": "prüfen"
+    },
+    "th": [
+     "sozial",
+     "selbst"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satz „Ich zähle nach: eine Gruppe, zwei Gruppen …“",
+     "erw": "mit dem Satz „Man kann es auch so sehen: …“"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 12,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Legt wortlos zwei Tellerreihen aus: oben 4, 4, 4 Kastanien, unten 5, 4, 3.\nFragt: „Zu welcher Reihe passt eine Malaufgabe? Zählt nicht nur alles zusammen.“\nFragt nach: „Oben und unten liegen 12. Warum passt 3 · 4 trotzdem nur oben?“\nBittet ein Kind: „Lege unten so um, dass es auch passt.“\nStellt den 10er-Eierkarton mit 10 Kastanien dazu, erst quer, dann gedreht: „Was siehst du jetzt?“",
+    "kinder": "Betrachten die Teller und melden sich: „Oben sind überall 4.“\nBegründen: „Unten sind die Gruppen verschieden groß.“\nEin Kind legt eine Kastanie vom Fünferteller auf den Dreierteller: „Jetzt sind es 3 Vierer.“\nSagen beim Karton: „2 Fünfer“ und nach dem Drehen „5 Zweier“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "6 kleine Teller, 34 Kastanien, ein 10er-Eierkarton"
+     }
+    ],
+    "kommentar": "Dieselbe Gesamtzahl auf beiden Seiten lenkt den Blick weg vom Ergebnis auf die Gruppen. Manche Kinder ordnen sonst alles mit 12 Dingen der Aufgabe 3 · 4 zu [[pkarsv 26]]."
+   },
+   {
+    "phase": "Lerngang",
+    "min": 20,
+    "soz": [
+     "pa"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Erkunden",
+     "Beobachten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Erklärt die Malbrille: Daumen und Zeigefinger vor die Augen. „Durch die Brille siehst du nur Dinge in gleich großen Gruppen.“\nMacht es an der Garderobe oder am Fenster einmal vor und zeigt, wie man nur Punkte oder Kästchen skizziert.\nVerlangt: „Mindestens ein Fund soll in Reihen stehen.“\nLegt die Grenze fest: Klassenraum und das Flurstück zwischen zwei Stühlen. Geht leise, niemand klettert, keine Treppe.\nSteht so, dass sie alle sieht, und fragt: „Wo ist deine erste Gruppe? Ist die nächste gleich groß?“\nHolt nach 14 Minuten alle mit dem Klangzeichen zurück.",
+    "kinder": "Setzen die Malbrille auf und prüfen am Beispiel mit.\nSuchen zu zweit drei Funde, zum Beispiel Fensterscheiben, Haken, Fliesen, Schrankfächer, Stuhlbeine.\nEin Kind zeigt mit dem Finger jede Gruppe, das andere skizziert. Beim nächsten Fund wird getauscht.\nNotieren den Fundort, aber noch keine Aufgabe.\nWer früher fertig ist, sucht einen Fund mit mehr als fünf Gruppen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Paar: Klemmbrett, Fundzettel mit drei Feldern, Bleistift"
+     },
+     {
+      "typ": "frei",
+      "name": "je nach Kind: Suchkarte oder Anbaukarte"
+     },
+     {
+      "typ": "frei",
+      "name": "Klangzeichen"
+     }
+    ],
+    "kommentar": "Die Kinder sehen Malaufgaben, bevor sie rechnen, und zwar dort, wo sie wirklich vorkommen [[gallin12 17]]. Die Aufgabe bleibt weg, damit später andere daran rätseln können.",
+    "auftrag": [
+     "14 Minuten Suchen",
+     "Sucht mit der Malbrille und skizziert drei Funde.",
+     "Mit dem Partnerkind, abwechselnd zeigen und zeichnen",
+     "Suchkarte oder Anbaukarte",
+     "Fertig, wenn drei Funde mit Fundort auf dem Zettel sind.",
+     "Das Partnerkind zählt jede Gruppe nach.",
+     "Fundzettel"
+    ]
+   },
+   {
+    "phase": "Rätselseiten gestalten",
+    "min": 22,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Schreiben"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Zeigt eine Musterseite: oben die große Skizze und der Fundort, unten eine aufgeklebte Haftnotiz als Klappe.\nSchreibt an: „Unter der Klappe: … …er und … · … = …“\nSagt: „Jedes Kind nimmt einen Fund aus eurem Zettel.“\nGeht herum und fragt: „Wie viele Gruppen? Wie viele in jeder? Welche Zahl im Satz meint was?“",
+    "kinder": "Wählen je einen Fund und zeichnen ihn groß auf eine Seite.\nSchreiben unter die Klappe zum Beispiel „3 Vierer, 3 · 4 = 12“.\nTauschen mit dem Partnerkind, ohne die Klappe zu heben: Es rät und prüft dann.\nWer mit der Anbaukarte arbeitet, schreibt zum Beispiel „4 Sechser und 3 einzelne, 4 · 6 + 3 = 27“.\nFrühfertige gestalten eine zweite Seite aus dem dritten Fund.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Kind: ein A4-Blatt, eine große Haftnotiz; Buntstifte"
+     },
+     {
+      "typ": "frei",
+      "name": "Satzstreifen und Anbaukarten"
+     },
+     {
+      "typ": "frei",
+      "name": "Musterseite"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Skizze, Gruppensprache und Malschreibweise stehen auf einer Seite nebeneinander und werden so verbunden [[pkaw100mv]]. Jedes Kind verantwortet eine eigene Seite.",
+    "auftrag": [
+     "22 Minuten",
+     "Gestalte eine Rätselseite: Skizze vorn, Aufgabe unter der Klappe.",
+     "Allein, dann prüft das Partnerkind",
+     "Musterseite, Satzstreifen oder Anbaukarte",
+     "Fertig, wenn die Klappe beschriftet ist und dein Partnerkind geraten hat.",
+     "Partnerkind vergleicht Skizze und Aufgabe.",
+     "Meine Seite für das Mal-Rätselbuch"
+    ]
+   },
+   {
+    "phase": "Bewegungspause",
+    "min": 4,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [],
+    "lehrer": "Ruft nacheinander „Sechser“, „Vierer“ und „Fünfer“: Alle bilden an ihrem Platz Gruppen dieser Größe.\nFragt jedes Mal: „Wie viele Gruppen? Welche Malaufgabe?“ Bei den Fünfern: „Warum passt sie nicht für alle?“",
+    "kinder": "Bilden die Gruppen und zählen sie.\nSagen bei 24 Kindern: „4 Sechser“, „6 Vierer“, „4 Fünfer und 4 übrig“.",
+    "medien": [],
+    "kommentar": "Nach dem Zeichnen bewegen sich alle und erleben noch einmal, dass jede Gruppe gleich groß sein muss."
+   },
+   {
+    "phase": "Rätselrunde",
+    "min": 16,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Galeriegang",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2,
+     4,
+     5
+    ],
+    "lehrer": "Legt alle Seiten mit geschlossener Klappe auf die Tische.\nGibt den Ablauf: ansehen, Gruppen zeigen, Aufgabe sagen, Klappe heben, Klappe wieder schließen.\nFragt bei Reihenbildern: „Dreh die Seite ein Viertel. Was siehst du jetzt?“\nBei Streit: „Kreist eure Gruppen mit dem Finger ein. Sind alle gleich groß?“",
+    "kinder": "Gehen zu zweit von Seite zu Seite, immer zu einer freien.\nSagen: „Ich sehe 3 Vierer, also 3 · 4 = 12.“\nDrehen Reihenbilder und sagen: „Jetzt sind es 4 Dreier.“\nPrüfen unter der Klappe. Passt es nicht, legen sie die Seite quer als Zeichen „bitte besprechen“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "die Rätselseiten der Kinder"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Am gedrehten Bild sieht man Aufgabe und Tauschaufgabe an denselben Dingen [[pkarsv 25]]. Weil viele Seiten ausliegen, muss kein Paar warten.",
+    "auftrag": [
+     "16 Minuten",
+     "Löst die Rätselseiten und dreht Bilder mit Reihen.",
+     "Mit dem Partnerkind",
+     "Satzstreifen, Finger zum Einkreisen",
+     "Fertig, wenn ihr mindestens sechs Seiten gelöst habt.",
+     "Klappe heben und vergleichen.",
+     "Mal-Rätselrunde"
+    ]
+   },
+   {
+    "phase": "Sicherung",
+    "min": 8,
+    "soz": [
+     "kl",
+     "ea"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Tafelbild entwickeln",
+     "Hefteintrag"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Holt eine quer gelegte Seite oder ein Reihenbild nach vorn und dreht es.\nSchreibt beide Aufgaben an, zum Beispiel „2 Dreier: 2 · 3 = 6“ und „3 Zweier: 3 · 2 = 6“.\nEntwickelt den Merksatz und lässt ihn mit einem eigenen Punktebild ins Heft schreiben.",
+    "kinder": "Erklären: „Es sind dieselben Scheiben, nur anders gesehen.“\nSprechen den Merksatz mit.\nZeichnen 3 Vierer als Punktereihen, drehen das Heft und schreiben beide Aufgaben dazu.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel, Hefte, eine Rätselseite"
+     }
+    ],
+    "kommentar": "Die Funde werden auf zwei Sätze verdichtet, die für jede neue Situation gelten: gleich große Gruppen, und bei Reihen zwei Blickrichtungen."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Daumenprobe",
+     "Blitzlicht"
+    ],
+    "tz": [
+     3,
+     5
+    ],
+    "lehrer": "Zeichnet drei Bilder: A drei Kreise mit je 5 Punkten, B Kreise mit 5, 5 und 4 Punkten, C vier Reihen mit je 2 Punkten.\nFragt zu jedem: „Passt so, wie es gezeichnet ist, eine Malaufgabe? Daumen hoch oder runter.“\nFragt: „Wobei hat dir heute die Prüfung eines anderen Paares geholfen?“\nHeftet die Seiten zum Mal-Rätselbuch der Klasse.",
+    "kinder": "Zeigen: A hoch, B runter, C hoch.\nBegründen: „Bei B fehlt in einer Gruppe einer.“ Bei C nennen sie 4 · 2 und 2 · 4.\nSagen reihum oder geben weiter: „Mein Paar hat gemerkt, dass …“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel, Heftstreifen oder Ringe für das Buch"
+     }
+    ],
+    "kommentar": "Drei neue Bilder zeigen, ob die Kinder die Bedingung „gleich groß“ anwenden. Das gemeinsame Buch gibt den eigenen Funden einen dauerhaften Platz."
+   }
+  ],
+  "material": "Einstieg: 6 kleine Teller, 34 Kastanien oder Muggelsteine (24 für die Teller, 10 für den Eierkarton), ein leerer 10er-Eierkarton\nJe Paar (12): Klemmbrett, Fundzettel (A4 quer mit drei Feldern, darunter „Fundort:“), Bleistift\nJe Kind: ein A4-Blatt, eine große Haftnotiz als Klappe (dazu Reserve), Buntstifte, Heft\nBasis: Suchkarte „Suche Dinge, die in Päckchen stehen. Kreise jede Gruppe ein.“ und Satzstreifen „Ich sehe … Gruppen. In jeder sind …“\nErweitert: Anbaukarte „Suche Gruppen, bei denen etwas übrig ist oder fehlt. Findest du nichts, zeichne 1 bis 4 einzelne Dinge dazu oder streiche eines weg.“\nMusterseite, zwei Stühle als Grenze, Klangzeichen, Timer, Schnellhefter oder zwei Ringe für das Rätselbuch",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine Malaufgabe passt nur, wenn alle Gruppen gleich groß sind. Das Ergebnis ist heute Nebensache.\n– Die erste Zahl zählt die Gruppen, die zweite sagt, wie viele in jeder sind: 3 Vierer ist 3 · 4.\n– Reihen und Spalten darf man in beide Richtungen sehen. Bei anderen Funden gilt die Gruppe, die das Kind zeigen kann.\nVorher prüfen\n– Einmal durch den Flur gehen: Gibt es mindestens zehn Fundorte? Sonst selbst welche aufstellen, zum Beispiel 3 Stühle (3 Vierer Beine), 2 Reihen mit je 4 Büchern, 4 Becher mit je 5 Stiften.\nTafelbild\n– Überschrift: Wann passt eine Malaufgabe?\n– Skizze: Teller mit 4, 4, 4 (ja) und mit 5, 4, 3 (nein)\n– Merksatz: Eine Malaufgabe passt, wenn alle Gruppen gleich groß sind. In Reihen und Spalten siehst du auch die Tauschaufgabe.\nDifferenzierung\n– Basis: Suchkarte für Päckchen, Kreise um jede Gruppe in der Skizze, Satzstreifen; unter der Klappe zuerst „3 Vierer“, dann 3 · 4.\n– Erweitert: Anbaukarte; Beispiele: 4 Sechser und 3 einzelne: 4 · 6 + 3 = 27. 3 Fünfer, einer fehlt: 3 · 5 − 1 = 14.\n– Alle suchen, zeichnen und lösen Rätsel. Die Karten bekommt, wer sie braucht.\n– Sprache: Die Wörter Gruppe, Reihe, Zweier, Dreier, Vierer, Fünfer hängen mit Punktebild an der Tafel.\nSicherheit\n– Feste Grenze in Sichtweite, keine Treppen, nicht klettern, nicht rennen. Türen und Fenster bleiben, wie sie sind.\n– Den Lerngang vorher den Nachbarklassen ankündigen.\nWenn die Zeit knapp wird\n– Statt Lerngang nur im Klassenraum suchen (10 Minuten).\n– Die Bewegungspause entfällt, die Rätselrunde endet nach vier Seiten je Paar. Heftzeichnung in der nächsten Stunde.",
+  "sachanalyse": "Malaufgaben in der Umgebung\n– Mit der Malbrille suchen Kinder Dinge in 2er- bis 5er-Paketen, zeichnen sie und schreiben eine Malaufgabe dazu [[gallin12 17]]\n– Malaufgaben lassen sich schon lange vor dem systematischen Einmaleins sehen [[gallin12 17]]\n– Verpackungen wie Eierkartons oder Pralinenschachteln haben eine multiplikative Struktur [[pkarsv 25]]\nGruppen, Reihen, Tauschaufgaben\n– Rechteckige Anordnungen machen die Rechteckstruktur besprechbar und lassen Tauschaufgaben sehen [[pkarsv 25]]\n– Zur Multiplikation gehören die Vorstellungen Wiederholen, Zusammenfassen und Vergleichen [[pkarsv 24]]\n– Beim Zusammenfassen werden gleich große Anzahlen gruppiert und ihre Gesamtzahl ermittelt [[pkarsv 24]]\n– Ein Unterrichtsziel ist, in gleich großen Gruppen zu denken und die Gruppensprache zu verwenden [[pkaw100mv]]\n– Handlung, Bild, Sprache und Mathesprache werden fortlaufend miteinander vernetzt [[pkaw100mv]]\nMögliche Schwierigkeiten\n– Manche Kinder ordnen alle Darstellungen mit 12 Dingen der Aufgabe 3 · 4 zu, egal wie sie angeordnet sind [[pkarsv 26]]\n– Manche achten nur auf einzelne Teile, etwa darauf, dass mehrmals die 4 zu sehen ist [[pkarsv 26]]",
+  "lernvoraussetzungen": "Die Kinder haben Malaufgaben als gleich große Gruppen schon gelegt und kennen das Malzeichen. Skizzieren mit Punkten und Kästchen, Partnerarbeit und Regeln für das Arbeiten auf dem Flur werden vorausgesetzt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "eine Anzahl bis 30 geschickt zählen",
+     "kb": "sach",
+     "tz": [
+      1,
+      5
+     ]
+    },
+    {
+     "t": "eine Malaufgabe als Gruppen lesen",
+     "kb": "sach",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "einfache Skizzen aus Punkten und Kästchen zeichnen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "leise zu zweit im Flur arbeiten",
+     "kb": "selbst",
+     "tz": [
+      1,
+      5
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Alles mit 12 Dingen gilt als 3 mal 4, auch wenn die Gruppen ungleich sind.",
+     "b": [
+      "pkarsv",
+      "26"
+     ]
+    },
+    {
+     "t": "Beim Skizzieren werden Einzelheiten ausgemalt, und die Zeit läuft davon."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Suchkarte und Satzstreifen als Zugang",
+     "art": "diff"
+    },
+    {
+     "t": "Anbaukarte mit Mal und Plus oder Minus",
+     "art": "diff"
+    },
+    {
+     "t": "Gruppenwörter mit Bild an der Tafel",
+     "art": "sprache"
+    },
+    {
+     "t": "Grenze und Aufsicht für den Lerngang vorab festlegen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann beim Lerngang durch das Schulhaus treffend Dinge in gleich großen Gruppen skizzieren.",
+   "Der Schüler kann zu seiner eigenen Skizze passend die Malaufgabe in Gruppensprache und mit Zahlen notieren.",
+   "Der Schüler kann am Beispiel gleich und ungleich belegter Teller nachvollziehbar begründen, warum eine Malaufgabe nur zu gleich großen Gruppen passt.",
+   "Der Schüler kann durch Drehen einer Rätselseite mit Reihen und Spalten richtig die Aufgabe und die Tauschaufgabe zeigen.",
+   "Der Schüler kann bei der Rätselrunde rücksichtsvoll die Lösung eines anderen Paares prüfen."
+  ]
+ },
+ "blaetter": []
+}

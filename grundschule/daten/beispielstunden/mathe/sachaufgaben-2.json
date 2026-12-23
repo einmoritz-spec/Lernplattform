@@ -1,0 +1,538 @@
+{
+ "thema": "mathe/sachaufgaben",
+ "titel": "Zehn Badewannen getrunken? Unser Faktencheck auf Sendung",
+ "kurz": "Als Nachrichtenredaktion beschaffen die Kinder fehlende Angaben, überschlagen und senden ihr Urteil: stimmt, stimmt nicht oder kommt darauf an.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Übung",
+ "plan": {
+  "grobziel": "Behauptungen mit Überschlägen auf Plausibilität prüfen und das Prüfergebnis begründen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Zahl und Operation",
+   "quelle": {
+    "id": "th10-m-7",
+    "t": "Ergebnisse auf Plausibilität prüfen und das Prüfergebnis begründen."
+   }
+  },
+  "amk": [
+   "Mathematisch modellieren",
+   "Mathematisch kommunizieren"
+  ],
+  "kinderziel": "Heute prüfen wir als Redaktion, ob Meldungen stimmen können.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "zu einer Meldung mit fehlenden Zahlen",
+     "mass": "vollständig",
+     "inhalt": "die nötigen Angaben durch Messen, Schätzen oder Nachschlagen",
+     "op": "beschaffen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch modellieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit Meldung A oder B und den Angaben auf der Karte",
+     "erw": "mit Meldung E oder F, überflüssigen Zahlen und zwei Annahmen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit gerundeten Zahlen",
+     "mass": "nachvollziehbar",
+     "inhalt": "einen Überschlag zur Meldung",
+     "op": "berechnen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch modellieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Rechenplan an der Tafel: wie viel für eines, wie viel für alle",
+     "erw": "mit zwei Überschlägen zu zwei Annahmen und dem Vergleich der Ergebnisse"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in der Sendung",
+     "mass": "mit Annahmen und Rechnung",
+     "inhalt": "ein Urteil zur Meldung",
+     "op": "begründen"
+    },
+    "th": [
+     "sach",
+     "methode",
+     "selbst"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit den Satzanfängen auf dem Sendebogen und einem Satz pro Kind",
+     "erw": "mit der Angabe, unter welcher Annahme sich das Urteil ändern würde"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Zuhören",
+     "mass": "sachlich",
+     "inhalt": "eine Nachfrage zu einer Annahme einer anderen Gruppe",
+     "op": "stellen"
+    },
+    "th": [
+     "sozial",
+     "methode"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit der Fragekarte „Woher habt ihr die Zahl …?“",
+     "erw": "mit einer Nachfrage, die eine andere Annahme durchspielt: „Was wäre, wenn …?“"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Aufhänger: Die Badewannen-Meldung",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vorlesen",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Liest wie in den Nachrichten vor: „Ein Grundschulkind trinkt in vier Schuljahren in der Schule mehr als zehn Badewannen leer.“\nFragt: „Kann das stimmen? Zeig: Daumen hoch, runter oder zur Seite.“ Zählt und schreibt die Zahlen an.\nSagt: „Heute seid ihr die Redaktion, die so etwas prüft, bevor es gesendet wird.“",
+    "kinder": "Hören zu und tippen mit dem Daumen.\nBegründen erste Tipps: „So viel kann keiner trinken!“ „Vier Jahre sind lang.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Text der Meldung an der Tafel"
+     }
+    ],
+    "kommentar": "Die Meldung klingt zugleich unglaublich und möglich. Der festgehaltene Tipp gibt später einen echten Vergleich."
+   },
+   {
+    "phase": "Redaktionskonferenz: Das Tipp-Plakat",
+    "min": 12,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Think-Pair-Share",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Fragt: „Was wissen wir? Was fehlt uns?“ Gibt eine Minute für Partner.\nSchreibt das Tipp-Plakat: 1. Was wird behauptet? 2. Was fehlt? 3. Messen, schätzen oder nachschlagen? 4. Runden und überschlagen. 5. Urteilen.\nSpielt die Badewanne durch: „Wie viel trinkst du an einem Schultag?“ Lässt eine Trinkflasche ablesen.\nRechnet großzügig mit: 1 Liter am Tag, 200 Schultage, 4 Jahre, 150 Liter je Wanne (Annahme).",
+    "kinder": "Nennen Fehlendes: Menge je Tag, Schultage, Inhalt der Wanne.\nLesen die Flasche ab, zum Beispiel 500 ml.\nÜberschlagen: 1 l · 200 = 200 l, mal 4 = 800 l. 10 Wannen wären 1500 l.\nUrteilen: „Stimmt nicht, es sind nur etwa 5 Wannen.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Plakatpapier für das Tipp-Plakat"
+     },
+     {
+      "typ": "frei",
+      "name": "eine Trinkflasche mit Literangabe"
+     }
+    ],
+    "kommentar": "Ein gemeinsames Beispiel zeigt, wie man ohne fertige Zahlen vorgeht. Das Plakat bleibt als Hilfe hängen, die Gruppen müssen nicht neu fragen."
+   },
+   {
+    "phase": "Redaktionsarbeit: Recherche und Überschlag",
+    "min": 26,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Recherche",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Bildet 6 Gruppen und gibt je eine Meldung: A und B an Gruppen, die mehr Hilfe brauchen, E und F an sichere Rechnerinnen und Rechner.\nVerteilt vier Rollen: Behauptung, Annahmen, Rechnung, Urteil.\nGeht herum und fragt: „Woher kommt diese Zahl?“ „Kann das Ergebnis so groß sein?“\nSagt ausdrücklich: „Manche Meldungen stimmen.“",
+    "kinder": "Lesen die Karte und markieren, was behauptet wird und was sie nicht brauchen.\nMessen Paket, Tisch, Armspanne und Wände oder zählen den Puls.\nÜberschlagen mit gerundeten Zahlen und kreisen ein Urteil ein.\nSchreiben ihren Satz für die Sendung. Wer früher fertig ist, prüft eine zweite Annahme.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "4 Maßbänder, 500-Blatt-Paket Papier, Uhr mit Sekundenzeiger"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Jede Meldung verlangt eine andere Art, Zahlen zu beschaffen. So entsteht echtes Modellieren, und die Ergebnisse sind für die anderen neu.",
+    "auftrag": [
+     "25 Minuten",
+     "Beschafft die Angaben, überschlagt und entscheidet: stimmt, stimmt nicht oder kommt darauf an.",
+     "Zu viert, jedes Kind hat eine Rolle",
+     "Tipp-Plakat, Angaben auf der Karte",
+     "Fertig, wenn Tabelle, Überschlag und Urteil auf dem Sendebogen stehen.",
+     "Ein zweites Kind rechnet den Überschlag nach.",
+     "Meldekarte und Sendebogen"
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Tagesschau-Haltung",
+    "min": 4,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [],
+    "lehrer": "Sagt: „Schultern lockern, Kiefer lockern, groß hinstellen. Sprecht gemeinsam: Guten Abend, liebe Zuschauer!“",
+    "kinder": "Stehen auf, lockern sich und probieren ihre Sprecherstimme.",
+    "medien": [],
+    "kommentar": "Kurze Bewegung nach langem Arbeiten, die zugleich auf das laute Sprechen vorbereitet."
+   },
+   {
+    "phase": "Generalprobe",
+    "min": 8,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Rollenspiel",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Sagt: „Eure Sendung dauert eine Minute. Jedes Kind sagt seinen Teil. Probt zweimal.“\nStoppt die Zeit und hört besonders bei den Annahmen zu.",
+    "kinder": "Sprechen der Reihe nach: Behauptung, Annahmen, Rechnung, Urteil.\nGeben einander Rückmeldung: „War die Zahl verständlich?“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die Probe entlastet beim Vortrag und macht Lücken in der Begründung hörbar, bevor die Klasse zuhört."
+   },
+   {
+    "phase": "Sendung: Der Faktencheck",
+    "min": 18,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Präsentation",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Sagt jede Gruppe an: „Und jetzt live aus der Redaktion!“\nStoppt nach der Behauptung: „Publikum, stimmt das? Zeigt den Daumen.“\nLässt nach dem Beitrag zwei Nachfragen zu und wiederholt die Regel: erst zuhören, dann die Zahl prüfen.",
+    "kinder": "Senden je eine Minute.\nPublikum tippt, hört zu und fragt: „Woher habt ihr die Zahl?“ „Was wäre, wenn man nur ein Blatt am Tag nimmt?“\nDie Gruppe antwortet oder sagt: „Das haben wir geschätzt.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tisch als Nachrichtenpult"
+     },
+     {
+      "typ": "frei",
+      "name": "Fragekarten"
+     }
+    ],
+    "kommentar": "Vor Publikum müssen Annahmen offen genannt werden. Die Nachfragen zeigen, dass ein Urteil nur so sicher ist wie seine Annahmen."
+   },
+   {
+    "phase": "Blitzrunde: Mach sie wahr",
+    "min": 6,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Lerntempoduett"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Schreibt die falschen Meldungen an (A, D, F und die Badewanne): „Ändert eine Zahl oder ein Wort, sodass sie stimmt.“",
+    "kinder": "Ändern, zum Beispiel: „einmal rund um das Klassenzimmer“, „mehr als 100 Tage in der Schule“, „mehr als vier Badewannen“.\nVergleichen mit dem nächsten fertigen Paar.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel mit den falschen Meldungen"
+     }
+    ],
+    "kommentar": "Zum Ändern muss man die Größenordnung aus dem Überschlag wirklich nutzen. Schnelle Paare finden mehrere Meldungen."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Zielscheibe"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Zeigt die Tipps vom Anfang: „Was sagst du jetzt zur Badewanne?“\nFragt: „Wann reicht ein Überschlag, wann muss man genauer messen?“\nLässt auf der Zielscheibe punkten: „Ich kann erklären, warum unser Urteil stimmt.“",
+    "kinder": "Vergleichen Tipp und Ergebnis.\nAntworten: „Wenn es weit auseinanderliegt, reicht rund. Wenn es knapp ist, muss man genauer hinschauen.“\nKleben ihren Punkt und nennen eine Meldung, die sie zu Hause prüfen wollen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Zielscheibe als Plakat, 24 Klebepunkte"
+     }
+    ],
+    "kommentar": "Die Frage nach der Genauigkeit führt vom Einzelfall zu einer Strategie. Die Zielscheibe zeigt, wer beim Begründen noch Hilfe braucht."
+   }
+  ],
+  "material": "6-mal Sendebogen, Meldekarten A bis F einmal ausgeschnitten\n1 Paket Kopierpapier mit 500 Blatt, 4 Maßbänder, Uhr mit Sekundenzeiger, Trinkflasche mit Literangabe\nPlakat für das Tipp-Plakat, Zielscheibe, 24 Klebepunkte, 6 Fragekarten, Timer",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Ob etwas stimmen kann, zeigt ein Überschlag mit beschafften Angaben und offen genannten Annahmen.\n– Genau ist hier nicht das Ziel. Entscheidend ist, ob das Ergebnis weit genug von der Behauptung entfernt ist.\n\nVorher prüfen\n– Höhe des 500-Blatt-Pakets (etwa 5 cm), Tischhöhe und Wandlängen messen. Ist eine Wand verstellt, die Bodenlänge messen.\n\nLösungen (Beispielwerte)\n– A: 1000 Blatt etwa 10 cm, Tisch etwa 70 cm. Stimmt nicht.\n– B: 4 Minuten · 365 = 1460 Minuten, rund 24 Stunden. Stimmt.\n– C: Puls etwa 80: 80 · 60 = 4800 in einer Stunde, · 24 sind rund 115 000. Stimmt.\n– D: Armspanne etwa 1,30 m · 24 = rund 31 m. Raum 8 m mal 8 m: Umfang 32 m, zweimal 64 m. Stimmt nicht.\n– E: 1 Blatt am Tag: 24 · 190 = 4560, stimmt nicht. 3 Blatt: 13 680, stimmt. Kommt darauf an.\n– F: 5 Stunden · 190 · 4 = 3800 Stunden. Ein Jahr hat 8760 Stunden. Stimmt nicht, auch mit 8 Stunden (6080).\n– Fragekarten (je Gruppe eine): „Woher habt ihr die Zahl …?“ „Was wäre, wenn …?“\n\nDifferenzierung\n– Basis: Meldung A oder B, Angaben auf der Karte, Rechenplan „für eines, dann für alle“, ein Satz pro Kind.\n– Mitte: C und D mit eigenem Messen.\n– Erweitert: E oder F mit zwei Annahmen, F mit Zahlen, die man nicht braucht.\n– Früher fertig: eine eigene Meldung für die Aufgabenleine schreiben.\n\nHinweise\n– Puls zählen ist freiwillig, Werte werden nicht verglichen. Eine Tonaufnahme nur mit Einwilligung, live genügt.\n\nWenn die Zeit knapp wird\n– Die Blitzrunde entfällt. Die Generalprobe auf 4 Minuten kürzen.",
+  "sachanalyse": "Kann das stimmen?\n– Jede Aufgabe gibt einen Vergleichswert vor, weitere Angaben müssen gesucht oder sinnvoll angenommen werden [[pkdkdssach 1]]\n– Schon ein Überschlag kann ein stichhaltiges Argument liefern, warum ein Text nicht stimmt [[pkdkdstipp pkdkdstipp:1]]\n– Unter den Meldungen sollen auch wahre sein, damit Kinder nicht alles ablehnen [[pkdkdstipp pkdkdstipp:1]]\nOffene Aufgaben\n– Bei Fermi-Aufgaben müssen Daten erfragt, erhoben oder geschätzt werden, verschiedene Lösungen können je nach Annahme richtig sein [[pkdsach 4]]\n– Kurze Meldungen und Anzeigen zeigen, dass im Alltag überall Mathematik steckt [[pkdsach 3]]\n– Gute Sachaufgaben sollen Kommunikation und Kooperation herausfordern [[pkdsach 2]]\n– Sachrechnen soll Situationen klarer und auch kritischer sehen helfen [[pkdsach 1]]\nZugänge für alle\n– Leichte Texte haben wenige Zahlen und einfache Überschläge, schwere mehrere und auch unwichtige Zahlen [[pkdkdszeit 4]]",
+  "lernvoraussetzungen": "Die Kinder können mit großen Zahlen überschlagen und kennen die Einheiten für Längen, Zeit und Rauminhalte. Sie haben Sachaufgaben mit vorgegebenen Zahlen gelöst. Angaben selbst zu beschaffen und Annahmen offen zu nennen, ist für viele neu.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Zahlen runden und Überschläge rechnen",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "mit Maßband und Uhr messen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "vor der Klasse einen Satz verständlich sagen",
+     "kb": "selbst",
+     "tz": [
+      3,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Ohne alle Zahlen kann man nichts ausrechnen."
+    },
+    {
+     "t": "Eine Meldung in der Prüfaufgabe ist immer falsch."
+    },
+    {
+     "t": "Die ermittelten Zahlen können für den Sachverhalt unmöglich sein, ohne dass es auffällt.",
+     "b": [
+      "pkdbearb",
+      "2"
+     ]
+    }
+   ],
+   "kons": [
+    {
+     "t": "Meldungen A und B mit Angaben auf der Karte",
+     "art": "diff"
+    },
+    {
+     "t": "Meldungen E und F mit zwei Annahmen",
+     "art": "diff"
+    },
+    {
+     "t": "Satzanfänge für Sendung und Nachfrage",
+     "art": "sprache"
+    },
+    {
+     "t": "Papierpaket und Maßbänder bereitlegen",
+     "art": "material"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann zu einer Meldung mit fehlenden Zahlen vollständig die nötigen Angaben durch Messen, Schätzen oder Nachschlagen beschaffen.",
+   "Der Schüler kann mit gerundeten Zahlen nachvollziehbar einen Überschlag zur Meldung berechnen.",
+   "Der Schüler kann in der Sendung mit Annahmen und Rechnung ein Urteil zur Meldung begründen.",
+   "Der Schüler kann beim Zuhören sachlich eine Nachfrage zu einer Annahme einer anderen Gruppe stellen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Sendebogen",
+   "s": {
+    "titel": "Faktencheck: Kann das stimmen?",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "typ": "aufgabe",
+     "anw": "Unsere Meldung (in einem Satz):",
+     "loesung": "Beispiel A: 1000 Blatt Papier sind höher als unser Tisch.",
+     "z": 2
+    },
+    {
+     "typ": "text",
+     "text": "**Das brauchen wir.** Schreibt bei Woher: **gemessen**, **geschätzt** oder **Karte**."
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Was?",
+       "Zahl",
+       "Woher?"
+      ],
+      [
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 5,
+     "sp": 3,
+     "kopf": true,
+     "zh": 11
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Unser Überschlag (mit gerundeten Zahlen):",
+     "loesung": "Beispiel A: 500 Blatt sind etwa 5 cm hoch. 1000 Blatt sind etwa 10 cm. Der Tisch ist etwa 70 cm hoch.",
+     "z": 4
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Unser Urteil (kreist ein):  stimmt  ·  stimmt nicht  ·  kommt darauf an",
+     "loesung": "Beispiel A: stimmt nicht",
+     "z": 0
+    },
+    {
+     "typ": "text",
+     "text": "**Unser Sendetext:** „Behauptet wird: … Wir haben angenommen: … Wir haben gerechnet: … Darum sagen wir: …“"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Die Nachfrage an uns und unsere Antwort:",
+     "loesung": "Beispiel: „Und wenn der Stapel fest gepresst ist?“ Dann ist er eher noch niedriger.",
+     "z": 2
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Meldekarten zum Ausschneiden",
+   "s": {
+    "titel": "Meldungen für die Redaktion",
+    "groesse": 13
+   },
+   "bs": [
+    {
+     "typ": "kasten",
+     "titel": "Meldung A",
+     "text": "**1000 Blatt Kopierpapier sind aufeinander höher als unser Tisch.**\nDas dürft ihr nutzen: Ein Paket hat 500 Blatt. Messt das Paket und den Tisch.",
+     "stil": "strich"
+    },
+    {
+     "typ": "kasten",
+     "titel": "Meldung B",
+     "text": "**Ein Kind putzt in einem Jahr mehr als 10 Stunden lang Zähne.**\nDas dürft ihr nutzen: 2-mal am Tag, jedes Mal etwa 2 Minuten. 1 Jahr = 365 Tage. 1 Stunde = 60 Minuten.",
+     "stil": "strich"
+    },
+    {
+     "typ": "kasten",
+     "titel": "Meldung C",
+     "text": "**Dein Herz schlägt an einem Tag mehr als 50 000-mal.**\nDas dürft ihr nutzen: Fühlt den Puls am Handgelenk und zählt eine Minute lang.",
+     "stil": "strich"
+    },
+    {
+     "typ": "kasten",
+     "titel": "Meldung D",
+     "text": "**Fassen sich alle Kinder unserer Klasse mit ausgestreckten Armen an den Händen, reicht die Kette zweimal rund um unser Klassenzimmer.**\nDas dürft ihr nutzen: Ihr habt ein Maßband. Denkt an alle Kinder der Klasse.",
+     "stil": "strich"
+    },
+    {
+     "typ": "kasten",
+     "titel": "Meldung E",
+     "text": "**Unsere Klasse verbraucht in einem Schuljahr mehr als 10 000 Blatt Papier.**\nDas dürft ihr nutzen: Ein Schuljahr hat etwa 190 Schultage. Prüft zwei Annahmen: wenig und viel Papier.",
+     "stil": "strich"
+    },
+    {
+     "typ": "kasten",
+     "titel": "Meldung F",
+     "text": "**In vier Grundschuljahren verbringt ein Kind zusammen mehr als ein ganzes Jahr in der Schule, Tag und Nacht gerechnet.**\nDas dürft ihr nutzen: 24 Kinder in der Klasse. 2 Pausen am Tag. 15 Minuten Schulweg. Etwa 190 Schultage im Jahr. Prüft: kurzer und langer Schultag.",
+     "stil": "strich"
+    }
+   ]
+  }
+ ]
+}

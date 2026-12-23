@@ -1,0 +1,490 @@
+{
+ "thema": "mathe/schriftliche-division",
+ "titel": "Tintenklecks im Rechenheft: Welche Ziffer war darunter?",
+ "kurz": "Die Kinder retten bekleckste Divisionen, beweisen jede Ziffer rückwärts und erfinden eigene Klecksaufgaben.",
+ "klasse": "4",
+ "dauer": 45,
+ "funktion": "Übung",
+ "plan": {
+  "grobziel": "Die schriftliche Division verständig ausführen und fehlende Ziffern aus den Zusammenhängen der Rechnung erschließen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Zahl und Operation",
+   "quelle": {
+    "id": "th26-m-3",
+    "t": "die schriftlichen Verfahren der Addition (mit bis zu drei Summanden), Subtraktion (mit bis zu zwei Subtrahenden), Multiplikation (mit mehrstelligen Faktoren) und Division (durch einstellige und wichtige zweistellige Divisoren) verständig ausführen und geläufig rechnen"
+   }
+  },
+  "amk": [
+   "Mathematisch argumentieren",
+   "Probleme mathematisch lösen"
+  ],
+  "kinderziel": "Heute retten wir bekleckste Rechnungen und beweisen, welche Ziffer unter dem Klecks war.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in bekleckten Rechnungen",
+     "mass": "richtig",
+     "inhalt": "fehlende Ziffern",
+     "op": "rekonstruieren"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "pk": [
+     "Probleme mathematisch lösen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit einem Klecks, Vielfachenliste und den Stellenwerten T H Z E",
+     "erw": "mit mehreren Klecksen und Rest, auch ohne Vielfachenliste"
+    },
+    "quelle": {
+     "id": "th26-m-3",
+     "t": "die schriftlichen Verfahren der Addition (mit bis zu drei Summanden), Subtraktion (mit bis zu zwei Subtrahenden), Multiplikation (mit mehrstelligen Faktoren) und Division (durch einstellige und wichtige zweistellige Divisoren) verständig ausführen und geläufig rechnen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in der Mathekonferenz",
+     "mass": "mit den Wörtern Teilergebnis, Vielfaches und Rest",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum nur diese Ziffer passt"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Es muss … sein, weil …“",
+     "erw": "mit der Erklärung, warum keine andere Ziffer passt oder warum mehrere passen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "durch Malnehmen und Addieren des Rests",
+     "mass": "selbstständig",
+     "inhalt": "eine wiederhergestellte Rechnung",
+     "op": "überprüfen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit der Probe an einer Aufgabe ohne Rest",
+     "erw": "mit der Probe an Aufgaben mit Rest und dem Vergleich von Rest und Divisor"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "aus einer eigenen vollständigen Rechnung",
+     "mass": "so eindeutig, dass ein Partnerpaar sie lösen kann,",
+     "inhalt": "eine Klecksaufgabe",
+     "op": "erstellen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "III",
+    "pk": [
+     "Probleme mathematisch lösen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit einer dreistelligen Zahl ohne Rest und einem Klecks",
+     "erw": "mit zwei Klecksen und Rest"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Stummer Impuls",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Schreibt an die Tafel: ▪68 : 4 = 242 und malt den Klecks dick aus.\nWartet. Fragt dann: „Welche Ziffer war darunter? Rate erst, dann beweise es.“\nSammelt Vermutungen und fragt: „Wie kannst du sicher sein, ohne zu raten?“\nSchreibt die Probe mit an: 242 · 4 = 968. Zeigt: Der Klecks war eine 9.",
+    "kinder": "Schauen und überlegen still.\nRaten, dann beraten sie zu zweit, wie man es beweist.\nSchlagen vor: „Rückwärts: 242 mal 4.“ oder „Was mal 4 gibt 8 Hunderter und 1 Rest?“\nRechnen die Probe mit und nennen die 9.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel mit ▪68 : 4 = 242"
+     }
+    ],
+    "kommentar": "Der Klecks macht aus einer Rechnung ein Rätsel, das man nicht durch Ausführen allein löst. Die Probe mit der Umkehraufgabe kommt als Werkzeug ins Spiel [[pkemhdiv2 2–3]]."
+   },
+   {
+    "phase": "Bearbeitungsphase",
+    "min": 14,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Verteilt das Blatt „Klecks-Werkstatt“ und sagt: „Beginnt mit den Aufgaben mit einem Stern. Wer sicher ist, geht zu zwei und drei Sternen.“\nFragt am Tisch: „Mit welcher Stelle hast du angefangen? Warum gerade da?“\nHilft bei C mit: „Welche Zahl wurde hier abgezogen? Wie oft passt die 7?“\nBittet Paare mit Rest, den Rest mit dem Teiler zu vergleichen.",
+    "kinder": "Suchen die Ziffer, die aus den anderen Zeilen folgt, und schreiben sie auf den Klecks.\nErklären dem Partner ihren Beweis, der andere prüft.\nMachen bei D und E die Probe.\nStellen bei F fest, dass mehrere Ziffern passen.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Vielfachenliste steht auf dem Blatt"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Wer eine Lücke füllt, muss die Beziehung zwischen Teilergebnis, Divisor und Differenz nutzen. So wird sichtbar, ob der Ablauf verstanden ist und nicht nur abgearbeitet wird.",
+    "auftrag": [
+     "14 Minuten",
+     "Findet die Ziffern unter den Klecksen und prüft sie.",
+     "Zu zweit, abwechselnd erklären",
+     "Vielfachenliste, Stellenwerte bei A bis C, Probe",
+     "Fertig, wenn A bis C gerettet und eine Probe gemacht sind. Wer kann: D, E, F.",
+     "Probe: Ergebnis mal Teiler plus Rest ist der Dividend.",
+     "Blatt „Klecks-Werkstatt“, Teil 1 bis 3"
+    ]
+   },
+   {
+    "phase": "Präsentationsphase",
+    "min": 8,
+    "soz": [
+     "kl",
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Mathekonferenz"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Bildet 6 Vierergruppen aus je zwei Paaren.\nGibt die Reihenfolge an: „Ein Kind erklärt eine Stelle, die anderen fragen: Warum nicht eine andere Ziffer?“\nSammelt kurz: „Welche Stelle habt ihr zuerst gerettet?“ und schreibt an die Tafel: „Teilergebnis = Ziffer im Ergebnis mal Teiler. Rest kleiner als Teiler.“",
+    "kinder": "Erklären reihum eine Ziffer mit den Wörtern Teilergebnis, Vielfaches und Rest.\nPrüfen Gegenvorschläge: „Bei 5 wäre der Rest 8, das ist mehr als 6.“\nErgänzen den Tipp, wo man anfangen kann.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Wortkarten Dividend, Divisor, Teilergebnis, Vielfaches, Rest, Probe"
+     }
+    ],
+    "kommentar": "Im Gespräch in der Gruppe muss jedes Kind eine Stelle begründen. Das Gegenfragen schärft, was eine eindeutige Lösung ausmacht.",
+    "auftrag": [
+     "7 Minuten",
+     "Erklärt eine gerettete Ziffer und beweist sie.",
+     "Zwei Paare zusammen",
+     "Satzanfang „Es muss … sein, weil …“",
+     "Fertig, wenn jedes Kind eine Ziffer begründet hat.",
+     "Die anderen fragen: Warum keine andere?",
+     "Mathekonferenz"
+    ]
+   },
+   {
+    "phase": "Anwendungsphase",
+    "min": 7,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Lernspiel"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Sagt: „Jetzt werdet ihr selbst zum Klecks. Rechnet zuerst vollständig und prüft, erst dann klebt ihr ab.“\nErinnert: „Kann man die Ziffer sicher herausfinden? Sonst nehmt nur einen Zettel.“\nLässt je zwei Paare tauschen.",
+    "kinder": "Wählen Aufgaben mit kleinen Teilern, rechnen und prüfen mit Malnehmen.\nKleben kleine Zettel auf ein bis zwei Ziffern.\nTauschen das Blatt mit dem Nachbarpaar, lösen und heben den Zettel zur Kontrolle.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar: 3 kleine Klebezettel"
+     }
+    ],
+    "kommentar": "Wer eine lösbare Klecksaufgabe erfindet, muss vorhersehen, welche Ziffern aus der Rechnung folgen. Der Zettel erlaubt dem Partner die Selbstkontrolle.",
+    "auftrag": [
+     "7 Minuten",
+     "Rechnet, klebt ab und tauscht.",
+     "Zu zweit, dann mit dem Nachbarpaar",
+     "Probe, Vielfachenliste",
+     "Fertig, wenn das Nachbarpaar eure Aufgabe gelöst hat.",
+     "Zettel abheben und vergleichen.",
+     "Eigene Klecksaufgabe"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Exit-Ticket",
+     "Blitzlicht"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Zeigt: ▪5 : 5 mit dem Ergebnis 19. Fragt: „Welche Ziffer? Schreibt sie auf euren Zettel und in ein paar Wörtern, warum.“\nSammelt die Zettel ein.\nFragt zum Schluss: „Wo lässt sich der Klecks am schwersten retten?“",
+    "kinder": "Notieren Ziffer und Grund, zum Beispiel „9, weil 19 mal 5 gleich 95 ist“.\nGeben den Zettel ab.\nNennen eine Stelle: zum Beispiel im Ergebnis oder in einer Zwischenzeile.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel mit ▪5 : 5 = 19, je Kind 1 Zettel"
+     }
+    ],
+    "kommentar": "Die Kurzaufgabe zeigt jedem Kind und der Lehrkraft, ob die Umkehrung trägt. Die letzte Frage macht Strategien bewusst."
+   }
+  ],
+  "material": "Tafel: ▪68 : 4 = 242 und ▪5 : 5 = 19; Wortkarten Dividend, Divisor, Teilergebnis, Vielfaches, Rest, Probe\nJe Kind: Blatt „Klecks-Werkstatt“ (Basis beginnt bei A bis C mit Vielfachenliste und Stellenwerten, Erweitert bei D, E und F)\nJe Paar: 3 kleine Klebezettel für die eigene Aufgabe; 1 Zettel je Kind für den Abschluss; Timer",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Jeder Schritt lässt sich rückwärts prüfen. Teilergebnis mal Divisor plus Rest ergibt den Teildividenden, und der Rest ist kleiner als der Divisor.\n– Voraussetzung: Das Verfahren ist eingeführt. Kinder, die es noch nicht sicher rechnen, arbeiten zuerst mit A bis C.\n\nLösungen mit Beweis\n– Einstieg: 9, denn 242 · 4 = 968.\n– A: 7, denn die erste abgezogene 5 und der Rest 2 ergeben 7. 735 : 5 = 147.\n– B: 3, denn 12 = 3 · 4. 952 : 4 = 238.\n– C: 4, denn 2 · 7 = 14. 861 : 7 = 123.\n– D: 4, 4 und 5. 947 : 6 = 157 R 5.\n– E: im Dividenden 7, darunter 7, Rest 2 und 2. 2 178 : 8 = 272 R 2.\n– F: 4 bis 9, denn 744 : 6 = 124 ohne Rest, 749 : 6 = 124 R 5. Bei 4 ist der Rest 0.\n– Abschluss: 9, denn 19 · 5 = 95.\n\nDifferenzierung\n– Basis: A bis C mit T H Z E und Vielfachenliste, eigene Aufgabe dreistellig ohne Rest mit einem Klecks.\n– Erweitert: D, E, F und eigene Aufgabe mit zwei Klecksen und Rest.\n– Früher fertig: eine Klecksaufgabe erfinden, bei der zwei Ziffern passen, und erklären, warum.\n\nOrganisation\n– Wenn eine selbst erfundene Aufgabe mehrere Lösungen hat: nicht als Fehler werten, sondern als Entdeckung besprechen.\n\nWenn die Zeit knapp wird\n– Die Anwendungsphase entfällt. Die eigene Klecksaufgabe wird Hausaufgabe oder Teil der nächsten Stunde.",
+  "sachanalyse": "Rechnen und prüfen\n– Die Umkehraufgabe, also schriftliches Malnehmen, zeigt, ob eine Division stimmt [[pkemhdiv2 pkemhdiv2:1]]\n– Gerechnet wird vom größten Stellenwert aus, je Stelle mit dem größtmöglichen Vielfachen des Divisors [[pkbsr 6]]\n– Für die Teilrechnungen gilt eine genaue Sprech- und Schreibweise, damit kein Schritt verloren geht [[pkemhdivw]]\nWo es schwierig wird\n– Ziffern werden nicht oder falsch heruntergeholt, sodass mit falschen Ziffern weitergerechnet wird [[pkemhdiv4 1–4]] [[pkemhdivw]]\n– Manchmal wird die Differenz nicht notiert oder falsch berechnet [[pkemhdiv4 pkemhdiv4:1]]\n– Ein Rest, der größer ist als der Divisor, zeigt, dass nicht das größte Vielfache genutzt wurde [[kirsd 7]] [[pkemhdiv4 1–4]]\nZugänge und Hilfen\n– Eine Vielfachenliste hilft beim ersten Zugang, ist aber bei bleibenden Einmaleins-Lücken keine Dauerlösung [[pkemhdiv2 3]]\n– Stellenwerte T H Z E über den Ziffern unterstützen die stellengerechte Notation [[pkemhdiv2 1]]\n– Beim Erklären von Rechnungen helfen Wörter wie herunterholen, subtrahieren und dividieren [[kirsd 1–8]]",
+  "lernvoraussetzungen": "Die Kinder kennen das schriftliche Verfahren und können schriftlich mit einer einstelligen Zahl multiplizieren. Das Einmaleins rechnen die meisten sicher oder mit Liste.",
+  "lv": {
+   "vw": [
+    {
+     "t": "schriftlich durch eine einstellige Zahl dividieren und die Schritte benennen",
+     "kb": "sach",
+     "tz": [
+      1,
+      4
+     ]
+    },
+    {
+     "t": "mit einer einstelligen Zahl schriftlich multiplizieren",
+     "kb": "sach",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "einen Rechenschritt in einem Satz begründen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Eine Ziffer wird geraten und nicht an den anderen Zeilen geprüft."
+    },
+    {
+     "t": "Das größte Vielfache wird nicht genutzt, das Ergebnis wird zu groß.",
+     "b": [
+      "pkemhdiv4",
+      "1–4"
+     ]
+    }
+   ],
+   "kons": [
+    {
+     "t": "Vielfachenliste und Stellenwerte auf dem Blatt für A bis C",
+     "art": "diff"
+    },
+    {
+     "t": "Zwei Kleckse, Rest und mehrdeutige Aufgabe für sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Satzanfang und Wortkarten an der Tafel",
+     "art": "sprache"
+    },
+    {
+     "t": "Klebezettel für die eigene Aufgabe bereitlegen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann in bekleckten Rechnungen richtig fehlende Ziffern rekonstruieren.",
+   "Der Schüler kann in der Mathekonferenz mit den Wörtern Teilergebnis, Vielfaches und Rest begründen, warum nur diese Ziffer passt.",
+   "Der Schüler kann durch Malnehmen und Addieren des Rests selbstständig eine wiederhergestellte Rechnung überprüfen.",
+   "Der Schüler kann aus einer eigenen vollständigen Rechnung so eindeutig, dass ein Partnerpaar sie lösen kann, eine Klecksaufgabe erstellen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Klecks-Werkstatt",
+   "s": {
+    "titel": "Die Klecks-Werkstatt",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "typ": "aufgabe",
+     "anw": "Unter jedem Klecks steckt eine Ziffer. Schreibe sie auf den Klecks. Beginne dort, wo du sicher bist.",
+     "niveau": 1,
+     "loesung": "A: 7   B: 3   C: 4",
+     "z": 0
+    },
+    {
+     "typ": "bild",
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MDAgMTk4Ij48ZGVmcz48cGF0aCBpZD0iayIgZmlsbD0iIzM1NDk4ZiIgc3Ryb2tlPSJub25lIiBkPSJNLTktN0MtNC0xNCAzLTggOC0xMUMxMC01IDE0LTEgOSAzQzEyIDEwIDMgMTItMSA5Qy02IDEzLTEyIDgtOSAzQy0xNCAwLTExLTYtOS03WiIvPjwvZGVmcz48ZyBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxOCIgZmlsbD0iIzIyMiIgc3Ryb2tlPSJub25lIj48dGV4dCB4PSI4IiB5PSI0MiIgZm9udC13ZWlnaHQ9ImJvbGQiPkE8L3RleHQ+PGcgZm9udC1zaXplPSIxMSI+PHRleHQgeD0iNDciIHk9IjIyIj5IPC90ZXh0Pjx0ZXh0IHg9IjY0IiB5PSIyMiI+WjwvdGV4dD48dGV4dCB4PSI4MSIgeT0iMjIiPkU8L3RleHQ+PC9nPjx1c2UgaHJlZj0iI2siIHg9IjUwIiB5PSIzNiIvPjx0ZXh0IHg9IjYzIiB5PSI0MiI+MzwvdGV4dD48dGV4dCB4PSI4MCIgeT0iNDIiPjU8L3RleHQ+PHRleHQgeD0iOTciIHk9IjQyIj46IDUgPTwvdGV4dD48dGV4dCB4PSIxNDUiIHk9IjQyIj4xPC90ZXh0Pjx0ZXh0IHg9IjE2MiIgeT0iNDIiPjQ8L3RleHQ+PHRleHQgeD0iMTc5IiB5PSI0MiI+NzwvdGV4dD48dGV4dCB4PSI0NiIgeT0iNjYiPjU8L3RleHQ+PHRleHQgeD0iMjkiIHk9IjY2Ij7iiJI8L3RleHQ+PHBhdGggc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjEuNSIgZD0iTTI4IDcxSDU5Ii8+PHRleHQgeD0iNDYiIHk9IjkwIj4yPC90ZXh0Pjx0ZXh0IHg9IjYzIiB5PSI5MCI+MzwvdGV4dD48dGV4dCB4PSI0NiIgeT0iMTE0Ij4yPC90ZXh0Pjx0ZXh0IHg9IjYzIiB5PSIxMTQiPjA8L3RleHQ+PHRleHQgeD0iMjkiIHk9IjExNCI+4oiSPC90ZXh0PjxwYXRoIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIxLjUiIGQ9Ik0yOCAxMTlINzYiLz48dGV4dCB4PSI2MyIgeT0iMTM4Ij4zPC90ZXh0Pjx0ZXh0IHg9IjgwIiB5PSIxMzgiPjU8L3RleHQ+PHRleHQgeD0iNjMiIHk9IjE2MiI+MzwvdGV4dD48dGV4dCB4PSI4MCIgeT0iMTYyIj41PC90ZXh0Pjx0ZXh0IHg9IjQ2IiB5PSIxNjIiPuKIkjwvdGV4dD48cGF0aCBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMS41IiBkPSJNNDUgMTY3SDkzIi8+PHRleHQgeD0iODAiIHk9IjE4NiI+MDwvdGV4dD48dGV4dCB4PSIyMDgiIHk9IjQyIiBmb250LXdlaWdodD0iYm9sZCI+QjwvdGV4dD48ZyBmb250LXNpemU9IjExIj48dGV4dCB4PSIyNDciIHk9IjIyIj5IPC90ZXh0Pjx0ZXh0IHg9IjI2NCIgeT0iMjIiPlo8L3RleHQ+PHRleHQgeD0iMjgxIiB5PSIyMiI+RTwvdGV4dD48L2c+PHRleHQgeD0iMjQ2IiB5PSI0MiI+OTwvdGV4dD48dGV4dCB4PSIyNjMiIHk9IjQyIj41PC90ZXh0Pjx0ZXh0IHg9IjI4MCIgeT0iNDIiPjI8L3RleHQ+PHRleHQgeD0iMjk3IiB5PSI0MiI+OiA0ID08L3RleHQ+PHRleHQgeD0iMzQ1IiB5PSI0MiI+MjwvdGV4dD48dXNlIGhyZWY9IiNrIiB4PSIzNjYiIHk9IjM2Ii8+PHRleHQgeD0iMzc5IiB5PSI0MiI+ODwvdGV4dD48dGV4dCB4PSIyNDYiIHk9IjY2Ij44PC90ZXh0Pjx0ZXh0IHg9IjIyOSIgeT0iNjYiPuKIkjwvdGV4dD48cGF0aCBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMS41IiBkPSJNMjI4IDcxSDI1OSIvPjx0ZXh0IHg9IjI0NiIgeT0iOTAiPjE8L3RleHQ+PHRleHQgeD0iMjYzIiB5PSI5MCI+NTwvdGV4dD48dGV4dCB4PSIyNDYiIHk9IjExNCI+MTwvdGV4dD48dGV4dCB4PSIyNjMiIHk9IjExNCI+MjwvdGV4dD48dGV4dCB4PSIyMjkiIHk9IjExNCI+4oiSPC90ZXh0PjxwYXRoIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIxLjUiIGQ9Ik0yMjggMTE5SDI3NiIvPjx0ZXh0IHg9IjI2MyIgeT0iMTM4Ij4zPC90ZXh0Pjx0ZXh0IHg9IjI4MCIgeT0iMTM4Ij4yPC90ZXh0Pjx0ZXh0IHg9IjI2MyIgeT0iMTYyIj4zPC90ZXh0Pjx0ZXh0IHg9IjI4MCIgeT0iMTYyIj4yPC90ZXh0Pjx0ZXh0IHg9IjI0NiIgeT0iMTYyIj7iiJI8L3RleHQ+PHBhdGggc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjEuNSIgZD0iTTI0NSAxNjdIMjkzIi8+PHRleHQgeD0iMjgwIiB5PSIxODYiPjA8L3RleHQ+PHRleHQgeD0iNDA4IiB5PSI0MiIgZm9udC13ZWlnaHQ9ImJvbGQiPkM8L3RleHQ+PGcgZm9udC1zaXplPSIxMSI+PHRleHQgeD0iNDQ3IiB5PSIyMiI+SDwvdGV4dD48dGV4dCB4PSI0NjQiIHk9IjIyIj5aPC90ZXh0Pjx0ZXh0IHg9IjQ4MSIgeT0iMjIiPkU8L3RleHQ+PC9nPjx0ZXh0IHg9IjQ0NiIgeT0iNDIiPjg8L3RleHQ+PHRleHQgeD0iNDYzIiB5PSI0MiI+NjwvdGV4dD48dGV4dCB4PSI0ODAiIHk9IjQyIj4xPC90ZXh0Pjx0ZXh0IHg9IjQ5NyIgeT0iNDIiPjogNyA9PC90ZXh0Pjx0ZXh0IHg9IjU0NSIgeT0iNDIiPjE8L3RleHQ+PHRleHQgeD0iNTYyIiB5PSI0MiI+MjwvdGV4dD48dGV4dCB4PSI1NzkiIHk9IjQyIj4zPC90ZXh0Pjx0ZXh0IHg9IjQ0NiIgeT0iNjYiPjc8L3RleHQ+PHRleHQgeD0iNDI5IiB5PSI2NiI+4oiSPC90ZXh0PjxwYXRoIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIxLjUiIGQ9Ik00MjggNzFINDU5Ii8+PHRleHQgeD0iNDQ2IiB5PSI5MCI+MTwvdGV4dD48dGV4dCB4PSI0NjMiIHk9IjkwIj42PC90ZXh0Pjx0ZXh0IHg9IjQ0NiIgeT0iMTE0Ij4xPC90ZXh0Pjx1c2UgaHJlZj0iI2siIHg9IjQ2NyIgeT0iMTA4Ii8+PHRleHQgeD0iNDI5IiB5PSIxMTQiPuKIkjwvdGV4dD48cGF0aCBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMS41IiBkPSJNNDI4IDExOUg0NzYiLz48dGV4dCB4PSI0NjMiIHk9IjEzOCI+MjwvdGV4dD48dGV4dCB4PSI0ODAiIHk9IjEzOCI+MTwvdGV4dD48dGV4dCB4PSI0NjMiIHk9IjE2MiI+MjwvdGV4dD48dGV4dCB4PSI0ODAiIHk9IjE2MiI+MTwvdGV4dD48dGV4dCB4PSI0NDYiIHk9IjE2MiI+4oiSPC90ZXh0PjxwYXRoIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIxLjUiIGQ9Ik00NDUgMTY3SDQ5MyIvPjx0ZXh0IHg9IjQ4MCIgeT0iMTg2Ij4wPC90ZXh0PjwvZz48L3N2Zz4=",
+     "ratio": 0.33,
+     "breite": 100
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "mal",
+       "1",
+       "2",
+       "3",
+       "4",
+       "5",
+       "6",
+       "7",
+       "8",
+       "9"
+      ],
+      [
+       "4",
+       "4",
+       "8",
+       "12",
+       "16",
+       "20",
+       "24",
+       "28",
+       "32",
+       "36"
+      ],
+      [
+       "5",
+       "5",
+       "10",
+       "15",
+       "20",
+       "25",
+       "30",
+       "35",
+       "40",
+       "45"
+      ],
+      [
+       "7",
+       "7",
+       "14",
+       "21",
+       "28",
+       "35",
+       "42",
+       "49",
+       "56",
+       "63"
+      ]
+     ],
+     "zl": 4,
+     "sp": 10,
+     "kopf": true,
+     "kopfSp": true,
+     "align": "mitte"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Jetzt sind mehrere Stellen bekleckst. Schreibe die Ziffern auf die Kleckse.",
+     "niveau": 2,
+     "loesung": "D: 4, 4 und 5.  E: 7, 7, 2 und 2.",
+     "z": 0
+    },
+    {
+     "typ": "bild",
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MDAgMTk4Ij48ZGVmcz48cGF0aCBpZD0iayIgZmlsbD0iIzM1NDk4ZiIgc3Ryb2tlPSJub25lIiBkPSJNLTktN0MtNC0xNCAzLTggOC0xMUMxMC01IDE0LTEgOSAzQzEyIDEwIDMgMTItMSA5Qy02IDEzLTEyIDgtOSAzQy0xNCAwLTExLTYtOS03WiIvPjwvZGVmcz48ZyBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxOCIgZmlsbD0iIzIyMiIgc3Ryb2tlPSJub25lIj48dGV4dCB4PSI4IiB5PSI0MiIgZm9udC13ZWlnaHQ9ImJvbGQiPkQ8L3RleHQ+PHRleHQgeD0iNDYiIHk9IjQyIj45PC90ZXh0Pjx1c2UgaHJlZj0iI2siIHg9IjY3IiB5PSIzNiIvPjx0ZXh0IHg9IjgwIiB5PSI0MiI+NzwvdGV4dD48dGV4dCB4PSI5NyIgeT0iNDIiPjogNiA9PC90ZXh0Pjx0ZXh0IHg9IjE0NSIgeT0iNDIiPjE8L3RleHQ+PHVzZSBocmVmPSIjayIgeD0iMTY2IiB5PSIzNiIvPjx0ZXh0IHg9IjE3OSIgeT0iNDIiPjc8L3RleHQ+PHRleHQgeD0iMTk4IiB5PSI0MiI+UjwvdGV4dD48dGV4dCB4PSIyMTgiIHk9IjQyIj41PC90ZXh0Pjx0ZXh0IHg9IjQ2IiB5PSI2NiI+NjwvdGV4dD48dGV4dCB4PSIyOSIgeT0iNjYiPuKIkjwvdGV4dD48cGF0aCBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMS41IiBkPSJNMjggNzFINTkiLz48dGV4dCB4PSI0NiIgeT0iOTAiPjM8L3RleHQ+PHVzZSBocmVmPSIjayIgeD0iNjciIHk9Ijg0Ii8+PHRleHQgeD0iNDYiIHk9IjExNCI+MzwvdGV4dD48dGV4dCB4PSI2MyIgeT0iMTE0Ij4wPC90ZXh0Pjx0ZXh0IHg9IjI5IiB5PSIxMTQiPuKIkjwvdGV4dD48cGF0aCBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMS41IiBkPSJNMjggMTE5SDc2Ii8+PHRleHQgeD0iNjMiIHk9IjEzOCI+NDwvdGV4dD48dGV4dCB4PSI4MCIgeT0iMTM4Ij43PC90ZXh0Pjx0ZXh0IHg9IjYzIiB5PSIxNjIiPjQ8L3RleHQ+PHRleHQgeD0iODAiIHk9IjE2MiI+MjwvdGV4dD48dGV4dCB4PSI0NiIgeT0iMTYyIj7iiJI8L3RleHQ+PHBhdGggc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjEuNSIgZD0iTTQ1IDE2N0g5MyIvPjx0ZXh0IHg9IjgwIiB5PSIxODYiPjU8L3RleHQ+PHRleHQgeD0iMzA4IiB5PSI0MiIgZm9udC13ZWlnaHQ9ImJvbGQiPkU8L3RleHQ+PHRleHQgeD0iMzQ2IiB5PSI0MiI+MjwvdGV4dD48dGV4dCB4PSIzNjMiIHk9IjQyIj4xPC90ZXh0Pjx1c2UgaHJlZj0iI2siIHg9IjM4NCIgeT0iMzYiLz48dGV4dCB4PSIzOTciIHk9IjQyIj44PC90ZXh0Pjx0ZXh0IHg9IjQxNCIgeT0iNDIiPjogOCA9PC90ZXh0Pjx0ZXh0IHg9IjQ2MiIgeT0iNDIiPjI8L3RleHQ+PHRleHQgeD0iNDc5IiB5PSI0MiI+NzwvdGV4dD48dGV4dCB4PSI0OTYiIHk9IjQyIj4yPC90ZXh0Pjx0ZXh0IHg9IjUxNSIgeT0iNDIiPlI8L3RleHQ+PHVzZSBocmVmPSIjayIgeD0iNTM5IiB5PSIzNiIvPjx0ZXh0IHg9IjM0NiIgeT0iNjYiPjE8L3RleHQ+PHRleHQgeD0iMzYzIiB5PSI2NiI+NjwvdGV4dD48dGV4dCB4PSIzMjkiIHk9IjY2Ij7iiJI8L3RleHQ+PHBhdGggc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjEuNSIgZD0iTTMyOCA3MUgzNzYiLz48dGV4dCB4PSIzNjMiIHk9IjkwIj41PC90ZXh0Pjx1c2UgaHJlZj0iI2siIHg9IjM4NCIgeT0iODQiLz48dGV4dCB4PSIzNjMiIHk9IjExNCI+NTwvdGV4dD48dGV4dCB4PSIzODAiIHk9IjExNCI+NjwvdGV4dD48dGV4dCB4PSIzNDYiIHk9IjExNCI+4oiSPC90ZXh0PjxwYXRoIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIxLjUiIGQ9Ik0zNDUgMTE5SDM5MyIvPjx0ZXh0IHg9IjM4MCIgeT0iMTM4Ij4xPC90ZXh0Pjx0ZXh0IHg9IjM5NyIgeT0iMTM4Ij44PC90ZXh0Pjx0ZXh0IHg9IjM4MCIgeT0iMTYyIj4xPC90ZXh0Pjx0ZXh0IHg9IjM5NyIgeT0iMTYyIj42PC90ZXh0Pjx0ZXh0IHg9IjM2MyIgeT0iMTYyIj7iiJI8L3RleHQ+PHBhdGggc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjEuNSIgZD0iTTM2MiAxNjdINDEwIi8+PHVzZSBocmVmPSIjayIgeD0iNDAxIiB5PSIxODAiLz48L2c+PC9zdmc+",
+     "ratio": 0.33,
+     "breite": 100
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Mache zu D und E die Probe: Ergebnis mal Teiler, dann den Rest dazu.",
+     "niveau": 2,
+     "loesung": "157 · 6 = 942, 942 + 5 = 947.  272 · 8 = 2 176, 2 176 + 2 = 2 178",
+     "z": 2
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Bei F passt mehr als eine Ziffer unter den Klecks im Dividenden. Finde alle.",
+     "niveau": 3,
+     "loesung": "Siehe unten.",
+     "z": 0
+    },
+    {
+     "typ": "bild",
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMDAgMTk4Ij48ZGVmcz48cGF0aCBpZD0iayIgZmlsbD0iIzM1NDk4ZiIgc3Ryb2tlPSJub25lIiBkPSJNLTktN0MtNC0xNCAzLTggOC0xMUMxMC01IDE0LTEgOSAzQzEyIDEwIDMgMTItMSA5Qy02IDEzLTEyIDgtOSAzQy0xNCAwLTExLTYtOS03WiIvPjwvZGVmcz48ZyBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxOCIgZmlsbD0iIzIyMiIgc3Ryb2tlPSJub25lIj48dGV4dCB4PSI4IiB5PSI0MiIgZm9udC13ZWlnaHQ9ImJvbGQiPkY8L3RleHQ+PHRleHQgeD0iNDYiIHk9IjQyIj43PC90ZXh0Pjx0ZXh0IHg9IjYzIiB5PSI0MiI+NDwvdGV4dD48dXNlIGhyZWY9IiNrIiB4PSI4NCIgeT0iMzYiLz48dGV4dCB4PSI5NyIgeT0iNDIiPjogNiA9PC90ZXh0Pjx0ZXh0IHg9IjE0NSIgeT0iNDIiPjE8L3RleHQ+PHRleHQgeD0iMTYyIiB5PSI0MiI+MjwvdGV4dD48dGV4dCB4PSIxNzkiIHk9IjQyIj40PC90ZXh0Pjx0ZXh0IHg9IjE5OCIgeT0iNDIiPlI8L3RleHQ+PHVzZSBocmVmPSIjayIgeD0iMjIyIiB5PSIzNiIvPjx0ZXh0IHg9IjQ2IiB5PSI2NiI+NjwvdGV4dD48dGV4dCB4PSIyOSIgeT0iNjYiPuKIkjwvdGV4dD48cGF0aCBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMS41IiBkPSJNMjggNzFINTkiLz48dGV4dCB4PSI0NiIgeT0iOTAiPjE8L3RleHQ+PHRleHQgeD0iNjMiIHk9IjkwIj40PC90ZXh0Pjx0ZXh0IHg9IjQ2IiB5PSIxMTQiPjE8L3RleHQ+PHRleHQgeD0iNjMiIHk9IjExNCI+MjwvdGV4dD48dGV4dCB4PSIyOSIgeT0iMTE0Ij7iiJI8L3RleHQ+PHBhdGggc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjEuNSIgZD0iTTI4IDExOUg3NiIvPjx0ZXh0IHg9IjYzIiB5PSIxMzgiPjI8L3RleHQ+PHVzZSBocmVmPSIjayIgeD0iODQiIHk9IjEzMiIvPjx0ZXh0IHg9IjYzIiB5PSIxNjIiPjI8L3RleHQ+PHRleHQgeD0iODAiIHk9IjE2MiI+NDwvdGV4dD48dGV4dCB4PSI0NiIgeT0iMTYyIj7iiJI8L3RleHQ+PHBhdGggc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjEuNSIgZD0iTTQ1IDE2N0g5MyIvPjx1c2UgaHJlZj0iI2siIHg9Ijg0IiB5PSIxODAiLz48L2c+PC9zdmc+",
+     "ratio": 0.66,
+     "breite": 50
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Diese Ziffern passen bei F, weil …",
+     "niveau": 3,
+     "loesung": "4, 5, 6, 7, 8, 9: Der Rest ist dann 0 bis 5 und bleibt kleiner als 6.",
+     "z": 2
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Deine Klecksaufgabe: Rechne eine Division vollständig. Prüfe mit Malnehmen. Klebe dann Zettel auf ein bis zwei Ziffern.",
+     "loesung": "eigene Aufgabe",
+     "z": 8,
+     "lin": "k7"
+    }
+   ]
+  }
+ ]
+}

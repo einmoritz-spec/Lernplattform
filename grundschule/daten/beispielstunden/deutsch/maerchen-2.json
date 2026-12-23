@@ -1,0 +1,389 @@
+{
+ "thema": "deutsch/maerchen",
+ "titel": "Ich bin der Spiegel: Schneewittchen wird aus Papier gebaut und erzählt",
+ "kurz": "Die Kinder hören Schneewittchen, bauen die Schauplätze aus Krepppapier und erzählen als Figur oder Ding, was sie dort gesehen haben.",
+ "klasse": "1",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Die Perspektive einer Figur oder eines Dings aus einem Märchen einnehmen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "selbst"
+   ],
+   "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+   "quelle": {
+    "id": "kmk-d-tm3",
+    "t": "nehmen die Perspektive einer literarischen Figur ein"
+   }
+  },
+  "grobziel2": "Gedanken und Gefühle zu einem Märchen aus der Ich-Sicht mündlich mitteilen",
+  "grobMeta2": {
+   "th": [
+    "selbst",
+    "sozial"
+   ],
+   "kb": "Sprechen",
+   "quelle": {
+    "id": "th10-d-6",
+    "t": "Gedanken und Gefühle zu Texten mitteilen"
+   }
+  },
+  "kinderziel": "Heute sind wir Dinge und Figuren aus Schneewittchen und erzählen, was wir gesehen haben.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Hören des Märchens und mit dem Bodenbild",
+     "mass": "in der richtigen Reihenfolge",
+     "inhalt": "die drei Orte der Handlung",
+     "op": "nennen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+    "diff": {
+     "an": true,
+     "basis": "indem sie auf die passende Farbe zeigen und den Ort benennen",
+     "erw": "indem sie zu jedem Ort ein Ereignis sagen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit dem eigenen Bild",
+     "mass": "am passenden Ort",
+     "inhalt": "ihre Figur oder ihr Ding in die Handlung",
+     "op": "einordnen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+    "diff": {
+     "an": true,
+     "basis": "mit Hilfe der Ortsnachbarn und der Farbe der Bahn",
+     "erw": "und begründen, an welcher Stelle der Geschichte es vorkommt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit einem Satzanfang",
+     "mass": "in ganzen Sätzen aus der Ich-Sicht",
+     "inhalt": "vom Märchen",
+     "op": "erzählen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "II",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "mit einem Satz nach dem Muster „Ich bin … und ich stehe …“",
+     "erw": "mit mehreren Sätzen nur darüber, was ihr Ding sehen oder hören konnte"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Erzählen der anderen",
+     "mass": "an einem Beispiel",
+     "inhalt": "",
+     "op": "entscheiden",
+     "nach": "ob ein Ding etwas aus der Geschichte wissen kann"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "III",
+    "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+    "diff": {
+     "an": true,
+     "basis": "indem sie mit Daumenzeichen entscheiden, ob ein Ding etwas wissen kann",
+     "erw": "indem sie erklären, was ihr Ding nicht wissen kann und warum"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Ankommen: Welches Märchen ist das?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vorlesen",
+     "Brainstorming"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Liest nur die ersten drei Sätze vor (Text in den Notizen) und hält inne: „Kennt ihr diese Geschichte? Behaltet den Namen noch still für euch und nickt.“\nLiest bis zu den drei roten Tropfen weiter: „Wer ist es?“\nSammelt ungeordnet: „Was wisst ihr noch? Wer kommt vor?“\nSagt: „Heute hören wir es genau, und dann dürft ihr selbst in das Märchen hineingehen.“",
+    "kinder": "Hören und nicken, wer die Geschichte kennt.\nRufen: „Schneewittchen!“\nNennen: Spiegel, Zwerge, Apfel, böse Königin, und erzählen Bruchstücke, auch aus Filmen.\nSind gespannt, was sie tun werden.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Vorlesetext in den Notizen"
+     }
+    ],
+    "kommentar": "Die Erkennungsfrage holt Vorwissen ab, auch das aus Filmen. Das Sammeln zeigt, was die Kinder wissen und was beim Vorlesen neu sein wird.",
+    "kommentarAp": "Ein Rätsel am Anfang macht neugierig. Jedes Kind darf etwas beitragen, richtig oder falsch wird nicht gewertet."
+   },
+   {
+    "phase": "Vorlesen: Der Weg wird ausgerollt",
+    "min": 18,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vorlesen",
+     "Stummer Impuls"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Liest das Märchen langsam mit leiser Musik, die Kinder sitzen um eine freie Fläche.\nRollt beim Beginn jedes Teils wortlos die Bahn aus: gelb für das Schloss, grün für den Wald, braun für das Zwergenhaus. Klebt die Enden fest.\nHält nach jedem Teil an: „Wo sind wir? Wie fühlt es sich hier an?“\nZeigt am Ende auf die Bahnen: „Erzählt den Weg. Wo begann er?“",
+    "kinder": "Hören zu und sehen den Weg entstehen.\nBeschreiben Schloss, Wald und Zwergenhaus, etwa: „Im Wald ist es dunkel und unheimlich.“\nZeigen nacheinander auf gelb, grün, braun und nennen ein Ereignis.\nManche sprechen die Formel „Spieglein, Spieglein an der Wand“ mit.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je 1 Rolle Krepppapier gelb, grün, braun, Klebeband, leise Instrumentalmusik"
+     }
+    ],
+    "kommentar": "Die drei Farbbahnen ordnen die Handlung räumlich. Die Kinder sehen, dass die Geschichte Orte hat, zwischen denen die Figuren wandern.",
+    "kommentarAp": "Ausrollen statt Erklären hält die Aufmerksamkeit. Zwischenfragen geben Luft und lassen Gefühle zu Wort kommen."
+   },
+   {
+    "phase": "Malen: Ich werde ein Ding",
+    "min": 18,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Zeigt die 24 Karten und gibt jedem Kind eine: „Das bist du heute.“ Liest das Wort vor und lässt es zeigen.\nSagt: „Male dein Ding groß. Überlege: Was hat es gesehen?“\nFragt jedes Kind einzeln: „Wo im Märchen bist du?“\nLegt für schnelle Kinder die Zusatzkarten aus: Die Tür, Der Ast.",
+    "kinder": "Bekommen ihre Karte, sagen den Namen nach und suchen die Farbe.\nMalen Figur oder Ding auf die Karte.\nÜberlegen mit dem Sitznachbarn, was ihr Ding im Märchen gesehen oder gehört hat.\nLegen die fertige Karte auf die passende Bahn und setzen sich dazu.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "24 Karten A5 mit je einem Wort (Liste in den Notizen), Wachsmalstifte"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Das Malen verbindet das Kind mit einem Ding. Wer lange hinschaut, findet Einzelheiten, die es später erzählen kann.",
+    "kommentarAp": "Alle haben eine eigene Aufgabe und eine Rolle von gleichem Wert. Malen ist auch für Kinder mit wenig Deutsch ein sicherer Start.",
+    "auftrag": [
+     "14 Minuten",
+     "Male dein Ding und lege es an seinen Ort.",
+     "Allein, flüstern mit dem Nachbarn",
+     "Farbe der Bahn, Wort auf der Karte",
+     "Fertig, wenn dein Bild auf seiner Bahn liegt.",
+     "Die Nachbarn auf der Bahn sehen sich an: Passt das zum Ort?",
+     "Dein Ding aus Schneewittchen"
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Durch den Märchenwald",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [],
+    "lehrer": "Erzählt: „Schneewittchen läuft über spitze Steine, die Zwerge stapfen heim, die Königin schleicht.“",
+    "kinder": "Laufen auf Zehen, stapfen schwer und schleichen auf der Stelle.",
+    "medien": [],
+    "kommentar": "Die Bewegungen wiederholen den Ablauf des Märchens mit dem Körper.",
+    "kommentarAp": "Nach langem Sitzen und Malen löst die Bewegung die Spannung."
+   },
+   {
+    "phase": "Üben: Ich bin …",
+    "min": 14,
+    "soz": [
+     "pa",
+     "ga"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Vormachen",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Setzt sich an die gelbe Bahn: „Ich bin die Wiege. Ich habe gesehen, wie ein Kind in mir schlief. Schwarz waren seine Haare.“\nFragt: „Weiß die Wiege, was der Jäger im Wald getan hat?“\nLässt Paare auf jeder Bahn einander erzählen, Satzanfänge: „Ich bin …“, „Ich stehe …“, „Ich habe gesehen …“, „Ich habe gehört …“.\nGeht von Bahn zu Bahn, lässt jede Gruppe ihre acht Bilder in der Reihenfolge der Geschichte legen.",
+    "kinder": "Schauen beim Vormachen zu.\nEntscheiden: „Nein, die Wiege war nicht im Wald.“\nErzählen dem Partner, dann wechseln sie.\nBasis: sagt einen Satz zum Ort. Erweitert: erzählt nur, was das Ding sehen oder hören konnte, und sagt: „Das weiß ich nicht, weil …“\nLegen mit der Ortsgruppe die Reihenfolge fest und zählen sich von 1 bis 8 ab.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "die bemalten Karten auf den Bahnen"
+     }
+    ],
+    "kommentar": "Das Vormachen liefert das Muster. Die Frage nach der Wiege führt früh zu der Einsicht, dass jede Erzählstimme nur einen Ausschnitt kennt.",
+    "kommentarAp": "Zu zweit üben nimmt die Scheu. Wer unsicher ist, hat den Satzanfang und den Partner als Halt.",
+    "auftrag": [
+     "12 Minuten",
+     "Erzähle als dein Ding, dein Partner hört zu, dann wechseln.",
+     "Zu zweit auf eurer Bahn",
+     "Satzanfänge, die Lehrkraft macht es vor",
+     "Fertig, wenn beide erzählt haben und eure Bahn abgezählt ist.",
+     "Dein Partner prüft: Konnte dein Ding das sehen?",
+     "Ich bin …"
+    ]
+   },
+   {
+    "phase": "Erzählweg: Die Landschaft spricht",
+    "min": 19,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Präsentation",
+     "Erzählen"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Sagt: „Wir gehen den Weg in der Geschichte: erst das Schloss, dann der Wald, dann die Zwerge.“\nEröffnet mit „Es war einmal“ und gibt das Wort an die Nummer 1 der gelben Bahn.\nFragt nach jeder Bahn: „Welches Ding hat etwas erzählt, was die anderen nicht wissen?“ Lässt danach alle einmal aufstehen und sich strecken.\nHebt Prinz, Pferd und Hochzeitstorte für den Schluss auf: Sie erzählen erst nach der braunen Bahn und beschließen so das Märchen.",
+    "kinder": "Sitzen rund um das Bodenbild.\nHalten nacheinander ihr Bild hoch und erzählen.\nDie anderen hören zu und vergleichen, was ihr eigenes Ding wusste.\nSagen zum Beispiel: „Die Eule weiß nicht, was im Schloss war.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "das Bodenbild mit 24 Karten"
+     }
+    ],
+    "kommentar": "Aus 24 Sichten entsteht die ganze Geschichte. Die Unterschiede zeigen, dass dieselbe Handlung je nach Stimme anders aussieht.",
+    "kommentarAp": "Jedes Kind ist einmal im Mittelpunkt. Wer nicht sprechen möchte, hält sein Bild hoch, die Lehrkraft sagt einen Satz dazu."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Fragt: „Der Spiegel und das Bettchen erzählen. Wer weiß mehr über die Königin?“\nFragt weiter: „Was habt ihr heute Neues über Schneewittchen erfahren?“\nLässt mit dem Daumen einschätzen: „Ich konnte wie mein Ding erzählen.“\nFotografiert die Landschaft für das Klassenbuch.",
+    "kinder": "Vergleichen: „Der Spiegel, er war immer bei ihr.“\nNennen Einzelheiten, die sie zuerst nicht bemerkt hatten.\nZeigen mit dem Daumen.\nRäumen die Bahnen und Bilder behutsam ein.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Bodenbild, Fotoapparat oder Tablet der Lehrkraft"
+     }
+    ],
+    "kommentar": "Der Vergleich zweier Dinge bündelt die Einsicht der Stunde an einem greifbaren Fall.",
+    "kommentarAp": "Das Foto würdigt die gemeinsame Landschaft. Ein ruhiger Ausklang nimmt dem Märchen die Aufregung."
+   }
+  ],
+  "material": "Krepppapier: je 1 Rolle gelb, grün, braun; Klebeband\n24 Karten A5, mit dickem Stift beschriftet (Liste in den Notizen), dazu 2 Zusatzkarten: Die Tür (braun), Der Ast (grün)\nWachsmalstifte für 24 Kinder\nVorlesetext in den Notizen, leise Instrumentalmusik\nFotoapparat oder Tablet, Timer",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Dieselbe Märchenhandlung sieht anders aus, je nachdem, wer sie erzählt.\n– Die Kinder suchen keine Märchenmerkmale, sie gehen in die Geschichte hinein. „Es war einmal“ und die Schlussformel dürfen sie benutzen.\n\nText zum Vorlesen (eigene kurze Nacherzählung; wer die Grimm-Fassung „Sneewittchen“ vorlesen möchte, besorgt ein Buch und prüft die Karten)\nTeil 1: Im Schloss (gelbe Bahn)\nEs war einmal eine Königin. Sie saß am Fenster und nähte. Draußen fiel Schnee. Da stach sie sich mit der Nadel in den Finger. Drei rote Tropfen fielen in den Schnee. Die Königin wünschte sich ein Kind: so weiß wie Schnee, so rot wie Blut und so schwarzhaarig wie das Holz am Fenster. Bald lag ein Mädchen in der Wiege und hieß Schneewittchen. Doch die gute Königin starb. Der König heiratete eine stolze Frau. Sie trug eine goldene Krone und fragte jeden Tag ihren Spiegel: „Spieglein, Spieglein an der Wand, wer ist die Schönste im ganzen Land?“ Eines Tages sagte der Spiegel: „Schneewittchen ist tausendmal schöner als du.“ Da wurde die Königin gelb und grün vor Neid. Sie rief den Jäger: „Bring das Kind in den Wald. Es soll nie wiederkommen!“\nTeil 2: Im Wald (grüne Bahn)\nDer Jäger führte Schneewittchen unter die hohen Bäume. Er hatte Mitleid und ließ das Kind laufen. Schneewittchen lief über spitze Steine und durch Dornen. Ein Reh sprang vorbei. Eine Eule schaute von ihrem Ast herab. Als es Abend wurde, sah Schneewittchen ein kleines Haus.\nTeil 3: Bei den Zwergen (braune Bahn)\nIm Haus stand ein Tisch mit sieben Tellern, an der Wand standen sieben Bettchen. Schneewittchen aß ein wenig und schlief ein. Am Abend kamen die sieben Zwerge und zündeten ihre Lampen an. „Du darfst bleiben“, sagten sie. „Aber lass niemanden herein!“ Doch der Spiegel verriet alles. Dreimal verkleidete sich die böse Königin und klopfte an die Tür. Beim ersten Mal schnürte sie Schneewittchen mit einem Band so fest, dass es umfiel. Die Zwerge schnitten das Band durch. Beim zweiten Mal steckte sie ihm einen giftigen Kamm ins Haar. Die Zwerge zogen ihn heraus. Beim dritten Mal brachte sie einen rotbackigen Apfel. Schneewittchen biss hinein und fiel um. Diesmal konnten die Zwerge nicht helfen. Sie legten Schneewittchen in einen Sarg aus Glas.\nSchluss (erst im Wald, dann im Schloss)\nEines Tages ritt ein Prinz auf seinem Pferd durch den Wald. Seine Diener trugen den Sarg fort, stolperten, und das Apfelstück rutschte aus Schneewittchens Hals. Es schlug die Augen auf. Im Schloss feierten sie Hochzeit mit einer großen Torte. Die böse Königin lief davon und wurde nie mehr gesehen. Und wenn sie nicht gestorben sind, dann leben sie noch heute.\n\nKarten (je ein Wort, Farbe wie die Bahn)\n– Gelb, Schloss: Ein Fenster, Die Nähnadel, Die gute Königin, Die Wiege, Die böse Königin, Der Spiegel, Die Krone, Die Hochzeitstorte\n– Grün, Wald: Der Jäger, Schneewittchen, Ein Baum, Die Eule, Das Reh, Ein spitzer Stein, Der Prinz, Das Pferd\n– Braun, Zwergenhaus: Ein Zwerg, Der Tisch mit sieben Tellern, Ein Bettchen, Die Lampe, Das Band, Der Kamm, Der Apfel, Der Glassarg\n\nBeispiele zum Erzählen\n– „Ich bin der Spiegel. Ich hänge im Schloss. Ich habe gehört, wie die Königin jeden Tag fragte.“ Er weiß nicht, was der Jäger im Wald tat.\n– „Ich bin die Eule. Ich sitze im Wald. Ich habe ein Mädchen rennen sehen.“ Sie weiß nicht, warum es wegläuft.\n\nDifferenzierung\n– Basis: ein Satz „Ich bin … und ich stehe …“, Partner oder Lehrkraft flüstert den Anfang vor. Passende Karten: Fenster, Baum, Tisch, Bettchen.\n– Erweitert: nur Gesehenes und Gehörtes erzählen und begründen, was das Ding nicht wissen kann. Passende Karten: Spiegel, Jäger, Zwerg, Apfel.\n– Sprache: Wiege, Kamm, Sarg, Jäger mit Bild oder Gegenstand zeigen. Familiensprachen sind willkommen.\n– Reihenfolge beim Erzählen: Schloss ohne Torte, Wald ohne Prinz und Pferd, Zwergenhaus, zum Schluss Prinz, Pferd, Torte.\n– Mehr als 24 Kinder: Zusatzkarten ausgeben. Weniger: Karten weglassen, deren Sätze die Lehrkraft spricht.\n\nWenn die Zeit knapp wird\n– Das Partnerüben entfällt, die Lehrkraft macht zwei Beispiele vor. Jede Bahn erzählt nur drei Stimmen, die übrigen nennen ihr Ding.\n\nEinfühlung\n– Das Märchen handelt von Neid, Verlassenwerden und Tod. Beunruhigte Kinder wählen ein freundliches Ding und dürfen nah bei der Lehrkraft sitzen.",
+  "sachanalyse": "Schneewittchen im Unterricht\n– Die ersten Sätze genügen, damit Kinder das Märchen erkennen und die Handlung gemeinsam zusammentragen [[richter05 116–119]]\n– Für jeden Handlungsort kann beim Vorlesen mit leiser Musik Krepppapier ausgerollt werden [[richter05 116–119]]\n– Die Kinder malen eine Figur oder einen Gegenstand, legen das Bild an den Ort und erzählen aus dessen Sicht [[richter05 116–119]]\n– Ältere Grundschulkinder erzählen die ganze Geschichte aus der Sicht ihrer Figur, nur so weit, wie diese sie wissen kann [[richter05 116–119]]\nMärchen erzählen\n– Erzählen knüpft an die vertraute Mündlichkeit an und führt zu den Büchern [[wardetzky09 320–321]]\n– Mehrere Bilderbücher zum selben Märchen lassen sich vergleichen, moderne Ausgaben arbeiten oft mit Verfremdung und Symbolen [[spin10 220]]\n– Erzählen und Vorlesen bahnen Perspektivübernahme an, unabhängig von der Lesefähigkeit [[richter05 116]]\n– An altertümlichen Wörtern erleben Kinder, dass Literatur eine Geschichte hat [[spin06ll 8]]\nKinder und Märchen\n– Viele Kinder begegnen Märchen zuerst im Film, deshalb steht das literarische Märchen im Mittelpunkt [[richter05 113]]",
+  "lernvoraussetzungen": "Die Kinder hören einer längeren vorgelesenen Geschichte mit Pausen zu. Sie malen Menschen und Dinge erkennbar und sprechen kurze Sätze mit „Ich“. Märchenfiguren sind vielen aus Büchern, Hörspielen oder Filmen bekannt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "einer Geschichte mit Unterbrechungen zuhören",
+     "kb": "selbst",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "kurze Sätze in der Ich-Form sprechen",
+     "kb": "sach",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "eine Figur oder ein Ding erkennbar malen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "zwischen eigener Sicht und der Sicht eines anderen unterscheiden",
+     "kb": "sach",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Jede Figur weiß alles, was in der Geschichte geschieht."
+    },
+    {
+     "t": "Die Filmfassung wird für das eigentliche Märchen gehalten.",
+     "b": [
+      "richter05",
+      "113"
+     ]
+    },
+    {
+     "t": "Ein Ding kann nichts erzählen, weil es nicht lebt."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Basis-Karten mit ortsfesten Dingen und Satzanfang",
+     "art": "diff"
+    },
+    {
+     "t": "Kinder mit Erzählfreude bekommen Karten mit viel Wissen",
+     "art": "diff"
+    },
+    {
+     "t": "Seltene Wörter mit Gegenständen oder Bildern klären",
+     "art": "sprache"
+    },
+    {
+     "t": "Karten beschriften, Bahnen und freie Bodenfläche vorbereiten",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können beim Hören des Märchens und mit dem Bodenbild in der richtigen Reihenfolge die drei Orte der Handlung nennen.",
+   "Die Schülerinnen und Schüler können mit dem eigenen Bild am passenden Ort ihre Figur oder ihr Ding in die Handlung einordnen.",
+   "Die Schülerinnen und Schüler können mit einem Satzanfang in ganzen Sätzen aus der Ich-Sicht vom Märchen erzählen.",
+   "Die Schülerinnen und Schüler können beim Erzählen der anderen an einem Beispiel entscheiden, ob ein Ding etwas aus der Geschichte wissen kann."
+  ]
+ },
+ "blaetter": []
+}

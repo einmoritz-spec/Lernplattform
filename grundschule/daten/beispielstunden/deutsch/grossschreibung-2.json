@@ -1,0 +1,377 @@
+{
+ "thema": "deutsch/grossschreibung",
+ "titel": "Erst hüpfe ich, dann ist es das Hüpfen: Verben werden groß",
+ "kurz": "Im Pantomime-Spiel bilden Teams Sätze mit gezogenen Verben und beweisen durch Erweitern, ob das Verb groß- oder kleingeschrieben wird.",
+ "klasse": "4",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Rechtschreibregeln zur Großschreibung auf Verben anwenden, die als Nomen gebraucht werden",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Schreiben",
+   "quelle": {
+    "id": "th26-d-11",
+    "t": "Rechtschreibregeln anwenden"
+   }
+  },
+  "grobziel2": "In Rechtschreibgesprächen über Groß- und Kleinschreibung sprechen und Urteile begründen",
+  "grobMeta2": {
+   "th": [
+    "methode",
+    "sozial"
+   ],
+   "kb": "Sprechen",
+   "quelle": {
+    "id": "th26-d-11",
+    "t": "Rechtschreibgespräche unter Anleitung führen und über orthografische Phänomene sprechen"
+   }
+  },
+  "kinderziel": "Heute beweisen wir, wann aus dem Tun eine Sache mit großem Anfang wird.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in selbst gesprochenen und gespielten Sätzen",
+     "mass": "sicher",
+     "inhalt": "die Großschreibung oder Kleinschreibung eines Verbs",
+     "op": "bestimmen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "kb": "Schreiben",
+    "diff": {
+     "an": true,
+     "basis": "bei Sätzen mit „du“, „wir“, „beim“ und „zum“ mit den Satzrahmen",
+     "erw": "auch bei Sätzen ohne Signalwort von den Profikarten"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit der Erweiterungsprobe",
+     "mass": "nachvollziehbar",
+     "inhalt": "die Entscheidung für groß oder klein",
+     "op": "begründen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "III",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "mit den Probekarten „wild“ und „laut“ zum Dazusetzen",
+     "erw": "mit selbst gewähltem Attribut, auch wenn kein Signalwort da ist"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Aufschreiben eigener Satzpaare",
+     "mass": "richtig",
+     "inhalt": "Signalwort und Anfangsbuchstaben",
+     "op": "markieren"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "I",
+    "kb": "Schreiben",
+    "diff": {
+     "an": true,
+     "basis": "bei zwei Satzpaaren mit den Wörtern von der Tafel",
+     "erw": "bei zwei eigenen Satzpaaren, eines davon ohne „das“, „beim“ oder „zum“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "im Spielgespräch mit dem Gegnerteam",
+     "mass": "sachlich",
+     "inhalt": "das Urteil über ein Wort",
+     "op": "erklären"
+    },
+    "th": [
+     "sozial"
+    ],
+    "ab": "II",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satz „Groß, weil ‚beim‘ davorsteht.“",
+     "erw": "mit „Das geht auch ohne Signalwort, denn …“"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Ein Wort, zwei Schreibweisen",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Rollenspiel",
+     "Stummer Impuls"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Bittet ein Kind: „Hüpf einmal.“ und fragt die Klasse: „Was macht Lio gerade? Sprich mit ‚du‘.“\nBittet: „Hüpf weiter und erzähl uns dabei die Zahl 17 rückwärts bis 14.“ Fragt: „Was passiert beim …?“\nSchreibt schweigend in Großbuchstaben an: DU HÜPFST. und BEIM HÜPFEN WACKELT DIE STIMME.\nFragt: „In beiden Sätzen steckt hüpfen. Schreibt man es beide Male gleich?“",
+    "kinder": "Rufen: „Du hüpfst.“\nBeobachten und ergänzen: „Beim Hüpfen wackelt die Stimme.“\nVermuten: „Hüpfen ist ein Tunwort, also klein.“ oder „Im zweiten Satz ist es vielleicht groß.“\nZeigen mit dem Daumen, was sie vermuten.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel"
+     },
+     {
+      "typ": "frei",
+      "name": "ein Kind mit Platz zum Hüpfen"
+     }
+    ],
+    "kommentar": "Das Verb ist als Tunwort bekannt. Der zweite Satz bringt die feste Regel „Tunwörter schreibt man klein“ ins Wanken, ohne sie schon aufzulösen.",
+    "kommentarAp": "Bewegung und Komik holen alle ab. Vermutungen werden per Daumen gesammelt, niemand muss sich festlegen und verteidigen."
+   },
+   {
+    "phase": "Erarbeitung: Die Probe am Satz",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Tafelbild entwickeln",
+     "Vormachen"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Zieht zwei Spalten: „klein: jemand tut es“ und „groß: es ist eine Sache geworden“.\nSetzt die Probekarte „wild“ dazu: „BEIM WILDEN HÜPFEN. Was ist mit ‚wild‘ passiert?“\nSetzt sie zum anderen Satz: „DU HÜPFST WILD.“\nSchreibt beide Sätze richtig auf, kreist „beim“ ein: „Darin steckt ‚bei dem‘.“\nErgänzt zwei Sätze: „Das Hüpfen macht Spaß.“, „Zum Hüpfen brauche ich Platz.“",
+    "kinder": "Sprechen die Sätze mit „wild“ und hören den Unterschied.\nStellen fest: „Beim ersten sagt man wilden, da steht es davor. Bei du hüpfst bleibt es wild und steht dahinter.“\nFinden die Begleiter „das“, „beim“, „zum“.\nOrdnen die neuen Sätze der Spalte „groß“ zu.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel"
+     },
+     {
+      "typ": "frei",
+      "name": "Probekarten „wild“ und „laut“"
+     }
+    ],
+    "kommentar": "Die Erweiterung liefert einen Beweis, die Signalwörter nur einen Hinweis. Beides steht nebeneinander an der Tafel, damit die Kinder im Spiel nachschauen können.",
+    "kommentarAp": "Die Kinder sprechen jede Probe im Chor, so probiert auch mit, wer sich allein nicht meldet."
+   },
+   {
+    "phase": "Spielphase: Vorspielen und urteilen",
+    "min": 14,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Lernspiel",
+     "Rollenspiel"
+    ],
+    "tz": [
+     1,
+     2,
+     4
+    ],
+    "lehrer": "Setzt je zwei Paare als Teams an einen der sechs Spieltische und teilt Kartenstapel, „groß“- und „klein“-Schild aus.\nSpielt eine Runde vor: Verbkarte und Signalkarte ziehen, Satz erfinden, spielen, sprechen. Das andere Team berät, hebt ein Schild und macht die Probe.\nSagt: „Punkt gibt es nur mit Beweis.“\nLegt Teams, die nach acht Runden fertig sind, die Profikarten hin.\nHört zu und fragt: „Wo passt dein Wort mit ‚wild‘ oder ‚laut‘ davor?“",
+    "kinder": "Team A zieht, berät leise, spielt die Handlung und spricht den Satz, zum Beispiel „Das Gähnen steckt an.“\nTeam B flüstert, hebt „groß“ oder „klein“ und beweist: „das müde Gähnen“.\nTeam A prüft, dann wird getauscht.\nSchnelle Tische entscheiden bei den Profikarten die Schreibung und schreiben das Wort richtig auf.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "6 Kartensätze mit je 8 Verb- und 8 Signalkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "6-mal Schilder „groß“ und „klein“"
+     },
+     {
+      "typ": "frei",
+      "name": "Profikarten"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     },
+     {
+      "typ": "werkz",
+      "ref": "laut",
+      "name": "Lautstärke-Anzeige"
+     }
+    ],
+    "kommentar": "Die Kinder erzeugen den Satz selbst, denn erst im Satz entscheidet sich die Schreibung. Das Gegenteam muss beweisen, nicht raten.",
+    "kommentarAp": "Im Zweierteam spielt und berät jedes Kind in jeder Runde. Der Wettkampf bleibt freundlich, weil auch das andere Team beim Beweis helfen darf.",
+    "auftrag": [
+     "14 Minuten",
+     "Zieht zwei Karten, bildet einen Satz, spielt ihn und lasst das andere Team groß oder klein beweisen.",
+     "Zwei Paare an einem Tisch, immer abwechselnd",
+     "Tafel mit den zwei Spalten, Probekarten „wild“, „laut“",
+     "Fertig, wenn alle acht Verbkarten gespielt sind.",
+     "Das spielende Team prüft den Beweis an der Tafel.",
+     "Kartenstapel, zwei Schilder"
+    ]
+   },
+   {
+    "phase": "Schreibphase: Unsere Satzpaare",
+    "min": 8,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Hefteintrag",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Schreibt die Überschrift an: „Klein beim Tun, groß als Sache“.\nSagt: „Schreibt zwei Satzpaare mit Wörtern aus eurem Spiel: einmal mit du oder wir, einmal mit das, beim oder zum.“\nMacht ein Paar vor und markiert: Signalwort einkreisen, Anfangsbuchstaben des Verbs farbig unterstreichen.\nGeht herum und lässt bei einem Paar die Probe flüstern.",
+    "kinder": "Schreiben zum Beispiel: „Wir lachen. Beim Lachen wackelt mein Bauch.“\nKreisen „beim“ ein und unterstreichen l und L.\nTauschen die Hefte mit dem Nachbarkind, das eine Probe macht und einen Punkt daneben setzt.\nSchnelle schreiben einen Satz ohne Signalwort: „Lautes Lachen steckt an.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Heft, Bleistift, ein Buntstift"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel mit Musterpaar"
+     }
+    ],
+    "kommentar": "Das Satzpaar stellt dasselbe Wort in zwei Rollen nebeneinander. Das Markieren hält fest, woran man die Entscheidung trifft.",
+    "kommentarAp": "Eigene Sätze aus dem Spiel machen den Eintrag persönlich. Die Kontrolle zu zweit ersetzt die lange Korrektur vorn.",
+    "auftrag": [
+     "8 Minuten",
+     "Schreibt zwei Satzpaare mit demselben Verb und markiert.",
+     "Allein, dann Heftetausch",
+     "Musterpaar und Signalwörter an der Tafel",
+     "Fertig, wenn vier Sätze markiert sind.",
+     "Das Nachbarkind macht bei einem großen Wort die Probe.",
+     "Heft, Buntstift"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Liest fünf Sätze vor. Bei „groß“ stehen die Kinder auf, bei „klein“ machen sie sich am Platz klein. Wort jeweils vorher nennen.\nFragt: „Jemand fragt dich: Schreibt man tanzen groß? Was antwortest du?“\nSchreibt den Merksatz mit den Kindern an.\nLässt einschätzen: „Ich kann beweisen, wann ein Verb großgeschrieben wird.“",
+    "kinder": "Entscheiden mit dem Körper und begründen bei zwei Sätzen.\nAntworten: „Das kommt auf den Satz an.“\nFormulieren: „Ein Verb wird großgeschrieben, wenn es im Satz wie ein Nomen gebraucht wird.“\nZeigen den Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "fünf Sätze aus den Notizen"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel"
+     }
+    ],
+    "kommentar": "Die Frage ohne Satz zeigt, ob die Kernidee angekommen ist: Die Wortliste allein reicht nicht.",
+    "kommentarAp": "Aufstehen und Kleinmachen gibt nach dem Schreiben Bewegung. Fehler sind hier harmlos und werden sofort gemeinsam geklärt."
+   }
+  ],
+  "material": "Tafel; Probekarten (groß, DIN A5): „wild“, „laut“\n6 Kartensätze, je 8 Verbkarten: hüpfen, lachen, gähnen, winken, schleichen, klatschen, summen, niesen (in Großbuchstaben: HÜPFEN …)\nJe Kartensatz 8 Signalkarten in Großbuchstaben: 2× DU, 2× WIR, 2× DAS, 1× BEIM, 1× ZUM\n6× zwei Schilder „groß“ und „klein“\n6 Profikarten für schnelle Tische und Erweitert (Text in den Notizen)\nFür Basis je Tisch 1 Satzrahmen-Karte (Text in den Notizen)\nHeft, Bleistift, ein Buntstift je Kind\nWerkzeuge der App: Timer, Lautstärke-Anzeige",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Ob ein Verb großgeschrieben wird, entscheidet der Satz. Als Nomen gebraucht, bekommt es Begleiter oder lässt sich davor erweitern.\n– Karten stehen in Großbuchstaben, damit sie die Schreibung nicht verraten.\n– Signalwörter sind Hinweise, der Beweis ist die Erweiterung. „Zum“ und „beim“ enthalten einen Artikel.\n\nSatzrahmen-Karte (Basis)\n– Du … gern. / Wir … zusammen.\n– Das … macht Spaß. / Beim … werde ich warm. / Zum … brauche ich Platz.\n– Passt ein Rahmen nicht (etwa niesen), darf der Satz geändert werden: „Beim Niesen halte ich den Arm vor.“\n\nProfikarte (in Großbuchstaben): Groß oder klein?\n– 1 LAUTES RUFEN STÖRT. (Rufen groß: „lautes“ steht davor)\n– 2 ICH WILL LAUT RUFEN. (rufen klein)\n– 3 SINGEN MACHT FROH. (Singen groß: fröhliches Singen macht froh)\n– 4 MIA KANN SCHÖN SINGEN. (singen klein)\n– 5 LEISES FLÜSTERN IST ERLAUBT. (Flüstern groß)\n\nSätze für die Reflexion (Wort, Satz, Lösung)\n– tanzen: „Wir tanzen im Kreis.“ klein\n– tanzen: „Beim Tanzen wird mir warm.“ groß\n– bellen: „Das Bellen weckt Oma.“ groß\n– bellen: „Der Hund will bellen.“ klein\n– kichern: „Leises Kichern ist zu hören.“ groß\n\nMerksatz\n– Ein Verb wird großgeschrieben, wenn es im Satz als Nomen gebraucht wird. Hinweise sind „das, beim, zum“ oder ein Wort davor wie „lautes“.\n\nDifferenzierung\n– Basis: Satzrahmen-Karte und Probekarten „wild“ und „laut“ in der Hand, Satzpaare mit Wörtern von der Tafel.\n– Erweitert: hält die Profikarte, entscheidet Sätze ohne Signalwort und erklärt sie dem Team.\n\nWenn die Zeit knapp wird\n– Spiel nach sechs Runden beenden, nur ein Satzpaar ins Heft.\n\nSicherheit\n– Zum Spielen Stühle anschieben. Hüpfen und Schleichen nur auf der Stelle oder neben dem eigenen Tisch.",
+  "sachanalyse": "Verben in der Rolle eines Nomens\n– Wörter anderer Wortarten werden großgeschrieben, wenn sie als Nomen gebraucht werden, wie in: Das Lesen fällt mir schwer [[rdrreg]]\n– Erkennbar ist das an Artikel, Pronomen oder Zahlwort davor, etwa das Laufen oder beim Spielen, oder an einem Attribut [[rdrreg]]\n– Die Wortart entscheidet sich nach der Funktion im Satz: Das Verb gehen kann in beim Gehen als Nomen dienen [[hgr 10]]\n– Auch beim Laufen beginnt das Wort einer anderen Wortart groß, der Satz „Großgeschriebene Wörter sind Nomen“ erklärt das nicht [[roeber15 296]]\nBeweisen statt raten\n– Erweiterbare Kerne von Nominalgruppen werden großgeschrieben: das Laufen lässt sich zu das schnelle Laufen erweitern [[hgr 10]]\n– Die Artikelprobe ist schwer, weil es auch versteckte Artikel wie in beim gibt [[hgr 10]]\n– Bleibt ein Testwort wie schön unverändert, wird das folgende Wort kleingeschrieben [[betzdroll20 99]]\nLernen\n– Zweitklässler, die über die Nominalgruppe lernten, waren bei Wörtern wie das Laufen besser, ihre Lehrkräfte waren dafür geschult [[betzdroll20 99]]\n– Abstrakta und Nominalisierungen bleiben bei schwächeren Kindern lange fehleranfällig [[betzdroll20 96]]\n– Proben setzen beim Kind bereits eine Vorstellung von Wortarten voraus [[hgr 11]]",
+  "lernvoraussetzungen": "Die Kinder kennen Verben und Nomen, schreiben Nomen mit Artikel groß und bilden Personalformen. Die Erweiterung einer Wortgruppe mit einem Adjektiv haben sie schon gehört oder lernen sie am Tafelbeispiel.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Verben als Wörter für Tätigkeiten erkennbar zuordnen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "vor ein Nomen ein passendes Adjektiv setzen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "kurze Sätze richtig ins Heft schreiben",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "im Team leise beraten und das Sprechen abwechseln",
+     "kb": "selbst",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Ein Tunwort wird immer kleingeschrieben."
+    },
+    {
+     "t": "Großgeschrieben wird nur, was man anfassen kann."
+    },
+    {
+     "t": "Nach „zum“ oder „beim“ wird klein geschrieben, weil kein „der, die, das“ zu sehen ist."
+    },
+    {
+     "t": "Ein Signalwort irgendwo im Satz macht jedes Verb groß."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Satzrahmen-Karte und Probekarten für Basis",
+     "art": "diff"
+    },
+    {
+     "t": "Profikarten mit Sätzen ohne Signalwort für Erweitert",
+     "art": "diff"
+    },
+    {
+     "t": "Schwierige Verben wie schleichen und summen vormachen",
+     "art": "sprache"
+    },
+    {
+     "t": "Kartensätze vorher schneiden und je Tisch in eine Tüte packen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können in selbst gesprochenen und gespielten Sätzen sicher die Großschreibung oder Kleinschreibung eines Verbs bestimmen.",
+   "Die Schülerinnen und Schüler können mit der Erweiterungsprobe nachvollziehbar die Entscheidung für groß oder klein begründen.",
+   "Die Schülerinnen und Schüler können beim Aufschreiben eigener Satzpaare richtig Signalwort und Anfangsbuchstaben markieren.",
+   "Die Schülerinnen und Schüler können im Spielgespräch mit dem Gegnerteam sachlich das Urteil über ein Wort erklären."
+  ]
+ },
+ "blaetter": []
+}

@@ -1,0 +1,509 @@
+{
+ "thema": "deutsch/vorlesen",
+ "titel": "Große lesen den Kleinen vor und fragen mittendrin",
+ "kurz": "Lesepaten aus Klasse 4 üben ein Bilderbuch, planen Fragen auf einem Lesezeichen und lesen zwei Erstklässlern im Gespräch vor.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Übung",
+ "plan": {
+  "grobziel": "Einen geübten Text verständlich und sinngestaltend für bestimmte Zuhörende vorlesen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+   "quelle": {
+    "id": "th26-d-praesentieren",
+    "t": "einen selbst gewählten, altersgerechten Text nach Vorbereitung verständlich, flüssig und sinngestaltend vorlesen"
+   }
+  },
+  "grobziel2": "Sich mit anderen über ein Buch verständigen und das Gespräch mit Fragen führen",
+  "grobMeta2": {
+   "th": [
+    "sozial",
+    "selbst"
+   ],
+   "kb": "Sprechen",
+   "quelle": {
+    "id": "th10-d-6",
+    "t": "sich mit anderen über Texte verständigen,"
+   }
+  },
+  "kinderziel": "Heute lesen wir so vor, dass die Kleinen lauschen und mitreden.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit ihrem geübten Bilderbuch",
+     "mass": "verständlich und in Sinneinheiten",
+     "inhalt": "zwei Erstklässlern",
+     "op": "vorlesen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+    "diff": {
+     "an": true,
+     "basis": "mit einem kurzen Buch mit wenig Text, abschnittsweise im Wechsel oder gemeinsam im Chor",
+     "erw": "mit verstellten Figurenstimmen und bewussten Pausen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit dem Lesezeichen",
+     "mass": "passend zum Buch",
+     "inhalt": "je eine offene Frage für vorher, mittendrin und nachher",
+     "op": "planen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "III",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "mit den Fragenanfängen auf dem Lesezeichen",
+     "erw": "mit einem zusätzlich geplanten Satz, mit dem sie eine Antwort aufgreifen und erweitern"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Vorlesen",
+     "mass": "aufmerksam",
+     "inhalt": "den Kontakt zu den Zuhörenden durch Bilderzeigen, Blicke und Warten",
+     "op": "halten"
+    },
+    "th": [
+     "sozial",
+     "selbst"
+    ],
+    "ab": "II",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "mit der Aufgabe, nach jeder Seite das Bild zu zeigen und aufzuschauen",
+     "erw": "mit der Aufgabe, eine Antwort eines Kindes aufzugreifen und weiterzuführen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach dem Patenlesen",
+     "mass": "an einem erlebten Augenblick",
+     "inhalt": "",
+     "op": "beschreiben",
+     "nach": "wann die Kleinen gelauscht oder mitgeredet haben"
+    },
+    "th": [
+     "selbst"
+    ],
+    "ab": "II",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Mein Patenkind hat gelauscht, als …“",
+     "erw": "mit einer Vermutung, warum die Kleinen dort mitgeredet haben"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Aktivierung: Zwei Arten vorzulesen",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vormachen",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Kündigt an: „In einer Stunde seid ihr Lesepaten für Klasse 1.“\nLiest den Kurztext (siehe Notizen) mit guter Stimme, aber ins Buch geduckt, ohne Bild, ohne Pause und ohne Blick.\nLiest ihn noch einmal: zeigt ein Bild, schaut auf, wartet und fragt: „Wo würdet ihr suchen?“\nFragt: „Die Stimme war beide Male gut. Was war beim zweiten Mal anders?“\nSammelt: Bild zeigen, aufschauen, Pause, Frage.",
+    "kinder": "Hören zweimal zu.\nBeantworten die Frage beim zweiten Mal: „Unter dem Bett!“\nNennen: „Sie hat uns angeschaut.“, „Sie hat gewartet.“, „Wir durften raten.“\nWiederholen die vier Dinge und machen die Buchhaltung vor.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Kurztext, in ein beliebiges Bilderbuch gelegt"
+     }
+    ],
+    "kommentar": "Weil die Stimme gleich bleibt, fällt nur der Kontakt zu den Zuhörenden auf. Genau das ist der Schwerpunkt neben dem flüssigen Lesen.",
+    "kommentarAp": "Die Patenrolle gibt jedem Kind sofort ein Ziel, auf das es sich freuen kann."
+   },
+   {
+    "phase": "Übungsphase: Das Buch kennen",
+    "min": 18,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Lerntempoduett"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt 12 kurze Bilderbücher aus, Bücher mit wenig Text liegen getrennt.\nSagt: „Lest dreimal: erst leise für euch, dann halblaut im Wechsel, dann gemeinsam wie zwei Lautsprecher.“\nKlärt unbekannte Wörter und liest bei unsicheren Tandems mit.\nLässt schnelle Tandems Figurenstimmen ausprobieren.",
+    "kinder": "Wählen ein Buch, das sie gut lesen können.\nLesen nach den drei Schritten und verteilen die Seiten.\nStreichen Stolperwörter nicht an, sondern üben sie mehrmals.\nPrüfen: „Können wir jede Seite ohne Stocken?“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "12 kurze Bilderbücher"
+     },
+     {
+      "typ": "werkz",
+      "ref": "laut",
+      "name": "Lautstärke-Anzeige"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Mehrfaches halblautes Lesen mit Partner entlastet, bevor die Kinder auf andere achten. Ein passend schwerer Text ist Voraussetzung.",
+    "kommentarAp": "Die Wahl des Buches stärkt die Lust. Im Tandem traut sich auch, wer allein stockt.",
+    "auftrag": [
+     "18 Minuten",
+     "Wählt ein Buch und lest es dreimal.",
+     "Zu zweit",
+     "Mitlesen der Lehrkraft, Wortklärung",
+     "Fertig, wenn ihr jede Seite ohne Stocken lest.",
+     "Das Partnerkind hört zu und gibt einen Tipp.",
+     "Bilderbuch"
+    ]
+   },
+   {
+    "phase": "Planung: Drei Fragen aufs Lesezeichen",
+    "min": 14,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben",
+     "Vormachen"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Zeigt an einem Beispiel: „War es schön?“ und „Was würdest du an seiner Stelle tun?“\nFragt: „Bei welcher Frage erzählt ein Kind mehr?“\nVerteilt die Lesezeichen und lässt die Fragen erst mündlich ausprobieren.\nBittet, die Mittendrin-Stelle mit einem Klebezettel zu markieren.",
+    "kinder": "Vergleichen: Die erste Frage endet mit „ja“, bei der zweiten erzählt man.\nSchreiben je eine Frage für vorher, mittendrin und nachher.\nKleben den Zettel an die passende Seite. Erweitert: planen, wie sie eine Antwort aufgreifen.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Tandem Klebezettel"
+     }
+    ],
+    "kommentar": "Offene Fragen lösen Gespräche aus. Weil die Stelle vorher feststeht, unterbrechen die Kinder sinnvoll und nicht zufällig.",
+    "kommentarAp": "Das Lesezeichen ist ein Spickzettel zum Anfassen und nimmt die Angst, die Frage zu vergessen.",
+    "auftrag": [
+     "14 Minuten",
+     "Schreibt drei Fragen und markiert die Stelle.",
+     "Zu zweit, jedes Kind ein eigenes Lesezeichen",
+     "Fragenanfänge auf dem Blatt",
+     "Fertig, wenn drei Fragen dastehen und der Zettel klebt.",
+     "Kann man mit mehr als „ja“ antworten?",
+     "Lesezeichen und Buch"
+    ]
+   },
+   {
+    "phase": "Probe: Ein Tandem spielt die Kleinen",
+    "min": 10,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Rollenspiel",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Setzt je zwei Tandems zusammen: Eines liest drei Seiten und fragt, das andere spielt Erstklässler. Nach vier Minuten Wechsel.\nBittet die Zuhörenden um einen Tipp: „Konnte ich das Bild sehen? Habt ihr gewartet?“",
+    "kinder": "Lesen, zeigen das Bild, stellen eine Frage und warten.\nDie anderen antworten wie kleine Kinder und geben einen Tipp.\nTauschen die Rollen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Bücher, Lesezeichen"
+     }
+    ],
+    "kommentar": "Die Probe zeigt, ob Buchhalten und Warten gelingen, bevor die Kleinen da sind.",
+    "kommentarAp": "Ein erster Versuch ohne Publikum aus Klasse 1 macht sicher.",
+    "auftrag": [
+     "10 Minuten",
+     "Lest drei Seiten mit Frage vor und spielt dann die Kleinen.",
+     "Zwei Tandems",
+     "Lesezeichen",
+     "Fertig, wenn beide Tandems einmal gelesen haben.",
+     "Ein Tipp: Bild sichtbar? Gewartet?",
+     "Buch und Lesezeichen"
+    ]
+   },
+   {
+    "phase": "Pause: Plätze vorbereiten",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Lässt je Tandem eine Leseinsel aus Kissen oder drei Stühlen bauen.\nSchüttelt mit allen Arme und Schultern aus und erinnert an die Flüsterstimme im Raum.",
+    "kinder": "Bauen ihre Leseinsel, bewegen sich und legen Buch und Lesezeichen bereit.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Kissen oder Stühle"
+     }
+    ],
+    "kommentar": "Feste Orte verhindern, dass zwölf Gruppen einander stören.",
+    "kommentarAp": "Bewegung löst die Anspannung vor dem Auftritt."
+   },
+   {
+    "phase": "Anwendung: Patenlesen",
+    "min": 25,
+    "soz": [
+     "ga"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Vorlesen",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     1,
+     2,
+     3
+    ],
+    "lehrer": "Begrüßt Klasse 1 und ordnet jedem Tandem zwei Kinder namentlich zu (Liste vorher mit der Klassenlehrkraft).\nBeobachtet reihum und notiert Augenblicke, in denen Kinder lauschen oder mitreden. Greift nur ein, wenn eine Gruppe stockt.\nFür schnelle Gruppen: „Die Kleinen zeigen ihr liebstes Bild und erzählen dazu.“\nVerabschiedet Klasse 1 rechtzeitig.",
+    "kinder": "Stellen sich vor und zeigen das Titelbild mit der ersten Frage.\nLesen vor, halten das Buch so, dass beide die Bilder sehen, fragen an der markierten Stelle und warten.\nBasis: lesen abschnittsweise oder im Chor. Erweitert: greifen Antworten auf, zum Beispiel: „Ja, ein Fuchs. Warum ist er wohl so leise?“\nFragen am Ende nach und bedanken sich.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "die Bücher und Lesezeichen"
+     },
+     {
+      "typ": "frei",
+      "name": "Zuordnungsliste"
+     }
+    ],
+    "kommentar": "Echte Zuhörende geben sofort Rückmeldung: Wer zu schnell liest oder nicht aufschaut, merkt es. Das Gespräch macht das Vorlesen dialogisch.",
+    "kommentarAp": "Für die Großen ist die Verantwortung ein Erfolgserlebnis, für die Kleinen Zuwendung.",
+    "auftrag": [
+     "25 Minuten",
+     "Lest den Kleinen vor und sprecht mit ihnen.",
+     "Tandem mit zwei Erstklässlern",
+     "Lesezeichen",
+     "Fertig, wenn Buch und Nachher-Frage besprochen sind.",
+     "Die Kleinen dürfen sagen, was ihnen gefallen hat.",
+     "Buch und Lesezeichen"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     4,
+     3
+    ],
+    "lehrer": "Wartet, bis Klasse 1 gegangen ist.\nFragt: „Wann haben eure Kleinen gelauscht? Wann haben sie mitgeredet?“\nFragt weiter: „Was macht ihr beim nächsten Mal anders?“\nHält zwei Regeln für Lesepaten auf einem Plakat fest.",
+    "kinder": "Erzählen Augenblicke: „Beim Fuchs war es ganz still.“, „Bei meiner Frage hat er von seiner Katze erzählt.“\nNennen Vorsätze wie „länger warten“.\nSchlagen die Regeln vor.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Plakat „Gute Lesepaten“"
+     }
+    ],
+    "kommentar": "Die Kinder verknüpfen das Verhalten der Kleinen mit dem eigenen Lesen und halten fest, was sie wieder tun wollen.",
+    "kommentarAp": "Jedes Tandem darf kurz erzählen oder zustimmen, die schönen Augenblicke werden gewürdigt."
+   }
+  ],
+  "material": "12 kurze Bilderbücher aus der Bücherei (einige mit sehr wenig Text für Basis), vorher selbst gelesen\nKurztext (Notizen) und ein beliebiges Bilderbuch zum Hineinlegen\nJe Kind 1 Lesezeichen (Blatt, für 24 Kinder 12 Bogen), Scheren, Klebezettel\nZuordnungsliste Tandems und Erstklässler, Kissen oder Stühle, Plakat „Gute Lesepaten“\nTermin mit der Klasse 1 (24 Kinder) für Minute 57 bis 82; Werkzeuge der App: Lautstärke-Anzeige, Timer\nBasis: Buch mit wenig Text und Fragenanfänge; Erweitert: Figurenstimmen und ein Satz zum Aufgreifen",
+  "notizen": "Didaktischer Schwerpunkt\n– Gutes Vorlesen braucht geübtes, flüssiges Lesen und den Blick zu den Zuhörenden: Bild zeigen, Pause, echte Frage.\n– Vorher mit Klasse 1 absprechen: Zeit, Zweiergruppen, wer besonders schüchtern ist oder wenig Deutsch spricht.\n\nText zum Vorlesen\n– „Am Abend stellt Timo seine Gummistiefel vor die Tür. Am Morgen ist nur noch einer da. Wo ist der andere? Unter der Hecke raschelt es. Zwei Augen schauen heraus.“\n\nGute und weniger gute Fragen\n– Vorher: „Was passiert wohl auf dem Titelbild?“\n– Mittendrin: „Wie fühlt sich die Figur gerade?“, „Was würdest du tun?“\n– Nachher: „Wie könnte es weitergehen?“\n– Lieber nicht nur: „War das schön?“\n\nDifferenzierung\n– Basis: kurzes Buch, abschnittsweise im Wechsel oder im Chor, Fragenanfänge.\n– Erweitert: Figurenstimmen, Antworten der Kleinen aufgreifen und erweitern.\n– Fehlt ein Kind, liest das Partnerkind allein oder eine Dreiergruppe bildet sich.\n– Ängstliche Kinder lesen nur die Teile, die sie sicher können, und übernehmen eine Frage.\n– Ein Ersttest ohne Publikum: Wer das Buch nicht flüssig schafft, tauscht gegen ein kürzeres.\n\nWenn die Zeit knapp wird\n– Probe auf zwei Seiten kürzen. Das Patenlesen nicht kürzen, sonst die Reflexion am nächsten Tag nachholen.\n\nOhne Klasse 1\n– Die Tandems lesen einander vor, ein Tandem spielt die Kleinen. Der Besuch wird nachgeholt.",
+  "sachanalyse": "Im Gespräch vorlesen\n– Beim dialogischen Lesen werden die Zuhörenden aktiv einbezogen, so entstehen anregende Gespräche [[lsb 10]]\n– Die vorlesende Person hält das Buch so, dass alle die Bilder sehen, sucht Blickkontakt und nimmt die Mimik wahr [[lsb 18]]\n– W-Fragen, offene Fragen und Nachfragen regen zum Sprechen an [[lsb 18]]\n– Äußerungen lassen sich wiederholen, erweitern und umformulieren [[lsb 18]]\n– Impulsfragen gibt es für vor, während und nach dem Lesen [[lsb lsb:1]] [[lsb 21]]\nÜben vor dem Vorlesen\n– Beim Mono- und Stereolesen lesen Kinder erst allein, dann im Gleichklang und bereiten den Vortrag vor [[lsb lsb:2]] [[lsb 23]]\n– Vorlesen soll Vorstellungen bei den Zuhörenden entstehen lassen, Tempo und Pausen spielen dabei eine Rolle [[spin06ll 16]]\n– Vorlesegespräche unterbrechen die Geschichte kurz und regen zum Mit- und Nachdenken an [[spin10 196–197]]\nKinder als Vorlesende\n– Wer vorliest, lässt sich auf den Text ein und hält zugleich den Kontakt zu den Zuhörenden [[spin10 196]]\n– Unvorbereitetes Reihum-Lesen bringt wenig, besser ist vorbereitetes Vorlesen [[spin10 197–198]]",
+  "lernvoraussetzungen": "Die Kinder lesen kurze Texte nach Übung weitgehend flüssig, einige stocken noch. Im Tandem haben sie schon geübt. Jüngeren etwas zu erklären, kennen sie aus Alltag oder Schulhof.",
+  "lv": {
+   "vw": [
+    {
+     "t": "einen kurzen Text nach Übung flüssig lesen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "mit einem Partnerkind absprechen, wer was liest",
+     "kb": "selbst",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "Fragen mit Fragewort bilden",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Gutes Vorlesen heißt möglichst schnell und ohne Unterbrechung lesen."
+    },
+    {
+     "t": "Jede Frage sei gleich gut, auch eine, die man mit ja beantwortet."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Kurzes Buch, Chorlesen und Fragenanfänge für Basis",
+     "art": "diff"
+    },
+    {
+     "t": "Figurenstimmen und Aufgreifen für Erweitert",
+     "art": "diff"
+    },
+    {
+     "t": "Fragewörter und Wörter aus den Büchern vorher klären",
+     "art": "sprache"
+    },
+    {
+     "t": "Termin, Zuordnung und Bücher vorbereiten",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können mit ihrem geübten Bilderbuch verständlich und in Sinneinheiten zwei Erstklässlern vorlesen.",
+   "Die Schülerinnen und Schüler können mit dem Lesezeichen passend zum Buch je eine offene Frage für vorher, mittendrin und nachher planen.",
+   "Die Schülerinnen und Schüler können beim Vorlesen aufmerksam den Kontakt zu den Zuhörenden durch Bilderzeigen, Blicke und Warten halten.",
+   "Die Schülerinnen und Schüler können nach dem Patenlesen an einem erlebten Augenblick beschreiben, wann die Kleinen gelauscht oder mitgeredet haben."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Lesezeichen für Lesepaten",
+   "s": {
+    "titel": "Mein Lesezeichen",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "typ": "text",
+     "text": "**Lesepate:** Bild zeigen. Aufschauen. Warten.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Vorher (Titelbild): Was glaubst du, …?",
+     "loesung": "Was glaubst du, wem der Stiefel gehört?",
+     "niveau": 1,
+     "z": 1,
+     "lin": ""
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Mittendrin, Seite …: Wie fühlt sich …? Was würdest du …?",
+     "loesung": "Wie fühlt sich Timo jetzt?",
+     "niveau": 1,
+     "z": 1,
+     "lin": ""
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Nachher: Wie könnte …?",
+     "loesung": "Wie könnte es mit dem Fuchs weitergehen?",
+     "niveau": 1,
+     "z": 1,
+     "lin": ""
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Antwortet das Kind, sage ich: …",
+     "loesung": "Ja, ein Fuchs. Warum ist er wohl so leise?",
+     "niveau": 3,
+     "z": 1,
+     "lin": ""
+    },
+    {
+     "typ": "linie",
+     "art": "schere"
+    },
+    {
+     "typ": "text",
+     "text": "**Lesepate:** Bild zeigen. Aufschauen. Warten.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Vorher (Titelbild): Was glaubst du, …?",
+     "loesung": "Was glaubst du, wem der Stiefel gehört?",
+     "niveau": 1,
+     "z": 1,
+     "lin": ""
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Mittendrin, Seite …: Wie fühlt sich …? Was würdest du …?",
+     "loesung": "Wie fühlt sich Timo jetzt?",
+     "niveau": 1,
+     "z": 1,
+     "lin": ""
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Nachher: Wie könnte …?",
+     "loesung": "Wie könnte es mit dem Fuchs weitergehen?",
+     "niveau": 1,
+     "z": 1,
+     "lin": ""
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Antwortet das Kind, sage ich: …",
+     "loesung": "Ja, ein Fuchs. Warum ist er wohl so leise?",
+     "niveau": 3,
+     "z": 1,
+     "lin": ""
+    }
+   ]
+  }
+ ]
+}

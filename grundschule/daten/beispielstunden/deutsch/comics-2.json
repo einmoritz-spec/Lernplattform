@@ -1,0 +1,422 @@
+{
+ "thema": "deutsch/comics",
+ "titel": "KRACH zum Hören: Aus einer Comicseite wird ein Live-Hörspiel",
+ "kurz": "Die Kinder übertragen einen Comic in ein Hörstück hinter dem Tuch und prüfen an Zeichnungen der Zuhörenden, was angekommen ist.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "wenigBelege": true,
+ "plan": {
+  "grobziel": "Eine Bild-Text-Geschichte handlungs- und produktionsorientiert in ein Hörstück übertragen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+   "quelle": {
+    "id": "th26-d-mediennutzen",
+    "t": "mit Texten unterschiedlicher Textsorten handlungs- und produktionsorientiert arbeiten"
+   }
+  },
+  "grobziel2": "Einen Comic sinnverstehend lesen und seine Geschichte szenisch darstellen",
+  "grobMeta2": {
+   "th": [
+    "methode",
+    "sozial"
+   ],
+   "kb": "Lesen",
+   "quelle": {
+    "id": "th10-d-6",
+    "t": "Texte szenisch darstellen"
+   }
+  },
+  "kinderziel": "Heute machen wir aus einem Comic ein Hörspiel, bei dem man alles Wichtige hören kann.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an einer Comicseite",
+     "mass": "genau",
+     "inhalt": "zwischen Hörbarem und nur Sichtbarem",
+     "op": "unterscheiden"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+    "diff": {
+     "an": true,
+     "basis": "mit blauen und roten Punkten an Sprechblasen, Geräuschwörtern und deutlich Sichtbarem",
+     "erw": "mit der Begründung, welche roten Punkte man zum Verstehen wirklich braucht"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Hörspielgruppe",
+     "mass": "passend",
+     "inhalt": "für nur sichtbare Bildinformationen eine Lösung zum Hören",
+     "op": "erfinden"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "III",
+    "kb": "Lesen",
+    "diff": {
+     "an": true,
+     "basis": "als Geräusch oder als Stimme passend zur Blasenform, mit der Stimmenkarte",
+     "erw": "als Regie mit der Entscheidung zwischen Geräusch und Erzählsatz, mit der Regiekarte"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "bei der Aufführung hinter dem Tuch",
+     "mass": "in verabredeter Reihenfolge",
+     "inhalt": "ihr Hörstück",
+     "op": "aufführen"
+    },
+    "th": [
+     "sozial"
+    ],
+    "ab": "II",
+    "kb": "Lesen",
+    "diff": {
+     "an": true,
+     "basis": "mit einer Sprechrolle oder den Geräuschen nach dem Hörplan",
+     "erw": "mit der Erzählstimme und den Einsätzen für die Gruppe"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Vergleich von Zeichnung, Hörstück und Comic",
+     "mass": "an einem Beispiel",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "was Comic und Hörspiel auf ihre eigene Weise erzählen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Im Comic sieht man … Im Hörspiel hört man das durch …“",
+     "erw": "mit einem Beispiel dafür, was sich kaum übertragen lässt"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Erst die Ohren, dann die Augen",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Brainstorming"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Sagt: „Augen zu. Was passiert hier?“ und spielt hinter dem Tuch die Szene „Der Wecker“ nur mit Geräuschen und Stimme (Text in den Notizen).\nSammelt: „Was habt ihr vor euch gesehen?“\nHängt das Plakat mit den drei Bildern auf und wartet.\nFragt: „Was war nur zu hören? Was ist nur zu sehen? Was ist beides?“ und schreibt in drei Spalten mit.\nKündigt an: „Heute macht ihr aus einem Comic ein Hörspiel. Die anderen sehen den Comic nicht.“",
+    "kinder": "Hören mit geschlossenen Augen.\nVermuten: „Jemand schläft, dann klingelt der Wecker.“\nEntdecken die Katze auf der Decke und die Denkblase mit den Pfannkuchen.\nOrdnen: Klingeln ist beides, die müde Stimme nur zu hören, die Katze nur zu sehen.\nVermuten, wie man eine Katze hörbar machen könnte, die nichts sagt.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tuch zwischen zwei Stuhllehnen oder an einer Leine"
+     },
+     {
+      "typ": "frei",
+      "name": "Topfdeckel und Löffel"
+     },
+     {
+      "typ": "frei",
+      "name": "Plakat „Der Wecker“ mit drei Bildern"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel mit den drei Spalten"
+     }
+    ],
+    "kommentar": "Die Kinder erleben den Unterschied, bevor er benannt wird: Ein Teil der Geschichte fehlt beim Hören, ein anderer kommt durch die Stimme dazu. Die Katze ist das Beispiel, an dem das Problem der Stunde sichtbar wird.",
+    "kommentarAp": "Ein kleines Rätsel mit geschlossenen Augen sammelt die Klasse und macht neugierig auf das Bild. Jede Vermutung darf stehen bleiben, bis das Plakat sie prüft."
+   },
+   {
+    "phase": "Spurensuche: Blaue und rote Punkte",
+    "min": 13,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Textarbeit",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Teilt sechs Vierergruppen ein: A1 bis A3 bekommen den Comic „Der Kuchen“, B1 bis B3 den Comic „Der Drachen“. Sagt: „Zeigt euren Comic den anderen Buchstaben nicht.“\nErklärt an der Wecker-Szene: „Blauer Punkt: Das steht schon zum Hören da, ein gesprochener Satz oder ein Geräuschwort. Roter Punkt: Das sieht man nur.“\nFragt an den Tischen: „Wie klingt eine gestrichelte Blase? Und eine gezackte?“\nFragt: „Welchen roten Punkt braucht man, um die Geschichte zu verstehen?“",
+    "kinder": "Lesen den Comic zuerst still, Bild für Bild.\nKleben gemeinsam blaue und rote Punkte und sagen bei jedem, was sie meinen.\nErklären: „Gestrichelt heißt flüstern, gezackt heißt laut oder erschrocken.“\nUmkreisen die roten Punkte, ohne die niemand die Geschichte versteht.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe eine Kopie des Comics A oder B"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe etwa 8 blaue und 12 rote Klebepunkte"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die Punkte zwingen dazu, jedes Bild zu lesen und nicht nur den Text. Die umkreisten Punkte sind die Aufgabenliste für die Werkstatt.",
+    "kommentarAp": "Kleben gibt jedem Kind etwas zu tun. Die Geheimhaltung zwischen A und B schafft später echte Zuhörer.",
+    "auftrag": [
+     "13 Minuten",
+     "Lest den Comic und klebt blaue und rote Punkte.",
+     "In der Vierergruppe, ihr seid reihum mit einem Bild dran.",
+     "Spalten an der Tafel",
+     "Fertig, wenn jedes der vier Bilder Punkte hat und die wichtigen roten umkreist sind.",
+     "Deckt den Text mit der Hand zu: Was bleibt zu sehen?",
+     "Comic und Punkte"
+    ]
+   },
+   {
+    "phase": "Pause: Geräusche aus dem Körper",
+    "min": 4,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Ruft Geräuschwörter und macht mit: „Tripp, tripp“, „KNARR“, „Huiii“, „KRACH“.\nFragt nach jedem: „Leise oder laut? Kurz oder lang?“",
+    "kinder": "Stehen auf und machen das Geräusch mit Füßen, Händen oder Mund.\nProbieren jedes zweimal, einmal leise und einmal laut.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Geräuschwörter groß an der Tafel"
+     }
+    ],
+    "kommentar": "Die Kinder probieren Klangmittel aus, die sie gleich in der Werkstatt verwenden können.",
+    "kommentarAp": "Nach dem Sitzen und Kleben kommt Bewegung, das KRACH zum Schluss entlädt die Spannung."
+   },
+   {
+    "phase": "Hörspielwerkstatt",
+    "min": 30,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Rollenspiel",
+     "Lernwerkstatt"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Verteilt die Rollen (Notizen), die Regiekarte, die Stimmenkarte, ein leeres Blatt für den Hörplan und die Geräuschekiste.\nSagt: „Faltet das Blatt in vier Felder, ein Feld je Bild. Schreibt Stichwörter: Wer spricht? Welches Geräusch? Was sagt die Erzählstimme?“\nNach 8 Minuten: „Zeigt mir einen roten Punkt, den man jetzt hören kann.“\nGibt nach 18 Minuten das Zeichen zur Probe: „Leise proben, zweimal ganz durch.“\nHört bei jeder Gruppe einmal zu, mit geschlossenen Augen, und fragt: „Ich höre … Wolltet ihr das?“",
+    "kinder": "Verteilen die Rollen: zwei Stimmen oder Geräusche, eine Erzählstimme mit Regie.\nErfinden Hörlösungen, zum Beispiel eine Denkstimme durch eine Papierrolle oder Schritte mit den Fingern.\nFüllen den Hörplan aus. Die Regie entscheidet, was gesagt werden muss und was ein Geräusch allein verrät.\nProben mit geschlossenen Augen der Regie: Versteht man es?\nÄndern eine Stelle. Schnelle Gruppen proben eine zweite Fassung mit nur zwei Sätzen der Erzählstimme.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe Regiekarte und Stimmenkarte"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 Blatt A4 für den Hörplan"
+     },
+     {
+      "typ": "frei",
+      "name": "Geräuschekiste je Gruppe"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     },
+     {
+      "typ": "werkz",
+      "ref": "laut",
+      "name": "Lautstärke-Anzeige"
+     }
+    ],
+    "kommentar": "Jeder umkreiste rote Punkt verlangt eine Entscheidung über das andere Medium: ein Geräusch, eine Stimme oder ein Satz der Erzählstimme. Die knappe Erzählstimme verhindert, dass der Comic nur beschrieben wird.",
+    "kommentarAp": "Feste Rollen geben Sicherheit, die Zwischenfrage holt Gruppen ab, die sich verzetteln. Schnelle Gruppen bekommen eine schwerere Fassung statt Wartezeit.",
+    "auftrag": [
+     "30 Minuten",
+     "Macht aus eurem Comic ein Hörstück von etwa einer Minute.",
+     "In der Vierergruppe, jedes Kind hat eine Rolle.",
+     "Stimmenkarte, Regiekarte",
+     "Fertig, wenn ihr zweimal ohne Stocken geprobt habt.",
+     "Die Regie hört mit geschlossenen Augen zu.",
+     "Hörplan in vier Feldern"
+    ]
+   },
+   {
+    "phase": "Uraufführung hinter dem Tuch",
+    "min": 24,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2,
+     3,
+     4
+    ],
+    "lehrer": "Runde A: Die B-Kinder bekommen ein Zeichenpapier. A1 spielt hinter dem Tuch.\nSagt: „Zeichnet ein einziges Bild, das ihr beim Hören am deutlichsten gesehen habt.“ Gibt 3 Minuten.\nA2 und A3 spielen. Höraufgabe für alle: „Welche Stelle klingt anders gelöst als vorher?“\nZeigt den Comic A groß und lässt drei Zeichnungen danebenhalten: „Was habt ihr getroffen? Was konntet ihr nicht hören?“\nRunde B: Tauscht die Seiten und geht genauso vor.",
+    "kinder": "Die A-Gruppen spielen nacheinander und bleiben unsichtbar.\nDie B-Kinder zeichnen nach dem ersten Stück schnell ein Bild.\nNennen Unterschiede: „Bei der dritten Gruppe hat die Tür länger geknarrt.“\nVergleichen: „Ich habe die Tür gezeichnet, aber nicht gewusst, dass Tom die Hände hinter dem Rücken hat.“\nDie B-Gruppen spielen, die A-Kinder zeichnen und vergleichen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tuch"
+     },
+     {
+      "typ": "frei",
+      "name": "Comic A und Comic B groß (A3 oder Dokumentenkamera)"
+     },
+     {
+      "typ": "frei",
+      "name": "je Kind 1 Zeichenpapier A5"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die Zuhörenden kennen die Vorlage nicht. Ihre Zeichnung zeigt ehrlich, was das Hörstück transportiert hat. Drei Fassungen derselben Seite machen Lösungen vergleichbar.",
+    "kommentarAp": "Hinter dem Tuch traut sich auch ein zurückhaltendes Kind. Alle haben Zuhör- und Spielzeit, niemand wird bewertet.",
+    "auftrag": [
+     "24 Minuten",
+     "Spielt euer Hörstück und zeichnet zu einem fremden Stück ein Bild.",
+     "Gruppen nacheinander vor der anderen Hälfte.",
+     "Hörplan beim Spielen",
+     "Fertig, wenn alle sechs Stücke gespielt sind.",
+     "Zeichnungen neben den Comic halten.",
+     "Hörplan, Geräusche, Stift"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 9,
+    "soz": [
+     "kl",
+     "ea"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Exit-Ticket"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Fragt: „Welcher rote Punkt war am schwersten? Wie habt ihr ihn gelöst?“\nFragt: „Was kann der Comic besser, was das Hörspiel?“ und ergänzt die Tafel.\nLässt auf die Rückseite der Zeichnung schreiben: „Im Comic sieht man … Im Hörspiel hört man das durch …“",
+    "kinder": "Berichten: „Toms Schweißtropfen. Wir haben ihn schnell schnaufen lassen.“\nVergleichen: „Im Comic kann ich lange hinschauen. Beim Hören ist die Stimme wichtig.“\nSchreiben ihr eigenes Beispiel und geben das Blatt ab.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel mit den drei Spalten"
+     },
+     {
+      "typ": "frei",
+      "name": "Rückseite der Zeichnungen"
+     }
+    ],
+    "kommentar": "Der Satz mit eigenem Beispiel zeigt, ob das Kind die Übertragung als Entscheidung über ein Mittel begriffen hat.",
+    "kommentarAp": "Die Frage nach dem Schwersten würdigt die Arbeit und lässt auch nicht geglückte Lösungen gelten."
+   }
+  ],
+  "material": "Tuch oder Decke als Sichtschutz; Topfdeckel und Löffel\nPlakat „Der Wecker“ mit drei Bildern (Beschreibung in den Notizen)\nComic A „Der Kuchen“ und Comic B „Der Drachen“: je 3 Kopien und 1 große Fassung auf A3\nKlebepunkte: je Gruppe 8 blaue und 12 rote\nJe Gruppe 1 Stimmenkarte und 1 Regiekarte (Text in den Notizen), 1 Blatt A4 für den Hörplan\nJe Gruppe eine Geräuschekiste: Butterbrotpapier, 2 Löffel, 2 Plastikbecher, Schlüsselbund, Plastiktüte, Papprolle; für die Klasse 1 Stuhl mit Holzlehne zum Klopfen\nJe Kind 1 Zeichenpapier A5 und Stifte\nWerkzeuge der App: Timer, Lautstärke-Anzeige",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Was der Comic zeigt, muss das Hörspiel mit eigenen Mitteln ausdrücken, mit Stimme, Geräusch, Pause oder Erzählsatz.\n– Die Erzählstimme ist das letzte Mittel: erst ein Geräusch oder eine Stimme versuchen.\n\nText zum Vorlesen: Einstieg „Der Wecker“ (hinter dem Tuch)\n– Dreimal schnarchen. Lange mit dem Löffel auf den Topfdeckel schlagen. Verschlafen sagen: „Nur noch fünf Minuten …“\n– Plakat, Bild 1: Mia schläft, Mond im Fenster, „Chrrr“. Bild 2: Wecker hüpft, gezackt „RRRING!“. Bild 3: Mia mit geschlossenen Augen, Sprechblase „Nur noch fünf Minuten …“, Denkblase mit Pfannkuchen, auf der Decke eine Katze mit genervtem Blick.\n\nComicvorlagen (Strichfiguren, je vier Bilder auf A4)\n– A1: Kasten „Omas Geburtstag“. Tom vor einem Kuchen, gestrichelte Blase: „Nur einmal probieren …“\n– A2: Toms Finger im Kuchen, „SCHLUPP!“, Denkblase mit Omas strengem Gesicht.\n– A3: Tür geht auf, „KNARR!“, Tom mit großen Augen, Hände hinter dem Rücken, Schweißtropfen.\n– A4: Oma lächelt, zwei Gabeln in der Hand: „Erwischt! Komm, wir probieren zusammen.“\n– B1: Wiese, Windlinien, Lina mit Drachen: „Heute fliegst du!“\n– B2: Drachen hoch oben, „HUIII!“, Lina lacht.\n– B3: „KRACH!“, Drachen hängt im Baum, gezackte Blase: „Oh nein!“\n– B4: Ein Eichhörnchen zieht an der Schnur, Lina flüstert gestrichelt: „Was machst du da?“, Denkblase: Der Drachen fliegt wieder.\n\nErwartete Punkte\n– Blau: alle Sprechblasen mit Text und alle Geräuschwörter.\n– Rot: Kuchen, Finger, Omas Gesicht in der Denkblase, Schreckaugen, Hände, Gabeln, Lächeln; Wiese, Drachen im Baum, lachende Lina, Eichhörnchen, Denkblase.\n– Die Blasenform ist beides: Der Text ist hörbar, die Form verrät, wie die Stimme klingen soll.\n\nKarten\n– Stimmenkarte: gestrichelte Blase = flüstern; gezackte Blase = laut oder erschrocken; Denkblase = leise Denkstimme, zum Beispiel durch eine Papierrolle.\n– Regiekarte: „1. Versteht man, wo wir sind? 2. Was verrät ein Geräusch allein? 3. Was muss die Erzählstimme sagen? Höchstens ein Satz je Bild.“\n\nRollen\n– Comic A: Tom, Oma (macht in Bild 1 bis 3 Geräusche), Geräusche, Regie mit Erzählstimme.\n– Comic B: Lina, Geräusche 1 (Wind, Drachen), Geräusche 2 (Baum, Eichhörnchen), Regie mit Erzählstimme.\n– Bei fünf Kindern teilen sich zwei die Geräusche, bei drei liest die Regie auch eine Stimme.\n\nDifferenzierung\n– Basis: eine Sprechrolle mit passender Stimme zur Blasenform oder die Geräusche; die Stimmenkarte liegt in der Hand.\n– Erweitert: Regie und Erzählstimme mit der Regiekarte; entscheidet, was gesagt werden muss.\n– Alle kleben Punkte und erfinden mindestens eine Hörlösung mit.\n– Sprache: Geräuschwörter vorher vormachen; Stichwörter im Hörplan dürfen gezeichnet werden.\n\nWenn die Zeit knapp wird\n– Bewegungspause auf 2 Minuten kürzen.\n– In jeder Runde nur ein zweites Stück spielen, die dritten Gruppen in der nächsten Stunde.\n\nRechte und Vorbereitung\n– Die drei Comics sind für diese Stunde erfunden. Vorzeichnen dauert etwa 20 Minuten.",
+  "sachanalyse": "Bild und Text in zwei Medien\n– Dieselbe Geschichte lässt sich in verschiedenen Medien vergleichen, etwa als Buch und als Film [[kmkdp22 19]]\n– Kinder werten aus, wie Text und Bild zusammenwirken, um eine Geschichte zu verstehen und zu deuten [[kmkdp22 18]]\nDie Ausgangsform\n– Comics erzählen wie Bilderbücher mit Bild und Text und heißen deshalb auch visuell-erzählende Texte [[lpdlsa26 20]]",
+  "lernvoraussetzungen": "Die Kinder lesen kurze Bildfolgen in der richtigen Reihenfolge und kennen Sprechblasen aus Comics. Sie haben schon mit verteilten Rollen gelesen oder gespielt. Sie können in einer Vierergruppe Aufgaben absprechen und leise proben.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Bilder und Sprechblasen in der Leserichtung lesen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "Rollen in der Gruppe absprechen und einhalten",
+     "kb": "selbst",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "sich Stichwörter als Plan notieren",
+     "kb": "methode",
+     "tz": [
+      2,
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Nur der Text gilt als Inhalt, die Bildinformationen werden übersehen."
+    },
+    {
+     "t": "Die Erzählstimme beschreibt einfach jedes Bild."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Stimmenkarte für die Basis-Rollen, Regiekarte für die Regie",
+     "art": "diff"
+    },
+    {
+     "t": "Zweite Fassung mit knapper Erzählstimme für schnelle Gruppen",
+     "art": "diff"
+    },
+    {
+     "t": "Geräuschwörter in der Pause vormachen",
+     "art": "sprache"
+    },
+    {
+     "t": "Proben leise, Flur oder Nebenraum für zwei Gruppen nutzen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können an einer Comicseite genau zwischen Hörbarem und nur Sichtbarem unterscheiden.",
+   "Die Schülerinnen und Schüler können in der Hörspielgruppe passend für nur sichtbare Bildinformationen eine Lösung zum Hören erfinden.",
+   "Die Schülerinnen und Schüler können bei der Aufführung hinter dem Tuch in verabredeter Reihenfolge ihr Hörstück aufführen.",
+   "Die Schülerinnen und Schüler können beim Vergleich von Zeichnung, Hörstück und Comic an einem Beispiel begründen, was Comic und Hörspiel auf ihre eigene Weise erzählen."
+  ]
+ },
+ "blaetter": []
+}

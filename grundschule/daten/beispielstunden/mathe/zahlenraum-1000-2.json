@@ -1,0 +1,368 @@
+{
+ "thema": "mathe/zahlenraum-1000",
+ "titel": "So viel ist tausend! Unser Museum der großen Menge",
+ "kurz": "Sechs Gruppen stellen 1000 auf ihre Art her, halten Zehner und Hunderter sichtbar und prüfen einander im Museumsgang.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Die Zahl 1000 als strukturierte Menge darstellen und ihre Bündelung aus Zehnern und Hundertern nutzen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode",
+    "sozial"
+   ],
+   "leitidee": "Zahl und Operation",
+   "quelle": {
+    "id": "th26-m-2",
+    "t": "unterschiedliche Zahldarstellungen erfassen und Zahlen auf verschiedene Weise darstellen, z. B. als strukturierte Menge, mit Ziffern, in der Stellenwerttabelle, als Zerlegung"
+   }
+  },
+  "amk": [
+   "Mathematisch darstellen",
+   "Mathematisch kommunizieren"
+  ],
+  "kinderziel": "Heute bauen wir ein Museum und finden heraus, wie viel tausend wirklich ist.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit den Dingen seiner Gruppe",
+     "mass": "sorgfältig",
+     "inhalt": "eine Menge von 1000 in Zehnern und Hundertern",
+     "op": "darstellen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit Büroklammern, Reis oder Fingerabdrücken, die er zu Zehnern und Hundertern legt",
+     "erw": "mit Schnur, Wörtern oder Kästchen und dem Hochrechnen von 100 auf 1000"
+    },
+    "quelle": {
+     "id": "th26-m-2",
+     "t": "unterschiedliche Zahldarstellungen erfassen und Zahlen auf verschiedene Weise darstellen, z. B. als strukturierte Menge, mit Ziffern, in der Stellenwerttabelle, als Zerlegung"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "im Gespräch am Ausstellungsstück",
+     "mass": "mit den Wörtern Zehner, Hunderter und Tausender",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "wie seine Gruppe 1000 gezählt hat"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Zehn Zehner sind …“",
+     "erw": "mit beiden Schritten: 10 Zehner ergeben 1 Hunderter, 10 Hunderter ergeben 1000"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Museumsgang",
+     "mass": "durch Nachzählen",
+     "inhalt": "bei einer fremden Gruppe einen Hunderter",
+     "op": "überprüfen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "indem er zehn Zehner abzählt",
+     "erw": "indem er zusätzlich aus der Zahl der Hunderter die Gesamtmenge berechnet"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an zwei Ausstellungsstücken",
+     "mass": "anschaulich",
+     "inhalt": "die Größe von 1000 Dingen",
+     "op": "vergleichen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit den Wörtern „braucht mehr Platz“ und „braucht weniger Platz“",
+     "erw": "mit der Begründung, warum gleich viele Dinge verschieden groß aussehen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 12,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Brainstorming"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Legt wortlos ein Blatt Karopapier und ein 1 m langes Stück Schnur in die Mitte.\nFragt: „Passen 1000 Kästchen auf diese Seite? Zeigt mit den Händen, wie viel Platz sie brauchen.“\nFragt weiter: „1000 Zentimeter Schnur. Reicht die vom Stuhlkreis bis zur Tür? Weiter?“\nSchreibt Schätzungen an eine Liste und fragt: „Wovon könnte man noch 1000 haben?“\nKündigt an: „Unser Museum der großen Menge.“",
+    "kinder": "Betrachten die Dinge und vermuten.\nZeigen Größen mit den Händen und widersprechen sich: „Nein, die sind viel kleiner.“\nSchätzen die Schnurlänge, zum Beispiel „bis zur Tafel“ oder „bis auf den Flur“.\nNennen Dinge: Reiskörner, Klammern, Schritte, Wörter.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Karoblatt A4, 1 m Schnur, Schätzliste an der Tafel"
+     }
+    ],
+    "kommentar": "Die Kinder bringen erst eine Vorstellung mit, die später an den Dingen geprüft wird. Zum Einstieg in große Mengen gehören Schätzen und genaues Zählen durch Ordnen [[padbenz21 84–85]]."
+   },
+   {
+    "phase": "Hinführungsphase",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Zählt 10 Büroklammern ab, hängt sie zur Kette: „Ein Zehner.“\nFragt: „Wie viele solche Ketten sind 100? Und wie viele Hunderter sind 1000?“\nErklärt die Museumsregel: „Zehner und Hunderter bleiben sichtbar. Wer vorbeikommt, muss nachzählen können.“\nTeilt 6 Gruppen ein, nennt die Aufgaben und die vier Ämter (Notizen).",
+    "kinder": "Zählen mit und sprechen „10, 20, 30, …“.\nAntworten: „10 Zehner sind 1 Hunderter. 10 Hunderter sind 1000.“\nWiederholen die Regel in eigenen Worten.\nHören ihren Auftrag und verteilen die Ämter.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "10 Büroklammern, 10 Becher, Aufgabenkarten für 6 Gruppen"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die Bündelung wird an einem Zehner vorgemacht, damit beim Bauen die Struktur und nicht das lange Zählen im Vordergrund steht."
+   },
+   {
+    "phase": "Bearbeitungsphase",
+    "min": 30,
+    "soz": [
+     "ga"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Lernwerkstatt",
+     "Erkunden"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Geht von Gruppe zu Gruppe mit der Frage: „Wie viele Hunderter habt ihr schon? Wie viele fehlen bis 1000?“\nLässt nach 10 Minuten alle kurz stoppen: „Zeigt mit den Fingern, wie viele Hunderter fertig sind.“\nHilft beim Nachzählen: „Legt die Zehner in eine Reihe. Sieht man die Hunderter?“\nGibt Gruppen, die früher fertig sind, die Zusatzkarte „Von 100 auf 1000“.",
+    "kinder": "Zählen jeweils zu zehnt und legen oder markieren Zehner und Hunderter.\nPrüfen gegenseitig jeden Hunderter, bevor er zählt.\nHeben die Finger und rechnen: „Wir haben 4, es fehlen 6.“\nMessen oder zählen einen Hunderter und überlegen, was 1000 brauchen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "6 Materialkisten nach Stationsliste in den Notizen"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Jede Gruppe stellt dieselbe Zahl auf andere Weise dar. Weil Zehner und Hunderter sichtbar bleiben, lässt sich das Bündeln an jeder Station wiederfinden [[pkbor1000 1]].",
+    "auftrag": [
+     "28 Minuten",
+     "Stellt 1000 her und haltet Zehner und Hunderter sichtbar.",
+     "In Vierergruppen mit Ämtern",
+     "Stationskarte, Muster-Zehner, Zusatzkarte",
+     "Fertig, wenn 10 Hunderter geprüft nebeneinanderliegen oder die Zeit um ist.",
+     "Ein anderes Gruppenmitglied zählt jeden Hunderter nach.",
+     "Unser Ausstellungsstück"
+    ]
+   },
+   {
+    "phase": "Bewegungspause",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [],
+    "lehrer": "Ruft Sprünge in Zehnern und Hundertern: „10 kleine Hüpfer zählen wir in Zehnern: 10, 20, … 100.“\nLässt alle Arme weit und eng machen: „So klein ist tausend Reis, so lang ist tausend Schnur.“",
+    "kinder": "Hüpfen und zählen mit.\nZeigen mit den Armen den Unterschied.",
+    "medien": [],
+    "kommentar": "Nach langem Zählen braucht es Bewegung. Die Gesten erinnern an die verschieden großen Mengen."
+   },
+   {
+    "phase": "Präsentationsphase: Schilder und Museumsgang",
+    "min": 25,
+    "soz": [
+     "ga"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Galeriegang",
+     "Schreiben"
+    ],
+    "tz": [
+     2,
+     3,
+     4
+    ],
+    "lehrer": "Lässt jede Gruppe in 8 Minuten ein Schild schreiben: Was liegt hier? Wie haben wir gezählt? Wie viel Platz braucht es?\nTeilt nach den Schildern je Gruppe zwei Museumsführer und zwei Besucher ein. Nach 8 Minuten wird gewechselt.\nGibt den Besuchern den Auftrag: „Zähle einen Hunderter nach und hinterlasse eine Frage.“\nAchtet darauf, dass niemand über die Schnur geht.",
+    "kinder": "Schreiben das Schild, ein Kind liest es zur Probe vor.\nFührer erklären das Stück, Besucher besuchen drei Stationen.\nZählen einen Hunderter nach und kleben eine Frage dazu, zum Beispiel „Wie lange habt ihr gebraucht?“\nWechseln die Rollen, die Führer werden Besucher.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "6 Schilder (A4 quer), dicke Stifte, Klebezettel"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die Kinder erklären an ihrem Stück und prüfen an fremden. Beim Nachzählen nutzen sie die Struktur statt Stück für Stück bis 1000 zu gehen.",
+    "auftrag": [
+     "25 Minuten: 8 für das Schild, 16 für den Gang",
+     "Schreibt ein Schild, führt und besucht.",
+     "Erst die Gruppe, dann zwei Führer und zwei Besucher",
+     "Satzanfänge an der Tafel",
+     "Fertig, wenn euer Schild steht und du drei Stationen besucht und einen Hunderter geprüft hast.",
+     "Besucher zählen nach: Stimmt euer Hunderter?",
+     "Schild und Museumsgang"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Zielscheibe"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Geht mit den Kindern die Schätzliste durch: „Was war größer, was kleiner als gedacht?“\nLegt Reisbecher und Schnur nebeneinander und fragt: „Beides ist 1000. Wie kann das sein?“\nSchreibt an die Tafel: 10 Zehner = 100, 10 Hunderter = 1000.\nLässt auf einer Zielscheibe einschätzen: „Ich kann erklären, wie man 1000 gut zählt.“",
+    "kinder": "Vergleichen die Schätzungen mit dem Gesehenen.\nBegründen: „Ein Reiskorn ist klein, ein Stück Schnur lang. Die Anzahl ist gleich.“\nLesen den Satz und zeigen ihn an einem Zehner und einem Hunderter.\nSetzen einen Punkt auf die Zielscheibe.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Schätzliste, Reisbecher und Schnur, Zielscheibe an der Tafel"
+     }
+    ],
+    "kommentar": "Die Gegenüberstellung bündelt die Einsicht: Die Anzahl ist gleich, die Größe hängt vom Ding ab."
+   }
+  ],
+  "material": "Einstieg: 1 Karoblatt A4, 1 m Schnur, Schätzliste; Aufgabenkarten für 6 Gruppen; 6 Schilder A4, dicke Stifte, Klebezettel; Zielscheibe; Timer\nStation 1 Kästchen: 10 Karoblätter (5-mm-Karo), 4 Stifte in 2 Farben, Lineal, langes Plakat zum Aufkleben, Kleber\nStation 2 Büroklammern: 1000 gleich große Klammern (10 Schachteln zu 100), 10 Becher\nStation 3 Fingerabdrücke: 10 Blätter mit 10 Reihen zu je 10 Feldern (vorher mit dem Lineal zeichnen oder Karofelder 1 cm), 2 abwaschbare Stempelkissen, feuchte Tücher\nStation 4 Schnur: 10 m Schnur, Schere, 4 Meterstäbe oder Maßbänder, roter Stift, Kreppband\nStation 5 Wörter: 4 Exemplare eines Kinderbuchs oder Lesebuchs, Haftstreifen, Strichliste\nStation 6 Reis: 1000 Reiskörner reichlich in einer Schale (mehr als nötig), 10 kleine Becher, 4 helle Tücher\nBasis: Stationen 2, 3, 6. Erweitert: Stationen 1, 4, 5 und Zusatzkarte „Von 100 auf 1000“",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: 1000 sind 10 Hunderter. Je nach Ding sieht diese Menge winzig oder riesig aus.\n– Nicht Tempo zählt, sondern sichtbare Zehner und Hunderter. Ein ungeprüfter Hunderter zählt nicht.\n\nÄmter in jeder Gruppe (alle zählen mit)\n– Materialholer, Zehnerprüfer, Hunderterwächter (schreibt Striche), Schildschreiber\n\nAufgabenkarten (je Gruppe eine)\n– 1 Kästchen: Rahmt 10 Hunderterfelder zu 10 mal 10 Kästchen ein. Jedes Kind malt 2 oder 3 Felder zeilenweise abwechselnd an. Klebt alle zu einem Streifen.\n– 2 Büroklammern: Hängt Ketten zu 10. Legt je 10 Ketten in einen Becher.\n– 3 Fingerabdrücke: Stempelt auf jedes Blatt 10 Reihen zu 10. Jede Reihe eine Farbe im Wechsel.\n– 4 Schnur: Schneidet 10 Stücke zu 1 m. Markiert alle 10 cm einen roten Strich. Legt sie auf dem Flur hintereinander.\n– 5 Wörter: Jedes Kind zählt ab einer anderen Seite 250 Wörter (10, 20, 30 …). Nach je 100 kommt ein Haftstreifen ins Buch.\n– 6 Reis: Zählt Häufchen zu 10. Je 10 Häufchen kommen in einen Becher.\n– Zusatzkarte „Von 100 auf 1000“: Messt an einem Hunderter Zeit oder Länge. Was wird bei 1000? Beispiel: 100 Körner dauern 2 Minuten, also 1000 etwa 20 Minuten.\n\nSchild (Vorlage an der Tafel)\n– Bei uns liegen 1000 …\n– Wir haben so gezählt: …\n– 1000 brauchen … Platz.\n\nDifferenzierung\n– Basis: Stationen mit greifbarem Material, das sich in Zehnerhäufchen und Hunderterbecher legen lässt. Muster-Zehner liegt bereit.\n– Erweitert: Stationen mit Längen, Seiten oder Kästchen und Zusatzkarte: aus 100 hochrechnen und begründen.\n– Förderbedarf: erst 100 sicher bündeln, dann weiterzählen.\n\nSicherheit\n– Schnur liegt nur im abgesperrten Flurstück an der Wand, niemand läuft darüber oder wickelt sie um Hals oder Finger.\n– Reiskörner und Büroklammern kommen nicht in Mund, Nase oder Ohren. Verschüttetes sofort auffegen, sonst Rutschgefahr.\n– Hände nach dem Stempeln waschen.\n\nWenn die Zeit knapp wird\n– Jede Gruppe zeigt nur die fertigen Hunderter und rechnet, wie viele bis 1000 fehlen. Der Museumsgang läuft mit nur einem Wechsel.",
+  "sachanalyse": "Große Mengen ordnen\n– Eine große Würfelmenge wird geschätzt und dann durch Ordnen genau gezählt [[padbenz21 84–85]]\n– Aus 10 Würfeln wird eine Zehnerstange, aus 10 Stangen eine Hunderterplatte, aus 10 Platten ein Tausenderwürfel [[padbenz21 84–85]]\n– Nach dem additiven Prinzip setzt sich eine Zahl aus Einern, Zehnern, Hundertern und Tausendern zusammen [[pkbkzl 3]]\nZahlvorstellungen aufbauen\n– Kardinale und ordinale Zahlvorstellung und ein gefestigtes Stellenwertverständnis sind eine wichtige Grundlage für höhere Zahlräume [[pkbor1000 1]]\n– Verschiedene Darstellungsmittel helfen, mentale Vorstellungsbilder zu entwickeln [[pkbor1000 1]]\n– Vor größeren Zahlräumen braucht es ein fundiertes Zahlverständnis im kleineren Zahlraum [[pkbor1000 1]]\nStolperstellen und Hilfen\n– Manche Kinder bündeln nicht, wenn an einer Stelle mehr als neun Elemente liegen [[pkbor1000 4]]\n– Wer unsicher ist, braucht vorab Arbeit am Zahlaufbau mit strukturiertem Material [[pkbkzl 2]]\n– Wortformen, Stellentafel und Ziffernschreibweise werden miteinander verbunden, lange Zahlwörter sind schwierig [[padbenz21 86]]",
+  "lernvoraussetzungen": "Die Kinder zählen sicher bis 100 und in Zehnerschritten, kennen Zehner und Hunderter am Würfelmaterial und arbeiten in Vierergruppen mit Ämtern.",
+  "lv": {
+   "vw": [
+    {
+     "t": "in Zehnerschritten bis 100 und in Hundertern bis 1000 zählen",
+     "kb": "sach",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "in der Gruppe ein Amt übernehmen",
+     "kb": "selbst",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "eine Menge mit einem Satz beschreiben",
+     "kb": "methode",
+     "tz": [
+      2,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "1000 wird als „sehr viel“ erlebt, unabhängig von der Größe der Dinge, aber kaum vorgestellt."
+    },
+    {
+     "t": "Es wird nicht gebündelt, sondern einzeln weitergezählt.",
+     "b": [
+      "pkbor1000",
+      "4"
+     ]
+    }
+   ],
+   "kons": [
+    {
+     "t": "Greifbare Stationen mit Muster-Zehner für unsichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Hochrechnen auf der Zusatzkarte für schnelle Gruppen",
+     "art": "diff"
+    },
+    {
+     "t": "Schildvorlage und Wörter Zehner, Hunderter, Tausender an der Tafel",
+     "art": "sprache"
+    },
+    {
+     "t": "Material in 6 Kisten vorbereiten, Flurstück für die Schnur klären",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann mit den Dingen seiner Gruppe sorgfältig eine Menge von 1000 in Zehnern und Hundertern darstellen.",
+   "Der Schüler kann im Gespräch am Ausstellungsstück mit den Wörtern Zehner, Hunderter und Tausender erklären, wie seine Gruppe 1000 gezählt hat.",
+   "Der Schüler kann beim Museumsgang durch Nachzählen bei einer fremden Gruppe einen Hunderter überprüfen.",
+   "Der Schüler kann an zwei Ausstellungsstücken anschaulich die Größe von 1000 Dingen vergleichen."
+  ]
+ },
+ "blaetter": []
+}

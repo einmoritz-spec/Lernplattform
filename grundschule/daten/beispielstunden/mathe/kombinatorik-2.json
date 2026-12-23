@@ -1,0 +1,413 @@
+{
+ "thema": "mathe/kombinatorik",
+ "titel": "Schoko-Vanille oder Vanille-Schoko: Ist das dasselbe Eis?",
+ "kurz": "Becher gegen Waffel: Die Kinder finden alle Eissorten-Paare und entdecken, dass die Situation entscheidet, ob die Reihenfolge zählt.",
+ "klasse": "4",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Bei kombinatorischen Fragestellungen mit Material prüfen, ob die Reihenfolge zählt, und alle Möglichkeiten ermitteln",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Daten und Zufall",
+   "quelle": {
+    "id": "th26-m-21",
+    "t": "kombinatorische Fragestellungen durch heuristisches Vorgehen (z. B. Probieren) und mit Hilfsmitteln (z. B. Material, Baumdiagramm) bearbeiten"
+   }
+  },
+  "amk": [
+   "Mathematisch argumentieren",
+   "Mathematisch modellieren"
+  ],
+  "kinderziel": "Heute finden wir heraus, wann Schoko-Vanille und Vanille-Schoko dasselbe sind und wann nicht.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "durch Legen von Zetteln mit Klebepunkten",
+     "mass": "vollständig",
+     "inhalt": "alle Becher oder alle Waffeln mit zwei verschiedenen Sorten",
+     "op": "ermitteln"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch modellieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit drei Sorten, erst alle Becher und dann alle Waffeln",
+     "erw": "mit vier Sorten, auch mit zwei gleichen Kugeln (10 Becher, 16 Waffeln)"
+    },
+    "quelle": {
+     "id": "th26-m-21",
+     "t": "kombinatorische Fragestellungen durch heuristisches Vorgehen (z. B. Probieren) und mit Hilfsmitteln (z. B. Material, Baumdiagramm) bearbeiten"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an der eigenen Ordnung",
+     "mass": "nachvollziehbar",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum keine Möglichkeit fehlt"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Mit … unten habe ich alle, weil …“",
+     "erw": "mit einer Rechnung, die zur Ordnung passt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Vergleichsplakat",
+     "mass": "in eigenen Worten",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum es doppelt so viele Waffeln wie Becher gibt"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "indem er jede Waffel neben ihren Becher legt",
+     "erw": "mit der Erklärung, warum es bei gleichen Kugeln nicht genau doppelt so viele sind"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "bei neuen Situationen",
+     "mass": "mit einem Weil-Satz",
+     "inhalt": "",
+     "op": "entscheiden",
+     "nach": "ob die Reihenfolge zählt"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch modellieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Prüfsatz „Tausche die beiden. Ist es etwas anderes?“",
+     "erw": "mit einem selbst erfundenen Fall für jede der beiden Arten"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Rollenspiel",
+     "Kreisgespräch"
+    ],
+    "tz": [],
+    "lehrer": "Lässt zwei Kinder den Eis-Streit vorlesen (Text in den Notizen).\nFragt: „Wer hat recht, Mila oder Yusuf?“ Die Klasse stellt sich links zu „eine Sorte Eis“ oder rechts zu „zwei“, wer unsicher ist, bleibt in der Mitte.\nFragt aus jeder Ecke ein Kind: „Warum?“\nHält fest: „Vielleicht kommt es darauf an, worin das Eis ist.“ Zeigt Becher und Waffel und nennt die vier Sorten.",
+    "kinder": "Lesen den Streit mit verteilten Rollen oder hören zu.\nStellen sich auf und bleiben bei ihrer Meinung oder wechseln.\nBegründen: „Es sind dieselben Kugeln.“ „In der Waffel ist eine oben, die schmeckst du zuerst.“\nVermuten, wie viele Becher und wie viele Waffeln möglich sind.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "2 Sprechzettel, Waffeltüte und Becher, 2 Papierkugeln in Braun und Gelb"
+     }
+    ],
+    "kommentar": "Der Streit macht die verschwiegene Bedingung zur Frage der Stunde. Sich im Raum zu entscheiden, legt jedes Kind auf eine Vermutung fest, die es später prüfen kann."
+   },
+   {
+    "phase": "Bearbeitungsphase",
+    "min": 13,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Teilt die Parteien ein: 4 Paare „Becher“, 5 Paare „Waffel“ mit vier Sorten, 3 Paare mit drei Sorten für beides.\nZeigt, wie ein Zettel aussieht: Becher mit zwei Punkten nebeneinander, Waffel mit zwei Punkten übereinander.\nSagt an: „Findet alle. Zwei verschiedene Sorten. Ordnet so, dass ihr zeigen könnt: Es fehlt nichts.“\nFragt am Tisch: „Sind diese zwei Zettel wirklich verschieden?“ und „Mit welcher Sorte hast du angefangen?“\nGibt schnellen Paaren die Zusatzfrage mit zwei gleichen Kugeln.",
+    "kinder": "Kleben je Möglichkeit zwei Punkte auf einen Zettel.\nPrüfen auf Doppelte und ordnen, zum Beispiel nach der unteren Kugel.\nBecher-Paare streichen: „Den drehe ich nur um, das ist derselbe Becher.“\nWaffel-Paare stellen fest: „Jede Sorte ist dreimal unten.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Paar: 40 kleine Zettel, Klebepunkte in Braun, Gelb, Rot, Grün"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Jede Möglichkeit auf einem eigenen Zettel lässt sich verschieben und vergleichen. Dass alle erst selbst erzeugt und dann geordnet werden, macht die Aufgabe kombinatorisch [[pkdfm16 24]].",
+    "auftrag": [
+     "12 Minuten",
+     "Findet alle Möglichkeiten und ordnet sie.",
+     "Zu zweit: abwechselnd kleben und prüfen",
+     "Sortenschild an der Tafel, Tippkarte „Halte eine Kugel fest“",
+     "Fertig, wenn ihr erklären könnt, warum nichts fehlt.",
+     "Das Nachbarpaar der gleichen Partei sucht Doppelte.",
+     "Becher oder Waffeln mit zwei Kugeln"
+    ]
+   },
+   {
+    "phase": "Präsentationsphase",
+    "min": 12,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Lässt ein Becher-Paar seine 6 Zettel untereinander auf das Plakat legen und begründen.\nLässt ein Waffel-Paar seine 12 zeigen: „Warum fehlt keine?“\nBittet: „Legt jede Waffel neben den Becher mit denselben Sorten.“\nFragt: „Was seht ihr in jeder Zeile? Wie hängen 6 und 12 zusammen?“\nFragt noch einmal den Streit ab und schreibt die Antwort als Merksatz unter das Plakat.",
+    "kinder": "Legen und erklären: „Schoko passt zu drei anderen, Vanille noch zu zwei neuen, Erdbeere noch zu einer: 3 + 2 + 1 = 6.“\nErklären: „Für unten gibt es 4 Sorten, für oben noch 3: 4 · 3 = 12.“\nOrdnen je zwei Waffeln einem Becher zu.\nSagen: „Aus jedem Becher kann ich zwei Waffeln machen.“ und klären den Streit: „Im Becher hat Mila recht, in der Waffel Yusuf.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Plakat mit den Spalten „Becher“ und „Waffel“, Klebestreifen"
+     }
+    ],
+    "kommentar": "Erst das Nebeneinanderlegen zeigt den Faktor zwei, statt ihn nur aus zwei Zahlen abzulesen. Der Merksatz beantwortet den Streit und nennt die Bedingung."
+   },
+   {
+    "phase": "Übertragung",
+    "min": 6,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Verteilt das Blatt und sagt: „Mache zuerst den Tausch-Test: Tausche die zwei. Ist es etwas anderes?“\nLässt die Würfelaufgabe und den Stern für schnelle Kinder.",
+    "kinder": "Entscheiden bei jedem Fall, ob die Reihenfolge zählt, und tragen die Anzahl ein.\nVergleichen mit dem Nachbarkind und klären Unterschiede am Tausch-Test.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Die neuen Fälle sehen anders aus als das Eis. Der Tausch-Test ist eine Frage, die bei allen trägt. Die Würfelaufgabe zeigt mit zwei Farben, dass 1 und 3 und 3 und 1 verschiedene Würfe sind [[pkdgsup2 1–2]].",
+    "auftrag": [
+     "6 Minuten",
+     "Entscheide, ob die Reihenfolge zählt, und finde die Anzahl.",
+     "Allein, dann Vergleich",
+     "Tausch-Test an der Tafel, Ziffernzettel zum Legen",
+     "Fertig, wenn die Tabelle und ein Weil-Satz dastehen.",
+     "Vergleiche mit dem Nachbarkind.",
+     "Blatt „Zählt die Reihenfolge?“"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Daumenprobe",
+     "Blitzlicht"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Lässt die Klasse sich noch einmal zu „eine Sorte“, „zwei“ oder „kommt darauf an“ stellen.\nFragt: „Was hat dich umgestimmt?“\nNennt zwei Fälle zum Daumenzeigen: „Zwei Buchstaben als Kürzel: AB und BA.“ (Daumen hoch: Reihenfolge zählt) „Zwei Stifte aus der Kiste nehmen.“ (Daumen runter)\nSchließt: „Bevor du zählst, frage: Zählt die Reihenfolge?“",
+    "kinder": "Stellen sich neu auf.\nNennen den Zettel oder Satz, der sie überzeugt hat.\nZeigen den Daumen und begründen mit dem Tausch-Test.\nWiederholen die Frage, die vor dem Zählen kommt.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Vergleichsplakat"
+     }
+    ],
+    "kommentar": "Der zweite Stellungsgang macht den Lernweg sichtbar. Die zwei Blitzfälle zeigen, wer die Frage schon ohne Material stellen kann."
+   }
+  ],
+  "material": "Einstieg: 2 Sprechzettel, 1 Waffeltüte oder Papiertüte, 1 Becher, je 1 Papierkugel braun und gelb\nJe Paar: 40 Zettel (etwa A7), Klebepunkte oder Buntstifte: Schoko braun, Vanille gelb, Erdbeere rot, Waldmeister grün (je Farbe 8 Punkte, dazu eine Reserve)\n3 Basis-Paare: nur Braun, Gelb, Rot; Tippkarte „Halte eine Kugel fest“\nTafel: Sortenschild mit den vier Farben, Plakat A1 mit den Spalten „Becher“ und „Waffel“, Klebestreifen, Karte „Tausch-Test“\nJe Kind: Blatt „Zählt die Reihenfolge?“, 4 Ziffernzettel 1 bis 4; Timer",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Vor dem Zählen muss geklärt sein, ob die Reihenfolge zählt. Davon hängt die Anzahl ab.\n– Beide Streitkinder haben recht, aber in verschiedenen Situationen. Das am Ende deutlich sagen.\n– Die Malrechnung darf kommen, sie ersetzt die Begründung an den Zetteln nicht.\n\nText zum Vorlesen: der Eis-Streit\n– Mila: „Ich hatte unten Schoko und oben Vanille.“\n– Yusuf: „Ich hatte unten Vanille und oben Schoko. Wir hatten also verschiedenes Eis.“\n– Mila: „Quatsch. Schoko und Vanille ist Schoko und Vanille. Das ist dasselbe Eis.“\n\nLösungen\n– Becher, 4 Sorten, zwei verschiedene: SV, SE, SW, VE, VW, EW, also 6.\n– Waffel (unten zuerst): SV, SE, SW, VS, VE, VW, ES, EV, EW, WS, WV, WE, also 12.\n– 3 Sorten: 3 Becher, 6 Waffeln.\n– Mit zwei gleichen Kugeln: 10 Becher (6 + 4), 16 Waffeln (12 + 4). Nicht doppelt so viele, weil man SS, VV, EE und WW beim Umdrehen nicht ändern kann.\n\nDifferenzierung\n– Basis: drei Sorten, Becher und Waffel selbst legen und die Waffeln neben ihren Becher kleben.\n– Mitte: vier Sorten, eine Partei.\n– Erweitert: zwei gleiche Kugeln erlauben und den Unterschied zu „doppelt“ erklären. Auf dem Blatt die Sternaufgabe.\n– Früher fertig: Sternaufgabe oder einen eigenen Fall erfinden, bei dem die Reihenfolge nicht zählt.\n\nOrganisation\n– Klebepunkte vorher in Streifen schneiden. Ohne Punkte genügen Buntstifte.\n– Echtes Eis ist nicht nötig. Die Sorten sind nur Farben.\n\nWenn die Zeit knapp wird\n– Nur die ersten zwei Zeilen der Tabelle bearbeiten, der Rest folgt in der nächsten Stunde.",
+  "sachanalyse": "Die Bedingung entscheidet\n– Wo die Reihenfolge wichtig ist, spricht man von Anordnungsproblemen, sonst von Auswahlproblemen [[pkdfm16 28]]\n– Ob „Eins und Drei“ dasselbe ist wie „Drei und Eins“, hängt davon ab, ob die Reihenfolge wichtig ist [[pkdfm16 24]] [[pkdgsup2 2]]\n– Würfelkarten in zwei Farben machen beim Würfeln mit zwei Würfeln den Unterschied sichtbar [[pkdgsup2 1–2]]\nDarstellen und ordnen\n– Tabellen, Listen, Zeichnungen, Baumdiagramme und Rechnungen sind mögliche Lösungswege [[pkdfm16 25]]\n– Gefundene Möglichkeiten werden sortiert, die Ordnung wird festgehalten, zum Beispiel auf einem Plakat [[pkdwkombi]]\n– Kinder beschreiben ihr Vorgehen und übertragen es auf andere Aufgaben [[pkdwkombi]]\nLernen mit Kombinatorik\n– Durch solche Aufgaben lernen Kinder, Anzahlen systematisch zu ermitteln [[pkdwwahr]]",
+  "lernvoraussetzungen": "Die Kinder können zu zweit mit Material arbeiten, haben Möglichkeiten schon durch Probieren gesucht und beherrschen kleine Malaufgaben. Kurze Sachsituationen lesen sie selbstständig.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Möglichkeiten auf Zetteln darstellen und verschieben",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "zwei Zettel darauf prüfen, ob sie dasselbe zeigen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "eine Gegenmeinung anhören und darauf antworten",
+     "kb": "selbst",
+     "tz": [
+      3,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Vertauschte Sorten werden mal doppelt gezählt, mal gestrichen, ohne auf die Situation zu achten.",
+     "b": [
+      "pkdgsup2",
+      "2"
+     ]
+    },
+    {
+     "t": "Es wird nicht begründet, warum alle Möglichkeiten gefunden sind.",
+     "b": [
+      "pkdgsup2",
+      "2"
+     ]
+    }
+   ],
+   "kons": [
+    {
+     "t": "Drei Sorten und Becher-Waffel-Zuordnung für Basis-Paare",
+     "art": "diff"
+    },
+    {
+     "t": "Gleiche Kugeln als Zusatz für schnelle Paare",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter Reihenfolge, Möglichkeit und Tausch-Test an die Tafel",
+     "art": "sprache"
+    },
+    {
+     "t": "Zettel und Punkte vorab zählen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann durch Legen von Zetteln mit Klebepunkten vollständig alle Becher oder alle Waffeln mit zwei verschiedenen Sorten ermitteln.",
+   "Der Schüler kann an der eigenen Ordnung nachvollziehbar begründen, warum keine Möglichkeit fehlt.",
+   "Der Schüler kann am Vergleichsplakat in eigenen Worten erklären, warum es doppelt so viele Waffeln wie Becher gibt.",
+   "Der Schüler kann bei neuen Situationen mit einem Weil-Satz entscheiden, ob die Reihenfolge zählt."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Zählt die Reihenfolge?",
+   "s": {
+    "titel": "Zählt die Reihenfolge?",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "typ": "text",
+     "text": "Fülle die Tabelle aus: **ja** oder **nein** und die Anzahl der Möglichkeiten."
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Fall",
+       "Reihenfolge zählt?",
+       "Anzahl"
+      ],
+      [
+       "4 Kinder geben sich die Hand. Jedes Paar genau einmal.",
+       "[nein]",
+       "[6]"
+      ],
+      [
+       "Zahlenschloss mit 2 Rädern, Ziffern 1 bis 4, jede nur einmal",
+       "[ja]",
+       "[12]"
+      ],
+      [
+       "4 Kinder rennen. Wer wird Erster, wer Zweiter?",
+       "[ja]",
+       "[12]"
+      ],
+      [
+       "2 von 4 Kindern haben zusammen Tafeldienst.",
+       "[nein]",
+       "[6]"
+      ]
+     ],
+     "zl": 5,
+     "sp": 3,
+     "kopf": true,
+     "breiten": "inhalt",
+     "zh": 13
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Begründe an einem Fall aus der Tabelle. Schreibe: Die Reihenfolge zählt (nicht), weil …",
+     "loesung": "Beispiel: Beim Rennen zählt die Reihenfolge. Ali Erster und Ben Zweiter ist etwas anderes als Ben Erster und Ali Zweiter.",
+     "z": 3
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Du würfelst mit einem roten und einem blauen Würfel. Schreibe alle Würfe mit der Summe 4 auf.",
+     "loesung": "rot 1 und blau 3, rot 2 und blau 2, rot 3 und blau 1: 3 Würfe",
+     "z": 2
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Beim Zahlenschloss darf nun jede Ziffer auch doppelt vorkommen. Finde alle Zahlen und ordne sie.",
+     "niveau": 3,
+     "loesung": "11, 12, 13, 14, 21, 22, 23, 24, 31, 32, 33, 34, 41, 42, 43, 44: 16 Zahlen",
+     "z": 4
+    }
+   ]
+  }
+ ]
+}

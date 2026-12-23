@@ -1,0 +1,606 @@
+{
+ "thema": "mathe/schriftliche-multiplikation",
+ "titel": "Nepers Streifen: Wir bauen eine Malmaschine aus Papier",
+ "kurz": "Die Kinder füllen Rechenstreifen aus, multiplizieren damit und erklären am Malkreuz, warum man schräg addieren muss.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Mit Neperschen Streifen multiplizieren und die Rechenschritte am Malkreuz erklären",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Zahl und Operation",
+   "quelle": {
+    "id": "th10-m-6",
+    "t": "die Rechenschritte der schriftlichen Addition, Subtraktion, Multiplikation und Division an Aufgabenbeispielen erklären"
+   }
+  },
+  "amk": [
+   "Mit mathematischen Objekten und Werkzeugen arbeiten",
+   "Mathematisch kommunizieren"
+  ],
+  "kinderziel": "Heute bauen wir eine Malmaschine aus Papier und finden heraus, warum sie richtig rechnet.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit dem kleinen Einmaleins",
+     "mass": "richtig",
+     "inhalt": "die Felder der Rechenstreifen mit Zehnern und Einern",
+     "op": "ausfüllen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mit mathematischen Objekten und Werkzeugen arbeiten"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit drei selbst ausgefüllten Streifen und weiteren vorgedruckten",
+     "erw": "mit allen sechs leeren Streifen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit den gelegten Streifen",
+     "mass": "richtig",
+     "inhalt": "das Produkt aus einer einstelligen und einer mehrstelligen Zahl",
+     "op": "ablesen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mit mathematischen Objekten und Werkzeugen arbeiten"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit zweistelligen Zahlen",
+     "erw": "mit einem zweistelligen ersten Faktor aus zwei Zeilen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Vergleich mit dem Malkreuz",
+     "mass": "nachvollziehbar",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum die Maschine schräg addiert"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit den drei Farben für 800, 280 und 32",
+     "erw": "mit den Wörtern Stellenwert und Übertrag"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in einer Anleitung für die Parallelklasse",
+     "mass": "in der richtigen Reihenfolge",
+     "inhalt": "die Schritte der Malmaschine",
+     "op": "beschreiben"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit vier vorgegebenen Satzanfängen",
+     "erw": "mit einem Satz zum Übertrag und zur Null"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Nachrechnen nach der fremden Anleitung",
+     "mass": "hilfsbereit",
+     "inhalt": "dem anderen Kind eine unklare Stelle",
+     "op": "nennen"
+    },
+    "th": [
+     "sozial"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satz „Bei Schritt … wusste ich nicht …“",
+     "erw": "mit einem Verbesserungsvorschlag"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Heftet die großen Streifen „mal“, 2, 7 und 8 an die Tafel, Zeilen 2 bis 9 abgedeckt bis auf die gewählte.\nSagt: „Meine Malmaschine kennt jedes Ergebnis. Nennt mir eine Zahl von 2 bis 9.“\nDeckt nur diese Zeile auf, liest rechts beginnend schräg ab und schreibt das Ergebnis an, ohne etwas zu erklären. Bei 4: 1112.\nWiederholt es mit einer zweiten Zahl und fragt: „Was steht auf den Streifen? Und was tue ich mit den Augen?“",
+    "kinder": "Nennen eine Zahl und überschlagen: „4 · 278, das sind ungefähr 4 · 300, also 1200.“\nSchauen auf die Felder und vermuten: „Da stehen Malaufgaben.“ oder „Sie zählt schräg zusammen.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Große Streifen für die Tafel (Plakatkarton), Abdeckblätter"
+     }
+    ],
+    "kommentar": "Das Staunen richtet den Blick auf zwei Fragen: Was steht in den Feldern, und wie wird abgelesen? Die Papierstreifen gehen auf Neper zurück [[pkbhsm 1]]."
+   },
+   {
+    "phase": "Maschine bauen",
+    "min": 22,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Lernwerkstatt",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zeigt ein Feld: „7 mal 4 ist 28, die 2 oben links, die 8 unten rechts.“ Fragt: „Und 2 mal 4?“\nVerteilt die Vorlage je Paar und teilt: Ein Kind füllt 3, 4, 6, das andere 7, 8, 9.\nGibt Basis-Paaren die fertigen Streifen 7, 8 und 9 zum Ausschneiden, sie füllen 3, 4, 6 gemeinsam.\nVor dem Schneiden: „Tauscht und prüft drei Felder mit der Umkehraufgabe.“",
+    "kinder": "Antworten: „0 oben, 8 unten.“\nFüllen die Streifen aus und prüfen sich gegenseitig.\nSchneiden entlang der Lücken alle Streifen aus und legen sie in ihren Umschlag.\nFrühfertige rechnen mit den ersten Streifen 4 · 36.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar: Schere, Briefumschlag, Bleistift"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Jedes Feld ist eine Aufgabe des kleinen Einmaleins. Zehner und Einer getrennt zu schreiben bereitet das stellengerechte Addieren vor.",
+    "auftrag": [
+     "22 Minuten",
+     "Fülle deine Streifen aus und schneide sie aus.",
+     "Mit dem Partnerkind, jeder die Hälfte",
+     "Malreihen, fertige Streifen zum Vergleichen",
+     "Fertig, wenn alle Streifen geprüft im Umschlag liegen.",
+     "Das Partnerkind prüft drei Felder.",
+     "Streifenvorlage"
+    ]
+   },
+   {
+    "phase": "Ablesen üben",
+    "min": 18,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Vormachen",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Legt mit den großen Streifen 6 · 34 und spricht: „Rechts unten allein, dann die nächste Schräge. Ab 10 wandert 1 weiter.“\nTeilt das Blatt aus: „Beginnt bei euren Sternen, überschlagt zuerst.“\nFragt bei 6 · 507: „Was macht der Streifen 0? Darfst du ihn weglassen?“\nFragt bei 23 · 478: „Für welche Zahl steht die 2? Was heißt das für Zeile 2?“",
+    "kinder": "Legen „mal“-Streifen und Zahlenstreifen nebeneinander und lesen abwechselnd ab.\nMerken sich den Übertrag mit den Fingern.\nAntworten: „Ohne den Nullstreifen rutscht die 5 an die falsche Stelle.“\nErweiterte: „Die 2 sind 2 Zehner, also hängt an 956 eine 0.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b3"
+     },
+     {
+      "typ": "frei",
+      "name": "die ausgeschnittenen Streifen"
+     }
+    ],
+    "kommentar": "Der Übertrag und die Null sind bekannte Fehlerstellen [[pkbmsk8a 156]], deshalb kommen beide gezielt vor.",
+    "auftrag": [
+     "18 Minuten",
+     "Lege die Streifen und lies schräg ab.",
+     "Zu zweit, ein Kind legt, eines liest, dann Tausch",
+     "Überschlag, Vormachen an der Tafel",
+     "Fertig, wenn die Aufgaben deiner Sterne gerechnet sind.",
+     "Vergleicht mit dem Überschlag und mit dem Nachbarpaar.",
+     "Blatt „So rechnet die Malmaschine“, Aufgaben 1 bis 3"
+    ]
+   },
+   {
+    "phase": "Bewegungspause",
+    "min": 4,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [],
+    "lehrer": "Ruft Ergebnisse wie 28: Die Kinder klatschen die Zehner über dem Kopf und stampfen die Einer.",
+    "kinder": "Klatschen und stampfen, bei 6 gibt es nur Stampfer.",
+    "medien": [],
+    "kommentar": "Die Trennung in Zehner und Einer wird körperlich wiederholt, bevor sie erklärt werden muss."
+   },
+   {
+    "phase": "Warum rechnet die Maschine richtig?",
+    "min": 16,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Think-Pair-Share",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Stellt den Auftrag: „Rechnet 4 · 278 auch im Malkreuz. Sucht 800, 280 und 32 auf den Streifen.“\nGibt jeder Zahl eine Farbe und lässt sie im fertigen Streifenbild an der Tafel markieren.\nFragt: „Im Feld steht 28. Warum ist das hier 280?“ Und: „Welche Ziffern stehen in einer Schräge?“\nHält fest: In einer Schräge stehen Ziffern mit demselben Stellenwert.",
+    "kinder": "Füllen das Malkreuz: 800, 280, 32, zusammen 1112.\nFinden 08 auf Streifen 2, 28 auf Streifen 7, 32 auf Streifen 8.\nErklären: „Streifen 7 steht an der Zehnerstelle, darum sind es 28 Zehner.“\nErklären: „Die 3 von 32 und die 8 von 28 sind beide Zehner, darum addiert man sie.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b3"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "Buntstifte in drei Farben"
+     }
+    ],
+    "kommentar": "Die Verrechnung der Stellenwerte ist beim schriftlichen Multiplizieren nicht direkt sichtbar [[pkbmsk8a 153]]. Die Farben verbinden Malkreuz und Streifen.",
+    "auftrag": [
+     "16 Minuten",
+     "Sucht die Teilergebnisse des Malkreuzes auf den Streifen.",
+     "Erst allein, dann zu zweit, dann alle",
+     "Drei Farben, Stellenwerttafel an der Tafel",
+     "Fertig, wenn ihr einen Satz mit „Stellenwert“ sagen könnt.",
+     "Erklärt es dem Nachbarpaar.",
+     "Blatt, Aufgaben 4 und 5"
+    ]
+   },
+   {
+    "phase": "Anleitung schreiben",
+    "min": 12,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     4,
+     5
+    ],
+    "lehrer": "Sagt: „Die Parallelklasse hat die Streifen, aber weiß nicht, was sie tun soll.“\nSchreibt vier Satzanfänge an: „Zuerst lege ich … Dann suche ich … Danach addiere ich … Wenn es 10 oder mehr sind, …“\nFordert nach 8 Minuten zum Tausch auf: „Rechne 3 · 265 nur so, wie es dort steht.“",
+    "kinder": "Schreiben ihre Anleitung.\nTauschen, folgen Schritt für Schritt und markieren unklare Stellen: „Bei Schritt 3 wusste ich nicht, wo ich anfange.“\nVerbessern ihren Text.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b3"
+     }
+    ],
+    "kommentar": "Ob eine Anleitung trägt, zeigt sich erst, wenn ein anderes Kind danach rechnet.",
+    "auftrag": [
+     "12 Minuten",
+     "Schreibe die Schritte so auf, dass jemand sie nachmachen kann.",
+     "Allein schreiben, dann Tausch",
+     "Vier Satzanfänge",
+     "Fertig, wenn das Partnerkind 795 herausbekommt.",
+     "Das Partnerkind rechnet nach der Anleitung.",
+     "Blatt, Aufgaben 6 bis 8"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl",
+     "ea"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Exit-Ticket",
+     "Blitzlicht"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Zeigt Streifen 6 und 9 mit Zeile 7 (4|2 und 6|3). „Lies 7 · 69 ab und schreibe einen Satz: Welche Ziffern hast du zusammengezählt und warum?“\nFragt: „Ist die Maschine klug, oder wo steckt das Rechnen?“",
+    "kinder": "Rechnen 483 und schreiben: „6 und 2 sind beide Zehner.“\nAntworten etwa: „Wir haben das Einmaleins vorher hineingeschrieben.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "kleine Zettel, große Streifen"
+     }
+    ],
+    "kommentar": "Die Antwort zeigt, ob der Grund verstanden ist. Die Maschine nimmt das Merken ab, nicht das Denken in Stellenwerten."
+   }
+  ],
+  "material": "Je Paar (12): Streifenvorlage, Schere, Briefumschlag; Basis-Paare dazu ein Blatt „Fertige Streifen“, aus dem sie 7, 8 und 9 ausschneiden\nJe Kind: Blatt „So rechnet die Malmaschine“, Bleistift, drei Buntstifte\nTafel: große Streifen „mal“, 2, 3, 4, 6, 7, 8, 9 aus Plakatkarton (Feld 8 mal 8 cm), Abdeckblätter, 1 vergrößertes Blatt „Fertige Streifen“\nKleine Zettel für die Reflexion, Timer",
+  "notizen": "Didaktischer Schwerpunkt\n– Die Streifen speichern die Einmaleinsergebnisse. Beim Ablesen werden gleiche Stellenwerte zusammengezählt.\n– Jede Ziffer kommt auf der Vorlage nur einmal vor. Darum haben alle Aufgaben der großen Zahl verschiedene Ziffern.\nAblesen am Beispiel 4 · 278 (Zeile 4: 0|8, 2|8, 3|2)\n– Einer 2. Zehner 3 + 8 = 11, schreibe 1, merke 1. Hunderter 2 + 8 + 1 = 11, schreibe 1, merke 1. Tausender 0 + 1 = 1. Ergebnis 1112.\nLösungen\n– 4 · 36 = 144, 3 · 42 = 126, 6 · 34 = 204, 4 · 278 = 1112, 6 · 507 = 3042, 7 · 465 = 3255, 23 · 478 = 10 994, 3 · 265 = 795, 7 · 69 = 483\nDifferenzierung\n– Basis: füllt 3, 4 und 6, bekommt 7, 8 und 9 fertig; rechnet die Aufgaben mit einem Stern; Anleitung mit den vier Satzanfängen.\n– Erweitert: füllt alle sechs leeren Streifen; rechnet 23 · 478 aus zwei Zeilen und vergleicht mit dem Normalverfahren, falls schon bekannt, sonst mit dem Malkreuz.\nSicherheit\n– Scheren am Platz lassen, mit geschlossener Spitze weitergeben.\nVorbereiten\n– Die Streifenvorlage auf A3 vergrößert drucken, dann schreibt es sich leichter.\nWenn die Zeit knapp wird\n– Alle Paare bekommen 7, 8 und 9 fertig.\n– Die Bewegungspause bleibt kurz, der Tausch der Anleitung findet in der nächsten Stunde statt.",
+  "sachanalyse": "Die Neperschen Streifen\n– John Neper (1550 bis 1617) erfand ein Rechenmittel aus Holzstäben, heute nutzt man eine Papierversion [[pkbhsm 1]]\n– Stellenwertweise wird multipliziert und dann stellengerecht schräg addiert [[pkbhsm 1]]\n– Die Papierversion passt zum Malkreuz und ist zugleich ein schriftliches Verfahren [[pkbhsm 1]]\nEinordnung der Rechenwege\n– Schriftliches Rechnen ist Ziffernrechnen nach festen Regeln, halbschriftliches nutzt ganze Zahlen [[pkbhsm 1]]\n– Beim Malkreuz wird jeder Teilsummand mit jedem anderen multipliziert [[pkbhsm 1]]\n– Schriftliche Verfahren sind Konventionen, die Kinder meist nur bei starker Steuerung entdecken [[pkbhsm 1]]\n– Das schriftliche Verfahren soll eine Methode unter mehreren sein, nicht die Krönung [[pkbhsm 2]]\nSchwierigkeiten\n– Überträge werden vergessen oder nicht beim richtigen Stellenwert verrechnet [[pkbmsk8a 156]]\n– Multiplikation mit 0 wird zum Teil wie Multiplikation mit 1 behandelt [[pkbmsk8a 156]]\n– Voraussetzung ist ein sicherer, verständiger Umgang mit dem Malkreuz [[pkbmsk8a 153]]",
+  "lernvoraussetzungen": "Die Kinder beherrschen das kleine Einmaleins weitgehend, kennen Stellenwerte und haben Aufgaben mit dem Malkreuz gerechnet. Das schriftliche Normalverfahren muss für diese Stunde nicht sicher sein.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Aufgaben des kleinen Einmaleins abrufen oder ableiten",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "mit dem Malkreuz multiplizieren",
+     "kb": "sach",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "genau ausschneiden und Material ordnen",
+     "kb": "methode",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "Rückmeldung zum eigenen Text annehmen",
+     "kb": "selbst",
+     "tz": [
+      4,
+      5
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Überträge gehen beim schrägen Ablesen verloren.",
+     "b": [
+      "pkbmsk8a",
+      "156"
+     ]
+    },
+    {
+     "t": "Die Zahlen im Feld werden als Zahl 28 addiert statt als 2 und 8 in verschiedenen Stellen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Basis-Paare erhalten einen Teil der Streifen fertig",
+     "art": "diff"
+    },
+    {
+     "t": "Zweistelliger Faktor aus zwei Zeilen für sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter Zeile, schräg, Stelle, Übertrag an der Tafel",
+     "art": "sprache"
+    },
+    {
+     "t": "Große Streifen und Umschläge vorbereiten",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann mit dem kleinen Einmaleins richtig die Felder der Rechenstreifen mit Zehnern und Einern ausfüllen.",
+   "Der Schüler kann mit den gelegten Streifen richtig das Produkt aus einer einstelligen und einer mehrstelligen Zahl ablesen.",
+   "Der Schüler kann am Vergleich mit dem Malkreuz nachvollziehbar erklären, warum die Maschine schräg addiert.",
+   "Der Schüler kann in einer Anleitung für die Parallelklasse in der richtigen Reihenfolge die Schritte der Malmaschine beschreiben.",
+   "Der Schüler kann beim Nachrechnen nach der fremden Anleitung hilfsbereit dem anderen Kind eine unklare Stelle nennen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Streifenvorlage zum Ausfüllen",
+   "s": {
+    "titel": "Meine Malmaschine",
+    "groesse": 13
+   },
+   "bs": [
+    {
+     "text": "Schreibe in jedes leere Feld das Ergebnis: **Zahl oben mal Zahl links**. Zehner oben links, Einer unten rechts. Bei 6 schreibst du 0 und 6. Dann schneide die Streifen aus.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 714 604' width='714' height='604' font-family='sans-serif' text-anchor='middle' fill='%231e2633'%3E%3Cpath fill='%23fff' d='M0 0h714v604h-714z'/%3E%3Cpath fill='%23d9dee6' d='M2 2h60v600h-60z'/%3E%3Cpath fill='%23fde3a0' d='M67 2h60v60h-60zM132 2h60v60h-60zM197 2h60v60h-60zM262 2h60v60h-60zM327 2h60v60h-60zM392 2h60v60h-60zM457 2h60v60h-60zM522 2h60v60h-60zM587 2h60v60h-60zM652 2h60v60h-60z'/%3E%3Cpath fill='none' stroke='%231e2633' stroke-width='1.5' d='M2 2v600m60 0v-600M67 2v600m60 0v-600M132 2v600m60 0v-600M197 2v600m60 0v-600M262 2v600m60 0v-600M327 2v600m60 0v-600M392 2v600m60 0v-600M457 2v600m60 0v-600M522 2v600m60 0v-600M587 2v600m60 0v-600M652 2v600m60 0v-600M67 122l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60M67 182l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60M67 242l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60M67 302l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60M67 362l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60M67 422l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60M67 482l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60M67 542l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60M67 602l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60'/%3E%3Cpath fill='none' stroke='%231e2633' stroke-width='1.5' stroke-dasharray='60 5' d='M2 2h710M2 62h710M2 122h710M2 182h710M2 242h710M2 302h710M2 362h710M2 422h710M2 482h710M2 542h710M2 602h710'/%3E%3Cg font-weight='bold' font-size='28'%3E%3Ctext x='32' y='40' font-size='20'%3Emal%3C/text%3E%3Ctext x='97' y='42'%3E0%3C/text%3E%3Ctext x='162' y='42'%3E1%3C/text%3E%3Ctext x='227' y='42'%3E2%3C/text%3E%3Ctext x='292' y='42'%3E3%3C/text%3E%3Ctext x='357' y='42'%3E4%3C/text%3E%3Ctext x='422' y='42'%3E5%3C/text%3E%3Ctext x='487' y='42'%3E6%3C/text%3E%3Ctext x='552' y='42'%3E7%3C/text%3E%3Ctext x='617' y='42'%3E8%3C/text%3E%3Ctext x='682' y='42'%3E9%3C/text%3E%3Ctext x='32' y='101'%3E1%3C/text%3E%3Ctext x='32' y='161'%3E2%3C/text%3E%3Ctext x='32' y='221'%3E3%3C/text%3E%3Ctext x='32' y='281'%3E4%3C/text%3E%3Ctext x='32' y='341'%3E5%3C/text%3E%3Ctext x='32' y='401'%3E6%3C/text%3E%3Ctext x='32' y='461'%3E7%3C/text%3E%3Ctext x='32' y='521'%3E8%3C/text%3E%3Ctext x='32' y='581'%3E9%3C/text%3E%3C/g%3E%3Cg font-size='24'%3E%3Ctext y='89' x='86 151 216 411'%3E0000%3C/text%3E%3Ctext y='113' x='109 174 239 434'%3E0125%3C/text%3E%3Ctext y='149' x='86 151 216 411'%3E0001%3C/text%3E%3Ctext y='173' x='109 174 239 434'%3E0240%3C/text%3E%3Ctext y='209' x='86 151 216 411'%3E0001%3C/text%3E%3Ctext y='233' x='109 174 239 434'%3E0365%3C/text%3E%3Ctext y='269' x='86 151 216 411'%3E0002%3C/text%3E%3Ctext y='293' x='109 174 239 434'%3E0480%3C/text%3E%3Ctext y='329' x='86 151 216 411'%3E0012%3C/text%3E%3Ctext y='353' x='109 174 239 434'%3E0505%3C/text%3E%3Ctext y='389' x='86 151 216 411'%3E0013%3C/text%3E%3Ctext y='413' x='109 174 239 434'%3E0620%3C/text%3E%3Ctext y='449' x='86 151 216 411'%3E0013%3C/text%3E%3Ctext y='473' x='109 174 239 434'%3E0745%3C/text%3E%3Ctext y='509' x='86 151 216 411'%3E0014%3C/text%3E%3Ctext y='533' x='109 174 239 434'%3E0860%3C/text%3E%3Ctext y='569' x='86 151 216 411'%3E0014%3C/text%3E%3Ctext y='593' x='109 174 239 434'%3E0985%3C/text%3E%3C/g%3E%3C/svg%3E",
+     "ratio": 0.84593837535014,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "Die Streifen 0, 1, 2 und 5 sind schon fertig.",
+     "typ": "bild"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Fertige Streifen (Hilfe und Lösung)",
+   "s": {
+    "titel": "Fertige Streifen",
+    "groesse": 13,
+    "kopf": {
+     "name": false,
+     "datum": false,
+     "klasse": false,
+     "nr": false
+    }
+   },
+   "bs": [
+    {
+     "text": "Zum Vergleichen und für alle, die nur einen Teil der Streifen selbst ausfüllen.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 714 604' width='714' height='604' font-family='sans-serif' text-anchor='middle' fill='%231e2633'%3E%3Cpath fill='%23fff' d='M0 0h714v604h-714z'/%3E%3Cpath fill='%23d9dee6' d='M2 2h60v600h-60z'/%3E%3Cpath fill='%23fde3a0' d='M67 2h60v60h-60zM132 2h60v60h-60zM197 2h60v60h-60zM262 2h60v60h-60zM327 2h60v60h-60zM392 2h60v60h-60zM457 2h60v60h-60zM522 2h60v60h-60zM587 2h60v60h-60zM652 2h60v60h-60z'/%3E%3Cpath fill='none' stroke='%231e2633' stroke-width='1.5' d='M2 2v600m60 0v-600M67 2v600m60 0v-600M132 2v600m60 0v-600M197 2v600m60 0v-600M262 2v600m60 0v-600M327 2v600m60 0v-600M392 2v600m60 0v-600M457 2v600m60 0v-600M522 2v600m60 0v-600M587 2v600m60 0v-600M652 2v600m60 0v-600M67 122l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60M67 182l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60M67 242l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60M67 302l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60M67 362l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60M67 422l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60M67 482l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60M67 542l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60M67 602l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60l60-60m5 60'/%3E%3Cpath fill='none' stroke='%231e2633' stroke-width='1.5' stroke-dasharray='60 5' d='M2 2h710M2 62h710M2 122h710M2 182h710M2 242h710M2 302h710M2 362h710M2 422h710M2 482h710M2 542h710M2 602h710'/%3E%3Cg font-weight='bold' font-size='28'%3E%3Ctext x='32' y='40' font-size='20'%3Emal%3C/text%3E%3Ctext x='97' y='42'%3E0%3C/text%3E%3Ctext x='162' y='42'%3E1%3C/text%3E%3Ctext x='227' y='42'%3E2%3C/text%3E%3Ctext x='292' y='42'%3E3%3C/text%3E%3Ctext x='357' y='42'%3E4%3C/text%3E%3Ctext x='422' y='42'%3E5%3C/text%3E%3Ctext x='487' y='42'%3E6%3C/text%3E%3Ctext x='552' y='42'%3E7%3C/text%3E%3Ctext x='617' y='42'%3E8%3C/text%3E%3Ctext x='682' y='42'%3E9%3C/text%3E%3Ctext x='32' y='101'%3E1%3C/text%3E%3Ctext x='32' y='161'%3E2%3C/text%3E%3Ctext x='32' y='221'%3E3%3C/text%3E%3Ctext x='32' y='281'%3E4%3C/text%3E%3Ctext x='32' y='341'%3E5%3C/text%3E%3Ctext x='32' y='401'%3E6%3C/text%3E%3Ctext x='32' y='461'%3E7%3C/text%3E%3Ctext x='32' y='521'%3E8%3C/text%3E%3Ctext x='32' y='581'%3E9%3C/text%3E%3C/g%3E%3Cg font-size='24'%3E%3Ctext y='89' x='86 151 216 281 346 411 476 541 606 671'%3E0000000000%3C/text%3E%3Ctext y='113' x='109 174 239 304 369 434 499 564 629 694'%3E0123456789%3C/text%3E%3Ctext y='149' x='86 151 216 281 346 411 476 541 606 671'%3E0000011111%3C/text%3E%3Ctext y='173' x='109 174 239 304 369 434 499 564 629 694'%3E0246802468%3C/text%3E%3Ctext y='209' x='86 151 216 281 346 411 476 541 606 671'%3E0000111222%3C/text%3E%3Ctext y='233' x='109 174 239 304 369 434 499 564 629 694'%3E0369258147%3C/text%3E%3Ctext y='269' x='86 151 216 281 346 411 476 541 606 671'%3E0001122233%3C/text%3E%3Ctext y='293' x='109 174 239 304 369 434 499 564 629 694'%3E0482604826%3C/text%3E%3Ctext y='329' x='86 151 216 281 346 411 476 541 606 671'%3E0011223344%3C/text%3E%3Ctext y='353' x='109 174 239 304 369 434 499 564 629 694'%3E0505050505%3C/text%3E%3Ctext y='389' x='86 151 216 281 346 411 476 541 606 671'%3E0011233445%3C/text%3E%3Ctext y='413' x='109 174 239 304 369 434 499 564 629 694'%3E0628406284%3C/text%3E%3Ctext y='449' x='86 151 216 281 346 411 476 541 606 671'%3E0012234456%3C/text%3E%3Ctext y='473' x='109 174 239 304 369 434 499 564 629 694'%3E0741852963%3C/text%3E%3Ctext y='509' x='86 151 216 281 346 411 476 541 606 671'%3E0012344567%3C/text%3E%3Ctext y='533' x='109 174 239 304 369 434 499 564 629 694'%3E0864208642%3C/text%3E%3Ctext y='569' x='86 151 216 281 346 411 476 541 606 671'%3E0012345678%3C/text%3E%3Ctext y='593' x='109 174 239 304 369 434 499 564 629 694'%3E0987654321%3C/text%3E%3C/g%3E%3C/svg%3E",
+     "ratio": 0.84593837535014,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "name": "Malmaschine: rechnen und erklären",
+   "s": {
+    "titel": "So rechnet die Malmaschine",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "anw": "★ Lege die Streifen nebeneinander und lies schräg ab: 4 · 36, 3 · 42 und 6 · 34.",
+     "loesung": "4 · 36 = 144, 3 · 42 = 126, 6 · 34 = 204",
+     "niveau": 0,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "★★ Rechne ebenso: 4 · 278, 6 · 507 und 7 · 465.",
+     "loesung": "4 · 278 = 1112, 6 · 507 = 3042, 7 · 465 = 3255",
+     "niveau": 0,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "★★★ 23 · 478: Lies die Zeile 2 (Zehner) und die Zeile 3 (Einer) ab. Prüfe mit dem Malkreuz.",
+     "loesung": "20 · 478 = 9560, 3 · 478 = 1434, zusammen 10 994",
+     "niveau": 0,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Fülle das Malkreuz für 4 · 278 aus.",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "·",
+       "200",
+       "70",
+       "8"
+      ],
+      [
+       "4",
+       "[800]",
+       "[280]",
+       "[32]"
+      ]
+     ],
+     "zl": 2,
+     "sp": 4,
+     "kopf": true,
+     "zh": 9,
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Male auf euren Streifen 2, 7 und 8 das Feld in Zeile 4 an, jedes in der Farbe seiner Zahl im Malkreuz. Warum addiert die Maschine schräg?",
+     "loesung": "Schräg stehen Ziffern mit demselben Stellenwert, zum Beispiel die 3 Zehner aus 32 und die 8 Zehner aus 280.",
+     "niveau": 0,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "typ": "umbruch"
+    },
+    {
+     "anw": "Schreibe eine Anleitung für die Parallelklasse: So bedienst du die Malmaschine.",
+     "loesung": "1. Lege neben den Mal-Streifen die Streifen der großen Zahl. 2. Suche die Zeile der kleinen Zahl. 3. Addiere schräg von rechts nach links. 4. Ab 10 wandert ein Übertrag nach links.",
+     "niveau": 0,
+     "z": 10,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Gib deine Anleitung einem anderen Kind. Es rechnet 3 · 265 genau nach deinen Schritten. Ergebnis:",
+     "loesung": "795",
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "★★ Wann nimmst du lieber die Streifen, wann das Kopfrechnen? Gib ein Beispiel.",
+     "loesung": "Zum Beispiel: 3 · 200 rechne ich im Kopf, 7 · 465 mit den Streifen.",
+     "niveau": 0,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

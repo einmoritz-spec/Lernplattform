@@ -1,0 +1,369 @@
+{
+ "thema": "deutsch/handlungs-produktionsorientiert",
+ "titel": "Wie klingt der dunkle Wald? Hänsel und Gretel mit Geräuschen",
+ "kurz": "Die Kinder deuten die Stimmung einer Märchenstelle mit Klängen, führen sie zum Vorlesen auf und begründen ihre Wahl mit Wörtern aus dem Text.",
+ "klasse": "2",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Zu einer Märchenstelle lebendige Vorstellungen äußern und mit Wörtern aus dem Text belegen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "selbst"
+   ],
+   "kb": "Lesen",
+   "quelle": {
+    "id": "th10-d-6",
+    "t": "lebendige Vorstellungen zum Gelesenen äußern,"
+   }
+  },
+  "grobziel2": "Atmosphäre einer Geschichte mit Klängen darstellen",
+  "grobMeta2": {
+   "th": [
+    "methode"
+   ],
+   "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+   "quelle": {
+    "id": "kmk-d-tm3",
+    "t": "setzen Informationen zu Raum, Zeit, Handlung, Figuren und Atmosphäre in Vorstellungen um und stellen diese mithilfe handlungs- und produktionsorientierter Verfahren (z. B. in einer Zeichnung, im szenischen Spiel, als Standbild) und im Gespräch dar,"
+   }
+  },
+  "kinderziel": "Heute lassen wir den dunklen Wald klingen.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Zuhören und Lesen",
+     "mass": "anschaulich",
+     "inhalt": "ihre Vorstellungen vom nächtlichen Wald",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "I",
+    "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Ich sehe …“ oder „Ich höre …“",
+     "erw": "mit einem Vergleich von zwei Stellen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in ihrem Abschnitt",
+     "mass": "passend",
+     "inhalt": "Klangwörter und eine Stimmung",
+     "op": "auswählen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "kb": "Lesen",
+    "diff": {
+     "an": true,
+     "basis": "mit einem Klangwort, das die Gruppe zusammen sucht, zum Beispiel „knackt“",
+     "erw": "mit den Wörtern, die einen Stimmungswechsel zeigen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Körper, Dingen und Instrumenten",
+     "mass": "im richtigen Moment",
+     "inhalt": "eine Klangfolge zum Abschnitt",
+     "op": "spielen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+    "diff": {
+     "an": true,
+     "basis": "mit einem Klang zu genau einem Wort, das auf der Textkarte mit dem Finger verfolgt wird",
+     "erw": "mit dem Einsatzzeichen für die Gruppe und lauter, leiser oder Stille beim Stimmungswechsel"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach dem Zuhören",
+     "mass": "mit einem Wort aus dem Text",
+     "inhalt": "die erratene Stimmung",
+     "op": "begründen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "kb": "Lesen",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Das Wort … passt zu …“",
+     "erw": "mit einem Grund, warum auch eine zweite Stimmung möglich ist"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Hinführung: Kino im Kopf",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Erzählen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Sagt: „Macht die Augen zu oder schaut auf den Boden. Hört, wie Hänsel und Gretel nachts im Wald sitzen.“\nLiest den ganzen Text langsam vor (siehe Notizen), mit Pausen zwischen den sechs Abschnitten.\nFragt: „Was hast du im Kopf gesehen? Was hast du gehört?“\nSagt: „Heute macht ihr hörbar, wie sich dieser Wald anfühlt.“",
+    "kinder": "Werden still.\nHören zu.\nErzählen: „Ich habe eine große dunkle Tanne gesehen.“ „Ich habe die Eule gehört.“\nStellen Fragen zum Märchen und sagen, was sie schon wissen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Text „Nachts im Wald“"
+     }
+    ],
+    "kommentar": "Zuerst entstehen eigene Vorstellungen, erst danach kommt die Arbeit am Wortlaut. So haben die Klänge später einen Bezug.",
+    "kommentarAp": "Die vertraute Märchenwelt gibt Sicherheit. Niemand muss die Augen schließen."
+   },
+   {
+    "phase": "Erschließung: Wörter, die klingen",
+    "min": 9,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Textarbeit"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Bildet sechs Vierergruppen und gibt jeder ihren Abschnitt als große Textkarte (1 bis 6).\nMacht an Abschnitt 1 vor: „Rauscht, das kann ich hören. Ich kreise es ein.“\nSagt: „Lest euren Abschnitt. Kreist Klangwörter ein. Wählt dann eine Stimmungskarte.“\nGeht herum, liest mit und fragt: „Welches Wort verrät euch die Stimmung?“",
+    "kinder": "Holen ihre Textkarte.\nSchauen beim Einkreisen zu.\nLesen reihum, kreisen ein, zum Beispiel „knackt“, „Schuhu“, „flüstert“.\nLegen eine Stimmungskarte verdeckt neben den Text und zeigen auf das Wort, das sie verrät.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Sechs Textkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "Stimmungskarten"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Ein kurzer Abschnitt je Gruppe ist auch für langsam Lesende schaffbar. Die Stimmungskarte zwingt, sich auf eine Deutung zu einigen und sie am Wort festzumachen.",
+    "kommentarAp": "Die verdeckte Karte wird zum Geheimnis für die Zuhörenden, das spornt an.",
+    "auftrag": [
+     "9 Minuten",
+     "Lest euren Abschnitt, kreist Klangwörter ein und wählt eine Stimmung.",
+     "In der Vierergruppe",
+     "Die Lehrkraft liest auf Wunsch vor",
+     "Fertig, wenn mindestens zwei Wörter eingekreist sind und eine Karte liegt.",
+     "Jedes Kind zeigt auf ein Wort, das zur Stimmung passt.",
+     "Textkarte und Stimmungskarte"
+    ]
+   },
+   {
+    "phase": "Klangwerkstatt",
+    "min": 13,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Zeigt das Stoppzeichen: ein Schlag auf die Triangel, alle legen die Hände auf den Tisch.\nVerteilt die Klangkisten und sagt: „Probiert leise. Ein Klang für ein Wort. Dann legt ihr eure Reihenfolge mit Gegenständen.“\nFragt: „Wie klingt es, wenn jemand flüstert? Wo wird es still?“\nSpielt nach 9 Minuten mit: „Ich lese euren Abschnitt, ihr spielt.“ Geht von Gruppe zu Gruppe.",
+    "kinder": "Üben das Stoppzeichen einmal.\nProbieren Körpergeräusche, Dinge und Instrumente aus.\nLegen für jeden Klang einen Gegenstand in eine Reihe und üben.\nSpielen einmal mit, während die Lehrkraft liest. Schnelle Gruppen überlegen, wo eine Stille besser wirkt als ein Klang.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Klangkiste je Gruppe"
+     },
+     {
+      "typ": "frei",
+      "name": "Triangel für das Stoppzeichen"
+     },
+     {
+      "typ": "werkz",
+      "ref": "laut",
+      "name": "Lautstärke-Anzeige"
+     }
+    ],
+    "kommentar": "Beim Ausprobieren vergleichen die Kinder Klang und Textstimmung. Die Gegenstandsreihe hält die Reihenfolge fest, ohne dass geschrieben werden muss.",
+    "kommentarAp": "Die Stoppregel schützt die Konzentration. Jedes Kind hat einen eigenen Klang.",
+    "auftrag": [
+     "13 Minuten",
+     "Findet Klänge zu euren Wörtern und legt die Reihenfolge.",
+     "In der Vierergruppe, jedes Kind mit einem Klang",
+     "Klangkiste, Textkarte",
+     "Fertig, wenn ihr euren Abschnitt zweimal hintereinander gleich spielen könnt.",
+     "Die Lehrkraft liest, ihr spielt einmal mit.",
+     "Klangfolge zu eurem Abschnitt"
+    ]
+   },
+   {
+    "phase": "Aufführung: Die Klangszene",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Hängt die Stimmungskarten an die Tafel und nummeriert sie.\nRuft die Gruppen in der Reihenfolge 1 bis 6 auf und liest ihren Abschnitt langsam, während sie spielen.\nFragt danach: „Welche Stimmung? Zeigt mit den Fingern die Nummer. Welches Wort hat es verraten?“",
+    "kinder": "Die Zuhörenden sitzen im Halbkreis, die Instrumente liegen still.\nDie Gruppe spielt zu ihrem Abschnitt, die anderen hören.\nZeigen eine Nummer und nennen ein Wort oder eine Stelle. Die Gruppe deckt ihre Karte auf.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Sechs Textkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "Stimmungskarten an der Tafel"
+     }
+    ],
+    "kommentar": "Die Zuhörenden deuten den Klang zurück auf den Text. So bleibt die Vertonung an das Märchen gebunden. Mehrere Antworten sind möglich, wenn sie begründet werden.",
+    "kommentarAp": "Jede Gruppe ist einmal Bühne und fünfmal Publikum, mit klarem Hörauftrag.",
+    "auftrag": [
+     "9 Minuten",
+     "Spielt euren Abschnitt, während vorgelesen wird, und ratet bei den anderen die Stimmung.",
+     "Gruppe spielt, alle anderen hören",
+     "Stimmungskarten an der Tafel",
+     "Fertig, wenn alle sechs Abschnitte erklungen sind.",
+     "Die spielende Gruppe deckt ihre Karte auf.",
+     "Klangszene und Stimmung"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Liest Abschnitt 3 noch einmal ohne Klänge, dann spielt Gruppe 3 dazu.\nFragt: „Was hat der Klang in deinem Kopf verändert?“\nFragt: „An welchem Wort hast du dich heute für einen Klang entschieden?“\nDaumenprobe: „Ich kann mit einem Wort aus dem Text sagen, warum mein Klang passt.“",
+    "kinder": "Hören beide Male und vergleichen.\nSagen: „Mit dem Klang war es trauriger.“\nNennen ihr Wort: „Knackt, darum das Holz.“\nZeigen den Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Textkarte 3"
+     }
+    ],
+    "kommentar": "Der Vergleich ohne und mit Klang macht sichtbar, was die Vertonung zum Verstehen beiträgt. Die Rückfrage zum Wort führt wieder zum Text.",
+    "kommentarAp": "Ein kurzer ruhiger Schluss rundet die lebhafte Stunde ab."
+   }
+  ],
+  "material": "Vorlesetext „Nachts im Wald“ (Notizen)\nSechs Textkarten A4, je ein Abschnitt in großer Druckschrift mit der Nummer 1 bis 6\nStimmungskarten: ein großer Satz für die Tafel und je Gruppe ein kleiner Satz mit den sechs Karten 1 unheimlich, 2 erschrocken, 3 traurig, 4 voller Hoffnung, 5 enttäuscht, 6 müde und ruhig\nJe Gruppe eine Klangkiste: 1 Paar Klanghölzer, 1 Rassel (oder Becher mit Reis, fest verklebt), 1 Handtrommel oder Schachtel, 1 Blatt Zeitungspapier\nJe Gruppe 1 dicker Stift und 6 kleine Gegenstände für die Reihenfolge (Radiergummi, Büroklammer, Stein …)\n1 Triangel für die Lehrkraft; Werkzeuge der App: Timer, Lautstärke-Anzeige",
+  "notizen": "Didaktischer Schwerpunkt\n– Ein Klang ist eine Deutung: Er passt, wenn ein Wort im Text ihn begründet.\n– Nicht Lärm oder Virtuosität zählt, sondern die Passung.\n\nText zum Vorlesen „Nachts im Wald“ (auch für die Textkarten)\n– 1: Es wird dunkel im Wald. Hänsel und Gretel sitzen unter einer großen Tanne. Der Wind rauscht leise in den Zweigen.\n– 2: Plötzlich knackt ein Ast. Eine Eule ruft: „Schuhu!“ Gretel rückt ganz nah an Hänsel heran.\n– 3: „Ich will nach Hause“, flüstert Gretel. Eine Träne tropft auf ihre Hand.\n– 4: Da schiebt sich der Mond hinter einer Wolke hervor. „Jetzt wird es hell“, sagt Hänsel. „Gleich sehen wir unsere Brotkrumen.“\n– 5: Sie suchen und suchen. Trockenes Laub raschelt unter ihren Füßen. Kein Krümel ist mehr da. Die Vögel haben alles aufgepickt.\n– 6: Die Kinder sind müde. Sie legen sich ins weiche Moos. Alles wird still. Man hört nur noch ihren Atem.\n\nStimmungen (Vorschlag, anderes ist mit Begründung richtig)\n– 1 unheimlich, 2 erschrocken, 3 traurig, 4 voller Hoffnung, 5 enttäuscht, 6 müde und ruhig\n\nKlangideen, falls eine Gruppe stockt\n– Wind: Hände reiben. Ast: Klanghölzer. Träne: ein Fingerschnipsen oder Zungenschnalzen. Laub: Zeitungspapier. Mond: leises Rasseln. Atem: langsam ausatmen.\n\nDifferenzierung\n– Basis: ein Klang zu einem Wort. Das Kind legt den Finger auf das Wort und spielt, wenn es vorgelesen wird.\n– Erweitert: gibt das Einsatzzeichen, gestaltet lauter, leiser oder Stille und begründet.\n– Sprache: „Tanne“, „Krümel“ und „Moos“ vorher zeigen oder zeichnen.\n– Lärmempfindliche Kinder übernehmen leise Klänge oder sitzen am Rand.\n\nWenn die Zeit knapp wird\n– Die Gruppen 5 und 6 spielen ohne Ratefrage, die Reflexion beginnt direkt danach.",
+  "sachanalyse": "Klänge zur Literatur\n– Literatur weckt innere Bilder und Klänge, ein „Kino im Kopf“ [[spin10 228]]\n– Akustische Verfahren unterstützen das und verbinden Literaturunterricht mit ästhetischer Bildung [[spin10 228]]\n– In der Grundschule werden vor allem Orff-Instrumente zu literarischen Texten eingesetzt [[spin10 229]]\n– Zu zweit oder zu dritt kann je Gedichtzeile ein Wort gesucht werden, das sich mit Instrumenten oder Geräuschen vertonen lässt [[karst21 29]]\nVorstellung und Verstehen\n– Wer liest, schafft den Sinn mit, der Text ist wie eine Partitur, die erst in der Vorstellung erklingt [[spin06hpo 250]]\n– Sich in die Welt einer Geschichte hineinzubegeben, ist nicht für alle selbstverständlich [[spin06hpo 252–253]]\n– Sinnliche und gefühlsmäßige Zugänge werden mit dem Denken verbunden [[spin06hpo 247]]\nGrenzen\n– Die Freude am geschäftigen Tun darf nicht von der Frage ablenken, was die Kinder lernen sollen [[spin06ll 15–16]]",
+  "lernvoraussetzungen": "Die Kinder hören Geschichten aufmerksam zu und können kurze Sätze erlesen. Viele kennen das Märchen von Hänsel und Gretel. Klänge gezielt zu einem Text zu wählen ist neu.",
+  "lv": {
+   "vw": [
+    {
+     "t": "einen kurzen Abschnitt erlesen oder beim Vorlesen mitverfolgen",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "auf ein Stoppzeichen reagieren",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "sich in der Gruppe auf eine Reihenfolge einigen",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "Gefühle mit Wörtern benennen",
+     "kb": "sach",
+     "tz": [
+      1,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Je lauter, desto besser klingt es."
+    },
+    {
+     "t": "Zu einer Textstelle gibt es nur einen richtigen Klang."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Ein Klang zu einem Wort für Basis, Einsatz und Dynamik für Erweitert",
+     "art": "diff"
+    },
+    {
+     "t": "Lehrkraft liest Abschnitte auf Wunsch vor",
+     "art": "diff"
+    },
+    {
+     "t": "Unbekannte Wörter vorher zeigen",
+     "art": "sprache"
+    },
+    {
+     "t": "Klangkisten vorbereiten",
+     "art": "material"
+    },
+    {
+     "t": "Stoppzeichen vor dem Austeilen einführen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können beim Zuhören und Lesen anschaulich ihre Vorstellungen vom nächtlichen Wald beschreiben.",
+   "Die Schülerinnen und Schüler können in ihrem Abschnitt passend Klangwörter und eine Stimmung auswählen.",
+   "Die Schülerinnen und Schüler können mit Körper, Dingen und Instrumenten im richtigen Moment eine Klangfolge zum Abschnitt spielen.",
+   "Die Schülerinnen und Schüler können nach dem Zuhören mit einem Wort aus dem Text die erratene Stimmung begründen."
+  ]
+ },
+ "blaetter": []
+}

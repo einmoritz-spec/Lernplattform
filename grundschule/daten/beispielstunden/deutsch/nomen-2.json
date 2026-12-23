@@ -1,0 +1,369 @@
+{
+ "thema": "deutsch/nomen",
+ "titel": "Lampentisch oder Tischlampe? Wir erfinden Wortmaschinen",
+ "kurz": "Die Kinder bauen aus zwei Nomen neue Wörter, zeichnen ihre Fantasiedinge und entdecken beim Raten, dass das letzte Wort den Artikel bestimmt.",
+ "klasse": "3",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Zusammengesetzte Nomen bilden und am letzten Wort Bedeutung und Artikel bestimmen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Sprache und Sprachgebrauch untersuchen",
+   "quelle": {
+    "id": "th10-d-10",
+    "t": "Möglichkeiten der Wortbildung anwenden:"
+   }
+  },
+  "grobziel2": "Mit neu gebildeten Wörtern spielerisch umgehen und sie anderen vorstellen",
+  "grobMeta2": {
+   "th": [
+    "sozial"
+   ],
+   "kb": "Sprechen",
+   "quelle": {
+    "id": "th10-d-10",
+    "t": "mit Sprache spielerisch umgehen,"
+   }
+  },
+  "kinderziel": "Heute erfinden wir neue Wörter und finden heraus, wer darin der Chef ist.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit zwei Nomenkarten",
+     "mass": "in beiden Reihenfolgen",
+     "inhalt": "zusammengesetzte Nomen",
+     "op": "bilden"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "mit Bildkarten und farbigem Artikel zum Zusammenschieben",
+     "erw": "mit drei Karten zu dreiteiligen Nomen wie „Baumhaustür“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "zu einem selbst erfundenen Wort",
+     "mass": "richtig",
+     "inhalt": "den Artikel",
+     "op": "nennen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "mit der Farbe der letzten Karte als Hinweis",
+     "erw": "mit der Mehrzahl des ganzen Wortes"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Ratespiel mit dem Klappblatt",
+     "mass": "verständlich",
+     "inhalt": "ihr gezeichnetes Fantasieding",
+     "op": "vorstellen"
+    },
+    "th": [
+     "selbst",
+     "sozial"
+    ],
+    "ab": "II",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "mit einem zweiteiligen Wort und dem Satz „Das ist …“",
+     "erw": "mit einem dreiteiligen Wort und einer Erklärung, was das Ding kann"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an mehreren Beispielen",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum das letzte Wort den Artikel bestimmt"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Das letzte Wort sagt …“",
+     "erw": "mit der Prüfung, ob auch die Mehrzahl vom letzten Wort kommt"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Zwei seltsame Zeichnungen",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Erzählen",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Erzählt: „Ich habe eine Tischlampe bestellt. Geliefert wurde ein Lampentisch!“ und zeichnet dazu an die Tafel: eine Lampe, die auf einem Tisch steht, und eine Tischplatte mit lauter kleinen Lampen darauf.\nLegt die Wortstreifen „die Tischlampe“ und „der Lampentisch“ verdeckt daneben und deckt sie auf.\nFragt: „Welches Wort gehört zu welchem Bild, und woran liegt das? Erst allein denken, dann mit dem Nachbarkind sprechen.“\nSammelt Vermutungen und nennt das Ziel: „Wir bauen Wortmaschinen und finden heraus, wer im langen Wort bestimmt.“",
+    "kinder": "Hören zu, betrachten die Bilder und lachen über das seltsame Ding.\nLesen die Wörter.\nOrdnen zu, tauschen sich zu zweit aus und vermuten: „Beim Tischlampen-Bild ist es eine Lampe.“ „Das hintere Wort ist wichtig.“\nSchauen auf die Artikel: „Einmal die, einmal der.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel mit zwei Zeichnungen"
+     },
+     {
+      "typ": "frei",
+      "name": "Wortstreifen"
+     }
+    ],
+    "kommentar": "Zwei Wörter aus denselben Teilen, aber verschiedene Dinge: Der Widerspruch macht die Reihenfolge bedeutsam. Die Regel wird noch nicht verraten.",
+    "kommentarAp": "Das komische Bild weckt Lust am Erfinden. Jede Vermutung darf stehen bleiben."
+   },
+   {
+    "phase": "Wortmaschine: Karten tauschen",
+    "min": 9,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Erkunden",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Gibt jedem Vierertisch einen Satz mit neun Nomenkarten, jedes Paar zieht zwei Karten mit verschiedenen Farben.\nMacht es vor: „Die Maus, das Buch. Ich schiebe zusammen: das Mausbuch. Und andersherum: die Buchmaus.“\nGeht herum und fragt: „Was ist es? Ein Buch oder eine Maus? Welches Wort sagt es dir?“\nNimmt kleine Verbindungsbuchstaben wie in „Lampentisch“ so an, wie sie klingen.",
+    "kinder": "Ziehen zwei Karten.\nSchieben sie in beiden Reihenfolgen zusammen und sprechen jedes neue Wort mit Artikel.\nZeigen auf das Wort, das sagt, was das Ding ist.\nZiehen neue Karten und bauen weiter. Erweitert nehmen eine dritte Karte dazu.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Nomenkarten je Vierertisch"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Beim Umlegen erleben die Kinder, dass sich Ding und Artikel gemeinsam ändern. Gezogen werden zwei Farben, sonst bliebe der Artikel gleich.",
+    "kommentarAp": "Verschieben statt Schreiben senkt die Hürde. Beide Kinder des Paars haben eine Karte in der Hand.",
+    "auftrag": [
+     "9 Minuten",
+     "Schiebt zwei Karten in beiden Reihenfolgen zusammen und sprecht die Wörter mit Artikel.",
+     "Zu zweit",
+     "Farbe des Artikels auf der Karte",
+     "Fertig, wenn ihr mindestens vier neue Wörter gesprochen habt.",
+     "Ein Kind sagt das Wort, das andere nennt den Artikel.",
+     "Nomenkarten"
+    ]
+   },
+   {
+    "phase": "Erfinderwerkstatt: Mein Fantasieding",
+    "min": 12,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Sagt: „Wählt euer lustigstes Kartenpaar. Kind A zeichnet die eine Reihenfolge, Kind B die andere.“\nZeigt das Faltblatt: unten ein Streifen hochklappen, darunter das Wort mit Artikel.\nFragt: „Sieht man an deinem Bild, was das Ding ist?“",
+    "kinder": "Einigen sich auf ein Paar und teilen die Reihenfolgen auf.\nZeichnen groß, schreiben das Wort mit Artikel unter die Klappe und falten sie zu.\nZeichnen so, dass Hauptding und Besonderheit erkennbar sind. Schnelle erfinden eine zweite Seite.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "A5-Zeichenblatt je Kind"
+     },
+     {
+      "typ": "frei",
+      "name": "Buntstifte"
+     }
+    ],
+    "kommentar": "Zeichnen verlangt zu entscheiden, was das Ding ist und was es näher beschreibt. Genau das unterscheidet Grund- und Bestimmungswort.",
+    "kommentarAp": "Das eigene Bild erzeugt Stolz. Die verdeckte Klappe macht Vorfreude auf das Raten.",
+    "auftrag": [
+     "12 Minuten",
+     "Zeichne dein Ding und schreibe unter die Klappe das Wort mit Artikel.",
+     "Allein, dein Partnerkind zeichnet die andere Reihenfolge",
+     "Nomenkarten zum Abschreiben",
+     "Fertig, wenn Bild, Wort und Artikel da sind.",
+     "Partnerkind prüft Artikel und Großschreibung.",
+     "Eine Seite für unser Klappbuch"
+    ]
+   },
+   {
+    "phase": "Ratespiel und Entdeckung",
+    "min": 10,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Lernspiel",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     2,
+     3,
+     4
+    ],
+    "lehrer": "Sagt: „Ein Paar zeigt beide Bilder, das andere rät: Welches Ding ist es? Sagt es mit Artikel. Dann klappen wir auf.“\nRuft nach 4 Minuten fünf Paare an die Tafel und schreibt in die Tabelle: erstes Wort, zweites Wort, neues Wort, jeweils mit Artikel.\nFragt: „Vergleicht den Artikel im neuen Wort mit den anderen. Was fällt euch auf?“",
+    "kinder": "Raten am Vierertisch, zum Beispiel „der Hausfisch, denn es ist ein Fisch“, und klappen auf.\nNennen ihre Wörter, die anderen ergänzen die Artikel.\nEntdecken: „Das zweite Wort gibt den Artikel.“ „Und sagt, was es ist.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Klappbuchseiten"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel mit Tabelle"
+     }
+    ],
+    "kommentar": "Das Raten verlangt, aus dem Bild auf die Reihenfolge zu schließen. Erst danach wird die Regel an mehreren Beispielen aus der Klasse begründet.",
+    "kommentarAp": "Jedes Paar ist einmal Erfinder und einmal Ratende. So hören alle aktiv zu."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Exit-Ticket"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Hält die Karten „die Uhr“ und „der Ball“ hoch und sagt: „Uhrenball oder Balluhr: Was ist was, und welcher Artikel?“\nGibt jedem Kind einen Zettel: „Schreibe ein neues Wort mit Artikel. Unterstreiche, was das Ding ist.“\nFragt: „Wer im langen Wort bestimmt? Sag es in einem Satz.“\nHeftet die Seiten: „Unser Klappbuch liegt morgen in der Leseecke.“",
+    "kinder": "Antworten: „Der Uhrenball ist ein Ball, die Balluhr ist eine Uhr.“\nSchreiben und unterstreichen.\nSagen: „Das letzte Wort bestimmt, was es ist und welcher Artikel kommt.“\nGeben ihre Seiten ab.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Zwei Nomenkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "Zettel"
+     },
+     {
+      "typ": "frei",
+      "name": "Klappbuchdeckel"
+     }
+    ],
+    "kommentar": "Der Exit-Zettel zeigt, ob jedes Kind die Regel auf ein neues Paar anwendet. Die Lehrkraft sieht ihn vor der Folgestunde durch.",
+    "kommentarAp": "Das gemeinsame Buch ist ein sichtbares Ergebnis, auf das alle stolz sein können."
+   }
+  ],
+  "material": "Je Vierertisch (6) ein Satz mit neun Nomenkarten (Aufschrift in den Notizen): der blau, die rot, das grün, jede Karte mit kleinem Bild\nFür Erweitert je Tisch ein Mehrzahlstreifen (Text in den Notizen)\nJe Kind 1 A5-Zeichenblatt, unten 4 cm hochklappbar, 1 Zettel für das Exit-Ticket, Buntstifte\nZwei Wortstreifen „die Tischlampe“ und „der Lampentisch“, Tafel, Deckblatt „Unsere Wortmaschinen“, Hefter oder Heftklammern\nWerkzeug der App: Timer",
+  "notizen": "Didaktischer Schwerpunkt\n– Das letzte Wort (Grundwort) sagt, was das Ding ist, und gibt den Artikel. Das erste Wort beschreibt es näher.\n– Verbindungsbuchstaben („Lampentisch“, „Bootshaus“) sind hier kein Thema.\n\nNomenkarten (je Tisch)\n– der Fisch, der Ball, der Baum (blau)\n– die Uhr, die Tür, die Lampe (rot)\n– das Haus, das Buch, das Boot (grün)\n\nBeispiele zum Prüfen\n– das Fischhaus (Haus für Fische), der Hausfisch (Fisch, der im Haus lebt)\n– die Balluhr (Uhr mit Ball), der Uhrenball (Ball mit Uhr)\n– die Buchtür (Tür aus Büchern), das Türbuch (Buch über Türen)\n– die Baumlampe, der Lampenbaum\n\nTafelbild\n– Spalten: erstes Wort | letztes Wort | neues Wort\n– das Haus | der Fisch | der Hausfisch\n– der Fisch | das Haus | das Fischhaus\n– Merksatz: Das letzte Wort bestimmt, was es ist und welchen Artikel es bekommt.\n\nMehrzahlstreifen (Erweitert)\n– „ein Hausfisch, viele …“ · „ein Fischhaus, viele …“ · „eine Baumhaustür, viele …“\n– Lösung: Hausfische, Fischhäuser, Baumhaustüren. Auch die Mehrzahl kommt vom letzten Wort.\n\nDifferenzierung\n– Basis: Karten mit Bild zusammenschieben, Farbe der letzten Karte zeigt den Artikel.\n– Erweitert: dreiteilige Wörter, Mehrzahlstreifen.\n– Sprache: Neue Wörter immer mit Artikel im Chor nachsprechen.\n\nWenn die Zeit knapp wird\n– Jedes Paar zeichnet nur eine Reihenfolge gemeinsam. Das Exit-Ticket wird mündlich im Blitzlicht erfragt.",
+  "sachanalyse": "Zusammengesetzte Nomen\n– Zusammengesetzte Nomen bestehen aus Grundwort und Bestimmungswort [[gsg 13]]\n– Das Grundwort steht am Ende und bestimmt das Geschlecht, zum Beispiel die Hand und der Ball ergeben der Handball [[gsg 13]]\nArtikel und Bedeutung\n– Das Geschlecht eines Nomens zeigt sich am Artikel [[gsg 13]]\n– Der Artikel kann die Bedeutung gleichlautender Nomen unterscheiden, etwa der Kiefer und die Kiefer [[gsg 13]]\n– Manche gleichlautende Nomen haben denselben Artikel und bedeuten doch Verschiedenes, etwa die Bank [[gsg 13]]\nWortbausteine und Mehrzahl\n– Nomen auf -chen und -lein sind sächlich [[gsg 12]]\n– Nomen auf -ung, -heit und -keit sind weiblich [[gsg 12]]\n– Die Mehrzahl kann mit Endung und Umlaut gebildet werden, zum Beispiel der Ball und die Bälle [[gsg 16]]",
+  "lernvoraussetzungen": "Die Kinder kennen Nomen und ihre Artikel und schreiben Nomen groß. Zusammengesetzte Wörter wie „Haustür“ benutzen viele, ohne über ihren Aufbau nachzudenken.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Nomen mit dem richtigen Artikel nennen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "Einzahl und Mehrzahl bekannter Nomen bilden",
+     "kb": "sach",
+     "tz": [
+      2,
+      4
+     ]
+    },
+    {
+     "t": "sich mit dem Partnerkind eine Aufgabe teilen",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "aus einem Bild eine Vermutung ableiten",
+     "kb": "methode",
+     "tz": [
+      3,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Bei zwei Wörtern bestimmt das erste, was es ist."
+    },
+    {
+     "t": "Ein langes Wort kann jeden der beiden Artikel haben."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Bildkarten mit Artikelfarbe zum Schieben",
+     "art": "diff"
+    },
+    {
+     "t": "Dreiteilige Wörter und Mehrzahlstreifen für Schnelle",
+     "art": "diff"
+    },
+    {
+     "t": "Artikel und Wort immer gemeinsam sprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Kartensätze und Faltblätter vorbereiten",
+     "art": "material"
+    },
+    {
+     "t": "Karten mit zwei verschiedenen Farben ziehen lassen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können mit zwei Nomenkarten in beiden Reihenfolgen zusammengesetzte Nomen bilden.",
+   "Die Schülerinnen und Schüler können zu einem selbst erfundenen Wort richtig den Artikel nennen.",
+   "Die Schülerinnen und Schüler können beim Ratespiel mit dem Klappblatt verständlich ihr gezeichnetes Fantasieding vorstellen.",
+   "Die Schülerinnen und Schüler können an mehreren Beispielen mit eigenen Worten begründen, warum das letzte Wort den Artikel bestimmt."
+  ]
+ },
+ "blaetter": []
+}

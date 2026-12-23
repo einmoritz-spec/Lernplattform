@@ -1,0 +1,368 @@
+{
+ "thema": "deutsch/literarisches-lernen",
+ "titel": "Warum behält Oma den Schlüssel ohne Tür?",
+ "kurz": "Zu einer offenen Geschichte deuten die Kinder einen wiederkehrenden Schlüssel und stützen ihre Ideen mit Textstellen.",
+ "klasse": "4",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Die Bedeutung eines wiederkehrenden Dings in einer Geschichte deuten",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "selbst"
+   ],
+   "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+   "quelle": {
+    "id": "th26-d-textwissen",
+    "t": "einfache stilistische Mittel erkennen und deren Wirkung beschreiben (z. B. Wiederholung, Vergleich, wörtliche Rede)"
+   }
+  },
+  "grobziel2": "Deutungen mit Textstellen belegen und mit anderen besprechen",
+  "grobMeta2": {
+   "th": [
+    "sach",
+    "sozial"
+   ],
+   "kb": "Lesen",
+   "quelle": {
+    "id": "th10-d-6",
+    "t": "Aussagen mit Textstellen belegen"
+   }
+  },
+  "kinderziel": "Heute überlegen wir, was Omas Schlüssel bedeuten könnte.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "im Schlüsselkreis",
+     "mass": "verständlich",
+     "inhalt": "einen Eindruck oder eine Frage zur Geschichte",
+     "op": "äußern"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "I",
+    "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Mir ist aufgefallen …“ oder „Ich frage mich …“",
+     "erw": "mit Bezug auf den Beitrag eines anderen Kindes"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit drei Textstellen",
+     "mass": "genau",
+     "inhalt": "Omas Verhalten am Schlüssel",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "kb": "Lesen",
+    "diff": {
+     "an": true,
+     "basis": "mit drei Stellenkarten mit Bild und den Gefühlswörtern",
+     "erw": "mit der ganzen Geschichte und mit unterstrichenen Belegen"
+    },
+    "quelle": {
+     "id": "th10-d-6",
+     "t": "Aussagen mit Textstellen belegen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit dem Satz „Der Schlüssel könnte … sein“",
+     "mass": "am Text begründet",
+     "inhalt": "eine eigene Deutung",
+     "op": "formulieren"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+    "diff": {
+     "an": true,
+     "basis": "mit einer Stellenkarte als Beleg und dem Satzanfang „… weil bei …“",
+     "erw": "mit zwei Deutungen und der Prüfung, ob beide zugleich gelten können"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an der Deutungswand",
+     "mass": "respektvoll",
+     "inhalt": "verschiedene Deutungen",
+     "op": "vergleichen"
+    },
+    "th": [
+     "sozial",
+     "sach"
+    ],
+    "ab": "II",
+    "kb": "Lesen",
+    "diff": {
+     "an": true,
+     "basis": "mit der Frage „Ist das ähnlich wie unsere Karte?“",
+     "erw": "mit einer Gruppierung der Karten und einer Überschrift für jede Gruppe"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Aktivierung und Vorlesen: Der alte Schlüssel",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Vorlesen"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt ohne Worte einen alten Schlüssel auf ein Tuch in die Kreismitte und wartet.\nSagt nach einigen Vermutungen: „Dieser Schlüssel kommt in einer Geschichte vor. Achtet darauf, wann er auftaucht.“\nLiest „Der Schlüssel ohne Tür“ (Notizen) langsam vor, mit Pause nach jedem der drei Teile.\nSchweigt nach dem letzten Satz und lässt das offene Ende stehen.",
+    "kinder": "Schauen und vermuten: „Vielleicht für eine Truhe.“, „Der ist sehr alt.“\nHören zu, manche schließen die Augen.\nBleiben einen Moment still.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "ein großer alter Schlüssel"
+     },
+     {
+      "typ": "frei",
+      "name": "ein Tuch"
+     },
+     {
+      "typ": "frei",
+      "name": "Geschichte aus den Notizen"
+     }
+    ],
+    "kommentar": "Der wirkliche Gegenstand gibt dem Zuhören einen Anker. Pausen nach jedem Teil geben Raum für Vorstellungen.",
+    "kommentarAp": "Stille und ein geheimnisvolles Ding wecken Neugier. Niemand muss sofort etwas sagen."
+   },
+   {
+    "phase": "Erste Begegnung: Der Schlüssel wandert",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Erzählkreis"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Erklärt: „Wer den Schlüssel hält, sagt einen Eindruck oder eine Frage. Wer nichts sagen will, gibt ihn weiter.“\nGibt den Schlüssel weiter und kommentiert nicht.\nNotiert nebenbei drei bis vier Fragen der Kinder an der Tafel.\nFragt am Ende: „Welche Frage beschäftigt euch am meisten?“",
+    "kinder": "Halten den Schlüssel und sagen etwa: „Oma hat nasse Augen.“, „Wo ist das Haus?“, „Warum gibt sie ihn Jaro nur kurz?“\nGeben weiter.\nZeigen mit dem Finger auf die Frage, die sie am meisten beschäftigt.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Schlüssel"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel"
+     }
+    ],
+    "kommentar": "Die offene Runde sammelt Eindrücke, bevor gedeutet wird. Die Fragen der Kinder lenken die weitere Arbeit.",
+    "kommentarAp": "Reihum hat jedes Kind die gleiche Gelegenheit, Weitergeben ist ausdrücklich erlaubt."
+   },
+   {
+    "phase": "Textarbeit: Drei Schlüsselstellen",
+    "min": 10,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Think-Pair-Share",
+     "Textarbeit"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Teilt die Paare ein: Basis bekommt drei Stellenkarten und die Gefühlswörter, Erweitert die ganze Geschichte.\nFragt an der Tafel: „An welchen Stellen taucht der Schlüssel auf, und wie geht es Oma dort?“\nSagt: „Am Ende schreibt jedes Paar eine Deutungskarte: Der Schlüssel könnte … sein, weil …“\nGeht herum: „Woran im Text siehst du das?“\nGibt Erweitert-Paaren eine zweite Karte: „Kann beides zugleich gelten?“",
+    "kinder": "Lesen die Stellen halblaut und legen zu jeder ein Gefühlswort oder unterstreichen den Beleg.\nÜberlegen erst allein eine halbe Minute, dann zu zweit.\nSchreiben zum Beispiel: „Der Schlüssel könnte Omas Zuhause sein, weil sie nachts das Foto mit dem Haus ansieht.“\nErweitert: schreiben eine zweite Deutung und prüfen, ob beide passen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Stellenkarten 1 bis 3 und Gefühlswörter (Basis)"
+     },
+     {
+      "typ": "frei",
+      "name": "ganze Geschichte (Erweitert)"
+     },
+     {
+      "typ": "frei",
+      "name": "Deutungskarten A5"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die Frage bindet jede Deutung an drei Stellen. So wird aus Raten ein begründetes Vermuten.",
+    "kommentarAp": "Zu zweit ist es leichter, eine eigene Idee zu wagen. Die Basis-Karten nehmen die Leselast, nicht das Denken.",
+    "auftrag": [
+     "10 Minuten",
+     "Schaut die drei Stellen an und schreibt eine Deutungskarte.",
+     "Zu zweit",
+     "Stellenkarten, Gefühlswörter, Satzmuster an der Tafel",
+     "Fertig, wenn auf eurer Karte ein „weil“ mit einer Textstelle steht.",
+     "Lest einander die Karte vor: Kann man die Stelle im Text zeigen?",
+     "Stellenkarten oder ganze Geschichte"
+    ]
+   },
+   {
+    "phase": "Anschlussgespräch: Die Deutungswand",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Tafelbild entwickeln",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Zeichnet in die Tafelmitte einen Schlüssel mit der Überschrift „Der Schlüssel könnte sein …“.\nLässt Paare ihre Karte vorlesen und ankleben: „Wer hat etwas Ähnliches? Häng es daneben.“\nFragt: „Welche zwei Karten passen beide? Welche widersprechen sich?“\nBei Deutungen ohne Textstelle fragt sie freundlich: „Wo in der Geschichte könnte das stehen?“\nSagt ausdrücklich: „Mehrere Antworten dürfen nebeneinander stehen.“",
+    "kinder": "Lesen vor und kleben an, ähnliche Karten nah beieinander.\nOrdnen: „Zuhause“, „Erinnerung“, „etwas, das nur ihr gehört“.\nNennen Textstellen, manche verwerfen eine Idee oder ändern sie.\nEntdecken: „Das Haus und ihr Zuhause können beide stimmen.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Deutungskarten"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel, Klebestreifen"
+     }
+    ],
+    "kommentar": "Nebeneinanderhängen statt Abstimmen zeigt, dass ein Sinnbild mehr als eine Bedeutung tragen kann, solange der Text sie stützt.",
+    "kommentarAp": "Jede Karte findet einen Platz. So erleben Kinder, dass ihre Deutung gebraucht wird."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "ea",
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Zielscheibe"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Fragt: „Kennst du ein Ding, das für jemanden mehr ist als ein Ding? Du darfst auch eins erfinden.“\nErinnert: „Nur erzählen, was du gern erzählen magst.“\nLässt still überlegen und dann freiwillig erzählen.\nZeigt eine Zielscheibe: „Ich kann eine Deutung mit dem Text begründen.“",
+    "kinder": "Denken nach oder zeichnen das Ding klein auf einen Zettel.\nErzählen freiwillig, zum Beispiel: „Eine Muschel vom Urlaub.“\nKleben einen Punkt auf die Zielscheibe.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Zettel"
+     },
+     {
+      "typ": "frei",
+      "name": "Zielscheibe auf einem Plakat"
+     },
+     {
+      "typ": "frei",
+      "name": "Klebepunkte"
+     }
+    ],
+    "kommentar": "Der Bezug zur eigenen Welt überträgt die Einsicht, dass Dinge Bedeutung tragen können.",
+    "kommentarAp": "Erzählen bleibt freiwillig, erfundene Dinge zählen. Nach Privatem wird nicht gefragt."
+   }
+  ],
+  "material": "Ein großer alter Schlüssel, ein Tuch\n12 Paare; für die Basis-Paare je 3 Stellenkarten (Teil 1, 2 und 3 der Geschichte, je mit kleiner Skizze: Rocktasche, Küchentisch bei Nacht, Balkon) und 1 Streifen Gefühlswörter\nFür die Erweitert-Paare je 1 Kopie der ganzen Geschichte und 2 Deutungskarten A5\nFür die Basis-Paare je 1 Deutungskarte A5; Stifte\nTafel, Klebestreifen, Plakat mit Zielscheibe, je Kind 1 Zettel und 1 Klebepunkt\nWerkzeug der App: Timer",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Ein Ding, das in einer Geschichte immer wiederkehrt, kann für etwas Unsichtbares stehen, und dafür gibt es mehr als eine begründbare Deutung.\n– Die Geschichte ist eigens für diese Stunde geschrieben und darf kopiert werden.\n– Die Lehrkraft gibt keine eigene „richtige“ Deutung vor.\n\nText zum Vorlesen: Der Schlüssel ohne Tür\n– Teil 1: Seit dem Herbst wohnt Oma Theres bei Jaro und seinen Eltern. Viel hat sie nicht mitgebracht: zwei Koffer, ein Foto und einen Schlüssel. Er ist lang, dunkel und am Griff ganz blank. „Wo ist die Tür dazu?“, fragt Jaro. „Die gibt es nicht mehr“, sagt Oma und steckt ihn in die Rocktasche.\n– Teil 2: In der Nacht wird Jaro wach. In der Küche brennt Licht. Oma sitzt am Tisch, vor sich das Foto: ein kleines Haus, davor ein Birnbaum. Sie dreht den Schlüssel in der Hand, einmal, zweimal, dreimal. Dabei summt sie ein Lied, das Jaro nicht kennt. Als sie ihn sieht, lächelt sie. Aber ihre Augen sind nass.\n– Teil 3: Am Sonntag will Mama aufräumen. „So ein altes Ding“, sagt sie, „das braucht doch keiner mehr.“ Sofort legt Oma die Hand darauf. Später sitzt sie mit Jaro auf dem Balkon und drückt ihm den Schlüssel in die Hand. Er ist noch warm. „Pass kurz auf ihn auf“, sagt sie. „Und dann?“, fragt Jaro. Oma schaut lange über die Dächer.\n\nGefühlswörter\n– traurig, froh, allein, ruhig, ängstlich, liebevoll, nachdenklich, vorsichtig, ein leeres Feld für ein eigenes Wort\n\nMögliche Deutungen (nur zum Mitdenken, nicht vorgeben)\n– Omas früheres Zuhause; ihre Erinnerungen; ein Mensch, an den sie denkt; etwas, das nur ihr gehört; Vertrauen, das sie Jaro schenkt.\n\nTafelbild\n– Mitte: Zeichnung eines Schlüssels, Überschrift „Der Schlüssel könnte sein …“\n– Ringsum: Deutungskarten mit „weil“ und Textstelle\n– Darunter: „Mehrere Deutungen können zugleich gelten, wenn der Text sie stützt.“\n\nDifferenzierung\n– Basis: Stellenkarten mit Skizzen, Gefühlswörter, eine Deutung; Lehrkraft liest die Karten bei Bedarf noch einmal vor.\n– Erweitert: ganze Geschichte, Belege unterstreichen, zwei Deutungen vergleichen.\n– Sprache: „Rocktasche“, „blank“, „summt“ und „Dächer“ beim Vorlesen mit Gesten zeigen.\n– Wer selbst Abschied oder Umzug erlebt hat, darf schweigen, zuhören oder kurz an die frische Luft.\n\nWenn die Zeit knapp wird\n– Statt aller Karten nur sechs Paare an die Wand, die anderen legen ihre dazu. Die eigene Ding-Frage nur still beantworten.",
+  "sachanalyse": "Sinnbilder verstehen\n– Kinder können Symbole kaum erklären, haben aber ein intuitives Verständnis, etwa für den Wald im Märchen als Ort von Gefahr [[spin06ll 11–12]]\n– So wird sichtbar, dass sich die Bedeutung eines Symbols aus dem Text heraus anreichert [[spin06ll 11–12]]\n– Was im Alltag zufällig wäre, bekommt im Text Bedeutung, wenn man Textstellen verbindet [[spin06ll 10]]\n– Literarische Texte kommen nicht zu einem endgültigen Ergebnis, man muss ihnen nicht jede Rätselhaftigkeit nehmen [[spin06ll 12]]\nGespräch und Figuren\n– Im literarischen Gespräch bringen Kinder eigene Deutungen ein, vollziehen andere nach und suchen gemeinsam [[spin06ll 12–13]]\n– Zentral beim Nachvollziehen von Figuren ist der Zusammenhang von Innenwelt und äußerer Handlung [[spin06ll 9–10]]\nZiele im Literaturunterricht\n– Fähigkeiten sind unter anderem Vermutungen aufstellen und Mehrdeutigkeit aushalten [[zabka24 1–3]]\n– Literatur ist heute Anlass zur Selbst- und Fremdreflexion und nicht Werteerziehung mit Vorbildfunktion [[zabka24 3–4]]\n– Wichtiger als Ähnlichkeit zum Alltag ist, ob ein Text den Kindern bedeutsame Fragen eröffnet [[zabka22 70]]",
+  "lernvoraussetzungen": "Die Kinder hören längeren Vorlesetexten zu, lesen kurze Abschnitte selbst und kennen Gesprächsregeln im Kreis. Figuren und ihre Gefühle haben sie schon beschrieben, ein Ding als Sinnbild zu deuten ist wenig geübt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "einer Geschichte zuhören und Einzelheiten behalten",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "Gefühle einer Figur benennen",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "andere Meinungen stehen lassen",
+     "kb": "selbst",
+     "tz": [
+      4
+     ]
+    },
+    {
+     "t": "mit „weil“ begründen",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Ein Schlüssel ist nur zum Aufschließen da."
+    },
+    {
+     "t": "Zu einer Geschichte gibt es genau eine richtige Antwort."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Stellenkarten und Gefühlswörter für Basis",
+     "art": "diff"
+    },
+    {
+     "t": "Zweite Deutungskarte für Erweitert",
+     "art": "diff"
+    },
+    {
+     "t": "Schwierige Wörter mit Gesten zeigen",
+     "art": "sprache"
+    },
+    {
+     "t": "Karten vorab kopieren und schneiden",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können im Schlüsselkreis verständlich einen Eindruck oder eine Frage zur Geschichte äußern.",
+   "Die Schülerinnen und Schüler können mit drei Textstellen genau Omas Verhalten am Schlüssel beschreiben.",
+   "Die Schülerinnen und Schüler können mit dem Satz „Der Schlüssel könnte … sein“ am Text begründet eine eigene Deutung formulieren.",
+   "Die Schülerinnen und Schüler können an der Deutungswand respektvoll verschiedene Deutungen vergleichen."
+  ]
+ },
+ "blaetter": []
+}

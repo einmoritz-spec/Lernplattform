@@ -1,0 +1,406 @@
+{
+ "thema": "mathe/koerpernetze",
+ "titel": "Verpackungsfabrik: Wir bauen eine Schachtel nach Maß",
+ "kurz": "Die Kinder zerlegen Schachteln, entdecken drei Paare gleicher Flächen und entwerfen für eine kleine Ware ein eigenes Quadernetz, das schließt.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Zu einem Quader ein passendes Netz herstellen, prüfen und verbessern",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Raum und Form",
+   "quelle": {
+    "id": "th26-m-17",
+    "t": "zu Würfel und Quader verschiedene Netze herstellen, Netze prüfen und vervollständigen"
+   }
+  },
+  "amk": [
+   "Probleme mathematisch lösen",
+   "Mit mathematischen Objekten und Werkzeugen arbeiten"
+  ],
+  "kinderziel": "Heute bauen wir für eine Ware eine Schachtel, die genau passt und richtig schließt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an einer aufgeschnittenen Schachtel",
+     "mass": "mit den richtigen Fachwörtern",
+     "inhalt": "die drei Paare gleich großer Flächen",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mit mathematischen Objekten und Werkzeugen arbeiten"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit den drei Farben und dem Satzanfang „Diese zwei Flächen …“",
+     "erw": "mit einer Aussage, wo die Paare im Netz liegen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "zu einer vorgegebenen Ware",
+     "mass": "maßgerecht",
+     "inhalt": "ein Quadernetz",
+     "op": "herstellen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "pk": [
+     "Probleme mathematisch lösen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "durch Kippen und Umfahren der Ware",
+     "erw": "nach Maßen mit dem Lineal und in zwei Varianten"
+    },
+    "quelle": {
+     "id": "th26-m-17",
+     "t": "zu Würfel und Quader verschiedene Netze herstellen, Netze prüfen und vervollständigen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "vor dem Ausschneiden",
+     "mass": "in der Vorstellung",
+     "inhalt": "die gegenüberliegenden Flächen des eigenen Netzes",
+     "op": "bestimmen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "pk": [
+     "Probleme mathematisch lösen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit der Ware zum Nachkippen",
+     "erw": "ohne Ware, mit Begründung für das Partnerkind"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "nach der Passprobe",
+     "mass": "begründet",
+     "inhalt": "einen Fehler im Netz",
+     "op": "berichtigen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mit mathematischen Objekten und Werkzeugen arbeiten"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit der Frage „Wo ist die Lücke, was liegt doppelt?“",
+     "erw": "mit der Vorhersage, was die Änderung bewirkt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "im Paar",
+     "mass": "verlässlich",
+     "inhalt": "Absprachen zum Zeichnen, Prüfen und Schneiden",
+     "op": "einhalten"
+    },
+    "th": [
+     "sozial",
+     "selbst"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mit mathematischen Objekten und Werkzeugen arbeiten"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit festen Aufgaben, die nach jeder Fläche wechseln",
+     "erw": "mit gegenseitiger Kontrolle vor jedem Schnitt"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Auftrag aus der Fabrik",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Erzählen",
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Erzählt: „Unsere Klasse ist heute eine Verpackungsfabrik. Eine Firma schickt kleine Waren und braucht dafür Schachteln, die genau passen.“ Zeigt eine Ware und eine viel zu große Schachtel.\nHält die Teeschachtel hoch: „Wie sieht sie wohl aus, wenn sie flach auf dem Tisch liegt?“ Lässt eine Vermutung in die Luft zeichnen.\nFärbt zusammen mit einem Kind die Flächen, die sich gegenüberliegen, in gleicher Farbe.\nSchneidet an den Kanten auf, heftet das Netz an die Tafel und fragt: „Wo sind die roten Flächen jetzt?“",
+    "kinder": "Vermuten, warum die große Schachtel nicht taugt: „Da wackelt die Ware.“\nZeichnen ihre Vermutung mit dem Finger.\nBenennen oben und unten, vorne und hinten, links und rechts als Paare.\nBeobachten: „Die roten sind gleich groß und berühren sich nicht.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Teeschachtel, Schere, drei Filzstifte, Magnete"
+     }
+    ],
+    "kommentar": "Der Auftrag gibt dem Netz einen Zweck. Die Farben werden vor dem Schneiden vergeben, damit die Kinder die Paare vom Körper in die Fläche verfolgen können [[pkcwnu4 1]]."
+   },
+   {
+    "phase": "Schachteln zerlegen",
+    "min": 16,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Gibt jeder Gruppe eine andere Schachtel: „Erst die Paare färben, dann so aufschneiden, dass alles zusammenhängt. Schneidet anders als an der Tafel.“\nGeht herum und fragt: „Woran seht ihr, dass diese zwei gleich groß sind? Legt sie aufeinander oder messt.“\nBittet fertige Gruppen, das Netz wieder zu falten und im Kopf zu sagen, welche Fläche dem Boden gegenüberliegt.",
+    "kinder": "Färben die drei Paare, je ein Kind eine Farbe, das vierte prüft.\nSchneiden an den Kanten, legen flach und schneiden die Klebelaschen ab.\nMessen Länge und Breite der Flächen.\nFalten zurück und vergleichen mit dem Tafelnetz.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe: Faltschachtel, drei Buntstifte, Schere, Lineal"
+     }
+    ],
+    "kommentar": "Verschiedene Schachteln und Schnitte liefern verschiedene Netze mit derselben Eigenschaft. Erst diese Vielfalt erlaubt, die Gemeinsamkeit auszusprechen.",
+    "auftrag": [
+     "16 Minuten",
+     "Färbt die Paare und schneidet die Schachtel auf.",
+     "In der Vierergruppe",
+     "Netz an der Tafel",
+     "Fertig, wenn das Netz flach liegt und alle drei Paare gefärbt sind.",
+     "Legt gleiche Farben aufeinander oder messt nach.",
+     "Schachtel zum Netz aufschneiden"
+    ]
+   },
+   {
+    "phase": "Fabrikregeln",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Hängt die Netze der Gruppen neben das eigene und wartet.\nFragt: „Die Netze sehen verschieden aus. Was ist bei allen gleich?“\nZeigt Skizze B: „Sechs Rechtecke, immer zwei gleich. Ist das auch eine Schachtel? Faltet im Kopf.“\nSchreibt mit den Kindern zwei Fabrikregeln an.",
+    "kinder": "Vergleichen und sagen: „Immer sechs Flächen, immer zwei gleiche.“\nÜberlegen zu zweit und widersprechen: „Links liegen dann zwei übereinander, rechts fehlt eine.“\nFormulieren: „Gleiche Paare liegen sich gegenüber. Kanten, die zusammenkommen, sind gleich lang.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Netze der Gruppen, Skizze B"
+     }
+    ],
+    "kommentar": "Das Gegenbeispiel zeigt, dass die richtigen sechs Flächen noch kein Netz ergeben. Die Regeln stehen als Prüfhilfe für die Werkstatt an der Tafel."
+   },
+   {
+    "phase": "Konstruktionswerkstatt",
+    "min": 30,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Erkunden"
+    ],
+    "tz": [
+     2,
+     3,
+     5
+    ],
+    "lehrer": "Verteilt Waren, Rasterpapier und Werkstattkarten: „Jedes Paar entwirft eine eigene Schachtel für die Ware seiner Gruppe. Die Schere kommt erst, wenn ihr im Kopf gefaltet habt.“\nFragt beim Zeichnen: „Welche Fläche wird der Deckel? Welche Kante trifft auf diese hier?“\nLässt sich vor jedem Schnitt die Farben zeigen, gibt aber keine Lösung vor.\nErinnert nach 20 Minuten an das Ausschneiden.",
+    "kinder": "Teilen ab: ein Kind zeichnet eine Fläche, das andere prüft die Maße, dann wird gewechselt.\nBasis kippt und umfährt die Ware, Erweitert misst und zeichnet nach Maßen.\nFärben die Paare und erklären dem Partnerkind: „Wenn das der Boden ist, kommt diese Fläche nach oben.“\nSchneiden den Umriss aus. Erweitert entwirft ein zweites Netz und zählt die Zuschnitte.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Paar: Ware, 1-cm-Raster auf festem Papier, Lineal, Schere, Werkstattkarte"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Das Färben vor dem Schneiden zwingt zum Falten in Gedanken [[pkcinz 250]]. Erwartete Schwierigkeiten: Seitenflächen hängen auf derselben Seite oder liegen quer.",
+    "auftrag": [
+     "30 Minuten",
+     "Entwerft ein Netz, prüft es im Kopf und schneidet es aus.",
+     "Zu zweit, zwei Paare je Ware",
+     "Werkstattkarte, Fabrikregeln, Ware",
+     "Fertig, wenn das Netz gefärbt, geprüft und ausgeschnitten ist.",
+     "Kein Schnitt, bevor beide die drei Paare erklärt haben.",
+     "Schachtelnetz nach Maß"
+    ]
+   },
+   {
+    "phase": "Passprobe und Reparatur",
+    "min": 18,
+    "soz": [
+     "pa",
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch",
+     "Mathekonferenz"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Sagt: „Jetzt kommt die Endkontrolle. Faltet, klebt nur an den Kanten und legt die Ware hinein.“\nFragt bei Fehlern: „Wo klafft etwas? Was liegt doppelt? Welche Fläche müsst ihr wohin versetzen?“\nZeigt am Reparaturtisch, wie man eine Fläche abschneidet und mit Klebeband anderswo ansetzt.\nLässt danach beide Paare einer Gruppe ihre Netze flach nebeneinanderlegen und vergleichen.",
+    "kinder": "Falten, kleben und legen die Ware ein.\nBeschreiben Fehler, etwa: „Die Seite ist 3 lang, die Kante aber nur 2.“\nVersetzen oder ersetzen eine Fläche und prüfen erneut.\nVergleichen in der Gruppe: „Unsere Netze sehen verschieden aus, beide Schachteln passen.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Klebeband, Ersatzblätter"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die Ware gibt die Rückmeldung, nicht die Lehrkraft. Die Reparatur macht den Fehler zum Teil der Arbeit: Versetzen heißt, das Falten noch einmal zu durchdenken.",
+    "auftrag": [
+     "18 Minuten",
+     "Faltet die Schachtel, legt die Ware hinein und bessert nach.",
+     "Erst im Paar, dann in der Vierergruppe",
+     "Fabrikregeln, Reparaturtisch",
+     "Fertig, wenn die Schachtel schließt und ihr beide Netze verglichen habt.",
+     "Die Ware passt hinein und alle Flächen schließen.",
+     "Passprobe mit der Ware"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl",
+     "ea"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Hefteintrag"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Zeigt Skizze C: „Dieses Netz kam in der Fabrik an. Schickt ihr es zurück? Warum?“\nFragt: „Was habt ihr an eurem Netz geändert, oder worauf habt ihr geachtet?“\nGibt den Hefteintrag: „Schreibe eine Fabrikregel in deinen Worten auf.“",
+    "kinder": "Begründen: „Die Seiten liegen quer, die Kanten sind nicht gleich lang.“\nBerichten in je einem Satz und halten ihre Schachtel hoch.\nSchreiben zum Beispiel: „Die gegenüberliegenden Flächen sind gleich groß und hängen im Netz nicht direkt aneinander.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Skizze C, fertige Schachteln, Heft"
+     }
+    ],
+    "kommentar": "Ein neues fehlerhaftes Netz zeigt, ob die Regeln ohne eigenes Material angewendet werden. Der Satz im Heft sichert, was über die gebaute Schachtel hinaus gilt."
+   }
+  ],
+  "material": "Vorführung: 1 leere Teeschachtel (Quader), Schere, 3 dicke Filzstifte (rot, blau, gelb), Magnete, 1 Schachtel als Ersatz\n6 Vierergruppen aus je 2 Paaren\nJe Gruppe: 1 leere Faltschachtel (Tee, Zahnpasta, Backpulver), 3 Buntstifte (rot, blau, gelb), 1 Ware\nWaren: Gruppen 1 bis 3 (Basis) ein Quader 4 cm lang, 3 cm breit, 2 cm hoch (24 Einerwürfel, mit Klebeband umwickelt); Gruppen 4 bis 6 (Erweitert) ein Quader 5 cm, 4 cm, 2 cm (40 Einerwürfel)\nJe Paar: 2 Blätter festeres Papier (A4, etwa 160 g) mit kopiertem 1-cm-Raster, Lineal, Bleistift, Schere, Klebeband, 1 Werkstattkarte (Basis oder Erweitert, Text in den Notizen)\nReparaturtisch: 6 Ersatzblätter, Klebeband\nFür die Tafel: 3 Netzskizzen (in den Notizen), Timer; für jedes Kind Heft",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Ein Quadernetz hat drei Paare gleich großer Rechtecke. Die beiden Flächen eines Paares liegen sich gegenüber und hängen im Netz nie Kante an Kante.\n– Sechs passende Rechtecke allein genügen nicht. Sie müssen auch an der richtigen Stelle und mit gleich langen Kanten aneinander hängen.\n– Die Waren haben ganze Zentimeter und keine quadratische Fläche, so sind die drei Paare gut zu unterscheiden.\nWerkstattkarte Basis (Gruppen 1 bis 3)\n– „1. Stellt die Ware aufs Raster und umfahrt sie. 2. Kippt sie über eine Kante und umfahrt sie wieder. 3. Macht weiter, bis alle sechs Flächen gezeichnet sind. 4. Gleiche Flächen bekommen die gleiche Farbe. 5. Stoßen gleiche Farben aneinander? Dann ändert das Netz.“\n– Tipp auf der Rückseite: Jede Fläche darf nur einmal unten liegen. Zum Merken ein Klebepunkt auf jede umfahrene Fläche.\nWerkstattkarte Erweitert (Gruppen 4 bis 6)\n– „1. Messt die Ware. 2. Zeichnet das Netz mit dem Lineal, ohne die Ware zu umfahren. 3. Faltet im Kopf und färbt gleiche Paare. 4. Entwerft ein zweites, anderes Netz. 5. In welches Rechteck passt jedes Netz? Zählt seine Kästchen und wählt den sparsameren Zuschnitt.“\nEin passendes Netz (Breite mal Höhe in cm)\n– Ware 4, 3, 2: ein Streifen von oben nach unten mit 4 mal 2, 4 mal 3, 4 mal 2, 4 mal 3. Links und rechts am ersten 4 mal 3 je ein Rechteck 2 mal 3. Zuschnitt 8 mal 10.\n– Ware 5, 4, 2: Streifen 5 mal 2, 5 mal 4, 5 mal 2, 5 mal 4, dazu links und rechts am ersten 5 mal 4 je 2 mal 4. Zuschnitt 9 mal 12, also 108 Kästchen.\n– Zweites Netz zu 5, 4, 2: Streifen 4 mal 2, 4 mal 5, 4 mal 2, 4 mal 5, Seiten je 2 mal 5. Zuschnitt 8 mal 14, also 112 Kästchen.\n– Alle Netze derselben Schachtel haben gleich viel Fläche (hier 76 Kästchen). Verschieden ist nur, wie viel vom Rechteck drumherum übrig bleibt.\nTafelbild\n– Überschrift: Das Quadernetz\n– „6 Rechtecke, 3 Paare. Gleiche Paare liegen sich gegenüber.“\n– „Kanten, die beim Falten zusammentreffen, sind gleich lang.“\n– Daneben die aufgeklappte Teeschachtel mit den drei Farben.\nDrei Netzskizzen für Zwischenstopp und Reflexion (Ware 4, 3, 2)\n– Skizze A: das passende Netz von oben.\n– Skizze B: wie A, aber ein Seitenteil hängt links am ersten 4 mal 3, das andere links am zweiten 4 mal 3. Fehler: links liegen zwei Flächen übereinander, rechts bleibt ein Loch.\n– Skizze C: wie A, aber beide Seitenteile sind 3 mal 2 (quer gelegt). Fehler: Die Kanten sind nicht gleich lang, die Seiten passen nicht.\nDifferenzierung\n– Basis: Netz durch Kippen und Umfahren der Ware finden.\n– Erweitert: nach Maßen konstruieren, zwei Netze vergleichen.\n– Alle färben die Paare, falten, prüfen und reparieren.\nSicherheit\n– Nur saubere Schachteln ohne Arzneimittel und ohne Lebensmittelreste mit Nüssen verwenden.\n– Scheren nur am Platz. Dicken Karton schneidet die Lehrkraft an.\n– Vorher ausprobieren: Jede Gruppenschachtel muss sich so an den Kanten aufschneiden lassen, dass die sechs Flächen zusammenhängen. Klebelaschen dürfen ab.\nWenn die Zeit knapp wird\n– Erweitert entwirft nur ein Netz und vergleicht mit dem des Nachbarpaars.\n– In der Passprobe zeigt jede Gruppe nur eine Schachtel.",
+  "sachanalyse": "Vom Körper zur Fläche und zurück\n– Aufgaben sollen die Geometrie der Ebene mit der des Raums verbinden und in beide Richtungen übersetzen lassen [[pkcinz 250]]\n– Netze lassen sich durch Aufschneiden und Auseinanderklappen oder durch Abrollen und Umfahren finden [[pkcinz 249]]\n– Zum Abschluss einer Reihe entwerfen Gruppen Netze zu neuen Körpern wie dem Quader, möglichst ohne Material [[pkcwnu4 3]]\nGegenüberliegende Flächen und Falten im Kopf\n– Gleiche Farben für gegenüberliegende Flächen regen an, zwischen Netz und Körper in der Vorstellung zu wechseln [[pkcwnu4 1]]\n– Aufgaben sollen sichern, dass Kinder überhaupt und langfristig im Kopf falten und dazu motiviert bleiben [[pkcinz 250]]\n– Kinder entscheiden von Netz zu Netz, ob sie sich erinnern, am Material prüfen oder in der Vorstellung falten [[pkcwnu2 5]]\nZiele und Sprache\n– Kinder sollen Körpernetze beschreiben und Ausdrücke wie Netzfläche, hochklappen und drehen fachgerecht verwenden [[pkcwkn]]\n– Sie sollen selbst Netze finden und richtige von falschen unterscheiden [[pkcwkn]]\n– Mentale Vorgänge zu beschreiben fällt manchen schwer, Material und Forschermittel helfen dabei [[pkcwnu2 3]]",
+  "lernvoraussetzungen": "Die Kinder kennen Würfel und Quader und die Wörter Fläche, Kante und Ecke. Sie können mit dem Lineal in ganzen Zentimetern messen und zeichnen. Ein Körpernetz haben sie schon gesehen, ein Netz nach Maß ist neu.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Strecken in ganzen Zentimetern messen und zeichnen",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "die Flächen eines Quaders zeigen und benennen",
+     "kb": "sach",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "sorgfältig an einer Linie entlang schneiden",
+     "kb": "methode",
+     "tz": [
+      2,
+      4
+     ]
+    },
+    {
+     "t": "nach einem Fehlversuch weiterarbeiten",
+     "kb": "selbst",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Sechs passende Rechtecke ergeben immer eine Schachtel, egal wo sie hängen."
+    },
+    {
+     "t": "Ein Netz sieht nur so aus wie das an der Tafel."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Kippen und Umfahren als Zugang für Basisgruppen",
+     "art": "diff"
+    },
+    {
+     "t": "zweites Netz und Zuschnittvergleich für Erweiterte",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter Netz, Fläche, gegenüber, Kante mit Skizze anschreiben",
+     "art": "sprache"
+    },
+    {
+     "t": "Waren, Raster und Schachteln vorher prüfen und je Gruppe in ein Körbchen legen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann an einer aufgeschnittenen Schachtel mit den richtigen Fachwörtern die drei Paare gleich großer Flächen beschreiben.",
+   "Der Schüler kann zu einer vorgegebenen Ware maßgerecht ein Quadernetz herstellen.",
+   "Der Schüler kann vor dem Ausschneiden in der Vorstellung die gegenüberliegenden Flächen des eigenen Netzes bestimmen.",
+   "Der Schüler kann nach der Passprobe begründet einen Fehler im Netz berichtigen.",
+   "Der Schüler kann im Paar verlässlich Absprachen zum Zeichnen, Prüfen und Schneiden einhalten."
+  ]
+ },
+ "blaetter": []
+}

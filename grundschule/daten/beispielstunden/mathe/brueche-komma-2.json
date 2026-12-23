@@ -1,0 +1,516 @@
+{
+ "thema": "mathe/brueche-komma",
+ "titel": "Ist drei Viertel immer 75? Meter, Liter, Kilo und Stunde im Vergleich",
+ "kurz": "Als Experten stellen die Kinder Viertel von Meter, Liter, Kilogramm und Stunde her und begründen an einer Viertel-Wand, warum die Zahl vom Ganzen abhängt.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Bruchteile von Längen, Hohlmaßen, Massen und Zeitspannen herstellen und in der kleineren Einheit vergleichen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Größen und Messen",
+   "quelle": {
+    "id": "th26-m-11",
+    "t": "umgangssprachliche Formulierungen zur Bezeichnung von Bruchteilen von Größen nutzen"
+   }
+  },
+  "amk": [
+   "Mathematisch argumentieren",
+   "Mathematisch kommunizieren"
+  ],
+  "kinderziel": "Heute prüfen wir, ob drei Viertel immer gleich viel sind.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Expertentisch mit Band, Wasser, Reis oder Lernuhr",
+     "mass": "genau",
+     "inhalt": "ein Viertel, die Hälfte und drei Viertel eines Ganzen",
+     "op": "herstellen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mit mathematischen Objekten und Werkzeugen arbeiten"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit der Hilfekarte, auf der das Ganze in der kleinen Einheit steht",
+     "erw": "mit der Zusatzkarte zu Fünfteln oder Dritteln desselben Ganzen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am eigenen Ergebnis",
+     "mass": "in verständlichen Sätzen",
+     "inhalt": "der Stammgruppe den Weg vom Ganzen zu drei Vierteln",
+     "op": "erklären"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzmuster „1 … sind … Ein Viertel ist … Drei Viertel sind …“",
+     "erw": "mit einem zweiten Weg, zum Beispiel vom Ganzen ein Viertel wegnehmen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Hilfe der Tabelle auf dem Steckbrief",
+     "mass": "mit Zahlen",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum drei Viertel je nach Ganzem eine andere Zahl sind"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit den Wortkarten „100“, „1000“ und „60“ und dem Satzanfang „Die Stunde hat nur …“",
+     "erw": "mit der Begründung für alle vier Größen und einem eigenen Beispiel"
+    },
+    "quelle": {
+     "id": "th26-m-11",
+     "t": "umgangssprachliche Formulierungen zur Bezeichnung von Bruchteilen von Größen nutzen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "durch Umwandeln in die kleinere Einheit",
+     "mass": "richtig",
+     "inhalt": "zwei Bruchteile derselben Größe",
+     "op": "vergleichen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit halben und viertel Größen und dem Material vom Expertentisch vor Augen",
+     "erw": "mit Fünfteln und Dritteln, zum Beispiel ¾ m und ⅘ m"
+    },
+    "quelle": {
+     "id": "th26-m-11",
+     "t": "Standardeinheiten erkennen und benennen sowie deren Beziehungen zueinander herstellen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 8,
+    "soz": [
+     "kl",
+     "ea"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Brainstorming",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Hängt eine Sprechblase an die Tafel: „¾ Stunde sind 45 Minuten. Also sind ¾ m auch 45 cm. Tilo“\nLiest sie vor und sagt: „Schreibt geheim auf euren Zettel: stimmt oder stimmt nicht, dazu euren Namen.“\nSammelt die Zettel gefaltet in einer Dose, ohne sie zu kommentieren.\nFragt: „Wie könnten wir das nachprüfen, ohne jemandem einfach zu glauben?“\nStellt die Forscherfrage an die Tafel: Sind drei Viertel immer gleich viel? Zeigt die vier Ganzen: 1 m Band, 1 l Wasser, 1 kg Reis, 1 Stunde auf der Lernuhr.",
+    "kinder": "Lesen mit und denken nach.\nSchreiben ihre Entscheidung auf und falten den Zettel.\nSchlagen vor, zum Beispiel „Ein Meterband nehmen“, „Nachmessen“.\nBenennen die vier Ganzen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Sprechblase, je Kind ein Zettel, Dose"
+     },
+     {
+      "typ": "frei",
+      "name": "1 m Papierband, 1-l-Flasche mit Wasser, 1 kg Reis, Lernuhr"
+     }
+    ],
+    "kommentar": "Die verdeckte Entscheidung legt jedes Kind fest, ohne dass die Mehrheit es mitzieht. Tilos Schluss überträgt die vertraute Stunde auf den Meter. Er wird erst am Ende mit eigenen Ergebnissen beurteilt."
+   },
+   {
+    "phase": "Arbeit in den Expertengruppen",
+    "min": 22,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Gruppenpuzzle",
+     "Erkunden"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Teilt sechs Stammgruppen zu vier Kindern ein und gibt jedem Kind eine Farbkarte: Meter, Liter, Kilogramm oder Stunde.\nSchickt die je sechs Experten einer Farbe an zwei Tische zu dritt. Sagt: „Stellt ein Viertel, die Hälfte und drei Viertel her. Füllt nur eure Zeile im Steckbrief aus.“\nFragt am Metertisch: „Woran seht ihr, dass alle vier Teile gleich lang sind?“\nFragt am Liter- und Reistisch: „Wie prüft ihr nach, ob in jedem Becher gleich viel ist?“\nFragt am Uhrentisch: „Wie viele Minutenstriche liegen in einem Viertel?“\nLässt jedes Kind seinen Erklärsatz einmal im Tisch üben.",
+    "kinder": "Gehen mit Steckbrief und Stift an den Expertentisch.\nFalten das Band zweimal, gießen auf vier Becher, verteilen den Reis auf vier Schalen oder teilen den Zifferkreis in Viertel.\nLegen die Teile aufeinander, vergleichen Wasserstände oder wiegen nach und bessern aus.\nTragen ihre Zeile ein, zum Beispiel 100, 25, 50, 75.\nÜben zum Beispiel: „1 Meter sind 100 cm. Ein Viertel ist 25 cm. Drei Viertel sind 75 cm.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "acht Expertentische (je Größe zwei), Steckbrief"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Jedes Kind stellt Teile einer Größe selbst her und sieht, dass die Teile gleich groß sein müssen. Dreiergruppen lassen allen etwas zu tun: Ein Kind teilt, eines prüft, eines schreibt, beim nächsten Bruchteil wird getauscht.",
+    "auftrag": [
+     "22 Minuten",
+     "Stellt ¼, ½ und ¾ her, prüft die Teile und tragt eure Zeile ein.",
+     "Zu dritt am Expertentisch",
+     "Hilfekarte oder Zusatzkarte",
+     "Fertig, wenn eure Zeile ausgefüllt ist und jedes Kind den Erklärsatz sagen kann.",
+     "Prüft mit Maßband, Messbecher, Waage oder durch Zählen der Minutenstriche.",
+     "Eure Zeile im Steckbrief"
+    ]
+   },
+   {
+    "phase": "Bewegungspause",
+    "min": 3,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [],
+    "lehrer": "Ruft: „Die Arme ausgebreitet sind das Ganze. Zeigt die Hälfte, ein Viertel, drei Viertel.“\nLässt zum Schluss eine viertel, halbe und dreiviertel Drehung machen.",
+    "kinder": "Zeigen die Anteile mit den Armen und drehen sich.",
+    "medien": [],
+    "kommentar": "Die Kinder lockern sich nach der Tischarbeit und zeigen dieselben Anteile an einem weiteren Ganzen, ohne Maßzahl."
+   },
+   {
+    "phase": "Austausch in den Stammgruppen",
+    "min": 22,
+    "soz": [
+     "ga"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Gruppenpuzzle",
+     "Präsentation"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Erklärt den Rundgang: Jede Stammgruppe besucht alle vier Größen, das Ergebnismaterial bleibt an den Tischen. Wer dort Experte war, erklärt.\nWeist die Starttische zu (höchstens zwei Gruppen je Größe) und gibt alle 4 Minuten das Wechselzeichen.\nSagt: „Erst zeigen lassen, dann eintragen. Fragt nach, wenn ihr eine Zahl nicht am Material seht.“\nLässt danach 6 Minuten am Stammplatz vergleichen: „Schaut die Spalte ¾ an. Welche Zahl verhält sich anders?“",
+    "kinder": "Gehen zu viert von Tisch zu Tisch.\nDie Expertin oder der Experte zeigt am Material und spricht, die anderen tragen die Zeile ein.\nFragen nach, zum Beispiel „Wo sind die 750 Gramm?“\nVergleichen am Platz: 75, 750, 750 und 45. Schreiben bei Aufgabe 2, welche Zeile der Ausreißer ist.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "die acht Expertentische mit den fertigen Ergebnissen"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Weil das Material an den Tischen bleibt, sehen alle vier Kinder echtes Wasser, Reis, Band und Uhr und nicht nur Zahlen. Jedes Kind ist genau einmal verantwortlich für die Erklärung.",
+    "auftrag": [
+     "16 Minuten Rundgang, 6 Minuten Vergleich",
+     "Lasst euch jede Größe zeigen und füllt den ganzen Steckbrief aus.",
+     "In der Stammgruppe zu viert",
+     "Material an den Expertentischen",
+     "Fertig, wenn alle vier Zeilen ausgefüllt sind und Aufgabe 2 bearbeitet ist.",
+     "Vergleicht die Zeilen in der Gruppe und fragt bei Unterschieden den Experten.",
+     "Steckbrief „Drei Viertel von …“"
+    ]
+   },
+   {
+    "phase": "Die Viertel-Wand",
+    "min": 13,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Tafelbild entwickeln",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Legt ein großes Raster an die Tafel: Zeilen 1 m, 1 l, 1 kg, 1 h, Spalten ¼, ½, ¾, Ganzes.\nGibt jeder Farbe vier leere Karten und lässt sie beschriften und einhängen.\nDeckt die Spalten nacheinander auf und fragt: „Ist drei Viertel immer 75?“\nFragt weiter: „Warum wird aus der Stunde 45?“ Zeichnet zu jedem Ganzen einen Streifen mit vier Feldern und schreibt die Zahl darunter: 100, 1000, 1000, 60.\nHält den Satz fest: „Drei Viertel sind drei von vier gleichen Teilen. Wie viel das ist, hängt vom Ganzen ab.“",
+    "kinder": "Je Farbe schreiben vier Kinder eine Karte, die beiden anderen prüfen und hängen auf.\nLesen die Spalte ¾: 75 cm, 750 ml, 750 g, 45 min.\nAntworten etwa: „Nein, bei Liter und Kilo sind es 750.“\nErklären: „Die Stunde hat nur 60 Minuten. Ein Viertel sind 15, drei Viertel 45.“\nSprechen den Satz mit.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Wandraster, 16 leere Karten, dicke Stifte"
+     }
+    ],
+    "kommentar": "Erst nebeneinander wird der Unterschied sichtbar. Die vier gleich langen Streifen mit vier Feldern zeigen, dass der Anteil gleich bleibt und nur die Zahl der kleinen Einheiten wechselt."
+   },
+   {
+    "phase": "Übung mit Sternaufgaben",
+    "min": 14,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Verweist auf die Aufgaben unter dem Steckbrief: „Ein Stern: Antworte Tilo in Aufgabe 3. Zwei Sterne: Vergleiche in Aufgabe 4. Drei Sterne: Beweise in Aufgabe 5 mit Fünfteln und Dritteln.“\nSetzt sich zu Kindern, die Zahlen ohne Einheit vergleichen, und fragt: „Wie viele Zentimeter sind das?“\nLegt Band und Lernuhr zum Nachprüfen bereit.",
+    "kinder": "Beantworten Aufgabe 3 und 4, wer mag auch 5.\nWandeln in cm, ml, g oder min um und vergleichen dann.\nErklären dem Nachbarkind eine Lösung und verbessern bei Bedarf.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Die Antwort an Tilo sichert die Einsicht schriftlich. Beim Vergleichen wird die Umwandlung als Beweismittel gebraucht, was auch bei unbekannten Brüchen trägt.",
+    "auftrag": [
+     "14 Minuten",
+     "Schreibt zu jeder Aufgabe die kleine Einheit auf, dann vergleicht.",
+     "Allein, dann zu zweit prüfen",
+     "Steckbrief, Viertel-Wand, Band und Lernuhr",
+     "Fertig, wenn Aufgabe 2 bis 4 gelöst sind.",
+     "Vergleicht mit dem Nachbarkind und prüft bei Streit am Material.",
+     "Aufgaben auf dem Steckbrief"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl",
+     "ea"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Exit-Ticket",
+     "Blitzlicht"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Gibt die Zettel vom Anfang zurück: „Dreh deinen Zettel um. Schreibe: Tilo hat …, denn …“\nFragt danach: „Was ist mehr, eine halbe Stunde oder ein halber Meter? Kann man das vergleichen?“\nLässt reihum einige sagen: „Überrascht hat mich …“",
+    "kinder": "Schreiben zum Beispiel: „Tilo hat nicht recht, denn 1 m sind 100 cm und drei Viertel davon sind 75 cm.“\nÜberlegen: „Nein, das eine ist Zeit, das andere Länge.“\nNennen eine Überraschung.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "die Zettel vom Einstieg"
+     }
+    ],
+    "kommentar": "Jedes Kind sieht seine erste Entscheidung wieder und beurteilt sie selbst. Die Zettel zeigen, wer noch vom Muster der Uhr auf den Meter schließt. Die zweite Frage grenzt ab, dass nur gleiche Größen vergleichbar sind."
+   }
+  ],
+  "material": "Jedes Kind: Steckbrief (Blatt), Zettel für die Vermutung, Stift\nStammgruppen: 24 Farbkarten (je 6 Meter, Liter, Kilogramm, Stunde)\n2 Metertische: je 4 Papierstreifen, genau 1 m lang (Kassenrolle), 1 Maßband, Buntstifte\n2 Litertische: je eine 1-l-Flasche mit genau 1 l Wasser, 4 gleiche durchsichtige Becher (mindestens 300 ml), 1 Messbecher 1 l, Trichter, Wanne, Lappen\n2 Reistische: je 1 kg Reis, 4 gleiche Schalen, 1 Küchenwaage (Grammanzeige), Löffel, Tablett\n2 Uhrentische: je 1 Lernuhr mit 60 Minutenstrichen, 3 Papierkreise in Größe des Zifferblatts, Stifte\nHilfekarten (8, Basis), je Tisch eine: „Das Ganze: 1 m = 100 cm“, „1 l = 1000 ml“, „1 kg = 1000 g“, „1 Stunde = 60 Minuten“, darunter „Teile das Ganze in 4 gleiche Teile.“\nZusatzkarten (8, Erweitert): Meter und Liter und Reis: „Wie viel ist ⅕ und ⅘ von eurem Ganzen? Rechnet und prüft.“ Stunde: „Wie viel ist ⅓ Stunde und ⅔ Stunde? Zeigt es an der Uhr.“\nTafel: Sprechblase von Tilo, Wandraster, 16 leere Karten, 3 Wortkarten „100“, „1000“, „60“",
+  "notizen": "Didaktischer Schwerpunkt\n– Drei Viertel bezeichnet immer drei von vier gleichen Teilen. Die Zahl mit Einheit hängt davon ab, wie das Ganze in kleine Einheiten zerlegt ist.\n– Die Kommaschreibweise bleibt außen vor.\nStammgruppen und Rundgang\n– 6 Stammgruppen zu viert, je Farbe 6 Experten an 2 Tischen.\n– Startplan: Gruppe 1 und 5 Meter, 2 und 6 Liter, 3 Kilogramm, 4 Stunde. Weiter in der Folge Meter, Liter, Kilogramm, Stunde.\n– Ist die Klasse nicht durch vier teilbar, sind in einer Gruppe zwei Kinder Experten derselben Farbe.\nSo wird geteilt\n– Meter: Band zur Hälfte falten, noch einmal falten, aufklappen, die Faltstellen anzeichnen.\n– Liter: nach Augenmaß auf 4 Becher verteilen, Wasserstände vergleichen, ausgleichen. Dann 3 Becher in den Messbecher gießen.\n– Reis: 4 Schalen auf der Waage je 250 g füllen (Waage mit leerer Schale auf 0 stellen).\n– Stunde: Papierkreis zweimal falten, auf die Uhr legen, Minutenstriche je Viertel zählen.\n– Kleine Abweichungen sind Messungenauigkeit, etwa 740 ml statt 750 ml. Das offen sagen. Vorher ausprobieren, ob sich mit euren Bechern und Waagen 250 ml und 250 g gut treffen lassen.\nLösungen\n– Steckbrief: 1 m: 100, 25, 50, 75 (cm). 1 l: 1000, 250, 500, 750 (ml). 1 kg: 1000, 250, 500, 750 (g). 1 h: 60, 15, 30, 45 (min).\n– Zusatzkarten: ⅕ m = 20 cm, ⅘ m = 80 cm, ⅕ l = 200 ml, ⅘ l = 800 ml, ⅕ kg = 200 g, ⅘ kg = 800 g, ⅓ h = 20 min, ⅔ h = 40 min.\n– Die Aufgabenlösungen stehen in der Lösungsfassung des Blattes.\nDifferenzierung\n– Basis: Hilfekarte am Expertentisch, Satzmuster, Wortkarten „100“, „1000“, „60“, Aufgaben mit einem und zwei Sternen.\n– Erweitert: Zusatzkarte am Expertentisch, ein zweiter Erklärweg, Aufgabe mit drei Sternen.\n– Jedes Kind ist Experte für eine Größe und teilt selbst.\nSicherheit\n– Wasser sofort aufwischen. Reis und Wasser aus den Versuchen werden nicht gegessen oder getrunken.\nWenn die Zeit knapp wird\n– Rundgang mit 3 Minuten je Tisch, die Aufgabe mit drei Sternen entfällt.\n– Die Karten für die Wand schreibt man schon am Ende der Expertenarbeit.",
+  "sachanalyse": "Gleiche Teile eines Ganzen\n– Es genügt nicht, ein Ganzes in drei Teile zu zerlegen, um ein Drittel zu zeigen: Alle Teile müssen gleich groß sein [[pwb 25]]\n– Sollen die Lernenden Teile selbst herstellen, eignen sich Rechtecke und Strecken deutlich besser als Kreise [[pwb 24–25]]\n– Viertel haben keine feste Größe, sie können unterschiedlich groß sein, ebenso drei Viertel [[pwb 26–27]]\n– Die Hälfte eines kleinen Apfels ist kleiner als die Hälfte eines großen, Teile mit gleichem Namen können ungleich sein [[pkemibr4]]\nBrüche bei verschiedenen Größen\n– Ein Unterrichtsziel beim Messen ist, gebräuchliche Bruchzahlen im Alltag zu nutzen und umzuwandeln [[pkdwmessen]]\n– 250 ml sind ¼ l, 500 ml sind ½ l und 750 ml sind ¾ l [[pkddomhohl pkddomhohl:1]]\n– Bruchteile von Größen lassen sich in der kleineren Einheit vergleichen, etwa ¼ h < ⅓ h, da 15 min < 20 min [[pwb 61]]\nVorkenntnisse und Stolperstellen\n– ¾ Stunde = 45 Minuten ist fest verankert, deshalb glauben viele, ¾ m sei um 15 cm länger als ½ m [[pwb 56–57]]\n– Außer bei der Hälfte und zum Teil beim Viertel sind die Vorkenntnisse selbst zu Stammbrüchen gering, deshalb soll lange anschaulich gearbeitet werden [[pwb 36]]\n– Wer einen Anteil deutet, muss fragen, was das Ganze ist, in wie viele Teile es zerlegt ist und ob sie gleich groß sind [[pwb 28]]",
+  "lernvoraussetzungen": "Die Kinder kennen die Einheiten Meter, Liter, Kilogramm und Stunde mit ihren kleineren Einheiten und wissen, was eine Hälfte ist. Sie haben schon mit Maßband, Messbecher und Waage gemessen und in Gruppen gearbeitet.",
+  "lv": {
+   "vw": [
+    {
+     "t": "die Beziehungen 1 m = 100 cm, 1 l = 1000 ml, 1 kg = 1000 g und 1 h = 60 min nennen",
+     "kb": "sach",
+     "tz": [
+      3,
+      4
+     ]
+    },
+    {
+     "t": "am Maßband, Messbecher und an der Waage ablesen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "Zahlen bis 1000 durch 2 und 4 teilen",
+     "kb": "sach",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "ein eigenes Ergebnis anderen zeigen und Nachfragen aushalten",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "¾ m sind 45 cm, weil ¾ Stunde 45 Minuten sind."
+    },
+    {
+     "t": "Teile heißen auch dann Viertel, wenn sie ungleich groß sind.",
+     "b": [
+      "pkemibr4",
+      ""
+     ]
+    },
+    {
+     "t": "Drei Viertel sind immer dieselbe Zahl, egal wovon."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Hilfekarten mit dem Ganzen in der kleinen Einheit",
+     "art": "diff"
+    },
+    {
+     "t": "Zusatzkarten mit Fünfteln und Dritteln",
+     "art": "diff"
+    },
+    {
+     "t": "Satzmuster „Drei Viertel von … sind …“ sichtbar aufhängen",
+     "art": "sprache"
+    },
+    {
+     "t": "Wasser und Reis vorher abmessen, Waagen prüfen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann am Expertentisch mit Band, Wasser, Reis oder Lernuhr genau ein Viertel, die Hälfte und drei Viertel eines Ganzen herstellen.",
+   "Der Schüler kann am eigenen Ergebnis in verständlichen Sätzen der Stammgruppe den Weg vom Ganzen zu drei Vierteln erklären.",
+   "Der Schüler kann mit Hilfe der Tabelle auf dem Steckbrief mit Zahlen begründen, warum drei Viertel je nach Ganzem eine andere Zahl sind.",
+   "Der Schüler kann durch Umwandeln in die kleinere Einheit richtig zwei Bruchteile derselben Größe vergleichen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Steckbrief: Drei Viertel von …",
+   "s": {
+    "titel": "Drei Viertel von …",
+    "groesse": 14,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "typ": "tabelle",
+     "anw": "Fülle aus. Die kleine Einheit steht in Klammern.",
+     "zellen": [
+      [
+       "Das Ganze",
+       "ganz",
+       "¼",
+       "½",
+       "¾"
+      ],
+      [
+       "1 m (in cm)",
+       "[100]",
+       "[25]",
+       "[50]",
+       "[75]"
+      ],
+      [
+       "1 l (in ml)",
+       "[1000]",
+       "[250]",
+       "[500]",
+       "[750]"
+      ],
+      [
+       "1 kg (in g)",
+       "[1000]",
+       "[250]",
+       "[500]",
+       "[750]"
+      ],
+      [
+       "1 h (in min)",
+       "[60]",
+       "[15]",
+       "[30]",
+       "[45]"
+      ]
+     ],
+     "zl": 5,
+     "sp": 5,
+     "kopf": true,
+     "kopfSp": true,
+     "zh": 13,
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Welche Zeile ist der Ausreißer? Warum?",
+     "loesung": "Die Stunde. Sie hat 60 kleine Teile, nicht 100 oder 1000. Darum sind ¾ Stunde nur 45 Minuten.",
+     "niveau": 1,
+     "z": 2,
+     "lin": ""
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Tilo sagt: „¾ m sind 45 cm.“ Antworte ihm.",
+     "loesung": "Nein. 1 m sind 100 cm. Ein Viertel sind 25 cm, drei Viertel sind 75 cm.",
+     "niveau": 1,
+     "z": 2,
+     "lin": ""
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Was ist mehr: ½ l oder ¾ l? ½ kg oder ¼ kg? Schreibe die kleine Einheit dazu.",
+     "loesung": "¾ l ist mehr: 750 ml und 500 ml. ½ kg ist mehr: 500 g und 250 g.",
+     "niveau": 2,
+     "z": 2,
+     "lin": ""
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Was ist mehr: ¾ m oder ⅘ m? ¼ Stunde oder ⅓ Stunde? Beweise es.",
+     "loesung": "⅘ m ist mehr: 80 cm und 75 cm. ⅓ Stunde ist mehr: 20 min und 15 min.",
+     "niveau": 3,
+     "z": 3,
+     "lin": ""
+    }
+   ]
+  }
+ ]
+}

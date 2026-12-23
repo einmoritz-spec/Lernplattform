@@ -1,0 +1,347 @@
+{
+ "thema": "deutsch/lesen-lernen",
+ "titel": "Lies und lauf: Die Zettelspur zum versteckten Schatz",
+ "kurz": "Paare lesen Zettel, handeln danach, sammeln drei Satzteile zum Schatzversteck und legen am Ende selbst einen Suchauftrag für ein anderes Paar.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Übung",
+ "plan": {
+  "grobziel": "Kurze Aufträge sinnverstehend lesen und danach handeln",
+  "grobMeta": {
+   "th": [
+    "sach"
+   ],
+   "kb": "Lesen",
+   "quelle": {
+    "id": "th10-d-6",
+    "t": "Wörter, Sätze und altersgemäße Texte sinnverstehend lesen"
+   }
+  },
+  "grobziel2": "Sich mit einem Partnerkind über Gelesenes verständigen und gemeinsam handeln",
+  "grobMeta2": {
+   "th": [
+    "sozial",
+    "methode"
+   ],
+   "kb": "Sprechen",
+   "quelle": {
+    "id": "th10-d-6",
+    "t": "sich mit anderen über Texte verständigen"
+   }
+  },
+  "kinderziel": "Heute lesen wir Zettel, und wer sie versteht, findet den Schatz.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in einer Zettelspur",
+     "mass": "durch richtiges Handeln",
+     "inhalt": "gelesene Aufträge",
+     "op": "ausführen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "kb": "Lesen",
+    "diff": {
+     "an": true,
+     "basis": "Zettel „am So-fa“ mit farbigen Silben",
+     "erw": "ganze Sätze mit zwei Angaben, zum Beispiel „Schau unter den roten Stuhl.“"
+    },
+    "quelle": {
+     "id": "th10-d-6",
+     "t": "Wörter, Sätze und altersgemäße Texte sinnverstehend lesen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Blitzlesen",
+     "mass": "auf einen Blick",
+     "inhalt": "die Wörter „der“, „im“, „am“ und „unter“",
+     "op": "lesen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "kb": "Lesen",
+    "diff": {
+     "an": true,
+     "basis": "„am“ und „im“, mit Zeit zum Nachlesen auf der Karte am Platz",
+     "erw": "alle vier Wörter, auch in einem kurzen Satz"
+    },
+    "quelle": {
+     "id": "th26-d-14",
+     "t": "häufige Wörter wiedererkennen (automatisiertes Wortlesen, Aufbau des Sichtwortschatzes)"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "im Lesepaar",
+     "mass": "mit Worten oder Zeigen",
+     "inhalt": "ihr Verständnis eines Zettels",
+     "op": "erklären"
+    },
+    "th": [
+     "sozial",
+     "selbst"
+    ],
+    "ab": "II",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "auf den Ort zeigen und das Wort dazu sagen",
+     "erw": "sagen, welches Wort ihnen verraten hat, ob oben, unten oder hinten gesucht wird"
+    },
+    "quelle": {
+     "id": "th10-d-6",
+     "t": "sich mit anderen über Texte verständigen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Wortkarten",
+     "mass": "in sinnvoller Reihenfolge",
+     "inhalt": "einen Suchauftrag für ein anderes Paar",
+     "op": "legen"
+    },
+    "th": [
+     "methode",
+     "sach"
+    ],
+    "ab": "III",
+    "kb": "Lesen",
+    "diff": {
+     "an": true,
+     "basis": "„Geh zum“ und eine Ortskarte mit farbigen Silben",
+     "erw": "„Schau unter“ oder „Schau hinter“ mit einer längeren Ortskarte"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Aktivierungs- und Hinführungsphase: Der stumme Befehl",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Lernspiel"
+    ],
+    "tz": [
+     2,
+     1
+    ],
+    "lehrer": "Hält ohne ein Wort den Zettel „Lach!“ hoch, danach „Ruf: Oma!“ und „Ma-le in die Luft!“.\nFragt: „Warum habt ihr gelacht? Ich habe nichts gesagt.“\nZeigt Blitzkarten „der“, „im“, „am“, „unter“ je kurz, zweimal durch, dann gemischt.\nStellt einen Würfel unter eine umgedrehte Schachtel und dann hinein: „Er ist unter der Schachtel. Jetzt ist er im Karton.“ Nennt das Ziel: „Heute führt euch das Lesen zu einem Schatz.“",
+    "kinder": "Lesen still und tun, was auf dem Zettel steht.\nAntworten: „Das stand da.“ „Ich habe es gelesen.“\nLesen die Karte im Chor, dann einzeln Kinder.\nFühren die Wörter am Würfel vor und freuen sich auf die Suche.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "3 Befehlszettel „Lach!“, „Ruf: Oma!“, „Ma-le in die Luft!“"
+     },
+     {
+      "typ": "frei",
+      "name": "4 Blitzkarten: der, im, am, unter"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Würfel und 1 Schachtel"
+     }
+    ],
+    "kommentar": "Die Kinder erleben vor jeder Erklärung, dass Geschriebenes etwas bewirkt. Das Blitzlesen entlastet die kleinen Wörter, die auf den Zetteln entscheiden, wo gesucht wird.",
+    "kommentarAp": "Der stumme Start ist ein Spiel, kein Test. Alle dürfen sofort mitmachen, auch wer noch langsam liest, weil er sich am Tun der anderen rückversichern kann."
+   },
+   {
+    "phase": "Verstehensphase: Die Zettelspur",
+    "min": 17,
+    "soz": [
+     "pa"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Erkunden",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     1,
+     3,
+     2
+    ],
+    "lehrer": "Zeigt an einem Probezettel: „Kind A liest, Kind B prüft mit dem Finger. Dann geht ihr beide. Am Ort hängt euer nächster Zettel.“\nErklärt: „An jedem Ort nehmt ihr genau eine Karte aus dem Umschlag. Drei Karten, dann ist eure Spur zu Ende.“\nGibt jedem Paar den Startzettel seiner Farbe und schickt die Paare gestaffelt los.\nGeht mit, fragt am Zettel: „Wo genau? Welches Wort sagt dir das?“ Lässt beim Raten nach dem Anfang noch einmal Silbe für Silbe lesen.",
+    "kinder": "Verfolgen den Probezettel und wiederholen die Regel.\nLesen abwechselnd, gehen zum Ort, finden dort den Zettel in ihrer Farbe.\nNehmen je Ort eine Satzkarte und lesen den nächsten Zettel.\nLegen am Platz die drei Karten zu einem Satz und flüstern ihn der Lehrkraft zu. Schnelle Paare holen schon ihren Kartensatz und legen leise den ersten Auftrag.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "12 Ortszettel in vier Farben, 12 Umschläge mit Satzkarten (Aufbau in den Notizen)"
+     },
+     {
+      "typ": "frei",
+      "name": "12 Startzettel"
+     },
+     {
+      "typ": "frei",
+      "name": "Gegenstände zu den Orten: Dose, Rose, Palme (Bild)"
+     }
+    ],
+    "kommentar": "Ob ein Kind den Zettel verstanden hat, zeigt der Weg, ohne Nachfragen oder Abhören. Die Ringform verteilt die Paare auf zwölf Orte, sodass kaum Staus entstehen.",
+    "kommentarAp": "Bewegung und gemeinsames Suchen machen Lesen zur Sache zu zweit. Weil jede Spur gleich lang ist, gibt es keinen Sieger und keinen Letzten.",
+    "auftrag": [
+     "17 Minuten",
+     "Lest einen Zettel, geht zum Ort, nehmt eine Karte und lest den nächsten Zettel.",
+     "Zu zweit, abwechselnd liest eines und das andere zeigt mit.",
+     "Silbenfarben, Blitzkarten an der Tafel",
+     "Fertig, wenn ihr drei Karten habt und den Satz gelegt habt.",
+     "Ihr findet am Ort den Zettel eurer Farbe: Dann stimmt es.",
+     "Folgt eurer Farbspur."
+    ]
+   },
+   {
+    "phase": "Anschlussphase: Jetzt befehlt ihr",
+    "min": 12,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     4,
+     3
+    ],
+    "lehrer": "Zeigt an der Tafel zwei Karten, „Geh zum“ und „Schrank“: „Legt selbst einen Auftrag. Das Partnerpaar führt ihn aus.“\nGibt jedem Paar seinen Kartensatz. Lässt erst leise lesen, dann legen.\nPaart jeweils zwei Paare mit dem gleichen Kartensatz. Fragt bei Fehlgriffen: „Lest den Auftrag zusammen noch einmal. Was steht da?“\nLässt ein neues Wort aus den Karten ergänzen, wer früher fertig ist: eigener Zettel mit Bleistift.",
+    "kinder": "Lesen die Karten und wählen eine Handlung und einen Ort.\nLegen den Auftrag, lesen ihn laut und prüfen, ob er Sinn ergibt.\nLesen den Auftrag des anderen Paares, führen ihn aus und berichten: „Ihr wolltet, dass wir zum Regal gehen.“\nSchnelle schreiben: „Geh zur Tür.“ oder einen eigenen Ort und lassen ihn lesen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Paar ein Kartensatz (Basis oder Erweitert, Texte in den Notizen)"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     },
+     {
+      "typ": "werkz",
+      "ref": "laut",
+      "name": "Lautstärke-Anzeige"
+     }
+    ],
+    "kommentar": "Selbst einen Auftrag zu legen verlangt, den Sinn vorher zu denken. Ob er verständlich ist, zeigt das Handeln der anderen sofort.",
+    "kommentarAp": "Die Kinder werden Auftraggeber und sehen, dass ihr Satz wirkt. Das stärkt auch Kinder, die beim Lesen noch unsicher sind.",
+    "auftrag": [
+     "12 Minuten",
+     "Legt aus zwei oder drei Karten einen Suchauftrag und lasst ihn ausführen.",
+     "Zu zweit, dann mit einem anderen Paar.",
+     "Silbenfarben, Beispiel an der Tafel",
+     "Fertig, wenn ihr den Auftrag der anderen ausgeführt habt.",
+     "Passt die Handlung zum Zettel? Sonst lest ihr gemeinsam.",
+     "Legt einen Auftrag."
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Lässt ein Paar den Schatzsatz vorlesen: „Der Schatz ist unter dem Pult.“ Ein Kind holt die Kiste.\nFragt: „Welches Wort hat verraten, wo ihr suchen müsst?“\nFragt: „Was hast du gemacht, wenn ein Wort schwer war?“ Sammelt: Silben, mit dem Finger, noch einmal.\nÖffnet die Kiste, gibt jedem Kind ein Lesezeichen „Ich lese und finde.“ Daumenprobe: „Ich habe verstanden, was auf meinem Zettel stand.“",
+    "kinder": "Lesen gemeinsam den Satz und schauen unter das Pult.\nNennen: „unter“, „dem Pult“.\nBerichten eigene Wege: „Ich habe So und fa zusammen gelesen.“\nNehmen ein Lesezeichen und zeigen den Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Schatzkiste (Schuhkarton) mit 24 Lesezeichen, unter dem Pult versteckt"
+     }
+    ],
+    "kommentar": "Erst am Ende wird die Kiste geholt. So lesen alle Paare ihre Karten zu Ende, und die kleinen Wörter werden noch einmal am Sinn geprüft.",
+    "kommentarAp": "Die Kiste gehört allen. Niemand hat gewonnen, jede Spur hat zum Fund beigetragen."
+   }
+  ],
+  "material": "Schatzkiste (Schuhkarton) mit 24 Lesezeichen, vorher unter das Pult schieben\n3 Befehlszettel, 4 große Blitzkarten (der, im, am, unter), 1 Würfel, 1 Schachtel\n12 Ortszettel (vier Farben je 3, Texte in den Notizen), je Ort 1 Umschlag mit 3 gleichen Satzkarten\n12 Startzettel (Texte in den Notizen)\nBasis (6 Paare, Farbe Rot und Blau): Zettel mit Silbenfarben; Kartensatz „Geh zum“ und So-fa, Re-gal, Fens-ter, Schrank (6 Sätze)\nErweitert (6 Paare, Gelb und Grün): Satzzettel; Kartensatz „Schau unter“, „Schau hinter“, den roten Stuhl, den grünen Eimer, den Tisch (6 Sätze)\nOrte im Raum: Sofa, Tafel, Regal, Fenster, Dose, Rose, Palme (Bild), Stühle, Eimer, Korb, Tuch, Karton\nWerkzeuge der App: Timer, Lautstärke-Anzeige; je Paar 1 Bleistift und 1 Zettel",
+  "notizen": "Didaktischer Schwerpunkt\n– Lesen heißt verstehen: Das Handeln zeigt, ob es gelungen ist. Deshalb nie beim Lesen unterbrechen, sondern am Ort nachfragen.\n– Orte an den eigenen Raum anpassen und jeden Weg vorher selbst ablaufen. Gelber Stern und blauer Punkt sind aus Papier.\n– Die Lehrkraft sitzt am Pult: Der Satz wird geflüstert, die Kiste erst in der Reflexion geholt.\nSpuren (Ort: dort hängender Zettel; Umschlag daneben)\n– Rot (Basis): am So-fa: „an der Ta-fel“; an der Tafel: „am Re-gal“; am Regal: „am So-fa“\n– Blau (Basis): an der Do-se: „an der Ro-se“; an der Rose: „an der Pal-me“; an der Palme: „an der Do-se“\n– Gelb: unter dem roten Stuhl: „Such im blauen Korb.“; im Korb: „Geh zum Fenster mit dem gelben Stern.“; am Fenster: „Schau unter den roten Stuhl.“\n– Grün: unter dem grünen Tuch: „Schau im roten Karton nach.“; im Karton: „Such am Schrank mit dem blauen Punkt.“; am Schrank: „Schau unter das grüne Tuch.“\nSatzkarten: am ersten Ort der Liste „Der Schatz ist“, am zweiten „unter“, am dritten „dem Pult.“ (je Ort 3 Karten)\nStartzettel (je 1 Paar)\n– Rot: „am So-fa“ / „an der Ta-fel“ / „am Re-gal“. Blau: „an der Do-se“ / „an der Ro-se“ / „an der Pal-me“\n– Gelb: „Schau unter den roten Stuhl.“ / „Such im blauen Korb.“ / „Geh zum Fenster mit dem gelben Stern.“\n– Grün: „Schau unter das grüne Tuch.“ / „Schau im roten Karton nach.“ / „Such am Schrank mit dem blauen Punkt.“\n– Probezettel: „an der Tür“. Die drei Paare einer Farbe starten an verschiedenen Orten und kommen so nie zugleich an.\nDifferenzierung\n– Basis: Wörter mit Silbenfarben (Silben abwechselnd blau und rot schreiben), eine Angabe je Zettel; Partnerkind liest mit, Silbe für Silbe.\n– Erweitert: ganze Sätze mit zwei Angaben (Ort und Farbe); beim Auftrag „unter“ oder „hinter“.\n– Wer nach dem Anfang rät, legt den Finger unter jede Silbe und sagt am Ende das Wort noch einmal.\nWenn die Zeit knapp wird\n– Jedes Paar läuft nur zwei Orte; die fehlende Satzkarte gibt die Lehrkraft. Beim eigenen Auftrag genügt ein Versuch.",
+  "sachanalyse": "Lesen als Verstehen\n– Kinder erlesen Wörter manchmal, ohne sie zu verstehen, deshalb wird nach dem Sinn gefragt [[schruender13 50]]\n– In der Phase des Erlesens freuen sich viele Kinder so über ihr Können, dass der Inhalt kurz in den Hintergrund tritt [[scheer06 520]]\n– Je schneller das Worterkennen wird, desto mehr nähert sich das Leseverstehen dem Hörverstehen an [[scheer06 523]]\nKleine häufige Wörter\n– Häufige Wörter wie und, der, ist werden mit der Zeit ohne Erlesen erkannt und bilden den Sichtwortschatz [[scheer06 521]]\n– Entscheidend für den Sichtwortschatz ist, wie oft ein Wort vorkommt [[scheer06 521]]\n– Sehr häufige kleine Wörter lassen sich als Blitzwörter üben [[forster 108]]\n– Geübte Leser erkennen häufige Wörter direkt, andere erlesen sie Laut für Laut [[scheer06 515]]\nTexte für Leseanfänger\n– Leseanfänger starten mit lautgetreuen Wörtern und steigern das Material schrittweise [[schruender13 268]]\n– Lesetexte für den Anfang haben etwa 14 bis 16 Punkt, keine Worttrennung und je Zeile einen Sinnschritt [[conrady98 9–11]]\n– Ein Verleser muss nicht sofort verbessert werden, wenn der Sinn erhalten bleibt [[schruender13 53]]\n– Wo ein Kind steht, zeigt sich an unbekannten Wörtern, geübte Lernwörter täuschen [[valt97 84]]",
+  "lernvoraussetzungen": "Die Kinder kennen die meisten Buchstaben und können kurze lautgetreue Wörter zusammenschleifen. Die Ortswörter im Klassenraum sind ihnen mündlich vertraut. Zu zweit arbeiten und sich leise im Raum bewegen haben sie schon geübt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "kurze lautgetreue Wörter Silbe für Silbe erlesen",
+     "kb": "sach",
+     "tz": [
+      1,
+      4
+     ]
+    },
+    {
+     "t": "die Wörter in, an und unter mündlich für Lagen verwenden",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "abwechselnd mit einem Partnerkind arbeiten und leise gehen",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Nach dem ersten Buchstaben wird das Wort geraten."
+    },
+    {
+     "t": "Kleine Wörter wie „unter“ oder „im“ werden überlesen."
+    },
+    {
+     "t": "Lesen gilt als erledigt, sobald die Laute ausgesprochen sind."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Zettel mit Silbenfarben und einer Angabe für die Basis-Paare",
+     "art": "diff"
+    },
+    {
+     "t": "Sätze mit zwei Angaben für sichere Leser",
+     "art": "diff"
+    },
+    {
+     "t": "Zettel in großer Schrift, ein Sinnschritt je Zeile",
+     "art": "material"
+    },
+    {
+     "t": "Spur vorher ablaufen und Umschläge mit Farbpunkt markieren",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können in einer Zettelspur durch richtiges Handeln gelesene Aufträge ausführen.",
+   "Die Schülerinnen und Schüler können beim Blitzlesen auf einen Blick die Wörter „der“, „im“, „am“ und „unter“ lesen.",
+   "Die Schülerinnen und Schüler können im Lesepaar mit Worten oder Zeigen ihr Verständnis eines Zettels erklären.",
+   "Die Schülerinnen und Schüler können mit Wortkarten in sinnvoller Reihenfolge einen Suchauftrag für ein anderes Paar legen."
+  ]
+ },
+ "blaetter": []
+}
