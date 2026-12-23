@@ -29330,5 +29330,59 @@
       "ohneJahr": true
     },
     "web": true
+  },
+  {
+    "id": "bzgm18",
+    "kurz": "gesund und munter 18: Zähne",
+    "titel": "gesund und munter, Heft 18: Zähne und Zahngesundheit",
+    "autoren": "",
+    "verlag": "Bundesinstitut für Öffentliche Gesundheit",
+    "jahr": "2010",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 16,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://shop.bioeg.de/pdf/20411800.pdf",
+    "apa": {
+      "org": "Bundesinstitut für Öffentliche Gesundheit",
+      "url": "https://shop.bioeg.de/pdf/20411800.pdf"
+    }
+  },
+  {
+    "id": "bzgm29",
+    "kurz": "gesund und munter 29: Dem Leben auf der Spur",
+    "titel": "gesund und munter, Nr. 29: Dem Leben auf der Spur (Überarbeitung 2025)",
+    "autoren": "",
+    "verlag": "Bundesinstitut für Öffentliche Gesundheit",
+    "jahr": "2025",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 32,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://shop.bioeg.de/pdf/20412900.pdf",
+    "apa": {
+      "org": "Bundesinstitut für Öffentliche Gesundheit",
+      "url": "https://shop.bioeg.de/pdf/20412900.pdf"
+    }
+  },
+  {
+    "id": "iabc25",
+    "kurz": "Internet-ABC: Lernmodul-Handbuch",
+    "titel": "Mit der Klasse sicher ins Netz. Lernmodul-Handbuch",
+    "autoren": "",
+    "verlag": "Internet-ABC e. V.",
+    "jahr": "2025",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 35,
+    "versatz": 1,
+    "drive": "",
+    "pdf": "https://www.internet-abc.de/fileadmin/user_upload/categories/for_kids/20250818-Lernmodul-Handbuch-E-Book.pdf",
+    "apa": {
+      "org": "Internet-ABC e. V.",
+      "url": "https://www.internet-abc.de/fileadmin/user_upload/categories/for_kids/20250818-Lernmodul-Handbuch-E-Book.pdf"
+    }
   }
 ]
