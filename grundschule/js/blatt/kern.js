@@ -997,6 +997,9 @@ const anwAbgleich = (b, vor) => {
 };
 /* Aufgabenstellung oder Forscherfrage von Hand bearbeitet: ab jetzt fest (leer = wieder automatisch) */
 const anwEigenMerken = (b, k, v) => { const e = ANW_TEXTE.find(([x]) => x === k)?.[1]; if (!e || !b) return; if (String(v ?? "").trim()) b[e] = true; else delete b[e]; };
+/* „Auswahl beim Mischen behalten“ hat ein eigenes Feld (wahlFest). Früher teilte es sich „fest“ mit dem Sperren:
+   Wer Einträge auswählte, konnte den Baustein danach nicht mehr löschen. Ohne wahlFest gilt weiter „fest“ (alte Blätter). */
+const behalten = d => !!(d.wahlFest ?? d.fest);
 /* Eigene Einträge: Jeder Baustein kann mit def.eigen die Option „Eigene Einträge“ bekommen.
    eigen: { felder: [{ k, l, z, modi?, beispiel, platzhalter? }], apply(d) → Liste nicht erkannter Zeilen, hinweis?, ohne?: ["n"], mischt?: bool, modusK?: "modus" }
    Die Eingabefelder erscheinen direkt unter der Aufgabe; Zufalls-Einstellungen (Anzahl …) verschwinden, solange eigene Einträge an sind. */
@@ -1302,5 +1305,5 @@ function rechne(a) {
 const zahl = n => typeof n === "number" ? n.toLocaleString("de-DE") : n;
 
 return { linLoesen, linSelbst, linAlle, propAlle, skalar, figEd, ECHT, bs, mitBs, teilName, TEIL_W, SYM_W, teilBreite, teilSymAn, binde, zerhackt, txPause, kreuzTabelle, buchstabenTabelle, propagiere, ergaenzeZufall, elementFlaechen, txStart, txEnde, txMeta, txN, loeseAufgabe, leseAufgabe, setzeLesehilfe, mitLesehilfe, PT, FAM, FAM_NAME, WORD_FONT, METRIK, FARBE, x, r2, uid, zufall, mischen, wahl, mess, schriftenLaden, parse, ohneAuszeichnung, ausHtml, ausLaeufen, schuetze, satz, textEl, txt, txtBreite, umbrechen, kopfZeilen, kopfHoehe, kopfZelle, stern, sonder,
-  anwAbgleich, anwEigenMerken, ANW_TEXTE, S, LINEATUR, lineatur, lineaturGroesse, hausAn, HAUS_MIN, setzeLinEigen, linStd, SYM, symbol, smiley, B, KAT, baustein, teilWert, raster, zeilenAbstand, dehnExtra, restVersatz, gleichVerteilt, rechne, zahl, zeilenVon };
+  behalten, anwAbgleich, anwEigenMerken, ANW_TEXTE, S, LINEATUR, lineatur, lineaturGroesse, hausAn, HAUS_MIN, setzeLinEigen, linStd, SYM, symbol, smiley, B, KAT, baustein, teilWert, raster, zeilenAbstand, dehnExtra, restVersatz, gleichVerteilt, rechne, zahl, zeilenVon };
 })();

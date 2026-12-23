@@ -185,7 +185,7 @@ baustein("tabelle", {
     { t: "wahl", k: "breiten", l: "Spaltenbreite", o: [["gleich", "Gleich breit"], ["inhalt", "Nach Inhalt"]] },
     { t: "wahl", k: "linien", l: "Linien", o: [["alle", "Alle"], ["waag", "Waagerecht"], ["innen", "Nur innen"]] },
     AUSRICHT,
-    { t: "wahl", k: "senk", l: "Senkrecht", o: [["mitte", "Mitte"], ["oben", "Oben"]] },
+    { t: "wahl", k: "senk", l: "Senkrecht", o: [["mitte", "Mitte"], ["oben", "Oben"]], std: "mitte" },
     { t: "zahl", k: "zh", l: "Mindesthöhe (mm)", min: 0, max: 40 },
   ],
   render(d, c) {
@@ -268,7 +268,7 @@ baustein("abstand", {
 });
 baustein("umbruch", {
   name: "Seitenumbruch", kat: "text", ic: "M5 3v6h14V3M5 21v-6h14v6M3 12h3M9 12h2M14 12h2M19 12h2",
-  neu: () => ({}), f: [{ t: "wahl", k: "fmt", l: "Folgende Seiten", o: [["", "wie bisher"], ["hoch", "Hochformat"], ["quer", "Querformat"]] }], umbruch: true,
+  neu: () => ({}), f: [{ t: "wahl", k: "fmt", l: "Folgende Seiten", o: [["", "wie bisher"], ["hoch", "Hochformat"], ["quer", "Querformat"]], std: "" }], umbruch: true,
   render: () => ({ h: 0, svg: "" }),
 });
 
