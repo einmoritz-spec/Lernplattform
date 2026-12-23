@@ -5,7 +5,7 @@ klassen: 3, 4
 kurz: Lage, Landschaften, Flüsse und Städte, die 16 Bundesländer, Staat und Symbole, Teilung und Einheit.
 lehrplan: th26-s-15, th26-s-17, th15-s-15, th15-s-18, lsa-s34-bundesland, he-s-raum
 bild: sachunterricht/bundesland.svg
-buch: hdk 1–2 | bpbbl 1 | bpbfs 1 | mat hdk:1, hdk:2 | tudgeo 1 | tudland 1 | dsfl 1 | dsbev 1 | bfngl 1 | hlld 1 | dsflu 1 | ubafl 1 | dsberg 1 | sbbber 1 | snhh 1 | itnrwol 1 | btvo 1 | hlvfo 1 | hlbvg 1 | gg22 1 | bregh 1 | einigv2 1 | bpbtd 1 | hlddr 1 | spekthoehe 1 | schubert18 140, 148, 149–153 | daengeli18 260
+buch: hdk 1–2 | bpbbl 1 | bpbfs 1 | mat hdk:1, hdk:2 | tudgeo 1 | tudland 1 | dsfl 1 | dsbev 1 | bfngl 1 | hlld 1 | dsflu 1 | ubafl 1 | dsberg 1 | sbbber 1 | snhh 1 | itnrwol 1 | btvo 1 | hlvfo 1 | hlbvg 1 | gg22 1 | bregh 1 | einigv2 1 | bpbtd 1 | hlddr 1 | spekthoehe 1 | schubert18 140, 148, 149–153 | daengeli18 260 | adaerde18 215, 223, 224, 225
 schlagworte: Deutschland, Bundesrepublik, Bundesland, Bundesländer, Landeshauptstadt, Hauptstadt, Berlin, Stadtstaat, Freistaat, Föderalismus, Bundesrat, Rhein, Elbe, Donau, Deutschlandkarte
 ---
 ## Sachinfo
@@ -90,6 +90,10 @@ Die Vorstellungen davon, wie die Erde aussieht, gehen weit auseinander: In einer
 
 Als Flüsse gelten vielen nur große, gewundene Gewässer, die eher auf dem Land fließen; kleine Bäche oder verbaute und verschmutzte Flüsse werden nicht dazugezählt. Als Ursache des Fließens nennen die meisten den Wind, nur wenige das Gefälle, und einige glauben, Flüsse fließen vom Meer ins Land (Studie in England, 31 Kinder der Klasse 5). [[schubert18 149–150]] Die meisten solchen Studien sind älter, und nur wenige stammen aus dem deutschsprachigen Raum. [[schubert18 153]]
 
+Europa zeichnen Kinder sehr verschieden: In einer Studie aus Schleswig-Holstein (240 Kinder, Klasse 3) war Europa am häufigsten eine Insel im Meer (32 %), bei 23 % ein in Staaten gegliedertes Ganzes. Deutschland nannten die Kinder am häufigsten, Nachbarländer wie Österreich, Polen, die Schweiz oder die Niederlande deutlich seltener. [[adaerde18 223]] Lage und Entfernungen fielen ihnen schwer, wurden nach dem Unterricht aber deutlich besser; vor allem half es, solche Aufgaben mehrmals zu lösen. [[adaerde18 224–225]]
+
+Vom eigenen Land haben Kinder oft einzelne Inseln im Kopf: Orte, an denen Verwandte wohnen oder an denen sie im Urlaub waren. Diese Orte sind untereinander noch wenig verbunden (Studie aus der Schweiz, Klassen 4 und 6). [[adaerde18 224]]
+
 Auch das Land als Ganzes kann eine Rolle spielen: Manche Grundschulkinder halten Streit zwischen Parteien für unnötig, ein Kind begründete das damit, dass doch alle das Beste für Deutschland wollten. Deutschland erscheint dabei als große Einheit, für die es nur eine gute Lösung gibt. [[daengeli18 260]]
 
 ### Das eigene Bundesland
@@ -106,6 +110,7 @@ Mehr zum eigenen Bundesland: [Thüringen](#/thema/sachunterricht/bundesland-th),
 - **Deutschlandplakat:** Auf dem Plakat das eigene Bundesland, die Landeshauptstadt und die Flüsse in der Nähe suchen; Bilder und Personen den Ländern zuordnen (Wo steht der Kölner Dom?). [[mat hdk:1]]
 - **Herzlich willkommen:** Die Rückseite begrüßt in mehreren Sprachen (u. a. Deutsch, Englisch, Arabisch, Ukrainisch, Russisch); Kinder tragen Namen, Ort und Bundesland ein – gut für neue Kinder in der Klasse. [[mat hdk:2]]
 - **Zeichnen, vergleichen, überarbeiten:** Die Kinder zeichnen zuerst ihre Vorstellung, vergleichen die Bilder, leiten Fragen ab, untersuchen die Sache und überarbeiten am Ende die Zeichnung, sodass der Lernfortschritt sichtbar wird (im Buch am Beispiel Boden). [[schubert18 152]] Das lässt sich auf den Weg eines Flusses übertragen. [[ohne Beleg]]
+- **Meine Orte auf der Karte:** Jedes Kind markiert Orte, die es kennt, etwa von Verwandten, Ausflügen oder aus den Ferien. Gemeinsam sucht die Klasse, was dazwischenliegt. [[ohne Beleg]] Eigene Erfahrungen mit Orten prägen stark, was Kinder von einem Land wissen. [[adaerde18 224]]
 - **Von der Küste zu den Alpen:** Fotos von Küste, Tiefland, Mittelgebirge und Alpen ordnen die Kinder auf der physischen Deutschlandkarte zu und beschreiben, wie sich die Farben ändern. [[ohne Beleg]]
 - **Berge im Vergleich:** Die Höhen von Zugspitze, Feldberg, Brocken und einem Berg der eigenen Gegend als Streifen im gleichen Maßstab schneiden und nebeneinanderkleben. [[ohne Beleg]]
 - **Zeitleiste Teilung und Einheit:** Bilder und Jahreszahlen (1949, 1961, 1989, 1990) ordnen und Erwachsene befragen, was sie davon erlebt oder gehört haben. [[ohne Beleg]]

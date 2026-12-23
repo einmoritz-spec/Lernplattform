@@ -131,6 +131,7 @@ Z = {
 "kinderrechte": "lsa-s12-kinderrechte he-s-gesellschaft th26-s-22 th15-s-20",
 "berufe": "lsa-s12-arbeit he-s-gesellschaft th26-s-28 th26-s-21 th15-s-22",
 "hilfe-institutionen": "lsa-s12-arbeit he-s-gesellschaft th26-s-24 th26-s-6 th15-s-22",
+"nachhaltigkeit": "lsa-s34-konsum he-s-gesellschaft th26-s-26 he-s-beurteilen",
 "konsum-werbung": "lsa-s12-arbeit lsa-s34-konsum he-s-gesellschaft th26-s-25 th15-s-23 he-s-beurteilen",
 "vielfalt": "lsa-s12-koerper lsa-s34-demokratie he-s-gesellschaft th26-s-27 th15-s-20",
 "demokratie": "lsa-s34-demokratie he-s-gesellschaft th26-s-24 th26-s-22 th15-s-17 th15-s-20 he-s-beurteilen",
@@ -356,6 +357,11 @@ PR = {
 "pr-sowi-tb1",
 "pr-sowi-tb3",
 "pr-sowi-tb5"
+],
+"nachhaltigkeit": [
+"pr-ne",
+"pr-sowi-tb3",
+"pr-geo-tb2"
 ],
 "konsum-werbung": [
 "pr-sowi-tb4",

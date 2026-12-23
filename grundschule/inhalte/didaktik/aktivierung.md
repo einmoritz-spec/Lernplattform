@@ -55,3 +55,19 @@ Kleine Denkaufgaben ohne Note zeigen, wo die Kinder stehen, etwa: Schwimmt ein k
 ## Unterstützen und üben {#ueben}
 
 Schwere Aufgaben brauchen Begleitung, vor allem für Kinder, die noch wenig selbstständig lernen. Übungsphasen gehören dazu und ergänzen die anspruchsvollen Phasen. [[fauth18 13]]
+
+## Interesse wecken {#interesse}
+von: Adamina
+
+- Kinder mitentscheiden lassen, in einem klar gegliederten Unterricht [[adaint18 315]]
+- selbst untersuchen, erkunden und draußen lernen statt nur lesen und schreiben [[adaint18 321]]
+- eigenen Fragen nachgehen, mit anderen zusammenarbeiten [[adaint18 322]]
+- zeigen, was die Sache mit dem Alltag zu tun hat und was man dazugelernt hat [[adaint18 322]]
+- selbst Begeisterung für die Sache zeigen [[adaint18 323]]
+
+## Was Kinder im Sachunterricht interessiert {#interessen-themen}
+von: Adamina
+
+Tiere liegen in allen befragten Klassen vorn, gern lernen Kinder auch über Weltall, Wasser, Wetter und Steine, frühere Zeiten und das Leben in anderen Ländern (Schweiz, Klassen 1 bis 7). Mit den Jahren nimmt das Interesse ab oder verschiebt sich. [[adaint18 318–319]]
+
+Ob Mädchen und Jungen sich unterscheiden, hängt stark davon ab, wonach man fragt. Besser ist es, die Interessen der eigenen Klasse zu erfragen als von Klischees auszugehen. [[adaint18 321]]
