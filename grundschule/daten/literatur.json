@@ -30129,5 +30129,65 @@
       "ohneJahr": true
     },
     "web": true
+  },
+  {
+    "id": "zhdklauf",
+    "kurz": "ZHdK: Laufrichtung",
+    "titel": "Papierwerkstatt, Z-Tech-Kurs: Laufrichtung",
+    "autoren": "",
+    "verlag": "Zürcher Hochschule der Künste, Werkstattlehre",
+    "jahr": "",
+    "isbn": "",
+    "fach": "werken",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://blog.zhdk.ch/werkstattlehre/files/2025/02/Papierwerkstatt_Z-Tech-Kurs_Laufrichtung.pdf",
+    "apa": {
+      "org": "Zürcher Hochschule der Künste, Werkstattlehre",
+      "url": "https://blog.zhdk.ch/werkstattlehre/files/2025/02/Papierwerkstatt_Z-Tech-Kurs_Laufrichtung.pdf",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "jntoorig",
+    "kurz": "japan.travel: Origami",
+    "titel": "Origami",
+    "autoren": "",
+    "verlag": "Japanische Fremdenverkehrszentrale (JNTO)",
+    "jahr": "",
+    "isbn": "",
+    "fach": "werken",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.japan.travel/de/de/guide/origami",
+    "apa": {
+      "org": "Japanische Fremdenverkehrszentrale (JNTO)",
+      "url": "https://www.japan.travel/de/de/guide/origami",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "winschn",
+    "kurz": "Stadt Winterthur: Schneidetraining",
+    "titel": "Schneidetraining für zu Hause (Psychomotorik-Therapie)",
+    "autoren": "",
+    "verlag": "Stadt Winterthur",
+    "jahr": "",
+    "isbn": "",
+    "fach": "werken",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://stadt.winterthur.ch/themen/leben-in-winterthur/bildung-und-schule/schulische-unterstuetzung/therapien/psychomotorik-therapie/ideen-fuer-zuhause/idee-fuer-zu-hause/schneidetraining-fuer-zuhause.pdf",
+    "apa": {
+      "org": "Stadt Winterthur",
+      "url": "https://stadt.winterthur.ch/themen/leben-in-winterthur/bildung-und-schule/schulische-unterstuetzung/therapien/psychomotorik-therapie/ideen-fuer-zuhause/idee-fuer-zu-hause/schneidetraining-fuer-zuhause.pdf",
+      "ohneJahr": true
+    },
+    "web": true
   }
 ]
