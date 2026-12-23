@@ -72,7 +72,7 @@
     const a = tk.ablauf || {}, plan = {};
     for (let d = 1; d <= 5; d++) {
       const l = [];
-      for (const k of a.vorlagen?.[d] || []) { if ((k.art || artVon(k.s)) !== "stunde") continue; const f = k.s === "eigen" ? (k.text || "") : k.s; l.push(f); if (k.doppel) l.push(f); }
+      for (const k of a.vorlagen?.[d] || []) { if ((k.art || artVon(k.s)) !== "stunde") continue; const f = k.leer ? "" : k.s === "eigen" ? (k.text || "") : k.s; l.push(f); if (k.doppel) l.push(f); }
       plan[d] = l;
     }
     const z = Array.isArray(a.raster) && a.raster.length ? a.raster.map(x => [x[0], x[1]]) : structuredClone(ZEITEN);
@@ -82,7 +82,7 @@
     let n = 0;
     for (const tk of tafelKlassen()) {
       const da = D.liste.find(k => k.tafel === tk.id);
-      if (da && nurNeue) continue;
+      if (da && (nurNeue || tk.ablauf?.folgt)) continue;   // folgt der Tagesplan dem Stundenplan, ist dieser die Quelle
       const { plan, zeiten } = ausTafel(tk);
       if (da) { if (Object.values(plan).some(l => l.length)) da.plan = plan; da.zeiten = zeiten; da.name = tk.name || da.name; n++; continue; }
       D.liste.push({ id: "k" + L().uid(), tafel: tk.id, name: tk.name || "Klasse", stufe: stufeAus(tk.name), plan, zeiten }); n++;
@@ -271,7 +271,7 @@
             ${[1, 2, 3, 4, 5].map(d => { const f = v.plan?.[d]?.[i] || ""; return `<button class="pw-sp-f ${f ? "da" : ""} ${istPortal(f) ? "portal" : ""}" data-zelle="${d}|${i}" ${f ? `aria-label="${esc(fachName(f))}"` : ""} style="--f:${istPortal(f) ? `var(--${f})` : "#a7a196"}">${f ? `<span class="pw-sp-l">${esc(KURZ[f] || fachName(f))}</span><span class="pw-sp-k">${esc(KUERZEL[f] || fachName(f).slice(0, 3))}</span>` : IC.plus}</button>`; }).join("")}`).join("")}
         </div>
         <div class="pw-sp-unten"><button class="pl-klein" data-zeile>${IC.plus}Stunde</button>${n > 4 ? `<button class="pl-klein" data-zeileweg>${IC.weg}Letzte Stunde entfernen</button>` : ""}
-          ${tk ? `<button class="pl-klein" data-tafelneu data-tip="Tagesplan und Klingelzeiten aus dem Tafeltool">${IC.werkz}Aus dem Tafeltool aktualisieren</button>` : ""}</div>`;
+          ${tk && !tk.ablauf?.folgt ? `<button class="pl-klein" data-tafelneu data-tip="Tagesplan und Klingelzeiten aus dem Tafeltool">${IC.werkz}Aus dem Tafeltool aktualisieren</button>` : ""}</div>`;
     };
     zeichne();
     const zu = () => { el.classList.remove("auf"); setTimeout(() => el.remove(), 200); removeEventListener("keydown", escT, true); nachher(); };

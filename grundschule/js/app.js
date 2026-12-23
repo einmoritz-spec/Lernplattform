@@ -1882,7 +1882,7 @@ addEventListener("hashchange", e => {
   const alt = new URL(e.oldURL).hash, neu = location.hash;
   if (/^#\/klasse/.test(neu) && !/^#\/klasse/.test(alt)) try { sessionStorage.setItem("gsp.kwZurueck", alt || "#/"); } catch { }
 });
-const KLASSE_DATEIEN = ["kern", "timer", "laut", "arbeitsform-bilder", "arbeitsform", "ablauf", "ziehen", "gruppen", "sitzplan", "aktiv", "blatt", "thema", "bild", "raster", "liste", "stift"];
+const KLASSE_DATEIEN = ["kern", "timer", "laut", "arbeitsform-bilder", "arbeitsform", "ablauf", "ziehen", "gruppen", "sitzplan", "aktiv", "blatt", "thema", "bild", "brett", "raster", "liste", "stift"];
 /* Stylesheet einhängen und warten, bis es da ist (sonst blitzt das Werkzeug kurz ohne Gestaltung auf) */
 function cssLaden(href) {
   const da = document.querySelector(`link[href="${href}"]`);
@@ -2128,7 +2128,7 @@ function zsKlassenleben(katId) {
   }
   return out;
 }
-window.Portal = { hefte: () => Z.hefte || [], blattKern, zaehler, lupe, zsKlassenleben, zsKarten,
+window.Portal = { ladeSkript, hefte: () => Z.hefte || [], blattKern, zaehler, lupe, zsKlassenleben, zsKarten,
   /* Klassenleben-Einträge auf der Merkliste („kl:<id>“) */
   merkListe: () => Z.merk,
   merkUmschalten: key => { const i = Z.merk.indexOf(key); i < 0 ? Z.merk.push(key) : Z.merk.splice(i, 1); speichern(); return i < 0; },

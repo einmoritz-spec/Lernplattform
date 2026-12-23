@@ -120,6 +120,7 @@
 
   /* ---------- an/aus und Leiste ---------- */
   function schalten(an = !S.an, fern = false) {
+    if (!an && vorAuto != null) { S.farbe = vorAuto; vorAuto = null; }
     S.an = an; S.hand = false;
     document.body.classList.toggle("kw-stift-an", an);
     document.body.classList.remove("kw-stift-hand");
@@ -127,6 +128,15 @@
     if (an) { ebenen(); zeigeLeiste(); } else leiste?.remove(), leiste = null;
     KL.obenNeu?.();
   }
+  /* Die leere Tafel schaltet den Stift selbst ein (schwarz) und beim Verlassen wieder aus – nur, wenn er vorher aus war */
+  let vorAuto = null;
+  function auto(an) {
+    if (!an) { if (vorAuto != null) schalten(false); return; }
+    if (S.an) return;
+    const vorher = S.farbe; S.farbe = 0; schalten(true); vorAuto = vorher;
+  }
+  /* Gibt es Striche auf diesem Inhalt (auch auf dem Rand daneben)? */
+  const hat = teil => Object.keys(lesen()[klasseId()] || {}).some(k => k.split(/[|,]/).includes(teil));
   /* Leiste nur einmal bauen; danach nur die Zustände umschalten (Neuaufbau ließ die Einblend-Animation jedes Mal neu laufen – Flackern) */
   function zeigeLeiste() {
     if (leiste?.isConnected) { leisteNeu(); return; }
@@ -181,7 +191,7 @@
   const pruefen = () => { cancelAnimationFrame(raf); raf = requestAnimationFrame(() => { if (!KL.aktiv) { if (S.an) schalten(false); return; } if (S.an || striche.size) ebenen(); }); };
   new MutationObserver(pruefen).observe(document.body, { childList: true, subtree: true });
   const ro = new ResizeObserver(es => es.forEach(x => x.target.querySelectorAll?.(":scope > .kw-stift-ebene").forEach(neu)));
-  new MutationObserver(() => $$(".kw-feld, #kwSeite").forEach(b => { if (!b._stiftRo) { b._stiftRo = 1; ro.observe(b); } })).observe(document.body, { childList: true, subtree: true });
+  new MutationObserver(() => $$(".kw-feld, #kwSeite, .kw-stift-ziel").forEach(b => { if (!b._stiftRo) { b._stiftRo = 1; ro.observe(b); } })).observe(document.body, { childList: true, subtree: true });
 
   document.addEventListener("keydown", ev => {
     if (!KL.aktiv || ev.target.matches?.("input, textarea, select, [contenteditable]") || ev.altKey) return;
@@ -203,5 +213,5 @@
     else if (tun === "rueck") rueck();
     else if (tun === "leeren") leeren();
   }
-  KL.stift = { schalten, fern, FARBEN, get an() { return S.an; }, get zeichnet() { return S.an && !S.hand; }, stand: () => ({ ...S }), ic: "M4 20l4-1 11-11-3-3L5 16zM14 6l3 3" };
+  KL.stift = { schalten, fern, auto, hat, FARBEN, get an() { return S.an; }, get zeichnet() { return S.an && !S.hand; }, stand: () => ({ ...S }), ic: "M4 20l4-1 11-11-3-3L5 16zM14 6l3 3" };
 })();

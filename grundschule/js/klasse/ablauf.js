@@ -1,7 +1,9 @@
 /* Klassenwerkzeug Tagesplan (Ablauf): für Kinder lesbar gegliedert.
    Oben das Tagesband (1. Stunde, Pause, 2. Stunde … – Breite nach Dauer, die laufende Kachel füllt sich),
    darunter groß „Jetzt“ und „Danach“ (Erst-Dann-Prinzip). Stunden bekommen ihre Zeiten aus den Klingelzeiten,
-   Pausen füllen die Lücke dazwischen. Bearbeiten: Liste mit Bild, Name, Art, Doppelstunde, Zeiten; nur heute oder je Wochentag. */
+   Pausen füllen die Lücke dazwischen. Bearbeiten: Liste mit Bild, Name, Art, Doppelstunde, Zeiten; nur heute oder je Wochentag.
+   „Folgt dem Stundenplan“: Fächer und Klingelzeiten kommen aus der Stundenplanung (gsp.planung.klassen), Pausen und Rituale
+   bleiben die des Tagesplans; das Thema der geplanten Stunde (gsp.planungen) steht auf der „Jetzt“-Karte. */
 (() => {
   const { $, $$, ic, esc, heute, speichern } = KL;
   /* Symbolkarten: [Name, Farbe, Pfad(e) im 24er-Raster] */
@@ -62,6 +64,101 @@
   const min = s => { if (!/^\d{1,2}:\d{2}$/.test(s || "")) return null; const [h, m] = s.split(":").map(Number); return h * 60 + m; };
   const hhmm = m => m == null ? "" : `${String(Math.floor(m / 60)).padStart(2, "0")}:${String(Math.round(m % 60)).padStart(2, "0")}`;
   const jetztMin = () => { const n = new Date(); return n.getHours() * 60 + n.getMinutes() + n.getSeconds() / 60; };
+
+  /* ---------- Stundenplan aus der Planung ---------- */
+  const PL_LS = "gsp.planung.klassen";
+  const lies = (k, std) => { try { return JSON.parse(localStorage.getItem(k)) || std; } catch { return std; } };
+  const norm = s => String(s || "").trim().toLowerCase();
+  const planKlassen = () => lies(PL_LS, {}).liste || [];
+  const hatPlan = k => [k, ...(k.wechsel || [])].some(v => Object.values(v.plan || {}).some(t => t?.some(Boolean)));
+  /* die Planungs-Klasse zu dieser Tafel-Klasse: von Hand gewählt, verknüpft oder gleich benannt */
+  function planKlasse(liste = planKlassen()) {
+    const tk = KL.klasse(), tafel = new Set(KL.D.klassen.map(k => k.id));
+    return liste.find(x => x.id === A().planKlasse) || liste.find(x => x.tafel === tk?.id)
+      || liste.find(x => (!x.tafel || !tafel.has(x.tafel)) && norm(x.name) === norm(tk?.name)) || null;
+  }
+  const quelle = () => planKlasse(planKlassen().filter(hatPlan));
+  /* der an diesem Tag gültige Plan („Neuer Plan ab …“) */
+  const versionAm = (k, s) => { let v = k; for (const w of k.wechsel || []) if (w.ab <= s) v = w; return v; };
+  const zeitenAm = (k, s) => { const z = versionAm(k, s).zeiten; return z?.length ? z : RASTER_STD; };
+  /* das nächste Datum dieses Wochentags (heute zählt mit) */
+  const naechster = wt => { const d = new Date(); d.setHours(12, 0, 0, 0); d.setDate(d.getDate() + (wt - d.getDay() + 7) % 7); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`; };
+  const faecherAm = (k, wt) => { const f = [...(versionAm(k, naechster(wt)).plan?.[wt] || [])].map(x => x || ""); while (f.length && !f[f.length - 1]) f.pop(); return f; };
+
+  const istStunde = k => (k.art || artVon(k.s)) === "stunde";
+  const bekannt = f => f !== "eigen" && Object.hasOwn(S, f);
+  const fachKarte = f => !f ? { s: "eigen", text: "Frei", leer: true } : !bekannt(f) ? { s: "eigen", text: f } : artVon(f) === "stunde" ? { s: f } : { s: f, art: "stunde" };
+  const passt = (k, f) => !f ? !!k.leer : !k.leer && (bekannt(f) ? k.s === f : k.s === "eigen" && (k.text || "") === f);
+  const RITUALE_ENDE = new Set(["abschluss", "aufraeumen", "hausaufgaben"]);
+  /* Fächer des Stundenplans in den Tagesplan setzen: Pausen und Rituale bleiben, wo sie sind */
+  function mischen(alt, faecher) {
+    const neu = []; let i = 0;
+    for (const k of alt) {
+      if (!istStunde(k)) { neu.push(k); continue; }
+      if (i >= faecher.length) continue;
+      const f = faecher[i], doppel = !!k.doppel && !!f && faecher[i + 1] === f;
+      const x = passt(k, f) ? { ...k } : fachKarte(f);
+      delete x.zeitEigen; delete x.von; delete x.bis;
+      if (doppel) x.doppel = true; else delete x.doppel;
+      neu.push(x); i += doppel ? 2 : 1;
+    }
+    let j = neu.length; while (j && !istStunde(neu[j - 1]) && RITUALE_ENDE.has(neu[j - 1].s)) j--;
+    neu.splice(j, 0, ...faecher.slice(i).map(fachKarte));
+    return neu;
+  }
+  const gleich = (a, b) => JSON.stringify(a) === JSON.stringify(b);
+  const zeitenKurz = z => z.map(x => [x[0], x[1]]);
+  /* ohne eigene Wahl: folgen, wenn der Tagesplan schon dazu passt (oder leer ist) – sichtbar ändert sich dabei nichts */
+  function folgtVonSelbst(k) {
+    const a = A(), tage = [1, 2, 3, 4, 5].filter(d => faecherAm(k, d).length);
+    if (!tage.length) return false;
+    if (Object.values(a.vorlagen).every(l => !l?.length)) return true;
+    const kern = l => l.map(x => [x.s, x.text || "", !!x.doppel]);
+    const n = Math.max(...tage.map(d => faecherAm(k, d).length));
+    return tage.every(d => gleich(kern(mischen(a.vorlagen[d] || [], faecherAm(k, d))), kern(a.vorlagen[d] || [])))
+      && gleich(zeitenKurz(a.raster || RASTER_STD).slice(0, n), zeitenKurz(zeitenAm(k, heute())).slice(0, n));
+  }
+  const folgt = () => !!A().folgt && !!quelle();
+  /* Tagesplan auf den Stand des Stundenplans bringen; speichert nur, wenn sich etwas ändert */
+  function abgleich() {
+    const k = quelle(); if (!k) return;
+    const a = A(); let geaendert = false;
+    if (a.folgt === undefined) { a.folgt = folgtVonSelbst(k); geaendert = true; }
+    if (a.folgt) {
+      for (let d = 1; d <= 5; d++) {
+        const f = faecherAm(k, d); if (!f.length) continue;   // leerer Tag im Stundenplan: nichts wegnehmen
+        const alt = a.vorlagen[d] || [], neu = mischen(alt, f);
+        if (gleich(alt, neu)) continue;
+        /* „Nur heute“, an dem nichts geändert ist (nur angetippt), zieht mit */
+        const t = d === tagNr() ? a.tage[heute()] : null;
+        if (t && gleich(t.karten, alt)) { t.karten = structuredClone(neu); t.jetzt = -1; }
+        a.vorlagen[d] = neu; geaendert = true;
+      }
+      const z = zeitenKurz(zeitenAm(k, heute()));
+      if (!gleich(zeitenKurz(a.raster || []), z)) { a.raster = z; geaendert = true; }
+    }
+    if (geaendert) speichern();
+  }
+
+  /* ---------- Thema der geplanten Stunde ---------- */
+  let themen = null, themenLaden = null;
+  function themaVon(x) {
+    if (x.art !== "stunde" || x.k.leer) return "";
+    const k = planKlasse(); if (!k) return "";
+    const fach = x.k.s === "eigen" ? x.k.text : x.k.s, tag = heute(), zeiten = zeitenAm(k, tag);
+    const stufeEinzig = planKlassen().filter(y => y.stufe === k.stufe).length <= 1;
+    const p = lies("gsp.planungen", []).find(p => {
+      if (p.datum !== tag || (p.thema ? p.thema.split("/")[0] : p.fach) !== fach) return false;
+      if (p.kl ? p.kl !== k.id : !p.klasse || p.klasse !== k.stufe || !stufeEinzig) return false;
+      const nr = +p.std || zeiten.findIndex(z => min(z[0]) === min(p.beginn)) + 1;
+      return nr >= x.nr && nr <= x.nrBis;
+    });
+    if (!p) return "";
+    if (p.titel) return p.titel;
+    if (!p.thema) return "";
+    if (!themen) { themenLaden ||= fetch("daten/index.json").then(r => r.json()).then(d => { themen = d; zeichne(); }).catch(() => { themenLaden = null; }); return ""; }
+    return String(themen.find(t => t.fach + "/" + t.id === p.thema)?.titel || "").split(" – ")[0];
+  }
 
   /* ---------- Daten: heute (eigener Plan oder Vorlage des Wochentags) ---------- */
   function plan() {
@@ -149,13 +246,14 @@
   function fokusKarte(x, rolle, liste, st) {
     if (!x) return "";
     const t = jetztMin(), laufend = rolle === "jetzt" && st.zustand === "jetzt" && x.von != null && x.bis != null;
+    const thema = rolle === "jetzt" ? themaVon(x) : "";
     const noch = laufend ? Math.max(1, Math.ceil(x.bis - t)) : 0, fort = laufend ? Math.min(100, (t - x.von) / (x.bis - x.von) * 100) : 0;
     const unter = rolle === "danach" ? (x.von != null ? `ab ${hhmm(x.von)} Uhr` : "") : zeitText(x) ? zeitText(x) + " Uhr" : "";
     return `<div class="kw-tp-fokus-karte ${rolle} ${x.art}" style="--f:${farbe(x.k)}">
       <span class="kw-tp-rolle">${rolle === "jetzt" ? "Jetzt" : "Danach"}</span>
       <div class="kw-tp-gross">${svgS(x.k.s)}</div>
       <div class="kw-tp-text">${x.nrText ? `<span class="kw-tp-art">${x.art === "stunde" ? `<i>${x.nr}${x.nrBis !== x.nr ? "–" + x.nrBis : ""}</i>` : ""}${esc(x.nrText)}</span>` : ""}
-        <b>${esc(x.name)}</b>${unter ? `<small>${unter}</small>` : ""}
+        <b>${esc(x.name)}</b>${thema ? `<em class="kw-tp-thema">${esc(thema)}</em>` : ""}${unter ? `<small>${unter}</small>` : ""}
         ${laufend ? `<div class="kw-tp-rest"><div class="kw-tp-fort"><i style="width:${fort.toFixed(1)}%"></i></div><span>noch ${noch} ${noch === 1 ? "Minute" : "Minuten"}</span></div>` : ""}</div></div>`;
   }
   const sonderKarte = (rolle, titel, text, pfad, f) => `<div class="kw-tp-fokus-karte ${rolle} sonder" style="--f:${f}"><span class="kw-tp-rolle">${rolle === "jetzt" ? "Jetzt" : "Danach"}</span>
@@ -176,6 +274,7 @@
   function zeichne() {
     if (!el) return;
     if (bearbeiten) return zeichneEditor();
+    abgleich();
     const p = plan(), liste = aufbereiten(p.karten), st = stand(p, liste), d = new Date();
     el.innerHTML = `<div class="kw-werk kw-ablauf">
       <div class="kw-tp-kopf">
@@ -213,17 +312,50 @@
     if (ziel === "heute") { const p = plan(); p.karten = karten; p.jetzt = -1; planSpeichern(p); }
     else { A().vorlagen[+ziel] = karten; speichern(); }
   }
+  const KALENDER = '<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/>';
+  let vorFolgen = null;   // Stand vor dem Einschalten: gleich wieder aus holt ihn zurück
+  function folgeSchalten(an) {
+    const a = A();
+    if (an) {
+      vorFolgen = structuredClone({ vorlagen: a.vorlagen, raster: a.raster, tage: a.tage });
+      a.folgt = true;
+    } else {
+      if (vorFolgen) Object.assign(a, vorFolgen);
+      a.folgt = false; vorFolgen = null;
+    }
+    speichern(); zeichneEditor();
+  }
+  function klasseWaehlen(knopf) {
+    const l = planKlassen().filter(hatPlan);
+    KL.pop(knopf, `<div class="kw-pop-titel">Stundenplan von …</div><div class="kw-fw-liste">${l.map(k => `<button data-k="${esc(k.id)}">${ic(KALENDER)}${esc(k.name)}</button>`).join("")}</div>`, pop => {
+      pop.onclick = ev => { const b = ev.target.closest("[data-k]"); if (!b) return; A().planKlasse = b.dataset.k; pop.remove(); folgeSchalten(true); };
+    });
+  }
   function zeichneEditor() {
+    abgleich();
     const karten = zielKarten(), liste = aufbereiten(karten), r = raster(), wt = tagNr();
+    /* fest: in den Wochentagen bestimmt der Stundenplan die Stunden; „Nur heute“ bleibt frei */
+    const folgen = folgt(), fest = folgen && ziel !== "heute", mitPlan = planKlassen().some(hatPlan);
+    const stunden = liste.filter(x => x.art === "stunde");
+    const naechste = x => stunden[stunden.indexOf(x) + 1];
+    const doppelFeld = x => `<label class="kw-tp-doppel"><input type="checkbox" data-doppel="${x.i}" ${x.k.doppel ? "checked" : ""}>Doppelstunde</label>`;
     el.innerHTML = `<div class="kw-werk kw-ablauf bearbeiten">
       <div class="kw-tp-kopf"><div class="kw-tp-tag"><b>Tagesplan bearbeiten</b></div>
+        ${mitPlan ? `<button class="kw-tp-folgt" id="kwTpFolgt" role="switch" aria-checked="${folgen}"><i></i>Folgt dem Stundenplan</button>` : ""}
         <div class="kw-seg" id="kwTpZiel"><button data-z="heute" class="${ziel === "heute" ? "an" : ""}">Nur heute</button>${[1, 2, 3, 4, 5].map(w => `<button data-z="${w}" class="${ziel === String(w) ? "an" : ""}">${w === wt ? "Jeden " : ""}${WT_K[w]}</button>`).join("")}</div></div>
       <div class="kw-tp-edit">
-        <section class="kw-tp-liste">${liste.map(x => `
+        <section class="kw-tp-liste">${liste.map(x => fest && x.art === "stunde" ? `
+          <div class="kw-tp-zeile stunde fest" data-i="${x.i}" style="--f:${farbe(x.k)}">
+            <span class="kw-tp-symwahl">${svgS(x.k.s)}</span>
+            <input class="kw-tp-name" value="${esc(x.k.text || "")}" placeholder="${esc(S[x.k.s]?.[0] || "")}" aria-label="Name" readonly tabindex="-1">
+            <span class="kw-tp-aus">${ic(KALENDER)}Stundenplan</span>
+            <div class="kw-tp-zeit"><span class="kw-tp-auto">${esc(x.nrText)}${x.von != null ? " · " + zeitText(x) : ""}</span>${x.k.doppel || (naechste(x) && !x.k.leer && naechste(x).k.s === x.k.s && naechste(x).name === x.name) ? doppelFeld(x) : ""}</div>
+            <div class="kw-tp-bed"></div>
+          </div>` : `
           <div class="kw-tp-zeile ${x.art}" data-i="${x.i}" style="--f:${farbe(x.k)}">
             <button class="kw-tp-symwahl" data-sym="${x.i}" data-tip="Bild ändern">${svgS(x.k.s)}</button>
             <input class="kw-tp-name" data-name="${x.i}" value="${esc(x.k.text || "")}" placeholder="${esc(S[x.k.s]?.[0] || "")}" aria-label="Name">
-            <div class="kw-seg klein" data-art="${x.i}">${[["stunde", "Stunde"], ["pause", "Pause"], ["sonst", "Sonstiges"]].map(([a, t]) => `<button data-a="${a}" class="${x.art === a ? "an" : ""}">${t}</button>`).join("")}</div>
+            <div class="kw-seg klein" data-art="${x.i}">${[["stunde", "Stunde"], ["pause", "Pause"], ["sonst", "Sonstiges"]].map(([a, t]) => `<button data-a="${a}" class="${x.art === a ? "an" : ""}" ${fest && a === "stunde" ? "disabled" : ""}>${t}</button>`).join("")}</div>
             <div class="kw-tp-zeit">${x.art === "stunde" && !x.k.zeitEigen && r[x.nr - 1]
               ? `<span class="kw-tp-auto" data-tip="Aus den Klingelzeiten">${esc(x.nrText)} · ${zeitText(x)}</span><label class="kw-tp-doppel"><input type="checkbox" data-doppel="${x.i}" ${x.k.doppel ? "checked" : ""}>Doppelstunde</label>`
               : `<input type="time" data-von="${x.i}" value="${hhmm(x.von)}" aria-label="von"><span>–</span><input type="time" data-bis="${x.i}" value="${hhmm(x.bis)}" aria-label="bis">${x.art === "stunde" ? `<label class="kw-tp-doppel"><input type="checkbox" data-doppel="${x.i}" ${x.k.doppel ? "checked" : ""}>Doppelstunde</label>` : ""}${x.k.zeitEigen ? `<button class="kw-mini" data-autozeit="${x.i}" data-tip="Zeit wieder automatisch">${ic(UHR_IC)}</button>` : ""}`}</div>
@@ -232,15 +364,21 @@
           ${ziel === "heute" && A().tage[heute()] && (A().vorlagen[wt] || []).length ? `<button class="kw-knopf leise" id="kwTpReset">${ic("M4 12a8 8 0 1 0 2.4-5.7M4 4v4h4")}Heute wieder wie jeden ${WT[wt]}</button>` : ""}
         </section>
         <aside class="kw-tp-seite">
-          <div class="kw-tp-box"><h3>Hinzufügen</h3><div class="kw-ab-palette">${Object.entries(S).map(([k, v]) => `<button data-neu="${k}" style="--f:${v[1]}">${svgS(k)}<small>${v[0]}</small></button>`).join("")}</div></div>
+          <div class="kw-tp-box"><h3>Hinzufügen</h3><div class="kw-ab-palette">${Object.entries(S).map(([k, v]) => `<button data-neu="${k}" style="--f:${v[1]}" ${fest && artVon(k) === "stunde" ? "disabled" : ""}>${svgS(k)}<small>${v[0]}</small></button>`).join("")}</div></div>
+          ${folgen ? `<div class="kw-tp-box"><h3>Klingelzeiten</h3><div class="kw-tp-klingel fest">${r.map(([v, b], i) => `<div><span>${i + 1}.</span>${v} – ${b}</div>`).join("")}</div><p class="kw-tp-aus">${ic(KALENDER)}Stundenplan</p></div>` : `
           <div class="kw-tp-box"><h3>Klingelzeiten</h3><div class="kw-tp-klingel">${r.map(([v, b], i) => `<div><span>${i + 1}.</span><input type="time" data-kv="${i}" value="${v}" aria-label="${i + 1}. Stunde von"><span>–</span><input type="time" data-kb="${i}" value="${b}" aria-label="${i + 1}. Stunde bis"></div>`).join("")}</div>
-            <div class="kw-tp-klingel-bed"><button class="kw-mini" id="kwKlMinus" data-tip="Letzte Stunde entfernen">${ic("M5 12h14")}</button><button class="kw-mini" id="kwKlPlus" data-tip="Stunde hinzufügen">${ic("M12 5v14M5 12h14")}</button></div></div>
+            <div class="kw-tp-klingel-bed"><button class="kw-mini" id="kwKlMinus" data-tip="Letzte Stunde entfernen">${ic("M5 12h14")}</button><button class="kw-mini" id="kwKlPlus" data-tip="Stunde hinzufügen">${ic("M12 5v14M5 12h14")}</button></div></div>`}
         </aside>
       </div>
       <div class="kw-dock"><button class="kw-knopf haupt gross" id="kwTpFertig">${ic("M5 12l5 5 9-10")}Fertig</button></div></div>`;
     const neu = () => structuredClone(zielKarten());
     $("#kwTpZiel", el).onclick = ev => { const b = ev.target.closest("[data-z]"); if (!b) return; ziel = b.dataset.z; if (ziel === "heute" && !A().tage[heute()]) planSpeichern(plan()); zeichneEditor(); };
-    $("#kwTpFertig", el).onclick = () => { bearbeiten = false; zeichne(); };
+    $("#kwTpFertig", el).onclick = () => { bearbeiten = false; vorFolgen = null; zeichne(); };
+    $("#kwTpFolgt", el)?.addEventListener("click", ev => {
+      if (folgen) return folgeSchalten(false);
+      if (quelle()) return folgeSchalten(true);
+      klasseWaehlen(ev.currentTarget);
+    });
     $("#kwTpReset", el)?.addEventListener("click", () => { delete A().tage[heute()]; speichern(); ziel = String(wt); zeichneEditor(); });
     const liste2 = $(".kw-tp-liste", el);
     liste2.onclick = ev => {
@@ -254,14 +392,22 @@
       const sym = t.closest("[data-sym]");
       if (sym) {
         i = +sym.dataset.sym;
-        KL.pop(sym, `<div class="kw-pop-titel">Bild</div><div class="kw-ab-palette klein">${Object.entries(S).map(([kk, v]) => `<button data-w="${kk}" style="--f:${v[1]}">${svgS(kk)}<small>${v[0]}</small></button>`).join("")}</div>`, pop => {
+        KL.pop(sym, `<div class="kw-pop-titel">Bild</div><div class="kw-ab-palette klein">${Object.entries(S).filter(([kk]) => !fest || artVon(kk) !== "stunde").map(([kk, v]) => `<button data-w="${kk}" style="--f:${v[1]}">${svgS(kk)}<small>${v[0]}</small></button>`).join("")}</div>`, pop => {
           pop.onclick = e2 => { const w = e2.target.closest("[data-w]"); if (!w) return; const k2 = neu(); k2[i].s = w.dataset.w; if (!k2[i].artEigen) delete k2[i].art; zielSpeichern(k2); pop.remove(); zeichneEditor(); };
         });
       }
     };
     liste2.onchange = ev => {
       const t = ev.target, k = neu();
-      if (t.dataset.doppel != null) { k[+t.dataset.doppel].doppel = t.checked; zielSpeichern(k); return zeichneEditor(); }
+      if (t.dataset.doppel != null) {
+        const i = +t.dataset.doppel; k[i].doppel = t.checked;
+        /* dem Stundenplan folgend: die zweite Stunde desselben Fachs geht in der Doppelstunde auf (bzw. kommt wieder) */
+        if (fest) {
+          if (!t.checked) k.splice(i + 1, 0, { ...k[i], doppel: false });
+          else { const j = k.findIndex((x, n) => n > i && istStunde(x)); if (j > 0) k.splice(j, 1); }
+        }
+        zielSpeichern(k); return zeichneEditor();
+      }
       if (t.dataset.von != null) { const x = k[+t.dataset.von]; x.von = t.value; x.zeitEigen = true; const b = $(`[data-bis="${t.dataset.von}"]`, el); if (b?.value) x.bis = b.value; zielSpeichern(k); return zeichneEditor(); }
       if (t.dataset.bis != null) { const x = k[+t.dataset.bis]; x.bis = t.value; x.zeitEigen = true; const v = $(`[data-von="${t.dataset.bis}"]`, el); if (v?.value) x.von = v.value; zielSpeichern(k); return zeichneEditor(); }
     };
@@ -276,6 +422,7 @@
       const k = neu(); k.push({ s: b.dataset.neu }); zielSpeichern(k); zeichneEditor();
       $(".kw-tp-liste", el).lastElementChild?.previousElementSibling?.scrollIntoView?.({ block: "nearest", behavior: "smooth" });
     };
+    if (folgen) return;
     $(".kw-tp-klingel", el).onchange = ev => {
       const t = ev.target, rr = raster();
       if (t.dataset.kv != null) rr[+t.dataset.kv][0] = t.value;
@@ -285,6 +432,8 @@
     $("#kwKlPlus", el).onclick = () => { const rr = raster(), l = rr[rr.length - 1], b = min(l?.[1]) ?? 480; rr.push([hhmm(b + 5), hhmm(b + 50)]); speichern(); zeichneEditor(); };
     $("#kwKlMinus", el).onclick = () => { const rr = raster(); if (rr.length > 1) rr.pop(); speichern(); zeichneEditor(); };
   }
+
+  addEventListener("storage", e => { if (e.key === PL_LS && el?.isConnected && !$(".kw-pop")) zeichne(); });
 
   KL.werkzeug("ablauf", {
     name: "Tagesplan", ic: '<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M7 14h4M7 17h7"/>',

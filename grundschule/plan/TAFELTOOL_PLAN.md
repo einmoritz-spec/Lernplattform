@@ -141,3 +141,19 @@ Beim Teilen „Mit Einrichtung“ gehen die Tafelbilder mit.
 4. Stift
 5. Ganze Seiten und Themen-Karten
 6. Tafelbilder speichern
+
+## 9. Leere Tafel und Stundenplan (23. Dez. 2026)
+
+**Leere Tafel** (`js/klasse/brett.js`, Werkzeug „Tafel“): Leer, Lineatur 1–4 oder Karo (Zeichnung aus `js/blatt/kern.js`), mehrere Seiten.
+- Festes Seitenformat 150 × 80, als Ganzes skaliert – die Striche bleiben am Beamer, Pult und Handy an derselben Stelle.
+- Allein auf der Tafel ist der Stift gleich an (schwarz) und beim Verlassen wieder aus, wenn er vorher aus war. In der Anordnung nicht.
+- Kein Löschknopf für Seiten: eine leer verlassene Seite verschwindet.
+
+**Tagesplan folgt dem Stundenplan** (`js/klasse/ablauf.js`, Variante B): Schalter im Editor.
+- Aus der Planung kommen Fächer und Klingelzeiten (auch „Neuer Plan ab …“); Pausen und Rituale bleiben die des Tagesplans.
+  Ein leerer Tag im Stundenplan nimmt nichts weg. „Nur heute“ bleibt frei änderbar.
+- Ohne eigene Wahl ist der Schalter an, wenn der Tagesplan schon zum Stundenplan passt (oder leer ist), sonst aus.
+  Gleich wieder ausgeschaltet, kommt der alte Stand zurück.
+- Zugeordnet wird die verknüpfte oder gleich benannte Klasse, sonst wird beim Einschalten gefragt.
+- Das Thema (bzw. der Titel) der für heute geplanten Stunde steht auf der „Jetzt“-Karte.
+

@@ -1251,3 +1251,44 @@ body.kw-stift-an .kw-t-rahmen{display:none}
 .kw-timer.greifbar .kw-t-uhr{cursor:move}
 .kw-tm-lage{align-self:flex-start}
 .kw-feld .kw-a-titel{margin-top:clamp(0px,5cqh,34px)}
+
+/* ---------- Tagesplan folgt dem Stundenplan ---------- */
+.kw-tp-thema{display:block;font-style:normal;font-weight:800;font-size:clamp(17px,3.4cqmin,34px);line-height:1.2;color:var(--tinte);overflow-wrap:anywhere}
+.kw-tp-folgt{display:inline-flex;align-items:center;gap:10px;height:44px;padding:0 6px;border:0;background:none;cursor:pointer;color:var(--tinte);font:800 14.5px Nunito,sans-serif}
+.kw-tp-folgt i{position:relative;width:46px;height:27px;border-radius:14px;background:var(--linie);transition:background .2s}
+.kw-tp-folgt i::after{content:"";position:absolute;top:3px;left:3px;width:21px;height:21px;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgba(30,38,51,.3);transition:transform .2s}
+.kw-tp-folgt[aria-checked="true"] i{background:var(--akzent)}
+.kw-tp-folgt[aria-checked="true"] i::after{transform:translateX(19px)}
+.kw-tp-aus{display:inline-flex;align-items:center;gap:6px;margin:0;color:var(--grau);font:700 13px Nunito,sans-serif;white-space:nowrap}
+.kw-tp-aus svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.kw-tp-zeile.fest .kw-tp-symwahl{cursor:default}
+.kw-tp-zeile.fest .kw-tp-name{background:none;box-shadow:none;border-color:transparent;pointer-events:none}
+.kw-tp-klingel.fest>div{font:700 14px Nunito,sans-serif;font-variant-numeric:tabular-nums}
+.kw-tp-box>.kw-tp-aus{margin-top:8px}
+.kw-ab-palette button:disabled,.kw-seg button:disabled{opacity:.35;cursor:default}
+/* schmal: „Stundenplan“ steht oben rechts, wo sonst die Pfeile sind – der Name bleibt auf gleicher Höhe wie in den anderen Zeilen */
+@media (max-width:900px){.kw-tp-zeile.fest .kw-tp-aus{grid-row:1;grid-column:3}.kw-tp-zeile.fest .kw-tp-bed{display:none}}
+@container feld (max-width:600px){.kw-tp-zeile.fest .kw-tp-aus{grid-row:1;grid-column:3}.kw-tp-zeile.fest .kw-tp-bed{display:none}}
+
+/* ---------- Tafel (brett.js): leere Seite mit festem Format 150 × 80 ---------- */
+.kw-brett .kw-buehne{position:relative}
+.kw-br-raum{position:absolute;inset:0;container-type:size;display:flex;align-items:center;justify-content:center}
+.kw-br-blatt{position:relative;flex:none;width:min(100cqw,187.5cqh);aspect-ratio:15/8;background:#fff;border-radius:clamp(10px,1.8cqmin,22px);box-shadow:0 10px 34px rgba(30,38,51,.1),0 0 0 1px var(--linie);overflow:hidden}
+.kw-br-grund{position:absolute;inset:0;width:100%;height:100%;display:block;stroke:none}
+.kw-br-nr{font:800 13.5px Nunito,sans-serif;color:var(--grau);min-width:3.6em;text-align:center;font-variant-numeric:tabular-nums}
+html.gs-dunkel .kw-br-blatt{box-shadow:0 10px 34px rgba(0,0,0,.4)}
+/* großer Bildschirm, Beamer: Leiste wächst mit */
+@media (min-width:1700px) and (min-height:950px){
+  .kw-seite>.kw-brett>.kw-dock .kw-seg button{height:52px;padding:0 22px;font-size:20px}
+  .kw-seite>.kw-brett>.kw-dock .kw-br-nr{font-size:19px}
+  .kw-seite>.kw-brett>.kw-dock .kw-rund{width:56px;height:56px}
+  .kw-seite>.kw-brett>.kw-dock .kw-rund svg{width:27px;height:27px}
+}
+/* bei eingeschaltetem Stift bleibt die Leiste unten sichtbar und bedienbar; links macht die Tafel der Stiftleiste Platz */
+body.kw-stift-an .kw-seite>.kw-brett>.kw-dock{position:relative;z-index:7;opacity:1!important;transform:none!important;pointer-events:auto!important}
+body.kw-stift-an:not(.kw-stift-fern) .kw-seite>.kw-brett .kw-br-raum{inset:0 48px}
+@media (max-width:600px){
+  .kw-brett .kw-seg button{padding:0 9px}
+  body.kw-stift-an:not(.kw-stift-fern) .kw-seite>.kw-brett .kw-br-raum{inset:0}
+  body.kw-stift-an:not(.kw-stift-fern) .kw-seite>.kw-brett{padding-bottom:58px}
+}

@@ -1,6 +1,7 @@
 """Prüft Abläufe im Tafeltool, die man nicht am Layout sieht: Display wach, Timer behalten (Neuladen, zweiter Bildschirm),
 Mikrofon, Namen ziehen, Tagesplan (Wochenende, angetippte Stunde), Rückgängig bei Stift und Gruppen,
-Hand beim Stift, Schreiben und Ziehen vom Pult aus, Teilen mit Arbeitsblättern und Bildern.
+Hand beim Stift, Schreiben und Ziehen vom Pult aus, Teilen mit Arbeitsblättern und Bildern,
+leere Tafel (Lineatur, Karo, Seiten) und Tagesplan, der dem Stundenplan folgt.
 
 Aufruf (Server im Wurzelordner des Repos):  python3 -m http.server 8765  &  python3 grundschule/tools/test/tafel_funktionen.py
 """
@@ -367,11 +368,172 @@ async def t_gruppen(b):
     await c.close()
 
 
+BLATT = "#kwSeite .kw-br-blatt"
+BRETT_STRICHE = "JSON.parse(localStorage.getItem('gsp.tafelstift')||'{}').a||{}"
+
+
+async def male_brett(p, fx=0.3, fy=0.3):
+    r = await p.locator(BLATT).first.bounding_box()
+    x, y = r["x"] + r["width"] * fx, r["y"] + r["height"] * fy
+    await p.mouse.move(x, y); await p.mouse.down(); await p.mouse.move(x + 60, y + 20, steps=6); await p.mouse.up()
+    await p.wait_for_timeout(600)
+
+
+async def seiten_stand(p):
+    return await p.locator("#kwSeite .kw-br-nr").first.inner_text()
+
+
+async def t_brett(b):
+    # Werkzeugwechsel hier über die Adresse: KL.geh direkt nach einem Neuladen wirft bei ausgelastetem Rechner gelegentlich aus der Tafel (gemeinsam/zurueck.js, unabhängig von der Tafel)
+    c, p = await neu(b, "brett")
+    await p.wait_for_selector(BLATT)
+    pruefe("Tafel: Lineatur passend zur Klasse 3a vorgewählt", await p.locator("#kwSeite [data-g='3'].an").count() == 1)
+    pruefe("Tafel: Stift ist gleich an", await p.evaluate("KL.stift.an"))
+    pruefe("Tafel: Auswahl unten bleibt sichtbar", await p.evaluate("getComputedStyle(document.querySelector('#kwSeite .kw-dock')).opacity") == "1")
+    await p.click("#kwSeite [data-g='k7']"); await p.wait_for_timeout(400)
+    n = await p.locator(BLATT + " .kw-br-grund line").count()
+    pruefe("Karo gewählt: Kästchen werden gezeichnet", n > 25, str(n))
+    await male_brett(p)
+    keys = await p.evaluate("Object.keys(" + BRETT_STRICHE + ")")
+    pruefe("Strich hängt an der Tafelseite", len(keys) == 1 and keys[0].startswith("brett:"), str(keys))
+    await p.click("#kwSeite [data-s='neu']"); await p.wait_for_timeout(500)
+    leer = await p.locator(BLATT + " .kw-stift-ebene path").count()
+    pruefe("Neue Seite ist leer und behält den Hintergrund", leer == 0 and await seiten_stand(p) == "2 / 2" and await p.locator("#kwSeite [data-g='k7'].an").count() == 1, f"{leer} {await seiten_stand(p)}")
+    await male_brett(p, .5, .5)
+    await p.click("#kwSeite [data-s='zurueck']"); await p.wait_for_timeout(500)
+    pruefe("Zurückblättern zeigt den ersten Strich wieder", await p.locator(BLATT + " .kw-stift-ebene path").count() == 1 and await seiten_stand(p) == "1 / 2")
+    await p.click("#kwSeite [data-s='neu']"); await p.wait_for_timeout(400)
+    await p.click("#kwSeite [data-s='zurueck']"); await p.wait_for_timeout(500)
+    pruefe("Eine leer verlassene Seite verschwindet wieder", (await seiten_stand(p)).endswith("/ 2"), await seiten_stand(p))
+    a = await p.locator(BLATT).bounding_box()
+    await p.evaluate("document.fullscreenElement&&document.exitFullscreen()"); await p.wait_for_timeout(400)
+    await p.set_viewport_size({"width": 900, "height": 1000}); await p.wait_for_timeout(700)
+    z = await p.locator(BLATT).bounding_box()
+    pruefe("Andere Fenstergröße: gleiches Seitenverhältnis (Striche bleiben an ihrer Stelle)", abs(a["width"] / a["height"] - z["width"] / z["height"]) < .02, f"{a} {z}")
+    await p.reload(); await p.wait_for_function("window.KL&&KL.aktiv"); await p.wait_for_selector(BLATT); await p.wait_for_timeout(600)
+    pruefe("Nach Neuladen: Seiten, Hintergrund und Striche da", (await seiten_stand(p)).endswith("/ 2") and await p.locator("#kwSeite [data-g='k7'].an").count() == 1 and await p.locator(BLATT + " .kw-stift-ebene path").count() == 1)
+    await p.evaluate("location.hash='#/klasse/timer'"); await p.wait_for_timeout(500)
+    pruefe("Tafel verlassen: der Stift geht wieder aus", not await p.evaluate("KL.stift.an"))
+    await p.keyboard.press("s"); await p.evaluate("location.hash='#/klasse/brett'"); await p.wait_for_timeout(600)
+    await p.evaluate("location.hash='#/klasse/timer'"); await p.wait_for_timeout(500)
+    pruefe("War der Stift schon an, bleibt er an", await p.evaluate("KL.stift.an"))
+    await p.keyboard.press("s")
+    await p.evaluate("Object.assign(KL.einst('raster',{}),{art:'zwei',felder:['brett','timer']});KL.speichern(true);location.hash='#/klasse/raster'"); await p.wait_for_timeout(1000)
+    pruefe("In der Anordnung: Tafel im Feld, Stift bleibt aus", await p.locator(".kw-feld[data-w='brett'] .kw-br-blatt .kw-br-grund").count() == 1 and not await p.evaluate("KL.stift.an"))
+    pruefe("Tafel ohne Fehlermeldungen", not p.fehler, str(p.fehler))
+    await c.close()
+    c, p = await neu(b, "brett", w=390, h=800)
+    await p.wait_for_selector(BLATT)
+    r = await p.locator(BLATT).bounding_box()
+    pruefe("Handy: Tafel passt in die Breite", r["x"] >= 0 and r["x"] + r["width"] <= 390.5 and await p.evaluate("document.documentElement.scrollWidth<=390"), str(r))
+    await c.close()
+
+
+def stundenplan(tage=None, zeiten=None, wechsel=None, tafel="a", name="3a"):
+    std = ["deutsch", "mathe", "sachunterricht", "sport"]
+    k = {"id": "k1", "tafel": tafel, "name": name, "stufe": "3", "plan": {str(d): (tage or {}).get(d, std) for d in range(1, 6)},
+         "zeiten": zeiten or [["08:00", "08:45"], ["08:50", "09:35"], ["09:55", "10:40"], ["10:45", "11:30"], ["11:50", "12:35"], ["12:40", "13:25"]]}
+    if wechsel:
+        k["wechsel"] = wechsel
+    return json.dumps({"aktiv": "k1", "liste": [k], "importiert": True})
+
+
+DO = datetime.datetime(2026, 12, 17, 9, 5)
+KACHELN = "[...document.querySelectorAll('#kwSeite .kw-tp-kachel b')].map(x=>x.textContent.trim())"
+STD_PLAN = ["Ankommen", "Deutsch", "Mathematik", "Frühstück", "Hofpause", "Sachunterricht", "Sport", "Abschlusskreis"]
+
+
+async def setze_plan(p, plan, extra=None):
+    await p.evaluate("([a,b])=>{localStorage.setItem('gsp.planung.klassen',a); if(b) localStorage.setItem('gsp.planungen',b)}", [plan, extra])
+    await p.reload(); await p.wait_for_function("window.KL&&KL.aktiv"); await p.wait_for_timeout(700)
+
+
+async def t_folgt(b):
+    c, p = await neu(b, "ablauf", uhr=DO)
+    pruefe("Ohne Stundenplan: kein Schalter", await p.locator("#kwTpEdit").count() == 1 and (await p.click("#kwTpEdit") or await p.locator("#kwTpFolgt").count() == 0))
+    await setze_plan(p, stundenplan())
+    pruefe("Passender Stundenplan: Tagesplan folgt von selbst", await p.evaluate("KL.ablauf().folgt===true"))
+    await setze_plan(p, stundenplan({4: ["deutsch", "mathe", "schulgarten", "kunst", "musik"]}))
+    k = await p.evaluate(KACHELN)
+    pruefe("Neue Fächer kommen an, Pausen und Rituale bleiben an ihrem Platz", k == ["Ankommen", "Deutsch", "Mathematik", "Frühstück", "Hofpause", "Schulgarten", "Kunst", "Musik", "Abschlusskreis"], str(k))
+    await setze_plan(p, stundenplan(zeiten=[["07:30", "08:15"], ["08:20", "09:05"], ["09:25", "10:10"], ["10:15", "11:00"]]))
+    r = await p.evaluate("KL.ablauf().raster[0]")
+    pruefe("Klingelzeiten kommen aus dem Stundenplan", r == ["07:30", "08:15"], str(r))
+    await setze_plan(p, stundenplan(wechsel=[{"ab": "2026-12-14", "plan": {str(d): ["englisch", "mathe"] for d in range(1, 6)}, "zeiten": []}]))
+    k = await p.evaluate(KACHELN)
+    pruefe("„Neuer Plan ab …“ gilt ab seinem Datum", "Englisch" in k and "Deutsch" not in k, str(k))
+    await setze_plan(p, stundenplan({4: []}))
+    k = await p.evaluate(KACHELN)
+    pruefe("Leerer Tag im Stundenplan löscht nichts", "Englisch" in k, str(k))
+    await setze_plan(p, stundenplan())
+    await p.click("#kwTpEdit"); await p.wait_for_timeout(400)
+    pruefe("Schalter im Editor steht an", await p.locator("#kwTpFolgt[aria-checked='true']").count() == 1)
+    fest = await p.locator(".kw-tp-zeile.stunde [data-weg]").count()
+    pause = await p.locator(".kw-tp-zeile.pause [data-weg]").count()
+    pruefe("Stunden sind gesperrt, Pausen bearbeitbar", fest == 0 and pause == 2, f"{fest} {pause}")
+    pruefe("Keine Fächer zum Hinzufügen, aber Pausen", await p.locator("[data-neu='mathe']:enabled").count() == 0 and await p.locator("[data-neu='pause']").count() == 1)
+    pruefe("Klingelzeiten nur noch aus dem Stundenplan", await p.locator("[data-kv]").count() == 0)
+    await p.click("#kwTpZiel [data-z='heute']"); await p.wait_for_timeout(300)
+    pruefe("„Nur heute“ bleibt frei bearbeitbar", await p.locator(".kw-tp-zeile.stunde [data-weg]").count() == 4 and await p.locator("[data-neu='mathe']").count() == 1)
+    await p.click("#kwTpFertig"); await p.wait_for_timeout(300)
+    await setze_plan(p, stundenplan({4: ["kunst", "mathe", "sachunterricht", "sport"]}))
+    k = await p.evaluate(KACHELN)
+    pruefe("Heute nur angesehen: Änderungen im Stundenplan kommen trotzdem an", k[1] == "Kunst", str(k))
+    await c.close()
+
+    c, p = await neu(b, "ablauf", uhr=DO)
+    await setze_plan(p, stundenplan({4: ["kunst", "musik"]}))
+    k = await p.evaluate(KACHELN)
+    pruefe("Abweichender Stundenplan: Tagesplan bleibt zunächst, wie er ist", k == STD_PLAN and await p.evaluate("KL.ablauf().folgt===false"), str(k))
+    await p.click("#kwTpEdit"); await p.click("#kwTpFolgt"); await p.wait_for_timeout(400)
+    n = await p.locator(".kw-tp-zeile.stunde").count()
+    pruefe("Schalter an: Fächer des Stundenplans", n == 2, str(n))
+    await p.click("#kwTpFolgt"); await p.click("#kwTpFertig"); await p.wait_for_timeout(400)
+    k = await p.evaluate(KACHELN)
+    pruefe("Gleich wieder aus: alter Tagesplan ist zurück", k == STD_PLAN, str(k))
+    await c.close()
+
+    c, p = await neu(b, "ablauf", uhr=DO)
+    await setze_plan(p, stundenplan({4: ["deutsch", "mathe", "mathe", "sport"]}))
+    await p.evaluate("KL.ablauf().folgt=true;KL.speichern(true);KL.neu()"); await p.wait_for_timeout(500)
+    await p.click("#kwTpEdit"); await p.wait_for_timeout(300)
+    await p.locator(".kw-tp-zeile.fest [data-doppel]").first.check(); await p.wait_for_timeout(300)
+    k = await p.evaluate("KL.ablauf().vorlagen['4'].filter(x=>['deutsch','mathe','sport'].includes(x.s)).map(x=>x.s+(x.doppel?'2':''))")
+    pruefe("Doppelstunde: zwei Stunden desselben Fachs werden eine", k == ["deutsch", "mathe2", "sport"], str(k))
+    await p.locator(".kw-tp-zeile.fest [data-doppel]").first.uncheck(); await p.wait_for_timeout(300)
+    k = await p.evaluate("KL.ablauf().vorlagen['4'].filter(x=>['deutsch','mathe','sport'].includes(x.s)).map(x=>x.s+(x.doppel?'2':''))")
+    pruefe("… und wieder zwei", k == ["deutsch", "mathe", "mathe", "sport"], str(k))
+    await c.close()
+
+    c, p = await neu(b, "ablauf", uhr=DO)
+    await setze_plan(p, stundenplan({4: ["kunst", "musik"]}, tafel="x", name="Füchse"))
+    await p.click("#kwTpEdit"); await p.click("#kwTpFolgt"); await p.wait_for_timeout(300)
+    pruefe("Klasse nicht verknüpft: Auswahl, wessen Stundenplan", await p.locator(".kw-pop [data-k]").count() == 1)
+    await p.click(".kw-pop [data-k]"); await p.wait_for_timeout(400)
+    pruefe("… danach folgt der Tagesplan diesem", await p.locator("#kwTpFolgt[aria-checked='true']").count() == 1 and await p.locator(".kw-tp-zeile.fest").count() == 2)
+    await c.close()
+
+    c, p = await neu(b, "ablauf", uhr=DO)
+    lektion = json.dumps([{"id": "s1", "kl": "k1", "klasse": "3", "datum": "2026-12-17", "std": 2, "beginn": "08:50", "titel": "Einmaleins mit 7", "thema": "", "fach": "mathe", "ziele": [""], "phasen": [], "geaendert": 1}])
+    await setze_plan(p, stundenplan(), lektion)
+    t = await p.locator(".kw-tp-fokus-karte.jetzt").inner_text()
+    pruefe("Thema der geplanten Stunde steht auf der „Jetzt“-Karte", "Einmaleins mit 7" in t, t)
+    await setze_plan(p, stundenplan(tafel="x", name="4b"), lektion)
+    t = await p.locator(".kw-tp-fokus-karte.jetzt").inner_text()
+    pruefe("Andere Klasse: kein fremdes Thema", "Einmaleins" not in t, t)
+    await setze_plan(p, stundenplan())
+    await p.goto(U + "#/gestalten/planung"); await p.wait_for_function("window.PlanKlassen", timeout=15000); await p.wait_for_timeout(500)
+    await p.evaluate("PlanKlassen.editor(PlanKlassen.fuer('k1'), () => {})"); await p.wait_for_selector(".pw-sp-raster")
+    pruefe("Planung: „Aus dem Tafeltool aktualisieren“ ist weg, solange der Tagesplan folgt", await p.locator("[data-tafelneu]").count() == 0)
+    pruefe("Tagesplan ohne Fehlermeldungen", not p.fehler, str(p.fehler))
+    await c.close()
+
+
 async def main():
     nur = sys.argv[1:]
     async with async_playwright() as pw:
         b = await pw.chromium.launch(args=["--autoplay-policy=no-user-gesture-required"])
-        for f in (t_wach, t_timer, t_zweiter, t_mikro, t_ziehen, t_tagesplan, t_stift, t_gruppen, t_hand, t_pult, t_teilen):
+        for f in (t_wach, t_timer, t_zweiter, t_mikro, t_ziehen, t_tagesplan, t_stift, t_gruppen, t_hand, t_pult, t_teilen, t_brett, t_folgt):
             if nur and f.__name__[2:] not in nur:
                 continue
             try:
