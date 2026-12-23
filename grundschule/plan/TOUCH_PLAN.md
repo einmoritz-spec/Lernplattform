@@ -32,6 +32,18 @@ Ziel: Mit dem Finger so gut arbeiten wie am PC mit der Maus. Leitidee: Man sieht
 ## Prüfen
 - `tools/test/touch_pruefen.py`: Handy, Tablet hoch, Tablet quer mit Touch-Emulation; Screenshots, Lang-Drücken, Ziehen, Zoom, Schalter aus.
 
+## Tablet: Feinschliff (23. Dez. 2026)
+CSS im Abschnitt „Tablet mit Finger und Stift“ am Ende von blatt.css, nur `pointer:coarse` und `.tn`.
+- Tippflächen mindestens 40 px: Kopf, Leiste, Bausteinliste, Einstellungen, Fenster, Menü am Baustein, Baustein-Browser. Das Menü zeigt am Touch-Gerät keine Tastenkürzel.
+- Leiste am Baustein: fingergroß, neben dem Blatt mittig im freien Streifen (`WZ_TN`), bleibt beim Scrollen im Bild (`wzHalten`).
+- Griffe: schmal gezeichnet, Greiffläche reicht nach außen. Es zählt nur der Finger am Griff; eine abgebrochene Berührung gilt als Loslassen (`griffZeiger`).
+- Doppeltipp auf Ecke oder Rand setzt die Breite zurück (`griffZurueck`, wie der Doppelklick).
+- Textfelder und Bilder: lang drücken und ziehen verschiebt sie frei, wie am PC mit der Maus.
+- Beim Ziehen am oberen oder unteren Rand scrollt das Blatt mit.
+- Eingabestift (S Pen, Apple Pencil) bedient wie der Finger (`finger(e)`), weil auch er beim Wischen scrollt.
+- Fenster aus der Leiste bleiben unter ihrem Knopf und scrollen, wenn sie zu hoch sind.
+- Hochkant liegen Format und „Seite löschen“ oben im Blatt, weil daneben kein Platz ist.
+- Prüfen: `node grundschule/tools/test/tablet_test.js` (Galaxy Tab und iPad, hoch und quer, echte Berührungen).
+
 ## Offen / später
-- Freies Verschieben von Textfeldern per Touch (bisher nur Umsortieren).
-- Breite zurücksetzen per Doppeltipp auf die Ecke (bisher nur Doppelklick).
+- Prüfung auf echten Geräten und in Safari (hier läuft nur Chromium).

@@ -1,0 +1,375 @@
+{
+ "thema": "sachunterricht/kinderrechte",
+ "titel": "Wunsch oder Recht? Was jedem Kind zusteht",
+ "kurz": "Die Kinder sortieren zwölf Karten in Wünsche und Rechte, ordnen Alltagssituationen zu und klären, was passiert, wenn sich Rechte treffen.",
+ "klasse": "3",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Ausgewählte Kinderrechte in konkreten Alltagssituationen analysieren",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "selbst"
+   ],
+   "quelle": {
+    "id": "th26-s-22",
+    "t": "ausgewählte Rechte in konkreten Alltagssituationen analysieren"
+   }
+  },
+  "kinderziel": "Heute finden wir heraus, was ein Wunsch ist und was jedem Kind zusteht.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Hilfe der Rechte-Übersicht",
+     "mass": "richtig",
+     "inhalt": "mindestens vier Kinderrechte",
+     "op": "benennen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit Stichworten und kleinen Bildzeichen zu jedem Recht",
+     "erw": "mit eigenen Worten und je einem Beispiel aus dem Alltag"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Sortieren der Karten",
+     "mass": "mit einem Grund",
+     "inhalt": "Wünsche und Kinderrechte",
+     "op": "unterscheiden"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit der Prüffrage „Braucht das jedes Kind?“ und klaren Karten",
+     "erw": "mit einer Begründung für eine strittige Karte, die der Gruppe schwerfällt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "zu kurzen Alltagssituationen",
+     "mass": "passend",
+     "inhalt": "das betroffene Kinderrecht",
+     "op": "zuordnen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit drei Situationen, die vorgelesen werden",
+     "erw": "mit einer selbst erfundenen Situation zu einem weiteren Recht"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Beispiel von lautem Spielen und Lernen",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum ein Recht an den Rechten anderer eine Grenze haben kann"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Jonas darf spielen, aber …“",
+     "erw": "mit einem Vorschlag, bei dem beide zu ihrem Recht kommen"
+    },
+    "quelle": {
+     "id": "th26-s-22",
+     "t": "ausgewählte Rechte in konkreten Alltagssituationen analysieren und Begrenzungen und Kollisionen zwischen einzelnen Rechten reflektieren"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 8,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Legt zwei Karten in die Mitte: „ein eigenes Handy“ und „in die Schule gehen“.\nFragt: „Welches davon steht jedem Kind zu?“\nSammelt Antworten und fragt nach: „Woran merkst du das?“\nStellt die Forscherfrage: Was ist ein Wunsch, was ist ein Recht?",
+    "kinder": "Überlegen allein, tauschen sich mit dem Nachbarkind aus und antworten, zum Beispiel „Zur Schule muss jedes Kind gehen dürfen. Ein Handy wünsche ich mir nur“.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Ein klarer Fall auf jeder Seite macht die Unterscheidung verständlich, bevor die Kinder an strittigen Karten arbeiten."
+   },
+   {
+    "phase": "Erarbeitung: Wunsch oder Recht?",
+    "min": 14,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Teilt je Gruppe einen Satz Karten und zwei Blätter mit den Überschriften „Braucht jedes Kind“ und „Wünsche ich mir“ aus.\nStellt die Prüffrage an die Tafel: „Braucht das jedes Kind, um gut zu leben?“\nGeht herum und fragt bei Streitfällen: „Was wäre, wenn ein Kind das nie bekommt?“\nBeendet mit: „Jetzt nennen wir, was links liegt: Das sind Kinderrechte.“",
+    "kinder": "Lesen die Karten, sortieren sie und begründen ihre Entscheidung.\nLegen unsichere Karten in die Mitte und besprechen sie.\nPrüfen am Ende, ob links nur Dinge liegen, die jedes Kind braucht.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe zwei Blätter mit den Überschriften"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Beim Sortieren müssen die Kinder Gründe nennen. Die Kinderrechte erscheinen dabei als das, was jedes Kind braucht, und nicht als Belohnung.",
+    "auftrag": [
+     "12 Minuten",
+     "Lest die Karten und sortiert sie in zwei Haufen.",
+     "In der Gruppe, abwechselnd zieht ein Kind eine Karte.",
+     "Prüffrage an der Tafel",
+     "Fertig, wenn jede Karte liegt und eine strittige Karte besprochen ist.",
+     "Vergleicht eure linke Seite mit der Nachbargruppe.",
+     "Zwölf Karten „Wunsch oder Recht?“"
+    ]
+   },
+   {
+    "phase": "Anwendung: Rechte im Alltag",
+    "min": 15,
+    "soz": [
+     "ea",
+     "pa",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1,
+     3,
+     4
+    ],
+    "lehrer": "Stellt das Blatt „Welches Recht ist das?“ vor und liest die Rechte vor.\nWer früher fertig ist, erfindet auf der Rückseite eine Situation zu einem weiteren Recht.\nLässt nach der Stillarbeit die Aufgabe mit Jonas und Mira besprechen: „Jonas hat ein Recht zu spielen. Darf er deshalb immer trommeln?“\nHält fest: „Mein Recht endet nicht einfach, aber ich muss die Rechte der anderen mitdenken.“",
+    "kinder": "Verbinden Situationen mit Rechten und vergleichen mit dem Nachbarkind.\nBegründen, zum Beispiel: „Jonas darf spielen, aber Mira braucht Ruhe zum Lernen. Er kann später trommeln oder in einem anderen Raum.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     }
+    ],
+    "kommentar": "Am Beispiel von Jonas und Mira erleben die Kinder, dass Rechte für alle gelten und sich deshalb begegnen. Die Lösung ist ein Ausgleich, kein Gewinner.",
+    "auftrag": [
+     "12 Minuten",
+     "Verbinde die Situationen und löse die Sternaufgabe.",
+     "Zuerst allein, dann mit dem Nachbarkind",
+     "Rechte-Übersicht oben auf dem Blatt",
+     "Fertig, wenn alle Linien gezogen sind und eine Aufgabe mit Stern bearbeitet ist.",
+     "Vergleiche mit dem Nachbarkind.",
+     "Blatt „Welches Recht ist das?“"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Greift die Karten vom Anfang auf und fragt: „Warum ist das Handy kein Recht, die Schule aber schon?“\nLässt den Satz beenden: „Ein Recht, das mir wichtig ist, ist …“\nSagt, wer in der Schule zuhört, wenn ein Recht verletzt wird, zum Beispiel die Klassenlehrerin oder die Schulsozialarbeit.\nSchließt mit dem Daumen: „Ich kann Wunsch und Recht unterscheiden.“",
+    "kinder": "Begründen den Unterschied, nennen ein Recht und schätzen sich ein.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Die Rückkehr zum Einstieg zeigt den Lernzuwachs. Der Hinweis auf Ansprechpersonen macht Rechte zu etwas, das man nutzen kann."
+   }
+  ],
+  "material": "Blatt „Wunsch oder Recht?“ je Gruppe einmal gedruckt und ausgeschnitten, die zwei Karten „Handy“ und „Schule“ groß für die Mitte\nJe Gruppe zwei Blätter mit den Überschriften „Braucht jedes Kind“ und „Wünsche ich mir“\nBlatt „Welches Recht ist das?“ je Kind\nPrüffrage an der Tafel: Braucht das jedes Kind, um gut zu leben?\nSelbst gezeichnete Bildzeichen zu jeder Karte und jedem Recht, Satzanfang „Jonas darf spielen, aber …“ an der Tafel, Timer\nVorher: Ansprechpersonen an der Schule klären, Bildzeichen neben die Rechte-Übersicht der Basis-Blätter kleben",
+  "notizen": "Didaktischer Schwerpunkt\n– Kinderrechte stehen jedem Kind zu, man muss sie nicht verdienen. Ein Wunsch kann schön sein, ohne ein Recht zu sein.\n– Die Kurzfassungen auf dem Blatt sind für Kinder vereinfacht, der Wortlaut der Konvention ist länger.\n\nDifferenzierung\n– Basis: Karten vorlesen lassen, die vier klaren Karten zuerst sortieren, drei Situationen verbinden.\n– Erweitert: strittige Karte begründen, eigene Situation erfinden, eine Lösung für Jonas und Mira entwerfen.\n– Kinder, die Deutsch lernen, bekommen zu jeder Karte ein gezeichnetes Bildzeichen.\n\nSensibel umgehen\n– Gewalt, Krieg, Flucht und getrennte Eltern können Kinder der Klasse betreffen. Niemand muss erzählen, was zu Hause ist.\n– Erzählt ein Kind von Gewalt, wird in Ruhe zugehört und nicht vor der Klasse nachgefragt. Die Lehrkraft nimmt die Schritte nach dem Schutzkonzept der Schule.\n\nWenn die Zeit knapp wird\n– Nur acht Karten sortieren und in der Anwendung die Sternaufgabe mündlich besprechen.",
+  "sachanalyse": "Die Kinderrechtskonvention\n– Die UN-Generalversammlung verabschiedete die Konvention über die Rechte des Kindes am 20. November 1989 [[mkr 2]]\n– In Deutschland ist sie seit dem 5. April 1992 in Kraft, die Rechte gelten für alle jungen Menschen von 0 bis 18 Jahren [[mkr 2]]\n– Kinder sind eigenständige Persönlichkeiten mit eigenen Rechten von Geburt an, Erwachsene sind dafür verantwortlich, dass sie diese leben können [[mkr 2]]\n– Gleichheit, Schutz, Förderung und Partizipation sind die vier Grundprinzipien [[mkr 2]]\nAusgewählte Rechte\n– Alle Kinder haben die gleichen Rechte, kein Kind darf benachteiligt werden [[mkr 2]]\n– Kinder haben das Recht, zu spielen, sich zu erholen und künstlerisch tätig zu sein [[mkr 2]]\n– Kinder haben das Recht zu lernen und eine passende Ausbildung zu machen [[mkr 2]]\n– Kinder dürfen bei allem, was sie betrifft, sich informieren, mitbestimmen und sagen, was sie denken [[mkr 2]]\n– Kinder haben das Recht auf Achtung ihres Privatlebens und ihrer Würde [[mkr 2]]\n– Kinder haben das Recht, gesund zu leben, Geborgenheit zu finden und keine Not zu leiden [[mkr 2]]\n– Kinder haben das Recht, bei ihren Eltern zu leben, und bei getrennten Eltern, beide regelmäßig zu treffen [[mkr 2]]\n– Kinder haben das Recht auf Schutz vor Gewalt, Missbrauch und Ausbeutung [[mkr 2]]\n– Im Krieg und auf der Flucht sind Kinder besonders zu schützen [[mkr 2]]\n– Jedes Kind hat das Recht auf einen Namen von Geburt an [[krkwl]]\nIm Unterricht\n– Wirksam werden Kinderrechte erst, wenn sie selbstverständlicher Teil des Alltags sind [[mkr 4]]\n– Schon kleine Kinder haben ein Gefühl dafür, was gerecht ist [[biethand18 284]]",
+  "lernvoraussetzungen": "Die Kinder kennen Regeln aus Klasse und Familie und können Wünsche äußern. Dass es Rechte für Kinder gibt, die für alle gelten, ist vielen noch nicht oder nur ungefähr bekannt. Kurze Sätze lesen sie selbstständig, in Gruppen zu begründen wird weiter geübt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "kurze Sätze lesen und dem Inhalt nach zuordnen",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "eine Meinung mit „weil“ begründen",
+     "kb": "sach",
+     "tz": [
+      2,
+      4
+     ]
+    },
+    {
+     "t": "die Wörter Wunsch, Regel und Recht in Sätzen verwenden",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "anderen zuhören und auf ihren Beitrag eingehen",
+     "kb": "selbst",
+     "tz": [
+      2,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Was ich mir sehr wünsche, ist auch mein Recht."
+    },
+    {
+     "t": "Wenn ich ein Recht habe, darf ich alles tun, was dazu passt."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Bildzeichen an den Karten und Vorlesen für Kinder mit wenig Lesesicherheit",
+     "art": "diff"
+    },
+    {
+     "t": "Strittige Karte und eigene Situation für schnelle Gruppen",
+     "art": "diff"
+    },
+    {
+     "t": "Prüffrage und Satzanfang „Das ist ein Recht, weil …“ sichtbar aufhängen",
+     "art": "sprache"
+    },
+    {
+     "t": "Ansprechpersonen und Schutzkonzept vorher kennen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann mit Hilfe der Rechte-Übersicht richtig mindestens vier Kinderrechte benennen.",
+   "Der Schüler kann beim Sortieren der Karten mit einem Grund Wünsche und Kinderrechte unterscheiden.",
+   "Der Schüler kann zu kurzen Alltagssituationen passend das betroffene Kinderrecht zuordnen.",
+   "Der Schüler kann am Beispiel von lautem Spielen und Lernen mit eigenen Worten begründen, warum ein Recht an den Rechten anderer eine Grenze haben kann."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Karten: Wunsch oder Recht?",
+   "s": {
+    "titel": "Wunsch oder Recht?",
+    "groesse": 14
+   },
+   "bs": [
+    {
+     "woerter": "in die Schule gehen\nspielen und sich ausruhen\nbei Krankheit zum Arzt gehen\nohne Schläge aufwachsen\ndie eigene Meinung sagen\neinen eigenen Namen haben\ndie Eltern sehen dürfen\nim Krieg geschützt werden\nein eigenes Handy\njeden Tag Eis essen\nneues Spielzeug bekommen\nabends ewig aufbleiben",
+     "art": "karte",
+     "proZeile": 2,
+     "artikel": false,
+     "groesse": 1.8,
+     "typ": "wortkarten"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Welches Recht ist das?",
+   "s": {
+    "titel": "Welches Recht ist das?",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "titel": "Kinderrechte",
+     "text": "Alle Kinder haben die gleichen Rechte.\nGesund leben: Ich darf gesund aufwachsen.\nSpielen: Ich darf spielen und mich erholen.\nLernen: Ich darf lernen.\nMitbestimmen: Ich darf sagen, was ich denke.\nPrivatleben: Meine Geheimnisse und meine Würde werden geachtet.\nSchutz: Niemand darf mir Gewalt antun.",
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Welches Recht gehört zur Situation? Verbinde.",
+     "text": "Ali bekommt weniger als die anderen, weil er anders spricht. = gleiche Rechte\nSina ist krank und geht zur Ärztin. = gesund leben\nNoah tobt nach der Schule draußen. = spielen\nLea sagt im Klassenrat ihre Meinung. = mitbestimmen\nJemand liest heimlich Mias Tagebuch. = Privatleben\nTom lernt in der Schule lesen. = lernen",
+     "reihe": [
+      2,
+      4,
+      0,
+      5,
+      1,
+      3
+     ],
+     "typ": "zuordnen"
+    },
+    {
+     "anw": "Jonas trommelt laut. Mira will Hausaufgaben machen. Welche Rechte treffen sich?",
+     "loesung": "Jonas’ Recht zu spielen und Miras Recht zu lernen.",
+     "niveau": 2,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Finde eine Lösung, bei der beide zu ihrem Recht kommen.",
+     "loesung": "Jonas trommelt später oder in einem anderen Raum.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

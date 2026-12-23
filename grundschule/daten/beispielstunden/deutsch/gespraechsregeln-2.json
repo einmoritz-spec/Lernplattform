@@ -1,0 +1,339 @@
+{
+ "thema": "deutsch/gespraechsregeln",
+ "titel": "Die schlechteste Zuhörerin der Welt sitzt heute im Kreis",
+ "kurz": "Die Kinder sehen, wie schlechtes Zuhören wirkt, stellen gutes Zuhören als Standbild dar und erproben es in der Erzählrunde mit Redestein.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Gemeinsam gefundene Zuhörregeln im Kreisgespräch beachten",
+  "grobMeta": {
+   "th": [
+    "sozial",
+    "selbst"
+   ],
+   "kb": "Sprechen",
+   "quelle": {
+    "id": "th26-d-3",
+    "t": "gemeinsam entwickelte Gesprächsregeln beachten"
+   }
+  },
+  "grobziel2": "Aufmerksamkeit für Blick und Körperhaltung beim Zuhören zeigen",
+  "grobMeta2": {
+   "th": [
+    "sach",
+    "sozial"
+   ],
+   "kb": "Zuhören",
+   "quelle": {
+    "id": "kmk-d-sz2",
+    "t": "zeigen Aufmerksamkeit für paraverbale"
+   }
+  },
+  "kinderziel": "Heute zeigen wir mit den Augen und dem Körper: Ich höre dir zu.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Vorspiel der schlechten Zuhörerin",
+     "mass": "mit eigenen Worten oder durch Vormachen",
+     "inhalt": "störendes Zuhörverhalten",
+     "op": "benennen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "kb": "Zuhören",
+    "diff": {
+     "an": true,
+     "basis": "indem sie eine gesehene Störung nachmachen oder mit einem Wort nennen",
+     "erw": "indem sie auch sagen, wie sich das erzählende Kind dabei gefühlt hat"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "im Standbild zu zweit",
+     "mass": "für andere erkennbar",
+     "inhalt": "gutes Zuhören",
+     "op": "darstellen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "kb": "Zuhören",
+    "diff": {
+     "an": true,
+     "basis": "mit Blick und zugewandtem Körper nach dem Vorbild der Bildkarte Auge",
+     "erw": "mit einem eigenen Zeichen wie Nicken und einer Erklärung dazu"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Erzählrunde mit dem Redestein",
+     "mass": "bis zum letzten Wort",
+     "inhalt": "ein anderes Kind ausreden",
+     "op": "lassen"
+    },
+    "th": [
+     "selbst",
+     "sozial"
+    ],
+    "ab": "II",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "und zeigt das Zuhören mit dem Körper, Erzählen ist freiwillig",
+     "erw": "und gibt danach einen Satz des Kindes wieder oder fragt „Meinst du …?“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach der Erzählrunde",
+     "mass": "anhand eines Beispiels aus der eigenen Gruppe",
+     "inhalt": "eine Zuhörregel für das Plakat",
+     "op": "auswählen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "mit einem Klebepunkt auf eine Zeichnung",
+     "erw": "mit Klebepunkt und dem Satz „Mir hat geholfen, dass …“"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Die schlechteste Zuhörerin der Welt",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Rollenspiel",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Hat vorher mit einem erzählfreudigen Kind abgesprochen: „Gleich höre ich dir absichtlich schlecht zu. Das ist Theater.“\nKündigt an: „Jetzt spiele ich die schlechteste Zuhörerin der Welt. Schaut genau hin.“\nBittet das Kind: „Erzähle von deinem liebsten Spiel.“ Gähnt, kramt in der Tasche, schaut aus dem Fenster und ruft dazwischen: „Ich habe Hunger!“\nBricht nach einer Minute ab, legt die Rolle ab und fragt: „Was habt ihr gesehen?“\nFragt das Kind: „Wie war das für dich?“",
+    "kinder": "Schauen zu, lachen und rufen zunächst noch nichts.\nEin Kind erzählt und merkt, dass niemand folgt.\nNennen oder machen vor: gähnen, kramen, wegschauen, dazwischenrufen.\nDas erzählende Kind sagt zum Beispiel: „Ich wollte gar nicht mehr weiterreden.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "eine Tasche zum Kramen"
+     }
+    ],
+    "kommentar": "Das übertriebene Gegenbeispiel macht Zuhören sichtbar. Die Kinder beschreiben ein Verhalten, ohne ein Kind der Klasse bloßzustellen.",
+    "kommentarAp": "Die komische Rolle der Lehrkraft lockt alle. Die Absprache schützt das erzählende Kind vor echter Enttäuschung."
+   },
+   {
+    "phase": "Standbild: So höre ich zu",
+    "min": 15,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Rollenspiel",
+     "Präsentation"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Sagt: „Jetzt das Gegenteil. Ein Kind erzählt stumm mit den Händen, das andere hört so zu, dass man es sieht. Bei meinem Klatschen friert ihr ein.“\nLässt die halbe Klasse einfrieren, die andere schaut: „Woran seht ihr, dass zugehört wird?“ Dann umgekehrt.\nGibt je Paar ein halbes Blatt: „Zeichnet euer Standbild. Wer redet, hat den Mund offen.“\nZeigt am Rand, wie eine Zeichnung mit zwei Köpfen und Augenpfeil aussehen kann. Geht herum und fragt: „Wohin schauen die Augen?“",
+    "kinder": "Bilden Paare, spielen und frieren beim Klatschen ein.\nBeschreiben: Augen beim Sprechenden, Körper zugewandt, Mund zu, Hände ruhig, Nicken.\nZeichnen gemeinsam: jedes Kind eine Figur auf dem halben Blatt.\nWer früher fertig ist, zeichnet noch ein Zeichen dazu, zum Beispiel ein Ohr.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "12 halbe A4-Blätter, Buntstifte"
+     }
+    ],
+    "kommentar": "Das Standbild lässt Zuhören am eigenen Körper spüren und von außen prüfen. Die Zeichnung hält es für das Plakat fest, auch ohne Schrift.",
+    "kommentarAp": "Alle handeln zugleich, niemand wartet. Zeichnen gelingt auch Kindern, die noch wenig Deutsch sprechen oder ungern vor der Klasse reden.",
+    "auftrag": [
+     "13 Minuten",
+     "Stellt gutes Zuhören als Standbild dar und zeichnet es.",
+     "Zu zweit",
+     "Bildkarten Auge und Mund",
+     "Fertig, wenn beide Figuren auf dem Blatt sind.",
+     "Zeigt eure Zeichnung einem anderen Paar: Sieht man, wer zuhört?",
+     "Euer Bild vom guten Zuhören"
+    ]
+   },
+   {
+    "phase": "Erzählrunde mit Redestein",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Erzählkreis"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Teilt vier Gruppen zu je sechs Kindern ein, legt in jede Mitte einen Redestein und die Wächterkarte.\nErklärt: „Nur wer den Stein hat, spricht. Die anderen hören so wie in eurem Bild.“\nGibt die Frage: „Du darfst einen Tag lang ein Tier sein. Welches und warum?“\nErklärt das Wächteramt: Das Kind mit der Karte achtet nur auf eines, Augen oder Mund. Nach drei Kindern wandert die Karte weiter.\nSagt einigen sprachstarken Kindern leise: „Wenn dein Nachbar fertig ist, sag seinen Satz noch einmal oder frag: Meinst du …?“",
+    "kinder": "Legen den Stein in die Mitte, ein Kind beginnt.\nErzählen nacheinander. Wer nicht möchte, gibt den Stein weiter oder zeigt ein Tier mit der Hand.\nDas Wächterkind schaut, ob alle den Sprechenden ansehen oder ausreden lassen, und zeigt still auf die Karte.\nEinige sagen den Satz des Nachbarn noch einmal oder fragen nach, zum Beispiel: „Meinst du, ein Adler, weil er fliegen kann?“\nIst die Runde schnell fertig, läuft eine zweite: „Wo würde dein Tier wohnen?“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "4 Redesteine, 4 Wächterkarten (Auge auf der einen, Mund auf der anderen Seite)"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Hier wird die Regel gebraucht: Der Stein macht den Sprecherwechsel sichtbar, der Wächter richtet den Blick auf genau eine Sache.",
+    "kommentarAp": "Die kleine Gruppe gibt jedem Kind Redezeit und Schutz. Weitergeben und Schweigen sind erlaubt, niemand wird gedrängt.",
+    "auftrag": [
+     "10 Minuten",
+     "Erzählt reihum mit dem Redestein, die anderen hören sichtbar zu.",
+     "In der Sechsergruppe",
+     "Eure Zeichnung, Wächterkarte",
+     "Fertig, wenn jedes Kind den Stein einmal hatte.",
+     "Der Wächter zeigt Daumen hoch, wenn alle ausgeredet haben.",
+     "Ein Tag als Tier"
+    ]
+   },
+   {
+    "phase": "Unser Plakat: Drei Regeln",
+    "min": 2,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Legt alle Zeichnungen in die Mitte und sortiert mit den Kindern drei Häufchen: Augen, Mund, Körper.",
+    "kinder": "Legen ihre Zeichnung zum passenden Häufchen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Zeichnungen der Paare, Plakatpapier"
+     }
+    ],
+    "kommentar": "Das Sortieren bündelt viele Bilder zu drei Regeln, die die Kinder selbst hergestellt haben.",
+    "kommentarAp": "Jedes Paar findet sein Bild wieder."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Daumenprobe",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     1,
+     3,
+     4
+    ],
+    "lehrer": "Spielt jetzt die beste Zuhörerin: Das Kind vom Anfang erzählt noch einmal, alle hören mit. Fragt: „Was war anders?“\nLässt jedes Kind einen Klebepunkt auf das Häufchen setzen, das ihm in der Gruppe am meisten geholfen hat.\nKlebt je Häufchen ein bis zwei Bilder auf das Plakat und spricht den Regelsatz: „Ich schaue dich an. Ich lasse dich ausreden. Ich drehe mich zu dir.“\nLässt mit dem Daumen einschätzen: „Ich habe heute jemanden ausreden lassen.“",
+    "kinder": "Hören dem Kind zu und vergleichen: „Alle haben hingeschaut.“\nKleben ihren Punkt, einige sagen: „Mir hat geholfen, dass alle still waren.“\nSprechen die drei Sätze mit und zeigen die Geste dazu.\nZeigen Daumen hoch, quer oder runter.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "3 Häufchen Zeichnungen, 24 Klebepunkte, Plakat"
+     }
+    ],
+    "kommentar": "Die Wiederholung der Anfangsszene zeigt den Unterschied am selben Kind. Das Plakat sichert drei Regeln in Bild und Satz.",
+    "kommentarAp": "Das Kind vom Anfang erlebt nun echtes Zuhören und wird damit für seinen Mut belohnt."
+   }
+  ],
+  "material": "Für vorn: eine Tasche zum Kramen\n12 halbe A4-Blätter, Buntstifte\n2 große Bildkarten, gut sichtbar aufgehängt: ein Auge (Text darunter: Ich schaue dich an), ein geschlossener Mund (Ich lasse dich ausreden)\n4 Redesteine (glatter Stein oder Muschel), 4 Wächterkarten A5: vorne ein Auge, hinten ein Mund\nPlakatpapier mit der Überschrift „So hören wir zu“, 24 Klebepunkte, Klebstoff\nTimer",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Zuhören kann man sehen, und wer spricht, merkt den Unterschied.\n– Es geht um die Stufe vor dem Antworten: Blick, Körper, ausreden lassen. Anknüpfen und Meinung begründen kommen später.\n– Blickkontakt ist nicht in jeder Familie und für jedes Kind gleich angenehm. Die Regel heißt daher auch: Ich drehe mich zu dir. Niemand wird zum Anschauen gedrängt.\n\nDie schlechte Zuhörerin\n– Vorher mit dem Kind absprechen und kurz halten. Nie ein Kind die schlechte Rolle spielen lassen.\n– Spielt ein Mann die Rolle, heißt sie „der schlechteste Zuhörer der Welt“.\n– Falls kein Kind vorn erzählen möchte, erzählt eine zweite erwachsene Person oder die Lehrkraft erzählt einer Handpuppe, die kramt.\n\nErzählfrage und Nachfragen\n– Frage: Du darfst einen Tag lang ein Tier sein. Welches und warum?\n– Zweite Runde: Wo würde dein Tier wohnen?\n– Nachfragen für die Erweitert-Kinder: „Du möchtest ein … sein.“ oder „Meinst du, weil …?“\n\nDifferenzierung\n– Basis: zuhören, mit Körper oder Bildkarte rückmelden, Erzählen freiwillig, auch mit einem Wort oder einer Geste.\n– Erweitert: einen Satz wiedergeben und nachfragen, beim Plakat mit Satzanfang begründen.\n– Kind, das stottert: Alle warten ab, die Lehrkraft hält den Blick und geht auf den Inhalt ein. Kind, das poltert: ruhig nachfragen statt zu tun, als habe man verstanden. Kind, das in der Schule schweigt: nie zum Sprechen drängen, es zeigt auf sein Tier oder zeichnet es.\n\nWenn die Zeit knapp wird\n– Die Zeichnung als Strichbild in drei Minuten. Die zweite Erzählfrage entfällt.",
+  "sachanalyse": "Zuhören im Gespräch\n– Blickkontakt und das Einhalten des Sprecherwechsels gehören zu den Gesprächsregeln [[sks 38]]\n– Zuhörverhalten lässt sich üben, indem der Eindruck beim Sprechenden bewusst gemacht und über verschiedenes Zuhören nachgedacht wird [[sks 65]]\n– Gemeinsam ausgehandelte Regeln können vor dem Kreisgespräch wiederholt werden [[sks 65]]\n– Als Kompetenz für Klasse 1/2 gilt, sich an Gesprächen zu beteiligen und gemeinsam entwickelte Regeln einzuhalten [[sks 14]]\n– Ein Redestein unterstützt den Wechsel zwischen den Sprechenden [[sks 65]]\nKinder, denen Gespräche schwerfallen\n– Ein stotterndes Kind wird nicht unterbrochen, man hält den Blickkontakt und geht anerkennend auf den Inhalt ein [[sks 82]]\n– Ein Kind mit selektivem Mutismus wird nie zum Sprechen gezwungen und bekommt andere Wege, sich mitzuteilen [[sks 83]]\n– Bei mehrsprachigen Kindern kann das Gesprächsverhalten von Konventionen der Herkunftssprache geprägt sein [[sks 12]]\nEntwicklung\n– Beim Sprecherwechsel zeigen manche Kinder ab Schuleintritt Probleme [[sks 11]]",
+  "lernvoraussetzungen": "Die Kinder sitzen für eine kurze Zeit im Kreis und erzählen von Alltäglichem. Regeln wie sich melden sind ihnen schon begegnet, das Zuhören selbst wurde noch nicht als sichtbares Tun besprochen. Sie spielen gern kurze Szenen und zeichnen Menschen als einfache Figuren.",
+  "lv": {
+   "vw": [
+    {
+     "t": "einem anderen Kind für etwa eine Minute zuhören",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "eine einfache Szene stumm darstellen und einfrieren",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "Beobachtetes mit Wörtern oder Gesten benennen",
+     "kb": "sach",
+     "tz": [
+      1,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Zuhören heißt nur leise sein."
+    },
+    {
+     "t": "Der Sprecherwechsel fällt schwer, Kinder reden hinein.",
+     "b": [
+      "sks",
+      "11"
+     ]
+    },
+    {
+     "t": "Wer nicht angeschaut wird, fühlt sich nicht gehört, sagt das aber nicht."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Zuhören ohne Erzählpflicht für zurückhaltende Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Nachfrage-Auftrag für sprachstarke Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Bildkarten Auge und Mund als Sprachstütze",
+     "art": "sprache"
+    },
+    {
+     "t": "Vorspiel mit einem Kind absprechen und Gruppen vorher festlegen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können am Vorspiel der schlechten Zuhörerin mit eigenen Worten oder durch Vormachen störendes Zuhörverhalten benennen.",
+   "Die Schülerinnen und Schüler können im Standbild zu zweit für andere erkennbar gutes Zuhören darstellen.",
+   "Die Schülerinnen und Schüler können in der Erzählrunde mit dem Redestein bis zum letzten Wort ein anderes Kind ausreden lassen.",
+   "Die Schülerinnen und Schüler können nach der Erzählrunde anhand eines Beispiels aus der eigenen Gruppe eine Zuhörregel für das Plakat auswählen."
+  ]
+ },
+ "blaetter": []
+}

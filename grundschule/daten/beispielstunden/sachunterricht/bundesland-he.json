@@ -1,0 +1,339 @@
+{
+ "thema": "sachunterricht/bundesland-he",
+ "titel": "Die größte Stadt ist nicht die Hauptstadt: Orte in Hessen",
+ "kurz": "Die Kinder suchen Städte auf der Hessenkarte, beschreiben ihre Lage mit Himmelsrichtungen und unterscheiden Hauptstadt und größte Stadt.",
+ "klasse": "3",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Die Lage von Städten in Hessen beschreiben und räumliche Bezugspunkte miteinander in Beziehung setzen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "pr-geo-dah4",
+    "t": "räumliche Bezugspunkte und Dimensionen miteinander in Beziehung setzen (Wohnort, Kreis/ Region, Bundesland, Deutschland/ Österreich/ Schweiz, Europa, Kontinente, Erde) sowie räumliche Proportionen ansatzweise einordnen"
+   }
+  },
+  "kinderziel": "Heute finden wir Städte in Hessen und sagen, wo sie zueinander liegen.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Hilfe einer Hessenkarte oder eines Atlas",
+     "mass": "richtig",
+     "inhalt": "den nummerierten Punkten die Städtenamen",
+     "op": "zuordnen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit Frankfurt, Kassel und Darmstadt als ersten drei Städten und einem Partnerkind",
+     "erw": "mit allen sechs Städten und einer weiteren Stadt, die selbst eingetragen wird"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "anhand der ausgefüllten Karte",
+     "mass": "mit Himmelsrichtungen",
+     "inhalt": "die Lage zweier Städte zueinander",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit einer Windrose neben der Karte und dem Wortspeicher",
+     "erw": "mit Zwischenrichtungen und eigenen Ortsrätseln"
+    },
+    "quelle": {
+     "id": "pr-geo-dah4",
+     "t": "räumliche Bezugspunkte und Dimensionen miteinander in Beziehung setzen (Wohnort, Kreis/ Region, Bundesland, Deutschland/ Österreich/ Schweiz, Europa, Kontinente, Erde) sowie räumliche Proportionen ansatzweise einordnen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Beispiel von Wiesbaden und Frankfurt",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "dass die größte Stadt nicht die Landeshauptstadt sein muss"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit den Satzanfängen „Die größte Stadt ist …“ und „Die Landeshauptstadt ist …“",
+     "erw": "mit der Begründung, warum man von der Größe nicht auf die Hauptstadt schließen kann"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Hängt die große Hessenkarte auf und legt die Wortkarten „Wiesbaden“ und „Frankfurt“ davor.\nFragt: „Was tippst du: Welche Stadt ist die Landeshauptstadt?“ Lässt die Kinder sich zu einer Karte stellen.\nLöst noch nicht auf.\nBittet: „Klebe einen Punkt auf einen Ort in Hessen, den du kennst.“",
+    "kinder": "Tippen und begründen, zum Beispiel „Frankfurt, weil es so groß ist“.\nKleben ihren Punkt, mit Hilfe, wenn sie den Ort nicht finden.\nSehen, dass zwischen den Punkten viel Unbekanntes liegt.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "große Hessenkarte, zwei Wortkarten, Klebepunkte"
+     },
+     {
+      "typ": "thema",
+      "ref": "sachunterricht/bundesland-he?abschnitt=ideen",
+      "name": "Idee „Hauptstadt oder größte Stadt?“"
+     }
+    ],
+    "kommentar": "Die Vermutung wird offen gehalten und später selbst geprüft. Die Punkte zeigen die einzelnen Ortsinseln, die Kinder mitbringen [[adaerde18 224]]."
+   },
+   {
+    "phase": "Erarbeitung",
+    "min": 20,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Teilt das Blatt aus und zeigt, wie man eine Stadt auf der großen Karte oder im Atlas sucht und mit der Nummer auf dem Blatt vergleicht.\nFragt beim Herumgehen: „Liegt Kassel weiter oben oder unten als Fulda? Welche Himmelsrichtung ist das?“\nGibt bei Bedarf die Windrose.",
+    "kinder": "Suchen die sechs Städte im Atlas und schreiben die Namen zu den Nummern.\nSetzen danach die Himmelsrichtungen in die Lagesätze ein.\nWer fertig ist, beantwortet die Frage zu Ben oder schreibt ein Ortsrätsel.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar ein Atlas mit einer Karte von Hessen"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Erst die Orte finden, dann ihre Lage zueinander sagen: So verbinden sich die einzelnen Orte zu einem Bild. Die Lagesätze üben die Himmelsrichtungen an echten Städten.",
+    "auftrag": [
+     "17 Minuten",
+     "Schreibt die Städte zu den Nummern und setzt die Richtungen ein.",
+     "Zu zweit mit einem Atlas",
+     "Städteliste auf dem Blatt, Windrose an der Tafel",
+     "Fertig, wenn Karte und Lagesätze ausgefüllt sind.",
+     "Vergleicht eure Karte mit der Lösungskarte am Lehrertisch.",
+     "Blatt „Städte in Hessen“"
+    ]
+   },
+   {
+    "phase": "Sicherung",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Lernspiel"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Projiziert die Lösung und lässt Ortsrätsel stellen: „Ich liege südlich von Frankfurt. Wer bin ich?“\nLöst den Tipp vom Anfang auf, indem die Kinder den Satz zu Ben vorlesen.\nErgänzt: Frankfurt ist die größte Stadt, Landeshauptstadt ist Wiesbaden.",
+    "kinder": "Lösen die Rätsel und zeigen die Stadt auf der Karte.\nBerichtigen ihren Tipp, zum Beispiel „Wiesbaden ist die Landeshauptstadt, obwohl Frankfurt größer ist“.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "große Hessenkarte"
+     }
+    ],
+    "kommentar": "Die Rätsel wenden die Richtungswörter mündlich an. Die typische Verwechslung wird am eigenen Tipp aufgelöst [[hlt24]]."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 7,
+    "soz": [
+     "kl",
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Fragt: „Welcher Ort ist für dich heute neu auf der Karte?“\nLässt mit dem Daumen einschätzen: „Ich weiß, welche Stadt die Landeshauptstadt ist.“\nKündigt an, die Karte in einigen Wochen noch einmal auszufüllen.",
+    "kinder": "Nennen einen Ort und zeigen ihn.\nSchätzen sich mit dem Daumen ein.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "große Hessenkarte mit den Klebepunkten"
+     }
+    ],
+    "kommentar": "Die spätere Wiederholung ist geplant, weil Lage und Entfernung sicherer werden, wenn solche Aufgaben mehrmals gelöst werden [[adaerde18 224–225]]."
+   }
+  ],
+  "material": "Große Wandkarte von Hessen, zwei Wortkarten „Wiesbaden“ und „Frankfurt“, Klebepunkte\nJe Paar: ein Atlas mit einer Karte von Hessen, das Blatt „Städte in Hessen“\nWindrose an der Tafel, Lösungskarte am Lehrertisch, Timer",
+  "notizen": "Didaktischer Schwerpunkt\n– Orte verbinden statt nur Namen lernen: Lage beschreiben mit Himmelsrichtungen.\n– Landschaften, Welterbe und Politik folgen in eigenen Stunden.\n\nDifferenzierung\n– Basis: mit drei Städten beginnen, Windrose und Partnerkind, Satzanfänge.\n– Erweitert: eigene Ortsrätsel, Zwischenrichtungen, weitere Stadt eintragen.\n– Sprache: nördlich, südlich, östlich, westlich mit Pfeil und Beispiel an die Tafel.\n– Zugewanderte Kinder und Kinder mit Familie außerhalb Hessens dürfen ihren Ort benennen und seine Richtung zeigen.\n\nWenn die Zeit knapp wird\n– Fulda und Marburg entfallen, die Frage zu Ben wird mündlich in der Sicherung geklärt.",
+  "sachanalyse": "Städte und Lage\n– Landeshauptstadt ist Wiesbaden, größte Stadt ist Frankfurt am Main, danach folgen Wiesbaden, Kassel, Darmstadt und Offenbach [[hlt24]]\n– Weitere Städte sind zum Beispiel Fulda [[hesist 16]]\n– Auch Gießen gehört zu den Städten in Hessen [[hesist 64–65]]\n– Die größte Stadt wird leicht für die Hauptstadt gehalten [[hlt24]]\n\nHessen im Überblick\n– Hessen liegt in der Mitte Deutschlands und hat rund 6,3 Millionen Einwohner [[khp26]]\n– Nachbarländer sind Niedersachsen, Nordrhein-Westfalen, Rheinland-Pfalz, Baden-Württemberg, Bayern und Thüringen [[khp26]]\n– Höchster Berg ist die Wasserkuppe (950 m) in der Rhön [[tihe20]]\n\nVorstellungen der Kinder\n– Kinder kennen einzelne Orte, etwa von Ausflügen, aber oft nicht ihre Lage zueinander [[adaerde18 224]]\n– Lage und Entfernung werden sicherer, wenn solche Aufgaben mehrmals gelöst werden [[adaerde18 224–225]]",
+  "lernvoraussetzungen": "Die Kinder kennen die vier Himmelsrichtungen und wissen, dass auf Karten meist Norden oben liegt. Sie haben schon Orte auf einer Karte gesucht. Ortskenntnisse in Hessen sind sehr unterschiedlich.",
+  "lv": {
+   "vw": [
+    {
+     "t": "die vier Himmelsrichtungen auf einer Karte wiederfinden",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "einen Namen auf einer Karte oder im Atlas suchen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "zu zweit abwechselnd suchen und prüfen",
+     "kb": "selbst",
+     "tz": [
+      1,
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Die größte Stadt ist auch die Hauptstadt."
+    },
+    {
+     "t": "Kinder kennen einzelne Orte, aber nicht, wie sie zueinander liegen.",
+     "b": [
+      "adaerde18",
+      "224"
+     ]
+    },
+    {
+     "t": "„Norden“ wird mit „oben im Zimmer“ verwechselt."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Windrose und Partnerkind für unsichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Ortsrätsel und zusätzliche Stadt für schnelle Paare",
+     "art": "diff"
+    },
+    {
+     "t": "Richtungswörter mit Satzmuster „… liegt südlich von …“ sichtbar machen",
+     "art": "sprache"
+    },
+    {
+     "t": "Atlanten und eine Lösungskarte bereitlegen",
+     "art": "material"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann mit Hilfe einer Hessenkarte oder eines Atlas richtig den nummerierten Punkten die Städtenamen zuordnen.",
+   "Der Schüler kann anhand der ausgefüllten Karte mit Himmelsrichtungen die Lage zweier Städte zueinander beschreiben.",
+   "Der Schüler kann am Beispiel von Wiesbaden und Frankfurt mit eigenen Worten erklären, dass die größte Stadt nicht die Landeshauptstadt sein muss."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Städte in Hessen",
+   "s": {
+    "titel": "Städte in Hessen",
+    "groesse": 13
+   },
+   "bs": [
+    {
+     "anw": "Suche die Städte im Atlas. Schreibe ihre Namen zu den Nummern.",
+     "bildart": "eigen",
+     "pkte": "Frankfurt | 42.8 | 64.5\nKassel | 60.7 | 23\nDarmstadt | 42.1 | 72.8\nGießen | 42.7 | 48.2\nMarburg | 44.7 | 40.4\nFulda | 64.7 | 49.2",
+     "modus": "nummern",
+     "ratio": 1,
+     "typ": "beschriften",
+     "src": "bilder/sachunterricht/bundesland-he.svg",
+     "lin": "4"
+    },
+    {
+     "text": "**Diese Städte suchst du:** Darmstadt, Frankfurt, Fulda, Gießen, Kassel, Marburg",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Setze die Himmelsrichtung ein.",
+     "text": "Kassel liegt [nördlich] von Fulda. Darmstadt liegt [südlich] von Frankfurt. Frankfurt liegt [östlich] von Wiesbaden. Gießen liegt [westlich] von Fulda.",
+     "speicher": true,
+     "laenge": "gleich",
+     "reihe": [
+      3,
+      0,
+      2,
+      1
+     ],
+     "extra": false,
+     "extraAnz": 3,
+     "extraText": "",
+     "gsgl": "",
+     "lzahl": 4,
+     "typ": "lueckentext"
+    },
+    {
+     "anw": "Ben sagt: „Frankfurt ist am größten. Also ist es die Landeshauptstadt.“ Stimmt das? Erkläre.",
+     "loesung": "Nein. Frankfurt ist die größte Stadt, aber die Landeshauptstadt ist Wiesbaden.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "4",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

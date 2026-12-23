@@ -1,0 +1,406 @@
+{
+ "thema": "werken/holz-baum-brett",
+ "titel": "Warum klemmt die Schublade? Holz bewegt sich noch",
+ "kurz": "Die Kinder lassen Furnier sich wölben, prüfen nasse Klötzchen im Pappschlitz und erklären in einem kurzen Film, warum Holz klemmen kann.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Beobachtungen zum Quellen und Schwinden von Holz beispielhaft erläutern",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th10-we-10",
+    "t": "Beobachtungen zum Quellen und Schwinden beispielhaft erläutern"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, warum eine Schublade aus Holz klemmen kann.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am einseitig befeuchteten Furnierblatt",
+     "mass": "im Vergleich mit dem trockenen Blatt",
+     "inhalt": "die Veränderung des Holzes",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit den drei Bildkarten in der richtigen Reihenfolge und je einem Satz",
+     "erw": "mit dem Vergleich zum Sperrholzstreifen"
+    },
+    "daw": "erkunden"
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Klötzchen im Pappschlitz",
+     "mass": "mit Bezug auf die eigene Beobachtung",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum eine Holzschublade klemmen kann"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Die Schublade klemmt, weil …“ und den Wörtern nass und größer",
+     "erw": "mit den Wörtern quellen und schwinden, auch für das Wiedertrocknen"
+    },
+    "daw": "erkunden",
+    "quelle": {
+     "id": "th10-we-10",
+     "t": "Beobachtungen zum Quellen und Schwinden beispielhaft erläutern"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in einem kurzen Film",
+     "mass": "in der Reihenfolge Rätsel, Versuch, Erklärung und Tipp",
+     "inhalt": "das Holzrätsel",
+     "op": "darstellen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit einer eigenen Szene: die Bildkarten zeigen und je Karte einen Satz sprechen",
+     "erw": "mit der Erklärszene in eigenen Worten"
+    },
+    "daw": "praesentieren",
+    "quelle": {
+     "id": "th26-we-9",
+     "t": "Ideen gemeinsam entwickeln und arbeitsteilig organisieren"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "für ein neues Möbelstück",
+     "mass": "mit Bezug auf den Versuch",
+     "inhalt": "einen Tipp für Lagerung und Einbau",
+     "op": "begründen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzmuster „Lagere Holz trocken, weil …“",
+     "erw": "mit einem Tipp zum Einbau und zum Vergleich mit Sperrholz"
+    },
+    "daw": "praesentieren",
+    "quelle": {
+     "id": "th10-we-10",
+     "t": "zweckdienliche Maßnahmen zur Verhinderung von schädigenden Umwelteinflüssen auf das Material Holz beschreiben"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Der Schubladenfall",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Erzählen",
+     "Brainstorming"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Stellt eine Holzschublade (oder ein Holzkästchen mit Schiebedeckel) in die Mitte.\nErzählt „Die Kiste von Tante Aylin“ (Text in den Notizen).\nFragt: „Niemand hat etwas verbogen oder hineingestopft. Was kann passiert sein?“\nSchreibt alle Vermutungen an, ohne sie zu bewerten.\nLenkt auf den Keller: „Was ist dort anders als im Zimmer?“",
+    "kinder": "Ziehen die Schublade auf und zu.\nHören die Geschichte.\nVermuten: „Sie ist krumm geworden.“ „Im Keller ist es feucht.“ „Das Holz ist dicker geworden.“\nEinigen sich auf die Forscherfrage: Was macht Wasser mit Holz?",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "eine Holzschublade oder ein Kästchen mit Schiebedeckel"
+     }
+    ],
+    "kommentar": "Der Fall gibt den Versuchen einen Zweck: Am Ende muss die Schublade erklärt werden. Die Vermutungen bleiben sichtbar und werden später geprüft."
+   },
+   {
+    "phase": "Versuch 1: Das Blatt biegt sich",
+    "min": 15,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch",
+     "Beobachten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Bildet 6 Gruppen zu 4 mit den Ämtern Wasser, Kamera, Sprechen, Prüfen.\nVerteilt je Gruppe zwei Furnierstreifen, einen feuchten Schwamm, ein Tablett, 3 Bildkarten; an das Amt Prüfen auch einen Sperrholzstreifen.\nZeigt: „Nur eine Seite eines Streifens betupfen. Der andere bleibt trocken. Legt beide mit der gleichen Seite nach oben nebeneinander.“\nFragt nach 3 Minuten: „Was macht die nasse Seite? In welche Richtung biegt sich das Blatt? Wie liegen die Linien im Holz dazu?“\nLässt jede Phase fotografieren: vorher, beim Befeuchten, danach.",
+    "kinder": "Verteilen die Ämter.\nBetupfen einen Streifen auf der Oberseite, lassen den anderen trocken.\nBeschreiben: „Die Ränder gehen runter.“ „Das trockene Blatt bleibt flach.“\nBasis: legt die drei Bildkarten in die Reihenfolge und sagt je einen Satz.\nErweitert (Prüfen): befeuchtet den Sperrholzstreifen ebenso und vergleicht.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Furnierstreifen, Schwämme, Tabletts, Bildkarten, Sperrholzstreifen"
+     },
+     {
+      "typ": "werkz",
+      "ref": "arbeit",
+      "name": "Arbeitssymbole"
+     }
+    ],
+    "kommentar": "Das dünne Furnier zeigt in wenigen Minuten, was bei dickem Holz lange dauert. Der trockene Streifen macht den Vergleich fair.",
+    "auftrag": [
+     "12 Minuten",
+     "Befeuchtet einen Streifen nur einseitig und vergleicht ihn mit dem trockenen.",
+     "Vierergruppe mit Ämtern",
+     "Bildkarten, Nachfragen der Lehrkraft",
+     "Fertig, wenn jedes Kind die Veränderung in einem Satz sagen kann.",
+     "Vergleich mit dem trockenen Streifen",
+     "Furnierversuch mit Fotos"
+    ]
+   },
+   {
+    "phase": "Versuch 2: Passt es noch?",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch",
+     "Vormachen"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Zeigt zwei gleich zugeschnittene Klötzchen: eines lag trocken, eines seit gestern im Wasser.\nVerteilt je Gruppe beide Klötzchen, den Pappschlitz, ein Lineal und ein Tuch.\nSagt: „Erst vermuten, dann schieben. Nicht mit Gewalt drücken. Haltet das Klötzchen so, dass der Pfeil oben ist.“\nFragt: „Messt beide quer zur Maserung. Was ist der Unterschied?“",
+    "kinder": "Vermuten, welches durchpasst.\nTupfen das nasse Klötzchen ab und schieben beide nacheinander an den Schlitz.\nBeobachten: „Das trockene rutscht durch, das nasse bleibt hängen.“\nMessen beide Breiten in Millimetern und sagen den Unterschied.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 trockenes und 1 gewässertes Klötzchen, 1 Pappschlitz, Lineal, Tuch"
+     }
+    ],
+    "kommentar": "Der Schlitz ist ein Modell der Schublade. Die Kinder sehen die Größenänderung nicht nur, sie spüren, dass sie zum Klemmen reicht.",
+    "auftrag": [
+     "8 Minuten",
+     "Prüft, welches Klötzchen noch durch den Schlitz passt, und messt nach.",
+     "Vierergruppe",
+     "Pfeil auf dem Klötzchen zeigt die Messrichtung",
+     "Fertig, wenn Vermutung, Probe und zwei Messwerte genannt sind.",
+     "Ein zweites Kind misst nach.",
+     "Klötzchenprobe"
+    ]
+   },
+   {
+    "phase": "Erklärung sichern",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Sammelt: „Was habt ihr beim Blatt gesehen, was beim Klötzchen?“\nFührt die Fachwörter ein: „Holz quillt, wenn es Wasser aufnimmt. Es schwindet, wenn es trocknet.“\nErklärt das Biegen: „Die nasse Seite wird breiter, die trockene nicht. Darum wölbt sich das Blatt.“\nFragt: „Warum klemmt also Tante Aylins Schublade?“\nFragt: „Was hätte geholfen?“ und hält Tipps fest.",
+    "kinder": "Berichten aus den Gruppen.\nSprechen die Wörter quellen und schwinden mit einer Handbewegung: Hände auseinander, Hände zusammen.\nErklären: „Im feuchten Keller ist das Holz gequollen. Darum ist die Schublade jetzt zu dick.“\nNennen Tipps: „Trocken lagern.“ „Trockenes Holz verbauen.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafelbild (siehe Notizen)"
+     }
+    ],
+    "kommentar": "Erst nach beiden Versuchen kommen die Fachwörter, so haben sie etwas, woran sie hängen. Die Erklärung wird gemeinsam geprüft, bevor gefilmt wird, damit keine falsche Erklärung im Film landet."
+   },
+   {
+    "phase": "Filmen: Unser Holzrätsel",
+    "min": 23,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Präsentation"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Verteilt je Gruppe eine Drehkarte mit vier Szenen (siehe Notizen) und ein Tablet.\nRegel: „Nur Hände und Material kommen ins Bild, keine Gesichter.“\nGibt 7 Minuten zum Absprechen und Proben, dann wird gedreht. Ein dritter, trockener Furnierstreifen ist für den Film.\nGeht herum: „Wo sagt ihr, warum das passiert?“\nRuft 4 Minuten vor Schluss zum Aufräumen.",
+    "kinder": "Verteilen die Szenen: Jedes Kind spricht eine.\nProben einmal mit den Händen.\nFilmen höchstens 1 Minute: Rätsel, Versuch, Erklärung, Tipp.\nBasis spricht die Versuchsszene zu den drei Bildkarten, Erweitert die Erklärung mit dem Sperrholzvergleich.\nTrocknen die Plätze ab und legen nasses Material aufs Tablett.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 Tablet, 1 Drehkarte, 1 trockener Furnierstreifen"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Wer erklären will, muss die Ursache in eigenen Worten sagen können. Vier feste Szenen und das Filmen nur der Hände halten die Technik einfach und schützen die Persönlichkeitsrechte.",
+    "auftrag": [
+     "19 Minuten",
+     "Plant, probt und filmt euer Holzrätsel in vier Szenen.",
+     "Vierergruppe, jedes Kind eine Szene",
+     "Drehkarte, Tafelbild, Bildkarten",
+     "Fertig, wenn alle vier Szenen verständlich zu hören sind.",
+     "Gemeinsam einmal ansehen: Kommt das Warum vor?",
+     "Film mit Händen und Material"
+    ]
+   },
+   {
+    "phase": "Filmvorführung",
+    "min": 12,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Präsentation",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Zeigt die 6 Filme nacheinander.\nGibt jeder Zuschauergruppe eine Frage: „Habt ihr gehört, warum das Holz sich verändert?“\nLässt nach jedem Film eine Gruppe antworten und einen Satz loben.",
+    "kinder": "Sehen die Filme.\nHalten eine grüne Karte hoch, wenn das Warum vorkam, sonst eine gelbe.\nSagen: „Gut war, dass ihr quellen gesagt habt.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Beamer oder Tablet am Bildschirm, je Gruppe 1 grüne und 1 gelbe Karte"
+     }
+    ],
+    "kommentar": "Die Prüffrage lenkt den Blick auf die Erklärung statt auf die Kameraführung. Eine gelbe Karte ist ein Hinweis, was die Gruppe mündlich ergänzen kann."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Exit-Ticket"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Holt die Vermutungen vom Anfang: „Welche stimmt? Welche streichen wir?“\nFragt: „Tante Aylin stellt die Kiste wieder ins warme Zimmer. Was wird vermutlich passieren?“\nGibt jedem Kind einen Zettel: „Ein neues Regal aus Holz wird gebaut. Schreibe dazu einen Tipp mit weil.“",
+    "kinder": "Haken ab und streichen.\nVermuten: „Das Holz trocknet und schwindet, dann geht sie vielleicht wieder leichter.“\nSchreiben zum Beispiel: „Lagere Bretter trocken, weil sie sonst quellen.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "24 Zettel"
+     }
+    ],
+    "kommentar": "Die Rückfrage wendet die Einsicht in die Gegenrichtung an. Der Zettel zeigt für jedes Kind, ob es Ursache und Tipp verbinden kann."
+   }
+  ],
+  "material": "1 Holzschublade oder Kästchen mit Schiebedeckel\nJe Gruppe: 3 Streifen Holzfurnier (etwa 15 cm × 5 cm, Maserung längs), 1 Streifen dünnes Sperrholz gleicher Größe, 1 feuchter Schwamm, 1 Tablett, 2 Tücher\nJe Gruppe: 2 Klötzchen aus Fichte oder Kiefer (quer zur Maserung 5 cm, längs 3 cm, 2 cm dick), 1 Pappschlitz aus Graupappe, 1 Lineal\nJe Gruppe: 3 Bildkarten (flaches Blatt; Schwamm betupft eine Seite; gebogenes Blatt), 1 Drehkarte, 1 Tablet, 1 grüne und 1 gelbe Karte\nBasis: Bildkarten und Satzmuster. Erweitert: Sperrholzstreifen und Erklärszene\n24 Zettel, Tafel, Beamer\nAm Vortag: 6 Klötzchen ins Wasser legen (beschweren), 6 trocken lassen; alle mit Pfeil quer zur Maserung markieren",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine Ursache: Holz nimmt Wasser auf und quillt, beim Trocknen schwindet es. Darum soll es trocken verbaut und gelagert werden.\n– Zwei Versuche zeigen dasselbe an dünnem und dickem Holz. Der Film zwingt zum Erklären.\n\nText zum Vorlesen: Die Kiste von Tante Aylin\n– „Tante Aylin hat eine alte Holzkiste mit einer Schublade. Im Frühling ging die Schublade ganz leicht auf. Dann zog Tante Aylin um. Den ganzen Sommer stand die Kiste in einem feuchten Keller. Gestern wollte Tante Aylin ihre Knöpfe holen. Sie zog und zog. Die Schublade klemmte.“\n\nVorher ausprobieren\n– Furnier: Einseitig betupft muss es sich innerhalb von drei Minuten sichtbar wölben. Auch den Sperrholzstreifen testen und merken, was er tut.\n– Klötzchen: Nach der Nacht im Wasser darf das nasse nicht mehr durch den Schlitz passen, das trockene muss locker durchgehen.\n– Schlitz: In Graupappe genau so weit schneiden, dass das trockene Klötzchen etwa einen halben Millimeter Luft hat. Ränder mit Klebeband verstärken.\n– Reicht der Unterschied nicht: länger wässern oder breitere Klötzchen nehmen.\n\nTafelbild\n– Überschrift: Warum klemmt die Schublade?\n– Holz nimmt Wasser auf: Es quillt und wird breiter.\n– Holz trocknet: Es schwindet und wird schmaler.\n– Tipp: Holz trocken lagern und trocken verbauen.\n\nDrehkarte (6 Stück)\n– Szene 1 Rätsel: Die Hand zieht an einer Schublade oder am Klötzchen im Schlitz. „Warum klemmt das?“\n– Szene 2 Versuch: Furnier oder Klötzchen zeigen.\n– Szene 3 Erklärung: „Das passiert, weil …“\n– Szene 4 Tipp: „Unser Tipp: …, weil …“\n\nDifferenzierung\n– Basis: drei Bildkarten ordnen, je Karte einen Satz sprechen. Im Film die Versuchsszene.\n– Erweitert: Sperrholzstreifen prüfen und erklären, was die Lagen mit verdrehter Faserrichtung bewirken könnten: Sie halten sich gegenseitig fest. Im Film die Erklärszene.\n– Die übrigen Kinder übernehmen Rätsel und Tipp.\n– Früher fertig: eine Fotogeschichte mit drei Bildern oder weitere Orte nennen, an denen Holz nass wird.\n– Ohne Tablets: Die Gruppen führen ihre vier Szenen direkt vor.\n\nSicherheit\n– Keine Klinge in Kinderhand: Furnier, Klötzchen und Schlitz sind fertig zugeschnitten.\n– Furnier splittert leicht: nicht knicken, Kanten vorher prüfen.\n– Wasser nur auf dem Tablett, Tablets stehen trocken daneben. Nasse Stellen am Boden gleich wischen.\n– Filmen nur Hände und Material, die Aufnahmen nach Vorgabe der Schule löschen.\n\nWenn die Zeit knapp wird\n– Statt Film eine Fotogeschichte mit vier Bildern.\n– Nur drei Filme zeigen, die anderen in der nächsten Stunde.",
+  "sachanalyse": "Holz arbeitet\n– Beim Trocknen schrumpft Holz, bei Nässe quillt es wieder [[wb 20]]\n– Quellen und Schwinden ist unterhalb des Fasersättigungspunkts möglich, bei den meisten Holzarten um 30 % Holzfeuchte [[urwfho]]\n– Klimaschwankungen führen im Außenbereich zu Rissen, Krümmungen und Verdrehungen [[urwfho]]\n– Holz soll trocken verbaut werden [[urwfho]]\nWerkstoff und Formen\n– Furniersperrholz besteht aus mehreren Lagen Schälfurnier, deren Faserrichtung lagenweise um 90° verdreht ist [[urwfho]]\n– Ein Brett ist 8 bis 40 mm stark und 80 bis 300 mm breit [[urwfho]]\n– Für den Werkunterricht sind vor allem Schnittholz und Furniersperrholz von Bedeutung [[urwfho]]\n– Auch Reste werden genutzt, Rinde, Späne und Sägemehl stecken zum Beispiel in Spanplatten [[wb 39]]",
+  "lernvoraussetzungen": "Die Kinder kennen Holz als Material für Möbel und Spielzeug und haben erlebt, dass etwas klemmt. Sie können in Gruppen Ämter übernehmen und ein Tablet zum Fotografieren benutzen. Ein Ergebnis vor anderen zu erklären, ist für manche noch ungewohnt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "eine Beobachtung in einem Satz beschreiben",
+     "kb": "methode",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "wissen, dass Holz von Bäumen stammt",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "ein Tablet zum Filmen halten und starten",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "in der Gruppe Aufgaben absprechen",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Ein fertiges Brett verändert sich nicht mehr.",
+     "b": [
+      "wb",
+      "20"
+     ]
+    },
+    {
+     "t": "Die Schublade klemmt, weil jemand sie verbogen oder zu voll gemacht hat."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Basis mit Bildkarten und Versuchsszene, Erweitert mit Sperrholzvergleich und Erklärszene",
+     "art": "diff"
+    },
+    {
+     "t": "Satzmuster zum Erklären und zum Tipp",
+     "art": "diff"
+    },
+    {
+     "t": "quellen und schwinden mit Handbewegung einführen",
+     "art": "sprache"
+    },
+    {
+     "t": "Klötzchen am Vortag wässern, Schlitze und Furnier vorbereiten und testen",
+     "art": "orga"
+    },
+    {
+     "t": "Einverständnis für Filmaufnahmen prüfen, nur Hände filmen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können am einseitig befeuchteten Furnierblatt im Vergleich mit dem trockenen Blatt die Veränderung des Holzes beschreiben.",
+   "Die Schülerinnen und Schüler können am Klötzchen im Pappschlitz mit Bezug auf die eigene Beobachtung erklären, warum eine Holzschublade klemmen kann.",
+   "Die Schülerinnen und Schüler können in einem kurzen Film in der Reihenfolge Rätsel, Versuch, Erklärung und Tipp das Holzrätsel darstellen.",
+   "Die Schülerinnen und Schüler können für ein neues Möbelstück mit Bezug auf den Versuch einen Tipp für Lagerung und Einbau begründen."
+  ]
+ },
+ "blaetter": []
+}

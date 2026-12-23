@@ -1,0 +1,440 @@
+{
+ "thema": "sachunterricht/muell",
+ "titel": "Wohin damit? Mülldetektive sehen genau hin",
+ "kurz": "Die Kinder sortieren sauberen Abfall, begründen die Wahl der Tonne mit Material und Verpackung und lösen knifflige Fälle wie Kassenzettel und Trinkglas.",
+ "klasse": "2",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Sich über die Wertstofftrennung informieren und Abfall begründet den Sammelbehältern zuordnen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-9",
+    "t": "sich über Wertstofftrennung informieren"
+   }
+  },
+  "kinderziel": "Heute finden wir heraus, welcher Müll in welche Tonne gehört und warum.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Hilfe der Tonnenschilder",
+     "mass": "richtig",
+     "inhalt": "saubere Abfälle aus dem Müllsack den Sammelbehältern",
+     "op": "zuordnen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit sechs Gegenständen und Bildschildern an jeder Tonne",
+     "erw": "mit allen Gegenständen und einem eigenen Beispiel von zu Hause"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "im Partnergespräch",
+     "mass": "mit dem Material und der Art der Verpackung",
+     "inhalt": "die Wahl der Tonne",
+     "op": "begründen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Das gehört dorthin, weil es aus … ist.“",
+     "erw": "mit der Unterscheidung zwischen Verpackung und anderem Gegenstand"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Beispiel des kaputten Trinkglases",
+     "mass": "in eigenen Worten",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum es nicht in den Glascontainer gehört"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Vergleich Marmeladenglas und Trinkglas zum Anfassen",
+     "erw": "mit einem weiteren kniffligen Fall wie Kassenzettel oder Batterie"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Blick auf die eigene Frühstückspause",
+     "mass": "konkret",
+     "inhalt": "eine Idee zur Vermeidung von Verpackungsmüll",
+     "op": "nennen"
+    },
+    "th": [
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit zwei Bildern zur Auswahl (Brotdose, Trinkflasche)",
+     "erw": "mit einer Begründung, warum Vermeiden besser ist als Trennen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Kippt einen Sack mit sauberem Klassenabfall auf eine Decke und wartet.\nFragt: „Alles in eine Tonne. Ist das eine gute Idee?“\nSammelt Meinungen und schreibt die Forscherfrage an: Wohin gehört was und warum?",
+    "kinder": "Betrachten die Gegenstände und benennen, was sie sehen.\nNennen Erfahrungen, zum Beispiel „Bei uns gibt es eine blaue Tonne“.\nLesen die Frage gemeinsam.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Sack mit sauberem, ungefährlichem Abfall, Decke"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel mit der Forscherfrage"
+     }
+    ],
+    "kommentar": "Echter Abfall macht das Problem greifbar und knüpft an das Zuhause der Kinder an. Die Farben der Tonnen können je nach Ort abweichen [[ubamt]], darum wird gefragt, wie es bei den Kindern ist."
+   },
+   {
+    "phase": "Hinführung",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Vormachen"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Legt fünf Schilder aus: Gelbe Tonne, Blaue Tonne, Biotonne, Restmüll, Glascontainer.\nSortiert eine Dose vor und spricht laut: „Das ist eine Verpackung aus Metall, darum gelb.“\nBittet ein Kind, mit einer Zeitung genauso zu begründen.",
+    "kinder": "Schauen zu und wiederholen den Satz.\nEin Kind legt die Zeitung zur Blauen Tonne und begründet: „Sie ist aus Papier.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "fünf Schilder mit Farbe und Bild"
+     },
+     {
+      "typ": "frei",
+      "name": "Dose, Zeitung"
+     }
+    ],
+    "kommentar": "Das laute Vormachen zeigt das Denkmuster: erst fragen, woraus etwas ist und ob es eine Verpackung ist. Damit wird nicht nach dem früheren Inhalt sortiert."
+   },
+   {
+    "phase": "Erarbeitung",
+    "min": 14,
+    "soz": [
+     "ga",
+     "ea"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Gibt jeder Gruppe eine Kiste mit acht sauberen Gegenständen und die kleinen Tonnenschilder.\nGeht herum und fragt: „Woraus ist das? Ist es eine Verpackung?“\nGibt bei Streit den Tipp, zu fühlen und genau hinzusehen.",
+    "kinder": "Legen die Gegenstände zu den Schildern, begründen reihum und kreuzen dann auf dem Sortierblatt an.\nVergleichen zu zweit ihre Kreuze.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe: Kiste mit Zeitung, Apfelrest, Dose, Marmeladenglas, Joghurtbecher, Kassenzettel, Getränkekarton, Pappschachtel"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die Kinder handeln erst am Gegenstand und halten dann fest. Joghurtbecher und Kassenzettel sind bewusst dabei, weil sie oft falsch landen.",
+    "auftrag": [
+     "12 Minuten",
+     "Sortiert erst die Sachen, dann kreuzt an.",
+     "In der Gruppe sortieren, allein ankreuzen",
+     "Schilder an den Tonnen, Satzanfang „… gehört dorthin, weil …“",
+     "Fertig, wenn jede Zeile ein Kreuz hat.",
+     "Vergleicht mit dem Nachbarkind.",
+     "Sortierkiste und Sortierblatt"
+    ]
+   },
+   {
+    "phase": "Sicherung",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Lernspiel",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Erklärt die Ecken: Vier Schilder hängen in den Ecken, das fünfte an der Tafel. Wer meint „in keine Tonne“, geht in die Mitte.\nZeigt nacheinander Kassenzettel, Trinkglas, Getränkekarton und ein Bild einer Batterie. Bittet alle, in die passende Ecke zu gehen und zu begründen.\nKlärt: Kassenzettel in den Restmüll, das Trinkglas ist Geschirr, die Batterie kommt in keine Tonne.\nBittet Schnelle, die Fälle 1 und 2 auf dem Blatt „Knifflige Fälle“ aufzuschreiben.",
+    "kinder": "Stellen sich in die passende Ecke, begründen und ändern bei guten Gründen ihren Platz.\nVergleichen Trinkglas und Marmeladenglas: nur das Marmeladenglas ist eine leere Verpackung.\nWer schnell ist, schreibt die Fälle 1 und 2 auf dem Blatt „Knifflige Fälle“ auf.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "Kassenzettel, Trinkglas, Getränkekarton, Bild einer Batterie"
+     },
+     {
+      "typ": "frei",
+      "name": "Schilder in den Raumecken"
+     }
+    ],
+    "kommentar": "Die Stolperfälle zeigen, dass nicht alles aus Papier in die Blaue Tonne und nicht alles aus Glas in den Glascontainer darf [[ubapo]] [[ubahh]]. Das Bewegen in Ecken entlastet schüchterne Kinder."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl",
+     "ea"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Exit-Ticket"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Zeigt ein Frühstück mit viel Verpackung und fragt: „Wie entsteht hier weniger Müll?“\nLässt jedes Kind seine Idee bei Aufgabe 3 auf das Blatt schreiben oder malen.\nSammelt, was die Klasse morgen ausprobiert.",
+    "kinder": "Nennen Ideen, zum Beispiel Brotdose, Trinkflasche oder Obst ohne Tüte.\nSchreiben oder malen ihre Idee und sagen, was sie morgen ändern.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "Frühstück mit viel Verpackung"
+     }
+    ],
+    "kommentar": "Trennen ist gut, Vermeiden ist noch besser. Die eigene Idee verbindet das Gelernte mit dem Alltag und bereitet die nächste Stunde vor."
+   }
+  ],
+  "material": "Für jede Gruppe eine Kiste mit ausgewaschenen, ungefährlichen Gegenständen: Zeitung, Apfelrest im verschlossenen Glas oder Bild, Konservendose ohne scharfen Rand, Marmeladenglas mit Deckel, Joghurtbecher, Kassenzettel, Getränkekarton, Pappschachtel\nFür die Lehrkraft: Müllsack und Decke, fünf große und je Gruppe fünf kleine Schilder mit Farbe und Bild, Trinkglas, Bild einer Batterie, Frühstück mit Verpackung\nJe Kind: Sortierblatt und Blatt „Knifflige Fälle“, Timer\nVorher klären: Welche Tonnen und Farben gibt es am Schulort?",
+  "notizen": "Didaktischer Schwerpunkt\n– Kern ist das begründete Sortieren: Woraus ist es, und ist es eine Verpackung? Recycling und Upcycling folgen später.\n– Die Farben und die Regeln für die Biotonne sind örtlich verschieden und werden vorher geprüft.\n\nDifferenzierung\n– Basis: sechs Gegenstände, Bildschilder, Satzanfang, Arbeit mit festem Partner.\n– Erweitert: eigenes Beispiel von zu Hause, Stolperfälle begründen, Vermeiden und Trennen vergleichen.\n– Sprache: Die Namen der Tonnen und die Wörter Verpackung, Papier, Glas, Metall hängen mit Bild aus.\n– Sternaufgaben auf dem Blatt „Knifflige Fälle“.\n\nSicherheit\n– Nur saubere Gegenstände ohne scharfe Kanten, keine Scherben, keine Spritzen, keine echten Batterien.\n– Handschuhe anbieten und danach Hände waschen.\n\nWenn die Zeit knapp wird\n– Das Ecken-Spiel wird auf Kassenzettel und Trinkglas gekürzt.\n– Die Idee zur Vermeidung wird als Hausaufgabe aufgeschrieben.",
+  "sachanalyse": "Müll trennen\n– Müll wird getrennt, damit Wertstoffe wiederverwertet werden können; Verpackungen im Restmüll werden meist verbrannt [[ubamt]]\n– Gelbe Tonne oder Gelber Sack: Verpackungen aus Kunststoff, Metall und Verbundstoff wie Joghurtbecher, Dosen und Getränkekartons [[ubamt]]\n– Blaue Tonne: Papier und Pappe [[ubamt]]\n– Biotonne: Obst- und Gemüsereste und Speiseabfälle [[ubasr]]\n– Was genau in die Biotonne darf, regelt jede Gemeinde selbst [[vzbio]]\n– Restmüll ist nur für das, was in keine andere Tonne darf [[ubasr]]\n\nKnifflige Fälle\n– Kassenzettel und Tapeten gehören in den Restmüll [[ubapo]]\n– In den Glascontainer kommen leere Glasverpackungen, nach Farben getrennt [[bmaltg]]\n– Geschirr, Keramik, Spiegel und Fensterglas gehören nicht in den Glascontainer [[ubahh]]\n– Batterien, Elektrogeräte, flüssige Farben und Lacke werden getrennt abgegeben [[ubapo]]\n\nVermeiden und Wiederverwerten\n– Die Reihenfolge lautet: vermeiden, wiederverwenden, recyceln, anders verwerten, beseitigen [[bmugsa]]\n– Vermeiden helfen zum Beispiel Einkaufstasche statt Plastiktüte und Mehrweg statt Einweg [[ubaah]]\n– Aus Altpapier wird wieder Papier, Altglas wird eingeschmolzen und zu neuem Glas [[bfnmue]]\n– Trinkflaschen mit Leitungswasser sind die beste Wahl [[mwt 15]]",
+  "lernvoraussetzungen": "Die Kinder kennen Mülltonnen von zu Hause und aus der Schule, die Farben aber nicht sicher. Das Sortieren nach Material ist aus anderen Sortierspielen bekannt. Manche Kinder sortieren nach dem früheren Inhalt oder dem Aussehen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "die Wörter Papier, Glas, Metall und Kunststoff Gegenständen zuordnen",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "eine Wahl mit „weil“ begründen",
+     "kb": "methode",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "sich mit dem Partner abwechseln und zuhören",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "Beispiele aus der eigenen Frühstückspause nennen",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Ein Joghurtbecher mit Pappdeckel oder Pappmantel wird als Papiermüll sortiert."
+    },
+    {
+     "t": "Alles aus Glas darf in den Glascontainer."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Schilder mit Bild und Farbe für alle fünf Behälter",
+     "art": "diff"
+    },
+    {
+     "t": "Sternaufgaben und eigene Beispiele für schnelle Gruppen",
+     "art": "diff"
+    },
+    {
+     "t": "Satzanfang „… gehört in die … Tonne, weil …“ aufhängen",
+     "art": "sprache"
+    },
+    {
+     "t": "Saubere Gegenstände in Kisten vorbereiten",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann mit Hilfe der Tonnenschilder richtig saubere Abfälle aus dem Müllsack den Sammelbehältern zuordnen.",
+   "Der Schüler kann im Partnergespräch mit dem Material und der Art der Verpackung die Wahl der Tonne begründen.",
+   "Der Schüler kann am Beispiel des kaputten Trinkglases in eigenen Worten erklären, warum es nicht in den Glascontainer gehört.",
+   "Der Schüler kann mit Blick auf die eigene Frühstückspause konkret eine Idee zur Vermeidung von Verpackungsmüll nennen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Sortierblatt",
+   "s": {
+    "titel": "Wohin gehört das?",
+    "groesse": 15,
+    "lin": "3"
+   },
+   "bs": [
+    {
+     "anw": "Kreuze an: In welche Tonne gehört es?",
+     "vorlage": "eigen",
+     "modus": "tabelle",
+     "n": 8,
+     "items": [
+      [
+       "Zeitung",
+       1
+      ],
+      [
+       "Apfelrest",
+       2
+      ],
+      [
+       "Konservendose",
+       0
+      ],
+      [
+       "Marmeladenglas",
+       3
+      ],
+      [
+       "Joghurtbecher",
+       0
+      ],
+      [
+       "Kassenzettel",
+       4
+      ],
+      [
+       "Getränkekarton",
+       0
+      ],
+      [
+       "Pappschachtel",
+       1
+      ]
+     ],
+     "eigenSpalten": "Gelbe Tonne, Blaue Tonne, Biotonne, Glas­container, Rest­müll",
+     "eigenItems": "",
+     "typ": "gruppen",
+     "lin": "4"
+    },
+    {
+     "anw": "Wähle ein Ding. Schreibe: Es gehört dorthin, weil …",
+     "loesung": "Zum Beispiel: Die Dose gehört in die Gelbe Tonne, weil sie eine Verpackung aus Metall ist.",
+     "niveau": 1,
+     "z": 4,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Knifflige Fälle und meine Idee",
+   "s": {
+    "titel": "Knifflige Fälle",
+    "groesse": 15,
+    "lin": "3"
+   },
+   "bs": [
+    {
+     "anw": "Ein Trinkglas ist kaputt. Darf es in den Glascontainer? Warum?",
+     "loesung": "Nein. Dorthin kommen nur leere Glasverpackungen. Ein Trinkglas ist Geschirr.",
+     "niveau": 2,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Eine Batterie ist leer. Was machst du damit?",
+     "loesung": "Ich werfe sie in keine Tonne. Ich gebe sie getrennt ab.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Deine Idee: So mache ich in der Pause weniger Müll. Male oder schreibe.",
+     "loesung": "Zum Beispiel: Brotdose statt Folie, Trinkflasche statt Trinkpäckchen.",
+     "niveau": 1,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "titel": "Merke",
+     "text": "Müll **vermeiden** ist am besten.",
+     "stil": "merk",
+     "align": "links",
+     "typ": "kasten"
+    }
+   ]
+  }
+ ]
+}

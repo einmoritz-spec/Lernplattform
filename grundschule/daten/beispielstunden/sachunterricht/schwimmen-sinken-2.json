@@ -1,0 +1,327 @@
+{
+ "thema": "sachunterricht/schwimmen-sinken",
+ "titel": "Der Riese schwimmt, der Winzling sinkt. Wie kann das sein?",
+ "kurz": "Die Kinder werfen ihre Regeln über Groß und Schwer am Wasserbecken um und sortieren alle Dinge nach dem Material.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Vermutungen zum Schwimmen und Sinken voller Gegenstände aus verschiedenen Stoffen mit Versuchen überprüfen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th26-s-8",
+    "t": "mit Hilfe von Versuchen Vermutungen zum Schwimmen, Schweben und Sinken unterschiedlicher Stoffe überprüfen"
+   }
+  },
+  "kinderziel": "Heute finden wir heraus, ob wirklich alles Große und Schwere untergeht.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "vor jedem Eintauchen",
+     "mass": "mit einem Grund",
+     "inhalt": "eine Vermutung",
+     "op": "äußern"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Zeigen auf „schwimmt“ oder „sinkt“ und dem Satz „Ich glaube, weil …“",
+     "erw": "zusätzlich mit einer Vorhersage für den zweiten Partner eines Paares"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an der Wanne mit den Dingen aus der Kiste",
+     "mass": "durch eigenes Ausprobieren",
+     "inhalt": "eine Regel wie „Groß geht unter“",
+     "op": "prüfen"
+    },
+    "th": [
+     "sach",
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit einem Ding, das die Gruppe gemeinsam wählt",
+     "erw": "mit zwei Dingen aus gleichem Material in verschiedener Größe"
+    },
+    "quelle": {
+     "id": "th26-s-8",
+     "t": "mit Hilfe von Versuchen Vermutungen zum Schwimmen, Schweben und Sinken unterschiedlicher Stoffe überprüfen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in den beiden Ringen „schwimmt“ und „sinkt“",
+     "mass": "nach dem Material geordnet",
+     "inhalt": "die getesteten Dinge",
+     "op": "sortieren"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Legen der Dinge und dem Nennen des Materials",
+     "erw": "mit dem Gruppieren zu Holz, Metall, Stein und Kork und einem Satz dazu"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Vergleich von Kerze und Wachskrümel",
+     "mass": "in einem Satz",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum beide das Gleiche tun"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Beides ist aus …“",
+     "erw": "mit dem Satz, dass nicht Größe oder Gewicht entscheidet, sondern das Material"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Klotz und Schraube",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Kreisgespräch",
+     "Versuch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt einen großen Holzklotz und eine kleine Schraube in die Mitte. Wartet.\nFragt: „Schwimmt der Klotz? Und die Schraube?“ Zeigt je eine Raumecke: „beide schwimmen“, „nur der Klotz“, „nur die Schraube“, „beide sinken“.\nFragt in jeder Ecke ein Kind: „Warum denkst du das?“\nTaucht beide ganz unter und lässt los.",
+    "kinder": "Schauen und benennen die Dinge.\nGehen in eine Ecke.\nBegründen, etwa: „Der Klotz ist schwer.“\nSehen: Der Klotz kommt hoch, die Schraube bleibt unten. Staunen und melden sich.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Wanne mit Wasser, Holzklotz, Schraube, vier Eckenkarten"
+     }
+    ],
+    "kommentar": "Die Ecken legen jedes Kind auf eine Vermutung fest, bevor das Wasser entscheidet. Das Paar widerspricht der Faustregel, dass Schweres sinkt."
+   },
+   {
+    "phase": "Eure Regeln",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Brainstorming",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Fragt: „Welche Regel habt ihr im Kopf?“\nLegt drei Bildkarten hin und liest vor: „Große Dinge gehen unter.“ „Schwere Dinge gehen unter.“ „Kleine Dinge schwimmen.“\nSagt: „Eine Regel gilt nur, wenn sie bei jedem Ding stimmt. Sucht ein Ding, das eine umwirft.“",
+    "kinder": "Nennen ihre Regel.\nZeigen, welcher sie glauben.\nWiederholen den Auftrag mit eigenen Worten.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Bildkarten mit den drei Regeln"
+     }
+    ],
+    "kommentar": "Die Regeln werden ausgesprochen und sichtbar, damit sie geprüft werden können. So lässt sich ein Ergebnis nicht still in die eigene Vorstellung einpassen."
+   },
+   {
+    "phase": "Regel-Umwerfer an der Wanne",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch",
+     "Erkunden"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Gibt jeder Vierergruppe Wanne, Kiste und Handtuch. Zeigt: „Ganz unter Wasser drücken, loslassen, hinschauen.“\nVerteilt die Aufgaben: ein Kind nimmt, eines vermutet, eines taucht, eines sagt das Ergebnis. Dann wird gewechselt.\nFragt beim Rundgang: „Welche Regel ist jetzt kaputt? Womit?“\nGibt den Kindern mit der Paar-Karte das Zeichen für den zweiten Partner: „Was macht der große?“",
+    "kinder": "Heben und wiegen die Dinge in der Hand.\nVermuten, tauchen, rufen „schwimmt“ oder „sinkt“ und wechseln die Rolle. Alle sieben Dinge kommen dran.\nSagen: „Groß geht unter, das stimmt nicht: Der Klotz schwimmt.“\nSagen vor dem Test des zweiten Partners eine Vorhersage. Wer früher fertig ist, prüft ein Paar noch einmal und trocknet die Dinge ab.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe Wanne, Kiste mit 7 Dingen, Handtuch, Paar-Karte"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Ein Gegenbeispiel zählt mehr als viele Bestätigungen. Das gleiche Material in zwei Größen lenkt den Blick vom Gewicht weg.",
+    "auftrag": [
+     "12 Minuten",
+     "Taucht jedes Ding unter und lasst es los.",
+     "In der Vierergruppe mit wechselnden Aufgaben",
+     "Regelkarten, Paar-Karte",
+     "Fertig, wenn alle sieben Dinge geprüft sind.",
+     "Vergleicht Vermutung und Ergebnis.",
+     "Regel-Umwerfer"
+    ]
+   },
+   {
+    "phase": "Zwei Ringe",
+    "min": 11,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Beobachten",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Legt zwei Reifen mit den Schildern „schwimmt“ und „sinkt“ auf den Boden, mit einem Handtuch in der Mitte.\nRuft Material für Material auf: Holz, Kork, Stein, Metall. Jede Gruppe legt ihre Dinge dazu.\nFragt: „Holz: groß und klein. Was fällt auf?“ und „Stein und Metall?“\nHolt eine große Kerze und einen Wachskrümel: „Vermutet zuerst. Warum?“ Taucht beide unter.",
+    "kinder": "Schauen auf die Schilder.\nLegen ihre Dinge hinein und nennen das Material.\nAntworten: „Alles aus Holz schwimmt hier, auch das kleine Stäbchen. Stein sinkt, auch der kleine.“\nVermuten, etwa: „Die Kerze sinkt, sie ist schwer.“ Sehen beide oben schwimmen und sagen: „Beides ist Wachs.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "2 Reifen, 2 Schilder, Handtuch, Kerze, Wachskrümel, Wanne"
+     }
+    ],
+    "kommentar": "Nach Material geordnet wird das Muster sichtbar. Kerze und Krümel sehen ganz verschieden aus; dass Kinder sie oft nicht für dasselbe Material halten, macht den Vergleich nötig."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Hält nacheinander die Regelkarten hoch: „Stimmt sie noch? Daumen.“\nFragt: „Welches Ding hat die Regel umgeworfen?“\nSagt den Merksatz und lässt ihn nachsprechen: „Es kommt darauf an, woraus ein Ding ist.“ Ergänzt: „Das gilt für volle Dinge ohne Löcher und Hohlräume.“\nFragt zum Schluss: „Ein großer Stein oder ein kleines Stöckchen: Was schwimmt?“ Lässt zeigen und räumt ab.",
+    "kinder": "Zeigen Daumen runter bei allen drei Regeln.\nNennen Klotz, Kerze oder Schraube.\nSprechen den Merksatz im Chor.\nZeigen auf das Stöckchen und begründen: „Es ist aus Holz.“ Helfen beim Abtrocknen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Regelkarten, Stein, Stöckchen"
+     }
+    ],
+    "kommentar": "Die alten Regeln werden ausdrücklich verabschiedet. Die letzte Frage zeigt, wer das Material nutzt statt Größe oder Gewicht."
+   }
+  ],
+  "material": "Je Gruppe (6): 1 Wanne halb voll Wasser, 1 Handtuch, 1 Kiste mit 7 Dingen:\n– Holz: großer Klotz und kleines Stäbchen (Buche oder Fichte, ohne Metall)\n– Metall: großer Esslöffel und kleine Schraube\n– Stein: großer Stein (etwa faustgroß, kein Bimsstein) und kleiner Kiesel\n– Kork: ein Flaschenkorken\nLehrkraft: 1 Wanne, 1 Holzklotz, 1 Schraube, 1 große Kerze ohne Halter (Stumpenkerze), 1 Wachskrümel, 1 Stein, 1 Stöckchen\nRegelkarten mit Bild: „Große Dinge gehen unter.“ (großer Kreis, Pfeil nach unten), „Schwere Dinge gehen unter.“ (Gewicht), „Kleine Dinge schwimmen.“ (kleiner Kreis auf Wellen)\n4 Eckenkarten: „beide schwimmen“, „nur der Klotz“, „nur die Schraube“, „beide sinken“\n2 Reifen, Schilder „schwimmt“ und „sinkt“, Küchenrolle\nBasis: die 7 Dinge zum Heben und Legen. Erweitert: je Gruppe eine Paar-Karte: „Prüfe zuerst das kleine Holz. Was macht dann wohl das große? Sag zuerst, dann prüfe. Mach es genauso mit den zwei Steinen.“",
+  "notizen": "Didaktischer Schwerpunkt\n– Bei vollen Dingen entscheidet das Material, nicht Größe oder Gewicht. Keine Verdrängung, keine Boote, keine hohlen Dinge.\n– Nicht jedes Holz schwimmt: Manches Tropenholz sinkt. Darum nur Holz verwenden, das vorher getestet ist, und nicht „alles Holz“ als Naturgesetz sagen.\nVor der Stunde unbedingt testen\n– Jedes Ding ganz untertauchen und loslassen: Klotz, Stäbchen, Korken, Kerze, Krümel müssen oben bleiben; Löffel, Schraube, beide Steine müssen unten bleiben.\n– Sinkt die Kerze (Metallfuß, sehr dichtes Wachs), eine andere nehmen.\n– Der Krümel kann an der Oberfläche haften: Darum immer untertauchen.\nTafelbild\n– Zwei Kreise „schwimmt“ und „sinkt“ mit Bildern: Holz, Kork, Wachs oben; Stein, Metall unten\n– Satz: Es kommt darauf an, woraus ein Ding ist.\nDifferenzierung\n– Basis: heben, vermuten, tauchen, in den Ring legen; Satzanfänge mündlich.\n– Erweitert: Paar-Karte, erst vorhersagen und begründen, dann prüfen; in der Ringrunde die Materialgruppe benennen.\n– Alle Kinder tauchen und legen; die Paar-Karte liest bei Bedarf die Lehrkraft vor.\nSicherheit\n– Wasser auf dem Boden ist rutschig: Tropfen sofort aufwischen, Handtücher bereitlegen.\n– Steine und Klotz langsam ins Wasser setzen, nicht werfen.\nWenn die Zeit knapp wird\n– Ohne Ecken, nur Daumen zeigen. Die Ringrunde nur mit Holz, Stein und Metall.",
+  "sachanalyse": "Material entscheidet\n– Ob ein voller Gegenstand schwimmt, hängt vom Material ab, nicht von Form, Größe oder Gewicht [[moelsw 20]]\n– Ein kleines Stück Eisen geht unter, ein großer Holzklotz schwimmt [[moelsw 35]]\n– Nicht jedes Holz schwimmt: Manches Tropenholz wie Pockholz geht unter [[niemzs03]]\n– Ist die Dichte eines Körpers kleiner als die von Wasser, schwimmt er, ist sie größer, sinkt er [[dlrsalz]] [[moelsw 20]]\nWas Kinder mitbringen\n– Bis etwa neun Jahre begründen Kinder bei Vollkörpern vor allem mit Gewicht, Form oder Größe statt mit dem Material [[leuch17 51]]\n– Nur knapp die Hälfte der Drei- bis Sechsjährigen sagt, eine weiße Wachskerze und ein kleines rotes Wachsstück seien aus demselben Material [[leuch17 50–51]]\n– Widersprechende Ergebnisse passen Kinder oft an ihre Theorie an, meist an „schwere Dinge sinken“ [[sodkoe11 22]]\n– Ohne Anleitung finden sie oft keine passende andere Erklärung [[sodkoe11 22]]\nForschen\n– Vermutungen werden vor dem Versuch ausgesprochen und danach mit dem Ergebnis verglichen [[prsu13 23]]",
+  "lernvoraussetzungen": "Die Kinder kennen Wasser aus Bad und Spiel und die Wörter groß, klein, schwer und leicht. Holz, Stein und Metall benennen sie meist sicher. Arbeiten an einer Wanne braucht klare Regeln.",
+  "lv": {
+   "vw": [
+    {
+     "t": "die Wörter groß, klein, schwer, leicht verwenden",
+     "kb": "sach",
+     "tz": [
+      1,
+      4
+     ]
+    },
+    {
+     "t": "Holz, Stein, Metall und Kork benennen",
+     "kb": "sach",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "in der Gruppe abwechseln und vorsichtig mit Wasser umgehen",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Schwere Dinge sinken, leichte schwimmen.",
+     "b": [
+      "leuch17",
+      "51"
+     ]
+    },
+    {
+     "t": "Große Dinge gehen unter."
+    },
+    {
+     "t": "Eine große Kerze und ein kleines Wachsstück sind nicht aus demselben Material.",
+     "b": [
+      "leuch17",
+      "50–51"
+     ]
+    }
+   ],
+   "kons": [
+    {
+     "t": "Heben und Legen als Zugang ohne viele Worte",
+     "art": "diff"
+    },
+    {
+     "t": "Paar-Karte für Kinder, die schon vorhersagen können",
+     "art": "diff"
+    },
+    {
+     "t": "Satzanfang „Ich glaube, weil …“ und Wörter schwimmt und sinkt",
+     "art": "sprache"
+    },
+    {
+     "t": "Alle Dinge vorher selbst testen",
+     "art": "material"
+    },
+    {
+     "t": "Wannen und Handtücher vor der Stunde aufstellen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann vor jedem Eintauchen mit einem Grund eine Vermutung äußern.",
+   "Der Schüler kann an der Wanne mit den Dingen aus der Kiste durch eigenes Ausprobieren eine Regel wie „Groß geht unter“ prüfen.",
+   "Der Schüler kann in den beiden Ringen „schwimmt“ und „sinkt“ nach dem Material geordnet die getesteten Dinge sortieren.",
+   "Der Schüler kann am Vergleich von Kerze und Wachskrümel in einem Satz begründen, warum beide das Gleiche tun."
+  ]
+ },
+ "blaetter": []
+}

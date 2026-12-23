@@ -1,0 +1,396 @@
+{
+ "thema": "mathe/vergroessern-parkette",
+ "titel": "Vom Quadrat zum Fabeltier: Knabbern wie M. C. Escher",
+ "kurz": "Die Kinder schneiden aus einem Quadrat eine Form, verschieben sie auf die Gegenseite und füllen mit dem neuen Stein lückenlos ein Blatt.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Verschiebungen in Parketten beschreiben und zum Erfinden eigener Parkettsteine nutzen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode",
+    "selbst"
+   ],
+   "leitidee": "Raum und Form",
+   "quelle": {
+    "id": "th26-m-18",
+    "t": "geometrische Abbildungen in Mustern (z. B. in Bandornamenten) erkennen und beschreiben (z.B. Spiegelung, Verschiebung)"
+   }
+  },
+  "amk": [
+   "Mathematisch darstellen",
+   "Mathematisch kommunizieren"
+  ],
+  "kinderziel": "Heute erfinden wir einen eigenen Stein, der eine Fläche ohne Lücken füllt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit einem Pappquadrat, Schere und Klebestreifen",
+     "mass": "passgenau",
+     "inhalt": "durch Abschneiden und Verschieben einen Parkettstein",
+     "op": "herstellen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit einem Seitenpaar und geraden Schnitten",
+     "erw": "mit beiden Seitenpaaren und geschwungenen Schnitten"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit der eigenen Schablone",
+     "mass": "ohne Lücken und Überlappungen",
+     "inhalt": "ein Parkett",
+     "op": "zeichnen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit Reihen, die an einem vorgezeichneten Strich ausgerichtet sind",
+     "erw": "mit einem Parkett in zwei Richtungen oder aus Sechsecken"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am eigenen Parkettbild",
+     "mass": "mit den Wörtern „verschieben“, „Richtung“ und „passt“",
+     "inhalt": "die Lage der Steine zueinander",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satz „Ich schiebe den Stein nach …“",
+     "erw": "mit Richtung und Weite in Kästchen oder Zentimetern"
+    },
+    "quelle": {
+     "id": "th26-m-18",
+     "t": "geometrische Abbildungen in Mustern (z. B. in Bandornamenten) erkennen und beschreiben (z.B. Spiegelung, Verschiebung)"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Vergleich von Quadrat und Parkettstein",
+     "mass": "nachvollziehbar",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum der Stein so viel Platz braucht wie das Quadrat"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "indem er das abgeschnittene Stück an seinen alten Platz zurücklegt und zeigt",
+     "erw": "indem er auch erklärt, warum die Ränder benachbarter Steine genau passen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Präsentation",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Zeigt unter der Dokumentenkamera ein Parkettbild von M. C. Escher aus einem Buch (zum Beispiel „Butterfly“) und wartet.\nFragt: „Was wiederholt sich? Fahre mit dem Finger um genau einen Stein.“\nFragt: „Wie kommst du von diesem gelben Schmetterling zum nächsten gleichen, ohne ihn zu drehen?“\nZeigt ein Quadratgitter daneben: „Quadrate passen leicht. Wie wird daraus ein Tier?“",
+    "kinder": "Schauen still.\nZeigen am Bild einzelne Figuren und sagen: „Die sehen alle gleich aus.“\nZeigen mit der Hand: „Ich schiebe ihn schräg nach oben.“\nVermuten, zum Beispiel „Man muss etwas dazumalen“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Buch mit Parkettbildern von M. C. Escher, Dokumentenkamera"
+     },
+     {
+      "typ": "frei",
+      "name": "Quadratgitter an der Tafel"
+     }
+    ],
+    "kommentar": "Das Staunen über ineinanderpassende Tiere gibt den Anlass. Die Frage nach dem Schieben lenkt schon auf die Abbildung, mit der die Kinder gleich arbeiten."
+   },
+   {
+    "phase": "Vormachen",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Schneidet aus einem großen Pappquadrat links eine Form heraus, von der oberen linken bis zur unteren linken Ecke.\nFragt: „Wohin muss das Stück, damit der Stein wieder parkettiert?“\nSchiebt das Stück ohne Drehen und Wenden nach rechts und klebt es bündig an die rechte Seite.\nZeichnet den Stein zweimal nebeneinander an die Tafel.\nFragt: „Ist der Stein jetzt größer als das Quadrat?“",
+    "kinder": "Beobachten Anfang und Ende des Schnitts.\nVermuten: „An die andere Seite.“\nBeschreiben: „Gerade hinüber, nicht gedreht.“\nSehen, dass die Zacke des einen in die Kerbe des anderen passt.\nErklären: „Nein, nichts ist weg und nichts neu, es ist nur umgezogen.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Pappquadrat 30 cm, Schere, Klebeband, Kreide"
+     }
+    ],
+    "kommentar": "Von Ecke zu Ecke schneiden und gerade hinüberschieben sind die beiden Regeln, von denen alles abhängt. Die Flächenfrage wird am sichtbaren Umzug geklärt."
+   },
+   {
+    "phase": "Schablonenwerkstatt",
+    "min": 18,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Gibt je Kind zwei Quadrate aus Karton (8 cm) und schreibt die drei Regeln an (siehe Notizen).\nLässt zuerst links schneiden und rechts kleben, dann die Partnerprobe machen, erst danach oben und unten.\nFragt: „Liegt dein Stück genau gegenüber, ohne überzustehen?“\nLässt jede Schablone zweimal nebeneinander umfahren, bevor es weitergeht.",
+    "kinder": "Markieren auf der Vorderseite oben links einen Punkt.\nSchneiden, schieben, kleben; das Nachbarkind prüft, ob die Ecken genau übereinstimmen. Dann schneiden sie oben eine Form und schieben sie nach unten.\nZeigen den Weg des Stücks mit dem Finger.\nPrüfen die Probe: Passt es nicht, nehmen sie das zweite Quadrat.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Kind: 2 Kartonquadrate 8 cm, Schere, Klebestreifen"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die Partnerprobe nach dem ersten Seitenpaar fängt Fehler ab, bevor das ganze Parkett misslingt. Das zweite Quadrat nimmt die Angst vor dem Verschneiden.",
+    "auftrag": [
+     "18 Minuten",
+     "Baue eine Schablone: abschneiden, gerade hinüberschieben, ankleben.",
+     "Allein, mit Probe durch das Nachbarkind",
+     "Drei Regeln an der Tafel, Vorführstein",
+     "Fertig, wenn zwei Abdrücke ohne Lücke nebeneinander passen.",
+     "Das Nachbarkind prüft Ecken und Probe.",
+     "Eigener Parkettstein"
+    ]
+   },
+   {
+    "phase": "Bewegungspause",
+    "min": 4,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [],
+    "lehrer": "Sagt an: „Ihr seid Steine. Schiebt euch einen Schritt nach rechts, zwei nach vorn, ohne euch zu drehen.“",
+    "kinder": "Verschieben sich als Gruppe und schauen weiter in dieselbe Richtung.",
+    "medien": [],
+    "kommentar": "Die Kinder erleben Verschieben ohne Drehen am eigenen Körper."
+   },
+   {
+    "phase": "Parkettieren und gestalten",
+    "min": 28,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Freiarbeit",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Gibt A3-Blätter aus und zeigt: Schablone anlegen, umfahren, gerade weiterschieben, nie drehen oder wenden.\nFragt an den Plätzen: „Wo liegt der nächste Stein? Wie hast du geschoben?“\nRegt an: „Was siehst du in deinem Stein? Ein Tier, ein Gesicht?“ Jeder Stein bekommt dasselbe Innenmuster, die Farben wechseln.\nGibt schnellen Kindern das Sechseck-Quadrat.",
+    "kinder": "Zeichnen den ersten Stein in die linke obere Ecke.\nSchieben, legen Kante an Kante an und erklären den Weg.\nZeichnen Augen, Flossen oder Federn und malen abwechselnd in zwei Farben an.\nErfinden aus dem Sechseck einen Stein mit verschobenen Gegenseiten.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Kind: A3-Blatt, Bleistift, Buntstifte, eigene Schablone"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Beim Umfahren zeigt sich sofort, ob der Stein stimmt. Das Ausgestalten macht aus der geometrischen Form ein eigenes Werk, ohne die Verschiebung zu ändern.",
+    "auftrag": [
+     "28 Minuten",
+     "Fülle dein Blatt lückenlos und gestalte die Steine.",
+     "Allein, Fragen erst ans Nachbarkind",
+     "Regeln, vorgezeichneter Strich, Vorführparkett",
+     "Fertig, wenn mindestens 9 Steine gezeichnet und gestaltet sind.",
+     "Prüfe: keine Lücke, nichts übereinander.",
+     "Parkettbild"
+    ]
+   },
+   {
+    "phase": "Galerie",
+    "min": 12,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Galeriegang",
+     "Präsentation"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Lässt Bilder auf die Tische legen, die Schablone daneben.\nSchickt die halbe Klasse auf den Rundgang, die andere erklärt am eigenen Bild; nach 4 Minuten Wechsel.\nGibt die Fragen: „Wohin wurde geschoben? Wo ist das abgeschnittene Stück geblieben?“\nBittet zum Schluss zwei Kinder, den Umzug am Stein vor allen zu zeigen.",
+    "kinder": "Legen Bild und Schablone bereit.\nErklären: „Ich habe nach rechts geschoben und nach unten.“\nFragen nach und suchen an jedem Rand die passende Zacke.\nZeigen: „Links fehlt es, rechts ist es wieder da. Darum ist es gleich viel Platz.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Parkettbilder und Schablonen"
+     }
+    ],
+    "kommentar": "Die Hälfte erklärt, die Hälfte fragt: So spricht jedes Kind über seine Verschiebung, statt nur wenige vor der Klasse."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl",
+     "ea"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Exit-Ticket",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Zeigt einen Stein, bei dem das Stück gedreht angeklebt ist: „Füllt er die Fläche, wenn ich nur schiebe?“\nVerteilt Zettel: „Was muss man beim Knabbern beachten? Schreibe eine Regel.“\nFragt: „Wo findest du zu Hause oder auf dem Schulweg ein Parkett?“",
+    "kinder": "Prüfen durch Verschieben und sagen: „Da bleibt eine Lücke.“\nSchreiben zum Beispiel „Das Stück kommt genau gegenüber.“\nNennen Fliesen, Pflaster, Schachbrett.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "vorbereiteter falscher Stein, Zettel"
+     }
+    ],
+    "kommentar": "Der falsche Stein prüft, ob die Regel verstanden ist. Die Alltagsfrage öffnet den Blick für Parkette in der Umgebung."
+   }
+  ],
+  "material": "Vorführen: 1 Buch mit Parkettbildern von M. C. Escher (in der Bücherei besorgen), 1 Pappquadrat 30 cm, 1 falscher Stein (Quadrat 30 cm, abgeschnittenes Stück um eine Vierteldrehung gedreht oben angeklebt)\nJe Kind: 2 Kartonquadrate 8 cm mal 8 cm, Schere, 4 Klebestreifen, 1 A3-Blatt, Bleistift, Buntstifte\nBasis: 1 Lineal für gerade Schnitte, A3-Blatt mit einem Strich 2 cm unter dem oberen Rand\nErweitert: 1 Sechseck aus Karton (Seitenlänge 5 cm, mit dem Zirkel vorbereitet, 6 bis 8 Stück)",
+  "notizen": "Didaktischer Schwerpunkt\n– Was auf einer Seite weggeschnitten und gegenüber genau angeschoben wird, ergibt wieder einen Stein, der lückenlos passt und gleich viel Platz braucht.\nTafelbild: Die drei Regeln\n– 1. Schneide von Ecke zu Ecke.\n– 2. Schiebe das Stück gerade auf die Gegenseite: nicht drehen, nicht wenden.\n– 3. Klebe es bündig an, ohne Lücke und ohne Überstand.\nHinweise zum Gelingen\n– Die Schnitte höchstens 2 cm tief führen und an den Ecken flach beginnen, damit sich links und oben nicht kreuzen.\n– Vorher selbst einen Stein bauen und sechsmal umfahren. Er dient auch als Vorführparkett.\n– Ohne Escher-Buch: das eigene Vorführparkett zeigen und nach dem wiederholten Stein fragen.\n– Dreiecke lassen sich nicht nur durch Verschieben so bearbeiten, weil ihnen die Gegenseiten fehlen. Deshalb bekommt, wer mehr will, das Sechseck: Jede der drei Seiten wird zur gegenüberliegenden verschoben.\nDifferenzierung\n– Basis: nur links und rechts, gerade Schnitte, Reihen am Strich. Schiebt die Reihen ohne Lücke untereinander.\n– Erweitert: beide Seitenpaare mit Bögen, Weite der Verschiebung messen (8 cm), Sechseck.\n– Sprache: Wörter verschieben, Gegenseite, Ecke, Lücke mit Pfeilbild an die Tafel.\nSicherheit\n– Scheren mit abgerundeter Spitze, am Platz benutzen, mit geschlossener Klinge weitergeben. Karton nicht zu dick wählen.\nWenn die Zeit knapp wird\n– Nur ein Seitenpaar verändern, Parkettbild auf 6 Steine begrenzen, die Galerie als Partnergespräch führen.",
+  "sachanalyse": "Parkettieren wie Escher\n– Escher malte Tiere so, dass sie genau ineinanderpassen und als Parkettsteine eine Fläche nach allen Seiten ohne Lücken füllen; dazu nutzte er die Knabbertechnik [[mrdk 241–242]]\n– In Eschers Bild „Butterfly“ lassen sich mit Hilfe eines gelben Schmetterlings Verschiebungen finden [[pkcsy1 3]]\n– Die Knabbertechnik lässt sich an Dreieck, Quadrat und Sechseck erforschen [[mrdk 241–242]]\nVerschieben\n– Parkette sind beliebig fortsetzbar und lassen Verschiebungen als Deckabbildungen zu [[pkcsy2 1]]\n– Bei einer Schubsymmetrie wird dasselbe Muster mehrmals in dieselbe Richtung und um denselben Abstand verschoben [[siemsym3 1]]\n– Durch Abpausen und Weiterschieben eines Abschnitts wird das Verschieben sichtbar [[siemsym4 3]]\nGestalten und Umwelt\n– Das Erfinden eigener Muster in Parkettierungen lässt Symmetrie als kreatives Mittel erleben [[pkcsy2 1]]\n– Bei einer Parkettjagd suchen Kinder Parkette in und um die Schule und überlegen, welche Formen benutzt wurden [[mrdk 241–242]]",
+  "lernvoraussetzungen": "Die Kinder schneiden entlang einer gezeichneten Linie, kennen Quadrat und Sechseck und wissen, dass ein Parkett eine Fläche ohne Lücken und Überlappungen bedeckt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Quadrat, Seite und Ecke sicher benennen",
+     "kb": "sach",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "genau entlang einer Linie schneiden und eine Schablone umfahren",
+     "kb": "methode",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "Richtungen wie nach rechts und nach unten verwenden",
+     "kb": "sach",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "einen Fehlversuch neu beginnen",
+     "kb": "selbst",
+     "tz": [
+      1
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Das abgeschnittene Stück darf an jede beliebige Seite geklebt werden."
+    },
+    {
+     "t": "Ein Stein mit Zacken braucht mehr Platz als das Quadrat."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Gerade Schnitte und Hilfsstrich als Basisweg",
+     "art": "diff"
+    },
+    {
+     "t": "Sechseck für Kinder, die schnell sicher sind",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter zum Verschieben mit Pfeilbild",
+     "art": "sprache"
+    },
+    {
+     "t": "Quadrate vorschneiden, zwei je Kind",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann mit einem Pappquadrat, Schere und Klebestreifen passgenau durch Abschneiden und Verschieben einen Parkettstein herstellen.",
+   "Der Schüler kann mit der eigenen Schablone ohne Lücken und Überlappungen ein Parkett zeichnen.",
+   "Der Schüler kann am eigenen Parkettbild mit den Wörtern „verschieben“, „Richtung“ und „passt“ die Lage der Steine zueinander beschreiben.",
+   "Der Schüler kann am Vergleich von Quadrat und Parkettstein nachvollziehbar begründen, warum der Stein so viel Platz braucht wie das Quadrat."
+  ]
+ },
+ "blaetter": []
+}

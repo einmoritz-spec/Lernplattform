@@ -1,0 +1,485 @@
+{
+ "thema": "sachunterricht/bundesland-lsa",
+ "titel": "Was liegt wo? Wir bauen Sachsen-Anhalt als Bodenkarte",
+ "kurz": "Die Kinder ordnen Städte, Flüsse und Landschaften mit Himmelsrichtungen auf einer großen Bodenkarte und prüfen ihre ersten Vermutungen.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Auffällige Aspekte der Naturraumgliederung Sachsen-Anhalts herausstellen und dabei grundlegende geographische Darstellungsmittel nutzen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "lsa-s34-bundesland",
+    "t": "auffällige Aspekte der Naturraumgliederung Sachsen-Anhalts herausstellen und dabei grundlegende geographische Darstellungsmittel nutzen"
+   }
+  },
+  "kinderziel": "Heute bauen wir eine Landkarte von Sachsen-Anhalt und sagen, was wo liegt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "anhand der stummen Karte",
+     "mass": "richtig",
+     "inhalt": "Magdeburg, Halle, Elbe, Saale und Brocken",
+     "op": "zuordnen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Wortspeicher und der großen Bodenkarte als Vorbild",
+     "erw": "mit den vier Landschaften auf derselben Karte und ohne Blick auf die Bodenkarte"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Hilfe einer Landschaftskarte",
+     "mass": "verständlich",
+     "inhalt": "der Stammgruppe eine Landschaft Sachsen-Anhalts",
+     "op": "vorstellen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzmuster „Meine Landschaft liegt im … Dort gibt es …“",
+     "erw": "mit freiem Vortrag und einer Frage an die Gruppe"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an der Bodenkarte",
+     "mass": "mit den Wörtern Norden, Osten, Süden und Westen",
+     "inhalt": "die Lage von Landschaften und Städten",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit der Windrose neben der Karte",
+     "erw": "mit dem Weg von Magdeburg nach Halle und den Nachbarländern"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "im Vergleich mit dem Klebepunkt vom Anfang",
+     "mass": "begründet",
+     "inhalt": "die Lage eines bekannten Ortes",
+     "op": "überprüfen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit der Entscheidung „bleibt“ oder „verschieben“ und einem Satz dazu",
+     "erw": "mit einer Begründung über Himmelsrichtung und Nachbarort"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 12,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Hängt einen großen Umriss von Sachsen-Anhalt auf, nur mit Elbe, Saale und dem Punkt für Magdeburg, und wartet.\nFragt: „Welchen Ort in unserem Land kennst du? Wo liegt er, was meinst du?“\nJedes Kind klebt einen Punkt und nennt den Ort. Schreibt den Namen daneben, ohne zu berichtigen.\nSchreibt die Forscherfrage an: Was liegt wo in unserem Land?",
+    "kinder": "Nennen Orte, die sie von zu Hause, von Verwandten oder Ausflügen kennen, zum Beispiel „Halle, da wohnt meine Tante“.\nKleben ihren Punkt an die vermutete Stelle und sagen, warum sie dort kleben.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Plakat mit Umriss, Elbe, Saale und Punkt für Magdeburg"
+     },
+     {
+      "typ": "frei",
+      "name": "Klebepunkte und Filzstift"
+     }
+    ],
+    "kommentar": "Die Orte der Kinder sind der Anfang des Lernens: Sie kennen einzelne Orte, aber oft nicht, wie diese zueinander liegen [[adaerde18 224]]. Die Punkte bleiben bewusst unkorrigiert, damit die Kinder sie am Ende selbst prüfen."
+   },
+   {
+    "phase": "Hinführung",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Legt eine Windrose in die Mitte und zeigt die vier Richtungen am Raum: „Wo ist in unserem Zimmer Norden auf der Karte?“\nLegt mit einem Seil den Umriss des Landes auf den Boden und mit blauem Band Elbe und Saale.\nLässt ein Kind den Lauf der Saale mit dem Finger bis zur Elbe verfolgen und fragt: „In welche Richtung fließt das Wasser?“",
+    "kinder": "Zeigen N, O, S und W und merken sich „oben auf der Karte ist Norden“.\nVerfolgen Saale und Elbe mit dem Finger: Die Saale fließt von Süden nach Norden in die Elbe, die Elbe weiter nach Norden.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Windrose aus Karton"
+     },
+     {
+      "typ": "frei",
+      "name": "langes Seil und blaues Band für die Bodenkarte"
+     }
+    ],
+    "kommentar": "Manche Kinder denken, Flüsse fließen vom Meer ins Land. Am Band lässt sich der Weg des Wassers verfolgen [[schubert18 150]]. Die Himmelsrichtungen werden vor der Gruppenarbeit gesichert, weil jede Expertengruppe sie braucht."
+   },
+   {
+    "phase": "Erarbeitung",
+    "min": 28,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Gruppenpuzzle"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Teilt Stammgruppen zu vier Kindern ein und gibt jedem Kind eine der vier Karten: Norden, Mitte, Westen, Süden und Osten.\nErklärt den Ablauf: erst mit den Kindern der gleichen Karte lesen und ein Zeichen wählen, dann in der Stammgruppe berichten.\nUnterstützt mit Fragen: „Wo liegt eure Landschaft? Was gibt es dort?“",
+    "kinder": "Lesen ihre Karte in der Expertengruppe, unterstreichen die Himmelsrichtung und malen ein Zeichen, zum Beispiel Ähre, Berg oder Trauben.\nStellen ihre Landschaft in der Stammgruppe vor, die anderen fragen nach.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     },
+     {
+      "typ": "frei",
+      "name": "Atlas oder Wandkarte zum Nachschlagen"
+     },
+     {
+      "typ": "frei",
+      "name": "kleine Zeichenkarten und Stifte"
+     }
+    ],
+    "kommentar": "Vier kurze Texte verteilen die Lesearbeit, jedes Kind wird für seine Gruppe gebraucht. Das selbst gewählte Zeichen verdichtet den Text zu einem Merkmal der Landschaft.",
+    "auftrag": [
+     "28 Minuten",
+     "Lest die Karte, malt ein Zeichen und berichtet der Stammgruppe.",
+     "Erst in der Expertengruppe, dann in der Stammgruppe",
+     "Satzmuster an der Tafel, Atlas, Windrose",
+     "Fertig, wenn jedes Kind seine Landschaft vorgestellt hat.",
+     "Die Stammgruppe nennt zu jeder Landschaft Richtung und Merkmal.",
+     "Landschaftskarten (Blatt, auseinandergeschnitten) und Zeichenkarte"
+    ]
+   },
+   {
+    "phase": "Bewegungspause",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Ruft Richtungen und Orte: „Zeigt nach Norden! Springt nach Westen zum Brocken! Fließt mit der Elbe!“",
+    "kinder": "Zeigen und bewegen sich in die gerufene Richtung.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Windrose an der Wand"
+     }
+    ],
+    "kommentar": "Die Richtungen werden mit dem Körper wiederholt, bevor sie an der Karte gebraucht werden. Nach der langen Lesephase tut die Bewegung gut."
+   },
+   {
+    "phase": "Sicherung",
+    "min": 15,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Präsentation",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Bittet aus jeder Expertengruppe ein Kind, das Zeichen auf die Bodenkarte zu legen und die Lage in einem Satz zu nennen.\nSetzt die Städte dazu: „Wo liegt Halle? Wo der Brocken?“\nKlärt: Landeshauptstadt ist Magdeburg, Halle ist fast so groß, aber nicht die Hauptstadt.",
+    "kinder": "Legen Zeichen und Namensschilder auf die Karte und sagen: „Die Börde liegt in der Mitte. Dort sind die Böden besonders fruchtbar.“\nBerichtigen sich gegenseitig freundlich.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Bodenkarte mit Zeichen und Namensschildern"
+     }
+    ],
+    "kommentar": "Die Karte entsteht sichtbar aus den Beiträgen aller. Die Verwechslung von Halle und Magdeburg wird ausdrücklich angesprochen, weil Halle fast so groß ist wie die Landeshauptstadt [[lsast]]."
+   },
+   {
+    "phase": "Übung",
+    "min": 12,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Verteilt die stumme Karte. Stellt die Aufgaben mit einem, zwei und drei Sternen vor.\nDeckt die Bodenkarte für schnelle Kinder ab.",
+    "kinder": "Beschriften die Karte, lösen mindestens eine Aufgabe und vergleichen mit dem Nachbarkind.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Die Karte auf dem eigenen Blatt zeigt, ob das Kind die Lage wirklich allein überträgt. Die Sternaufgaben führen vom Ablesen zum Weg und zu den Nachbarländern.",
+    "auftrag": [
+     "12 Minuten",
+     "Schreibe die Namen an die Punkte und löse die Aufgaben.",
+     "Zuerst allein, dann mit dem Nachbarkind",
+     "Wortspeicher unter der Karte, Bodenkarte",
+     "Fertig, wenn alle Linien beschriftet sind und eine Sternaufgabe gelöst ist.",
+     "Vergleiche mit dem Nachbarkind.",
+     "Blatt „Unsere Karte von Sachsen-Anhalt“"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Zeigt das Plakat vom Anfang: „Bleibt dein Punkt, wo er ist, oder verschiebst du ihn? Warum?“\nFragt: „Was liegt wo? Sagt einen Satz mit einer Himmelsrichtung.“\nKündigt an, die Orte in ein paar Wochen noch einmal zu suchen.",
+    "kinder": "Prüfen ihren Punkt, verschieben ihn bei Bedarf und begründen: „Der Ort liegt südlich von Magdeburg, deshalb rutscht mein Punkt nach unten.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Plakat mit den Klebepunkten"
+     },
+     {
+      "typ": "frei",
+      "name": "Bodenkarte"
+     }
+    ],
+    "kommentar": "Der Vergleich mit dem eigenen Punkt macht den Lernzuwachs sichtbar. Lage und Entfernung werden erst durch Wiederholung sicherer, darum wird die Aufgabe später noch einmal gestellt [[adaerde18 224–225]]."
+   }
+  ],
+  "material": "Plakat mit Umriss von Sachsen-Anhalt, Elbe, Saale und Magdeburg, Klebepunkte, Filzstift\nLanges Seil und blaues Band für die Bodenkarte, Windrose aus Karton, Namensschilder für Städte, Flüsse und Berg\nFür jede Stammgruppe: die vier Landschaftskarten (Blatt, auseinandergeschnitten), Zeichenkarten, Stifte\nFür jedes Kind: Blatt „Unsere Karte von Sachsen-Anhalt“\nAtlas oder Wandkarte, Timer",
+  "notizen": "Didaktischer Schwerpunkt\n– Die Kinder ordnen Städte, Flüsse und Landschaften mit Himmelsrichtungen zueinander. Wappen, Geschichte und Welterbe kommen in eigenen Stunden.\n– Die Orte der Kinder sind der Ausgangspunkt und am Ende der Prüfstein.\n\nDifferenzierung\n– Basis: Wortspeicher, Satzmuster, Bodenkarte als Vorbild, Sternaufgabe 1.\n– Erweitert: Weg von Magdeburg nach Halle und Nachbarländer, Beschriften ohne Blick auf die Bodenkarte.\n– Sprache: Börde, Altmark, Fläming und Brocken hängen als Wortkarten mit Zeichen an der Tafel.\n– Kinder, die neu in der Region sind, wählen den Ort, an dem sie jetzt wohnen, oder die Schule.\n\nWenn die Zeit knapp wird\n– Die Stammgruppe entfällt, je ein Kind jeder Expertengruppe berichtet direkt an der Bodenkarte. Die Übung reicht mit der Karte und Sternaufgabe 1.",
+  "sachanalyse": "Lage und Landschaften\n– Im Norden liegt die Altmark, teils eben, teils flachwellig, mit der Colbitz-Letzlinger Heide [[lsagm]]\n– In der Mitte liegt die Magdeburger Börde mit besonders fruchtbaren Schwarzböden [[lsakk]]\n– Im Westen liegt der Harz mit dem Brocken, mit 1141 m der höchste Berg [[lsakk]]\n– Im Osten liegt der Fläming an der Grenze zu Brandenburg, südlich davon die Dübener Heide [[lsagm]]\n– Im Süden gibt es Weinberge in den Tälern von Saale und Unstrut, Teil des nördlichsten Qualitätsweingebiets Deutschlands [[lsawein]]\nFlüsse, Städte und Verwaltung\n– Im Land fließt die Elbe 302 km, die Saale 179 km und die Bode 161 km [[lsageb]]\n– Magdeburg ist Landeshauptstadt und größte Stadt, danach folgen Halle (Saale) und Dessau-Roßlau [[lsast]]\n– Magdeburg liegt an der Elbe [[lsawill 28]]\n– Es gibt 11 Landkreise und 3 kreisfreie Städte: Magdeburg, Halle und Dessau-Roßlau [[lsakk]]\n– Nachbarländer sind Niedersachsen im Westen, Brandenburg im Osten sowie Sachsen und Thüringen im Süden [[bpbst]]\nNatur im Harz\n– Der Nationalpark Harz hat den Brocken als höchsten Punkt [[nphar]]\n– Von 2000 bis 2006 wurden im Nationalpark 24 Luchse freigelassen, seitdem vermehren sie sich dort [[pwharz]]\nWie Kinder Räume ordnen\n– Kinder kennen einzelne Orte, aber oft nicht deren Lage zueinander [[adaerde18 224]]\n– Lage und Entfernung werden sicherer, wenn solche Aufgaben mehrmals gelöst werden [[adaerde18 224–225]]\n– Manche Kinder glauben, Flüsse fließen vom Meer ins Land; an Saale und Elbe lässt sich der Weg des Wassers verfolgen [[schubert18 150]]",
+  "lernvoraussetzungen": "Die Kinder kennen einzelne Orte in Sachsen-Anhalt aus dem eigenen Leben und haben schon einen Plan oder eine Karte angeschaut. Die vier Himmelsrichtungen sind teilweise bekannt. Kurze Sachtexte lesen sie mit Unterstützung, Gruppenarbeit mit festen Rollen ist eingeübt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "einen kurzen Sachtext lesen und eine Hauptinformation nennen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "oben, unten, rechts und links auf einer Karte sicher unterscheiden",
+     "kb": "sach",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "in der Gruppe zuhören und nacheinander sprechen",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "einen eigenen Ort benennen",
+     "kb": "sach",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Halle wird für die Landeshauptstadt gehalten, weil die Stadt fast so groß ist wie Magdeburg.",
+     "b": [
+      "lsast",
+      ""
+     ]
+    },
+    {
+     "t": "Orte werden einzeln gekannt, aber ihre Lage zueinander nicht.",
+     "b": [
+      "adaerde18",
+      "224"
+     ]
+    },
+    {
+     "t": "Flüsse fließen vom Meer ins Land.",
+     "b": [
+      "schubert18",
+      "150"
+     ]
+    }
+   ],
+   "kons": [
+    {
+     "t": "Expertenkarten mit kurzen Sätzen und Satzmuster zum Vorstellen anbieten",
+     "art": "diff"
+    },
+    {
+     "t": "Übungsaufgaben in drei Sternstufen anbieten",
+     "art": "diff"
+    },
+    {
+     "t": "Wortkarten Börde, Altmark, Fläming, Brocken mit Zeichen aufhängen",
+     "art": "sprache"
+    },
+    {
+     "t": "Bodenkarte und Kartenumriss vor der Stunde vorbereiten",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann anhand der stummen Karte richtig Magdeburg, Halle, Elbe, Saale und Brocken zuordnen.",
+   "Der Schüler kann mit Hilfe einer Landschaftskarte verständlich der Stammgruppe eine Landschaft Sachsen-Anhalts vorstellen.",
+   "Der Schüler kann an der Bodenkarte mit den Wörtern Norden, Osten, Süden und Westen die Lage von Landschaften und Städten beschreiben.",
+   "Der Schüler kann im Vergleich mit dem Klebepunkt vom Anfang begründet die Lage eines bekannten Ortes überprüfen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Unsere Karte von Sachsen-Anhalt",
+   "s": {
+    "titel": "Unsere Karte von Sachsen-Anhalt",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "anw": "Schreibe die Namen an die richtigen Stellen.",
+     "bildart": "eigen",
+     "pkte": "Magdeburg | 42.4 | 43.1\nHalle | 53.8 | 72\nElbe | 56.5 | 15.4\nSaale | 56.4 | 82\nBrocken | 9 | 57.1\nAltmark | 33.8 | 20.6\nBörde | 30.3 | 47.7\nFläming | 72.4 | 50.5\nWeinberge | 46.9 | 88",
+     "modus": "wort",
+     "ratio": 0.829,
+     "typ": "beschriften",
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%2262 38 290 350%22 width=%22290%22 height=%22350%22 stroke-linejoin=%22round%22 stroke-linecap=%22round%22%3E%3Cpath d=%22M186 50 L187 52 L191 52 L192 56 L197 54 L200 56 L201 59 L206 59 L207 60 L207 63 L205 64 L205 66 L207 67 L209 67 L213 70 L216 70 L220 72 L223 72 L223 71 L224 70 L230 71 L230 72 L233 72 L234 70 L234 72 L235 74 L234 76 L239 74 L240 72 L243 75 L243 74 L244 75 L246 81 L247 83 L247 85 L246 85 L246 86 L246 87 L244 86 L244 88 L242 88 L243 90 L242 91 L244 94 L242 95 L241 98 L242 97 L242 98 L244 99 L243 100 L244 102 L245 102 L244 103 L245 105 L245 106 L245 108 L244 111 L245 111 L242 112 L242 113 L239 112 L239 119 L240 120 L237 122 L236 127 L238 125 L240 126 L238 130 L241 132 L244 131 L244 129 L245 128 L244 128 L245 127 L247 128 L247 131 L248 131 L248 131 L248 133 L251 132 L252 133 L252 133 L252 135 L254 134 L254 137 L252 137 L253 139 L252 139 L251 142 L250 142 L250 143 L249 144 L252 146 L250 150 L252 150 L252 151 L250 152 L250 153 L252 155 L247 164 L246 170 L250 174 L246 176 L246 177 L246 181 L244 180 L243 183 L243 183 L248 189 L248 193 L252 195 L253 197 L256 202 L260 202 L263 206 L266 206 L267 204 L269 204 L270 208 L274 209 L274 212 L282 212 L282 211 L282 210 L284 210 L286 207 L287 208 L288 209 L290 209 L291 210 L297 212 L297 215 L298 215 L304 214 L305 219 L308 220 L309 221 L311 220 L311 218 L315 219 L314 221 L317 221 L316 224 L323 224 L324 226 L322 226 L323 227 L322 228 L322 229 L327 230 L327 229 L330 229 L331 228 L334 229 L334 231 L331 231 L331 233 L335 240 L334 242 L335 244 L334 245 L334 246 L334 247 L335 247 L334 249 L336 251 L337 253 L335 253 L336 255 L334 254 L335 257 L322 266 L320 261 L319 262 L319 261 L316 261 L316 264 L314 264 L315 265 L314 265 L312 264 L311 265 L309 264 L308 263 L309 263 L309 261 L307 263 L305 262 L306 260 L306 259 L303 259 L302 260 L298 262 L297 264 L292 262 L289 262 L287 266 L284 269 L283 269 L283 268 L283 267 L280 269 L279 267 L278 269 L274 271 L271 270 L269 272 L269 272 L269 271 L267 271 L265 270 L264 271 L265 272 L263 272 L263 274 L256 273 L251 278 L246 278 L246 277 L245 277 L245 278 L245 279 L241 282 L241 283 L241 286 L241 286 L242 287 L242 289 L239 290 L239 292 L236 293 L238 294 L238 297 L240 298 L240 300 L241 299 L239 301 L240 304 L240 304 L239 305 L239 306 L241 309 L240 310 L241 310 L241 313 L237 315 L238 318 L237 319 L239 320 L238 323 L241 326 L241 330 L242 331 L240 333 L241 334 L239 335 L239 336 L243 336 L243 338 L242 339 L242 343 L245 343 L246 344 L244 346 L244 347 L247 350 L250 349 L250 350 L250 352 L248 354 L248 357 L246 358 L250 358 L251 360 L250 364 L246 368 L245 370 L246 370 L246 372 L244 374 L243 372 L244 371 L242 372 L240 368 L238 370 L238 371 L237 370 L236 371 L236 370 L232 368 L228 370 L223 370 L224 368 L223 367 L222 366 L219 366 L221 363 L217 360 L214 360 L214 358 L213 357 L212 358 L212 357 L210 356 L209 357 L207 356 L204 357 L200 357 L199 358 L199 357 L198 357 L198 356 L198 355 L193 354 L192 350 L190 347 L187 347 L185 350 L185 349 L183 347 L181 346 L179 348 L178 347 L178 349 L175 348 L175 349 L172 349 L171 348 L169 342 L172 340 L171 339 L172 339 L171 338 L171 335 L168 335 L168 332 L167 332 L163 334 L163 332 L163 331 L160 331 L160 329 L163 326 L164 327 L164 328 L165 328 L168 324 L167 323 L169 322 L170 319 L170 320 L171 318 L166 314 L166 313 L167 313 L167 311 L164 311 L163 308 L163 305 L161 304 L160 306 L160 304 L159 305 L157 304 L156 301 L152 302 L152 303 L149 303 L149 302 L147 302 L147 300 L144 302 L139 302 L132 298 L124 300 L126 298 L123 299 L123 298 L122 298 L123 294 L122 294 L122 293 L122 291 L123 290 L119 287 L120 285 L119 284 L119 281 L120 281 L115 278 L115 276 L114 274 L115 272 L119 272 L119 270 L117 270 L118 268 L115 270 L112 266 L110 266 L108 268 L108 265 L104 265 L103 264 L101 264 L102 265 L97 264 L93 260 L93 257 L94 256 L93 254 L91 252 L90 249 L90 247 L86 245 L84 243 L85 242 L84 235 L86 234 L86 233 L84 233 L84 232 L90 228 L92 224 L91 221 L88 220 L88 219 L88 218 L89 216 L92 215 L91 214 L88 214 L89 213 L87 212 L87 211 L85 212 L83 207 L84 206 L87 206 L87 207 L90 207 L89 206 L92 204 L91 202 L95 200 L111 201 L114 199 L123 200 L123 195 L120 194 L120 192 L124 192 L127 190 L127 190 L128 188 L130 188 L130 186 L132 185 L131 184 L132 183 L127 181 L127 178 L129 176 L134 173 L133 171 L131 171 L130 167 L128 166 L126 164 L129 162 L129 161 L126 157 L124 156 L131 154 L132 153 L133 150 L132 151 L130 148 L128 148 L124 144 L124 143 L121 141 L121 139 L119 137 L119 135 L120 135 L120 132 L123 131 L126 132 L121 126 L119 120 L120 118 L119 117 L123 114 L123 111 L118 114 L115 108 L114 106 L114 104 L109 99 L110 97 L109 96 L105 96 L105 93 L106 90 L104 89 L102 85 L103 81 L102 78 L103 78 L103 76 L106 75 L106 74 L120 76 L122 72 L123 72 L124 70 L124 67 L129 66 L134 66 L134 68 L136 69 L141 67 L146 68 L146 70 L148 70 L148 71 L154 70 L154 72 L156 72 L163 68 L165 68 L167 65 L171 62 L174 62 L173 59 L175 52 L176 51 L180 53 L179 52 L180 51 L183 47 L187 46 L188 47 L186 50Z%22 fill=%22%23fff%22 stroke=%22%231e2633%22 stroke-width=%222.4%22/%3E%3Cpath d=%22M270 228 L269 227 L266 231 L265 231 L264 230 L265 227 L260 230 L257 232 L254 230 L251 226 L245 228 L243 230 L241 228 L224 229 L223 227 L211 213 L211 211 L212 208 L211 205 L209 205 L206 206 L204 206 L200 202 L197 204 L195 203 L192 199 L189 191 L189 187 L190 181 L191 180 L194 176 L194 175 L193 172 L198 165 L201 157 L203 156 L208 155 L212 152 L213 150 L216 150 L216 149 L215 146 L217 146 L219 144 L220 140 L221 136 L220 134 L219 129 L219 125 L226 90 L224 84 L225 76 L223 72M206 64 L205 63 L207 60M186 49 L185 49 L186 46M312 264 L309 263M308 262 L307 260 L306 260M303 259 L300 251 L299 242 L300 239 L302 236 L284 230 L281 230 L278 231 L277 230 L274 229 L270 230 L270 228%22 fill=%22none%22 stroke=%22%232d7fd0%22 stroke-width=%223.2%22/%3E%3Cpath d=%22M193 352 L194 345 L196 342 L197 340 L202 338 L207 338 L208 336 L220 330 L223 327 L226 322 L227 318 L226 314 L222 309 L220 303 L217 299 L216 296 L216 294 L217 289 L217 286 L216 283 L213 281 L205 279 L204 275 L199 271 L197 260 L191 252 L192 249 L193 244 L194 241 L197 239 L200 237 L201 236 L199 229 L200 226 L201 222 L206 220 L209 218 L212 214%22 fill=%22none%22 stroke=%22%232d7fd0%22 stroke-width=%223.2%22/%3E%3Ccircle cx=%22185%22 cy=%22189%22 r=%227%22 fill=%22%23e2513b%22 stroke=%22%231e2633%22 stroke-width=%222%22/%3E%3Ccircle cx=%22218%22 cy=%22290%22 r=%225.5%22 fill=%22%231e2633%22/%3E%3Cpath d=%22M88 228l12 20h-24z%22 fill=%22%238a6a45%22 stroke=%22%231e2633%22 stroke-width=%222%22/%3E%3Ccircle cx=%22196%22 cy=%22345%22 r=%224%22 fill=%22%237b4f9c%22/%3E%3Ccircle cx=%22204%22 cy=%22345%22 r=%224%22 fill=%22%237b4f9c%22/%3E%3Ccircle cx=%22200%22 cy=%22352%22 r=%224%22 fill=%22%237b4f9c%22/%3E%3Ccircle cx=%22192%22 cy=%22338%22 r=%224%22 fill=%22%237b4f9c%22/%3E%3Ccircle cx=%22200%22 cy=%22338%22 r=%224%22 fill=%22%237b4f9c%22/%3E%3Ccircle cx=%22208%22 cy=%22338%22 r=%224%22 fill=%22%237b4f9c%22/%3E%3Cg transform=%22translate%28316 80%29%22 fill=%22%231e2633%22 font-family=%22Arial%22 font-size=%2217%22 font-weight=%22700%22 text-anchor=%22middle%22%3E%3Cpath d=%22M0-20L6 0L0 20L-6 0Z%22/%3E%3Cpath d=%22M-20 0L0-6L20 0L0 6Z%22/%3E%3Ctext y=%22-25%22%3EN%3C/text%3E%3Ctext y=%2238%22%3ES%3C/text%3E%3Ctext x=%2229%22 y=%226%22%3EO%3C/text%3E%3Ctext x=%22-30%22 y=%226%22%3EW%3C/text%3E%3C/g%3E%3C/svg%3E",
+     "lin": "4"
+    },
+    {
+     "anw": "In welche Himmelsrichtung liegt der Brocken von Magdeburg aus?",
+     "loesung": "Er liegt im Westen, genauer im Südwesten.",
+     "niveau": 1,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Du fährst von Magdeburg nach Halle. In welche Richtung fährst du und an welchem Fluss liegt Halle?",
+     "loesung": "Ich fahre nach Süden. Halle liegt an der Saale.",
+     "niveau": 2,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Welche Länder grenzen an Sachsen-Anhalt? Schreibe sie mit der Himmelsrichtung auf.",
+     "loesung": "Niedersachsen im Westen, Brandenburg im Osten, Sachsen und Thüringen im Süden.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Landschaftskarten",
+   "s": {
+    "titel": "Vier Landschaftskarten",
+    "groesse": 14
+   },
+   "bs": [
+    {
+     "titel": "Karte 1: Im Norden",
+     "text": "Im Norden liegt die Altmark.\nDas Land ist dort teils eben und teils flachwellig.\nDort liegt auch die Colbitz-Letzlinger Heide.",
+     "stil": "rahmen",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "titel": "Karte 2: In der Mitte",
+     "text": "In der Mitte liegt die Magdeburger Börde.\nDie schwarzen Böden sind dort besonders fruchtbar.\nMagdeburg ist unsere Landeshauptstadt. Die Stadt liegt an der Elbe.",
+     "stil": "rahmen",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "titel": "Karte 3: Im Westen",
+     "text": "Im Westen liegt der Harz.\nDort steht der Brocken. Er ist 1141 Meter hoch und unser höchster Berg.\nIm Nationalpark Harz leben wieder Luchse.",
+     "stil": "rahmen",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "titel": "Karte 4: Im Süden und Osten",
+     "text": "Im Süden wachsen Weintrauben in den Tälern von Saale und Unstrut.\nIm Osten liegt der Fläming. Er grenzt an Brandenburg.\nHalle ist eine große Stadt an der Saale.",
+     "stil": "rahmen",
+     "align": "links",
+     "typ": "kasten"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,443 @@
+{
+ "thema": "sachunterricht/pubertaet",
+ "titel": "Alle verändern sich, jeder in seinem Tempo: Start in die Pubertät",
+ "kurz": "Die Kinder vereinbaren Gesprächsregeln, ordnen Veränderungen der Pubertät zu und erfahren, dass jeder sein eigenes Tempo hat.",
+ "klasse": "4",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Wachstum und Veränderung des Menschen in der Pubertät erklären",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "selbst",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th26-s-1",
+    "t": "Fortpflanzung, Wachstum und Veränderung des Menschen in verschiedenen Lebensabschnitten (von Geburt bis Tod) erklären."
+   }
+  },
+  "kinderziel": "Heute erfahren wir, was sich in der Pubertät verändert und warum das bei jedem zu einer anderen Zeit passiert.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Hilfe des Infotextes",
+     "mass": "richtig",
+     "inhalt": "Veränderungen in der Pubertät den Spalten Mädchen, Jungen und beide",
+     "op": "zuordnen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Infotext, in dem die drei Gruppen eigene Absätze haben",
+     "erw": "mit einer eigenen weiteren Zeile und der Angabe, wo sie im Text steht"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Beispiel von zwei erfundenen Kindern",
+     "mass": "in eigenen Worten",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "dass die Pubertät bei jedem Kind zu einer anderen Zeit beginnt"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Das ist normal, weil …“",
+     "erw": "mit einem Rat, der auch auf Gefühle und Unsicherheit eingeht"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in den Gesprächen der Stunde",
+     "mass": "verlässlich",
+     "inhalt": "die vereinbarten Gesprächsregeln",
+     "op": "einhalten"
+    },
+    "th": [
+     "sozial",
+     "selbst"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit den Regeln als Bildkarten an der Tafel und dem Recht, nur zuzuhören",
+     "erw": "mit der Aufgabe, beim Zusammenfassen an eine Regel zu erinnern"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Ende der Stunde",
+     "mass": "sachlich richtig",
+     "inhalt": "eine Stelle, bei der Kinder mit Fragen oder Sorgen Rat bekommen,",
+     "op": "nennen"
+    },
+    "th": [
+     "selbst"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit der Karte „Nummer gegen Kummer“ an der Tafel",
+     "erw": "mit der Erklärung, wann man dort anrufen kann und was anonym bedeutet"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Kündigt das Thema offen an: „Heute geht es darum, wie aus Kindern Erwachsene werden. Manches davon ist vielleicht zum Kichern, das ist in Ordnung.“\nSchlägt drei Regeln vor und lässt sie ergänzen: „Wir hören einander zu. Niemand wird ausgelacht. Persönliches wird nicht weitererzählt.“\nSagt dazu: „Niemand muss etwas von sich erzählen. Wir sprechen über Menschen, nicht über Kinder aus unserer Klasse.“\nZeigt die Fragenbox: „Hier dürft ihr Fragen ohne Namen einwerfen, auch später.“",
+    "kinder": "Hören zu, ergänzen Regeln, zum Beispiel „Man darf weghören oder passen“.\nZeigen mit dem Daumen, dass sie mit den Regeln einverstanden sind.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "drei Regelkarten an der Tafel"
+     },
+     {
+      "typ": "frei",
+      "name": "Fragenbox mit Deckel"
+     }
+    ],
+    "kommentar": "Klare Regeln und das Recht zu schweigen geben Sicherheit. Unsicherheit wird oft mit Albernheit überspielt, darum wird sie gleich zu Beginn erlaubt und gerahmt."
+   },
+   {
+    "phase": "Hinführung",
+    "min": 7,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Brainstorming"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Legt drei Wortkarten in eine Reihe: Baby, Schulkind, Erwachsene. Wartet.\nImpuls: „Was verändert sich zwischen Schulkind und Erwachsenen? Flüstere es zuerst deinem Partnerkind zu.“\nSammelt an der Tafel und führt das Wort Pubertät ein: „Botenstoffe im Körper, die Hormone, starten diese Zeit.“\nStellt die Leitfrage: „Was verändert sich, und wann?“",
+    "kinder": "Tauschen sich kurz zu zweit aus und nennen Beispiele wie „Man wird größer“ oder „Die Stimme wird tiefer“.\nWiederholen das neue Wort und die Leitfrage.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Wortkarten „Baby“, „Schulkind“, „Erwachsene“, „Pubertät“, „Hormone“"
+     }
+    ],
+    "kommentar": "Die Kinder bringen ein, was sie schon gehört haben, ohne über sich selbst zu sprechen. Das Fachwort erhält so gleich eine Bedeutung."
+   },
+   {
+    "phase": "Erarbeitung",
+    "min": 15,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Textarbeit",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Stellt das Blatt vor und klärt die Wörter Regelblutung, Samenerguss und Stimmbruch ruhig und sachlich.\nErklärt die Sterne: Alle kreuzen die Tabelle an, danach wählt jedes Kind mindestens eine Sternaufgabe.\nSetzt sich zu Kindern, die Hilfe beim Lesen brauchen. Nimmt Fragen leise entgegen oder verweist auf die Fragenbox.",
+    "kinder": "Lesen den Infotext, unterstreichen Wichtiges und kreuzen in der Tabelle an.\nBearbeiten die Aufgabe zu Tom und Lina oder die Aufgabe zu den Gefühlen.\nVergleichen die Kreuze leise mit dem Partnerkind.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Lesen und Ankreuzen erlaubt, sich in Ruhe und für sich mit dem Thema zu befassen. Die erfundenen Kinder ermöglichen es, über Unsicherheit zu sprechen, ohne sich selbst zu zeigen.",
+    "auftrag": [
+     "12 Minuten",
+     "Lies den Text, kreuze an und löse mindestens eine Aufgabe mit Stern.",
+     "Zuerst allein, dann leise mit dem Partnerkind",
+     "Infotext oben auf dem Blatt, Wortkarten an der Tafel",
+     "Fertig, wenn jede Zeile ein Kreuz hat und eine Sternaufgabe gelöst ist.",
+     "Vergleiche die Kreuze mit dem Partnerkind.",
+     "Blatt „Pubertät: Was verändert sich?“"
+    ]
+   },
+   {
+    "phase": "Sicherung",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Überträgt drei Spalten an die Tafel und lässt Kinder Zeilen nennen, die sie wollen.\nFragt: „Tom ist 11 und merkt noch nichts. Was sagt ihr ihm?“\nHält den Merksatz fest: Alle verändern sich, jeder in seinem eigenen Tempo.",
+    "kinder": "Ordnen Beispiele den Spalten zu und berichtigen ihre Blätter.\nSagen zum Beispiel: „Bei manchen beginnt es früher und bei anderen später. Das ist normal.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel mit den Spalten Mädchen, Jungen, beide"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Die Spalte beide zeigt, dass es viel Gemeinsames gibt. Der Merksatz beantwortet die häufige Sorge, mit einem selbst könne etwas nicht stimmen."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 7,
+    "soz": [
+     "ea",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben",
+     "Lehrervortrag"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Verteilt an alle einen gleichen Zettel: „Schreibe eine Frage auf oder ‚Ich habe keine Frage‘. Kein Name.“\nSammelt die Zettel gefaltet in der Box ein und sagt zu, die Fragen in der nächsten Stunde zu beantworten.\nZeigt die Karte „Nummer gegen Kummer“: „Dort können Kinder kostenlos anrufen und müssen ihren Namen nicht sagen.“",
+    "kinder": "Schreiben ihren Zettel, falten ihn und werfen ihn in die Box.\nNennen, wo man Rat bekommt: bei vertrauten Erwachsenen oder bei der „Nummer gegen Kummer“.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "Fragenbox mit Deckel"
+     },
+     {
+      "typ": "frei",
+      "name": "Karte „Nummer gegen Kummer“ mit der Telefonnummer 116 111"
+     }
+    ],
+    "kommentar": "Weil alle einen Zettel abgeben, fällt niemand auf, der eine Frage hat. Die Hilfestelle zeigt den Kindern, dass sie auch außerhalb der Klasse jemanden fragen können."
+   }
+  ],
+  "material": "Für jedes Kind: Blatt „Pubertät: Was verändert sich?“ und ein Zettel aus dem Blatt „Meine Frage“\nFür die Lehrkraft: drei Regelkarten, Wortkarten Baby, Schulkind, Erwachsene, Pubertät, Hormone, Regelblutung, Samenerguss, Stimmbruch, Fragenbox mit Deckel, Karte „Nummer gegen Kummer“\nVorher: Eltern über Ziel, Inhalt und Formen der Sexualerziehung unterrichten, Blatt selbst lesen und Antworten auf erwartbare Fragen vorbereiten.",
+  "notizen": "Didaktischer Schwerpunkt\n– Die Stunde macht eine Botschaft stark: Die Veränderungen sind normal und kommen bei jedem zu einer anderen Zeit. Fortpflanzung und Schwangerschaft folgen in einer eigenen Stunde.\n– Es gibt keine Abbildungen von Körpern, gearbeitet wird mit Text und Zuordnungen.\n– In Thüringen gehört Sexualerziehung zu den Aufgaben der Schule, die Eltern sind vorher zu unterrichten [[thschg 46]].\n\nDifferenzierung\n– Basis: Infotext in kurzen Absätzen, Wortkarten, Satzanfang, Vorlesen in der Kleingruppe.\n– Erweitert: eigene Zeile für die Tabelle, Aufgabe zu Gefühlen und Hilfen.\n– Sprache: Fachwörter werden an der Tafel gesammelt und ruhig erklärt. Kinder dürfen Alltagswörter nennen, die Lehrkraft wiederholt sie mit dem Fachwort.\n– Jedes Kind darf passen. Eine Aufteilung in Mädchen- und Jungengruppen kann angeboten werden, wenn Kinder das wünschen.\n\nSicherheit und Schutz\n– Keine persönlichen Fragen an einzelne Kinder und keine Vergleiche von Körpern.\n– Berichtet ein Kind von etwas, das Sorge macht, spricht die Lehrkraft allein mit ihm und handelt nach dem Schutzkonzept der Schule.\n– Zettel aus der Box erst allein lesen, bevor sie beantwortet werden.\n\nWenn die Zeit knapp wird\n– In der Sicherung reicht die Aufgabe zu Tom mit dem Merksatz. Die Zettel werden in jedem Fall eingesammelt.",
+  "sachanalyse": "Pubertät als Entwicklungszeit\n– In der Pubertät entwickeln sich Kinder zu jungen Erwachsenen. Sie beginnt bei Mädchen etwa um das 9., bei Jungen um das 11. Lebensjahr, bei manchen früher oder später [[iqpu]]\n– Botenstoffe und Geschlechtshormone steuern die Veränderungen, man wird geschlechtsreif [[gbpu]]\n\nKörperliche Veränderungen\n– Bei beiden: Wachstum, Haare unter den Achseln und im Intimbereich, Schweißgeruch [[gbpu]]\n– Fast alle bekommen irgendwann Pickel [[iqak]]\n– Bei Mädchen wächst die Brust [[iqbr]]\n– Die erste Regelblutung kommt bei den meisten zwischen 11 und 15 Jahren [[fplmz]]\n– Hüfte und Po werden runder [[bioez]]\n– Bei Jungen kommen Stimmbruch und erste Samenergüsse, oft im Schlaf [[iqpu]]\n– Barthaare wachsen und die Schultern werden breiter [[bzgm29 16]]\n\nGefühle, Hygiene und Begleitung\n– Die Gefühle fahren auf und ab, plötzliche Gefühlsausbrüche gehören dazu [[iqpu]]\n– Häufig kommt die Frage auf, ob am eigenen Körper alles normal ist [[bioel]]\n– Viele Jugendliche duschen häufiger und benutzen ein Deo [[bioel]]\n– Gesprächsregeln vorab: zuhören, niemanden auslachen, Persönliches nicht weitererzählen [[bzgm29 11]]\n– Eine Fragenbox nimmt Fragen ohne Namen auf [[bzgm29 12]]\n– Die „Nummer gegen Kummer“ berät Kinder kostenlos und ohne Namen [[bzgm29 28]]",
+  "lernvoraussetzungen": "Die Kinder wissen, dass Menschen wachsen und sich vom Baby zum Erwachsenen verändern. Manche haben schon viel über die Pubertät gehört, andere noch kaum etwas oder Ungenaues. Kurze Sachtexte lesen und eine Tabelle ankreuzen sind bekannt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "einen kurzen Sachtext lesen und Angaben wiederfinden",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "Lebensabschnitte wie Baby, Kind und Erwachsener benennen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "Gesprächsregeln der Klasse beachten",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "eine Frage schriftlich stellen",
+     "kb": "methode",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Mit mir stimmt etwas nicht, weil ich anders bin als andere."
+    },
+    {
+     "t": "Bei allen beginnt die Pubertät im gleichen Alter."
+    },
+    {
+     "t": "Viele Kinder kichern oder winken ab, weil sie unsicher sind."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Infotext in Absätzen und Vorlesehilfe für Kinder mit Leseschwierigkeiten",
+     "art": "diff"
+    },
+    {
+     "t": "Weiterführende Sternaufgaben zu Gefühlen und Hilfen für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Fachwörter an der Tafel sichern und ruhig wiederholen",
+     "art": "sprache"
+    },
+    {
+     "t": "Eltern vorher informieren und Fragenbox sowie Zettel vorbereiten",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann mit Hilfe des Infotextes richtig Veränderungen in der Pubertät den Spalten Mädchen, Jungen und beide zuordnen.",
+   "Der Schüler kann am Beispiel von zwei erfundenen Kindern in eigenen Worten erklären, dass die Pubertät bei jedem Kind zu einer anderen Zeit beginnt.",
+   "Der Schüler kann in den Gesprächen der Stunde verlässlich die vereinbarten Gesprächsregeln einhalten.",
+   "Der Schüler kann am Ende der Stunde sachlich richtig eine Stelle, bei der Kinder mit Fragen oder Sorgen Rat bekommen, nennen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Pubertät: Was verändert sich?",
+   "s": {
+    "titel": "Pubertät: Was verändert sich?",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "text": "In der Pubertät werden aus Kindern junge Erwachsene. Botenstoffe im Körper, die **Hormone**, starten diese Zeit.\n**Bei allen:** Man wächst. Haare wachsen unter den Achseln und im Intimbereich. Der Schweiß riecht. Fast alle bekommen Pickel. Die Gefühle gehen auf und ab.\n**Bei Mädchen:** Die Brust wächst. Hüfte und Po werden runder. Die erste Regelblutung kommt, meist zwischen 11 und 15 Jahren.\n**Bei Jungen:** Die Stimme bricht (Stimmbruch). Barthaare wachsen. Die Schultern werden breiter. Der erste Samenerguss kommt, oft im Schlaf.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Bei wem passiert das? Kreuze an.",
+     "vorlage": "eigen",
+     "modus": "tabelle",
+     "n": 10,
+     "items": [
+      [
+       "Man wächst.",
+       2
+      ],
+      [
+       "Die Brust wächst.",
+       0
+      ],
+      [
+       "Die Stimme bricht.",
+       1
+      ],
+      [
+       "Haare wachsen unter den Achseln.",
+       2
+      ],
+      [
+       "Die erste Regelblutung kommt.",
+       0
+      ],
+      [
+       "Barthaare wachsen.",
+       1
+      ],
+      [
+       "Man bekommt Pickel.",
+       2
+      ],
+      [
+       "Der erste Samenerguss kommt.",
+       1
+      ],
+      [
+       "Hüfte und Po werden runder.",
+       0
+      ],
+      [
+       "Der Schweiß riecht.",
+       2
+      ]
+     ],
+     "eigenSpalten": "Mädchen, Jungen, beide",
+     "eigenItems": "",
+     "typ": "gruppen",
+     "lin": "4"
+    },
+    {
+     "anw": "Tom ist 11 und merkt noch nichts. Lina ist 10 und wächst schon schnell. Ist das normal? Erkläre.",
+     "loesung": "Ja. Die Pubertät beginnt bei jedem Kind zu einer anderen Zeit, bei manchen früher und bei anderen später.",
+     "niveau": 2,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Jemand fühlt sich unsicher und fragt sich: Ist bei mir alles normal? Was kann helfen?",
+     "loesung": "Mit einer vertrauten Person sprechen, eine Frage in die Box werfen oder die Nummer gegen Kummer anrufen.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Meine Frage",
+   "s": {
+    "titel": "Meine Frage für die Box",
+    "groesse": 13,
+    "lin": "4",
+    "kopf": {
+     "name": false,
+     "datum": false
+    }
+   },
+   "bs": [
+    {
+     "art": "frage",
+     "woerter": "",
+     "frage": "Schreibe deine Frage auf oder „Ich habe keine Frage“. Kein Name.",
+     "sp": 2,
+     "n": 8,
+     "name": false,
+     "typ": "ticket"
+    }
+   ]
+  }
+ ]
+}

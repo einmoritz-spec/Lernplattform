@@ -1,0 +1,323 @@
+{
+ "thema": "sachunterricht/feuer",
+ "titel": "Unten bleiben, Tür zu und laut rufen, wenn es raucht",
+ "kurz": "Die Kinder üben an vier Stationen, wie man sich bei Rauch rettet oder Hilfe holt, zeichnen ihren Fluchtweg und gehen ihn ab.",
+ "klasse": "3",
+ "dauer": 45,
+ "funktion": "Übung",
+ "plan": {
+  "grobziel": "In einer Notfallsituation bei Brand und Rauch Handlungsmöglichkeiten ableiten und das richtige Verhalten einüben",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "selbst"
+   ],
+   "quelle": {
+    "id": "th26-s-6",
+    "t": "eine Notfallsituation erfassen und Handlungsoptionen ableiten (BO),"
+   }
+  },
+  "kinderziel": "Heute üben wir, was du tust, wenn es raucht.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Entscheidungsparcours unter gespannten Tüchern sich",
+     "mass": "sicher",
+     "inhalt": "tief gebückt oder kriechend unter dem gedachten Rauch",
+     "op": "bewegen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "nach dem Vormachen und dem Bildschild",
+     "erw": "und das Prüfkind dabei mit einem Grund zum Kopf unten beraten"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an den Entscheidungsstellen zu Aufzug, Kuscheltier und Tür",
+     "mass": "begründet",
+     "inhalt": "das richtige Verhalten",
+     "op": "auswählen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den zwei Bildern der Stationskarte und dem Vormachen",
+     "erw": "mit dem Grund in einem Satz mit „weil“ nach der Warum-Karte"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an der Station „Weg versperrt“",
+     "mass": "in der richtigen Reihenfolge",
+     "inhalt": "Türschließen, Abdichten, Rufen und Winken",
+     "op": "vorführen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den vier Bildern auf der Stationskarte",
+     "erw": "ohne Bilder und mit einer Begründung für jeden Schritt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "auf dem vorbereiteten Grundriss",
+     "mass": "lückenlos",
+     "inhalt": "den Weg vom eigenen Platz bis zum Sammelplatz",
+     "op": "einzeichnen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Finger vorgefahren und mit Hilfe des Partnerkinds",
+     "erw": "und zusätzlich einen zweiten Weg gestrichelt"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Erzählen",
+     "Vormachen"
+    ],
+    "tz": [],
+    "lehrer": "Kündigt an: „Heute üben wir. Es brennt nicht, und es gibt keinen Rauch.“\nSpannt mit zwei Kindern das graue Tuch hoch über die Köpfe und senkt es langsam bis auf Brusthöhe der sitzenden Kinder.\nFragt: „Das Tuch ist der Rauch. Er kommt von oben. Wo ist noch die beste Luft?“\nNennt das Ziel: Heute übt ihr, wie ihr aus einem verrauchten Raum herauskommt oder Hilfe holt.",
+    "kinder": "Hören zu. Wer schon einen Probealarm erlebt hat, hebt die Hand.\nBeobachten das sinkende Tuch.\nAntworten etwa „unten am Boden“ und zeigen mit der Hand dorthin.\nWiederholen: „Rauch steigt nach oben, ich bleibe unten.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 graues Tuch (Bettlaken)"
+     }
+    ],
+    "kommentar": "Rauch wird sonst nur als etwas Sichtbares erlebt. Das sinkende Tuch macht vorstellbar, warum man sich unten bewegt, ohne Angst zu erzeugen."
+   },
+   {
+    "phase": "Entscheidungsparcours",
+    "min": 17,
+    "soz": [
+     "ga"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Stationenlernen",
+     "Rollenspiel"
+    ],
+    "tz": [
+     1,
+     2,
+     3
+    ],
+    "lehrer": "Zeigt an Station C in einer Minute das Gehen unter dem Rauch: in die Hocke, auf Hände und Knie, Kopf unten.\nTeilt 4 Gruppen zu 6 Kindern ein und gibt jeder ihre Startstation. Erklärt: „Erst entscheiden, dann vormachen, dann den Grund sagen.“\nStellt je Runde 3 Minuten ein und gibt das Wechselzeichen (Triangel).\nBleibt bei Station D und sieht zu C hinüber. Fragt an D: „Warum rennst du nicht durch den Flur?“ und an C: „Was passiert, wenn die Tür offen bleibt?“\nLässt nach der vierten Runde alle am Platz ihrer letzten Station stehen und sammelt die Stationskarten ein.",
+    "kinder": "Sehen beim Vormachen zu.\nGehen als Gruppe zur Startstation. Ein Kind liest die Karte vor, die Gruppe einigt sich.\nKriechen nacheinander unter dem Tuch hindurch und handeln so, wie sie entschieden haben. Wer wartet, ist „Prüfkind“ und achtet darauf: Ist der Kopf unten?\nAntworten etwa: „Im Flur ist Rauch, da bekomme ich keine Luft.“ „Dann kommt der Rauch hinterher.“\nLegen die Station auf Anfang zurück und wechseln im Uhrzeigersinn.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "4 Stationen mit Stationskarten A bis D (Aufbau in den Notizen)"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Verhalten im Notfall muss man tun, nicht nur wissen. An jeder Station steht genau eine Entscheidung, so bleibt sie unter Bewegung im Kopf. Bei sechs Kindern je Station kommt jedes in drei Minuten einmal dran.",
+    "auftrag": [
+     "4 mal 3 Minuten",
+     "Entscheidet an jeder Station, macht es vor und sagt den Grund.",
+     "In der Sechsergruppe",
+     "Bildschild an jeder Station, Warum-Karte",
+     "Fertig, wenn jedes Kind einmal unter dem Tuch war.",
+     "Das Prüfkind achtet darauf: Kopf unten, richtig entschieden.",
+     "Stationskarten A bis D"
+    ]
+   },
+   {
+    "phase": "Gründe klären",
+    "min": 8,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Legt die vier Stationsbilder in die Mitte. Fragt je Bild: „Was habt ihr getan, und warum?“\nFragt: „Du siehst ein kleines Feuer. Holst du erst Wasser?“ Erzählt: „Ein Papierkorb brennt. Nach etwa 20 Sekunden brennt alles darin, nach etwa 40 Sekunden der Vorhang.“ Zählt die 40 Sekunden leise mit den Fingern an.\nZeigt das Papierbild des Rauchwarnmelders und gibt den Murmelauftrag: „Wo gehört er hin und warum?“\nBittet ein Paar mit Melderkarte, den Melder mit dem Klebestreifen an die richtige Stelle der gezeichneten Zimmerskizze zu setzen und zu erklären.",
+    "kinder": "Nennen Tat und Grund: Treppe statt Aufzug, Kuscheltier liegen lassen, Tür zu, am Fenster rufen.\nBegründen: „Zum Löschen ist es schnell zu spät. Ich gehe raus und hole Hilfe.“\nSprechen zu zweit, die Kinder mit Melderkarte erklären dem Partnerkind.\nDas Melderpaar setzt den Melder an die Decke und sagt: „Der Rauch steigt nach oben, dort merkt der Melder ihn.“ Die anderen nicken oder verbessern.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "4 Stationsbilder, Zimmerskizze an der Tafel, Papiermelder mit Klebestreifen, 6 Melderkarten"
+     }
+    ],
+    "kommentar": "Erst die Gründe machen die Regeln auf neue Lagen übertragbar. Der eigene Löschversuch wird ausdrücklich besprochen, weil Kinder gern selbst helfen wollen."
+   },
+   {
+    "phase": "Fluchtweg planen und gehen",
+    "min": 9,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Erkunden"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Verteilt je Kind den Grundriss. Zeigt darauf Klassenraum, Tür, Flur, Treppe, Ausgang und den Sammelplatz (Kreis mit S).\nGibt 3 Minuten: „Zeichnet mit dem Finger, dann mit Buntstift euren Weg. Kreuzt an, welche Tür ihr hinter euch schließt.“\nSagt an: „Jetzt gehen wir ihn. Zügig, nicht rennen. Jacken und Ranzen bleiben hier.“\nFührt die Klasse bis zum Sammelplatz, lässt auf dem Weg grüne Rettungsschilder zeigen und zählt am Ziel durch.",
+    "kinder": "Suchen auf dem Grundriss ihren Sitzplatz.\nFahren den Weg zuerst mit dem Finger ab, vergleichen zu zweit und zeichnen ihn ein. Wer fertig ist, sucht einen zweiten Weg und zeichnet ihn gestrichelt.\nStellen sich ohne Sachen auf, das letzte Kind schließt die Klassenzimmertür.\nZeigen die Schilder, stellen sich am Sammelplatz auf und melden, ob das Partnerkind da ist.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Kind 1 Grundriss (Kopie der Skizze), Buntstifte"
+     }
+    ],
+    "kommentar": "Der Plan verbindet die geübten Regeln mit dem eigenen Schulhaus. Erst das Abgehen zeigt, ob der gezeichnete Weg wirklich verstanden ist.",
+    "auftrag": [
+     "3 Minuten zum Zeichnen, danach gemeinsam gehen",
+     "Zeichne deinen Weg vom Sitzplatz bis zum Sammelplatz ein.",
+     "Erst allein, dann mit dem Partnerkind vergleichen",
+     "Grundriss mit Treppe, Ausgang und Sammelplatz",
+     "Fertig, wenn die Linie bis zum S reicht.",
+     "Partnerkind fährt die Linie nach, dann gehen alle den Weg.",
+     "Fluchtwegplan"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Daumenprobe",
+     "Blitzlicht"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Bleibt am Sammelplatz und stellt drei Lagen: „Im Flur ist dichter Rauch. Du rennst durch.“ „Dein Hase aus Stoff liegt im Zimmer, du holst ihn.“ „Du bist draußen und rufst mit einem Erwachsenen die 112.“\nFragt nach jeder Lage: „Daumen hoch oder runter? Warum?“\nFragt: „Du hast Angst und willst dich unter das Bett legen. Was sagst du dir?“\nLässt reihum, soweit die Zeit reicht, den Satz beenden: „Wenn es raucht, …“ und geht mit der Klasse zurück.",
+    "kinder": "Zeigen runter, runter, hoch.\nBegründen: „Rauch ist giftig.“ „Mein Leben ist wichtiger.“\nAntworten: „Nicht verstecken, sonst findet mich keiner.“\nSagen ihren Satz, zum Beispiel „… bleibe ich unten und gehe raus.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Klassenliste, die drei Lagen"
+     }
+    ],
+    "kommentar": "Die neuen Lagen prüfen, ob die Kinder begründen oder nur nachmachen. Am Sammelplatz endet die Übung dort, wo sie auch im Ernstfall endet."
+   }
+  ],
+  "material": "Stationen: 4 Bettlaken oder Tücher, je 2 stabile Stühle pro Tuch (Tuch an den Lehnen festbinden, etwa 80 cm hoch), 4 Stationskarten A bis D mit Bild, 4 Warum-Karten\nStation A: Blatt mit gezeichneter Aufzugtür, Blatt mit gezeichneter Treppe; B: 1 Stofftier, Blatt „Ausgang“; C: die Klassenzimmer- oder Nebenraumtür; D: 1 Stellwand oder großer Karton als „Tür“, 1 alte Decke, 1 Fenster (bleibt zu)\nKreis: 1 graues Tuch, Zimmerskizze an der Tafel (Zimmer von der Seite mit Boden, Wand, Decke), 1 Melder aus Papier mit Klebestreifen, 6 Melderkarten\nJe Kind: 1 Grundriss (vorher von Hand skizziert und kopiert: Klassenraum mit Tür und Fenster, Flur, Treppe, Ausgang, Sammelplatz als Kreis mit S), 1 Buntstift\nLehrkraft: Triangel, Timer, Klassenliste",
+  "notizen": "Didaktischer Schwerpunkt\n– Rauch ist gefährlicher als Feuer: unten bleiben, raus, Tür zu, nicht verstecken. Verbrennung und Löschen sind Thema der anderen Beispielstunde, der Notruf mit den fünf W ist eine eigene.\n– Niemand spielt Feuer. Geübt wird mit ruhiger Stimme, nichts wird auf Zeit gemacht.\nKarten\n– Station A (Bild Aufzug und Treppe): „Ihr seid im zweiten Stock. Es raucht. Aufzug oder Treppe?“ Richtig: Treppe.\n– Station B (Bild Stofftier und Ausgang): „Dein Kuscheltier liegt da hinten. Holst du es oder gehst du raus?“ Richtig: raus.\n– Station C (Bild Tür offen und zu): „Du gehst aus dem verrauchten Zimmer. Lässt du die Tür offen oder machst du sie zu?“ Richtig: zu, nicht abschließen.\n– Station D (4 Bilder): „Der Flur ist voller Rauch. Du kommst nicht hinaus.“ 1 Tür schließen, 2 Decke vor den Schlitz, 3 ans Fenster, 4 „Hilfe! Feuer!“ rufen und winken.\n– Warum-Karten: A „Warum ist der Aufzug falsch? Tipp: Ein Aufzug kann stecken bleiben. Sage: Ich nehme die Treppe, weil …“ B „Warum ist dein Leben wichtiger?“ C „Was hält die Tür auf?“ (Feuer und Rauch) D „Woher soll die Feuerwehr wissen, wo du bist?“\n– Melderkarte: „Der Rauchwarnmelder piept laut, wenn Rauch in ihn zieht. Er gehört an die Decke, weil Rauch nach oben steigt.“\nAufbau und Ablauf\n– Die 4 Stationen in die 4 Raumecken, vor der Stunde aufbauen. Unter jedem Tuch eine Kriechstrecke von etwa 2 m, das Schild mit der Entscheidung am Ende.\n– A: am Ende nach rechts zur „Treppe“ oder nach links zum „Aufzug“. B: das Stofftier liegt seitlich neben der Strecke. C: Tuch direkt vor der Tür, nach dem Hinausgehen schließt jedes Kind sie und kommt wieder herein. D: Tuch vor der „Tür“ aus Karton, dahinter das Fenster.\n– An D rufen immer höchstens zwei Kinder gleichzeitig, die anderen winken.\nTafelbild\n– Es raucht: unten bleiben. Raus, Tür zu. Nicht verstecken. Kein Aufzug. Weg versperrt: Tür zu, abdichten, rufen und winken. Draußen: 112.\nDifferenzierung\n– Basis: Bildschilder, Vormachen, Finger auf dem Plan. Erweitert: Warum-Karte an jeder Station, Melderkarte zum Erklären, zweiter Fluchtweg. Alle kriechen, entscheiden und rufen.\nSicherheit\n– Schulleitung und Nachbarklassen vorher über die Übung und die Rufe informieren. Die Fenster bleiben geschlossen, niemand steigt auf Stühle oder Fensterbänke.\n– Kein Feuer, kein Nebel. Tücher fest knoten, bevor die Kinder kommen. Niemand wird eingesperrt oder unter einem Tuch zugedeckt.\n– Vorher bei Eltern und Kollegium erfragen, ob ein Kind einen Brand erlebt hat. Es darf zuschauen und Prüfkind sein. Wer nicht kriechen kann, geht gebückt oder rollt tief.\n– Beim Gehen nach draußen gilt die Aufsicht wie beim Probealarm, Weg und Sammelplatz vorher ansehen.\nWenn die Zeit knapp wird\n– Stationen nach 2,5 Minuten wechseln. Liegt der Sammelplatz weit, nur bis zum Ausgang gehen und den Rest am Plan zeigen.",
+  "sachanalyse": "Rauch\n– Rauch steigt nach oben, unten am Boden bleibt die Luft länger gut, darum verlässt man verrauchte Räume kriechend [[lfr 81]]\n– Die Luft anzuhalten hilft nur kurz, man muss sich so schnell wie möglich aus dem Gefahrenbereich retten [[lfr 80]]\n– Viele Brandopfer sterben nicht an Verbrennungen, sondern an giftigen Rauchgasen [[lfr 80]]\nRichtig handeln\n– Sofort den Raum verlassen und die Tür schließen, dann kommen Feuer und Rauch nicht so schnell hinterher [[lfr 113]]\n– Nicht im Schrank oder unter dem Bett verstecken, sonst wird man nicht gefunden [[lfr 81]]\n– Spielsachen und Kuscheltier bleiben zurück, das Leben ist wichtiger [[lfr 113]]\n– Keinen Aufzug benutzen, zügig gehen, nicht rennen [[lfr 111]]\n– Ist der Weg verraucht: Tür schließen, Schlitz abdichten, am Fenster rufen und winken; das wird geübt, weil es unter Stress schwerfällt [[lfr 81]]\nIn der Schule und zu Hause\n– Die Sammelstelle muss allen bekannt sein, jeder Raum sollte zwei Fluchtwege haben [[lfr 83]]\n– Bei Alarm bleiben Schulsachen und Jacken liegen, die Klassentür wird geschlossen, aber nicht abgesperrt [[lfr 102]]\n– Rauchwarnmelder gehören an die Decke, weil Rauch nach oben steigt [[lfr 85]]",
+  "lernvoraussetzungen": "Viele Kinder haben schon einen Probealarm erlebt und kennen die Nummer 112. Was sie tun, wenn der Weg verraucht ist oder sie allein sind, ist oft unklar. Arbeiten an Stationen in Gruppen und einfache Grundrisse sind bekannt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "wissen, wo der Sammelplatz ihrer Klasse ist oder dass es einen gibt",
+     "kb": "sach",
+     "tz": [
+      4
+     ]
+    },
+    {
+     "t": "kurze Karten in der Gruppe vorlesen und sich einigen",
+     "kb": "methode",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "einen Raum von oben auf einer Skizze wiedererkennen",
+     "kb": "methode",
+     "tz": [
+      4
+     ]
+    },
+    {
+     "t": "in einer Übung ruhig bleiben und Signale beachten",
+     "kb": "selbst",
+     "tz": [
+      1,
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Im Brandfall verstecke ich mich, dann bin ich sicher."
+    },
+    {
+     "t": "Ein kleines Feuer lösche ich schnell selbst."
+    },
+    {
+     "t": "Vor allem die Flammen sind gefährlich, Rauch stört nur beim Sehen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Bildschilder und Vormachen an jeder Station",
+     "art": "diff"
+    },
+    {
+     "t": "Warum-Karten und Melderkarte für Kinder, die schneller begründen",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter verraucht, abdichten, Sammelplatz mit Bild an der Tafel klären",
+     "art": "sprache"
+    },
+    {
+     "t": "Stationen vorher aufbauen, Weg zum Sammelplatz selbst abgehen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann beim Entscheidungsparcours unter gespannten Tüchern sich sicher tief gebückt oder kriechend unter dem gedachten Rauch bewegen.",
+   "Der Schüler kann an den Entscheidungsstellen zu Aufzug, Kuscheltier und Tür begründet das richtige Verhalten auswählen.",
+   "Der Schüler kann an der Station „Weg versperrt“ in der richtigen Reihenfolge Türschließen, Abdichten, Rufen und Winken vorführen.",
+   "Der Schüler kann auf dem vorbereiteten Grundriss lückenlos den Weg vom eigenen Platz bis zum Sammelplatz einzeichnen."
+  ]
+ },
+ "blaetter": []
+}

@@ -142,7 +142,7 @@
     for (const g of Object.values(gruppen)) if (g.length > 1) g.forEach((e, i) => {
       const b = String.fromCharCode(97 + i);
       const ers = s => s.replace(/\((\d{4}|o\. J\.)\)\./, (m, j) => j === "o. J." ? `(o. J.-${b}).` : `(${j}${b}).`);
-      e.text = ers(e.text); e.html = ers(e.html);
+      e.text = ers(e.text); e.html = ers(e.html); e.buchstabe = b;
     });
     return out;
   }

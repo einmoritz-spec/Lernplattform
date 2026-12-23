@@ -1,0 +1,507 @@
+{
+ "thema": "werken/grafisch-programmieren",
+ "titel": "Wenn es dunkel wird: Wir programmieren ein Nachtlicht",
+ "kurz": "Die Kinder planen ein Nachtlicht mit Flussdiagramm, programmieren wenn, dann, sonst am Minicomputer und suchen Fehler.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Einfache, grafische Programmierbefehle zur Lösung konkreter Aufgaben anwenden",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-we-17",
+    "t": "einfache, grafische Programmierbefehle zur Lösung konkreter Aufgaben anwenden"
+   }
+  },
+  "kinderziel": "Heute programmiere ich ein Licht, das von selbst angeht, wenn es dunkel ist.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Beispiel des Nachtlichts",
+     "mass": "richtig",
+     "inhalt": "die Teile des Geräts der Eingabe, Verarbeitung und Ausgabe",
+     "op": "zuordnen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "daw": "erkundenT",
+    "diff": {
+     "an": true,
+     "basis": "mit Bildkarten zu Messen, Entscheiden und Leuchten",
+     "erw": "mit einem zweiten Gerät aus dem Alltag nach dem EVA-Prinzip"
+    },
+    "quelle": {
+     "id": "th26-we-17",
+     "t": "Ursache-Wirkungs-Zusammenhänge in Programmen erkennen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit dem Planungsblatt",
+     "mass": "vor dem Programmieren",
+     "inhalt": "den Ablauf des Nachtlichts als Flussdiagramm",
+     "op": "aufzeichnen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "daw": "planen",
+    "diff": {
+     "an": true,
+     "basis": "mit vorgegebenen Wörtern dunkel, Licht an, Licht aus",
+     "erw": "mit einer zusätzlichen Pause und einer Begründung"
+    },
+    "quelle": {
+     "id": "th26-we-17",
+     "t": "zur Visualisierung von Abläufen Hilfsmittel wie Flussdiagramme nutzen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "zu zweit am Minicomputer",
+     "mass": "mit passenden Blöcken",
+     "inhalt": "ein Programm mit „dauerhaft“ und „wenn, dann, sonst“",
+     "op": "zusammenstecken"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "daw": "konstruieren",
+    "diff": {
+     "an": true,
+     "basis": "mit einem vorbereiteten Programm, in dem nur die Blöcke im Inneren fehlen",
+     "erw": "mit einem zweiten Signal, zum Beispiel einem Ton"
+    },
+    "quelle": {
+     "id": "th26-we-17",
+     "t": "einfache, grafische Programmierbefehle zur Lösung konkreter Aufgaben anwenden"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit den fünf Suchschritten",
+     "mass": "ohne alles zu löschen",
+     "inhalt": "den Fehler in einem Programm",
+     "op": "beheben"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "III",
+    "daw": "praesentierenT",
+    "diff": {
+     "an": true,
+     "basis": "mit Programm 1 und der Hilfe „Was passiert im Hellen?“",
+     "erw": "mit den Programmen 2 und 3 und einer eigenen Falle für ein anderes Paar"
+    },
+    "quelle": {
+     "id": "th26-we-17",
+     "t": "Fehlersuche und Optimierung als Teil des Arbeitsprozesses verstehen und umsetzen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zeigt den Minicomputer mit fertigem Nachtlicht: Sie hält die Hand darüber, das Licht geht an, sie nimmt sie weg, es geht aus. Sagt nichts.\nFragt: „Was passiert? Woran merkt das Gerät, dass es dunkel ist?“\nSchreibt die Forscherfrage an: Wie bringen wir dem Gerät bei, im Dunkeln Licht zu machen?\nSagt: „Wir brauchen kein Konto und geben keine Namen ein.“",
+    "kinder": "Beobachten und vermuten: „Das Licht geht an, wenn die Hand drüber ist.“\nÜberlegen, was das Gerät misst, und vermuten: „Es hat ein Auge“ oder „Es merkt, dass es dunkel ist.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Minicomputer (Calliope mini) mit vorbereitetem Nachtlicht-Programm, Karton zum Abdunkeln"
+     }
+    ],
+    "kommentar": "Das stumme Vorführen lässt die Kinder selbst beschreiben, was passiert. Daraus entstehen die Begriffe Sensor, Bedingung und Ausgabe an einem sichtbaren Gerät."
+   },
+   {
+    "phase": "Planung",
+    "min": 15,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Benennt am Gerät das LED-Feld als Sensor für Helligkeit und die farbigen LEDs als Lampe.\nFührt EVA ein: „Eingabe, Verarbeitung, Ausgabe“, und lässt die Kinder die Teile zuordnen.\nZeigt am Beispiel Regenschirm: „Wenn es regnet, dann nehme ich den Schirm, sonst nicht.“\nLässt Paare das Flussdiagramm und die Tabelle ausfüllen, bevor sie an die Geräte gehen.",
+    "kinder": "Ordnen Messen, Entscheiden und Leuchten der Eingabe, Verarbeitung und Ausgabe zu.\nFormulieren eigene Wenn-dann-Sätze.\nFüllen das Flussdiagramm aus und erklären es dem Partner.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "thema",
+      "ref": "werken/grafisch-programmieren?abschnitt=ideen",
+      "name": "Flussdiagramm vor dem Programmieren"
+     }
+    ],
+    "kommentar": "Wer zuerst plant, probiert später weniger blind. Die Raute macht sichtbar, dass es zwei Wege gibt, was die typische Vorstellung korrigiert, der Dann-Teil laufe immer.",
+    "auftrag": [
+     "10 Minuten",
+     "Füllt Flussdiagramm und Tabelle aus.",
+     "Zu zweit",
+     "Bild des Geräts an der Tafel, Wörter dunkel, an, aus",
+     "Fertig, wenn beide Kästen und die Raute beschriftet sind.",
+     "Ein Paar erklärt seinen Plan, die anderen prüfen beide Wege.",
+     "Planungsblatt „Mein Nachtlicht“"
+    ]
+   },
+   {
+    "phase": "Programmieren",
+    "min": 30,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Versuch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Zeigt kurz, wo die Blöcke „dauerhaft“, „wenn, dann, sonst“, die Helligkeit und die LED liegen. Sie heißen je nach Editor etwas anders.\nRegel: Ein Kind steuert, das andere liest vom Plan vor, nach fünf Minuten wird getauscht.\nLässt zuerst den Lichtwert anzeigen, im Hellen und unter dem Karton. Daraus wählen die Paare ihre Zahl.\nFragt: „Was passiert im Dunkeln? Passt das zu deinem Plan?“\nSchnelle Paare ergänzen einen Ton.",
+    "kinder": "Stecken die Blöcke nach ihrem Plan zusammen.\nLesen den Lichtwert ab und wählen die Zahl für „dunkel“.\nTesten zuerst im Simulator, übertragen dann auf das Gerät und halten die Hand darüber.\nÄndern bei Fehlern nur einen Block und testen erneut.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Paar: Laptop oder Tablet, Minicomputer, USB-Kabel, Karton zum Abdunkeln"
+     },
+     {
+      "typ": "frei",
+      "name": "Editor MakeCode oder Open Roberta (vorher mit den Schulgeräten geprüft)"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Zu zweit mit festen Rollen denken beide mit. Das Testen auf dem echten Gerät ist wichtig, weil der Simulator manche Fehler nicht zeigt [[hsecal]].",
+    "auftrag": [
+     "25 Minuten",
+     "Baut das Programm nach eurem Plan, testet im Simulator und auf dem Gerät.",
+     "Zu zweit, Rollen tauschen",
+     "Planungsblatt, Bild der Blöcke an der Tafel, Hilfe zuerst beim Nachbarpaar",
+     "Fertig, wenn das Licht im Dunkeln an und im Hellen aus ist.",
+     "Haltet die Hand über das Gerät und vergleicht mit dem Plan.",
+     "Programm „Nachtlicht“ am Minicomputer"
+    ]
+   },
+   {
+    "phase": "Bewegungspause",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [],
+    "lehrer": "Spielt „Wenn-dann“: „Wenn ich klatsche, dann steht ihr auf, sonst bleibt ihr sitzen.“",
+    "kinder": "Reagieren auf das Signal und beachten den Sonst-Fall.",
+    "medien": [],
+    "kommentar": "Die Pause übt nebenbei die Bedingung mit beiden Wegen und lockert nach dem Arbeiten am Bildschirm."
+   },
+   {
+    "phase": "Programm-Detektive",
+    "min": 22,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Verteilt das Blatt mit drei Programmen und erklärt die fünf Suchschritte.\nFragt vor jedem Programm: „Was wird wohl passieren?“\nLässt die Paare ihre Vorhersage am Simulator prüfen.\nSammelt zum Schluss: Welche Fehler waren es? Schreibt „sonst“, „dauerhaft“ und „<“ an die Tafel.",
+    "kinder": "Sagen voraus, was jedes Programm tut, und erklären es laut.\nLösen die Aufgaben nach Sternen und testen ihre Verbesserung.\nBerichten, welchen Fehler sie gefunden haben.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "thema",
+      "ref": "werken/grafisch-programmieren?abschnitt=versuche",
+      "name": "Programm-Detektive"
+     }
+    ],
+    "kommentar": "Fehler in fremden Programmen zu suchen fällt leichter als im eigenen. Die Vorhersage vor dem Testen zwingt die Kinder, das Programm Block für Block zu lesen.",
+    "auftrag": [
+     "18 Minuten",
+     "Sagt voraus, sucht den Fehler und verbessert ihn.",
+     "Zu zweit",
+     "Fünf Suchschritte auf dem Blatt, Planungsblatt",
+     "Fertig, wenn mindestens Programm 1 verbessert ist.",
+     "Testet die Verbesserung im Simulator.",
+     "Blatt „Programm-Detektive“"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Zeigt das Bild zum EVA-Prinzip und fragt: „Passt euer Programm dazu? Wo ist die Entscheidung?“\nFragt: „Was habt ihr gemacht, als es nicht ging?“\nDaumenprobe: „Ich kann erklären, was wenn, dann und sonst bedeuten.“\nGibt den Ausblick: „Beim nächsten Mal programmieren wir einen Schrittzähler.“",
+    "kinder": "Zeigen am Bild Eingabe, Verarbeitung und Ausgabe.\nBerichten von ihrer Fehlersuche, zum Beispiel „Wir haben nur einen Block geändert“.\nSchätzen sich mit dem Daumen ein.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Bild zum EVA-Prinzip von der Themenseite der App"
+     }
+    ],
+    "kommentar": "Die Reflexion verbindet das eigene Programm mit dem Modell EVA. Sie macht außerdem deutlich, dass Fehlersuche ein normaler Teil der Arbeit ist."
+   }
+  ],
+  "material": "Für jedes Paar: Laptop oder Tablet, Minicomputer (Calliope mini) mit USB-Kabel, kleiner Karton zum Abdunkeln, Planungsblatt, Blatt „Programm-Detektive“\nFür die Basis: Bildkarten Messen, Entscheiden und Leuchten, Wortkärtchen zum Ankleben, vorbereitetes Programm ohne die inneren Blöcke\nFür die Lehrkraft: Gerät mit fertigem Nachtlicht, Beamer, Ersatzkabel\nVorher ausprobieren: Editor, Übertragung per USB, Lichtwert im Klassenraum, Ausgabe auf den farbigen LEDs statt auf dem Feld, damit die Messung nicht gestört wird.\nGibt es keine Geräte, wird im Simulator von Open Roberta getestet.",
+  "notizen": "Didaktischer Schwerpunkt\n– Ein Konzept steht im Mittelpunkt: die Bedingung mit beiden Wegen innerhalb einer Schleife. Variablen kommen erst später.\n– Erst planen, dann stecken, dann testen und nur einen Block ändern.\n\nDifferenzierung\n– Basis: vorbereitetes Programm, in dem nur die inneren Blöcke fehlen, Wörter zum Ankleben, Programm-Detektive nur mit Programm 1.\n– Erweitert: Ton ergänzen, eigene Zahl für „dunkel“ begründen, eigene Falle für ein anderes Paar.\n– Sprache: Sensor, Bedingung, sonst und Schleife mit Gerät oder Bild an die Tafel.\n– Gleicher Start für alle, weitere Aufgaben nach Können.\n\nSicherheit und Datenschutz\n– Kabel so legen, dass niemand stolpert. Kinder arbeiten ohne Konto und geben keine Namen oder Fotos ein.\n– Geräte nicht in Wasser und nicht in den Mund.\n\nWenn die Zeit knapp wird\n– Programm 3 weglassen und das Übertragen auf das Gerät bei nur zwei Paaren gemeinsam zeigen.",
+  "sachanalyse": "Bausteine eines Programms\n– Bei der Bedingung prüft das Programm etwas und entscheidet: wenn, dann, sonst [[calab]]\n– Eine Schleife wiederholt Befehle, endlos oder eine festgelegte Anzahl von Malen [[bbfb3]]\n– Beim Beispiel „Smart-Licht“ geht das Licht für fünf Sekunden an, wenn es lauter als ein bestimmter Wert ist [[calab]]\nEingabe, Verarbeitung, Ausgabe\n– Am Minicomputer lassen sich die Bauteile der Eingabe, Verarbeitung und Ausgabe zuordnen [[calab]]\n– Der Calliope mini 3 hat ein LED-Feld, das auch Helligkeit misst, sowie drei farbige Leuchtdioden und ein Mikrofon [[caldoc]]\nFehlersuche\n– Debugging beginnt damit, das Programm laufen zu lassen und zu beschreiben, was passieren sollte und was passiert [[mdiss]]\n– Anfängerinnen und Anfänger probieren oft viel aus und bauen dabei neue Fehler ein [[mdbg]]\n– Ein Programm schon beim Planen in Teile zu zerlegen und jeden Teil zu testen, hilft [[calab]]\n– Der Simulator deckt grobe Fehler auf, manche zeigen sich erst auf dem Gerät [[hsecal]]\nDatenschutz\n– Kinder verraten Fremden im Netz keine persönlichen Daten und geben keine Passwörter weiter [[iabcds]]",
+  "lernvoraussetzungen": "Die Kinder kennen Befehle und die Reihenfolge aus dem Programmieren ohne Computer und bedienen Maus oder Tablet. Sensoren, Bedingungen und der Editor sind neu.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Befehle in fester Reihenfolge lesen",
+     "kb": "sach",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "am Laptop oder Tablet Blöcke mit der Maus verschieben",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "zu zweit Rollen tauschen",
+     "kb": "selbst",
+     "tz": [
+      3,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Der Teil nach „dann“ wird immer ausgeführt.",
+     "b": [
+      "evidokunz"
+     ]
+    },
+    {
+     "t": "Das Programm prüft die Helligkeit nur einmal, auch ohne Schleife reicht das."
+    },
+    {
+     "t": "Bei einem Fehler alles löschen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Vorbereitete Programme mit Lücken für Paare mit Unterstützungsbedarf",
+     "art": "diff"
+    },
+    {
+     "t": "Ton, eigene Zahl und eigene Falle für schnelle Paare",
+     "art": "diff"
+    },
+    {
+     "t": "Fachwörter mit Gerät und Bild zeigen",
+     "art": "sprache"
+    },
+    {
+     "t": "Geräte, Kabel und Übertragung am Vortag testen",
+     "art": "material"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können am Beispiel des Nachtlichts richtig die Teile des Geräts der Eingabe, Verarbeitung und Ausgabe zuordnen.",
+   "Die Schülerinnen und Schüler können mit dem Planungsblatt vor dem Programmieren den Ablauf des Nachtlichts als Flussdiagramm aufzeichnen.",
+   "Die Schülerinnen und Schüler können zu zweit am Minicomputer mit passenden Blöcken ein Programm mit „dauerhaft“ und „wenn, dann, sonst“ zusammenstecken.",
+   "Die Schülerinnen und Schüler können mit den fünf Suchschritten ohne alles zu löschen den Fehler in einem Programm beheben."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Planungsblatt: Mein Nachtlicht",
+   "s": {
+    "titel": "Mein Nachtlicht",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "titel": "Auftrag",
+     "text": "Das Licht soll **angehen, wenn es dunkel ist**, und **ausgehen, wenn es hell ist**.",
+     "stil": "idee",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Trage in den Plan ein: die Frage in die Raute, was das Licht tut in die Kästen.",
+     "loesung": "Raute: Ist es dunkel? Kasten bei ja: Licht an. Kasten bei nein: Licht aus.",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20600%20225%22%20width%3D%22600%22%20height%3D%22225%22%3E%3Crect%20x%3D%22230%22%20y%3D%228%22%20width%3D%22140%22%20height%3D%2240%22%20rx%3D%2220%22%20fill%3D%22%23fff%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22300%22%20y%3D%2234%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2216%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3EStart%3C/text%3E%3Cline%20x1%3D%22300%22%20y1%3D%2248%22%20x2%3D%22300%22%20y2%3D%2278%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M300%2078%20L304.8%2068.1%20L295.2%2068.1%20Z%22%20fill%3D%22%231e2633%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221%22%20stroke-linejoin%3D%22round%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M300%2080%20L420%20130%20L300%20180%20L180%20130%20Z%22%20fill%3D%22%23fff%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20stroke-linejoin%3D%22round%22%20stroke-linecap%3D%22round%22/%3E%3Ctext%20x%3D%22300%22%20y%3D%22126%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2214%22%20fill%3D%22%2364748b%22%3EFrage%3F%3C/text%3E%3Cline%20x1%3D%22420%22%20y1%3D%22130%22%20x2%3D%22488%22%20y2%3D%22130%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M488%20130%20L478.1%20125.2%20L478.1%20134.8%20Z%22%20fill%3D%22%231e2633%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221%22%20stroke-linejoin%3D%22round%22%20stroke-linecap%3D%22round%22/%3E%3Ctext%20x%3D%22450%22%20y%3D%22120%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2215%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3Eja%3C/text%3E%3Cline%20x1%3D%22180%22%20y1%3D%22130%22%20x2%3D%22112%22%20y2%3D%22130%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M112%20130%20L121.9%20134.8%20L121.9%20125.2%20Z%22%20fill%3D%22%231e2633%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221%22%20stroke-linejoin%3D%22round%22%20stroke-linecap%3D%22round%22/%3E%3Ctext%20x%3D%22150%22%20y%3D%22120%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2215%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3Enein%3C/text%3E%3Crect%20x%3D%22490%22%20y%3D%22105%22%20width%3D%22104%22%20height%3D%2250%22%20rx%3D%226%22%20fill%3D%22%23fff%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%226%22%20y%3D%22105%22%20width%3D%22104%22%20height%3D%2250%22%20rx%3D%226%22%20fill%3D%22%23fff%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M58%20155%20V215%20H300%22%20fill%3D%22none%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20stroke-linejoin%3D%22round%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M542%20155%20V215%20H300%22%20fill%3D%22none%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20stroke-linejoin%3D%22round%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22300%22%20y1%3D%22215%22%20x2%3D%22300%22%20y2%3D%22183%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M300%20183%20L295.2%20192.9%20L304.8%20192.9%20Z%22%20fill%3D%22%231e2633%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221%22%20stroke-linejoin%3D%22round%22%20stroke-linecap%3D%22round%22/%3E%3Ctext%20x%3D%22330%22%20y%3D%22205%22%20text-anchor%3D%22start%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2213%22%20fill%3D%22%2364748b%22%3Ewieder%20pr%C3%BCfen%3C/text%3E%3C/svg%3E",
+     "ratio": 0.375,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
+    },
+    {
+     "zellen": [
+      [
+       "Was macht der Minicomputer?",
+       "Teil am Nachtlicht"
+      ],
+      [
+       "Eingabe: Er misst.",
+       "[Helligkeit messen]"
+      ],
+      [
+       "Verarbeitung: Er entscheidet.",
+       "[Programm mit wenn, dann, sonst]"
+      ],
+      [
+       "Ausgabe: Er zeigt etwas.",
+       "[Lämpchen leuchtet]"
+      ]
+     ],
+     "zl": 4,
+     "sp": 2,
+     "kopf": true,
+     "zh": 12,
+     "align": "links",
+     "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Warum prüft das Programm immer wieder? Erkläre.",
+     "loesung": "Es wird später dunkel oder wieder hell. Deshalb muss das Programm neu messen.",
+     "niveau": 2,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Programm-Detektive",
+   "s": {
+    "titel": "Programm-Detektive",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "titel": "So suchst du den Fehler",
+     "text": "1. Laufen lassen: Was passiert?\n2. Was sollte passieren?\n3. Block für Block lesen. 4. Fehlerstelle suchen.\n5. Ändern und noch einmal testen.",
+     "stil": "tipp",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20600%20225%22%20width%3D%22600%22%20height%3D%22225%22%3E%3Ctext%20x%3D%2299%22%20y%3D%2216%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2215%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3EProgramm%201%3C/text%3E%3Crect%20x%3D%224%22%20y%3D%2226%22%20width%3D%22190%22%20height%3D%2228%22%20rx%3D%228%22%20fill%3D%22%23f08a3c%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.5%22/%3E%3Ctext%20x%3D%2214%22%20y%3D%2245%22%20text-anchor%3D%22start%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2213%22%20fill%3D%22%23fff%22%20font-weight%3D%22bold%22%3Edauerhaft%3C/text%3E%3Crect%20x%3D%224%22%20y%3D%2250%22%20width%3D%2214%22%20height%3D%22100%22%20rx%3D%223%22%20fill%3D%22%23f08a3c%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.5%22/%3E%3Crect%20x%3D%224%22%20y%3D%22150%22%20width%3D%22120%22%20height%3D%2212%22%20rx%3D%225%22%20fill%3D%22%23f08a3c%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.5%22/%3E%3Crect%20x%3D%2220%22%20y%3D%2256%22%20width%3D%22174%22%20height%3D%2228%22%20rx%3D%226%22%20fill%3D%22%232f8f7a%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.5%22/%3E%3Ctext%20x%3D%2230%22%20y%3D%2275%22%20text-anchor%3D%22start%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2213%22%20fill%3D%22%23fff%22%20font-weight%3D%22bold%22%3Ewenn%20hell%20%26lt%3B%2030%20dann%3C/text%3E%3Crect%20x%3D%2236%22%20y%3D%2286%22%20width%3D%22140%22%20height%3D%2228%22%20rx%3D%226%22%20fill%3D%22%232d6cdf%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.5%22/%3E%3Ctext%20x%3D%2246%22%20y%3D%22105%22%20text-anchor%3D%22start%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2213%22%20fill%3D%22%23fff%22%20font-weight%3D%22bold%22%3ELED%20an%3C/text%3E%3Ctext%20x%3D%22299%22%20y%3D%2216%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2215%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3EProgramm%202%3C/text%3E%3Crect%20x%3D%22204%22%20y%3D%2226%22%20width%3D%22190%22%20height%3D%2228%22%20rx%3D%228%22%20fill%3D%22%23f08a3c%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.5%22/%3E%3Ctext%20x%3D%22214%22%20y%3D%2245%22%20text-anchor%3D%22start%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2213%22%20fill%3D%22%23fff%22%20font-weight%3D%22bold%22%3Ebeim%20Start%3C/text%3E%3Crect%20x%3D%22204%22%20y%3D%2250%22%20width%3D%2214%22%20height%3D%22160%22%20rx%3D%223%22%20fill%3D%22%23f08a3c%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.5%22/%3E%3Crect%20x%3D%22204%22%20y%3D%22210%22%20width%3D%22120%22%20height%3D%2212%22%20rx%3D%225%22%20fill%3D%22%23f08a3c%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.5%22/%3E%3Crect%20x%3D%22220%22%20y%3D%2256%22%20width%3D%22174%22%20height%3D%2228%22%20rx%3D%226%22%20fill%3D%22%232f8f7a%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.5%22/%3E%3Ctext%20x%3D%22230%22%20y%3D%2275%22%20text-anchor%3D%22start%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2213%22%20fill%3D%22%23fff%22%20font-weight%3D%22bold%22%3Ewenn%20hell%20%26lt%3B%2030%20dann%3C/text%3E%3Crect%20x%3D%22236%22%20y%3D%2286%22%20width%3D%22140%22%20height%3D%2228%22%20rx%3D%226%22%20fill%3D%22%232d6cdf%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.5%22/%3E%3Ctext%20x%3D%22246%22%20y%3D%22105%22%20text-anchor%3D%22start%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2213%22%20fill%3D%22%23fff%22%20font-weight%3D%22bold%22%3ELED%20an%3C/text%3E%3Crect%20x%3D%22220%22%20y%3D%22116%22%20width%3D%22174%22%20height%3D%2228%22%20rx%3D%226%22%20fill%3D%22%232f8f7a%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.5%22/%3E%3Ctext%20x%3D%22230%22%20y%3D%22135%22%20text-anchor%3D%22start%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2213%22%20fill%3D%22%23fff%22%20font-weight%3D%22bold%22%3Esonst%3C/text%3E%3Crect%20x%3D%22236%22%20y%3D%22146%22%20width%3D%22140%22%20height%3D%2228%22%20rx%3D%226%22%20fill%3D%22%232d6cdf%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.5%22/%3E%3Ctext%20x%3D%22246%22%20y%3D%22165%22%20text-anchor%3D%22start%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2213%22%20fill%3D%22%23fff%22%20font-weight%3D%22bold%22%3ELED%20aus%3C/text%3E%3Ctext%20x%3D%22499%22%20y%3D%2216%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2215%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3EProgramm%203%3C/text%3E%3Crect%20x%3D%22404%22%20y%3D%2226%22%20width%3D%22190%22%20height%3D%2228%22%20rx%3D%228%22%20fill%3D%22%23f08a3c%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.5%22/%3E%3Ctext%20x%3D%22414%22%20y%3D%2245%22%20text-anchor%3D%22start%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2213%22%20fill%3D%22%23fff%22%20font-weight%3D%22bold%22%3Edauerhaft%3C/text%3E%3Crect%20x%3D%22404%22%20y%3D%2250%22%20width%3D%2214%22%20height%3D%22160%22%20rx%3D%223%22%20fill%3D%22%23f08a3c%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.5%22/%3E%3Crect%20x%3D%22404%22%20y%3D%22210%22%20width%3D%22120%22%20height%3D%2212%22%20rx%3D%225%22%20fill%3D%22%23f08a3c%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.5%22/%3E%3Crect%20x%3D%22420%22%20y%3D%2256%22%20width%3D%22174%22%20height%3D%2228%22%20rx%3D%226%22%20fill%3D%22%232f8f7a%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.5%22/%3E%3Ctext%20x%3D%22430%22%20y%3D%2275%22%20text-anchor%3D%22start%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2213%22%20fill%3D%22%23fff%22%20font-weight%3D%22bold%22%3Ewenn%20hell%20%26gt%3B%2030%20dann%3C/text%3E%3Crect%20x%3D%22436%22%20y%3D%2286%22%20width%3D%22140%22%20height%3D%2228%22%20rx%3D%226%22%20fill%3D%22%232d6cdf%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.5%22/%3E%3Ctext%20x%3D%22446%22%20y%3D%22105%22%20text-anchor%3D%22start%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2213%22%20fill%3D%22%23fff%22%20font-weight%3D%22bold%22%3ELED%20an%3C/text%3E%3Crect%20x%3D%22420%22%20y%3D%22116%22%20width%3D%22174%22%20height%3D%2228%22%20rx%3D%226%22%20fill%3D%22%232f8f7a%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.5%22/%3E%3Ctext%20x%3D%22430%22%20y%3D%22135%22%20text-anchor%3D%22start%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2213%22%20fill%3D%22%23fff%22%20font-weight%3D%22bold%22%3Esonst%3C/text%3E%3Crect%20x%3D%22436%22%20y%3D%22146%22%20width%3D%22140%22%20height%3D%2228%22%20rx%3D%226%22%20fill%3D%22%232d6cdf%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.5%22/%3E%3Ctext%20x%3D%22446%22%20y%3D%22165%22%20text-anchor%3D%22start%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2213%22%20fill%3D%22%23fff%22%20font-weight%3D%22bold%22%3ELED%20aus%3C/text%3E%3C/svg%3E",
+     "ratio": 0.375,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "„hell“ ist die gemessene Helligkeit. Dein Nachtlicht soll nur im Dunkeln leuchten.",
+     "typ": "bild"
+    },
+    {
+     "anw": "Programm 1: Das Licht geht an, aber nie wieder aus. Was fehlt?",
+     "loesung": "Der Teil „sonst LED aus“.",
+     "niveau": 1,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Programm 2: Das Licht prüft nur ein einziges Mal. Warum? Was änderst du?",
+     "loesung": "Es steht „beim Start“. Ich ersetze es durch „dauerhaft“.",
+     "niveau": 2,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Programm 3: Wann leuchtet das Licht? Verbessere das Programm.",
+     "loesung": "Das Licht leuchtet im Hellen. Statt > muss es < heißen.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "text": "So geduldig habe ich nach dem Fehler gesucht:",
+     "art": "smileys",
+     "typ": "selbst"
+    }
+   ]
+  }
+ ]
+}

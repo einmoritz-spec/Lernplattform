@@ -1,0 +1,519 @@
+{
+ "thema": "deutsch/s-laute",
+ "titel": "Reisen oder reißen? Der Selbstlaut stellt die s-Weiche",
+ "kurz": "Die Kinder sammeln Wörter mit s-Laut, hören auf den Selbstlaut davor und entdecken daran, wann man s, ss und ß schreibt.",
+ "klasse": "3",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Wörter mit s, ss und ß nach Selbstlaut und Klang richtig schreiben",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Schreiben",
+   "quelle": {
+    "id": "th26-d-11",
+    "t": "Rechtschreibregeln anwenden (z. B. Groß- und Kleinschreibung, Getrennt- und Zusammenschreibung, Wörter mit rechtschriftlichen Besonderheiten)"
+   }
+  },
+  "grobziel2": "Im Rechtschreibgespräch die Schreibung der s-Laute begründen",
+  "grobMeta2": {
+   "th": [
+    "sach",
+    "sozial"
+   ],
+   "kb": "Sprechen",
+   "quelle": {
+    "id": "th26-d-11",
+    "t": "Rechtschreibgespräche unter Anleitung führen und über orthografische Phänomene sprechen"
+   }
+  },
+  "kinderziel": "Heute finden wir heraus, woran man merkt, ob ein Wort s, ss oder ß bekommt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim genauen Sprechen der gesammelten Wörter",
+     "mass": "sicher",
+     "inhalt": "den kurzen und den langen Selbstlaut vor dem s-Laut",
+     "op": "unterscheiden"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "mit Handzeichen (Faust für kurz, gezogener Arm für lang) und Vorsprechen durch das Partnerkind",
+     "erw": "mit einem eigenen Wort zu jeder Spalte"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Hilfe der Forschertabelle",
+     "mass": "richtig",
+     "inhalt": "die Schreibungen s, ss und ß dem Selbstlaut und dem Klang",
+     "op": "zuordnen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "kb": "Schreiben",
+    "diff": {
+     "an": true,
+     "basis": "mit den Spaltenköpfen als Hilfe und dem lauten Lesen jedes Wortes",
+     "erw": "mit einer eigenen Regel zu jeder Spalte"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Hilfe der s-Weiche",
+     "mass": "richtig",
+     "inhalt": "s, ss oder ß in Lückenwörter",
+     "op": "einsetzen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "kb": "Schreiben",
+    "diff": {
+     "an": true,
+     "basis": "bei den Sätzen mit der s-Weiche neben dem Blatt und dem Kehlkopf-Test",
+     "erw": "beim Verlängern von Wörtern wie Gras, Fuß und Kuss"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an einem Beispielwort im Rechtschreibgespräch",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum man dort s, ss oder ß schreibt"
+    },
+    "th": [
+     "sach",
+     "sozial",
+     "selbst"
+    ],
+    "ab": "III",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzmuster „Ich schreibe ß, weil der Selbstlaut lang ist und das s zischt.“",
+     "erw": "an den Wörtern Wüste und Geister, bei denen die Regel anders aussieht"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: zwei Sätze, ein Unterschied",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zieht mit Schwung einen Koffer und zeigt die Karte „Wir reisen.“ Zerreißt dann ein Blatt und zeigt „Wir reißen.“ Wartet.\nFragt: „Was ist bei den beiden Wörtern gleich, was ist verschieden?“\nLässt die Hand an den Hals legen: „Summt euer Hals wie eine Biene oder zischt es wie eine Schlange?“\nSammelt die Stolperstelle an der Tafel und stellt die Forscherfrage: Wann schreibt man s, ss oder ß?",
+    "kinder": "Sprechen beide Sätze leise nach und vergleichen: „Vorne ist alles gleich, in der Mitte steht einmal s und einmal ß.“\nFühlen am Kehlkopf, ob es summt. Wer keinen Unterschied spürt, sagt das.\nVermuten, woran man die Schreibung erkennt.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Karten „Wir reisen.“ und „Wir reißen.“"
+     },
+     {
+      "typ": "frei",
+      "name": "Koffer oder Tasche, ein altes Blatt Papier"
+     },
+     {
+      "typ": "thema",
+      "ref": "deutsch/s-laute?abschnitt=spiele",
+      "name": "Bienen-s oder Schlangen-s aus dem Thema"
+     }
+    ],
+    "kommentar": "Das Wortpaar unterscheidet sich nur im s-Laut. So wird sichtbar, dass die Schreibung etwas bedeutet. Der Kehlkopf-Test macht das summende s spürbar. Nicht alle Kinder sprechen den Unterschied, deshalb wird er geprüft und nicht vorausgesetzt.",
+    "kommentarAp": "Die Handlung mit Koffer und Papier gibt jedem Kind ein Bild. Wer nichts hört, darf das offen sagen, ohne dass es als Fehler gilt."
+   },
+   {
+    "phase": "Erarbeitung: Wir forschen mit Wörtern",
+    "min": 13,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Verteilt den Forscherbogen und zeigt am Wort „Wasser“, wie man es in die Tabelle einordnet: Wort sprechen, Selbstlaut kurz mit der Faust, lang mit gezogenem Arm, dann Kehlkopf prüfen.\nBeobachtet die Paare und fragt: „Wie klingt das a in Wasser? Wie das a in Nase?“\nSetzt sich zu Paaren, die den Unterschied nicht hören, und spricht die Wörter deutlich vor.",
+    "kinder": "Sprechen die zwölf Wörter, zeigen die Länge mit dem Arm und ordnen sie in die drei Spalten ein.\nSchauen in jede Spalte: Wie wird der s-Laut geschrieben?\nSchreiben ihre Entdeckung in einem Satz auf.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die Kinder erschließen die Vokallänge und die Schreibung selbst aus einer gut gewählten Sammlung. Jede Spalte zeigt eine Schreibung. Die Bewegung zu kurz und lang stützt das Hören. Wer die Regel selbst formuliert, merkt sie sich besser als eine vorgesagte.",
+    "kommentarAp": "Zu zweit forschen nimmt Druck: Beide hören mit, und die Partnerin oder der Partner darf nachsprechen.",
+    "auftrag": [
+     "13 Minuten",
+     "Sprecht jedes Wort, ordnet es in eine Spalte und schreibt eure Entdeckung auf.",
+     "Mit dem Nachbarkind",
+     "Armzeichen für kurz und lang, Kehlkopf-Test, Spaltenköpfe",
+     "Fertig, wenn alle zwölf Wörter eingeordnet sind und ein Satz darunter steht.",
+     "Vergleicht eure Tabelle mit einem anderen Paar.",
+     "Forscherbogen „Wo wohnt welches s?“"
+    ]
+   },
+   {
+    "phase": "Sicherung: die s-Weiche",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Tafelbild entwickeln",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Lässt drei Paare je eine Spalte vorstellen und zeichnet die s-Weiche an die Tafel: erste Frage „Selbstlaut kurz?“ Dann ss. Zweite Frage „Lang oder Zwielaut: Zischt es?“ Dann ß. Summt es, dann s.\nFragt zu jedem Ast: „Welches Wort beweist das?“\nZeigt „bis“ und „Bus“: „Kurz und trotzdem nur ein s. Solche Wörter merken wir uns.“",
+    "kinder": "Lesen ihre Spalte vor und nennen die Entdeckung: „Nach kurzem Selbstlaut steht ss.“\nWeisen mit einem Beispielwort auf jeden Ast: „Straße, weil das a lang ist und es zischt.“\nNennen weitere Wörter und prüfen sie an der Weiche.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafelbild: s-Weiche mit den drei Ästen"
+     }
+    ],
+    "kommentar": "Die Weiche ordnet zwei Fragen nacheinander: zuerst die Länge, dann der Klang. Die Ausnahmen bis und Bus verhindern, dass die Kinder die Regel für allgemeingültig halten.",
+    "kommentarAp": "Alle sitzen nah an der Tafel. Jedes Paar trägt etwas bei, auch ein kurzes Beispielwort zählt."
+   },
+   {
+    "phase": "Übung: Garten-Sätze",
+    "min": 8,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Teilt das Übungsblatt aus. Sagt: „Alle beginnen mit den Sätzen. Dann verlängert ihr in der Tabelle. Wer noch Zeit hat, löst die Aufgabe mit drei Sternen.“\nStellt die s-Weiche an der Tafel als Hilfe aus.\nFragt bei Unsicherheit: „Kurz oder lang? Summt es oder zischt es?“",
+    "kinder": "Setzen s, ss oder ß ein und sprechen dabei leise mit.\nVergleichen mit dem Partnerkind und begründen strittige Wörter.\nVerlängern in der Tabelle die Wörter am Wortende (Gras, Fuß, Kuss, Kloß) oder lösen die Aufgabe mit drei Sternen.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafelbild s-Weiche"
+     }
+    ],
+    "kommentar": "Die Sätze prüfen die Weiche in neuen Wörtern. Das Verlängern hilft am Wortende, wo man nur das zischende s hört. Die Aufgabe mit drei Sternen zeigt, dass ein Konsonant danach die Schreibung verändert.",
+    "kommentarAp": "Die Sterne lassen die Kinder selbst wählen. Der Partner hilft, bevor eine Lehrkraft gefragt werden muss.",
+    "auftrag": [
+     "8 Minuten",
+     "Setze s, ss oder ß ein und verlängere danach die Wörter.",
+     "Zuerst allein, dann mit dem Nachbarkind",
+     "s-Weiche an der Tafel",
+     "Fertig, wenn alle Lücken gefüllt sind.",
+     "Vergleiche mit dem Nachbarkind.",
+     "Blatt „Garten-Sätze“"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Zeigt wieder „reisen“ und „reißen“ und fragt: „Wie erklärst du jetzt den Unterschied?“\nZeigt „Fluss“ und „Fuß“: „Wer begründet?“\nLässt mit dem Daumen einschätzen: „Ich kann erklären, warum ein Wort ß hat.“\nSagt: „Wer das summende s nicht hört, sammelt Wörter mit ß in seiner Merkliste.“",
+    "kinder": "Begründen: „Bei reißen ist das ei ein Zwielaut und es zischt, also ß.“\nVergleichen Fluss und Fuß: „Bei Fluss ist das u kurz, also ss. Bei Fuß ist es lang und das s zischt, also ß.“\nSchätzen sich ein und nennen ein Wort, das sie noch unsicher macht.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafelbild vom Anfang"
+     }
+    ],
+    "kommentar": "Die Rückkehr zum ersten Wortpaar zeigt den Lernzuwachs. Mit Fluss und Fuß wird das Verlängern und die Länge zusammen geprüft. Das Ergebnis der Daumenprobe steuert, wer die Merkliste braucht.",
+    "kommentarAp": "Niemand muss vorführen, was er nicht sicher weiß. Unsichere Wörter zu nennen, ist ausdrücklich erwünscht."
+   }
+  ],
+  "material": "Für die Lehrkraft: Karten „Wir reisen.“ und „Wir reißen.“, Koffer oder Tasche, ein altes Blatt Papier, Tafelbild s-Weiche\nFür jedes Kind: Forscherbogen „Wo wohnt welches s?“ und Blatt „Garten-Sätze“\nAus dem Thema der App: Bienen-s oder Schlangen-s (Spiele und Methoden)\nWerkzeug der App: Timer\nFür Kinder ohne hörbaren Unterschied: kleine Merkliste für Wörter mit ß",
+  "notizen": "Didaktischer Schwerpunkt\n– Die Kinder leiten die Schreibung aus zwei Fragen ab: Ist der Selbstlaut kurz oder lang? Summt oder zischt der s-Laut?\n– Das und dass gehört in eine eigene Stunde.\n– Vor der Stunde in der eigenen Klasse prüfen, wer das summende s spricht. In Teilen Deutschlands tut man das kaum.\n\nDifferenzierung\n– Basis: Armzeichen, Kehlkopf-Test, Partnerkind spricht vor, nur die Sätze auf dem Übungsblatt.\n– Erweitert: Die Tabelle zum Verlängern selbstständig füllen und die Schreibung bei Wüste und Geister begründen (drei Sterne).\n– Kinder, die stimmhaft und stimmlos nicht unterscheiden, erhalten den Merkwortweg: Wörter mit ß als Merkliste, mit ss oder tz in der Wortfamilie als Stütze (gießen, gegossen).\n– Sprache: Die Wörter kurz, lang, summen und zischen mit Zeichen an der Tafel zeigen.\n\nWenn die Zeit knapp wird\n– Die Sternaufgabe entfällt, die Sätze und zwei Zeilen der Tabelle genügen. Die Ausnahmen bis und Bus nur kurz zeigen.",
+  "sachanalyse": "Drei Schreibungen für zwei Laute\n– Die Schrift hat für den stimmhaften s-Laut (Hose) und den stimmlosen (Grüße) drei Schreibungen: s, ss und ß; nicht alle Menschen sprechen den stimmhaften [[betzdroll20 67, 70]]\n– Die Stimmhaftigkeit spürt man am vibrierenden Kehlkopf, im Flüstern sind alle Konsonanten stimmlos [[hgr 54]]\n– Zwischen zwei Silben mit nur einem s-Laut gilt: s stimmhaft nach langem Vokal (Ro-se), ß stimmlos nach langem Vokal oder Doppellaut (Grü-ße), ss nach kurzem Vokal (wis-sen) [[betzdroll20 67–70]]\nDie Regeln\n– Nach langem Vokal und nach Doppellaut wird das scharfe s als ß geschrieben (Straße, reißen) [[hgr 9]]\n– ss gehört zu den Doppelkonsonanten, die nach kurzem Vokal stehen, wenn man nur ein zischendes s hört [[ssf 26]]\n– Einige häufige Wörter haben trotz kurzem Vokal nur ein s: bis, das, was, Bus [[gramsverd]]\n– Folgt im Wortstamm ein Konsonant, bleibt es bei s, auch nach langem Vokal: Wüste, Geister [[rdrreg]]\nVerlängern und Schwierigkeiten\n– Am Wortende hört man den Unterschied nicht, die zweisilbige Form entscheidet: Gras wegen Gräser, Kloß wegen Klöße [[betzdroll20 71]]\n– Auch bei ss und ß hilft Verlängern: Fluss, Flüsse und Fuß, Füße [[rdrreg]]\n– Wer überall nur s schreibt (gegesen, drausen), nutzt einen Buchstaben für beide s-Laute [[betzdroll20 66–67]]\n– Für Kinder ohne Unterscheidung beider Laute sollten häufige ß-Wörter als Merkwörter gelernt werden [[betzdroll20 70]]",
+  "lernvoraussetzungen": "Die Kinder können lauttreue Wörter schreiben, Wörter in Silben gliedern und kennen Selbstlaute, Mitlaute und Zwielaute. Kurze und lange Selbstlaute wurden schon einmal gehört, die Schreibung der s-Laute ist noch unsicher.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Selbstlaute, Umlaute und Zwielaute in Wörtern finden",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "kurze und lange Selbstlaute mit Zeichen unterscheiden",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "Wörter verlängern (Mehrzahl bilden)",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "eine Vermutung in einem Satz begründen",
+     "kb": "selbst",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Alle s-Laute schreibt man mit einem s (gegesen, drausen).",
+     "b": [
+      "betzdroll20",
+      "66–67"
+     ]
+    },
+    {
+     "t": "Das summende und das zischende s klingen gleich, weil man beim Sprechen keinen Unterschied macht.",
+     "b": [
+      "betzdroll20",
+      "70"
+     ]
+    },
+    {
+     "t": "Am Wortende schreibt man, wie es klingt (Graß).",
+     "b": [
+      "betzdroll20",
+      "71, 160"
+     ]
+    }
+   ],
+   "kons": [
+    {
+     "t": "Zwei Wege anbieten: Weiche mit Kehlkopf-Test oder Merkliste für ß-Wörter",
+     "art": "diff"
+    },
+    {
+     "t": "Verlängern und die Sternaufgabe mit Wüste und Geister für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter kurz, lang, summen, zischen mit Zeichen sichtbar machen",
+     "art": "sprache"
+    },
+    {
+     "t": "Forscherbogen mit festen Spalten, damit kein Kind eine Tabelle zeichnen muss",
+     "art": "material"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können beim genauen Sprechen der gesammelten Wörter sicher den kurzen und den langen Selbstlaut vor dem s-Laut unterscheiden.",
+   "Die Schülerinnen und Schüler können mit Hilfe der Forschertabelle richtig die Schreibungen s, ss und ß dem Selbstlaut und dem Klang zuordnen.",
+   "Die Schülerinnen und Schüler können mit Hilfe der s-Weiche richtig s, ss oder ß in Lückenwörter einsetzen.",
+   "Die Schülerinnen und Schüler können an einem Beispielwort im Rechtschreibgespräch mit eigenen Worten begründen, warum man dort s, ss oder ß schreibt."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Forscherbogen: Wo wohnt welches s?",
+   "s": {
+    "titel": "Wo wohnt welches s?",
+    "groesse": 14,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "titel": "Wörter zum Forschen",
+     "text": "Rose · Wasser · Straße · Tasse · Hose · Füße · essen · Wiese · gießen · Kasse · Nase · heißen",
+     "stil": "rahmen",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "zellen": [
+      [
+       "Selbstlaut kurz",
+       "Selbstlaut lang oder Zwielaut: s zischt",
+       "Selbstlaut lang: s summt"
+      ],
+      [
+       "[Wasser]",
+       "[Straße]",
+       "[Rose]"
+      ],
+      [
+       "[Tasse]",
+       "[Füße]",
+       "[Hose]"
+      ],
+      [
+       "[essen]",
+       "[gießen]",
+       "[Wiese]"
+      ],
+      [
+       "[Kasse]",
+       "[heißen]",
+       "[Nase]"
+      ]
+     ],
+     "zl": 5,
+     "sp": 3,
+     "kopf": true,
+     "zh": 12,
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "anw": "Sprich jedes Wort. Ordne es ein."
+    },
+    {
+     "anw": "Was fällt dir auf? Schreibe zu jeder Spalte, welches s steht.",
+     "loesung": "Nach kurzem Selbstlaut steht ss. Nach langem Selbstlaut oder Zwielaut steht ß, wenn es zischt, und s, wenn es summt.",
+     "niveau": 2,
+     "z": 4,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Garten-Sätze",
+   "s": {
+    "titel": "Garten-Sätze",
+    "groesse": 14,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "anw": "Setze s, ss oder ß ein.",
+     "text": "Lina gie[ß]t die Ro[s]en.\nSie holt Wa[ss]er aus dem Fa[ss].\nDie Sonne ist hei[ß].\nLina i[ss]t eine sü[ß]e Birne.\nIhre Fü[ß]e sind na[ss] vom Ra[s]en.",
+     "speicher": false,
+     "laenge": "passend",
+     "reihe": [
+      9,
+      7,
+      1,
+      5,
+      4,
+      0,
+      6,
+      3,
+      8,
+      2
+     ],
+     "extra": false,
+     "extraAnz": 3,
+     "extraText": "",
+     "gsgl": "",
+     "lzahl": 4,
+     "typ": "lueckentext"
+    },
+    {
+     "zellen": [
+      [
+       "Lücke",
+       "Mehrzahl",
+       "Einzahl richtig"
+      ],
+      [
+       "das Gra_",
+       "[die Gräser]",
+       "[das Gras]"
+      ],
+      [
+       "der Fu_",
+       "[die Füße]",
+       "[der Fuß]"
+      ],
+      [
+       "der Ku_",
+       "[die Küsse]",
+       "[der Kuss]"
+      ],
+      [
+       "der Klo_",
+       "[die Klöße]",
+       "[der Kloß]"
+      ]
+     ],
+     "zl": 5,
+     "sp": 3,
+     "kopf": true,
+     "zh": 11,
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "anw": "Am Wortende: Verlängere und schreibe das Wort richtig."
+    },
+    {
+     "anw": "Warum schreibt man Wüste und Geister nur mit s?",
+     "loesung": "Nach dem s folgt im Wortstamm noch ein Mitlaut, das t. Dann bleibt es bei s, auch nach langem Selbstlaut oder Zwielaut.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

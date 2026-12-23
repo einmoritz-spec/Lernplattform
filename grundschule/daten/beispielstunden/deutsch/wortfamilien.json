@@ -1,0 +1,417 @@
+{
+ "thema": "deutsch/wortfamilien",
+ "titel": "Gehört die Fahne zur Familie? Wortstamm-Forscher",
+ "kurz": "Die Kinder sortieren Wortkarten zu Familien, finden den gemeinsamen Wortstamm und prüfen, welches ähnlich klingende Wort nicht dazugehört.",
+ "klasse": "2",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Wortfamilien unter Anleitung bilden",
+  "grobMeta": {
+   "th": [
+    "sach"
+   ],
+   "kb": "Sprache und Sprachgebrauch untersuchen",
+   "quelle": {
+    "id": "th10-d-10",
+    "t": "unter Anleitung Wortfamilien bilden"
+   }
+  },
+  "grobziel2": "Wörter in Wortstamm und Wortbausteine gliedern",
+  "grobMeta2": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Schreiben",
+   "quelle": {
+    "id": "kmk-d-sc2",
+    "t": "erschließen sich die Struktur von Kernwörtern, z. B. gliedern in Silben und Wortbestandteile"
+   }
+  },
+  "kinderziel": "Heute finden wir heraus, welche Wörter zu einer Familie gehören und woran man das sieht.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Wortkarten",
+     "mass": "richtig",
+     "inhalt": "Wörter den Familien fahr und spiel",
+     "op": "zuordnen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "I",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "mit den Bildern der Familienköpfe Auto und Ball als Stütze",
+     "erw": "mit der zusätzlichen Karte „die Fähre“ und einer Begründung"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "durch Einkreisen",
+     "mass": "genau",
+     "inhalt": "den Wortstamm in den Wörtern einer Familie",
+     "op": "markieren"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "kb": "Schreiben",
+    "diff": {
+     "an": true,
+     "basis": "bei den vorgegebenen Wörtern mit dem Stamm fahr an der Tafel als Muster",
+     "erw": "bei selbst gefundenen Wörtern der Familie"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit den Wortbausteinen ab, mit und vor",
+     "mass": "sinnvoll",
+     "inhalt": "neue Wörter einer Familie",
+     "op": "bilden"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "mit einer Familie und zwei Bausteinen",
+     "erw": "mit beiden Familien und einem Satz zu jedem Wort"
+    },
+    "quelle": {
+     "id": "th10-d-10",
+     "t": "unter Anleitung Wortfamilien bilden"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Beispiel von Fahne und Spiegel",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum ein ähnlich aussehendes Wort nicht zur Familie gehört"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "kb": "Schreiben",
+    "diff": {
+     "an": true,
+     "basis": "mit den Fragen „Sieht der Stamm gleich aus? Passt die Bedeutung?“",
+     "erw": "mit einem selbst gefundenen Wort, das nur ähnlich aussieht"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt nacheinander die Wortkarten „fahren“, „das Fahrrad“, „der Fahrer“ und „die Fahne“ in die Mitte.\nFragt: „Sind das alles Verwandte? Was meint ihr?“\nHält die Vermutungen ohne Wertung fest.",
+    "kinder": "Lesen die Wörter und vermuten: „Alle fangen mit Fah an.“ oder „Die Fahne hat nichts mit Fahren zu tun.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "vier große Wortkarten"
+     }
+    ],
+    "kommentar": "Das Wort Fahne sieht ähnlich aus und bringt die typische Vorstellung hervor. Die Frage bleibt offen, bis die Kinder sie selbst klären können.",
+    "kommentarAp": "Vermutungen ohne Wertung machen Mut, mitzudenken."
+   },
+   {
+    "phase": "Erarbeitung",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1,
+     2,
+     4
+    ],
+    "lehrer": "Umkreist auf der Karte „fahren“ den Stamm fahr.\nBittet: „Findet den Stamm in Fahrrad und Fahrer.“\nFragt: „Was haben die Wörter gemeinsam, wenn man an die Bedeutung denkt?“\nHält fest: gleicher Wortstamm und es geht ums Fahren. Legt die Fahne heraus.",
+    "kinder": "Umkreisen den Stamm mit dem Finger oder Stift.\nErklären: „Es hat alles mit Fahren zu tun.“ und „Fahne ist ein Stoff, der weht.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Wortkarten und Stift"
+     },
+     {
+      "typ": "frei",
+      "name": "Plakat mit einem Familienhaus"
+     }
+    ],
+    "kommentar": "Stamm und Bedeutung zusammen sind das Prüfmerkmal. Nur die gleichen Anfangsbuchstaben reichen nicht.",
+    "kommentarAp": "Am Boden kann jedes Kind sehen und zeigen."
+   },
+   {
+    "phase": "Arbeitsphase",
+    "min": 12,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Lernspiel",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     1,
+     2,
+     4
+    ],
+    "lehrer": "Gibt jedem Paar die zerschnittenen Karten: „Baut zwei Familien. Was nicht passt, kommt zur Seite.“\nHängt als Stütze die Bildkarten Auto (fahren) und Ball (spielen) an die Tafel.\nFragt: „Woran habt ihr das erkannt?“\nGibt schnellen Paaren die Karte „die Fähre“: „Was ist hier anders?“",
+    "kinder": "Lesen die Karten, legen die Familien fahr und spiel.\nPrüfen Fahne und Spiegel und legen sie zur Seite.\nSchnelle Paare besprechen Fähre: Der Stamm hat ein ä.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Beim Legen lässt sich eine Entscheidung leicht ändern. Die Störkarten verlangen, Bedeutung und Stamm zu prüfen.",
+    "kommentarAp": "Zu zweit wird gesprochen und gelesen, auch leise Kinder sind aktiv.",
+    "auftrag": [
+     "12 Minuten",
+     "Legt zwei Wortfamilien und findet, was nicht passt.",
+     "Zu zweit",
+     "Stamm auf dem Plakat, gemeinsames Lesen",
+     "Fertig, wenn zwei Familien liegen.",
+     "Vergleicht mit dem Nachbarpaar.",
+     "Wortkarten „Familienkarten“"
+    ]
+   },
+   {
+    "phase": "Übung",
+    "min": 8,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Stellt die drei Aufgaben vor und lässt nach Sternen wählen.\nHilft beim Lesen und Bauen der Wörter.",
+    "kinder": "Umkreisen den Stamm, finden den Fremdling und bauen neue Wörter.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     }
+    ],
+    "kommentar": "Das Bauen mit Vorsilben zeigt, dass neue Wörter zur selben Familie entstehen.",
+    "kommentarAp": "Die Sterne geben Wahlmöglichkeiten.",
+    "auftrag": [
+     "8 Minuten",
+     "Kreise den Stamm ein und baue neue Wörter.",
+     "Allein",
+     "Plakat mit dem Familienhaus, Tipp beim Nachbarkind",
+     "Fertig, wenn Aufgabe 1 gelöst ist und du zwei neue Wörter gebaut hast.",
+     "Zeige deine Wörter der Lehrkraft oder einem Kind.",
+     "Blatt „Wortstamm-Forscher“"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Zeigt wieder die Karte Fahne: „Was sagt ihr jetzt?“\nLässt je ein neues Wort der Familie nennen und prüfen: „Hat es den Stamm? Passt die Bedeutung?“\nDaumenprobe: „Ich kann erklären, was zu einer Familie gehört.“",
+    "kinder": "Antworten: „Fahne gehört nicht dazu, es geht nicht ums Fahren.“\nNennen neue Wörter wie abfahren oder mitspielen und schätzen sich ein.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Karte „die Fahne“"
+     }
+    ],
+    "kommentar": "Die Ausgangsfrage wird mit dem Prüfmerkmal beantwortet.",
+    "kommentarAp": "Jedes Kind darf ein Wort beitragen."
+   }
+  ],
+  "material": "Je Paar: ein Satz ausgeschnittene Familienkarten (Blatt „Familienkarten“), die Karte „die Fähre“ zunächst zurückhalten\nZwei Bildkarten als Familienköpfe: Auto und Ball\nJe Kind: Blatt „Wortstamm-Forscher“, Stift\nFür die Lehrkraft: vier große Wortkarten, Plakat mit Familienhaus, Timer",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine Wortfamilie erkennt man an Wortstamm und Bedeutung, nicht allein am ähnlichen Klang.\n\nDifferenzierung\n– Basis: Karten mit häufigen Wörtern, Muster an der Tafel, eine Familie.\n– Erweitert: Karte „die Fähre“, eigene Wörter und Sätze.\n– Sprache: Wörter mit Gegenständen oder Gesten erklären, zum Beispiel die Fähre als Schiff.\n\nWenn die Zeit knapp wird\n– In der Übung reicht der Stamm, die Bauaufgabe wird Hausaufgabe.",
+  "sachanalyse": "Die Wortfamilie\n– Eine Wortfamilie besteht aus Wörtern verschiedener Wortarten, die verwandt sind und den gleichen Wortstamm haben [[gsg 73]]\n– Zu spielen gehören zum Beispiel der Spieler, das Spielzeug, verspielt und spielerisch [[gsg 73]]\n\nNeue Wörter in der Familie\n– Neue Wörter entstehen durch Zusammensetzung, Ableitung und Wortkürzung [[gsg 72]]\n– Bei Zusammensetzungen werden selbstständige Wörter verbunden [[gsg 74]]\n– Bei der Ableitung steht der Wortstamm im Mittelpunkt [[gsg 78]]\n– Präfixe sind vorangestellte Bausteine, die nicht alleine stehen können [[gsg 78]]\n\nWenn sich der Stamm verändert\n– Beim Ableiten kann sich der Vokal im Stamm ändern, zum Beispiel graben, die Grube [[gsg 82]]\n– Präfixe bei Verben sind zum Beispiel er-, ver-, zer-, ent- und be- [[gsg 79]]",
+  "lernvoraussetzungen": "Die Kinder können kurze Wörter lesen und kennen Selbstlaute. Den Begriff Wortstamm lernen viele erst in dieser Stunde bewusst.",
+  "lv": {
+   "vw": [
+    {
+     "t": "kurze Wörter lesen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "Buchstabenfolgen in Wörtern wiederfinden",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "mit einem Partnerkind abwechselnd legen",
+     "kb": "selbst",
+     "tz": [
+      1
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Ähnlich klingende Wörter wie Fahne werden zur Familie gelegt."
+    },
+    {
+     "t": "Der Stamm wird nur am Wortanfang gesucht."
+    },
+    {
+     "t": "Die Vorsilbe ver wird mit f geschrieben (fer)."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Weniger Karten und Muster für die Basis",
+     "art": "diff"
+    },
+    {
+     "t": "Karte „die Fähre“ und Sätze für Sichere",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter mit Gesten und Gegenständen klären",
+     "art": "sprache"
+    },
+    {
+     "t": "Karten vorher ausschneiden und in Umschläge geben",
+     "art": "material"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können mit Wortkarten richtig Wörter den Familien fahr und spiel zuordnen.",
+   "Die Schülerinnen und Schüler können durch Einkreisen genau den Wortstamm in den Wörtern einer Familie markieren.",
+   "Die Schülerinnen und Schüler können mit den Wortbausteinen ab, mit und vor sinnvoll neue Wörter einer Familie bilden.",
+   "Die Schülerinnen und Schüler können am Beispiel von Fahne und Spiegel mit eigenen Worten begründen, warum ein ähnlich aussehendes Wort nicht zur Familie gehört."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Familienkarten",
+   "s": {
+    "titel": "Familienkarten",
+    "groesse": 15,
+    "kopf": {
+     "name": false,
+     "datum": false,
+     "klasse": false,
+     "nr": false
+    }
+   },
+   "bs": [
+    {
+     "karten": "fahren\ndas Fahrrad\nder Fahrer\ndie Fahrt\nabfahren\ndie Fahne\nspielen\ndas Spiel\nder Spieler\nder Spielplatz\nmitspielen\nder Spiegel\ndie Fähre",
+     "inhalt": "wort",
+     "proSeite": "16",
+     "artikel": true,
+     "schnitt": true,
+     "quelle": false,
+     "typ": "begriffskarten"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Wortstamm-Forscher",
+   "s": {
+    "titel": "Wortstamm-Forscher",
+    "groesse": 15,
+    "lin": "2"
+   },
+   "bs": [
+    {
+     "anw": "Kreise in jedem Wort den Wortstamm ein.",
+     "text": "[Fahr]rad, [Fahr]er, ab[fahr]en, [Spiel]er, [Spiel]platz, mit[spiel]en",
+     "art": "kreis",
+     "liste": true,
+     "gsgm": "",
+     "mkmodus": "haupt",
+     "mzahl": 4,
+     "typ": "markieren",
+     "niveau": 1
+    },
+    {
+     "anw": "Welches Wort gehört nicht dazu? Streiche es und sage, warum: lesen, Leser, Lesebuch, Leiter",
+     "loesung": "Leiter gehört nicht dazu. Es hat einen anderen Stamm und nichts mit Lesen zu tun.",
+     "niveau": 2,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Baue neue Wörter und schreibe sie auf.",
+     "modus": "kasten",
+     "vorne": "ab, mit, vor",
+     "stamm": "fahren, spielen",
+     "hinten": "",
+     "loesung": "abfahren, mitfahren, vorfahren, abspielen, mitspielen, vorspielen",
+     "zeilen": 3,
+     "lin": "",
+     "paare": "der Mut = mutig\ndas Glück = glücklich\nder Tag = täglich",
+     "sp": 2,
+     "gsgw": "",
+     "wafarb": true,
+     "typ": "wortbausteine",
+     "niveau": 3
+    }
+   ]
+  }
+ ]
+}

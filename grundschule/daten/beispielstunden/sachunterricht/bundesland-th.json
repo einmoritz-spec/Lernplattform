@@ -1,0 +1,495 @@
+{
+ "thema": "sachunterricht/bundesland-th",
+ "titel": "Vier Orte, ein Land: Unsere Reisemesse Thüringen",
+ "kurz": "Im Gruppenpuzzle werden die Kinder Fachleute für Eisenach, Weimar, Erfurt oder den Hainich, stellen ihren Ort vor und erklären, warum er zählt.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Den Freistaat Thüringen an ausgewählten Sehenswürdigkeiten und ihrer Bedeutung für das Land präsentieren",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th26-s-15",
+    "t": "den Freistaat Thüringen und ihre Heimatregion präsentieren in Bezug auf ausgewählte"
+   }
+  },
+  "kinderziel": "Heute werden wir Fachleute für einen Ort in Thüringen und zeigen den anderen, warum er besonders ist.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Hilfe der Expertenkarte",
+     "mass": "richtig",
+     "inhalt": "Besonderheiten seines Ortes",
+     "op": "notieren"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit zwei Besonderheiten und den fett gedruckten Wörtern auf der Karte",
+     "erw": "mit drei Besonderheiten und einer eigenen Frage an den Ort"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in der Stammgruppe",
+     "mass": "verständlich und mit eigenen Worten",
+     "inhalt": "seinen Ort mit seiner Lage auf der Karte",
+     "op": "vorstellen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den Satzanfängen „Mein Ort heißt …“ und „Dort gibt es …“",
+     "erw": "mit einem Vergleich zu einem anderen Ort, zum Beispiel zur Lage"
+    },
+    "quelle": {
+     "id": "th26-s-15",
+     "t": "den Freistaat Thüringen und ihre Heimatregion präsentieren in Bezug auf ausgewählte"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Hilfe des Atlas",
+     "mass": "richtig",
+     "inhalt": "die Orte auf der Thüringenkarte",
+     "op": "eintragen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit Erfurt als gedrucktem Anhaltspunkt und einem Partnerkind",
+     "erw": "mit den Himmelsrichtungen von Erfurt aus"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Beispiel eines Ortes",
+     "mass": "mit einer Begründung",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum er für Thüringen wichtig ist"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzmuster „Der Ort ist wichtig, weil …“",
+     "erw": "mit einer eigenen Schutzregel und ihrer Begründung"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Kreisgespräch"
+    ],
+    "tz": [],
+    "lehrer": "Legt ein grünes Herz auf die Karte von Deutschland, genau auf Thüringen.\nWartet und fragt dann: „Warum nennt man Thüringen das grüne Herz Deutschlands?“\nFragt weiter: „Ein Gast besucht uns. Welchen Ort zeigst du ihm?“\nStellt die Reisemesse vor: Heute wird jede und jeder Fachmann oder Fachfrau für einen Ort.",
+    "kinder": "Vermuten, zum Beispiel „Weil es in der Mitte liegt und viele Wälder hat“.\nNennen Orte, die sie kennen, und erzählen kurz davon.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "große Deutschlandkarte, grünes Herz aus Papier"
+     },
+     {
+      "typ": "frei",
+      "name": "Plakat „Unsere Reisemesse“"
+     }
+    ],
+    "kommentar": "Der Beiname verbindet Lage und Wälder und öffnet das Thema [[bpbth22]]. Die Frage nach dem Gast holt Erfahrungen ab und macht klar, wozu die Kinder etwas über ihren Ort wissen sollen."
+   },
+   {
+    "phase": "Erarbeitung",
+    "min": 23,
+    "soz": [
+     "ea",
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Gruppenpuzzle",
+     "Textarbeit"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Bildet Stammgruppen zu viert und verteilt die Orte: Eisenach, Weimar, Erfurt, Hainich. Schickt gleiche Orte zu Expertengruppen zusammen.\nKlärt vorab „Welterbe“: ein Ort, der für alle Menschen wertvoll ist und geschützt werden soll.\nFragt in den Gruppen: „Was würdest du einem Gast zuerst erzählen?“ und „Wo liegt dein Ort?“",
+    "kinder": "Lesen ihre Expertenkarte allein, unterstreichen Wichtiges und klären in der Expertengruppe unbekannte Wörter.\nSuchen ihren Ort im Atlas, tragen ihn im Reiseheft bei seiner Nummer ein (Erfurt ist schon gedruckt) und notieren die Besonderheiten in ihrer Zeile der Tabelle.\nÜben einen kurzen Vortrag.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "je Expertengruppe ein Atlas"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Jede Karte ist kurz und allein nicht vollständig: Erst alle vier Fachleute ergeben ein Bild vom Land. So braucht jede Stimme die Gruppe.",
+    "auftrag": [
+     "20 Minuten",
+     "Lest eure Karte, sucht den Ort auf der Karte, notiert Besonderheiten und übt den Vortrag.",
+     "Zuerst allein, dann in der Expertengruppe",
+     "Atlas, Wörterklärung auf der Karte, Satzanfänge an der Tafel",
+     "Fertig, wenn jede und jeder den Vortrag ohne Ablesen halten kann.",
+     "Ein Kind der Gruppe hört zu und nennt, was fehlt.",
+     "Expertenkarte und Reiseheft"
+    ]
+   },
+   {
+    "phase": "Bewegungspause",
+    "min": 4,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [],
+    "lehrer": "Ruft: „Reist nach Erfurt, geht über die Krämerbrücke, klettert im Hainich auf den Baumkronenpfad.“",
+    "kinder": "Ahmen die Reise im Stehen nach und kehren zu ihren Stammgruppen zurück.",
+    "medien": [],
+    "kommentar": "Die Pause nutzt die Ortsnamen noch einmal und erleichtert den Wechsel der Gruppen."
+   },
+   {
+    "phase": "Präsentationsphase",
+    "min": 25,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Gruppenpuzzle",
+     "Präsentation"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Gibt die Reihenfolge vor: je Ort etwa fünf Minuten erzählen, nachfragen, eintragen.\nAchtet darauf, dass Zuhörende nicht abschreiben, sondern nachfragen: „Kannst du uns den Ort auf der Karte zeigen?“",
+    "kinder": "Stellen nacheinander ihren Ort vor und zeigen ihn auf der Karte.\nDie anderen fragen nach und ergänzen ihre Tabelle und die Nummern auf der Karte in eigenen Stichworten.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "je Stammgruppe ein Atlas"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Selbst vorstellen und zugleich für die anderen verantwortlich sein vertieft das Wissen. Die Karte verbindet Erzähltes mit der Lage.",
+    "auftrag": [
+     "22 Minuten",
+     "Stellt euren Ort vor und ergänzt Tabelle und Karte.",
+     "In der Stammgruppe, nacheinander",
+     "Satzanfänge, Expertenkarte als Spickzettel nur in der Basisstufe",
+     "Fertig, wenn alle vier Zeilen ausgefüllt und alle Orte auf der Karte sind.",
+     "Vergleicht eure Tabellen und fragt bei Unterschieden den Experten.",
+     "Reiseheft Thüringen"
+    ]
+   },
+   {
+    "phase": "Sicherung",
+    "min": 20,
+    "soz": [
+     "kl",
+     "ea"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Sammelt an der Tafel zu jedem Ort eine Begründung. Fragt: „Ist es ein Ort für Natur, für Geschichte, für Kultur?“\nFragt: „Manche Orte sind Welterbe. Was bedeutet das für uns als Besucher?“\nLässt jedes Kind die Aufgaben mit Stern bearbeiten.",
+    "kinder": "Begründen, zum Beispiel „Der Hainich ist wichtig, weil dort alte Buchenwälder geschützt werden“.\nÜberlegen Regeln wie „Ich bleibe auf den Wegen“.\nSchreiben ihre Empfehlung für den Gast auf und tauschen sie mit dem Nachbarkind aus.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafelbild mit den drei Spalten Natur, Geschichte, Kultur"
+     }
+    ],
+    "kommentar": "Erst das Ordnen und Begründen macht aus Einzelfakten eine Aussage über das Land. Die Schutzfrage greift den Lehrplan auf, ein Bewusstsein für historische Orte zu entwickeln."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Zielscheibe"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Zeigt das grüne Herz und fragt: „Was weißt du jetzt über unser Land, was du vorher nicht wusstest?“\nLässt auf einer Zielscheibe zwei Punkte setzen: Ich konnte meinen Ort erklären. Ich habe beim Zuhören nachgefragt.",
+    "kinder": "Nennen je eine Sache und kleben ihre Punkte.\nSagen, welchen Ort sie gern besuchen würden.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Zielscheibe mit zwei Feldern, Klebepunkte, grünes Herz"
+     }
+    ],
+    "kommentar": "Die Zielscheibe trennt Sach- und Zusammenarbeit. So sieht die Lehrkraft, wo ein Ort oder das Nachfragen noch Unterstützung braucht."
+   }
+  ],
+  "material": "Große Deutschlandkarte, grünes Herz aus Papier\nBlatt „Expertenkarten“, je Karte mehrfach kopiert und ausgeschnitten\nJe Kind das „Reiseheft Thüringen“, je Gruppe ein Atlas\nPlakat „Unsere Reisemesse“, Zielscheibe und Klebepunkte, Tafelbild Natur, Geschichte, Kultur, Timer",
+  "notizen": "Didaktischer Schwerpunkt\n– Vier Orte stehen für das Land: Sie werden vorgestellt, verortet und in ihrer Bedeutung begründet.\n– Landkreise, Flüsse, Wappen und Geschichte folgen in eigenen Stunden. Die Gedenkstätte Buchenwald braucht eine eigene, sorgsam vorbereitete Einheit.\n\nDifferenzierung\n– Basis: Eisenach und Hainich haben die kürzesten Karten, Satzanfänge, Partnerkind in der Expertengruppe.\n– Erweitert: Erfurt und Weimar mit mehr Angaben, Vergleich zweier Orte, eigene Schutzregel.\n– Sprache: Welterbe, Ritualbad, Baumkronenpfad an der Tafel mit Bild oder Erklärung.\n– Kinder, die erst kurz in Thüringen leben, dürfen zum Vergleich von einem Ort aus ihrer früheren Heimat erzählen.\n\nErwartete Einträge im Reiseheft\n– Eisenach: Wartburg, Welterbe, Luther übersetzte das Neue Testament.\n– Weimar: Goethe und Schiller, Bauhaus 1919, Weimarer Republik.\n– Erfurt: Landeshauptstadt, Krämerbrücke, Alte Synagoge, Dom und Severikirche.\n– Hainich: Nationalpark, alte Buchenwälder, Weltnaturerbe, Baumkronenpfad.\n– Karte: 1 Eisenach, 2 Hainich, 3 Weimar.\n\nWenn die Zeit knapp wird\n– Die Sternaufgaben werden zur Hausaufgabe, in der Sicherung reicht eine Begründung je Ort.",
+  "sachanalyse": "Thüringen im Überblick\n– Thüringen liegt in der Mitte Deutschlands und heißt wegen Lage und Wäldern „grünes Herz Deutschlands“ [[bpbth22]]\n– Rund 2,1 Millionen Menschen leben hier, Landeshauptstadt ist Erfurt [[thheu21]]\n\nDie vier Orte\n– Die Wartburg bei Eisenach ist UNESCO-Welterbe, Luther übersetzte dort das Neue Testament [[unwar]]\n– In Weimar gründete Walter Gropius 1919 das Bauhaus [[bauko]]\n– Weimar ist die Stadt von Goethe und Schiller und Gründungsort der Weimarer Republik (1919) [[thkre19]]\n– Die Krämerbrücke in Erfurt ist 120 m lang [[thkre19]]\n– Alte Synagoge, Mikwe und Steinernes Haus in Erfurt sind UNESCO-Welterbe [[unerf]]\n– Dom und Severikirche stehen über dem Domplatz in Erfurt [[mvpth]]\n– Der Nationalpark Hainich mit alten Buchenwäldern ist UNESCO-Weltnaturerbe [[unmpl]]\n– Im Hainich gibt es einen Baumkronenpfad [[mvpth]]\n\nVorstellungen der Kinder\n– Kinder kennen einzelne Orte, etwa von Ausflügen, aber oft nicht ihre Lage zueinander [[adaerde18 224]]",
+  "lernvoraussetzungen": "Die Kinder kennen Thüringen als ihr Bundesland und haben schon einzelne Orte besucht. Sie können einen Ort im Atlas suchen und kurze Sachtexte lesen. Die Arbeit in Gruppen mit festem Auftrag ist bekannt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "einen kurzen Sachtext lesen und Wichtiges unterstreichen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "einen Ort im Atlas finden",
+     "kb": "sach",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "in der Gruppe zuhören und nachfragen",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Kinder kennen einzelne Orte, aber nicht, wie sie zueinander liegen.",
+     "b": [
+      "adaerde18",
+      "224"
+     ]
+    },
+    {
+     "t": "Stadt und Bundesland werden gleichgesetzt, zum Beispiel „Erfurt ist Thüringen“."
+    },
+    {
+     "t": "„Welterbe“ wird als „sehr alt“ verstanden."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Kürzere Karten und Satzanfänge für unsichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Vergleich zweier Orte und Schutzregel für sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Fachwörter Welterbe und Ritualbad vorab erklären",
+     "art": "sprache"
+    },
+    {
+     "t": "Expertenkarten und Atlanten in ausreichender Zahl vorbereiten",
+     "art": "material"
+    },
+    {
+     "t": "Rollen und Reihenfolge im Gruppenpuzzle vorher zeigen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann mit Hilfe der Expertenkarte richtig Besonderheiten seines Ortes notieren.",
+   "Der Schüler kann in der Stammgruppe verständlich und mit eigenen Worten seinen Ort mit seiner Lage auf der Karte vorstellen.",
+   "Der Schüler kann mit Hilfe des Atlas richtig die Orte auf der Thüringenkarte eintragen.",
+   "Der Schüler kann am Beispiel eines Ortes mit einer Begründung erklären, warum er für Thüringen wichtig ist."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Expertenkarten",
+   "s": {
+    "titel": "Expertenkarten zum Ausschneiden",
+    "groesse": 14
+   },
+   "bs": [
+    {
+     "titel": "Expertenkarte 1: Eisenach",
+     "text": "Bei Eisenach steht die **Wartburg**. Sie ist **UNESCO-Welterbe**. Martin Luther übersetzte hier das Neue Testament.",
+     "stil": "rahmen",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "titel": "Expertenkarte 2: Weimar",
+     "text": "Weimar ist die Stadt von **Goethe** und **Schiller**. Walter Gropius gründete hier 1919 das **Bauhaus**. In Weimar wurde 1919 auch die Weimarer Republik gegründet.",
+     "stil": "rahmen",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "titel": "Expertenkarte 3: Erfurt",
+     "text": "Erfurt ist die **Landeshauptstadt**. Die **Krämerbrücke** ist 120 Meter lang. Die Alte Synagoge, die Mikwe (ein Ritualbad) und das Steinerne Haus sind **UNESCO-Welterbe**. Über dem Domplatz stehen der Dom und die Severikirche.",
+     "stil": "rahmen",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "titel": "Expertenkarte 4: Hainich",
+     "text": "Der **Nationalpark Hainich** schützt alte **Buchenwälder**. Er ist **UNESCO-Weltnaturerbe**. Dort gibt es auch einen **Baumkronenpfad**.",
+     "stil": "rahmen",
+     "align": "links",
+     "typ": "kasten"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Reiseheft Thüringen",
+   "s": {
+    "titel": "Reiseheft Thüringen",
+    "groesse": 13
+   },
+   "bs": [
+    {
+     "anw": "Suche im Atlas: Eisenach, Hainich und Weimar. Schreibe die Namen zu den Nummern.",
+     "bildart": "eigen",
+     "pkte": "Eisenach | 23 | 49\nHainich | 28 | 41\nWeimar | 52 | 47.5",
+     "modus": "nummern",
+     "ratio": 1,
+     "typ": "beschriften",
+     "src": "bilder/sachunterricht/bundesland-th.svg",
+     "lin": "4"
+    },
+    {
+     "zellen": [
+      [
+       "Ort",
+       "Das gibt es dort",
+       "Darum ist er wichtig"
+      ],
+      [
+       "Eisenach",
+       "[Wartburg]",
+       "[Welterbe; hier übersetzte Luther das Neue Testament]"
+      ],
+      [
+       "Weimar",
+       "[Goethe, Schiller, Bauhaus]",
+       "[1919 entstanden hier das Bauhaus und die Weimarer Republik]"
+      ],
+      [
+       "Erfurt",
+       "[Krämerbrücke, Alte Synagoge, Dom]",
+       "[Landeshauptstadt mit Welterbe]"
+      ],
+      [
+       "Hainich",
+       "[alte Buchenwälder, Baumkronenpfad]",
+       "[Nationalpark und Weltnaturerbe]"
+      ]
+     ],
+     "zl": 5,
+     "sp": 3,
+     "kopf": true,
+     "zh": 22,
+     "align": "links",
+     "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "typ": "umbruch"
+    },
+    {
+     "anw": "Welcher Ort gefällt dir am besten? Schreibe: Am besten gefällt mir …, weil …",
+     "loesung": "Zum Beispiel: Am besten gefällt mir die Wartburg, weil Luther dort das Neue Testament übersetzt hat.",
+     "niveau": 1,
+     "z": 3,
+     "lin": "4",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Ein Gast hat nur einen Tag. Wohin führst du ihn? Begründe.",
+     "loesung": "Zum Beispiel: Ich führe ihn in den Hainich, weil dort alte Buchenwälder geschützt werden.",
+     "niveau": 2,
+     "z": 4,
+     "lin": "4",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Schreibe eine Regel, wie Besucher einen dieser Orte schützen können. Warum ist sie wichtig?",
+     "loesung": "Zum Beispiel: Im Nationalpark bleibe ich auf den Wegen, damit Pflanzen und Tiere nicht gestört werden.",
+     "niveau": 3,
+     "z": 4,
+     "lin": "4",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

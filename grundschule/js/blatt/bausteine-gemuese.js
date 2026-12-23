@@ -49,7 +49,7 @@ baustein("gemuese", {
   f: [
     { t: "wahl", k: "modus", l: "Aufgabe", o: MODI.map(m => [m[0], m[1]]), gen: true },
     { t: "wahl", k: "mitte", l: "Pflanze in der Mitte", o: (window.NACHBARN?.namen || SCHUL).map(n => [n, n]), gen: true, wenn: ist("beet") },
-    { t: "zahl", k: "n", l: "Anzahl", min: 2, max: 14, gen: true, wenn: d => d.modus !== "beetplan" },
+    { t: "zahl", k: "n", l: "Anzahl", min: 2, max: 14, gen: true, wenn: d => !["beetplan", "paare"].includes(d.modus) },
     { t: "wuerfel", l: "Neu mischen", wenn: d => d.modus !== "beetplan" },
     { t: "eigen", k: "items", l: "Pflanzen auswählen", wenn: d => MIT_AUSWAHL.includes(d.modus), html: d => { const an = new Set(d.items || []);
       return `<div class="ab-seg mehr raster" style="--sp:2" data-mehrliste="items">${poolVon(d).map(p => `<button data-v="${p}" class="${an.has(p) ? "an" : ""}">${p}</button>`).join("")}</div>`; } },
@@ -67,7 +67,7 @@ baustein("gemuese", {
     if (MIT_AUSWAHL.includes(d.modus)) {
       let l = (d.items || []).filter(x => pool.includes(x));
       const grenze = d.modus === "paare" ? 14 : 14, nn = d.modus === "paare" ? Math.min(grenze, Math.max(4, l.length)) : n;
-      if (!l.length || (nochmal && !d.fest)) l = mischen(d.modus === "paare" ? pool.filter(p => SCHUL.includes(p)) : d.modus === "tabelle" ? pool.filter(p => SCHUL.includes(p)) : pool).slice(0, d.modus === "paare" ? 8 : n);
+      if (!l.length || l.length < (d.items || []).length || (nochmal && !d.fest)) l = mischen(d.modus === "paare" ? pool.filter(p => SCHUL.includes(p)) : d.modus === "tabelle" ? pool.filter(p => SCHUL.includes(p)) : pool).slice(0, d.modus === "paare" ? 8 : n);
       else if (nochmal) l = mischen(l);
       else if (d._n != null && +d.n !== d._n && d.modus !== "paare") { if (n < l.length) l = l.slice(0, n); else l = [...l, ...mischen(pool.filter(x => !l.includes(x))).slice(0, n - l.length)]; }
       d.items = l; if (d.modus !== "paare") d.n = l.length; void nn;

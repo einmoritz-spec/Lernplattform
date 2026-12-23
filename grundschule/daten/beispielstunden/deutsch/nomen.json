@@ -1,0 +1,593 @@
+{
+ "thema": "deutsch/nomen",
+ "titel": "Der, die, das: Nomen-Detektive im Klassenzimmer",
+ "kurz": "Die Kinder benennen Dinge mit Begleiter, ordnen sie nach der, die, das, bilden die Mehrzahl und prüfen, ob ein Wort ein Nomen ist.",
+ "klasse": "2",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Wörter als Nomen und Artikel unterscheiden",
+  "grobMeta": {
+   "th": [
+    "sach"
+   ],
+   "kb": "Sprache und Sprachgebrauch untersuchen",
+   "quelle": {
+    "id": "th10-d-10",
+    "t": "Wörter nach Wortarten unterscheiden"
+   }
+  },
+  "grobziel2": "Nomen beim Schreiben großschreiben",
+  "grobMeta2": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Schreiben",
+   "quelle": {
+    "id": "th26-d-einsichten",
+    "t": "Rechtschreibregeln und -strategien anwenden"
+   }
+  },
+  "kinderziel": "Heute werden wir Nomen-Detektive und finden heraus, woran man ein Nomen erkennt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an Dingen aus dem Klassenzimmer",
+     "mass": "mit dem richtigen Begleiter",
+     "inhalt": "Nomen",
+     "op": "benennen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "mit den Farbpunkten an den Gegenständen und dem Vorsprechen durch das Partnerkind",
+     "erw": "mit dem bestimmten und dem unbestimmten Artikel"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit den Klebezetteln in drei Reifen",
+     "mass": "nach dem Artikel der, die oder das",
+     "inhalt": "die gesammelten Nomen",
+     "op": "ordnen"
+    },
+    "th": [
+     "sach",
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "mit Karten, auf denen ein Bild und die Farbe des Begleiters zu sehen sind",
+     "erw": "mit zusammengesetzten Nomen wie Fußball und dem Hinweis auf das letzte Wort"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Beschriften auf dem Blatt",
+     "mass": "mit großem Anfangsbuchstaben",
+     "inhalt": "die Nomen",
+     "op": "schreiben"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "kb": "Schreiben",
+    "diff": {
+     "an": true,
+     "basis": "durch Abschreiben aus dem Wortspeicher",
+     "erw": "mit nach hinten geknicktem Wortspeicher, also aus dem Kopf"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "zu sechs Bildwörtern",
+     "mass": "richtig",
+     "inhalt": "die Einzahl und die Mehrzahl",
+     "op": "bilden"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Partnerkind und lautem Sprechen der Wörter „ein … – viele …“",
+     "erw": "mit dem Sortieren der Mehrzahlen nach Endung und Umlaut"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit der Begleiterprobe",
+     "mass": "an einem Beispielwort",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "ob ein Wort ein Nomen ist"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „… ist ein Nomen, weil ich der, die oder das davorsetzen kann“",
+     "erw": "mit Wörtern, die man nicht anfassen kann, wie Freude und Wut"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt einen Ball, ein Buch und eine Schere in die Mitte, dann drei Reifen mit den Karten der, die, das.\nFragt: „Wie heißt das Ding? Und welches kleine Wort gehört davor?“\nNennt das Ziel: „Heute werden wir Nomen-Detektive.“",
+    "kinder": "Benennen: „der Ball“, „das Buch“, „die Schere“.\nVermuten, warum jedes Ding in einen Reifen gehört.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Ball, Buch, Schere, drei Reifen, Karten der (blau), die (rot), das (grün)"
+     }
+    ],
+    "kommentar": "Der Begleiter wird zuerst am Ding gehört und nicht als Regel gelernt. Die Farben bleiben in allen Stunden gleich.",
+    "kommentarAp": "Die Gegenstände sind anfassbar und geben jedem Kind sofort etwas zu sagen. Auch Kinder mit wenig Deutsch können zeigen und mitsprechen."
+   },
+   {
+    "phase": "Erarbeitungsphase: Nomen-Jagd",
+    "min": 12,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Erkunden",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Gibt jedem Paar Klebezettel in allen drei Begleiterfarben und erklärt: vier Dinge, für jedes Ding ein Zettel in der passenden Farbe, Wort groß schreiben.\nGeht herum und fragt: „Welcher Begleiter passt? Kannst du es anfassen?“",
+    "kinder": "Suchen Dinge, sprechen „die Tür“ und schreiben das Wort mit Begleiter auf den Zettel, etwa „das Fenster“.\nKleben die Zettel an die Dinge und prüfen beim Nachbarpaar.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Klebezettel in Blau, Rot, Grün und Stifte"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die Kinder erleben, dass Nomen Namen für Dinge sind, die sie sehen und anfassen können [[gsg 9]]. Das Schreiben übt die Großschreibung gleich mit.",
+    "kommentarAp": "Bewegung durch den Raum hält die Kinder wach und lässt sie zu zweit reden. Jedes Paar findet Erfolge.",
+    "auftrag": [
+     "12 Minuten",
+     "Sucht Dinge im Raum, sprecht sie mit Begleiter und klebt einen Zettel in der passenden Farbe daran.",
+     "Zu zweit",
+     "Wortkarten, Farbpunkte, Plakat mit Bildern",
+     "Fertig, wenn ihr vier Dinge beklebt habt.",
+     "Geht zum Nachbarpaar und lest euch eure Wörter vor.",
+     "Nomen-Jagd im Klassenzimmer"
+    ]
+   },
+   {
+    "phase": "Sicherung",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Tafelbild entwickeln",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2,
+     5
+    ],
+    "lehrer": "Lässt die Zettel von den Dingen holen und in die Reifen legen. Fragt: „Welcher Reifen ist am vollsten?“\nZeigt Karten mit laufen, schön, Freude und fragt: „Nomen oder nicht? Probiert den Begleiter.“\nSagt ein Kind „das Laufen“, bestätigt: „Das gibt es, dann ist es als Nomen gebraucht. In ‚ich will laufen‘ ist laufen kein Nomen.“\nHält fest: Nomen haben einen Begleiter und werden großgeschrieben.",
+    "kinder": "Sortieren die Zettel und zählen.\nSprechen die Probe: „der schön, die schön, das schön“ klingt nicht, „die Freude“ passt.\nBegründen: „Freude kann ich nicht anfassen, aber ich kann die davorsetzen.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Zettel der Kinder, Wortkarten laufen, schön, Freude, Tafelbild mit Merksatz"
+     }
+    ],
+    "kommentar": "Die Gegenbeispiele grenzen Nomen von anderen Wörtern ab. Ein Nomen für etwas, das man nicht anfassen kann, zeigt, dass Anfassen nicht reicht [[gsg 9]].",
+    "kommentarAp": "Die Kinder sehen ihre eigenen Zettel an der Tafel, das macht stolz und bindet alle ein."
+   },
+   {
+    "phase": "Übungsphase",
+    "min": 10,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     3,
+     4,
+     5
+    ],
+    "lehrer": "Teilt das Blatt aus und liest die Wörter vor. Erklärt ein Bild gemeinsam.\nHilft: „Sag erst ein Apfel, dann viele …“\nGibt schnellen Kindern das zweite Blatt mit den Sternaufgaben.",
+    "kinder": "Beschriften die Bilder, schreiben Mehrzahlen und vergleichen.\nSchnelle lösen Sternaufgaben, etwa Fußball oder Freude.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     }
+    ],
+    "kommentar": "Die Mehrzahl entsteht zuerst aus dem Sprechen und wird dann geschrieben. Umlaute und Endungen werden an Beispielen sichtbar.",
+    "kommentarAp": "Der Start mit einem gemeinsamen Beispiel nimmt Unsicherheit. Die Sternaufgaben geben Raum zum Weiterdenken.",
+    "auftrag": [
+     "10 Minuten",
+     "Beschrifte die Bilder und schreibe die Mehrzahl auf.",
+     "Allein, dann Vergleich zu zweit",
+     "Wortspeicher auf dem Blatt, Wörter an der Tafel",
+     "Fertig, wenn alle Bilder und Mehrzahlen geschrieben sind.",
+     "Vergleiche mit dem Nachbarkind, Nomen groß?",
+     "Blatt „Nomen-Detektive“"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     5
+    ],
+    "lehrer": "Hält eine Karte „Baum“ und eine Karte „springen“ hoch: „Welches ist ein Nomen? Wie prüft ihr das?“\nLässt einschätzen: „Ich kann ein Nomen mit dem Begleiter erkennen.“\nGibt Ausblick: Mit Nomen bauen wir morgen lange Wörter.",
+    "kinder": "Prüfen mit der Begleiterprobe und erklären.\nZeigen mit dem Daumen ihre Einschätzung.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "zwei Wortkarten „Baum“ und „springen“"
+     }
+    ],
+    "kommentar": "Die Entscheidung an neuen Wörtern zeigt, ob die Probe verstanden wurde. Daumen und Antworten helfen der Lehrkraft, die nächste Stunde zu planen.",
+    "kommentarAp": "Kurz und ruhig zum Abschluss: Jedes Kind darf zeigen, wie sicher es sich fühlt, ohne vor allen sprechen zu müssen."
+   }
+  ],
+  "material": "Ball, Buch, Schere, drei Reifen, Karten der (blau), die (rot), das (grün)\nJe Paar Klebezettel in Blau, Rot und Grün und ein Stift\nFarbpunkte an einigen Gegenständen, Plakat mit Bildern und Begleiterfarben, Bildkarten mit Farbpunkt des Begleiters\nWortkarten laufen, schön, Freude, Baum, springen\nFür jedes Kind: Blatt „Nomen-Detektive“, für schnelle Kinder Blatt „Nomen-Profis“\nTimer, Tafel mit Merksatz",
+  "notizen": "Didaktischer Schwerpunkt\n– Die Kinder nehmen mit: Vor ein Nomen kann ich der, die oder das setzen, und ich schreibe es groß.\n– Die Fälle und die Wortbausteine am Wortende bleiben für spätere Stunden.\n\nDifferenzierung\n– Basis: Farbpunkte, Partnerkind spricht vor, Wortspeicher zum Abschreiben, Mehrzahl zuerst mündlich, Bildkarten.\n– Erweitert: unbestimmter Artikel, zusammengesetzte Nomen, Nomen für Gefühle, Mehrzahlen nach Endung und Umlaut ordnen.\n– Sprache: Kinder mit anderer Erstsprache sprechen Begleiter und Nomen immer zusammen; die Artikel fehlen in manchen Sprachen.\n\nWenn die Zeit knapp wird\n– In der Übung reicht das erste Blatt, die Sternaufgaben folgen am nächsten Tag.",
+  "sachanalyse": "Was Nomen sind\n– Nomen werden großgeschrieben, aber nicht jedes großgeschriebene Wort ist ein Nomen [[gsg 9]]\n– Konkreta benennen Sichtbares, Hörbares oder Anfassbares, zum Beispiel Lebewesen, Pflanzen und Gegenstände [[gsg 9]]\n– Abstrakta wie die Freude und die Wut sind schwerer zu erkennen, weil man sie nicht anfassen kann [[gsg 9]]\nBegleiter und Geschlecht\n– Jedes Nomen ist männlich, weiblich oder sächlich, man erkennt es am Artikel [[gsg 10]]\n– Für die meisten Nomen gibt es keine Regel für das Geschlecht [[gsg 11]]\n– Der bestimmte Artikel meint eine bestimmte Sache, der unbestimmte eine noch nicht genauer bekannte [[gsg 21]]\n– Beim zusammengesetzten Nomen bestimmt das Grundwort am Ende das Geschlecht [[gsg 13]]\nEinzahl und Mehrzahl\n– Der Numerus zeigt, ob etwas einmal oder mehrmals vorkommt [[gsg 14]]\n– Die Mehrzahl wird mit Endungen, Umlauten oder beidem gebildet [[gsg 16]]\n– Manche Nomen ändern sich in der Mehrzahl nicht und sind nur am Artikel zu erkennen [[gsg 17]]\n– Einige Nomen haben keine Mehrzahl, etwa Sammelnamen, Abstrakta und Stoffnamen [[gsg 15]]",
+  "lernvoraussetzungen": "Die Kinder können Wörter lautgetreu schreiben, Dinge aus ihrer Umgebung benennen und zu zweit arbeiten. Begleiter verwenden sie im Sprechen, bewusst als Nomen-Merkmal ist er für viele neu, Kinder mit anderer Erstsprache unsicher.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Gegenstände in der Umgebung benennen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "kurze Wörter schreiben oder abschreiben",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "zu zweit leise arbeiten und sich abwechseln",
+     "kb": "selbst",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "die Wörter ein und viele sinnvoll verwenden",
+     "kb": "sach",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Abstrakte Nomen werden nicht als Nomen erkannt.",
+     "b": [
+      "gsg",
+      "9"
+     ]
+    },
+    {
+     "t": "Mehrzahlformen werden übergeneralisiert, zum Beispiel die Mausen."
+    },
+    {
+     "t": "Bei Zusammensetzungen wird der falsche Artikel gewählt."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Farbpunkte und Wortspeicher für die Basisgruppe anbieten",
+     "art": "diff"
+    },
+    {
+     "t": "Sternaufgaben mit zusammengesetzten Nomen und Gefühlswörtern bereitlegen",
+     "art": "diff"
+    },
+    {
+     "t": "Artikel immer gemeinsam mit dem Nomen sprechen lassen",
+     "art": "sprache"
+    },
+    {
+     "t": "Klebezettel in den drei Farben und Reifen vorbereiten",
+     "art": "material"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können an Dingen aus dem Klassenzimmer mit dem richtigen Begleiter Nomen benennen.",
+   "Die Schülerinnen und Schüler können mit den Klebezetteln in drei Reifen nach dem Artikel der, die oder das die gesammelten Nomen ordnen.",
+   "Die Schülerinnen und Schüler können beim Beschriften auf dem Blatt mit großem Anfangsbuchstaben die Nomen schreiben.",
+   "Die Schülerinnen und Schüler können zu sechs Bildwörtern richtig die Einzahl und die Mehrzahl bilden.",
+   "Die Schülerinnen und Schüler können mit der Begleiterprobe an einem Beispielwort begründen, ob ein Wort ein Nomen ist."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Nomen-Detektive",
+   "s": {
+    "titel": "Nomen-Detektive",
+    "groesse": 15,
+    "lin": "2"
+   },
+   "bs": [
+    {
+     "anw": "Beschrifte die Bilder. Schreibe den Begleiter dazu.",
+     "sym": [
+      "verbinden"
+     ],
+     "satz": "bwgs-zusammen",
+     "modus": "beschriften",
+     "n": 6,
+     "items": [
+      "haus",
+      "ball",
+      "apfel",
+      "feder",
+      "vogel",
+      "nest"
+     ],
+     "fest": true,
+     "artikel": true,
+     "speicher": true,
+     "luecken": "vokale",
+     "kart": "paare",
+     "gr": 22,
+     "gross": "normal",
+     "spalten": "3",
+     "anordnung": "oben",
+     "lage": "unter",
+     "zeilen": 1,
+     "wahlen": 3,
+     "wortPos": "unten",
+     "rahmen": true,
+     "name": true,
+     "typ": "bildwort",
+     "mix": [
+      0.44123261353112464,
+      0.17238396017899071,
+      0.17447610958667215,
+      0.532021659221408,
+      0.6694087476796079,
+      0.7880274235668556,
+      0.5540419648133856,
+      0.899914363798215,
+      0.42689635979801055,
+      0.5811013972416522,
+      0.3730990398337334,
+      0.6842094364817336,
+      0.9648653379691262,
+      0.5359103829107911,
+      0.5390554108799532,
+      0.8777575235292713,
+      0.8083523347148219,
+      0.26335800255027675,
+      0.054120414723273225,
+      0.6184633598582217,
+      0.6059093356087364,
+      0.8002843798005547,
+      0.14109245751059218,
+      0.2973367635816012,
+      0.5580341525914078,
+      0.8182727109307124,
+      0.9995703537085012,
+      0.1728102385537944,
+      0.975478256697055,
+      0.5155498754550264,
+      0.8007423447505849,
+      0.3740060007968842,
+      0.18418063354085457,
+      0.7038460187684116,
+      0.9056326612278917,
+      0.54523589636934,
+      0.3080185671560214,
+      0.9649037181321717,
+      0.5857314611761666,
+      0.8223294140726325
+     ],
+     "abl": {
+      "haus": [
+       "schal",
+       "baum",
+       "blume"
+      ],
+      "ball": [
+       "feder",
+       "baum",
+       "blume"
+      ],
+      "apfel": [
+       "schluessel",
+       "wolle",
+       "ball"
+      ],
+      "feder": [
+       "nest",
+       "apfel",
+       "vase"
+      ],
+      "vogel": [
+       "schal",
+       "schluessel",
+       "salat"
+      ],
+      "nest": [
+       "schal",
+       "vogel",
+       "schluessel"
+      ]
+     },
+     "pos": {
+      "haus": 0.024038592210377074,
+      "ball": 0.48203067784573606,
+      "apfel": 0.1527217452565195,
+      "feder": 0.4769260150529748,
+      "vogel": 0.3149855364789429,
+      "nest": 0.3263944055733824
+     }
+    },
+    {
+     "anw": "Schreibe die Mehrzahl auf.",
+     "modus": "mehrzahl",
+     "n": 6,
+     "items": [
+      [
+       "der Apfel",
+       "die Äpfel",
+       0
+      ],
+      [
+       "der Ball",
+       "die Bälle",
+       0
+      ],
+      [
+       "die Feder",
+       "die Federn",
+       0
+      ],
+      [
+       "das Haus",
+       "die Häuser",
+       0
+      ],
+      [
+       "das Nest",
+       "die Nester",
+       0
+      ],
+      [
+       "der Vogel",
+       "die Vögel",
+       0
+      ]
+     ],
+     "nf": 2,
+     "ns": 6,
+     "fzahl": "sg",
+     "fart": "b",
+     "gsgf": "",
+     "gsgs": "gsg:alle",
+     "fvorg": true,
+     "ffrage": true,
+     "wafarb": true,
+     "typ": "nomen",
+     "eigenAn": true,
+     "eigenMZ": "der Apfel, die Äpfel\nder Ball, die Bälle\ndie Feder, die Federn\ndas Haus, die Häuser\ndas Nest, die Nester\nder Vogel, die Vögel"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Nomen-Profis",
+   "s": {
+    "titel": "Nomen-Profis",
+    "groesse": 15,
+    "lin": "2"
+   },
+   "bs": [
+    {
+     "anw": "Welches Wort ist ein Nomen? Kreuze an.",
+     "text": "Probiere den Begleiter.\n+ Baum\n- laufen\n- schön\nUnd hier?\n- kalt\n+ Freude\n- singen",
+     "nebeneinander": true,
+     "typ": "auswahl"
+    },
+    {
+     "anw": "Setze zusammen: Fuß und Ball. Schreibe das neue Nomen mit Begleiter.",
+     "loesung": "der Fußball",
+     "niveau": 2,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Baue ein Nomen aus Haus und Tür. Schreibe es mit Begleiter.",
+     "loesung": "die Haustür",
+     "niveau": 2,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Warum ist Wut ein Nomen? Schreibe einen Satz.",
+     "loesung": "Ich kann die davorsetzen: die Wut.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

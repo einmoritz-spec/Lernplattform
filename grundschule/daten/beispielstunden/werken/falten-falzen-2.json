@@ -1,0 +1,500 @@
+{
+ "thema": "werken/falten-falzen",
+ "titel": "Eine Faltanleitung ohne Worte für Berg- und Talfalten",
+ "kurz": "Die Kinder erfinden eine Faltform, zeichnen dazu eine Anleitung mit Linien und Pfeilen und lassen andere stumm danach falten.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Übung",
+ "plan": {
+  "grobziel": "Arbeitsschritte einer Faltarbeit durch Bildzeichen eindeutig festlegen und eine Anleitung erproben",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-we-2",
+    "t": "Arbeitsschritte in Schriftform oder durch Bildsymbole ordnen/festlegen"
+   }
+  },
+  "kinderziel": "Heute zeichne ich eine Faltanleitung, die andere ohne ein Wort verstehen.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Beispiel eines beidseitig betrachteten Knicks",
+     "mass": "mit eigenen Worten",
+     "inhalt": "den Unterschied zwischen Talfalte und Bergfalte",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "daw": "erkunden",
+    "diff": {
+     "an": true,
+     "basis": "mit dem eigenen Quadrat in der Hand und den Wörtern unten, oben, nach vorn, nach hinten",
+     "erw": "mit einer Erklärung, warum derselbe Knick von der Rückseite anders heißt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit vereinbarten Linien und Pfeilen",
+     "mass": "eindeutig",
+     "inhalt": "die Faltschritte einer selbst erfundenen Form",
+     "op": "zeichnen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "III",
+    "daw": "planen",
+    "diff": {
+     "an": true,
+     "basis": "mit drei Faltungen auf dem Blatt mit vorgedruckten Punktquadraten",
+     "erw": "mit vier oder fünf Faltungen und dem nachgefärbten Faltmuster auf dem entfalteten Quadrat"
+    },
+    "quelle": {
+     "id": "th26-we-2",
+     "t": "Arbeitsschritte in Schriftform oder durch Bildsymbole ordnen/festlegen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach der Anleitung eines anderen Paares",
+     "mass": "ohne mündliche Hilfe und mit dem Falzbein",
+     "inhalt": "eine Faltform",
+     "op": "nachfalten"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "II",
+    "daw": "ausfuehren",
+    "diff": {
+     "an": true,
+     "basis": "mit einer Anleitung aus drei Faltungen",
+     "erw": "mit einer Anleitung aus vier oder fünf Faltungen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "anhand des Vergleichs von Original und Nachbau",
+     "mass": "gezielt",
+     "inhalt": "die unklare Stelle der eigenen Anleitung",
+     "op": "verbessern"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "III",
+    "daw": "praesentieren",
+    "diff": {
+     "an": true,
+     "basis": "mit den zwei Prüffragen „Welche Linie?“ und „Wohin zeigt der Pfeil?“",
+     "erw": "mit einer Begründung und einer Prüfung, ob im Faltmuster noch mehr Knicke mehrdeutig sind"
+    },
+    "quelle": {
+     "id": "th26-we-2",
+     "t": "ausgeführte Arbeitsschritte kontrollieren und Fehler korrigieren"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Rätsel am Anfang",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Erkunden",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Gibt jedem Kind ein einseitig buntes Quadrat (15 cm) und sagt nur: „Bunte Seite nach unten. Faltet genau das.“\nZeichnet ein Quadrat mit einer waagerechten Linie in der Mitte an die Tafel. Sonst nichts.\nLässt fünf Kinder ihr Ergebnis hochhalten: „Wir hatten dasselbe Bild. Warum sehen die Blätter verschieden aus?“\nStellt die Frage der Stunde: „Was muss eine Zeichnung zeigen, damit alle gleich falten, ohne ein einziges Wort?“",
+    "kinder": "Falten nach dem Bild.\nVergleichen: Manche haben nach vorn gefaltet, manche nach hinten, manche die obere, manche die untere Hälfte.\nVermuten: „Man weiß nicht, wohin“, „Man sieht nicht, ob vorn oder hinten“.\nLesen die Frage nach.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Kind ein einseitig buntes Quadrat 15 cm"
+     }
+    ],
+    "kommentar": "Die Anleitung scheitert vor aller Augen. Damit ist klar, dass es nicht um schönes Falten geht, sondern um eindeutige Zeichen."
+   },
+   {
+    "phase": "Zeichen vereinbaren",
+    "min": 10,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Faltet ein großes Quadrat einmal zur Mitte, hält den Knick wie ein V und dreht das Blatt dann um: „Ist das eine neue Falte?“\nFührt Talfalte und Bergfalte ein. Jedes Kind zeigt beides mit seinem Quadrat.\nFragt nacheinander: „Wie zeichnen wir den Rand, die Talfalte, die Bergfalte? Wie zeigen wir, wohin die Ecke soll?“\nSchreibt den Zeichenschlüssel an (siehe Notizen) und zeichnet mit den Kindern das Anfangsbild neu, jetzt eindeutig.",
+    "kinder": "Antworten: „Es ist derselbe Knick, nur von hinten.“\nHalten Tal (Knick unten) und Berg (Knick oben) hoch.\nSchlagen Zeichen vor und einigen sich.\nNennen zu zweit, was am neuen Bild fehlte: blaue gestrichelte Linie und Pfeil.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "großes Quadrat, Kreide in Weiß, Blau und Rot"
+     }
+    ],
+    "kommentar": "Zeichen helfen erst, wenn alle dieselben benutzen. Der Rand bleibt schwarz, damit die durchgezogene rote Bergfalte nicht wie eine Kante aussieht."
+   },
+   {
+    "phase": "Form erfinden",
+    "min": 14,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Gibt je Paar Quadrate und das passende Anleitungsblatt aus (3 oder bis 5 Faltungen).\nAuftrag: „Erfindet eine Form, zum Beispiel Haus, Tier oder Umschlag. Probiert aus, dann faltet das Original sauber.“\nAchtet darauf, dass das Original verdeckt unter ein Heft kommt: Das Testpaar darf es noch nicht sehen.\nFragt: „Könnt ihr jeden Schritt noch einmal wiederholen?“",
+    "kinder": "Probieren mit einem Probequadrat und zählen die Faltungen.\nFalten das Original abwechselnd, jeden Knick mit dem Falzbein.\nGeben der Form einen Namen und verstecken das Original.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar 8 Quadrate, je Kind ein Falzbein"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Eine eigene Form gibt der Anleitung einen Zweck. Die Grenze von fünf Faltungen hält sie zeichenbar.",
+    "auftrag": [
+     "12 Minuten",
+     "Erfindet eine Faltform und faltet das Original.",
+     "Zu zweit, abwechselnd",
+     "Zeichenschlüssel an der Tafel",
+     "Fertig, wenn das Original gefalzt ist und ihr es wiederholen könnt.",
+     "Zählt die Faltungen: drei, oder höchstens fünf.",
+     "Eine eigene Faltform"
+    ]
+   },
+   {
+    "phase": "Anleitung zeichnen",
+    "min": 24,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Macht vor: „Ein Kind faltet auf einem neuen Quadrat einen Schritt. Dann zeichnet das andere: Form vor dem Falten, Linie, Pfeil. Danach tauscht ihr.“\nGeht herum und fragt: „Ist das die Form vor oder nach dem Falten? Welche Lage meint der Pfeil?“\nWeist auf das Zeichen „umdrehen“ hin, falls ein Paar die Rückseite braucht.\nSchnelle Basispaare prüfen jedes Kästchen mit dem Zeichenschlüssel. Erweitert-Paare falten das Zeichenquadrat auf und färben alle Knicke nach: blau Tal, rot Berg.",
+    "kinder": "Falten und zeichnen abwechselnd, ein Kästchen je Faltung.\nZeichnen Rand schwarz, Falte blau oder rot, dann den Pfeil.\nZeichnen ins letzte Kästchen die fertige Form.\nErweitert: Entdecken blaue und rote Stücke, obwohl sie oft nur Talfalten gemacht haben, weil Lagen gespiegelt liegen.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "blaue und rote Stifte, Lineal, Bleistift"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Falten und Zeichnen Schritt für Schritt verhindert, dass ein Schritt aus der Erinnerung fehlt. Der Wechsel lässt beide Kinder beides tun.",
+    "auftrag": [
+     "22 Minuten",
+     "Zeichnet für jede Faltung ein Kästchen.",
+     "Zu zweit, nach jedem Schritt Rollen tauschen",
+     "Zeichenschlüssel oben auf dem Blatt",
+     "Fertig, wenn jede Faltung eine Linie und einen Pfeil hat.",
+     "Fahrt jedes Kästchen mit dem Finger ab: Linie? Pfeil?",
+     "Faltanleitung ohne Worte"
+    ]
+   },
+   {
+    "phase": "Stumme Testrunde",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Partnerkontrolle",
+     "Beobachten"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Setzt je zwei Paare zusammen (sechs Vierertische) und möglichst gleiche Blattart.\nRegel: „Wer die Anleitung geschrieben hat, sagt nichts, zeigt nichts und greift nicht ein. Er merkt sich, wo die anderen zögern.“\nStoppt zweimal 5 Minuten. Erst faltet Paar A nach der Anleitung von Paar B, dann umgekehrt.",
+    "kinder": "Das Testpaar faltet abwechselnd je einen Schritt nur nach den Bildern, mit dem Falzbein.\nDas Autorenpaar schaut schweigend zu und notiert leise die Nummer der schwierigen Stelle.\nDanach Rollentausch.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Paar ein frisches Quadrat"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Nur wer schweigen muss, merkt, was seine Zeichnung wirklich sagt. Die Testenden lernen Zeichen lesen, die Autoren sehen Lücken.",
+    "auftrag": [
+     "2 mal 5 Minuten",
+     "Faltet nach der fremden Anleitung. Die Autoren schweigen.",
+     "Zwei Paare am Tisch",
+     "Nur die Zeichnung und der Zeichenschlüssel",
+     "Fertig, wenn das letzte Bild erreicht ist oder die Zeit um ist.",
+     "Legt den Nachbau neben das Original.",
+     "Nachbau der fremden Form"
+    ]
+   },
+   {
+    "phase": "Vergleichen und verbessern",
+    "min": 14,
+    "soz": [
+     "ga",
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Lässt Original und Nachbau nebeneinanderlegen, dann beide auffalten und die Knicke vergleichen.\nFragt: „Ab welchem Schritt sind eure Blätter verschieden? Lag es an der Linie, am Pfeil oder an der Reihenfolge?“\nAuftrag: Das Testpaar schreibt die Stelle unten auf das Blatt, die Autoren zeichnen das Kästchen nach (auf einen Zettel, der darübergeklebt wird).\nPasste alles, sucht das Paar ein Kästchen, das man falsch lesen könnte.",
+    "kinder": "Vergleichen Form und Faltmuster und zeigen auf die erste Abweichung.\nBesprechen zu viert den Grund: „Hier fehlt der Pfeil“, „Das war eine Bergfalte“.\nZeichnen die Stelle neu und lassen das Testpaar noch einmal nur diesen Schritt falten.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "Zettel in Kästchengröße, Klebestift"
+     }
+    ],
+    "kommentar": "Der Fehler wird nicht dem Testpaar angelastet, sondern in der Zeichnung gesucht. Der zweite Versuch zeigt sofort, ob die Änderung wirkt.",
+    "auftrag": [
+     "12 Minuten",
+     "Findet die erste Abweichung und verbessert das Kästchen.",
+     "Beide Paare am Tisch",
+     "Aufgefaltete Blätter als Vergleich",
+     "Fertig, wenn die Stelle neu gezeichnet und noch einmal getestet ist.",
+     "Das Testpaar faltet den Schritt ohne Frage richtig.",
+     "Verbesserte Anleitung"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Heftet eine Anleitung vor und nach der Verbesserung an (Erlaubnis des Paares): „Was ist jetzt eindeutig?“\nZeigt ein gefalztes Blatt von beiden Seiten: „Tal oder Berg?“\nDaumenprobe: „Unsere Anleitung kann jemand benutzen, der uns nicht fragen kann.“\nFragt: „Wo braucht man Anleitungen ohne Worte?“",
+    "kinder": "Benennen Linie, Pfeil oder Reihenfolge.\nAntworten: „Kommt darauf an, von welcher Seite man schaut.“\nZeigen den Daumen und nennen, was noch fehlt.\nNennen Bauanleitungen von Spielzeug oder Möbeln.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "zwei Kästchen (alt und neu), ein gefalztes Blatt"
+     }
+    ],
+    "kommentar": "Die Rückschau bindet die Zeichen an ihren Zweck: Sie ersetzen das Erklären."
+   }
+  ],
+  "material": "Quadrate 15 cm, dünnes Papier, einseitig bunt: 24 für den Anfang, je Paar 8 (Probe, Original, Zeichnen, Testen, Ersatz), zusammen etwa 130\nJe Kind: ein Falzbein, Bleistift\nJe Paar: ein blauer und ein roter Stift, ein Lineal, ein Anleitungsblatt: „3 Faltungen“ (Basis, Punktquadrate) oder „bis 5 Faltungen“ (Erweitert)\nJe Tisch: Klebestift, vier Zettel etwa 8 cm × 6 cm zum Überkleben\nLehrkraft: ein großes Quadrat (etwa 40 cm), Tafelkreide weiß, blau, rot, Magnete",
+  "notizen": "Didaktischer Schwerpunkt\n– Kern ist die Eindeutigkeit: Linienart, Pfeil und Reihenfolge. Die Faltform selbst darf schlicht sein.\n– Nicht vorsagen, wie eine gute Zeichnung aussieht. Die Testrunde zeigt es.\nTafelbild: Zeichenschlüssel\n– Rand: schwarze durchgezogene Linie\n– Talfalte: blaue gestrichelte Linie\n– Bergfalte: rote durchgezogene Linie\n– Pfeil: von der Ecke dorthin, wo sie landen soll; bei der roten Linie geht die Ecke hinten herum\n– Bunte Seite: schraffieren. Umdrehen: ein Kreis aus zwei Pfeilen\nSo wird ein Kästchen gezeichnet\n– Form vor dem Falten, dann Falte und Pfeil. Die Zeichnung muss nicht maßgenau sein, aber Ecken und Mitte müssen erkennbar sein.\nDifferenzierung\n– Basis: Blatt mit drei Faltungen und Punktquadraten, Prüffragen „Welche Linie? Wohin zeigt der Pfeil?“. Alle zeichnen, falten und testen.\n– Erweitert: bis zu fünf Faltungen, danach das Faltmuster auf dem entfalteten Zeichenquadrat nachfärben. Frage dazu: „Warum ist eine Faltlinie teils blau und teils rot, obwohl ihr sie in einem Zug gefaltet habt?“ (Durch zwei Lagen gefaltet, liegen sie gespiegelt.)\n– Sprache: Ecke, Kante, Mitte, Tal, Berg mit gefaltetem Beispiel an die Tafel heften.\nSicherheit\n– Das Falzbein liegt flach auf dem Tisch und wird nicht auf andere gerichtet.\nWenn die Zeit knapp wird\n– Basis und Erweitert auf höchstens vier Faltungen begrenzen und nur eine Testrichtung sofort auswerten, die zweite in der nächsten Stunde.\n– Das Nachfärben des Faltmusters weglassen.",
+  "sachanalyse": "Linien lesen und zeichnen\n– Faltpläne zeigen die Faltrichtung durch verschiedene Linien, zum Beispiel durchgezogen für Berg- und gestrichelt für Talfalten [[spblech]]\n– Bei der Talfalte liegt der Knick unten wie ein Tal, bei der Bergfalte zeigt er nach oben wie ein Bergrücken [[bsm20]]\n– Es ist dieselbe Falte, nur von der anderen Seite betrachtet [[bsm20]]\nSauber falten\n– Zum Falzen werden die Kanten genau aufeinandergelegt, das Falzbein wird flach angesetzt und mehrmals kräftig über die Faltlinie gestrichen [[frfalz]]\n– Beim Falten legt man Papier um, beim Falzen entsteht die Knickkante mit einem Werkzeug [[frfalz]]\nFalten als Kunst\n– Origami ist die japanische Kunst des Papierfaltens und braucht nur ein quadratisches Blatt [[sporig]]\n– Traditionell kommt man dabei ohne Schere und Klebstoff aus [[jntoorig]]\n– Die Laufrichtung der Fasern entscheidet mit, wie leicht sich Papier falzen lässt [[zhdklauf]]",
+  "lernvoraussetzungen": "Die Kinder haben schon Papier gefaltet und ein Falzbein benutzt. Eine Anleitung selbst mit Zeichen zu entwerfen, ist neu. Partnerarbeit mit Rollenwechsel ist bekannt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Kanten und Ecken genau aufeinanderlegen und mit dem Falzbein falzen",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "die Wörter Ecke, Kante, Mitte, vorn und hinten sicher verwenden",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "eine Zeitlang schweigend zuschauen, ohne einzugreifen",
+     "kb": "selbst",
+     "tz": [
+      3,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Bergfalte und Talfalte sind zwei ganz verschiedene Faltungen."
+    },
+    {
+     "t": "Wenn ich weiß, was ich meine, versteht es auch das andere Kind."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Zwei Anleitungsblätter mit drei oder bis zu fünf Faltungen bereitlegen",
+     "art": "diff"
+    },
+    {
+     "t": "Faltmuster nachfärben als Zusatz für schnelle Paare",
+     "art": "diff"
+    },
+    {
+     "t": "Fachwörter mit gefaltetem Beispiel an der Tafel",
+     "art": "sprache"
+    },
+    {
+     "t": "Testpaare vorher einteilen, gleiche Blattart zusammen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können am Beispiel eines beidseitig betrachteten Knicks mit eigenen Worten den Unterschied zwischen Talfalte und Bergfalte beschreiben.",
+   "Die Schülerinnen und Schüler können mit vereinbarten Linien und Pfeilen eindeutig die Faltschritte einer selbst erfundenen Form zeichnen.",
+   "Die Schülerinnen und Schüler können nach der Anleitung eines anderen Paares ohne mündliche Hilfe und mit dem Falzbein eine Faltform nachfalten.",
+   "Die Schülerinnen und Schüler können anhand des Vergleichs von Original und Nachbau gezielt die unklare Stelle der eigenen Anleitung verbessern."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Faltanleitung mit drei Faltungen",
+   "s": {
+    "titel": "Unsere Faltanleitung (3 Faltungen)",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20360%2026%22%20width=%22360%22%20height=%2226%22%20font-family=%22Arial,sans-serif%22%3E%3Cg%20font-size=%2210%22%20fill=%22%231e2633%22%3E%3Cline%20x1=%224%22%20y1=%2214%22%20x2=%2230%22%20y2=%2214%22%20stroke=%22%231e2633%22%20stroke-width=%222%22/%3E%3Ctext%20x=%2235%22%20y=%2218%22%3ERand%3C/text%3E%3Cline%20x1=%2274%22%20y1=%2214%22%20x2=%22102%22%20y2=%2214%22%20stroke=%22%232d6cdf%22%20stroke-width=%223%22%20stroke-dasharray=%227%204%22/%3E%3Ctext%20x=%22107%22%20y=%2218%22%3ETalfalte%3C/text%3E%3Cline%20x1=%22160%22%20y1=%2214%22%20x2=%22188%22%20y2=%2214%22%20stroke=%22%23d1492e%22%20stroke-width=%223%22/%3E%3Ctext%20x=%22193%22%20y=%2218%22%3EBergfalte%3C/text%3E%3Cpath%20d=%22M252%2020%20Q266%200%20280%2016%22%20fill=%22none%22%20stroke=%22%231e2633%22%20stroke-width=%221.6%22/%3E%3Cpath%20d=%22M283%2020%20L274%2016%20L281%2011%20Z%22/%3E%3Ctext%20x=%22288%22%20y=%2218%22%3Ehierhin%20falten%3C/text%3E%3C/g%3E%3C/svg%3E",
+     "ratio": 0.0722,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
+    },
+    {
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20360%20308%22%20width=%22360%22%20height=%22308%22%20font-family=%22Arial,sans-serif%22%3E%3Crect%20x=%222%22%20y=%222%22%20width=%22176%22%20height=%22150%22%20rx=%226%22%20fill=%22%23fff%22%20stroke=%22%231e2633%22%20stroke-width=%221.2%22/%3E%3Crect%20x=%2237.0%22%20y=%2230%22%20width=%22106%22%20height=%22106%22%20fill=%22none%22%20stroke=%22%23c3c9d1%22%20stroke-width=%221%22%20stroke-dasharray=%221.5%204%22/%3E%3Ccircle%20cx=%2216%22%20cy=%2216%22%20r=%229%22%20fill=%22%231e2633%22/%3E%3Ctext%20x=%2216%22%20y=%2220%22%20text-anchor=%22middle%22%20font-size=%2211%22%20fill=%22%23fff%22%3E1%3C/text%3E%3Ctext%20x=%2230%22%20y=%2220%22%20font-size=%2210%22%20fill=%22%231e2633%22%3ESchritt%201%3C/text%3E%3Crect%20x=%22182%22%20y=%222%22%20width=%22176%22%20height=%22150%22%20rx=%226%22%20fill=%22%23fff%22%20stroke=%22%231e2633%22%20stroke-width=%221.2%22/%3E%3Crect%20x=%22217.0%22%20y=%2230%22%20width=%22106%22%20height=%22106%22%20fill=%22none%22%20stroke=%22%23c3c9d1%22%20stroke-width=%221%22%20stroke-dasharray=%221.5%204%22/%3E%3Ccircle%20cx=%22196%22%20cy=%2216%22%20r=%229%22%20fill=%22%231e2633%22/%3E%3Ctext%20x=%22196%22%20y=%2220%22%20text-anchor=%22middle%22%20font-size=%2211%22%20fill=%22%23fff%22%3E2%3C/text%3E%3Ctext%20x=%22210%22%20y=%2220%22%20font-size=%2210%22%20fill=%22%231e2633%22%3ESchritt%202%3C/text%3E%3Crect%20x=%222%22%20y=%22156%22%20width=%22176%22%20height=%22150%22%20rx=%226%22%20fill=%22%23fff%22%20stroke=%22%231e2633%22%20stroke-width=%221.2%22/%3E%3Crect%20x=%2237.0%22%20y=%22184%22%20width=%22106%22%20height=%22106%22%20fill=%22none%22%20stroke=%22%23c3c9d1%22%20stroke-width=%221%22%20stroke-dasharray=%221.5%204%22/%3E%3Ccircle%20cx=%2216%22%20cy=%22170%22%20r=%229%22%20fill=%22%231e2633%22/%3E%3Ctext%20x=%2216%22%20y=%22174%22%20text-anchor=%22middle%22%20font-size=%2211%22%20fill=%22%23fff%22%3E3%3C/text%3E%3Ctext%20x=%2230%22%20y=%22174%22%20font-size=%2210%22%20fill=%22%231e2633%22%3ESchritt%203%3C/text%3E%3Crect%20x=%22182%22%20y=%22156%22%20width=%22176%22%20height=%22150%22%20rx=%226%22%20fill=%22%23fff%22%20stroke=%22%231e2633%22%20stroke-width=%221.2%22/%3E%3Ccircle%20cx=%22196%22%20cy=%22170%22%20r=%229%22%20fill=%22%231e2633%22/%3E%3Ctext%20x=%22196%22%20y=%22174%22%20text-anchor=%22middle%22%20font-size=%2211%22%20fill=%22%23fff%22%3E4%3C/text%3E%3Ctext%20x=%22210%22%20y=%22174%22%20font-size=%2210%22%20fill=%22%231e2633%22%3ESo%20sieht%20es%20fertig%20aus%3C/text%3E%3C/svg%3E",
+     "ratio": 0.8556,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
+    },
+    {
+     "anw": "Testpaar: Bei welchem Schritt habt ihr gezögert oder falsch gefaltet? Schreibt die Nummer und warum.",
+     "loesung": "Zum Beispiel: Schritt 2, weil man nicht sieht, ob die Ecke nach vorn oder nach hinten kommt.",
+     "niveau": 0,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Faltanleitung mit bis zu fünf Faltungen",
+   "s": {
+    "titel": "Unsere Faltanleitung (bis 5 Faltungen)",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20360%2026%22%20width=%22360%22%20height=%2226%22%20font-family=%22Arial,sans-serif%22%3E%3Cg%20font-size=%2210%22%20fill=%22%231e2633%22%3E%3Cline%20x1=%224%22%20y1=%2214%22%20x2=%2230%22%20y2=%2214%22%20stroke=%22%231e2633%22%20stroke-width=%222%22/%3E%3Ctext%20x=%2235%22%20y=%2218%22%3ERand%3C/text%3E%3Cline%20x1=%2274%22%20y1=%2214%22%20x2=%22102%22%20y2=%2214%22%20stroke=%22%232d6cdf%22%20stroke-width=%223%22%20stroke-dasharray=%227%204%22/%3E%3Ctext%20x=%22107%22%20y=%2218%22%3ETalfalte%3C/text%3E%3Cline%20x1=%22160%22%20y1=%2214%22%20x2=%22188%22%20y2=%2214%22%20stroke=%22%23d1492e%22%20stroke-width=%223%22/%3E%3Ctext%20x=%22193%22%20y=%2218%22%3EBergfalte%3C/text%3E%3Cpath%20d=%22M252%2020%20Q266%200%20280%2016%22%20fill=%22none%22%20stroke=%22%231e2633%22%20stroke-width=%221.6%22/%3E%3Cpath%20d=%22M283%2020%20L274%2016%20L281%2011%20Z%22/%3E%3Ctext%20x=%22288%22%20y=%2218%22%3Ehierhin%20falten%3C/text%3E%3C/g%3E%3C/svg%3E",
+     "ratio": 0.0722,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
+    },
+    {
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20360%20348%22%20width=%22360%22%20height=%22348%22%20font-family=%22Arial,sans-serif%22%3E%3Crect%20x=%222%22%20y=%222%22%20width=%22176%22%20height=%22112%22%20rx=%226%22%20fill=%22%23fff%22%20stroke=%22%231e2633%22%20stroke-width=%221.2%22/%3E%3Ccircle%20cx=%2216%22%20cy=%2216%22%20r=%229%22%20fill=%22%231e2633%22/%3E%3Ctext%20x=%2216%22%20y=%2220%22%20text-anchor=%22middle%22%20font-size=%2211%22%20fill=%22%23fff%22%3E1%3C/text%3E%3Ctext%20x=%2230%22%20y=%2220%22%20font-size=%2210%22%20fill=%22%231e2633%22%3ESchritt%3C/text%3E%3Crect%20x=%22182%22%20y=%222%22%20width=%22176%22%20height=%22112%22%20rx=%226%22%20fill=%22%23fff%22%20stroke=%22%231e2633%22%20stroke-width=%221.2%22/%3E%3Ccircle%20cx=%22196%22%20cy=%2216%22%20r=%229%22%20fill=%22%231e2633%22/%3E%3Ctext%20x=%22196%22%20y=%2220%22%20text-anchor=%22middle%22%20font-size=%2211%22%20fill=%22%23fff%22%3E2%3C/text%3E%3Ctext%20x=%22210%22%20y=%2220%22%20font-size=%2210%22%20fill=%22%231e2633%22%3ESchritt%3C/text%3E%3Crect%20x=%222%22%20y=%22118%22%20width=%22176%22%20height=%22112%22%20rx=%226%22%20fill=%22%23fff%22%20stroke=%22%231e2633%22%20stroke-width=%221.2%22/%3E%3Ccircle%20cx=%2216%22%20cy=%22132%22%20r=%229%22%20fill=%22%231e2633%22/%3E%3Ctext%20x=%2216%22%20y=%22136%22%20text-anchor=%22middle%22%20font-size=%2211%22%20fill=%22%23fff%22%3E3%3C/text%3E%3Ctext%20x=%2230%22%20y=%22136%22%20font-size=%2210%22%20fill=%22%231e2633%22%3ESchritt%3C/text%3E%3Crect%20x=%22182%22%20y=%22118%22%20width=%22176%22%20height=%22112%22%20rx=%226%22%20fill=%22%23fff%22%20stroke=%22%231e2633%22%20stroke-width=%221.2%22/%3E%3Ccircle%20cx=%22196%22%20cy=%22132%22%20r=%229%22%20fill=%22%231e2633%22/%3E%3Ctext%20x=%22196%22%20y=%22136%22%20text-anchor=%22middle%22%20font-size=%2211%22%20fill=%22%23fff%22%3E4%3C/text%3E%3Ctext%20x=%22210%22%20y=%22136%22%20font-size=%2210%22%20fill=%22%231e2633%22%3ESchritt%3C/text%3E%3Crect%20x=%222%22%20y=%22234%22%20width=%22176%22%20height=%22112%22%20rx=%226%22%20fill=%22%23fff%22%20stroke=%22%231e2633%22%20stroke-width=%221.2%22/%3E%3Ccircle%20cx=%2216%22%20cy=%22248%22%20r=%229%22%20fill=%22%231e2633%22/%3E%3Ctext%20x=%2216%22%20y=%22252%22%20text-anchor=%22middle%22%20font-size=%2211%22%20fill=%22%23fff%22%3E5%3C/text%3E%3Ctext%20x=%2230%22%20y=%22252%22%20font-size=%2210%22%20fill=%22%231e2633%22%3ESchritt%3C/text%3E%3Crect%20x=%22182%22%20y=%22234%22%20width=%22176%22%20height=%22112%22%20rx=%226%22%20fill=%22%23fff%22%20stroke=%22%231e2633%22%20stroke-width=%221.2%22/%3E%3Ccircle%20cx=%22196%22%20cy=%22248%22%20r=%229%22%20fill=%22%231e2633%22/%3E%3Ctext%20x=%22196%22%20y=%22252%22%20text-anchor=%22middle%22%20font-size=%2211%22%20fill=%22%23fff%22%3E6%3C/text%3E%3Ctext%20x=%22210%22%20y=%22252%22%20font-size=%2210%22%20fill=%22%231e2633%22%3ESo%20sieht%20es%20fertig%20aus%3C/text%3E%3C/svg%3E",
+     "ratio": 0.9667,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
+    },
+    {
+     "anw": "Testpaar: Bei welchem Schritt habt ihr gezögert oder falsch gefaltet? Schreibt die Nummer und warum.",
+     "loesung": "Zum Beispiel: Schritt 4, weil zwei Lagen da sind und der Pfeil nicht zeigt, welche gemeint ist.",
+     "niveau": 0,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

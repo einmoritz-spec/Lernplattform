@@ -1,0 +1,486 @@
+{
+ "thema": "sachunterricht/landwirtschaft",
+ "titel": "Was verrät die Zahl auf dem Ei? Wie Hennen leben",
+ "kurz": "Die Kinder lesen den Eiercode, bauen 1 Quadratmeter Stall nach, vergleichen die Haltungsformen und begründen eine Kaufentscheidung.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Arten der Tierhaltung bei Hennen und ihre Auswirkung auf die Tiere beschreiben",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode",
+    "selbst"
+   ],
+   "quelle": {
+    "id": "th15-s-4",
+    "t": "verschiedene Arten der Tierhaltung und ihre Auswirkung auf die Tiere beschreiben"
+   }
+  },
+  "kinderziel": "Heute finden wir heraus, wie die Henne gelebt hat, die ein Ei gelegt hat.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Beispiel eines Eies",
+     "mass": "mit eigenen Worten",
+     "inhalt": "eine Vermutung zum Aufdruck",
+     "op": "formulieren"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Ich glaube, die Zahl zeigt …“",
+     "erw": "mit einer Begründung aus dem Einkaufsalltag"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Klebeband, Maßband und Papier",
+     "mass": "genau",
+     "inhalt": "den Platz für Hennen auf 1 m²",
+     "op": "nachbauen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit vorgezeichneten Ecken und fester Aufgabe im Team",
+     "erw": "mit dem 4-m²-Auslauf als zweitem Quadrat"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "anhand der Infokarte",
+     "mass": "richtig",
+     "inhalt": "den Ziffern 0, 1 und 2 die Haltungsformen",
+     "op": "zuordnen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit der Infokarte daneben",
+     "erw": "ohne Infokarte und mit der Ziffer 3"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am nachgebauten Platz",
+     "mass": "nachvollziehbar",
+     "inhalt": "die Haltungsformen für Hennen",
+     "op": "vergleichen",
+     "indem": "Platz und Auslauf betrachtet"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Vergleich von 9 und 6 Hennen",
+     "erw": "mit dem Vergleich von Freiland und Bio nach Gemeinsamkeit und Unterschied"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Beispiel des Eierkaufs",
+     "mass": "mit Gründen",
+     "inhalt": "eine eigene Meinung",
+     "op": "äußern"
+    },
+    "th": [
+     "selbst",
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Ich würde …, weil …“",
+     "erw": "mit den Gründen zweier Familien und einem Urteil"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt ein hartgekochtes Ei mit aufgestempeltem Code (oder ein großes Foto) in die Mitte und zeigt mit dem Finger auf die erste Ziffer.\nFragt: „Jemand hat etwas auf das Ei gedruckt. Was könnte diese Zahl verraten?“\nSammelt Vermutungen und hält die Forscherfrage fest: Wie hat die Henne gelebt, die dieses Ei gelegt hat?",
+    "kinder": "Beschreiben den Aufdruck und vermuten, zum Beispiel „Das ist das Datum“ oder „Da steht der Bauernhof“.\nNennen, was sie über Hühner auf dem Bauernhof wissen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "ein hartgekochtes, gestempeltes Ei oder ein großes Foto eines Eiercodes"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel mit der Forscherfrage"
+     }
+    ],
+    "kommentar": "Ein vertrauter Gegenstand mit rätselhaftem Aufdruck führt zur Frage nach der Haltung. Die Vermutungen zeigen, welches Vorwissen da ist."
+   },
+   {
+    "phase": "Erarbeitung",
+    "min": 28,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden",
+     "Textarbeit"
+    ],
+    "tz": [
+     2,
+     3,
+     4
+    ],
+    "lehrer": "Gibt jeder Gruppe die Infokarte, Klebeband, ein Maßband und 9 Blätter Papier.\nSagt: „Findet im Text, wie viele Hennen auf 1 m² leben. Klebt 1 m² ab und legt die Hennen hinein.“\nPrüft die Quadrate mit: „Wie lang ist jede Seite?“\nFragt bei 9 und bei 6 Hennen: „Kann eine Henne hier scharren und sich umdrehen?“\nZeigt für schnelle Gruppen, wie groß der Auslauf für eine einzige Henne ist: 4 m², also 2 m mal 2 m.",
+    "kinder": "Lesen die Infokarte und füllen die Tabelle aus.\nMessen 1 m² ab, kleben das Quadrat und legen 9, dann 6 Papierhennen hinein.\nBeschreiben, was sich ändert, zum Beispiel „Bei 9 sind sie ganz eng“.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe: Klebeband, Maßband, 9 Blätter Papier"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Zahlen wie „9 auf 1 m²“ bleiben abstrakt, das abgeklebte Quadrat macht sie körperlich erfahrbar. Das Blatt Papier ist nur ein Modell für den Platz, keine echte Henne. Sagen Sie das den Kindern.",
+    "auftrag": [
+     "25 Minuten",
+     "Lest die Infokarte, füllt die Tabelle aus und baut 1 m² nach.",
+     "In der Tischgruppe: Messen, Kleben, Legen, Vorlesen",
+     "Infokarte, Maßband",
+     "Fertig, wenn die Tabelle stimmt und die erste Aufgabe beantwortet ist.",
+     "Vergleicht eure Tabelle mit der Nachbargruppe.",
+     "Infokarte, Tabelle und Modell"
+    ]
+   },
+   {
+    "phase": "Bewegungspause",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [],
+    "lehrer": "Sagt an: „Scharrt wie ein Huhn, streckt die Flügel aus. Braucht ihr dafür Platz?“",
+    "kinder": "Scharren mit den Füßen und strecken die Arme weit aus, ohne andere zu berühren.",
+    "medien": [],
+    "kommentar": "Die Kinder spüren selbst, dass Bewegung Platz braucht."
+   },
+   {
+    "phase": "Sicherung",
+    "min": 17,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Tafelbild entwickeln",
+     "Präsentation"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Lässt zwei Gruppen ihre Quadrate zeigen und trägt die drei Haltungsformen mit Ziffer an die Tafel.\nFragt: „Was kann die Henne draußen tun, was drinnen schwerer ist?“\nZeigt die Zahlen 0, 1, 2 und lässt die Haltungsformen zuordnen.\nErklärt kurz, dass die 3 in Deutschland für die Kleingruppenhaltung steht und nur noch als Ausnahme erlaubt ist.\nFragt zum Schluss: „Legen braune Hennen immer braune Eier?“",
+    "kinder": "Stellen ihr Quadrat vor und nennen Ziffer, Haltung und Platz.\nNennen Unterschiede, zum Beispiel „Mit Auslauf kann die Henne draußen scharren“.\nVermuten zur Eierfarbe und hören: Die Farbe der Federn bestimmt sie in der Regel nicht.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafelbild mit den Ziffern 0, 1, 2"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Das Tafelbild bringt Ziffer, Haltung und Platz zusammen. So wird die Forscherfrage vom Anfang beantwortet."
+   },
+   {
+    "phase": "Übung",
+    "min": 22,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3,
+     4,
+     5
+    ],
+    "lehrer": "Stellt das zweite Blatt vor: Eier lesen, prüfen, vergleichen, Meinung.\nSagt: „Es gibt keine dumme Meinung zum Einkaufen. Begründet sie mit dem, was ihr über die Hennen wisst.“\nAchtet darauf, dass keine Familie bewertet wird.",
+    "kinder": "Lösen die Aufgaben allein, vergleichen mit dem Nachbarkind und tauschen Gründe zur Stern-drei-Aufgabe aus.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     }
+    ],
+    "kommentar": "Die Aufgaben gehen vom Ablesen des Codes zum Vergleichen und Urteilen. Bei der Kaufentscheidung sind Preis und Tierwohl beide berechtigte Gründe.",
+    "auftrag": [
+     "20 Minuten",
+     "Bearbeite das Blatt und löse mindestens eine Sternaufgabe mit zwei oder drei Sternen.",
+     "Allein, dann mit dem Nachbarkind",
+     "Infokarte und Tabelle vom ersten Blatt",
+     "Fertig, wenn alle Kreuze gemacht und zwei Aufgaben gelöst sind.",
+     "Vergleiche mit dem Nachbarkind.",
+     "Blatt „Welches Ei nehmen wir?“"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     5
+    ],
+    "lehrer": "Zeigt das Ei vom Anfang: „Was kannst du jetzt aus der ersten Ziffer lesen?“\nFragt: „Worauf achtest du beim nächsten Einkauf?“\nLässt mit dem Daumen einschätzen: „Ich kann den Eiercode erklären.“",
+    "kinder": "Lesen die Ziffer am Ei und nennen, was sie bedeutet.\nSagen, was sie zu Hause nachsehen wollen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "das Ei mit Code"
+     }
+    ],
+    "kommentar": "Die Rückkehr zum Ei zeigt den Lernzuwachs. Der Blick auf den Einkauf verbindet den Unterricht mit dem Alltag."
+   }
+  ],
+  "material": "Infokarte mit Tabelle (Blatt 1) und Aufgabenblatt (Blatt 2) im Klassensatz\nJe Gruppe: Klebeband, Maßband, 9 Blätter Papier DIN A4\nFür die Lehrkraft: ein hartgekochtes, gestempeltes Ei oder ein Foto eines Eiercodes, Tafel\nVorher prüfen: Ist auf dem Boden Platz für je ein Quadrat von 1 m mal 1 m, für schnelle Gruppen auch von 2 m mal 2 m?",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine Ziffer führt zu einem Unterschied, den man messen kann: dem Platz. Die Stunde braucht nur die Hennen, nicht das ganze Thema Landwirtschaft.\n– Das Papierblatt ist ein Modell für den Platz. Eine Henne braucht mehr als ein Blatt Papier.\n– Freilandhaltung und Bio werden nicht als gut oder schlecht gegenübergestellt, sondern verglichen.\n\nDifferenzierung\n– Basis: Infokarte daneben, erste Sternaufgabe, Richtig oder falsch.\n– Erweitert: Auslauf 2 m mal 2 m, Ziffer 3, Vergleich Freiland und Bio, begründetes Urteil.\n\nSicherheit\n– Nur gekochte oder ausgeblasene Eier zeigen, rohe Eier nicht anfassen lassen. Nach dem Unterricht Hände waschen.\n– Klebeband am Boden fest andrücken, Stolperstellen vermeiden.\n\nSensibilität\n– Familien kaufen unterschiedlich ein. Keine Wahl wird bewertet.\n\nWenn die Zeit knapp wird\n– Aufgabe 4 auf dem zweiten Blatt (drei Sterne) wird zum Gesprächsimpuls in der Reflexion.",
+  "sachanalyse": "Der Code auf dem Ei\n– Bis auf wenige Ausnahmen trägt jedes Ei in der EU einen Code, die erste Ziffer nennt die Haltungsform [[laf 43]]\n– 0 steht für ökologische Haltung: 6 Hennen je 1 m² im Stall und 4 m² Auslauf [[laf 43]]\n– 1 steht für Freilandhaltung: 9 Hennen je 1 m² im Stall und zusätzlich 4 m² Auslauf im Freien [[laf 43]]\n– 2 steht für Bodenhaltung: 9 Hennen teilen sich 1 m² Stallfläche [[laf 43]]\n– 3 kennzeichnet bei Eiern aus Deutschland nur noch die Kleingruppenhaltung [[laf 43]]\n– Kleingruppenanlagen durften bis 31. Dezember 2025 genutzt werden, mit Härtefallgenehmigung längstens bis 31. Dezember 2028 [[tschnv45]]\n– Die meisten Legehennen in Deutschland leben in Bodenhaltung, jedes sechste Huhn in Freilandhaltung, 13 Prozent ökologisch [[laf 43]]\nTiere schützen und artgerecht halten\n– Seit 2002 ist der Tierschutz als Staatsziel im Grundgesetz verankert [[laf 37]]\n– Artgerecht heißt, dass die Haltung natürliches Verhalten ermöglicht, etwa durch mehr Bewegungsfreiheit und Auslauf [[laf 39]]\n– „Artgerecht“ ist im Gegensatz zu „bio“ nicht geschützt [[laf 39]]\n– Auf einem Bio-Bauernhof haben Tiere Auslauf, Hühner scharren draußen [[laf 89]]\n– Bio-Lebensmittel können teurer sein, weil der Ökolandbau oft viel aufwendiger ist [[laf 90]]\nWas Kinder oft denken\n– Braune Hühner legen nicht unbedingt braune Eier, das Gefieder hat in der Regel keinen Einfluss [[laf 43]]",
+  "lernvoraussetzungen": "Die Kinder kennen Hühner und Eier aus dem Alltag, manche vom Bauernhof. Längen in Metern können sie messen, den Quadratmeter haben sie möglicherweise erst angebahnt. Haltungsformen sind den meisten nur als Wörter auf Verpackungen begegnet.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Längen von 1 m messen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "einen kurzen Informationstext lesen und Zahlen entnehmen",
+     "kb": "methode",
+     "tz": [
+      3,
+      4
+     ]
+    },
+    {
+     "t": "eine eigene Meinung höflich äußern und andere gelten lassen",
+     "kb": "selbst",
+     "tz": [
+      5
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Braune Hühner legen braune Eier.",
+     "b": [
+      "laf",
+      "43"
+     ]
+    },
+    {
+     "t": "„Artgerecht“ auf der Packung ist ein geschütztes Wort.",
+     "b": [
+      "laf",
+      "39"
+     ]
+    }
+   ],
+   "kons": [
+    {
+     "t": "Infokarte beim Ausfüllen neben dem Blatt lassen und vorlesen",
+     "art": "diff"
+    },
+    {
+     "t": "Auslauf-Quadrat und Ziffer 3 für schnelle Gruppen",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter Stall, Auslauf, Freiland und Bio mit Bild an die Tafel",
+     "art": "sprache"
+    },
+    {
+     "t": "Maßband, Klebeband und Papier je Gruppe bereitlegen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann am Beispiel eines Eies mit eigenen Worten eine Vermutung zum Aufdruck formulieren.",
+   "Der Schüler kann mit Klebeband, Maßband und Papier genau den Platz für Hennen auf 1 m² nachbauen.",
+   "Der Schüler kann anhand der Infokarte richtig den Ziffern 0, 1 und 2 die Haltungsformen zuordnen.",
+   "Der Schüler kann am nachgebauten Platz nachvollziehbar die Haltungsformen für Hennen vergleichen, indem er Platz und Auslauf betrachtet.",
+   "Der Schüler kann am Beispiel des Eierkaufs mit Gründen eine eigene Meinung äußern."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Infokarte und Tabelle: Der Eiercode",
+   "s": {
+    "titel": "Wie haben die Hennen gelebt?",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "src": "bilder/sachunterricht/landwirtschaft/haushuhn.webp",
+     "ratio": 1.17,
+     "breite": 18,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "Das Haushuhn",
+     "typ": "bild"
+    },
+    {
+     "titel": "Der Code auf dem Ei",
+     "text": "Fast jedes Ei in der EU hat einen Code. Die **erste Ziffer** zeigt, wie die Henne gelebt hat.\n\n**0 Ökologische Haltung (Bio):** Im Stall teilen sich 6 Hennen 1 m². Jede Henne hat draußen 4 m² Auslauf.\n**1 Freilandhaltung:** Im Stall teilen sich 9 Hennen 1 m². Jede Henne hat draußen 4 m² Auslauf.\n**2 Bodenhaltung:** Im Stall teilen sich 9 Hennen 1 m². Sie haben keinen Auslauf draußen.",
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "zellen": [
+      [
+       "Ziffer",
+       "Haltung",
+       "Hennen auf 1 m² Stall",
+       "Auslauf draußen?"
+      ],
+      [
+       "0",
+       "[Bio]",
+       "[6]",
+       "[ja]"
+      ],
+      [
+       "1",
+       "[Freiland]",
+       "[9]",
+       "[ja]"
+      ],
+      [
+       "2",
+       "[Boden]",
+       "[9]",
+       "[nein]"
+      ]
+     ],
+     "zl": 4,
+     "sp": 4,
+     "kopf": true,
+     "zh": 14,
+     "align": "links",
+     "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "gelb",
+     "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "anw": "Legt 1 m² mit Klebeband auf den Boden. Legt 9 Blätter Papier als Hennen hinein, dann nur 6. Was fällt euch auf?",
+     "loesung": "Bei 9 Hennen ist es sehr eng. Bei 6 Hennen hat jede Henne mehr Platz.",
+     "niveau": 1,
+     "z": 3,
+     "lin": "4",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Welches Ei nehmen wir?",
+   "s": {
+    "titel": "Welches Ei nehmen wir?",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "anw": "Du findest diese Eier: 0-DE-1234567 und 2-DE-7654321. Welche Henne hatte mehr Platz? Erkläre.",
+     "loesung": "Die Henne von Ei 0. Sie hatte im Stall mehr Platz und durfte nach draußen.",
+     "niveau": 1,
+     "z": 2,
+     "lin": "4",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Richtig oder falsch? Kreuze an.",
+     "text": "Die erste Ziffer zeigt, wie die Henne gelebt hat. = r\nBio-Hennen haben im Stall weniger Platz als Hennen in Bodenhaltung. = f\nDie Farbe der Federn bestimmt, welche Farbe das Ei hat. = f\nDas Wort „artgerecht“ ist genauso geschützt wie „bio“. = f",
+     "typ": "richtigfalsch"
+    },
+    {
+     "anw": "Vergleiche Freiland und Bio. Was ist gleich? Was ist verschieden?",
+     "loesung": "Gleich: Beide haben draußen 4 m² Auslauf. Verschieden: Im Stall sind es bei Freiland 9 und bei Bio 6 Hennen auf 1 m².",
+     "niveau": 2,
+     "z": 3,
+     "lin": "4",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Eine Familie sagt: „Bio-Eier sind uns zu teuer.“ Eine andere sagt: „Uns ist der Platz der Hennen wichtig.“ Schreibe, warum beide Gründe verständlich sind.",
+     "loesung": "Mehr Platz und Auslauf kosten mehr Geld. Nicht jeder kann oder will das bezahlen. Andere finden, dass Hennen mehr Platz brauchen.",
+     "niveau": 3,
+     "z": 4,
+     "lin": "4",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

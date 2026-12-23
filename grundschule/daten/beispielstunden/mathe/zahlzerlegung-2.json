@@ -1,0 +1,346 @@
+{
+ "thema": "mathe/zahlzerlegung",
+ "titel": "Wie viele Murmeln sind im Versteck? Wir bauen Schüttelboxen",
+ "kurz": "Die Kinder bauen eine Schüttelbox mit Klappe und erschließen zu zweit, wie viele von 10 Perlen versteckt sind.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Übung",
+ "plan": {
+  "grobziel": "Die 10 in zwei Teile zerlegen und den verdeckten Teil aus dem Ganzen und dem sichtbaren Teil erschließen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Zahl und Operation",
+   "quelle": {
+    "id": "th26-m-2",
+    "t": "Zahleigenschaften (z. B. gerade/ungerade) sowie Zahlbeziehungen (z. B. durch Zerlegen einer Menge in Teilmengen) beschreiben"
+   }
+  },
+  "amk": [
+   "Mit mathematischen Objekten und Werkzeugen arbeiten",
+   "Mathematisch kommunizieren"
+  ],
+  "kinderziel": "Heute finden wir heraus, wie viele versteckt sind, ohne nachzusehen.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit vorbereiteten Pappteilen und Klebeband",
+     "mass": "funktionstüchtig",
+     "inhalt": "eine Schüttelbox mit Trennsteg und Klappe",
+     "op": "herstellen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mit mathematischen Objekten und Werkzeugen arbeiten"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit 5 Perlen und dem Fünferfeld daneben",
+     "erw": "mit 10 oder mehr Perlen und einem zweiten Steg"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Spiel mit der Schüttelbox",
+     "mass": "vor dem Öffnen der Klappe",
+     "inhalt": "den verdeckten Teil",
+     "op": "bestimmen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mit mathematischen Objekten und Werkzeugen arbeiten"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "bei 5 Perlen mit Plättchen auf dem Fünferfeld",
+     "erw": "bei 10 bis 15 Perlen ohne Hilfsmittel, auch mit drei Teilen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit den Wörtern „das Ganze“, „sehe ich“ und „versteckt“",
+     "mass": "in einem vollständigen Satz",
+     "inhalt": "das Ganze und die Teile",
+     "op": "benennen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit der Satzkarte und Zeigen auf die Box",
+     "erw": "mit zwei sichtbaren Teilen in einem Satz"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "nach den Spielrunden",
+     "mass": "auswendig",
+     "inhalt": "Zehnerpaare",
+     "op": "nennen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit einem Paar, das er sicher weiß",
+     "erw": "mit mehreren Paaren samt Tauschaufgabe"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Zählt mit den Kindern 10 Würfel ab, wirft ein Tuch darüber und zieht 6 sichtbar hervor.\nFragt: „10 waren es. Wie viele sind noch unter dem Tuch? Woher weißt du das?“\nSpricht vor: „10 ist das Ganze, 6 sehe ich, also sind 4 versteckt.“ Deckt auf.\nWiederholt mit 8 sichtbaren Würfeln und lässt ein Kind den Satz sprechen.",
+    "kinder": "Zählen mit.\nVermuten und erklären, etwa „6 und 4 sind 10“ oder zeigen 6 Finger, 4 bleiben unten.\nSprechen den Satz mit und prüfen beim Aufdecken.\nEin Kind sagt: „10 ist das Ganze, 8 sehe ich, also sind 2 versteckt.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "10 große Würfel, ein Tuch, Satzstreifen"
+     }
+    ],
+    "kommentar": "Das Versteck macht Zählen unmöglich. Die Kinder müssen aus dem Ganzen und dem sichtbaren Teil schließen und lernen den Satz, den sie später beim Spiel brauchen."
+   },
+   {
+    "phase": "Bauphase",
+    "min": 12,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Vormachen",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zeigt die fertige Box und baut in drei Schritten vor: beide Stege in die Mitte kleben, dass dazwischen eine Lücke bleibt; die Klappe mit Klebeband außen an die linke Schmalseite; 10 Perlen hineinzählen.\nPrüft bei jedem Kind: „Rollen die Perlen durch die Lücke? Deckt die Klappe genau eine Hälfte zu?“",
+    "kinder": "Kleben Stege und Klappe, halten für das Nachbarkind die Pappe fest.\nZählen 10 Perlen hinein, das Partnerkind zählt nach.\nSchreiben ihren Namen und eine große 10 auf die Klappe.\nWer fertig ist, hilft dem Nachbarkind oder legt sich 10 Perlen zu zweimal 5 zurecht.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Kind: Schachteldeckel, 2 Pappstege, 1 Klappe, Klebeband, 10 Perlen, Beutel"
+     }
+    ],
+    "kommentar": "Jedes Kind hat eine eigene Box, mit der es zu Hause weiterspielen kann. Die Teile sind vorgeschnitten, damit die Zeit nicht im Basteln verloren geht.",
+    "auftrag": [
+     "12 Minuten",
+     "Klebe Stege und Klappe ein und zähle deine Perlen hinein.",
+     "Allein, das Nachbarkind hält fest",
+     "Musterbox, drei Schrittbilder an der Tafel",
+     "Fertig, wenn die Perlen rollen und die Klappe schließt.",
+     "Das Partnerkind zählt die Perlen nach.",
+     "Schüttelbox bauen"
+    ]
+   },
+   {
+    "phase": "Spielphase",
+    "min": 14,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Lernspiel",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Macht eine Runde vor: Das Partnerkind schaut weg, die Box wird sanft auf dem Tisch geschüttelt, die Klappe geschlossen.\nSagt die Regel: Erst den Satz sagen, dann aufklappen und zählen.\nGibt nach etwa 4 Runden den Sicheren mehr Perlen oder den zweiten Steg.\nFragt: „Wie weißt du das, ohne hineinzuschauen?“",
+    "kinder": "Spielen abwechselnd, erst mit der einen Box, dann mit der anderen.\nSagen: „10 ist das Ganze, 7 sehe ich, also sind 3 versteckt.“ Dann klappen sie auf und zählen nach.\nBei keinem sichtbaren Teil: „0 sehe ich, 10 sind versteckt.“\nStimmt es nicht, legen sie die 10 Perlen zu zwei Fünfern neben die Box und prüfen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "die gebauten Boxen, Satzkarten; Basis: 5 Perlen, Fünferfeld, 5 Plättchen; Erweitert: bis 5 Zusatzperlen, zweiter Steg"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Aufklappen ist die Selbstkontrolle. Der feste Satz hält Ganzes und Teile auseinander, und viele kurze Runden bringen die Zehnerpaare oft vor Augen.",
+    "auftrag": [
+     "14 Minuten",
+     "Schüttle, schließe die Klappe und lass raten, wie viele versteckt sind.",
+     "Zu zweit, immer abwechselnd",
+     "Satzkarte, Finger, für die Basis das Fünferfeld",
+     "Fertig ist keiner: Spielt bis zum Signal.",
+     "Klappe auf und nachzählen.",
+     "Versteckspiel mit der Schüttelbox"
+    ]
+   },
+   {
+    "phase": "Ergebnissicherung",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Tafelbild entwickeln",
+     "Schreiben"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Fragt: „Welche Teile hattet ihr?“ Legt jedes genannte Paar mit zwei Farben auf ein Zehnerfeld und schreibt es an, etwa 10 = 7 + 3.\nFragt: „Ist 3 und 7 dasselbe Paar?“\nLässt jedes Kind sein liebstes Paar auf die Innenseite der Klappe schreiben.",
+    "kinder": "Nennen Paare: „7 und 3“, „5 und 5“.\nVergleichen: „Nur vertauscht, zusammen wieder 10.“\nSchreiben ihr Paar in die Box.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "großes Zehnerfeld mit zweifarbigen Magneten, Tafel"
+     }
+    ],
+    "kommentar": "Aus den Spielergebnissen werden Zehnerpaare, die man sich merken kann. Das Paar in der Box bleibt als Erinnerung."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Deckt die Tafel zu und fragt: „Welches Zehnerpaar weißt du schon sofort?“\nStellt ein Rätsel: „Ich sehe 9. Wie viele sind versteckt?“ Klatscht, dann antworten alle.\nDaumenprobe: „Ich finde den versteckten Teil ohne Nachsehen.“\nGibt den Auftrag für zu Hause: mit jemandem 5 Runden spielen.",
+    "kinder": "Nennen reihum ein Paar, etwa „9 und 1“.\nRufen nach dem Klatschen: „1“.\nZeigen den Daumen und packen Perlen in den Beutel.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "abgedeckte Tafel, Beutel"
+     }
+    ],
+    "kommentar": "Das Abrufen ohne Bild zeigt, welche Paare schon sitzen. Die Box trägt das Üben nach Hause."
+   }
+  ],
+  "material": "Vorher bauen und ausprobieren: Die Perlen müssen beim sanften Schütteln durch die Lücke rollen und dürfen nicht unter Steg oder Klappe durchrutschen.\nJe Kind: 1 Schachteldeckel (etwa 20 mal 15 cm, Rand mindestens 3 cm, höher als die Perlen), 2 Pappstege mit umgeknickter Klebelasche (je etwa 6 cm lang, 3 cm hoch, Lücke in der Mitte 3 cm), 1 Klappe aus Karton (genau halbe Deckellänge), 10 Holzperlen (etwa 15 mm), 1 verschließbarer Beutel\nBasis zusätzlich: 1 Fünferfeld, 5 Plättchen, 5 der 10 Perlen bleiben zunächst im Beutel\nErweitert zusätzlich: 5 weitere Perlen, 1 zweiter Steg für die offene Hälfte\nSatzkarte je Paar: „10 ist das Ganze, ___ sehe ich, also sind ___ versteckt.“ Bei anderer Perlenzahl die 10 ersetzen\nKlebeband, Stifte, Musterbox, 3 Schrittbilder für die Tafel (Stege kleben, Klappe kleben, Perlen zählen), 10 große Würfel, Tuch, Zehnerfeld mit 10 roten und 10 blauen Magneten, Timer",
+  "notizen": "Didaktischer Schwerpunkt\n– Ein Teil wird nicht gezählt, sondern aus Ganzem und sichtbarem Teil erschlossen.\n– Alle Zerlegungen zu ordnen ist heute nicht das Ziel.\nVorbereitung\n– Die Schachteldeckel eine Woche vorher mitbringen lassen, 5 als Reserve bereithalten.\n– Stege und Klappen zuschneiden, Klebestreifen abreißen und an die Tischkante heften.\nSpielregel\n– Ein Kind schaut weg. Das andere schüttelt und schließt die Klappe. Raten, Satz sagen, aufklappen, zählen, tauschen.\n– Liegen Perlen in der Lücke, noch einmal schütteln.\nDifferenzierung\n– Basis: 5 Perlen. So viele Plättchen auf das Fünferfeld legen, wie man sieht: Die leeren Felder sind versteckt. Sicher? Dann 10 Perlen.\n– Erweitert: 12 bis 15 Perlen; dann zweiter Steg: „10 ist das Ganze, 4 und 3 sehe ich, also sind 3 versteckt.“\nSicherheit\n– Perlen sind Kleinteile: nicht in den Mund nehmen, zu Hause von kleinen Geschwistern fernhalten.\n– Herabgefallene Perlen sofort aufheben, sonst rutscht man aus.\nWenn die Zeit knapp wird\n– Die Lehrkraft klebt die Klappen vorher an, die Kinder setzen nur die Stege ein.\n– Die Sicherung nur mündlich, das Paar schreiben die Kinder zu Hause in die Box.",
+  "sachanalyse": "Ganzes und Teile\n– Gesprochen wird zum Beispiel: 10 Bonbons sind das Ganze, 6 und 4 sind die Teile [[brs 8]]\n– Bei der Schüttelbox kann mit einer Abdeckung ein Teil verdeckt und erschlossen werden [[brs 17]]\n– Mit einem zweiten Einleger lässt sich in drei Teile zerlegen [[brs 17]]\n– Durch verdecktes Material wird die Handlung allmählich verinnerlicht [[pkazz 2–3]]\n– Die Zerlegungen der 10 sind wichtig, um Aufgaben mit Zehnerübergang geschickt zu lösen [[pkazzh 1]]\nSchwierigkeiten\n– Unsicherheit bei Zerlegungen der 5, 10 oder 15 weist auf ein noch ungesichertes Teil-Ganzes-Verständnis hin [[pkazzh 4]]\n– Manche bestimmen Teilmengen zählend und brauchen lange [[pkazzh 5]]\nAnpassen und weiterführen\n– Kleinere Zahlen mit Blick auf 5 und 10 entlasten [[pkazzh 4]]\n– Größere Zahlen und mehr Teilmengen erweitern die Aufgabe [[pkazzh 4]]\n– Teilmengen sollen zunehmend symbolisch bestimmt werden [[pkaw20zz]]",
+  "lernvoraussetzungen": "Die Kinder zählen bis 20 sicher und haben Mengen schon in zwei Teile zerlegt und darüber gesprochen. Einen Teil zu bestimmen, den man nicht sieht, fällt vielen noch schwer. Kleben mit Klebeband ist bekannt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "10 Dinge sicher abzählen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "eine Menge in zwei Teile zerlegen",
+     "kb": "sach",
+     "tz": [
+      2,
+      4
+     ]
+    },
+    {
+     "t": "nach gezeigten Schritten kleben",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "abwarten und abwechseln",
+     "kb": "selbst",
+     "tz": [
+      2,
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Manche Kinder raten eine Zahl, ohne das Ganze mitzudenken."
+    },
+    {
+     "t": "Manche Kinder bestimmen Teile nur zählend.",
+     "b": [
+      "pkazzh",
+      "5"
+     ]
+    },
+    {
+     "t": "Manche Kinder nennen den sichtbaren Teil als versteckten."
+    }
+   ],
+   "kons": [
+    {
+     "t": "5 Perlen und Fünferfeld für unsichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Mehr Perlen und zweiter Steg für sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Satzkarte mit Bild: das Ganze, sehe ich, versteckt",
+     "art": "sprache"
+    },
+    {
+     "t": "Teile vorgeschnitten, Musterbox vorher erprobt",
+     "art": "material"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann mit vorbereiteten Pappteilen und Klebeband funktionstüchtig eine Schüttelbox mit Trennsteg und Klappe herstellen.",
+   "Der Schüler kann beim Spiel mit der Schüttelbox vor dem Öffnen der Klappe den verdeckten Teil bestimmen.",
+   "Der Schüler kann mit den Wörtern „das Ganze“, „sehe ich“ und „versteckt“ in einem vollständigen Satz das Ganze und die Teile benennen.",
+   "Der Schüler kann nach den Spielrunden auswendig Zehnerpaare nennen."
+  ]
+ },
+ "blaetter": []
+}

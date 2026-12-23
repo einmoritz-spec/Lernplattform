@@ -1,0 +1,608 @@
+{
+ "thema": "deutsch/lesestrategien",
+ "titel": "Nur fünf Wörter! Tierforscher berichten aus dem Gedächtnis",
+ "kurz": "Die Kinder verdichten Texte über Wintertiere auf wenige Schlüsselwörter, erklären damit ihr Tier und prüfen ihre Wahl am Text.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Wichtige Aussagen und Schlüsselwörter finden und als Stichwörter notieren",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Lesen",
+   "quelle": {
+    "id": "th26-d-15",
+    "t": "wichtige Aussagen und Schlüsselwörter unterstreichen"
+   }
+  },
+  "grobziel2": "Gelesenes mit Hilfe von Stichwörtern anderen verständlich erklären und nachfragen",
+  "grobMeta2": {
+   "th": [
+    "sozial",
+    "methode"
+   ],
+   "kb": "Sprechen",
+   "quelle": {
+    "id": "th10-d-6",
+    "t": "sich mit anderen über Texte verständigen"
+   }
+  },
+  "kinderziel": "Heute packen wir einen ganzen Text in wenige Wörter und erzählen damit.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach dem lauten Denken der Lehrkraft",
+     "mass": "mit eigenen Worten",
+     "inhalt": "den Weg vom Text zu fünf Wörtern",
+     "op": "beschreiben"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "I",
+    "kb": "Lesen",
+    "diff": {
+     "an": true,
+     "basis": "in den drei Schritten lesen, streichen und wählen an der Tafel",
+     "erw": "mit der Begründung, warum kleine Wörter wie „er“ oder „so“ wegfallen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Lesen eines Tiertextes",
+     "mass": "passend zum Inhalt",
+     "inhalt": "Schlüsselwörter auf Kärtchen",
+     "op": "notieren"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "kb": "Lesen",
+    "diff": {
+     "an": true,
+     "basis": "fünf Wörter aus acht angebotenen zum kurzen Text mit Bild",
+     "erw": "nur drei eigene Wörter zum langen Text und eine Überschrift"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Mischgruppe nur mit den eigenen Wortkarten",
+     "mass": "verständlich",
+     "inhalt": "den Winter eines Tieres",
+     "op": "erklären"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "mit den Satzanfängen „Mein Tier ist …“ und „Im Winter …“",
+     "erw": "in zusammenhängenden Sätzen mit dem Fachwort und einer Antwort auf eine Rückfrage"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim zweiten Blick in den Text",
+     "mass": "begründet",
+     "inhalt": "die Auswahl der eigenen Wörter",
+     "op": "überprüfen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "III",
+    "kb": "Lesen",
+    "diff": {
+     "an": true,
+     "basis": "an der Frage „Welches Wort hat mir beim Erzählen gefehlt?“ mit Blick auf die acht Wörter",
+     "erw": "mit der Entscheidung, welches der drei Wörter sich streichen oder tauschen lässt und warum"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Zu viel für den Kopf",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vorlesen",
+     "Stummer Impuls"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Liest den Maulwurf-Text (Notizen) einmal zügig vor und legt das Blatt weg: „Was wisst ihr noch?“\nLegt fünf leere Karten in die Mitte: „Eine Forscherin darf nur fünf Wörter mitnehmen. Damit muss sie später alles erzählen.“\nFragt: „Welche würdet ihr nehmen?“ und nennt das Stundenziel.",
+    "kinder": "Hören zu.\nNennen Bruchstücke, streiten, was stimmt.\nRufen Wörter für die fünf Karten, zum Beispiel „Maulwurf“, „Würmer“, „und“.\nStellen fest: „Manche Wörter helfen nicht beim Erzählen.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "fünf leere Karten (A5), dicker Stift"
+     }
+    ],
+    "kommentar": "Die Kinder erleben, dass man nicht jedes Wort behalten kann. Daraus entsteht die Frage, welche Wörter tragen.",
+    "kommentarAp": "Das Ratebild mit den fünf Plätzen ist ein spielerischer Anlass, bei dem jede Idee willkommen ist."
+   },
+   {
+    "phase": "Ich denke laut: streichen und wählen",
+    "min": 12,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Hängt den Maulwurf-Text groß an die Tafel und denkt laut: „Ich lese erst alles. Worum geht es? Um den Maulwurf im Winter.“\n„Dann unterstreiche ich, was ich zum Erzählen brauche. ‚Er‘ und ‚So‘ streiche ich.“\n„Jetzt habe ich zu viel. Ich kürze auf fünf.“ Schreibt je ein Wort auf eine Karte.\nErzählt nur mit den Karten den Text nach und fragt: „Fehlt etwas Wichtiges?“",
+    "kinder": "Verfolgen mit den Augen die Striche.\nSagen bei zwei Wörtern, ob sie bleiben oder gehen, und begründen: „Vorrat muss bleiben, sonst weiß man nicht, wozu die Würmer da sind.“\nPrüfen die Nacherzählung und nennen die drei Schritte: lesen, unterstreichen, auf wenige Wörter kürzen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Plakat mit dem Maulwurf-Text, die fünf Karten, Magnete"
+     }
+    ],
+    "kommentar": "Das laute Denken legt den inneren Vorgang offen, den starke Leserinnen und Leser nebenbei vollziehen. Die Nacherzählung zeigt sofort, ob die Wahl taugt.",
+    "kommentarAp": "Die Lehrkraft zeigt auch ihr Zögern. Das macht klar, dass man beim Auswählen überlegen und sich umentscheiden darf."
+   },
+   {
+    "phase": "Forschertrios: Wörter wählen und darum streiten",
+    "min": 26,
+    "soz": [
+     "ga",
+     "ea"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Textarbeit",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Teilt acht Dreiergruppen ein, je Tier ein Trio mit kurzem und eins mit langem Text, und gibt jedem Kind seinen Textstreifen und Kärtchen.\n„Lest leise, dann klärt im Trio die Wörter, die ihr nicht kennt.“ Erklärt höchstens fünf Wörter, die Fragen offen lassen (Notizen).\nSagt nach 8 Minuten: „Jetzt wählt jedes allein. Kein Abschreiben ganzer Sätze.“\nNach weiteren 8 Minuten: „Vergleicht. Wo seid ihr verschieden? Einigt euch nicht um jeden Preis, aber begründet.“",
+    "kinder": "Lesen den Text, zeigen bei unbekannten Wörtern auf die Stelle und erklären sie sich.\nUnterstreichen und schreiben je ein Wort auf ein Kärtchen: Basis fünf aus acht, Erweitert drei eigene und eine Überschrift.\nLegen die Karten nebeneinander und streiten: „Laub ist wichtig, weil er darunter schläft.“\nErzählen einmal leise mit den Karten.\nSchnelle zeichnen auf eine Kartenrückseite ihr Tier.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "je Kind 5 Kärtchen (A7) und 1 Bleistift"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     },
+     {
+      "typ": "werkz",
+      "ref": "laut",
+      "name": "Lautstärke-Anzeige"
+     }
+    ],
+    "kommentar": "Alle vier Tiere folgen derselben Frage: Wie übersteht es den Winter? Der Streit über die Karten zwingt, jede Wahl mit dem Text zu begründen.",
+    "kommentarAp": "Die Trios geben Rückhalt beim Lesen. Erst allein wählen, dann vergleichen: So kommt jede Stimme vor, bevor die Gruppe spricht.",
+    "auftrag": [
+     "26 Minuten",
+     "Lies deinen Text, unterstreiche und schreibe deine Wörter auf Kärtchen.",
+     "Zuerst im Trio klären, dann allein wählen, dann vergleichen",
+     "Bild am Text, Satzbeispiele an der Tafel, die anderen im Trio",
+     "Fertig, wenn deine Karten liegen und du damit erzählen kannst.",
+     "Erzähle deinem Trio mit den Karten: Fehlt etwas?",
+     "Textstreifen und Wortkärtchen"
+    ]
+   },
+   {
+    "phase": "Winter-Gang",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [],
+    "lehrer": "Ruft: „Igel rollt sich ein. Eichhörnchen sucht Nüsse. Frosch ist starr. Fuchs springt auf die Maus.“ und wechselt das Tempo.",
+    "kinder": "Rollen sich klein, suchen am Boden, erstarren, springen auf der Stelle.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "freier Platz neben den Tischen"
+     }
+    ],
+    "kommentar": "Die Kinder wiederholen mit dem Körper, worin sich die vier Tiere unterscheiden, und sind danach wieder wach.",
+    "kommentarAp": "Jedes Kind entscheidet selbst, wie groß seine Bewegung ist."
+   },
+   {
+    "phase": "Berichtsrunde in Mischgruppen",
+    "min": 18,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Gruppenpuzzle",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Bildet sechs Vierergruppen mit je einem Kind zu jedem Tier. Die Texte bleiben umgedreht liegen.\nErklärt: „Lege deine Karten aus und erzähle. Die anderen stellen eine Frage. Dann ist der Nächste dran.“\nGibt alle 4 Minuten ein Zeichen.\nHört zu und notiert sich gelungene Erklärungen.",
+    "kinder": "Legen nacheinander ihre Karten auf den Tisch und erzählen frei.\nDie anderen fragen nach, zum Beispiel „Wacht der Igel auch auf?“\nWer eine Frage nicht beantworten kann, legt ein leeres Kärtchen mit Fragezeichen dazu.\nVergleichen: „Das Eichhörnchen wacht auf, der Frosch bewegt sich gar nicht.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "die Wortkarten der Kinder, je Kind 2 Ersatzkärtchen"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Erklären ohne Text prüft, ob die Wörter wirklich tragen. Die Rückfragen zeigen Lücken, die beim Lesen nicht auffallen.",
+    "kommentarAp": "Jedes Kind ist in seiner Gruppe die einzige Person mit diesem Wissen und wird gebraucht.",
+    "auftrag": [
+     "18 Minuten",
+     "Erkläre mit deinen Karten, wie dein Tier durch den Winter kommt.",
+     "In der Vierergruppe, jedes Tier einmal",
+     "Satzanfänge an der Tafel: Mein Tier ist …, Im Winter …",
+     "Fertig, wenn alle vier erzählt haben und jedes eine Frage bekommen hat.",
+     "Die Gruppe sagt: Haben wir verstanden, wie das Tier überwintert?",
+     "Deine Wortkarten"
+    ]
+   },
+   {
+    "phase": "Zurück zum Text",
+    "min": 14,
+    "soz": [
+     "ga",
+     "ea"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Textarbeit",
+     "Selbstkontrolle"
+    ],
+    "tz": [
+     4,
+     2
+    ],
+    "lehrer": "Schickt die Kinder in ihre Forschertrios zurück: „Dreht den Text um. Was hat euch beim Erzählen gefehlt? Welches Wort hätte geholfen?“\n„Tauscht höchstens ein Wort aus.“\nLässt die Karten auf das Plakat „Tiere im Winter“ in die Spalte des Tieres kleben.\nFragt herumgehend: „Warum dieses Wort?“",
+    "kinder": "Lesen die Stelle noch einmal, die sie nicht erklären konnten.\nStreichen ein Wort oder ergänzen ein neues auf dem Ersatzkärtchen und sagen dem Trio den Grund.\nKleben die Karten in ihre Spalte und vergleichen mit dem anderen Trio desselben Tieres: Welche Wörter sind gleich?",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "Plakat mit vier Spalten (Igel, Eichhörnchen, Frosch, Fuchs), Klebestifte"
+     }
+    ],
+    "kommentar": "Erst der Gebrauch zeigt, ob eine Auswahl gut war. Das Nachbessern macht die Strategie überprüfbar statt richtig oder falsch.",
+    "kommentarAp": "Ein Wort zu tauschen ist kein Fehler, sondern Forscherarbeit. So bleibt das Selbstvertrauen erhalten.",
+    "auftrag": [
+     "14 Minuten",
+     "Prüfe deine Wörter am Text und tausche höchstens eines.",
+     "Im Forschertrio",
+     "Dein Text und die Rückfragen aus der Mischgruppe",
+     "Fertig, wenn deine Karten auf dem Plakat kleben.",
+     "Vergleicht mit dem anderen Trio: gleiche Wörter?",
+     "Wortkarten und Plakat"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Legt das Plakat in die Mitte: „Vier Tiere, zwei Trios je Tier. Was fällt euch auf?“\nFragt: „Wie habt ihr entschieden, welches Wort bleibt?“\nSchreibt den Tipp auf: „Lesen, unterstreichen, kürzen, erzählen, prüfen.“\nLässt mit dem Daumen einschätzen: „Ich finde wichtige Wörter auch in einem neuen Text.“\nFragt: „Wo könnt ihr das morgen nutzen?“",
+    "kinder": "Zeigen auf gleiche und verschiedene Wörter.\nSagen: „Das Wort für den Winter, zum Beispiel Winterschlaf, blieb fast immer.“\nWiederholen die fünf Schritte.\nZeigen die Daumen und nennen Beispiele: Sachunterricht, Rezept, Buch.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Plakat „Tiere im Winter“, Tafel"
+     }
+    ],
+    "kommentar": "Das Sprechen über den eigenen Weg macht aus einer Übung eine Strategie, die sich übertragen lässt.",
+    "kommentarAp": "Der Blick auf das gemeinsame Plakat würdigt jeden Beitrag, die Daumenprobe gibt auch Stillen eine Stimme."
+   }
+  ],
+  "material": "Blatt „Tiertexte kurz“ für 12 Basis-Kinder (3 Kopien, zerschnitten) und „Tiertexte lang“ für 12 Erweitert-Kinder (3 Kopien, zerschnitten): jedes Kind erhält einen Abschnitt\nJe Kind 5 Kärtchen (A7) und 2 Ersatzkärtchen, Bleistift\nPlakat mit dem Maulwurf-Text (große Schrift), 5 leere Karten A5, Magnete\nPlakat „Tiere im Winter“ mit den Spalten Igel, Eichhörnchen, Frosch, Fuchs; Klebestifte\nWerkzeuge der App: Timer, Lautstärke-Anzeige",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine Strategie wird vertieft: wenige Wörter wählen, mit denen sich ein Abschnitt erklären lässt.\n– Gute Wörter erkennt man daran, dass man damit erzählen kann, nicht an einer Musterliste.\n– Den Lesefluss vorher prüfen: Wer sehr stockend liest, liest im Trio mit.\n\nText zum Vorlesen und für die Tafel (Maulwurf)\n– „Der Maulwurf bleibt im Winter unter der Erde. Er sammelt Regenwürmer in einer Vorratskammer. Mit einem Biss lähmt er sie. So laufen sie nicht weg. Wenn es friert, gräbt er seine Gänge noch tiefer.“\n– Mögliche fünf Wörter: Maulwurf, Regenwürmer, Vorratskammer, Biss, tiefer\n\nWörter zum Klären (nur diese erklären)\n– Vorrat: etwas, das man für später aufhebt. Kobel: Nest des Eichhörnchens. Schlamm: nasser, weicher Boden. Dämmerung: Zeit zwischen Tag und Nacht. wechselwarm: Der Körper wird so warm oder kalt wie die Umgebung.\n\nErwartete Karten (andere sind erlaubt, wenn man damit erzählen kann)\n– Igel: Herbst, Fett, Laub, Kugel, Winterschlaf (lang: Fett, Laub, Winterschlaf)\n– Eichhörnchen: Nüsse, Vorrat, Kobel, Hunger, Winterruhe (lang: Vorrat, Kobel, Winterruhe)\n– Frosch: kalt, Schlamm, Herz, atmet, Winterstarre (lang: kalt, Schlamm, Winterstarre)\n– Fuchs: wach, Winterfell, Dämmerung, Mäuse, Mäusesprung (lang: wach, Winterfell, Mäusesprung)\n\nDifferenzierung\n– Basis: kurzer Text mit Bild, fünf Wörter aus acht angebotenen, Satzanfänge beim Erklären.\n– Erweitert: langer Text, drei eigene Wörter und eine Überschrift, Rückfragen beantworten.\n– Sprache: Die Kinder dürfen ein Wort in der Familiensprache dazumalen. Zu jedem Tiernamen hängt ein Bild.\n– Gruppen: Sind es nicht 24 Kinder, bekommt eine Mischgruppe ein fünftes Kind; zwei Kinder mit gleichem Tier erzählen abwechselnd.\n\nWenn die Zeit knapp wird\n– Zurück zum Text auf 8 Minuten kürzen, das Plakat klebt ein Kind je Trio.\n– In den Mischgruppen je Tier nur 3 Minuten.",
+  "sachanalyse": "Schlüsselwörter und Zusammenfassen\n– Während des Lesens markieren oder notieren Kinder Schlüsselbegriffe, klären Stellen und finden Abschnittsüberschriften [[lsb 11]]\n– Beim Zusammenfassen wird Wichtiges von Nebensächlichem getrennt und auf eine Kernaussage verkürzt [[lsb 44, 45]]\n– Eine Kleingruppe bespricht eine Zusammenfassung, bis alle zufrieden sind [[lsb 44, 45]]\n– Unbekannte Wörter und unklare Stellen erklären sich die Kinder gegenseitig, notfalls mit Nachschlagewerken [[lsb 44, 45]]\nWortschatz\n– Wichtige Schlüsselwörter werden vorher gemeinsam erarbeitet und in verschiedenen Zusammenhängen verwendet [[lsb 6]]\n– Fragen wie „Kennst du das Wort oder Teile davon?“ helfen, die Bedeutung zu erschließen [[hellm12 28–29]]\n– Wort-Bild-Karten unterstützen beim Erarbeiten neuer Wörter [[hellm12 28–29]]\n– Geringer Wortschatz erschwert Worterkennung, Leseflüssigkeit und Verstehen [[hellm12 28–29]]\nLesen in der Gruppe\n– Unsichere Leserinnen und Leser brauchen genug Zeit, feste Abläufe sichern die Beteiligung aller [[lsb 44, 45]]\n– Verstehen und Schlussfolgern setzen voraus, dass das Entschlüsseln von Wörtern weitgehend von selbst läuft [[lsb 5]]",
+  "lernvoraussetzungen": "Die Kinder lesen kurze Sachtexte selbstständig, wenn auch unterschiedlich flüssig. Sie haben schon Wörter unterstrichen, wählen aber oft zu viel aus. In kleinen Gruppen zu erzählen ist ihnen vertraut.",
+  "lv": {
+   "vw": [
+    {
+     "t": "einen kurzen Sachtext selbstständig lesen",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "einzelne Wörter unterstreichen und abschreiben",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "anderen in der Gruppe zuhören und nachfragen",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Je mehr unterstrichen ist, desto besser hat man gelesen."
+    },
+    {
+     "t": "Schlüsselwörter sind die langen oder schwierigen Wörter."
+    },
+    {
+     "t": "Man muss alle Sätze auswendig wissen, um einen Text zu erklären."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Kurzer Text mit Bild und Wortangebot für Basis, langer Text für Erweitert",
+     "art": "diff"
+    },
+    {
+     "t": "Wer früh fertig ist, zeichnet das Tier oder findet eine zweite Überschrift",
+     "art": "diff"
+    },
+    {
+     "t": "Höchstens fünf Wörter klären, je mit Bild oder Geste",
+     "art": "sprache"
+    },
+    {
+     "t": "Texte zerschneiden und Kärtchen abzählen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können nach dem lauten Denken der Lehrkraft mit eigenen Worten den Weg vom Text zu fünf Wörtern beschreiben.",
+   "Die Schülerinnen und Schüler können beim Lesen eines Tiertextes passend zum Inhalt Schlüsselwörter auf Kärtchen notieren.",
+   "Die Schülerinnen und Schüler können in der Mischgruppe nur mit den eigenen Wortkarten verständlich den Winter eines Tieres erklären.",
+   "Die Schülerinnen und Schüler können beim zweiten Blick in den Text begründet die Auswahl der eigenen Wörter überprüfen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Tiertexte kurz",
+   "s": {
+    "titel": "Tiertexte kurz (zum Zerschneiden)",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "src": "bilder/schulgarten/fibel/igel.webp",
+     "ratio": 0.627,
+     "breite": 22,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
+    },
+    {
+     "titel": "Igel",
+     "text": "Im Herbst frisst der Igel sehr viel. So bekommt er eine dicke Schicht aus Fett. Wenn es richtig kalt wird, sucht er sich einen warmen Platz unter Laub. Dort rollt er sich zu einer Kugel ein. Er hält Winterschlaf. Das kann bis zu fünf Monate dauern.\n\n**Wähle 5 Wörter:** Herbst · Fett · Laub · Kugel · Winterschlaf · Monate · Platz · viel",
+     "stil": "strich",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "src": "bilder/sachunterricht/wald/eichhoernchen.webp",
+     "ratio": 0.941,
+     "breite": 18,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
+    },
+    {
+     "titel": "Eichhörnchen",
+     "text": "Im Herbst sammelt das Eichhörnchen Nüsse. Es versteckt sie als Vorrat. Im Winter schläft es viel in seinem runden Nest. Das Nest heißt Kobel. Bekommt es Hunger, wacht es auf und holt Futter aus einem Versteck. Das nennt man Winterruhe.\n\n**Wähle 5 Wörter:** Nüsse · Vorrat · Kobel · Hunger · Winterruhe · Herbst · Nest · Versteck",
+     "stil": "strich",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "typ": "umbruch"
+    },
+    {
+     "src": "bilder/schulgarten/fibel/grasfrosch.webp",
+     "ratio": 0.728,
+     "breite": 20,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
+    },
+    {
+     "titel": "Frosch",
+     "text": "Wird es draußen kalt, wird auch der Körper des Frosches kalt. Er verbringt den Winter im Schlamm. Dort bewegt er sich nicht. Sein Herz schlägt ganz langsam. Er atmet nur noch sehr wenig. Er sieht fast aus wie tot, lebt aber. Das nennt man Winterstarre.\n\n**Wähle 5 Wörter:** kalt · Schlamm · Herz · atmet · Winterstarre · draußen · Körper · tot",
+     "stil": "strich",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "src": "bilder/sachunterricht/wald/rotfuchs.webp",
+     "ratio": 0.639,
+     "breite": 24,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
+    },
+    {
+     "titel": "Fuchs",
+     "text": "Der Fuchs bleibt auch im Winter wach. Ein dichtes Winterfell hält ihn warm. In der Dämmerung sucht er Futter. Er hört sogar Mäuse unter dem Schnee. Dann springt er hoch in die Luft und landet genau auf der Maus. Das heißt Mäusesprung.\n\n**Wähle 5 Wörter:** wach · Winterfell · Dämmerung · Mäuse · Mäusesprung · Futter · Schnee · Luft",
+     "stil": "strich",
+     "align": "links",
+     "typ": "kasten"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Tiertexte lang",
+   "s": {
+    "titel": "Tiertexte lang (zum Zerschneiden)",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "src": "bilder/schulgarten/fibel/igel.webp",
+     "ratio": 0.627,
+     "breite": 22,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
+    },
+    {
+     "titel": "Igel",
+     "text": "Im Herbst ist der Igel ständig auf Futtersuche. Er frisst Regenwürmer, Spinnen und Käfer. So bekommt er eine dicke Fettschicht, die gut gegen Kälte schützt. Wenn es dauerhaft kälter als 6 Grad ist, beginnt der Winterschlaf. Vorher sucht er sich einen Schlafplatz, zum Beispiel unter einem Laubhaufen. Er rollt sich zu einer Kugel ein. Alles im Körper läuft nun ganz sparsam. Wird er gestört und wacht auf, kostet das viel Kraft.",
+     "stil": "strich",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Schreibe **3 Wörter** auf Kärtchen. Finde eine **Überschrift**.",
+     "loesung": "Eigene Überschrift zum Text.",
+     "niveau": 3,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "bilder/sachunterricht/wald/eichhoernchen.webp",
+     "ratio": 0.941,
+     "breite": 18,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
+    },
+    {
+     "titel": "Eichhörnchen",
+     "text": "Im Herbst sammelt das Eichhörnchen fleißig Vorräte und vergräbt sie. Forscher vermuten, dass es bis zu 10.000 Nüsse versteckt. Sein Nest heißt Kobel. Er sitzt hoch oben in einer Astgabel und ist etwas größer als ein Fußball. Er hat mindestens zwei Eingänge. So kann das Tier vor Feinden fliehen. Im Winter verschläft es den größten Teil des Tages. Hat es Hunger, holt es Futter. Das heißt Winterruhe. Aus vergessenen Nüssen wachsen neue Bäume.",
+     "stil": "strich",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Schreibe **3 Wörter** auf Kärtchen. Finde eine **Überschrift**.",
+     "loesung": "Eigene Überschrift zum Text.",
+     "niveau": 3,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "typ": "umbruch"
+    },
+    {
+     "src": "bilder/schulgarten/fibel/grasfrosch.webp",
+     "ratio": 0.728,
+     "breite": 20,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
+    },
+    {
+     "titel": "Frosch",
+     "text": "Der Frosch ist ein wechselwarmes Tier. Sein Körper wird so warm oder kalt wie die Umgebung. Im Winter fällt er in eine Winterstarre. Er verbringt die Zeit geschützt vor Frost im Schlamm. Atmung und Herzschlag sind ganz stark heruntergefahren. Er braucht kaum Energie. Man könnte ihn für tot halten. Manche wechselwarmen Tiere haben sogar eine Art Frostschutzmittel im Blut. Auch Kröten und Eidechsen halten Winterstarre.",
+     "stil": "strich",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Schreibe **3 Wörter** auf Kärtchen. Finde eine **Überschrift**.",
+     "loesung": "Eigene Überschrift zum Text.",
+     "niveau": 3,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "bilder/sachunterricht/wald/rotfuchs.webp",
+     "ratio": 0.639,
+     "breite": 24,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
+    },
+    {
+     "titel": "Fuchs",
+     "text": "Der Fuchs ist auch im kalten Winter aktiv. Sein dichtes Winterfell hilft ihm, die tiefen Temperaturen auszuhalten. Am Tag bleibt er oft im Schutz von Hecken am Waldrand. In der Abenddämmerung geht er auf Nahrungssuche. Er hört sogar die Geräusche, die Mäuse unter dem Schnee machen. Dann schleicht er sich leise heran, springt hoch in die Luft und landet mit den Vorderpfoten genau auf der Maus. Das nennt man Mäusesprung.",
+     "stil": "strich",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Schreibe **3 Wörter** auf Kärtchen. Finde eine **Überschrift**.",
+     "loesung": "Eigene Überschrift zum Text.",
+     "niveau": 3,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

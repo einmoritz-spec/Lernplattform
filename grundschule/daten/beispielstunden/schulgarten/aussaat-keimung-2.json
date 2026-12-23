@@ -1,0 +1,378 @@
+{
+ "thema": "schulgarten/aussaat-keimung",
+ "titel": "Bauch auf! Was steckt schon fertig in der Bohne?",
+ "kurz": "Die Kinder öffnen eingeweichte Bohnen, zeichnen Pflänzchen, Vorrat und Schale und ordnen gekeimte Bohnen zu einer Keimreihe.",
+ "klasse": "3",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Die Entwicklung der Bohne vom Samen zur jungen Pflanze beobachten, dokumentieren und beschreiben",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-sg-4",
+    "t": "die Pflanzenentwicklung beobachten, dokumentieren und beschreiben"
+   }
+  },
+  "kinderziel": "Heute schauen wir in eine Bohne hinein und finden heraus, was aus ihr der Reihe nach wird.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an einer eingeweichten Feuerbohne mit der Lupe",
+     "mass": "vorsichtig",
+     "inhalt": "Samenschale, Nährstoffvorrat und das kleine Pflänzchen",
+     "op": "zeigen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit den drei Wortkarten, die neben die Teile gelegt werden",
+     "erw": "ohne Wortkarten und mit einer Vermutung, wozu jeder Teil da ist"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach dem Öffnen der Bohne",
+     "mass": "groß und genau",
+     "inhalt": "die aufgeklappte Bohne",
+     "op": "zeichnen",
+     "indem": "die drei Teile mit Linien beschriften"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit drei Beschriftungen, die von den Wortkarten abgeschrieben werden",
+     "erw": "mit drei Beschriftungen und je einer Aufgabe des Teils in Stichworten"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit vier vorgekeimten Bohnen",
+     "mass": "in der richtigen Reihenfolge",
+     "inhalt": "die Stufen der Keimung",
+     "op": "ordnen",
+     "indem": "sagen, was von Stufe zu Stufe neu ist"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit der Hilfekarte „Zuerst schaut die Wurzel heraus“",
+     "erw": "mit einer Begründung für jeden Schritt ohne Hilfekarte"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Beispiel der jungen Bohnenpflanze",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum der Keimling schon wachsen kann, bevor er sich selbst ernährt"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Der Keimling lebt zuerst von …“",
+     "erw": "mit einem Weil-Satz zum Vorrat und dazu, was sich mit den ersten grünen Blättern ändert"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Fühlen und vermuten",
+    "min": 6,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Gibt jedem Paar schweigend eine trockene und zwei über Nacht eingeweichte Feuerbohnen auf einem Teller.\nSagt: „Nicht essen. Fühlt beide mit geschlossenen Augen. Was ist anders?“\nHält eine eingeweichte Bohne hoch: „Stell dir vor, du könntest hineinschauen. Was ist da drin?“\nSchreibt die Vermutungen an und lässt sie stehen.\nSchreibt darüber die Frage: Was steckt schon fertig in der Bohne?",
+    "kinder": "Befühlen beide Bohnen abwechselnd.\nSagen etwa: „Die eine ist dick und weich, die andere hart und klein.“\nVermuten zu zweit, zum Beispiel „eine winzige Pflanze“, „nur Mehl“, „Wurzeln“, „nichts, das wächst erst später“.\nLesen die Frage mit.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Paar ein Teller mit 1 trockenen und 2 eingeweichten Feuerbohnen"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel"
+     }
+    ],
+    "kommentar": "Der Unterschied zwischen hart und gequollen ist mit den Händen erfahrbar. Die offene Vermutung macht das Öffnen zu einer Antwortsuche, und die Vorstellung, im Samen sei noch gar nichts, wird gleich überprüfbar."
+   },
+   {
+    "phase": "Bohne öffnen und suchen",
+    "min": 10,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Vormachen",
+     "Erkunden"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Macht an einer großen Bohne vor: mit dem Daumennagel an der gebogenen Seite die Haut aufritzen, abziehen, dann die zwei dicken Hälften vorsichtig aufklappen.\nVerteilt je Paar eine Lupe und drei Wortkarten.\nFragt an den Tischen: „Was ist außen? Was füllt fast alles aus? Findest du etwas, das wie eine winzige Pflanze aussieht?“\nSammelt kurz: „Zeigt mit dem Finger: Schale. Vorrat. Pflänzchen.“",
+    "kinder": "Jedes Kind öffnet eine eigene Bohne, das Partnerkind schaut zu und hilft.\nSuchen mit der Lupe das Pflänzchen am Rand einer Hälfte.\nSagen etwa: „Da sind zwei klitzekleine Blätter und ein Zipfel!“\nLegen die Wortkarten Samenschale, Nährstoffvorrat und Pflänzchen (Embryo) an die Teile.\nWer das Pflänzchen zerbrochen hat, sucht beim Partnerkind.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Paar 1 Lupe, 3 Wortkarten; Ersatzbohnen"
+     }
+    ],
+    "kommentar": "Jedes Kind öffnet selbst und findet den Aufbau, bevor er benannt ist. Die Wörter kommen an den echten Teilen dazu und bleiben so mit etwas Gesehenem verbunden.",
+    "auftrag": [
+     "8 Minuten",
+     "Öffnet eure Bohne und sucht drei Teile.",
+     "Zu zweit, jedes Kind eine Bohne",
+     "Vormachen, Wortkarten, Lupe",
+     "Fertig, wenn alle drei Wortkarten an einem Teil liegen.",
+     "Das Partnerkind zeigt auf ein Teil, du nennst den Namen.",
+     "Geöffnete Bohne mit Wortkarten"
+    ]
+   },
+   {
+    "phase": "Zeichnen und beschriften",
+    "min": 9,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Hefteintrag",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2,
+     1
+    ],
+    "lehrer": "Zeichnet an die Tafel nur ein Rechteck: „So groß soll eure Bohne im Heft werden: mindestens so groß wie deine Faust.“\nNennt die Regeln: Zeichne, was du siehst. Jede Beschriftungslinie endet genau am Teil.\nGeht herum und fragt: „Wo sitzt bei deiner Bohne das Pflänzchen?“\nWer früher fertig ist, vergleicht mit dem Partnerkind und zeichnet das Pflänzchen noch einmal groß, so wie es durch die Lupe aussieht.",
+    "kinder": "Zeichnen die aufgeklappte Bohne.\nBeschriften: Samenschale, Nährstoffvorrat, Pflänzchen (Embryo).\nZeigen: „Hier am Rand, zwischen den Hälften.“\nTauschen die Hefte und prüfen, ob jede Linie am richtigen Teil endet.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Hefte, Bleistift, Lineal, geöffnete Bohnen, Lupen"
+     }
+    ],
+    "kommentar": "Beim Zeichnen muss das Kind Lage und Größenverhältnis genau ansehen: Der Vorrat ist riesig, das Pflänzchen winzig. Dieses Verhältnis trägt später die Erklärung.",
+    "auftrag": [
+     "9 Minuten",
+     "Zeichne deine offene Bohne groß und beschrifte drei Teile.",
+     "Allein, danach Kontrolle zu zweit",
+     "Geöffnete Bohne, Wortkarten, Lupe",
+     "Fertig, wenn die Zeichnung drei Beschriftungen hat.",
+     "Das Partnerkind fährt jede Linie mit dem Finger nach.",
+     "Heftzeichnung „In der Bohne“"
+    ]
+   },
+   {
+    "phase": "Keimreihe legen",
+    "min": 8,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Beobachten",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Stellt jeder Vierergruppe vier Teller mit vorgekeimten Bohnen hin, bunt durcheinander, mit den Zeichen Stern, Mond, Sonne und Herz.\nSagt: „Alle vier waren einmal wie eure. Welche ist am längsten unterwegs? Legt sie in eine Reihe. Nur schauen, nicht ziehen.“\nGibt der Gruppe Hilfekarte und Frageblatt.\nFragt: „Was ist zuerst da? Was kommt danach dazu?“\nNennt die richtige Reihe erst, wenn jede Gruppe begründet hat.",
+    "kinder": "Schieben die Teller in eine Reihe.\nBegründen reihum: „Hier schaut nur die Wurzel heraus, bei der nächsten ist sie länger, dann kommt der Spross, dann die Blätter.“\nGruppen mit Hilfekarte beginnen bei der Bohne, aus der nur die Wurzel schaut.\nErweitert: lesen die Frage „Wovon lebt der Keimling, bevor er grüne Blätter hat?“ und überlegen mit dem Blick auf ihre Zeichnung.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe 4 Teller mit 4 Keimstufen, Hilfekarte, Frageblatt"
+     }
+    ],
+    "kommentar": "Vier gleichzeitig sichtbare Stufen machen einen Ablauf von zwei Wochen in acht Minuten vergleichbar. Die Kinder leiten die Reihenfolge aus Merkmalen ab, statt sie auswendig zu hören.",
+    "auftrag": [
+     "8 Minuten",
+     "Legt die vier Bohnen in die richtige Reihe und begründet.",
+     "In der Vierergruppe, jedes Kind erklärt einen Schritt",
+     "Hilfekarte oder Frageblatt",
+     "Fertig, wenn die Reihe liegt und jedes Kind einen Schritt sagen kann.",
+     "Vergleich mit der Nachbargruppe",
+     "Keimreihe"
+    ]
+   },
+   {
+    "phase": "Bohne ins Glas",
+    "min": 4,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Vormachen",
+     "Versuch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Zeigt: Küchenpapier rund ins Glas stellen, eine eingeweichte Bohne auf halber Höhe zwischen Glas und Papier schieben, zwei Finger hoch Wasser eingießen.\nSagt: „Eure Bohne wird jetzt zeigen, ob eure Reihe stimmt.“\nLässt ein Namensschild mit Datum aufkleben und die Gläser auf die Fensterbank stellen.",
+    "kinder": "Ein Kind stellt das Papier ins Glas und schiebt die Bohne hinein, das andere gießt Wasser ein und beschriftet.\nTragen das Glas mit beiden Händen zur Fensterbank.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Paar 1 sauberes Schraubglas, Küchenpapier, 1 eingeweichte Bohne, Klebeschild; 2 Kannen Wasser"
+     }
+    ],
+    "kommentar": "Das Glas macht die Reihenfolge in den nächsten Tagen am eigenen Samen prüfbar. So bleibt die Keimreihe keine Behauptung der Lehrkraft.",
+    "auftrag": [
+     "4 Minuten",
+     "Setzt eure Bohne ins Glas.",
+     "Zu zweit mit festen Aufgaben",
+     "Vormachen, Glas zum Abschauen",
+     "Fertig, wenn das beschriftete Glas auf der Fensterbank steht.",
+     "Die Bohne ist durch das Glas zu sehen.",
+     "Bohnenglas"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl",
+     "ea"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Exit-Ticket"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Legt eine geöffnete Bohne und die Bohne mit dem Spross aus der Keimreihe (noch ohne grüne Blätter) in die Mitte und zeigt auf die Vermutungen: „Was streichen wir, was bleibt?“\nSagt absichtlich falsch: „Zuerst wachsen die Blätter, damit die Pflanze gleich Licht fangen kann.“ und lässt widersprechen.\nFragt: „Diese Bohne hat noch keine grünen Blätter. Woher nimmt der Keimling, was sie zum Wachsen braucht?“\nVerteilt Zettel: „Schreib oder zeichne: Das steckte schon in der Bohne.“",
+    "kinder": "Streichen oder bestätigen Vermutungen: „Eine kleine Pflanze war wirklich drin.“\nWidersprechen: „Nein, erst die Wurzel, dann der Stängel, dann die Blätter.“\nErklären: „Aus dem Vorrat in der Bohne. Später macht sie sich ihre Nahrung mit den grünen Blättern selbst.“\nSchreiben oder zeichnen auf den Zettel und geben ihn ab.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Vermutungen an der Tafel, 1 geöffnete Bohne, 1 junge Pflanze, 24 Zettel"
+     }
+    ],
+    "kommentar": "Der Rückbezug auf die eigenen Vermutungen zeigt den Lernzuwachs. Der Fehlersatz prüft die Reihenfolge, die Frage nach dem Vorrat verbindet Zeichnung und Keimreihe, und die Zettel zeigen, was jedes Kind behalten hat."
+   }
+  ],
+  "material": "Feuerbohnen (unbehandeltes Saatgut), etwa 100 Stück:\n– 12 trockene, 24 eingeweichte zum Öffnen und 6 Ersatz (über Nacht in Wasser)\n– 12 eingeweichte für die Gläser und 4 Ersatz\n– 6 mal 4 vorgekeimte für die Keimreihe (je Stufe etwa 10 ansetzen)\nJe Paar (12): 1 Teller, 1 Lupe, 3 Wortkarten „Samenschale“, „Nährstoffvorrat“, „Pflänzchen (Embryo)“, 1 sauberes Schraubglas, Küchenpapier, 1 Klebeschild\nJe Gruppe (6): 4 Teller mit den Zeichen Stern, Mond, Sonne, Herz, 1 Hilfekarte (Basis), 1 Frageblatt (Erweitert)\nHilfekarte: „Zuerst schaut nur die Wurzel heraus. Sucht diese Bohne. Was ist bei den anderen neu?“\nFrageblatt: „Wovon lebt der Keimling, bevor er grüne Blätter hat? Schau in deine Zeichnung. Was ändert sich mit den grünen Blättern?“\nFür alle: Heft, Bleistift, Lineal, 24 Zettel, 2 Kannen Wasser, Tafel",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Im Samen sind Pflänzchen und Vorrat schon da, beim Keimen kommt erst die Wurzel, dann der Spross, dann die Blätter.\n– Keimbedingungen werden heute nicht untersucht, sie gehören in eine eigene Stunde.\n– Fachlich genauer: Die zwei dicken Hälften sind die Keimblätter und gehören zum Embryo. In ihnen liegt der Vorrat. Für die Kinder genügt „Vorrat“ und „Pflänzchen“.\nVorbereitung\n– Keimreihe etwa 12, 9, 6 und 3 Tage vorher ansetzen: über Nacht einweichen, dann in feuchtes Küchenpapier bei Zimmerwärme, feucht halten.\n– Vorher ausprobieren, denn das Tempo hängt von der Wärme ab: Es müssen vier deutlich verschiedene Stufen entstehen (kurze Wurzelspitze, lange Wurzel, Spross, erste Blätter).\n– Teller ohne Altersangabe. Die Lehrkraft notiert sich, welches Zeichen welche Stufe ist.\n– Zum Öffnen die Bohnen etwa 12 Stunden einweichen. Schimmelige Bohnen wegwerfen.\nTafelbild\n– Überschrift: Was steckt schon fertig in der Bohne?\n– Links: Vermutungen. Mitte: Skizze der offenen Bohne mit Samenschale, Nährstoffvorrat, Pflänzchen (Embryo).\n– Rechts: Erst die Wurzel, dann der Spross, dann die Blätter.\nErwartete Antworten\n– Frageblatt: Der Keimling lebt vom Vorrat im Samen. Erst mit grünen Blättern kann er sich durch Fotosynthese selbst ernähren.\n– Zettel: Samenschale, Vorrat, Pflänzchen.\nDifferenzierung\n– Basis: Wortkarten an der echten Bohne, beim Zeichnen abschreiben, Hilfekarte bei der Keimreihe, Satzanfang „Der Keimling lebt zuerst von …“ an der Tafel.\n– Erweitert: in der Zeichnung Stichworte zur Aufgabe jedes Teils, Keimreihe ohne Hilfekarte begründen, Frageblatt bearbeiten.\n– Alle öffnen selbst eine Bohne und erklären einen Schritt der Reihe.\nSicherheit\n– Rohe Bohnenkerne sind giftig, auch eingeweicht und gekeimt: Nichts in den Mund, danach Hände waschen.\n– Kein gebeiztes Saatgut verwenden. Allergien gegen Hülsenfrüchte vorher erfragen.\n– Gläser nur mit beiden Händen tragen, Scherben nur durch die Lehrkraft.\nDanach\n– Alle paar Tage ins Glas schauen, Wasser nachfüllen, drei Skizzen ins Heft: heute, nach vier und nach acht Tagen.\nWenn die Zeit knapp wird\n– Die Gläser setzt die Lehrkraft mit einer Gruppe in der Pause an, je Tischgruppe ein Glas.\n– In der Zeichnung reichen die drei Wörter ohne Stichworte.",
+  "sachanalyse": "Was im Samen steckt\n– Zu jedem Samen gehören ein Pflanzenkind (Embryo), ein Vorrat an Nährstoffen und außen die Samenschale [[lkb 50–51]]\n– Die Samenschale bildet sich aus den Hüllen der Samenanlage [[lkb 50–51]]\nVom Vorrat zur jungen Pflanze\n– Der Nährstoffvorrat baut zuerst die Wurzel, dann die Sprossachse, dann die Blätter auf, erst danach ernährt sich die Pflanze selbst durch Fotosynthese [[lkb 32–33]]\n– In einem Glas zwischen Küchenkrepp und Glaswand lässt sich die Keimung von Bohnen sichtbar machen [[lkbm 1.10]]\n– Im Klassenzimmer kann man Keimung und Wachstum direkt beobachten und dokumentieren [[lkb 33]]\nBohnen im Garten\n– Bei der Horstsaat kommen 3 bis 4 Samen, zum Beispiel Bohnen, in ein Pflanzloch [[lkb 36]]\n– Größere Samen bedeckt man im Freiland mit so viel Erde, wie sie dick sind [[lkb 35]]\n– Zu tief gesäte Keimpflanzen schaffen es nicht bis zur Oberfläche, zu flach gesäte Samen trocknen leicht aus [[lkbm 5.2]]",
+  "lernvoraussetzungen": "Die Kinder wissen meist, dass aus Samen Pflanzen wachsen, und haben vielleicht schon gesät. In einen Samen hineingesehen haben die wenigsten. Eine Lupe benutzen, einfach zeichnen und zu zweit arbeiten sind bekannt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "wissen, dass aus Samen Pflanzen wachsen",
+     "kb": "sach",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "die Wörter Wurzel, Stängel und Blatt an einer Pflanze zeigen",
+     "kb": "sach",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "mit der Lupe genau hinsehen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "eine einfache Sachzeichnung mit Beschriftung anlegen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "vorsichtig mit Kleinem umgehen und dem Partnerkind helfen",
+     "kb": "selbst",
+     "tz": [
+      1
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Im Samen ist noch nichts, die Pflanze entsteht erst in der Erde."
+    },
+    {
+     "t": "Zuerst wachsen die Blätter, weil man sie zuerst sieht."
+    },
+    {
+     "t": "Der Keimling holt von Anfang an alles, was er braucht, aus der Erde."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Wortkarten an der Bohne und Hilfekarte für die Keimreihe",
+     "art": "diff"
+    },
+    {
+     "t": "Frageblatt und Stichworte zur Aufgabe der Teile für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Embryo mit „Pflänzchen“ übersetzen und die Wörter anschreiben",
+     "art": "sprache"
+    },
+    {
+     "t": "Keimreihe zwei Wochen vorher ansetzen und ausprobieren",
+     "art": "orga"
+    },
+    {
+     "t": "Bohnen über Nacht einweichen",
+     "art": "material"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können an einer eingeweichten Feuerbohne mit der Lupe vorsichtig Samenschale, Nährstoffvorrat und das kleine Pflänzchen zeigen.",
+   "Die Schülerinnen und Schüler können nach dem Öffnen der Bohne groß und genau die aufgeklappte Bohne zeichnen, indem sie die drei Teile mit Linien beschriften.",
+   "Die Schülerinnen und Schüler können mit vier vorgekeimten Bohnen in der richtigen Reihenfolge die Stufen der Keimung ordnen, indem sie sagen, was von Stufe zu Stufe neu ist.",
+   "Die Schülerinnen und Schüler können am Beispiel der jungen Bohnenpflanze mit eigenen Worten erklären, warum der Keimling schon wachsen kann, bevor er sich selbst ernährt."
+  ]
+ },
+ "blaetter": []
+}

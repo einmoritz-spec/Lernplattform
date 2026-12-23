@@ -1,0 +1,469 @@
+{
+ "thema": "sachunterricht/fruehblueher",
+ "titel": "Wettlauf mit dem Blätterdach: Unser Frühblüher-Kalender",
+ "kurz": "Die Kinder suchen draußen Frühblüher, halten Stand und Standort fest und ordnen sie in einen Klassenkalender mit früh, mittel und spät.",
+ "klasse": "2",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Frühblüher an ihren Standorten im Schulumfeld erkunden und ihre Blütezeiten in einem Klassenkalender festhalten",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode",
+    "selbst"
+   ],
+   "quelle": {
+    "id": "th26-s-2",
+    "t": "verschiedene standortspezifische Lebensbedingungen von Tieren und Pflanzen erkunden"
+   }
+  },
+  "kinderziel": "Heute finden wir heraus, welche Frühblüher zuerst dran sind und warum sie sich vor den Blättern der Bäume beeilen.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Modell mit dem Blätterdach-Tuch",
+     "mass": "in einem Satz",
+     "inhalt": "den Unterschied zwischen dem Licht unter einem kahlen und unter einem belaubten Baum",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit den Wörtern „hell“ und „dunkel“ und Zeigen auf das Modell",
+     "erw": "mit dem Zusammenhang zwischen Blättern, Licht und Jahreszeit"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Lerngang mit dem Fundblatt",
+     "mass": "genau",
+     "inhalt": "Stand und Standort von Frühblühern",
+     "op": "festhalten"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "an zwei Pflanzen mit Fotokarte, Zeichnung und Kreuzen",
+     "erw": "an zwei Pflanzen an verschiedenen Standorten und mit einem Vergleichssatz"
+    },
+    "quelle": {
+     "id": "th26-s-2",
+     "t": "verschiedene standortspezifische Lebensbedingungen von Tieren und Pflanzen erkunden"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit den Nachschlagekarten",
+     "mass": "richtig",
+     "inhalt": "die gefundenen Frühblüher in „früh“, „mittel“ und „spät“",
+     "op": "einordnen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Farbpunkt auf der Nachschlagekarte",
+     "erw": "mit den Monatsnamen und dem Vergleich zur eigenen Beobachtung"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am fertigen Kalender",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum es für Frühblüher gut ist, vor dem Laub der Bäume zu blühen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Früh blühen ist gut, weil …“",
+     "erw": "zusätzlich mit dem Grund, warum nicht alle zur gleichen Zeit blühen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Unter dem Blätterdach",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Stellt ein Blumenbild unter einen kahlen Ast in der Vase und leuchtet von oben mit der Taschenlampe: „So ist es im März unter dem Baum.“\nHält ein grünes Tuch über den Ast: „Und so im Juni. Was ändert sich für die Blume?“\nZeigt draußen oder am Fenster auf einen Baum: „Hat er schon Blätter?“\nSchreibt an: Wer blüht wann? Sammelt Vermutungen: „Blühen alle Frühlingsblumen gleichzeitig?“",
+    "kinder": "Vergleichen: „Jetzt ist es dunkel.“\nErklären: „Die Blätter nehmen das Licht weg.“\nSchauen und antworten: „Noch nicht, nur Knospen.“\nZeigen Daumen hoch oder runter zur Vermutung und nennen einen Grund.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Ast in einer Vase, Blumenbild, Taschenlampe, grünes Tuch"
+     }
+    ],
+    "kommentar": "Das Tuch macht in Sekunden sichtbar, was draußen Wochen dauert. Die Kinder gehen mit der Frage nach dem Zeitpunkt hinaus und suchen nicht nur schöne Blumen."
+   },
+   {
+    "phase": "Forscherauftrag und Regeln",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Vormachen"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Zeigt die Fotokarten und spricht die Namen mit allen.\nKlärt drei Regeln: „Nur schauen, nichts anfassen. Nichts pflücken. Neben dem Beet bleiben.“\nZeigt am Fundblatt an der Tafel: Name, Zeichnung, ein Kreuz bei „nur Blätter“, „Knospe“ oder „Blüte“, ein Kreuz beim Standort.\nBildet 6 Vierergruppen und nennt Treffpunkt, Grenzen und Haltesignal.",
+    "kinder": "Sprechen die Namen nach.\nWiederholen die Regeln mit eigenen Worten.\nMachen am Tafelbeispiel die Kreuze vor: Knospe ist noch zu, Blüte ist offen.\nNehmen Fundblatt, Unterlage und Bleistift und ziehen sich an.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Fotokarten"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Regeln und Blatt werden drinnen geklärt, wo alle gut hören. Draußen bleibt die Zeit für das Beobachten."
+   },
+   {
+    "phase": "Lerngang: Frühblüher suchen",
+    "min": 30,
+    "soz": [
+     "ga",
+     "ea"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Erkunden",
+     "Beobachten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Geht mit der Klasse zur Fundstelle und zeigt die Grenzen.\nLässt die Gruppen suchen und zeichnen. Bleibt so stehen, dass alle Gruppen zu sehen sind.\nFragt: „Ist das schon eine Blüte oder noch eine Knospe?“ und „Was ist über der Pflanze: Baum, Strauch oder Himmel?“\nRuft nach 20 Minuten alle zusammen: An zwei Stellen „Schaut nach oben. Wie viel Himmel seht ihr?“\nLässt drinnen die Hände waschen.",
+    "kinder": "Suchen mit der Fotokarte nach Pflanzen und bleiben neben dem Beet.\nJedes Kind zeichnet zwei Pflanzen ins Fundblatt und kreuzt Stand und Standort an.\nWer früher fertig ist, sucht eine dritte Pflanzenart und zeigt sie der Gruppe.\nSchauen nach oben und vergleichen: „Hier sehe ich viel Himmel.“\nWaschen die Hände.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Fotokarten, Unterlagen, Bleistifte, Buntstifte"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Die Kinder halten fest, was heute wirklich da ist, auch Knospen und bloße Blätter. Diese Unterschiede sind der Anlass für den Kalender.",
+    "auftrag": [
+     "30 Minuten mit Weg",
+     "Sucht Frühblüher, zeichnet sie und kreuzt an.",
+     "Jedes Kind zeichnet, die Vierergruppe bleibt zusammen.",
+     "Fotokarten mit Namen",
+     "Fertig, wenn zwei Felder mit Zeichnung und Kreuzen gefüllt sind.",
+     "Ein Kind der Gruppe prüft bei jedem Kreuz die Pflanze.",
+     "Fundblatt"
+    ]
+   },
+   {
+    "phase": "Kalenderkarten gestalten",
+    "min": 14,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Gibt jeder Gruppe ein A4-Blatt als Kalenderkarte, die Nachschlagekarte ihrer Pflanze und eine Pflanze zum Malen, möglichst jede Art einmal.\nVerteilt die Aufgaben: malen, Namen schreiben, Stand von heute ankreuzen lassen, Nachschlagekarte vorlesen.\nHilft beim Lesen und fragt: „Passt die Karte zu dem, was ihr draußen gesehen habt?“",
+    "kinder": "Vergleichen ihre Fundblätter und einigen sich, was sie gesehen haben.\nMalen die Pflanze groß, schreiben Namen und „heute: Blüte“, „Knospe“ oder „nur Blätter“.\nLesen auf der Nachschlagekarte „früh“, „mittel“ oder „spät“ und kleben den passenden Farbpunkt auf.\nWer früher fertig ist, malt den Standort dazu oder löst die Sternfrage auf dem Fundblatt.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "A4-Blätter, Nachschlagekarten, Farbpunkte, Stifte"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die Gruppe muss vier Beobachtungen zu einer Aussage verbinden. Die Nachschlagekarte trennt den allgemeinen Richtwert vom eigenen Fund von heute.",
+    "auftrag": [
+     "14 Minuten",
+     "Gestaltet eure Kalenderkarte.",
+     "In der Vierergruppe mit festen Aufgaben",
+     "Nachschlagekarte, Fundblätter, Fotokarte",
+     "Fertig, wenn Bild, Name, Stand von heute und Farbpunkt da sind.",
+     "Ein Kind liest die Karte vor, die anderen vergleichen.",
+     "Kalenderkarte"
+    ]
+   },
+   {
+    "phase": "Kalender zusammensetzen",
+    "min": 20,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Tafelbild entwickeln",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     1,
+     3,
+     4
+    ],
+    "lehrer": "Zeigt drei Felder an der Tafel: früh (Februar und März), mittel (März und April), spät (April und Mai).\nLässt jede Gruppe ihre Karte vorstellen und einhängen: „Wir haben gesehen … Im Kalender hängt sie bei …“\nFragt: „Warum ist eine Pflanze noch zu, eine andere schon offen?“\nHolt Ast und Tuch zurück und legt es über das Feld „spät“: „Was haben die Frühen den Späten voraus?“\nFragt: „Was wäre, wenn alle gleichzeitig blühten?“ Erst zu zweit, dann in der Klasse. Ergänzt: Es gäbe Gedränge um Licht, Wasser, Nahrung im Boden und Insekten.",
+    "kinder": "Lesen die drei Felder mit.\nStellen vor und hängen die Karte ein.\nVermuten: „Sie ist erst später dran.“\nErklären: „Die Frühen bekommen viel Licht, bevor die Blätter da sind.“\nÜberlegen zu zweit: „Dann wird es eng, und die Bienen schaffen nicht alle.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Kalenderkarten, drei Felder an der Tafel, Magnete, Ast und Tuch"
+     }
+    ],
+    "kommentar": "Im Kalender sehen die Kinder das Nacheinander auf einen Blick. Die Spätblüher stehen auch in Gärten in der Sonne; deshalb wird das Blätterdach ausdrücklich auf den Laubwald bezogen, wo viele Frühblüher daheim sind."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl",
+     "ea"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Exit-Ticket"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Kommt auf die Vermutung zurück: „Blühen alle gleichzeitig? Was sagt ihr jetzt?“\nGibt jedem Kind einen Zettel: „Was ist in zwei Wochen anders? Male oder schreibe eine Vermutung.“\nTrägt den Termin zum Nachsehen in den Klassenkalender ein und sammelt die Zettel ein.\nLässt drei Kinder ihre Vermutung nennen.",
+    "kinder": "Antworten: „Nein, nacheinander.“\nMalen oder schreiben, etwa: „Die Knospe ist offen.“\nSehen zu, wie der Termin eingetragen wird, und geben den Zettel ab.\nErzählen ihre Vermutung.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "kleine Zettel, Klassenkalender"
+     }
+    ],
+    "kommentar": "Die neue Vermutung gibt dem Nachsehen einen Zweck. So wird aus einem Ausflug eine Beobachtung über Wochen."
+   }
+  ],
+  "material": "Fundblatt „Mein Frühblüher-Fund“ für jedes Kind (24), Schreibunterlagen, Bleistifte, Buntstifte\nEinstieg: Vase mit kahlem Ast, Bild einer Blume, Taschenlampe, grünes Tuch\nFotokarten je Gruppe: Fotos der Pflanzen, die beim Vorbesuch wirklich da sind, mit Namen, zum Beispiel Schneeglöckchen, Winterling, Krokus, Narzisse, Tulpe (auch nur mit Blättern)\nNachschlagekarten, je Gruppe eine, mit diesem Text:\n– „Schneeglöckchen: früh. Es blüht etwa im Februar und März.“ (roter Punkt)\n– „Winterling: früh. Er blüht etwa im Februar und März.“ (roter Punkt)\n– „Krokus (Elfenkrokus): mittel. Er blüht etwa im März und April.“ (gelber Punkt)\n– „Gelbe Narzisse: mittel. Sie blüht etwa im März und April.“ (gelber Punkt)\n– „Tulpe: spät. Sie blüht etwa im April und Mai.“ (blauer Punkt)\n– Für die sechste Gruppe eine zweite Karte zur häufigsten Art\nFarbpunkte rot, gelb, blau; 6 A4-Blätter; Tafelfelder „früh: Februar und März“, „mittel: März und April“, „spät: April und Mai“; Magnete\n24 kleine Zettel, Klassenkalender",
+  "notizen": "Didaktischer Schwerpunkt\n– Nicht das Speicherorgan, sondern der Zeitpunkt: nacheinander blühen und das Licht vor dem Laub nutzen.\n– Die Monatsangaben sind Richtwerte. Weicht der Fund ab, ist das kein Fehler, sondern ein Gesprächsanlass: Das Wetter spielt mit.\nVorbereitung\n– Zeitpunkt: Ende Februar bis März, solange die Bäume kahl sind.\n– Fundstelle kurz vorher abgehen, fotografieren, Karten an die Funde anpassen. Für eine andere Art den Zeitraum nachschlagen.\n– Gibt es kaum Frühblüher: Park in der Nähe wählen oder Pflanzschalen an zwei Stellen aufstellen (unter einem Baum, im Freien).\n– Begleitperson anfragen.\nFundblatt\n– Name aus den Fotokarten abschreiben. Wer das noch nicht schafft, schreibt den ersten Buchstaben.\n– Sternaufgabe für Schnelle drinnen oder beim Kartenmalen: unter dem Baum und im Freien vergleichen. Finden die Kinder keinen Unterschied, schreiben sie genau das.\nTafelbild\n– Überschrift: Wer blüht wann?\n– Drei Felder früh, mittel, spät mit den Kalenderkarten\n– Satz darunter: Frühblüher blühen nacheinander. Viele nutzen das Licht, bevor die Bäume Laub haben.\nDifferenzierung\n– Basis: Fotokarte zum Abgleichen, Name mit Hilfe, Farbpunkt von der Nachschlagekarte, Satzanfang beim Erklären.\n– Erweitert: Pflanzen an zwei Standorten, Sternfrage auf dem Fundblatt, liest die Nachschlagekarte vor und nennt die Monate.\n– Alle zeichnen selbst und suchen mit.\nSicherheit\n– Manche Frühblüher sind giftig, zum Beispiel Narzisse und Maiglöckchen: nichts anfassen, nichts in den Mund, danach Hände waschen.\n– Wild wachsende Märzenbecher und Leberblümchen sind geschützt. Überhaupt wird nichts gepflückt oder ausgegraben.\n– Aufsicht: Alle Gruppen in Sichtweite, Treffpunkt und Haltesignal vorher üben.\nWenn die Zeit knapp wird\n– Draußen nur eine Pflanze zeichnen. Die Karte zum Nachsehen bleibt, die Zettel entfallen und die Vermutungen werden mündlich gesammelt.",
+  "sachanalyse": "Blütezeiten\n– Wann ein Frühblüher blüht, hängt von Witterung, Temperatur und Sonne ab; Monatsangaben sind nur grobe Richtwerte [[bgbm 1]]\n– Nach milden Wintern blühen die ersten schon im Januar, nach langen erst im April; erste und mittlere können gleichzeitig blühen [[bgbm 1]]\n– Zu den ersten (etwa Februar und März) zählen Schneeglöckchen, Winterling und Märzenbecher [[bgbm 2]]\n– Zu den mittleren (etwa März und April) zählen Buschwindröschen, Scharbockskraut, Gelbe Narzisse und Elfenkrokus [[bgbm 2]]\n– Zu den späten (etwa April und Mai) zählen Tulpe, Bärlauch und Maiglöckchen [[bgbm 2]]\nLicht und Nacheinander\n– Im Laubwald erreicht im frühen Frühjahr noch viel Sonnenlicht den Boden, weil Bäume und Sträucher ihr Laub später entfalten [[bgbm 6]]\n– Unter dem vollen Laubdach ist es zum Wachsen viel zu dunkel [[bgbm 6]]\n– Blühten alle gleichzeitig, stünden sie in starker Konkurrenz um Licht, Nährstoffe, Wasser und Bestäuber; deshalb gibt es frühe, mittlere und späte Arten [[bgbm 7]]\nUnterwegs mit der Klasse\n– Vorher besprechen: keine Pflanzenteile entnehmen, keine Giftpflanzen berühren, Beete und Wiesenflächen nicht betreten [[bgbm 4–5]]\n– Die Aufsichtspflicht bleibt bei der Lehrkraft, auch wenn Kleingruppen selbstständig unterwegs sind [[bgbm 4]]\n– Wild lebende Pflanzen besonders geschützter Arten darf man weder pflücken noch ausgraben [[bnatsg44]]",
+  "lernvoraussetzungen": "Die Kinder können Bäume, Sträucher und Blumen unterscheiden und kennen die vier Jahreszeiten. Kurze Sätze lesen sie mit unterschiedlicher Sicherheit. Gruppenarbeit und Regeln für Wege außerhalb des Klassenraums sind bekannt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Baum, Strauch und Blume unterscheiden",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "eine Pflanze nach der Natur einfach zeichnen",
+     "kb": "methode",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "sich draußen an verabredete Regeln und Grenzen halten",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Alle Frühlingsblumen blühen zur gleichen Zeit."
+    },
+    {
+     "t": "Blumen blühen früh, weil es ihnen dann schon warm genug ist; das Licht spielt keine Rolle."
+    },
+    {
+     "t": "Eine Pflanze ohne Blüte ist keine Frühblume oder ist kaputt."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Fotokarten und Farbpunkte als Lese- und Bestimmungshilfe",
+     "art": "diff"
+    },
+    {
+     "t": "Sternfrage zum Standortvergleich für Schnelle",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter Knospe, Blüte, früh, mittel, spät mit Zeichen an der Tafel",
+     "art": "sprache"
+    },
+    {
+     "t": "Fundstelle vorher abgehen und Karten anpassen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann am Modell mit dem Blätterdach-Tuch in einem Satz den Unterschied zwischen dem Licht unter einem kahlen und unter einem belaubten Baum beschreiben.",
+   "Der Schüler kann beim Lerngang mit dem Fundblatt genau Stand und Standort von Frühblühern festhalten.",
+   "Der Schüler kann mit den Nachschlagekarten richtig die gefundenen Frühblüher in „früh“, „mittel“ und „spät“ einordnen.",
+   "Der Schüler kann am fertigen Kalender mit eigenen Worten erklären, warum es für Frühblüher gut ist, vor dem Laub der Bäume zu blühen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Mein Frühblüher-Fund",
+   "s": {
+    "titel": "Mein Frühblüher-Fund",
+    "groesse": 15,
+    "lin": "2"
+   },
+   "bs": [
+    {
+     "zellen": [
+      [
+       "Pflanze 1 heißt:",
+       "Pflanze 2 heißt:"
+      ],
+      [
+       "",
+       ""
+      ]
+     ],
+     "zl": 2,
+     "sp": 2,
+     "kopf": true,
+     "zh": 12,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "text": "Zeichne, was du siehst.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "zellen": [
+      [
+       "",
+       ""
+      ]
+     ],
+     "zl": 1,
+     "sp": 2,
+     "kopf": false,
+     "zh": 48,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "text": "Ich sehe:",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "zellen": [
+      [
+       "☐ nur Blätter\n☐ Knospe\n☐ Blüte",
+       "☐ nur Blätter\n☐ Knospe\n☐ Blüte"
+      ]
+     ],
+     "zl": 1,
+     "sp": 2,
+     "kopf": false,
+     "zh": 0,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "text": "Sie steht:",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "zellen": [
+      [
+       "☐ unter einem Baum\n☐ unter einem Strauch\n☐ im Freien",
+       "☐ unter einem Baum\n☐ unter einem Strauch\n☐ im Freien"
+      ]
+     ],
+     "zl": 1,
+     "sp": 2,
+     "kopf": false,
+     "zh": 0,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Vergleiche: unter einem Baum und im Freien. Was fällt dir auf?",
+     "loesung": "Zum Beispiel: Unter dem kahlen Baum blühen schon Blumen. Es kommt noch viel Licht hin.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

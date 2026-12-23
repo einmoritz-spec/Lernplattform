@@ -1,0 +1,444 @@
+{
+ "thema": "sachunterricht/deutschland",
+ "titel": "Flach im Norden, hoch im Süden: Wir kneten Deutschland",
+ "kurz": "Die Kinder bauen ein Knetmodell der Landschaften, legen Flüsse als Wollfäden und erklären, warum sie in verschiedene Meere münden.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Höhen und Flüsse Deutschlands an Karte und selbst gebautem Modell erkunden und deuten",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-17",
+    "t": "Pläne, Skizzen und einfache Modelle (z. B. von Klassenraum, Schule oder Schulgelände) erstellen und deuten,"
+   }
+  },
+  "kinderziel": "Heute bauen wir Deutschland und finden heraus, wohin das Wasser fließt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Hilfe einer Höhenkarte",
+     "mass": "richtig",
+     "inhalt": "den Farben Grün, Gelb und Braun die passende Höhe",
+     "op": "zuordnen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit der Farbtafel „grün tief, gelb höher, braun hoch“",
+     "erw": "mit dem Vergleich der Höhen von Zugspitze, Feldberg und Brocken"
+    },
+    "quelle": {
+     "id": "th26-s-17",
+     "t": "Aufbau und Nutzen verschiedener (digitaler und analoger) Karten verstehen und vergleichen,"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in der Vierergruppe mit Knete und Höhenstäbchen",
+     "mass": "in der richtigen Höhenfolge",
+     "inhalt": "ein Landschaftsmodell von Deutschland",
+     "op": "bauen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit der Farbschablone, auf der die drei Höhenbereiche eingezeichnet sind",
+     "erw": "allein mit der Höhenkarte und mit einer begründeten Verbesserung nach dem Kartenvergleich"
+    },
+    "quelle": {
+     "id": "th26-s-17",
+     "t": "Pläne, Skizzen und einfache Modelle (z. B. von Klassenraum, Schule oder Schulgelände) erstellen und deuten,"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am eigenen Modell mit einem Wollfaden",
+     "mass": "richtig",
+     "inhalt": "den Lauf eines großen Flusses bis zu seinem Meer",
+     "op": "zeigen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit der Flusskarte zu Rhein oder Elbe mit Start, Ziel und zwei Städten",
+     "erw": "mit den Karten zu Donau und Oder und ohne eingezeichneten Verlauf"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Beispiel von Rhein und Donau",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum die Flüsse in verschiedene Meere münden"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satz „Wasser fließt bergab, darum …“",
+     "erw": "mit dem Vergleich beider Flüsse und der Zurückweisung der Idee, der Wind treibe sie an"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Fühlen und vermuten",
+    "min": 10,
+    "soz": [
+     "kl",
+     "ga"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [],
+    "lehrer": "Gibt jedem Paar eine Fühlkarte: ein Feld glattes Papier, ein Feld Wellpappe, ein Feld mit dick zerknülltem Papier. Ein Kind fühlt mit geschlossenen Augen, dann wird getauscht.\nFragt: „Stellt euch vor, ein Riese streicht mit der Hand über Deutschland. Wo fühlt er glatt, wo hügelig, wo sehr hoch?“\nHängt eine leere Umrisskarte auf und lässt drei Kinder ihre Vermutung mit den Wörtern „flach“, „hügelig“, „hoch“ anheften.\nNennt die Leitfrage: „Wo ist Deutschland hoch, und wohin fließt das Wasser?“",
+    "kinder": "Fühlen die drei Felder und benennen sie: glatt, wellig, hoch und zackig.\nVermuten, zum Beispiel „Am Meer ist es flach“ oder „Unten sind die Alpen“.\nHeften die Wortkarten an und sagen, woher sie das wissen, etwa aus dem Urlaub.\nSprechen die Leitfrage nach.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "12 Fühlkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "große Umrisskarte mit den Wortkarten „flach“, „hügelig“, „hoch“"
+     }
+    ],
+    "kommentar": "Die Hand erlebt den Unterschied, den die Karte nur mit Farben zeigt. Die angehefteten Vermutungen bleiben hängen und werden am Ende überprüft."
+   },
+   {
+    "phase": "Farben lesen",
+    "min": 10,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Vormachen",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zeigt eine Höhenkarte (Atlas oder Wandkarte) und fragt: „Ist Grün hier eine Wiese?“\nKlärt an der Legende: Grün ist Tiefland, Gelb und Braun sind Hügelland und Gebirge, Blau ist Meer.\nLässt Paare im Atlas je eine grüne, eine gelbe und eine braune Stelle suchen.\nZeigt die Höhentafel (Notizen) und fragt: „Welcher Berg braucht den höchsten Turm?“ Stellt die Stäbchen 4, 2 und 1½ cm nebeneinander.",
+    "kinder": "Überlegen und antworten, etwa „Ich dachte, da wächst Gras“.\nLesen die Legende mit dem Finger ab.\nZeigen sich gegenseitig die Stellen und nennen die Lage: im Norden, in der Mitte, im Süden.\nOrdnen: Zugspitze, Feldberg, Brocken.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Atlanten, je Paar einer"
+     },
+     {
+      "typ": "frei",
+      "name": "Höhentafel, 3 Höhenstäbchen"
+     }
+    ],
+    "kommentar": "Vor dem Bauen muss klar sein, dass die Kartenfarbe eine Höhe meint und keine Bepflanzung. Die Stäbchen übersetzen Meterzahlen in etwas, das man vergleichen kann."
+   },
+   {
+    "phase": "Landschaft kneten",
+    "min": 24,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Lernwerkstatt"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Verteilt je Gruppe Umrissblatt, Knete, Höhenkarte, Höhenstäbchen und Schablone (Basis).\nErklärt die Regel: „Tiefland bleibt flach: Ihr malt es nur grün. Geknetet wird ab Gelb.“\nTeilt ein: zwei Kinder formen die Alpen und das Alpenvorland, zwei die Mittelgebirge. Wer zuerst fertig ist, malt das Tiefland und das Meer.\nFragt beim Herumgehen: „Ist dein Feldberg höher oder niedriger als die Zugspitze? Miss mit dem Stäbchen.“\nAchtet darauf, dass zwischen den Bergen Lücken bleiben, durch die später die Flussfäden passen.",
+    "kinder": "Legen das Blatt so, dass Norden oben ist.\nMalen und kneten nach Karte oder Schablone.\nFormen die Alpen als breite, hohe Kette am Südrand, davor eine dünne, zur Donau hin flacher werdende Schicht.\nSetzen die Mittelgebirge als einzelne Höhenzüge in die Mitte und in den Südwesten und Südosten.\nPrüfen mit den Stäbchen und bessern nach.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe Umrissblatt, etwa 500 g Knete, Höhenkarte, 3 Höhenstäbchen, Buntstifte"
+     },
+     {
+      "typ": "frei",
+      "name": "4 bis 6 Farbschablonen"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Beim Formen muss jede Höhe entschieden werden. Dass das Tiefland nichts aufträgt, macht den Gegensatz zwischen Nord und Süd sichtbar und spart Knete.",
+    "auftrag": [
+     "24 Minuten",
+     "Baut Deutschland so, dass man Flachland und Berge fühlen kann.",
+     "In der Vierergruppe: zwei für den Süden, zwei für die Mitte",
+     "Höhenkarte, Höhenstäbchen, Farbschablone",
+     "Fertig, wenn Alpen, Alpenvorland und Mittelgebirge stehen und das Tiefland gemalt ist.",
+     "Fühlt mit geschlossenen Augen von Norden nach Süden: Geht es aufwärts?",
+     "Knetmodell"
+    ]
+   },
+   {
+    "phase": "Bewegungspause",
+    "min": 4,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [],
+    "lehrer": "Sagt Orte an: „Küste!“ (flach in die Hocke), „Mittelgebirge!“ (halb aufrichten), „Alpen!“ (auf Zehenspitzen, Arme hoch).\nSchließt mit: „Ein Wassertropfen rollt von den Alpen bis ganz nach unten.“",
+    "kinder": "Zeigen die Höhen mit dem ganzen Körper.\nSinken langsam von oben nach unten.",
+    "medien": [],
+    "kommentar": "Die Pause wiederholt die Höhenfolge und bereitet den Gedanken vor, dass Wasser abwärts fließt."
+   },
+   {
+    "phase": "Flüsse legen",
+    "min": 16,
+    "soz": [
+     "kl",
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch",
+     "Erkunden"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Lässt Wasser aus der Pipette auf ein schräg gestelltes Backblech tropfen und pustet leicht dagegen. Fragt: „Wer bestimmt, wohin der Tropfen läuft?“\nVerteilt je Kind einen blauen Wollfaden und eine Flusskarte: Rhein, Elbe, Donau (Basis oder Erweitert laut Notizen) und Oder.\nSagt: „Legt vom Start zum Ziel. Euer Fluss darf nie auf einen Berg hinauf.“\nFragt an den Tischen: „Rhein und Donau starten beide im Süden. Warum treffen sie nicht dasselbe Meer?“",
+    "kinder": "Beobachten: Der Tropfen läuft zur tiefen Seite, auch wenn leicht gepustet wird.\nLegen den Faden, fahren mit dem Finger nach und schieben ihn um Berge herum.\nErklären etwa: „Beim Rhein wird es nach Norden tiefer, bei der Donau nach Osten.“\nKleben ein Fähnchen mit dem Flussnamen an das Ziel und eines an den eigenen Wohnort.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Backblech, Buch als Unterlage, Pipette, Tuch"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe 4 Wollfäden, 4 Flusskarten, Fähnchen aus Zahnstochern und Klebezettel"
+     }
+    ],
+    "kommentar": "Der Tropfenversuch setzt der verbreiteten Erklärung durch den Wind eine Beobachtung entgegen [[schubert18 149–150]]. Jedes Kind verantwortet einen Fluss und muss Gefälle und Ziel zusammenbringen.",
+    "auftrag": [
+     "12 Minuten",
+     "Lege deinen Fluss vom Start bis zum Meer und stecke ein Fähnchen ans Ziel.",
+     "Jedes Kind ein Fluss, die Gruppe prüft",
+     "Flusskarte, Höhenkarte, eigenes Modell",
+     "Fertig, wenn vier Fäden liegen und jeder ein Fähnchen hat.",
+     "Ein anderes Kind fährt mit dem Finger nach: Geht es nirgends bergauf?",
+     "Flussfäden"
+    ]
+   },
+   {
+    "phase": "Modell und Karte vergleichen",
+    "min": 10,
+    "soz": [
+     "ga"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Galeriegang"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Schickt die Gruppen im Uhrzeigersinn zum nächsten Modell, die Höhenkarte nehmen sie mit.\nGibt zwei Prüffragen: „Stimmt die Höhenfolge? Kommt jeder Fluss ohne Bergauf ans Ziel?“\nLässt je Gruppe einen Klebezettel hinlegen: „Gelungen ist …“ oder „Prüft noch …“.\nGibt drei Minuten, um am eigenen Modell eine Stelle zu verbessern.",
+    "kinder": "Vergleichen Modell und Karte und fahren die Fäden nach.\nSchreiben einen Zettel, etwa „Der Harz fehlt“.\nLesen den Zettel am eigenen Tisch, ändern eine Stelle und sagen, warum.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Klebezettel"
+     },
+     {
+      "typ": "frei",
+      "name": "die 6 Modelle"
+     }
+    ],
+    "kommentar": "Fremde Modelle schärfen den Blick für die Höhenfolge. Die Nachbesserung zeigt, dass ein Modell an der Karte geprüft und verändert wird.",
+    "auftrag": [
+     "10 Minuten",
+     "Prüft ein fremdes Modell und bessert eures an einer Stelle nach.",
+     "In der Gruppe",
+     "Höhenkarte, zwei Prüffragen",
+     "Fertig, wenn ein Zettel geschrieben und eine Stelle geändert ist.",
+     "Vergleicht noch einmal mit der Höhenkarte.",
+     "Klebezettel und Modell"
+    ]
+   },
+   {
+    "phase": "Merkbild sichern",
+    "min": 8,
+    "soz": [
+     "kl",
+     "ea"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Tafelbild entwickeln",
+     "Hefteintrag"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Stellt ein gelungenes Modell in die Mitte und zeichnet daneben den Schnitt von Norden nach Süden an die Tafel.\nFragt: „Wohin fließen Rhein und Elbe? Wohin die Donau? Warum?“\nLässt Schnitt und zwei Sätze ins Heft übertragen.",
+    "kinder": "Zeigen am Modell die Flüsse und nennen Nordsee und Schwarzes Meer.\nBegründen: „Das Wasser läuft dorthin, wo es tiefer ist.“\nZeichnen den Schnitt und schreiben die Sätze.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel"
+     },
+     {
+      "typ": "frei",
+      "name": "Hefte"
+     }
+    ],
+    "kommentar": "Der Schnitt von der Seite ergänzt die Draufsicht der Karte und hält die eine Einsicht fest.",
+    "auftrag": [
+     "5 Minuten",
+     "Zeichne die Höhen von Norden nach Süden und schreibe zwei Sätze dazu.",
+     "Allein",
+     "Tafelbild, Satzanfang",
+     "Fertig, wenn Zeichnung und Sätze im Heft stehen.",
+     "Vergleiche mit dem Nachbarkind.",
+     "Hefteintrag"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Geht zu den Vermutungen vom Anfang: „Welche Karte darf hängen bleiben, welche muss umziehen?“\nHält das Stäbchen der Zugspitze hoch und sagt: „Die Zugspitze ist knapp 3 Kilometer hoch, unser Blatt zeigt 876 Kilometer. Was stimmt an unserem Modell nicht?“\nLöst auf: In echt wäre die Zugspitze auf dem Blatt nur etwa 1 Millimeter hoch.\nDaumenprobe: „Ich kann erklären, warum die Donau nicht in die Nordsee fließt.“",
+    "kinder": "Hängen Karten um und begründen.\nVermuten: „Unsere Berge sind viel zu hoch.“\nZeigen mit zwei Fingern 1 Millimeter und staunen.\nZeigen den Daumen; ein Kind erklärt am Modell.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Umrisskarte vom Einstieg"
+     },
+     {
+      "typ": "frei",
+      "name": "ein Modell, Lineal"
+     }
+    ],
+    "kommentar": "Die Frage nach dem Fehler im Modell zeigt, dass ein Modell etwas absichtlich übertreibt, damit man es sehen kann."
+   }
+  ],
+  "material": "Je Gruppe (6 Gruppen): 1 Umrissblatt A3, etwa 500 g Knete oder fester Salzteig in Braun und Gelb, 1 Höhenkarte oder Atlas, 3 Höhenstäbchen (Strohhalmstücke 4 cm, 2 cm, 1½ cm), Buntstifte, 4 blaue Wollfäden (etwa 45 cm), 4 Flusskarten, Zahnstocher und Klebezettel für Fähnchen\n12 Fühlkarten, eine je Paar (Karton A5 mit glattem Papier, Wellpappe, zerknülltem Papier)\n4 bis 6 Farbschablonen (Basis): Kopie des Umrisses, Norden grün, Mitte mit gelben Flecken, Südrand braun\nLehrkraft: Höhenkarte zum Zeigen, große Umrisskarte mit Wortkarten „flach“, „hügelig“, „hoch“, Atlanten je Paar, Backblech, Buch, Pipette, Wasser, Tuch, Höhentafel\nUmrissblatt: Deutschland aus dem Atlas übertragen, 1 cm für 25 km, also etwa 35 cm hoch und 26 cm breit. Mit Bleistift die Lage von Brocken, Fichtelberg, Wasserkuppe, Großem Arber, Feldberg und Zugspitze markieren, dazu je Fluss einen Startpunkt und einen Zielpfeil.\nFlusskarten: Rhein (Basis): „Start beim Bodensee. Vorbei an Mainz und Köln. Ziel: die Grenze zu den Niederlanden. Dahinter mündet er in die Nordsee.“ Elbe (Basis): „Start an der Grenze zu Tschechien. Vorbei an Dresden und Hamburg. Ziel: Nordsee.“ Donau (Erweitert): „Start im Schwarzwald. Verlasse Deutschland bei Passau Richtung Schwarzes Meer. Warum nicht zur Nordsee?“ Oder (Erweitert): „Suche die Oder am Ostrand. In welches Meer fließt sie?“\nVorher ausprobieren: Der Tropfen muss auf dem schrägen Blech auch bei leichtem Pusten abwärts laufen.",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Deutschland ist im Norden tief und im Süden hoch, und Wasser fließt dorthin, wo es tiefer wird.\n– Bundesländer und Hauptstädte sind nicht Thema.\n– Das Südwestdeutsche Stufenland wird beim Kneten zum Mittelgebirge gezählt. Gesprochen wird von Tiefland, Mittelgebirge, Alpenvorland, Alpen.\n\nHöhentafel\n– 1 cm Stäbchen steht für etwa 750 m Höhe.\n– Zugspitze 2 962 m: 4 cm. Feldberg 1 493 m und Großer Arber 1 456 m: 2 cm.\n– Fichtelberg 1 215 m und Brocken 1 142 m: 1½ cm. Wasserkuppe 950 m: etwas niedriger als 1½ cm.\n– Alpenvorland: etwa 1 cm an den Alpen, zur Donau hin ½ cm.\n\nFlüsse und Lösungen\n– Rhein und Elbe: Nordsee, das Land wird nach Norden tiefer.\n– Donau: Sie fließt in ihrem Tal nach Osten, dorthin wird es tiefer; am Ende liegt das Schwarze Meer.\n– Oder: Ostsee. Die Städte auf den Karten im Atlas zeigen lassen.\n– Gruppen zu viert: je ein Kind Rhein, Elbe, Donau, Oder. Bei 23 oder 25 Kindern übernimmt ein Kind zwei Fäden oder zwei teilen sich einen.\n\nTafelbild\n– Überschrift: Hoch im Süden, flach im Norden\n– Schnitt von links (Norden) nach rechts (Süden): Meer, Tiefland, Mittelgebirge, Alpenvorland, Alpen\n– „Rhein und Elbe fließen in die Nordsee.“\n– „Die Donau fließt nach Osten zum Schwarzen Meer.“\n\nDifferenzierung\n– Basis: Farbschablone beim Kneten, Flusskarte Rhein oder Elbe, Satzanfang „Wasser fließt bergab, darum …“.\n– Erweitert: nur Höhenkarte, Flusskarte Donau oder Oder, begründet die Verbesserung am Modell und erklärt, warum nicht der Wind die Flüsse antreibt.\n– Schnelle Gruppen: Weser oder Main mit einem weiteren Faden suchen (Weser zur Nordsee, Main zum Rhein).\n\nSicherheit\n– Zahnstocher nur als Fähnchen verwenden, stumpfe Spitze nach oben.\n– Bei Salzteig: nicht probieren. Nach dem Kneten Hände waschen, verschüttetes Wasser aufwischen.\n\nWenn die Zeit knapp wird\n– Nur Rhein, Elbe und Donau legen.\n– Beim Vergleich nur ein Nachbarmodell prüfen, den Hefteintrag auf die Zeichnung mit einem Satz kürzen.",
+  "sachanalyse": "Höhen und Landschaften\n– Von der Küste bis zu den Alpen lassen sich fünf Großlandschaften unterscheiden: Norddeutsches Tiefland mit Küsten, Mittelgebirge, Südwestdeutsches Mittelgebirgs- und Stufenland, Alpenvorland und Alpen [[bfngl]] [[tudland]]\n– Der Norden ist flach, im Süden liegen mit den Alpen hohe Berge [[hlld]]\n– Höchster Berg ist die Zugspitze (2 962 m), Feldberg (1 493 m) und Brocken (1 142 m) sind niedriger [[dsberg]]\n– Auf physischen Karten steht Grün für Tiefland, Gelb und Braun für Hügelland und Gebirge, Blau für Meer [[spekthoehe]]\n– Von Norden nach Süden misst Deutschland 876 km, von Westen nach Osten 640 km [[tudland]]\n\nFlüsse\n– Rhein, Ems, Weser und Elbe münden in die Nordsee, die Oder fließt in die Ostsee, die Donau entwässert zum Schwarzen Meer [[ubafl]]\n– Große Flüsse sind Rhein, Elbe und Donau: Innerhalb Deutschlands sind sie 865 km, 700 km und 647 km lang, Stand 2007 [[dsflu]]\n\nVorstellungen der Kinder\n– Als Ursache des Fließens nennen viele den Wind und wenige das Gefälle, manche lassen Flüsse vom Meer ins Land fließen (Studie in England, Klasse 5) [[schubert18 149–150]]\n– Berge zeichnen Kinder sehr häufig steil und spitz, wie Gebirge entstehen, kann die Mehrheit nicht erklären [[schubert18 148]]",
+  "lernvoraussetzungen": "Die Kinder kennen aus Urlaub und Alltag Berge, Meer und Flüsse und wissen, dass eine Karte einen Raum von oben zeigt. Höhenfarben und Gefälle sind für viele noch neu. Arbeit in Vierergruppen ist bekannt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "auf einer Karte oben als Norden und unten als Süden deuten",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "mit Knete Formen aufbauen und Höhen vergleichen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "in der Gruppe Aufgaben teilen",
+     "kb": "selbst",
+     "tz": [
+      2,
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Grün auf der Karte bedeutet Wiese oder Wald.",
+     "b": [
+      "spekthoehe",
+      ""
+     ]
+    },
+    {
+     "t": "Flüsse werden vom Wind angetrieben.",
+     "b": [
+      "schubert18",
+      "149–150"
+     ]
+    },
+    {
+     "t": "Im Süden ist auf der Karte unten, also muss es dort tiefer sein."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Farbschablone für Kinder, denen die Höhenkarte zu voll ist",
+     "art": "diff"
+    },
+    {
+     "t": "Donau- und Oder-Karte sowie ein fünfter Faden für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter flach, hügelig, hoch, Quelle, Mündung mit Zeichen an der Tafel",
+     "art": "sprache"
+    },
+    {
+     "t": "Umrissblätter vorzeichnen und Knete vorher weich kneten",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann mit Hilfe einer Höhenkarte richtig den Farben Grün, Gelb und Braun die passende Höhe zuordnen.",
+   "Der Schüler kann in der Vierergruppe mit Knete und Höhenstäbchen in der richtigen Höhenfolge ein Landschaftsmodell von Deutschland bauen.",
+   "Der Schüler kann am eigenen Modell mit einem Wollfaden richtig den Lauf eines großen Flusses bis zu seinem Meer zeigen.",
+   "Der Schüler kann am Beispiel von Rhein und Donau mit eigenen Worten begründen, warum die Flüsse in verschiedene Meere münden."
+  ]
+ },
+ "blaetter": []
+}

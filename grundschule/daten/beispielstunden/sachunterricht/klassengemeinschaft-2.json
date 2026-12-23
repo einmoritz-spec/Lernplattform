@@ -1,0 +1,302 @@
+{
+ "thema": "sachunterricht/klassengemeinschaft",
+ "titel": "Giraffe Gisa hört zu: Streit ohne „Du bist schuld“",
+ "kurz": "Die Kinder spielen mit Puppen einen erfundenen Streit und üben vier Schritte: sehen, fühlen, brauchen, bitten.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Eigene Gefühle und Bedürfnisse in Gesprächen angemessen vertreten und in einem erfundenen Streit eine Bitte aussprechen",
+  "grobMeta": {
+   "th": [
+    "selbst",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th26-s-22",
+    "t": "eigene Bedürfnisse, Interessen und Rechte in Gesprächen angemessen vertreten,"
+   }
+  },
+  "kinderziel": "Heute lernen wir, im Streit zu sagen, was wir möchten, ohne zu schimpfen.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an den vier Bodenbildern",
+     "mass": "in der richtigen Reihenfolge",
+     "inhalt": "zu jedem Bild einen passenden Satz",
+     "op": "nachsprechen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "zu Herz und Mund",
+     "erw": "zu allen vier Bildern mit eigenen Wörtern"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "im Puppenspiel mit dem Bildstreifen",
+     "mass": "ohne Schimpfwörter",
+     "inhalt": "zu einem erfundenen Streit Gefühl und Bitte",
+     "op": "aussprechen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit zwei Feldern und einem Gefühlsgesicht",
+     "erw": "in allen vier Schritten"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "nach einem Nein der anderen Puppe",
+     "mass": "freundlich",
+     "inhalt": "gemeinsam mit dem Partnerkind einen zweiten Vorschlag",
+     "op": "finden"
+    },
+    "th": [
+     "sozial",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit Hilfe der Tauschkarte „erst du, dann ich“ oder „zusammen“",
+     "erw": "mit einer neuen, eigenen Bitte, die beiden passt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Vorspielen der Paare",
+     "mass": "mit den Fingern",
+     "inhalt": "die gehörten Schritte",
+     "op": "anzeigen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "für Gefühl und Bitte",
+     "erw": "für alle vier Schritte mit dem passenden Bild"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Puppenstreit am Fenster",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vormachen",
+     "Kreisgespräch"
+    ],
+    "tz": [],
+    "lehrer": "Spielt mit zwei Handpuppen Bodo (Bär) und Mimi (Maus) den Streit am Fenster (Text in den Notizen).\nSagt vorher: „Ruft Stopp und hebt die Hand, wenn ein Satz alles schlimmer macht.“\nHält bei jedem Stopp an und fragt: „Wie geht es der anderen Puppe jetzt?“\nHolt Gisa dazu: „Gisa sagt nicht, wer recht hat. Sie hört zu und fragt. Heute lernt ihr ihre vier Schritte.“",
+    "kinder": "Hören und sehen zu.\nRufen „Stopp“ bei Sätzen wie „Du bist blöd!“ oder „Immer du!“.\nSagen: „Mimi ist jetzt traurig.“ „Bodo wird wütend.“\nBegrüßen Gisa.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "zwei Handpuppen Bär und Maus, eine Handpuppe Giraffe (ersatzweise Figuren aus Pappe am Stab)"
+     }
+    ],
+    "kommentar": "Am Streit zweier Puppen wird sichtbar, was Vorwürfe auslösen, ohne dass ein Kind der Klasse gemeint ist. Gisa ist Zuhörerin und keine Richterin."
+   },
+   {
+    "phase": "Vier Bilder auf dem Boden",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt nacheinander die vier Bilder auf den Boden: Auge, Herz, leere Hände, sprechender Mund mit Fragezeichen.\nStellt sich mit Mimi auf das Auge: „Ich sehe: Du sitzt am Fenster.“ Fragt: „Hat Mimi geschimpft?“\nAuf dem Herz: „Ich bin traurig.“\nAuf den leeren Händen: „Ich möchte auch mal rausschauen.“\nAuf dem Mund: „Darf ich nach dem Frühstück dorthin?“\nLässt vier Kinder die Bilder abschreiten und die Sätze mit Mimi nachsprechen, dann vier neue mit Bodo (seine Sätze in den Notizen).\nSagt: „Bei der Bitte darf der andere auch Nein sagen. Dann sucht man weiter.“",
+    "kinder": "Nennen, was sie auf dem Bild sehen.\nAntworten: „Nein, sie sagt nur, was man sehen kann.“\nSprechen die Sätze nach.\nGehen einzeln von Bild zu Bild und sprechen. Die anderen zeigen auf ihr Auge, ihr Herz, ihre offenen Hände und ihren Mund.\nSagen: „Nein sagen ist erlaubt.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "vier Bodenbilder auf A3"
+     }
+    ],
+    "kommentar": "Jeder Schritt bekommt einen Ort und eine Geste. So behalten auch Kinder, die noch nicht lesen, die Reihenfolge."
+   },
+   {
+    "phase": "Fingerpuppen reden miteinander",
+    "min": 14,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Rollenspiel"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Bildet Paare und gibt jedem Kind eine Fingerpuppe und einen Bildstreifen, dem Paar die Gefühlskarten und eine Streitkarte.\nLiest vorab für alle die drei Streite vor (Notizen) und zeigt dazu jeweils das Bild.\nMacht vor: Finger auf das erste Feld, Puppe spricht.\nGeht herum und fragt: „Was wünscht sich deine Puppe?“\nSagt nach 7 Minuten: „Tauscht die Rollen und nehmt eine neue Streitkarte.“\nErinnert: „Die andere Puppe sagt Ja oder Nein. Nach einem Nein fragt ihr neu.“",
+    "kinder": "Legen den Streifen vor sich und wählen ein Gefühlsgesicht.\nEin Kind wandert mit dem Finger über die Felder und spricht als Puppe.\nDas andere hört als Puppe zu und antwortet mit Ja oder Nein.\nSuchen nach einem Nein zusammen einen neuen Vorschlag.\nTauschen und spielen den nächsten Streit. Wer fertig ist, nimmt die dritte Karte.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Fingerpuppen, Bildstreifen, Gefühlskarten, Streitkarten"
+     },
+     {
+      "typ": "werkz",
+      "ref": "laut",
+      "name": "Lautstärke-Ampel"
+     }
+    ],
+    "kommentar": "Alle Kinder sprechen selbst, nicht nur einige vor der Klasse. Der Finger auf dem Streifen führt durch die Schritte, das erlaubte Nein macht aus der Bitte keine Forderung.",
+    "auftrag": [
+     "14 Minuten",
+     "Spielt den Streit und sprecht mit euren Puppen auf den Bildern entlang.",
+     "Zu zweit",
+     "Bildstreifen, Gefühlskarten",
+     "Fertig, wenn jede Puppe einmal gebeten hat und ihr eine Lösung habt.",
+     "Die andere Puppe sagt, ob die Bitte für sie geht.",
+     "Puppengespräch"
+    ]
+   },
+   {
+    "phase": "Vorspielen und mitzählen",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Bittet zwei freiwillige Paare nach vorn, niemand muss.\nSagt: „Zählt mit: Für jedes Bild, das ihr hört, streckt ihr einen Finger aus.“\nFragt nach dem Spiel: „Welches Bild habt ihr gehört? Zeigt darauf.“\nLobt genau: „Du hast gesagt, was du möchtest.“",
+    "kinder": "Freiwillige Paare spielen ihren Streit.\nDie anderen strecken bis zu vier Finger aus.\nZeigen auf die gehörten Bilder und nennen die Lösung des Paares.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "die vier Bodenbilder"
+     }
+    ],
+    "kommentar": "Der Zählauftrag gibt dem Publikum eine Hörabsicht. Zwei Paare genügen, weil vorher alle gesprochen haben."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Lässt Gisa fragen: „Welches Bild war leicht, welches schwer?“ Die Kinder legen eine Klammer auf das schwere Bild.\nFragt: „Wann kannst du Gisas vier Schritte brauchen?“ Bittet nur um erfundene Beispiele oder „auf dem Pausenhof“, ohne Namen.\nDaumenprobe: „Ich kann sagen, was ich möchte, ohne zu schimpfen.“\nVerspricht: „Die vier Bilder bleiben an der Wand. Auch wir Großen üben das.“",
+    "kinder": "Legen ihre Klammer und sagen, was schwer war.\nNennen Gelegenheiten, zum Beispiel beim Anstellen oder beim Bauen.\nZeigen mit dem Daumen.\nHelfen, die Bilder aufzuhängen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "4 Bodenbilder, 24 Wäscheklammern"
+     }
+    ],
+    "kommentar": "Die Klammern zeigen, welcher Schritt wiederholt werden muss. Die Zusage, dass auch Erwachsene so sprechen, stützt die Haltung, die die Methode braucht."
+   }
+  ],
+  "material": "3 Handpuppen: Bär Bodo, Maus Mimi, Giraffe Gisa\n4 Bodenbilder A3: Auge; Herz; zwei offene leere Hände; Mund mit Sprechblase und Fragezeichen\n24 Fingerpuppen aus Papierringen (12 mit Katze, 12 mit Hund)\n12 Bildstreifen mit zwei Feldern (Herz, Mund) für Basis, 12 Bildstreifen mit vier Feldern (Auge, Herz, leere Hände, Mund) für Erweitert, jedes Kind bekommt seinen\n12 Sätze Gefühlskarten: 3 Gesichter (traurig, wütend, ängstlich)\n12 mal 3 Streitkarten als Bild: roter Stift; umgestoßener Turm; Fangen spielen\n6 Tauschkarten für Basis: zwei Pfeile im Kreis (erst du, dann ich) und zwei Kinder nebeneinander (zusammen)\n24 Wäscheklammern, Klebeband zum Aufhängen",
+  "notizen": "Didaktischer Schwerpunkt\n– Ein Streit wird mit Worten weitergeführt: sehen, fühlen, brauchen, bitten. Es geht nicht um Klassenregeln und nicht darum, wer schuld ist.\n– Gisa entscheidet nie. Sie fragt: „Was hast du gesehen? Wie geht es dir? Was brauchst du? Worum bittest du?“\n– Keine echten Streitfälle der Klasse nachspielen. Kommt einer zur Sprache: „Darüber reden wir nachher allein.“\nText zum Puppenstreit\n– Bodo sitzt am Fenster. Mimi: „Geh weg! Immer sitzt du da!“\n– Bodo: „Du bist gemein!“\n– Mimi: „Und du bist blöd!“\n– Bodo: „Mit dir spiele ich nie wieder!“\nMimis vier Sätze\n– „Du sitzt am Fenster.“ / „Ich bin traurig.“ / „Ich möchte auch mal rausschauen.“ / „Darf ich nach dem Frühstück dorthin?“\nBodos vier Sätze\n– „Du hast ‚Geh weg‘ gerufen.“ / „Ich bin erschrocken.“ / „Ich brauche noch kurz meine Ruhe.“ / „Kannst du leise neben mir warten?“\nStreitkarten zum Vorlesen\n– Roter Stift: „Du malst gerade. Das andere Tier nimmt deinen roten Stift einfach weg.“\n– Turm: „Du hast lange gebaut. Das andere Tier läuft vorbei, der Turm fällt um.“\n– Fangen: „Die anderen spielen Fangen. Ein Tier sagt: Du darfst nicht mitmachen.“\nBeispiel Turm\n– „Der Turm ist umgefallen. Ich bin wütend. Ich möchte fertig bauen. Hilfst du mir beim Aufbauen?“\n– Nach einem Nein: „Holst du mir dann die Steine, die weit weg liegen?“\nDifferenzierung\n– Basis: Streifen mit Herz und Mund, spricht Gefühl und Bitte, hält dazu ein Gesicht hoch. Nach einem Nein hilft die Tauschkarte.\n– Erweitert: Streifen mit vier Feldern, spricht alle Schritte und findet nach einem Nein selbst eine zweite Bitte.\n– Beide Kinder eines Paares spielen beide Rollen, jedes mit seinem eigenen Streifen.\nTafelbild\n– die vier Bilder nebeneinander, darunter Gisa. Kein Fließtext.\nWenn die Zeit knapp wird\n– Nur eine Streitkarte je Rollenverteilung und nur ein Paar vorspielen lassen.",
+  "sachanalyse": "Die vier Schritte\n– Die Giraffensprache hat vier Schritte: Beobachtung, Gefühl, Bedürfnis und Bitte [[langwoj20 177]]\n– Beim Bedürfnis wird gesagt, was man braucht, und nicht, was fehlt [[langwoj20 178]]\n– Eine Bitte ist machbar und positiv formuliert, das andere Kind darf Nein sagen [[langwoj20 178–179]]\n– Für Kinder werden Bedürfnisse zu einfachen Fragen wie: Möchtest du mitspielen? Brauchst du deine Ruhe? [[langwoj20 184]]\nRolle der Erwachsenen\n– Hängt nur ein Giraffenbild im Raum, erwarten Kinder leicht, dass die Giraffe über Richtig und Falsch entscheidet [[langwoj20 181, 186]]\n– Für den Anfang mit der Methode gilt für Erwachsene ein Wochenendseminar als Mindestmaß [[langwoj20 181, 186]]\nÄngste der Kinder\n– In einer großen Befragung fürchtete etwa ein Drittel der Kinder von 6 bis 11 Jahren, bedroht oder geschlagen zu werden [[biethand18 274]]\n– Gegen Angst hilft Kindern nach eigener Aussage zum Beispiel, darüber zu sprechen [[biethand18 275]]",
+  "lernvoraussetzungen": "Die Kinder kennen Streit um Plätze und Dinge aus dem eigenen Alltag und können einige Gefühle benennen. Sie haben noch wenig Übung darin, ein Gefühl und einen Wunsch getrennt von einem Vorwurf auszusprechen. Die Arbeit zu zweit ist angebahnt. Lesen ist für die Stunde nicht nötig.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Gesichter als traurig, wütend und ängstlich benennen",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "einer Handpuppe zuhören und einen kurzen Satz nachsprechen",
+     "kb": "methode",
+     "tz": [
+      1,
+      4
+     ]
+    },
+    {
+     "t": "sich mit dem Partnerkind beim Sprechen abwechseln",
+     "kb": "selbst",
+     "tz": [
+      2,
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Wer angefangen hat, ist schuld, und ein Erwachsener muss das entscheiden."
+    },
+    {
+     "t": "Wenn ich höflich bitte, muss das andere Kind Ja sagen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Bildstreifen mit zwei oder vier Feldern",
+     "art": "diff"
+    },
+    {
+     "t": "Tauschkarte als Hilfe nach einem Nein",
+     "art": "diff"
+    },
+    {
+     "t": "Satzanfänge mit Geste vorsprechen, Muttersprachenwörter für Gefühle zulassen",
+     "art": "sprache"
+    },
+    {
+     "t": "Nur erfundene Streite spielen, Vorspielen freiwillig",
+     "art": "methode"
+    },
+    {
+     "t": "Puppen und Karten paarweise in Umschlägen bereitlegen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann an den vier Bodenbildern in der richtigen Reihenfolge zu jedem Bild einen passenden Satz nachsprechen.",
+   "Der Schüler kann im Puppenspiel mit dem Bildstreifen ohne Schimpfwörter zu einem erfundenen Streit Gefühl und Bitte aussprechen.",
+   "Der Schüler kann nach einem Nein der anderen Puppe freundlich gemeinsam mit dem Partnerkind einen zweiten Vorschlag finden.",
+   "Der Schüler kann beim Vorspielen der Paare mit den Fingern die gehörten Schritte anzeigen."
+  ]
+ },
+ "blaetter": []
+}

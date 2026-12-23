@@ -1,0 +1,471 @@
+{
+ "thema": "sachunterricht/stoffe",
+ "titel": "Teddy bleibt trocken! Wir erfinden sein Regendach",
+ "kurz": "Die Kinder testen sechs Stoffe mit Wassertropfen, wählen passende aus, bauen ein Regendach und prüfen es im Regen.",
+ "klasse": "2",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Teddys Regen-Test",
+   "s": {
+    "titel": "Teddys Regen-Test",
+    "groesse": 15,
+    "lin": "3"
+   },
+   "bs": [
+    {
+     "text": "10 Tropfen auf den Stoff. Zähle bis 20. Ist das Papier darunter trocken oder nass?",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "zellen": [
+      [
+       "Stoff",
+       "Das glaube ich",
+       "Das sehe ich",
+       "★★ Reißt es nass?"
+      ],
+      [
+       "Papier",
+       "○ trocken  ○ nass",
+       "○ trocken  ○ nass",
+       "○ ja ○ nein"
+      ],
+      [
+       "Folie",
+       "○ trocken  ○ nass",
+       "○ trocken  ○ nass",
+       "○ ja ○ nein"
+      ],
+      [
+       "Baumwolle",
+       "○ trocken  ○ nass",
+       "○ trocken  ○ nass",
+       "○ ja ○ nein"
+      ],
+      [
+       "Wolle",
+       "○ trocken  ○ nass",
+       "○ trocken  ○ nass",
+       "○ ja ○ nein"
+      ],
+      [
+       "Alufolie",
+       "○ trocken  ○ nass",
+       "○ trocken  ○ nass",
+       "○ ja ○ nein"
+      ],
+      [
+       "Wachstuch",
+       "○ trocken  ○ nass",
+       "○ trocken  ○ nass",
+       "○ ja ○ nein"
+      ]
+     ],
+     "zl": 7,
+     "sp": 4,
+     "kopf": true,
+     "zh": 10,
+     "align": "links",
+     "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "anw": "Unser Dach ist aus:",
+     "loesung": "Beispiel: Folie und Wachstuch",
+     "niveau": 1,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Wir nehmen das, weil …",
+     "loesung": "Beispiel: Das Wasser kommt nicht durch.",
+     "niveau": 2,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Nach dem Regen: Was kannst du noch einmal benutzen? Was wird Müll?",
+     "loesung": "Beispiel: Die Folie trockne ich ab und benutze sie wieder. Nasses Papier wird Müll.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ],
+ "plan": {
+  "grobziel": "unter Anleitung Versuche planen und durchführen und damit Materialien für einen Zweck auswählen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-8",
+    "t": "unter Anleitung Beobachtungen, Versuche und Experimente planen und durchführen"
+   }
+  },
+  "kinderziel": "Heute finden wir Stoffe, die kein Wasser durchlassen, und bauen Teddy ein Regendach.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an Stoffproben mit zehn Tropfen",
+     "mass": "fair",
+     "inhalt": "",
+     "op": "untersuchen",
+     "nach": "ob Wasser durchkommt"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "bei vier Stoffen: Papier, Folie, Baumwolle, Wachstuch",
+     "erw": "bei sechs Stoffen und zusätzlich, ob der nasse Stoff reißt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "nach dem Tropfentest",
+     "mass": "mit dem Wort für eine Eigenschaft",
+     "inhalt": "die Wahl der Stoffe für das Dach",
+     "op": "begründen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den Wortkarten „wasserdicht“ und „stabil“",
+     "erw": "und wägt zwei Anforderungen ab: dicht und stabil oder dicht und wenig Müll"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit zwei gewählten Stoffen und Holzstäbchen",
+     "mass": "sorgfältig",
+     "inhalt": "ein Regendach, unter dem Teddys Papiermantel trocken bleiben soll,",
+     "op": "bauen"
+    },
+    "th": [
+     "methode",
+     "selbst",
+     "sozial"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "nach der Zeltform mit vier Stäbchen",
+     "erw": "mit eigener Form, von der das Wasser abläuft"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Aufräumen an den Resten des Dachs",
+     "mass": "richtig",
+     "inhalt": "wiederverwendbare Teile und Müll",
+     "op": "unterscheiden"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "indem die Teile auf zwei Plätze gelegt werden",
+     "erw": "und nennt, warum Kunststoff nicht in die Natur gehört"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Der Hut hält nicht",
+    "min": 12,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Erzählen",
+     "Vormachen",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Setzt dem Teddy einen Hut aus Zeitungspapier auf und erzählt: „Teddy will im Regen spazieren gehen.“\nLässt ein paar Tropfen und dann einen Becher Wasser über den Hut laufen, der Teddy sitzt in der Wanne.\nFragt: „Was ist passiert? Was muss ein Regendach können?“\nSammelt mit Zeichen an der Tafel: Wasser bleibt draußen (Tropfen), es hält (starker Arm), man kann es wieder benutzen (Kreis).\nFührt die Wörter wasserdicht und stabil ein und nennt das Ziel: Jedes Team erfindet ein Regendach.",
+    "kinder": "Hören zu und sehen den Hut.\nRufen: „Der ist ja ganz weich!“, „Teddy wird nass!“\nAntworten: „Es darf kein Wasser durch“, „Es darf nicht kaputtgehen“.\nSprechen zu jedem Zeichen ein Wort.\nSprechen wasserdicht und stabil nach und machen die Geste.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Teddy, Hut aus Zeitungspapier, Wanne, Pipette, Becher Wasser, Tafelzeichen"
+     }
+    ],
+    "kommentar": "Erst der Misserfolg zeigt, was das Material können muss. Die Anforderungen stehen vor dem Testen fest und sind später der Maßstab."
+   },
+   {
+    "phase": "Der Tropfentest",
+    "min": 20,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch",
+     "Beobachten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zeigt den Test: Stoffprobe auf ein Küchenpapier, zehn Tropfen einzeln zählen, bis 20 zählen, Probe hochheben, Papier ansehen.\nFragt: „Warum immer genau zehn Tropfen?“\nLässt zuerst bei allen Proben „Das glaube ich“ ankreuzen.\nGibt das Zeichen zum Testen; nach jeder Probe wechseln die Aufgaben: Tropfen, Zählen, Hochheben, Ankreuzen.\nFragt an den Tischen: „Auf der Wolle liegt das Wasser noch oben. Was seht ihr, wenn ihr darunter schaut?“",
+    "kinder": "Sehen zu und zählen mit.\nAntworten: „Sonst ist es unfair.“\nKreuzen ihre Vermutung an.\nTropfen, zählen, heben hoch und kreuzen an; Erweiterte ziehen vorsichtig an der nassen Probe.\nBeschreiben, ob das Papier darunter nass ist.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Team Stoffproben, Pipette, Wasserbecher, Küchenpapier"
+     }
+    ],
+    "kommentar": "Der gleiche Ablauf für jede Probe macht die Ergebnisse vergleichbar. Das Küchenpapier macht sichtbar, was man an der Oberfläche nicht sieht.",
+    "auftrag": [
+     "20 Minuten",
+     "Testet jeden Stoff mit zehn Tropfen und kreuzt an.",
+     "In der Vierergruppe, Aufgaben wechseln bei jeder Probe",
+     "Zeigekarte mit den vier Schritten, Vormachen",
+     "Fertig, wenn bei allen euren Stoffen „Das sehe ich“ angekreuzt ist.",
+     "Vergleicht Vermutung und Ergebnis: Was hat euch überrascht?",
+     "Tropfentest"
+    ]
+   },
+   {
+    "phase": "Bewegungspause",
+    "min": 3,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [],
+    "lehrer": "Spielt „Regen oder Sonne“: „Regen: Hände als Dach über den Kopf. Wind: stabil stehen. Sonne: strecken.“",
+    "kinder": "Bewegen sich nach den Ansagen.",
+    "medien": [],
+    "kommentar": "Die Bewegungen wiederholen dicht und stabil und lockern vor dem Bauen."
+   },
+   {
+    "phase": "Bau dein Regendach",
+    "min": 22,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Lernwerkstatt"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Sagt: „Sucht in eurer Tabelle: Welche Stoffe taugen? Wählt zwei.“\nGibt das Material erst, wenn das Team einen Satz mit „weil“ gesagt hat.\nZeigt Basisteams die Zeltform: zwei Stäbchenpaare oben zusammenkleben, Stoff darüber.\nFragt: „Wohin läuft das Wasser auf eurem Dach?“\nLässt die ersten beiden Aufgaben ausfüllen, wenn das Dach steht.",
+    "kinder": "Schauen auf die Kreuze und einigen sich.\nBegründen zum Beispiel: „Folie, weil kein Wasser durchkommt.“\nBauen; alle halten, kleben oder schneiden.\nAntworten: „An den Seiten herunter.“\nSchreiben Stoffe und Grund auf.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Team zwei gewählte Stoffstücke, Holzstäbchen, Klebeband, Wäscheklammern, Schere"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Die Wahl muss aus dem Test kommen. Der Satz vor der Materialausgabe verhindert, dass nach Farbe oder Glanz gegriffen wird.",
+    "auftrag": [
+     "22 Minuten",
+     "Wählt zwei Stoffe aus dem Test und baut ein Dach über Teddy.",
+     "In der Vierergruppe",
+     "Tabelle, Wortkarten, Zeltform",
+     "Fertig, wenn das Dach allein steht und Teddy darunter passt.",
+     "Schaut von oben: Sieht man noch ein Stück Teddy?",
+     "Regendach und Aufgaben 1 und 2"
+    ]
+   },
+   {
+    "phase": "Regen! Testen und nachbessern",
+    "min": 17,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Zieht Teddy den Mantel aus Küchenpapier an und setzt ihn in die Wanne unter das Dach.\nGibt jedem Team den Lochbecher und 200 Milliliter Wasser: eine Handbreit über dem Dach eingießen.\nFragt: „Wo ist der Mantel nass? Wie ist das Wasser dorthin gekommen?“\nLässt eine Stelle verbessern, neuen Mantel anziehen und mit gleich viel Wasser noch einmal regnen.",
+    "kinder": "Ziehen Teddy an und stellen das Dach auf.\nEin Kind hält den Becher, eines gießt, zwei beobachten.\nZeigen die nassen Stellen: „An der Kante ist es reingelaufen.“\nÄndern eine Stelle, zum Beispiel ein breiteres Dach, und testen mit getauschten Rollen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Team Wanne, Lochbecher, Messbecher mit 200 ml, 2 Küchenpapier-Mäntel"
+     }
+    ],
+    "kommentar": "Der Regen prüft das ganze Dach, nicht nur den Stoff: Auch Form und Ränder zählen. Gleich viel Wasser macht vorher und nachher vergleichbar."
+   },
+   {
+    "phase": "Aufräumen: Noch gut oder Müll?",
+    "min": 8,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Legt an zwei Plätzen Schilder aus: „noch einmal benutzen“ und „Müll“.\nLässt jedes Team sein Dach zerlegen, die Teile zuordnen und die dritte Aufgabe bearbeiten.\nFragt: „Warum darf Folie nicht draußen liegen bleiben?“",
+    "kinder": "Lesen die Schilder mit.\nZerlegen, trocknen ab, sortieren und schreiben oder zeichnen.\nErklären: „Die verrottet fast nicht, sie zerfällt nur in kleine Stücke.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "zwei Schilder, Handtücher, Eimer"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Zum Erfinden gehört die Frage, was danach mit dem Material geschieht. Die Kinder entscheiden an echten Resten."
+   },
+   {
+    "phase": "Reflexion: Erfinderrunde",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Präsentation",
+     "Smileys"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Lässt drei Teams Dach oder Skizze zeigen: „Welche Stoffe und warum?“\nFragt: „Teddy braucht eine Regenjacke. Nehmt ihr Papier, Baumwolle oder Wachstuch?“\nLässt jedes Kind auf einen Smiley zeigen: „So sicher kann ich meine Wahl begründen.“",
+    "kinder": "Zeigen und begründen.\nAntworten: „Wachstuch, weil es dicht ist und nicht reißt.“\nZeigen auf einen Smiley.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "drei Smileys an der Tafel, Stoffproben"
+     }
+    ],
+    "kommentar": "Die Regenjacke ist ein neuer Zweck: Wer Zweck und Eigenschaft verbunden hat, kann auch hier begründen."
+   }
+  ],
+  "material": "Je Team (6 Teams): 6 Stoffproben 10 mal 10 cm (Zeitungspapier, aufgeschnittene Plastikfolie, Baumwolle, Wolle als Strickrest, Alufolie, Wachstuch); 1 Pipette, 1 Becher Wasser, 12 Blätter Küchenpapier\nZum Bauen je Team: 2 gewählte Stoffe in 25 mal 25 cm, 8 Holzstäbchen (Eisstiele oder Mundspatel), Klebeband, 4 Wäscheklammern, Schere\nZum Regnen je Team: 1 Wanne, 1 kleines Stofftier (Teddy, höchstens 10 cm hoch) in einem Folienbeutel bis zum Hals, 2 Mäntel aus Küchenpapier, 1 Joghurtbecher mit 5 kleinen Löchern im Boden, 1 Messbecher, 200 ml Wasser je Test, Handtuch\nJe Kind: Blatt „Teddys Regen-Test“, Stift\nZeigekarte je Team: „1 Stoff auf Papier. 2 Zehn Tropfen. 3 Bis 20 zählen. 4 Hochheben und schauen.“\nWortkarten: wasserdicht, stabil, Müll, noch einmal benutzen; Schilder „noch einmal benutzen“ und „Müll“; 3 Smileys; Teddy mit Zeitungshut; Timer",
+  "notizen": "Didaktischer Schwerpunkt\n– Man wählt ein Material nach den Eigenschaften, die der Zweck braucht, und prüft mit einem fairen Test.\n– Es wird nicht nach Materialnamen sortiert.\nVorher ausprobieren\n– Alle sechs Proben mit zehn Tropfen testen. Klappen muss: Unter Folie und Alufolie bleibt das Papier trocken, unter Zeitungspapier und dünner Baumwolle wird es nass.\n– Wachstuch und Wolle können sich je nach Sorte verschieden verhalten. Ergebnis notieren; es gilt, was die Kinder sehen.\n– Zeltform nachbauen: Der Teddy muss darunter passen und das Zelt stehen. Die Stäbchenfüße dazu mit Klebeband in der trockenen Wanne festkleben.\n– Lochbecher prüfen: 200 ml sollen als feiner Regen in etwa 20 Sekunden durchlaufen.\nTafelbild\n– Überschrift: Was muss Teddys Dach können?\n– Tropfenzeichen: wasserdicht (Wasser kommt nicht durch). Arm: stabil (es geht nicht kaputt). Kreis: noch einmal benutzen.\n– Satz: Ich nehme …, weil es … ist.\nDifferenzierung\n– Basis (2 Teams): nur Papier, Folie, Baumwolle und Wachstuch testen; Zeltform; Aufgabe 1 schreiben, Aufgabe 2 mit Wortkarte oder mündlich.\n– Erweitert: alle sechs Proben, Spalte „Reißt es nass?“, eigene Dachform, Aufgabe 3 und Abwägen von dicht und wenig Müll.\n– Jedes Kind tropft, zählt und baut mit.\nSicherheit\n– Folie nur als flach zugeschnittene Stücke ausgeben, keine ganzen Beutel zum Spielen. Nichts über den Kopf ziehen. Den Teddybeutel klebt die Lehrkraft unterhalb des Kopfes fest.\n– Wasser auf dem Boden sofort aufwischen. Stäbchen ohne Spitzen.\nWenn die Zeit knapp wird\n– Nur vier Proben testen (Papier, Folie, Baumwolle, Wachstuch).\n– Aufgabe 3 mündlich beim Aufräumen.",
+  "sachanalyse": "Material und Zweck\n– Die Eigenschaften machen ein Material für einen Zweck geeignet [[lpslsa26 18]]\n– Kinder erklären, wie Werkstoffeigenschaften und Gebrauch zusammenhängen, und bewerten Materialien auch nach Gesundheit und nachhaltiger Verwendung [[lpslsa26 18]]\nEigenschaften prüfen\n– Kinder führen einfache Versuche durch und beschreiben, wie Wärme, Kraft oder Wasser Materialien verändern [[lpslsa26 18]]\n– Die Festigkeit gibt an, was ein Werkstoff aushält, ohne zu brechen [[dmwerk]]\n– Für die Grundschule wird empfohlen, vor allem das Sichtbare zu betrachten [[hadenfeldt18 106]]\nKunststoff und Umwelt\n– Der Grundstoff für Kunststofffasern in Kleidung ist Erdöl [[ubaklh]]\n– Kunststoffe zersetzen sich in der Natur kaum [[klxkunst]]\n– Plastik zerfällt in der Umwelt zu immer kleineren Teilchen, unter 5 Millimetern heißen sie Mikroplastik [[ubaplb]]",
+  "lernvoraussetzungen": "Die Kinder kennen Materialien wie Papier, Wolle und Kunststoff aus dem Alltag und wissen, dass man bei Regen Schutz braucht. Sie können bis 20 zählen und in einer Tabelle ankreuzen. Gezielte Tests mit gleichen Bedingungen haben viele noch nicht selbst durchgeführt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "bis 20 zählen und Tropfen einzeln mitzählen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "Papier, Stoff und Folie benennen",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "in der Vierergruppe Aufgaben abwechseln",
+     "kb": "selbst",
+     "tz": [
+      1,
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Was dick oder weich ist, hält Wasser besonders gut ab."
+    },
+    {
+     "t": "Ein Stoff ist dicht, wenn oben noch Tropfen liegen."
+    },
+    {
+     "t": "Kunststoffe sind schwer als ein Material zu erkennen, weil sie sehr verschieden aussehen.",
+     "b": [
+      "hadenfeldt18",
+      "106"
+     ]
+    }
+   ],
+   "kons": [
+    {
+     "t": "Vier deutlich verschiedene Proben und Zeltform für Basisteams",
+     "art": "diff"
+    },
+    {
+     "t": "Reißtest und eigene Dachform für sichere Teams",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter wasserdicht und stabil mit Zeichen und Geste",
+     "art": "sprache"
+    },
+    {
+     "t": "Proben zuschneiden und Test vorher ausprobieren",
+     "art": "material"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann an Stoffproben mit zehn Tropfen fair untersuchen, ob Wasser durchkommt.",
+   "Der Schüler kann nach dem Tropfentest mit dem Wort für eine Eigenschaft die Wahl der Stoffe für das Dach begründen.",
+   "Der Schüler kann mit zwei gewählten Stoffen und Holzstäbchen sorgfältig ein Regendach, unter dem Teddys Papiermantel trocken bleiben soll, bauen.",
+   "Der Schüler kann beim Aufräumen an den Resten des Dachs richtig wiederverwendbare Teile und Müll unterscheiden."
+  ]
+ }
+}

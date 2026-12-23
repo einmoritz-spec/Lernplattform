@@ -1,0 +1,435 @@
+{
+ "thema": "deutsch/realistische-kinderliteratur",
+ "titel": "Die Ausrede: Hätte ich das auch gemacht?",
+ "kurz": "Die Kinder erschließen an einer eigenen Geschichte, warum Paul lügt, beziehen Stellung und schreiben aus seiner Sicht.",
+ "klasse": "4",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Aussagen über einen Text mit Textstellen belegen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Lesen",
+   "quelle": {
+    "id": "th10-d-6",
+    "t": "Aussagen mit Textstellen belegen"
+   }
+  },
+  "grobziel2": "Zu Texten Stellung nehmen und mit anderen über Texte sprechen",
+  "grobMeta2": {
+   "th": [
+    "selbst",
+    "sozial"
+   ],
+   "kb": "Sprechen",
+   "quelle": {
+    "id": "th10-d-6",
+    "t": "zu Texten Stellung nehmen und mit anderen über Texte sprechen"
+   }
+  },
+  "kinderziel": "Heute finden wir heraus, warum Paul lügt, und überlegen: Hätte ich das auch gemacht?",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "anhand der Geschichte „Die Ausrede“",
+     "mass": "mit Zeilennummern",
+     "inhalt": "den Grund für Pauls Ausrede",
+     "op": "belegen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "kb": "Lesen",
+    "diff": {
+     "an": true,
+     "basis": "mit dem vorgelesenen Text in der Lesegruppe und einer Zeile zum Markieren",
+     "erw": "mit zwei Stellen, die zusammen den Grund zeigen"
+    },
+    "quelle": {
+     "id": "th10-d-6",
+     "t": "Aussagen mit Textstellen belegen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "im Gespräch an der Positionslinie",
+     "mass": "mit Begründung",
+     "inhalt": "eine eigene Meinung zu Pauls Handeln",
+     "op": "vertreten"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "mit den Satzanfängen „Ich hätte auch …, weil …“ und „Ich würde nie …, weil …“",
+     "erw": "mit dem Eingehen auf den Beitrag eines anderen Kindes"
+    },
+    "quelle": {
+     "id": "th10-d-6",
+     "t": "zu Texten Stellung nehmen und mit anderen über Texte sprechen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in einem Tagebucheintrag",
+     "mass": "in der Ich-Form",
+     "inhalt": "Pauls Gedanken und Gefühle",
+     "op": "darstellen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "kb": "Schreiben",
+    "diff": {
+     "an": true,
+     "basis": "mit Satzanfängen und einer Gefühlsliste an der Tafel",
+     "erw": "mit einem Blick auf das, was Lena nicht weiß"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Vergleich von eigener Sicht und Figurensicht",
+     "mass": "genau",
+     "inhalt": "zwischen dem eigenen Handeln und Pauls Handeln",
+     "op": "unterscheiden"
+    },
+    "th": [
+     "sozial"
+    ],
+    "ab": "II",
+    "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+    "diff": {
+     "an": true,
+     "basis": "mit den zwei Spalten „Ich“ und „Paul“ an der Tafel",
+     "erw": "mit einer Erklärung, warum Paul anders handelt als man selbst"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Aktivierungs- und Hinführungsphase",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Brainstorming"
+    ],
+    "tz": [],
+    "lehrer": "Legt eine Geburtstagseinladung in die Mitte und sagt: „Manchmal freut man sich und sagt trotzdem ab.“\nFragt: „Wann könnte das passieren?“ und sammelt ohne Bewertung.",
+    "kinder": "Nennen Gründe, zum Beispiel „man ist krank“ oder „man muss woanders hin“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Einladungskarte"
+     }
+    ],
+    "kommentar": "Die Kinder bringen ihr Weltwissen ein und haben eine Frage, die der Text beantworten soll.",
+    "kommentarAp": "Niemand muss von sich erzählen. Es geht um mögliche Gründe, nicht um eigene Erlebnisse."
+   },
+   {
+    "phase": "Verstehensphase",
+    "min": 12,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Vorlesen",
+     "Textarbeit"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Liest die Geschichte vor, mit Pausen nach „Er fragt nicht noch einmal“ und am Ende.\nStellt den Auftrag und berät beim Belegen: „Wo steht das? Nenne die Zeile.“\nSetzt sich mit Kindern mit Hilfebedarf an einen Tisch und liest den Text noch einmal mit ihnen.",
+    "kinder": "Hören zu, lesen mit und beantworten die Fragen.\nUnterstreichen die Stelle, die Pauls Grund zeigt, und vergleichen mit dem Partnerkind.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Der Grund steht nicht im Text als Satz, die Kinder müssen ihn erschließen und an zwei Stellen festmachen. So wird die Figur verstanden, statt sie nur an das eigene Leben anzupassen [[spin06ll 5]].",
+    "kommentarAp": "Die Lesegruppe am Tisch entlastet unauffällig. Vorlesen gibt allen denselben Zugang zur Geschichte.",
+    "auftrag": [
+     "10 Minuten",
+     "Lies, beantworte die Fragen und unterstreiche die Beweisstelle.",
+     "Zuerst allein, dann zu zweit",
+     "Zeilennummern und Lesegruppe am Lehrertisch",
+     "Fertig, wenn alle Fragen beantwortet und eine Stelle unterstrichen ist.",
+     "Vergleicht eure Zeilennummern.",
+     "Blatt „Die Ausrede“"
+    ]
+   },
+   {
+    "phase": "Gesprächsphase",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Fragt: „Hätte ich das auch gemacht?“ Legt eine Linie mit den Enden „genauso“ und „ganz anders“.\nHält nach einer Äußerung die Figur im Blick: „Was weiß Paul? Was weiß Lena?“\nBringt bei Bedarf eine Gegenstimme ein: „Er lügt ja. Ist er deshalb ein schlechter Freund?“",
+    "kinder": "Stellen sich an die Linie, begründen ihre Position und hören auf andere.\nÄußern zum Beispiel „Ich hätte mich auch geschämt“ oder „Ich würde es Lena sagen, weil Freunde helfen“.\nPrüfen an der Geschichte, ob Paul das wissen konnte.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Linie mit zwei Schildern am Boden"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel mit den Spalten „Ich“ und „Paul“"
+     }
+    ],
+    "kommentar": "An der Konfliktstelle wird Stellung bezogen und im Text nach Gründen gesucht [[kruse12 6]]. Die Impulse halten das Gespräch bei der Figur, damit es kein reines Sachgespräch über Geld wird.",
+    "kommentarAp": "Jede Position auf der Linie ist erlaubt. Die Bewegung macht Meinungen sichtbar, ohne dass jemand sprechen muss."
+   },
+   {
+    "phase": "Anschlussphase",
+    "min": 11,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Stellt das zweite Blatt vor: „Du bist jetzt Paul. Es ist Abend. Du liegst wach.“\nSammelt drei Gefühlswörter an der Tafel: beschämt, traurig, unsicher.\nBerät einzeln und fragt: „Was denkt Paul, das er niemandem sagt?“",
+    "kinder": "Schreiben ihre eigene Haltung mit „weil“ auf.\nSchreiben den Tagebucheintrag in der Ich-Form.\nSchnelle Kinder bearbeiten die Aufgaben zu Wirklichkeit und zu Lenas Sicht.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "werkz",
+      "ref": "laut",
+      "name": "Lautstärke-Ampel"
+     }
+    ],
+    "kommentar": "Erst die eigene Haltung, dann die Figur: Der Wechsel macht den Unterschied zwischen Ich und Paul bewusst. Das Schreiben in der Ich-Form führt in seine Innensicht [[spin10 194]].",
+    "kommentarAp": "Leises Schreiben gibt Raum für Kinder, die im Gespräch wenig sagten. Die Wahlaufgaben sind freiwillige Erweiterungen.",
+    "auftrag": [
+     "11 Minuten",
+     "Begründe deine Haltung und schreibe als Paul in dein Tagebuch.",
+     "Allein",
+     "Satzanfang „Heute habe ich …“ und Gefühlswörter an der Tafel",
+     "Fertig, wenn der Eintrag mindestens vier Sätze hat.",
+     "Lies ihn leise einmal durch und prüfe: Schreibt hier Paul?",
+     "Blatt „In Pauls Haut“"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Bittet freiwillig um einen Satz aus dem Tagebuch und fragt: „Warum kann die Geschichte so geschehen und ist doch erfunden?“",
+    "kinder": "Lesen einen Satz vor oder nennen, was sie an Paul jetzt anders sehen.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     }
+    ],
+    "kommentar": "Die Kinder halten fest, dass eine erfundene Geschichte so passieren könnte und dass sie dabei eine Figur verstehen [[kruse12 4]].",
+    "kommentarAp": "Kein Kind muss vorlesen. Der freiwillige Satz schützt persönliche Gedanken."
+   }
+  ],
+  "material": "Blatt „Die Ausrede“ mit Zeilennummern und Fragen, Blatt „In Pauls Haut“\nEine Einladungskarte für den Einstieg\nEine Linie aus Kreppband mit den Schildern „genauso“ und „ganz anders“\nTafel mit den Spalten „Ich“ und „Paul“ und den Wörtern beschämt, traurig, unsicher\nWerkzeuge der App: Timer, Lautstärke-Ampel",
+  "notizen": "Didaktischer Schwerpunkt\n– Im Mittelpunkt steht, eine Figur aus ihren Gründen zu verstehen und davon die eigene Meinung zu unterscheiden.\n– Die Geschichte „Die Ausrede“ ist eigens für die Stunde geschrieben. Sie endet offen.\n– Geldsorgen können Kinder der Klasse selbst betreffen. Niemand wird nach eigenen Erfahrungen gefragt, und die Figur wird nicht bewertet.\n\nDifferenzierung\n– Basis: Text wird in einer Lesegruppe ein zweites Mal gelesen, Satzanfänge, Gefühlswörter, kürzerer Tagebucheintrag.\n– Erweitert: Zwei Belegstellen, Lenas Sicht schreiben, auf Beiträge anderer eingehen.\n– Sprache: Ausrede, beschämt, Monatsende und dabeigehabt werden vor dem Lesen kurz erklärt.\n\nWenn die Zeit knapp wird\n– Die Aufgabe zu „Könnte das passieren?“ wird mündlich in der Reflexion besprochen.",
+  "sachanalyse": "Was ist realistisch?\n– Realistisch heißt bei Literatur: Das Erzählte lässt sich mit unserem Verständnis von Wirklichkeit vereinbaren [[kruse12 4]]\n– Fantastische Literatur führt in Welten, in denen Unmögliches möglich wird [[kruse12 4]]\n– Realistische Literatur erfasst die äußere Wirklichkeit und auch Gedanken, Gefühle und Träume [[kruse12 4]]\n– Beim realistischen Kinderroman gibt es unter anderem problemorientierte, psychologische und (tragi-)komische Spielarten [[kruse12 4–5]]\n\nWas Kinder dabei lernen\n– Kinder erkennen Vertrautes wieder und können sich auch im Fremden erkennen [[kruse12 5–6]]\n– Die Perspektive einer Figur lässt sich leichter übernehmen, weil ihre Motive aus der kindlichen Gefühls- und Erfahrungswelt stammen [[kruse12 6–7]]\n– Neben Identifikation erzeugt auch Abgrenzung persönliches Angesprochensein, daraus entstehen Fragen wie „Hätte ich das auch gemacht?“ [[kruse12 6–7]]\n– Jede Figur bleibt ein anderes Subjekt, Literatur führt so über das eigene Ich hinaus [[kruse12 6–7]]\n\nIm Unterricht beachten\n– Wird nur das Thema behandelt, bleibt viel von der Wirkung der Bücher ungenutzt [[kruse12 5]]\n– Kinder ordnen dem Text oft eigene Alltagserfahrungen zu, statt genau hinzusehen [[spin06ll 5]]",
+  "lernvoraussetzungen": "Die Kinder lesen kurze Erzählungen sinnverstehend und haben Erfahrung mit Gesprächen über Texte. Gründe aus Andeutungen zu erschließen und Figur und eigene Meinung zu trennen, gelingt noch nicht allen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "eine Erzählung von etwa fünfzehn Zeilen selbstständig lesen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "eine Antwort mit einer Textstelle zu verbinden",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "die eigene Meinung mit „weil“ begründen und andere ausreden lassen",
+     "kb": "selbst",
+     "tz": [
+      2,
+      4
+     ]
+    },
+    {
+     "t": "Gefühle mit passenden Wörtern benennen",
+     "kb": "sach",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Realistisch heißt, dass alles wirklich passiert ist.",
+     "b": [
+      "kruse12",
+      "4"
+     ]
+    },
+    {
+     "t": "Kinder erzählen eigene Erlebnisse, statt die Figur im Text anzusehen.",
+     "b": [
+      "spin06ll",
+      "5"
+     ]
+    },
+    {
+     "t": "Wer lügt, ist einfach ein schlechter Freund."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Zweite Leserunde am Lehrertisch und Satzanfänge anbieten",
+     "art": "diff"
+    },
+    {
+     "t": "Zusatzaufgaben zu Wirklichkeit und zu Lenas Sicht für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Ausrede und Gefühlswörter vorab klären",
+     "art": "sprache"
+    },
+    {
+     "t": "Linie und Schilder vor der Stunde auslegen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können anhand der Geschichte „Die Ausrede“ mit Zeilennummern den Grund für Pauls Ausrede belegen.",
+   "Die Schülerinnen und Schüler können im Gespräch an der Positionslinie mit Begründung eine eigene Meinung zu Pauls Handeln vertreten.",
+   "Die Schülerinnen und Schüler können in einem Tagebucheintrag in der Ich-Form Pauls Gedanken und Gefühle darstellen.",
+   "Die Schülerinnen und Schüler können beim Vergleich von eigener Sicht und Figurensicht genau zwischen dem eigenen Handeln und Pauls Handeln unterscheiden."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Die Ausrede",
+   "s": {
+    "titel": "Die Ausrede",
+    "groesse": 13,
+    "lin": "3"
+   },
+   "bs": [
+    {
+     "anw": "Lies die Geschichte. Beantworte die Fragen.",
+     "text": "eigen",
+     "niveaus": [
+      "1",
+      "2",
+      "3"
+     ],
+     "nummern": true,
+     "zeigeNiveau": true,
+     "zeilen": 2,
+     "titel": "Die Ausrede",
+     "eigenText": "Am Montag legt Lena einen Zettel auf Pauls Tisch. „Am Samstag werde ich zehn. Komm um drei!“ Paul liest den Zettel zweimal. Er freut sich. Dann denkt er an die anderen. Jonas hat Lena im letzten Jahr ein großes Spiel geschenkt. Mira will ihr Kopfhörer kaufen.\n\nZu Hause fragt Paul seine Mutter nach Geld. Sie schaut lange in ihre Geldbörse. „Diese Woche geht es nicht“, sagt sie leise. „Erst am Monatsende wieder.“ Paul nickt. Er fragt nicht noch einmal.\n\nAm Mittwoch steht Lena neben ihm am Zaun. „Du kommst doch am Samstag?“, fragt sie. Paul schaut auf seine Schuhe. „Geht nicht“, sagt er. „Wir fahren zu meiner Oma.“ Lena wird still. „Schade“, sagt sie. „Ich hätte dich gern dabeigehabt.“ Dann geht sie weg.\n\nAm Abend liegt Paul wach. Seine Oma wohnt nur zwei Häuser weiter.",
+     "eigenFragen": "★ Was sagt Paul am Mittwoch zu Lena? = Er sagt, dass er nicht kommen kann, weil sie zur Oma fahren.\n★★ Warum sagt Paul nicht die Wahrheit? Schreibe auch eine Zeilennummer dazu. = Er hat kein Geld für ein Geschenk und schämt sich (zum Beispiel Zeile 6: Die Mutter sagt, dass es diese Woche nicht geht).\n★★★ Woran merkst du, dass Paul seine Ausrede nicht egal ist? = Er liegt am Abend wach und die Oma wohnt nur zwei Häuser weiter.",
+     "typ": "lesetext"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "In Pauls Haut",
+   "s": {
+    "titel": "In Pauls Haut",
+    "groesse": 13,
+    "lin": "3"
+   },
+   "bs": [
+    {
+     "anw": "Hättest du das auch gemacht? Antworte mit „weil“.",
+     "loesung": "Zum Beispiel: Ich hätte Lena die Wahrheit gesagt, weil Freunde das verstehen.",
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Schreibe als Paul am Abend in dein Tagebuch. Beginne mit „Heute habe ich …“",
+     "loesung": "Heute habe ich Lena angelogen. Ich habe gesagt, dass wir zur Oma fahren. Dabei habe ich nur kein Geld für ein Geschenk. Ich schäme mich.",
+     "niveau": 1,
+     "z": 4,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Könnte das wirklich passieren? Nenne zwei Stellen, die dafür sprechen.",
+     "loesung": "Zum Beispiel: eine Einladung zum Geburtstag und die Mutter, die gerade kein Geld hat.",
+     "niveau": 2,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Schreibe, was Lena denkt, als Paul absagt. Achte darauf, was sie weiß und was nicht.",
+     "loesung": "Zum Beispiel: Vielleicht will er nicht mit mir feiern. Lena weiß nichts von dem fehlenden Geld.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

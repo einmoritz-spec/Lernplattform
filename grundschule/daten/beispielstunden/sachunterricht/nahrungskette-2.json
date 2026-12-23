@@ -1,0 +1,518 @@
+{
+ "thema": "sachunterricht/nahrungskette",
+ "titel": "Der Luchs will weiter: Wo muss die Brücke hin?",
+ "kurz": "Die Kinder planen mit möglichst wenigen Brücken und Baumstreifen Wege zwischen Wäldern und prüfen, welcher Schutz zu welcher Gefahr passt.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Schutzmaßnahmen für Tiere des Waldes ableiten und an einem Plan begründen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "selbst"
+   ],
+   "quelle": {
+    "id": "th26-s-3",
+    "t": "die Bedeutung des Waldes für Tiere, Pflanzen und Menschen erkennen und geeignete Schutzmaßnahmen ableiten (BNE, BO)"
+   }
+  },
+  "kinderziel": "Heute finden wir heraus, wie Tiere wieder von Wald zu Wald kommen und welcher Schutz wirklich hilft.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an drei Kartenpaaren",
+     "mass": "richtig",
+     "inhalt": "Hindernissen für Tiere passende Verbindungen",
+     "op": "zuordnen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit den Bildern auf den Verbindungskarten",
+     "erw": "mit der Angabe, welches Tier die Verbindung nutzen kann"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "auf einem Plan mit Brücken- und Baumstreifenplättchen",
+     "mass": "nach den Spielregeln",
+     "inhalt": "getrennte Waldstücke",
+     "op": "verbinden"
+    },
+    "th": [
+     "methode",
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "Westwald und Südwald, mit der Hinweiskarte",
+     "erw": "alle drei Wälder mit möglichst wenigen Plättchen, auch nach dem Bau neuer Häuser"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am eigenen Plan",
+     "mass": "mit den Feldnamen",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum eine Verbindung an einer Stelle nützt und an einer anderen nicht"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Die Brücke auf … nützt nichts, weil …“",
+     "erw": "mit einem Vergleich zweier Wege nach der Zahl der Plättchen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Fall des Dachses",
+     "mass": "mit einem Grund",
+     "inhalt": "einen Schutz, der zur Ursache der Gefahr passt,",
+     "op": "auswählen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "aus drei Schutzkarten mit dem Satzanfang „Das hilft, weil …“",
+     "erw": "mit der Begründung, warum die beiden anderen Karten nicht helfen"
+    },
+    "quelle": {
+     "id": "th26-s-3",
+     "t": "die Bedeutung des Waldes für Tiere, Pflanzen und Menschen erkennen und geeignete Schutzmaßnahmen ableiten (BNE, BO)"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Er ist wieder da",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Erzählen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [],
+    "lehrer": "Legt das Bild vom Luchs in die Mitte und wartet.\nErzählt den Text „Der Luchs ist zurück“ (Notizen).\nLegt drei Punktkärtchen „Harz“, „Bayerischer Wald“, „Pfälzerwald“ weit auseinander auf den Boden.\nFragt: „Was liegt wohl dazwischen?“ und legt zu jeder Antwort ein Stück Band als Sperre.\nSchreibt die Frage an: Wie kommt ein Tier von Wald zu Wald?",
+    "kinder": "Nennen den Luchs und erzählen, was sie über ihn wissen.\nHören zu.\nSehen die drei weit entfernten Punkte.\nVermuten: „Städte“, „Autobahnen“, „Bahngleise“, „Felder“, „Flüsse“.\nLesen die Frage und äußern erste Ideen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Luchsbild (App, Waldtiere), 3 Ortskärtchen, Wollfaden oder Band"
+     }
+    ],
+    "kommentar": "Eine Rückkehr, die noch nicht zu Ende ist, gibt dem Artenschutz eine Geschichte und eine offene Frage. Die Sperren aus Band machen „zerschnitten“ sichtbar, bevor das Wort fällt."
+   },
+   {
+    "phase": "Was trennt, was verbindet?",
+    "min": 10,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Think-Pair-Share",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt drei Hinderniskarten aus und liest sie vor.\nLegt ungeordnet die drei Verbindungskarten dazu und sagt: „Flüstert zu zweit: Was passt wohin, und wem hilft es?“\nRuft drei Paare auf, die je eine Karte legen.\nFragt: „Würde der Krötentunnel auch dem Luchs helfen?“ und lässt vermuten.\nSagt: „So eine Verbindung heißt Wildkorridor.“",
+    "kinder": "Hören die Hindernisse.\nBeraten zu zweit.\nLegen: Autobahn zur begrünten Brücke, Bahnlinie zum Krötentunnel, freie Felder zum Baumkorridor. Sie sagen: „Über die Brücke kann ein Reh oder ein Luchs.“\nVermuten: „Der Tunnel ist für kleine Tiere gebaut, der Luchs ist viel größer.“\nSprechen das Wort nach.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "3 Hinderniskarten, 3 Verbindungskarten"
+     }
+    ],
+    "kommentar": "Die drei Lösungen werden erst gemeinsam geklärt, damit in der Planungsaufgabe nur noch über den Ort und nicht über die Wörter nachgedacht werden muss. Die Tunnelfrage zeigt, dass Verbindung und Tier zusammenpassen müssen.",
+    "auftrag": [
+     "10 Minuten",
+     "Ordnet jedem Hindernis eine Verbindung zu.",
+     "Zu zweit flüstern, dann im Kreis",
+     "Bilder auf den Verbindungskarten",
+     "Fertig, wenn alle drei Paare liegen.",
+     "Die Klasse zeigt mit dem Daumen, ob das Paar passt.",
+     "Hindernisse und Verbindungen"
+    ]
+   },
+   {
+    "phase": "Planungsbüro: Wege für den Luchs",
+    "min": 25,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Erkunden"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Bildet 6 Vierergruppen und verteilt Spielplan, Plättchen, Luchsfigur und Blatt.\nLiest die Regeln vor und macht an der Tafel zwei Züge vor: einen erlaubten und einen schrägen, der nicht gilt.\nSagt: „Jede Verbindung kostet viel Arbeit und Geld. Braucht so wenige Plättchen wie möglich.“\nGibt Basisgruppen die Hinweiskarte, starken Gruppen nach Aufgabe 2 den Umschlag „Neue Häuser“ (Aufgabe 3).\nFragt an den Tischen: „Wo steht dein Luchs nach dieser Brücke?“",
+    "kinder": "Verteilen die Rollen Legen, Luchs ziehen, Prüfen, Ansagen und wechseln nach jeder Aufgabe.\nProbieren Stellen aus und ziehen den Luchs Feld für Feld.\nZählen die Plättchen und suchen einen kürzeren Weg.\nJedes Kind trägt die Felder auf seinem Blatt ein. Basis löst Aufgabe 1, die anderen 1 und 2, schnelle Gruppen auch 3. Aufgabe 4 folgt später.\nAntworten: „Auf C1 steht er vor den Häusern und kommt nicht weiter.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe: Plan auf A3, 2 Brücken- und 4 Baumstreifenplättchen, 1 Spielfigur; Hinweiskarten, Umschläge „Neue Häuser“"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Weil jedes Plättchen zählt, reicht bloßes Zupflastern nicht: Die Kinder müssen schauen, was auf beiden Seiten einer Stelle liegt. Die Häuser hinter der Autobahn sind die eingebaute Denkfalle. Verschobene Plättchen machen Fehlversuche folgenlos.",
+    "auftrag": [
+     "25 Minuten",
+     "Verbindet die Wälder mit möglichst wenigen Plättchen.",
+     "In der Vierergruppe mit wechselnden Rollen",
+     "Regelkasten auf dem Blatt, Hinweiskarte",
+     "Fertig, wenn der Luchs ohne Sprung ankommt und die Felder notiert sind.",
+     "Ein Kind zieht den Luchs, die anderen prüfen jeden Schritt.",
+     "Planungsbüro, Blatt „Wege für den Luchs“"
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Luchs, Kröte, Baum",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [],
+    "lehrer": "Ruft im Wechsel „Luchs“, „Kröte“ oder „Baum“, erst langsam, dann schneller.\nBeendet mit „Baum“ und drei ruhigen Atemzügen.",
+    "kinder": "Luchs: leise auf der Stelle schleichen. Kröte: in die Hocke gehen und kurz hüpfen. Baum: still stehen, Arme als Äste.\nAtmen aus und setzen sich.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "kein Material"
+     }
+    ],
+    "kommentar": "Nach langem Sitzen über dem Plan hilft Bewegung, die anschließende Begründungsarbeit konzentriert zu beginnen."
+   },
+   {
+    "phase": "Hält euer Weg?",
+    "min": 18,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Partnerkontrolle",
+     "Unterrichtsgespräch",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Lässt Gruppe 1 und 2, 3 und 4, 5 und 6 die Plätze tauschen: „Zieht den Luchs über den fremden Plan. Legt einen Finger auf jede Stelle, die nicht gilt.“\nZeichnet derweil den Plan an die Tafel.\nMarkiert die genannten Felder. Fragt: „Warum keine Brücke auf C1 oder C2?“ und „Warum ist C4 besser als C5?“\nFragt: „Auf F3 werden Häuser gebaut. Was ändert sich für den Luchs?“\nSchreibt an: Eine Verbindung nützt nur, wenn auf beiden Seiten der Weg weitergeht.",
+    "kinder": "Prüfen den Plan der Nachbargruppe und geben ihn zurück.\nVergleichen mit dem eigenen Plan.\nAntworten: „Hinter C1 und C2 stehen Häuser.“ „Über C4 braucht man 2 Plättchen, über C5 sind es 3.“\nAntworten: „Dann braucht er einen neuen Weg über E3 und E2. Es kostet ein Plättchen mehr.“\nLösen Aufgabe 4 und schreiben den Merksatz dazu.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafelplan 6 mal 5 Felder, farbige Kreide"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Das Prüfen am fremden Plan verlangt, die Regeln auf eine andere Lösung anzuwenden. Der Vergleich von C4 und C5 zeigt, dass mehrere Wege gehen und trotzdem einer sparsamer ist.",
+    "auftrag": [
+     "18 Minuten",
+     "Prüft den fremden Weg und begründet, wo eine Brücke nützt.",
+     "Zwei Gruppen tauschen, dann alle",
+     "Regelkasten, Satzanfang „Die Brücke auf … nützt, weil …“",
+     "Fertig, wenn du zu einer Stelle einen Grund sagen kannst.",
+     "Luchsfigur auf dem fremden Plan, Vergleich an der Tafel",
+     "Prüfen und begründen"
+    ]
+   },
+   {
+    "phase": "Neuer Fall: der Dachs",
+    "min": 14,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Vorlesen",
+     "Think-Pair-Share",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Liest den Text „Der Dachs im Fuchsbau“ (Notizen) vor und klärt „Bau“.\nHängt die drei Schutzkarten an die Tafel: „Eine Grünbrücke bauen.“ „Kein Giftgas mehr in Baue leiten.“ „Dem Dachs Futter hinstellen.“\nSagt: „Wählt zu zweit eine Karte und sagt den Grund.“\nFragt: „Was war beim Luchsplan das Problem, was ist es hier?“\nErgänzt an der Tafel: Erst die Ursache suchen, dann den Schutz wählen.",
+    "kinder": "Hören zu und erklären, warum der Dachs in Gefahr war, obwohl man den Fuchs treffen wollte.\nLesen die Karten.\nWählen: „Kein Giftgas mehr, weil das Gas die Gefahr war.“ Starke Paare sagen auch: „Eine Brücke hält das Gas nicht auf. Wildtiere soll man nicht füttern.“\nAntworten: „Beim Plan war der Weg unterbrochen, beim Dachs war es das Gift.“\nLesen den Satz gemeinsam.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "3 Schutzkarten, Vorlesetext"
+     }
+    ],
+    "kommentar": "Ohne diesen zweiten Fall könnte hängen bleiben, dass Artenschutz immer Brückenbauen heißt. Der Dachs zeigt eine andere Ursache und zwingt zum Auswählen.",
+    "auftrag": [
+     "14 Minuten",
+     "Wählt den Schutz, der dem Dachs hilft, und begründet.",
+     "Zu zweit, dann alle",
+     "Drei Schutzkarten, Satzanfang „Das hilft, weil …“",
+     "Fertig, wenn ihr eine Karte und einen Grund habt.",
+     "Ein anderes Paar sagt, ob der Grund zur Ursache passt.",
+     "Der Fall Dachs"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Zeigt auf die Frage vom Anfang und auf die Bandsperren.\nFragt: „Was kann unser Plan nicht zeigen?“\nFragt: „Wo in unserer Gegend könnte ein Tier auf ein Hindernis stoßen?“\nLässt mit dem Daumen einschätzen: „Ich kann begründen, wo eine Verbindung nützt.“",
+    "kinder": "Beantworten die Frage: „Mit Wildkorridoren, zum Beispiel Brücken oder Baumstreifen.“\nNennen Grenzen: „Echte Tiere laufen nicht in Kästchen.“ „Wir wissen nicht, ob sie die Brücke finden.“\nNennen Straßen oder Gleise, die sie kennen.\nSchätzen sich ein.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Frage vom Anfang, Tafelbild"
+     }
+    ],
+    "kommentar": "Die Frage nach den Grenzen hält fest, dass der Plan ein Modell ist. Der Blick in die eigene Gegend macht aus dem Spielplan eine Frage an die Umgebung."
+   }
+  ],
+  "material": "Einstieg: Luchsbild, 3 Ortskärtchen „Harz“, „Bayerischer Wald“, „Pfälzerwald“, Wollfaden oder Band\n3 große Hinderniskarten und 3 große Verbindungskarten (Wortlaut in den Notizen)\nJe Kind: Blatt „Wege für den Luchs“\nJe Gruppe (6 Gruppen): Plan auf A3, 2 Plättchen „Brücke“, 4 Plättchen „Baumstreifen“, 1 Spielfigur als Luchs\nBasis: Hinweiskarte (je Basisgruppe 1)\nErweitert: Umschlag „Neue Häuser“ (je Gruppe 1)\n3 Schutzkarten: „Eine Grünbrücke bauen.“, „Kein Giftgas mehr in Baue leiten.“, „Dem Dachs Futter hinstellen.“\nTafelplan mit 6 Spalten A bis F und 5 Zeilen, farbige Kreide, Timer",
+  "notizen": "Didaktischer Schwerpunkt\n– Schutz muss zur Ursache passen. Eine Verbindung hilft nur dort, wo der Weg auf beiden Seiten weitergeht.\n– Der Plan ist ein Modell. Dass Tiere nur durch Wald gehen, ist eine Spielregel und keine Tatsache.\nText zum Erzählen: Der Luchs ist zurück\n– „Vor mehr als hundert Jahren war der Luchs bei uns verschwunden. Dann haben Menschen ihn wieder angesiedelt. Er ist immer noch selten. Junge Luchse werden vor allem in drei Gegenden geboren: im Harz, im Bayerischen Wald und im Pfälzerwald.“\nText zum Vorlesen: Der Dachs im Fuchsbau\n– „Früher sollten Füchse getötet werden, weil sie die Tollwut weitergaben, eine gefährliche Krankheit. Dafür leitete man Giftgas in ihre Höhlen, die man Bau nennt. Doch oft wohnt im selben Bau auch ein Dachs. So traf das Gift die Dachse mit. Bald gab es nur noch sehr wenige.“\nKarten\n– Hindernisse: „Autobahn mitten durch den Wald“, „Bahnlinie auf dem Weg der Kröten“, „Felder zwischen zwei kleinen Wäldern“.\n– Verbindungen mit kleiner Zeichnung: „begrünte Brücke“, „Krötentunnel“, „Baumkorridor: ein Streifen aus Bäumen“.\n– Hinweiskarte Basis: „Schaut links und rechts von der Autobahn. Stehen dort Häuser? Dann sucht eine andere Stelle. Ihr braucht 1 Brücke und 1 Baumstreifen.“\n– Umschlag „Neue Häuser“: „Auf F3 werden Häuser gebaut. Findet einen neuen Weg zum Nordwald.“\nLösungen zum Plan\n– Aufgabe 1: Brücke auf C4, Baumstreifen auf D4. Über C5 ginge es auch, braucht aber 3 Plättchen (B5, C5, D5).\n– Aufgabe 2: zusätzlich Baumstreifen auf F3, zusammen 3 Plättchen.\n– Aufgabe 3: F3 entfällt, dafür E3 und E2, zusammen 4 Plättchen.\nDifferenzierung\n– Basis: Aufgaben 1 und 4 mit Hinweiskarte, im Dachsfall Satzanfang.\n– Erweitert: Aufgaben 2 und 3, Vergleich zweier Wege, im Dachsfall auch die falschen Karten begründen.\n– Alle legen, ziehen, prüfen und sagen an.\nVorbereitung\n– Das Blatt je Gruppe zusätzlich auf A3 vergrößern, es ist der Spielplan. Plättchen aus Karton, so groß wie ein halbes Feld.\n– Gibt es in der Nähe eine Grünbrücke oder einen Krötentunnel, ein Foto davon für den Einstieg in die Reflexion mitbringen.\n– Die Zahlen zum Luchs gelten für den Stand der Waldfibel und können sich ändern.\nWenn die Zeit knapp wird\n– Aufgabe 3 nur an der Tafel besprechen. Den Plantausch durch eine Vorführung einer Gruppe ersetzen.",
+  "sachanalyse": "Verbindungen für Wildtiere\n– Siedlungen und Verkehrswege zerschneiden die Wälder und behindern Tiere auf ihren Wanderungen [[wf 73]]\n– Wildkorridore sollen Abhilfe schaffen [[wf 73]]\n– Beispiele sind Krötentunnel unter Bahnlinien, begrünte Brücken über Autobahnen und Baumkorridore zwischen einzelnen Wäldern [[wf 73]]\nVerschwinden und zurückkommen\n– Der Luchs galt um 1900 in Mittel- und Westeuropa als ausgerottet, Wiederansiedlungen brachten ihn zurück [[wf 61]]\n– Luchse sind in Deutschland noch selten, die Waldfibel nennt Nachwuchs nur im Harz, im Bayerischen Wald und im Pfälzerwald [[wf 61]]\n– Der Wolf war seit etwa 1850 ausgerottet und ist nach Deutschland zurückgekehrt [[wf 61]]\n– Das Giftgas, das man bis in die 1970er-Jahre gegen den Fuchs als Tollwutüberträger in Fuchsbaue leitete, brachte den Dachs an den Rand des Aussterbens, weil beide sich oft einen Bau teilen [[wf 55]]\nWeiterer Zusammenhang\n– Rehe sind die bevorzugte Beute des Luchses [[wf 17, 21, 33, 37, 41, 53, 55, 57, 61, 65, 71, 73, 75]]\n– Wildtiere soll man nicht füttern, weil sie dadurch ihre Scheu vor Menschen verlieren [[wf 65]]\n– Die biologische Vielfalt ist weltweit gefährdet [[lkb 117]]",
+  "lernvoraussetzungen": "Die Kinder wissen, dass Tiere Nahrung und einen Lebensraum brauchen. Sie können in einem Raster ein Feld mit Buchstabe und Zahl benennen oder lernen es beim Vormachen. Arbeit in Vierergruppen mit Rollen ist bekannt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Felder in einem Raster benennen",
+     "kb": "methode",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "wissen, dass Tiere zum Leben Raum und Nahrung brauchen",
+     "kb": "sach",
+     "tz": [
+      1,
+      4
+     ]
+    },
+    {
+     "t": "sich in der Gruppe auf einen Zug einigen",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Wenn irgendwo eine Brücke steht, ist den Tieren schon geholfen."
+    },
+    {
+     "t": "Tiere kann man am besten schützen, indem man sie füttert."
+    },
+    {
+     "t": "Räuber sind böse und müssen nicht geschützt werden."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Hinweiskarte für Basisgruppen und Zusatzaufgabe für schnelle Gruppen",
+     "art": "diff"
+    },
+    {
+     "t": "Dachsfall mit Satzanfang oder mit Begründung aller drei Karten",
+     "art": "diff"
+    },
+    {
+     "t": "Wildkorridor, ausgerottet und Bau mit Beispielen klären",
+     "art": "sprache"
+    },
+    {
+     "t": "Plan vergrößern und Plättchen vorbereiten",
+     "art": "material"
+    },
+    {
+     "t": "Zwei Züge an der Tafel vormachen",
+     "art": "methode"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann an drei Kartenpaaren richtig Hindernissen für Tiere passende Verbindungen zuordnen.",
+   "Der Schüler kann auf einem Plan mit Brücken- und Baumstreifenplättchen nach den Spielregeln getrennte Waldstücke verbinden.",
+   "Der Schüler kann am eigenen Plan mit den Feldnamen begründen, warum eine Verbindung an einer Stelle nützt und an einer anderen nicht.",
+   "Der Schüler kann am Fall des Dachses mit einem Grund einen Schutz, der zur Ursache der Gefahr passt, auswählen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Wege für den Luchs",
+   "s": {
+    "titel": "Wege für den Luchs",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "titel": "Regeln für den Luchs",
+     "text": "Er geht nur auf Wald und auf Plättchen, Seite an Seite, nie schräg.\n**Brücke:** nur auf die Autobahn, der Luchs geht gerade hinüber.\n**Baumstreifen:** nur auf ein Feld. Auf Häuser darf nichts.",
+     "stil": "merk",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "zellen": [
+      [
+       "",
+       "A",
+       "B",
+       "C",
+       "D",
+       "E",
+       "F"
+      ],
+      [
+       "1",
+       "**Westwald**",
+       "**Westwald**",
+       "Autobahn",
+       "Häuser",
+       "Feld",
+       "**Nordwald**"
+      ],
+      [
+       "2",
+       "**Westwald**",
+       "**Westwald**",
+       "Autobahn",
+       "Häuser",
+       "Feld",
+       "**Nordwald**"
+      ],
+      [
+       "3",
+       "**Westwald**",
+       "Feld",
+       "Autobahn",
+       "Feld",
+       "Feld",
+       "Feld"
+      ],
+      [
+       "4",
+       "**Westwald**",
+       "**Westwald**",
+       "Autobahn",
+       "Feld",
+       "**Südwald**",
+       "**Südwald**"
+      ],
+      [
+       "5",
+       "Feld",
+       "Feld",
+       "Autobahn",
+       "Feld",
+       "**Südwald**",
+       "**Südwald**"
+      ]
+     ],
+     "zl": 6,
+     "sp": 7,
+     "kopf": true,
+     "zh": 14,
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "anw": "Verbinde den Westwald mit dem Südwald. Nimm so wenige Plättchen wie möglich. Auf welche Felder legst du sie?",
+     "loesung": "Brücke auf C4, Baumstreifen auf D4",
+     "niveau": 1,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Jetzt soll der Luchs auch in den Nordwald kommen. Was legst du dazu?",
+     "loesung": "Ein Baumstreifen auf F3",
+     "niveau": 2,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Öffne den Umschlag „Neue Häuser“. Finde einen neuen Weg zum Nordwald.",
+     "loesung": "Baumstreifen auf E3 und E2, zusammen 4 Plättchen",
+     "niveau": 3,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Warum nützt eine Brücke auf C1 nichts? Schreibe auch den Merksatz von der Tafel auf.",
+     "loesung": "Hinter C1 stehen Häuser. Eine Verbindung nützt nur, wenn auf beiden Seiten der Weg weitergeht.",
+     "niveau": 0,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

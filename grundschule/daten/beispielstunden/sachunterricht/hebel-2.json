@@ -1,0 +1,464 @@
+{
+ "thema": "sachunterricht/hebel",
+ "titel": "Lieferwagen vor der Stufe: Welche Rampe baut ihr?",
+ "kurz": "Die Kinder testen drei gleich hohe Rampen mit einem Gummiband, wählen unter knappem Platz eine aus und erklären, womit man die leichtere Fahrt bezahlt.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Für ein technisches Problem gemeinsam eine Rampe planen, testen und begründet auswählen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th26-s-11",
+    "t": "kooperativ Lösungen für technische Problemstellungen entwickeln und Aufgaben sinnvoll verteilen (DB),"
+   }
+  },
+  "kinderziel": "Heute finden wir heraus, welche Rampe gut passt und was die leichte Fahrt kostet.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Wagen, Gummiband und Lineal in der Gruppe",
+     "mass": "sorgfältig",
+     "inhalt": "drei gleich hohe Rampen",
+     "op": "testen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit festen Aufgaben und der Messhilfe: Band neben das Lineal halten",
+     "erw": "mit drei Messungen je Rampe und der Prüfung, ob der Vergleich fair ist"
+    },
+    "quelle": {
+     "id": "th26-s-11",
+     "t": "kooperativ Lösungen für technische Problemstellungen entwickeln und Aufgaben sinnvoll verteilen (DB),"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "anhand der eigenen Messwerte",
+     "mass": "in einem Je-desto-Satz",
+     "inhalt": "den Zusammenhang zwischen Rampenlänge und nötiger Kraft",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den Satzstreifen „Je länger“ und „desto“",
+     "erw": "mit einem Satz, der auch den Weg nennt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit dem Gutachtenblatt",
+     "mass": "mit beiden Bedingungen, Platz und Kraft,",
+     "inhalt": "eine Rampe auswählen und die Wahl",
+     "op": "begründen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Wir nehmen die … Rampe, weil …“",
+     "erw": "mit einem Vergleich aller drei Rampen und einem Entwurf mit Kehre"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an Beispielen wie Bergweg und Rollstuhlrampe",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum die leichtere Fahrt einen längeren Weg kostet"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "durch Nachfahren des kurzen und des langen Weges mit dem Finger",
+     "erw": "mit dem Vergleich zum Hebel oder zum Schalten am Fahrrad"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Auftragsklärung",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Erzählen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Stellt einen Bücherstapel (15 cm) auf, davor einen Klebestrich im Abstand von 60 cm, und zeigt den beladenen Wagen.\nLiest den Auftrag vor: „Der Bäckerladen hat eine Stufe. Der Lieferwagen mit Mehl muss hinauf. Vor der Stufe ist nur bis zum Strich Platz, dahinter verläuft der Gehweg.“\nLässt ein Kind den Wagen senkrecht am Gummiband hochheben: „Was beobachtet ihr?“\nZeigt drei Bretter (30, 50, 80 cm) und fragt: „Welches nehmt ihr? Zeigt mit Fingern 1, 2 oder 3.“ Hält die Vermutungen an der Tafel fest.",
+    "kinder": "Sehen Stufe, Strich und Wagen.\nWiederholen die zwei Bedingungen: hinauf und nur bis zum Strich.\nBeobachten: „Das Band wird ganz lang.“\nVermuten, zum Beispiel „Das lange, da ist es am leichtesten“ oder „Das kurze passt am besten“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Bücherstapel, Klebestrich, Wagen am Gummiband, drei Bretter"
+     }
+    ],
+    "kommentar": "Der Auftrag hat zwei Bedingungen, die sich widersprechen können. Dadurch wird aus dem bekannten „flach ist leichter“ eine echte Entscheidung."
+   },
+   {
+    "phase": "Planungsphase",
+    "min": 8,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Teilt sechs Vierergruppen ein: Zieher, Messer, Brettwart, Schreiber.\nFragt: „Was muss bei allen drei Rampen gleich bleiben, damit der Vergleich fair ist?“\nSammelt: Höhe, Wagen und Ladung, Band, Art zu ziehen (langsam, längs zum Brett).\nMacht das Messen vor: „Wenn der Wagen in der Mitte fährt, liest der Messer die Länge des Bandes ab.“\nFragt: „Warum reicht Fühlen mit der Hand nicht?“",
+    "kinder": "Verteilen die Aufgaben.\nNennen: „Immer der gleiche Stapel.“ „Immer der gleiche Wagen.“\nÜbernehmen die vier Regeln an die Tafel mit.\nSehen beim Messen zu und lesen einmal gemeinsam ab.\nAntworten: „Jeder fühlt anders, die Zahl können alle sehen.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "ein Aufbau zum Vormachen, Tafel"
+     }
+    ],
+    "kommentar": "Die Kinder legen die gleichbleibenden Bedingungen selbst fest. Ohne diese Klärung wären die Messwerte nicht vergleichbar."
+   },
+   {
+    "phase": "Bau- und Testphase",
+    "min": 25,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch",
+     "Beobachten"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Gibt Material aus und erinnert: „Zuerst prüfen, ob jedes Brett bis zum Strich passt, dann ziehen.“\nFragt an den Tischen: „Zieht ihr längs zum Brett? Ist die Höhe noch gleich?“\nBei unklaren Werten: dreimal ziehen und den mittleren Wert nehmen.\nGibt nach jeder Rampe das Wechselzeichen für die Aufgaben.",
+    "kinder": "Legen nacheinander jedes Brett an den Stapel und prüfen den Platz: kurz und mittel passen, lang ragt über den Strich.\nZiehen den Wagen langsam hoch, lesen die Bandlänge ab und tragen sie ein.\nWiederholen bei Streit.\nWechseln die Aufgaben, sodass jedes Kind einmal zieht oder misst. Wer fertig ist, ordnet die Rampen nach leicht und schwer und prüft eine noch einmal.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe Bretter, Stapel, Wagen, Gummiband, Lineal, Klebestreifen"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Das Gummiband macht die Kraft sichtbar und messbar. Auch die lange Rampe wird getestet, obwohl sie nicht passt: Nur so erfahren die Kinder, worauf sie verzichten.",
+    "auftrag": [
+     "20 Minuten messen, 5 Minuten aufräumen und ordnen",
+     "Testet alle drei Rampen und tragt ein.",
+     "Vierergruppe mit wechselnden Aufgaben",
+     "Vormachen am Pult, Tafelregeln",
+     "Fertig, wenn Platz und Bandlänge bei allen drei Rampen eingetragen sind.",
+     "Längeres Band heißt mehr Kraft: passt euer Ergebnis zu dem, was ihr gefühlt habt?",
+     "Tabelle im Gutachten"
+    ]
+   },
+   {
+    "phase": "Bewegungspause",
+    "min": 4,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [],
+    "lehrer": "Ruft: „Steiler Berg“: Knie hoch und langsam. „Langer flacher Weg“: locker gehen, viele Schritte.",
+    "kinder": "Gehen am Platz und spüren den Unterschied zwischen wenigen schweren und vielen leichten Schritten.",
+    "medien": [],
+    "kommentar": "Die Bewegung nimmt den Gedanken der Baukonferenz vorweg und lockert nach dem Arbeiten an den Tischen."
+   },
+   {
+    "phase": "Gutachterphase",
+    "min": 18,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Schreiben"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Sagt: „Jetzt seid ihr Gutachter. Der Bäcker braucht eine Empfehlung mit Grund.“\nFragt: „Die lange Rampe war am leichtesten. Warum nehmt ihr sie nicht?“\nGibt Gruppen, die fertig sind, die Kehrenkarte mit zwei 50-cm-Streifen und einem 7,5 cm hohen Podest.\nLässt zwei Gruppen mit verschiedenen Formulierungen ihr Gutachten vorbereiten.",
+    "kinder": "Schreiben Je-desto-Satz und Empfehlung.\nAntworten: „Sie passt nicht bis zum Strich. Die mittlere passt und ist leichter als die kurze.“\nEntwerfen oder bauen eine Rampe mit Kehre: erst hinauf bis zum Podest, umdrehen, weiter hinauf.\nLesen ihr Gutachten in der Gruppe laut und verbessern es.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Kehrenkarten mit Streifen und Podest"
+     }
+    ],
+    "kommentar": "Schreiben zwingt zur Verbindung von Messwert und Entscheidung. Die Kehre zeigt, dass Technik beide Bedingungen zugleich lösen kann, wenn man mehr Aufwand treibt.",
+    "auftrag": [
+     "18 Minuten",
+     "Schreibt das Gutachten: Satz, Empfehlung, Preis der leichten Fahrt.",
+     "Vierergruppe, jedes Kind nennt einen Satz",
+     "Satzstreifen, eigene Tabelle",
+     "Fertig, wenn alle drei Schreibaufgaben gelöst sind.",
+     "Vorlesen: Stehen Platz und Kraft darin?",
+     "Gutachten"
+    ]
+   },
+   {
+    "phase": "Baukonferenz",
+    "min": 15,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Bittet zwei Gruppen, das Gutachten zu lesen und die Rampe vorzuführen.\nLässt eine Gruppe die Kehre zeigen: „Was wird besser, was wird umständlicher?“\nZeichnet Stufe, kurze und lange Rampe an die Tafel und lässt die Wege nachfahren.\nZeigt eine Skizze eines Berges: „Gerader Steilweg oder Serpentinen? Und warum ist eine Rollstuhlrampe so lang?“\nSichert den Satz: „Flacher ist leichter, aber der Weg ist länger. Geschenkt wird nichts.“",
+    "kinder": "Stellen ihre Empfehlung vor, die anderen prüfen beide Bedingungen.\nAntworten: „Flacher und passt, aber man braucht mehr Platz daneben und muss umdrehen.“\nFahren die Wege mit dem Finger nach und vergleichen die Längen.\nErklären: „Serpentinen sind länger, dafür weniger steil.“ „Mit dem Rollstuhl schafft man nur wenig Steigung.“\nSchreiben den Satz unter das Gutachten.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafelskizze, ein Modell mit Kehre"
+     }
+    ],
+    "kommentar": "Erst der Vergleich der Weglängen an der Tafel macht den Preis sichtbar, den die Kinder beim Messen leicht übersehen."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 10,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Partnerinterview",
+     "Daumenprobe"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Holt die Vermutungen vom Anfang: „Würdet ihr jetzt anders zeigen?“\nGibt die Partnerfrage: „Wo hast du schon eine Rampe benutzt, und was war daran lang oder steil?“\nStellt ein Rätsel: „Eine Rampe doppelt so lang: Braucht man mehr, weniger oder gleich viel Kraft?“\nLässt mit dem Daumen einschätzen: „Ich kann erklären, warum man nichts geschenkt bekommt.“",
+    "kinder": "Vergleichen Vermutung und Ergebnis.\nBefragen sich, zum Beispiel „Die Rutsche“, „Die Rampe am Supermarkt“.\nAntworten: „Weniger Kraft, aber doppelt so weit.“\nZeigen den Daumen und nennen, was noch unklar ist.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel mit den Vermutungen"
+     }
+    ],
+    "kommentar": "Die Rückkehr zur Vermutung zeigt den Lernzuwachs. Die Alltagsrampen prüfen, ob die Kinder den Zusammenhang übertragen."
+   }
+  ],
+  "material": "Je Gruppe (6): 3 Bretter aus doppelter Wellpappe oder Holz, 12 cm breit, 30, 50 und 80 cm lang; 1 fester Bücherstapel, 15 cm hoch; Klebestrich 60 cm vor der Stapelkante (gemessen am Boden oder Tisch)\nJe Gruppe: 1 Spielzeugwagen mit fest verklebter Ladung (Beutel Murmeln oder Sand, etwa 300 bis 500 g), 1 Gummiband als Zugschlaufe, 1 langes Lineal (30 cm), Klebeband\nJe Gruppe 1 Satzstreifenpaar „Je länger die Rampe“ und „desto … brauche ich“ (Basis)\nKehrenkarte (Erweitert): „Baut mit zwei 50-cm-Streifen und dem Podest (7,5 cm) eine Rampe mit Kehre. Passt sie bis zum Strich?“ dazu 2 Streifen und 1 Podest\nJe Kind: Blatt „Unser Rampengutachten“\nLehrkraft: ein Aufbau zum Vormachen, Timer, Tafel\nVorher ausprobieren: Beim Ziehen muss das Band bei 30 cm deutlich länger sein als bei 50 cm und dort länger als bei 80 cm (Unterschied etwa 1 cm oder mehr). Sonst Ladung erhöhen oder ein weicheres Band nehmen. Die Bretter dürfen sich nicht durchbiegen.",
+  "notizen": "Didaktischer Schwerpunkt\n– Ein Zusammenhang an der Rampe: gleiche Höhe, längeres Brett, weniger Kraft, längerer Weg.\n– „Kraft“ meint den Zug am Wagen, abgelesen am Band, nicht wie stark ein Kind ist.\n– Nicht behaupten, man spare Arbeit: Man spart Kraft und zahlt mit Weg.\n– Die Bandlänge ist kein Kraftwert in Newton. Sie zeigt nur: mehr oder weniger.\nPlatz prüfen\n– Gemessen wird waagerecht von der Stufe aus. Die Rampen ragen etwa 26 cm (kurz), 48 cm (mittel) und 79 cm (lang) weit. Nur die lange geht über den Strich.\n– Brettlänge heißt: Länge der schrägen Fahrbahn, sie liegt oben auf der Stapelkante auf.\nKehre (Erweitert)\n– Zwei Stücke zu 50 cm liegen nebeneinander, jedes überwindet 7,5 cm. Jedes ragt etwa 49 cm weit. Die Rampe ist flacher als das 80-cm-Brett.\n– Unten beginnt Stück 1 und führt von der Stufe weg hinauf auf das Podest. Dort wird der Wagen gedreht, Stück 2 führt daneben zurück auf die Stufe.\n– Das Podest (zum Beispiel Bücher, etwa 25 cm breit) steht zwischen 49 cm und dem Strich. Steht es weiter weg, reicht Stück 2 nicht bis zur Stufe.\nTafelbild\n– Überschrift: Welche Rampe? Zwei Bedingungen: Sie passt bis zum Strich. Der Wagen lässt sich leicht ziehen.\n– Fairer Test: gleiche Höhe, gleicher Wagen, gleiches Band, langsam längs zum Brett ziehen.\n– Zwei Skizzen (steil und flach). Merksatz: Flacher ist leichter, aber der Weg ist länger.\nDifferenzierung\n– Basis: feste Aufgaben, Messhilfe, Satzstreifen; Ziel ist, die Rampen nach leicht und schwer zu ordnen.\n– Erweitert: drei Messungen, Kehrenkarte, Vergleich mit Hebel oder Fahrradschaltung.\n– Alle ziehen mindestens einmal selbst.\nSicherheit\n– Gummibänder nicht spannen und loslassen, nicht in Richtung Gesicht; rissige Bänder austauschen.\n– Bücherstapel mit Klebeband sichern. Pappe vorher schneiden, Kinder arbeiten nicht mit Cutter.\nWenn die Zeit knapp wird\n– Nur einmal je Rampe messen, die Kehre nur zeichnen, die Bewegungspause auf 2 Minuten kürzen.",
+  "sachanalyse": "Die schiefe Ebene\n– Eine schiefe Ebene oder Rampe verlängert den Weg und verringert die nötige Kraft [[leigr]]\n– Einfache Maschinen erleichtern die Arbeit, doch die Arbeit im physikalischen Sinn lässt sich nicht sparen [[leigr]]\n– Hebel, Flaschenzug, Rad auf der Welle, Keil und Schraube gelten als die fünf einfachen Maschinen der Antike [[dmkt77]]\nRampen untersuchen\n– Man kann einen kleinen Wagen über eine kurze, mittlere und lange Rampe auf gleiche Höhe ziehen und die Kraft spüren [[moelkg 43]]\n– Genauer geht es mit einer Feder: Je weiter sie sich dehnt, desto mehr Kraft ist nötig, bei der flachen Rampe dehnt sie sich am wenigsten [[moelkg 43]]\n– Der Vergleich von kurzem, steilem und langem, flachem Weg lässt sich auf Rampen für Rollstühle übertragen [[moelkg 43]]\nWas Kinder mitbringen\n– Dass eine flache Rampe leichter geht, ist den meisten klar, den Preis des längeren Weges kennen nur wenige [[moelkg 50–51]]\n– Beim Bergweg oder beim Schalten am Fahrrad fällt der längere Weg eher auf als beim Hebel [[moelkg 51]]\n– Viele halten Kraft für eine Eigenschaft, die man hat, in der Physik wirkt sie zwischen zwei Dingen [[moelkg 49]]",
+  "lernvoraussetzungen": "Die Kinder können mit dem Lineal Längen in Zentimetern messen und Zahlen vergleichen. Dass es auf einem flachen Weg leichter geht, kennen viele aus dem Alltag. Arbeiten mit verteilten Aufgaben in Vierergruppen ist bekannt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Längen in Zentimetern ablesen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "Bedingungen eines Versuchs gleich halten",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "Aufgaben in der Gruppe verteilen und wechseln",
+     "kb": "selbst",
+     "tz": [
+      1,
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Eine längere Rampe ist nur anstrengender, weil der Weg weiter ist."
+    },
+    {
+     "t": "Bei der flachen Rampe spart man alles, sie hat keinen Nachteil.",
+     "b": [
+      "moelkg",
+      "50–51"
+     ]
+    }
+   ],
+   "kons": [
+    {
+     "t": "Satzstreifen und feste Messhilfe für unsichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Kehrenkarte für schnelle Gruppen",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter steil, flach, Kraft, Weg an die Tafel schreiben",
+     "art": "sprache"
+    },
+    {
+     "t": "Alle Bänder und Ladungen vorher testen",
+     "art": "material"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann mit Wagen, Gummiband und Lineal in der Gruppe sorgfältig drei gleich hohe Rampen testen.",
+   "Der Schüler kann anhand der eigenen Messwerte in einem Je-desto-Satz den Zusammenhang zwischen Rampenlänge und nötiger Kraft beschreiben.",
+   "Der Schüler kann mit dem Gutachtenblatt mit beiden Bedingungen, Platz und Kraft, eine Rampe auswählen und die Wahl begründen.",
+   "Der Schüler kann an Beispielen wie Bergweg und Rollstuhlrampe mit eigenen Worten erklären, warum die leichtere Fahrt einen längeren Weg kostet."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Rampengutachten",
+   "s": {
+    "titel": "Unser Rampengutachten",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "text": "**Auftrag:** Der beladene Wagen muss die Stufe hinauf. Vor der Stufe ist nur **60 cm** Platz.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "zellen": [
+      [
+       "Rampe",
+       "Brett",
+       "passt bis zum Strich? (ja/nein)",
+       "Gummiband beim Ziehen (cm)",
+       "Rang: 1 = am leichtesten"
+      ],
+      [
+       "kurz",
+       "30 cm",
+       "[ja]",
+       "",
+       "[3]"
+      ],
+      [
+       "mittel",
+       "50 cm",
+       "[ja]",
+       "",
+       "[2]"
+      ],
+      [
+       "lang",
+       "80 cm",
+       "[nein]",
+       "",
+       "[1]"
+      ]
+     ],
+     "zl": 4,
+     "sp": 5,
+     "kopf": true,
+     "zh": 11,
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "anw": "Schreibe: Je länger die Rampe, desto …",
+     "loesung": "Je länger die Rampe, desto weniger Kraft brauche ich und desto länger ist der Weg.",
+     "niveau": 1,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Gutachten: Welche Rampe soll der Bäcker nehmen? Begründe mit Platz und Kraft.",
+     "loesung": "Die mittlere Rampe. Sie passt bis zum Strich und man braucht weniger Kraft als bei der kurzen.",
+     "niveau": 2,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Was bekommt man bei einer flachen Rampe nicht geschenkt?",
+     "loesung": "Den Weg: Er ist länger. Man spart Kraft, aber keine Arbeit.",
+     "niveau": 2,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Für Profis: Zeichne oder beschreibe eine Rampe mit Kehre, die flach ist und bis zum Strich passt.",
+     "loesung": "Zwei Stücke zu 50 cm nebeneinander, dazwischen ein Podest auf halber Höhe (7,5 cm). Der Weg ist 100 cm lang.",
+     "niveau": 3,
+     "z": 5,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

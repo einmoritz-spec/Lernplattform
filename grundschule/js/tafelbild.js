@@ -40,17 +40,21 @@ window.TafelBild = (() => {
     });
   }
 
+  /* steckt das Bild noch in einem Feld oder Tafelbild irgendeiner Klasse? Dann bleibt es gespeichert, auch wenn es aus der Liste fällt */
+  const gebraucht = src => { try { return [localStorage.getItem("gsp.klassenwerkzeuge") || "", JSON.stringify(window.KL?.D || "")].some(t => t.includes(`"${src}"`)); } catch { return true; } };
+  const loeschen = src => { if (String(src).startsWith("idb:") && !gebraucht(src)) idb("delete", src.slice(4)).catch(() => { }); };
+
   /* ---------- in die Liste und ans Tafeltool ---------- */
   function aufnehmen(b) {
     const l = liste().filter(x => x.src !== b.src);
     l.unshift({ src: b.src, titel: b.titel || "", quelle: b.quelle || "", t: Date.now() });
     /* aus der Liste gefallene eigene Bilder auch aus IndexedDB löschen */
-    l.slice(MAX).forEach(x => String(x.src).startsWith("idb:") && idb("delete", x.src.slice(4)).catch(() => { }));
+    l.slice(MAX).forEach(x => loeschen(x.src));
     merken(l);
   }
   function entfernen(src) {
     merken(liste().filter(x => x.src !== src));
-    if (String(src).startsWith("idb:")) idb("delete", src.slice(4)).catch(() => { });
+    loeschen(src);
   }
   function senden(b) {
     aufnehmen(b);

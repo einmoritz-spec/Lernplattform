@@ -1,0 +1,469 @@
+{
+ "thema": "sachunterricht/teich-see",
+ "titel": "Schilf, Seerose, Tauchpflanze: Wer wächst wie tief im See?",
+ "kurz": "Die Kinder bauen ein Seeprofil, ordnen die Pflanzengürtel nach der Wassertiefe und erklären, warum in der dunklen Tiefe nichts wächst.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Beziehungen zwischen Lebewesen im Lebensraum Gewässer beschreiben",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th15-s-6",
+    "t": "Beziehungen zwischen Lebewesen im Lebensraum Gewässer beschreiben"
+   }
+  },
+  "kinderziel": "Heute finden wir heraus, welche Pflanzen wie tief im See wachsen und wer sie braucht.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Hilfe der Forscherkarte",
+     "mass": "sachgerecht",
+     "inhalt": "einen Pflanzengürtel mit seinen Pflanzen und seiner Wassertiefe",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Foto und den Satzanfängen „Hier wachsen …“ und „Das Wasser ist …“",
+     "erw": "mit einem Vergleich zum Nachbargürtel"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Seeprofil auf dem Boden",
+     "mass": "in der richtigen Reihenfolge",
+     "inhalt": "die Pflanzengürtel vom Ufer zur Tiefe",
+     "op": "ordnen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit Wortkarten an den Nummern 1 bis 4",
+     "erw": "mit zusätzlichen Schwarzerlen und Weiden auf dem Land und der dunklen Tiefenzone am anderen Ende"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Beispiel der dunklen Tiefe",
+     "mass": "mit dem Wort Licht",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum in der Tiefenzone keine Pflanzen wachsen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Dort wachsen keine Pflanzen, weil …“",
+     "erw": "mit der Übertragung auf einen trüben See, in den wenig Licht dringt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Beispiel der Seerosen und Unterwasserpflanzen",
+     "mass": "mit einem Grund",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "wozu Tiere die Pflanzen im See brauchen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Die Fische brauchen die Pflanzen, weil …“",
+     "erw": "mit einer zweiten Beziehung, zum Beispiel Sauerstoff oder Nahrung"
+    },
+    "quelle": {
+     "id": "th15-s-6",
+     "t": "Beziehungen zwischen Lebewesen im Lebensraum Gewässer beschreiben"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [],
+    "lehrer": "Zeigt das Foto eines Sees mit Schilfufer und wartet.\nFragt: „Warum wächst das Schilf am Rand und nicht mitten im See?“\nHält die Vermutungen an der Tafel fest und schreibt die Forscherfrage dazu: Wer wächst wie tief?",
+    "kinder": "Beschreiben, was sie sehen: Schilf am Ufer, Bäume, offenes Wasser.\nVermuten, zum Beispiel „In der Mitte ist es zu tief“ oder „Da ist kein Boden für die Pflanzen“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Foto eines Sees mit Schilfufer am Bildschirm"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel mit der Forscherfrage"
+     }
+    ],
+    "kommentar": "Das Foto zeigt genau das, was in der Stunde erklärt wird. Die Vermutungen bleiben stehen und werden am Ende geprüft."
+   },
+   {
+    "phase": "Hinführung",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Legt mit blauen und braunen Tüchern einen See im Querschnitt auf den Boden: flaches Ufer, dann immer tiefer. Markiert mit einem Seil die Wasseroberfläche.\nFragt: „Wo ist das Wasser flach, wo ist es tief? Wo kommt viel Sonnenlicht an den Boden?“\nKlärt die Wörter Ufer, freies Wasser und Tiefe mit Wortkarten.",
+    "kinder": "Zeigen die flachen und tiefen Stellen und legen die Wortkarten an.\nVermuten: „Unten ist es dunkel, weil das Licht nicht so weit kommt.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "blaue und braune Tücher, ein Seil"
+     },
+     {
+      "typ": "frei",
+      "name": "Wortkarten Ufer, freies Wasser, Tiefe"
+     }
+    ],
+    "kommentar": "Das Profil auf dem Boden macht die Tiefe sichtbar, die ein Foto nicht zeigt. Es trägt die ganze Stunde als gemeinsames Modell."
+   },
+   {
+    "phase": "Erarbeitung",
+    "min": 27,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Textarbeit"
+    ],
+    "tz": [
+     1,
+     2,
+     4
+    ],
+    "lehrer": "Teilt Vierergruppen ein und gibt jeder eine Forscherkarte. Bei mehr als vier Gruppen kommt eine Karte doppelt vor. Stellt den Auftrag vor.\nBegleitet und fragt nach: „Wie tief ist es bei euch? Wer könnte sich zwischen euren Pflanzen verstecken?“\nGibt schnellen Gruppen den Zusatzauftrag, den Nachbargürtel zu vergleichen.",
+    "kinder": "Lesen ihre Forscherkarte, betrachten das Foto und klären Wörter.\nMalen ihre Pflanzen auf große Papierstreifen und schreiben die Wassertiefe dazu.\nÜben zwei Sätze, mit denen sie ihren Gürtel vorstellen.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe: Papierstreifen und Filzstifte"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Jede Gruppe wird Fachfrau oder Fachmann für genau einen Gürtel. So bleibt der Text kurz und jedes Kind hat etwas zu erzählen.",
+    "auftrag": [
+     "25 Minuten",
+     "Lest die Karte, malt eure Pflanzen auf den Streifen und übt zwei Sätze.",
+     "In eurer Vierergruppe: lesen, malen, schreiben, vorstellen",
+     "Foto und Satzanfänge, Fragekarte am Lehrertisch",
+     "Fertig, wenn Pflanzen und Wassertiefe auf dem Streifen stehen und zwei Sätze geübt sind.",
+     "Lest euch die Sätze gegenseitig vor und vergleicht sie mit der Karte.",
+     "Forscherkarte eures Gürtels und Papierstreifen"
+    ]
+   },
+   {
+    "phase": "Bewegungspause",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [],
+    "lehrer": "Ruft nacheinander „Schilf!“, „Seerose!“, „Tauchpflanze!“ und „Alge!“.",
+    "kinder": "Werden zur Pflanze: hoch aufrecht wie Schilf, flache Arme wie ein Seerosenblatt, wiegend in der Hocke wie eine Tauchpflanze, ganz klein am Boden wie die Alge.",
+    "medien": [
+     {
+      "typ": "thema",
+      "ref": "sachunterricht/teich-see?abschnitt=spiele",
+      "name": "Pflanzenzonen-Reihe aus den Spielen"
+     }
+    ],
+    "kommentar": "Die Bewegungen bilden die Tiefe mit dem Körper ab und bereiten das Ordnen vor."
+   },
+   {
+    "phase": "Sicherung",
+    "min": 17,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Präsentation",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "lehrer": "Ruft die Gruppen von oben nach unten auf und lässt jeden Streifen ins Seeprofil legen.\nFragt: „Stimmt die Reihenfolge? Warum liegt dein Gürtel dort?“\nZeigt auf die dunkle Stelle ganz unten: „Warum liegt hier kein Streifen?“\nFragt: „Wer braucht die Pflanzen?“ und hält Merksätze an der Tafel fest: Je tiefer, desto dunkler. Ohne Licht wachsen keine Pflanzen. Fische finden in den Pflanzen Schutz und Laichplätze.",
+    "kinder": "Stellen ihren Gürtel vor und legen ihn ins Profil.\nErklären: „Ganz unten ist es dunkel. Ohne Licht können Pflanzen nicht wachsen.“\nNennen Fische, die sich verstecken und zwischen den Pflanzen laichen, und Sauerstoff, den die Pflanzen im Licht abgeben.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Seeprofil aus Tüchern mit den Papierstreifen"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel mit den Merksätzen"
+     }
+    ],
+    "kommentar": "Erst im gemeinsamen Profil wird aus vier Einzelbildern die Einsicht, dass die Gürtel nach der Tiefe geordnet sind. Die leere dunkle Stelle provoziert die Erklärung mit dem Licht."
+   },
+   {
+    "phase": "Übung",
+    "min": 15,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2,
+     3,
+     4
+    ],
+    "lehrer": "Erklärt das Blatt und die Sterne: Alle beschriften die Zeichnung und ordnen die Pflanzen zu, danach wählt jedes Kind eine Sternaufgabe.\nHilft mit dem Wortspeicher und dem Seeprofil, das liegen bleibt.",
+    "kinder": "Schreiben die Namen der Zonen zu den Zahlen und kreuzen an, wo die Pflanzen wachsen.\nLösen eine Sternaufgabe und vergleichen mit dem Nachbarkind.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "Seeprofil am Boden als Hilfe"
+     }
+    ],
+    "kommentar": "Das Blatt führt vom Modell zur Zeichnung. Die Sternaufgaben fordern die Erklärung und die Übertragung auf Stauseen mit wechselndem Wasserstand.",
+    "auftrag": [
+     "13 Minuten",
+     "Beschrifte die Zeichnung, ordne die Pflanzen zu und löse eine Sternaufgabe.",
+     "Zuerst allein, dann mit dem Nachbarkind",
+     "Wortspeicher, Seeprofil am Boden, Forscherkarten",
+     "Fertig, wenn alle Zonen benannt, alle Pflanzen angekreuzt und eine Sternaufgabe gelöst ist.",
+     "Vergleiche mit dem Nachbarkind und prüfe am Seeprofil.",
+     "Blatt „Die Pflanzengürtel am See“"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Zeigt wieder das Foto vom Anfang und fragt: „Warum wächst das Schilf nur am Rand?“\nLiest die Vermutungen vom Anfang vor und lässt entscheiden, was stimmt.\nFragt mit Daumen: „Ich kann erklären, warum ganz unten nichts wächst.“",
+    "kinder": "Antworten in einem Satz, zum Beispiel „Weiter draußen ist das Wasser zu tief für das Schilf.“\nPrüfen die Vermutungen und zeigen mit dem Daumen, wie sicher sie sind.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Foto vom Anfang und Vermutungen an der Tafel"
+     }
+    ],
+    "kommentar": "Die Kinder messen ihren Lernzuwachs an den eigenen Vermutungen. Die Daumenprobe zeigt, wer in der nächsten Stunde noch das Profil braucht."
+   }
+  ],
+  "material": "Forscherkarten (ausschneiden, eine je Gruppe), Streifen mit den Satzanfängen „Hier wachsen …“, „Das Wasser ist …“, „Dort wachsen keine Pflanzen, weil …“ und „Die Fische brauchen die Pflanzen, weil …“, Fragekarte „Wie tief? Wer versteckt sich hier?“, für jede Gruppe große Papierstreifen und Filzstifte\nblaue und braune Tücher, ein Seil, Wortkarten Ufer, freies Wasser, Tiefe und mit den vier Gürtelnamen\nFoto eines Sees mit Schilfufer, Arbeitsblatt für jedes Kind, Timer",
+  "notizen": "Didaktischer Schwerpunkt\n– Die eine Einsicht: Die Pflanzen wachsen in Gürteln nach der Wassertiefe, und ohne Licht wächst nichts. Temperaturschichten und Jahreslauf folgen in einer eigenen Stunde.\n– Unterseeische Wiesen gibt es nur in klaren, nährstoffarmen Seen. Das wird ausdrücklich gesagt.\n\nDifferenzierung\n– Basis: Foto, Satzanfänge, Wortspeicher und das begehbare Seeprofil.\n– Erweitert: Vergleich mit dem Nachbargürtel, Schwarzerle und Weide an Land, Sternaufgabe zum Stausee.\n– Sprache: Die schwierigen Wörter Röhricht und Schwimmblatt stehen mit Bild an der Tafel.\n– In der Gruppe gibt es vier Aufgaben: lesen, malen, schreiben, vorstellen.\n\nWenn die Zeit knapp wird\n– In der Übung reichen die Zeichnung und die Ankreuzaufgabe, die Sternaufgaben folgen in der nächsten Stunde.\n\nSicherheit\n– Bei einem Besuch am Gewässer nur flache Ufer wählen und Kinder nie unbeaufsichtigt ans Wasser lassen.",
+  "sachanalyse": "Pflanzengürtel vom Land zum Wasser\n– Am Rand nährstoffreicher Seen und Weiher folgen vom Land zum freien Wasser oft mehrere Pflanzengürtel aufeinander [[tpw 15]]\n– Landwärts stehen Schwarzerlen im Bruchwald, zum Ufer hin Faulbäume und Weiden [[tpw 15–16]]\n– Den Röhrichtgürtel beherrscht das Schilf, zum Land hin mit Rohrkolben und Wasserdost, zum See hin bis 1 bis 2 m Wassertiefe [[tpw 15–16]]\n– In ruhigen Buchten folgt die Schwimmblattzone mit Seerosen, Teichrosen und Seekanne; in kleinen Teichen kann sie fast alles bedecken [[tpw 15–16]]\n– Ganz untergetaucht wachsen Laichkräuter, Hornblatt und Tausendblatt bis in 4 bis 8 m Tiefe [[tpw 15–16]]\n– Armleuchteralgen bilden „Unterwasserwiesen“ nur in klaren, nährstoffarmen Seen mit großer Sichttiefe [[tpw 15–16]]\n\nLicht und Tiefe\n– Die Uferzone reicht vom Rand bis zu den Unterwasserwiesen, hier wachsen Pflanzen und leben die meisten Tiere [[tpw 12–13]]\n– Die Tiefenzone ist lichtlos, dort ist kein pflanzliches Leben mehr möglich [[tpw 12–13]]\n– Photosynthese gibt es nur in der oberen, vom Licht erreichten Wasserschicht; dort entsteht die Nahrung für die anderen Wasserlebewesen [[tpw 13]]\n– In flachen Gewässern dringt das Licht bis zum Boden, oft ist der ganze Untergrund bewachsen [[tpw 17]]\n\nBeziehungen zu den Tieren\n– In der Zone der Seerosen und Unterwasserpflanzen suchen manche Fische Schutz und Laichplätze [[gwf 73]]\n– Wasserpflanzen geben im Licht Sauerstoff ab [[tpw 13]] [[tpw 17]]\n– Abgestorbene Tiere und Pflanzen sinken in die Tiefenzone und sind dort Nahrung für Würmer und Larven [[gwf 72–73]]\n– Stauseen haben starke Wasserspiegelschwankungen und deshalb meist keinen Schilfgürtel [[tpw 21]]",
+  "lernvoraussetzungen": "Die Kinder kennen Teiche und Seen aus dem Alltag und unterscheiden stehende von fließenden Gewässern. Sie wissen, dass Pflanzen Licht zum Wachsen brauchen. Arbeiten in der Gruppe mit verteilten Aufgaben sind bekannt, das Lesen eines Querschnitts wird angeleitet.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Pflanzen brauchen Licht zum Wachsen",
+     "kb": "sach",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "einen kurzen Sachtext lesen und in eigenen Worten wiedergeben",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "in der Gruppe Aufgaben verteilen",
+     "kb": "selbst",
+     "tz": [
+      1,
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Wasserpflanzen wachsen überall im See gleich."
+    },
+    {
+     "t": "Unter Wasser gibt es keine Pflanzen, die ganz untergetaucht leben."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Forscherkarten mit Foto und Satzanfängen anbieten",
+     "art": "diff"
+    },
+    {
+     "t": "Sternaufgaben zur Erklärung und zum Stausee bereitlegen",
+     "art": "diff"
+    },
+    {
+     "t": "Wortkarten Röhricht, Schwimmblatt, Unterwasserwiese mit Bild aufhängen",
+     "art": "sprache"
+    },
+    {
+     "t": "Platz für das Seeprofil vorher freiräumen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann mit Hilfe der Forscherkarte sachgerecht einen Pflanzengürtel mit seinen Pflanzen und seiner Wassertiefe beschreiben.",
+   "Der Schüler kann am Seeprofil auf dem Boden in der richtigen Reihenfolge die Pflanzengürtel vom Ufer zur Tiefe ordnen.",
+   "Der Schüler kann am Beispiel der dunklen Tiefe mit dem Wort Licht begründen, warum in der Tiefenzone keine Pflanzen wachsen.",
+   "Der Schüler kann am Beispiel der Seerosen und Unterwasserpflanzen mit einem Grund erklären, wozu Tiere die Pflanzen im See brauchen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Forscherkarten: Vier Pflanzengürtel",
+   "s": {
+    "titel": "Forscherkarten: Die Pflanzengürtel am See",
+    "groesse": 14
+   },
+   "bs": [
+    {
+     "karten": "der Röhrichtgürtel | Hier steht vor allem Schilf, dazu Rohrkolben. Er reicht bis in 1 bis 2 Meter Wassertiefe. | bilder/sachunterricht/tpw/pflanzen/schilfrohr.webp | Foto: Thomas Gretler\ndie Schwimmblattzone | Seerosen, Teichrosen und Seekanne wachsen in ruhigen Buchten. Ihre Blätter schwimmen. Fische finden Schutz. | bilder/sachunterricht/tpw/pflanzen/weisse-seerose.webp | Foto: Thomas Gretler\nder Unterwasserpflanzengürtel | Tausendblatt und Hornblatt wachsen ganz unter Wasser. Der Gürtel reicht 4 bis 8 Meter tief. | bilder/sachunterricht/tpw/pflanzen/quirlblaettriges-tausendblatt.webp | Foto: Frieder Sauer/Frank Hecker\ndie Unterseeischen Wiesen | Armleuchteralgen wachsen am tiefsten. Das geht nur in klaren Seen mit wenig Nährstoffen. | bilder/sachunterricht/tpw/pflanzen/armleuchteralge.webp | Foto: Frank Hecker",
+     "inhalt": "alles",
+     "proSeite": "4",
+     "artikel": false,
+     "schnitt": true,
+     "quelle": true,
+     "typ": "begriffskarten"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Die Pflanzengürtel am See",
+   "s": {
+    "titel": "Die Pflanzengürtel am See",
+    "groesse": 12.5,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "anw": "Wie heißen die Zonen? Schreibe die Namen zu den Zahlen. In welcher Zone wächst die Pflanze? Kreuze an.",
+     "sym": [
+      "schreiben",
+      "ankreuzen"
+     ],
+     "zonen": true,
+     "pflanzen": true,
+     "speicher": true,
+     "n": 6,
+     "items": [
+      "tpw-weisse-seerose",
+      "tpw-schilfrohr",
+      "tpw-armleuchteralge",
+      "tpw-quirlblaettriges-tausendblatt",
+      "tpw-gewoehnliche-seekanne"
+     ],
+     "fest": false,
+     "zeige": "beides",
+     "quelle": true,
+     "lin": "4",
+     "typ": "pflanzenzonen"
+    },
+    {
+     "anw": "Ganz tief im See wachsen keine Pflanzen. Warum?",
+     "loesung": "Dort ist es dunkel. Ohne Licht können Pflanzen nicht wachsen.",
+     "niveau": 1,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Fische leben gern zwischen den Wasserpflanzen. Nenne zwei Gründe.",
+     "loesung": "Sie finden dort Schutz und Plätze zum Laichen. Die Pflanzen geben im Licht Sauerstoff ab.",
+     "niveau": 2,
+     "z": 4,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "In einem Stausee steigt und sinkt das Wasser stark. Was bedeutet das für das Schilf?",
+     "loesung": "Es kann sich meist kein Schilfgürtel bilden, weil der Wasserstand zu stark schwankt.",
+     "niveau": 3,
+     "z": 4,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "text": "So gut kann ich die Pflanzengürtel erklären:",
+     "art": "smileys",
+     "typ": "selbst"
+    }
+   ]
+  }
+ ]
+}

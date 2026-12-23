@@ -1,0 +1,442 @@
+{
+ "thema": "deutsch/grossschreibung",
+ "titel": "Angst, Mut und Glück: groß, obwohl man sie nicht sieht",
+ "kurz": "Die Kinder lassen Treppengedichte wachsen und prüfen mit den Testwörtern groß, große und großen, ob ein Wort großgeschrieben wird.",
+ "klasse": "3",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Rechtschreibregeln zur Groß- und Kleinschreibung bei Nomen für Gefühle anwenden",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Schreiben",
+   "quelle": {
+    "id": "th26-d-11",
+    "t": "Rechtschreibregeln anwenden (z. B. Groß- und Kleinschreibung, Getrennt- und Zusammenschreibung, Wörter mit rechtschriftlichen Besonderheiten)"
+   }
+  },
+  "grobziel2": "Nomen durch Erweitern einer Wortgruppe als grammatische Operation untersuchen",
+  "grobMeta2": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Sprache und Sprachgebrauch untersuchen",
+   "quelle": {
+    "id": "kmk-d-su2",
+    "t": "nutzen ausgewählte grammatische Operationen und grundlegende Fachbegriffe für die Untersuchung sprachlicher Struktureinheiten"
+   }
+  },
+  "kinderziel": "Heute finden wir heraus, wie man beweist, dass auch ein Gefühl großgeschrieben wird.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Bauen eines Treppengedichts",
+     "mass": "sinnvoll",
+     "inhalt": "eine Wortgruppe mit Adjektiven",
+     "op": "erweitern"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "mit fertigen Adjektivkarten zum Legen und zwei Stufen",
+     "erw": "mit eigenen Adjektiven, drei Stufen und einem Gefühl als letztem Wort"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Hilfe der Testwörter große, großer, großes und großen",
+     "mass": "richtig",
+     "inhalt": "die Groß- oder Kleinschreibung eines Wortes",
+     "op": "bestimmen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "kb": "Schreiben",
+    "diff": {
+     "an": true,
+     "basis": "bei fünf Sätzen, mit lautem Einsetzen zu zweit",
+     "erw": "bei sieben Sätzen mit einer Nominalisierung und einem eigenen Satz"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Beispiel des Wortes „Angst“",
+     "mass": "in eigenen Worten",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum auch ein Wort großgeschrieben wird, das man nicht anfassen kann"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Angst schreibe ich groß, denn …“",
+     "erw": "mit einem Vergleich zur Regel „Nomen kann man anfassen“"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: ein Streit um ein Wort",
+    "min": 8,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Legt zwei Satzstreifen in die Mitte: „Mia hat angst.“ und „Mia hat Angst.“\nSagt: „Zwei Kinder streiten. Paul meint: Angst kann ich nicht anfassen, also schreibe ich klein.“\nFragt: „Wer hat recht? Wie könnten wir es beweisen?“ Hält die Vermutungen an der Tafel fest.",
+    "kinder": "Lesen beide Sätze und überlegen zuerst allein.\nTauschen sich mit dem Nachbarkind aus und sagen zum Beispiel „Angst ist ein Gefühl“ oder „Man kann die sagen“.\nMerken, dass „anfassen“ als Beweis hier nicht reicht.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "zwei Satzstreifen mit angst und Angst"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel für die Vermutungen"
+     }
+    ],
+    "kommentar": "Der Streit greift die verbreitete Regel an, dass man Nomen anfassen können muss. Sie ist für Abstrakta zu eng, und gerade diese bleiben lange fehleranfällig [[betzdroll20 96]].",
+    "kommentarAp": "Niemand muss die eigene Meinung verteidigen, weil die Kinder über Pauls Meinung sprechen. Das entlastet unsichere Kinder."
+   },
+   {
+    "phase": "Erarbeitung: Treppen bauen",
+    "min": 17,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Vormachen",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Baut mit Wortkarten eine Treppe: „die Katze“, „die kleine Katze“, „die kleine, freche Katze“. Fragt: „Welches Wort bleibt immer am Ende? Was passiert davor?“\nSagt: „Probiert, ob auch die Angst so eine Treppe bekommt.“ Verteilt Blatt 1.\nFragt beim Herumgehen: „Passt das Wort davor? Wie klingt es?“",
+    "kinder": "Beschreiben: „Katze bleibt, davor kommen Wörter, die sagen, wie sie ist.“\nBauen auf Blatt 1 zu zweit Treppen für Angst, Freude und Mut und lesen jede Stufe laut.\nErgänzen den Merksatz und prüfen, ob große auch vor „rund“ passt.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Wortkarten die, kleine, freche, Katze"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Das Treppengedicht nach Röber-Siekmeyer macht sichtbar, dass das großgeschriebene Wort am Ende einer erweiterbaren Gruppe steht [[betzdroll20 97–98]]. Die Kinder erleben das beim eigenen Bauen, bevor eine Regel formuliert wird [[hgr 21]].",
+    "kommentarAp": "Lautes Lesen zu zweit macht aus der Grammatikarbeit ein gemeinsames Spiel mit Sprache. Jede Stufe ist ein kleiner Erfolg.",
+    "auftrag": [
+     "12 Minuten",
+     "Baut zu jedem Wort eine Treppe und lest jede Stufe laut.",
+     "Mit dem Nachbarkind",
+     "Wortkasten auf Blatt 1 und die Treppe mit der Katze an der Tafel",
+     "Fertig, wenn alle Stufen gefüllt sind und ihr den Merksatz ergänzt habt.",
+     "Lest eine Treppe einem anderen Paar vor.",
+     "Blatt „Treppengedichte bauen“"
+    ]
+   },
+   {
+    "phase": "Übung: Groß oder klein?",
+    "min": 12,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Zeigt den Kasten mit den Testwörtern: „Setze eines davor. Passt es zu dem Wort, dann schreibst du groß.“ Macht ein Beispiel: „Ich habe großen Hunger.“\nTeilt Blatt 2 (fünf Sätze) oder Blatt 3 (sieben Sätze) aus.\nHilft gezielt, wenn ein Kind das Testwort auf das falsche Wort bezieht.",
+    "kinder": "Sprechen zu jedem unterstrichenen Wort die Probe laut und kreuzen an.\nSchreiben das Wort richtig auf.\nVergleichen mit dem Partnerkind und begründen Unterschiede.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b3"
+     }
+    ],
+    "kommentar": "Ein Testwort wie groß zeigt, ob vor dem Wort eine Ergänzung passt, und trägt auch bei Gefühlen [[betzdroll20 99]]. Die Kinder müssen wissen, auf welches Wort sich das Testwort bezieht [[betzdroll20 99]].",
+    "kommentarAp": "Zwei Blätter erlauben jedem Kind ein passendes Tempo, ohne dass Gruppen benannt werden.",
+    "auftrag": [
+     "10 Minuten",
+     "Setze das Testwort davor, kreuze an und schreibe das Wort richtig.",
+     "Zuerst allein, dann mit dem Nachbarkind",
+     "Kasten mit den Testwörtern oben auf dem Blatt",
+     "Fertig, wenn hinter jedem Satz ein Wort steht.",
+     "Vergleicht zu zweit und sprecht die Probe noch einmal.",
+     "Blatt „Groß oder klein?“ oder „Testwort-Profis“"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Legt die beiden Satzstreifen vom Anfang wieder hin: „Was sagt ihr Paul jetzt?“\nFragt: „Wo hat die Probe nicht geholfen?“ Sagt: „Manche Wendungen wie im Allgemeinen merken wir uns später.“\nLässt mit dem Daumen einschätzen: „Ich kann die Probe allein machen.“",
+    "kinder": "Antworten: „Angst schreibt man groß, denn ich kann große Angst sagen.“\nNennen einen Satz, bei dem sie unsicher waren.\nSchätzen sich mit dem Daumen ein.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Satzstreifen vom Anfang"
+     }
+    ],
+    "kommentar": "Die Rückkehr zum Streit zeigt den Lernzuwachs. Der Hinweis auf Grenzen der Probe verhindert, dass sie als Zauberregel missverstanden wird [[betzdroll20 22, 162]].",
+    "kommentarAp": "Alle bekommen eine Stimme, auch wer nicht sprechen möchte, mit dem Daumen."
+   }
+  ],
+  "material": "Wortkarten „die“, „kleine“, „freche“, „Katze“ für die Tafel, zwei Satzstreifen („Mia hat angst.“ und „Mia hat Angst.“)\nAdjektivkarten mit den Wörtern aus dem Wortkasten für Kinder, die die Treppe lieber legen\nFür jedes Kind: Blatt 1 „Treppengedichte bauen“ und Blatt 2 „Groß oder klein?“ oder Blatt 3 „Testwort-Profis“\nWerkzeug der App: Timer",
+  "notizen": "Didaktischer Schwerpunkt\n– Im Mittelpunkt steht die Einsicht, dass man die Großschreibung an der erweiterbaren Wortgruppe prüfen kann, auch bei Gefühlen.\n– Satzanfänge und Namen werden nicht erneut behandelt.\n\nDifferenzierung\n– Basis: Wortkasten mit Adjektiven, Treppen zu zweit, Blatt 2 mit fünf Sätzen.\n– Erweitert: eigene Adjektive, Blatt 3 mit sieben Sätzen, eine Nominalisierung und ein eigener Satz.\n– Sprache: Die Adjektive vorher mit Gesten klären. Kinder mit wenig Deutsch dürfen die Treppe mit den Karten legen.\n\nWenn die Zeit knapp wird\n– Auf Blatt 1 genügen die Treppen für Angst und Freude, der Merksatz entsteht mündlich.",
+  "sachanalyse": "Die satzinterne Großschreibung\n– Sie ist das auffälligste Kennzeichen der deutschen Schrift gegenüber anderen Alphabetschriften und ein Fehlerschwerpunkt, Satzanfang und Eigennamen fallen leichter [[hgr 10]]\n– Nomen werden großgeschrieben, aber nicht jedes großgeschriebene Wort ist ein Nomen [[roeber15 296]]\n– Abstrakta benennen etwas, was man fühlt, denkt oder sich vorstellt, zum Beispiel die Freude und das Glück [[gsg 9]]\n\nProben\n– Erweiterungsprobe: Lässt sich vor ein Wort ein Attribut setzen, wird es großgeschrieben, zum Beispiel großes Glück [[hgr 11]]\n– Testwörter wie groß oder schön verändern sich vor einem Nomen, sonst bleiben sie unverändert [[betzdroll20 99]]\n– Treppengedichte erweitern eine Wortgruppe Stufe um Stufe, das großgeschriebene Wort bleibt am Ende [[betzdroll20 97–98]]\n– Die Proben haben Grenzen, etwa bei des Weiteren oder im Allgemeinen [[betzdroll20 22, 162]]\n\nLernen\n– Konkreta schreiben die meisten später richtig, Abstrakta und Nominalisierungen bleiben bei Schwächeren lange fehleranfällig [[betzdroll20 96]]\n– Erst wenn Kinder durch Erkundungen orientiert sind, helfen grammatische Proben, und es sollten Konkreta, Abstrakta, Satzanfänge und Namen vorkommen [[hgr 21]]\n– Eine selbst zurechtgelegte Regel lautet: Groß schreibt man, wenn man der, die oder das davorsetzen kann [[mann10 17]]",
+  "lernvoraussetzungen": "Die Kinder wissen, dass Satzanfänge, Namen und viele Nomen großgeschrieben werden, und kennen Artikel und Adjektive aus dem Unterricht. Die Probe mit einem vorangestellten Wort ist für die meisten neu.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Adjektive nennen, die ein Wort beschreiben",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "zu einem Wort mit einem Artikel sprechen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "eine Vermutung mit „denn“ begründen",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "mit dem Nachbarkind leise vergleichen",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Nur was man anfassen kann, wird großgeschrieben.",
+     "b": [
+      "hgr",
+      "21"
+     ]
+    },
+    {
+     "t": "Ein Wort mit der, die oder das davor ist immer groß.",
+     "b": [
+      "mann10",
+      "17"
+     ]
+    }
+   ],
+   "kons": [
+    {
+     "t": "Wortkasten mit Adjektiven auf Blatt 1",
+     "art": "diff"
+    },
+    {
+     "t": "Blatt 2 mit fünf Sätzen und Blatt 3 mit sieben Sätzen",
+     "art": "diff"
+    },
+    {
+     "t": "Adjektive mit Gesten klären",
+     "art": "sprache"
+    },
+    {
+     "t": "Wortkarten und Satzstreifen vorbereiten",
+     "art": "material"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können beim Bauen eines Treppengedichts sinnvoll eine Wortgruppe mit Adjektiven erweitern.",
+   "Die Schülerinnen und Schüler können mit Hilfe der Testwörter große, großer, großes und großen richtig die Groß- oder Kleinschreibung eines Wortes bestimmen.",
+   "Die Schülerinnen und Schüler können am Beispiel des Wortes „Angst“ in eigenen Worten begründen, warum auch ein Wort großgeschrieben wird, das man nicht anfassen kann."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Treppengedichte bauen",
+   "s": {
+    "titel": "Treppengedichte bauen",
+    "groesse": 14,
+    "lin": "3"
+   },
+   "bs": [
+    {
+     "titel": "Wortkasten",
+     "text": "dunkle · große · kleine · riesige · plötzliche · stille · echte · laute",
+     "stil": "rahmen",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "zellen": [
+      [
+       "Stufe",
+       "Angst",
+       "Freude",
+       "Mut"
+      ],
+      [
+       "1",
+       "die Angst",
+       "die Freude",
+       "der Mut"
+      ],
+      [
+       "2",
+       "[die große Angst]",
+       "[die große Freude]",
+       "[der große Mut]"
+      ],
+      [
+       "3",
+       "[die große, dunkle Angst]",
+       "[die stille, große Freude]",
+       "[der echte, große Mut]"
+      ]
+     ],
+     "zl": 4,
+     "sp": 4,
+     "kopf": true,
+     "zh": 14,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Ergänze den Merksatz: Ein Wort schreibe ich groß, wenn …",
+     "loesung": "… ich große, großer, großes oder großen davorsetzen kann, zum Beispiel die große Angst.",
+     "niveau": 1,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Setze große vor rund in „Der Ball ist rund.“ Passt das? Was folgt daraus?",
+     "loesung": "Nein. „Der Ball ist große rund“ geht nicht. Darum schreibe ich rund klein.",
+     "niveau": 2,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Groß oder klein?",
+   "s": {
+    "titel": "Groß oder klein?",
+    "groesse": 14
+   },
+   "bs": [
+    {
+     "anw": "Setze das Testwort davor. Kreuze an und schreibe das Wort richtig.",
+     "sym": [
+      "schreiben",
+      "forschen"
+     ],
+     "art": "gross",
+     "satz": "katze",
+     "eigen": "Das Kind | malt | ein Bild",
+     "text": "Tim hat *Angst* vor dem Gewitter.\nDer Hund will *laufen*.\nWir haben *Glück*.\nDie Wolke ist *grau*.\nMia hat *Durst*.",
+     "typ": "treppensatz"
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "name": "Testwort-Profis",
+   "s": {
+    "titel": "Testwort-Profis",
+    "groesse": 13
+   },
+   "bs": [
+    {
+     "anw": "Setze das Testwort davor. Kreuze an und schreibe das Wort richtig.",
+     "sym": [
+      "schreiben",
+      "forschen"
+     ],
+     "art": "gross",
+     "satz": "katze",
+     "eigen": "Das Kind | malt | ein Bild",
+     "text": "Ben macht mir eine *Freude*.\nPaul zeigt *Mut*.\nDas *Lachen* steckt alle an.\nDer Ball ist *rund*.\nIm Wald ist *Ruhe*.\nIch habe *Sehnsucht* nach Oma.\nWir wollen *rennen*.",
+     "typ": "treppensatz"
+    },
+    {
+     "anw": "Schreibe selbst einen Satz mit einem Gefühl. Zeige die Probe.",
+     "loesung": "Zum Beispiel: Lea hat Wut. Sie hat große Wut.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

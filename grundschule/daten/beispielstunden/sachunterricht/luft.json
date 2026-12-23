@@ -1,0 +1,464 @@
+{
+ "thema": "sachunterricht/luft",
+ "titel": "Ist das Glas wirklich leer? Luft braucht Platz",
+ "kurz": "Die Kinder prüfen mit Versuchen, ob in einem leeren Glas etwas ist, und erklären, warum das Taschentuch trocken bleibt.",
+ "klasse": "2",
+ "dauer": 90,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Eigenschaften von Luft mit Hilfe von Versuchen oder Experimenten erforschen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-8",
+    "t": "Eigenschaften von Luft mit Hilfe von Versuchen oder Experimenten erforschen"
+   }
+  },
+  "kinderziel": "Heute finden wir heraus, ob ein leeres Glas wirklich leer ist.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "anhand des umgedrehten Glases",
+     "mass": "mit eigenen Worten",
+     "inhalt": "eine Vermutung zum Taschentuch-Versuch",
+     "op": "formulieren"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Ich vermute, dass …“ und zwei Bildkarten (trocken, nass)",
+     "erw": "mit einer Begründung, was im Glas passiert"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Hilfe der Versuchskarte",
+     "mass": "sachgerecht",
+     "inhalt": "den Versuch mit Glas, Taschentuch und Wasserschüssel",
+     "op": "durchführen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "I",
+    "quelle": {
+     "id": "th26-s-8",
+     "t": "mit Geräten und Materialien bei Versuchen und Experimenten sorgsam umgehen"
+    },
+    "diff": {
+     "an": true,
+     "basis": "mit Bildern zu jedem Schritt und fester Aufgabe im Team",
+     "erw": "mit einem selbst geplanten zweiten Durchgang, bei dem das Glas schräg gehalten wird"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Hilfe des Forscherbogens",
+     "mass": "inhaltlich richtig",
+     "inhalt": "die Beobachtungen zum Versuch",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit einer beschrifteten Zeichnung und dem Wortspeicher",
+     "erw": "mit einem Vergleich von Vermutung und Beobachtung"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Beispiel des trockenen Taschentuchs",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum das Wasser nicht in das Glas steigt"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "quelle": {
+     "id": "th26-s-8",
+     "t": "Eigenschaften von Luft mit Hilfe von Versuchen oder Experimenten erforschen"
+    },
+    "diff": {
+     "an": true,
+     "basis": "mit dem Lückentext und den vorgegebenen Wörtern",
+     "erw": "mit der Übertragung auf Trichter und Flasche oder auf den Ballon in der Flasche"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [],
+    "lehrer": "Stellt ein leeres Glas in die Mitte und wartet. Dreht es langsam um, als würde sie etwas ausschütten.\nFragt nach: „Was ist in dem Glas?“\nHält die Aussagen der Kinder ohne Wertung an der Tafel fest und schreibt die Forscherfrage auf: Ist das Glas wirklich leer?",
+    "kinder": "Äußern spontan ihre Gedanken, zum Beispiel „Da ist nichts drin“ oder „Da ist Luft drin“.\nVergleichen die Aussagen und lesen die Forscherfrage gemeinsam vor.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "leeres Trinkglas"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel mit der Forscherfrage"
+     }
+    ],
+    "kommentar": "Der stumme Impuls holt die Vorstellung „leer bedeutet nichts“ hervor. Sie bleibt zunächst stehen, damit die Kinder sie im Versuch selbst prüfen können."
+   },
+   {
+    "phase": "Hinführung",
+    "min": 10,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vormachen",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Steckt ein zerknülltes Taschentuch fest in das Glas und zeigt die Wasserschüssel.\nFragt: „Was passiert mit dem Taschentuch, wenn ich das Glas senkrecht ins Wasser drücke?“\nGibt Denkzeit und bietet den Satzanfang „Ich vermute, dass …“ an. Führt den Versuch noch nicht vor.",
+    "kinder": "Denken allein nach, tauschen sich mit dem Nachbarkind aus und nennen ihre Vermutung.\nZeigen mit der Karte „trocken“ oder „nass“, was sie erwarten.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Glas, Taschentuch, Wasserschüssel"
+     },
+     {
+      "typ": "frei",
+      "name": "Bildkarten „trocken“ und „nass“"
+     }
+    ],
+    "kommentar": "Erst vermuten, dann prüfen: Schon das Aussprechen der eigenen Vorstellung gehört zum Lernen [[hartinger18 58]]. Die Karten beteiligen auch Kinder, die sich mündlich noch zurückhalten."
+   },
+   {
+    "phase": "Erarbeitung",
+    "min": 30,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch"
+    ],
+    "tz": [
+     1,
+     2,
+     3
+    ],
+    "lehrer": "Bespricht den Arbeitsauftrag und die Aufgaben im Team (Material, Versuch, Zeit, Schreiben).\nBeobachtet, erinnert an das senkrechte Eintauchen und gibt Hilfen. Fragt nach: „Was siehst du am Rand des Glases?“\nGibt schnellen Gruppen den Auftrag, das Glas schräg zu halten.",
+    "kinder": "Schreiben oder zeichnen zuerst ihre Vermutung auf den Forscherbogen.\nFühren den Versuch durch, fühlen am Taschentuch und halten ihre Beobachtung fest.\nWiederholen den Versuch, wenn das Taschentuch nass geworden ist.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe: Glas, Taschentuch, Wasserschüssel, Handtuch"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Der Versuch ist sicher, gelingt fast immer und kann beliebig oft wiederholt werden. Feste Aufgaben im Team sorgen dafür, dass alle Kinder handeln. Wird das Taschentuch nass, ist das ein guter Anlass, genauer hinzusehen.",
+    "auftrag": [
+     "25 Minuten",
+     "Vermutet, führt den Versuch durch und schreibt oder zeichnet eure Beobachtung auf.",
+     "In der Tischgruppe, jedes Kind hat eine Aufgabe.",
+     "Versuchskarte mit Bildern, Wortspeicher auf dem Forscherbogen, Tippkarte am Lehrertisch",
+     "Fertig, wenn Vermutung und Beobachtung auf jedem Bogen stehen.",
+     "Vergleicht eure Bögen in der Gruppe.",
+     "Versuch „Taschentuch im Glas“ mit Forscherbogen"
+    ]
+   },
+   {
+    "phase": "Bewegungspause",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [],
+    "lehrer": "Sagt an: „Atme tief ein, puste dich auf wie ein Ballon und lass die Luft langsam wieder heraus.“",
+    "kinder": "Machen sich groß und klein, spüren die Luft an der Hand und kommen zur Ruhe.",
+    "medien": [],
+    "kommentar": "Die Pause bleibt beim Thema: Die Kinder spüren die Luft am eigenen Körper und können sich danach wieder konzentrieren."
+   },
+   {
+    "phase": "Sicherung",
+    "min": 15,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Bittet zwei Gruppen, ihren Versuch zu zeigen, und fragt: „Warum bleibt das Taschentuch trocken?“\nKippt das Glas unter Wasser und lässt die aufsteigenden Blasen erklären.\nEntwickelt mit den Kindern eine Zeichnung und den Merksatz an der Tafel. Nimmt die Aussagen vom Anfang noch einmal auf.",
+    "kinder": "Stellen ihre Beobachtungen vor und erklären sie mit dem Satzmuster „Das Wasser kann nicht hinein, weil …“.\nVerändern ihre ersten Aussagen: Das Glas war voller Luft.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Vorführglas und durchsichtige Schüssel"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafelbild mit Merksatz: Luft ist nicht nichts. Luft braucht Platz."
+     }
+    ],
+    "kommentar": "Die Blasen machen die Luft sichtbar und liefern den Beleg für die Erklärung. Die Rückkehr zu den Aussagen vom Anfang zeigt den Kindern, was sie dazugelernt haben."
+   },
+   {
+    "phase": "Übung",
+    "min": 12,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Stellt die beiden Aufgaben mit einem und mit zwei Sternen vor und lässt die Kinder wählen. Berät bei der Wahl.\nZeigt Trichter und Flasche für die Sternaufgabe.",
+    "kinder": "Füllen den Lückentext aus und lösen eine Aufgabe zum Weiterdenken.\nVergleichen ihre Lösung mit dem Nachbarkind.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "Trichter und Flasche"
+     }
+    ],
+    "kommentar": "Der Lückentext sichert die Erklärung in der Fachsprache. Die Sternaufgabe überträgt sie auf eine neue Situation, in der die Luft ebenfalls keinen Ausweg hat.",
+    "auftrag": [
+     "10 Minuten",
+     "Setze die Wörter ein und erkläre danach eine Aufgabe mit Stern.",
+     "Zuerst allein, dann mit dem Nachbarkind",
+     "Wortspeicher auf dem Blatt, Tafelbild",
+     "Fertig, wenn der Text voll ist und eine Aufgabe mit Stern gelöst ist.",
+     "Vergleiche mit dem Nachbarkind.",
+     "Blatt „Luft braucht Platz“"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Zeigt wieder das leere Glas und fragt: „Was antwortest du jetzt?“\nLässt mit dem Daumen einschätzen: „Ich kann erklären, warum das Taschentuch trocken bleibt.“\nGibt einen Ausblick auf die nächste Stunde: Hat Luft ein Gewicht?",
+    "kinder": "Beantworten die Forscherfrage in einem Satz und schätzen sich mit dem Daumen ein.\nNennen, was sie überrascht hat.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "leeres Trinkglas"
+     }
+    ],
+    "kommentar": "Die gleiche Frage wie am Anfang macht den Lernzuwachs für alle hörbar. Die Daumenprobe zeigt, wer in der nächsten Stunde noch eine Erklärung am Versuch braucht."
+   }
+  ],
+  "material": "Für jede Tischgruppe: durchsichtiges Glas, Papiertaschentücher, tiefe durchsichtige Schüssel mit Wasser, Handtuch\nFür die Lehrkraft: Vorführglas, große durchsichtige Schüssel, Trichter, Flasche, Bildkarten „trocken“ und „nass“\nJe Gruppe eine Versuchskarte mit Bildern zu jedem Schritt und vier Rollenkarten (Material, Versuch, Zeit, Schreiben); eine Tippkarte am Lehrertisch\nWörter mit Bild an der Tafel (Luft, Platz, trocken, nass, senkrecht), Timer, Wischtuch\nVorher ausprobieren: Das Taschentuch muss so fest sitzen, dass es beim Umdrehen nicht herausfällt.",
+  "notizen": "Didaktischer Schwerpunkt\n– Im Mittelpunkt steht eine einzige Eigenschaft: Luft braucht Platz. Gewicht und Luftdruck folgen erst in späteren Stunden, denn den Luftdruck verstehen Kinder erst, wenn sie wissen, dass Luft nicht „nichts“ ist und etwas wiegt [[kleickm12 11]].\n– Der Versuch lässt sich gut wiederholen und braucht nur Alltagsmaterial.\n\nDifferenzierung\n– Basis: Versuchsschritte mit Bildern, Satzanfänge, Wortspeicher und Zeichnen statt Schreiben.\n– Erweitert: Glas schräg halten und Blasen erklären, danach Trichter und Flasche oder Ballon in der Flasche.\n– Sprache: Die Wörter Luft, Platz, trocken, nass und senkrecht hängen mit Bild an der Tafel.\n– Im Team gibt es vier Aufgaben, so findet jedes Kind eine passende Rolle.\n\nSicherheit\n– Dickwandige Gläser oder durchsichtige Kunststoffbecher verwenden, Scherben hebt nur die Lehrkraft auf.\n– Verschüttetes Wasser sofort aufwischen, damit niemand ausrutscht.\n\nWenn die Zeit knapp wird\n– In der Übung reicht der Lückentext, die Sternaufgaben werden zur Hausaufgabe oder zum Einstieg der nächsten Stunde.",
+  "sachanalyse": "Luft als Stoff\n– Luft ist unsichtbar, aber nicht nichts: ein Gasgemisch aus rund 78 % Stickstoff, rund 21 % Sauerstoff und vielen weiteren Gasen in kleinen Mengen [[dwdlu]]\n– Zu den weiteren Gasen gehören Edelgase und Kohlenstoffdioxid [[dwdsl]]\n– Die Gashülle rund um die Erde heißt Atmosphäre [[ubaat]]\n\nLuft braucht Platz\n– Luft lässt sich zusammendrücken, zum Beispiel in Spritze, Fahrradreifen und Luftpumpe [[wodz 34]]\n– Dabei geht keine Luft weg, sie nimmt nur weniger Platz ein [[wodz 10]]\n– Zur Eigenschaft „Luft braucht Platz“ passen drei Phänomene: Ballon in der Flasche, Wasser im dicht schließenden Trichter und umgedrehtes Glas mit Taschentuch im Wasser [[hart13 12]]\n– Bekommt die Luft in diesen Gefäßen einen Ausweg, verändert sich das Ergebnis [[hart13 12]]\n\nWeitere Eigenschaften zur Einordnung\n– Luft hat Gewicht: Ein Liter wiegt etwa 1,3 Gramm [[wodz 33]]\n– Luft bremst Bewegungen, zum Beispiel beim Fallschirm [[wodz 33]]\n– Warme Luft dehnt sich aus und steigt auf [[wodz 34]]\n– Durch die Masse der Luft und die Erdanziehung entsteht der Luftdruck [[dwdld]]",
+  "lernvoraussetzungen": "Die Kinder kennen Luft aus dem Alltag vom Atmen, Pusten und vom Wind. Dass Luft ein Stoff ist, der Platz einnimmt, ist für viele neu. Einfache Versuche nach Anleitung sind bekannt, der Dreischritt aus Vermuten, Beobachten und Erklären wird in dieser Stunde angeleitet.",
+  "lv": {
+   "vw": [
+    {
+     "t": "eine Vermutung in einem Satz äußern",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "einen Versuch in kleinen Schritten nach Anleitung durchführen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "die Wörter nass, trocken, voll und leer sicher verwenden",
+     "tz": [
+      3,
+      4
+     ]
+    },
+    {
+     "t": "in der Gruppe Aufgaben absprechen",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Luft ist „nichts“, ein leeres Glas ist wirklich leer.",
+     "b": [
+      "boeschl18",
+      "135"
+     ]
+    },
+    {
+     "t": "Das Taschentuch wird nass, weil alles im Wasser nass wird."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Forscherbogen mit Bildern, Satzanfängen und Wortspeicher anbieten",
+     "art": "diff"
+    },
+    {
+     "t": "Sternaufgaben mit Trichter und Ballon für schnelle Gruppen bereitlegen",
+     "art": "diff"
+    },
+    {
+     "t": "Satzmuster „Das Wasser kann nicht hinein, weil …“ sichtbar aufhängen",
+     "art": "sprache"
+    },
+    {
+     "t": "Handtücher und feste Plätze für die Wasserschüsseln vorbereiten",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann anhand des umgedrehten Glases mit eigenen Worten eine Vermutung zum Taschentuch-Versuch formulieren.",
+   "Der Schüler kann mit Hilfe der Versuchskarte sachgerecht den Versuch mit Glas, Taschentuch und Wasserschüssel durchführen.",
+   "Der Schüler kann mit Hilfe des Forscherbogens inhaltlich richtig die Beobachtungen zum Versuch beschreiben.",
+   "Der Schüler kann am Beispiel des trockenen Taschentuchs mit eigenen Worten begründen, warum das Wasser nicht in das Glas steigt."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Forscherbogen: Taschentuch im Glas",
+   "s": {
+    "titel": "Ist das Glas wirklich leer?",
+    "groesse": 13,
+    "lin": "2"
+   },
+   "bs": [
+    {
+     "anw": "Forsche und schreibe oder zeichne auf.",
+     "versuch": "luft",
+     "modus": "protokoll",
+     "teile": [
+      "frage",
+      "vermutung",
+      "material",
+      "durchfuehrung",
+      "beobachtung"
+     ],
+     "hilfen": true,
+     "wortspeicher": true,
+     "kreislauf": false,
+     "frageEigen": "",
+     "materialEigen": "",
+     "typ": "forscherbogen"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Luft braucht Platz",
+   "s": {
+    "titel": "Luft braucht Platz"
+   },
+   "bs": [
+    {
+     "anw": "Setze die passenden Wörter ein.",
+     "text": "Das Glas sieht [leer] aus. In Wirklichkeit ist es voller [Luft]. Wenn ich es senkrecht ins Wasser drücke, kann die Luft nicht [heraus]. Darum passt kein [Wasser] hinein. Das Taschentuch bleibt [trocken]. Luft ist nicht nichts. Luft braucht [Platz].",
+     "speicher": true,
+     "laenge": "gleich",
+     "reihe": [
+      5,
+      2,
+      1,
+      3,
+      0,
+      4
+     ],
+     "extra": false,
+     "extraAnz": 3,
+     "extraText": "",
+     "gsgl": "",
+     "lzahl": 4,
+     "typ": "lueckentext"
+    },
+    {
+     "anw": "Du hältst das Glas im Wasser schräg. Was siehst du? Erkläre.",
+     "loesung": "Es steigen Blasen auf. Die Luft geht aus dem Glas heraus und das Wasser kommt hinein.",
+     "niveau": 1,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Ein Trichter sitzt ganz dicht auf einer Flasche. Du gießt Wasser hinein. Warum läuft es nicht in die Flasche? Was kannst du ändern?",
+     "loesung": "In der Flasche ist Luft. Sie kann nicht heraus, darum hat das Wasser keinen Platz. Wenn ich den Trichter etwas anhebe, kann die Luft heraus und das Wasser läuft hinein.",
+     "niveau": 2,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

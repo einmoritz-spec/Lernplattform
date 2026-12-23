@@ -1,0 +1,749 @@
+{
+ "thema": "mathe/zahlenmauern",
+ "titel": "Die Zahl in der Mitte: Wie wird der Deckstein am größten?",
+ "kurz": "Die Kinder legen drei Zahlen immer neu in eine Zahlenmauer, ordnen die Mauern und begründen mit Plättchen, warum die Mitte zweimal zählt.",
+ "klasse": "2",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Muster in Zahlenmauern beschreiben und begründen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Muster, Strukturen und funktionaler Zusammenhang",
+   "quelle": {
+    "id": "th26-m-7",
+    "t": "Muster beschreiben, begründen und selbst entwickeln"
+   }
+  },
+  "amk": [
+   "Mathematisch argumentieren",
+   "Mathematisch kommunizieren"
+  ],
+  "kinderziel": "Heute finden wir heraus, wie der Deckstein am größten wird.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Zahlenkarten und Plättchen",
+     "mass": "richtig",
+     "inhalt": "die Steine einer dreistöckigen Zahlenmauer",
+     "op": "berechnen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mit mathematischen Objekten und Werkzeugen arbeiten"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit Plättchen, die Reihe für Reihe nach oben geschoben werden, und der vorgerechneten ersten Mauer",
+     "erw": "mit einer vierstöckigen Zahlenmauer"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "durch das Umlegen von drei Zahlenkarten",
+     "mass": "möglichst vollständig",
+     "inhalt": "verschiedene Zahlenmauern mit denselben Grundzahlen",
+     "op": "finden"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "pk": [
+     "Probleme mathematisch lösen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit den drei Zahlenkarten zum Schieben und dem Tipp, zuerst eine Zahl in der Mitte liegen zu lassen",
+     "erw": "mit einer Erklärung, warum es nicht mehr als sechs Mauern gibt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "durch den Vergleich der gefundenen Mauern",
+     "mass": "mit den Wörtern aus dem Wortspeicher",
+     "inhalt": "den Zusammenhang zwischen der Zahl in der Mitte und dem Deckstein",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Der Deckstein ist am größten, wenn …“",
+     "erw": "mit einem Satz dazu, was passiert, wenn die Mitte um 1 größer wird"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Hilfe farbiger Plättchen",
+     "mass": "nachvollziehbar",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum die größte Zahl in der Mitte den größten Deckstein ergibt"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "indem er die roten Plättchen der mittleren Zahl bis in den Deckstein schiebt und zählt",
+     "erw": "mit einer Vorhersage für neue Zahlen, ohne vorher zu rechnen"
+    },
+    "quelle": {
+     "id": "th26-m-7",
+     "t": "Muster beschreiben, begründen und selbst entwickeln"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt eine große leere Zahlenmauer in die Mitte und daneben die Zahlenkarten 3, 4 und 8. Wartet ab.\nLässt die Karten in der Reihenfolge 3, 4, 8 unten einlegen und die Mauer ausrechnen. Fragt: „Wie heißt dieser Stein? Welche Steine ergeben zusammen diese Zahl?“\nVertauscht sichtbar die 4 und die 8 und fragt: „Ich habe nur umgelegt. Bleibt der Deckstein 19? Rechnet noch nicht.“\nSchreibt die Forscherfrage an: Wie wird der Deckstein am größten?",
+    "kinder": "Beschreiben, was sie sehen, und legen die Karten unten in die Mauer.\nRechnen: „3 und 4 ergeben zusammen 7, 4 und 8 ergeben zusammen 12, 7 und 12 ergeben zusammen 19.“ Benennen Grundstein und Deckstein.\nZeigen mit Daumen nach oben (bleibt 19) oder zur Seite (wird anders), was sie vermuten, und nennen einen Grund.\nLesen die Forscherfrage gemeinsam.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "große Zahlenmauer aus Tonpapier oder auf dem Boden geklebt"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b3"
+     }
+    ],
+    "kommentar": "Die erste Mauer klärt das Format und die Fachwörter für alle. Das Vermuten vor dem Rechnen [[pkbzm 5]] macht neugierig: Viele erwarten bei gleichen Zahlen auch den gleichen Deckstein, und genau das wird gleich geprüft."
+   },
+   {
+    "phase": "Bearbeitungsphase",
+    "min": 17,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Erkunden",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "lehrer": "Erklärt den Auftrag am Forscherblatt. Legt fest: Ein Kind schiebt die Karten, das andere rechnet, nach jeder Mauer wird getauscht.\nGeht herum und fragt: „Welche Mauer habt ihr noch nicht? Welche Zahl habt ihr in der Mitte?“\nBietet Paaren, die unsicher rechnen, Plättchen an (rot für die Zahl in der Mitte, blau für die äußeren Zahlen).\nGibt schnellen Paaren das Blatt „Weiterforschen“.",
+    "kinder": "Legen die Karten 3, 4 und 8 in immer neuer Reihenfolge und rechnen die Mauern aus.\nMarkieren die Mauern mit dem größten Deckstein und schreiben auf, was in der Mitte steht.\nSchieben die roten Plättchen der mittleren Zahl nach oben und sehen, dass sie in beiden Steinen der zweiten Reihe gebraucht werden. Dafür legen sie die mittlere Zahl zweimal.\nSchnelle Paare wählen Sternaufgaben.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar: Zahlenkarten 3, 4, 8 und rote und blaue Plättchen"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Alle Kinder arbeiten an denselben drei Zahlen, so lassen sich die Mauern vergleichen. Die Karten erlauben gefahrloses Probieren, die Plättchen [[pkbzm 3]] machen das doppelte Vorkommen der Mitte sichtbar. Erwartete Schwierigkeit: Manche finden nur drei oder vier Mauern. Die Leitfrage nach der Mitte bringt Ordnung in die Suche.",
+    "auftrag": [
+     "15 Minuten",
+     "Legt die Karten in neuer Reihenfolge, rechnet die Mauer aus und sucht den größten Deckstein.",
+     "Mit dem Nachbarkind, abwechselnd schieben und rechnen",
+     "Zahlenkarten, rote und blaue Plättchen, erste Mauer als Muster",
+     "Fertig, wenn alle sechs Mauern stehen und euer Satz zur Mitte aufgeschrieben ist.",
+     "Prüft, ob keine Mauer doppelt ist.",
+     "Forscherblatt „Die Karten wandern“"
+    ]
+   },
+   {
+    "phase": "Präsentationsphase",
+    "min": 8,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Mathekonferenz",
+     "Präsentation"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Setzt je zwei Paare zusammen: „Vergleicht eure Mauern. Habt ihr alle? Wo liegt der größte Deckstein?“\nBittet danach ein Paar, seine Mauern an der Tafel nach der Zahl in der Mitte zu ordnen, und fragt: „Was fällt euch auf?“\nHält fest: Zu jeder Zahl in der Mitte gehören zwei Mauern mit dem gleichen Deckstein.",
+    "kinder": "Vergleichen ihre Mauern, ergänzen fehlende und streichen doppelte.\nOrdnen an der Tafel: Mitte 3 ergibt 18, Mitte 4 ergibt 19, Mitte 8 ergibt 23.\nBeschreiben: „Wenn die größte Zahl in der Mitte steht, ist der Deckstein am größten.“ „Zwei Mauern sind wie gespiegelt.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "thema",
+      "ref": "mathe/zahlenmauern?abschnitt=spiele",
+      "name": "Ablauf der Mathekonferenz (Thema Zahlenmauern, Spiele)"
+     }
+    ],
+    "kommentar": "Im Gespräch mit einem zweiten Paar sprechen alle Kinder, bevor es in die große Runde geht. Das Ordnen nach der Mitte macht das Muster erst sichtbar.",
+    "auftrag": [
+     "6 Minuten",
+     "Zeigt euch die Mauern, vergleicht sie und sucht den größten Deckstein.",
+     "Zwei Paare zusammen",
+     "Wortspeicher auf dem Forscherblatt",
+     "Fertig, wenn alle dieselben sechs Mauern haben.",
+     "Vergleicht Mauer für Mauer.",
+     "Mathekonferenz zu den Mauern mit 3, 4 und 8"
+    ]
+   },
+   {
+    "phase": "Ergebnissicherung",
+    "min": 4,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Tafelbild entwickeln",
+     "Vormachen"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Legt die Mauer mit 3, 8, 4 mit Plättchen und fragt: „Warum wird gerade hier der Deckstein so groß?“\nSchiebt die roten Plättchen in beide Steine der zweiten Reihe und dann in den Deckstein.\nEntwickelt den Merksatz und hängt das Plakat auf.",
+    "kinder": "Erklären: „Die mittlere Zahl wird links und rechts gebraucht. Darum steckt sie zweimal im Deckstein.“\nZählen nach: 3 und 8 und 8 und 4 ergeben zusammen 23.\nLesen den Merksatz gemeinsam.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b3"
+     },
+     {
+      "typ": "frei",
+      "name": "rote und blaue Magnetplättchen"
+     }
+    ],
+    "kommentar": "Das Zählen der roten Plättchen führt von der Beobachtung zur Begründung: Nicht die Reihenfolge der Rechnung, sondern das zweimalige Vorkommen der Mitte macht den Unterschied [[pkbzm 5, 7]]."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Zeigt drei neue Zahlenkarten: 2, 9 und 5. Fragt: „Welche Zahl legst du in die Mitte, damit der Deckstein am größten wird? Zeig sie mit den Fingern, ohne zu rechnen.“\nLässt ein Kind die Wahl begründen und die Mauer ausrechnen.\nGreift die Vermutung vom Anfang auf: „Du dachtest, der Deckstein bleibt gleich. Was denkst du jetzt?“\nDaumenprobe: „Ich kann erklären, warum die Mitte so wichtig ist.“",
+    "kinder": "Zeigen gleichzeitig neun Finger.\nBegründen: „Die 9 steckt zweimal im Deckstein.“ Rechnen 11, 14 und 25 nach.\nVergleichen mit ihrer Vermutung vom Anfang und nennen, was sie überrascht hat.\nSchätzen sich mit dem Daumen ein.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Zahlenkarten 2, 9 und 5"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b3"
+     }
+    ],
+    "kommentar": "Die neuen Zahlen zeigen, ob die Kinder das Muster übertragen oder nur die drei Mauern behalten haben. Alle antworten gleichzeitig, so ist schnell zu sehen, wer beim nächsten Mal noch Plättchen braucht."
+   }
+  ],
+  "material": "Je Paar: Forscherblatt, Zahlenkarten 3, 4 und 8, etwa 30 Plättchen in zwei Farben (rot und blau)\nFür schnelle Paare: Blatt „Weiterforschen“\nFür die Tafel: Blatt „Karten und Merkplakat“ ausdrucken (Zahlenkarten, Wortkarten, Merksatz), große Zahlenmauer, Magnetplättchen, Timer",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine einzige Einsicht: Die Zahl in der Mitte steckt zweimal im Deckstein. Gerechnet wird nur, um das Muster zu finden.\n– Die Kinder legen, rechnen, vergleichen und ordnen selbst, erklärt wird erst nach der Entdeckung.\n\nDifferenzierung\n– Basis: vorgerechnete erste Mauer, Plättchen in zwei Farben, Zahlenkarten zum Schieben, Satzanfang.\n– Erweitert: Blatt „Weiterforschen“ mit drei Sternstufen (Mitte um 1 größer, Vorhersage ohne Rechnen, vierstöckige Mauer).\n– Sprache: Wortkarten mit Deckstein, Grundstein und Mitte hängen an der Tafel.\n– Paare mit einem rechenstarken und einem unsicheren Kind wechseln bei jeder Mauer die Rolle.\n\nWenn die Zeit knapp wird\n– Die Mathekonferenz entfällt, ein Paar stellt seine Mauern direkt an der Tafel vor.\n– Die Reflexion bleibt, denn sie zeigt den Lernstand.",
+  "sachanalyse": "Aufbau der Zahlenmauer\n– Die Zahlen in zwei nebeneinanderliegenden Steinen ergeben zusammen die Zahl im Stein darüber, dahinter steht das Teil-Ganzes-Verständnis [[pkbzm 2]]\n– Von oben nach unten gesehen besteht die Zahl eines Steins aus den Zahlen darunter, zum Beispiel „7 besteht aus 3 und 4“ [[pkbzm 2]]\n– Das Format eignet sich zum Entdecken, Beschreiben und Begründen und kann das Verständnis der Addition vertiefen [[pkbzm 2]]\nDie Zahl in der Mitte\n– Steht die größte Zahl in der Mitte, wird die Deckzahl am größten, denn die mittlere Grundzahl steckt zweimal in der Deckzahl [[pkbzm 5, 7]]\n– Wer Zahlen der Grundreihe systematisch vertauscht oder erhöht, gewinnt ein vertieftes Verständnis der Zusammenhänge [[pkbzm 6, 8]]\n– Vor dem Rechnen wird vermutet, wie sich der Deckstein ändert, und gefragt, wo die Grundzahl in den anderen Zahlen steckt [[pkbzm 5]]\n– Zu einer vorgegebenen Deckzahl gibt es verschiedene Mauern, beim Finden hilft ein systematisches Vorgehen [[pkbzm 9]]\nSprache und Material\n– Wichtige Sprachmittel sind Deckzahl, linke, mittlere und rechte Grundzahl, Grundreihe, „nebeneinander“, „darüber“ und „ergeben zusammen“ [[pkbzmab pkbzmab:1]]\n– Plättchen machen das Aufgabenformat verständlich, Pfeile und Farben helfen beim Beschreiben und Begründen [[pkbzm 3]]\n– Ein Sprachspeicher wird gemeinsam angelegt und erweitert, die Lehrkraft ist dabei Sprachvorbild [[pkbzm 4–5]]\n– Mauern mit zwei Ebenen sichern das Aufgabenverständnis, vier Stufen und größere Zahlen erweitern das Format [[pkbzm 1]]",
+  "lernvoraussetzungen": "Die Kinder addieren sicher im Zahlenraum bis 30, in den Sternaufgaben bis 100. Zahlenmauern haben sie schon einmal ausgerechnet. Dass sich durch Vertauschen der Grundzahlen der Deckstein ändert und warum, ist neu.",
+  "lv": {
+   "vw": [
+    {
+     "t": "im Zahlenraum bis 30 sicher addieren, auch über den Zehner",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "das Format Zahlenmauer mit drei Stufen ausrechnen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "zu zweit abwechselnd arbeiten",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "eine Beobachtung in einem Satz beschreiben",
+     "kb": "methode",
+     "tz": [
+      3,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Manche Kinder vermuten, dass der Deckstein gleich bleibt, weil dieselben Zahlen unten liegen."
+    },
+    {
+     "t": "Manche Kinder addieren nur die drei Zahlen der Grundreihe und erwarten 15 im Deckstein."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Plättchen in zwei Farben und Zahlenkarten bereitlegen",
+     "art": "diff"
+    },
+    {
+     "t": "Sternaufgaben auf einem zweiten Blatt für schnelle Paare anbieten",
+     "art": "diff"
+    },
+    {
+     "t": "Wortkarten und Satzanfang sichtbar aufhängen",
+     "art": "sprache"
+    },
+    {
+     "t": "Karten und Plättchen vor der Stunde in je eine Dose pro Paar sortieren",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann mit Zahlenkarten und Plättchen richtig die Steine einer dreistöckigen Zahlenmauer berechnen.",
+   "Der Schüler kann durch das Umlegen von drei Zahlenkarten möglichst vollständig verschiedene Zahlenmauern mit denselben Grundzahlen finden.",
+   "Der Schüler kann durch den Vergleich der gefundenen Mauern mit den Wörtern aus dem Wortspeicher den Zusammenhang zwischen der Zahl in der Mitte und dem Deckstein beschreiben.",
+   "Der Schüler kann mit Hilfe farbiger Plättchen nachvollziehbar begründen, warum die größte Zahl in der Mitte den größten Deckstein ergibt."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Forscherblatt: Die Karten wandern",
+   "s": {
+    "titel": "Die Karten wandern",
+    "groesse": 15,
+    "lin": "2"
+   },
+   "bs": [
+    {
+     "anw": "Legt 3, 4 und 8 unten immer neu. Schreibt und rechnet. Die erste Mauer ist schon gelegt.",
+     "aufbau": "umordnen",
+     "stufen": 3,
+     "max": 30,
+     "n": 6,
+     "modus": "unten",
+     "stein": "mitte",
+     "schritt": "1",
+     "ziel": 20,
+     "frage": false,
+     "fz": 2,
+     "typ": "zahlenmauer",
+     "items": [
+      {
+       "reihen": [
+        [
+         3,
+         4,
+         8
+        ],
+        [
+         7,
+         12
+        ],
+        [
+         19
+        ]
+       ],
+       "sicht": [
+        "0,0",
+        "0,1",
+        "0,2"
+       ]
+      },
+      {
+       "reihen": [
+        [
+         3,
+         8,
+         4
+        ],
+        [
+         11,
+         12
+        ],
+        [
+         23
+        ]
+       ],
+       "sicht": []
+      },
+      {
+       "reihen": [
+        [
+         4,
+         3,
+         8
+        ],
+        [
+         7,
+         11
+        ],
+        [
+         18
+        ]
+       ],
+       "sicht": []
+      },
+      {
+       "reihen": [
+        [
+         4,
+         8,
+         3
+        ],
+        [
+         12,
+         11
+        ],
+        [
+         23
+        ]
+       ],
+       "sicht": []
+      },
+      {
+       "reihen": [
+        [
+         8,
+         3,
+         4
+        ],
+        [
+         11,
+         7
+        ],
+        [
+         18
+        ]
+       ],
+       "sicht": []
+      },
+      {
+       "reihen": [
+        [
+         8,
+         4,
+         3
+        ],
+        [
+         12,
+         7
+        ],
+        [
+         19
+        ]
+       ],
+       "sicht": []
+      }
+     ]
+    },
+    {
+     "anw": "Kreise den größten Deckstein ein. Welche Zahl steht dann in der Mitte?",
+     "loesung": "Der größte Deckstein ist 23. Dann steht die 8 in der Mitte.",
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Warum ist das so? Schreibe oder male.",
+     "loesung": "Die Zahl in der Mitte steckt zweimal im Deckstein. Darum macht die große Zahl in der Mitte den Deckstein groß.",
+     "niveau": 0,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "titel": "Wortspeicher",
+     "text": "der Deckstein, der Grundstein, in der Mitte, außen, zweimal\nDie Zahl in der Mitte …",
+     "stil": "tipp",
+     "align": "links",
+     "typ": "kasten"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Weiterforschen",
+   "s": {
+    "titel": "Weiterforschen",
+    "groesse": 15,
+    "lin": "2"
+   },
+   "bs": [
+    {
+     "anw": "Die Mitte wird immer um 1 größer. Rechne.",
+     "aufbau": "entdecken",
+     "stufen": 3,
+     "max": 30,
+     "n": 3,
+     "modus": "unten",
+     "stein": "mitte",
+     "schritt": "1",
+     "ziel": 20,
+     "frage": false,
+     "fz": 2,
+     "typ": "zahlenmauer",
+     "niveau": 1,
+     "items": [
+      {
+       "reihen": [
+        [
+         3,
+         4,
+         2
+        ],
+        [
+         7,
+         6
+        ],
+        [
+         13
+        ]
+       ],
+       "sicht": [
+        "0,0",
+        "0,1",
+        "0,2"
+       ]
+      },
+      {
+       "reihen": [
+        [
+         3,
+         5,
+         2
+        ],
+        [
+         8,
+         7
+        ],
+        [
+         15
+        ]
+       ],
+       "sicht": [
+        "0,0",
+        "0,1",
+        "0,2"
+       ]
+      },
+      {
+       "reihen": [
+        [
+         3,
+         6,
+         2
+        ],
+        [
+         9,
+         8
+        ],
+        [
+         17
+        ]
+       ],
+       "sicht": [
+        "0,0",
+        "0,1",
+        "0,2"
+       ]
+      }
+     ]
+    },
+    {
+     "anw": "Was passiert mit dem Deckstein? Erkläre.",
+     "loesung": "Der Deckstein wird immer um 2 größer, weil die Mitte zweimal darin steckt.",
+     "niveau": 1,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Lege 12, 31 und 25 so, dass der Deckstein am größten wird. Vermute erst, dann rechne.",
+     "aufbau": "umordnen",
+     "stufen": 3,
+     "max": 100,
+     "n": 1,
+     "modus": "unten",
+     "stein": "mitte",
+     "schritt": "1",
+     "ziel": 20,
+     "frage": false,
+     "fz": 2,
+     "typ": "zahlenmauer",
+     "niveau": 2,
+     "items": [
+      {
+       "reihen": [
+        [
+         12,
+         31,
+         25
+        ],
+        [
+         43,
+         56
+        ],
+        [
+         99
+        ]
+       ],
+       "sicht": []
+      }
+     ]
+    },
+    {
+     "anw": "Vier Stufen: Lege 1, 2, 3 und 4 unten so, dass der Deckstein am größten wird.",
+     "aufbau": "umordnen",
+     "stufen": 4,
+     "max": 30,
+     "n": 1,
+     "modus": "unten",
+     "stein": "mitte",
+     "schritt": "1",
+     "ziel": 20,
+     "frage": false,
+     "fz": 2,
+     "typ": "zahlenmauer",
+     "niveau": 3,
+     "items": [
+      {
+       "reihen": [
+        [
+         1,
+         3,
+         4,
+         2
+        ],
+        [
+         4,
+         7,
+         6
+        ],
+        [
+         11,
+         13
+        ],
+        [
+         24
+        ]
+       ],
+       "sicht": []
+      }
+     ]
+    },
+    {
+     "anw": "Welche Zahlen hast du nach innen gelegt? Warum?",
+     "loesung": "3 und 4 liegen innen. Die inneren Zahlen stecken dreimal im Deckstein, die äußeren nur einmal.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "name": "Tafel: Karten und Merkplakat",
+   "s": {
+    "titel": "Karten für die Tafel",
+    "groesse": 16,
+    "kopf": {
+     "name": false,
+     "datum": false,
+     "klasse": false,
+     "nr": false
+    },
+    "seitenzahl": false
+   },
+   "bs": [
+    {
+     "woerter": "3, 4, 8, 2, 9, 5",
+     "art": "karte",
+     "proZeile": 3,
+     "artikel": false,
+     "groesse": 4,
+     "typ": "wortkarten"
+    },
+    {
+     "woerter": "der Deckstein, der Grundstein, in der Mitte, zweimal",
+     "art": "karte",
+     "proZeile": 2,
+     "artikel": false,
+     "groesse": 2,
+     "typ": "wortkarten"
+    },
+    {
+     "titel": "Merke",
+     "text": "Die Zahl in der Mitte steckt **zweimal** im Deckstein. Die größte Zahl in der Mitte ergibt den größten Deckstein.",
+     "beispiel": "3 und 8 und 4: Der Deckstein ist 23.",
+     "symbol": "merken",
+     "farbe": "gelb",
+     "hoehe": "inhalt",
+     "typ": "merkplakat"
+    }
+   ]
+  }
+ ]
+}

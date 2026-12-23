@@ -1,0 +1,534 @@
+{
+ "thema": "mathe/orientierung-raum",
+ "titel": "Links ist nicht immer da drüben: Schatzsuche mit Wegzettel",
+ "kurz": "Die Kinder lotsen sich mit Worten, schreiben in Teams einen Wegzettel zu ihrem Schatz und erproben: Links und rechts gelten aus Sicht des Gehenden.",
+ "klasse": "2",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Wege aus der Blickrichtung der gehenden Person beschreiben und Wegbeschreibungen nachvollziehen",
+  "amk": [
+   "Mathematisch kommunizieren",
+   "Probleme mathematisch lösen"
+  ],
+  "grobMeta": {
+   "th": [
+    "sach",
+    "sozial"
+   ],
+   "leitidee": "Raum und Form",
+   "quelle": {
+    "id": "th26-m-16",
+    "t": "Wege beschreiben und Wegbeschreibungen nachvollziehen"
+   }
+  },
+  "kinderziel": "Heute lotsen wir uns zum Schatz und merken: Links und rechts gelten für den, der geht.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Beispiel zweier Kinder, die sich gegenüberstehen,",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum ihre linken Arme in verschiedene Richtungen zeigen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Bändchen am linken Handgelenk durch Zeigen und den Satz „Mein links ist …“",
+     "erw": "mit der Voraussage, wohin das linke Ohr eines gedrehten Kindes zeigt"
+    },
+    "pk": [
+     "Mathematisch kommunizieren"
+    ]
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Lotsenspiel mit den vier Ansagen",
+     "mass": "eindeutig",
+     "inhalt": "ein Partnerkind zu einem Ziel",
+     "op": "lotsen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den drei Pfeilkarten zum Zeigen neben der Ansage",
+     "erw": "mit Wegen, bei denen das Partnerkind auf die lotsende Person zuläuft"
+    },
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "quelle": {
+     "id": "th26-m-16",
+     "t": "Wege beschreiben und Wegbeschreibungen nachvollziehen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Planskizze und Landmarken im Team",
+     "mass": "nachvollziehbar",
+     "inhalt": "einen Weg vom Start zum Versteck",
+     "op": "aufschreiben"
+    },
+    "th": [
+     "sach",
+     "methode",
+     "sozial"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit Pfeilkarten, die erst gelegt und dann abgeschrieben werden",
+     "erw": "mit dem zusätzlichen Rückweg, ohne ihn vorher zu gehen"
+    },
+    "pk": [
+     "Mathematisch kommunizieren",
+     "Probleme mathematisch lösen"
+    ],
+    "quelle": {
+     "id": "th26-m-16",
+     "t": "Wege beschreiben und Wegbeschreibungen nachvollziehen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Erproben eines fremden Wegzettels",
+     "mass": "genau",
+     "inhalt": "die Stelle eines Fehlers",
+     "op": "finden"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "durch Mitdrehen der Planskizze an jeder Abbiegung",
+     "erw": "mit einem verbesserten Satz und der Begründung aus der Blickrichtung"
+    },
+    "pk": [
+     "Probleme mathematisch lösen"
+    ]
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Stellt zwei Kinder einander gegenüber. Beide tragen am linken Handgelenk ein Bändchen. Sagt: „Hebt beide den linken Arm.“ Wartet.\nFragt: „Beide sagen ‚links‘. Warum zeigen die Arme in verschiedene Richtungen?“\nLässt ein drittes Kind sich neben eines der beiden stellen und dann umdrehen.\nNennt das Ziel: „Heute führt ihr andere zu einem Schatz. Dabei zählt, wessen links gemeint ist.“",
+    "kinder": "Die beiden heben den linken Arm, die anderen beobachten.\nVermuten, etwa: „Die stehen andersherum.“\nSehen: Dreht sich das Kind, zeigt sein linker Arm woanders hin.\nHören das Ziel.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "2 Bändchen"
+     }
+    ],
+    "kommentar": "Der Widerspruch ist sichtbar: gleiches Wort, andere Richtung. Er trifft die Kernschwierigkeit sofort und lässt sich am eigenen Körper nachprüfen."
+   },
+   {
+    "phase": "Mein links, dein links",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Vormachen",
+     "Lernspiel"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Gibt jedem Kind ein Bändchen für links. Alle stehen mit Blick in dieselbe Richtung.\nSagt: „Zeigt nach links. Was ist links von euch?“ Dann: „Dreht euch nach rechts.“ Fragt wieder: „Was ist jetzt links von euch?“\nMacht die Vierteldrehung vor: Füße drehen, nicht weiterlaufen.\nStellt sich den Kindern gegenüber, sagt „Dreht euch nach links“ und dreht sich nach dem eigenen links mit. Fragt: „Schaut ihr jetzt dahin, wohin ich schaue?“",
+    "kinder": "Binden das Bändchen um das linke Handgelenk.\nZeigen und benennen, etwa: „Die Tür.“ Nach der Drehung: „Jetzt ist es das Fenster.“\nDrehen sich auf der Stelle mit.\nDrehen sich nach ihrem Bändchen und merken: „Sie schaut in die andere Richtung, und doch haben alle nach links gedreht.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Kind 1 Bändchen"
+     }
+    ],
+    "kommentar": "Die Kinder erfahren, dass sich mit jeder Drehung ändert, was links liegt. Die Sporthalle oder der abgegrenzte Pausenhof bieten feste Landmarken."
+   },
+   {
+    "phase": "Lotsenspiel",
+    "min": 14,
+    "soz": [
+     "pa"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Lernspiel",
+     "Rollenspiel"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Zeigt die vier Ansagen an einem Kind: „Geh … Schritte vor. Dreh dich nach links. Dreh dich nach rechts. Stopp.“\nVerteilt je Paar verdeckte Zielkarten mit den Farben der sechs Zielpunkte.\nSagt: „Nur die Lotsin oder der Lotse kennt das Ziel und darf nicht zeigen. Die Augen des Gehenden bleiben offen.“\nFragt beim Zusehen: „Aus wessen Sicht hast du gerade ‚rechts‘ gesagt?“\nTauscht nach jedem Ziel die Rollen.",
+    "kinder": "Hören und sehen zu.\nZiehen eine Karte und zeigen sie nicht.\nLotsen Schritt für Schritt, das Partnerkind führt genau das Gesagte aus und wartet dann.\nBerichtigen sich: „Nein, ich meine dein rechts.“\nWechseln die Rollen und ziehen neu.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Paar 6 Zielkarten, 6 farbige Zielpunkte im Raum, Pfeilkarten"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Wer lotst, merkt sofort an der Bewegung, ob seine Ansage aus der richtigen Sicht kam. Weil das Partnerkind nur das Gesagte tut, wird jede ungenaue Angabe sichtbar.",
+    "auftrag": [
+     "14 Minuten",
+     "Lotst euer Partnerkind nur mit Worten zum Ziel.",
+     "Zu zweit, nach jedem Ziel Rollentausch",
+     "Die vier Ansagen, das Bändchen, für die Basis drei Pfeilkarten",
+     "Fertig, wenn jedes Kind dreimal gelotst hat.",
+     "Am Ziel die Karte aufdecken: Stimmt die Farbe?",
+     "Lotsenspiel"
+    ]
+   },
+   {
+    "phase": "Schatzplan und Wegzettel",
+    "min": 24,
+    "soz": [
+     "ga"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Erkunden",
+     "Schreiben"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Bildet 6 Teams und gibt jedem eine Startmatte mit aufgeklebtem Pfeil: „So herum stellt sich jeder auf, der euren Zettel liest.“\nZeigt das Blatt: oben die Skizze von oben mit Start, Pfeil, zwei Landmarken und Kreuz, unten höchstens vier Wegschritte.\nVerteilt die Rollen Geher, Schreiber, Zeichner, Prüfer. Sagt: „Das Versteck merkt ihr euch nur. Der Schatz bleibt noch bei euch.“\nFragt: „Stell dich so hin wie dein Geher. Wo ist für ihn die Bank?“\nPrüft bei jedem Team, ob Start und Blickrichtung klar sind.",
+    "kinder": "Legen ihre Startmatte an die zugewiesene Stelle.\nSuchen ein erreichbares Versteck.\nDer Geher geht den Weg langsam, der Schreiber notiert nach jedem Stück, der Zeichner zeichnet Landmarken ein.\nSchreiben etwa: „Geh 8 Schritte bis zur Bank. Dreh dich nach links.“\nDer Prüfer liest am Ende alles vor, das Team geht es noch einmal.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "6 Startmatten mit Pfeil, Klemmbretter, Stifte, Pfeilkarten"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die feste Startrichtung ist die Voraussetzung, damit links und rechts überhaupt eindeutig sind. Höchstens vier Schritte halten das Schreiben bewältigbar. Landmarken gleichen aus, dass Schritte verschieden lang sind.",
+    "auftrag": [
+     "24 Minuten",
+     "Schreibt den Weg von eurer Startmatte bis zum Versteck auf.",
+     "Im Vierterteam mit festen Rollen",
+     "Wortspeicher auf dem Blatt, Pfeilkarten",
+     "Fertig, wenn Skizze und Wegschritte stehen und ihr den Weg nach dem Zettel nachgegangen seid.",
+     "Der Prüfer liest vor, der Geher geht nur, was er hört.",
+     "Schatzplan mit Wegzettel"
+    ]
+   },
+   {
+    "phase": "Schatzsuche",
+    "min": 20,
+    "soz": [
+     "ga"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Erkunden",
+     "Beobachten"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Paart die Teams (1 und 2, 3 und 4, 5 und 6). Erst sucht Team 2, 4, 6.\nSagt: „Die Suchenden drehen sich um, während die anderen ihren Umschlag verstecken.“\nGibt das Besitzerteam als stille Begleitung mit: „Sagt nichts. Wo der Weg schiefgeht, macht ihr ein Kreuz am Schritt.“\nWechselt nach 10 Minuten.",
+    "kinder": "Verstecken ihren Umschlag, die Suchenden schauen weg.\nStellen sich auf die fremde Startmatte, Blick in Pfeilrichtung.\nEin Kind liest, eines geht, eines hält und dreht die Skizze mit, eines merkt sich unklare Stellen. Das Besitzerteam beobachtet und kreuzt an.\nTauschen Such- und Beobachterrolle und wechseln innerhalb des Teams Leser und Geher.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "6 Umschläge mit je einer Schatzkarte"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Erst ein fremdes Kind zeigt, ob der Zettel trägt. Die schweigenden Autorinnen und Autoren sehen, wo ihre Sätze missverstanden werden.",
+    "auftrag": [
+     "2 mal 10 Minuten",
+     "Findet den Schatz nur mit dem Wegzettel, die anderen beobachten.",
+     "Zwei Teams zusammen",
+     "Startpfeil, Planskizze zum Mitdrehen",
+     "Fertig, wenn der Umschlag gefunden ist oder die Zeit um ist.",
+     "Auf dem Umschlag steht die Nummer des Teams, dessen Zettel ihr habt.",
+     "Schatzsuche"
+    ]
+   },
+   {
+    "phase": "Zettelwerkstatt",
+    "min": 8,
+    "soz": [
+     "ga"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Partnerkontrolle",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Sagt: „Geht mit dem Suchteam zum ersten Kreuz. Was stand da, was wurde getan?“\nFragt: „Lag es an links und rechts, an der Schrittzahl oder an der Landmarke?“\nLässt den Satz verbessern. Teams ohne Kreuz prüfen, welcher ihrer Sätze am meisten geholfen hat.",
+    "kinder": "Gehen gemeinsam zur Stelle und stellen sich wie der Geher hin.\nAntworten etwa: „Wir haben rechts geschrieben, aber von unserer Seite aus gedacht.“\nStreichen den Satz durch und schreiben ihn neu.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Stifte"
+     }
+    ],
+    "kommentar": "Die Verbesserung geschieht am Ort des Fehlers und in der Körperhaltung des Gehenden. So wird der Perspektivwechsel handelnd nachvollzogen."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Liest einen verbesserten Satz vor und fragt: „Warum war er vorher falsch?“\nStellt sich mit dem Rücken zu den Kindern, hebt links, dreht sich um und fragt: „Ist das jetzt noch mein linker Arm? Ist er noch auf eurer linken Seite?“\nFragt: „Was hat euren Zettel gut gemacht?“ und hält drei Tipps fest.\nDaumenprobe: „Ich kann links und rechts aus der Sicht eines anderen sagen.“",
+    "kinder": "Erklären mit dem eigenen Körper.\nAntworten: „Es ist immer noch dein linker Arm, aber für uns ist er jetzt rechts.“\nNennen: Start mit Pfeil, Landmarke nennen, der Reihe nach schreiben.\nZeigen den Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel oder Plakat, die Wegzettel"
+     }
+    ],
+    "kommentar": "Die Umdrehung der Lehrkraft greift den Einstieg auf. Die drei Tipps sichern, was beim nächsten Wegzettel helfen soll."
+   }
+  ],
+  "material": "Ort: Sporthalle oder abgegrenzter Teil des Pausenhofs mit mindestens 6 festen Landmarken (etwa Bank, Baum, Tor, Matte, Kasten)\nJe Kind: 1 Bändchen für das linke Handgelenk\nLotsenspiel: 6 farbige Zielpunkte (Rot, Blau, Gelb, Grün, Orange, Lila), je Paar 6 Kärtchen in diesen Farben\nJe Team (6 Teams): 1 Startmatte oder Kreppband-Feld mit großem Pfeil und Teamnummer, 1 Klemmbrett, 2 Stifte, Blatt „Unser Schatzplan“, 1 Umschlag mit Teamnummer und einer Karte „Gefunden! Ihr seid prima Lotsen.“\nBasis (je Team 1 Satz): Pfeilkarten, 2 mal „Geh … Schritte“ (Pfeil nach vorn), 2 mal „Dreh dich nach links“, 2 mal „Dreh dich nach rechts“\nTimer, Tafel oder Plakat",
+  "notizen": "Didaktischer Schwerpunkt\n– Links und rechts gehören zur Person, die geht. Die Lage von Dingen mit neben, über, unter ist nicht Thema.\n– Drehen heißt: Vierteldrehung auf der Stelle. Das muss vor dem Lotsen klar sein.\n– Startmatten so legen, dass die Teams sich nicht kreuzen, etwa an den Rand mit Blick zur Mitte.\nVorbereitung\n– Zielpunkte, Startmatten mit Pfeil und Teamnummern vor der Stunde auslegen.\n– Versteckgrenzen ansagen: nur im abgesteckten Bereich, nicht in Geräteräume oder hinter Türen.\nBeispiel für einen Wegzettel\n– 1. Geh 8 Schritte bis zur Bank. Dreh dich nach links.\n– 2. Geh 5 Schritte bis zum Kasten. Dreh dich nach rechts.\n– 3. Geh 3 Schritte bis zur Matte. Der Schatz liegt darunter.\n– Rückweg dazu: zweimal nach links drehen, 3 Schritte, nach links drehen, 5 Schritte, nach rechts drehen, 8 Schritte.\nDifferenzierung\n– Basis: Bändchen ansehen, Pfeilkarten zum Legen und Zeigen, Planskizze beim Gehen mitdrehen, bis der Pfeil in Gehrichtung zeigt.\n– Erweitert: beim Lotsen Wege auf sich zu, auf dem Blatt den Rückweg beschreiben, ohne ihn zu gehen. Beim Rückweg wird aus links rechts.\n– Alle gehen, lotsen und suchen. Die Rollen wechseln.\nSicherheit\n– Augen bleiben offen, niemand läuft. Keine Verstecke in der Höhe, unter Geräten oder an Straßen.\n– Turnschuhe in der Halle, Hof vorher auf Scherben und Stolperstellen prüfen.\nWenn die Zeit knapp wird\n– Höchstens drei Wegschritte schreiben. Die Zettelwerkstatt geht in die Reflexion ein.",
+  "sachanalyse": "Sich selbst im Raum einordnen\n– Die räumliche Orientierung ist die Fähigkeit, sich real und gedanklich im Raum zurechtzufinden und die eigene Person richtig einzuordnen [[pkcsom 2]]\n– Zur räumlichen Wahrnehmung gehört auch, Lagebeziehungen von Objekten zum eigenen Körper wahrzunehmen [[pkcsom 1–2]]\n– Kinder sollen Beziehungen zwischen Objekten auf den eigenen oder einen fremden Standort bezogen beschreiben [[pkcwvw]]\n– Sie sollen sich gedanklich in andere Perspektiven hineinversetzen und andere Raumlagen vorstellen [[pkcwrv]]\nWege und Pläne\n– Kinder sollen sich nach mündlichen Vorgaben oder nach Plänen im Raum orientieren und bewegen [[pkcwrv]]\n– Lagepläne und Wegbeschreibungen werden erstellt und zur Orientierung genutzt [[pkcwrv]]\n– Mögliche Kriterien für Bauanleitungen sind: langsam und deutlich sprechen und in der richtigen Reihenfolge beschreiben, etwa mit „zu Beginn“, „danach“, „zuletzt“ [[pkckbes 4]]\nHandeln und Vorstellen\n– Durch Handeln am Material und in Gedanken nehmen Kinder Lagen und Lageänderungen wahr und setzen sie in Beziehung [[pkcwro]]\n– Die eigene Lage im Raum mit der anderer abzugleichen, lässt sich in Spielen wie „Du bist mein Spiegelbild“ üben [[pkcwrv]]\n– Auge und Körper sollen zielgerichtet miteinander koordiniert werden [[pkcwvw]]",
+  "lernvoraussetzungen": "Die Kinder kennen die Wörter links und rechts und können sie am eigenen Körper meist zuordnen, manche noch unsicher. Sie zählen Schritte bis 20 und schreiben kurze Sätze. Arbeit im Vierterteam mit Rollen ist bekannt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "die eigene linke und rechte Hand benennen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "kurze Sätze nach einem Muster aufschreiben",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "im Team eine Rolle übernehmen und abwarten",
+     "kb": "selbst",
+     "tz": [
+      3,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Links ist eine feste Seite des Raumes, zum Beispiel immer die Fensterseite."
+    },
+    {
+     "t": "Bei einem Kind gegenüber liegt links auf derselben Seite wie bei mir."
+    },
+    {
+     "t": "„Dreh dich nach links“ wird als seitlicher Schritt ausgeführt."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Bändchen und Pfeilkarten für die Basis",
+     "art": "diff"
+    },
+    {
+     "t": "Rückweg als Zusatz für schnelle Teams",
+     "art": "diff"
+    },
+    {
+     "t": "Die vier Ansagen groß sichtbar aushängen",
+     "art": "sprache"
+    },
+    {
+     "t": "Halle oder Hof reservieren und Startmatten vorher auslegen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann am Beispiel zweier Kinder, die sich gegenüberstehen, mit eigenen Worten erklären, warum ihre linken Arme in verschiedene Richtungen zeigen.",
+   "Der Schüler kann beim Lotsenspiel mit den vier Ansagen eindeutig ein Partnerkind zu einem Ziel lotsen.",
+   "Der Schüler kann mit Planskizze und Landmarken im Team nachvollziehbar einen Weg vom Start zum Versteck aufschreiben.",
+   "Der Schüler kann beim Erproben eines fremden Wegzettels genau die Stelle eines Fehlers finden."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Unser Schatzplan",
+   "s": {
+    "titel": "Unser Schatzplan",
+    "groesse": 15,
+    "lin": "3"
+   },
+   "bs": [
+    {
+     "text": "**Von oben gezeichnet:** Startmatte mit Pfeil, zwei Dinge auf dem Weg, ✗ beim Schatz.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "zellen": [
+      [
+       ""
+      ]
+     ],
+     "zl": 1,
+     "sp": 1,
+     "kopf": false,
+     "zh": 175,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "typ": "umbruch"
+    },
+    {
+     "text": "Unser Weg",
+     "stufe": "1",
+     "align": "links",
+     "typ": "ueberschrift"
+    },
+    {
+     "zellen": [
+      [
+       "",
+       "Geh … Schritte",
+       "bis zu …",
+       "Dreh dich nach …"
+      ],
+      [
+       "1",
+       "",
+       "",
+       ""
+      ],
+      [
+       "2",
+       "",
+       "",
+       ""
+      ],
+      [
+       "3",
+       "",
+       "",
+       ""
+      ],
+      [
+       "4",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 5,
+     "sp": 4,
+     "kopf": true,
+     "zh": 17,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "titel": "Wörter",
+     "text": "links · rechts · Schritte · bis zur Bank · zum Baum · zum Tor · zur Matte · zuerst · danach · zuletzt",
+     "stil": "tipp",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Das haben wir nach der Suche geändert:",
+     "loesung": "Beispiel: Bei Schritt 2 heißt es jetzt „nach links“, so wie der Geher steht.",
+     "niveau": 0,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Für Profis: Schreibt den Rückweg auf, ohne ihn zu gehen.",
+     "loesung": "Beispiel: Dreh dich zweimal nach links. Geh 3 Schritte, dreh dich nach links. Geh 5 Schritte, dreh dich nach rechts. Geh 8 Schritte.",
+     "niveau": 0,
+     "z": 4,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,510 @@
+{
+ "thema": "deutsch/sprachvielfalt",
+ "titel": "Semmel, Brötchen, Schrippe: Wie heißt das bei euch daheim?",
+ "kurz": "Die Kinder befragen Menschen, bauen aus den Antworten eine Klassen-Sprachkarte, vergleichen mit der Forschung und spielen, wann welches Wort passt.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Unterschiede zwischen regionalen Wörtern, Dialekt und Standardsprache erkennen und benennen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Sprache und Sprachgebrauch untersuchen",
+   "quelle": {
+    "id": "th10-d-10",
+    "t": "Gemeinsamkeiten und Unterschiede von Sprachen und Sprachformen erkennen und benennen"
+   }
+  },
+  "grobziel2": "Die Rollen von Sprecher und Hörer beachten und Wörter passend zum Gegenüber wählen",
+  "grobMeta2": {
+   "th": [
+    "sach",
+    "sozial"
+   ],
+   "kb": "Sprechen",
+   "quelle": {
+    "id": "th10-d-10",
+    "t": "Rollen von Sprecher – Schreiber – Hörer – Leser"
+   }
+  },
+  "kinderziel": "Heute erforschen wir, wie Menschen zu denselben Dingen sagen und wann welches Wort passt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit den gesammelten Antworten",
+     "mass": "geordnet",
+     "inhalt": "die Wörter für dieselbe Sache nach Gegenden",
+     "op": "zusammenstellen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "indem sie jedes Wortkärtchen mit Hilfe des Gegend-Zeichens auf das passende Feld klebt",
+     "erw": "indem sie dazu eine Strichliste je Gegend führt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "im Vergleich mit den Forschungskarten",
+     "mass": "vorsichtig",
+     "inhalt": "Übereinstimmungen und Überraschungen",
+     "op": "benennen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "mit „Das passt:“ und „Das überrascht mich:“",
+     "erw": "mit einer Vermutung, die sagt, dass nur wenige befragt wurden"
+    },
+    "quelle": {
+     "id": "th10-d-10",
+     "t": "Dialekt und Standardsprache"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in gespielten Alltagssituationen",
+     "mass": "passend",
+     "inhalt": "ein Wort oder eine Sprachform",
+     "op": "wählen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "zwischen zwei angebotenen Sätzen auf der Situationskarte",
+     "erw": "mit eigenen Sätzen für zwei verschiedene Gegenüber"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Ende der Stunde",
+     "mass": "mit einem Beispiel",
+     "inhalt": "die eigene Wortwahl",
+     "op": "begründen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satz „Bei … sage ich …, weil …“",
+     "erw": "mit einem Vergleich zweier Situationen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Das letzte Stück vom Brot",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Brainstorming"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt ein echtes Endstück vom Brot auf ein Tuch und wartet.\nFragt: „Wie heißt das bei euch daheim?“ und schreibt jedes genannte Wort an, auch Wörter anderer Sprachen.\nFragt: „Wer hat recht?“ und hält die Frage an der Tafel fest.\nKündigt an: „Ihr habt Menschen befragt. Jetzt werten wir aus wie Sprachforscher.“",
+    "kinder": "Rufen Wörter wie „Kanten“, „Knust“ oder ein Familienwort.\nHören, dass andere anders sagen.\nVermuten: „Alle.“, „Das aus dem Buch.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Brot-Endstück auf einem Tuch"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel"
+     }
+    ],
+    "kommentar": "Ein Ding mit vielen Namen macht die Frage sofort anschaulich. Sie bleibt offen und wird am Ende wieder aufgegriffen.",
+    "kommentarAp": "Jedes mitgebrachte Wort kommt an die Tafel, so fühlt sich jede Familie gefragt."
+   },
+   {
+    "phase": "Antworten auf Wortkärtchen",
+    "min": 12,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerinterview"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Teilt je Kind 8 Kärtchen aus, für jedes der vier Dinge zwei in derselben Farbe.\nZeigt am Beispiel: vorn das Wort, unten das Zeichen der Gegend, in der die Person aufgewachsen ist: N, S, W, O, H (hier bei uns) oder L (anderes Land).\nWer niemanden befragt hat, interviewt das Nachbarkind und trägt zuerst sein eigenes Wort ein.",
+    "kinder": "Übertragen ihre Antworten aus der Umfrage auf die Kärtchen.\nSchreiben Familienwörter so, wie sie klingen.\nHelfen einander bei der Gegend: Wo liegt das?\nLegen die Kärtchen in die vier Farbkörbe.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Kärtchen in vier Farben"
+     },
+     {
+      "typ": "frei",
+      "name": "4 Körbchen"
+     },
+     {
+      "typ": "frei",
+      "name": "Wandkarte Deutschland"
+     }
+    ],
+    "kommentar": "Aus vielen einzelnen Bögen werden Daten, die sich sortieren lassen. Die Farbe trennt die vier Dinge, das Zeichen die Gegenden.",
+    "kommentarAp": "Jedes Kind trägt acht eigene Funde bei und wird so gebraucht. Namen werden nicht aufgeschrieben.",
+    "auftrag": [
+     "12 Minuten",
+     "Schreibt jede Antwort auf ein Kärtchen mit dem Zeichen der Gegend.",
+     "Allein, Hilfe vom Nachbarkind",
+     "Wandkarte, Zeichen an der Tafel",
+     "Fertig, wenn deine Kärtchen in den Körben liegen.",
+     "Das Nachbarkind prüft, ob jedes Kärtchen ein Zeichen hat.",
+     "Umfrageblatt, 8 Kärtchen"
+    ]
+   },
+   {
+    "phase": "Sprachkarte in Forschergruppen",
+    "min": 18,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Erkunden"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Bildet 8 Dreiergruppen, je zwei Gruppen teilen sich ein Ding und ein Plakat mit sechs Feldern.\nSagt: „Jede Gruppe klebt ihre Hälfte der Kärtchen auf. Gleiche Wörter kommen übereinander wie Dachziegel.“\nFragt an den Tischen: „Wo häuft sich ein Wort? Wo steht es nur einmal?“",
+    "kinder": "Holen ihre Kärtchen und lesen sie sich vor.\nSortieren nach den Feldern Norden, Süden, Westen, Osten, hier bei uns, anderes Land und kleben.\nBeide Gruppen eines Plakats zählen zusammen und kreisen das häufigste Wort jedes Feldes ein.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "4 Plakate mit sechs Feldern"
+     },
+     {
+      "typ": "frei",
+      "name": "Kärtchen"
+     },
+     {
+      "typ": "frei",
+      "name": "8 Klebestifte, dicke Stifte"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Beim Ordnen wird die räumliche Verteilung sichtbar. Einzelfunde bleiben stehen, sie sind keine Fehler.",
+    "kommentarAp": "Die Dreiergruppe ist klein genug, dass jeder liest, sortiert und klebt.",
+    "auftrag": [
+     "18 Minuten",
+     "Ordnet die Wörter eures Dings nach Gegenden auf dem Plakat.",
+     "Dreiergruppe, zwei Gruppen je Plakat",
+     "Wandkarte, Felder auf dem Plakat",
+     "Fertig, wenn alle Kärtchen kleben und gezählt sind.",
+     "Die zweite Gruppe prüft eure Felder.",
+     "Kärtchen, Plakat"
+    ]
+   },
+   {
+    "phase": "Bewegungspause",
+    "min": 4,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [],
+    "lehrer": "Ruft Wörter: „Semmel“, „Schrippe“, „Weck“. Sagt: „Kennst du es, streck dich. Ist es neu, dreh dich einmal.“",
+    "kinder": "Strecken sich oder drehen sich und sprechen das Wort nach.",
+    "medien": [],
+    "kommentar": "Die neuen Wörter werden gehört und gesprochen, bevor sie verglichen werden.",
+    "kommentarAp": "Kurze Bewegung nach dem Kleben, ohne Wettbewerb."
+   },
+   {
+    "phase": "Vergleich mit der Forschung",
+    "min": 18,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Galeriegang",
+     "Präsentation"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Gibt jedem Plakat-Team seine Forschungskarte: „Sprachforscher haben viel mehr Menschen befragt.“\nBittet um zwei Sätze: „Das passt.“ und „Das überrascht uns.“\nStartet danach einen kurzen Rundgang und lässt je Ding ein Team berichten.\nFragt: „Dürfen wir sagen: Alle im Norden sagen so?“",
+    "kinder": "Vergleichen ihr Plakat mit der Karte, markieren Passendes mit einem Haken und Überraschendes mit einem Ausrufezeichen.\nGehen zu den anderen Plakaten.\nBerichten und antworten: „Nein, wir haben nur wenige gefragt.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "4 Forschungskarten"
+     },
+     {
+      "typ": "frei",
+      "name": "4 Plakate"
+     }
+    ],
+    "kommentar": "Der Vergleich ordnet die eigenen Funde ein. Die Schlussfrage übt, aus wenigen Antworten keine Regel für alle zu machen.",
+    "kommentarAp": "Abweichende Funde werden als spannend gewürdigt, niemand hat falsch geantwortet."
+   },
+   {
+    "phase": "Spielszenen: Wann sage ich was?",
+    "min": 14,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Rollenspiel",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Bildet 6 Vierergruppen und gibt jeder eine Situationskarte.\nSagt: „Überlegt: Wer hört zu? Versteht er euer Wort? Spielt die Szene.“\nLässt drei Gruppen vorspielen und fragt: „Warum habt ihr so gesprochen?“\nSchreibt an: daheim, unter Freunden, vor vielen oder Fremden.",
+    "kinder": "Lesen die Karte, verteilen die Rollen und proben.\nSpielen zum Beispiel: beim Bäcker „ein Brötchen, bitte, hier heißt es vielleicht Semmel“, bei Oma das Familienwort.\nBegründen: „Die Verkäuferin kennt unser Wort vielleicht nicht.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "6 Situationskarten"
+     }
+    ],
+    "kommentar": "Erst in einer Situation entscheidet sich, welche Form hilft. Je unbekannter und größer das Publikum ist, desto mehr trägt die Standardsprache.",
+    "kommentarAp": "Im Spiel kann man ausprobieren, ohne dass das eigene Sprechen bewertet wird.",
+    "auftrag": [
+     "10 Minuten spielen und proben",
+     "Spielt die Szene und wählt passende Wörter.",
+     "Vierergruppe",
+     "Situationskarte, Wörter auf den Plakaten",
+     "Fertig, wenn jedes Kind eine Rolle hatte.",
+     "Die Zuschauenden sagen, ob alle verstanden hätten.",
+     "Situationskarte"
+    ]
+   },
+   {
+    "phase": "Mein Wörter-Satz",
+    "min": 8,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben",
+     "Hefteintrag"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Zeigt auf die Frage vom Anfang: „Gibt es ein richtiges Wort?“\nBittet: „Beantworte jetzt Aufgabe c. Schreib dann ins Heft: Bei … sage ich …, weil …“",
+    "kinder": "Schreiben ihre Antwort, zum Beispiel: „Nein, je nach Gegend sind verschiedene richtig. Bei Oma sage ich Ranft, weil sie das auch sagt.“\nSchnelle vergleichen zwei Situationen.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Heft"
+     }
+    ],
+    "kommentar": "Der eigene Satz sichert beides: Vielfalt ist richtig, und die Wahl hängt vom Gegenüber ab.",
+    "kommentarAp": "Ein stiller Moment nach viel Austausch, jedes Kind entscheidet für sich."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Hält das Brot-Endstück hoch: „Was sagst du jetzt zur Frage, wer recht hat?“\nFragt: „Welches Wort möchtest du dir merken, und von wem hast du es?“\nLässt einschätzen: „Ich kann erklären, warum ich in zwei Situationen verschieden spreche.“",
+    "kinder": "Antworten: „Alle haben recht, es kommt auf die Gegend an.“\nNennen ein neues Wort.\nZeigen den Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Brot-Endstück"
+     },
+     {
+      "typ": "frei",
+      "name": "Plakate"
+     }
+    ],
+    "kommentar": "Die Rückkehr zum Anfang zeigt den Lernweg. Das gemerkte Wort erweitert den Wortschatz.",
+    "kommentarAp": "Die Familien, die befragt wurden, werden bedankt. Die Plakate bleiben hängen."
+   }
+  ],
+  "material": "Eine Woche vorher: Blatt „Meine Wörter-Umfrage“ für jedes Kind als Hausaufgabe\n1 Endstück vom Brot, 1 Tuch\n192 Kärtchen (24 × 8) in vier Farben, 2 je Ding und Kind, dazu Reserve\n4 Körbchen, 4 Plakate (DIN A1) mit sechs Feldern: Norden, Süden, Westen, Osten, hier bei uns, anderes Land\n8 Klebestifte, 8 dicke Stifte, Wandkarte Deutschland\nHeft je Kind\n4 Forschungskarten und 6 Situationskarten (Texte in den Notizen)\nWerkzeug der App: Timer",
+  "notizen": "Didaktischer Schwerpunkt\n– Zwei Einsichten, die zusammengehören: Für dieselbe Sache gibt es je nach Gegend verschiedene richtige Wörter. Welches man nimmt, hängt vom Gegenüber ab.\n– Die Umfrage zeigt nur, was wenige Menschen gesagt haben.\n\nVorher\n– Hausaufgabe erklären: zwei Personen fragen, auch am Telefon, möglichst woanders aufgewachsen. Aufschreiben: ihr Wort und wo sie aufgewachsen sind, keine Namen. Aufgabe c bleibt für die Stunde frei.\n– Zeichen für die Gegenden an die Tafel: N, S, W, O, H, L. Festlegen, was „hier bei uns“ meint.\n\nForschungskarten\n– Brötchen: Brötchen (Westen, Norden), Semmel (Bayern, Österreich, Teile Sachsens und Thüringens), Schrippe (Berlin), Weck (Pfalz, Saarland)\n– Gebäck mit Füllung: Pfannkuchen (Berlin, fast der ganze Osten), Berliner (Westen), Krapfen (Bayern, Österreich), Kräppel (Hessen, früher auch Thüringen)\n– Möhre: Möhre (Westen, Mitte, Norden), Mohrrübe (Nordosten), Gelbe Rübe (Süden), Karotte (Österreich, Rhein-Main), Wurzel (äußerster Norden)\n– Brotende: Kanten (Osten), Knust (Nordwesten), Ranft (Sachsen, Teile Thüringens), Scherzel (Altbayern, Österreich)\n\nSituationskarten\n– 1 Beim Bäcker in einer fremden Stadt. „Ich möchte eine Schrippe.“ oder „Ich möchte ein Brötchen.“\n– 2 Bei Oma am Küchentisch. „Gib mir den Ranft.“ oder „Gib mir das Endstück vom Brot.“\n– 3 Vortrag vor den Eltern über das Frühstück. „Wir haben Mohrrüben geschnitten.“ oder „Wir haben Möhren geschnitten.“\n– 4 Ein Text für die Internetseite der Schule. „Es gab Kräppel.“ oder „Es gab gefülltes Gebäck, bei uns Pfannkuchen genannt.“\n– 5 In der Pause mit einem Freund, der dieselbe Familiensprache spricht: Familiensprache oder Deutsch?\n– 6 Ein neues Kind aus einer anderen Gegend fragt: „Was ist ein Kanten?“ Sagt ihr „Das weiß doch jeder.“ oder „Ein Kanten ist das Endstück vom Brot.“?\n– Es gibt oft mehr als eine gute Wahl. Entscheidend ist die Begründung mit dem Gegenüber.\n\nDifferenzierung\n– Basis: Bilder auf dem Blatt, Wörter zeigen und nachsprechen, Kärtchen mit Partnerhilfe, Situationskarte mit zwei Sätzen zur Wahl.\n– Erweitert: führt die Strichliste je Gegend, formuliert eine vorsichtige Vermutung, spielt zwei Gegenüber.\n\nWenn die Zeit knapp wird\n– Nur zwei Dinge auswerten (Brotende, Brötchen), dann je vier Gruppen an einem Plakat mit Teilaufgaben.",
+  "sachanalyse": "Ein Ding, viele Wörter\n– Das kleine Weizengebäck heißt je nach Gegend Brötchen, Semmel, Schrippe oder Weck [[adabr]]\n– Für das Gebäck mit Füllung sagt man Pfannkuchen, Berliner, Krapfen oder Kräppel [[adapf]]\n– Möhre, Mohrrübe, Gelbe Rübe, Karotte und Wurzel meinen dasselbe Gemüse [[adamoe]]\n– Das Endstück vom Brot heißt zum Beispiel Kanten, Knust, Ranft oder Scherzel [[adaka]]\nDialekte\n– In Sachsen-Anhalt wird im Norden Niederdeutsch in drei großen Varianten gesprochen [[ovgund]]\n– In Thüringen werden überwiegend mitteldeutsche Dialekte gesprochen, teils auch oberdeutsche und niederdeutsche [[jaegtu]]\nDie passende Form wählen\n– Alle sprachlichen Mittel eines Menschen lassen sich als ein gemeinsames Repertoire verstehen, aus dem Kinder passend zur Situation wählen [[gantefort20 2–4]]\n– Je größer und unbekannter das Publikum ist, desto wichtiger wird die Standardsprache [[gantefort20 6]]\n– Lehrkräfte können Kinder über ihre eigene Sprachgeschichte sprechen lassen [[bredth21 1–3]]",
+  "lernvoraussetzungen": "Die Kinder können Menschen aus ihrer Umgebung nach einem Wort fragen und kurze Antworten notieren. Die Himmelsrichtungen und eine einfache Karte von Deutschland kennen sie aus dem Sachunterricht oder lernen sie an der Wandkarte kennen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Antworten einer Umfrage kurz notieren",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "Norden, Süden, Westen und Osten auf einer Karte zeigen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "in der Gruppe ordnen und sich beim Kleben abwechseln",
+     "kb": "selbst",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "sich in eine Spielrolle hineinversetzen",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Nur das Wort, das man selbst kennt, ist richtig."
+    },
+    {
+     "t": "Dialekt oder Familienwort ist schlechtes Deutsch."
+    },
+    {
+     "t": "Wenn zwei Befragte aus einer Gegend ein Wort sagen, sagen es dort alle."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Bildbogen und Partnerhilfe für Basis",
+     "art": "diff"
+    },
+    {
+     "t": "Strichliste und Vermutung für Erweitert",
+     "art": "diff"
+    },
+    {
+     "t": "Familienwörter nach Klang schreiben lassen",
+     "art": "sprache"
+    },
+    {
+     "t": "Umfrage eine Woche vorher austeilen, Plakate vorbereiten",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können mit den gesammelten Antworten geordnet die Wörter für dieselbe Sache nach Gegenden zusammenstellen.",
+   "Die Schülerinnen und Schüler können im Vergleich mit den Forschungskarten vorsichtig Übereinstimmungen und Überraschungen benennen.",
+   "Die Schülerinnen und Schüler können in gespielten Alltagssituationen passend ein Wort oder eine Sprachform wählen.",
+   "Die Schülerinnen und Schüler können am Ende der Stunde mit einem Beispiel die eigene Wortwahl begründen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Meine Wörter-Umfrage",
+   "s": {
+    "titel": "Meine Wörter-Umfrage",
+    "groesse": 14,
+    "lin": "3"
+   },
+   "bs": [
+    {
+     "anw": "Wie heißt das? Helles Gebäck, gefülltes Gebäck, Gemüse, Brotende.",
+     "sym": [
+      "schreiben",
+      "sprechen"
+     ],
+     "br": true,
+     "pf": true,
+     "mo": true,
+     "ka": true,
+     "typ": "regionalwort"
+    },
+    {
+     "zellen": [
+      [
+       "Wer? (kein Name)",
+       "Hier ist die Person aufgewachsen"
+      ],
+      [
+       "1. Person (obere Linien)",
+       ""
+      ],
+      [
+       "2. Person (untere Linien)",
+       ""
+      ]
+     ],
+     "zl": 3,
+     "sp": 2,
+     "kopf": true,
+     "zh": 11,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    }
+   ]
+  }
+ ]
+}

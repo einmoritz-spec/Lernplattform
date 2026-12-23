@@ -1,0 +1,355 @@
+{
+ "thema": "sachunterricht/wiese",
+ "titel": "Licht an im Wiesenhaus: Wer wohnt in welchem Stockwerk?",
+ "kurz": "Die Kinder basteln Schattenfiguren, spielen die Stockwerke der Wiese von unten nach oben und erleben, wem der Rasenmäher das Zuhause nimmt.",
+ "klasse": "1",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Ausgewählte Tiere im Lebensraum Wiese benennen und ihrem Stockwerk zuordnen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "selbst"
+   ],
+   "quelle": {
+    "id": "th15-s-6",
+    "t": "ausgewählte Pflanzen und Tiere im Lebensraum Wiese benennen und beschreiben"
+   }
+  },
+  "kinderziel": "Heute spielen wir, wer in welchem Stockwerk der Wiese wohnt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Spiel mit der eigenen Schattenfigur",
+     "mass": "in einem verständlichen Satz",
+     "inhalt": "das eigene Wiesentier",
+     "op": "vorstellen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Sprechsatz „Ich bin … Ich wohne …“ und der Schablone",
+     "erw": "mit einem Satz dazu, was das Tier dort tut"
+    },
+    "quelle": {
+     "id": "th15-s-6",
+     "t": "ausgewählte Pflanzen und Tiere im Lebensraum Wiese benennen und beschreiben"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am großen Wiesenbild und am Theatertuch",
+     "mass": "richtig",
+     "inhalt": "Tiere der Wiese den Stockwerken Keller, Blätter und Blüten",
+     "op": "zuordnen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit der eigenen Figur, die in die richtige Höhe gehalten wird",
+     "erw": "mit allen Figuren der Gruppe und dem Grund, warum es unten anders ist als oben"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "gemeinsam in der Gruppe",
+     "mass": "hörbar und in der richtigen Reihenfolge",
+     "inhalt": "eine kurze Szene zu einem Stockwerk",
+     "op": "aufführen"
+    },
+    "th": [
+     "sozial",
+     "selbst",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit einem festen Platz und Einsatz nach Handzeichen",
+     "erw": "als Erzählerin oder Erzähler mit der Erzählkarte"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Spiel mit dem Rasenmäher",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "was beim Mähen mit den Bewohnern der Stockwerke geschieht"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen, welche Figuren ihren Platz verlieren, mit dem Satz „… verliert sein Zuhause“",
+     "erw": "mit einem Vorschlag, wie Tiere trotz Mähen Platz finden"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Schattenraten",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Lernspiel",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [],
+    "lehrer": "Verdunkelt den Raum etwas, schaltet die Lampe hinter dem Tuch an und lässt nacheinander drei vorbereitete Schatten erscheinen: Schmetterling, Heuschrecke, Regenwurm.\nFragt nach jedem: „Wer ist das? Woran hast du ihn erkannt?“\nFragt: „Wo auf der Wiese wohnt er wohl: ganz unten, in der Mitte oder ganz oben?“\nSagt: „Heute bauen wir ein Wiesenhaus mit drei Stockwerken und spielen es als Schattentheater.“",
+    "kinder": "Schauen gespannt und raten.\nNennen Merkmale, zum Beispiel „Er hat Flügel“, „Lange Beine“.\nZeigen mit der Hand unten, Mitte oder oben.\nStellen Fragen zum Theater.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tuch zwischen zwei Ständern, Lampe, drei Figuren"
+     }
+    ],
+    "kommentar": "Der Schatten zeigt nur den Umriss und lenkt auf die Form der Tiere. Das Raten weckt die Frage, wo jedes Tier lebt, ohne die Antwort vorwegzunehmen."
+   },
+   {
+    "phase": "Das Wiesenhaus",
+    "min": 12,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Erzählen",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Zeichnet eine Wiese in drei Streifen an die Tafel: Keller (Boden), Blätter, Blüten.\nErzählt knapp (Text in den Notizen) und hängt zu jedem Stockwerk Bildkarten an.\nFragt: „Wo ist es feucht und dunkel? Wo scheint die Sonne warm?“\nVerteilt die Gruppen: je acht Kinder für Keller, Blätter, Blüten. Jedes Kind bekommt ein Tierkärtchen.",
+    "kinder": "Hören zu und hängen mit der Lehrkraft Bildkarten an.\nAntworten: „Unten ist es dunkel“, „Oben ist es sonnig“.\nZeigen ihre Karte und sagen, in welches Stockwerk sie gehört.\nSetzen sich zu ihrer Gruppe.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel, 12 Bildkarten der Tiere, 24 Tierkärtchen"
+     }
+    ],
+    "kommentar": "Das gemeinsame Bild ordnet vor dem Basteln, wer wohin gehört. Die Gegensätze unten und oben sind für Kinder dieses Alters greifbar."
+   },
+   {
+    "phase": "Figurenwerkstatt",
+    "min": 25,
+    "soz": [
+     "ea",
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Vormachen",
+     "Lernwerkstatt"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Zeigt an einer Figur: Schablone auf Tonkarton legen, umfahren, ausschneiden, Stab mit zwei Klebestreifen befestigen.\nErinnert: „Dicke Umrisse, keine dünnen Beine. Sonst reißt der Schatten.“\nGibt den Erzählerkindern die Erzählkarte mit Bildzeichen und liest sie mit ihnen.\nGeht umher und fragt: „Wer bist du? Wo wohnst du?“",
+    "kinder": "Legen die Schablone auf und umfahren sie.\nSchneiden aus und kleben den Stab an.\nProbieren am Fenster oder an der Wand aus, ob man die Form erkennt.\nWer früh fertig ist, schneidet für seine Gruppe Grashalme, Wurzeln oder Blüten aus.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Kind Tonkarton, Schablone, Schere, Stab, Klebeband"
+     }
+    ],
+    "kommentar": "Jedes Kind gestaltet eine Figur selbst und ist damit für sein Tier verantwortlich. Die Schablone stützt beim Zeichnen, ohne dass alle dasselbe Tier haben.",
+    "auftrag": [
+     "25 Minuten",
+     "Bastele deine Wiesenfigur am Stab.",
+     "Jedes Kind für sich, in der Stockwerkgruppe",
+     "Schablone, Beispielfigur, Bild an der Tafel",
+     "Fertig, wenn die Figur am Stab hält und du ihren Namen sagst.",
+     "Zeige deiner Gruppe den Schatten an der Wand.",
+     "Schattenfigur"
+    ]
+   },
+   {
+    "phase": "Bewegungspause",
+    "min": 4,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [],
+    "lehrer": "Ruft Bewegungen auf: „Heuschrecken hüpfen am Platz, Schmetterlinge flattern, Regenwürmer strecken sich ganz lang.“",
+    "kinder": "Machen die Bewegungen auf ihrem Platz.",
+    "medien": [],
+    "kommentar": "Nach dem Sitzen beim Schneiden tut Bewegung gut. Die Tiere bleiben im Spiel."
+   },
+   {
+    "phase": "Proben",
+    "min": 13,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Rollenspiel"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Lässt jede Gruppe 4 Minuten am Tuch proben, die anderen üben ihre Sätze am Tisch.\nZeigt, wie man die Figur dicht ans Tuch hält und sich darunter duckt.\nHandzeichen: Hand heben heißt „jetzt du“.\nHilft Kindern, die ihren Satz vergessen, mit dem Satzanfang.",
+    "kinder": "Stellen sich in der Reihenfolge auf und spielen ihre Szene einmal durch.\nSprechen nacheinander ihren Satz.\nProben am Tisch mit dem Nachbarkind.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Theatertuch, Lampe, Figuren, Erzählkarten"
+     }
+    ],
+    "kommentar": "Eine kurze Probe gibt Sicherheit, ohne dass lange gewartet wird: Eine Gruppe ist am Tuch, die anderen haben eine Aufgabe am Platz.",
+    "auftrag": [
+     "13 Minuten, davon 4 am Tuch",
+     "Übt eure Szene mit den Figuren und Sätzen.",
+     "In der Stockwerkgruppe",
+     "Erzählkarte, Handzeichen, Satzanfang",
+     "Fertig, wenn jedes Kind einmal gesprochen hat.",
+     "Ein Kind der Gruppe schaut vor dem Tuch zu und sagt, was man erkennt.",
+     "Stockwerkszene"
+    ]
+   },
+   {
+    "phase": "Aufführung und der Rasenmäher",
+    "min": 18,
+    "soz": [
+     "kl",
+     "ga"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Präsentation",
+     "Rollenspiel"
+    ],
+    "tz": [
+     2,
+     3,
+     4
+    ],
+    "lehrer": "Kündigt an: Keller, dann Blätter, dann Blüten. Gibt den Zuschauern die Aufgabe: „Merk dir ein Tier.“\nNach den drei Szenen halten sechs Kinder (aus jedem Stockwerk zwei) ihre Figuren ans Tuch, alle anderen halten ihre auf dem Schoß.\nSchiebt einen großen Mäherschatten über das Tuch: „Jetzt wird die Wiese kurz gemäht.“\nFragt: „Wessen Zuhause ist jetzt weg? Halte deine Figur hoch.“\nFragt: „Und wenn nur die halbe Wiese gemäht wird?“ Lässt den Mäher nur eine Seite überfahren.",
+    "kinder": "Spielen ihre Szene und sehen den anderen zu.\nNennen erkannte Tiere.\nBeobachten: Die Blüten und Blätter sind weg, die Figuren müssen verschwinden. Keller-Kinder behalten ihre Figur.\nErklären, zum Beispiel „Die Hummel findet keine Blüten mehr.“\nÜberlegen: „Dann kann sie auf die andere Seite fliegen.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Theatertuch, Lampe, Figuren, Mäher aus Karton"
+     }
+    ],
+    "kommentar": "Das Mähen wird erlebbar: Was abgeschnitten ist, fehlt den Bewohnern. Die halb gemähte Wiese zeigt, dass es einen Weg gibt, beides zu haben."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Fragt reihum: „Mein Lieblingsschatten war …, weil …“\nFragt: „Stimmt das: Auf der Wiese wohnen alle Tiere ganz oben?“ Daumen hoch oder runter.\nFragt: „Was würdest du dem Gärtner sagen, wenn er die ganze Wiese kurz mähen will?“\nStellt die Figuren für eine Ausstellung zurück.",
+    "kinder": "Sagen ihren Satz oder geben weiter.\nZeigen Daumen runter und erklären mit einem Beispiel.\nAntworten etwa: „Lass ein Stück stehen.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "alle Figuren, Wiesenbild"
+     }
+    ],
+    "kommentar": "Der Rückblick prüft, ob die Kinder mehrere Stockwerke mit ihren Bewohnern verbinden können, und gibt dem Gelernten eine Folge für das eigene Handeln."
+   }
+  ],
+  "material": "1 Theatertuch (helles Bettlaken, etwa 3 m breit) zwischen zwei Ständern, am Tuch drei Klebestreifen als Grenzen der Stockwerke, Klebepunkte für die Plätze am Boden\n1 Lampe (LED) oder Tageslichtprojektor hinter dem Tuch, Kabel abgeklebt; Raum leicht abdunkeln\nJe Kind: 1 Stab (etwa 40 cm, stumpf, zum Beispiel Rundholz oder fester Pappstreifen), 1 Stück Tonkarton A4, Schere, 2 Streifen Klebeband\nSchablonen (je 2 Stück, Umriss dick, etwa 20 cm): Regenwurm, Assel, Tausendfüßer, Maulwurf; Heuschrecke, Käfer, Blattwanze, Zikade; Schmetterling, Hummel, Wildbiene, Schwebfliege\n24 Tierkärtchen: je Schablone 2 (Name und kleines Bild), 12 Bildkarten für die Tafel\nGruppen: Keller (8 Kinder: je 2 Regenwurm, Assel, Tausendfüßer, Maulwurf), Blätter (je 2 Heuschrecke, Käfer, Blattwanze, Zikade), Blüten (je 2 Schmetterling, Hummel, Wildbiene, Schwebfliege)\nGroße Pappe „Rasenmäher“ (etwa 60 cm) und drei Vorführfiguren (Schmetterling, Heuschrecke, Regenwurm)\nJe Gruppe 1 Erzählkarte (2 Kinder lesen oder sprechen nach):\n– Keller: „Hier unten ist es feucht und dunkel. Aus alten Pflanzen wird neue Erde.“ (Bild: Tropfen)\n– Blätter: „Zwischen den Halmen ist viel Platz zum Krabbeln und Hüpfen.“ (Bild: Halm)\n– Blüten: „Hier oben scheint bei gutem Wetter die Sonne warm.“ (Bild: Sonne)\n– Zusatz Blüten beim Mähen: „Wird nur selten und nicht alles gemäht, finden Tiere noch Futter.“\nBasis: Schablone, fester Platz, Sprechsatz „Ich bin … Ich wohne …“. Erweitert: Erzählkarte und zweiter Satz „Ich …“ (flattere, hüpfe, krabbele).",
+  "notizen": "Didaktischer Schwerpunkt\n– Die Wiese hat Stockwerke mit verschiedenen Bewohnern. Jedes Kind vertritt eines davon.\n– Wiese und Rasen vergleichen ist Thema der anderen Beispielstunde; hier geht es um oben und unten.\nText zum Vorlesen\n– „Stell dir die Wiese als Haus vor. Ganz unten ist der Keller, die Erde. Darüber wohnen Tiere zwischen Halmen und Blättern. Ganz oben sind die Blüten.“\nSätze der Figuren (Muster)\n– Keller: „Ich bin der Regenwurm. Ich wohne im Keller.“ (Zusatz: „Ich krieche durch die Erde.“)\n– Blätter: „Ich bin die Heuschrecke. Ich wohne bei den Blättern.“ (Zusatz: „Ich hüpfe.“)\n– Blüten: „Ich bin die Hummel. Ich wohne bei den Blüten.“ (Zusatz: „Ich brumme.“)\n– Maulwurf: „Ich bin der Maulwurf. Ich wohne im Keller.“ (Zusatz: „Ich grabe Gänge.“)\nMähen (Ablauf)\n– Mäher erst ganz über Blüten und Blätter ziehen: Figuren dort verschwinden, der Keller bleibt. Dann nur links mähen: Rechts bleiben Figuren stehen.\n– Erwartete Antwort: Ohne Blüten und Blätter fehlen Futter und Platz. Bleibt ein Teil stehen, finden Tiere dort Zuflucht.\nTafelbild\n– Drei Streifen: unten „Keller: feucht und dunkel“, Mitte „Blätter“, oben „Blüten: sonnig und warm“, daneben die Bildkarten.\nDifferenzierung\n– Basis: Schablone, ein Satz, Platz mit Klebepunkt markiert.\n– Erweitert: Erzählrolle, zweiter Satz, Vorschlag zum Mähen.\n– Alle basteln, spielen und entscheiden beim Mähen mit.\nSicherheit\n– Lampe nicht heiß werden lassen (LED), Kabel abkleben, nicht in die Lampe schauen.\n– Scheren mit runder Spitze; Stäbe nicht in Richtung Gesicht.\n– Im verdunkelten Raum bleiben die Wege frei.\nWenn die Zeit knapp wird\n– Figuren der Basisgruppe werden vorgeschnitten. Die halbe Wiese nur im Gespräch besprechen.",
+  "sachanalyse": "Stockwerke der Wiese\n– Eine Wiese hat Stockwerke mit eigenen Bewohnern [[hewies 2–3]]\n– Unten ist es eher feucht und dunkel, oben bei gutem Wetter sonnig und warm [[hewies 2–3]]\n– In den Blüten leben etwa Schmetterlinge, Hummeln und Wildbienen, weiter unten etwa Heuschrecken, Zikaden und Blattwanzen [[lnvbr 10–11]]\n– Im Boden zersetzen Bodentiere und Pilze totes Pflanzenmaterial zu Humus [[hewies 2–3]]\nWer noch auf Wiesen lebt\n– Auf Äckern, Weiden und Wiesen leben auch Feldhase, Feldmaus und Feldlerche [[laf 30]]\nDie Wiese pflegen\n– Eine Blumenwiese, die nur ein- bis zweimal im Jahr gemäht wird, gehört zu den Maßnahmen für mehr Vielfalt im Garten [[lkb 127]]\n– Wer eine artenreiche Wiese erhalten will, braucht Geduld, Ausdauer und eine pflegerische Haltung [[lkb 78]]\n– Arten, die man benennen kann, werden bewusster wahrgenommen und mehr wertgeschätzt [[kill09 98–99]]",
+  "lernvoraussetzungen": "Viele Kinder kennen einige Wiesentiere mit Namen und haben schon gebastelt. Dass verschiedene Tiere in verschiedenen Höhen leben, ist ihnen meist noch nicht bewusst. Lesen wird nicht vorausgesetzt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "mit der Schere eine dicke Linie nachschneiden",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "Wörter wie oben, unten, Mitte sicher verwenden",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "in der Gruppe nacheinander sprechen und auf ein Zeichen warten",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Tiere der Wiese leben überall gleich."
+    },
+    {
+     "t": "Beim Mähen passiert nur etwas mit dem Gras."
+    },
+    {
+     "t": "Unter der Erde lebt nichts."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Schablonen und vorgeschnittene Figuren für Kinder mit Mühe beim Schneiden",
+     "art": "diff"
+    },
+    {
+     "t": "Erzählkarten mit Bildzeichen für sprachsichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Tiernamen mit Bild und Silbenbogen an der Tafel",
+     "art": "sprache"
+    },
+    {
+     "t": "Tuch und Lampe vor der Stunde aufbauen und die Schatten testen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann beim Spiel mit der eigenen Schattenfigur in einem verständlichen Satz das eigene Wiesentier vorstellen.",
+   "Der Schüler kann am großen Wiesenbild und am Theatertuch richtig Tiere der Wiese den Stockwerken Keller, Blätter und Blüten zuordnen.",
+   "Der Schüler kann gemeinsam in der Gruppe hörbar und in der richtigen Reihenfolge eine kurze Szene zu einem Stockwerk aufführen.",
+   "Der Schüler kann beim Spiel mit dem Rasenmäher mit eigenen Worten erklären, was beim Mähen mit den Bewohnern der Stockwerke geschieht."
+  ]
+ },
+ "blaetter": []
+}

@@ -1,0 +1,522 @@
+{
+ "thema": "sachunterricht/nutzpflanzen",
+ "titel": "Drei Mal Kohl, drei Mal anders: Was essen wir da?",
+ "kurz": "Die Kinder untersuchen echte Nutzpflanzen und finden heraus, ob wir Blatt, Blütenstand, Stängel, Knolle, Samen oder Frucht nutzen.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Pflanzenteile von Nutzpflanzen untersuchen, benennen und vergleichen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "pr-nawi-tb4",
+    "t": "morphologische Merkmale von Pflanzen (Teile der Pflanze) und Tieren (Körperbau) untersuchen, benennen, beschreiben und vergleichen"
+   }
+  },
+  "kinderziel": "Heute finden wir heraus, welchen Teil einer Pflanze wir essen.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "anhand des Pflanzenbildes",
+     "mass": "sicher",
+     "inhalt": "die Pflanzenteile Wurzel, Stängel, Blatt und Blüte",
+     "op": "benennen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Bild, auf dem die Wörter stehen, durch Zeigen am echten Gemüse",
+     "erw": "mit den zusätzlichen Teilen Knolle, Samen und Frucht und je einem eigenen Beispiel"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "durch genaues Betrachten und Anfassen am Forschertisch",
+     "mass": "sorgfältig",
+     "inhalt": "sechs Nutzpflanzen auf den genutzten Pflanzenteil",
+     "op": "untersuchen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "an den drei Pflanzen Wirsing, Brokkoli und Kartoffel mit Wortkarten zum Anlegen",
+     "erw": "an allen sechs Pflanzen mit einer eigenen Zeichnung eines Schnittbildes"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Hilfe der Forschertabelle",
+     "mass": "richtig",
+     "inhalt": "jeder Nutzpflanze den Teil, den wir nutzen,",
+     "op": "zuordnen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Wortspeicher Blatt, Blütenstand, Stängel, Knolle, Samen, Frucht",
+     "erw": "mit einem Merkmal als Beleg in der dritten Spalte"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Beispiel des Kohlrabi",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum wir bei ihm den Stängel und nicht eine Wurzel essen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Der Kohlrabi ist ein Stängel, weil an ihm …“",
+     "erw": "mit dem Vergleich zur Kartoffel und zum Wirsing und einem eigenen Beispiel"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [],
+    "lehrer": "Deckt drei Gemüse auf: Wirsing, Brokkoli und Kohlrabi. Wartet ab.\nSagt: „Alle drei sind Kohl.“ Fragt: „Essen wir bei allen dasselbe?“\nHält die Vermutungen an der Tafel fest und schreibt die Forscherfrage auf: Welchen Teil der Pflanze essen wir?",
+    "kinder": "Benennen, was sie kennen, und äußern sich frei, zum Beispiel „Die sehen ganz verschieden aus“ oder „Das sind doch keine Pflanzen mehr“.\nVermuten, welchen Teil man isst, und lesen die Forscherfrage.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Wirsing, Brokkoli, Kohlrabi mit Blättern, unter einem Tuch"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel mit der Forscherfrage"
+     }
+    ],
+    "kommentar": "Drei Kohlsorten, die ganz verschieden aussehen, erzeugen einen Widerspruch: Ein Name, aber offenbar drei verschiedene Dinge. Die Frage trägt die ganze Stunde."
+   },
+   {
+    "phase": "Hinführung",
+    "min": 10,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Think-Pair-Share",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zeigt das Pflanzenbild und lässt Wurzel, Stängel, Blatt und Blüte nennen.\nFragt: „Wo wachsen an einer Pflanze die Blätter?“ Erwartet: am Stängel.\nErgänzt an der Tafel die Wörter Knolle (Speicher unter der Erde), Samen und Frucht mit je einem Bild.\nLässt zu zweit am Brokkoli zeigen, wo man die Teile findet.",
+    "kinder": "Zeigen und benennen die Pflanzenteile am Bild.\nÜberlegen allein, dann zu zweit, an welcher Stelle beim Brokkoli ein Stängel und eine Blüte zu sehen sind.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Pflanzenbild an der Tafel (Bild aus der App, pflanze-teile)"
+     },
+     {
+      "typ": "frei",
+      "name": "ein Brokkoli zum Zeigen"
+     },
+     {
+      "typ": "frei",
+      "name": "Wortkarten Knolle, Samen, Frucht"
+     }
+    ],
+    "kommentar": "Das Wissen über die Pflanzenteile ist das Werkzeug für die Forscherarbeit. Die neuen Wörter Knolle, Samen und Frucht werden gleich mit Gegenständen verbunden."
+   },
+   {
+    "phase": "Erarbeitung",
+    "min": 30,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden",
+     "Beobachten"
+    ],
+    "tz": [
+     1,
+     2,
+     3
+    ],
+    "lehrer": "Stellt auf jeden Gruppentisch die sechs Nutzpflanzen: Wirsingblätter, Brokkoli, Kohlrabi mit Blättern, Kartoffel, Weizenähre mit Körnern und halbierter Apfel.\nVerteilt die Aufgaben: Zeigen, Vorlesen, Schreiben, Sprechen.\nGeht herum und fragt: „Woran siehst du das?“ „Was wächst aus dem Kohlrabi heraus?“",
+    "kinder": "Betrachten, befühlen und vergleichen die Pflanzen und suchen Merkmale: Blattadern, kleine Knospen, Blattnarben, Kerne und Körner.\nTragen den genutzten Teil und einen Beweis in die Tabelle ein.\nEinigen sich in der Gruppe, bevor sie schreiben.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe: Wirsingblatt, Brokkoli, Kohlrabi mit Blättern, unbeschädigte Kartoffel, Weizenähre oder Körner, halbierter Apfel"
+     },
+     {
+      "typ": "frei",
+      "name": "Lupen"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "An echten Pflanzen sind Merkmale sichtbar, die auf Fotos verloren gehen. Der verlangte Beweis lenkt die Kinder vom Raten zum genauen Hinsehen. Beim Kohlrabi und bei der Kartoffel sind Fehler zu erwarten, sie werden in der Sicherung zum Gesprächsanlass.",
+    "auftrag": [
+     "25 Minuten",
+     "Schaut, fühlt, vergleicht und schreibt in die Tabelle, welchen Teil wir nutzen und woran ihr das seht.",
+     "In der Tischgruppe mit vier festen Aufgaben",
+     "Pflanzenbild auf dem Blatt, Tippkarten am Lehrertisch",
+     "Fertig, wenn bei jeder Pflanze ein Teil und ein Beweis stehen.",
+     "Vergleicht mit der Gruppe am Nachbartisch.",
+     "Forscherblatt „Welchen Teil essen wir?“"
+    ]
+   },
+   {
+    "phase": "Bewegungspause",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [],
+    "lehrer": "Ruft Pflanzenteile: „Wurzel!“ (in die Hocke), „Stängel!“ (gerade stehen), „Blatt!“ (Arme weit), „Blüte!“ (Hände über dem Kopf).",
+    "kinder": "Zeigen den Teil mit dem ganzen Körper.",
+    "medien": [],
+    "kommentar": "Die Pause wiederholt die Pflanzenteile in Bewegung und bereitet die Sicherung vor."
+   },
+   {
+    "phase": "Sicherung",
+    "min": 15,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Ordnet mit den Kindern die Gemüsebilder am großen Pflanzenbild an: Blatt, Blüte, Stängel, Knolle, Samen, Frucht.\nFragt beim Kohlrabi: „Warum ist das keine Wurzel?“ Erwartet: „Weil Blätter daraus wachsen.“\nKlärt: Die Kartoffel ist eine Knolle, in der die Pflanze Vorräte speichert.\nLiest die Vermutungen vom Anfang vor.",
+    "kinder": "Stellen je eine Pflanze mit ihrem Beweis vor.\nBegründen beim Kohlrabi und vergleichen mit Kartoffel und Wirsing.\nBeantworten die Forscherfrage: Bei jeder Pflanze nutzen wir einen anderen Teil.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "großes Pflanzenbild an der Tafel, Bilder oder die echten Pflanzen zum Anlegen"
+     }
+    ],
+    "kommentar": "Das Anordnen am Pflanzenbild macht aus sechs Einzelfällen eine Regel: Nutzpflanzen liefern verschiedene Teile. Der Kohlrabi zeigt, dass die Form allein nicht reicht und man auf die Blätter achten muss."
+   },
+   {
+    "phase": "Übung",
+    "min": 12,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Stellt die Aufgaben vor: Verbinden für alle, danach eine Aufgabe mit einem, zwei oder drei Sternen nach Wahl.\nBerät bei der Wahl und legt das Lösungsblatt am Pult bereit.",
+    "kinder": "Ordnen neue Nutzpflanzen ihrem Teil zu und wählen eine Sternaufgabe.\nVergleichen und erklären sich gegenseitig.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     }
+    ],
+    "kommentar": "Die neuen Pflanzen Rotkohl, Blumenkohl, Hafer und Kirsche prüfen, ob die Kinder die Regel übertragen können. Die Sternaufgaben reichen vom Benennen bis zum Begründen und Erfinden.",
+    "auftrag": [
+     "12 Minuten",
+     "Verbinde zuerst und löse dann eine Aufgabe mit Stern.",
+     "Zuerst allein, dann mit dem Nachbarkind",
+     "Tafelbild und Pflanzenbild",
+     "Fertig, wenn alle Paare verbunden sind und eine Sternaufgabe gelöst ist.",
+     "Vergleiche mit dem Nachbarkind und dem Lösungsblatt am Pult.",
+     "Blatt „Vom Kohl bis zur Kirsche“"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Zeigt wieder die drei Kohlsorten und fragt: „Was weißt du jetzt über sie?“\nLässt mit dem Daumen einschätzen: „Ich kann erklären, welchen Teil ich beim Kohlrabi esse.“\nGibt den Ausblick: Wie kommt die Kartoffel zu neuen Knollen?",
+    "kinder": "Sagen in einem Satz, was sie entdeckt haben, und schätzen sich ein.\nNennen, welche Pflanze sie überrascht hat.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Wirsing, Brokkoli, Kohlrabi vom Anfang"
+     }
+    ],
+    "kommentar": "Die Rückkehr zu den drei Kohlsorten macht den Lernzuwachs hörbar. Die Daumenprobe zeigt, wer beim Begründen noch Hilfe braucht."
+   }
+  ],
+  "material": "Für jede Tischgruppe: ein Wirsingblatt, ein Stück Brokkoli, ein Kohlrabi mit Blättern, eine unbeschädigte Kartoffel, eine Weizenähre oder Weizenkörner, ein halbierter Apfel, Lupen, Unterlage\nFür die Lehrkraft: Wirsing, Brokkoli, Kohlrabi als Anschauung, Tuch, Pflanzenbild (Bild der App), Wortkarten Knolle, Samen und Frucht, Messer (nur für die Lehrkraft)\nForscherblatt und Blatt „Vom Kohl bis zur Kirsche“ für jedes Kind, dazu ein Lösungsblatt am Pult\nTippkarten (selbst geschrieben) mit den Fragen „Wo wachsen Blätter heraus?“, „Siehst du kleine Knospen?“ und „Wo ist der Vorrat?“\nWinterhinweis: Weizenähren trocken aufbewahren oder Körner aus dem Handel nehmen.",
+  "notizen": "Didaktischer Schwerpunkt\n– Die eine Einsicht lautet: Von verschiedenen Nutzpflanzen nutzen wir verschiedene Pflanzenteile. Anbau, Verarbeitung und Ernährung folgen in eigenen Stunden.\n– Der Kohlrabi ist der Prüfstein: Er sieht wie eine Wurzelknolle aus, trägt aber Blätter.\n\nErwartete Tabelle im Forscherblatt\n– Wirsing: Blätter, man sieht Blattadern.\n– Brokkoli: Blütenstand, man sieht viele kleine Knospen.\n– Kohlrabi: Stängel, an ihm wachsen Blätter.\n– Kartoffel: Knolle, sie ist ein dicker Vorratsspeicher aus der Erde.\n– Weizen: Samen, die Körner sitzen in der Ähre.\n– Apfel: Frucht, innen sind Kerne.\n\nDifferenzierung\n– Basis: drei Pflanzen, Wortkarten zum Anlegen, Wortspeicher und Satzanfang.\n– Erweitert: Beweis für jede Pflanze, Schnittbild zeichnen, eigenes Menü mit fünf Pflanzenteilen.\n– Sprache: Blütenstand, Stängel, Knolle und Samen hängen mit Bild an der Tafel. „Sprossachse“ ist das Fachwort für den Stängel und wird nur für schnelle Kinder genannt.\n– Die vier Gruppenaufgaben (Zeigen, Vorlesen, Schreiben, Sprechen) geben jedem Kind eine Rolle.\n\nWenn die Zeit knapp wird\n– Die Bewegungspause entfällt nur, wenn die Kinder am Forschertisch ohnehin stehen. In der Übung reicht das Verbinden mit einer Sternaufgabe.\n\nSicherheit\n– Geschnitten wird nur von der Lehrkraft und vor der Stunde.\n– Nur unbeschädigte Kartoffeln ohne grüne Stellen und Keime verwenden. Rohe Kartoffeln werden nicht probiert.\n– Vorab Allergien erfragen. In dieser Stunde wird nichts gegessen. Vor und nach der Arbeit Hände waschen.",
+  "sachanalyse": "Welcher Teil wird genutzt?\n– Beim Rotkohl und Wirsing essen wir die Blätter, beim Brokkoli und Blumenkohl die Blütenstände und beim Kohlrabi die verdickte Sprossachse [[laf 50, 53, 62, 64–65]]\n– Getreide sind Süßgräser und speichern Stärke in ihren Samen, den Körnern [[spstae]]\n– Die Kartoffelknolle ist der Kraftspeicher der Pflanze mit Stärke, Eiweiß und Vitaminen [[lef 15]]\n– Die Kartoffel speichert Reserven in neuen Tochterknollen, einige werden im nächsten Jahr wieder Setzkartoffeln [[lkb 53]]\n– Die Kartoffel wird nicht zum Gemüse gezählt [[laf 59]]\n– Zu den Hülsenfrüchten gehören zum Beispiel Bohnen, Linsen, Kichererbsen und Erdnüsse [[mhf 2, 6, 9]]\n– Früchte sind auch mit ungleicher Form und Größe wertvolle Lebensmittel [[laf 75]]\n\nWozu wir Nutzpflanzen brauchen\n– Aus den Pflanzen vom Feld entstehen Lebensmittel, Futter oder Rohstoffe für die Industrie [[laf 16]]\n– Raps und Mais dienen als Nahrung, Tierfutter oder Energielieferant [[laf 21]]\n– Aus der Zuckerrübe entstehen unter anderem Zucker, Sirup und Futtermittel [[laf 18]]\n\nSicher mit der Kartoffel\n– Grüne, keimende oder beschädigte Kartoffeln können zu Vergiftungen führen [[bfrsol 1–2]]\n– Licht macht die Knollen grün und damit giftig, darum werden die Pflanzen gehäufelt [[lkb 73]]\n– Kartoffeln lagert man kühl, trocken, frostfrei und dunkel [[laf 59]]",
+  "lernvoraussetzungen": "Die Kinder kennen viele Obst- und Gemüsesorten aus dem Alltag und haben Pflanzen schon gesehen. Die Teile einer Pflanze werden in der Hinführung wiederholt. Das Arbeiten in der Gruppe mit festen Aufgaben und das Ausfüllen einer Tabelle sind bekannt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Wurzel, Stängel, Blatt und Blüte an einer Pflanze zeigen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "einen Gegenstand genau betrachten und Merkmale benennen",
+     "kb": "methode",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "eine Tabelle zeilenweise ausfüllen",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "sich in der Gruppe auf ein Ergebnis einigen",
+     "kb": "selbst",
+     "tz": [
+      2,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Gemüse ist etwas anderes als eine Pflanze, weil man im Laden nur den genutzten Teil sieht."
+    },
+    {
+     "t": "Alles, was rund ist und unten an der Pflanze sitzt, ist eine Wurzel, also auch Kohlrabi und Kartoffel."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Wortspeicher, Wortkarten und Satzanfänge zum Anlegen anbieten",
+     "art": "diff"
+    },
+    {
+     "t": "Schnelle Gruppen zeichnen ein Schnittbild und lösen die Aufgabe mit drei Sternen",
+     "art": "diff"
+    },
+    {
+     "t": "Fachwörter Blütenstand, Stängel, Knolle und Samen mit Bild aufhängen",
+     "art": "sprache"
+    },
+    {
+     "t": "Gemüse frisch besorgen, waschen und vorher schneiden",
+     "art": "material"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann anhand des Pflanzenbildes sicher die Pflanzenteile Wurzel, Stängel, Blatt und Blüte benennen.",
+   "Der Schüler kann durch genaues Betrachten und Anfassen am Forschertisch sorgfältig sechs Nutzpflanzen auf den genutzten Pflanzenteil untersuchen.",
+   "Der Schüler kann mit Hilfe der Forschertabelle richtig jeder Nutzpflanze den Teil, den wir nutzen, zuordnen.",
+   "Der Schüler kann am Beispiel des Kohlrabi mit eigenen Worten begründen, warum wir bei ihm den Stängel und nicht eine Wurzel essen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Forscherblatt: Welchen Teil essen wir?",
+   "s": {
+    "titel": "Welchen Teil essen wir?",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "src": "bilder/sachunterricht/pflanze-teile.svg",
+     "ratio": 0.769,
+     "breite": 40,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
+    },
+    {
+     "titel": "Wortspeicher",
+     "text": "Blatt · Blütenstand · Stängel · Knolle · Samen · Frucht",
+     "stil": "tipp",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Trage ein: Welchen Teil nutzen wir? Woran siehst du das?",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Pflanze",
+       "Diesen Teil nutzen wir",
+       "Daran sehe ich es"
+      ],
+      [
+       "Wirsing",
+       "[Blatt]",
+       "[Blattadern]"
+      ],
+      [
+       "Brokkoli",
+       "[Blütenstand]",
+       "[viele Knospen]"
+      ],
+      [
+       "Kohlrabi",
+       "[Stängel]",
+       "[Blätter wachsen heraus]"
+      ],
+      [
+       "Kartoffel",
+       "[Knolle]",
+       "[dicker Vorrat]"
+      ],
+      [
+       "Weizen",
+       "[Samen]",
+       "[Körner in der Ähre]"
+      ],
+      [
+       "Apfel",
+       "[Frucht]",
+       "[Kerne innen]"
+      ]
+     ],
+     "zl": 7,
+     "sp": 3,
+     "kopf": true,
+     "zh": 13,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "anw": "Der Kohlrabi ist keine Wurzel. Warum? Schreibe einen Satz.",
+     "loesung": "An ihm wachsen Blätter. Blätter wachsen am Stängel und nicht an der Wurzel.",
+     "niveau": 2,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Vom Kohl bis zur Kirsche",
+   "s": {
+    "titel": "Vom Kohl bis zur Kirsche",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "anw": "Verbinde: Welchen Teil essen wir?",
+     "text": "Rotkohl = die Blätter\nBlumenkohl = den Blütenstand\nKohlrabi = den dicken Stängel\nKartoffel = die Knolle\nHafer = die Körner (Samen)\nKirsche = die Frucht",
+     "reihe": [
+      2,
+      4,
+      0,
+      5,
+      1,
+      3
+     ],
+     "typ": "zuordnen"
+    },
+    {
+     "anw": "Nenne eine Pflanze, von der wir die Blätter essen, und eine, von der wir die Samen essen.",
+     "loesung": "Zum Beispiel: Blätter vom Wirsing, Samen vom Hafer.",
+     "niveau": 1,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Jonas sagt: „Die Kartoffel ist eine Frucht.“ Was antwortest du ihm?",
+     "loesung": "Nein. Die Kartoffel ist eine Knolle unter der Erde. Darin speichert die Pflanze Vorräte.",
+     "niveau": 2,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Erfinde eine Suppe mit fünf Teilen: Blatt, Blütenstand, Stängel, Knolle und Samen.",
+     "loesung": "Zum Beispiel: Wirsing (Blatt), Brokkoli (Blütenstand), Kohlrabi (Stängel), Kartoffel (Knolle), Erbsen (Samen).",
+     "niveau": 3,
+     "z": 4,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

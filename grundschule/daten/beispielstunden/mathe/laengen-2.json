@@ -1,0 +1,598 @@
+{
+ "thema": "mathe/laengen",
+ "titel": "Alle 24 übereinander: höher als ein Hochhaus?",
+ "kurz": "Die Kinder messen Schulterhöhen, rechnen einen gedachten Kinderturm aus und prüfen damit, ob er an ein Haus mit 20 Stockwerken reicht.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Übung",
+ "plan": {
+  "grobziel": "Mit gemessenen Teillängen und Vergleichsgrößen eine Behauptung über eine große Länge prüfen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Größen und Messen",
+   "quelle": {
+    "id": "th10-m-11",
+    "t": "wichtige Bezugsgrößen aus der Erfahrungswelt beim Lösen von Sach- und Problemaufgaben anwenden und zur Kontrolle von Ergebnissen nutzen"
+   }
+  },
+  "amk": [
+   "Mathematisch modellieren",
+   "Mathematisch argumentieren"
+  ],
+  "kinderziel": "Heute prüfen wir, ob unsere Klasse übereinander höher wäre als ein Haus mit 20 Stockwerken.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Maßband und Buch an der Wand",
+     "mass": "auf den Zentimeter genau",
+     "inhalt": "die Schulterhöhe eines Kindes",
+     "op": "messen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mit mathematischen Objekten und Werkzeugen arbeiten"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem 1-m-Band und dem Maßband, Ablesen mit der Partnerin oder dem Partner",
+     "erw": "mit Schulterhöhe und Körpergröße und dem Unterschied dazwischen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "aus einem gerundeten Messwert",
+     "mass": "nachvollziehbar",
+     "inhalt": "die Höhe des gedachten Kinderturms",
+     "op": "berechnen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch modellieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit 1 m je Kind als Vereinfachung",
+     "erw": "mit der gemessenen Schulterhöhe und dem Kopf des obersten Kindes"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "durch den Vergleich mit 20 Stockwerken",
+     "mass": "begründet",
+     "inhalt": "die Behauptung",
+     "op": "beurteilen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Stockwerksstreifen zum Anmalen",
+     "erw": "mit der Folgefrage zum liegenden Turm und dem Fußballfeld"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "auf einem Plakat",
+     "mass": "verständlich",
+     "inhalt": "den eigenen Rechenweg",
+     "op": "darstellen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit den Satzanfängen „Wir haben gemessen … Wir haben gerechnet …“",
+     "erw": "mit einem Satz, warum gerundete Werte reichen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in der Mathekonferenz mit bekannten Vergleichslängen",
+     "mass": "sachlich",
+     "inhalt": "das Ergebnis eines anderen Teams",
+     "op": "prüfen"
+    },
+    "th": [
+     "sozial",
+     "selbst"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit der Frage „Ist das höher oder niedriger als eine Tür mal …?“",
+     "erw": "mit einem Verbesserungsvorschlag zum fremden Weg"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Erzählen",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Erzählt: „Ein Kind behauptet: Wenn alle 24 aus der Klasse übereinanderstehen, die Füße auf den Schultern, sind wir immer noch kleiner als ein Haus mit 20 Stockwerken.“\nStellt klar: „Das turnen wir nur im Kopf. Niemand steigt auf Schultern, Stühle oder Tische.“\nLässt still vermuten, dann zu zweit begründen und mit den Händen abstimmen: stimmt oder stimmt nicht.\nHält beide Zahlen der Meldungen an der Tafel fest.",
+    "kinder": "Stellen sich den Turm vor.\nVermuten, zum Beispiel: „24 Kinder sind riesig, das ist höher.“ oder „Ein Hochhaus ist viel höher.“\nHalten fest: Raten reicht nicht, wir brauchen Längen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel"
+     }
+    ],
+    "kommentar": "Die Behauptung ist nicht messbar und zwingt dazu, sie in messbare Teile zu zerlegen. Vermutungen ohne Rechnung werden bewusst stehen gelassen."
+   },
+   {
+    "phase": "Forscherplan",
+    "min": 10,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Brainstorming",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Fragt: „Was müsst ihr wissen, um die Behauptung zu prüfen? Was davon könnt ihr messen?“\nSammelt: Höhe eines Kindes im Turm, Höhe eines Stockwerks.\nLegt ein Kind gedanklich auf ein anderes: „Zählt vom unteren Kind die ganze Länge?“ Lässt es zwei Kinder nebeneinander an der Wand zeigen.\nGibt die Tipp-Karte erst, wenn ein Team nicht weiterkommt: „Wie hoch ist ein Zimmer? Die Tür ist etwa 2 m hoch.“",
+    "kinder": "Überlegen im Team, was sie messen können.\nEntdecken: „Die Füße stehen auf den Schultern. Vom unteren Kind zählt nur die Höhe bis zur Schulter.“\nSchlagen vor, das Zimmer mit der Tür zu vergleichen.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Tipp-Karten"
+     }
+    ],
+    "kommentar": "Die Kinder planen selbst, welche Teillängen nötig sind. Die Aufgabe lässt mehrere Lösungswege zu [[pkdkdsstart pkdkdsstart:1]]."
+   },
+   {
+    "phase": "Messen",
+    "min": 18,
+    "soz": [
+     "ga"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Vormachen",
+     "Erkunden"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Macht an der Wand vor: Fersen an die Wand, Buch flach und gerade auf die Schulter, Klebestreifen an die Unterkante, dann vom Boden mit der 0 messen.\nSagt: „Messen lassen ist freiwillig. Wir vergleichen keine Kinder miteinander.“\nGibt jedem Team einen Platz an der Wand und fragt: „Wo fängt euer Band an? Was lest ihr oben ab?“\nVerrät die Raumhöhe (vorher gemessen), sobald ein Team sagt, wofür es sie braucht.",
+    "kinder": "Messen im Team Schulterhöhen. Rollen: stehen, Buch halten, ablesen, aufschreiben; nach jeder Messung wird gewechselt.\nSchreiben die Werte in die Tabelle, ordnen sie und nehmen einen Wert aus der Mitte.\nRunden auf volle 10 cm, zum Beispiel 106 cm auf 110 cm.\nBasis-Kinder halten das 1-m-Band daneben: „Bis zur Schulter ist es ungefähr 1 m.“\nErweiterte messen auch die Körpergröße und rechnen den Unterschied aus.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Team: Maßband oder Zollstock, 1-m-Band, Buch, Kreppband"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Jedes Kind hat beim Messen eine Aufgabe. Ein mittlerer, gerundeter Wert steht für alle 24 Kinder und macht die Rechnung möglich.",
+    "auftrag": [
+     "18 Minuten",
+     "Messt Schulterhöhen und wählt einen mittleren Wert.",
+     "In der Vierergruppe mit wechselnden Rollen",
+     "Vorgemachtes an der Wand, 1-m-Band, Tipp-Karte",
+     "Fertig, wenn ein gerundeter Wert feststeht.",
+     "Zwei Kinder lesen jede Zahl ab.",
+     "Forscherbogen, Aufgaben 2 und 3"
+    ]
+   },
+   {
+    "phase": "Rechnen und Urteilen",
+    "min": 22,
+    "soz": [
+     "ga",
+     "ea"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Schreiben"
+    ],
+    "tz": [
+     2,
+     3,
+     4
+    ],
+    "lehrer": "Fragt: „Wie rechnet ihr 24-mal, ohne 24 Zahlen untereinanderzuschreiben?“\nHilft mit dem Zerlegen: erst 24-mal den ganzen Meter, dann 24-mal die restlichen Zentimeter.\nFragt beim Vergleich: „In welcher Einheit ist das Haus, in welcher euer Turm?“\nVerteilt Plakate und verlangt drei Teile: Messwert, Rechnung, Urteil.",
+    "kinder": "Rechnen zuerst allein auf dem Bogen, dann vergleichen sie im Team.\nBasis: 24 · 1 m = 24 m und malen 8 Stockwerke an.\nErweitert: 24 · 1 m = 24 m, 24 · 10 cm = 240 cm, zusammen 26 m 40 cm, dazu der Kopf oben mit etwa 30 cm: 26 m 70 cm.\nSchreiben das Urteil: „Die Behauptung stimmt. 20 Stockwerke sind etwa 60 m, unser Turm ist viel niedriger.“\nFrühfertige rechnen, wie viele Klassen man für 60 m bräuchte.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Team: A3-Papier und dicke Stifte"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Das Umwandeln von Zentimetern in Meter dient hier dem Vergleich und geschieht nicht als Selbstzweck [[pkemila5]].",
+    "auftrag": [
+     "22 Minuten",
+     "Rechnet, urteilt und gestaltet euer Plakat.",
+     "Erst allein, dann im Team",
+     "Stockwerksstreifen, Zerlegen in m und cm, Satzanfänge",
+     "Fertig, wenn Messwert, Rechnung und Urteil auf dem Plakat stehen.",
+     "Ein Kind liest die Rechnung vor, die anderen rechnen mit.",
+     "Forscherbogen und Plakat"
+    ]
+   },
+   {
+    "phase": "Bewegungspause",
+    "min": 4,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [],
+    "lehrer": "Sagt: „Zeigt mit den Händen 1 cm, 10 cm, dann macht einen Schritt von etwa 1 m.“\nFragt: „Wie hoch reicht ihr mit gestrecktem Arm? Ist das mehr oder weniger als die Tür?“",
+    "kinder": "Zeigen die Längen, machen große Schritte und strecken sich im Stand.",
+    "medien": [],
+    "kommentar": "Die Kinder lockern sich und rufen die Vergleichslängen ab, mit denen sie gleich prüfen."
+   },
+   {
+    "phase": "Mathekonferenz",
+    "min": 18,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Mathekonferenz",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3,
+     4,
+     5
+    ],
+    "lehrer": "Setzt je zwei Teams zusammen: Ein Team erklärt, das andere prüft, dann umgekehrt.\nHängt danach alle Plakate nebeneinander und fragt: „Warum haben wir verschiedene Ergebnisse und doch dasselbe Urteil?“\nSchreibt ohne Namen an: „24 m + 240 cm = 264 m“. Fragt: „Kann das stimmen?“\nSammelt ein Tipp-Plakat: „Was hilft beim Prüfen solcher Behauptungen?“",
+    "kinder": "Erklären ihr Plakat und fragen beim anderen Team nach.\nStellen fest: „24 m und 27 m sind beide viel kleiner als 60 m.“\nFinden den Fehler: „240 cm sind nur 2 m 40 cm. Richtig sind 26 m 40 cm.“\nNennen Tipps: genau lesen, das Wichtige unterstreichen, eine Zeichnung machen, mit Bekanntem vergleichen.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Plakate der Teams, leeres Blatt für die Tipps"
+     }
+    ],
+    "kommentar": "Verschiedene Messwerte führen zum selben Urteil. So wird klar, dass eine Schätzung mit Stützpunkten ein Ergebnis absichern kann. Die Tipps bleiben sichtbar hängen [[pkdkdsup1 2–3]].",
+    "auftrag": [
+     "18 Minuten",
+     "Erklärt euren Weg und prüft den anderen.",
+     "Zwei Teams zusammen, dann die ganze Klasse",
+     "Plakate, Vergleichslängen Tür 2 m und Schritt 1 m",
+     "Fertig, wenn jedes Team eine Frage bekommen und beantwortet hat.",
+     "Das zuhörende Team prüft, ob das Ergebnis stimmen kann.",
+     "Mathekonferenz"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl",
+     "ea"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Exit-Ticket",
+     "Blitzlicht"
+    ],
+    "tz": [
+     3,
+     5
+    ],
+    "lehrer": "Fragt: „Ein Kind sagt: Liegend wären wir länger als ein Fußballfeld. Stimmt das? Schreibe Ja oder Nein und einen Grund.“\nLiest ein paar Zettel vor, ohne Namen.\nGeht zu den Vermutungen vom Anfang zurück: „Was hat euch überzeugt?“",
+    "kinder": "Schreiben zum Beispiel: „Nein. 24 Kinder sind etwa 32 m lang, ein Fußballfeld etwa 100 m.“\nSagen, welche Messung oder Rechnung ihre Vermutung geändert hat.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "kleine Zettel"
+     }
+    ],
+    "kommentar": "Die neue Behauptung zeigt, ob die Kinder dasselbe Vorgehen übertragen: Teillänge, Anzahl, Vergleichslänge."
+   }
+  ],
+  "material": "Je Kind: Forscherbogen „Höher als ein Hochhaus?“\nJe Team (6): 1 Maßband (150 cm) oder Zollstock, 1 Papierstreifen von genau 1 m, 1 festes Buch, Kreppband, 1 Blatt A3, dicke Stifte\nBasis: 1-m-Band in der Hand und Stockwerksstreifen auf dem Bogen; Erweitert: Körpergröße und Schulterhöhe messen, Stern-Aufgabe\n3 Tipp-Karten: „Wie hoch ist ein Zimmer? Die Tür ist etwa 2 m hoch.“\nVorher messen: Raumhöhe des Klassenzimmers (eine erwachsene Person, gegebenenfalls Hausmeister fragen)\nKleine Zettel, ein leeres Blatt für das Tipp-Plakat, Timer",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine große Länge wird aus einer gemessenen Teillänge, einer Anzahl und einer Vergleichslänge erschlossen.\n– Gefragt ist ein Urteil, keine zentimetergenaue Zahl. Gerundete Werte sind erwünscht.\n– Klassengröße anpassen: Alle Zahlen gelten für 24 Kinder.\nErwartete Rechnungen (Messwerte sind Beispiele)\n– Ein Stockwerk: Zimmer und Decke, gerundet 3 m. 20 Stockwerke: 20 · 3 m = 60 m.\n– Basis: 24 · 1 m = 24 m. Das sind 8 Stockwerke.\n– Mit Schulterhöhe 110 cm: 24 m + 24 · 10 cm = 24 m + 2 m 40 cm = 26 m 40 cm. Mit dem Kopf oben etwa 26 m 70 cm.\n– Selbst mit 150 cm für jedes Kind wären es nur 36 m. Die Behauptung stimmt.\n– Liegend: 24 · 135 cm = 24 m + 840 cm = 32 m 40 cm. Ein Fußballplatz steht für etwa 100 m.\n– 60 m erreicht man erst mit 3 Klassen wie unserer.\nDifferenzierung\n– Basis: 1-m-Band, jedes Kind zählt 1 m, Stockwerke anmalen.\n– Erweitert: Schulterhöhe und Körpergröße trennen, Kopf mitrechnen, Stern-Aufgabe zum Fußballfeld.\n– Alle messen, urteilen und erklären in der Konferenz.\nSicherheit\n– Kein echtes Aufeinanderstellen, kein Steigen auf Möbel oder Leitern.\n– Körpermaße sind persönlich: freiwillig messen, keine Rangfolge, keine Liste mit Namen an der Tafel. Wer nicht gemessen werden möchte, hält das Buch oder liest ab. Misst sich niemand im Team, nimmt es 1 m.\nWenn die Zeit knapp wird\n– Jedes Team misst nur zwei Kinder. Die Stern-Aufgabe entfällt.\n– Plakate werden nur als Bogen gezeigt, die Konferenz bleibt.",
+  "sachanalyse": "Vergleichen mit Stützpunkten\n– Stützpunktvorstellungen sind alltagstaugliche gedankliche Bilder aus eigenen Messerfahrungen [[pkemila4]]\n– Ein großer Schritt steht für etwa 1 m, die Tür für 2 m, ein Fußballplatz für 100 m [[pkemila4]]\n– Schätzen ist gedankliches Vergleichen mit eingeprägten Stützpunkten und etwas anderes als Raten [[pkepkmk]]\nRechnen mit Längen\n– Beim Malnehmen einer Länge mit einer Zahl bleibt das Ergebnis eine Länge [[pkemila3]]\n– Längen mit verschiedenen Einheiten werden vor dem Addieren in eine gemeinsame Einheit umgerechnet [[pkemila3]]\n– 1 m ist genauso lang wie 100 cm [[pkemila5]]\n– Je größer die Einheit, desto kleiner die Maßzahl [[pkemila5]]\nBehauptungen prüfen\n– Die Hochhaus-Aufgabe lässt mehrere Lösungswege zu, Maßbänder helfen beim nötigen Messen [[pkdkdsstart pkdkdsstart:1]]\n– Ein Tipp-Plakat hält Hilfen fest, etwa genau lesen, Wichtiges unterstreichen und zeichnen [[pkdkdsup1 2–3]]\n– Ein typischer Fehler ist, nur die Maßzahlen zu verrechnen und die Einheiten nicht zu beachten [[pkemila2]]",
+  "lernvoraussetzungen": "Die Kinder kennen Meter und Zentimeter und haben mit dem Maßband oder Lineal gemessen. Malaufgaben mit 24 werden durch Zerlegen gelöst. Arbeiten in Vierergruppen mit Rollen ist bekannt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Längen vom Nullstrich aus messen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "wissen, dass 100 cm genauso lang wie 1 m sind",
+     "kb": "sach",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "eine Rechnung auf einem Plakat ordnen",
+     "kb": "methode",
+     "tz": [
+      4
+     ]
+    },
+    {
+     "t": "Rückfragen annehmen und beantworten",
+     "kb": "selbst",
+     "tz": [
+      5
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Jedes Kind im Turm zählt mit seiner ganzen Körpergröße."
+    },
+    {
+     "t": "Zentimeter und Meter werden addiert, ohne umzurechnen.",
+     "b": [
+      "pkemila2"
+     ]
+    }
+   ],
+   "kons": [
+    {
+     "t": "1-m-Band und Stockwerksstreifen als vereinfachter Zugang",
+     "art": "diff"
+    },
+    {
+     "t": "Kopf, Körpergröße und Fußballfeld als Erweiterung",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter Schulterhöhe, Körpergröße, Stockwerk an der Tafel mit Skizze",
+     "art": "sprache"
+    },
+    {
+     "t": "Raumhöhe vorab messen und Messplätze an der Wand festlegen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann mit Maßband und Buch an der Wand auf den Zentimeter genau die Schulterhöhe eines Kindes messen.",
+   "Der Schüler kann aus einem gerundeten Messwert nachvollziehbar die Höhe des gedachten Kinderturms berechnen.",
+   "Der Schüler kann durch den Vergleich mit 20 Stockwerken begründet die Behauptung beurteilen.",
+   "Der Schüler kann auf einem Plakat verständlich den eigenen Rechenweg darstellen.",
+   "Der Schüler kann in der Mathekonferenz mit bekannten Vergleichslängen sachlich das Ergebnis eines anderen Teams prüfen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Forscherbogen: Höher als ein Hochhaus?",
+   "s": {
+    "titel": "Höher als ein Hochhaus?",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "titel": "Die Behauptung",
+     "text": "Alle Kinder unserer Klasse stehen übereinander, die Füße auf den Schultern. Sie sind immer noch kleiner als ein Haus mit **20 Stockwerken**. (Nur im Kopf turnen!)",
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Ich vermute: Stimmt das? Warum?",
+     "loesung": "Zum Beispiel: Nein, 24 Kinder sind riesig.",
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Messt die Schulterhöhe. Mit ★★ messt ihr auch die Körpergröße.",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Messung",
+       "Schulterhöhe in cm",
+       "★★ Körpergröße in cm"
+      ],
+      [
+       "1",
+       "",
+       ""
+      ],
+      [
+       "2",
+       "",
+       ""
+      ],
+      [
+       "3",
+       "",
+       ""
+      ],
+      [
+       "4",
+       "",
+       ""
+      ]
+     ],
+     "zl": 5,
+     "sp": 3,
+     "kopf": true,
+     "zh": 9,
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Unser Wert aus der Mitte, auf volle 10 cm gerundet:",
+     "loesung": "Zum Beispiel: 106 cm, gerundet 110 cm.",
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "So hoch ist unser Turm. Rechne:",
+     "loesung": "Zum Beispiel: 24 · 1 m = 24 m. 24 · 10 cm = 240 cm. Zusammen 26 m 40 cm, mit Kopf oben etwa 26 m 70 cm.",
+     "niveau": 0,
+     "z": 4,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "typ": "umbruch"
+    },
+    {
+     "anw": "1 Stockwerk ist etwa 3 m hoch. Male so viele Stockwerke an, wie euer Turm hoch ist.",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "1",
+       "2",
+       "3",
+       "4",
+       "5",
+       "6",
+       "7",
+       "8",
+       "9",
+       "10"
+      ],
+      [
+       "11",
+       "12",
+       "13",
+       "14",
+       "15",
+       "16",
+       "17",
+       "18",
+       "19",
+       "20"
+      ]
+     ],
+     "zl": 2,
+     "sp": 10,
+     "kopf": false,
+     "zh": 12,
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Unser Urteil: Die Behauptung stimmt oder stimmt nicht, weil …",
+     "loesung": "Sie stimmt. 20 Stockwerke sind etwa 60 m. Unser Turm ist nur 8 bis 9 Stockwerke hoch.",
+     "niveau": 0,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "★★★ Alle legen sich hintereinander. Ist das länger als ein Fußballfeld (etwa 100 m)?",
+     "loesung": "Nein. 24 · 135 cm = 32 m 40 cm.",
+     "niveau": 0,
+     "z": 4,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Unser Tipp: Was hilft beim Prüfen einer solchen Behauptung?",
+     "loesung": "Zum Beispiel: etwas messen, runden und mit Bekanntem vergleichen.",
+     "niveau": 0,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

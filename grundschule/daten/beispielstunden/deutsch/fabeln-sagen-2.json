@@ -1,0 +1,551 @@
+{
+ "thema": "deutsch/fabeln-sagen",
+ "titel": "Schläft da wirklich ein Kaiser im Kyffhäuser?",
+ "kurz": "Die Kinder untersuchen die Barbarossa-Sage mit zwei Reifen und Faktenkarten und trennen Wirkliches, Ausgeschmücktes und Unklares.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Merkmale der Sage beschreiben und mit der Fabel vergleichen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+   "quelle": {
+    "id": "th26-d-textwissen",
+    "t": "Gemeinsamkeiten und Unterschiede zwischen Textsorten herausarbeiten und in Form, Inhalt und Intention vergleichen"
+   }
+  },
+  "grobziel2": "Eine Stelle der Sage im Standbild szenisch darstellen",
+  "grobMeta2": {
+   "th": [
+    "methode",
+    "sozial"
+   ],
+   "kb": "Lesen",
+   "quelle": {
+    "id": "th10-d-6",
+    "t": "Texte szenisch darstellen"
+   }
+  },
+  "kinderziel": "Heute finden wir heraus, was an einer alten Sage stimmen kann.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Satzstreifen und zwei Reifen",
+     "mass": "begründet",
+     "inhalt": "Sätze der Barbarossa-Sage nach wirklich, ausgeschmückt und unklar",
+     "op": "ordnen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "III",
+    "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+    "diff": {
+     "an": true,
+     "basis": "mit Bildkarten zu Berg, Kaiser, Bart und Raben und den Karten „Ort“ und „Figur“",
+     "erw": "mit allen acht Sätzen und einem eigenen Grund für jeden unklaren Satz"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit den Faktenkarten",
+     "mass": "sorgfältig",
+     "inhalt": "die eigene Ordnung",
+     "op": "überprüfen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "II",
+    "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+    "diff": {
+     "an": true,
+     "basis": "mit zwei Faktenkarten zum Berg und zum Kaiser, die ein Kind vorliest",
+     "erw": "mit allen fünf Faktenkarten und einer Frage, die offen bleibt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in einem Standbild",
+     "mass": "deutlich",
+     "inhalt": "eine ausgeschmückte Stelle der Sage",
+     "op": "darstellen"
+    },
+    "th": [
+     "sozial",
+     "methode"
+    ],
+    "ab": "II",
+    "kb": "Lesen",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Bildstreifen als Vorlage und dem Satz „Wir zeigen …“",
+     "erw": "mit zwei Bildern nacheinander und einer Begründung, warum man gerade das weitererzählt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit dem Vergleichsblatt",
+     "mass": "am Text",
+     "inhalt": "eine Sage von einer Fabel",
+     "op": "unterscheiden"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+    "diff": {
+     "an": true,
+     "basis": "mit den Merkmalkarten „Tiere reden“, „Lehre“, „Ort“, „wahrer Kern“",
+     "erw": "mit eigenen Merkmalen und einer selbst erfundenen Sage zu einem Stein oder Baum"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Aktivierung: Ein Kaiser im Berg?",
+    "min": 12,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Erzählen"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt ein Foto oder eine Zeichnung eines bewaldeten Berges und eine Karte von Thüringen in die Mitte und zeigt auf den Norden.\nSagt: „Man erzählt, dass unter diesem Berg jemand schläft, seit Hunderten von Jahren.“\nErzählt die Sage frei nach dem Text in den Notizen, mit leiser Stimme und Pausen.\nFragt: „Welches Bild seht ihr? Was davon könnte wahr sein?“",
+    "kinder": "Betrachten Berg und Karte und äußern, wo sie den Kyffhäuser finden.\nHören zu und schließen bei der Höhle die Augen.\nNennen Bilder: „der lange Bart“, „die Raben“.\nVermuten: „Einen Kaiser gab es vielleicht. Aber so lange schläft keiner!“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Foto oder Zeichnung eines bewaldeten Berges, Karte von Thüringen"
+     },
+     {
+      "typ": "frei",
+      "name": "Text der Sage (Notizen)"
+     }
+    ],
+    "kommentar": "Die freie Erzählung zeigt die Sage so, wie sie zuerst weitergegeben wurde. Die Frage „Was davon könnte wahr sein?“ öffnet die Untersuchung.",
+    "kommentarAp": "Erzählen ohne Buch schafft Nähe und Spannung. Auch leise Kinder haben danach ein Bild im Kopf, über das sie sprechen können."
+   },
+   {
+    "phase": "Erste Vermutung: Was glaubst du?",
+    "min": 8,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Schreibt drei Wörter an die Tafel: wirklich, ausgeschmückt, unklar, und klärt „ausgeschmückt“ mit: „hinzuerfunden, damit es spannender wird“.\nBittet: „Denk dir einen Satz aus der Sage, der wirklich sein könnte, und einen, der es nicht kann.“\nSammelt drei Vermutungen, ohne sie zu bewerten.",
+    "kinder": "Sprechen die drei Wörter nach und erklären „ausgeschmückt“ mit eigenen Worten.\nDenken allein, tauschen sich mit dem Nachbarkind aus.\nStellen ihre Vermutungen vor: „Die Raben gibt es vielleicht wirklich.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel mit den drei Wörtern"
+     }
+    ],
+    "kommentar": "Die eigene Vermutung gibt der Gruppenarbeit ein Ziel: Sie wird gleich geprüft. Die Klärung von „ausgeschmückt“ verhindert, dass die Kinder nur „wahr“ und „falsch“ trennen.",
+    "kommentarAp": "Erst allein und zu zweit zu denken gibt allen Zeit, bevor vor der Klasse gesprochen wird."
+   },
+   {
+    "phase": "Forscherphase: Die zwei Reifen",
+    "min": 20,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt je Gruppe zwei überlappende Reifen hin, beschriftet mit „wirklich“ und „ausgeschmückt“, die Mitte heißt „unklar“.\nVerteilt die Satzstreifen und erklärt: „Ein Kind liest vor, alle sagen, wohin, und nennen einen Grund.“\nGibt den Basis-Kindern die vier Bildkarten und die Karten „Ort“ und „Figur“: Sie legen das Bild zum passenden Satz und zeigen Ort und Figur.\nFragt beim Herumgehen: „Woher weißt du das? Könnte es auch in die Mitte?“\nGibt schnellen Gruppen den Auftrag: „Überlegt bei jedem Streifen in der Mitte, was ihr wissen müsstet, um sicher zu sein.“",
+    "kinder": "Lesen reihum die Streifen vor.\nBeraten und legen jeden Streifen in einen Reifen oder in die Mitte.\nBasis-Kinder legen ihre Bildkarten dazu: Kyffhäuser ist der Ort, Barbarossa die Figur.\nBegründen, zum Beispiel: „Ein Bart, der durch den Stein wächst, das geht nicht.“\nSchreiben drei Sätze mit Grund in die Tabelle.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe zwei Reifen, Schilder und 8 Satzstreifen"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die Schnittmenge erlaubt Zweifel, denn nicht jede Aussage lässt sich sicher zuordnen. Die Begründungspflicht macht aus Raten ein Untersuchen.",
+    "kommentarAp": "Feste Reihenfolge beim Vorlesen sorgt dafür, dass jedes Kind zu Wort kommt. Die Reifen auf dem Boden laden zum Mitmachen ein.",
+    "auftrag": [
+     "20 Minuten",
+     "Lest die Streifen, legt sie in die Reifen und nennt euren Grund.",
+     "In der Vierergruppe, reihum lesen",
+     "Bildkarten, Tafelwörter",
+     "Fertig, wenn alle Streifen liegen und drei Gründe in der Tabelle stehen.",
+     "Ein Kind aus der Gruppe erklärt einen Streifen aus der Mitte.",
+     "Satzstreifen 1 bis 8 und Blatt „Sagen-Forscher“"
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Die Raben kreisen",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [],
+    "lehrer": "Sagt: „Ihr seid die Raben um den Berg. Fliegt leise auf der Stelle. Beim Wort ‚Kaiser‘ erstarrt ihr.“\nNennt langsam einige Wörter, darunter „Kaiser“.",
+    "kinder": "Breiten die Arme aus, kreisen auf der Stelle und erstarren beim Wort „Kaiser“.",
+    "medien": [],
+    "kommentar": "Die Pause greift ein Bild der Sage auf und lockert nach dem langen Sitzen.",
+    "kommentarAp": "Alle bewegen sich gleichzeitig, niemand wird beobachtet."
+   },
+   {
+    "phase": "Faktencheck: Was sagen die Karten?",
+    "min": 10,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Textarbeit",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Gibt jeder Gruppe die Faktenkarten und bittet: „Prüft, ob ein Streifen umziehen muss.“\nSammelt an der Tafel, was die Gruppen verschoben haben, und heftet die Streifen auf das Plakat mit drei Spalten.\nSagt ehrlich: „Manches bleibt unklar. Das dürfen wir so stehen lassen.“",
+    "kinder": "Lesen die Karten und verschieben Streifen.\nBerichten, was sie geändert haben und welche Karte dazu passt.\nSehen, dass „Barbarossa war ein Kaiser“ stimmt, „Er schläft im Berg“ nicht.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe Faktenkarten F1 bis F5 (Notizen)"
+     },
+     {
+      "typ": "frei",
+      "name": "Plakat „wirklich – ausgeschmückt – unklar“"
+     }
+    ],
+    "kommentar": "Die Karten liefern Belege, die die erste Vermutung stützen oder ändern. Das Umlegen eines Streifens macht den Lernweg sichtbar.",
+    "kommentarAp": "Ein Irrtum wird als Gewinn behandelt, weil man ihn mit den Karten selbst entdeckt.",
+    "auftrag": [
+     "10 Minuten",
+     "Prüft eure Streifen mit den Faktenkarten.",
+     "In der Vierergruppe",
+     "Faktenkarten",
+     "Fertig, wenn jede Karte gelesen und das Plakat bestückt ist.",
+     "Vergleicht am Plakat mit den anderen Gruppen.",
+     "Faktenkarten und Streifen"
+    ]
+   },
+   {
+    "phase": "Gestalten: Standbilder der ausgeschmückten Stelle",
+    "min": 15,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Rollenspiel",
+     "Präsentation"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Gibt jeder Gruppe einen Bildstreifen: Bart, Raben, Steintisch, Erwachen, Schlaf oder Zwerg.\nErklärt: „Baut ein stilles Bild. Alle vier spielen mit, ein Kind sagt den Satz ‚Wir zeigen …‘.“\nLässt die Gruppen nacheinander zeigen und fragt: „Warum erzählt man gerade diese Stelle weiter?“",
+    "kinder": "Verteilen Rollen: Kaiser, Raben, Zwerg, Tisch oder Berg.\nÜben das Standbild und halten still.\nZeigen ihr Bild, die anderen raten die Stelle.\nVermuten: „Weil man es sich gut vorstellen kann und es spannend ist.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe ein Bildstreifen mit einem kurzen Satz"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Beim Standbild entscheiden die Kinder, was an der Stelle wichtig ist. Die Frage nach dem Weitererzählen führt zur Wirkung der Ausschmückung.",
+    "kommentarAp": "Still stehen nimmt den Sprechdruck. Alle Rollen sind gleichwertig, auch Tisch und Berg.",
+    "auftrag": [
+     "10 Minuten Proben, 5 Minuten Zeigen",
+     "Baut ein Standbild zu eurem Bildstreifen.",
+     "In der Vierergruppe, alle spielen mit",
+     "Bildstreifen mit Satz",
+     "Fertig, wenn ihr 5 Sekunden still stehen könnt.",
+     "Die Klasse rät die Stelle.",
+     "Bildstreifen"
+    ]
+   },
+   {
+    "phase": "Sicherung: Sage oder Fabel?",
+    "min": 12,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Erzählt die Fabel „Der Löwe und die Maus“ in vier Sätzen (Notizen).\nBittet, im Blatt Sage und Fabel nebeneinander zu vergleichen.\nGibt den Schnellen die Aufgabe mit zwei Sternen.",
+    "kinder": "Hören die Fabel und nennen Figuren und Lehre.\nOrdnen die Merkmale in die Tabelle ein.\nVergleichen mit dem Nachbarkind.\nSchnelle erfinden zu einem Stein oder Baum der Umgebung eine eigene Sage mit wahrem Kern.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Merkmalkarten für die Basis"
+     }
+    ],
+    "kommentar": "Erst der Vergleich macht die Merkmale scharf. Die eigene Sage wendet das Muster „wahrer Kern, dann Ausschmückung“ an.",
+    "kommentarAp": "Die Aufgabe mit zwei Sternen ist ein Angebot, niemand muss sie fertig haben.",
+    "auftrag": [
+     "12 Minuten",
+     "Trage die Unterschiede ein, Schnelle erfinden eine Sage.",
+     "Zuerst allein, dann mit dem Nachbarkind",
+     "Merkmalkarten, Plakat",
+     "Fertig, wenn alle drei Zeilen ausgefüllt sind.",
+     "Vergleiche mit dem Nachbarkind.",
+     "Blatt „Sagen-Forscher“, Tabelle „Sage und Fabel“"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Exit-Ticket"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Zeigt das Plakat und fragt: „Schläft da wirklich ein Kaiser im Kyffhäuser?“\nVerteilt Zettel: „Schreibe: Wirklich ist …, ausgeschmückt ist …“\nLiest zwei Zettel vor und fragt: „Welche Sage kennt ihr aus eurer Gegend?“",
+    "kinder": "Antworten: „Es gab den Kaiser und den Berg, aber den Schlaf hat man dazuerzählt.“\nSchreiben den Zettel.\nNennen Sagen oder fragen zu Hause nach.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Plakat"
+     },
+     {
+      "typ": "frei",
+      "name": "je Kind ein Zettel"
+     }
+    ],
+    "kommentar": "Die Ausgangsfrage wird mit Gründen beantwortet. Der Zettel zeigt, ob jedes Kind Wirkliches und Ausgeschmücktes trennen kann.",
+    "kommentarAp": "Die Frage nach Sagen zu Hause verbindet die Stunde mit den Familien."
+   }
+  ],
+  "material": "Foto oder Zeichnung eines bewaldeten Berges, Karte von Thüringen, Text der Sage\nJe Gruppe (6): 2 Reifen oder 2 Schnurkreise, Schilder „wirklich“ und „ausgeschmückt“, 8 Satzstreifen (Notizen)\nJe Gruppe: Faktenkarten F1 bis F5, 1 Bildstreifen (Bart, Raben, Steintisch, Erwachen, Schlaf, Zwerg) mit Satz\nBasis: 4 Bildkarten mit einfachen Zeichnungen (Berg, Kaiser, Bart, Raben), Karten „Ort“ und „Figur“, 4 Merkmalkarten\nErweitert: alle 8 Sätze, alle 5 Faktenkarten, Blatt Aufgabe mit zwei Sternen\nPlakat mit drei Spalten „wirklich“, „ausgeschmückt“, „unklar“; Klebestreifen, Zettel, Timer; je Kind 1 Blatt",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine Sage verbindet Wirkliches (Ort, Person) mit Ausgeschmücktem. Beides unterscheiden die Kinder mit Gründen, „unklar“ ist erlaubt.\n\nText zum Vorlesen oder Erzählen\n– Tief im Kyffhäuser, so sagt man, liegt eine große Halle. Dort sitzt Kaiser Barbarossa an einem Tisch aus Stein. Er schläft schon sehr lange. Sein roter Bart ist durch den Tisch gewachsen. Draußen kreisen Raben um den Berg.\n– Ab und zu öffnet der Kaiser die Augen und schickt einen Zwerg hinaus: „Fliegen die Raben noch?“ Der Zwerg schaut nach und nickt. Da seufzt der Kaiser und schläft weitere hundert Jahre.\n– Erst wenn die Raben nicht mehr fliegen, so erzählt man, wacht er auf und bringt eine gute Zeit zurück.\n\nSatzstreifen (erwartete Zuordnung)\n– 1 Der Kyffhäuser ist ein Gebirge in Thüringen. (wirklich)\n– 2 Barbarossa war ein Kaiser. (wirklich)\n– 3 Der Name „Barbarossa“ bedeutet „Rotbart“. (wirklich)\n– 4 Der Kaiser sitzt schlafend im Berg. (ausgeschmückt)\n– 5 Sein Bart ist durch den Steintisch gewachsen. (ausgeschmückt)\n– 6 Um den Berg fliegen Raben. (unklar: Raben gibt es, in der Sage sind sie ein Zeichen)\n– 7 Wenn die Raben nicht mehr fliegen, wacht er auf. (ausgeschmückt)\n– 8 Die Menschen haben die Geschichte lange weitererzählt. (wirklich)\n\nBildstreifen (je Gruppe einer, mit einfacher Zeichnung)\n– Bart: „Der rote Bart wächst durch den Tisch.“\n– Raben: „Die Raben kreisen um den Berg.“\n– Steintisch: „Der Kaiser sitzt an einem Tisch aus Stein.“\n– Erwachen: „Der Kaiser wacht auf und bringt eine gute Zeit.“\n– Schlaf: „Der Kaiser schläft tief im Berg.“\n– Zwerg: „Der Zwerg schaut nach den Raben.“\n\nMerkmalkarten (Basis)\n– „Tiere reden“, „Lehre“, „Ort“, „wahrer Kern“\n\nFaktenkarten\n– F1 Der Kyffhäuser liegt im Norden Thüringens. F2 Am Kyffhäuser steht ein großes Denkmal.\n– F3 Kaiser Friedrich I. lebte vor über 800 Jahren. F4 Man nannte ihn Barbarossa, das heißt „Rotbart“.\n– F5 Er starb 1190 auf einem Kreuzzug in einem Fluss, weit weg in der heutigen Türkei.\n\nFabel in vier Sätzen\n– Ein Löwe fängt eine Maus und lässt sie laufen. Später gerät der Löwe in ein Netz. Die Maus nagt die Schnüre durch. Lehre: Auch Kleine können Großen helfen.\n\nDifferenzierung\n– Basis: Bildkarten zu den Sätzen legen, Ort und Figur benennen, zwei Faktenkarten, Merkmalkarten.\n– Erweitert: alle Sätze mit Gründen, offene Frage, zwei Standbilder, eigene Sage zu Stein oder Baum.\n– Sprache: „ausgeschmückt“, „Denkmal“ und „Sage“ an der Tafel erklären.\n\nWenn die Zeit knapp wird\n– Nur 6 Satzstreifen (1, 2, 4, 5, 6, 7) und nur drei Gruppen zeigen ihr Standbild.\n\nSicherheit\n– Beim Kreisen auf der Stelle genug Abstand halten.",
+  "sachanalyse": "Was eine Sage ausmacht\n– Sagen knüpfen oft an wirkliche Ereignisse an und sind fantasievoll ausgeschmückt, sie haben einen wahren Kern [[khm 66]]\n– Sagen nennen Ort und Zeit [[hlssag]]\n– Manche Sagen erklären eine Erscheinung in der Landschaft, etwa einen Felsen [[khm 65]]\nBekannte Beispiele und Regionen\n– Ein bekanntes Beispiel ist „Der Rattenfänger von Hameln“ [[khm 40]]\n– In Thüringen erzählt man, dass Kaiser Barbarossa im Kyffhäuser schläft [[kydenk]]\n– In Hessen gehört Frau Holle zum Hohen Meißner [[npholle]]\nAbgrenzung\n– In der Fabel reden und handeln Tiere wie Menschen und man kann etwas lernen, die Sage hat einen wahren Kern [[khm 62, 65–66]]\n– Die Fabel ist sehr kurz, die Sage nennt Hinweise auf Zeit und Ort [[khm 62, 65–66]]",
+  "lernvoraussetzungen": "Die Kinder können einer Erzählung zuhören und Einzelheiten wiedergeben. Sie kennen Märchen und wahrscheinlich Fabeln, wissen aber noch nicht sicher, woran man eine Sage erkennt. Gruppenarbeit mit verteilten Aufgaben ist ihnen vertraut.",
+  "lv": {
+   "vw": [
+    {
+     "t": "eine erzählte Geschichte mit eigenen Worten wiedergeben",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "kurze Sätze lesen und verstehen",
+     "kb": "methode",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "in der Gruppe nacheinander zu Wort kommen",
+     "kb": "selbst",
+     "tz": [
+      1,
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Alles in einer Sage ist erfunden, wie im Märchen."
+    },
+    {
+     "t": "Wenn ein Ort echt ist, muss die ganze Geschichte wahr sein."
+    },
+    {
+     "t": "Fabel, Märchen und Sage werden verwechselt."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Bildstreifen und Merkmalkarten für die Basis",
+     "art": "diff"
+    },
+    {
+     "t": "Eigene Sage als Aufgabe für Schnelle",
+     "art": "diff"
+    },
+    {
+     "t": "Schwierige Wörter an der Tafel klären",
+     "art": "sprache"
+    },
+    {
+     "t": "Faktenkarten prüfen und Reifen und Umschläge vorbereiten",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können mit Satzstreifen und zwei Reifen begründet Sätze der Barbarossa-Sage nach wirklich, ausgeschmückt und unklar ordnen.",
+   "Die Schülerinnen und Schüler können mit den Faktenkarten sorgfältig die eigene Ordnung überprüfen.",
+   "Die Schülerinnen und Schüler können in einem Standbild deutlich eine ausgeschmückte Stelle der Sage darstellen.",
+   "Die Schülerinnen und Schüler können mit dem Vergleichsblatt am Text eine Sage von einer Fabel unterscheiden."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Sagen-Forscher",
+   "s": {
+    "titel": "Sagen-Forscher: Barbarossa",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "text": "**Sucht je einen Satz** für jede Zeile und nennt euren Grund.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "zellen": [
+      [
+       "Das ist …",
+       "Satz Nr.",
+       "Unser Grund"
+      ],
+      [
+       "wirklich",
+       "[2]",
+       "[Ein Kaiser hat gelebt.]"
+      ],
+      [
+       "ausgeschmückt",
+       "[5]",
+       "[Ein Bart wächst nicht durch Stein.]"
+      ],
+      [
+       "unklar",
+       "[6]",
+       "[Raben gibt es. In der Sage sind sie ein Zeichen.]"
+      ]
+     ],
+     "zl": 4,
+     "sp": 3,
+     "kopf": true,
+     "zh": 13,
+     "align": "links",
+     "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "text": "**Sage und Fabel:** Trage ein.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "zellen": [
+      [
+       "Frage",
+       "Barbarossa",
+       "Löwe und Maus"
+      ],
+      [
+       "Wer kommt vor?",
+       "[ein Kaiser, ein Zwerg, Raben]",
+       "[ein Löwe, eine Maus]"
+      ],
+      [
+       "Wird ein Ort genannt?",
+       "[ja, der Kyffhäuser]",
+       "[nein]"
+      ],
+      [
+       "Was bleibt im Kopf?",
+       "[ein wahrer Kern und viel Ausschmückung]",
+       "[eine Lehre]"
+      ]
+     ],
+     "zl": 4,
+     "sp": 3,
+     "kopf": true,
+     "zh": 13,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "anw": "Erfinde eine eigene Sage zu einem Stein oder Baum bei euch. Unterstreiche den wahren Kern.",
+     "loesung": "Beispiel: An unserer Schule steht eine alte Linde. Man erzählt, ein Riese habe sie als Spazierstock vergessen. Wahrer Kern: die Linde.",
+     "niveau": 2,
+     "z": 7,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

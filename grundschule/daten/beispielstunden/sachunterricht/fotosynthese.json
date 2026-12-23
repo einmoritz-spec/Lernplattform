@@ -1,0 +1,567 @@
+{
+ "thema": "sachunterricht/fotosynthese",
+ "titel": "Die Küche im Blatt: Woher hat die Pflanze ihr Essen?",
+ "kurz": "Die Kinder prüfen mit Wasserpest, was Licht bewirkt, spielen die Blattküche und erklären, wie die Pflanze Zucker selbst herstellt.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Die Ernährung der Pflanze als Merkmal eines Lebewesens beschreiben",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th15-s-g2",
+    "t": "Merkmale von Lebewesen beschreiben (Ernährung, Atmung, Wachstum, Bewegung, Fortpflanzung)"
+   }
+  },
+  "kinderziel": "Heute finden wir heraus, woher eine Pflanze ihr Essen bekommt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "anhand von vier Sprechblasen",
+     "mass": "mit einer Begründung",
+     "inhalt": "eine Vermutung zur Nahrung der Pflanze",
+     "op": "formulieren"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Ankreuzen einer Sprechblase und dem Satzanfang „Ich denke, weil …“",
+     "erw": "mit einem Gegenargument zu einer anderen Sprechblase"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Versuch mit der Wasserpest",
+     "mass": "genau",
+     "inhalt": "die Bläschenzahl im hellen und im abgedunkelten Glas",
+     "op": "vergleichen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit fester Aufgabe im Team und den Wörtern „viele“, „wenige“ und „keine“",
+     "erw": "mit gezählten Werten und einem dritten Durchgang mit näherer Lampe"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Hilfe der Tabelle und der Rollenkarten",
+     "mass": "richtig",
+     "inhalt": "den Weg der Zutaten und Ergebnisse der Fotosynthese",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Wortspeicher und der Blattküche zum Nachspielen",
+     "erw": "mit den Fachwörtern Kohlenstoffdioxid, Blattgrün und Spaltöffnungen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Beispiel einer Pflanze im Blumentopf",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum die Pflanze ihre Nahrung nicht aus der Erde holt"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Die Pflanze macht ihr Essen selbst, weil …“",
+     "erw": "mit dem Vergleich von Fotosynthese und Atmung oder der Erklärung der Kresse aus dem Schrank"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 12,
+    "soz": [
+     "kl",
+     "ea"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Stellt eine große Topfpflanze neben ein Pausenbrot und schweigt kurz.\nFragt: „Die Pflanze wird immer größer. Wir essen Brot. Woher hat die Pflanze ihr Essen?“\nTeilt die Sprechblasen aus und gibt Denkzeit. Sammelt die Stimmen als Strichliste an der Tafel, ohne zu werten.\nSchreibt die Forscherfrage an: Woher hat die Pflanze ihr Essen?",
+    "kinder": "Lesen die Sprechblasen, kreuzen eine an und begründen sie erst für sich, dann mit dem Nachbarkind.\nNennen ihre Wahl, zum Beispiel „Aus der Erde, denn dort sind die Wurzeln“.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "große Topfpflanze, Pausenbrot, Tafel"
+     }
+    ],
+    "kommentar": "Viele Kinder nehmen an, die Pflanze sauge ihre Nahrung mit den Wurzeln aus dem Boden [[schrenk18 96]]. Die Vermutungen bleiben sichtbar, damit die Kinder sie am Ende selbst prüfen."
+   },
+   {
+    "phase": "Erarbeitung 1: Versuch",
+    "min": 25,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch",
+     "Beobachten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Gibt jeder Gruppe zwei Gläser mit je einem Stängel Wasserpest, Lampe und Karton. Erklärt: „Ein Glas bekommt Licht, eines bleibt dunkel. Alles andere bleibt gleich.“\nLässt die Vermutungen in die Tabelle eintragen. Wartet einige Minuten.\nSagt: „Jetzt zählt eine Minute lang die Bläschen.“ Beim dunklen Glas wird der Karton erst zum Zählen kurz angehoben.\nSchnelle Gruppen rücken die Lampe näher und zählen noch einmal.",
+    "kinder": "Verteilen Aufgaben: Zeit nehmen, zählen, aufschreiben, Material halten.\nSetzen die Stängel mit der Schnittstelle nach oben in die Gläser.\nBeobachten und zählen, halten die Ergebnisse in der Tabelle fest.\nVergleichen: „Im Hellen steigen Bläschen auf, im Dunkeln nicht.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe: zwei Gläser mit Mineralwasser mit wenig Kohlensäure, zwei Stängel Wasserpest, Lampe, Karton"
+     },
+     {
+      "typ": "thema",
+      "ref": "sachunterricht/fotosynthese?abschnitt=versuche",
+      "name": "Versuch Wasserpest aus der App"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die Bläschen machen etwas sichtbar, das man sonst nicht sieht. Weil nur das Licht verändert wird, können die Kinder den Unterschied dem Licht zuordnen. Die Bläschenzahl kann in den Gruppen abweichen. Das ist ein Anlass, genau zu vergleichen.",
+    "auftrag": [
+     "20 Minuten",
+     "Vermutet, baut den Versuch auf, zählt die Bläschen und vergleicht.",
+     "In der Tischgruppe, jedes Kind hat eine Aufgabe.",
+     "Tabelle, Versuchsbild an der Tafel, Hilfe von der Lehrkraft",
+     "Fertig, wenn für beide Gläser eine Zahl oder ein Wort in der Tabelle steht.",
+     "Vergleicht mit einer Nachbargruppe.",
+     "Versuch Wasserpest hell und dunkel"
+    ]
+   },
+   {
+    "phase": "Sicherung 1",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Fragt: „Was war anders, als das Glas im Dunkeln stand?“ Erklärt: „Die Bläschen enthalten Sauerstoff. Er entsteht bei der Fotosynthese.“\nTropft Iod-Kaliumiodid-Lösung auf eine frische Kartoffelscheibe und lässt beschreiben: „Sie wird blauschwarz. Das zeigt Stärke.“\nErklärt: „Die Stärke ist ein Vorrat, den die Pflanze aus Zucker gemacht hat.“",
+    "kinder": "Berichten: „Ohne Licht keine Bläschen.“\nBeobachten die Verfärbung und beschreiben sie.\nFragen sich, woher der Zucker kommt.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Kartoffel, Messer, Iod-Kaliumiodid-Lösung aus der Apotheke (nur Lehrkraft)"
+     }
+    ],
+    "kommentar": "Der Stärkenachweis zeigt den gespeicherten Vorrat und verbindet den Bläschenversuch mit der Frage nach dem Essen. Er bleibt ein Lehrkraftversuch, weil die Lösung nicht auf die Haut gehört."
+   },
+   {
+    "phase": "Erarbeitung 2: Blattküche",
+    "min": 15,
+    "soz": [
+     "kl",
+     "ga"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Rollenspiel"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Legt ein großes Blatt aus Seilen aus, mit Wurzeln unten. Verteilt die Rollenkarten.\nErzählt: „Wasser kommt durch die Wurzeln, Kohlenstoffdioxid durch kleine Öffnungen an der Blattunterseite, Licht kommt von oben. In der Küche mit dem Blattgrün werden sie zu Zucker und Sauerstoff.“\nFragt: „Wer geht wohin?“ und lässt das Spiel zweimal spielen, beim zweiten Mal ohne Licht.",
+    "kinder": "Gehen mit ihrer Rollenkarte in das Blatt und tauschen in der Küche ihre Karten gegen Zucker und Sauerstoff.\nSpielen die zweite Runde ohne Licht und stellen fest: „Dann kocht die Küche nicht.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b3"
+     },
+     {
+      "typ": "frei",
+      "name": "Seile oder Kreide für das Blatt, Lampe als Sonne"
+     },
+     {
+      "typ": "thema",
+      "ref": "sachunterricht/fotosynthese?abschnitt=ideen",
+      "name": "Idee Blattküche aus der App"
+     }
+    ],
+    "kommentar": "Die Kinder erleben mit dem eigenen Körper, was woher kommt und wohin geht. Die Runde ohne Licht macht Licht als Energiequelle sichtbar, nicht als Wärme."
+   },
+   {
+    "phase": "Sicherung 2 und Übung",
+    "min": 20,
+    "soz": [
+     "kl",
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Tafelbild entwickeln",
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Entwickelt mit den Kindern die Wortgleichung an der Tafel: Wasser und Kohlenstoffdioxid werden mit Licht und Blattgrün zu Zucker und Sauerstoff.\nStellt das Blatt „Das Rezept der Blattküche“ mit den Aufgaben mit einem, zwei und drei Sternen vor.\nBerät bei der Wahl und erinnert an die Vermutungen vom Anfang.",
+    "kinder": "Sprechen die Wortgleichung mit eigenen Worten nach.\nTragen die Wege in die Tabelle ein, ergänzen die Wortgleichung und lösen mindestens eine Sternaufgabe.\nVergleichen mit dem Nachbarkind.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafelbild mit Wortgleichung"
+     }
+    ],
+    "kommentar": "Die Tabelle ordnet die Wege, die Wortgleichung verdichtet sie. Die Sternaufgaben übertragen die Einsicht auf die Erde, die dunkle Kresse und die Atmung.",
+    "auftrag": [
+     "15 Minuten",
+     "Fülle die Tabelle und die Wortgleichung aus und löse eine Sternaufgabe.",
+     "Erst allein, dann mit dem Nachbarkind.",
+     "Wortgleichung an der Tafel, Wortspeicher auf dem Blatt",
+     "Fertig, wenn Tabelle und Wortgleichung voll sind und eine Sternaufgabe gelöst ist.",
+     "Partnerkontrolle mit dem Tafelbild",
+     "Blatt „Das Rezept der Blattküche“"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Zeigt wieder die Topfpflanze und die Strichliste vom Anfang: „Was denkt ihr jetzt?“\nFragt: „Was ist in der Erde, wenn nicht das Essen?“ und lässt mit dem Daumen die Sicherheit zeigen.\nLegt die Kresse aus dem Schrank als Ausblick daneben.",
+    "kinder": "Vergleichen ihre erste Vermutung mit dem neuen Wissen, zum Beispiel „Ich dachte, aus der Erde. Jetzt weiß ich, sie macht den Zucker selbst. Aus der Erde kommen Wasser und Mineralstoffe“.\nSchätzen sich mit dem Daumen ein.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Topfpflanze, Strichliste, gelbe Kresse aus dem Schrank"
+     }
+    ],
+    "kommentar": "Der Vergleich mit der ersten Vermutung macht den Lernzuwachs sichtbar und spricht die Vorstellung von der Erde als Nahrung noch einmal direkt an [[schrenk18 96]]."
+   }
+  ],
+  "material": "Je Gruppe: zwei Gläser, Mineralwasser mit wenig Kohlensäure, zwei Stängel Wasserpest, Lampe, Karton, Blatt „Forscherblatt: Bläschen im Hellen und im Dunkeln“, Stoppuhr oder Timer\nFür die Lehrkraft: Kartoffel, Messer, Iod-Kaliumiodid-Lösung aus der Apotheke, Topfpflanze, Pausenbrot, Seile oder Kreide, Blatt „Rollenkarten Blattküche“ (so oft kopieren, dass jedes Kind eine Karte bekommt)\nJe Kind: Blatt „Das Rezept der Blattküche“\nEine Woche vorher: eine Schale Kresse am Fenster und eine im dunklen Schrank säen\nVorher ausprobieren: Steigen bei deiner Lampe und deiner Wasserpest in wenigen Minuten Bläschen auf?",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Grüne Pflanzen stellen mit Licht aus Wasser und Kohlenstoffdioxid Zucker selbst her. Sauerstoff entsteht dabei nebenbei.\n– Die Umwandlung von Lichtenergie in chemische Energie bleibt außen vor [[schrenk18 96]].\n\nDifferenzierung\n– Basis: eine Sprechblase ankreuzen, feste Aufgabe im Team, Wortspeicher, Sternaufgabe 1.\n– Erweitert: Lampe näher rücken und Werte vergleichen, Fachwörter nutzen, Sternaufgaben 2 und 3.\n– Sprache: Die Wörter Fotosynthese, Kohlenstoffdioxid, Sauerstoff, Zucker und Blattgrün hängen mit Bild an der Tafel.\n\nSicherheit\n– Lampen werden heiß. Lampe und Kabel weit weg vom Wasser aufstellen.\n– Die Iod-Kaliumiodid-Lösung verwendet nur die Lehrkraft. Nicht auf die Haut bringen, nicht verschlucken, die Kartoffel danach nicht essen.\n– Wasserpest nach dem Versuch nicht in Teiche oder Bäche geben, sie breitet sich dort stark aus.\n\nWenn die Zeit knapp wird\n– Den Stärkeversuch in die nächste Stunde verschieben und in der Sicherung nur die Bläschen besprechen.\n– In der Übung reichen Tabelle und Wortgleichung.",
+  "sachanalyse": "Was bei der Fotosynthese geschieht\n– Grüne Pflanzen stellen ihre Nahrung selbst her: In den Blättern entstehen mit Sonnenenergie aus Kohlenstoffdioxid und Wasser Kohlenhydrate [[wb 12]]\n– Das Wasser nehmen die Wurzeln auf. Weil über die Blätter Wasser verdunstet, wird es bis in die Baumkrone gesaugt [[wb 12]]\n– Das Kohlenstoffdioxid kommt aus der Luft [[wb 12]]\n– An der Blattunterseite sitzen tausende winzige Spaltöffnungen, die sich öffnen und schließen können [[wb 24–25]]\n– Licht liefert die Energie, das Blattgrün (Chlorophyll) spielt eine zentrale Rolle [[wb 24]]\n– Es entstehen Zucker und Stärke. Daraus baut die Pflanze Blätter, Wurzeln, Früchte und Holz [[wb 24]]\n– Dabei entsteht Sauerstoff, den wir zum Atmen brauchen [[wb 25]]\n\nEinordnung und Abgrenzung\n– Pflanzen atmen auch: Sie nehmen Sauerstoff auf und geben Kohlenstoffdioxid ab [[splkp]]\n– Ohne Licht gewachsene Pflanzen haben lange Triebe, kleine Blätter und meist kein Blattgrün [[spetio]]\n– Konsumenten sind direkt oder indirekt auf die durch Fotosynthese erzeugte Substanz angewiesen [[lkb 133]]\n\nVorstellungen der Kinder\n– Kinder nehmen an, die Wurzeln saugten die Nahrung aus dem Boden. Abbildungen verstärken das oft [[schrenk18 96]]\n– Manche Kinder halten Laubblätter für einen Filter, der Schadstoffe aus der Luft holt [[schrenk18 96]]",
+  "lernvoraussetzungen": "Die Kinder wissen, dass Pflanzen Wurzeln, Stängel und Blätter haben und Wasser und Licht brauchen. Dass die Pflanze ihre Nahrung selbst herstellt, ist für viele neu. Versuche, bei denen nur eine Bedingung verändert wird, sind angeleitet bekannt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "die Teile Wurzel, Stängel und Blatt benennen",
+     "kb": "sach",
+     "tz": [
+      3,
+      4
+     ]
+    },
+    {
+     "t": "eine Vermutung äußern und später mit dem Ergebnis vergleichen",
+     "kb": "methode",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "in der Gruppe Aufgaben absprechen und genau zählen",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Die Pflanze holt ihre Nahrung mit den Wurzeln aus der Erde.",
+     "b": [
+      "schrenk18",
+      "96"
+     ]
+    },
+    {
+     "t": "Die Blätter filtern die Luft und machen sie für uns sauber.",
+     "b": [
+      "schrenk18",
+      "96"
+     ]
+    },
+    {
+     "t": "Licht braucht die Pflanze nur, damit ihr warm ist."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Sprechblasen und Wortspeicher als Einstiegshilfe anbieten",
+     "art": "diff"
+    },
+    {
+     "t": "Sternaufgaben mit Atmung und dunkler Kresse für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Fachwörter mit Bild an der Tafel sammeln",
+     "art": "sprache"
+    },
+    {
+     "t": "Versuch vorher ausprobieren und Lampen sicher aufstellen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann anhand von vier Sprechblasen mit einer Begründung eine Vermutung zur Nahrung der Pflanze formulieren.",
+   "Der Schüler kann beim Versuch mit der Wasserpest genau die Bläschenzahl im hellen und im abgedunkelten Glas vergleichen.",
+   "Der Schüler kann mit Hilfe der Tabelle und der Rollenkarten richtig den Weg der Zutaten und Ergebnisse der Fotosynthese beschreiben.",
+   "Der Schüler kann am Beispiel einer Pflanze im Blumentopf mit eigenen Worten begründen, warum die Pflanze ihre Nahrung nicht aus der Erde holt."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Forscherblatt: Bläschen im Hellen und im Dunkeln",
+   "s": {
+    "titel": "Woher hat die Pflanze ihr Essen?",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "anw": "Lies, was die Kinder sagen. Kreuze an, was du denkst, und begründe.",
+     "sym": [
+      "sprechen",
+      "schreiben"
+     ],
+     "thema": "eigene",
+     "frage": "Woher hat die Pflanze ihr Essen?",
+     "aussagen": "Sie holt es mit den Wurzeln aus der Erde.\nSie macht es selbst in den Blättern.\nDie Gießkanne bringt das Essen.\nSie braucht Licht nur, damit ihr warm ist.",
+     "richtig": 2,
+     "zeilen": true,
+     "typ": "denkblasen"
+    },
+    {
+     "text": "**Unser Versuch mit der Wasserpest**",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "zellen": [
+      [
+       "Glas mit Wasserpest",
+       "Ich vermute: Gibt es Bläschen?",
+       "Bläschen in 1 Minute"
+      ],
+      [
+       "A im Licht",
+       "ja  /  nein",
+       "[viele]"
+      ],
+      [
+       "B unter dem Karton",
+       "ja  /  nein",
+       "[keine]"
+      ],
+      [
+       "Stern: A mit Lampe näher",
+       "mehr  /  gleich  /  weniger",
+       "[mehr als vorher]"
+      ]
+     ],
+     "zl": 4,
+     "sp": 3,
+     "kopf": true,
+     "zh": 13,
+     "align": "mitte",
+     "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "gruen",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Vergleiche A und B. Was macht das Licht?",
+     "loesung": "Nur im Licht steigen Bläschen auf.",
+     "niveau": 0,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Das Rezept der Blattküche",
+   "s": {
+    "titel": "Das Rezept der Blattküche",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "zellen": [
+      [
+       "Zutat oder Ergebnis",
+       "Woher kommt es oder wohin geht es?"
+      ],
+      [
+       "Wasser",
+       "[aus dem Boden über die Wurzeln]"
+      ],
+      [
+       "Kohlenstoffdioxid",
+       "[aus der Luft durch die Spaltöffnungen]"
+      ],
+      [
+       "Licht",
+       "[von der Sonne oder der Lampe]"
+      ],
+      [
+       "Zucker",
+       "[dorthin, wo die Pflanze wächst, oder als Stärke in den Vorrat]"
+      ],
+      [
+       "Sauerstoff",
+       "[in die Luft]"
+      ]
+     ],
+     "zl": 6,
+     "sp": 2,
+     "kopf": true,
+     "zh": 9,
+     "align": "links",
+     "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "gruen",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Ergänze die Wortgleichung.",
+     "text": "[Wasser] + [Kohlenstoffdioxid] ergibt mit Licht und [Blattgrün] den Stoff [Zucker] und dazu [Sauerstoff].",
+     "speicher": true,
+     "laenge": "gleich",
+     "reihe": [
+      4,
+      1,
+      0,
+      3,
+      2
+     ],
+     "extra": false,
+     "extraAnz": 3,
+     "extraText": "",
+     "gsgl": "",
+     "lzahl": 4,
+     "typ": "lueckentext"
+    },
+    {
+     "anw": "Jona sagt: „Die Pflanze isst die Erde.“ Antworte ihm.",
+     "loesung": "Aus der Erde kommen Wasser und Mineralstoffe. Den Zucker macht die Pflanze selbst.",
+     "niveau": 1,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Kresse aus dem dunklen Schrank ist gelb, lang und dünn. Erkläre.",
+     "loesung": "Ohne Licht bildet sie kein Blattgrün. Sie wächst lang, um schnell ans Licht zu kommen.",
+     "niveau": 2,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Pflanzen atmen auch. Welchen Stoff nehmen sie beim Atmen auf und welchen für die Fotosynthese?",
+     "loesung": "Beim Atmen nehmen sie Sauerstoff auf, für die Fotosynthese Kohlenstoffdioxid.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "name": "Rollenkarten Blattküche",
+   "s": {
+    "titel": "Rollenkarten Blattküche",
+    "groesse": 14
+   },
+   "bs": [
+    {
+     "text": "Schneidet die Karten aus. Jedes Kind bekommt eine Rolle.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "woerter": "Wasser, Kohlenstoffdioxid, Licht, Blattgrün, Zucker, Sauerstoff, Wurzeln, Spaltöffnungen",
+     "art": "karte",
+     "proZeile": 2,
+     "artikel": false,
+     "groesse": 2.4,
+     "typ": "wortkarten"
+    }
+   ]
+  }
+ ]
+}

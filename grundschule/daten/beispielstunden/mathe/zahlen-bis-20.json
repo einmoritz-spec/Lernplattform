@@ -1,0 +1,494 @@
+{
+ "thema": "mathe/zahlen-bis-20",
+ "titel": "Blitzblick: Wie viele siehst du, ohne zu zählen?",
+ "kurz": "Die Kinder sehen Anzahlen bis 20 am Zwanzigerfeld auf einen Blick, erklären ihre Sicht mit Fünfer und Zehner und spielen Blitzblick zu zweit.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Anzahlen bis 20 als strukturierte Mengen darstellen und beschreiben",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Zahl und Operation",
+   "quelle": {
+    "id": "th26-m-2",
+    "t": "unterschiedliche Zahldarstellungen erfassen und Zahlen auf verschiedene Weise darstellen, z. B. als strukturierte Menge, mit Ziffern, in der Stellenwerttabelle, als Zerlegung"
+   }
+  },
+  "amk": [
+   "Mathematisch darstellen",
+   "Mathematisch kommunizieren"
+  ],
+  "kinderziel": "Heute lernen wir, viele Plättchen auf einen Blick zu sehen.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Zwanzigerfeld mit Fünfer- und Zehnerstruktur",
+     "mass": "richtig und ohne einzelnes Abzählen",
+     "inhalt": "Anzahlen bis 20",
+     "op": "bestimmen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mit mathematischen Objekten und Werkzeugen arbeiten"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit Anzahlen bis 10 und einer längeren Blickzeit",
+     "erw": "mit Anzahlen bis 20 und einem Blick von etwa zwei Sekunden"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit den Wörtern „Zehner“, „Fünfer“ und „noch dazu“",
+     "mass": "nachvollziehbar",
+     "inhalt": "den eigenen Blick auf eine Anzahl",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzmuster „Ich sehe … und noch …“ und dem Finger am Feld",
+     "erw": "mit zwei verschiedenen Sichtweisen auf dasselbe Bild"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Plättchen und durch Ausmalen",
+     "mass": "gut überschaubar",
+     "inhalt": "eine vorgegebene Zahl im Zwanzigerfeld",
+     "op": "darstellen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit Zahlen bis 10 und der vollen Fünferreihe als Hilfe",
+     "erw": "mit Zahlen bis 20, die ohne Abzählen erst oben und dann unten gelegt werden"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Beispiel der Anzahlen 6 und 16",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum man 16 schnell sieht, wenn man 6 schon kennt"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "indem er auf die volle Zehnerreihe zeigt und „ein Zehner mehr“ sagt",
+     "erw": "mit einem weiteren selbst gewählten Zahlenpaar wie 3 und 13"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Legt 13 Plättchen ungeordnet auf den Boden, deckt sie nach zwei Sekunden mit einem Tuch ab und fragt: „Wie viele waren es?“ Sammelt die Zahlen ohne Wertung.\nLegt dieselben 13 Plättchen in ein großes Zwanzigerfeld, erst die obere Zehnerreihe, dann drei darunter. Deckt wieder kurz auf und fragt: „Wie viele sind es jetzt? Wie hast du das gesehen?“\nNennt das Ziel: „Heute lernen wir den Blitzblick.“",
+    "kinder": "Raten beim ersten Blick verschiedene Zahlen und stellen fest, dass die Zeit zum Zählen nicht reicht.\nNennen beim zweiten Blick die 13 und erklären zum Beispiel „Oben war alles voll, das sind 10, unten noch 3“.\nZeigen am Feld, wo der Fünfer und wo der Zehner endet.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "großes Zwanzigerfeld für den Boden, 20 große Plättchen, Tuch"
+     }
+    ],
+    "kommentar": "Der Vergleich von ungeordneter und geordneter Menge zeigt, wozu die Struktur gut ist: Fünfer und Zehner machen es leichter, größere Anzahlen ohne Abzählen zu bestimmen [[pkarsv 22]]. Das Feld trägt keine Zahlen, damit die Kinder die Menge sehen und keine Position ablesen [[pkabk 5]]."
+   },
+   {
+    "phase": "Bearbeitungsphase: Blitzblick zu zweit",
+    "min": 14,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Vormachen",
+     "Lernspiel"
+    ],
+    "tz": [
+     1,
+     2,
+     3
+    ],
+    "lehrer": "Macht eine Runde mit einem Kind vor: Karte ziehen, verdeckt legen, kurz zeigen, wieder abdecken, sagen, was man gesehen hat.\nGeht herum und fragt: „Wo hast du hingeschaut? Was war schon voll?“\nGibt unsicheren Paaren den Kartenstapel 5 bis 10.",
+    "kinder": "Ein Kind zieht eine Zahlenkarte und legt die Zahl verdeckt im Zwanzigerfeld. Es zeigt das Feld etwa zwei Sekunden.\nDas andere Kind nennt die Zahl und erklärt: „Ich habe 10 und noch 4 gesehen.“\nZusammen wird nachgesehen, danach wird getauscht.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar: Zwanzigerfeld, 20 Plättchen, ein Heft als Sichtschutz"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Beim Legen übersetzen die Kinder die Ziffer in eine Menge, beim Blicken die Menge in Zahlwörter: Solche Wechsel zwischen den Darstellungen festigen das Zahlverständnis [[pkarsv 20]]. Die kurze Blickzeit macht das Abzählen unpraktisch. Erwartete Schwierigkeit: Manche legen die Plättchen verstreut. Dann hilft die Frage, wie der Partner es leichter sehen kann.",
+    "auftrag": [
+     "12 Minuten",
+     "Spielt Blitzblick: legen, kurz zeigen, sagen, was ihr gesehen habt.",
+     "Mit dem Nachbarkind, immer abwechselnd",
+     "Zwanzigerfeld, Satzmuster „Ich sehe … und noch …“",
+     "Fertig, wenn jedes Kind fünfmal geraten hat.",
+     "Deckt auf und prüft gemeinsam.",
+     "Zahlenkarten, Zwanzigerfeld und Plättchen"
+    ]
+   },
+   {
+    "phase": "Bearbeitungsphase: Sehen und malen",
+    "min": 10,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Zeigt das Blatt: „Schreibe zu jedem Feld die Zahl. Versuche es mit einem Blick.“\nErklärt die Sterne und berät bei der Wahl.\nSetzt sich zu Kindern, die noch einzeln zählen, und deckt mit der Hand ab: „Wie viele sind in der oberen Reihe?“",
+    "kinder": "Schreiben die Zahlen zu den Feldern und malen Plättchen zu vorgegebenen Zahlen.\nWählen die Sternaufgabe zu 6 und 16, wenn sie fertig sind.\nVergleichen ihre Bilder mit dem Nachbarkind.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Das Blatt führt von der Handlung zum Bild. Die obere Reihe wird immer zuerst gefüllt, so bleibt die Struktur verlässlich. Die Sterne sorgen dafür, dass unsichere Kinder mit kleineren Anzahlen beginnen können.",
+    "auftrag": [
+     "10 Minuten",
+     "Schreibe die Zahlen, male die Plättchen.",
+     "Allein, dann mit dem Nachbarkind",
+     "Zwanzigerfeld und Plättchen zum Nachlegen",
+     "Fertig, wenn alle Felder mit einem und zwei Sternen bearbeitet sind.",
+     "Vergleiche mit dem Nachbarkind.",
+     "Blatt „So sehe ich es schnell“"
+    ]
+   },
+   {
+    "phase": "Ergebnissicherung",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Hängt zwei Felder untereinander: 6 und 16. Fragt: „Was ist gleich? Was ist anders?“ und danach: „Du kennst die 6 schon. Wie hilft dir das bei 16?“\nMarkiert die volle Zehnerreihe farbig.",
+    "kinder": "Vergleichen die beiden Bilder: „Die 6 ist in beiden. Bei 16 ist oben alles voll.“\nFormulieren: „16 ist ein Zehner und noch 6.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "zwei große Zwanzigerfelder an der Tafel mit 6 und 16 Plättchen"
+     }
+    ],
+    "kommentar": "Das Zahlenpaar verdichtet die Stunde auf eine Einsicht: Ab 11 steckt ein voller Zehner in der Zahl, und den Rest sieht man wie bei den kleinen Zahlen."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     2,
+     4
+    ],
+    "lehrer": "Zeigt am großen Feld kurz 15, dann 9, dann 19: „Flüstert die Zahl erst auf mein Zeichen eurem Nachbarkind ins Ohr.“\nFragt: „Welcher Trick hat dir beim Sehen geholfen?“\nDaumenprobe: „Ich kann eine Zahl sehen, ohne alle Plättchen zu zählen.“",
+    "kinder": "Flüstern die Zahlen zum Blitzblick und erklären ihren Trick, zum Beispiel „Bei 19 fehlt nur einer bis 20“.\nSchätzen sich mit dem Daumen ein.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "großes Zwanzigerfeld mit Plättchen und Tuch"
+     }
+    ],
+    "kommentar": "Die Blitzrunde zeigt sofort, wer die Struktur nutzt und wer noch zählt. Die 19 lädt zu einem neuen Blick ein: vom vollen Feld aus denken."
+   }
+  ],
+  "material": "Für die Mitte: großes Zwanzigerfeld, 20 große Plättchen, Tuch\nJe Paar: Zwanzigerfeld, 20 Plättchen, Zahlenkarten 5 bis 20 (Blatt „Blitzblick-Karten“ ausschneiden), ein Heft als Sichtschutz\nJe Kind: Blatt „So sehe ich es schnell“, Buntstift\nFür die Tafel: zwei große Zwanzigerfelder mit 6 und 16, Magnetplättchen, Timer",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine Fertigkeit steht im Mittelpunkt: Anzahlen mit Hilfe von Fünfer und Zehner auf den zweiten Blick sehen. Rechnen und Zerlegen folgen in anderen Stunden.\n– Die Kinder sprechen über ihren Blick, denn so wird die genutzte Struktur für andere hörbar.\n\nDifferenzierung\n– Basis: Karten 5 bis 10, längere Blickzeit, Satzmuster, Aufgaben mit einem Stern.\n– Erweitert: Karten bis 20, kurzer Blick, zwei Sichtweisen erklären, Aufgabe mit drei Sternen.\n– Sprache: Wortkarten Zehner, Fünfer, noch dazu mit Bild des Feldes an der Tafel.\n– Kinder, die noch nicht sicher zählen, legen zuerst bis 10.\n\nWenn die Zeit knapp wird\n– Auf dem Blatt reichen die Felder mit einem Stern, die Sicherung zu 6 und 16 bleibt.",
+  "sachanalyse": "Anzahlen auf einen Blick\n– Auf einen Blick werden Anzahlen beim Schulanfang in der Regel nur bis 4 oder 5 erkannt, das heißt simultane Zahlauffassung [[pkarsv 22]]\n– Größere Anzahlen lassen sich quasi-simultan bestimmen: Man gliedert die Menge in Untergruppen und setzt sie gedanklich wieder zusammen [[pkarsv 22]]\n– Material mit Fünfern und Zehnern erleichtert dieses Erfassen [[pkarsv 22]]\n– Wer Anzahlen gut in Gruppen bestimmt, kann später leichter, schneller und sicherer rechnen [[pkarsv 22]]\n– Am Zwanzigerfeld hilft das Versprachlichen, kurz Gesehenes im Kopf nachzubauen, etwa „Ich habe eine volle Reihe gesehen“ [[pkazwf pkazwf:1]]\nDarstellungen und Zahlaspekte\n– Kinder erfassen Zahlen als Anzahlen (kardinal) und als Positionen in einer Reihe (ordinal) [[pkabk 5]]\n– Flächige Darstellungen bis 20 sind Zehner- und Zwanzigerfeld, sie sollten nicht durchnummeriert sein [[pkabk 5]]\n– Zahlen zeigen sich in Handlungen, Bildern, Sprache und Symbolen, die immer wieder wechselseitig zu vernetzen sind [[pkarsv 20]]\n– Beim Darstellen der 17 sollen die Plättchen nicht nur einzeln nacheinander gelegt werden [[pkarsv 50–51]]\nZählen als Grundlage\n– Zählkompetenz umfasst die Zahlwortreihe und das Abzählen von Mengen [[pkazlh 1]]\n– Beim Abzählen erhält jedes Element genau ein Zahlwort, das letzte nennt die Gesamtanzahl [[pkazlh 1]]",
+  "lernvoraussetzungen": "Die Kinder können im Zahlenraum bis 10 sicher abzählen und die Zahlen bis 20 lesen. Das Zwanzigerfeld haben sie schon gesehen. Anzahlen mit Hilfe seiner Struktur ohne Zählen zu bestimmen, ist neu oder noch unsicher.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Zahlen bis 20 lesen und eine Menge bis 20 abzählen",
+     "kb": "sach",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "die Fünf als Hand und die Zehn als volle Reihe wiedererkennen",
+     "kb": "sach",
+     "tz": [
+      1,
+      4
+     ]
+    },
+    {
+     "t": "zu zweit abwechselnd spielen und warten",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Manche Kinder zählen weiter jedes Plättchen einzeln und sind beim kurzen Blick unsicher."
+    },
+    {
+     "t": "Manche Kinder ordnen beim Zählen einem Plättchen nicht genau ein Zahlwort zu.",
+     "b": [
+      "pkazdh",
+      "3"
+     ]
+    }
+   ],
+   "kons": [
+    {
+     "t": "Kartenstapel 5 bis 10 und längere Blickzeit für unsichere Paare",
+     "art": "diff"
+    },
+    {
+     "t": "Sternaufgabe mit 6 und 16 für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Satzmuster „Ich sehe … und noch …“ sichtbar aufhängen",
+     "art": "sprache"
+    },
+    {
+     "t": "Zahlenkarten vorher ausschneiden und je Paar in eine Dose legen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann am Zwanzigerfeld mit Fünfer- und Zehnerstruktur richtig und ohne einzelnes Abzählen Anzahlen bis 20 bestimmen.",
+   "Der Schüler kann mit den Wörtern „Zehner“, „Fünfer“ und „noch dazu“ nachvollziehbar den eigenen Blick auf eine Anzahl beschreiben.",
+   "Der Schüler kann mit Plättchen und durch Ausmalen gut überschaubar eine vorgegebene Zahl im Zwanzigerfeld darstellen.",
+   "Der Schüler kann am Beispiel der Anzahlen 6 und 16 mit eigenen Worten begründen, warum man 16 schnell sieht, wenn man 6 schon kennt."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "So sehe ich es schnell",
+   "s": {
+    "titel": "So sehe ich es schnell",
+    "groesse": 16
+   },
+   "bs": [
+    {
+     "anw": "Wie viele sind es? Schreibe die Zahl.",
+     "feld": "20",
+     "n": 4,
+     "modus": "anzahl",
+     "zahl": 7,
+     "ordnung": "geordnet",
+     "fast": false,
+     "frage": false,
+     "fz": 2,
+     "typ": "zwanzigerfeld",
+     "niveau": 1,
+     "items": [
+      {
+       "v": 5
+      },
+      {
+       "v": 9
+      },
+      {
+       "v": 10
+      },
+      {
+       "v": 13
+      }
+     ]
+    },
+    {
+     "anw": "Wie viele sind es? Schreibe die Zahl.",
+     "feld": "20",
+     "n": 4,
+     "modus": "anzahl",
+     "zahl": 7,
+     "ordnung": "geordnet",
+     "fast": false,
+     "frage": false,
+     "fz": 2,
+     "typ": "zwanzigerfeld",
+     "niveau": 2,
+     "items": [
+      {
+       "v": 15
+      },
+      {
+       "v": 17
+      },
+      {
+       "v": 19
+      },
+      {
+       "v": 20
+      }
+     ]
+    },
+    {
+     "anw": "Male die Plättchen.",
+     "feld": "20",
+     "n": 4,
+     "modus": "malen",
+     "zahl": 7,
+     "ordnung": "geordnet",
+     "fast": false,
+     "frage": false,
+     "fz": 2,
+     "typ": "zwanzigerfeld",
+     "niveau": 2,
+     "items": [
+      {
+       "v": 7
+      },
+      {
+       "v": 12
+      }
+     ]
+    },
+    {
+     "anw": "Male beide Zahlen.",
+     "feld": "20",
+     "n": 4,
+     "modus": "malen",
+     "zahl": 7,
+     "ordnung": "geordnet",
+     "fast": false,
+     "frage": false,
+     "fz": 2,
+     "typ": "zwanzigerfeld",
+     "niveau": 3,
+     "items": [
+      {
+       "v": 6
+      },
+      {
+       "v": 16
+      }
+     ]
+    },
+    {
+     "anw": "Was ist bei 6 und 16 gleich?",
+     "loesung": "Bei beiden sehe ich 6 Plättchen. Bei 16 ist noch ein Zehner dabei.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "1",
+     "typ": "aufgabe"
+    },
+    {
+     "text": "So gut war mein Blitzblick:",
+     "art": "smileys",
+     "typ": "selbst"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Zahlenkarten für den Blitzblick",
+   "s": {
+    "titel": "Blitzblick-Karten",
+    "groesse": 16,
+    "kopf": {
+     "name": false,
+     "datum": false,
+     "klasse": false,
+     "nr": false
+    },
+    "seitenzahl": false
+   },
+   "bs": [
+    {
+     "titel": "So geht es",
+     "text": "Ziehe eine Karte. Lege die Zahl verdeckt.\nZeige sie kurz. Was sieht dein Partner?",
+     "stil": "tipp",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "woerter": "5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20",
+     "art": "karte",
+     "proZeile": 4,
+     "artikel": false,
+     "groesse": 4,
+     "typ": "wortkarten"
+    }
+   ]
+  }
+ ]
+}

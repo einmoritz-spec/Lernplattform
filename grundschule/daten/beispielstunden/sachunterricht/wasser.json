@@ -1,0 +1,524 @@
+{
+ "thema": "sachunterricht/wasser",
+ "titel": "Wo ist das Wasser hin? Wir bauen ein Modell vom Wasserkreislauf",
+ "kurz": "Die Kinder sehen Wasser verschwinden, bauen den Kreislauf in der Schüssel nach und überarbeiten ihr eigenes Modell.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "den Kreislauf des Wassers in der Natur modellieren",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-8",
+    "t": "den Kreislauf des Wassers in der Natur modellieren"
+   }
+  },
+  "kinderziel": "Heute zeigen wir in einem Modell, wohin das Wasser geht und wie es wiederkommt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "im ersten Feld des Modellbogens",
+     "mass": "nach eigener Vorstellung",
+     "inhalt": "den Weg des Wassers",
+     "op": "darstellen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit fünf Bildkarten (Sonne, Wolke, Regen, Boden, Meer) als Zeichenhilfe",
+     "erw": "mit Pfeilen und einem Erklärsatz an jedem Pfeil"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "anhand des Versuchs mit Schüssel, Folie und Eiswürfeln",
+     "mass": "mit den Wörtern „verdunsten“ und „kondensieren“",
+     "inhalt": "die Entstehung der Tropfen unter der Folie",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den Satzanfängen „Ich sehe …“ und „Die Tropfen hängen …“",
+     "erw": "mit einer Erklärung, warum die Tropfen an der kalten Stelle entstehen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Hilfe der Beobachtungen aus dem Versuch",
+     "mass": "fachlich richtig",
+     "inhalt": "sein erstes Modell zu einem Kreislaufmodell",
+     "op": "überarbeiten"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "III",
+    "quelle": {
+     "id": "th26-s-8",
+     "t": "den Kreislauf des Wassers in der Natur modellieren"
+    },
+    "diff": {
+     "an": true,
+     "basis": "mit Pfeilkarten und Wortkarten zum Auflegen vor dem Zeichnen",
+     "erw": "mit dem Weg des Wassers durch den Boden ins Grundwasser und wieder zurück"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "anhand der Prüfliste",
+     "mass": "mit Begründung",
+     "inhalt": "das Modell des Nachbarkindes",
+     "op": "prüfen"
+    },
+    "th": [
+     "selbst",
+     "sozial"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit zwei Fragen: Sind Pfeile da? Stehen Wörter dabei?",
+     "erw": "mit allen fünf Prüfsätzen und einem Verbesserungsvorschlag"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Kreislaufbild",
+     "mass": "mit Fachwörtern",
+     "inhalt": "den Weg eines Wassertropfens",
+     "op": "erklären"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Wortspeicher und dem Finger auf den Pfeilen",
+     "erw": "mit zwei verschiedenen Wegen, über das Meer und durch den Boden"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [],
+    "lehrer": "Wischt vor allen Augen einen großen nassen Streifen an die Tafel und umrandet ihn mit Kreide. Wartet schweigend.\nFragt nach einigen Minuten am schrumpfenden Fleck: „Wo ist das Wasser hin?“\nSammelt Antworten ohne Wertung an der Tafel und ergänzt die zweite Frage: „Kommt es wieder?“",
+    "kinder": "Beobachten, wie der nasse Fleck kleiner wird.\nÄußern Vermutungen, zum Beispiel „Die Tafel hat es aufgesaugt“, „Die Sonne hat es geholt“ oder „Es ist verdunstet“.\nÜberlegen, ob das Wasser zurückkommen kann, und nennen den Regen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel, Schwamm und Kreide"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel für die Sammlung der Vermutungen"
+     }
+    ],
+    "kommentar": "Der schrumpfende Fleck ist ein echtes Phänomen, das jedes Kind sofort prüfen kann. Die Vermutungen bleiben stehen, denn sie sind der Ausgangspunkt für das erste Modell."
+   },
+   {
+    "phase": "Erstes Modell",
+    "min": 10,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Think-Pair-Share",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Teilt den Modellbogen aus und erklärt: „Ein Modell zeigt, wie du dir etwas vorstellst. Es darf noch falsch sein.“\nBittet, nur das erste Feld zu bearbeiten.\nGeht herum und fragt: „Was passiert zwischen dem Boden und der Wolke?“",
+    "kinder": "Zeichnen allein, wie Regen entsteht und was mit dem Wasser geschieht.\nZeigen ihr Bild dem Nachbarkind und erzählen dazu.\nMarkieren mit einem Fragezeichen die Stelle, bei der sie unsicher sind.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Das erste Bild macht Vorstellungen sichtbar, bevor die Fachwörter fallen. Das Fragezeichen zeigt den Kindern selbst, was der Versuch klären soll.",
+    "auftrag": [
+     "6 Minuten zeichnen, 2 Minuten erzählen",
+     "Zeichne ins erste Feld, wie du dir den Weg des Wassers vorstellst.",
+     "Zuerst allein, dann mit dem Nachbarkind",
+     "Bildkarten am Lehrertisch",
+     "Fertig, wenn dein Bild Pfeile hat und du es erzählen kannst.",
+     "Das Nachbarkind fragt: „Wohin geht der Pfeil?“",
+     "Modellbogen, Feld 1"
+    ]
+   },
+   {
+    "phase": "Erarbeitung: Versuch",
+    "min": 20,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch",
+     "Beobachten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Gießt selbst in jede Schüssel wenig warmes, nicht kochendes Wasser. Lässt die Gruppen Frischhaltefolie spannen und Eiswürfel darauflegen.\nFragt vorher: „Was wird unter der Folie passieren?“\nBeobachtet und fragt: „Wo genau siehst du Tropfen? Woher kommen sie?“\nWeist darauf hin, dass der Wasserdampf selbst unsichtbar ist.",
+    "kinder": "Vermuten in der Gruppe, spannen die Folie und legen die Eiswürfel auf.\nBeobachten, wie die Folie beschlägt und sich unter den Eiswürfeln Tropfen bilden, die herunterfallen.\nSchreiben ihre Beobachtung auf das zweite Blatt.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe: tiefe Schüssel, warmes Wasser, Frischhaltefolie, Gummiband, Eiswürfel, Handtuch"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Der Versuch zeigt im Kleinen Verdunsten, Kondensieren und Niederschlag nacheinander am selben Wasser. Dass man den Wasserdampf nicht sieht, ist die wichtigste und schwierigste Stelle.",
+    "auftrag": [
+     "20 Minuten",
+     "Vermutet, baut den Versuch auf und schreibt eure Beobachtung auf.",
+     "In der Gruppe mit Aufgaben für Folie, Eis, Zeit und Protokoll",
+     "Versuchsbild an der Tafel, Satzanfänge",
+     "Fertig, wenn jede Person die Beobachtung aufgeschrieben hat.",
+     "Vergleicht eure Sätze in der Gruppe.",
+     "Versuch „Wasserkreislauf im Glas“ und Aufgabe 1 auf dem Blatt „Der Weg des Wassers“"
+    ]
+   },
+   {
+    "phase": "Bewegungspause",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Bewegungspause",
+     "Lernspiel"
+    ],
+    "tz": [],
+    "lehrer": "Leitet das Wasserkreislauf-Spiel an: „Ihr seid jetzt Wassertropfen. Sonne scheint: Ihr steigt auf. Es wird kalt: Ihr rückt zu Wolken zusammen. Es regnet: Ihr sinkt zu Boden.“",
+    "kinder": "Spielen mit dem Körper das Aufsteigen, Zusammenrücken und Herabfallen und versickern am Ende langsam in die Hocke.",
+    "medien": [
+     {
+      "typ": "thema",
+      "ref": "sachunterricht/wasser?abschnitt=spiele",
+      "name": "Wasserkreislauf-Spiel aus dem Thema"
+     }
+    ],
+    "kommentar": "Die Pause bewegt und wiederholt zugleich die Abfolge, die die Kinder gleich in ihr Modell einzeichnen."
+   },
+   {
+    "phase": "Modell überarbeiten",
+    "min": 17,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Liest die Prüfliste vor und erklärt: „Ein gutes Modell zeigt auch, was man nicht sehen kann.“\nBittet, das zweite Feld zu zeichnen. Gibt schwächeren Kindern Pfeil- und Wortkarten zum Auflegen.\nFragt Schnelle: „Regnet alles Wasser wieder in den Bach? Wo bleibt der Rest?“",
+    "kinder": "Zeichnen ihr neues Modell mit Pfeilen und Wörtern.\nPrüfen dann mit der Liste das Modell des Nachbarkindes und geben einen Tipp.\nVerbessern mindestens eine Stelle.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Pfeilkarten und Wortkarten (verdunsten, kondensieren, Wolke, Regen, versickern, Grundwasser, Meer)"
+     }
+    ],
+    "kommentar": "Das Überarbeiten ist der Kern der Stunde: Die Kinder vergleichen ihr Anfangsbild mit dem, was sie gesehen haben, und erleben, dass Modelle verändert werden dürfen [[lange14 17–20]].",
+    "auftrag": [
+     "12 Minuten zeichnen, 5 Minuten prüfen",
+     "Zeichne dein neues Modell und prüfe das Modell deines Partners.",
+     "Allein, dann zu zweit",
+     "Prüfliste auf dem Bogen, Pfeil- und Wortkarten",
+     "Fertig, wenn alle fünf Sätze geprüft sind und eine Stelle verbessert ist.",
+     "Dein Partner kreuzt an und gibt einen Tipp.",
+     "Modellbogen, Feld 2 mit Prüfliste"
+    ]
+   },
+   {
+    "phase": "Sicherung und Übung",
+    "min": 22,
+    "soz": [
+     "kl",
+     "ea"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Tafelbild entwickeln",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     3,
+     5
+    ],
+    "lehrer": "Lässt drei unterschiedliche Modelle zeigen und fragt: „Was zeigt dieses Modell gut? Was fehlt?“\nEntwickelt daraus ein gemeinsames Klassenmodell an der Tafel mit Sonne, Wolke, Regen, Boden, Grundwasser, Fluss und Meer und verbindet es zu einem Kreis.\nLässt danach den Kreislauf auf dem Blatt beschriften und eine Sternaufgabe wählen.",
+    "kinder": "Erklären ihre Modelle und ergänzen die anderen.\nLegen am Tafelbild die Wortkarten an die richtige Stelle.\nBeschriften den Kreislauf und lösen eine Aufgabe mit Stern.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "Klassenmodell an der Tafel mit Wortkarten"
+     }
+    ],
+    "kommentar": "Aus mehreren Kindermodellen entsteht ein gemeinsames. So wird sichtbar, dass das Grundwasser oft vergessen wird [[langesch16 32–33]] und dass viele Wege gleichzeitig laufen.",
+    "auftrag": [
+     "10 Minuten am Blatt",
+     "Beschrifte den Kreislauf und löse eine Aufgabe mit Stern.",
+     "Allein, Nachfragen beim Nachbarkind",
+     "Wortspeicher auf dem Blatt, Klassenmodell an der Tafel",
+     "Fertig, wenn alle fünf Kästchen beschriftet sind und eine Sternaufgabe gelöst ist.",
+     "Vergleiche mit dem Klassenmodell.",
+     "Blatt „Der Weg des Wassers“, Aufgabe 2 und eine der Sternaufgaben 3 bis 5"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     5
+    ],
+    "lehrer": "Zeigt wieder auf die Tafel, auf der der Fleck verschwunden ist: „Wo ist das Wasser jetzt, und kommt es wieder?“\nBittet um eine Daumenprobe: „Ich kann den Weg eines Tropfens erklären.“\nStreicht oder bestätigt gemeinsam die Vermutungen vom Anfang und nennt als Ausblick: Wie kommt Wasser in den Wasserhahn?",
+    "kinder": "Beantworten die Fragen mit dem Modell, zum Beispiel „Es ist als Wasserdampf in der Luft und kommt als Regen wieder“.\nSchätzen sich ein.\nNennen, was sie an ihrem Modell geändert haben.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Vermutungen vom Anfang, Klassenmodell"
+     }
+    ],
+    "kommentar": "Die Rückkehr zum verschwundenen Fleck schließt den Kreis. Die Änderung am eigenen Modell macht den Lernzuwachs für jedes Kind greifbar."
+   }
+  ],
+  "material": "Für jede Tischgruppe: tiefe Schüssel, warmes (nicht kochendes) Wasser, Frischhaltefolie, Gummiband, Eiswürfel, Handtuch\nFür die Tafel: Schwamm, Kreide, Streifen mit den Satzanfängen „Ich sehe …“ und „Die Tropfen hängen …“, Wortkarten (verdunsten, kondensieren, Wolke, Regen, versickern, Grundwasser, Fluss, Meer), Pfeilkarten und fünf Bildkarten (Sonne, Wolke, Regen, Boden, Meer)\nFür die Lehrkraft: Wasserkocher oder warmes Leitungswasser, Timer\nBlätter: Modellbogen „Mein Modell“ und „Der Weg des Wassers“ je Kind\nVorher ausprobieren: Wie warm das Wasser sein muss, damit die Folie in wenigen Minuten beschlägt.",
+  "notizen": "Didaktischer Schwerpunkt\n– Das Kind arbeitet an seiner eigenen Vorstellung: erst zeichnen, dann Versuch, dann überarbeiten [[lange14 17–20]].\n– Das Wort „Dampf“ wird sauber verwendet: Wasserdampf sieht man nicht [[langesch17 29]].\n– Zustandsformen werden vorausgesetzt und hier angewendet; Trinkwasser und Wassersparen folgen in eigenen Stunden.\n\nDifferenzierung\n– Basis: Bildkarten, Pfeil- und Wortkarten zum Auflegen, Satzanfänge, Aufgabe mit einem Stern.\n– Erweitert: Erklärsätze an den Pfeilen, Grundwasser, zweiter Weg des Tropfens, Aufgaben mit zwei und drei Sternen.\n– Sprache: Die Fachwörter hängen mit kleinem Bild an der Tafel.\n\nSicherheit\n– Nur die Lehrkraft gießt warmes Wasser ein, kein kochendes Wasser auf den Tischen.\n– Wasser auf dem Boden sofort aufwischen, Rutschgefahr.\n\nWenn die Zeit knapp wird\n– In der Sicherung nur zwei Modelle zeigen; die Sternaufgabe wird zur Hausaufgabe.",
+  "sachanalyse": "Wasser in drei Zuständen\n– Wasser kommt fest als Eis, flüssig als Wasser und gasförmig als Wasserdampf in der Luft vor [[tpw 8]]\n– Wasserdampf ist unsichtbar; der „Dampf“ über dem Kochtopf besteht schon wieder aus feinen flüssigen Tröpfchen [[langesch17 29]]\n– Trifft Wasserdampf auf etwas Kaltes, wird er wieder flüssig, darum beschlagen eine kalte Dose oder die Brille [[langesch17 32–34]]\n– Wie schnell Wasser verdunstet, hängt auch von der Feuchte der Luft und der Größe der Wasseroberfläche ab [[langesch17 28]]\nWege im Kreislauf\n– Der größere Teil des Wassers verdunstet vom Meer, und auch der meiste Niederschlag fällt wieder ins Meer [[langesch16 30]]\n– Die Sonne liefert die Energie zum Verdunsten, durch die Schwerkraft fällt, fließt und versickert das Wasser [[langesch16 31]]\n– Ein Teil des Wassers nimmt sehr lange nicht am Kreislauf teil, zum Beispiel das Wasser in Gletschern [[langesch16 31]]\n– Steigende Luft kühlt ab, der Wasserdampf kondensiert zu Wolken, Nebel oder Tau [[tpw 5–6]]\n– Wolkentröpfchen fallen erst als Niederschlag, wenn sie so groß und schwer sind, dass der Aufwind sie nicht mehr trägt [[spektns]]\nVom Regen zum Grundwasser\n– Regen versickert oder fließt ab; versiegelte Flächen und tonreiche Böden lassen wenig Wasser hinein [[langesch16 31]]\n– Grundwasser füllt die Poren im Untergrund vollständig aus und tritt als Quelle aus oder fließt in Flüsse [[langesch16 31–32]]\n– Menschen greifen in den Kreislauf ein: Auf versiegelten Flächen versickert weniger und mehr fließt ab [[langesch16 32]]\n– Rund 70 % unseres Trinkwassers sind Grund- und Quellwasser [[ubatw 8–9]]",
+  "lernvoraussetzungen": "Die Kinder kennen Eis, Wasser und Wasserdampf als Zustände aus früheren Stunden oder dem Alltag und haben Pfützen trocknen sehen. Einfache Versuche in der Gruppe sind ihnen vertraut. Ein Modell selbst zu zeichnen und zu verändern, ist für viele neu und wird angeleitet.",
+  "lv": {
+   "vw": [
+    {
+     "t": "die Zustände fest, flüssig und gasförmig an Beispielen nennen",
+     "kb": "sach",
+     "tz": [
+      2,
+      5
+     ]
+    },
+    {
+     "t": "eine eigene Vorstellung mit Zeichnung und Pfeilen darstellen",
+     "kb": "methode",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "in der Gruppe Aufgaben verteilen und Versuchsschritte einhalten",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "eine Rückmeldung freundlich und sachlich geben",
+     "kb": "selbst",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Jemand holt das Wasser weg, zum Beispiel die Sonne, ohne dass sich sein Zustand ändert.",
+     "b": [
+      "langesch17",
+      "30"
+     ]
+    },
+    {
+     "t": "Wolken sind Behälter, die sich öffnen, oder es regnet, wenn die Wolke schwarz ist.",
+     "b": [
+      "schubert18",
+      "146"
+     ]
+    },
+    {
+     "t": "Zum Kreislauf gehören nur Verdunsten und Regen, das Grundwasser fehlt.",
+     "b": [
+      "langesch16",
+      "32–33"
+     ]
+    },
+    {
+     "t": "Die Tropfen unter der Folie kommen aus den Eiswürfeln."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Bildkarten, Pfeil- und Wortkarten für das Modell bereitlegen",
+     "art": "diff"
+    },
+    {
+     "t": "Sternaufgaben mit Grundwasser und zweitem Weg für schnelle Kinder anbieten",
+     "art": "diff"
+    },
+    {
+     "t": "Fachwörter mit Bild sichtbar aufhängen und beim Sprechen darauf zeigen",
+     "art": "sprache"
+    },
+    {
+     "t": "Versuch vorher erproben und Handtücher bereitlegen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann im ersten Feld des Modellbogens nach eigener Vorstellung den Weg des Wassers darstellen.",
+   "Der Schüler kann anhand des Versuchs mit Schüssel, Folie und Eiswürfeln mit den Wörtern „verdunsten“ und „kondensieren“ die Entstehung der Tropfen unter der Folie beschreiben.",
+   "Der Schüler kann mit Hilfe der Beobachtungen aus dem Versuch fachlich richtig sein erstes Modell zu einem Kreislaufmodell überarbeiten.",
+   "Der Schüler kann anhand der Prüfliste mit Begründung das Modell des Nachbarkindes prüfen.",
+   "Der Schüler kann am Kreislaufbild mit Fachwörtern den Weg eines Wassertropfens erklären."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Mein Modell vom Regen",
+   "s": {
+    "titel": "Mein Modell vom Wasser",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "anw": "",
+     "sym": [],
+     "thema": "regen",
+     "frage": "Wohin geht das Wasser beim Wäschetrocknen?",
+     "pruefen": true,
+     "typ": "modellblatt"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Der Weg des Wassers",
+   "s": {
+    "titel": "Der Weg des Wassers",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "anw": "Was siehst du unter der Folie? Schreibe auf.",
+     "loesung": "Die Folie beschlägt. Unter den Eiswürfeln hängen Tropfen, die wieder nach unten fallen.",
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Beschrifte den Kreislauf.",
+     "vorlage": "wasser",
+     "modus": "beschriften",
+     "wortspeicher": true,
+     "mitte": true,
+     "farbig": true,
+     "farbe": "blau",
+     "mix": [],
+     "lin": "4",
+     "typ": "kreislauf",
+     "titelText": "Wasser"
+    },
+    {
+     "anw": "Das Wasser im Versuch verdunstet. Wo ist es dann?",
+     "loesung": "Es ist als unsichtbarer Wasserdampf in der Luft unter der Folie.",
+     "niveau": 1,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Warum bilden sich die Tropfen unter den Eiswürfeln?",
+     "loesung": "Dort ist die Folie kalt. Der Wasserdampf kühlt ab und wird wieder flüssig.",
+     "niveau": 2,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Ein Regentropfen fällt auf eine Wiese. Beschreibe zwei Wege, die er nehmen kann.",
+     "loesung": "Zum Beispiel: Er verdunstet wieder. Oder er versickert, wird Grundwasser und fließt über eine Quelle in den Bach.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

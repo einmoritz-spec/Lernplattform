@@ -1,0 +1,405 @@
+{
+ "thema": "sachunterricht/zaehne",
+ "titel": "Praxis Backenzahn: Heute untersucht ihr und gebt Putz-Tipps",
+ "kurz": "Als Zahnarztteam finden die Kinder heraus, was den Zahn angreift, üben KAI am Eierkarton und malen ein Putz-Rezept.",
+ "klasse": "1",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Die Bedeutung der Zahnpflege für gesunde Zähne erklären und das Putzen nach KAI einüben",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "selbst"
+   ],
+   "quelle": {
+    "id": "th26-s-5",
+    "t": "die Bedeutung der Körperhygiene für die Gesunderhaltung erklären."
+   }
+  },
+  "kinderziel": "Heute findest du heraus, wie deine Zähne gesund bleiben.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit den vier Bildkarten",
+     "mass": "in der richtigen Reihenfolge",
+     "op": "erklären",
+     "inhalt": "in eigenen Worten",
+     "nach": "wie aus Belag und Zucker Säure wird, die den Zahn angreift"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Legen der Karten und Nennen der Wörter",
+     "erw": "in ganzen Sätzen und mit dem Tipp, was man an welcher Stelle tun kann"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Eierkarton-Gebiss",
+     "mass": "vollständig",
+     "inhalt": "die Putzschritte Kauflächen, Außenflächen und Innenflächen",
+     "op": "ausführen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "nach der Bildfolge K, A, I",
+     "erw": "ohne Karte und mit dem Zeigen derselben Fläche im eigenen Mund"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "zu drei Fällen aus der Praxis",
+     "mass": "mit einem passenden Tipp",
+     "inhalt": "einen Rat für gesunde Zähne",
+     "op": "geben"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit Hilfe der Tipp-Karten",
+     "erw": "mit der Warum-Karte und einer Begründung mit der Säure"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "auf dem eigenen Putz-Rezept",
+     "mass": "in Bildern",
+     "inhalt": "die Reihenfolge beim Putzen und einen Tipp",
+     "op": "darstellen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den Karten K, A, I zum Abschauen",
+     "erw": "aus dem Gedächtnis und mit einem gezeichneten Warum zum Tipp"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Erzählen",
+     "Brainstorming"
+    ],
+    "tz": [],
+    "lehrer": "Lässt die Handpuppe Fredi mit einem Tuch um die Backe auftreten und erzählt „Fredi hat Zahnweh“ (Text in den Notizen).\nFragt: „Warum tut Fredi der Zahn weh? Was meinst du?“ Malt zu jeder Vermutung ein kleines Bild an die Tafel.\nSagt: „Heute seid ihr die Praxis Backenzahn. Ihr findet heraus, was passiert ist, übt das Putzen und gebt Fredi Tipps.“",
+    "kinder": "Hören zu und schauen auf Fredi.\nVermuten etwa: „Zu viel Süßes.“ „Nicht geputzt.“ „Ein Loch.“\nSprechen nach: „Praxis Backenzahn“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Handpuppe Fredi mit Tuch"
+     }
+    ],
+    "kommentar": "Über eine Figur sprechen Kinder leichter als über eigene Zahnschmerzen oder Angst vor dem Zahnarzt."
+   },
+   {
+    "phase": "Was greift den Zahn an?",
+    "min": 12,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Tafelbild entwickeln",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zeichnet einen großen Zahn. Klebt nacheinander die Bildkarten dazu: Belag (gelbe Punkte), Bonbon (Zucker), Tropfen (Säure), Loch.\nErzählt dazu: „Auf dem Zahn liegt Belag. Darin leben winzige Bakterien. Kommt Zucker dazu, machen sie Säure. Die Säure greift den Zahn an.“\nLässt die Kinder die Karten mit dem Partnerkind nachlegen und erzählen.\nFragt: „Was kannst du gegen den Belag tun? Was gegen den Zucker?“",
+    "kinder": "Sehen zu.\nErzählen die Reihe nach: „Belag, Zucker, Säure, der Zahn wird angegriffen.“\nLegen die vier Karten in Paaren in die richtige Folge.\nAntworten: „Putzen.“ „Nicht dauernd Süßes essen.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "großer Zahn an der Tafel, 4 große Bildkarten, je Paar 4 kleine Bildkarten"
+     }
+    ],
+    "kommentar": "Die Säure ist unsichtbar. Eine feste Bildreihe macht aus „Süßes ist schlecht“ eine Erklärung, die Erstklässler nacherzählen können."
+   },
+   {
+    "phase": "KAI vormachen",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vormachen",
+     "Beobachten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Stellt einen umgedrehten Eierkarton als Gebiss in die Mitte und drückt Knete als Belag auf die Höcker und dazwischen.\nPutzt mit den Karten K, A, I: „Kauflächen: kurz hin und her. Außen: Zähne aufeinander, Kreise von der Mitte nach außen. Innen: kleine Kreise von Rot nach Weiß.“\nZeigt am eigenen Mund: „Rot ist das Zahnfleisch, weiß der Zahn.“\nFragt: „Wo ist noch Belag?“ und lässt die Kinder in der Luft mitputzen.",
+    "kinder": "Benennen die Flächen am Modell.\nSprechen mit: „K wie Kauflächen, A wie außen, I wie innen.“\nZeigen mit dem Finger Zahnfleisch und Zahn an sich.\nEntdecken Reste zwischen den Höckern und putzen in der Luft.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Eierkarton, Knete, 1 Zahnbürste nur für das Modell, 3 große Karten K, A, I"
+     }
+    ],
+    "kommentar": "Am Modell sehen alle gleichzeitig, welche Fläche gemeint ist. Die drei Buchstaben geben die Reihenfolge, die man beim Putzen im Kopf behalten kann."
+   },
+   {
+    "phase": "Praxis: Putzen üben",
+    "min": 18,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Rollenspiel",
+     "Vormachen"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Bildet 8 Dreiergruppen. Verteilt je Gruppe Modell, Modellbürste, 3 Rollenschilder und 3 Handspiegel.\nErklärt die Rollen: Zahnärztin putzt am Modell und sagt die Fläche, Assistenz hält Modell und Karte, Patient sucht die Fläche im eigenen Mund.\nStellt 3 Runden zu 4 Minuten ein, danach tauschen die Schilder.\nGeht herum und fragt: „Welche Fläche putzt du gerade?“ „Zeig sie bei dir.“",
+    "kinder": "Hängen ihr Schild um.\nZahnärztin: putzt K, dann A, dann I und sagt den Namen. Assistenz: zeigt die passende Karte und drückt neue Knete an. Patient: schaut in seinen Spiegel und tippt auf die Fläche.\nTauschen dreimal, jedes Kind hat jede Rolle.\nWer früher fertig ist, zählt die Höcker am Modell und sucht versteckte Reste.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe Eierkarton, Knete, Modellbürste, Karten K A I, 3 Rollenschilder, 3 Handspiegel"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Jedes Kind tut in jeder Runde etwas. Geputzt wird nur am Modell, in den eigenen Mund wird nur geschaut; so bleibt es hygienisch.",
+    "auftrag": [
+     "3 Runden zu 4 Minuten",
+     "Putzt das Modell in der Reihenfolge K, A, I und zeigt die Flächen bei euch.",
+     "Zu dritt mit den Rollen Zahnärztin, Assistenz, Patient",
+     "Karten K A I mit Bildern",
+     "Fertig, wenn jedes Kind einmal geputzt hat.",
+     "Die Assistenz prüft: Alle drei Flächen dran und kein Belag mehr?",
+     "Modell-Putzen"
+    ]
+   },
+   {
+    "phase": "Bewegungspause",
+    "min": 4,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [],
+    "lehrer": "Ruft „Kauflächen“ (Arme hin und her), „Außen“ (große Kreise), „Innen“ (kleine Kreise), wechselt immer schneller und schließt langsam.",
+    "kinder": "Bewegen die Arme passend.",
+    "medien": [],
+    "kommentar": "Die Reihenfolge wandert in den ganzen Körper."
+   },
+   {
+    "phase": "Praxis: Drei Fälle beraten",
+    "min": 14,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Rollenspiel",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Liest die Fälle vor (Notizen). Jede Gruppe legt das Fallbild vor sich. Pro Fall 3 Minuten.\nSagt: „Zahnärztin sagt einen Rat, Assistenz sucht die Tipp-Karte, Patient sagt: Das mache ich.“ Nach jedem Fall rücken die Rollen weiter.\nFragt zu Fall 2: „Warum ist Wasser besser als Limo den ganzen Tag?“\nSammelt je Fall einen Rat im Plenum ein.",
+    "kinder": "Hören den Fall und legen das Bild hin.\nRaten: „Vor dem Schlafen kein Bonbon und noch putzen.“ „Zum Durst Wasser.“ „Auch innen und oben putzen.“\nBegründen mit der Säure: „Sonst bleibt der Zucker auf dem Belag.“\nEine Gruppe je Fall sagt ihren Rat für alle.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe 3 Fallbilder, 4 Tipp-Karten, Warum-Karte"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die Kinder wenden die Säure-Reihe und KAI auf neue Lagen an. Alle drei Rollen haben einen Sprechanteil.",
+    "auftrag": [
+     "3 mal 3 Minuten und 5 Minuten im Kreis",
+     "Gebt zu jedem Fall einen Rat.",
+     "Zu dritt, Rollen wechseln",
+     "Tipp-Karten mit Bildern",
+     "Fertig, wenn zu jedem Fall ein Tipp ausgesucht ist.",
+     "Die Praxis stellt ihren Rat vor, andere sagen: passt oder passt nicht.",
+     "Fallkarten"
+    ]
+   },
+   {
+    "phase": "Mein Putz-Rezept",
+    "min": 14,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Faltet mit den Kindern ein Blatt in drei Spalten und schreibt K, A, I an die Tafel, dazu Sonne und Mond.\nSagt: „Male in jede Spalte, wie du diese Fläche putzt. Male Sonne und Mond: morgens und abends. Male einen Tipp für Fredi.“\nSchreibt jedem Kind unten hin: „Bitte putzt nach!“ oder stempelt den Satz.\nWer früher fertig ist, malt ein zahnfreundliches Frühstück auf die Rückseite.",
+    "kinder": "Falten und schreiben oder spuren K, A, I.\nMalen die drei Flächen und den Tipp.\nErklären dem Partnerkind ihr Rezept von K bis I.\nNehmen das Rezept mit nach Hause.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Kind 1 weißes A4-Blatt, Buntstifte, Stempel oder Stift"
+     }
+    ],
+    "kommentar": "Das Bild braucht kaum Schrift. Zu Hause erinnert es an die Reihenfolge und daran, dass Erwachsene nachputzen.",
+    "auftrag": [
+     "14 Minuten",
+     "Male dein Putz-Rezept mit K, A, I, Sonne und Mond und einem Tipp.",
+     "Allein, dann dem Partnerkind erklären",
+     "Tafelbild und Karten K A I",
+     "Fertig, wenn drei Spalten, Sonne, Mond und Tipp da sind.",
+     "Das Partnerkind prüft: Sind alle drei Flächen da?",
+     "Putz-Rezept"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Smileys"
+    ],
+    "tz": [
+     1,
+     3,
+     4
+    ],
+    "lehrer": "Holt Fredi zurück: „Fredi fragt: Warum tut mein Zahn weh, und was soll ich machen?“\nLässt drei Kinder mit ihrem Rezept antworten.\nFragt: „Wer hilft dir zu Hause beim Nachputzen?“ und sagt: „Tut ein Zahn weh oder blutet es, sagst du es einem Erwachsenen.“\nLässt jedes Kind auf einen Smiley zeigen: „Ich kann KAI erklären.“",
+    "kinder": "Erklären Fredi die Reihe: Belag, Zucker, Säure.\nZeigen ihr Rezept und nennen einen Tipp.\nAntworten, wer mag, zum Beispiel „Mein Opa“.\nZeigen auf den passenden Smiley.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Handpuppe, Smiley-Bild an der Tafel"
+     }
+    ],
+    "kommentar": "Fredi schließt den Bogen: Die Kinder sind nun die, die erklären. Die Smileys zeigen, wo nachgeübt werden muss."
+   }
+  ],
+  "material": "Lehrkraft: Handpuppe Fredi mit Tuch, großer Zahn an der Tafel, 4 große Bildkarten (Zahn mit gelben Punkten „Belag“, Bonbon, Tropfen „Säure“, Zahn mit Loch), 3 große Karten K, A, I, Smiley-Bild\nJe Paar (12): 4 kleine Bildkarten wie oben\nJe Dreiergruppe (8): 1 Zehner-Eierkarton (umgedreht: 2 Reihen mit je 5 Höckern), Knete in dünnen Krümeln, 1 Zahnbürste nur für das Modell, 3 kleine Karten K, A, I (mit Bild der Putzbewegung), 3 Rollenschilder (Zahnärztin, Assistenz, Patient), 3 Handspiegel, 3 Fallbilder, 4 Tipp-Karten (Zahnbürste, Wasserglas, Mond ohne Bonbon, K A I), 1 Warum-Karte\nJe Kind: 1 weißes A4-Blatt, Buntstifte\nVorher ausprobieren: Die Knete muss sich mit der trockenen Bürste in etwa einer Minute weitgehend lösen. Bleibt sie kleben, die Höcker stattdessen mit Kreide anmalen und abreiben.",
+  "notizen": "Didaktischer Schwerpunkt\n– Belag und Zucker ergeben Säure; Putzen und Esspausen schützen. Zahnarten und ihre Aufgaben sind Thema der anderen Beispielstunde.\n– Erstklässler lesen wenig: Alles läuft über Bilder, Vorlesen und Vormachen.\nText zum Vorlesen (frei erzählen)\n– „Das ist Fredi. Fredi lutscht jeden Abend im Bett noch ein Bonbon. Die Zahnbürste bleibt oft im Becher. Heute Morgen sagt Fredi: Aua, mein Backenzahn!“\nFälle zum Vorlesen (Bild dazu zeichnen)\n– Fall 1: „Tom lutscht im Bett noch ein Bonbon und schläft ein.“ Rat: Vor dem Schlafen putzen, danach kein Bonbon mehr.\n– Fall 2: „Aylin trinkt den ganzen Tag immer wieder Limo.“ Rat: Wasser trinken, Süßes nur zu den Mahlzeiten, Esspausen.\n– Fall 3: „Jonas putzt nur vorne.“ Rat: Kauflächen, Außenflächen und Innenflächen putzen.\n– Warum-Karte (Bild Tropfen): „Sag, was die Säure mit dem Zahn macht.“\nTafelbild\n– Belag + Zucker, daraus Säure, Säure greift den Zahn an. Darunter: K, A, I, Sonne und Mond, Wasserglas.\nDifferenzierung\n– Basis: Karten K A I, Tipp-Karten, Wörter nachsprechen. Erweitert: ohne Karten putzen, Warum-Karte beim Beraten, Warum-Zeichnung im Rezept. Alle übernehmen jede Rolle.\nSicherheit und Sensibles\n– Die Modellbürste kommt nie in den Mund. Spiegel nicht in den Mund stecken. Knete nicht in den Mund, Hände danach waschen.\n– Niemand zeigt oder erzählt, was er nicht möchte. Kein Vorführen von Zahnlücken oder Löchern, Angst vor dem Zahnarzt ernst nehmen.\nWenn die Zeit knapp wird\n– Nur zwei Fälle beraten (Fall 1 und 3). Das Rezept nur mit K, A, I, der Tipp wird mündlich genannt.",
+  "sachanalyse": "Was den Zahn angreift\n– Bakterien im Zahnbelag wandeln Zucker in Säure um, die den Zahn angreift [[iqkar]]\n– Bei Karies wird der Zahn durch Säuren entkalkt, entscheidend sind bakterienreiche Beläge [[skkar]]\n– Eine Zahnfleischentzündung entsteht meist durch Zahnbelag und Zahnstein [[bzmun]]\nPutzen\n– Kauflächen werden mit kurzen Bewegungen hin und her geputzt, Außenflächen bei geschlossenen Zähnen in Kreisen von der Mitte nach außen, Innenflächen in kleinen Kreisen von Rot nach Weiß [[kgkai]]\n– Bis zum Ende der zweiten Klasse putzen Erwachsene nach [[bzelt]]\n– Sobald die ersten bleibenden Zähne da sind, eignet sich Junior- oder Erwachsenenzahnpasta [[bzflu]]\nErnährung\n– Zähne brauchen Esspausen, und vor dem Einschlafen wird kein Bonbon mehr gelutscht [[mes 18]]\n– Wasser spült die Zähne sauber, Süßes und Limo nur ganz selten [[mes 18]]",
+  "lernvoraussetzungen": "Die Kinder putzen zu Hause ihre Zähne, meist mit Hilfe, und haben oft schon von Löchern gehört. Manche haben gerade Zahnlücken oder Angst vor dem Zahnarzt. Lesen können sie erst wenig. Arbeiten zu dritt mit Rollenschildern sollte angeleitet werden.",
+  "lv": {
+   "vw": [
+    {
+     "t": "eine Zahnbürste halten und kleine Kreise ausführen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "oben, unten, außen und innen unterscheiden",
+     "kb": "sach",
+     "tz": [
+      2,
+      4
+     ]
+    },
+    {
+     "t": "kurz zuhören und eine Reihe nacherzählen",
+     "kb": "sach",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "in der Dreiergruppe eine Rolle annehmen und tauschen",
+     "kb": "selbst",
+     "tz": [
+      2,
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Ein Loch entsteht sofort, wenn man etwas Süßes isst."
+    },
+    {
+     "t": "Milchzähne muss man nicht pflegen, weil sie ausfallen."
+    },
+    {
+     "t": "Es reicht, die Vorderseite der Zähne zu putzen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Bildkarten, Vormachen und Nachsprechen statt Lesen",
+     "art": "diff"
+    },
+    {
+     "t": "Warum-Karte für Kinder, die schon begründen",
+     "art": "diff"
+    },
+    {
+     "t": "Belag, Säure, Kauflächen mit Bild und Geste einführen",
+     "art": "sprache"
+    },
+    {
+     "t": "Eierkartons vorbereiten, Knete vorher testen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann mit den vier Bildkarten in der richtigen Reihenfolge in eigenen Worten erklären, wie aus Belag und Zucker Säure wird, die den Zahn angreift.",
+   "Der Schüler kann am Eierkarton-Gebiss vollständig die Putzschritte Kauflächen, Außenflächen und Innenflächen ausführen.",
+   "Der Schüler kann zu drei Fällen aus der Praxis mit einem passenden Tipp einen Rat für gesunde Zähne geben.",
+   "Der Schüler kann auf dem eigenen Putz-Rezept in Bildern die Reihenfolge beim Putzen und einen Tipp darstellen."
+  ]
+ },
+ "blaetter": []
+}

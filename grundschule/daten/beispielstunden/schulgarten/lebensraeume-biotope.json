@@ -1,0 +1,692 @@
+{
+ "thema": "schulgarten/lebensraeume-biotope",
+ "titel": "Abfall oder Wohnung? Wir bauen einen Totholzhaufen",
+ "kurz": "Die Kinder untersuchen altes Holz, entdecken Bewohner und Spuren und bauen im Schulgarten einen sicheren Totholzhaufen mit Schild.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Maßnahmen zum Schutz von Tieren im Garten beschreiben und eine Tierbehausung anlegen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th26-sg-8",
+    "t": "Maßnahmen zum Schutz von Pflanzen und Tieren im Garten beschreiben und Tierbehausungen bauen/anlegen (z. B. Vogelnistkasten, Ohrwurmglocke, Schmetterlingshaus, Wildbienenhaus, Vogeltränke)"
+   }
+  },
+  "kinderziel": "Heute finden wir heraus, wem altes Holz nützt, und bauen den Tieren ein Zuhause.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an einem Stück altem Holz mit der Lupe",
+     "mass": "behutsam",
+     "inhalt": "Spuren und Bewohner",
+     "op": "untersuchen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Ankreuzen in der Fundtabelle und einer Zeichnung",
+     "erw": "mit einer Beschreibung in einem Satz, wie das alte Holz aussieht und sich anfühlt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Beispiel des Totholzhaufens",
+     "mass": "in einem ganzen Satz",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum totes Holz kein Abfall ist"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzmuster „Im toten Holz findet … einen Platz.“ und den Tierbildern",
+     "erw": "mit mehreren Tieren und dem, was sie dort finden: Versteck oder Wohnung"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "im Team nach den gemeinsamen Bauregeln",
+     "mass": "standsicher",
+     "inhalt": "einen Totholzhaufen",
+     "op": "anlegen"
+    },
+    "th": [
+     "sozial",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit einer festen Aufgabe wie Äste tragen oder Reisig auflegen und Partnerkind",
+     "erw": "mit dem Prüfen der Höhe am Meterstab und der Lage der Äste, damit nichts rollt"
+    },
+    "quelle": {
+     "id": "th26-sg-8",
+     "t": "Maßnahmen zum Schutz von Pflanzen und Tieren im Garten beschreiben und Tierbehausungen bauen/anlegen (z. B. Vogelnistkasten, Ohrwurmglocke, Schmetterlingshaus, Wildbienenhaus, Vogeltränke)"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach dem Bauen",
+     "mass": "mit eigenen Worten",
+     "inhalt": "ein Schild für den Totholzhaufen",
+     "op": "gestalten"
+    },
+    "th": [
+     "selbst",
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satz „Hier wohnt jemand.“ und einem Bild",
+     "erw": "mit einem eigenen Satz, der Besucher bittet, den Haufen in Ruhe zu lassen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Stummer Impuls",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Stellt einen Korb mit Zweigen, Ästen und altem Holz aus dem Garten in die Mitte und hängt ein Schild „Abfall“ daran. Wartet.\nSagt: „Der Hausmeister möchte das wegwerfen. Was meint ihr?“\nSammelt die Meinungen und fragt nach: „Wem könnte das alte Holz nützen?“\nNennt die Forscherfrage: Ist totes Holz wirklich Abfall?",
+    "kinder": "Schauen den Korb an und äußern sich, zum Beispiel „Das ist kaputt“ oder „Da sind vielleicht Käfer drin“.\nStellen Vermutungen an, wer dort leben könnte.\nSprechen die Forscherfrage nach.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Korb mit Zweigen, Ästen und altem Holz aus dem Schulgarten"
+     },
+     {
+      "typ": "frei",
+      "name": "Pappschild „Abfall“"
+     }
+    ],
+    "kommentar": "Das Schild „Abfall“ greift eine verbreitete Vorstellung auf. Die Kinder dürfen zunächst zustimmen oder widersprechen, erst die eigene Untersuchung entscheidet."
+   },
+   {
+    "phase": "Erkunden",
+    "min": 22,
+    "soz": [
+     "pa",
+     "ga"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Erkunden",
+     "Beobachten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zeigt, wie man ein Holzstück vorsichtig dreht und danach wieder genau so hinlegt. Legt Lupen bereit.\nVerteilt je Gruppe ein altes Holzstück in einer flachen Schale und die Forscherblätter.\nGeht herum und fragt: „Siehst du Löcher? Ist das Holz hart oder weich? Was krabbelt?“\nErinnert: „Die Tiere bleiben beim Holz.“",
+    "kinder": "Betrachten das Holz mit der Lupe, fühlen vorsichtig und suchen Löcher, Pilze und Tiere.\nKreuzen in der Fundtabelle an, was sie finden, und zeichnen einen Fund.\nLegen das Holz danach wieder zurück.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe: ein Stück altes Holz in einer flachen Schale, zwei Becherlupen"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die Kinder sehen am echten Holz, dass sich dort etwas verändert hat und oft etwas lebt. Das behutsame Vorgehen gehört zum Lernen, denn man will im Lebensraum keinen Schaden anrichten [[lkbm 3.2]] [[lkb 79]].",
+    "auftrag": [
+     "18 Minuten",
+     "Untersucht euer Holz und kreuzt an, was ihr findet.",
+     "Zu zweit, in der Vierergruppe",
+     "Lupe, Wörter in der Tabelle",
+     "Fertig, wenn ihr angekreuzt und einen Fund gezeichnet habt.",
+     "Vergleicht in der Gruppe eure Kreuze.",
+     "Forscherblatt „Wer wohnt im toten Holz?“"
+    ]
+   },
+   {
+    "phase": "Sicherung der Funde",
+    "min": 15,
+    "soz": [
+     "kl",
+     "ea"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Kreisgespräch",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Lässt jede Gruppe einen Fund zeigen und heftet Wortkarten an eine Pappe.\nZeigt Bilder von Specht, Rotkehlchen, Zaunkönig, Spitzmaus und Igel und sagt: „Auch sie nutzen totes Holz.“\nNimmt das Schild „Abfall“ in die Hand und fragt: „Passt es noch?“\nHält mit den Kindern den Satz fest: Totes Holz ist ein Zuhause.\nLässt auf dem Blatt „Unsere Bauregeln“ die Aufgaben 1 bis 3 bearbeiten.",
+    "kinder": "Zeigen ihre Funde und erzählen, was sie gesehen haben.\nOrdnen die Tierbilder zum Holz.\nBegründen, warum das Schild nicht passt, zum Beispiel „Weil Tiere darin wohnen“.\nBeschriften die Tierbilder und setzen die Wörter in den Lückentext ein.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "Bildkarten Specht, Rotkehlchen, Zaunkönig, Spitzmaus, Igel"
+     },
+     {
+      "typ": "frei",
+      "name": "Pappe mit Wortkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "Pappschild „Abfall“"
+     }
+    ],
+    "kommentar": "Erst werden die eigenen Funde gewürdigt, dann erweitern Bilder den Blick auf Tiere, die man beim Untersuchen kaum sieht. Das Wegnehmen des Schildes macht den Lernschritt sichtbar."
+   },
+   {
+    "phase": "Bauregeln planen",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Zeigt den Bauplatz am Rand des Gartens und den Meterstab.\nLegt die Regeln mit den Kindern fest: nicht höher als ein Meter, kein Holz darf rollen, dicke Äste nach unten, Reisig nach oben, am Rand des Gartens.\nVerteilt Gruppenaufgaben: Träger, Schichter, Prüfer.\nSagt: „Sägen und schneiden tue ich. Ihr tragt und schichtet.“",
+    "kinder": "Wiederholen die Regeln mit Gesten.\nZeigen am Meterstab, wie hoch ein Meter ist.\nÜbernehmen ihre Aufgabe und ziehen Arbeitshandschuhe an.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "Meterstab, Arbeitshandschuhe"
+     }
+    ],
+    "kommentar": "Die Regeln sichern die Standfestigkeit: Ein Stapel soll nicht höher als ein Meter sein und kein Holz darf ins Rollen kommen [[lkb 79]]. Klare Aufgaben geben allen Kindern eine sinnvolle Rolle."
+   },
+   {
+    "phase": "Bauen",
+    "min": 27,
+    "soz": [
+     "ga"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Begleitet die Gruppen und schneidet bei Bedarf selbst zu.\nLässt die Prüfer am Meterstab messen und fragt: „Kann hier etwas rollen? Wo legst du den dicken Ast hin?“\nGibt schnellen Gruppen den Auftrag, Aufgabe 4 zu lösen und den Satz auf das Schild zu schreiben.",
+    "kinder": "Tragen Äste, schichten zuerst dicke, dann dünne und legen Reisig obenauf.\nMessen die Höhe und rütteln vorsichtig, ob alles liegen bleibt.\nGestalten in kleinen Gruppen das Schild für den Haufen.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "Äste, Stammstücke, Reisig"
+     },
+     {
+      "typ": "frei",
+      "name": "Holzbrett oder laminierte Pappe für das Schild, wasserfester Stift"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die Kinder gestalten den Lebensraum selbst und erleben, dass Gartenabfälle einen Zweck bekommen. Das Schild zeigt anderen, dass der Haufen nicht weggeräumt werden soll.",
+    "auftrag": [
+     "22 Minuten",
+     "Baut den Haufen nach den Bauregeln und gestaltet das Schild.",
+     "In der Gruppe mit Aufgaben: Träger, Schichter, Prüfer",
+     "Bauregeln auf dem Blatt, Meterstab",
+     "Fertig, wenn nichts wackelt und das Schild steht.",
+     "Prüfer messen die Höhe und rütteln vorsichtig.",
+     "Totholzhaufen mit Schild"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Versammelt alle vor dem Haufen und fragt: „Ist totes Holz Abfall? Sag einen Satz mit weil.“\nLässt mit dem Daumen einschätzen: „Ich kann erklären, warum wir den Haufen gebaut haben.“\nVerabredet: „Im Frühling schauen wir nach, wer eingezogen ist, ohne das Holz auseinanderzunehmen.“\nLässt danach alle die Hände waschen.",
+    "kinder": "Antworten mit einem Satz, zum Beispiel „Nein, weil Tiere darin wohnen können“.\nZeigen mit dem Daumen, wie sicher sie sind.\nNennen, worauf sie im Frühling achten wollen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "fertiger Totholzhaufen mit Schild"
+     },
+     {
+      "typ": "thema",
+      "ref": "schulgarten/lebensraeume-biotope?abschnitt=ideen",
+      "name": "Ideen: Totholzhaufen über das Jahr beobachten"
+     }
+    ],
+    "kommentar": "Die Anfangsfrage wird mit dem eigenen Werk beantwortet. Die Verabredung für das Frühjahr macht aus dem Bau eine Beobachtungsaufgabe, die weiterläuft."
+   }
+  ],
+  "material": "Für jede Vierergruppe: ein Stück altes, morsches Holz in einer flachen Schale, zwei Becherlupen, Arbeitshandschuhe, Forscherblatt, Bleistift\nZum Bauen: Stammstücke, dicke Äste, Reisig vom Gehölzschnitt, ein Holzbrett oder laminierte Pappe als Schild, wasserfester Stift\nFür die Lehrkraft: Korb mit Gartenholz, Pappschild „Abfall“, Bildkarten Specht, Rotkehlchen, Zaunkönig, Spitzmaus und Igel, eine Pappe mit Wortkarten, Meterstab, Gartenschere oder Säge (nur für Erwachsene), Timer\nVorher: Bauplatz am Rand des Gartens klären und altes Holz beschaffen, Forscherblatt und das Blatt „Unsere Bauregeln“ für jedes Kind kopieren",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Totes Holz ist kein Abfall, sondern ein Zuhause. Teich, Hecke und Trockenmauer folgen in anderen Stunden.\n– Die Kinder untersuchen zuerst und bauen dann. So wissen sie, für wen sie bauen.\n– Im Winter sind wenige Tiere aktiv. Löcher, Pilze und morsches Holz sind dann ebenso wertvolle Funde. Altes Holz einige Tage vorher an einem geschützten Ort lagern.\n\nDifferenzierung\n– Basis: Fundtabelle ankreuzen, Tierbilder beschriften mit Wörterkasten, Satzmuster „Im toten Holz findet … einen Platz.“, feste Trageaufgabe mit Partnerkind.\n– Erweitert: Holz beschreiben, Höhe messen und prüfen, eigenen Satz für das Schild schreiben.\n– Sprache: Die Wörter Holz, Ast, Reisig, Loch, Pilz, Käfer, Spinne, Versteck hängen mit Bild an der Tafel.\n\nWenn die Zeit knapp wird\n– Das Schild in einer Folgestunde gestalten und die Sätze nur mündlich sammeln.\n\nSicherheit\n– Höchstens ein Meter hoch stapeln, so legen, dass nichts rollen kann. Abgestorbene Bäume beurteilt das Gartenbauamt.\n– Sägen und Schneiden macht nur die Lehrkraft. Kein Holz vom Pfaffenhütchen verwenden, es ist giftig.\n– Arbeitshandschuhe tragen, Tiere nicht in die Hand nehmen, danach Hände waschen.",
+  "sachanalyse": "Totes Holz als Lebensraum\n– Abgestorbene Gehölze werden in kurzer Zeit von Pilzen und vielen Tieren besiedelt [[lkb 78–79]]\n– Zahlreiche Spinnen- und Insektenarten sind von abgestorbenem Holz abhängig, zum Beispiel über 1000 Käferarten und viele holzbrütende Wildbienen [[lkb 78–79]]\n– Auch Wirbeltiere wie Spechte, Rotkehlchen, Zaunkönig, Igel und Spitzmäuse profitieren von stehendem oder liegendem Totholz [[lkb 78–79]]\n– Viele Bewohner sind geschützt und selten, weil Totholz in Forsten meist schnell entfernt wird [[lkb 78–79]]\nAnlegen und pflegen\n– Reisig, Stamm- und Astholz werden im Randbereich von Hecken und Wiesen aufgestapelt, im Schatten oder in der Sonne [[lkb 79]]\n– Man stapelt nicht höher als einen Meter und legt die Stapel so an, dass kein Holz ins Rollen kommen kann [[lkb 79]]\n– Das Holz verrottet langsam, rutscht zusammen und wird immer wieder ergänzt [[lkb 79]]\nErkunden\n– Bei der Untersuchung geht man äußerst behutsam vor und nutzt Lupen und einfache Bestimmungshilfen [[lkbm 3.2]] [[lkb 79]]\nBiotope im Schulgarten\n– Biotope sind vom Menschen gestaltete Lebensräume mit Platz für Pflanzengemeinschaften und Tiere [[lkb 78]]\n– Sie werden meist am Rand des Schulgeländes angelegt und brauchen Pflege und Respekt vor den Lebewesen [[lkb 78]]\nWeitere Kleinlebensräume\n– Reisighaufen: Brutrevier für Insekten und Rückzugsort für Jungvögel [[gaf 70]]\n– Laubhaufen: einfaches Winterquartier für Igel und andere Tiere [[gaf 70]]",
+  "lernvoraussetzungen": "Die Kinder kennen Holz, Äste und Laub aus dem Alltag und kennen kleine Tiere wie Käfer oder Spinnen. Dass altes, morsches Holz für viele Tiere wichtig ist, ist für die meisten neu. Arbeiten in kleinen Gruppen im Freien mit festen Aufgaben ist aus dem Schulgarten bekannt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "eine Lupe benutzen und genau hinschauen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "die Wörter Ast, Holz, Loch, Käfer und Spinne verwenden",
+     "kb": "sach",
+     "tz": [
+      2,
+      4
+     ]
+    },
+    {
+     "t": "in der Gruppe eine Aufgabe übernehmen und Regeln im Freien einhalten",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Totholz ist Abfall.",
+     "b": [
+      "lkb",
+      "78"
+     ]
+    },
+    {
+     "t": "Im Winter ist im alten Holz niemand zu finden."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Fundtabelle zum Ankreuzen und Satzmuster anbieten",
+     "art": "diff"
+    },
+    {
+     "t": "Zusatzaufgaben wie Höhe messen und eigener Schildsatz für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Tierbilder mit Namen an der Pappe aufhängen",
+     "art": "sprache"
+    },
+    {
+     "t": "Bauplatz, Holz und Handschuhe vorher bereitlegen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können an einem Stück altem Holz mit der Lupe behutsam Spuren und Bewohner untersuchen.",
+   "Die Schülerinnen und Schüler können am Beispiel des Totholzhaufens in einem ganzen Satz erklären, warum totes Holz kein Abfall ist.",
+   "Die Schülerinnen und Schüler können im Team nach den gemeinsamen Bauregeln standsicher einen Totholzhaufen anlegen.",
+   "Die Schülerinnen und Schüler können nach dem Bauen mit eigenen Worten ein Schild für den Totholzhaufen gestalten."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Forscherblatt: Wer wohnt im toten Holz?",
+   "s": {
+    "titel": "Wer wohnt im toten Holz?",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "text": "**Forscherfrage:** Ist totes Holz wirklich Abfall? Schau genau. Die Tiere bleiben beim Holz.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "zellen": [
+      [
+       "Das suche ich",
+       "Gefunden",
+       "Nicht gefunden"
+      ],
+      [
+       "Löcher im Holz",
+       "○",
+       "○"
+      ],
+      [
+       "Pilze",
+       "○",
+       "○"
+      ],
+      [
+       "eine Spinne",
+       "○",
+       "○"
+      ],
+      [
+       "ein Käfer",
+       "○",
+       "○"
+      ],
+      [
+       "etwas Weiches, Krümeliges",
+       "○",
+       "○"
+      ]
+     ],
+     "zl": 6,
+     "sp": 3,
+     "kopf": true,
+     "zh": 11,
+     "align": "mitte",
+     "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "gruen",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Male deinen Fund.",
+     "loesung": "Zum Beispiel Löcher im Holz, ein Pilz, eine Spinne oder ein Käfer",
+     "niveau": 1,
+     "z": 6,
+     "lin": "0",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Wie sieht das alte Holz aus und wie fühlt es sich an? Beschreibe in einem Satz.",
+     "loesung": "Zum Beispiel: Das Holz ist weich, krümelig und hat viele Löcher.",
+     "niveau": 2,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Warum können Tiere gut in altem Holz leben? Vermute.",
+     "loesung": "Zum Beispiel: Sie finden dort ein Versteck, eine Wohnung oder einen Platz zum Brüten.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Unsere Bauregeln",
+   "s": {
+    "titel": "Unsere Bauregeln",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "titel": "So bauen wir",
+     "text": "1. Der Haufen steht am Rand des Gartens.\n2. Unten dicke Äste, oben Reisig. Nichts darf rollen.\n3. Höchstens 1 Meter hoch.\n4. Nur Erwachsene sägen und schneiden.",
+     "stil": "merk",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Wer kann totes Holz nutzen? Schreibe die Namen.",
+     "sym": [
+      "verbinden"
+     ],
+     "satz": "sb-nuetzlinge-alle",
+     "modus": "beschriften",
+     "n": 2,
+     "items": [
+      "schulgarten/fibel/spinne",
+      "schulgarten/fibel/igel"
+     ],
+     "fest": false,
+     "artikel": false,
+     "speicher": true,
+     "luecken": "vokale",
+     "kart": "paare",
+     "gr": 18,
+     "gross": "normal",
+     "spalten": "2",
+     "anordnung": "oben",
+     "lage": "unter",
+     "zeilen": 1,
+     "wahlen": 3,
+     "wortPos": "unten",
+     "rahmen": true,
+     "name": true,
+     "typ": "bildwort",
+     "lin": "4",
+     "mix": [
+      0.9581911201875177,
+      0.006413200773216388,
+      0.3695628970478544,
+      0.032168068018052276,
+      0.38841283962423045,
+      0.9190153676883914,
+      0.3500086658130398,
+      0.06119209333300524,
+      0.2168943078954909,
+      0.6706323283938678,
+      0.7810514233806566,
+      0.8322930931105322,
+      0.26981955368589094,
+      0.9386837042182135,
+      0.07318143128890409,
+      0.7224485544788835,
+      0.8642278630223341,
+      0.6739474310189298,
+      0.5126560651438758,
+      0.6503146536847585,
+      0.8762163476378187,
+      0.7685068655876626,
+      0.3636291287096626,
+      0.998529863056039,
+      0.4158019149655048,
+      0.014575611415207801,
+      0.3618009386830837,
+      0.5691705310183575,
+      0.9557692834215205,
+      0.8584084615369474,
+      0.760450166887358,
+      0.990750742584544,
+      0.8649802067473698,
+      0.2606736891435376,
+      0.26366819041808576,
+      0.39010109267729587,
+      0.9675573014170932,
+      0.4284147898571047,
+      0.7872071423932011,
+      0.7817265148403512
+     ],
+     "abl": {
+      "schulgarten/fibel/spinne": [
+       "schulgarten/fibel/schwalbenschwanz",
+       "schulgarten/fibel/assel",
+       "schulgarten/fibel/wespe"
+      ],
+      "schulgarten/fibel/igel": [
+       "schulgarten/fibel/kleiner-fuchs",
+       "schulgarten/fibel/schlupfwespe",
+       "schulgarten/fibel/zitronenfalter"
+      ]
+     },
+     "pos": {
+      "schulgarten/fibel/spinne": 0.3653540959269701,
+      "schulgarten/fibel/igel": 0.906508762881637
+     }
+    },
+    {
+     "anw": "Auch Vögel nutzen totes Holz. Wie heißen diese beiden?",
+     "sym": [
+      "verbinden"
+     ],
+     "satz": "sb-voegel-gartenvoegel",
+     "modus": "beschriften",
+     "n": 2,
+     "items": [
+      "schulgarten/fibel/rotkehlchen",
+      "schulgarten/fibel/kohlmeise"
+     ],
+     "fest": false,
+     "artikel": false,
+     "speicher": true,
+     "luecken": "vokale",
+     "kart": "paare",
+     "gr": 18,
+     "gross": "normal",
+     "spalten": "2",
+     "anordnung": "oben",
+     "lage": "unter",
+     "zeilen": 1,
+     "wahlen": 3,
+     "wortPos": "unten",
+     "rahmen": true,
+     "name": true,
+     "typ": "bildwort",
+     "lin": "4",
+     "mix": [
+      0.3006119277879382,
+      0.9840881673131304,
+      0.07146860181839965,
+      0.21496239878124146,
+      0.16790980339659167,
+      0.7794586423167214,
+      0.15515635446905374,
+      0.36920794921333855,
+      0.11195361953982363,
+      0.49576701390592814,
+      0.37740590101972504,
+      0.9897054283349449,
+      0.4625038704569423,
+      0.5985715791327761,
+      0.3042532962748249,
+      0.10571325587955649,
+      0.4392549679651364,
+      0.39847223655458075,
+      0.68972132653051,
+      0.900883542335654,
+      0.32775687661663144,
+      0.2550764999411649,
+      0.95597975478333,
+      0.9854586653484741,
+      0.5733111484003125,
+      0.020013027247207216,
+      0.024214633473041425,
+      0.5638265587564544,
+      0.3430341457234245,
+      0.8583840691910336,
+      0.5656175472949714,
+      0.10440246898904104,
+      0.42100594741922526,
+      0.9380445368894785,
+      0.6612851951517567,
+      0.5038086653560867,
+      0.571955456998086,
+      0.47179837607018704,
+      0.7722560238757816,
+      0.6197237747502053
+     ],
+     "abl": {
+      "schulgarten/fibel/rotkehlchen": [
+       "schulgarten/fibel/schwanzmeise",
+       "schulgarten/fibel/blaumeise",
+       "schulgarten/fibel/tannenmeise"
+      ],
+      "schulgarten/fibel/kohlmeise": [
+       "schulgarten/fibel/tannenmeise",
+       "schulgarten/fibel/rotkehlchen",
+       "schulgarten/fibel/weidenmeise"
+      ]
+     },
+     "pos": {
+      "schulgarten/fibel/rotkehlchen": 0.41511759931639014,
+      "schulgarten/fibel/kohlmeise": 0.298579892021799
+     }
+    },
+    {
+     "anw": "Setze ein.",
+     "text": "Totes Holz ist kein [Abfall]. Es ist ein [Zuhause] für Pilze und viele [Tiere].",
+     "speicher": true,
+     "laenge": "gleich",
+     "reihe": [
+      1,
+      0,
+      2
+     ],
+     "extra": false,
+     "extraAnz": 3,
+     "extraText": "",
+     "gsgl": "",
+     "lzahl": 4,
+     "typ": "lueckentext"
+    },
+    {
+     "anw": "Schreibe einen Satz für euer Schild. Bitte Besucher, den Haufen in Ruhe zu lassen.",
+     "loesung": "Zum Beispiel: Hier wohnt jemand. Bitte nichts wegräumen.",
+     "niveau": 3,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,384 @@
+{
+ "thema": "deutsch/satzglieder",
+ "titel": "Chef im Satz: Das Verb bestellt seine Mitspieler",
+ "kurz": "In der Theaterprobe finden die Kinder heraus, wie viele Mitspieler ein Verb braucht, und benennen sie mit der Frageprobe.",
+ "klasse": "4",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Die Satzglieder rund um das Verb mit der Frageprobe bestimmen und begründet benennen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Sprache und Sprachgebrauch untersuchen",
+   "quelle": {
+    "id": "th26-d-einsichten",
+    "t": "die Satzglieder begründet benennen"
+   }
+  },
+  "grobziel2": "Sätze in Rollen verständlich darstellen und dabei Mimik und Gestik aufmerksam wahrnehmen",
+  "grobMeta2": {
+   "th": [
+    "methode",
+    "sozial"
+   ],
+   "kb": "Sprechen",
+   "quelle": {
+    "id": "th10-d-10",
+    "t": "sprachliche und nicht sprachliche Mittel, z. B. Mimik und Gestik, aufmerksam wahrnehmen"
+   }
+  },
+  "kinderziel": "Heute finden wir heraus, wen ein Verb alles für seine Szene braucht.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Spielen von Verben",
+     "mass": "passend",
+     "inhalt": "die nötigen Mitspieler",
+     "op": "bestimmen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "als Chef in den Runden 1 und 2 mit einem Verb für einen oder zwei Mitspieler und den drei Rollenschildern zur Auswahl",
+     "erw": "als Chef in den Runden 3 und 4 mit Verben für zwei oder drei Mitspieler und einer Begründung, welches Schild wegbleibt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit der Frageprobe",
+     "mass": "richtig",
+     "inhalt": "Subjekt, Dativobjekt und Akkusativobjekt",
+     "op": "benennen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "quelle": {
+     "id": "th10-d-10",
+     "t": "Satzglieder (Subjekt, Prädikat und Objekt) als Bausteine eines Satzes bestimmen und durch Fragen ermitteln"
+    },
+    "diff": {
+     "an": true,
+     "basis": "mit den farbigen Fragewortschildern und der Wortgruppen-Karte, zuerst mit der Frage und dann mit dem Fachwort",
+     "erw": "gleich mit den Fachwörtern und auch bei einem Satz mit „hat“ und einem zweiten Verbteil am Ende"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in ihrer Vierergruppe",
+     "mass": "verständlich",
+     "inhalt": "einen Satz mit verteilten Rollen",
+     "op": "darstellen"
+    },
+    "th": [
+     "sozial",
+     "methode"
+    ],
+    "ab": "I",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "mit einer Wortgruppe von der Wortgruppen-Karte und einer passenden Bewegung",
+     "erw": "mit eigener Wortgruppe und mit geteiltem Prädikat, zum Beispiel „hat … geweckt“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an gespielten Sätzen",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum die Mitspieler für Wann und Wo in diesen Sätzen gehen dürfen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Ohne … ist es noch ein Satz, weil …“",
+     "erw": "im Vergleich mit einem Wen-oder-was-Mitspieler, der nicht einfach gehen kann"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Ein Chef ganz allein",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Rollenspiel",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Gibt einem Kind das rote Schild „schenkt“, legt ein Buch als Requisit bereit und sagt: „Du bist der Chef. Spiel uns deinen Satz vor.“\nFragt die Klasse: „Die Szene klappt noch nicht. Wer fehlt?“\nGibt für jede passende Frage das Schild aus und holt ein Kind dazu: Wer oder was? Wem? Wen oder was?\nStellt die vier in Satzreihenfolge auf, der Chef steht an zweiter Stelle: „Jetzt alle zusammen: Sprecht und spielt.“",
+    "kinder": "Ruft „Schenkt!“ und merkt, dass niemand weiß, wer wem was schenkt.\nRufen: „Wer schenkt denn?“, „Wem?“, „Was schenkt sie?“\nDrei Kinder stellen sich mit ihren Schildern dazu und wählen eine Rolle, zum Beispiel Aylin, dem Opa, ein Buch.\nSprechen nacheinander und spielen: „Aylin | schenkt | dem Opa | ein Buch.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "rotes Schild „schenkt“"
+     },
+     {
+      "typ": "frei",
+      "name": "Schilder „Wer oder was?“ (blau), „Wem?“ (grün), „Wen oder was?“ (gelb)"
+     },
+     {
+      "typ": "frei",
+      "name": "ein Buch als Requisit"
+     }
+    ],
+    "kommentar": "Der Satz aus nur einem Verb ist offensichtlich unfertig. Die Kinder verlangen die Ergänzungen selbst und erleben, dass die Fragen vom Verb ausgehen.",
+    "kommentarAp": "Eine kleine Theaterszene weckt Neugier. Vier Kinder stehen vorn, alle anderen rufen die fehlenden Rollen und sind so von Anfang an beteiligt."
+   },
+   {
+    "phase": "Erarbeitung: Die Besetzung prüfen",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Macht die Frageprobe am stehenden Satz vor: „Wer schenkt?“, „Wem schenkt Aylin ein Buch?“, „Was schenkt Aylin dem Opa?“\nTrägt die Antworten in die Besetzungsliste an der Tafel ein und schreibt die Fachwörter darüber: Prädikat, Subjekt, Dativobjekt, Akkusativobjekt.\nGibt einem neuen Kind das Schild „schläft“: „Welche Schilder braucht dieser Chef?“\nHolt das Kind mit „Wem?“ probeweise dazu: „Jonas schläft … wem? Passt das?“ Ergänzt die Zeile an der Tafel.\nErklärt die Gruppenprobe an einer Runde: Karte nehmen, besetzen, spielen, fragen, Satzstreifen schreiben, Schilder weitergeben.",
+    "kinder": "Die drei Mitspieler antworten mit ihrer Wortgruppe: „Aylin.“, „Dem Opa.“, „Ein Buch.“\nSprechen die Fachwörter nach und zeigen dabei auf das passende Kind.\nEntscheiden: nur „Wer oder was?“. Das Kind mit diesem Schild nennt sich Jonas und spielt: „Jonas schläft.“\nBegründen: „Wem passt nicht, Jonas schläft niemandem.“ Zählen: „Schenkt braucht drei, schläft nur einen.“\nWiederholen die fünf Schritte mit eigenen Worten.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "die vier Schilder aus dem Einstieg"
+     },
+     {
+      "typ": "frei",
+      "name": "rotes Schild „schläft“"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel mit der Besetzungsliste (siehe Notizen)"
+     }
+    ],
+    "kommentar": "Zwei starke Gegensätze, drei Mitspieler gegen einen, machen die Regel sichtbar, bevor die Gruppen selbst forschen. Die Fachwörter werden an Kinder geheftet, die gerade dastehen.",
+    "kommentarAp": "Wer vorn steht, bleibt noch kurz in der Rolle und wird gebraucht. Das gemeinsame Vormachen nimmt die Sorge vor der Gruppenarbeit."
+   },
+   {
+    "phase": "Gruppenprobe: Wen braucht euer Chef?",
+    "min": 15,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Rollenspiel",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1,
+     2,
+     3
+    ],
+    "lehrer": "Verteilt die sechs Umschläge und startet den Timer. Setzt die Kinder so, dass zuerst die Basis-Kinder Chef sind.\nGeht herum und fragt: „Wen braucht die Szene? Wer bleibt in der Garderobe und warum?“\nHört bei jeder Gruppe eine Frageprobe mit und hilft mit der Wortgruppen-Karte bei „dem“, „der“ und „den“.\nLässt Gruppen, die nach vier Runden fertig sind, die Profikarten aus dem Umschlag nehmen.\nErinnert zwei Minuten vor Schluss: Die Streifen kommen in die Spalte mit der richtigen Zahl auf das Plakat.",
+    "kinder": "Der Chef zieht die oberste Verbkarte und fragt: „Wen brauche ich?“\nDie Kinder mit passendem Schild treten an und wählen eine Rolle. Wer nicht gebraucht wird, bleibt in der Garderobe und sagt: „Ich bleibe weg, weil …“\nStellen sich in Satzreihenfolge auf, sprechen den Satz und spielen ihn.\nDer Chef macht die Frageprobe, die Mitspieler antworten. Er schreibt den Satz auf einen Streifen und unterstreicht das Verb rot, die anderen lesen mit.\nGeben Schilder und Kartenstapel im Uhrzeigersinn weiter. Am Ende bringt ein Kind die vier Streifen zum Plakat.\nSchnelle Gruppen spielen mit den Profikarten den geteilten Chef.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe ein Umschlag mit Verbkarten, Rollenschildern, Wortgruppen-Karte, Profikarten, Streifen und Stift"
+     },
+     {
+      "typ": "frei",
+      "name": "Plakat „Besetzungsliste“ mit drei Spalten"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     },
+     {
+      "typ": "werkz",
+      "ref": "laut",
+      "name": "Lautstärke-Anzeige"
+     }
+    ],
+    "kommentar": "Jedes Kind ist einmal Chef und übernimmt durch das Weitergeben nacheinander alle Schilder. Auch die Garderobe lernt: Zu begründen, warum eine Rolle fehlt, ist der Kern der Stunde.",
+    "kommentarAp": "Feste Schilder und eine feste Reihenfolge verhindern Streit um die Rollen. Spielen im Stehen gibt Bewegung, eine eigene Bewegungspause braucht es nicht.",
+    "auftrag": [
+     "14 Minuten",
+     "Zieht die oberste Verbkarte, besetzt die Szene, spielt, fragt nach und schreibt den Satz auf.",
+     "In der Vierergruppe, nach jeder Runde wandern Schilder und Kartenstapel weiter.",
+     "Wortgruppen-Karte, Besetzungsliste an der Tafel",
+     "Fertig, wenn eure vier Satzstreifen auf dem Plakat hängen.",
+     "Der Chef macht die Frageprobe: Passt jede Antwort zu ihrem Schild?",
+     "Eure vier Verbkarten"
+    ]
+   },
+   {
+    "phase": "Vertiefung: Gäste auf der Bühne",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Rollenspiel",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Stellt „Ben schläft“ mit zwei Kindern auf und holt zwei Gäste mit „Wann?“ und „Wo?“ dazu: „Ben schläft am Abend im Zelt.“\nSchickt erst den einen, dann den anderen Gast auf den Platz: „Ist es noch ein Satz? Zeigt Daumen hoch oder runter.“\nStellt auf: „Oma besucht am Sonntag Tante Lia.“ Schickt „am Sonntag“ weg, danach „Tante Lia“.\nFragt: „Welcher Mitspieler darf gehen, welchen braucht der Chef?“",
+    "kinder": "Sprechen den langen Satz und spielen ihn.\nZeigen nach jedem Abgang Daumen hoch und lesen: „Ben schläft im Zelt.“ und „Ben schläft.“\nZeigen bei „Oma besucht Tante Lia.“ Daumen hoch, bei „Oma besucht.“ Daumen runter.\nBegründen: „Ohne „am Sonntag“ ist es noch ein Satz. Ohne Tante Lia fragt man: Wen besucht sie?“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "rote Schilder „schläft“ und „besucht“"
+     },
+     {
+      "typ": "frei",
+      "name": "Schilder „Wer oder was?“ (blau), „Wen oder was?“ (gelb), „Wann?“ und „Wo?“ (weiß)"
+     }
+    ],
+    "kommentar": "Angaben zu Zeit und Ort werden so von den Ergänzungen unterschieden. Der misslungene Satz ohne Tante Lia ist das Gegenbeispiel, an dem die Begründung greifbar wird.",
+    "kommentarAp": "Das Daumenzeichen holt jedes Kind ins Urteil, auch wer nicht sprechen möchte. Das Weggehen der Gäste ist ein kleiner, fröhlicher Effekt."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl",
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Exit-Ticket"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Zeigt das Plakat: „Was fällt euch an den drei Spalten auf?“ Liest je Spalte zwei Streifen vor und klärt Streitfälle mit der Frage „Wen braucht die Szene?“\nSchreibt mit den Kindern den Merksatz an die Tafel.\nDiktiert das Exit-Ticket: „Schreibe das Verb ‚fängt‘ auf. Wie viele Mitspieler braucht es? Schreibe einen Satz und setze Fragewörter darunter.“ Für Schnelle und Erweitert: dasselbe mit „verrät“ und den Fachwörtern unter den Satzgliedern.\nSammelt die Zettel ein.",
+    "kinder": "Entdecken: „Bei manchen Verben steht nur einer dabei, bei anderen zwei oder drei.“\nFormulieren: „Das Verb bestimmt, wie viele Mitspieler die Szene braucht.“\nSchreiben allein, zum Beispiel: „Emir fängt den Ball.“ Darunter: wer? wen oder was? Zahl der Mitspieler: 2.\nGeben den Zettel ab.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Plakat mit den Satzstreifen"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel mit Merksatz"
+     },
+     {
+      "typ": "frei",
+      "name": "je Kind ein Zettel"
+     }
+    ],
+    "kommentar": "Das Plakat ordnet alle gespielten Sätze nach der Zahl der Mitspieler. Das Exit-Ticket zeigt, ob jedes Kind die Frage auf ein neues Verb übertragen kann.",
+    "kommentarAp": "Jede Gruppe findet ihre Streifen wieder, das würdigt die Arbeit. Der kurze Zettel gibt ruhigen Kindern eine Stimme und wird nicht benotet."
+   }
+  ],
+  "material": "Schilder für vorn (A4, groß beschriftet): rot „schenkt“, „schläft“, „besucht“; blau „Wer oder was?“; grün „Wem?“; gelb „Wen oder was?“; weiß „Wann?“, „Wo?“; ein Buch\n6 Gruppenumschläge, je: 4 rote Verbkarten mit den Nummern 1 bis 4 (Wörter in den Notizen), in dieser Reihenfolge gestapelt\nJe Umschlag: 3 Rollenschilder (blau „Wer oder was?“, grün „Wem?“, gelb „Wen oder was?“), 5 Papierstreifen (einer als Ersatz), 1 dicker Filzstift, 1 roter Stift\nFür die Basis-Kinder je Umschlag 1 Wortgruppen-Karte mit drei farbigen Zeilen (Text in den Notizen)\nFür Erweitert je Umschlag: 2 rote Profikarten („hat“ und der zweite Verbteil) und 1 Profi-Auftragskarte (Text in den Notizen)\nPlakat „Besetzungsliste“ mit den Spalten „1 Mitspieler“, „2 Mitspieler“, „3 Mitspieler“, Klebestreifen\nJe Kind 1 Zettel für das Exit-Ticket; Tafel; Werkzeuge der App: Timer, Lautstärke-Anzeige",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Das Verb (Prädikat) bestimmt, wie viele und welche Mitspieler eine Szene braucht.\n– Prüffrage für die Kinder: „Wen braucht die Szene, damit man sie spielen kann?“\n– Fachlich wichtig: Manche Mitspieler dürfen im Satz ungenannt bleiben, der Satz ist trotzdem richtig („Aylin schenkt ein Buch.“, „Tarek hilft.“). Sagt ein Kind das, stimmt man zu: Beschenkt wird trotzdem jemand, er steht nur hinter dem Vorhang.\n– Wann und Wo gehören in den gespielten Sätzen nicht zur Bestellung. Es gibt Ausnahmen: „Oma wohnt in Gera.“ braucht das Wo.\n\nVerbkarten (1, 2, 3, 4) und Profikarten\n– Gruppe A: gähnt, besucht, hilft, leiht; Profi: hat, besucht\n– Gruppe B: niest, sucht, dankt, gibt; Profi: hat, gesucht\n– Gruppe C: hüpft, weckt, gratuliert, bringt; Profi: hat, geweckt\n– Gruppe D: stolpert, holt, gehört, zeigt; Profi: hat, geholt\n– Gruppe E: zittert, umarmt, antwortet, reicht; Profi: hat, umarmt\n– Gruppe F: schnarcht, kitzelt, folgt, schickt; Profi: hat, gekitzelt\n\nLösungen\n– Karte 1 (gähnt, niest, hüpft, stolpert, zittert, schnarcht): 1 Mitspieler, wer oder was. Beispiel: „Oma niest.“\n– Karte 2 (besucht, sucht, weckt, holt, umarmt, kitzelt): 2 Mitspieler, wer oder was und wen oder was. Beispiel: „Der Hund weckt den Opa.“\n– Karte 3 (hilft, dankt, gratuliert, gehört, antwortet, folgt): 2 Mitspieler, wer oder was und wem. Beispiel: „Die Mütze gehört dem Baby.“\n– Karte 4 (leiht, gibt, bringt, zeigt, reicht, schickt): 3 Mitspieler, wer oder was, wem, wen oder was. Beispiel: „Die Tante schickt dem Opa eine Karte.“\n– Plakat am Ende: 6 Streifen bei 1, 12 Streifen bei 2, 6 Streifen bei 3 Mitspielern.\n\nWortgruppen-Karte\n– Wer oder was? (blau): Oma, der Hund, das Kind, die Mütze\n– Wem? (grün): dem Opa, der Tante, dem Baby, meinem Freund\n– Wen oder was? (gelb): den Opa, die Tante, das Baby, einen Ball, den Schlüssel\n\nProfi-Auftragskarte (Text)\n– 1. Spielt euren Satz von Karte 2 noch einmal mit „hat“. Der Chef teilt sich auf zwei Kinder. Wo steht jedes Chef-Kind?\n– 2. „Aylin schenkt ein Buch.“ Ist das ein Satz? Wer steht hinter dem Vorhang?\n– Lösung: „hat“ steht an zweiter Stelle, der andere Teil am Ende, zum Beispiel „Oma hat den Opa besucht.“ Ja, es ist ein Satz. Wer das Buch bekommt, wird nicht genannt.\n\nTafelbild\n– Überschrift: Das Verb ist der Chef\n– Spalten: Prädikat (rot), Wer oder was? Subjekt (blau), Wem? Dativobjekt (grün), Wen oder was? Akkusativobjekt (gelb), Zahl der Mitspieler\n– schenkt: Aylin, dem Opa, ein Buch, 3\n– schläft: Jonas, Strich, Strich, 1\n– Merksatz: Das Verb bestimmt, wie viele Mitspieler eine Szene braucht. Wann und Wo sind oft nur Gäste.\n\nDifferenzierung\n– Gruppen gemischt bilden. Reihum ist jedes Kind einmal Chef: zwei Basis-Kinder in Runde 1 und 2, zwei erweiterte Kinder in Runde 3 und 4.\n– Basis: Wortgruppen-Karte in der Hand, erst die Frage nennen, dann das Fachwort.\n– Erweitert: Fachwörter gleich verwenden, begründen, welches Schild wegbleibt, Profikarten mit geteiltem Chef; Exit-Ticket mit „verrät“ und Fachwörtern.\n– Exit-Ticket, mögliche Lösungen: „Emir fängt den Ball.“ (wer, wen oder was, 2 Mitspieler); „Mia verrät dem Bruder ein Geheimnis.“ (wer, wem, wen oder was, 3 Mitspieler).\n– Sprache: Vorher klären, was „gratuliert“, „reicht“ und „folgt“ bedeuten, am besten durch Vormachen.\n– 5 Kinder in einer Gruppe: Das fünfte macht die Frageprobe. 3 Kinder: Der Chef hält zusätzlich das Schild, das sonst übrig wäre.\n\nWenn die Zeit knapp wird\n– Gruppenprobe nach drei Runden beenden, die vierte Karte nur mündlich besetzen. Die Profikarten entfallen.\n– In der Vertiefung genügt der Satz mit „Oma besucht“.\n\nSicherheit\n– Stühle unter die Tische schieben. „Stolpert“ und „hüpft“ nur auf der Stelle und langsam spielen.",
+  "sachanalyse": "Das Prädikat als Chef\n– Das Prädikat ist der wichtigste Teil eines Satzes: Von ihm aus fragt man nach den übrigen Satzgliedern [[gsg 86]]\n– Manche Prädikate kommen mit dem Subjekt aus, andere ziehen weitere Ergänzungen nach sich: Mario schreibt. Mario schreibt seinem Opa einen Krimi [[gsg 86]]\n– Ob, welche und wie viele Objekte ein vollständiger Satz braucht, legt das Prädikat fest: keines (Nic bastelt), eines (Er braucht eine Säge) oder zwei (Lisa leiht ihrem Freund eine Säge) [[gsg 92]]\n– Ohne Objekt kommen zum Beispiel bellen, schlafen, blühen und weinen aus [[gsg 92]]\nDie Mitspieler und ihre Fragen\n– Subjekt und Prädikat können allein schon einen vollständigen Satz bilden, nach dem Subjekt fragt man mit wer oder was [[gsg 90]]\n– Das Akkusativobjekt steht im 4. Fall und antwortet auf wen oder was, Verben wie besuchen und holen verlangen es [[gsg 94, 95]]\n– Das Dativobjekt steht im 3. Fall, antwortet auf wem und bezeichnet hauptsächlich Personen [[gsg 96, 97]]\n– helfen, danken, gratulieren, antworten und gehören sind Verben mit Dativobjekt [[gsg 96, 97]]\nGeteiltes Prädikat und Angaben\n– Besteht das Prädikat aus mehreren Teilen, bleibt ein Teil an zweiter Stelle und der andere rückt ans Satzende, das heißt Satzklammer [[gsg 89]]\n– Ein mehrteiliges Prädikat entsteht zum Beispiel im Perfekt: Die Katze hat unter dem Bett gelegen [[gsg 89]]\n– Angaben zum Ort antworten auf wo, woher, wohin oder wie weit [[gsg 102]]\n– Angaben zur Zeit antworten auf wann, seit wann, wie oft oder wie lange [[gsg 103]]",
+  "lernvoraussetzungen": "Die Kinder finden das Verb in einem einfachen Satz und bilden seine Personalformen. Sie haben Sätze schon umgestellt und kennen den Begriff Satzglied. Die Fragen wer, wem und wen verwenden sie im Alltag, noch nicht gezielt zum Bestimmen. Kurze Spielszenen in der Gruppe sind ihnen vertraut.",
+  "lv": {
+   "vw": [
+    {
+     "t": "das Verb in einem Satz finden",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "Satzglieder als zusammengehörige Wörter oder Wortgruppen behandeln",
+     "kb": "sach",
+     "tz": [
+      2,
+      4
+     ]
+    },
+    {
+     "t": "Rollen nach einer festen Regel weitergeben und einander zuschauen",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "einen kurzen Satz fehlerarm auf einen Streifen schreiben",
+     "kb": "methode",
+     "tz": [
+      1,
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Das Subjekt wird immer am Satzanfang vermutet."
+    },
+    {
+     "t": "Zweiteilige Prädikate werden nicht als zusammengehörig erkannt."
+    },
+    {
+     "t": "„Wem“ und „wen“ werden beim Fragen verwechselt."
+    },
+    {
+     "t": "Jeder Mitspieler, nach dem man fragen kann, wird für unverzichtbar gehalten, auch Wann und Wo."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Wortgruppen-Karte mit farbigen Zeilen für die Basis-Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Profikarten mit geteiltem Prädikat für schnelle Gruppen",
+     "art": "diff"
+    },
+    {
+     "t": "Schwierige Verben vor der Gruppenprobe vormachen",
+     "art": "sprache"
+    },
+    {
+     "t": "Umschläge packen, Stapelreihenfolge prüfen und Plakat aufhängen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können beim Spielen von Verben passend die nötigen Mitspieler bestimmen.",
+   "Die Schülerinnen und Schüler können mit der Frageprobe richtig Subjekt, Dativobjekt und Akkusativobjekt benennen.",
+   "Die Schülerinnen und Schüler können in ihrer Vierergruppe verständlich einen Satz mit verteilten Rollen darstellen.",
+   "Die Schülerinnen und Schüler können an gespielten Sätzen mit eigenen Worten begründen, warum die Mitspieler für Wann und Wo in diesen Sätzen gehen dürfen."
+  ]
+ },
+ "blaetter": []
+}

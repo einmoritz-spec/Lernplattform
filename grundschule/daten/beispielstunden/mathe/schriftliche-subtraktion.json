@@ -1,0 +1,667 @@
+{
+ "thema": "mathe/schriftliche-subtraktion",
+ "titel": "Wie viele fehlen noch? Vom Rechenstrich zum Auffüllen",
+ "kurz": "Die Kinder ergänzen am Rechenstrich, schreiben dieselben Schritte untereinander und finden heraus, woher die kleine Übertrags-Eins kommt.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Das schriftliche Subtrahieren durch Auffüllen aus dem stellengerechten Ergänzen herleiten und ausführen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Zahl und Operation",
+   "quelle": {
+    "id": "th26-m-3",
+    "t": "die schriftlichen Verfahren der Addition (mit bis zu drei Summanden), Subtraktion (mit bis zu zwei Subtrahenden)"
+   }
+  },
+  "amk": [
+   "Mathematisch darstellen",
+   "Mathematisch argumentieren"
+  ],
+  "kinderziel": "Heute finden wir heraus, wie man Minusaufgaben untereinander rechnet und wofür die kleine Eins da ist.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Rechenstrich",
+     "mass": "stellenweise",
+     "inhalt": "eine Minusaufgabe als Ergänzungsaufgabe",
+     "op": "lösen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem vorbereiteten Rechenstrich und den Sprungkarten für Einer, Zehner und Hunderter",
+     "erw": "indem er zusätzlich 624 − 357 mit zwei Überschreitungen an einem selbst gezeichneten Rechenstrich löst"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "durch den Vergleich von Rechenstrich und Rechnung untereinander",
+     "mass": "mit eigenen Worten",
+     "inhalt": "die Gemeinsamkeiten und Unterschiede beider Wege",
+     "op": "beschreiben"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit den Satzanfängen „Am Rechenstrich … In der Rechnung …“ und gleichen Farben für gleiche Sprünge",
+     "erw": "mit der Erklärung, warum man die Nullen der Sprünge nicht mehr hinschreibt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Hilfe der Stellenwerte",
+     "mass": "richtig",
+     "inhalt": "Minusaufgaben mit Übertrag im Verfahren des Auffüllens",
+     "op": "berechnen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mit mathematischen Objekten und Werkzeugen arbeiten"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit den Ein-Stern-Aufgaben, höchstens einem Übertrag und der Stellenwertkarte H Z E",
+     "erw": "mit zwei Überträgen, mit Nullen und mit unterschiedlich langen Zahlen"
+    },
+    "quelle": {
+     "id": "th26-m-3",
+     "t": "die schriftlichen Verfahren der Addition (mit bis zu drei Summanden), Subtraktion (mit bis zu zwei Subtrahenden)"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Beispiel der Aufgabe 526 minus 283",
+     "mass": "nachvollziehbar",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum die kleine Übertrags-Eins geschrieben wird"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit den Sprungkarten und dem Satzanfang „Die Eins steht für …“",
+     "erw": "mit einem eigenen Beispiel, in dem die Eins an der Zehnerstelle entsteht"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "bei einer falsch gerechneten Aufgabe",
+     "mass": "begründet",
+     "inhalt": "den Fehler",
+     "op": "erklären"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit der Frage „Welche Zahl musste größer werden?“ und dem Rechenstrich",
+     "erw": "mit einer eigenen Fehleraufgabe für das Nachbarkind"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 10,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zeigt ein Glas mit Kastanien und schreibt an die Tafel: Ziel 526, schon gesammelt 283.\nWartet ab, dann: „Was möchtet ihr wissen?“\nNimmt die Frage auf: „Wie viele Kastanien fehlen noch?“ und fragt: „Welche Rechnung passt? Überschlagt zuerst.“\nHält beide Schreibweisen fest: 526 − 283 = ___ und 283 + ___ = 526.\nKündigt an: „Heute rechnen wir das so kurz, wie Erwachsene es aufschreiben.“",
+    "kinder": "Beschreiben, was sie sehen, und stellen die Frage nach den fehlenden Kastanien.\nBesprechen mit dem Nachbarkind eine Rechnung und einen Überschlag, zum Beispiel „530 minus 280 sind 250“.\nNennen beide Schreibweisen und erklären, dass sie dieselbe Zahl suchen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Glas mit Kastanien oder Nüssen"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel: Ziel 526, schon gesammelt 283"
+     }
+    ],
+    "kommentar": "Die Sammelaktion ist eine Ergänzungssituation: Gesucht ist, was fehlt. Damit passt das Auffüllen zur Sache und nicht nur zur Rechenregel. Der Überschlag gibt eine Kontrolle, bevor gerechnet wird."
+   },
+   {
+    "phase": "Erarbeitung",
+    "min": 20,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Erkunden",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Teilt das Forscherblatt aus und legt fest: „Spring von 283 bis 526. Spring zuerst so, dass die Einer stimmen, dann die Zehner, dann die Hunderter.“\nGeht herum und fragt: „Bei welcher Zahl bist du nach dem ersten Sprung? Welche Stelle stimmt schon?“\nLegt für unsichere Paare Sprungkarten (+3, +40, +200) bereit.\nSammelt an der Tafel die Sprünge eines Paares und schreibt die Zahlen 283, 286, 326, 526 darunter.",
+    "kinder": "Zeichnen die Sprünge auf dem Rechenstrich ein und notieren die Zwischenzahlen.\nStellen fest: Nach dem ersten Sprung stimmen die Einer (286), nach dem zweiten die Zehner (326), nach dem dritten die Hunderter (526).\nAddieren die Sprünge: 3 und 40 und 200 ergeben 243.\nPrüfen mit dem Überschlag vom Anfang.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Sprungkarten +3, +40, +200"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Das stellenweise Ergänzen ist der bekannte halbschriftliche Weg, an den das Auffüllen anknüpfen kann [[pkbsr 2]]. Die feste Reihenfolge Einer, Zehner, Hunderter bereitet genau die Richtung der späteren Rechnung vor.",
+    "auftrag": [
+     "15 Minuten",
+     "Springe am Rechenstrich von 283 bis 526, Stelle für Stelle.",
+     "Zuerst allein, dann mit dem Nachbarkind",
+     "Sprungkarten, Stellenwertkarte H Z E",
+     "Fertig, wenn alle Sprünge und das Ergebnis dastehen.",
+     "Vergleicht die Zwischenzahlen.",
+     "Forscherblatt „Auffüllen“, Aufgabe 1 und 2"
+    ]
+   },
+   {
+    "phase": "Erarbeitung II",
+    "min": 15,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2,
+     3,
+     4
+    ],
+    "lehrer": "Schreibt 526 über 283 stellengerecht an die Tafel und spricht laut mit: „3 plus wie viel gleich 6? Ich schreibe 3.“\nBei den Zehnern: „8 plus wie viel gleich 2? Das geht nicht. Ich fülle bis 12 auf. Ich schreibe 4 und merke mir eine 1.“\nFragt: „Wohin gehört diese Eins? Sucht sie auf eurem Rechenstrich.“\nLässt die Hunderter von den Kindern sprechen.\nStellt den Forscherauftrag: „Was ist gleich? Was ist verschieden?“",
+    "kinder": "Sprechen die Sprechweise mit und rechnen die Hunderter: „2 plus 1 gleich 3, 3 plus 2 gleich 5, ich schreibe 2.“\nZeigen am Rechenstrich: Der Sprung +40 geht über den nächsten Hunderter, von 286 nach 326. Darum ist die Eins ein Hunderter.\nMarkieren im Forscherblatt gleiche Sprünge und gleiche Ziffern in gleicher Farbe.\nNennen Gemeinsamkeiten (stellenweise ergänzen) und Unterschiede (nur noch Ziffern, keine Zahlen mit Nullen).",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel mit Rechenstrich und Rechnung nebeneinander"
+     },
+     {
+      "typ": "thema",
+      "ref": "mathe/schriftliche-subtraktion?abschnitt=ideen",
+      "name": "Idee „Vom Ergänzen-Trick zum Auffüllen“ (Thema Schriftliche Subtraktion)"
+     }
+    ],
+    "kommentar": "Die beiden Wege stehen nebeneinander, damit die Kinder das neue Verfahren nicht nur nachmachen, sondern auf Bekanntes beziehen. Die Übertrags-Eins bekommt am Rechenstrich eine sichtbare Bedeutung: den neuen Hunderter.",
+    "auftrag": [
+     "8 Minuten",
+     "Vergleicht Rechenstrich und Rechnung und färbt Gleiches gleich.",
+     "Mit dem Nachbarkind",
+     "Zwei Farbstifte, Satzanfänge an der Tafel",
+     "Fertig, wenn mindestens eine Gemeinsamkeit und ein Unterschied dastehen.",
+     "Zwei Paare stellen ihre Sätze vor.",
+     "Forscherblatt „Auffüllen“, Aufgabe 3 bis 5"
+    ]
+   },
+   {
+    "phase": "Bewegungspause",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [],
+    "lehrer": "Ruft eine Ziffer: „Von 3 bis zur 6!“ oder „Von 8 bis zur 12!“",
+    "kinder": "Hüpfen so oft, wie es zum Ergänzen braucht, und rufen die Zahl.",
+    "medien": [],
+    "kommentar": "Die Bewegung wiederholt das Ergänzen innerhalb einer Stelle, also genau die Rechnung, die in jeder Spalte gebraucht wird."
+   },
+   {
+    "phase": "Übung",
+    "min": 22,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     3,
+     5
+    ],
+    "lehrer": "Stellt das Übungsblatt mit drei Sternstufen vor. Rät: „Beginne dort, wo du dich sicher fühlst.“\nSpricht mit unsicheren Kindern die ersten Aufgaben gemeinsam an der Tafel.\nFragt beim Herumgehen: „Zeig mir im Kopf den Sprung dazu.“\nSagt schnellen Kindern: „Erfindet eine Fehleraufgabe für euer Nachbarkind.“",
+    "kinder": "Wählen eine Sternstufe und rechnen in Karos mit kleiner Übertrags-Eins.\nSprechen leise mit: „Ich ergänze …, ich übertrage 1.“\nPrüfen jede Lösung mit der Plusaufgabe oder mit dem Überschlag.\nVergleichen mit dem Nachbarkind.\nSchnelle Kinder schreiben eine eigene Fehleraufgabe auf die Rückseite und tauschen sie.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     },
+     {
+      "typ": "werkz",
+      "ref": "laut",
+      "name": "Lautstärke"
+     }
+    ],
+    "kommentar": "Die Stufen steigern die Zahl der Überträge und enden mit Nullen und unterschiedlich langen Zahlen, wo typische Fehler entstehen [[pkbmsk7b 147]]. Wer noch unsicher ist, rechnet die nächste Aufgabe mit der Lehrkraft [[pkbpsub 14]].",
+    "auftrag": [
+     "18 Minuten",
+     "Rechne untereinander mit Übertrags-Eins.",
+     "Allein, danach mit dem Nachbarkind",
+     "Stellenwertkarte, Rechenstrich auf dem Forscherblatt",
+     "Fertig, wenn eine Sternstufe vollständig und geprüft ist.",
+     "Prüfe mit der Plusaufgabe.",
+     "Übungsblatt „Auffüllen mit Sternen“"
+    ]
+   },
+   {
+    "phase": "Sicherung",
+    "min": 10,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     4,
+     5
+    ],
+    "lehrer": "Schreibt 631 − 579 = 148 untereinander an die Tafel, ohne Kommentar.\nFragt nach einer Denkpause: „Kann das stimmen? Überschlagt und erklärt.“\nLässt die Aufgabe im Auffüllverfahren neu rechnen und fragt: „Was wurde hier gemacht?“\nSchreibt den Merksatz an: Ich fülle die untere Zahl auf. Geht es über die Zehn, merke ich mir 1 für die nächste Stelle.",
+    "kinder": "Überschlagen: „630 minus 580 sind 50. 148 ist viel zu groß.“\nEntdecken: Bei jeder Stelle wurde die kleinere von der größeren Ziffer abgezogen.\nRechnen richtig: 52.\nLesen den Merksatz gemeinsam.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel mit der Fehlerrechnung 631 − 579 = 148"
+     },
+     {
+      "typ": "frei",
+      "name": "Merksatz an der Tafel"
+     }
+    ],
+    "kommentar": "Der Fehler „immer die kleinere von der größeren Ziffer“ ist typisch [[pkbmsk7b 147]]. Ihn an einem fremden Beispiel zu besprechen, entlastet: Niemand wird bloßgestellt, und das Auffüllen wird gegen den Fehler abgegrenzt."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Zeigt die Frage: „Wo gehört deine kleine Eins hin? Erkläre am Rechenstrich.“\nStellt zum Nachdenken: „701 minus 698: Rechnest du das untereinander?“\nLässt mit dem Daumen einschätzen: „Ich kann erklären, wofür die Eins da ist.“",
+    "kinder": "Erklären an ihrem Beispiel: „Die Eins ist der neue Hunderter, über den ich beim Zehnersprung gekommen bin.“\nSagen zur zweiten Aufgabe: „Da fehlen nur 3. Das geht im Kopf.“\nZeigen ihre Selbsteinschätzung mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Das flexible Rechnen wird mitgesichert: Schriftlich ist nicht immer am besten [[pkbsasm 7]]. Die Daumenprobe zeigt, wer in der nächsten Stunde noch den Rechenstrich braucht."
+   }
+  ],
+  "material": "Je Kind: Forscherblatt „Auffüllen“, Übungsblatt „Auffüllen mit Sternen“, zwei Farbstifte, Stellenwertkarte H Z E\nFür Paare mit Unterstützung: Sprungkarten +3, +40, +200 zum Legen\nFür die Tafel: Glas mit Kastanien oder Nüssen, Fehlerrechnung 631 − 579 = 148, Merksatz",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Auffüllen ist Ergänzen Stelle für Stelle, die kleine Eins ist der erreichte nächste Stellenwert.\n– Das Verfahren wird aus dem Rechenstrich hergeleitet und erst dann knapp notiert.\n– Vorher prüfen, ob an der Schule das Auffüllen vereinbart ist. In den Folgestunden bleibt die Klasse bei diesem einen Verfahren.\n\nDifferenzierung\n– Basis: Sprungkarten, Stellenwertkarte, Ein-Stern-Aufgaben, die ersten Aufgaben gemeinsam an der Tafel.\n– Erweitert: Drei-Stern-Aufgaben mit Nullen und 504 − 67, eine eigene Fehleraufgabe erfinden.\n– Sprache: Satzanfänge und die Wörter auffüllen, Übertrag, Stelle hängen an der Tafel.\n\nWenn die Zeit knapp wird\n– Die Bewegungspause bleibt, die Fehlerbesprechung wird in die nächste Stunde verschoben.\n– Die Reflexion bleibt.",
+  "sachanalyse": "Schriftliches Rechnen\n– Schriftliches Rechnen folgt festen Schritten und arbeitet mit Ziffern statt mit ganzen Zahlen, die Grundlage sind Stellenwert- und Bündelungsprinzip [[pkbsr 2]]\n– Das Verfahren soll an verstandene halbschriftliche Strategien anknüpfen, damit es nicht nur nachgemacht wird [[pkbsr 2]]\nAuffüllen (Plus-Sprechweise)\n– Jede Minusaufgabe wird als Ergänzungsaufgabe gedeutet: statt 526 − 283 rechnet man 283 + __ = 526 [[pkbbi2 5]]\n– Gerechnet wird von rechts nach links, ein Übertrag wird mit einer kleinen Übertrags-Eins vermerkt [[pkbbi2 5]]\n– Für das Verständnis ist wichtig, dass Abziehen und Ergänzen gleichgewichtig im Unterricht vorkamen [[pkbbi2 5]]\n– Welche Übertragstechnik eingeführt wird, entscheidet die Lehrperson [[pkbmsk7b 144]]\nVergleich mit dem halbschriftlichen Weg\n– Das Auffüllen wird dem stellengerechten Ergänzen am Rechenstrich gegenübergestellt, mit der Frage „Was ist gleich? Was ist verschieden?“ [[pkbbi2 4–5]]\nTypische Fehler\n– Manche rechnen immer die größere minus die kleinere Ziffer, zum Beispiel 631 − 579 = 148 [[pkbmsk7b 147]]\n– Der Übertrag wird vergessen, zum Beispiel 726 − 351 = 475 [[pkbmsk7b 147]]\n– Bei unterschiedlicher Stellenzahl wird die kürzere Zahl falsch untergeschoben, etwa 847 − 63 als 847 − 630 [[pkbmsk7b 147]]\nFlexibel rechnen\n– Bei 701 − 698 ist das Ergänzen im Kopf einfacher als das schriftliche Verfahren mit zwei Überträgen [[pkbsr 2]]",
+  "lernvoraussetzungen": "Die Kinder rechnen halbschriftlich im Zahlenraum bis 1000, kennen den Rechenstrich und die Stellenwerte H, Z, E und haben Abziehen und Ergänzen schon genutzt. Die Schreibweise untereinander kennen sie vom schriftlichen Addieren.",
+  "lv": {
+   "vw": [
+    {
+     "t": "bis zur nächsten Zehnerzahl und bis 20 sicher ergänzen",
+     "kb": "sach",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "Zahlen stellengerecht untereinander schreiben",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "Sprünge am Rechenstrich eintragen und zusammenrechnen",
+     "kb": "methode",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "einen Rechenweg in ganzen Sätzen erklären",
+     "kb": "sach",
+     "tz": [
+      2,
+      4,
+      5
+     ]
+    },
+    {
+     "t": "eine Sternstufe selbst wählen",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Manche Kinder ziehen in jeder Spalte die kleinere von der größeren Ziffer ab.",
+     "b": [
+      "pkbmsk7b",
+      "147"
+     ]
+    },
+    {
+     "t": "Manche Kinder vergessen die Übertrags-Eins oder verrechnen sie in der falschen Spalte.",
+     "b": [
+      "pkbmsk7b",
+      "147"
+     ]
+    }
+   ],
+   "kons": [
+    {
+     "t": "Sprungkarten und Stellenwertkarte für unsichere Paare bereitlegen",
+     "art": "diff"
+    },
+    {
+     "t": "Drei Sternstufen auf dem Übungsblatt, eine Fehleraufgabe für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Sprechweise „ich ergänze, ich übertrage“ als Satzmuster sichtbar machen",
+     "art": "sprache"
+    },
+    {
+     "t": "Rechenstrich und Rechnung an der Tafel nebeneinander stehen lassen",
+     "art": "material"
+    },
+    {
+     "t": "Glas mit Kastanien, Sprungkarten und Blätter vor der Stunde bereitstellen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann am Rechenstrich stellenweise eine Minusaufgabe als Ergänzungsaufgabe lösen.",
+   "Der Schüler kann durch den Vergleich von Rechenstrich und Rechnung untereinander mit eigenen Worten die Gemeinsamkeiten und Unterschiede beider Wege beschreiben.",
+   "Der Schüler kann mit Hilfe der Stellenwerte richtig Minusaufgaben mit Übertrag im Verfahren des Auffüllens berechnen.",
+   "Der Schüler kann am Beispiel der Aufgabe 526 minus 283 nachvollziehbar begründen, warum die kleine Übertrags-Eins geschrieben wird.",
+   "Der Schüler kann bei einer falsch gerechneten Aufgabe begründet den Fehler erklären."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Forscherblatt: Auffüllen",
+   "s": {
+    "titel": "Wie viele fehlen noch?",
+    "groesse": 13,
+    "lin": "3"
+   },
+   "bs": [
+    {
+     "anw": "Von 283 bis 526: Springe zuerst zu den Einern, dann zu den Zehnern, dann zu den Hundertern.",
+     "von": 283,
+     "bis": 526,
+     "schritt": 243,
+     "beschr": 1,
+     "anzahl": 0,
+     "modus": "leer",
+     "typ": "zahlenstrahl",
+     "marken": []
+    },
+    {
+     "h": 8,
+     "typ": "abstand"
+    },
+    {
+     "anw": "Schreibe deine Sprünge auf. Wie viel hast du insgesamt ergänzt?",
+     "loesung": "283 + 3 = 286, 286 + 40 = 326, 326 + 200 = 526. Insgesamt 3 + 40 + 200 = 243.",
+     "niveau": 0,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Rechne dieselbe Aufgabe untereinander.",
+     "aufbau": "zufall",
+     "op": "−",
+     "n": 4,
+     "stellen": 3,
+     "summanden": 2,
+     "zweistellig": false,
+     "mitRest": false,
+     "frage": false,
+     "fz": 2,
+     "typ": "schriftlich",
+     "items": [
+      {
+       "zs": [
+        526,
+        283
+       ]
+      }
+     ]
+    },
+    {
+     "anw": "Was ist gleich? Was ist verschieden? Male gleiche Sprünge und Ziffern gleich an.",
+     "loesung": "Gleich: Ich ergänze Einer, Zehner und Hunderter nacheinander. Verschieden: Untereinander schreibe ich nur Ziffern und eine kleine Eins.",
+     "niveau": 0,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Wofür steht die kleine Eins bei den Hundertern?",
+     "loesung": "Sie steht für den Hunderter, über den ich beim Zehnersprung gekommen bin (286 und 40 sind 326).",
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Übungsblatt: Auffüllen mit Sternen",
+   "s": {
+    "titel": "Auffüllen mit Sternen",
+    "groesse": 13,
+    "lin": "3"
+   },
+   "bs": [
+    {
+     "anw": "Höchstens ein Übertrag. Rechne.",
+     "aufbau": "zufall",
+     "op": "−",
+     "n": 4,
+     "stellen": 3,
+     "summanden": 2,
+     "zweistellig": false,
+     "mitRest": false,
+     "frage": false,
+     "fz": 2,
+     "typ": "schriftlich",
+     "niveau": 1,
+     "plusZ": 3,
+     "items": [
+      {
+       "zs": [
+        487,
+        253
+       ]
+      },
+      {
+       "zs": [
+        563,
+        328
+       ]
+      },
+      {
+       "zs": [
+        745,
+        272
+       ]
+      }
+     ]
+    },
+    {
+     "anw": "Zwei Überträge. Überschlage zuerst.",
+     "aufbau": "zufall",
+     "op": "−",
+     "n": 4,
+     "stellen": 3,
+     "summanden": 2,
+     "zweistellig": false,
+     "mitRest": false,
+     "frage": false,
+     "fz": 2,
+     "typ": "schriftlich",
+     "niveau": 2,
+     "plusZ": 3,
+     "items": [
+      {
+       "zs": [
+        624,
+        357
+       ]
+      },
+      {
+       "zs": [
+        813,
+        465
+       ]
+      },
+      {
+       "zs": [
+        731,
+        248
+       ]
+      }
+     ]
+    },
+    {
+     "anw": "Mit Nullen und kürzeren Zahlen. Achte auf die Stellen.",
+     "aufbau": "zufall",
+     "op": "−",
+     "n": 4,
+     "stellen": 3,
+     "summanden": 2,
+     "zweistellig": false,
+     "mitRest": false,
+     "frage": false,
+     "fz": 2,
+     "typ": "schriftlich",
+     "niveau": 3,
+     "plusZ": 3,
+     "items": [
+      {
+       "zs": [
+        700,
+        286
+       ]
+      },
+      {
+       "zs": [
+        504,
+        67
+       ]
+      },
+      {
+       "zs": [
+        902,
+        709
+       ]
+      }
+     ]
+    },
+    {
+     "anw": "Für Schnelle: Wie rechnest du 701 − 698 am klügsten? Erkläre.",
+     "loesung": "Von 698 bis 701 fehlen 3. Das geht im Kopf und braucht kein schriftliches Verfahren.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

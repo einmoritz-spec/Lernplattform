@@ -1,0 +1,474 @@
+{
+ "thema": "sachunterricht/insekten-bienen",
+ "titel": "Vom Krabbeln zum Flattern: ein Daumenkino der Verwandlung",
+ "kurz": "Die Kinder spielen die Verwandlung, gestalten ein Daumenkino aus 12 Bildern und vergleichen Schmetterling und Heuschrecke.",
+ "klasse": "2",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "den Lebenszyklus ausgewählter Tiere beobachten und in einer Bildfolge dokumentieren",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-2",
+    "t": "den Lebenszyklus ausgewählter Tiere und Pflanzen beobachten und dokumentieren"
+   }
+  },
+  "kinderziel": "Heute bauen wir ein Daumenkino und zeigen, wie ein Insekt erwachsen wird.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit dem eigenen Körper und vier Stadienkarten",
+     "mass": "in der richtigen Reihenfolge",
+     "inhalt": "die Entwicklung des Schmetterlings",
+     "op": "darstellen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit Bild und Wort auf jeder Karte und im Nachmachen",
+     "erw": "mit einem eigenen Satz zu jedem Stadium"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "auf zwölf Bildfeldern",
+     "mass": "mit nur kleinen Änderungen von Bild zu Bild",
+     "inhalt": "die Verwandlung eines Insekts",
+     "op": "zeichnen"
+    },
+    "th": [
+     "methode",
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "die vorgezeichneten Bilder des Schmetterlings nachspuren, ergänzen und ausmalen",
+     "erw": "die Heuschrecke zwischen Ei und erwachsenem Tier frei zeichnen"
+    },
+    "quelle": {
+     "id": "th26-s-2",
+     "t": "den Lebenszyklus ausgewählter Tiere und Pflanzen beobachten und dokumentieren"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Blättern des getauschten Daumenkinos",
+     "mass": "in der richtigen Reihenfolge",
+     "inhalt": "die Verwandlung",
+     "op": "erzählen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den Wörtern Ei, Raupe, Puppe, Falter",
+     "erw": "mit den Wörtern Larve und Häutung"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Vergleich von Schmetterling und Heuschrecke",
+     "mass": "mit den Wörtern „mit Puppe“ und „ohne Puppe“",
+     "inhalt": "den Unterschied der beiden Entwicklungen",
+     "op": "erklären"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf die Puppenkarte und den Satz „Die Heuschrecke hat keine …“",
+     "erw": "mit dem Zusatz, wie die Larve der Heuschrecke erwachsen wird"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Zwei Tiere?",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Präsentation"
+    ],
+    "tz": [],
+    "lehrer": "Heftet zwei große Zeichnungen an die Tafel: links eine Raupe, rechts einen Schmetterling. Wartet.\nFragt: „Was haben die beiden miteinander zu tun?“\nSammelt Vermutungen als Strichliste: „dasselbe Tier“, „zwei Tiere“, „Mutter und Kind“.\nKündigt an: „Am Ende zeigt euer Daumen-Kino, was stimmt.“ Blättert ein selbst gebautes Daumenkino mit einem hüpfenden Ball vor.",
+    "kinder": "Schauen und beschreiben, zum Beispiel „Die Raupe hat keine Flügel.“\nVermuten und melden sich zu einer der drei Antworten.\nStaunen über den Ball, der sich zu bewegen scheint.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "zwei große Zeichnungen (Raupe, Falter), Demo-Daumenkino mit Ball"
+     }
+    ],
+    "kommentar": "Die beiden Bilder sehen so verschieden aus, dass eine echte Frage entsteht. Das Demo-Daumenkino zeigt früh, was am Ende entstehen soll und warum viele ähnliche Bilder nötig sind."
+   },
+   {
+    "phase": "Verwandlung spielen und legen",
+    "min": 14,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Rollenspiel"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Erzählt „Die Geschichte von Rita“ (Notizen) Abschnitt für Abschnitt und spielt mit: eingerollt als Ei, kriechend und fressend als Raupe, still und eingewickelt als Puppe, mit Flügeln als Falter.\nFragt nach jedem Teil: „Wie heißt Rita jetzt?“ und heftet die Stadienkarte an.\nMischt die Karten und lässt jedes Paar seinen eigenen Kartensatz zum Kreis legen.\nFragt: „Was kommt nach dem Falter?“",
+    "kinder": "Spielen die vier Stadien mit dem Körper.\nSprechen die Wörter Ei, Raupe, Puppe, Falter nach.\nLegen zu zweit die vier Karten in die richtige Reihenfolge und zeigen mit dem Finger den Weg.\nAntworten: „Der Falter legt wieder Eier, dann geht es von vorn los.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "4 Tafelkarten, 12 Sätze Stadienkarten"
+     }
+    ],
+    "kommentar": "Wer die Puppe selbst still gespielt hat, merkt sich, dass in dieser ruhigen Zeit viel geschieht. Das Legen zum Kreis sichert die Reihenfolge, bevor gezeichnet wird.",
+    "auftrag": [
+     "14 Minuten",
+     "Spielt die vier Stadien und legt die Karten in die richtige Reihenfolge.",
+     "Erst alle zusammen, dann zu zweit",
+     "Tafelkarten mit Bild",
+     "Fertig, wenn eure Karten einen Kreis bilden.",
+     "Vergleicht mit dem Paar nebenan.",
+     "Spiel und Kartenkreis"
+    ]
+   },
+   {
+    "phase": "Daumenkino zeichnen",
+    "min": 27,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Zeigt beide Blätter und lässt wählen: Schmetterling (vorgezeichnet) oder Heuschrecke (frei zeichnen). Achtet darauf, dass in jedem Tischpaar möglichst beide vorkommen.\nErklärt an Bild 3 und 4: „Von Bild zu Bild ändert sich nur ein bisschen. Der graue Streifen bleibt leer.“\nLiest für die Heuschrecke vor: „Aus dem Ei schlüpft eine Larve. Bei jeder Häutung wird sie der erwachsenen Schrecke ähnlicher.“\nGeht herum und fragt: „Was ist bei Bild 8 anders als bei Bild 7?“",
+    "kinder": "Wählen ein Blatt.\nSchmetterling: spuren Bild 8 nach, zeichnen den zweiten Flügel in Bild 12 und malen alle Tiere gleich an.\nHeuschrecke: zeichnen die Bilder 2 bis 11 mit wachsender Larve, Flügel erst klein, dann ganz. Die alte Haut zeichnen sie bei den Häutungen daneben.\nWer früher fertig ist, malt ein Deckblatt mit Titel.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "Buntstifte, dünne Filzstifte"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die Verwandlung in kleine Schritte zu zerlegen, verlangt genaues Nachdenken über die Übergänge. Die Vorzeichnung nimmt die Zeichenhürde weg, ohne das Nachdenken über die Reihenfolge zu ersparen.",
+    "auftrag": [
+     "27 Minuten",
+     "Gestalte deine 12 Bilder.",
+     "Allein, leise Fragen an das Nachbarkind",
+     "Kartenkreis, Tafelkarten, vorgezeichnete Bilder",
+     "Fertig, wenn alle 12 Felder fertig sind und dein Name auf Bild 1 steht.",
+     "Fahre mit dem Finger von Bild 1 bis 12: Gibt es einen Sprung?",
+     "Bilder für das Daumenkino"
+    ]
+   },
+   {
+    "phase": "Flatterpause",
+    "min": 4,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [],
+    "lehrer": "Ruft nacheinander „Ei“, „Raupe“, „Puppe“, „Falter“ und zum Schluss durcheinander.",
+    "kinder": "Stellen das gerufene Stadium dar und schütteln dabei Hände und Schultern aus.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "freie Fläche neben den Tischen"
+     }
+    ],
+    "kommentar": "Nach der feinen Zeichenarbeit brauchen Hände und Augen Erholung. Die durcheinander gerufenen Wörter festigen nebenbei die Begriffe."
+   },
+   {
+    "phase": "Schneiden und Heften",
+    "min": 10,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Macht vor: erst die zwei Längsschnitte zu drei Streifen, dann jeden Streifen an den Strichlinien teilen.\nZeigt das Stapeln: 1 oben, 12 unten, rechte Kanten bündig, Foldbackklammer über den grauen Streifen.\nZeigt das Blättern und hilft beim Klammern.",
+    "kinder": "Schneiden die 12 Bilder aus.\nLegen sie nach den Zahlen aufeinander.\nDas Nachbarkind liest die Zahlen mit und prüft.\nKlammern und probieren das Blättern.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Scheren, 24 Foldbackklammern"
+     }
+    ],
+    "kommentar": "Die Zahlen auf den Bildern machen die Kontrolle selbstständig möglich. Die Klammer lässt sich im Unterschied zum Tacker wieder öffnen, wenn ein Bild falsch liegt."
+   },
+   {
+    "phase": "Tauschen und Erzählen",
+    "min": 8,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Partnerkontrolle",
+     "Erzählen"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Lässt die Daumenkinos tauschen, möglichst Schmetterling gegen Heuschrecke.\nGibt den Auftrag: „Blättere langsam und erzähle. Das Kind, dem es gehört, hört zu und sagt, was stimmt.“",
+    "kinder": "Blättern das fremde Daumenkino und erzählen, zum Beispiel „Erst ist da ein Ei, dann kriecht die Raupe heraus.“\nHören zu und verbessern freundlich.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "die Daumenkinos"
+     }
+    ],
+    "kommentar": "Am fremden Bildheft muss das Kind die Entwicklung selbst in Worte fassen und kann nicht nur die eigene Zeichenidee wiederholen.",
+    "auftrag": [
+     "8 Minuten",
+     "Erzähle zum Daumenkino deines Partners.",
+     "Zu zweit, nacheinander",
+     "Tafelkarten mit den Wörtern",
+     "Fertig, wenn beide einmal erzählt haben.",
+     "Das Besitzerkind hebt den Daumen, wenn die Reihenfolge stimmt.",
+     "Erzählen und Zuhören"
+    ]
+   },
+   {
+    "phase": "Wo fehlt die Puppe?",
+    "min": 10,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Think-Pair-Share",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Zeichnet zwei Reihen an die Tafel: Schmetterling und Heuschrecke.\nFragt: „Halte beide Daumenkinos nebeneinander. Was ist bei der Heuschrecke anders?“\nHängt mit den Kindern die Stadienkarten in die Reihen und lässt bei der Heuschrecke die Puppe weg.\nHält die zwei Merksätze fest (Notizen).",
+    "kinder": "Denken kurz allein und vergleichen dann zu zweit.\nNennen: „Die Heuschrecke hat keine Puppe.“, „Die kleine sieht schon fast aus wie die große.“\nHeften die Karten an und lesen die Merksätze.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafelkarten, je ein Daumenkino beider Arten"
+     }
+    ],
+    "kommentar": "Erst der Vergleich zeigt, dass nicht jedes Insekt sich verpuppt. So wird aus dem Schmetterling kein Muster für alle Insekten.",
+    "auftrag": [
+     "10 Minuten",
+     "Vergleicht Schmetterling und Heuschrecke.",
+     "Zu zweit, dann alle",
+     "Daumenkinos, Satzanfang „Bei der Heuschrecke …“",
+     "Fertig, wenn ihr einen Unterschied nennen könnt.",
+     "Prüft ihn an den Daumenkinos.",
+     "Vergleich der Entwicklungen"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Daumenprobe",
+     "Blitzlicht"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Zeigt wieder die beiden Zeichnungen vom Anfang: „Ein Tier oder zwei?“\nStellt das Rätsel: „Ich war nie eine Puppe und habe mich mehrmals gehäutet. Wer bin ich?“\nLässt mit dem Daumen einschätzen: „Ich kann zu meinem Daumenkino erzählen.“\nFragt: „Welches Bild war am schwersten und warum?“",
+    "kinder": "Antworten: „Ein Tier, es hat sich verwandelt.“\nLösen das Rätsel: „die Heuschrecke“.\nSchätzen sich ein.\nZeigen das schwierige Bild und begründen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "die Zeichnungen vom Anfang, Strichliste"
+     }
+    ],
+    "kommentar": "Die Rückkehr zur Strichliste macht sichtbar, wie sich die Vermutung verändert hat. Die Frage nach dem schwersten Bild führt meist zu den Übergängen, also zum Kern."
+   }
+  ],
+  "material": "Je Kind: 1 Blatt „Schmetterling“ oder „Heuschrecke“ auf festem Papier (etwa 160 g), Schere, Buntstifte, 1 Foldbackklammer; Blätter mit Reserve: etwa 18 mal Schmetterling, 12 mal Heuschrecke\nStadienkarten: 12 Sätze (je Paar) aus 4 Karten: „Ei“, „Raupe“, „Puppe“, „Falter“, jede mit einer kleinen Skizze wie in den Bildern 1, 4, 8 und 12 des Blattes\nTafelkarten groß: „Ei“, „Raupe“, „Puppe“, „Falter“, „Ei“, „Larve“, „erwachsene Heuschrecke“\nLehrkraft: zwei große Zeichnungen (Raupe, Falter), ein Demo-Daumenkino (12 Zettel, ein Ball, der nach unten fällt und wieder hochspringt), ein fertig gebautes Blatt Schmetterling zum Vorzeigen, Timer\nBasis: Blatt Schmetterling mit Vorzeichnungen. Erweitert: Blatt Heuschrecke, nur Ei und erwachsenes Tier sind gezeichnet.\nVorher selbst ein Daumenkino aus jedem Blatt bauen und die Blätterrichtung erproben. Läuft die Geschichte rückwärts, legen die Kinder 12 nach oben.",
+  "notizen": "Didaktischer Schwerpunkt\n– Kern ist die Entwicklung: Beim Schmetterling liegt zwischen Raupe und Falter die Puppe, bei der Heuschrecke wird die Larve Schritt für Schritt ähnlicher.\n– Blütenbesuch und Bestäubung sind nicht Thema dieser Stunde.\n– Raupenfüße im Bild sind vereinfacht. Nicht an ihnen Beine zählen lassen.\nText zum Vorlesen: Die Geschichte von Rita\n– „Auf einem Blatt klebt ein winziges Ei. Darin liegt Rita, ganz zusammengerollt.“\n– „Knack! Rita schlüpft. Sie ist eine Raupe. Sie kriecht und frisst und frisst. Ihre Haut wird zu eng. Sie streift die alte Haut ab, darunter ist schon eine neue.“\n– „Eines Tages hängt sich Rita an einen Zweig. Sie wird zur Puppe. Von außen rührt sich fast nichts. Innen baut sich ihr ganzer Körper um.“\n– „Die Hülle reißt auf. Heraus kriecht ein Falter mit zerknitterten Flügeln. Rita wartet, bis sie glatt und fest sind. Dann flattert sie los und legt später selbst Eier.“\nTafelbild\n– Schmetterling: Ei, Raupe, Puppe, Falter. Er verwandelt sich vollständig.\n– Heuschrecke: Ei, Larve, erwachsene Heuschrecke. Sie hat keine Puppe.\nDifferenzierung\n– Basis: vorgezeichnete Bilder nachspuren, den zweiten Flügel ergänzen und ausmalen; erzählen mit den vier Wörtern.\n– Erweitert: die Heuschrecke zwischen Bild 1 und 12 selbst zeichnen; erklären mit „ohne Puppe“ und „Häutung“.\n– Alle spielen, bauen ein Daumenkino, erzählen und vergleichen.\nSicherheit\n– Mit der Schere nur am Platz arbeiten. Klammern nicht an Finger oder Ohren klemmen.\n– Falls echte Raupen gezeigt werden: nur aus dem Fachhandel und die Falter wieder freilassen.\nWenn die Zeit knapp wird\n– Nur die Tiere ausmalen, kein Deckblatt. Das Erzählen beim Partner kann in die nächste Stunde wandern, der Vergleich bleibt.",
+  "sachanalyse": "Vollständige Verwandlung\n– Viele Insekten durchlaufen nacheinander Ei, Larve, Puppe und erwachsenes Tier [[anlsch]] [[lkb 160]]\n– Die Larve frisst, wächst, häutet sich mehrmals und verpuppt sich [[anlsch]] [[lkb 160]]\n– In der Puppe entsteht daraus das erwachsene Tier [[anlsch]] [[lkb 160]]\n– Beim Schmetterling heißt die Larve Raupe [[anlsch]] [[lkb 160]]\n\nUnvollständige Verwandlung\n– Heuschrecken haben keine Puppe [[nabheu]]\n– Aus dem Ei schlüpft eine Larve, die mit jeder Häutung der fertigen Schrecke ähnlicher wird [[nabheu]]\n\nDer Körper der Insekten\n– Ein Außenskelett umgibt den Körper [[lhins]]\n– Der Panzer besteht aus Chitin [[wb 43]]\n– Etwa eine Million Insektenarten sind bestimmt, vermutlich gibt es noch viel mehr [[spinse]]\n",
+  "lernvoraussetzungen": "Die Kinder haben Raupen und Schmetterlinge schon gesehen oder in Büchern betrachtet. Sie können mit der Schere an geraden Linien schneiden und eine kleine Zeichnung anfertigen. Das Wort Puppe in diesem Sinn ist für viele neu.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Bilder in eine zeitliche Reihenfolge bringen",
+     "kb": "methode",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "an geraden Linien schneiden und Zahlen bis 12 ordnen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "zu Bildern in ganzen Sätzen erzählen",
+     "kb": "sach",
+     "tz": [
+      3,
+      4
+     ]
+    },
+    {
+     "t": "einem anderen Kind zuhören und freundlich verbessern",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Raupe und Schmetterling sind zwei verschiedene Tiere."
+    },
+    {
+     "t": "In der Puppe schläft die Raupe nur, und Flügel wachsen außen dazu."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Vorgezeichnetes und fast leeres Blatt zur Wahl anbieten",
+     "art": "diff"
+    },
+    {
+     "t": "Deckblatt als Zusatz für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter Ei, Raupe, Larve, Puppe, Falter, Häutung mit Bild an der Tafel",
+     "art": "sprache"
+    },
+    {
+     "t": "Auf festes Papier kopieren und Blätterrichtung vorher erproben",
+     "art": "material"
+    },
+    {
+     "t": "Scheren und Klammern erst zur Schneidephase austeilen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann mit dem eigenen Körper und vier Stadienkarten in der richtigen Reihenfolge die Entwicklung des Schmetterlings darstellen.",
+   "Der Schüler kann auf zwölf Bildfeldern mit nur kleinen Änderungen von Bild zu Bild die Verwandlung eines Insekts zeichnen.",
+   "Der Schüler kann beim Blättern des getauschten Daumenkinos in der richtigen Reihenfolge die Verwandlung erzählen.",
+   "Der Schüler kann am Vergleich von Schmetterling und Heuschrecke mit den Wörtern „mit Puppe“ und „ohne Puppe“ den Unterschied der beiden Entwicklungen erklären."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Daumenkino: Schmetterling",
+   "s": {
+    "titel": "Mein Daumenkino: Schmetterling",
+    "groesse": 15
+   },
+   "bs": [
+    {
+     "text": "Spure Bild 8 nach. Zeichne in Bild 12 den zweiten Flügel. Male das Tier immer gleich an.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "src": "data:image/svg+xml;charset=utf-8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 600' width='600' height='600' fill='none' stroke='%23222' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'><defs><g id='t'><path d='M58 20 Q120 10 190 18' stroke-width='5'/></g><g id='l'><path d='M62 122 Q122 92 188 122 Q122 148 62 122 Z'/><path d='M62 122 H180' stroke-width='1.4'/></g><g id='c'><rect x='1' y='1' width='198' height='148' stroke='%23777' stroke-width='1.4' stroke-dasharray='7 5'/><rect x='3' y='3' width='44' height='144' fill='%23ececec' stroke='none'/></g></defs><style>text%7Bfont:700 20px sans-serif%3Bfill:%23222%3Bstroke:none%3Btext-anchor:middle%7D.k%7Bfont:14px sans-serif%7D</style><g transform='translate(0 0)'><use href='%23c'/><text x='24' y='28'>1</text><use href='%23t'/><use href='%23l'/><ellipse cx='123' cy='112' rx='8' ry='10' fill='%23fff'/></g><g transform='translate(200 0)'><use href='%23c'/><text x='24' y='28'>2</text><use href='%23t'/><use href='%23l'/><path d='M113 108 l5 5 l5 -6 l5 6 l5 -5 q3 20 -10 20 q-13 0 -10 -20 z' fill='%23fff'/><circle cx='123' cy='101' r='6' fill='%23fff'/><circle cx='125' cy='100' r='1.4' fill='%23222'/></g><g transform='translate(400 0)'><use href='%23c'/><text x='24' y='28'>3</text><use href='%23t'/><use href='%23l'/><circle cx='108' cy='112' r='5' fill='%23fff'/><path d='M108 117 v4' /><circle cx='116' cy='112' r='5' fill='%23fff'/><path d='M116 117 v4' /><circle cx='124' cy='112' r='5' fill='%23fff'/><path d='M124 117 v4' /><circle cx='131' cy='110' r='7' fill='%23fff'/><circle cx='134' cy='108' r='1.6' fill='%23222'/><path d='M131 103 l-2 -8 M136 105 l5 -7'/></g><g transform='translate(0 150)'><use href='%23c'/><text x='24' y='28'>4</text><use href='%23t'/><use href='%23l'/><circle cx='92' cy='110' r='7' fill='%23fff'/><path d='M92 117 v4' /><circle cx='103' cy='110' r='7' fill='%23fff'/><path d='M103 117 v4' /><circle cx='114' cy='110' r='7' fill='%23fff'/><path d='M114 117 v4' /><circle cx='125' cy='110' r='7' fill='%23fff'/><path d='M125 117 v4' /><circle cx='135' cy='110' r='7' fill='%23fff'/><path d='M135 117 v4' /><circle cx='146' cy='108' r='9' fill='%23fff'/><circle cx='149' cy='106' r='1.6' fill='%23222'/><path d='M146 99 l-2 -8 M151 101 l5 -7'/></g><g transform='translate(200 150)'><use href='%23c'/><text x='24' y='28'>5</text><use href='%23t'/><use href='%23l'/><path d='M66 116 q6 -10 11 0 q6 -10 11 0 q5 -8 9 1' stroke-dasharray='3 3'/><circle cx='106' cy='106' r='9' fill='%23fff'/><path d='M106 115 v4' /><circle cx='120' cy='106' r='9' fill='%23fff'/><path d='M120 115 v4' /><circle cx='134' cy='106' r='9' fill='%23fff'/><path d='M134 115 v4' /><circle cx='148' cy='106' r='9' fill='%23fff'/><path d='M148 115 v4' /><circle cx='162' cy='106' r='9' fill='%23fff'/><path d='M162 115 v4' /><circle cx='176' cy='104' r='11' fill='%23fff'/><circle cx='179' cy='102' r='1.6' fill='%23222'/><path d='M176 93 l-2 -8 M181 95 l5 -7'/></g><g transform='translate(400 150)'><use href='%23c'/><text x='24' y='28'>6</text><use href='%23t'/><use href='%23l'/><path d='M123 19 v8'/><g transform='translate(123 33) rotate(90)'><circle cx='0' cy='0' r='8' fill='%23fff'/><circle cx='12' cy='0' r='8' fill='%23fff'/><circle cx='25' cy='0' r='8' fill='%23fff'/><circle cx='37' cy='0' r='8' fill='%23fff'/><circle cx='50' cy='0' r='8' fill='%23fff'/><circle cx='62' cy='-2' r='10' fill='%23fff'/><circle cx='65' cy='-4' r='1.6' fill='%23222'/><path d='M62 -12 l-2 -8 M67 -10 l5 -7'/></g></g><g transform='translate(0 300)'><use href='%23c'/><text x='24' y='28'>7</text><use href='%23t'/><use href='%23l'/><path d='M123 19 v10'/><path d='M123 29 C141 38 140 62 133 76 L123 82 L113 76 C106 62 105 38 123 29 Z' fill='%23fff'/><g fill='%23fff'><circle cx='123' cy='88' r='9'/><circle cx='123' cy='101' r='10'/></g><path d='M110 52 q13 7 26 0 M112 66 q11 6 22 0'/></g><g transform='translate(200 300)'><use href='%23c'/><text x='24' y='28'>8</text><use href='%23t'/><use href='%23l'/><g stroke-dasharray='5 5'><path d='M123 19 v12'/><path d='M123 31 C143 40 142 66 134 82 Q123 104 112 82 C104 66 103 40 123 31 Z' fill='%23fff'/><path d='M110 56 q13 7 26 0 M112 70 q11 6 22 0 M116 83 q7 4 14 0'/></g></g><g transform='translate(400 300)'><use href='%23c'/><text x='24' y='28'>9</text><use href='%23t'/><use href='%23l'/><path d='M123 19 v12'/><path d='M123 31 C143 40 142 66 134 82 Q123 104 112 82 C104 66 103 40 123 31 Z' fill='%23fff'/><path d='M110 56 q13 7 26 0 M112 70 q11 6 22 0 M116 83 q7 4 14 0'/><path d='M123 66 l-6 9 l9 7 l-8 10' stroke-width='3'/></g><g transform='translate(0 450)'><use href='%23c'/><text x='24' y='28'>10</text><use href='%23t'/><use href='%23l'/><path d='M123 19 v12 M123 31 C142 40 141 60 136 72 l-7 -6 l-6 8 l-6 -8 l-7 6 C105 60 104 40 123 31' /><ellipse cx='123' cy='92' rx='5' ry='16' fill='%23fff'/><circle cx='123' cy='73' r='6' fill='%23fff'/><path d='M119 86 q-20 2 -14 20 q10 4 14 -10 M127 86 q20 2 14 20 q-10 4 -14 -10 M120 68 l-9 -6 M126 68 l9 -6'/></g><g transform='translate(200 450)'><use href='%23c'/><text x='24' y='28'>11</text><use href='%23t'/><use href='%23l'/><g transform='translate(123 62) scale(0.55 0.75)'><path d='M4 -6 C20 -40 62 -44 60 -18 C58 -4 30 2 5 2 Z' fill='%23fff'/><path d='M5 4 C36 4 56 22 44 36 C30 50 10 30 4 10 Z' fill='%23fff'/><circle cx='38' cy='-20' r='7'/><circle cx='30' cy='24' r='5'/></g><g transform='translate(123 62) scale(-0.55 0.75)'><path d='M4 -6 C20 -40 62 -44 60 -18 C58 -4 30 2 5 2 Z' fill='%23fff'/><path d='M5 4 C36 4 56 22 44 36 C30 50 10 30 4 10 Z' fill='%23fff'/><circle cx='38' cy='-20' r='7'/><circle cx='30' cy='24' r='5'/></g><ellipse cx='123' cy='68' rx='5' ry='22' fill='%23fff'/><circle cx='123' cy='42' r='6' fill='%23fff'/><path d='M120 37 q-8 -12 -14 -12 M126 37 q8 -12 14 -12'/></g><g transform='translate(400 450)'><use href='%23c'/><text x='24' y='28'>12</text><use href='%23t'/><use href='%23l'/><g transform='translate(123 62) scale(1 1)'><path d='M4 -6 C20 -40 62 -44 60 -18 C58 -4 30 2 5 2 Z' fill='%23fff'/><path d='M5 4 C36 4 56 22 44 36 C30 50 10 30 4 10 Z' fill='%23fff'/><circle cx='38' cy='-20' r='7'/><circle cx='30' cy='24' r='5'/></g><ellipse cx='123' cy='68' rx='5' ry='22' fill='%23fff'/><circle cx='123' cy='42' r='6' fill='%23fff'/><path d='M120 37 q-8 -12 -14 -12 M126 37 q8 -12 14 -12'/></g></svg>",
+     "ratio": 1,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Daumenkino: Heuschrecke",
+   "s": {
+    "titel": "Mein Daumenkino: Heuschrecke",
+    "groesse": 15
+   },
+   "bs": [
+    {
+     "text": "Zeichne die Bilder 2 bis 11. Die Larve wird Schritt für Schritt größer. Der graue Streifen bleibt leer.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "src": "data:image/svg+xml;charset=utf-8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 600' width='600' height='600' fill='none' stroke='%23222' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'><defs><g id='t'><path d='M58 20 Q120 10 190 18' stroke-width='5'/></g><g id='l'><path d='M62 122 Q122 92 188 122 Q122 148 62 122 Z'/><path d='M62 122 H180' stroke-width='1.4'/></g><g id='c'><rect x='1' y='1' width='198' height='148' stroke='%23777' stroke-width='1.4' stroke-dasharray='7 5'/><rect x='3' y='3' width='44' height='144' fill='%23ececec' stroke='none'/></g></defs><style>text%7Bfont:700 20px sans-serif%3Bfill:%23222%3Bstroke:none%3Btext-anchor:middle%7D.k%7Bfont:14px sans-serif%7D</style><g transform='translate(0 0)'><use href='%23c'/><text x='24' y='28'>1</text><path d='M62 90 H190' stroke-width='3'/><g fill='%23fff'><ellipse cx='112' cy='110' rx='6' ry='14' transform='rotate(-25 112 110)'/><ellipse cx='126' cy='110' rx='6' ry='14'/><ellipse cx='140' cy='110' rx='6' ry='14' transform='rotate(25 140 110)'/></g><text x='123' y='145' class='k'>Eier in der Erde</text></g><g transform='translate(200 0)'><use href='%23c'/><text x='24' y='28'>2</text><path d='M62 130 H190' stroke-width='3'/></g><g transform='translate(400 0)'><use href='%23c'/><text x='24' y='28'>3</text><path d='M62 130 H190' stroke-width='3'/><text x='123' y='145' class='k'>Larve schl%C3%BCpft</text></g><g transform='translate(0 150)'><use href='%23c'/><text x='24' y='28'>4</text><path d='M62 130 H190' stroke-width='3'/></g><g transform='translate(200 150)'><use href='%23c'/><text x='24' y='28'>5</text><path d='M62 130 H190' stroke-width='3'/><text x='123' y='145' class='k'>H%C3%A4utung</text></g><g transform='translate(400 150)'><use href='%23c'/><text x='24' y='28'>6</text><path d='M62 130 H190' stroke-width='3'/><text x='123' y='145' class='k'>etwas gr%C3%B6%C3%9Fer</text></g><g transform='translate(0 300)'><use href='%23c'/><text x='24' y='28'>7</text><path d='M62 130 H190' stroke-width='3'/></g><g transform='translate(200 300)'><use href='%23c'/><text x='24' y='28'>8</text><path d='M62 130 H190' stroke-width='3'/><text x='123' y='145' class='k'>wieder H%C3%A4utung</text></g><g transform='translate(400 300)'><use href='%23c'/><text x='24' y='28'>9</text><path d='M62 130 H190' stroke-width='3'/></g><g transform='translate(0 450)'><use href='%23c'/><text x='24' y='28'>10</text><path d='M62 130 H190' stroke-width='3'/><text x='123' y='145' class='k'>noch gr%C3%B6%C3%9Fer</text></g><g transform='translate(200 450)'><use href='%23c'/><text x='24' y='28'>11</text><path d='M62 130 H190' stroke-width='3'/></g><g transform='translate(400 450)'><use href='%23c'/><text x='24' y='28'>12</text><path d='M62 130 H190' stroke-width='3'/><ellipse cx='118' cy='92' rx='38' ry='14' fill='%23fff'/><circle cx='162' cy='86' r='14' fill='%23fff'/><circle cx='167' cy='82' r='2.5' fill='%23222'/><path d='M164 72 Q150 44 118 36 M170 73 Q172 48 152 36'/><path d='M84 86 Q122 64 154 80 Q120 88 84 86 Z' fill='%23fff'/><path d='M108 100 L84 62 L66 130 h-6 M128 104 l-6 26 h8 M146 100 l12 30 h8'/><text x='123' y='145' class='k'>erwachsene Schrecke</text></g></svg>",
+     "ratio": 1,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
+    }
+   ]
+  }
+ ]
+}

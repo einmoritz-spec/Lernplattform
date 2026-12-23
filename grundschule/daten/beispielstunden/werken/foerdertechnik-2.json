@@ -1,0 +1,390 @@
+{
+ "thema": "werken/foerdertechnik",
+ "titel": "Wettbauen um den Kran, der nicht kippt",
+ "kurz": "Die Gruppen bauen einen Kran, hängen Murmeln innen und außen an und halten ihn mit Gegengewicht und Abstützung standfest.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Am Kranmodell erproben, wie Gegengewicht und Abstützung das Kippen verhindern, und Sicherheitsregeln an Förderanlagen beachten",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th26-we-11",
+    "t": "im Hinblick auf die Stabilität, Funktionalität und Sicherheit geeignete konstruktive Lösungen erkennen und benennen"
+   }
+  },
+  "kinderziel": "Heute bauen wir einen Kran und finden heraus, was ihn vor dem Umkippen schützt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach dem Versuch mit Eimer und Besenstiel",
+     "mass": "mit eigenen Worten",
+     "inhalt": "den Unterschied zwischen einer Last nah am Körper und weit außen",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "daw": "erkundenT",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Weit außen fühlt sich der Eimer …“",
+     "erw": "mit einem Satz, der „je weiter …, desto …“ enthält"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Vierergruppe nach dem Bauschritt-Plakat",
+     "mass": "standfest",
+     "inhalt": "ein Kranmodell mit Turm, Ausleger und Lastbecher",
+     "op": "montieren"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "daw": "konstruieren",
+    "diff": {
+     "an": true,
+     "basis": "mit fertig beschwertem Turm und angezeichneten Stellen für Ausleger und Becher",
+     "erw": "mit einer verschiebbaren Laufkatze am Ausleger"
+    },
+    "quelle": {
+     "id": "th26-we-12",
+     "t": "Ideen gemeinsam entwickeln und arbeitsteilig organisieren"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "durch Anhängen einzelner Murmeln",
+     "mass": "genau",
+     "inhalt": "die Tragfähigkeit des Krans innen und außen",
+     "op": "ermitteln"
+    },
+    "th": [
+     "methode",
+     "sach"
+    ],
+    "ab": "II",
+    "daw": "erkundenT",
+    "diff": {
+     "an": true,
+     "basis": "mit den zwei festen Marken „innen“ und „außen“ und Strichliste",
+     "erw": "mit drei Marken „innen“, „Mitte“, „außen“, Tabelle und Vorhersage für die Mitte"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am eigenen Kran",
+     "mass": "mit „weil“",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum ein Gegengewicht das Kippen verhindern kann"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "daw": "praesentierenT",
+    "diff": {
+     "an": true,
+     "basis": "mit den Wortkarten „Last“, „Gegengewicht“, „andere Seite“",
+     "erw": "mit einer Erklärung, warum auch ein zu großes Gegengewicht den Kran kippen kann"
+    },
+    "quelle": {
+     "id": "th26-we-11",
+     "t": "im Hinblick auf die Stabilität, Funktionalität und Sicherheit geeignete konstruktive Lösungen erkennen und benennen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Abnahmetermin",
+     "mass": "verlässlich",
+     "inhalt": "den Bereich unter der Last",
+     "op": "absperren"
+    },
+    "th": [
+     "selbst",
+     "sozial"
+    ],
+    "ab": "I",
+    "daw": "praesentierenT",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Schild „Stopp“ als Sperrposten an einer Seite",
+     "erw": "mit der Begründung der Regel für echte Baustellen"
+    },
+    "quelle": {
+     "id": "th26-we-12",
+     "t": "Wissen zum sicherheitsbewussten Verhalten im Zusammenhang mit Transport-/ Fördermitteln sowie auf Baustellen nutzen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Eimer am Besenstiel",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Versuch",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Hängt einen Eimer mit drei Büchern an einen Besenstiel. Ein Kind hält den Stiel am Ende mit beiden Händen, der Eimer hängt nah an den Händen, dicht über dem Boden.\nSchiebt den Eimer weit nach vorn: „Was merkst du?“ Höchstens fünf Sekunden, dann abstellen. Ein zweites Kind wiederholt es.\nZeigt das Bild eines Turmdrehkrans: „Seine Last hängt weit außen. Warum fällt er nicht um?“\nNennt den Auftrag: Jede Gruppe baut einen Kran und bringt ihn zum Abnahmetermin.",
+    "kinder": "Halten den Eimer und beschreiben: „Außen zieht er viel mehr nach unten.“\nDie anderen beobachten Arme und Körper: „Du lehnst dich nach hinten.“\nVermuten: „Er ist festgeschraubt“, „Hinten ist etwas Schweres“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Besenstiel, Eimer mit drei Büchern"
+     },
+     {
+      "typ": "frei",
+      "name": "Bild eines Turmdrehkrans"
+     }
+    ],
+    "kommentar": "Die Kinder spüren am eigenen Arm, dass dieselbe Last außen stärker zieht. Das Zurücklehnen ist schon eine Spur zum Gegengewicht."
+   },
+   {
+    "phase": "Bauen nach Plakat",
+    "min": 25,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Lernwerkstatt"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Zeigt den Musterkran und das Plakat mit vier Bauschritten (Notizen), ohne ein Gegengewicht zu zeigen.\nVerteilt je Gruppe die Kiste und die Rollen: Turm halten, Ausleger ankleben, Becher bauen, Marken messen.\nFragt: „Ist der Turm unten beschwert? Liegt der Ausleger gerade?“ und hilft beim Klebeband.\nGibt schnellen Gruppen den Pappring mit Büroklammer-Haken als Laufkatze.",
+    "kinder": "Bauen den Ausleger auf den beschwerten Milchkarton: vorn 35 cm, hinten 15 cm ab Turmmitte.\nMessen die Marken „innen“ (10 cm) und „außen“ (30 cm) ab Turmmitte.\nBasteln den Lastbecher mit Fadenbügel und Drahthaken aus einer Büroklammer.\nPrüfen: Der leere Kran steht frei.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe: Kiste nach Materialliste"
+     },
+     {
+      "typ": "frei",
+      "name": "Plakat mit Bauschritten"
+     },
+     {
+      "typ": "frei",
+      "name": "Musterkran"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Ein gemeinsamer Bauplan macht die Kräne vergleichbar. So kommt das Forschen nicht zu kurz, und jede Rolle hat ein eigenes Bauteil.",
+    "auftrag": [
+     "24 Minuten",
+     "Baut den Kran nach dem Plakat und prüft, ob er leer frei steht.",
+     "In der Vierergruppe mit vier Aufgaben",
+     "Plakat, Musterkran, Lineal",
+     "Fertig, wenn der Becher an der Marke hängt und der Kran steht.",
+     "Ein Kind liest die Bauschritte vor, die anderen prüfen am Kran.",
+     "Kran bauen"
+    ]
+   },
+   {
+    "phase": "Bewegungspause",
+    "min": 4,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Sagt an: „Du bist der Kran. Streck eine Faust nah vor den Bauch, dann weit nach vorn. Jetzt den anderen Arm nach hinten.“",
+    "kinder": "Strecken die Arme, spüren, wie der Körper nach vorn will, und gleichen mit dem anderen Arm aus.",
+    "medien": [],
+    "kommentar": "Die Kinder lockern sich und erleben das Ausgleichen am Körper, ohne dass es schon erklärt wird."
+   },
+   {
+    "phase": "Kipp-Forschung",
+    "min": 25,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch",
+     "Beobachten"
+    ],
+    "tz": [
+     2,
+     3,
+     4
+    ],
+    "lehrer": "Zeigt, wie geprüft wird: Murmeln einzeln in den Becher, aufhören, sobald sich der Turm hinten hebt. Die Hand bleibt daneben bereit, berührt aber nicht.\nRunde 1: „Wie viele Murmeln innen, wie viele außen?“\nRunde 2: Gibt den zweiten Becher für hinten aus: „Findet heraus, was er bei der Marke außen ändert. Probiert 0, 10 und 20 Murmeln.“\nFragt: „Was passiert mit dem leeren Kran, wenn hinten immer mehr liegt?“\nRunde 3: „Macht den Fuß breiter. Zwei Pappstreifen nach vorn. Was ändert sich?“",
+    "kinder": "Hängen den Becher ein, legen Murmeln hinein und zählen laut mit.\nFühren die Strichliste; die Aufgaben wandern nach jeder Runde weiter.\nFüllen den hinteren Becher und vergleichen: „Jetzt halten mehr Murmeln vorn.“\nEntdecken gegebenenfalls, dass der Kran leer nach hinten wackelt oder kippt.\nKleben die Abstützung an und prüfen noch einmal außen.\nErweitert verschiebt die Laufkatze auf „Mitte“ und sagt vorher eine Zahl.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe: 50 Murmeln in einer Schale, zweiter Becher, zwei Pappstreifen, Klebeband, Protokollblatt"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Jede Runde ändert nur eine Sache: die Stelle, das Gegengewicht, den Fuß. Dadurch lässt sich die Wirkung eindeutig zuordnen.",
+    "auftrag": [
+     "25 Minuten",
+     "Ermittelt, wie viele Murmeln der Kran innen, außen, mit Gegengewicht und mit Abstützung hält.",
+     "In der Vierergruppe, Aufgaben wechseln",
+     "Protokoll an der Tafel zum Abschreiben, Wortkarten",
+     "Fertig, wenn alle Zeilen des Protokolls eine Zahl haben.",
+     "Bei einer überraschenden Zahl ein zweites Mal zählen.",
+     "Kipp-Forschung"
+    ]
+   },
+   {
+    "phase": "Abnahmetermin",
+    "min": 18,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Präsentation"
+    ],
+    "tz": [
+     4,
+     5
+    ],
+    "lehrer": "Ist Prüferin und geht von Kran zu Kran, die Klasse geht mit. Je Gruppe etwa zweieinhalb Minuten.\nFragt vor jeder Tragprobe: „Ist der Bereich gesperrt?“\nLegt für jede Gruppe dieselbe Prüflast fest: so viele Murmeln, wie alle außen mit Hilfen schaffen, zum Beispiel 10.\nFragt: „Was hält euren Kran? Zeigt und erklärt es.“",
+    "kinder": "Ein Kind hält das Schild „Stopp“ vor die Lastseite, eines hängt die Last ein, zwei erklären.\nSagen: „Unser Kran steht, weil hinten ein Gegengewicht zieht“ oder „weil der Fuß weiter nach vorn reicht“.\nDie Zuschauenden bleiben hinter dem Schild und nennen eine gute Idee.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Schild „Stopp“ je Gruppe"
+     },
+     {
+      "typ": "frei",
+      "name": "Prüfmurmeln"
+     }
+    ],
+    "kommentar": "Die gleiche Prüflast macht die Kräne fair vergleichbar, und das Absperren wird zur festen Handlung vor jeder Probe."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Blitzlicht"
+    ],
+    "tz": [
+     4,
+     5
+    ],
+    "lehrer": "Zeigt wieder das Kranbild: „Was antwortest du jetzt, warum er nicht umfällt?“\nFragt: „Was darf die Kranführerin nicht tun, wenn die Last weit außen ist?“\nFragt: „Wo stehst du auf der Baustelle nie?“\nSchreibt den Merksatz an: Je weiter außen die Last, desto eher kippt der Kran. Gegengewicht und Abstützung halten dagegen.",
+    "kinder": "Erklären mit Gegengewicht und Abstützung.\nAntworten: „Nicht zu viel anhängen.“\nAntworten: „Nie unter der Last.“\nLesen den Merksatz gemeinsam.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Bild eines Turmdrehkrans"
+     }
+    ],
+    "kommentar": "Vom Modell geht der Blick zurück zum echten Kran. Die Sicherheitsregel wird mit dem Gelernten verbunden."
+   }
+  ],
+  "material": "Je Gruppe (6): 1 leerer, ausgespülter eckiger 1-l-Saft- oder Milchkarton mit flacher Oberseite (Turm, Grundfläche etwa 7 cm × 7 cm) mit 300 g Sand im zugeklebten Beutel unten darin; 1 Holzleiste 50 cm × 2 cm × 1 cm (Ausleger); Klebeband; Lineal, Stift\nJe Gruppe: 2 kleine Joghurtbecher mit Fadenbügel (Last und Gegengewicht), 2 Büroklammern als Haken, 50 Murmeln in einer Schale, 2 Pappstreifen 15 cm × 4 cm aus fester Pappe (Abstützung), 1 Schild „Stopp“, 1 flacher Schuhkartondeckel unter dem Lastbecher gegen wegrollende Murmeln, 1 Blatt Papier und 1 Stift für das Protokoll, 3 Wortkarten „Last“, „Gegengewicht“, „andere Seite“\nErweitert: Laufkatze: 1 Ring aus einem Pappstreifen (2 cm × 10 cm), locker um die Leiste geklebt, mit 1 Büroklammer als Haken für den Lastbecher\nLehrkraft: Besenstiel, Eimer, drei Bücher, Bild eines Turmdrehkrans, Musterkran, Plakat mit Bauschritten, Timer\nVorher ausprobieren: Ohne Gegengewicht muss der Kran außen schon mit wenigen Murmeln kippen (etwa 4 bis 12) und innen deutlich mehr halten. Kippt er leer, mehr Sand einfüllen; hält er außen mehr als 20, weniger Sand nehmen.",
+  "notizen": "Didaktischer Schwerpunkt\n– Je weiter außen die Last, desto eher kippt der Kran. Ein Gegengewicht auf der anderen Seite und ein breiterer Fuß halten dagegen.\n– Kurbel, Seilwinde und Sperre kommen heute nicht vor.\n\nPlakat: Bauschritte\n– 1. Den beschwerten Milchkarton hinstellen, die flache Seite oben.\n– 2. Leiste oben quer festkleben: 35 cm zur Lastseite, 15 cm nach hinten, gemessen ab Kartonmitte.\n– 3. Marken: „innen“ 10 cm und „außen“ 30 cm vor der Mitte, „hinten“ 15 cm.\n– 4. Becher mit Fadenbügel und Büroklammer an „außen“ hängen und mit etwas Klebeband gegen Rutschen sichern.\n\nProtokoll an der Tafel\n– innen ohne Gegengewicht: ___ Murmeln\n– außen ohne Gegengewicht: ___ Murmeln\n– außen mit 10 Murmeln hinten: ___\n– außen mit 20 Murmeln hinten: ___\n– außen mit Abstützung, hinten leer: ___\n\nAbstützung\n– Zwei Pappstreifen so unter den Karton kleben, dass sie vorn 6 cm herausschauen und flach aufliegen.\n\nWas zu erwarten ist\n– Außen passen weniger Murmeln als innen, mit Gegengewicht und Abstützung mehr. Die Zahlen hängen vom Bau ab.\n– Ist der Becher voll und der Kran steht noch, schreibt die Gruppe „mehr als“ und die erreichte Zahl.\n– Sehr viele Murmeln hinten können den leeren Kran nach hinten kippen lassen. Das ist ein Ergebnis, kein Fehler.\n\nDifferenzierung\n– Basis: beschwerter Turm fertig, Stellen angezeichnet, zwei Marken, Strichliste.\n– Erweitert: Laufkatze, dritte Marke „Mitte“ bei 20 cm mit Vorhersage, Erklärung zum zu großen Gegengewicht.\n– Sprache: Turm, Ausleger, Last, Gegengewicht, Abstützung, Laufkatze als Wortkarten am Musterkran.\n\nSicherheit\n– Beim Eimerversuch steht niemand vor dem Stiel, der Eimer hängt dicht über dem Boden.\n– Unter dem Lastbecher sind keine Finger. Heruntergefallene Murmeln sofort aufheben.\n\nWenn die Zeit knapp wird\n– Die Lehrkraft klebt die Ausleger vorab an.\n– Die Runde mit 20 Murmeln hinten entfällt.",
+  "sachanalyse": "Der Kran und sein Gleichgewicht\n– Je weiter außen die Last hängt, desto weniger trägt der Kran, außerdem kommt es vor allem auf den Ballast an [[vdikran]]\n– Das Gegengewicht oder der Ballast verhindert, dass der Kran umkippt, meist sind es schwere Betonplatten [[vdikran]]\n– Die Abstützung lässt den Kran sicher stehen [[vdikran]]\n– Ein Modell mit Ausleger ohne Gegengewicht kippt bei Last [[vdikran]]\nAufbau eines Turmdrehkrans\n– Ein Turmdrehkran hebt frei hängende Lasten, typisch sind der fast senkrechte Turm und der Ausleger [[dguvtk]]\n– Am Ausleger fährt die Laufkatze mit dem Hubseil [[bgkatz]]\n– Der Drehkranz lässt den Kran rundherum schwenken [[tuvkran]]\nSicherheit und Beruf\n– Unter schwebenden Lasten darf sich niemand aufhalten [[bglast]]\n– Kranführerinnen und Kranführer arbeiten hoch oben in einer verglasten Kabine, müssen schwindelfrei sein und bekommen Anweisungen über Funk und Handzeichen [[vdikran]]",
+  "lernvoraussetzungen": "Die Kinder kennen Kräne von Baustellen und haben Gleichgewicht beim Wippen erlebt. Sie können bis 50 zählen, mit dem Lineal messen und mit Klebeband umgehen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Längen in Zentimetern messen und markieren",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "Aufgaben in der Gruppe absprechen und wechseln",
+     "kb": "selbst",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "die Wörter nah, weit, schwer und kippen verwenden",
+     "kb": "sach",
+     "tz": [
+      1,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Ein Kran fällt nur um, wenn die Last zu schwer ist, egal wo sie hängt."
+    },
+    {
+     "t": "Je mehr Gegengewicht, desto besser."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Sandbeutel und Marken für die Basis vorbereiten",
+     "art": "diff"
+    },
+    {
+     "t": "Laufkatze und dritte Marke als Zusatz bereitlegen",
+     "art": "diff"
+    },
+    {
+     "t": "Musterkran vorher mit denselben Kartons testen",
+     "art": "material"
+    },
+    {
+     "t": "Wortkarten am Musterkran anbringen",
+     "art": "sprache"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können nach dem Versuch mit Eimer und Besenstiel mit eigenen Worten den Unterschied zwischen einer Last nah am Körper und weit außen beschreiben.",
+   "Die Schülerinnen und Schüler können in der Vierergruppe nach dem Bauschritt-Plakat standfest ein Kranmodell mit Turm, Ausleger und Lastbecher montieren.",
+   "Die Schülerinnen und Schüler können durch Anhängen einzelner Murmeln genau die Tragfähigkeit des Krans innen und außen ermitteln.",
+   "Die Schülerinnen und Schüler können am eigenen Kran mit „weil“ begründen, warum ein Gegengewicht das Kippen verhindern kann.",
+   "Die Schülerinnen und Schüler können beim Abnahmetermin verlässlich den Bereich unter der Last absperren."
+  ]
+ },
+ "blaetter": []
+}

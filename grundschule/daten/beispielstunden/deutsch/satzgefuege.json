@@ -1,0 +1,423 @@
+{
+ "thema": "deutsch/satzgefuege",
+ "titel": "Weil es regnet: Warum das Verb ans Ende rutscht",
+ "kurz": "Die Kinder verschieben Wortkarten und entdecken: Nach weil steht das Verb am Ende, und zwischen Hauptsatz und Nebensatz gehört ein Komma.",
+ "klasse": "4",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Haupt- und Nebensatz an der Stellung des Verbs unterscheiden und dies am weil-Satz begründen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Sprache und Sprachgebrauch untersuchen",
+   "quelle": {
+    "id": "th26-d-einsichten",
+    "t": "den Satz als Sinneinheit erkennen"
+   }
+  },
+  "grobziel2": "Begründungen in schriftlichen Satzgefügen mit Komma und Verb am Ende formulieren",
+  "grobMeta2": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Schreiben",
+   "quelle": {
+    "id": "th26-d-einsichten",
+    "t": "grundlegende sprachliche Strukturen erkennen, anwenden und begründen"
+   }
+  },
+  "kinderziel": "Heute finden wir heraus, wo das Verb steht, wenn du etwas mit „weil“ begründest.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Weil-Kette",
+     "mass": "in vollständigen Sätzen",
+     "inhalt": "Begründungen mit „weil“",
+     "op": "formulieren"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "I",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Ich freue mich, weil …“",
+     "erw": "mit zwei verschiedenen Bindewörtern, weil und wenn"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Wortkarten am Satz",
+     "mass": "richtig",
+     "inhalt": "die Stellung des Verbs im Haupt- und im Nebensatz",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "mit den rot angemalten Verbkarten",
+     "erw": "mit dem vorangestellten Nebensatz"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Verbinden zweier Hauptsätze",
+     "mass": "mit Komma und Verb am Ende",
+     "inhalt": "ein Satzgefüge mit „weil“",
+     "op": "schreiben"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "kb": "Schreiben",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Muster „…, weil … Verb.“",
+     "erw": "mit den Bindewörtern wenn und obwohl"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an einem unvollständigen Satz",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum „Weil ich müde war.“ noch kein ganzer Satz ist"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Es fehlt …“",
+     "erw": "und dazu einen passenden Hauptsatz erfinden"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: die Weil-Kette",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Lernspiel",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Beginnt: „Ich bin heute froh, weil die Sonne scheint.“\nLässt das nächste Kind aus dem Grund den neuen Anfang machen.\nSchreibt einen Satz an die Tafel und fragt: „Welche Wörter begründen hier etwas?“",
+    "kinder": "Setzen die Kette fort: „Die Sonne scheint, weil die Wolken weg sind.“\nNennen: „Nach weil kommt der Grund.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Ball zum Weitergeben"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel"
+     }
+    ],
+    "kommentar": "Die Kinder verwenden weil schon mündlich. Die Stunde macht bewusst, was dabei mit dem Verb passiert.",
+    "kommentarAp": "Die Kette gibt jedem Kind eine Gelegenheit zu sprechen, ohne Vorbereitung und ohne Falsch oder Richtig."
+   },
+   {
+    "phase": "Erarbeitung: Das Verb zieht um",
+    "min": 13,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Erkunden",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Legt die Karten „Es regnet heute.“ unter „Ich nehme den Schirm mit.“\nSchiebt die Karte „weil“ vor „es“ und fragt: „Wie muss der Satz jetzt heißen?“\nLässt die Paare mit den Karten von Blatt 1 probieren und die Verben rot anmalen.\nMarkiert beide Verben rot, setzt ein Komma vor weil und schreibt: „Im Nebensatz steht das Verb am Ende.“",
+    "kinder": "Lesen: „Ich nehme den Schirm mit, weil es heute regnet.“\nSchieben „regnet“ ans Ende und merken: „Das Verb ist umgezogen.“\nBeschreiben: „Im ersten Satz steht das Verb an zweiter Stelle, nach weil ganz hinten.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Schere"
+     },
+     {
+      "typ": "frei",
+      "name": "große Karten an der Tafel mit den Wörtern und einem Komma"
+     }
+    ],
+    "kommentar": "Die Karte mit dem Verb wird sichtbar verschoben. So erleben die Kinder die Verbstellung als Handlung, nicht als Regel zum Auswendiglernen. Die Bedeutung des Kommas entsteht an der Nahtstelle beider Sätze.",
+    "kommentarAp": "Die Kinder dürfen Fehlversuche laut vorlesen. Das Ohr hilft, die richtige Stellung zu finden.",
+    "auftrag": [
+     "10 Minuten",
+     "Legt beide Sätze mit den Karten und verbindet sie mit weil.",
+     "Zu zweit",
+     "Karten und lautes Lesen",
+     "Fertig, wenn euer Satz mit weil gelegt ist und gut klingt.",
+     "Lest euch euren Satz vor und zeigt das Verb.",
+     "Blatt 1 „Satzbaustelle“"
+    ]
+   },
+   {
+    "phase": "Übung: Grund gesucht",
+    "min": 16,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Teilt Blatt 2 aus und macht den ersten Satz gemeinsam.\nErinnert: „Komma davor, Verb ans Ende.“\nBietet schnellen Kindern die Sterne mit wenn, obwohl und dem vorangestellten Nebensatz an.\nSchaut auf Komma und Verb und fragt: „Wo steht das Verb?“",
+    "kinder": "Verbinden je zwei Sätze mit weil, setzen das Komma und kreisen das Verb im Nebensatz ein.\nVergleichen mit dem Nachbarkind.\nStellen im letzten Schritt den Nebensatz an den Anfang.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Jede Aufgabe verlangt beides, Komma und Verbstellung. Die Sterne führen zu anderen Bindewörtern und zum vorangestellten Nebensatz.",
+    "kommentarAp": "Die Kinder wählen ihren Stern und kontrollieren sich gegenseitig. Fehler werden als Hinweis für die Überarbeitung genutzt.",
+    "auftrag": [
+     "14 Minuten",
+     "Verbinde die Sätze mit dem Bindewort und kreise das Verb im Nebensatz ein.",
+     "Zuerst allein, dann mit dem Nachbarkind",
+     "Merksatz an der Tafel",
+     "Fertig, wenn jeder neue Satz ein Komma hat und das Verb eingekreist ist.",
+     "Lest die Sätze laut und prüft Komma und Verb.",
+     "Blatt 2 „Grund gesucht“"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Exit-Ticket"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Zeigt den Satz „Weil ich müde war.“ und fragt: „Ist das ein ganzer Satz?“\nLässt ergänzen: „Weil ich müde war, …“\nGibt jedem einen Zettel: „Schreibe einen weil-Satz von heute.“\nGibt einen Ausblick: „Bald lernen wir weitere Bindewörter.“",
+    "kinder": "Sagen: „Da fehlt etwas. Man weiß nicht, was passiert ist.“\nErgänzen einen Hauptsatz.\nSchreiben einen eigenen weil-Satz mit Komma.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Satzstreifen „Weil ich müde war.“"
+     },
+     {
+      "typ": "frei",
+      "name": "kleine Zettel"
+     }
+    ],
+    "kommentar": "Der einzelne Nebensatz macht deutlich, dass er allein keinen Sinn ergibt. Die Zettel zeigen, wer Komma und Verbstellung sicher anwendet.",
+    "kommentarAp": "Der Abschluss knüpft an die Kette vom Anfang an und lässt jedes Kind selbst etwas schreiben."
+   }
+  ],
+  "material": "Große Wortkarten für die Tafel, Ball, Satzstreifen „Weil ich müde war.“, kleine Zettel\nFür jedes Paar Blatt 1 „Satzbaustelle“ und eine Schere\nFür jedes Kind Blatt 2 „Grund gesucht“\nWerkzeug der App: Timer",
+  "notizen": "Didaktischer Schwerpunkt\n– Ein Bindewort steht im Mittelpunkt: weil. Andere Bindewörter kommen nur in den Stern-Aufgaben vor.\n– Die Verbstellung wird durch Verschieben erlebt und dann beim Schreiben angewendet.\n\nDifferenzierung\n– Basis: Sätze verbinden mit weil, Satzmuster an der Tafel, Partnerkind.\n– Erweitert: wenn und obwohl, Nebensatz an den Anfang stellen.\n– Sprache: Kinder, die Deutsch als Zweitsprache lernen, sprechen die Satzpaare zuerst nach und bekommen Satzanfänge.\n\nWenn die Zeit knapp wird\n– In der Übung genügen die Sätze mit weil. Die Stern-Aufgaben werden in der nächsten Stunde genutzt.\n\nSicherheit\n– Schere nur zum Ausschneiden benutzen und geschlossen mit dem Griff voran weitergeben.",
+  "sachanalyse": "Haupt- und Nebensatz\n– Der Nebensatz kann nicht allein stehen. Er ergibt nur mit einem Hauptsatz einen Sinn und wird durch ein Bindewort verknüpft [[gsg 116]]\n– Im Nebensatz steht die konjugierte Verbform am Ende [[gsg 116]]\n– Im Hauptsatz steht die Verbform an zweiter Stelle [[gsg 115]]\n– Haupt- und Nebensatz werden durch Komma getrennt [[gsg 123]]\nBindewörter und Stellung\n– Bindewörter für den Grund sind weil und da, für den Gegengrund obwohl, für die Bedingung wenn und falls [[gsg 117–119]]\n– Der Nebensatz kann hinter oder vor dem Hauptsatz stehen oder in ihn eingeschoben sein [[gsg 123]]\nBeobachtungen zur gesprochenen Sprache\n– Beim Sprechen kommt nach weil auch die Stellung wie im Hauptsatz vor, mit anderer Betonung [[sks 97]]\n– Einsprachige Kinder stellen das Verb zum Schulbeginn fast immer richtig. Kinder mit Deutsch als Zweitsprache können mit Nebensätzen noch Schwierigkeiten haben [[sks 20]]",
+  "lernvoraussetzungen": "Die Kinder kennen Verb und Aussagesatz und verwenden weil beim Sprechen. Das Komma vor dem Nebensatz und die Bezeichnungen Haupt- und Nebensatz sind noch neu.",
+  "lv": {
+   "vw": [
+    {
+     "t": "das Verb in einem Satz finden",
+     "kb": "sach",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "einen Grund in Worten nennen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "Sätze mit Punkt und Großschreibung schreiben",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "mit dem Partnerkind leise vergleichen",
+     "kb": "selbst",
+     "tz": [
+      2,
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Nach weil steht das Verb wie im Hauptsatz: …, weil es regnet heute.",
+     "b": [
+      "sks",
+      "97"
+     ]
+    },
+    {
+     "t": "Ein weil-Satz kann allein stehen."
+    },
+    {
+     "t": "Das Komma vor weil wird vergessen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Satzmuster mit markiertem Verbplatz sichtbar lassen",
+     "art": "diff"
+    },
+    {
+     "t": "Stern-Aufgaben mit anderen Bindewörtern für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Kinder mit wenig Deutsch sprechen die Sätze zuerst nach",
+     "art": "sprache"
+    },
+    {
+     "t": "Karten vorab ausschneiden lassen oder bereitlegen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können in der Weil-Kette in vollständigen Sätzen Begründungen mit „weil“ formulieren.",
+   "Die Schülerinnen und Schüler können mit Wortkarten am Satz richtig die Stellung des Verbs im Haupt- und im Nebensatz beschreiben.",
+   "Die Schülerinnen und Schüler können beim Verbinden zweier Hauptsätze mit Komma und Verb am Ende ein Satzgefüge mit „weil“ schreiben.",
+   "Die Schülerinnen und Schüler können an einem unvollständigen Satz mit eigenen Worten begründen, warum „Weil ich müde war.“ noch kein ganzer Satz ist."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Satzbaustelle",
+   "s": {
+    "titel": "Satzbaustelle",
+    "groesse": 14
+   },
+   "bs": [
+    {
+     "text": "Schneide aus. Lege: Ich nehme den Schirm mit. Es regnet heute. Verbinde dann mit weil. Male die Verben rot an. Die Karte Komma steht für das Zeichen.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "woerter": "Ich, nehme, den Schirm, mit, weil, es, heute, regnet, Komma",
+     "art": "karte",
+     "proZeile": 3,
+     "artikel": false,
+     "groesse": 2.4,
+     "typ": "wortkarten"
+    },
+    {
+     "text": "Stern: Verbinde auch diese Sätze: Tim bleibt im Bett. Er hat Fieber.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "woerter": "Tim, bleibt, im Bett, weil, er, Fieber, hat, Komma",
+     "art": "karte",
+     "proZeile": 3,
+     "artikel": false,
+     "groesse": 2.4,
+     "typ": "wortkarten"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Grund gesucht",
+   "s": {
+    "titel": "Grund gesucht",
+    "groesse": 14,
+    "lin": "3"
+   },
+   "bs": [
+    {
+     "anw": "Verbinde mit weil. Setze das Komma und kreise das Verb im Nebensatz ein.",
+     "text": "Ich ziehe eine Jacke an. Mir ist kalt. = Ich ziehe eine Jacke an, weil mir kalt ist.\nLena trinkt viel. Sie hat Durst. = Lena trinkt viel, weil sie Durst hat.\nDie Blumen wachsen gut. Oma gießt sie oft. = Die Blumen wachsen gut, weil Oma sie oft gießt.",
+     "zeilen": 1,
+     "nummern": true,
+     "lin": "",
+     "gsgu": "",
+     "uzahl": 3,
+     "typ": "umschreiben",
+     "niveau": 1
+    },
+    {
+     "anw": "Verbinde mit dem Wort in Klammern.",
+     "text": "Wir gehen baden. Es ist kühl. (obwohl) = Wir gehen baden, obwohl es kühl ist.\nIch helfe dir. Ich habe Zeit. (wenn) = Ich helfe dir, wenn ich Zeit habe.",
+     "zeilen": 1,
+     "nummern": true,
+     "lin": "",
+     "gsgu": "",
+     "uzahl": 3,
+     "typ": "umschreiben",
+     "niveau": 2
+    },
+    {
+     "anw": "Stelle den Nebensatz an den Anfang: Ich ziehe eine Jacke an, weil mir kalt ist. Wo steht jetzt das Verb ziehe?",
+     "loesung": "Weil mir kalt ist, ziehe ich eine Jacke an. Ziehe steht gleich nach dem Komma.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

@@ -89,6 +89,18 @@ const mobilGeraet = () => screen.width < 1280 || matchMedia("(hover: none)").mat
 let touchNeu = lsGet("abTouchNeu", true), eigVoll = false, zoomVorTn = null, langDruck = false, letzterTouch = 0, pinch = null;
 const tn = () => touchNeu && !geteilt && (beruehrung() || istSchmal());
 const tq = () => tn() && !istSchmal() && beruehrung(); // Tablet quer
+/* Finger oder Eingabestift (S Pen, Apple Pencil): Auf dem Tablet scrollt auch der Stift beim Wischen, also gilt für ihn dieselbe Bedienung */
+const finger = e => e.pointerType === "touch" || (e.pointerType === "pen" && tn());
+/* Griffe (Ecken, Ränder, Zeilen, freie Bilder): Es zählt nur der Finger, der den Griff hält. Bricht das Gerät die Berührung ab, gilt das als Loslassen –
+   sonst bliebe der Griff am nächsten Finger hängen */
+let griffZeiger = null, griffTipp = { el: "", t: 0 };
+for (const typ of ["pointermove", "pointerup", "pointercancel"]) window.addEventListener(typ, e => {
+  if (griffZeiger === null) return;
+  if (e.pointerId !== griffZeiger) { e.stopImmediatePropagation(); return; }
+  if (typ === "pointermove") return;
+  griffZeiger = null;
+  if (typ === "pointercancel") document.dispatchEvent(new PointerEvent("pointerup", { pointerId: e.pointerId, pointerType: e.pointerType, clientX: e.clientX, clientY: e.clientY }));
+}, true);
 function viewport(mobil) { const m = document.querySelector('meta[name="viewport"]'); if (!m) return; const v = mobil ? VP_MOBIL + (touchNeu ? ", interactive-widget=resizes-content" : "") : VP_ALT; if (m.content !== v) m.content = v; }
 function layoutKlassen() {
   const ed = $("#abEditor"); if (!ed) return;
@@ -950,8 +962,11 @@ function bandPopup(knopf, key, render, binde, kl = "") {
     let t = r.bottom + 6;
     if (t + pop.offsetHeight > innerHeight - 8) t = Math.max(8, innerHeight - pop.offsetHeight - 8);
     if (tn()) { // Touch: unten kein Platz (Daumenleiste, Feld „Blatt“) → über dem Knopf öffnen, nie aus dem Bildschirm
+      const drunter = innerHeight - r.bottom - 14;
+      // Tablet: Knopf sitzt oben – das Fenster bleibt darunter und scrollt, statt Kopf und Leiste zu verdecken
+      if (!istHandy() && drunter > 260) { t = r.bottom + 6; if (pop.offsetHeight > drunter) { pop.style.maxHeight = drunter + "px"; pop.style.overflowY = "auto"; } }
       const ph = Math.min(pop.offsetHeight, innerHeight - 16);
-      if (r.bottom + 6 + ph > innerHeight - 8) { pop.style.maxHeight = ph + "px"; pop.style.overflowY = "auto"; t = Math.max(8, Math.min(r.top - 6, innerHeight - 8) - ph); }
+      if ((istHandy() || drunter <= 260) && r.bottom + 6 + ph > innerHeight - 8) { pop.style.maxHeight = ph + "px"; pop.style.overflowY = "auto"; t = Math.max(8, Math.min(r.top - 6, innerHeight - 8) - ph); }
     }
     pop.style.left = l + "px";
     pop.style.top = t + "px";
@@ -1089,11 +1104,11 @@ function bandAktion(a, el) {
   else if (a === "symbole") { const A = auswahlFelder(); if (!A) return; bandPopup(el, a, () => symRaster(A.d), pop => bindeFelder(pop, A.d, true), "ab-sympop"); }
   else if (a.startsWith("fach:")) {
     const f = themenFaecher().get(a.slice(5)); if (!f) return;
-    katPopup(el, f.themen.map(t => [t.themaName, t.eintraege.map((e, i) => [t.fach + "|" + t.thema + "|" + i, e.name])]), "", id => { const b = presetBaustein(id); if (b) einfuegen(b); }, { links: true });
+    katPopup(el, f.themen.map(t => [t.themaName, t.eintraege.map((e, i) => e.nurSammlung ? null : [t.fach + "|" + t.thema + "|" + i, e.name]).filter(Boolean)]).filter(x => x[1].length), "", id => { const b = presetBaustein(id); if (b) einfuegen(b); }, { links: true });
   }
   else if (a.startsWith("kat:")) {
     const k = a.slice(4), n = KAT.find(x => x[0] === k)?.[1] || "";
-    const ds = Object.values(B).filter(d => d.kat === k && !d.versteckt), gr = unterGruppen(k, ds);
+    const ds = Object.values(B).filter(d => d.kat === k && !d.versteckt && !d.gestrichen), gr = unterGruppen(k, ds);
     if (gr) katPopup(el, gr.map(([g, el]) => [g, el.map(d => [d.typ, d.name])]), "", typ => einfuegen(neuerBaustein(typ)), { links: true });
     else katPopup(el, [[n, ds.map(d => [d.typ, d.name])]], "", typ => einfuegen(neuerBaustein(typ)), { flach: true, links: true });
   }
@@ -1296,7 +1311,7 @@ const ansSeg = () => `<div class="ab-seg ab-bb-ans" data-bbans>${[["bausteine", 
 function bausteineIn(h) {
   if (bbAns === "buecher") return buecherIn(h);
   if (bbAns === "formate") return formateIn(h);
-  const alle = Object.values(B).filter(d => !d.versteckt && d.name), q = (bbQ || "").toLowerCase();
+  const alle = Object.values(B).filter(d => !d.versteckt && !d.gestrichen && d.name), q = (bbQ || "").toLowerCase();
   const stat = d => bbWeg(d.typ) ? "weg" : bbAus(d.typ) ? "aus" : "an", n = { an: 0, aus: 0, weg: 0 }; alle.forEach(d => n[stat(d)]++);
   const treffer = d => (bbF === "alle" ? stat(d) !== "weg" : stat(d) === bbF) && (!q || (d.name + " " + (d.such || "")).toLowerCase().includes(q));
   const karte = d => { const st = stat(d), bq = AB.typBuchAus?.(d.typ) && AB.QUELLEN.find(x => x.id === AB.quelleVonTyp(d.typ)); return `<div class="ab-bbk ${st}${bq ? " buchaus" : ""}" data-typ="${d.typ}"${bq ? ` data-tip="Buch ausgeblendet: ${esc(bq.kurz)}"` : ""}><span class="ab-bbk-ic"><svg viewBox="0 0 24 24"><path d="${d.ic || "M5 5h14v14H5z"}"/></svg></span><b>${esc(d.name)}</b>
@@ -1538,8 +1553,7 @@ function presetBaustein(id) {
 const UNTER = {
   sache: [
     ["Untersuchen und Forschen", ["forscherbogen", "beobachtung", "stromkreis"]],
-    ["Ordnen und Darstellen", ["beschriften", "kreislauf", "gruppen", "venn", "kwl", "steckbrief", "scheinwirklich"]],
-    ["Karten und Zeitleisten", ["karte", "zeitleiste"]],
+    ["Ordnen und Darstellen", ["beschriften", "kreislauf", "gruppen", "venn", "kwl", "steckbrief", "zeitleiste"]],
     ["Zusammen leben", ["meinung"]],
   ],
   mathe: [
@@ -1554,10 +1568,10 @@ const UNTER = {
   ],
   deutsch: [
     ["Sprechen und Zuhören", []],
-    ["Lesen und Schreiben lernen", ["lautelegen", "lautwo", "zauberwort", "silbenraetsel", "anlaut", "silben", "reime", "buchstabensalat"]],
+    ["Lesen und Schreiben lernen", ["lautelegen", "lautwo", "zauberwort", "silbenraetsel", "anlaut", "silben", "reime"]],
     ["Texte schreiben", ["umschreiben", "schreibplan", "bildergeschichte", "comic"]],
-    ["Rechtschreiben", ["woerterschlange", "umrisse", "rechtschreibung", "sortieren", "abc", "fehlertext", "dosendiktat", "strategien", "abschreiben", "woerterbuch"]],
-    ["Lesen", ["geheimschrift", "lesetraining", "lesetext", "lueckentext", "lesespur", "ordnen", "stolper", "lesemal", "sachtext"]],
+    ["Rechtschreiben", ["woerterschlange", "rechtschreibung", "sortieren", "abc", "fehlertext", "dosendiktat", "strategien", "abschreiben", "woerterbuch"]],
+    ["Lesen", ["lesetraining", "lesetext", "lueckentext", "lesespur", "ordnen", "stolper", "lesemal", "sachtext"]],
     ["Texte und Medien", ["maerchenraetsel"]],
     ["Sprache untersuchen", ["markieren", "wortbausteine", "wortarten", "zeitformen", "satzglieder", "satzbau", "rede", "wortfeld", "nomen", "steigern", "konjugieren", "satzzeichen"]],
   ],
@@ -1587,7 +1601,7 @@ const LERNBEREICHE = {
     ["Arbeitsweisen", ["Untersuchen und Forschen", "Ordnen und Darstellen"]],
     ["Lebewesen und Lebensräume", ["Ernährung", "Lebensraum Wald", "Am und im Wasser", "Tiere und Pflanzen am und im Wasser"]],
     ["Natur und Technik", ["Luft", "Wasser", "Schwimmen und Sinken", "Schall und Hören", "Müll trennen, vermeiden und recyceln"]],
-    ["Raum und Zeit", ["Zeit erleben und messen", "Karten und Zeitleisten"]],
+    ["Raum und Zeit", ["Zeit erleben und messen", "Pläne und Karten", "Unser Ort verändert sich"]],
     ["Individuum und Gesellschaft", ["Zusammen leben"]],
   ],
   "f:schulgarten": [
@@ -2414,7 +2428,7 @@ function zeichne() {
   $$(".ab-fmt", box).forEach(b => { b.onpointerdown = e => e.stopPropagation(); b.onclick = e => { e.stopPropagation(); if (b.dataset.seiteweg != null) seiteLoeschen(+b.dataset.seiteweg); else seiteFormat(+b.dataset.fmtseite); }; });
   zonenEngen(box);
   inlinePos(); elPos(); mehrMarken(); a4Knopf(); linGriffe(); bibZiel();
-  fmtZustand(); selbstVerdecktZeigen();
+  fmtZustand(); selbstVerdecktZeigen(); wzHalten();
 }
 /* Klickflächen für Texte nur so breit wie der Text selbst (nicht über die ganze Zeile) */
 /* Klickflächen der Textfelder auf die Wörter verkleinern. Erst alles messen, dann alles setzen – abwechselnd lesen und
@@ -2437,15 +2451,26 @@ function zonenEngen(box) {
   for (const [z, w] of setzen) z.style.width = w + "px";
 }
 /* Werkzeuge am gewählten Baustein: senkrecht neben dem Blatt, damit nichts verdeckt wird; nur wenn dort kein Platz ist, oberhalb */
+const WZ_TN = 62; // Platz neben dem Blatt für die fingergroße Leiste am Tablet
 function wzSeitlich() {
   const m = $("#abMitte"); if (!m || !L) return false;
   const cs = getComputedStyle(m), pl = parseFloat(cs.paddingLeft) || 0, rechts = istSchmal() ? parseFloat(cs.paddingRight) || 0 : 28;
   const inhalt = m.clientWidth - pl - (parseFloat(cs.paddingRight) || 0);
-  return (inhalt - Math.max(L.W, ...L.seiten.map(p => p.W || 0)) * k) / 2 + rechts >= 50;
+  return (inhalt - Math.max(L.W, ...L.seiten.map(p => p.W || 0)) * k) / 2 + rechts >= (tn() ? WZ_TN : 50);
+}
+/* Tablet: Die Leiste am Baustein bleibt im sichtbaren Bereich, auch wenn der Baustein oben oder unten hinausragt */
+function wzHalten() {
+  if (!tn() || istHandy()) return;
+  const wz = $("#abSeiten .ab-bs.gewaehlt>.ab-bs-wz"), m = $("#abMitte"); if (!wz || !m) return;
+  const bs = wz.parentElement.getBoundingClientRect(), v = m.getBoundingClientRect(), h = wz.offsetHeight, seitl = wz.classList.contains("seitlich");
+  const normal = seitl ? -2 : -h - 10, oben = v.top + 8 - bs.top, unten = v.bottom - (seitl ? 66 : 8) - h - bs.top; // unten rechts liegt der Knopf „1:1“
+  // ganz aus dem Bild gescrollt: nicht am Rand kleben
+  const da = bs.bottom > v.top && bs.top < v.bottom;
+  wz.style.top = (da ? Math.max(Math.min(normal, unten), oben) : normal) + "px";
 }
 function wzHtml(st, seitlich) {
   if (!beruehrung()) return ""; // am PC keine Bausteinleiste – Rechtsklick, Entf, Strg+D, Alt+↑/↓ reichen
-  const b = st.b, abst = ((st.sp?.W || L.W) - st.x - st.w) * k + 12;
+  const b = st.b, abst = ((st.sp?.W || L.W) - st.x - st.w) * k + (tn() ? 0 : 12);
   return `<div class="ab-bs-wz ${seitlich ? "seitlich" : ""}" ${seitlich ? `style="left:calc(100% + ${Math.round(abst)}px)"` : ""}>${seitlich ? "" : `<span class="ab-bs-name">${esc(B[b.typ]?.name || "")}</span>`}${kannWuerfeln(b) ? `<button data-a="wuerfel" data-tip="Neu würfeln (R)">${IC.wuerfel}</button>` : ""}<button data-a="hoch" data-tip="Nach oben (Alt+↑)">${IC.hoch}</button><button data-a="runter" data-tip="Nach unten (Alt+↓)">${IC.runter}</button><button data-a="kopie" data-tip="Duplizieren (Strg+D)">${IC.kopie}</button><button data-a="weg" data-tip="Löschen (Entf)">${IC.muell}</button>${istSchmal() && !tn() ? `<button data-a="einst" data-tip="Einstellungen">${IC.regler}</button>` : ""}${tn() && beruehrung() ? `<button data-a="menue" data-tip="Weitere Aktionen">${IC.mehrP}</button>` : ""}</div>`;
 }
 /* Formatknöpfe im Menüband an die aktuelle Auswahl anpassen (ohne das Band neu zu bauen) */
@@ -2461,8 +2486,8 @@ const MM_PX = 96 / 25.4, TN_EIG_B = 320; // Breite des Einstellungsfelds am Tabl
 function kBerechnen() {
   if (zoom) return zoom * MM_PX * (echt && doc ? AB.ausgabeMass(doc.s, [210, 297])[0] / 210 : 1);
   const ed = $("#abEditor"), W = L ? Math.max(L.W, ...L.seiten.map(p => p.W || 0)) : AB.masse(doc?.s || {}).W;
-  if (istSchmal()) return Math.max(.5, Math.min(4.3, ((ed?.clientWidth || innerWidth) - (istHandy() ? 20 : 48) - (tn() && !istHandy() && eigAuf && (wahl || wahlFrei) ? TN_EIG_B : 0)) / W));
-  const frei = (ed?.clientWidth || innerWidth) - (geteilt ? 0 : (bibZu ? 60 : 350) + 300) - (geteilt ? 56 : 100);
+  if (istSchmal()) return Math.max(.5, Math.min(4.3, ((ed?.clientWidth || innerWidth) - (istHandy() ? 20 : tn() ? 32 : 48) - (tn() && !istHandy() && eigAuf && (wahl || wahlFrei) ? TN_EIG_B : 0)) / W));
+  const frei = (ed?.clientWidth || innerWidth) - (geteilt ? 0 : (bibZu ? 60 : 350) + 300) - (geteilt ? 56 : tq() ? 2 * WZ_TN + 4 : 100);
   return Math.max(.8, Math.min(4.3, frei / W));
 }
 /* Lochung und Heftrand nur am Bildschirm andeuten (DIN ISO 838: Lochmitte 12 mm vom Rand, 80 mm Abstand) */
@@ -2580,7 +2605,7 @@ function randZiehen(ev, id, seite, oben) {
 let zieh = null, geistKlick = 0;
 /* Touch: erst beim Loslassen ausführen und nur, wenn nicht gewischt wurde – sonst baut sich die Seite mitten im Scrollen neu auf */
 function nachTipp(e, fn) {
-  if (e.pointerType !== "touch") { fn(); return; }
+  if (!finger(e)) { fn(); return; }
   const sx = e.clientX, sy = e.clientY;
   const ab = () => { document.removeEventListener("pointerup", up, true); document.removeEventListener("pointercancel", ab, true); };
   const up = u => { ab(); if (Math.hypot(u.clientX - sx, u.clientY - sy) < 10) fn(); };
@@ -2591,7 +2616,7 @@ function ziehStart(ev, info) {
   const sx = ev.clientX, sy = ev.clientY;
   let aktiv = false, geist = null, marke = null, ziel = null;
   // Touch (neue Bedienung): lang drücken = festhalten; danach ziehen verschiebt, loslassen ohne Ziehen öffnet das Menü
-  const lang = tn() && ev.pointerType === "touch";
+  const lang = tn() && finger(ev);
   let gehalten = false, haltEl = null;
   const lt = lang ? setTimeout(() => {
     if (pinch) return;
@@ -2601,7 +2626,7 @@ function ziehStart(ev, info) {
   const bewegen = m => {
     if (!aktiv) {
       if (Math.hypot(m.clientX - sx, m.clientY - sy) < 6) return;
-      if (m.pointerType === "touch" && !gehalten) { clearTimeout(lt); return; }
+      if (finger(m) && !gehalten) { clearTimeout(lt); return; }
       if (gehalten && info.neu && istSchmal()) bibUmschalten(false); // Schublade geht zu, das Blatt wird sichtbar
       aktiv = true; zieh = info;
       geist = document.createElement("div"); geist.className = "ab-geist";
@@ -2613,9 +2638,19 @@ function ziehStart(ev, info) {
     m.preventDefault();
     geist.style.transform = `translate(${m.clientX + 12}px, ${m.clientY + 10}px)`;
     letzt = m; if (!schrittRaf) schrittRaf = requestAnimationFrame(schritt);
+    if (!rollt) rollt = requestAnimationFrame(rollen);
   };
   // Zielsuche (Messen, Marke, Nachbar-Vorschau) höchstens einmal pro Bild – sonst ruckelt das Ziehen bei schnellen Mäusen/Stiften
-  let letzt = null, schrittRaf = 0, nachbarKey = "";
+  let letzt = null, schrittRaf = 0, nachbarKey = "", rollt = 0;
+  // am oberen und unteren Rand scrollt das Blatt mit (mit dem Finger gibt es kein Mausrad)
+  const rollen = () => {
+    rollt = 0; const mi = $("#abMitte"); if (!aktiv || !letzt || !mi) return;
+    const r = mi.getBoundingClientRect(), y = letzt.clientY; if (letzt.clientX < r.left || letzt.clientX > r.right) return;
+    const d = y < r.top + 60 ? -Math.min(18, (r.top + 60 - y) / 3) : y > r.bottom - 60 ? Math.min(18, (y - r.bottom + 60) / 3) : 0;
+    if (!d) return;
+    const vor = mi.scrollTop; mi.scrollTop += d;
+    if (mi.scrollTop !== vor) { if (!schrittRaf) schrittRaf = requestAnimationFrame(schritt); rollt = requestAnimationFrame(rollen); }
+  };
   const schritt = () => {
     schrittRaf = 0; const m = letzt; if (!m || !aktiv) return;
     ziel = ablageZiel(m.clientX, m.clientY, info) || zielBei(m.clientX, m.clientY);
@@ -2635,7 +2670,7 @@ function ziehStart(ev, info) {
     else { marke.hidden = true; if (nachbarKey) { nachbarKey = ""; vorschauNachbarn(null); } geist.dataset.nein = ""; }
   };
   const ende = ev => {
-    cancelAnimationFrame(schrittRaf); schrittRaf = 0;
+    cancelAnimationFrame(schrittRaf); schrittRaf = 0; cancelAnimationFrame(rollt); rollt = 0;
     if (aktiv && letzt && ev?.type === "pointerup") { letzt = ev; schritt(); }   // Ziel genau an der Loslass-Stelle
     document.removeEventListener("pointermove", bewegen); document.removeEventListener("pointerup", ende); document.removeEventListener("pointercancel", ende);
     geist?.remove(); marke?.remove(); vorschauNachbarn(null); document.body.classList.remove("ab-zieht"); zieh = null;
@@ -2672,6 +2707,17 @@ function textFreiZiehen(ev, id, klick) {
   const b = doc.bs.find(x => x.id === id); if (!b) return;
   const sx = ev.clientX, sy = ev.clientY, bsR = ev.target.closest(".ab-bs").getBoundingClientRect();
   let aktiv = false, linien = [];
+  // Finger und Stift: erst festhalten, dann ziehen (Wischen scrollt weiter); festhalten ohne Ziehen öffnet das Menü
+  const lang = finger(ev), ziel = ev.target;
+  let gehalten = false, haltEl = null;
+  const lt = lang ? setTimeout(() => {
+    if (pinch) return;
+    gehalten = langDruck = true; navigator.vibrate?.(12);
+    haltEl = ziel.closest(".ab-bs"); haltEl?.classList.add("ab-gehalten");
+  }, 420) : 0;
+  // Beim Ziehen wird das Blatt neu gezeichnet; das Scrollen muss deshalb am berührten Element selbst gesperrt sein
+  const sperre = m => { if (gehalten && m.cancelable) m.preventDefault(); };
+  if (lang) ziel.addEventListener("touchmove", sperre, { passive: false });
   const stVon = () => L.seiten.flatMap(p => p.stuecke).find(s => s.b.id === id && !s.off);
   const linienWeg = () => { linien.forEach(l => l.remove()); linien = []; };
   const linie = (sEl, senk, wert) => {
@@ -2685,7 +2731,8 @@ function textFreiZiehen(ev, id, klick) {
   let gx = istBild ? (sx - bsR.left) / k - 1.5 : Math.min((sx - bsR.left) / k, 12), gy = (sy - bsR.top) / k - (istBild ? 1.5 : 0);
   const bewegen = m => {
     if (!aktiv) {
-      if (Math.hypot(m.clientX - sx, m.clientY - sy) < 6 || m.pointerType === "touch") return;
+      if (Math.hypot(m.clientX - sx, m.clientY - sy) < 6) return;
+      if (lang && !gehalten) { clearTimeout(lt); return; }
       aktiv = true; merken(); inlineZu(); document.body.classList.add("ab-zieht");
       const st0 = stVon();
       if (!b.frei && st0 && istBild) { zuFrei(b); gx -= b.frei.x - st0.x; }
@@ -2728,6 +2775,8 @@ function textFreiZiehen(ev, id, klick) {
     document.removeEventListener("pointermove", beobachten); cancelAnimationFrame(rollt); rollt = 0;
     cancelAnimationFrame(bild); bild = 0; if (offen && aktiv) bewegen(offen); offen = null;
     linienWeg(); document.body.classList.remove("ab-zieht");
+    clearTimeout(lt); ziel.removeEventListener("touchmove", sperre); if (lang) langDruck = false; haltEl?.classList.remove("ab-gehalten");
+    if (gehalten && !aktiv) { if (e?.type !== "pointercancel") menueFuer(id, sx, sy); return; }
     if (!aktiv) { if (e?.type !== "pointercancel" && Math.hypot(e.clientX - sx, e.clientY - sy) <= 10) klick(); return; }
     geaendert(true);
   };
@@ -3183,7 +3232,7 @@ function touchBinden() {
   const m = $("#abMitte"), sn = $("#abSeiten"), eig = $("#abEig"); if (!m || !sn) return;
   const mitte = t => ({ x: (t[0].clientX + t[1].clientX) / 2, y: (t[0].clientY + t[1].clientY) / 2, d: Math.hypot(t[0].clientX - t[1].clientX, t[0].clientY - t[1].clientY) });
   m.addEventListener("touchstart", e => {
-    if (!tn() || e.touches.length !== 2) return;
+    if (!tn() || e.touches.length !== 2 || griffZeiger !== null || langDruck) return;
     const p = mitte(e.touches), mr = m.getBoundingClientRect();
     pinch = { d: p.d, k0: k, s: 1, x: p.x - mr.left, y: p.y - mr.top, sl: m.scrollLeft, st: m.scrollTop };
     sn.style.transformOrigin = `${pinch.x + pinch.sl - sn.offsetLeft}px ${pinch.y + pinch.st - sn.offsetTop}px`;
@@ -3716,6 +3765,7 @@ function inlinePos() {
   // Eingabekasten nur so breit wie der Text (linksbündig), sonst wie das Feld
   const eng = z.t === "text" && !z.tab && (!z.align || z.align === "links");
   Object.assign(inline.ce.style, eng ? { width: "fit-content", minWidth: Math.min(r.width, 3 * z.size * AB.PT * k) + "px", maxWidth: "100%" } : { width: "", minWidth: "", maxWidth: "" });
+  inline.ce.style.setProperty("--fs", z.size * AB.PT * k + "px");
   Object.assign(inline.ce.style, { fontSize: z.size * AB.PT * k + "px", lineHeight: z.lh || 1.45, minHeight: (z.size * AB.PT * (z.lh || 1.45)) * k + "px", textAlign: { mitte: "center", rechts: "right", block: "justify" }[z.align] || "left" });
 }
 function textDirekt(b, z, zi) {
@@ -3757,7 +3807,7 @@ function textDirekt(b, z, zi) {
 let textZiel = null;
 /* Cursor dorthin setzen, wo angeklickt wurde (sonst ans Ende) */
 let letzterKlick = null;
-document.addEventListener("pointerdown", e => { letzterKlick = { x: e.clientX, y: e.clientY, t: Date.now() }; if (e.pointerType === "touch") letzterTouch = Date.now(); }, true);
+document.addEventListener("pointerdown", e => { letzterKlick = { x: e.clientX, y: e.clientY, t: Date.now() }; if (finger(e)) letzterTouch = Date.now(); }, true);
 /* Touch (neue Bedienung): festgehalten wird nicht gescrollt; das Kontextmenü des Browsers beim Lang-Drücken kommt nicht, dafür öffnet ziehStart das eigene */
 document.addEventListener("touchmove", e => { if (langDruck && e.cancelable) e.preventDefault(); }, { passive: false });
 document.addEventListener("contextmenu", e => { if (tn() && Date.now() - letzterTouch < 1500 && e.target.closest?.("#abRahmen") && !e.target.closest("input, textarea, [contenteditable]")) { e.preventDefault(); e.stopImmediatePropagation(); } }, true);
@@ -4087,7 +4137,7 @@ function mehrText() {
    jeder Baustein, den das Rechteck berührt, ist markiert; mit Umschalt/Strg kommt er zur bisherigen Auswahl dazu.
    Ohne Ziehen bleibt es ein normaler Klick (sonst). Touch bleibt Wischen/Scrollen. */
 function rahmenZiehen(e, sonst) {
-  if (e.button !== 0 || e.pointerType === "touch" || geteilt) { nachTipp(e, sonst); return; }
+  if (e.button !== 0 || finger(e) || geteilt) { nachTipp(e, sonst); return; }
   const m = $("#abMitte"); if (!m) return;
   e.preventDefault();
   // preventDefault verhindert den Fokuswechsel – offene Felder (Seitenleiste, Text auf dem Blatt) daher selbst verlassen
@@ -4411,7 +4461,7 @@ function linAktivSetzen(ev) {
     if (ev.target.closest?.(".ab-lgriff")) return;
     const hit = document.elementsFromPoint(ev.clientX, ev.clientY).find(el => el.getAttribute?.("data-lin") === wahl && el.hasAttribute("data-lk"));
     const lk = hit ? hit.getAttribute("data-lk") : null;
-    if (lk === null && ev.pointerType === "touch") return;
+    if (lk === null && finger(ev)) return;
     if (lk === linAktiv) return;
     linAktiv = lk; $$(".ab-lgriff").forEach(g => g.classList.toggle("aktiv", g.dataset.lk === lk));
   });
@@ -5090,7 +5140,7 @@ function binden() {
     const sp = e.target.closest("[data-sp]"); if (sp) $$(".ab-seite")[+sp.dataset.sp]?.scrollIntoView({ block: "start", behavior: "smooth" });
   };
   $("#abA4").oncontextmenu = e => { if (!e.target.closest('[data-z="echt"]')) return; e.preventDefault(); kalibrieren(() => echtUmschalten(true)); };
-  { let sa = 0; $("#abMitte").addEventListener("scroll", () => { if (!sa) sa = requestAnimationFrame(() => { sa = 0; seitenAktiv(); }); }, { passive: true }); }
+  { let sa = 0; $("#abMitte").addEventListener("scroll", () => { if (!sa) sa = requestAnimationFrame(() => { sa = 0; seitenAktiv(); wzHalten(); }); }, { passive: true }); }
   // Zoomen ohne Leiste: Strg + Mausrad (auch Zwei-Finger-Zoom am Trackpad), Strg + Plus/Minus, Strg + 0 = Seitenbreite
   $("#abMitte").addEventListener("wheel", e => { if (!e.ctrlKey) return; e.preventDefault(); bandAktion("zoom:" + (e.deltaY < 0 ? "+" : "-")); }, { passive: false });
   document.addEventListener("keydown", e => { if (!(e.ctrlKey || e.metaKey) || !$("#abMitte")) return; const k = e.key === "+" || e.key === "=" ? "+" : e.key === "-" ? "-" : e.key === "0" ? "0" : null; if (!k) return; e.preventDefault(); bandAktion("zoom:" + k); });
@@ -5105,6 +5155,14 @@ function binden() {
     if (qp) { e.preventDefault(); e.stopPropagation(); const pl = symPlaetze().find(x => x.art === "qr" && x.b.id === qp.dataset.id); if (pl) symbolWahl(qp, pl); return; }
     const sg = e.target.closest(".ab-symgriff");
     if (sg) { symLoesen(e, sg); return; }
+    const griff = e.target.closest(".ab-frei, .ab-ecke, .ab-rand, .ab-lgriff, .ab-unten, .ab-oben");
+    if (griff && finger(e)) {
+      if (griffZeiger !== null) { e.preventDefault(); return; }
+      // Doppeltipp auf Ecke oder Rand: wie der Doppelklick am PC
+      const key = griff.matches(".ab-ecke, .ab-rand") ? griff.closest(".ab-bs")?.dataset.id + "|" + griff.className : "", jetzt = Date.now();
+      if (key && griffTipp.el === key && jetzt - griffTipp.t < 380) { e.preventDefault(); griffTipp = { el: "", t: 0 }; griffZurueck(griff); return; }
+      griffTipp = { el: key, t: jetzt }; griffZeiger = e.pointerId;
+    }
     const fr = e.target.closest(".ab-frei");
     if (fr) { const f = doc.frei.find(x => x.id === fr.dataset.frei); if (wahlFrei !== f.id) { wahlFrei = f.id; wahl = null; zeigeEig(); $$(".ab-frei").forEach(el => el.classList.toggle("gewaehlt", el.dataset.frei === f.id)); $$(".ab-bs.gewaehlt").forEach(el => el.classList.remove("gewaehlt")); } freiZiehen(e, f, e.target.closest(".ab-griff") ? "groesse" : "ort"); return; }
     const ecke = e.target.closest(".ab-ecke");
@@ -5158,8 +5216,8 @@ function binden() {
         if (zi >= 0) zoneOeffnen(id, zi, pt);
       };
       const bb = doc.bs.find(x => x.id === id);
-      if ((bb?.typ === "text" || bb?.typ === "bild") && !bb.fest && !e.target.closest(".ab-bs-wz, .ab-griff, .ab-ecke, .ab-rand") && !(tn() && e.pointerType === "touch")) textFreiZiehen(e, id, klick);
-      else if (B[bb?.typ]?.lasso && e.pointerType !== "touch" && !e.target.closest(".ab-bs-wz, .ab-griff, .ab-ecke, .ab-rand, .ab-zone.weg")) rahmenZiehen(e, klick);
+      if ((bb?.typ === "text" || bb?.typ === "bild") && !bb.fest && !e.target.closest(".ab-bs-wz, .ab-griff, .ab-ecke, .ab-rand") && (tn() || e.pointerType !== "touch")) textFreiZiehen(e, id, klick);
+      else if (B[bb?.typ]?.lasso && !finger(e) && !e.target.closest(".ab-bs-wz, .ab-griff, .ab-ecke, .ab-rand, .ab-zone.weg")) rahmenZiehen(e, klick);
       else ziehStart(e, { id, klick });
       return;
     }
@@ -5181,15 +5239,22 @@ function binden() {
     else if (a === "menue") { const r = bt.getBoundingClientRect(); menueFuer(id, r.left, r.bottom + 4); }
   });
   seiten.addEventListener("dblclick", e => {
-    const rand = e.target.closest(".ab-rand");
-    if (rand) { const id = rand.closest(".ab-bs")?.dataset.id, reihe = id ? reiheVon(id) : []; if (reihe.length > 1) { merken(); reihe.forEach(x => { const b = doc.bs.find(y => y.id === x); if (b) { b.bfAuto = true; delete b.sk; } }); geaendert(true); meldung("Breiten passen sich wieder automatisch an"); } return; }
-    const ecke = e.target.closest(".ab-ecke");
-    if (ecke) { const b = doc.bs.find(x => x.id === ecke.closest(".ab-bs").dataset.id); if (b && (b.sk || bruch(b) < .999)) { merken(); delete b.sk; delete b.bf; delete b.pos; b.br = "1"; geaendert(true); } return; } const bs = e.target.closest(".ab-bs"); if (!bs) return;
+    if (e.target.closest(".ab-rand, .ab-ecke")) { if (Date.now() - letzterTouch > 900) griffZurueck(e.target); return; }   // mit dem Finger zählt schon der Doppeltipp (pointerdown)
+    const bs = e.target.closest(".ab-bs"); if (!bs) return;
     { const bb = doc.bs.find(x => x.id === bs.dataset.id); if (planerZiel(bb)?.[0] && !e.target.closest(".ab-zone.text, .ab-inline")) { planerFuer(bb); return; } }   // Doppelklick auf Wochenplan/Laufzettel/Stationskarten: Planer
     const f = $("#abEig .ab-ce, #abEig textarea, #abEig input[type=text]"); f?.focus(); if (f?.select) f.select(); else if (f) { const r = document.createRange(); r.selectNodeContents(f); getSelection().removeAllRanges(); getSelection().addRange(r); } });
   // auch neben den Seiten (graue Fläche) lässt sich ein Auswahlrechteck aufziehen
   $("#abMitte").addEventListener("pointerdown", e => { if (e.target.id === "abMitte") rahmenZiehen(e, () => { mehrAus(); if (wahl || wahlFrei) { wahl = null; wahlFrei = null; zeichne(); zeigeEig(); } }); });
   if (!tastenAn) { document.addEventListener("keydown", tasten, true); document.addEventListener("paste", ablagePaste); window.addEventListener("resize", groesse); tastenAn = true; }
+}
+/* Doppelklick bzw. Doppeltipp auf einen Griff: Rand = Breiten der Reihe wieder automatisch, Ecke = volle Größe */
+function griffZurueck(ziel) {
+  const rand = ziel.closest(".ab-rand");
+  if (rand) { const id = rand.closest(".ab-bs")?.dataset.id, reihe = id ? reiheVon(id) : []; if (reihe.length > 1) { merken(); reihe.forEach(x => { const b = doc.bs.find(y => y.id === x); if (b) { b.bfAuto = true; delete b.sk; } }); geaendert(true); meldung("Breiten passen sich wieder automatisch an"); } return true; }
+  const ecke = ziel.closest(".ab-ecke"); if (!ecke) return false;
+  const b = doc.bs.find(x => x.id === ecke.closest(".ab-bs").dataset.id);
+  if (b && (b.sk || bruch(b) < .999)) { merken(); delete b.sk; delete b.bf; delete b.pos; b.br = "1"; geaendert(true); }
+  return true;
 }
 /* Kopfzeile erscheint nur, wenn die Maus an den oberen Rand geht */
 function kopfAktion(a, schritt = 1) {

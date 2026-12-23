@@ -1,0 +1,440 @@
+{
+ "thema": "deutsch/digital-schreiben",
+ "titel": "Keine rote Linie, also richtig? Die Rechtschreibprüfung im Test",
+ "kurz": "Zu zweit testen die Kinder an einem Text mit sechs Fehlern, was die Rechtschreibprüfung findet, was sie übersieht und wann man selbst entscheiden muss.",
+ "klasse": "4",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Die Rechtschreibprüfung einer Textverarbeitung gezielt nutzen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Schreiben",
+   "quelle": {
+    "id": "th26-d-10",
+    "t": "Funktionen der Textverarbeitung gezielt nutzen (Formatierung, Layoutgestaltung Rechtschreibprüfung, KI)"
+   }
+  },
+  "grobziel2": "Chancen und Grenzen digitaler Korrekturhilfen reflektieren",
+  "grobMeta2": {
+   "th": [
+    "sach",
+    "selbst"
+   ],
+   "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+   "quelle": {
+    "id": "th26-d-12",
+    "t": "Chancen und Risiken digitalen Schreibens reflektieren"
+   }
+  },
+  "kinderziel": "Heute prüfen wir, ob der Computer wirklich jeden Fehler findet.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit der Schrittliste am Gerät",
+     "mass": "sicher",
+     "inhalt": "den Prüftext unter eigenem Namen",
+     "op": "speichern"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "I",
+    "kb": "Schreiben",
+    "diff": {
+     "an": true,
+     "basis": "mit der Schrittliste auf Blatt 2 und dem Partnerkind an der Tastatur",
+     "erw": "mit zusätzlich geänderter Schriftgröße und fett gesetzter Überschrift"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Hilfe der Fundtabelle",
+     "mass": "richtig",
+     "inhalt": "die Fehler des Prüftextes den Gruppen „markiert“ und „nicht markiert“",
+     "op": "zuordnen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "mit den Hinweisen auf die Zeile, in der ein Fehler steckt",
+     "erw": "mit einer Erklärung, warum ein echtes, aber falsches Wort unbemerkt bleibt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Verbessern am Gerät",
+     "mass": "mit eigenem Urteil",
+     "inhalt": "die Vorschläge des Programms",
+     "op": "prüfen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "II",
+    "kb": "Lesen",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Wörterbuch oder dem Partnerkind bei jedem Vorschlag",
+     "erw": "mit dem Namen im Text und einer Begründung, warum eine Markierung kein Beweis für einen Fehler ist"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an einem Beispiel aus dem Prüftext",
+     "mass": "nachvollziehbar",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum man den Text trotz der Prüfung selbst lesen muss"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Ich muss selbst lesen, weil …“ und dem Beispiel Mehr und Meer",
+     "erw": "mit einem eigenen Fallensatz, den das Programm nicht markiert"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Der Computer sagt nichts",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Tippt an der Tafel oder am Beamer den Satz „Wir fahren ans Mehr.“ und wartet.\nFragt: „Das Programm unterstreicht nichts. Ist der Satz also richtig?“\nSammelt Vermutungen und nennt das Ziel.",
+    "kinder": "Lesen den Satz, stutzen und sagen zum Beispiel „Das Meer schreibt man mit ee“.\nVermuten: „Der Computer merkt das nicht, weil Mehr auch ein Wort ist.“ oder „Der Computer merkt alles.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Beamer oder Tafel mit dem Satz"
+     }
+    ],
+    "kommentar": "Der Satz widerlegt die Erwartung „ohne rote Linie ist alles richtig“ und macht die Kinder neugierig zu prüfen, was das Programm wirklich kann.",
+    "kommentarAp": "Ein kleiner Widerspruch weckt Lust am Nachforschen. Alle Vermutungen bleiben stehen."
+   },
+   {
+    "phase": "Forscherphase: Was findet das Programm?",
+    "min": 18,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1,
+     2,
+     3
+    ],
+    "lehrer": "Zeigt kurz am Beamer: Datei öffnen, auf ein markiertes Wort tippen oder mit rechts klicken, Vorschläge ansehen, rückgängig machen, speichern unter eigenem Namen.\nGibt je Paar die Datei mit dem Prüftext und Blatt 1, dazu Blatt 2 mit der Schrittliste. Sagt: „Schreibt zuerst auf, was markiert ist. Danach sucht ihr selbst weiter.“\nWechselt nach der Hälfte die Rollen: Wer tippt, liest jetzt vor.\nSucht ein Paar lange, verrät die Zeile, in der noch ein Fehler steckt.\nWer fertig ist, setzt die Überschrift fett, ändert die Schriftgröße und speichert noch einmal.",
+    "kinder": "Öffnen die Datei, speichern sie unter dem eigenen Namen und prüfen den Text.\nNotieren in der Tabelle, ob das Programm das Wort markiert hat und wie es richtig heißt.\nLesen den Text laut und finden Fehler, die nicht markiert sind, zum Beispiel „Mehr“ oder „viel“.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar ein Tablet oder Computer mit Textverarbeitung und der Prüfdatei"
+     },
+     {
+      "typ": "werkz",
+      "ref": "ablauf",
+      "name": "Ablauf"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die Kinder erleben selbst, dass die Prüfung Wörter in ihrer Liste nicht anzweifelt. Die Tabelle trennt „markiert“ von „selbst gefunden“ und liefert damit den Beleg für die Auswertung.",
+    "kommentarAp": "Feste Rollen mit Wechsel sorgen dafür, dass beide Kinder tippen und lesen.",
+    "auftrag": [
+     "18 Minuten",
+     "Prüft den Text am Gerät, verbessert die Fehler und füllt die Tabelle aus.",
+     "Zu zweit, mit Rollen Tippen und Vorlesen",
+     "Schrittliste auf Blatt 2, Wörterbuch, Partnerkind",
+     "Fertig, wenn alle Fehler verbessert sind, die Tabelle ausgefüllt ist und die Datei gespeichert ist.",
+     "Vergleicht eure Tabelle mit dem Nachbarpaar.",
+     "Prüftext am Gerät, Blatt „Prüfe die Prüfung“"
+    ]
+   },
+   {
+    "phase": "Auswertung und Regel",
+    "min": 12,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     2,
+     3,
+     4
+    ],
+    "lehrer": "Lässt Paare ihre Funde nennen und ordnet sie an der Tafel: „markiert“ und „nicht markiert“.\nFragt: „Warum merkt das Programm Mehr nicht?“\nSpricht über den Namen Schiwek, falls er markiert war (sonst zeigt sie das an einem anderen Namen): „Ist er deshalb falsch?“\nEntwickelt mit den Kindern die Regel: Vorschläge prüfen, selbst noch einmal lesen.",
+    "kinder": "Nennen Funde und ordnen sie ein.\nErklären: „Mehr ist ein richtiges Wort, darum ist es nicht markiert.“\nStellen fest, dass ein markiertes Wort richtig sein kann.\nFormulieren die Regel in eigenen Worten.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafelbild mit zwei Spalten"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Am Gegensatz markiert und nicht markiert wird die Grenze der Prüfung verständlich: Sie vergleicht Buchstabenfolgen, sie versteht den Satz nicht. Der Name zeigt die andere Richtung des Irrtums.",
+    "kommentarAp": "Die Funde der Paare sind der Stoff der Auswertung. So spüren die Kinder, dass ihre Arbeit zählt."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "ea",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Exit-Ticket",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Bittet, auf Blatt 2 die Aufgaben 1 und 2 zu bearbeiten: warum man selbst lesen muss und ob ein markierter Name falsch ist. Aufgabe 3 ist für schnelle Kinder.\nLässt mit dem Daumen einschätzen: „Ich prüfe jeden Vorschlag, bevor ich ihn annehme.“\nErinnert daran, die Datei zu schließen.",
+    "kinder": "Schreiben ihre Antworten und schätzen sich ein.\nNennen, wobei sie dem Programm nicht mehr blind vertrauen.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     }
+    ],
+    "kommentar": "Das eigene Schreiben sichert die Einsicht für jedes Kind und zeigt, wer in der nächsten Stunde noch Unterstützung braucht.",
+    "kommentarAp": "Allein schreiben gibt jedem Kind eine ehrliche Stimme, die Daumenprobe zeigt das Klassenbild."
+   }
+  ],
+  "material": "Je Paar: Tablet oder Computer mit Textverarbeitung, die Prüfdatei „Am Mehr“ (Text von Blatt 1 abtippen und als Kopie bereitstellen)\nFür jedes Kind: Blatt „Prüfe die Prüfung“ und Blatt „Mein Prüftipp“\nFür die Lehrkraft: Beamer, Werkzeuge Ablauf und Timer\nVorher unbedingt am eingesetzten Gerät testen, welche Fehler die Prüfung markiert, und die Sprache Deutsch einstellen. Ohne Geräte lässt sich Blatt 1 auch mit Stift bearbeiten.",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Die Prüfung hilft, aber sie ersetzt das Lesen nicht. Markiert heißt nicht falsch, unmarkiert heißt nicht richtig.\n– Keine KI-Textwerkzeuge in dieser Stunde, es geht um die Rechtschreibprüfung.\n\nDifferenzierung\n– Basis: Schrittliste, Partnerrollen, Hinweis auf die Zeile mit dem Fehler, Satzanfang für die Reflexion.\n– Erweitert: Überschrift gestalten, eigenen Fallensatz schreiben, den die Prüfung nicht findet, Namen im Text erklären.\n– Sprache: Die Wörter markieren, Vorschlag, rückgängig und speichern hängen mit Bild an der Tafel.\n\nWenn die Zeit knapp wird\n– Gestalten entfällt. Die Auswertung bespricht nur Mehr, viel und den Namen.",
+  "sachanalyse": "Schreiben am Gerät\n– Kinder lernen kopieren, einfügen, löschen, umstellen, rückgängig machen und speichern [[lpdlsa26 26]]\n– Zur Textverarbeitung gehört, Dateien sicher zu speichern, wiederzufinden und geordnet aufzubewahren [[mkrnrw 1]]\n– Am Gerät lassen sich Texte ohne sichtbare Spuren löschen, einfügen und umstellen [[hennes22 1–2]]\nWas die Rechtschreibprüfung kann\n– Eine einfache Prüfung vergleicht Buchstabenfolgen mit Wortlisten und findet vor allem Tippfehler [[phfhnwrs]]\n– Ein falsches Wort, das in der Liste steht, bleibt unbemerkt, richtige Namen werden oft markiert [[phfhnwrs]]\n– Groß- und Kleinschreibung, Getrennt- und Zusammenschreibung und Kommas erkennt sie kaum [[phfhnwrs]]\n– Vorschläge werden geprüft und nicht blind übernommen, der Text wird zusätzlich selbst kontrolliert [[phfhnwrs]]\nEinordnung\n– Richtig genutzt kann die Prüfung für Rechtschreibung sensibilisieren und beim Verbessern helfen [[hennes22 2]]\n– Wörterbuch und digitale Rechtschreibhilfe sind Hilfen, die Kinder nutzen lernen [[kmkdp22 14]]\n– In Klasse 4 kommt die Rechtschreibprüfung dazu [[lpdth26 21]]\n– Das wiederholte Anhören des eigenen Textes kann helfen, Schreibfehler zu finden [[goergen23 15]]",
+  "lernvoraussetzungen": "Die Kinder können ein Gerät starten, Buchstaben tippen und ein Wort löschen. Die Rechtschreibprüfung kennen viele von zu Hause, ihre Grenzen sind für die meisten neu.",
+  "lv": {
+   "vw": [
+    {
+     "t": "einzelne Wörter auf der Tastatur tippen und löschen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "kurze Sätze sinnentnehmend lesen",
+     "kb": "sach",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "im Paar Rollen absprechen",
+     "kb": "selbst",
+     "tz": [
+      1,
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Wenn nichts rot unterstrichen ist, ist alles richtig."
+    },
+    {
+     "t": "Jedes markierte Wort ist falsch."
+    },
+    {
+     "t": "Der erste Vorschlag ist immer der richtige."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Schrittliste und Partnerrollen anbieten",
+     "art": "diff"
+    },
+    {
+     "t": "Fallensatz und Gestaltung für schnelle Paare bereitlegen",
+     "art": "diff"
+    },
+    {
+     "t": "Fachwörter mit Bild an der Tafel zeigen",
+     "art": "sprache"
+    },
+    {
+     "t": "Geräte laden, Datei kopieren und Prüfung vorab testen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können mit der Schrittliste am Gerät sicher den Prüftext unter eigenem Namen speichern.",
+   "Die Schülerinnen und Schüler können mit Hilfe der Fundtabelle richtig die Fehler des Prüftextes den Gruppen „markiert“ und „nicht markiert“ zuordnen.",
+   "Die Schülerinnen und Schüler können beim Verbessern am Gerät mit eigenem Urteil die Vorschläge des Programms prüfen.",
+   "Die Schülerinnen und Schüler können an einem Beispiel aus dem Prüftext nachvollziehbar begründen, warum man den Text trotz der Prüfung selbst lesen muss."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Prüfe die Prüfung",
+   "s": {
+    "titel": "Prüfe die Prüfung",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "anw": "Der Text „Am Mehr“ hat Fehler. Verbessere ihn am Gerät. Trage hier jeden Fehler ein.",
+     "text": "Am {Mehr|Meer}\nAm Montag sind wir mit dem Bus an die Ostsee {gefaren|gefahren}. Am {Strant|Strand} war es windig. Dann {viel|fiel} mein Rucksack ins Wasser. Frau Schiwek hat gelacht. Am Nachmittag haben wir {muscheln|Muscheln} gesammelt. „Ihr {seit|seid} die beste Klasse!“, sagte sie.",
+     "anzahl": true,
+     "typ": "fehlertext"
+    },
+    {
+     "zellen": [
+      [
+       "Wort mit Fehler",
+       "markiert? (ja/nein)",
+       "So ist es richtig"
+      ],
+      [
+       "[Mehr]",
+       "",
+       "[Meer]"
+      ],
+      [
+       "[gefaren]",
+       "",
+       "[gefahren]"
+      ],
+      [
+       "[Strant]",
+       "",
+       "[Strand]"
+      ],
+      [
+       "[viel]",
+       "",
+       "[fiel]"
+      ],
+      [
+       "[muscheln]",
+       "",
+       "[Muscheln]"
+      ],
+      [
+       "[seit]",
+       "",
+       "[seid]"
+      ],
+      [
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 8,
+     "sp": 3,
+     "kopf": true,
+     "zh": 15,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Mein Prüftipp",
+   "s": {
+    "titel": "Mein Prüftipp",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "titel": "So geht es am Gerät",
+     "text": "1 Öffne „Am Mehr“ und speichere unter deinem Namen.\n2 Tippe oder klicke mit rechts auf ein markiertes Wort.\n3 Lies alle Vorschläge. Entscheide selbst.\n4 Falsch gewählt? Drücke „Rückgängig“.\n5 Lies den ganzen Text noch einmal und speichere.",
+     "stil": "tipp",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Ich muss den Text selbst lesen, weil …",
+     "loesung": "Zum Beispiel: weil das Programm Mehr und viel nicht als Fehler erkennt.",
+     "niveau": 1,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Manche Programme markieren den Namen „Schiwek“. Ist er dann falsch? Begründe.",
+     "loesung": "Zum Beispiel: Nein. Das Programm kennt den Namen nur nicht.",
+     "niveau": 2,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Schreibe einen eigenen Satz mit einem Fehler, den das Programm nicht findet. Lass dein Partnerkind suchen.",
+     "loesung": "Zum Beispiel: Wir singen ein schönes Lid. (richtig: Lied)",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "text": "Ich prüfe jeden Vorschlag:",
+     "art": "smileys",
+     "typ": "selbst"
+    }
+   ]
+  }
+ ]
+}

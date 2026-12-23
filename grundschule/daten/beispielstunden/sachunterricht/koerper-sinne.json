@@ -1,0 +1,517 @@
+{
+ "thema": "sachunterricht/koerper-sinne",
+ "titel": "Die geheimen Dosen: Was verraten Ohr, Nase, Hand und Auge?",
+ "kurz": "An Stationen untersuchen die Kinder Dosen und Gegenstände mit nur einem Sinn und merken, warum ein Sinn allein manchmal nicht reicht.",
+ "klasse": "1",
+ "dauer": 90,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Die Leistungsfähigkeit der menschlichen Sinne anhand von Versuchen erfahren und beschreiben",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-1",
+    "t": "die Leistungsfähigkeit der menschlichen Sinne anhand von Versuchen erfahren und deren Bedeutung erfassen."
+   }
+  },
+  "kinderziel": "Heute forschen wir, was Ohr, Nase, Hand und Auge verraten.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am eigenen Körper",
+     "mass": "richtig",
+     "inhalt": "Auge, Ohr, Nase, Zunge und Haut den Sinnen Sehen, Hören, Riechen, Schmecken und Fühlen",
+     "op": "zuordnen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen am eigenen Körper und mit den Bildkarten",
+     "erw": "mit eigenen Beispielen und mit dem Temperatursinn oder dem Gleichgewichtssinn"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an den vier Stationen",
+     "mass": "nach der vereinbarten Regel",
+     "inhalt": "Gegenstände mit nur einem Sinn",
+     "op": "untersuchen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit einem Partnerkind, das die Augenbinde oder die Dose hält",
+     "erw": "mit einer Vermutung, die vor dem Aufdecken begründet wird"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Hilfe des Laufzettels",
+     "mass": "mit eigenen Worten",
+     "inhalt": "seine Entdeckungen an einer Station",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit einem gemalten Bild und dem Satzanfang „Ich habe … gehört, gerochen, gefühlt oder gesehen“",
+     "erw": "mit zwei Eigenschaften, zum Beispiel rau, spitz, leise oder frisch"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Beispiel der zwei gleich aussehenden Gläser",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum ein Sinn allein manchmal nicht reicht"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Das Auge allein reicht nicht, weil …“",
+     "erw": "mit einem zweiten Beispiel aus dem Alltag, etwa im Dunkeln"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 12,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Stellt wortlos einen Stoffbeutel mit einer Zitrone in die Mitte.\nLässt nacheinander horchen (den Beutel schütteln), fühlen (von außen), riechen (Öffnung an der Nase) und erst zuletzt hineinschauen.\nFragt nach jedem Schritt: „Was weißt du jetzt?“",
+    "kinder": "Vermuten nach jedem Schritt, zum Beispiel „Es ist rund“ oder „Es riecht sauer“.\nSchauen erst am Ende hinein und vergleichen die Tipps mit der Zitrone.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Stoffbeutel mit einer Zitrone, Tuch zum Verdecken der Öffnung"
+     }
+    ],
+    "kommentar": "Der Beutel zeigt in wenigen Minuten, dass jede Untersuchung etwas anderes verrät. Die Spannung bleibt bis zum Schluss erhalten, weil zuletzt erst das Auge darf."
+   },
+   {
+    "phase": "Hinführung",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Tafelbild entwickeln",
+     "Vormachen"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zeigt das Sinnesbild aus der App und lässt die Kinder Auge, Ohr, Nase, Zunge und Haut am eigenen Körper zeigen.\nFragt: „Womit hast du gehorcht? Womit gefühlt?“ Schreibt die Paare an: Auge sehen, Ohr hören, Nase riechen, Zunge schmecken, Haut fühlen.\nStellt die Forscherregel vor: An jeder Station arbeitet nur ein Sinn.",
+    "kinder": "Zeigen die Sinnesorgane am eigenen Körper und nennen den passenden Sinn.\nWiederholen die Regel mit eigenen Worten.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Sinnesbild (Bild der App) groß an der Tafel"
+     },
+     {
+      "typ": "frei",
+      "name": "Bildkarten zu den fünf Sinnen"
+     }
+    ],
+    "kommentar": "Die Paare aus Organ und Sinn werden zuerst gesichert, damit die Kinder an den Stationen gezielt wissen, welches Organ arbeitet."
+   },
+   {
+    "phase": "Erarbeitung",
+    "min": 32,
+    "soz": [
+     "ga"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Stationenlernen",
+     "Beobachten"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Stellt vier Stationen auf: Ohr (zwei Schütteldosen mit Reis und Holzperlen), Nase (zwei Dosen mit Löchern, Pfefferminze und Kaffee), Hand (Fühlkasten mit Zapfen und Löffel), Auge (Lupe mit Blatt und Stoffstück).\nGibt den Wechsel mit einem Klang an. Fragt nach: „Woran hast du das gemerkt?“",
+    "kinder": "Untersuchen je Station mit nur einem Sinn, sprechen leise ihren Tipp und malen ihn in den Laufzettel.\nDecken erst am Ende der Station auf und vergleichen.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Station doppelt vorbereitet: zwei Schütteldosen, zwei Riechdosen, Fühlkasten, Lupen mit Blatt und Stoffrest"
+     },
+     {
+      "typ": "frei",
+      "name": "Augenbinden nur für Kinder, die sie freiwillig nutzen"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     },
+     {
+      "typ": "werkz",
+      "ref": "laut",
+      "name": "Lautstärke-Ampel"
+     }
+    ],
+    "kommentar": "Selbst erleben ist hier der Lernweg: Die Kinder merken, welche Information ein Sinn liefert und wo er an Grenzen stößt. Zwei gleiche Stationen jeder Art halten die Gruppen klein und die Wartezeit kurz.",
+    "auftrag": [
+     "28 Minuten, etwa 7 an jeder Station",
+     "Benutzt an jeder Station nur den Sinn auf dem Schild und malt, was ihr entdeckt.",
+     "In Vierergruppen, zu zweit an jeder Dose",
+     "Schild mit Bild an der Station, die Lehrkraft, Satzanfänge an der Tafel",
+     "Fertig, wenn in jeder Zeile des Laufzettels etwas gemalt oder geschrieben ist.",
+     "Am Ende deckt ihr die Dosen auf und vergleicht mit eurem Tipp.",
+     "Laufzettel „Die geheimen Dosen“"
+    ]
+   },
+   {
+    "phase": "Bewegungspause",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [],
+    "lehrer": "Sagt an: „Steh auf einem Bein. Nun schließ die Augen.“ Fragt danach: „Was hat dir jetzt geholfen, nicht umzufallen?“",
+    "kinder": "Balancieren zuerst mit offenen, dann mit geschlossenen Augen und bemerken den Unterschied.",
+    "medien": [],
+    "kommentar": "Die Pause macht das Gleichgewicht spürbar und zeigt neugierigen Kindern, dass es mehr als fünf Sinne gibt."
+   },
+   {
+    "phase": "Sicherung",
+    "min": 13,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Versuch",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Stellt zwei Gläser Wasser hin, die gleich aussehen. In einem lag vorher eine Weile etwas Zitronenschale, die wieder entfernt wurde.\nFragt: „Sind die Gläser gleich?“ Lässt zwei Kinder daran riechen.\nSammelt die Entdeckungen der Stationen und erklärt: Alle Sinne schicken ihre Meldungen an das Gehirn. Dort setzt es sie zusammen.",
+    "kinder": "Sagen zuerst „gleich“, riechen dann und verändern ihre Aussage.\nBegründen: Das Auge allein reicht nicht.\nBerichten von einer Station: „Ich habe … gehört, gerochen, gefühlt oder gesehen.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "zwei gleiche Gläser mit Wasser, eines mit Zitronengeruch"
+     },
+     {
+      "typ": "frei",
+      "name": "Bild: Ohr, Nase, Hand, Auge führen mit Linien zum Gehirn"
+     }
+    ],
+    "kommentar": "Die beiden Gläser machen die Grenze eines Sinns sichtbar. Die Rolle des Gehirns wird kurz genannt, weil sie sonst leicht fehlt [[boeschl18 134]]."
+   },
+   {
+    "phase": "Übung",
+    "min": 10,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Erklärt das Blatt, liest die Wörter mit den Kindern vor und lässt eine Sternaufgabe wählen. Liest Sternaufgaben bei Bedarf noch einmal vor.",
+    "kinder": "Verbinden Organ und Sinn und malen oder schreiben zu einer Sternaufgabe.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     }
+    ],
+    "kommentar": "Das Verbinden sichert die Zuordnung. Die Sternaufgaben führen vom Benennen zum Anwenden im Alltag und im Miteinander.",
+    "auftrag": [
+     "8 Minuten",
+     "Verbinde zuerst, dann male oder schreibe bei einer Sternaufgabe.",
+     "Allein, danach mit dem Nachbarkind",
+     "Bildkarten an der Tafel",
+     "Fertig, wenn alle Paare verbunden sind und eine Sternaufgabe bearbeitet ist.",
+     "Zeige dein Blatt dem Nachbarkind.",
+     "Blatt „Meine Sinne“"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Erzählkreis",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Fragt: „Welcher Sinn hat dich heute überrascht?“\nLässt mit dem Daumen einschätzen: „Ich weiß, womit ich rieche, höre und fühle.“\nSpricht an: Manche Menschen sehen nicht gut. Womit finden sie sich zurecht?",
+    "kinder": "Erzählen von einer Entdeckung, schätzen sich ein und überlegen, was blinden Menschen helfen kann, zum Beispiel ein Stock oder das Hören.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Stoffbeutel mit Zitrone vom Anfang"
+     }
+    ],
+    "kommentar": "Der Rückblick verbindet die Erfahrungen mit dem eigenen Alltag und öffnet den Blick für Menschen, die anders wahrnehmen."
+   }
+  ],
+  "material": "Für den Einstieg: Stoffbeutel, eine Zitrone, Tuch\nAn den Stationen je zweimal: zwei Schütteldosen (Reis, Holzperlen), zwei Riechdosen mit Löchern (Pfefferminze, Kaffeepulver), Fühlkasten mit Zapfen und Löffel, Lupen mit einem Blatt und einem Stoffrest, Stationsschilder mit Bild\nFür die Sicherung: zwei gleiche Gläser mit Wasser, etwas Zitronenschale (vorher ausprobieren, ob man sie riecht), gezeichnetes Bild: Ohr, Nase, Hand und Auge führen mit Linien zum Gehirn\nSinnesbild (Bild der App), Bildkarten zu den fünf Sinnen, Klangzeichen, Augenbinden, Timer\nLaufzettel und Blatt „Meine Sinne“ für jedes Kind",
+  "notizen": "Didaktischer Schwerpunkt\n– Die eine Einsicht lautet: Jeder Sinn verrät etwas anderes, und manchmal braucht man mehrere. Schmecken wird nur benannt, eine Kostprobe gehört in eine Feinschmeckerstunde.\n– Das Gehirn wird kurz mitgenannt, damit nicht nur die Sinnesorgane im Blick sind.\n\nDifferenzierung\n– Basis: Partnerkind hält die Dosen, malen statt schreiben, Satzanfang, Bildschilder.\n– Erweitert: Vermutung begründen, zwei Eigenschaften nennen, ein weiteres Beispiel zum Zusammenwirken finden, Gleichgewicht oder Temperatur als weiteren Sinn benennen.\n– Sprache: Die Wörter hören, riechen, fühlen, sehen und die Eigenschaftswörter rau, glatt, spitz, leise, laut und frisch hängen mit Bild an der Tafel.\n\nWenn die Zeit knapp wird\n– Die Station Auge entfällt, ihre Erfahrung kommt aus dem Einstieg. In der Übung reicht das Verbinden.\n\nSicherheit\n– Allergien und Unverträglichkeiten vorab erfragen. Nur ungefährliche, angenehme Gerüche verwenden, kein Kind muss riechen oder die Augen verbinden.\n– Nichts in den Mund nehmen. Kleine Teile bleiben in den verschlossenen Dosen.\n– Augenbinden sind freiwillig und werden pro Kind gewechselt.",
+  "sachanalyse": "Sinne und Sinnesorgane\n– Seit Aristoteles spricht man von fünf Sinnen [[mpfor22]]\n– Zählt man Gleichgewicht, Körpersinn, Temperatur, Schmerz und die inneren Organe mit, sind es mehr als zehn Sinne [[dgwelt]]\n– Die Haut ist das Organ des Tastsinns [[dgsoma]]\n– Das Gleichgewichtsorgan liegt im Innenohr [[iqgle]]\n\nZusammenspiel und Gehirn\n– Sinne arbeiten oft zusammen: Mit zugehaltener Nase lassen sich Apfel und Birne schwer unterscheiden [[gigleich]] [[ods 10]]\n– Sinneszellen leiten Reize über Nerven zum Gehirn, dort entsteht die Wahrnehmung [[iqohr]]\n– Reichen die Daten nicht aus, ergänzt das Gehirn sie aus der Erfahrung und kann sich irren [[dgillu]]\n– Auch beim Sehen entstehen die Bilder erst im Gehirn [[boeschl18 123]]\n\nWas Kinder mitbringen\n– Viele jüngere Kinder stellen sich das Sehen als Blick vom Auge zum Gegenstand vor, das Gehirn wird als Ort der Wahrnehmung meist übersehen [[boeschl18 128]]\n– Ein Sinnesorgan sollte nicht allein im Mittelpunkt stehen, weil sonst die Rolle des Gehirns zu kurz kommt [[boeschl18 134]]\n\nBedeutung und Schutz\n– Beim Menschen steht das Sehen an erster Stelle, das Hören ist der zweitwichtigste Sinn [[bzgm22 3]]\n– Blinde Menschen nutzen zum Beispiel Langstock, Führhund, tastbare Leitlinien und Blindenschrift [[gvblind]]\n– Lärm kann schon Kinder krank machen, Kopfhörer deshalb nicht auf voller Lautstärke nutzen [[ubaohr]]",
+  "lernvoraussetzungen": "Die Kinder kennen Auge, Ohr, Nase, Zunge und Haut aus dem Alltag und können einzelne Körperteile benennen. Stationsarbeit mit Bildschildern wird in der Stunde angeleitet. Lesen ist nur für einzelne Wörter nötig, Aufgaben werden vorgelesen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Körperteile wie Auge, Ohr, Nase und Hand zeigen und benennen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "eine einfache Regel an einer Station einhalten",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "etwas malen und mit einem Satz dazu erzählen",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "einem Partnerkind zuhören und abwechseln",
+     "kb": "selbst",
+     "tz": [
+      2,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Sehen geht vom Auge zum Gegenstand, die Sinne arbeiten ohne das Gehirn.",
+     "b": [
+      "boeschl18",
+      "128"
+     ]
+    },
+    {
+     "t": "Mit den Augen sieht man alles, was wichtig ist, andere Sinne braucht man kaum."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Aufgaben vorlesen, malen lassen und Bildschilder an den Stationen nutzen",
+     "art": "diff"
+    },
+    {
+     "t": "Für schnelle Kinder Sternaufgabe mit Alltagssituation und Begründung bereithalten",
+     "art": "diff"
+    },
+    {
+     "t": "Eigenschaftswörter mit Bild an der Tafel sichtbar machen",
+     "art": "sprache"
+    },
+    {
+     "t": "Stationen doppelt aufbauen und den Wechsel mit einem Klang regeln",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann am eigenen Körper richtig Auge, Ohr, Nase, Zunge und Haut den Sinnen Sehen, Hören, Riechen, Schmecken und Fühlen zuordnen.",
+   "Der Schüler kann an den vier Stationen nach der vereinbarten Regel Gegenstände mit nur einem Sinn untersuchen.",
+   "Der Schüler kann mit Hilfe des Laufzettels mit eigenen Worten seine Entdeckungen an einer Station beschreiben.",
+   "Der Schüler kann am Beispiel der zwei gleich aussehenden Gläser mit eigenen Worten begründen, warum ein Sinn allein manchmal nicht reicht."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Laufzettel: Die geheimen Dosen",
+   "s": {
+    "titel": "Die geheimen Dosen",
+    "groesse": 16,
+    "lin": "1"
+   },
+   "bs": [
+    {
+     "src": "bilder/sachunterricht/sinne-karte.svg",
+     "ratio": 0.667,
+     "breite": 55,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
+    },
+    {
+     "anw": "Male oder schreibe, was du entdeckst.",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Sinn",
+       "Dose oder Ding 1",
+       "Dose oder Ding 2"
+      ],
+      [
+       "Ohr",
+       "",
+       ""
+      ],
+      [
+       "Nase",
+       "",
+       ""
+      ],
+      [
+       "Hand",
+       "",
+       ""
+      ],
+      [
+       "Auge",
+       "",
+       ""
+      ]
+     ],
+     "zl": 5,
+     "sp": 3,
+     "kopf": true,
+     "zh": 30,
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Meine Sinne",
+   "s": {
+    "titel": "Meine Sinne",
+    "groesse": 16,
+    "lin": "1"
+   },
+   "bs": [
+    {
+     "anw": "Verbinde.",
+     "text": "Auge = sehen\nOhr = hören\nNase = riechen\nZunge = schmecken\nHaut = fühlen",
+     "reihe": [
+      3,
+      0,
+      4,
+      1,
+      2
+     ],
+     "typ": "zuordnen"
+    },
+    {
+     "anw": "Male: Was riechst du gern?",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       ""
+      ]
+     ],
+     "zl": 1,
+     "sp": 1,
+     "kopf": false,
+     "zh": 28,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Es ist dunkel. Welche Sinne helfen dir? Schreibe oder male.",
+     "loesung": "Zum Beispiel: hören und fühlen.",
+     "niveau": 2,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Ein Kind kann nicht sehen. Wie hilfst du ihm? Schreibe oder male.",
+     "loesung": "Zum Beispiel: Ich sage ihm, wo die Tür ist, und führe es, wenn es das möchte.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

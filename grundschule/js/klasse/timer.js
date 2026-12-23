@@ -194,7 +194,7 @@
   }
   /* Hochzählen: vergangene Zeit (nach Ablauf die ganze Dauer); Ablaufen: Restzeit (nach Ablauf 0:00) */
   const gelaufenAb = () => T.fertig ? T.dauer : Math.max(0, T.dauer - restMs());
-  const ziffern = () => T.modus !== "ab" ? zeit(T.gelaufen) : hoch() ? zeitAuf(gelaufenAb()) : T.fertig ? "0:00" : zeit(restMs());
+  const ziffern = () => T.modus !== "ab" ? zeitAuf(T.gelaufen) : hoch() ? zeitAuf(gelaufenAb()) : T.fertig ? "0:00" : zeit(restMs());
   function info() {
     if (T.modus !== "ab") return T.laeuft || !T.gelaufen ? "" : "angehalten";
     if (T.fertig) return "Die Zeit ist um!";
@@ -419,8 +419,8 @@
   const BILDWAHL = ["stille", "fluestern", "leise", "normal", "einzel", "partner", "gruppe", "kreis", "plenum", "melden", "zuhoeren", "schauen", "aufraeumen"];
   let slot = "waehrend"; // welcher Platz im Menü gerade gewählt wird
   function bildwahlHtml() {
-    const e = E(), B = window.KL_BILDER || {};
-    return `<button data-d="" class="kein ${!bildVon(slot) ? "an" : ""}" data-tip="Kein Bild">${ic("M6 6l12 12")}</button>${BILDWAHL.filter(k => B[k]).map(k => `<button data-d="${k}" class="${e[slot] === k ? "an" : ""}" data-tip="${B[k][0].replace(/\u00ad/g, "")}">${B[k][2]}</button>`).join("")}`;
+    const B = window.KL_BILDER || {};
+    return `<button data-d="" class="kein ${!bildVon(slot) ? "an" : ""}" data-tip="Kein Bild">${ic("M6 6l12 12")}</button>${BILDWAHL.filter(k => B[k]).map(k => `<button data-d="${k}" class="${T.bilder[slot] === k ? "an" : ""}" data-tip="${B[k][0].replace(/\u00ad/g, "")}">${B[k][2]}</button>`).join("")}`;
   }
   const slotKnopf = (k, n) => { const b = bildVon(k); return `<button data-slot="${k}" class="${slot === k ? "an" : ""}">${n}${b ? `<i class="kw-tm-mini">${b[2]}</i>` : ""}</button>`; };
   const RICHTUNGEN = [["hoch", "Hochzählen", '<path d="M4 18h16"/><path d="M6 14V12M10 14V9M14 14V7M18 14V5"/>'], ["ab", "Ablaufen", '<path d="M4 18h16"/><path d="M6 14V5M10 14V7M14 14V9M18 14V12"/>']];

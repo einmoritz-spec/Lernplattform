@@ -1,0 +1,279 @@
+{
+ "thema": "sachunterricht/sonnensystem",
+ "titel": "Gute Nacht in Thüringen, guten Morgen anderswo",
+ "kurz": "Die Kinder drehen sich als Erdkugel vor einer Lampe und erklären, warum es Tag und Nacht wird und die Sonne nicht um uns herumläuft.",
+ "klasse": "2",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Die Entstehung von Tag und Nacht am Körpermodell auf die Drehung der Erde zurückführen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-12",
+    "t": "die Entstehung von Tag und Nacht verstehen."
+   }
+  },
+  "kinderziel": "Heute spielen wir die Erde und finden heraus, warum es Nacht wird.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "als Erdkugel vor der Lampe",
+     "mass": "in der richtigen Reihenfolge",
+     "inhalt": "Morgen, Mittag, Abend und Nacht",
+     "op": "darstellen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit den vier Bildkarten in der Hand",
+     "erw": "Rücken an Rücken mit einem Partner, der die andere Erdseite spielt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Körpermodell",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum es Tag und Nacht wird"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satz „Ich drehe mich, dann sehe ich die Sonne …“",
+     "erw": "mit dem Beispiel, warum auf der anderen Seite gleichzeitig eine andere Tageszeit ist"
+    },
+    "quelle": {
+     "id": "th26-s-12",
+     "t": "die Entstehung von Tag und Nacht verstehen."
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Ball, Klebepunkt und Lampe",
+     "mass": "anhand der Beobachtung",
+     "inhalt": "zwei Ideen zur Entstehung der Nacht",
+     "op": "prüfen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit den zwei Bildkarten Wolke und Drehen",
+     "erw": "mit der Zusatzfrage, wie oft sich die Erde in einem Jahr ungefähr dreht und wohin sie dabei noch läuft"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Wo ist die Sonne, wenn du schläfst?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Brainstorming",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Fragt: „Heute Nacht, als du geschlafen hast: Wo war da die Sonne?“\nLässt jedes Kind erst still überlegen und die Idee mit dem Finger in die Luft malen.\nSammelt Ideen und malt je ein kleines Bild an die Tafel: hinter dem Berg, hinter Wolken, hinter dem Mond, um die Erde herum, die Erde dreht sich.\nSagt: „Alle Ideen bleiben stehen. Am Ende prüfen wir.“",
+    "kinder": "Überlegen still.\nMalen ihre Idee in die Luft.\nErzählen, etwa „Die Sonne schläft“ oder „Sie ist auf der anderen Seite“.\nSchauen die Tafelbilder an.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel"
+     }
+    ],
+    "kommentar": "Die Ideen der Kinder stehen sichtbar da und werden nicht bewertet. So gibt es am Ende etwas, woran die Kinder ihr neues Wissen messen."
+   },
+   {
+    "phase": "Wir sind die Erde",
+    "min": 17,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Rollenspiel"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Verdunkelt den Raum, stellt die Lampe in die Mitte: „Das ist die Sonne. Schaut nie hinein.“\nMacht vor: Der Punkt auf dem Bauch ist Thüringen. Bauch zur Lampe ist Mittag, Rücken zur Lampe ist Nacht.\nBildet zwei Hälften mit je 12 Kindern. Hälfte 1 stellt sich mit Armabstand im Kreis um die Lampe, Hälfte 2 sitzt außen, jedes Kind schaut auf ein Partnerkind.\nSagt an: „Start mit dem Rücken zur Lampe. Dreht euch ganz langsam nach links. Bleibt, wenn ich klatsche.“ Stoppt bei jedem Viertel und fragt: „Wo siehst du die Sonne? Welche Zeit ist es bei deinem Punkt?“\nLässt zweimal ganz drehen, dann tauschen die Hälften. Beim zweiten Mal rufen die Zuschauer die Tageszeit.",
+    "kinder": "Heften sich den Klebepunkt auf den Bauch.\nDrehen sich auf der Stelle nach links und halten beim Klatschen an.\nNennen, was sie sehen: Morgen „links kommt das Licht“, Mittag „vor mir“, Abend „rechts geht es weg“, Nacht „kein Licht“.\nSpielen dazu eine Tätigkeit: sich strecken, essen, Zähne putzen, schlafen.\nPartnerkinder prüfen und helfen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Lampe ohne Schirm, 24 Klebepunkte, je 12 Sätze Tageszeitkarten"
+     }
+    ],
+    "kommentar": "Im eigenen Körper wird sichtbar: Die Lampe bleibt stehen, ich drehe mich, und doch sieht es so aus, als käme und ginge das Licht. Die Zuschauer haben mit dem Partner eine klare Aufgabe.",
+    "auftrag": [
+     "17 Minuten, je Hälfte etwa 7",
+     "Dreht euch als Erde und zeigt die Tageszeit.",
+     "Erst Hälfte 1, Hälfte 2 beobachtet einen Partner, dann Tausch",
+     "Vormachen, Bildkarten",
+     "Fertig, wenn du zweimal ganz gedreht und alle vier Zeiten gezeigt hast.",
+     "Dein Partnerkind sagt, ob Zeit und Stellung passen.",
+     "Körperspiel vor der Lampe"
+    ]
+   },
+   {
+    "phase": "Stimmt das? Ideen prüfen",
+    "min": 12,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3,
+     2
+    ],
+    "lehrer": "Gibt je Vierergruppe einen hellen Ball mit Klebepunkt. Die Lampe bleibt in der Mitte.\nIdee 1 von der Tafel: „Wolken machen die Nacht.“ Sagt: „Haltet ein Blatt als Wolke vor den Ball. Denkt an einen Tag mit vielen Wolken: War es da Nacht?“\nIdee 2: „Die Erde dreht sich.“ Sagt: „Dreht den Ball langsam. Was passiert mit dem Punkt?“\nFührt selbst Idee 3 vor: schaltet die Lampe kurz aus, hält einen Ball still und läuft mit einer Taschenlampe herum. „Sieht das anders aus?“ Sagt ehrlich: „Nein. Früher dachten die Menschen auch, die Sonne läuft um die Erde. Forscher haben mit vielen Beobachtungen herausgefunden: Die Erde dreht sich.“",
+    "kinder": "Halten den Ball so, dass alle den Punkt sehen.\nAntworten: „Bei Wolken ist es grau, aber nicht Nacht.“\nDrehen den Ball und sagen: „Der Punkt kommt ins Licht und wieder in den Schatten.“\nVergleichen mit der Vorführung und staunen, dass beides gleich aussieht.\nHaken an der Tafel ab: Wolken nein, Drehen ja.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "6 Bälle mit Klebepunkt, 6 weiße Blätter, Lampe, Taschenlampe"
+     }
+    ],
+    "kommentar": "Der Ball hebt die eigene Drehung auf ein kleines Modell. Dass das Modell zwischen drehender Erde und laufender Sonne nicht entscheiden kann, wird offen gesagt, statt den Versuch als Beweis auszugeben.",
+    "auftrag": [
+     "12 Minuten",
+     "Prüft mit dem Ball zwei Ideen.",
+     "In der Vierergruppe, zwei drehen, zwei schauen, dann Tausch",
+     "Bildkarten Wolke und Drehen",
+     "Fertig, wenn jede Person den Punkt einmal ins Licht und in den Schatten gedreht hat.",
+     "Sagt einander: Wo ist beim Punkt jetzt Nacht?",
+     "Ball, Punkt und Blatt"
+    ]
+   },
+   {
+    "phase": "Reflexion: Gute Nacht und guten Morgen",
+    "min": 8,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Think-Pair-Share",
+     "Smileys"
+    ],
+    "tz": [
+     2,
+     1
+    ],
+    "lehrer": "Macht das Licht an und fragt: „Wenn du bei uns ins Bett gehst, was tut vielleicht ein Kind auf der anderen Seite der Erde?“\nLässt erst zu zweit überlegen, dann am Globus zeigen.\nZeigt noch einmal auf die Tafelbilder: „Wo war die Sonne, als du geschlafen hast?“\nSchließt: „Die Sonne ist noch da. Unsere Seite der Erde hat sich weggedreht.“ Zeigt auf drei Smileys für „Das kann ich erklären.“",
+    "kinder": "Beraten zu zweit.\nAntworten: „Das Kind steht vielleicht gerade auf.“\nSagen: „Auf der anderen Seite. Wir haben uns weggedreht.“\nZeigen auf einen Smiley.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Globus, Lampe, Tafelbilder, drei Smileys"
+     }
+    ],
+    "kommentar": "Die Eingangsfrage wird mit demselben Wortlaut wieder gestellt. So merken die Kinder selbst, was sich an ihrer Antwort geändert hat."
+   }
+  ],
+  "material": "1 Lampe ohne Schirm mit heller LED-Birne, sicher auf einem Tisch in der Mitte (Kabel festgeklebt); Raum zum Verdunkeln; freie Fläche für einen Kreis mit 12 Kindern (etwa 5 mal 5 m)\n24 gut sichtbare Klebepunkte für die Bäuche, 6 helle Bälle mit je 1 Punkt, 6 weiße Blätter, 1 Taschenlampe, 1 Globus\n12 Sätze Tageszeitkarten (A6), je 4 Bilder mit Wort: „Morgen“ (aufstehen, strecken), „Mittag“ (essen), „Abend“ (Zähne putzen), „Nacht“ (schlafen)\nJe 6 Bildkarten „Wolke“ und „Drehen“ (Basis)\nPartnerkarte (Erweitert), 6 Stück: „Stellt euch Rücken an Rücken. Ihr seid eine Erde. Einer ruft seine Zeit, der andere ruft seine.“\n3 große Smileys (kann ich, fast, noch nicht), Tafel und Kreide",
+  "notizen": "Didaktischer Schwerpunkt\n– Tag und Nacht entstehen, weil sich die Erde dreht. Die Sonne wandert dabei nicht um uns herum.\n– Mond, Jahreszeiten und Planeten sind andere Stunden.\nSo geht das Körpermodell\n– Bauch ist Thüringen, Kopf zeigt nach oben. Start: Rücken zur Lampe (Nacht). Nach links drehen.\n– Viertel 1: Die Lampe taucht links auf (Morgen). Viertel 2: Lampe vorn (Mittag). Viertel 3: Lampe rechts (Abend). Viertel 4: wieder Rücken (Nacht).\n– Eine ganze Drehung ist ein Tag mit Nacht: Die Erde braucht 24 Stunden.\nRücken an Rücken (Erweitert)\n– Bauch des einen hat Mittag, Bauch des anderen Nacht; Morgen gegenüber Abend. Beide drehen in kleinen Schritten gemeinsam nach links (für jedes Kind ist es sein Links).\nTafelbild\n– Frage: Wo ist die Sonne, wenn du schläfst?\n– Ideenbilder der Kinder, später mit Haken oder Strich\n– Satz: Die Erde dreht sich. Auf der Seite zur Sonne ist Tag, auf der anderen Nacht.\nDifferenzierung\n– Basis: Tageszeitkarten in der Hand, die passende hochhalten, Bildkarten Wolke und Drehen.\n– Erweitert: Partnerkarte, Frage nach der anderen Erdseite. Im Ball-Versuch: „In einem Jahr läuft die Erde einmal um die Sonne. Dreht sie sich dabei oft oder nur einmal?“ (Oft, jeden Tag einmal, etwa 365-mal.)\n– Alle drehen sich, prüfen am Ball und sagen ihren Satz.\nSicherheit\n– Nie in die Sonne schauen, auch nicht mit Fernglas; nicht in die Lampe schauen.\n– Lampe wird heiß, niemand fasst sie an; Kabel festkleben, Weg frei halten.\n– Langsam drehen. Wem schwindlig wird, der setzt sich.\nWenn die Zeit knapp wird\n– Jede Hälfte dreht nur einmal. Idee 1 (Wolken) nur im Gespräch klären.",
+  "sachanalyse": "Tag und Nacht\n– Die Erde dreht sich in 24 Stunden einmal um ihre Achse [[dlrerm]]\n– Auf der Seite zur Sonne ist Tag, auf der abgewandten Seite Nacht [[dlrerm]]\n– Die Erde dreht sich von Westen nach Osten [[esajah]]\nFrühere und heutige Vorstellung\n– Lange glaubte man, die Erde stehe in der Mitte und die Sonne drehe sich um sie [[dlrmis 3]]\n– Seit Kopernikus und Galilei steht die Sonne im Mittelpunkt des Weltbildes [[dlrmis 3]]\nVorstellungen der Kinder\n– Manche meinen, die Sonne verschwinde hinter einem Hügel, oder Wolken oder der Mond verdeckten sie [[schubert18 142]]\n– In einer britischen Studie glaubten 9- bis 12-Jährige am häufigsten, die Erde laufe in einem Tag um die Sonne [[schubert18 142]]\n– Die Vorstellungen zur Gestalt der Erde reichen von der flachen Scheibe bis zur Kugel [[schubert18 140]]\nEinordnung\n– Die Sonne ist ein Stern [[hdaso]]",
+  "lernvoraussetzungen": "Die Kinder kennen die Abfolge von Morgen, Mittag, Abend und Nacht aus ihrem Alltag. Links und rechts am eigenen Körper unterscheiden sie meist sicher, die Erde kennen sie als Kugel von Globus oder Bildern.",
+  "lv": {
+   "vw": [
+    {
+     "t": "die Tageszeiten in der richtigen Reihenfolge nennen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "sich auf der Stelle langsam in eine Richtung drehen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "ein Partnerkind beobachten und eine Rückmeldung geben",
+     "kb": "selbst",
+     "tz": [
+      1,
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Die Sonne geht abends schlafen oder versteckt sich hinter Berg, Wolken oder Mond.",
+     "b": [
+      "schubert18",
+      "142"
+     ]
+    },
+    {
+     "t": "Die Sonne läuft in einem Tag um die Erde.",
+     "b": [
+      "schubert18",
+      "142"
+     ]
+    }
+   ],
+   "kons": [
+    {
+     "t": "Tageszeitkarten und zwei Ideenkarten als Stütze",
+     "art": "diff"
+    },
+    {
+     "t": "Rücken-an-Rücken-Karte und Frage zum Jahr für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Morgen, Mittag, Abend, Nacht, drehen mit Bild an der Tafel",
+     "art": "sprache"
+    },
+    {
+     "t": "Raum abdunkeln, Lampe sichern, Fläche freiräumen und Modell vorher testen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann als Erdkugel vor der Lampe in der richtigen Reihenfolge Morgen, Mittag, Abend und Nacht darstellen.",
+   "Der Schüler kann am Körpermodell mit eigenen Worten erklären, warum es Tag und Nacht wird.",
+   "Der Schüler kann mit Ball, Klebepunkt und Lampe anhand der Beobachtung zwei Ideen zur Entstehung der Nacht prüfen."
+  ]
+ },
+ "blaetter": []
+}

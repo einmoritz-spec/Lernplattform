@@ -1,0 +1,332 @@
+{
+ "thema": "sachunterricht/wetter",
+ "titel": "Haufen, Schleier, Turm: Was verraten uns die Wolken?",
+ "kurz": "Die Kinder beobachten den Himmel, formen vier Wolkenarten aus Watte zu einem Atlas und deuten sie als Hinweise auf das Wetter.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Wolkenformen beobachten, unterscheiden und als Hinweise auf das Wetter deuten",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-7",
+    "t": "Wettervorhersagen verstehen (DS),"
+   }
+  },
+  "kinderziel": "Heute lernen wir vier Wolken kennen und finden heraus, was sie uns verraten.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Blick an den Himmel, ohne in die Sonne zu schauen,",
+     "mass": "mit erkennbarer Form",
+     "inhalt": "eine Wolke",
+     "op": "zeichnen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Meine Wolke sieht aus wie …“",
+     "erw": "mit Angabe, ob sie sich bewegt oder verändert"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Watte auf blauem Karton",
+     "mass": "anschaulich",
+     "inhalt": "eine der vier Wolkenformen",
+     "op": "gestalten"
+    },
+    "th": [
+     "sach",
+     "sozial",
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "Haufen- oder Schichtwolke nach der Formkarte",
+     "erw": "Feder- oder Gewitterwolke nur nach der Beschreibung"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Wolkenatlas der Klasse",
+     "mass": "sicher",
+     "inhalt": "Haufen-, Schicht-, Feder- und Gewitterwolke an ihrer Form",
+     "op": "benennen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit den deutschen Namen",
+     "erw": "mit den Fachnamen Cumulus, Stratus, Cirrus und Cumulonimbus"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit den Wörtern Tröpfchen, Eiskristalle und Wetter",
+     "mass": "in eigenen Sätzen",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "was eine Wolke ist und was sie über das Wetter verrät"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "woraus eine Wolke besteht und was die Gewitterwolke ankündigt",
+     "erw": "wie aus Wasserdampf eine Wolke und daraus Regen wird"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Himmelsgucker",
+    "min": 14,
+    "soz": [
+     "kl",
+     "ea"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Beobachten",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Sagt vor dem Hinausgehen: „Wir schauen nie in die Sonne, auch nicht mit Sonnenbrille.“\nGeht an einen Platz mit freiem Himmel und stellt alle mit dem Rücken zur Sonne.\nSagt: „Such dir eine Wolke oder ein Stück Himmel. Schau eine Minute still hin. Dann zeichne.“\nFragt: „Wie sieht sie aus? Flach, gehäuft, fedrig, grau?“",
+    "kinder": "Wiederholen die Sonnenregel.\nSchauen still nach oben.\nZeichnen im Stehen auf der Schreibunterlage und schreiben ein Wort dazu.\nBeschreiben: „Wie ein Berg.“ „Alles grau.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Kind Schreibunterlage, Blatt Papier, Bleistift"
+     }
+    ],
+    "kommentar": "Die eigene Beobachtung kommt vor den Namen. Auch ein grauer oder wolkenloser Himmel ist ein Befund, den die Kinder festhalten."
+   },
+   {
+    "phase": "Vier Wolkenformen",
+    "min": 12,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Lehrervortrag",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Legt die Kinderzeichnungen aus und lässt ähnliche zusammenlegen.\nMalt mit Kreide vier Formen an die Tafel und nennt Namen: Haufenwolke, Schichtwolke, Federwolke, Gewitterwolke.\nSagt: „Wolken sind keine Watte. Sie bestehen aus winzigen Wassertröpfchen oder Eiskristallen.“\nLässt jede Form mit den Armen nachbilden.\nFragt: „Zu welcher gehört eure Zeichnung?“",
+    "kinder": "Sortieren nach Form.\nSprechen die Namen nach.\nVermuten: „Die Federwolke ist sehr hoch.“\nStellen die Formen mit den Armen dar und ordnen ihre Zeichnung zu. Was nicht passt, bleibt daneben liegen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel, Kinderzeichnungen"
+     }
+    ],
+    "kommentar": "Die Kinder ordnen erst eigene Bilder und bekommen dann Namen. Das Armspiel verankert die Formen ohne Text."
+   },
+   {
+    "phase": "Wolkenwerkstatt",
+    "min": 28,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Lernwerkstatt",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2,
+     3,
+     4
+    ],
+    "lehrer": "Gibt Gruppe 1 und 2 die Haufenwolke, 3 und 4 die Schichtwolke (mit Formkarte), 5 die Federwolke, 6 die Gewitterwolke, dazu je eine Infokarte.\nZeigt: Watte zupfen, erst legen, dann mit wenig Kleber befestigen.\nLässt drei Schildchen beschriften: Name, Daraus besteht sie, Was könnte kommen?\nGibt den Gruppen 5 und 6 nach dem Kleben die fünf Satzstreifen „Wie Regen entsteht“; auch schnelle Gruppen dürfen sie legen.\nFragt: „Warum ist eure Wolke dick oder dünn? Woran erkennt man sie?“",
+    "kinder": "Lesen die Infokarte, ein Kind liest vor.\nZupfen und legen gemeinsam, jedes Kind übernimmt einen Teil der Wolke.\nSchreiben die drei Schildchen, je ein Kind eines, das vierte zeichnet Boden und Himmel dazu.\nOrdnen die Satzstreifen und lesen die Reihenfolge.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "blaue Kartons A3, Watte, Klebestifte, Infokarten, Formkarten, Satzstreifen"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Beim Formen müssen die Kinder auf die Merkmale achten: gehäuft, flach, faserig, getürmt. Die Schildchen verbinden Form, Bestandteil und Wetter.",
+    "auftrag": [
+     "26 Minuten",
+     "Formt eure Wolke aus Watte und beschriftet sie.",
+     "In der Vierergruppe, jedes Kind formt mit und hat ein Schildchen oder das Bild",
+     "Infokarte, Formkarte, Tafelzeichnung",
+     "Fertig, wenn Wolke und drei Schildchen auf dem Karton sind.",
+     "Vergleicht mit der Tafelzeichnung und der Infokarte.",
+     "Seite im Wolkenatlas"
+    ]
+   },
+   {
+    "phase": "Atlas eröffnen",
+    "min": 14,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Hängt die Kartons in vier Spalten an die Wand.\nLässt jede Gruppe in zwei Minuten ihre Seite erklären.\nFragt nach: „Kann aus dieser Wolke etwas fallen? Woran seht ihr den Unterschied zur anderen?“\nLässt die Gruppe mit den Satzstreifen den Weg zum Regen vortragen.\nSagt bei der Gewitterwolke: „Hört ihr Donner, geht ihr hinein.“",
+    "kinder": "Erklären Form, Bestandteil und Wetter.\nVergleichen die zwei Haufen- und Schichtwolken.\nTragen die fünf Schritte vor.\nWiederholen die Gewitterregel.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "die sechs Wolkenseiten"
+     }
+    ],
+    "kommentar": "Jede Gruppe erklärt ihr Blatt selbst. Doppelte Formen laden zum Vergleichen ein, und die Gefahrenregel steht bei der passenden Wolke."
+   },
+   {
+    "phase": "Wolkenrätsel",
+    "min": 14,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Lernspiel"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Macht ein Rätsel vor: „Ich bin weiß, zart und faserig und bestehe meist aus Eis.“\nLässt Paare ein eigenes Rätsel mit zwei Merkmalen ausdenken (3 Minuten).\nRuft Paare auf. Wer rät, geht zur passenden Seite und nennt das Merkmal.\nErklärt das Wolkentagebuch: eine Woche lang täglich Wolke zeichnen und am nächsten Tag eintragen, was danach kam.",
+    "kinder": "Raten: „Federwolke!“\nDenken sich ein Rätsel aus, zum Beispiel „Ich sehe aus wie ein hoher Turm.“\nZeigen am Plakat und begründen.\nVerabreden, wer an welchem Tag zeichnet.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Wolkenatlas, Tagebuchplakat"
+     }
+    ],
+    "kommentar": "Beim Rätseln müssen die Merkmale in Worte gefasst werden. Das Tagebuch prüft die Hinweise an echtem Wetter."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Zeigt aus dem Fenster: „Welche Wolken seht ihr jetzt? Sind es noch dieselben?“\nFragt: „Kann man an einer Wolke sicher sehen, wie das Wetter wird?“\nLässt mit dem Daumen einschätzen: „Ich kann zwei Wolken erklären.“\nFragt: „Was willst du im Tagebuch herausfinden?“",
+    "kinder": "Vergleichen mit der Zeichnung vom Anfang.\nÜberlegen: „Sie geben Hinweise, aber es kann sich ändern.“\nZeigen den Daumen.\nNennen Fragen: „Kommt nach Federwolken Regen?“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Fenster, Zeichnungen"
+     }
+    ],
+    "kommentar": "Die Stunde endet mit einer offenen Frage, die das Tagebuch in den nächsten Tagen beantwortet, ohne eine sichere Vorhersage zu versprechen."
+   }
+  ],
+  "material": "Draußen: je Kind Schreibunterlage, 1 Blatt Papier, Bleistift\nTafelzeichnungen: Haufen (Wölbungen oben, flacher Boden), Schicht (breite graue Decke), Feder (dünne gebogene Striche), Gewitter (hoher Turm, oben breit wie ein Amboss)\nJe Gruppe: 1 blauer Karton A3, Watte (etwa 1 Handvoll, bei Gewitter 2), Klebestift, 3 Schildchen, grauer und schwarzer Stift, 1 Infokarte (handschriftlich, Text in den Notizen; Gruppen 1 und 2 Haufen, 3 und 4 Schicht, 5 Feder, 6 Gewitter)\nBasis (Gruppen 1 bis 4): zusätzlich 1 Formkarte mit der großen Tafelzeichnung ihrer Wolke\nErweitert (Gruppen 5 und 6): 2 Sätze mit je 5 Satzstreifen „Wie Regen entsteht“, dazu Fachnamen auf den Infokarten\nFür die Lehrkraft: Kreide, Magnete oder Klebeband, Plakat „Wolkentagebuch“ mit Spalten Tag, Wolke, Was kam danach?\nBei leerem oder gleichmäßig grauem Himmel: das Foto „Wolken über einem See“ aus der Bildersammlung der App zusätzlich zeigen",
+  "notizen": "Didaktischer Schwerpunkt\n– Vier Formen unterscheiden und wissen: Wolken sind Tröpfchen oder Eiskristalle. Wolken geben Hinweise, keine sichere Vorhersage.\n– Temperatur und Messen bleiben außen vor.\nInfokarten (wörtlich abschreiben)\n– „Haufenwolke (Cumulus): wie Berge oder Blumenkohl, unten flach. Sie besteht aus Wassertröpfchen. Sie heißt auch Schönwetterwolke.“\n– „Schichtwolke (Stratus): flach wie eine graue Decke. Sie besteht aus Wassertröpfchen. Der Himmel ist dann bedeckt, manchmal nieselt es.“\n– „Federwolke (Cirrus): weiß, zart, faserig, sehr hoch. Sie besteht meist aus Eiskristallen. Aus ihr kommt bei uns kein Regen an.“\n– „Gewitterwolke (Cumulonimbus): hoch aufgetürmt, oben oft breit wie ein Amboss. Sie besteht aus Tröpfchen und Eis. Sie kann Regen, Hagel, Blitz und Donner bringen. Bei Donner: hineingehen.“\nSatzstreifen „Wie Regen entsteht“ (richtige Reihenfolge)\n– 1 „Wasser verdunstet. Unsichtbarer Wasserdampf steigt auf.“\n– 2 „Weiter oben kühlt die Luft ab.“\n– 3 „Der Dampf wird an winzigen Staubteilchen zu Tröpfchen. Eine Wolke entsteht.“\n– 4 „Die Tröpfchen werden größer und schwerer.“\n– 5 „Die aufsteigende Luft kann sie nicht mehr halten. Es regnet.“\nTafelbild\n– Was verraten uns die Wolken?\n– Vier Zeichnungen mit Namen\n– Wolken bestehen aus Wassertröpfchen oder Eiskristallen. Sie geben uns Hinweise auf das Wetter.\nDifferenzierung\n– Basis: Haufen- oder Schichtwolke mit Formkarte, deutsche Namen.\n– Erweitert: Feder- oder Gewitterwolke, Fachnamen, Satzstreifen zum Regen.\n– Alle formen, beschriften und rätseln.\nSicherheit\n– Nie in die Sonne schauen. Mit dem Rücken zur Sonne stellen.\n– Bei Gewitter oder Donner nicht hinausgehen; dann vom geschlossenen Fenster aus beobachten.\n– Auf dem Schulgelände bleiben, vorher den Platz verabreden.\nWenn die Zeit knapp wird\n– Beim Rätseln nur die Lehrkraft stellt drei Rätsel. Das Tagebuch trotzdem anlegen.",
+  "sachanalyse": "Woraus Wolken bestehen\n– Wolken bestehen aus winzigen Wassertröpfchen oder Eiskristallen [[dwdwo]]\n– Sie entstehen, wenn Wasserdampf an kleinen Teilchen wie Staub oder Salz kondensiert [[dwdwo]]\nWolkenformen\n– Haufenförmige Wolken heißen Cumulus, schichtförmige Stratus [[dwdwo]]\n– Cumuluswolken kennt man auch als Schönwetterwolken [[dwdwb]]\n– Die aufgetürmte Gewitterwolke heißt Cumulonimbus, ihr oberer Rand breitet sich oft wie ein Amboss aus [[dwdcb]]\n– Federwolken (Cirrus) sind weiß, zart und faserig und bestehen meist aus feinen Eiskristallen [[dwdci]]\n– Berührt eine Wolke den Boden, spricht man von Nebel [[dbswo]]\nVon der Wolke zum Niederschlag\n– Niederschlag fällt erst, wenn Tröpfchen oder Kristalle so schwer werden, dass der Aufwind sie nicht mehr hält [[spektns]] [[tpw 5–6]]\n– Sobald man Donner hört, soll man freie Felder und einzeln stehende Bäume verlassen [[vdebl]]",
+  "lernvoraussetzungen": "Die Kinder haben Wolken im Alltag oft gesehen und kennen Wörter wie sonnig, bewölkt und Regen. Feste Namen und Bestandteile der Wolken sind den meisten neu. Sie können in Vierergruppen mit Watte und Kleber arbeiten.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Wetterwörter wie sonnig, bewölkt und Gewitter verwenden",
+     "kb": "sach",
+     "tz": [
+      3,
+      4
+     ]
+    },
+    {
+     "t": "still beobachten und das Gesehene zeichnen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "in der Gruppe Material teilen und Aufgaben verteilen",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Wolken sind aus Watte oder Rauch."
+    },
+    {
+     "t": "Jede Wolke bringt Regen."
+    },
+    {
+     "t": "Alle Wolken sehen gleich aus, nur die Größe ist verschieden."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Formkarten für Haufen- und Schichtwolke",
+     "art": "diff"
+    },
+    {
+     "t": "Satzstreifen und Fachnamen für schnelle Gruppen",
+     "art": "diff"
+    },
+    {
+     "t": "Vier Wolkennamen mit Zeichnung an der Tafel stehen lassen",
+     "art": "sprache"
+    },
+    {
+     "t": "Beobachtungsplatz vorher wählen und Wetter prüfen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann beim Blick an den Himmel, ohne in die Sonne zu schauen, mit erkennbarer Form eine Wolke zeichnen.",
+   "Der Schüler kann mit Watte auf blauem Karton anschaulich eine der vier Wolkenformen gestalten.",
+   "Der Schüler kann am Wolkenatlas der Klasse sicher Haufen-, Schicht-, Feder- und Gewitterwolke an ihrer Form benennen.",
+   "Der Schüler kann mit den Wörtern Tröpfchen, Eiskristalle und Wetter in eigenen Sätzen erklären, was eine Wolke ist und was sie über das Wetter verrät."
+  ]
+ },
+ "blaetter": []
+}

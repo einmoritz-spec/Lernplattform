@@ -1,0 +1,550 @@
+{
+ "thema": "sachunterricht/pubertaet",
+ "titel": "„Bin ich noch normal?“ Wir antworten als Ratgeber-Redaktion",
+ "kurz": "Die Kinder beantworten erfundene Leserbriefe zu Körper und Gefühlen, prüfen die Antworten und gestalten eine Ratgeberseite.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Übung",
+ "plan": {
+  "grobziel": "Fragen zu körperlichen und seelischen Veränderungen in der Pubertät sachlich und einfühlsam beantworten und Hilfen nennen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "sozial",
+    "selbst"
+   ],
+   "quelle": {
+    "id": "th26-s-1",
+    "t": "körperliche Unterschiede wahrnehmen und daraus resultierende Bedürfnisse im Alltagshandeln erkennen (DB),"
+   }
+  },
+  "kinderziel": "Heute sind wir eine Redaktion und helfen anderen mit ehrlichen und freundlichen Antworten.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Hilfe der Faktenkarte",
+     "mass": "sachlich richtig",
+     "inhalt": "eine Veränderung aus einem Leserbrief",
+     "op": "erklären"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "an den Briefen 1 oder 2 in einem Satz",
+     "erw": "an Brief 6, indem die körperliche Veränderung und das Gefühl verbunden werden"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in der Vierergruppe",
+     "mass": "freundlich und ohne Angst zu machen",
+     "inhalt": "eine dreiteilige Antwort an ein erfundenes Kind",
+     "op": "verfassen"
+    },
+    "th": [
+     "sach",
+     "selbst",
+     "sozial"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit den Satzanfängen und je einem Satz pro Teil",
+     "erw": "mit je zwei Sätzen und einer Ermutigung, die zu beiden Sorgen passt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit den drei Prüffragen",
+     "mass": "respektvoll",
+     "inhalt": "die Antwort einer anderen Gruppe",
+     "op": "überprüfen"
+    },
+    "th": [
+     "sozial",
+     "methode"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit Ankreuzen und einem Lob",
+     "erw": "mit einem Verbesserungsvorschlag zu einem bestimmten Satz"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Ende jedes Antwortbriefs",
+     "mass": "konkret",
+     "inhalt": "Menschen und Stellen für weitere Fragen",
+     "op": "nennen"
+    },
+    "th": [
+     "selbst"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit einer Person aus der Sammlung an der Tafel",
+     "erw": "mit Person und Stelle und dem Grund, warum sie passt"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Ein Brief ist angekommen",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vorlesen",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Holt einen Umschlag hervor: „Die Ratgeberseite hat Post. Die Briefe sind erfunden, solche Sorgen haben aber viele.“\nLiest den Brief „Alle sind größer als ich“ vor (Text in den Notizen).\nFragt: „Was wünscht sich dieses Kind von einer Antwort?“\nHält die Regeln an der Tafel fest: Niemand muss von sich erzählen. Niemand wird ausgelacht. Persönliches wird nicht weitererzählt. Unsere Antwort stimmt, ist freundlich und macht keine Angst.",
+    "kinder": "Hören zu.\nNennen: „Dass es normal ist.“ „Was es machen kann.“ „Mit wem es reden kann.“\nErgänzen und bestätigen die Regeln mit Handzeichen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Briefumschlag, Musterbrief, Regelplakat"
+     }
+    ],
+    "kommentar": "Der erfundene Absender schafft Abstand. So kann über Sorgen gesprochen werden, ohne dass ein Kind sich selbst zeigen muss."
+   },
+   {
+    "phase": "Die Musterantwort",
+    "min": 12,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Tafelbild entwickeln",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     1,
+     2,
+     4
+    ],
+    "lehrer": "Schreibt drei Überschriften an: Das passiert. Das kannst du tun. Hier kannst du fragen.\nLiest die Fakten zur Größe vor: Die Pubertät beginnt bei Mädchen etwa mit 9, bei Jungen mit 11, bei manchen früher, bei anderen später.\nLässt Paare zu jedem Teil einen Satz flüstern, dann sammeln.\nStellt eine schlechte Antwort daneben: „Stell dich nicht so an.“ Fragt: „Welche Regel verletzt das?“\nSammelt Menschen und Stellen für Teil 3.",
+    "kinder": "Schlagen Sätze vor: „Jeder wächst in seinem Tempo.“\nBeurteilen die schlechte Antwort: „Das ist nicht freundlich.“\nNennen: Eltern, Großeltern, Lehrkraft, Kinderarztpraxis, Schulsozialarbeit, Nummer gegen Kummer.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel"
+     }
+    ],
+    "kommentar": "Die gemeinsame Antwort zeigt Aufbau und Ton, bevor die Gruppen allein schreiben. Das Gegenbeispiel schärft, was freundlich bedeutet."
+   },
+   {
+    "phase": "Schreibwerkstatt",
+    "min": 22,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Textarbeit",
+     "Schreiben"
+    ],
+    "tz": [
+     1,
+     2,
+     4
+    ],
+    "lehrer": "Gibt jeder Gruppe einen Brief mit Faktenkarte und den Antwortbogen. Briefe 1 und 2 an Gruppen, die Hilfe brauchen, mit den Satzanfängen; Brief 6 an eine starke Gruppe.\nVerteilt die Aufgaben: Vorleser, Schreiber für Teil 1, 2 und 3. Vor jedem Satz wird gemeinsam gesprochen.\nFragt leise an den Tischen: „Woher wisst ihr das?“ und „Wie fühlt sich das Kind beim Lesen?“",
+    "kinder": "Lesen Brief und Faktenkarte.\nBesprechen jeden Teil, dann schreibt ein Kind ihn auf.\nLesen die ganze Antwort laut vor. Schnelle Gruppen ergänzen einen Mutmach-Satz.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Schreiben in Rollen hält alle beteiligt. Die Faktenkarte sorgt dafür, dass aus Ratschlägen keine Vermutungen werden.",
+    "auftrag": [
+     "20 Minuten",
+     "Schreibt eine Antwort in drei Teilen.",
+     "In der Vierergruppe, jedes Kind hat eine Aufgabe",
+     "Faktenkarte, Tafel, bei Bedarf Satzanfänge",
+     "Fertig, wenn alle drei Teile stehen und laut vorgelesen wurden.",
+     "Lest vor und fragt euch: Stimmt das mit der Faktenkarte?",
+     "Antwortbrief"
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Postbote",
+    "min": 4,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [],
+    "lehrer": "Sagt Befehle an: „Brief einwerfen“ (strecken), „Treppen steigen“ (auf der Stelle), „Regen“ (Arme ausschütteln).",
+    "kinder": "Bewegen sich mit und atmen durch.",
+    "medien": [],
+    "kommentar": "Nach der konzentrierten Schreibzeit lockern sich die Kinder, bevor sie fremde Texte lesen."
+   },
+   {
+    "phase": "Redaktionskonferenz",
+    "min": 20,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Partnerkontrolle",
+     "Schreiben"
+    ],
+    "tz": [
+     3,
+     2
+    ],
+    "lehrer": "Bildet Paare aus Gruppen: 1 mit 2, 3 mit 4, 5 mit 6. Jede Gruppe gibt Brief, Faktenkarte und Antwort weiter.\nErklärt: „Erst ein Lob, dann die drei Prüffragen, dann höchstens ein Vorschlag.“\nLiest vor Ende der Prüfzeit jede Antwort kurz mit und verbessert sachliche Fehler im Gespräch.\nGibt nach 8 Minuten das Zeichen zum Überarbeiten.",
+    "kinder": "Lesen Brief und Antwort der anderen Gruppe.\nKreuzen die Prüffragen an und sagen Lob und Vorschlag.\nÜberarbeiten die eigene Antwort und schreiben sie ordentlich auf ein frisches Blatt. Zwei Kinder schreiben, zwei lesen mit und gestalten den Rand.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "A4-Schmuckblätter für die Reinschrift"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die Prüffragen lenken die Rückmeldung auf Richtigkeit und Ton statt auf Geschmack. Die Überarbeitung gibt ihr Folgen.",
+    "auftrag": [
+     "18 Minuten",
+     "Prüft die fremde Antwort und verbessert dann eure eigene.",
+     "Gruppe mit Partnergruppe",
+     "Prüftabelle unten auf dem Bogen",
+     "Fertig, wenn die Reinschrift geschrieben ist.",
+     "Die Prüfgruppe kreuzt an, die Lehrkraft liest gegen.",
+     "Überarbeitete Antwort"
+    ]
+   },
+   {
+    "phase": "Unsere Ratgeberseite",
+    "min": 14,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Lässt jede Gruppe Brief und Antwort vorlesen (je 90 Sekunden).\nFragt nach jedem Brief: „Was hat dem Kind geholfen?“\nKlebt Briefe und Antworten auf das große Blatt „Ratgeberseite“.\nVerteilt allen gleiche Zettel für die Fragenbox.",
+    "kinder": "Zwei Kinder lesen vor, die anderen hören zu.\nNennen Hilfreiches: „Dass es vielen so geht.“\nSchreiben eine offene Frage oder „Ich habe keine Frage“, ohne Namen, und werfen den Zettel ein.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Plakat „Ratgeberseite“, Fragenbox, Zettel"
+     }
+    ],
+    "kommentar": "Alle hören alle sechs Themen, auch die, die sie selbst noch nicht betreffen. Die gleichen Zettel schützen die Fragenden."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Zielscheibe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Fragt: „Was macht eine gute Antwort aus?“\nLässt auf der Zielscheibe einen Punkt setzen: „Ich weiß, wo ich mit einer Frage hingehen kann.“\nFragt: „Welcher Satz aus unseren Briefen würde auch dir gefallen?“ Niemand muss antworten.\nKündigt an, die Fragen aus der Box in der nächsten Stunde zu beantworten.",
+    "kinder": "Nennen: „Sie stimmt, ist nett und macht keine Angst.“\nKleben ihren Punkt.\nWiederholen einen Satz oder hören zu.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Zielscheibe, Klebepunkte"
+     }
+    ],
+    "kommentar": "Die Kriterien werden in eigenen Worten gesichert. Die Zielscheibe zeigt, wer noch keine Anlaufstelle für sich sieht."
+   }
+  ],
+  "material": "Je Gruppe (6 Gruppen): 1 Brief mit Faktenkarte (aus „Post an die Redaktion“), 1 Antwortbogen, 1 Schmuckblatt A4 für die Reinschrift\nFür die Gruppen mit Brief 1 und 2: die ausgeschnittenen Satzanfänge (dafür Seite 2 ein zweites Mal drucken)\nBrief 6 (zwei Sorgen) für eine starke Gruppe\nFür die Lehrkraft: Umschlag mit Musterbrief, Regelplakat, großes Blatt „Ratgeberseite“, Kleber, Fragenbox, 24 gleiche Zettel, Zielscheibe und Klebepunkte, Karte „Nummer gegen Kummer: 116 111, kostenlos und ohne Namen“\nVorher: Eltern über Ziel, Inhalt und Formen informieren, alle Briefe lesen, Ansprechperson der Schule erfragen",
+  "notizen": "Didaktischer Schwerpunkt\n– Die Kinder ordnen nicht noch einmal Veränderungen, sie wenden ihr Wissen an, um jemandem zu helfen.\n– Eine gute Antwort stimmt, ist freundlich und macht keine Angst. Sie verweist auf Menschen, die weiterhelfen.\n– Fragt ein Kind nach sich selbst, antworten Sie kurz und bieten ein Gespräch unter vier Augen an.\nText zum Vorlesen\n– „Liebe Redaktion, in meiner Klasse sind fast alle größer als ich. Beim Sport stehe ich immer ganz vorn in der Reihe, und manche nennen mich Zwerg. Wachse ich noch? Dein ‚Kleiner Riese‘“\nMögliche Antwort an der Tafel\n– Das passiert: Die Pubertät beginnt bei jedem zu einer anderen Zeit. Manche wachsen früher, manche später.\n– Das kannst du tun: Sag, dass du den Spitznamen nicht magst. Hol Hilfe, wenn es nicht aufhört.\n– Hier kannst du fragen: deine Eltern, die Kinderarztpraxis, die Nummer gegen Kummer.\nHinweise beim Gegenlesen\n– Keine Versprechen wie „Morgen ist alles weg“ oder „Du wirst bestimmt groß“.\n– Keine Mittel gegen Pickel oder Schmerzen empfehlen. Dafür sind Eltern und Arztpraxis da.\n– Brief 3 und 4 betreffen nicht alle. Alle hören sie, damit sie einander verstehen.\n– Sagen Sie „bei vielen“ statt „bei allen“: Jedes Kind entwickelt sich anders.\nDifferenzierung\n– Basis: Briefe 1 und 2 mit kurzer Faktenkarte und Satzanfängen, Rolle als Schreiber für Teil 2.\n– Erweitert: Brief 6 mit Körper und Gefühl, ein begründeter Verbesserungsvorschlag in der Konferenz.\n– Alle lesen, sprechen mit und prüfen.\nRahmen\n– In Thüringen gehört Sexualerziehung zu den Aufgaben der Schule, die Eltern sind vorher zu unterrichten [[thschg 46]].\n– Zettel aus der Box allein lesen, bevor Sie in der Klasse antworten. Hinweise auf Not einzeln und nach dem Schutzkonzept der Schule verfolgen.\nWenn die Zeit knapp wird\n– Keine Reinschrift, sondern den Bogen aufkleben. Jede Gruppe liest nur Teil 2 und 3 vor.",
+  "sachanalyse": "Was sich verändert\n– Mädchen kommen im Mittel früher in die Pubertät (etwa mit 9) als Jungen (etwa mit 11), einzelne Kinder weichen davon ab [[iqpu]]\n– Auch seelisch ist es eine bewegte Zeit mit Auf und Ab und plötzlichen Ausbrüchen [[iqpu]]\n– Häufig kommt die Frage auf, ob am eigenen Körper alles normal ist [[bioel]]\n– Dahinter stecken Botenstoffe und Geschlechtshormone, durch sie verändert sich der Körper [[gbpu]]\n– Häufigeres Duschen und ein Deo sind für viele Jugendliche jetzt üblich [[bioel]]\n– Die erste Regel setzt meist im Alter von 11 bis 15 ein [[fplmz]]\nWas Kinder beschäftigt und mitbringen\n– Kinder beschreiben verzerrte Körperbilder in Medien sowie Geschlechterzuschreibungen im Alltag [[lpslsa26 23]]\n– Pickel bekommen irgendwann fast alle [[iqak]]\nUnterrichtlicher Rahmen\n– Bei einem Faltbuch zur eigenen Babyzeit sehen Kinder, wie unterschiedlich sich Menschen entwickeln [[bzgm29 21]]\n– Vor dem Gespräch vereinbarte Regeln: zuhören, niemanden auslachen, Persönliches nicht weitererzählen [[bzgm29 11]]\n– Die „Nummer gegen Kummer“ berät Kinder kostenlos und ohne Namen [[bzgm29 28]]\n– Eltern sind über Ziel, Inhalt und Formen der Sexualerziehung zu unterrichten [[thschg 46]]",
+  "lernvoraussetzungen": "Die Kinder kennen die wichtigsten Veränderungen der Pubertät aus einer vorangegangenen Stunde und die vereinbarten Gesprächsregeln. Sie können kurze Texte lesen und in der Gruppe einen Brief formulieren.",
+  "lv": {
+   "vw": [
+    {
+     "t": "die wichtigsten Veränderungen der Pubertät nennen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "einen kurzen Brief mit Anrede schreiben",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "Rückmeldung mit Lob und Vorschlag geben",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "sachlich über Körperthemen sprechen oder still zuhören",
+     "kb": "selbst",
+     "tz": [
+      2,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Wer sich anders entwickelt als die anderen, ist nicht normal."
+    },
+    {
+     "t": "Über Körperthemen spricht man nicht, höchstens mit Kichern."
+    },
+    {
+     "t": "Ein guter Rat heißt: Stell dich nicht so an."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Briefe nach Umfang zuteilen, Satzanfänge für zwei Gruppen",
+     "art": "diff"
+    },
+    {
+     "t": "Brief mit zwei Sorgen für eine starke Gruppe",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter Pickel, Deo, Regelblutung, Stimmbruch an der Tafel klären",
+     "art": "sprache"
+    },
+    {
+     "t": "Niemand muss von sich sprechen; Fragenbox für alle",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann mit Hilfe der Faktenkarte sachlich richtig eine Veränderung aus einem Leserbrief erklären.",
+   "Der Schüler kann in der Vierergruppe freundlich und ohne Angst zu machen eine dreiteilige Antwort an ein erfundenes Kind verfassen.",
+   "Der Schüler kann mit den drei Prüffragen respektvoll die Antwort einer anderen Gruppe überprüfen.",
+   "Der Schüler kann am Ende jedes Antwortbriefs konkret Menschen und Stellen für weitere Fragen nennen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Post an die Redaktion",
+   "s": {
+    "titel": "Post an die Redaktion",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "titel": "Brief 1",
+     "text": "Liebe Redaktion, seit ein paar Wochen habe ich Pickel auf der Stirn. Ich ziehe die Mütze ganz tief ins Gesicht. Geht das je wieder weg? Dein „Sternschnuppe“\n**Faktenkarte:** In der Pubertät bekommen fast alle irgendwann Pickel. Botenstoffe im Körper steuern die Veränderungen.\n**Tipp:** Sanft waschen. Stören sie sehr oder tun sie weh, hilft die Kinderarztpraxis.",
+     "stil": "rahmen",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "art": "schere",
+     "typ": "linie"
+    },
+    {
+     "titel": "Brief 2",
+     "text": "Liebe Redaktion, nach dem Sport rieche ich auf einmal ganz anders. Früher war das nicht so. Stimmt etwas nicht mit mir? Dein „Turnbeutel“\n**Faktenkarte:** Schweißgeruch gehört zur Pubertät, bei Mädchen und bei Jungen.\n**Tipp:** Viele duschen jetzt öfter und benutzen ein Deo. Frische Kleidung hilft auch.",
+     "stil": "rahmen",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "art": "schere",
+     "typ": "linie"
+    },
+    {
+     "titel": "Brief 3",
+     "text": "Liebe Redaktion, meine große Schwester hat ihre Regel. Ich bin ein Mädchen und habe Angst, dass es mich in der Schule erwischt. Wann kommt das? Dein „Wolkenfuchs“\n**Faktenkarte:** Die erste Regelblutung kommt bei den meisten zwischen 11 und 15 Jahren. Die Pubertät läuft bei jedem verschieden schnell.\n**Tipp:** Frag jemanden, dem du vertraust, nach Binden. Pack eine in den Ranzen.",
+     "stil": "rahmen",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "art": "schere",
+     "typ": "linie"
+    },
+    {
+     "titel": "Brief 4",
+     "text": "Liebe Redaktion, beim Vorlesen ist meine Stimme plötzlich nach oben gehüpft. Alle haben gelacht. Ich will gar nichts mehr sagen. Dein „Brummbär“\n**Faktenkarte:** Bei Jungen kommt in der Pubertät der Stimmbruch. Der Körper verändert sich und wird erwachsen.\n**Tipp:** Das ist normal. Sag ruhig: „Meine Stimme wird gerade anders.“",
+     "stil": "rahmen",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "art": "schere",
+     "typ": "linie"
+    },
+    {
+     "titel": "Brief 5",
+     "text": "Liebe Redaktion, gestern habe ich wegen einer Kleinigkeit die Tür geknallt und danach geweint. Ich weiß selbst nicht, warum. Dein „Gewitterkopf“\n**Faktenkarte:** In der Pubertät fahren die Gefühle auf und ab. Plötzliche Ausbrüche gehören dazu.\n**Tipp:** Erst durchatmen, später darüber reden und dich entschuldigen.",
+     "stil": "rahmen",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "art": "schere",
+     "typ": "linie"
+    },
+    {
+     "titel": "Brief 6, mit zwei Sorgen",
+     "text": "Liebe Redaktion, meine Brust wächst, und ich schäme mich beim Umziehen. Zu Hause schreie ich dann meinen Bruder an. Bin ich noch normal? Dein „Kieselstein“\n**Faktenkarte:** Bei Mädchen wächst in der Pubertät die Brust, der Beginn ist verschieden. Gefühle fahren auf und ab. Viele fragen sich, ob an ihrem Körper alles normal ist.\n**Tipp:** Bitte um einen Platz zum Umziehen, der dir angenehm ist.",
+     "stil": "rahmen",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "art": "schere",
+     "typ": "linie"
+    },
+    {
+     "titel": "Satzanfänge (ausschneiden)",
+     "text": "Es ist normal, dass …\nBei vielen Kindern …\nDu kannst …\nDu darfst fragen: zum Beispiel …\nDu bist nicht allein, denn …",
+     "stil": "tipp",
+     "align": "links",
+     "typ": "kasten"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Unsere Antwort",
+   "s": {
+    "titel": "Die Ratgeber-Redaktion antwortet",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "text": "**Unsere Antwort auf Brief Nummer … von …** (schreibt beides in die Zeile)",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "z": 1,
+     "lin": "",
+     "modus": "leer",
+     "text": "",
+     "typ": "linien"
+    },
+    {
+     "anw": "Liebe oder lieber …! **Das passiert gerade:**",
+     "loesung": "Beispiel für Brief 2: Lieber Turnbeutel! In der Pubertät verändert sich der Körper. Dann riecht Schweiß stärker. Das geht vielen so.",
+     "niveau": 0,
+     "z": 4,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "**Das kannst du tun:**",
+     "loesung": "Du kannst nach dem Sport duschen, ein Deo benutzen und ein frisches T-Shirt anziehen.",
+     "niveau": 0,
+     "z": 4,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "**Hier kannst du fragen:**",
+     "loesung": "Du kannst deine Eltern, deine Lehrerin oder die Kinderarztpraxis fragen. Die „Nummer gegen Kummer“ hört auch zu.",
+     "niveau": 0,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Prüffragen der anderen Gruppe",
+       "ja",
+       "noch nicht"
+      ],
+      [
+       "Stimmt es mit der Faktenkarte?",
+       "",
+       ""
+      ],
+      [
+       "Klingt es freundlich?",
+       "",
+       ""
+      ],
+      [
+       "Macht es keine Angst?",
+       "",
+       ""
+      ]
+     ],
+     "zl": 4,
+     "sp": 3,
+     "kopf": true,
+     "zh": 11,
+     "align": "links",
+     "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    }
+   ]
+  }
+ ]
+}

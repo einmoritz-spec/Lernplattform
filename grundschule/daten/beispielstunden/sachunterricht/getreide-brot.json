@@ -1,0 +1,628 @@
+{
+ "thema": "sachunterricht/getreide-brot",
+ "titel": "Dunkel heißt nicht Vollkorn: Was steckt wirklich im Brot?",
+ "kurz": "Die Kinder testen drei Brote mit allen Sinnen und prüfen ihre Vermutung am Getreidekorn und an den Zutatenlisten.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Maßnahmen zur gesunden Ernährung beschreiben",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th15-s-2",
+    "t": "Maßnahmen zur gesunden Ernährung beschreiben"
+   }
+  },
+  "kinderziel": "Heute finden wir heraus, wie man ein echtes Vollkornbrot erkennt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Bild eines Getreidekorns",
+     "mass": "richtig",
+     "inhalt": "Schale, Mehlkörper und Keimling",
+     "op": "benennen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Wortspeicher unter dem Bild",
+     "erw": "und jedem Teil ohne Hilfe das zuordnen, was vor allem darin steckt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Hilfe des Testbogens",
+     "mass": "mit passenden Wörtern",
+     "inhalt": "drei Brotsorten mit allen Sinnen",
+     "op": "beschreiben"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit Wörtern aus dem Wortspeicher zum Sehen, Riechen und Schmecken",
+     "erw": "mit eigenen Vergleichen, was an zwei Broten gleich und was verschieden ist"
+    },
+    "quelle": {
+     "id": "th15-s-2",
+     "t": "die Sinnesleistungen mit Hilfe von Versuchen wahrnehmen und beschreiben"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Hilfe der Zutatenlisten",
+     "mass": "begründet",
+     "inhalt": "Vollkornbrot von dunklem Brot ohne genug Vollkorn",
+     "op": "unterscheiden"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit der markierten Zeile zum Vollkornanteil und der 90-Prozent-Regel auf dem Blatt",
+     "erw": "und zusätzlich die Zutat finden, die ein Brot dunkel färbt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Beispiel des dunklen Brots A",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum die Farbe allein kein Zeichen für Vollkorn ist"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Die Farbe täuscht, weil …“",
+     "erw": "und dabei auch erklären, warum ein fein gemahlenes Brot trotzdem Vollkornbrot sein kann"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch",
+     "Blitzlicht"
+    ],
+    "tz": [],
+    "lehrer": "Legt drei Brotscheiben auf einem Tablett in die Mitte, beschriftet mit A, B und C, und wartet.\nFragt: „Eines davon ist ein Vollkornbrot. Welches, und woran siehst du das?“\nLässt jedes Kind eine Karte mit A, B oder C legen und hält die Gründe an der Tafel fest, ohne sie zu bewerten.",
+    "kinder": "Beschreiben, was sie sehen.\nLegen ihre Buchstabenkarte zu einem Brot und begründen, zum Beispiel: „A, weil es so dunkel ist“ oder „C, weil da Körner drin sind“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tablett mit drei Brotsorten A, B und C"
+     },
+     {
+      "typ": "frei",
+      "name": "Buchstabenkarten A, B, C"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel mit der Forscherfrage „Welches Brot ist ein Vollkornbrot?“"
+     }
+    ],
+    "kommentar": "Die Abstimmung macht die verbreitete Gleichsetzung von dunkel und Vollkorn sichtbar. Jedes Kind legt sich fest und hat damit einen Grund, die eigene Vermutung am Ende zu prüfen."
+   },
+   {
+    "phase": "Erarbeitung: Das Korn",
+    "min": 15,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Beobachten",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Gibt jedem Paar eingeweichte Weizenkörner, eine Lupe und eine Ähre.\nSchneidet oder zerdrückt für jede Gruppe ein Korn und fragt: „Was siehst du außen, was innen, was unten?“\nZeichnet das Korn groß an die Tafel, führt die Wörter Schale, Mehlkörper und Keimling ein und sagt: „Wenn alle essbaren Teile ins Mehl kommen, heißt es Vollkorn.“",
+    "kinder": "Betrachten Ähre und Körner mit der Lupe und beschreiben, was sie im zerdrückten Korn sehen.\nBeschriften das Korn auf dem Blatt und verbinden jeden Teil mit dem, was vor allem darin steckt.\nWiederholen in einem Satz, was Vollkorn bedeutet.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "eingeweichte Weizenkörner, Ähren, Lupen"
+     },
+     {
+      "typ": "thema",
+      "ref": "sachunterricht/getreide-brot?abschnitt=versuche",
+      "name": "Versuch „Das Getreidekorn untersuchen“"
+     }
+    ],
+    "kommentar": "Ohne den Aufbau des Korns bleibt „Vollkorn“ ein leeres Wort. Das Korn in der Hand gibt dem Begriff einen Gegenstand, an dem die Kinder später die Zutatenlisten messen können.",
+    "auftrag": [
+     "8 Minuten",
+     "Schau dir das Korn an, beschrifte das Bild und verbinde.",
+     "Mit dem Nachbarkind",
+     "Wortspeicher unter dem Bild, Zeichnung an der Tafel",
+     "Fertig, wenn alle drei Teile beschriftet und verbunden sind.",
+     "Vergleicht mit der Tafel.",
+     "Blatt „Im Getreidekorn“"
+    ]
+   },
+   {
+    "phase": "Erarbeitung: Brot testen",
+    "min": 20,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Erinnert an die Regeln: Hände waschen, erst sehen, dann riechen, dann kosten, nichts Abfälliges sagen.\nTeilt je Gruppe drei Teller mit kleinen Brotstücken A, B und C aus und stellt den Timer.\nFragt an den Tischen: „Wie fühlt sich B beim Kauen an? Ist es eher locker oder eher fest?“",
+    "kinder": "Waschen die Hände.\nBetrachten, riechen mit geschlossenen Augen und kosten jedes Brot langsam.\nTragen ihre Wörter in den Testbogen ein und vermuten noch einmal, welches Brot Vollkorn ist.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe drei Teller mit Brotstücken A, B, C und Trinkwasser"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     },
+     {
+      "typ": "thema",
+      "ref": "sachunterricht/getreide-brot?abschnitt=spiele",
+      "name": "Spiel „Wer erschmeckt das Vollkornbrot?“"
+     }
+    ],
+    "kommentar": "Die Sinne liefern Beschreibungen, aber noch keine sichere Entscheidung. Genau diese Erfahrung führt zur Frage, womit man die Vermutung überprüfen kann.",
+    "auftrag": [
+     "18 Minuten",
+     "Teste die drei Brote: ansehen, riechen, kosten. Schreibe Wörter in die Tabelle.",
+     "In der Tischgruppe, jedes Kind füllt seinen Bogen aus.",
+     "Wortspeicher auf dem Testbogen",
+     "Fertig, wenn zu jedem Brot etwas in jeder Zeile steht.",
+     "Lest euch in der Gruppe eure Wörter zu Brot B vor.",
+     "Testbogen „Drei Brote“"
+    ]
+   },
+   {
+    "phase": "Bewegungspause",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [],
+    "lehrer": "Sagt an: „Du bist eine Ähre. Wachse, wiege dich im Wind, und dann wirst du geerntet.“",
+    "kinder": "Strecken sich, schwanken und setzen sich wieder.",
+    "medien": [],
+    "kommentar": "Nach dem ruhigen Kosten brauchen die Kinder Bewegung, bevor das genaue Lesen der Zutatenlisten beginnt."
+   },
+   {
+    "phase": "Erarbeitung: Zutatenliste",
+    "min": 20,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Think-Pair-Share",
+     "Textarbeit"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Zeigt eine echte Brotverpackung: „Wo steht, was im Brot ist?“\nErklärt die Regel: Mindestens 90 Prozent des Getreides müssen Vollkorn sein, sonst ist es kein Vollkornbrot. Zeigt dazu einen 10er-Streifen: Mindestens 9 von 10 Teilen.\nLässt erst allein lesen, dann zu zweit entscheiden und gibt Hilfe beim Wort Gerstenmalzextrakt: „Malz färbt das Brot dunkel.“",
+    "kinder": "Finden die Zutatenliste auf der Verpackung.\nLesen die Listen zu A, B und C, unterstreichen den Vollkornanteil und füllen die Tabelle aus.\nEntscheiden mit der 90-Prozent-Regel und prüfen Tims Aussage.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b3"
+     },
+     {
+      "typ": "frei",
+      "name": "Verpackungen oder Zutatenlisten der drei mitgebrachten Brote"
+     }
+    ],
+    "kommentar": "Die Zutatenliste ist der Beleg, den die Sinne nicht liefern. Der 10er-Streifen entlastet die Prozentangabe, die viele Kinder in Klassenstufe 4 noch nicht sicher deuten.",
+    "auftrag": [
+     "15 Minuten",
+     "Lies die Zutatenlisten, fülle die Tabelle aus und prüfe, was Tim sagt.",
+     "Erst allein, dann mit dem Nachbarkind",
+     "90-Prozent-Regel im Kasten, 10er-Streifen an der Tafel",
+     "Fertig, wenn für jedes Brot „ja“ oder „nein“ steht und Aufgabe 2 beantwortet ist.",
+     "Vergleicht eure Entscheidungen mit einem anderen Paar.",
+     "Blatt „Vollkorn oder nur dunkel?“"
+    ]
+   },
+   {
+    "phase": "Sicherung",
+    "min": 12,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Deckt die Lösung auf: B ist das Vollkornbrot. Fragt: „A ist am dunkelsten. Warum ist es trotzdem keines?“\nFragt weiter: „B hat keine sichtbaren Körner. Wie kann das sein?“\nEntwickelt das Tafelbild: Farbe und Körner sind kein Beweis. Die Zutatenliste zeigt den Vollkornanteil.",
+    "kinder": "Vergleichen die Lösung mit ihrer ersten Karte.\nErklären: „Die Farbe kommt vom Malz.“ „Die Schalen können ganz fein gemahlen sein.“\nNennen, warum Vollkorn gut ist: Es macht länger satt und hat mehr Vitamine, Mineralstoffe und Ballaststoffe.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafelbild mit drei Broten und dem Merksatz"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b3"
+     }
+    ],
+    "kommentar": "Die beiden Gegenbeispiele, dunkel ohne Vollkorn und fein mit Vollkorn, verhindern, dass die Kinder nur eine neue Faustregel nach dem Aussehen bilden."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Legt die Buchstabenkarten vom Anfang dazu: „Würdest du noch einmal dasselbe Brot wählen? Warum?“\nLässt mit dem Daumen einschätzen: „Ich weiß jetzt, wo ich nachsehen muss.“\nGibt den Auftrag mit: „Schau zu Hause auf eine Brotpackung. Findest du den Vollkornanteil?“",
+    "kinder": "Sagen in einem Satz, was sich an ihrer Meinung geändert hat.\nSchätzen sich mit dem Daumen ein.\nNennen, welches Brot ihnen geschmeckt hat, ohne andere abzuwerten.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Buchstabenkarten vom Einstieg"
+     },
+     {
+      "typ": "frei",
+      "name": "Tablett mit den drei Broten"
+     }
+    ],
+    "kommentar": "Der Rückgriff auf die erste Entscheidung zeigt jedem Kind den eigenen Lernweg. Geschmack darf verschieden bleiben, denn an Vollkorn muss man sich oft erst gewöhnen."
+   }
+  ],
+  "material": "Drei Brote: A dunkel gefärbtes Brot mit Malz und wenig oder keinem Vollkorn, B fein vermahlenes Vollkornbrot, C helles Körnerbrot; Verpackungen oder abgeschriebene Zutatenlisten dazu\nJe Gruppe: drei Teller, Brotstücke, Becher mit Wasser; Buchstabenkarten A, B, C\nEingeweichte Weizenkörner (am Vortag ansetzen), Ähren, Lupen, Küchenmesser für die Lehrkraft, 10er-Streifen\nVorher prüfen: Stimmen die Zutatenlisten der gekauften Brote mit den Entscheidungen auf Blatt 3 überein? Sonst die echten Listen an die Tafel schreiben.",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht trägt die Stunde: Ob ein Brot ein Vollkornbrot ist, sieht man nicht an Farbe oder Körnern, sondern am Vollkornanteil.\n– Anbau und Ernte gehören ins Thema Nutzpflanzen und werden hier nicht behandelt.\n\nDifferenzierung\n– Basis: Wortspeicher zum Korn und zum Testen, Vollkornanteil in den Listen unterstreichen, Satzanfang „Die Farbe täuscht, weil …“.\n– Erweitert: Sternaufgaben mit drei Sternen auf Blatt 3, Vergleich zweier Brote auf dem Testbogen.\n– Sprache: Die Wörter Schale, Mehlkörper, Keimling, Zutatenliste und Vollkorn mit Bild an die Tafel.\n\nSicherheit\n– Vorher Unverträglichkeiten und Allergien bei den Eltern erfragen, besonders zu Getreide und Gluten, Sesam und Nüssen. Betroffene Kinder kosten nicht, sie sehen, riechen und protokollieren.\n– Hände waschen, saubere Teller, niemand muss probieren.\n– Körner nur eingeweicht zerdrücken, das Messer führt die Lehrkraft.\n\nLösung zu den Tabellen\n– Blatt 2: Die Beschreibungen sind frei, die Vermutung wird erst mit Blatt 3 geprüft.\n– Blatt 3: A nein, B ja, C nein.\n\nWenn die Zeit knapp wird\n– Beim Testen nur riechen und kosten, die Zeile zum Aussehen wird mündlich gesammelt.\n– Aufgabe mit drei Sternen auf Blatt 3 wird Hausaufgabe.",
+  "sachanalyse": "Vollkorn und Brotsorten\n– Vollkorn heißt, dass alle essbaren Teile des Korns verwendet werden [[mgt 2, 5–6]]\n– Ein Brot mit weniger als 90 % Vollkorn ist kein Vollkornbrot; das Mehl für Vollkornbrot hat keine Typenzahl [[mgt 2, 5–6]]\n– Die Schalen können so fein vermahlen sein, dass man sie beim Essen nicht spürt [[mgt 2, 5–6]]\n– Malz und andere Zutaten färben Brot dunkel; die Zutatenliste zeigt, ob es Vollkorn ist [[mgt 5]]\n– Körnerbrot besteht meist überwiegend aus hellem Auszugsmehl [[sas 19]]\n– Mischbrot ist eine Mischung aus Weizen und Roggen, nicht aus Vollkorn und hellem Mehl [[sas 19]]\n\nDas Getreidekorn\n– Die häufigsten Getreidearten sind Weizen, Roggen, Gerste, Hafer, Mais, Reis und Hirse [[mgt 2]]\n– Alle Getreidekörner bestehen aus Schale, Mehlkörper und Keimling [[mgt 2]]\n– In der Schale stecken vor allem Ballaststoffe, Mineralstoffe und Vitamine, im Mehlkörper überwiegt die Stärke, der Keimling enthält vor allem Fett [[mgt 2]]\n– Vollkornprodukte sättigen länger und enthalten mehr Vitamine, Mineralstoffe, gesunde Fette und Ballaststoffe [[mgt 2, 5–6]]\n\nGeschmack und Gewöhnung\n– Kinder ohne Vollkornerfahrung reagieren oft skeptisch; Bekanntes und Unbekanntes zu mischen hilft [[mgt 2, 5–6]]",
+  "lernvoraussetzungen": "Die Kinder essen täglich Brot und kennen verschiedene Sorten vom Frühstück. Viele halten dunkles Brot für Vollkornbrot. Mit den Sinnen beschreiben und eine kurze Liste gezielt durchsuchen ist bekannt, Prozentangaben sind für viele neu.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Eigenschaften wie hart, weich, fein oder würzig benennen",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "in einem kurzen Text eine bestimmte Angabe suchen und unterstreichen",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "beim Kosten Regeln einhalten und andere Urteile gelten lassen",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "eine Entscheidung mit „weil“ begründen",
+     "kb": "methode",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Dunkles Brot ist Vollkornbrot.",
+     "b": [
+      "mgt",
+      "5"
+     ]
+    },
+    {
+     "t": "Körnerbrot ist Vollkornbrot.",
+     "b": [
+      "sas",
+      "19"
+     ]
+    },
+    {
+     "t": "Vollkorn erkennt man immer an großen Körnern oder Schalen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Wortspeicher auf Korn-Blatt und Testbogen",
+     "art": "diff"
+    },
+    {
+     "t": "Sternaufgaben auf dem Zutatenblatt für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Zentrale Wörter mit Bild an der Tafel sammeln",
+     "art": "sprache"
+    },
+    {
+     "t": "Allergien vorher erfragen und Kostproben vorbereiten",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann am Bild eines Getreidekorns richtig Schale, Mehlkörper und Keimling benennen.",
+   "Der Schüler kann mit Hilfe des Testbogens mit passenden Wörtern drei Brotsorten mit allen Sinnen beschreiben.",
+   "Der Schüler kann mit Hilfe der Zutatenlisten begründet Vollkornbrot von dunklem Brot ohne genug Vollkorn unterscheiden.",
+   "Der Schüler kann am Beispiel des dunklen Brots A mit eigenen Worten begründen, warum die Farbe allein kein Zeichen für Vollkorn ist."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Im Getreidekorn",
+   "s": {
+    "titel": "Im Getreidekorn",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "anw": "Beschrifte das Getreidekorn.",
+     "bildart": "eigen",
+     "pkte": "Schale | 17 | 45\nMehlkörper | 62 | 38\nKeimling | 36 | 78",
+     "modus": "wort",
+     "ratio": 0.833,
+     "typ": "beschriften",
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20300%20360%22%20width%3D%22300%22%20height%3D%22360%22%3E%3Cpath%20d%3D%22M150%2012C232%2040%20262%20130%20258%20210C254%20298%20206%20348%20150%20348C94%20348%2046%20298%2042%20210C38%20130%2068%2040%20150%2012Z%22%20fill%3D%22%23c8924f%22%20stroke%3D%22%235b3a16%22%20stroke-width%3D%224%22/%3E%3Cpath%20d%3D%22M150%2038C212%2066%20236%20138%20234%20208C231%20282%20196%20324%20150%20324C104%20324%2069%20282%2066%20208C64%20138%2088%2066%20150%2038Z%22%20fill%3D%22%23fbf1d4%22%20stroke%3D%22%238a6a35%22%20stroke-width%3D%223%22/%3E%3Cpath%20d%3D%22M76%20240C100%20228%20140%20244%20152%20270C164%20296%20152%20318%20134%20318C106%20314%2082%20286%2076%20240Z%22%20fill%3D%22%23f0b429%22%20stroke%3D%22%238a5a00%22%20stroke-width%3D%223%22/%3E%3Cpath%20d%3D%22M150%2050C142%20110%20158%20170%20148%20225%22%20fill%3D%22none%22%20stroke%3D%22%23c9a968%22%20stroke-width%3D%223%22/%3E%3C/svg%3E",
+     "lin": "4"
+    },
+    {
+     "anw": "Was steckt vor allem darin? Verbinde.",
+     "text": "Schale = Ballaststoffe, Mineralstoffe und Vitamine\nMehlkörper = Stärke\nKeimling = Fett",
+     "reihe": [
+      1,
+      2,
+      0
+     ],
+     "typ": "zuordnen"
+    },
+    {
+     "anw": "Setze ein.",
+     "text": "Werden alle essbaren Teile des [Korns] verwendet, spricht man von [Vollkorn].",
+     "speicher": true,
+     "laenge": "gleich",
+     "reihe": [
+      0,
+      1
+     ],
+     "extra": false,
+     "extraAnz": 3,
+     "extraText": "",
+     "gsgl": "",
+     "lzahl": 4,
+     "typ": "lueckentext"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Testbogen: Drei Brote",
+   "s": {
+    "titel": "Ich teste drei Brote",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "zellen": [
+      [
+       "",
+       "Brot A",
+       "Brot B",
+       "Brot C"
+      ],
+      [
+       "So sieht es aus",
+       "",
+       "",
+       ""
+      ],
+      [
+       "So riecht es",
+       "",
+       "",
+       ""
+      ],
+      [
+       "So ist es beim Kauen",
+       "",
+       "",
+       ""
+      ],
+      [
+       "So schmeckt es",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 5,
+     "sp": 4,
+     "kopf": true,
+     "zh": 17,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "anw": "Erst ansehen, dann riechen, dann kosten. Schreibe deine Wörter auf.",
+     "kopfSp": true
+    },
+    {
+     "titel": "Wortspeicher",
+     "text": "Sehen: hell, dunkel, fein, grob, mit Körnern\nRiechen: würzig, frisch, mild\nKauen: hart, weich, locker, fest, körnig\nSchmecken: würzig, süß, salzig, mild",
+     "stil": "tipp",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Ich vermute: Welches Brot ist ein Vollkornbrot? Warum?",
+     "loesung": "Freie Vermutung mit Begründung. Überprüft wird sie mit den Zutatenlisten: Es ist Brot B.",
+     "niveau": 1,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Vergleiche zwei Brote: Was ist gleich, was ist verschieden?",
+     "loesung": "Zum Beispiel: B und C sind beide fest, aber nur bei C sieht man ganze Körner.",
+     "niveau": 2,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "name": "Vollkorn oder nur dunkel?",
+   "s": {
+    "titel": "Vollkorn oder nur dunkel?",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "titel": "Die Regel",
+     "text": "Nur wenn mindestens **90 %** des Getreides Vollkorn sind, ist es ein Vollkornbrot. 90 % heißt: mindestens 9 von 10 Teilen.",
+     "stil": "merk",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "titel": "Zutatenlisten (Übungsbeispiele)",
+     "text": "**Brot A** (sehr dunkel): Weizenmehl, Wasser, Sonnenblumenkerne, Gerstenmalzextrakt, Hefe, Salz. Vollkorn: 0 % vom Getreide\n**Brot B** (braun, ganz fein): Roggenvollkornmehl, Weizenvollkornmehl, Wasser, Hefe, Salz. Vollkorn: 100 % vom Getreide\n**Brot C** (hell, mit Körnern): Weizenmehl, Weizenvollkornmehl, Wasser, Haferflocken, Leinsamen, Hefe, Salz. Vollkorn: 30 % vom Getreide",
+     "stil": "rahmen",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "zellen": [
+      [
+       "Brot",
+       "So viel Vollkorn",
+       "Vollkornbrot? ja oder nein"
+      ],
+      [
+       "A",
+       "[0 %]",
+       "[nein]"
+      ],
+      [
+       "B",
+       "[100 %]",
+       "[ja]"
+      ],
+      [
+       "C",
+       "[30 %]",
+       "[nein]"
+      ]
+     ],
+     "zl": 4,
+     "sp": 3,
+     "kopf": true,
+     "zh": 8,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Welches Brot ist ein Vollkornbrot? Woran erkennst du das?",
+     "loesung": "Brot B. Nur dort sind mindestens 90 % Vollkorn.",
+     "niveau": 1,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Tim sagt: „Brot A ist am dunkelsten. Also ist es Vollkornbrot.“ Hat er recht? Begründe.",
+     "loesung": "Nein. Brot A hat kein Vollkorn. Die Farbe kommt vom Gerstenmalzextrakt.",
+     "niveau": 2,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "In Brot C sieht man Körner. Warum ist es trotzdem kein Vollkornbrot?",
+     "loesung": "Nur 30 % vom Getreide sind Vollkorn. Körner zum Ansehen reichen nicht, es müssen mindestens 90 % sein.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

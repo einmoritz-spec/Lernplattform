@@ -1,0 +1,591 @@
+{
+ "thema": "schulgarten/gaertnern-ohne-garten",
+ "titel": "Wie viel Erde braucht ein Kürbis?",
+ "kurz": "In der Messwerkstatt bestimmen die Kinder den Inhalt von Gefäßen, ordnen sie nach Größen und planen Bepflanzung und Gießdienst.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Gemeinsam geplante Gartenelemente bauen und pflegen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-sg-2",
+    "t": "gemeinsam geplante Gartenelemente bauen und pflegen"
+   }
+  },
+  "kinderziel": "Heute messen wir, wie viel Erde in ein Gefäß passt, und finden heraus, wo ein Kürbis wohnen kann.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Litermaß und trockenem Sand",
+     "mass": "auf einen halben Liter genau",
+     "inhalt": "den Inhalt eines Gefäßes",
+     "op": "messen"
+    },
+    "th": [
+     "methode",
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "an einem Gefäß mit ganzen Litern und einer Strichliste",
+     "erw": "an beiden Gefäßen mit halben Litern und zuerst einer begründeten Schätzung"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mithilfe der Größentabelle",
+     "mass": "richtig",
+     "inhalt": "gemessene Gefäße den Größen XS bis XL",
+     "op": "zuordnen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den gemessenen Gefäßen der eigenen Gruppe",
+     "erw": "auch mit dem Mörtelkübel, dessen Inhalt in Eimern berechnet wird"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit der Beispieltabelle",
+     "mass": "passend zur Größe",
+     "inhalt": "eine Bepflanzung für ein Gefäß",
+     "op": "auswählen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "eine Pflanzung aus der Zeile der eigenen Größe auf das Schild",
+     "erw": "zwei Pflanzungen für dieselbe Größe vergleichen und eine begründet wählen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "für ein bepflanztes Gefäß",
+     "mass": "mit Zuständigen für heiße Tage, Wochenende und Ferien",
+     "inhalt": "einen Gießplan",
+     "op": "festlegen"
+    },
+    "th": [
+     "selbst",
+     "sozial"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit einem abgeschriebenen Satz aus dem Wortspeicher und einem Namen",
+     "erw": "mit eigener Regel für Regentage und einer Rechnung zum Wasserbedarf"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Wo wohnt der Kürbis?",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Brainstorming"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Stellt in die Mitte: Kinder-Gummistiefel, große Konservendose, Putzeimer, leeren Mörtelkübel, und legt ein Kürbisfoto dazu.\nWartet, bis die Kinder selbst beginnen, und fragt dann: „Ihr habt keinen Garten. Wo würdet ihr den Kürbis pflanzen?“\nSammelt Begründungen und schreibt „Wie viel Erde passt hinein?“ an die Tafel.\nErklärt: „Gärtner messen den Platz im Gefäß in Litern.“ und zeigt das Litermaß.",
+    "kinder": "Betrachten die Gefäße und das Bild.\nWählen und begründen: „In den Kübel, weil der Kürbis groß wird.“\nFragen: „Passt auch eine Pflanze in den Stiefel?“\nVermuten, wie viele Liter in den Eimer passen, und zeigen mit den Händen ein Liter.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Gummistiefel, Konservendose, Eimer, Mörtelkübel, Kürbisfoto, Litermaß"
+     }
+    ],
+    "kommentar": "Die vier sehr verschiedenen Gefäße machen den Unterschied der Größe sofort sichtbar. Die offene Frage nach dem Kürbis führt zum Messen."
+   },
+   {
+    "phase": "Messwerkstatt: Schätzen und nachmessen",
+    "min": 25,
+    "soz": [
+     "ga"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Vormachen",
+     "Erkunden"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Macht vor: Messbecher bis zum Strich 1 Liter füllen, glatt streichen, ins Gefäß schütten, Strich auf der Liste machen.\nTeilt 6 Gruppen ein. Jede beginnt an einem Gefäß A bis F und wechselt nach 11 Minuten zum Partnergefäß (A und D, B und E, C und F tauschen).\nSagt vor dem Start: „Erst schätzen und aufschreiben, dann messen.“\nGeht herum und fragt: „Wie viele Becher waren es? Warum streicht ihr den Sand glatt?“\nKündigt nach 11 Minuten den Wechsel an und lässt den Sand vorher zurück in die Wanne schütten.",
+    "kinder": "Verteilen die Aufgaben: Füllen, Gießen, Striche machen, Sand glätten.\nSchätzen und tragen die Zahl auf dem Blatt ein.\nFüllen mit dem Litermaß, zählen Striche und schreiben die Liter auf.\nVergleichen Schätzung und Messung: „Ich habe 3 geschätzt, es waren 2.“\nWechseln zum zweiten Gefäß.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "6 Gefäße A bis F, 6 Litermaße, trockener Sand in 6 Wannen, Unterlagen"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Jedes Kind hat beim Messen eine feste Aufgabe. Jede Gruppe misst ein kleines und ein mittleres Gefäß, so entstehen Vorstellungen von der Größe.",
+    "auftrag": [
+     "22 Minuten, je Gefäß 11",
+     "Schätzt, messt mit Sand und tragt die Liter ein.",
+     "Gruppen zu viert",
+     "Litermaß, Sand, Strichliste, Vormachen",
+     "Fertig, wenn beide Gefäße geschätzt und gemessen eingetragen sind.",
+     "Eine Gruppe, die dasselbe Gefäß schon gemessen hat, vergleicht die Zahl.",
+     "Messblatt Teil 1"
+    ]
+   },
+   {
+    "phase": "Größen ordnen und große Gefäße abstecken",
+    "min": 15,
+    "soz": [
+     "kl",
+     "ga"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Tafelbild entwickeln",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Heftet Schilder XS, S, M, L, XL mit den Literzahlen an die Tafel und lässt die Gruppen ihre Gefäße darunter stellen.\nFüllt mit der Klasse den Mörtelkübel: Vier Gruppen bringen nacheinander je einen 10-Liter-Eimer Holzhäcksel. Alle zählen laut mit.\nFragt: „Wie viele Liter sind 4 Eimer? Welche Größe ist das?“\nKlebt auf den Boden ein Rechteck von 2,4 m mal 0,8 m: „So groß ist ein Hochbeet, Größe XL.“\nSagt: „L fängt bei 100 Litern an. Wie viele Eimer wären das?“",
+    "kinder": "Stellen die Gefäße zur passenden Größe und begründen mit der Zahl.\nTragen Häcksel heran und zählen mit.\nRechnen: 4 mal 10 sind 40 Liter, also Größe M.\nLegen sich probehalber neben das Rechteck und staunen über XL.\nAntworten: „10 Eimer, so groß ist L mindestens.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Größenschilder, leerer 40-Liter-Mörtelkübel, Eimer mit Holzhäcksel, Klebeband, Maßband"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Die Größen werden mit den eigenen Messwerten gefüllt. Große Gefäße werden in Eimern gedacht, das verbindet Zehnerrechnen mit Anschauung.",
+    "auftrag": [
+     "10 Minuten",
+     "Ordnet die Gefäße, zählt die Eimer im Kübel und kreuzt die Größe an.",
+     "Klasse und Gruppe",
+     "Größenschilder und Eimer",
+     "Fertig, wenn jedes Gefäß eine Größe hat.",
+     "Die Zahlen an der Tafel werden mit den Blättern verglichen.",
+     "Messblatt Teil 2"
+    ]
+   },
+   {
+    "phase": "Bewegungspause",
+    "min": 4,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [],
+    "lehrer": "Ruft Größen: „XS“ (klein kauern), „M“ (stehen), „XL“ (breit machen).",
+    "kinder": "Machen sich bei jedem Ruf so groß wie die Größe und ruhen dann.",
+    "medien": [],
+    "kommentar": "Nach dem Sitzen lockert Bewegung und wiederholt die Größennamen."
+   },
+   {
+    "phase": "Wer passt wohin? Schild schreiben",
+    "min": 14,
+    "soz": [
+     "ga",
+     "ea"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Zeigt auf dem Blatt die Beispieltabelle und fragt: „Wo wohnt der Kürbis?“\nGibt jeder Gruppe ein Schild und eines ihrer Gefäße und sagt: „Wählt eine Pflanzung, die in diese Größe gehört.“\nFragt: „Was passiert, wenn man den Kürbis in den Stiefel setzt?“",
+    "kinder": "Suchen den Kürbis in der Tabelle: Größe L.\nWählen allein eine Pflanzung, vergleichen zu zweit, einigen sich in der Gruppe.\nSchreiben das Schild: „Gefäß, Größe, Liter, Pflanze“.\nVermuten: „Er hätte zu wenig Platz und Erde.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "6 Schilder, wasserfeste Stifte"
+     }
+    ],
+    "kommentar": "Die Kinder begründen die Wahl mit der Größe aus ihrer eigenen Messung. Das Schild wird später an ein echtes Gefäß gehängt.",
+    "auftrag": [
+     "12 Minuten",
+     "Wählt eine Pflanzung für euer Gefäß und schreibt ein Schild.",
+     "Erst allein, dann zu zweit, dann Gruppe",
+     "Beispieltabelle auf dem Blatt",
+     "Fertig, wenn das Schild Größe, Liter und Pflanze nennt.",
+     "Die Nachbargruppe prüft: Steht die Pflanze in der richtigen Zeile?",
+     "Messblatt Teil 3 und Schild"
+    ]
+   },
+   {
+    "phase": "Gießplan für heiße Tage und Ferien",
+    "min": 14,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Sagt: „Eine Feige im 70-Liter-Kübel braucht an einem heißen Tag rund 10 Liter Wasser.“\nLiest die vier Regeln aus den Notizen vor und hängt sie als Wortspeicher an.\nFragt: „Wer gießt am Wochenende? Wer in den Ferien?“\nLässt jede Gruppe für ihr Gefäß den Plan schreiben und erinnert: „Kleine Gefäße haben wenig Erde, also wenig Wasservorrat.“",
+    "kinder": "Hören zu und sagen: „Das ist fast ein ganzer Eimer!“\nLesen die Regeln und suchen die passende für ihr Gefäß.\nNennen Ideen: Gießdienst aus Eltern, Nachbarn, Hausmeister.\nTragen Zuständige in den Plan ein und rechnen bei Stern-Aufgaben 5 mal 10 Liter.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Wortspeicher mit 4 Gießregeln"
+     }
+    ],
+    "kommentar": "Ein gepflanztes Gefäß braucht eine verlässliche Person. Der Plan zieht aus der Größe eine Folge für das Handeln.",
+    "auftrag": [
+     "10 Minuten",
+     "Schreibt euren Gießplan mit Zuständigen.",
+     "Gruppe",
+     "Wortspeicher und Feigen-Beispiel",
+     "Fertig, wenn alle drei Zeilen einen Namen haben.",
+     "Eine Partnergruppe fragt: Was passiert in den Ferien?",
+     "Messblatt Teil 4"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Stellt Schilder und Gefäße in eine Reihe von klein nach groß.\nFragt: „Wo wohnt nun der Kürbis? Warum nicht im Eimer?“\nFragt: „Welches Gefäß braucht in den Ferien zuerst jemanden?“\nLässt mit dem Daumen zeigen: „Ich kann ein Gefäß ausmessen.“",
+    "kinder": "Stellen ihre Schilder an die passende Stelle.\nAntworten: „Er braucht Größe L, mindestens 10 Eimer.“\nVermuten: „Die kleinsten, sie haben am wenigsten Erde.“\nZeigen den Daumen und sagen einen Satz dazu.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Gefäße mit Schildern"
+     }
+    ],
+    "kommentar": "Die Ausgangsfrage schließt den Bogen. Die Daumenprobe zeigt, wer beim Messen noch Hilfe braucht."
+   }
+  ],
+  "material": "Gefäße (vorher mit Litermaß prüfen): A große Konservendose, B Kinder-Gummistiefel, C Blumentopf (alle unter 3 l), D Putzeimer, E Balkonkasten ohne Löcher, F kleine Obstkiste mit dichter Folie (alle zwischen 3 und 20 l); Löcher mit Klebeband verschließen, scharfe Dosenränder abkleben\n6 Litermaße mit Halbliterstrich, 6 Wannen mit trockenem Sand (bei A, B und C je etwa 5 Liter, bei D, E und F je etwa 15 Liter; D, E und F fassen höchstens 15 Liter) oder der Sandkasten, Unterlagen, Handfeger\n1 Mörtelkübel mit 40 Litern, 4 Eimer mit je 10 Litern Holzhäcksel, Klebeband, Maßband\nFür jedes Kind: Messblatt. Für jede Gruppe: 1 Schild, wasserfester Stift\nGrößenschilder XS unter 3 l, S 3 bis 20 l, M 20 bis 100 l, L 100 bis 500 l, XL über 500 l; Kürbisfoto",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine Fertigkeit: den Platz in einem Gefäß in Litern bestimmen und daraus folgern, was hineinpasst und wie gegossen wird.\n– Vorher alle Gefäße selbst ausmessen und die Werte auf eine Lösungskarte schreiben. Der Kübel muss mit 4 Eimern voll sein, sonst Eimerzahl anpassen.\n– Liter und Sand genügen als Näherung. Ein halber Liter Abweichung ist in Ordnung.\n\nWortspeicher Gießen (groß an die Tafel)\n– „Gieße regelmäßig, auch am Wochenende und in den Ferien.“\n– „Auch nach Regen gießen, das Gefäß bekommt wenig ab.“\n– „Gieße, bis unten Wasser herausläuft. Nach 10 Minuten noch einmal.“\n– „Stelle den Topf nicht in eine Schale voll Wasser.“\n\nLösungen\n– Kürbis: Größe L (100 bis 500 l). Mörtelkübel: 4 mal 10 l sind 40 l, Größe M.\n– Aufgabe 4: In Größe S passen zum Beispiel 10 Radieschen oder 1 Paprika; Radieschen wachsen etwa einen Monat.\n– Aufgabe 5: 5 mal 10 l sind 50 l, das sind 5 volle 10-Liter-Eimer.\n\nDifferenzierung\n– Basis: Ganze Liter zählen, Strichliste, ein Gefäß selbst messen, beim zweiten füllen; Schild mit einer Pflanzung aus einer Zeile.\n– Erweitert: Halbe Liter, Schätzung begründen, Sternaufgaben, eigene Regenregel.\n– Früher fertig: Sagen oder aufschreiben, welches Gefäß von zu Hause in Größe XS passt.\n\nSicherheit\n– Trockenen Sand nicht werfen, nicht ins Gesicht. Gefäße mit scharfen Kanten vorher abkleben.\n– Volle Gefäße nicht allein tragen; schwere Eimer mit zwei Kindern.\n– Nach dem Arbeiten Hände waschen.\n\nDanach\n– Die Schilder kommen an echte Gefäße. Vor dem Bepflanzen Löcher für den Wasserablauf einbauen.\n\nWenn die Zeit knapp wird\n– Jede Gruppe misst nur ein Gefäß. Die Messwerte werden an der Tafel gesammelt.\n– Den Gießplan nur mündlich sammeln.",
+  "sachanalyse": "Gefäße nach Größe\n– Pflanzgefäße werden nach dem Inhalt in XS unter 3, S 3 bis 20, M 20 bis 100, L 100 bis 500 und XL über 500 Liter eingeteilt [[lkb 70]]\n– Ein Eimer oder Balkonkasten ist Größe S, ein Mörtelkübel Größe M [[lkb 70]]\n– In Größe L passt zum Beispiel ein Kürbis, in Größe XS zum Beispiel ein Kohlrabi oder ein Basilikum [[lkb 70]]\n– Ein Hochbeet von 2,4 m mal 0,8 m ist ein Beispiel für Größe XL [[lkb 70]]\nGießen\n– Eine Feige im 70-Liter-Kübel braucht an einem heißen Tag rund zehn Liter Wasser, dann ist der Vorrat fast verbraucht [[lkb 75]]\n– Gegossen werden muss regelmäßig und ausreichend, auch am Wochenende und in den Ferien, zum Beispiel mit einem Gießdienst [[lkb 75]]\n– Richtig gießt man, bis unten Wasser herausläuft, und nach zehn Minuten ein zweites Mal [[lkb 76]]\n– War der Ballen ganz ausgetrocknet, läuft das Wasser durch, dann stellt man den Topf höchstens ein bis zwei Stunden ins Wasser [[lkb 76]]",
+  "lernvoraussetzungen": "Die Kinder kennen den Liter aus dem Alltag, können bis 100 in Zehnerschritten rechnen und einfache Tabellen lesen. Sie haben schon in Gruppen Aufgaben verteilt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Liter als Maß kennen und Striche zählen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "eine Tabelle zeilenweise lesen",
+     "kb": "methode",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "in der Gruppe eine Aufgabe übernehmen und zuverlässig erfüllen",
+     "kb": "selbst",
+     "tz": [
+      1,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Ein hohes Gefäß fasst immer mehr als ein breites."
+    },
+    {
+     "t": "Nach Regen brauchen Pflanzen im Topf kein Wasser.",
+     "b": [
+      "lkb",
+      "75"
+     ]
+    },
+    {
+     "t": "Ein Topf, der im Wasser steht, ist gut versorgt.",
+     "b": [
+      "lkb",
+      "76"
+     ]
+    }
+   ],
+   "kons": [
+    {
+     "t": "Ganze oder halbe Liter je nach Sicherheit beim Messen",
+     "art": "diff"
+    },
+    {
+     "t": "Sternaufgaben und zweite Pflanzung für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Messbecher vormachen und Sand glätten lassen",
+     "art": "methode"
+    },
+    {
+     "t": "Gefäße vorher ausmessen und Lösungskarte bereitlegen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können mit Litermaß und trockenem Sand auf einen halben Liter genau den Inhalt eines Gefäßes messen.",
+   "Die Schülerinnen und Schüler können mithilfe der Größentabelle richtig gemessene Gefäße den Größen XS bis XL zuordnen.",
+   "Die Schülerinnen und Schüler können mit der Beispieltabelle passend zur Größe eine Bepflanzung für ein Gefäß auswählen.",
+   "Die Schülerinnen und Schüler können für ein bepflanztes Gefäß mit Zuständigen für heiße Tage, Wochenende und Ferien einen Gießplan festlegen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Messblatt: Wer passt in welches Gefäß?",
+   "s": {
+    "titel": "Wie viel Erde passt hinein?",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "text": "**Teil 1:** Schätze zuerst, dann miss mit Sand.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "zellen": [
+      [
+       "Gefäß (Buchstabe)",
+       "geschätzt (Liter)",
+       "gemessen (Liter)",
+       "Größe"
+      ],
+      [
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 3,
+     "sp": 4,
+     "kopf": true,
+     "zh": 13,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "text": "**Teil 2:** Die Größen der Gefäße",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "zellen": [
+      [
+       "Größe",
+       "Liter",
+       "Beispiele zum Pflanzen"
+      ],
+      [
+       "XS",
+       "unter 3",
+       "1 Kohlrabi · 1 Basilikum · 2 Radieschen"
+      ],
+      [
+       "S",
+       "3 bis 20",
+       "1 Paprika · 1 Kopfsalat · 10 Radieschen"
+      ],
+      [
+       "M",
+       "20 bis 100",
+       "1 Zucchini · 1 Kartoffel · 1 Tomate"
+      ],
+      [
+       "L",
+       "100 bis 500",
+       "1 Kürbis · 12 Kopfsalate · 4 Gurken"
+      ],
+      [
+       "XL",
+       "über 500",
+       "32 Stangenbohnen · 4 Zucchini"
+      ]
+     ],
+     "zl": 6,
+     "sp": 3,
+     "kopf": true,
+     "zh": 10,
+     "align": "links",
+     "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "anw": "Mörtelkübel: Wie viele Eimer mit je 10 Litern passen hinein? Wie viele Liter sind das? Welche Größe ist es?",
+     "loesung": "4 Eimer, das sind 40 Liter, Größe M",
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Wo wohnt der Kürbis? Schreibe die Größe und die Liter auf.",
+     "loesung": "Größe L, 100 bis 500 Liter",
+     "niveau": 1,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "typ": "umbruch"
+    },
+    {
+     "text": "**Teil 3:** Wer passt in unser Gefäß?",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Unser Schild: Gefäß, Größe, Liter und Pflanze.",
+     "loesung": "Beispiel: Eimer D, Größe S, 10 Liter, 1 Kopfsalat",
+     "niveau": 0,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Nenne zwei Pflanzungen für dieselbe Größe. Welche wählst du und warum?",
+     "loesung": "Beispiel: In S passen 10 Radieschen oder 1 Paprika. Ich nehme Radieschen, weil sie nach etwa einem Monat fertig sind.",
+     "niveau": 2,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "text": "**Teil 4:** Unser Gießplan",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "zellen": [
+      [
+       "Wann?",
+       "Wer gießt?",
+       "So gießen wir"
+      ],
+      [
+       "an heißen Tagen",
+       "",
+       ""
+      ],
+      [
+       "am Wochenende",
+       "",
+       ""
+      ],
+      [
+       "in den Ferien",
+       "",
+       ""
+      ]
+     ],
+     "zl": 4,
+     "sp": 3,
+     "kopf": true,
+     "zh": 17,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "anw": "Ein Feigenbaum im 70-Liter-Kübel braucht an einem heißen Tag rund 10 Liter. Wie viele Liter sind das an 5 heißen Tagen?",
+     "loesung": "5 · 10 Liter = 50 Liter",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

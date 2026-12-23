@@ -1,0 +1,579 @@
+{
+ "thema": "mathe/zahlenraum-1000",
+ "titel": "Sieben Teile, viele Zahlen: Wer findet alle?",
+ "kurz": "Die Kinder legen mit genau sieben Teilen Würfelmaterial immer neue Zahlen, sortieren alle Funde zu einer Treppe und begründen, was die Stelle einer Ziffer bedeutet.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Zahlen bis 1000 mit dem Stellenwertsystem darstellen und ordnen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Zahl und Operation",
+   "quelle": {
+    "id": "th26-m-2",
+    "t": "das dezimale Stellenwertsystem verständig nutzen (Bündelungs- und Stellenwertprinzip, Funktion der Null)"
+   }
+  },
+  "amk": [
+   "Mathematisch darstellen",
+   "Probleme mathematisch lösen"
+  ],
+  "kinderziel": "Heute finden wir alle Zahlen, die man mit genau sieben Teilen legen kann.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Hunderterplatten, Zehnerstangen und Einerwürfeln",
+     "mass": "richtig",
+     "inhalt": "Zahlen mit genau sieben Teilen in der Stellenwerttafel",
+     "op": "darstellen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit beschrifteten Ablagefeldern für H, Z und E und dem Legen jedes Teils in sein Feld",
+     "erw": "mit dem Zeichnen der Teile als Quadrate, Striche und Punkte ohne Material"
+    },
+    "quelle": {
+     "id": "th26-m-2",
+     "t": "unterschiedliche Zahldarstellungen erfassen und Zahlen auf verschiedene Weise darstellen, z. B. als strukturierte Menge, mit Ziffern, in der Stellenwerttabelle, als Zerlegung"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Beispiel der Zahlen 241 und 421",
+     "mass": "mit Fachwörtern",
+     "inhalt": "den Unterschied zwischen gleichen Ziffern an verschiedenen Stellen",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Die 4 steht bei den Zehnern, darum ist sie … wert“ und dem Material",
+     "erw": "mit einer Erklärung, wie sich eine Zahl ändert, wenn ein Teil von den Zehnern zu den Hundertern wandert"
+    },
+    "quelle": {
+     "id": "th26-m-2",
+     "t": "das dezimale Stellenwertsystem verständig nutzen (Bündelungs- und Stellenwertprinzip, Funktion der Null)"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "durch das Austauschen einzelner Teile",
+     "mass": "planvoll",
+     "inhalt": "möglichst viele verschiedene Zahlen",
+     "op": "finden"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "pk": [
+     "Probleme mathematisch lösen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit sieben Teilen, von denen immer nur eines ausgetauscht wird",
+     "erw": "mit einer selbst gewählten Ordnung, die zeigt, dass keine Zahl fehlt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit den sortierten Zahlenkärtchen",
+     "mass": "nachvollziehbar",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum mit jedem Hunderter weniger eine Zahl dazukommt"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "indem er die Kärtchen einer Spalte zählt und mit der Nachbarspalte vergleicht",
+     "erw": "mit einer Vorhersage für acht Teile, die er an zwei Spalten prüft"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Legt ohne Worte 2 Hunderterplatten, 4 Zehnerstangen und 1 Einerwürfel auf ein Tuch.\nFragt: „Welche Zahl liegt hier? Wie viele Teile sind es?“\nLegt daneben mit einem zweiten Satz Material 4 Hunderter, 2 Zehner und 1 Einer und fragt: „Auch sieben Teile. Ist es dieselbe Zahl?“\nSchreibt die Forscherfrage an: Wie viele verschiedene Zahlen kann man mit genau 7 Teilen legen?",
+    "kinder": "Benennen die Teile und die Zahlen 241 und 421 und zählen jedes Mal 7 Teile.\nBegründen: „Die 4 steht einmal bei den Zehnern und einmal bei den Hundertern.“\nSchätzen, wie viele Zahlen es wohl sind, und heften ihre Schätzung an die Tafel.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "2 Sätze Würfelmaterial, ein Tuch"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel mit der Forscherfrage und Klebezetteln für die Schätzungen"
+     }
+    ],
+    "kommentar": "Zwei Zahlen aus gleich vielen Teilen zeigen sofort, dass die Stelle zählt. Die Schätzung weckt die Neugier und wird später am Ergebnis geprüft [[pkbkzl 3]]."
+   },
+   {
+    "phase": "Hinführungsphase",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Klärt die Wörter Einerwürfel, Zehnerstange, Hunderterplatte und Stellenwerttafel am Material.\nErklärt die Regeln: Genau 7 Teile. Nur Hunderter, Zehner und Einer. Jede Zahl bekommt ein eigenes Kärtchen.\nLegt 7 Hunderterplatten und lässt die Zahl ins Kärtchen eintragen: „Wie schreibe ich, dass es keine Zehner gibt?“",
+    "kinder": "Sprechen die Wörter nach und ordnen sie den Teilen zu.\nTragen 7, 0, 0 ein und lesen „siebenhundert“.\nErklären: „Die Null zeigt, dass dort nichts liegt. Sonst wäre es eine 7.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Würfelmaterial, große Stellenwerttafel an der Tafel, Wortkarten zum Material"
+     }
+    ],
+    "kommentar": "Die Wörter werden vorher geklärt, damit alle mitreden können [[pkbkzl 1]]. Das Beispiel mit 700 holt die Null gleich zu Beginn in den Blick, denn leere Stellen werden häufig falsch notiert [[pkbor1000 3]]."
+   },
+   {
+    "phase": "Bearbeitungsphase",
+    "min": 30,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1,
+     2,
+     3
+    ],
+    "lehrer": "Verteilt je Paar Material, drei Bögen mit Zahlenkärtchen und das Forscherblatt.\nGeht herum und fragt: „Wie bist du von dieser Zahl zur nächsten gekommen?“ und „Hast du schon alle mit 6 Hundertern?“\nErinnert an die Regel: Ein Teil tauschen, die Anzahl bleibt 7.\nGibt schnellen Paaren die Aufgabe mit drei Sternen.",
+    "kinder": "Legen 7 Teile, lesen die Zahl und schreiben sie auf ein Kärtchen.\nTauschen ein Teil aus (etwa einen Zehner gegen einen Einer) und finden so weitere Zahlen.\nSchneiden die Kärtchen aus und legen sie in eigener Ordnung auf den Tisch, suchen Lücken und doppelte.\nBearbeiten das Forscherblatt nach Sternen.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar: 7 Hunderterplatten, 7 Zehnerstangen, 7 Einerwürfel, Scheren"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Alle arbeiten am selben Material, jedes Paar findet so viele Zahlen, wie es kann. Das Austauschen eines Teils führt von selbst zu einem Plan [[pkbkzl 6–7]]. Ein Kärtchen je Zahl erlaubt später das Sortieren [[pkbkzl 5]].",
+    "auftrag": [
+     "30 Minuten",
+     "Legt Zahlen mit genau 7 Teilen, schreibt jede auf ein Kärtchen und sucht alle.",
+     "Zu zweit, ein Kind legt, das andere schreibt, nach jeder Zahl wird getauscht",
+     "Würfelmaterial, Ablagefelder H, Z, E, Tipp: immer nur ein Teil tauschen",
+     "Fertig, wenn euch keine Zahl mehr einfällt und ihr die Kärtchen geordnet habt.",
+     "Prüft: Hat jede Karte zusammen 7 Teile? Liegt eine Zahl doppelt?",
+     "Zahlenkärtchen und Forscherblatt „Genau 7 Teile“"
+    ]
+   },
+   {
+    "phase": "Bewegungspause",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Ruft eine Zahl mit Bewegungen aus: „Für jeden Hunderter ein Sprung, für jeden Zehner ein Arm hoch, für jeden Einer ein Klatscher.“\nBeginnt mit 213 und steigert bis 304.",
+    "kinder": "Springen, heben den Arm und klatschen passend zur Zahl. Bei 304 merken sie: Zehner gibt es hier keine.",
+    "medien": [],
+    "kommentar": "Die Bewegungen entlasten nach dem langen Sitzen und bleiben beim Thema. Bei 304 wird die Null spürbar."
+   },
+   {
+    "phase": "Präsentationsphase",
+    "min": 17,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Mathekonferenz",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     2,
+     3,
+     4
+    ],
+    "lehrer": "Lässt je zwei Paare ihre Kärtchen vergleichen und fehlende Zahlen ergänzen.\nLegt die Überschriften 7 H bis 0 H nebeneinander auf den Boden und bittet: „Sortiert alle Zahlen nach den Hundertern.“\nFragt: „Was fällt euch an den Spalten auf? Warum kommt immer eine Zahl dazu?“\nDeutet auf 331 und 241 und fragt: „Was ist mit dem Teil passiert?“",
+    "kinder": "Vergleichen in der Gruppe und ergänzen fehlende Zahlen.\nSortieren die Kärtchen nach Hundertern, gleiche Zahlen liegen nur einmal. Es entsteht eine Treppe mit 1, 2, 3 bis 8 Zahlen, zusammen 36.\nErklären: „Bei 6 Hundertern bleibt ein Teil übrig, das kann Zehner oder Einer sein. Bei 5 Hundertern bleiben zwei Teile, da gibt es drei Möglichkeiten.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b3"
+     },
+     {
+      "typ": "frei",
+      "name": "Zahlenkärtchen aller Paare"
+     }
+    ],
+    "kommentar": "Erst das Sortieren macht sichtbar, dass nichts fehlt: Die Treppe zeigt, dass die freien Teile auf Zehner und Einer verteilt werden. So wird aus dem Sammeln eine Begründung [[pkbkzl 7]].",
+    "auftrag": [
+     "12 Minuten",
+     "Vergleicht eure Funde und sortiert sie nach den Hundertern.",
+     "Zuerst zwei Paare zusammen, dann alle am Boden",
+     "Überschriften 7 H bis 0 H, Würfelmaterial zum Nachlegen",
+     "Fertig, wenn jede Zahl genau einmal in ihrer Spalte liegt.",
+     "Zählt jede Spalte und prüft: 7 Teile in jeder Zahl?",
+     "Gemeinsame Treppe aller Zahlen mit 7 Teilen"
+    ]
+   },
+   {
+    "phase": "Ergebnissicherung",
+    "min": 10,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Bittet die Kinder, auf dem Forscherblatt die Spalten der Treppe zu zählen und die Sternaufgaben zu lösen.\nFragt Kinder mit drei Sternen: „Wie viele Zahlen gäbe es mit 7 Hundertern und wie viele mit 0 Hundertern?“",
+    "kinder": "Tragen die Anzahlen der Treppe ein, beschreiben das Tauschen an 241 und 331 und vergleichen mit dem Nachbarkind.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     }
+    ],
+    "kommentar": "Jedes Kind hält allein fest, was die Gruppe gefunden hat. Die Sterne erlauben, bei der Begründung oder bei der Vorhersage stehen zu bleiben.",
+    "auftrag": [
+     "10 Minuten",
+     "Zähle die Treppe und löse die Aufgaben nach Sternen.",
+     "Allein, dann Vergleich mit dem Nachbarkind",
+     "Treppe am Boden, Wortspeicher",
+     "Fertig, wenn die Tabelle voll ist und Aufgabe 1 und 2 gelöst sind.",
+     "Vergleiche mit dem Nachbarkind und der Treppe.",
+     "Forscherblatt „Genau 7 Teile“"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Holt die Schätzungen vom Anfang und fragt: „Wie viele sind es nun?“\nZeigt 1 Hunderterplatte und 6 Einerwürfel und fragt: „Welche Zahl ist das? Schreibe sie in die Luft.“\nDaumenprobe: „Ich kann sagen, was die 1 in 106 bedeutet.“\nGibt den Ausblick: „Was passiert, wenn man 8 Teile hat?“",
+    "kinder": "Vergleichen Schätzung und Ergebnis.\nSchreiben 106 in die Luft und erklären: „Die 1 ist ein Hunderter, es gibt keine Zehner.“\nSchätzen sich mit dem Daumen ein und nennen, was ihnen beim Finden geholfen hat.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Würfelmaterial, Klebezettel mit den Schätzungen"
+     }
+    ],
+    "kommentar": "Die Zahl 106 zeigt, wer die Null wirklich verstanden hat. Die Antworten geben Hinweise für die nächste Stunde zum Ordnen und zu den Nachbarzahlen [[pkbor1000 2]]."
+   }
+  ],
+  "material": "Je Paar: 7 Hunderterplatten, 7 Zehnerstangen, 7 Einerwürfel, 3 Bögen Zahlenkärtchen, Forscherblatt, Schere\nFür die Tafel und den Boden: Würfelmaterial zum Vormachen, Wortkarten, Überschriften 7 H bis 0 H (ausdrucken), Klebezettel, große Stellenwerttafel, Tuch\nTimer",
+  "notizen": "Didaktischer Schwerpunkt\n– Im Mittelpunkt steht eine Einsicht: Der Wert einer Ziffer hängt von ihrer Stelle ab, die Null hält den Platz frei.\n– Die 36 Zahlen müssen nicht von jedem Paar allein gefunden werden, gemeinsam entsteht die vollständige Treppe.\n\nDifferenzierung\n– Basis: Ablagefelder H, Z, E, immer nur ein Teil tauschen, die Aufgaben mit einem Stern.\n– Erweitert: eigene Ordnung, Begründung mit der Treppe, Vorhersage für 8 Teile.\n– Sprache: Wortspeicher mit Bildern zu Einerwürfel, Zehnerstange, Hunderterplatte.\n– Kinder mit Zahlendrehern sprechen zuerst „4 Zehner, 1 Einer“, dann die Zahl.\n\nSicherheit\n– Die Scheren werden nur am Platz zum Ausschneiden benutzt und in der Bewegungspause auf dem Tisch gelassen.\n\nWenn die Zeit knapp wird\n– Die Ergebnissicherung wird mit Aufgabe 1 beendet, der Rest wird nächste Stunde aufgegriffen.\n– Die Treppe bleibt, sie ist das Herz der Stunde.",
+  "sachanalyse": "Stellenwerte verstehen\n– Die Position einer Ziffer gibt an, ob sie Einer, Zehner oder Hunderter bedeutet, ihr Wert ändert sich mit der Stelle, zum Beispiel bei 540 und 504 [[pkbkzl 3]]\n– Würfelmaterial, Stellenwerttafel und Zahlsymbol werden miteinander verknüpft, weil Material und Tafel die dekadische Struktur aufgreifen [[pkbor1000 1]]\n– Liegen mehr als 9 Elemente in einem Stellenwert, wird beim Zahlsymbol zum nächsthöheren Stellenwert gebündelt [[pkbor1000 1]]\n– Bündeln und Entbündeln werden handelnd durchgeführt, etwa beim Tauschen von zehn Zehnerstangen in eine Hunderterplatte [[pkbkzl 3]]\nZahlen mit genau sieben Teilen\n– Aus Würfelmaterial werden verschiedene Zahlen mit genau 7 Teilen gelegt, in die Stellenwerttafel übertragen und notiert [[pkbkzl 1]]\n– Mit Hundertern, Zehnern und Einern gibt es 36 mögliche Zahlen [[pkbkzl 7]]\n– Jede Zahl erhält eine eigene kleine Stellenwerttafel, damit die Zahlen später sortiert werden können [[pkbkzl 5]]\n– Eine Strategie beginnt mit sieben gleichen Teilen und tauscht danach schrittweise Teile durch [[pkbkzl 6–7]]\nSprache und Schwierigkeiten\n– Zahlen werden geordnet, ungeordnet und in üblicher Sprechweise diktiert, bei Zahlendrehern zunächst nur in Stellenwerten [[pkbkzl 2–3]]\n– Bei unbesetzten Stellen werden Nullen oft nicht notiert oder die Anzahl an die falsche Stelle geschrieben [[pkbor1000 3]]\n– Die Fachwörter zum Material und zur Stellenwerttafel werden in einem Sprachspeicher erarbeitet [[pkbkzl 8–9]]",
+  "lernvoraussetzungen": "Die Kinder können Zahlen bis 100 mit Material legen, lesen und schreiben und kennen die Stellen Einer und Zehner. Die Hunderterplatte haben sie beim Bündeln kennengelernt. Das planvolle Suchen aller Möglichkeiten ist für sie neu.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Zahlen bis 100 mit Zehnerstangen und Einerwürfeln legen und benennen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "wissen, dass 10 Zehner einen Hunderter ergeben",
+     "kb": "sach",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "zu zweit mit Material arbeiten und die Rollen wechseln",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "Kärtchen sortieren und eine Ordnung beschreiben",
+     "kb": "methode",
+     "tz": [
+      3,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Bei unbesetzten Stellen werden keine Nullen notiert.",
+     "b": [
+      "pkbor1000",
+      "3"
+     ]
+    },
+    {
+     "t": "Die Zahl wird in einzelne Ziffern statt in Stellenwerte zerlegt.",
+     "b": [
+      "pkbor1000",
+      "4"
+     ]
+    },
+    {
+     "t": "Manche Kinder vermuten, es gebe nur wenige Zahlen, weil sie immer dieselben Teile legen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Ablagefelder H, Z, E und die Regel „ein Teil tauschen“ für unsichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Sternaufgabe mit acht Teilen für schnelle Paare",
+     "art": "diff"
+    },
+    {
+     "t": "Wortspeicher und Satzanfang zur Stelle einer Ziffer aushängen",
+     "art": "sprache"
+    },
+    {
+     "t": "Material je Paar in einer Schale vorsortieren",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann mit Hunderterplatten, Zehnerstangen und Einerwürfeln richtig Zahlen mit genau sieben Teilen in der Stellenwerttafel darstellen.",
+   "Der Schüler kann am Beispiel der Zahlen 241 und 421 mit Fachwörtern den Unterschied zwischen gleichen Ziffern an verschiedenen Stellen beschreiben.",
+   "Der Schüler kann durch das Austauschen einzelner Teile planvoll möglichst viele verschiedene Zahlen finden.",
+   "Der Schüler kann mit den sortierten Zahlenkärtchen nachvollziehbar begründen, warum mit jedem Hunderter weniger eine Zahl dazukommt."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Zahlenkärtchen zum Ausschneiden",
+   "s": {
+    "titel": "Zahlenkärtchen",
+    "groesse": 13,
+    "kopf": {
+     "name": true,
+     "datum": false,
+     "klasse": false,
+     "nr": false
+    },
+    "seitenzahl": false
+   },
+   "bs": [
+    {
+     "text": "Schreibe jede Zahl mit 7 Teilen auf ein Kärtchen. Schneide aus.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20180%20232%22%3E%3Crect%20x%3D%222%22%20y%3D%222%22%20width%3D%2256%22%20height%3D%2254%22%20fill%3D%22none%22%20stroke%3D%22%23777%22%20stroke-width%3D%220.5%22%20stroke-dasharray%3D%223%202%22/%3E%3Crect%20x%3D%226%22%20y%3D%226%22%20width%3D%2216%22%20height%3D%2211%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%23333%22%20stroke-width%3D%220.6%22/%3E%3Ctext%20x%3D%2214%22%20y%3D%2214.5%22%20font-family%3D%22Arial%22%20font-size%3D%229%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22%23d23c3c%22%3EH%3C/text%3E%3Crect%20x%3D%226%22%20y%3D%2217%22%20width%3D%2216%22%20height%3D%2217%22%20fill%3D%22%23fff%22%20stroke%3D%22%23333%22%20stroke-width%3D%220.6%22/%3E%3Crect%20x%3D%2222%22%20y%3D%226%22%20width%3D%2216%22%20height%3D%2211%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%23333%22%20stroke-width%3D%220.6%22/%3E%3Ctext%20x%3D%2230%22%20y%3D%2214.5%22%20font-family%3D%22Arial%22%20font-size%3D%229%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22%232d6cdf%22%3EZ%3C/text%3E%3Crect%20x%3D%2222%22%20y%3D%2217%22%20width%3D%2216%22%20height%3D%2217%22%20fill%3D%22%23fff%22%20stroke%3D%22%23333%22%20stroke-width%3D%220.6%22/%3E%3Crect%20x%3D%2238%22%20y%3D%226%22%20width%3D%2216%22%20height%3D%2211%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%23333%22%20stroke-width%3D%220.6%22/%3E%3Ctext%20x%3D%2246%22%20y%3D%2214.5%22%20font-family%3D%22Arial%22%20font-size%3D%229%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22%232e9e4f%22%3EE%3C/text%3E%3Crect%20x%3D%2238%22%20y%3D%2217%22%20width%3D%2216%22%20height%3D%2217%22%20fill%3D%22%23fff%22%20stroke%3D%22%23333%22%20stroke-width%3D%220.6%22/%3E%3Ctext%20x%3D%226%22%20y%3D%2248%22%20font-family%3D%22Arial%22%20font-size%3D%227%22%3EZahl%3A%3C/text%3E%3Cline%20x1%3D%2222%22%20y1%3D%2249%22%20x2%3D%2254%22%20y2%3D%2249%22%20stroke%3D%22%23333%22%20stroke-width%3D%220.6%22/%3E%3Crect%20x%3D%2262%22%20y%3D%222%22%20width%3D%2256%22%20height%3D%2254%22%20fill%3D%22none%22%20stroke%3D%22%23777%22%20stroke-width%3D%220.5%22%20stroke-dasharray%3D%223%202%22/%3E%3Crect%20x%3D%2266%22%20y%3D%226%22%20width%3D%2216%22%20height%3D%2211%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%23333%22%20stroke-width%3D%220.6%22/%3E%3Ctext%20x%3D%2274%22%20y%3D%2214.5%22%20font-family%3D%22Arial%22%20font-size%3D%229%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22%23d23c3c%22%3EH%3C/text%3E%3Crect%20x%3D%2266%22%20y%3D%2217%22%20width%3D%2216%22%20height%3D%2217%22%20fill%3D%22%23fff%22%20stroke%3D%22%23333%22%20stroke-width%3D%220.6%22/%3E%3Crect%20x%3D%2282%22%20y%3D%226%22%20width%3D%2216%22%20height%3D%2211%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%23333%22%20stroke-width%3D%220.6%22/%3E%3Ctext%20x%3D%2290%22%20y%3D%2214.5%22%20font-family%3D%22Arial%22%20font-size%3D%229%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22%232d6cdf%22%3EZ%3C/text%3E%3Crect%20x%3D%2282%22%20y%3D%2217%22%20width%3D%2216%22%20height%3D%2217%22%20fill%3D%22%23fff%22%20stroke%3D%22%23333%22%20stroke-width%3D%220.6%22/%3E%3Crect%20x%3D%2298%22%20y%3D%226%22%20width%3D%2216%22%20height%3D%2211%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%23333%22%20stroke-width%3D%220.6%22/%3E%3Ctext%20x%3D%22106%22%20y%3D%2214.5%22%20font-family%3D%22Arial%22%20font-size%3D%229%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22%232e9e4f%22%3EE%3C/text%3E%3Crect%20x%3D%2298%22%20y%3D%2217%22%20width%3D%2216%22%20height%3D%2217%22%20fill%3D%22%23fff%22%20stroke%3D%22%23333%22%20stroke-width%3D%220.6%22/%3E%3Ctext%20x%3D%2266%22%20y%3D%2248%22%20font-family%3D%22Arial%22%20font-size%3D%227%22%3EZahl%3A%3C/text%3E%3Cline%20x1%3D%2282%22%20y1%3D%2249%22%20x2%3D%22114%22%20y2%3D%2249%22%20stroke%3D%22%23333%22%20stroke-width%3D%220.6%22/%3E%3Crect%20x%3D%22122%22%20y%3D%222%22%20width%3D%2256%22%20height%3D%2254%22%20fill%3D%22none%22%20stroke%3D%22%23777%22%20stroke-width%3D%220.5%22%20stroke-dasharray%3D%223%202%22/%3E%3Crect%20x%3D%22126%22%20y%3D%226%22%20width%3D%2216%22%20height%3D%2211%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%23333%22%20stroke-width%3D%220.6%22/%3E%3Ctext%20x%3D%22134%22%20y%3D%2214.5%22%20font-family%3D%22Arial%22%20font-size%3D%229%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22%23d23c3c%22%3EH%3C/text%3E%3Crect%20x%3D%22126%22%20y%3D%2217%22%20width%3D%2216%22%20height%3D%2217%22%20fill%3D%22%23fff%22%20stroke%3D%22%23333%22%20stroke-width%3D%220.6%22/%3E%3Crect%20x%3D%22142%22%20y%3D%226%22%20width%3D%2216%22%20height%3D%2211%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%23333%22%20stroke-width%3D%220.6%22/%3E%3Ctext%20x%3D%22150%22%20y%3D%2214.5%22%20font-family%3D%22Arial%22%20font-size%3D%229%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22%232d6cdf%22%3EZ%3C/text%3E%3Crect%20x%3D%22142%22%20y%3D%2217%22%20width%3D%2216%22%20height%3D%2217%22%20fill%3D%22%23fff%22%20stroke%3D%22%23333%22%20stroke-width%3D%220.6%22/%3E%3Crect%20x%3D%22158%22%20y%3D%226%22%20width%3D%2216%22%20height%3D%2211%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%23333%22%20stroke-width%3D%220.6%22/%3E%3Ctext%20x%3D%22166%22%20y%3D%2214.5%22%20font-family%3D%22Arial%22%20font-size%3D%229%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22%232e9e4f%22%3EE%3C/text%3E%3Crect%20x%3D%22158%22%20y%3D%2217%22%20width%3D%2216%22%20height%3D%2217%22%20fill%3D%22%23fff%22%20stroke%3D%22%23333%22%20stroke-width%3D%220.6%22/%3E%3Ctext%20x%3D%22126%22%20y%3D%2248%22%20font-family%3D%22Arial%22%20font-size%3D%227%22%3EZahl%3A%3C/text%3E%3Cline%20x1%3D%22142%22%20y1%3D%2249%22%20x2%3D%22174%22%20y2%3D%2249%22%20stroke%3D%22%23333%22%20stroke-width%3D%220.6%22/%3E%3Crect%20x%3D%222%22%20y%3D%2260%22%20width%3D%2256%22%20height%3D%2254%22%20fill%3D%22none%22%20stroke%3D%22%23777%22%20stroke-width%3D%220.5%22%20stroke-dasharray%3D%223%202%22/%3E%3Crect%20x%3D%226%22%20y%3D%2264%22%20width%3D%2216%22%20height%3D%2211%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%23333%22%20stroke-width%3D%220.6%22/%3E%3Ctext%20x%3D%2214%22%20y%3D%2272.5%22%20font-family%3D%22Arial%22%20font-size%3D%229%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22%23d23c3c%22%3EH%3C/text%3E%3Crect%20x%3D%226%22%20y%3D%2275%22%20width%3D%2216%22%20height%3D%2217%22%20fill%3D%22%23fff%22%20stroke%3D%22%23333%22%20stroke-width%3D%220.6%22/%3E%3Crect%20x%3D%2222%22%20y%3D%2264%22%20width%3D%2216%22%20height%3D%2211%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%23333%22%20stroke-width%3D%220.6%22/%3E%3Ctext%20x%3D%2230%22%20y%3D%2272.5%22%20font-family%3D%22Arial%22%20font-size%3D%229%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22%232d6cdf%22%3EZ%3C/text%3E%3Crect%20x%3D%2222%22%20y%3D%2275%22%20width%3D%2216%22%20height%3D%2217%22%20fill%3D%22%23fff%22%20stroke%3D%22%23333%22%20stroke-width%3D%220.6%22/%3E%3Crect%20x%3D%2238%22%20y%3D%2264%22%20width%3D%2216%22%20height%3D%2211%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%23333%22%20stroke-width%3D%220.6%22/%3E%3Ctext%20x%3D%2246%22%20y%3D%2272.5%22%20font-family%3D%22Arial%22%20font-size%3D%229%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22%232e9e4f%22%3EE%3C/text%3E%3Crect%20x%3D%2238%22%20y%3D%2275%22%20width%3D%2216%22%20height%3D%2217%22%20fill%3D%22%23fff%22%20stroke%3D%22%23333%22%20stroke-width%3D%220.6%22/%3E%3Ctext%20x%3D%226%22%20y%3D%22106%22%20font-family%3D%22Arial%22%20font-size%3D%227%22%3EZahl%3A%3C/text%3E%3Cline%20x1%3D%2222%22%20y1%3D%22107%22%20x2%3D%2254%22%20y2%3D%22107%22%20stroke%3D%22%23333%22%20stroke-width%3D%220.6%22/%3E%3Crect%20x%3D%2262%22%20y%3D%2260%22%20width%3D%2256%22%20height%3D%2254%22%20fill%3D%22none%22%20stroke%3D%22%23777%22%20stroke-width%3D%220.5%22%20stroke-dasharray%3D%223%202%22/%3E%3Crect%20x%3D%2266%22%20y%3D%2264%22%20width%3D%2216%22%20height%3D%2211%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%23333%22%20stroke-width%3D%220.6%22/%3E%3Ctext%20x%3D%2274%22%20y%3D%2272.5%22%20font-family%3D%22Arial%22%20font-size%3D%229%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22%23d23c3c%22%3EH%3C/text%3E%3Crect%20x%3D%2266%22%20y%3D%2275%22%20width%3D%2216%22%20height%3D%2217%22%20fill%3D%22%23fff%22%20stroke%3D%22%23333%22%20stroke-width%3D%220.6%22/%3E%3Crect%20x%3D%2282%22%20y%3D%2264%22%20width%3D%2216%22%20height%3D%2211%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%23333%22%20stroke-width%3D%220.6%22/%3E%3Ctext%20x%3D%2290%22%20y%3D%2272.5%22%20font-family%3D%22Arial%22%20font-size%3D%229%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22%232d6cdf%22%3EZ%3C/text%3E%3Crect%20x%3D%2282%22%20y%3D%2275%22%20width%3D%2216%22%20height%3D%2217%22%20fill%3D%22%23fff%22%20stroke%3D%22%23333%22%20stroke-width%3D%220.6%22/%3E%3Crect%20x%3D%2298%22%20y%3D%2264%22%20width%3D%2216%22%20height%3D%2211%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%23333%22%20stroke-width%3D%220.6%22/%3E%3Ctext%20x%3D%22106%22%20y%3D%2272.5%22%20font-family%3D%22Arial%22%20font-size%3D%229%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22%232e9e4f%22%3EE%3C/text%3E%3Crect%20x%3D%2298%22%20y%3D%2275%22%20width%3D%2216%22%20height%3D%2217%22%20fill%3D%22%23fff%22%20stroke%3D%22%23333%22%20stroke-width%3D%220.6%22/%3E%3Ctext%20x%3D%2266%22%20y%3D%22106%22%20font-family%3D%22Arial%22%20font-size%3D%227%22%3EZahl%3A%3C/text%3E%3Cline%20x1%3D%2282%22%20y1%3D%22107%22%20x2%3D%22114%22%20y2%3D%22107%22%20stroke%3D%22%23333%22%20stroke-width%3D%220.6%22/%3E%3Crect%20x%3D%22122%22%20y%3D%2260%22%20width%3D%2256%22%20height%3D%2254%22%20fill%3D%22none%22%20stroke%3D%22%23777%22%20stroke-width%3D%220.5%22%20stroke-dasharray%3D%223%202%22/%3E%3Crect%20x%3D%22126%22%20y%3D%2264%22%20width%3D%2216%22%20height%3D%2211%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%23333%22%20stroke-width%3D%220.6%22/%3E%3Ctext%20x%3D%22134%22%20y%3D%2272.5%22%20font-family%3D%22Arial%22%20font-size%3D%229%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22%23d23c3c%22%3EH%3C/text%3E%3Crect%20x%3D%22126%22%20y%3D%2275%22%20width%3D%2216%22%20height%3D%2217%22%20fill%3D%22%23fff%22%20stroke%3D%22%23333%22%20stroke-width%3D%220.6%22/%3E%3Crect%20x%3D%22142%22%20y%3D%2264%22%20width%3D%2216%22%20height%3D%2211%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%23333%22%20stroke-width%3D%220.6%22/%3E%3Ctext%20x%3D%22150%22%20y%3D%2272.5%22%20font-family%3D%22Arial%22%20font-size%3D%229%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22%232d6cdf%22%3EZ%3C/text%3E%3Crect%20x%3D%22142%22%20y%3D%2275%22%20width%3D%2216%22%20height%3D%2217%22%20fill%3D%22%23fff%22%20stroke%3D%22%23333%22%20stroke-width%3D%220.6%22/%3E%3Crect%20x%3D%22158%22%20y%3D%2264%22%20width%3D%2216%22%20height%3D%2211%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%23333%22%20stroke-width%3D%220.6%22/%3E%3Ctext%20x%3D%22166%22%20y%3D%2272.5%22%20font-family%3D%22Arial%22%20font-size%3D%229%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22%232e9e4f%22%3EE%3C/text%3E%3Crect%20x%3D%22158%22%20y%3D%2275%22%20width%3D%2216%22%20height%3D%2217%22%20fill%3D%22%23fff%22%20stroke%3D%22%23333%22%20stroke-width%3D%220.6%22/%3E%3Ctext%20x%3D%22126%22%20y%3D%22106%22%20font-family%3D%22Arial%22%20font-size%3D%227%22%3EZahl%3A%3C/text%3E%3Cline%20x1%3D%22142%22%20y1%3D%22107%22%20x2%3D%22174%22%20y2%3D%22107%22%20stroke%3D%22%23333%22%20stroke-width%3D%220.6%22/%3E%3Crect%20x%3D%222%22%20y%3D%22118%22%20width%3D%2256%22%20height%3D%2254%22%20fill%3D%22none%22%20stroke%3D%22%23777%22%20stroke-width%3D%220.5%22%20stroke-dasharray%3D%223%202%22/%3E%3Crect%20x%3D%226%22%20y%3D%22122%22%20width%3D%2216%22%20height%3D%2211%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%23333%22%20stroke-width%3D%220.6%22/%3E%3Ctext%20x%3D%2214%22%20y%3D%22130.5%22%20font-family%3D%22Arial%22%20font-size%3D%229%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22%23d23c3c%22%3EH%3C/text%3E%3Crect%20x%3D%226%22%20y%3D%22133%22%20width%3D%2216%22%20height%3D%2217%22%20fill%3D%22%23fff%22%20stroke%3D%22%23333%22%20stroke-width%3D%220.6%22/%3E%3Crect%20x%3D%2222%22%20y%3D%22122%22%20width%3D%2216%22%20height%3D%2211%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%23333%22%20stroke-width%3D%220.6%22/%3E%3Ctext%20x%3D%2230%22%20y%3D%22130.5%22%20font-family%3D%22Arial%22%20font-size%3D%229%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22%232d6cdf%22%3EZ%3C/text%3E%3Crect%20x%3D%2222%22%20y%3D%22133%22%20width%3D%2216%22%20height%3D%2217%22%20fill%3D%22%23fff%22%20stroke%3D%22%23333%22%20stroke-width%3D%220.6%22/%3E%3Crect%20x%3D%2238%22%20y%3D%22122%22%20width%3D%2216%22%20height%3D%2211%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%23333%22%20stroke-width%3D%220.6%22/%3E%3Ctext%20x%3D%2246%22%20y%3D%22130.5%22%20font-family%3D%22Arial%22%20font-size%3D%229%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22%232e9e4f%22%3EE%3C/text%3E%3Crect%20x%3D%2238%22%20y%3D%22133%22%20width%3D%2216%22%20height%3D%2217%22%20fill%3D%22%23fff%22%20stroke%3D%22%23333%22%20stroke-width%3D%220.6%22/%3E%3Ctext%20x%3D%226%22%20y%3D%22164%22%20font-family%3D%22Arial%22%20font-size%3D%227%22%3EZahl%3A%3C/text%3E%3Cline%20x1%3D%2222%22%20y1%3D%22165%22%20x2%3D%2254%22%20y2%3D%22165%22%20stroke%3D%22%23333%22%20stroke-width%3D%220.6%22/%3E%3Crect%20x%3D%2262%22%20y%3D%22118%22%20width%3D%2256%22%20height%3D%2254%22%20fill%3D%22none%22%20stroke%3D%22%23777%22%20stroke-width%3D%220.5%22%20stroke-dasharray%3D%223%202%22/%3E%3Crect%20x%3D%2266%22%20y%3D%22122%22%20width%3D%2216%22%20height%3D%2211%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%23333%22%20stroke-width%3D%220.6%22/%3E%3Ctext%20x%3D%2274%22%20y%3D%22130.5%22%20font-family%3D%22Arial%22%20font-size%3D%229%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22%23d23c3c%22%3EH%3C/text%3E%3Crect%20x%3D%2266%22%20y%3D%22133%22%20width%3D%2216%22%20height%3D%2217%22%20fill%3D%22%23fff%22%20stroke%3D%22%23333%22%20stroke-width%3D%220.6%22/%3E%3Crect%20x%3D%2282%22%20y%3D%22122%22%20width%3D%2216%22%20height%3D%2211%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%23333%22%20stroke-width%3D%220.6%22/%3E%3Ctext%20x%3D%2290%22%20y%3D%22130.5%22%20font-family%3D%22Arial%22%20font-size%3D%229%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22%232d6cdf%22%3EZ%3C/text%3E%3Crect%20x%3D%2282%22%20y%3D%22133%22%20width%3D%2216%22%20height%3D%2217%22%20fill%3D%22%23fff%22%20stroke%3D%22%23333%22%20stroke-width%3D%220.6%22/%3E%3Crect%20x%3D%2298%22%20y%3D%22122%22%20width%3D%2216%22%20height%3D%2211%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%23333%22%20stroke-width%3D%220.6%22/%3E%3Ctext%20x%3D%22106%22%20y%3D%22130.5%22%20font-family%3D%22Arial%22%20font-size%3D%229%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22%232e9e4f%22%3EE%3C/text%3E%3Crect%20x%3D%2298%22%20y%3D%22133%22%20width%3D%2216%22%20height%3D%2217%22%20fill%3D%22%23fff%22%20stroke%3D%22%23333%22%20stroke-width%3D%220.6%22/%3E%3Ctext%20x%3D%2266%22%20y%3D%22164%22%20font-family%3D%22Arial%22%20font-size%3D%227%22%3EZahl%3A%3C/text%3E%3Cline%20x1%3D%2282%22%20y1%3D%22165%22%20x2%3D%22114%22%20y2%3D%22165%22%20stroke%3D%22%23333%22%20stroke-width%3D%220.6%22/%3E%3Crect%20x%3D%22122%22%20y%3D%22118%22%20width%3D%2256%22%20height%3D%2254%22%20fill%3D%22none%22%20stroke%3D%22%23777%22%20stroke-width%3D%220.5%22%20stroke-dasharray%3D%223%202%22/%3E%3Crect%20x%3D%22126%22%20y%3D%22122%22%20width%3D%2216%22%20height%3D%2211%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%23333%22%20stroke-width%3D%220.6%22/%3E%3Ctext%20x%3D%22134%22%20y%3D%22130.5%22%20font-family%3D%22Arial%22%20font-size%3D%229%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22%23d23c3c%22%3EH%3C/text%3E%3Crect%20x%3D%22126%22%20y%3D%22133%22%20width%3D%2216%22%20height%3D%2217%22%20fill%3D%22%23fff%22%20stroke%3D%22%23333%22%20stroke-width%3D%220.6%22/%3E%3Crect%20x%3D%22142%22%20y%3D%22122%22%20width%3D%2216%22%20height%3D%2211%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%23333%22%20stroke-width%3D%220.6%22/%3E%3Ctext%20x%3D%22150%22%20y%3D%22130.5%22%20font-family%3D%22Arial%22%20font-size%3D%229%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22%232d6cdf%22%3EZ%3C/text%3E%3Crect%20x%3D%22142%22%20y%3D%22133%22%20width%3D%2216%22%20height%3D%2217%22%20fill%3D%22%23fff%22%20stroke%3D%22%23333%22%20stroke-width%3D%220.6%22/%3E%3Crect%20x%3D%22158%22%20y%3D%22122%22%20width%3D%2216%22%20height%3D%2211%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%23333%22%20stroke-width%3D%220.6%22/%3E%3Ctext%20x%3D%22166%22%20y%3D%22130.5%22%20font-family%3D%22Arial%22%20font-size%3D%229%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22%232e9e4f%22%3EE%3C/text%3E%3Crect%20x%3D%22158%22%20y%3D%22133%22%20width%3D%2216%22%20height%3D%2217%22%20fill%3D%22%23fff%22%20stroke%3D%22%23333%22%20stroke-width%3D%220.6%22/%3E%3Ctext%20x%3D%22126%22%20y%3D%22164%22%20font-family%3D%22Arial%22%20font-size%3D%227%22%3EZahl%3A%3C/text%3E%3Cline%20x1%3D%22142%22%20y1%3D%22165%22%20x2%3D%22174%22%20y2%3D%22165%22%20stroke%3D%22%23333%22%20stroke-width%3D%220.6%22/%3E%3Crect%20x%3D%222%22%20y%3D%22176%22%20width%3D%2256%22%20height%3D%2254%22%20fill%3D%22none%22%20stroke%3D%22%23777%22%20stroke-width%3D%220.5%22%20stroke-dasharray%3D%223%202%22/%3E%3Crect%20x%3D%226%22%20y%3D%22180%22%20width%3D%2216%22%20height%3D%2211%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%23333%22%20stroke-width%3D%220.6%22/%3E%3Ctext%20x%3D%2214%22%20y%3D%22188.5%22%20font-family%3D%22Arial%22%20font-size%3D%229%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22%23d23c3c%22%3EH%3C/text%3E%3Crect%20x%3D%226%22%20y%3D%22191%22%20width%3D%2216%22%20height%3D%2217%22%20fill%3D%22%23fff%22%20stroke%3D%22%23333%22%20stroke-width%3D%220.6%22/%3E%3Crect%20x%3D%2222%22%20y%3D%22180%22%20width%3D%2216%22%20height%3D%2211%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%23333%22%20stroke-width%3D%220.6%22/%3E%3Ctext%20x%3D%2230%22%20y%3D%22188.5%22%20font-family%3D%22Arial%22%20font-size%3D%229%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22%232d6cdf%22%3EZ%3C/text%3E%3Crect%20x%3D%2222%22%20y%3D%22191%22%20width%3D%2216%22%20height%3D%2217%22%20fill%3D%22%23fff%22%20stroke%3D%22%23333%22%20stroke-width%3D%220.6%22/%3E%3Crect%20x%3D%2238%22%20y%3D%22180%22%20width%3D%2216%22%20height%3D%2211%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%23333%22%20stroke-width%3D%220.6%22/%3E%3Ctext%20x%3D%2246%22%20y%3D%22188.5%22%20font-family%3D%22Arial%22%20font-size%3D%229%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22%232e9e4f%22%3EE%3C/text%3E%3Crect%20x%3D%2238%22%20y%3D%22191%22%20width%3D%2216%22%20height%3D%2217%22%20fill%3D%22%23fff%22%20stroke%3D%22%23333%22%20stroke-width%3D%220.6%22/%3E%3Ctext%20x%3D%226%22%20y%3D%22222%22%20font-family%3D%22Arial%22%20font-size%3D%227%22%3EZahl%3A%3C/text%3E%3Cline%20x1%3D%2222%22%20y1%3D%22223%22%20x2%3D%2254%22%20y2%3D%22223%22%20stroke%3D%22%23333%22%20stroke-width%3D%220.6%22/%3E%3Crect%20x%3D%2262%22%20y%3D%22176%22%20width%3D%2256%22%20height%3D%2254%22%20fill%3D%22none%22%20stroke%3D%22%23777%22%20stroke-width%3D%220.5%22%20stroke-dasharray%3D%223%202%22/%3E%3Crect%20x%3D%2266%22%20y%3D%22180%22%20width%3D%2216%22%20height%3D%2211%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%23333%22%20stroke-width%3D%220.6%22/%3E%3Ctext%20x%3D%2274%22%20y%3D%22188.5%22%20font-family%3D%22Arial%22%20font-size%3D%229%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22%23d23c3c%22%3EH%3C/text%3E%3Crect%20x%3D%2266%22%20y%3D%22191%22%20width%3D%2216%22%20height%3D%2217%22%20fill%3D%22%23fff%22%20stroke%3D%22%23333%22%20stroke-width%3D%220.6%22/%3E%3Crect%20x%3D%2282%22%20y%3D%22180%22%20width%3D%2216%22%20height%3D%2211%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%23333%22%20stroke-width%3D%220.6%22/%3E%3Ctext%20x%3D%2290%22%20y%3D%22188.5%22%20font-family%3D%22Arial%22%20font-size%3D%229%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22%232d6cdf%22%3EZ%3C/text%3E%3Crect%20x%3D%2282%22%20y%3D%22191%22%20width%3D%2216%22%20height%3D%2217%22%20fill%3D%22%23fff%22%20stroke%3D%22%23333%22%20stroke-width%3D%220.6%22/%3E%3Crect%20x%3D%2298%22%20y%3D%22180%22%20width%3D%2216%22%20height%3D%2211%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%23333%22%20stroke-width%3D%220.6%22/%3E%3Ctext%20x%3D%22106%22%20y%3D%22188.5%22%20font-family%3D%22Arial%22%20font-size%3D%229%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22%232e9e4f%22%3EE%3C/text%3E%3Crect%20x%3D%2298%22%20y%3D%22191%22%20width%3D%2216%22%20height%3D%2217%22%20fill%3D%22%23fff%22%20stroke%3D%22%23333%22%20stroke-width%3D%220.6%22/%3E%3Ctext%20x%3D%2266%22%20y%3D%22222%22%20font-family%3D%22Arial%22%20font-size%3D%227%22%3EZahl%3A%3C/text%3E%3Cline%20x1%3D%2282%22%20y1%3D%22223%22%20x2%3D%22114%22%20y2%3D%22223%22%20stroke%3D%22%23333%22%20stroke-width%3D%220.6%22/%3E%3Crect%20x%3D%22122%22%20y%3D%22176%22%20width%3D%2256%22%20height%3D%2254%22%20fill%3D%22none%22%20stroke%3D%22%23777%22%20stroke-width%3D%220.5%22%20stroke-dasharray%3D%223%202%22/%3E%3Crect%20x%3D%22126%22%20y%3D%22180%22%20width%3D%2216%22%20height%3D%2211%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%23333%22%20stroke-width%3D%220.6%22/%3E%3Ctext%20x%3D%22134%22%20y%3D%22188.5%22%20font-family%3D%22Arial%22%20font-size%3D%229%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22%23d23c3c%22%3EH%3C/text%3E%3Crect%20x%3D%22126%22%20y%3D%22191%22%20width%3D%2216%22%20height%3D%2217%22%20fill%3D%22%23fff%22%20stroke%3D%22%23333%22%20stroke-width%3D%220.6%22/%3E%3Crect%20x%3D%22142%22%20y%3D%22180%22%20width%3D%2216%22%20height%3D%2211%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%23333%22%20stroke-width%3D%220.6%22/%3E%3Ctext%20x%3D%22150%22%20y%3D%22188.5%22%20font-family%3D%22Arial%22%20font-size%3D%229%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22%232d6cdf%22%3EZ%3C/text%3E%3Crect%20x%3D%22142%22%20y%3D%22191%22%20width%3D%2216%22%20height%3D%2217%22%20fill%3D%22%23fff%22%20stroke%3D%22%23333%22%20stroke-width%3D%220.6%22/%3E%3Crect%20x%3D%22158%22%20y%3D%22180%22%20width%3D%2216%22%20height%3D%2211%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%23333%22%20stroke-width%3D%220.6%22/%3E%3Ctext%20x%3D%22166%22%20y%3D%22188.5%22%20font-family%3D%22Arial%22%20font-size%3D%229%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22%232e9e4f%22%3EE%3C/text%3E%3Crect%20x%3D%22158%22%20y%3D%22191%22%20width%3D%2216%22%20height%3D%2217%22%20fill%3D%22%23fff%22%20stroke%3D%22%23333%22%20stroke-width%3D%220.6%22/%3E%3Ctext%20x%3D%22126%22%20y%3D%22222%22%20font-family%3D%22Arial%22%20font-size%3D%227%22%3EZahl%3A%3C/text%3E%3Cline%20x1%3D%22142%22%20y1%3D%22223%22%20x2%3D%22174%22%20y2%3D%22223%22%20stroke%3D%22%23333%22%20stroke-width%3D%220.6%22/%3E%3C/svg%3E",
+     "ratio": 1.288888888888889,
+     "breite": 92,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Forscherblatt: Genau 7 Teile",
+   "s": {
+    "titel": "Genau 7 Teile",
+    "groesse": 13,
+    "lin": "3"
+   },
+   "bs": [
+    {
+     "anw": "Welche ist die größte Zahl mit 7 Teilen? Welche ist die kleinste?",
+     "loesung": "Die größte ist 700. Die kleinste ist 7.",
+     "niveau": 1,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Hunderter",
+       "7",
+       "6",
+       "5",
+       "4",
+       "3",
+       "2",
+       "1",
+       "0"
+      ],
+      [
+       "So viele Zahlen",
+       "[1]",
+       "[2]",
+       "[3]",
+       "[4]",
+       "[5]",
+       "[6]",
+       "[7]",
+       "[8]"
+      ]
+     ],
+     "zl": 2,
+     "sp": 9,
+     "kopf": true,
+     "zh": 9,
+     "align": "mitte",
+     "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "anw": "Zähle deine Treppe. Wie viele Zahlen sind es zusammen?",
+     "loesung": "1 + 2 + 3 + 4 + 5 + 6 + 7 + 8 = 36 Zahlen",
+     "niveau": 1,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Aus 241 wird 331. Welches Teil wurde getauscht? Um wie viel wird die Zahl größer?",
+     "loesung": "Eine Zehnerstange wird gegen eine Hunderterplatte getauscht. Die Zahl wird um 90 größer.",
+     "niveau": 2,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Warum kommt von Spalte zu Spalte immer eine Zahl dazu? Erkläre mit den Teilen.",
+     "loesung": "Wenn ein Hunderter weniger da ist, bleibt ein Teil mehr für Zehner und Einer. Dann gibt es eine Möglichkeit mehr.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "titel": "Wortspeicher",
+     "text": "der Einerwürfel, die Zehnerstange, die Hunderterplatte, die Stellenwerttafel, die Stelle, tauschen",
+     "stil": "tipp",
+     "align": "links",
+     "typ": "kasten"
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "name": "Boden: Überschriften 7 H bis 0 H",
+   "s": {
+    "titel": "Überschriften für die Treppe",
+    "groesse": 13,
+    "kopf": {
+     "name": false,
+     "datum": false,
+     "klasse": false,
+     "nr": false
+    },
+    "seitenzahl": false
+   },
+   "bs": [
+    {
+     "woerter": "7 H, 6 H, 5 H, 4 H, 3 H, 2 H, 1 H, 0 H",
+     "art": "karte",
+     "proZeile": 2,
+     "artikel": false,
+     "groesse": 4,
+     "typ": "wortkarten"
+    }
+   ]
+  }
+ ]
+}

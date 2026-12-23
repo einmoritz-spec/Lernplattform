@@ -1,0 +1,512 @@
+{
+ "thema": "sachunterricht/amphibien",
+ "titel": "Erst Kiemen, dann Lunge: Vom Laich zum Frosch",
+ "kurz": "Die Kinder ordnen die Entwicklung vom Laich zum Frosch, vergleichen Kaulquappe und Frosch und spielen die Verwandlung nach.",
+ "klasse": "3",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Die Entwicklung vom Laich zum Frosch beschreiben und die Lebensweise von Kaulquappe und Frosch vergleichen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "pr-nawi-tb4",
+    "t": "Lebensbedingungen und -vorgänge von Pflanzen und Tieren bezogen auf die Merkmale Ernährung, Fortpflanzung, Entwicklung untersuchen, beschreiben und vergleichen"
+   }
+  },
+  "kinderziel": "Heute finden wir heraus, wie aus einem Ei ein Frosch wird.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "anhand einer Zeichnung vom Froschlaich",
+     "mass": "mit eigenen Worten",
+     "inhalt": "eine Vermutung zur Entwicklung der Eier",
+     "op": "formulieren"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Aus den Eiern wird …“",
+     "erw": "mit einer Vermutung, was sich am Tier verändern muss"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Hilfe des Infotextes",
+     "mass": "in der richtigen Reihenfolge",
+     "inhalt": "die Stationen vom Laich zum Frosch",
+     "op": "ordnen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "durch Nummerieren der sechs Stationen",
+     "erw": "durch Beschriften des Kreislaufs mit den Wörtern aus dem Wortspeicher"
+    },
+    "quelle": {
+     "id": "pr-nawi-tb4",
+     "t": "Lebensbedingungen und -vorgänge von Pflanzen und Tieren bezogen auf die Merkmale Ernährung, Fortpflanzung, Entwicklung untersuchen, beschreiben und vergleichen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Hilfe einer Vergleichstabelle",
+     "mass": "sachlich richtig",
+     "inhalt": "die Lebensweise von Kaulquappe und Frosch",
+     "op": "vergleichen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit vorgegebenen Wörtern zum Einsetzen",
+     "erw": "mit einer Begründung, warum der Frosch Wasser und Land braucht"
+    },
+    "quelle": {
+     "id": "pr-nawi-tb4",
+     "t": "Lebensbedingungen und -vorgänge von Pflanzen und Tieren bezogen auf die Merkmale Ernährung, Fortpflanzung, Entwicklung untersuchen, beschreiben und vergleichen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "im Bewegungsspiel",
+     "mass": "passend zur Ansage",
+     "inhalt": "die Verwandlung der Kaulquappe",
+     "op": "darstellen"
+    },
+    "th": [
+     "selbst",
+     "sozial"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit einem Partnerkind als Vorbild",
+     "erw": "mit eigenen Ansagen für die Gruppe"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zeigt das Foto vom Laichplatz der Grasfrösche, zeichnet daneben groß einen Laichballen an die Tafel (viele Kugeln mit dunklem Punkt) und wartet.\nFragt: „Was ist das? Was wird daraus?“\nSammelt Vermutungen an der Tafel und schreibt die Forscherfrage dazu: Wie wird aus einem Ei ein Frosch?",
+    "kinder": "Beschreiben Foto und Zeichnung, zum Beispiel „Viele Frösche im Wasser“ und „Viele Kugeln mit Punkten“.\nVermuten: „Da kommen Frösche raus“ oder „Erst Kaulquappen“.\nLesen die Forscherfrage gemeinsam.",
+    "medien": [
+     {
+      "typ": "thema",
+      "ref": "sachunterricht/teich-see?abschnitt=bilder",
+      "name": "Foto „Grasfrösche am Laichplatz“ (Bilder zum Thema Teich und See)"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel mit der Forscherfrage"
+     }
+    ],
+    "kommentar": "Viele Kinder haben Kaulquappen schon gesehen. Ihre Vermutungen machen sichtbar, ob sie eine Verwandlung oder nur ein Wachsen erwarten."
+   },
+   {
+    "phase": "Erarbeitung",
+    "min": 18,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Textarbeit",
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Teilt Blatt A oder Blatt B passend aus und liest den Infotext gemeinsam an.\nGeht herum und fragt: „Welche Beine wachsen zuerst?“ und „Womit atmet die Kaulquappe?“\nGibt schnellen Paaren die Frage, warum der Frosch Wasser und Land braucht.",
+    "kinder": "Lesen den Infotext und markieren die Wörter Kiemen, Lunge und Beine.\nOrdnen die Stationen und füllen die Tabelle aus.\nVergleichen mit dem Nachbarkind und verbessern.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die Kinder holen die Reihenfolge selbst aus dem Text. Der Vergleich zeigt, dass sich nicht nur die Größe ändert, sondern Körper und Lebensweise.",
+    "auftrag": [
+     "15 Minuten",
+     "Lies den Text, ordne die Stationen und vergleiche Kaulquappe und Frosch.",
+     "Allein, dann mit dem Nachbarkind",
+     "Infotext, Wortspeicher, Blatt A mit Nummernliste",
+     "Fertig, wenn Stationen und Tabelle vollständig sind.",
+     "Vergleiche mit dem Nachbarkind.",
+     "Blatt „Vom Laich zum Frosch“"
+    ]
+   },
+   {
+    "phase": "Spiel",
+    "min": 11,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Lernspiel",
+     "Rollenspiel"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Erklärt das Froschhüpfen: Jede Ansage bekommt eine Bewegung. Laich heißt eingerollt hocken, Kaulquappe heißt mit den Händen als Schwanz wedeln, bei Hinterbeinen mit den Beinen strampeln, bei Vorderbeinen die Arme nach vorn strecken, Jungfrosch macht einen kleinen Hüpfer an Land, Frosch hockt breit da und quakt.\nRuft die Stationen zuerst in der richtigen Reihenfolge, dann mit Fehlern, die die Kinder bemerken sollen.",
+    "kinder": "Stellen die Stationen nacheinander dar.\nRufen „Stopp“, wenn die Reihenfolge nicht stimmt, und nennen die richtige Station.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "freie Fläche"
+     },
+     {
+      "typ": "frei",
+      "name": "Bildkarten oder Wortkarten der sechs Stationen"
+     }
+    ],
+    "kommentar": "Das Spiel festigt die Reihenfolge ohne Schreiben und gibt nach dem Arbeiten am Platz Bewegung. Die eingebauten Fehler verlangen genaues Zuhören."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Liest die Forscherfrage vor und fragt: „Was weißt du jetzt, was du vorher vermutet hast?“\nFragt: „Warum lassen wir Laich im Teich?“ und ergänzt: Alle heimischen Amphibien sind geschützt.\nLässt mit dem Daumen einschätzen: „Ich kann erklären, wie aus der Kaulquappe ein Frosch wird.“",
+    "kinder": "Antworten in einem Satz und vergleichen mit der ersten Vermutung.\nNennen einen Grund wie „Die Tiere brauchen den Teich zum Wachsen“ und zeigen den Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel mit den Vermutungen vom Anfang"
+     }
+    ],
+    "kommentar": "Der Vergleich mit den Vermutungen macht das Neue bewusst. Der Schutz wird aus der Lebensweise begründet."
+   }
+  ],
+  "material": "Für die Klasse: Foto „Grasfrösche am Laichplatz“ aus dem Thema Teich und See, Tafel mit Zeichnung eines Laichballens, freie Fläche, Wortkarten oder Bildkarten der sechs Stationen, Timer\nFür jedes Kind: Blatt A (Stationen in einer Liste nummerieren) oder Blatt B (Kreislauf beschriften)\nKein Laich und keine Kaulquappen aus der Natur entnehmen.",
+  "notizen": "Didaktischer Schwerpunkt\n– Im Mittelpunkt steht die Verwandlung: Aus einem Wassertier mit Kiemen und Schwanz wird ein Tier mit Lunge und Beinen, das an Land leben kann.\n– Kröten, Molche und Salamander bleiben für Folgestunden.\n\nDifferenzierung\n– Basis (Blatt A): Stationen in einer Liste nummerieren, Wörter zum Einsetzen in der Tabelle, Partnerkind als Vorbild im Spiel.\n– Erweitert (Blatt B): Kreislauf selbst beschriften, Begründung zu Wasser und Land, eigene Ansagen im Spiel.\n– Sprache: Laich, Kaulquappe, Kiemen und Lunge werden mit Tafelzeichnung und Bewegung eingeführt.\n\nWenn die Zeit knapp wird\n– Das Spiel wird auf eine Runde gekürzt, die Frage nach Wasser und Land wandert in die Reflexion.",
+  "sachanalyse": "Vom Laich zum Frosch\n– Aus den Eiern im Wasser schlüpft die Kaulquappe mit Kiemen und Schwanz, sie lebt im Wasser [[anlkaul]]\n– Zuerst wachsen die Hinterbeine, dann die Vorderbeine [[anlkaul]]\n– Der Jungfrosch atmet mit der Lunge und geht an Land [[anlkaul]]\n– Beim Grasfrosch schlüpfen die Kaulquappen nach 3 bis 4 Wochen aus bis zu 4000 Eiern, nach weiteren 2 bis 3 Monaten werden kleine Frösche daraus [[tpw 126–127]]\n– Die meisten Amphibien verbringen die erste Lebensphase im Wasser [[gwf 89]]\nLaich bei verschiedenen Amphibien\n– Grasfrösche legen Laichballen mit 1000 bis 4000 Eiern [[tpw 126–129]]\n– Erdkröten legen mehrere 1000 Eier in meterlangen Schnüren an Wasserpflanzen [[tpw 124–127]]\n– Molche wickeln jedes Ei einzeln in Unterwasserpflanzen ein [[tpw 122–123]]\nSchutz\n– Alle heimischen Amphibien stehen unter Naturschutz [[tpw 48]] [[tpw 120–129]]\n– Viele Arten leben nur zur Laichzeit am Wasser und den Rest des Jahres an Land [[tpw 48]] [[tpw 120–129]]\n– Laich wird nie aus der Natur entnommen [[gwf 89]]",
+  "lernvoraussetzungen": "Frösche und manchmal auch Kaulquappen sind den meisten Kindern bekannt. Dass Kaulquappen Kiemen haben und sich zu Fröschen umwandeln, ist vielen nicht klar. Einen kurzen Sachtext zu lesen und Stationen zu ordnen ist in dieser Klasse bekannt, braucht aber bei einigen Unterstützung.",
+  "lv": {
+   "vw": [
+    {
+     "t": "eine Vermutung zu einem Bild äußern",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "einen kurzen Sachtext sinnentnehmend lesen",
+     "kb": "methode",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "Stationen in eine Reihenfolge bringen",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "bei einem Bewegungsspiel auf Ansagen achten",
+     "kb": "selbst",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Kaulquappen sind kleine Fische."
+    },
+    {
+     "t": "Aus dem Ei schlüpft gleich ein kleiner Frosch."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Blatt A mit Nummern und Wörtern zum Einsetzen für Kinder, die Unterstützung brauchen",
+     "art": "diff"
+    },
+    {
+     "t": "Blatt B mit offenem Kreislauf und Begründungsfrage für sichere Leserinnen und Leser",
+     "art": "diff"
+    },
+    {
+     "t": "Fachwörter Laich, Kaulquappe, Kiemen und Lunge an der Tafel mit Skizze sammeln",
+     "art": "sprache"
+    },
+    {
+     "t": "Fläche für das Spiel freiräumen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann anhand einer Zeichnung vom Froschlaich mit eigenen Worten eine Vermutung zur Entwicklung der Eier formulieren.",
+   "Der Schüler kann mit Hilfe des Infotextes in der richtigen Reihenfolge die Stationen vom Laich zum Frosch ordnen.",
+   "Der Schüler kann mit Hilfe einer Vergleichstabelle sachlich richtig die Lebensweise von Kaulquappe und Frosch vergleichen.",
+   "Der Schüler kann im Bewegungsspiel passend zur Ansage die Verwandlung der Kaulquappe darstellen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Vom Laich zum Frosch (Blatt A)",
+   "s": {
+    "titel": "Vom Laich zum Frosch (A)",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "titel": "So wird aus dem Laich ein Frosch",
+     "text": "Aus dem Laich schlüpfen Kaulquappen. Sie haben Kiemen und einen Schwanz und leben im Wasser.\nZuerst wachsen die Hinterbeine, dann die Vorderbeine.\nDer Jungfrosch atmet mit der Lunge und geht an Land.",
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Nummeriere die Stationen von 1 bis 6. Beginne beim Laich.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Station",
+       "Nummer"
+      ],
+      [
+       "Kaulquappe mit Hinterbeinen",
+       "[3]"
+      ],
+      [
+       "Laich",
+       "[1]"
+      ],
+      [
+       "Frosch",
+       "[6]"
+      ],
+      [
+       "Kaulquappe",
+       "[2]"
+      ],
+      [
+       "Jungfrosch",
+       "[5]"
+      ],
+      [
+       "Kaulquappe mit Hinter- und Vorderbeinen",
+       "[4]"
+      ]
+     ],
+     "zl": 7,
+     "sp": 2,
+     "kopf": true,
+     "zh": 9,
+     "align": "links",
+     "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "titel": "Wortspeicher",
+     "text": "Kiemen · Lunge · Schwanz · Beinen · im Wasser · oft an Land",
+     "stil": "strich",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Vergleiche Kaulquappe und Frosch. Schreibe die Wörter in die Tabelle.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "",
+       "Kaulquappe",
+       "Frosch"
+      ],
+      [
+       "atmet mit",
+       "[Kiemen]",
+       "[Lunge]"
+      ],
+      [
+       "bewegt sich mit",
+       "[Schwanz]",
+       "[Beinen]"
+      ],
+      [
+       "lebt",
+       "[im Wasser]",
+       "[oft an Land]"
+      ]
+     ],
+     "zl": 4,
+     "sp": 3,
+     "kopf": true,
+     "zh": 10,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Vom Laich zum Frosch (Blatt B)",
+   "s": {
+    "titel": "Vom Laich zum Frosch (B)",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "titel": "So wird aus dem Laich ein Frosch",
+     "text": "Aus dem Laich schlüpfen Kaulquappen. Sie haben Kiemen und einen Schwanz und leben im Wasser.\nZuerst wachsen die Hinterbeine, dann die Vorderbeine.\nDer Jungfrosch atmet mit der Lunge und geht an Land.",
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Schreibe die Stationen in die Kästchen. Beginne beim Laich.",
+     "vorlage": "frosch",
+     "modus": "beschriften",
+     "wortspeicher": true,
+     "mitte": true,
+     "farbig": true,
+     "farbe": "salbei",
+     "mix": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "lin": "4",
+     "typ": "kreislauf",
+     "titelText": "Vom Laich zum Frosch"
+    },
+    {
+     "anw": "Vergleiche Kaulquappe und Frosch. Fülle die Tabelle aus.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "",
+       "Kaulquappe",
+       "Frosch"
+      ],
+      [
+       "atmet mit",
+       "[Kiemen]",
+       "[Lunge]"
+      ],
+      [
+       "bewegt sich mit",
+       "[Schwanz]",
+       "[Beinen]"
+      ],
+      [
+       "lebt",
+       "[im Wasser]",
+       "[oft an Land]"
+      ]
+     ],
+     "zl": 4,
+     "sp": 3,
+     "kopf": true,
+     "zh": 10,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "anw": "Warum braucht der Grasfrosch Wasser und Land? Begründe.",
+     "loesung": "Im Wasser legt er seine Eier und die Kaulquappen wachsen dort. Als Frosch atmet er mit der Lunge und lebt oft an Land.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

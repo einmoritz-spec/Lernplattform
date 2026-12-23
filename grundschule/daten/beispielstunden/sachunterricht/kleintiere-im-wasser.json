@@ -1,0 +1,552 @@
+{
+ "thema": "sachunterricht/kleintiere-im-wasser",
+ "titel": "Schnorchel, Glocke, Kiemen: Wie kommen Tiere im Wasser an Luft?",
+ "kurz": "In Expertengruppen erforschen die Kinder vier Atemtricks, bauen Modelle und ordnen: Wer muss nach oben, wer kann unten bleiben?",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Beziehungen zwischen Lebewesen und ihrem Lebensraum Gewässer beschreiben",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th15-s-6",
+    "t": "Beziehungen zwischen Lebewesen im Lebensraum Gewässer beschreiben"
+   }
+  },
+  "kinderziel": "Heute finden wir heraus, wie Tiere im Wasser an Luft kommen.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Beispiel des Gelbrandkäfers",
+     "mass": "mit eigenen Worten",
+     "inhalt": "eine Vermutung zum Luftholen unter Wasser",
+     "op": "äußern"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Ich vermute, dass …“",
+     "erw": "mit einer Begründung, warum ein Fisch anders atmet als der Käfer"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Hilfe der Forscherkarte und eines Knetmodells",
+     "mass": "sachlich richtig",
+     "inhalt": "die Atemweise eines Wassertieres",
+     "op": "erklären"
+    },
+    "th": [
+     "sach",
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit Bild, Satzanfang „Mein Tier bekommt Luft, indem …“ und Vorlesehilfe",
+     "erw": "mit der Zusatzfrage, was eine Schicht auf dem Wasser bewirken würde"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "anhand der Tabelle",
+     "mass": "richtig",
+     "inhalt": "vier Wassertiere danach",
+     "op": "ordnen",
+     "nach": "ob sie zum Atmen an die Oberfläche müssen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Wörterspeicher und dem Ja-oder-Nein in der letzten Spalte",
+     "erw": "mit einem Vergleich von zwei Tieren nach Gemeinsamkeit und Unterschied"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an einem Beispiel",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum ein Tier unter Wasser bleiben kann"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Sie kann unten bleiben, weil …“",
+     "erw": "mit der Übertragung auf Tellerschnecke und Flussnapfschnecke"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zeigt das Foto vom Gelbrandkäfer unter Wasser und sagt nur: „Dieser Käfer lebt im Teich. Er ist kein Fisch.“\nLässt alle kurz die Luft anhalten und fragt dann: „Ihr könnt nicht lange. Wie macht es der Käfer?“\nSammelt Vermutungen an der Tafel und schreibt die Forscherfrage dazu: Wie bekommen Tiere im Wasser Luft?",
+    "kinder": "Halten kurz die Luft an und beschreiben, was sie spüren.\nVermuten, zum Beispiel „Er hat Kiemen wie ein Fisch“ oder „Er taucht auf“.\nLesen die Forscherfrage.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Foto Gelbrandkäfer (Forscherkarte Gruppe 1, groß gezeigt)"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel mit der Forscherfrage"
+     }
+    ],
+    "kommentar": "Das Luftanhalten macht das Problem am eigenen Körper spürbar. Die Vermutung „alle haben Kiemen“ darf stehen bleiben, denn die Gruppen prüfen sie gleich."
+   },
+   {
+    "phase": "Erarbeitung",
+    "min": 25,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Gruppenpuzzle",
+     "Textarbeit",
+     "Erkunden"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Bildet vier Expertengruppen und gibt jeder ihre Forscherkarte und Material für das Modell.\nSagt: „Lest die Karte, baut jeder ein kleines Modell und übt einen Erklärsatz. Jedes Kind muss ihn später allein sagen können.“\nGeht herum, liest bei Bedarf vor und fragt: „Wo ist in eurem Modell die Luft?“\nGibt schnellen Gruppen den Zusatz: „Was würde passieren, wenn eine dicke Schicht auf dem Wasser läge?“",
+    "kinder": "Lesen die Forscherkarte, klären unbekannte Wörter und bauen mit Knete, Halm, Becher oder Papierstreifen ihr Modell.\nÜben den Erklärsatz: „Mein Tier bekommt Luft, indem …“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe: Knete, Schüssel mit Wasser, Handtuch"
+     },
+     {
+      "typ": "frei",
+      "name": "Gruppe 2: Trinkhalme; Gruppe 3: durchsichtiger Becher; Gruppe 4: Papierstreifen"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Jede Gruppe wird für genau eine Atemweise verantwortlich. Das Modell zwingt dazu, das Gelesene räumlich zu klären: Wo ist das Wasser, wo ist die Luft?",
+    "auftrag": [
+     "25 Minuten",
+     "Lest eure Forscherkarte, baut jeder ein Modell und übt einen Erklärsatz.",
+     "In der Expertengruppe",
+     "Bild auf der Karte, Satzanfang „Mein Tier bekommt Luft, indem …“",
+     "Fertig, wenn jedes Kind den Satz am Modell sagen kann.",
+     "Sagt euch den Satz in der Gruppe reihum vor.",
+     "Forscherkarte und Modell"
+    ]
+   },
+   {
+    "phase": "Bewegungspause",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [],
+    "lehrer": "Nennt Tiere und Bewegungen: „Wasserläufer: ruckartig auf der Stelle. Käfer: nach oben schwimmen und Luft holen.“",
+    "kinder": "Ahmen die Bewegungen nach und holen dabei tief Luft.",
+    "medien": [],
+    "kommentar": "Die Pause nimmt das Thema auf und hält das Bild vom Auftauchen wach."
+   },
+   {
+    "phase": "Vertiefung",
+    "min": 22,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Gruppenpuzzle",
+     "Präsentation"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Mischt die Gruppen so, dass in jeder neuen Gruppe alle vier Tiere vertreten sind. Jedes Kind nimmt sein Modell mit.\nSagt: „Erklärt euer Tier. Die anderen tragen es in die Tabelle ein.“\nHört zu und lässt nachfragen: „Muss dein Tier dafür nach oben?“",
+    "kinder": "Erklären reihum am Modell und tragen die anderen Tiere in die Tabelle ein.\nEntscheiden bei jedem Tier gemeinsam: Holt es Luft von oben, ja oder nein?",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "die vier Modelle"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "In der neuen Gruppe ist jedes Kind die einzige Person, die über sein Tier Bescheid weiß. Die Spalte „von oben“ führt schon zur Ordnung, um die es in der Sicherung geht.",
+    "auftrag": [
+     "22 Minuten",
+     "Erklärt euer Tier und füllt die Tabelle aus.",
+     "In der gemischten Gruppe",
+     "Modelle, Wörterspeicher unter der Tabelle",
+     "Fertig, wenn alle vier Zeilen ausgefüllt sind.",
+     "Vergleicht in der Gruppe und dann mit der Tabelle an der Tafel.",
+     "Tabelle „Muss das Tier nach oben?“"
+    ]
+   },
+   {
+    "phase": "Sicherung",
+    "min": 20,
+    "soz": [
+     "kl",
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Tafelbild entwickeln",
+     "Aufgaben bearbeiten",
+     "Selbstkontrolle"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Zeichnet eine Wasserlinie an die Tafel und fragt: „Wohin gehört jedes Tier: Holt es Luft oben oder atmet es unter Wasser?“\nLässt Bildkarten anheften und begründen.\nKommt auf die Vermutung vom Anfang zurück: „Haben alle Wassertiere Kiemen?“\nStellt die Sternaufgaben vor und lässt wählen.",
+    "kinder": "Heften die Tiere über oder unter die Wasserlinie und begründen.\nPrüfen ihre Vermutung: „Nein, viele holen Luft von oben.“\nBearbeiten eine oder mehrere Sternaufgaben und vergleichen mit der Lösungskarte.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel mit Wasserlinie und vier Bildkarten"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "Lösungskarte am Lehrertisch"
+     }
+    ],
+    "kommentar": "Die Wasserlinie ordnet die vier Einzelfälle nach einem Merkmal. Die Ausgangsvermutung wird ausdrücklich überprüft, damit sie nicht neben dem neuen Wissen stehen bleibt.",
+    "auftrag": [
+     "10 Minuten nach dem Tafelbild",
+     "Löse mindestens eine Sternaufgabe.",
+     "Allein",
+     "Tabelle und Modelle",
+     "Fertig, wenn eine Aufgabe in ganzen Sätzen beantwortet ist.",
+     "Vergleiche mit der Lösungskarte.",
+     "Sternaufgaben auf dem Blatt"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Zeigt noch einmal das Foto vom Gelbrandkäfer: „Was antwortest du jetzt?“\nFragt: „Welche Lösung aus dem Teich hat dich am meisten überrascht?“\nLässt mit dem Daumen einschätzen: „Ich kann erklären, wie ein Tier im Wasser Luft bekommt.“",
+    "kinder": "Antworten in einem Satz, nennen ihr Überraschungstier und schätzen sich ein.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Foto Gelbrandkäfer"
+     }
+    ],
+    "kommentar": "Die Ausgangsfrage schließt den Bogen. Die Daumenprobe zeigt, wer beim nächsten Mal am Modell nacharbeiten sollte."
+   }
+  ],
+  "material": "Forscherkarten (Blatt 1) und Tabelle (Blatt 2) im Klassensatz\nJe Tisch eine Schüssel mit Wasser und ein Handtuch (auch für die gemischten Gruppen), Knete für jedes Kind\nJe Kind in Gruppe 2 ein Trinkhalm, in Gruppe 3 ein durchsichtiger Becher, in Gruppe 4 Papierstreifen und Schere\nFür die Lehrkraft: großes Foto vom Gelbrandkäfer, vier Bildkarten zum Anheften (Ausdrucke der Fotos aus Blatt 1), Lösungskarte (Lösung von Blatt 2)",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine Frage trägt die Stunde: Muss das Tier zum Atmen nach oben? Daran werden vier Atemweisen geordnet. Artennamen sind nur Mittel dazu.\n– Die Modelle zeigen nur, wo Luft und Wasser sind. Sie erklären nicht, wie Kiemen oder Haut Sauerstoff aufnehmen, das bleibt offen.\n\nDifferenzierung\n– Expertenkarten nach Lesestärke verteilen: Gruppe 1 und 2 sind kürzer und anschaulicher, Gruppe 3 und 4 verlangen mehr.\n– Basis: Vorlesehilfe, Satzanfang, Wörterspeicher und die erste Sternaufgabe.\n– Erweitert: Vergleich zweier Tiere und Übertragung auf die beiden Schnecken.\n\nSicherheit\n– Keine lebenden Tiere in den Unterricht holen. Trinkhalme gehören nur ins Modell, niemand trinkt oder bläst hinein.\n– Verschüttetes Wasser sofort aufwischen.\n\nWenn die Zeit knapp wird\n– Die Sternaufgaben werden zum Einstieg der nächsten Stunde. Das Tafelbild mit der Wasserlinie bleibt in jedem Fall.",
+  "sachanalyse": "Atmen unter Wasser\n– Wasserbewohner holen Sauerstoff sehr verschieden; viele Wasserinsekten durchstoßen regelmäßig die Wasserhaut, um den Luftvorrat zu erneuern [[tpw 15]]\n– Gelbrandkäfer und seine Larve hängen sich mit dem Hinterende an die Oberfläche, um Luft zu holen [[tpw 210–241]]\n– Stabwanze und Wasserskorpion haben am Hinterleib ein Atemrohr [[tpw 210–241]]\n– Die Wasserspinne holt Luft von der Oberfläche und baut mit Netzen luftgefüllte Taucherglocken, sie ist dabei silbrig umhüllt [[tpw 210–241]]\n– Eintagsfliegenlarven haben 7 Paar Kiemenblättchen am Rücken des Hinterleibs [[tpw 210–241]]\n– Lungenschnecken wie die Gemeine Tellerschnecke müssen regelmäßig an die Wasseroberfläche kommen [[tpw 170–173]]\n– Die Flussnapfschnecke atmet nur über die Haut [[tpw 170–173]]\nDie Wasseroberfläche\n– Die Oberflächenspannung bildet eine dünne, elastische Haut, die Wasserläufer trägt und Mückenlarven hält [[tpw 7]]\n– Steinfliegenlarven der Gattung Isoperla kommen laut Buch nur in sauberen, sauerstoffreichen Fließgewässern vor [[tpw 222–223]]\nBeobachten und schützen\n– Tiere mit Sieb oder Kescher in eine flache weiße Schale mit Wasser setzen, kurz im Schatten beobachten und am Fangort freilassen [[tpw 47–49]]\n– Alle heimischen Libellenarten stehen unter Naturschutz [[tpw 48]]\n– Rückenschwimmer, Schwimmwanze und Wasserskorpion können stechen [[tpw 224–227]]",
+  "lernvoraussetzungen": "Die Kinder kennen den Teich als Lebensraum aus dem Alltag und wissen, dass Menschen unter Wasser nicht lange die Luft anhalten können. Viele nehmen an, dass alle Wassertiere wie Fische mit Kiemen atmen. Die Methode Gruppenpuzzle sollte schon einmal angeleitet worden sein.",
+  "lv": {
+   "vw": [
+    {
+     "t": "einen kurzen Sachtext lesen und Wichtiges wiedergeben",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "in der Gruppe Aufgaben absprechen und abwechselnd erklären",
+     "kb": "selbst",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "Angaben in eine Tabelle eintragen",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Alle Wassertiere atmen mit Kiemen."
+    },
+    {
+     "t": "Wasserläufer und Rückenschwimmer sind Käfer oder Spinnen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Forscherkarten mit Foto, Vorlesehilfe und Satzanfang anbieten",
+     "art": "diff"
+    },
+    {
+     "t": "Sternaufgaben mit Schneckenvergleich für schnelle Kinder bereitlegen",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter Atemrohr, Taucherglocke, Kiemenblättchen mit Bild an die Tafel hängen",
+     "art": "sprache"
+    },
+    {
+     "t": "Wasserschüsseln, Knete und Handtücher vor der Stunde auf die Gruppentische stellen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann am Beispiel des Gelbrandkäfers mit eigenen Worten eine Vermutung zum Luftholen unter Wasser äußern.",
+   "Der Schüler kann mit Hilfe der Forscherkarte und eines Knetmodells sachlich richtig die Atemweise eines Wassertieres erklären.",
+   "Der Schüler kann anhand der Tabelle richtig vier Wassertiere danach ordnen, ob sie zum Atmen an die Oberfläche müssen.",
+   "Der Schüler kann an einem Beispiel mit eigenen Worten begründen, warum ein Tier unter Wasser bleiben kann."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Forscherkarten: Vier Atemtricks",
+   "s": {
+    "titel": "Forscherkarten",
+    "groesse": 13
+   },
+   "bs": [
+    {
+     "text": "Gruppe 1: Der Gelbrandkäfer",
+     "stufe": "2",
+     "align": "links",
+     "typ": "ueberschrift"
+    },
+    {
+     "src": "bilder/sachunterricht/tpw/wirbellose/gelbrandkaefer.webp",
+     "ratio": 0.736,
+     "breite": 36,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
+    },
+    {
+     "titel": "Das steht im Forscherbuch",
+     "text": "Der Gelbrandkäfer braucht einen Vorrat an Luft. Ist der Vorrat verbraucht, muss er nach oben. Er hängt sich mit dem **Hinterende** an die Wasseroberfläche und holt neue Luft. Seine Larve macht es genauso.\n\n**Baut ein Modell:** Knete, eine Schüssel mit Wasser. Zeigt, welches Ende nach oben zeigt.",
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "text": "Gruppe 2: Die Stabwanze",
+     "stufe": "2",
+     "align": "links",
+     "typ": "ueberschrift"
+    },
+    {
+     "src": "bilder/sachunterricht/tpw/wirbellose/stabwanze.webp",
+     "ratio": 1.418,
+     "breite": 17,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
+    },
+    {
+     "titel": "Das steht im Forscherbuch",
+     "text": "Die Stabwanze hat am Hinterleib ein **Atemrohr**. Es ist wie ein Schnorchel. So bekommt sie Luft, auch wenn ihr Körper im Wasser ist.\n\n**Baut ein Modell:** Knete, ein Trinkhalm, eine Schüssel mit Wasser. Wo muss die Spitze des Halms sein?",
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "typ": "umbruch"
+    },
+    {
+     "text": "Gruppe 3: Die Wasserspinne",
+     "stufe": "2",
+     "align": "links",
+     "typ": "ueberschrift"
+    },
+    {
+     "src": "bilder/sachunterricht/tpw/wirbellose/wasserspinne.webp",
+     "ratio": 1.164,
+     "breite": 22,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
+    },
+    {
+     "titel": "Das steht im Forscherbuch",
+     "text": "Die Wasserspinne holt Luft von der Wasseroberfläche. Unter Wasser spinnt sie ein Netz und füllt es mit Luft. Das ist ihre **Taucherglocke**. Im Wasser glänzt ihre Lufthülle silbrig.\n\n**Baut ein Modell:** Ein Becher, ein Stück Knete, eine Schüssel mit Wasser. Klebt die Knet-Spinne innen an den Becherboden. Drückt den Becher mit der Öffnung nach unten ins Wasser.",
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "text": "Gruppe 4: Die Larve der Eintagsfliege",
+     "stufe": "2",
+     "align": "links",
+     "typ": "ueberschrift"
+    },
+    {
+     "src": "bilder/schulgarten/teich/eintagsfliegenlarven.webp",
+     "ratio": 2.18,
+     "breite": 9,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
+    },
+    {
+     "titel": "Das steht im Forscherbuch",
+     "text": "Die Larve der Eintagsfliege hat am Hinterleib **Kiemenblättchen**, sieben Paare. Mit solchen Kiemen atmet sie unter Wasser. Zum Atmen muss sie nicht nach oben.\n\n**Baut ein Modell:** Knete und kleine Papierstreifen. Wo sitzen die Kiemen?",
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Muss das Tier nach oben?",
+   "s": {
+    "titel": "Muss das Tier nach oben?",
+    "groesse": 14,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "zellen": [
+      [
+       "Tier",
+       "So bekommt es Luft oder Sauerstoff",
+       "Holt es Luft von oben?"
+      ],
+      [
+       "Gelbrandkäfer",
+       "[Luftvorrat von oben]",
+       "[ja]"
+      ],
+      [
+       "Stabwanze",
+       "[Atemrohr]",
+       "[ja]"
+      ],
+      [
+       "Wasserspinne",
+       "[Taucherglocke]",
+       "[ja]"
+      ],
+      [
+       "Larve der Eintagsfliege",
+       "[Kiemenblättchen]",
+       "[nein]"
+      ]
+     ],
+     "zl": 5,
+     "sp": 3,
+     "kopf": true,
+     "zh": 12,
+     "align": "links",
+     "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "blau",
+     "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "titel": "Wörterspeicher",
+     "text": "Atemrohr · Kiemenblättchen · Luftvorrat von oben · Taucherglocke",
+     "stil": "tipp",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Die Larve der Eintagsfliege bleibt unten. Warum kann sie das? Schreibe: Sie kann unten bleiben, weil …",
+     "loesung": "Sie kann unten bleiben, weil sie mit Kiemenblättchen unter Wasser atmet.",
+     "niveau": 1,
+     "z": 1,
+     "lin": "4",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Vergleiche Stabwanze und Gelbrandkäfer. Was ist gleich? Was ist verschieden?",
+     "loesung": "Gleich: Beide holen Luft von oben. Verschieden: Die Stabwanze nimmt ein Atemrohr, der Käfer hängt sich mit dem Hinterende an die Oberfläche.",
+     "niveau": 2,
+     "z": 2,
+     "lin": "4",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Zwei Schnecken: Die Tellerschnecke hat eine Lunge und kommt regelmäßig nach oben. Die Flussnapfschnecke atmet nur über die Haut. Welche passt zur Larve der Eintagsfliege? Begründe.",
+     "loesung": "Die Flussnapfschnecke, denn auch sie muss zum Atmen nicht nach oben.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "4",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

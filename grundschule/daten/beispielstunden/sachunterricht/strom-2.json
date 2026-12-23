@@ -1,0 +1,383 @@
+{
+ "thema": "sachunterricht/strom",
+ "titel": "Richtig verbunden? Wir bauen ein Quizbrett mit Leuchtantwort",
+ "kurz": "Die Kinder bauen ein Prüfgerät, testen Stoffe und verstecken Leitungen hinter Pappe, sodass nur bei der richtigen Antwort ein Lämpchen leuchtet.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Übung",
+ "plan": {
+  "grobziel": "gemeinsam eine technische Lösung mit verdeckten Leitungen entwickeln, bauen und auf Fehler prüfen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode",
+    "selbst",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th26-s-11",
+    "t": "kooperativ Lösungen für technische Problemstellungen entwickeln und Aufgaben sinnvoll verteilen (DB),"
+   }
+  },
+  "kinderziel": "Heute bauen wir ein Quizbrett, das mit einem Lämpchen die richtige Antwort verrät.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "zu zweit mit Flachbatterie, Lämpchen in der Fassung und drei Kabeln",
+     "mass": "funktionstüchtig",
+     "inhalt": "ein Prüfgerät",
+     "op": "bauen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Bauplan an der Tafel und farbigen Punkten an den Anschlüssen",
+     "erw": "nach einem kurzen Blick auf den Bauplan selbstständig und mit einer Zeichnung dazu"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit dem Prüfgerät",
+     "mass": "nach eigener Vermutung und Probe",
+     "inhalt": "vier Gegenstände in Leiter und Nichtleiter",
+     "op": "einteilen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den Bildfeldern „leuchtet“ und „bleibt dunkel“ zum Ablegen",
+     "erw": "mit je einem weiteren eigenen Gegenstand und dem Stoff, aus dem er besteht"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in Partnerarbeit auf einer Pappe",
+     "mass": "fehlerfrei verdrahtet",
+     "inhalt": "ein Quizbrett mit verdeckten Leitungen",
+     "op": "bauen"
+    },
+    "th": [
+     "methode",
+     "selbst",
+     "sozial"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit drei Frage-Antwort-Paaren, vorgestochenen Löchern und fertigen Drähten",
+     "erw": "mit fünf Paaren, zwei sich kreuzenden Alustreifen mit Papier dazwischen und einem Schaltplan"
+    },
+    "quelle": {
+     "id": "th26-s-11",
+     "t": "kooperativ Lösungen für technische Problemstellungen entwickeln und Aufgaben sinnvoll verteilen (DB),"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am eigenen oder an einem fremden Brett",
+     "mass": "mit den Wörtern „Stromkreis“, „geschlossen“ und „Leiter“",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum das Lämpchen nur bei der richtigen Antwort leuchtet"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Das Lämpchen leuchtet, weil …“",
+     "erw": "mit der Erklärung eines Fehlers, bei dem das Lämpchen an der falschen Stelle leuchtet"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Das geheimnisvolle Brett",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Zeigt das fertige Brett nur von vorn. Hält eine Prüfspitze an die Frage „Womit experimentieren wir?“, die andere an eine falsche, dann an die richtige Antwort.\nFragt: „Woher weiß das Brett die Antwort? Was steckt auf der Rückseite?“\nSammelt Vermutungen, dreht das Brett noch nicht um und kündigt an: „Heute baut jedes Paar ein eigenes.“\nWiederholt die Regeln: nur Batterien, nie die Steckdose, die Pole nie direkt verbinden.",
+    "kinder": "Beobachten, wann das Lämpchen leuchtet.\nVermuten: „Hinten ist ein Draht.“ „Nur die richtigen sind verbunden.“\nSchreiben oder sagen ihre Vermutung.\nSprechen die Regeln nach und erklären, warum: Es wird heiß, die Steckdose ist gefährlich.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "fertiges Musterbrett, Prüfgerät"
+     }
+    ],
+    "kommentar": "Das Brett stellt eine echte technische Frage. Die Vermutung zur Rückseite ist der Bauplan im Kopf, den die Kinder am Ende überprüfen."
+   },
+   {
+    "phase": "Prüfgerät bauen und testen",
+    "min": 18,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Zeichnet den Bauplan an (Notizen). Gibt je Paar Batterie, Lämpchen mit Fassung, drei Kabel.\nFragt: „Wie prüft ihr, ob euer Gerät in Ordnung ist?“\nGibt Büroklammer, Alustreifen, Holzstäbchen, Kunststofflöffel aus: „Erst vermuten, dann prüfen.“\nSichert an der Tafel in zwei Spalten: Leiter und Nichtleiter. Fragt: „Aus welchem Stoff sind die Leiter?“",
+    "kinder": "Ein Kind steckt die Kabel an Batterie und Fassung, das andere prüft mit dem Bauplan, dann wechseln sie beim Testen.\nHalten die beiden freien Kabelenden aneinander: Das Lämpchen muss leuchten.\nLegen jeden Gegenstand zwischen die Prüfspitzen und sortieren ihn auf „leuchtet“ oder „bleibt dunkel“. Schnelle Paare prüfen eigene Dinge aus dem Mäppchen.\nNennen: „Metall leitet. Holz und Kunststoff leiten nicht.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Paar: Batterie, Lämpchen in Fassung, 3 Kabel, 4 Prüfgegenstände"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Mit dem Prüfgerät haben die Kinder das Werkzeug, mit dem sie später selbst Fehler finden. Wer weiß, welche Stoffe leiten, kann begründen, woraus die Verbindungen auf der Rückseite sein müssen.",
+    "auftrag": [
+     "18 Minuten",
+     "Baut das Prüfgerät und prüft vier Gegenstände.",
+     "Zu zweit, abwechselnd bauen und prüfen",
+     "Bauplan an der Tafel, farbige Punkte",
+     "Fertig, wenn alle vier Gegenstände sortiert sind.",
+     "Prüfspitzen aneinanderhalten: Es muss leuchten.",
+     "Prüfgerät und zwei Stapel"
+    ]
+   },
+   {
+    "phase": "Werkstatt: Unser Quizbrett",
+    "min": 32,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Lernwerkstatt"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Fragt: „Wie verbindet ihr Frage und richtige Antwort, ohne dass die anderen sich berühren?“\nZeigt einmal: Klammer durchstecken, abisoliertes Drahtende um ein Beinchen wickeln, Beinchen flach biegen, abkleben.\nVerteilt Pappe, Klammern, Drähte und Textstreifen je nach Stufe.\nFragt beim Herumgehen: „Welche Klammer gehört zu welcher? Fahrt den Weg mit dem Finger ab.“",
+    "kinder": "Schlagen vor: „Mit Draht, der außen aus Kunststoff ist.“\nSchauen zu.\nKleben die Fragen links untereinander, die Antworten rechts in anderer Reihenfolge. Ein Kind sticht und steckt, das andere verbindet hinten, dann wechseln sie je Verbindung.\nZeigen den Weg. Fertige Paare zeichnen einen Schaltplan der Rückseite und kleben eine Papierklappe darüber.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Pappen, Musterbeutelklammern, Drähte, Alustreifen, Papierstreifen, Textstreifen, Klebeband"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die Kinder planen und verbinden selbst. Die Rollen wechseln je Verbindung, damit beide die Rückseite verstehen. Die Stufen unterscheiden sich in Zahl und Art der Leitungen, nicht im Ziel.",
+    "auftrag": [
+     "32 Minuten",
+     "Baut ein Brett, bei dem nur die richtigen Paare verbunden sind.",
+     "Zu zweit mit Rollenwechsel",
+     "Musterbrett von hinten erst ab Minute 10, Bauschritte an der Tafel",
+     "Fertig, wenn alle Paare verbunden und abgeklebt sind.",
+     "Weiter mit der Fehlersuche",
+     "Quizbrett"
+    ]
+   },
+   {
+    "phase": "Fehlersuche",
+    "min": 8,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Selbstkontrolle"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Zeigt das Vorgehen: eine Prüfspitze auf Frage 1, die andere nacheinander auf alle Antworten. „Genau einmal darf es leuchten.“\nHilft mit Fragen statt selbst zu reparieren: „Leuchtet es gar nicht, wo ist der Kreis offen? Leuchtet es zweimal, was berührt sich?“",
+    "kinder": "Prüfen jede Frage mit allen Antworten, ein Kind tippt, das andere macht Striche. Bei Frage 2 wird getauscht.\nSuchen Fehler: erst das Prüfgerät testen, dann Wackelstellen, dann vertauschte oder sich berührende Leitungen. Fertige Paare helfen mit Fragen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Quizbretter, Prüfgeräte"
+     }
+    ],
+    "kommentar": "Ein Fehler ist hier kein Misserfolg, sondern zeigt, ob der Kreis offen ist oder an einer falschen Stelle geschlossen.",
+    "auftrag": [
+     "8 Minuten",
+     "Prüft jede Frage mit allen Antworten.",
+     "Zu zweit",
+     "Fehlerfragen an der Tafel",
+     "Fertig, wenn jede Frage genau einmal leuchtet.",
+     "Die Lämpchenprobe selbst",
+     "Geprüftes Brett"
+    ]
+   },
+   {
+    "phase": "Brett-Tausch",
+    "min": 16,
+    "soz": [
+     "pa"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Lernspiel",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Lässt die Bretter liegen. Jedes Paar nimmt sein Prüfgerät und rückt alle 4 Minuten zum nächsten Brett (vier Durchgänge).\nGibt die Regel: „Erst sagen, welche Antwort passt, dann prüfen.“\nFragt an den Tischen: „Warum leuchtet es jetzt? Zeigt den Weg des Stroms.“",
+    "kinder": "Lesen abwechselnd die Frage, das Partnerkind entscheidet, dann wird geprüft.\nMachen für jeden Treffer beim ersten Versuch einen Strich.\nErklären: „Die Klammern sind hinten verbunden, der Stromkreis ist geschlossen.“ Bei Störungen holen sie die Erbauer.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Bretter auf den Tischen, Prüfgeräte"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Das Spiel übt das Wissen über Strom und Sicherheit und verlangt zugleich, den Weg durch Lämpchen, Kabel und verdeckten Draht zu denken.",
+    "auftrag": [
+     "4 mal 4 Minuten",
+     "Spielt die fremden Bretter.",
+     "Zu zweit",
+     "Fragekarten auf dem Brett",
+     "Fertig, wenn alle Fragen eines Bretts gelöst sind.",
+     "Das Lämpchen",
+     "Striche für Treffer"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Zielscheibe"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Dreht das Musterbrett um: „Stimmt eure Vermutung vom Anfang?“\nZeigt eine Büroklammer und ein Holzstäbchen: „Womit könnte man die Rückseite verbinden?“\nFragt: „Wo gibt es in Geräten so etwas wie eine verdeckte Leitung?“\nZielscheibe an der Tafel: „Ich kann erklären, warum das Lämpchen leuchtet.“",
+    "kinder": "Vergleichen und erklären mit „geschlossen“ und „Leiter“.\nAntworten: „Mit Metall, weil es leitet. Holz geht nicht.“\nVermuten zum Beispiel Lampenkabel oder Ladekabel, außen Kunststoff, innen Metall.\nSetzen einen Punkt.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Musterbrett, Büroklammer, Holzstäbchen, Tafel"
+     }
+    ],
+    "kommentar": "Die Rückschau auf die Vermutung schließt den Bogen und überträgt das Verstandene auf Kabel im Alltag, ohne Geräte zu öffnen."
+   }
+  ],
+  "material": "Je Paar (12) für das Prüfgerät: 1 Flachbatterie 4,5 V, 1 dazu passendes Lämpchen mit Fassung, 3 kurze Kabel mit Krokodilklemmen\nJe Paar zum Testen: 1 blanke Büroklammer, 1 Alustreifen, 1 Holzstäbchen, 1 Kunststofflöffel, zwei Felder „leuchtet“ und „bleibt dunkel“ (A5)\nJe Paar für das Brett: 1 feste Pappe (A4), Textstreifen, Kleber, Klebeband, Papier für die Klappe\nBasis: 6 Musterbeutelklammern, 3 fertig abisolierte Drähte (25 cm), Löcher vorgestochen\nNormalfall: 8 Klammern, 4 Drähte\nErweitert: 10 Klammern, 3 Drähte, 2 Alustreifen (Haushaltsfolie, mehrfach gefaltet, 1 cm breit), 2 Papierstücke zum Isolieren, 1 Blatt für den Schaltplan\nFarbige Klebepunkte für die Anschlüsse (Basis)\nReserve: 3 Batterien, 3 Lämpchen, 3 Kabel; Prickelnadel mit Unterlage (je Tischgruppe 1)\nLehrkraft: 1 Musterbrett mit 4 Paaren, 1 Prüfgerät, Timer\nTextstreifen (Fragen links, Antworten rechts): 1 „Womit experimentieren wir?“ „Mit Batterien.“ · 2 „Welcher Stoff leitet Strom?“ „Metall.“ · 3 „Welcher Stoff leitet nicht?“ „Kunststoff.“ · 4 „Was darfst du nie mit der Steckdose tun?“ „Damit experimentieren.“ · 5 „Was ist ein offener Schalter?“ „Eine Lücke im Stromkreis.“\nBasis nutzt die Streifen 1 bis 3, Normalfall 1 bis 4, Erweitert 1 bis 5.",
+  "notizen": "Didaktischer Schwerpunkt\n– Anwenden statt neu entdecken: Der geschlossene Stromkreis steckt jetzt in einem Gerät, und die Verbindung ist verdeckt.\nBauplan Prüfgerät (Tafel)\n– Kabel 1 vom einen Batteriepol zur Fassung. Kabel 2 von der Fassung, das andere Ende bleibt frei. Kabel 3 vom anderen Batteriepol, das andere Ende bleibt frei.\n– Die freien Enden sind die Prüfspitzen. Das Lämpchen liegt immer im Weg, so entsteht beim Berühren der Spitzen kein Kurzschluss.\nBauschritte Brett (Tafel)\n– Streifen kleben, neben jeden ein Loch, Klammer von vorn durchstecken.\n– Hinten das blanke Drahtende um ein Beinchen wickeln, Beinchen flach biegen, abkleben.\n– Alustreifen (Erweitert): unter die Beinchen klemmen. Wo sich zwei Streifen kreuzen, Papier dazwischen kleben.\nVorher ausprobieren\n– Musterbrett bauen: Jede richtige Antwort muss leuchten, jede falsche dunkel bleiben. Auch ein Brett mit zwei gekreuzten Alustreifen testen.\n– Drahtenden etwa 3 cm abisolieren. Das übernimmt die Lehrkraft.\nFehlerfragen (Tafel)\n– Nie hell: Leuchtet das Prüfgerät, wenn sich die Spitzen berühren? Sitzt der Draht fest an der Klammer?\n– Falsch hell: Welche Drähte sitzen an welcher Klammer? Berührt blankes Metall etwas anderes?\nTafelbild\n– Leiter: Büroklammer, Alustreifen. Nichtleiter: Holzstäbchen, Kunststofflöffel.\n– Das Lämpchen leuchtet, wenn der Stromkreis geschlossen ist. Hinter der richtigen Antwort liegt der Leiter.\nDifferenzierung\n– Basis: 3 Paare, Löcher und Drähte vorbereitet, Punkte an den Anschlüssen, Satzanfang.\n– Erweitert: 5 Paare, gekreuzte Alustreifen mit Isolierung, Schaltplan, eigene Erklärung eines Fehlers.\n– Alle bauen Prüfgerät und Brett selbst und spielen mit.\nSicherheit\n– Nur Batterien, niemals die Steckdose. Nie beide Pole direkt mit Draht oder Folie verbinden.\n– Wird etwas warm, sofort eine Klemme lösen und melden. Beschädigte Teile aussortieren, Batterien nicht öffnen.\n– Prickeln nur auf der Unterlage, Nadel danach zurück. Keine Knopfzellen.\nWenn die Zeit knapp wird\n– Alle bauen nur 3 Paare, getauscht wird zweimal.",
+  "sachanalyse": "Leiter und Nichtleiter\n– Metalle und Graphit leiten den Strom [[scilu 4]]\n– Kunststoff, Holz und Glas sind Nichtleiter [[scilu 4]]\n– Auch Papier leitet nicht [[scilu 1]]\n– Kabel haben Adern aus Kupfer und eine Hülle aus Kunststoff [[leikabel]]\nSchalten und verbinden\n– Ein Schalter ist eine Lücke im Stromkreis, die sich schließen und wieder öffnen lässt [[skfschalt 2]]\n– Bei einem Kurzschluss kann sich die Batterie stark erhitzen [[leikurz]]\n– Dass Kabel dabei heiß werden können, sollen Kinder schon vor dem Ausprobieren wissen [[nawiein]] [[scilu 1]]\nSicher arbeiten\n– Batterien nie öffnen oder erhitzen, beschädigte Teile aussortieren [[scilu 1]]\n– Strom aus der Steckdose darf nie für Experimente genutzt werden [[bfstrom]]\n– Schon 230 Volt können tödlich sein [[suvast]]",
+  "lernvoraussetzungen": "Die Kinder haben ein Lämpchen mit Batterie und Kabeln zum Leuchten gebracht und wissen, dass der Stromkreis geschlossen sein muss. Partnerarbeit mit wechselnden Aufgaben ist vertraut. Leiter und Nichtleiter gezielt zu prüfen ist für viele neu.",
+  "lv": {
+   "vw": [
+    {
+     "t": "einen einfachen Stromkreis mit Batterie, Lämpchen und Kabeln schließen",
+     "kb": "sach",
+     "tz": [
+      1,
+      4
+     ]
+    },
+    {
+     "t": "vor dem Versuch eine Vermutung nennen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "kleine Teile stecken, wickeln und kleben",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "sich zu zweit bei Bau und Prüfen abwechseln",
+     "kb": "selbst",
+     "tz": [
+      1,
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Ein Draht reicht, damit das Lämpchen leuchtet.",
+     "b": [
+      "moeller18",
+      "165–166"
+     ]
+    },
+    {
+     "t": "Im Brett steckt etwas, das die richtige Antwort „kennt“."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Vorgestochene Löcher und drei Paare für Kinder mit wenig Feingeschick",
+     "art": "diff"
+    },
+    {
+     "t": "Gekreuzte Alustreifen und Schaltplan für sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter geschlossen, Leiter, Nichtleiter an die Tafel",
+     "art": "sprache"
+    },
+    {
+     "t": "Musterbrett vorher bauen und Material je Paar in eine Schale legen",
+     "art": "material"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann zu zweit mit Flachbatterie, Lämpchen in der Fassung und drei Kabeln funktionstüchtig ein Prüfgerät bauen.",
+   "Der Schüler kann mit dem Prüfgerät nach eigener Vermutung und Probe vier Gegenstände in Leiter und Nichtleiter einteilen.",
+   "Der Schüler kann in Partnerarbeit auf einer Pappe fehlerfrei verdrahtet ein Quizbrett mit verdeckten Leitungen bauen.",
+   "Der Schüler kann am eigenen oder an einem fremden Brett mit den Wörtern „Stromkreis“, „geschlossen“ und „Leiter“ erklären, warum das Lämpchen nur bei der richtigen Antwort leuchtet."
+  ]
+ },
+ "blaetter": []
+}

@@ -1,0 +1,481 @@
+{
+ "thema": "sachunterricht/energie",
+ "titel": "Büroklammern heben mit Wind: Welches Windrad schafft mehr?",
+ "kurz": "Die Kinder bauen ein Windrad, das Büroklammern hochzieht, verbessern genau eine Sache und erklären den Weg der Energie bis zur Windkraftanlage.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Ein einfaches Gerät mit Windantrieb konstruieren, verbessern und die Umwandlung der Energie daran beschreiben",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "pr-te-tb4",
+    "t": "einfache Geräte und Maschinen mit unterschiedlichen Antrieben konstruieren (z.B. mit Muskel-, Motor-, Solar-, Wind- oder Wasserkraft)"
+   }
+  },
+  "kinderziel": "Heute bauen wir ein Windrad, das etwas hochzieht, und machen es besser.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Karton, Spieß und Trinkhalm in der Partnerarbeit",
+     "mass": "funktionstüchtig",
+     "inhalt": "ein Windrad mit Lastfaden",
+     "op": "bauen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit der vorgezeichneten Schablone",
+     "erw": "mit selbst angezeichneten Schnittlinien und einem zweiten eigenen Windrad"
+    },
+    "quelle": {
+     "id": "pr-te-tb4",
+     "t": "einfache Geräte und Maschinen mit unterschiedlichen Antrieben konstruieren (z.B. mit Muskel-, Motor-, Solar-, Wind- oder Wasserkraft)"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Verbessern des Windrads",
+     "mass": "fair, also mit nur einer Änderung,",
+     "inhalt": "zwei Bauweisen an der Zahl gehobener Büroklammern",
+     "op": "vergleichen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit der Änderungskarte „flach oder gebauscht“",
+     "erw": "mit selbst gewählter Änderung und vorher notierter Begründung"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am eigenen Windrad",
+     "mass": "in der richtigen Reihenfolge",
+     "inhalt": "den Weg der Energie von der bewegten Luft bis zur angehobenen Last",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Lückentext und dem Zeigefinger am Modell",
+     "erw": "in eigenen Sätzen ohne Vorlage"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "im Vergleich von Modell und Windkraftanlage",
+     "mass": "an einem Unterschied",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "was bei einer echten Anlage anstelle der gehobenen Klammern entsteht"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit den zwei Wortkarten „Klammern“ und „Strom“",
+     "erw": "mit eigenen Sätzen dazu, was gleich bleibt und was sich ändert"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Brainstorming"
+    ],
+    "tz": [],
+    "lehrer": "Hängt an einen Bindfaden drei Büroklammern, legt das andere Ende auf den Tisch und daneben einen Föhn (ausgesteckt), ein Blatt Karton, einen Holzspieß und einen Trinkhalm.\nSagt: „Die Klammern sollen nach oben. Niemand darf sie oder den Faden mit der Hand hochziehen. Kann Luft das?“\nSammelt Vermutungen und fragt nach: „Und was müsste die Luft dafür bewegen?“\nSchreibt die Leitfrage an: Welches Windrad schafft mehr Klammern? Zeigt ein fertiges Windrad, ohne es laufen zu lassen.",
+    "kinder": "Betrachten die Dinge.\nVermuten: „Wegpusten geht, hochziehen nicht.“ „Man braucht ein Rad.“\nSchlagen vor: „Die Luft dreht etwas, und das wickelt den Faden auf.“\nLesen die Leitfrage und sehen sich das Windrad an.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Faden mit drei Büroklammern, Karton, Spieß, Halm, Föhn, fertiges Windrad"
+     }
+    ],
+    "kommentar": "Die Aufgabe ist in einem Satz klar und hat ein sichtbares Ziel: Die Last muss nach oben. Dass Pusten allein nicht reicht, führt zur Frage nach einem Gerät, das die Bewegung der Luft umlenkt."
+   },
+   {
+    "phase": "Bauphase",
+    "min": 22,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Vormachen",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Macht jeden der vier Bauschritte einmal vor und lässt ihn am Tafelbild stehen: schneiden, Spieß durch die Mitte, Spitzen auffädeln, Faden an das hintere Ende.\nGibt Partnerpaaren das vorbereitete Quadrat (Basis: mit Schnittlinien, Erweitert: ohne) und das Material.\nHilft beim Befestigen und fragt: „Dreht sich der Spieß mit, wenn sich das Rad dreht?“\nZeigt bei Wacklern: Knete vor und hinter dem Rad fest andrücken, Klebeband darüber.",
+    "kinder": "Schauen zu und lesen die Schritte mit.\nKind A schneidet die ersten zwei Ecken ein, Kind B die anderen zwei. Erweitert messen und zeichnen vorher die Diagonalen und 7 cm ab jeder Ecke an.\nStecken den Spieß durch das Mittelloch, fädeln von jedem Flügel die linke Spitze mit auf, befestigen alles mit Knete und Klebeband und schieben den Halm auf.\nKleben den Faden am hinteren Spießende fest und knoten die erste Klammer an.\nPaare, die fertig sind, pusten zur Probe und helfen dem Nachbarpaar beim Halten.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Jedes Paar baut selbst, beide schneiden. Die Schablone nimmt den feinmotorisch Schwächeren das Messen ab, nicht das Bauen. Die Befestigung ist die häufigste Fehlerstelle, deshalb wird sie erfragt: Ein Rad, das lose auf dem Spieß dreht, wickelt nichts auf.",
+    "auftrag": [
+     "22 Minuten",
+     "Baut das Windrad in vier Schritten.",
+     "Zu zweit",
+     "Tafelbild mit den Schritten, Blatt, Schablone",
+     "Fertig, wenn sich beim Pusten der Spieß mit dem Rad dreht und der Faden sich aufwickelt.",
+     "Pustet einmal kräftig und schaut hinten auf den Faden.",
+     "Windrad mit Faden"
+    ]
+   },
+   {
+    "phase": "Erster Lasttest",
+    "min": 10,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch",
+     "Beobachten"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Zeigt die Testregel: Halm an die Tischkante halten, Faden hängt frei, dasselbe Kind pustet aus einer Handspanne Abstand, höchstens dreimal lang.\nSagt: „Beginnt mit zwei Klammern und hängt immer zwei dazu, solange sie oben ankommen.“\nFragt beim Herumgehen: „Was passiert bei der ersten Zahl, die nicht mehr klappt?“\nLässt die Zahl als Test 1 ins Protokoll eintragen.",
+    "kinder": "Teilen auf: Ein Kind pustet, eines hält den Halm und zählt mit.\nHängen Klammern nach und wiederholen den Test.\nBeobachten: „Das Rad dreht langsamer.“ „Jetzt bleibt es stehen.“\nSchreiben ihre höchste Zahl auf.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar 30 Büroklammern"
+     }
+    ],
+    "kommentar": "Die Last macht aus dem Drehen ein messbares Ergebnis. Gleiche Fadenlänge, gleiches pustendes Kind und gleicher Abstand bereiten den Vergleich vor. Die Zahl der Atemstöße ist begrenzt, damit niemandem schwindelig wird.",
+    "auftrag": [
+     "10 Minuten",
+     "Findet die höchste Klammerzahl, die euer Windrad hochzieht.",
+     "Zu zweit",
+     "Testregel an der Tafel",
+     "Fertig, wenn Test 1 im Protokoll steht.",
+     "Die höchste Zahl noch ein zweites Mal hochziehen.",
+     "Protokoll, Test 1"
+    ]
+   },
+   {
+    "phase": "Verbesserungswerkstatt",
+    "min": 20,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Lernwerkstatt",
+     "Versuch"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Fragt: „Was könntet ihr ändern?“ Sammelt: Flügel flacher oder bauchiger, größeres oder kleineres Quadrat, mehr Ecken zur Mitte.\nStellt die Forscherregel auf: Nur eine Sache ändern, sonst wissen wir nicht, was geholfen hat.\nGibt Basis-Paaren die Änderungskarte „flach oder gebauscht“, Erweitert-Paaren ein zweites Quadrat (10 oder 20 cm) oder ein zweites Blatt Karton.\nFragt: „Was ist bei euch gleich geblieben?“",
+    "kinder": "Nennen Ideen und die Forscherregel.\nBasis: drücken die Flügel flach, testen, bauschen sie wieder auf, testen.\nErweitert: schreiben Änderung und Grund auf, bauen das zweite Windrad und testen beide gleich.\nAntworten: „Faden, Pustekind und Abstand sind gleich.“\nTragen Test 2 ein und kreisen das bessere Windrad ein. Wer früher fertig ist, prüft, ob Test 1 noch einmal dieselbe Zahl ergibt.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Änderungskarten, Quadrate 10 cm und 20 cm"
+     }
+    ],
+    "kommentar": "Hier liegt der Kern: Die Bauweise entscheidet, wie viel von der Bewegung der Luft beim Heben ankommt. Nur eine Änderung macht das Ergebnis deutbar. Schwankt die Zahl beim Pusten, ist das ein echter Forscherbefund und wird am Prüfstand überprüft.",
+    "auftrag": [
+     "20 Minuten",
+     "Ändert genau eine Sache und testet wie vorher.",
+     "Zu zweit",
+     "Änderungskarte oder eigener Plan auf dem Blatt",
+     "Fertig, wenn Test 2 eingetragen und das bessere Windrad eingekreist ist.",
+     "Vergleicht: Ist wirklich nur eine Sache anders?",
+     "Protokoll, Test 2"
+    ]
+   },
+   {
+    "phase": "Prüfstand und Energieweg",
+    "min": 14,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Versuch",
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Ruft die Paare nacheinander zum Prüfstand: Föhn auf Kalt und schwächster Stufe, fester Abstand (Kreppstreifen auf dem Tisch), nur die Lehrkraft hält den Föhn. Etwa eine Minute je Paar.\nLiest die Klammerzahl laut vor und trägt sie in die Ranganzeige an der Tafel ein.\nWährenddessen bearbeiten die anderen den Energieweg auf dem Blatt.",
+    "kinder": "Bringen ihr besseres Windrad, halten den Halm selbst und zählen mit.\nFüllen am Platz den Lückentext aus, Erweitert schreiben eigene Sätze auf die Rückseite.\nZeigen sich gegenseitig am Modell, wo Luft, Flügel, Achse, Faden und Last sind.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Föhn, Kreppband, Tafelliste"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Der Föhn liefert für alle den gleichen Wind, das Pusten tut das nicht. So wird die Rangliste fair. Die Wartezeit ist mit der Sicherung des Energiewegs gefüllt.",
+    "auftrag": [
+     "14 Minuten",
+     "Testet am Föhn und beschreibt den Energieweg.",
+     "Erst zu zweit am Prüfstand, dann allein",
+     "Windrad in der Hand, Wortleiste an der Tafel",
+     "Fertig, wenn alle Lücken gefüllt sind.",
+     "Partnerkind liest mit und zeigt jede Station am Modell.",
+     "Lückentext"
+    ]
+   },
+   {
+    "phase": "Vom Modell zum Windpark",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Legt das beste und ein anderes Windrad nebeneinander: „Was ist beim einen anders?“\nLegt Pfeilkärtchen ungeordnet aus: bewegte Luft, Flügel drehen, Achse dreht, Last hebt sich.\nZeigt ein Foto oder eine Zeichnung einer Windkraftanlage und fragt: „Hier hängt keine Klammer. Was kommt dort heraus?“\nErgänzt das Tafelbild um „Strom“ und fragt: „Ist die Energie erst in der Anlage entstanden?“",
+    "kinder": "Nennen den Unterschied: „Die Flügel sind bauchiger.“\nOrdnen die Kärtchen und erzählen den Weg.\nAntworten: „Strom. Den bekommen die Häuser.“\nAntworten: „Nein, sie war schon in der bewegten Luft. Sie wird umgewandelt.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Pfeilkärtchen, Bild einer Windkraftanlage, Tafel"
+     }
+    ],
+    "kommentar": "Der Sprung vom Modell zur Technik braucht den ausdrücklichen Vergleich. Die Nachfrage, ob Energie entsteht, greift die verbreitete Vorstellung auf und ersetzt sie durch Umwandeln."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Fragt: „Welchen Tipp gibst du der Erfinderin, die morgen weiterbaut?“\nStellt eine Prüffrage: „Zwei Paare haben Flügel und Größe geändert. Wissen sie, was geholfen hat?“ Daumen hoch oder runter, dann ein Grund.\nFragt: „Wo steckt die Energie, wenn kein Wind weht?“ und lässt offene Vermutungen für die nächste Stunde an der Tafel stehen.",
+    "kinder": "Sagen reihum einen Tipp, zum Beispiel „Die Flügel nicht flach drücken“, wenn sich das im Test gezeigt hat.\nZeigen Daumen runter: „Man weiß nicht, welche Änderung es war.“\nVermuten und geben ihr Windrad mit nach Hause oder in die Ausstellung.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Windräder der Paare"
+     }
+    ],
+    "kommentar": "Der Tipp bündelt die eigene Erfahrung, die Prüffrage zeigt, ob die Forscherregel verstanden ist. Die offene Frage hält fest, dass Wind nicht immer da ist."
+   }
+  ],
+  "material": "Je Paar (12 Paare): 1 Quadrat Fotokarton 15 mal 15 cm (dünn, etwa 160 g), 1 Holzspieß (etwa 20 cm), 1 Stück Trinkhalm (6 cm), 30 cm dünnes Garn, 30 Büroklammern, 2 kleine Kugeln Knete, Klebeband, Schere\nBasis-Paare: Quadrat mit vorgezeichneten Diagonalen und Schnittmarken (7 cm ab jeder Ecke), 1 Änderungskarte „Flach oder gebauscht: Drückt die Flügel flach. Testet. Bauscht sie wieder auf. Testet.“\nErweitert-Paare: Quadrat ohne Linien, Lineal, dazu 1 Quadrat 10 cm (Schnitte 4,5 cm ab jeder Ecke) oder 20 cm (Schnitte 9 cm ab jeder Ecke) für das zweite Windrad mit eigenem Spieß, Halm und Knete\nBlatt „Windrad-Werkstatt“ je Kind\nLehrkraft: fertiges Windrad, Föhn mit Kaltstufe, Kreppband für den Abstand, Pfeilkärtchen „bewegte Luft“, „Flügel drehen“, „Achse dreht“, „Last hebt sich“, Wortkarten „Klammern“ und „Strom“, Bild einer Windkraftanlage\nVorher: in jedes Quadrat mit einer dicken Nadel in der Mitte und in die vier Spitzen, die nach innen kommen, ein Loch stechen. Ein Windrad bauen und ausprobieren: Es muss sich beim Pusten drehen, den Spieß mitnehmen und mindestens zwei Klammern heben, auch am Föhn. Flach gedrückte Flügel testen: Der Unterschied zu gebauschten muss zu sehen sein.",
+  "notizen": "Didaktischer Schwerpunkt\n– Die eine Einsicht: Bewegte Luft lässt sich umwandeln und hebt eine Last, und die Bauweise entscheidet, wie gut das gelingt.\n– Energiequellen sortieren ist Thema der anderen Beispielstunde und kommt hier nicht vor.\n– Sprachregel: „Die Energie wird umgewandelt“, nicht „wird verbraucht“ oder „wird erzeugt“.\nBauanleitung (auch als Tafelbild)\n– 1 Von jeder Ecke 7 cm zur Mitte einschneiden.\n– 2 Spieß von hinten durch das Mittelloch stecken.\n– 3 Von jedem Flügel die linke Spitze zur Mitte biegen, ohne zu knicken, und auf den Spieß fädeln. Vorn und hinten mit Knete und Klebeband festmachen, den Halm von hinten aufschieben.\n– 4 Faden am hinteren Spießende festkleben, erste Klammer anknoten, weitere einhängen.\nTestregeln\n– Halm waagerecht an die Tischkante halten, Faden hängt frei, gleiches Pustekind, eine Handspanne Abstand.\n– „Geschafft“ heißt: Die unterste Klammer kommt bis an den Halm.\nLösungen\n– Lückentext: Luft, Flügel, Achse, Faden, Klammern, Strom.\n– Echte Anlage: Sie hebt keine Klammern, sie erzeugt Strom. Gleich bleibt: Wind dreht die Flügel.\n– Welche Änderung mehr schafft, zeigt der eigene Test. Nichts vorgeben.\nDifferenzierung\n– Basis: Schablone, Änderungskarte, Lückentext mit Wortspeicher, Wortkarten für den Windkraftvergleich.\n– Erweitert: eigene Schnittlinien, zweites Windrad nach eigenem Plan, Sternaufgabe mit eigenen Sätzen.\n– Alle bauen, pusten oder halten und testen am Prüfstand.\nSicherheit\n– Spieße haben eine Spitze: am Tisch bleiben, nicht damit herumlaufen, die Spitze nach dem Bauen in eine Knetkugel stecken.\n– Löcher sticht die Lehrkraft vorher. Der Föhn bleibt kalt und in der Hand der Lehrkraft, weg von Haaren und Wasser.\n– Höchstens drei lange Atemstöße, dann Pause.\nWenn die Zeit knapp wird\n– Quadrate schon eingeschnitten austeilen und den Prüfstand nur für freiwillige Paare öffnen.",
+  "sachanalyse": "Umwandeln statt verbrauchen\n– Energie kann nicht entstehen oder verschwinden, sie wird nur übertragen oder umgewandelt [[leien]]\n– Weil „Arbeit“ für viele schwer zu verstehen ist, schlagen neuere Konzepte vor, Energie als Fähigkeit einzuführen, Veränderungen hervorzurufen [[hadenfeldt18 109–110]]\n– Der Wirkungsgrad sagt, welcher Anteil der zugeführten Energie in die gewünschte Form umgewandelt wird [[leiwg]]\nVom Wind zur Nutzung\n– Der Wind treibt Windenergieanlagen an, die Strom erzeugen [[uiuerz]]\nUmwandlungen im Unterricht beschreiben\n– Beim Händereiben wird aus Bewegungsenergie Wärmeenergie [[hadenfeldt18 112]]\n– Am schwingenden Pendel zeigt die Höhe die Lageenergie und das Tempo die Bewegungsenergie [[hadenfeldt18 113]]\n– Drei Leitfragen helfen bei jedem Phänomen: Wo verändert sich etwas, wo ändert sich die Energie, wo kommt sie her und wohin geht sie [[hadenfeldt18 113]]\n– Manche Kinder setzen Energie mit Bewegung, Kraft, Arbeit, Temperatur oder Strom gleich [[hadenfeldt18 111]]\n– Der Alltag legt nahe, Energie werde verbraucht, weil man die leichte Erwärmung der Umgebung nicht merkt [[hadenfeldt18 111]]",
+  "lernvoraussetzungen": "Die Kinder kennen Windräder aus der Landschaft oder von Bildern und haben schon einmal nach Anleitung geschnitten und geklebt. Dass bewegte Luft über eine Achse etwas heben kann und was dabei umgewandelt wird, haben sie noch nicht selbst erprobt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "an Linien schneiden und mit Klebeband befestigen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "Gegenstände zählen und Zahlen vergleichen",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "mit einem Partnerkind Aufgaben aufteilen",
+     "kb": "selbst",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "wissen, dass Wind bewegte Luft ist",
+     "kb": "sach",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Ein Windrad macht den Wind selbst oder stellt Energie her."
+    },
+    {
+     "t": "Energie wird verbraucht und ist dann weg."
+    },
+    {
+     "t": "Je größer das Windrad, desto mehr schafft es, egal wie die Flügel stehen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Vorgezeichnete Schablone und Änderungskarte bereithalten",
+     "art": "diff"
+    },
+    {
+     "t": "Zweites Quadrat und eigenen Versuchsplan für schnelle Paare",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter Flügel, Achse, Faden, Last und umwandeln am Modell zeigen",
+     "art": "sprache"
+    },
+    {
+     "t": "Ein Windrad vorher bauen und am Föhn testen",
+     "art": "material"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann mit Karton, Spieß und Trinkhalm in der Partnerarbeit funktionstüchtig ein Windrad mit Lastfaden bauen.",
+   "Der Schüler kann beim Verbessern des Windrads fair, also mit nur einer Änderung, zwei Bauweisen an der Zahl gehobener Büroklammern vergleichen.",
+   "Der Schüler kann am eigenen Windrad in der richtigen Reihenfolge den Weg der Energie von der bewegten Luft bis zur angehobenen Last beschreiben.",
+   "Der Schüler kann im Vergleich von Modell und Windkraftanlage an einem Unterschied erklären, was bei einer echten Anlage anstelle der gehobenen Klammern entsteht."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Windrad-Werkstatt",
+   "s": {
+    "titel": "Meine Windrad-Werkstatt",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "titel": "So wird getestet",
+     "text": "Halm an die Tischkante halten, Faden hängt frei.\nDasselbe Kind pustet aus einer Handspanne Abstand.\nMit 2 Klammern beginnen, immer 2 dazu.\nÄndert nur **eine** Sache!",
+     "stil": "tipp",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "zellen": [
+      [
+       "Test",
+       "So sieht unser Windrad aus",
+       "Klammern oben"
+      ],
+      [
+       "Test 1",
+       "",
+       ""
+      ],
+      [
+       "Test 2: Das ändern wir",
+       "",
+       ""
+      ],
+      [
+       "Prüfstand am Föhn",
+       "",
+       ""
+      ]
+     ],
+     "zl": 4,
+     "sp": 3,
+     "kopf": true,
+     "zh": 16,
+     "align": "links",
+     "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "anw": "Der Weg der Energie: Setze die Wörter ein.",
+     "text": "Die bewegte [Luft] dreht die [Flügel]. Die Flügel drehen die [Achse]. Die Achse wickelt den [Faden] auf und hebt die [Klammern]. Eine große Windkraftanlage erzeugt stattdessen [Strom].",
+     "speicher": true,
+     "laenge": "gleich",
+     "reihe": [
+      3,
+      0,
+      5,
+      1,
+      4,
+      2
+     ],
+     "extra": false,
+     "extraAnz": 3,
+     "extraText": "",
+     "gsgl": "",
+     "lzahl": 4,
+     "typ": "lueckentext"
+    },
+    {
+     "anw": "Für Erfinder: Was habt ihr geändert, und warum könnte das helfen?",
+     "loesung": "Zum Beispiel: Wir haben ein größeres Windrad gebaut, weil es mehr Wind auffängt. Ob es mehr schafft, zeigt der Test.",
+     "niveau": 2,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

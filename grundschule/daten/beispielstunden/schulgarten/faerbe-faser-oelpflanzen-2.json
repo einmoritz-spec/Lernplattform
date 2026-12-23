@@ -1,0 +1,384 @@
+{
+ "thema": "schulgarten/faerbe-faser-oelpflanzen",
+ "titel": "Gelb aus braunen Schalen: Welcher Stoff nimmt die Farbe an?",
+ "kurz": "Die Kinder gewinnen aus Zwiebelschalen Farbe, färben Wolle und Baumwolle mit und ohne Beize und legen ein eigenes Probenbuch an.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Den Weg von der Zwiebelschale bis zum gefärbten Stoff beschreiben und ausführen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th10-sg-2",
+    "t": "den Weg vom Anbau bis zur Verarbeitung ausgewählter Kulturpflanzen beschreiben und ausführen"
+   }
+  },
+  "kinderziel": "Heute färben wir mit Zwiebelschalen und finden heraus, welcher Stoff die Farbe am besten annimmt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "vor dem Färben an den vier ungefärbten Proben",
+     "mass": "mit einem Grund",
+     "inhalt": "eine Vermutung zum Ergebnis",
+     "op": "festhalten"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Am stärksten wird Probe …, weil …“",
+     "erw": "mit einer vermuteten Reihenfolge aller vier Proben"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Fühlproben und Wortkarten",
+     "mass": "richtig",
+     "inhalt": "fünf Fasern nach ihrer Herkunft aus Tier oder Pflanze",
+     "op": "ordnen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit den drei Karten Wolle, Baumwolle und Leinen",
+     "erw": "mit allen fünf Karten und dem Baustoff Eiweiß oder Zellulose"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an den eigenen vier Färbeproben",
+     "mass": "genau",
+     "inhalt": "die Farbstärke je nach Stoff und Beize",
+     "op": "vergleichen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den Wörtern kräftig, mittel und blass",
+     "erw": "mit je einem Vergleich nur nach dem Stoff und nur nach der Beize"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Hilfe des Probenbuchs",
+     "mass": "in eigenen Worten",
+     "inhalt": "eine Färberegel",
+     "op": "formulieren"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzmuster „… nimmt mehr Farbe an als …“",
+     "erw": "mit einer Wenn-dann-Regel und einer begründeten Vorhersage zum Waschen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Erzählen",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Erzählt: „Beim Kochen wollte ich die Zwiebelschalen wegwerfen. Am nächsten Morgen lag dieses Tuch neben ihnen im Topfwasser.“ Legt braune Schalen und das gelbe Tuch auf ein weißes Blatt.\nFragt: „Diese Schalen und dieses Tuch gehören zusammen. Was könnte passiert sein?“\nSchreibt die Ideen an.\nNennt die Forscherfrage: „Welcher Stoff nimmt die Farbe an?“\nZeigt den vorbereiteten Topf hinter der Absperrlinie: „Heißes mache nur ich.“",
+    "kinder": "Betrachten und befühlen die Schalen.\nVermuten, zum Beispiel „angemalt“, „in Zwiebeln gelegt“, „mit den Schalen gekocht“.\nSprechen die Forscherfrage nach.\nWiederholen die Regel zur Absperrlinie.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Zwiebelschalen, ein vorher gefärbtes Tuch, weißes Blatt, Tafel"
+     }
+    ],
+    "kommentar": "Braune Schalen und gelbes Tuch passen scheinbar nicht zusammen. Das weckt die Frage, wie Farbe aus einem Pflanzenteil in einen Stoff kommt."
+   },
+   {
+    "phase": "Schalen zerkleinern und einweichen",
+    "min": 10,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Gibt jeder Gruppe Schalen, eine Schüssel, ein Glas mit kaltem Wasser.\nSagt: „Reißt die Schalen klein, drückt sie ins Wasser. So beginnt man das Färben.“\nFragt: „Wie sieht das Wasser jetzt aus? Merkt es euch.“\nErklärt: „Richtig viel Farbe kommt erst über Nacht und beim Kochen. Deshalb habe ich gestern schon einen Sud angesetzt und gekocht.“",
+    "kinder": "Zerreißen die Schalen mit den Händen, ohne Messer.\nEin Kind gießt Wasser ein, eines rührt, alle drücken mit dem Löffel unter.\nStellen das Glas mit Namensschild auf die Fensterbank.\nVermuten, ob das Wasser bis zum Stundenende Farbe bekommt.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe etwa 5 g Zwiebelschalen, 1 Schüssel, 1 großes Glas, Löffel, Schild"
+     }
+    ],
+    "kommentar": "Die Kinder erleben den ersten Arbeitsschritt selbst und verstehen, woher der fertige Sud kommt. Das Glas liefert am Ende einen ehrlichen Vergleich zwischen kalt eingeweicht und gekocht.",
+    "auftrag": [
+     "10 Minuten",
+     "Zerkleinert die Schalen und weicht sie ein.",
+     "In der Vierergruppe",
+     "Glas der Lehrkraft zum Abschauen",
+     "Fertig, wenn alle Schalen unter Wasser sind und das Schild klebt.",
+     "Keine Schale schwimmt obenauf, sonst nachdrücken.",
+     "Einweichglas"
+    ]
+   },
+   {
+    "phase": "Vermutung zu vier Proben",
+    "min": 10,
+    "soz": [
+     "ga",
+     "ea"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zeigt jeder Gruppe vier weiße Proben auf vier nummerierten Tellern: 1 Wolle ohne Beize, 2 Wolle gebeizt, 3 Baumwolle ohne Beize, 4 Baumwolle gebeizt.\nErklärt: „Gebeizt heißt: vorbehandelt, damit die Farbe halten soll. Das habe ich gestern gemacht.“\nZeigt das Falten: A4 einmal zu A5, innen vier Felder mit 1 bis 4.\nFragt: „Sehen 1 und 2 verschieden aus? Was vermutet ihr trotzdem?“\nHängt die vier beschrifteten Säckchen mit den Proben in den Sud, Schnüre mit Nummer über den Topfrand.",
+    "kinder": "Fühlen die Proben und vergleichen Wolle und Baumwolle.\nFalten das Probenbuch und beschriften die Felder mit Stoff und „mit“ oder „ohne Beize“.\nSchreiben unter das Buch ihre Vermutung mit einem Grund, etwa „Wolle wird dunkler, weil sie dicker ist.“\nSchauen von ihrem Platz aus zu, wie die Säckchen in den Topf kommen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe 4 Teller mit Proben; je Kind 1 Blatt A4; 4 Probensäckchen, Kochtopf mit Sud"
+     }
+    ],
+    "kommentar": "Die vier Proben unterscheiden sich nur in Stoff und Beize und kommen gemeinsam in denselben Topf. So können die Kinder Unterschiede eindeutig zuordnen. Die Vermutung vorab macht das Ergebnis spannend."
+   },
+   {
+    "phase": "Färben läuft: Woher kommen die Fasern?",
+    "min": 25,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Bleibt am Topf, hält den Sud heiß, ohne dass er sprudelt, und rührt ab und zu.\nGibt je Paar Fühlproben und Karten: „Welche Faser kommt von einem Tier, welche aus einer Pflanze?“\nSammelt nach 10 Minuten vom Topf aus: Wolle vom Schaf, Seide vom Tier, Baumwolle, Leinen und Nessel aus Pflanzen.\nErgänzt: „Tierfasern bestehen aus Eiweiß, Pflanzenfasern aus Zellulose.“\nGibt danach die Namenskarten zu den Färbepflanzen aus und fragt: „Was verrät der Name?“",
+    "kinder": "Fühlen die Proben und legen die Karten unter „vom Tier“ oder „aus der Pflanze“.\nVergleichen mit dem Nachbarpaar.\nOrdnen im Probenbuch auf der Rückseite ein: „Meine Wolle kommt vom Tier, meine Baumwolle aus der Pflanze.“\nLesen die Namenskarten: „Färber heißt, man kann damit färben.“\nWer fertig ist, liest auf der Zusatzkarte, dass „luteus“ gelb heißt, und sucht die passende Pflanze (Färber-Resede, Reseda luteola).",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Paar 5 Fühlproben, 5 Faserkarten, 2 Überschriftkarten, 4 Namenskarten; Zusatzkarte; Timer"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die Färbezeit wird für das Wissen genutzt, das die Ergebnisse später erklärt: Die Stoffe unterscheiden sich schon in ihrer Herkunft. Die Lehrkraft kann dabei am heißen Topf bleiben.",
+    "auftrag": [
+     "25 Minuten",
+     "Ordnet die Fasern und deutet die Pflanzennamen.",
+     "Zu zweit",
+     "Fühlproben, Karten, für schnelle Paare die Zusatzkarte",
+     "Fertig, wenn alle Faserkarten liegen und auf der Rückseite ein Satz steht.",
+     "Das Nachbarpaar prüft die Zuordnung.",
+     "Fasern sortieren"
+    ]
+   },
+   {
+    "phase": "Bewegungspause",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [],
+    "lehrer": "Nimmt den Topf von der Platte und hebt die Säckchen mit der Zange in kaltes Wasser.\nRuft dabei vom Waschbecken aus: „Schaf“ (auf der Stelle stampfen), „Baumwollstrauch“ (groß recken), „Seide“ (leise mit den Armen schweben).\nSpült, bis das Wasser klar ist, und drückt die Säckchen aus.",
+    "kinder": "Bewegen sich passend zum Zuruf am eigenen Platz.\nBleiben hinter der Absperrlinie.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Zange, Schüssel mit kaltem Wasser, Waschbecken"
+     }
+    ],
+    "kommentar": "Nach dem Sitzen tut Bewegung gut, und die Lehrkraft gewinnt die Zeit, die heißen Proben sicher abzukühlen und zu spülen."
+   },
+   {
+    "phase": "Vergleichen und Probenbuch anlegen",
+    "min": 24,
+    "soz": [
+     "ga",
+     "ea"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Beobachten",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Legt jeder Gruppe Zeitung hin und füllt vier Teller 1 bis 4 mit je vier gespülten Proben.\nSagt: „Jedes Kind nimmt von jedem Teller eine und legt sie sofort auf sein Feld auf der Zeitung.“\nFragt: „Vergleiche 1 mit 3. Was ist dabei gleich, was verschieden?“ und „Vergleiche 1 mit 2.“\nTeilt Wortkarten (Basis) und Regelkarten (Erweitert) aus.\nNach dem Vergleich: Gruppen holen ihr Einweichglas und vergleichen die Wasserfarbe mit dem Sud.",
+    "kinder": "Ziehen Handschuhe an, tupfen die Proben mit Küchenpapier und legen sie auf die nummerierten Felder.\nBasis: ordnen die Proben von kräftig bis blass und schreiben das Wort neben das Feld.\nErweitert: schreiben eine Regel wie „Wenn der Stoff aus Wolle ist, dann …“ und sagen voraus, welche Probe nach dem Waschen blasser wird.\nAlle vergleichen mit ihrer Vermutung.\nDie Proben bleiben zum Trocknen auf der Zeitung und werden später eingeklebt.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe Zeitung, 4 Teller, 4 Paar Handschuhe, Küchenpapier, Wortkarten, Regelkarte; Probenbücher"
+     }
+    ],
+    "kommentar": "Jedes Kind hat alle vier Proben vor sich und vergleicht immer nur ein Merkmal. Die Regel entsteht aus den eigenen Beobachtungen. Nasse Proben werden erst trocken eingeklebt, damit das Buch heil bleibt.",
+    "auftrag": [
+     "20 Minuten",
+     "Vergleiche deine vier Proben und halte im Buch fest, was du siehst.",
+     "Allein, Besprechen in der Vierergruppe",
+     "Wortkarten oder Regelkarte",
+     "Fertig, wenn neben jedem Feld ein Wort und darunter eine Regel steht.",
+     "Vergleich mit der eigenen Vermutung",
+     "Probenbuch"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Legt von jeder Sorte eine Probe in die Mitte.\nFragt: „Du willst ein kräftig gelbes Halstuch. Welchen Stoff nimmst du und wie bereitest du ihn vor?“\nFragt: „Wessen Vermutung war anders als das Ergebnis?“\nFragt: „Zwiebelschalen wandern sonst in den Abfall oder auf den Kompost. Was denkt ihr jetzt darüber?“\nDaumenprobe: „Ich kann sagen, wovon es abhängt, wie ein Stoff die Farbe annimmt.“",
+    "kinder": "Antworten mit Blick auf ihre Proben: „Wolle, weil sie bei uns am meisten Farbe angenommen hat, und gebeizt, damit die Farbe hält.“\nErzählen, was überrascht hat.\nSagen etwa: „Aus Abfall kann man noch Farbe machen.“\nZeigen den Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "vier Proben, Probenbücher"
+     }
+    ],
+    "kommentar": "Die Halstuchfrage verlangt, beide Einflüsse auf einen neuen Fall anzuwenden. Die Daumenprobe zeigt, wer in der Folgestunde beim Einkleben noch Hilfe braucht."
+   }
+  ],
+  "material": "Lehrkraft, am Vortag:\n– Sud: etwa 100 g braune Zwiebelschalen in etwa 3 bis 4 Liter Wasser einweichen, 1 Stunde kochen, abkühlen, durchsieben\n– Proben: je 26 Wollstränge (je etwa 1 m weiße reine Schurwolle) ohne und mit Beize, je 26 Baumwollquadrate (4 mal 4 cm, weiß, vorgewaschen) ohne und mit Beize; Beize: Alaun nach Packungsangabe\n– 4 feine Wäschesäckchen mit Schnur und Nummernschild: 1 Wolle ohne, 2 Wolle gebeizt, 3 Baumwolle ohne, 4 Baumwolle gebeizt. Die gefüllten Säckchen vor der Stunde in lauwarmem Wasser nass machen.\n– ein gelb vorgefärbtes Tuch\nAm Lehrerplatz: Kochplatte, Topf (mindestens 5 Liter), Holzlöffel, Zange, Schüssel, Klebeband als Absperrlinie\nJe Gruppe (6): etwa 5 g Zwiebelschalen (eine große Handvoll), Schüssel, großes Glas, Löffel, Schild, 4 Teller mit Nummern und je 1 ungefärbten Ansichtsprobe, Zeitung, Küchenpapier, 4 Paar Handschuhe, Wortkarten „kräftig“, „mittel“, „blass“, 1 Regelkarte\nJe Paar (12): Fühlproben Wolle, Seide, Baumwolle, Leinen, echter Brennnesselstoff oder eine Bildkarte Brennnessel (Achtung: Was im Handel „Nessel“ heißt, ist meist Baumwolle), Faserkarten mit denselben fünf Wörtern, Karten „vom Tier“ und „aus der Pflanze“, 4 Namenskarten „Färber-Ginster“, „Färber-Hundskamille“, „Echte Färberröte“, „Färber-Resede (Reseda luteola)“\nZusatzkarte (6 Stück): „Das lateinische Wort luteus bedeutet gelb. Bei welcher Pflanze steckt es im Namen?“\nRegelkarte (Erweitert): „Wenn der Stoff …, dann … Welche Probe wird nach dem Waschen wohl blasser? Warum?“\nJe Kind: 1 Blatt A4 für das Probenbuch; dazu Timer",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Pflanzenteile enthalten Farbstoff, wie ein Stoff ihn annimmt, hängt von der Faser und vom Beizen ab.\n– Öl und Fasergewinnung werden hier nicht behandelt.\n– Der Vergleich ist fair: gleiche Größe, gleicher Topf, gleiche Zeit.\nVorher unbedingt ausprobieren, mit denselben Materialien\n– Nach 30 Minuten im heißen Sud muss Wolle deutlich kräftiger sein als Baumwolle.\n– Gebeizt und ungebeizt müssen sichtbar verschieden sein. Ist der Unterschied nur ein anderer Farbton, heißt das Ergebnis „anders“ statt „kräftiger“, und die Regel wird so formuliert.\n– Kaltes Einweichwasser: Nur wenn es sich im Versuch nach einer Stunde färbt, darauf verweisen.\n– Fachlich: Üblich ist 1 Stunde Färben, die Stunde kürzt ab.\nTafelbild\n– Überschrift: Welcher Stoff nimmt die Farbe an?\n– Schritte: zerkleinern, einweichen, kochen, sieben, färben, spülen\n– Tabelle: Wolle und Baumwolle, jeweils ohne und mit Beize; vom Tier: Wolle, Seide; aus der Pflanze: Baumwolle, Leinen, Nessel\n– Die Regel der Klasse erst nach dem Vergleich eintragen.\nErwartete Ergebnisse (nach dem eigenen Vorversuch prüfen)\n– Wolle nimmt mehr Farbe an als Baumwolle. Gebeizt wird vor allem deshalb, damit die Färbung von Dauer ist.\n– Vorhersage zum Waschen: am ehesten die ungebeizten Proben. Das ist eine Vermutung und wird später geprüft.\nDifferenzierung\n– Basis: drei Faserkarten, Proben nach Farbstärke ordnen mit Wortkarten, Regel mit Satzmuster.\n– Erweitert: fünf Faserkarten mit Eiweiß oder Zellulose, Zusatzkarte, Regelkarte mit Vorhersage.\n– Alle reißen Schalen, fühlen die Proben, spüren den Unterschied im Vergleich und führen ein eigenes Buch.\nDanach\n– Trockene Proben einkleben. Je eine halbe Klassenprobe mit Seife waschen und vergleichen.\n– Einweichgläser am nächsten Tag zum Färben von Papier nutzen oder auf den Kompost geben.\nSicherheit\n– Beizen, Kochen, Topf und heiße Proben übernimmt nur die Lehrkraft. Absperrlinie mit Abstand zum Topf, Kabel nicht quer durch den Raum.\n– Für Kinder sind nur Tätigkeiten mit geringer Gefährdung erlaubt, ätzende Stoffe sind ausgeschlossen: keine Lauge, kein Alaunpulver in Kinderhand.\n– Handschuhe beim Anfassen der Proben, Latexallergien erfragen. Nichts trinken, auch nicht den Sud. Alte Kleidung oder Kittel.\nWenn die Zeit knapp wird\n– Namenskarten weglassen.\n– Die Regel nur mündlich sammeln, die Vorhersage zum Waschen in der Folgestunde.",
+  "sachanalyse": "Farbe aus Pflanzen\n– Blüten, Früchte, Wurzeln, Stängel, Rinde und Blätter enthalten Farbstoffe und Pigmente in unterschiedlicher Zusammensetzung [[lkb 105]]\n– Welcher Farbton entsteht, hängt vom Stoff und vom Farbbad (Flotte) ab [[lkb 105]]\nStoffe und Fasern\n– Baumwolle, Leinen und Nessel bestehen aus pflanzlichen Zellulosefasern [[lkb 106]]\n– Wolle und Seide stammen von Tieren und sind aus Eiweiß aufgebaut [[lkb 106]]\n– Stoffe werden vor dem Färben meist gebeizt, damit die Färbung von Dauer ist [[lkb 106]]\nDas Färbeverfahren\n– Pflanzenteile zerkleinern, über Nacht einweichen, am nächsten Tag etwa eine Stunde kochen und durchsieben [[lkb 106]]\n– Den vorgebeizten Stoff langsam in der Flotte erhitzen und danach spülen, bis das Wasser klar ist [[lkb 106]]\n– Für 100 g Stoff braucht man etwa 400 g Pflanzenteile [[lkb 106]]\nSicherheit\n– Bis Klasse 4 sind nur Tätigkeiten mit geringer Gefährdung erlaubt, ätzende Stoffe sind für Kinder ausgeschlossen [[risu]]",
+  "lernvoraussetzungen": "Die Kinder kennen Stoffe aus ihrer Kleidung und haben schon mit Farben gemalt. Dass man aus Pflanzenteilen Farbe gewinnt, kennen manche vom Eierfärben. Arbeiten in Vierergruppen und das Falten eines Blatts sind bekannt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "wissen, dass Kleidung aus Stoffen besteht",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "eine Vermutung aussprechen und später prüfen",
+     "kb": "methode",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "Farben nach hell und dunkel vergleichen",
+     "kb": "sach",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "eine Absperrregel zuverlässig einhalten",
+     "kb": "selbst",
+     "tz": [
+      1
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Jeder Stoff wird in derselben Farbe gleich stark."
+    },
+    {
+     "t": "Braune Schalen können nur braun färben."
+    },
+    {
+     "t": "Baumwolle besteht wie Wolle aus Eiweiß.",
+     "b": [
+      "lkb",
+      "106"
+     ]
+    }
+   ],
+   "kons": [
+    {
+     "t": "Wortkarten und Satzmuster zum Vergleichen",
+     "art": "diff"
+    },
+    {
+     "t": "Zusatzkarte und Regelkarte für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Beize mit „Vorbehandlung“ erklären und anschreiben",
+     "art": "sprache"
+    },
+    {
+     "t": "Sud und Beize am Vortag, Vorversuch mit denselben Stoffen",
+     "art": "orga"
+    },
+    {
+     "t": "Proben in vier nummerierten Säckchen getrennt halten",
+     "art": "material"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können vor dem Färben an den vier ungefärbten Proben mit einem Grund eine Vermutung zum Ergebnis festhalten.",
+   "Die Schülerinnen und Schüler können mit Fühlproben und Wortkarten richtig fünf Fasern nach ihrer Herkunft aus Tier oder Pflanze ordnen.",
+   "Die Schülerinnen und Schüler können an den eigenen vier Färbeproben genau die Farbstärke je nach Stoff und Beize vergleichen.",
+   "Die Schülerinnen und Schüler können mit Hilfe des Probenbuchs in eigenen Worten eine Färberegel formulieren."
+  ]
+ },
+ "blaetter": []
+}

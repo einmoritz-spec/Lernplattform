@@ -1,0 +1,604 @@
+{
+ "thema": "schulgarten/kraeuter-wildpflanzen",
+ "titel": "Nase auf, Augen auf: Wir erkennen vier Küchenkräuter",
+ "kurz": "An drei Stationen riechen, betrachten und zeichnen die Kinder Minze, Salbei, Rosmarin und Thymian und finden sie im Beet wieder.",
+ "klasse": "2",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Pflanzen im Schulgarten erkennen und benennen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-sg-4",
+    "t": "Pflanzen im Schulgarten erkennen und benennen (Artenkenntnis Kräuter, Gemüse)"
+   }
+  },
+  "kinderziel": "Heute lernen wir vier Kräuter so gut kennen, dass wir sie wiederfinden.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an den Kräutertöpfen",
+     "mass": "richtig",
+     "inhalt": "die Namen Pfefferminze, Salbei, Rosmarin und Thymian",
+     "op": "nennen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit den drei Kräutern Pfefferminze, Salbei und Rosmarin und Bildkarten",
+     "erw": "mit allen vier Kräutern und Lavendel als fünftem Kraut"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Nase und Augen",
+     "mass": "genau",
+     "inhalt": "Duft und Blätter der Kräuter",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den Wörtern aus dem Wortspeicher: frisch, würzig, schmal, rund, weich",
+     "erw": "mit einem Vergleich zweier Kräuter in einem ganzen Satz"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Beet",
+     "mass": "sicher",
+     "inhalt": "die vier Kräuter an Blatt und Duft",
+     "op": "wiederfinden"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit einer Bildkarte in der Hand und einem Partnerkind",
+     "erw": "ohne Bildkarte und mit Begründung, woran das Kraut erkannt wurde"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Beispiel eines unbekannten Blattes",
+     "mass": "in einem Satz",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum man nur sicher bekannte Pflanzen isst"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Ich esse nur, was …“",
+     "erw": "mit einem eigenen Beispiel aus dem Garten oder vom Spaziergang"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [],
+    "lehrer": "Legt ein verschlossenes Döschen mit zerriebener Minze in die Mitte, zeigt nichts.\nÖffnet es, lässt reihum riechen und fragt: „Was ist das? Woran denkst du?“\nZeigt dann den Minzetopf: „Hier kommt der Duft her.“\nKündigt an: „Heute werdet ihr Kräuter-Detektive.“",
+    "kinder": "Riechen mit geschlossenen Augen und beschreiben, zum Beispiel „wie Kaugummi“, „frisch“.\nVermuten den Namen.\nSehen die Pflanze und freuen sich auf die Spurensuche.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Döschen mit zerriebenen Minzblättern"
+     },
+     {
+      "typ": "frei",
+      "name": "Topf mit Pfefferminze"
+     }
+    ],
+    "kommentar": "Der Duft zuerst lenkt die Aufmerksamkeit auf ein Merkmal, das man beim bloßen Ansehen leicht übersieht."
+   },
+   {
+    "phase": "Kennenlernen",
+    "min": 15,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1,
+     2,
+     4
+    ],
+    "lehrer": "Stellt die vier Töpfe auf und nennt langsam die Namen, die Kinder sprechen nach.\nZeigt, wie man ein Blatt mit zwei Fingern reibt und dann an den Fingern riecht.\nErklärt die Regel: „Nur was ein Erwachsener sicher kennt, darf man probieren. Sonst gilt: Nur schauen, nicht kauen!“\nFragt: „Warum reicht es nicht, dass etwas gut riecht?“",
+    "kinder": "Sprechen die Namen mit und klatschen die Silben.\nReiben ein Blatt und riechen an den Fingern.\nSprechen die Regel nach und überlegen: „Auch Giftpflanzen können schön riechen.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je ein Topf Pfefferminze, Salbei, Rosmarin, Thymian"
+     },
+     {
+      "typ": "frei",
+      "name": "Namensschilder mit Bild"
+     }
+    ],
+    "kommentar": "Die Regel kommt vor dem Hantieren. So gilt sie schon, wenn die Kinder an den Stationen Blätter in die Hand nehmen."
+   },
+   {
+    "phase": "Erarbeitung",
+    "min": 30,
+    "soz": [
+     "pa",
+     "ga"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Stationenlernen",
+     "Beobachten"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Stellt drei Stationen vor: Riechen, Schauen und Zeichnen, Bild und Name.\nErklärt den Wechsel alle 9 Minuten mit dem Timer. Stellt für schnelle Kinder Lavendel als fünftes Kraut dazu.\nBeobachtet und fragt: „Ist das Blatt schmal oder rund? Weich oder rau?“\nAchtet darauf, dass niemand etwas in den Mund nimmt.",
+    "kinder": "Station Riechen: Ein Kind schließt die Augen, das andere hält ein Döschen mit Nummer hin, dann wird geraten und nachgesehen.\nStation Schauen: Betrachten ein Blatt mit der Lupe, zeichnen es und kreisen Wörter ein.\nStation Bild und Name: Beschriften die Bilder der vier Kräuter.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b3"
+     },
+     {
+      "typ": "frei",
+      "name": "je Station: Döschen mit Nummern, Kräutertöpfe, Lupen"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Jeder Sinn bekommt eine eigene Station. Die Kinder kommen mehrmals mit den Namen in Berührung, ohne dass es eintönig wird.",
+    "auftrag": [
+     "27 Minuten",
+     "Arbeitet an drei Stationen: riechen, schauen und zeichnen, benennen.",
+     "In Dreiergruppen, beim Riechen zu zweit",
+     "Stationskarten, Wortspeicher",
+     "Fertig, wenn jede Station bearbeitet ist.",
+     "Döschen umdrehen und den Namen auf dem Boden lesen",
+     "Kräuterblatt und Bilderblatt"
+    ]
+   },
+   {
+    "phase": "Bewegungspause",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [],
+    "lehrer": "Sagt an: „Wachst wie ein Rosmarinstrauch, bleibt klein wie Thymian am Boden.“",
+    "kinder": "Recken sich hoch, machen sich klein und schütteln Arme und Beine aus.",
+    "medien": [],
+    "kommentar": "Die Pause nimmt die Wuchsform zweier Kräuter spielerisch auf und bringt Ruhe für den Rundgang."
+   },
+   {
+    "phase": "Anwendung",
+    "min": 15,
+    "soz": [
+     "pa"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Erkunden",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Geht mit der Klasse zum Kräuterbeet oder zu den aufgestellten Töpfen ohne Schilder.\nGibt den Auftrag: „Findet Salbei. Reibt ein Blatt und prüft mit der Nase.“\nLässt Paare ihren Fund begründen: „Woran hast du es erkannt?“",
+    "kinder": "Suchen zu zweit nach den vier Kräutern.\nReiben ein Blatt, riechen und nennen den Namen.\nBegründen: „Die Blätter sind graugrün und weich, es ist Salbei.“\nLegen am Ende die Namensschilder zu den Pflanzen.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "Kräuterbeet oder vier Töpfe ohne Schilder, Namensschilder"
+     }
+    ],
+    "kommentar": "Das Wiederfinden zeigt, ob das Wissen auch außerhalb der Stationen trägt. Die zweite Prüfung durch den Partner sichert ab.",
+    "auftrag": [
+     "12 Minuten",
+     "Findet alle vier Kräuter und legt das Namensschild dazu.",
+     "Zu zweit",
+     "Bildkarte, reiben und riechen",
+     "Fertig, wenn alle vier Schilder richtig liegen.",
+     "Vergleicht mit dem Nachbarpaar.",
+     "Kräuterbeet oder Töpfe ohne Schilder"
+    ]
+   },
+   {
+    "phase": "Sicherung",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Zeigt ein Blatt, das die Kinder nicht kennen, und fragt: „Es riecht gut. Darf ich es essen?“\nSammelt die Antworten und lässt die Regel aufsagen.\nFragt: „Welches Kraut habt ihr am leichtesten erkannt? Warum?“",
+    "kinder": "Antworten: „Nein, ich kenne es nicht sicher.“\nSprechen die Regel.\nVergleichen zum Beispiel Rosmarin (schmale Blätter) und Salbei (breitere Blätter).",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "unbekanntes Blatt, zum Beispiel aus dem Zimmer, verschlossen in einer Tüte"
+     }
+    ],
+    "kommentar": "Die neue Situation prüft, ob die Regel verstanden ist und nicht nur aufgesagt wird."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Smileys"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Lässt jedes Kind ein Döschen wählen und den Namen sagen.\nGibt die Smiley-Karten aus: „Ich kenne die vier Kräuter.“",
+    "kinder": "Riechen, nennen den Namen und zeigen ein Smiley.\nSagen, welches Kraut sie zu Hause suchen wollen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Döschen mit Nummern, Smiley-Karten"
+     }
+    ],
+    "kommentar": "Am Ende zeigt sich für jedes Kind, welche Kräuter noch eine Wiederholung brauchen."
+   }
+  ],
+  "material": "Je vier Töpfe Pfefferminze, Salbei, Rosmarin, Thymian (für Erweitert zusätzlich Lavendel)\nVerschlossene Döschen mit zerriebenen Blättern, unten mit Nummer und Namen beschriftet, Lupen, Namensschilder mit Bild, Bildkarten der Kräuter\nStationskarten, Kräuterblatt, Bilderblatt, Timer, Smiley-Karten, ein unbekanntes Blatt in einer Tüte\nAlternativ ohne Beet: vier Töpfe ohne Schilder auf dem Schulhof",
+  "notizen": "Didaktischer Schwerpunkt\n– Vier Kräuter sicher an Blatt und Duft erkennen. Mehr Kräuter wären für Klasse 2 zu viel.\n– Die Regel „Nur schauen, nicht kauen“ steht am Anfang und am Ende. In dieser Stunde wird nichts gegessen.\n\nDifferenzierung\n– Basis: drei Kräuter, Bildkarten, Wörter zum Einkreisen.\n– Erweitert: fünftes Kraut Lavendel, zwei Kräuter vergleichen, Begründung beim Wiederfinden.\n– Sprache: Die Wörter Blatt, schmal, rund, weich, würzig, frisch hängen mit Skizze an der Tafel.\n\nWenn die Zeit knapp wird\n– Die Station Bild und Name wird in die nächste Stunde verschoben.\n\nSicherheit\n– Vorher Allergien erfragen. Nichts kosten, Hände nach den Stationen waschen.\n– Nur Kräuter verwenden, die ungespritzt sind und sicher bestimmt wurden.",
+  "sachanalyse": "Küchenkräuter\n– Im Alltag und im Garten meint man mit Kräutern Pflanzen, die man nutzt [[lkb 92]]\n– Rosmarin, Thymian, Salbei und Lavendel sind Zwergsträucher [[lkb 92]]\n– Kräuter eignen sich für Schulgartenanfänger und für erste Erfahrungen mit biologischer Vielfalt [[lkb 91–92]]\nDuft und Blatt\n– Viele Küchenkräuter stammen aus den Ländern rund um das Mittelmeer und verströmen an heißen Tagen einen intensiven Duft [[lkbm 4.8]]\n– Jedes Mittelmeerkraut duftet anders, daran kann man es erkennen [[lkbm 4.8]]\n– Auf der Blattunterseite sitzen Öldrüsen, die ätherische Öle bilden und abgeben [[lkbm 4.12]]\n– Pfefferminze ist wohl aus Wasserminze, Rossminze und Rundblättriger Minze entstanden [[lkbm 4.9]]\n– Jede Minze duftet, schmeckt und sieht etwas anders aus [[lkbm 4.9]]\nSicherheit\n– Alle giftigen Pflanzen aus dem Schulgarten zu entfernen ist wenig sinnvoll, die Kinder sollen sie kennenlernen [[lkb 115–116]]\n– Man isst nur, was man sicher kennt, sonst gilt: nur schauen, nicht kauen [[lkb 115–116]]",
+  "lernvoraussetzungen": "Die Kinder haben schon Kräuter in der Küche oder im Garten gesehen. Die Namen sind vielen nicht sicher. An Stationen in kleinen Gruppen zu arbeiten, ist bekannt oder wird kurz erklärt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "mit allen Sinnen beobachten und Eindrücke benennen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "Wörter wie schmal, rund und weich verstehen",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "in kleinen Gruppen an Stationen wechseln",
+     "kb": "selbst",
+     "tz": [
+      1,
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Alle grünen Blätter mit gutem Duft sind essbar.",
+     "b": [
+      "bfrgp",
+      ""
+     ]
+    },
+    {
+     "t": "Alle Kräuter riechen ähnlich."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Bildkarten und Wörter zum Einkreisen für Kinder mit Schreibschwierigkeiten",
+     "art": "diff"
+    },
+    {
+     "t": "Fünftes Kraut Lavendel für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Kräuternamen mit Silbenbögen an der Tafel",
+     "art": "sprache"
+    },
+    {
+     "t": "Döschen und Töpfe vorher beschriften",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können an den Kräutertöpfen richtig die Namen Pfefferminze, Salbei, Rosmarin und Thymian nennen.",
+   "Die Schülerinnen und Schüler können mit Nase und Augen genau Duft und Blätter der Kräuter beschreiben.",
+   "Die Schülerinnen und Schüler können am Beet sicher die vier Kräuter an Blatt und Duft wiederfinden.",
+   "Die Schülerinnen und Schüler können am Beispiel eines unbekannten Blattes in einem Satz erklären, warum man nur sicher bekannte Pflanzen isst."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Forscherheft: Meine vier Kräuter",
+   "s": {
+    "titel": "Meine vier Kräuter",
+    "groesse": 15,
+    "lin": "2"
+   },
+   "bs": [
+    {
+     "text": "Reibe ein Blatt. Zeichne es. Kreise ein, was passt.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "zellen": [
+      [
+       "Kraut",
+       "Mein Blatt",
+       "Blatt und Duft"
+      ],
+      [
+       "Pfefferminze",
+       "",
+       "schmal / rund\nfrisch / würzig\nweich / hart"
+      ],
+      [
+       "Salbei",
+       "",
+       "schmal / rund\nfrisch / würzig\nweich / hart"
+      ],
+      [
+       "Rosmarin",
+       "",
+       "schmal / rund\nfrisch / würzig\nweich / hart"
+      ],
+      [
+       "Thymian",
+       "",
+       "schmal / rund\nfrisch / würzig\nweich / hart"
+      ]
+     ],
+     "zl": 5,
+     "sp": 3,
+     "kopf": true,
+     "zh": 27,
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "gruen",
+     "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "anw": "Für Profis: Vergleiche zwei Kräuter.",
+     "loesung": "Rosmarin hat schmale Blätter. Salbei hat breitere Blätter.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Bild und Name",
+   "s": {
+    "titel": "Wie heißt das Kraut?",
+    "groesse": 16,
+    "lin": "2"
+   },
+   "bs": [
+    {
+     "anw": "Schreibe den Namen unter das Bild.",
+     "sym": [
+      "schreiben"
+     ],
+     "satz": "sb-kraeuter-wildpflanzen-kuechenkraeuter",
+     "modus": "beschriften",
+     "n": 4,
+     "items": [
+      "schulgarten/fibel/pfefferminze",
+      "schulgarten/fibel/salbei",
+      "schulgarten/fibel/rosmarin",
+      "schulgarten/fibel/thymian"
+     ],
+     "fest": true,
+     "artikel": false,
+     "speicher": true,
+     "luecken": "vokale",
+     "kart": "paare",
+     "gr": 44,
+     "gross": "normal",
+     "spalten": "2",
+     "anordnung": "oben",
+     "lage": "unter",
+     "zeilen": 1,
+     "wahlen": 3,
+     "wortPos": "unten",
+     "rahmen": true,
+     "name": true,
+     "typ": "bildwort",
+     "mix": [
+      0.1134020618556701,
+      0.4948453608247423,
+      0.8762886597938144,
+      0.25773195876288657,
+      0.6391752577319587,
+      0.020618556701030927,
+      0.4020618556701031,
+      0.7835051546391752,
+      0.16494845360824742,
+      0.5463917525773195,
+      0.9278350515463918,
+      0.30927835051546393,
+      0.6907216494845361,
+      0.07216494845360824,
+      0.4536082474226804,
+      0.8350515463917526,
+      0.21649484536082475,
+      0.5979381443298969,
+      0.979381443298969,
+      0.36082474226804123,
+      0.7422680412371134,
+      0.12371134020618557,
+      0.5051546391752577,
+      0.8865979381443299,
+      0.26804123711340205,
+      0.6494845360824743,
+      0.030927835051546393,
+      0.41237113402061853,
+      0.7938144329896907,
+      0.17525773195876287,
+      0.5567010309278351,
+      0.9381443298969072,
+      0.31958762886597936,
+      0.7010309278350515,
+      0.08247422680412371,
+      0.4639175257731959,
+      0.845360824742268,
+      0.2268041237113402,
+      0.6082474226804123,
+      0.9896907216494846
+     ],
+     "abl": {
+      "schulgarten/fibel/pfefferminze": [
+       "schulgarten/fibel/thymian",
+       "schulgarten/fibel/schnittlauch",
+       "schulgarten/fibel/petersilie"
+      ],
+      "schulgarten/fibel/salbei": [
+       "schulgarten/fibel/petersilie",
+       "schulgarten/fibel/schnittlauch",
+       "schulgarten/fibel/thymian"
+      ],
+      "schulgarten/fibel/rosmarin": [
+       "schulgarten/fibel/basilikum",
+       "schulgarten/fibel/thymian",
+       "schulgarten/fibel/petersilie"
+      ],
+      "schulgarten/fibel/thymian": [
+       "schulgarten/fibel/rosmarin",
+       "schulgarten/fibel/pfefferminze",
+       "schulgarten/fibel/basilikum"
+      ]
+     },
+     "pos": {
+      "schulgarten/fibel/pfefferminze": 0.20662165916581243,
+      "schulgarten/fibel/salbei": 0.9130645117496639,
+      "schulgarten/fibel/rosmarin": 0.44014101214297274,
+      "schulgarten/fibel/thymian": 0.6753284363302384
+     }
+    },
+    {
+     "titel": "Regel",
+     "text": "Nur schauen, nicht kauen! Ich esse nur, was ein Erwachsener sicher kennt.",
+     "stil": "merk",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Male für jedes Kraut, das du im Beet findest, einen Stern aus: ☆ ☆ ☆ ☆",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "name": "Stationskarten",
+   "s": {
+    "titel": "Unsere Stationen",
+    "groesse": 16
+   },
+   "bs": [
+    {
+     "titel": "Station 1: Riechen",
+     "text": "1. Ein Kind macht die Augen zu.\n2. Das andere hält ein Döschen hin.\n3. Rate den Namen.\n4. Schau unten auf das Döschen.",
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "titel": "Station 2: Schauen und zeichnen",
+     "text": "1. Nimm ein Blatt und die Lupe.\n2. Zeichne das Blatt in die Tabelle.\n3. Kreise ein, was passt.",
+     "stil": "tipp",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "titel": "Station 3: Bild und Name",
+     "text": "1. Schau dir die Bilder an.\n2. Schreibe den Namen darunter.\n3. Vergleiche mit dem Topf.",
+     "stil": "idee",
+     "align": "links",
+     "typ": "kasten"
+    }
+   ]
+  }
+ ]
+}

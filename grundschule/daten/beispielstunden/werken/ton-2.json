@@ -1,0 +1,397 @@
+{
+ "thema": "werken/ton",
+ "titel": "Henkel dran und er bleibt dran: Fabeltiere fürs Klassenmuseum",
+ "kurz": "Die Kinder vergleichen zwei Henkel, üben das Anritzen und Verstreichen und bauen ein Fabeltier, an dem mindestens drei Teile halten.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Arbeitsschritte planen und beim Verbinden von Tonteilen sachgerecht ausführen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-we-g4",
+    "t": "Arbeitsschritte planen und sachgerecht ausführen"
+   }
+  },
+  "kinderziel": "Heute lerne ich, wie Tonteile fest zusammenhalten, und baue mein eigenes Fabeltier.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in einer Skizze",
+     "mass": "mit mindestens drei angesetzten Teilen",
+     "inhalt": "ein Fabeltier",
+     "op": "planen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit kompaktem Körper und drei kurzen, dicken Teilen aus der Bildleiste",
+     "erw": "mit hohlem Körper, Kordel oder Zopf und einem abstehenden Teil samt Stütze"
+    },
+    "daw": "planen",
+    "quelle": {
+     "id": "th26-we-g3",
+     "t": "eigene Ideen und Meinungen entwickeln und vertreten"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Ansetzen der Tonteile",
+     "mass": "auf beiden Ansatzflächen und rundherum",
+     "inhalt": "das Anritzen und Verstreichen",
+     "op": "ausführen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "an kurzen, dicken Teilen mit der Schrittkarte",
+     "erw": "auch an einem abstehenden Teil, das gestützt werden muss"
+    },
+    "daw": "ausfuehren",
+    "quelle": {
+     "id": "th26-we-g4",
+     "t": "Arbeitsschritte planen und sachgerecht ausführen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Vergleich der beiden Henkelstücke",
+     "mass": "mit dem Wort anritzen",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum ein nur angedrücktes Teil abfallen kann"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Der Henkel hält, weil …“",
+     "erw": "mit den Wörtern anritzen, verstreichen und einem Rat für abstehende Teile"
+    },
+    "daw": "erkunden"
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Museumsrundgang",
+     "mass": "mit Namensschild und zwei Sätzen",
+     "inhalt": "das eigene Fabeltier",
+     "op": "vorstellen"
+    },
+    "th": [
+     "selbst",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit Name und Fähigkeit nach dem Satzmuster „Mein Wesen heißt … Es kann …“",
+     "erw": "mit der Erklärung, welches Teil am schwierigsten zu befestigen war"
+    },
+    "daw": "praesentieren"
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Zwei Henkel, ein Rätsel",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Versuch",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Legt zwei getrocknete Probestücke in die Mitte: A mit nur angedrücktem Henkel, B mit angeritztem und verstrichenem Henkel.\nFragt: „Sehen beide gleich aus? Was passiert, wenn ich sanft am Henkel ziehe?“\nZieht über einem Tuch erst an A, dann an B.\nFragt: „Was könnte bei B anders gemacht worden sein? Schau dir die Bruchstelle an.“\nStellt das Ziel vor: „Wir bauen Fabeltiere für unser Klassenmuseum. Nichts darf abfallen.“",
+    "kinder": "Betrachten die Stücke, ohne sie anzufassen.\nVermuten: „Beide halten.“ „Der dicke hält.“\nSehen: A löst sich, B bleibt dran.\nBeschreiben die glatte Bruchstelle: „Da war nur draufgedrückt.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "2 vorbereitete, getrocknete Probestücke, Tuch"
+     }
+    ],
+    "kommentar": "Der abfallende Henkel macht das Problem sichtbar, bevor die Technik gezeigt wird. So wissen die Kinder, wofür sie das Anritzen brauchen."
+   },
+   {
+    "phase": "Üben: Ritzen, setzen, streichen",
+    "min": 12,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Vormachen",
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Macht vor: 1 Stelle am Körper mit der Gabel kreuz und quer anritzen. 2 Auch das Ansatzende der Tonwurst anritzen. 3 Aneinanderdrücken und leicht drehen. 4 Rundherum mit dem Daumen vom Teil auf den Körper streichen, bis keine Fuge zu sehen ist.\nGibt jedem Kind einen Probeklumpen (walnussgroß) und eine Wurst.\nSagt: „Prüft gegenseitig: Seht ihr noch eine Rille?“\nLässt die Probe danach wieder zum Klumpen kneten.",
+    "kinder": "Schauen zu und machen die vier Schritte mit den Händen in der Luft mit.\nRitzen beide Flächen an, setzen an und verstreichen.\nZeigen dem Partnerkind die Nahtstelle. Das Partnerkind sagt: „Fuge zu“ oder „Hier noch streichen“.\nHeben das Übungsstück vorsichtig an der Wurst an: Bleibt es dran?",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Probeton, Gabeln, Modellierhölzer, Schrittkarte 1 bis 4, Wasserschälchen"
+     }
+    ],
+    "kommentar": "Die Technik wird an einem Wegwerfstück geübt, damit Fehler nichts kosten. Das Partnerkind schaut gezielt auf die Fuge.",
+    "auftrag": [
+     "9 Minuten",
+     "Setze eine Wurst an einen Klumpen: ritzen, setzen, drehen, verstreichen.",
+     "Zu zweit, jedes Kind ein Stück",
+     "Schrittkarte",
+     "Fertig, wenn keine Fuge mehr zu sehen ist.",
+     "Das Partnerkind prüft die Nahtstelle.",
+     "Übungsstück mit angesetzter Wurst"
+    ]
+   },
+   {
+    "phase": "Fabeltier planen",
+    "min": 8,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zeigt die Bildleiste an der Tafel: Kopf, Beine, Flügel, Schwanz, Horn, Ohren, Flossen.\nSagt: „Dein Tier gibt es noch nicht. Zeichne es und kreise ein, was du ansetzt. Mindestens drei Teile.“\nTeilt die beiden Wege auf: kompakt mit dicken Teilen oder hohl mit Verzierung und einem abstehenden Teil.\nFragt bei dünnen Teilen: „Wie dick wird das? Kann es abbrechen?“",
+    "kinder": "Wählen ihren Weg.\nZeichnen eine Skizze und kreisen die angesetzten Teile ein.\nÜberlegen einen Namen und eine Fähigkeit.\nBesprechen leise: „Die Beine mache ich kurz und dick.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Skizzenpapier, Bildleiste an der Tafel"
+     }
+    ],
+    "kommentar": "Die Skizze legt die Ansatzstellen vorher fest. So wird aus dem Basteln eine Planung, die man später vergleichen kann.",
+    "auftrag": [
+     "8 Minuten",
+     "Zeichne dein Fabeltier und kreise mindestens drei Ansatzteile ein.",
+     "Allein",
+     "Bildleiste",
+     "Fertig, wenn drei Teile eingekreist sind.",
+     "Selbst zählen: eins, zwei, drei",
+     "Skizze zum Fabeltier"
+    ]
+   },
+   {
+    "phase": "Körper formen und garnieren",
+    "min": 34,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Vormachen"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Teilt jedem Kind eine Portion Ton (etwa wie eine Orange) auf einer Unterlage aus.\nZeigt den Körper: Kugel formen, von unten mit dem Daumen eine Höhle drücken, Wand etwa fingerdick. Beim hohlen Weg: wie eine Schale aufweiten und umgedreht hinstellen.\nKontrolliert nach 10 Minuten jede Höhle und jede erste Naht.\nSagt: „Dicker als dein Daumen? Dann von unten ein Loch mit dem Holzstäbchen.“\nZeigt für abstehende Teile eine Stütze aus zerknülltem Zeitungspapier.\nRuft nach 25 Minuten: „Jetzt Verzierungen und Gesicht.“",
+    "kinder": "Formen den Körper und höhlen ihn aus.\nRitzen jede Stelle an beiden Flächen an, setzen an und verstreichen.\nHalten die Wand beim Ansetzen mit den Fingern von innen.\nErweitert: rollt Kordeln oder Zöpfe, garniert sie an und stützt das abstehende Teil.\nWer fertig ist, ritzt den Namen unten ein und glättet mit feuchtem Schwamm.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Ton, Unterlagen, Gabeln, Modellierhölzer, Holzstäbchen, Schwämmchen, Wasserschälchen, Zeitungspapier"
+     },
+     {
+      "typ": "werkz",
+      "ref": "laut",
+      "name": "Lautstärke-Anzeige"
+     }
+    ],
+    "kommentar": "Die lange Arbeitszeit erlaubt, jede Naht in Ruhe zu schließen. Die frühe Kontrolle fängt offene Fugen ab, solange der Ton noch feucht ist.",
+    "auftrag": [
+     "34 Minuten",
+     "Forme den Körper hohl und setze mindestens drei Teile fest an.",
+     "Allein, Hilfe bei Bedarf vom Nachbarkind",
+     "Skizze und Schrittkarte",
+     "Fertig, wenn keine Fuge sichtbar ist und dein Tier steht.",
+     "Prüfe jede Naht mit den Augen und zeige sie dem Nachbarkind.",
+     "Fabeltier aus Ton"
+    ]
+   },
+   {
+    "phase": "Ton aufräumen",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [],
+    "lehrer": "Stellt das Trockenbrett an einen zugfreien Platz und verteilt Dienste.\nSagt: „Die Tiere bleiben auf ihrer Unterlage. Ton wischen wir nass, wir kehren nicht.“\nLässt das Waschwasser in einen Eimer gießen, nicht ins Waschbecken.",
+    "kinder": "Stellen das Tier auf der Unterlage vorsichtig in die Tischmitte, nie an einem Teil anfassen.\nKneten Reste zusammen in die Kiste, wischen nass.\nWaschen die Hände und cremen sie ein.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Trockenbrett, luftdichte Kiste, Eimer, Lappen, Hautcreme"
+     }
+    ],
+    "kommentar": "Der Transport an der Unterlage schützt die frischen Nähte. Feste Dienste halten den Raum sicher und sauber."
+   },
+   {
+    "phase": "Namensschild und Museumsrundgang",
+    "min": 12,
+    "soz": [
+     "ea",
+     "kl"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Schreiben",
+     "Galeriegang"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Verteilt Schildkarten mit den Zeilen „Name: …“ und „Es kann: …“.\nSagt: „Stelle das Schild vor dein Tier. Beim Rundgang wird nur geschaut, nicht angefasst.“\nLässt die Hälfte der Kinder gehen, die andere erklärt. Nach 3 Minuten Wechsel.\nLässt danach die Tiere zum Trockenbrett bringen.",
+    "kinder": "Schreiben Name und Fähigkeit.\nStellen das Schild vor ihr Tier.\nDie einen erklären ihr Wesen in zwei Sätzen, die anderen stellen eine Frage.\nWechseln nach dem Zeichen.\nTragen am Ende ihr Tier mit beiden Händen an der Unterlage zum Trockenbrett, nie an einem Teil.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "24 Schildkarten, Bleistifte"
+     }
+    ],
+    "kommentar": "Das Schild macht aus der Figur ein Ausstellungsstück und verlangt genaue Wörter. In zwei Runden spricht jedes Kind, niemand wartet nur.",
+    "auftrag": [
+     "12 Minuten",
+     "Schreibe das Schild und stelle dein Tier im Rundgang vor.",
+     "Allein schreiben, dann in zwei Hälften",
+     "Satzmuster auf der Karte",
+     "Fertig, wenn du dein Tier einmal erklärt hast.",
+     "Ein Kind stellt eine Frage, du antwortest.",
+     "Schild und Museumsrundgang"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Zeigt noch einmal A und B: „Was rätst du jemandem, der einen Drachenflügel ansetzen will?“\nFragt: „Welche Stelle war bei dir am schwierigsten?“\nErklärt: „Die Tiere trocknen jetzt viele Tage. Erst trocken dürfen sie in den Ofen.“\nLässt die Daumenprobe zeigen: „Ich kann Teile fest verbinden.“",
+    "kinder": "Sagen: „Beide Seiten ritzen und verstreichen.“ „Eine Stütze darunter.“\nNennen ihre schwierige Stelle.\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Probestücke A und B"
+     }
+    ],
+    "kommentar": "Der Rat für ein neues Teil überträgt die Technik. Der Ausblick auf das Trocknen erklärt, warum das Ergebnis noch Geduld braucht."
+   }
+  ],
+  "material": "Vorher: 2 Probestücke (A Henkel nur angedrückt, B angeritzt und verstrichen), mehrere Tage getrocknet\nJe Kind: Ton wie eine Orange, 1 walnussgroßer Probeklumpen mit Wurst, wasserfeste Unterlage, Gabel, Modellierholz, Holzstäbchen, Skizzenpapier, Schildkarte\nJe Paar: Wasserschälchen, Schwämmchen. Je Tisch: Schrittkarte 1 bis 4, Zeitungspapier für Stützen\nBasis: Bildleiste, kompakter Körper, drei dicke Teile. Erweitert: hohler Körper, Kordel oder Zopf, ein abstehendes Teil mit Stütze\nTrockenbrett, luftdichte Kiste, Eimer, Lappen, Hautcreme, bei Bedarf dünne Handschuhe\nVorher ausprobieren: Ton weich genug? Fällt A bei sanftem Zug ab und hält B? Brennmöglichkeit klären",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine Technik: Teile halten, wenn beide Ansatzflächen angeritzt und innig verstrichen werden.\n– Das Fantasiewesen lässt freie Entscheidungen zu, die Verbindung ist für alle gleich streng.\n\nSchrittkarte (je Tisch eine)\n– 1 Ritze beide Stellen mit der Gabel.\n– 2 Drücke das Teil an und drehe es ein wenig.\n– 3 Streiche rundherum vom Teil auf den Körper.\n– 4 Schau nach: Siehst du noch eine Fuge?\n\nTafelbild\n– Überschrift: Dran bleibt dran\n– ritzen, setzen, verstreichen, prüfen\n– Bildleiste: Kopf, Beine, Flügel, Schwanz, Horn, Ohren, Flossen\n\nDie Probestücke\n– Beide eine Woche vorher aus demselben Ton. A: den Henkel nur leicht auf die glatte, schon etwas angetrocknete Fläche drücken. B: beide Flächen anritzen und gut verstreichen.\n– Beim Test nur sanft ziehen und über einem Tuch arbeiten. Hält A trotzdem, neu und noch loser ansetzen.\n\nDifferenzierung\n– Basis: kompakter Körper mit Daumenloch von unten, drei kurze dicke Teile, Satzanfang beim Schild.\n– Erweitert: Körper wie eine umgedrehte Schale, Kordel oder Zopf, ein abstehendes Teil mit Stütze. Die Stütze bleibt bis zum Trocknen.\n– Kinder, die Ton ungern anfassen, arbeiten mit Modellierholz und dünnen Handschuhen.\n– Früher fertig: Muster mit dem Stäbchen eindrücken oder ein Nest für das Wesen aus Restton formen.\n\nNach der Stunde\n– Langsam und ohne Zugluft trocknen. Stützen nach dem Trocknen und vor dem Brennen entfernen.\n– Gebrannt wird nur ganz trocken und nur durch Erwachsene im geeigneten Ofen. Ohne Ofen bleiben die Figuren zerbrechliche Ausstellungsstücke.\n\nSicherheit\n– Ton und Werkzeug nicht in den Mund, am Werkplatz nicht essen und trinken.\n– Gabel und Holzstäbchen nur zum Ritzen und Bohren, nicht auf andere richten.\n– Nassen Ton vom Boden sofort aufwischen, er ist glatt. Nicht trocken kehren.\n– Offene Stellen an den Händen: Handschuhe. Danach Hände eincremen.\n\nWenn die Zeit knapp wird\n– Schild nur mit dem Namen, der Rundgang nur in der Tischgruppe.\n– Verzierungen weglassen, die Ansätze haben Vorrang.",
+  "sachanalyse": "Teile verbinden\n– Beim Garnieren wird die Ansatzfläche am Körper und am Teil mit einer Gabel o. Ä. angeritzt und das Teil innig mit dem Körper verstrichen [[dgk 14]]\n– Auch Kordeln, Zöpfe und ähnliche Bordüren lassen sich angarnieren [[dgk 14]]\nZustände des Tons\n– Feuchter Ton ist plastisch und lässt sich formen, aufbauen und verstreichen [[dgk 7–8, 13, 15–18]]\n– Lederharter Ton erlaubt nur noch geringe Formkorrekturen [[dgk 7–8, 13, 15–18]]\n– Getrocknete Stücke haben etwa die Festigkeit von Kreide und halten äußeren Kräften wenig stand [[dgk 8]]\n– Sand oder Schamotte wirken dem Schrumpfen entgegen, mindern aber die Formbarkeit [[dgk 8]]\nBrennen und Ordnung\n– Massive Teile werden ausgehöhlt oder bekommen Entlüftungsbohrungen [[dgk 16]]\n– Noch feuchte Rohlinge dürfen auf keinen Fall in den Ofen [[dgk 16]]\n– Ton ist glitschig, deshalb werden Möglichkeiten zum Säubern und Trocknen von Händen und Geräten eingeplant [[dgk 10]]\n– Verschüttetes Material wird sofort beseitigt und nass oder mit dem Staubsauger gereinigt [[nepsi]]",
+  "lernvoraussetzungen": "Die Kinder haben Ton oder Knete schon gedrückt und gerollt und können eine einfache Form herstellen. Eine Skizze zu zeichnen und danach zu arbeiten, gelingt den meisten mit etwas Hilfe.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Ton zu Kugeln und Würsten formen",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "eine einfache Skizze zeichnen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "Werkzeug und Platz sauber halten",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "vor anderen kurz über das eigene Werk sprechen",
+     "kb": "selbst",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Fest andrücken reicht, damit ein Teil hält."
+    },
+    {
+     "t": "Was feucht hält, hält auch nach dem Trocknen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Zwei Wege: kompakt mit dicken Teilen oder hohl mit Kordel und Stütze",
+     "art": "diff"
+    },
+    {
+     "t": "Schrittkarte und Bildleiste",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter anritzen und verstreichen vormachen und an die Tafel schreiben",
+     "art": "sprache"
+    },
+    {
+     "t": "Probestücke eine Woche vorher fertigen",
+     "art": "material"
+    },
+    {
+     "t": "Trockenbrett, Dienste und Eimer für Waschwasser bereitstellen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können in einer Skizze mit mindestens drei angesetzten Teilen ein Fabeltier planen.",
+   "Die Schülerinnen und Schüler können beim Ansetzen der Tonteile auf beiden Ansatzflächen und rundherum das Anritzen und Verstreichen ausführen.",
+   "Die Schülerinnen und Schüler können am Vergleich der beiden Henkelstücke mit dem Wort anritzen begründen, warum ein nur angedrücktes Teil abfallen kann.",
+   "Die Schülerinnen und Schüler können beim Museumsrundgang mit Namensschild und zwei Sätzen das eigene Fabeltier vorstellen."
+  ]
+ },
+ "blaetter": []
+}

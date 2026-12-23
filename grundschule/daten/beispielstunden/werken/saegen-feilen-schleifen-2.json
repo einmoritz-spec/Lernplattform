@@ -1,0 +1,522 @@
+{
+ "thema": "werken/saegen-feilen-schleifen",
+ "titel": "Kurve gekriegt: Laubsäge-Prüfung mit eigenem Tierpuzzle",
+ "kurz": "Die Kinder spannen die Laubsäge ein, machen den Sägeschein an Geraden und Kurven und sägen zu zweit ein dreiteiliges Tierpuzzle.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Mit der Laubsäge und dem Laubsägetischchen Sperrholz sachgerecht und sicher sägen, auch in Kurven",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-we-8",
+    "t": "das Sägen mit der Laubsäge und Laubsägetischchen"
+   }
+  },
+  "kinderziel": "Heute mache ich den Sägeschein und säge ein Tierpuzzle mit Kurven.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "zu zweit mit Hilfe der Regeln an der Tafel",
+     "mass": "richtig",
+     "inhalt": "ein Sägeblatt in die Laubsäge",
+     "op": "einspannen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "I",
+    "daw": "ausfuehren",
+    "diff": {
+     "an": true,
+     "basis": "mit farbiger Markierung am Griffende und Fingerprobe zur Richtung der Zähne",
+     "erw": "mit selbstständigem Prüfen der Spannung und Hilfe für ein anderes Paar"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "auf dem Laubsägetischchen",
+     "mass": "nah an der Linie und sicher",
+     "inhalt": "gerade und gebogene Linien",
+     "op": "aussägen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "II",
+    "daw": "ausfuehren",
+    "diff": {
+     "an": true,
+     "basis": "mit weiten Bögen der Schablone und geraden Trennschnitten",
+     "erw": "mit verzahnten Trennlinien und einem Innenausschnitt als Auge"
+    },
+    "quelle": {
+     "id": "th26-we-8",
+     "t": "das Sägen mit der Laubsäge und Laubsägetischchen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "für das eigene Tierpuzzle",
+     "mass": "stabil",
+     "inhalt": "zwei Trennlinien",
+     "op": "planen"
+    },
+    "th": [
+     "methode",
+     "sach"
+    ],
+    "ab": "II",
+    "daw": "planen",
+    "diff": {
+     "an": true,
+     "basis": "mit Tierschablone und zwei geraden Linien quer durch das Tier",
+     "erw": "mit eigenem Tier und zwei Zapfen, die ineinandergreifen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an der Schlangenlinie",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum man bei Kurven das Holz und nicht die Säge dreht"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "daw": "erkunden",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Ich drehe das Holz, weil …“",
+     "erw": "mit einer Erklärung, warum auch die Zähne zum Griff zeigen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Die Säge will nicht",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Sägt mit einer falsch eingespannten Laubsäge (Blatt nur locker, Zähne zeigen vom Griff weg) in ein festgeklemmtes Brettchen und wundert sich nur durch Blicke.\nFragt: „Irgendetwas stimmt nicht. Schaut genau auf das Blatt.“\nZeichnet die Zähne groß an die Tafel und lässt zwei Kinder mit der Lupe am Blatt nachsehen.\nZeigt ein fertiges Tierpuzzle aus drei Teilen: „Das sägt heute jedes Paar, mit Sägeschein.“",
+    "kinder": "Beobachten: Die Säge hüpft und kommt kaum ins Holz.\nVermuten: „Zu locker“, „Falsch herum“.\nEntdecken: „Die Zähne zeigen in die falsche Richtung.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Laubsäge mit falsch eingespanntem Blatt"
+     },
+     {
+      "typ": "frei",
+      "name": "festgeklemmtes Brettchen"
+     },
+     {
+      "typ": "frei",
+      "name": "fertiges Tierpuzzle"
+     }
+    ],
+    "kommentar": "Der Fehler ist mit bloßem Auge zu finden und führt direkt zur wichtigsten Regel beim Einspannen."
+   },
+   {
+    "phase": "Säge einspannen",
+    "min": 10,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Vormachen",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Macht langsam vor: Blatt zuerst am Griff festschrauben, Zähne zeigen zum Griff. Dann Griff an den Bauch, Bogen gegen die Tischkante drücken, oben festschrauben, loslassen.\nZeigt die Klangprobe: Das gespannte Blatt klingt beim Zupfen hell.\nTeilt je Paar Säge und Blatt aus und prüft jede Säge vor dem Sägen.",
+    "kinder": "Ein Kind drückt den Bogen, das andere schraubt, dann lösen und tauschen.\nPrüfen: Zähne weg vom Bogen, Spitzen zum Griff. Der Finger gleitet ganz leicht zum Griff hin, andersherum hakt es.\nZupfen und hören.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Paar: Laubsäge ohne Blatt, Sägeblatt"
+     }
+    ],
+    "kommentar": "Jedes Kind spannt selbst ein. Wer die Säge versteht, kann ein gerissenes Blatt später selbst wechseln.",
+    "auftrag": [
+     "9 Minuten",
+     "Spannt das Blatt ein, prüft es, löst es und tauscht.",
+     "Zu zweit",
+     "Regeln an der Tafel, Vormachsäge",
+     "Fertig, wenn jedes Kind einmal gespannt hat und das Blatt hell klingt.",
+     "Zähne zum Griff? Klingt es hell?",
+     "Säge einspannen"
+    ]
+   },
+   {
+    "phase": "Sägeschein",
+    "min": 18,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Zeigt: Tischchen festzwingen, aufrecht sitzen, Säge senkrecht, lange ruhige Züge, beim Ziehen nach unten schneidet sie.\nFragt an der Schlangenlinie: „Was drehst du, die Säge oder das Holz?“\nSchaut jedem Paar zu und stempelt oder zeichnet ab, wenn die drei Linien gelingen.\nWechselt gerissene Blätter gemeinsam mit dem Kind.",
+    "kinder": "Ein Kind sägt Gerade, Bogen und Schlangenlinie, das andere prüft: Säge senkrecht, Finger neben der Linie. Dann Tausch.\nDrehen bei Kurven das Brettchen und sägen dabei weiter, ohne zu drücken.\nKreuzen nach dem eigenen Sägen auf dem Blatt „geschafft“ oder „noch üben“ an.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar: Tischchen mit Zwinge, Übungsbrettchen mit vorgezeichneten Linien"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die drei Linien steigern die Schwierigkeit. Erst wer sie beherrscht, sägt am Werkstück, das senkt Ausschuss und Frust.",
+    "auftrag": [
+     "17 Minuten, je Kind 7 Minuten sägen",
+     "Säge Gerade, Bogen und Schlangenlinie.",
+     "Zu zweit, einer sägt, einer prüft, dann Tausch",
+     "Regeln an der Tafel, Partnerkind",
+     "Fertig, wenn beide ihre drei Linien gesägt haben.",
+     "Liegt der Schnitt nah an der Linie?",
+     "Sägeschein auf dem Blatt"
+    ]
+   },
+   {
+    "phase": "Puzzle planen",
+    "min": 10,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Think-Pair-Share",
+     "Schreiben"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Legt zwei Muster hin: eines mit breiten Teilen, eines mit einem dünnen Zipfel, der abgebrochen ist.\nFragt: „Wo bricht es leicht? Was muss eure Linie vermeiden?“\nRegel: Jedes Teil mindestens zwei Finger breit, Bögen weit.\nPrüft jede Zeichnung auf dem Holz, bevor gesägt wird.",
+    "kinder": "Füllen zuerst den Lückentext aus und vergleichen zu zweit.\nSkizzieren auf dem Blatt allein eine Idee und einigen sich zu zweit.\nZeichnen Tier und zwei Trennlinien auf das Puzzlebrettchen, das fast ganz ausgefüllt wird.\nTeilen auf, wer welche Hälfte des Umrisses und welche Trennlinie sägt.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar: Brettchen 12 cm × 9 cm, Schablonen"
+     }
+    ],
+    "kommentar": "Vor dem Sägen geplant, lässt sich noch radieren. Das Aufteilen sorgt dafür, dass beide sägen.",
+    "auftrag": [
+     "9 Minuten",
+     "Zeichnet Tier und zwei Trennlinien auf euer Brettchen.",
+     "Erst allein skizzieren, dann zu zweit entscheiden",
+     "Schablonen, Musterpuzzle",
+     "Fertig, wenn alle Linien auf dem Holz sind und die Lehrkraft genickt hat.",
+     "Jedes Teil zwei Finger breit?",
+     "Puzzleplan"
+    ]
+   },
+   {
+    "phase": "Puzzle sägen",
+    "min": 26,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Erinnert: erst der Umriss, dann die Trennlinien.\nHilft beim Ansetzen am Rand und beim Festhalten der letzten Zentimeter.\nSchaut nach 15 Minuten auf jedes Paar: Ist weniger als die Hälfte des Umrisses geschafft, lässt sie ihn weg und direkt die zwei Trennlinien durchs Brettchen sägen.\nZeigt Erweitert den Innenausschnitt: Loch mit dem Drillbohrer auf Abfallholz, Blatt durchfädeln, neu spannen.",
+    "kinder": "Sägen abwechselnd, jedes Kind eine Hälfte des Umrisses und eine Trennlinie.\nDas Partnerkind passt auf die Haltefinger auf und dreht sich nicht in die Säge.\nErweitert sägt nach dem Puzzle das Auge aus.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Sägen, Tischchen, Puzzlebrettchen, Ersatzblätter; Erweitert: Drillbohrer, Abfallholz"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die gerade gelernte Technik wird am eigenen Produkt gebraucht. Der Zeitpunkt zur Kontrolle sorgt dafür, dass jedes Paar ein Puzzle erhält.",
+    "auftrag": [
+     "26 Minuten",
+     "Sägt Umriss und Trennlinien.",
+     "Zu zweit, abwechselnd",
+     "Sägeregeln an der Tafel",
+     "Fertig, wenn das Tier in drei Teilen vor euch liegt.",
+     "Passen die Teile wieder zusammen?",
+     "Tierpuzzle"
+    ]
+   },
+   {
+    "phase": "Kanten brechen und Puzzletausch",
+    "min": 10,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Zeigt: Schleifpapier 120 um den Klotz, nur die Kanten leicht brechen.\nLässt die Sägen entspannen und ablegen.\nBittet, die Puzzles mit dem Nachbarpaar zu tauschen.",
+    "kinder": "Schleifen die Kanten, jedes Kind mindestens ein Teil.\nLösen die Spannung der Säge und räumen auf.\nPuzzeln das fremde Tier und sagen, was gut passt.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Paar: Schleifklotz, Schleifpapier 120"
+     }
+    ],
+    "kommentar": "Ein anderes Kind prüft, ob das Puzzle funktioniert. Das ist eine echte Rückmeldung zum Plan.",
+    "auftrag": [
+     "9 Minuten",
+     "Brecht die Kanten und tauscht die Puzzles.",
+     "Zu zweit, dann mit dem Nachbarpaar",
+     "Musterpuzzle",
+     "Fertig, wenn ihr das fremde Puzzle gelegt habt.",
+     "Nennt eine Stelle, die gut gesägt ist.",
+     "Puzzletausch"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Präsentation",
+     "Smileys"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Zeigt wieder die falsch eingespannte Säge: „Was rätst du mir?“\nFragt: „Wie habt ihr die Kurven geschafft?“\nLässt auf dem Blatt Aufgabe 3 in Stichworten beantworten und ein Smiley ankreuzen.",
+    "kinder": "Erklären Richtung der Zähne und Spannung.\nSchreiben Stichworte zu Aufgabe 3.\nAntworten: „Ich habe das Holz gedreht, die Säge blieb gerade.“\nKreuzen an und nennen ein Ziel für das nächste Sägen.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Laubsäge"
+     }
+    ],
+    "kommentar": "Der Rückgriff auf den Anfang zeigt, was nun jedes Kind erklären kann."
+   }
+  ],
+  "material": "Je Paar (12): 1 Laubsäge, 4 Sägeblätter für Holz (mittlere Zahnung), 1 Laubsägetischchen mit Schraubzwinge, 1 Übungsbrettchen Pappelsperrholz 4 mm (16 cm × 10 cm), 1 Puzzlebrettchen (12 cm × 9 cm), Bleistift, Radiergummi, Schleifklotz, Schleifpapier 120\nÜbungsbrettchen: in zwei Hälften geteilt, in jeder Hälfte vorgezeichnet: Gerade 3 cm, Bogen 5 cm, Schlangenlinie 6 cm, jeweils vom Rand aus\nBasis: Schablonen aus Pappe (Fisch, Wal, Schnecke, etwa 10 cm × 7 cm, nur weite Bögen)\nErweitert: 2 Drillbohrer mit 2-mm-Bohrer, Abfallholz\nJedes Kind: Blatt „Mein Sägeschein“\nLehrkraft: falsch eingespannte Säge, Lupe, gerissenes Sägeblatt, Musterpuzzle und Muster mit abgebrochenem Zipfel, Stempel, Staubsauger der Klasse M, Timer\nVorher ausprobieren: Selbst ein Puzzle mit diesem Holz sägen und die Zeit messen. Eine falsch eingespannte Säge muss deutlich schlecht sägen.",
+  "notizen": "Didaktischer Schwerpunkt\n– Kurven gelingen, wenn die Zähne zum Griff zeigen, man auf Zug sägt und das Holz statt der Säge dreht.\n– Raspel und Feile kommen heute nicht vor.\n\nTafelbild\n– Zähne weg vom Bogen, Spitzen zum Griff\n– Schneiden beim Ziehen nach unten\n– Säge senkrecht, Holz drehen\n– Nicht drücken, lange Züge\n– Zum Schluss langsam, Teil festhalten\n\nLösung zum Lückentext\n– unten, Griff, Holz, Säge\n\nPuzzle\n– Zwei Trennlinien ergeben drei Teile, wenn sie sich nicht kreuzen und jede von Rand zu Rand des Tieres läuft.\n– Weite Bögen sind leichter als enge Ecken.\n– Jedes Paar beschriftet seine Teile hinten mit den Anfangsbuchstaben.\n\nDifferenzierung\n– Basis: Schablone, gerade oder weit gebogene Trennlinien, Markierung am Griffende.\n– Erweitert: verzahnte Trennlinien mit Zapfen, Auge als Innenausschnitt, Spannprüfung für andere.\n– Sprache: Bogen, Griff, Sägeblatt, Zahn, Tischchen am Gegenstand benennen.\n\nSicherheit\n– Tischchen fest anzwingen, Finger liegen neben und hinter der Schnittlinie, nie davor.\n– Nur eine Person sägt, das Partnerkind hält Abstand zum Arm.\n– Säge liegt flach, Blatt nach innen zum Tisch, getragen wird sie nach unten hängend.\n– Gerissene Blätter sofort in eine Dose.\n– Beim Bohren liegt das Holz auf Abfallholz und ist mit der Zwinge festgespannt.\n\nWenn die Zeit knapp wird\n– Umriss weglassen und nur die zwei Trennlinien sägen.\n– Kantenschleifen in die nächste Stunde legen.",
+  "sachanalyse": "Die Laubsäge\n– Die Laubsäge arbeitet auf Zug, die Zähne zeigen nach unten, also zum Griff [[urwfls]]\n– Sie bearbeitet Sperrholz oder dünne Brettchen und eignet sich für Rundungen, Schweifschnitte und filigrane Teile wie Puzzleteile [[urwfls]]\n– Das Sägeblatt ist auswechselbar, Schnitte sind geradlinig bis zu engen Kurven möglich [[swk 39–40, 42]]\n– Weiches Pappelsperrholz von 4 mm eignet sich gut [[lihhwz]]\nEinspannen und Sägen\n– Das Blatt wird zuerst an der unteren Schraube eingesetzt [[lihhwz]]\n– Für Kurven dreht man das Werkstück, nicht die Säge, beim Abwärtssägen drückt man leicht nach vorne [[hhholz]]\n– Zum Einstieg eignen sich 4 mm Pappelsperrholz oder Graupappe [[hhholz]]\nSicher arbeiten\n– Zum Schluss sägt man vorsichtig und hält das Werkstück fest [[lihhwz]]\n– Das Holz darf nur wenig über die Tischkante ragen und der Unterarm muss sich frei bewegen können [[lihhwz]]\n– Die Schraubzwinge spannt einzelne Werkstückteile, die Sägelade oder Pressbretter fest [[swk 39–40, 42]]",
+  "lernvoraussetzungen": "Die Kinder kennen die Werkraumregeln und haben schon mit einer Säge in einer Sägelade gearbeitet oder dabei zugesehen. Sie können nach Linien zeichnen und zu zweit abwechselnd arbeiten.",
+  "lv": {
+   "vw": [
+    {
+     "t": "sich beim Arbeiten mit Werkzeug an vereinbarte Regeln halten",
+     "kb": "selbst",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "eine Form auf Holz zeichnen oder mit Schablone umfahren",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "Werkzeugteile wie Griff und Blatt benennen",
+     "kb": "sach",
+     "tz": [
+      1,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Eine Säge muss man beim Sägen fest drücken."
+    },
+    {
+     "t": "Bei Kurven dreht man die Säge wie einen Stift."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Schablonen und Griffmarkierung für die Basis",
+     "art": "diff"
+    },
+    {
+     "t": "Innenausschnitt und Zapfen für schnelle Paare",
+     "art": "diff"
+    },
+    {
+     "t": "Übungsbrettchen vorher anzeichnen",
+     "art": "material"
+    },
+    {
+     "t": "Ersatzblätter und Dose für gerissene Blätter bereitlegen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können zu zweit mit Hilfe der Regeln an der Tafel richtig ein Sägeblatt in die Laubsäge einspannen.",
+   "Die Schülerinnen und Schüler können auf dem Laubsägetischchen nah an der Linie und sicher gerade und gebogene Linien aussägen.",
+   "Die Schülerinnen und Schüler können für das eigene Tierpuzzle stabil zwei Trennlinien planen.",
+   "Die Schülerinnen und Schüler können an der Schlangenlinie mit eigenen Worten begründen, warum man bei Kurven das Holz und nicht die Säge dreht."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Mein Sägeschein",
+   "s": {
+    "titel": "Mein Sägeschein",
+    "groesse": 14,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "anw": "Setze die Wörter ein.",
+     "text": "Die Zähne zeigen nach [unten], also zum [Griff]. Bei Kurven drehe ich das [Holz] und nicht die [Säge].",
+     "speicher": true,
+     "laenge": "gleich",
+     "reihe": [
+      2,
+      0,
+      3,
+      1
+     ],
+     "extra": false,
+     "extraAnz": 3,
+     "extraText": "",
+     "gsgl": "",
+     "lzahl": 4,
+     "typ": "lueckentext"
+    },
+    {
+     "zellen": [
+      [
+       "Das habe ich gesägt",
+       "geschafft",
+       "noch üben"
+      ],
+      [
+       "gerade Linie",
+       "",
+       ""
+      ],
+      [
+       "Bogen",
+       "",
+       ""
+      ],
+      [
+       "Schlangenlinie",
+       "",
+       ""
+      ]
+     ],
+     "zl": 4,
+     "sp": 3,
+     "kopf": true,
+     "zh": 10,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Skizziere dein Tier mit zwei Trennlinien. Jedes Teil ist mindestens zwei Finger breit.",
+     "loesung": "Zum Beispiel ein Fisch, durch zwei Bögen in Kopf, Bauch und Schwanz geteilt.",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       ""
+      ]
+     ],
+     "zl": 1,
+     "sp": 1,
+     "kopf": false,
+     "zh": 40,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Warum drehst du bei Kurven das Holz? Erkläre.",
+     "loesung": "Die Säge bleibt senkrecht und sägt weiter auf Zug. Der Bogen stößt nicht an und das Blatt wird nicht verdreht.",
+     "niveau": 2,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "text": "So gut konnte ich sägen:",
+     "art": "smileys",
+     "typ": "selbst"
+    }
+   ]
+  }
+ ]
+}

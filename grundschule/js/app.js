@@ -31,14 +31,15 @@ const prKurz = r => { const id = r.k.id, m = r.k.titel.split(" · ");
   if (/^pr-ls-/.test(id)) return "Lernsituation";
   return "PR"; };
 const prTitel = r => /-(tb|dah)\d$/.test(r.k.id) ? r.k.titel.split(" · ").slice(1).join(" · ") : /^pr-(mob|ne|ges|med)$/.test(r.k.id) ? r.kurz + ": " + r.k.titel : r.k.titel;
-const ABSCHNITT_REIHE = ["sachinfo", "steckbriefe", "lexikon", "fehler", "bilder", "werkzeug", "aufgaben", "versuche", "exkursion", "rezepte", "ideen", "zeitschriften", "spiele", "differenzierung", "wortschatz", "medien", "lehrplan", "perspektivrahmen", "bildungsstandards", "ziele"];
-const ABSCHNITT_NAME = { sachinfo: "Sachinfo", steckbriefe: "Steckbriefe", lexikon: "Pflanzenlexikon", fehler: "Typische Fehler", kinder: "Für Kinder", bilder: "Bilder", werkzeug: "Ausprobieren",
+const ABSCHNITT_REIHE = ["sachinfo", "steckbriefe", "lexikon", "fehler", "bilder", "beispiel", "werkzeug", "aufgaben", "versuche", "exkursion", "rezepte", "ideen", "zeitschriften", "spiele", "differenzierung", "wortschatz", "medien", "lehrplan", "perspektivrahmen", "bildungsstandards", "ziele"];
+const ABSCHNITT_NAME = { sachinfo: "Sachinfo", steckbriefe: "Steckbriefe", lexikon: "Pflanzenlexikon", fehler: "Typische Fehler", kinder: "Für Kinder", bilder: "Bilder", beispiel: "Beispielstunden", werkzeug: "Ausprobieren",
   aufgaben: "Aufgaben", versuche: "Versuche", exkursion: "Exkursion", rezepte: "Rezepte", ideen: "Unterrichtsideen", spiele: "Spiele und Methoden", differenzierung: "Differenzierung", wortschatz: "Wortschatz", medien: "Bücher und Medien", zeitschriften: "Aus Zeitschriften", lehrplan: "Lehrplan", perspektivrahmen: "Perspektivrahmen", bildungsstandards: "Bildungsstandards", ziele: "Ziele und Vorgaben", quellen: "Quellen" };
 /* Themenseite: Reiter nach Planungsschritt – jeder Abschnitt gehört zu genau einem Reiter */
 const THEMA_REITER = [
   ["sachanalyse", "Sachanalyse", ["sachinfo", "steckbriefe", "lexikon", "fehler", "wortschatz", "bilder"]],
-  ["unterricht", "Unterricht", ["werkzeug", "ideen", "versuche", "exkursion", "rezepte", "spiele", "differenzierung"]],
-  ["material", "Aufgaben & Material", ["aufgaben", "zeitschriften", "medien"]],
+  ["unterricht", "Unterricht", ["beispiel", "werkzeug", "ideen", "versuche", "exkursion", "rezepte", "spiele", "differenzierung"]],
+  ["hefte", "Zeitschriften", ["zeitschriften"]],
+  ["material", "Aufgaben & Material", ["aufgaben", "medien"]],
   ["einordnung", "Einordnung", ["lehrplan", "perspektivrahmen", "bildungsstandards", "ziele", "quellen"]]];
 const reiterVon = key => (THEMA_REITER.find(r => r[2].includes(key)) || THEMA_REITER[0])[0];
 
@@ -364,13 +365,26 @@ async function zeigeThema(fach, id) {
   const bvListe = []; { const g = new Set(); for (const b of t.bilder || []) if (b.src && !g.has(b.src)) { g.add(b.src); bvListe.push({ gross: b.src, klein: kleinBild(b.src), t: (b.titel || "").trim() }); } }
   const bvOben = bvListe.length >= 5;
   const teile = [];
+  /* Heftbeiträge stehen nur im Reiter „Zeitschriften“; Ideen im Text, die einen davon beschreiben, kommen dort dazu */
+  const heftListe = Z.zsThema[id] || [], heftIdeen = new Map(), nIdeen = heftListe.filter(a => a.art === "Unterrichtsidee").length;
+  const ideenVerweis = nIdeen ? `<button class="th-verweis" data-heftideen>${nIdeen === 1 ? "Eine Unterrichtsidee" : nIdeen + " Unterrichtsideen"} aus Zeitschriften${ICON.rechts}</button>` : "";
   for (const key of ABSCHNITT_REIHE) {
     if (key === "bilder" && bvOben) { teile.push({ key, html: '<div class="bv-slot"></div>' }); continue; }
+    if (key === "beispiel") { teile.push({ key, html: `<div id="themaBeispiel"></div>` }); continue; }
     if (key === "aufgaben") teile.push({ key, html: `<div class="vorschlaege" id="vorschlaege"><div class="vs-raster">${'<div class="vk leer"></div>'.repeat(4)}</div></div>` });
     else if (key === "werkzeug" && t.werkzeuge.length) teile.push({ key, html: `<div id="werkzeuge"></div>` });
     else if (key === "wortschatz" && t.wortschatz.length)
       teile.push({ key, html: `<div class="wb-slot"></div>` });
-    else if (key === "zeitschriften" && (Z.zsThema[id] || []).length) teile.push({ key, html: zsKarten(Z.zsThema[id], id) });
+    else if (key === "zeitschriften" && heftListe.length) teile.push({ key, html: `<div id="themaHefte"></div>` });
+    else if (key === "ideen" && heftListe.length) {
+      const da = abschnitte.filter(a => a.key === key).map(a => {
+        const { rest, ideen } = ThemaHefte.trennen(a.html, heftListe);
+        ideen.forEach((l, k) => heftIdeen.set(k, [...(heftIdeen.get(k) || []), ...l]));
+        return { key, land: a.land, html: rest && `<div class="text">${kleinBilder(rest, "steck-klein")}</div>` };
+      }).filter(a => a.html);
+      if (ideenVerweis) da.length ? da[0].html = ideenVerweis + da[0].html : da.push({ key, html: ideenVerweis });
+      teile.push(...da);
+    }
     else if (key === "lehrplan" && lpRefs.length) teile.push({ key, html: `<div class="lp-laender">${LAND_REIHE.filter(l => lpRefs.some(r => r.land === l)).map(l => `
         <div class="lp-land"><div class="lp-land-k"><b>${LAENDER[l][1]}</b>${LAENDER[l][0]}</div>${lpRefs.filter(r => r.land === l).map(r => `
         <a class="lp-ref" href="#/lehrplan/${r.key}/${r.land}/${r.k.id}">${r.plan.fassung ? `<span class="lk">${esc(r.plan.fassung)}</span>` : ""}
@@ -399,7 +413,7 @@ async function zeigeThema(fach, id) {
         <button data-tip="An die Tafel (t)" id="tafelKnopf"><svg viewBox="0 0 24 24"><rect x="3" y="3.5" width="18" height="12" rx="1.5"/><path d="M7.5 21l2.5-5.5M16.5 21L14 15.5M10 7.5l4 2-4 2z"/></svg></button>
         <button data-tip="${gemerkt ? "Gemerkt" : "Merken"}" id="merkKnopf" class="${gemerkt ? "an" : ""}">${ICON.merk}</button>
       </div>
-      ${reiter.length > 1 ? `<nav class="th-reiter" id="themaReiter">${reiter.map(r => `<a href="#" data-g="${r[0]}">${esc(r[1]).replace(/^(.+ &amp; )/, '<span class="rl">$1</span>')}</a>`).join("")}</nav>` : ""}
+      ${reiter.length > 1 ? `<nav class="th-reiter" id="themaReiter">${reiter.map(r => `<a href="#" data-g="${r[0]}">${r[0] === "hefte" ? `<span class="r-lang">${r[1]}</span><span class="r-kurz">Hefte</span><small>${heftListe.length}</small>` : esc(r[1]).replace(/^(.+ &amp; )/, '<span class="rl">$1</span>')}</a>`).join("")}</nav>` : ""}
     </div>
     <div class="mit-leiste thema-seite ${Z.leisteZu ? "zu" : ""}" id="mitLeiste">
       <nav class="seitenleiste" id="leiste"></nav>
@@ -415,7 +429,14 @@ async function zeigeThema(fach, id) {
     const box = $("#werkzeuge");
     for (const w of t.werkzeuge) Werkzeuge.zeige(w, box);
   }
+  { const box = $("#themaBeispiel"); if (box) Promise.all([cssLaden("css/planung-beispiele.css"), window.Beispielstunden || ladeSkript("js/planung-beispiele.js")]).then(() => Beispielstunden.themenKarte(box, key)).catch(() => box.closest(".abschnitt")?.remove()); }
   vorschlaegeZeigen(t, key);
+  if ($("#themaHefte")) {
+    const zeigen = () => ThemaHefte.zeige($("#themaHefte"), { thema: id, liste: heftListe, ideen: heftIdeen, klassenwahl: Z.klassen, chips: a => zsThemenChips(a, id),
+      neu: () => { if ($("#themaReiter a.aktiv")?.dataset.g === "hefte") themaLeiste(); } });
+    zeigen();
+    $$("[data-heftideen]").forEach(b => b.onclick = () => { ThemaHefte.rubrik(id, "Unterrichtsidee"); zeigen(); themaReiter("hefte", true); });
+  }
   if ($("#quKopie")) $("#quKopie").onclick = () => apaKopieren(qListe, $("#quKopie"), $(".apa-inline"));
   $("#tafelKnopf").onclick = () => window.Tafel?.insTafeltool({ ...t, fach, id });
   $("#merkKnopf").onclick = e => {
@@ -494,13 +515,18 @@ function themaReiter(g, scrollen) {
   alle.forEach(s => s.hidden = !zeigen(s));
   if (nav) $$("a", nav).forEach(a => a.classList.toggle("aktiv", a.dataset.g === g));
   if (r) { const m = location.hash.match(/^#\/thema\/([^/?]+\/[^/?]+)/); if (m) sessionStorage.setItem("gsp.reiter." + decodeURIComponent(m[1]), g); }
-  baueLeiste(alle.filter(zeigen).map(s => ({ id: s.id, name: s.dataset.name })));
+  themaLeiste();
   steckRaster(); $$(".ideen-mauer").forEach(mauerNeu); $$(".si-raster").forEach(siPacken);
-  window.Mobil?.inhaltsleiste?.();
   if (scrollen) {
     const kopfUnten = $("#themaKopf").getBoundingClientRect().bottom, y = scrollY + $("#mitLeiste").getBoundingClientRect().top - kopfUnten;
     if (y < scrollY) scrollTo(0, Math.max(0, y));
   }
+}
+
+/* Seitenleiste aus den sichtbaren Abschnitten */
+function themaLeiste() {
+  baueLeiste($$("#mitLeiste > .inhalt > .abschnitt").filter(s => !s.hidden).map(s => ({ id: s.id, name: s.dataset.name })));
+  window.Mobil?.inhaltsleiste?.();
 }
 
 /* Einheitliche Listen: Unterrichtsideen, Spiele, Medien als Zeilen; Differenzierung als Karten; typische Fehler als Karten */
@@ -1364,7 +1390,7 @@ const blattApi = {
     return out;
   },
 };
-const EDITOR_SKRIPTE = ["kern", "praxis-grundschule", "jojo-mathe", "farbe", "muster", "bausteine-basis", "bausteine-mathe", "bausteine-deutsch", "woerter/tiere", "woerter/pflanzen", "woerter/natur", "woerter/mensch", "woerter/alltag", "woerter/feste", "woerter/sachthemen", "woerter/mathe", "woerter/portal", "woerter/merkwoerter", "woerter/gsg-saetze", "texte/lesetexte", "bausteine-mathe2", "bausteine-deutsch2", "bausteine-sache", "bausteine-sache2", "nachbarn-daten", "bausteine-bild", "bausteine-bzfe", "steckbrief-daten", "bausteine-steckbrief", "bausteine-gemuese", "bausteine-saatgut", "bausteine-ernte", "bausteine-nuetzlinge", "bausteine-kraeuter", "bausteine-obst", "bausteine-blumen", "bausteine-klettern", "bausteine-faerben", "bausteine-lebensraeume", "bausteine-gewaesser", "bausteine-schall", "bausteine-zeit", "bausteine-ort", "bausteine-laute", "bausteine-luft", "bausteine-wasser", "bausteine-karte", "bausteine-schwimmen", "bausteine-brief", "bausteine-handschrift", "bausteine-rechtschreibung", "bausteine-sprachvielfalt", "bausteine-bilderbuch", "bausteine-symmetrie", "bausteine-ohr", "stationen-schall", "stationen-luft", "stationen-schwimmen", "stationen-wasser", "stationen-magnetismus", "bausteine-stationen", "bausteine-ticket", "euro-neu-daten", "bausteine-vergleichen", "waldsymbole", "bausteine-wald", "bausteine-jahr", "bausteine-hochbeet", "bausteine-mathe3", "bausteine-mathe4", "bausteine-geo", "bausteine-lesespur", "wortfelder-daten", "bausteine-deutsch3", "bausteine-deutsch4", "bausteine-deutsch5", "woerter/gwb", "bausteine-woerterbuch", "bausteine-deutsch6", "bausteine-deutsch7", "bausteine-mathe5", "bausteine-mathe6", "bausteine-malbus", "klassenleben-karten", "bausteine-klspiel", "bausteine-maerchen", "bewertung-daten", "bausteine-bewertung", "bausteine-reflexion", "textaufgaben-daten", "textaufgaben-wissen", "textaufgaben-rechnung", "bausteine-textaufgabe", "bausteine-textaufgabe2", "material-daten", "bausteine-material", "silben", "lesehilfe", "klassen", "bausteine-spiele", "bausteine-erklaer", "bausteine-mregel", "sprachen", "bwgs/kern", "bwgs/lernen", "bwgs/sprache", "bwgs/rechtschreiben", "bwgs/schreiben", "bwgs/lesen", "bwgs/tests", "bwgs/klasse", "ssf/blaetter", "mmg/raetsel", "kartei/grammatik", "gsg/szenen", "bausteine-kurzaufgaben", "fachbegriffe-daten", "bausteine-fachbegriffe", "dre/kern", "dre/zahlen", "dre/rechnen", "dre/muster", "dre/groessen", "dre/sach", "regeln-deutsch", "verbformen-daten", "uebersichten-deutsch", "quellen", "qrcode-lib", "bausteine-qr", "bausteine-planen", "bausteine-druck", "bausteine-wortschatz", "stufen", "bausteine-designer", "layout", "vorschlaege", "lehrplan-hilfe", "sammlungen", "wuerfelbau-ed", "zeilen-editor", "plan-vollbild", "editor"];
+const EDITOR_SKRIPTE = ["kern", "praxis-grundschule", "jojo-mathe", "farbe", "muster", "bausteine-basis", "bausteine-mathe", "bausteine-deutsch", "woerter/tiere", "woerter/pflanzen", "woerter/natur", "woerter/mensch", "woerter/alltag", "woerter/feste", "woerter/sachthemen", "woerter/mathe", "woerter/portal", "woerter/merkwoerter", "woerter/gsg-saetze", "texte/lesetexte", "bausteine-mathe2", "bausteine-deutsch2", "bausteine-sache", "bausteine-sache2", "nachbarn-daten", "bausteine-bild", "bausteine-bzfe", "steckbrief-daten", "bausteine-steckbrief", "bausteine-gemuese", "bausteine-saatgut", "bausteine-ernte", "bausteine-nuetzlinge", "bausteine-kraeuter", "bausteine-obst", "bausteine-blumen", "bausteine-klettern", "bausteine-faerben", "bausteine-lebensraeume", "bausteine-gewaesser", "bausteine-schall", "bausteine-zeit", "bausteine-ort", "bausteine-laute", "bausteine-luft", "bausteine-wasser", "bausteine-karte", "bausteine-schwimmen", "bausteine-brief", "bausteine-handschrift", "bausteine-rechtschreibung", "bausteine-sprachvielfalt", "bausteine-bilderbuch", "bausteine-symmetrie", "bausteine-ohr", "stationen-schall", "stationen-luft", "stationen-schwimmen", "stationen-wasser", "stationen-magnetismus", "bausteine-stationen", "bausteine-ticket", "euro-neu-daten", "bausteine-vergleichen", "waldsymbole", "bausteine-wald", "bausteine-jahr", "bausteine-hochbeet", "bausteine-mathe3", "bausteine-mathe4", "bausteine-geo", "bausteine-lesespur", "wortfelder-daten", "bausteine-deutsch3", "bausteine-deutsch4", "bausteine-deutsch5", "woerter/gwb", "bausteine-woerterbuch", "bausteine-deutsch6", "bausteine-deutsch7", "bausteine-mathe5", "bausteine-mathe6", "bausteine-malbus", "klassenleben-karten", "bausteine-klspiel", "bausteine-maerchen", "bewertung-daten", "bausteine-bewertung", "bausteine-reflexion", "textaufgaben-daten", "textaufgaben-wissen", "textaufgaben-rechnung", "bausteine-textaufgabe", "bausteine-textaufgabe2", "material-daten", "bausteine-material", "silben", "lesehilfe", "klassen", "bausteine-spiele", "bausteine-erklaer", "bausteine-mregel", "sprachen", "bwgs/kern", "bwgs/lernen", "bwgs/sprache", "bwgs/rechtschreiben", "bwgs/schreiben", "bwgs/lesen", "bwgs/tests", "bwgs/klasse", "ssf/blaetter", "mmg/raetsel", "kartei/grammatik", "gsg/szenen", "bausteine-kurzaufgaben", "fachbegriffe-daten", "bausteine-fachbegriffe", "dre/kern", "dre/zahlen", "dre/rechnen", "dre/muster", "dre/groessen", "dre/sach", "regeln-deutsch", "verbformen-daten", "uebersichten-deutsch", "quellen", "qrcode-lib", "bausteine-qr", "bausteine-planen", "bausteine-druck", "bausteine-wortschatz", "stufen", "bausteine-designer", "layout", "bausteine-auswahl", "vorschlaege", "lehrplan-hilfe", "sammlungen", "wuerfelbau-ed", "zeilen-editor", "plan-vollbild", "editor"];
 async function zeigeBlatt(teil) {
   if (!window.ABEditor) { kopf(""); unterleiste(""); if (blattMobil()) setzeViewport(VP_BLATT_MOBIL); }
   const lader = window.ABEditor ? null : zeigeLader("blatt", haupt(), { dunkel: blattDunkel() });
@@ -1676,12 +1702,13 @@ async function zsZeige(heftId, seite) {
   const a = zsFinde(heftId, seite); if (!a) return;
   const h = a.heft, thema = (location.hash.match(/^#\/thema\/[^/]+\/([^/]+)/) || [])[1];
   const andere = h.artikel.filter(x => x !== a && x.art !== "Eltern" && x.art !== "Knobelei").length;
+  const lesbar = h.pdf || h.drive || await pdfHat("heft", h.id);   // ohne PDF gäbe es nichts zu öffnen
   let v = null;
   if (a.voll) v = Z.voll[`${h.id}/${a.seite}`] ||= await fetch(`daten/volltext/${h.id}/${a.seite}.json`).then(r => r.ok ? r.json() : null).catch(() => null);
   const kopf = `
     <div class="zs-d-kopf" style="--zs:var(--zs-${h.reihe})">
       <a href="#/zeitschriften/${h.id}" class="zs-d-heft">${esc(h.reihenname)} ${esc(h.heftnr || h.nr)} · ${esc(h.jahr)} · <i>${esc(h.titel)}</i></a>
-      <a href="#" class="seite-link" data-zsheft="${h.id}|${a.seite}">${zsSeiten(a)}</a></div>
+      ${lesbar ? `<a href="#" class="seite-link" data-zsheft="${h.id}|${a.seite}">${zsSeiten(a)}</a>` : `<span class="seite-link">${zsSeiten(a)}</span>`}</div>
     <h2>${esc(a.titel)}</h2>
     ${v?.untertitel ? `<p class="zs-d-unter">${esc(v.untertitel)}</p>` : ""}
     <div class="zs-d-meta"><span class="zs-art">${esc(a.art)}</span>${zsKlasse(a) ? `<span>${zsKlasse(a)}</span>` : ""}${a.ki ? `<span class="zs-ki" data-tip="Laut Bildnachweis im Heft sind Abbildungen in diesem Beitrag KI-generiert">KI-Abbildungen</span>` : ""}${(v?.autor || (a.autor !== "-" && a.autor)) ? `<span class="zs-d-autor">${esc(v?.autor || a.autor)}</span>` : ""}</div>`;
@@ -1692,7 +1719,7 @@ async function zsZeige(heftId, seite) {
     <p class="zs-d-text">${a.text}</p>
     ${a.material ? `<div class="zs-d-mat">${ICON.blatt}<span>${esc(a.material)}</span></div>` : ""}
     ${themen}
-    <div class="zs-d-fuss"><button class="knopf" data-zsheft="${h.id}|${a.seite}">${ICON.rechts}Im Heft lesen</button>
+    <div class="zs-d-fuss">${lesbar ? `<button class="knopf" data-zsheft="${h.id}|${a.seite}">${ICON.rechts}Im Heft lesen</button>` : ""}
       ${andere ? `<a class="knopf leise" href="#/zeitschriften/${h.id}">Ganzes Heft · ${andere + 1} Beiträge</a>` : ""}</div>`;
   box.dataset.zs = `${h.id}|${a.seite}`;
   box.style.setProperty("--zs", `var(--zs-${h.reihe})`);
@@ -1732,7 +1759,7 @@ async function zeigeZeitschriften(heftId) {
   const einzige = Z.hefte.filter(x => x.reihe === heftId), h = Z.hefte.find(x => x.id === heftId) || (einzige.length === 1 && !ZSStart.buehne() ? einzige[0] : null);
   const aktReihe = h ? h.reihe : (reihen.includes(heftId) ? heftId : "");
   unterleiste(`<a href="#/zeitschriften" class="ul-l ${!aktReihe ? "aktiv" : ""}">Alle</a>` + reihen.map(r => {
-    const n = Z.hefte.find(x => x.reihe === r).reihenname;
+    const n = Z.hefte.find(x => x.reihe === r).reihenname.replace(/^Die /, "").replace(/^(Fördermagazin) Grundschule$/, "$1");   // kurz, damit die Leiste einzeilig bleibt
     return `<a href="#/zeitschriften/${r}" class="ul-l ${r === aktReihe ? "aktiv" : ""}">${esc(n)}</a>`;
   }).join(""));
   if (!h) {
@@ -1756,7 +1783,7 @@ async function zeigeZeitschriften(heftId) {
 /* Stunden- und Jahresplanung werden erst beim ersten Öffnen geladen */
 let planungGeladen = null;
 function planungLaden() {
-  return planungGeladen ||= Promise.all([window.Schuljahr?.laden(), cssLaden("css/planung.css"), cssLaden("css/planung-gus.css"), cssLaden("css/planung-verlauf.css"), cssLaden("css/planung-lv.css"), cssLaden("css/jahr.css"), cssLaden("css/planung-woche.css"), ladeSkript("js/planung.js"), ladeSkript("js/planung-verlauf.js"), ladeSkript("js/planung-einheit.js"), ladeSkript("js/planung-reflexion.js"), ladeSkript("js/planung-entwurf.js"), ladeSkript("js/planung-ziele.js"), ladeSkript("js/planung-lv.js"), ladeSkript("js/jahr.js"), ladeSkript("js/planung-woche.js")]).catch(e => { planungGeladen = null; throw e; });
+  return planungGeladen ||= Promise.all([window.Schuljahr?.laden(), cssLaden("css/planung.css"), cssLaden("css/planung-gus.css"), cssLaden("css/planung-verlauf.css"), cssLaden("css/planung-lv.css"), cssLaden("css/jahr.css"), cssLaden("css/planung-woche.css"), ladeSkript("js/planung.js"), ladeSkript("js/planung-verlauf.js"), ladeSkript("js/planung-einheit.js"), ladeSkript("js/planung-reflexion.js"), ladeSkript("js/planung-entwurf.js"), ladeSkript("js/planung-ziele.js"), ladeSkript("js/planung-lv.js"), cssLaden("css/planung-beispiele.css"), window.Beispielstunden || ladeSkript("js/planung-beispiele.js"), ladeSkript("js/jahr.js"), ladeSkript("js/planung-woche.js")]).catch(e => { planungGeladen = null; throw e; });
 }
 /* ---------- Unterricht gestalten: Klassenleben (Rituale, Spiele …) und Didaktik (Zeitschriftenbeiträge nach Schlüsseln) ---------- */
 const ZS_DIDAKTIK_GRUPPEN = [
@@ -1773,7 +1800,7 @@ async function klassenleben() {
   if (!Z.kl) { try { Z.kl = await fetch("daten/klassenleben.json").then(r => r.json()); } catch { Z.kl = { kategorien: [], eintraege: [] }; } }
   return Z.kl;
 }
-async function zeigeGestalten(teil, schluessel, eintrag) {
+async function zeigeGestalten(teil, schluessel, eintrag, unter) {
   if (teil && ZS_DIDAKTIK[teil]) { location.replace("#/gestalten/didaktik/" + teil); return; }   // alte Links
   const bereich = ["didaktik", "planung", "jahr", "beobachtungen"].includes(teil) ? teil : "klassenleben";
   kopf("gestalten");
@@ -1786,7 +1813,7 @@ async function zeigeGestalten(teil, schluessel, eintrag) {
   }
   if (bereich === "planung" || bereich === "jahr") {
     try { await planungLaden(); } catch { haupt().innerHTML = `<div class="seite leer">Die Planung konnte nicht geladen werden.</div>`; return; }
-    return bereich === "jahr" ? Jahresplan.zeige(haupt(), { Z, LAENDER, FAECHER }) : Planung.zeige(haupt(), schluessel, { Z, LAENDER, thema, daten: schluessel === "teilen" ? eintrag : "" });
+    return bereich === "jahr" ? Jahresplan.zeige(haupt(), { Z, LAENDER, FAECHER }) : Planung.zeige(haupt(), schluessel, { Z, LAENDER, thema, daten: schluessel === "teilen" ? eintrag : "", beispiel: schluessel === "beispiele" && unter ? eintrag + "/" + unter : "" });
   }
   if (bereich === "beobachtungen") {
     try { await Promise.all([planungLaden(), cssLaden("css/beobachtung.css"), ladeSkript("js/beobachtung/tresor.js"), ladeSkript("js/beobachtung/seite.js")]); } catch { haupt().innerHTML = `<div class="seite leer">Die Beobachtungen konnten nicht geladen werden.</div>`; return; }
@@ -1986,7 +2013,7 @@ async function routeZeigen(p) {
   else if (p[0] === "galerie") zeigeGalerie();
   else if (p[0] === "zeitschriften") await zeigeZeitschriften(p[1]);
   else if (p[0] === "referendariat") { kopf(""); await Promise.all([ladeSkript("js/referendariat.js"), cssLaden("css/referendariat.css")]); await window.Referendariat.zeige(haupt(), unterleiste, p[1]); }
-  else if (p[0] === "gestalten") await zeigeGestalten(p[1], p[2], p[3]);
+  else if (p[0] === "gestalten") await zeigeGestalten(p[1], p[2], p[3], p[4]);
   else if (p[0] === "klasse") await zeigeKlasse(p[1]);
   else if (p[0] === "vorlesen") zeigeVorlesen();
   else zeigeStart();
@@ -2182,7 +2209,7 @@ function ideenKacheln(root = document) {
       const ul = k.querySelectorAll(":scope > ul, :scope > ol");
       if (ul.length !== 1) return false;
       const li = [...ul[0].children];
-      return li.length >= 2 && li.filter(l => l.firstElementChild?.tagName === "STRONG" && (l.firstChild === l.firstElementChild || !l.firstChild.textContent.trim())).length >= li.length * .8;
+      return li.length >= (ideen ? 1 : 2) && li.filter(l => l.firstElementChild?.tagName === "STRONG" && (l.firstChild === l.firstElementChild || !l.firstChild.textContent.trim())).length >= li.length * .8;
     };
     const neu = document.createElement("div"); neu.className = "ideen-bloecke";
     let mauer = null, lose = null; const gruppen = [];

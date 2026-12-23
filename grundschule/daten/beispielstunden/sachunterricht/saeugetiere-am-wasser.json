@@ -1,0 +1,470 @@
+{
+ "thema": "sachunterricht/saeugetiere-am-wasser",
+ "titel": "Der Eingang bleibt nass: Warum baut der Biber einen Damm?",
+ "kurz": "Die Kinder bauen in der Wanne einen Biberdamm und erklären, warum der Eingang der Biberburg unter Wasser bleiben kann.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Beziehungen zwischen dem Biber und seinem Lebensraum Gewässer am Modell beschreiben",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th15-s-6",
+    "t": "Beziehungen zwischen Lebewesen im Lebensraum Gewässer beschreiben"
+   }
+  },
+  "kinderziel": "Heute finden wir heraus, warum der Biber einen Damm baut.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "anhand des Bildes vom trockenen Burgeingang",
+     "mass": "in einem ganzen Satz",
+     "inhalt": "eine Vermutung zum Nutzen des Damms",
+     "op": "formulieren"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Ich vermute, dass der Damm …“",
+     "erw": "mit einer Begründung, was sich am Wasser ändern muss"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Wanne, Steinen, Stöcken und Lehm",
+     "mass": "nach Absprache im Team",
+     "inhalt": "einen wasserstauenden Damm",
+     "op": "bauen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit einer vorbereiteten ersten Reihe aus Steinen als Fundament",
+     "erw": "mit dem Zusatzauftrag, den Damm mit so wenig Material wie möglich dicht zu bekommen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am eigenen Dammmodell",
+     "mass": "mit den Fachwörtern Damm, Burg und Eingang",
+     "inhalt": "den Wasserstand vor und nach dem Bau",
+     "op": "vergleichen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den Bildern „Eingang trocken“ und „Eingang unter Wasser“",
+     "erw": "mit Messwerten in Zentimetern, die mit dem Lineal abgelesen werden"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Hilfe des Modells",
+     "mass": "inhaltlich richtig",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum der Biber mit seinem Damm den Wasserstand regelt"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Lückentext und dem Wortspeicher",
+     "erw": "mit dem zweiten Grund, dass der Biber seine Futterplätze schwimmend erreicht"
+    },
+    "quelle": {
+     "id": "th15-s-6",
+     "t": "Beziehungen zwischen Lebewesen im Lebensraum Gewässer beschreiben"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 12,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt das Biberfoto und eine Zeichnung der Biberburg in die Mitte. Der Eingang der Burg liegt im Trockenen.\nErzählt knapp: „Der Eingang der Biberburg liegt unter Wasser. Im Modell ist er trocken.“ Fragt: „Was könnte der Biber tun?“\nSammelt die Ideen ohne Wertung an der Tafel und notiert die Forscherfrage: Warum baut der Biber einen Damm?",
+    "kinder": "Betrachten Foto und Zeichnung und beschreiben, was sie sehen.\nÜberlegen erst allein, dann zu zweit, und nennen Ideen wie „Er holt Wasser“ oder „Er staut den Bach“.\nSprechen die Forscherfrage gemeinsam mit.",
+    "medien": [
+     {
+      "typ": "thema",
+      "ref": "sachunterricht/saeugetiere-am-wasser?abschnitt=bilder",
+      "name": "Biberfoto aus den Bildern zum Thema"
+     },
+     {
+      "typ": "frei",
+      "name": "Zeichnung einer Biberburg mit trockenem Eingang"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel mit der Forscherfrage"
+     }
+    ],
+    "kommentar": "Das Problem kommt vor der Erklärung: Die Kinder sollen wissen, wofür sie bauen. Ideen dürfen noch offen bleiben, der Versuch wird sie prüfen."
+   },
+   {
+    "phase": "Planung",
+    "min": 10,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Zeigt die Wanne: Ein Holzklotz unter einem Ende lässt das Wasser zum anderen Ende laufen. Die Modellburg steht am oberen Teil.\nVerteilt den Forscherbogen und lässt Vermutung und Bauzeichnung notieren.\nLegt Rollen fest: Materialholer, Baumeister, Wassergießer, Protokollant.",
+    "kinder": "Schauen sich die Wanne an und erklären, wohin das Wasser läuft.\nSchreiben ihre Vermutung auf und zeichnen ein, wo der Damm stehen soll.\nVerteilen die vier Rollen in der Gruppe.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe: Wanne, Holzklotz, Joghurtbecher als Burg mit seitlichem Loch als Eingang"
+     }
+    ],
+    "kommentar": "Erst planen, dann bauen. Die Zeichnung macht die Vermutung sichtbar, und die Rollen sorgen dafür, dass alle Kinder etwas tun.",
+    "auftrag": [
+     "10 Minuten",
+     "Schreibt eure Vermutung auf und zeichnet euren Damm ein.",
+     "In der Tischgruppe mit vier Rollen",
+     "Forscherbogen mit Satzanfängen, Bild der Wanne an der Tafel",
+     "Fertig, wenn Vermutung und Zeichnung auf dem Bogen stehen.",
+     "Zeigt eure Zeichnung der Lehrkraft, bevor ihr baut.",
+     "Forscherbogen „Der Damm des Bibers“"
+    ]
+   },
+   {
+    "phase": "Bauen und Prüfen",
+    "min": 30,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch",
+     "Beobachten"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Gibt das Material aus und erklärt die Regel: Wasser wird nur am oberen Ende langsam eingegossen.\nLässt zuerst ohne Damm etwas Wasser eingießen und den Wasserstand an der Burg messen.\nGeht zu den Gruppen und fragt: „Wo fließt das Wasser noch durch? Was kannst du verändern?“\nRuft nach etwa 20 Minuten den Stopp zum Messen aus: Wie hoch stand das Wasser an der Burg ohne Damm, wie hoch steht es jetzt?\nFragt schnelle Gruppen: „Schafft ihr es auch mit weniger Material?“",
+    "kinder": "Gießen zuerst ohne Damm etwas Wasser ein und messen den Wasserstand an der Burg.\nBauen den Damm aus Steinen, Stöcken und Lehm quer in die Wanne unterhalb der Burg.\nGießen Wasser ein, beobachten den Eingang der Burg und dichten undichte Stellen ab.\nMessen den Wasserstand mit dem Lineal und tragen ihre Beobachtung auf den Forscherbogen ein.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe: Steine, kurze Stöcke, Lehm oder Ton, Gießkanne mit Wasser, Lineal, Tücher"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Undichte Dämme sind kein Misserfolg, sondern der Anlass, nachzubessern. Die Kinder erleben selbst, dass der Wasserstand steigt, sobald der Abfluss gebremst wird.",
+    "auftrag": [
+     "30 Minuten",
+     "Baut den Damm, gießt Wasser ein und beobachtet den Eingang.",
+     "In der Tischgruppe mit vier Rollen",
+     "Bauzeichnung, Tippkarte: erst große Steine, dann Stöcke, dann Lehm",
+     "Fertig, wenn der Eingang unter Wasser liegt und die Beobachtung notiert ist.",
+     "Vergleicht euren Wasserstand mit eurer Vermutung.",
+     "Dammmodell in der Wanne und Forscherbogen"
+    ]
+   },
+   {
+    "phase": "Präsentation und Sicherung",
+    "min": 18,
+    "soz": [
+     "kl"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Galeriegang",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Lässt einen kurzen Galeriegang zu den Wannen machen. Auftrag: „Welcher Damm hält das Wasser am höchsten?“\nSammelt im Sitzkreis und fragt: „Was hat der Damm mit dem Eingang gemacht?“ und „Was nützt dem Biber hoch stehendes Wasser noch?“\nErgänzt das Tafelbild: Der Damm staut das Wasser. Der Eingang der Burg bleibt unter Wasser. Der Biber erreicht seine Futterplätze schwimmend.",
+    "kinder": "Besuchen die anderen Wannen und vergleichen die Wasserstände.\nBerichten: „Vor dem Damm war der Eingang trocken, jetzt ist er unter Wasser.“\nÜberlegen, warum der Biber auch zum Futter lieber schwimmt, und prüfen die Vermutung vom Anfang.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "die gebauten Wannen"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafelbild mit drei Sätzen zum Damm"
+     }
+    ],
+    "kommentar": "Am Modell lässt sich der Zusammenhang Schritt für Schritt nachvollziehen: Damm, Wasserstand, Eingang, Futterplätze. Das Modell ist einfacher als ein echter Biberbach, darauf wird hingewiesen."
+   },
+   {
+    "phase": "Übung",
+    "min": 12,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Stellt das Blatt vor: Lückentext, Richtig oder falsch und Aufgaben mit Sternen zur Wahl.\nBerät bei der Wahl der Sterne und liest Kindern mit Leseschwierigkeiten die Sätze vor.",
+    "kinder": "Füllen den Lückentext aus, kreuzen richtig oder falsch an und wählen eine Sternaufgabe.\nVergleichen mit dem Nachbarkind und begründen abweichende Kreuze.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     }
+    ],
+    "kommentar": "Die Wörter aus dem Modell werden nun schriftlich gefestigt. Die Aussage „Der Biber frisst vor allem Fische“ greift eine häufige Fehlvorstellung auf.",
+    "auftrag": [
+     "12 Minuten",
+     "Bearbeite das Blatt und wähle eine Sternaufgabe.",
+     "Zuerst allein, dann mit dem Nachbarkind",
+     "Wortspeicher auf dem Blatt, Tafelbild",
+     "Fertig, wenn alle Lücken gefüllt, alle Sätze angekreuzt und eine Sternaufgabe gelöst sind.",
+     "Vergleiche mit dem Nachbarkind.",
+     "Blatt „Der Biber, ein Baumeister“"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Liest die Forscherfrage noch einmal vor und fragt: „Was antwortest du jetzt?“\nLässt mit dem Daumen einschätzen: „Ich kann erklären, warum der Biber einen Damm baut.“\nFragt: „Was war am Modell anders als in echt?“ und gibt den Ausblick: Wer lebt noch wie der Biber am Wasser?",
+    "kinder": "Antworten in einem Satz, vergleichen mit der ersten Vermutung und zeigen den Daumen.\nNennen Unterschiede wie „Unser Damm ist viel kleiner“ und „Der echte Biber nagt Bäume an“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel mit der Forscherfrage"
+     }
+    ],
+    "kommentar": "Der Rückgriff auf die erste Vermutung macht den Lernzuwachs hörbar. Über die Grenzen des Modells zu sprechen verhindert falsche Übertragungen."
+   }
+  ],
+  "material": "Je Tischgruppe: flache lange Wanne, Holzklotz zum Schrägstellen, Joghurtbecher mit seitlichem Loch als Modellburg (mit Stein beschwert oder festgeklebt), Steine, kurze Stöcke, Lehm oder Ton, Gießkanne mit Wasser, Lineal, Tücher, Tippkarte (erst große Steine, dann Stöcke, dann Lehm)\nFür Basisgruppen: erste Reihe aus Steinen schon gelegt, Bildkarten „Eingang trocken“ und „Eingang unter Wasser“\nFür die Klasse: Biberfoto aus den Bildern zum Thema, Zeichnung einer Biberburg, Tafel\nVorher ausprobieren: Ohne Damm muss das Wasser am Eingang vorbeilaufen, mit Damm muss der Eingang unter Wasser liegen.",
+  "notizen": "Didaktischer Schwerpunkt\n– Im Mittelpunkt steht ein Zusammenhang: Der Damm regelt den Wasserstand. Daraus folgen die beiden Gründe, der Eingang unter Wasser und der schwimmende Weg zum Futter.\n– Bisam und Nutria kommen nur als Ausblick vor, der Vergleich ist eine eigene Stunde.\n\nDifferenzierung\n– Basis: vorbereitetes Fundament, Bildkarten „trocken“ und „unter Wasser“, Wortspeicher, Sternaufgabe mit einem Stern.\n– Erweitert: Wasserstand messen, mit wenig Material bauen, Sternaufgaben mit zwei und drei Sternen.\n– Sprache: Damm, Burg, Eingang, Wasserstand und stauen hängen mit Zeichnung an der Tafel.\n\nSicherheit\n– Wasser auf dem Boden sofort aufwischen, Wannen nur zu zweit tragen und nicht randvoll füllen.\n– Lehm und Stöcke nicht in die Augen oder den Mund, nach dem Bauen Hände waschen.\n\nWenn die Zeit knapp wird\n– Der Galeriegang entfällt, zwei Gruppen zeigen ihre Wanne.\n– In der Übung reichen Lückentext und Richtig oder falsch.",
+  "sachanalyse": "Der Biber als Baumeister\n– Biber gestalten die Landschaft nach ihren Bedürfnissen um [[tpw 56–57]]\n– Mit Dämmen regeln sie den Wasserstand so, dass sie ihre Futterplätze schwimmend erreichen [[tpw 56–57]]\n– Außerdem fällt so der unter Wasser liegende Eingang der Biberburg nie trocken [[tpw 56–57]]\n– Im Herbst fällen Biber mit ihren scharfen Nagezähnen Bäume, um Wintervorräte anzulegen [[tpw 56–57]]\nAussehen und Lebensweise\n– Der Biber ist ein 80 bis 100 cm langes Nagetier mit meißelförmigen Schneidezähnen, Schwimmhäuten an den Hinterfüßen und breitem, flachem Schwanz, der Kelle [[tpw 56–57]]\n– Er lebt in Auwäldern an Bächen und Flüssen sowie an Seen mit Bäumen [[tpw 56–57]]\n– Zur Familie gehören die Eltern und die ein- bis zweijährigen Jungen [[tpw 56–57]]\n– Tagsüber dösen Biber im Bau, in der Dämmerung und nachts suchen die Pflanzenfresser Nahrung [[tpw 56–57]]\nSchutz und Spuren\n– Der Biber war im 19. Jahrhundert fast ausgerottet und ist seit Ende der 1980er-Jahre zum Beispiel nach Baden-Württemberg zurückgekehrt [[rpbwbib]]\n– Am Ufer verraten Nagespuren und gefällte Bäume den Biber, dabei nur ansehen und nichts anfassen [[tpw 56–59]]",
+  "lernvoraussetzungen": "Die Kinder kennen Wasser, das bergab fließt, und haben oft schon mit Sand, Steinen und Wasser gebaut. Der Biber ist vielen als Tier mit großen Zähnen bekannt, seine Burg mit Eingang unter Wasser meist nicht.",
+  "lv": {
+   "vw": [
+    {
+     "t": "wissen, dass Wasser von oben nach unten fließt",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "in einer Gruppe Aufgaben absprechen und eine Rolle übernehmen",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "Längen mit dem Lineal in Zentimetern ablesen",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "eine Beobachtung in einem Satz aufschreiben",
+     "kb": "methode",
+     "tz": [
+      3,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Der Damm ist die Wohnung des Bibers, in der er schläft."
+    },
+    {
+     "t": "Biber fressen Fische und bauen den Damm, um sie zu fangen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Fundament aus Steinen und Bildkarten für Gruppen mit wenig Bauerfahrung",
+     "art": "diff"
+    },
+    {
+     "t": "Messauftrag und Materialsparauftrag für schnelle Gruppen",
+     "art": "diff"
+    },
+    {
+     "t": "Fachwörter Damm, Burg, Eingang und stauen mit Zeichnung aufhängen",
+     "art": "sprache"
+    },
+    {
+     "t": "Wannen, Tücher und einen Platz zum Händewaschen vorbereiten",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann anhand des Bildes vom trockenen Burgeingang in einem ganzen Satz eine Vermutung zum Nutzen des Damms formulieren.",
+   "Der Schüler kann mit Wanne, Steinen, Stöcken und Lehm nach Absprache im Team einen wasserstauenden Damm bauen.",
+   "Der Schüler kann am eigenen Dammmodell mit den Fachwörtern Damm, Burg und Eingang den Wasserstand vor und nach dem Bau vergleichen.",
+   "Der Schüler kann mit Hilfe des Modells inhaltlich richtig erklären, warum der Biber mit seinem Damm den Wasserstand regelt."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Forscherbogen: Der Damm des Bibers",
+   "s": {
+    "titel": "Warum baut der Biber einen Damm?",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "anw": "Plane, baue und schreibe auf.",
+     "versuch": "eigen",
+     "modus": "protokoll",
+     "teile": [
+      "frage",
+      "vermutung",
+      "material",
+      "durchfuehrung",
+      "beobachtung",
+      "ergebnis"
+     ],
+     "hilfen": true,
+     "wortspeicher": false,
+     "kreislauf": false,
+     "frageEigen": "Warum baut der Biber einen Damm?",
+     "materialEigen": "Wanne, Burg mit Eingang, Steine, Stöcke, Lehm, Wasser, Lineal",
+     "typ": "forscherbogen"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Der Biber, ein Baumeister",
+   "s": {
+    "titel": "Der Biber, ein Baumeister",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "anw": "Setze die passenden Wörter ein.",
+     "text": "Der Biber baut einen [Damm]. So steigt der [Wasserstand]. Der [Eingang] seiner Burg bleibt unter Wasser. Seine Futterplätze erreicht er [schwimmend]. Der Biber ist ein [Nagetier] und frisst Pflanzen.",
+     "speicher": true,
+     "laenge": "gleich",
+     "reihe": [
+      2,
+      1,
+      0,
+      4,
+      3
+     ],
+     "extra": false,
+     "extraAnz": 3,
+     "extraText": "",
+     "gsgl": "",
+     "lzahl": 4,
+     "typ": "lueckentext"
+    },
+    {
+     "anw": "Kreuze an: richtig oder falsch?",
+     "text": "Der Biber frisst vor allem Fische. = f\nIm Herbst fällt der Biber Bäume. = r\nDer Eingang der Burg liegt unter Wasser. = r\nDer Biber hat einen breiten, flachen Schwanz. = r\nDer Biber schläft nachts und ist am Tag unterwegs. = f",
+     "typ": "richtigfalsch"
+    },
+    {
+     "anw": "Was passiert mit dem Eingang, wenn der Damm kaputtgeht?",
+     "loesung": "Das Wasser läuft ab. Dann liegt der Eingang im Trockenen.",
+     "niveau": 1,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Warum ist es für den Biber gut, wenn er zu seinen Futterplätzen schwimmen kann? Vermute.",
+     "loesung": "Vermutung: Er schwimmt und taucht gut und muss nicht weit an Land laufen.",
+     "niveau": 2,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Nenne zwei Dinge, die an eurem Modell anders sind als an einem echten Biberbach.",
+     "loesung": "Zum Beispiel: Unser Damm ist viel kleiner. Wir haben ihn mit den Händen gebaut.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

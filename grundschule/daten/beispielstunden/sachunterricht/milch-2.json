@@ -1,0 +1,387 @@
+{
+ "thema": "sachunterricht/milch",
+ "titel": "Ein Spritzer Zitrone, und die Milch ist nicht mehr dieselbe",
+ "kurz": "Die Kinder vergleichen Milch mit Zitronensaft und mit Wasser, machen Quark, filtern die Molke ab und protokollieren den Versuch.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Die Veränderung von Milch durch Säure in Versuchen mit den Sinnen wahrnehmen und beschreiben",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th15-s-2",
+    "t": "die Sinnesleistungen mit Hilfe von Versuchen wahrnehmen und beschreiben"
+   }
+  },
+  "kinderziel": "Heute verwandeln wir Milch und schauen genau, was dabei passiert.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "bei der Tropfenprobe mit zwei Schälchen",
+     "mass": "genau",
+     "inhalt": "die Veränderung der Milch",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit den Wortkarten „flockig“ und „flüssig“",
+     "erw": "in Sätzen mit „vorher“ und „nachher“ zu beiden Schälchen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Vergleich der beiden Schälchen",
+     "mass": "mit einem „weil“-Satz",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum die Wasserprobe zum Versuch gehört"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Mit Wasser passiert …, mit Zitrone …“",
+     "erw": "mit dem Schluss, dass die Flocken nicht einfach durch eine zugegebene Flüssigkeit entstehen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in der Vierergruppe nach der Schrittfolge",
+     "mass": "sorgfältig und sauber",
+     "inhalt": "aus Milch Quark und Molke",
+     "op": "herstellen"
+    },
+    "th": [
+     "methode",
+     "sozial",
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit der Bildfolge und festen Aufgaben",
+     "erw": "mit eigener Zeitplanung und einer Kontrolle aller Schritte"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in einer Forscherzeichnung",
+     "mass": "mit Beschriftung",
+     "inhalt": "die Trennung in Quark und Molke",
+     "op": "darstellen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit vier Bildstreifen zum Ordnen und zwei Wörtern",
+     "erw": "mit eigener Zeichnung und der Rechnung zur Milchmenge"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Brainstorming"
+    ],
+    "tz": [],
+    "lehrer": "Gießt Milch in ein Glas und stellt eine Zitrone daneben. Fragt: „Was passiert, wenn beides zusammenkommt?“\nSammelt Vermutungen mit Namen an der Tafel.\nNennt das Ziel: „Heute verwandelt ihr Milch selbst.“\nKlärt die Regeln: Hände waschen, gekostet wird nur am Ende und nur, wer darf.",
+    "kinder": "Vermuten: „Sie wird sauer“, „Sie wird gelb“, „Gar nichts.“\nSchreiben eine eigene Vermutung in einem Wort ins Heft.\nHören das Ziel.\nWaschen nacheinander die Hände, während die anderen die Tische wischen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Glas Milch, Zitrone, Tafel"
+     }
+    ],
+    "kommentar": "Eine festgehaltene Vermutung macht die spätere Beobachtung spannend. Hygiene wird vor dem ersten Kontakt mit Lebensmitteln geklärt."
+   },
+   {
+    "phase": "Tropfenprobe",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch",
+     "Beobachten"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Gibt je Gruppe zwei flache Schälchen mit je 2 Esslöffeln Milch, eins mit „Z“, eins mit „W“ beschriftet.\nLässt in Z zwei Tropfen Zitronensaft, in W zwei Tropfen Wasser geben und die Schälchen leicht schwenken.\nFragt: „Was ist gleich, was ist anders?“\nFragt: „Warum haben wir auch Wasser getropft?“",
+    "kinder": "Stellen die Schälchen auf ein dunkles Papier.\nTropfen mit je einer eigenen Pipette, ein Kind je Schälchen.\nBeschreiben: In Z bilden sich weiße Flocken, W bleibt glatt.\nAntworten: „Sonst weiß man nicht, ob jede Flüssigkeit Flocken macht.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe zwei Schälchen, zwei Pipetten, Zitronensaft, Wasser, dunkles Papier"
+     }
+    ],
+    "kommentar": "Die Vergleichsprobe macht deutlich, dass nicht das Tropfen die Milch verändert. So lernen die Kinder, einen Versuch zu prüfen.",
+    "auftrag": [
+     "8 Minuten",
+     "Tropft in Schälchen Z Zitrone, in W Wasser und vergleicht.",
+     "In der Vierergruppe",
+     "Wortkarten „flockig“ und „flüssig“",
+     "Fertig, wenn jedes Kind beide Schälchen angesehen hat.",
+     "Legt zu jedem Schälchen die passende Wortkarte.",
+     "Vergleich zweier Proben"
+    ]
+   },
+   {
+    "phase": "Quark ansetzen und filtern",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Versuch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Zeigt die Schrittfolge an der Tafel und verteilt Aufgaben: Messen, Löffeln, Rühren, Zeit.\nLässt 200 ml Milch abmessen, 4 Esslöffel Zitronensaft zugeben, rühren, bis Flocken entstehen, dann 5 Minuten warten.\nFragt während des Wartens: „Wie könnte man die Flocken vom Rest trennen?“\nZeigt, wie man in kleinen Portionen in den Filter gießt, und notiert die Startzeit.",
+    "kinder": "Übernehmen ihre Aufgabe und lesen die Schritte vor.\nMessen, geben zu, rühren und beobachten die Flocken.\nSchlagen vor: „Mit einem Sieb“, „Mit einem Tuch.“\nGießen vorsichtig ein und stellen Glas und Filter in die Tischmitte, wo niemand anstößt.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe Messbecher, Glas, Esslöffel, Kaffeefilter mit Halter auf einem Glas, Zitronensaft, 200 ml Milch"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Jedes Kind hat eine Handlung. Die Wartezeit wird für eine Überlegung zum Trennen genutzt, die das Filtern begründet.",
+    "auftrag": [
+     "12 Minuten",
+     "Macht aus 200 ml Milch Quark und gießt ihn in den Filter.",
+     "In der Vierergruppe mit vier Aufgaben",
+     "Schrittfolge an der Tafel",
+     "Fertig, wenn alles im Filter ist.",
+     "Hakt jeden Schritt an der Tafel ab.",
+     "Quark im Filter"
+    ]
+   },
+   {
+    "phase": "Forscherzeichnung",
+    "min": 13,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Hefteintrag",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Zeigt, wie eine Forscherzeichnung aussieht: Gerät von der Seite, Striche zu den Wörtern.\nGibt Basiskindern die vier Bildstreifen zum Ordnen und Kleben.\nGibt Erweiterten die Rechenkarte.\nFragt: „Was ist oben im Filter, was unten im Glas?“",
+    "kinder": "Zeichnen Glas, Filter und Tropfen und lassen Platz für das Ergebnis.\nOrdnen die Streifen und beschriften mit „flockig“ und „flüssig“.\nRechnen die Aufgaben der Rechenkarte.\nAntworten: „Oben die Flocken, unten eine helle Flüssigkeit.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Hefte, Bildstreifen, Rechenkarten, Lineal, Stifte"
+     }
+    ],
+    "kommentar": "Die Filterzeit wird zum Sichern genutzt. Die Zeichnung zwingt dazu, Oben und Unten zu unterscheiden.",
+    "auftrag": [
+     "13 Minuten",
+     "Zeichne den Versuch und beschrifte ihn.",
+     "Allein",
+     "Mustergerät an der Tafel",
+     "Fertig, wenn Filter, Glas, Flocken und Flüssigkeit beschriftet sind.",
+     "Vergleiche mit dem echten Gerät auf dem Tisch.",
+     "Forscherzeichnung"
+    ]
+   },
+   {
+    "phase": "Bewegungspause",
+    "min": 4,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [],
+    "lehrer": "Ruft „Milch“: fließend wiegen. „Zitrone“: Gesicht verziehen. „Flocke“: zu zweit zusammenklumpen. „Molke“: wieder auseinanderfließen.",
+    "kinder": "Spielen die Wörter vorsichtig und mit Abstand zu den Filtern.",
+    "medien": [],
+    "kommentar": "Die Bewegungen wiederholen die neuen Wörter."
+   },
+   {
+    "phase": "Wie macht es die Molkerei?",
+    "min": 11,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Textarbeit",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Teilt je Paar den Lesetext „In der Molkerei“ aus und liest die erste Zeile vor.\nLässt unterstreichen, was die Milch bei Joghurt und Käse dick macht.\nFragt: „Was war es bei uns?“ und trägt eine Tabelle an die Tafel ein.",
+    "kinder": "Lesen zu zweit abwechselnd.\nUnterstreichen „Milchsäurebakterien“ und „Lab“.\nErgänzen: „Bei uns die Säure aus der Zitrone.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Lesetext je Paar, Tafel"
+     }
+    ],
+    "kommentar": "Der eigene Versuch wird an echte Lebensmittel angeschlossen, ohne zu behaupten, die Molkerei arbeite mit Zitrone."
+   },
+   {
+    "phase": "Quark und Molke ansehen und kosten",
+    "min": 22,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Beobachten",
+     "Unterrichtsgespräch",
+     "Selbstkontrolle"
+    ],
+    "tz": [
+     1,
+     3,
+     4
+    ],
+    "lehrer": "Lässt den Filter vorsichtig öffnen und den Quark mit einem Löffel auf einen Teller geben.\nFragt: „Wie viele Löffel sind es? Ist viel Molke durchgelaufen?“ und trägt die Zahlen an die Tafel ein.\nLässt kosten: jedes Kind mit eigenem Löffel, nur wer darf. Molke pur.\nLässt Quark und Molke in die Zeichnung eintragen und gemeinsam aufräumen.",
+    "kinder": "Öffnen den Filter und streichen den Quark ab.\nZählen die Löffel und vergleichen mit den anderen Gruppen: etwa zwei.\nRiechen und kosten, sagen „säuerlich“ oder andere Wörter ohne Abwerten.\nErgänzen die Zeichnung mit „Quark“ und „Molke“, spülen und wischen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe Teller, ein Esslöffel, je Kind ein Teelöffel, vier kleine Becher"
+     }
+    ],
+    "kommentar": "Die Ausbeute von etwa zwei Löffeln überrascht und gibt der Rechnung Sinn. Das Ergebnis wird mit mehreren Sinnen geprüft."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Exit-Ticket"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Liest die Vermutungen vom Anfang vor: „Wer lag nahe dran?“\nFragt: „Warum brauchten wir das Schälchen mit Wasser?“ Jedes Kind schreibt einen Satz auf ein Kärtchen.\nLässt einige Kinder vorlesen und sammelt die Kärtchen ein.",
+    "kinder": "Vergleichen Vermutung und Ergebnis.\nSchreiben, etwa „Damit man sieht, dass die Flocken durch die Zitrone kommen.“\nLesen vor und geben die Kärtchen ab.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Kärtchen, Stifte"
+     }
+    ],
+    "kommentar": "Das Exit-Ticket zeigt für jedes Kind, ob es den Sinn der Vergleichsprobe verstanden hat, das schwierigste Ziel."
+   }
+  ],
+  "material": "Einkauf: 2 Liter Frischmilch (3,5 %), 500 ml Zitronensaft (6 mal 4 Esslöffel und die Tropfenproben), Wasser; Milch bis zum Versuch kühlen\nJe Gruppe (6): 2 flache Schälchen mit „Z“ und „W“, 2 Pipetten, dunkles Papier, Messbecher, Glas zum Rühren, Esslöffel, Kaffeefilter im Halter auf einem zweiten Glas, Teller, Wortkarten „flockig“ und „flüssig“\nJe Kind: Heft, ein Teelöffel und ein kleiner Becher zum Kosten, ein Kärtchen\nSchrittfolge an der Tafel: 1 200 ml Milch messen. 2 Vier Esslöffel Zitronensaft zugeben. 3 Rühren, bis Flocken da sind. 4 Fünf Minuten warten. 5 In kleinen Portionen filtern.\nBildstreifen für Basis (vier Streifen): Milch im Glas, Zitrone kommt dazu, Flocken im Glas, Filter mit Glas darunter\nRechenkarte für Erweiterte: „Aus 200 ml Milch werden etwa 2 Esslöffel Quark. 1) Wie viel Milch braucht man für 4 Löffel? 2) Für 10 Löffel? 3) Für 24 Kinder je 1 Löffel?“ Lösungen: 400 ml, 1000 ml (1 Liter), 2400 ml (2 Liter und 400 ml)\nLesetext „In der Molkerei“ (je Paar): „In die Molkerei kommt die Milch in großen Mengen. Für Joghurt gibt man Milchsäurebakterien dazu. Sie machen die Milch dick und leicht säuerlich. Für Käse nimmt man Lab. Das sind Stoffe, die das Eiweiß der Milch gerinnen lassen. Gerinnen heißt: Es bilden sich feste Teile.“\nSchwamm, Tücher, Spülmittel, Timer",
+  "notizen": "Didaktischer Schwerpunkt\n– Säure lässt das Milcheiweiß gerinnen. Filtern trennt die festen Flocken (Quark) von der Flüssigkeit (Molke).\n– Der Weg der Milch bis in den Kühlschrank ist nicht Thema.\nTafelbild\n– Milch und Zitrone: Flocken. Milch und Wasser: keine Flocken.\n– Filtern: oben Quark, unten Molke.\n– Wir: Säure aus der Zitrone. Molkerei: Joghurt mit Milchsäurebakterien, Käse mit Lab.\nVorher ausprobieren\n– Mit derselben Milch und demselben Saft: Zwei Tropfen müssen sichtbare Flocken geben. Sieht man sie nicht deutlich, in Z etwa 1 Teelöffel Saft und in W 1 Teelöffel Wasser geben.\n– Ein Ansatz mit 200 ml filtern: Er soll nach etwa 25 Minuten weitgehend abgetropft sein.\nDifferenzierung\n– Basis: Wortkarten, Bildstreifen ordnen und mit „flockig“ und „flüssig“ beschriften. Satzanfang für das Exit-Ticket: „Mit Wasser passiert …“\n– Erweitert: eigene Zeichnung, Rechenkarte, Erklärung der Vergleichsprobe, Zeitwache mit eigenem Ablaufplan.\n– Alle tropfen, rühren oder filtern und protokollieren.\nSicherheit\n– Vorher per Elternbrief Milcheiweißallergie und Laktoseintoleranz klären.\n– Kinder mit Milcheiweißallergie kosten nicht und fassen Milch, Quark und Molke nicht an. Sie übernehmen Zeit und Protokoll und sehen alles aus der Nähe.\n– Bei Laktoseintoleranz kostet ein Kind nur nach Absprache mit den Eltern.\n– Nur frisch gespültes Küchengeschirr verwenden. Die Tropfenproben werden nicht gekostet. Jeder Löffel geht nur in den eigenen Mund.\n– Der Quark steht höchstens bis zum Ende der Stunde offen, Reste werden nicht mit nach Hause gegeben.\n– Zitronensaft nicht in die Augen bringen. Verschüttetes sofort wischen.\nWenn die Zeit knapp wird\n– Lesetext von der Lehrkraft vorlesen.\n– Tropft der Filter noch, wird er trotzdem geöffnet: Quark und Molke sind schon zu unterscheiden.",
+  "sachanalyse": "Gerinnen und Trennen\n– Zitronensäure lässt das Milcheiweiß gerinnen, es bilden sich weiße Flocken [[mfj 27]] [[mfj 47]]\n– Zwei Tropfen Zitronensaft in Milch bilden Flocken, zwei Tropfen Wasser nicht [[mfj 13, 47]]\n– Beim Filtern bleibt Quark im Filter, die durchgelaufene Flüssigkeit ist die Molke [[mfj 26–27]]\n– Aus 200 ml Milch entstehen etwa 2 Esslöffel Quark, pur schmeckt er durch die Zitrone etwas sauer [[mfj 26]]\nIn der Industrie\n– Für Joghurt nimmt man Milchsäurebakterien, für Käse Labenzyme [[mfj 27]] [[mfj 47]]\nGesundheit und Hygiene\n– Allergien und Unverträglichkeiten klärt man vorher mit einem Elternbrief [[mfj 5]]\n– Bei der Laktoseintoleranz fehlt ganz oder teilweise das Enzym Laktase, das den Milchzucker spaltet [[mfj 5]]\n– Vor dem Zubereiten Hände gründlich waschen, sauber arbeiten und Milchprodukte kühlen [[mfj 35]]",
+  "lernvoraussetzungen": "Die Kinder können mit dem Messbecher 200 ml ablesen, Flüssigkeiten löffeln und eine Zeichnung beschriften. Sie kennen Quark und Joghurt als Lebensmittel.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Flüssigkeiten abmessen",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "Beobachtungen in Worte fassen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "in der Gruppe Aufgaben übernehmen und sauber arbeiten",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Quark ist etwas ganz anderes als Milch und wird nicht aus ihr gemacht."
+    },
+    {
+     "t": "Jede Flüssigkeit, die man in Milch tropft, macht Flocken."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Bildstreifen und Wortkarten für die Basisgruppe",
+     "art": "diff"
+    },
+    {
+     "t": "Rechenkarte und Vergleichsbegründung für Erweiterte",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter gerinnen, Molke und Filter an die Tafel",
+     "art": "sprache"
+    },
+    {
+     "t": "Elternbrief, Einkauf, Vortest und Kühlung vorbereiten",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann bei der Tropfenprobe mit zwei Schälchen genau die Veränderung der Milch beschreiben.",
+   "Der Schüler kann am Vergleich der beiden Schälchen mit einem „weil“-Satz erklären, warum die Wasserprobe zum Versuch gehört.",
+   "Der Schüler kann in der Vierergruppe nach der Schrittfolge sorgfältig und sauber aus Milch Quark und Molke herstellen.",
+   "Der Schüler kann in einer Forscherzeichnung mit Beschriftung die Trennung in Quark und Molke darstellen."
+  ]
+ },
+ "blaetter": []
+}

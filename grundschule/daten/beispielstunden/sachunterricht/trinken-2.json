@@ -1,0 +1,503 @@
+{
+ "thema": "sachunterricht/trinken",
+ "titel": "Zaubert das Wasser bunt: Unsere Trinkbar ohne Zuckerzusatz",
+ "kurz": "Die Kinder schmecken Wasser mit allen Sinnen, verfeinern es mit Obst und Kräutern, halten ihr Rezept fest und eröffnen eine Trinkbar.",
+ "klasse": "1",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "eine gesundheitsfördernde Auswahl an Getränken treffen und selbst ein Getränk ohne Zuckerzusatz zubereiten",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "selbst"
+   ],
+   "quelle": {
+    "id": "pr-ls-ges",
+    "t": "Gesundheitsfördernde Auswahl an Getränken und Analyse der Trinkgewohnheiten, Ableiten von Konsequenzen für richtiges Trinken."
+   }
+  },
+  "kinderziel": "Heute verzaubern wir Wasser und finden heraus, wie es uns schmeckt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Probieren von Leitungswasser und Sprudel",
+     "mass": "mit mindestens zwei passenden Wörtern",
+     "inhalt": "den eigenen Eindruck",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit Bildkarten zu kalt, kribbelt, weich und still",
+     "erw": "mit eigenen Wörtern und einem Vergleich beider Wässer"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in der Gruppe mit Kindermesser und Bildrezept",
+     "mass": "sicher und sauber",
+     "inhalt": "ein Wasser mit zwei Zutaten",
+     "op": "zubereiten"
+    },
+    "th": [
+     "methode",
+     "selbst",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit zwei Zutaten nach Bildkarte",
+     "erw": "mit zwei Kannen, die sich nur in einer Zutat unterscheiden"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit dem Rezeptblatt",
+     "mass": "durch Einkreisen und Malen",
+     "inhalt": "das eigene Getränk",
+     "op": "darstellen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit einer Kanne und dem Namen",
+     "erw": "mit zwei Kannen und einem „weil“-Satz"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Blick auf den eigenen Schultag",
+     "mass": "mit einem Beispiel",
+     "inhalt": "eine Gelegenheit zum Wassertrinken",
+     "op": "nennen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den Bildern Morgenkreis, Frühstück und Sport",
+     "erw": "mit einem Vorschlag für eine neue Trinkregel und ihrem Grund"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Schatzsuche",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Erzählen",
+     "Kreisgespräch"
+    ],
+    "tz": [],
+    "lehrer": "Hat eine Karaffe mit Wasser versteckt.\nGibt nacheinander drei Hinweise: „Mein Schatz ist durchsichtig.“ „Ohne ihn gäbe es kein Leben auf der Erde.“ „Du brauchst ihn zum Zähneputzen.“\nLässt ein Kind suchen. Wer den Ort kennt, verrät ihn nicht.\nFragt: „Kann man diesen Schatz verzaubern, ohne Zucker hineinzutun?“\nNennt das Ziel: eine Trinkbar der Klasse.",
+    "kinder": "Hören gespannt zu.\nRaten nach jedem Hinweis leise in die Hand.\nFinden die Karaffe.\nSchlagen vor: „Mit Orange“, „mit Saft“, „mit Minze“.\nFreuen sich auf die Bar.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "versteckte Karaffe mit Wasser"
+     }
+    ],
+    "kommentar": "Die Suche macht Wasser für einen Moment besonders. So beginnt die Stunde mit einem schönen Erlebnis und nicht mit Verboten."
+   },
+   {
+    "phase": "Wie schmeckt Wasser?",
+    "min": 12,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Erkunden",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Lässt alle die Hände waschen und gibt jedem Kind seinen Becher mit Namen.\nGießt zuerst Leitungswasser, dann Sprudel ein, je ein Schluck.\nFragt: „Was siehst, riechst, hörst und fühlst du im Mund?“\nLegt die Wortbilder aus: kalt, kribbelt, weich, still, klar, spritzig, salzig.\nSagt: „Jeder darf anders schmecken.“",
+    "kinder": "Waschen die Hände und nehmen ihren Becher.\nSchauen, riechen, hören am Becher und kosten.\nSagen zum Partnerkind zwei Wörter.\nZeigen auf passende Bilder, zum Beispiel „Sprudel kribbelt“.\nVergleichen ohne Richtig oder Falsch.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Kind 1 Becher mit Namen, Leitungswasser, Sprudel, Wortbilder"
+     }
+    ],
+    "kommentar": "Sinneswörter geben den Kindern eine Sprache für Geschmack. Erst wer das Wasser selbst bemerkt hat, merkt später, was die Zutaten verändern."
+   },
+   {
+    "phase": "Zauberwasser zubereiten",
+    "min": 22,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Vormachen",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Zeigt Krallengriff und Tunnelgriff. Nennt die Regel: „Messer liegt auf dem Brett, wenn du aufstehst.“\nVerteilt je Gruppe zwei Zutaten nach der Bildkarte, vorgeschnittene Hälften bei harten Früchten.\nLässt waschen, dann schneiden oder zupfen. Hilft bei jeder Gruppe.\nGibt schnellen Kindern den kleinen Krug: „Lasst eine Zutat weg.“\nGießt am Ende gemeinsam mit den Kindern Wasser auf und stellt alle Kannen zum Ziehen hin.",
+    "kinder": "Üben die Griffe in der Luft.\nHolen Zutaten und benennen sie.\nWaschen, schneiden Scheiben, zupfen Minzblätter. Zwei Kinder arbeiten an einer Frucht, zwei an der anderen.\nFüllen den kleinen Krug nur mit einer Zutat.\nLegen alles in die Kanne, rühren um und wischen den Tisch.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe Kanne, Brettchen, Kindermesser, Zutaten, Bildkarte"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Selbst gemacht schmeckt neugieriger. Jedes Kind hat eine feste Aufgabe an einer Frucht, so kommt jedes zum Schneiden oder Zupfen.",
+    "auftrag": [
+     "22 Minuten",
+     "Macht euer Wasser nach der Bildkarte.",
+     "In der Vierergruppe, je zwei an einer Zutat",
+     "Bildkarte, vorgemachte Griffe",
+     "Fertig, wenn die Kanne voll und der Tisch sauber ist.",
+     "Schaut auf die Bildkarte: Ist alles drin?",
+     "Kanne mit Zauberwasser"
+    ]
+   },
+   {
+    "phase": "Mein Rezept",
+    "min": 13,
+    "soz": [
+     "ea",
+     "ga"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Teilt das Blatt „Mein Zauberwasser“ aus, an Kinder mit dem kleinen Krug das Blatt „Zwei Kannen“.\nLiest die Aufträge einzeln vor und zeigt die fünf Bilder.\nLässt die Gruppe zuerst einen Namen für ihr Wasser finden und schreibt ihn auf ein Schild.\nHilft beim Abschreiben.\nSammelt je Gruppe ein Blatt für das Rezeptheft der Klasse ein.",
+    "kinder": "Nehmen das Blatt.\nKreisen die Zutaten ein.\nEinigen sich auf einen Namen.\nMalen die Kanne und schreiben den Namen ab.\nGeben eines ab.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "Namensschilder"
+     }
+    ],
+    "kommentar": "Während das Wasser zieht, wird das Tun festgehalten. Einkreisen und Malen gelingt auch Kindern, die noch kaum schreiben.",
+    "auftrag": [
+     "13 Minuten",
+     "Kreise ein, male und schreibe den Namen.",
+     "Allein, der Name gemeinsam",
+     "Namensschild der Gruppe, Bilder",
+     "Fertig, wenn Kreise, Bild und Name da sind.",
+     "Vergleiche mit deiner Kanne.",
+     "Rezeptblatt"
+    ]
+   },
+   {
+    "phase": "Bewegungspause",
+    "min": 3,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [],
+    "lehrer": "Ruft: „Still wie Leitungswasser“, „Sprudel“, „Umrühren“.",
+    "kinder": "Stehen still, hüpfen leicht oder drehen sich langsam.",
+    "medien": [],
+    "kommentar": "Die Bewegungen greifen die Sinneswörter auf und lockern vor der Bar."
+   },
+   {
+    "phase": "Trinkbar",
+    "min": 16,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Erkunden",
+     "Lernspiel"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Erklärt: Ein Kind je Tisch ist Barkeeper, die anderen besuchen die Bars. Alle vier Minuten Wechsel.\nStellt den Timer.\nSagt: „Gieß nur einen kleinen Schluck ein. Nein danke ist erlaubt, riechen geht auch.“\nVerteilt je Kind 6 Klebepunkte: „Klebe dort, wo du es wieder probieren willst.“\nAchtet, dass keine Rangliste entsteht.",
+    "kinder": "Teilen die Barzeiten auf.\nGehen mit dem eigenen Becher zur Bar.\nFragen: „Was ist drin?“ Der Barkeeper nennt Namen und Zutaten.\nKosten, sagen ein Sinneswort und kleben.\nKosten in der eigenen Gruppe Kanne A und B.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "die Kannen mit Namensschildern, Becher, Klebepunkte, Bogen je Bar"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Jedes Kind probiert Neues und entscheidet selbst. Ohne Sieger bleibt Raum für verschiedene Geschmäcker."
+   },
+   {
+    "phase": "Wann trinken wir Wasser?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Fragt: „Wann in unserem Schultag hast du Zeit für Wasser?“\nHängt Bilder an: Morgenkreis, Frühstück, Sport, Pause.\nFragt: „Was brauchen wir dafür?“\nLässt eine Regel wählen.\nMalt ein Becherzeichen an diese Stelle im Tagesplan.",
+    "kinder": "Nennen Zeiten.\nOrdnen die Bilder.\nAntworten: „Eine Flasche auf dem Tisch“, „eine Kanne“.\nMelden sich für eine Regel.\nSehen das Zeichen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "4 Bildkarten, Tagesplan"
+     }
+    ],
+    "kommentar": "Das Erlebnis wird an feste Zeiten gebunden. Ein sichtbares Zeichen erinnert ohne ständiges Ermahnen."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Smileys"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Fragt reihum: „Welches Wasser hat dich überrascht?“\nLässt Smileys zeigen: „So ging es mir beim Schneiden.“\nFragt: „Wann trinkst du morgen Wasser?“\nDankt den Gruppen und lässt abräumen.",
+    "kinder": "Nennen ein Wasser und ein Wort oder geben weiter.\nZeigen eine Smiley-Karte.\nAntworten: „Beim Frühstück.“\nRäumen Becher und Bretter weg.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "3 Smiley-Karten"
+     }
+    ],
+    "kommentar": "Die Kinder blicken auf Geschmack und Können zurück und nehmen sich eine einfache Zeit vor."
+   }
+  ],
+  "material": "Lehrkraft: 1 Karaffe zum Verstecken, Leitungswasser, 2 Flaschen Sprudel (je 1 l), Wortbilder (kalt, kribbelt, weich, still, klar, spritzig, salzig), 4 Bildkarten Trinkzeiten, 3 Smiley-Karten, Timer, Tücher\nJe Gruppe (6 Gruppen): 1 Kanne mit 1 l, 1 kleiner Krug (0,3 l), 2 Brettchen, 2 Kindermesser, 1 Rührlöffel, 1 Namensschild, 1 Bildkarte mit zwei Zutaten, 1 Bogen für Klebepunkte\nZutaten: 2 Orangen, 2 Äpfel, 1 Salatgurke, 1 Bund Minze, 3 Zitronen (am besten unbehandelt), Reserve je eine Frucht\nBildkarten: Gruppe 1 Orange und Minze, 2 Apfel und Zitrone, 3 Gurke und Minze, 4 Orange und Zitrone, 5 Apfel und Minze, 6 Gurke und Zitrone\nJe Kind: 1 Becher mit Namen, 6 Klebepunkte, Blatt b1 (Basis) oder b2 (Erweitert), Buntstifte",
+  "notizen": "Didaktischer Schwerpunkt\n– Wasser lässt sich selbst verändern, so dass es schmeckt. Jeder darf einen eigenen Geschmack haben.\n– Nicht „gesund“ gegen „ungesund“ stellen, sondern Alternativen erleben lassen [[mwt 3]] [[sas 11]].\nAblauf der Trinkbar\n– 4 Runden zu 4 Minuten. In jeder Gruppe steht ein anderes Kind hinter der Bar. Die drei anderen besuchen etwa zwei Bars.\n– Kanne B kosten nur die Kinder der eigenen Gruppe.\nKleiner Krug\n– Nur die erste Zutat der Bildkarte, sonst gleich viel Wasser und gleich lang ziehen lassen.\nDifferenzierung\n– Basis: Bildkarte, Zutaten schneiden und legen, Blatt mit einer Kanne.\n– Erweitert: zweiter Krug mit nur einem Unterschied, Blatt mit zwei Kannen und „weil“-Satz. Etwa zwei Kinder je Gruppe.\n– Alle schneiden oder zupfen, probieren und gestalten.\nSicherheit\n– Allergien und Unverträglichkeiten vorher per Elternbrief abfragen [[mfj 8]]. Betroffene Kinder bekommen Zutaten, die sie vertragen.\n– Vor der Küchenarbeit gründlich Hände waschen [[mfj 35]]. Früchte waschen, unbehandelte Schalen verwenden oder schälen.\n– Nur Kindermesser mit runder Spitze, Schneiden nur im Sitzen mit Brett. Möglichst eine zweite erwachsene Person dazuholen.\n– Jedes Kind hat einen eigenen Becher, der die Kanne beim Eingießen nicht berührt. Reste am selben Tag wegschütten.\nWenn die Zeit knapp wird\n– Das Rezeptblatt später ausfüllen, die Bar auf 3 Runden kürzen.",
+  "sachanalyse": "Wasser entdecken\n– Beim Probieren von Leitungs- und Mineralwasser werden alle Sinne eingesetzt, die Eindrücke beschrieben und bewertet [[mwt 4]] [[sas 10]]\n– Leitungswasser ist bei uns so sauber, dass man es in der Regel trinken kann [[lef 37]]\nWasser selbst verändern\n– Wasser lässt sich gut mit Zitrone, Rosmarin oder frischen Früchten geschmacklich aufwerten [[lef 37]]\n– Kinder können eigene Getränke erfinden, das Rezept aufschreiben und ihnen einen Namen geben [[mwt 5]]\n– Gesundheit ist für Kinder kein Grund zu trinken, wirksamer ist ein schönes Erlebnis [[mwt 3]] [[sas 11]]\nTrinken im Alltag\n– Kinder zwischen vier und zwölf Jahren bleiben mit etwa einem Liter Getränke am Tag fit [[lef 37]]\n– Erwachsene, die selbst Wasser trinken, sind gute Vorbilder [[cdl 1–2]] [[sas 11]]\nKüche\n– Allergien und Unverträglichkeiten werden vor Projektstart abgefragt [[mfj 8]]",
+  "lernvoraussetzungen": "Die Kinder trinken im Alltag Verschiedenes und kennen die meisten Früchte. Geschmack mit Wörtern zu beschreiben und mit dem Messer zu schneiden, ist für viele noch neu. Die Regeln für Gruppenarbeit werden gerade geübt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Orange, Apfel, Gurke, Zitrone und Minze benennen oder auf Bildern zeigen",
+     "kb": "sach",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "in der Gruppe Aufgaben teilen und warten",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "einen Auftrag mit Bildern verstehen",
+     "kb": "methode",
+     "tz": [
+      2,
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Wasser schmeckt nach nichts."
+    },
+    {
+     "t": "Lecker ist ein Getränk nur, wenn es süß ist."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Bildkarten und Wortbilder statt Lesetext",
+     "art": "diff"
+    },
+    {
+     "t": "Zweiter Krug und Blatt mit zwei Kannen für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Sinneswörter mit Geste vormachen",
+     "art": "sprache"
+    },
+    {
+     "t": "Elternbrief, Einkauf und vorgeschnittene Hälften vorbereiten",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann beim Probieren von Leitungswasser und Sprudel mit mindestens zwei passenden Wörtern den eigenen Eindruck beschreiben.",
+   "Der Schüler kann in der Gruppe mit Kindermesser und Bildrezept sicher und sauber ein Wasser mit zwei Zutaten zubereiten.",
+   "Der Schüler kann mit dem Rezeptblatt durch Einkreisen und Malen das eigene Getränk darstellen.",
+   "Der Schüler kann mit Blick auf den eigenen Schultag mit einem Beispiel eine Gelegenheit zum Wassertrinken nennen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Mein Zauberwasser",
+   "s": {
+    "titel": "Mein Zauberwasser",
+    "groesse": 16,
+    "lin": "1"
+   },
+   "bs": [
+    {
+     "anw": "Was ist drin? Kreise ein.",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20660%20135%22%3E%3Cg%20transform%3D%22translate%2870%2C50%29%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%223%22%3E%3Ccircle%20r%3D%2234%22/%3E%3Ccircle%20r%3D%2226%22/%3E%3Cpath%20d%3D%22M0-26V26M-26%200H26M-18-18L18%2018M-18%2018L18-18%22/%3E%3C/g%3E%3Ctext%20x%3D%2270%22%20y%3D%22122%22%20font-family%3D%22sans-serif%22%20font-size%3D%2228%22%20text-anchor%3D%22middle%22%20fill%3D%22%23000%22%3EOrange%3C/text%3E%3Cg%20transform%3D%22translate%28200%2C50%29%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%223%22%3E%3Cpath%20d%3D%22M0-22C14-36%2040-24%2034%204C30%2030%2012%2040%200%2030C-12%2040-30%2030-34%204C-40-24-14-36%200-22Z%22/%3E%3Cpath%20d%3D%22M0-22Q0-34%2010-40%22/%3E%3C/g%3E%3Ctext%20x%3D%22200%22%20y%3D%22122%22%20font-family%3D%22sans-serif%22%20font-size%3D%2228%22%20text-anchor%3D%22middle%22%20fill%3D%22%23000%22%3EApfel%3C/text%3E%3Cg%20transform%3D%22translate%28330%2C50%29%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%223%22%3E%3Crect%20x%3D%22-16%22%20y%3D%22-40%22%20width%3D%2232%22%20height%3D%2280%22%20rx%3D%2216%22/%3E%3Cpath%20d%3D%22M-6-26V26M6-26V26%22%20stroke-dasharray%3D%223%209%22/%3E%3C/g%3E%3Ctext%20x%3D%22330%22%20y%3D%22122%22%20font-family%3D%22sans-serif%22%20font-size%3D%2228%22%20text-anchor%3D%22middle%22%20fill%3D%22%23000%22%3EGurke%3C/text%3E%3Cg%20transform%3D%22translate%28460%2C50%29%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%223%22%3E%3Cpath%20d%3D%22M0%2040V-6M0-6C-30-4-34-30-30-38C-6-40%202-24%200-6ZM0%2012C28%2014%2036-8%2034-18C12-20-2-8%200%2012Z%22/%3E%3C/g%3E%3Ctext%20x%3D%22460%22%20y%3D%22122%22%20font-family%3D%22sans-serif%22%20font-size%3D%2228%22%20text-anchor%3D%22middle%22%20fill%3D%22%23000%22%3EMinze%3C/text%3E%3Cg%20transform%3D%22translate%28590%2C50%29%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%223%22%3E%3Cpath%20d%3D%22M-40%200C-24-32%2024-32%2040%200C24%2032-24%2032-40%200Z%22/%3E%3Cpath%20d%3D%22M-40%200h-6M40%200h6M-22%200H22M-12-12L12%2012M-12%2012L12-12%22/%3E%3C/g%3E%3Ctext%20x%3D%22590%22%20y%3D%22122%22%20font-family%3D%22sans-serif%22%20font-size%3D%2228%22%20text-anchor%3D%22middle%22%20fill%3D%22%23000%22%3EZitrone%3C/text%3E%3C/svg%3E",
+     "ratio": 0.205,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
+    },
+    {
+     "anw": "Male es in die Kanne.",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20660%20335%22%3E%3Cpath%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%223%22%20d%3D%22M190%2010%20H420%20L420%20290%20Q420%20320%20390%20320%20H220%20Q190%20320%20190%20290%20Z%22/%3E%3Cpath%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%223%22%20d%3D%22M420%2050%20C490%2050%20490%20230%20420%20250%22/%3E%3C/svg%3E",
+     "ratio": 0.508,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
+    },
+    {
+     "anw": "So heißt unser Wasser:",
+     "loesung": "Zum Beispiel: Minz-Zauber",
+     "niveau": 0,
+     "z": 2,
+     "lin": "1",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Zwei Kannen im Vergleich",
+   "s": {
+    "titel": "Zwei Kannen ★",
+    "groesse": 15,
+    "lin": "1"
+   },
+   "bs": [
+    {
+     "anw": "Kreise ein, was in Kanne A ist.",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20660%20140%22%3E%3Cg%20transform%3D%22translate%2870%2C50%29%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%223%22%3E%3Ccircle%20r%3D%2234%22/%3E%3Ccircle%20r%3D%2226%22/%3E%3Cpath%20d%3D%22M0-26V26M-26%200H26M-18-18L18%2018M-18%2018L18-18%22/%3E%3C/g%3E%3Ctext%20x%3D%2270%22%20y%3D%22122%22%20font-family%3D%22sans-serif%22%20font-size%3D%2228%22%20text-anchor%3D%22middle%22%20fill%3D%22%23000%22%3EOrange%3C/text%3E%3Cg%20transform%3D%22translate%28200%2C50%29%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%223%22%3E%3Cpath%20d%3D%22M0-22C14-36%2040-24%2034%204C30%2030%2012%2040%200%2030C-12%2040-30%2030-34%204C-40-24-14-36%200-22Z%22/%3E%3Cpath%20d%3D%22M0-22Q0-34%2010-40%22/%3E%3C/g%3E%3Ctext%20x%3D%22200%22%20y%3D%22122%22%20font-family%3D%22sans-serif%22%20font-size%3D%2228%22%20text-anchor%3D%22middle%22%20fill%3D%22%23000%22%3EApfel%3C/text%3E%3Cg%20transform%3D%22translate%28330%2C50%29%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%223%22%3E%3Crect%20x%3D%22-16%22%20y%3D%22-40%22%20width%3D%2232%22%20height%3D%2280%22%20rx%3D%2216%22/%3E%3Cpath%20d%3D%22M-6-26V26M6-26V26%22%20stroke-dasharray%3D%223%209%22/%3E%3C/g%3E%3Ctext%20x%3D%22330%22%20y%3D%22122%22%20font-family%3D%22sans-serif%22%20font-size%3D%2228%22%20text-anchor%3D%22middle%22%20fill%3D%22%23000%22%3EGurke%3C/text%3E%3Cg%20transform%3D%22translate%28460%2C50%29%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%223%22%3E%3Cpath%20d%3D%22M0%2040V-6M0-6C-30-4-34-30-30-38C-6-40%202-24%200-6ZM0%2012C28%2014%2036-8%2034-18C12-20-2-8%200%2012Z%22/%3E%3C/g%3E%3Ctext%20x%3D%22460%22%20y%3D%22122%22%20font-family%3D%22sans-serif%22%20font-size%3D%2228%22%20text-anchor%3D%22middle%22%20fill%3D%22%23000%22%3EMinze%3C/text%3E%3Cg%20transform%3D%22translate%28590%2C50%29%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%223%22%3E%3Cpath%20d%3D%22M-40%200C-24-32%2024-32%2040%200C24%2032-24%2032-40%200Z%22/%3E%3Cpath%20d%3D%22M-40%200h-6M40%200h6M-22%200H22M-12-12L12%2012M-12%2012L12-12%22/%3E%3C/g%3E%3Ctext%20x%3D%22590%22%20y%3D%22122%22%20font-family%3D%22sans-serif%22%20font-size%3D%2228%22%20text-anchor%3D%22middle%22%20fill%3D%22%23000%22%3EZitrone%3C/text%3E%3C/svg%3E",
+     "ratio": 0.212,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
+    },
+    {
+     "anw": "Male beide Kannen. In Kanne B fehlt eine Sache.",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20660%20230%22%3E%3Cpath%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%223%22%20d%3D%22M30%2050%20H220%20L220%20190%20Q220%20220%20190%20220%20H60%20Q30%20220%2030%20190%20Z%22/%3E%3Cpath%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%223%22%20d%3D%22M220%2090%20C290%2090%20290%20130%20220%20150%22/%3E%3Cpath%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%223%22%20d%3D%22M370%2050%20H560%20L560%20190%20Q560%20220%20530%20220%20H400%20Q370%20220%20370%20190%20Z%22/%3E%3Cpath%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%223%22%20d%3D%22M560%2090%20C630%2090%20630%20130%20560%20150%22/%3E%3Ctext%20x%3D%22125%22%20y%3D%2235%22%20font-family%3D%22sans-serif%22%20font-size%3D%2230%22%20text-anchor%3D%22middle%22%20font-weight%3D%22bold%22%20fill%3D%22%23000%22%3EKanne%20A%3C/text%3E%3Ctext%20x%3D%22465%22%20y%3D%2235%22%20font-family%3D%22sans-serif%22%20font-size%3D%2230%22%20text-anchor%3D%22middle%22%20font-weight%3D%22bold%22%20fill%3D%22%23000%22%3EKanne%20B%3C/text%3E%3C/svg%3E",
+     "ratio": 0.348,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
+    },
+    {
+     "anw": "So heißt unser Wasser:",
+     "loesung": "Zum Beispiel: Sonnenwasser",
+     "niveau": 0,
+     "z": 1,
+     "lin": "1",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Mir schmeckt Kanne … besser, weil …",
+     "loesung": "Zum Beispiel: Mir schmeckt Kanne A besser, weil sie frischer riecht.",
+     "niveau": 0,
+     "z": 2,
+     "lin": "1",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

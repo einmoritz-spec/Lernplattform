@@ -1,0 +1,418 @@
+{
+ "thema": "deutsch/beschreiben",
+ "titel": "Fundbüro-Alarm: Sechs Rucksäcke, nur einer ist deiner",
+ "kurz": "Die Kinder schreiben eine Suchmeldung so sachlich und genau, dass ein Partnerkind unter sechs ähnlichen Rucksäcken den richtigen findet.",
+ "klasse": "3",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Texte verständlich und adressatengerecht unter Anleitung verfassen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Schreiben",
+   "quelle": {
+    "id": "th26-d-10",
+    "t": "adressatengerecht formulieren"
+   }
+  },
+  "grobziel2": "Mit Blick auf Adressaten und Ziele situationsangemessen informieren und beschreiben",
+  "grobMeta2": {
+   "th": [
+    "sach",
+    "sozial"
+   ],
+   "kb": "Sprechen",
+   "quelle": {
+    "id": "kmk-d-sz1",
+    "t": "informieren: berichten, beschreiben"
+   }
+  },
+  "kinderziel": "Heute beschreiben wir so genau, dass ein anderes Kind den richtigen Rucksack findet.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "anhand der sechs Rucksäcke im Fundbüro",
+     "mass": "mit passenden Beispielen",
+     "inhalt": "die Merkmale, in denen sich ähnliche Dinge unterscheiden,",
+     "op": "benennen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "kb": "Schreiben",
+    "diff": {
+     "an": true,
+     "basis": "mit den Merkmalkarten Form, Farbe, Muster, Tasche und Anhänger",
+     "erw": "mit einer Erklärung, welche Merkmale allein noch nicht reichen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Hilfe des Wortspeichers",
+     "mass": "sachlich, im Präsens und in geordneter Reihenfolge",
+     "inhalt": "eine Suchmeldung zu einem ausgewählten Rucksack",
+     "op": "schreiben"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "kb": "Schreiben",
+    "diff": {
+     "an": true,
+     "basis": "mit Satzanfängen und einem Satz je Merkmal",
+     "erw": "mit zusammengesetzten Wörtern wie „Sternanhänger“ und abwechslungsreichen Satzanfängen und zusätzlich mit dem eigenen Federmäppchen samt Material und Anfühlen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Suchen mit der Meldung eines Partnerkindes",
+     "mass": "mit Begründung am Text",
+     "inhalt": "die Genauigkeit der Beschreibung",
+     "op": "prüfen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "III",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "mit der Frage „Passt noch ein anderer Rucksack?“",
+     "erw": "mit einem eigenen Vorschlag, wie der Text kürzer und trotzdem eindeutig wird"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Alarm im Fundbüro",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Erzählen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Spielt die Dame vom Fundbüro und zeigt die sechs Rucksäcke groß an der Wand.\nLiest vor: „Tim sagt: Mein Rucksack ist blau und sehr schön.“\nFragt: „Welchen soll ich ihm geben?“\nFragt nach: „Hilft mir das Wort schön?“\nStellt die Frage der Stunde: Wie muss ich beschreiben, damit genau ein Rucksack passt?",
+    "kinder": "Zeigen die passenden Rucksäcke und zählen: A, B, C, D und E sind blau.\nStellen fest: „Er muss mehr sagen.“ und „Schön findet jeder etwas anderes.“\nWiederholen die Frage der Stunde mit eigenen Worten.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Bild der sechs Rucksäcke, groß projiziert"
+     }
+    ],
+    "kommentar": "Tims Meldung scheitert sichtbar: Fünf Rucksäcke passen. So erleben die Kinder, wozu eine genaue Beschreibung da ist, bevor eine Regel genannt wird.",
+    "kommentarAp": "Die Rolle im Fundbüro macht aus der Schreibaufgabe einen echten Auftrag. Alle können mitraten."
+   },
+   {
+    "phase": "Erarbeitungsphase: die Merkmale",
+    "min": 10,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Think-Pair-Share",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Gibt das Blatt „Im Fundbüro“ aus und sagt: „Sucht zu zweit: Worin unterscheiden sich die Rucksäcke?“\nSammelt die Merkmale an der Tafel und fragt: „In welcher Reihenfolge findet man am schnellsten den richtigen?“\nOrdnet mit den Kindern: erst Gesamteindruck (Rucksack, Form, Farbe), dann Einzelheiten (Muster, Tasche, Anhänger).\nHält fest: sachlich, ohne „schön“ oder „toll“, und in der Gegenwart.",
+    "kinder": "Lösen Aufgabe 1 und 2 und vergleichen die Bilder.\nNennen Form, Farbe, Muster, Tasche und Anhänger.\nBegründen die Reihenfolge: „Erst das Große, dann das Kleine.“\nFormen Beispiele um: „Er ist toll“ wird zu „Er hat weiße Streifen.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Merkmalkarten Form, Farbe, Muster, Tasche, Anhänger, Magnete"
+     }
+    ],
+    "kommentar": "Die Merkmale werden aus dem Vergleich gewonnen. Die Reihenfolge vom Gesamteindruck zu den Einzelheiten hilft gegen ungeordnetes Aufzählen [[lfbbes]]. Die Karten bleiben als Gliederung für das Schreiben hängen.",
+    "kommentarAp": "Zu zweit zu suchen nimmt den Druck. Jedes Kind kann zeigen, auch wenn ihm ein Wort fehlt.",
+    "auftrag": [
+     "5 Minuten",
+     "Sucht die Unterschiede und schreibt sie auf.",
+     "Zu zweit",
+     "Bild mit Buchstaben A bis F",
+     "Fertig, wenn ihr fünf Merkmale gefunden habt.",
+     "Vergleicht mit den Merkmalkarten an der Tafel.",
+     "Blatt „Im Fundbüro“"
+    ]
+   },
+   {
+    "phase": "Schreibphase: die Suchmeldung",
+    "min": 12,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Gibt das Blatt „Meine Suchmeldung“ aus: „Wähle heimlich einen Rucksack. Schreibe so, dass dein Partnerkind genau diesen findet. Den Buchstaben verrätst du nicht.“\nErinnert an die Reihenfolge an der Tafel.\nHilft mit Fragen: „Welche Form hat er? Was hängt an der Seite?“",
+    "kinder": "Wählen einen Rucksack und schreiben den Buchstaben klein auf die Rückseite.\nBeschreiben ihn in ganzen Sätzen, vom Ganzen zu den Einzelheiten.\nHaken die fünf Merkmale ab.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Das Geheimnis um den Buchstaben gibt dem Text einen Leser, der ihn wirklich braucht. Jedes Merkmal entscheidet, weil immer ein anderer Rucksack nur in einer Kleinigkeit abweicht.",
+    "kommentarAp": "Jedes Kind wählt selbst. Wer wenig schreibt, hat mit fünf kurzen Sätzen trotzdem eine vollständige Meldung.",
+    "auftrag": [
+     "12 Minuten",
+     "Schreibe eine Suchmeldung zu einem Rucksack.",
+     "Allein, der Buchstabe bleibt geheim",
+     "Merkmalkarten an der Tafel, Wortspeicher und Satzanfänge auf dem Blatt",
+     "Fertig, wenn zu allen fünf Merkmalen ein Satz dasteht.",
+     "Hake die fünf Kästchen ab.",
+     "Blatt „Meine Suchmeldung“"
+    ]
+   },
+   {
+    "phase": "Erprobungsphase: Wird er gefunden?",
+    "min": 7,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Sagt: „Tauscht die Meldungen. Legt den Finger auf den Rucksack, den ihr findet. Passen noch zwei, fehlt ein Merkmal.“\nMacht an einem Beispiel vor, wie man ein Merkmal nachträgt.\nGeht herum und fragt: „Welcher Satz hat dir geholfen?“",
+    "kinder": "Lesen die Meldung des Partnerkindes und zeigen auf einen Rucksack.\nVergleichen mit dem geheimen Buchstaben.\nErgänzen gemeinsam, was noch gefehlt hat.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Ob die Beschreibung genau genug ist, zeigt sich am Ergebnis und nicht am Urteil der Lehrkraft. Ein falsch gefundener Rucksack führt direkt zum fehlenden Merkmal.",
+    "kommentarAp": "Die Kinder arbeiten als Team: Ein Fehlgriff ist ein Hinweis zum Text und keine Niederlage.",
+    "auftrag": [
+     "7 Minuten",
+     "Finde den Rucksack und gib einen Tipp.",
+     "Zu zweit",
+     "Die Frage: Passt noch ein anderer Rucksack?",
+     "Fertig, wenn beide Rucksäcke gefunden sind.",
+     "Vergleicht mit dem geheimen Buchstaben.",
+     "Die Suchmeldung des Partnerkindes"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Liest als Fundbüro zwei freiwillig abgegebene Meldungen vor, die Klasse zeigt den Rucksack mit den Fingern.\nFragt: „Was würdet ihr Tim jetzt raten?“\nFragt weiter: „Wo braucht ihr so eine genaue Beschreibung noch?“\nLässt einschätzen: „Ich kann so beschreiben, dass andere das Richtige finden.“",
+    "kinder": "Zeigen den gefundenen Rucksack und nennen das Merkmal, das entschieden hat.\nRaten Tim: „Nenne Form, Farbe, Muster, Tasche und Anhänger. Lass schön weg.“\nNennen Beispiele wie verlorene Jacke oder entlaufene Katze.\nSchätzen sich mit dem Daumen ein.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Bild der sechs Rucksäcke, Merkmalkarten an der Tafel"
+     }
+    ],
+    "kommentar": "Der Rat an Tim bündelt die Kriterien in Kindersprache. Die Frage nach anderen Anlässen überträgt sie auf den Alltag.",
+    "kommentarAp": "Vorgelesen wird nur, was Kinder freigeben. Die Klasse würdigt jede Meldung, indem sie sucht."
+   }
+  ],
+  "material": "Für jedes Kind: Blatt „Im Fundbüro“, Blatt „Meine Suchmeldung“, eigenes Federmäppchen für Aufgabe 2 der Suchmeldung\nFür die Klasse: Bild der sechs Rucksäcke zum Projizieren, fünf Merkmalkarten (Form, Farbe, Muster, Tasche, Anhänger), Magnete\nWerkzeug der App: Timer\nVorher: Blätter möglichst in Farbe drucken. Bei Schwarz-Weiß die Rucksäcke A bis E blau und F gelb ausmalen lassen.",
+  "notizen": "Didaktischer Schwerpunkt\n– Im Mittelpunkt steht die Genauigkeit für einen Leser: Nur wer alle unterscheidenden Merkmale nennt, wird richtig verstanden.\n– Sachlich und im Präsens gehört dazu. Personen- und Wegbeschreibung sind eigene Stunden.\n\nDifferenzierung\n– Basis: Satzanfänge, Wortspeicher, Merkmalkarten mit Bild, ein Satz je Merkmal. Die Meldung darf vorher mündlich erprobt werden.\n– Erweitert: abwechslungsreiche Satzanfänge, zusammengesetzte Wörter und die Beschreibung des eigenen Federmäppchens mit Material und Anfühlen.\n– Sprache: Die Merkmalwörter hängen mit Zeichnung an der Tafel.\n\nWenn die Zeit knapp wird\n– Die Merkmale im Gespräch sammeln, ohne sie aufschreiben zu lassen. Aufgabe 2 auf dem Blatt „Meine Suchmeldung“ wird Hausaufgabe.",
+  "sachanalyse": "Was eine Beschreibung leistet\n– Eine Beschreibung stellt etwas, zum Beispiel einen Gegenstand, ohne persönliche Wertung und im Präsens vor [[lfbbes]]\n– Sie ist sachlich und will informieren [[bbbes]]\n– Eine Gegenstandsbeschreibung gibt Form, Farbe und Muster genau an, auch wie sich der Gegenstand anfühlt [[dudauf]]\n– Zuerst kommt der Gesamteindruck, danach folgen die Einzelheiten [[lfbbes]]\nSprachliche Mittel\n– Fachwörter, anschauliche Adjektive und Vergleiche machen die Beschreibung genau [[lfbbes]]\n– Dazu gehören auch treffende Verben [[bbbes]]\n– Die Sprache bleibt sachlich und unpersönlich [[lhvor]]\nEinordnung\n– Beschreiben gehört wie Informieren und Anleiten zur Schreibfunktion Darstellen [[lpdlsa26 18]]",
+  "lernvoraussetzungen": "Die Kinder können kurze ganze Sätze schreiben und kennen Wörter für Farben und Formen. Sie haben schon einmal mit einem Partnerkind Texte getauscht. Nach festen Merkmalen und in einer Reihenfolge zu beschreiben, ist für viele neu.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Farben und Formen benennen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "ganze Sätze schreiben",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "zwei Bilder auf Unterschiede vergleichen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "einen Hinweis zum eigenen Text annehmen",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Ein Wort wie „schön“ oder „cool“ hilft beim Beschreiben."
+    },
+    {
+     "t": "Ein oder zwei Merkmale reichen, weil man selbst weiß, welches Ding gemeint ist."
+    },
+    {
+     "t": "Die Einzelheiten können in beliebiger Reihenfolge stehen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Satzanfänge und Wortspeicher auf dem Schreibblatt",
+     "art": "diff"
+    },
+    {
+     "t": "Federmäppchen als Sternaufgabe für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Merkmalkarten mit kleiner Zeichnung an die Tafel hängen",
+     "art": "sprache"
+    },
+    {
+     "t": "Partnerpaare vorab festlegen und Tauschzeichen vereinbaren",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können anhand der sechs Rucksäcke im Fundbüro mit passenden Beispielen die Merkmale, in denen sich ähnliche Dinge unterscheiden, benennen.",
+   "Die Schülerinnen und Schüler können mit Hilfe des Wortspeichers sachlich, im Präsens und in geordneter Reihenfolge eine Suchmeldung zu einem ausgewählten Rucksack schreiben.",
+   "Die Schülerinnen und Schüler können beim Suchen mit der Meldung eines Partnerkindes mit Begründung am Text die Genauigkeit der Beschreibung prüfen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Im Fundbüro",
+   "s": {
+    "titel": "Im Fundbüro",
+    "groesse": 14,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20660%20460%22%20font-family%3D%22Arial%2C%20sans-serif%22%3E%3Cg%20transform%3D%22translate%280%2C2%29%22%20stroke%3D%22%23222%22%20stroke-width%3D%223%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M70%2022%20C70%200%20120%200%20120%2022%22%20fill%3D%22none%22%20stroke-width%3D%226%22/%3E%3Cpath%20d%3D%22M35%20185%20L35%2080%20C35%200%20155%200%20155%2080%20L155%20185%20Z%22%20fill%3D%22%238fb4ea%22/%3E%3Cline%20x1%3D%2237%22%20y1%3D%2260%22%20x2%3D%22153%22%20y2%3D%2260%22%20stroke%3D%22%23fff%22%20stroke-width%3D%228%22/%3E%3Cline%20x1%3D%2237%22%20y1%3D%2280%22%20x2%3D%22153%22%20y2%3D%2280%22%20stroke%3D%22%23fff%22%20stroke-width%3D%228%22/%3E%3Cline%20x1%3D%2237%22%20y1%3D%22100%22%20x2%3D%22153%22%20y2%3D%22100%22%20stroke%3D%22%23fff%22%20stroke-width%3D%228%22/%3E%3Crect%20x%3D%2255%22%20y%3D%22120%22%20width%3D%2280%22%20height%3D%2250%22%20fill%3D%22%23fff%22/%3E%3Cline%20x1%3D%22155%22%20y1%3D%2295%22%20x2%3D%22178%22%20y2%3D%22125%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M178%20122%20L184%20138%20L201%20139%20L188%20150%20L192%20167%20L178%20158%20L164%20167%20L168%20150%20L155%20139%20L172%20138%20Z%22%20fill%3D%22%23222%22/%3E%3Ctext%20x%3D%2295%22%20y%3D%22220%22%20font-size%3D%2230%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20stroke%3D%22none%22%20fill%3D%22%23222%22%3EA%3C/text%3E%3C/g%3E%3Cg%20transform%3D%22translate%28220%2C2%29%22%20stroke%3D%22%23222%22%20stroke-width%3D%223%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M70%2022%20C70%200%20120%200%20120%2022%22%20fill%3D%22none%22%20stroke-width%3D%226%22/%3E%3Cpath%20d%3D%22M35%20185%20L35%2080%20C35%200%20155%200%20155%2080%20L155%20185%20Z%22%20fill%3D%22%238fb4ea%22/%3E%3Cline%20x1%3D%2237%22%20y1%3D%2260%22%20x2%3D%22153%22%20y2%3D%2260%22%20stroke%3D%22%23fff%22%20stroke-width%3D%228%22/%3E%3Cline%20x1%3D%2237%22%20y1%3D%2280%22%20x2%3D%22153%22%20y2%3D%2280%22%20stroke%3D%22%23fff%22%20stroke-width%3D%228%22/%3E%3Cline%20x1%3D%2237%22%20y1%3D%22100%22%20x2%3D%22153%22%20y2%3D%22100%22%20stroke%3D%22%23fff%22%20stroke-width%3D%228%22/%3E%3Crect%20x%3D%2255%22%20y%3D%22120%22%20width%3D%2280%22%20height%3D%2250%22%20fill%3D%22%23fff%22/%3E%3Cline%20x1%3D%22155%22%20y1%3D%2295%22%20x2%3D%22178%22%20y2%3D%22125%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M178%20166%20C150%20148%20156%20122%20178%20137%20C200%20122%20206%20148%20178%20166%20Z%22%20fill%3D%22%23222%22/%3E%3Ctext%20x%3D%2295%22%20y%3D%22220%22%20font-size%3D%2230%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20stroke%3D%22none%22%20fill%3D%22%23222%22%3EB%3C/text%3E%3C/g%3E%3Cg%20transform%3D%22translate%28440%2C2%29%22%20stroke%3D%22%23222%22%20stroke-width%3D%223%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M70%2022%20C70%200%20120%200%20120%2022%22%20fill%3D%22none%22%20stroke-width%3D%226%22/%3E%3Cpath%20d%3D%22M35%20185%20L35%2080%20C35%200%20155%200%20155%2080%20L155%20185%20Z%22%20fill%3D%22%238fb4ea%22/%3E%3Ccircle%20cx%3D%2265%22%20cy%3D%2255%22%20r%3D%227%22%20fill%3D%22%23fff%22%20stroke%3D%22none%22/%3E%3Ccircle%20cx%3D%2295%22%20cy%3D%2255%22%20r%3D%227%22%20fill%3D%22%23fff%22%20stroke%3D%22none%22/%3E%3Ccircle%20cx%3D%22125%22%20cy%3D%2255%22%20r%3D%227%22%20fill%3D%22%23fff%22%20stroke%3D%22none%22/%3E%3Ccircle%20cx%3D%2250%22%20cy%3D%2278%22%20r%3D%227%22%20fill%3D%22%23fff%22%20stroke%3D%22none%22/%3E%3Ccircle%20cx%3D%2280%22%20cy%3D%2278%22%20r%3D%227%22%20fill%3D%22%23fff%22%20stroke%3D%22none%22/%3E%3Ccircle%20cx%3D%22110%22%20cy%3D%2278%22%20r%3D%227%22%20fill%3D%22%23fff%22%20stroke%3D%22none%22/%3E%3Ccircle%20cx%3D%22140%22%20cy%3D%2278%22%20r%3D%227%22%20fill%3D%22%23fff%22%20stroke%3D%22none%22/%3E%3Ccircle%20cx%3D%2265%22%20cy%3D%22101%22%20r%3D%227%22%20fill%3D%22%23fff%22%20stroke%3D%22none%22/%3E%3Ccircle%20cx%3D%2295%22%20cy%3D%22101%22%20r%3D%227%22%20fill%3D%22%23fff%22%20stroke%3D%22none%22/%3E%3Ccircle%20cx%3D%22125%22%20cy%3D%22101%22%20r%3D%227%22%20fill%3D%22%23fff%22%20stroke%3D%22none%22/%3E%3Crect%20x%3D%2255%22%20y%3D%22120%22%20width%3D%2280%22%20height%3D%2250%22%20fill%3D%22%23fff%22/%3E%3Cline%20x1%3D%22155%22%20y1%3D%2295%22%20x2%3D%22178%22%20y2%3D%22125%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M178%20122%20L184%20138%20L201%20139%20L188%20150%20L192%20167%20L178%20158%20L164%20167%20L168%20150%20L155%20139%20L172%20138%20Z%22%20fill%3D%22%23222%22/%3E%3Ctext%20x%3D%2295%22%20y%3D%22220%22%20font-size%3D%2230%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20stroke%3D%22none%22%20fill%3D%22%23222%22%3EC%3C/text%3E%3C/g%3E%3Cg%20transform%3D%22translate%280%2C232%29%22%20stroke%3D%22%23222%22%20stroke-width%3D%223%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M70%2022%20C70%200%20120%200%20120%2022%22%20fill%3D%22none%22%20stroke-width%3D%226%22/%3E%3Cpath%20d%3D%22M35%20185%20L35%2022%20L155%2022%20L155%20185%20Z%22%20fill%3D%22%238fb4ea%22/%3E%3Cline%20x1%3D%2237%22%20y1%3D%2260%22%20x2%3D%22153%22%20y2%3D%2260%22%20stroke%3D%22%23fff%22%20stroke-width%3D%228%22/%3E%3Cline%20x1%3D%2237%22%20y1%3D%2280%22%20x2%3D%22153%22%20y2%3D%2280%22%20stroke%3D%22%23fff%22%20stroke-width%3D%228%22/%3E%3Cline%20x1%3D%2237%22%20y1%3D%22100%22%20x2%3D%22153%22%20y2%3D%22100%22%20stroke%3D%22%23fff%22%20stroke-width%3D%228%22/%3E%3Crect%20x%3D%2255%22%20y%3D%22120%22%20width%3D%2280%22%20height%3D%2250%22%20fill%3D%22%23fff%22/%3E%3Cline%20x1%3D%22155%22%20y1%3D%2295%22%20x2%3D%22178%22%20y2%3D%22125%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M178%20122%20L184%20138%20L201%20139%20L188%20150%20L192%20167%20L178%20158%20L164%20167%20L168%20150%20L155%20139%20L172%20138%20Z%22%20fill%3D%22%23222%22/%3E%3Ctext%20x%3D%2295%22%20y%3D%22220%22%20font-size%3D%2230%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20stroke%3D%22none%22%20fill%3D%22%23222%22%3ED%3C/text%3E%3C/g%3E%3Cg%20transform%3D%22translate%28220%2C232%29%22%20stroke%3D%22%23222%22%20stroke-width%3D%223%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M70%2022%20C70%200%20120%200%20120%2022%22%20fill%3D%22none%22%20stroke-width%3D%226%22/%3E%3Cpath%20d%3D%22M35%20185%20L35%2080%20C35%200%20155%200%20155%2080%20L155%20185%20Z%22%20fill%3D%22%238fb4ea%22/%3E%3Cline%20x1%3D%2237%22%20y1%3D%2260%22%20x2%3D%22153%22%20y2%3D%2260%22%20stroke%3D%22%23fff%22%20stroke-width%3D%228%22/%3E%3Cline%20x1%3D%2237%22%20y1%3D%2280%22%20x2%3D%22153%22%20y2%3D%2280%22%20stroke%3D%22%23fff%22%20stroke-width%3D%228%22/%3E%3Cline%20x1%3D%2237%22%20y1%3D%22100%22%20x2%3D%22153%22%20y2%3D%22100%22%20stroke%3D%22%23fff%22%20stroke-width%3D%228%22/%3E%3Cellipse%20cx%3D%2295%22%20cy%3D%22145%22%20rx%3D%2242%22%20ry%3D%2228%22%20fill%3D%22%23fff%22/%3E%3Cline%20x1%3D%22155%22%20y1%3D%2295%22%20x2%3D%22178%22%20y2%3D%22125%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M178%20122%20L184%20138%20L201%20139%20L188%20150%20L192%20167%20L178%20158%20L164%20167%20L168%20150%20L155%20139%20L172%20138%20Z%22%20fill%3D%22%23222%22/%3E%3Ctext%20x%3D%2295%22%20y%3D%22220%22%20font-size%3D%2230%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20stroke%3D%22none%22%20fill%3D%22%23222%22%3EE%3C/text%3E%3C/g%3E%3Cg%20transform%3D%22translate%28440%2C232%29%22%20stroke%3D%22%23222%22%20stroke-width%3D%223%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M70%2022%20C70%200%20120%200%20120%2022%22%20fill%3D%22none%22%20stroke-width%3D%226%22/%3E%3Cpath%20d%3D%22M35%20185%20L35%2080%20C35%200%20155%200%20155%2080%20L155%20185%20Z%22%20fill%3D%22%23ffe680%22/%3E%3Cline%20x1%3D%2237%22%20y1%3D%2260%22%20x2%3D%22153%22%20y2%3D%2260%22%20stroke%3D%22%23fff%22%20stroke-width%3D%228%22/%3E%3Cline%20x1%3D%2237%22%20y1%3D%2280%22%20x2%3D%22153%22%20y2%3D%2280%22%20stroke%3D%22%23fff%22%20stroke-width%3D%228%22/%3E%3Cline%20x1%3D%2237%22%20y1%3D%22100%22%20x2%3D%22153%22%20y2%3D%22100%22%20stroke%3D%22%23fff%22%20stroke-width%3D%228%22/%3E%3Crect%20x%3D%2255%22%20y%3D%22120%22%20width%3D%2280%22%20height%3D%2250%22%20fill%3D%22%23fff%22/%3E%3Cline%20x1%3D%22155%22%20y1%3D%2295%22%20x2%3D%22178%22%20y2%3D%22125%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M178%20122%20L184%20138%20L201%20139%20L188%20150%20L192%20167%20L178%20158%20L164%20167%20L168%20150%20L155%20139%20L172%20138%20Z%22%20fill%3D%22%23222%22/%3E%3Ctext%20x%3D%2295%22%20y%3D%22220%22%20font-size%3D%2230%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20stroke%3D%22none%22%20fill%3D%22%23222%22%3EF%3C/text%3E%3C/g%3E%3C/svg%3E",
+     "ratio": 0.697,
+     "breite": 96,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
+    },
+    {
+     "anw": "Tim sagt: „Mein Rucksack ist blau und sehr schön.“ Welche Rucksäcke passen? Schreibe die Buchstaben auf.",
+     "loesung": "A, B, C, D und E sind blau. Das Wort „schön“ hilft beim Suchen nicht.",
+     "niveau": 1,
+     "z": 1,
+     "lin": "4",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Worin unterscheiden sich die Rucksäcke? Schreibe fünf Merkmale auf.",
+     "loesung": "Form (rund oder eckig), Farbe, Muster (Streifen oder Punkte), Tasche (rund oder eckig), Anhänger (Stern oder Herz)",
+     "niveau": 2,
+     "z": 3,
+     "lin": "4",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Meine Suchmeldung",
+   "s": {
+    "titel": "Meine Suchmeldung",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "titel": "Wörter für deine Meldung",
+     "text": "Er ist … · Er hat … · Oben ist er … · Vorne sitzt … · An der Seite hängt …\nblau · gelb · rund · eckig · gestreift · gepunktet · die Tasche · der Anhänger · der Stern · das Herz",
+     "stil": "strich",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Wähle heimlich einen Rucksack vom Blatt „Im Fundbüro“. Beschreibe ihn genau: erst im Ganzen, dann die Einzelheiten.",
+     "loesung": "Beispiel zu C: Gesucht wird ein blauer Rucksack. Oben ist er rund. Er hat weiße Punkte. Vorne sitzt eine eckige Tasche. An der Seite hängt ein Stern.",
+     "niveau": 2,
+     "z": 8,
+     "lin": "4",
+     "typ": "aufgabe"
+    },
+    {
+     "text": "☐ Form   ☐ Farbe   ☐ Muster   ☐ Tasche   ☐ Anhänger",
+     "align": "mitte",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Beschreibe dein eigenes Federmäppchen so, dass man es unter vielen findet. Nenne auch das Material und wie es sich anfühlt.",
+     "loesung": "Zum Beispiel: Mein Federmäppchen ist rechteckig und grün. Es ist aus Stoff und fühlt sich rau an. Am Reißverschluss hängt ein roter Ring.",
+     "niveau": 3,
+     "z": 4,
+     "lin": "4",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

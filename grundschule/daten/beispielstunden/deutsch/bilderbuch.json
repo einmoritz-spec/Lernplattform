@@ -1,0 +1,532 @@
+{
+ "thema": "deutsch/bilderbuch",
+ "titel": "Der Text sagt brav, das Bild verrät mehr",
+ "kurz": "Die Kinder vergleichen an der Geschichte „Tom räumt auf“ Text und Bild und erfinden danach selbst ein Bild, das mehr erzählt als der Satz.",
+ "klasse": "2",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Text-Bild-Bezüge für das Verständnis und die Deutung eines Textes auswerten",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+   "quelle": {
+    "id": "kmk-d-tm3",
+    "t": "werten Text-Bild-Bezüge für Textverständnis und Deutung aus"
+   }
+  },
+  "grobziel2": "Gedanken und Gefühle zu Texten mitteilen",
+  "grobMeta2": {
+   "th": [
+    "selbst",
+    "sozial"
+   ],
+   "kb": "Sprechen",
+   "quelle": {
+    "id": "th10-d-6",
+    "t": "Gedanken und Gefühle zu Texten mitteilen"
+   }
+  },
+  "kinderziel": "Heute finden wir heraus, ob ein Bild mehr erzählt als der Satz daneben.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "anhand der drei Buchseiten „Tom räumt auf“",
+     "mass": "in eigenen Worten",
+     "inhalt": "die Aussagen von Text und Bild",
+     "op": "vergleichen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+    "diff": {
+     "an": true,
+     "basis": "mit den Fragen „Was hörst du?“ und „Was siehst du?“ zu jeder Seite",
+     "erw": "mit den Wörtern „dasselbe“ und „etwas anderes“ und einer Begründung"
+    },
+    "quelle": {
+     "id": "th10-d-6",
+     "t": "altersgemäße Texte erschließen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Hilfe des Bildes",
+     "mass": "genau",
+     "inhalt": "Einzelheiten, die der Text nicht erzählt,",
+     "op": "benennen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen und einzelne Wörter",
+     "erw": "in ganzen Sätzen mit „Das Bild verrät, dass …“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "zu einem vorgegebenen Satz",
+     "mass": "eigenständig",
+     "inhalt": "ein Bild",
+     "op": "gestalten",
+     "nach": ", das mehr erzählt als der Satz"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "kb": "Schreiben",
+    "diff": {
+     "an": true,
+     "basis": "zum Satz vom Hund mit den Ideenkarten an der Tafel",
+     "erw": "mit einem eigenen Satz und eigenem Gegenbild"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Ratepräsentation",
+     "mass": "aufmerksam und begründet",
+     "inhalt": "das Bild eines anderen Kindes",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sozial"
+    ],
+    "ab": "II",
+    "kb": "Zuhören",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Ich sehe …“",
+     "erw": "mit dem Satzanfang „Der Text sagt …, aber das Bild zeigt …“"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Aktivierungs- und Hinführungsphase",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Vorlesen"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Liest nur den Satz vor, das Bild bleibt verdeckt: „Tom räumt sein Zimmer auf.“\nBittet: „Schließ die Augen. Wie sieht Tom dabei aus?“ und sammelt zwei oder drei Vorstellungen.\nDeckt dann das Bild der Seite 1 auf und wartet still.",
+    "kinder": "Stellen sich die Szene vor und beschreiben sie, zum Beispiel „Er legt die Bausteine in die Kiste.“\nStaunen beim Aufdecken: „Der schiebt alles unters Bett!“\nSagen, was anders ist als gedacht.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Seite 1 von Blatt „Tom räumt auf“ an der Dokumentenkamera, Bild abgedeckt"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Zuerst nur der Text, dann das Bild: So wird sichtbar, dass beide nicht dasselbe erzählen müssen. Der Überraschungsmoment trägt die Frage der Stunde.",
+    "kommentarAp": "Die Kinder dürfen lachen und staunen. Alle Vorstellungen werden ohne Wertung aufgenommen, niemand kann etwas falsch machen."
+   },
+   {
+    "phase": "Verstehensphase",
+    "min": 20,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Think-Pair-Share",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Teilt das Blatt aus und schreibt die Forscherfrage an die Tafel: „Erzählen Text und Bild dasselbe?“\nStellt den Ablauf vor: Text lesen, Bild lange ansehen, erzählen, erst dann schreiben.\nGeht herum und fragt: „Zeig mit dem Finger, woran du das siehst.“ Hört den Kindern mit Hilfebedarf die Sätze an und schreibt auf Wunsch ein Wort vor.",
+    "kinder": "Lesen zu zweit Seite für Seite: Ein Kind liest den Satz, das andere zeigt im Bild.\nSuchen Einzelheiten wie die Socke, die Beule im Bett oder die herausfallenden Sachen.\nSchreiben oder malen zu jeder Seite, was das Bild zeigt.\nWer fertig ist, begründet bei Seite 3, ob Text und Bild dasselbe erzählen.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Das Pendeln zwischen Bild und Schrift gehört zum Lesen eines Bilderbuchs [[staiger22 5–6]]. Die Fingerprobe zwingt zum genauen Hinsehen und verhindert Raten.",
+    "kommentarAp": "Die Partnerarbeit gibt jedem Kind Sprechzeit, das Schreiben bleibt kurz, damit die Freude am Entdecken erhalten bleibt.",
+    "auftrag": [
+     "18 Minuten",
+     "Lest die Sätze, schaut die Bilder genau an und schreibt, was sie zeigen.",
+     "Zu zweit, abwechselnd lesen und zeigen",
+     "Frage „Woran siehst du das?“, Wörter Zimmer, Bett, Schrank, Spielsachen, ordentlich an der Tafel",
+     "Fertig, wenn zu allen drei Seiten etwas steht.",
+     "Vergleicht mit einem anderen Paar und zeigt die Stellen im Bild.",
+     "Blatt „Tom räumt auf“"
+    ]
+   },
+   {
+    "phase": "Bewegungspause",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [],
+    "lehrer": "Sagt Sätze an und macht dazu die verkehrte Bewegung: sagt „Ich sitze ganz still“ und hüpft dabei. Fordert die Kinder auf, den Satz zu sagen und das Gegenteil zu tun.",
+    "kinder": "Sprechen den Satz nach und bewegen sich dabei anders, zum Beispiel „Ich schlafe“ und dabei winken.",
+    "medien": [],
+    "kommentar": "Die Pause spielt den Kern mit dem Körper: Gesagtes und Gezeigtes können auseinandergehen.",
+    "kommentarAp": "Bewegung nach langem Sitzen, mit Spaß und ohne Wettbewerb."
+   },
+   {
+    "phase": "Anschlussphase",
+    "min": 30,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerinterview"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Stellt Blatt 2 vor: „Jetzt bist du Illustratorin oder Illustrator. Der Text sagt brav. Dein Bild darf etwas anderes verraten.“\nSammelt zuerst zwei Ideen an der Tafel, zum Beispiel ein leerer Korb oder ein zerkauter Schuh.\nBerät einzeln und fragt: „Was weiß jemand, der nur den Text hört? Was weiß jemand, der dein Bild sieht?“",
+    "kinder": "Zeichnen zum Satz vom Hund ein Gegenbild und schreiben zwei Sätze dazu.\nZeigen es dem Nachbarkind, das erzählt, was es im Bild erkennt.\nSchnelle Kinder erfinden auf der Rückseite eine zweite Seite mit eigenem Satz und Bild.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     },
+     {
+      "typ": "werkz",
+      "ref": "laut",
+      "name": "Lautstärke-Ampel"
+     }
+    ],
+    "kommentar": "Beim eigenen Gestalten müssen die Kinder Text und Bild bewusst auseinanderlegen. Sie benutzen dabei selbst die Mittel, die sie vorher bei Tom entdeckt haben.",
+    "kommentarAp": "Malen ist auch für Kinder mit wenig Schreibroutine ein starker Zugang. Das Partnergespräch zeigt jedem sofort, ob das Bild verstanden wird.",
+    "auftrag": [
+     "25 Minuten",
+     "Male ein Gegenbild zum Satz und schreibe zwei Sätze dazu.",
+     "Zuerst allein, dann mit dem Nachbarkind",
+     "Ideen an der Tafel, Frage „Was verrät dein Bild?“",
+     "Fertig, wenn Bild und zwei Sätze auf dem Blatt stehen.",
+     "Das Nachbarkind sagt, was dein Bild erzählt.",
+     "Blatt „Mein Bild weiß mehr“"
+    ]
+   },
+   {
+    "phase": "Präsentationsphase",
+    "min": 17,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Präsentation",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Deckt bei jeder Vorstellung zuerst nur den Satz auf, die anderen Kinder vermuten das Bild. Dann wird das Bild gezeigt.\nFragt: „Was erzählt das Bild, was der Satz nicht sagt?“\nStellt am Ende die Seite 3 von Tom daneben und fragt: „Warum macht so ein Buch beim Vorlesen Spaß?“",
+    "kinder": "Lesen ihren Satz vor, die anderen raten.\nBeschreiben das gezeigte Bild: „Der Text sagt, der Hund schläft, aber das Bild zeigt, dass der Korb leer ist.“\nNennen, warum der Gegensatz lustig oder spannend ist.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "Dokumentenkamera oder Tafel zum Aufhängen"
+     }
+    ],
+    "kommentar": "Das Raten macht den Gegensatz beim Zuschauen erlebbar. Jedes Vorstellen übt noch einmal den Vergleich von Text und Bild.",
+    "kommentarAp": "Freiwilligkeit beim Vorstellen und eine feste Frage schützen vor Bewertung der Zeichnung. Bewertet wird nur, was das Bild erzählt."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Fragt: „Worauf achtest du ab heute, wenn du ein Bilderbuch ansiehst?“\nHält zwei Sätze an der Tafel fest: „Lies den Text. Schau das Bild an. Vergleiche.“\nLädt ein, ein Bilderbuch von zu Hause oder aus der Klassenbücherei mitzubringen.",
+    "kinder": "Antworten in einem Satz, zum Beispiel „Ich schaue, ob das Bild noch mehr erzählt.“\nSchätzen mit dem Daumen ein: „Ich kann erklären, was das Bild anders erzählt.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafelbild mit den drei Schritten"
+     },
+     {
+      "typ": "thema",
+      "ref": "deutsch/bilderbuch?abschnitt=ideen",
+      "name": "Ideen zum Weiterarbeiten"
+     }
+    ],
+    "kommentar": "Die drei Schritte sind auf jedes Bilderbuch übertragbar. Die Daumenprobe zeigt, wer beim nächsten Buch noch Hilfe braucht.",
+    "kommentarAp": "Jedes Kind kommt zu Wort oder zeigt ein Daumenzeichen. Der Ausblick auf eigene Bücher weckt Neugier."
+   }
+  ],
+  "material": "Blatt „Tom räumt auf“ für jedes Kind, dazu eine Kopie von Seite 1 für die Dokumentenkamera mit einem Blatt zum Abdecken\nBlatt „Mein Bild weiß mehr“, Buntstifte und Bleistift\nTafel mit den Ideen „leerer Korb“ und „zerkauter Schuh“\nAls Zugabe: ein Bilderbuch aus der Klassenbücherei, an dem sich dieselbe Frage stellen lässt",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht steht im Mittelpunkt: Bild und Text erzählen nicht immer dasselbe, erst zusammen entsteht die Geschichte.\n– Die Geschichte „Tom räumt auf“ ist eigens für diese Stunde geschrieben und gezeichnet. Sie ersetzt kein Bilderbuch, sondern bereitet das gemeinsame Betrachten eines echten Buches vor.\n\nDifferenzierung\n– Basis: Sätze werden vorgelesen, Antworten dürfen gemalt, gezeigt oder diktiert werden, Ideen stehen an der Tafel.\n– Erweitert: Seite 3 mit „weil“ begründen und eine zweite Seite mit eigenem Text und Gegenbild erfinden.\n– Sprache: Die Wörter Zimmer, Bett, Schrank, Spielsachen, ordentlich stehen mit Skizze an der Tafel.\n– Kinder mit wenig Deutsch zeigen Einzelheiten im Bild und benennen sie auch in ihrer Familiensprache.\n\nWenn die Zeit knapp wird\n– Die Präsentationsphase auf drei Kinder kürzen, die übrigen Bilder hängen für einen Galeriegang aus.",
+  "sachanalyse": "Bild und Text als Einheit\n– Im Bilderbuch wirken Bild, Sprache und Gestaltung zusammen; eine Seite ist eine Sehfläche, auf der beides gemeinsam Bedeutung bildet [[staiger22 3–4]]\n– Das besondere Kennzeichen gegenüber dem erzählenden Kinderbuch ist die Wechselbeziehung von Bild und Text [[thi 217–218]]\n– Meist trägt der kurze Text die Handlung, während das Bild Stimmungen setzt, Figuren zeigt und die Handlung vertieft oder erweitert [[thi 217–218]]\n\nVerhältnisse zwischen Bild und Text\n– Nikolajeva und Scott unterscheiden symmetrisch, komplementär, Anreicherung, kontrapunktisch und Widerspruch [[staiger22 16–17]]\n– Kontrapunktisch heißt: Bild und Text erzählen Verschiedenes oder Gegenläufiges, daraus entsteht eine neue Deutung [[staiger22 16–17]]\n– Die Kategorien beschreiben vor allem einzelne Doppelseiten, ein ganzes Buch mischt sie meist [[staiger22 16–17]]\n– Thiele nennt drei Grundformen: parallel, geflochtener Zopf und kontrapunktisch [[thi 224–226]]\n\nEin Bilderbuch lesen\n– Ein Bilderbuch verlangt ein ständiges Hin und Her zwischen Bild und Schrift [[staiger22 5–6]]\n– Viel Bild heißt nicht automatisch leicht verständlich [[staiger22 5–6]]\n– Der Seitenwechsel kann Spannung erzeugen [[staiger22 18–22]]\n– Im Unterricht lässt sich fragen, was vom Text im Bild steht und was vom Bild im Text [[spin10 219–220]]",
+  "lernvoraussetzungen": "Die Kinder kennen das gemeinsame Ansehen von Bilderbüchern und lesen kurze Sätze selbst oder mit Unterstützung. Text und Bild bewusst zu vergleichen, ist für sie neu und wird in der Stunde Schritt für Schritt angeleitet.",
+  "lv": {
+   "vw": [
+    {
+     "t": "kurze Sätze lesen oder beim Vorlesen verstehen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "zu einem Bild erzählen, was zu sehen ist",
+     "kb": "sach",
+     "tz": [
+      2,
+      4
+     ]
+    },
+    {
+     "t": "einen Gedanken mit einem Satz oder einer Zeichnung festhalten",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "beim Zuhören abwarten und andere ausreden lassen",
+     "kb": "selbst",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Das Bild zeigt genau das, was der Text sagt."
+    },
+    {
+     "t": "Ein Buch mit vielen Bildern ist besonders leicht.",
+     "b": [
+      "staiger22",
+      "5–6"
+     ]
+    }
+   ],
+   "kons": [
+    {
+     "t": "Mündliches Antworten und Zeigen als vollwertigen Beitrag zulassen",
+     "art": "diff"
+    },
+    {
+     "t": "Zweite Seite als Sternaufgabe für schnelle Kinder bereithalten",
+     "art": "diff"
+    },
+    {
+     "t": "Satzanfang „Der Text sagt …, aber das Bild zeigt …“ sichtbar aufhängen",
+     "art": "sprache"
+    },
+    {
+     "t": "Seite 1 vorher so abdecken, dass nur der Satz zu sehen ist",
+     "art": "material"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können anhand der drei Buchseiten „Tom räumt auf“ in eigenen Worten die Aussagen von Text und Bild vergleichen.",
+   "Die Schülerinnen und Schüler können mit Hilfe des Bildes genau Einzelheiten, die der Text nicht erzählt, benennen.",
+   "Die Schülerinnen und Schüler können zu einem vorgegebenen Satz eigenständig ein Bild gestalten, das mehr erzählt als der Satz.",
+   "Die Schülerinnen und Schüler können in der Ratepräsentation aufmerksam und begründet das Bild eines anderen Kindes beschreiben."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Tom räumt auf",
+   "s": {
+    "titel": "Tom räumt auf",
+    "groesse": 15,
+    "lin": "2"
+   },
+   "bs": [
+    {
+     "text": "**Seite 1:** „Tom räumt sein Zimmer auf.“",
+     "align": "links",
+     "gr": "gross",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20600%20310%22%20width%3D%221200%22%20height%3D%22620%22%20fill%3D%22none%22%20stroke%3D%22%23222%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M10%20300%20H590%20M10%2020%20V300%20M590%2020%20V300%22%20fill%3D%22none%22%20stroke-width%3D%223%22/%3E%3Crect%20x%3D%22250%22%20y%3D%2245%22%20width%3D%2290%22%20height%3D%2280%22%20rx%3D%223%22%20fill%3D%22%23fff%22/%3E%3Cpath%20d%3D%22M295%2045%20v80%20M250%2085%20h90%22%20fill%3D%22none%22%20stroke-width%3D%223%22/%3E%3Crect%20x%3D%2230%22%20y%3D%22145%22%20width%3D%2214%22%20height%3D%22130%22%20rx%3D%223%22%20fill%3D%22%23fff%22/%3E%3Crect%20x%3D%2244%22%20y%3D%22215%22%20width%3D%22200%22%20height%3D%2230%22%20rx%3D%223%22%20fill%3D%22%23fff%22/%3E%3Crect%20x%3D%22244%22%20y%3D%22185%22%20width%3D%2214%22%20height%3D%2290%22%20rx%3D%223%22%20fill%3D%22%23fff%22/%3E%3Crect%20x%3D%2250%22%20y%3D%22193%22%20width%3D%2250%22%20height%3D%2222%22%20rx%3D%2210%22%20fill%3D%22%23fff%22/%3E%3Cpath%20d%3D%22M100%20215%20C120%20197%20180%20197%20244%20209%20V215%20Z%22%20fill%3D%22%23eee%22%20stroke-width%3D%223%22/%3E%3Cpath%20d%3D%22M52%20245%20v30%20M236%20245%20v30%22%20fill%3D%22none%22%20stroke-width%3D%223%22/%3E%3Ccircle%20cx%3D%22100%22%20cy%3D%22283%22%20r%3D%2216%22%20fill%3D%22%23fff%22/%3E%3Cpath%20d%3D%22M84%20283%20Q100%20272.3333333333333%20116%20283%20M84%20283%20Q100%20293.6666666666667%20116%20283%22%20fill%3D%22none%22%20stroke-width%3D%223%22/%3E%3Cpath%20d%3D%22M130%20296%20v-12%20h10%20l8%20-12%20h22%20l8%2012%20h10%20v12%20z%22%20fill%3D%22%23fff%22%20stroke-width%3D%223%22/%3E%3Ccircle%20cx%3D%22143%22%20cy%3D%22298%22%20r%3D%226%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%22175%22%20cy%3D%22298%22%20r%3D%226%22%20fill%3D%22%23fff%22/%3E%3Crect%20x%3D%22196%22%20y%3D%22276%22%20width%3D%2222%22%20height%3D%2222%22%20rx%3D%223%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%22360%22%20cy%3D%22200%22%20r%3D%2227%22%20fill%3D%22%23fff%22/%3E%3Cpath%20d%3D%22M333%20196%20C336%20162%20384%20162%20387%20196%20C366%20182%20352%20190%20333%20196%20Z%22%20fill%3D%22%23777%22%20stroke-width%3D%223%22/%3E%3Ccircle%20cx%3D%22348%22%20cy%3D%22200%22%20r%3D%223%22%20fill%3D%22%23222%22%20stroke%3D%22none%22/%3E%3Ccircle%20cx%3D%22364%22%20cy%3D%22200%22%20r%3D%223%22%20fill%3D%22%23222%22%20stroke%3D%22none%22/%3E%3Cpath%20d%3D%22M348%20211%20q8%208%2016%200%22%20fill%3D%22none%22%20stroke-width%3D%223%22/%3E%3Cpath%20d%3D%22M348%20227%20L384%20226%20L394%20266%20L356%20270%20Z%22%20fill%3D%22%23ddd%22%20stroke-width%3D%223%22/%3E%3Cpath%20d%3D%22M386%20268%20L410%20298%20L446%20298%20M366%20270%20L362%20298%20L400%20298%22%20fill%3D%22none%22%20stroke-width%3D%223%22/%3E%3Cpath%20d%3D%22M354%20238%20L300%20270%20L264%20280%22%20fill%3D%22none%22%20stroke-width%3D%223%22/%3E%3Ccircle%20cx%3D%22238%22%20cy%3D%22265%22%20r%3D%228%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%22262%22%20cy%3D%22265%22%20r%3D%228%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%22250%22%20cy%3D%22279%22%20r%3D%2218%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%22244%22%20cy%3D%22275%22%20r%3D%222.5%22%20fill%3D%22%23222%22%20stroke%3D%22none%22/%3E%3Ccircle%20cx%3D%22256%22%20cy%3D%22275%22%20r%3D%222.5%22%20fill%3D%22%23222%22%20stroke%3D%22none%22/%3E%3Cpath%20d%3D%22M246%20285%20q4%204%208%200%22%20fill%3D%22none%22%20stroke-width%3D%223%22/%3E%3Cpath%20d%3D%22M300%20252%20h16%20v30%20q0%2016%20-16%2016%20h-12%20q-10%20-10%202%20-14%20l10%20-4%20z%22%20fill%3D%22%23ddd%22%20stroke-width%3D%223%22/%3E%3Cpath%20d%3D%22M300%20261%20h16%22%20fill%3D%22none%22%20stroke-width%3D%223%22/%3E%3Crect%20x%3D%22470%22%20y%3D%22289%22%20width%3D%2236%22%20height%3D%2210%22%20rx%3D%223%22%20fill%3D%22%23fff%22/%3E%3Cpath%20d%3D%22M474%20294%20h28%22%20fill%3D%22none%22%20stroke-width%3D%223%22/%3E%3Crect%20x%3D%22530%22%20y%3D%22278%22%20width%3D%2222%22%20height%3D%2222%22%20rx%3D%223%22%20fill%3D%22%23fff%22/%3E%3Crect%20x%3D%22470%22%20y%3D%22150%22%20width%3D%22100%22%20height%3D%2290%22%20rx%3D%223%22%20fill%3D%22%23fff%22/%3E%3Cpath%20d%3D%22M470%20180%20h100%20M470%20210%20h100%22%20fill%3D%22none%22%20stroke-width%3D%223%22/%3E%3Ccircle%20cx%3D%22520%22%20cy%3D%22165%22%20r%3D%224%22%20fill%3D%22%23222%22%20stroke%3D%22none%22/%3E%3Ccircle%20cx%3D%22520%22%20cy%3D%22195%22%20r%3D%224%22%20fill%3D%22%23222%22%20stroke%3D%22none%22/%3E%3Ccircle%20cx%3D%22520%22%20cy%3D%22225%22%20r%3D%224%22%20fill%3D%22%23222%22%20stroke%3D%22none%22/%3E%3C/svg%3E",
+     "ratio": 0.5166666666666667,
+     "breite": 68,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
+    },
+    {
+     "anw": "Was zeigt das Bild? Schreibe.",
+     "loesung": "Tom schiebt die Spielsachen unter das Bett. Er versteckt sie.",
+     "niveau": 1,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "text": "**Seite 2:** „Nun ist alles ganz ordentlich.“",
+     "align": "links",
+     "gr": "gross",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20600%20310%22%20width%3D%221200%22%20height%3D%22620%22%20fill%3D%22none%22%20stroke%3D%22%23222%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M10%20300%20H590%20M10%2020%20V300%20M590%2020%20V300%22%20fill%3D%22none%22%20stroke-width%3D%223%22/%3E%3Crect%20x%3D%22250%22%20y%3D%2245%22%20width%3D%2290%22%20height%3D%2280%22%20rx%3D%223%22%20fill%3D%22%23fff%22/%3E%3Cpath%20d%3D%22M295%2045%20v80%20M250%2085%20h90%22%20fill%3D%22none%22%20stroke-width%3D%223%22/%3E%3Crect%20x%3D%2230%22%20y%3D%22145%22%20width%3D%2214%22%20height%3D%22130%22%20rx%3D%223%22%20fill%3D%22%23fff%22/%3E%3Crect%20x%3D%2244%22%20y%3D%22215%22%20width%3D%22200%22%20height%3D%2230%22%20rx%3D%223%22%20fill%3D%22%23fff%22/%3E%3Crect%20x%3D%22244%22%20y%3D%22185%22%20width%3D%2214%22%20height%3D%2290%22%20rx%3D%223%22%20fill%3D%22%23fff%22/%3E%3Crect%20x%3D%2250%22%20y%3D%22193%22%20width%3D%2250%22%20height%3D%2222%22%20rx%3D%2210%22%20fill%3D%22%23fff%22/%3E%3Cpath%20d%3D%22M100%20215%20C120%20160%20180%20145%20244%20209%20V215%20Z%22%20fill%3D%22%23eee%22%20stroke-width%3D%223%22/%3E%3Cpath%20d%3D%22M52%20245%20v30%20M236%20245%20v30%22%20fill%3D%22none%22%20stroke-width%3D%223%22/%3E%3Ccircle%20cx%3D%2295%22%20cy%3D%22285%22%20r%3D%2216%22%20fill%3D%22%23fff%22/%3E%3Cpath%20d%3D%22M79%20285%20Q95%20274.3333333333333%20111%20285%20M79%20285%20Q95%20295.6666666666667%20111%20285%22%20fill%3D%22none%22%20stroke-width%3D%223%22/%3E%3Cpath%20d%3D%22M150%20296%20v-12%20h10%20l8%20-12%20h22%20l8%2012%20h10%20v12%20z%22%20fill%3D%22%23fff%22%20stroke-width%3D%223%22/%3E%3Ccircle%20cx%3D%22163%22%20cy%3D%22298%22%20r%3D%226%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%22195%22%20cy%3D%22298%22%20r%3D%226%22%20fill%3D%22%23fff%22/%3E%3Cpath%20d%3D%22M215%20262%20h16%20v30%20q0%2016%20-16%2016%20h-12%20q-10%20-10%202%20-14%20l10%20-4%20z%22%20fill%3D%22%23ddd%22%20stroke-width%3D%223%22/%3E%3Cpath%20d%3D%22M215%20271%20h16%22%20fill%3D%22none%22%20stroke-width%3D%223%22/%3E%3Ccircle%20cx%3D%22330%22%20cy%3D%22148.0%22%20r%3D%2226.0%22%20fill%3D%22%23fff%22/%3E%3Cpath%20d%3D%22M304.0%20144.0%20C306.0%20112.0%20354.0%20112.0%20356.0%20144.0%20C338.0%20130.0%20322.0%20138.0%20304.0%20144.0%20Z%22%20fill%3D%22%23777%22%20stroke-width%3D%223%22/%3E%3Ccircle%20cx%3D%22321.0%22%20cy%3D%22147.0%22%20r%3D%223%22%20fill%3D%22%23222%22%20stroke%3D%22none%22/%3E%3Ccircle%20cx%3D%22339.0%22%20cy%3D%22147.0%22%20r%3D%223%22%20fill%3D%22%23222%22%20stroke%3D%22none%22/%3E%3Cpath%20d%3D%22M320.0%20157.0%20Q330%20168.0%20340.0%20157.0%22%20fill%3D%22none%22%20stroke-width%3D%223%22/%3E%3Cpath%20d%3D%22M312.0%20174.0%20H348.0%20V243.0%20H312.0%20Z%22%20fill%3D%22%23ddd%22%20stroke-width%3D%223%22/%3E%3Cpath%20d%3D%22M320.0%20243.0%20L314.0%20298%20M340.0%20243.0%20L346.0%20298%22%20fill%3D%22none%22%20stroke-width%3D%223%22/%3E%3Cpath%20d%3D%22M314.0%20184.0%20L294.0%20226.0%20M346.0%20184.0%20L374.0%20194.0%20L380.0%20180.0%22%20fill%3D%22none%22%20stroke-width%3D%223%22/%3E%3Cpath%20d%3D%22M380.0%20180.0%20v-16%22%20fill%3D%22none%22%20stroke-width%3D%223%22/%3E%3Crect%20x%3D%22445%22%20y%3D%2275%22%20width%3D%22120%22%20height%3D%22220%22%20rx%3D%223%22%20fill%3D%22%23fff%22/%3E%3Cpath%20d%3D%22M505%2075%20C515%20145%20515%20225%20505%20295%22%20fill%3D%22none%22%20stroke-width%3D%223%22/%3E%3Ccircle%20cx%3D%22495%22%20cy%3D%22185%22%20r%3D%224%22%20fill%3D%22%23222%22%20stroke%3D%22none%22/%3E%3Ccircle%20cx%3D%22525%22%20cy%3D%22185%22%20r%3D%224%22%20fill%3D%22%23222%22%20stroke%3D%22none%22/%3E%3Cpath%20d%3D%22M455%20295%20v10%20M555%20295%20v10%22%20fill%3D%22none%22%20stroke-width%3D%223%22/%3E%3Cpath%20d%3D%22M448%20250%20q-22%206%20-18%2022%20q4%2014%2022%206%22%20fill%3D%22%23ddd%22%20stroke-width%3D%223%22/%3E%3Cpath%20d%3D%22M563%20190%20q20%20-4%2024%2012%20l-24%208%22%20fill%3D%22%23bbb%22%20stroke-width%3D%223%22/%3E%3C/svg%3E",
+     "ratio": 0.5166666666666667,
+     "breite": 68,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
+    },
+    {
+     "anw": "Was zeigt das Bild? Schreibe.",
+     "loesung": "Die Sachen sind nur versteckt, unter dem Bett und im Schrank.",
+     "niveau": 1,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "text": "**Seite 3:** „Mama freut sich.“",
+     "align": "links",
+     "gr": "gross",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20600%20310%22%20width%3D%221200%22%20height%3D%22620%22%20fill%3D%22none%22%20stroke%3D%22%23222%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M10%20300%20H590%20M10%2020%20V300%20M590%2020%20V300%22%20fill%3D%22none%22%20stroke-width%3D%223%22/%3E%3Crect%20x%3D%22430%22%20y%3D%2270%22%20width%3D%22120%22%20height%3D%22220%22%20rx%3D%223%22%20fill%3D%22%23fff%22/%3E%3Crect%20x%3D%22438%22%20y%3D%2278%22%20width%3D%22104%22%20height%3D%22204%22%20rx%3D%223%22%20fill%3D%22%23ccc%22/%3E%3Cpath%20d%3D%22M430%2070%20L396%2088%20V308%20L430%20290%22%20fill%3D%22%23fff%22%20stroke-width%3D%223%22/%3E%3Cpath%20d%3D%22M440%20290%20v10%20M540%20290%20v10%22%20fill%3D%22none%22%20stroke-width%3D%223%22/%3E%3Cpath%20d%3D%22M266.4%20156.4%20C252.0%2065.2%20348.0%2065.2%20333.6%20156.4%20Z%22%20fill%3D%22%23999%22%20stroke-width%3D%223%22/%3E%3Ccircle%20cx%3D%22300%22%20cy%3D%22118.0%22%20r%3D%2231.2%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%22289.2%22%20cy%3D%22116.8%22%20r%3D%223%22%20fill%3D%22%23222%22%20stroke%3D%22none%22/%3E%3Ccircle%20cx%3D%22310.8%22%20cy%3D%22116.8%22%20r%3D%223%22%20fill%3D%22%23222%22%20stroke%3D%22none%22/%3E%3Ccircle%20cx%3D%22300%22%20cy%3D%22133.6%22%20r%3D%228.4%22%20fill%3D%22%23fff%22/%3E%3Cpath%20d%3D%22M300%20149.2%20L264.0%20244.0%20H336.0%20Z%22%20fill%3D%22%23bbb%22%20stroke-width%3D%223%22/%3E%3Cpath%20d%3D%22M288.0%20244.0%20V298%20M312.0%20244.0%20V298%22%20fill%3D%22none%22%20stroke-width%3D%223%22/%3E%3Cpath%20d%3D%22M280.8%20161.2%20L242.4%20108.39999999999999%20M319.2%20161.2%20L357.6%20108.39999999999999%22%20fill%3D%22none%22%20stroke-width%3D%223%22/%3E%3Ccircle%20cx%3D%22390%22%20cy%3D%22110%22%20r%3D%2218%22%20fill%3D%22%23fff%22/%3E%3Cpath%20d%3D%22M372%20110%20Q390%2098.0%20408%20110%20M372%20110%20Q390%20122.0%20408%20110%22%20fill%3D%22none%22%20stroke-width%3D%223%22/%3E%3Ccircle%20cx%3D%22393%22%20cy%3D%22176%22%20r%3D%228%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%22417%22%20cy%3D%22176%22%20r%3D%228%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%22405%22%20cy%3D%22190%22%20r%3D%2218%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%22399%22%20cy%3D%22186%22%20r%3D%222.5%22%20fill%3D%22%23222%22%20stroke%3D%22none%22/%3E%3Ccircle%20cx%3D%22411%22%20cy%3D%22186%22%20r%3D%222.5%22%20fill%3D%22%23222%22%20stroke%3D%22none%22/%3E%3Cpath%20d%3D%22M401%20196%20q4%204%208%200%22%20fill%3D%22none%22%20stroke-width%3D%223%22/%3E%3Cpath%20d%3D%22M365%20218%20h16%20v30%20q0%2016%20-16%2016%20h-12%20q-10%20-10%202%20-14%20l10%20-4%20z%22%20fill%3D%22%23ddd%22%20stroke-width%3D%223%22/%3E%3Cpath%20d%3D%22M365%20227%20h16%22%20fill%3D%22none%22%20stroke-width%3D%223%22/%3E%3Crect%20x%3D%22455%22%20y%3D%22262%22%20width%3D%2222%22%20height%3D%2222%22%20rx%3D%223%22%20fill%3D%22%23fff%22/%3E%3Crect%20x%3D%22486%22%20y%3D%22276%22%20width%3D%2222%22%20height%3D%2222%22%20rx%3D%223%22%20fill%3D%22%23fff%22/%3E%3Cpath%20d%3D%22M375%20290%20v-12%20h10%20l8%20-12%20h22%20l8%2012%20h10%20v12%20z%22%20fill%3D%22%23fff%22%20stroke-width%3D%223%22/%3E%3Ccircle%20cx%3D%22388%22%20cy%3D%22292%22%20r%3D%226%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%22420%22%20cy%3D%22292%22%20r%3D%226%22%20fill%3D%22%23fff%22/%3E%3Crect%20x%3D%22520%22%20y%3D%22292%22%20width%3D%2236%22%20height%3D%2210%22%20rx%3D%223%22%20fill%3D%22%23fff%22/%3E%3Cpath%20d%3D%22M524%20297%20h28%22%20fill%3D%22none%22%20stroke-width%3D%223%22/%3E%3Ccircle%20cx%3D%22505%22%20cy%3D%22240%22%20r%3D%2215%22%20fill%3D%22%23fff%22/%3E%3Cpath%20d%3D%22M490%20240%20Q505%20230.0%20520%20240%20M490%20240%20Q505%20250.0%20520%20240%22%20fill%3D%22none%22%20stroke-width%3D%223%22/%3E%3Crect%20x%3D%22232%22%20y%3D%2270%22%20width%3D%2236%22%20height%3D%2210%22%20rx%3D%223%22%20fill%3D%22%23fff%22/%3E%3Cpath%20d%3D%22M236%2075%20h28%22%20fill%3D%22none%22%20stroke-width%3D%223%22/%3E%3Cpath%20d%3D%22M245%20120%20h16%20v30%20q0%2016%20-16%2016%20h-12%20q-10%20-10%202%20-14%20l10%20-4%20z%22%20fill%3D%22%23ddd%22%20stroke-width%3D%223%22/%3E%3Cpath%20d%3D%22M245%20129%20h16%22%20fill%3D%22none%22%20stroke-width%3D%223%22/%3E%3Ccircle%20cx%3D%2295%22%20cy%3D%22178.0%22%20r%3D%2220.8%22%20fill%3D%22%23fff%22/%3E%3Cpath%20d%3D%22M74.2%20174.8%20C75.8%20149.2%20114.2%20149.2%20115.8%20174.8%20C101.4%20163.6%2088.6%20170.0%2074.2%20174.8%20Z%22%20fill%3D%22%23777%22%20stroke-width%3D%223%22/%3E%3Ccircle%20cx%3D%2287.8%22%20cy%3D%22177.2%22%20r%3D%223%22%20fill%3D%22%23222%22%20stroke%3D%22none%22/%3E%3Ccircle%20cx%3D%22102.2%22%20cy%3D%22177.2%22%20r%3D%223%22%20fill%3D%22%23222%22%20stroke%3D%22none%22/%3E%3Cpath%20d%3D%22M88.6%20189.2%20h12.8%22%20fill%3D%22none%22%20stroke-width%3D%223%22/%3E%3Cpath%20d%3D%22M80.6%20198.8%20H109.4%20V254.0%20H80.6%20Z%22%20fill%3D%22%23ddd%22%20stroke-width%3D%223%22/%3E%3Cpath%20d%3D%22M87.0%20254.0%20L82.2%20298%20M103.0%20254.0%20L107.8%20298%22%20fill%3D%22none%22%20stroke-width%3D%223%22/%3E%3Cpath%20d%3D%22M82.2%20206.8%20L66.2%20240.4%20M107.8%20206.8%20L123.8%20240.4%22%20fill%3D%22none%22%20stroke-width%3D%223%22/%3E%3Cpath%20d%3D%22M360%2070%20l18%20-16%20M380%2092%20l26%20-10%20M228%2040%20l-14%20-12%22%20fill%3D%22none%22%20stroke-width%3D%223%22/%3E%3C/svg%3E",
+     "ratio": 0.5166666666666667,
+     "breite": 68,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
+    },
+    {
+     "anw": "Was zeigt das Bild? Schreibe.",
+     "loesung": "Mama öffnet den Schrank und alles fällt heraus. Sie erschrickt.",
+     "niveau": 1,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Vergleiche Text und Bild auf Seite 3. Erzählen beide dasselbe? Begründe mit „weil“.",
+     "loesung": "Nein, weil der Text sagt, dass Mama sich freut. Im Bild erschrickt sie, weil alles aus dem Schrank fällt.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Mein Bild weiß mehr",
+   "s": {
+    "titel": "Mein Bild weiß mehr",
+    "groesse": 15,
+    "lin": "2"
+   },
+   "bs": [
+    {
+     "text": "**Der Text sagt:** „Der Hund schläft brav in seinem Korb.“",
+     "align": "links",
+     "gr": "gross",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Male ein Bild, das etwas anderes erzählt als der Text.",
+     "loesung": "Zum Beispiel: Der Korb ist leer. Der Hund sitzt in der Küche und frisst die Wurst.",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20600%20250%22%20width%3D%221200%22%20height%3D%22500%22%20fill%3D%22none%22%20stroke%3D%22%23222%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Crect%20x%3D%223%22%20y%3D%223%22%20width%3D%22594%22%20height%3D%22244%22%20rx%3D%2210%22%20stroke-dasharray%3D%2214%209%22/%3E%3C/svg%3E",
+     "ratio": 0.4166666666666667,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
+    },
+    {
+     "anw": "Schreibe in zwei Sätzen, was dein Bild verrät, das der Text nicht sagt.",
+     "loesung": "Zum Beispiel: Der Hund schläft gar nicht. Er nascht in der Küche.",
+     "niveau": 2,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Erfinde eine zweite Seite auf der Rückseite: ein Satz und ein Bild, das ihm widerspricht.",
+     "loesung": "Zum Beispiel: „Oma findet den Kuchen lecker.“ Im Bild versteckt sie ihr Stück in der Serviette.",
+     "niveau": 3,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,529 @@
+{
+ "thema": "sachunterricht/pflanzen-wachstum",
+ "titel": "Aus einer Bohne werden viele: Vom Samen zum neuen Samen",
+ "kurz": "Die Kinder ordnen echte Bohnenpflanzen, finden den Kreislauf vom Samen zum neuen Samen und säen ihre eigene Bohne mit Tagebuch.",
+ "klasse": "2",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Den Lebenszyklus einer Pflanze am Beispiel der Bohne beobachten und dokumentieren",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-2",
+    "t": "den Lebenszyklus ausgewählter Tiere und Pflanzen beobachten und dokumentieren"
+   }
+  },
+  "kinderziel": "Heute finden wir heraus, wie aus einer Bohne eine Pflanze wird und woher neue Bohnen kommen.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "anhand echter Bohnenpflanzen",
+     "mass": "in der richtigen Reihenfolge",
+     "inhalt": "die fünf Stadien vom Samen bis zur Frucht",
+     "op": "ordnen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den Stadienkarten und drei Stadien (Samen, junge Pflanze, Frucht mit Samen), die anderen kommen dazwischen",
+     "erw": "mit allen fünf Stadien und der Begründung, woran die Reihenfolge zu sehen ist"
+    },
+    "quelle": {
+     "id": "th26-s-2",
+     "t": "den Lebenszyklus ausgewählter Tiere und Pflanzen beobachten und dokumentieren"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an der Zeichnung einer Pflanze",
+     "mass": "richtig",
+     "inhalt": "Wurzel, Stängel, Blatt und Blüte",
+     "op": "benennen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Wortspeicher auf dem Blatt",
+     "erw": "mit abgedecktem Wortspeicher und dem Zusatz, welcher Teil zuerst aus dem Samen kommt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "nach den Schritten an der Tafel",
+     "mass": "sorgfältig",
+     "inhalt": "eine Bohne in einen eigenen Becher mit Erde",
+     "op": "säen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit einem Partnerkind, das die Schritte mit Bild zeigt",
+     "erw": "mit einer Erklärung für das Partnerkind, wie viel Erde über die Bohne kommt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Beispiel der Bohne",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "wie aus einem Samen wieder neue Samen werden"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Aus dem Samen wird … und in der Frucht sind …“",
+     "erw": "mit der Antwort, warum die Entwicklung ein Kreislauf ist und nicht bei der Frucht endet"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [],
+    "lehrer": "Legt eine trockene Bohne auf ein Tuch und eine geöffnete Hülse mit Bohnen daneben. Wartet.\nFragt: „Was ist das, und was haben die beiden miteinander zu tun?“\nFragt weiter: „Woher kommen die Samen, die man säen will?“ Sammelt ohne Wertung, auch „aus dem Laden“.\nSchreibt die Forscherfrage an: Kann aus einer Bohne wieder eine Bohne werden?",
+    "kinder": "Betrachten Bohne und Hülse und beschreiben sie.\nNennen Ideen, zum Beispiel „In der Hülse sind Bohnen“ oder „Die kauft man im Laden“.\nLesen die Forscherfrage und geben eine erste Antwort.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "trockene Bohne, geöffnete Hülse mit Bohnen, Tuch"
+     }
+    ],
+    "kommentar": "Viele Kinder wissen zur Herkunft der Samen nur, dass man sie im Laden kaufen kann [[schrenk18 96–97]]. Die offene Hülse zeigt den Gegenbeweis, ohne ihn schon zu erklären, und gibt der Stunde ihre Frage."
+   },
+   {
+    "phase": "Erarbeitung",
+    "min": 17,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Stellt auf jeden Gruppentisch ein Tablett mit fünf Proben in falscher Reihenfolge: trockene Bohne, keimende Bohne, junge Pflanze, blühende Pflanze, Hülse mit Bohnen. Teilt die Stadienkarten aus.\nSagt: „Legt die Proben in eine Reihe, wie die Pflanze wächst, und legt die passende Karte dazu.“\nFragt beim Herumgehen: „Woran seht ihr, dass das später kommt?“",
+    "kinder": "Betrachten die Proben mit den Augen und vorsichtig mit den Fingern.\nOrdnen die Proben und legen die Karten dazu.\nBegründen in der Gruppe, zum Beispiel „Die hat schon Blätter, darum kommt sie später“.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe: Tablett mit den fünf Bohnen-Stadien"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Echte Pflanzen zum Anfassen und Ordnen machen die Entwicklung sichtbar. Ob Kinder Stadien richtig ordnen, hängt stark damit zusammen, ob sie selbst schon gesät haben [[schrenk18 96–97]]. Deshalb folgt in dieser Stunde das eigene Säen.",
+    "auftrag": [
+     "12 Minuten",
+     "Legt die fünf Proben in die Reihenfolge und legt die Karten dazu.",
+     "In der Tischgruppe, jedes Kind legt mindestens eine Karte.",
+     "Karten mit Wörtern, Tipp vom Lehrtisch: Beginnt mit der trockenen Bohne.",
+     "Fertig, wenn alle fünf Karten bei den Proben liegen.",
+     "Vergleicht mit der Reihe an der Tafel.",
+     "Bohnen-Stadien ordnen"
+    ]
+   },
+   {
+    "phase": "Sicherung",
+    "min": 13,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     1,
+     2,
+     4
+    ],
+    "lehrer": "Lässt eine Gruppe ihre Reihe zeigen und legt die Karten an der Tafel im Kreis.\nHält die keimende Bohne hoch und fragt: „Was ist zuerst aus dem Samen gekommen?“\nZeigt an der jungen Pflanze Wurzel, Stängel und Blätter und später die Blüte.\nFragt: „Was passiert mit den Bohnen in der Hülse, wenn wir sie in die Erde legen?“ und zieht den Pfeil von der Frucht zum Samen.",
+    "kinder": "Stellen ihre Reihenfolge vor und vergleichen.\nAntworten: „Zuerst kommt die Wurzel, dann der Stängel, dann die Blätter.“\nEntdecken: „Aus den neuen Bohnen kann wieder eine Pflanze wachsen. Es geht im Kreis.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafelbild: Kreis mit fünf Karten und Pfeilen"
+     },
+     {
+      "typ": "frei",
+      "name": "junge Bohnenpflanze zum Zeigen"
+     }
+    ],
+    "kommentar": "Den meisten Kindern fällt es schwer, die Entwicklung einer Pflanze als Kreislauf zu sehen [[schrenk18 96–97]]. Der Pfeil zurück zum Samen macht diesen Schritt sichtbar. Die Reihenfolge Wurzel, Sprossachse, Blätter wird am echten Keimling gezeigt [[lkb 33]]."
+   },
+   {
+    "phase": "Bewegungspause",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Spricht ein Wachsen-Spiel: „Du bist ein Samen. Nun wächst deine Wurzel, dein Stängel, deine Blätter, deine Blüte.“",
+    "kinder": "Kauern sich klein zusammen und wachsen Schritt für Schritt in die Höhe. Am Ende lassen sie Samen fallen und machen sich wieder klein.",
+    "medien": [],
+    "kommentar": "Das Spiel wiederholt die Reihenfolge mit dem Körper und gibt vor dem Säen eine Pause."
+   },
+   {
+    "phase": "Anwendung: Säen",
+    "min": 20,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Vormachen",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Zeigt am Tisch die Schritte: Becher mit Loch und Untersetzer, Erde einfüllen, Bohne hineinlegen, so viel Erde darüber, wie die Bohne dick ist, gießen, Schild schreiben.\nSchreibt die Schritte mit kleinen Bildern an die Tafel.\nErinnert: „Bohnen nicht in den Mund nehmen. Danach Hände waschen.“",
+    "kinder": "Säen ihre eigene Bohne nach den Schritten.\nSchreiben Name, Datum und Bohne auf das Schild.\nStellen den Becher an den hellen Platz und waschen sich die Hände.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Kind: Becher mit Loch, Untersetzer, Pflanzerde, Gartenbohne, Schild, Stift"
+     },
+     {
+      "typ": "frei",
+      "name": "Gießkanne, Tafel mit den Schritten"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Wer selbst gesät hat, kann Wachstumsstadien deutlich eher richtig ordnen [[schrenk18 96–97]]. Jeder Becher trägt den eigenen Namen, weil es Kindern wichtig ist zu wissen, welche Pflanze ihre ist [[lkb 33]].",
+    "auftrag": [
+     "20 Minuten",
+     "Säe deine Bohne und schreibe das Schild.",
+     "Jedes Kind für sich, die Nachbarkinder helfen beim Festhalten.",
+     "Schritte mit Bildern an der Tafel",
+     "Fertig, wenn der Becher gegossen ist, das Schild steckt und die Hände gewaschen sind.",
+     "Das Nachbarkind prüft: Ist die Bohne zugedeckt?",
+     "Eigene Bohne säen"
+    ]
+   },
+   {
+    "phase": "Übung",
+    "min": 17,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2,
+     4,
+     1
+    ],
+    "lehrer": "Stellt das Blatt „Vom Samen zum Samen“ vor und zeigt die Aufgaben mit einem, zwei und drei Sternen. Berät bei der Wahl.\nZeigt das Bohnentagebuch und erklärt, wann gemessen und gezeichnet wird.",
+    "kinder": "Tragen die Stationen in den Kreislauf ein, beschriften die Pflanze und lösen mindestens eine Sternaufgabe.\nSchreiben den ersten Eintrag ins Tagebuch.\nVergleichen mit dem Nachbarkind.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b3"
+     }
+    ],
+    "kommentar": "Der Kreislauf und die Beschriftung sichern dieselbe Einsicht auf zwei Wegen. Das Tagebuch führt die Beobachtung in den nächsten Tagen weiter.",
+    "auftrag": [
+     "14 Minuten",
+     "Fülle den Kreislauf aus, beschrifte die Pflanze und löse eine Sternaufgabe.",
+     "Erst allein, dann mit dem Nachbarkind.",
+     "Wortspeicher auf dem Blatt, Karten an der Tafel",
+     "Fertig, wenn Kreislauf, Beschriftung und eine Sternaufgabe gelöst sind.",
+     "Partnerkontrolle mit dem Tafelbild",
+     "Blatt „Vom Samen zum Samen“ und Bohnentagebuch"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Zeigt wieder die Bohne und die Hülse und fragt: „Kann aus einer Bohne wieder eine Bohne werden?“\nBittet um den Satz „Ja, weil …“.\nFragt: „Wie sicher bist du beim Kreislauf?“ und lässt mit dem Daumen zeigen.\nKündigt an, dass wir in ein paar Tagen in die Becher schauen.",
+    "kinder": "Antworten mit einem Satz, zum Beispiel „Ja, weil aus der Pflanze Hülsen mit neuen Bohnen wachsen“.\nSchätzen sich mit dem Daumen ein.\nNennen, worauf sie beim eigenen Becher gespannt sind.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Bohne und Hülse"
+     }
+    ],
+    "kommentar": "Die Antwort auf die Eingangsfrage zeigt den Lernzuwachs. Die Daumenprobe zeigt, wer beim ersten Blick in die Becher noch Hilfe mit dem Kreislauf braucht."
+   }
+  ],
+  "material": "Zwei bis drei Wochen vorher vorziehen: je Gruppe eine junge Bohnenpflanze und, wenn möglich, eine blühende (dafür etwa sechs bis acht Wochen vorher säen, sonst ein Foto)\nEinige Tage vorher: keimende Bohnen in feuchtem Küchenpapier\nJe Gruppe: Tablett mit trockener Bohne, keimender Bohne, junger Pflanze, blühender Pflanze oder Foto, Hülse mit Bohnen, Stadienkarten (halbes Blatt)\nJe Kind: Becher mit Loch, Untersetzer, Pflanzerde, Gartenbohne, Schild, Blatt „Vom Samen zum Samen“, Bohnentagebuch\nJe Gruppe eine Schere für die Stadienkarten, Gießkanne, Tafel, Timer",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Die Pflanze wächst in einer festen Reihenfolge und am Ende entstehen neue Samen, aus denen wieder eine Pflanze wachsen kann.\n– Keimbedingungen sind Thema der Stunde zur Aussaat im Schulgarten und werden hier nicht untersucht.\n\nDifferenzierung\n– Basis: beim Ordnen mit drei Stadien beginnen, Wortspeicher und Sternaufgabe 1, Säen mit einem Partnerkind.\n– Erweitert: Reihenfolge begründen, Sternaufgaben 2 und 3, beim Kreislauf erklären, warum er nicht bei der Frucht endet.\n– Sprache: Die Wörter Samen, Keimling, Wurzel, Stängel, Blatt, Blüte und Frucht hängen mit Bild an der Tafel.\n\nSicherheit\n– Rohe Bohnen nicht essen und nicht in den Mund nehmen. Darauf beim Säen ausdrücklich hinweisen.\n– Nach dem Arbeiten mit Erde Hände waschen und auf Allergien achten.\n\nWenn die Zeit knapp wird\n– In der Übung reicht der Kreislauf, die Beschriftung wird zum Einstieg der nächsten Stunde.\n– Das Tagebuch kann zu Beginn der nächsten Stunde angefangen werden.",
+  "sachanalyse": "Vom Samen zur Pflanze\n– Der trockene Samen enthält den Embryo, also die junge Pflanze, im Zustand ruhenden Lebens [[lkb 32]]\n– Für die Keimung brauchen die meisten Pflanzen Wasser, eine bestimmte Temperatur und Luftsauerstoff [[lkb 32]]\n– Aus dem Nährstoffvorrat im Samen wachsen nach der Keimung zuerst die Wurzel, dann die Sprossachse und schließlich die Blätter [[lkb 33]]\n– Erst danach ernährt sich die junge Pflanze durch Fotosynthese selbst [[lkb 33]]\n– Einjährige Pflanzen schließen in einem Gartenjahr ihren Zyklus vom Samen über Blüte und Frucht bis zum reifen Samen ab [[lkb 32]]\n\nAufbau und Versorgung\n– Alle Sprosspflanzen haben die drei Grundorgane Wurzel, Sprossachse (Stängel) und Blatt [[splgo]]\n– Die Blüte ist ein Kurzspross mit umgestalteten Blättern, die der geschlechtlichen Fortpflanzung dienen [[skblu]]\n– Die Aussaaterde verankert die Keimpflanze und versorgt sie mit Wasser [[lkb 33]]\n– Aus dem Boden kommen die Mineralstoffe, die die Pflanze zum Wachsen braucht [[lkb 62]]\n– Für das Wachstum im Zimmer ist vor allem viel Licht nötig [[lkb 34]]\n\nVorstellungen der Kinder\n– Die Entwicklung einer Pflanze als Kreislauf zu verstehen fällt den meisten Kindern schwer [[schrenk18 96–97]]\n– In einer Studie mit 136 Erstklasskindern hing das richtige Ordnen von Wachstumsstadien deutlich damit zusammen, ob ein Kind schon selbst ausgesät hatte [[schrenk18 96–97]]\n– Manche Kinder nennen Pflanzen „tote Lebewesen“ und trauen ihnen kaum Aktivität zu [[schrenk18 95]]",
+  "lernvoraussetzungen": "Die Kinder kennen Pflanzen und Bohnen aus dem Alltag, etwa aus dem Essen oder vom Garten. Dass aus der Pflanze wieder Samen kommen und die Entwicklung im Kreis verläuft, ist für viele neu. Die Namen Wurzel, Stängel, Blatt und Blüte kennen einige, sicher ist das aber nicht.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Dinge in eine Reihenfolge bringen und mit „zuerst, dann, zuletzt“ erzählen",
+     "kb": "methode",
+     "tz": [
+      1,
+      4
+     ]
+    },
+    {
+     "t": "die Wörter Blatt, Blüte und Wurzel aus dem Alltag kennen",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "nach einer Anleitung in kleinen Schritten arbeiten und den Platz sauber halten",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Samen kauft man im Laden, sie kommen nicht aus der Pflanze.",
+     "b": [
+      "schrenk18",
+      "96–97"
+     ]
+    },
+    {
+     "t": "Mit der Blüte oder Frucht ist die Entwicklung zu Ende.",
+     "b": [
+      "schrenk18",
+      "96–97"
+     ]
+    },
+    {
+     "t": "Pflanzen sind keine richtigen Lebewesen, sie tun nichts.",
+     "b": [
+      "schrenk18",
+      "95"
+     ]
+    }
+   ],
+   "kons": [
+    {
+     "t": "Beim Ordnen mit drei Stadien beginnen und die anderen ergänzen lassen",
+     "art": "diff"
+    },
+    {
+     "t": "Sternaufgaben auf dem Blatt zur freien Wahl und zum Weiterdenken anbieten",
+     "art": "diff"
+    },
+    {
+     "t": "Fachwörter mit Bild an der Tafel sammeln",
+     "art": "sprache"
+    },
+    {
+     "t": "Proben rechtzeitig vorziehen und Säplatz mit Unterlage vorbereiten",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann anhand echter Bohnenpflanzen in der richtigen Reihenfolge die fünf Stadien vom Samen bis zur Frucht ordnen.",
+   "Der Schüler kann an der Zeichnung einer Pflanze richtig Wurzel, Stängel, Blatt und Blüte benennen.",
+   "Der Schüler kann nach den Schritten an der Tafel sorgfältig eine Bohne in einen eigenen Becher mit Erde säen.",
+   "Der Schüler kann am Beispiel der Bohne mit eigenen Worten erklären, wie aus einem Samen wieder neue Samen werden."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Stadienkarten: Vom Samen zum Samen",
+   "s": {
+    "titel": "Stadienkarten",
+    "groesse": 16
+   },
+   "bs": [
+    {
+     "text": "Schneidet die Karten aus. Legt zu jeder Probe eine Karte.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "woerter": "Samen, Keimling, junge Pflanze, blühende Pflanze, Frucht mit Samen",
+     "art": "karte",
+     "proZeile": 2,
+     "artikel": false,
+     "groesse": 2.2,
+     "typ": "wortkarten"
+    },
+    {
+     "art": "schere",
+     "typ": "linie"
+    },
+    {
+     "woerter": "Samen, Keimling, junge Pflanze, blühende Pflanze, Frucht mit Samen",
+     "art": "karte",
+     "proZeile": 2,
+     "artikel": false,
+     "groesse": 2.2,
+     "typ": "wortkarten"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Vom Samen zum Samen",
+   "s": {
+    "titel": "Vom Samen zum Samen",
+    "groesse": 15,
+    "lin": "2"
+   },
+   "bs": [
+    {
+     "anw": "Schreibe die fünf Stationen in die Kästchen.",
+     "vorlage": "pflanze",
+     "modus": "beschriften",
+     "wortspeicher": true,
+     "mitte": true,
+     "farbig": true,
+     "farbe": "salbei",
+     "mix": [],
+     "lin": "2",
+     "typ": "kreislauf"
+    },
+    {
+     "anw": "Was kommt zuerst aus dem Samen? Schreibe das Wort.",
+     "loesung": "die Wurzel",
+     "niveau": 1,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Was kommt nach der Blüte? Schreibe einen Satz.",
+     "loesung": "Nach der Blüte kommt die Frucht mit den Samen.",
+     "niveau": 2,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Beschrifte die Pflanze.",
+     "bildart": "pflanze",
+     "pkte": "Blüte | 50 | 21\nBlatt | 74 | 47\nStängel | 50 | 56\nWurzel | 35 | 86",
+     "modus": "wort",
+     "ratio": 0.8,
+     "typ": "beschriften",
+     "lin": "4"
+    },
+    {
+     "anw": "Lea sagt: „Wenn die Hülsen da sind, ist Schluss.“ Stimmt das? Erkläre.",
+     "loesung": "Nein. In den Hülsen sind neue Samen. Aus ihnen können neue Pflanzen wachsen.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "name": "Mein Bohnentagebuch",
+   "s": {
+    "titel": "Mein Bohnentagebuch",
+    "groesse": 15,
+    "lin": "2"
+   },
+   "bs": [
+    {
+     "text": "Schau alle zwei Tage in deinen Becher. Schreibe das Datum auf, miss und zeichne.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Beobachte deine Bohne.",
+     "art": "pflanze",
+     "n": 6,
+     "tage": "frei",
+     "eigenSp": "Datum, Beobachtung, Bemerkung",
+     "typ": "beobachtung"
+    },
+    {
+     "text": "So gut habe ich mich um meine Bohne gekümmert:",
+     "art": "smileys",
+     "typ": "selbst"
+    }
+   ]
+  }
+ ]
+}

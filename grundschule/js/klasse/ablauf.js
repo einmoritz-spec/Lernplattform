@@ -62,7 +62,7 @@
   const raster = () => (A().raster ||= structuredClone(RASTER_STD));
   const tagNr = () => new Date().getDay();
   const min = s => { if (!/^\d{1,2}:\d{2}$/.test(s || "")) return null; const [h, m] = s.split(":").map(Number); return h * 60 + m; };
-  const hhmm = m => m == null ? "" : `${String(Math.floor(m / 60)).padStart(2, "0")}:${String(Math.round(m % 60)).padStart(2, "0")}`;
+  const hhmm = m => { if (m == null) return ""; m = Math.round(m); return `${String(Math.floor(m / 60)).padStart(2, "0")}:${String(m % 60).padStart(2, "0")}`; };
   const jetztMin = () => { const n = new Date(); return n.getHours() * 60 + n.getMinutes() + n.getSeconds() / 60; };
 
   /* ---------- Stundenplan aus der Planung ---------- */
@@ -185,7 +185,7 @@
     });
     // Pausen ohne eigene Zeiten füllen die Lücke zwischen den Nachbarn
     out.forEach((x, j) => {
-      if (x.art !== "pause" || x.k.zeitEigen) return;
+      if (x.art !== "pause" || x.k.zeitEigen || x.geteilt) return;
       if (x.von == null) x.von = out[j - 1]?.bis ?? null;
       if (x.bis == null) x.bis = out.slice(j + 1).find(y => y.von != null)?.von ?? null;
       // mehrere Pausen hintereinander (Frühstück, Hofpause): die Lücke teilen
@@ -195,7 +195,6 @@
         folge.forEach((f, t) => { out[f].von = x.von + d * (t + 1); out[f].bis = x.von + d * (t + 2); out[f].geteilt = true; });
       }
     });
-    out.forEach(x => { if (x.geteilt) return; });
     return out;
   }
   /* Wo stehen wir? { i: aktuelle Karte oder -1, zustand: "vor" | "jetzt" | "wechsel" | "nach" | "hand" } */

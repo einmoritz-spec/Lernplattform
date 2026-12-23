@@ -1,0 +1,446 @@
+{
+ "thema": "sachunterricht/fruehblueher",
+ "titel": "Das Pausenbrot unter der Erde: Warum blühen sie so früh?",
+ "kurz": "Die Kinder schauen in eine Zwiebel, finden den Vorrat für den Frühling und erklären, warum Frühblüher so früh blühen können.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Den Lebenszyklus eines Frühblühers beobachten und dokumentieren",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-2",
+    "t": "den Lebenszyklus ausgewählter Tiere und Pflanzen beobachten und dokumentieren"
+   }
+  },
+  "kinderziel": "Heute finden wir heraus, warum manche Blumen schon so früh blühen können.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Betrachten der blühenden Frühblüher",
+     "mass": "in einem Satz",
+     "inhalt": "eine Vermutung zum frühen Blühen",
+     "op": "äußern"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Ich denke, die Blume hat …“",
+     "erw": "mit einer Begründung, woher die Kraft kommen könnte"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an der halbierten Zwiebel",
+     "mass": "richtig",
+     "inhalt": "Schalen, Knospe und Wurzeln",
+     "op": "benennen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit den Wörtern auf dem Blatt und einem Partnerkind",
+     "erw": "ohne Wortspeicher und mit dem Vergleich zu einer Kartoffel"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Hilfe der halbierten Zwiebel",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum Frühblüher so früh blühen können"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Die Blume blüht so früh, weil …“ und dem Zeigen auf die Schalen",
+     "erw": "mit dem Zusatz, dass die alte Zwiebel schrumpft und eine neue für das nächste Jahr wächst"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Zwiebelglas",
+     "mass": "sorgfältig",
+     "inhalt": "das erste Bild der Zwiebel",
+     "op": "zeichnen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit einer einfachen Zeichnung von Zwiebel und Wasser",
+     "erw": "mit Zeichnung und einem Wort oder Datum dazu"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zeigt das Themenbild mit Schneeglöckchen, Krokus und Tulpe und legt daneben einen noch kahlen Zweig in die Mitte. Wartet.\nFragt: „Was fällt euch auf?“\nFragt weiter: „Es ist noch kalt und die Bäume haben keine Blätter. Wie können diese Blumen schon blühen?“\nSammelt Vermutungen und schreibt die Forscherfrage an.",
+    "kinder": "Betrachten das Bild und den kahlen Zweig.\nNennen, was sie sehen, zum Beispiel „Die Blumen blühen schon, der Baum ist noch leer“.\nVermuten, zum Beispiel „Ich denke, die Blume hat schon etwas unter der Erde“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Themenbild „Frühblüher“ aus der App (Schneeglöckchen, Krokus, Tulpe), groß gezeigt"
+     },
+     {
+      "typ": "frei",
+      "name": "kahler Zweig"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel mit der Forscherfrage"
+     }
+    ],
+    "kommentar": "Der Gegensatz von Blüte und kahlem Zweig macht die Frage auch für Erstklasskinder sichtbar. Die Vermutungen bleiben stehen und werden am Ende geprüft."
+   },
+   {
+    "phase": "Erarbeitung",
+    "min": 15,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden",
+     "Beobachten"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Gibt jedem Paar eine halbierte Küchenzwiebel und eine Lupe. Schneidet vorher selbst eine Tulpenzwiebel auf und zeigt sie.\nSagt: „Schaut hinein. Was seht ihr außen, in der Mitte und unten?“\nGibt schnellen Paaren eine halbierte Kartoffel zum Vergleichen.\nSammelt die Wörter Schale, Knospe, Wurzel an der Tafel und erklärt: „In den dicken Schalen steckt der Vorrat vom letzten Jahr.“",
+    "kinder": "Betrachten die Zwiebel mit der Lupe und fühlen die Schalen.\nSuchen die Knospe in der Mitte und die Wurzeln unten.\nTragen die Wörter auf dem Blatt ein und lösen die Aufgaben mit Stern.\nVergleichen mit der Tulpenzwiebel: „Die sieht ähnlich aus.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar: halbierte Küchenzwiebel, Lupe"
+     },
+     {
+      "typ": "frei",
+      "name": "aufgeschnittene Tulpenzwiebel zum Zeigen"
+     },
+     {
+      "typ": "frei",
+      "name": "halbierte Kartoffel für schnelle Paare"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Wer selbst in die Zwiebel schaut, sieht, dass die Pflanze vorher etwas angelegt hat. Die Küchenzwiebel ist kein Frühblüher, ihr Aufbau ist aber gut zu erkennen [[bgbm 5]].",
+    "auftrag": [
+     "12 Minuten",
+     "Schaut in die Zwiebel und schreibt die Wörter an die richtige Stelle.",
+     "Zu zweit",
+     "Wörter an der Tafel und auf dem Blatt",
+     "Fertig, wenn alle drei Linien beschriftet sind.",
+     "Vergleicht mit dem Paar neben euch.",
+     "Blatt „Schau in die Zwiebel“"
+    ]
+   },
+   {
+    "phase": "Sicherung",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Tafelbild entwickeln",
+     "Lernspiel"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Fragt: „Was steckt in den Schalen?“ Zeichnet Zwiebel, Knospe und Wurzel an die Tafel.\nErklärt: „Das ist wie ein Pausenbrot, das die Pflanze im letzten Jahr gemacht hat.“\nLeitet das Zwiebelspiel an: „Du bist eine Zwiebel im Winter. Jetzt wird es wärmer, und du wächst mit deinem Vorrat.“",
+    "kinder": "Erklären: „Die Blume hat schon Essen in der Zwiebel. Darum kann sie früh wachsen.“\nKauern sich als Zwiebel zusammen und wachsen als Knospe und Blüte heraus.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafelbild mit Zwiebel, Knospe, Wurzel"
+     },
+     {
+      "typ": "thema",
+      "ref": "sachunterricht/fruehblueher?abschnitt=spiele",
+      "name": "Zwiebelspiel aus der App"
+     }
+    ],
+    "kommentar": "Das Bild vom Pausenbrot steht so ähnlich in der Sachinfo und hilft, den Vorrat zu verstehen [[bgbm 5]]. Das Spiel macht den Wechsel von der Ruhe zum Austreiben körperlich erlebbar."
+   },
+   {
+    "phase": "Übung",
+    "min": 5,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Selbstkontrolle"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Stellt das Zwiebelglas auf die Fensterbank: Die Zwiebel berührt nur unten das Wasser.\nBittet um die erste Zeichnung und das Kreuz. Wer fertig ist, bekommt die Sprechaufgabe mit drei Sternen.\nHilft beim Lesen.",
+    "kinder": "Zeichnen ihre Zwiebel im Glas in die erste Zeile.\nKreuzen die richtige Antwort an.\nWer fertig ist, erzählt dem Nachbarkind, was aus der alten Zwiebel wird.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "Zwiebel im Wasserglas"
+     }
+    ],
+    "kommentar": "Die Zeichnung beginnt ein kleines Tagebuch, das in den nächsten Tagen weitergeführt wird. Die Aufgaben sichern die Erklärung in einfachen Sätzen.",
+    "auftrag": [
+     "5 Minuten",
+     "Zeichne die Zwiebel im Glas und kreuze an.",
+     "Allein",
+     "Lehrkraft liest vor, Bild an der Tafel",
+     "Fertig, wenn die erste Zeichnung da ist und ein Kreuz gesetzt ist.",
+     "Zeige dein Blatt der Lehrkraft oder vergleiche mit dem Tafelbild.",
+     "Blatt „Mein Zwiebel-Tagebuch“"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Smileys"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Zeigt wieder das Frühblüherbild und fragt: „Warum können sie schon blühen?“\nFragt: „Was hat dich überrascht?“ und lässt mit Smileys zeigen, wie sicher die Kinder sind.\nErinnert: „Manche Frühblüher sind giftig. Nach dem Anfassen Hände waschen. Wild lebende Märzenbecher darf man nicht pflücken.“",
+    "kinder": "Antworten mit „Sie blühen so früh, weil …“.\nNennen Überraschungen und zeigen den passenden Smiley.\nWaschen sich die Hände.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Frühblüherbild, Smiley-Karten"
+     }
+    ],
+    "kommentar": "Die Frage vom Anfang wird jetzt beantwortet. Der Hinweis auf Gift und Schutz gehört zum verantwortungsvollen Umgang, besonders im Frühling draußen."
+   }
+  ],
+  "material": "Themenbild „Frühblüher“ aus der App oder ein Topf mit Frühblühern, kahler Zweig\nJe Paar: halbierte Küchenzwiebel (vorher von der Lehrkraft schneiden), Lupe\nZum Zeigen: aufgeschnittene Tulpenzwiebel\nFür schnelle Paare: halbierte Kartoffel\nZwiebel und Glas mit Wasser (nur der Boden der Zwiebel berührt das Wasser), heller Platz\nJe Kind: Blatt „Schau in die Zwiebel“ und „Mein Zwiebel-Tagebuch“\nSmiley-Karten, Tafel, Timer",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Frühblüher blühen so früh, weil in der Zwiebel ein Vorrat vom letzten Jahr steckt.\n– Knolle und Erdspross, die Blütezeiten und die Frühblüher im Laubwald folgen später.\n\nDifferenzierung\n– Basis: Wörter abschreiben, Sätze mit Satzanfang, Zeichnung statt Text, Aufgabe mit einem Stern.\n– Erweitert: Zwiebel mit Kartoffel vergleichen, erklären, was aus der alten Zwiebel wird, Sternaufgaben mit zwei und drei Sternen.\n– Sprache: Die Wörter Zwiebel, Schale, Knospe, Wurzel hängen mit Bild an der Tafel.\n\nSicherheit\n– Messer nur bei der Lehrkraft, Zwiebel vorher halbieren.\n– Blumenzwiebeln nicht in den Mund nehmen und nicht essen. Narzisse und Maiglöckchen sind giftig.\n– Nach dem Anfassen Hände waschen. Zwiebeln können in den Augen brennen, nicht ins Gesicht fassen.\n\nWenn die Zeit knapp wird\n– Das Zwiebelspiel weglassen und das Tagebuch in der nächsten Stunde beginnen.",
+  "sachanalyse": "Was sind Frühblüher?\n– Frühblüher sprießen in Regionen mit vier Jahreszeiten schon im zeitigen Frühjahr aus der Erde [[bgbm 5]]\n– Nur mehrjährige Pflanzen können gleich nach dem Winter blühen, weil sie im Vorjahr Reservestoffe in einem unterirdischen Speicherorgan angelegt haben [[bgbm 5]]\n– Zwiebel, Knolle und Erdspross speichern Energie und halten sie für den kommenden Frühling bereit [[bgbm 5]]\n\nDer Aufbau der Zwiebel\n– Die Zwiebel besteht aus fleischigen Blättern, die sich überlappen, unten verbunden durch die Zwiebelscheibe, aus der die Wurzeln wachsen [[bgbm 6]]\n– Im Zentrum sitzt die Sprossknospe, aus der Laubblätter und Blüten wachsen [[bgbm 6]]\n– Beim Austreiben verbraucht die Pflanze die Vorräte, die alte Zwiebel schrumpft, und bis zum Sommer entstehen neue Speicher [[bgbm 6]]\n\nWarum so früh?\n– Mit dem Speicherorgan treiben, blühen und fruchten Frühblüher sehr schnell [[bgbm 6]]\n– Im Laubwald fällt im frühen Frühjahr noch viel Licht auf den Boden, weil Bäume und Sträucher erst spät Laub entfalten [[bgbm 6]]\n\nSchutz\n– Märzenbecher und Leberblümchen sind besonders geschützt, wenn sie wild wachsen [[bartschv]]\n– Wild lebende Pflanzen besonders geschützter Arten darf man weder pflücken noch ausgraben [[bnatsg44]]\n\nVorstellungen der Kinder\n– Viele Kinder meinen, Pflanzen saugten ihre Nahrung mit den Wurzeln aus dem Boden [[schrenk18 96]]",
+  "lernvoraussetzungen": "Die Kinder kennen Blumen aus Garten und Park und sehen im Frühling einzelne Blüten. Die Zwiebel kennen viele aus der Küche. Dass in ihr ein Vorrat steckt und die Blume damit früh wächst, ist für sie neu. Lesen können sie erst einfache Wörter.",
+  "lv": {
+   "vw": [
+    {
+     "t": "über Blumen und den Frühling in einem Satz erzählen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "einfache Wörter abschreiben",
+     "kb": "methode",
+     "tz": [
+      2,
+      4
+     ]
+    },
+    {
+     "t": "mit dem Nachbarkind vorsichtig an einem Gegenstand schauen",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Pflanzen holen ihre Nahrung mit den Wurzeln aus dem Boden.",
+     "b": [
+      "schrenk18",
+      "96"
+     ]
+    },
+    {
+     "t": "Blumen blühen, weil es warm ist, sonst braucht es nichts."
+    },
+    {
+     "t": "Eine Zwiebel ist nur etwas zum Essen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Wörter zum Abschreiben groß an der Tafel und auf dem Blatt anbieten",
+     "art": "diff"
+    },
+    {
+     "t": "Sternaufgaben zum Vergleich und zur Erklärung für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Fragen vorlesen und Antworten auch mündlich annehmen",
+     "art": "sprache"
+    },
+    {
+     "t": "Zwiebeln vorher halbieren und Lupen bereitlegen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann beim Betrachten der blühenden Frühblüher in einem Satz eine Vermutung zum frühen Blühen äußern.",
+   "Der Schüler kann an der halbierten Zwiebel richtig Schalen, Knospe und Wurzeln benennen.",
+   "Der Schüler kann mit Hilfe der halbierten Zwiebel mit eigenen Worten erklären, warum Frühblüher so früh blühen können.",
+   "Der Schüler kann beim Zwiebelglas sorgfältig das erste Bild der Zwiebel zeichnen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Schau in die Zwiebel",
+   "s": {
+    "titel": "Schau in die Zwiebel",
+    "groesse": 16,
+    "lin": "2"
+   },
+   "bs": [
+    {
+     "text": "Hier ist eine Zwiebel. Sie ist durchgeschnitten.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Schreibe die Wörter an die Linien.",
+     "bildart": "eigen",
+     "pkte": "Knospe | 50 | 58\nSchale | 27 | 62\nWurzel | 50 | 91",
+     "modus": "wort",
+     "ratio": 0.8,
+     "typ": "beschriften",
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20240%20300%22%20width%3D%22240%22%20height%3D%22300%22%3E%3Cpath%20d%3D%22M120%2025C128%2080%20215%20105%20215%20180C215%20228%20172%20252%20120%20252C68%20252%2025%20228%2025%20180C25%20105%20112%2080%20120%2025Z%22%20fill%3D%22%23e9c37f%22%20stroke%3D%22%238a5a2b%22%20stroke-width%3D%224%22/%3E%3Cpath%20d%3D%22M120%2062C130%20105%20193%20125%20193%20182C193%20220%20160%20243%20120%20243C80%20243%2047%20220%2047%20182C47%20125%20110%20105%20120%2062Z%22%20fill%3D%22%23fbeec9%22%20stroke%3D%22%238a5a2b%22%20stroke-width%3D%223%22/%3E%3Cpath%20d%3D%22M120%20100C130%20130%20170%20148%20170%20188C170%20220%20148%20236%20120%20236C92%20236%2070%20220%2070%20188C70%20148%20110%20130%20120%20100Z%22%20fill%3D%22%23fff8df%22%20stroke%3D%22%238a5a2b%22%20stroke-width%3D%223%22/%3E%3Cpath%20d%3D%22M120%20125C134%20160%20145%20180%20145%20200C145%20218%20134%20228%20120%20228C106%20228%2095%20218%2095%20200C95%20180%20106%20160%20120%20125Z%22%20fill%3D%22%239ccc65%22%20stroke%3D%22%232e7d32%22%20stroke-width%3D%223%22/%3E%3Cpath%20d%3D%22M72%20232Q120%20252%20168%20232L160%20250Q120%20266%2080%20250Z%22%20fill%3D%22%23c49a5c%22%20stroke%3D%22%238a5a2b%22%20stroke-width%3D%223%22/%3E%3Cg%20stroke%3D%22%23a0693a%22%20stroke-width%3D%223%22%20fill%3D%22none%22%20stroke-linecap%3D%22round%22%3E%3Cpath%20d%3D%22M90%20254q-8%2018%20-22%2036%22/%3E%3Cpath%20d%3D%22M105%20258q-4%2020%20-8%2038%22/%3E%3Cpath%20d%3D%22M120%20260v38%22/%3E%3Cpath%20d%3D%22M135%20258q4%2020%208%2038%22/%3E%3Cpath%20d%3D%22M150%20254q8%2018%2022%2036%22/%3E%3C/g%3E%3C/svg%3E",
+     "lin": "4"
+    },
+    {
+     "anw": "Male die Schalen gelb und die Knospe grün.",
+     "loesung": "Schalen gelb, Knospe grün",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Male eine eigene Zwiebel. Male den Vorrat rot an.",
+     "loesung": "Die dicken Schalen sind rot.",
+     "niveau": 2,
+     "z": 4,
+     "lin": "0",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Mein Zwiebel-Tagebuch",
+   "s": {
+    "titel": "Mein Zwiebel-Tagebuch",
+    "groesse": 16,
+    "lin": "2"
+   },
+   "bs": [
+    {
+     "anw": "Kreuze an. Warum blüht die Blume so früh?",
+     "text": "Was hilft der Blume?\n- Sie hat warme Blätter.\n+ Sie hat Vorrat in der Zwiebel.\n- Sie hat lange Beine.",
+     "nebeneinander": false,
+     "typ": "auswahl"
+    },
+    {
+     "anw": "Sage deinem Nachbarkind: Was wird aus der alten Zwiebel?",
+     "loesung": "Sie wird klein. Eine neue Zwiebel wächst.",
+     "niveau": 3,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Tag",
+       "So sieht meine Zwiebel aus"
+      ],
+      [
+       "1",
+       ""
+      ],
+      [
+       "3",
+       ""
+      ],
+      [
+       "7",
+       ""
+      ]
+     ],
+     "zl": 4,
+     "sp": 2,
+     "kopf": true,
+     "zh": 26,
+     "align": "links",
+     "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "gruen",
+     "typ": "tabelle"
+    }
+   ]
+  }
+ ]
+}

@@ -238,10 +238,12 @@ function rendereInnen(b, c, nr) {
   const lhB = AB.lesehilfeVon ? AB.lesehilfeVon(c.doc, b) : null, lhA = AB.lesehilfeVon ? AB.lesehilfeVon(c.doc, b, true) : null;
   const key = JSON.stringify(b) + "|" + c.w + (c.doc?.s?.papier || "") + (c.doc?.s?.mitskal ? "s" : "") + (c.hoehe ? "h" + c.hoehe : "") + "|" + c.fam + c.size + c.lin + (c.linK || "") + c.loes + (c.editor ? "e" : "") + "|" + nr + (c.nrStil || "") + "|" + JSON.stringify(lhB) + JSON.stringify(lhA) + (c.doc?.s?.sprache ? "|" + c.doc.s.sprache + (c.doc.s.spracheArt || "") + (c.doc.s.spracheNur ? "n" : "") : "")
     /* Seitengeometrie (Rand, Blattkopf, Format …): Bausteine, die die Seite füllen, hängen davon ab */
-    + (c.doc?.s ? "|" + [c.doc.s.rand, c.doc.s.kopfAn, c.doc.s.format, c.doc.s.seitenzahl, c.doc.s.loch, c.doc.s.heft, !!c.doc.s.titel, c.doc.s.klasse, c.doc.s.jg, c.doc.s.jgMarke, c.doc.s.bg || "", JSON.stringify(c.doc.s.kopf || {})].join(",") : "");
+    + (c.doc?.s ? "|" + [c.doc.s.rand, c.doc.s.kopfAn, c.doc.s.format, c.doc.s.seitenzahl, c.doc.s.loch, c.doc.s.heft, !!c.doc.s.titel, c.doc.s.klasse, c.doc.s.jg, c.doc.s.jgMarke, c.doc.s.bg || "", JSON.stringify(c.doc.s.kopf || {})].join(",") : "")
+    + (B[b.typ]?.blatt && c.doc ? "|" + bogen(c, b).ok : "");
   if (cache.has(key)) return cache.get(key);
   const def = B[b.typ];
   if (def?.nummer) c = { ...c, nr: nr || 0 };
+  if (nr) c = { ...c, aufgabeNr: nr };   // der Baustein trägt selbst eine Nummer: Teilaufgaben darin heißen a), b), c)
   let r, tx = null;
   try {
     let body, a, nBody = 0, eng = false, restF = 0;
@@ -503,6 +505,13 @@ function layoutEinfach(doc, o = {}) {
     }
     z.h = Math.max(...z.teile.map(t => t.r.h));
   }
+  /* Zwei halbe Karten hintereinander (Stationskarten): beide auf ein Blatt, einmal durchschneiden */
+  const halbeKarte = z => !!z && !z.umbruch && z.teile.length === 1 && (q => q && !q.var && q.sp === 1 && q.zeilen === 2 && q.anzahl === 1)(z.teile[0].r.bogen);
+  const kuerzen = (z, h) => { z.teile[0].r = { ...z.teile[0].r, h, br: [] }; z.h = h; };
+  for (let i = 0; i + 1 < zeilen.length; i++) {
+    const a = zeilen[i], b = zeilen[i + 1]; if (!halbeKarte(a) || !halbeKarte(b)) continue;
+    kuerzen(a, a.G.H / 2 - ABSTAND); kuerzen(b, b.teile[0].r.bogen.Hc - b.G.H / 2 - .01); a.neueSeite = true; i++;
+  }
   // verteilen
   const seiten = [];
   const neueSeite = (g = seite?.G || G0, sek = seite?.sek ?? null) => { const p = { stuecke: [], nr: seiten.length, sek, G: g, fmt: g.fmt, W: g.W, H: g.H, cw: g.cw, unten: g.unten }; seiten.push(p); return p; };
@@ -539,6 +548,7 @@ function layoutEinfach(doc, o = {}) {
     y = frei(y);
     const teilbar = z.teile.length === 1 && z.teile[0].r.br.length;
     let neu = false;
+    if (z.neueSeite && !amAnfang(untenV())) neu = weiter(untenV());
     for (let n = 0; ; n++) {
       const unten = untenV(), ende = n > 400 ? unten : bandEnde(y, unten);
       if (y + z.h <= ende + .01) { z.teile.forEach(t => setze(t, 0, t.r.h)); if (neu) seite.stuecke.slice(-z.teile.length).forEach(st => st.neuSeite = true); y += z.h + ABSTAND; break; }
@@ -645,7 +655,9 @@ function bogen(c, d) {
   for (let i = 0; i < idx; i++) if (B[bs[i].typ]?.umbruch && (bs[i].fmt === "hoch" || bs[i].fmt === "quer")) fmt = bs[i].fmt;
   const M = masse({ ...s, format: fmt });
   /* Blattkopf stört nur, wenn der Bogen ganz oben auf der ersten Seite beginnt; steht etwas davor, beginnt er auf einer neuen Seite */
-  const kopfH = c.doc ? kopf(c.doc, c.w).h : 0, davor = idx > 0 && bs.slice(0, idx).some(x => !x.frei);
+  const kopfH = c.doc ? kopf(c.doc, c.w).h : 0, vor = bs.slice(0, Math.max(0, idx)).filter(x => !x.frei),
+    /* zwei halbe Stationskarten unter dem Blattkopf: beide im Inhaltsbereich, damit sie auf ein Blatt passen */
+    halb = x => x?.typ === "stationskarte" && x.hoehe !== "ganz" && x.quelle !== "laufzettel", davor = vor.length > 0 && !(vor.length === 1 && halb(d) && halb(vor[0]));
   const ok = !!c.doc && !s.loch && (!kopfH || davor) && Math.abs(c.w - (M.W - 2 * m)) < .6 && !String(d?.anw || "").trim();
   return { ok, W: M.W, H: M.H, m, Hc: ok ? M.H - 2 * m : bogenHoehe(c) };
 }

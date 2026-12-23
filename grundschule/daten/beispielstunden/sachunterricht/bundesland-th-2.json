@@ -1,0 +1,267 @@
+{
+ "thema": "sachunterricht/bundesland-th",
+ "titel": "Glaskugel, Wanderschuh, Lupe: Ein Koffer voller Thüringen",
+ "kurz": "Die Kinder lösen Rätsel zu sechs Gegenständen aus einem Koffer und spannen Fäden zu Ort, Weg oder ganz Thüringen auf einer Bodenkarte.",
+ "klasse": "3",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "den Freistaat Thüringen an Gegenständen zu Wirtschaft, Kultur und Sehenswürdigkeiten präsentieren und auf der Karte verorten",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-15",
+    "t": "den Freistaat Thüringen und ihre Heimatregion präsentieren in Bezug auf ausgewählte"
+   }
+  },
+  "kinderziel": "Heute bringen wir sechs Dinge aus dem Koffer dahin, wo sie in Thüringen zu Hause sind.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Gegenstand, Hinweiskarten und Lösungskarte in der Gruppe",
+     "mass": "richtig",
+     "inhalt": "einem Gegenstand einen Ort, einen Weg oder ganz Thüringen",
+     "op": "zuordnen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Bild auf der Lösungskarte und dem Ortsschild zum Vergleichen",
+     "erw": "mit einer Begründung, welcher Hinweis die Vermutung entschieden hat"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an der Bodenkarte",
+     "mass": "mit zwei eigenen Sätzen",
+     "inhalt": "ein Rätsel aus Sicht des Gegenstands",
+     "op": "formulieren"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den Satzstreifen „Ich bin …“ und „Auf der Karte findest du mich …“",
+     "erw": "mit drei Hinweisen, geordnet von schwer nach leicht"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Beispiel der Dinge aus dem Koffer",
+     "mass": "nachvollziehbar",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum etwas für einen Ort oder das Land steht"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satz „In unseren Koffer kommt …, weil man es bei uns …“",
+     "erw": "mit dem Grund, warum man dieses Können oder diesen Ort bewahren sollte"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Erzählen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [],
+    "lehrer": "Erzählt: „Dieser Koffer kommt von einer Reise durch unser Bundesland.“ Packt langsam aus: Glaskugel, Holzfigur, Lupe, Wanderschuh, Kartoffel, Bild einer Bratwurst.\nFragt: „Diese sechs Dinge reisen zusammen. Was könnten sie gemeinsam haben?“\nSammelt Vermutungen und bewertet noch nicht.\nLöst halb auf: „Alle haben mit Thüringen zu tun. Aber wohin genau gehört jedes Ding?“\nZeigt die große Bodenkarte und nennt das Ziel: „Heute bringt jede Gruppe ein Ding nach Hause.“",
+    "kinder": "Schauen zu und benennen die Dinge.\nVermuten, zum Beispiel „Man kann alles anfassen“, „Das gibt es bei Oma“, „Das ist aus Thüringen“.\nÜberlegen still, welches Ding sie selbst kennen.\nFinden Erfurt auf der Bodenkarte.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Koffer mit sechs Gegenständen"
+     },
+     {
+      "typ": "frei",
+      "name": "Bodenkarte Thüringen"
+     }
+    ],
+    "kommentar": "Echte Dinge wecken Fragen und Erinnerungen. Jedes Kind kennt vermutlich eines davon und kann anknüpfen, ohne vorher Ortsnamen wissen zu müssen."
+   },
+   {
+    "phase": "Kofferrätsel in Gruppen",
+    "min": 13,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden",
+     "Lernspiel"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Gibt jeder Gruppe ihren Gegenstand mit drei Hinweiskarten und einem Umschlag mit der Lösungskarte.\nHängt die fünf Ortsschilder an die Tafel: Lauscha, Sonneberg, Jena, Rennsteig, ganz Thüringen.\nErklärt: „Erst fühlen und die Hinweise lesen, dann vermuten, erst dann den Umschlag öffnen.“\nFragt herumgehend: „Ist euer Ding in einem Ort zu Hause, auf einem Weg oder im ganzen Land?“\nLässt nach dem Öffnen das Rätsel für die Kreisrunde üben.",
+    "kinder": "Verteilen die Aufgaben: ein Kind beschreibt fühlend den Gegenstand, drei lesen je eine Hinweiskarte.\nVermuten ein Ortsschild und sagen, warum.\nÖffnen den Umschlag und vergleichen.\nAntworten zum Beispiel: „Unser Schuh gehört auf einen Weg.“\nBauen aus der Lösungskarte zwei Rätselsätze, ohne den Ort zu verraten, und üben sie mit verteilten Sprechern.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe Gegenstand, drei Hinweiskarten, Lösungsumschlag, Satzstreifen oder Profikarte"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Das Vermuten vor dem Öffnen macht die Lösungskarte zur erwarteten Antwort. Die Frage nach Ort, Weg oder Land bereitet die Ordnung auf der Karte vor.",
+    "auftrag": [
+     "13 Minuten",
+     "Löst euer Kofferrätsel und übt ein eigenes Rätsel über euren Gegenstand.",
+     "In der Vierergruppe",
+     "Hinweiskarten, Lösungskarte, Satzstreifen",
+     "Fertig, wenn jedes Kind weiß, wer welchen Rätselsatz sagt.",
+     "Vergleicht eure Vermutung mit der Lösungskarte.",
+     "Gegenstand mit Rätsel"
+    ]
+   },
+   {
+    "phase": "Rätselrunde an der Bodenkarte",
+    "min": 17,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Präsentation",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Ruft die Gruppen nacheinander auf, je etwa zweieinhalb Minuten, in der Reihenfolge Lupe, Wanderschuh, Holzfigur, Glaskugel, Kartoffel, Bratwurst.\nBittet vor dem Auflösen: „Zeigt mit dem Finger, wo der Faden hingehört.“\nLässt die Gruppe den Faden spannen: kurz zu einem Punkt, entlang der Linie oder rund um das ganze Land.\nLiest nach der Glaskugel vor: „Seit 2021 ist dieses Können immaterielles Kulturerbe.“ Erklärt: „Ein Können, das Menschen weitergeben und das nicht verloren gehen soll.“\nFragt am Schluss: „Warum liegen die Fäden so verschieden?“",
+    "kinder": "Sprechen ihr Rätsel als Gegenstand, zum Beispiel „Ich bin die Lupe. Meine Stadt ist für Optik bekannt. Sie liegt östlich von Erfurt.“\nZeigen ihre Vermutung still auf die Karte.\nLegen den Gegenstand an den Kartenrand und führen den Faden zu seinem Platz.\nFragen nach, was bewahren heißt, und nennen ein Beispiel, das sie selbst können.\nErklären: „Manches gehört zu einer Stadt, der Rennsteig ist ein Weg, Klöße und Bratwurst gibt es im ganzen Land.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Bodenkarte, sechs Wollfäden, Kreppband"
+     }
+    ],
+    "kommentar": "Punkt, Linie und Fläche geben den Kindern ein Bild dafür, dass Bekanntes ganz verschieden im Raum liegt. Das Zeigen vor dem Auflösen hält auch die wartenden Gruppen beim Denken."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Think-Pair-Share",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Stellt den leeren Koffer in die Mitte und fragt: „Ein Kind aus einem anderen Bundesland besucht uns. Was packt ihr über unseren Ort ein?“\nGibt 2 Minuten zum Zeichnen auf ein Kärtchen und 2 Minuten zum Erzählen zu zweit.\nLässt fünf Kinder ihr Kärtchen in den Koffer legen und begründen.\nFragt zum Schluss: „Was habt ihr heute über ein Ding aus dem Koffer neu erfahren?“\nSammelt die übrigen Kärtchen ein.",
+    "kinder": "Denken an ihren Ort, auch an Essen, Handwerk, Feste oder Plätze.\nZeichnen und erzählen: „In unseren Koffer kommt …, weil …“\nLegen ihr Kärtchen ab und begründen.\nAntworten zum Beispiel: „Dass man Glas mit dem Mund blasen kann.“\nLegen ihr Kärtchen dazu.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "leerer Koffer, 24 Kärtchen"
+     }
+    ],
+    "kommentar": "Die Übertragung auf den eigenen Ort prüft, ob die Kinder das Muster verstanden haben: Ein Ding steht für etwas, das Menschen dort tun, zeigen oder pflegen."
+   }
+  ],
+  "material": "Lehrkraft: 1 Koffer, Bodenkarte (Thüringen-Umriss auf Packpapier, etwa 2 mal 1,5 m), 6 Wollfäden (zwei davon für den Rand des Landes, je etwa 8 m), Kreppband, 5 Ortsschilder: Lauscha, Sonneberg, Jena, Rennsteig, ganz Thüringen, Timer, 24 Kärtchen\nGegenstände (je Gruppe einer): 1 Glaskugel (oder Kunststoffkugel), 1 Holzfigur, 1 Lupe, 1 sauberer Wanderschuh, 1 Kartoffel, 1 Bild einer Rostbratwurst\nJe Gruppe (6 Gruppen): 3 Hinweiskarten, 1 Lösungskarte im Umschlag, 1 Ortsschild-Überblick an der Tafel; Basis: 2 Satzstreifen „Ich bin …“ und „Auf der Karte findest du mich …“; Erweitert: 1 Profikarte\nBodenkarte vorbereiten: Umriss und Punkte von einer Thüringenkarte übertragen. Eintragen: Erfurt (zur Orientierung), Jena östlich davon, Lauscha und Sonneberg ganz im Süden nah beieinander (Punkte mit Namen), Rennsteig als lange Linie durch den Thüringer Wald.\nHinweiskarten (Nummer 1 bis 3) und Lösungskarten: Texte in den Notizen.",
+  "notizen": "Didaktischer Schwerpunkt\n– Ein Ding steht für etwas, das Menschen an einem Ort oder im Land herstellen, zeigen oder pflegen. Es geht nicht um eine Städteliste.\n– Sonneberg wird über das Spielzeugmuseum eingeführt. Nicht behaupten, die Holzfigur stamme von dort.\nKarten Lupe (Hinweise 1, 2, 3 und Lösung)\n– „Durch mich sieht Kleines groß aus.“ / „In meiner Stadt geht es viel um Optik, also um Gläser zum Sehen.“ / „Ich habe ein rundes Glas und einen Griff.“\n– Lösung: „Jena. Die Stadt ist für Optik bekannt, dazu gehört der Name Carl Zeiss. Auf der Karte: östlich von Erfurt.“\nKarten Wanderschuh\n– „Mein Weg ist 169 Kilometer lang.“ / „Er ist ein Kammweg, er führt oben über ein Waldgebirge.“ / „Mich zieht man zum Wandern an.“\n– Lösung: „Rennsteig. Ein 169 km langer Wanderweg im Thüringer Wald. Auf der Karte: eine lange Linie.“\nKarten Holzfigur\n– „In meiner Stadt kann man viele wie mich in einem besonderen Haus ansehen.“ / „Kinder spielen mit mir.“ / „Ich bin eine Figur aus Holz.“\n– Lösung: „Sonneberg. Dort ist das Deutsche Spielzeugmuseum. Auf der Karte: ganz im Süden, an der Grenze zu Bayern.“\nKarten Glaskugel\n– „Man hat mich mit dem Mund geblasen.“ / „Ich bin aus Glas.“ / „Im Dezember hänge ich am Baum.“\n– Lösung: „Lauscha. Dort wird Christbaumschmuck aus Glas mit dem Mund geblasen. Seit 2021 ist das Kulturerbe. Auf der Karte: im Süden, der obere der beiden Südpunkte.“\nKarten Kartoffel\n– „Aus mir macht man etwas Rundes.“ / „Es liegt oft mit Soße auf dem Teller.“ / „Es heißt Thüringer …“\n– Lösung: „Thüringer Klöße. Sie sind typisch für ganz Thüringen.“\nKarten Bratwurst\n– „Schon im Jahr 1404 hat man mich aufgeschrieben.“ / „Ich brate auf einem Rost.“ / „Oft stecke ich in einem Brötchen.“\n– Lösung: „Thüringer Rostbratwurst. Sie ist typisch für ganz Thüringen.“\nProfikarte (Erweitert)\n– „Ordnet drei Hinweise für die Klasse: erst schwer, dann leicht. Überlegt: Warum soll man das bewahren? Sagt: Man sollte … bewahren, weil …“\nDifferenzierung\n– Basis: Satzstreifen für zwei Rätselsätze, das Kind fühlt und beschreibt den Gegenstand.\n– Erweitert: Profikarte mit drei geordneten Hinweisen und Grund zum Bewahren.\n– Alle lesen oder hören die Hinweise, zeigen auf der Karte und legen ein Kärtchen in den Koffer. Wer früh fertig ist, zeichnet seinen Gegenstand auf die Rückseite des Satzstreifens oder der Profikarte.\nSicherheit\n– Glaskugeln zerbrechen: In die Gruppe nur Kunststoff geben oder die Glaskugel in einer gepolsterten Schachtel nur ansehen lassen.\n– Mit der Lupe nie in die Sonne schauen. Die Kartoffel bleibt roh und wird nicht probiert.\nWenn die Zeit knapp wird\n– Kartoffel und Bratwurst gemeinsam vorstellen, in der Reflexion nur zu zweit erzählen.",
+  "sachanalyse": "Orte und wofür sie bekannt sind\n– Jena ist mit Optik und dem Namen Carl Zeiss verbunden [[thmh26]]\n– In Lauscha wird Christbaumschmuck aus Glas mit dem Mund geblasen, seit 2021 ist das immaterielles Kulturerbe [[unlau]]\n– In Sonneberg gibt es das Deutsche Spielzeugmuseum [[mvtku]]\n– Der Rennsteig ist ein 169 km langer Kamm- und Wanderweg im Thüringer Wald [[thkre19]]\nWas im ganzen Land typisch ist\n– Thüringer Klöße gelten als typisch thüringisch [[mvpth]]\n– Die Rostbratwurst ist typisch für Thüringen und wurde schon 1404 erwähnt [[thbrat]]\nLage im Land\n– Das Thüringer Schiefergebirge liegt im Südosten des Landes [[lhth]]\n– Lage und Entfernung werden sicherer, wenn Aufgaben dazu mehrmals gelöst werden [[adaerde18 224–225]]",
+  "lernvoraussetzungen": "Die Kinder kennen den Umriss Thüringens und die Landeshauptstadt aus dem Unterricht oder von Ausflügen, die meisten aber nicht die Lage kleinerer Orte. Kurze Karten lesen und in der Vierergruppe arbeiten ist bekannt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "die Landeshauptstadt Erfurt nennen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "kurze Hinweissätze lesen und daraus etwas vermuten",
+     "kb": "methode",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "in der Gruppe Rollen übernehmen und vor der Klasse sprechen",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Kinder kennen einzelne Orte von Ausflügen, aber nicht, wie sie zueinander liegen.",
+     "b": [
+      "adaerde18",
+      "224"
+     ]
+    },
+    {
+     "t": "Alles Typische kommt aus einer bestimmten Stadt."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Satzstreifen und Bild auf der Lösungskarte bereithalten",
+     "art": "diff"
+    },
+    {
+     "t": "Profikarte für Kinder, die schnell fertig sind",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter Optik, Kamm, Kulturerbe und bewahren mit Beispiel an die Tafel schreiben",
+     "art": "sprache"
+    },
+    {
+     "t": "Bodenkarte und Umschläge vor der Stunde fertig machen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann mit Gegenstand, Hinweiskarten und Lösungskarte in der Gruppe richtig einem Gegenstand einen Ort, einen Weg oder ganz Thüringen zuordnen.",
+   "Der Schüler kann an der Bodenkarte mit zwei eigenen Sätzen ein Rätsel aus Sicht des Gegenstands formulieren.",
+   "Der Schüler kann am Beispiel der Dinge aus dem Koffer nachvollziehbar begründen, warum etwas für einen Ort oder das Land steht."
+  ]
+ },
+ "blaetter": []
+}

@@ -30,6 +30,7 @@
     return e;
   }
 
+  const alle = new Map(); // Feld → blättern(±1)
   function instanz(seite, nr) {
     seite.innerHTML = `<div class="kw-werk kw-brett"><div class="kw-buehne"><div class="kw-br-raum"></div></div>
       <div class="kw-dock">
@@ -57,6 +58,15 @@
       leiste();
     }
 
+    /* eine leer verlassene Seite verschwindet wieder – so braucht es keinen Löschknopf */
+    function blaettern(d) {
+      const e = daten(nr), s = e.seiten[e.i]; if (!e.seiten[e.i + d]) return;
+      const weg = !KL.stift?.hat("brett:" + s.id);
+      if (weg) e.seiten.splice(e.i, 1);
+      e.i += d < 0 ? -1 : weg ? 0 : 1;
+      speichern(); blatt();
+    }
+    alle.set(seite, blaettern);
     dock.onclick = ev => {
       const b = ev.target.closest("button"); if (!b || b.disabled) return;
       const e = daten(nr), s = e.seiten[e.i];
@@ -65,26 +75,31 @@
         $(".kw-br-grund", buehne).innerHTML = grund(s.g);
         return;
       }
-      if (b.dataset.s === "neu") { e.seiten.splice(e.i + 1, 0, { id: uid(), g: s.g }); e.i++; }
-      else {
-        /* eine leer verlassene Seite verschwindet wieder – so braucht es keinen Löschknopf */
-        const weg = e.seiten.length > 1 && !KL.stift?.hat("brett:" + s.id);
-        if (weg) e.seiten.splice(e.i, 1);
-        e.i += b.dataset.s === "zurueck" ? -1 : weg ? 0 : 1;
-      }
+      if (b.dataset.s !== "neu") return blaettern(b.dataset.s === "zurueck" ? -1 : 1);
+      if (!KL.stift?.hat("brett:" + s.id)) return; // noch leer: das ist schon die neue Seite
+      e.seiten.splice(e.i + 1, 0, { id: uid(), g: s.g }); e.i++;
       speichern(); blatt();
     };
     blatt();
     lineaturLaden().then(() => { if (seite.isConnected) blatt(); }).catch(() => { });
   }
 
+  const TASTEN = { ArrowRight: 1, PageDown: 1, ArrowLeft: -1, PageUp: -1 };
+  addEventListener("keydown", ev => {
+    const d = TASTEN[ev.key]; if (!d || !alle.size || !KL.tastenFuer("brett") || ev.ctrlKey || ev.altKey || ev.metaKey || ev.target.matches?.("input, textarea, select, [contenteditable]") || $(".kw-ov, .kw-pop")) return;
+    const f = [...alle].find(([s]) => KL.aktiv === "brett" || s.closest(".kw-feld")?.classList.contains("fokus")); if (!f) return;
+    ev.preventDefault(); ev.stopImmediatePropagation(); f[1](d);
+  }, true);
+
   KL.werkzeug("brett", {
     name: "Tafel", ic: '<rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21l2-4M16 21l-2-4M7 13h6"/>', mehrfach: true,
+    tasten: [["→ / ←", "Nächste / vorige Seite"]],
     zeige(seite, ctx) {
+      for (const f of [...alle.keys()]) if (!f.isConnected || f === seite) alle.delete(f);
       instanz(seite, ctx?.nr || 0);
       /* allein auf der Tafel: gleich schreiben können (schwarz) */
       if (!ctx?.feld && !window.Bildschirm?.IST_TV) KL.stift?.auto(true);
     },
-    weg() { KL.stift?.auto(false); },
+    weg() { alle.clear(); KL.stift?.auto(false); },
   });
 })();

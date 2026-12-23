@@ -1,0 +1,603 @@
+{
+ "thema": "sachunterricht/muell",
+ "titel": "Gezählt und gewogen: Welchen Pausenmüll sparen wir zuerst?",
+ "kurz": "Die Kinder zählen und wiegen saubere Verpackungen aus der Pause, legen ein Säulenbild auf den Boden und planen einen Klassenversuch zum Vermeiden.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Verpackungsmüll der Klasse untersuchen und eine Maßnahme zur Abfallvermeidung gemeinsam erproben",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode",
+    "selbst"
+   ],
+   "quelle": {
+    "id": "th26-s-9",
+    "t": "verantwortungsbewusst zur Ressourcenschonung im Klassen- und Schulkontext beitragen."
+   }
+  },
+  "kinderziel": "Heute zählen und wiegen wir unseren Pausenmüll und suchen, was wir sparen können.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Verpackungen, Waage und Strichliste in der Gruppe",
+     "mass": "genau",
+     "inhalt": "eine Müllsorte zählen und",
+     "op": "wiegen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Bildschild der Sorte und Zählen in Fünfern",
+     "erw": "mit Gramm je Stück, gerundet aus Gesamtgewicht und Anzahl"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "aus den gezählten Dingen",
+     "mass": "übersichtlich",
+     "inhalt": "ein Säulenbild",
+     "op": "darstellen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Legen und Ausmalen: ein Kästchen für ein Ding",
+     "erw": "mit einem zweiten Säulenbild für das Gewicht (ein Kästchen für 10 g)"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit den Zahlen aus dem Säulenbild",
+     "mass": "in eigenen Worten",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum die häufigste Sorte nicht die schwerste sein muss"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit zwei Dingen in der Hand: eines häufig, eines schwer",
+     "erw": "mit den Werten für Anzahl und Gramm zweier Sorten"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "für die häufigste Sorte",
+     "mass": "mit Blick auf die ganze Klasse",
+     "inhalt": "die Wahl eines Vorschlags zum Vermeiden",
+     "op": "begründen"
+    },
+    "th": [
+     "sach",
+     "selbst",
+     "sozial"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "aus den Ideenkarten mit dem Satz „Das können alle, weil …“",
+     "erw": "mit einem eigenen Vorschlag und einem möglichen Nachteil"
+    },
+    "quelle": {
+     "id": "th26-s-9",
+     "t": "verantwortungsbewusst zur Ressourcenschonung im Klassen- und Schulkontext beitragen."
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Beobachten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt die gesammelten, sauberen Verpackungen auf ein Tuch und wartet.\nFragt: „Das blieb von unserer Pause übrig. Wovon ist am meisten da? Und was wiegt zusammen am meisten?“\nLässt jedes Kind still mit dem Finger auf seinen Tipp zeigen und hält die Schätzungen an der Tafel fest.\nStellt klar: „Wir fragen nicht, von wem etwas ist. Wir untersuchen die Klasse.“\nNennt die Forscherfrage: Welchen Müll können wir am besten vermeiden?",
+    "kinder": "Betrachten den Haufen.\nVermuten: „Die Folien!“ „Die Trinkpäckchen sind schwerer.“\nZeigen auf ihren Tipp.\nWiederholen die Regel.\nLesen die Frage.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tuch, Verpackungen, Tafel"
+     }
+    ],
+    "kommentar": "Zwei Schätzungen, häufig und schwer, legen früh den Unterschied an, der später erklärt wird. Die Regel schützt Kinder davor, wegen ihres Frühstücks angesehen zu werden."
+   },
+   {
+    "phase": "Sortieren",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt fünf Reifen mit Schildern aus: Folien und Tüten; Becher; Trinkpäckchen; Papier und Pappe; Sonstiges.\nGibt jedem Kind ein Ding und sagt: „Lege es in einen Reifen und sage, warum.“\nFragt bei Zweifeln: „Woraus ist das? Was war darin?“\nLiegt noch etwas auf dem Tuch, legen es einige Kinder dazu.\nTeilt fünf Gruppen ein und gibt jeder einen Reifen.",
+    "kinder": "Nehmen je ein Ding.\nLegen es nacheinander ab: „Die Tüte ist dünne Folie.“\nKlären Zweifelsfälle gemeinsam.\nSortieren den Rest ein.\nGehen als Gruppe zu ihrem Reifen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "fünf Reifen oder Seilringe mit Schildern"
+     }
+    ],
+    "kommentar": "Jedes Kind entscheidet einmal selbst. Gleiche Sorten sind die Voraussetzung dafür, dass gezählt und verglichen werden kann."
+   },
+   {
+    "phase": "Zählen, Wiegen, Bauen",
+    "min": 22,
+    "soz": [
+     "ga",
+     "ea"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Erkunden",
+     "Beobachten"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Gibt jeder Gruppe ein Wiegeblatt und legt Kästchenblätter (A5) als Säulenplatz am Boden bereit.\nErklärt: „Jedes Ding bekommt genau ein Blatt. So werden die Säulen vergleichbar.“\nRichtet die Waage ein: leere Schale, auf 0 stellen, dann alle Dinge der Sorte hineinlegen.\nFragt an der Waage: „Was zeigt die Zahl, ein Ding oder alle?“\nRuft eine Gruppe nach der anderen an die Waage, die anderen zählen oder legen.",
+    "kinder": "Lesen Anzahl und Gramm nach und nach ab.\nLegen jedes Ding auf ein eigenes Blatt in ihrer Spalte.\nWiegen und notieren auf dem Schild: Stück und Gramm.\nAntworten: „Alle zusammen.“\nTragen die Werte aller Gruppen in ihr Blatt ein und malen die Kästchen an. Wer fertig ist, ordnet die Sorten nach Gewicht.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Küchenwaage mit Grammanzeige, Kästchenblätter, Kreppband als Grundlinie"
+     },
+     {
+      "typ": "werkz",
+      "ref": "laut",
+      "name": "Lautstärke"
+     }
+    ],
+    "kommentar": "Aus Dingen wird erst ein Bild am Boden, dann eines auf Papier. Diese Zwischenstufe erklärt, was eine Säule bedeutet. Eine Waage reicht, weil die Gruppen nacheinander wiegen und dazwischen zu tun haben.",
+    "auftrag": [
+     "22 Minuten",
+     "Zählt und wiegt eure Sorte, baut die Säule und füllt euer Blatt aus.",
+     "In fünf Gruppen, Blatt jedes Kind für sich",
+     "Bildschild, Zählen in Fünfern, Partnerkind",
+     "Fertig, wenn alle fünf Sorten mit Stück und Gramm im Blatt stehen.",
+     "Vergleiche deine Kästchen mit den Säulen am Boden.",
+     "Säulenbild"
+    ]
+   },
+   {
+    "phase": "Bewegungspause",
+    "min": 4,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [],
+    "lehrer": "Ruft „federleicht“ oder „zentnerschwer“: Die Kinder bewegen sich entsprechend.",
+    "kinder": "Hüpfen leicht oder stapfen schwer am Platz.",
+    "medien": [],
+    "kommentar": "Die Pause lockert nach dem langen Arbeiten und greift das Wiegen auf."
+   },
+   {
+    "phase": "Forschergespräch",
+    "min": 14,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Think-Pair-Share",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Fragt: „Welche Säule ist am höchsten? Welche Sorte ist am schwersten?“\nHält ein Trinkpäckchen und drei Folien hoch: „Drei gegen eins. Was wiegt mehr?“ Legt beides auf die Waage.\nLässt zu zweit erklären: „Warum muss das Häufigste nicht das Schwerste sein?“\nVergleicht mit den Schätzungen vom Anfang.",
+    "kinder": "Lesen aus dem Säulenbild ab.\nVermuten und beobachten die Waage.\nErklären: „Ein Päckchen ist schwerer als eine Folie. Es zählt beides, wie viele und wie schwer jedes ist.“\nSagen, was sie überrascht hat, und schreiben Aufgabe 1 und 2.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Waage, Säulenbild, Blatt"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Die Probe mit drei leichten gegen ein schweres Ding macht den Unterschied anschaulich, bevor er in Worte gefasst wird.",
+    "auftrag": [
+     "14 Minuten",
+     "Lies das Säulenbild und erkläre den Unterschied.",
+     "Zu zweit, dann alle",
+     "Zwei Dinge in der Hand, Waage",
+     "Fertig, wenn Aufgabe 1 und 2 gelöst sind.",
+     "Erkläre es deinem Nachbarkind mit zwei Dingen.",
+     "Auswertung"
+    ]
+   },
+   {
+    "phase": "Vermeiden planen",
+    "min": 20,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Placemat",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Sagt: „Für unsere häufigste Sorte suchen wir einen Ersatz. Die Regel: Alle müssen es schaffen können, auch wenn zu Hause andere einkaufen.“\nVerteilt Placemats und Ideenkarten.\nFragt: „Wer kauft das Frühstück? Was kann ein Kind selbst tun? Was kostet oder spart es?“\nSammelt je Gruppe eine Idee, lässt sie an zwei Fragen prüfen: „Weniger Müll? Können alle mitmachen?“ Stimmt mit Klebepunkten ab.\nSchreibt den Klassenversuch auf ein Plakat: Idee, Dauer eine Woche, Tag des Nachzählens.",
+    "kinder": "Hören die Regel.\nSchreiben jede und jeder eine Idee ins eigene Feld, einigen sich in der Mitte.\nAntworten etwa: „Ich kann die Dose selbst einpacken.“ „Eine Trinkflasche füllt man mit Leitungswasser.“\nStellen vor, prüfen und kleben je einen Punkt.\nTragen den Versuch in Aufgabe 3 und die heutige Stückzahl in Aufgabe 4 ein. Wer fertig ist, malt Aufgabe 5.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Placemats, Ideenkarten, Klebepunkte, Plakat"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Der Vorschlag wird an der Machbarkeit geprüft, damit niemand an einer Regel scheitert, die er nicht beeinflussen kann. Die Kinder entscheiden selbst, dadurch wird aus der Messung eine Handlung.",
+    "auftrag": [
+     "20 Minuten",
+     "Findet und prüft eine Idee zum Vermeiden.",
+     "Vierergruppe, dann Klasse",
+     "Ideenkarten, Satzanfang „Das können alle, weil …“",
+     "Fertig, wenn die Mitte des Placemats eine Idee mit Grund zeigt.",
+     "Prüft: Weniger Müll? Können alle mitmachen?",
+     "Versuchsplan"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Zielscheibe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Zeigt auf das Säulenbild: „Wie muss es in einer Woche aussehen, wenn unser Versuch klappt?“\nFragt: „Ist weniger Stück immer auch weniger Gewicht?“\nZeichnet eine Zielscheibe: „Wie sicher bist du, dass du mitmachen kannst?“ Jedes Kind setzt einen Punkt ohne Namen.\nVerabredet den Termin zum Nachzählen: gleicher Wochentag, gleiche Sorten, gleiche Waage.",
+    "kinder": "Zeigen mit der Hand die erwartete Säulenhöhe.\nAntworten: „Nein, wenn wir leichte Folie durch etwas Schweres ersetzen.“\nKleben ihren Punkt.\nWiederholen die drei Bedingungen für den zweiten Messtag.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Zielscheibe, Kalender"
+     }
+    ],
+    "kommentar": "Die Kinder sagen vorher, woran sie den Erfolg erkennen, und sichern die gleichen Messbedingungen. Die Zielscheibe zeigt Hürden, ohne einzelne bloßzustellen."
+   }
+  ],
+  "material": "Verpackungen: Am Vortag und in der Pause sammelt die Klasse ausgewaschene, trockene Verpackungen in einer Kiste\nReservekiste der Lehrkraft (füllt Lücken): 12 Folien oder Tüten, 5 Becher, 7 Trinkpäckchen (ausgespült, getrocknet), 4 Papiertüten oder kleine Pappschachteln, 3 sonstige Dinge; keine Dosen mit scharfem Rand, kein Glas\n5 Reifen oder Seilringe mit Bildschildern: Folien und Tüten, Becher, Trinkpäckchen, Papier und Pappe, Sonstiges\n1 Küchenwaage mit Grammanzeige, etwa 60 Blätter A5 (Säulenplätze, eins je Ding), Kreppband als Grundlinie, 5 Sortenschilder zum Eintragen von Stück und Gramm\n6 Placemats (A3, für Vierergruppen) und 6 Sätze Ideenkarten: „Brotdose statt Folie“, „Trinkflasche mit Leitungswasser“, „Obst ohne Verpackung“, „Mehrwegbecher mit Deckel“, „unsere eigene Idee“\nJe Kind Blatt „Unsere Müllforschung“, Klebepunkte, Plakat, Zielscheibe, Tuch\nBasis: Bildschilder und Ideenkarten. Erweitert: Rechenkarte „Teilt Gramm durch Stück. Wie viel wiegt etwa eins?“ und ein zweites Kästchenfeld (ein Kästchen für 10 g) im Heft",
+  "notizen": "Didaktischer Schwerpunkt\n– Messen statt raten: Anzahl und Gewicht sagen Verschiedenes. Das Vermeiden steht vor dem Sortieren in Tonnen.\n– Nie danach fragen, wer was mitgebracht hat. Die Familien entscheiden beim Einkauf mit, deshalb sind Vorschläge Angebote und keine Pflicht.\n– Die Reservekiste so packen, dass die Trinkpäckchen zusammen mehr wiegen als die Folien. Vorher wiegen. Für die Probe mit drei gegen eins drei kleine Folien nehmen und vorher ausprobieren, dass das Päckchen schwerer ist.\n– Ist heute die häufigste Sorte auch die schwerste, sagen: „Bei uns passt es heute zusammen. Muss das immer so sein?“ Dann die Probe mit den drei Folien zeigen.\nAblauf an der Waage\n– Schale auf 0, alle Dinge einer Sorte hinein. Kleine Werte auf ganze Gramm ablesen.\n– Wiegt eine Sorte weniger als 5 g, „fast nichts“ notieren.\n– Hat eine Sorte mehr als 12 Dinge, gilt auf dem Blatt ein Kästchen für 2 Dinge, bei mehr als 24 ein Kästchen für 5. Dann gilt das für alle fünf Säulen. Die Säulen am Boden bleiben: ein Ding, ein Blatt.\nAblauf der Gruppen\n– Während eine Gruppe wiegt, legen und zählen die anderen. Jedes Kind zählt einmal nach.\nRechenkarte (Erweitert)\n– „Gramm geteilt durch Stück. Rundet. Beispiel: 60 g und 6 Päckchen, also etwa 10 g je Päckchen.“\n– Zweites Säulenbild: ein Kästchen für 10 g, Werte auf Zehner runden.\nTafelbild\n– Frage: Welchen Müll können wir am besten vermeiden?\n– Wie viele? (Stück) Wie schwer? (Gramm)\n– Unsere Regel: Alle können mitmachen.\nNach einer Woche (etwa 15 Minuten)\n– Am selben Wochentag erneut sammeln, zählen, wiegen; das neue Säulenbild neben das Foto des alten legen und fragen: „Was hat geholfen, was nicht?“\n– Vom ersten Säulenbild ein Foto machen.\nDifferenzierung\n– Basis: sortieren, zählen, Säule legen und ausmalen, Ideenkarte wählen.\n– Erweitert: Gramm je Stück, Säulenbild für das Gewicht, Nachteil des eigenen Vorschlags nennen.\nSicherheit\n– Nur saubere Dinge, keine Glasscherben, keine scharfen Ränder, keine Speisereste. Danach Hände waschen.\n– Allergien beachten: Verpackungen von Nussprodukten aussortieren, wenn ein Kind darauf reagiert.\nWenn die Zeit knapp wird\n– Gramm nur für die zwei auffälligsten Sorten messen; das Säulenbild auf dem Blatt später fertig malen.",
+  "sachanalyse": "Abfallmengen und Vorrang\n– 2024 fielen in Deutschland rund 452 kg Haushaltsabfall je Person an [[ubaah]]\n– Die Reihenfolge lautet vermeiden, wiederverwenden, recyceln, anders verwerten, beseitigen [[bmugsa]]\nVerpackungen vom Frühstück\n– Getränkekartons bestehen aus Karton, Kunststoff und Aluminium, halten kurz und sind aufwendig zu recyceln [[mwt 15]]\n– Einwegflaschen aus Kunststoff werden nur einmal befüllt, ihre Herstellung kostet viel Energie [[mwt 15]]\n– Mehrwegflaschen können häufig wieder befüllt werden, Glas ist besser als Kunststoff [[mwt 15]]\n– Viele Lebensmittel lassen sich mit eigenem Beutel, Netz oder Dose unverpackt kaufen [[mle 6]]\n– Unverpackte Möhren aus der Nähe sind besser fürs Klima [[akl 4]]\nWarum es sich lohnt\n– Plastik wird im Meer kaum abgebaut und zerfällt in immer kleinere Teile, bei einer PET-Flasche dauert das etwa 450 Jahre [[nabmee]]\n– Tiere verfangen sich in Netzresten oder verschlucken Plastikteile [[ubamee]]\n– Manche Fälle sind verzwickt, etwa Plastik um die Biogurke oder unverpackte Gurken, die beschädigt ankommen [[hollerw20 94]]",
+  "lernvoraussetzungen": "Die Kinder können bis 100 zählen, Strichlisten führen und kennen das Gramm als Einheit oder lernen die Anzeige der Waage kurz kennen. Dass Verpackungen Müll werden, wissen sie aus dem Alltag.",
+  "lv": {
+   "vw": [
+    {
+     "t": "eine Strichliste führen und in Fünfern zählen",
+     "kb": "methode",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "Zahlen an einer Waage mit Grammanzeige ablesen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "Verpackungen nach ihrem Material beschreiben",
+     "kb": "sach",
+     "tz": [
+      1,
+      4
+     ]
+    },
+    {
+     "t": "in der Gruppe eine gemeinsame Entscheidung treffen",
+     "kb": "selbst",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Wovon am meisten Stücke da sind, das ist auch am meisten Müll."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Bildschilder und Ideenkarten für sprachliche Entlastung",
+     "art": "diff"
+    },
+    {
+     "t": "Rechenkarte und zweites Säulenbild für starke Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Reservekiste, damit die Stunde unabhängig vom Sammelergebnis gelingt",
+     "art": "material"
+    },
+    {
+     "t": "Nachzähltermin im Wochenplan festhalten",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann mit Verpackungen, Waage und Strichliste in der Gruppe genau eine Müllsorte zählen und wiegen.",
+   "Der Schüler kann aus den gezählten Dingen übersichtlich ein Säulenbild darstellen.",
+   "Der Schüler kann mit den Zahlen aus dem Säulenbild in eigenen Worten erklären, warum die häufigste Sorte nicht die schwerste sein muss.",
+   "Der Schüler kann für die häufigste Sorte mit Blick auf die ganze Klasse die Wahl eines Vorschlags zum Vermeiden begründen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Müllforschung",
+   "s": {
+    "titel": "Unsere Müllforschung",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "zellen": [
+      [
+       "Sorte",
+       "Strichliste",
+       "Stück",
+       "Gramm"
+      ],
+      [
+       "Folien und Tüten",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Becher",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Trinkpäckchen",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Papier und Pappe",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Sonstiges",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 6,
+     "sp": 4,
+     "kopf": true,
+     "zh": 9,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "text": "**Säulenbild:** Male von unten für jedes Ding ein Kästchen an. Bei mehr als 12 Dingen gilt ein Kästchen für 2, bei mehr als 24 ein Kästchen für 5.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "zellen": [
+      [
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Folien",
+       "Becher",
+       "Päckchen",
+       "Papier",
+       "Sonstiges"
+      ]
+     ],
+     "zl": 13,
+     "sp": 5,
+     "kopf": false,
+     "zh": 6,
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "typ": "umbruch"
+    },
+    {
+     "anw": "Am häufigsten ist … Am schwersten ist …",
+     "loesung": "Hängt von eurer Sammlung ab, zum Beispiel: Am häufigsten sind Folien. Am schwersten sind die Trinkpäckchen.",
+     "niveau": 1,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Warum muss das Häufigste nicht das Schwerste sein?",
+     "loesung": "Es kommt darauf an, wie viele es sind und wie schwer jedes Ding ist. Wenige schwere Dinge können mehr wiegen als viele leichte.",
+     "niveau": 2,
+     "z": 5,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Unser Versuch für eine Woche. Das können alle, weil …",
+     "loesung": "Zum Beispiel: Wir bringen eine Dose statt Folie mit. Das können alle, weil fast jeder eine Dose nehmen kann.",
+     "niveau": 2,
+     "z": 5,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Häufigste Sorte heute: … Stück. In einer Woche: … Stück.",
+     "loesung": "Die Zahlen aus eurer Zählung.",
+     "niveau": 1,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Male: So sieht unsere Pause mit weniger Müll aus.",
+     "loesung": "Zum Beispiel eine Brotdose und eine Trinkflasche.",
+     "niveau": 1,
+     "z": 4,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}
