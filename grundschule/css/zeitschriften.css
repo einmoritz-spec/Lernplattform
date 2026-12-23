@@ -44,7 +44,6 @@ html.gs-dunkel .zi,html.gs-dunkel .zp-buehne{--cf:var(--fd);--schrift:#fff;--lei
 .zi-a span{flex:1;min-width:0;overflow-wrap:break-word;hyphens:auto}
 .zi-a small{flex:none;font-size:12.5px;font-weight:700;color:var(--leise);font-variant-numeric:tabular-nums}
 @media (hover:hover){.zi-a:hover span{text-decoration:underline;text-underline-offset:3px}}
-.zi-liste.sucht .zi-a:not(.tr){opacity:.5}
 .zp .zi :focus-visible,.zp-buehne .zb-i :focus-visible{outline-color:currentColor}
 
 /* ---------- Regal ---------- */
@@ -77,15 +76,6 @@ html.gs-dunkel .zi,html.gs-dunkel .zp-buehne{--cf:var(--fd);--schrift:#fff;--lei
 .zs-zeile div>a{display:block;font-size:15.5px;line-height:22px;font-weight:700;text-decoration:none;text-wrap:pretty;overflow-wrap:break-word}
 @media (hover:hover){.zs-zeile:hover div>a{color:var(--akzent)}}
 .zs-zeile .hm-knopf{margin-top:-2px}
-
-/* ---------- Treffer ---------- */
-.ze-sp{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:48px;align-items:start}
-.ze{display:grid;grid-template-columns:96px minmax(0,1fr);gap:20px;margin-bottom:32px}
-.ze h2{margin:0;font-size:17px;line-height:1.25;font-weight:800;text-wrap:balance}
-.ze h2 a{text-decoration:none}
-@media (hover:hover){.ze h2 a:hover{color:var(--akzent)}}
-.ze p{margin:2px 0 10px;font-size:13.5px;line-height:1.35;font-weight:600;color:var(--grau)}
-.ze .zs-zeile{padding:9px 0}
 
 /* ---------- Bühne ---------- */
 .zp-buehne{position:relative;isolation:isolate;padding:14px 0 40px;min-height:calc(100dvh - var(--kopf) - var(--unter));overflow:clip}

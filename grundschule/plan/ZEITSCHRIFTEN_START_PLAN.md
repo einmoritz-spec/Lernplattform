@@ -15,7 +15,7 @@ Rückmeldung zum Zeitstrahl: zu viel Bewegung unter der Maus, große Lücken bei
 ## Ansichten
 - **Handy und Tablet, Fenster bis 1100 px: Bühne** (unverändert). Mit „Desktop-Ansicht“ immer Regal.
 - **Regal „Alle“:** je Zeitschrift eine Reihe, „Alle ansehen“ rechts. **Eine Zeitschrift:** alle Hefte. Nur ein Heft vorhanden: gleich die Heftseite.
-- **Suche oder Klasse:** statt der Cover die passenden Beiträge je Heft, mit Seite, Klasse, Material. Suche über Titel, Untertitel, Hefttitel, Themen; nur wenn dort nichts passt, auch über Kurztexte.
+- **Suche oder Klasse (alle Geräte, auch Handy):** eine Liste statt Heft für Heft. Oben Hefte, deren Titel passt, darunter die Beiträge nach Rubrik (Unterrichtsideen zuerst, je 8, dann „Alle ansehen“) mit festen Spalten: Titel, Kurztext, Zeitschrift, Klasse, Seiten, Material. Reihenfolge: Begriff im Titel, dann über ein Thema, dann im Kurztext; innerhalb das Neueste zuerst. Der Begriff ist farbig; steht er weder in Titel noch Kurztext, steht davor, worüber der Beitrag gefunden wurde. Beiträge erscheinen nie nur deshalb, weil der Hefttitel passt.
 - **Heftseite:** links Titelseite und „Heft öffnen“, rechts der Inhalt in 1–3 Spalten (Rubriken bleiben möglichst zusammen, sonst steht ihr Name noch einmal oben), darunter die Themen und die Nachbarhefte. Jede Zeile: Seite und Klasse, Titel und Kurztext, Material. Aus der Materialangabe steht nur da, was man außer den Dateien braucht.
 - Beitrag → Heft im Leser auf der richtigen Seite. ←/→ nächstes Heft. Zurück/Esc führt an dieselbe Stelle der Übersicht.
 

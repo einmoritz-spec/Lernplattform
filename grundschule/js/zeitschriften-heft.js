@@ -27,7 +27,7 @@
       ${l.length > 1 ? `<div class="hf-w"></div>` : ""}</div>`;
     const teile = gruppen.flatMap(([name, as], g) => as.map(a => {
       const m = noetig(a, h.mat?.[a.seite]);
-      return { g, name: gruppen.length > 1 ? name : "", html: ZSStart.beitrag(h, a, `${a.text ? `<p>${a.text}</p>` : ""}${m ? `<p class="hf-n">${h.mat?.[a.seite] ? "Außerdem nötig" : "Material"}: ${esc(m)}</p>` : ""}`) };
+      return { g, name: gruppen.length > 1 ? name : "", html: ZSStart.beitrag(h, a, `${a.text && a.text.trim() !== a.titel.trim() ? `<p>${a.text}</p>` : ""}${m ? `<p class="hf-n">${h.mat?.[a.seite] ? "Außerdem nötig" : "Material"}: ${esc(m)}</p>` : ""}`) };
     }));
     akt = { el, h, l, teile, i: el.querySelector(".hf-i"), w: el.querySelector(".hf-w") }; inhalt(); nachbarn();
     const p = el.querySelector(".hf-pdf"); if (p) p.onclick = pdf.waehlen;

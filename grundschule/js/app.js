@@ -1726,7 +1726,7 @@ async function zeigeZeitschriften(heftId) {
   kopf(""); 
   if (!Z.hefte.length) { hefteSchloss(); return; }
   const reihen = Object.keys(ZS_KURZ).filter(r => Z.hefte.some(h => h.reihe === r));
-  try { await Promise.all([cssLaden("css/zeitschriften.css"), cssLaden("css/zeitschriften-heft.css"), ladeSkript("js/zeitschriften.js"), ladeSkript("js/zeitschriften-heft.js")]); }
+  try { await Promise.all([cssLaden("css/zeitschriften.css"), cssLaden("css/zeitschriften-heft.css"), cssLaden("css/zeitschriften-suche.css"), ladeSkript("js/zeitschriften.js"), ladeSkript("js/zeitschriften-heft.js"), ladeSkript("js/zeitschriften-suche.js")]); }
   catch { haupt().innerHTML = `<div class="seite leer">Die Zeitschriften konnten nicht geladen werden.</div>`; return; }
   /* Zeitschriften mit nur einem Heft zeigen es gleich */
   const einzige = Z.hefte.filter(x => x.reihe === heftId), h = Z.hefte.find(x => x.id === heftId) || (einzige.length === 1 && !ZSStart.buehne() ? einzige[0] : null);

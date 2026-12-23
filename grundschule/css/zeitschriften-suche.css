@@ -1,0 +1,34 @@
+/* Trefferliste der Zeitschriften (js/zeitschriften-suche.js) */
+.zfu{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:baseline;gap:10px 16px;margin-bottom:38px}
+.zfu-l,.zfu-hefte{grid-column:1/-1}
+.zp mark{background:none;color:var(--akzent)}
+.zs-tr p mark{font-weight:700}
+/* Hefte, deren Titel passt */
+.zfu-hefte{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:16px 24px;padding-top:4px}
+.zfu-hefte a{display:grid;grid-template-columns:62px minmax(0,1fr);gap:14px;align-items:center;text-decoration:none}
+.zfu-hefte b{display:block;font-size:15.5px;line-height:1.28;font-weight:800;text-wrap:balance}
+.zfu-hefte small{display:block;margin-top:3px;font-size:13.5px;line-height:1.35;font-weight:600;color:var(--grau)}
+/* Beiträge: jede Angabe hat in allen Rubriken dieselbe Spalte */
+.zs-tr{display:grid;grid-template-columns:38px minmax(0,1fr) minmax(0,1.45fr) 214px 58px 76px 60px;column-gap:22px;align-items:center;min-height:72px;padding:8px 0;border-top:1px solid var(--linie);cursor:pointer}
+.zfu-c .zc{border-radius:3px}
+.zfu-t{font-size:15.5px;line-height:1.32;font-weight:700;text-decoration:none;text-wrap:pretty;overflow-wrap:break-word}
+.zs-tr p{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;margin:0;font-size:14.5px;line-height:1.42;color:var(--grau)}
+.zs-tr p b{font-weight:700;margin-right:3px}
+.zfu-hefte small span{white-space:nowrap}
+.zfu-h{font-size:13.5px;line-height:1.35;font-weight:700;color:var(--grau);text-decoration:none}
+.zfu-h small{display:block;font-size:13.5px;font-weight:600;font-variant-numeric:tabular-nums}
+.zfu-k,.zfu-s{font-size:13.5px;font-weight:700;color:var(--grau);white-space:nowrap;font-variant-numeric:tabular-nums}
+.zfu-m{text-align:right}
+@media (hover:hover){.zs-tr:hover .zfu-t,.zfu-hefte a:hover b,.zfu-h:hover{color:var(--akzent)}}
+@media (max-width:1240px){
+  .zs-tr{grid-template-columns:42px minmax(0,1fr) 190px 56px 74px 54px;column-gap:18px}
+  .zs-tr p{grid-area:2/2}.zfu-t{grid-area:1/2;align-self:end}.zfu-c,.zfu-h,.zfu-k,.zfu-s,.zfu-m{grid-row:1/3}
+}
+@media (max-width:760px){
+  .zfu{margin-bottom:30px}
+  .zfu-hefte{grid-template-columns:minmax(0,1fr)}
+  .zs-tr{display:grid;grid-template-columns:46px auto auto minmax(0,1fr) auto;gap:4px 10px;align-items:start;padding:14px 0}
+  .zfu-c{grid-area:1/1/5/2;margin-right:4px}.zfu-t{grid-area:1/2/2/5}.zfu-m{grid-area:1/5/3/6;padding-left:4px}
+  .zs-tr p{grid-area:2/2/3/6}.zfu-h{grid-area:3/2/4/6}.zfu-h small{display:inline;margin-left:5px}
+  .zfu-s{grid-area:4/2}.zfu-k{grid-area:4/3}
+}
