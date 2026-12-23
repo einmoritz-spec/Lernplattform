@@ -98,9 +98,9 @@ Mit Fingern am Kniegelenk Kniescheibe, Gelenkspalt und Bewegung spüren; Knie be
 ### Skelett und Knochen
 - das Skelett: alle Knochen zusammen; es trägt den Körper und ist beweglich [[iqsk 1]] {bild: sachunterricht/skelett.svg}
 - der Knochen: lebendig, wird ständig umgebaut und heilt nach einem Bruch; im roten Mark entstehen Blutzellen [[gvske 1]]
-- der Schädel: schützt das Gehirn [[ohne Beleg]]
+- der Schädel
 - die Wirbelsäule: hält den Körper aufrecht und verbindet Kopf, Brustkorb, Becken, Schultern, Arme und Beine [[iqws 1]]
-- die Rippe: schützt Herz und Lunge [[ohne Beleg]]
+- die Rippe
 - der Oberschenkelknochen: der größte Knochen des Körpers [[gvske 1]]
 ### Gelenke
 - das Gelenk: bewegliche Verbindung zwischen Knochen [[iqge 1]]
@@ -119,10 +119,10 @@ Mit Fingern am Kniegelenk Kniescheibe, Gelenkspalt und Bewegung spüren; Knie be
 - der Herzmuskel: Muskel, der ohne unseren Willen arbeitet [[gvmus 1]]
 - die glatten Muskeln: Muskeln, die ohne unseren Willen arbeiten, z. B. im Verdauungstrakt [[gvmus 1]]
 ### Gesund bleiben
-- das Aufwärmen: beim Sport [[ohne Beleg]]
+- das Aufwärmen
 - das Dehnen: Übung für die Muskeln; langsam und ohne Wippen [[bzgahalt 4]]
 - die Sitzhaltung: gut ist sie, wenn die Füße auf dem Boden stehen und die Lehne den Rücken stützt [[bzgahalt 4]]
-- die Schutzkleidung: Helm und Knieschoner [[ohne Beleg]]
+- die Schutzkleidung
 
 ## Bücher und Medien
 - Checker Tobi: Der Knochen-Check

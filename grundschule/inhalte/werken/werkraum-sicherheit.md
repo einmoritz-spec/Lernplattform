@@ -137,8 +137,8 @@ Bei kleineren Unfällen reicht es aus, Grund, Hergang und Art der Verletzungen i
 - die Handhebelschere: Sicherung gegen unbefugtes Benutzen [[swk 41–43]]
 - die Tischbohrmaschine: für Lehrende; auf Maschinentisch verschraubt, mit Bohrfutterschutzklappe und Höhenverstellung [[swk 41–43]]
 - der Industriestaubsauger: dient zur Säuberung der Arbeitsplätze bei Staubabfall [[swk 40]]
-- der Schraubstock: Werkstück einspannen, damit die Hände frei und aus der Schnittrichtung sind [[ohne Beleg]]
-- die Schraubzwinge: Werkstück einspannen, damit die Hände frei und aus der Schnittrichtung sind [[ohne Beleg]]
+- der Schraubstock
+- die Schraubzwinge
 ### Sicher arbeiten
 - die Schutzbrille: wird an der Bohrmaschine getragen [[dguvbo 1]]
 - die Bohrspindel: Bohrspäne nur bei stillstehender Bohrspindel mit einem Staubsauger entfernen [[dguvbo 1]]

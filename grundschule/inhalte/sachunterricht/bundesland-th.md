@@ -89,7 +89,7 @@ Das Unterrichtsmaterial der Gedenkstätte zu Kindern und Jugendlichen im Lager i
 - die Landeshauptstadt: Hauptstadt eines Bundeslandes; in Thüringen ist es Erfurt [[thheu21 1]]
 - der Landkreis: Verwaltungseinheit; Thüringen hat 17 Landkreise [[thheu21 1]]
 - die kreisfreie Stadt: Stadt ohne Landkreis; in Thüringen Erfurt, Gera, Jena, Suhl und Weimar [[thstatk 1]]
-- der Landtag: Parlament des Landes; er sitzt in Erfurt [[ohne Beleg]]
+- der Landtag
 - das Wappen: Zeichen des Landes; in Thüringen ein rot-silbern gestreifter Löwe auf blauem Grund mit acht silbernen Sternen [[thwap 1]]
 - die DDR: Staat, zu dem Thüringen bis 1990 gehörte [[bpbth22 1]]
 ### Landschaft
@@ -103,7 +103,7 @@ Das Unterrichtsmaterial der Gedenkstätte zu Kindern und Jugendlichen im Lager i
 - die Wartburg: Burg bei Eisenach (UNESCO), auf der Luther das Neue Testament übersetzte [[unwar 1]]
 - das Bauhaus: 1919 von Walter Gropius in Weimar gegründet [[bauko 1]]
 - die Gedenkstätte Buchenwald: erinnert bei Weimar an die Verbrechen im Konzentrationslager [[bpbbuch 1]]
-- die Erinnerungskultur: Erinnern an die Vergangenheit; Kinder erleben sie altersgerecht, im Gespräch und mit Begleitung [[ohne Beleg]]
+- die Erinnerungskultur
 
 ## Bücher und Medien
 - Thüringer Landtag: Angebote für Kinder

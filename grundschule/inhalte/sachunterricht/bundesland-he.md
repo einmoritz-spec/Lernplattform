@@ -82,7 +82,7 @@ Kinder vergleichen Hessen mit ihrem Heimatort, Thüringen und Sachsen-Anhalt: Gr
 
 ## Wortschatz
 ### Land und Verwaltung
-- das Bundesland: Teil Deutschlands mit eigener Landesregierung und eigenem Landtag; Hessen liegt in der Mitte Deutschlands [[ohne Beleg]]
+- das Bundesland
 - die Landeshauptstadt: Hauptstadt eines Bundeslandes; in Hessen ist es Wiesbaden [[hlt24 1]]
 - der Landkreis: Verwaltungseinheit; Hessen hat 21 Landkreise [[khp26 1]]
 - die kreisfreie Stadt: Stadt ohne Landkreis; in Hessen Frankfurt, Wiesbaden, Kassel, Darmstadt, Offenbach und seit 2026 Hanau [[khp26 1]]
@@ -90,7 +90,7 @@ Kinder vergleichen Hessen mit ihrem Heimatort, Thüringen und Sachsen-Anhalt: Gr
 - der Landtag: Parlament des Landes; er sitzt in Wiesbaden und wird alle fünf Jahre gewählt [[hlt24 1]]
 - das Wappen: Zeichen des Landes; in Hessen ein silbern-rot gestreifter Löwe auf blauem Grund [[hehoh 1]]
 ### Landschaft
-- das Mittelgebirge: Gebirge, z. B. Rhön, Vogelsberg, Taunus, Spessart, Odenwald, Westerwald, Knüll, Kellerwald [[ohne Beleg]]
+- das Mittelgebirge
 - die Wasserkuppe: höchster Berg Hessens (950 m) in der Rhön [[tihe20 1]]
 - die Rhön: Mittelgebirge in Hessen mit der Wasserkuppe [[tihe20 1]]
 - der Main: Fluss in Hessen [[tihe20 1]]

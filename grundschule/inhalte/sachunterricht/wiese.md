@@ -92,7 +92,7 @@ Mit Kescher über die Wiese streifen (10 Züge), Tiere in Becherlupen betrachten
 - die artenreiche Wiese: Wiese mit Pflanzen wie Flockenblume, Schafgarbe oder Wilde Möhre, auf der Insekten fast das ganze Jahr Nahrung finden [[bfp 15]]
 - die Blatt- und Streuschicht: Stockwerk der Wiese mit Heuschrecken, Käfern, Blattwanzen und Zikaden [[lnvbr 10–11]]
 - die Blütenschicht: Stockwerk der Wiese mit Schmetterlingen, Wildbienen, Schwebfliegen und Käfern [[lnvbr 10–11]]
-- der Löwenzahn: Ein Löwenzahn ist eigentlich viele kleine Blüten in einem Körbchen [[ohne Beleg]]
+- der Löwenzahn
 ### Pflege und Wiesenarten
 - die Mahd: konsequentes, zweimal pro Jahr stattfindendes Mähen, bei dem das Heu entfernt wird [[lkb 78]]
 - ausmagern: Der Boden wird nährstoffärmer gemacht; es kann mehr als 10 Jahre dauern, bis sich die Artenvielfalt merklich erhöht [[lkb 78]]

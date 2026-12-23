@@ -86,7 +86,7 @@ Sachsen-Anhalt gibt es seit **1990** wieder. Zu DDR-Zeiten war es ab 1952 in die
 - das Bundesland: Teil Deutschlands mit eigener Landesregierung und eigenem Landtag; Sachsen-Anhalt gibt es seit 1990 wieder [[ltlsaw 1]]
 - die Landeshauptstadt: Sitz der Landesregierung; in Sachsen-Anhalt ist es Magdeburg [[lsakk 1]]
 - der Landkreis: Verwaltungseinheit; Sachsen-Anhalt hat 11 Landkreise [[lsakk 1]]
-- die Kreisstadt: Hauptort eines Landkreises [[ohne Beleg]]
+- die Kreisstadt
 - die kreisfreie Stadt: Stadt ohne Landkreis; in Sachsen-Anhalt Magdeburg, Halle und Dessau-Roßlau [[lsakk 1]]
 - der Landtag: Parlament des Landes; er sitzt in Magdeburg [[ltlsav 1]]
 - das Landeswappen: Zeichen des Landes, u. a. mit dem preußischen Adler und dem Bären von Anhalt [[ltlsaw 1]]

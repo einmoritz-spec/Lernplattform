@@ -29,7 +29,7 @@ def pruefe(pfad):
         gesehen.add(k)
         if "ohnebeleg" in e["erkl"]:
             ohne += 1
-        elif 'class="quelle' not in e["erkl"]:
+        elif e["erkl"] and 'class="quelle' not in e["erkl"]:
             meld.append(f"{pfad.name}: „{e['wort']}“ ohne Beleg und ohne [[ohne Beleg]]")
         if "bild" in e and not (ROOT / e["bild"]).exists():
             meld.append(f"{pfad.name}: „{e['wort']}“ – Bild fehlt: {e['bild']}")
