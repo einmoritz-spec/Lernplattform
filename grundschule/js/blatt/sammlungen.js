@@ -109,7 +109,7 @@ function mSammlung(id, bereich, bl, mrg) {
 /* ---------- Stationen eines Themas (AB.STATIONEN): eine Zeile, im Pop-up beliebig viele wählen; Nummern laufen automatisch durch ---------- */
 const stFrei = () => AB.bausteinAus?.("stationen") || AB.typBuchAus?.("stationen") || !AB.B.stationen ? [] : AB.STATIONEN || [];
 /* Themen ohne eigene Themen-Bausteine: Name des Bereichs in der Bausteinliste */
-const ST_NAME = { "sachunterricht/luft": "Luft", "sachunterricht/schwimmen-sinken": "Schwimmen und Sinken", "sachunterricht/wasser": "Wasser" };
+const ST_NAME = { "sachunterricht/luft": "Luft", "sachunterricht/magnetismus": "Magnetismus", "sachunterricht/schwimmen-sinken": "Schwimmen und Sinken", "sachunterricht/wasser": "Wasser" };
 function stSammlung(id) {
   const [fach, thema] = id.slice(3).split("/"), l = stFrei().filter(s => s.fach === fach && s.thema === thema).sort((a, b) => a.nr - b.nr), t = (AB.themenBausteine || []).find(x => x.fach === fach && x.thema === thema),
       bereich = t?.themaName || ST_NAME[fach + "/" + thema], gr = [...new Set(l.map(s => s.gruppe || ""))];
