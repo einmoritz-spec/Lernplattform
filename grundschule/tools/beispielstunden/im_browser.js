@@ -59,10 +59,11 @@ window.BSP = (() => {
 
   /* ---------- Prüfung ---------- */
   const blattDoc = x => { const d = ABSpeicher.leer(x.name); Object.assign(d.s, structuredClone(x.s || {})); d.bs = structuredClone(x.bs).map((y, i) => ({ ...y, id: "b" + i })); return d; };
-  async function pruefe(k, b) {
+  async function pruefe(id, b, erste) {
+    const k = b.thema, zweite = /-2$/.test(id);
     const f = [], w = [], svg = [], fest = {}, F = (ok, t) => { if (!ok) f.push(t); }, W = (ok, t) => { if (!ok) w.push(t); };
     await codeLaden(); const t = await thema(k), fach = k.split("/")[0], pl = b.plan || {}, ZW = window.ZielWerkstatt, voll = s => typeof s === "string" && s.trim().length > 0;
-    F(b.thema === k, "thema passt nicht zum Dateinamen"); for (const x of ["titel", "kurz", "klasse", "funktion"]) F(voll(String(b[x] ?? "")), x + " fehlt");
+    F(id === k || id === k + "-2", "thema passt nicht zum Dateinamen"); for (const x of ["titel", "kurz", "klasse", "funktion"]) F(voll(String(b[x] ?? "")), x + " fehlt");
     W((b.kurz || "").length <= 170, "kurz ist länger als 170 Zeichen"); W((b.titel || "").length <= 70, "titel ist länger als 70 Zeichen");
     F(t.klassen.map(String).includes(String(b.klasse)), `klasse ${b.klasse} gehört nicht zum Thema (${t.klassen})`); F([45, 90].includes(b.dauer), "dauer muss 45 oder 90 sein");
     F(["Einführung", "Erarbeitung", "Übung", "Wiederholung"].includes(b.funktion), "funktion ungültig");
@@ -118,7 +119,16 @@ window.BSP = (() => {
     F(lv.kons?.filter(x => x.art === "diff").length >= 2, "lv.kons: mindestens 2 Folgen mit art „diff“"); for (const x of lv.kons || []) F(["diff", "sprache", "material", "methode", "orga"].includes(x.art), `lv.kons: art „${x.art}“ ungültig`);
     F(/Differenzierung/.test(pl.notizen || ""), "notizen: Abschnitt „Differenzierung“ fehlt"); F(voll(pl.material), "material fehlt"); F(voll(pl.lernvoraussetzungen), "lernvoraussetzungen fehlen");
     /* Arbeitsblätter */
-    F((b.blaetter || []).length >= 1, "kein Arbeitsblatt");
+    F(zweite || (b.blaetter || []).length >= 1, "kein Arbeitsblatt");
+    /* Zweite Stunde: anderer Kern, anderer Weg */
+    if (zweite && erste) {
+      const roh = s => String(s || "").replace(/\[\[[^\]]*\]\]/g, "").replace(/[^\p{L}\d ]/gu, "").toLowerCase().trim(), saetze = s => String(s || "").split("\n").filter(x => /^–/.test(x.trim())).map(roh);
+      const A = new Set(saetze(erste.plan.sachanalyse)), gl = saetze(pl.sachanalyse).filter(x => A.has(x)).length; F(gl <= 2, `Sachanalyse: ${gl} Stichpunkte stehen wörtlich schon in der ersten Stunde, höchstens 2`);
+      const ph = new Set(erste.plan.phasen.flatMap(x => [roh(x.lehrer), roh(x.kinder)])); F(!P.some(x => ph.has(roh(x.lehrer)) || ph.has(roh(x.kinder))), "Verlauf: eine Phase ist wörtlich wie in der ersten Stunde");
+      F(roh(b.titel) !== roh(erste.titel), "gleicher Titel wie die erste Stunde"); const zA = new Set(erste.plan.ziele.map(roh)); F(!Z.some(x => zA.has(roh(x))), "ein Teilziel ist wörtlich wie in der ersten Stunde");
+      const ME = l => [...new Set(l.flatMap(x => x.methoden || []))], m1 = ME(erste.plan.phasen), m2 = ME(P); W(m2.filter(x => !m1.includes(x)).length >= 2, "Methoden: weniger als zwei neue gegenüber der ersten Stunde");
+      W((P[0]?.methoden || []).join() !== (erste.plan.phasen[0].methoden || []).join(), "Einstieg mit denselben Methoden wie in der ersten Stunde");
+    }
     for (const x of b.blaetter || []) {
       const n = `Blatt ${x.id}`; F(voll(x.name), n + ": name fehlt"); F(voll(x.s?.titel), n + ": s.titel fehlt"); const d0 = ABSpeicher.leer().s; for (const y of Object.keys(x.s || {})) F(y in d0, `${n}: Einstellung s.${y} gibt es nicht`);
       let ok = true; (x.bs || []).forEach((y, i) => { const B = AB.B[y.typ], m = `${n}, Baustein ${i + 1} (${y.typ})`; if (!B) { ok = false; f.push(m + ": gibt es nicht"); return; } F(!WEG.includes(y.typ) && !SCHWACH[y.typ]?.includes(y.modus), m + ": wird nicht mehr angeboten");

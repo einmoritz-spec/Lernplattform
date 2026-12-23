@@ -14,7 +14,11 @@
 .pb-band i{border-radius:3px;min-width:3px}
 .pb-fuss{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13.5px;font-weight:700;color:var(--grau)}
 .pb-fuss i{font-style:normal}
+#themaBeispiel .pb-raster{grid-template-columns:repeat(auto-fit,minmax(290px,1fr));max-width:1100px}
 #themaBeispiel .pb-karte{max-width:560px}
+.pb-andere{display:inline-flex;flex-direction:column;margin-top:12px;padding-left:12px;border-left:3px solid var(--f);color:var(--tinte);font-weight:700;text-decoration:none}
+.pb-andere small{font-size:13px;color:var(--grau)}
+.pb-andere:hover{color:var(--f)}
 .pb-filter{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0 20px;align-items:center}
 .pb-such{display:flex;align-items:center;gap:8px;flex:1 1 240px;height:40px;padding:0 12px;border-radius:11px;background:var(--karte);border:1.5px solid var(--linie);color:var(--grau)}
 .pb-such input{border:0;background:none;outline:0;flex:1;min-width:0;font:600 15px Nunito,sans-serif;color:var(--tinte)}
@@ -25,7 +29,7 @@
 .pb-ziel{display:inline-flex;align-items:center;gap:9px;margin-top:12px;padding:6px 8px 6px 14px;border-radius:11px;background:color-mix(in srgb,var(--akzent) 9%,var(--karte));font-weight:700;font-size:14.5px}
 .pb-ziel button{border:0;background:none;width:32px;height:32px;display:grid;place-items:center;color:var(--grau);cursor:pointer}
 .pb-kopf{margin:16px 0 14px}
-.pb-kopf>a{font-weight:700;font-size:14.5px;color:var(--f);text-decoration:none}
+.pb-kopf>a:not(.pb-andere){font-weight:700;font-size:14.5px;color:var(--f);text-decoration:none}
 .pb-kopf h1{margin:2px 0 4px;font-size:27px;line-height:1.2;text-wrap:balance}
 .pb-kopf p{margin:0 0 8px;color:var(--grau);font-size:16px;max-width:70ch}
 .pb-an .pb-k{margin-bottom:14px;font-size:15.5px;line-height:1.5}
@@ -56,6 +60,7 @@
 .pb-gross-k svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2}
 .pb-gross-s{max-width:860px;margin:0 auto;display:grid;gap:14px}
 .pl-bsp{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:0 0 14px;padding:10px 12px 10px 16px;border-radius:13px;background:color-mix(in srgb,var(--f) 9%,var(--karte))}
+.pl-bsp+.pl-bsp{margin-top:-6px}
 .pl-bsp span{flex:1 1 220px;display:flex;flex-direction:column;font-weight:800}
 .pl-bsp small{font-weight:600;color:var(--grau);font-size:13.5px}
 .pl-bsp a{color:var(--tinte);font-weight:700;font-size:14.5px}

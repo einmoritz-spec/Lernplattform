@@ -1,4 +1,4 @@
-/* Beispielstunden (daten/beispielstunden/<fach>/<id>.json): Arbeitsmappen erzeugen, prüfen, Arbeitsblätter als Bild ausgeben, Verzeichnis bauen.
+/* Beispielstunden (daten/beispielstunden/<fach>/<id>.json, zweite Stunde <id>-2.json): Arbeitsmappen erzeugen, prüfen, Arbeitsblätter als Bild ausgeben, Verzeichnis bauen.
    Server: im Ordner des Repos  python3 -m http.server 8765      (anderer Ort: Umgebungsvariable BASIS)
    node tools/beispielstunden/werkzeug.js mappen <Ordner> [thema …]     je Thema eine .md mit Sachinfo samt Quellenmarken, Lehrplan, Vorschlägen; dazu bausteine.md
    node tools/beispielstunden/werkzeug.js pruefen <thema …|alle> [--bilder <Ordner>]
@@ -41,7 +41,8 @@ async function teil(liste, bilder, fest, alles) {
     /* Teilziele entstehen immer aus ihren vier Teilen (zieleMeta.teile) */
     const z = await g.evaluate(m => (m || []).map(x => x.teile ? ZielWerkstatt.satz({ form: "k", ...x.teile }) : ""), b.plan?.zieleMeta);
     if (z.length && z.every(Boolean) && JSON.stringify(z) !== JSON.stringify(b.plan.ziele)) { b.plan.ziele = z; fs.writeFileSync(path.join(DATEN, t + ".json"), JSON.stringify(b, null, 1) + "\n"); }
-    const r = await g.evaluate(([t, b]) => BSP.pruefe(t, b), [t, b]).catch(e => ({ f: ["Absturz: " + e.message], w: [], svg: [] }));
+    let erste = null; if (/-2$/.test(t)) try { erste = lies(path.join(DATEN, t.replace(/-2$/, ".json"))); } catch { }
+    const r = await g.evaluate(([t, b, erste]) => BSP.pruefe(t, b, erste), [t, b, erste]).catch(e => ({ f: ["Absturz: " + e.message], w: [], svg: [] }));
     r.f.push(...fehler.map(x => "Seite: " + x)); if (r.f.length) schlecht++;
     if (r.f.length || r.w.length || alles) console.log(`${r.f.length ? "✗" : "✓"} ${t}${r.f.map(x => "\n   FEHLER " + x).join("")}${r.w.map(x => "\n   Hinweis " + x).join("")}`);
     if (fest && !r.f.length) { for (const x of b.blaetter) if (r.fest[x.id]) x.bs = r.fest[x.id]; fs.writeFileSync(path.join(DATEN, t + ".json"), JSON.stringify(b, null, 1) + "\n"); }
@@ -55,7 +56,7 @@ async function teil(liste, bilder, fest, alles) {
 }
 
 function index() {
-  const l = themen().map(t => { const b = lies(path.join(DATEN, t + ".json")); return { thema: t, titel: b.titel, kurz: b.kurz, klasse: String(b.klasse), dauer: b.dauer, phasen: b.plan.phasen.map(x => [x.phase, x.min]), blaetter: (b.blaetter || []).length }; });
+  const l = themen().map(t => { const b = lies(path.join(DATEN, t + ".json")); return { id: t, thema: b.thema, titel: b.titel, kurz: b.kurz, klasse: String(b.klasse), dauer: b.dauer, phasen: b.plan.phasen.map(x => [x.phase, x.min]), blaetter: (b.blaetter || []).length }; });
   fs.writeFileSync(path.join(WURZEL, "daten/beispielstunden.json"), "[\n" + l.map(x => JSON.stringify(x)).join(",\n") + "\n]\n"); console.log(`${l.length} Beispielstunden im Verzeichnis`);
 }
 
