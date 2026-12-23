@@ -482,7 +482,7 @@
       else { H2("Hauptziel"); k.push(p.grobziel ? abs(mitK(p.grobziel, p.grobMeta)) : leer()); }
       const tzl = p.ziele.map((z, i) => [z, zm[i], i]).filter(([z]) => z);
       H2("Teilziele");
-      if (tzl.length) tzl.forEach(([z, m, i]) => { k.push(abs([run(`TZ ${i + 1}: `, { bold: true }), run(mitK(z, m))])); if (m?.diff?.an) { if (m.diff.basis) k.push(punkt([run("Basis: ", { italics: true }), run(m.diff.basis)])); if (m.diff.erw) k.push(punkt([run("Erweitert: ", { italics: true }), run(m.diff.erw)])); } });
+      if (tzl.length) tzl.forEach(([z, m, i]) => { k.push(abs([run(`TZ ${i + 1}: `, { bold: true }), run(mitK(AN(z), m), { roh: true })])); if (m?.diff?.an) { if (m.diff.basis) k.push(punkt([run("Basis: ", { italics: true }), run(m.diff.basis)])); if (m.diff.erw) k.push(punkt([run("Erweitert: ", { italics: true }), run(m.diff.erw)])); } });
       else k.push(leer());
 
       /* 6 Unterrichtsverlauf (Studienseminar: Zeit | Artikulation | Lehrerverhalten / Schülertätigkeit | organisatorisches, Bemerkungen, Medien) */
