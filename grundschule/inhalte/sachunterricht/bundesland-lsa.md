@@ -44,7 +44,7 @@ Sachsen-Anhalt ist vergleichsweise trocken. Besonders wenig regnet es in den Geb
 - **UNESCO-Welterbe:** Quedlinburg, Naumburger Dom, Bauhaus in Dessau, Gartenreich Dessau-Wörlitz, Luthergedenkstätten in Wittenberg und Eisleben [[lsawill 2, 5]]
 - **Himmelsscheibe von Nebra:** rund 3 600 Jahre alt, zeigt die älteste bekannte konkrete Darstellung des Himmels; im Landesmuseum in Halle [[lmhim 1]]
 - Magdeburger Dom und **Straße der Romanik**, eine rund 1200 km lange Route auf den Spuren der ottonischen Kaiser [[lsarom 1]]
-- **Harz:** Rappbode-Talsperre mit langer Hängebrücke [[lsawill 24]]; Hexentanzplatz bei Thale [[lsamal 22]]
+- **Rappbode-Talsperre:** im Harz, mit langer Hängebrücke [[lsawill 24]]; Hexentanzplatz bei Thale [[lsamal 22]]
 
 ### Wirtschaft
 - **Landwirtschaft** spielt eine wichtige Rolle, vor allem wegen der fruchtbaren Böden der Magdeburger Börde. [[lsawill 16]] Ihr Anteil an der Wertschöpfung ist aber klein, er lag schon 1991 nur bei 4 %. Auch die Nahrungsmittelindustrie ist stärker vertreten als in anderen Bundesländern. [[bpblsa 1]]

@@ -31,7 +31,7 @@ Die größten Städte sind Erfurt mit rund 219 000 und Jena mit rund 110 000 Ein
 Der **Thüringer Wald** besteht überwiegend aus Gesteinen des obersten Karbons und des Perms. [[thgeol 2]] Das Thüringer Schiefergebirge ist Teil des **variskischen Gebirges**. [[thgeol 2]] Die Thüringer Mulde, der geologische Bau unter dem Thüringer Becken, besteht weitgehend aus Gesteinen des **Zechsteins** und der **Trias**. [[thgeol 3]] Am Kyffhäuser stehen Sandsteine und Konglomerate aus dem Oberkarbon an. [[thgeol 3]] In den Eiszeiten erreichte das von Norden vordringende Inlandeis Thüringen. [[thgeol 3]]
 
 ### Klima
-Große Teile Mittelthüringens sind regenarm: Im Zentrum des Thüringer Beckens fallen im langjährigen Mittel weniger als 480 mm Niederschlag im Jahr. Der Thüringer Wald ist dagegen niederschlagsreich, mit bis zu 1 200 mm im Jahr. [[rpmit 19]]
+Große Teile Mittelthüringens sind regenarm: Im Zentrum des Thüringer Beckens fallen im langjährigen Mittel weniger als 480 mm Niederschlag im Jahr. Der Thüringer Wald ist dagegen niederschlagsreich, in den Höhenlagen mit durchschnittlich bis zu 1 200 mm im Jahr. [[rpmit 19]]
 
 ### Natur und Kultur
 - **Nationalpark Hainich** (alte Buchenwälder, UNESCO-Weltnaturerbe) [[unmpl 1]] mit Baumkronenpfad [[mvpth 1]]; zum Welterbe zählen ausgewählte Flächen des Nationalparks [[bfnbuche 1]]

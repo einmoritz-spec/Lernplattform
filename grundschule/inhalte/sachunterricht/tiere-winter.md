@@ -5,7 +5,7 @@ klassen: 1, 2
 kurz: Winterschlaf, Winterruhe, Winterstarre und Winteraktivität – wie Tiere den Winter überstehen.
 lehrplan: lsa-s12-tiere, he-s-natur, th26-s-2, th15-s-4, pr-nawi-tb4, pr-nawi-tb5, pr-geo-tb1
 bild: sachunterricht/igel.svg
-buch: hdw 2–21 | wrb 210–211, 217–220, 243, 260, 264–267, 276–279, 283, 286, 289 | gaf 51, 69–70 | dwsmaul 1 | nabuwi 1 | nabueh 1 | nabuigel 1 | nabuente 1 | skwisch 1 | dtblig 306, 307, 308 | spwist 1 | lfuadv 1 | tpw 14 | bfncast 1 | nabubib 1 | nabuwint 1
+buch: hdw 2–21 | wrb 210–211, 217–220, 243, 260, 264–267, 276–279, 283, 286, 289 | gaf 51, 69–70 | dwsmaul 1 | nabuwi 1 | nabueh 1 | nabuigel 1 | nabuente 1 | skwisch 1 | dtblig 306, 307, 308 | spwist 1 | lfuadv 1 | tpw 14 | bfncast 1 | nabubib 1 | nabwb 1
 schlagworte: Winterschlaf, Winterruhe, Winterstarre, winteraktiv, Igel, Siebenschläfer, Haselmaus, Fledermaus, Eichhörnchen, Kobel, Dachs, Fuchs, Feldhase, Weinbergschnecke, Frosch, Eidechse, Zugvögel, Fell, Vorrat
 ---
 ## Sachinfo
@@ -28,7 +28,7 @@ In der kalten Jahreszeit verändern viele Tiere nicht nur ihr Aussehen, sondern 
 
 Der **Biber** wird gelegentlich zur Winterruhe gezählt, er ist aber auch im Winter aktiv. Er frisst sich Winterspeck an und legt in der Nähe seines Baus Äste als Vorrat unter Wasser ab [[bfncast 1]], in der kargen Jahreszeit lebt er von Rinde, Knospen und Zweigen der Laubbäume, und seine Paarungszeit liegt im Winter, von Januar bis März. [[nabubib 1]]
 
-Die Grenze zwischen Bleiben und Wegziehen ist bei Vögeln nicht scharf: **Standvögel** wie der Haussperling bleiben das ganze Jahr, **Strichvögel** wie Meisen und Finken weichen ungünstigem Wetter nur kleinräumig aus, und bei **Teilziehern** wie Amsel und Rotkehlchen zieht nur ein Teil der Tiere fort. [[nabuwint 1]]
+Die Grenze zwischen Bleiben und Wegziehen ist bei Vögeln nicht scharf: **Standvögel** wie der Haussperling bleiben das ganze Jahr, **Strichvögel** wie Meisen und Finken weichen ungünstigem Wetter nur kleinräumig aus, und bei **Teilziehern** wie Amsel und Rotkehlchen zieht nur ein Teil der Tiere fort. [[nabwb 1]]
 
 Hinweis: Die Quelle zählt auch den **Maulwurf** zur Winterruhe und **Fische** zur Winterstarre; beide sind hier nicht aufgeführt. Der Maulwurf sammelt als Vorbereitung auf den Winter Nahrung in Vorratskammern – Regenwürmer, die er durch einen Biss lähmt – und gräbt seine Gänge bei Frost noch tiefer. [[dwsmaul 1]]
 
