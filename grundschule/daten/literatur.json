@@ -29270,5 +29270,65 @@
       "ohneJahr": true
     },
     "web": true
+  },
+  {
+    "id": "dmwerk",
+    "kurz": "Deutsches Museum: Werkstoffe",
+    "titel": "Handreichung Werkstoffe",
+    "autoren": "",
+    "verlag": "Deutsches Museum",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.deutsches-museum.de/assets/Museumsinsel/Programm/Kita/Handreichungen/Handreichung_Werkstoffe.pdf",
+    "apa": {
+      "org": "Deutsches Museum",
+      "url": "https://www.deutsches-museum.de/assets/Museumsinsel/Programm/Kita/Handreichungen/Handreichung_Werkstoffe.pdf",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "skfschmutz",
+    "kurz": "Stiftung Kinder forschen: Vom Schmutz befreit",
+    "titel": "Vom Schmutz befreit",
+    "autoren": "",
+    "verlag": "Stiftung Kinder forschen",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.stiftung-kinder-forschen.de/fileadmin/Ext/Experimente/HdkF_EK_Vom_Schmutz_befreit_Web.pdf",
+    "apa": {
+      "org": "Stiftung Kinder forschen",
+      "url": "https://www.stiftung-kinder-forschen.de/fileadmin/Ext/Experimente/HdkF_EK_Vom_Schmutz_befreit_Web.pdf",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "woolm",
+    "kurz": "Woolmark: Wollfaser",
+    "titel": "Die Wollfaser",
+    "autoren": "",
+    "verlag": "The Woolmark Company",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://dev.woolmark.com/de/fibre",
+    "apa": {
+      "org": "The Woolmark Company",
+      "url": "https://dev.woolmark.com/de/fibre",
+      "ohneJahr": true
+    },
+    "web": true
   }
 ]
