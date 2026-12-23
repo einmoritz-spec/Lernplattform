@@ -3,7 +3,7 @@ titel: Lebensmittel wertschätzen
 bereich: gesellschaft
 klassen: 2, 3, 4
 kurz: Warum so viele Lebensmittel im Müll landen, was in ihnen steckt, mit den Sinnen prüfen statt wegwerfen, Mindesthaltbarkeits- und Verbrauchsdatum, richtig lagern, Resteküche und Initiativen, die Lebensmittel retten.
-lehrplan: lsa-s34-konsum, he-s-gesellschaft, he-s-natur, he-s-beurteilen, th15-s-12, pr-ne, pr-sowi-tb4, pr-nawi-dah4
+lehrplan: lsa-s34-konsum, he-s-gesellschaft, he-s-natur, he-s-beurteilen, th26-s-9, th15-s-12, pr-ne, pr-sowi-tb4, pr-nawi-dah4
 bild: sachunterricht/lebensmittel-wertschaetzen.svg
 buch: zgt 1–13 | mlr 2–8 | laf 23, 75 | lef 15, 29, 45, 47, 51 | spebr 1 | ubaah 1 | ubaver 1 | dwdoerr 1 | dwpoekel 1 | dwkons 1
 schlagworte: Lebensmittelverschwendung, Lebensmittel retten, Lebensmittelabfall, wegwerfen, Reste, Resteküche, Resteverwertung, Mindesthaltbarkeitsdatum, MHD, Verbrauchsdatum, Haltbarkeit, Schimmel, Lagerung, Kühlschrank, Vorratsschrank, Gefrierfach, krummes Gemüse, Foodsharing, Tafel, Retterbox, Mensa, Zu gut für die Tonne, Gelbes Band, Mundraub, Nachernte, reif, Fruchtreife, braune Äpfel, Apfel, Wasser, Ressourcen, Einkaufen

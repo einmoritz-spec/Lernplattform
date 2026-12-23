@@ -4,7 +4,7 @@ bereich: raum
 klassen: 3, 4
 kurz: Landkreise, Städte, Harz, Elbe, Börde und Welterbe in Sachsen-Anhalt.
 laender: lsa
-lehrplan: lsa-s34-bundesland, lsa-s34-region, pr-geo-tb3, pr-geo-tb4, pr-geo-dah4
+lehrplan: lsa-s34-bundesland, lsa-s34-region, th26-s-15, pr-geo-tb3, pr-geo-tb4, pr-geo-dah4
 bild: sachunterricht/bundesland-lsa.svg
 buch: lsakk 1 | lpslsa26 24 | lsagm 1 | nphar 1 | bpbst 1 | lmhim 1 | ltlsaw 1 | lsahoh 1 | ltlsav 1 | lsawein 1 | lsarom 1 | lsawill 2, 5, 6, 8, 12, 14, 16, 20, 22, 24, 28, 30, 32, 38 | lsamal 12–13, 16, 22, 30, 34, 36 | lsakr 1 | lsagesch 1 | lsageb 1 | pwharz 1 | adaerde18 224–225 | schubert18 150 | lsaverf 18, 19, 1, 5, 6, 26, 30, 32, 33 | lsanat 1, 21, 11, 14, 19, 18 | lsaklim 20, 15 | dsland 1 | bpblsa 1 | dsstadt 1 | dsberg 1
 schlagworte: Sachsen-Anhalt, Magdeburg, Halle, Dessau, Wittenberg, Quedlinburg, Harz, Brocken, Elbe, Saale, Bode, Börde, Altmark, Nationalpark Harz, Biosphärenreservat Mittelelbe, Himmelsscheibe von Nebra, Bauhaus, Landkreise

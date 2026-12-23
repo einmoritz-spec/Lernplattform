@@ -3,7 +3,7 @@ titel: Pflanzen am und im Wasser
 bereich: natur
 klassen: 3, 4
 kurz: Von der Erle am Ufer bis zur Alge im tiefen Wasser: Pflanzenzonen, Anpassungen, Giftpflanzen und eingeschleppte Arten an Teich, Bach und Moor.
-lehrplan: lsa-s34-vielfalt, he-s-natur, th15-s-6, pr-nawi-tb4, pr-nawi-tb5, pr-geo-tb2, pr-ls-nawi34
+lehrplan: lsa-s34-vielfalt, he-s-natur, th26-s-4, th15-s-6, pr-nawi-tb4, pr-nawi-tb5, pr-geo-tb2, pr-ls-nawi34
 bild: sachunterricht/gewaesser-tpw/wasserpflanzen/pflanzenzonen-teich.webp
 buch: tpw 15–16, 47, 244–305 | gwf 61 | spwapfl 1 | spschwb 1 | bartgw 1 | bnatsg44 1
 schlagworte: Wasserpflanzen, Ufer, Schilf, Röhricht, Seggen, Seerose, Teichrose, Schwimmblattpflanze, Unterwasserpflanze, Laichkraut, Wasserlinse, Wasserpest, Erle, Weide, Moor, Torfmoos, Quellmoos, Alge, Armleuchteralge, Wasserschierling, Giftpflanze, Springkraut, Kalmus, Brunnenkresse, Pflanzenzonen

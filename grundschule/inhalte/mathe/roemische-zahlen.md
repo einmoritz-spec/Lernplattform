@@ -3,7 +3,7 @@ titel: Römische Zahlen und andere Zahlsysteme
 bereich: zahl
 klassen: 3, 4
 kurz: Zahlen der Römer, Ägypter und das Zweiersystem – Stellenwertsysteme im Vergleich.
-lehrplan: lsa-m34-zahl, he-m-zahl, th10-m-2, kmk-m-zo1
+lehrplan: lsa-m34-zahl, he-m-zahl, th26-m-2, th10-m-2, kmk-m-zo1
 bild: mathe/roemisch.svg
 buch: adfrz 1 | mactaeg 1 | maaaeg 1 | hemmerz 1 | duhvier 1 | csubin 1 | padbenz21 73 | padbue15 106, 108, 107–108 | splromm 1
 schlagworte: römische Zahlen, Abakus, Rechnen auf Linien, Adam Ries, I V X L C D M, ägyptische Zahlen, Binärsystem, Zweiersystem, Stellenwert, Zahlschrift

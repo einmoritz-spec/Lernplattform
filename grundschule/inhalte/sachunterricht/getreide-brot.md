@@ -3,7 +3,7 @@ titel: Getreide und Brot
 bereich: mensch
 klassen: 1, 2, 3, 4
 kurz: Getreidearten, Getreideprodukte, Vollkorn, Haferflocken selbst machen, Brot mit allen Sinnen testen.
-lehrplan: lsa-s12-koerper, lsa-s34-mensch, lsa-s34-konsum, he-s-natur, th15-s-2, th15-s-6, pr-ges, pr-nawi-tb4
+lehrplan: lsa-s12-koerper, lsa-s34-mensch, lsa-s34-konsum, he-s-natur, th26-s-5, th15-s-2, th15-s-6, pr-ges, pr-nawi-tb4
 bild: sachunterricht/getreide-brot.svg
 buch: mgt 2–7 | sas 16–19 | fdk 4, 6 | laf 6, 14–15 | lef 9–13 | dwkleie 1 | dwmehlt 1 | dwgluten 1 | dwtreib 1 | dwhefe 1 | dwhefpi 1 | dwsauert 1 | dwstaerk 1 | iqdarm 1 | dgeempf 1 | iqzoel 1 | iqzoel2 1 | spbrot 1 | dwdenat 1
 schlagworte: Getreide, Weizen, Roggen, Gerste, Hafer, Mais, Reis, Hirse, Dinkel, Vollkorn, Auszugsmehl, Mehltype, Keimling, Mehlkörper, Schale, Brot, Brötchen, Haferflocken, Nudeln, Couscous, Bulgur, Graupen, Müsli, Bäckerei, Mühle

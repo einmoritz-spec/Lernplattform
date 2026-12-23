@@ -3,7 +3,7 @@ titel: Milch und Milchprodukte
 bereich: mensch
 klassen: 1, 2, 3, 4
 kurz: Vielfalt der Milchprodukte, Weg der Milch von der Weide in den Kühlschrank, Quark und Butter selbst machen, Zucker in Milchprodukten, Kakao, Werbung.
-lehrplan: lsa-s12-koerper, lsa-s34-mensch, lsa-s34-konsum, he-s-natur, th15-s-2, pr-ges, pr-nawi-tb4
+lehrplan: lsa-s12-koerper, lsa-s34-mensch, lsa-s34-konsum, he-s-natur, th26-s-5, th15-s-2, pr-ges, pr-nawi-tb4
 bild: sachunterricht/milch.svg
 buch: mfj 4–39 | sas 20–21 | laf 34–35 | lef 42–45 | sepg 1 | dgeempf 1 | iqlakt 1 | ubaklern 1 | iqdurchf 1 | dwkas 1 | dwger 1 | dwlab 1 | spcasein 1
 schlagworte: Milch, Milchprodukte, Joghurt, Quark, Käse, Butter, Buttermilch, Molke, Sahne, Kuh, Molkerei, Frischmilch, H-Milch, ESL-Milch, Rohmilch, pasteurisieren, homogenisieren, Laktose, Milchzucker, Milcheiweiß, Kakao, Schulmilch, Kühlschrank, MHD, Nudging, Werbung

@@ -3,7 +3,7 @@ titel: Fische
 bereich: natur
 klassen: 3, 4
 kurz: Kiemen und Sauerstoff, Fische im Winter, Räuber und Friedfische, Laichen und Wanderfische, Leitfische in Bach, Fluss und See.
-lehrplan: lsa-s34-vielfalt, he-s-natur, th15-s-6, pr-nawi-tb4, pr-nawi-tb5, pr-geo-tb2, pr-ls-nawi34
+lehrplan: lsa-s34-vielfalt, he-s-natur, th26-s-4, th15-s-6, pr-nawi-tb4, pr-nawi-tb5, pr-geo-tb2, pr-ls-nawi34
 bild: sachunterricht/tpw/fische/bachforelle.webp
 buch: tpw 46–48, 130–151, 9, 14, 19–21, 24–26 | gwf 50–59, 64–65, 74–75, 80–81 | spfried 1 | nabufisch 1 | bfnrlfi 1 | ubahydro 1 | nabubitt 1 | dwdsrogn 1 | dwdsmilc 1 | dwdslaic 1 | nabuforel 1
 schlagworte: Fische, Kiemen, Sauerstoff, Forelle, Karpfen, Raubfisch, Friedfisch, Laichen, Winter, Winterstarre, Lachs, Aal, Wanderfische, Fischtreppe, Leitfisch, Fischregion, Hecht, Zander, Barsch, Stichling, Regenbogenforelle, Angeln, feld Wasser

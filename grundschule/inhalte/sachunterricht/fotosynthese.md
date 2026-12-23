@@ -3,7 +3,7 @@ titel: Fotosynthese – wie Pflanzen Nahrung herstellen
 bereich: natur
 klassen: 3, 4
 kurz: Mit Licht, Wasser und Luft stellen grüne Pflanzen Zucker her – und geben dabei Sauerstoff ab.
-lehrplan: lsa-s12-tiere, lsa-s34-vielfalt, th15-s-g2, th15-s-6, he-s-natur
+lehrplan: lsa-s12-tiere, lsa-s34-vielfalt, th15-s-g2, th15-s-6, he-s-natur, th26-s-2
 bild: sachunterricht/fotosynthese-karte.svg
 buch: lkb 21, 33, 53, 62, 83, 132–133 | splkp 1 | spetio 1 | wb 12, 24–25 | wf 82 | schrenk18 96 | spfot 1 | botol 1 | nabuhf 1 | ubastom 14 | ubaforst 1 | dwdksb 7, 8
 schlagworte: Fotosynthese, Photosynthese, Blattgrün, Chlorophyll, Sauerstoff, Kohlenstoffdioxid, Zucker, Traubenzucker, Stärke, Licht, Blatt, Spaltöffnungen, Wasserpest, Pflanzenernährung, Erzeuger

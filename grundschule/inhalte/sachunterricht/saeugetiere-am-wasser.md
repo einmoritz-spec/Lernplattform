@@ -3,7 +3,7 @@ titel: Säugetiere am Wasser
 bereich: natur
 klassen: 3, 4
 kurz: Biber als Baumeister, Fischotter, Bisam und Nutria im Vergleich, Wasserspitzmaus, Wasserfledermaus, Robben und Schweinswal.
-lehrplan: lsa-s34-vielfalt, he-s-natur, th15-s-6, pr-nawi-tb4, pr-nawi-tb5, pr-geo-tb2, pr-ls-nawi34
+lehrplan: lsa-s34-vielfalt, he-s-natur, th26-s-4, th15-s-6, pr-nawi-tb4, pr-nawi-tb5, pr-geo-tb2, pr-ls-nawi34
 bild: sachunterricht/tpw/saeugetiere/biber-b.webp
 buch: tpw 56–63 | gwf 60–61 | rpbwbib 1 | shseeh 1 | spsaeu 1 | nabubib 1 | bfncast 1 | nabuunio 1 | bfnbisam 2–3 | bfnlutra 1 | nabufled 1 | bfnfled 1 | nabuschw 1 | bfnphoc 1 | nprobben 3–4, 11–12, 15–16, 3–6
 schlagworte: Biber, Biberburg, Damm, Kelle, Fischotter, Bisam, Bisamratte, Nutria, Sumpfbiber, Wasserspitzmaus, Wasserfledermaus, Schermaus, Wanderratte, Iltis, Seehund, Kegelrobbe, Schweinswal, Nagetier, eingeschleppte Art, Fell

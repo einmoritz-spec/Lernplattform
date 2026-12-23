@@ -3,7 +3,7 @@ titel: Meer und Küste
 bereich: natur
 klassen: 3, 4
 kurz: Nord- und Ostsee, Watt und Gezeiten, Strand und Düne, Salzwiese, Strandfunde, Tiere und Pflanzen der Küste, Fischerei und Meeresschutz.
-lehrplan: lsa-s34-vielfalt, he-s-natur, th15-s-6, pr-nawi-tb4, pr-nawi-tb5, pr-geo-tb2
+lehrplan: lsa-s34-vielfalt, he-s-natur, th26-s-4, th15-s-6, pr-nawi-tb4, pr-nawi-tb5, pr-geo-tb2
 bild: sachunterricht/meer/kegelrobbe.webp
 buch: tpw 34–45, 52–53 | gwf 6–45 | nlpgez 1 | dsagez 326 | dwdmond 1 | dwdtide 1 | dwdsflut 1 | ubaostz 1 | ubameer 1 | ubatw 8 | dwdseeg 1 | dwdduen 1 | dwdwell 1 | dwdbran 1
 schlagworte: Meer, Nordsee, Ostsee, Küste, Watt, Wattenmeer, Ebbe, Flut, Gezeiten, Tidenhub, Bodden, Förde, Haff, Schäre, Sandbank, Strand, Spülsaum, Strandfunde, Düne, Salzwiese, Priel, Steilküste, Kreideküste, Helgoland, Deich, Küstenschutz, Hering, Kabeljau, Scholle, Robbe, Schweinswal, Qualle, Muschel, Schnecke, Wattwurm, Seepocke, Möwe, Fischerei, Plastikmüll

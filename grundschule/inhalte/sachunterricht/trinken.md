@@ -3,7 +3,7 @@ titel: Trinken – clevere Durstlöscher
 bereich: mensch
 klassen: 1, 2, 3, 4
 kurz: Warum Trinken wichtig ist, Leitungs- und Mineralwasser, Zucker in Getränken, Schorle und Verpackungen.
-lehrplan: lsa-s12-koerper, lsa-s34-mensch, he-s-natur, th15-s-2, pr-ges, pr-ls-ges
+lehrplan: lsa-s12-koerper, lsa-s34-mensch, he-s-natur, th26-s-5, th15-s-2, pr-ges, pr-ls-ges
 bild: sachunterricht/trinken.svg
 buch: cdl 1–2 | mwt 2–7 | sas 10–11 | lef 36–40 | mfj 8, 35 | iqblut 1 | iqnier 1 | iqharn 1 | iqdarm 1 | dgeempf 1 | ubatw 8, 10-11, 20, 21, 45 | ubahahn 1 | iqdehy 1 | iqhirn 1 | iqhypo 1 | dst24 1
 schlagworte: Trinken, Wasser, Leitungswasser, Trinkwasser, Mineralwasser, Kohlensäure, Durst, Durstlöscher, Schorle, Saftschorle, Limonade, Zucker, Zuckerwürfel, Süß-Sauer-Trick, Einweg, Mehrweg, Trinkflasche, Wasserwerk, Grundwasser

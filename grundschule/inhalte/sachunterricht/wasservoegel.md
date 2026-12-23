@@ -3,7 +3,7 @@ titel: Wasservögel
 bereich: natur
 klassen: 2, 3, 4
 kurz: Schwimmen, Gründeln und Tauchen, Schnäbel und Nahrung, Zugvögel und Brüten im Schilf – Vögel an Teich, Fluss und Küste.
-lehrplan: lsa-s12-tiere, lsa-s34-vielfalt, he-s-natur, th15-s-4, th15-s-6, pr-nawi-tb4, pr-nawi-tb5, pr-geo-tb2, pr-ls-nawi34
+lehrplan: lsa-s12-tiere, lsa-s34-vielfalt, he-s-natur, th26-s-4, th15-s-4, th15-s-6, pr-nawi-tb4, pr-nawi-tb5, pr-geo-tb2, pr-ls-nawi34
 bild: sachunterricht/tpw/voegel/eisvogel.webp
 buch: tpw 46–48, 64–119 | gwf 56–57, 62–63, 66–67, 76–77, 86–91 | berwvf 1 | spwasv 1 | nabwb 1 | nabuwund 1 | ubarams 3
 schlagworte: Wasservögel, Ente, Gründeln, Tauchen, Schwan, Gans, Schnabel, Seihen, Zugvogel, Wintergast, Schilf, Nest, Brutröhre, Eisvogel, Reiher, Kormoran, Haubentaucher, Möwe, Watvogel, Vogelschutz, feld Wasser
