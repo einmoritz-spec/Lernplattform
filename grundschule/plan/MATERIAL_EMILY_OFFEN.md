@@ -104,3 +104,11 @@ Genannte Kinderbücher und Texte (als Beispiele auf den Folien):
 - Gedichte: Krüss, J. „Spatzenjanuar“; Morgenstern, C. „Die drei Spatzen“.
 - Zitat Steinhöfel („strecken statt ducken“) – Fundstelle auf der Folie nicht angegeben.
 - Weitere Wegweiser: Lesepreise, AJuM-Datenbank, Stiftung Lesen, „Leseknirps“ (Uni Siegen).
+
+## Stand 23. Dez. 2026 (Etappe 3)
+Aus dem Ordner wurden Ideen neu formuliert eingebaut, kein Text und kein Bild kopiert:
+- **Sachunterricht:** 18 Magnet-Stationen (nur mit Code, wie Luft), stumme Karte, Reihenfolge bei der Vorfahrt, Müllquiz
+- **Mathe und Deutsch:** Bauen nach Beschreibung, Vorlesetext vorbereiten, Gefühle zeigen, Ablaufplan Schreibkonferenz
+- **Klassenleben:** Montagsmaler, Käsekästchen, Punktequiz, Achterbahn, Blitzlicht im Kreis, drei Exit-Tickets, eine Karte für alle Gruppen, Wer darf auf die Insel?
+- **Bausteine:** Exit-Ticket (`js/blatt/bausteine-ticket.js`), Checkliste „Vorlesen“ im Bewertungsbogen
+- **Schon vorhanden, nicht noch einmal eingebaut:** Löslichkeit (Forscherbogen), Aufbau einer Geschichte, Nutztier-Steckbriefe, Straße überqueren

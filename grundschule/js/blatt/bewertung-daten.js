@@ -29,6 +29,30 @@ AB.BEWERTUNG = {
       { b: "Sprechweise", k: [["Lautstärke", 1], ["freies Sprechen", 1], ["Blickkontakt", 1]] },
     ],
   },
+  vorlesen: {
+    name: "Vorlesen", titel: "Vorlesen", unter: "Vorbereiteter Text", ges: "8",
+    ich: [
+      ["Lautstärke", "Ich lese so laut, dass mich alle hören."],
+      ["Deutlichkeit", "Ich spreche klar und verständlich."],
+      ["Tempo", "Ich lese nicht zu schnell und nicht zu langsam."],
+      ["Satzzeichen", "Ich senke beim Punkt die Stimme und hebe sie bei einer Frage."],
+      ["Pausen", "Ich mache Pausen."],
+      ["Wörtliche Rede", "Ich lese die wörtliche Rede so, wie die Figur sprechen würde."],
+      ["Betonung", "Ich betone wichtige Wörter."],
+      ["Blickkontakt", "Ich schaue zwischendurch zu den Zuhörenden."],
+    ],
+    aus: ["liest laut genug", "spricht klar und verständlich", "liest in passendem Tempo", "beachtet die Satzzeichen", "macht sinnvolle Pausen", "gestaltet die wörtliche Rede", "betont wichtige Wörter", "schaut zu den Zuhörenden"],
+    zeilen: [
+      { b: "Lautstärke", k: [["liest laut genug", 1]] },
+      { b: "Deutlichkeit", k: [["spricht klar und verständlich", 1]] },
+      { b: "Tempo", k: [["passendes Tempo", 1]] },
+      { b: "Satzzeichen", k: [["Stimme senken und heben", 1]] },
+      { b: "Pausen", k: [["sinnvolle Pausen", 1]] },
+      { b: "Wörtliche Rede", k: [["passt zur Figur", 1]] },
+      { b: "Betonung", k: [["wichtige Wörter betont", 1]] },
+      { b: "Blickkontakt", k: [["schaut zu den Zuhörenden", 1]] },
+    ],
+  },
   gedicht: {
     name: "Gedicht aufsagen", titel: "Gedicht aufsagen", unter: "Mehrere Gedichte zur Auswahl", ges: "18",
     ich: [
