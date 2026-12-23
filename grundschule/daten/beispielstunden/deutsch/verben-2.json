@@ -1,0 +1,363 @@
+{
+ "thema": "deutsch/verben",
+ "titel": "Nicht einfach gehen! Schleichen, humpeln, huschen",
+ "kurz": "Die Kinder spielen und erraten Gangarten, sagen „du humpelst“ und „wir huschen“ und ersetzen „geht“ durch treffende Verben.",
+ "klasse": "2",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Verben nach der Person verändern und dabei Wortstamm und Endung nutzen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Sprache und Sprachgebrauch untersuchen",
+   "quelle": {
+    "id": "th26-d-einsichten",
+    "t": "Verben konjugieren"
+   }
+  },
+  "grobziel2": "Treffende Verben beim Sprechen nutzen und so den Wortschatz erweitern",
+  "grobMeta2": {
+   "th": [
+    "sach",
+    "sozial"
+   ],
+   "kb": "Sprechen",
+   "quelle": {
+    "id": "kmk-d-su2",
+    "t": "nutzen Wörter, Wendungen und Formulierungsmuster funktional und erweitern ihren Wortschatz"
+   }
+  },
+  "kinderziel": "Heute finden wir genaue Wörter für das Gehen und sagen sie so, dass es zu ich, du und wir passt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Spielen und Raten",
+     "mass": "passend zur Bewegung",
+     "inhalt": "treffende Verben für Gangarten",
+     "op": "verwenden"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "mit den sechs Bildkarten",
+     "erw": "mit den Wortkarten ohne Bild, etwa schlendern und stolzieren"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in Frage und Antwort",
+     "mass": "mit passender Endung",
+     "inhalt": "Personalformen",
+     "op": "bilden"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "die Ich-Form und die Du-Form zur Bildkarte",
+     "erw": "alle Formen, auch du läufst und er läuft"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "auf einer Fußspur",
+     "mass": "richtig",
+     "inhalt": "ein Verb in der Grundform",
+     "op": "aufschreiben"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "ein Wort von der Bildkarte abschreiben",
+     "erw": "ein eigenes oder nachgeschlagenes Wort und eine zweite Spur"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an der Geh-Geschichte",
+     "mass": "mit einer Begründung",
+     "inhalt": "„geht“ durch treffende Verben",
+     "op": "ersetzen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "mit Auswahl aus zwei Bildkarten",
+     "erw": "mit eigenem Wort und Begründung zu einem zweiten möglichen Wort"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Alle gehen, aber wie?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Räumt eine Fläche frei. Sagt: „Geht!“ Alle gehen im Kreis. Ruft nacheinander: „Schleicht! Eilt! Schlendert!“\nStoppt und fragt: „Ihr seid immer gegangen. Was war trotzdem anders?“\nSagt: „Es gibt Wörter, die genau sagen, wie man geht. Heute sammeln wir sie.“",
+    "kinder": "Gehen, schleichen, eilen und schlendern auf der Fläche.\nBeschreiben: „Schleichen ist leise, eilen ist schnell, schlendern ist gemütlich.“\nNennen erste eigene Wörter, zum Beispiel „hüpfen“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "freie Fläche oder Turnhalle"
+     }
+    ],
+    "kommentar": "Der Körper zeigt den Unterschied, den das Wort macht. So erhält jedes neue Verb eine Bedeutung, bevor es geschrieben wird.",
+    "kommentarAp": "Ein kurzes gemeinsames Bewegen ist ein fröhlicher Start, jedes Kind macht mit, ohne allein vorn zu stehen."
+   },
+   {
+    "phase": "Ratespiel: Du humpelst! Ich humple.",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Lernspiel",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Lässt ein Kind eine Karte ziehen und zeigt den Satzrahmen: „Du …!“ und „Ja, ich … .“\nFragt nach dem Raten die Klasse: „Und über das Kind sagen wir?“\nSchreibt an die Tafel: ich humple, du humpelst, er humpelt. Markiert den gleichen Wortstamm humpel in einer Farbe.\nSpielt vier bis fünf Runden. Schreibt dann „ich laufe“ an und fragt: „Wie heißt es bei du?“",
+    "kinder": "Ein Kind bewegt sich still, die anderen rufen: „Du humpelst!“\nDas Kind antwortet: „Ja, ich humple.“ Die Klasse: „Er humpelt“ oder „Sie humpelt“.\nEntdecken: „Vorne bleibt es gleich, hinten ändert sich das Wort.“\nHören: „du läufst“ und finden das ä.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Bildkarten mit sechs Gangarten"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel"
+     }
+    ],
+    "kommentar": "Frage und Antwort erzeugen die drei Formen aus echtem Sprechen. Die Farbe trennt Stamm und Endung sichtbar.",
+    "kommentarAp": "Raten hält alle wach, das spielende Kind entscheidet selbst, wie lange es spielt.",
+    "auftrag": [
+     "Etwa 10 Minuten",
+     "Ratet, wie sich das Kind bewegt, und sagt es in einem Satz.",
+     "Alle im Kreis.",
+     "Satzrahmen „Du …!“ und „Ich …“",
+     "Fertig, wenn fünf Gangarten geraten sind.",
+     "Das spielende Kind nickt und antwortet.",
+     "Karte ziehen, spielen, raten"
+    ]
+   },
+   {
+    "phase": "Zu viert: Ihr huscht, wir huschen",
+    "min": 11,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Rollenspiel",
+     "Lernspiel"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Teilt sechs Gruppen ein und gibt jeder sechs Karten (drei mit Bild, drei nur mit Wort).\nMacht vor: Ein Paar zieht geheim und bewegt sich, das andere ruft „Ihr …!“, die Spielenden antworten „Wir …“.\nSagt: „Die Spielenden gehen nur im Stehplatz oder bis zur Tischecke. Nach jeder Karte wird getauscht.“\nHört zu und fragt: „Wie heißt es für eines von euch? Und für die anderen beiden?“",
+    "kinder": "Paar 1 zieht eine Karte, ohne sie zu zeigen, und spielt.\nPaar 2 rät: „Ihr stampft!“\nPaar 1 bestätigt: „Ja, wir stampfen.“\nTauschen, bis alle sechs Karten gespielt sind. Schnelle sagen zu jeder Karte auch den Satz mit „sie“, zum Beispiel „Sie stampfen.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe 6 Gangart-Karten"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     },
+     {
+      "typ": "werkz",
+      "ref": "laut",
+      "name": "Lautstärke-Anzeige"
+     }
+    ],
+    "kommentar": "Die Mehrzahl entsteht aus echten Gruppen: wir und ihr haben jemanden, den sie meinen. Jedes Verb wird dabei mehrmals gebeugt.",
+    "kommentarAp": "In Paaren spielt niemand allein. Der Wechsel nach jeder Karte sorgt dafür, dass alle raten und spielen.",
+    "auftrag": [
+     "11 Minuten",
+     "Spielt eine Gangart zu zweit und lasst das andere Paar raten.",
+     "In Vierergruppen, zwei gegen zwei.",
+     "Karten mit Bild, Tafel",
+     "Fertig, wenn alle sechs Karten gespielt sind.",
+     "Das spielende Paar prüft den Satz.",
+     "6 Karten"
+    ]
+   },
+   {
+    "phase": "Fußspuren und die Geh-Geschichte",
+    "min": 9,
+    "soz": [
+     "ea",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben",
+     "Textarbeit"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Gibt jedem Kind eine Papier-Fußspur: „Schreibe ein Geh-Wort in der Grundform, so wie es im Wörterbuch steht.“\nLegt zwei Wege auf den Boden oder an die Tafel: „langsam“ und „schnell“.\nLiest die Geschichte mit den fünf „geht“-Sätzen vor (Notizen) und stoppt nach jedem Satz: „Welches Wort passt besser?“ Hält für unsichere Kinder zwei Bildkarten zur Wahl hoch, zum Beispiel bei Satz 4 „humpeln“ und „hüpfen“.",
+    "kinder": "Schreiben ein Verb, zum Beispiel „schleichen“, und legen die Spur auf den passenden Weg.\nBegründen kurz: „Schleichen ist langsam.“\nErsetzen „geht“: „Nuri schleicht, weil das Baby schläft.“\nSchnelle schreiben eine zweite Spur oder suchen im Wörterbuch weitere Wörter.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "24 Fußspuren und 12 Ersatzspuren"
+     },
+     {
+      "typ": "frei",
+      "name": "Klebestreifen"
+     },
+     {
+      "typ": "frei",
+      "name": "Wörterbücher"
+     }
+    ],
+    "kommentar": "Die Grundform auf der Spur ist die Nachschlagform. An der Geschichte zeigt sich, dass ein treffendes Verb mehr erzählt als „geht“.",
+    "kommentarAp": "Jedes Kind liefert ein Stück für das gemeinsame Plakat. Die Geschichte bringt nach dem Schreiben noch einmal Lachen.",
+    "auftrag": [
+     "9 Minuten",
+     "Schreibe ein Geh-Wort auf deine Fußspur und lege sie auf einen Weg.",
+     "Allein, dann alle zusammen.",
+     "Tafel, Bildkarten",
+     "Fertig, wenn deine Spur liegt.",
+     "Schau: Endet das Wort wie im Wörterbuch auf -en oder -n?",
+     "Fußspur, Stift"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl",
+     "ea"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Smileys"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Liest vom Plakat „stolzieren“: „Sag es zu dir, zu mir, zu uns.“\nFragt: „Warum ist „huscht“ besser als „geht“?“\nLässt jedes Kind einen Satz mit einem Geh-Wort seinem Nachbarn sagen.\nLässt mit Smiley zeigen: „Ich finde die richtige Endung für ich und du.“",
+    "kinder": "Sagen: „Du stolzierst, ich stolziere, wir stolzieren.“\nAntworten: „Man sieht gleich, wie es ist: schnell und leise.“\nSprechen: „Die Katze huscht unter das Bett.“\nZeichnen einen Smiley auf die Hand oder in das Heft.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Plakat mit den Fußspuren"
+     }
+    ],
+    "kommentar": "Die Formen am neuen Wort und der Vergleich mit „geht“ fassen beides zusammen, Treffsicherheit und Endung.",
+    "kommentarAp": "Jedes Kind spricht noch einmal zu einem Partner, niemand muss vor allen reden."
+   }
+  ],
+  "material": "Freie Fläche oder Turnhalle\n6 Bildkarten A5 für das Ratespiel; 6 Gruppensätze mit je 6 kleinen Karten (Wörter in den Notizen)\n24 Papier-Fußspuren und 12 Ersatzspuren, Klebestreifen\nPlakat oder Tafel mit den zwei Wegen „langsam“ und „schnell“\nWörterbücher der Klasse (für schnelle Kinder, wenn vorhanden mit „Sag es besser!“)\nJe Kind 1 dicker Stift; Tafel\nWerkzeuge der App: Timer, Lautstärke-Anzeige",
+  "notizen": "Didaktischer Schwerpunkt\n– Ein treffendes Verb zeigt, wie etwas geschieht, und seine Endung zeigt, wer es tut.\n– Fachwörter in der Stunde: Verb, Grundform, Personalform.\n\nBildkarten (Wort groß, darunter kleine Strichzeichnung)\n– schleichen (Figur auf Zehenspitzen), hüpfen (Beine in der Luft), humpeln (ein Bein angewinkelt), stampfen (Fuß mit Staubwolke), trippeln (viele kleine Schritte), stapfen (hohe Knie im Schnee)\n\nWortkarten ohne Bild\n– schlendern (gemütlich spazieren), eilen (schnell, weil es dringend ist), huschen (leise und schnell), stolzieren (mit erhobenem Kopf), bummeln (langsam, stehen bleiben), laufen\n\nGruppenkarten\n– Gruppe 1: schleichen, hüpfen, humpeln, schlendern, eilen, huschen\n– Gruppe 2: stampfen, trippeln, stapfen, stolzieren, bummeln, laufen\n– Gruppen 3 und 5 wie Gruppe 1, Gruppen 4 und 6 wie Gruppe 2\n\nTafelbild\n– ich humple | du humpelst | er, sie, es humpelt\n– wir humpeln | ihr humpelt | sie humpeln\n– ich laufe, du läufst, er läuft\n\nText zum Vorlesen: Die Geh-Geschichte\n– 1. Am Morgen geht Nuri ganz leise aus dem Zimmer, weil das Baby schläft. (schleicht)\n– 2. Dann geht er ganz schnell zum Bus, denn er ist spät dran. (eilt)\n– 3. Nach der Schule geht er gemütlich nach Hause und guckt in jedes Fenster. (bummelt, schlendert)\n– 4. Mit einem Stein im Schuh geht er nur noch langsam und schief. (humpelt)\n– 5. Vor einer Pfütze nimmt er Anlauf und geht mit beiden Füßen hinein. (hüpft, springt)\n\nLösungen Fußspuren\n– langsam: schleichen, schlendern, bummeln, humpeln, stapfen\n– schnell: eilen, huschen, laufen\n– strittig sind hüpfen, stampfen, trippeln, stolzieren: in die Mitte legen und begründen lassen.\n– Endung: ich humple oder ich humpele, beides ist richtig.\n\nDifferenzierung\n– Basis: Bildkarten, spielen und sprechen die Ich-Form, Fußspur mit einem Wort der Bildkarte.\n– Erweitert: Wortkarten, du- und er-Form mit Umlaut (du läufst, er läuft), ordnen nach langsam und schnell, zweite Spur.\n– In der Vierergruppe bilden ein Basis-Kind und ein erweitertes Kind je ein Paar.\n– Kinder, die schlecht gehen oder sitzen, spielen mit Fingern auf dem Tisch oder mit dem Oberkörper und raten.\n– Sprache: jedes Wort zuerst vormachen, dann nennen.\n\nWenn die Zeit knapp wird\n– Nur vier Karten je Gruppe.\n– Von der Geschichte nur die Sätze 1, 2 und 4.\n\nSicherheit\n– Stühle unter die Tische, Taschen wegräumen, Hausschuhe mit fester Sohle oder Turnschuhe.\n– „eilen“ und „laufen“ nur auf der Stelle.",
+  "sachanalyse": "Verben für das, was geschieht\n– Verben drücken aus, was jemand tut, was geschieht oder in welchem Zustand etwas ist [[gsg 35]]\n– Treffendere Wörter für gehen sind etwa bummeln, eilen, humpeln, huschen, schleichen und schlendern [[gwb 208, 210, 213]]\nFormen und Personen\n– Ein Verb hat mindestens Wortstamm und Endung, etwa sing-en oder bastel-n, und steht im Wörterbuch in der Grundform [[gsg 35]]\n– Die Form ändert sich danach, wer etwas tut, das heißt Konjugation [[gsg 35]]\n– Unterschieden werden 1., 2. und 3. Person in Einzahl und Mehrzahl: man spricht von sich, redet jemanden an oder spricht über andere [[gsg 36]]\n– Person meint in der Grammatik auch Tiere und Gegenstände [[gsg 36]]\nPräsens\n– Regelmäßige Verben haben die Endungen -e, -st, -t, -en, -t, -en [[gsg 42]]\n– Manche Verben verändern sich stark, zum Beispiel laufen: du läufst [[gsg 42]]",
+  "lernvoraussetzungen": "Die Kinder benennen Tätigkeiten mit Verben und kennen den Begriff Tunwort oder Verb. Sie sprechen in ganzen Sätzen mit ich und du. Kurze Spielregeln in Vierergruppen können sie befolgen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Verben als Wörter für Tätigkeiten erkennen",
+     "kb": "sach",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "einfache Sätze mit ich, du und wir sprechen",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "sich in der Gruppe abwechseln",
+     "kb": "selbst",
+     "tz": [
+      1,
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Die Personalform passt nicht zur Person, etwa „du spielt“."
+    },
+    {
+     "t": "Jedes Gehen kann man einfach „gehen“ nennen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Bildkarten für die Basis-Kinder, Wortkarten für sichere",
+     "art": "diff"
+    },
+    {
+     "t": "Streitwörter in die Mitte zwischen langsam und schnell legen",
+     "art": "diff"
+    },
+    {
+     "t": "Jedes Wort vormachen",
+     "art": "sprache"
+    },
+    {
+     "t": "Fläche vorher freiräumen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können beim Spielen und Raten passend zur Bewegung treffende Verben für Gangarten verwenden.",
+   "Die Schülerinnen und Schüler können in Frage und Antwort mit passender Endung Personalformen bilden.",
+   "Die Schülerinnen und Schüler können auf einer Fußspur richtig ein Verb in der Grundform aufschreiben.",
+   "Die Schülerinnen und Schüler können an der Geh-Geschichte mit einer Begründung „geht“ durch treffende Verben ersetzen."
+  ]
+ },
+ "blaetter": []
+}

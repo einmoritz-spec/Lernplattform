@@ -1,0 +1,292 @@
+{
+ "thema": "sachunterricht/teich-see",
+ "titel": "Der Hecht ist weg. Warum wird plötzlich der See grün?",
+ "kurz": "Die Kinder knüpfen ein Nahrungsnetz aus Schnüren, nehmen den Hecht heraus und legen Schritt für Schritt die Folgen im See.",
+ "klasse": "3",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Beziehungen zwischen Lebewesen im Lebensraum Gewässer an den Folgen eines fehlenden Räubers beschreiben",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th15-s-6",
+    "t": "Beziehungen zwischen Lebewesen im Lebensraum Gewässer beschreiben"
+   }
+  },
+  "kinderziel": "Heute finden wir heraus, was im See passiert, wenn ein Tier fehlt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit den Rollenkarten im Netzspiel",
+     "mass": "in der richtigen Richtung",
+     "inhalt": "vier Lebewesen des Sees zu einer Nahrungskette",
+     "op": "verbinden"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit einer Kette aus vier Bildkarten und dem Satz „… wird gefressen von …“",
+     "erw": "mit zwei Ketten, die sich beim Rotauge verzweigen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Folge- und „darum“-Karten in der Gruppe",
+     "mass": "Schritt für Schritt",
+     "inhalt": "die Folgen fehlender Hechte",
+     "op": "ordnen"
+    },
+    "th": [
+     "sach",
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit drei Folgekarten und den Zeichen „mehr“ und „weniger“",
+     "erw": "mit allen Folgekarten bis zum Sauerstoff"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an der gelegten Folgekette",
+     "mass": "mit zwei Zwischenschritten",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum ohne Hechte die Algen wuchern können"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit den Satzanfängen „Zuerst …, dann …“",
+     "erw": "mit dem Vergleich zu einem See mit zu vielen Nährstoffen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Erzählen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [],
+    "lehrer": "Erzählt die Geschichte vom Angelsee (Notizen) und legt ein blaues und ein grünes Tuch nebeneinander.\nFragt: „Was hat der Hecht mit der Farbe des Wassers zu tun?“\nSammelt Vermutungen und schreibt die Forscherfrage an.",
+    "kinder": "Hören zu.\nVermuten: „Der Hecht hat das Grüne gefressen“, „Gar nichts.“\nLesen die Forscherfrage.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "blaues und grünes Tuch, Tafel"
+     }
+    ],
+    "kommentar": "Der Widerspruch, dass ein Raubfisch die Farbe des Wassers beeinflussen soll, trägt die Stunde. Die Vermutungen werden am Ende geprüft."
+   },
+   {
+    "phase": "Das Netz knüpfen",
+    "min": 13,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Rollenspiel",
+     "Vormachen"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Verteilt die 24 Rollenkärtchen und lässt jedes Kind seinen Satz „Ich fresse …“ vorlesen (je Rolle einmal).\nMacht vor: Die Schnur geht von der Beute zum Fresser. „Jede Schnur heißt: wird gefressen von.“\nRuft nacheinander auf und verteilt die 20 Schnüre: Algen zu Wasserflöhen, Wasserflöhe zu Rotaugen, Rotaugen zu Hechten, zwei Rotaugen auch zum Fischadler.\nZeigt auf die Bakterien am Rand: „Sie bauen ab, was abgestorben ist, und brauchen dabei Sauerstoff.“\nFragt: „Verfolgt mit dem Finger: Wer hängt über die Schnüre mit dem Hecht zusammen?“",
+    "kinder": "Lesen Karte und Satz.\nNennen die Richtung: „Die Alge wird vom Wasserfloh gefressen.“\nNehmen ihre Schnurenden und halten sie straff.\nHören zu und merken sich die Bakterien.\nZeigen: „Rotaugen, Fischadler, Wasserflöhe und sogar die Algen.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "24 Rollenkärtchen, 20 Schnüre zu je 2 m"
+     }
+    ],
+    "kommentar": "Kurze Schnüre für jede Beziehung bleiben übersichtlicher als ein Knäuel. Die Kinder spüren, dass auch Lebewesen verbunden sind, die einander nicht fressen."
+   },
+   {
+    "phase": "Der Hecht ist weg",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Beobachten"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Sagt: „Die Hechte sind weg.“ Beide lassen ihre Schnüre fallen und setzen sich.\nFragt: „Wer merkt es zuerst? Werden die Rotaugen mehr oder weniger? Warum?“\nVereinbart: mehr heißt aufstehen und strecken, weniger heißt in die Hocke. Geht Glied für Glied weiter: Rotaugen, Wasserflöhe, Algen.\nFragt: „Irgendwann sterben die vielen Algen ab. Wer bekommt jetzt viel zu tun? Was wird dann knapp?“",
+    "kinder": "Spüren die lockeren Schnüre.\nSagen: „Mehr, weil niemand sie mehr jagt wie vorher.“\nRotaugen strecken sich, Wasserflöhe hocken, Algen strecken sich.\nBakterien strecken sich. Antworten: „Der Sauerstoff wird knapp.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "das gespannte Netz"
+     }
+    ],
+    "kommentar": "Die Folgen werden einzeln und in fester Reihenfolge durchgespielt. So entsteht eine Kette von Ursachen statt der Kurzformel „ohne Hecht alles kaputt“."
+   },
+   {
+    "phase": "Folgen legen",
+    "min": 9,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     1,
+     2,
+     3
+    ],
+    "lehrer": "Sammelt die Schnüre ein und verteilt je Gruppe den Kartensatz.\nSagt: „Legt, was nacheinander passiert. Dazwischen liegt jedes Mal eine ‚darum‘-Karte.“\nGibt Basisgruppen die vier Bildkarten und drei Folgekarten, starken Gruppen den Umschlag „Dünger“.\nFragt: „Erzählt eure Reihe von vorn. Wo fehlt ein Zwischenschritt?“",
+    "kinder": "Legen zuerst die Nahrungskette, dann die Folgen darunter.\nOrdnen: Hechte weg, darum viele Rotaugen, darum wenige Wasserflöhe, darum viele Algen, darum wenig Sauerstoff.\nBasis legt die Kette und drei Folgen mit „mehr“ und „weniger“. Erweiterte legen eine zweite Reihe zu Nährstoffen und vergleichen.\nErzählen reihum, jedes Kind einen Schritt, und kontrollieren mit der Nachbargruppe.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe Bildkarten, Folgekarten, „darum“-Karten"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die „darum“-Karten unterscheiden Ursache und Folge vom Fressen. Das beugt der Verwechslung der Pfeilrichtungen vor.",
+    "auftrag": [
+     "9 Minuten",
+     "Legt die Nahrungskette und darunter die Folgen.",
+     "In der Vierergruppe",
+     "Satzanfänge „Zuerst …, dann …“ an der Tafel",
+     "Fertig, wenn jedes Kind einen Schritt erzählt hat.",
+     "Vergleicht mit der Nachbargruppe.",
+     "Folgekette"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl",
+     "ea"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Hefteintrag",
+     "Smileys"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Fragt: „Stimmt eure Vermutung vom Anfang?“ und legt die Folgekette groß aus.\nLässt ins Heft schreiben: „Ohne Hechte können die Algen wuchern, weil …“\nSagt: „Im echten See gibt es noch mehr Räuber, zum Beispiel Zander und Wels. Unser Modell ist vereinfacht.“\nLässt Smileys zeigen: „Ich kann zwei Schritte dazwischen nennen.“",
+    "kinder": "Vergleichen: „Der Hecht hat das Grüne nicht gefressen, er jagt die Rotaugen.“\nSchreiben mit zwei Zwischenschritten.\nÜberlegen: „Dann fressen die anderen Räuber auch Rotaugen.“\nZeigen ihren Smiley.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "große Folgekarten, Hefte, Smileys"
+     }
+    ],
+    "kommentar": "Der Satz sichert die Ursachenkette für jedes Kind. Der Hinweis auf weitere Räuber hält das Modell ehrlich.",
+    "auftrag": [
+     "4 Minuten",
+     "Schreibe den Satz mit „weil“ zu Ende.",
+     "Allein",
+     "Große Folgekette am Boden",
+     "Fertig, wenn zwei Zwischenschritte genannt sind.",
+     "Zeige mit dem Finger auf die passenden Karten.",
+     "Ein Erklärsatz im Heft"
+    ]
+   }
+  ],
+  "material": "24 Rollenkärtchen zum Umhängen: 8 Alge, 6 Wasserfloh, 4 Rotauge, 2 Hecht, 1 Fischadler, 3 Bakterien\nAufschriften: Alge „Ich fresse niemanden. Ich wachse mit Licht und Nährstoffen.“, Wasserfloh „Ich fresse Algen.“, Rotauge „Ich fresse Wasserflöhe.“, Hecht „Ich fresse Rotaugen.“, Fischadler „Ich fresse Fische wie das Rotauge.“, Bakterien „Ich baue Abgestorbenes ab und verbrauche dabei Sauerstoff.“\n20 Schnüre, je etwa 2 m (8 Alge zu Wasserfloh, 6 Wasserfloh zu Rotauge, 4 Rotauge zu Hecht, 2 Rotauge zu Fischadler)\nJe Gruppe (6): Bildkarten Alge, Wasserfloh, Rotauge, Hecht (einfache Zeichnungen), 3 Kärtchen „wird gefressen von“; starke Gruppen zusätzlich 1 Bildkarte Fischadler und 1 weiteres Kärtchen „wird gefressen von“\nFolgekarten je Gruppe: „Die Hechte sind weg.“, „Es gibt viele Rotaugen.“, „Es gibt wenige Wasserflöhe.“, „Die Algen wuchern.“, „Bakterien bauen abgestorbene Algen ab.“, „Der Sauerstoff wird knapp.“, 5 Karten „darum“\nBasis: „Die Hechte sind weg.“ und drei Folgen bis „Die Algen wuchern.“, 3 „darum“-Karten, dazu 2 Zeichen „mehr“ und 1 Zeichen „weniger“ zum Danebenlegen\nUmschlag „Dünger“ für starke Gruppen: „Vom Feld kommen zu viele Nährstoffe in den See.“, „Die Algen wuchern.“, „Die Algen sterben ab.“, „Bakterien bauen abgestorbene Algen ab.“, „Der Sauerstoff wird knapp.“, „Fische sterben.“ und 5 Karten „darum“ (die Reihenfolge finden die Kinder selbst)\nBlaues und grünes Tuch, große Folgekarten, Hefte, Smileys, Timer",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine Störung an einem Ende der Kette wirkt bis zum anderen. Die Pflanzengürtel und der Jahreslauf sind nicht Thema.\n– Zwei Arten von Pfeilen nicht mischen: „wird gefressen von“ (Nahrung) und „darum“ (Folge).\nText zum Erzählen\n– „Am Waldsee hat Frau Demir jahrelang geangelt. Das Wasser war klar. Dann wurden in einem Sommer fast alle Hechte herausgefischt. Ein Jahr später steht sie wieder am Ufer und ruft: Warum ist der See so grün?“\n– Die Geschichte ist erfunden.\nAufbau des Netzes\n– Algen und Wasserflöhe stehen nebeneinander, gegenüber die Rotaugen, dahinter Hechte und Adler; Bakterien außen. Wer mehrere Schnüre hat, verteilt sie auf beide Hände.\n– Bei weniger Kindern zuerst Algen und Wasserflöhe verringern, bei mehr eine Alge und ein Bakterium dazu.\nErwartete Folgen\n– Ohne Hechte vermehren sich die Rotaugen, sie fressen die Wasserflöhe weg, die Algen können wuchern, Sauerstoff wird knapp.\n– Was beim Fischadler passiert, bleibt eine offene Vermutung.\n– Vergleich Dünger: Die Störung beginnt unten bei den Algen, am Ende fehlt ebenfalls Sauerstoff.\nDifferenzierung\n– Basis: Rolle Alge oder Wasserfloh mit kurzem Satz, legt vier Bildkarten und drei Folgen mit „mehr“ und „weniger“.\n– Erweitert: Rolle Rotauge mit mehreren Schnüren, ganze Folgekette, Umschlag „Dünger“ und Vergleich.\n– Alle schreiben den Erklärsatz, Basis darf die Folgekarten abschreiben.\nWenn die Zeit knapp wird\n– Das Netz nur mit 12 Schnüren spannen, die anderen Kinder beobachten und melden, wer betroffen ist.\n– Der Dünger-Umschlag entfällt, der Satz mit „weil“ wird mündlich gesagt.",
+  "sachanalyse": "Nahrungsbeziehungen\n– Planktonalgen und das Zooplankton, das sie frisst, stehen am Anfang der Nahrungsketten im See [[tpw 14–15]]\n– Zum Zooplankton gehören Kleinkrebse wie Wasserflöhe [[tpw 14–15]]\n– Rotauge und Brachse fressen Zooplankton, Würmer und Insektenlarven und sind Beute von Hecht, Zander, Wels und Fischadler [[gwf 83]]\nFolgen von Störungen\n– Fehlen die Räuber, vermehren sich die Kleinfische stark und fressen die Wasserflöhe weg, Algen können wuchern, Sauerstoff wird knapp [[gwf 83]]\n– Zu viele Nährstoffe lassen Pflanzen stark wachsen, oft als Algenblüte sichtbar [[tpw 10]]\n– Abgestorbene Pflanzen bauen Bakterien und Pilze unter starkem Sauerstoffverbrauch ab, im Extremfall sterben Fische [[tpw 10]]\n– Stehende Gewässer halten Nährstoffe zurück [[tpw 10]]",
+  "lernvoraussetzungen": "Die Kinder können einfache Sätze lesen und wissen, dass Tiere unterschiedliche Nahrung fressen. Sie können im Kreis Regeln für ein gemeinsames Spiel einhalten.",
+  "lv": {
+   "vw": [
+    {
+     "t": "eine Nahrungsbeziehung in einem Satz sagen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "Karten in eine Reihenfolge bringen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "im Kreis warten und genau zuhören",
+     "kb": "selbst",
+     "tz": [
+      2,
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Wenn ein Raubfisch fehlt, haben alle anderen Tiere nur Vorteile."
+    },
+    {
+     "t": "Der Hecht hat mit Algen nichts zu tun, weil er sie nicht frisst."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Kurze Folgekette mit mehr und weniger für die Basis",
+     "art": "diff"
+    },
+    {
+     "t": "Zweite Störung mit Düngerkarten für Starke",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter wuchern, Sauerstoff, Bakterien erklären",
+     "art": "sprache"
+    },
+    {
+     "t": "Schnüre schneiden und Karten vorher sortieren",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann mit den Rollenkarten im Netzspiel in der richtigen Richtung vier Lebewesen des Sees zu einer Nahrungskette verbinden.",
+   "Der Schüler kann mit Folge- und „darum“-Karten in der Gruppe Schritt für Schritt die Folgen fehlender Hechte ordnen.",
+   "Der Schüler kann an der gelegten Folgekette mit zwei Zwischenschritten erklären, warum ohne Hechte die Algen wuchern können."
+  ]
+ },
+ "blaetter": []
+}

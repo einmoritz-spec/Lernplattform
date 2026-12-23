@@ -1,0 +1,305 @@
+{
+ "thema": "mathe/einspluseins",
+ "titel": "Wie viele mehr? Wenn Minus gar nichts wegnimmt",
+ "kurz": "Die Kinder bilden Paare, vergleichen Würfeltürme und klären, warum zum Unterschied eine Minus- und eine Ergänzungsaufgabe passen.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Den Unterschied zweier Mengen durch Paarbilden bestimmen und dazu passende Minus- und Ergänzungsaufgaben nutzen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Zahl und Operation",
+   "quelle": {
+    "id": "th26-m-3",
+    "t": "in dynamischen und statischen Situationen (z. B. Hinzufügen, Vereinigen, Vergleichen, Wegnehmen, Vervielfachen und Teilen) die Grundrechenoperationen erkennen und anwenden"
+   }
+  },
+  "amk": [
+   "Mathematisch darstellen",
+   "Mathematisch kommunizieren"
+  ],
+  "kinderziel": "Heute finden wir heraus, wie viele mehr es sind.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "durch Paarbilden mit Kindern und Würfeln",
+     "mass": "richtig",
+     "inhalt": "den Unterschied zweier Mengen",
+     "op": "bestimmen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mit mathematischen Objekten und Werkzeugen arbeiten"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit Türmen bis 10 und einer Wäscheklammer als Markierung",
+     "erw": "mit Türmen bis 20 aus den Rätselkarten"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an zwei nebeneinander stehenden Würfeltürmen",
+     "mass": "in einem vollständigen Satz",
+     "inhalt": "den Unterschied",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit der Satzkarte „… sind … mehr als …“",
+     "erw": "auch umgekehrt mit „… sind … weniger als …“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "zu zwei selbst gebauten Türmen",
+     "mass": "passend",
+     "inhalt": "eine Minusaufgabe",
+     "op": "notieren"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit gefärbten Kästchen im Heft und der Minusaufgabe darunter",
+     "erw": "mit Minus- und Ergänzungsaufgabe zu jedem Turmpaar"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an zwei Magnetreihen",
+     "mass": "nachvollziehbar",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum 9 − 6 = 3 passt, obwohl niemand weggeht"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "indem er die Paare und den Rest mit dem Finger zeigt",
+     "erw": "mit einem Satz zu beiden Aufgaben 9 − 6 = 3 und 6 + 3 = 9"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 11,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Lernspiel",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Bindet 9 Kindern ein rotes und 6 Kindern ein blaues Band um, sie stellen sich durcheinander in die Mitte. Die übrigen 9 sind Ratekinder. Fragt: „Welche Farbe hat mehr Kinder? Und wie viele mehr?“\nSammelt Tipps und fragt: „Wie sehen wir es sicher, ohne zu raten?“\nLässt den Vorschlag mit den Paaren ausprobieren: je ein rotes und ein blaues Kind geben sich die Hand.\nFragt: „Wer hat keinen Partner? Was sagt uns das?“\nSpielt eine zweite Runde: die 9 Ratekinder und 2 weitere tragen Blau (11), 7 Kinder Rot.\nSchreibt an: „9 sind 3 mehr als 6.“",
+    "kinder": "Raten, zum Beispiel „Rot, vielleicht 2 mehr“.\nSchlagen vor zu zählen, sich aufzustellen oder Paare zu bilden.\nBilden Paare, 3 rote Kinder bleiben allein: „Rot hat 3 mehr.“\nSagen in der zweiten Runde erst ihren Tipp, bilden dann Paare: „Blau hat 4 mehr.“\nLesen den Satz mit.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Bänder oder Tücher: 9 rot, 11 blau"
+     }
+    ],
+    "kommentar": "Beim Paarbilden wird sichtbar, was „mehr“ meint: die, die ohne Partner bleiben. Niemand geht weg, die Menge wird nur verglichen. Nach zwei Runden hat jedes Kind einmal mit verglichen."
+   },
+   {
+    "phase": "Bearbeitungsphase",
+    "min": 17,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Erkunden",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1,
+     2,
+     3
+    ],
+    "lehrer": "Macht mit einem Kind vor: Jeder zieht eine Zahlenkarte und baut einen Turm in seiner Farbe. Stellt die Türme nebeneinander auf den Tisch: „Mein Turm hat 8, deiner 5. Wo sind die Paare? Was bleibt übrig?“\nSpricht vor: „8 sind 3 mehr als 5.“ Zeigt im Karoheft zwei Kästchenstreifen und darunter 8 − 5 = 3.\nGeht herum und fragt: „Zeig mir die Steine, die keinen Partner haben.“\nGibt nach zwei Runden den Paaren, die sicher sind, die Rätselkarten.",
+    "kinder": "Ziehen, bauen und stellen die Türme Fuß an Fuß.\nTippen Stein für Stein die Paare an und zeigen den Rest: „Die 3 oben haben keinen Partner.“\nSagen den Satz, das andere Kind wiederholt ihn.\nMalen mindestens ein Turmpaar ins Heft und schreiben die Aufgabe darunter. Bei gleichen Zahlen: „Keiner hat mehr, der Unterschied ist 0.“\nPaare mit Rätselkarten bauen bis 20 und erfinden am Ende ein eigenes Rätsel.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Paar: 10 rote und 10 blaue Steckwürfel, 2 Sätze Zahlenkarten 3 bis 10, Karohefte, Buntstifte"
+     },
+     {
+      "typ": "frei",
+      "name": "Basis: Wäscheklammer und Satzkarte; Erweitert: Rätselkarten R1 bis R5 und 20 Würfel zusätzlich"
+     }
+    ],
+    "kommentar": "Die Türme halten die Paare fest, sodass der Rest nicht mehr erraten oder an den Zahlen dazwischen abgezählt werden muss. Weil jedes Kind einen eigenen Turm baut, hat jedes etwas zu sagen.",
+    "auftrag": [
+     "17 Minuten",
+     "Baut zwei Türme, vergleicht sie, sagt den Satz und schreibt die Aufgabe.",
+     "Zu zweit, jedes Kind baut einen Turm",
+     "Wäscheklammer, Satzkarte, Vorbild an der Tafel",
+     "Fertig, wenn ein Turmpaar mit Aufgabe im Heft steht. Dann die nächste Runde.",
+     "Das Partnerkind zählt die Steine ohne Partner nach.",
+     "Türme vergleichen"
+    ]
+   },
+   {
+    "phase": "Ergebnissicherung",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Tafelbild entwickeln",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2,
+     3,
+     4
+    ],
+    "lehrer": "Legt an der Tafel 9 rote und darunter 6 blaue Magnete, Anfang an Anfang.\nSchreibt 9 − 6 = 3 und fragt: „Hier geht doch niemand weg. Passt das Minus trotzdem?“ Lässt je ein Paar mit dem Strich verbinden und umkreist den Rest.\nSchreibt 6 + 3 = 9 und fragt: „Passt das auch? Wo seht ihr das Plus?“ Legt 3 blaue Magnete neben die blaue Reihe.\nErzählt: „Nele vergleicht 5 und 9 und sagt: 3 mehr, denn dazwischen liegen 6, 7 und 8.“ Lässt mit zwei Türmen nachprüfen.",
+    "kinder": "Verbinden die Paare: „Die 6 Paare haben beide. 3 Rote bleiben übrig.“\nErklären: „Blau braucht noch 3, dann sind es 9.“\nBauen 5 und 9 nach, zeigen 4 Steine ohne Partner: „Es sind 4 mehr. Man zählt die Steine, nicht die Zahlen dazwischen.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Magnetplättchen: 12 rot, 12 blau; zwei Würfeltürme mit 5 und 9"
+     }
+    ],
+    "kommentar": "Das Minus wird hier als Unterschied gedeutet, die Plusaufgabe als Ergänzen. Neles Fehler macht sichtbar, dass beim Unterschied Dinge ohne Partner gezählt werden."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Smileys"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Zeigt nacheinander zwei Würfelstangen nebeneinander: 7 und 5, 4 und 10, 8 und 8. Sagt: „Zeigt den Unterschied mit den Fingern, wenn ich klatsche.“\nFragt: „Wann hast du heute Minus gebraucht, obwohl nichts weggekommen ist?“\nLässt auf Smileys zeigen: „Ich finde heraus, wie viele mehr es sind.“ Sammelt die Würfel ein.",
+    "kinder": "Zeigen 2, 6 und eine Faust für 0 und erklären eine Lösung.\nSagen zum Beispiel „Beim Turmvergleich“.\nZeigen auf ein Smiley und räumen die Würfel nach Farben in die Kisten.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "6 Würfelstangen, drei Smileys"
+     }
+    ],
+    "kommentar": "Die Fingerantwort zeigt auf einen Blick, wer den Unterschied sicher sieht und wer noch die Gesamtzahl nennt."
+   }
+  ],
+  "material": "Für 24 Kinder, je Paar: 10 rote und 10 blaue Steckwürfel, 2 Sätze Zahlenkarten 3 bis 10 (je Karte eine Zahl), 1 Wäscheklammer\nJe Kind: Karoheft, ein roter und ein blauer Buntstift\nSatzkarten (Basis): „___ sind ___ mehr als ___.“ Darunter zwei gezeichnete Türme mit Klammer\nRätselkarten (Erweitert), 3 Sätze; dazu je Paar mit Rätselkarten 10 rote und 10 blaue Würfel extra:\nR1 „Mein Turm hat 13. Deiner hat 5 weniger. Baut beide.“\nR2 „Du hast 9. Ich habe 4 mehr als du. Wie viele habe ich?“\nR3 „Ich habe 12, du hast 17. Wie viele fehlen mir?“\nR4 „Zusammen haben wir 12. Ich habe 4 mehr als du.“\nR5 „Zusammen haben wir 16. Ich habe 2 mehr als du.“\n9 rote und 11 blaue Bänder, 12 rote und 12 blaue Magnetplättchen, Würfelstangen mit 4, 5, 7, 8, 8, 9 und 10, drei Smileys, Timer",
+  "notizen": "Didaktischer Schwerpunkt\n– Minus bedeutet hier nicht Wegnehmen, sondern Unterschied. Das Ableiten von Aufgaben ist heute nicht Thema.\n– Die Kinder müssen die Vorstellung nicht benennen, sie zeigen Paare und Rest.\n– Die größere Zahl steht in der Minusaufgabe vorn.\nLösungen Rätselkarten\n– R1: 13 und 8, 13 − 5 = 8. R2: 13. R3: 5, denn 12 + 5 = 17. R4: 8 und 4. R5: 9 und 7.\nDifferenzierung\n– Basis: Türme bis 10, Wäscheklammer an der Höhe des kleinen Turms auf den großen stecken, alles darüber hat keinen Partner. Satzkarte nutzen.\n– Erweitert: Rätselkarten bis 20, zu jedem Turmpaar Minus- und Ergänzungsaufgabe, eigenes Rätsel erfinden.\n– R4 und R5 sind Knobelaufgaben: mit den Würfeln probieren lassen, nicht vorrechnen.\nTafelbild\n– Oben 9 rote, darunter 6 blaue Magnete, Paare verbunden, Rest umkreist.\n– „9 sind 3 mehr als 6.“ 9 − 6 = 3 und 6 + 3 = 9.\nWenn die Zeit knapp wird\n– Im Einstieg nur eine Runde spielen, Neles Fehler in die nächste Stunde nehmen.\n– Das Heft braucht nur ein Turmpaar.",
+  "sachanalyse": "Vergleichen als Bedeutung von Plus und Minus\n– Beim Ergänzen wird ein Unterschied dynamisch bestimmt, beim Vergleichen statisch [[pkarsv 24]]\n– Vergleichen mit Minus: Jan hat 6 Bonbons, Maren 4, gefragt ist, wie viele Jan mehr hat [[pkarsv 24]]\n– Vergleichen gibt es auch bei der Addition, wenn eine Menge um eine Anzahl größer ist [[pkarsv 24]]\n– Wer Plus nur als Hinzufügen kennt, kann bei Vergleichsaufgaben Schwierigkeiten bekommen [[pkarsv 24]]\n– Die Kinder müssen die Grundvorstellungen nicht benennen [[pkarsv 24]]\nTypischer Fehler\n– Manche geben als Differenz die Anzahl der Zahlen dazwischen an [[pkasvh 3]]\nZusammenhänge und Darstellungen\n– Die Subtraktion ist die Umkehroperation der Addition [[pkagsh 1]]\n– Anders als beim Plus darf man beim Minus die Zahlen nicht vertauschen [[pkagah 1]] [[pkarsv 28]]\n– Zu fragen, warum ein Bild auch zu einer Minusaufgabe passt, vernetzt die Darstellungen [[pkarsv 25, 27]]\n– Rechensituationen lassen sich im Alltag finden und nachspielen [[pkaw20av]]",
+  "lernvoraussetzungen": "Die Kinder zählen Mengen bis 20 sicher ab und kennen die Zeichen Plus, Minus und Gleich. Minus haben viele vor allem als Wegnehmen erlebt. Partnerarbeit mit Steckwürfeln ist bekannt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Mengen bis 20 sicher abzählen und mit Würfeln bauen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "die Zeichen Minus, Plus und Gleich lesen und schreiben",
+     "kb": "sach",
+     "tz": [
+      3,
+      4
+     ]
+    },
+    {
+     "t": "abwechselnd sprechen und zuhören",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Manche Kinder nennen die größere Anzahl statt des Unterschieds."
+    },
+    {
+     "t": "Manche Kinder zählen die Zahlen zwischen den beiden Zahlen.",
+     "b": [
+      "pkasvh",
+      "3"
+     ]
+    },
+    {
+     "t": "Minus passt für viele nur, wenn etwas wegkommt."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Wäscheklammer und Satzkarte für unsichere Paare",
+     "art": "diff"
+    },
+    {
+     "t": "Rätselkarten bis 20 für sichere Paare",
+     "art": "diff"
+    },
+    {
+     "t": "„mehr“, „weniger“ und „Unterschied“ mit Geste vorsprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Würfel je Paar nach Farben abgezählt in Schalen",
+     "art": "material"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann durch Paarbilden mit Kindern und Würfeln richtig den Unterschied zweier Mengen bestimmen.",
+   "Der Schüler kann an zwei nebeneinander stehenden Würfeltürmen in einem vollständigen Satz den Unterschied beschreiben.",
+   "Der Schüler kann zu zwei selbst gebauten Türmen passend eine Minusaufgabe notieren.",
+   "Der Schüler kann an zwei Magnetreihen nachvollziehbar begründen, warum 9 − 6 = 3 passt, obwohl niemand weggeht."
+  ]
+ },
+ "blaetter": []
+}

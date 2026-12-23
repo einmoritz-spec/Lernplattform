@@ -1,0 +1,317 @@
+{
+ "thema": "sachunterricht/erfindungen",
+ "titel": "Schreibstube gegen Druckerei: Wer schafft mehr Blätter?",
+ "kurz": "Die Kinder schreiben ab, setzen aus beweglichen Buchstaben und drucken, vergleichen die Zettel und wägen die Folgen des Buchdrucks ab.",
+ "klasse": "3",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "An der Erfindung des Buchdrucks durch eigenes Schreiben, Setzen und Drucken erklären, wie Erfindungen das Leben der Menschen verändert haben",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-14",
+    "t": "verstehen, wie Erfindungen das Leben der Menschen verändert haben und wie sie sich weiterentwickeln können,"
+   }
+  },
+  "kinderziel": "Heute schreiben und drucken wir um die Wette und finden heraus, was der Buchdruck verändert hat.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Setzen in der Druckerei",
+     "mass": "in der richtigen Reihenfolge für den Abdruck",
+     "inhalt": "eine Zeile aus beweglichen Buchstaben",
+     "op": "zusammensetzen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit der Setzkarte die Zeile „ZUM“ und beim Drucken die Abzüge zählen",
+     "erw": "ohne Setzkarte die Zeile „KOMMT“ oder „FEST“ und mit der Regel, warum sie von rechts gesetzt wird"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an den Blättern beider Werkstätten",
+     "mass": "an zwei Merkmalen",
+     "inhalt": "die gedruckten mit den geschriebenen Zetteln",
+     "op": "vergleichen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den Wörtern „gleich“ und „verschieden“",
+     "erw": "mit der Folge eines Setzfehlers für alle Blätter und für die Nachricht darauf"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Beispiel einer vollen Buchseite",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "wann sich das Setzen lohnt"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satz „Drucken lohnt sich, wenn man viele … braucht.“",
+     "erw": "mit beiden Gründen: viele Blätter und viel Text"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "aus der Sicht eines Menschen von damals",
+     "mass": "mit einem Grund",
+     "inhalt": "eine Folge des Buchdrucks",
+     "op": "bewerten"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit Daumen hoch oder runter und einem „weil“",
+     "erw": "mit Vorteil und Nachteil, auch für eine zweite Person"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Ausgangsfrage",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Erzählen",
+     "Brainstorming"
+    ],
+    "tz": [],
+    "lehrer": "Zeigt einen handgeschriebenen Zettel „KOMMT ZUM FEST“ und erzählt: „Stellt euch vor, das ganze Dorf soll morgen zum Fest kommen. Ihr braucht sehr viele Zettel. Es gibt keinen Drucker, keinen Kopierer und keinen Computer. Was tut ihr?“\nSammelt Ideen.\nSagt: „Vor etwa 570 Jahren hat Johannes Gutenberg in Mainz den Buchdruck mit beweglichen Buchstaben entwickelt. Heute eröffnen wir beides: Schreibstuben und Druckereien.“\nFragt: „Wer schafft wohl mehr Blätter?“ Lässt mit der Hand zeigen und schreibt beide Zahlen an.",
+    "kinder": "Schauen den Zettel an.\nSchlagen vor, zum Beispiel „alle schreiben mit“, „weitersagen“, „stempeln“.\nHören zu.\nTippen: Hand auf den Kopf heißt Schreibstube, Hand auf den Bauch heißt Druckerei.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "ein handgeschriebener Zettel „KOMMT ZUM FEST“"
+     }
+    ],
+    "kommentar": "Das Problem „sehr viele gleiche Blätter“ ist der Grund für die Erfindung. Der Tipp bindet die Kinder an das Ergebnis und darf falsch sein."
+   },
+   {
+    "phase": "Werkstätten einrichten",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Vormachen"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Teilt sechs Gruppen ein: drei Schreibstuben, drei Druckereien. Sagt: „Nach der halben Zeit wird getauscht.“\nZeigt die Schreibregel: große Druckschrift, jeder Buchstabe so hoch wie ein Daumen ist breit, drei Zeilen: KOMMT, ZUM, FEST.\nZeigt einen Baustein: „Der Buchstabe klebt verkehrt herum darauf. Warum wohl?“ Tupft ihn mit Farbe, drückt Papier darauf und hebt es ab.\nZeigt: ein Kind tupft, eines legt das Papier auf, eines reibt, eines hebt ab und legt ab.\nVerrät noch nicht, in welcher Reihenfolge die Bausteine stehen müssen.",
+    "kinder": "Setzen sich in ihre Werkstatt und ziehen Kittel an.\nSehen zu.\nVermuten: „Damit er auf dem Papier richtig herum ist.“\nWiederholen die vier Handgriffe mit Gesten.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe eine Werkstattausstattung (siehe Material)"
+     }
+    ],
+    "kommentar": "Ein Abdruck genügt, um die Seitenverkehrung zu zeigen. Die Reihenfolge der Buchstaben bleibt offen, damit die Kinder sie selbst herausfinden."
+   },
+   {
+    "phase": "Arbeit in den Werkstätten",
+    "min": 16,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Lernwerkstatt",
+     "Schreiben"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Startet den Timer: 7 Minuten erste Schicht.\nDruckereien: „Erst setzen, dann ein Probedruck, dann die Auflage.“ Fragt nach dem Probedruck: „Lest laut, was da steht. Was müsst ihr ändern?“ Gibt Gruppen, die nach 4 Minuten noch nicht drucken, die Setzkarte für alle Zeilen.\nSchreibstuben: „Nur fehlerfreie, gut lesbare Zettel zählen.“\nNach 7 Minuten: 2 Minuten Schichtwechsel. Zettel mit S (Schreibstube) oder D (Druckerei) und Gruppennummer zusammenlegen, frisch bedruckte Zettel dabei nur nebeneinander auf Zeitungspapier trocknen lassen, Bausteine mischen, Hände abwischen.\nStartet die zweite Schicht mit 7 Minuten.",
+    "kinder": "Schreiben in der Schreibstube Zettel um Zettel ab und legen sie auf den Gruppenstapel.\nSetzen in der Druckerei: Jedes Kind übernimmt eine Zeile, das vierte Kind prüft und richtet die Farbe her.\nMachen einen Probedruck, lesen ihn, tauschen Bausteine.\nDrucken dann mit verteilten Handgriffen.\nTauschen die Werkstatt und beginnen neu.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Bausteinbuchstaben, Farbe, Schwämmchen, Setzkarten, Zettel"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Jedes Kind erlebt beides. Die Druckerei merkt, dass vor dem ersten Blatt viel Zeit vergeht und danach Blatt auf Blatt folgt. Der Probedruck macht Setzfehler sichtbar, ohne dass jemand belehrt.",
+    "auftrag": [
+     "2 Schichten zu je 7 Minuten",
+     "Stellt möglichst viele fehlerfreie Zettel her: schreiben oder setzen und drucken.",
+     "In der Vierergruppe",
+     "Mustertext an der Tafel, Setzkarte",
+     "Fertig, wenn der Timer klingelt.",
+     "Lest jeden zehnten Zettel nach: Stimmt jeder Buchstabe?",
+     "Einladungszettel"
+    ]
+   },
+   {
+    "phase": "Zettelvergleich",
+    "min": 10,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Unterrichtsgespräch",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Lässt jede Gruppe ihre Zettel in Zehnerreihen legen und zählen. Schreibt die Zahlen an und vergleicht mit dem Tipp. Nimmt jedes Ergebnis hin.\nHängt je drei geschriebene und drei gedruckte Zettel an die Leine: „Woran erkennt ihr die Druckerei?“\nZeigt, wenn vorhanden, einen Setzfehler: „Auf wie vielen Blättern ist er?“\nSchlägt eine volle Seite im Lesebuch auf: „Stoppt: Wie lange schreibt ihr eine Zeile ab?“ Ein Kind schreibt an der Tafel, die Klasse zählt die Sekunden.\nFragt: „Und 20 Zeilen? Wie lange dauert ein Druck, wenn die ganze Seite fertig gesetzt ist?“\nFragt zu zweit: „Wann lohnt sich das Setzen?“",
+    "kinder": "Zählen in Zehnern und nennen ihre Zahl.\nVergleichen: „Die Drucke sehen alle gleich aus, die geschriebenen nicht.“\nSagen: „Der Fehler ist auf jedem Blatt.“\nStoppen die Zeit und rechnen, zum Beispiel 20 mal 10 Sekunden sind 200 Sekunden.\nBesprechen sich und antworten: „Wenn man viele Blätter braucht und viel darauf steht.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Wäscheleine mit Klammern, Lesebuch, Uhr"
+     }
+    ],
+    "kommentar": "Bei nur drei Wörtern kann die Schreibstube gewinnen. Gerade das führt zur Einsicht: Das Setzen kostet einmal Zeit, jedes weitere Blatt kostet wenig, auch wenn viel darauf steht.",
+    "auftrag": [
+     "10 Minuten",
+     "Zählt eure Zettel, vergleicht und überlegt, wann sich Drucken lohnt.",
+     "Erst in der Gruppe, dann zu zweit",
+     "Zehnerreihen, Leine",
+     "Fertig, wenn eure Zahl an der Tafel steht und ihr einen Grund wisst.",
+     "Gespräch im Halbkreis",
+     "Zettelzahlen und ein Satz"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Blitzlicht"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Legt drei Rollenkarten in die Mitte: „Schreiber“, „Frau, die gern liest“, „Setzer“ (Wortlaut in den Notizen) und liest sie vor.\nFragt: „Gewinnt dieser Mensch durch den Buchdruck, oder verliert er etwas?“\nErzählt: „Bald wurde an rund 250 Orten in Europa gedruckt. Auf Messen und Märkten konnte man Lesestoff kaufen.“\nErzählt: „Viel später setzten Maschinen und Computer die Schrift. Den Beruf des Setzers gibt es so nicht mehr.“\nSchließt: „Sag einen Satz: Gedruckt ist besser, weil … oder: Geschrieben ist besser, wenn …“",
+    "kinder": "Stellen sich in Gedanken in die Rolle.\nAntworten: „Der Schreiber hat weniger Arbeit zu tun, die er bezahlt bekommt.“ „Die Frau kann leichter etwas zum Lesen bekommen.“\nÜberlegen: „Erst braucht man Setzer, später nicht mehr.“\nSagen reihum ihren Satz oder geben weiter.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "drei Rollenkarten"
+     }
+    ],
+    "kommentar": "Eine Erfindung nützt nicht allen gleich. Die Kinder wägen an Menschen ab, statt nur „gut“ oder „schlecht“ zu sagen."
+   }
+  ],
+  "material": "Je Druckerei (3 mal): 12 gleich hohe Bausteine, etwa 3 mal 3 cm (Holzwürfel oder große Stecksteine), darauf je ein Buchstabe aus Moosgummi: K, O, M, M, T, Z, U, M, F, E, S, T, seitenverkehrt aufgeklebt\nJe Druckerei: 1 Brett oder fester Karton als Unterlage, 2 aufgeklebte Lineale als Anschlag, wasserlösliche Farbe auf einem Teller, 2 Schwämmchen, 25 Zettel A5 je Schicht\nJe Schreibstube (3 mal): 4 dunkle Filzstifte oder Bleistifte, 40 Zettel A5 je Schicht\nZusammen etwa 400 Zettel A5 (einseitig bedrucktes Altpapier genügt)\nSetzkarten: 3 Stück (je Druckerei eine), Aufschrift in den Notizen\nTafel: KOMMT / ZUM / FEST in drei Zeilen\n1 Zettel von Hand geschrieben, 3 Rollenkarten, Wäscheleine mit 36 Klammern, Lesebuch, Uhr mit Sekunden, Timer\nMalkittel, feuchte Lappen, Zeitungspapier für die Tische\nVorher ausprobieren: Ein Satz Bausteine muss einen lesbaren Abdruck aller Buchstaben ergeben. Steht ein Buchstabe höher oder tiefer, Papier darunterkleben. Zeit für 10 Abzüge stoppen.",
+  "notizen": "Didaktischer Schwerpunkt\n– Kern: Einmal setzen, oft drucken. Wer viele gleiche Blätter mit viel Text braucht, ist mit Drucken schneller, und dadurch konnten mehr Menschen Lesestoff bekommen.\n– Der Wettbewerb ist offen. Liegt die Schreibstube vorn, ist das kein Misslingen: Bei nur drei Wörtern und wenigen Minuten holt die Druckerei die Zeit fürs Setzen oft nicht auf.\n– Nicht behaupten, Gutenberg habe das Drucken überhaupt erfunden. Es geht um den Druck mit beweglichen Buchstaben.\nBausteine herstellen\n– Buchstaben etwa 2,5 cm hoch aus selbstklebendem oder dünnem Moosgummi ausschneiden und mit der Vorderseite nach unten auf den Baustein kleben.\n– Probe: Im Handspiegel muss der Buchstabe richtig aussehen (bei O, M, T, U sieht man keinen Unterschied).\nSetzkarte (so liegt die Form, jeder Buchstabe seitenverkehrt gezeichnet, von links nach rechts)\n– obere Zeile: T M M O K\n– mittlere Zeile: M U Z\n– untere Zeile: T S E F\n– Darunter: „Der erste Buchstabe eines Wortes steht ganz rechts.“\nRollenkarten\n– „Schreiber: Du schreibst Bücher von Hand ab und wirst dafür bezahlt.“\n– „Frau, die gern liest: Du möchtest etwas zum Lesen haben.“\n– „Setzer: Dein Beruf ist es, Buchstaben für den Druck zusammenzusetzen.“\nDifferenzierung\n– Basis: setzt die Zeile „ZUM“ (3 Bausteine) mit der Setzkarte und zählt beim Drucken die Abzüge.\n– Erweitert: setzt „KOMMT“ (5 Bausteine) oder „FEST“ (4 Bausteine) ohne Setzkarte und erklärt beim Zettelvergleich, warum ein Setzfehler auf allen Blättern steht und wie sich so eine falsche Nachricht verbreitet.\n– Alle tupfen, legen auf, reiben oder heben ab; die Handgriffe wechseln nach jeweils 5 Zetteln.\n– Sind die Zettel aufgebraucht, malt die Gruppe an ihre drei besten eine Schmuckkante.\nTafelbild\n– Schreibstube: jedes Blatt neu schreiben, jedes ein wenig anders\n– Druckerei: einmal setzen, viele gleiche Blätter\n– Drucken lohnt sich bei vielen Blättern und viel Text.\nSicherheit\n– Nur wasserlösliche, für Kinder geeignete Farbe, Hände danach waschen, Farbe nicht ins Gesicht.\n– Buchstaben schneidet die Lehrkraft vorher aus. Kleine Teile nicht in den Mund nehmen.\nWenn die Zeit knapp wird\n– Schichten auf 6 Minuten kürzen und die Setzkarte sofort ausgeben.\n– Beim Zettelvergleich nur eine Gruppe je Werkstatt zählen lassen.",
+  "sachanalyse": "Der Buchdruck\n– Johannes Gutenberg entwickelte um 1450 in Mainz den Buchdruck mit beweglichen Lettern [[pwbuch]]\n– Bald druckte man an rund 250 Orten in Europa [[dnbau]]\n– Auf Messen und Märkten gab es Lesestoff zu kaufen [[dnbau]]\n– Das Gutenberg-Museum in Mainz ist eines der ältesten Buch- und Druckmuseen der Welt [[gmmainz]]\nWas sich durch Erfindungen ändert\n– Erfindungen verändern, wie Menschen leben, arbeiten, reisen und kommunizieren [[lpslsa26 30]]\n– Zu den Beispielen für Erfindungen zählt auch die Nachrichtenübermittlung [[prsu13 68]]\n– Sie können auch Berufe wegfallen lassen, zum Beispiel den des Setzers [[prsu13 68]]\nWie Kinder damit arbeiten\n– Kinder lernen, die Folgen von Erfindungen für Lebensweise und Umwelt zu bewerten [[lpslsa26 30]]",
+  "lernvoraussetzungen": "Die Kinder kennen gedruckte Bücher und Drucker aus dem Alltag und haben schon mit Stempeln gearbeitet. Sie können einen kurzen Satz in Druckschrift abschreiben. Dass ein Stempel das Bild seitenverkehrt tragen muss, ist vielen noch nicht bewusst. Das Arbeiten in Vierergruppen mit verteilten Aufgaben ist bekannt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "drei kurze Wörter in Druckschrift fehlerfrei abschreiben",
+     "kb": "methode",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "Gegenstände in Zehnern zählen",
+     "kb": "methode",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "sich in eine andere Person hineindenken",
+     "kb": "selbst",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Die Buchstaben werden so aufgeklebt und gesetzt, wie man sie liest."
+    },
+    {
+     "t": "Drucken geht immer schneller als Schreiben, auch bei einem einzigen Blatt."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Setzkarte für Gruppen und Kinder, die beim Setzen nicht weiterkommen",
+     "art": "diff"
+    },
+    {
+     "t": "Zeilen nach Länge verteilen und die Regel zum seitenverkehrten Setzen erklären lassen",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter setzen, drucken, Abzug und Fehler an der Tafel zeigen",
+     "art": "sprache"
+    },
+    {
+     "t": "Drei Bausteinsätze vorher kleben und einen Probedruck machen",
+     "art": "material"
+    },
+    {
+     "t": "Tische abdecken und Waschplatz freihalten",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann beim Setzen in der Druckerei in der richtigen Reihenfolge für den Abdruck eine Zeile aus beweglichen Buchstaben zusammensetzen.",
+   "Der Schüler kann an den Blättern beider Werkstätten an zwei Merkmalen die gedruckten mit den geschriebenen Zetteln vergleichen.",
+   "Der Schüler kann am Beispiel einer vollen Buchseite mit eigenen Worten erklären, wann sich das Setzen lohnt.",
+   "Der Schüler kann aus der Sicht eines Menschen von damals mit einem Grund eine Folge des Buchdrucks bewerten."
+  ]
+ },
+ "blaetter": []
+}

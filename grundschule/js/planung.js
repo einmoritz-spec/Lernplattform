@@ -202,7 +202,7 @@
     const terminText = p.datum ? [new Date(p.datum + "T12:00").toLocaleDateString("de-DE", { weekday: "short", day: "numeric", month: "numeric" }).replace(",", ""), slot ? slot.nr + ". Std." : "", p.beginn].filter(Boolean).join(" · ") : "Termin wählen";
     const nav = navEintraege(p, t, bz, sachHtml);
     if (p.bsp) window.Beispielstunden?.merken(p.bsp);
-    const bsp = t && window.Beispielstunden?.leer(p) ? await window.Beispielstunden.eintrag(p.thema) : null; // fertige Stunde zum Thema, solange hier noch nichts steht
+    const bsp = t && window.Beispielstunden?.leer(p) ? await window.Beispielstunden.eintraege(p.thema) : []; // fertige Stunden zum Thema, solange hier noch nichts steht
     const navZu = (() => { try { return localStorage.getItem("gsp.planung.navzu") === "1"; } catch { return false; } })();
     el.innerHTML = `<div class="seite pl-ed" style="--f:var(--${t?.fach || "zs-fm"})">
       <div class="pl-kopf">
@@ -222,7 +222,7 @@
           ${ei ? `<a class="pl-einheit-chip" href="#/gestalten/planung/${ei.id}" data-tip="Zur Einheit">${IC.einheit}<span><small>Einheit · Stunde ${ei.stunden.indexOf(p.id) + 1} von ${ei.stunden.length}</small>${esc(ei.titel || themaVon(ei)?.titel || "Einheit")}</span></a>` : ""}
         </div>
       </div>
-      ${bsp ? `<div class="pl-bsp"><span><small>Beispielstunde zu diesem Thema</small>${esc(bsp.titel)}</span><a href="${window.Beispielstunden.adresse(p.thema)}">Ansehen</a><button class="pl-knopf haupt" id="plBsp">${IC.plus}Übernehmen</button></div>` : ""}
+      ${bsp.map(x => `<div class="pl-bsp"><span><small>Beispielstunde zu diesem Thema · Klasse ${esc(x.klasse)} · ${x.dauer} Min.</small>${esc(x.titel)}</span><a href="${window.Beispielstunden.adresse(x.id)}">Ansehen</a><button class="pl-knopf haupt" data-plbsp="${esc(x.id)}">${IC.plus}Übernehmen</button></div>`).join("")}
       <div class="pl-rumpf ${navZu ? "nav-zu" : ""}">
         <nav class="pl-nav" id="plNav"><button class="pl-nav-zu" data-navzu data-tip="Einklappen (<)">${IC.links}</button>
           ${nav.map(n => `<a href="#" data-n="${n.id}" class="${n.id === "reflexion" ? (ansicht === "reflexion" ? "an" : "") : ansicht === "planung" && n === nav[0] ? "an" : ""}"><i class="pl-st ${n.st}" role="checkbox" aria-checked="${n.st === "ok"}" data-tip="${n.st === "ok" ? "Haken entfernen" : "Als erledigt abhaken"}">${n.st === "ok" ? IC.haken : ""}</i><span>${esc(n.name)}</span></a>${n.unter ? `<div class="pl-nav-unter" data-u="${n.id}">${n.unter.map(esc).join(" · ")}</div>` : ""}`).join("")}
@@ -265,7 +265,7 @@
     const inZiel = i => { const z = $(`[data-z="${i}"]`, el); if (!z) return; z.focus(); const r = document.createRange(); r.selectNodeContents(z); r.collapse(false); getSelection().removeAllRanges(); getSelection().addRange(r); };
     $("#plAnsicht", el).onclick = e => { const b = e.target.closest("[data-a]"); if (!b || b.dataset.a === ansicht) return; ansicht = b.dataset.a; editor(el, p); };
     const aktion = aktionen(el, p, t, bz, () => editor(el, p));
-    $("#plBsp", el)?.addEventListener("click", async e => { e.currentTarget.disabled = true; try { await window.Beispielstunden.uebernehmen(p.thema, { in: p }); } catch (err) { console.error(err); window.PlanKlassen?.hinweis("Das Übernehmen hat nicht geklappt"); } aendern(true); });
+    $$("[data-plbsp]", el).forEach(k => k.addEventListener("click", async () => { $$("[data-plbsp]", el).forEach(x => { x.disabled = true; }); try { await window.Beispielstunden.uebernehmen(k.dataset.plbsp, { in: p }); } catch (err) { console.error(err); window.PlanKlassen?.hinweis("Das Übernehmen hat nicht geklappt"); } aendern(true); }));
     $("#plExport", el).onclick = e => exportMenue(e.currentTarget, p, aktion);
     $("#plHalten", el).onclick = () => aktion.halten();
     $("#plMehr", el).onclick = () => mehrBlatt(p, aktion);

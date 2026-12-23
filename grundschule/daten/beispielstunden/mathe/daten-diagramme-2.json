@@ -1,0 +1,537 @@
+{
+ "thema": "mathe/daten-diagramme",
+ "titel": "Haushoch gewonnen? Wie ein Diagramm schummelt, ohne zu lügen",
+ "kurz": "Als Werbeagentur zeichnen die Kinder dieselben Zahlen ehrlich und trickreich und entlarven beim Museumsgang die Tricks der anderen.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Daten unterschiedlich darstellen und die Wirkung der Darstellungen kritisch beurteilen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Daten und Zufall",
+   "quelle": {
+    "id": "th26-m-21",
+    "t": "erhobene Daten unterschiedlich darstellen (z. B. mit digitalen Mathematikwerkzeugen)"
+   }
+  },
+  "amk": [
+   "Mathematisch darstellen",
+   "Mathematisch argumentieren"
+  ],
+  "kinderziel": "Heute finden wir heraus, wie ein Diagramm schummeln kann, obwohl alle Zahlen stimmen.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Plakat und am eigenen Diagramm",
+     "mass": "richtig",
+     "inhalt": "zwei Werte und ihren Unterschied",
+     "op": "ablesen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit Kästchenstreifen, die erst ganz und dann gekürzt nebeneinanderliegen",
+     "erw": "mit dem zusätzlichen Vergleich, wie oft die kleine Säule jeweils in die große passt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "zu den Zahlen einer Auftragskarte",
+     "mass": "mit passender Einteilung",
+     "inhalt": "ein ehrliches und ein trickreiches Säulendiagramm",
+     "op": "zeichnen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit Karte A und Säulen aus Kästchenstreifen, die unten gleich viel abgeschnitten werden",
+     "erw": "mit einem dritten Diagramm, dessen Achse bei 0 beginnt, aber ungleiche Abstände hat"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Museumsgang",
+     "mass": "nachvollziehbar",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum ein Diagramm mit richtigen Zahlen täuschen kann"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Es sieht so aus, als ob … Aber an der Achse …“",
+     "erw": "mit einem Vergleich der Tricks zweier Gruppen und ihrer Wirkung"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "zu einem fremden Diagramm",
+     "mass": "sachlich und mit den richtigen Zahlen",
+     "inhalt": "eine faire Schlagzeile",
+     "op": "formulieren"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit der Vorlage „… hat … mehr als …“",
+     "erw": "mit einer Schlagzeile samt Begründung, welche Angabe an der Achse den Eindruck erzeugt"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Das Plakat",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Stummer Impuls",
+     "Brainstorming"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Hängt das große Plakat „Zoo schlägt Burg haushoch!“ auf. Die Zahlen der Achse sind mit einem Papierstreifen abgedeckt.\nFragt: „Wie viele Kinder mehr wollen in den Zoo? Schätze.“ Notiert drei Schätzungen.\nZieht den Streifen ab: „Lies jetzt nach.“\nFragt: „Ist das Plakat gelogen?“ und lässt die Antwort offen. Schreibt an: Kann ein Bild schummeln, obwohl die Zahlen stimmen?",
+    "kinder": "Schätzen, zum Beispiel „dreimal so viele“ oder „20 Kinder mehr“.\nLesen ab: Zoo 13, Burg 11, also nur 2 Stimmen Unterschied.\nStreiten: „Die Zahlen stimmen doch.“ „Aber es sieht ganz anders aus.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Plakat (Zeichnung wie links auf Blatt 1, etwa 1 m hoch)"
+     },
+     {
+      "typ": "frei",
+      "name": "Papierstreifen zum Abdecken"
+     }
+    ],
+    "kommentar": "Zuerst wirkt das Bild, dann erst die Zahl. Die Kinder erleben selbst, dass ihr Auge auf die Säulenhöhe hereingefallen ist, und haben damit eine Frage."
+   },
+   {
+    "phase": "Nachprüfen: Achse ab 0",
+    "min": 17,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Verteilt Blatt 1: „Zeichne dieselben Zahlen noch einmal. Diesmal fängt die Achse bei 0 an.“\nGibt Basiskindern je einen Streifen mit 13 und mit 11 Kästchen.\nFragt beim Herumgehen: „Wie oft passt die Burg in den Zoo, auf dem Plakat und bei dir?“\nSammelt kurz: „Was ist gleich, was ist anders?“",
+    "kinder": "Lesen ab und zeichnen die zwei Säulen.\nBasis: legen die ganzen Streifen nebeneinander, schneiden dann bei beiden unten 10 Kästchen ab und sehen 3 und 1.\nAntworten: „Auf dem Plakat dreimal, bei mir nicht einmal doppelt.“\nSagen: „Zahlen und Unterschied sind gleich, nur das Aussehen nicht.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Kästchenstreifen mit 13 und 11 Kästchen (1 cm), Scheren"
+     },
+     {
+      "typ": "frei",
+      "name": "Lineal"
+     }
+    ],
+    "kommentar": "Der direkte Vergleich trennt die Zahl vom Eindruck. Das Abschneiden der Streifen zeigt handelnd, was eine Achse ab 10 mit den Säulen macht.",
+    "auftrag": [
+     "12 Minuten",
+     "Lies ab, zeichne rechts die Säulen und bearbeite die Aufgaben 1 bis 4.",
+     "Allein, dann mit dem Nachbarkind vergleichen",
+     "Kästchenstreifen und Lineal",
+     "Fertig, wenn beide Säulen stehen und Aufgabe 4 beantwortet ist.",
+     "Das Nachbarkind zählt die Kästchen nach.",
+     "Blatt „Haushoch gewonnen?“"
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Säulen wachsen",
+    "min": 4,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [],
+    "lehrer": "Ruft zwei Kinder nach vorn: „Ihr seid Säulen.“ Lässt beide stehen, dann beide hinter einem Tisch in die Hocke gehen, bis nur Kopf und Schultern zu sehen sind.\nAlle anderen wachsen und schrumpfen auf Zuruf.",
+    "kinder": "Strecken sich und gehen in die Hocke.\nSagen, was man von den zwei Säulenkindern noch sieht.",
+    "medien": [],
+    "kommentar": "Nach dem Zeichnen brauchen die Kinder Bewegung. Das Verdecken des unteren Teils greift den Trick noch einmal am Körper auf."
+   },
+   {
+    "phase": "Werbeagentur: Zwei Bilder, gleiche Zahlen",
+    "min": 28,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Bildet 6 Gruppen zu viert und erklärt: „Ihr seid eine Werbeagentur. Eure Kundschaft will gut aussehen.“\nVerteilt die Auftragskarten: A an Gruppe 1 und 4, B an 2 und 5, C an 3 und 6. Karte A geht an Gruppen, die mehr Hilfe brauchen.\nTeilt den Agentur-Bogen: ein Paar bekommt die Seite „ehrlich“, ein Paar die Seite „trickreich“.\nFragt: „Wo muss eure Achse beginnen, damit die kleine Säule winzig wird?“\nGibt schnellen Gruppen die Sternkarte.",
+    "kinder": "Lesen ihre Karte und klären, wer welche Seite zeichnet.\nPaar 1 zeichnet mit Achse ab 0 in Zweierschritten, Paar 2 wählt den Beginn der Trick-Achse und zeichnet in Einerschritten.\nPrüfen gegenseitig: Stimmen beide Zahlen mit der Karte überein?\nSchreiben gemeinsam Schlagzeile und Trick.\nSterngruppen zeichnen auf Karopapier ein drittes Diagramm mit ungleichen Abständen.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "Auftragskarten A, B, C (je 2), Sternkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "Karopapier, Lineale, zwei Farbstifte je Gruppe"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Wer selbst schummelt, durchschaut den Trick. Die zwei Paare arbeiten gleichzeitig an denselben Zahlen, so hat jedes Kind eine Aufgabe und den Vergleich direkt vor sich.",
+    "auftrag": [
+     "25 Minuten",
+     "Zeichnet zu eurer Karte ein ehrliches und ein trickreiches Diagramm und erfindet eine Schlagzeile.",
+     "Zwei Paare in der Vierergruppe",
+     "Auftragskarte, Blatt 1 als Vorbild, Kästchenstreifen",
+     "Fertig, wenn beide Diagramme beschriftet sind und die Schlagzeile steht.",
+     "Die Paare prüfen die Zahlen des anderen Paares.",
+     "Agentur-Bogen"
+    ]
+   },
+   {
+    "phase": "Museumsgang: Findet den Trick",
+    "min": 15,
+    "soz": [
+     "ga"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Galeriegang"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Lässt auf jeden Tisch nur das Trick-Diagramm mit Schlagzeile legen, der Trickteil ist nach hinten gefaltet. Das ehrliche Blatt liegt umgedreht daneben.\nStellt die Tische in der Folge 1, 2, 3, 4, 5, 6 auf. Jede Gruppe geht zweimal einen Tisch weiter und sieht so die beiden anderen Karten.\nSagt: „Erst den Trick nennen, dann eine faire Schlagzeile auf den Zettel, dann das ehrliche Blatt umdrehen.“\nGibt nach 5 Minuten das Zeichen zum Wechseln.",
+    "kinder": "Suchen am fremden Diagramm den Trick und erklären ihn einander.\nSchreiben eine faire Schlagzeile, zum Beispiel „Apfelsaft: 2 Becher mehr als Kirschsaft“.\nDecken das ehrliche Diagramm auf und vergleichen.\nLesen am eigenen Tisch die Zettel der anderen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Die Diagramme der Gruppen"
+     },
+     {
+      "typ": "frei",
+      "name": "12 Klebezettel"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die Kinder wechseln die Seite: Nun sind sie Leserinnen und Leser, die nicht hereinfallen wollen. Weil die Lösung verdeckt danebenliegt, prüfen sie sich selbst.",
+    "auftrag": [
+     "12 Minuten",
+     "Findet den Trick, erklärt ihn und schreibt eine faire Schlagzeile.",
+     "In der Vierergruppe",
+     "Satzanfang „Es sieht so aus, als ob …“ an der Tafel",
+     "Fertig, wenn an zwei Tischen ein Zettel von euch klebt.",
+     "Ehrliches Diagramm umdrehen und vergleichen.",
+     "Museumsgang"
+    ]
+   },
+   {
+    "phase": "Sicherung: Darauf achte ich",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Tafelbild entwickeln",
+     "Präsentation"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Hält je ein Trick-Diagramm und das passende ehrliche nebeneinander hoch.\nFragt: „Was prüfst du ab heute zuerst?“ und schreibt die Antworten als Liste an.\nZeigt, falls eine Gruppe die Sternkarte hatte, deren drittes Diagramm: „Hier steht die 0 da. Ist alles in Ordnung?“",
+    "kinder": "Nennen: „Wo fängt die Achse an?“ „Sind die Abstände gleich?“ „Welche Zahlen stehen wirklich da?“\nSterngruppe erklärt: „Das erste Kästchen ist viel mehr wert als die anderen.“\nSchreiben die drei Prüffragen auf die Rückseite von Blatt 1.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel mit der Liste „Darauf achte ich“"
+     }
+    ],
+    "kommentar": "Aus den Beispielen wird eine Prüfregel, die auch außerhalb der Klasse gilt. Die Liste stammt von den Kindern und wird von allen abgeschrieben."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "ea",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Exit-Ticket",
+     "Blitzlicht"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Zeichnet an die Tafel: Achse ab 0 in Zweierschritten, Hund 12, Katze 6, darüber „Doppelt so viele wollen den Hund!“\nSagt: „Ist das auch ein Trick? Schreibe auf deinen Zettel: ja oder nein, und woran du es siehst.“\nFragt danach: „Wann war dein Auge heute schneller als dein Kopf?“",
+    "kinder": "Prüfen mit der Liste.\nSchreiben zum Beispiel: „Nein. Die Achse beginnt bei 0 und 12 ist doppelt so viel wie 6.“\nNennen reihum in einem Satz einen Moment.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "24 kleine Zettel"
+     }
+    ],
+    "kommentar": "Das letzte Beispiel ist bewusst ehrlich: Kritisch lesen heißt prüfen und nicht jedem Diagramm misstrauen. Die Zettel zeigen, wer die Achse wirklich ansieht."
+   }
+  ],
+  "material": "1 großes Plakat „Zoo schlägt Burg haushoch!“ mit Papierstreifen über den Achsenzahlen\n24-mal Blatt „Haushoch gewonnen?“\n6-mal Agentur-Bogen, einseitig gedruckt, damit die zwei Seiten auf zwei Paare verteilt werden können\nAuftragskarten A, B, C je zweimal und 3 Sternkarten (Wortlaut in den Notizen)\nBasis: je 8 Kästchenstreifen (1 cm) mit 13 und mit 11 Kästchen für das Nachprüfen; für die Karte-A-Gruppen dazu je 2 Streifen mit 22, 20, 11 und 10 Kästchen; 8 Scheren\nKaropapier, Lineale, Farbstifte, 12 Klebezettel, 24 kleine Zettel, Timer",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Gleiche Zahlen wirken verschieden, je nachdem, wo die Hochachse beginnt und wie sie eingeteilt ist.\n– Nichts wird neu erhoben. Die Kinder prüfen Darstellungen und verändern sie absichtlich.\n\nPlakat\n– Überschrift „Zoo schlägt Burg haushoch!“. Achse mit 10, 11, 12, 13, 14, unten 10. Säule Zoo bis 13, Säule Burg bis 11. Die Abstimmung ist erfunden.\n\nAuftragskarten (je zweimal abschreiben)\n– A: „Saftstand: 22 Becher Apfelsaft, 20 Becher Kirschsaft verkauft. Der Apfelsaft soll wie ein Riesensieger aussehen.“\n– B: „Lesenacht: Klasse 4a las 36 Kapitel, Klasse 4c las 30 Kapitel. Die 4a will riesig dastehen.“\n– C: „Sporttag: Team Rot lief 48 Runden, Team Blau 44 Runden. Team Rot will haushoch gewinnen.“\n– Stern: „Zeichnet ein drittes Diagramm. Unten steht 0. Das erste Kästchen reicht bis zur Zahl, die um 1 kleiner ist als eure kleine Zahl. Danach ist jedes Kästchen 1. Was passiert? Warum?“\n\nLösungen\n– Ehrlich (ein Kästchen sind 2): A 11 und 10 Kästchen, B 18 und 15, C 24 und 22.\n– Trick, wenn die Achse 1 unter der kleinen Zahl beginnt: A ab 19: 3 und 1 Kästchen. B ab 29: 7 und 1. C ab 43: 5 und 1.\n– Faire Schlagzeilen: „2 Becher mehr Apfelsaft“, „4a las 6 Kapitel mehr“, „Team Rot lief 4 Runden mehr“.\n– Stern, Karte A: 4 und 2 Kästchen. Es sieht doppelt so viel aus, obwohl unten 0 steht.\n\nDifferenzierung\n– Basis: Karte A, Kästchenstreifen (13/11, später 11/10 für ehrlich und 22/20 zum Abschneiden von 19), Satzanfänge.\n– Erweitert: Sternkarte mit ungleichen Abständen, Tricks zweier Gruppen vergleichen.\n– Früher fertig: zur eigenen Karte eine zweite, ehrliche Schlagzeile schreiben.\n\nSicherheit\n– Scheren nur sitzend benutzen. Beim Museumsgang Stühle an die Tische schieben.\n\nWenn die Zeit knapp wird\n– Beim Museumsgang nur einen Tisch weitergehen. Sternkarte entfällt.",
+  "sachanalyse": "Irreführende Diagramme\n– Das Manipulieren von Diagrammen soll im Verlauf mit allen Kindern besprochen werden [[pkdmanip pkdmanip:1]]\n– In den Medien finden sich teilweise irreführende Diagramme [[pkdmanip pkdmanip:1]]\n– Ursachen sind ein kleiner Ausschnitt der Hochachse, ein Beginn nicht bei 0 oder wechselnde Abstände an der Achse [[pkdmanip pkdmanip:1]]\nDarstellen und Skalieren\n– Beim Zeichnen muss eine sinnvolle Skalierung gefunden und jeder Wert richtig eingetragen werden [[pkdcheck pkdcheck:1]]\n– Schwer wird die Skala vor allem, wenn sie nicht in Einerschritten eingeteilt ist oder eine Säule zwischen zwei Hilfslinien endet [[pkdkolesen 2]]\n– Darstellungsformen werden verglichen und ihre Vor- und Nachteile besprochen [[pkdwsammeln]]\nLesen und Urteilen\n– Zum Lesen gehört die Frage, was dargestellt ist und warum diese Darstellung gewählt wurde [[pkdfm15 21]]\n– Prüfbare Aussagen werden daraufhin untersucht, ob sie stimmen [[pkddiakds pkddiakds:1]]",
+  "lernvoraussetzungen": "Die Kinder können Werte aus einem Säulendiagramm ablesen und einfache Säulendiagramme zeichnen. Unterschiede zweier Zahlen berechnen sie sicher. Dass man über die Einteilung einer Achse selbst entscheidet, ist für viele neu.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Säulendiagramme lesen und zeichnen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "an einer Achse in Einer- und Zweierschritten zählen",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "einen Eindruck in einem Weil-Satz begründen",
+     "kb": "methode",
+     "tz": [
+      3,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Die doppelt so hohe Säule bedeutet immer doppelt so viel."
+    },
+    {
+     "t": "Wenn die Zahlen stimmen, kann das Bild nicht täuschen."
+    },
+    {
+     "t": "Die Skala wird nicht verstanden, wenn sie nicht in Einerschritten eingeteilt ist.",
+     "b": [
+      "pkdkolesen",
+      "2"
+     ]
+    }
+   ],
+   "kons": [
+    {
+     "t": "Kästchenstreifen zum Bauen und Abschneiden für die Basis",
+     "art": "diff"
+    },
+    {
+     "t": "Sternkarte mit ungleichen Abständen für schnelle Gruppen",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter Achse, Säule, Schlagzeile mit Zeichnung an die Tafel",
+     "art": "sprache"
+    },
+    {
+     "t": "Tische vor der Stunde für sechs Gruppen stellen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann am Plakat und am eigenen Diagramm richtig zwei Werte und ihren Unterschied ablesen.",
+   "Der Schüler kann zu den Zahlen einer Auftragskarte mit passender Einteilung ein ehrliches und ein trickreiches Säulendiagramm zeichnen.",
+   "Der Schüler kann beim Museumsgang nachvollziehbar erklären, warum ein Diagramm mit richtigen Zahlen täuschen kann.",
+   "Der Schüler kann zu einem fremden Diagramm sachlich und mit den richtigen Zahlen eine faire Schlagzeile formulieren."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Das Plakat unter der Lupe",
+   "s": {
+    "titel": "Haushoch gewonnen?",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "text": "Die Klasse 4b hat abgestimmt: Wohin geht der Ausflug?",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 660 420' font-family='Arial, sans-serif'%3E%3Crect x='4' y='4' width='286' height='412' fill='none' stroke='%23222' stroke-width='3'/%3E%3Ctext x='147' y='36' font-size='22' text-anchor='middle' font-weight='bold'%3EZoo schl%C3%A4gt Burg%3C/text%3E%3Ctext x='147' y='64' font-size='22' text-anchor='middle' font-weight='bold'%3Ehaushoch%21%3C/text%3E%3Cpath d='M48 370H278' stroke='%23999' stroke-width='1' fill='none'/%3E%3Ctext x='40' y='376' font-size='17' text-anchor='end'%3E10%3C/text%3E%3Cpath d='M48 304H278' stroke='%23999' stroke-width='1' fill='none'/%3E%3Ctext x='40' y='310' font-size='17' text-anchor='end'%3E11%3C/text%3E%3Cpath d='M48 238H278' stroke='%23999' stroke-width='1' fill='none'/%3E%3Ctext x='40' y='244' font-size='17' text-anchor='end'%3E12%3C/text%3E%3Cpath d='M48 172H278' stroke='%23999' stroke-width='1' fill='none'/%3E%3Ctext x='40' y='178' font-size='17' text-anchor='end'%3E13%3C/text%3E%3Cpath d='M48 106H278' stroke='%23999' stroke-width='1' fill='none'/%3E%3Ctext x='40' y='112' font-size='17' text-anchor='end'%3E14%3C/text%3E%3Cpath d='M90 370V172h60V370zM190 370V304h60V370z' fill='%23888'/%3E%3Cpath d='M48 90V370H278' stroke='%23222' stroke-width='2' fill='none'/%3E%3Ctext x='120' y='394' font-size='18' text-anchor='middle'%3EZoo%3C/text%3E%3Ctext x='220' y='394' font-size='18' text-anchor='middle'%3EBurg%3C/text%3E%3Ctext x='495' y='30' font-size='17' text-anchor='middle' font-weight='bold'%3EDieselben Zahlen, Achse ab 0%3C/text%3E%3Cpath d='M360 370H640M360 348H640M360 326H640M360 304H640M360 282H640M360 260H640M360 238H640M360 216H640M360 194H640M360 172H640M360 150H640M360 128H640M360 106H640M360 84H640M360 62H640M360 62V370M388 62V370M416 62V370M444 62V370M472 62V370M500 62V370M528 62V370M556 62V370M584 62V370M612 62V370M640 62V370' stroke='%23bbb' stroke-width='1' fill='none'/%3E%3Cpath d='M360 50V370H646' stroke='%23222' stroke-width='2' fill='none'/%3E%3Ctext x='352' y='375' font-size='13' text-anchor='end'%3E0%3C/text%3E%3Ctext x='352' y='353' font-size='13' text-anchor='end'%3E1%3C/text%3E%3Ctext x='352' y='331' font-size='13' text-anchor='end'%3E2%3C/text%3E%3Ctext x='352' y='309' font-size='13' text-anchor='end'%3E3%3C/text%3E%3Ctext x='352' y='287' font-size='13' text-anchor='end'%3E4%3C/text%3E%3Ctext x='352' y='265' font-size='13' text-anchor='end'%3E5%3C/text%3E%3Ctext x='352' y='243' font-size='13' text-anchor='end'%3E6%3C/text%3E%3Ctext x='352' y='221' font-size='13' text-anchor='end'%3E7%3C/text%3E%3Ctext x='352' y='199' font-size='13' text-anchor='end'%3E8%3C/text%3E%3Ctext x='352' y='177' font-size='13' text-anchor='end'%3E9%3C/text%3E%3Ctext x='352' y='155' font-size='13' text-anchor='end'%3E10%3C/text%3E%3Ctext x='352' y='133' font-size='13' text-anchor='end'%3E11%3C/text%3E%3Ctext x='352' y='111' font-size='13' text-anchor='end'%3E12%3C/text%3E%3Ctext x='352' y='89' font-size='13' text-anchor='end'%3E13%3C/text%3E%3Ctext x='352' y='67' font-size='13' text-anchor='end'%3E14%3C/text%3E%3Ctext x='430' y='394' font-size='18' text-anchor='middle'%3EZoo%3C/text%3E%3Ctext x='570' y='394' font-size='18' text-anchor='middle'%3EBurg%3C/text%3E%3C/svg%3E",
+     "ratio": 0.6364,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
+    },
+    {
+     "anw": "Lies am Plakat ab: Wie viele Stimmen hat der Zoo, wie viele die Burg?",
+     "loesung": "Zoo 13 Stimmen, Burg 11 Stimmen",
+     "niveau": 0,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Zeichne rechts beide Säulen. Ein Kästchen ist 1 Stimme.",
+     "loesung": "Säule Zoo 13 Kästchen hoch, Säule Burg 11 Kästchen hoch",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Um wie viele Stimmen liegt der Zoo vorn?",
+     "loesung": "13 − 11 = 2. Der Zoo hat 2 Stimmen mehr.",
+     "niveau": 0,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Was ist auf beiden Bildern gleich? Was sieht anders aus?",
+     "loesung": "Gleich sind die Zahlen 13 und 11. Auf dem Plakat ist die Zoo-Säule dreimal so hoch, bei Achse ab 0 sind beide fast gleich hoch.",
+     "niveau": 0,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Agentur-Bogen",
+   "s": {
+    "titel": "Unsere Werbeagentur",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "text": "**Ehrlich:** Die Achse beginnt bei 0. **Ein Kästchen sind 2.** Schreibt die Zahlen an die Striche.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 660 750' font-family='Arial, sans-serif'%3E%3Cpath d='M120 710H560M120 682H560M120 654H560M120 626H560M120 598H560M120 570H560M120 542H560M120 514H560M120 486H560M120 458H560M120 430H560M120 402H560M120 374H560M120 346H560M120 318H560M120 290H560M120 262H560M120 234H560M120 206H560M120 178H560M120 150H560M120 122H560M120 94H560M120 66H560M120 38H560M120 10H560M120 10V710M160 10V710M200 10V710M240 10V710M280 10V710M320 10V710M360 10V710M400 10V710M440 10V710M480 10V710M520 10V710M560 10V710' stroke='%23aaa' stroke-width='1' fill='none'/%3E%3Cpath d='M120 0V710H570' stroke='%23222' stroke-width='2' fill='none'/%3E%3Cpath d='M70 710h40' stroke='%23666' stroke-width='1' fill='none'/%3E%3Cpath d='M70 682h40' stroke='%23666' stroke-width='1' fill='none'/%3E%3Cpath d='M70 654h40' stroke='%23666' stroke-width='1' fill='none'/%3E%3Cpath d='M70 626h40' stroke='%23666' stroke-width='1' fill='none'/%3E%3Cpath d='M70 598h40' stroke='%23666' stroke-width='1' fill='none'/%3E%3Cpath d='M70 570h40' stroke='%23666' stroke-width='1' fill='none'/%3E%3Cpath d='M70 542h40' stroke='%23666' stroke-width='1' fill='none'/%3E%3Cpath d='M70 514h40' stroke='%23666' stroke-width='1' fill='none'/%3E%3Cpath d='M70 486h40' stroke='%23666' stroke-width='1' fill='none'/%3E%3Cpath d='M70 458h40' stroke='%23666' stroke-width='1' fill='none'/%3E%3Cpath d='M70 430h40' stroke='%23666' stroke-width='1' fill='none'/%3E%3Cpath d='M70 402h40' stroke='%23666' stroke-width='1' fill='none'/%3E%3Cpath d='M70 374h40' stroke='%23666' stroke-width='1' fill='none'/%3E%3Cpath d='M70 346h40' stroke='%23666' stroke-width='1' fill='none'/%3E%3Cpath d='M70 318h40' stroke='%23666' stroke-width='1' fill='none'/%3E%3Cpath d='M70 290h40' stroke='%23666' stroke-width='1' fill='none'/%3E%3Cpath d='M70 262h40' stroke='%23666' stroke-width='1' fill='none'/%3E%3Cpath d='M70 234h40' stroke='%23666' stroke-width='1' fill='none'/%3E%3Cpath d='M70 206h40' stroke='%23666' stroke-width='1' fill='none'/%3E%3Cpath d='M70 178h40' stroke='%23666' stroke-width='1' fill='none'/%3E%3Cpath d='M70 150h40' stroke='%23666' stroke-width='1' fill='none'/%3E%3Cpath d='M70 122h40' stroke='%23666' stroke-width='1' fill='none'/%3E%3Cpath d='M70 94h40' stroke='%23666' stroke-width='1' fill='none'/%3E%3Cpath d='M70 66h40' stroke='%23666' stroke-width='1' fill='none'/%3E%3Cpath d='M70 38h40' stroke='%23666' stroke-width='1' fill='none'/%3E%3Cpath d='M70 10h40' stroke='%23666' stroke-width='1' fill='none'/%3E%3Ctext x='240' y='738' font-size='16' text-anchor='middle'%3ES%C3%A4ule 1:%3C/text%3E%3Ctext x='440' y='738' font-size='16' text-anchor='middle'%3ES%C3%A4ule 2:%3C/text%3E%3C/svg%3E",
+     "ratio": 1.1364,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
+    },
+    {
+     "typ": "umbruch"
+    },
+    {
+     "text": "**Trickreich:** Die Achse beginnt nicht bei 0. **Ein Kästchen ist 1.** Schreibt die Zahlen an die Striche.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 660 450' font-family='Arial, sans-serif'%3E%3Cpath d='M120 410H560M120 370H560M120 330H560M120 290H560M120 250H560M120 210H560M120 170H560M120 130H560M120 90H560M120 50H560M120 10H560M120 10V410M160 10V410M200 10V410M240 10V410M280 10V410M320 10V410M360 10V410M400 10V410M440 10V410M480 10V410M520 10V410M560 10V410' stroke='%23aaa' stroke-width='1' fill='none'/%3E%3Cpath d='M120 0V410H570' stroke='%23222' stroke-width='2' fill='none'/%3E%3Cpath d='M70 410h40' stroke='%23666' stroke-width='1' fill='none'/%3E%3Cpath d='M70 370h40' stroke='%23666' stroke-width='1' fill='none'/%3E%3Cpath d='M70 330h40' stroke='%23666' stroke-width='1' fill='none'/%3E%3Cpath d='M70 290h40' stroke='%23666' stroke-width='1' fill='none'/%3E%3Cpath d='M70 250h40' stroke='%23666' stroke-width='1' fill='none'/%3E%3Cpath d='M70 210h40' stroke='%23666' stroke-width='1' fill='none'/%3E%3Cpath d='M70 170h40' stroke='%23666' stroke-width='1' fill='none'/%3E%3Cpath d='M70 130h40' stroke='%23666' stroke-width='1' fill='none'/%3E%3Cpath d='M70 90h40' stroke='%23666' stroke-width='1' fill='none'/%3E%3Cpath d='M70 50h40' stroke='%23666' stroke-width='1' fill='none'/%3E%3Cpath d='M70 10h40' stroke='%23666' stroke-width='1' fill='none'/%3E%3Ctext x='240' y='438' font-size='16' text-anchor='middle'%3ES%C3%A4ule 1:%3C/text%3E%3Ctext x='440' y='438' font-size='16' text-anchor='middle'%3ES%C3%A4ule 2:%3C/text%3E%3C/svg%3E",
+     "ratio": 0.6818,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
+    },
+    {
+     "anw": "Unsere Werbe-Schlagzeile:",
+     "loesung": "Beispiel Karte A: Apfelsaft haut Kirschsaft um!",
+     "niveau": 0,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Unser Trick (diesen Teil nach hinten falten):",
+     "loesung": "Beispiel: Unsere Achse beginnt erst bei 19.",
+     "niveau": 0,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

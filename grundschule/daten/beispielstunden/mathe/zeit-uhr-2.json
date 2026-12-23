@@ -1,0 +1,511 @@
+{
+ "thema": "mathe/zeit-uhr",
+ "titel": "Tropf für Tropf eine Minute: Wir bauen Wasseruhren",
+ "kurz": "Die Kinder markieren an einer eigenen Wasseruhr die Minuten, messen damit, wie lange etwas dauert, und prüfen ihre Uhr gegen die Stoppuhr.",
+ "klasse": "2",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Zeitdauern mit einer selbst gebauten Wasseruhr und mit der Stoppuhr messen und vergleichen",
+  "amk": [
+   "Mit mathematischen Objekten und Werkzeugen arbeiten",
+   "Mathematisch argumentieren"
+  ],
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Größen und Messen",
+   "quelle": {
+    "id": "th26-m-12",
+    "t": "Größen zur Länge, Zeitdauer, Masse und zum Hohlmaß mit verschiedenen Messgeräten messen"
+   }
+  },
+  "kinderziel": "Heute bauen wir eine Uhr aus Wasser und messen damit, wie lange etwas dauert.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Becheruhr und Stoppuhr im Team",
+     "mass": "sorgfältig",
+     "inhalt": "die Wasserstände nach jeder vollen Minute",
+     "op": "markieren"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit der Rollenkarte und zwei Strichen für 1 und 2 Minuten",
+     "erw": "mit vier Minutenstrichen und zusätzlichen Strichen für halbe Minuten"
+    },
+    "pk": [
+     "Mit mathematischen Objekten und Werkzeugen arbeiten"
+    ],
+    "quelle": {
+     "id": "th26-m-12",
+     "t": "Größen zur Länge, Zeitdauer, Masse und zum Hohlmaß mit verschiedenen Messgeräten messen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an der markierten Wasseruhr",
+     "mass": "richtig",
+     "inhalt": "die Dauer von Tätigkeiten",
+     "op": "ablesen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den drei Antworten „unter 1“, „1 bis 2“ und „mehr als 2 Minuten“",
+     "erw": "mit Angaben wie „ungefähr anderthalb Minuten“ und einer Schätzung vorab"
+    },
+    "pk": [
+     "Mit mathematischen Objekten und Werkzeugen arbeiten"
+    ]
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Vergleich mehrerer Wasseruhren",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum gleiche Minuten an verschiedenen Uhren verschieden hohe Striche haben"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satz „Unsere Striche sind anders, weil …“",
+     "erw": "mit zwei Gründen und dem Blick auf die Abstände der Striche"
+    },
+    "pk": [
+     "Mathematisch argumentieren"
+    ]
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "zu Beispielen aus dem Alltag",
+     "mass": "passend",
+     "inhalt": "ein Gerät zum Messen der Zeit",
+     "op": "auswählen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "aus den drei Bildern Wasseruhr, Stoppuhr und Kalender",
+     "erw": "mit einem eigenen Beispiel je Gerät und einer Begründung"
+    },
+    "pk": [
+     "Mathematisch argumentieren"
+    ]
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Lässt ohne ein Wort einen Becher mit Loch über einem klaren Becher tropfen.\nFragt: „Ihr habt keine Uhr. Könnte euch dieser Becher sagen, wie lange ihr zum Aufräumen braucht?“\nFragt: „Woran könnte man sehen, wie viel Zeit vergangen ist?“\nErzählt kurz: Schon vor langer Zeit haben Menschen in Babylonien und Ägypten die Zeit mit Wasser gemessen.\nNennt das Ziel.",
+    "kinder": "Schauen und beschreiben: „Es tropft. Unten wird es mehr.“\nVermuten: „Man kann die Tropfen zählen.“\nAntworten: „Am Wasser unten. Man kann Striche machen.“\nHören zu und lesen das Ziel.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 vorbereitete Becheruhr, Wasser"
+     }
+    ],
+    "kommentar": "Die verstreichende Zeit wird als steigender Wasserstand sichtbar. Die Idee mit den Strichen kommt von den Kindern und begründet den Bau."
+   },
+   {
+    "phase": "Aufbau und Probelauf",
+    "min": 10,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Vormachen",
+     "Erkunden"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zeigt den Aufbau an der Skizze auf dem Blatt.\nVerteilt die Rollenkarten Gießer, Zeitwächter, Markierer, Schreiber.\nErklärt: „Immer bis zum Füllstrich gießen. Die Uhr startet, wenn das Wasser drin ist.“\nLässt einmal kurz eingießen und beobachten, dann zurückschütten. Fragt: „Tropft es bei euch? Könnt ihr unten gut ablesen?“",
+    "kinder": "Vergleichen ihren Aufbau mit der Skizze.\nNehmen ihre Karte.\nSprechen die Regel nach.\nGießen, beobachten, korrigieren den Aufbau und schütten zurück in die Flasche.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe Tablett, Becher mit Loch, Pappdeckel, klarer Becher, Wasserflasche, Tuch"
+     }
+    ],
+    "kommentar": "Der Probelauf klärt die Handgriffe, bevor gemessen wird. Die gleiche Füllmenge ist die wichtigste Regel: Nur dann läuft die Uhr jedes Mal gleich."
+   },
+   {
+    "phase": "Die Uhr bekommt Striche",
+    "min": 16,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch",
+     "Beobachten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Klebt mit jeder Gruppe den Papierstreifen an den unteren Becher.\nStartet für alle gemeinsam: „Gießen!“ und sagt vier Minuten lang jede volle Minute an, während die Stoppuhren mitlaufen.\nFragt zwischendurch: „Wie viel ist in der zweiten Minute dazugekommen? Genauso viel wie in der ersten?“\nLässt zurückschütten, neu füllen und zur Kontrolle noch einmal laufen: „Kommt das Wasser nach 1 Minute wieder beim ersten Strich an?“",
+    "kinder": "Befestigen den Streifen.\nGießen, der Zeitwächter liest die Stoppuhr mit, der Markierer zieht bei jeder Minute einen Strich und schreibt die Zahl dazu.\nVergleichen die Abstände: Oben liegen die Striche enger.\nWiederholen den Lauf und prüfen die Striche.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe Stoppuhr, Papierstreifen, wasserfester Stift"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die Kinder stellen ihre Skala selbst her. Der zweite Lauf prüft, ob die Uhr verlässlich ist, und macht das Messprinzip erfahrbar: gleicher Vorgang, gleiche Dauer.",
+    "auftrag": [
+     "16 Minuten",
+     "Zieht bei jeder vollen Minute einen Strich und prüft in einem zweiten Lauf.",
+     "Im Vierterteam mit Rollen",
+     "Rollenkarten, Stoppuhr, Skizze",
+     "Fertig, wenn die Striche beschriftet sind und der erste im Kontrolllauf stimmt.",
+     "Kontrolllauf mit der Stoppuhr",
+     "Striche an der Wasseruhr"
+    ]
+   },
+   {
+    "phase": "Messaufträge",
+    "min": 22,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Versuch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Liest die vier Aufträge auf dem Protokoll vor und zeigt die Stelle zum Schätzen.\nErklärt: „Wer die Aufgabe macht, wechselt. Die Uhr startet mit der Aufgabe.“\nFragt: „Der Wasserstand liegt zwischen Strich 1 und 2. Was schreibst du?“\nGibt schnellen Gruppen den Auftrag, eine eigene Tätigkeit zu messen oder die Profifrage zu bearbeiten.",
+    "kinder": "Hören zu und überlegen sich eine erste Schätzung.\nVerteilen die vier Aufgaben, jedes Kind macht eine.\nAntworten: „Zwischen 1 und 2 Minuten.“\nSchätzen, gießen, handeln, lesen ab, notieren und füllen neu.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Schulranzen, Abschreibsatz auf Karte, je Gruppe 20 Bausteine"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Schätzen vor dem Messen schärft die Vorstellung von einer Minute. Die Uhr wird für echte Fragen gebraucht, und „zwischen zwei Strichen“ ist eine vollwertige Angabe.",
+    "auftrag": [
+     "22 Minuten",
+     "Schätzt, messt mit der Wasseruhr und tragt ein.",
+     "Im Vierterteam, jedes Kind führt eine Aufgabe aus",
+     "Minutenstriche, Protokoll mit drei Antworten",
+     "Fertig, wenn A bis D gemessen sind.",
+     "Zwei Kinder lesen ab, erst bei Einigkeit wird geschrieben.",
+     "Messprotokoll"
+    ]
+   },
+   {
+    "phase": "Bewegungspause",
+    "min": 4,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [],
+    "lehrer": "Sagt an: „Bewegt euch wie Tropfen, die langsam fallen, dann wie ein Wasserfall.“\nLässt zum Schluss alle 10 Sekunden lang ganz still stehen.",
+    "kinder": "Bewegen sich am Platz langsam und schnell und stehen dann still.",
+    "medien": [],
+    "kommentar": "Nach dem langen Sitzen und genauen Schauen lockern sich die Kinder. Langsam und schnell greifen die Tropfgeschwindigkeit auf."
+   },
+   {
+    "phase": "Uhrenprobe",
+    "min": 12,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch",
+     "Präsentation"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Verdeckt die große Stoppuhr und sagt: „Gießen! Ruft leise Stopp und hebt die Hand, wenn eure Wasseruhr 2 Minuten zeigt.“\nNotiert für jede Gruppe die Zeit an der Tafel.\nStellt drei untere Becher nebeneinander und fragt: „Alle Striche heißen 2 Minuten. Warum sitzen sie verschieden hoch?“\nFragt: „Schaut auf die Abstände. Warum rücken die Striche oben zusammen?“",
+    "kinder": "Gießen auf das Zeichen und beobachten nur ihre Uhr.\nHeben die Hand und hören ihre Zeit, etwa 1 Minute 55 Sekunden.\nVermuten: „Die Löcher sind verschieden groß. Die Becher sind unten verschieden breit.“\nVermuten: „Wenn oben weniger Wasser ist, tropft es langsamer.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "verdeckte Stoppuhr, Tafel, die Wasseruhren"
+     }
+    ],
+    "kommentar": "Die Uhren werden an einer gemeinsamen Zeit geprüft. So wird deutlich: Die Minute ist überall gleich, der Strich gehört aber nur zur eigenen Uhr."
+   },
+   {
+    "phase": "Welche Uhr wann?",
+    "min": 8,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Think-Pair-Share",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Zeigt drei Bilder: Wasseruhr, Stoppuhr, Kalender.\nFragt nacheinander: „Womit messt ihr das Zähneputzen? Einen 50-Meter-Lauf? Wie lange es noch bis zu den Ferien dauert?“\nFragt: „Wann reicht die Wasseruhr, wann nicht?“",
+    "kinder": "Betrachten die Bilder.\nÜberlegen allein, dann zu zweit, und zeigen auf ein Bild: etwa Wasseruhr oder Stoppuhr, Stoppuhr, Kalender.\nAntworten: „Beim Lauf ist sie zu ungenau.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Bilder von Wasseruhr, Stoppuhr, Kalender"
+     }
+    ],
+    "kommentar": "Das Messgerät wird nach dem Zweck gewählt. So bekommt die eigene Uhr ihren Platz neben den gebräuchlichen Geräten."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Fragt: „Was hat eure Uhr gut gemessen, was schlecht?“\nFragt: „Ein Kind füllt den Becher nur halb. Was passiert mit den Strichen?“\nLässt den Satz beenden: „Eine Minute dauert so lange wie …“\nDaumenprobe: „Ich kann an der Wasseruhr ablesen, wie lange etwas dauert.“",
+    "kinder": "Nennen Beispiele aus dem Protokoll.\nAntworten: „Es tropft langsamer und hört früher auf, dann stimmen die Striche nicht.“\nSagen etwa: „… wie unsere Hampelmänner zweimal.“\nZeigen den Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "die Protokolle"
+     }
+    ],
+    "kommentar": "Der halbvolle Becher prüft, ob die Kinder die Bedingung der Messung verstanden haben. Der eigene Vergleichssatz schafft einen Stützpunkt für die Minute."
+   }
+  ],
+  "material": "Je Gruppe (6 Gruppen): 1 Tablett, 1 Joghurtbecher mit kleinem Loch im Boden und rotem Füllstrich, 1 Pappdeckel mit rundem Loch zum Einhängen, 1 klarer, gerader Kunststoffbecher, 1 Papierstreifen (senkrecht außen aufgeklebt), 1 wasserfester Stift, Klebeband, 1 Stoppuhr, 1 Flasche mit 0,5 l Wasser, 1 Tuch, 20 Bausteine, 1 Blatt „Wasseruhr-Protokoll“, 4 Rollenkarten\nRollenkarten mit Bild: Gießer (Flasche), Zeitwächter (Stoppuhr), Markierer (Stift), Schreiber (Blatt)\nAbschreibsatz auf 6 Karten: „Am Montag gießt Mira die Blumen und Yusuf wischt die Tafel.“\nLehrkraft: 1 Becheruhr zum Zeigen, große Stoppuhr, je 1 Bild von Wasseruhr, Stoppuhr und Kalender, 2 Ersatzbecher mit Loch, Eimer, Lappen",
+  "notizen": "Didaktischer Schwerpunkt\n– Dauer messen mit einem Vorgang, der jedes Mal gleich abläuft. Uhrzeiten ablesen und rechnen sind nicht Thema.\n– Die Wasseruhr tropft langsamer, je weniger Wasser oben steht. Deshalb immer gleich füllen, und die Striche haben nicht alle denselben Abstand.\nVorher ausprobieren\n– Löcher mit einer heißen Nadel oder einem dünnen Nagel stechen, nicht vor den Kindern.\n– Vom Füllstrich aus muss es mindestens 5 Minuten lang tropfen oder dünn laufen. Läuft er schneller leer, ein kleineres Loch stechen.\n– Die Minutenstriche müssen mindestens einen halben Zentimeter auseinanderliegen. Sonst einen schmaleren unteren Becher nehmen.\n– Prüfen, ob der obere Becher sicher im Pappdeckel hängt, ohne unten ins Wasser zu tauchen.\nAblauf am Gerät\n– Vor jedem Lauf: oberen Becher leer tropfen lassen oder ausgießen, unteren Becher in die Flasche zurückschütten, bis zum Füllstrich gießen.\nErwartete Ergebnisse\n– A Ranzen aus- und einräumen: meist 1 bis 2 Minuten\n– B 20 Hampelmänner: meist unter 1 Minute\n– C Satz abschreiben und D Turm aus 20 Bausteinen: je nach Kind verschieden, jede abgelesene Angabe ist richtig.\nDifferenzierung\n– Basis: feste Rolle mit Bildkarte für den Aufbau, Striche für 1 und 2 Minuten ansehen, eine der drei Antworten vom Blatt abschreiben.\n– Erweitert: halbe Minuten mit der Stoppuhr zusätzlich markieren, eine schnellere oder langsamere Uhr planen.\n– Alle gießen, messen und lesen ab. Die Rollen wechseln beim Kontrolllauf.\nSicherheit\n– Nur Kunststoffbecher. Nadel und Nagel bleiben bei der Lehrkraft.\n– Wasser auf dem Boden sofort aufwischen, nicht zwischen den Tischen rennen. Keine Geräte mit Stromkabel auf den Tischen.\nWenn die Zeit knapp wird\n– Nur Aufträge A und B messen. „Welche Uhr wann?“ in die Reflexion ziehen.",
+  "sachanalyse": "Die Wasseruhr\n– Eine Wasseruhr entsteht aus einem Becher mit Loch über einem Glas, nach jeder Minute wird der Wasserstand markiert [[pkepkzm 1]]\n– Solche Zeitmesser verdeutlichen mit nicht standardisierten Einheiten das Prinzip des Messens [[pkepkzm 1]]\n– Ohne heutige Uhren maß man Zeit etwa mit Wasseruhren bei Babyloniern und Ägyptern und mit Sanduhren im Mittelalter [[pkepkzm 1]]\nDauer vorstellen und überprüfen\n– Zeit ist messbar, aber nicht sichtbar, und wird sehr subjektiv wahrgenommen [[pkepkzeit 1]]\n– Schätzungen sollten immer mit einer Stoppuhr oder Analoguhr überprüft werden [[pkepkzeit 1]]\n– Zeitspannen lassen sich auch über vergleichbare Dauern angeben, etwa so lange wie Zähneputzen [[pkepkzeit 1]]\n– Kurze Übungen zur Zeitdauer sollen über das Schuljahr verteilt wiederkehren [[pkepkzeit 1]]\nMessgeräte und Skalen\n– Kinder wählen für Anlässe wie Zähneputzen, Lauf oder Weihnachten ein Messgerät aus und begründen [[pkepkmku]]\n– Wer Abstände auf Skalen noch nicht als Einheiten erkennt, braucht Messerfahrungen und das eigene Erstellen von Skalen [[pkepkmku]]",
+  "lernvoraussetzungen": "Die Kinder kennen die Wörter Minute und Sekunde und haben eine Stoppuhr schon gesehen. Sie zählen sicher und vergleichen „länger“ und „kürzer“. Arbeit im Vierterteam mit Rollen ist bekannt, Uhrzeiten ablesen ist nicht nötig.",
+  "lv": {
+   "vw": [
+    {
+     "t": "wissen, dass die Stoppuhr eine Dauer misst, und sie starten und stoppen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "sorgfältig gießen und einen Stand markieren",
+     "kb": "methode",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "im Team auf das Partnerkind warten und eine Rolle übernehmen",
+     "kb": "selbst",
+     "tz": [
+      1
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Jede Wasseruhr zeigt die Minute an derselben Höhe."
+    },
+    {
+     "t": "Die Striche müssen alle gleich weit auseinanderliegen."
+    },
+    {
+     "t": "Wer sich schneller bewegt, lässt auch die Uhr schneller laufen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Rollenkarten mit Bild und drei feste Antworten für die Basis",
+     "art": "diff"
+    },
+    {
+     "t": "halbe Minuten und Uhrenplanung für Schnelle",
+     "art": "diff"
+    },
+    {
+     "t": "Satzanfänge „länger als“, „kürzer als“, „zwischen“ an der Tafel",
+     "art": "sprache"
+    },
+    {
+     "t": "alle Becher vorher mit Wasser testen",
+     "art": "material"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann mit Becheruhr und Stoppuhr im Team sorgfältig die Wasserstände nach jeder vollen Minute markieren.",
+   "Der Schüler kann an der markierten Wasseruhr richtig die Dauer von Tätigkeiten ablesen.",
+   "Der Schüler kann beim Vergleich mehrerer Wasseruhren mit eigenen Worten begründen, warum gleiche Minuten an verschiedenen Uhren verschieden hohe Striche haben.",
+   "Der Schüler kann zu Beispielen aus dem Alltag passend ein Gerät zum Messen der Zeit auswählen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Wasseruhr-Protokoll",
+   "s": {
+    "titel": "Unsere Wasseruhr",
+    "groesse": 15,
+    "lin": "3"
+   },
+   "bs": [
+    {
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='520' height='270' viewBox='0 0 520 270'%3E%3Cpath d='M205 45 L225 115 L295 115 L315 45' stroke='%23111111' stroke-width='3' fill='none' stroke-linejoin='round'/%3E%3Cpath d='M216 85 L223 111 L297 111 L304 85 Z' fill='%23bfe0ff'/%3E%3Cpath d='M175 95 L215 95 M305 95 L345 95' stroke='%23111111' stroke-width='3' fill='none' stroke-linejoin='round'/%3E%3Cpath d='M190 95 L198 250 L322 250 L330 95' stroke='%23111111' stroke-width='3' fill='none' stroke-linejoin='round'/%3E%3Cpath d='M197 222 L198 248 L322 248 L323 222 Z' fill='%23bfe0ff'/%3E%3Ccircle cx='260' cy='130' r='4' fill='%233a8fd8'/%3E%3Ccircle cx='260' cy='160' r='4' fill='%233a8fd8'/%3E%3Cpath d='M300 225 L340 225' stroke='%23d00000' stroke-width='2' fill='none'/%3E%3Cpath d='M300 208 L340 208' stroke='%23d00000' stroke-width='2' fill='none'/%3E%3Ctext x='20' y='40' font-family='sans-serif' font-size='18'%3EBecher mit Loch%3C/text%3E%3Cpath d='M165 36 L205 55' stroke='%23111111' stroke-width='2' fill='none'/%3E%3Ctext x='20' y='100' font-family='sans-serif' font-size='18'%3EPappe%3C/text%3E%3Cpath d='M85 95 L175 95' stroke='%23111111' stroke-width='2' fill='none'/%3E%3Ctext x='372' y='215' font-family='sans-serif' font-size='18'%3EStriche:%3C/text%3E%3Ctext x='372' y='238' font-family='sans-serif' font-size='18'%3E1 Minute, 2 %E2%80%A6%3C/text%3E%3Cpath d='M368 216 L342 220' stroke='%23111111' stroke-width='2' fill='none'/%3E%3Ctext x='20' y='235' font-family='sans-serif' font-size='18'%3Eklarer Becher%3C/text%3E%3Cpath d='M140 230 L194 230' stroke='%23111111' stroke-width='2' fill='none'/%3E%3C/svg%3E",
+     "ratio": 0.519,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
+    },
+    {
+     "titel": "So baut ihr",
+     "text": "1. Stellt den klaren Becher auf das Tablett und klebt den Papierstreifen an.\n2. Legt die Pappe darauf und hängt den Becher mit Loch hinein.\n3. Gießt immer bis zum roten Füllstrich.\n4. Zieht nach jeder Minute einen Strich und schreibt die Zahl dazu.",
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "typ": "umbruch"
+    },
+    {
+     "zellen": [
+      [
+       "Auftrag",
+       "Wir schätzen",
+       "Die Wasseruhr zeigt"
+      ],
+      [
+       "A Ranzen aus- und einräumen",
+       "",
+       ""
+      ],
+      [
+       "B 20 Hampelmänner",
+       "",
+       ""
+      ],
+      [
+       "C den Satz abschreiben",
+       "",
+       ""
+      ],
+      [
+       "D Turm aus 20 Steinen",
+       "",
+       ""
+      ],
+      [
+       "E unsere Idee:",
+       "",
+       ""
+      ]
+     ],
+     "zl": 6,
+     "sp": 3,
+     "kopf": true,
+     "zh": 15,
+     "align": "links",
+     "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "titel": "So kannst du antworten",
+     "text": "unter 1 Minute · zwischen 1 und 2 Minuten · mehr als 2 Minuten",
+     "stil": "tipp",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Unsere Striche sitzen anders als bei der Nachbargruppe, weil …",
+     "loesung": "Zum Beispiel: … unser Loch und unser unterer Becher anders sind. Jede Uhr braucht eigene Striche.",
+     "niveau": 0,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Für Profis: Wie baut ihr eine Uhr, die langsamer läuft?",
+     "loesung": "Zum Beispiel: ein kleineres Loch in den Becher stechen lassen und neue Striche machen.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

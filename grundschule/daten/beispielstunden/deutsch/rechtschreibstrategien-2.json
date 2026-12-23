@@ -1,0 +1,535 @@
+{
+ "thema": "deutsch/rechtschreibstrategien",
+ "titel": "Sprechstunde in der Wörterklinik: Welche Hilfe braucht das Wort?",
+ "kurz": "Als Ärzteteams finden die Kinder bei kranken Wörtern die Stolperstelle, wählen die passende Hilfe und beweisen sie.",
+ "klasse": "3",
+ "dauer": 45,
+ "funktion": "Übung",
+ "plan": {
+  "grobziel": "Rechtschreibhilfen passend auswählen, anwenden und die Wahl begründen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Schreiben",
+   "quelle": {
+    "id": "th26-d-11",
+    "t": "Rechtschreibstrategien anwenden und reflektieren"
+   }
+  },
+  "grobziel2": "Schreibweisen an Wortbausteinen und verwandten Wörtern untersuchen",
+  "grobMeta2": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Sprache und Sprachgebrauch untersuchen",
+   "quelle": {
+    "id": "th26-d-einsichten",
+    "t": "Rechtschreibregeln und -strategien anwenden"
+   }
+  },
+  "kinderziel": "Heute machen wir kranke Wörter gesund und entscheiden, was jedes Wort braucht.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an falsch geschriebenen Patientenwörtern",
+     "mass": "genau",
+     "inhalt": "die Stolperstelle",
+     "op": "markieren"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "bei Wörtern mit einer Stolperstelle und lautem Vorsprechen im Team",
+     "erw": "auch bei zusammengesetzten Wörtern an der Nahtstelle"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "zu zweit im Ärzteteam",
+     "mass": "passend",
+     "inhalt": "zu jedem Wort eine Rechtschreibhilfe",
+     "op": "auswählen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "kb": "Schreiben",
+    "diff": {
+     "an": true,
+     "basis": "mit den fünf Bildkarten der Hilfen zum Hinlegen",
+     "erw": "ohne Karten und auch bei Wörtern, die zwei Schritte brauchen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Ärztekonferenz",
+     "mass": "mit einem Beweiswort oder einer Begründung",
+     "inhalt": "die gewählte Hilfe",
+     "op": "erklären"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "III",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Mein Beweis ist …“",
+     "erw": "mit der Erklärung, warum eine andere Hilfe nicht wirkt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in einem eigenen Text",
+     "mass": "ehrlich",
+     "inhalt": "eine unsichere Stelle",
+     "op": "prüfen"
+    },
+    "th": [
+     "selbst",
+     "methode"
+    ],
+    "ab": "II",
+    "kb": "Schreiben",
+    "diff": {
+     "an": true,
+     "basis": "an einem Wort, das das Kind mit Punkt markiert hat",
+     "erw": "an zwei Wörtern mit verschiedenen Hilfen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Notaufnahme",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Rollenspiel"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zieht einen weißen Kittel oder ein Tuch über, legt eine große Wortkarte „Beume“ auf einen Stuhl, die „Trage“.\nSagt nichts und zeigt nur auf die Karte. Danach: „Diesem Wort geht es nicht gut. Wo tut es weh?“\nLässt die Stelle einkreisen und fragt: „Was hilft? Schneiden, verbinden oder ein Verwandter?“\nHeilt mit den Kindern: „Baum, also Bäume.“ Sagt: „Heute seid ihr die Ärzteteams. Ihr findet die Stelle, wählt die Hilfe und beweist sie.“",
+    "kinder": "Lesen die Karte und kichern über den Patienten.\nZeigen auf „eu“: „Da stimmt etwas nicht.“\nSchlagen vor: „Es kommt von Baum.“\nSprechen den Beweis mit: „Baum, Bäume.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Kittel oder Tuch, Stuhl als Trage"
+     },
+     {
+      "typ": "frei",
+      "name": "Wortkarte „Beume“ groß"
+     }
+    ],
+    "kommentar": "Ein einziger Fall zeigt den Dreischritt Stelle, Hilfe, Beweis, bevor die Teams ihn selbst anwenden.",
+    "kommentarAp": "Das Spiel nimmt dem Fehler die Schwere, denn krank ist das Wort und nicht ein Kind."
+   },
+   {
+    "phase": "Sprechstunde: Die Ärzteteams untersuchen",
+    "min": 17,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Rollenspiel",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1,
+     2,
+     3
+    ],
+    "lehrer": "Teilt jedem Kind ein Blatt „Befundzettel“ aus; Basis-Teams bekommen die fünf Hilfekarten dazu, Oberarzt-Teams Blatt 2 in Reserve.\nErklärt am ersten Patienten: „Ein Kind untersucht und spricht, das andere prüft. Dann schreiben beide. Beim nächsten tauscht ihr.“\nGeht herum und fragt: „Zeig mir die Stelle. Warum genau diese Hilfe?“\nSagt zu fertigen Teams: „Nehmt die Oberarzt-Fälle. Manchen hilft das Verlängern nicht.“",
+    "kinder": "Lesen den Patienten laut und kreisen die kranke Stelle ein.\nWählen die Hilfe und suchen ein Beweiswort, zum Beispiel: Diebe.\nWechseln die Rolle nach jedem Patienten.\nSchreiben das gesunde Wort; fertige Teams untersuchen Fahrad, Burktor, liept, Opst und Medchen.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "je Basis-Team 5 Hilfekarten"
+     },
+     {
+      "typ": "frei",
+      "name": "Wörterbuch auf jedem Gruppentisch"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die Kinder müssen zwischen mehreren Hilfen entscheiden. Falsche Wörter werden bewusst als Patienten gezeigt und sofort repariert.",
+    "kommentarAp": "Rollenwechsel gibt beiden Arbeit; Hilfekarten zum Hinlegen entlasten ohne aus dem Spiel zu nehmen.",
+    "auftrag": [
+     "15 Minuten",
+     "Findet bei jedem Patienten Stelle, Hilfe, Beweis und gesundes Wort.",
+     "Zu zweit als Ärzteteam",
+     "Hilfekarten, Wörterbuch, Tafelbild",
+     "Fertig, wenn fünf Patienten gesund sind.",
+     "Sprecht den Beweis leise vor und vergleicht am Gruppentisch.",
+     "Befundzettel, danach Oberarzt-Fälle"
+    ]
+   },
+   {
+    "phase": "Konferenz: Schwierige Fälle",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Ruft die Teams mit „Ärztekonferenz“ zusammen. Fragt: „Welcher Patient hat euch Sorgen gemacht?“\nSchreibt „Fater“ an: „Hilft Verlängern?“ Lässt beide Meinungen gelten und prüft mit dem Wörterbuch.\nFragt bei „Waltweg“: „Warum erst schneiden?“\nSagt: „Zweifeln ist gut. Ärzte fragen auch nach.“",
+    "kinder": "Nennen ihren Sorgenpatienten und den Beweis.\nSagen: „Fater wird länger zu Väter, man hört trotzdem kein V. Das muss ich mir merken.“\nZeigen: „Wald und Weg, dann Wälder, jetzt hört man das d.“\nÄndern ihren Zettel, wenn der Beweis sie überzeugt.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel mit den fünf Hilfen"
+     },
+     {
+      "typ": "frei",
+      "name": "Wörterbuch"
+     }
+    ],
+    "kommentar": "Verschiedene Meinungen werden geprüft statt von der Lehrkraft entschieden. Der Fall, in dem Verlängern nicht hilft, macht die Wahl nötig.",
+    "kommentarAp": "Die Konferenz macht Unsicherheit zum normalen Teil der Arbeit."
+   },
+   {
+    "phase": "Nachsorge: Mein eigenes Wort",
+    "min": 5,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Sagt: „Sucht in eurem letzten Text eine Stelle, bei der ihr unsicher seid. Ein kleiner Punkt darunter.“\nHilft, wenn ein Kind nichts findet: „Lies deinen Satz langsam. Wo würdest du nachfragen?“",
+    "kinder": "Blättern im Heft, setzen einen Punkt, wählen eine Hilfe und schreiben Wort und Hilfe auf den Befundzettel.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "eigene Hefte mit einem Text"
+     },
+     {
+      "typ": "frei",
+      "name": "Befundzettel Aufgabe 2"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Der Transfer auf eigene Wörter entscheidet, ob die Kinder die Hilfen auch ohne Spiel nutzen.",
+    "kommentarAp": "Jedes Kind arbeitet still und nur an seinem eigenen Zweifel.",
+    "auftrag": [
+     "5 Minuten",
+     "Punkte eine unsichere Stelle, wähle eine Hilfe und prüfe.",
+     "Allein",
+     "Hilfen an der Tafel, Wörterbuch",
+     "Fertig, wenn Wort und Hilfe auf dem Zettel stehen.",
+     "Selbst im Wörterbuch nachsehen",
+     "eigener Text, Befundzettel"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Exit-Ticket"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Hält die fünf Hilfekarten hoch: „Welche habt ihr heute am meisten gebraucht?“\nFragt: „Wann reicht Hören nicht?“\nDiktiert auf den Zettel: „Zweig“. „Schreibt das Wort und eure Hilfe.“\nSammelt die Zettel ein.",
+    "kinder": "Nennen eine Hilfe und ein Beispiel aus der Sprechstunde.\nAntworten: „Bei Beume, weil man es so hört wie Bäume.“\nSchreiben „Zweig, verlängern: Zweige“.\nGeben den Zettel ab.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "5 Hilfekarten"
+     },
+     {
+      "typ": "frei",
+      "name": "je Kind ein kleiner Zettel"
+     }
+    ],
+    "kommentar": "Das neue Wort zeigt, ob jedes Kind allein die passende Hilfe wählt.",
+    "kommentarAp": "Der kurze Zettel gibt auch stillen Kindern eine Stimme und wird nicht benotet."
+   }
+  ],
+  "material": "Kittel oder Tuch, Stuhl als „Trage“, Wortkarte „Beume“\nJe Kind Blatt 1 „Befundzettel“; Blatt 2 „Oberarzt-Fälle“ für die erweiterten und schnellen Teams\nFür Basis-Teams je 5 Hilfekarten: „Mitsprechen“ (Mund), „Verlängern“ (langer Pfeil), „Ableiten“ (zwei Verwandte), „Zerlegen“ (Schere), „Merken oder Nachschlagen“ (Buch); dieselben 5 groß an der Tafel\n6 Wörterbücher, je Kind ein Heft mit eigenem Text und ein kleiner Zettel; Timer",
+  "notizen": "Didaktischer Schwerpunkt\n– Nicht eine neue Strategie, sondern die Wahl: erst die Stelle, dann die Hilfe, dann der Beweis.\n– Manche Wörter lassen mehrere Wege zu. Zählt ein Weg mit richtigem Beweis, gilt er.\n\nLösungen\n– Beume: Ableiten, Baum, Bäume.\n– Diep: Verlängern, Diebe, Dieb. komt: Verlängern (Grundform), kommen, kommt.\n– Waltweg: Zerlegen in Wald und Weg, dann Wälder, Waldweg.\n– Fater: Merken oder Nachschlagen, Vater. Krokdil: Mitsprechen, Kro-ko-dil, Krokodil.\n– Fahrad: Zerlegen, fahr und Rad, zwei r: Fahrrad. Burktor: Zerlegen und Burgen, Burgtor.\n– liept: Grundform lieben, liebt. Opst und Medchen: Verlängern und Ableiten helfen Kindern nicht, merken oder nachschlagen: Obst, Mädchen.\n\nDifferenzierung\n– Basis: Befundzettel mit Hilfekarten zum Hinlegen und Vorsprechen im Team.\n– Erweitert: Blatt 2 mit Fällen, die zwei Schritte oder das Merken brauchen.\n– Sprache: Die Wörter Dieb, Krokodil, Burgtor mit Geste oder Bild klären.\n\nWenn die Zeit knapp wird\n– Nachsorge nur mündlich ankündigen und in die Wochenplanarbeit legen.\n– In der Konferenz nur Fater oder Waltweg besprechen.",
+  "sachanalyse": "Die passende Hilfe wählen\n– Bei jedem Wort entscheidet man, welche Strategie hilft: Mitsprechen, Nachdenken, Merken, Nachschlagen oder Kontrollieren [[gwb 202–205]]\n– Zum Nachdenken gehören Fragen wie b oder p, ein oder zwei Konsonanten, ä oder e, verschiedene Wortbausteine [[gwb 203]]\n– Wer unsicher ist, dem hilft das Nachschlagen im Wörterbuch [[gwb 204]]\n– Regelwissen allein genügt nicht; zu einer Begründung gehört die Folgerung, etwa Gefahr kommt von fahren, also mit a-h [[mann10 16]]\nAbleiten und Nahtstellen\n– Man schreibt ä oder äu, wenn es ein verwandtes Wort mit a oder au gibt, sonst e oder eu [[betzdroll20 76]]\n– Für manche Wörter wie Mädchen finden Kinder kein verwandtes Wort [[betzdroll20 75–76]]\n– Schreibungen wie Waltweg entstehen, wenn das Wort nicht in seine Bausteine zerlegt wird [[betzdroll20 161]]\n– An der Nahtstelle zweier Bausteine hört man oft nur einen Laut, geschrieben werden beide wie in Fahrrad [[betzdroll20 80–82, 161]]\nZweifel und Gespräch\n– Zweifel sind erwünscht: Die unsichere Stelle wird mit Bleistift markiert und dann geprüft [[kleinschm13 46–47]]\n– Im Rechtschreibgespräch zählt zunächst jede begründete Antwort, die Gruppe prüft sie, die Lehrkraft hält sich zurück [[kleinschm13 45]]",
+  "lernvoraussetzungen": "Die Kinder haben Mitsprechen, Verlängern, Ableiten und Merken schon einzeln geübt. Sie schreiben eigene kurze Texte und schlagen mit Hilfe im Wörterbuch nach.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Silben sprechen und Wörter verlängern",
+     "kb": "methode",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "zu einem Wort ein verwandtes Wort nennen",
+     "kb": "sach",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "im Wörterbuch ein Wort finden",
+     "kb": "methode",
+     "tz": [
+      2,
+      4
+     ]
+    },
+    {
+     "t": "im Team eine Meinung anhören und prüfen",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Wörter mit Auslautverhärtung werden so geschrieben, wie man sie hört, zum Beispiel Diep."
+    },
+    {
+     "t": "Zusammengesetzte Wörter werden nicht in Bausteine zerlegt.",
+     "b": [
+      "betzdroll20",
+      "161"
+     ]
+    },
+    {
+     "t": "Eine Hilfe, etwa Verlängern, passe immer."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Fünf Hilfekarten zum Hinlegen für Basis-Teams",
+     "art": "diff"
+    },
+    {
+     "t": "Oberarzt-Fälle für schnelle Teams",
+     "art": "diff"
+    },
+    {
+     "t": "Fachwörter der Hilfen mit Bild an der Tafel",
+     "art": "sprache"
+    },
+    {
+     "t": "Wörterbücher auf den Gruppentischen verteilen",
+     "art": "material"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können an falsch geschriebenen Patientenwörtern genau die Stolperstelle markieren.",
+   "Die Schülerinnen und Schüler können zu zweit im Ärzteteam passend zu jedem Wort eine Rechtschreibhilfe auswählen.",
+   "Die Schülerinnen und Schüler können in der Ärztekonferenz mit einem Beweiswort oder einer Begründung die gewählte Hilfe erklären.",
+   "Die Schülerinnen und Schüler können in einem eigenen Text ehrlich eine unsichere Stelle prüfen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Befundzettel",
+   "s": {
+    "titel": "Befundzettel aus der Wörterklinik",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "titel": "Unsere Hilfen",
+     "text": "Mitsprechen · Verlängern · Ableiten · Zerlegen · Merken oder Nachschlagen",
+     "stil": "tipp",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "zellen": [
+      [
+       "kranker Patient",
+       "Diese Hilfe",
+       "Mein Beweis",
+       "gesund"
+      ],
+      [
+       "Diep",
+       "[Verlängern]",
+       "[Diebe]",
+       "[Dieb]"
+      ],
+      [
+       "komt",
+       "[Verlängern]",
+       "[kommen]",
+       "[kommt]"
+      ],
+      [
+       "Waltweg",
+       "[Zerlegen]",
+       "[Wald, Wälder]",
+       "[Waldweg]"
+      ],
+      [
+       "Fater",
+       "[Merken]",
+       "[Wörterbuch]",
+       "[Vater]"
+      ],
+      [
+       "Krokdil",
+       "[Mitsprechen]",
+       "[Kro-ko-dil]",
+       "[Krokodil]"
+      ]
+     ],
+     "zl": 6,
+     "sp": 4,
+     "kopf": true,
+     "zh": 20,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "anw": "Kreise die kranke Stelle ein. Fülle den Befund aus.",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Nachsorge: Schreibe ein Wort aus deinem Text auf, bei dem du unsicher bist, und deine Hilfe.",
+     "loesung": "Zum Beispiel: Zwerg, verlängern: Zwerge.",
+     "niveau": 2,
+     "z": 4,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Oberarzt-Fälle",
+   "s": {
+    "titel": "Oberarzt-Fälle",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "zellen": [
+      [
+       "kranker Patient",
+       "Diese Hilfe",
+       "Mein Beweis",
+       "gesund"
+      ],
+      [
+       "Fahrad",
+       "[Zerlegen]",
+       "[fahr + Rad]",
+       "[Fahrrad]"
+      ],
+      [
+       "Burktor",
+       "[Zerlegen]",
+       "[Burgen]",
+       "[Burgtor]"
+      ],
+      [
+       "liept",
+       "[Verlängern]",
+       "[lieben]",
+       "[liebt]"
+      ],
+      [
+       "Opst",
+       "[Merken]",
+       "[Wörterbuch]",
+       "[Obst]"
+      ],
+      [
+       "Medchen",
+       "[Merken]",
+       "[Wörterbuch]",
+       "[Mädchen]"
+      ]
+     ],
+     "zl": 6,
+     "sp": 4,
+     "kopf": true,
+     "zh": 20,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "anw": "Diese Patienten sind schwer krank. Manche brauchen zwei Schritte.",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Bei welchem Patienten hilft Verlängern nicht? Begründe.",
+     "loesung": "Zum Beispiel bei Opst: Es gibt keine längere Form, in der man das b hört. Das Wort merke ich mir.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Erfinde selbst einen Patienten für ein anderes Team. Schreibe ihn krank und darunter gesund.",
+     "loesung": "Zum Beispiel: Bilt, gesund Bild.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,503 @@
+{
+ "thema": "mathe/zufall",
+ "titel": "Glücksräder auf Bestellung für unseren Klassenjahrmarkt",
+ "kurz": "Die Kinder bauen Glücksräder nach Bestellungen wie „Gelb ist unmöglich“, testen sie 40-mal und prüfen beim Jahrmarkt die Chancen.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Gewinnchancen an Glücksrädern einschätzen, vergleichen und durch gezieltes Gestalten verändern",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Daten und Zufall",
+   "quelle": {
+    "id": "th26-m-22",
+    "t": "den Einfluss von Bedingungen und deren Veränderungen auf die Wahrscheinlichkeit erkennen und beschreiben"
+   }
+  },
+  "amk": [
+   "Mathematisch argumentieren",
+   "Mathematisch kommunizieren"
+  ],
+  "kinderziel": "Heute bauen wir Glücksräder, die genau so gewinnen, wie es bestellt wurde.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Vergleich zweier Glücksräder",
+     "mass": "mit Hinweis auf die Fläche",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum man eher auf das eine Rad setzt"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "durch Zählen der Felder je Farbe",
+     "erw": "mit dem Vergleich „ist wahrscheinlicher als“ und „hat die gleiche Chance wie“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "nach einer Bestellkarte",
+     "mass": "passend",
+     "inhalt": "ein Glücksrad mit acht gleich großen Feldern",
+     "op": "entwerfen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit zwei Farben und den Wörtern sicher, möglich, unmöglich",
+     "erw": "mit ungleich großen Flächen und einer Punkteregel, die das Spiel fair macht"
+    },
+    "quelle": {
+     "id": "th26-m-22",
+     "t": "den Einfluss von Bedingungen und deren Veränderungen auf die Wahrscheinlichkeit erkennen und beschreiben"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "bei 40 Drehungen in der Gruppe",
+     "mass": "vollständig",
+     "inhalt": "die Ergebnisse in einer Strichliste",
+     "op": "festhalten"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "als Drehende oder Schreibende mit farbigen Strichzeilen",
+     "erw": "mit einer Vermutung vor dem Drehen und dem Vergleich danach"
+    },
+    "quelle": {
+     "id": "th26-m-22",
+     "t": "Zufallsexperimente wie Drehen eines Glücksrades oder Ziehen von Kugeln aus einem Beutel durchführen und die Ergebnisse beschreiben"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Jahrmarkt an fremden Rädern",
+     "mass": "mit den Wörtern sicher, wahrscheinlich, möglich und unmöglich",
+     "inhalt": "die Chancen",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit den Bildkarten sicher, möglich, unmöglich",
+     "erw": "mit einem Satz, warum fünf Drehungen die Bestellung nicht beweisen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Auf welches Rad setzt du?",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Hängt zwei Räder mit 8 Feldern auf: Rad 1 mit 4 roten und 4 blauen, Rad 2 mit 7 roten und 1 blauen Feld.\nFragt: „Du gewinnst bei Blau. Welches Rad nimmst du?“\nDreht Rad 2 fünfmal mit der Büroklammer (flach auf dem Tisch, ein Kind nennt die Farbe).\nNennt das Vorhaben: „Für unseren Jahrmarkt baut jede Gruppe ein Rad auf Bestellung.“",
+    "kinder": "Stellen sich vor das gewählte Rad.\nBegründen: „Bei Rad 1 ist die blaue Fläche größer.“ „Beide haben Blau, also ist es egal.“\nSehen: Blau kommt bei Rad 2 selten, kann aber kommen.\nHören den Auftrag und überlegen, was eine Bestellung sein könnte.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "zwei große Räder, Büroklammer, Bleistift"
+     }
+    ],
+    "kommentar": "Beide Räder zeigen dieselben Farben. So kann nur die Fläche den Unterschied erklären, und die Idee „jede Farbe ist gleich wahrscheinlich“ kommt zur Sprache."
+   },
+   {
+    "phase": "Werkstatt: Bestellung entwerfen",
+    "min": 15,
+    "soz": [
+     "ea",
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Lernwerkstatt",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Lässt jede Gruppe eine Bestellkarte ziehen (Basisgruppen aus dem Stapel 1 und 2, Erweitert aus 5 und 6, die anderen aus 3 und 4).\nZeigt das Blatt: „Erst malt jedes Kind seinen Vorschlag, dann einigt ihr euch.“\nFragt: „Wie viele Felder braucht Rot mindestens? Geht es auch anders?“\nGibt jeder fertigen Gruppe ein leeres Rad für das Gruppenrad.",
+    "kinder": "Lesen die Bestellung vor und klären jedes Wort.\nMalen allein einen Vorschlag auf ihr Blatt.\nVergleichen die vier Räder: Welche passen, welche nicht? Sie finden oft mehrere richtige.\nMalen ein Vorschlagsrad als Gruppenrad aus. Erweitertgruppen erfinden dazu die Punkteregel.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Bestellkarten 1 bis 6, je Gruppe ein weiteres Blatt als Gruppenrad, Buntstifte rot, blau, gelb"
+     }
+    ],
+    "kommentar": "Erst allein, dann vergleichen: Jedes Kind muss die Bedingung selbst in Felder übersetzen. Mehrere passende Lösungen zeigen, dass es auf die Anteile und nicht auf die Lage ankommt.",
+    "auftrag": [
+     "15 Minuten",
+     "Male ein Rad, das zur Bestellung passt.",
+     "Erst allein, dann Vierergruppe",
+     "Wortkarten an der Tafel, Bildkarten",
+     "Fertig, wenn das Gruppenrad ausgemalt ist.",
+     "Zählt die Felder jeder Farbe und lest die Bestellung noch einmal.",
+     "Gruppenrad"
+    ]
+   },
+   {
+    "phase": "Drehen und zählen",
+    "min": 18,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Zeigt das Drehen: Büroklammer auf die Mitte, Bleistift senkrecht hinein, Klammer anschnippen. Auf einer Linie zählt es nicht.\nLegt fest: „40 Drehungen, jedes Kind dreht 10. Alle führen die Strichliste mit.“\nLässt vor dem Drehen die Farbe nennen, die wohl am häufigsten kommt.\nFragt: „Kommt das Ergebnis so, wie euer Rad es vermuten lässt?“",
+    "kinder": "Probieren zweimal.\nWechseln nach je 10 Drehungen: drehen, Farbe rufen, alle machen den Strich.\nZählen die Striche, prüfen die Summe 40 und vergleichen mit den Feldern.\nBeantworten die beiden Fragen auf dem Blatt. Wer fertig ist, dreht zehnmal weiter und notiert extra, ob sich die Führende ändert.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe Büroklammer und Bleistift"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "40 Drehungen sind in der Zeit zu schaffen und zeigen meist eine Tendenz, aber keine genaue Aufteilung. Weil alle mitschreiben, wartet niemand.",
+    "auftrag": [
+     "18 Minuten",
+     "Dreht 40-mal und führt die Strichliste.",
+     "Vierergruppe, Drehen wechselt",
+     "Regel für die Linie, Tabelle",
+     "Fertig, wenn die Summe 40 ist und beide Fragen beantwortet sind.",
+     "Vergleicht eure vier Listen.",
+     "Strichliste"
+    ]
+   },
+   {
+    "phase": "Forscherrunde",
+    "min": 13,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Trägt zwei Ergebnisse ein: ein Rad, das passt wie erwartet, und eines mit Überraschung.\nFragt: „Rot hat 6 Felder und Blau 2. Rot kam aber nicht genau dreimal so oft wie Blau. Ist das Rad kaputt?“\nFragt: „Kim sagt: Blau war lange nicht dran, jetzt kommt Blau. Stimmt das?“\nSchreibt die zwei Merksätze an.",
+    "kinder": "Lesen Felder und Anzahl vor.\nVermuten: „Das ist Zufall.“ „Bei noch mehr Drehungen sieht man es besser.“\nAntworten: „Nein, die Klammer weiß nicht, was vorher war.“\nFormulieren die Merksätze mit.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel, Protokolle"
+     }
+    ],
+    "kommentar": "Die Abweichungen werden nicht wegerklärt. An ihnen trennt sich die Chance, die man am Rad abliest, vom einzelnen Ergebnis, das niemand vorhersagt."
+   },
+   {
+    "phase": "Klassenjahrmarkt",
+    "min": 26,
+    "soz": [
+     "ga"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Lernspiel",
+     "Galeriegang"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Lässt je Gruppe zwei Kinder als Schausteller am Rad, zwei besuchen. Nach 12 Minuten Tausch.\nGibt jedem Besuchspaar Laufzettel: Standnummer, Bestellung erfüllt ja oder nein, ein Satz.\nNennt die Spielregel: Felder ansehen, Chance beschreiben, auf eine Farbe tippen, fünfmal drehen.\nFragt an den Ständen: „Woran prüfst du die Bestellung: am Drehen oder an den Feldern?“",
+    "kinder": "Schausteller lesen ihre Bestellung vor und erklären ihr Rad.\nBesucher sagen: „Rot ist wahrscheinlicher als Blau, Gelb ist unmöglich“, tippen und drehen.\nPrüfen die Bestellung durch Zählen der Felder und notieren ja oder nein mit Grund.\nBesuchen in 12 Minuten etwa drei Stände. An Erweitertständen spielen sie 8 Drehungen mit Punkten.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "6 Gruppenräder mit Bestellkarte, 12 Laufzettel, 12 Büroklammern"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die Kinder lesen Chancen an fremden Rädern ab. Das Prüfen der Bestellung gelingt nur über die Fläche, nicht über das Glück beim Tippen.",
+    "auftrag": [
+     "26 Minuten, Tausch nach 12",
+     "Spielt an drei Ständen und prüft die Bestellung.",
+     "Zu zweit",
+     "Bildkarten sicher, möglich, unmöglich; Wortkarten",
+     "Fertig, wenn der Laufzettel drei Zeilen hat.",
+     "Die Schausteller zeigen ihre Bestellkarte zum Vergleich.",
+     "Laufzettel"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Fragt: „Eine Schaustellerin verspricht: Bei meinem Rad gewinnst du wahrscheinlich. Darfst du dich darauf verlassen?“\nFragt: „Was würdet ihr an eurem Rad ändern, damit Gelb unmöglich wird?“\nDaumenprobe: „Ich kann am Rad sehen, welche Farbe die größere Chance hat.“",
+    "kinder": "Antworten: „Nein, wahrscheinlich ist nicht sicher.“\nAntworten: „Alle gelben Felder umfärben.“\nZeigen den Daumen und nennen ein Beispiel.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "ein Gruppenrad"
+     }
+    ],
+    "kommentar": "Der Satz mit „wahrscheinlich“ sichert den Unterschied zu „sicher“. Die Änderungsfrage verbindet Fläche und Chance ein letztes Mal."
+   }
+  ],
+  "material": "Je Kind: Blatt „Unser Glücksrad auf Bestellung“, Buntstifte rot, blau, gelb, Bleistift\nJe Gruppe (6): 1 zusätzliches Blatt für das Gruppenrad (auf Pappe geklebt), 2 Büroklammern, 1 Bestellkarte\nJahrmarkt: 12 Laufzettel mit drei Zeilen „Stand ___ Bestellung erfüllt? ja / nein, weil ___“\nTafel: 2 große Räder (4 rot und 4 blau; 7 rot und 1 blau), Wortkarten sicher, wahrscheinlich, möglich, unmöglich\nBasis: Bildkarten „sicher“ (alle Felder voll), „möglich“ (einige Felder), „unmöglich“ (kein Feld)\nErweitert: Karte „Macht das Spiel fair: Wer bei Rot oder Blau wie viele Punkte bekommt, bestimmt ihr.“",
+  "notizen": "Didaktischer Schwerpunkt\n– Die Fläche einer Farbe bestimmt ihre Chance, den einzelnen Dreh sagt sie nicht voraus.\n– Die Felder werden gezählt, mit Brüchen wird nicht gerechnet.\nBestellkarten (mögliche Lösung in Klammern, Felder von 8)\n– 1 (Basis): „Rot ist wahrscheinlicher als Blau. Gelb ist unmöglich.“ (z. B. 6 rot, 2 blau)\n– 2 (Basis): „Blau ist möglich, aber nicht sicher. Rot ist unmöglich.“ (z. B. 3 blau, 5 gelb)\n– 3: „Gelb ist am wahrscheinlichsten. Rot ist am wenigsten wahrscheinlich.“ Alle drei Farben kommen vor. (z. B. 5 gelb, 2 blau, 1 rot)\n– 4: „Rot und Blau haben die gleiche Chance. Gelb ist möglich, aber weniger wahrscheinlich als Rot.“ (z. B. 3 rot, 3 blau, 2 gelb)\n– 5 (Erweitert): „6 rote und 2 blaue Felder. Macht das Spiel mit Punkten fair.“ (Rot 1 Punkt, Blau 3 Punkte: 6 mal 1 und 2 mal 3)\n– 6 (Erweitert): „5 rote und 3 blaue Felder. Macht das Spiel mit Punkten fair.“ (Rot 3 Punkte, Blau 5 Punkte: 5 mal 3 und 3 mal 5)\n– Fair heißt hier: Nach sehr vielen Drehungen haben beide ungefähr gleich viele Punkte. In einem kurzen Spiel kann trotzdem eine Seite klar vorn liegen.\nDrehen\n– Das Rad liegt flach. Vorher ausprobieren: Die Klammer muss frei um die Bleistiftspitze kreisen.\n– Auf einer Linie oder neben dem Rad: noch einmal.\nTafelbild\n– Mehr Felder, größere Chance.\n– Was beim nächsten Dreh kommt, weiß niemand (außer die Farbe ist sicher oder unmöglich).\nDifferenzierung\n– Basis: Bestellung 1 oder 2, zwei Farben, Bildkarten; im Jahrmarkt Chancen mit den drei Bildkarten zeigen.\n– Erweitert: Bestellung 5 oder 6 mit Punkteregel; am Stand spielen die Gäste 8 Drehungen um Punkte.\n– Alle drehen, schreiben und erklären.\nSicherheit\n– Bleistift senkrecht halten und Abstand zum Gesicht, Büroklammer nicht wegschnippen.\nWenn die Zeit knapp wird\n– Nur 20 Drehungen (in der Tabelle 40 durch 20 ersetzen lassen), im Jahrmarkt nur zwei Stände je Paar.",
+  "sachanalyse": "Glücksrad und Fläche\n– Beim Glücksrad hängt die Chance nicht nur von der Zahl der Farben ab, entscheidend ist, wie viel Fläche eine Farbe hat [[pkdgsrad pkdgsrad:1]]\n– Ein Rad mit 8 gleich großen Feldern kann etwa 1 weißes, 2 blaue, 2 rote und 3 grüne Felder haben [[pkdgsrad pkdgsrad:1]]\n– Kinder können eigene Glücksräder und Gewinnregeln erfinden [[pkdgsrad pkdgsrad:1]] [[pkdgsab4 pkdgsab4:1]]\nBegriffe und Grenzen der Vorhersage\n– In der Grundschule beschränkt man sich auf Wörter wie sicher, wahrscheinlich und unmöglich und verzichtet auf Zahlenwerte [[pkddhwbasis 1]] [[pkdzzbasis 1]]\n– Sicher heißt, ein Ereignis tritt auf jeden Fall ein, unmöglich, es tritt niemals ein [[pkdfm16 21]]\n– Eine Wahrscheinlichkeit sagt nicht vorher, was eintritt, sie gibt nur die Chance an [[pkdfm16 32]]\nTypische Vorstellungen\n– Manche meinen, ein früheres Ergebnis beeinflusse, was als Nächstes wahrscheinlich ist [[pkdzzbasis 2]]\n– Auch die Lieblingsfarbe oder gutes Zureden sollen nach Meinung mancher Kinder helfen [[pkddhwbasis 3]]\nAlltag\n– Glücksräder auf der Kirmes und Brettspiele bringen Zufall in den Alltag der Kinder [[pkddhwbasis 1]]",
+  "lernvoraussetzungen": "Die Kinder haben mit Würfeln, Losen oder Glücksrädern gespielt und benutzen Wörter wie sicher und möglich im Alltag. Strichlisten können sie führen. Chancen planvoll herzustellen ist neu.",
+  "lv": {
+   "vw": [
+    {
+     "t": "eine Strichliste mit Fünferbündeln führen",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "die Wörter sicher, möglich und unmöglich an Alltagsbeispielen verwenden",
+     "kb": "sach",
+     "tz": [
+      1,
+      4
+     ]
+    },
+    {
+     "t": "sich in der Gruppe auf einen Vorschlag einigen",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Zwei Farben haben immer die gleiche Chance, egal wie groß ihre Fläche ist."
+    },
+    {
+     "t": "Was lange nicht gekommen ist, kommt jetzt bestimmt.",
+     "b": [
+      "pkdzzbasis",
+      "2"
+     ]
+    },
+    {
+     "t": "Mit der Lieblingsfarbe gewinnt man eher.",
+     "b": [
+      "pkddhwbasis",
+      "3"
+     ]
+    }
+   ],
+   "kons": [
+    {
+     "t": "Bestellungen mit zwei Farben und Bildkarten für die Basis",
+     "art": "diff"
+    },
+    {
+     "t": "Punkteregel für faire Spiele als Erweiterung",
+     "art": "diff"
+    },
+    {
+     "t": "Wortkarten mit Bild an der Tafel",
+     "art": "sprache"
+    },
+    {
+     "t": "Büroklammerzeiger vorher testen",
+     "art": "material"
+    },
+    {
+     "t": "Stände und Wechsel vorab festlegen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann beim Vergleich zweier Glücksräder mit Hinweis auf die Fläche begründen, warum man eher auf das eine Rad setzt.",
+   "Der Schüler kann nach einer Bestellkarte passend ein Glücksrad mit acht gleich großen Feldern entwerfen.",
+   "Der Schüler kann bei 40 Drehungen in der Gruppe vollständig die Ergebnisse in einer Strichliste festhalten.",
+   "Der Schüler kann beim Jahrmarkt an fremden Rädern mit den Wörtern sicher, wahrscheinlich, möglich und unmöglich die Chancen beschreiben."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Unser Glücksrad",
+   "s": {
+    "titel": "Unser Glücksrad auf Bestellung",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "anw": "Schreibe die Bestellung deiner Gruppe ab.",
+     "loesung": "",
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Male jedes Feld aus: rot, blau oder gelb. Passt dein Rad zur Bestellung?",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20100%20100%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Ccircle%20cx%3D%2250%22%20cy%3D%2250%22%20r%3D%2247%22%20fill%3D%22none%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.8%22/%3E%3Cline%20x1%3D%2250%22%20y1%3D%2250%22%20x2%3D%2297.00%22%20y2%3D%2250.00%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.8%22/%3E%3Cline%20x1%3D%2250%22%20y1%3D%2250%22%20x2%3D%2283.23%22%20y2%3D%2283.23%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.8%22/%3E%3Cline%20x1%3D%2250%22%20y1%3D%2250%22%20x2%3D%2250.00%22%20y2%3D%2297.00%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.8%22/%3E%3Cline%20x1%3D%2250%22%20y1%3D%2250%22%20x2%3D%2216.77%22%20y2%3D%2283.23%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.8%22/%3E%3Cline%20x1%3D%2250%22%20y1%3D%2250%22%20x2%3D%223.00%22%20y2%3D%2250.00%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.8%22/%3E%3Cline%20x1%3D%2250%22%20y1%3D%2250%22%20x2%3D%2216.77%22%20y2%3D%2216.77%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.8%22/%3E%3Cline%20x1%3D%2250%22%20y1%3D%2250%22%20x2%3D%2250.00%22%20y2%3D%223.00%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.8%22/%3E%3Cline%20x1%3D%2250%22%20y1%3D%2250%22%20x2%3D%2283.23%22%20y2%3D%2216.77%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.8%22/%3E%3Ccircle%20cx%3D%2250%22%20cy%3D%2250%22%20r%3D%221.8%22%20fill%3D%22%231d2733%22/%3E%3C/svg%3E",
+     "ratio": 1,
+     "breite": 30,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
+    },
+    {
+     "anw": "Dreht das Gruppenrad 40-mal. Mache für jeden Dreh einen Strich.",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Farbe",
+       "Felder am Rad",
+       "Striche",
+       "Anzahl"
+      ],
+      [
+       "rot",
+       "",
+       "",
+       ""
+      ],
+      [
+       "blau",
+       "",
+       "",
+       ""
+      ],
+      [
+       "gelb",
+       "",
+       "",
+       ""
+      ],
+      [
+       "zusammen",
+       "8",
+       "",
+       "40"
+      ]
+     ],
+     "zl": 5,
+     "sp": 4,
+     "kopf": true,
+     "zh": 8,
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "anw": "Vergleiche: Welche Farbe kam oft? Wie viele Felder hat sie?",
+     "loesung": "Die Farben mit vielen Feldern kommen meist oft. Die Zahlen sind bei jeder Gruppe anders.",
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Kannst du sagen, welche Farbe beim nächsten Dreh kommt? Begründe.",
+     "loesung": "Nein, außer alle Felder haben dieselbe Farbe. Viele Felder heißen nur: Diese Farbe hat die größere Chance.",
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

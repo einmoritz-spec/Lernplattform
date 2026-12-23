@@ -1,0 +1,601 @@
+{
+ "thema": "deutsch/wortfamilien",
+ "titel": "Zerfallen, verlaufen, entkommen: Was Vorsilben anstellen",
+ "kurz": "Die Kinder würfeln Vorsilbe und Stamm, prüfen mit Satz und Wörterbuch, ob es das Wort gibt, und erklären ein erfundenes Wort im Lexikon.",
+ "klasse": "3",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Aus Vorsilbe und Wortstamm Verben bilden und erklären, wie die Vorsilbe die Bedeutung verändert",
+  "grobMeta": {
+   "th": [
+    "sach"
+   ],
+   "kb": "Sprache und Sprachgebrauch untersuchen",
+   "quelle": {
+    "id": "th10-d-10",
+    "t": "Wortbausteine bestimmen und zur Bildung neuer Wörter nutzen"
+   }
+  },
+  "grobziel2": "Ein erfundenes Wort verständlich erklären und vorhandene Wörter mit einem Wörterbuch prüfen",
+  "grobMeta2": {
+   "th": [
+    "methode",
+    "sach"
+   ],
+   "kb": "Schreiben",
+   "quelle": {
+    "id": "th26-d-betrachten",
+    "t": "das Alphabet als Ordnungsprinzip nutzen sowie Wörter analog und digital nachschlagen, überprüfen und berichtigen"
+   }
+  },
+  "kinderziel": "Heute würfeln wir neue Wörter und finden heraus, was eine Vorsilbe aus ihnen macht.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "aus Vorsilbe und Stamm",
+     "mass": "mit einem passenden Satz",
+     "inhalt": "Verben",
+     "op": "bilden"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "mit den drei Vorsilben ver, zer, ent und den Stämmen laufen, fallen, kommen",
+     "erw": "mit fünf Vorsilben, sechs Stämmen und Nachsilben"
+    },
+    "quelle": {
+     "id": "th10-d-10",
+     "t": "Wortbausteine bestimmen und zur Bildung neuer Wörter nutzen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an Wortpaaren wie „laufen“ und „sich verlaufen“",
+     "mass": "mit eigenen Worten",
+     "inhalt": "die Veränderung der Bedeutung durch die Vorsilbe",
+     "op": "erklären"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "mit Vorspielen und Handzeichen, dann ein Satz",
+     "erw": "mit zwei Wörtern desselben Stammes im Vergleich"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Vierergruppe",
+     "mass": "bei Zweifeln",
+     "inhalt": "im Wörterbuch",
+     "op": "nachschlagen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "kb": "Schreiben",
+    "diff": {
+     "an": true,
+     "basis": "das Wort mit Seitenzahl oder Lehrerhilfe suchen",
+     "erw": "das Wort unter der Grundform selbstständig finden"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "für ein noch nicht vorhandenes Wort",
+     "mass": "nachvollziehbar",
+     "inhalt": "eine Erklärung mit Beispielsatz",
+     "op": "schreiben"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "III",
+    "kb": "Schreiben",
+    "diff": {
+     "an": true,
+     "basis": "ein bis zwei Sätze nach dem Muster „So …, dass …“ und eine Zeichnung",
+     "erw": "Erklärung mit Wortart und Beispielsatz"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Laufen oder verlaufen?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Rollenspiel",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Geht wortlos quer durch den Raum und schreibt „laufen“ an.\nGeht dann suchend hin und her, dreht sich, zuckt mit den Schultern und schreibt „sich verlaufen“ darunter.\nFragt: „Was war anders? Vorn am Wort sind nur drei Buchstaben neu.“\nUmkreist „ver“: „Dieser Baustein vorn heißt Vorsilbe. Was tut er mit dem Wort?“",
+    "kinder": "Beobachten und rufen „Laufen!“.\nRaten: „Du hast etwas gesucht.“ „Du kommst nicht an.“\nVergleichen: „Beim Verlaufen geht man falsch.“\nNennen weitere Wörter mit „ver“, zum Beispiel „verstecken“ oder „vergessen“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel mit „laufen“ und „sich verlaufen“"
+     }
+    ],
+    "kommentar": "Zwei Handlungen mit nur drei Buchstaben Unterschied machen die Leistung der Vorsilbe sichtbar, bevor ein Fachwort fällt.",
+    "kommentarAp": "Die kleine Pantomime bringt alle ins Raten. Niemand muss etwas wissen, um mitzureden."
+   },
+   {
+    "phase": "Erarbeitung: Die Würfelregeln",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Würfelt groß: „2 und 1“. Zeigt in der Tabelle von Blatt B: zer, laufen.\nFragt: „Gibt es zerlaufen? Wer kann es mit einem Satz beweisen?“\nWürfelt „2 und 5“: zerkaufen. „Und jetzt? Wir schlagen nach, sonst: noch nicht.“\nErklärt die vier Rollen und die Zweifelkarte: Wer zweifelt, legt sie hin, dann entscheiden Satz und Wörterbuch.",
+    "kinder": "Lesen die Bausteine ab.\nBeweisen: „Das Eis zerläuft in der Sonne.“\nZweifeln und schlagen nach, „zerkaufen“ steht nicht drin.\nWiederholen die Rollen: Würfeln, Satz sagen, Prüfen, Schreiben.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "2 große Würfel (oder Bild)"
+     },
+     {
+      "typ": "frei",
+      "name": "Blätter an der Dokumentenkamera"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Wörterbuch"
+     }
+    ],
+    "kommentar": "Ein Wort, das es gibt, und eines, das fehlt, zeigen beide Ausgänge. Die Probe mit dem Satz kommt vor dem Nachschlagen.",
+    "kommentarAp": "Die Zweifelkarte macht Widerspruch zum Spielzug und nimmt ihm die persönliche Schärfe."
+   },
+   {
+    "phase": "Arbeitsphase: Wörter würfeln",
+    "min": 15,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Lernspiel",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Teilt Blatt A an zwei Basisgruppen, Blatt B an vier Gruppen aus, dazu Würfel, Zweifelkarte, Wörterbuch.\nStellt den Timer. Geht herum und fragt: „Was bedeutet dein Wort? Sag einen Satz.“\nLässt bei Streit beide Sätze sagen, dann nachschlagen. Kleine Wörterbücher führen nicht jedes Wort: Fehlt es dort, hilft die Lösungsliste in den Notizen.\nRuft nach 10 Minuten: „Sucht euch jetzt ein Wort, das es noch nicht gibt. Habt ihr keins gewürfelt? Dann stellt eine Vorsilbe vor einen eigenen Stamm, zum Beispiel lachen oder schlafen.“",
+    "kinder": "Legen die Rollen fest und würfeln.\nBilden das Wort, sagen den Satz oder sagen „noch nicht“.\nZweifeln, prüfen im Wörterbuch, tragen das Wort in die Tabelle ein.\nWechseln nach jeder Runde im Uhrzeigersinn die Rollen. Schnelle Gruppen (B) bauen Nachsilbenwörter.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Würfelwörter A"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2",
+      "name": "Würfelwörter B"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe 2 Würfel, 1 Zweifelkarte, 1 Wörterbuch"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     },
+     {
+      "typ": "werkz",
+      "ref": "laut",
+      "name": "Lautstärke-Anzeige"
+     }
+    ],
+    "kommentar": "Zufällige Paarungen erzwingen die Sinnprobe: Nicht jede Vorsilbe passt zu jedem Stamm. Der Satz zeigt, ob das Kind die Bedeutung trifft.",
+    "kommentarAp": "Würfeln senkt die Angst vor dem falschen Wort, denn der Würfel hat entschieden. Rollenwechsel gibt jedem eine Stimme.",
+    "auftrag": [
+     "14 Minuten",
+     "Würfelt, baut das Wort, prüft es und schreibt es mit Satz in die Tabelle.",
+     "In der Vierergruppe mit wechselnden Rollen.",
+     "Würfeltabelle, Handzeichen, Wörterbuch",
+     "Fertig, wenn eure Tabelle voll ist. Sucht dann ein Wort mit „noch nicht“.",
+     "Zweifelkarte, Beweissatz, Wörterbuch",
+     "Würfelt und prüft Wörter."
+    ]
+   },
+   {
+    "phase": "Sicherungsphase: Unser Lexikon",
+    "min": 9,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben",
+     "Galeriegang"
+    ],
+    "tz": [
+     4,
+     2
+    ],
+    "lehrer": "Sagt: „Jetzt erfindest du den Sinn. Was bedeutet dein Noch-nicht-Wort?“\nZeigt am Muster „zerkaufen“ an der Tafel: „So viel kaufen, dass das Geld in Stücke geht. Ich zerkaufe mein Taschengeld.“ Dazu eine kleine Zeichnung.\nHilft mit dem Satzanfang „So …, dass …“ und fragt: „Was macht deine Vorsilbe?“\nLässt die letzten 3 Minuten an drei Nachbartischen Lexikonseiten lesen.",
+    "kinder": "Wählen ein „noch nicht“-Wort ihrer Gruppe.\nSchreiben die Erklärung und zeichnen.\nPrüfen: Passt die Erklärung zur Vorsilbe?\nVerdecken ihr Wort mit der Hand. Andere Kinder lesen Erklärung und Zeichnung und raten das Wort.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Würfelwörter A"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2",
+      "name": "Würfelwörter B"
+     },
+     {
+      "typ": "frei",
+      "name": "Buntstifte"
+     }
+    ],
+    "kommentar": "Eine Bedeutung zu erfinden gelingt nur, wenn die Kinder wissen, was die Vorsilbe oft ausdrückt. So wird das Wissen angewendet.",
+    "kommentarAp": "Fantasie ist ausdrücklich erwünscht, falsche Erfindungen gibt es nicht. Der Rundgang würdigt jede Seite.",
+    "auftrag": [
+     "6 Minuten",
+     "Schreibt und zeichnet euren Lexikoneintrag.",
+     "Allein, Ideen dürfen in der Gruppe kommen.",
+     "Muster „zerkaufen“ an der Tafel",
+     "Fertig, wenn Wort, Erklärung und ein Satz oder Bild da sind.",
+     "Ein anderes Kind liest und erklärt das Wort zurück.",
+     "Erfindet einen Eintrag."
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Smileys"
+    ],
+    "tz": [
+     2,
+     1
+    ],
+    "lehrer": "Lässt drei erfundene Wörter vorspielen und erraten.\nLegt „laufen, verlaufen, entlaufen, zerlaufen“ untereinander: „Was bleibt gleich? Was ändert sich?“\nHält den Merksatz fest: Der Wortstamm hält die Familie zusammen, die Vorsilbe verändert die Bedeutung.\nLässt Smiley zeigen: „Ich kann erklären, was eine Vorsilbe tut.“",
+    "kinder": "Spielen und raten die Wörter.\nAntworten: „lauf bleibt, vorn ändert es sich und damit der Sinn.“\nSprechen den Merksatz und schreiben ihn auf die Rückseite.\nSchätzen sich ein.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel mit den vier Wörtern und dem Merksatz"
+     },
+     {
+      "typ": "frei",
+      "name": "3 Smiley-Karten je Kind oder Finger"
+     }
+    ],
+    "kommentar": "Vier Wörter mit gleichem Stamm führen die Würfelergebnisse auf eine Regel zurück, die zugleich die Wortfamilie bestimmt.",
+    "kommentarAp": "Das Raten der erfundenen Wörter gibt der Stunde einen heiteren Abschluss und beteiligt alle."
+   }
+  ],
+  "material": "6 Gruppen zu 4: 2 Gruppen Blatt A (Basis), 4 Gruppen Blatt B (Erweitert); je Kind 1 Blatt; die Tabelle führt die Gruppe auf einem Blatt, das mit der Rolle Schreiben wandert, den Lexikoneintrag schreibt jedes Kind auf sein eigenes\nJe Gruppe 2 Würfel in zwei Farben (Würfel 1 Vorsilbe, Würfel 2 Stamm), 1 Zweifelkarte (rote Karte mit „?“), 1 Kinderwörterbuch\n1 Wörterbuch zum Vormachen, 2 große Würfel (oder Würfelbilder), Dokumentenkamera, 3 Smiley-Karten je Kind (oder Fingerzeichen), Buntstifte, Tafel, Timer und Lautstärke-Anzeige der App",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine Vorsilbe verändert die Bedeutung, der Stamm hält die Familie zusammen.\n– „Gibt es“ prüfen zuerst der Satz, dann das Wörterbuch. Findet sich beides nicht, heißt es „noch nicht“. Kleine Wörterbücher führen nicht jedes Wort, dann gilt die Liste unten.\nLösungen Blatt A (3 mal 3)\n– laufen: verlaufen, zerlaufen, entlaufen. fallen: verfallen, zerfallen, entfallen. kommen: verkommen, entkommen; „zerkommen“ gibt es nicht. Gruppen ohne Noch-nicht-Wort stellen eine Vorsilbe vor einen eigenen Stamm, zum Beispiel „entlachen“.\nLösungen Blatt B\n– laufen: verlaufen, zerlaufen, entlaufen, belaufen, erlaufen. fallen: verfallen, zerfallen, entfallen, befallen.\n– kommen: verkommen, entkommen, bekommen. stehen: verstehen, entstehen, bestehen, erstehen.\n– kaufen: verkaufen, erkaufen. ziehen: verziehen, entziehen, beziehen, erziehen.\n– Meist „noch nicht“: erfallen, zerkommen, erkommen, zerstehen, zerkaufen, entkaufen, bekaufen, zerziehen.\n– Seltene Wörter (erlaufen, erstehen, belaufen) gelten mit Satz: „Er erläuft sich den Sieg.“ „Ich erstehe eine Karte.“ „Die Kosten belaufen sich auf fünf Euro.“\nDifferenzierung\n– Basis (Blatt A): drei Vorsilben mit Handzeichen, drei Stämme; Wort erst vorspielen, dann erklären.\n– Erweitert (Blatt B): fünf Vorsilben, sechs Stämme, Würfel 6 = freie Wahl; Nachsilben -ung, -lich, -bar mit Wortart.\n– Sprache: Vorsilbenwörter vorspielen (zerreißen, entkommen); „sich“ als Wort für die eigene Person am Beispiel „ich verlaufe mich“ zeigen.\n– Alle Rollen wechseln, auch wer schwer schreibt, sagt den Satz; Schreiben darf das Partnerkind übernehmen.\nWenn die Zeit knapp wird\n– Spiel nach 10 Minuten beenden; der Lexikoneintrag wird nur mündlich erfunden.",
+  "sachanalyse": "Vorsilben an Verben\n– Präfixe bei Verben sind er-, ver-, zer-, ent-, miss-, be- und ge-, zum Beispiel erleben, zerreißen, enttäuschen [[gsg 79]]\n– Präfixe sind vorangestellte Wortbausteine, die nicht alleine stehen können [[gsg 78]]\n– Seine Endung verändert das Verb je nach Konjugation, Endungen sind zum Beispiel -e, -st, -t und -en [[gsg 126–127]]\nWeitere Wege der Ableitung\n– Die Methoden der Wortbildung werden vielfach gemischt, zum Beispiel er-find-er-isch [[gsg 78]]\n– Mit -ung, -er oder -ei werden aus Verben Nomen, zum Beispiel Rechnung und Maler [[gsg 80]]\n– Mit -bar, -lich, -sam oder -isch werden aus Verben Adjektive, zum Beispiel brauchbar und beweglich [[gsg 81]]\n– Manche Ableitungen wechseln nur die Wortart, zum Beispiel rufen und der Ruf [[gsg 82]]\nSpielen mit Wörtern\n– Kinder können nach Vorgaben neue, auch unsinnige Wörter erfinden [[mmg 9]]",
+  "lernvoraussetzungen": "Die Kinder kennen Verben in der Grundform und haben Wörter schon in Stamm und Endung zerlegt. Ein Kinderwörterbuch haben sie benutzt, noch nicht immer sicher. Würfelspiele in Gruppen mit wechselnden Rollen sind ihnen vertraut.",
+  "lv": {
+   "vw": [
+    {
+     "t": "den Wortstamm in einfachen Verben finden",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "Wörter im Wörterbuch nach dem Alphabet suchen",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "einen kurzen Satz zu einem Wort sagen und schreiben",
+     "kb": "sach",
+     "tz": [
+      1,
+      4
+     ]
+    },
+    {
+     "t": "Rollen in der Gruppe wechseln",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Jede Vorsilbe passt zu jedem Verb."
+    },
+    {
+     "t": "Ein Wort gilt als falsch, nur weil man es nicht kennt."
+    },
+    {
+     "t": "Die Vorsilbe „ver“ wird als „fer“ geschrieben."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Blatt A mit drei Vorsilben und Handzeichen",
+     "art": "diff"
+    },
+    {
+     "t": "Nachsilben und Wortarten für sichere Gruppen",
+     "art": "diff"
+    },
+    {
+     "t": "„ver“ an der Tafel farbig anschreiben",
+     "art": "sprache"
+    },
+    {
+     "t": "Würfel, Wörterbücher und Zweifelkarten je Gruppe vorbereiten",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können aus Vorsilbe und Stamm mit einem passenden Satz Verben bilden.",
+   "Die Schülerinnen und Schüler können an Wortpaaren wie „laufen“ und „sich verlaufen“ mit eigenen Worten die Veränderung der Bedeutung durch die Vorsilbe erklären.",
+   "Die Schülerinnen und Schüler können in der Vierergruppe bei Zweifeln im Wörterbuch nachschlagen.",
+   "Die Schülerinnen und Schüler können für ein noch nicht vorhandenes Wort nachvollziehbar eine Erklärung mit Beispielsatz schreiben."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Würfelwörter A",
+   "s": {
+    "titel": "Würfelwörter: drei Vorsilben",
+    "groesse": 14,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "zellen": [
+      [
+       "Augen",
+       "1 oder 2",
+       "3 oder 4",
+       "5 oder 6"
+      ],
+      [
+       "Würfel 1: Vorsilbe",
+       "ver",
+       "zer",
+       "ent"
+      ],
+      [
+       "Würfel 2: Stamm",
+       "laufen",
+       "fallen",
+       "kommen"
+      ]
+     ],
+     "zl": 3,
+     "sp": 4,
+     "kopf": true,
+     "zh": 0,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "text": "Handzeichen: **ver** Finger im Kreis (anders, daneben) · **zer** Hände auseinander (in Stücke) · **ent** Hand zieht weg (weg). Das passt oft, nicht immer.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "zellen": [
+      [
+       "Unser Wort",
+       "gibt es / noch nicht",
+       "Beweis: ein Satz"
+      ],
+      [
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 6,
+     "sp": 3,
+     "kopf": true,
+     "zh": 17,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Lexikon der Wörter, die es (noch) nicht gibt: Schreibe dein erfundenes Wort, was es bedeutet, und zeichne es daneben.",
+     "loesung": "Beispiel: zerkommen (Verb): so ankommen, dass alle Sachen durcheinander sind. „Ich zerkomme oft, wenn ich renne.“",
+     "niveau": 0,
+     "z": 4,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Würfelwörter B",
+   "s": {
+    "titel": "Würfelwörter: fünf Vorsilben",
+    "groesse": 14,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "zellen": [
+      [
+       "Augen",
+       "1",
+       "2",
+       "3",
+       "4",
+       "5",
+       "6"
+      ],
+      [
+       "Vorsilbe",
+       "ver",
+       "zer",
+       "ent",
+       "be",
+       "er",
+       "frei"
+      ],
+      [
+       "Stamm",
+       "laufen",
+       "fallen",
+       "kommen",
+       "stehen",
+       "kaufen",
+       "ziehen"
+      ]
+     ],
+     "zl": 3,
+     "sp": 7,
+     "kopf": true,
+     "zh": 0,
+     "align": "links",
+     "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "titel": "Weiterbauen mit Nachsilben",
+     "text": "**-ung** macht oft ein Nomen: erfinden, die Erfindung\n**-lich** und **-bar** machen oft ein Adjektiv: zerbrechlich, bezahlbar",
+     "stil": "tipp",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "zellen": [
+      [
+       "Unser Wort",
+       "gibt es / noch nicht",
+       "Beweis: ein Satz"
+      ],
+      [
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 5,
+     "sp": 3,
+     "kopf": true,
+     "zh": 17,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Baue ein Wort mit Nachsilbe und schreibe die Wortart dazu.",
+     "loesung": "Beispiele: die Entstehung (Nomen), verkäuflich (Adjektiv)",
+     "niveau": 0,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Lexikon der Wörter, die es (noch) nicht gibt: Schreibe dein erfundenes Wort, was es bedeutet, und zeichne es daneben.",
+     "loesung": "Beispiel: zerkommen (Verb): so ankommen, dass alle Sachen durcheinander sind. „Ich zerkomme oft, wenn ich renne.“",
+     "niveau": 0,
+     "z": 4,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

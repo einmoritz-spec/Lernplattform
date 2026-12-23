@@ -1,0 +1,482 @@
+{
+ "thema": "sachunterricht/wasser",
+ "titel": "Pfütze hier, Sandloch dort: Wohin läuft der Regen auf dem Hof?",
+ "kurz": "Die Kinder messen auf dem Schulhof, wo Wasser versickert oder abfließt, setzen eine Hofkarte zusammen und schauen in die Poren des Bodens.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Den Kreislauf des Wassers in der Natur modellieren und dafür untersuchen, wie Regen auf verschiedenen Flächen versickert oder abfließt",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-8",
+    "t": "den Kreislauf des Wassers in der Natur modellieren,"
+   }
+  },
+  "kinderziel": "Heute messen wir, wo der Regen auf unserem Hof bleibt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an vier Stellen des Schulhofs",
+     "mass": "unter fairen Bedingungen",
+     "inhalt": "das Versickern von gleich viel Wasser",
+     "op": "untersuchen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den Aufgaben Kreide, Gießen oder Uhr nach dem Kasten",
+     "erw": "mit einer zweiten Messung an derselben Stelle"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit dem Hofprotokoll",
+     "mass": "passend zur Messung",
+     "inhalt": "die Stellen mit drei Farben",
+     "op": "ordnen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den Farben grün, gelb und rot",
+     "erw": "mit einem Grund für abweichende Ergebnisse"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Becher mit Kies und Sand",
+     "mass": "mit den Wörtern „Pore“ und „versickern“",
+     "inhalt": "",
+     "op": "beschreiben",
+     "nach": "wie sich Wasser im Boden sammelt"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit Zeigen am Becher und einem Satz",
+     "erw": "mit dem ganzen Weg bis zum Grundwasser"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit der Versickerungskarte",
+     "mass": "mit einem Grund aus Messung und Nutzung",
+     "inhalt": "eine Stelle, an der der Hof mehr Wasser aufnehmen könnte,",
+     "op": "vorschlagen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen und „weil es dort rot ist“",
+     "erw": "mit einem Einwand, der bedacht wird"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Das Pfützenrätsel",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Erzählen",
+     "Brainstorming"
+    ],
+    "tz": [],
+    "lehrer": "Legt ein Stück Pflasterstein und eine Schale Sand in die Mitte und erzählt: „Nach dem Regen steht vor der Tür eine große Pfütze. Im Sandkasten ist keine.“\nFragt: „Hat es im Sandkasten weniger geregnet?“\nSammelt Vermutungen: „Wohin ist das Wasser dort?“\nHält die Forscherfrage fest: „Wohin läuft der Regen auf unserem Hof?“",
+    "kinder": "Hören zu.\nAntworten: „Nein, es regnet überall gleich.“\nVermuten: „Es ist im Sand.“ „Auf dem Stein kann es nicht rein.“\nSprechen die Forscherfrage nach.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Pflasterstein, 1 Schale Sand"
+     }
+    ],
+    "kommentar": "Gleicher Regen und verschiedenes Ergebnis lenken den Blick auf den Untergrund."
+   },
+   {
+    "phase": "Vermuten und fair messen planen",
+    "min": 10,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Vormachen"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Teilt das Hofprotokoll aus und nennt die vier Stellen.\nLässt je Stelle eine Vermutung eintragen: schnell, langsam oder gar nicht.\nFragt: „Eine Gruppe gießt einen vollen Becher, eine nur einen Schluck. Ist der Vergleich fair?“\nLegt mit den Kindern fest: gleich viel Wasser, gleiche Höhe, langsam, gleiche Wartezeit.\nVerteilt die Aufgaben: Kreide, Gießen, Uhr, Schreiben. Klärt die Regeln für draußen.",
+    "kinder": "Schreiben ihre Vermutungen.\nAntworten: „Nein, alle müssen gleich viel nehmen.“\nNennen die Regeln und üben sie mit leerem Becher.\nVerteilen die Aufgaben.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "ein Messbecher zum Vormachen"
+     }
+    ],
+    "kommentar": "Die Kinder begründen die Messregeln selbst. Nur dann können sie die Ergebnisse der Stellen vergleichen."
+   },
+   {
+    "phase": "Messen auf dem Schulhof",
+    "min": 25,
+    "soz": [
+     "ga"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Versuch",
+     "Beobachten",
+     "Erkunden"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Führt hinaus. Jede Gruppe beginnt an ihrer Startstelle: 1 und 5 Asphalt, 2 und 6 Pflaster, 3 Rasen, 4 Sand.\nGibt nach jeweils 5 Minuten das Zeichen zum Weitergehen im Kreis: Asphalt, Pflaster, Rasen, Sand.\nFragt an den Stellen: „Wo ist das Wasser jetzt? Seht ihr es laufen?“\nRuft Gruppen, die fertig sind, zur zweiten Messung am Rasen oder Sand.\nZählt am Ende Becher und Uhren.",
+    "kinder": "Malen den Kreis, gießen, stoppen und schreiben auf, was sie sehen: „läuft weg“, „bleibt stehen“, „ist weg“, mit Zeit.\nRücken zur nächsten Stelle vor, jedes Mal in einem neuen Kreis.\nVergeben die Farbe.\nWiederholen, wenn Zeit ist, an derselben Stelle.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe: Flasche Wasser 1,5 Liter, Becher mit Strich bei 200 ml, Kreide, Stoppuhr, Klemmbrett, Stift"
+     }
+    ],
+    "kommentar": "Draußen zeigt sich, dass Wasser auf harten Flächen stehen bleibt oder dem Gefälle folgt. Verschiedene Startstellen verhindern Warteschlangen.",
+    "auftrag": [
+     "25 Minuten, 5 Minuten je Stelle",
+     "Gießt an jeder Stelle gleich viel Wasser und stoppt die Zeit.",
+     "In der Vierergruppe",
+     "Kasten „So messen wir fair“",
+     "Fertig, wenn vier Zeilen ausgefüllt und gefärbt sind.",
+     "Vergleicht mit eurer Vermutung.",
+     "Hofprotokoll"
+    ]
+   },
+   {
+    "phase": "Hofkarte zusammensetzen",
+    "min": 15,
+    "soz": [
+     "kl",
+     "ga"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Hängt den vorbereiteten Plan des Schulhofs auf.\nRuft Gruppe für Gruppe auf: Sie klebt an jede Stelle einen Punkt in ihrer Farbe und nennt die Zeit.\nFragt: „Wo sind sich alle einig? Wo nicht? Woran kann das liegen?“\nFragt: „Was haben die roten Stellen gemeinsam?“ und führt das Wort „versiegelt“ ein: Der Boden ist so zugedeckt, dass kaum Wasser hineinkommt.",
+    "kinder": "Kleben Punkte und berichten. Wer nicht dran ist, überträgt die Messwerte der Gruppe auf das eigene Protokoll.\nErklären Unterschiede: „Da war es schief.“ „Der Boden war schon nass.“ „Wir haben schneller gegossen.“\nSagen: „Rot ist da, wo alles hart und zu ist.“\nSprechen das neue Wort nach.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Hofplan auf A1, Klebepunkte grün, gelb, rot"
+     }
+    ],
+    "kommentar": "Sechs Messungen je Stelle zeigen, was stabil ist. Abweichungen werden mit den Messbedingungen erklärt, statt sie wegzulassen.",
+    "auftrag": [
+     "15 Minuten",
+     "Klebt eure Farbpunkte an den Plan und vergleicht.",
+     "Gruppen nacheinander",
+     "Hofprotokoll, Farbschlüssel",
+     "Fertig, wenn jede Stelle sechs Punkte hat.",
+     "Stimmen die Farben überein? Sonst einen Grund nennen.",
+     "Versickerungskarte"
+    ]
+   },
+   {
+    "phase": "Blick in den Boden",
+    "min": 14,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch",
+     "Beobachten",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Gibt jeder Gruppe einen klaren Becher, halb voll mit sauberem Kies und Sand. Fragt: „Ist der Becher voll? Was ist zwischen den Steinchen?“\nLässt langsam Wasser zugießen und auf Bläschen achten.\nFragt: „Wohin geht das Wasser? Wohin geht die Luft?“\nErklärt: „Die kleinen Lücken heißen Poren. Tief im Boden sind sie ganz mit Wasser gefüllt. Das ist Grundwasser. Es ist kein See in einer Höhle.“\nZeichnet Regen, Boden mit Poren und Grundwasser an die Tafel und lässt den Weg erzählen.",
+    "kinder": "Schauen in den Becher und vermuten: „Da ist Luft.“\nGießen und beobachten: Wasser läuft nach unten, der Wasserstand steigt, Luft steigt auf.\nMarkieren den Wasserstand mit dem Stift.\nErzählen zu zweit den Weg eines Regentropfens bis ins Grundwasser.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe: 1 klarer Becher mit Kies und Sand, 1 Becher Wasser, 1 Folienstift"
+     }
+    ],
+    "kommentar": "Der durchsichtige Becher macht sichtbar, was unter dem Rasen nicht zu sehen ist, und widerspricht der Vorstellung vom unterirdischen See.",
+    "auftrag": [
+     "14 Minuten",
+     "Gießt Wasser auf Kies und Sand und beobachtet von der Seite.",
+     "In der Vierergruppe",
+     "Wörter an der Tafel: Pore, versickern, Grundwasser",
+     "Fertig, wenn ihr den Weg des Tropfens erzählen könnt.",
+     "Das Partnerkind zeigt am Becher mit.",
+     "Erklärung zum Becher"
+    ]
+   },
+   {
+    "phase": "Ein Platz, der schlucken kann",
+    "min": 10,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Think-Pair-Share",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Zeigt auf die roten Stellen der Karte: „Wo könnte der Hof mehr Wasser aufnehmen? Denkt an alle, die den Platz nutzen.“\nLässt erst allein überlegen, dann in der Gruppe einigen und das letzte Feld schreiben.\nLässt drei Gruppen vorstellen und fragt: „Stört das jemanden?“",
+    "kinder": "Zeigen auf eine Stelle.\nEinigen sich, zum Beispiel: „Am Zaun ein Beet, dort fährt niemand mit dem Rollstuhl.“\nBegründen mit Messung und Nutzung.\nAntworten auf Einwände.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Versickerungskarte"
+     }
+    ],
+    "kommentar": "Die Messung wird für eine Entscheidung genutzt. Die Frage nach den Nutzern verhindert den einfachen Schluss, alles aufzureißen.",
+    "auftrag": [
+     "10 Minuten",
+     "Schlagt eine Stelle vor und begründet sie.",
+     "Erst allein, dann in der Gruppe",
+     "Versickerungskarte",
+     "Fertig, wenn Stelle und Grund auf dem Protokoll stehen.",
+     "Passt der Grund zu eurer Messung?",
+     "Vorschlag"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Kommt auf Pfütze und Sandkasten zurück: „Warum steht vor der Tür eine Pfütze und im Sand nicht?“\nDaumenprobe: „Ich kann erklären, wo der Regen auf unserem Hof bleibt.“\nFragt: „Was würde auf sehr nassem Boden anders sein?“\nBittet um einen Satz: „Überrascht hat mich …“",
+    "kinder": "Erklären mit den Wörtern versiegelt, versickern und Poren.\nZeigen den Daumen.\nVermuten: „Dann geht nicht mehr so viel hinein.“\nSagen reihum ihren Satz.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Pflasterstein und Sandschale vom Anfang"
+     }
+    ],
+    "kommentar": "Die Rückkehr zum Anfangsrätsel zeigt den Lernzuwachs. Die letzte Frage öffnet den Blick auf starken Regen."
+   }
+  ],
+  "material": "Je Gruppe (6 Gruppen): 1 Flasche mit 1,5 Liter Wasser, 1 Becher mit Strich bei 200 ml, 1 Stoppuhr, 1 Stück Kreide, 1 Klemmbrett mit Bleistift und grünem, gelbem, rotem Stift\n24 Hofprotokolle (eines je Gruppe kommt aufs Klemmbrett, die anderen bleiben drinnen)\n6 klare Becher, halb voll mit sauberem Kies und grobem Sand, 6 Becher Wasser, 6 Folienstifte, 2 Handtücher\n1 Pflasterstein, 1 Schale Sand\nHofplan auf A1 (selbst gezeichnet, mit den vier Stellen), je 24 Klebepunkte grün, gelb, rot\n1 Messbecher zum Füllen der Flaschen, Warnwesten nach Vorgabe der Schule\nReserve: 2 Flaschen Wasser\nVorher ausprobieren, an einem trockenen, frostfreien Tag: An mindestens einer versiegelten Stelle muss das Wasser nach 2 Minuten noch da sein oder wegfließen, an mindestens einer anderen in dieser Zeit verschwinden.",
+  "notizen": "Didaktischer Schwerpunkt\n– Wie viel versickert, hängt vom Untergrund ab. Verdunsten und Wolken sind nicht Thema dieser Stunde.\n– In 2 Minuten verdunstet wenig. Verschwindet der Fleck nicht, sondern wird nur matt, bleibt das Wort „stehen“ erlaubt.\n– Pflaster kann durch die Fugen etwas schlucken. Das Ergebnis der eigenen Messung gilt.\nWetter\n– Nicht bei Frost, Schnee oder direkt nach Regen. Sonst die Stunde verschieben. Ersatz ohne Hof: vier Schalen mit Stein, Ziegel, Erde mit Gras und Sand, aber der Hofplan entfällt dann.\nFaire Messung\n– Immer 200 ml, Becher aus Kniehöhe langsam ausgießen, neuer trockener Fleck je Gruppe.\n– Zeit stoppen, bis keine Pfütze mehr glänzt, höchstens 2 Minuten.\n– Wasser: 4 Messungen sind 800 ml, die Flasche reicht auch für die Wiederholung.\nBecher mit Kies und Sand\n– Unten Kies, oben grober Sand. Wasser langsam am Rand zugießen. Vorher probieren, ob Bläschen und Wasserstand gut zu sehen sind.\nDifferenzierung\n– Basis: übernimmt Kreide, Gießen oder Uhr nach dem Kasten, ordnet mit den drei Farben, füllt die Aufgabe mit einem Stern aus.\n– Erweitert: misst an derselben Stelle ein zweites Mal und erklärt, warum nasser Boden anders reagieren kann (Aufgabe mit drei Sternen).\n– Alle gießen mindestens einmal selbst: Die Aufgaben wechseln an jeder Stelle.\nTafelbild\n– Skizze von oben nach unten: Regen, Boden mit Lücken (Poren), Grundwasser\n– daneben: versiegelte Fläche, das Wasser fließt ab\nSicherheit\n– Nur auf dem abgesperrten Teil des Hofs ohne Fahrzeuge, Aufsicht nach Vorgabe der Schule.\n– Nasse Flächen: gehen statt rennen. Bei Kälte Jacken anziehen.\n– Wasser aus den Bechern nicht trinken.\nWenn die Zeit knapp wird\n– Rasen und Sand nur von je drei Gruppen messen lassen, die zweite Messung streichen.",
+  "sachanalyse": "Vom Regen in den Boden\n– Wie viel versickert, hängt davon ab, wie stark es regnet, wie nass der Boden schon ist und woraus er besteht [[langesch16 31]]\n– Versickerndes Wasser füllt zuerst Poren im Boden, in denen vorher Luft war [[langesch16 31–32]]\n– Von dort kann es wieder aufsteigen und verdunsten, von Pflanzen aufgenommen werden oder tiefer sickern [[langesch16 31–32]]\n– Auf versiegelten Flächen versickert weniger und mehr fließt ab [[langesch16 32]]\n– Wird viel Grundwasser entnommen, kann der Grundwasserspiegel sinken [[langesch16 32]]\n– Ein Teil des Wassers bleibt als Haftwasser in den obersten Bodenschichten, wo Pflanzenwurzeln es aufnehmen [[tpw 5–6]]\nVorstellungen der Kinder\n– Grundwasser wird leicht als See, Fluss oder Rohr unter der Erde gedacht, das sich nicht bewegt [[schubert18 145]]\n– Beim Wasserkreislauf wird das Grundwasser selten mitgedacht [[langesch16 32–33]]\nUntersuchen\n– Man kann vergleichen, wann und wie viel Wasser durch Erde, Sand, Kies und Ton unten ankommt [[langesch16 37–38]]",
+  "lernvoraussetzungen": "Die Kinder haben Pfützen und nassen Sand erlebt und wissen, dass Regen irgendwo bleibt. Dass der Boden Lücken mit Luft hat, die Wasser aufnehmen, ist den wenigsten bewusst. Messen mit Becher und Stoppuhr und das Arbeiten draußen in Gruppen sind angebahnt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Zeiten mit der Stoppuhr ablesen",
+     "kb": "methode",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "eine Vermutung aufschreiben und mit dem Ergebnis vergleichen",
+     "kb": "methode",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "sich draußen an vereinbarte Regeln halten",
+     "kb": "selbst",
+     "tz": [
+      1
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Grundwasser ist ein See oder Fluss in einer Höhle unter der Erde.",
+     "b": [
+      "schubert18",
+      "145"
+     ]
+    },
+    {
+     "t": "Wasser, das vom Hof verschwunden ist, ist einfach weg."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Kurzer Messkasten auf dem Protokoll und feste Aufgaben",
+     "art": "diff"
+    },
+    {
+     "t": "Zweite Messung mit Erklärung für schnelle Gruppen",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter versickern, abfließen, versiegelt, Pore mit Skizze zeigen",
+     "art": "sprache"
+    },
+    {
+     "t": "Stellen vorher testen und Wetter beachten",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann an vier Stellen des Schulhofs unter fairen Bedingungen das Versickern von gleich viel Wasser untersuchen.",
+   "Der Schüler kann mit dem Hofprotokoll passend zur Messung die Stellen mit drei Farben ordnen.",
+   "Der Schüler kann am Becher mit Kies und Sand mit den Wörtern „Pore“ und „versickern“ beschreiben, wie sich Wasser im Boden sammelt.",
+   "Der Schüler kann mit der Versickerungskarte mit einem Grund aus Messung und Nutzung eine Stelle, an der der Hof mehr Wasser aufnehmen könnte, vorschlagen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Hofprotokoll",
+   "s": {
+    "titel": "Hofprotokoll: Wohin läuft das Wasser?",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "titel": "So messen wir fair",
+     "text": "Kreidekreis malen · 1 Becher bis zum Strich · aus Kniehöhe langsam in den Kreis gießen · Uhr starten · höchstens 2 Minuten warten",
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "zellen": [
+      [
+       "Stelle",
+       "Wir vermuten",
+       "Wir sehen",
+       "Zeit",
+       "Farbe"
+      ],
+      [
+       "Asphalt",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Pflaster",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Rasen",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Sand",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 5,
+     "sp": 5,
+     "kopf": true,
+     "zh": 13,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "text": "**grün:** weg in weniger als 1 Minute · **gelb:** weg in 1 bis 2 Minuten · **rot:** nach 2 Minuten noch da oder weggeflossen",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Am schnellsten verschwand das Wasser hier. Am längsten blieb es hier.",
+     "loesung": "Beispiel: im Sand am schnellsten, auf dem Asphalt am längsten.",
+     "niveau": 1,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Gieße auf dem Rasen oder im Sand ein zweites Mal an dieselbe Stelle. Vergleiche die Zeiten. Erkläre.",
+     "loesung": "Beispiel: Beim zweiten Mal dauerte es länger, weil der Boden schon nass war.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Unser Vorschlag: Hier könnte der Hof mehr Wasser schlucken. Weil …",
+     "loesung": "Beispiel: Ein Beet am Zaun statt Asphalt, weil dort niemand Ball spielt.",
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

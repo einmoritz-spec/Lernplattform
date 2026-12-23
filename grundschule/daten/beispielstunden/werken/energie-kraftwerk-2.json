@@ -1,0 +1,458 @@
+{
+ "thema": "werken/energie-kraftwerk",
+ "titel": "Wer nascht heimlich Strom? Kontrollgang durchs Schulhaus",
+ "kurz": "Die Kinder spüren unnötig eingeschaltete Lampen und Geräte auf, klären, wer etwas ändern kann, und gestalten ein Erinnerungsschild.",
+ "klasse": "4",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Alltagspraktische Stromspartipps ableiten und im Schulhaus anwenden",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "selbst"
+   ],
+   "quelle": {
+    "id": "th26-we-14",
+    "t": "alltagspraktische Stromspartipps ableiten"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, wo wir in der Schule Strom verschwenden, und helfe, das zu ändern.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Kontrollgang",
+     "mass": "durch genaues Hinsehen",
+     "inhalt": "Lampen, Lämpchen und Geräte als „gebraucht“ oder „unnötig an“",
+     "op": "einordnen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "als Listenführerin oder Listenführer mit der Bildliste: je Fund ein Strich in der passenden Spalte",
+     "erw": "mit einem Grund für jeden Zweifelsfall in der Spalte „weiß nicht“"
+    },
+    "daw": "erkundenT",
+    "quelle": {
+     "id": "th26-we-14",
+     "t": "alltagspraktische Stromspartipps ableiten"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "zu einem eigenen Fund",
+     "mass": "nachvollziehbar",
+     "inhalt": "die zuständige Person",
+     "op": "bestimmen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den drei Auswahlfeldern an der Tafel: Kinder, Lehrkraft, Hausmeister",
+     "erw": "mit der Einschätzung, ob der Vorschlag viel oder wenig bringt und leicht oder schwer ist"
+    },
+    "daw": "praesentierenT"
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "auf einer Karte",
+     "mass": "gut lesbar und freundlich",
+     "inhalt": "ein Erinnerungsschild für genau eine Stelle im Schulhaus",
+     "op": "gestalten"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit einem Schildsatz von der Tafel und eigenem Bild",
+     "erw": "mit eigenem Schildsatz und dem Sparvorschlag auf der Vorschlagskarte"
+    },
+    "daw": "konstruieren",
+    "quelle": {
+     "id": "th26-we-15",
+     "t": "den eigenen Energieverbrauch bedenken und energiesparende Maßnahmen umsetzen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "im Abschlussgespräch",
+     "mass": "mit einem Weil-Satz",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum sich das Abschalten lohnt"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Ich schalte aus, weil …“",
+     "erw": "auch für Strom aus Wind und Sonne"
+    },
+    "daw": "praesentierenT"
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Rätsel",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Beobachten",
+     "Blitzlicht"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Vorher: Raumlicht aus, ein Bildschirm, Radio oder CD-Spieler steht im Stand-by und zeigt sein Lämpchen.\nSagt: „Schau dich um. Ist hier alles aus?“ Wartet, bis Kinder das Lämpchen finden.\nFragt: „Das Gerät spielt nichts. Warum leuchtet es trotzdem?“\nErklärt: „Stand-by heißt: Das Gerät wartet. Dabei verbraucht es weiter Strom.“\nFragt: „Strom muss erst in Kraftwerken erzeugt werden. Wo verschwenden wir ihn vielleicht in unserer Schule?“",
+    "kinder": "Schauen sich um und zeigen auf das Lämpchen.\nVermuten: „Es ist noch ein bisschen an.“ „Es wartet auf die Fernbedienung.“\nWiederholen das Wort Stand-by und nennen ein Gerät von zu Hause.\nNennen Orte: Flur, Garderobe, Computerecke.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "ein Gerät mit sichtbarem Stand-by-Lämpchen, von der Lehrkraft eingesteckt"
+     }
+    ],
+    "kommentar": "Das kleine Lämpchen widerspricht dem Eindruck „alles aus“. Daraus entsteht die Forscherfrage für den Kontrollgang."
+   },
+   {
+    "phase": "Kontrollgang",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Vormachen",
+     "Erkunden",
+     "Beobachten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Bildet 6 Gruppen zu 4 mit den Ämtern Lampen-Späher, Lämpchen-Späher, Geräte-Späher, Listenführer. Ein Späher ist später auch die Sparberatung.\nRegel, vorgemacht mit Händen hinter dem Rücken: „Nur schauen und zeigen. Keine Stecker, keine Schalter, keine Kabel anfassen.“\nZeigt an einem Beispiel: Licht an und niemand da heißt „unnötig an“. Licht an, weil wir lesen, heißt „gebraucht“. Unsicher heißt „weiß nicht“.\nWeist jeder Gruppe eine Zone zu (siehe Notizen) und ruft nach 9 Minuten zurück.\nFragt unterwegs: „Wer braucht das gerade? Woran erkennst du das?“",
+    "kinder": "Gehen leise in ihre Zone.\nDie drei Späher suchen je ihre Sorte und zeigen mit dem Finger aus Abstand.\nDie Listenführerin oder der Listenführer setzt Striche und schreibt den Ort dazu.\nKommen mit der Liste zurück an den Platz.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Jedes Kind sucht nach einer eigenen Sorte, so steht niemand nur daneben. Die Spalte „weiß nicht“ verhindert, dass geraten wird, denn manche Geräte müssen an bleiben.",
+    "auftrag": [
+     "9 Minuten",
+     "Sucht in eurer Zone, was Strom braucht, und tragt es in die Liste ein.",
+     "Vierergruppe mit vier Ämtern",
+     "Bilder in der Liste, Lehrkraft in Sichtweite",
+     "Fertig, wenn jeder Platz eurer Zone einmal angesehen ist.",
+     "Alle vier schauen auf die Liste: Stimmt jeder Strich?",
+     "Kontrollliste; nichts anfassen"
+    ]
+   },
+   {
+    "phase": "Ordnen: Wer kann es ändern?",
+    "min": 8,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Zeichnet drei Spalten an: Wir Kinder, Lehrkraft, Hausmeister.\nSagt: „Wählt eine Stelle, an der etwas unnötig an war. Wer kann dort etwas ändern?“\nKlärt Fragezeichen: Notleuchten, Fluchtwegschilder, Kühlschrank und Netzwerkgeräte bleiben immer an.\nGibt jeder Gruppe genau eine eigene Stelle. Bei zu wenigen Funden: Lichtschalter an verschiedenen Türen.",
+    "kinder": "Lesen ihre Liste vor und streiten kurz über die wichtigste Stelle.\nHeften den Fund auf einem Zettel in die passende Spalte.\nEin Späher ist zugleich die Sparberatung und notiert auf der Liste, ob der Vorschlag viel oder wenig bringt und leicht oder schwer ist.\nNennen Beispiele: „Das Licht in der Garderobe machen wir Kinder aus.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "6 Haftzettel"
+     }
+    ],
+    "kommentar": "Die Frage nach der Zuständigkeit macht aus dem Fund eine Handlung. Sie verhindert Schilder, die niemand befolgen kann.",
+    "auftrag": [
+     "6 Minuten",
+     "Wählt eine Stelle und entscheidet, wer dort etwas ändern kann.",
+     "In der Vierergruppe",
+     "Drei Spalten an der Tafel",
+     "Fertig, wenn euer Zettel in einer Spalte hängt.",
+     "Jedes Kind kann sagen, warum gerade diese Person zuständig ist.",
+     "Stelle wählen und zuordnen"
+    ]
+   },
+   {
+    "phase": "Schilder gestalten",
+    "min": 11,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Verteilt je Gruppe eine Schildkarte (DIN A5) und eine Vorschlagskarte (DIN A6).\nTeilt die Arbeit: Kind 1 schreibt, Kind 2 malt das Bild, Kind 3 prüft die Wörter und schreibt danach auf die Rückseite, wer in einer Woche nachsieht, Kind 4 (Sparberatung) schreibt auf die Vorschlagskarte den Vorschlag an die Schule.\nSchreibt Mustersätze an: „Licht aus, wenn alle gehen.“ „Ganz ausschalten, bitte.“\nPrüft mit der Frage: „Versteht das jemand im Vorbeigehen?“",
+    "kinder": "Verteilen die vier Aufgaben.\nSchreiben höchstens fünf große Wörter und malen ein Bild.\nTragen Namen und Wochentag für die Nachschau ein.\nDie Sparberatung schreibt: „Wir schlagen vor: … Das lohnt sich, weil …“\nZeigen das Schild der Nachbargruppe und fragen: „Was sollst du tun?“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "6 Schildkarten DIN A5, 6 Vorschlagskarten DIN A6, dicke Filzstifte"
+     }
+    ],
+    "kommentar": "Ein Schild für genau eine Stelle zwingt zu einer klaren Handlung. Die Nachschau nach einer Woche zeigt den Kindern, dass ihr Vorschlag ernst gemeint ist.",
+    "auftrag": [
+     "9 Minuten",
+     "Gestaltet ein Schild für eure Stelle und plant die Nachschau.",
+     "Vierergruppe, jede Person mit einer Aufgabe",
+     "Mustersätze an der Tafel",
+     "Fertig, wenn Satz, Bild, Name und Wochentag dastehen.",
+     "Die Nachbargruppe sagt, was sie tun soll.",
+     "Schild und Vorschlagskarte"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Lässt jede Gruppe ihr Schild in einem Satz vorstellen: Stelle, Zuständige, Vorschlag.\nFragt: „Ein Kind sagt: Unser Strom kommt aus Windrädern, da muss ich nicht sparen. Was sagst du?“\nErgänzt: „2025 kam etwas mehr als die Hälfte des verbrauchten Stroms aus erneuerbaren Quellen. Der Rest nicht.“\nDaumenprobe: „Ich kann erklären, warum sich Ausschalten lohnt.“\nVereinbart, wann die Schilder aufgehängt werden und wer nach einer Woche nachsieht.",
+    "kinder": "Stellen ihr Schild vor.\nAntworten: „Auch Windräder muss man bauen.“ „Nicht aller Strom ist vom Wind.“ „Sparen kostet weniger Geld.“\nSagen ihren Weil-Satz.\nZeigen mit dem Daumen und nennen den Nachschautag.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "die 6 Schilder"
+     }
+    ],
+    "kommentar": "Die Gegenbehauptung prüft, ob die Kinder mehr als eine Regel behalten haben. Der feste Nachschautag führt aus der Stunde in den Schulalltag."
+   }
+  ],
+  "material": "1 Gerät mit Stand-by-Lämpchen (vorher prüfen, ob das Lämpchen gut sichtbar ist)\nJe Gruppe: 1 Kontrollliste (Arbeitsblatt) auf Klemmbrett, Bleistift\nJe Gruppe: 1 Schildkarte DIN A5 (weiß, fester Karton), 1 Vorschlagskarte DIN A6 mit den Zeilen: Wir schlagen vor: … / Das lohnt sich, weil …\n6 Haftzettel, dicke Filzstifte, Klebestreifen\nBasis: Bildliste auf dem Arbeitsblatt, Mustersätze an der Tafel. Erweitert: Vorschlagskarte und eigene Begründung\nVorher: Zonen festlegen, Kolleginnen und Hausmeister informieren",
+  "notizen": "Didaktischer Schwerpunkt\n– Strom wird mit Aufwand erzeugt. Sparen heißt hier: Licht und Geräte bei Nichtgebrauch wirklich ausschalten.\n– Gemessen wird nichts. Die Kinder beobachten und urteilen: gebraucht, unnötig an oder weiß nicht.\n– Der Gang soll keine Personen anklagen. Gesucht werden Stellen, nicht Schuldige.\n\nZonen für 6 Gruppen (alle auf einem Flur, in Sicht- oder Rufweite)\n– 1 Klassenraum, Fensterseite. 2 Klassenraum, Medienecke. 3 Flur vor der Klasse.\n– 4 Garderobe. 5 Gruppen- oder Nebenraum. 6 Lese- oder Spielecke.\n– Ist das nicht möglich: Die ganze Klasse geht gemeinsam eine Runde, jede Gruppe sucht nur ihre Sorte.\n– Damit es etwas zu finden gibt: vorher im leeren Nebenraum das Licht anlassen.\n\nTafelbild\n– Überschrift: Wer nascht heimlich Strom?\n– Drei Spalten für die Haftzettel: Wir Kinder, Lehrkraft, Hausmeister\n– Merksatz: Was niemand braucht, schalten wir ganz aus.\n\nDifferenzierung\n– Basis: Listenführung mit der Bildliste (nur Striche und Ort) oder eine Spähersorte. Beim Schild hilft ein Mustersatz.\n– Erweitert: Sparberatung mit der Vorschlagskarte, Begründung auch für Strom aus Wind und Sonne.\n– Gute Gründe: Anlagen und Leitungen müssen gebaut werden. Ein Teil des Stroms kommt noch nicht aus erneuerbaren Quellen. Strom kostet Geld.\n– Früher fertig: Ein zweites Zeichen für dieselbe Stelle entwerfen oder überlegen, welcher Fund zu Hause auch vorkommt.\n\nSicherheit\n– Kein Kind berührt Steckdosen, Stecker, Kabel oder geöffnete Geräte. Ausschalten übernimmt nach dem Gang die Lehrkraft.\n– Notbeleuchtung, Fluchtwegschilder, Kühlschrank, Alarm- und Netzwerkgeräte bleiben immer an.\n– Schilder hängen an Tür oder Wand, nie an Lampen, Heizgeräten, Lüftungsschlitzen oder Steckdosen.\n– Werkraum, Küche und Technikräume gehören nicht zu den Zonen.\n\nWenn die Zeit knapp wird\n– Die Vorschlagskarte mündlich besprechen.\n– Schilder nur skizzieren und in der nächsten Stunde fertig machen.",
+  "sachanalyse": "Strom sparen\n– Auch im Stand-by verbrauchen Geräte weiter Strom, darum sollte man sie ganz ausschalten [[vzstrom]]\n– Eine schaltbare Steckerleiste macht das Ausschalten bequem [[vzgeld]]\n– Licht wird ausgeschaltet, wenn man es nicht braucht [[vzstrom]]\n– LED-Lampen verbrauchen bis zu 90 Prozent weniger Strom als Glüh- und Halogenlampen [[vzstrom]]\n– Bei Geräten, die man nicht nutzt, kann man den Stecker ziehen [[vzgeld]]\nErzeugung und Sicherheit\n– Der Anteil erneuerbarer Energien am Bruttostromverbrauch in Deutschland stieg von 6,3 % im Jahr 2000 auf 55,1 % im Jahr 2025 [[ubaee]]\n– Im Kohle- oder Gaskraftwerk wird der Brennstoff verbrannt und mit der Wärme Dampf erzeugt [[spenerg]]\n– Schon 230 Volt Netzspannung können tödlich sein [[suvast]]",
+  "lernvoraussetzungen": "Die Kinder wissen, dass Lampen und Geräte Strom brauchen, und kennen Schalter aus dem Alltag. Dass Strom erzeugt und über Leitungen gebracht wird, haben sie gehört. Kurze Wörter lesen und Striche in eine Liste setzen können sie selbstständig.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Geräte nennen, die mit Strom arbeiten",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "in einer Gruppe eine Aufgabe übernehmen und absprechen",
+     "kb": "selbst",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "Funde in eine Tabelle eintragen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Wenn ein Gerät nichts zeigt oder ausgeschaltet wirkt, verbraucht es nichts."
+    },
+    {
+     "t": "Strom aus der Steckdose ist einfach da und kostet keinen Aufwand."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Ämter so vergeben, dass Listenführung mit Bildliste und Sparberatung nach Stärke wählbar sind",
+     "art": "diff"
+    },
+    {
+     "t": "Mustersätze und Bilder an der Tafel",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter Stand-by und unnötig mit Beispiel klären",
+     "art": "sprache"
+    },
+    {
+     "t": "Zonen, Aufsicht und Stand-by-Gerät vorbereiten",
+     "art": "orga"
+    },
+    {
+     "t": "Regel „nur schauen“ vormachen und vor dem Gang wiederholen lassen",
+     "art": "methode"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können beim Kontrollgang durch genaues Hinsehen Lampen, Lämpchen und Geräte als „gebraucht“ oder „unnötig an“ einordnen.",
+   "Die Schülerinnen und Schüler können zu einem eigenen Fund nachvollziehbar die zuständige Person bestimmen.",
+   "Die Schülerinnen und Schüler können auf einer Karte gut lesbar und freundlich ein Erinnerungsschild für genau eine Stelle im Schulhaus gestalten.",
+   "Die Schülerinnen und Schüler können im Abschlussgespräch mit einem Weil-Satz begründen, warum sich das Abschalten lohnt."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Kontrollliste",
+   "s": {
+    "titel": "Kontrollliste: Wer nascht Strom?",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "text": "**Nur schauen, nichts anfassen!** Für jeden Fund ein Strich. Schreibt dazu, wo er ist.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "zellen": [
+      [
+       "Das suchen wir",
+       "gebraucht",
+       "unnötig an",
+       "weiß nicht",
+       "Wo?"
+      ],
+      [
+       "💡 Deckenlicht",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "🔦 kleine Lampe",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "📺 Bildschirm, Beamer",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "💻 Computer, Laptop",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "📻 Radio, Musik",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "🔌 Ladegerät in der Dose",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "🔴 kleines Lämpchen",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "etwas anderes:",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 9,
+     "sp": 5,
+     "kopf": true,
+     "zh": 15,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "anw": "Unsere Stelle und wer dort etwas ändern kann:",
+     "loesung": "Beispiel: Licht in der leeren Garderobe. Wir Kinder schalten es aus.",
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Sparberatung: Bringt unser Vorschlag viel oder wenig? Ist er leicht oder schwer? Begründe.",
+     "loesung": "Beispiel: Er bringt viel, weil das Licht oft stundenlang an ist. Er ist leicht, weil ein Handgriff reicht.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,368 @@
+{
+ "thema": "mathe/schriftliche-addition",
+ "titel": "Genau 1000! Sechs Ziffernkarten und eine verblüffende Regel",
+ "kurz": "Mit Ziffernkarten jagen die Kinder die 1000, entdecken an den Treffern die Regel 10, 9, 9 und begründen sie mit dem Übertrag.",
+ "klasse": "3",
+ "dauer": 45,
+ "funktion": "Übung",
+ "plan": {
+  "grobziel": "Beim Forschen mit Ziffernkarten das schriftliche Addieren sicher ausführen und Zahlbeziehungen mit dem Übertrag begründen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Zahl und Operation",
+   "quelle": {
+    "id": "th26-m-3",
+    "t": "die schriftlichen Verfahren der Addition (mit bis zu drei Summanden), Subtraktion (mit bis zu zwei Subtrahenden), Multiplikation (mit mehrstelligen Faktoren) und Division (durch einstellige und wichtige zweistellige Divisoren) verständig ausführen und geläufig rechnen"
+   }
+  },
+  "amk": [
+   "Probleme mathematisch lösen",
+   "Mathematisch argumentieren"
+  ],
+  "kinderziel": "Heute jagen wir die 1000 und finden heraus, welche Regel hinter jedem Treffer steckt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Ziffernkarten und Legefeld",
+     "mass": "stellengerecht und richtig",
+     "inhalt": "zwei dreistellige Zahlen schriftlich",
+     "op": "addieren"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit Legefeld und Übertragszeile",
+     "erw": "direkt im Heft mit Überschlag vorab"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an mehreren Treffern",
+     "mass": "genau",
+     "inhalt": "die Summen an den Einern, Zehnern und Hundertern",
+     "op": "vergleichen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "pk": [
+     "Probleme mathematisch lösen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit farbig umkreisten Spalten",
+     "erw": "mit allen möglichen Ziffernpaaren zu einem Einerpaar"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit dem Wort Übertrag",
+     "mass": "in eigenen Worten",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum an den Zehnern und Hundertern eines Treffers nur 9 zusammenkommen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Es sind nur 9, weil …“",
+     "erw": "mit dem Grund, warum eine Ziffer nicht zweimal gewählt werden kann"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "aus einem gefundenen Treffer",
+     "mass": "durch geschicktes Tauschen",
+     "inhalt": "neue Aufgaben mit dem Ergebnis 1000",
+     "op": "bilden"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "pk": [
+     "Probleme mathematisch lösen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "durch Tauschen von zwei Karten in einer Spalte",
+     "erw": "auch durch Tauschen ganzer Spalten mit Vorhersage"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in der Partnerarbeit",
+     "mass": "abwechselnd",
+     "inhalt": "das Legen und das laute Rechnen",
+     "op": "übernehmen"
+    },
+    "th": [
+     "sozial",
+     "selbst"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit fester Sprechweise beim Rechnen",
+     "erw": "mit der Aufgabe, die Rechnung des Partnerkinds zu prüfen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Zielschuss",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Heftet sechs Karten an und legt 452 + 367. Schreibt 1000 groß in einen Kreis: „Das ist unser Ziel.“\nLässt ein Kind laut schriftlich rechnen und fragt: „Wie weit sind wir weg?“\nFragt: „Ihr dürft Karten umlegen. Was würdet ihr versuchen?“ Probiert einen Vorschlag aus.\nErklärt die Spielregeln und den Forscherzettel.",
+    "kinder": "Rechnen mit: „5 Zehner plus 6 Zehner gleich 11 Zehner, schreibe 1, übertrage 1.“ Ergebnis 819.\nBestimmen den Abstand 181.\nSchlagen vor, zum Beispiel eine größere Hunderterkarte zu nehmen, und rechnen nach.\nWiederholen die Regel: jede Karte nur einmal.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "große Ziffernkarten, Magnete, Tafel"
+     }
+    ],
+    "kommentar": "Ein bewusst mittelmäßiger erster Versuch lädt zum Verbessern ein. Am Beispiel wird die Sprechweise für alle aufgefrischt [[pkbmsk7a 135]]."
+   },
+   {
+    "phase": "Näher an die 1000",
+    "min": 11,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Lernspiel",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1,
+     5
+    ],
+    "lehrer": "Gibt den Start: „Sechs Minuten lang verbessert ihr euren eigenen Rekord.“\nBeobachtet die Überträge und lässt bei Fehlern die Spalte laut rechnen.\nGibt nach 6 Minuten allen den Tipp zur Einerstelle (siehe Notizen) und teilt Treffer-Streifen aus.\nBittet Paare mit Treffer, ihn groß auf einen Streifen zu schreiben und an die Tafel zu hängen.",
+    "kinder": "Legen, rechnen und notieren den Abstand. Nach jeder Aufgabe tauschen sie Legen und Rechnen.\nÄndern gezielt: „Wir waren zu klein, wir nehmen größere Hunderter.“\nNutzen den Tipp und suchen Paare wie 3 und 7.\nHängen Treffer an die Tafel.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Ziffernkarten, Legefeld, Forscherzettel, Treffer-Streifen"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Das Ziel verlangt, die Wirkung jeder Stelle mitzudenken. Basis bekommt die Einerpaare sofort, damit die Suche nicht am Einsundeins hängen bleibt.",
+    "auftrag": [
+     "11 Minuten",
+     "Kommt mit sechs Karten so nah wie möglich an 1000.",
+     "Zu zweit mit Wechsel nach jeder Aufgabe",
+     "Legefeld, Tippkarte, Tipp nach 6 Minuten",
+     "Fertig, wenn ihr einen Treffer habt oder die Zeit um ist.",
+     "Das Partnerkind rechnet jede Spalte nach.",
+     "Zielschießen auf 1000"
+    ]
+   },
+   {
+    "phase": "Trefferwand",
+    "min": 10,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Ordnet die Treffer untereinander an und ergänzt aus der Reserve, bis drei da sind. Schweigt kurz.\nForscherfrage: „Zählt bei jedem Treffer die zwei Einer zusammen, dann die Zehner, dann die Hunderter.“\nFragt: „Warum reicht bei den Zehnern eine 9, obwohl im Ergebnis eine 0 steht?“\nMarkiert die kleinen Einsen farbig und hält den Merksatz fest.",
+    "kinder": "Rechnen zu zweit die Spaltensummen aus.\nStellen fest: „Immer 10, 9, 9.“\nErklären: „Von den Einern kommt 1 dazu, dann sind es 10. Ich schreibe 0 und übertrage wieder 1.“\nPrüfen die Regel an einem weiteren Streifen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Treffer-Streifen an der Tafel, farbige Kreide oder Stifte"
+     }
+    ],
+    "kommentar": "Erst mehrere Treffer nebeneinander zeigen das Muster. Die Begründung läuft über den Übertrag von rechts nach links [[pkbbi2 1]]. Erwartete Schwierigkeit: Kinder erwarten dreimal 10."
+   },
+   {
+    "phase": "Treffer-Familien",
+    "min": 9,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Erkunden"
+    ],
+    "tz": [
+     3,
+     4,
+     5
+    ],
+    "lehrer": "Sagt: „Jeder Treffer hat Verwandte. Tauscht nur Karten und behaltet die 1000. Sagt vor dem Rechnen, ob es klappt.“\nGeht herum: „Darfst du einen Einer mit einem Zehner tauschen? Probiere es.“\nGibt schnellen Paaren die Weiterdenk-Karte.",
+    "kinder": "Wählen einen Treffer, tauschen zwei Karten derselben Spalte, sagen voraus und rechnen nach.\nSchreiben die Verwandten stellengerecht auf das Familienblatt und kreisen die Spalten ein.\nStellen fest: „Einer mit Zehner tauschen geht nicht.“\nErweitert bearbeitet die Karte.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Ziffernkarten, Familienblatt, Weiterdenk-Karten"
+     }
+    ],
+    "kommentar": "Die Regel wird zum Werkzeug: Wer sie verstanden hat, findet neue Treffer ohne Raten. Das Familienblatt sichert das Ergebnis jedes Paares.",
+    "auftrag": [
+     "9 Minuten",
+     "Findet Verwandte zu einem Treffer.",
+     "Zu zweit",
+     "Merksatz und Trefferwand",
+     "Fertig, wenn drei Verwandte auf dem Blatt stehen.",
+     "Rechnet jede Verwandte schriftlich nach.",
+     "Familienblatt zur 1000"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "ea",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Exit-Ticket",
+     "Blitzlicht"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Schreibt an: 2▢4 + 71▢ = 1000. „Findet die fehlenden Ziffern, ohne herumzuprobieren, und schreibt einen Grund auf den Zettel.“\nSammelt zwei Begründungen.\nFragt zum Schluss: „Was habt ihr an der 1000 heute neu entdeckt?“",
+    "kinder": "Schreiben die Lösung 284 + 716 und zum Beispiel: „4 braucht 6 bis 10. 1 braucht 8 bis 9.“\nErklären ihren Weg an der Tafel.\nAntworten in einem Satz: „Der Übertrag hilft, deshalb reichen 9.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "kleine Zettel"
+     }
+    ],
+    "kommentar": "Die Lückenaufgabe lässt sich nur mit der Regel zügig lösen. Die Zettel zeigen, wer noch an den Zehnern 10 erwartet."
+   }
+  ],
+  "material": "Je Paar (12 Paare): Ziffernkarten 1 bis 9 (ein Satz), 1 Legefeld A4, 1 Forscherzettel, 1 Familienblatt A4, Bleistift, rotes und blaues Buntstiftpaar\nLegefeld: Spalten H, Z, E; zwei Zeilen für Karten, darunter eine schmale Zeile „Übertrag“ und eine Zeile „Ergebnis“\nForscherzettel: Spalten „Unsere Rechnung“ und „So weit von 1000 weg“\nFamilienblatt: oben ein Feld „Unser Treffer“, darunter drei Rechenfelder mit den Spalten H, Z, E\n8 Tippkarten (Basis): „1 und 9, 2 und 8, 3 und 7, 4 und 6“\n4 Weiterdenk-Karten (Erweitert), Text in den Notizen\nFür die Tafel: große Ziffernkarten 1 bis 9, Magnete, 15 leere Treffer-Streifen (A5 quer), dicker Stift, Timer",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Ergeben zwei dreistellige Zahlen 1000, dann sind die Einer zusammen 10, die Zehner zusammen 9 und die Hunderter zusammen 9. Der Übertrag macht aus jeder 9 eine 10.\n– Das schriftliche Verfahren wird vorausgesetzt. Hier wird mit ihm geforscht.\n– Zufällig trifft man die 1000 kaum. Deshalb erst verbessern lassen, dann gezielt den Tipp geben.\nSpielregeln\n– Legt mit sechs verschiedenen Karten zwei dreistellige Zahlen. Rechnet schriftlich. Wer kommt möglichst nah an 1000, darüber oder darunter?\n– Jede Ziffer kommt in einer Aufgabe nur einmal vor. Tauschaufgaben zählen nur einmal.\nTipp nach 6 Minuten an alle\n– „Seht auf die Einer. Welche zwei Karten machen, dass im Ergebnis hinten eine 0 steht?“\nTreffer zur Reserve (nur ergänzen, bis drei an der Tafel hängen)\n– 321 + 679, 214 + 786, 413 + 587\nTreffer-Familie am Beispiel 321 + 679\n– Einer getauscht: 329 + 671\n– Zehner getauscht: 371 + 629\n– Hunderter getauscht: 621 + 379\n– Ganze Spalten getauscht (Hunderter und Zehner): 231 + 769\n– Jede dieser Aufgaben ergibt 1000.\nWeiterdenk-Karte\n– „1. An den Einern liegen 1 und 9. Warum geht an den Zehnern 1 und 8 nicht mehr? Welche Paare gehen?“ Lösung: Die 1 ist schon gelegt. Es gehen 2 und 7, 3 und 6, 4 und 5.\n– „2. Nehmt alle neun Karten und bildet drei dreistellige Zahlen. Wie nah kommt ihr an 1000?“ Beispiele: 125 + 376 + 498 = 999 und 125 + 386 + 497 = 1008. Genau 1000 geht nicht.\nTafelbild\n– 3 2 1 + 6 7 9 = 1000, stellengerecht untereinander mit drei kleinen Einsen\n– „E: 1 + 9 = 10, schreibe 0, übertrage 1“\n– „Z: 2 + 7 = 9, dazu 1 sind 10, schreibe 0, übertrage 1“\n– „H: 3 + 6 = 9, dazu 1 sind 10, schreibe 10“\n– Merksatz: „Treffer: Einer 10, Zehner 9, Hunderter 9. Der Übertrag füllt auf.“\nLösung der Schlussaufgabe\n– 2▢4 + 71▢ = 1000, gesucht sind 284 + 716.\nDifferenzierung\n– Basis: Tippkarte mit den Einerpaaren, ein Kind legt, eines rechnet laut, dann Wechsel.\n– Erweitert: Weiterdenk-Karte, zuerst Frage 1, dann Frage 2.\n– Sprache: Die Wörter Einer, Zehner, Hunderter und Übertrag stehen an der Tafel.\nWenn die Zeit knapp wird\n– Die Familie braucht nur zwei Verwandte, das Familienblatt wird in der nächsten Stunde ergänzt.",
+  "sachanalyse": "Üben mit Ziffernkarten\n– Aufgaben mit Ziffernkarten vertiefen den Algorithmus verständig, etwa wenn eine Summe einer Zielzahl möglichst nahe kommen soll [[pkbzkp 4]] [[pkbzks 1]]\n– Kinder müssen dabei auf Stellenwerte achten und sehen, wie die Ergebnisse von den gewählten Ziffern abhängen [[pkbzkp 4]] [[pkbzks 1]]\nDie 1000 treffen\n– Mit sechs Karten aus 1 bis 9, jede nur einmal, werden zwei dreistellige Zahlen gebildet und schriftlich addiert [[pkbzk1000 pkbzk1000:1]] [[pkbzks 1–2]]\n– Die Einerziffern müssen zusammen 10 ergeben, wegen der Überträge die Zehner und die Hunderter jeweils 9 [[pkbzk1000 pkbzk1000:1]] [[pkbzks 1–2]]\n– Wird für die Einer 1 und 9 gewählt, steht 1 und 8 für die Zehner nicht mehr zur Verfügung [[pkbzk1000 pkbzk1000:1]] [[pkbzks 1–2]]\n– Aus einem Treffer entstehen neue, wenn Ziffern innerhalb eines Stellenwerts oder die Ziffern von Zehnern und Hundertern getauscht werden [[pkbzk1000 pkbzk1000:1]] [[pkbzks 1–2]]\n– Mit Tauschaufgaben gibt es 96 Treffer, ohne sie 48 [[pkbzk1000 pkbzk1000:1]] [[pkbzks 1–2]]\nÖffnen und unterstützen\n– Kinder finden unterschiedlich viele Lösungen auf verschiedenen Wegen [[pkbzkp 10]]\n– Zum Weiterdenken dient die Frage, ob drei Summanden 1000 ergeben können [[pkbzkp 10]]\n– Ein Übertrag entsteht, wenn eine Spaltensumme größer als 9 ist, und wird in der nächsten Spalte mitaddiert [[pkbbi2 1]]",
+  "lernvoraussetzungen": "Die Kinder können zwei dreistellige Zahlen schriftlich addieren, auch mit Übertrag, wenn auch noch nicht alle flüssig. Sie beherrschen das Einsundeins weitgehend. Nach Zahlbeziehungen in Ergebnissen haben sie noch wenig gesucht.",
+  "lv": {
+   "vw": [
+    {
+     "t": "schriftlich addieren mit Übertrag",
+     "kb": "sach",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "Ziffern den Stellenwerten Einer, Zehner und Hunderter zuordnen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "den Abstand einer Zahl zu 1000 bestimmen",
+     "kb": "sach",
+     "tz": [
+      4
+     ]
+    },
+    {
+     "t": "nach einem Fehlversuch gezielt etwas verändern",
+     "kb": "selbst",
+     "tz": [
+      4,
+      5
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Für ein Ergebnis mit drei Nullen müssen alle Spalten zusammen 10 ergeben."
+    },
+    {
+     "t": "Manche Kinder vergessen den Übertrag in der nächsten Spalte.",
+     "b": [
+      "pkbmsk7a",
+      "138"
+     ]
+    }
+   ],
+   "kons": [
+    {
+     "t": "Tippkarten mit Einerpaaren und Legefeld für unsichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Weiterdenk-Karten mit Ziffernverbot und drei Summanden",
+     "art": "diff"
+    },
+    {
+     "t": "Sprechweise mit Einer, Zehner, Hunderter sichtbar aufhängen",
+     "art": "sprache"
+    },
+    {
+     "t": "Kartensätze vorher auf Vollständigkeit prüfen und in Umschläge stecken",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann mit Ziffernkarten und Legefeld stellengerecht und richtig zwei dreistellige Zahlen schriftlich addieren.",
+   "Der Schüler kann an mehreren Treffern genau die Summen an den Einern, Zehnern und Hundertern vergleichen.",
+   "Der Schüler kann mit dem Wort Übertrag in eigenen Worten begründen, warum an den Zehnern und Hundertern eines Treffers nur 9 zusammenkommen.",
+   "Der Schüler kann aus einem gefundenen Treffer durch geschicktes Tauschen neue Aufgaben mit dem Ergebnis 1000 bilden.",
+   "Der Schüler kann in der Partnerarbeit abwechselnd das Legen und das laute Rechnen übernehmen."
+  ]
+ },
+ "blaetter": []
+}

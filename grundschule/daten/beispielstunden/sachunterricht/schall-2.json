@@ -1,0 +1,413 @@
+{
+ "thema": "sachunterricht/schall",
+ "titel": "Das Flaschenorchester: Warum klingt Pusten anders als Klopfen?",
+ "kurz": "Die Kinder stimmen Flaschen, stellen beim Pusten die umgekehrte Reihenfolge fest, klären, was schwingt, und spielen eine Melodie.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Tonhöhen an Flaschen durch Versuche verändern, vergleichen und mit dem schwingenden Teil begründen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-8",
+    "t": "physikalische und chemische Phänomene mit Hilfe von Versuchen und Experimenten erforschen in Bezug auf"
+   }
+  },
+  "kinderziel": "Heute finden wir heraus, warum eine Flasche beim Pusten anders klingt als beim Klopfen.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "durch sanftes Anschlagen",
+     "mass": "nach Gehör",
+     "inhalt": "vier Flaschen von tief nach hoch",
+     "op": "ordnen"
+    },
+    "th": [
+     "methode",
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit Füllmarken an den Flaschen und zuerst nur der tiefsten und der höchsten",
+     "erw": "mit einer fünften Flasche ohne Marke, die so gefüllt wird, dass ihr Ton zwischen zwei Nachbartönen liegt"
+    },
+    "quelle": {
+     "id": "th26-s-8",
+     "t": "mit Geräten und Materialien bei Versuchen und Experimenten sorgsam umgehen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an derselben Flaschenreihe",
+     "mass": "genau",
+     "inhalt": "den Klang beim Anschlagen und beim Anpusten",
+     "op": "vergleichen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Zeigen der Tonhöhe durch die Hand",
+     "erw": "mit einem Satz zur umgekehrten Reihenfolge"
+    },
+    "quelle": {
+     "id": "th26-s-8",
+     "t": "physikalische und chemische Phänomene mit Hilfe von Versuchen und Experimenten erforschen in Bezug auf"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Hilfe des Festhalte-Versuchs",
+     "mass": "mit den Wörtern Glas, Luft und schwingen",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum dieselbe Flasche beim Anschlagen und beim Pusten verschieden klingt"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Lückensatz an der Tafel",
+     "erw": "mit beiden Fällen und dem Zusammenhang zwischen viel Wasser und wenig Luft"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in der Gruppe",
+     "mass": "im vereinbarten Takt",
+     "inhalt": "eine Melodie aus vier Tönen",
+     "op": "spielen"
+    },
+    "th": [
+     "selbst",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit einer Melodie aus vier Zahlen",
+     "erw": "mit einer eigenen Melodie aus acht Zahlen und einer lauten und leisen Stelle"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Spiel mit der eigenen Flasche",
+     "mass": "richtig",
+     "inhalt": "laut und leise von hoch und tief",
+     "op": "unterscheiden"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit Handzeichen für laut, leise, hoch und tief",
+     "erw": "mit einer Erklärung, was sich beim festeren Schlagen ändert und was nicht"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Zwei Töne aus einer Flasche",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Stellt eine halb volle Flasche auf ein Tuch. Schlägt sie mit dem Holzlöffel an, wartet, pustet dann darüber.\nFragt: „Eine Flasche, zwei Töne. Welcher war höher?“\nKündigt an: „Wenn ich Wasser dazugieße, was passiert mit dem Ton?“ Lässt beide Fälle vermuten und schreibt die Vermutungen in zwei Spalten.",
+    "kinder": "Hören mit geschlossenen Augen und zeigen mit der Hand hoch oder tief.\nVermuten, zum Beispiel „Mehr Wasser macht höher“ oder „tiefer“, und getrennt für Anschlagen und Pusten.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 halb volle Flasche, Holzlöffel, Tuch"
+     }
+    ],
+    "kommentar": "Beide Spielweisen an derselben Flasche machen das Rätsel sichtbar: Am Gefäß ändert sich nichts, trotzdem klingt es anders."
+   },
+   {
+    "phase": "Anschlagen und ordnen",
+    "min": 17,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch",
+     "Erkunden"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Verteilt je Vierergruppe 4 gleiche Flaschen mit Farbpunkten rot, blau, gelb, grün und einen Messbecher.\nErklärt: „Jedes Kind füllt und hütet genau eine Flasche. Sie steht immer auf dem Tuch.“\nGeht herum, hört mit und fragt: „Welche ist die tiefste? Woran merkst du das?“\nGibt schnellen Gruppen eine fünfte Flasche ohne Marke: „Füllt sie so, dass ihr Ton zwischen zwei andere passt.“\nLässt zum Schluss die Reihenfolge an der Tafel notieren.",
+    "kinder": "Füllen ihre Flasche bis zur Marke: rot leer, blau 8 cm, gelb 11 cm, grün 14 cm.\nSchlagen reihum sanft an, stellen die Flaschen von tief nach hoch: grün, gelb, blau, rot.\nSchnelle Gruppen füllen die fünfte Flasche nach Gehör.\nVergleichen mit der Vermutung: „Mehr Wasser klingt tiefer.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe: 4 Glasflaschen, Messbecher, Holzlöffel, Handtuch"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Jedes Kind hat eine eigene Flasche und damit eine eigene Stimme im Orchester. Das Ordnen nach Gehör kommt vor jeder Erklärung.",
+    "auftrag": [
+     "14 Minuten",
+     "Füllt, schlagt an und ordnet eure Flaschen von tief nach hoch.",
+     "In der Vierergruppe, jedes Kind hat eine Flasche",
+     "Füllmarken, Farbpunkte",
+     "Fertig, wenn die vier Flaschen in der Reihe stehen.",
+     "Spielt die Reihe: Sie muss immer höher klingen.",
+     "Flaschenreihe"
+    ]
+   },
+   {
+    "phase": "Anpusten und staunen",
+    "min": 15,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch",
+     "Beobachten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Macht vor: Unterlippe an den Rand, flach über die Öffnung pusten.\nLässt 2 Minuten üben. Wer keinen Ton bekommt, hört zu oder probiert mit geknicktem Trinkhalm.\nFragt: „Spielt eure Reihe von grün bis rot, jetzt mit Pusten. Was hört ihr?“\nSagt: „Nach drei Versuchen kurz ausatmen und Pause.“",
+    "kinder": "Pusten nur auf die eigene Flasche.\nSpielen die Reihe und staunen, zum Beispiel „Jetzt ist es genau andersherum!“\nPrüfen noch einmal mit dem Löffel: grün tief beim Schlagen, hoch beim Pusten.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Flaschenreihen, Trinkhalme zum Knicken"
+     }
+    ],
+    "kommentar": "Die Umkehrung ist der Kern der Stunde und darf erst verblüffen. Eine eigene Flasche je Kind ist auch eine Frage der Hygiene.",
+    "auftrag": [
+     "10 Minuten",
+     "Pustet über eure Flasche und vergleicht mit dem Anschlagen.",
+     "In der Vierergruppe",
+     "Vormachen, geknickter Trinkhalm",
+     "Fertig, wenn ihr die Reihe einmal gepustet habt.",
+     "Zeigt mit der Hand, welcher Ton höher ist.",
+     "Pustprobe"
+    ]
+   },
+   {
+    "phase": "Was schwingt?",
+    "min": 16,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     2,
+     3,
+     5
+    ],
+    "lehrer": "Zeigt mit einem Lineal an der Tischkante: lang überstehend schwingt es langsam und brummt tief, kurz schwingt es schnell und klingt höher.\nGibt den Festhalte-Auftrag: „Umfasst die Flasche fest mit beiden Händen. Erst anschlagen, dann anpusten.“\nFragt: „Wann ändert die Hand den Ton? Was schwingt also?“\nEntwickelt das Tafelbild (Notizen).\nLässt etwas kräftiger und dann ganz leise anschlagen und fragt: „Wird der Ton jetzt höher?“",
+    "kinder": "Vergleichen: „Beim Schlagen klingt es mit Hand dumpf und kurz, beim Pusten fast wie vorher.“\nFolgern: Beim Schlagen schwingt das Glas, beim Pusten die Luft in der Flasche.\nSagen: „Viel Wasser, wenig Luft: Die Luft schwingt schnell, der Ton ist hoch.“\nSchlagen kräftiger und leiser: „Nur lauter, nicht höher.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Lineal, Flaschen, Tafel"
+     }
+    ],
+    "kommentar": "Die Hand ist der Gegenversuch: Sie stört nur, was am Glas schwingt. Erst danach bekommt die Umkehrung eine Erklärung."
+   },
+   {
+    "phase": "Melodie-Werkstatt",
+    "min": 14,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Lernwerkstatt"
+    ],
+    "tz": [
+     1,
+     4,
+     5
+    ],
+    "lehrer": "Verteilt Zahlenschilder 1 bis 4: tiefste Flasche 1.\nAuftrag: „Schlagt an. Schreibt eine Zahlenreihe auf und übt sie. Ein Kind zählt leise den Takt.“\nBerät: „Wann soll es leise sein? Malt ein kleines oder großes Zeichen darüber.“",
+    "kinder": "Legen die Zahlen vor ihre Flaschen.\nSchreiben eine Reihe, zum Beispiel „1 2 3 4 4 3 2 1“.\nÜben, jedes Kind schlägt nur seine Flasche, wenn seine Zahl kommt.\nWer fertig ist, übt die Reihe leise und dann laut.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe 4 Zahlenschilder, 1 Blatt, Stift"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Aus der Reihenfolge wird Musik, in der jeder Ton gebraucht wird. Lautstärke kommt bewusst als eigene Entscheidung dazu.",
+    "auftrag": [
+     "14 Minuten",
+     "Erfindet und übt eine Melodie aus euren vier Tönen.",
+     "In der Vierergruppe",
+     "Zahlenschilder",
+     "Fertig, wenn ihr die Melodie zweimal ohne Pause spielt.",
+     "Klingt es zweimal gleich?",
+     "Melodie mit vier Flaschen"
+    ]
+   },
+   {
+    "phase": "Aufführung",
+    "min": 12,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Lässt die 6 Gruppen nacheinander spielen, je höchstens 90 Sekunden.\nGibt dem Publikum den Auftrag: „Zeigt mit der Hand mit: hoch oben, tief unten. War es laut oder leise?“",
+    "kinder": "Spielen ihre Melodie.\nDie anderen folgen mit der Hand und beschreiben eine Stelle, zum Beispiel „Am Ende ging es nach unten“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Flaschenreihen"
+     }
+    ],
+    "kommentar": "Die Hand zeigt, ob alle die Tonhöhe hören. Jede Gruppe wird einmal gehört."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Exit-Ticket",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3,
+     5
+    ],
+    "lehrer": "Fragt: „Du gießt Wasser in deine Flasche. Was passiert beim Schlagen, was beim Pusten? Warum?“\nLässt auf einen Zettel zwei Pfeilzeichen mit den Wörtern „höher“ oder „tiefer“ schreiben.\nKehrt zu den Vermutungen zurück und sammelt die Zettel ein.",
+    "kinder": "Schreiben „Schlagen: tiefer“ und „Pusten: höher“.\nBegründen mündlich und vergleichen mit der Vermutung vom Anfang.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "24 Zettel, Vermutungen an der Tafel"
+     }
+    ],
+    "kommentar": "Die beiden Antworten zeigen, ob die Kinder die Fälle trennen. Die Zettel geben Hinweise für die nächste Stunde."
+   }
+  ],
+  "material": "24 gleiche, leere Glasflaschen (0,5 Liter) ohne Sprünge, frisch gespült, dazu 6 Flaschen ohne Farbpunkt und Marke für schnelle Gruppen, 2 Ersatz und 2 für die Lehrkraft\nAn jeder Flasche Farbpunkt: rot, blau, gelb, grün. Klebestreifen als Füllmarke in 8 cm (blau), 11 cm (gelb), 14 cm (grün), rot bleibt leer\nJe Gruppe (6 Vierergruppen): 1 Messbecher oder Krug mit Wasser, 1 Holzlöffel, 1 Handtuch, 4 Zahlenschilder 1 bis 4, 1 Blatt, 1 Stift\nLehrkraft: Lineal aus Kunststoff oder Metall, Tuch, Timer\n4 geknickte Trinkhalme je Gruppe als Pusthilfe, 24 Zettel für die Reflexion\nVorher ausprobieren: Die vier Flaschen müssen beim Anschlagen hörbar verschieden klingen, und jede muss beim Pusten tönen. Sonst Marken verschieben. Prüfen, ob beim Festhalten der angeschlagene Ton dumpf wird und der gepustete bleibt.",
+  "notizen": "Didaktischer Schwerpunkt\n– Schnell schwingen heißt hoch, langsam heißt tief. Bei der Flasche entscheidet die Spielweise, was schwingt.\n– Ohr, Lärm und Ausbreitung kommen nicht vor.\n– Beim Anschlagen ist es bei Basiskindern genug zu sagen: „Mehr Wasser bremst das Glas.“\nRegeln am Tisch\n– Flaschen stehen auf dem Handtuch, werden nicht geschwungen, beim Schlagen nur sanft antippen.\n– Jedes Kind pustet nur auf seine eigene Flasche oder nutzt seinen eigenen Halm.\nTafelbild\n– Überschrift: Eine Flasche, zwei Töne\n– Anschlagen: Das Glas schwingt. Mehr Wasser bremst. Der Ton wird tiefer.\n– Anpusten: Die Luft schwingt. Mehr Wasser heißt weniger Luft. Der Ton wird höher.\n– Fester schlagen: lauter, aber nicht höher.\n– Lückensatz (Basis): Beim Anschlagen schwingt das …, beim Pusten die …\nErwartete Reihenfolge von tief nach hoch\n– Anschlagen: grün, gelb, blau, rot. Pusten: rot, blau, gelb, grün.\n– Klingen zwei Flaschen beim Schlagen gleich, Wasser um 1 cm ändern. Dann kurz sagen: Erst bei deutlichem Unterschied hört man ihn.\nDifferenzierung\n– Basis: Flaschen mit Füllmarken, Handzeichen, Melodie aus vier Zahlen, Lückensatz.\n– Erweitert: eine fünfte Flasche ohne Marke nach Gehör zwischen zwei Töne stimmen und die Füllhöhe notieren, Melodie aus acht Zahlen mit laut und leise, Zusammenhang Wasser und Luft erklären.\n– Kinder, die nicht pusten können oder möchten, übernehmen den Takt oder schlagen an.\nSicherheit\n– Glasflaschen: nur unbeschädigte, nicht aneinanderschlagen. Scherben räumt nur die Lehrkraft weg.\n– Wasser sofort aufwischen, nicht rennen. Bei Schwindel beim Pusten Pause.\n– Hörempfindlichen Kindern einen ruhigeren Platz oder Gehörschutz anbieten.\nWenn die Zeit knapp wird\n– In der Aufführung nur drei Gruppen spielen, die anderen in der nächsten Stunde.",
+  "sachanalyse": "Was in der Flasche schwingt\n– Beim Anschlagen gilt: Mehr Wasser ergibt einen tieferen Ton, weil das Wasser die Schwingung des Glases bremst [[tmwk 76]]\n– Beim Anpusten ist es umgekehrt: Die Luft schwingt, und mehr Luft klingt tiefer [[kintsch 12]]\n– Bei der angeblasenen Flasche ist wie bei der Flöte die Luft das Schwingende [[kintsch 12]]\nSchnell, langsam, Klang\n– Schnelle Schwingungen klingen hoch, langsame tief [[kintsch 11–12]]\n– Die Schwingungen pro Sekunde heißen Frequenz und werden in Hertz angegeben [[kintsch 21]]\n– Was Instrumente erzeugen, nennen wir „Ton“, genau genommen sind es Klänge aus Grundton und Obertönen [[kintsch 21]]\n– Wird ein Gegenstand in seiner eigenen Frequenz angeregt, schwingt er kräftig mit, man spricht von Resonanz [[kintsch 26]]\nWas Kinder oft denken\n– Laut und hoch werden verwechselt, ebenso leise und tief [[kintsch 12]]\n– Die meisten Kinder verbinden Lautstärke mit der Kraft beim Erzeugen [[boeschl18 133–134]]",
+  "lernvoraussetzungen": "Die Kinder haben erlebt, dass beim Klingen etwas schwingt. Sie können Wasser mit einem Messbecher eingießen. Sie kennen die Wörter hoch und tief aus dem Singen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "hohe und tiefe Töne nach Gehör vergleichen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "Wasser vorsichtig in eine Flasche gießen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "in der Gruppe warten, bis man an der Reihe ist",
+     "kb": "selbst",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Wer fester schlägt, bekommt einen höheren Ton.",
+     "b": [
+      "kintsch",
+      "12"
+     ]
+    },
+    {
+     "t": "Mehr Wasser macht den Ton immer gleich, egal wie man spielt."
+    },
+    {
+     "t": "Beim Pusten schwingt das Glas."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Füllmarken und Handzeichen für alle bereithalten",
+     "art": "diff"
+    },
+    {
+     "t": "Eine Flasche ohne Marke für schnelle Gruppen",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter hoch, tief, laut, leise mit Handzeichen einführen",
+     "art": "sprache"
+    },
+    {
+     "t": "Flaschen vorher sammeln, spülen und ausprobieren",
+     "art": "material"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann durch sanftes Anschlagen nach Gehör vier Flaschen von tief nach hoch ordnen.",
+   "Der Schüler kann an derselben Flaschenreihe genau den Klang beim Anschlagen und beim Anpusten vergleichen.",
+   "Der Schüler kann mit Hilfe des Festhalte-Versuchs mit den Wörtern Glas, Luft und schwingen begründen, warum dieselbe Flasche beim Anschlagen und beim Pusten verschieden klingt.",
+   "Der Schüler kann in der Gruppe im vereinbarten Takt eine Melodie aus vier Tönen spielen.",
+   "Der Schüler kann am Spiel mit der eigenen Flasche richtig laut und leise von hoch und tief unterscheiden."
+  ]
+ },
+ "blaetter": []
+}

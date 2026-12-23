@@ -1,0 +1,430 @@
+{
+ "thema": "mathe/ebene-figuren",
+ "titel": "Ein Schnitt, zwei Teile: Wie viele neue Figuren stecken darin?",
+ "kurz": "Die Kinder legen aus zwei gleichen Dreiecken neue Figuren, entlarven gedrehte Doppelte und bauen eine Klassensammlung.",
+ "klasse": "2",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Ebene Figuren aus Teilen zusammensetzen und bezüglich ihrer Eigenschaften untersuchen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Raum und Form",
+   "quelle": {
+    "id": "th26-m-17",
+    "t": "ebene Figuren (Vierecke, Dreiecke, Kreise) herstellen (z. B. falten, ausschneiden, legen, spannen) und bzgl. ihrer Eigenschaften untersuchen"
+   }
+  },
+  "amk": [
+   "Probleme mathematisch lösen",
+   "Mathematisch kommunizieren"
+  ],
+  "kinderziel": "Heute finden wir heraus, welche neuen Figuren in zwei Dreiecken stecken.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit zwei gleichen Pappdreiecken",
+     "mass": "nach der Legeregel",
+     "inhalt": "verschiedene neue Figuren",
+     "op": "legen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "pk": [
+     "Probleme mathematisch lösen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit den Quadrathälften und farbig markierten gleich langen Seiten",
+     "erw": "mit den Rechteckhälften, die auch umgedreht werden dürfen"
+    },
+    "quelle": {
+     "id": "th26-m-17",
+     "t": "ebene Figuren (Vierecke, Dreiecke, Kreise) herstellen (z. B. falten, ausschneiden, legen, spannen) und bzgl. ihrer Eigenschaften untersuchen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "durch Aufeinanderlegen",
+     "mass": "sicher",
+     "inhalt": "gedrehte Doppelte von neuen Figuren",
+     "op": "unterscheiden"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit den aufgeklebten Figuren, die übereinander ans Fenster gehalten werden",
+     "erw": "mit einer Vorhersage durch Drehen im Kopf, bevor geprüft wird"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an den gefundenen Figuren",
+     "mass": "richtig",
+     "inhalt": "jede Figur nach der Anzahl der Ecken als Dreieck oder Viereck",
+     "op": "benennen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "indem er jede Ecke antippt und mitzählt",
+     "erw": "mit den Namen Quadrat und Rechteck, wo sie passen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Pappmodell",
+     "mass": "in eigenen Worten",
+     "inhalt": "",
+     "op": "beschreiben",
+     "nach": "welche Seiten er für eine Figur aneinandergelegt hat"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Ich habe die … Seiten zusammengelegt.“",
+     "erw": "mit einer Begründung, warum es keine weitere Figur gibt"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zeigt ein großes Papierquadrat und schneidet es vor allen von Ecke zu Ecke durch.\nLegt die zwei Teile wieder zum Quadrat und fragt: „Kann aus diesen beiden auch etwas anderes werden als ein Quadrat?“\nZeigt die Legeregel: „Zwei gleich lange Seiten liegen ganz aneinander.“ Legt dann absichtlich versetzt an: „Gilt das?“\nLegt die falsche Figur zur Seite, ohne eine richtige neue zu verraten, und schreibt die Vermutungen „so viele Figuren“ an.",
+    "kinder": "Schauen zu und sagen, was sie sehen: „Jetzt sind es zwei Dreiecke.“\nVermuten: „Ein Dreieck geht.“ „Nur das Quadrat.“\nErklären am versetzten Beispiel: „Nein, da steht ein Stück über.“\nZeigen mit den Fingern, wie viele Figuren sie vermuten.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "großes Papierquadrat (20 cm), Schere"
+     }
+    ],
+    "kommentar": "Der Schnitt vor den Augen macht deutlich, dass alle neuen Figuren aus denselben zwei Teilen bestehen. Die Legeregel wird an einem Gegenbeispiel geklärt, damit sich die Funde später vergleichen lassen."
+   },
+   {
+    "phase": "Bearbeitungsphase",
+    "min": 16,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Erkunden"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Verteilt an 7 Paare die Quadrathälften und an 5 Paare die Rechteckhälften (Aufteilung in den Notizen).\nSagt an: „Legt eine Figur. Klebt sie mit den Buntpapier-Dreiecken auf ein eigenes Blatt. Dann sucht die nächste.“\nFragt am Tisch: „Welche Seite hast du schon einmal benutzt?“ und „Was passiert, wenn du ein Teil umdrehst?“\nGibt schnellen Quadrat-Paaren die Rechteckhälften dazu.",
+    "kinder": "Legen abwechselnd an, das andere Kind prüft die Regel.\nKleben jede Figur einzeln auf ein A5-Blatt und schreiben „Dreieck“ oder „Viereck“ und die Zahl der Ecken auf die Rückseite.\nProbieren weiter: „Jetzt drehe ich nur das eine Teil.“\nWer fertig ist, legt mit den Rechteckhälften weiter.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Paar: 2 Pappdreiecke, Buntpapier-Dreiecke, A5-Blätter, Kleber"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Jede Figur auf einem eigenen Blatt kann später gedreht und verglichen werden. Konkretes Drehen und Umdrehen bereitet die Bewegung in der Vorstellung vor [[pkcpeb 1–2]].",
+    "auftrag": [
+     "15 Minuten",
+     "Legt neue Figuren und klebt jede auf ein eigenes Blatt.",
+     "Zu zweit: ein Kind legt, ein Kind prüft",
+     "Legeregel an der Tafel, Farbstriche an den Seiten (Basis)",
+     "Fertig, wenn ihr keine neue Figur mehr findet.",
+     "Legt eure Blätter nebeneinander: Ist eine nur gedreht?",
+     "Legeforschung mit zwei Dreiecken"
+    ]
+   },
+   {
+    "phase": "Ergebnissicherung",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     2,
+     3,
+     4
+    ],
+    "lehrer": "Hängt zuerst die Quadrat-Figuren eines Paares auf und fragt: „Wer hat eine Figur, die hier noch fehlt?“\nHält ein gedrehtes Doppel daneben: „Neu oder dieselbe?“ Legt beide übereinander ans Fenster.\nOrdnet mit den Kindern unter „Dreieck“ und „Viereck“, danach ebenso die Rechteck-Figuren.\nFragt: „Welche Seiten hast du hier zusammengelegt?“",
+    "kinder": "Vergleichen ihre Blätter und bringen nur Figuren nach vorn, die noch fehlen.\nSagen erst „gleich“ oder „neu“ voraus, dann wird aufeinandergelegt.\nZählen die Ecken laut: aus den Quadrathälften 1 Dreieck und 2 Vierecke.\nAntworten: „Ich habe die langen Seiten zusammengelegt, da kam das Quadrat.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Klassensammlung an der Tafel: Überschriften „Dreieck“ und „Viereck“, Magnete"
+     }
+    ],
+    "kommentar": "Das Aufeinanderlegen ist ein Beweis, den jedes Kind sehen kann. Die Frage nach den benutzten Seiten lenkt vom Zufallsfund auf das Vorgehen [[pkcgag 47]]."
+   },
+   {
+    "phase": "Übungsphase",
+    "min": 5,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Verteilt das Blatt „Gleich oder neu?“ und liest die drei Aufträge vor.\nLegt für Unsichere die Pappdreiecke wieder hin: „Lege die Figur nach.“",
+    "kinder": "Malen gleiche Figuren in derselben Farbe aus, zeichnen die Striche ein und füllen die Tabelle.\nVergleichen ihre Farbpaare mit dem Nachbarkind.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Buntstifte, Lineal"
+     }
+    ],
+    "kommentar": "Auf dem Papier lässt sich nichts mehr drehen. So zeigt sich, wer gedrehte Figuren auch in der Vorstellung wiedererkennt.",
+    "auftrag": [
+     "5 Minuten",
+     "Finde die gleichen Figuren, zeichne die Striche und zähle die Ecken.",
+     "Allein, dann Vergleich mit dem Nachbarkind",
+     "Pappdreiecke zum Nachlegen",
+     "Fertig, wenn Aufgabe 1, 2 und die Tabelle ausgefüllt sind.",
+     "Vergleicht eure Farben.",
+     "Blatt „Gleich oder neu?“"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Legt die Vermutungen vom Anfang neben die Sammlung: „Was sagt ihr jetzt?“\nFragt: „Welche Figur war am schwersten zu finden? Was musstest du mit dem Teil tun?“\nZeigt das Parallelogramm gedreht: „Haben wir die schon?“\nDaumenprobe: „Ich kann erklären, wie ich eine Figur gelegt habe.“",
+    "kinder": "Vergleichen: „Aus zwei Teilen werden drei Figuren, aus den anderen sogar sechs.“\nNennen ihre Figur und die Bewegung: drehen oder umdrehen.\nEntscheiden: „Die ist nur gedreht.“\nZeigen ihren Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Klassensammlung an der Tafel, ein Parallelogramm-Blatt"
+     }
+    ],
+    "kommentar": "Der Rückblick auf die Vermutung zeigt, wie viel in zwei einfachen Teilen steckt. Die Bewegungen Drehen und Umdrehen werden beim Namen genannt."
+   }
+  ],
+  "material": "Vorführen: 1 Papierquadrat 20 cm, Schere; Wortkarten „Dreieck“, „Viereck“, „Ecke“, „Seite“, „drehen“, „umdrehen“; 2 Magnetüberschriften „Dreieck“ und „Viereck“; 1 Parallelogramm aus 2 Dreiecken auf ein A5-Blatt geklebt (für die Reflexion)\n7 Paare (Basis): je 2 Pappdreiecke aus einem Quadrat 8 cm; auf Vorder- und Rückseite die lange Seite rot, die zwei kurzen Seiten blau nachgezogen; je 6 Buntpapier-Dreiecke (3 Quadrate 8 cm, einmal schräg durchgeschnitten); 3 Blätter A5\n5 Paare (Erweitert): je 2 Pappdreiecke aus einem Rechteck 10 cm mal 6 cm, ohne Farbstriche, beide Seiten gleich gefärbt; je 12 Buntpapier-Dreiecke (6 Rechtecke 10 cm mal 6 cm, schräg durchgeschnitten); 6 Blätter A5\nReserve: 7 Sätze Rechteck-Material für schnelle Basis-Paare; Buntpapier beidseitig gefärbt\nJe Paar Kleber; je Kind Blatt „Gleich oder neu?“, Buntstifte, Lineal; Timer",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Aus denselben zwei Teilen entstehen durch Drehen und Umdrehen verschiedene Figuren.\n– Nur gedreht oder umgedreht heißt nicht neu. Neu ist eine Figur, wenn sie sich nicht genau auf eine andere legen lässt.\n– Die Namen Parallelogramm und Drachen müssen nicht fallen. „Viereck“ genügt.\n\nLegeregel an der Tafel\n– Zwei gleich lange Seiten liegen ganz aneinander. Nichts steht über, nichts liegt übereinander.\n\nLösungen\n– Quadrathälften, 3 Figuren: Quadrat (lange an lange Seite), großes Dreieck und schiefes Viereck (kurze an kurze Seite).\n– Rechteckhälften, 6 Figuren: an der langen schrägen Seite Rechteck und Drachen; an der mittleren Seite ein Dreieck und ein schiefes Viereck; an der kurzen Seite ein Dreieck und ein schiefes Viereck.\n– Zusammen: 2 Dreiecke und 4 Vierecke. Ohne Umdrehen fehlen Drachen und beide Dreiecke.\n\nDifferenzierung\n– Basis: Quadrathälften mit roten und blauen Seiten, gleiche Farbe an gleiche Farbe. Satzanfang „Ich habe die … Seiten zusammengelegt.“\n– Erweitert: Rechteckhälften ohne Farben. Frage: „Warum gibt es keine siebte Figur?“ Antwort: Es gibt drei Seitenpaare und jedes passt auf zwei Arten.\n– Früher fertig: Basis-Paare nehmen den Rechteck-Satz. Erweitert-Paare sortieren ihre Figuren nach der Seite, die innen liegt.\n\nTipps zur Durchführung\n– Alle Dreiecke vorher mit der Schneidemaschine schneiden und je Paar in einen Umschlag stecken.\n– Aufkleben dauert: Ein Klecks Kleber je Dreieck genügt. Nicht jede Figur muss von jedem Paar geklebt sein, damit die Sammlung vollständig wird.\n\nSicherheit\n– Nur die Lehrkraft schneidet mit der Schneidemaschine, sie steht nicht in Reichweite der Kinder.\n\nWenn die Zeit knapp wird\n– Das Blatt wird Aufgabe der nächsten Stunde. Sammlung und Reflexion bleiben.",
+  "sachanalyse": "Figuren zusammensetzen\n– Beim Legen und Zusammensetzen verschieben, spiegeln und drehen Kinder Formen und suchen verschiedene Möglichkeiten [[pkcwfi]]\n– Sich die Lage eines Teils vorher im Kopf vorzustellen und das Vorgehen zu beschreiben, gehört dazu [[pkcwfi]]\n– Durch Drehen oder Spiegeln verändert sich die Lage von Legeteilen [[pkcpeb 1]]\n– Erst aus vielen Handlungserfahrungen wachsen Drehen und Spiegeln allmählich auch in der Vorstellung [[pkcpeb 1]]\nVorgehen und Sprache\n– Wahlloses Legen ohne Nachdenken fördert weder inhaltliche noch prozessbezogene Kompetenzen [[pkcgag 42–43]]\n– Fragen wie „Woher weißt du, dass dieses Teil dahin muss?“ bringen Kinder dazu, über ihr Vorgehen zu sprechen [[pkcgag 47]]\n– Formen lassen sich an ihren Ecken erkunden, dabei wächst der Wortschatz [[pkcgag 45]]\nPrüfen und Unterstützen\n– Auch Kongruenz, also Deckungsgleichheit, wird handelnd geprüft: Die Teile werden gedreht und umgedreht [[pkcpeb 1–2]]\n– Legen in der Vorstellung und verschiedene Auslegevarianten fordern Leistungsstarke heraus [[pkcpeb 2]]",
+  "lernvoraussetzungen": "Die Kinder können Dreiecke und Vierecke an den Ecken unterscheiden und kennen Quadrat und Rechteck. Sie können mit Kleber umgehen und zu zweit abwechselnd an einem Material arbeiten.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Ecken einer Figur sicher abzählen",
+     "kb": "sach",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "zwei Seiten durch Aneinanderlegen in der Länge vergleichen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "sich zu zweit beim Legen abwechseln",
+     "kb": "selbst",
+     "tz": [
+      1,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Eine gedrehte Figur wird als neue Figur gezählt."
+    },
+    {
+     "t": "Figuren werden als Ganzes wahrgenommen, die zwei Teile darin werden nicht gesehen.",
+     "b": [
+      "pkcwef",
+      ""
+     ]
+    }
+   ],
+   "kons": [
+    {
+     "t": "Farbig markierte Seiten für die Basis-Paare",
+     "art": "diff"
+    },
+    {
+     "t": "Rechteckhälften als anspruchsvollerer Satz und als Reserve",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter drehen und umdrehen mit Handbewegung an die Tafel",
+     "art": "sprache"
+    },
+    {
+     "t": "Dreiecke vorab schneiden und je Paar in Umschläge sortieren",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann mit zwei gleichen Pappdreiecken nach der Legeregel verschiedene neue Figuren legen.",
+   "Der Schüler kann durch Aufeinanderlegen sicher gedrehte Doppelte von neuen Figuren unterscheiden.",
+   "Der Schüler kann an den gefundenen Figuren richtig jede Figur nach der Anzahl der Ecken als Dreieck oder Viereck benennen.",
+   "Der Schüler kann am Pappmodell in eigenen Worten beschreiben, welche Seiten er für eine Figur aneinandergelegt hat."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Gleich oder neu?",
+   "s": {
+    "titel": "Zwei Dreiecke, neue Figuren",
+    "groesse": 15,
+    "lin": "3"
+   },
+   "bs": [
+    {
+     "anw": "Immer zwei Figuren sind gleich, nur gedreht. Male sie mit derselben Farbe aus.",
+     "loesung": "A und D, B und E, C und F",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MDAgMzAwIj48cG9seWdvbiBwb2ludHM9IjMwLDk0LjUgMTI5LDk0LjUgNzkuNSw0NSIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjIuNSIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjx0ZXh0IHg9IjYiIHk9IjYxIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIyMCIgZmlsbD0iIzIyMiIgZm9udC13ZWlnaHQ9ImJvbGQiPkE8L3RleHQ+PHBvbHlnb24gcG9pbnRzPSIyMzAsMTA1IDMwMCwxMDUgMzcwLDM1IDMwMCwzNSIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjIuNSIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjx0ZXh0IHg9IjIwNiIgeT0iNTEiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjIwIiBmaWxsPSIjMjIyIiBmb250LXdlaWdodD0iYm9sZCI+QjwvdGV4dD48cG9seWdvbiBwb2ludHM9IjUxOS41LDI1IDU2OSw3NC41IDUxOS41LDEyNCA0NzAsNzQuNSIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjIuNSIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjx0ZXh0IHg9IjQ0NiIgeT0iNDEiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjIwIiBmaWxsPSIjMjIyIiBmb250LXdlaWdodD0iYm9sZCI+QzwvdGV4dD48cG9seWdvbiBwb2ludHM9IjYwLDE2MCA2MCwyNTkgMTA5LjUsMjA5LjUiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIyLjUiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48dGV4dCB4PSIzNiIgeT0iMTc2IiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIyMCIgZmlsbD0iIzIyMiIgZm9udC13ZWlnaHQ9ImJvbGQiPkQ8L3RleHQ+PHBvbHlnb24gcG9pbnRzPSIyNTAsMTU1IDI1MCwyMjUgMzIwLDI5NSAzMjAsMjI1IiBmaWxsPSIjZmZmIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMi41IiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHRleHQgeD0iMjI2IiB5PSIxNzEiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjIwIiBmaWxsPSIjMjIyIiBmb250LXdlaWdodD0iYm9sZCI+RTwvdGV4dD48cG9seWdvbiBwb2ludHM9IjQ4MCwxODUgNTUwLDE4NSA1NTAsMjU1IDQ4MCwyNTUiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIyLjUiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48dGV4dCB4PSI0NTYiIHk9IjIwMSIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjAiIGZpbGw9IiMyMjIiIGZvbnQtd2VpZ2h0PSJib2xkIj5GPC90ZXh0Pjwvc3ZnPg==",
+     "ratio": 0.5,
+     "breite": 68,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
+    },
+    {
+     "anw": "Zeichne in die Figuren A, B und C mit dem Lineal je einen Strich: So siehst du die zwei Dreiecke.",
+     "loesung": "Jeder Strich teilt in zwei gleiche Dreiecke.",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Figur",
+       "So viele Ecken",
+       "Dreieck oder Viereck?"
+      ],
+      [
+       "A",
+       "[3]",
+       "[Dreieck]"
+      ],
+      [
+       "B",
+       "[4]",
+       "[Viereck]"
+      ],
+      [
+       "C",
+       "[4]",
+       "[Viereck]"
+      ]
+     ],
+     "zl": 4,
+     "sp": 3,
+     "kopf": true,
+     "zh": 9,
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "anw": "★ Diese Figur ist aus zwei anderen Dreiecken gelegt. Zeichne den Strich ein. Wie viele Ecken hat sie?",
+     "loesung": "Strich von links nach rechts. 4 Ecken, ein Viereck.",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNjAgMTY1Ij48cG9seWdvbiBwb2ludHM9IjQwLDg1LjE3NDM2MzMxNDEyODk3IDE2OC42MjM5Mzg4NTY4ODE2LDggMjE0LjkyODU1Njg0NTM1OTAzLDg1LjE3NDM2MzMxNDEyODk3IDE2OC42MjM5Mzg4NTY4ODE2LDE2Mi4zNDg3MjY2MjgyNTc5NCIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjIuNSIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjwvc3ZnPg==",
+     "ratio": 0.6346,
+     "breite": 27,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
+    }
+   ]
+  }
+ ]
+}

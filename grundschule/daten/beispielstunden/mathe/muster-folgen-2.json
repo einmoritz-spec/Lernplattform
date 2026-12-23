@@ -1,0 +1,500 @@
+{
+ "thema": "mathe/muster-folgen",
+ "titel": "Stäbchenzaun: Wie viele Hölzer brauchen 10 Kästchen?",
+ "kurz": "Die Kinder wetten, legen wachsende Muster mit Stäbchen, finden heraus, was jedes Mal dazukommt, und sagen die zehnte Figur voraus.",
+ "klasse": "3",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Wachsende geometrische Muster fortsetzen, ihre Regel beschreiben und damit weit entfernte Figuren vorhersagen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Muster, Strukturen und funktionaler Zusammenhang",
+   "quelle": {
+    "id": "th26-m-7",
+    "t": "Muster beschreiben, begründen und selbst entwickeln"
+   }
+  },
+  "amk": [
+   "Mathematisch argumentieren",
+   "Probleme mathematisch lösen"
+  ],
+  "kinderziel": "Heute sagen wir voraus, wie viele Hölzer eine Figur braucht, ohne sie erst zu bauen.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Zählstäbchen in zwei Farben",
+     "mass": "richtig",
+     "inhalt": "ein wachsendes Muster bis zur fünften Figur",
+     "op": "fortsetzen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "pk": [
+     "Probleme mathematisch lösen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit der Kette aus Dreiecken",
+     "erw": "mit dem Zaun aus Quadraten"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an den gelegten Figuren",
+     "mass": "in eigenen Worten",
+     "inhalt": "",
+     "op": "beschreiben",
+     "nach": "was bei jedem Schritt dazukommt"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Bei jeder neuen Figur kommen … dazu“",
+     "erw": "mit Anfang und Zuwachs in einer Regel"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Hilfe von Tabelle und Regel",
+     "mass": "richtig",
+     "inhalt": "die Anzahl der Hölzer für die zehnte Figur",
+     "op": "bestimmen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "pk": [
+     "Probleme mathematisch lösen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "für die Dreieckskette, auch schrittweise in Zweierschritten",
+     "erw": "mit einer Malaufgabe und für die hundertste Figur"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an der gebauten zehnten Figur",
+     "mass": "nachvollziehbar",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum seine Rechnung zum Muster passt"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "indem er auf den Anfang und die neuen Hölzer zeigt",
+     "erw": "mit zwei Sichtweisen und den passenden Rechnungen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Vormachen"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Legt wortlos mit Stäbchen ein Quadrat, daneben zwei und dann drei aneinanderhängende Quadrate (4, 7 und 10 Hölzer).\nWartet, dann: „Was seht ihr? Was passiert von Figur zu Figur?“\nStartet die Wette: „Wie viele Hölzer brauchen 10 Quadrate in einer Reihe? Schreibt eure Zahl geheim auf einen Zettel.“\nSammelt die Zettel ein, liest drei Zahlen ohne Namen vor und wertet nicht.",
+    "kinder": "Beschreiben: „Es wird immer länger.“ „Die Quadrate teilen sich ein Holz.“\nSchätzen und schreiben ihre Zahl mit Namen auf, zum Beispiel 40, 31 oder 30.\nStaunen, wie verschieden die Zahlen sind.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "31 Zählstäbchen auf dem Boden oder unter der Dokumentenkamera, Zettel"
+     }
+    ],
+    "kommentar": "Die Wette gibt einen Grund, das Muster zu untersuchen. Wer 40 rechnet, hat die gemeinsamen Hölzer noch nicht beachtet und kann das am Material selbst prüfen."
+   },
+   {
+    "phase": "Bearbeitungsphase",
+    "min": 18,
+    "soz": [
+     "pa",
+     "ga"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Erkunden",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1,
+     2,
+     3
+    ],
+    "lehrer": "Gibt 8 Paaren das Quadratblatt, 4 Paaren das Dreiecksblatt und jedem Paar Stäbchen.\nFragt beim Herumgehen: „Welche Hölzer sind gerade neu dazugekommen? Welche waren schon da?“\nNach etwa 10 Minuten: Erst die Vorhersage zu Figur 10 aufschreiben lassen, dann je zwei Paare mit gleichem Blatt zusammensetzen.",
+    "kinder": "Legen bis Figur 5, wechseln bei jedem neuen Teil die Farbe und füllen die Tabelle.\nNennen die Regel und sagen Figur 10 voraus: 31 oder bei den Dreiecken 21.\nBauen zu viert die zehnte Figur, zählen nach und vergleichen mit der Vorhersage.\nSchnelle Paare berechnen Figur 100 oder lösen die Zusatzfrage.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar 10 blaue und 8 rote Zählstäbchen"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Der Farbwechsel macht den Zuwachs greifbar. Die Vorhersage steht vor dem Bauen auf dem Papier, so wird die Regel geprüft und nicht nur nachträglich erzählt. Zwei Paare zusammen haben genug Hölzer für Figur 10.",
+    "auftrag": [
+     "18 Minuten",
+     "Legt bis Figur 5, füllt die Tabelle und sagt Figur 10 voraus.",
+     "Zu zweit, zum Bauen von Figur 10 zu viert",
+     "Bild auf dem Blatt, zwei Farben, Satzanfang",
+     "Fertig, wenn Figur 10 gebaut und nachgezählt ist.",
+     "Zählt Figur 10 nach und vergleicht mit eurer Zahl.",
+     "Blatt zum Stäbchenmuster"
+    ]
+   },
+   {
+    "phase": "Präsentationsphase",
+    "min": 11,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2,
+     3,
+     4
+    ],
+    "lehrer": "Lässt eine Vierergruppe ihre zehnte Quadratfigur auf dem Boden zeigen und deckt die Wettzettel auf.\nFragt: „Wie habt ihr die 31 gesehen? Zeigt es an den Hölzern.“\nSchreibt jede Sichtweise als Rechnung an: 4 + 9 · 3, 1 + 10 · 3, vielleicht 10 oben + 10 unten + 11 stehende.\nFragt die Dreiecksgruppe: „Was ist bei euch gleich, was anders?“",
+    "kinder": "Zeigen zum Beispiel: „Erst 1 Holz, dann immer 3 dazu.“ „Erst ein ganzes Quadrat, dann noch 9 mal 3.“\nVergleichen mit ihrer Wette und erklären, warum es nicht 40 sind: „Nachbarquadrate teilen sich ein Holz.“\nDreiecksgruppe: „Bei uns kommen immer 2 dazu. Figur 10 hat 21.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "gebaute Figuren, Tafel, Wettzettel"
+     }
+    ],
+    "kommentar": "Verschiedene Rechnungen zur selben Figur zeigen, dass sich eine Struktur unterschiedlich sehen lässt. Jede Rechnung muss am Material gezeigt werden, das ist die Begründung."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl",
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Exit-Ticket",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Legt ohne Kommentar das erste Haus aus 5 Hölzern und zwei weitere Häuser mit je 4 neuen Hölzern (5, 9, 13).\nAuftrag auf den Zettel: „Wie viele Hölzer haben 6 Häuser? Schreibe deine Rechnung.“\nBespricht kurz und fragt: „Was musst du wissen, um nicht alles bauen zu müssen?“ Daumenprobe.",
+    "kinder": "Rechnen auf dem Zettel, zum Beispiel 5 + 5 · 4 = 25 oder 13 + 3 · 4 = 25.\nAntworten: „Wie es anfängt und was jedes Mal dazukommt.“\nZeigen den Daumen und geben den Zettel ab.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "13 Stäbchen für die Häuserreihe (Haus: Boden, zwei Wände, zwei Dachhölzer, Nachbarhaus teilt eine Wand), Zettel"
+     }
+    ],
+    "kommentar": "Ein neues Muster mit anderem Zuwachs zeigt, wer die Idee überträgt und wer nur 3 dazurechnet."
+   }
+  ],
+  "material": "Für 24 Kinder: je Paar 10 blaue und 8 rote Zählstäbchen gleicher Länge (12 Paare, zusammen 216), dazu 31 Stäbchen und 13 Reserve für vorn\n8 mal Blatt „Stäbchenzaun aus Quadraten“, 4 mal Blatt „Stäbchenkette aus Dreiecken“ (eines je Paar), ein paar Reserveblätter\nJe Kind 2 kleine Zettel (Wette, Exit-Ticket), Stifte, zwei Buntstifte\nTimer",
+  "notizen": "Didaktischer Schwerpunkt\n– Wachsende Muster: Entscheidend ist, was am Anfang da ist und was bei jedem Schritt dazukommt.\n– Keine Formel verlangen. Rechnungen wie 1 + 10 · 3 entstehen aus dem, was die Kinder zeigen.\nZahlen zum Nachprüfen\n– Quadrate: 4, 7, 10, 13, 16; Figur 10: 31; Figur 100: 301.\n– Dreiecke: 3, 5, 7, 9, 11; Figur 10: 21; 13 Hölzer sind Figur 6.\n– Häuser: 5, 9, 13; 6 Häuser: 25.\nTypische Antworten auffangen\n– „40“: ein Quadrat neben das andere legen und das doppelte Holz wegnehmen lassen.\n– „Figur 10 ist doppelt so viel wie Figur 5“: 2 mal 16 ist 32, gebaut sind es 31. Woher kommt das eine Holz?\nDifferenzierung\n– Basis: Dreiecksblatt, immer 2 dazu, Figur 10 darf in Zweierschritten weitergezählt werden.\n– Erweitert: Quadratblatt, Figur 100 begründen, eigenes wachsendes Muster mit Rätselfrage.\n– Wer früher fertig ist, lässt das Nachbarpaar das eigene Muster fortsetzen.\nTafelbild\n– „Anfang“ und „jedes Mal dazu“, darunter die Rechnungen zur 31 mit Skizze.\nWenn die Zeit knapp wird\n– Figur 10 nur eine Gruppe je Blatt bauen lassen, die anderen prüfen am Bild in der Tabelle weiter.\n– Die dritte Sichtweise weglassen.",
+  "sachanalyse": "Muster und Gesetzmäßigkeiten\n– Muster meint Ordnungen, Strukturen und Regelmäßigkeiten, nicht nur sichtbare Muster [[selter04 12–13]]\n– Kinder sollen Gesetzmäßigkeiten in geometrischen Mustern erkennen, beschreiben und fortsetzen [[pkedform 4]]\n– Besondere Folgen wie figurierte Zahlen können fortgesetzt werden [[pkbmw 3]]\nBezug zu Zahlenfolgen\n– Zum Fortsetzen nimmt das Kind Bezug auf die Abstände der vorhandenen Zahlen [[pkemhzf 1–3]]\n– Zuerst entstehen die Abstände durch Addition, später auch durch andere Rechenarten [[pkemhzf 1–3]]\n– Lücken können am Anfang, am Ende oder mitten in einer Folge liegen [[pkemhzf 1–3]]\n– Pfeile oder Farben helfen als Forschermittel, Auffälligkeiten zu markieren [[pkemhzf pkemhzf:1]]\nMuster mit Material\n– Auch bei Einmaleinsreihen zeigt Legematerial ein Muster: Jedes Ergebnis der Neunerreihe bis 90 braucht 9 Teile [[pkbkzl 12]]",
+  "lernvoraussetzungen": "Die Kinder haben sich wiederholende Muster und Zahlenfolgen schon fortgesetzt und rechnen Plusaufgaben bis 100 sowie erste Malaufgaben. Muster, die von Figur zu Figur wachsen, haben viele noch nicht untersucht.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Zahlenfolgen mit gleichem Abstand fortsetzen",
+     "kb": "sach",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "Malaufgaben mit 2 und 3 lösen",
+     "kb": "sach",
+     "tz": [
+      3,
+      4
+     ]
+    },
+    {
+     "t": "zu zweit legen, zählen und eintragen",
+     "kb": "selbst",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "eine Vermutung aufschreiben und prüfen",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Manche Kinder nehmen für 10 Quadrate 10 mal 4 Hölzer."
+    },
+    {
+     "t": "Manche Kinder beschreiben nur, dass es länger wird, nicht um wie viele."
+    },
+    {
+     "t": "Manche Kinder verdoppeln die Zahl der fünften Figur für die zehnte."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Dreieckskette mit Zweierschritten für unsichere Paare",
+     "art": "diff"
+    },
+    {
+     "t": "Figur 100 und eigenes Muster für sichere Paare",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter Figur, jedes Mal, dazu an die Tafel",
+     "art": "sprache"
+    },
+    {
+     "t": "Stäbchen je Paar vorher in Beutel abzählen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann mit Zählstäbchen in zwei Farben richtig ein wachsendes Muster bis zur fünften Figur fortsetzen.",
+   "Der Schüler kann an den gelegten Figuren in eigenen Worten beschreiben, was bei jedem Schritt dazukommt.",
+   "Der Schüler kann mit Hilfe von Tabelle und Regel richtig die Anzahl der Hölzer für die zehnte Figur bestimmen.",
+   "Der Schüler kann an der gebauten zehnten Figur nachvollziehbar begründen, warum seine Rechnung zum Muster passt."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Stäbchenzaun aus Quadraten",
+   "s": {
+    "titel": "Stäbchenzaun aus Quadraten",
+    "groesse": 14,
+    "kopf": {
+     "name": true,
+     "datum": false,
+     "klasse": false,
+     "nr": false
+    }
+   },
+   "bs": [
+    {
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20385%2096%22%20width%3D%22385%22%20height%3D%2296%22%3E%3Cline%20x1%3D%2210%22%20y1%3D%2223%22%20x2%3D%2210%22%20y2%3D%2257%22%20stroke%3D%22%23555%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%2213%22%20y1%3D%2220%22%20x2%3D%2247%22%20y2%3D%2220%22%20stroke%3D%22%23555%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%2213%22%20y1%3D%2260%22%20x2%3D%2247%22%20y2%3D%2260%22%20stroke%3D%22%23555%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%2250%22%20y1%3D%2223%22%20x2%3D%2250%22%20y2%3D%2257%22%20stroke%3D%22%23555%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22/%3E%3Ctext%20x%3D%2230%22%20y%3D%2288%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2216%22%20fill%3D%22%23222%22%3EFigur%201%3C/text%3E%3Cline%20x1%3D%22105%22%20y1%3D%2223%22%20x2%3D%22105%22%20y2%3D%2257%22%20stroke%3D%22%23555%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22108%22%20y1%3D%2220%22%20x2%3D%22142%22%20y2%3D%2220%22%20stroke%3D%22%23555%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22108%22%20y1%3D%2260%22%20x2%3D%22142%22%20y2%3D%2260%22%20stroke%3D%22%23555%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22145%22%20y1%3D%2223%22%20x2%3D%22145%22%20y2%3D%2257%22%20stroke%3D%22%23555%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22148%22%20y1%3D%2220%22%20x2%3D%22182%22%20y2%3D%2220%22%20stroke%3D%22%23555%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22148%22%20y1%3D%2260%22%20x2%3D%22182%22%20y2%3D%2260%22%20stroke%3D%22%23555%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22185%22%20y1%3D%2223%22%20x2%3D%22185%22%20y2%3D%2257%22%20stroke%3D%22%23555%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22/%3E%3Ctext%20x%3D%22145%22%20y%3D%2288%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2216%22%20fill%3D%22%23222%22%3EFigur%202%3C/text%3E%3Cline%20x1%3D%22240%22%20y1%3D%2223%22%20x2%3D%22240%22%20y2%3D%2257%22%20stroke%3D%22%23555%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22243%22%20y1%3D%2220%22%20x2%3D%22277%22%20y2%3D%2220%22%20stroke%3D%22%23555%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22243%22%20y1%3D%2260%22%20x2%3D%22277%22%20y2%3D%2260%22%20stroke%3D%22%23555%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22280%22%20y1%3D%2223%22%20x2%3D%22280%22%20y2%3D%2257%22%20stroke%3D%22%23555%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22283%22%20y1%3D%2220%22%20x2%3D%22317%22%20y2%3D%2220%22%20stroke%3D%22%23555%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22283%22%20y1%3D%2260%22%20x2%3D%22317%22%20y2%3D%2260%22%20stroke%3D%22%23555%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22320%22%20y1%3D%2223%22%20x2%3D%22320%22%20y2%3D%2257%22%20stroke%3D%22%23555%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22323%22%20y1%3D%2220%22%20x2%3D%22357%22%20y2%3D%2220%22%20stroke%3D%22%23555%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22323%22%20y1%3D%2260%22%20x2%3D%22357%22%20y2%3D%2260%22%20stroke%3D%22%23555%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22360%22%20y1%3D%2223%22%20x2%3D%22360%22%20y2%3D%2257%22%20stroke%3D%22%23555%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22/%3E%3Ctext%20x%3D%22300%22%20y%3D%2288%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2216%22%20fill%3D%22%23222%22%3EFigur%203%3C/text%3E%3C/svg%3E",
+     "ratio": 0.249,
+     "breite": 85,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
+    },
+    {
+     "anw": "Legt die Figuren mit Stäbchen nach und baut bis Figur 5. Wechselt bei jedem neuen Quadrat die Farbe. Malt in den Bildern oben an, was in Figur 2 und Figur 3 neu dazugekommen ist.",
+     "loesung": "Von Figur zu Figur kommen 3 Hölzer dazu.",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Figur",
+       "1",
+       "2",
+       "3",
+       "4",
+       "5",
+       "10"
+      ],
+      [
+       "Hölzer",
+       "[4]",
+       "[7]",
+       "[10]",
+       "[13]",
+       "[16]",
+       "[31]"
+      ]
+     ],
+     "zl": 2,
+     "sp": 7,
+     "kopf": true,
+     "zh": 11,
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "anw": "Unsere Regel: Am Anfang sind es … Hölzer. Bei jeder neuen Figur …",
+     "loesung": "Am Anfang sind es 4 Hölzer. Bei jeder neuen Figur kommen 3 dazu.",
+     "niveau": 0,
+     "z": 2,
+     "lin": "4",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Figur 10: Sagt voraus, bevor ihr sie baut. Schreibt eure Rechnung auf. Tragt die Zahl in die Tabelle ein.",
+     "loesung": "4 + 9 · 3 = 31 oder 1 + 10 · 3 = 31",
+     "niveau": 0,
+     "z": 2,
+     "lin": "4",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Für Schnelle: Wie viele Hölzer braucht Figur 100? Begründet. Erfindet dann auf der Rückseite ein eigenes wachsendes Muster mit einer Rätselfrage.",
+     "loesung": "1 + 100 · 3 = 301, weil zu dem ersten Holz für jedes Quadrat 3 Hölzer kommen.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "4",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Stäbchenkette aus Dreiecken",
+   "s": {
+    "titel": "Stäbchenkette aus Dreiecken",
+    "groesse": 14,
+    "kopf": {
+     "name": true,
+     "datum": false,
+     "klasse": false,
+     "nr": false
+    }
+   },
+   "bs": [
+    {
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20361%2096%22%20width%3D%22361%22%20height%3D%2296%22%3E%3Cline%20x1%3D%2212%22%20y1%3D%2259%22%20x2%3D%2232%22%20y2%3D%2223%22%20stroke%3D%22%23555%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%2214%22%20y1%3D%2262%22%20x2%3D%2254%22%20y2%3D%2262%22%20stroke%3D%22%23555%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%2236%22%20y1%3D%2223%22%20x2%3D%2256%22%20y2%3D%2259%22%20stroke%3D%22%23555%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22/%3E%3Ctext%20x%3D%2234%22%20y%3D%2288%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2216%22%20fill%3D%22%23222%22%3EFigur%201%3C/text%3E%3Cline%20x1%3D%22115%22%20y1%3D%2259%22%20x2%3D%22135%22%20y2%3D%2223%22%20stroke%3D%22%23555%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22117%22%20y1%3D%2262%22%20x2%3D%22157%22%20y2%3D%2262%22%20stroke%3D%22%23555%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22139%22%20y1%3D%2223%22%20x2%3D%22159%22%20y2%3D%2259%22%20stroke%3D%22%23555%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22141%22%20y1%3D%2220%22%20x2%3D%22181%22%20y2%3D%2220%22%20stroke%3D%22%23555%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22163%22%20y1%3D%2259%22%20x2%3D%22183%22%20y2%3D%2223%22%20stroke%3D%22%23555%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22/%3E%3Ctext%20x%3D%22149%22%20y%3D%2288%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2216%22%20fill%3D%22%23222%22%3EFigur%202%3C/text%3E%3Cline%20x1%3D%22242%22%20y1%3D%2259%22%20x2%3D%22262%22%20y2%3D%2223%22%20stroke%3D%22%23555%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22244%22%20y1%3D%2262%22%20x2%3D%22284%22%20y2%3D%2262%22%20stroke%3D%22%23555%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22266%22%20y1%3D%2223%22%20x2%3D%22286%22%20y2%3D%2259%22%20stroke%3D%22%23555%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22268%22%20y1%3D%2220%22%20x2%3D%22308%22%20y2%3D%2220%22%20stroke%3D%22%23555%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22290%22%20y1%3D%2259%22%20x2%3D%22310%22%20y2%3D%2223%22%20stroke%3D%22%23555%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22292%22%20y1%3D%2262%22%20x2%3D%22332%22%20y2%3D%2262%22%20stroke%3D%22%23555%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22/%3E%3Cline%20x1%3D%22314%22%20y1%3D%2223%22%20x2%3D%22334%22%20y2%3D%2259%22%20stroke%3D%22%23555%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22/%3E%3Ctext%20x%3D%22288%22%20y%3D%2288%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2216%22%20fill%3D%22%23222%22%3EFigur%203%3C/text%3E%3C/svg%3E",
+     "ratio": 0.266,
+     "breite": 85,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
+    },
+    {
+     "anw": "Legt die Figuren mit Stäbchen nach und baut bis Figur 5. Wechselt bei jedem neuen Dreieck die Farbe. Malt in den Bildern oben an, was in Figur 2 und Figur 3 neu dazugekommen ist.",
+     "loesung": "Von Figur zu Figur kommen 2 Hölzer dazu.",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Figur",
+       "1",
+       "2",
+       "3",
+       "4",
+       "5",
+       "10"
+      ],
+      [
+       "Hölzer",
+       "[3]",
+       "[5]",
+       "[7]",
+       "[9]",
+       "[11]",
+       "[21]"
+      ]
+     ],
+     "zl": 2,
+     "sp": 7,
+     "kopf": true,
+     "zh": 11,
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "anw": "Unsere Regel: Am Anfang sind es … Hölzer. Bei jeder neuen Figur …",
+     "loesung": "Am Anfang sind es 3 Hölzer. Bei jeder neuen Figur kommen 2 dazu.",
+     "niveau": 0,
+     "z": 2,
+     "lin": "4",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Figur 10: Sagt voraus, bevor ihr sie baut. Schreibt eure Rechnung auf. Tragt die Zahl in die Tabelle ein.",
+     "loesung": "3 + 9 · 2 = 21 oder 1 + 10 · 2 = 21",
+     "niveau": 0,
+     "z": 2,
+     "lin": "4",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Noch eine Frage: Eine Kette hat 13 Hölzer. Welche Figur ist es? Zeigt, wie ihr es wisst.",
+     "loesung": "Figur 6, denn nach Figur 5 mit 11 Hölzern kommen noch 2 dazu.",
+     "niveau": 1,
+     "z": 3,
+     "lin": "4",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

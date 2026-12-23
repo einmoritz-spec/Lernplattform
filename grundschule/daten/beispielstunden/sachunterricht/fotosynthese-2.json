@@ -1,0 +1,292 @@
+{
+ "thema": "sachunterricht/fotosynthese",
+ "titel": "Wer hat dein Käsebrot gebaut? Eine Spur bis zum grünen Blatt",
+ "kurz": "Die Kinder verfolgen Speisen mit Karten und Fäden rückwärts und entdecken: Jede Spur führt zu Lebewesen, die mit Licht Nahrung aufbauen.",
+ "klasse": "3",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Die Ernährung von Menschen und Tieren als Wirkungszusammenhang mit grünen Pflanzen beschreiben",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th15-s-g2",
+    "t": "natürliche Lebensräume als Wirkungszusammenhänge wahrnehmen"
+   }
+  },
+  "kinderziel": "Heute finden wir heraus, wer unser Essen ganz am Anfang gebaut hat.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Bildkarten und Wollfäden",
+     "mass": "lückenlos",
+     "inhalt": "die Spur eines Lebensmittels bis zur Pflanze",
+     "op": "legen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit einer kurzen Spur aus drei Karten und dem Muster der Gurke",
+     "erw": "mit einer langen Spur, in der ein Tier oder zwei Stationen dazwischenliegen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Spurennetz",
+     "mass": "mit „weil“ oder „denn“",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum auch Essen von Tieren auf Pflanzen zurückgeht"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzstreifen „… kommt von …“ an der eigenen Spur",
+     "erw": "mit dem Beispiel des Fuchses oder eines Menschen, der nur Fleisch isst"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an einem Vorschlag der Klasse",
+     "mass": "Schritt für Schritt",
+     "inhalt": "",
+     "op": "prüfen",
+     "nach": "ob ein Lebensmittel ohne Pflanze auskommt"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit der Frage „Woher kommt es? Und davor?“",
+     "erw": "mit den Sonderfällen Pilze und Salz und einer Begründung"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Das Brot-Rätsel",
+    "min": 7,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Erzählen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [],
+    "lehrer": "Legt Brot, Käse und Gurkenscheiben einzeln auf ein Tuch und sagt: „Das wird ein Käsebrot. Ich frage mich: Wer hat es gebaut?“\nSammelt Antworten und fragt bei jeder nach: „Und woher hatte der Bäcker das Mehl?“\nLässt kurz zu zweit flüstern: „Wer war ganz am Anfang?“\nHängt die Frage auf: Wer hat unser Essen ganz am Anfang gebaut?",
+    "kinder": "Nennen zum Beispiel „der Bäcker“, „die Kuh“, „der Supermarkt“.\nFühren weiter: „Vom Müller“, „vom Feld“.\nVermuten zu zweit, etwa „die Bauern“ oder „die Sonne“.\nLesen die Frage laut.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "eine Scheibe Brot, eine Scheibe Käse, Gurkenscheiben, Teller, Tuch, Fragestreifen"
+     }
+    ],
+    "kommentar": "Das vertraute Brot wird zum Rätsel. Die Nachfrage „Und woher hatte er das?“ zeigt schon die Denkbewegung der Stunde: rückwärts, bis es nicht mehr weitergeht."
+   },
+   {
+    "phase": "Spuren rückwärts legen",
+    "min": 14,
+    "soz": [
+     "pa",
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Vormachen",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Legt an der Gurke vor: Karte „Gurke“, Faden, Karte „Gurkenpflanze“, Faden, Karte „Sonne“. Spricht: „Die Gurke kommt von der Gurkenpflanze. Die Pflanze braucht Sonnenlicht.“\nGibt jeder Vierergruppe zwei Umschläge: kurze Spur für das eine Paar, lange Spur mit Tier für das andere.\nFragt beim Herumgehen: „Woher weißt du, dass diese Karte davor liegt?“ und „Hört deine Spur beim Tier schon auf?“\nGibt Paaren, die fertig sind, die Knobelkarte.\nSagt nach 8 Minuten an: „Jetzt erklärt ein Paar dem anderen seine Spur.“",
+    "kinder": "Schauen zu und sprechen den Satz mit.\nLegen ihre Karten vom Essen zurück bis zur Sonne und verbinden sie mit Wollfäden.\nBegründen, etwa: „Die Kuh gibt die Milch, und die Kuh frisst Gras.“\nBearbeiten die Knobelkarte, wenn Zeit bleibt.\nErzählen sich die Spuren mit „… kommt von …“ und prüfen: Ist eine Lücke darin?",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Beispielkarten Gurke, je Gruppe zwei Umschläge mit Spurkarten, Wollfäden, Satzstreifen, Knobelkarten"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Rückwärts zu denken ist anspruchsvoll, darum wird eine Spur vorgemacht und die Karten sind vorgegeben. Die kurze Spur sichert den Gedanken, die lange Spur zeigt den Umweg über ein Tier.",
+    "auftrag": [
+     "8 Minuten legen, 3 Minuten erklären",
+     "Legt die Karten vom Essen rückwärts bis zur Sonne und verbindet sie mit Fäden.",
+     "Paarweise in der Vierergruppe",
+     "Gurkenspur als Muster, Satzstreifen „… kommt von …“",
+     "Fertig, wenn die Spur ohne Lücke bei der Sonne ankommt.",
+     "Das andere Paar hört zu und prüft jede Verbindung.",
+     "Essensspur"
+    ]
+   },
+   {
+    "phase": "Das Spurennetz",
+    "min": 9,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Legt ein großes Packpapier mit einer großen gelben Sonne in die Mitte.\nLässt die Gruppen nacheinander ihre zwei Spuren so ankleben, dass sie an der Sonne enden. Die erste Gruppe beginnt, die nächste klebt, während die vorige vorliest.\nLässt jede Gruppe nur die lange Spur vorlesen.\nFragt: „Was liegt in jeder Spur direkt vor der Sonne?“\nFragt: „Warum braucht auch die Kuh eine Pflanze?“\nSchreibt auf das Papier: Unser Essen führt zu Pflanzen. Pflanzen bauen mit Licht ihre Nahrung selbst.",
+    "kinder": "Kleben Karten und Fäden auf und lesen ihre lange Spur vor, jedes Kind eine Karte.\nVergleichen: „Bei uns ist es Gras“, „bei uns sind es Algen“.\nStellen fest: „Vor der Sonne kommt immer etwas, das mit Licht wächst.“\nErklären: „Die Kuh kann ihr Essen nicht mit Licht selbst bauen.“\nLesen den Satz mit.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Packpapier etwa 2 mal 2 m, große gelbe Sonne, Klebestreifen, dicker Stift"
+     }
+    ],
+    "kommentar": "Erst alle Spuren zusammen zeigen das Muster: Verschiedene Speisen, aber immer dasselbe Ende. Algen sind keine Blumen oder Bäume, bauen ihre Nahrung aber auch mit Licht auf."
+   },
+   {
+    "phase": "Prüfrunde: Geht es ohne Pflanze?",
+    "min": 7,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Think-Pair-Share",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Fragt: „Findet ihr ein Essen, bei dem keine Spur zu einer Pflanze oder Alge führt?“\nGibt eine Minute Flüsterzeit.\nNimmt drei bis vier Vorschläge und lässt jeden an einem Faden prüfen: „Woher kommt es? Und davor?“\nBringt selbst Pilze und Salz ins Spiel, falls niemand sie nennt.\nSammelt unter „Sonderfälle“: Salz und Wasser.",
+    "kinder": "Suchen zu zweit, zum Beispiel „Fleisch“, „Gummibärchen“, „Pilze“, „Wasser“.\nPrüfen gemeinsam: „Das Schwein frisst Getreide.“\nÜberlegen bei den Pilzen: „Sie wachsen auf alten Pflanzenresten.“\nUnterscheiden: „Salz kommt aus der Erde oder dem Meer. Niemand hat es gebaut, und es macht nicht satt.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "freie Wollfäden, Feld „Sonderfälle“ auf dem Packpapier"
+     }
+    ],
+    "kommentar": "Wer eine Ausnahme sucht, prüft die Regel. Pilze und Salz verhindern, dass aus der Einsicht ein falscher Merksatz wird: Es geht um das, was satt macht."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl",
+     "ea"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Blitzlicht"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Deckt die Sonne auf dem Papier mit einem dunklen Tuch zu: „Ein Gedankenspiel: Die Pflanzen bekommen kein Licht mehr. Was passiert in eurer Spur, Schritt für Schritt?“\nBeruhigt: „Das ist nur gedacht. Die Sonne geht morgen wieder auf.“\nNimmt das Tuch weg, zeigt auf Käse und Brot: „Wer hat dein Käsebrot gebaut?“\nLässt den Satz beenden: „Am Anfang von meinem Essen steht …“",
+    "kinder": "Gehen die Spur ab: „Das Gras kann nichts mehr bauen. Dann hat die Kuh nichts zu fressen. Dann gibt es keine Milch.“\nVerfolgen mündlich: Käse, Milch, Kuh, Gras. Brot, Mehl, Getreide.\nBeenden den Satz reihum oder geben weiter.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "dunkles Tuch, Spurennetz, Brot und Käse vom Anfang"
+     }
+    ],
+    "kommentar": "Das Gedankenspiel lässt die Abhängigkeit in eine Richtung durchlaufen. Käse und Brot wurden nicht gelegt, an ihnen zeigt sich, ob die Kinder die Spur nun selbst finden."
+   }
+  ],
+  "material": "Einstieg: 1 Scheibe Brot, 1 Scheibe Käse, einige Gurkenscheiben, Teller, Tuch, Fragestreifen „Wer hat unser Essen ganz am Anfang gebaut?“\nMuster (groß, A5): Gurke, Gurkenpflanze, Sonne\nSpurkarten (etwa A7, Wort groß, gern mit kleiner Skizze), je Gruppe zwei Umschläge, „kurz“ (Basis) und „lang“ (Erweitert), Sonne-Karte in jedem Umschlag:\n– Gruppe 1 kurz: Haferflocken, Haferpflanze, Sonne. Lang: Milch, Kuh, Gras, Sonne\n– Gruppe 2 kurz: Salatblatt, Salatpflanze, Sonne. Lang: Ei, Huhn, Weizenkörner, Weizenpflanze, Sonne\n– Gruppe 3 kurz: Pfefferminztee, Pfefferminze, Sonne. Lang: Honig, Biene, Blüte mit Nektar, Sonne\n– Gruppe 4 kurz: Kartoffel, Kartoffelpflanze, Sonne. Lang: Hering, winzige Krebse, winzige Algen, Sonne\n– Gruppe 5 kurz: Reis, Reispflanze, Sonne. Lang: Hähnchenfleisch, Huhn, Maiskörner, Maispflanze, Sonne\n– Gruppe 6 kurz: Banane, Bananenpflanze, Sonne. Lang: Schafskäse, Schafmilch, Schaf, Gras, Sonne\n12 Satzstreifen „… kommt von …  … frisst …  … braucht Licht.“\n6 Knobelkarten: „1. Ein Fuchs frisst ein Huhn. Legt in Gedanken seine Spur. 2. Jemand isst nur Fleisch. Braucht er trotzdem Pflanzen?“\nWolle (etwa 50 kurze Fäden), Klebestreifen, Packpapier etwa 2 mal 2 m mit großer gelber Sonne, dicker Stift, dunkles Tuch, Timer",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Was uns satt macht, führt direkt oder über Tiere zu Pflanzen oder Algen, die mit Licht Nahrung aufbauen.\n– Wie die Fotosynthese im Blatt abläuft, ist hier nicht Thema. Sauerstoff bleibt außen vor.\n– Die Fäden zeigen „kommt von“. Nicht als Fresspfeil lesen lassen.\nErwartete Spuren\n– Lange Spuren: Milch, Kuh, Gras. Ei, Huhn, Weizenkörner, Weizenpflanze. Honig, Biene, Blüte. Hering, winzige Krebse, winzige Algen. Hähnchenfleisch, Huhn, Maiskörner, Maispflanze. Schafskäse, Schafmilch, Schaf, Gras. Jede endet bei der Sonne.\n– Knobelkarte: Fuchs, Huhn, Körner, Getreidepflanze, Sonne. Ja, denn auch die Tiere, deren Fleisch man isst, leben von Pflanzen oder von Tieren, die Pflanzen fressen.\nErwartete Antworten in der Prüfrunde\n– Fleisch: Das Tier frisst Pflanzen oder Tiere, die Pflanzen fressen.\n– Gummibärchen: Der Zucker kommt aus Pflanzen, die Gelatine meist vom Schwein oder Rind.\n– Pilze: Sie sind keine Pflanzen und bauen nichts mit Licht. Sie leben von toten Resten, Champignons zum Beispiel auf Stroh und Kompost. Also wieder Pflanzen.\n– Salz und Wasser: kommen nicht von Lebewesen. Wir brauchen sie, aber sie machen nicht satt. Das ist keine Widerlegung.\nTafelbild (auf dem Packpapier)\n– Mitte: Sonne. Darum die Spuren.\n– Satz: Unser Essen führt zu Pflanzen. Pflanzen bauen mit Licht ihre Nahrung selbst.\n– Ecke „Sonderfälle“: Salz, Wasser.\n– Das Plakat bleibt im Klassenraum hängen.\nDifferenzierung\n– Basis: kurze Spur mit drei Karten, Satzstreifen, die Gurkenspur liegt als Muster daneben.\n– Erweitert: lange Spur mit Tier, Knobelkarte, erklärt, warum auch Fleischesser Pflanzen brauchen.\n– Beide Paare erklären ihre Spur, hören die andere und kleben gemeinsam auf.\n– Sprache: Die Karten beim ersten Lesen gemeinsam benennen (Hering, Nektar, Algen).\nSicherheit\n– Die Lebensmittel werden nur gezeigt, nicht gegessen.\nWenn die Zeit knapp wird\n– Die Gruppen lesen nur zwei lange Spuren vor, in der Prüfrunde nur Pilze und Salz.",
+  "sachanalyse": "Wer Nahrung aufbaut und wer sie braucht\n– Pflanzen bauen mit Hilfe der Sonnenenergie aus Wasser und Kohlenstoffdioxid Biomasse auf, sie sind die Produzenten [[lkb 133]]\n– Konsumenten, auch wer Fleisch isst, sind direkt oder indirekt auf das angewiesen, was durch Fotosynthese entsteht [[lkb 133]]\n– Grüne Pflanzen stellen ihre Nahrung selbst her, das nennt man Fotosynthese [[wb 12]]\n– Das gilt für alle Pflanzen im Garten, auch für Zierpflanzen, Wildkräuter, Moose und Algenbeläge auf Baumrinden [[lkb 133]]\n– Destruenten ernähren sich wie Konsumenten von anderer organischer Substanz [[lkb 133]]\n– Angetrieben wird das Ganze durch die Energie der Sonne [[lkb 133]]\nVorrat und Licht an Beispielen\n– Eine Setzkartoffel bildet grüne Blätter, betreibt Fotosynthese und speichert Reserven in neuen Knollen [[lkb 53]]\n– Ein Keimling lebt zuerst vom Vorrat im Samen, bevor er sich selbst ernährt [[lkb 33]]\n– Im vollen Gebäudeschatten tragen Bäume, Sträucher und Waldbodenpflanzen nur wenige Blüten und Früchte, weil die Fotosynthese nur für das Nötigste reicht [[lkb 21]]\nAnknüpfen an die Kinder\n– Manche Kinder ahnen, dass Pflanzen das Sonnenlicht auf eine Weise nutzen, die Tieren und Menschen fehlt [[schrenk18 96]]\n– Dass Pflanzen Lichtenergie in chemische Energie umwandeln, stellen sich Grundschulkinder nicht vor [[schrenk18 96]]",
+  "lernvoraussetzungen": "Die Kinder wissen, dass Milch, Eier und Honig von Tieren kommen und Obst, Gemüse und Getreide von Pflanzen. Dass auch die Tiere selbst von Pflanzen abhängen, haben viele noch nicht zu Ende gedacht. Zu zweit Karten ordnen und vor der Klasse vorlesen ist bekannt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "wissen, von welchen Tieren und Pflanzen häufige Lebensmittel kommen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "Karten in eine begründete Reihenfolge bringen",
+     "kb": "methode",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "dem anderen Paar zuhören und nachfragen",
+     "kb": "selbst",
+     "tz": [
+      2,
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Essen kommt aus dem Supermarkt oder wird von Menschen gemacht."
+    },
+    {
+     "t": "Bei Fleisch, Milch und Ei endet die Spur beim Tier."
+    },
+    {
+     "t": "Pflanzen holen ihre Nahrung aus der Erde."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Kurze und lange Spur je Gruppe, Muster an der Gurke",
+     "art": "diff"
+    },
+    {
+     "t": "Knobelkarte für Paare, die früher fertig sind",
+     "art": "diff"
+    },
+    {
+     "t": "Satzstreifen mit „kommt von“, „frisst“ und „braucht Licht“",
+     "art": "sprache"
+    },
+    {
+     "t": "Umschläge vorher packen und beschriften",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann mit Bildkarten und Wollfäden lückenlos die Spur eines Lebensmittels bis zur Pflanze legen.",
+   "Der Schüler kann am Spurennetz mit „weil“ oder „denn“ erklären, warum auch Essen von Tieren auf Pflanzen zurückgeht.",
+   "Der Schüler kann an einem Vorschlag der Klasse Schritt für Schritt prüfen, ob ein Lebensmittel ohne Pflanze auskommt."
+  ]
+ },
+ "blaetter": []
+}

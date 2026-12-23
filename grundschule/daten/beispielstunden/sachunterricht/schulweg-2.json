@@ -1,0 +1,353 @@
+{
+ "thema": "sachunterricht/schulweg",
+ "titel": "Ich sehe das Auto. Sieht der Fahrer auch mich?",
+ "kurz": "An Lkw, parkenden Autos und in der Dunkelhöhle erproben die Kinder, wann Fahrende sie übersehen, und finden eine Regel für ihren Weg.",
+ "klasse": "2",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Stellen und Situationen beschreiben, in denen man im Verkehr nicht gesehen wird, und Schutzmaßnahmen benennen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "selbst"
+   ],
+   "quelle": {
+    "id": "th26-s-19",
+    "t": "sichere und unsichere Stellen auf ihrem Schulweg erkennen, beschreiben und notwendige Schutzmaßnahmen für sich und andere benennen"
+   }
+  },
+  "kinderziel": "Heute finden wir heraus, wann uns Autofahrer nicht sehen können.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am nachgebauten Lkw",
+     "mass": "mit Farbkarten richtig",
+     "inhalt": "die Bereiche, die der Fahrer nicht sieht,",
+     "op": "markieren"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit grünen und roten Punktkarten",
+     "erw": "mit der Abbiege-Karte und dem passenden Warteplatz"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an den parkenden Autos",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum Sehen nicht Gesehenwerden bedeutet"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satz „Ich sehe dich, aber du …“",
+     "erw": "mit einer Begründung am Beispiel einer selbst gewählten Stelle"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in der Dunkelhöhle",
+     "mass": "nach der Helligkeit",
+     "inhalt": "dunklen Stoff, hellen Stoff und Reflektor",
+     "op": "vergleichen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den drei Bildkarten zum Ordnen",
+     "erw": "mit einem Ratschlag für Jacke und Tasche"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an der passenden Station",
+     "mass": "gut sichtbar",
+     "inhalt": "eine eigene Regel für seinen Weg",
+     "op": "vormachen"
+    },
+    "th": [
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit einer gemalten Karte und dem Zeigen der Stelle",
+     "erw": "mit einem Satz, der mit „weil“ begründet"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Wie viele siehst du?",
+    "min": 12,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Setzt ein Kind als Fahrerin oder Fahrer in das gebaute Führerhaus: „Du bleibst sitzen und drehst nur den Kopf.“\nLässt das Kind am Steuer die Augen schließen und stellt leise 10 Kinder dorthin, wo man sie sieht (links und weiter vorn), und 13 rechts, hinten und hockend dicht vor das Haus.\nBittet: „Zähl laut, wie viele Kinder du siehst.“\nLässt die versteckten Kinder aufstehen und nach vorn kommen: „Wie viele waren wirklich da?“\nSchreibt an: Ich sehe das Auto. Sieht der Fahrer auch mich?",
+    "kinder": "Das Kind am Steuer schaut und zählt, etwa „zehn“.\nDie anderen halten still an ihrem Platz.\nStaunen: „Wir waren 23!“\nVermuten: „Die Wand war im Weg“, „Ich war zu klein“.\nSagen, was sie selbst sehen konnten: „Ich habe den Stuhl gesehen.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Führerhaus aus Stuhl, zwei Stellwänden und zwei niedrigen Kartons, Frageschild"
+     }
+    ],
+    "kommentar": "Die Zahl macht den Irrtum greifbar. Viele Kinder konnten das Führerhaus gut sehen und wurden trotzdem nicht gesehen. Damit steht die Frage der Stunde."
+   },
+   {
+    "phase": "Vermutungen und Auftrag",
+    "min": 8,
+    "soz": [
+     "kl",
+     "ga"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Vormachen"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Zeigt die drei Stationen: Lkw, parkende Autos, Dunkelhöhle. Fragt zu jeder: „Wo, glaubt ihr, sieht man euch nicht?“\nZeigt die Punktkarten: Grün heißt „ich werde gesehen“, Rot heißt „nicht gesehen“.\nMacht vor: Kinder stehen an einem Punkt, der Fahrer sagt ja oder nein, dann liegt die Karte dort.\nNennt Regeln: nichts umstoßen, Fahrer bleibt sitzen, Lampen nie ins Gesicht.\nTeilt drei Gruppen zu acht ein und vergibt die Erweitert-Karten.",
+    "kinder": "Zeigen Stellen und vermuten, etwa „hinter dem Lkw“, „im Dunkeln mit schwarzer Jacke“.\nWiederholen die Bedeutung der Farben.\nSehen das Muster an.\nWiederholen die Regeln und gehen zur ersten Station.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "grüne und rote Punktkarten, Stationen, Gruppenkarten"
+     }
+    ],
+    "kommentar": "Vermutungen vorher zu nennen schärft das Hinsehen. Farben halten das Ergebnis fest, ohne dass Kinder lange schreiben müssen."
+   },
+   {
+    "phase": "Drei Erprobungsstationen",
+    "min": 30,
+    "soz": [
+     "ga"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Stationenlernen",
+     "Erkunden"
+    ],
+    "tz": [
+     1,
+     2,
+     3
+    ],
+    "lehrer": "Lässt die drei Gruppen je 9 Minuten an einer Station arbeiten und dann wechseln (1 Minute).\nBleibt am Lkw und hört bei den anderen mit.\nFragt am Lkw: „Wo wäre hier das Ende vom sicheren Platz?“\nFragt an den Autos: „Du siehst den Fahrer. Sieht er dich wirklich?“\nFragt an der Höhle: „Welchen Stoff findet das Licht zuerst?“",
+    "kinder": "Lkw: Ein Kind fährt, die anderen stehen nacheinander auf den acht Bodenpunkten, legen grün oder rot und umranden die roten Flächen mit Seilen.\nAutos: Zwei Fahrer schauen die Straße entlang, die anderen stehen an A, B, C, D und vergleichen „Ich sehe dich“ mit „Du siehst mich“.\nHöhle: Erst ordnen alle Paare die Bildkarten nach ihrer Vermutung, dann leuchtet ein Paar nach dem anderen vom Eingang aus, Lampe neben den Augen, und vergleicht.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Station 1 Lkw, Station 2 parkende Autos, Station 3 Dunkelhöhle (Aufbau in den Notizen)"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Jede Station zeigt eine andere Ursache: Größe und Bau des Fahrzeugs, verdeckte Sicht, fehlendes Licht. In allen drei wechseln die Kinder in die Rolle des Sehenden.",
+    "auftrag": [
+     "3 mal 9 Minuten und Wechsel",
+     "Probiert aus, wann der Fahrer euch sieht.",
+     "In der Gruppe zu acht",
+     "Stationskarten mit Bild, Punktkarten, Erweitert-Karte",
+     "Fertig, wenn jedes Kind an der Reihe war und die Gruppe ein Ergebnis nennen kann.",
+     "Vergleicht: Was habt ihr vermutet, was habt ihr gesehen?",
+     "Sehen und gesehen werden"
+    ]
+   },
+   {
+    "phase": "Was die Stationen zeigen",
+    "min": 12,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     1,
+     2,
+     3
+    ],
+    "lehrer": "Fragt nacheinander je Station: „Wo oder wann hat man euch nicht gesehen?“\nZeigt am Lkw auf die Seile: „Das heißt toter Winkel. Je größer das Fahrzeug, desto größer ist er.“\nFragt: „Du hast den Fahrer gesehen. Reicht das?“\nHängt drei Bildschilder auf und schreibt je einen Satz (Tafelbild in den Notizen).\nÜbt kurz: „Am Zebrastreifen: warten, bis das Auto steht, und dem Fahrer in die Augen schauen.“",
+    "kinder": "Berichten aus jeder Station, etwa „rechts neben dem Lkw“, „zwischen den Autos“, „mit dunklem Stoff“.\nSprechen „toter Winkel“ nach.\nAntworten: „Nein, er muss mich auch sehen.“\nHelfen, die Sätze zu finden.\nSpielen zu zweit den Blickkontakt: eine Person ist das Auto und bleibt stehen, die andere geht.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel, drei Bildschilder Lkw, Auto, Mond"
+     }
+    ],
+    "kommentar": "Die Einzelbeobachtungen werden zu drei Sätzen. Der Blickkontakt zeigt, wie man prüfen kann, ob man bemerkt wurde."
+   },
+   {
+    "phase": "Meine Regel für meinen Weg",
+    "min": 20,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Präsentation"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Bittet: „Denk an deinen Weg. Wo könnte man dich übersehen? Male deine Regel auf eine Karte.“\nHilft mit Satzanfang: „Auf meinem Weg …“\nSchickt die Kinder nach 8 Minuten paarweise an die Stationen: Jedes Paar geht erst zu der Station, die zur Regel des einen Kindes passt, dann zu der des anderen. Mehrere Paare dürfen nebeneinander stehen.\nSagt: „Wer keinen Lkw auf dem Weg hat, nimmt eine Regel, die ihm helfen kann.“\nHängt das Plakat „Sehen und gesehen werden“ aus, die Kinder kleben ihre Karten in die drei Felder.",
+    "kinder": "Malen und schreiben, etwa „Ich warte hinten, bis der Bus weg ist“.\nMachen an der passenden Station ihre Regel vor, das Partnerkind sagt, ob sie jetzt sicher stehen. Dann tauschen sie.\nKleben die Karte in das passende Feld.\nWer fertig ist, malt Reflektoren auf eine Figur am Plakatrand.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Kind 1 Karte A6, Stifte, Plakat mit drei Feldern, Klebestift, die Stationen"
+     }
+    ],
+    "kommentar": "Die Regel wird auf den eigenen Weg bezogen und am Ort gehandelt. Die Wege sind verschieden, niemand wird dafür bewertet.",
+    "auftrag": [
+     "8 Minuten malen, 10 Minuten zeigen",
+     "Male deine Regel und mache sie an der passenden Station vor.",
+     "Allein, dann zu zweit",
+     "Tafelbild, Satzanfang „Auf meinem Weg …“",
+     "Fertig, wenn die Karte geklebt ist und du deine Regel gezeigt hast.",
+     "Dein Partnerkind prüft: Wirst du dort gesehen?",
+     "Meine Regel"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Zielscheibe",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Legt drei Ringe als Zielscheibe: „Ich weiß, wo man mich nicht sieht.“ Jedes Kind legt einen Stein: innen „sicher“, außen „noch nicht“.\nFragt: „Was sagst du jemandem, der meint: Der Fahrer sieht mich bestimmt?“\nBittet: „Schaut zu Hause mit einem Erwachsenen nach: Was an deiner Jacke oder Tasche leuchtet?“",
+    "kinder": "Legen ihren Stein.\nAntworten etwa: „Nur weil du ihn siehst, sieht er dich nicht.“\nNennen, was sie nachsehen wollen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "drei Seile als Ringe, Steine"
+     }
+    ],
+    "kommentar": "Der Satz gegen den Irrtum zeigt, ob die Kinder die Perspektive gewechselt haben. Der Auftrag trägt das Thema in den Alltag."
+   }
+  ],
+  "material": "Platz: Turnhalle, Aula oder großer Raum mit Flur. Nur Nachbauten, kein echtes Fahrzeug.\nStation 1 Lkw: 1 Stuhl, 2 Stellwände (etwa 1,40 m, hinten und rechts), 2 Kartons oder Bänke (etwa 80 cm, vorn und links), 8 nummerierte Bodenpunkte rundherum, 8 grüne und 8 rote Punktkarten, 2 Springseile\nStation 2 Autos: Klebeband als Straßenrand, 2 gestapelte Kartons als parkende Transporter (höher als ein Kind), 2 Stühle mit Decke als Busch, 2 Stühle für die Fahrer, Bodenschilder A, B, C, D, Punktkarten\nStation 3 Höhle: 2 Tische hintereinander mit dunklen Decken, vorn offen; hinten ein dunkler Stoff, ein weißer Stoff, ein Reflektorstreifen auf dunklem Stoff; 2 Taschenlampen, 4 Sätze mit je 3 Bildkarten zum Ordnen (ein Satz je Paar)\nBasis: grüne und rote Punktkarten zum Markieren, Bildkarten an jeder Station\nErweitert: 3 Karten „Abbiegen“ mit Kreuzung aus Klebeband am Lkw: „Der Lkw biegt rechts ab. Wo wartest du? Zeig es und sage warum.“\nPlakat „Sehen und gesehen werden“ mit Feldern Lkw, parkende Autos, Dunkelheit; je Kind 1 Karte A6, Stifte, Klebestifte\n3 Stationskarten mit Bild, 3 Gruppenkarten, 3 Bildschilder (Lkw, Auto, Mond), Frageschild, 3 Seile als Ringe, 24 Steine, Timer",
+  "notizen": "Didaktischer Schwerpunkt\n– Sehen heißt nicht gesehen werden. Die Kinder nehmen die Sicht der Fahrenden ein.\n– Wie man die Straße überquert, ist hier nicht Thema.\n– Die Stationen ersetzen keine Übung mit Polizei oder Verkehrswacht am echten Lkw.\nAufbau und vorher ausprobieren\n– Lkw: Vom Stuhl aus dürfen 5 Kinder rechts und hinten sowie ein hockendes Kind dicht vorn nicht zu sehen sein, links und weiter vorn schon.\n– Autos: Von A (hinter dem Karton) und B (tief in der Lücke) sieht der Fahrer nichts, bei C (vorn an der Kante der Autos) nur wenig, bei D (freie Stelle) alles. Stuhlabstand so lange ändern, bis das klappt.\n– Höhle: Aus etwa 2 m, Lampe dicht neben den Augen: dunkler Stoff kaum, weißer gut, Reflektor am hellsten. Raum eher abdunkeln.\nRollen an den Stationen\n– Lkw: 1 Fahrer (wechselt jede Minute), 1 Kartenleger, 6 stehen nacheinander auf den Punkten.\n– Autos: 2 Fahrer, 6 Kinder an A bis D, dann Tausch.\n– Höhle: 4 Paare; erst ordnen alle, dann leuchtet je ein Paar mit beiden Lampen, die anderen warten dahinter und sagen, was sie erwarten.\nTafelbild\n– Überschrift: Ich sehe das Auto. Sieht der Fahrer auch mich?\n– Lkw: Im toten Winkel sieht er mich nicht. Ich halte Abstand und stehe nicht dicht am Bordstein.\n– Autos: Wer verdeckt ist, wird nicht gesehen. Ich quere nur, wo man gut sieht.\n– Dunkelheit: Helle Kleidung und Reflektoren helfen, dass man mich sieht.\nErwartung Abbiege-Karte\n– Weit hinter der Bordsteinkante warten, nicht neben dem Lkw, erst gehen, wenn er ganz vorbei ist.\nDifferenzierung\n– Basis: markiert mit grünen und roten Punkten und zeigt die Stellen.\n– Erweitert: erklärt am Abbiege-Beispiel, wo man wartet, und warum Sehen nicht reicht.\n– Alle schauen und stehen an jeder Station.\nSicherheit\n– Stellwände und Kartonstapel so sichern, dass sie nicht kippen. Niemand klettert auf Stühle oder Tische.\n– Nie mit der Lampe in die Augen leuchten.\n– Nie an echten Fahrzeugen ausprobieren.\nWenn die Zeit knapp wird\n– Jede Station 7 Minuten; die Regeln nur dem Partnerkind zeigen und später kleben.",
+  "sachanalyse": "Toter Winkel\n– Der tote Winkel ist der Bereich um ein Fahrzeug, den die Fahrenden nicht einsehen können [[dguvtw]]\n– Je größer das Fahrzeug, desto größer ist der tote Winkel [[dguvtw]]\n– Wer rechts neben einem Fahrzeug steht oder fährt, gerät in den toten Winkel und wird nicht gesehen [[vmsra]]\n– An Kreuzungen halten Kinder Abstand zu abbiegenden Fahrzeugen und stehen nicht dicht am Bordstein [[dguvtw]]\nGesehen werden\n– Helle, auffallende Kleidung sorgt dafür, dass Kinder rechtzeitig gesehen werden [[dguvsw]]\n– In der dunklen Jahreszeit helfen Reflektoren an Kleidung und Schultasche [[dguvsw]]\n– Am Zebrastreifen wartet man, bis das Auto angehalten hat, und nimmt Blickkontakt auf [[adamo]]\nVerdeckte Sicht und Ablenkung\n– Nie aus einer Parklücke, hinter Baustellen oder Bäumen direkt auf die Straße laufen [[vmssw]]\n– Ohne Ampel nur dort queren, wo die Straße gut einsehbar ist [[dvrsw]]\n– Handy und Musik lenken ab und bleiben auf dem Schulweg in der Tasche [[ssw22]]",
+  "lernvoraussetzungen": "Die Kinder gehen oder fahren regelmäßig durch den Straßenverkehr und kennen Autos, Lkw und parkende Fahrzeuge. Dass Fahrende sie trotz freier eigener Sicht übersehen können, ist für viele neu. Stationenarbeit in Gruppen ist bekannt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "links, rechts, vorn und hinten benennen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "in einer Gruppe nacheinander Rollen tauschen",
+     "kb": "selbst",
+     "tz": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "t": "eine Vermutung mit dem Ergebnis vergleichen",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "eine Stelle vom eigenen Weg beschreiben",
+     "kb": "sach",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Der Autofahrer sieht mich bestimmt, weil ich ihn sehe."
+    },
+    {
+     "t": "Im Spiegel sieht der Fahrer alles."
+    },
+    {
+     "t": "Im Dunkeln sieht man alle Kleidung gleich gut, wenn die Autos Licht haben."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Punktkarten und Bildkarten an jeder Station",
+     "art": "diff"
+    },
+    {
+     "t": "Abbiege-Karte für Kinder, die schnell begründen",
+     "art": "diff"
+    },
+    {
+     "t": "Toter Winkel an den Seilen zeigen und nachsprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Stationen vorher aufbauen und vom Stuhl aus prüfen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann am nachgebauten Lkw mit Farbkarten richtig die Bereiche, die der Fahrer nicht sieht, markieren.",
+   "Der Schüler kann an den parkenden Autos mit eigenen Worten erklären, warum Sehen nicht Gesehenwerden bedeutet.",
+   "Der Schüler kann in der Dunkelhöhle nach der Helligkeit dunklen Stoff, hellen Stoff und Reflektor vergleichen.",
+   "Der Schüler kann an der passenden Station gut sichtbar eine eigene Regel für seinen Weg vormachen."
+  ]
+ },
+ "blaetter": []
+}

@@ -1,0 +1,419 @@
+{
+ "thema": "mathe/geodreieck-zirkel",
+ "titel": "Blüten aus Kreisen: Wer findet den Bauplan?",
+ "kurz": "Vom Schnurkreis zum Zirkelornament: Die Kinder finden Mittelpunkte und Radien, schreiben Baupläne und prüfen sie im Nachbau.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Kreise mit gegebenem Radius und Durchmesser mit dem Zirkel zeichnen und Kreismuster mit Fachbegriffen beschreiben",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Raum und Form",
+   "quelle": {
+    "id": "th26-m-17",
+    "t": "Radius und Durchmesser von Kreisen bestimmen, Kreise mit gegebenem Radius und Durchmesser zeichnen"
+   }
+  },
+  "amk": [
+   "Mit mathematischen Objekten und Werkzeugen arbeiten",
+   "Mathematisch kommunizieren"
+  ],
+  "kinderziel": "Heute bauen wir Blüten aus Kreisen und schreiben den Bauplan dazu.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Schnurkreis auf dem Schulhof",
+     "mass": "mit den Wörtern Mittelpunkt und Radius",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "was beim Kreiszeichnen gleich bleiben muss"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satz „Alle Punkte auf dem Kreis sind gleich weit von … entfernt“",
+     "erw": "mit einer Erklärung, was passiert, wenn das haltende Kind läuft"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit dem Zirkel an der Sechserblüte",
+     "mass": "genau",
+     "inhalt": "Kreise mit gegebenem Radius um vorgegebene Mittelpunkte",
+     "op": "zeichnen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mit mathematischen Objekten und Werkzeugen arbeiten"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "auf Karopapier nach einer Musterkarte mit Kreuzen und dem Radius 2 cm",
+     "erw": "mit verschiedenen Radien, die aus dem Durchmesser berechnet sind"
+    },
+    "quelle": {
+     "id": "th26-m-17",
+     "t": "Radius und Durchmesser von Kreisen bestimmen, Kreise mit gegebenem Radius und Durchmesser zeichnen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "für ein eigenes Kreisornament",
+     "mass": "so genau, dass ein Partnerkind danach bauen kann,",
+     "inhalt": "eine Zeichenanleitung in drei bis vier Schritten",
+     "op": "schreiben"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit Satzstreifen, in die nur Mittelpunkt und Radius eingesetzt werden",
+     "erw": "in eigenen Sätzen mit Durchmesser, Radius und Mittelpunkt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "durch den Vergleich von Nachbau und Vorlage",
+     "mass": "am Text der Anleitung",
+     "inhalt": "",
+     "op": "klären",
+     "nach": "welcher Schritt ungenau war"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf den Schritt, bei dem die Bilder verschieden werden",
+     "erw": "mit einem verbesserten Satz, der die Abweichung verhindert"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg auf dem Hof",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Erkunden",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Gibt jeder Vierergruppe eine Schnur (80 cm) mit Kreide am Ende: „Zeichnet den rundesten Kreis, den ihr schafft. Ohne Schablone.“\nLässt ein zweites Mal zeichnen, diesmal darf das haltende Kind langsam gehen.\nFragt im Kreis: „Was muss fest bleiben, damit es ein Kreis wird?“\nFührt an einem gelungenen Kreis die Wörter Mittelpunkt und Radius ein und zeigt beides.",
+    "kinder": "Verteilen die Rollen: halten, zeichnen, auf straffe Schnur achten, an vier Stellen nachmessen.\nVergleichen beide Figuren: Die zweite ist verbeult.\nAntworten: „Der Punkt darf nicht wandern.“ „Die Schnur muss immer gleich lang und straff sein.“\nZeigen Mittelpunkt und Radius und legen die Schnur an mehrere Stellen der Kreislinie.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe eine Schnur 80 cm mit Schlaufe und Straßenkreide"
+     }
+    ],
+    "kommentar": "Die Kinder erleben mit dem ganzen Körper, was der Zirkel später verbirgt: ein fester Punkt und ein fester Abstand. Die absichtlich verbeulte zweite Figur macht beide Bedingungen sichtbar.",
+    "auftrag": [
+     "12 Minuten",
+     "Zeichnet mit Schnur und Kreide einen Kreis und prüft ihn an vier Stellen.",
+     "Vierergruppe mit festen Rollen",
+     "Schnur mit Schlaufe",
+     "Fertig, wenn der Kreis geschlossen und an vier Stellen geprüft ist.",
+     "Die gespannte Schnur passt überall vom Mittelpunkt zur Linie.",
+     "Schnurkreis"
+    ]
+   },
+   {
+    "phase": "Zirkelprobe",
+    "min": 10,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Vormachen",
+     "Erkunden"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Macht die Haltung vor: Unterlage darunter, Spitze einstechen, nur oben am Griff fassen, leicht schräg halten, aus dem Handgelenk drehen.\nZeigt, wie man am Lineal 3 cm einstellt.\nGibt den Auftrag: „Zeichnet um denselben Punkt Kreise mit dem Radius 2 cm, 3 cm und 5 cm.“\nFragt danach: „Was veränderst du, wenn der Kreis größer werden soll?“",
+    "kinder": "Probieren die Haltung zuerst mit zwei freien Kreisen.\nStellen den Radius am Lineal ein und zeichnen drei Kreise um einen Mittelpunkt.\nVergleichen mit dem Nachbarkind: „Die Kreise liegen ineinander wie eine Zielscheibe.“\nAntworten: „Ich ziehe den Zirkel weiter auf. Der Radius wird größer.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Kind Zirkel, Lineal, spitzer Bleistift, Unterlage, Blatt"
+     }
+    ],
+    "kommentar": "Freies Erproben vor dem Muster nimmt den Druck, sofort genau sein zu müssen. Drei Kreise um einen Punkt trennen die Rolle des Mittelpunkts von der des Radius.",
+    "auftrag": [
+     "7 Minuten",
+     "Zeichne drei Kreise um denselben Punkt: Radius 2 cm, 3 cm, 5 cm.",
+     "Allein, Vergleich zu zweit",
+     "Haltung an der Tafel, Hilfe durch das Nachbarkind",
+     "Fertig, wenn alle drei Kreise geschlossen sind.",
+     "Miss vom Punkt zur Kreislinie nach.",
+     "Probeblatt"
+    ]
+   },
+   {
+    "phase": "Bauplan der Sechserblüte",
+    "min": 17,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Think-Pair-Share",
+     "Aufgaben bearbeiten",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Hängt die vorbereitete Sechserblüte auf (ohne Einstichlöcher sichtbar): „Wo hat der Zirkel gestochen? Wie weit war er offen?“\nSammelt Vermutungen, lässt ein Kind die Mittelpunkte mit Klebepunkten markieren.\nLässt nachzeichnen: erst Kreis um M mit Radius 4 cm, dann P auf der Linie, dann immer am neuen Schnittpunkt einstechen.\nHolt Kinder mit verrutschtem Zirkel in einen Beraterkreis.\nFragt schnelle Kinder: „Trifft dein letzter Bogen wieder P? Woran liegt es, wenn nicht?“",
+    "kinder": "Suchen allein, dann zu zweit: „Einer in der Mitte, sechs auf dem Rand.“\nPrüfen mit dem Zirkel: Der Abstand ist überall der Radius des großen Kreises.\nZeichnen die Blüte, ohne den Zirkel zu verstellen.\nVermuten: „Der Zirkel ist verrutscht.“ „Ich habe neben dem Schnittpunkt eingestochen.“ Wer fertig ist, malt die Blütenblätter in zwei Farben aus.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "vorbereitete Sechserblüte auf A3, 7 Klebepunkte"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Erst den Bauplan finden, dann zeichnen: So wird aus dem Abmalen ein Nachbauen. Der letzte Bogen, der wieder P treffen soll, ist eine Selbstkontrolle der Genauigkeit.",
+    "auftrag": [
+     "17 Minuten",
+     "Finde die Mittelpunkte und zeichne die Sechserblüte mit Radius 4 cm.",
+     "Erst allein, dann zu zweit",
+     "Muster an der Tafel, Klebepunkte, Beraterkreis",
+     "Fertig, wenn sechs Blütenblätter zu sehen sind.",
+     "Der letzte Kreis trifft wieder den Punkt P.",
+     "Sechserblüte"
+    ]
+   },
+   {
+    "phase": "Bewegungspause",
+    "min": 3,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [],
+    "lehrer": "Sagt an: „Deine Schulter ist der Mittelpunkt, dein Arm der Radius. Zeichne einen großen Kreis in die Luft, dann mit dem Ellbogen einen kleinen.“",
+    "kinder": "Kreisen mit beiden Armen, groß und klein, und lockern Finger und Handgelenke.",
+    "medien": [],
+    "kommentar": "Nach dem feinen Zeichnen entspannt die große Bewegung die Hand und wiederholt Mittelpunkt und Radius."
+   },
+   {
+    "phase": "Werkstatt: eigenes Ornament",
+    "min": 20,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Lernwerkstatt",
+     "Schreiben"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Zeigt den Auftrag: „Entwirf ein Kreisbild mit höchstens fünf Kreisen und schreibe den Bauplan in drei bis vier Schritten.“\nSchreibt den Wortspeicher an (siehe Notizen) und liest die Beispielanleitung vor.\nVerteilt Musterkarten (Basis) und die Durchmesserkarte (Erweitert).\nFragt beim Herumgehen: „Wo genau stichst du ein? Steht das in deinem Satz?“",
+    "kinder": "Entwerfen auf Karo- oder Blankopapier und kreuzen jeden Mittelpunkt an.\nSchreiben die Anleitung auf ein eigenes Blatt, das Bild bleibt auf dem anderen.\nBasiskinder zeichnen nach ihrer Musterkarte oder verändern sie und ergänzen die Satzstreifen.\nLesen ihre Anleitung Schritt für Schritt und fahren dabei mit dem Finger über das Bild.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Musterkarten A, B, C mit Satzstreifen, Durchmesserkarte, Karopapier und Blankopapier"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die Anleitung zwingt dazu, das Bild in Mittelpunkte und Radien zu zerlegen. Die Grenze von fünf Kreisen hält die Texte so kurz, dass sie in der Zeit genau werden können.",
+    "auftrag": [
+     "20 Minuten",
+     "Entwirf ein Kreisornament und schreibe den Bauplan.",
+     "Allein",
+     "Wortspeicher, Musterkarten, Satzstreifen",
+     "Fertig, wenn Bild und drei bis vier Schritte vorliegen. Danach: ausmalen.",
+     "Lies jeden Schritt und prüfe: Mittelpunkt und Radius genannt?",
+     "Ornament und Bauplan"
+    ]
+   },
+   {
+    "phase": "Tauschwerkstatt",
+    "min": 20,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Partnerkontrolle",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Sagt: „Gib nur den Bauplan weiter. Dein Bild bleibt umgedreht liegen.“\nGibt nach 11 Minuten das Zeichen zum Vergleichen: Bilder übereinander ans Fenster halten.\nGibt die Fragen: „Wo wird es verschieden? Welcher Satz war schuld?“\nLässt den Satz verbessern, nicht die Person erklären.",
+    "kinder": "Tauschen die Anleitungen und bauen nach, ohne nachzufragen. Unklare Stellen bekommen einen Bleistiftpunkt.\nVergleichen Nachbau und Vorlage am Fenster.\nFinden den Schritt: „Du hast nicht gesagt, ob der Kreis rechts oder links von M sitzt.“\nSchreiben den verbesserten Satz unter die Anleitung. Wer fertig ist, zeichnet das verbesserte Bild noch einmal auf ein freies Blatt.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "die Anleitungen und Bilder der Paare, Fensterscheibe"
+     }
+    ],
+    "kommentar": "Der Nachbau ist die ehrliche Probe: Was nicht im Text steht, kann das Partnerkind nicht wissen. Verbessert wird die Anleitung, so bleibt die Rückmeldung sachlich.",
+    "auftrag": [
+     "20 Minuten",
+     "Baue nach dem Plan deines Partnerkindes, vergleiche und verbessert den Plan.",
+     "Zu zweit",
+     "Wortspeicher",
+     "Fertig, wenn beide Pläne geprüft und unklare Sätze verbessert sind.",
+     "Legt Nachbau und Vorlage am Fenster übereinander.",
+     "Nachbau"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Legt drei Paare aus Vorlage, Bauplan und Nachbau in die Mitte: „Welcher Satz hat euch beim Bauen geholfen?“\nStellt ein Rätsel: „Mein Kreis soll 12 cm breit sein. Wie weit öffne ich den Zirkel?“\nSchreibt den Merksatz an: Zu jedem Kreis brauche ich Mittelpunkt und Radius.\nLässt reihum sagen: „In meinem nächsten Bauplan schreibe ich …“",
+    "kinder": "Lesen hilfreiche Sätze vor, zum Beispiel „Stich im Schnittpunkt ein“.\nAntworten: „6 cm, denn 12 cm ist der Durchmesser.“\nLesen den Merksatz und kleben oder legen Bild und Plan zusammen in die Mappe.\nNennen ihren Vorsatz.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "drei Beispielpaare aus der Klasse, Tafel"
+     }
+    ],
+    "kommentar": "Die hilfreichen Sätze sammeln, woran eine gute Anleitung hängt. Das Rätsel überträgt Radius und Durchmesser auf einen neuen Fall."
+   }
+  ],
+  "material": "Je Kind: Zirkel mit fester Mine, spitzer Bleistift, Lineal, Pappunterlage, 4 Blankoblätter A4, 1 Blatt Karopapier (5 mm), 2 Buntstifte\nHof: 6 Schnüre (je 80 cm, an einem Ende Schlaufe um die Kreide), 6 Stücke Straßenkreide. Bei Regen Packpapier und dicke Stifte in der Aula\nTafel: Sechserblüte auf A3 (Radius 8 cm, vorher gezeichnet), 7 Klebepunkte, Wortspeicher\nBasis (je 3 Kärtchen auf Karopapier, etwa 3-mal kopiert): Musterkarte A, B, C mit fertigem Bild und Kreuzen (siehe Notizen), dazu Satzstreifen\nErweitert: Durchmesserkarte „Dein größter Kreis hat den Durchmesser 10 cm. Zeichne darin zwei Kreise mit dem Durchmesser 5 cm, die sich in M berühren. Erfinde weiter.“\nErsatz: 3 Zirkel, Minen, Anspitzer",
+  "notizen": "Didaktischer Schwerpunkt\n– Ein Kreisbild ist planbar: Wer Mittelpunkte und Radien kennt, kann es nachbauen. Schönheit ist Anlass, Genauigkeit das Lernziel.\n– Das Geodreieck spielt heute keine Rolle.\nSechserblüte (vorher selbst zeichnen)\n– Kreis um M mit Radius 4 cm. Irgendwo auf der Linie P markieren und um P mit demselben Radius zeichnen.\n– Dieser Kreis schneidet den ersten zweimal. In einem Schnittpunkt einstechen, dann im gleichen Drehsinn weiter, insgesamt sechs Mittelpunkte auf dem Rand.\n– Es genügen die Bögen innerhalb des ersten Kreises. Ganze Kreise passen auch auf A4.\nMusterkarten (Radius immer 2 cm, das sind 4 Kästchen)\n– A Kette: drei Kreuze auf einer Linie, jeweils 4 Kästchen Abstand.\n– B Kleeblatt: vier Kreuze als Ecken eines Quadrats mit 4 Kästchen Seitenlänge.\n– C Stern: ein Kreuz in der Mitte, je eines 4 Kästchen oben, unten, links und rechts.\nSatzstreifen (Basis)\n– „Mache ein Kreuz in die Mitte und nenne es M.“\n– „Mache ein weiteres Kreuz ___ Kästchen ___ von M.“ (rechts, links, oben, unten)\n– „Stich in ___ ein und zeichne einen Kreis mit dem Radius ___ cm.“\nWortspeicher\n– der Mittelpunkt M, der Radius, der Durchmesser, der Schnittpunkt, die Kreislinie, einstechen\nBeispielanleitung zum Vorlesen\n– „1. Mache in der Blattmitte ein Kreuz und nenne es M. 2. Zeichne um M einen Kreis mit dem Radius 6 cm. 3. Ziehe eine waagerechte Linie durch M. 4. Zeichne um die beiden Schnittpunkte je einen Kreis mit dem Radius 3 cm.“\n– Bedingung für eigene Pläne: höchstens fünf Kreise, kein Radius größer als 8 cm.\nTafelbild\n– Jeder Kreis hat einen Mittelpunkt M. Vom Mittelpunkt zur Kreislinie ist es überall der Radius r. Der Durchmesser ist doppelt so lang wie der Radius.\nDifferenzierung\n– Basis: Musterkarte auf Karopapier, immer 2 cm Radius, Satzstreifen. Sie bauen ebenfalls nach einem Partnerplan.\n– Erweitert: Durchmesserkarte (Radien 5 cm und 2 cm 5 mm), Plan in eigenen Sätzen mit den Fachwörtern.\n– Paare möglichst ähnlich stark bilden, damit der Plan baubar bleibt.\nSicherheit\n– Zirkelspitze zeigt nach unten, Zirkel wird nie in der Hand getragen oder weitergeworfen, nach Gebrauch zuklappen und ins Etui.\n– Auf dem Hof eine Fläche ohne Verkehr wählen, Abstand zwischen den Gruppen.\nWenn die Zeit knapp wird\n– Den zweiten Schnurkreis nur eine Gruppe vorführen lassen. In der Tauschwerkstatt baut nur ein Kind je Paar nach, den zweiten Plan prüfen beide durch Lesen.",
+  "sachanalyse": "Kreis, Radius, Durchmesser\n– Jeder Kreis hat einen Mittelpunkt, der Abstand von dort zur Kreislinie heißt Radius [[mrdk 276]]\n– Der Durchmesser verläuft durch den Mittelpunkt und ist doppelt so lang wie der Radius [[mrdk 277]]\n– Ist der Durchmesser vorgegeben, wird er zuerst halbiert, denn am Zirkel stellt man den Radius ein [[mrdk 277]]\nUmgang mit dem Zirkel\n– Man zeichnet mit Unterlage, fasst den Zirkel oben am Griff, hält ihn leicht schräg und dreht locker aus dem Handgelenk [[mrdk 277]]\n– Ein typischer Fehler ist, an den Schenkeln statt an der Halterung zu drehen [[pkepkze]]\n– Auf Karopapier lässt sich der Radius gut einstellen [[pkepkze]]\n– Das weiße Blatt zwingt zum genauen Zeichnen und folgt am besten nach dem Zeichnen auf Rastern [[pkepkze]]\nKreisbilder planen und beschreiben\n– Bei Kreismustern findet man zuerst die Mittelpunkte, misst dann den Radius und zeichnet weiter [[mrdk 273–279]]\n– Eigene Muster lassen sich ausstellen, in Zeichenanleitungen beschreiben oder in einer Musterkartei sammeln [[mrdk 273–279]]\n– Zum Zeichnen braucht es Wissen, wie ein Objekt aufs Papier abgebildet wird und wie man die Zeichnung ausführt [[pkepkze]]\n– Kinder sollen Wörter wie Radius und Kreisbogen fachgerecht verwenden und Bögen mit dem Zirkel zeichnen [[pkcwzg]]",
+  "lernvoraussetzungen": "Die Kinder messen und zeichnen Strecken mit dem Lineal in cm und mm. Den Zirkel haben manche schon benutzt, Kreise gezielt nach Radius zu planen ist neu. Kurze Sätze in der Reihenfolge eines Vorgangs können sie schreiben.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Längen am Lineal in cm und mm genau ablesen",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "eine Anleitung Satz für Satz befolgen",
+     "kb": "methode",
+     "tz": [
+      3,
+      4
+     ]
+    },
+    {
+     "t": "Rückmeldung zum Text geben, ohne das Kind zu bewerten",
+     "kb": "selbst",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Der Zirkel wird an den Schenkeln gehalten und verstellt sich beim Drehen."
+    },
+    {
+     "t": "Die Zahl für den Durchmesser wird am Zirkel als Radius eingestellt."
+    },
+    {
+     "t": "In der eigenen Anleitung fehlt, wo eingestochen wird, weil man es selbst ja weiß."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Musterkarten und Satzstreifen für die Basis",
+     "art": "diff"
+    },
+    {
+     "t": "Durchmesserkarte für schnelle und starke Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Wortspeicher mit Skizze an der Tafel",
+     "art": "sprache"
+    },
+    {
+     "t": "Zirkel vorher prüfen: Gelenk fest, Mine spitz",
+     "art": "material"
+    },
+    {
+     "t": "Hofplatz oder Aula vorher klären",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann beim Schnurkreis auf dem Schulhof mit den Wörtern Mittelpunkt und Radius erklären, was beim Kreiszeichnen gleich bleiben muss.",
+   "Der Schüler kann mit dem Zirkel an der Sechserblüte genau Kreise mit gegebenem Radius um vorgegebene Mittelpunkte zeichnen.",
+   "Der Schüler kann für ein eigenes Kreisornament so genau, dass ein Partnerkind danach bauen kann, eine Zeichenanleitung in drei bis vier Schritten schreiben.",
+   "Der Schüler kann durch den Vergleich von Nachbau und Vorlage am Text der Anleitung klären, welcher Schritt ungenau war."
+  ]
+ },
+ "blaetter": []
+}

@@ -1,0 +1,431 @@
+{
+ "thema": "deutsch/kreatives-schreiben",
+ "titel": "Wenn Wörter Gestalt annehmen: Unsere Bildgedicht-Galerie",
+ "kurz": "Die Kinder erforschen, wie Größe, Lage und Abstand Wörter sprechen lassen, gestalten ein Bildgedicht und besuchen die Galerie.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Wörter und Texte mit Schrift kreativ zu Bildgedichten gestalten",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Schreiben",
+   "quelle": {
+    "id": "th10-d-8",
+    "t": "Wörter und Texte mit Schrift kreativ gestalten"
+   }
+  },
+  "grobziel2": "Mit Sprache spielerisch und experimentell umgehen und ihre Wirkung beschreiben",
+  "grobMeta2": {
+   "th": [
+    "sach"
+   ],
+   "kb": "Sprache und Sprachgebrauch untersuchen",
+   "quelle": {
+    "id": "th26-d-experimentieren",
+    "t": "mit Sprache spielerisch und experimentell umgehen"
+   }
+  },
+  "kinderziel": "Heute bauen wir Gedichte, die man sehen und lesen kann.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Erproben von Wortgestalten",
+     "mass": "zur Bedeutung passend",
+     "inhalt": "Größe, Lage oder Abstand von Buchstaben",
+     "op": "wählen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "bei Wörtern wie „riesig“ oder „fallen“ mit dem Mittelblatt zum Abschauen",
+     "erw": "bei Wörtern wie „zittern“ oder „weg“ mit zwei Mitteln zugleich"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "auf Zeichenkarton",
+     "mass": "mit erzählender Form",
+     "inhalt": "ein Bildgedicht",
+     "op": "gestalten"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "III",
+    "kb": "Schreiben",
+    "diff": {
+     "an": true,
+     "basis": "mit ein bis drei Wörtern in einer vorgezeichneten Umrissform",
+     "erw": "in selbst erfundener Form, bei der die Leserichtung zum Inhalt gehört"
+    },
+    "quelle": {
+     "id": "th10-d-8",
+     "t": "Wörter und Texte mit Schrift kreativ gestalten"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in zwei Probeskizzen",
+     "mass": "nach eigener Überlegung",
+     "inhalt": "die Anordnung für das Bild",
+     "op": "auswählen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "II",
+    "kb": "Schreiben",
+    "diff": {
+     "an": true,
+     "basis": "zwischen zwei Lagen der Wörter in derselben Umrissform",
+     "erw": "zwischen zwei selbst erdachten Formen mit einer Begründung"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Museumsgang",
+     "mass": "mit „Ich sehe … und lese …“",
+     "inhalt": "die Wirkung eines fremden Bildgedichts",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "mit den beiden Satzanfängen auf dem Klebezettel",
+     "erw": "mit Nennung des Mittels, das diese Wirkung macht"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Regen, zweimal geschrieben",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Schreibt „Regen“ in einer Zeile an die Tafel. Darunter dasselbe Wort, die Buchstaben schräg untereinander tropfend.\nFragt: „Lest beide. Was ist anders, obwohl die Buchstaben gleich sind?“\nSchreibt „leise“ winzig in eine Ecke, „LAUT“ groß in die Mitte und liest beide in passender Stimme.\nFragt: „Wer hat bestimmt, wie ich lese?“\nSagt: „Heute baut ihr Gedichte, die man sehen und lesen kann.“",
+    "kinder": "Lesen still, dann laut.\nSagen: „Beim zweiten sieht man den Regen fallen.“ „Man liest von oben nach unten.“\nLachen über die Stimme und lesen mit: leise, laut.\nAntworten: „Die Schrift hat es gesagt.“\nNennen erste Ideen: ein Berg, der spitz geschrieben ist.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel mit den Beispielen „Regen“, „leise“, „LAUT“"
+     }
+    ],
+    "kommentar": "Der Vergleich desselben Wortes zeigt, dass Anordnung und Größe Bedeutung tragen. Das ist der Kern der Stunde, schon im ersten Bild.",
+    "kommentarAp": "Die übertriebene Vorlesestimme schafft Freude und lockt auch zurückhaltende Kinder zum Mitlesen."
+   },
+   {
+    "phase": "Forschen: Wörter verkleiden",
+    "min": 14,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Erkunden",
+     "Lernspiel"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Gibt jedem Paar zwei verdeckte Wortzettel und ein Schmierblatt. „Schreibt das Wort so, dass es aussieht wie das, was es bedeutet. Verratet nichts.“\nNach 6 Minuten: „Tauscht mit den Nachbarn. Ratet das Wort mit verdeckter Vorlage.“\nSammelt an der Tafel: „Womit habt ihr das gemacht?“\nOrdnet die Antworten: Größe, Lage und Richtung, Abstand, Umriss.",
+    "kinder": "Ziehen zum Beispiel „fallen“ und „leise“.\nProbieren: Buchstaben stufen sich nach unten, ein Wort steht winzig in der Ecke.\nRaten: „Das ist „wachsen“, die Buchstaben werden größer.“\nNennen: „Ich habe es größer gemacht.“ „Ich habe Lücken gelassen.“\nHeften ein gelungenes Blatt zum passenden Mittel.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "24 Wortzettel und Mittelblatt (Text in den Notizen)"
+     },
+     {
+      "typ": "frei",
+      "name": "Schmierpapier, Bleistifte"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel mit den vier Mitteln"
+     }
+    ],
+    "kommentar": "Das Raten prüft, ob die Gestalt wirklich die Bedeutung mitträgt. Aus den Versuchen entstehen vier Mittel, die das Atelier nutzt.",
+    "kommentarAp": "Verdeckte Zettel machen das Ganze zum Rätsel. Zu zweit traut man sich mehr als allein.",
+    "auftrag": [
+     "11 Minuten probieren, 3 Minuten sammeln",
+     "Schreibt das Wort so, wie es sich anfühlt.",
+     "Zu zweit",
+     "Mittelblatt mit vier Beispielen",
+     "Beide Wörter sind geschrieben und eines ist geraten.",
+     "Die Nachbarn sagen, welches Wort sie sehen.",
+     "Verkleidet eure Wörter."
+    ]
+   },
+   {
+    "phase": "Ideen und zwei Entwürfe",
+    "min": 16,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Brainstorming",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Zeigt 6 Themenkarten: Regen, Wind, Schnecke, Nacht, Ball, Baum. „Wählt eine Karte oder etwas Eigenes.“\nSagt: „Sammelt sechs Wörter. Zeichnet dann zwei Entwürfe, die sich deutlich unterscheiden.“\nFragt beim Umhergehen: „Wohin wandert das Auge zuerst?“, „Welches Wort braucht Platz?“\nZeigt Basis-Kindern die Umrisskarten: „Wähle deine Form und lege zwei Lagen der Wörter.“",
+    "kinder": "Wählen, zum Beispiel „Schnecke“, und sammeln: langsam, Haus, Spur, kriecht, still, Fühler.\nSkizzieren: Spirale und Kriechspur.\nVergleichen und kreuzen einen Entwurf an: „Die Spirale, weil man beim Lesen so langsam wird.“\nBasis: wählen Umriss und ein bis drei Wörter, probieren zwei Lagen.\nWer früh fertig ist, ergänzt ein selbst erfundenes Wort.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Themenkarten und Umrisskarten (siehe Notizen)"
+     },
+     {
+      "typ": "frei",
+      "name": "Je Kind 2 Schmierblätter"
+     }
+    ],
+    "kommentar": "Zwei Entwürfe verhindern, dass die erste Idee einfach übernommen wird. Die Wahl wird begründet, das ist der eigentliche Lernschritt.",
+    "kommentarAp": "Eigene Themenwahl sichert Beteiligung; die Karten helfen Kindern ohne Idee, ohne sie festzulegen.",
+    "auftrag": [
+     "16 Minuten",
+     "Sammelt Wörter, skizziert zwei Anordnungen, wählt eine.",
+     "Allein, Flüstern mit dem Nachbarn erlaubt",
+     "Mittel an der Tafel, Umrisskarten",
+     "Zwei Skizzen liegen da, eine ist angekreuzt.",
+     "Zeige deinem Nachbarn: Sieht man, worum es geht?",
+     "Plane dein Bildgedicht."
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Wörter mit dem Körper",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Ruft nacheinander „riesig“, „winzig“, „fallen“, „wachsen“, „zittern“.\nSagt: „Zeigt das Wort mit dem Körper.“\nLässt am Ende ein Kind das Wort rufen.",
+    "kinder": "Strecken sich, machen sich klein, sinken, wachsen langsam, zittern.\nEin Kind ruft „allein“, alle suchen einen Platz mit Abstand.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Freier Platz neben den Tischen"
+     }
+    ],
+    "kommentar": "Der Körper zeigt Größe, Richtung und Abstand noch einmal. So werden die Mittel vor dem Atelier gefestigt.",
+    "kommentarAp": "Nach dem Sitzen löst Bewegung die Hand und den Kopf. Niemand muss etwas vorführen."
+   },
+   {
+    "phase": "Atelier: Das Bildgedicht entsteht",
+    "min": 22,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Lernwerkstatt",
+     "Schreiben"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Verteilt Zeichenkarton. „Erst mit dünnem Bleistift, dann mit Fineliner. Rechtschreibung klären wir später gemeinsam.“\nLässt leise Musik laufen und geht umher: „Liest du dein Bild in die Richtung, die du willst?“\nBietet starken Kindern die Auftragskarte „Leserichtung“ an.\nNach 18 Minuten: „Titel und Name auf die Rückseite.“\nSchnelle legen ihr Bild zur Seite und gestalten ein kleines Titelschild.",
+    "kinder": "Übertragen die angekreuzte Skizze auf den Karton.\nDrehen das Blatt beim Schreiben, lesen leise nach.\nBasis: setzen Wörter in die Umrissform, lesen sie dem Nachbarn vor.\nErweitert: bauen eine Treppe, die von unten nach oben gelesen wird, oder eine Spirale.\nSchreiben Titel und Namen auf die Rückseite.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Zeichenkarton A4, Bleistifte, schwarze Fineliner, Buntstifte"
+     },
+     {
+      "typ": "frei",
+      "name": "Auftragskarten „Leserichtung“"
+     },
+     {
+      "typ": "frei",
+      "name": "leise Instrumentalmusik"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die lange ungestörte Zeit gehört der Gestaltung. Rechtschreibung bleibt zunächst außen vor, damit der Einfall nicht abreißt.",
+    "kommentarAp": "Ruhige Musik und freie Arbeit geben jedem sein Tempo. Niemand wird mit anderen verglichen.",
+    "auftrag": [
+     "22 Minuten",
+     "Gestaltet euer Bildgedicht auf den Karton.",
+     "Allein",
+     "Mittel an der Tafel, deine Skizze",
+     "Bild fertig, Titel und Name hinten.",
+     "Halte das Bild auf Armlänge: Erkennt man die Form?",
+     "Schreibe und gestalte dein Gedicht."
+    ]
+   },
+   {
+    "phase": "Museumsgang",
+    "min": 15,
+    "soz": [
+     "kl"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Galeriegang",
+     "Schreiben"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Lässt jedes Bild mit zwei Klebezetteln auf dem eigenen Platz liegen.\nSagt: „Geht zwei Plätze im Uhrzeigersinn weiter. Schreibt: Ich sehe … Ich lese …“\nWechselt nach 4 Minuten noch zwei Plätze weiter.\nDann: „Zurück an deinen Platz. Lies, was da steht.“\nFragt: „Wer möchte vorlesen oder zeigen? Freiwillig.“",
+    "kinder": "Wandern schweigend.\nSchreiben zum Beispiel: „Ich sehe eine Schnecke. Ich lese: still.“\nSchreiben beim zweiten Bild dasselbe.\nLesen ihre Zettel.\nEinige zeigen ihr Bild, lesen es in ihrer Weise vor.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "48 Klebezettel"
+     },
+     {
+      "typ": "frei",
+      "name": "Die fertigen Bilder auf den Tischen"
+     }
+    ],
+    "kommentar": "Feste Wege sorgen dafür, dass jedes Bild gleich viele Rückmeldungen bekommt. Die Satzanfänge lenken auf Sehen und Lesen statt auf „schön“.",
+    "kommentarAp": "Vorlesen ist freiwillig, Noten gibt es nicht. So wird die Arbeit gewürdigt, ohne jemanden bloßzustellen.",
+    "auftrag": [
+     "12 Minuten",
+     "Seht euch zwei Bilder an und schreibt je einen Zettel.",
+     "Allein, leise",
+     "Satzanfänge an der Tafel",
+     "Zwei Zettel sind geschrieben, deine eigenen gelesen.",
+     "Jedes Bild hat zwei Zettel.",
+     "Erzählt, was das Bild mit dir macht."
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Fragt: „Welcher Zettel hat dich überrascht?“\nFragt: „Was würdest du an deiner Anordnung beim nächsten Mal ändern?“\nLässt mit dem Daumen zeigen: „Meine Schrift hat mitgesprochen.“\nSchreibt an die Tafel: „Wie ein Wort dasteht, erzählt mit.“\nKündigt an: Die Bilder hängen im Flur.",
+    "kinder": "Berichten: „Jemand hat ein Haus gesehen, ich wollte eine Schnecke.“\nÜberlegen: „Die Spur muss länger sein.“\nZeigen Daumen hoch, quer oder runter.\nSprechen den Merksatz nach.\nHelfen, die Ausstellung zu planen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel mit dem Merksatz"
+     }
+    ],
+    "kommentar": "Die Abweichung zwischen Absicht und Wirkung ist der wertvollste Lernmoment und wird offen besprochen. Für Rechtschreibung folgt später eine Überarbeitung.",
+    "kommentarAp": "Überraschungen dürfen ohne Verteidigung erzählt werden. Die Ausstellung gibt der Arbeit Öffentlichkeit."
+   }
+  ],
+  "material": "Tafel mit „Regen“ (Zeile und tropfend), „leise“, „LAUT“; vier Mittel: Größe, Lage und Richtung, Abstand, Umriss\n24 Wortzettel und 12 Mittelblätter (Texte in den Notizen), Schmierpapier, Bleistifte\n6 Themenkarten: Regen, Wind, Schnecke, Nacht, Ball, Baum\n8 Umrisskarten auf Zeichenkarton dünn vorgezeichnet: 2 Tropfen, 2 Baum, 2 Ball, 2 Berg (für Basis); 6 Auftragskarten „Leserichtung“ (für Erweitert)\nJe Kind: 2 Schmierblätter, 1 Zeichenkarton A4 (Basis: mit Umriss), schwarzer Fineliner, Buntstifte\n48 Klebezettel, leise Instrumentalmusik\nWerkzeug der App: Timer",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Anordnung, Größe und Weg der Wörter erzählen mit.\n– Ein Bildgedicht braucht keine Sätze und keinen Reim; ein Wort darf oft vorkommen.\n\nWortzettel (24, je Paar 2)\n– fallen, wachsen, leise, riesig, allein, Gedränge, hüpfen, Treppe, schief, Welle, zittern, weg\n– Jedes Wort zweimal schreiben; die beiden gleichen an weit auseinander sitzende Paare geben.\n– Basis-Paare bekommen: fallen, wachsen, leise, riesig. Starke Paare: zittern, weg, Gedränge, schief.\n\nMittelblatt (je Paar 1)\n– Größe: klein wachsend zu GROSS. Lage: Buchstaben, die schräg nach unten gehen. Abstand: ein Wort allein am Rand, viele eng. Umriss: Wörter entlang einer Kreislinie.\n\nThemenkarten, Beispielwörter zum Vorsagen\n– Regen: tropft, nass, Pfütze. Wind: pfeift, dreht, Blätter. Nacht: dunkel, still, Mond. Ball: springt, rollt, rund. Baum: Wurzel, Stamm, Krone.\n\nAuftragskarte „Leserichtung“\n– Baue dein Gedicht so, dass man es nicht nur von links nach rechts lesen kann, sondern so, wie dein Ding sich bewegt: hinauf, hinunter, im Kreis oder in einer Spirale.\n\nMuseumsgang\n– Plätze nummerieren. Runde 1: zwei Plätze weiter, Runde 2: nochmals zwei. So bekommt jedes Bild zwei Zettel.\n\nDifferenzierung\n– Basis: Umrisskarte, ein bis drei Wörter, Mittelblatt zum Abschauen. Sie wählen die Lage selbst.\n– Erweitert: eigene Form, Leserichtung gehört zum Inhalt, Begründung am Museumsgang.\n– Sprache: Wörter auf Themenkarten vormachen; Kinder dürfen auch in einer anderen Sprache ein Wort einbauen.\n\nWenn die Zeit knapp wird\n– Forschen auf ein Wort je Paar kürzen; im Atelier Farbe weglassen.\n– Museumsgang mit nur einer Runde, die zweite als Hausaufgabe an der Ausstellung.",
+  "sachanalyse": "Sprache als Material\n– Beim Schreiben dürfen Kinder kreativ sein und Sprache gestalten [[kmkdp22 13]]\n– Anstoß zum Schreiben können auch Bilder oder Musik geben, nicht nur Texte [[kmkdp22 15]]\nUmgang mit den Werken\n– Rechtschreibung und Grammatik treten beim kreativen Schreiben zunächst zurück [[wag14]]\n– Eine Benotung der Texte ist nicht vorgesehen [[wag14]]\n– Die Würdigung geschieht durch eine passende Art der Präsentation [[wag14]]\n– Vorlesen darf niemand verlangen: Die Kinder entscheiden selbst [[wag14]]",
+  "lernvoraussetzungen": "Die Kinder schreiben Wörter lesbar und kennen Wortarten aus eigenen Texten. Sie haben schon kurze Gedichte gelesen oder geschrieben. Rückmeldungen mit Satzanfängen und das leise Arbeiten im Atelier sind vertraut.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Wörter lesbar schreiben und in Größe variieren",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "zu einem Thema passende Wörter finden",
+     "kb": "sach",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "eine Rückmeldung in ganzen Sätzen geben",
+     "kb": "selbst",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Ein Gedicht muss sich reimen und in Zeilen stehen."
+    },
+    {
+     "t": "Die Form wird als Verzierung um den Text verstanden statt als Teil der Aussage."
+    },
+    {
+     "t": "Kinder greifen zur Zeichnung und vergessen die Wörter."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Umrisskarten mit wenigen Wörtern für die Basis",
+     "art": "diff"
+    },
+    {
+     "t": "Auftragskarte „Leserichtung“ für Erweitert",
+     "art": "diff"
+    },
+    {
+     "t": "Themenkarten mit vorgemachten Beispielwörtern",
+     "art": "sprache"
+    },
+    {
+     "t": "Karton, Fineliner und Umrisse vorbereiten",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können beim Erproben von Wortgestalten zur Bedeutung passend Größe, Lage oder Abstand von Buchstaben wählen.",
+   "Die Schülerinnen und Schüler können auf Zeichenkarton mit erzählender Form ein Bildgedicht gestalten.",
+   "Die Schülerinnen und Schüler können in zwei Probeskizzen nach eigener Überlegung die Anordnung für das Bild auswählen.",
+   "Die Schülerinnen und Schüler können beim Museumsgang mit „Ich sehe … und lese …“ die Wirkung eines fremden Bildgedichts beschreiben."
+  ]
+ },
+ "blaetter": []
+}

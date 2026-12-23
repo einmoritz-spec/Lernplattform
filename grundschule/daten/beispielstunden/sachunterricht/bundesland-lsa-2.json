@@ -1,0 +1,290 @@
+{
+ "thema": "sachunterricht/bundesland-lsa",
+ "titel": "Eingefroren in der Zeit: Vier Standbilder von damals bis 1990",
+ "kurz": "Die Kinder stellen vier Ereignisse aus der Geschichte Sachsen-Anhalts als Standbilder dar und bauen daraus eine lebendige Zeitleiste mit Spuren von heute.",
+ "klasse": "4",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Eine historische Entwicklung in Sachsen-Anhalt an vier Ereignissen zurückverfolgen und darstellen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "lsa-s34-region",
+    "t": "eine historische Entwicklung in der Region zurückverfolgen und darstellen (z. B. die Geschichte meiner Schule oder des Wohnortes)"
+   }
+  },
+  "kinderziel": "Heute werden wir selbst zu einer Zeitleiste und zeigen, was früher in unserem Land geschah.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Hilfe der Erzählkarte in der Gruppe",
+     "mass": "verständlich",
+     "inhalt": "ein Ereignis aus der Geschichte Sachsen-Anhalts als Standbild",
+     "op": "darstellen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit einer Figur und deren Satz von der Karte",
+     "erw": "als Erzählkind mit drei eigenen Sätzen: wann, was und welche Spur"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an der Zeitschnur anhand der Jahreszahlen",
+     "mass": "richtig",
+     "inhalt": "vier Ereignisse",
+     "op": "ordnen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Jahresschild der eigenen Gruppe: früher oder später als das Nachbarschild",
+     "erw": "mit der Rechenkarte: Abstände berechnen und den Platz in Metern abmessen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Ende der Stunde",
+     "mass": "in einem Satz mit „weil“",
+     "inhalt": "eine Spur auswählen und die Wahl",
+     "op": "begründen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Ich möchte … sehen, weil …“",
+     "erw": "mit dem Ereignis, seiner Zeit und dem Ort im Satz"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Zeigt ein Foto der Himmelsscheibe von Nebra (oder die Tafelskizze aus den Notizen) und wartet.\nFragt: „Was seht ihr? Wer hat so etwas gemacht, und wie lange ist das her?“\nSchreibt die Schätzungen an und löst auf: „Rund 3 600 Jahre. Gefunden hat man sie bei Nebra, heute liegt sie im Museum in Halle.“\nSpannt die Zeitschnur, hängt „heute“ an ein Ende und sagt: „Am Schluss steht ihr selbst hier als Geschichte.“",
+    "kinder": "Betrachten das Bild.\nBeschreiben, zum Beispiel „Ein Mond, ein runder Kreis, viele Punkte“, und schätzen: „100 Jahre“, „1 000 Jahre“.\nVergleichen ihre Schätzung mit der Zahl.\nSehen die Schnur und vermuten, wo die Scheibe hängen muss.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Foto der Himmelsscheibe aus einem Buch oder die Tafelskizze"
+     },
+     {
+      "typ": "frei",
+      "name": "Zeitschnur (8 m) mit Schild „heute“"
+     }
+    ],
+    "kommentar": "Die große Zahl überrascht und wirft die Frage nach dem Früher und Später auf. Die Schnur ist von Anfang an da, damit die Standbilder einen Platz in der Zeit bekommen."
+   },
+   {
+    "phase": "Erarbeitung der Standbilder",
+    "min": 13,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Textarbeit",
+     "Rollenspiel"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Teilt vier Gruppen zu sechs Kindern ein: ein Erzählkind, ein Zeitkind, vier Figuren.\nZeigt das Standbild einmal selbst vor: „Auf mein Klatschen stehe ich still wie ein Foto. Tippe ich dich an, taust du auf und sagst deinen Satz.“\nVerteilt Erzählkarten, Figurenkarten, Jahresschilder, Spurschilder und den Zeitkindern die Rechenkarte.\nFragt an den Tischen: „Woran sieht man, wer du bist? Welche Spur gibt es heute noch?“\nRuft nach 9 Minuten: „Probefoto!“",
+    "kinder": "Lesen die Erzählkarte: Das Erzählkind liest laut vor, alle hören zu.\nSehen dem Vormachen zu.\nVerteilen die Figurenkarten, üben Haltung und Satz. Das Zeitkind rechnet, wie lange das Ereignis her ist.\nAntworten etwa: „Ich halte die Krone.“ „Man kann in den Magdeburger Dom gehen.“\nStellen das Standbild zur Probe. Wer fertig ist, überlegt eine Frage, die seine Figur an uns heute hätte.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe Erzählkarte, vier Figurenkarten, Jahresschild, Spurschild, Rechenkarte"
+     }
+    ],
+    "kommentar": "Jedes Kind übernimmt eine Aufgabe, die ohne die anderen nicht vollständig ist. Die Figurensätze entlasten beim Lesen, das Rechnen gibt starken Kindern eine eigene Frage.",
+    "auftrag": [
+     "9 Minuten üben, dann Probefoto",
+     "Lest die Karte, verteilt die Rollen und baut ein Standbild.",
+     "Sechsergruppe",
+     "Erzählkarte und Figurenkarten",
+     "Fertig, wenn alle still stehen können und jeder seinen Satz weiß.",
+     "Ein Kind tippt jeden einmal an.",
+     "Standbild"
+    ]
+   },
+   {
+    "phase": "Lebendige Zeitleiste",
+    "min": 13,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Bittet die Zeitkinder: „Wo an der Schnur steht eure Gruppe? Ein Meter sind 500 Jahre.“\nLässt die Klasse zuerst die Reihenfolge festlegen, dann messen die Zeitkinder mit dem Maßband.\nStartet beim ältesten Bild: Klatschen, alle frieren ein. Fragt das Publikum: „Was könnte hier geschehen?“\nTippt die Figuren an, dann spricht das Erzählkind. Danach hängt die Gruppe ihr Spurschild auf die Tafelkarte.\nFragt nach dem vierten Bild: „Wo ist die Lücke am größten? Wer steht fast bei uns?“",
+    "kinder": "Vergleichen die Jahresschilder: „Vor 3 600 Jahren ist früher als 962.“\nDie Zeitkinder messen von „heute“ aus, die Gruppen stellen sich abwechselnd links und rechts der Schnur auf.\nRaten beim stillen Bild.\nSagen ihre Sätze, hängen das Schild an Halle, Magdeburg oder Wittenberg.\nAntworten: „Zwischen der Scheibe und Otto, etwa 2 500 Jahre.“ „1990 ist fast heute.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Zeitschnur, Maßband, Tafelkarte mit vier Orten"
+     }
+    ],
+    "kommentar": "Die Abstände werden mit dem Körper erlebt. So wird sichtbar, dass die Reihenfolge allein nichts darüber sagt, wie viel Zeit dazwischenliegt. Das Raten vor dem Auftauen hält das Publikum aktiv."
+   },
+   {
+    "phase": "Sicherung",
+    "min": 5,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Hefteintrag",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Zeigt das Tafelbild: eine Linie mit vier Strichen und „heute“.\nSagt: „Schreibt die vier Jahreszeiten in die richtige Reihenfolge, je ein Stichwort und den Ort der Spur dazu.“\nGeht herum und hilft mit der Schnur als Vorbild.",
+    "kinder": "Zeichnen die Linie ins Heft.\nSchreiben: vor rund 3 600 Jahren Himmelsscheibe (Halle), 962 Kaiser Otto I. (Magdeburg), 1517 Luthers Thesen (Wittenberg), 1990 Land wieder da (Magdeburg).\nVergleichen mit dem Nachbarkind.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafelbild, Hefte"
+     }
+    ],
+    "kommentar": "Das Erlebte wird in eine knappe eigene Zeitleiste übertragen, die auch ohne die Schnur lesbar bleibt.",
+    "auftrag": [
+     "5 Minuten",
+     "Zeichne eine Zeitleiste mit vier Ereignissen.",
+     "Allein",
+     "Tafelbild und Spurschilder",
+     "Fertig, wenn vier Ereignisse mit Ort dastehen.",
+     "Vergleiche die Reihenfolge mit dem Nachbarkind.",
+     "Zeitleiste im Heft"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Think-Pair-Share",
+     "Blitzlicht"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Legt in vier Ecken Schilder: Himmelsscheibe (Halle), Dom (Magdeburg), Lutherstadt Wittenberg, Landtag (Magdeburg).\nFragt: „Welche Spur würdest du dir ansehen, und warum?“ Gibt 1 Minute zum Überlegen und Erzählen zu zweit.\nLässt alle in ihre Ecke gehen und hört aus jeder Ecke zwei Begründungen.\nFragt: „Unsere Klasse in 500 Jahren: Welche Spur sollte man von uns noch finden?“",
+    "kinder": "Überlegen allein, sprechen mit dem Nachbarkind.\nGehen in eine Ecke.\nBegründen, zum Beispiel: „Ich möchte die Scheibe sehen, weil sie so alt ist.“\nNennen Ideen: „Ein Foto“, „Unser Plakat“, und sagen, was man daraus über uns erfahren könnte.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "vier Eckenschilder"
+     }
+    ],
+    "kommentar": "Die Kinder verbinden Vergangenheit mit einem Ort, den es heute gibt, und mit sich selbst. Die Begründung zeigt, ob Ereignis und Spur zusammengehören."
+   }
+  ],
+  "material": "Zeitschnur oder Seil, 8 m; Schild „heute“; Maßband\nJe Gruppe (4): 1 Erzählkarte, 4 Figurenkarten, 1 Jahresschild (A4), 1 Spurschild (A6 mit Name des Ereignisses), 1 Rechenkarte (Wortlaut in den Notizen)\nPappkrone, Blatt Papier, gelb-schwarzes Tuch oder Papier, runder Pappteller als Scheibe\nTafelkarte: Umriss Sachsen-Anhalt mit Punkten für Magdeburg (in der Mitte, etwas nördlich), Wittenberg (östlich davon), Halle (im Süden), Eisleben (westlich von Halle)\nFoto der Himmelsscheibe (Buch oder Museumsseite) oder Tafelskizze\nVier Eckenschilder, Hefte, Klebestreifen\nBasis hält eine Figurenkarte mit Haltung und Satz; Erweitert hält als Erzählkind die Erzählkarte oder als Zeitkind die Rechenkarte.",
+  "notizen": "Didaktischer Schwerpunkt\n– Reihenfolge und Abstand in der Zeit, an Spuren von heute festgemacht. Die Lage der Orte ist hier nur Nebensache.\n– Die Figurensätze sind gespielt. Sagen: „So stellen wir es uns vor. Sicher wissen wir nur, was auf der Erzählkarte steht.“\n– Otto und Luther lebten nicht zur gleichen Zeit: die Schnur nach jedem Bild noch einmal zeigen.\nErzählkarten (Überschrift auf dem Jahresschild)\n– Himmelsscheibe, „vor rund 3 600 Jahren“: „Menschen machten eine Scheibe, auf der man Sonne, Mond und Sterne sieht. Sie zeigt das älteste bekannte konkrete Bild vom Himmel. Spur heute: im Landesmuseum in Halle.“\n– Otto I., „962“: „Otto I. ließ sich im Jahr 962 zum Kaiser krönen. 968 gründete er das Erzbistum Magdeburg. 973 starb er. Spur heute: Er liegt im Magdeburger Dom begraben.“\n– Martin Luther, „1517“: „Am 31. Oktober 1517 veröffentlichte Luther in Wittenberg 95 Thesen, das sind Sätze, über die man streiten kann. Damit begann die Reformation, eine große Erneuerung der Kirche. Spur heute: Gedenkstätten in Wittenberg und in Eisleben, wo Luther geboren wurde und starb.“\n– Land wieder da, „1990“: „Zur Zeit der DDR war das Land in die Bezirke Magdeburg und Halle geteilt. Seit 1990 gibt es Sachsen-Anhalt wieder. Spur heute: Der Landtag in Magdeburg.“\nFigurenkarten (vier je Gruppe, Haltung und Satz)\n– Scheibe: Mensch zeigt nach oben „Seht den Himmel!“; Mensch hält die Scheibe „Hier halte ich ihn fest.“; Sonne „Ich bin die Sonne.“; Mond „Ich bin der Mond.“\n– Otto: Otto mit Krone „Ich bin jetzt Kaiser.“; Papst krönt ihn „Hier ist die Krone.“; zwei Kinder als Bogen des Doms „Hier liegt Otto begraben.“ und „Komm uns besuchen.“\n– Luther: Luther mit Blatt „Ich habe 95 Thesen.“; Leserin „Was steht da?“; Zustimmender „Er hat recht!“; Zweifler „Das gibt Streit!“\n– 1990: zwei Kinder halten die gelb-schwarze Fahne „Sachsen-Anhalt ist wieder da.“ und „Gelb und schwarz.“; Bürgerin „Magdeburg und Halle gehören zu einem Land.“; Abgeordneter „Wir beraten im Landtag.“\nRechenkarte für das Zeitkind (Stand 2026)\n– „Wie viele Jahre ist euer Ereignis her? Wie weit von ‚heute‘ steht ihr? 1 m sind 500 Jahre.“ Scheibe: 3 600 Jahre, 7 m 20 cm. Otto: 2026 − 962 = 1 064, etwa 2 m. Luther: 2026 − 1517 = 509, etwa 1 m. 1990: 36 Jahre, etwa 7 cm.\n– Zusatz: „Wie viele Jahre liegen zum nächstälteren Bild?“ 1517 − 962 = 555; 1990 − 1517 = 473; zwischen Scheibe und Otto rund 2 500.\nTafelskizze Himmelsscheibe (nur eine Skizze)\n– dunkler großer Kreis, darauf ein heller Vollkreis, eine Sichel und viele Punkte\nDifferenzierung\n– Basis: eine Figur mit einem Satz. Erweitert: Erzählkind (freies Erzählen) oder Zeitkind (Rechnen und Messen).\n– Fehlt ein Kind, entfällt eine Figur. Wer nicht spielen mag, darf Fotograf sein und antippen.\nWenn die Zeit knapp wird\n– Die Schnur vorab mit den vier Plätzen markieren. Im Heft nur Zahlen und Stichwörter schreiben.",
+  "sachanalyse": "Sehr alte Zeit und Mittelalter\n– Die Himmelsscheibe von Nebra ist rund 3 600 Jahre alt und zeigt die älteste bekannte konkrete Darstellung des Himmels [[lmhim]]\n– Sie liegt im Landesmuseum in Halle [[lmhim]]\n– Otto I. ließ sich 962 zum Kaiser krönen und gründete 968 das Erzbistum Magdeburg [[lsagesch]]\n– Nach seinem Tod 973 wurde er im Magdeburger Dom beigesetzt [[lsagesch]]\n– Die Straße der Romanik folgt auf rund 1200 km den Spuren der ottonischen Kaiser [[lsarom]]\nReformation\n– Luther veröffentlichte am 31. Oktober 1517 in Wittenberg 95 Thesen und gab damit den Anstoß zur Reformation [[lsagesch]]\n– Er wurde in Eisleben geboren und starb dort [[lsawill 30]]\n– Auch Magdeburg war ein Zentrum der Reformation [[lsawill 28]]\nDas Land in neuerer Zeit\n– Ab 1952 war das Gebiet in die Bezirke Magdeburg und Halle geteilt, seit 1990 gibt es Sachsen-Anhalt wieder [[ltlsaw]]\n– Das Wappen zeigt den preußischen Adler und den Bären von Anhalt [[ltlsaw]]\n– Die Landesflagge ist gelb-schwarz mit dem Wappen in der Mitte [[lsahoh]]\n– Der Landtag sitzt in Magdeburg [[ltlsav]]",
+  "lernvoraussetzungen": "Die Kinder kennen Jahreszahlen und können Zahlen bis 10 000 vergleichen. Orte wie Magdeburg oder Halle sind vielen bekannt, die Ereignisse meist nicht. Kurze Sätze vor der Klasse zu sprechen und in Gruppen zu arbeiten, ist eingeübt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Jahreszahlen der Größe nach vergleichen",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "einen kurzen Text in der Gruppe lesen und das Wichtige weitergeben",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "vor anderen still stehen und deutlich einen Satz sprechen",
+     "kb": "selbst",
+     "tz": [
+      1,
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Alles, was lange her ist, liegt für die Kinder etwa gleich weit zurück."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Figurenkarten mit kurzem Satz für Kinder, die wenig lesen",
+     "art": "diff"
+    },
+    {
+     "t": "Zeitkind und Erzählkind als anspruchsvolle Rollen",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter Kaiser, Thesen, Reformation, Landtag an der Tafel erklären",
+     "art": "sprache"
+    },
+    {
+     "t": "Platz im Raum für die 8 m lange Schnur vorher freiräumen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann mit Hilfe der Erzählkarte in der Gruppe verständlich ein Ereignis aus der Geschichte Sachsen-Anhalts als Standbild darstellen.",
+   "Der Schüler kann an der Zeitschnur anhand der Jahreszahlen richtig vier Ereignisse ordnen.",
+   "Der Schüler kann am Ende der Stunde in einem Satz mit „weil“ eine Spur auswählen und die Wahl begründen."
+  ]
+ },
+ "blaetter": []
+}

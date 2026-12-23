@@ -32,7 +32,7 @@ const prKurz = r => { const id = r.k.id, m = r.k.titel.split(" · ");
   return "PR"; };
 const prTitel = r => /-(tb|dah)\d$/.test(r.k.id) ? r.k.titel.split(" · ").slice(1).join(" · ") : /^pr-(mob|ne|ges|med)$/.test(r.k.id) ? r.kurz + ": " + r.k.titel : r.k.titel;
 const ABSCHNITT_REIHE = ["sachinfo", "steckbriefe", "lexikon", "fehler", "bilder", "beispiel", "werkzeug", "aufgaben", "versuche", "exkursion", "rezepte", "ideen", "zeitschriften", "spiele", "differenzierung", "wortschatz", "medien", "lehrplan", "perspektivrahmen", "bildungsstandards", "ziele"];
-const ABSCHNITT_NAME = { sachinfo: "Sachinfo", steckbriefe: "Steckbriefe", lexikon: "Pflanzenlexikon", fehler: "Typische Fehler", kinder: "Für Kinder", bilder: "Bilder", beispiel: "Beispielstunde", werkzeug: "Ausprobieren",
+const ABSCHNITT_NAME = { sachinfo: "Sachinfo", steckbriefe: "Steckbriefe", lexikon: "Pflanzenlexikon", fehler: "Typische Fehler", kinder: "Für Kinder", bilder: "Bilder", beispiel: "Beispielstunden", werkzeug: "Ausprobieren",
   aufgaben: "Aufgaben", versuche: "Versuche", exkursion: "Exkursion", rezepte: "Rezepte", ideen: "Unterrichtsideen", spiele: "Spiele und Methoden", differenzierung: "Differenzierung", wortschatz: "Wortschatz", medien: "Bücher und Medien", zeitschriften: "Aus Zeitschriften", lehrplan: "Lehrplan", perspektivrahmen: "Perspektivrahmen", bildungsstandards: "Bildungsstandards", ziele: "Ziele und Vorgaben", quellen: "Quellen" };
 /* Themenseite: Reiter nach Planungsschritt – jeder Abschnitt gehört zu genau einem Reiter */
 const THEMA_REITER = [

@@ -1,9 +1,9 @@
 # Beispielstunden
 
-Zu jedem Thema gibt es eine fertig geplante Stunde (45 oder 90 Minuten), die sich ansehen und mit einem Klick in die Stundenplanung übernehmen lässt.
+Zu jedem Thema gibt es zwei fertig geplante Stunden (45 oder 90 Minuten), die sich ansehen und mit einem Klick in die Stundenplanung übernehmen lässt.
 
 ## Wo sie zu finden sind
-- Themenseite, Reiter „Unterricht“, erster Abschnitt „Beispielstunde“
+- Themenseite, Reiter „Unterricht“, erster Abschnitt „Beispielstunden“
 - Stundenplanung, Knopf „Beispielstunden“: alle Stunden mit Suche und Filtern nach Fach, Klasse und Dauer (`#/gestalten/planung/beispiele`)
 - Stundenplanung, freier Platz im Stundenplan → „Beispielstunde“: die gewählte Stunde landet genau auf diesem Platz
 - leere Stunde, sobald ein Thema gewählt ist: Hinweis mit „Übernehmen“
@@ -12,9 +12,19 @@ Zu jedem Thema gibt es eine fertig geplante Stunde (45 oder 90 Minuten), die sic
 Übernehmen legt immer eine eigene Kopie an. Die Arbeitsblätter liegen danach unter „Meine Blätter“ in einem Ordner mit dem Namen der Stunde.
 
 ## Dateien
-- `daten/beispielstunden/<fach>/<id>.json` je Thema eine Stunde, `daten/beispielstunden.json` das Verzeichnis (erzeugt)
+- `daten/beispielstunden/<fach>/<id>.json` je Thema die erste Stunde, `<id>-2.json` die zweite, `daten/beispielstunden.json` das Verzeichnis (erzeugt)
 - `js/planung-beispiele.js`, `css/planung-beispiele.css` Übersicht, Ansicht, Übernehmen
 - `tools/beispielstunden/werkzeug.js` Mappen, Prüfung, Verzeichnis (Aufruf steht oben in der Datei, vorher Server starten)
+
+## Zweite Stunde je Thema (`<id>-2.json`)
+Alle Regeln unten gelten auch hier. Dazu kommt:
+- `thema` bleibt `<fach>/<id>` ohne „-2“, geprüft wird mit `werkzeug.js pruefen <fach>/<id>-2`.
+- **Anderer Kern:** ein anderer Teilbereich, eine andere Leitfrage oder die nächste Stufe (anwenden, übertragen, begründen, gestalten). Nie dieselbe Aufgabe mit anderen Zahlen.
+- **Anderer Weg:** anderer Einstieg, andere Arbeitsform, anderes Produkt. Die Sachanalyse stützt sich auf andere Aussagen der Mappe, höchstens zwei gleiche.
+- **Arbeitsblätter sind freiwillig.** Ohne Blatt bleibt `blaetter` eine leere Liste. Dann steht alles, was eine Vertretung braucht, wörtlich in der Planung: Karten- und Satztexte, Aufgaben, Zahlen, Spielregeln, Rollen, Tafelbild. Karten, die die Kinder in die Hand bekommen, beschreibt `material` vollständig (Anzahl, Aufschrift).
+- Die Differenzierung kommt aus der Sache: verschiedene Zugänge, Rollen, Materialstufen, Hilfen. Ohne Blatt steht unter `material`, was Basis und Erweitert in der Hand haben.
+- Eigene kurze Texte (Geschichte, Meldung, Brief) stehen vollständig in den Notizen unter „Text zum Vorlesen“ oder „Karten“.
+- Was die Kinder am Ende behalten, wird gesichert: Heft, Plakat, Tafelbild oder gebautes Ergebnis mit einem Satz dazu.
 
 ## Ablauf für eine Stunde
 1. Mappe des Themas lesen (`werkzeug.js mappen <Ordner> <thema>`): Sachinfo mit Quellenmarken, Vorstellungen, Ideen, Lehrplan, Vorschläge der App. Musterstunde: `daten/beispielstunden/sachunterricht/luft.json`.
@@ -48,7 +58,7 @@ Alle Felder wie in der Musterstunde. `plan.ziele` erzeugt das Prüfwerkzeug aus 
 - `lernvoraussetzungen`: allgemein, keine Klasse, keine Kindernamen. `lv.vw` mindestens 2 Voraussetzungen mit `tz` und `kb` (sach, methode, selbst), `lv.vst` erwartete Vorstellungen (`b`: [Kennung, Seiten] nur, wenn die Mappe sie so belegt), `lv.kons` mindestens 2 mit `art` „diff“, dazu sprache, material, methode, orga.
 
 ## Arbeitsblätter
-- 1 bis 3 Blätter, jedes auf höchstens 2 Seiten, besser einer. Sie passen genau zu den Phasen und Teilzielen und werden in den Tätigkeiten benannt.
+- 1 bis 3 Blätter (in der zweiten Stunde auch keines), jedes auf höchstens 2 Seiten, besser einer. Sie passen genau zu den Phasen und Teilzielen und werden in den Tätigkeiten benannt.
 - Differenzierung sichtbar im Material: Aufgaben mit `niveau` 1 bis 3 (Sterne), wo der Baustein das kann, oder zwei Blätter (Basis, Erweitert).
 - Passende Fachbausteine statt Fließtext, zuerst die Vorschläge der Mappe ansehen. Felder und Werte stehen in `bausteine.md`. Inhalte immer selbst eintragen, nie die Voreinstellung stehen lassen.
 - `s` mindestens `titel`. Klasse 1/2: `groesse` 15 bis 16. Klasse 3/4: `groesse` 13 bis 14 und `lin` „3“ oder „4“; in Mathe zum Rechnen „k5“ oder „k7“. Keine Texte, die Kinder der Klasse nicht lesen können.

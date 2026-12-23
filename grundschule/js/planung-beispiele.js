@@ -1,4 +1,5 @@
-/* Beispielstunden: zu jedem Thema eine fertig geplante Stunde (daten/beispielstunden/<fach>/<id>.json, Verzeichnis daten/beispielstunden.json).
+/* Beispielstunden: zu jedem Thema fertig geplante Stunden (daten/beispielstunden/<fach>/<id>.json, die zweite <id>-2.json, Verzeichnis daten/beispielstunden.json).
+   Kennung einer Stunde = Pfad ohne Endung („mathe/geld“, „mathe/geld-2“); b.thema ist immer das Thema.
    Fundorte: Themenseite (Reiter „Unterricht“), Stundenplanung (Knopf „Beispielstunden“, Fenster „Neue Stunde“, leere Stunde mit Thema), Suche.
    Übernehmen legt immer eine eigene Kopie an: neue Kennungen, die Arbeitsblätter landen unter „Meine Blätter“ in einem Ordner mit dem Namen der Stunde.
    Quellen stehen in den Texten als [[kennung Seiten]] und werden beim Übernehmen zu Kurzbelegen in der gewählten Zitierweise;
@@ -10,8 +11,8 @@
   let IDX = null;
   const verzeichnis = () => IDX ||= lade("daten/beispielstunden.json").catch(() => { IDX = null; return []; });
   const HOL = new Map();
-  const holen = thema => { if (!HOL.has(thema)) HOL.set(thema, lade(`daten/beispielstunden/${thema}.json`).catch(e => { HOL.delete(thema); throw e; })); return HOL.get(thema); };
-  const eintrag = async thema => (await verzeichnis()).find(x => x.thema === thema) || null;
+  const holen = id => { if (!HOL.has(id)) HOL.set(id, lade(`daten/beispielstunden/${id}.json`).then(b => ({ ...b, id })).catch(e => { HOL.delete(id); throw e; })); return HOL.get(id); };
+  const eintraege = async thema => (await verzeichnis()).filter(x => x.thema === thema);
   const ladeSkript = src => new Promise((ok, f) => { const s = document.createElement("script"); s.src = src; s.onload = ok; s.onerror = f; document.head.append(s); });
   const FARBEN = { einstieg: "#e0a400", erarbeitung: "#2d6cdf", sicherung: "#23935a", uebung: "#7a55c7", reflexion: "#c2567a", bewegung: "#d9772b", sonst: "#8a93a0" };
 
@@ -37,11 +38,11 @@
     await ABSpeicher.init(); const vorher = ABSpeicher.aktuell()?.id;
     for (const x of b.blaetter) {
       const inhalt = JSON.stringify([x.s, x.bs]);
-      const da = ABSpeicher.liste().find(d => d.bsp === b.thema + "|" + x.id && d.bspInhalt === inhalt && JSON.stringify([ohneOrdner(d.s), ohneId(d.bs)]) === JSON.stringify([{ ...ABSpeicher.leer().s, ...x.s }, x.bs]));
+      const da = ABSpeicher.liste().find(d => d.bsp === b.id + "|" + x.id && d.bspInhalt === inhalt && JSON.stringify([ohneOrdner(d.s), ohneId(d.bs)]) === JSON.stringify([{ ...ABSpeicher.leer().s, ...x.s }, x.bs]));
       if (da) { map.set(x.id, da); continue; }
       const d = ABSpeicher.leer(x.name);
       Object.assign(d.s, structuredClone(x.s || {}), { ordner: titel });
-      d.bs = structuredClone(x.bs).map(y => ({ ...y, id: L().uid() })); d.bsp = b.thema + "|" + x.id; d.bspInhalt = inhalt;
+      d.bs = structuredClone(x.bs).map(y => ({ ...y, id: L().uid() })); d.bsp = b.id + "|" + x.id; d.bspInhalt = inhalt;
       map.set(x.id, await ABSpeicher.neu(d));
     }
     if (vorher) ABSpeicher.setze(vorher);
@@ -61,7 +62,7 @@
       phasen: pl.phasen.map(x => ({ ...window.PlanungVerlauf.neuePhase(x.phase, x.min), lehrer: t(x.lehrer), kinder: t(x.kinder), soz: [...(x.soz || [])], ort: x.ort || "", methoden: [...(x.methoden || [])],
         medien: (x.medien || []).map(m => m.typ === "blatt" ? { typ: "blatt", ref: blatt.get(m.ref)?.id || "", name: b.blaetter.find(y => y.id === m.ref)?.name || m.name } : { typ: m.typ, ref: m.ref || "", name: m.name }),
         kommentar: t(x.kommentar), kommentarAp: t(x.kommentarAp), tz: tz(x.tz), auftrag: [...(x.auftrag || [])] })),
-      vorlage: "beispiel", material: pl.material || "", notizen: t(pl.notizen), sachanalyse: t(pl.sachanalyse), lernvoraussetzungen: t(pl.lernvoraussetzungen), bsp: b.thema,
+      vorlage: "beispiel", material: pl.material || "", notizen: t(pl.notizen), sachanalyse: t(pl.sachanalyse), lernvoraussetzungen: t(pl.lernvoraussetzungen), bsp: b.id || b.thema,
     };
     if (pl.grobziel2) { p.grobziel2 = pl.grobziel2; p.grobMeta2 = structuredClone(pl.grobMeta2 || {}); }
     if (pl.amk?.length) p.amk = [...pl.amk];
@@ -80,8 +81,8 @@
   /* Platz im Stundenplan, für den gerade eine Beispielstunde gesucht wird: { k, slot } */
   let ZIEL = null;
   /* in: leere Stunde füllen; sonst neue Stunde (im gemerkten Platz oder ohne Termin) */
-  async function uebernehmen(thema, o = {}) {
-    const b = await holen(thema), map = await blaetterAnlegen(b, b.titel), neu = await inhalt(b, map), { P, speichern } = L();
+  async function uebernehmen(id, o = {}) {
+    const b = await holen(id), map = await blaetterAnlegen(b, b.titel), neu = await inhalt(b, map), { P, speichern } = L();
     let p = o.in;
     if (p) { const { klasse, ...rest } = neu; Object.assign(p, rest); if (!p.klasse) p.klasse = klasse; delete p.sachTeile; p.geaendert = Date.now(); }
     else {
@@ -110,19 +111,19 @@
   }
 
   /* ---------- Darstellung ---------- */
-  const zeitband = ph => { const g = ph.reduce((a, x) => a + x[1], 0) || 1; return `<span class="pb-band" aria-hidden="true">${ph.map(([n, m]) => `<i style="flex:${m / g};background:${FARBEN[artVon(n)]}"></i>`).join("")}</span>`; };
+  const zeitband = ph => { const g = ph.reduce((a, x) => a + x[1], 0) || 1; return `<span class="pb-band" aria-hidden="true">${ph.map(([n, m], i) => { const a = artVon(n); return `<i style="flex:${m / g};background:${FARBEN[a !== "sonst" ? a : i ? "erarbeitung" : "einstieg"]}"></i>`; }).join("")}</span>`; };
   const artVon = n => window.PlanungVerlauf?.art(n) || (/einstieg|hinführ|ziel|motiv|vorphase|aktivier/i.test(n) ? "einstieg" : /reflexion|abschluss|ausblick/i.test(n) ? "reflexion" : /sicher|präsent|auswert/i.test(n) ? "sicherung" : /übung|transfer|anwend/i.test(n) ? "uebung" : /pause|beweg/i.test(n) ? "bewegung" : "erarbeitung");
   const escH = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
-  const adresse = thema => `#/gestalten/planung/beispiele/${thema}`;
+  const adresse = id => `#/gestalten/planung/beispiele/${id}`;
   const FACHNAME = { mathe: "Mathematik", deutsch: "Deutsch", sachunterricht: "Sachunterricht", schulgarten: "Schulgarten", werken: "Werken" };
-  const karte = (x, thematitel) => `<a class="pb-karte" href="${adresse(x.thema)}" style="--f:var(--${x.thema.split("/")[0]})">
+  const karte = (x, thematitel) => `<a class="pb-karte" href="${adresse(x.id)}" style="--f:var(--${x.thema.split("/")[0]})">
       <small>${escH(thematitel || "")}</small><b>${escH(x.titel)}</b><span class="pb-kurz">${escH(x.kurz)}</span>${zeitband(x.phasen)}
       <span class="pb-fuss"><i>Klasse ${escH(x.klasse)}</i><i>${x.dauer} Min.</i>${x.blaetter ? `<i>${x.blaetter} ${x.blaetter === 1 ? "Arbeitsblatt" : "Arbeitsblätter"}</i>` : ""}</span></a>`;
 
   /* Themenseite: Karte im Reiter „Unterricht“ (ohne die Planung zu laden) */
   async function themenKarte(box, thema) {
-    const x = await eintrag(thema); if (!box.isConnected) return; if (!x) { box.closest(".abschnitt")?.remove(); return; }
-    box.innerHTML = karte(x, "Fertig geplant, zum Ansehen und Übernehmen");
+    const l = await eintraege(thema); if (!box.isConnected) return; if (!l.length) { box.closest(".abschnitt")?.remove(); return; }
+    box.innerHTML = `<div class="pb-raster">${l.map(x => karte(x, "Fertig geplant, zum Ansehen und Übernehmen")).join("")}</div>`;
   }
 
   /* Alle Beispielstunden: Suche, Fach, Klasse, Dauer */
@@ -156,10 +157,10 @@
 
   const AUFTRAG = ["Zeit?", "Wie?", "Mit wem?", "Welche Hilfe?", "Fertig, wenn …", "Ergebniskontrolle?", "Was?"]; // Reihenfolge wie phase.auftrag (js/planung-verlauf.js)
   /* Eine Beispielstunde ansehen: Ziele, Verlauf, Arbeitsblätter, Sachanalyse … und übernehmen */
-  async function ansicht(el, thema) {
+  async function ansicht(el, id) {
     const { esc, IC, C, $, $$, FACHNAME: FN, absaetze, verlaufTabelle, bezuege } = L();
-    let b; try { b = await holen(thema); await window.ZielWerkstatt.laden(); } catch { el.innerHTML = `<div class="seite leer">Diese Beispielstunde gibt es nicht.</div>`; return; }
-    const p = Object.assign(L().neu(), await inhalt(b)), t = L().themaVon(p), bz = bezuege(t).filter(x => L().bezugGilt(p, x.id)), ZW = window.ZielWerkstatt;
+    let b; try { b = await holen(id); await window.ZielWerkstatt.laden(); } catch { el.innerHTML = `<div class="seite leer">Diese Beispielstunde gibt es nicht.</div>`; return; }
+    const p = Object.assign(L().neu(), await inhalt(b)), t = L().themaVon(p), bz = bezuege(t).filter(x => L().bezugGilt(p, x.id)), ZW = window.ZielWerkstatt, thema = b.thema, andere = (await eintraege(thema)).filter(x => x.id !== id);
     const kz = m => { const k = ZW.kuerzel(m); return k ? ` <small>${esc(k)}</small>` : ""; };
     const diff = m => m?.diff?.an ? `<ul class="pb-diff">${m.diff.basis ? `<li><b>Basis</b> ${esc(m.diff.basis)}</li>` : ""}${m.diff.erw ? `<li><b>Erweitert</b> ${esc(m.diff.erw)}</li>` : ""}</ul>` : "";
     const kasten = (n, h, k = "") => h ? `<section class="pl-box pb-k ${k}"><h3>${n}</h3>${h}</section>` : "";
@@ -168,7 +169,8 @@
     el.innerHTML = `<div class="seite pb pb-an" style="--f:var(--${thema.split("/")[0]})">
       <div class="pl-ue-kopf"><a class="pl-knopf pl-ue-woche" href="#/gestalten/planung/beispiele">${IC.links}Beispielstunden</a><span style="flex:1"></span><button class="pl-knopf haupt" data-nimm>${IC.plus}In meine Planung</button></div>
       <header class="pb-kopf"><a href="#/thema/${thema}">${esc(FN[t?.fach] || "")} · ${esc(t?.titel || "")}</a><h1>${esc(b.titel)}</h1><p>${esc(b.kurz)}</p>
-        <div class="pb-fuss"><i>Klasse ${esc(b.klasse)}</i><i>${b.dauer} Min.</i>${b.funktion ? `<i>${esc(b.funktion)}</i>` : ""}</div></header>
+        <div class="pb-fuss"><i>Klasse ${esc(b.klasse)}</i><i>${b.dauer} Min.</i>${b.funktion ? `<i>${esc(b.funktion)}</i>` : ""}</div>
+        ${andere.map(x => `<a class="pb-andere" href="${adresse(x.id)}"><small>Andere Stunde zum Thema</small>${esc(x.titel)}</a>`).join("")}</header>
       <div class="pb-zwei">${kasten("Lernziele", `<p class="pb-hz">${esc(p.grobziel)}</p>${p.grobziel2 ? `<p class="pb-hz">${esc(p.grobziel2)}</p>` : ""}${p.kinderziel ? `<p class="pb-kz"><small>Für die Kinder</small>${esc(p.kinderziel)}</p>` : ""}<ol class="pb-tz">${p.ziele.map((z, i) => `<li>${esc(z)}${kz(p.zieleMeta[i])}${diff(p.zieleMeta[i])}</li>`).join("")}</ol>`)}
         ${kasten("Lernvoraussetzungen", lv)}</div>
       ${kasten("Verlauf", `<div class="pb-tab">${verlaufTabelle(p)}</div>`)}
@@ -178,7 +180,7 @@
         ${kasten("Weiteres Material", p.material ? absaetze(p.material) : "")}${kasten("Lehrplanbezug", bz.length ? `<ul>${bz.map(x => `<li><a href="${x.href}">${esc(x.kurz)} ${esc(x.titel)}</a></li>`).join("")}</ul>` : "")}</div></div></div>`;
     $("[data-nimm]", el).onclick = async e => {
       const k = e.currentTarget; k.disabled = true;
-      try { const q = await uebernehmen(thema); location.hash = "#/gestalten/planung/" + q.id; window.PlanKlassen?.hinweis(b.blaetter?.length ? "Übernommen, die Blätter liegen unter „Meine Blätter“" : "Übernommen"); } catch (err) { console.error(err); k.disabled = false; window.PlanKlassen?.hinweis("Das Übernehmen hat nicht geklappt"); }
+      try { const q = await uebernehmen(id); location.hash = "#/gestalten/planung/" + q.id; window.PlanKlassen?.hinweis(b.blaetter?.length ? "Übernommen, die Blätter liegen unter „Meine Blätter“" : "Übernommen"); } catch (err) { console.error(err); k.disabled = false; window.PlanKlassen?.hinweis("Das Übernehmen hat nicht geklappt"); }
     };
     if (!b.blaetter?.length) return;
     try { await window.Portal.blattKern(); } catch (e) { console.error(e); return; }
@@ -197,6 +199,6 @@
     addEventListener("keydown", taste, true); document.body.append(h); zeig(0);
   }
 
-  window.Beispielstunden = { merken, original, verzeichnis, holen, eintrag, uebernehmen, inhalt, leer, galerie, ansicht, themenKarte, adresse, aufloesen, belegText, paare,
-    ziel: z => { ZIEL = z; }, zeige: (el, thema) => thema ? ansicht(el, thema) : galerie(el) };
+  window.Beispielstunden = { merken, original, verzeichnis, holen, eintraege, uebernehmen, inhalt, leer, galerie, ansicht, themenKarte, adresse, aufloesen, belegText, paare,
+    ziel: z => { ZIEL = z; }, zeige: (el, id) => id ? ansicht(el, id) : galerie(el) };
 })();

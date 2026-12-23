@@ -1,0 +1,386 @@
+{
+ "thema": "schulgarten/ernte-verwertung",
+ "titel": "Zupfen, ziehen, schneiden: Ernteprofis zeigen, wie es geht",
+ "kurz": "Kinder werden Profis für Wurzel-, Blatt- oder Fruchtgemüse und bringen in Dreiergruppen den anderen ihren Erntegriff bei.",
+ "klasse": "2",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Einfache Erntearbeiten beschreiben und sachgerecht ausführen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th10-sg-2",
+    "t": "einfache gärtnerische Tätigkeiten (Planung, Vorbereitung, Bestellung, Pflege, Ernte, Aufbereitung) beschreiben und ausführen"
+   }
+  },
+  "kinderziel": "Heute werde ich Ernteprofi und zeige anderen Kindern, wie man richtig erntet.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an der Erntekiste des eigenen Teams",
+     "mass": "ohne die Ernte zu beschädigen",
+     "inhalt": "den Handgriff für ein Gemüse",
+     "op": "vormachen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit dem fett geschriebenen Profi-Satz von der Profi-Karte",
+     "erw": "mit eigenen Worten und einem Hinweis, worauf die anderen achten müssen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "als Lehrende in der Dreiergruppe",
+     "mass": "mithilfe von drei Leitfragen",
+     "inhalt": "die Ernte ihres Gemüses",
+     "op": "erklären"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den Antworten auf der Profi-Karte, ein Lernkind darf beim Lesen helfen",
+     "erw": "frei gesprochen und mit der Antwort auf die Warum-Karte"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach dem Vormachen eines anderen Kindes",
+     "mass": "sachgerecht",
+     "inhalt": "die Handgriffe Herausziehen, Abschneiden und Pflücken",
+     "op": "ausführen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "Schritt für Schritt gleichzeitig mit dem Profi-Kind",
+     "erw": "allein und danach mit einer Rückmeldung an das Profi-Kind"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Fehlerspiel",
+     "mass": "mit einem Verbesserungsvorschlag",
+     "inhalt": "Fehler beim Ernten",
+     "op": "benennen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "durch Stopp-Rufen und Vormachen des richtigen Griffs",
+     "erw": "mit einer Begründung, was der Fehler mit der Ernte macht"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Ernte-Rätsel",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Erzählen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [],
+    "lehrer": "Legt wortlos einen welken Salat voller Erde und eine sehr große Zucchini in die Mitte. Wartet.\nFragt: „Beides kommt aus einem Garten. Was ist hier schiefgelaufen?“\nLiest „Die erste Ernte“ vor (Text in den Notizen).\nHält nacheinander Radieschen, Salat und Tomate hoch: „Was essen wir hier: die Wurzel, die Blätter oder die Frucht?“ Legt die Schilder Wurzelgemüse, Blattgemüse, Fruchtgemüse dazu.\nKündigt an: „Jedes Team wird Profi für eine Sorte. Danach seid ihr die Lehrerinnen und Lehrer.“",
+    "kinder": "Schauen und überlegen.\nVermuten: „Der Salat lag zu lange.“ „Die Zucchini ist zu groß geworden.“\nHören zu und nennen, was in der Geschichte falsch lief.\nAntworten: „Beim Radieschen die Wurzel, beim Salat die Blätter, bei der Tomate die Frucht.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "welker Salat mit Erde, große Zucchini, Radieschen, Salat, Tomate"
+     },
+     {
+      "typ": "frei",
+      "name": "3 Wortschilder"
+     }
+    ],
+    "kommentar": "Zwei sichtbar misslungene Ernten wecken die Frage, die die Stunde beantwortet: Wann und wie erntet man richtig? Die drei Gruppen werden am echten Gemüse eingeführt."
+   },
+   {
+    "phase": "Profi-Training",
+    "min": 22,
+    "soz": [
+     "ga",
+     "pa"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Vormachen",
+     "Erkunden"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Teilt 3 Teams zu je 8 Kindern ein, im Team 4 Paare. Jedes Team bekommt seine 3 Erntekisten.\nGibt jedem Kind die Profi-Karte seines Teams, 4 lesestarken Kindern je Team auch die Warum-Karte.\nMacht jedem Team seinen Griff einmal vor (je 2 Minuten), zuerst Wurzel, dann Frucht, dann Blatt. Die anderen Teams lesen währenddessen ihre Karte zu zweit.\nZeigt dem Wurzelteam, wie eine Grabegabel die Erde lockert, und dem Fruchtteam den Schnitt einer Zucchini mit der Gartenschere.\nRuft nach 14 Minuten: „Jetzt die Generalprobe: Ein Kind zeigt, das andere fragt Wann, Wie, Waschen.“",
+    "kinder": "Lesen die Karte zu zweit und sprechen den Profi-Satz.\nJedes Kind erntet ein Mal wie vorgemacht, das Paarkind schaut zu und hilft.\nSchauen beim Lockern und beim Zucchinischnitt zu.\nÜben die Vorführung: erst zeigen, dann die drei Fragen beantworten, dann Rollen tauschen.\nWer früh fertig ist, übt ohne Karte.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "9 Erntekisten, Scheren, Eimer mit Wasser, Schüsseln"
+     },
+     {
+      "typ": "frei",
+      "name": "24 Profi-Karten, 12 Warum-Karten"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Nur ein Handgriff je Kind, dafür gründlich: Wer ihn später weitergibt, braucht Sicherheit. Die Teams lesen und üben selbstständig, während die Lehrkraft nacheinander vormacht.",
+    "auftrag": [
+     "20 Minuten",
+     "Lest die Profi-Karte, erntet einmal und übt eure Vorführung.",
+     "Zu zweit im Team",
+     "Profi-Karte, Vormachen der Lehrkraft",
+     "Fertig, wenn jedes Kind einmal ohne Hilfe gezeigt und erklärt hat.",
+     "Das Paarkind hakt die drei Fragen mit drei Fingern ab.",
+     "Profi-Training für Wurzel-, Blatt- oder Fruchtgemüse"
+    ]
+   },
+   {
+    "phase": "Ernteschule",
+    "min": 24,
+    "soz": [
+     "ga"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Vormachen",
+     "Präsentation"
+    ],
+    "tz": [
+     1,
+     2,
+     3
+    ],
+    "lehrer": "Bildet 8 Dreiergruppen mit je einem Wurzel-, Blatt- und Fruchtprofi.\nSagt die Regel: „An deiner Sorte bist du die Lehrkraft. Erst zeigst du, dann machen die anderen es nach, erst dann erklärst du Wann und Waschen.“\nSchreibt den Laufplan an: Gruppen 1 bis 3 beginnen an den Wurzelkisten 1 bis 3, Gruppen 4 bis 6 an den Blattkisten 1 bis 3, Gruppen 7 und 8 an den Fruchtkisten 1 und 2.\nGibt alle 7 Minuten das Wechselzeichen: Wurzel zu Blatt, Blatt zu Frucht, Frucht zu Wurzel, die Kistennummer bleibt.\nBeobachtet, ob die Lernkinder selbst ernten, und fragt: „Woher weißt du, dass es jetzt reif ist?“",
+    "kinder": "Finden ihre Gruppe und ihre erste Kiste.\nProfi-Kind zeigt den Griff und sagt den Profi-Satz, die beiden anderen ernten je ein Stück.\nProfi-Kind erklärt Wann und Waschen. Die Lernkinder wiederholen in einem Satz.\nWer die Warum-Karte hat, stellt die Frage, die Gruppe vermutet, dann löst das Kind auf.\nFrüher fertig: Welke Blätter in den Komposteimer lesen und die Ernte ordentlich in die Schüssel legen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "9 Erntekisten, Scheren, Schüsseln, Komposteimer"
+     },
+     {
+      "typ": "frei",
+      "name": "Profi-Karten, Warum-Karten"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Kinder unterrichten Kinder: Jedes ist einmal Profi und zweimal Lernkind. Durch das sofortige Nachmachen merkt das Profi-Kind, ob seine Erklärung reicht. Neun Kisten für acht Gruppen verhindern Warten.",
+    "auftrag": [
+     "3 Runden zu je 7 Minuten",
+     "Zeigen, nachmachen, erklären",
+     "In der Dreiergruppe",
+     "Profi-Karte, Laufplan an der Tafel",
+     "Fertig, wenn beide Lernkinder einmal geerntet und einen Satz gesagt haben.",
+     "Das Profi-Kind sagt „richtig“ oder zeigt den Griff noch einmal.",
+     "Ernteschule an Wurzel-, Blatt- und Fruchtkisten"
+    ]
+   },
+   {
+    "phase": "Stopp-Spiel",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Lernspiel",
+     "Vormachen"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Kündigt an: „Ich bin jetzt Herr Schusselig. Sobald ich etwas falsch mache, ruft ihr Stopp.“\nSpielt nacheinander die 5 Fehler aus den Notizen.\nRuft nach jedem Stopp ein Kind: „Was war falsch? Zeig es richtig.“\nFragt nach: „Was passiert sonst mit dem Gemüse?“",
+    "kinder": "Beobachten genau und rufen Stopp.\nBenennen den Fehler, ein Kind macht den richtigen Griff vor.\nBegründen, zum Beispiel: „Die grüne Tomate ist noch nicht reif.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "eine Wurzel-, eine Blatt- und eine Fruchtkiste, Schere, Eimer"
+     }
+    ],
+    "kommentar": "Fehler erkennen verlangt mehr als Nachmachen: Die Kinder prüfen auch Sorten, die sie nicht selbst gelehrt haben. Weil die Lehrkraft die Fehler spielt, wird kein Kind vorgeführt."
+   },
+   {
+    "phase": "Sichern und aufräumen",
+    "min": 16,
+    "soz": [
+     "kl",
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Tafelbild entwickeln",
+     "Hefteintrag"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Lässt zuerst jede Gruppe eine Aufgabe erledigen: Eimer leeren ins Beet oder auf den Kompost, Kisten wegstellen, Scheren zählen, Hände waschen (4 Minuten).\nZeichnet die leere Tabelle an (siehe Tafelbild) und verteilt die 9 Wortkarten an 9 Kinder.\nFragt je Spalte das Profi-Team: „Stimmt das?“\nHält eine Möhre, Kresse und eine Bohne hoch: „Ziehen, schneiden oder pflücken? Zeig es in der Luft.“\nGibt den Hefteintrag: „Zeichne dein Lieblingsgemüse aus der Ernteschule und schreibe einen Erntesatz. Nimm eins, das du nicht selbst gelehrt hast.“",
+    "kinder": "Räumen auf und waschen die Hände.\nHängen die Wortkarten in die passende Spalte und lesen vor.\nZeigen die Handbewegung für jedes Gemüse.\nZeichnen und schreiben, zum Beispiel „Den Salat schneide ich über der Erde ab.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel, 9 Wortkarten, Hefte, Möhre, Kresse, Bohne"
+     }
+    ],
+    "kommentar": "Die Tabelle bringt die drei Expertenblicke nebeneinander und zeigt: Jede Sorte wird anders geerntet und behandelt. Der Satz zu einer fremden Sorte zeigt, was vom Lernen beim anderen Kind geblieben ist.",
+    "auftrag": [
+     "6 Minuten für den Hefteintrag",
+     "Zeichne und schreibe einen Erntesatz.",
+     "Allein",
+     "Tabelle an der Tafel",
+     "Fertig, wenn Bild und ein Satz im Heft stehen.",
+     "Das Nachbarkind vergleicht den Satz mit der Tabelle.",
+     "Erntesatz zu einer Sorte, die du nicht gelehrt hast"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Legt den welken Salat wieder in die Mitte: „Welchen Tipp gibst du der Klasse aus der Geschichte?“\nFragt: „Was hat dir geholfen, als ein Kind dir etwas beigebracht hat?“\nLässt mit dem Daumen zeigen: „Ich weiß bei allen drei Sorten, wie ich ernte.“\nMerkt sich die Kinder mit Daumen quer oder unten für die nächste echte Ernte.",
+    "kinder": "Geben Tipps: „Erst ernten, kurz bevor man es braucht.“ „Gefäße vorher hinstellen.“\nSagen zum Beispiel: „Dass ich es gleich selbst probieren durfte.“\nSchätzen sich ein.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "welker Salat"
+     }
+    ],
+    "kommentar": "Die Kinder wenden das Gelernte auf den Anfang an und denken über das Lernen voneinander nach."
+   }
+  ],
+  "material": "9 Erntekisten oder große Töpfe mit feuchter Erde (vorher bestückt): 3 Wurzelkisten mit je 15 Radieschen und 3 Möhren mit Grün, eingesteckt bis zum Blattansatz; 3 Blattkisten mit je 2 Töpfen Pflücksalat und 1 Schale Kresse; 3 Fruchtkisten mit je einem Stab, daran 24 Kirschtomaten an der Rispe und 20 Bohnen mit Wollfaden locker angebunden\nWer ein bepflanztes Beet hat, erntet dort statt in den Kisten\n12 Kinderscheren zum Schneiden, 3 Eimer mit Wasser, 9 Schüsseln, 1 Komposteimer, Handtücher\n24 Profi-Karten (je 8), 12 Warum-Karten (je 4), Wortlaut in den Notizen. Basis: Profi-Karte. Erweitert: Profi-Karte und Warum-Karte\nFür die Lehrkraft: welker Salat voller Erde (einen Tag offen liegen lassen), 1 große Zucchini, 1 rote und 1 grüne Tomate, Möhre, Kresse, Bohne, Grabegabel, Gartenschere, Wortschilder, 9 Wortkarten, Timer\nHefte und Stifte",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Wurzel-, Blatt- und Fruchtgemüse erntet man verschieden, zum richtigen Zeitpunkt und behandelt es danach verschieden.\n– Haltbarmachen wird hier nicht vertieft.\n– Vorher ausprobieren: Radieschen lassen sich aus der Kiste ziehen, ohne dass das Grün abreißt; Tomaten und Bohnen lösen sich beim Pflücken leicht.\nText zum Vorlesen: Die erste Ernte\n– „Endlich ist es so weit! Ronja, Emre und Linh rennen zum Beet. Sie ziehen alle Radieschen heraus und rupfen den ganzen Salat ab. Einen Korb hat keiner dabei. Alles liegt auf dem Weg in der Sonne. Am Nachmittag sind die Radieschen welk, der Salat ist schlapp und voller Erde. Beim Essen knirscht es zwischen den Zähnen. Und hinten im Beet liegt eine Zucchini, so groß wie ein Arm. Die hat vor lauter Aufregung niemand gesehen.“\nProfi-Karten (oben je ein kleines Bild des Gemüses)\n– Wurzel: „Wann? Wenn die Knolle dick ist. Zu spät wird das Radieschen pelzig und platzt. Wie? Unten am Grün fassen und herausziehen. Dann das Grün abdrehen. Waschen? Zum Essen im Eimer waschen. Zum Aufheben nicht waschen.“ Profi-Satz fett: „Ich fasse unten am Grün und ziehe.“\n– Blatt: „Wann? Lieber etwas früher. Sonst schießt der Salat in die Höhe. Wie? Mit der Schere über der Erde abschneiden. Welke Blätter auf den Kompost. Waschen? Erst kurz vor dem Essen.“ Profi-Satz fett: „Ich schneide über der Erde ab.“\n– Frucht: „Wann? Tomaten: rot und reif. Bohnen: noch jung, mit kleinen Samen. Wie? Eine Hand hält die Pflanze, die andere pflückt. Waschen? Vor dem Essen. Bohnen nie roh essen!“ Profi-Satz fett: „Ich halte fest und pflücke.“\nWarum-Karten (Antwort klein darunter)\n– Wurzel: „Warum waschen wir Möhren zum Aufheben nicht?“ Antwort: Kleine Verletzungen führen leicht zu Fäulnis.\n– Blatt: „Warum schneiden wir ab und reißen nicht aus?“ Antwort: So hängt möglichst wenig Erde daran.\n– Frucht: „Warum pflücken wir Bohnen immer wieder, solange sie jung sind?“ Antwort: Dann sind sie fleischig und die Pflanze bildet neue Blüten.\nFehler für das Stopp-Spiel\n– 1 Möhre waschen und sagen: „Die hebe ich bis zum Winter auf.“ Richtig: ungewaschen aufheben.\n– 2 Salat samt Wurzel und Erde ausreißen. Richtig: über der Erde abschneiden.\n– 3 Eine Bohne abreißen, ohne die Pflanze zu halten. Richtig: eine Hand hält fest.\n– 4 Eine grüne Tomate pflücken. Richtig: warten, bis sie rot ist.\n– 5 Ohne Schüssel ernten und alles auf den Boden legen. Richtig: erst das Gefäß holen.\nTafelbild\n– Spalten: Wurzelgemüse, Blattgemüse, Fruchtgemüse. Zeilen: Wie? Wann? Waschen?\n– Wortkarten: herausziehen, abschneiden, pflücken / wenn die Knolle dick ist, lieber etwas früher, Tomate rot und Bohne jung / zum Aufheben nicht waschen, erst kurz vor dem Essen waschen, vor dem Essen waschen\nDifferenzierung\n– Basis: Profi-Karte mit fettem Profi-Satz, den Griff vormachen und mit diesem Satz begleiten.\n– Erweitert: zusätzlich Warum-Karte, begründen und eine Frage an die Gruppe stellen.\n– Andere Klassengröße: Bei Resten gibt es Vierergruppen mit zwei Profis für eine Sorte.\nWenn die Zeit knapp wird\n– Stopp-Spiel nur mit Fehler 1, 2 und 4.\n– Hefteintrag in die nächste Stunde legen.\nSicherheit\n– Scheren nur am Tisch oder an der Kiste benutzen, mit der Spitze nach unten tragen. Grabegabel und Gartenschere bleiben bei der Lehrkraft.\n– In dieser Stunde wird nichts gegessen. Rohe Bohnen sind giftig (Hülsen und Kerne): Bohnen nach der Stunde nur gekocht verwenden.\n– Nach dem Arbeiten mit Erde gründlich Hände waschen, offene Wunden vorher abdecken, Allergien erfragen.",
+  "sachanalyse": "Ernten planen\n– Wird ohne Plan drauflos geerntet, sind Radieschen am Ende welk und Salat schlapp und voller Erde; richtiges Ernten muss gelernt und geplant werden [[lkb 47]]\n– Ziel sind möglichst frische, saubere und hochwertige Gartenprodukte in der richtigen Menge [[lkb 47]]\n– Vor dem Ernten sind Eimer, Körbe, Schüsseln und Tüten bereitzulegen [[lkb 47]]\n– Man unterscheidet Wurzel-, Spross-, Blatt- und Fruchtgemüse und wählt passende Geräte [[lkb 47]]\n– Bei zu spätem Ernten schießt der Salat, Zucchini werden riesig und geschmacklos, Radieschen pelzig und geplatzt [[lkb 47]]\nHandgriffe\n– Eine Grabegabel lockert die Erde, dann lässt sich Wurzelgemüse leicht herausziehen [[lkb 47]]\n– Das Grün wird besser abgerissen oder abgedreht, ohne Knollen oder Rüben zu verletzen [[lkb 47]]\n– Blattgemüse wird mit Messer oder Schere über der Erde abgeschnitten, damit wenig Erde anhaftet [[lkb 48]]\n– Früchte reifen nacheinander; meist pflückt man sie und hält mit der anderen Hand die Pflanze, Zucchini schneidet man mit der Gartenschere [[lkb 48]]\n– Tomaten sollen richtig reif sein, Bohnen erntet man unreif, solange die Samen klein sind [[lkb 48]]\n– Regelmäßiges Ernten unreifer Früchte regt neue Blüten und Früchte an [[lkb 48]]\nNach dem Ernten\n– Wurzelgemüse wird im Garteneimer zum ersten Mal gewaschen, das Wasser kommt zurück ins Beet oder auf den Kompost [[lkb 47]]\n– Blattgemüse wird erst direkt vor der Zubereitung gewaschen [[lkb 48]]\n– Gemüse, das gelagert werden soll, wäscht man nicht [[lkb 48]]",
+  "lernvoraussetzungen": "Die Kinder haben schon Gemüse gesehen und gegessen, manche haben auch selbst etwas geerntet. Kurze Sätze lesen viele selbstständig, einige brauchen dabei Hilfe. Anderen etwas zu zeigen, ist ihnen aus dem Alltag vertraut.",
+  "lv": {
+   "vw": [
+    {
+     "t": "bekannte Gemüsearten benennen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "kurze Sätze lesen oder beim Vorlesen behalten",
+     "kb": "methode",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "einem anderen Kind zuschauen und nachmachen",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "mit der Kinderschere sicher schneiden",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Alles wird geerntet, sobald man Lust dazu hat.",
+     "b": [
+      "lkb",
+      "47"
+     ]
+    },
+    {
+     "t": "Je größer das Gemüse, desto besser.",
+     "b": [
+      "lkb",
+      "47"
+     ]
+    },
+    {
+     "t": "Gemüse wird nach dem Ernten immer sofort gewaschen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Teams nach Lesestärke mischen, Warum-Karten an lesestarke Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Profi-Satz als feste Sprechhilfe",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter Wurzel, Blatt und Frucht am echten Gemüse klären",
+     "art": "sprache"
+    },
+    {
+     "t": "Kisten vor der Stunde bestücken und Griffe ausprobieren",
+     "art": "orga"
+    },
+    {
+     "t": "echtes Gemüse statt Bildkarten",
+     "art": "material"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können an der Erntekiste des eigenen Teams ohne die Ernte zu beschädigen den Handgriff für ein Gemüse vormachen.",
+   "Die Schülerinnen und Schüler können als Lehrende in der Dreiergruppe mithilfe von drei Leitfragen die Ernte ihres Gemüses erklären.",
+   "Die Schülerinnen und Schüler können nach dem Vormachen eines anderen Kindes sachgerecht die Handgriffe Herausziehen, Abschneiden und Pflücken ausführen.",
+   "Die Schülerinnen und Schüler können beim Fehlerspiel mit einem Verbesserungsvorschlag Fehler beim Ernten benennen."
+  ]
+ },
+ "blaetter": []
+}

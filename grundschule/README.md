@@ -102,7 +102,7 @@ Unterleiste **Klassenleben · Didaktik**. Klassenleben: Kategorien für Rituale,
 
 ## Beispielstunden
 
-Zu jedem Thema eine fertig geplante Stunde (45 oder 90 Minuten): `daten/beispielstunden/<fach>/<id>.json`, Verzeichnis `daten/beispielstunden.json`, Oberfläche `js/planung-beispiele.js`. Fundorte: Themenseite (Reiter „Unterricht“), Stundenplanung (Knopf „Beispielstunden“, Fenster „Neue Stunde“, leere Stunde mit Thema), Suche. Aufbau und Regeln: `plan/BEISPIELSTUNDEN_PLAN.md`.
+Zu jedem Thema zwei fertig geplante Stunden mit verschiedenem Kern (45 oder 90 Minuten): `daten/beispielstunden/<fach>/<id>.json` und `<id>-2.json`, Verzeichnis `daten/beispielstunden.json`, Oberfläche `js/planung-beispiele.js`. Fundorte: Themenseite (Reiter „Unterricht“), Stundenplanung (Knopf „Beispielstunden“, Fenster „Neue Stunde“, leere Stunde mit Thema), Suche. Aufbau und Regeln: `plan/BEISPIELSTUNDEN_PLAN.md`.
 
 Nach jeder Änderung, auch an Sachinfos, Quellen oder Bausteinen (Server im Repo-Ordner: `python3 -m http.server 8765`):
 

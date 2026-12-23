@@ -1,0 +1,348 @@
+{
+ "thema": "mathe/division",
+ "titel": "Teller oder Tüte? Kastanien spielen zwei Geschichten zu 12 : 3",
+ "kurz": "In stummen Pantomimen erraten die Kinder, ob verteilt oder aufgeteilt wird, und finden zur selben Geteiltaufgabe die passende Frage.",
+ "klasse": "2",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Zu Geteiltaufgaben Verteil- und Aufteilhandlungen spielen und passende Sachfragen nennen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Zahl und Operation",
+   "quelle": {
+    "id": "th26-m-3",
+    "t": "Darstellungswechsel vornehmen (z. B. von einer Handlungssituation in eine bildhafte Darstellung oder symbolische Notation und umgekehrt)"
+   }
+  },
+  "amk": [
+   "Mathematisch darstellen",
+   "Mathematisch kommunizieren"
+  ],
+  "kinderziel": "Heute finden wir heraus, warum eine Geteiltaufgabe zwei verschiedene Geschichten erzählen kann.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Kastanien und Tellern oder Tüten",
+     "mass": "ohne Worte",
+     "inhalt": "eine Geteiltaufgabe",
+     "op": "vorspielen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit einer Aufgabe durch 2 und der Satzkarte",
+     "erw": "mit einer größeren Zahl und einer selbst erdachten Falle"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Zuschauen am Ablauf der Handlung",
+     "mass": "sicher",
+     "inhalt": "das Verteilen vom Aufteilen",
+     "op": "unterscheiden"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit den zwei Bildern an der Tafel zum Vergleichen",
+     "erw": "mit der Begründung, was die Ergebniszahl zählt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "zu einem vorgespielten Rätsel",
+     "mass": "in einem ganzen Satz",
+     "inhalt": "eine passende Frage",
+     "op": "formulieren"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit den Satzanfängen „Wie viele Kastanien …“ und „Wie viele Tüten …“",
+     "erw": "mit zwei eigenen Geschichten, von denen nur eine passt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in der Vierergruppe",
+     "mass": "zuverlässig",
+     "inhalt": "eine Rolle beim Proben und Vorspielen",
+     "op": "übernehmen"
+    },
+    "th": [
+     "sozial",
+     "selbst"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit einer Rolle, die Schritt für Schritt auf der Satzkarte steht",
+     "erw": "mit der Aufgabe, die Falle in der Gruppe zu erklären"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Stummes Rätsel",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Vormachen"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Legt 12 Kastanien auf ein Tuch und stellt 3 Teller dazu. Verteilt ohne ein Wort reihum immer eine Kastanie, bis alle weg sind. Schreibt 12 : 3 = 4 an.\nRäumt zusammen und nimmt Tüten. Legt ohne Worte immer 3 Kastanien in eine Tüte und stellt die vollen Tüten in eine Reihe. Schreibt noch einmal 12 : 3 = 4 darunter.\nBricht das Schweigen: „Zweimal dieselbe Aufgabe. Habe ich zweimal dasselbe getan?“",
+    "kinder": "Schauen zu, ohne hineinzurufen.\nZählen still mit, erst die Kastanien je Teller, dann die vollen Tüten.\nÄußern erste Eindrücke: „Nein, erst waren es Teller, dann Tüten.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "12 Kastanien, 3 Teller, 4 Butterbrottüten, ein dunkles Tuch"
+     }
+    ],
+    "kommentar": "Ohne Sprache müssen die Kinder auf die Handlung achten. Dieselbe Rechnung zweimal an der Tafel macht den Widerspruch sichtbar, aus dem die Frage der Stunde entsteht."
+   },
+   {
+    "phase": "Vergleich",
+    "min": 10,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Think-Pair-Share",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Fragt: „Was war beide Male gleich? Was war verschieden? Flüstert es eurem Nachbarkind zu.“ Gibt eine Minute.\nFragt nach: „Was zählt die 4 bei den Tellern? Was zählt sie bei den Tüten?“\nZeichnet zwei Spalten: links 3 Teller mit je 4 Punkten, rechts 4 Tüten mit je 3 Punkten.\nBittet um eine Frage zu jeder Spalte, nennt die Wörter Verteilen und Aufteilen und schreibt 3 · 4 = 12 und 4 · 3 = 12 darunter.",
+    "kinder": "Besprechen zu zweit und berichten: „Immer 12 Kastanien und immer die 4.“\nErklären: „Bei den Tellern sind es 4 Kastanien, bei den Tüten sind es 4 Tüten.“\nVergleichen die zwei Zeichnungen.\nFragen: „Wie viele bekommt jeder Teller?“ und „Wie viele Tüten werden voll?“ Sagen: „Vier Dreier passen in die 12.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafelbild mit zwei Spalten (siehe Notizen)"
+     }
+    ],
+    "kommentar": "Der Kern liegt in der Bedeutung der Ergebniszahl: einmal die Größe jeder Gruppe, einmal die Anzahl der Gruppen [[pkarsv 24]]. Erwartete Schwierigkeit: Manche halten beides für gleich, weil die Zahl gleich ist."
+   },
+   {
+    "phase": "Geheime Probe",
+    "min": 8,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Rollenspiel"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Legt fest: „Jede Gruppe bekommt verdeckt eine Rätselkarte. Die anderen dürfen nicht erfahren, was darauf steht.“\nVerteilt Karten und Material, erklärt die vier Rollen und die Regel: Beim Spielen wird nicht gesprochen.\nHört an den Tischen zu und fragt leise: „Teller oder Tüte? Woran sieht man das bei euch?“\nGibt schnellen Gruppen den Zusatz aus den Notizen.",
+    "kinder": "Lesen ihre Karte still und verteilen die Rollen.\nProben zweimal stumm, beim zweiten Mal mit getauschten Rollen.\nÜberlegen ihre Frage und prüfen mit der Malaufgabe.\nBasis nutzt die Satzkarte, Erweitert plant eine Falle.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe: Rätselkarte, Kastanien, Teller oder Tüten"
+     },
+     {
+      "typ": "frei",
+      "name": "Satzkarten und Fallenkarten"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Heimlichkeit schafft einen Grund, genau zu spielen: Die anderen sollen die Art allein an der Handlung ablesen. Die Gruppen üben nur ihre eigene Art, im Publikum begegnen ihnen beide.",
+    "auftrag": [
+     "8 Minuten",
+     "Spielt eure Karte zweimal ohne Worte.",
+     "In der Vierergruppe mit vier Rollen, beim zweiten Mal getauscht",
+     "Zeichnungen an der Tafel, Satzkarte",
+     "Fertig, wenn ihr zweimal gespielt habt und eure Frage wisst.",
+     "Prüft mit der Malaufgabe: Kommt wieder eure große Zahl heraus?",
+     "Geheime Rätselkarte"
+    ]
+   },
+   {
+    "phase": "Rätselbühne",
+    "min": 12,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Rollenspiel",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Ruft die Gruppen in der Reihenfolge 1 bis 6 auf, je 2 Minuten.\nSagt nach jedem Spiel: „Flüstert zu zweit. Auf drei zeigt ihr: flache Hand für Teller, Faust für Tüten.“\nFragt nach: „Woran seht ihr es, außer am Teller oder an der Tüte? Wie wurde gelegt?“\nFragt ein Paar: „Welche Aufgabe war das? Welche Frage passt dazu?“, ein zweites Paar: „Welche Malaufgabe prüft das?“\nLässt die Spielgruppe ihre Karte aufdecken. Bei den Gruppen 5 und 6 folgt die Falle: „Welche Geschichte passt nicht? Warum?“",
+    "kinder": "Spielen stumm vor und räumen ein.\nBeraten zu zweit und zeigen das Handzeichen.\nSagen zum Beispiel: „Immer eine reihum“ oder „Immer gleich fünf auf einmal“.\nNennen etwa: „15 : 5 = 3. Wie viele Tüten werden voll? 3 mal 5 ist 15.“\nDecken die Karte auf und bestätigen oder berichtigen freundlich.\nEntlarven die Falle, zum Beispiel: „Da kommen Kastanien dazu, das ist kein Teilen.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Material der Gruppen, ein Tisch in der Mitte als Bühne"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Das Handzeichen zwingt jedes Paar zu einer Entscheidung, bevor jemand spricht. Die Falle greift einen bekannten Fehler auf: Geschichten, die gar nicht zur Division passen [[pkemhdvw]].",
+    "auftrag": [
+     "12 Minuten",
+     "Schaut zu, entscheidet und nennt Aufgabe und Frage.",
+     "Zu zweit, dann alle zusammen",
+     "Handzeichen, Tafelbild",
+     "Fertig, wenn alle sechs Rätsel gelöst sind.",
+     "Die Spielgruppe deckt ihre Karte auf.",
+     "Sechs Pantomimen erraten"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl",
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Hefteintrag",
+     "Daumenprobe"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Erzählt: „Oma hat 10 Kekse. Immer 2 kommen auf einen Unterteller. Teller oder Tüte?“ Lässt das Handzeichen zeigen und klärt, warum der Unterteller hier wie eine Tüte wirkt.\nGibt den Hefteintrag: „Zeichne zu 6 : 2 ein Bild mit Tellern oder mit Tüten und schreibe deine Frage dazu.“\nDaumenprobe: „Ich kann sagen, was die Ergebniszahl zählt.“",
+    "kinder": "Zeigen die Faust und begründen: „Man weiß, dass es immer 2 sind. Gesucht ist, wie viele Unterteller man braucht.“\nZeichnen ins Heft und schreiben eine Frage. Wer fertig ist, zeichnet die andere Art daneben.\nSchätzen sich mit dem Daumen ein.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Heft, Stift"
+     }
+    ],
+    "kommentar": "Der Unterteller sieht aus wie im Verteilen, ist aber ein Aufteilen: So zeigt sich, ob die Kinder auf die Handlung achten und nicht auf den Gegenstand. Die Zeichnung sichert das Ergebnis für jedes Kind."
+   }
+  ],
+  "material": "Vorführung: 12 Kastanien, 3 flache Teller, 4 Butterbrottüten, dunkles Tuch, Tafel\n6 Rätselkarten (Aufschrift in den Notizen)\nGruppe 1: 8 Kastanien, 2 Pappteller; Gruppe 3: 15 Kastanien, 3 Pappteller; Gruppe 5: 16 Kastanien, 4 Pappteller\nGruppe 2: 10 Kastanien, 5 Tüten; Gruppe 4: 15 Kastanien, 3 Tüten; Gruppe 6: 18 Kastanien, 6 Tüten\nBasis (Gruppen 1 und 2): je 1 Satzkarte\nErweitert (Gruppen 5 und 6): je 1 Fallenkarte\nFür schnelle Gruppen am Lehrertisch: 5 Pappteller und 5 Tüten\nInsgesamt: 94 Kastanien (oder gleich große Bauklötze), 17 Teller, 23 Tüten\nTimer, für jedes Kind Heft und Stift",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Bei derselben Geteiltaufgabe kann das Ergebnis die Größe jeder Gruppe zählen (Verteilen) oder die Anzahl der Gruppen (Aufteilen).\n– Alle Aufgaben gehen ohne Rest auf. Der Rest ist Thema einer anderen Stunde.\n– Teller und Tüte sind Merkbilder. Entscheidend ist, was man vorher weiß: die Zahl der Gruppen oder die Größe jeder Gruppe.\nRätselkarten (Zeichen oben, darunter die Aufgabe)\n– Gruppe 1, Teller: 8 : 2\n– Gruppe 2, Tüte: 10 : 2\n– Gruppe 3, Teller: 15 : 3\n– Gruppe 4, Tüte: 15 : 5\n– Gruppe 5, Teller: 16 : 4\n– Gruppe 6, Tüte: 18 : 3\nLösungen: Frage, Ergebnis, Probe\n– 1: Wie viele Kastanien bekommt jeder Teller? 4. Probe 2 · 4 = 8\n– 2: Wie viele Tüten werden voll? 5. Probe 5 · 2 = 10\n– 3: Wie viele Kastanien bekommt jeder Teller? 5. Probe 3 · 5 = 15\n– 4: Wie viele Tüten werden voll? 3. Probe 3 · 5 = 15\n– 5: Wie viele Kastanien bekommt jeder Teller? 4. Probe 4 · 4 = 16\n– 6: Wie viele Tüten werden voll? 6. Probe 6 · 3 = 18\nRollen in jeder Gruppe\n– Kind 1 legt alle Kastanien einzeln und gut sichtbar hin.\n– Kind 2 verteilt oder packt.\n– Kinder 3 und 4 halten die Teller oder Tüten und stellen am Ende alles in eine Reihe.\n– Nach dem Spiel bestätigt Kind 3 die Malaufgabe aus dem Publikum, Kind 4 deckt die Karte auf.\nDifferenzierung\n– Basis, Satzkarte Gruppe 1: „1. Legt 8 Kastanien hin. 2. Stellt 2 Teller auf. 3. Immer eine auf jeden Teller. Frage: Wie viele Kastanien bekommt …?“\n– Basis, Satzkarte Gruppe 2: „1. Legt 10 Kastanien hin. 2. Immer 2 in eine Tüte. 3. Stellt die Tüten in eine Reihe. Frage: Wie viele Tüten …?“\n– Erweitert, Fallenkarte: „Erzählt nach dem Spiel zwei Geschichten. Nur eine passt zu eurem Spiel. Die andere ist eure Falle.“\n– Beispiel Gruppe 5: passend „4 Kinder teilen sich 16 Kastanien“, Falle „16 Kinder stellen sich in Vierergruppen auf“ (gleiche Rechnung, andere Handlung).\n– Beispiel Gruppe 6: passend „18 Eier, immer 3 in ein Nest“, Falle „18 Eier liegen da, 3 kommen dazu“.\n– Alle spielen, raten und schreiben. Die Karten geben nur mehr Halt oder mehr Anspruch.\nZusatz für schnelle Gruppen\n– „Legt alles zurück und spielt dieselbe Aufgabe in der anderen Art. Was zählt das Ergebnis jetzt?“ Teller und Tüten vom Lehrertisch.\nTafelbild\n– Überschrift: 12 : 3 = 4, zwei Geschichten\n– Links: Verteilen (Teller). 3 Teller mit je 4 Punkten. Wie viele bekommt jeder Teller? 4 Kastanien. 3 · 4 = 12\n– Rechts: Aufteilen (Tüte). 4 Tüten mit je 3 Punkten. Wie viele Tüten werden voll? 4 Tüten. 4 · 3 = 12\nHefteintrag (erwartet)\n– Teller: 2 Teller mit je 3 Punkten. „Wie viele bekommt jeder Teller?“\n– Tüte: 3 Tüten mit je 2 Punkten. „Wie viele Tüten werden voll?“\nSicherheit\n– Keine Nüsse verwenden: Nussallergien. Kastanien werden nicht in den Mund genommen.\n– Heruntergefallene Kastanien gleich aufheben, sonst rutscht jemand aus.\nWenn die Zeit knapp wird\n– Auf der Rätselbühne spielt je eine Teller- und eine Tütengruppe weniger, sie beginnen die nächste Stunde.\n– Im Hefteintrag genügt das Bild, die Frage wird mündlich gesagt.",
+  "sachanalyse": "Zwei Bedeutungen einer Aufgabe\n– Beim Aufteilen ist bekannt, wie groß jede Gruppe ist, und gesucht ist die Anzahl; beim Verteilen ist es umgekehrt [[pkarsv 24]]\n– Verteilsituation: 3 Kinder teilen sich 24 Bonbons, gesucht ist der Anteil jedes Kindes [[pkarsv 24]]\n– Aufteilsituation: 20 Kinder bilden Vierergruppen, gesucht ist die Zahl der Gruppen [[pkarsv 24]]\n– Ein tragfähiges Operationsverständnis braucht beide Grundvorstellungen und den flexiblen Wechsel der Darstellung [[pka1d1 1]]\nHandeln, sprechen, rechnen\n– Aufteil- und Verteilsituationen werden nachgespielt, gezeichnet und als Rechnung notiert [[pkarsv 45]]\n– Mit Alltagsmaterial wie Legosteinen oder Bauklötzen lassen sich beide Situationen nachspielen [[pkaw100dv]]\n– Die Gruppensprache hilft beim Denken in gleich großen Gruppen, etwa „drei Fünfer passen in die 15“ [[pkaw100dv]]\n– Kinder sollen beide Vorstellungen in Alltagssituationen und zu Divisionsaufgaben abrufen können [[pkaw100dv]]\nPrüfen und typische Fehler\n– Die Multiplikation ist die Umkehroperation der Division und hilft beim Lösen [[pkarsv 28]]\n– Manche Rechengeschichten passen nicht zur Division oder sprechen eine andere Rechenart an [[pkemhdvw]]",
+  "lernvoraussetzungen": "Die Kinder können Mengen bis 20 sicher abzählen und haben erste Malaufgaben gelegt. Das Zeichen für Geteilt wurde schon einmal verwendet. Dass dieselbe Aufgabe zu zwei verschiedenen Handlungen passt, ist neu.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Mengen bis 20 sicher abzählen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "Malaufgaben als gleich große Gruppen deuten",
+     "kb": "sach",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "einer Handlung ohne Erklärung aufmerksam zusehen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "in der Gruppe eine feste Rolle übernehmen",
+     "kb": "selbst",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Geteilt heißt immer, dass Personen etwas bekommen."
+    },
+    {
+     "t": "Wenn das Ergebnis dieselbe Zahl ist, bedeutet es auch dasselbe."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Satzkarten mit den Schritten für zwei Gruppen",
+     "art": "diff"
+    },
+    {
+     "t": "Fallenkarten für zwei Gruppen mit sicherem Verständnis",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter verteilen und aufteilen mit Teller und Tüte an die Tafel zeichnen",
+     "art": "sprache"
+    },
+    {
+     "t": "Material je Gruppe vorher abgezählt in Körbchen bereitstellen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann mit Kastanien und Tellern oder Tüten ohne Worte eine Geteiltaufgabe vorspielen.",
+   "Der Schüler kann beim Zuschauen am Ablauf der Handlung sicher das Verteilen vom Aufteilen unterscheiden.",
+   "Der Schüler kann zu einem vorgespielten Rätsel in einem ganzen Satz eine passende Frage formulieren.",
+   "Der Schüler kann in der Vierergruppe zuverlässig eine Rolle beim Proben und Vorspielen übernehmen."
+  ]
+ },
+ "blaetter": []
+}

@@ -1,0 +1,620 @@
+{
+ "thema": "sachunterricht/skelett-bewegung",
+ "titel": "Ranzen-TÜV: Wie viel darf dein Rücken tragen?",
+ "kurz": "Die Kinder bauen eine Wirbelsäule, wiegen ihre Ranzen, packen um und prüfen Gurte und Sitzplatz mit einer eigenen Plakette.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Das eigene Tragen und Sitzen in Bezug auf einen gesunden Rücken prüfen und Maßnahmen ableiten",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "selbst"
+   ],
+   "quelle": {
+    "id": "th26-s-5",
+    "t": "ihr eigenes Verhalten in Bezug auf Maßnahmen zur gesunden Lebensweise reflektieren und diskutieren (BNE)."
+   }
+  },
+  "kinderziel": "Heute prüfen wir, ob unsere Ranzen gut für unseren Rücken sind.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Modell aus Wirbelstücken, Filzscheiben und Schnur",
+     "mass": "mit eigenen Worten",
+     "inhalt": "den Bau der Wirbelsäule aus Wirbeln und Bandscheiben",
+     "op": "erklären"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "am Modell mit den Wortkarten „Wirbel“ und „Bandscheibe“",
+     "erw": "mit dem Vergleich: was das Modell zeigt und was nicht"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Kofferwaage und Beispielkind-Karte",
+     "mass": "auf 100 Gramm genau",
+     "inhalt": "das Gewicht des eigenen Ranzens mit der Zehn-Prozent-Grenze",
+     "op": "vergleichen"
+    },
+    "th": [
+     "methode",
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit der fertig genannten Grenze auf der Beispielkind-Karte",
+     "erw": "indem die Grenze selbst berechnet und eine Packliste für einen schweren Tag zusammengestellt wird"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit dem Prüfbogen im Prüfteam",
+     "mass": "an mindestens drei Punkten",
+     "inhalt": "den eigenen Ranzen und seine Trageweise",
+     "op": "prüfen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit Bildzeichen an der Tafel und Lineal für die Gurtbreite",
+     "erw": "indem zu jedem „noch nicht“ eine Verbesserung vorgeschlagen wird"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Ende der Stunde",
+     "mass": "begründet",
+     "inhalt": "einen Vorsatz für den eigenen Rücken",
+     "op": "formulieren"
+    },
+    "th": [
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Ab morgen …, weil …“",
+     "erw": "mit Vorsatz und einem Plan, wann er geprüft wird"
+    },
+    "quelle": {
+     "id": "th26-s-5",
+     "t": "ihr eigenes Verhalten in Bezug auf Maßnahmen zur gesunden Lebensweise reflektieren und diskutieren (BNE)."
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Was trägt dein Rücken?",
+    "min": 9,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Erkunden"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Stellt einen prall gefüllten eigenen Beispielranzen in die Mitte und wartet.\nFragt: „Wer trägt so etwas jeden Morgen? Wo spürst du das?“\nSagt: „Tastet an eurem Nacken nach den kleinen Höckern. Wer möchte, fragt das Partnerkind, ob es am Rücken tasten darf.“\nFragt: „Ist das ein einziger Knochen oder viele?“\nNennt das Ziel: „Ihr werdet heute Ranzen-Prüfer.“",
+    "kinder": "Schauen auf den Ranzen.\nAntworten: „In den Schultern“, „Im Rücken“.\nTasten am eigenen Nacken, wenn beide wollen auch beim Partner über der Kleidung.\nVermuten: „Viele, sonst könnte man sich nicht bücken.“\nHören das Ziel.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "ein vorbereiteter schwerer Ranzen (ohne Privates)"
+     }
+    ],
+    "kommentar": "Das Tasten am eigenen Körper verbindet die Frage nach dem Ranzen mit der Wirbelsäule. Die Freiwilligkeit schützt Kinder, die nicht berührt werden möchten."
+   },
+   {
+    "phase": "Die Säule im Rücken bauen",
+    "min": 16,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Verteilt Schnur mit Endknoten, 8 Wirbelstücke und 7 Filzscheiben.\nSagt: „Fädelt zuerst nur die Wirbelstücke auf und biegt die Säule. Dann legt zwischen je zwei Wirbelstücke eine Scheibe.“\nFragt: „Was ändert sich beim Biegen und beim Zusammendrücken?“\nKlebt „Wirbel“ und „Bandscheibe“ an ein großes Modell und nennt: 7 Halswirbel, 12 Brustwirbel, 5 Lendenwirbel, darunter Kreuz- und Steißbein.\nSagt: „Unser Modell hat nur 8 Wirbel.“",
+    "kinder": "Teilen die Aufgaben: fädeln, halten, drücken, berichten.\nBauen erst ohne, dann mit Scheiben.\nBeschreiben: „Ohne klappert es hart, mit ist es weich dazwischen.“\nZeigen am Modell Wirbel und Bandscheibe und rechnen: 7 + 12 + 5 = 24.\nVergleichen: „Ein echter Rücken hat viel mehr Teile.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 Schnur, 8 Wirbelstücke, 7 Filzscheiben, 2 Wortkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "großes Vorführmodell"
+     }
+    ],
+    "kommentar": "Der Vergleich ohne und mit Scheiben macht die Aufgabe der Bandscheiben greifbar. Das Modell erklärt, warum die Wirbelsäule zugleich stützt und beweglich ist.",
+    "auftrag": [
+     "16 Minuten",
+     "Baut die Säule einmal ohne und einmal mit Scheiben und vergleicht.",
+     "In der Vierergruppe",
+     "Vorführmodell, Wortkarten",
+     "Fertig, wenn jedes Kind Wirbel und Bandscheibe zeigen kann.",
+     "Erklärt es einem Kind eurer Gruppe.",
+     "Wirbelsäulenmodell"
+    ]
+   },
+   {
+    "phase": "Recken und dehnen",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [],
+    "lehrer": "Macht vor: Arme langsam nach oben strecken, Schultern kreisen, Oberkörper sanft zur Seite.\nSagt: „Langsam und ohne Wippen.“",
+    "kinder": "Machen mit, jede und jeder so weit es angenehm ist.\nAchten darauf, nicht zu wippen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "freier Platz neben den Stühlen"
+     }
+    ],
+    "kommentar": "Nach dem Sitzen am Modell bekommt der eigene Rücken Bewegung. Langsames Dehnen ohne Wippen wird gleich richtig geübt."
+   },
+   {
+    "phase": "Prüfstation Waage",
+    "min": 18,
+    "soz": [
+     "ga"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Erkunden"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Erklärt die Grenze: „Der Ranzen soll höchstens 10 % des Körpergewichts wiegen. Wer 30 kg wiegt: 30 durch 10, also 3 kg.“\nSagt: „Niemand wird gewogen. Jedes Team rechnet mit seinem Beispielkind.“\nMacht das Wiegen an der Kofferwaage vor und liest 0,1 kg als 100 g.\nTeilt je zwei Teams eine Waage zu und gibt dem wartenden Team den Auftrag: „Schaut in euren Ranzen und schreibt auf, was ihr heute nicht braucht. Nehmt noch nichts heraus.“",
+    "kinder": "Rechnen die Grenze ihres Beispielkindes aus oder lesen sie auf der Karte.\nVerteilen: Ranzen hängen, ablesen, eintragen, und wechseln reihum.\nWiegen jeden Ranzen und tragen ihn auf dem eigenen Prüfbogen ein.\nSchreiben vor oder nach dem Wiegen auf, was heute nicht gebraucht wird. Privates bleibt im Ranzen.\nErweitert rechnet die Grenze und beginnt, sobald der eigene Ranzen gewogen ist, die Packliste.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "3 Kofferwaagen, 6 Beispielkind-Karten"
+     }
+    ],
+    "kommentar": "Die Waage macht aus „schwer“ eine Zahl, die Grenze eines Beispielkindes schützt das Körpergewicht der Kinder. Zwei Teams je Waage und die Sortieraufgabe verhindern Warten.",
+    "auftrag": [
+     "18 Minuten",
+     "Wiege deinen Ranzen und vergleiche mit der Grenze.",
+     "In Viererteams",
+     "Beispielkind-Karte, Vormachen an der Waage",
+     "Fertig, wenn alle vier Ranzen gewogen und eingetragen sind.",
+     "Lest die Anzeige zu zweit ab.",
+     "Prüfbogen oben"
+    ]
+   },
+   {
+    "phase": "Umpacken und Prüfen",
+    "min": 22,
+    "soz": [
+     "ga",
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Sagt: „Nehmt heraus, was heute nicht gebraucht wird, und wiegt noch einmal.“\nZeigt an einem Kind: beide Gurte auf den Schultern, Oberkante auf Schulterhöhe.\nZeigt die Sitzprobe: Füße ganz auf dem Boden, Ellenbogen etwa auf Tischhöhe, Lehne stützt den Rücken.\nFragt die Teams: „Was konntet ihr nicht ändern? Wer kann helfen?“",
+    "kinder": "Packen um und wiegen nach.\nMessen die Gurtbreite mit dem Lineal.\nSetzen den Ranzen auf, das Partnerkind kontrolliert von hinten.\nPrüfen ihren Sitzplatz, kreuzen an und schneiden die Plakette aus.\nAntworten: „Der Gurt ist schmal, das besprechen wir zu Hause.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "Lineale, Scheren, Kofferwaagen, Klebeband für die Plaketten"
+     }
+    ],
+    "kommentar": "Die Kinder verändern etwas an ihrem eigenen Alltag und sehen die Wirkung auf der Waage. Die Plakette steht für „geprüft“, nicht für „bestanden“, damit niemand wegen eines alten Ranzens beschämt wird.",
+    "auftrag": [
+     "22 Minuten",
+     "Packe um, prüfe Gurte, Sitz und Trageweise.",
+     "Zu zweit im Prüfteam",
+     "Prüfbogen, Tafelzeichen, Lineal",
+     "Fertig, wenn alle Punkte angekreuzt sind und die Plakette klebt.",
+     "Dein Partnerkind schaut von hinten mit.",
+     "Prüfbogen und Plakette"
+    ]
+   },
+   {
+    "phase": "Prüfbericht",
+    "min": 12,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Bittet jedes Team um einen Befund: „Das haben wir herausgenommen oder verändert.“\nSchreibt an die Tafel: leicht packen, auf beide Schultern, Oberkante an den Schultern, Sitzen prüfen, jeden Tag bewegen.\nFragt: „Was hilft, wenn man nichts herausnehmen kann?“\nLässt ein Erweitert-Team seine Packliste vorstellen.",
+    "kinder": "Berichten je Team in zwei Sätzen.\nNennen Beispiele zu jedem Tafelpunkt.\nSchlagen vor: „Bücher in der Schule lassen, mit der Lehrerin sprechen.“\nErklären, was sie in der Schule lassen und wie viel Gramm das spart.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel"
+     }
+    ],
+    "kommentar": "Die Befunde werden zu gemeinsamen Regeln. Die Frage nach Dingen, die man nicht allein ändern kann, zeigt, wer Verantwortung mittragen muss."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "ea",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Exit-Ticket",
+     "Blitzlicht"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Sagt: „Schreibe unten auf dem Prüfbogen deinen Vorsatz mit „weil“.“\nLässt freiwillige Kinder ihren Vorsatz vorlesen.\nFragt: „Wann prüfen wir wieder?“ und legt einen Termin fest.\nErinnert: „Bewegen und langes Sitzen unterbrechen gehört auch dazu.“",
+    "kinder": "Schreiben, zum Beispiel „Ich packe abends nach dem Stundenplan, weil dann nichts Unnötiges mitkommt.“\nLesen vor.\nSchlagen vor: „In zwei Wochen.“\nStehen auf und strecken sich noch einmal.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Ein eigener Vorsatz mit Grund verbindet die Prüfung mit dem Alltag. Der Wiederholungstermin macht ihn überprüfbar."
+   }
+  ],
+  "material": "Am Vortag ankündigen: Ranzen so mitbringen wie immer, nicht aufräumen\nJe Kind: Blatt „Prüfbogen“, eigener Ranzen (ohne Ranzen: ein Ersatzranzen der Klasse); Erweitert: Blatt „Packliste“\nJe Gruppe (6): Schnur (etwa 50 cm, Endknoten), 8 Wirbelstücke (Garnrollen, große Holzperlen oder gelochte Korkscheiben), 7 weiche Filzscheiben (mindestens 5 mm, mit Loch), Wortkarten „Wirbel“ und „Bandscheibe“, 1 Lineal\n3 Kofferwaagen (Anzeige in 100-g-Schritten), 12 Scheren, Klebestreifen\n6 Beispielkind-Karten: Team 1 und 4: „30 kg, Grenze 3 kg“; Team 2 und 5: „34 kg, Grenze 3 kg 400 g“; Team 3 und 6: „38 kg, Grenze 3 kg 800 g“. Die Grenze steht auf der Rückseite, Erweitert rechnet zuerst selbst.\nLehrkraft: schwerer Beispielranzen, großes Wirbelsäulenmodell\nVorher ausprobieren: Das Modell muss sich mit den eigenen Teilen auffädeln und biegen lassen, die Waagen müssen einen an der Trageschlaufe hängenden Ranzen anzeigen.",
+  "notizen": "Didaktischer Schwerpunkt\n– Die Stunde prüft den eigenen Alltag. Muskeln als Gegenspieler sind eine eigene Stunde.\n– 10 % ist eine Faustregel zum Prüfen. Kein Kind und kein Elternhaus wird bewertet.\n– Körpergewicht wird nie erfragt. Wer seines kennt, kann zu Hause allein rechnen.\n– Das Modell hat 8 Wirbel, die echte Wirbelsäule 24 Wirbel und dazu Kreuz- und Steißbein.\nTafelbild\n– Überschrift: Gut für den Rücken\n– leicht packen: höchstens 10 % (Körpergewicht durch 10)\n– auf dem Rücken, auf beiden Schultern, Oberkante an den Schultern, Gurte mindestens 4 cm\n– am Platz: Füße auf den Boden, Ellenbogen auf Tischhöhe, Lehne nutzen\n– jeden Tag bewegen, langes Sitzen unterbrechen\nDifferenzierung\n– Basis: Grenze von der Karte ablesen, Prüfbogen mit Partnerhilfe, Satzanfang für den Vorsatz.\n– Erweitert: Grenze selbst berechnen, Blatt „Packliste“ (drei Sterne: Lösung finden und nachrechnen).\n– Lösungen der Packliste: 3400 g; 4700 g; 400 g zu viel; zum Beispiel Deutschbuch in der Schule lassen (3200 g). Eine halb gefüllte Flasche allein spart nur etwa 300 g und reicht nicht.\n– Kinder mit Rollstuhl, Korsett oder Rückenproblemen prüfen ihren Sitzplatz oder ihre Tasche, so wie es für sie passt. Niemand muss den Ranzen aufsetzen.\nSicherheit\n– Ranzen beim Wiegen nur knapp über dem Tisch hängen, Füße frei halten.\n– Ranzen nicht schwingen, Schnur nicht um Finger oder Hals wickeln.\n– Fremde Ranzen nur mit Erlaubnis öffnen. Schmerzen im Rücken den Eltern sagen.\nWenn die Zeit knapp wird\n– Modell nur mit Scheiben bauen, Prüfbericht auf drei Teams kürzen.",
+  "sachanalyse": "Ranzen und Sitzen\n– Ein Schulranzen soll höchstens 10 % des Körpergewichts wiegen und auf dem Rücken statt über einer Schulter getragen werden [[bzgahalt 3–4]]\n– Die Gurte sind mindestens 4 cm breit, die Oberkante schließt mit den Schultern ab [[bzgahalt 3–4]]\n– Gut sitzt man, wenn die Füße ganz auf dem Boden stehen, die Ellenbogen etwa auf Tischhöhe sind und die Lehne den Rücken stützt [[bzgahalt 4]]\n– Gedehnt wird langsam und ohne Wippen [[bzgahalt 4]]\nDie Wirbelsäule\n– Sie hält den Körper aufrecht und verbindet Kopf, Brustkorb, Becken, Schultern, Arme und Beine [[iqws]]\n– Sie hat 7 Halswirbel, 12 Brustwirbel und 5 Lendenwirbel, dazu Kreuz- und Steißbein [[bzgahalt 5, 7]]\n– Bandscheiben zwischen den Wirbeln wirken wie Stoßdämpfer und machen die Wirbelsäule beweglich [[bzgahalt 5, 7]]\n– Bei Kindern bestehen Kreuz- und Steißbein noch aus mehreren Wirbelknochen, die erst nach und nach zusammenwachsen [[iqws]]\nGesundheit\n– Haltungsschäden entstehen zum Beispiel durch einseitige Belastung [[bzgahalt 3]]\n– Sich jeden Tag bewegen und langes Sitzen unterbrechen ist wichtig [[bzgahalt 17]]",
+  "lernvoraussetzungen": "Die Kinder kennen Kilogramm und Gramm und können durch 10 teilen. Sie wissen, dass Knochen den Körper stützen. Wie schwer ihr Ranzen ist, wissen die meisten nicht. Arbeiten in Teams ist bekannt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Kilogramm in Gramm umwandeln und durch 10 teilen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "wissen, dass das Skelett den Körper trägt",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "sorgsam und respektvoll mit den Sachen anderer umgehen",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Die Wirbelsäule ist ein einziger gerader Knochen."
+    },
+    {
+     "t": "Wenn der Ranzen nicht weh tut, ist er nicht zu schwer."
+    },
+    {
+     "t": "Über einer Schulter tragen ist egal."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Grenze auf der Rückseite der Beispielkind-Karte und Bildzeichen an der Tafel",
+     "art": "diff"
+    },
+    {
+     "t": "Packliste mit Rechnen und eigener Lösung für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter Wirbel, Bandscheibe, Gurt, Oberkante am Gegenstand zeigen",
+     "art": "sprache"
+    },
+    {
+     "t": "Waagen und Modellteile vorher prüfen, Ranzen am Vortag ankündigen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann am Modell aus Wirbelstücken, Filzscheiben und Schnur mit eigenen Worten den Bau der Wirbelsäule aus Wirbeln und Bandscheiben erklären.",
+   "Der Schüler kann mit Kofferwaage und Beispielkind-Karte auf 100 Gramm genau das Gewicht des eigenen Ranzens mit der Zehn-Prozent-Grenze vergleichen.",
+   "Der Schüler kann mit dem Prüfbogen im Prüfteam an mindestens drei Punkten den eigenen Ranzen und seine Trageweise prüfen.",
+   "Der Schüler kann am Ende der Stunde begründet einen Vorsatz für den eigenen Rücken formulieren."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Prüfbogen",
+   "s": {
+    "titel": "Ranzen-TÜV: Prüfbogen",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "text": "**Die Grenze:** Höchstens **10 %** des Körpergewichts. Rechne: Körpergewicht durch 10.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "zellen": [
+      [
+       "Waage",
+       "kg und g"
+      ],
+      [
+       "Unser Beispielkind wiegt",
+       ""
+      ],
+      [
+       "Seine Grenze für den Ranzen",
+       ""
+      ],
+      [
+       "Mein Ranzen vorher",
+       ""
+      ],
+      [
+       "Mein Ranzen nach dem Umpacken",
+       ""
+      ]
+     ],
+     "zl": 5,
+     "sp": 2,
+     "kopf": true,
+     "zh": 7,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "zellen": [
+      [
+       "Prüfpunkt",
+       "ja",
+       "noch nicht"
+      ],
+      [
+       "Er wiegt höchstens so viel wie die Grenze.",
+       "",
+       ""
+      ],
+      [
+       "Die Gurte sind mindestens 4 cm breit.",
+       "",
+       ""
+      ],
+      [
+       "Er sitzt auf beiden Schultern.",
+       "",
+       ""
+      ],
+      [
+       "Die Oberkante schließt mit den Schultern ab.",
+       "",
+       ""
+      ],
+      [
+       "Am Platz: Füße ganz auf dem Boden.",
+       "",
+       ""
+      ],
+      [
+       "Am Platz: Ellenbogen etwa auf Tischhöhe.",
+       "",
+       ""
+      ],
+      [
+       "Am Platz: Die Lehne stützt den Rücken.",
+       "",
+       ""
+      ]
+     ],
+     "zl": 8,
+     "sp": 3,
+     "kopf": true,
+     "zh": 6,
+     "align": "links",
+     "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Mein Vorsatz: Ab morgen …, weil …",
+     "loesung": "Beispiel: Ab morgen packe ich abends nach dem Stundenplan, weil mein Rücken dann nichts Unnötiges trägt.",
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20220%20220%22%20width%3D%22440%22%20height%3D%22440%22%20font-family%3D%22Arial%2C%20sans-serif%22%3E%3Ccircle%20cx%3D%22110%22%20cy%3D%22110%22%20r%3D%22104%22%20fill%3D%22none%22%20stroke%3D%22%23222%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%228%206%22/%3E%3Ccircle%20cx%3D%22110%22%20cy%3D%22110%22%20r%3D%2290%22%20fill%3D%22none%22%20stroke%3D%22%23222%22%20stroke-width%3D%225%22/%3E%3Ctext%20x%3D%22110%22%20y%3D%2270%22%20font-size%3D%2226%22%20text-anchor%3D%22middle%22%20fill%3D%22%23222%22%3ERanzen%3C/text%3E%3Ctext%20x%3D%22110%22%20y%3D%22102%22%20font-size%3D%2230%22%20text-anchor%3D%22middle%22%20fill%3D%22%23222%22%3EGEPR%C3%9CFT%3C/text%3E%3Ctext%20x%3D%22110%22%20y%3D%22138%22%20font-size%3D%2217%22%20text-anchor%3D%22middle%22%20fill%3D%22%23222%22%3EN%C3%A4chste%20Pr%C3%BCfung%3A%3C/text%3E%3Cline%20x1%3D%2255%22%20y1%3D%22166%22%20x2%3D%22165%22%20y2%3D%22166%22%20stroke%3D%22%23222%22%20stroke-width%3D%221.5%22/%3E%3C/svg%3E",
+     "ratio": 1,
+     "breite": 20,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Packliste (Erweitert)",
+   "s": {
+    "titel": "Ein schwerer Tag: Was bleibt hier?",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "text": "Rechenbeispiel: Kim wiegt **34 kg**. Heute sind **Mathe** und **Deutsch**. In der Pause gibt es Frühstück.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "zellen": [
+      [
+       "Ding",
+       "Gewicht",
+       "Nehme ich mit?"
+      ],
+      [
+       "leerer Ranzen",
+       "1200 g",
+       ""
+      ],
+      [
+       "Mäppchen",
+       "300 g",
+       ""
+      ],
+      [
+       "volle Brotdose",
+       "400 g",
+       ""
+      ],
+      [
+       "volle Trinkflasche",
+       "600 g",
+       ""
+      ],
+      [
+       "Mathebuch und Heft",
+       "700 g",
+       ""
+      ],
+      [
+       "Deutschbuch",
+       "600 g",
+       ""
+      ],
+      [
+       "Atlas",
+       "500 g",
+       ""
+      ],
+      [
+       "Sammelalbum",
+       "400 g",
+       ""
+      ]
+     ],
+     "zl": 9,
+     "sp": 3,
+     "kopf": true,
+     "zh": 7,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "anw": "Wie viel darf Kims Ranzen höchstens wiegen? Gib Gramm an.",
+     "loesung": "34 kg durch 10 sind 3 kg 400 g, also 3400 g.",
+     "niveau": 1,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Wie viel wiegt alles zusammen?",
+     "loesung": "1200 + 300 + 400 + 600 + 700 + 600 + 500 + 400 = 4700 g",
+     "niveau": 2,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Lass Atlas und Album weg. Wie viel Gramm sind noch zu viel?",
+     "loesung": "4700 g − 900 g = 3800 g. Das sind 400 g zu viel.",
+     "niveau": 2,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Finde eine Lösung für Kim. Rechne nach. Trinken muss Kim können!",
+     "loesung": "Beispiel: Das Deutschbuch bleibt in der Schule: 3800 g − 600 g = 3200 g. Das passt.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

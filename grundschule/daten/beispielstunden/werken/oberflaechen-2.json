@@ -1,0 +1,429 @@
+{
+ "thema": "werken/oberflaechen",
+ "titel": "Erst glatt, dann wieder rau: Was macht Wasser mit dem Holz?",
+ "kurz": "Die Kinder fühlen, wie Wasser Holz aufraut, schleifen ihren Anhänger ein zweites Mal und bemalen ihn mit verdünnter Farbe.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Holzoberflächen durch Anfeuchten und Schleifen vorbereiten und farbig gestalten",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-we-8",
+    "t": "das Schleifen zur Oberflächenbearbeitung von Flächen und Kanten"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, was Wasser mit Holz macht, und male meinen eigenen Anhänger.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit geschlossenen Augen",
+     "mass": "treffend",
+     "inhalt": "den Unterschied zwischen angefeuchtetem und trockenem Holz",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit den Wortkarten glatt und rau",
+     "erw": "mit einem Vergleich, zum Beispiel „wie feiner Sand“"
+    },
+    "daw": "erkunden"
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am eigenen Anhänger",
+     "mass": "in der richtigen Reihenfolge und entlang der Maserung",
+     "inhalt": "die Arbeitsschritte Anfeuchten, Trocknen und Nachschleifen",
+     "op": "ausführen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit Schleifklotz an der großen Fläche, die Schritte an der Tafel als Bilder",
+     "erw": "zusätzlich mit gebrochenen Kanten"
+    },
+    "daw": "ausfuehren",
+    "quelle": {
+     "id": "th26-we-8",
+     "t": "das Schleifen zur Oberflächenbearbeitung von Flächen und Kanten"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit verdünnter Farbe",
+     "mass": "nach dem eigenen Entwurf",
+     "inhalt": "einen Holzanhänger",
+     "op": "gestalten"
+    },
+    "th": [
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit zwei Farben und großen Flächen",
+     "erw": "mit einer begründeten Wahl zwischen Tusche und deckender Farbe"
+    },
+    "daw": "ausfuehren",
+    "quelle": {
+     "id": "th26-we-8",
+     "t": "im gestalterischen Prozess kreativ eigene Ideen umsetzen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am bemalten Probebrettchen",
+     "mass": "durch Fühlen beider Hälften",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum man Holz vor dem Streichen anfeuchtet, trocknet und noch einmal schleift"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Wir befeuchten zuerst, weil …“",
+     "erw": "mit den Wörtern Fasern aufstellen und nachschleifen und einem Rat für ein anderes Werkstück"
+    },
+    "daw": "praesentieren"
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Fühlprobe mit geschlossenen Augen",
+    "min": 10,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Gibt jedem Paar zwei Probebrettchen mit Bleistiftstrich in der Mitte (Hälfte A und B) und einen Schwamm.\nSagt: „Augen zu. Streich mit den Fingerkuppen über das Brettchen. Welches Wort passt?“\nLässt auf jedem Brettchen nur Hälfte A leicht betupfen, mit ausgedrücktem Schwamm.\nLässt Namen auf die Rückseite schreiben und die Brettchen zum Trocknen ans warme Fenster oder auf die Fensterbank über der Heizung legen.\nFragt: „Was meinst du: Fühlt sich A später noch genauso an wie B?“",
+    "kinder": "Fühlen mit geschlossenen Augen und sagen: „glatt“, „weich“, „kühl“.\nBetupfen ihre Hälfte A.\nLegen die Brettchen mit der nassen Seite nach oben ab.\nVermuten: „Gleich.“ „A wird dunkler.“ „A wird rau.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "25 Probebrettchen, Schwämme, Wasserschälchen"
+     }
+    ],
+    "kommentar": "Die Kinder halten zuerst den Ausgangszustand in den Fingern fest. Die offene Vermutung trägt durch die Trockenzeit."
+   },
+   {
+    "phase": "Anhänger wässern",
+    "min": 7,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Vormachen",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Zeigt die Anhänger (vorgeschliffen, mit Loch) und erklärt das Ziel: ein bemalter Anhänger zum Verschenken.\nSagt: „Wir machen dasselbe wie beim Brettchen, aber auf beiden Seiten: leicht anfeuchten, nicht baden.“\nLässt Namen mit Bleistift am Rand notieren und die Anhänger zum Trocknen legen. Hat jemand keinen warmen Platz, föhnt nur die Lehrkraft.",
+    "kinder": "Suchen sich einen Anhänger aus.\nBetupfen beide Seiten mit ausgedrücktem Schwamm.\nLegen den Anhänger auf zwei Holzstäbchen, damit unten Luft hinkommt.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "24 Anhänger und Ersatz, Holzstäbchen, Föhn für die Lehrkraft"
+     }
+    ],
+    "kommentar": "Das Wässern kommt vor dem Entwurf, so wird die Trockenzeit genutzt und niemand wartet untätig.",
+    "auftrag": [
+     "7 Minuten",
+     "Befeuchte deinen Anhänger auf beiden Seiten ganz leicht.",
+     "Allein",
+     "Vormachen der Lehrkraft, Bildkarte 1",
+     "Fertig, wenn der Anhänger ohne Tropfen auf den Stäbchen liegt.",
+     "Das Nachbarkind schaut: keine Pfütze?",
+     "Anhänger anfeuchten"
+    ]
+   },
+   {
+    "phase": "Entwurf zeichnen",
+    "min": 13,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Verteilt Papier mit zwei aufgezeichneten Umrissen des Anhängers.\nSagt: „Plane große Formen. Dünne Linien verlaufen mit verdünnter Farbe leicht.“\nStellt die Farbwahl vor: verdünnte Acrylfarbe oder Tusche.\nGibt den schnellen Kindern zwei kleine Probeplättchen: „Eines Tusche, eines deckende Farbe. Vergleiche.“",
+    "kinder": "Zeichnen zwei Ideen in die Umrisse und kreisen eine ein.\nBasis: wählt zwei Farben.\nErweitert: bemalt die zwei Probeplättchen und legt sie zum Trocknen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Entwurfsblätter (selbst gezeichnete Umrisse), Buntstifte, Probeplättchen"
+     }
+    ],
+    "kommentar": "Der Entwurf entlastet das spätere Malen. Die Probeplättchen geben den schnellen Kindern eine eigene Untersuchung.",
+    "auftrag": [
+     "13 Minuten",
+     "Zeichne zwei Muster und wähle eines aus.",
+     "Allein",
+     "Umrisse auf dem Papier",
+     "Fertig, wenn eine Idee eingekreist ist und die Farben feststehen.",
+     "Zeige dem Nachbarkind deine Idee: Sind die Formen groß genug?",
+     "Entwurf für den Anhänger"
+    ]
+   },
+   {
+    "phase": "Was ist passiert?",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Lässt die Probebrettchen holen und mit geschlossenen Augen A und B fühlen.\nFragt: „Was ist anders? Warum wohl, obwohl alles wieder trocken ist?“\nSammelt Vermutungen und gibt dann die Wörter: „Holz besteht aus Fasern. Durch Wasser haben sie sich aufgestellt.“\nFragt: „Was würde passieren, wenn wir jetzt gleich malen, ohne zuvor zu befeuchten?“\nEntwickelt das Tafelbild: anfeuchten, trocknen, schleifen, streichen.",
+    "kinder": "Fühlen beide Hälften.\nSagen: „A ist rau, B ist noch glatt.“\nVermuten: „Da steht etwas hoch.“\nFolgern: „Die Farbe ist auch nass. Dann wird alles rau.“\nLesen die vier Schritte mit.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Probebrettchen, Wortkarten glatt, rau, Fasern, Tafelbild"
+     }
+    ],
+    "kommentar": "Die Überraschung wird gefühlt, bevor das Fachwort fällt. Die Vorhersage für das Malen wird am Ende am selben Brettchen geprüft."
+   },
+   {
+    "phase": "Fein nachschleifen",
+    "min": 10,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Vormachen",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Macht vor: Schleifpapier um den Klotz, mit wenig Druck in Richtung der Maserung, bis es sich glatt anfühlt.\nSagt: „Schleife deinen Anhänger und beim Brettchen nur Hälfte A. Hälfte B bleibt, wie sie ist.“\nSagt zu den geübten Kindern: „Fahr einmal schräg über jede Kante, dann ist sie nicht mehr scharf.“\nLässt den Staub mit einem trockenen Tuch abwischen, nicht pusten.",
+    "kinder": "Prüfen mit den Fingern, ob der Anhänger trocken ist.\nSchleifen beide Seiten des Anhängers und die Hälfte A.\nFühlen zwischendurch und hören auf, wenn es glatt ist.\nErweitert: brechen die Kanten.\nWischen den Staub in den Eimer.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Schleifklötze, Schleifpapier Körnung 180 oder feiner, trockene Tücher"
+     }
+    ],
+    "kommentar": "Nur Hälfte A wird nachgeschliffen. So entsteht am selben Brettchen ein fairer Vergleich zwischen vorbehandelt und unbehandelt.",
+    "auftrag": [
+     "10 Minuten",
+     "Schleife den Anhänger und Hälfte A entlang der Maserung glatt.",
+     "Allein, Schleifklotz je Kind",
+     "Bildkarte 3, Vormachen",
+     "Fertig, wenn keine raue Stelle mehr zu fühlen ist.",
+     "Mit geschlossenen Augen selbst prüfen",
+     "Nachschleifen"
+    ]
+   },
+   {
+    "phase": "Streifen und Muster malen",
+    "min": 20,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Vormachen"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Sagt: „Zuerst ein Farbstreifen quer über beide Hälften des Brettchens. Dann dein Anhänger.“\nZeigt: wenig Farbe am Pinsel, dünn auftragen.\nGeht herum, erinnert an den Entwurf und daran, erst eine Seite trocknen zu lassen.\nSammelt Pinsel im Wasserglas.",
+    "kinder": "Ziehen mit einem Pinselstrich einen Streifen über A und B und legen das Brettchen ans Warme.\nMalen ihr Muster auf die Vorderseite des Anhängers.\nErweitert: entscheidet anhand der Probeplättchen zwischen Tusche und deckender Farbe und sagt warum.\nWer fertig ist, schreibt den Namen oder ein Zeichen auf die trockene Rückseite oder zieht eine Schnur ein.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "verdünnte Acrylfarbe auf Wasserbasis, Tusche, Pinsel, Wassergläser, Unterlagen, Malkittel, Schnüre"
+     }
+    ],
+    "kommentar": "Die verdünnte Farbe lässt das Holz durchscheinen. Der Streifen wird zuerst gemalt, damit er bis zum Vergleich trocknet.",
+    "auftrag": [
+     "20 Minuten",
+     "Male erst den Streifen auf das Brettchen, dann dein Muster auf den Anhänger.",
+     "Allein",
+     "Entwurf, Vormachen",
+     "Fertig, wenn Streifen und Vorderseite bemalt und die Pinsel im Glas sind.",
+     "Vergleich mit dem Entwurf",
+     "Bemalen"
+    ]
+   },
+   {
+    "phase": "Vergleichen und aufräumen",
+    "min": 12,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Partnerkontrolle",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Lässt Ämter wählen: Pinsel waschen, Unterlagen wischen, Farbe verschließen.\nNach dem Aufräumen: „Hol dein Brettchen. Streifen trocken? Fühle A und B.“ (Ist er noch feucht, wird in der nächsten Stunde gefühlt und heute das Ersatzbrettchen der Lehrkraft benutzt.)\nFragt: „Stimmt unsere Vorhersage?“",
+    "kinder": "Räumen in ihrem Amt auf und waschen die Hände.\nFühlen mit geschlossenen Augen beide Hälften auf dem Farbstreifen.\nSagen dem Partnerkind einen Weil-Satz.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Ersatzbrettchen der Lehrkraft, am Vortag so vorbereitet und bemalt"
+     }
+    ],
+    "kommentar": "Der Vergleich beantwortet die Frage mit den eigenen Fingern. Das Ersatzbrettchen sichert das Ergebnis, falls die Farbe noch nicht trocken ist.",
+    "auftrag": [
+     "12 Minuten",
+     "Räume auf und vergleiche dann A und B auf dem Streifen.",
+     "Allein, dann zu zweit",
+     "Aufgabenkarten für die Ämter",
+     "Fertig, wenn dein Platz sauber ist und du einen Weil-Satz gesagt hast.",
+     "Das Partnerkind fühlt nach.",
+     "Aufräumen und Fühlvergleich"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Zielscheibe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Legt Anhänger und Brettchen in die Mitte, ohne Anfassen der nassen Stücke.\nFragt: „Du willst eine Holzkiste bemalen. Was rätst du?“\nLässt auf der Zielscheibe einschätzen: „Meine Fläche ist glatt“ und „Mein Muster gefällt mir“.",
+    "kinder": "Nennen die vier Schritte.\nAntworten: „Erst nass machen, trocknen, schleifen, dann malen.“\nKleben je einen Punkt auf die Zielscheibe.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Zielscheibe auf Plakat, Klebepunkte"
+     }
+    ],
+    "kommentar": "Der Rat für ein neues Werkstück zeigt, ob die Reihenfolge verstanden ist und nicht nur befolgt wurde."
+   }
+  ],
+  "material": "Je Kind: 1 Holzanhänger (Buche oder Kiefer, 1 cm dick, mindestens 6 cm breit, gebohrtes Loch, vorgeschliffen), 2 Holzstäbchen als Unterlage, 1 Schnur\nJe Kind: 1 Probebrettchen (etwa 12 cm × 6 cm, gleiches Holz, fein geschliffen, Strich in der Mitte, Hälften A und B beschriftet)\nFür die Lehrkraft: 1 Ersatzbrettchen, am Vortag fertig vorbehandelt und mit Streifen bemalt\nJe Kind: Schleifklotz, Schleifpapier Körnung 180 oder feiner, trockenes Tuch, Pinsel, Entwurfspapier mit zwei Umrissen\nJe Paar: Schwamm und Wasserschälchen. Je Tisch: verdünnte Acrylfarbe auf Wasserbasis in drei Farben, Wasserglas, Unterlage\nBasis: großer Anhänger, zwei Farben, Schleifklotz. Erweitert: 2 Probeplättchen, Tusche und deckende Farbe\nWortkarten glatt, rau, Fasern; vier Bildkarten (anfeuchten, trocknen, schleifen, streichen); Zielscheibe, Klebepunkte; 3 Aufgabenkarten für die Ämter (Pinsel waschen, Unterlagen wischen, Farbe verschließen); Föhn nur für die Lehrkraft",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Wasser stellt Holzfasern auf. Darum wird vor dem Streichen angefeuchtet, getrocknet und noch einmal geschliffen.\n– Geschützt wird hier nicht mit Wachs oder Öl. Es geht um Vorbehandeln und farbiges Gestalten.\n\nVorher ausprobieren\n– Probebrettchen befeuchten und trocknen: Hälfte A muss sich spürbar rauer anfühlen als B. Sonst ein anderes Holz oder feiner vorschleifen.\n– Trockenzeit am vorgesehenen Platz messen: höchstens 25 Minuten.\n– Farbe so verdünnen, dass die Maserung durchscheint und nichts tropft. Streifen auf A und B fühlen.\n\nTafelbild\n– Überschrift: Glatt, rau und wieder glatt\n– 1 anfeuchten · 2 trocknen lassen · 3 fein schleifen · 4 streichen\n– Merksatz: Wasser stellt die Fasern auf. Darum feuchten wir vor dem Streichen an und schleifen noch einmal.\n\nDifferenzierung\n– Basis: große Fläche, zwei Farben, Schleifklotz, Bildkarten, Satzanfang „Wir befeuchten zuerst, weil …“.\n– Erweitert: Kanten brechen, an zwei Probeplättchen Tusche und deckende Farbe vergleichen und die Wahl begründen.\n– Motorik: Das Brettchen mit einem Antirutschtuch unterlegen. Wer schwer greift, bekommt einen größeren Klotz.\n– Früher fertig: Rückseite gestalten, wenn die Vorderseite trocken ist, oder eine Schnur einziehen.\n\nSicherheit\n– Nur Farben und Tusche auf Wasserbasis, nichts Lösungsmittelhaltiges. Gut lüften.\n– Schleifstaub feucht vom Tisch wischen oder absaugen, nicht pusten. Anhänger nur mit trockenem Tuch.\n– Föhn bedient ausschließlich die Lehrkraft, weit weg vom Wasser.\n– Malkittel tragen, Tusche macht Flecken. Nach der Arbeit Hände waschen.\n\nWenn die Zeit knapp wird\n– Nur eine Entwurfsidee zeichnen.\n– Die Rückseite der Anhänger und die Schnur entfallen.\n– Den Fühlvergleich am Farbstreifen in die nächste Stunde legen und heute das Ersatzbrettchen nutzen.",
+  "sachanalyse": "Vorbereiten und Streichen\n– Vor dem Streichen wird das Holz leicht angefeuchtet, getrocknet und nochmals geschliffen, damit sich die Fasern nicht erst beim Streichen aufstellen [[lihhwz]]\n– Laubsägearbeiten lassen sich mit Tusche oder verdünnter Acrylfarbe bemalen, einfarbige Flächen kann man danach wachsen oder ölen [[lihhwz]]\nSchleifen und Glätten\n– Beim Wasserrad der Handreichung werden Flächen und Kanten mit Schleifklotz und Schleifpapier geschliffen [[swk 22]]\n– Dort wird das Material mit Gefäß oder Schwamm gewässert und dann getrocknet [[swk 22]]\n– Dort folgt die Behandlung der Oberfläche mit wasserlöslichem Lack, Pinsel und Unterlage [[swk 22]]\n– Die Raspel trägt größere Mengen ab und hinterlässt eine raue Oberfläche, die sich durch Feilen glätten lässt [[swk 39]]\n– Die Flachfeile mit Hieb 2 dient zum Feilen von Rundungen oder Schrägen, zum Entgraten und Glätten [[swk 39]]\n– Werden Leisten gebeizt, ist die Gefahrstoffverordnung zu beachten [[swk 30, 31]]",
+  "lernvoraussetzungen": "Die Kinder kennen den Unterschied zwischen glatt und rau und haben schon mit Pinsel und Wasserfarbe gearbeitet. Schleifpapier haben manche bereits benutzt. Arbeitsschritte in fester Reihenfolge einzuhalten, fällt nicht allen leicht.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Oberflächen mit den Fingern vergleichen und benennen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "einen Pinsel sparsam mit Farbe füllen",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "Schritte in vorgegebener Reihenfolge ausführen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "den eigenen Platz sauber halten",
+     "kb": "selbst",
+     "tz": [
+      2,
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Wenn das Holz wieder trocken ist, ist es genauso wie vorher."
+    },
+    {
+     "t": "Einmal schleifen reicht immer."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Basis mit großer Fläche und zwei Farben, Erweitert mit Kanten und Farbvergleich",
+     "art": "diff"
+    },
+    {
+     "t": "Bildkarten zu den vier Schritten",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter glatt, rau und Fasern mit Fühlprobe verbinden",
+     "art": "sprache"
+    },
+    {
+     "t": "Brettchen, Anhänger mit Loch und Ersatzbrettchen vorbereiten",
+     "art": "material"
+    },
+    {
+     "t": "Trockenplatz und Ämter festlegen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können mit geschlossenen Augen treffend den Unterschied zwischen angefeuchtetem und trockenem Holz beschreiben.",
+   "Die Schülerinnen und Schüler können am eigenen Anhänger in der richtigen Reihenfolge und entlang der Maserung die Arbeitsschritte Anfeuchten, Trocknen und Nachschleifen ausführen.",
+   "Die Schülerinnen und Schüler können mit verdünnter Farbe nach dem eigenen Entwurf einen Holzanhänger gestalten.",
+   "Die Schülerinnen und Schüler können am bemalten Probebrettchen durch Fühlen beider Hälften begründen, warum man Holz vor dem Streichen anfeuchtet, trocknet und noch einmal schleift."
+  ]
+ },
+ "blaetter": []
+}

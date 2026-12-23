@@ -1,0 +1,540 @@
+{
+ "thema": "mathe/zahlenraum-million",
+ "titel": "Passen alle ins Stadion? Der Planungsstab rechnet ungefähr",
+ "kurz": "Als Planungsstab entscheiden die Kinder mit ab- und aufgerundeten Zahlen, ob Plätze, Wasser und Becher für ein Stadionfest reichen.",
+ "klasse": "4",
+ "dauer": 45,
+ "funktion": "Übung",
+ "plan": {
+  "grobziel": "Große Zahlen auf Tausender abrunden, aufrunden und vergleichen, um Fragen wie „Reicht das?“ zu entscheiden",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Zahl und Operation",
+   "quelle": {
+    "id": "th26-m-2",
+    "t": "Zahlen vergleichen, der Größe nach ordnen und Nachbarzahlen bestimmen"
+   }
+  },
+  "amk": [
+   "Mathematisch modellieren",
+   "Mathematisch kommunizieren"
+  ],
+  "kinderziel": "Heute entscheiden wir als Planungsstab, wann ungefähr rechnen reicht und wie wir dabei sicher sind.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an Situationen rund um das Stadionfest",
+     "mass": "begründet",
+     "inhalt": "",
+     "op": "entscheiden",
+     "nach": "ob eine genaue Zahl nötig ist"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch modellieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit den vier Situationskarten",
+     "erw": "mit einem eigenen Beispiel für „genau“ und für „ungefähr“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "bei den Lagen des Planungsstabs",
+     "mass": "richtig",
+     "inhalt": "die Zahlen auf Tausender",
+     "op": "abrunden und aufrunden"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mathematisch modellieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Nachbartausender-Streifen",
+     "erw": "ohne Streifen und bei knappen Lagen selbst zur genauen Rechnung wechseln"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "aus der Richtung des Rundens",
+     "mass": "schlüssig",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "ob die echte Summe darüber oder darunter liegt"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satz „Die echte Zahl ist größer, weil …“",
+     "erw": "mit einem erfundenen Fall, in dem das übliche Runden täuscht"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in der Rolle als Presse oder als Stabsmitglied",
+     "mass": "sachlich",
+     "inhalt": "Nachfragen zu einer Entscheidung",
+     "op": "stellen und beantworten"
+    },
+    "th": [
+     "sozial",
+     "methode"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit der Fragekarte der Presse",
+     "erw": "mit einer eigenen kritischen Nachfrage"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Erzählen",
+     "Blitzlicht"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Liest die Meldung vor: „Eilmeldung für den Planungsstab! Morgen ist Stadionfest. Das Stadion hat 50 000 Plätze. An Kasse 1 wurden 28 700 Karten verkauft, an Kasse 2 19 800. In fünf Minuten will die Presse wissen: Dürfen alle hinein?“\nSchreibt die drei Zahlen an.\nFragt: „Habt ihr Zeit, lange zu rechnen? Was würdet ihr jetzt tun?“",
+    "kinder": "Hören die Meldung und vergleichen die Zahlen.\nÄußern reihum kurz: „ungefähr rechnen“, „genau zusammenzählen“, „runden“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel, Meldung aus den Notizen"
+     }
+    ],
+    "kommentar": "Die Frage verlangt eine Entscheidung und keine Zahl. Solche indirekten Überschlagsfragen verlangen eine begründete Entscheidung [[pkepkue]]."
+   },
+   {
+    "phase": "Erste Stabssitzung",
+    "min": 8,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Think-Pair-Share",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1,
+     2,
+     3
+    ],
+    "lehrer": "Zeigt vier Situationen (Notizen): „Genau oder ungefähr? Sagt, warum.“\nZurück zum Einlass: „Wie rundet ihr, damit ihr der Presse sicher Ja sagen dürft?“\nSchreibt 29 000 + 20 000 = 49 000 an und fragt: „Kommen in Wahrheit mehr oder weniger als 49 000?“",
+    "kinder": "Ordnen zu zweit zu und begründen: „Wechselgeld muss genau sein.“\nSchlagen vor, beide Zahlen aufzurunden.\nErkennen am Vergleich: „Beide Zahlen haben wir größer gemacht. Also kommen weniger als 49 000. Alle passen hinein.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Vier Situationskarten, Tafel"
+     }
+    ],
+    "kommentar": "Am ersten Fall wird die Denkweise gemeinsam geklärt: Wer beide Zahlen aufrundet, weiß, dass die echte Summe darunter liegt [[pkepkue]]."
+   },
+   {
+    "phase": "Krisenstab",
+    "min": 14,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Rollenspiel",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2,
+     3,
+     4
+    ],
+    "lehrer": "Verteilt Bogen und Rollenschilder: Leitung, Kasse, Sicherheit, Presse. Bei jeder Lage wandern die Schilder im Kreis.\nErklärt: „Sicherheit rundet, Leitung entscheidet, Presse fragt nach. Die Kasse rechnet erst danach genau und prüft.“\nFragt am Tisch: „Habt ihr bei dieser Lage lieber zu wenig oder zu viel angenommen? Warum?“\nFragt bei Lage 3: „Was, wenn Abrunden und Aufrunden verschiedene Antworten geben?“",
+    "kinder": "Lesen die Lage, tragen abgerundete und aufgerundete Zahlen ein und entscheiden.\nPresse fragt: „Liegt die echte Zahl höher oder niedriger?“\nKasse rechnet genau und bestätigt oder widerspricht.\nStellen bei Lage 3 fest: „48 000 reicht nicht, 50 000 reicht. Wir müssen genau rechnen.“\nSchnelle Teams bearbeiten die Sternfrage.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Team: 4 Rollenschilder; Nachbartausender-Streifen, Fragekarte der Presse"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Bei Vorrat rechnet man sicherheitshalber mit weniger, beim Einlass mit mehr Gästen. Lage 3 zeigt, dass Überschlagen auch nicht ausreichen kann.",
+    "auftrag": [
+     "14 Minuten",
+     "Entscheidet jede Lage mit gerundeten Zahlen und begründet.",
+     "In der Vierergruppe mit wechselnden Rollen",
+     "Nachbartausender-Streifen, Fragekarte",
+     "Fertig, wenn alle drei Lagen eine Entscheidung mit Grund haben.",
+     "Die Kasse rechnet genau nach.",
+     "Entscheidungsbogen"
+    ]
+   },
+   {
+    "phase": "Pressekonferenz",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Stellt drei Stühle als Podium auf. Für jede Lage stellt sich ein Team, ein zweites ergänzt.\nLässt die anderen als Presse fragen: „Woran sehen Sie, dass die echte Zahl höher oder niedriger liegt?“\nFragt zum Schluss: „Bei welcher Lage hättet ihr ohne genaue Rechnung falsch entscheiden können?“",
+    "kinder": "Stellen ihre Entscheidung vor, zum Beispiel: „Zu viele Karten. Schon abgerundet sind es 50 000.“\nFragen als Presse nach und hören die Begründung.\nNennen Lage 3 als knappen Fall.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "drei Stühle"
+     }
+    ],
+    "kommentar": "Die kritische Nachfrage zwingt dazu, die Richtung des Rundens in Worte zu fassen. Manche Kinder schließen aus einem Überschlag sonst vorschnell, dass etwas nicht reicht [[pkepkueu]].",
+    "auftrag": [
+     "9 Minuten",
+     "Stellt eure Entscheidung vor und antwortet der Presse.",
+     "Zwei Teams je Lage, alle anderen fragen",
+     "Satz „Die echte Zahl ist größer oder kleiner, weil …“",
+     "Fertig, wenn alle drei Lagen geklärt sind.",
+     "Die Klasse stimmt zu oder fragt nach.",
+     "Pressekonferenz"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 7,
+    "soz": [
+     "ea",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Exit-Ticket",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Schreibt an: „Im Bus sind 56 Plätze. Es kommen 28 und 23 Kinder. Runde so, dass du sicher bist, und schreibe einen Grund.“\nLässt danach mit dem Daumen einschätzen: „Ich weiß, wann ich aufrunde.“\nFragt: „Wann wäre euch ungefähr zu wenig?“",
+    "kinder": "Schreiben zum Beispiel: „30 + 30 = 60, das ist zu grob. Ich rechne 30 + 25 = 55, also passen alle.“ oder „Genau 51.“\nZeigen ihre Einschätzung und nennen Beispiele wie Wechselgeld.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "kleine Zettel"
+     }
+    ],
+    "kommentar": "Die kleine Aufgabe zeigt, ob der Gedanke auch bei anderen Zahlen trägt und ob Kinder merken, wann grobes Runden nicht entscheidet."
+   }
+  ],
+  "material": "Je Kind: Entscheidungsbogen „Stadionfest: Passt das?“, Bleistift\nJe Team (6): 4 Rollenschilder (Leitung, Kasse, Sicherheit, Presse), 1 Fragekarte „Liegt die echte Zahl höher oder niedriger? Woran sehen Sie das?“\nBasis: je Team 6 Nachbartausender-Streifen, einer für jede Zahl auf dem Bogen (Papierstreifen mit 11 Strichen und zwei leeren Kästchen an den Enden)\n4 Situationskarten für die Tafel, 3 Stühle, kleine Zettel, Timer",
+  "notizen": "Didaktischer Schwerpunkt\n– Bei „Reicht das?“ zählt die Richtung des Rundens: Man muss wissen, ob die echte Zahl darüber oder darunter liegt.\n– Beide aufgerundet und es passt: dann passt es sicher. Beide abgerundet und es sind genug oder schon zu viele: dann gilt das in Wahrheit erst recht.\nText zum Vorlesen\n– Die Meldung steht wörtlich in der ersten Phase.\nSituationskarten\n– „Die Kasse gibt einem Gast Wechselgeld zurück.“ (genau)\n– „Die Zeitung schreibt, wie viele Menschen beim Fest waren.“ (ungefähr)\n– „Reichen die Bänke für alle Gäste?“ (ungefähr, solange das Ergebnis eindeutig ist)\n– „Am Abend wird das Geld in der Kasse abgerechnet.“ (genau)\nLösungen\n– Einlass: 29 000 + 20 000 = 49 000, alle passen hinein (genau 48 500).\n– Lage 1: abgerundet 50 000, es reicht (genau 51 200). Lage 2: abgerundet 50 000, zu viele (genau 50 800). Lage 3: 48 000 oder 50 000, genau 48 700, es reicht.\n– Exit-Ticket: 28 + 23 = 51, alle passen. Auf Zehner aufgerundet 30 + 30 = 60: Das entscheidet nicht. 30 + 25 = 55 entscheidet.\nDifferenzierung\n– Basis: Nachbartausender-Streifen in der Hand: Enden beschriften, Zahl ankreuzen, dann ab- und aufrunden. Als Sicherheit mit dem Streifen starten.\n– Erweitert: ohne Streifen, Sternfrage zum täuschenden Runden, bei Lage 3 selbst begründen, warum nur genaues Rechnen hilft.\n– Alle übernehmen reihum jede Rolle.\nWenn die Zeit knapp wird\n– Nur zwei Situationskarten, in der Pressekonferenz Lage 2 und 3.\n– Lage 1 wird gemeinsam an der Tafel gelöst, die Sternfrage wird Zusatz.",
+  "sachanalyse": "Überschlagen statt genau rechnen\n– Im Alltag ist ein genaues Ergebnis nicht immer nötig, möglich oder sinnvoll [[pkemhuew]]\n– Beim Überschlagen sind alle Zahlen bekannt, beim Schätzen sind Werte unbekannt und werden abgeschätzt [[pkemhuew]]\n– Es gibt nicht den einen Überschlag und nicht die eine Schreibweise dafür [[pkepkue]]\n– Geschicktes Runden folgt keinem festen Verfahren, das schematische den Rundungsregeln [[pkemhuew]]\nFragen, die eine Entscheidung verlangen\n– „Reicht das Geld?“ verlangt eine begründete Entscheidung, keine Ergebniszahl [[pkepkue]]\n– Rundet man beide Zahlen auf, ist der Überschlag sicher größer als das genaue Ergebnis [[pkepkue]]\n– Nach dreimaligem Aufrunden liegt das genaue Ergebnis auf jeden Fall unter dem Überschlag [[pkepkueu]]\nSchwierigkeiten und Unterrichtsidee\n– Kinder schließen nicht selten aus dem Überschlag, dass Geld nicht reicht, obwohl das genaue Ergebnis darunter liegt [[pkepkueu]]\n– Sachsituationen lassen sich begründet sortieren: Überschlag genügt oder genaue Rechnung nötig [[pkepkueu]]",
+  "lernvoraussetzungen": "Die Kinder lesen Zahlen bis 1 000 000, kennen Nachbartausender und haben Runden schon kennengelernt. Sie addieren glatte Tausender sicher und große Zahlen schriftlich.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Nachbartausender einer Zahl bestimmen",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "Zahlen mit fünf Stellen addieren und vergleichen",
+     "kb": "sach",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "eine Sachsituation genau lesen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "in einer Rolle sprechen und zuhören",
+     "kb": "selbst",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Aus einem aufgerundeten Überschlag wird geschlossen, dass es nicht reicht.",
+     "b": [
+      "pkepkueu"
+     ]
+    },
+    {
+     "t": "Runden heißt für viele nur: ab 5 aufrunden, auch wenn das hier nichts entscheidet."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Nachbartausender-Streifen als anschaulicher Zugang",
+     "art": "diff"
+    },
+    {
+     "t": "Sternfrage zum täuschenden Runden",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter abrunden, aufrunden, genau, ungefähr an der Tafel",
+     "art": "sprache"
+    },
+    {
+     "t": "Rollenschilder und Fragekarte vorbereiten",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann an Situationen rund um das Stadionfest begründet entscheiden, ob eine genaue Zahl nötig ist.",
+   "Der Schüler kann bei den Lagen des Planungsstabs richtig die Zahlen auf Tausender abrunden und aufrunden.",
+   "Der Schüler kann aus der Richtung des Rundens schlüssig begründen, ob die echte Summe darüber oder darunter liegt.",
+   "Der Schüler kann in der Rolle als Presse oder als Stabsmitglied sachlich Nachfragen zu einer Entscheidung stellen und beantworten."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Entscheidungsbogen für den Planungsstab",
+   "s": {
+    "titel": "Stadionfest: Passt das?",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "titel": "Lage 1: Wasser",
+     "text": "Erwartet werden **48 500** Gäste, jeder bekommt 1 Flasche. Geliefert werden 26 900 und 24 300 Flaschen. Reicht das?",
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "zellen": [
+      [
+       "",
+       "Lieferung 1",
+       "Lieferung 2",
+       "zusammen"
+      ],
+      [
+       "genau",
+       "26 900",
+       "24 300",
+       "[51 200]"
+      ],
+      [
+       "abgerundet",
+       "[26 000]",
+       "[24 000]",
+       "[50 000]"
+      ],
+      [
+       "aufgerundet",
+       "[27 000]",
+       "[25 000]",
+       "[52 000]"
+      ]
+     ],
+     "zl": 4,
+     "sp": 4,
+     "kopf": true,
+     "zh": 8,
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Unsere Entscheidung und der Grund:",
+     "loesung": "Es reicht. Schon abgerundet sind es 50 000, in Wahrheit sind es noch mehr.",
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "titel": "Lage 2: Konzert",
+     "text": "Es gibt **50 000** Plätze. Verkauft sind 35 600 Karten im Laden und 15 200 im Internet. Dürfen alle hinein?",
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "zellen": [
+      [
+       "",
+       "Laden",
+       "Internet",
+       "zusammen"
+      ],
+      [
+       "genau",
+       "35 600",
+       "15 200",
+       "[50 800]"
+      ],
+      [
+       "abgerundet",
+       "[35 000]",
+       "[15 000]",
+       "[50 000]"
+      ],
+      [
+       "aufgerundet",
+       "[36 000]",
+       "[16 000]",
+       "[52 000]"
+      ]
+     ],
+     "zl": 4,
+     "sp": 4,
+     "kopf": true,
+     "zh": 8,
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Unsere Entscheidung und der Grund:",
+     "loesung": "Nein. Schon abgerundet sind es 50 000, in Wahrheit sind es noch mehr.",
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "typ": "umbruch"
+    },
+    {
+     "titel": "Lage 3: Becher",
+     "text": "Erwartet werden **48 500** Gäste, jeder bekommt 1 Becher. Am Nordstand sind 31 400, am Südstand 17 300 Becher. Reicht das?",
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "zellen": [
+      [
+       "",
+       "Nordstand",
+       "Südstand",
+       "zusammen"
+      ],
+      [
+       "genau",
+       "31 400",
+       "17 300",
+       "[48 700]"
+      ],
+      [
+       "abgerundet",
+       "[31 000]",
+       "[17 000]",
+       "[48 000]"
+      ],
+      [
+       "aufgerundet",
+       "[32 000]",
+       "[18 000]",
+       "[50 000]"
+      ]
+     ],
+     "zl": 4,
+     "sp": 4,
+     "kopf": true,
+     "zh": 8,
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Unsere Entscheidung und der Grund:",
+     "loesung": "Es reicht knapp. Das Runden entscheidet hier nicht, genau sind es 48 700 Becher.",
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "★★★ Erfindet zwei Kartenzahlen für 50 000 Plätze: Gewöhnlich gerundet passt es, in Wahrheit nicht.",
+     "loesung": "Zum Beispiel 24 400 und 25 700: gerundet 24 000 + 26 000 = 50 000, genau 50 100.",
+     "niveau": 0,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Mein Tipp für den nächsten Planungsstab:",
+     "loesung": "Zum Beispiel: Frage dich zuerst, ob die echte Zahl höher oder niedriger liegt.",
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

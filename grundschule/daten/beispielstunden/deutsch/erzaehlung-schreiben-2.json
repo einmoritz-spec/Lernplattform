@@ -1,0 +1,536 @@
+{
+ "thema": "deutsch/erzaehlung-schreiben",
+ "titel": "„Alles nur geträumt“? Wir bauen Schlüsse, die passen",
+ "kurz": "Die Kinder verwerfen drei schlechte Schlüsse, schreiben zu „Krümel ist weg“ ein eigenes Ende und prüfen es in der Dreiergruppe.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Den Schluss einer eigenen Erzählung planen, schreiben und auf Stimmigkeit prüfen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Schreiben",
+   "quelle": {
+    "id": "th26-d-10",
+    "t": "auf Stimmigkeit prüfen"
+   }
+  },
+  "grobziel2": "Über eigene und fremde Texte sprechen und Rückmeldungen zum Überarbeiten nutzen",
+  "grobMeta2": {
+   "th": [
+    "sozial",
+    "methode"
+   ],
+   "kb": "Sprechen",
+   "quelle": {
+    "id": "th26-d-10",
+    "t": "Feedback von anderen zur Überarbeitung ihrer Texte nutzen"
+   }
+  },
+  "kinderziel": "Heute erfinden wir ein Ende, bei dem kein Faden lose bleibt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach dem Vorlesen der Geschichte",
+     "mass": "vollständig",
+     "inhalt": "die drei offenen Fragen",
+     "op": "benennen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "kb": "Zuhören",
+    "diff": {
+     "an": true,
+     "basis": "mit den drei farbigen Wollfäden als Merkhilfe, je ein Faden für Krümel, Milo und Mama",
+     "erw": "mit der Angabe, welche Stelle der Geschichte schon einen Hinweis gibt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit den drei Prüffragen",
+     "mass": "begründet",
+     "inhalt": "angebotene Schlüsse",
+     "op": "beurteilen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "kb": "Schreiben",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Der Schluss passt nicht, weil …“ an einem der drei Schlüsse",
+     "erw": "an allen drei Schlüssen und mit einem Vorschlag, wie Schluss C zu retten wäre"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Hilfe des Fadenplans",
+     "mass": "passend zu allen drei offenen Fragen",
+     "inhalt": "einen eigenen Schluss im Präteritum",
+     "op": "schreiben"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "III",
+    "kb": "Schreiben",
+    "diff": {
+     "an": true,
+     "basis": "nach mündlichem Vorerzählen, mit der Satzanfang-Karte und mindestens vier Sätzen",
+     "erw": "mit einer überraschenden Lösung, für die vorher ein Hinweis in die Geschichte eingebaut wird"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Schluss-Prüfstelle",
+     "mass": "an mindestens einer Stelle",
+     "inhalt": "den eigenen Schluss",
+     "op": "überarbeiten"
+    },
+    "th": [
+     "methode",
+     "sozial",
+     "selbst"
+    ],
+    "ab": "II",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "mit dem einen Tipp aus der Gruppe, der in der Prüftabelle angekreuzt ist",
+     "erw": "mit einer Begründung, warum die Änderung besser zu den Figuren passt"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Lesung bis zur Klemme",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vorlesen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt einen roten, einen blauen und einen gelben Wollfaden lose in die Mitte.\nLiest „Krümel ist weg“ (Text in den Notizen) bis zum letzten Satz vor und bricht ab. Wartet.\nFragt: „Was müsst ihr jetzt unbedingt wissen?“\nOrdnet die Antworten den Fäden zu und schreibt drei Fragekarten: rot „Wo ist Krümel?“, blau „Warum schaut Milo weg?“, gelb „Was sagt Amira ihrer Mama?“\nFragt: „Was habt ihr gehört, das uns weiterhilft?“",
+    "kinder": "Hören zu.\nRufen durcheinander auf, was offen ist, zum Beispiel „Ist Krümel im Rucksack?“, „Hat Milo ihn genommen?“, „Gibt es Ärger?“\nLegen jeweils eine Fragekarte zu einem Faden.\nNennen Spuren: die Haferflocken, den Rucksack, dass Milo wegschaut, das Versprechen an Jonte.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "drei Wollfäden in Rot, Blau, Gelb (je etwa 1 m), drei leere Karten, Stift"
+     }
+    ],
+    "kommentar": "Die offene Stelle erzeugt das Bedürfnis nach einem Ende. Die drei Fäden machen sichtbar, was ein Schluss auflösen muss, und bleiben als Prüfhilfe liegen.",
+    "kommentarAp": "Vorlesen im Kreis bringt alle auf denselben Stand, auch Kinder, die langsam lesen. Jede Vermutung zählt, noch ist nichts falsch."
+   },
+   {
+    "phase": "Drei Schlüsse auf dem Prüfstand",
+    "min": 12,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vorlesen",
+     "Think-Pair-Share",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Sagt: „Ich habe schon drei Schlüsse. Welchen wollt ihr in unsere Klassenmappe?“\nLiest Schluss A, B und C vor (Notizen), nach jedem eine halbe Minute Flüstern zu zweit: „Nehmt ihr ihn? Warum nicht?“\nHält an den Fäden fest, was offen bleibt, und schreibt aus den Gründen der Kinder drei Prüffragen mit Zeichen an die Tafel: Knoten, Puzzleteil, Herz.",
+    "kinder": "Hören die drei Schlüsse, lachen, protestieren.\nBegründen zu zweit und dann in der Runde, zum Beispiel „A sagt gar nicht, wo Krümel ist“, „Ein Drache passt nicht“, „Alle essen Pizza, aber was ist mit Milo?“\nFormulieren die Prüffragen mit: „Alle Knoten zu?“, „Passt es?“, „Wie fühlt sich Amira?“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "die drei Fäden mit Fragekarten"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel mit den Zeichen Knoten, Puzzleteil, Herz"
+     }
+    ],
+    "kommentar": "An misslungenen Schlüssen lassen sich die Kriterien leichter entdecken als an einem gelungenen. Die Kinder stellen die Prüffragen selbst auf und verstehen sie deshalb beim Schreiben.",
+    "kommentarAp": "Über fremde, absichtlich schlechte Texte darf frei geurteilt werden, niemand wird dabei verletzt. Die Flüsterzeit beteiligt alle."
+   },
+   {
+    "phase": "Fadenplan: erst denken, dann schreiben",
+    "min": 10,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Teilt das Blatt aus: „Auf der ersten Seite steht die Geschichte zum Nachlesen. Darunter plant ihr für jeden Faden eine Idee in Stichwörtern.“\nHolt die Basis-Kinder an einen Tisch, gibt jedem drei kurze Fäden: „Erzählt euch zu zweit euren Schluss. Bei jeder Antwort macht ihr einen Knoten.“ Hört reihum bei den Paaren zu.\nFragt bei den anderen nach: „Welche Spur benutzt du?“",
+    "kinder": "Lesen die Stellen mit den Spuren noch einmal.\nTragen zu jedem Faden Stichwörter ein und ergänzen, wie Amira sich am Ende fühlt.\nBasis: erzählen den Schluss zuerst mit den Fäden in der Hand und knoten.\nTippen zum Schluss ihr Partnerkind an und zeigen auf die drei Zeilen: „Fehlt ein Knoten?“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "für 8 Basis-Kinder je drei Wollfäden (30 cm)"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Der Plan verhindert, dass beim Schreiben ein Faden vergessen wird. Wer erst erzählt, muss beim Schreiben nicht gleichzeitig erfinden.",
+    "kommentarAp": "Die kurze Erzählrunde am Tisch gibt unsicheren Kindern Zuwendung und einen sicheren Anfang, ohne ihnen Ideen vorzugeben.",
+    "auftrag": [
+     "10 Minuten",
+     "Plane zu jedem der drei Fäden eine Idee in Stichwörtern.",
+     "Allein, am Ende kurz mit dem Partnerkind",
+     "Geschichte auf Seite 1, Prüffragen an der Tafel",
+     "Fertig, wenn alle vier Zeilen gefüllt sind.",
+     "Partnerkind zählt die Knoten: drei Fäden beantwortet?",
+     "Fadenplan auf Seite 1"
+    ]
+   },
+   {
+    "phase": "Knotenpause",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [],
+    "lehrer": "Ruft die Figuren auf: „Krümel knabbert. Milo schleicht. Mama schließt die Tür auf. Amira sucht unter dem Sofa. Alles verknotet: Arme und Beine überkreuzen und wieder lösen.“",
+    "kinder": "Knabbern, schleichen, drehen den Schlüssel, bücken sich, verknoten und entknoten sich.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "keine Gegenstände, nur Platz neben dem Stuhl"
+     }
+    ],
+    "kommentar": "Die Pause hält die Geschichte im Kopf und entspannt Hand und Rücken vor der Schreibzeit.",
+    "kommentarAp": "Alle machen auf ihre Weise mit, niemand muss vorn stehen."
+   },
+   {
+    "phase": "Schreibzeit: die Knoten zu",
+    "min": 25,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Sagt: „Die Geschichte ist in der Vergangenheit erzählt. Schreib nach dem Satz ‚Mama kam heim.‘ weiter.“\nGibt Basis-Kindern die Satzanfang-Karte, Erweitert den Hinweis-Streifen (Notizen).\nSorgt für Ruhe, liest mit und fragt leise: „Welchen Knoten machst du gerade?“, „Was denkt Amira jetzt?“\nSagt nach 20 Minuten an: „Noch fünf Minuten. Jetzt den gelben Faden prüfen.“",
+    "kinder": "Schreiben ihren Schluss unter Aufgabe 2, mindestens acht Sätze, Basis mindestens vier.\nHaken im Fadenplan ab, was schon erzählt ist.\nErweitert: schreiben auf den Streifen den Hinweis und nach welchem Satz er in die Geschichte gehört.\nSchnelle geben dem Schluss eine Überschrift und lesen ihn sich flüsternd vor.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "8 Satzanfang-Karten, 8 Hinweis-Streifen"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     },
+     {
+      "typ": "werkz",
+      "ref": "laut",
+      "name": "Lautstärke-Anzeige"
+     }
+    ],
+    "kommentar": "Der Schreibauftrag ist eng genug, um fertig zu werden: nur der Schluss, mit klarem Anschlussatz. So bleibt Zeit, auf Stimmigkeit zu achten.",
+    "kommentarAp": "Ein ruhiger Raum und leise Einzelgespräche ermöglichen jedem sein Tempo. Rechtschreibung wird hier nicht unterbrochen.",
+    "auftrag": [
+     "25 Minuten",
+     "Schreibe deinen Schluss und knote alle drei Fäden fest.",
+     "Allein",
+     "Fadenplan, Prüffragen an der Tafel, Satzanfang-Karte",
+     "Fertig, wenn alle drei Fäden vorkommen und du weißt, wie Amira sich fühlt.",
+     "Haken im Fadenplan setzen und einmal flüsternd lesen.",
+     "Aufgabe 2: Mein Schluss"
+    ]
+   },
+   {
+    "phase": "Schluss-Prüfstelle",
+    "min": 20,
+    "soz": [
+     "ga",
+     "ea"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Partnerkontrolle",
+     "Textarbeit"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Bildet acht Dreiergruppen und erklärt die Rollen: Autorin oder Autor liest vor. Der Knotenprüfer hält die drei Fäden und knotet für jede beantwortete Frage. Der Passprüfer fragt nach Puzzleteil und Herz.\nStoppt alle 5 Minuten: „Rollen weiterreichen.“\nSagt nach der dritten Runde: „Jetzt ändert jedes eine Stelle.“\nHört in den Gruppen zu und achtet darauf, dass zuerst gesagt wird, was gelungen ist.",
+    "kinder": "Lesen nacheinander vor.\nKnoten die Fäden oder lassen einen offen: „Was Mama erfährt, habe ich noch nicht gehört.“\nSagen erst ein Lob, dann einen Tipp und kreuzen ihn auf dem Blatt der Autorin an.\nÜberarbeiten allein eine Stelle, ergänzen mit Sternchen unter dem Text.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe drei Wollfäden (30 cm, rot, blau, gelb)"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die Fäden zwingen zu genauem Zuhören: Ein Knoten wird nur gemacht, wenn die Frage wirklich beantwortet ist. Jeder Tipp bezieht sich damit auf die Stimmigkeit, nicht auf Geschmack.",
+    "kommentarAp": "Feste Rollen und das Lob zuerst schützen die Schreibenden. Jedes Kind ist einmal Publikum und einmal im Mittelpunkt.",
+    "auftrag": [
+     "20 Minuten",
+     "Lest reihum vor, prüft mit Fäden und Fragen und verbessert eine Stelle.",
+     "Zu dritt, Rollen wechseln",
+     "Prüffragen an der Tafel und Prüfkästchen unter eurem Text",
+     "Fertig, wenn jedes Kind gelesen, einen Tipp bekommen und eine Stelle geändert hat.",
+     "Ist jetzt jeder Faden geknotet?",
+     "Schluss vorlesen, prüfen, überarbeiten"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Präsentation",
+     "Blitzlicht"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Bittet drei Freiwillige zu lesen. Drei Zuhörende halten je einen Faden und knoten, wenn ihre Frage beantwortet ist.\nFragt: „Gleicher Anfang, verschiedene Enden. Warum passen sie trotzdem alle?“\nLegt die Blätter in eine Mappe mit dem Titel „Eine Geschichte, viele Enden“.\nFragt reihum: „Was hast du an deinem Schluss geändert?“",
+    "kinder": "Lesen vor, die Fadenkinder knoten und nennen den Satz, der die Frage beantwortet.\nErklären: „Alle Fäden sind zu, und es passt zu Amira und Milo.“\nNennen in einem Satz ihre Änderung.\nLegen ihr Blatt in die Mappe.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "die drei großen Fäden, eine Sammelmappe mit Titelblatt"
+     }
+    ],
+    "kommentar": "Der Vergleich zeigt, dass es nicht den einen richtigen Schluss gibt, wohl aber Bedingungen für einen stimmigen.",
+    "kommentarAp": "Die Mappe gibt jedem Text Leserinnen und Leser. Vorlesen bleibt freiwillig."
+   }
+  ],
+  "material": "Für jedes Kind: Blatt „Krümel ist weg“ (2 Seiten)\nTafel: drei Wollfäden (rot, blau, gelb, je etwa 1 m), drei Fragekarten zum Beschriften\nFür 8 Basis-Kinder: je drei Fäden (30 cm), 1 Satzanfang-Karte\nFür 8 Erweitert-Kinder: 1 Hinweis-Streifen (Text in den Notizen)\nFür 8 Dreiergruppen: je ein roter, blauer und gelber Faden (30 cm)\nSammelmappe „Eine Geschichte, viele Enden“; Werkzeuge der App: Timer, Lautstärke-Anzeige",
+  "notizen": "Didaktischer Schwerpunkt\n– Ein guter Schluss löst auf, was offen ist, und passt zu Figuren und Ereignissen.\n– Es gibt viele richtige Schlüsse. Bewertet wird die Stimmigkeit, nicht die Idee.\n\nText zum Vorlesen (steht auch auf dem Blatt)\n– Überschrift „Krümel ist weg“, vier Absätze vom Blatt, Schluss bei „Mama kam heim.“\n\nDie drei angebotenen Schlüsse\n– A: „Da klingelte der Wecker. Amira hatte alles nur geträumt.“ (kein Faden geknotet)\n– B: „Plötzlich flog ein Drache durchs Fenster und brachte alle ins Zauberland.“ (passt nicht zu dem, was vorher geschah)\n– C: „Mama sagte: ‚Es gibt Pizza.‘ Alle aßen Pizza und waren froh.“ (Fäden offen, Gefühl ohne Grund)\n– Rettung für C: erst Krümel finden und Mama alles erzählen, dann darf es Pizza geben.\n\nTafelbild\n– Überschrift: Ein Schluss, der passt\n– Knoten: Sind alle drei Fäden festgeknotet?\n– Puzzleteil: Passt es zu dem, was vorher geschah?\n– Herz: Erfahre ich, wie sich Amira am Ende fühlt?\n\nDifferenzierung\n– Basis: erst mit drei Fäden erzählen, Satzanfang-Karte, mindestens vier Sätze.\n– Satzanfang-Karte: „Zuerst sah Amira …“, „Milo sagte leise: …“, „Dann erzählte sie Mama …“, „Am Ende fühlte sie sich …“\n– Erweitert: überraschende Lösung mit Hinweis. Hinweis-Streifen: „Mein Hinweis: ______ Er steht nach dem Satz: ______“\n– Sprache: Meerschweinchen, Käfig, Haferflocken und Wanderrucksack vorher mit Bild oder Gegenstand klären.\n– Kinder mit Schreibhemmungen diktieren den Schluss in ein Gerät oder einem Erwachsenen.\n\nMögliche Lösung (zum Vergleich, nicht vorlesen)\n– Amira kniete sich zu Milo. „Weißt du, wo Krümel ist?“, fragte sie leise. Milo wurde rot und zeigte auf den Rucksack. „Ich wollte mit ihm wandern gehen“, flüsterte er. Krümel saß darin und knabberte Haferflocken. Dann erzählte Amira Mama alles, auch von der offenen Tür. Mama nahm beide in den Arm. Amira war erleichtert.\n\nWenn die Zeit knapp wird\n– Nur Schluss A und C zeigen. In der Prüfstelle genügt ein Partnerkind statt der Dreiergruppe.\n– Überschrift weglassen.",
+  "sachanalyse": "Der Schluss\n– Zum Schreiben einer Geschichte gehört ein passender Schluss [[zbt zbt:1]]\n– Am Ende wird gefragt, was die Figuren denken und wie sie sich fühlen [[zbt zbt:1]]\n– Erzählt wird der Reihe nach, dabei wird der rote Faden beachtet [[zbt zbt:1]]\n– Die Fragen, was davor und was danach passiert, führen durch die Handlung [[zbt zbt:1]]\nFiguren und Sprache\n– Kinder überlegen, was die Figuren sagen und wie sie sich fühlen, und wählen treffende Verben [[zbt zbt:1]]\n– Sie schreiben ganze Sätze mit verschiedenen Satzanfängen wie Endlich, Schließlich oder Zum Schluss [[zbt zbt:1]]\n– Geschrieben wird in der ersten Vergangenheit, dem Präteritum [[zbt zbt:1]]\nSchreibanlässe und Überarbeiten\n– Kinder schreiben Texte um oder weiter [[kmkdp22 15]]\n– Anstoß zum Schreiben geben Texte, Bilder oder Musik [[kmkdp22 15]]\n– Nach einer erzählten Mini-Geschichte kann jedes Kind eine eigene Mini-Erzählung schreiben [[iqshld]]\n– Einzeln aufgehängte Tipps helfen, beim Schreiben und Überarbeiten darauf zu zeigen [[zbt 2–18]]",
+  "lernvoraussetzungen": "Die Kinder können einer vorgelesenen Geschichte folgen und kurze Erlebnisse in ganzen Sätzen aufschreiben. Das Erzählen in der Vergangenheit ist ihnen vom Vorlesen vertraut, gelingt aber noch nicht durchgehend. In kleinen Gruppen haben sie einander schon vorgelesen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "einer vorgelesenen Geschichte folgen und Wichtiges wiedergeben",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "mehrere Sätze zu einer Handlung aufschreiben",
+     "kb": "sach",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "mit Stichwörtern planen",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "einem Kind eine freundliche Rückmeldung geben",
+     "kb": "selbst",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Ein Schluss wie „alles war nur ein Traum“ gilt als fertige Lösung."
+    },
+    {
+     "t": "Der Schluss kommt zu schnell und lässt Fragen offen."
+    },
+    {
+     "t": "Beim Weiterschreiben wechselt die Zeitform."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Basis erzählt mit Wollfäden vor und nutzt Satzanfänge",
+     "art": "diff"
+    },
+    {
+     "t": "Erweitert baut einen Hinweis in die Geschichte ein",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter der Geschichte vorab mit Bildern klären",
+     "art": "sprache"
+    },
+    {
+     "t": "Fäden bündeln und Karten vor der Stunde bereitlegen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können nach dem Vorlesen der Geschichte vollständig die drei offenen Fragen benennen.",
+   "Die Schülerinnen und Schüler können mit den drei Prüffragen begründet angebotene Schlüsse beurteilen.",
+   "Die Schülerinnen und Schüler können mit Hilfe des Fadenplans passend zu allen drei offenen Fragen einen eigenen Schluss im Präteritum schreiben.",
+   "Die Schülerinnen und Schüler können in der Schluss-Prüfstelle an mindestens einer Stelle den eigenen Schluss überarbeiten."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Krümel ist weg",
+   "s": {
+    "titel": "Krümel ist weg",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "text": "Am Freitag durfte Amira zum ersten Mal Krümel, das Meerschweinchen der Klasse, mit nach Hause nehmen. „Bei mir passiert ihm nichts“, versprach sie ihrem Freund Jonte.\n\nAm Nachmittag fütterte sie Krümel mit Haferflocken. Da klingelte das Telefon. Amira rannte in die Küche. Als sie zurückkam, stand die Käfigtür offen. Der Käfig war leer.\n\n„Krümel?“, flüsterte sie. Unter dem Sofa war er nicht. Hinter dem Schrank war er auch nicht. Auf dem Teppich lagen ein paar Haferflocken. Sie führten in den Flur. Dort stand Papas alter Wanderrucksack. Ihr kleiner Bruder Milo saß daneben und schaute schnell weg.\n\nIn diesem Moment drehte sich der Schlüssel in der Haustür. Mama kam heim.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "**Fadenplan:** Schreibe zu jedem Faden eine Idee in Stichwörtern.",
+     "loesung": "Eigene Ideen. Beispiel: Krümel sitzt im Rucksack. Milo wollte mit ihm wandern. Amira erzählt Mama alles und ist erleichtert.",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Faden",
+       "Meine Stichwörter"
+      ],
+      [
+       "**rot:** Wo ist Krümel?",
+       ""
+      ],
+      [
+       "**blau:** Warum schaut Milo weg?",
+       ""
+      ],
+      [
+       "**gelb:** Was sagt Amira ihrer Mama?",
+       ""
+      ],
+      [
+       "**Herz:** Wie fühlt sich Amira am Ende?",
+       ""
+      ]
+     ],
+     "zl": 5,
+     "sp": 2,
+     "kopf": true,
+     "zh": 13,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "senk": "oben"
+    },
+    {
+     "anw": "**Mein Schluss:** Schreibe weiter. Knote alle drei Fäden fest. Beginne nach dem Satz „Mama kam heim.“",
+     "loesung": "Beispiel: Amira kniete sich zu Milo. „Weißt du, wo Krümel ist?“, fragte sie leise. Milo zeigte auf den Rucksack. „Ich wollte mit ihm wandern gehen“, flüsterte er. Dort knabberte Krümel Haferflocken. Dann erzählte Amira Mama alles. Sie war erleichtert.",
+     "niveau": 0,
+     "z": 26,
+     "lin": "4",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Schluss-Prüfstelle: Das sagt meine Gruppe",
+       "ja",
+       "Tipp"
+      ],
+      [
+       "Sind alle drei Fäden geknotet?",
+       "",
+       ""
+      ],
+      [
+       "Passt es zu dem, was vorher geschah?",
+       "",
+       ""
+      ],
+      [
+       "Erfahre ich, wie sich Amira fühlt?",
+       "",
+       ""
+      ]
+     ],
+     "zl": 4,
+     "sp": 3,
+     "kopf": true,
+     "zh": 8,
+     "align": "links",
+     "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    }
+   ]
+  }
+ ]
+}

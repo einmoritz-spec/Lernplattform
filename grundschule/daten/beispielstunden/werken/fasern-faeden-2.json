@@ -1,0 +1,483 @@
+{
+ "thema": "werken/fasern-faeden",
+ "titel": "Die Stoffdetektive leeren den Altkleidersack",
+ "kurz": "Die Kinder prüfen Reste aus dem Altkleidersack mit Lupe, Zugtest und Fädenziehen und finden heraus: Stoffe haben verschiedene Baupläne.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Verschiedenartige textile Stoffe auf Oberflächenbeschaffenheit und Struktur untersuchen und vergleichen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-we-5",
+    "t": "verschiedenartige textile Stoffe auf Oberflächenbeschaffenheit und Struktur"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, wie Stoffe gebaut sind und was sie deshalb können.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Hilfe einer Prüfkarte",
+     "mass": "sorgfältig",
+     "inhalt": "vier Stoffproben auf ein Merkmal",
+     "op": "untersuchen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "I",
+    "daw": "erkunden",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Zugtest an zwei Markierungen und der Bildkarte mit zwei Händen",
+     "erw": "mit dem Fädenziehen und dem Vergleich von längs, quer und schräg am Geschirrtuch"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Zeigen in der Stammgruppe",
+     "mass": "nachvollziehbar",
+     "inhalt": "den eigenen Test und sein Ergebnis",
+     "op": "erklären"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "daw": "praesentieren",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Ich habe geprüft, ob …“",
+     "erw": "mit einem Vergleich zweier Stoffe und einer Rückfrage an die Gruppe"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "anhand der Beweise aus Lupe, Zugtest und Rand",
+     "mass": "richtig",
+     "inhalt": "vier Stoffproben als Gewebe, Gestrick oder Verbundstoff",
+     "op": "einordnen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "daw": "erkunden",
+    "diff": {
+     "an": true,
+     "basis": "mit den drei Zeichnungen zum Danebenhalten",
+     "erw": "mit der Socke als unbekannter Probe und mit den Wörtern Kette und Schuss"
+    },
+    "quelle": {
+     "id": "th10-we-6",
+     "t": "Gewebe aufgrund ihrer Struktur von Gestricken/Gewirken und Textilverbundstoffen (Filz/Vliesstoff) unterscheiden"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "für Turnhose oder Einkaufsbeutel",
+     "mass": "mit einem Testergebnis",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "welcher Stoffaufbau dafür passt"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "daw": "planen",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Ich nehme …, weil …“ und den Wörtern dehnt sich, dehnt sich kaum",
+     "erw": "mit einem Nachteil des gewählten Stoffes oder dem Grund gegen die anderen Bauarten"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Der Sack wird geleert",
+    "min": 10,
+    "soz": [
+     "kl",
+     "ga"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Erkunden",
+     "Kreisgespräch"
+    ],
+    "tz": [],
+    "lehrer": "Stellt einen Altkleidersack in die Mitte und zieht wortlos eine Jeans, ein T-Shirt, ein Geschirrtuch und einen Filzpantoffel heraus.\nGibt jeder Stammgruppe einen kleinen Beutel mit den Proben A bis D: „Sortiert, wie ihr wollt. Erklärt danach eure Regel.“\nHört drei Regeln an und fragt: „Zwei Stoffe sehen verschieden aus. Können sie trotzdem gleich gebaut sein?“\nNennt das Ziel: „Heute seid ihr Stoffdetektive und findet heraus, wie Stoffe gebaut sind.“",
+    "kinder": "Betrachten die Kleidungsstücke und nennen, was sie erkennen.\nSortieren zu dritt, zum Beispiel nach Farbe, weich und hart oder nach dem, was man daraus macht.\nStellen ihre Regel vor.\nVermuten: „Vielleicht sind innen Fäden“, „Der eine zieht sich, der andere nicht“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Altkleidersack mit Jeans, T-Shirt, Geschirrtuch, Filzpantoffel"
+     },
+     {
+      "typ": "frei",
+      "name": "8 Beutel mit den Proben A bis D"
+     }
+    ],
+    "kommentar": "Freies Sortieren bringt zuerst die Merkmale hervor, die Kinder selbst sehen. Die Nachfrage lenkt den Blick vom Aussehen auf den Aufbau."
+   },
+   {
+    "phase": "Expertentische: ein Test für alle Stoffe",
+    "min": 22,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Gruppenpuzzle",
+     "Erkunden"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Teilt in jeder Stammgruppe die Rollen Lupe, Ziehen und Fäden zu und schickt die Kinder an 6 Expertentische (je Test zwei Tische mit 4 Kindern).\nMacht jeden Test kurz vor, ohne ein Ergebnis zu verraten.\nGeht herum und fragt: „Was siehst du genau?“, „In welche Richtung hast du gezogen?“, „Ist das ein Faden oder ein Härchen?“\nStellt schnellen Tischen die Zusatzfrage auf der Prüfkarte.",
+    "kinder": "Lesen ihre Prüfkarte.\nPrüfen die vier Proben nacheinander und vergleichen am Tisch.\nTragen ihr Ergebnis in ihre Stoffkartei ein: Lupe zeichnet, Ziehen und Fäden schreiben ein bis zwei Wörter.\nÜben einen Satz für die Stammgruppe: „Ich habe geprüft, ob … Bei Stoff A …“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "6 Prüfkarten, 6 Probensätze, 8 Lupen"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Jedes Kind wird für genau einen Test verantwortlich und muss ihn später zeigen. Alle vier Stoffe durch denselben Test zu prüfen, macht Unterschiede vergleichbar.",
+    "auftrag": [
+     "18 Minuten",
+     "Führt euren Test an den Stoffen A bis D durch und tragt das Ergebnis ein.",
+     "Am Expertentisch zu viert",
+     "Prüfkarte mit Bild, Wörterliste an der Tafel",
+     "Fertig, wenn alle vier Stoffe geprüft sind und jedes Kind den Test vormachen kann.",
+     "Vergleicht eure Einträge am Tisch. Bei Streit prüft ihr noch einmal.",
+     "Ein Test an vier Stoffen, Eintrag in die Stoffkartei"
+    ]
+   },
+   {
+    "phase": "Stammgruppen: Kartei füllen und einordnen",
+    "min": 24,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Gruppenpuzzle",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1,
+     2,
+     3
+    ],
+    "lehrer": "Ruft zurück in die Stammgruppen: „Jeder ist jetzt Lehrerin oder Lehrer für einen Test. Zeigen, nicht vorlesen. Die anderen probieren selbst.“\nStellt den Timer dreimal auf 5 Minuten.\nHängt danach drei Wortkarten auf: Gewebe, Gestrick, Verbundstoff, jeweils mit einer Zeichnung (siehe Tafelbild).\nFragt an den Tischen: „Welche Zeichnung passt zu Stoff B? Woran hast du das gesehen?“",
+    "kinder": "Zeigen nacheinander ihren Test, die anderen probieren ihn an zwei Proben und ergänzen ihre Kartei.\nOrdnen jede Probe gemeinsam einer Zeichnung zu und schreiben Gewebe, Gestrick oder Verbundstoff in die letzte Spalte.\nKleben die kleinen Proben in ihre Kartei.\nSchnelle Gruppen prüfen die Socke mit allen drei Tests.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Kind 4 kleine Proben mit doppelseitigem Klebeband"
+     },
+     {
+      "typ": "frei",
+      "name": "8 Socken als Zusatzprobe"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Beim Erklären und Nachprüfen wird aus Einzelbeobachtungen ein Gesamtbild. Die Fachwörter kommen erst, wenn die Kinder die Unterschiede schon gesehen haben.",
+    "auftrag": [
+     "20 Minuten",
+     "Zeigt euren Test, füllt die Kartei, ordnet jeden Stoff ein und klebt die Proben auf.",
+     "In der Stammgruppe zu dritt",
+     "Die drei Zeichnungen an der Tafel, Wörterliste",
+     "Fertig, wenn alle Felder der Kartei voll sind.",
+     "Jedes Gruppenkind zeigt an einer Probe, woran man die Stoffart sieht.",
+     "Stoffkartei"
+    ]
+   },
+   {
+    "phase": "Sicherung: drei Baupläne",
+    "min": 12,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Tafelbild entwickeln",
+     "Präsentation"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Lässt je eine Gruppe eine Probe nennen und den Beweis zeigen.\nEntwickelt die Tabelle an der Tafel: Bauplan, Dehnen, Rand.\nLegt das Geschirrtuch mit der Webkante hoch und nennt: „Die Längsfäden heißen Kette, die Querfäden Schuss.“\nZieht die Socke aus dem Sack: „Wie prüft ihr, was das ist?“",
+    "kinder": "Begründen: „A ist ein Gewebe, weil sich die Fäden kreuzen.“\nBerichtigen oder ergänzen ihre Kartei.\nZeigen mit den Armen, wie sich Kette und Schuss kreuzen.\nSchlagen Tests für die Socke vor und entscheiden: Gestrick.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "frei",
+      "name": "Geschirrtuch mit Webkante"
+     },
+     {
+      "typ": "frei",
+      "name": "eine Socke"
+     }
+    ],
+    "kommentar": "Die Tabelle hält Aufbau und Verhalten nebeneinander fest. Die Socke zeigt, ob die Tests auf einen neuen Stoff angewendet werden können."
+   },
+   {
+    "phase": "Anwendung: Welcher Stoff für welches Ding?",
+    "min": 14,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Zeigt Turnhose und Einkaufsbeutel: „Du darfst eines davon neu planen. Welcher Bauplan passt? Begründe mit deinen Tests.“\nLässt zuerst allein schreiben, dann dem Nachbarkind vorlesen.\nSammelt zu jedem Ding zwei Begründungen und fragt: „Was muss das Ding aushalten oder können?“",
+    "kinder": "Wählen Turnhose oder Einkaufsbeutel und kreisen es ein.\nSchreiben ein bis zwei Sätze mit „weil“.\nLesen vor, das Nachbarkind fragt: „Welcher Test zeigt das?“\nNennen Begründungen, zum Beispiel „Gestrick für die Turnhose, weil es sich beim Bücken dehnt“ oder „Gewebe für den Beutel, weil er nicht ausleiern soll“.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Turnhose und Stoffbeutel zum Zeigen"
+     }
+    ],
+    "kommentar": "Die Kinder nutzen die Eigenschaften für eine Entscheidung. Mehrere Lösungen sind möglich, wenn der Grund zum geprüften Verhalten passt.",
+    "auftrag": [
+     "8 Minuten",
+     "Wähle Turnhose oder Einkaufsbeutel und begründe, welcher Stoffbau passt.",
+     "Allein, dann mit dem Nachbarkind",
+     "Kartei, Satzanfang „Ich nehme …, weil …“",
+     "Fertig, wenn ein Weil-Satz mit einem Testergebnis dasteht.",
+     "Das Nachbarkind sucht in der Kartei das passende Testergebnis.",
+     "Aufgabe unten auf der Stoffkartei"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Legt drei Proben verdeckt unter ein Tuch. Ein Kind fühlt und zieht, ohne zu schauen: „Reicht Fühlen?“\nFragt: „Welcher Test hat am meisten verraten? Wo warst du unsicher?“\nDaumenprobe: „Ich kann an einem Stoff zeigen, ob er gewebt, gestrickt oder ein Verbundstoff ist.“\nGibt den Auftrag: „Schau heute Abend ein Kleidungsstück genau an.“",
+    "kinder": "Ein Kind fühlt und vermutet, die anderen sagen, welchen Test sie noch brauchen.\nNennen ihren hilfreichsten Test und eine Unsicherheit.\nZeigen den Daumen.\nWählen im Kopf ein Kleidungsstück für zu Hause.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "drei Proben und ein Tuch"
+     }
+    ],
+    "kommentar": "Das Blindfühlen macht bewusst, dass ein einzelnes Merkmal täuschen kann. Die Unsicherheiten zeigen, was noch einmal geübt werden muss."
+   }
+  ],
+  "material": "Zum Zeigen: Altkleidersack, Jeans ohne Stretch, T-Shirt, Geschirrtuch mit Webkante, Filzpantoffel, Socke, Turnhose, Stoffbeutel, Tuch\n8 Beutel mit den Proben A bis D, etwa 8 × 8 cm: A Jeans, B T-Shirt, C grobes Geschirrtuch, D Filz\nDavon für die Expertenzeit 6 Probensätze an die 6 Tische, danach zurück in die Stammgruppen\nJe Kind: Blatt „Stoffkartei“, 4 kleine Proben (2 × 2 cm), doppelseitiges Klebeband, Bleistift\n6 Prüfkarten (je 2 Lupe, Ziehen, Fäden; Wortlaut in den Notizen), 8 Lupen, 8 Filzstifte, 8 Lineale\n8 Socken als Zusatzprobe, 3 Wortkarten mit Zeichnung, Timer\nBasis: am Ziehen-Tisch die Bildkarte mit zwei Händen. Erweitert: am Fäden-Tisch das Geschirrtuchstück mit Webkante",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Wie ein Stoff gebaut ist, bestimmt, ob er sich dehnt und was am Rand passiert.\n– Es geht hier nicht um das Spinnen von Fäden, sondern um die fertige Fläche.\n\nPrüfkarten (je zweimal)\n– Lupe: „Halte die Lupe nah an den Stoff. Siehst du gekreuzte Fäden, Schlingen (Maschen) oder durcheinander liegende Fasern? Zeichne ein kleines Stück groß.“ Zusatz: „Schau auch auf die Rückseite.“\n– Ziehen: „Male zwei Punkte, 5 cm auseinander. Ziehe sanft an beiden Seiten. Ein anderes Kind misst, während du ziehst. Längs, dann quer.“ Unter 6 cm heißt kaum, ab 6 cm heißt stark. Zusatz: „Kommt der Stoff zurück?“\n– Fäden: „Zupfe an einer Kante vorsichtig. Kannst du einen langen Faden herausziehen? Kommt nur ein Härchen? Rollt sich der Rand ein?“ Zusatz am Geschirrtuch: „Zieh einen Faden längs zur festen Kante und einen quer. Ziehe den Stoff dann längs, quer und schräg.“\n\nTafelbild\n– Gewebe: Gitter aus gekreuzten Fäden. Dehnt sich kaum, franst aus.\n– Gestrick: Reihen von Schlingen. Dehnt sich gut.\n– Verbundstoff: wirre Striche. Keine Fäden.\n– Wörterliste: Faser, Faden, Masche, kreuzen, dehnen, ausfransen\n\nDifferenzierung\n– Basis: Test Ziehen mit grobem Ablesen (kaum oder stark), Bildkarte, Zeichnungen zum Danebenhalten.\n– Erweitert: Test Fäden, Kette und Schuss vergleichen, Socke bestimmen.\n– Alle erleben in der Stammgruppe alle drei Tests.\n– Fehlt ein Kind, übernimmt die Stammgruppe den Test zu zweit und holt sich die Prüfkarte.\n\nVorher ausprobieren (jeden Stoff, den du verwendest)\n– Jeans ohne Elasthan (Etikett): dehnt sich längs und quer kaum, am Rand lösen sich Fäden.\n– T-Shirt: mindestens in einer Richtung von 5 auf 6 cm dehnbar, Maschen mit der Lupe sichtbar. Sonst einen groberen Strickrest nehmen.\n– Geschirrtuch: Fäden lassen sich einzeln herausziehen, schräg gibt es mehr nach als längs und quer. Die Lösung zur Sternaufgabe danach anpassen.\n– Filz: dehnt sich kaum, es lösen sich nur Härchen. Die Lösungswörter auf dem Blatt müssen zu deinen Proben passen.\n\nSicherheit\n– Nur gewaschene Textilien, vorher Nadeln, Knöpfe und harte Nähte entfernen.\n– Proben schneidet die Lehrkraft vorher zu, Kinder brauchen keine Schere.\n– Nach Unverträglichkeiten gegen Wolle fragen und dann Kunstfaserfilz nehmen.\n\nWenn die Zeit knapp wird\n– Kleine Proben erst in der nächsten Stunde aufkleben. Die Reflexion bleibt.",
+  "sachanalyse": "Gewebe und andere Flächen\n– In einem Gewebe verkreuzen sich die Fäden rechtwinklig [[dmwebs]]\n– Nicht jeder Stoff ist gewebt, auch wenn das oft angenommen wird [[dmwebs]]\n– Die Längsfäden eines Gewebes heißen Kette, die Querfäden Schuss [[braunsd]]\nTextile Flächen im Unterricht\n– Eine Handreichung aus Oberösterreich nennt für die 2. Schulstufe als Bewertungskriterium, gewebte und gestrickte Flächen zu erkennen [[oot 38, 40]]\n– Dieselbe Handreichung nennt für die 3. Schulstufe das Verarbeiten textiler Flächen, zum Beispiel Färben, Maschenbilden und Nähen [[oot 20]]\n– Für die 4. Schulstufe führt sie das Weben mit verschiedenen Materialien und das Unterscheiden von Hand- und Maschinennähten auf [[oot 22]]\n– Sie nennt für die 2. Schulstufe auch das Erkunden von Stoffen aus Wolle, Baumwolle und Seide [[oot 18]]",
+  "lernvoraussetzungen": "Die Kinder kennen Kleidung aus verschiedenen Stoffen und wissen, dass Stoff aus Fasern hergestellt wird. Sie können mit der Lupe arbeiten, Längen grob mit dem Lineal ablesen und in einer kleinen Gruppe etwas vormachen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "mit Lupe und Lineal umgehen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "anderen etwas in eigenen Worten zeigen und erklären",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "wissen, dass Fäden aus Fasern bestehen",
+     "kb": "sach",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Jeder Stoff ist gewebt.",
+     "b": [
+      "dmwebs",
+      ""
+     ]
+    },
+    {
+     "t": "Weiche Stoffe dehnen sich immer."
+    },
+    {
+     "t": "Die Farbe zeigt, um welchen Stoff es sich handelt."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Tests nach Feinmotorik und Zutrauen verteilen: Ziehen, Lupe, Fäden",
+     "art": "diff"
+    },
+    {
+     "t": "Zeichnungen der drei Bauarten zum Vergleichen",
+     "art": "diff"
+    },
+    {
+     "t": "Wörterliste an der Tafel mit je einer Geste",
+     "art": "sprache"
+    },
+    {
+     "t": "Proben beschriften, zuschneiden und in Beutel sortieren",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können mit Hilfe einer Prüfkarte sorgfältig vier Stoffproben auf ein Merkmal untersuchen.",
+   "Die Schülerinnen und Schüler können beim Zeigen in der Stammgruppe nachvollziehbar den eigenen Test und sein Ergebnis erklären.",
+   "Die Schülerinnen und Schüler können anhand der Beweise aus Lupe, Zugtest und Rand richtig vier Stoffproben als Gewebe, Gestrick oder Verbundstoff einordnen.",
+   "Die Schülerinnen und Schüler können für Turnhose oder Einkaufsbeutel mit einem Testergebnis begründen, welcher Stoffaufbau dafür passt."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Stoffkartei",
+   "s": {
+    "titel": "Stoffkartei der Stoffdetektive",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "text": "**Lupe:** Zeichne, was du siehst.  **Ziehen:** Schreibe kaum oder stark.  **Rand:** Was löst sich?  **Bauart:** Gewebe, Gestrick oder Verbundstoff.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "zellen": [
+      [
+       "Stoff",
+       "Probe",
+       "Lupe",
+       "Ziehen",
+       "Rand",
+       "Bauart"
+      ],
+      [
+       "**A** Jeans",
+       "",
+       "[Fäden kreuzen sich]",
+       "[kaum]",
+       "[Fäden]",
+       "[Gewebe]"
+      ],
+      [
+       "**B** T-Shirt",
+       "",
+       "[Maschen]",
+       "[stark]",
+       "[rollt sich]",
+       "[Gestrick]"
+      ],
+      [
+       "**C** Geschirr­tuch",
+       "",
+       "[Fäden kreuzen sich]",
+       "[kaum]",
+       "[Fäden]",
+       "[Gewebe]"
+      ],
+      [
+       "**D** Filz",
+       "",
+       "[wirre Fasern]",
+       "[kaum]",
+       "[nur Härchen]",
+       "[Verbund­stoff]"
+      ]
+     ],
+     "zl": 5,
+     "sp": 6,
+     "kopf": true,
+     "zh": 21,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "anw": "Kreise ein: **Turnhose** oder **Einkaufsbeutel**. Welche Bauart nimmst du? Begründe mit einem Test.",
+     "loesung": "Zum Beispiel: Für die Turnhose nehme ich Gestrick, weil es sich beim Ziehen stark dehnt. Für den Beutel nehme ich Gewebe, weil es sich kaum dehnt.",
+     "niveau": 0,
+     "z": 4,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Für schnelle Detektive: Ziehe das Geschirrtuch längs, quer und schräg. Wo gibt es am meisten nach?",
+     "loesung": "Schräg gibt das Gewebe am meisten nach (am eigenen Stoff prüfen).",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

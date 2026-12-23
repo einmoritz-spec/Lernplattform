@@ -1,0 +1,393 @@
+{
+ "thema": "schulgarten/kletterpflanzen",
+ "titel": "Ein Haus aus Bohnen: Wir bauen das Tipi",
+ "kurz": "Die Klasse markiert Stangenplätze, gräbt Löcher, legt Stangenbohnen und beginnt eine Beobachtung, wie sich die Pflanzen nach oben winden.",
+ "klasse": "2",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Beete nach Plan bestellen (säen und bepflanzen)",
+  "grobMeta": {
+   "th": [
+    "methode",
+    "sach"
+   ],
+   "quelle": {
+    "id": "th26-sg-4",
+    "t": "Beete nach Plan bestellen (säen und bepflanzen)"
+   }
+  },
+  "kinderziel": "Heute bauen wir ein Tipi und säen Bohnen, die daran klettern sollen.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Spiel mit der Bohne und der Stange",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum eine Stangenbohne eine Stütze braucht, die vor dem Wachsen steht"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satz „Die Bohne braucht eine Stange, weil …“",
+     "erw": "mit dem Wort „winden“ und einem Vergleich zum eigenen Körper"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Kreis für das Tipi",
+     "mass": "mit etwa 50 cm Abstand",
+     "inhalt": "den Platz für eine Stange",
+     "op": "markieren"
+    },
+    "th": [
+     "methode",
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit der 50-cm-Schnur als Maß",
+     "erw": "mit dem Meterstab und dem Aufschreiben der gemessenen Zentimeter"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach den Bildkarten",
+     "mass": "mit sechs Samen in 2 cm Tiefe",
+     "inhalt": "Stangenbohnen an einer Stange",
+     "op": "säen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den drei Bildkarten und dem Fingerglied als Tiefenmaß",
+     "erw": "mit dem eigenen Prüfen der Tiefe und Abstände der Samen"
+    },
+    "quelle": {
+     "id": "th26-sg-4",
+     "t": "Beete nach Plan bestellen (säen und bepflanzen)"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Gruppe",
+     "mass": "zuverlässig nach den Regeln",
+     "inhalt": "mit Spaten, Samen und Erde",
+     "op": "arbeiten"
+    },
+    "th": [
+     "selbst",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit der Aufgabe Halten oder Füllen und der Regel „Spatenblatt unten“",
+     "erw": "mit der Aufgabe, die Regeln vor dem Graben für die Gruppe zu wiederholen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "für die Beobachtungstafel",
+     "mass": "mit einem Bild oder Satz",
+     "inhalt": "eine Vermutung zum Weg der Bohne nach oben",
+     "op": "darstellen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Zeichnen einer Bohne an der Stange",
+     "erw": "mit einem Pfeil für die Richtung und einem Plan, wie man sie später prüft"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Die Bohne sucht Halt",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Rollenspiel",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zeigt eine dicke Bohne in der Hand: „Aus ihr wird eine Pflanze, die höher wird als ich. Aber ihr Stängel ist weich.“\nBittet ein Kind, die Bohne zu spielen: erst klein hocken, dann in die Höhe wachsen, ohne sich zu halten, und wackeln.\nStellt einen Besenstiel dazu: „Jetzt hast du Halt.“\nFragt: „Wann muss die Stange stehen, vor dem Säen oder wenn die Bohne groß ist? Warum?“\nZeigt auf den Platz: „Hier bauen wir ein Haus aus Bohnen, ein Tipi.“",
+    "kinder": "Betrachten die Bohne.\nDas Bohnenkind wächst, schwankt und sinkt um.\nEs windet seinen Arm oder geht um den Stiel herum.\nAntworten: „Vorher, sonst macht man beim Graben die Wurzeln kaputt“ oder „weil sie sich sofort festhalten will“.\nWiederholen den Namen Tipi.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "eine trockene Stangenbohne (nur ansehen), Besenstiel"
+     }
+    ],
+    "kommentar": "Der eigene Körper macht anschaulich, dass ein weicher Stängel eine Stütze braucht. Daraus folgt die Reihenfolge: erst bauen, dann säen."
+   },
+   {
+    "phase": "Stangenplätze markieren",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Vormachen",
+     "Erkunden"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Lässt alle in einem großen Kreis stehen und legt in die Mitte die Stangen flach hin (noch nicht anfassen).\nBildet 8 Gruppen zu 3 Kindern und gibt jeder ein Hölzchen und eine 50-cm-Schnur.\nMacht vor: Schnur vom Nachbarhölzchen spannen, neues Hölzchen stecken. Zwischen Platz 8 und Platz 1 bleibt ein Eingang von etwa 1 m.\nGeht den Kreis ab und lässt nachmessen.",
+    "kinder": "Zählen die acht Stangen.\nVerteilen: ein Kind hält die Schnur, eins spannt, eins steckt das Hölzchen.\nMarkieren reihum Platz für Platz, die Wartenden zählen mit.\nPrüfen mit der Schnur und rücken Hölzchen nach.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "8 Hölzchen, 8 Schnüre von 50 cm, Meterstab"
+     },
+     {
+      "typ": "frei",
+      "name": "Bildkarten markieren, säen, gießen"
+     }
+    ],
+    "kommentar": "Der Abstand wird gemessen statt geschätzt. Reihum zu arbeiten hält den Kreis sauber und alle schauen dieselbe Stelle an.",
+    "auftrag": [
+     "12 Minuten",
+     "Setzt euer Hölzchen mit der Schnur.",
+     "Zu dritt",
+     "Schnur und Vormachen",
+     "Fertig, wenn acht Hölzchen im Kreis stecken.",
+     "Die nächste Gruppe misst den Abstand nach.",
+     "Stangenplatz markieren"
+    ]
+   },
+   {
+    "phase": "Graben und Tipi aufstellen",
+    "min": 25,
+    "soz": [
+     "ga"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Vormachen",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Zeigt Spatenregel: Blatt zeigt nach unten, niemand steht davor, liegender Spaten mit dem Blatt flach am Rand.\nGibt je Gruppe einen Kinderspaten oder eine Handschaufel. Gräbt bei hartem Boden mit dem großen Spaten vor. Ziel: 20 cm tief, am Stab mit Markierung prüfen.\nLässt zuerst die Gruppen 1, 3, 5 und 7 von außen graben, während die anderen hinter der Absperrschnur ihr Schild malen. Dann wird getauscht, so haben alle genug Platz.\nStellt mit der zweiten erwachsenen Person die verbundenen Stangen in die Löcher, während alle Kinder hinter der Absperrschnur sitzen.\nRuft dann erst die Gruppen 1, 3, 5 und 7, danach die anderen zum Füllen und Festtreten.",
+    "kinder": "Wiederholen die Regel.\nGraben im Wechsel: eins gräbt, eins hält den Messstab, eins sammelt Steine.\nWer nicht gräbt, malt mit Abstand ein Schild mit der Gruppennummer und den Namen.\nFüllen das Loch, treten die Erde fest und rütteln vorsichtig an der Stange.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "8 Stangen (mindestens 2,5 m), am dünnen Ende gebohrt und mit Draht zum Ring verbunden; 8 Kinderspaten oder Handschaufeln, Spaten, 8 Schilder, 8 Messstäbe mit 20-cm-Strich, Absperrschnur"
+     }
+    ],
+    "kommentar": "Die Kinder leisten die Arbeit, die sie sicher können. Das Aufrichten der langen Stangen bleibt Sache der Erwachsenen. Die Schilder geben den Wartenden eine Aufgabe.",
+    "auftrag": [
+     "25 Minuten",
+     "Grabt euer Loch, malt das Schild, füllt und tretet fest.",
+     "Zu dritt",
+     "Spatenregel, Messstab, Erwachsene",
+     "Fertig, wenn die Stange fest steht und ihr Schild hat.",
+     "Eine erwachsene Person rüttelt an jeder Stange.",
+     "Loch graben und Schild malen"
+    ]
+   },
+   {
+    "phase": "Bohnen legen und angießen",
+    "min": 18,
+    "soz": [
+     "ga"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Vormachen",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Sagt: „Rohe Bohnen sind giftig. Sie kommen nur in die Erde, nie in den Mund.“\nZeigt: rund um die Stange sechs kleine Mulden, jede so tief wie das erste Fingerglied (etwa 2 cm), eine Bohne hinein, Erde darüber.\nGibt jeder Gruppe genau 6 Bohnen in einem Becher und zählt die leeren Becher wieder ein.\nLässt jede Gruppe mit einer kleinen Kanne vorsichtig angießen.\nKontrolliert Tiefe und Zahl.",
+    "kinder": "Wiederholen den Satz.\nJedes Kind legt zwei Bohnen und deckt sie zu.\nZählen mit: 2, 4, 6.\nGießen langsam, damit nichts wegschwimmt, waschen danach die Hände.\nWer früher fertig ist, misst den Abstand zur Nachbarstange.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "48 Samen Stangenbohne (Gartenbohne oder Feuerbohne), 8 Becher, 8 kleine Gießkannen, Wasser"
+     },
+     {
+      "typ": "frei",
+      "name": "Bildkarten markieren, säen, gießen"
+     },
+     {
+      "typ": "frei",
+      "name": "Seife und Wasser"
+     }
+    ],
+    "kommentar": "Sechs Samen auf drei Kinder sind genau abzählbar. Das Fingerglied ist ein Tiefenmaß, das jedes Kind bei sich hat.",
+    "auftrag": [
+     "18 Minuten",
+     "Legt sechs Bohnen 2 cm tief und gießt an.",
+     "Zu dritt, jedes Kind legt zwei",
+     "Bildkarten, Fingerglied",
+     "Fertig, wenn sechs Bohnen bedeckt und angegossen sind.",
+     "Becher leer und Zahl mit der Lehrkraft prüfen.",
+     "Bohnen säen"
+    ]
+   },
+   {
+    "phase": "Vermuten und Dienste verteilen",
+    "min": 17,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Think-Pair-Share",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     5
+    ],
+    "lehrer": "Fragt: „Wie wird die Bohne nach oben kommen? Geht sie gerade hoch oder rundherum? In welche Richtung?“\nLässt jedes Kind zuerst allein überlegen, dann in der Gruppe einig werden und auf ein Blatt malen.\nBefestigt die Blätter an einer Tafel und zählt: gerade, rundherum, Richtung.\nLegt die Dienstliste an: je Woche eine Gruppe gießt bei trockener Erde und zeichnet an einem festen Tag die Höhe ein.",
+    "kinder": "Überlegen still.\nZeigen mit dem Finger ihre Idee und malen Stange, Bohne und Weg.\nHängen die Blätter auf und vergleichen.\nTragen ihre Gruppe in die Dienstliste ein.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Beobachtungstafel oder Klemmbrett, 8 Blätter, Stifte, Dienstliste"
+     }
+    ],
+    "kommentar": "Die Vermutung wird nicht aufgelöst. Sie gibt den Beobachtungen der nächsten Wochen eine Frage.",
+    "auftrag": [
+     "17 Minuten",
+     "Malt eure Vermutung und tragt euren Dienst ein.",
+     "Erst allein, dann zu dritt",
+     "Satzanfang „Wir glauben, die Bohne …“",
+     "Fertig, wenn das Blatt hängt und der Dienst feststeht.",
+     "Die Gruppe erklärt ihr Bild in einem Satz.",
+     "Vermutung und Dienstplan"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Stellt sich neben das Tipi: „Was steht schon? Was fehlt noch?“\nFragt: „Warum haben wir zuerst die Stangen gebaut?“\nLässt mit dem Daumen zeigen: „Ich weiß, was die Bohnen jetzt brauchen.“\nVerabredet den ersten Schautag in zwei Wochen.",
+    "kinder": "Schauen das Tipi an: „Die Blätter fehlen noch.“\nAntworten: „Damit die Bohne gleich Halt findet.“\nZeigen den Daumen und nennen Wasser und Zeit.\nMerken sich den Schautag.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "das Tipi, die Beobachtungstafel"
+     }
+    ],
+    "kommentar": "Der Rückblick verbindet Bau und Pflanze und macht klar, dass die Arbeit erst beginnt."
+   }
+  ],
+  "material": "8 Stangen (Fichte oder Bambus, mindestens 2,5 m), Draht, Bohrer (vorher durch Erwachsene)\n8 Kinderspaten oder Handschaufeln, 1 großer Spaten für Erwachsene, 8 Stöcke als Messstab mit 20-cm-Strich\n8 Hölzchen, 8 Schnüre von 50 cm, Meterstab, Absperrschnur\n48 Samen Stangenbohne, 8 Becher, 8 kleine Gießkannen, Wasser, Seife\n8 Stangenschilder, 8 Blätter, Stifte, Beobachtungstafel, Dienstliste\nje Gruppe 3 Bildkarten, eine trockene Bohne zum Zeigen, Besenstiel",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Die Stangenbohne windet sich nach oben, darum steht das Gerüst vor der Saat.\n– Termin: etwa Mitte Mai, wenn keine Fröste mehr zu erwarten sind.\nVorher\n– Stangen bohren und locker mit Draht verbinden, damit sie sich zum Kreis spreizen lassen. Probeweise zu zweit aufstellen.\n– Platz mit etwa 1,5 m Durchmesser und etwas Rand wählen, sonnig. Prüfen, dass im Boden keine Leitungen liegen.\n– Zweite erwachsene Person fest einplanen.\nBildkarten (je Gruppe)\n– 1: Schnur zwischen zwei Hölzchen, „Messen“. 2: Finger in der Erde bis zum ersten Glied, Bohne daneben, „Säen“. 3: Kanne mit dünnem Strahl, „Gießen“.\nBeobachtungstafel\n– Überschrift: Wie klettert unsere Bohne?\n– Unsere Vermutungen (8 Blätter). Spalten: Datum, Höhe (mit Schnur gemessen und aufgeklebt), gezeichnet von Gruppe.\nDifferenzierung\n– Basis: nach Bildkarten markieren, säen, gießen. Beim Graben halten oder füllen.\n– Erweitert: Abstände mit dem Meterstab messen und notieren, später prüfen, ob alle Bohnen in dieselbe Richtung winden.\n– Früher fertig: Abstand zur Nachbarstange messen oder ein zweites Schild „Bitte nicht rütteln“ malen.\nSicherheit\n– Rohe Bohnen und rohe Hülsen sind giftig. Samen abzählen, Becher einsammeln, nichts in den Mund, Hände waschen.\n– Stangen bohren und aufstellen nur Erwachsene. Kinder halten dabei Abstand.\n– Spatenblatt unten, niemand steht davor. Draht so binden, dass keine Enden in Kopfhöhe abstehen.\n– Nicht an den Stangen klettern oder ziehen. Vor dem Spielen im Tipi prüfen Erwachsene den festen Stand.\nWenn die Zeit knapp wird\n– Löcher vorher vorstechen lassen und Schilder später malen. Die Vermutung mündlich sammeln und nur vom Lehrer notieren.",
+  "sachanalyse": "Das Bohnentipi\n– Beim Bohnentipi winden sich Stangenbohnen an Stangen empor und bilden ein Blätterkleid mit Blüten und Früchten [[lkbm 4.23]]\n– Man braucht 5 bis 12 Stangen aus Fichte oder Bambus, jede mindestens 2,5 m lang, Draht, Spaten und Hölzchen [[lkbm 4.23]]\n– Die Stangen werden am dünnen Ende durchbohrt und mit Draht zu einem Ring verbunden [[lkbm 4.23]]\n– Die Stellen im Kreis liegen etwa 50 cm voneinander entfernt [[lkbm 4.23]]\n– Die Löcher sind etwa 20 cm tief, um jede Stange legt man etwa 6 Bohnensamen 2 cm tief [[lkbm 4.23]]\n– Als Samen eignen sich Gartenbohne oder Feuerbohne [[lkbm 4.23]]\nStangenbohne als Kletterpflanze\n– Die Stangenbohne ist eine Nutzpflanze, die sich bis etwa 4 m hoch an Stangen windet [[lkb 110]]\n– Kletterpflanzen nutzen vorhandene Strukturen und wachsen meist sehr schnell [[lkb 107]]\nWerkzeug\n– Akkubohrschrauber sieht die Richtlinie für Kinder erst ab Klasse 5/6 unter Aufsicht vor [[risu]]",
+  "lernvoraussetzungen": "Die Kinder haben schon Samen in die Erde gelegt oder gegossen. Sie können bis 50 zählen und mit Hilfe mit einer Schnur messen. Mit Spaten und Schaufel arbeiten einige noch unsicher.",
+  "lv": {
+   "vw": [
+    {
+     "t": "kurze Arbeitsanweisungen nach Bildern umsetzen",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "wissen, dass aus Samen Pflanzen wachsen",
+     "kb": "sach",
+     "tz": [
+      1,
+      5
+     ]
+    },
+    {
+     "t": "Werkzeug vorsichtig benutzen und auf andere achten",
+     "kb": "selbst",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Alle Kletterpflanzen klettern auf dieselbe Weise.",
+     "b": [
+      "lkb",
+      "110"
+     ]
+    },
+    {
+     "t": "Die Stange kann man auch erst hineinstecken, wenn die Bohne schon groß ist."
+    },
+    {
+     "t": "Pflanzen wachsen immer gerade nach oben."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Bildkarten und feste Aufgaben für die Basis, Messaufträge für die Erweitert-Gruppe",
+     "art": "diff"
+    },
+    {
+     "t": "Rollen beim Graben wechseln, damit jedes Kind handeln kann",
+     "art": "diff"
+    },
+    {
+     "t": "Stangen vorbereiten und zweite erwachsene Person absprechen",
+     "art": "orga"
+    },
+    {
+     "t": "Wörter winden, Stange, Tipi am Gegenstand zeigen",
+     "art": "sprache"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können am Spiel mit der Bohne und der Stange mit eigenen Worten erklären, warum eine Stangenbohne eine Stütze braucht, die vor dem Wachsen steht.",
+   "Die Schülerinnen und Schüler können am Kreis für das Tipi mit etwa 50 cm Abstand den Platz für eine Stange markieren.",
+   "Die Schülerinnen und Schüler können nach den Bildkarten mit sechs Samen in 2 cm Tiefe Stangenbohnen an einer Stange säen.",
+   "Die Schülerinnen und Schüler können in der Gruppe zuverlässig nach den Regeln mit Spaten, Samen und Erde arbeiten.",
+   "Die Schülerinnen und Schüler können für die Beobachtungstafel mit einem Bild oder Satz eine Vermutung zum Weg der Bohne nach oben darstellen."
+  ]
+ },
+ "blaetter": []
+}

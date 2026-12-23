@@ -1,0 +1,445 @@
+{
+ "thema": "werken/motor-getriebe",
+ "titel": "Erst zeichnen, dann aufmachen: das Geheimnis im Handbohrer",
+ "kurz": "Die Kinder zeichnen, was im verdeckten Handbohrer stecken könnte, prüfen es am Gerät und bauen die Übersetzung nach.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Die Baugruppen eines Zahnradgetriebes und ihr Zusammenwirken am Handbohrer untersuchen und benennen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-we-14",
+    "t": "wichtige Baugruppen und deren Funktion bestimmen sowie mit Fachbegriffen bezeichnen"
+   }
+  },
+  "kinderziel": "Heute finden wir heraus, was im Handbohrer steckt und warum er so schnell dreht.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Handbohrer mit verdecktem Getriebe",
+     "mass": "durch Mitzählen",
+     "inhalt": "die Umdrehungen der Kurbel mit denen des Bohrfutters",
+     "op": "vergleichen"
+    },
+    "th": [
+     "methode",
+     "sach"
+    ],
+    "ab": "I",
+    "daw": "erkundenT",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Zählen der Kurbelrunde und dem Zeigen jeder Fähnchenrunde mit dem Finger",
+     "erw": "mit dem Zählen auch halber Runden und einer Vorhersage für vier Kurbelrunden"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "als Zeichnung",
+     "mass": "nachvollziehbar",
+     "inhalt": "das vermutete Innere des Handbohrers",
+     "op": "darstellen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "II",
+    "daw": "erkundenT",
+    "diff": {
+     "an": true,
+     "basis": "mit Teilekarten zum Legen und Aufkleben und Fingerzeig zur Drehrichtung",
+     "erw": "mit freier Zeichnung, Pfeilen zur Drehrichtung und beschrifteten Teilen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Zahnrädern aus dem Baukasten",
+     "mass": "funktionstüchtig",
+     "inhalt": "eine Übersetzung ins Schnelle",
+     "op": "nachbauen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "daw": "konstruieren",
+    "diff": {
+     "an": true,
+     "basis": "mit zwei Rädern, einem großen und einem kleinen, nach dem Musteraufbau",
+     "erw": "mit drei Rädern und einer Vorhersage aus den Zähnezahlen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit der verbesserten Zeichnung",
+     "mass": "mit den Wörtern Zahnrad und Kurbel",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "wie die Drehung von der Kurbel zum Bohrfutter kommt"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "daw": "praesentierenT",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Wenn ich die Kurbel drehe, dann …“",
+     "erw": "mit einer Erklärung zu Drehzahl, Drehrichtung und Drehebene"
+    },
+    "quelle": {
+     "id": "th26-we-14",
+     "t": "wichtige Baugruppen und deren Funktion bestimmen sowie mit Fachbegriffen bezeichnen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Eine Runde, wie viele Runden?",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Beobachten",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt den Handbohrer ohne Bohrer in die Mitte. Das große Rad ist unter einer Pappschachtel versteckt, Kurbel und Bohrfutter sind frei. Am Futter klebt ein rotes Fähnchen. Wartet.\nSpannt den Bohrer am Griff in den Schraubstock und sagt: „Ich drehe die Kurbel genau einmal. Zählt das Fähnchen.“ Dreht sehr langsam, dreimal nacheinander.\nFragt: „Eine Runde an der Kurbel, und das Fähnchen?“ Notiert alle Zahlen.\nFragt: „Was steckt unter der Schachtel?“ Nennt das Ziel: Wir zeichnen erst und schauen dann nach.",
+    "kinder": "Benennen das Gerät und was sie sehen: Kurbel, Griff, Bohrfutter.\nZählen leise mit und halten die Zahl mit den Fingern hoch.\nStaunen: „Es dreht sich öfter als die Kurbel!“\nVermuten: „eine Kette“, „Räder“, „ein Gummi“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Handbohrer mit Schachtel und Fähnchen"
+     },
+     {
+      "typ": "frei",
+      "name": "Schraubstock oder Schraubzwinge"
+     }
+    ],
+    "kommentar": "Der Widerspruch zwischen einer Kurbelrunde und mehreren Futterrunden ist sichtbar und zählbar. Die verdeckte Mitte macht neugierig und gibt dem Zeichnen einen Zweck."
+   },
+   {
+    "phase": "Vorher-Zeichnung",
+    "min": 12,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Lässt das Blatt in der Mitte falten: links „Vorher“, rechts „Nachher“.\nSagt: „Zeichne links, was zwischen Kurbel und Futter sein könnte. Es muss sich weiterdrehen können. Falsch gibt es hier nicht.“\nGibt Basis-Kindern Kurbel und Futter vorgezeichnet und die Teilekarten.\nFragt einzeln: „Zeig mit dem Finger, wie die Drehung wandert.“",
+    "kinder": "Zeichnen allein ihre Idee in die linke Hälfte.\nLegen als Basis die Teilekarten erst und kleben dann.\nZeigen mit dem Finger den Weg der Drehung.\nSchnelle zeichnen Pfeile dazu.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Kind: A4-Blatt quer, Stifte"
+     },
+     {
+      "typ": "frei",
+      "name": "Basis: Teilekarten, Klebestift"
+     }
+    ],
+    "kommentar": "Jedes Kind legt sich fest, bevor es andere Ideen hört. Zeichnen und Zeigen helfen, wo Namen für die Teile fehlen.",
+    "auftrag": [
+     "10 Minuten",
+     "Zeichne oder lege, was unter der Schachtel sein könnte.",
+     "Allein",
+     "Teilekarten, der Handbohrer vorn",
+     "Fertig, wenn von der Kurbel bis zum Futter nichts fehlt.",
+     "Fahre den Weg selbst mit dem Finger nach.",
+     "Vorher-Zeichnung"
+    ]
+   },
+   {
+    "phase": "Forscherkonferenz",
+    "min": 14,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Mathekonferenz",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Bildet sechs Vierergruppen und gibt die Gesprächskarte: erklären mit Fingern, nachfragen, Lücke suchen.\nFragt an den Tischen: „Was bewegt dieses Teil? Wodurch merkt das nächste etwas davon?“\nLässt jede Gruppe einen Entwurf wählen, der funktionieren könnte.\nZeigt zum Schluss drei sehr verschiedene Entwürfe an der Tafel, ohne zu bewerten.",
+    "kinder": "Erklären reihum ihre Zeichnung mit Gesten, höchstens zwei Minuten je Kind.\nDie anderen suchen Lücken: „Da berühren sich die Räder nicht.“\nErgänzen Ideen in einer anderen Farbe.\nStimmen mit Handzeichen, welcher Entwurf vorn die Kurbelrunde schneller macht.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Gesprächskarte je Gruppe"
+     },
+     {
+      "typ": "frei",
+      "name": "Magnete zum Aufhängen"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Beim Erklären fallen Lücken auf, und Kinder ohne Idee bekommen Ansätze von anderen. Die Entwürfe bleiben offen, bis das Gerät geprüft ist.",
+    "auftrag": [
+     "12 Minuten",
+     "Erklärt eure Zeichnungen und sucht Lücken.",
+     "In der Vierergruppe",
+     "Gesprächskarte",
+     "Fertig, wenn jedes Kind erklärt und eine Rückmeldung bekommen hat.",
+     "Kann die Drehung bis zum Futter wandern?",
+     "Forscherkonferenz"
+    ]
+   },
+   {
+    "phase": "Aufgedeckt",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Beobachten",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Nimmt die Schachtel ab und dreht sehr langsam. Geht mit dem Gerät durch den Halbkreis.\nFragt: „Was greift wo ineinander? Seht ihr eine Kette?“\nFragt: „Welches Rad ist groß, welches klein? Welches dreht öfter?“\nFragt: „Die Kurbel dreht sich so (zeigt die Ebene). Und das Futter?“\nBenennt: Zahnrad, Kurbel, Bohrfutter, Getriebe.",
+    "kinder": "Beobachten aus der Nähe, zwei Kinder dürfen nacheinander langsam kurbeln.\nEntdecken Zahnräder, deren Zähne ineinandergreifen.\nAntworten: „Das große Rad treibt das kleine, das kleine dreht öfter.“\nZeigen mit den Armen die zwei Drehebenen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Handbohrer ohne Schachtel"
+     }
+    ],
+    "kommentar": "Erst jetzt wird nachgesehen. Langsames Drehen und gezielte Fragen lenken den Blick auf Eingriff, Größe und Drehebene."
+   },
+   {
+    "phase": "Bewegungspause: Menschen-Zahnräder",
+    "min": 3,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Sagt an: „Zwei Kinder sind Zahnräder. Dreht eure Arme, als würden eure Zähne ineinandergreifen. Eines ist ein großes Rad und kreist langsam, eines ein kleines und kreist schneller, in die Gegenrichtung.“",
+    "kinder": "Kreisen zu zweit gegenläufig mit den Armen; das kleine Rad kreist schneller als das große.",
+    "medien": [],
+    "kommentar": "Die Gegenrichtung wird mit dem Körper erlebt und hilft beim Nachbauen."
+   },
+   {
+    "phase": "Nachbauen",
+    "min": 23,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Lernwerkstatt",
+     "Versuch"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Gibt je Gruppe Lochplatte, Achsen, Räder mit 40 und 20 Zähnen (oder was der Kasten hat) und Klebepunkte.\nSagt: „Baut es so, dass das zweite Rad öfter dreht als eure Kurbel.“\nFragt: „Warum dreht sich nichts? Greifen die Zähne?“ und „An welchem Rad kurbelt ihr?“\nGibt Erweitert ein drittes Rad und die Zahlenkarte.",
+    "kinder": "Stecken die Achsen so, dass die Zähne ineinandergreifen, und befestigen die Kurbel am großen Rad.\nKleben je einen Punkt auf beide Räder und zählen bei einer Kurbelrunde.\nTauschen die Kurbel auf das kleine Rad und vergleichen.\nBeobachten die Drehrichtung der Räder.\nErweitert sagt aus den Zähnezahlen vorher und baut das dritte Rad ein.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe: Baukastenteile und Klebepunkte"
+     },
+     {
+      "typ": "frei",
+      "name": "Erweitert: Zahlenkarte, drittes Rad"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Mit festen Achsen erleben die Kinder, dass Räder sich nur bewegen, wenn sie ineinandergreifen. Der Tausch der Kurbel zeigt, dass es darauf ankommt, welches Rad antreibt.",
+    "auftrag": [
+     "22 Minuten",
+     "Baut eine Übersetzung ins Schnelle und prüft sie durch Zählen.",
+     "In der Vierergruppe: bauen, halten, kurbeln, zählen, reihum",
+     "Musteraufbau, Klebepunkte",
+     "Fertig, wenn ihr die Runden beider Räder für beide Kurbelplätze kennt.",
+     "Ein zweites Mal zählen.",
+     "Zahnradgetriebe"
+    ]
+   },
+   {
+    "phase": "Nachher-Zeichnung",
+    "min": 12,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Deckt den Handbohrer offen auf den Lehrertisch.\nSagt: „Zeichne rechts, wie es wirklich ist. Ein Satz dazu erklärt den Weg der Drehung.“\nFragt: „Was hat sich gegenüber vorher geändert?“",
+    "kinder": "Zeichnen die Zahnräder mit Zähnen, die ineinandergreifen, und schreiben einen Satz.\nErklären dem Partnerkind den Unterschied zwischen links und rechts.\nWer früher fertig ist, sucht ein zweites Gerät mit Zahnrädern und zeichnet es klein daneben.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Zeichenblätter"
+     },
+     {
+      "typ": "frei",
+      "name": "Handbohrer offen"
+     }
+    ],
+    "kommentar": "Vorher und nachher auf einem Blatt machen den Lernweg sichtbar und sichern das Ergebnis.",
+    "auftrag": [
+     "11 Minuten",
+     "Zeichne rechts das Getriebe und schreibe einen Satz dazu.",
+     "Allein, dann dem Partnerkind erklären",
+     "Wörter an der Tafel, offener Handbohrer, eigener Nachbau",
+     "Fertig, wenn Zeichnung und Satz da sind.",
+     "Das Partnerkind fährt den Weg der Drehung mit dem Finger nach.",
+     "Nachher-Zeichnung"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Hängt je ein Vorher- und Nachher-Bild nebeneinander, mit Einverständnis des Kindes.\nFragt: „Was war gleich an deiner ersten Idee, was ist neu?“\nFragt: „Wo hilft es, wenn etwas schneller dreht?“\nDaumenprobe: „Ich kann erklären, warum das Futter öfter dreht als die Kurbel.“",
+    "kinder": "Nennen eine Sache, die sie vorher anders gedacht haben.\nNennen Beispiele, etwa Rührgerät oder Salatschleuder.\nSchätzen sich mit dem Daumen ein.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Vorher- und Nachher-Blätter"
+     }
+    ],
+    "kommentar": "Umlernen wird als Erfolg benannt. Die Beispiele tragen das Prinzip in den Alltag."
+   }
+  ],
+  "material": "Lehrkraft: 1 Handbohrer mit Kurbel und sichtbaren Zahnrädern, ohne Bohrer; Schraubstock oder Schraubzwinge; 1 Pappschachtel mit Loch für die Kurbelachse, die nur die Zahnräder verdeckt; rotes Klebefähnchen am Bohrfutter; Magnete\nJe Kind: 1 Blatt A4 weiß, in der Mitte gefaltet, Bleistift, ein farbiger Stift\nFür die Basis je Kind, als Teilekarten zum Ausschneiden aus Papier vorbereitet: 2 große gezackte Räder (6 cm), 2 kleine gezackte Räder (3 cm), 1 Kettenstreifen, 1 Bandstreifen; Klebestift\nJe Gruppe (6): 1 Gesprächskarte, Lochplatte, 3 Achsen, Zahnräder (1 großes, 2 kleine, möglichst 40 und 20 Zähne), Kurbelstift, 3 Klebepunkte\nErweitert je Gruppe: 1 Zahlenkarte (Text in den Notizen)\nVorher ausprobieren: Zählen, wie oft sich das Fähnchen bei einer Kurbelrunde dreht; prüfen, dass die Räder des Baukastens auf der Lochplatte wirklich ineinandergreifen.",
+  "notizen": "Didaktischer Schwerpunkt\n– Ineinandergreifende Zahnräder geben die Drehung weiter. Sie können dabei Tempo, Drehrichtung und Drehebene ändern.\n– Riemenscheiben und Motor kommen heute nicht vor. Die Kinder zeichnen, bevor sie nachsehen.\n\nZum Gerät\n– Die Zahl der Futterrunden hängt vom Handbohrer ab, oft ist sie keine ganze Zahl. Immer die selbst gezählte Zahl verwenden.\n– Der Baukasten ändert die Drehebene meist nicht. Diese wird am echten Gerät besprochen.\n\nGesprächskarte (Text)\n– 1. Erkläre deine Zeichnung mit den Fingern.\n– 2. Alle fragen: Was bewegt dieses Teil?\n– 3. Sucht eine Lücke und eine gute Idee.\n\nZahlenkarte für Erweitert (mit Lösungen)\n– Antreibendes Rad 40 Zähne, getriebenes Rad 20: Wie oft dreht es bei einer Kurbelrunde? (2-mal)\n– 40 Zähne treiben 10 Zähne: (4-mal)\n– 40 Zähne treiben 16 Zähne: (zweieinhalbmal)\n– Drittes Rad hinter dem zweiten: In welche Richtung dreht es? (wie das erste)\n– Hat der Kasten andere Räder, die Zahlen auf der Karte anpassen: Zähne des Antriebsrads geteilt durch Zähne des anderen Rads.\n\nTafelbild\n– Kurbel, großes Zahnrad, kleines Zahnrad, Bohrfutter in einer Reihe gezeichnet\n– Die Zähne greifen ineinander.\n– Groß treibt klein: Das kleine Rad dreht öfter.\n– Zwei Räder drehen gegeneinander.\n\nDifferenzierung\n– Basis: Teilekarten legen und kleben, Kurbel und Futter vorgezeichnet, Nachbau mit zwei Rädern, Satzanfang.\n– Erweitert: freie Zeichnung mit Pfeilen, Zahlenkarte, drittes Rad.\n– Sprache: Kurbel, Zahnrad, Bohrfutter und Getriebe als Wortkarten am Gerät.\n\nSicherheit\n– Der Handbohrer bleibt ohne Bohrer und fest eingespannt. Finger nicht zwischen die Zahnräder, lange Haare zusammenbinden.\n– Kurbeln nur langsam. Kleine Baukastenteile in der Schale lassen.\n\nWenn die Zeit knapp wird\n– In der Konferenz erklärt nur jeweils ein Partnerpaar.\n– Der Kurbeltausch beim Nachbauen wird vorgeführt.",
+  "sachanalyse": "Der Handbohrer\n– Das Getriebe des Handbohrers ändert Drehzahl und Drehebene, in einem Unterrichtsbeispiel drehte der Bohrer bei einer Kurbelumdrehung zweieinhalbmal [[moeller18 163–164]]\n– Beim Öffnen zeigte sich, dass innen nur aufeinander abgestimmte Zahnräder sitzen und keine Kette [[moeller18 170]]\n– Bei Zahnrädern dreht das größere Rad langsamer [[leizahn]]\nWas Kinder vermuten\n– Entwürfe von 9- bis 10-Jährigen reichen von nicht funktionierenden Lösungen über Räder mit Band oder Kette bis zu passenden Getrieben [[moeller18 163–164]]\n– Kinder greifen dabei auf Bauteile zurück, die sie von Baukästen oder vom Fahrrad kennen [[moeller18 163–164]]\n– Manche stellen Bauteile nur nebeneinander, ohne zu überlegen, wie die Bewegung weitergeht [[moeller18 162]]\n– Fertige Vorstellungen zur Technik haben Kinder selten, sie entstehen oft erst beim Äußern [[moeller18 159]]\nGemeinsam verbessern\n– Beim Erklären der Zeichnung mit Gesten fallen Lücken auf, andere Kinder ergänzen Ideen [[moeller18 169–170]]\n– Fehlen Lösungsansätze ganz, probiert man besser zuerst mit Material [[moeller18 169–170]]",
+  "lernvoraussetzungen": "Die Kinder haben Kurbeln und Zahnräder im Alltag gesehen, etwa am Fahrrad. Sie können einfache Sachzeichnungen anfertigen und mit dem Baukasten Teile stecken.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Umdrehungen an einer Markierung mitzählen",
+     "kb": "methode",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "eine Idee zeichnen, auch wenn sie noch unsicher ist",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "die Wörter drehen, schneller und langsamer verwenden",
+     "kb": "sach",
+     "tz": [
+      1,
+      4
+     ]
+    },
+    {
+     "t": "Teile des Baukastens auf Achsen stecken",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Im Handbohrer läuft eine Kette.",
+     "b": [
+      "moeller18",
+      "164, 170"
+     ]
+    },
+    {
+     "t": "Das große Rad dreht sich schneller, weil es größer ist."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Teilekarten und vorgezeichnete Kurbel für die Basis",
+     "art": "diff"
+    },
+    {
+     "t": "Zahlenkarte und drittes Rad für schnelle Gruppen",
+     "art": "diff"
+    },
+    {
+     "t": "Teilenamen als Wortkarten am Gerät",
+     "art": "sprache"
+    },
+    {
+     "t": "Gerät verdecken und Umdrehungen vorher zählen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können am Handbohrer mit verdecktem Getriebe durch Mitzählen die Umdrehungen der Kurbel mit denen des Bohrfutters vergleichen.",
+   "Die Schülerinnen und Schüler können als Zeichnung nachvollziehbar das vermutete Innere des Handbohrers darstellen.",
+   "Die Schülerinnen und Schüler können mit Zahnrädern aus dem Baukasten funktionstüchtig eine Übersetzung ins Schnelle nachbauen.",
+   "Die Schülerinnen und Schüler können mit der verbesserten Zeichnung mit den Wörtern Zahnrad und Kurbel erklären, wie die Drehung von der Kurbel zum Bohrfutter kommt."
+  ]
+ },
+ "blaetter": []
+}

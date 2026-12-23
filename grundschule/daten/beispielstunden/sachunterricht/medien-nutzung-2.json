@@ -1,0 +1,303 @@
+{
+ "thema": "sachunterricht/medien-nutzung",
+ "titel": "Ab 0, ab 6 oder ab 12? Wir sind die Prüfstelle",
+ "kurz": "Die Kinder beraten über erfundene Filme und Spiele, vergeben Altersstufen und klären, warum eine Freigabe keine Empfehlung ist.",
+ "klasse": "3",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Medienangebote nach ihrer Wirkung beurteilen und Altersfreigaben als Schutz und nicht als Empfehlung erklären",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "selbst"
+   ],
+   "quelle": {
+    "id": "th15-s-23",
+    "t": "Medien kritisch beschreiben und vergleichen in Bezug auf"
+   }
+  },
+  "kinderziel": "Heute prüfen wir Filme und Spiele und finden heraus, was die Alterszahl bedeutet.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an den Beschreibungskarten in der Gruppe",
+     "mass": "mit mindestens einem Grund aus der Karte",
+     "inhalt": "eine Altersstufe für erfundene Filme und Spiele",
+     "op": "vorschlagen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit Bildkarte, Gründekarte und dem Satz „Ab …, weil …“",
+     "erw": "mit einer geänderten Stelle, durch die eine andere Stufe passt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "im Vergleich der Urteile an der Freigabe-Wand",
+     "mass": "sachlich",
+     "inhalt": "unterschiedliche Entscheidungen zur selben Karte",
+     "op": "begründen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Wir haben so entschieden, weil …“",
+     "erw": "mit einer Antwort auf den Grund der anderen Gruppe"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Beispiel eines Films ab 0",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "dass eine Altersfreigabe keine Empfehlung ist"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den Wortkarten „darf ich sehen“ und „gefällt mir“",
+     "erw": "mit zwei eigenen Beispielen aus den Karten"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "für eine unheimliche Situation am Bildschirm",
+     "mass": "ehrlich für sich",
+     "inhalt": "eine Person, die helfen kann, und den ersten Schritt",
+     "op": "benennen"
+    },
+    "th": [
+     "selbst"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit den Bildern Stopptaste und erwachsene Person",
+     "erw": "mit einem Rat, den sie einem jüngeren Kind geben"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Die Zahl auf der Hülle",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt 4 bis 5 leere Film- und Spielehüllen für Kinder so in die Mitte, dass die Alterszeichen zu sehen sind.\nWartet, dann fragt: „Was haben alle gemeinsam?“\nFragt: „Was bedeutet die 6? Wer hat das entschieden?“ Erklärt: Fachleute schauen Filme und Spiele an und legen fest, ab welchem Alter sie unbedenklich sind, also nicht schaden sollen.\nKündigt an: „Heute seid ihr die Prüfstelle. Eure Stufen heißen ab 0, ab 6 und ab 12.“",
+    "kinder": "Betrachten die Hüllen.\nEntdecken die farbigen Zeichen mit Zahlen.\nVermuten, etwa „Ab sechs Jahren darf man das“.\nWiederholen den Auftrag.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "leere Hüllen mit Alterszeichen (von der Lehrkraft besorgt)"
+     }
+    ],
+    "kommentar": "Das Zeichen kennen viele Kinder, seinen Sinn oft nur ungefähr. Die Rolle als Prüfstelle macht aus der Regel eine Entscheidung mit Gründen."
+   },
+   {
+    "phase": "Prüfauftrag klären",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Liest eine Probekarte vor: „Ein Hase sucht seine Möhre und findet sie im Garten.“\nFragt: „Könnte hier etwas einem Vierjährigen Angst machen?“ Schreibt an: Angst, Gewalt, Krach, Traurigkeit, schwer zu verstehen.\nZeigt den Stimmzettel: Karte, Stufe, „weil …“.\nBildet 6 Gruppen zu viert und verteilt die Rollen Vorleser, Nachfrager, Schreiber, Anhefter.",
+    "kinder": "Entscheiden gemeinsam: ab 0.\nNennen weitere Gründe.\nWiederholen, was auf den Zettel kommt.\nVerteilen die Rollen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel, Stimmzettel groß"
+     }
+    ],
+    "kommentar": "Ein Beispiel zeigt, dass ein Urteil einen Grund braucht. Die Liste an der Tafel gibt allen Wörter für die Beratung."
+   },
+   {
+    "phase": "Die Prüfstelle berät",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Gibt den Gruppen 1, 3 und 5 die Karten A, B, D, den Gruppen 2, 4 und 6 die Karten C, E, F, dazu je 3 Stimmzettel.\nFragt an den Tischen: „Wen stellt ihr euch als Zuschauer vor? Was an der Karte ist für dieses Kind schwierig?“\nBei Streit: „Ihr dürft zwei Meinungen notieren. Dann entscheidet die Mehrheit, bei Gleichstand die höhere Stufe.“\nGibt schnellen Gruppen die Änderungskarte.",
+    "kinder": "Vorleser liest die Karte, Nachfrager fragt: „Was könnte Jüngere erschrecken?“\nAlle schlagen eine Stufe vor und nennen einen Grund.\nSchreiber füllt je Karte einen Zettel aus.\nSchnelle Gruppen ändern eine Karte so, dass eine andere Stufe passt, und sagen, ob ein Film ab 0 auch spannend sein muss.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe 3 Beschreibungskarten, 3 Stimmzettel, Gründekarte, Änderungskarte"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Jede Karte wird von drei Gruppen geprüft. So entstehen echte Unterschiede, über die sich reden lässt.",
+    "auftrag": [
+     "12 Minuten",
+     "Gebt jeder Karte eine Stufe und schreibt einen Grund.",
+     "In der Vierergruppe mit Rollen",
+     "Gründekarte, Wörter an der Tafel",
+     "Fertig, wenn 3 Zettel mit Stufe und Grund ausgefüllt sind.",
+     "Lest jeden Zettel vor: Passt der Grund zur Stufe?",
+     "Karten A, B, D oder C, E, F"
+    ]
+   },
+   {
+    "phase": "Die Freigabe-Wand",
+    "min": 12,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Lässt die Anhefter ihre Zettel unter „ab 0“, „ab 6“, „ab 12“ hängen, je Karte nebeneinander.\nGreift zwei Karten mit unterschiedlichen Urteilen auf: „Warum habt ihr verschieden entschieden?“\nZeigt auf Karte E: „Die Schokoladenfabrik ist bei vielen ab 0. Würde ein Dreijähriger sie spannend finden?“\nHält fest: „Die Zahl sagt, ab wann etwas unbedenklich ist. Sie sagt nicht, ob es gut ist oder ob es dir gefällt.“\nLegt die Wortkarten „darf ich sehen“ und „gefällt mir“ nebeneinander: „Die Zahl gehört nur zu einer Karte. Zu welcher?“",
+    "kinder": "Hängen ihre Zettel auf und lesen mit.\nBegründen und antworten einander.\nVermuten: „Der versteht das nicht und läuft weg.“\nWiederholen den Satz in eigenen Worten.\nOrdnen die Zahl der Karte „darf ich sehen“ zu.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Freigabe-Wand mit drei Spalten, Zettel, Magnete"
+     }
+    ],
+    "kommentar": "Verschiedene Urteile sind kein Fehler. Am ruhigen Film ohne Schrecken, aber mit schweren Wörtern, trennt sich „unbedenklich“ von „empfehlenswert“."
+   },
+   {
+    "phase": "Reflexion: Wenn es mir unheimlich wird",
+    "min": 8,
+    "soz": [
+     "ea",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben",
+     "Blitzlicht"
+    ],
+    "tz": [
+     4,
+     3
+    ],
+    "lehrer": "Sagt: „Auch bei einer passenden Zahl kann etwas Angst machen. Das geht allen einmal so.“\nLässt jedes Kind auf einen Zettel schreiben oder malen: „Dann mache ich … und sage es …“. Der Zettel bleibt beim Kind.\nHängt die Bildkarten „Stopptaste“ und „erwachsene Person“ als Hilfe auf.\nSammelt freiwillig Möglichkeiten: Pause drücken, ausschalten, Eltern, Großeltern, Lehrkraft.\nFragt zum Schluss: „Heißt ab 6, dass jedes sechsjährige Kind den Film mögen muss?“",
+    "kinder": "Schreiben oder malen für sich.\nNennen Möglichkeiten, ohne von eigenen Filmen erzählen zu müssen.\nAntworten: „Nein, man darf Nein sagen.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "ein kleiner Zettel je Kind"
+     }
+    ],
+    "kommentar": "Der Zettel bleibt privat. Die Kinder gehen mit einem eigenen nächsten Schritt aus der Stunde und nicht nur mit einer Regel über Zahlen."
+   }
+  ],
+  "material": "4 bis 5 leere Hüllen oder Verpackungen von Kinderfilmen und -spielen mit Alterszeichen; Tafel; 18 Magnete oder Klebestreifen\nBeschreibungskarten, je Karte 3 Stück (A, B, D, C, E, F), mit einfacher Zeichnung:\n– A (Pinguin) „Film: Pauli lernt schwimmen. Der kleine Pinguin Pauli hat Angst vor dem Wasser. Seine Mama hilft ihm. Er übt und übt. Am Ende schwimmt er und lacht.“\n– B (Turm) „Film: Der alte Turm. Zwei Kinder suchen nachts mit der Taschenlampe ihre Katze. Es knarrt. Ein großer Schatten taucht auf. Eine Tür knallt zu. Zum Schluss liegt die Katze mit drei Jungen im Stroh.“\n– C (Bauklötze) „Spiel: Klötzchenstadt. Du baust Häuser und Straßen. Niemand greift an. Du hast so viel Zeit, wie du willst. Neue Farben kann man mit echtem Geld kaufen.“\n– D (Monster) „Spiel: Sumpfjagd. Monster springen plötzlich aus dem Schilf und brüllen laut. Du bewirfst sie mit Matschkugeln, bis sie verschwinden. Eine Uhr läuft.“\n– E (Schokolade) „Film: Wie entsteht Schokolade? Eine Reporterin besucht eine Fabrik. Sie erklärt Maschinen und viele Fachwörter. Der Film ist ruhig und dauert 45 Minuten.“\n– F (Schiff) „Film: Sturm vor der Insel. Ein Boot kippt im Gewitter um. Ein Mädchen ist lange allein am Strand und weint. Erst ganz am Ende findet es seine Familie.“\nStimmzettel, 18 Stück (A6): „Karte ___ / ab 0, ab 6, ab 12 / weil ___“\nJe Gruppe (6 Gruppen) 1 Gründekarte (Basis), je Wort mit kleiner Zeichnung: Angst (ängstliches Gesicht), Gewalt (Faust), Krach und Schreck (Blitz), sehr traurig (Träne), schwer zu verstehen (Fragezeichen), nichts Schlimmes (lachendes Gesicht)\nÄnderungskarte (Erweitert), 6 Stück: „Sucht eine Karte aus. Ändert einen Satz so, dass eine andere Stufe passt. Muss ein Film ab 0 auch spannend sein? Sagt ein Beispiel.“\n3 Schilder „ab 0“, „ab 6“, „ab 12“; Wortkarten „darf ich sehen“ und „gefällt mir“; 2 Bildkarten „Stopptaste“ und „erwachsene Person“; ein kleiner Zettel je Kind",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine Altersfreigabe sagt, ab welchem Alter etwas als unbedenklich gilt. Sie ist keine Empfehlung.\n– Alle Filme und Spiele auf den Karten sind erfunden. Bildschirmzeiten sind nicht Thema.\nHintergrund\n– Filme prüft die FSK, Spiele die USK. Außer 0, 6 und 12 gibt es die Stufen 16 und 18.\n– Es gibt hier kein amtlich richtiges Ergebnis. Die Lehrkraft gibt keine „Lösung“ vor, sondern prüft, ob der Grund zur Stufe passt.\nZum Gespräch, mögliche Urteile\n– A meist ab 0 (Angst wird freundlich gelöst), B und F eher ab 6 (Spannung, Verlassensein), D eher ab 12 oder ab 6 (plötzlicher Schreck, Werfen, Zeitdruck), C und E ab 0.\n– C: Das Kaufen mit echtem Geld ist ein guter Anlass zum Nachfragen: Erst Erwachsene fragen.\nTafelbild\n– Überschrift: Wir sind die Prüfstelle\n– Drei Spalten ab 0, ab 6, ab 12 mit den Zetteln\n– Gründe: Angst, Gewalt, Krach, Traurigkeit, schwer zu verstehen\n– Merksatz: Die Zahl sagt, ab wann es unbedenklich ist. Sie sagt nicht, ob es gut ist.\nDifferenzierung\n– Basis: Karte mit Bild, Gründekarte, Stufe zeigen und einen Grund sagen; als Vorleser auch mit dem Finger mitlesen und Hilfe holen.\n– Erweitert: Änderungskarte, Erklärung „keine Empfehlung“ mit Beispiel.\n– Alle stimmen mit ab und nennen Gründe.\nUmgang mit Erzählungen\n– Berichtet ein Kind von Filmen für Ältere, nicht vor der Klasse bewerten oder nachfragen, später allein ein ruhiges Gespräch anbieten.\n– Niemand muss erzählen, was zu Hause läuft. Medienzugang ist in Familien sehr verschieden.\nWenn die Zeit knapp wird\n– Jede Gruppe prüft nur zwei Karten (A, B oder C, E). An der Wand nur zwei Unterschiede besprechen.",
+  "sachanalyse": "Altersfreigaben\n– Altersfreigaben der USK sagen, ab welchem Alter ein Spiel unbedenklich ist [[uskkz]]\n– Bei Filmen macht das die FSK [[fskfa]]\nMedien und ihre Absichten\n– Medien können informieren, unterhalten, bilden, werben, überzeugen und auch manipulieren [[lpsth15 25]]\n– Zur Medienkompetenz gehören Medienkunde, Medienkritik, Mediennutzung und selbst Gestalten [[bpbmko]]\nKinder begleiten\n– Erwachsene zeigen am besten Interesse und sprechen früh über Risiken [[shsucht]]\n– Bei Sorgen hilft ein Gespräch in einem ruhigen Moment, ohne zu urteilen [[shsucht]]\n– Regeln legen Erwachsene gemeinsam mit dem Kind fest; ein Mediennutzungsvertrag kann helfen [[shsucht]]",
+  "lernvoraussetzungen": "Die Kinder kennen Filme und Spiele und haben Alterszeichen vermutlich schon gesehen. Kurze Texte in der Gruppe zu lesen und eine Meinung mit „weil“ zu begründen ist bekannt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "kurze Beschreibungen lesen und verstehen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "eine Meinung mit „weil“ begründen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "andere Meinungen anhören und stehen lassen",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Ab 0 heißt, der Film ist für Babys oder auf jeden Fall gut."
+    },
+    {
+     "t": "Die Zahl ist eine Regel nur zum Verbieten, ohne Grund."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Karten mit Bild, Gründekarte und Satzanfang",
+     "art": "diff"
+    },
+    {
+     "t": "Änderungskarte für schnelle Gruppen",
+     "art": "diff"
+    },
+    {
+     "t": "Freigabe, unbedenklich und Empfehlung mit Beispiel erklären",
+     "art": "sprache"
+    },
+    {
+     "t": "Karten vorab kopieren, echte Hüllen mit Zeichen besorgen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann an den Beschreibungskarten in der Gruppe mit mindestens einem Grund aus der Karte eine Altersstufe für erfundene Filme und Spiele vorschlagen.",
+   "Der Schüler kann im Vergleich der Urteile an der Freigabe-Wand sachlich unterschiedliche Entscheidungen zur selben Karte begründen.",
+   "Der Schüler kann am Beispiel eines Films ab 0 mit eigenen Worten erklären, dass eine Altersfreigabe keine Empfehlung ist.",
+   "Der Schüler kann für eine unheimliche Situation am Bildschirm ehrlich für sich eine Person, die helfen kann, und den ersten Schritt benennen."
+  ]
+ },
+ "blaetter": []
+}

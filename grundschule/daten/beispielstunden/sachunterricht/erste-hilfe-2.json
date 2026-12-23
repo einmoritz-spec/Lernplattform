@@ -1,0 +1,540 @@
+{
+ "thema": "sachunterricht/erste-hilfe",
+ "titel": "Zeig mir, wie du hilfst: Beule, Brandfinger, Stich und Seitenlage",
+ "kurz": "Die Kinder werden Profis für eine Hilfe, zeigen sie einander und entscheiden an Fällen, wann eine kleine Hilfe reicht und wann die 112 gebraucht wird.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Einfache Maßnahmen der Ersten Hilfe passend zur Situation anwenden",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th26-s-6",
+    "t": "einfache Maßnahmen der Ersten Hilfe anwenden."
+   }
+  },
+  "kinderziel": "Heute lerne ich zu helfen: erst fragen, dann das Richtige tun.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an gespielten Unfällen",
+     "mass": "zuverlässig",
+     "inhalt": "zuerst die verletzte Person ansprechen und dann die Hilfe",
+     "op": "auswählen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit der Frage „Wie geht es dir?“ von der Profikarte",
+     "erw": "mit der Frage, ob die Person antwortet und normal atmet"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Partnerkind mit dem Übungsmaterial",
+     "mass": "in der richtigen Reihenfolge",
+     "inhalt": "eine eingeübte Hilfe",
+     "op": "vormachen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "das Kühlen bei Beule, Finger oder Stich mit nummerierten Schritten",
+     "erw": "die stabile Seitenlage anleiten und dabei jeden Schritt ansagen"
+    },
+    "quelle": {
+     "id": "th26-s-6",
+     "t": "einfache Maßnahmen der Ersten Hilfe anwenden"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an Fallkarten",
+     "mass": "nachvollziehbar",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum eine kleine Hilfe reicht oder die 112 gebraucht wird"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "bei einem Fall, warum eine kleine Hilfe reicht oder die 112 nötig ist",
+     "erw": "auch, wann man nicht kühlen darf"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in der gemischten Gruppe",
+     "mass": "rücksichtsvoll",
+     "inhalt": "die Übungen der anderen mitmachen und mit drei Prüfpunkten",
+     "op": "prüfen"
+    },
+    "th": [
+     "sozial",
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Zeigefinger auf den Prüfpunkten der Karte",
+     "erw": "mit einem Tipp, was beim nächsten Mal noch besser geht"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Rollenspiel",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Verabredet vorher leise mit einem Kind: „Du stößt dir gleich am Tisch den Kopf und hältst dir die Stirn.“ Lässt fünf Kinder durcheinander Ratschläge rufen (Zettel in den Notizen).\nRuft „Stopp“ und fragt: „Was hat hier gefehlt?“\nSchreibt an: 1. Ansprechen: Wie geht es dir? 2. Dann helfen. Fragt: „Warum zuerst fragen?“\nZeigt vier Gegenstände: Kühlpack mit Tuch, Schüssel Wasser, Bild einer Wespe, Matte. Nennt das Ziel: Jede und jeder wird heute Profi für eine Hilfe und zeigt sie anderen.",
+    "kinder": "Schauen die Szene an.\nSagen, was fehlte: „Niemand hat ihn gefragt.“ „Alle reden gleichzeitig.“\nVermuten: „Sonst weiß man nicht, was weh tut.“\nOrdnen die Gegenstände einem Unglück zu und hören den Ablauf.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Kühlpack, Tuch, Schüssel, Wespenbild, Matte, fünf Zettel mit Ratschlägen"
+     }
+    ],
+    "kommentar": "Die Szene macht erlebbar, dass gut gemeinte Zurufe nicht helfen. Daraus entsteht die Reihenfolge, die jede spätere Phase braucht: erst nachsehen, dann wählen."
+   },
+   {
+    "phase": "Expertengruppen",
+    "min": 18,
+    "soz": [
+     "ga"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Gruppenpuzzle",
+     "Erkunden"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Teilt vier Gruppen zu je sechs Kindern ein und gibt jeder ihre Profikarte (Blatt 1) und ihr Material.\nSagt die Übungsregeln: nur spielen, kein echtes Eis auf die Haut, bei „Stopp“ sofort aufhören, niemand muss sich hinlegen.\nBleibt vor allem bei der Gruppe Seitenlage, macht die Schritte langsam vor und korrigiert.\nBesucht nach 10 Minuten die drei anderen Gruppen und lässt sich jede Hilfe zeigen: „Woran prüfst du, dass es richtig ist?“",
+    "kinder": "Lesen die Profikarte reihum laut vor.\nProbieren jeden Schritt zu zweit aus und wechseln die Rollen.\nIn der Gruppe Seitenlage üben alle mit, wer mag liegt auf der Matte.\nZeigen der Lehrkraft die Hilfe und haken in Gedanken die drei Prüfpunkte der Karte ab.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Station Material (siehe Material)"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Sechs Kinder erarbeiten eine einzige Hilfe gründlich, weil sie diese gleich allein zeigen müssen. Die Karte trägt den Ablauf, damit die Lehrkraft dort sein kann, wo Kinder einander bewegen.",
+    "auftrag": [
+     "18 Minuten",
+     "Lest die Karte, übt die Hilfe, bis alle sie vormachen können.",
+     "Sechsergruppe, zu zweit üben",
+     "Profikarte, Material, Lehrkraft",
+     "Fertig, wenn jedes Kind die Schritte ohne Vorlesen zeigen kann.",
+     "Prüft euch mit den drei Punkten unten auf der Karte.",
+     "Profikarte Blatt 1"
+    ]
+   },
+   {
+    "phase": "Profis zeigen es",
+    "min": 24,
+    "soz": [
+     "ga"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Vormachen",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Bildet sechs gemischte Gruppen mit je einem Profi für Beule, Finger, Stich und Seitenlage. Jede Gruppe hat einen Platz mit Material.\nStellt den Timer viermal auf 6 Minuten. Reihenfolge an der Tafel: Beule, Finger, Stich, Seitenlage.\nGeht bei der vierten Runde nur noch zwischen den Matten umher und achtet auf Kopf und Arm.\nFragt unterwegs: „Wann darfst du nicht kühlen?“ „Wann reicht dein Helfen nicht?“",
+    "kinder": "Holen Profikarte und Material an den Gruppenplatz.\nDer Profi macht vor, ohne die Karte vorzulesen. Die anderen machen es nach.\nDas Kind links vom Profi prüft mit den drei Punkten der Karte und sagt, was noch fehlt.\nAntworten: „Bei einer großen Verbrennung nicht.“ „Bei einem Stich im Mund brauche ich die 112.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe Kühlpack, Tuch, Schüssel mit handwarmem Wasser, Matte, Decke"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Wer eine Hilfe zeigt und prüft, muss sie in Handlungen und Worte bringen. Jedes Kind ist einmal Profi und dreimal Lernende oder Lernender.",
+    "auftrag": [
+     "4 mal 6 Minuten",
+     "Zeige deine Hilfe, die anderen machen sie nach.",
+     "Gemischte Vierergruppe",
+     "Profikarte zum Nachsehen, Tafel mit Reihenfolge",
+     "Fertig, wenn alle vier Hilfen von allen nachgemacht sind.",
+     "Das Kind links vom Profi prüft die drei Punkte.",
+     "Vier Hilfen"
+    ]
+   },
+   {
+    "phase": "Fälle entscheiden",
+    "min": 18,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Rollenspiel",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Legt die Tafel in zwei Spalten an: „Kleine Hilfe und Bescheid sagen“ und „Sofort 112 und Erwachsene“.\nGibt jeder Gruppe eine Fallkarte (Texte in den Notizen). Lässt erst entscheiden, dann spielen.\nLässt nach 3 Minuten die Karten im Uhrzeigersinn weitergeben, vier Runden.\nSammelt: Jede Gruppe heftet ihren letzten Fall in eine Spalte und begründet. Bei Fall 6 fragt sie: „Warum hier kein Wasser?“",
+    "kinder": "Sehen die zwei Spalten an.\nLesen den Fall, fragen die verletzte Person „Wie geht es dir?“ und entscheiden mit Daumen: klein oder 112.\nSpielen die Hilfe, wechseln bei jeder Karte, wer verletzt ist und wer hilft.\nBegründen: „Die Verbrennung ist groß, der Körper würde auskühlen.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "sechs Fallkarten, Material der Gruppenplätze, Magnete"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Erst hier müssen die Kinder wählen statt nachmachen. Die Fälle Finger und große Verbrennung sowie Stich am Arm und Stich im Mund sehen ähnlich aus und verlangen Verschiedenes.",
+    "auftrag": [
+     "4 Fälle zu je 3 Minuten",
+     "Entscheidet zuerst, dann spielt die Hilfe.",
+     "Vierergruppe",
+     "Profikarten, Tafelspalten",
+     "Fertig, wenn ihr vier Fälle entschieden und gespielt habt.",
+     "Vergleicht am Ende an der Tafel mit den anderen Gruppen.",
+     "Fallkarten"
+    ]
+   },
+   {
+    "phase": "Helferkarte",
+    "min": 12,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Teilt Blatt 2 aus und erklärt: „Diese Karte gehört dir.“\nGeht zuerst zu Kindern, die beim Schreiben Hilfe brauchen, und lässt sie die Hilfe erst zeigen, dann eintragen.\nLässt fertige Paare sich gegenseitig abfragen und die Zusatzaufgabe schreiben.",
+    "kinder": "Füllen die Lücken mit dem Wortspeicher und ergänzen die zwei Sätze.\nZeigen mit den Händen, was sie meinen, und schreiben es auf.\nVergleichen zu zweit und fragen sich: „Du hast dir den Finger verbrannt. Was tue ich?“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     }
+    ],
+    "kommentar": "Die Karte sichert für jedes Kind Reihenfolge, Handgriff und Grenze in eigener Hand. Das Abfragen nutzt die Zeit derer, die früh fertig sind.",
+    "auftrag": [
+     "12 Minuten",
+     "Fülle deine Helferkarte aus.",
+     "Allein, dann zu zweit",
+     "Profikarten an der Tafel",
+     "Fertig, wenn alle Lücken und beide Sätze ausgefüllt sind.",
+     "Vergleiche mit deinem Partnerkind.",
+     "Helferkarte Blatt 2"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Kommt auf die Szene vom Anfang zurück: Dasselbe Kind hält sich die Stirn. „Wer zeigt es jetzt?“\nFragt: „Welche Hilfe traust du dir zu? Daumen.“\nFragt: „Wo endet deine Hilfe?“ und lässt jedes Kind, das mag, einen Satz sagen.\nSagt: „Du musst nichts allein schaffen. Erwachsene holen ist immer richtig.“",
+    "kinder": "Ein Kind zeigt: ansprechen, Kühlpack in das Tuch, an die Stirn halten, Bescheid sagen. Die anderen prüfen die Reihenfolge.\nZeigen mit dem Daumen.\nSagen etwa: „Bei der 112 hole ich sofort Große.“\nHören zu.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Kühlpack, Tuch"
+     }
+    ],
+    "kommentar": "Derselbe Fall wie zu Beginn macht den Zuwachs sichtbar. Der letzte Satz entlastet: Kinder sollen helfen, aber nicht die Verantwortung von Erwachsenen tragen."
+   }
+  ],
+  "material": "Für die Szene: fünf Zettel mit je einem Ratschlag, Tafel\n6 Kühlpacks (Zimmertemperatur genügt zum Üben), 6 Tücher, 6 Schüsseln mit handwarmem Wasser, 2 Handtücher je Schüssel, 6 Matten oder Isomatten, 6 Decken, 1 Wespenbild je Stichgruppe\nExpertenphase: Station Beule 3 Kühlpacks und 3 Tücher, Station Finger 3 Schüsseln, Station Stich 3 Kühlpacks, 3 Tücher und das Wespenbild, Station Seitenlage 3 Matten und 3 Decken\nGemischte Gruppen: je 1 Kühlpack, 1 Tuch, 1 Schüssel, 1 Matte, 1 Decke\nBlatt 1: sechsmal drucken und die Profikarten ausschneiden, sodass jedes Kind die Karte seiner Hilfe hat (24 Karten); ein Satz Fallkarten 1 bis 6 genügt\nBlatt 2 für jedes Kind\n6 Fallkarten (von Blatt 1, ein Satz reicht), Magnete, Timer\nBasis: Profikarte Beule, Brandfinger oder Stich mit wenigen nummerierten Schritten; Erweitert: Profikarte Seitenlage mit acht Schritten",
+  "notizen": "Didaktischer Schwerpunkt\n– Erst nachsehen, wie es der Person geht, dann die Hilfe wählen. Den Notruf selbst übt die andere Stunde, hier wird gehandelt.\n– Jede Hilfe endet damit, dass Erwachsene Bescheid wissen.\nRatschläge für die Szene (Zettel)\n– „Kopf hoch!“ – „Trink was!“ – „Da musst du durch.“ – „Schnell, renn weg!“ – „Ist doch nichts!“\nLösungen der Fallkarten\n– Fall 1 Stirn: kleine Hilfe, kühlen mit Tuch, Bescheid sagen. Wird ihm übel oder wird er sehr müde: sofort Erwachsene und 112.\n– Fall 2 Fingerspitze: kleine Hilfe, handwarmes Wasser, Bescheid sagen.\n– Fall 3 Wespe am Arm: kleine Hilfe, kühlen, Bescheid sagen. Bekommt er schlecht Luft oder wird ihm schwindelig: sofort 112.\n– Fall 4 Wespe im Mund: 112 und Erwachsene, Eis lutschen, Hals außen kühlen.\n– Fall 5 Lea: Hilfe rufen, 112, Seitenlage, zudecken.\n– Fall 6 Tee: 112 und Erwachsene, nicht kühlen, beruhigen. Heiße, nasse Kleidung nimmt ein Erwachsener sofort weg, außer sie klebt fest.\nTafelbild\n– Überschrift: Erst fragen, dann helfen\n– Links: Kleine Hilfe und Bescheid sagen (Fälle 1, 2, 3). Rechts: Sofort 112 und Erwachsene (Fälle 4, 5, 6).\nDifferenzierung\n– Basis: Kinder, die Hilfe brauchen, werden Profi für Beule, Brandfinger oder Stich und dürfen die Karte beim Zeigen liegen lassen.\n– Erweitert: Sichere Leserinnen und Leser leiten die Seitenlage an und begründen, wann sie nötig ist und wann man nicht kühlt.\n– Alle machen in den gemischten Gruppen alle vier Hilfen.\nSicherheit\n– Vorher klären: belastende Erlebnisse, Verletzungen an Rücken, Hals oder Arm. Liegen ist freiwillig, eine große Puppe geht auch.\n– Beim Üben der Seitenlage nichts ruckartig ziehen, den Kopf nur sanft bewegen. Kinder üben nur aneinander oder an einer Puppe, nicht an Erwachsenen.\n– Seitenlage vorher selbst üben und mit der Ersthelferin oder dem Ersthelfer der Schule abgleichen. Atmet jemand nicht normal, ist das nicht Teil dieser Stunde: sofort 112 und Erwachsene.\n– Zur Kühlzeit bei Verbrennungen gibt es verschiedene Angaben. Die Karte folgt der Angabe von höchstens zehn Minuten.\n– Nie die echte 112 wählen. Wasser sofort aufwischen.\nWenn die Zeit knapp wird\n– Nur drei Fallrunden. Die Zusatzfrage auf der Helferkarte entfällt.",
+  "sachanalyse": "Kleine Hilfen\n– Bei einer kleinen Verbrennung, etwa am Finger, mit handwarmem Wasser von mindestens 15 °C kühlen, höchstens zehn Minuten [[biovb]]\n– Das DRK nennt abweichend kühles Wasser und mindestens 20 Minuten [[drkvb]] [[dguveh 101]]\n– Ein Insektenstich wird gekühlt [[dguveh 49]]\n– Bei Beule oder Prellung kühlen, mit einem Tuch zwischen Kühlpack und Haut [[dguveh 86]]\nWann mehr Hilfe nötig ist\n– Eine große Verbrennung wird nicht gekühlt, weil Unterkühlung droht [[drkcl]] [[dguveh 102]]\n– Sticht ein Insekt in Mund oder Rachen: sofort 112, Eis lutschen lassen und den Hals außen kühlen [[dguveh 49]]\nStabile Seitenlage\n– Sie ist richtig, wenn eine Person nicht reagiert, aber normal atmet [[dguveh 31–35]]\n– Sie hält den Mund offen, damit Flüssigkeit abfließen kann [[dguveh 31–35]]\n– Dazu gehören Notruf 112, Zudecken und die Atmung ständig beobachten [[dguveh 31–35]]\n– Verletzte brauchen Beruhigung und ständige Betreuung [[dguveh 89–90]]",
+  "lernvoraussetzungen": "Die Kinder kennen die 112 und wissen, dass man bei Verletzungen Erwachsene holt. Kleine Verletzungen haben viele selbst erlebt. Lesen kurzer Anleitungen und Arbeiten in Gruppen sind bekannt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "kurze nummerierte Anleitungen lesen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "die Notrufnummer 112 nennen",
+     "kb": "sach",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "in der Gruppe nacheinander anleiten und zuhören",
+     "kb": "selbst",
+     "tz": [
+      2,
+      4
+     ]
+    },
+    {
+     "t": "behutsam mit dem Körper anderer umgehen",
+     "kb": "selbst",
+     "tz": [
+      2,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Eis ist bei jeder Verletzung gut."
+    },
+    {
+     "t": "Eine große Verbrennung muss man besonders lange kühlen."
+    },
+    {
+     "t": "Wer am Boden liegt und nicht antwortet, soll auf dem Rücken liegen bleiben."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Profikarten nach Leseniveau zuteilen",
+     "art": "diff"
+    },
+    {
+     "t": "Zusatzfrage und gegenseitiges Abfragen für Schnelle",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter ansprechen, kühlen, Seitenlage mit Bewegung einführen",
+     "art": "sprache"
+    },
+    {
+     "t": "Material je Station vorher auf Tabletts richten",
+     "art": "orga"
+    },
+    {
+     "t": "Zweite erwachsene Person für die Übungsphasen anfragen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann an gespielten Unfällen zuverlässig zuerst die verletzte Person ansprechen und dann die Hilfe auswählen.",
+   "Der Schüler kann am Partnerkind mit dem Übungsmaterial in der richtigen Reihenfolge eine eingeübte Hilfe vormachen.",
+   "Der Schüler kann an Fallkarten nachvollziehbar begründen, warum eine kleine Hilfe reicht oder die 112 gebraucht wird.",
+   "Der Schüler kann in der gemischten Gruppe rücksichtsvoll die Übungen der anderen mitmachen und mit drei Prüfpunkten prüfen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Profikarten",
+   "s": {
+    "titel": "Profikarten und Fallkarten",
+    "groesse": 13
+   },
+   "bs": [
+    {
+     "titel": "Profi Beule",
+     "text": "1. Frage: Wie geht es dir?\n2. Wickle das Kühlpack in ein Tuch.\n3. Halte es sanft an die Stelle.\n4. Sag einem Erwachsenen Bescheid.\n**Prüft:** Gefragt? Tuch dazwischen? Bescheid gesagt?",
+     "stil": "rahmen",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "titel": "Profi Brandfinger (kleine Verbrennung)",
+     "text": "1. Frage: Wie geht es dir?\n2. Halte den Finger in handwarmes Wasser, nicht eiskalt, nie Eis.\n3. Höchstens zehn Minuten.\n4. Sag einem Erwachsenen Bescheid.\n**Große Verbrennung:** nicht kühlen, sofort 112!\n**Prüft:** Handwarm? Kein Eis? Bescheid gesagt?",
+     "stil": "rahmen",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "titel": "Profi Insektenstich",
+     "text": "1. Frage: Wie geht es dir? Wo hat es gestochen?\n2. Arm, Bein: Kühlpack mit Tuch auflegen.\n3. Sag einem Erwachsenen Bescheid.\n**Mund oder Rachen:** sofort 112! Eis lutschen lassen, Hals außen kühlen.\n**Prüft:** Nach der Stelle gefragt? Tuch dazwischen? Weißt du, wann die 112 kommt?",
+     "stil": "rahmen",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "titel": "Profi Seitenlage",
+     "text": "**Nur wenn die Person nicht antwortet, aber normal atmet.** Rufe: Hilfe! Ein Kind holt Erwachsene und ruft 112.\n1. Knie dich neben die Person.\n2. Lege den Arm auf deiner Seite angewinkelt nach oben, Handfläche nach oben.\n3. Nimm ihre andere Hand. Lege den Handrücken an ihre Wange auf deiner Seite und halte ihn fest.\n4. Fasse das Bein auf der anderen Seite am Knie und stelle es auf.\n5. Ziehe am Knie die Person zu dir herüber.\n6. Lege das obere Bein angewinkelt vor den Körper.\n7. Kopf sanft nach hinten, Mund leicht öffnen und nach unten.\n8. Zudecken und immer auf die Atmung achten.\n**Prüft:** Liegt die Person stabil auf der Seite? Ist der Mund offen und unten? Zugedeckt und beobachtet?",
+     "stil": "rahmen",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "titel": "Fall 1",
+     "text": "Tarek stößt mit der Stirn an die Tischkante. Er weint und redet mit dir.",
+     "stil": "strich",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "titel": "Fall 2",
+     "text": "Mila hat ein heißes Blech angefasst. Eine Fingerspitze ist rot.",
+     "stil": "strich",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "titel": "Fall 3",
+     "text": "Eine Wespe sticht Jonas in den Arm. Er schimpft und zeigt die Stelle.",
+     "stil": "strich",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "titel": "Fall 4",
+     "text": "Eine Wespe war im Saftglas. Ayla wird in den Mund gestochen.",
+     "stil": "strich",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "titel": "Fall 5",
+     "text": "Lea liegt im Flur. Sie antwortet nicht, aber sie atmet normal.",
+     "stil": "strich",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "titel": "Fall 6",
+     "text": "Heißer Tee läuft Ben über Brust, Bauch und Arm.",
+     "stil": "strich",
+     "align": "links",
+     "typ": "kasten"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Helferkarte",
+   "s": {
+    "titel": "Meine Helferkarte",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "text": "**Zuerst immer:** Ich spreche die Person an und frage: Wie geht es dir?",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Setze die passenden Wörter ein.",
+     "text": "Beule: Ich wickle das Kühlpack in ein [Tuch] und lege es auf. Finger leicht verbrannt: Ich halte ihn in [handwarmes] Wasser, höchstens [zehn] Minuten. Stich am Arm: Ich [kühle] die Stelle. Stich im Mund: Ich rufe sofort die [112]. Große Verbrennung: Ich kühle [nicht] und rufe die 112. Die Person antwortet nicht, atmet aber normal: stabile [Seitenlage], zudecken, 112 rufen.",
+     "speicher": true,
+     "laenge": "gleich",
+     "reihe": [
+      0,
+      2,
+      3,
+      6,
+      4,
+      5,
+      1
+     ],
+     "extra": false,
+     "extraAnz": 3,
+     "extraText": "",
+     "gsgl": "",
+     "lzahl": 4,
+     "typ": "lueckentext"
+    },
+    {
+     "anw": "Diese Hilfe kann ich vormachen:",
+     "loesung": "Beispiel: Ich kann eine Beule kühlen.",
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Einen Erwachsenen hole ich, weil …",
+     "loesung": "Beispiel: … ich nicht alles allein entscheiden muss und Hilfe gebraucht wird.",
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Für Schnelle: Warum kühlt man eine große Verbrennung nicht?",
+     "loesung": "Weil der Körper dabei auskühlen kann.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}
