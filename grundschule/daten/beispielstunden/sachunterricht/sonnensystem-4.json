@@ -1,0 +1,653 @@
+{
+ "thema": "sachunterricht/sonnensystem",
+ "titel": "Die Sonne scheint und wärmt doch kaum: Was ist im Winter anders?",
+ "kurz": "Die Kinder messen steile und flache Lichtflecke, führen eine schiefe Erdkugel um die Lampe und prüfen, ob der Abstand den Winter macht.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Die Jahreszeiten mit Messungen am Lichtfleck und einem Modell auf die schräge Erdachse zurückführen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-12",
+    "t": "ausgewählte Zeitzyklen (z. B. Jahr, Monat, Jahreszeiten) auf natürliche Vorgänge zurückführen"
+   }
+  },
+  "kinderziel": "Heute messe ich Lichtflecke und erkläre, warum es im Winter kälter ist.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Taschenlampe, Papprohr und Karopapier",
+     "mass": "bei gleichem Abstand",
+     "inhalt": "die Größe der beiden Lichtflecke",
+     "op": "vergleichen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "durch Zählen der Kästchen, die mehr als halb hell sind",
+     "erw": "durch zwei Messungen je Lage und eine Erklärung für Unterschiede zwischen den Paaren"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "anhand der eigenen Kästchenzahlen",
+     "mass": "mit den Wörtern steil, flach und verteilt",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum flaches Licht jede Stelle schwächer erwärmt"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Lückensatz auf dem Bogen",
+     "erw": "mit einem eigenen Vergleich, etwa mit Butter auf einem Brot"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an der Erdkugel mit schiefer Achse um die Lampe",
+     "mass": "richtig",
+     "inhalt": "die Stellungen für Sommer und Winter bei uns",
+     "op": "zeigen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Punkt für Thüringen und der Karte „Fensterseite ist Winter“",
+     "erw": "und dabei erklären, was gleichzeitig auf der Südhalbkugel geschieht"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an der Aussage „Im Winter ist die Sonne weiter weg“",
+     "mass": "mit einem Beleg",
+     "inhalt": "die Abstands-Idee",
+     "op": "überprüfen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit der Australien-Karte und dem Satzanfang „Das kann nicht stimmen, weil …“",
+     "erw": "mit Australien und dem gleichen Abstand im Modell als zwei Belegen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Die Sonne scheint und wärmt kaum",
+    "min": 9,
+    "soz": [
+     "kl",
+     "ea"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Schreiben",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Schreibt groß an die Tafel: „Die Sonne scheint. Warum ist es im Januar trotzdem kälter als im Juli?“ und wartet.\nLässt jedes Kind seine Vermutung auf einen Zettel schreiben, ein Satz genügt.\nOrdnet die Zettel an der Tafel nach Ideen. Die Idee „Die Sonne ist weiter weg“ bekommt ein Fragezeichen: „Die prüfen wir später.“\nSagt das Ziel: „Heute messen wir, wie schräges Licht wirkt, und erklären dann die Jahreszeiten.“",
+    "kinder": "Schreiben eine Vermutung, zum Beispiel „Wolken“, „Die Sonne ist weiter weg“, „Der Winter ist kurz hell“.\nKleben ihren Zettel zu ähnlichen Ideen.\nÄußern: „Die Sonne steht im Winter so tief.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "24 Klebezettel, Stifte"
+     }
+    ],
+    "kommentar": "Die Abstands-Idee wird nicht sofort widerlegt, sondern als Vermutung behandelt, die die Kinder selbst prüfen können."
+   },
+   {
+    "phase": "Zwei Lichtflecke messen",
+    "min": 20,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Versuch",
+     "Beobachten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Verdunkelt den Raum und zeigt an einem Paar: Papprohr auf die Lampe, der Pappstreifen misst 5 cm vom Rohr zum Papier. Einmal senkrecht, einmal mit dem 30-Grad-Dreieck.\nErinnert: „Eins hält, eins umrandet. Dann tauschen. Nie in die Lampe schauen.“\nFragt beim Herumgehen: „Was ändert sich am Fleck, wenn ihr das Rohr kippt? Und was bleibt gleich?“",
+    "kinder": "Halten das Rohr ruhig und umranden den hellen Fleck mit Bleistift, links steil, rechts flach.\nZählen die Kästchen, die mehr als halb im Fleck liegen, und tragen beide Zahlen ein.\nVergleichen: „Der flache Fleck ist länger, das sind fast doppelt so viele.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar 1 Taschenlampe mit Papprohr, 1 Pappstreifen (5 cm), 1 Winkeldreieck aus Pappe (30 Grad), 1 Bleistift"
+     }
+    ],
+    "kommentar": "Lampe und Abstand bleiben gleich, nur die Neigung ändert sich. Die Kästchen machen aus dem Eindruck eine Zahl.",
+    "auftrag": [
+     "20 Minuten",
+     "Messt die zwei Lichtflecke und zählt die Kästchen.",
+     "Zu zweit: ein Kind hält, eins umrandet, dann Tausch",
+     "Pappstreifen, Winkeldreieck, Lehrkraft",
+     "Fertig, wenn beide Zahlen im Bogen stehen.",
+     "Vergleicht mit dem Nachbarpaar.",
+     "Lichtflecken-Bogen, Aufgabe 1 und 2"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Hält nach Vorbild, zählt die Kästchen mit einem Punkt in jedes gezählte Feld und füllt den Lückensatz aus."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Misst jede Lage zweimal, erklärt Unterschiede zum Nachbarpaar und bearbeitet danach Aufgabe 3 zum Winter."
+     }
+    ]
+   },
+   {
+    "phase": "Forscherkonferenz: Gleich viel Licht, mehr Kästchen",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Schreibt die Zahlen der Paare in zwei Spalten: steil und flach.\nFragt: „Die Lampe war beide Male dieselbe. Was heißt das für das Licht auf jedem einzelnen Kästchen?“\nZeigt, wie ein Klecks Butter auf kleinem und großem Brot verteilt wird.\nFragt: „Welches Kästchen wird wärmer?“ und hält den Satz fest. Lässt dann jedes Kind Aufgabe 3 beantworten.",
+    "kinder": "Stellen fest: „Flach sind es immer mehr Kästchen.“\nErklären: „Das Licht muss sich auf mehr Fläche verteilen.“\nSchließen: „Jedes Kästchen bekommt weniger und wird weniger warm.“\nBeantworten Aufgabe 3 auf dem Bogen.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Der Schluss von der Fläche auf das einzelne Kästchen ist der schwierigste Schritt und wird darum gemeinsam gegangen."
+   },
+   {
+    "phase": "Bewegungspause: Die Sonne steigt und sinkt",
+    "min": 4,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [],
+    "lehrer": "Ruft „Sommermittag“ (Arme hoch und steil), „Wintermittag“ (Arme tief und flach), „Nacht“ (Arme verschränkt), schneller werdend.",
+    "kinder": "Stehen und zeigen mit den Armen, wie hoch die Sonne steht.\nRufen am Ende selbst eine Jahreszeit.",
+    "medien": [],
+    "kommentar": "Die Kinder spüren den Unterschied zwischen steil und flach mit dem eigenen Körper."
+   },
+   {
+    "phase": "Erdkugeln um die Lampe",
+    "min": 17,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vormachen",
+     "Versuch",
+     "Beobachten"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Stellt die Lampe ohne Schirm in die Mitte: „Das ist die Sonne. Nie direkt hineinschauen.“\nGibt jedem Paar einen Ball mit Spieß als Achse und Punkt für Thüringen: „Die Spitze zeigt immer zur selben Wand, zur Fensterwand.“\nLässt alle langsam eine Runde gehen und dreimal anhalten. Fragt: „Wohin neigt sich euer Punkt?“\nHält auf der Fensterseite und gegenüber: „Wo trifft das Licht bei Thüringen steiler? Wo ist bei uns Sommer?“\nLässt an beiden Stellen den Ball einmal um den Spieß drehen: „Was ist mit dem Tag?“",
+    "kinder": "Gehen im Kreis um die Lampe und halten den Spieß immer schräg zur Fensterwand.\nBeobachten: Gegenüber der Fensterwand ist die Nordhälfte zur Lampe geneigt, auf der Fensterseite weg davon.\nSagen: „Gegenüber ist bei uns Sommer, an der Fensterseite Winter.“\nDrehen die Kugel: „Die Achse bleibt schief.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Lampe ohne Schirm, mittig auf Stuhl oder Tisch"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar 1 Ball, 1 Holzspieß (durchgesteckt), 1 Klebepunkt für Thüringen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Karte Fensterseite"
+     }
+    ],
+    "kommentar": "Alle 12 Paare handeln zugleich. Weil die Kreisbahn immer gleich weit ist, sehen die Kinder, dass hier nicht der Abstand die Jahreszeiten macht.",
+    "auftrag": [
+     "12 Minuten",
+     "Führt eure Erde schräg um die Sonne und findet Sommer und Winter.",
+     "Zu zweit, ein Kind geht, eins prüft die Achse, dann Tausch",
+     "Karte „Fensterseite“, Lehrkraft",
+     "Fertig, wenn ihr Sommer- und Winterstellung zeigen könnt.",
+     "Stellt euch dort hin, wo bei uns Sommer ist.",
+     "Modell mit Ball und Spieß"
+    ]
+   },
+   {
+    "phase": "Erklärplakat: Sommerlicht und Winterlicht",
+    "min": 20,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Galeriegang"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Gibt jeder Gruppe ein A2-Blatt und die Wortkarten. Zeigt am Tafelbild, was darauf muss: zwei Flecke, zwei Erdkugeln, ein Satz zum Abstand.\nReicht der Gruppe die Australien-Karte: „Passt die Abstands-Idee noch?“\nHängt nach 15 Minuten die Plakate auf und lässt je Gruppe ein Nachbarplakat mit einem Lob und einer Frage besuchen.",
+    "kinder": "Verteilen Rollen: zeichnen, schreiben, Wörter legen, prüfen.\nKleben ihre Bögen auf und zeichnen die Erdkugeln.\nPrüfen die Aussage: „In Australien ist jetzt Sommer, obwohl die Erde gleich weit von der Sonne weg ist.“\nGehen zum Nachbarplakat.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Australien-Karte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Wortkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 A2-Blatt, dicke Stifte, Kleber"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Das Plakat verlangt, Messung, Modell und Widerlegung in einem Zusammenhang darzustellen.",
+    "auftrag": [
+     "20 Minuten",
+     "Erklärt auf dem Plakat, warum der Winter kälter ist.",
+     "In der Vierergruppe mit Rollen",
+     "Wortkarten, Tafelbild, Australien-Karte",
+     "Fertig, wenn zwei Flecke, zwei Erdkugeln und der Satz zum Abstand darauf sind.",
+     "Ein Lob und eine Frage am Nachbarplakat",
+     "Erklärplakat"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Klebt die Flecke auf, zeichnet die Erdkugel mit Punkt und legt die Wortkarten steil, flach, Sommer und Winter."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibt den Satz zur Abstands-Idee mit zwei Belegen und bearbeitet die Aufgaben 4 und 5 auf dem Bogen."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Was ist aus unseren Vermutungen geworden?",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4,
+     2
+    ],
+    "lehrer": "Zeigt die Zettel vom Anfang: „Welche Vermutung würdet ihr jetzt behalten, welche ändern?“\nLässt je Kind den eigenen Zettel nehmen und einen Satz sagen oder umschreiben.\nSchließt: „Flaches Licht und schiefe Achse, nicht der Abstand.“\nDaumenprobe: „Ich könnte es einem Zweitklässler erklären.“",
+    "kinder": "Holen ihren Zettel und sagen: „Ich dachte an den Abstand, jetzt weiß ich, es ist die Schräge.“\nWer richtig lag, begründet mit den Kästchen.\nZeigen den Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "24 Klebezettel vom Anfang"
+     }
+    ],
+    "kommentar": "Der Rückgriff auf die eigene Vermutung macht sichtbar, ob sich die Vorstellung wirklich geändert hat."
+   }
+  ],
+  "material": "Je Paar (12 Paare): 1 Taschenlampe mit Papprohr (Küchenrolle, etwa 4,5 cm dick), 1 Pappstreifen 5 cm, 1 Winkeldreieck 30 Grad, 1 Ball (etwa 8 cm), 1 Holzspieß, 1 Klebepunkt\nFür alle: 1 Lampe ohne Schirm auf Stuhl, Verlängerungskabel, Verdunkelung, 24 Klebezettel\nJe Gruppe: 1 A2-Blatt, dicke Stifte, Kleber\nJe Kind: Lichtflecken-Bogen\nFür die Reserve: 1 Globus",
+  "notizen": "Plan B\n– Raum nicht dunkel: Versuch unter dem Tisch oder in einer Ecke mit Tuch.\n– Zu wenige Taschenlampen: Vierergruppen mit den Rollen halten, messen, umranden, zählen.\nErwartete Ergebnisse\n– Der flache Fleck ist deutlich länger, oft etwa doppelt so viele Kästchen. Die Zahlen hängen von Lampe und Rohr ab.\n– Lückensatz: mehr, weniger.\nSicherheit\n– Nie in Lampen oder in die Sonne schauen.\n– Spieße vorher an den Enden stumpf schneiden, Kabel festkleben, die Lampe wird heiß: nur die Lehrkraft fasst sie an.\nOrganisation\n– Bälle mit Spießen vor der Stunde vorbereiten.",
+  "sachanalyse": "Was die Jahreszeiten macht\n– Die Erde läuft in einem Jahr einmal um die Sonne [[esajah]]\n– Weil die Erdachse geneigt ist, bekommen Nord- und Südhalbkugel abwechselnd mehr Sonne [[dlrerm]]\n– Im Winter treffen die Strahlen flacher auf, der Abstand zur Sonne ist nicht der Grund [[dlrjan]]\n– Die Erde dreht sich in 24 Stunden einmal um ihre Achse [[dlrerm]]\n– Die Drehrichtung ist von Westen nach Osten [[esajah]]\nWas Kinder denken\n– Die Erklärung mit dem Abstand zur Sonne ist sehr verbreitet und hält sich hartnäckig [[schubert18 141–142]]\n– In einer australischen Studie nannten auch nach dem Unterricht 85 % der Siebtklässler den Abstand [[schubert18 141–142]]\n– Wer die schräge Achse richtig nennt, hat den Zusammenhang noch nicht unbedingt verstanden [[schubert18 141–142]]",
+  "lernvoraussetzungen": "Die Kinder wissen, dass die Erde eine Kugel ist und sich dreht. Sie können Kästchen zählen und zwei Zahlen vergleichen. Die Vorstellung von der Erdbahn ist noch ungeordnet.",
+  "lv": {
+   "vw": [
+    {
+     "t": "zwei Zahlen vergleichen und den Unterschied benennen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "eine Lampe ruhig halten und eine Linie nachziehen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "eine eigene Vermutung aufschreiben und später prüfen",
+     "kb": "selbst",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Im Winter ist die Erde weiter von der Sonne weg.",
+     "b": [
+      "schubert18",
+      "141–142"
+     ]
+    },
+    {
+     "t": "Die Erdachse wackelt im Laufe des Jahres hin und her."
+    },
+    {
+     "t": "Ein größerer Fleck bekommt mehr Licht."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Lückensatz und Karte zur Fensterseite für Kinder mit Unterstützungsbedarf",
+     "art": "diff"
+    },
+    {
+     "t": "Zweite Messung, Australien-Begründung und Zeichnung für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "steil, flach, geneigt, verteilt an Gegenstand und Geste sprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Versuch und Modell im verdunkelten Raum vorher aufbauen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Mit einer der Lampen und dem Rohr ausprobieren: Der flache Fleck muss deutlich größer sein, etwa doppelt so viele Kästchen",
+    "tage": 5
+   },
+   {
+    "t": "Papprohre, Pappstreifen und Winkeldreiecke schneiden, Bälle auf Spieße stecken und Thüringen-Punkte kleben",
+    "tage": 2
+   },
+   {
+    "t": "Bögen und Karten drucken",
+    "tage": 1
+   },
+   {
+    "t": "Verdunkelung, Lampe und Kabel testen, Batterien prüfen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Karte Fensterseite",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "basis",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Spitze des Spießes immer zur Fensterwand.\nFensterseite der Lampe: bei uns Winter.\nGegenüber: bei uns Sommer.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Australien-Karte",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Australien liegt auf der Südhalbkugel. Dort ist im Dezember Sommer und im Juli Winter.\nPrüft: Kann es im Winter an der Entfernung zur Sonne liegen?",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Warum ist der Winter kälter?\n\nsteil:  ___ Kästchen   flach:  ___ Kästchen\nGleich viel Licht auf mehr Fläche: jedes Kästchen bekommt weniger.\n\nDie Erdachse ist schief.\nSommer bei uns: Nordhälfte zur Sonne geneigt.\nWinter bei uns: Nordhälfte von der Sonne weg geneigt.\nAm Abstand liegt es nicht.\n\nLösung Lückensatz: flach mehr Kästchen, jedes weniger Licht."
+   },
+   {
+    "id": "k4",
+    "name": "Wortkarten fürs Plakat",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "steil",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "flach",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Sommer",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Winter",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Erdachse",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "schief",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Nordhalbkugel",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Südhalbkugel",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "verteilt sich",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Am Globus suchen",
+   "min": 6,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Halbkreis",
+   "methoden": [
+    "Erkunden"
+   ],
+   "tz": [
+    3
+   ],
+   "lehrer": "Reicht den Globus herum: „Sucht Thüringen und Australien. Haltet die Achse schief. Wer hat im Dezember Sommer?“",
+   "kinder": "Finden beide Orte, neigen den Globus zur Lampe und wieder weg und sagen, welche Hälfte gerade Sommer hat.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "1 Globus"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Plakate früh fertig sind. Der Globus gibt dem Ball-Modell die echten Länder."
+  },
+  "dida": {
+   "exemplar": "An den Jahreszeiten lernen die Kinder, dass eine Erscheinung, die jeder kennt, eine andere Ursache haben kann als die naheliegende. Der Weg aus Vermutung, Messung und Modell lässt sich auf Schattenlängen, Mondphasen oder Gezeiten anwenden.",
+   "gegenwart": "Drittklässler frieren im Januar auf dem Schulweg und schwitzen in den Ferien im Juli. Sie sehen die tiefe Wintersonne, die ins Klassenzimmer scheint, und deuten die Kälte oft mit der Entfernung. Diese Erfahrung wird zum Anlass, genauer hinzusehen.",
+   "zukunft": "Der Zusammenhang zwischen Einfallswinkel und Erwärmung wird in der Geografie bei Klimazonen wieder wichtig. Dass man eine Idee mit einem Gegenbeispiel prüft, gehört zu jedem weiteren Forschen.",
+   "struktur": "Die schiefe Achse zeigt das ganze Jahr in dieselbe Richtung. Deshalb neigt sich auf der einen Bahnseite unsere Hälfte zur Sonne, auf der anderen von ihr weg. Die Neigung bestimmt den Einfallswinkel, der Winkel die Fläche und damit, wie viel Licht jede Stelle erhält.",
+   "zugang": "Die Frage, warum die Sonne scheint und doch nicht wärmt, ist ein echter Widerspruch. Der Lichtfleck macht den Winkel in Zahlen sichtbar, der Ball am Spieß lässt jedes Paar die Erde selbst führen und Sommer und Winter mit dem eigenen Körper finden.",
+   "reduktion": "Weggelassen werden Tageslänge in Stunden, Wendekreise und die genauen Winkel. Die Bahn erscheint als Kreis, weil der Abstand für die Jahreszeiten nicht entscheidend ist. Das 30-Grad-Dreieck steht für flaches Wintersonnenlicht, nicht für den wirklichen Stand in Thüringen.",
+   "methodik": "Zuerst wird der Winkel allein untersucht, dann in das Modell mit Achse eingebaut und erst dann gegen die Abstands-Idee gestellt. So hat die Widerlegung eine positive Erklärung an ihrer Seite. Ein Erklärfilm liefert das Ergebnis fertig und lässt die Fehlvorstellung unberührt.",
+   "diff": "Alle messen, führen die Erdkugel und gestalten ein Plakat. Basis füllt den Lückensatz, hat die Karte zur Fensterseite und legt Wortkarten. Erweitert misst zweimal, begründet mit Australien und zeichnet die beiden Stellungen. Entschieden wird bei der Konferenz: Wer den Schluss von der Fläche auf das Kästchen selbst zieht, übernimmt die Begründung.",
+   "schwierig": "Kinder halten den Spieß in jeder Stellung zur Lampe: am Zeichen an der Fensterwand ausrichten. Jemand sagt, der große Fleck bekomme mehr Licht: die Lampe zeigen und fragen, ob sie mehr Licht gibt. Die Abstands-Idee bleibt: die Australien-Karte erneut lesen.",
+   "bildung": "Die Kinder erfahren, dass man eine Erklärung, die einleuchtend klingt, prüfen und aufgeben darf. Sie erleben, dass Messen und Modell helfen, etwas zu verstehen, das man nicht direkt sehen kann, die Stellung der Erde im Weltall.",
+   "lernaufgabe": "„Findet heraus, warum es im Winter kalt ist, obwohl die Sonne scheint, und erklärt es so, dass Mia ihre Idee vom Abstand überdenkt.“ Die Aufgabe verlangt Messen, Modellieren und Argumentieren und führt von der eigenen Vermutung zur begründeten Erklärung.",
+   "momente": "Beim Zählen: Legt das Paar eine Regel für halbe Kästchen fest? In der Konferenz: Sagt ein Kind, dass jedes Kästchen weniger bekommt? Am Modell: Bleibt die Achse ausgerichtet? Am Schlusszettel: Streicht es den Abstand oder ergänzt es die Schräge nur daneben?"
+  },
+  "ziele": [
+   "Der Schüler kann mit Taschenlampe, Papprohr und Karopapier bei gleichem Abstand die Größe der beiden Lichtflecke vergleichen.",
+   "Der Schüler kann anhand der eigenen Kästchenzahlen mit den Wörtern steil, flach und verteilt erklären, warum flaches Licht jede Stelle schwächer erwärmt.",
+   "Der Schüler kann an der Erdkugel mit schiefer Achse um die Lampe richtig die Stellungen für Sommer und Winter bei uns zeigen.",
+   "Der Schüler kann an der Aussage „Im Winter ist die Sonne weiter weg“ mit einem Beleg die Abstands-Idee überprüfen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Lichtflecken-Bogen",
+   "s": {
+    "titel": "Steiles und flaches Licht",
+    "groesse": 13,
+    "lin": "4",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "typ": "aufgabe",
+     "anw": "Umrande links den steilen und rechts den flachen Lichtfleck. Abstand immer 5 cm!",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": ""
+    },
+    {
+     "typ": "bild",
+     "src": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 174 110' width='696' height='440' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ctext x='41' y='6' font-family='sans-serif' font-size='6' text-anchor='middle' fill='black' stroke='none'%3Esteil von oben%3C/text%3E%3Cpath d='M1 9v100' stroke='%23888' stroke-width='0.35'/%3E%3Cpath d='M11 9v100' stroke='%23888' stroke-width='0.35'/%3E%3Cpath d='M21 9v100' stroke='%23888' stroke-width='0.35'/%3E%3Cpath d='M31 9v100' stroke='%23888' stroke-width='0.35'/%3E%3Cpath d='M41 9v100' stroke='%23888' stroke-width='0.35'/%3E%3Cpath d='M51 9v100' stroke='%23888' stroke-width='0.35'/%3E%3Cpath d='M61 9v100' stroke='%23888' stroke-width='0.35'/%3E%3Cpath d='M71 9v100' stroke='%23888' stroke-width='0.35'/%3E%3Cpath d='M81 9v100' stroke='%23888' stroke-width='0.35'/%3E%3Cpath d='M1 9h80' stroke='%23888' stroke-width='0.35'/%3E%3Cpath d='M1 19h80' stroke='%23888' stroke-width='0.35'/%3E%3Cpath d='M1 29h80' stroke='%23888' stroke-width='0.35'/%3E%3Cpath d='M1 39h80' stroke='%23888' stroke-width='0.35'/%3E%3Cpath d='M1 49h80' stroke='%23888' stroke-width='0.35'/%3E%3Cpath d='M1 59h80' stroke='%23888' stroke-width='0.35'/%3E%3Cpath d='M1 69h80' stroke='%23888' stroke-width='0.35'/%3E%3Cpath d='M1 79h80' stroke='%23888' stroke-width='0.35'/%3E%3Cpath d='M1 89h80' stroke='%23888' stroke-width='0.35'/%3E%3Cpath d='M1 99h80' stroke='%23888' stroke-width='0.35'/%3E%3Cpath d='M1 109h80' stroke='%23888' stroke-width='0.35'/%3E%3Ctext x='133' y='6' font-family='sans-serif' font-size='6' text-anchor='middle' fill='black' stroke='none'%3Eflach und schr%C3%A4g%3C/text%3E%3Cpath d='M93 9v100' stroke='%23888' stroke-width='0.35'/%3E%3Cpath d='M103 9v100' stroke='%23888' stroke-width='0.35'/%3E%3Cpath d='M113 9v100' stroke='%23888' stroke-width='0.35'/%3E%3Cpath d='M123 9v100' stroke='%23888' stroke-width='0.35'/%3E%3Cpath d='M133 9v100' stroke='%23888' stroke-width='0.35'/%3E%3Cpath d='M143 9v100' stroke='%23888' stroke-width='0.35'/%3E%3Cpath d='M153 9v100' stroke='%23888' stroke-width='0.35'/%3E%3Cpath d='M163 9v100' stroke='%23888' stroke-width='0.35'/%3E%3Cpath d='M173 9v100' stroke='%23888' stroke-width='0.35'/%3E%3Cpath d='M93 9h80' stroke='%23888' stroke-width='0.35'/%3E%3Cpath d='M93 19h80' stroke='%23888' stroke-width='0.35'/%3E%3Cpath d='M93 29h80' stroke='%23888' stroke-width='0.35'/%3E%3Cpath d='M93 39h80' stroke='%23888' stroke-width='0.35'/%3E%3Cpath d='M93 49h80' stroke='%23888' stroke-width='0.35'/%3E%3Cpath d='M93 59h80' stroke='%23888' stroke-width='0.35'/%3E%3Cpath d='M93 69h80' stroke='%23888' stroke-width='0.35'/%3E%3Cpath d='M93 79h80' stroke='%23888' stroke-width='0.35'/%3E%3Cpath d='M93 89h80' stroke='%23888' stroke-width='0.35'/%3E%3Cpath d='M93 99h80' stroke='%23888' stroke-width='0.35'/%3E%3Cpath d='M93 109h80' stroke='%23888' stroke-width='0.35'/%3E%3C/svg%3E",
+     "ratio": 0.632,
+     "breite": 100,
+     "align": "mitte"
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "",
+       "steil",
+       "flach"
+      ],
+      [
+       "Kästchen",
+       "",
+       ""
+      ],
+      [
+       "2. Messung",
+       "",
+       ""
+      ]
+     ],
+     "zl": 3,
+     "sp": 3,
+     "kopf": true,
+     "zh": 9,
+     "breiten": "gleich",
+     "linien": "alle",
+     "kopfSp": true
+    },
+    {
+     "typ": "lueckentext",
+     "anw": "Setze ein: mehr, weniger.",
+     "text": "Beim flachen Licht verteilt sich dasselbe Licht auf [mehr] Kästchen. Jedes einzelne Kästchen bekommt darum [weniger] Licht.",
+     "speicher": true
+    },
+    {
+     "typ": "umbruch"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Welcher Fleck passt zum Winter bei uns? Begründe.",
+     "loesung": "Der flache. Im Winter steht die Sonne tief, das Licht verteilt sich auf mehr Fläche.",
+     "niveau": 1,
+     "z": 4,
+     "lin": ""
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Mia sagt: „Im Winter ist die Sonne weiter weg.“ Warum passt das nicht zu Australien?",
+     "loesung": "Wenn die ganze Erde weiter weg wäre, müsste auch Australien Winter haben. Dort ist aber Sommer.",
+     "niveau": 2,
+     "z": 5,
+     "lin": ""
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Zeichne zwei Erdkugeln mit schiefer Achse und die Sonne dazwischen: Sommer und Winter bei uns.",
+     "loesung": "Sommer: Die obere Hälfte neigt sich zur Sonne. Winter: Sie neigt sich von der Sonne weg. Beide Achsen zeigen in dieselbe Richtung.",
+     "niveau": 3,
+     "z": 8,
+     "lin": "0"
+    }
+   ]
+  }
+ ]
+}

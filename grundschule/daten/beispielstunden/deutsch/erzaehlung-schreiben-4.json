@@ -1,0 +1,706 @@
+{
+ "thema": "deutsch/erzaehlung-schreiben",
+ "titel": "Bumm, bumm, bumm: Wir schreiben unseren Herzklopf-Moment",
+ "kurz": "Die Kinder vergleichen zwei Fassungen vom Sprungbrett, schreiben einen eigenen Herzklopf-Moment mit Gefühlen und Gedanken und überarbeiten ihn in der Autorenrunde.",
+ "klasse": "2",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "kinderziel": "Ich schreibe auf, was passiert ist und was ich dabei gefühlt und gedacht habe.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Vergleich der zwei Fassungen vom Sprungbrett",
+     "mass": "mit Beispielen aus dem Text",
+     "inhalt": "die Stellen, an denen Gefühle und Gedanken stehen,",
+     "op": "benennen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "kb": "Schreiben",
+    "diff": {
+     "an": true,
+     "basis": "mit einem Gefühlsbild, das zu einer gehörten Stelle gehalten wird",
+     "erw": "mit der Erklärung, was diese Stelle beim Zuhören bewirkt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in den drei Teilen des Schreibblatts",
+     "mass": "in verständlichen Sätzen",
+     "inhalt": "ein eigenes Erlebnis mit Anfang, Herzklopf-Moment und Ausgang",
+     "op": "aufschreiben"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "kb": "Schreiben",
+    "diff": {
+     "an": true,
+     "basis": "mit den Satzanfangs-Karten und je einem Satz pro Teil",
+     "erw": "mit wörtlicher Rede einer Figur und einer Überschrift, die das Ende nicht verrät"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach der Autorenrunde an einer selbst gewählten Stelle",
+     "mass": "passend",
+     "inhalt": "einen Satz zu einem Gefühl oder Gedanken",
+     "op": "ergänzen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "II",
+    "kb": "Schreiben",
+    "diff": {
+     "an": true,
+     "basis": "mit einem Gefühlsbild und dem Satzanfang „Ich dachte …“",
+     "erw": "mit einem eigenen Vergleich oder einem Gedanken als Frage"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Autorenrunde",
+     "mass": "freundlich und genau",
+     "inhalt": "einem Kind die Lieblingsstelle in dessen Text",
+     "op": "nennen"
+    },
+    "th": [
+     "sozial",
+     "sach"
+    ],
+    "ab": "I",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Mir gefällt, wo …“",
+     "erw": "mit einer Begründung mit „weil“"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Hand aufs Herz",
+    "min": 10,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Sagt: „Steht auf und hüpft zwanzigmal am Platz. Dann die Hand aufs Herz.“\nFragt: „Was spürt ihr?“ Schreibt „bumm, bumm, bumm“ groß an.\nFragt: „Wann hat dein Herz schon einmal so geklopft, obwohl du gar nicht gehüpft bist? Denk still nach.“\nLässt die Kinder dem Partner erzählen und sammelt wenige Stichwörter an der Tafel.\nSagt: „Wer etwas nicht erzählen möchte, erfindet einen Moment. Heute schreiben wir Herzklopf-Geschichten für unser Klassenbuch.“",
+    "kinder": "Hüpfen und zählen mit.\nSagen: „Es klopft schnell.“\nDenken still, dann flüstern zu zweit.\nNennen Beispiele: „Vor dem ersten Mal Vorlesen.“ „Als der große Hund kam.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel: Wort bumm und Stichwörter"
+     }
+    ],
+    "kommentar": "Das eigene Herzklopfen gibt dem Wort Gefühl einen körperlichen Halt, an den die Kinder später beim Schreiben denken können.",
+    "kommentarAp": "Niemand muss Privates erzählen, erfinden ist ausdrücklich erlaubt. Die Bewegung öffnet für das Stillsitzen danach."
+   },
+   {
+    "phase": "Zwei Fassungen vom Sprungbrett",
+    "min": 12,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vorlesen",
+     "Unterrichtsgespräch",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Liest Fassung 1 schnell und gleichmäßig vor, dann Fassung 2 mit Pausen. Sagt vorher: „Hört, wann ihr den Atem anhaltet.“\nFragt: „Was passiert in Fassung 1? Und in Fassung 2?“ Lässt feststellen, dass dasselbe passiert.\nFragt: „Was hat die zweite Fassung noch?“ Liest sie noch einmal, die Kinder heben die Hand, wenn sie etwas fühlen oder denken hören.\nSchreibt zwei Spalten an: „Das passiert“ und „Das fühle und denke ich“, und ordnet die Sätze zu.",
+    "kinder": "Hören beide Fassungen.\nSagen: „In beiden springt ein Kind.“\nHeben bei „Knie ganz weich“, „bumm“, „Soll ich wirklich?“ und „stolz“ die Hand.\nOrdnen: „Ich sprang“ gehört links, „Soll ich wirklich?“ rechts.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Die zwei Fassungen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Weil die Handlung gleich bleibt, fällt nur das Neue auf. Die zweite Spalte wird zum Werkzeug für die eigene Geschichte.",
+    "kommentarAp": "Der Vergleich ist ein kleines Ratespiel, bei dem jedes Kind mit dem Handzeichen mitmachen kann."
+   },
+   {
+    "phase": "Moment wählen und erst erzählen",
+    "min": 10,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Partnerinterview",
+     "Erzählen"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Sagt: „Wähle einen Moment, den du gern teilst. Du darfst ihn auch erfinden.“\nLegt die Fragen an: „Wo warst du? Was war los? Was hast du gedacht?“\nBittet: „Erzähle deinem Partner zuerst alles. Er stellt eine Frage.“\nSetzt sich zu Kindern ohne Idee und bietet Beispiele an: Zahnarzt, erster Schultag, ein Gewitter.",
+    "kinder": "Überlegen kurz, dann erzählen sie nacheinander.\nDas Zuhörkind fragt nach: „Was hast du da gedacht?“\nMerken sich das Wichtigste.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Frage-Karten zum Erzählen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Mündlich gesagte Sätze lassen sich danach leichter aufschreiben. Die Nachfrage lockt Gedanken hervor, die sonst wegfallen.",
+    "kommentarAp": "Im Gespräch zu zweit erzählt auch ein scheues Kind. Das Zuhörkind hat eine klare Aufgabe.",
+    "auftrag": [
+     "10 Minuten",
+     "Wähle einen Moment und erzähle ihn",
+     "Erst allein, dann zu zweit",
+     "Fragekarten, Tafelbild",
+     "Jedes Kind hat erzählt",
+     "Das Zuhörkind stellt eine Frage",
+     "Mein Herzklopf-Moment"
+    ]
+   },
+   {
+    "phase": "Schreiben in drei Teilen",
+    "min": 20,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Teilt das Blatt aus und liest die vier Überschriften vor. Sagt: „Am meisten Platz hat die Bumm-Stelle.“\nSagt: „Die Überschrift kommt zum Schluss. Schreib zuerst, was war.“\nLegt Basis-Kindern Satzanfänge und Gefühlsbilder hin, Erweitert die Karte mit den Rufen.\nGeht herum und fragt an einer Stelle: „Und was hast du da gedacht?“",
+    "kinder": "Schreiben zu Teil eins bis drei ganze Sätze, Wörter dürfen sie mit Punkten unterstreichen, wenn sie unsicher sind.\nWer fertig ist, liest seinen Text leise einmal halblaut und schreibt die Überschrift.\nLassen die Zeile mit dem Stern noch frei.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Satzanfänge und Gefühlsbilder"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Rufe und Überschrift"
+     },
+     {
+      "typ": "frei",
+      "name": "Bleistifte"
+     }
+    ],
+    "kommentar": "Drei getrennte Teile geben dem Text ein Gerüst, ohne die Sätze vorzugeben.",
+    "kommentarAp": "Alle arbeiten in ihrem Tempo. Wer unsicher schreibt, darf Wörter markieren statt zu stocken.",
+    "auftrag": [
+     "20 Minuten",
+     "Schreibe deinen Moment in drei Teilen",
+     "Jedes Kind allein, leise",
+     "Satzanfänge, Gefühlsbilder, Tafelbild",
+     "Alle drei Teile haben mindestens einen Satz",
+     "Lies deinen Text einmal halblaut",
+     "Schreibblatt, Teil 1 bis 3"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Schreibt je Teil einen Satz und nutzt die Satzanfänge „Ich war …“, „Plötzlich …“, „Ich dachte …“ und ein Gefühlsbild."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Lässt in der Bumm-Stelle eine Figur etwas rufen und findet eine Überschrift, die das Ende nicht verrät."
+     }
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Herzschlag-Trommel",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [],
+    "lehrer": "Trommelt auf den Tisch, mal langsam, mal schnell. Sagt: „Geht so, wie dein Herz gerade schlägt.“",
+    "kinder": "Gehen auf der Stelle im Takt, werden bei schnellem Trommeln schnell und bei Stopp ganz still.",
+    "medien": [],
+    "kommentar": "Die Pause lockert die Schreibhand und bleibt beim Bild vom Herzklopfen.",
+    "kommentarAp": "Alle bewegen sich gemeinsam, ohne Wettkampf."
+   },
+   {
+    "phase": "Autorenrunde: Deine beste Stelle",
+    "min": 18,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Präsentation",
+     "Textarbeit",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Bildet sechs Vierergruppen und erklärt: „Ein Kind liest. Jedes andere sagt eine Lieblingsstelle. Dann erst fragt es nach einem Gefühl.“\nMacht es mit Fassung 1 vor: „Mir gefällt ‚Ich stand oben‘. Was hast du dort gedacht?“\nSagt: „Nach allen vier Kindern malt jedes an seine Stelle einen Stern und schreibt den Satz unten.“\nHört in jeder Gruppe einmal zu und lobt genaue Lieblingsstellen.",
+    "kinder": "Lesen nacheinander vor, während die anderen zuhören.\nJedes Zuhörkind nennt eine Stelle: „Mir gefällt, wo …“\nEin Kind fragt: „Was hast du da gefühlt?“\nJedes Kind malt einen Stern an die passende Stelle im Text und schreibt den neuen Satz unten hin.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Rollenkarten für die Autorenrunde"
+     }
+    ],
+    "kommentar": "Das Lob macht sichtbar, was gelungen ist, und die Frage zeigt, wo dem Leser noch etwas fehlt.",
+    "kommentarAp": "Jedes Kind ist einmal Autorin oder Autor und bekommt zuerst eine gute Rückmeldung. So öffnet sich der Text ohne Beschämung.",
+    "auftrag": [
+     "18 Minuten",
+     "Lest vor, nennt Lieblingsstellen und ergänzt einen Satz",
+     "Vierergruppe",
+     "Rollenkarten, Gefühlsbilder",
+     "Jedes Kind hat einen Sternsatz",
+     "Jede Gruppe prüft: Vier Sterne gemalt?",
+     "Autorenrunde"
+    ]
+   },
+   {
+    "phase": "Unser Klassenbuch",
+    "min": 7,
+    "soz": [
+     "ea",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Sagt: „Malt auf der Rückseite im Rahmen euren Moment und in das Herz ein Gesicht. Dann legt das Blatt in die Mappe.“\nHeftet die Mappe mit Deckblatt „Unsere Herzklopf-Momente“ zusammen. Fragt, wer nicht möchte, dass sein Text vorgelesen wird, und legt diese Blätter getrennt ab.",
+    "kinder": "Malen ihr Bild, prüfen die Überschrift und geben ihr Blatt ab.\nWer früh fertig ist, hilft beim Ordnen der Seiten.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Schnellhefter, 1 Deckblatt, Buntstifte"
+     }
+    ],
+    "kommentar": "Ein Buch gibt dem Schreiben Leser, für die sich Verständlichkeit lohnt.",
+    "kommentarAp": "Das Kind entscheidet, ob sein Text vorgelesen wird. Das schützt Persönliches."
+   },
+   {
+    "phase": "Reflexion: Was macht den Text lebendig?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Bittet zwei freiwillige Kinder, nur ihren Sternsatz vorzulesen. Fragt die Klasse: „Was fühlt das Kind? Woran hört ihr das?“\nZeigt das Tafelbild: „Was steht jetzt in deinem Text in der rechten Spalte?“\nDaumenprobe: „Ich kann aufschreiben, was ich gefühlt und gedacht habe.“",
+    "kinder": "Lesen den Sternsatz.\nNennen das Gefühl und das Wort, an dem sie es merken.\nZeigen auf ihr Blatt: „Mein Gedanke steht hier.“\nZeigen den Daumen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die Rückschau auf die zweite Spalte macht das Gelernte für das nächste Schreiben benennbar.",
+    "kommentarAp": "Nur wer will, liest. Alle anderen prüfen still ihr eigenes Blatt."
+   }
+  ],
+  "material": "Je Kind: Schreibblatt, Bleistift, Buntstifte\nJe Vierergruppe: 1 Satz Rollenkarten\nLehrkraft: 1 Schnellhefter mit Deckblatt „Unsere Herzklopf-Momente“, Tafel",
+  "notizen": "Plan B\n– Ein Kind findet keinen Moment: den Sprung aus dem Vorlesetext in eigener Fassung erzählen lassen oder einen Moment erfinden.\n– Zeit knapp: Klassenbuch am nächsten Tag binden.\nErwartetes Ergebnis\n– Drei Teile mit je mindestens einem Satz und ein Sternsatz mit Gefühl oder Gedanke.\nSensibles\n– Berichtet ein Kind von etwas Belastendem, das Blatt nicht vorlesen lassen und später in Ruhe sprechen.\nOrganisation\n– Vierergruppen vorher festlegen, in jede ein sicheres Leserkind.",
+  "sachanalyse": "Erzählen von Erlebtem\n– In der Erlebniserzählung schreiben Kinder über Erlebtes und auch über Gedanken und Gefühle [[kmkdp22 15]]\n– Zum Aufbau gehören Einleitung, Hauptteil und Schluss [[lpdth26 28]]\nWas den Text lebendig macht\n– Wörtliche Rede, abwechselnde Satzanfänge und eine treffende Überschrift lassen sich gezielt für Spannung einsetzen [[lpdth26 21]]\n– Was die Figuren sagen und wie sie sich fühlen, gehört zum Erzählen [[zbt zbt:1]]\n– Am Schluss zeigt sich, was die Figuren denken und fühlen [[zbt zbt:1]]\n– Eine Überschrift soll Lust aufs Weiterlesen machen [[zbt zbt:1]]\nVorbereiten und überarbeiten\n– Wörter und Wortfelder werden vor dem Schreiben gesammelt [[kmkdp22 14]]\n– Texte werden unter anderem auf Aufbau, Inhalt und Verständlichkeit geprüft [[kmkdp22 15]]",
+  "lernvoraussetzungen": "Die Kinder schreiben kurze Sätze mit Punkt und kennen Satzanfänge wie „Dann“ und „Plötzlich“ vom Hören. Sie können einem Partnerkind zuhören und eine Frage stellen. Ein Erlebnis mündlich erzählen gelingt den meisten.",
+  "lv": {
+   "vw": [
+    {
+     "t": "kurze Sätze selbstständig aufschreiben",
+     "kb": "sach",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "von einem Erlebnis oder Erfundenen mündlich erzählen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "zuhören und etwas Freundliches sagen",
+     "kb": "selbst",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Kinder zählen nur Handlungen auf: „Dann … dann …“, ohne Gefühle."
+    },
+    {
+     "t": "Zu einem Erlebnis wird nur ein einziges Ereignis aufgeschrieben."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Satzanfänge und Gefühlsbilder für Kinder mit Schreibhemmungen",
+     "art": "diff"
+    },
+    {
+     "t": "Wörtliche Rede und Überschrift für schreibstarke Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Gefühlswörter unter den Gesichtern an der Tafel sichtbar halten",
+     "art": "sprache"
+    },
+    {
+     "t": "Vierergruppen vorher zusammenstellen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Die zwei Fassungen und das Tafelbild lesen und das Vorlesen einmal laut üben",
+    "tage": 1
+   },
+   {
+    "t": "Schreibblatt 24-mal beidseitig drucken, Karten ausschneiden, Gefühlsbilder und Rollenkarten in Umschläge",
+    "tage": 1
+   },
+   {
+    "t": "Vierergruppen festlegen",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Die zwei Fassungen",
+    "art": "text",
+    "text": "Fassung 1\nIch war im Schwimmbad. Ich stieg auf das Sprungbrett.\nIch stand oben. Dann bin ich gesprungen.\nDas Wasser spritzte. Dann schwamm ich zum Rand.\n\nFassung 2\nIch war im Schwimmbad. Ich stieg die Leiter zum Sprungbrett hoch.\nOben waren meine Knie ganz weich. Mein Herz machte bumm, bumm, bumm.\n„Soll ich wirklich?“, dachte ich.\nUnten rief Lena: „Du schaffst das!“\nIch holte tief Luft und sprang. Platsch!\nAls ich auftauchte, war ich richtig stolz."
+   },
+   {
+    "id": "k2",
+    "name": "Frage-Karten zum Erzählen",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Wo warst du?",
+      "r": "",
+      "bild": "zeichen:haus"
+     },
+     {
+      "v": "Was war los?",
+      "r": "",
+      "bild": "zeichen:fragen"
+     },
+     {
+      "v": "Was hast du gedacht oder gefühlt?",
+      "r": "",
+      "bild": "zeichen:fuehlen"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Satzanfänge und Gefühlsbilder",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "basis",
+    "saetze": 4,
+    "liste": [
+     {
+      "v": "Ich war …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Plötzlich …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ich dachte …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "aufgeregt",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 170 160' width='170' height='160' fill='none' stroke='%23222' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='85' cy='80' r='68' fill='%23fdebd0'/%3E%3Ccircle cx='63' cy='68' r='10'/%3E%3Ccircle cx='107' cy='68' r='10'/%3E%3Ccircle cx='63' cy='68' r='3' fill='%23222'/%3E%3Ccircle cx='107' cy='68' r='3' fill='%23222'/%3E%3Ccircle cx='85' cy='112' r='13'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "ängstlich",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 170 160' width='170' height='160' fill='none' stroke='%23222' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='85' cy='80' r='68' fill='%23fdebd0'/%3E%3Ccircle cx='65' cy='70' r='6' fill='%23222'/%3E%3Ccircle cx='105' cy='70' r='6' fill='%23222'/%3E%3Cpath d='M55 115 Q65 102 75 115 T95 115 T115 112'/%3E%3Cpath d='M50 48 L75 40 M120 48 L95 40'/%3E%3Cpath d='M135 40 C128 55 142 62 144 50 Z' fill='%23aed6f1'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "stolz",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 170 160' width='170' height='160' fill='none' stroke='%23222' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='85' cy='80' r='68' fill='%23fdebd0'/%3E%3Cpath d='M55 70 Q65 60 75 70 M95 70 Q105 60 115 70'/%3E%3Cpath d='M55 100 Q85 135 115 100'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "froh",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 170 160' width='170' height='160' fill='none' stroke='%23222' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='85' cy='80' r='68' fill='%23fdebd0'/%3E%3Ccircle cx='65' cy='70' r='6' fill='%23222'/%3E%3Ccircle cx='105' cy='70' r='6' fill='%23222'/%3E%3Cpath d='M52 100 Q85 140 118 100 Z' fill='%23fff'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "erschrocken",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 170 160' width='170' height='160' fill='none' stroke='%23222' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='85' cy='80' r='68' fill='%23fdebd0'/%3E%3Ccircle cx='65' cy='70' r='6' fill='%23222'/%3E%3Ccircle cx='105' cy='70' r='6' fill='%23222'/%3E%3Cellipse cx='85' cy='115' rx='18' ry='22' fill='%23555'/%3E%3Cpath d='M50 45 Q62 32 76 42 M94 42 Q108 32 120 45'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "erleichtert",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 170 160' width='170' height='160' fill='none' stroke='%23222' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='85' cy='80' r='68' fill='%23fdebd0'/%3E%3Cpath d='M55 70 Q65 78 75 70 M95 70 Q105 78 115 70'/%3E%3Cpath d='M60 108 Q85 122 110 108'/%3E%3Cpath d='M130 110 h28 M132 124 h22'/%3E%3C/svg%3E"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Rufe und Überschrift",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "erw",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Jemand ruft: „Pass auf!“ Schreib auf, wer was ruft.",
+      "r": "",
+      "bild": "zeichen:sprechen"
+     },
+     {
+      "v": "Überschrift: Mach neugierig. Verrate das Ende nicht.",
+      "r": "",
+      "bild": "zeichen:schreiben"
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "bumm, bumm, bumm\n\nDas passiert | Das fühle und denke ich\nIch stieg die Leiter hoch. | Meine Knie waren weich.\nIch sprang. | „Soll ich wirklich?“\nIch tauchte auf. | Ich war stolz."
+   },
+   {
+    "id": "k6",
+    "name": "Rollenkarten für die Autorenrunde",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Ich lese meinen Text vor.",
+      "r": "",
+      "bild": "zeichen:lesen"
+     },
+     {
+      "v": "Mir gefällt, wo …",
+      "r": "",
+      "bild": "zeichen:gut"
+     },
+     {
+      "v": "Was hast du da gefühlt?",
+      "r": "",
+      "bild": "zeichen:fuehlen"
+     },
+     {
+      "v": "Ich male meinen Stern und schreibe den Satz.",
+      "r": "",
+      "bild": "zeichen:schreiben"
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Ein Satz, drei Gefühle",
+   "min": 8,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Lernspiel",
+    "Erzählen"
+   ],
+   "tz": [
+    1,
+    3
+   ],
+   "lehrer": "Schreibt an: „Die Tür ging auf.“ Sagt: „Ein Kind zieht ein Gefühlsbild und erzählt weiter, was die Figur denkt. Das andere rät das Gefühl.“\nGibt jedem Paar die Gefühlsbilder.",
+   "kinder": "Ziehen abwechselnd ein Bild und sprechen einen Satz, zum Beispiel: „Mir wurde ganz kalt, wer ist das?“\nRaten das Gefühl und tauschen.",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k3",
+     "name": "Gefühlsbilder"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Gruppen früh fertig sind. Am selben Satz wird hörbar, dass erst der Gedanke die Stimmung macht. Das Stundenziel ist ohne die Reserve erreicht."
+  },
+  "dida": {
+   "exemplar": "Das Herzklopfen vor dem Sprung steht für alle Momente, in denen außen wenig passiert und innen viel. Gerade dort merken Kinder, dass eine Erzählung mehr ist als ein Bericht, denn ohne Gefühl und Gedanke bleibt vom Sprung nur ein Satz.",
+   "gegenwart": "Zweitklässler erzählen ständig von Aufregendem, etwa vom Zahn, vom großen Hund oder vom ersten Mal allein zum Bäcker. Beim Schreiben schrumpft das oft auf eine Liste. Die Stunde gibt ihnen eine Stelle, an der das Aufregende stehen darf.",
+   "zukunft": "Wer in Klasse 2 das Innenleben der Ich-Figur aufschreibt, hat in Klasse 3 und 4 das Werkzeug für Höhepunkt, wörtliche Rede und Spannung. Auch das Überarbeiten nach einer Rückmeldung wird hier zum ersten Mal als selbstverständlich erlebt.",
+   "struktur": "Handlung und Innenleben gehören zusammen: Die Handlung trägt die Geschichte, Gefühle und Gedanken erklären, warum der Moment aufregend ist. Deshalb steht in der Mitte mehr Platz, denn dort entscheidet sich, ob der Leser mitfiebert.",
+   "zugang": "Das eigene Herz nach dem Hüpfen macht den abstrakten Begriff Gefühl spürbar. Die beiden fast gleichen Texte werfen die Frage auf, warum der eine spannend ist, obwohl nicht mehr passiert.",
+   "reduktion": "Ausgewählt ist nur ein Mittel, nämlich Gefühle und Gedanken. Zeitform, Spannungskurve und Gliederungsbegriffe bleiben weg, die Kinder schreiben in der Vergangenheitsform, die ihnen geläufig ist. Die drei Teile heißen in Kinderworten „Was war los“, „Bumm-Stelle“ und „Wie ging es aus“, meinen aber Einleitung, Hauptteil und Schluss.",
+   "methodik": "Erst hören und vergleichen, dann erzählen, dann schreiben: Die Kinder haben das Ziel im Ohr und ihre Sätze schon einmal gesagt, bevor der Stift läuft. Die Autorenrunde liegt nach dem Schreiben und nicht am Ende, damit der neue Satz noch in derselben Stunde entsteht. In der Vierergruppe liest jedes Kind, im Sitzkreis kämen nur wenige dran.",
+   "diff": "Alle schreiben drei Teile und ergänzen einen Sternsatz. Basis hat Satzanfänge und Gefühlsbilder in der Hand, ein Satz je Teil genügt. Erweitert hat die Karte mit Rufen und Überschrift und baut wörtliche Rede ein. Die Lehrkraft legt die Basis-Karten dazu, wenn nach fünf Minuten noch kein Satz steht.",
+   "schwierig": "Ein Text hat nur „Dann“-Sätze: ein Gefühlsbild hinlegen und fragen, welches Gesicht man an dieser Stelle hatte. Die Lieblingsstelle wird zu „alles schön“: auf die Karte „Mir gefällt, wo …“ verweisen und eine konkrete Stelle zeigen lassen. Ein Kind will nicht vorlesen: die Lehrkraft oder ein Freund liest mit Erlaubnis."
+  },
+  "grobziel": "Zu einem eigenen Erlebnis einen verständlichen Text mit Gefühlen und Gedanken unter Anleitung verfassen und überarbeiten",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Schreiben",
+   "quelle": {
+    "id": "th26-d-10",
+    "t": "Texte unter Anleitung verfassen, d. h."
+   }
+  },
+  "grobziel2": "In der Autorenrunde über eigene und fremde Texte und deren Wirkung sprechen",
+  "grobMeta2": {
+   "th": [
+    "sozial",
+    "sach"
+   ],
+   "kb": "Sprechen",
+   "quelle": {
+    "id": "th26-d-10",
+    "t": "über ihre Texte und deren Wirkung sprechen"
+   }
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können beim Vergleich der zwei Fassungen vom Sprungbrett mit Beispielen aus dem Text die Stellen, an denen Gefühle und Gedanken stehen, benennen.",
+   "Die Schülerinnen und Schüler können in den drei Teilen des Schreibblatts in verständlichen Sätzen ein eigenes Erlebnis mit Anfang, Herzklopf-Moment und Ausgang aufschreiben.",
+   "Die Schülerinnen und Schüler können nach der Autorenrunde an einer selbst gewählten Stelle passend einen Satz zu einem Gefühl oder Gedanken ergänzen.",
+   "Die Schülerinnen und Schüler können in der Autorenrunde freundlich und genau einem Kind die Lieblingsstelle in dessen Text nennen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Mein Herzklopf-Moment",
+   "s": {
+    "titel": "Mein Herzklopf-Moment",
+    "klasse": "2",
+    "lin": "2",
+    "groesse": 15
+   },
+   "bs": [
+    {
+     "typ": "aufgabe",
+     "anw": "Meine Überschrift:",
+     "z": 1,
+     "lin": "2",
+     "loesung": "Der große Sprung"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Was war los? Wo warst du?",
+     "z": 2,
+     "lin": "2",
+     "loesung": "Ich war im Schwimmbad. Ich stieg auf das Sprungbrett."
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Bumm, bumm, bumm: Dein Herzklopf-Moment",
+     "z": 4,
+     "lin": "2",
+     "loesung": "Oben waren meine Knie weich. Ich dachte: Soll ich wirklich?"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Wie ging es aus?",
+     "z": 2,
+     "lin": "2",
+     "loesung": "Ich sprang und war stolz."
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Mein Satz zum ★: Was hast du gefühlt oder gedacht?",
+     "z": 2,
+     "lin": "2",
+     "loesung": "Mein Herz klopfte bis zum Hals."
+    },
+    {
+     "typ": "bild",
+     "src": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1000 720' width='1000' height='720' fill='none' stroke='%23222' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M10 10 H990 V710 H10 Z'/%3E%3Cpath d='M70 72 C35 52 30 30 50 24 C60 22 68 28 70 36 C72 28 80 22 90 24 C110 30 105 52 70 72 Z' fill='%23f5b7b1'/%3E%3C/svg%3E",
+     "ratio": 0.72,
+     "breite": 100,
+     "unter": "Mein Moment als Bild"
+    }
+   ]
+  }
+ ]
+}

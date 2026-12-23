@@ -1,0 +1,492 @@
+{
+ "thema": "sachunterricht/landwirtschaft",
+ "quellenThemen": [
+  "sachunterricht/milch"
+ ],
+ "titel": "Frühstück für Kuh, Schwein und Huhn",
+ "kurz": "Die Kinder erfühlen Futter, holen es für ein Hoftier von Wiese oder Acker und staunen, wie viele Eimer Wasser eine Kuh trinkt.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Am Beispiel von Kuh, Schwein und Huhn untersuchen, was Tiere auf dem Bauernhof jeden Tag zum Leben brauchen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-2",
+    "t": "am Beispiel eines Tieres aus ihrem Nahraum dessen Lebensbedingungen untersuchen"
+   }
+  },
+  "kinderziel": "Heute versorge ich ein Tier vom Bauernhof und sage, woher sein Futter kommt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Fühlbeutel mit Händen und Nase",
+     "mass": "genau",
+     "inhalt": "Heu, Körner und Rüben",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit je einem Fühlwort wie „stachelig“, „hart“ oder „rund“",
+     "erw": "mit zwei Wörtern und einer Vermutung, welches Tier das frisst"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in der Gruppe",
+     "mass": "passend",
+     "inhalt": "das Futter für das eigene Tier",
+     "op": "auswählen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den Futterproben und der Tierkarte als Hilfe",
+     "erw": "und dabei beide Futtersorten und das nennen, was das Tier uns gibt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Bodenbild mit dem grünen und dem braunen Tuch",
+     "mass": "richtig",
+     "inhalt": "jedes Futter der Wiese oder dem Acker",
+     "op": "zuordnen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "indem er die Futterprobe auf das passende Tuch zurücklegt",
+     "erw": "mit dem Satz „Das wächst auf …“ für zwei Futtersorten"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "im Abschlusskreis",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "sagen",
+     "nach": "was sein Tier jeden Tag braucht"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Mein Tier braucht jeden Tag …“",
+     "erw": "mit Futter, Wasser und dem Ort, an dem das Futter wächst"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Was steckt im Beutel?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Erzählen",
+     "Erkunden"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Sagt: „Ich komme gerade vom Bauernhof. Ich habe etwas mitgebracht.“\nGibt drei Fühlbeutel reihum. Regel: Hand hinein, fühlen, riechen, noch nichts verraten.\nLässt nach der Runde Fühlwörter sagen und holt Heu, Körner und eine Rübe heraus.\nFragt: „Wer könnte das fressen?“ und legt die Bilder von Kuh, Schwein und Huhn dazu.",
+    "kinder": "Fühlen und riechen, ohne hineinzuschauen.\nSagen Wörter wie „stachelig“, „trocken“, „rund“, „schwer“.\nVermuten: „Das frisst die Kuh.“ „Körner pickt das Huhn.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "3 Stoffbeutel mit Heu, Körnern und 1 Rübe"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tierkarten"
+     }
+    ],
+    "kommentar": "Erst tasten und riechen, dann benennen: So bekommt jedes Wort etwas in der Hand. Die Vermutungen bleiben offen, bis die Bäuerin spricht."
+   },
+   {
+    "phase": "Die Bäuerin braucht Hilfe",
+    "min": 11,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vorlesen",
+     "Rollenspiel"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Liest als Bäuerin den Anruf vor, zweimal.\nZeigt das grüne Tuch: „Das ist die Wiese.“ Das braune: „Das ist der Acker.“ Darauf liegen die Futterproben.\nGibt jeder Gruppe eine Tierkarte und ein Körbchen: „Holt, was euer Tier frisst.“\nFragt an den Tüchern: „Wo holst du das? Wächst es auf der Wiese oder auf dem Acker?“",
+    "kinder": "Hören zu und wiederholen, was ihr Tier bekommt.\nGehen nacheinander zum Tuch, jedes Kind holt eine Portion.\nSagen beim Holen: „Ich hole Heu von der Wiese.“\nBringen die Körbchen zum Eimer ihres Tieres.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Der Anruf der Bäuerin"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tierkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "grünes und braunes Tuch, Futterproben, 6 Körbchen, 3 Eimer mit Tierbild"
+     }
+    ],
+    "kommentar": "Der Weg zum Tuch macht aus der Herkunft eine Handlung: Wer Körner holt, steht auf dem Acker. Das Nacherzählen sichert, dass auch ohne Lesen alle den Auftrag kennen.",
+    "auftrag": [
+     "9 Minuten",
+     "Holt das Futter für euer Tier und sagt, wo es wächst.",
+     "In der Vierergruppe, eines nach dem anderen",
+     "Tierkarte, Bäuerin noch einmal fragen",
+     "Fertig, wenn jedes Kind eine Portion geholt hat.",
+     "Im Körbchen gemeinsam nachschauen",
+     "Futter für Kuh, Schwein oder Huhn"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Das Kind holt mit der Tierkarte in der Hand genau eine Probe und zeigt, auf welchem Tuch es stand."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Das Kind holt seine Portion, nennt beide Futtersorten des Tieres und sagt, was das Tier uns gibt (Milch, Eier, Fleisch)."
+     }
+    ]
+   },
+   {
+    "phase": "Vom Feld in den Eimer",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Stellt die drei Eimer zwischen das grüne und das braune Tuch.\nBittet von jedem Tier eine Gruppe: „Zeigt euer Futter und sagt, woher es kommt.“\nLegt mit den Kindern einen Wollfaden vom Tuch zum Eimer.\nFragt: „Welches Tuch hat die meisten Fäden? Und das Ei, die Milch? Von welchem Eimer kommen sie?“",
+    "kinder": "Sagen zum Beispiel: „Mein Huhn bekommt Körner. Die wachsen auf dem Acker.“\nLegen die Fäden.\nOrdnen Milch zur Kuh, Eier zum Huhn und nennen beim Schwein „Fleisch“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "3 Eimer, 2 Tücher, 6 Wollfäden"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Futterkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Bodenbild"
+     }
+    ],
+    "kommentar": "Die Fäden halten die Zuordnung sichtbar fest und bleiben bis zum Ende liegen. Wo zwei Fäden in einen Eimer führen, sieht man, dass ein Tier Verschiedenes frisst."
+   },
+   {
+    "phase": "Und der Durst?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Stellt einen vollen 10-Liter-Eimer in die Mitte und schweigt.\nFragt: „Eine Kuh hat Durst. Wie viele solche Eimer trinkt sie an einem Tag?“\nLässt jedes Kind die Zahl mit den Fingern zeigen.\nReiht gemeinsam leere Eimer auf und zählt: „Es sind acht bis zwölf.“\nSagt: „Auch Schwein und Huhn brauchen jeden Tag Wasser.“",
+    "kinder": "Zeigen zunächst wenige Finger.\nZählen beim Aufstellen laut bis 8, dann weiter bis 12.\nStaunen: „So viel!“\nSagen: „Die Kuh braucht Futter und Wasser.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 voller und 11 leere 10-Liter-Eimer"
+     }
+    ],
+    "kommentar": "Die Menge wird als Eimerreihe gesehen statt als Zahl gehört. Der Vergleich mit der eigenen Vermutung macht den Bedarf eines großen Tieres begreifbar."
+   },
+   {
+    "phase": "Bewegungspause: Wir sind Kühe",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Spricht vor und macht mit: „Die Kuh steht auf der Wiese. Sie rupft das Gras. Sie kaut ein bisschen. Sie legt sich hin. Sie holt das Futter zurück in den Mund und kaut noch einmal.“\nFragt: „Was macht die Kuh zweimal?“",
+    "kinder": "Spielen mit: grasen, hinlegen, ganz langsam kauen.\nAntworten: „Sie kaut zweimal.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "freie Fläche im Halbkreis"
+     }
+    ],
+    "kommentar": "Nach dem langen Sitzen hilft Bewegung. Das zweite Kauen wird nebenbei als Eigenart der Kuh erlebt, ohne Fachwort."
+   },
+   {
+    "phase": "Reflexion: Jeden Tag",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Zeigt auf die drei Eimer: „Morgen ist ein neuer Tag. Was macht die Bäuerin?“\nReicht die Tierkarte reihum: „Mein Tier braucht jeden Tag …“\nFragt: „Woher kommt das Futter?“\nDaumenprobe: „Ich weiß, was mein Tier braucht.“",
+    "kinder": "Antworten: „Wieder füttern.“\nSprechen den Satz mit ihrem Tier zu Ende.\nSagen: „Vom Acker und von der Wiese.“\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tierkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "die gefüllten Eimer und das Bodenbild"
+     }
+    ],
+    "kommentar": "Die Frage nach morgen führt zum Kern, dass Versorgen nie fertig ist. Jedes Kind sagt einen ganzen Satz und zeigt so, was es behalten hat."
+   }
+  ],
+  "material": "3 Fühlbeutel (Heu, Körner, 1 Rübe)\nFutterproben: auf dem grünen Tuch 4 Säckchen Heu und 4 Büschel Gras (Katzengras oder Weizengras im Topf), auf dem braunen Tuch 8 Säckchen Körner (Weizen oder Gerste) und 8 kleine Rüben oder Rübenstücke\n1 grünes und 1 braunes Tuch, 6 Körbchen, 3 Futtereimer mit Tierbild, 6 Wollfäden\n1 voller und 11 leere 10-Liter-Eimer, Handtuch, Seife zum Händewaschen\nFür die Reserve: 1 Augenbinde, die Futterproben",
+  "notizen": "Plan B\n– Nicht genug große Eimer: Eimer als Kartonbilder oder Papier reihen und nur einen echten zeigen.\n– Kein Heu: getrocknetes Gras vom Rasen nehmen.\n– Unruhe beim Holen: die Tücher nahe an den Stuhlkreis legen, je Tuch ein Kind zugleich.\nErwartetes Ergebnis\n– Kuh: Heu und Rüben. Schwein: Körner und Rüben. Huhn: Körner und Gras. Wiese: Heu und Gras. Acker: Körner und Rüben.\nSicherheit\n– Vorher Heu-, Staub- und Getreideallergien erfragen. Betroffene bekommen das Futter in einem verschlossenen Klarsichtbeutel.\n– Futter wird nicht in den Mund genommen. Danach Hände waschen. Den vollen Eimer hebt nur die Lehrkraft.",
+  "sachanalyse": "Woher das Futter kommt\n– Landwirtinnen und Landwirte stellen das Futter meist selbst her: Futterpflanzen vom Acker, Gräser und Kräuter vom Grünland [[laf 16]]\n– Auf der Wiese wird gemäht, etwa für Heu, oder die Tiere grasen selbst auf der Weide [[laf 24]]\n– Getreide dient auch Tieren als Futter [[laf 6]]\n– Wintergerste enthält viel Eiweiß und wird gerne an Tiere verfüttert [[laf 11]]\nWas eine Kuh braucht\n– Am Tag trinkt sie 80 bis 120 Liter Wasser, das sind 8 bis 12 große Eimer [[mfj 23]]\n– Sie frisst Silage oder Heu und etwas Kraftfutter, vom Frühling bis Herbst auch frisches Grünfutter [[mfj 23]]\n– Rinder kauen ihr Futter vor dem Verdauen ein zweites Mal, das Wiederkäuen [[laf 35]]\nTiere und Menschen\n– Rinder, Schweine und Geflügel versorgen uns mit Milch, Eiern und Fleisch [[laf 32]]\n– Sie nutzen Erträge, die sich nicht als Lebensmittel eignen, zum Beispiel Gras [[laf 32]]\n– Das Hausschwein ist ein intelligentes und reinliches Tier [[laf 39]]",
+  "lernvoraussetzungen": "Die Kinder kennen Kuh, Schwein und Huhn aus Büchern, Spielzeug oder vom Hof. Zählen bis 12 gelingt mit Hilfe. Lesen ist nicht nötig. Zu viert etwas holen und warten ist eingeübt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Kuh, Schwein und Huhn am Bild benennen",
+     "kb": "sach",
+     "tz": [
+      2,
+      4
+     ]
+    },
+    {
+     "t": "durch Fühlen und Riechen etwas beschreiben",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "in der Gruppe nacheinander etwas holen",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Das Futter für die Tiere kommt aus dem Supermarkt."
+    },
+    {
+     "t": "Alle Tiere auf dem Hof fressen dasselbe."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Tierkarte in der Hand und eine Portion für Kinder, die eine klare Aufgabe brauchen",
+     "art": "diff"
+    },
+    {
+     "t": "Zwei Futtersorten und die Produkte für Kinder, die mehr wissen",
+     "art": "diff"
+    },
+    {
+     "t": "Satzmuster „Ich hole … von der …“ vorsprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Allergien vorher erfragen und Ersatz in Beuteln bereithalten",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Eltern nach Heu-, Staub- und Getreideallergien fragen",
+    "tage": 7
+   },
+   {
+    "t": "Heu, Körner und Rüben besorgen (Zoohandlung, Hof oder Eltern), Gras in Töpfen säen oder Katzengras kaufen",
+    "tage": 7
+   },
+   {
+    "t": "12 Eimer von der Hausmeisterei, Eltern oder dem Schulgarten ausleihen",
+    "tage": 5
+   },
+   {
+    "t": "Tierkarten und Futterkarten drucken, Futterproben in Säckchen füllen, Fühlbeutel packen",
+    "tage": 1
+   },
+   {
+    "t": "Tücher auslegen und einen Eimer mit 10 Litern Wasser füllen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Tierkarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "Kuh",
+      "r": "",
+      "bild": "bilder/sachunterricht/ernaehrung/kuh.webp"
+     },
+     {
+      "v": "Schwein",
+      "r": "",
+      "bild": "bilder/sachunterricht/landwirtschaft/hausschwein.webp"
+     },
+     {
+      "v": "Huhn",
+      "r": "",
+      "bild": "bilder/sachunterricht/landwirtschaft/haushuhn.webp"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Futterkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Heu",
+      "r": "",
+      "bild": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cg fill='none' stroke='%231e2633' stroke-width='2.5' stroke-linejoin='round' stroke-linecap='round'%3E%3Cpath d='M10 52c6-18 12-26 22-28s18 6 22 28zM22 52c2-14 6-22 12-32M40 52c-2-12-6-20-14-30M14 42l30-14M30 52l18-20'/%3E%3C/g%3E%3C/svg%3E"
+     },
+     {
+      "v": "Gras",
+      "r": "",
+      "bild": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cg fill='none' stroke='%231e2633' stroke-width='2.5' stroke-linejoin='round' stroke-linecap='round'%3E%3Cpath d='M8 54h48M18 54c0-18-4-28-10-34M24 54c0-22 2-32 8-42M34 54c2-18 8-28 18-36M44 54c0-12 4-20 12-24'/%3E%3C/g%3E%3C/svg%3E"
+     },
+     {
+      "v": "Körner",
+      "r": "",
+      "bild": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cg fill='none' stroke='%231e2633' stroke-width='2.5' stroke-linejoin='round' stroke-linecap='round'%3E%3Cellipse cx='18' cy='44' rx='5' ry='8' transform='rotate(30 18 44)'/%3E%3Cellipse cx='32' cy='46' rx='5' ry='8' transform='rotate(-10 32 46)'/%3E%3Cellipse cx='46' cy='42' rx='5' ry='8' transform='rotate(-35 46 42)'/%3E%3Cellipse cx='25' cy='30' rx='5' ry='8' transform='rotate(-20 25 30)'/%3E%3Cellipse cx='41' cy='28' rx='5' ry='8' transform='rotate(20 41 28)'/%3E%3Cellipse cx='32' cy='16' rx='5' ry='8' transform='rotate(0 32 16)'/%3E%3C/g%3E%3C/svg%3E"
+     },
+     {
+      "v": "Rübe",
+      "r": "",
+      "bild": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cg fill='none' stroke='%231e2633' stroke-width='2.5' stroke-linejoin='round' stroke-linecap='round'%3E%3Cpath d='M32 58c-14-8-18-18-14-28 4-8 24-8 28 0 4 10 0 20-14 28zM32 22c-4-10-12-14-18-14 2 10 8 14 18 14zM32 22c2-12 10-18 20-18 0 12-8 18-20 18z'/%3E%3C/g%3E%3C/svg%3E"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Der Anruf der Bäuerin",
+    "art": "text",
+    "text": "„Guten Morgen! Hier ist die Bäuerin. Ich bin heute allein und brauche Hilfe.\nMeine Kuh will Heu und Rüben.\nMein Schwein will Körner und Rüben.\nMein Huhn will Körner und ein bisschen Gras.\nAlle drei haben auch Durst.\nHeu und Gras holt ihr auf der Wiese. Körner und Rüben holt ihr auf dem Acker.\nDanke!“"
+   },
+   {
+    "id": "k4",
+    "name": "Bodenbild",
+    "art": "text",
+    "text": "Grünes Tuch links: „Wiese“ (Karten Heu und Gras)\nBraunes Tuch rechts: „Acker“ (Karten Körner und Rübe)\nDazwischen drei Eimer: Kuh, Schwein, Huhn\nWollfäden:\nWiese zu Kuh (Heu), Acker zu Kuh (Rüben)\nAcker zu Schwein (Körner und Rüben, 2 Fäden)\nAcker zu Huhn (Körner), Wiese zu Huhn (Gras)"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Blindes Futterraten",
+   "min": 5,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Sitzkreis",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    1,
+    3
+   ],
+   "lehrer": "Verbindet einem Kind die Augen (wer nicht will, schließt sie nur) und gibt ihm eine Futterprobe: „Was ist es? Wo ist es gewachsen?“\nLässt drei bis vier Kinder raten.",
+   "kinder": "Fühlen und riechen, nennen das Futter und sagen „Wiese“ oder „Acker“.\nDie anderen zeigen auf das passende Tuch.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "1 Augenbinde, die Futterproben, die beiden Tücher"
+    }
+   ],
+   "kommentar": "Das Spiel wiederholt Fühlen und Herkunft in neuer Reihenfolge. Es lohnt sich, wenn die Gruppen schnell geholt haben. Ohne es ist das Ziel erreicht."
+  },
+  "dida": {
+   "gegenwart": "Viele Kinder kennen Kuh, Schwein und Huhn nur aus Bilderbüchern, vom Spielzeughof oder von der Milchpackung. Ein eigenes Tier zu versorgen ist ihnen vom Goldfisch oder Hund vielleicht vertraut. Heu und Körner haben die meisten selten in der Hand gehabt.",
+   "zukunft": "Aus „Die Kuh braucht Futter und Wasser“ wird später die Frage nach artgerechter Haltung. In Klasse 4 werden Nutztiere, ihre Ernährung und ihre Bedeutung für den Menschen genau untersucht. Auch der Weg von Feld zu Lebensmittel baut auf der heutigen Verbindung von Futter und Herkunft auf.",
+   "struktur": "Drei Beziehungen tragen die Sache: Das Tier braucht jeden Tag Futter und Wasser. Das Futter wächst auf Wiese oder Acker. Der Mensch bringt es vom Feld zum Tier und bekommt dafür Milch, Eier oder Fleisch. Die erste Beziehung ist das Ziel, die anderen stützen sie.",
+   "exemplar": "Kuh, Schwein und Huhn stehen für Tiere, die der Mensch hält und versorgt. An ihnen zeigt sich, was für jedes gehaltene Tier gilt: Es kann sich nicht allein versorgen, sondern braucht jeden Tag jemanden. Die drei wurden gewählt, weil ihr Futter verschieden und gut anfassbar ist.",
+   "zugang": "Die Fühlbeutel wecken Neugier vor jedem Wort und bringen das Futter in die Hand. Die Bäuerin, die Hilfe braucht, gibt dem Holen einen Sinn. Der volle Eimer in der Mitte stellt still eine Frage, die Kinder mit den Fingern beantworten können.",
+   "bildung": "Die Kinder erfahren, dass Tiere Lebewesen mit täglichen Bedürfnissen sind und dass hinter Milch und Ei Arbeit und Felder stehen. Über sich selbst erfahren sie, dass sie Verantwortung übernehmen können, indem sie für ein Tier etwas holen und es richtig machen.",
+   "reduktion": "Ausgewählt sind drei Tiere und vier Futtersorten. Kraftfutter, Silage, Futtermischungen und Haltungsformen bleiben weg. Dass Schweine und Hühner weit mehr fressen als die genannten Sorten, wird nicht behauptet: Die Stunde sagt, was sie fressen können. Das Fachwort Wiederkäuen kommt nicht vor, nur das Tun.",
+   "lernaufgabe": "„Die Bäuerin ist allein. Versorgt euer Tier und sagt, wo ihr das Futter holt.“ Die Aufgabe verlangt Zuhören, Entscheiden und Gehen. Ein falsches Futter fällt in der Gruppe beim Körbchen auf, weil es nicht zum Anruf passt, und kann zurückgebracht werden.",
+   "methodik": "Zuerst wird das Futter erfühlt und erst dann zugeordnet, damit die Wörter eine Erfahrung haben. Die Tücher als Wiese und Acker liegen räumlich getrennt, sodass Herkunft ein Weg ist und keine Bildreihe. Ein Arbeitsblatt fehlt bewusst: Die Fäden auf dem Boden sind die Sicherung, die alle zugleich sehen.",
+   "diff": "Alle fühlen, holen und sprechen einen Satz. Basis holt mit der Tierkarte eine Probe und zeigt das Tuch. Erweitert nennt beide Sorten samt Herkunft in ganzen Sätzen und sagt, was das Tier uns gibt. Entschieden wird beim Zuhören: Wer den Anruf sofort nacherzählt, bekommt die erweiterte Aufgabe.",
+   "schwierig": "Kinder nehmen irgendein Futter, weil sie es mögen: Anruf noch einmal vorsprechen und am Tier fragen. Heu wird geworfen oder gestreut: Säckchen bleiben zu, bis sie im Eimer sind. Ein Kind will nicht über Fleisch sprechen oder lehnt es ab: Das wird respektiert, niemand muss erzählen, was zu Hause gegessen wird.",
+   "momente": "Beim Fühlen zeigt sich, wer genaue Wörter findet. Beim Holen wird sichtbar, ob ein Kind nach der Karte oder nach den anderen greift. Am Bodenbild zeigt der Wollfaden, ob Acker und Wiese richtig verbunden sind. Im Satz „Mein Tier braucht jeden Tag …“ zeigt sich, ob Futter und Wasser genannt werden."
+  },
+  "ziele": [
+   "Der Schüler kann am Fühlbeutel mit Händen und Nase genau Heu, Körner und Rüben beschreiben.",
+   "Der Schüler kann in der Gruppe passend das Futter für das eigene Tier auswählen.",
+   "Der Schüler kann am Bodenbild mit dem grünen und dem braunen Tuch richtig jedes Futter der Wiese oder dem Acker zuordnen.",
+   "Der Schüler kann im Abschlusskreis mit eigenen Worten sagen, was sein Tier jeden Tag braucht."
+  ]
+ },
+ "blaetter": []
+}

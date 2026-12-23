@@ -1,0 +1,679 @@
+{
+ "thema": "sachunterricht/lebensgeschichte",
+ "titel": "10 Zentimeter für jedes Jahr: Warum ist der Anfang so leer?",
+ "kurz": "Die Kinder messen ihr Leben als Zeitleiste ab, setzen Ereignisse mit Quelle hinein und erforschen, warum die ersten Jahre anders aussehen.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Das eigene Leben auf einer maßstäblichen Zeitleiste darstellen und die Einträge auf ihre Quellen befragen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-12",
+    "t": "eine Zeitleiste lesen, erstellen und darauf Ereignisse anhand von Quellen und Darstellungen einordnen (MB),"
+   }
+  },
+  "kinderziel": "Heute messe ich meine Lebenszeit und finde heraus, was ich über meinen Anfang wissen kann.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit dem Lineal auf dem Papierband",
+     "mass": "auf den Zentimeter genau",
+     "inhalt": "für jedes Lebensjahr ein 10 cm langes Jahresfeld",
+     "op": "zeichnen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "auf einem Band mit vorgezeichneten Strichen, indem er die Jahre einträgt",
+     "erw": "mit der berechneten und gemessenen Länge bis zum Geburtsjahr einer erwachsenen Person"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Hilfe der Forscherliste",
+     "mass": "richtig",
+     "inhalt": "Ereignisse aus dem eigenen Leben oder dem Leben von Toni mit ihrer Quelle in die Zeitleiste",
+     "op": "einordnen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit vier Bildkarten",
+     "erw": "mit mindestens sechs Ereignissen aus verschiedenen Jahren"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an den grünen und gelben Punkten",
+     "mass": "nachvollziehbar",
+     "inhalt": "zu den leeren und gelben Jahren am Anfang",
+     "op": "begründen",
+     "nach": "warum man für sie andere Menschen oder Dinge braucht"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „An die ersten Jahre …“",
+     "erw": "mit einer Aussage darüber, wie sicher jede Quelle ist"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "zu einem leeren Jahr",
+     "mass": "höflich und genau",
+     "inhalt": "eine Forscherfrage an eine vertraute Person",
+     "op": "formulieren"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Was habe ich …“",
+     "erw": "mit einer Nachfrage, woher die Person das weiß"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Zwei Leinen, ein Kind",
+    "min": 12,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Hängt an zwei Leinen dieselben vier Karten von Toni auf: oben dicht und beliebig, unten mit gleich großem Abstand für jedes Jahr.\nWartet, dann: „Was ist gleich? Was ist verschieden?“\nFragt: „Wo sieht man, wie lange Toni schon zur Schule geht?“\nErzählt den Text „Toni“ und nennt das Ziel: „Heute baut jedes Kind seine Lebenszeit als Strecke.“",
+    "kinder": "Vergleichen die Leinen.\nSagen: „Unten ist zwischen Laufenlernen und Schule viel Platz.“\nZählen die Felder zwischen Schulanfang und heute.\nStellen Fragen zu Toni.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tonis Leinenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Toni erzählen"
+     },
+     {
+      "typ": "frei",
+      "name": "2 Leinen zu je 2 m, 8 Klammern"
+     }
+    ],
+    "kommentar": "Dieselben Karten in zwei Anordnungen machen den Maßstab zur einzigen Veränderung. So wird das gleiche Jahresfeld als Regel begründet und nicht bloß angesagt."
+   },
+   {
+    "phase": "Mein Jahresband",
+    "min": 17,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Vormachen",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Macht am eigenen Band vor: Strich am Anfang, dann alle 10 cm ein Strich, Lineal neu anlegen.\nFragt vor dem Messen: „Du bist 8 oder 9. Wie lang wird dein Band ungefähr?“\nSchreibt an die Tafel: „Ins erste Feld kommt dein Geburtsjahr.“\nPrüft bei jedem Kind die ersten drei Felder mit dem Zentimetermaß.",
+    "kinder": "Schätzen die Länge, etwa 90 oder 100 cm.\nMessen, ziehen Striche und schreiben in jedes Feld eine Jahreszahl bis zum jetzigen Jahr.\nPrüfen mit dem Partnerkind, ob zwei Felder zusammen 20 cm lang sind.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "frei",
+      "name": "je Kind 1 Papierstreifen von 120 cm, Lineal 30 cm, Bleistift"
+     },
+     {
+      "typ": "frei",
+      "name": "2 Zentimetermaße"
+     }
+    ],
+    "kommentar": "Selbst zu messen macht erfahrbar, dass jedes Jahr gleich viel Platz hat, auch das, an das sich niemand erinnert.",
+    "auftrag": [
+     "17 Minuten",
+     "Zeichne für jedes Jahr ein Feld von 10 cm und schreib die Jahreszahl hinein.",
+     "Jedes Kind allein, Kontrolle zu zweit",
+     "Tafelbild und Vorführband",
+     "Fertig, wenn das jetzige Jahr eingetragen ist.",
+     "Partnerkind misst zwei Felder nach",
+     "Jahresband"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Bekommt ein Band mit vorgezeichneten Strichen und trägt nur die Jahreszahlen ein, danach misst es drei Felder nach."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Rechnet, wie lang ein Band bis zum Geburtsjahr eines Elternteils, einer vertrauten Person oder von Tonis Mutter (1990) wäre, klebt ein zweites Stück links an und prüft die Schätzung."
+     }
+    ]
+   },
+   {
+    "phase": "Was in welches Jahr gehört",
+    "min": 22,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerinterview"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Zeigt die Forscherliste und die drei Quellenkarten. Macht an Toni vor: Ereignis, Jahr, „Woher weiß Toni das?“\nSagt: „Du entscheidest, was auf dein Band kommt. Was du nicht sagen magst, lässt du weg. ‚Weiß ich nicht‘ ist erlaubt.“\nHilft beim Jahr: „Wie alt warst du? Zähle vom Geburtsjahr weiter.“\nErklärt die Punkte: grün heißt „daran erinnere ich mich selbst“, gelb heißt „erzählt oder von einem Ding“.",
+    "kinder": "Füllen zuerst die Liste, etwa 10 Minuten.\nFragen sich gegenseitig: „Woher weißt du das?“\nKleben für jedes Ereignis einen Punkt ins passende Jahresfeld und schreiben ein Wort und die Nummer dazu.\nWer früh fertig ist, ergänzt ein Ereignis, das sich jedes Jahr wiederholt, und erklärt, warum es in vielen Feldern stehen kann.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Quellenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tonis Ereignisse"
+     },
+     {
+      "typ": "frei",
+      "name": "je Kind 4 grüne und 4 gelbe Klebepunkte, bei Bedarf mehr"
+     }
+    ],
+    "kommentar": "Erst sammeln, dann eintragen trennt das Erinnern vom Rechnen. Die Punktfarbe hält die Quelle am Ereignis fest.",
+    "auftrag": [
+     "22 Minuten",
+     "Sammle Ereignisse, finde das Jahr und klebe den Punkt in das Feld.",
+     "Allein, zum Fragen zu zweit",
+     "Quellenkarten und Toni-Karten",
+     "Fertig, wenn mindestens fünf Ereignisse auf dem Band sind.",
+     "Partnerkind fragt bei jedem Punkt nach der Quelle",
+     "Forscherliste und Zeitleiste"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt vier Bildkarten (geboren, laufen gelernt, Kindergarten, Schule) auf das Band, malt sie aus und klebt je einen Punkt dazu. Die Liste braucht nur vier Zeilen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Trägt mindestens sechs Ereignisse ein, auch auf dem verlängerten Stück, und markiert mit Fragezeichen, wo die Quelle unsicher ist."
+     }
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Jahresschritte",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Ruft Alter und Tätigkeit: „Ein Jahr: ein wackliger Schritt. Drei Jahre: ein Hopser. Heute: was ihr am besten könnt.“\nLässt danach alle so viele große Schritte gehen, wie sie Jahre alt sind.",
+    "kinder": "Machen die Bewegungen und zählen die Schritte mit.",
+    "medien": [],
+    "kommentar": "Die Schritte verbinden Alter und Strecke noch einmal mit dem Körper und entlasten nach dem genauen Arbeiten."
+   },
+   {
+    "phase": "Forschen: Wo ist mein Band leer?",
+    "min": 15,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Placemat",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Lässt die Bänder einer Gruppe untereinander legen, Geburtsjahr an Geburtsjahr.\nImpuls: „Zählt grüne und gelbe Punkte in den ersten drei Feldern und in den letzten drei.“\nSammelt die Zahlen an der Tafel und fragt: „Warum ist das so? Wer könnte etwas über die leeren Jahre wissen?“\nLegt eine Zahnspange oder einen Babyschuh dazu: „Was verrät dieses Ding und was nicht?“",
+    "kinder": "Zählen und tragen die Zahlen in die Gruppentabelle ein.\nSchreiben zuerst jedes in sein Randfeld, warum der Anfang anders aussieht, dann einigen sie sich in der Mitte.\nAntworten: „An die Babyzeit erinnere ich mich nicht.“ „Oma, Papa oder ein Foto wissen es.“ „Der Schuh zeigt die Größe, aber nicht, wann ich gelaufen bin.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 A3-Blatt mit Placemat-Feldern"
+     },
+     {
+      "typ": "frei",
+      "name": "1 kleiner Schuh oder ein anderes Babyding"
+     }
+    ],
+    "kommentar": "Im Vergleich mehrerer Bänder wird aus der eigenen Lücke ein Muster, das nach einer Ursache verlangt."
+   },
+   {
+    "phase": "Meine Forscherfrage",
+    "min": 11,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Liest zwei Fragen vor: „Wie war ich als Baby?“ und „Wann habe ich mein erstes Wort gesagt und welches war es?“\nFragt: „Welche Antwort kannst du auf dein Band eintragen?“\nBittet: „Schreib eine Frage zu einem leeren oder gelben Jahr unten auf die Liste.“\nSagt: „Fragen darfst du, wen du willst. Niemand muss zu Hause etwas erzählen.“",
+    "kinder": "Entscheiden: Die zweite Frage bringt ein Ereignis mit Jahr.\nSchreiben ihre Frage.\nLesen sie dem Partnerkind vor. Dieses prüft: Kann man die Antwort einem Jahr zuordnen?",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Die Frage führt die Arbeit aus der Klasse hinaus und zeigt, dass Geschichte aus Nachfragen entsteht.",
+    "auftrag": [
+     "11 Minuten",
+     "Schreib eine Forscherfrage zu einem leeren Jahr.",
+     "Allein, dann Prüfung zu zweit",
+     "zwei Beispielfragen und Satzanfänge",
+     "Fertig, wenn die Frage nach einem Jahr führt.",
+     "Partnerkind prüft die Frage",
+     "Forscherfrage"
+    ]
+   },
+   {
+    "phase": "Reflexion: Was weiß ich sicher?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Spannt Tonis untere Leine noch einmal: „Was ist an dieser Leiste besser als an der oberen?“\nFragt: „Welcher Punkt auf deinem Band ist sicher, welcher nicht?“\nDaumenprobe: „Ich kann erklären, warum jedes Jahr gleich lang ist.“",
+    "kinder": "Antworten: „Man sieht, was lange her ist.“\nNennen je einen sicheren und einen unsicheren Punkt, wer möchte.\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tonis Leinenkarten"
+     }
+    ],
+    "kommentar": "Der Rückblick auf die zwei Leinen prüft den Kern an einem Beispiel, bei dem niemand Privates zeigen muss."
+   }
+  ],
+  "material": "je Kind 1 Papierstreifen von 120 cm (Kassenrolle oder aneinandergeklebt), Lineal, Bleistift, je 4 grüne und 4 gelbe Klebepunkte und einige Reservepunkte\n2 Leinen zu je 2 m, 8 Klammern, 2 Zentimetermaße, Klebestreifen\nfür die Basis 6 vorgezeichnete Bänder, für Erweiterte 2 Rollen Kassenpapier\n6 A3-Blätter für die Placemats, 1 Babyschuh\nReserve: je Gruppe 1 Bandmaß",
+  "notizen": "Plan B\n– Zeit knapp: Bänder für alle vorzeichnen, die Messzeit geht in die Forscherphase.\n– Geburtsjahr unbekannt: Toni-Band verwenden.\nErwartetes Ergebnis\n– Born 2018: 9 Felder, 90 cm bis 2026; born 2017: 10 Felder, 100 cm. Im jeweils laufenden Jahr ein Feld mehr, wenn später unterrichtet wird.\n– Die ersten drei Felder haben meist wenige und gelbe Punkte, die letzten mehr und grüne. Weicht eine Gruppe ab, wird gefragt, woher die frühen grünen Punkte stammen.\nSensibel\n– Pflege, Adoption, Flucht, Trennung oder ein verstorbener Mensch können berührt sein. Jedes Kind wählt, was auf das Band kommt, und darf für Toni arbeiten.\n– Bänder werden nur mit Einverständnis gezeigt.",
+  "sachanalyse": "Zeit als Strecke\n– Auf einem Zeitstrahl stehen die Ereignisse in ihrer Reihenfolge, links liegt die Vergangenheit, und alle Jahre sind gleich lang [[taenzer14 130]]\n– Beim eigenen Zeitstrahl steht am Anfang das Jahr der Geburt [[taenzer14 130]]\n– Räumliche Vorstellungen gelingen Kindern früher als zeitliche, deshalb hilft das Darstellen von Zeit als Strecke [[taenzer14 124]]\n– Nach Lebenskette und Zeitleiste mit Jahreszahlen folgt das Verlängern nach links in das Leben der Eltern und Großeltern [[taenzer14 125]]\nQuellen\n– Zu den Quellen über das eigene Leben gehören Fotos, Erzählungen, Urkunden und erste Schuhe [[lpslsa26 20]]\n– Über Vergangenes weiß man nur aus Spuren, das Bild hat Lücken und hängt vom Erzählenden ab [[taenzer14 124]]\nWas Kinder mitbringen\n– Große zeitliche Abstände erfassen Kinder bis zur 4. Klasse kaum, vieles ist schlicht „früher“ [[kuebler18 242]]\n– Kinder können vor dem Beherrschen von Uhr und Kalender über eigene Erinnerungen in Geschichte einsteigen [[taenzer14 114]]",
+  "lernvoraussetzungen": "Die Kinder messen mit dem Lineal in Zentimetern, lesen Jahreszahlen und schreiben kurze Sätze. Sie kennen ihr Alter, das Geburtsjahr wird vorab geklärt. Fragen an andere zu richten ist geübt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "mit dem Lineal 10 cm abmessen und mehrmals hintereinander abtragen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "vom Geburtsjahr in Einerschritten weiterzählen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "eine Frage mit Fragewort aufschreiben",
+     "kb": "methode",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Alles, was vor meiner Schulzeit war, ist gleich lange her.",
+     "b": [
+      "kuebler18",
+      "242"
+     ]
+    },
+    {
+     "t": "Was mir erzählt wurde, weiß ich genauso sicher wie das, woran ich mich erinnere."
+    },
+    {
+     "t": "Ein leeres Feld heißt, dass in dem Jahr nichts passiert ist."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Vorgezeichnete Bänder und Bildkarten für Kinder mit Messschwierigkeiten",
+     "art": "diff"
+    },
+    {
+     "t": "Verlängerung und Unsicherheitszeichen für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Satzanfänge für die Begründung und die Frage",
+     "art": "sprache"
+    },
+    {
+     "t": "Geburtsjahre vorher erfragen, freiwillige Teilnahme an allem Persönlichen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann mit dem Lineal auf dem Papierband auf den Zentimeter genau für jedes Lebensjahr ein 10 cm langes Jahresfeld zeichnen.",
+   "Der Schüler kann mit Hilfe der Forscherliste richtig Ereignisse aus dem eigenen Leben oder dem Leben von Toni mit ihrer Quelle in die Zeitleiste einordnen.",
+   "Der Schüler kann an den grünen und gelben Punkten nachvollziehbar zu den leeren und gelben Jahren am Anfang begründen, warum man für sie andere Menschen oder Dinge braucht.",
+   "Der Schüler kann zu einem leeren Jahr höflich und genau eine Forscherfrage an eine vertraute Person formulieren."
+  ],
+  "vorher": [
+   {
+    "t": "Geburtsjahre der Kinder aus den Schulunterlagen notieren und die Eltern kurz über das Thema informieren",
+    "tage": 7
+   },
+   {
+    "t": "Kassenpapier in 120 cm lange Streifen schneiden, 6 davon mit Strichen im Abstand von 10 cm vorzeichnen",
+    "tage": 2
+   },
+   {
+    "t": "Karten drucken und schneiden, Forscherliste kopieren",
+    "tage": 1
+   },
+   {
+    "t": "Zwei Leinen an der Tafel spannen und Tonis Karten bereitlegen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Tonis Leinenkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "Toni ist geboren\n2018",
+      "r": "",
+      "bild": "malen"
+     },
+     {
+      "v": "Toni läuft\n2019",
+      "r": "",
+      "bild": "malen"
+     },
+     {
+      "v": "Toni kommt in die Schule\n2024",
+      "r": "",
+      "bild": "malen"
+     },
+     {
+      "v": "Toni schafft das Seepferdchen\n2025",
+      "r": "",
+      "bild": "malen"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Quellenkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 3,
+    "liste": [
+     {
+      "v": "Ich erinnere mich selbst\ngrüner Punkt",
+      "r": "",
+      "bild": "zeichen:schauen"
+     },
+     {
+      "v": "Jemand hat es erzählt\ngelber Punkt",
+      "r": "",
+      "bild": "zeichen:hoeren"
+     },
+     {
+      "v": "Foto, Urkunde oder Ding\ngelber Punkt",
+      "r": "",
+      "bild": "zeichen:lupe"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Tonis Ereignisse und Basiskarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "basis",
+    "saetze": 3,
+    "liste": [
+     {
+      "v": "geboren",
+      "r": "",
+      "bild": "malen"
+     },
+     {
+      "v": "laufen gelernt",
+      "r": "",
+      "bild": "malen"
+     },
+     {
+      "v": "Kindergarten",
+      "r": "",
+      "bild": "malen"
+     },
+     {
+      "v": "Schule",
+      "r": "",
+      "bild": "malen"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Toni erzählen",
+    "art": "text",
+    "text": "Toni ist ein erfundenes Kind.\nToni ist 2018 geboren.\nMit einem Jahr lief Toni die ersten Schritte. Das hat der Opa erzählt.\nAn den ersten Schultag 2024 erinnert sich Toni selbst.\n2025 schaffte Toni das Seepferdchen. Davon gibt es ein Abzeichen.\nBis heute sind es neun Jahresfelder, wenn wir im Jahr 2026 sind."
+   },
+   {
+    "id": "k5",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Mein Leben als Strecke\n1 Jahr = 10 cm\nIns erste Feld kommt das Geburtsjahr.\n\nGrün: Ich erinnere mich selbst.\nGelb: erzählt, Foto, Urkunde, Ding.\n\nGruppentabelle: zwei Spalten „erste 3 Jahre“ und „letzte 3 Jahre“, zwei Zeilen „grün“ und „gelb“."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Wie viele Schritte sind 80 Jahre?",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "im Schulhaus",
+   "methoden": [
+    "Erkunden"
+   ],
+   "tz": [
+    1
+   ],
+   "lehrer": "Stellt die Frage: „Ein Mensch wird 80 Jahre alt. Wie lang wäre sein Band?“ Lässt erst schätzen, dann rechnen und mit dem Bandmaß auf dem Flur abmessen.",
+   "kinder": "Schätzen, rechnen 80 mal 10 cm gleich 800 cm gleich 8 m, messen die Strecke und vergleichen sie mit dem eigenen Band.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Gruppe 1 Bandmaß"
+    }
+   ],
+   "kommentar": "Die lange Strecke gibt dem Abstand zwischen dem eigenen Leben und dem eines alten Menschen eine Länge. Lohnt sich, wenn die Forscherfragen früh stehen."
+  },
+  "dida": {
+   "gegenwart": "Die Kinder sind acht oder neun und sagen „als ich klein war“, ohne zwischen zwei und sechs Jahren zu unterscheiden. Sie hören Geschichten über sich, die sie für eigene Erinnerungen halten, etwa zum ersten Zahn oder zum ersten Wort.",
+   "zukunft": "Das maßstäbliche Band ist der Vorläufer jeder historischen Zeitleiste in Klasse 3 und 4 und in der weiterführenden Schule. Auch die Frage nach der Quelle kehrt bei jeder Beschäftigung mit Vergangenem wieder.",
+   "struktur": "Zwei Ordnungen greifen ineinander: die Zeit läuft gleichmäßig, das Wissen über sie ist ungleich verteilt. Jedes Jahr bekommt 10 cm, doch die Punkte häufen sich rechts. Zwischen beidem steht die Quelle, die sagt, woher ein Eintrag stammt.",
+   "exemplar": "Das eigene Leben ist der kleinste Fall von Geschichte: ein Zeitraum, Ereignisse darin, Zeugen und Dinge, die berichten, und Lücken. Was hier an neun Jahren geübt wird, gilt ebenso für den Ort oder das Leben der Großeltern.",
+   "zugang": "Zwei Leinen mit denselben Karten zeigen den Unterschied zwischen Reihenfolge und Abstand auf einen Blick. Danach messen die Kinder ihre eigene Strecke, sodass die Zeit etwas wird, das man abtragen, sehen und abschreiten kann.",
+   "bildung": "Die Kinder erfahren, dass sie eine Geschichte haben, die sie nur zum Teil selbst kennen, und dass andere Menschen und Dinge mitreden. Bildungsziel ist, nachzufragen und zwischen Erinnern und Gehörtem ehrlich zu unterscheiden.",
+   "reduktion": "Ein Feld steht für ein Kalenderjahr, Monate und genaue Geburtstage bleiben weg. Quellen werden nur in zwei Punktfarben getrennt: selbst erinnert oder von außen. Dass auch Erinnerungen täuschen können, wird angesprochen, aber nicht systematisch geprüft.",
+   "lernaufgabe": "„Baue dein Leben als Strecke, setze Ereignisse in die richtigen Jahre und zeige, woher du es weißt. Wo ist dein Band leer, und wen kannst du fragen?“ Die Aufgabe endet nicht beim Eintragen, weil die Lücke selbst zur nächsten Frage führt.",
+   "methodik": "Erst messen, dann füllen: Das Band hat seine Jahre, bevor ein Ereignis darauf liegt, sodass sich kein Abstand nach der Wichtigkeit richtet. Die Forscherliste entkoppelt das Sammeln vom Einordnen. Die Gruppe vergleicht erst nach der Einzelarbeit, damit jedes Kind eigene Zahlen mitbringt.",
+   "diff": "Alle arbeiten an einem Band, unterscheiden Quellen und schreiben eine Frage. Basis: vorgezeichnete Felder, vier Bildkarten, kürzere Liste. Erweitert: Verlängerung nach links mit geschätzter und gemessener Länge, Fragezeichen für unsichere Quellen. Die Lehrkraft entscheidet nach den ersten drei Feldern beim Messen.",
+   "schwierig": "Das Lineal wird nicht bündig angelegt: am Vorführband zeigen und zwei Felder nachmessen lassen. Ein Kind kennt kein Jahr zu einem Ereignis: Alter schätzen und ein Fragezeichen setzen. Ein Kind will nichts Privates eintragen: Es arbeitet mit Toni, ohne Begründung.",
+   "momente": "Beim Messen: Legt das Kind Feld an Feld ohne Lücke? Beim Eintragen: Rechnet es vom Geburtsjahr aus oder rät es? In der Gruppe: Unterscheidet es „nichts passiert“ von „nichts gewusst“? Bei der Frage: Zielt sie auf etwas, das in ein Jahresfeld passt?"
+  }
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Forscherliste",
+   "s": {
+    "titel": "Forscherliste: Mein Leben",
+    "klasse": "3",
+    "lin": "4",
+    "groesse": 13
+   },
+   "bs": [
+    {
+     "typ": "aufgabe",
+     "anw": "Sammle Ereignisse. Schreibe in die letzte Spalte: ich selbst, erzählt, Foto oder Ding.",
+     "z": 0,
+     "loesung": "Beispiel Toni: 2019 laufen gelernt, erzählt. 2024 Schulanfang, ich selbst."
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Nr.",
+       "Was ist passiert?",
+       "Jahr",
+       "Woher weiß ich das?"
+      ],
+      [
+       "1",
+       "Ich bin geboren.",
+       "",
+       ""
+      ],
+      [
+       "2",
+       "",
+       "",
+       ""
+      ],
+      [
+       "3",
+       "",
+       "",
+       ""
+      ],
+      [
+       "4",
+       "",
+       "",
+       ""
+      ],
+      [
+       "5",
+       "",
+       "",
+       ""
+      ],
+      [
+       "6",
+       "",
+       "",
+       ""
+      ],
+      [
+       "7",
+       "",
+       "",
+       ""
+      ],
+      [
+       "8",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 9,
+     "sp": 4,
+     "kopfSp": false,
+     "breiten": "inhalt"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Meine Forscherfrage zu einem leeren Jahr:",
+     "z": 2,
+     "lin": "4",
+     "loesung": "Beispiel: Wann habe ich mein erstes Wort gesagt, und welches war es?"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Für Profis: Tonis Mutter ist 1990 geboren. Wie viele Jahresfelder braucht ihr Band bis 2026, und wie lang ist es?",
+     "niveau": 2,
+     "z": 2,
+     "lin": "4",
+     "loesung": "Von 1990 bis 2026 sind es 37 Felder. 37 mal 10 cm sind 370 cm, also 3 m 70 cm."
+    }
+   ]
+  }
+ ]
+}

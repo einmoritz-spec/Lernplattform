@@ -1,0 +1,606 @@
+{
+ "thema": "sachunterricht/teich-see",
+ "titel": "Zimmer frei im Teich: Wer zieht nach oben, wer auf den Grund?",
+ "kurz": "Die Kinder lesen Steckbriefe, schreiben Suchanzeigen und vermieten im Maklerbüro die fünf Stockwerke eines Teich-Wandbildes an acht Tiere.",
+ "klasse": "2",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Tiere eines Teiches nach ihren Aufenthaltsorten unterscheiden und ihren Platz begründen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-4",
+    "t": "ein Gewässer als Lebensraum erkunden,"
+   }
+  },
+  "kinderziel": "Heute finde ich für Teichtiere das richtige Zuhause und sage, warum es passt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit dem Steckbrief",
+     "mass": "sinnrichtig",
+     "inhalt": "eine Suchanzeige für das eigene Tier",
+     "op": "schreiben"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Ergänzen der Satzanfänge mit Wörtern vom Steckbrief",
+     "erw": "mit einem eigenen zusätzlichen Satz zum Körper oder Futter"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "im Maklerbüro",
+     "mass": "passend zum Steckbrief",
+     "inhalt": "dem Tier ein Stockwerk im Teich",
+     "op": "zuweisen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den fünf Stockwerkbildern, auf die gezeigt wird",
+     "erw": "mit der Frage nach dem Grund und einem Grund gegen ein anderes Stockwerk"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "vor der Klasse",
+     "mass": "in zwei Sätzen",
+     "inhalt": "den Einzug des eigenen Tieres ins Teichhaus",
+     "op": "begründen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Ich wohne …, weil …“",
+     "erw": "mit zwei Gründen oder einem Vergleich zu einem Nachbarn"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am fertigen Wandbild",
+     "mass": "an einem Beispiel",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "was den Tieren fehlt, wenn das Ufer zugeschüttet wird"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Zeigen auf ein betroffenes Tier und einem Satz",
+     "erw": "mit zwei Tieren und der Folge für eines, das sie frisst"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Wohnung gesucht!",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vorlesen",
+     "Brainstorming"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Hängt ein großes blaues Papier mit dem Teich im Querschnitt an die Tafel, noch ohne Schilder.\nLiest die erste Anfrage (k4): „Ich laufe gern auf dem Wasser. Wo kann ich wohnen?“\nFragt: „Wer weiß ein Tier? Wo wäre sein Platz?“\nSammelt Tiere und Plätze an der Seite.\nErklärt: „Der Teich ist wie ein Haus mit fünf Stockwerken. Heute vermieten wir es.“",
+    "kinder": "Raten: „Der Wasserläufer!“, „Oben!“.\nNennen Tiere aus eigener Erfahrung: Frosch, Fisch, Ente, Schnecke.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Anfragen"
+     },
+     {
+      "typ": "frei",
+      "name": "blaues Plakat mit Teichquerschnitt (etwa 150 x 100 cm)"
+     }
+    ],
+    "kommentar": "Die Anfrage eines Tieres ohne Wohnung macht neugierig. Das Haus gibt den Kindern ein Bild, in dem sie Orte ordnen können."
+   },
+   {
+    "phase": "Die fünf Stockwerke",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Heftet die fünf Stockwerkschilder ans Plakat: von oben nach unten auf dem Wasser, dicht darunter, mitten im Wasser, am Grund und am Ufer an der Seite.\nZeigt an der Glasschale: „Oben ist die Wasserhaut. Unten ist der Boden.“\nMacht mit den Kindern Zeigebewegungen zu jedem Stockwerk.",
+    "kinder": "Zeigen mit dem Arm nach oben, in die Mitte, nach unten und zur Seite und sprechen die Wörter mit.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Stockwerkschilder"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Glasschale mit Wasser und etwas Sand"
+     }
+    ],
+    "kommentar": "Die Ortswörter werden mit dem Körper geübt, bevor die Kinder sie beim Lesen und Schreiben brauchen."
+   },
+   {
+    "phase": "Steckbrief lesen, Anzeige schreiben",
+    "min": 18,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Textarbeit",
+     "Schreiben"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Bildet zwölf Paare: acht Tierpaare und vier Maklerpaare.\nGibt jedem Tierpaar einen Steckbrief (k2) und den Anzeigenzettel: „Ich bin … Ich brauche … Ich wohne …“\nDie Maklerpaare bekommen die Schilder und die Fragekarte (k3) und üben: „Was brauchst du? Warum gerade dort?“\nHilft beim Lesen, liest bei Bedarf leise vor.",
+    "kinder": "Tierpaare lesen abwechselnd, markieren den Hinweis auf den Wohnort, überlegen das Stockwerk und schreiben die Anzeige.\nMaklerpaare sortieren die Schilder und üben die Fragen an einem Stofftier.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tiersteckbriefe"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Fragekarten"
+     },
+     {
+      "typ": "frei",
+      "name": "12 Anzeigenzettel mit drei Satzanfängen"
+     }
+    ],
+    "kommentar": "Der Steckbrief liefert das Wissen, die Anzeige zwingt zum eigenen Formulieren. Maklerkinder lernen die Stockwerke, um sie prüfen zu können.",
+    "auftrag": [
+     "18 Minuten",
+     "Lest euren Steckbrief und schreibt eine Suchanzeige.",
+     "Zu zweit: ein Tier oder ein Maklerbüro",
+     "Satzanfänge, Lehrkraft liest vor",
+     "Fertig, wenn alle Satzanfänge ergänzt sind.",
+     "Lest eure Anzeige einander vor",
+     "Wohnung für euer Tier"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Steckbrief mit Bild: liest mit dem Finger und ergänzt je ein Wort vom Steckbrief."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Maklerpaare überlegen zu jedem Tier, welches Stockwerk nicht passen würde, und warum."
+     }
+    ]
+   },
+   {
+    "phase": "Kurz bewegen",
+    "min": 4,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [],
+    "lehrer": "Ruft: „Wasserläufer!“ (leise auf Zehenspitzen), „Schnecke!“ (ganz langsam), „Fisch!“ (Arme schwimmen), „Frosch!“ (Hocke und kleiner Sprung).",
+    "kinder": "Bewegen sich wie die Tiere und setzen sich beim letzten Ruf.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "freier Platz"
+     }
+    ],
+    "kommentar": "Die Bewegungen erinnern an die Lebensweise und bereiten das Vorstellen vor."
+   },
+   {
+    "phase": "Im Maklerbüro",
+    "min": 16,
+    "soz": [
+     "ga"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Rollenspiel",
+     "Partnerinterview"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Stellt vier Maklertische auf. Jedes Maklerpaar bekommt zwei Tierpaare.\nSagt: „Der Makler fragt, das Tier antwortet. Erst dann gibt es den Mietschein.“\nGeht herum und fragt: „Warum passt das Stockwerk? Was bräuchte das Tier oben?“\nAchtet darauf, dass Tiere nicht nur raten, sondern auf den Steckbrief zeigen.",
+    "kinder": "Tierpaare lesen ihre Anzeige vor und beantworten Fragen.\nMaklerpaare zeigen ein Stockwerkbild, fragen nach und füllen den Mietschein aus: „Name, Stockwerk“.\nDas zweite Tierpaar wartet daneben und übt seinen Satz.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Stockwerkschilder"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Fragekarten"
+     },
+     {
+      "typ": "frei",
+      "name": "8 Mietscheine (Zettel mit Name und Stockwerk)"
+     }
+    ],
+    "kommentar": "Im Gespräch muss das Tier sein Zuhause begründen. So wird aus dem Ablesen eine Erklärung.",
+    "auftrag": [
+     "16 Minuten",
+     "Klärt, welches Stockwerk zu eurem Tier passt.",
+     "Ein Maklerpaar mit zwei Tierpaaren",
+     "Fragekarte, Steckbrief",
+     "Fertig, wenn jedes Tier einen Mietschein hat.",
+     "Der Makler liest den Mietschein vor",
+     "Mietschein"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Antwortet mit dem Steckbrief in der Hand und zeigt auf das passende Schild."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Der Makler fragt nach dem Grund und nennt ein Stockwerk, das nicht passt."
+     }
+    ]
+   },
+   {
+    "phase": "Einzug ins Teichhaus",
+    "min": 16,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Ruft die Tierpaare von oben nach unten auf.\nBittet: „Sagt zwei Sätze: Ich bin … Ich wohne …, weil …“\nHeftet Bild und Mietschein in das passende Stockwerk.\nFragt die Makler: „War der Einzug leicht oder gab es Streit?“",
+    "kinder": "Jedes Tierpaar stellt sich vor, begründet und pinnt sein Bild an das Plakat.\nDie Zuhörenden zeigen mit dem Daumen, ob das Stockwerk passt.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Bilder der 8 Tiere aus den Steckbriefen, Mietscheine, Magnete"
+     }
+    ],
+    "kommentar": "Das gemeinsame Haus sammelt das Wissen aller Paare und lässt die Verteilung im Teich auf einen Blick sehen."
+   },
+   {
+    "phase": "Hausbesichtigung: Wer wohnt neben wem?",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Zeigt auf das Haus: „Wer ist Nachbar? Wer frisst wen?“\nDeckt mit einem braunen Tuch das Ufer zu: „Hier wird Erde aufgeschüttet. Was passiert?“\nLässt zuerst zu zweit reden, dann sammelt.\nHakt nach: „Wenn der Frosch nicht mehr laichen kann, wen trifft das noch?“",
+    "kinder": "Nennen Nachbarn, etwa Rückenschwimmer unter dem Wasserläufer.\nVermuten: „Der Frosch findet kein Ufer“, „Pflanzen fehlen“, „Er legt keine Eier“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 braunes Tuch"
+     }
+    ],
+    "kommentar": "Die Störung zeigt, dass die Stockwerke mehr sind als Orte: Verschwindet ein Platz, fehlt ein Zuhause."
+   },
+   {
+    "phase": "Reflexion: Vermietet?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Smileys"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Fragt: „Welches Stockwerk war für euch neu?“\nFragt: „Warum passt nicht jedes Tier überall hin?“\nLässt jedes Kind mit dem Smiley zeigen: „Ich kann sagen, wo mein Tier wohnt.“",
+    "kinder": "Nennen ein neues Stockwerk oder Tier.\nSagen: „Der Wasserläufer läuft oben, die Muschel steckt unten.“\nHeben den Smiley.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Kind 3 Smileykarten (lachend, neutral, traurig)"
+     }
+    ],
+    "kommentar": "Die zweite Frage führt den Gedanken weiter, dass jedes Tier besondere Bedingungen braucht."
+   }
+  ],
+  "material": "Plakat: 1 blaues Papier etwa 150 x 100 cm mit Teichquerschnitt, 1 braunes Tuch, Magnete\nJe Tierpaar: 1 Steckbrief, 1 Anzeigenzettel mit drei Satzanfängen (Ich bin …, Ich brauche …, Ich wohne …), Stift\nLehrkraft: 1 Glasschale mit Wasser und Sand, 1 Stofftier, 8 Mietscheine, 8 Tierbilder zum Anheften\nJe Kind: 3 Smileykarten",
+  "notizen": "Plan B\n– Weniger Kinder: nur drei Maklerbüros, ein Maklerpaar betreut drei Tierpaare.\n– Zeit knapp: Hausbesichtigung nur mit der Uferfrage.\nErwartete Ergebnisse\n– Oben: Wasserläufer. Darunter: Rückenschwimmer. Mitten: Rotauge, Wasserfloh. Grund: Schnecke, Muschel, Libellenlarve. Ufer: Frosch.\n– Die Schnecke kriecht auch an Pflanzen, eine begründete andere Antwort gilt.\nSicherheit\n– Nur Bilder und Steckbriefe, keine Tiere im Klassenraum. Die Glasschale steht fest auf dem Tisch.",
+  "sachanalyse": "Wo im Teich Tiere leben\n– An der Wasseroberfläche leben Tiere und Pflanzen, die die Oberflächenspannung nutzen; Wasserläufer laufen darauf [[tpw 15]]\n– Rückenschwimmer halten sich gern direkt unter der Oberfläche auf [[tpw 15]]\n– Im freien Wasser schwimmen Fische und schweben kleine Lebewesen wie Wasserflöhe [[tpw 14–15]]\n– Am Gewässerboden leben besonders viele Tiere, etwa Libellenlarven, Muscheln und Schnecken [[tpw 15]]\n– In der Uferregion leben die meisten Pflanzen und Tiere [[gwf 72–73]]\n– Grasfrösche laichen gern in Tümpeln, Weihern und Teichen [[tpw 16]]\nFressen und gefressen werden\n– Rotauge und Brachse fressen Zooplankton, Würmer und Insektenlarven und werden selbst von Hecht, Zander, Wels und Fischadler gefressen [[gwf 83]]\nWeiher und Teiche\n– In flachen Gewässern dringt das Sonnenlicht bis zum Boden, deshalb wachsen Pflanzen dort oft üppig [[tpw 17]]",
+  "lernvoraussetzungen": "Die Kinder kennen Teich und einige Tiere am Wasser. Sie lesen kurze Sätze, schreiben einfache Sätze mit Satzanfang und arbeiten zu zweit.",
+  "lv": {
+   "vw": [
+    {
+     "t": "kurze Sätze lesen oder beim Vorlesen folgen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "Ortswörter wie oben, unten und am Rand verstehen",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "zu zweit abwechselnd sprechen",
+     "kb": "selbst",
+     "tz": [
+      2,
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Alle Wassertiere schwimmen überall im Wasser."
+    },
+    {
+     "t": "Der Frosch wohnt immer im Wasser."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Steckbrief mit Bild und Satzanfang, Lesehilfe durch die Lehrkraft",
+     "art": "diff"
+    },
+    {
+     "t": "Maklerbüro mit Gegenfrage für leistungsstarke Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Ortswörter mit Gesten und am Plakat verankern",
+     "art": "sprache"
+    },
+    {
+     "t": "Tierpaare und Maklerpaare vorher festlegen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann mit dem Steckbrief sinnrichtig eine Suchanzeige für das eigene Tier schreiben.",
+   "Der Schüler kann im Maklerbüro passend zum Steckbrief dem Tier ein Stockwerk im Teich zuweisen.",
+   "Der Schüler kann vor der Klasse in zwei Sätzen den Einzug des eigenen Tieres ins Teichhaus begründen.",
+   "Der Schüler kann am fertigen Wandbild an einem Beispiel erklären, was den Tieren fehlt, wenn das Ufer zugeschüttet wird."
+  ],
+  "vorher": [
+   {
+    "t": "Stockwerkschilder, Steckbriefe und Fragekarten drucken und schneiden",
+    "tage": 2
+   },
+   {
+    "t": "Teich-Wandbild malen und 8 Tierbilder zum Anheften ausschneiden",
+    "tage": 1
+   },
+   {
+    "t": "Anzeigenzettel und Mietscheine kopieren",
+    "tage": 1
+   },
+   {
+    "t": "Vier Maklertische aufstellen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Stockwerkschilder",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "1. Auf dem Wasser",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M6 28 q11 -8 22 0 t22 0 t22 0 t22 0'/><path d='M6 28 V70 C6 86 20 88 40 88 H66 C86 88 94 70 94 28'/><circle cx='50' cy='17' r='8' fill='black'/></svg>"
+     },
+     {
+      "v": "2. Dicht darunter",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M6 28 q11 -8 22 0 t22 0 t22 0 t22 0'/><path d='M6 28 V70 C6 86 20 88 40 88 H66 C86 88 94 70 94 28'/><circle cx='50' cy='39' r='8' fill='black'/></svg>"
+     },
+     {
+      "v": "3. Mitten im Wasser",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M6 28 q11 -8 22 0 t22 0 t22 0 t22 0'/><path d='M6 28 V70 C6 86 20 88 40 88 H66 C86 88 94 70 94 28'/><circle cx='50' cy='56' r='8' fill='black'/></svg>"
+     },
+     {
+      "v": "4. Am Grund",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M6 28 q11 -8 22 0 t22 0 t22 0 t22 0'/><path d='M6 28 V70 C6 86 20 88 40 88 H66 C86 88 94 70 94 28'/><circle cx='50' cy='77' r='8' fill='black'/></svg>"
+     },
+     {
+      "v": "5. Am Ufer",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M6 28 q11 -8 22 0 t22 0 t22 0 t22 0'/><path d='M6 28 V70 C6 86 20 88 40 88 H66 C86 88 94 70 94 28'/><circle cx='90' cy='16' r='8' fill='black'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Tiersteckbriefe",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Ich bin der Wasserläufer. Meine Beine sind lang und dünn. Die Wasserhaut trägt mich. Ich gehe nicht unter.",
+      "r": "",
+      "bild": "bilder/sachunterricht/gewaesser/wasserlaeufer.webp"
+     },
+     {
+      "v": "Ich bin der Rückenschwimmer. Mein Bauch zeigt nach oben. Ich hänge mich von unten an die Wasserhaut.",
+      "r": "",
+      "bild": "bilder/sachunterricht/gewaesser/rueckenschwimmer.webp"
+     },
+     {
+      "v": "Ich bin das Rotauge, ein Fisch. Ich atme mit Kiemen. Ich schwimme weite Strecken durch das freie Wasser.",
+      "r": "",
+      "bild": "bilder/sachunterricht/gewaesser/rotauge.webp"
+     },
+     {
+      "v": "Ich bin der Wasserfloh. Ich bin winzig. Ich schwebe frei im Wasser. Fische fressen mich.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M54 18 C76 22 80 58 64 74 C54 84 38 78 36 62 C32 40 38 18 54 18Z'/><circle cx='46' cy='34' r='6'/><path d='M38 26 C24 20 16 10 14 4 M38 26 C24 30 14 28 6 24 M60 76 l8 18 M46 56 l-14 8 M48 64 l-12 12'/></svg>"
+     },
+     {
+      "v": "Ich bin die Posthornschnecke. Ich krieche langsam auf meinem Fuß. Dafür brauche ich festen Boden. Mein Haus kommt mit.",
+      "r": "",
+      "bild": "bilder/sachunterricht/tpw/wirbellose/posthornschnecke.webp"
+     },
+     {
+      "v": "Ich bin die Teichmuschel. Ich habe zwei Schalen. Ich schiebe mich in den weichen Schlamm.",
+      "r": "",
+      "bild": "bilder/sachunterricht/tpw/wirbellose/gemeine-teichmuschel.webp"
+     },
+     {
+      "v": "Ich bin der Grasfrosch. Ich atme an der Luft und sitze gern zwischen Pflanzen. Meine Eier lege ich ins flache Wasser.",
+      "r": "",
+      "bild": "bilder/sachunterricht/tpw/amphibien/grasfrosch.webp"
+     },
+     {
+      "v": "Ich bin die Larve einer Libelle. Ich lauere unten zwischen Schlamm und Pflanzen. Später fliege ich davon.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M40 26 C40 16 60 16 60 26 L58 40 C68 48 66 72 50 90 C34 72 32 48 42 40 Z'/><circle cx='42' cy='22' r='5'/><circle cx='58' cy='22' r='5'/><path d='M40 40 L18 30 M38 52 L14 56 M40 64 L20 80 M60 40 L82 30 M62 52 L86 56 M60 64 L80 80 M44 58 h12 M44 70 h12'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Fragekarten für das Maklerbüro",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 4,
+    "liste": [
+     {
+      "v": "Wie heißt du? Zeig mir dein Bild.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Was brauchst du zum Leben?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Warum willst du dort wohnen?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Wo möchtest du nicht wohnen?",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Anfragen",
+    "art": "text",
+    "text": "Anfrage 1: Ich laufe gern auf dem Wasser. Wo kann ich wohnen?\nAnfrage 2: Ich habe zwei Schalen und bewege mich wenig. Wo stecke ich?\nAnfrage 3: Ich lege im Frühling meine Eier ins Wasser. Wo sitze ich danach?"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Wer bin ich im Teichhaus?",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    2
+   ],
+   "lehrer": "Sagt: „Ein Kind denkt an ein Tier. Das andere fragt nur: ‚Wohnst du oben? Wohnst du am Grund?‘“",
+   "kinder": "Raten das Tier durch Fragen nach dem Stockwerk und wechseln.",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k1",
+     "name": "Stockwerkschilder"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn das Maklerbüro schnell fertig ist. Die Kinder üben die Ortswörter und merken, dass das Stockwerk allein oft nicht reicht."
+  },
+  "dida": {
+   "exemplar": "Acht Tiere zeigen an einem Teich, dass Lebewesen in einem Gewässer nicht überall sind, sondern dort, wo sie leben können. Der Gedanke lässt sich auf Wiese, Hecke oder Wald übertragen: Jeder Ort bietet anderen Bewohnern etwas.",
+   "gegenwart": "Zweitklässler haben Enten, Frösche und Schnecken am Wasser gesehen oder in Büchern kennengelernt. Dass unter der Wasseroberfläche Stockwerke mit eigenen Bewohnern liegen, ist den meisten neu und wird im Sommer am Teich greifbar.",
+   "zukunft": "Aus den Stockwerken werden später Zonen des Sees, Nahrungsketten und der Gedanke, dass Eingriffe Folgen haben. Wer heute ein Tier mit seinem Ort verbindet, kann später Gefahren für Lebensräume benennen.",
+   "struktur": "Jedes Tier hat Merkmale (Beine, Schalen, Haus, Atmung), die zu seinem Ort passen, und braucht dort Futter und Schutz. Orte hängen zusammen: Wird das Ufer zerstört, trifft es auch Tiere, die nur zeitweise dort sind. Das Haus macht diese Beziehung sichtbar.",
+   "zugang": "Die Wohnungssuche ist eine vertraute Szene. Die Kinder schlüpfen in ein Tier und reden für es. So wird aus einem Steckbrief eine Person mit Wünschen, ohne dass aus den Tieren Menschen gemacht werden sollen: Gefragt wird immer nach dem, was sie zum Leben brauchen.",
+   "reduktion": "Ausgewählt sind acht Tiere und fünf Stockwerke. Plankton, Pflanzengürtel und Wandern zwischen den Stockwerken bleiben weg. Rückenschwimmer und Frosch wechseln ihre Orte, hier zählt der typische Platz. Das sagt die Lehrkraft, wenn ein Kind nachfragt.",
+   "lernaufgabe": "„Schreibt eine Suchanzeige für euer Tier und überzeugt das Maklerbüro, welches Stockwerk es braucht.“ Der Steckbrief nennt das Stockwerk nicht. Die Kinder müssen aus Hinweisen darauf schließen, formulieren und begründen. Die Nachfragen der Makler zwingen sie, ihren Platz zu erklären.",
+   "bildung": "Die Kinder erfahren, dass jedes Tier eigene Bedingungen braucht und dass wir Menschen Lebensräume verändern können. Sie üben, für ein anderes Lebewesen zu sprechen und dessen Bedürfnisse ernst zu nehmen.",
+   "methodik": "Erst klären alle gemeinsam die Ortswörter, dann arbeiten die Paare mit je einem Tier. Das Maklerbüro ist ein kurzer Stationenbetrieb mit vier Tischen, damit niemand lange wartet. Ein Arbeitsblatt zum Ankreuzen wäre schneller, aber dabei spräche kein Kind über Gründe.",
+   "diff": "Alle lesen oder hören den Steckbrief, begründen den Platz und stellen ihn vor. Basis ergänzt ein Wort in den Satzanfängen und zeigt beim Schild. Erweitert führt das Maklerbüro und begründet bei einem Tier, warum ein anderes Stockwerk nicht passt. Die Lehrkraft teilt nach Lesesicherheit ein.",
+   "schwierig": "Kinder sortieren nach Größe statt nach Ort: auf die Frage „Was braucht es dort?“ zurückführen. Die Makler raten selbst: den Steckbrief gemeinsam lesen lassen. Beim Ufer denken Kinder nur an Frösche: fragen, was am Ufer wächst und wer sich dort versteckt.",
+   "momente": "Beim Lesen: Markiert das Paar einen Hinweis im Steckbrief und schließt daraus auf das Stockwerk? Im Maklerbüro: Nennt das Tier einen Grund oder nur den Ort? Beim Einzug: Sagt es den Weil-Satz selbst? Beim braunen Tuch: Nennt ein Kind eine Folge für ein zweites Tier?"
+  }
+ },
+ "blaetter": []
+}

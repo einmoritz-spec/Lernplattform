@@ -1,0 +1,607 @@
+{
+ "thema": "sachunterricht/strom",
+ "titel": "Finger weg, Föhn weg! Unsere Warnschilder gegen Stromunfälle",
+ "kurz": "Die Kinder benennen Stromgefahren, gestalten Warnschilder mit „Nie …, weil …“, testen sie und üben, im Notfall richtig Hilfe zu holen.",
+ "klasse": "2",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Gefahren durch elektrischen Strom im Alltag benennen und wissen, wie man sich schützt und Hilfe holt",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "selbst"
+   ],
+   "quelle": {
+    "id": "th26-s-11",
+    "t": "ausgewählte technische Geräte und digitale Anwendungen verantwortungsvoll, altersangemessen und reflektiert nutzen"
+   }
+  },
+  "kinderziel": "Heute weiß ich, wo Strom gefährlich ist und was ich im Notfall tue.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an fünf Gefahrenbildern",
+     "mass": "mit treffenden Wörtern",
+     "inhalt": "die Gefahr durch Strom",
+     "op": "benennen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf die Gefahrenstelle im Bild",
+     "erw": "und nennt für ein Bild, was man stattdessen tut"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "zu zweit auf der Schildvorlage",
+     "mass": "gut erkennbar",
+     "inhalt": "ein Warnschild mit einem „Nie …, weil …“-Satz",
+     "op": "gestalten"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit Vorlage, Bild und gesprochenem Satz",
+     "erw": "zur Gefahr Knopfzelle mit einer Begründung, warum auch leere gefährlich sind"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in der Rateprobe",
+     "mass": "ehrlich und freundlich",
+     "inhalt": "das Schild eines anderen Paares",
+     "op": "prüfen"
+    },
+    "th": [
+     "sozial",
+     "methode"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "durch Nennen der gesehenen Gefahr",
+     "erw": "und schlägt eine Verbesserung am Bild vor"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "im Rollenspiel zu dritt",
+     "mass": "ruhig",
+     "inhalt": "die Schritte bei einem Stromunfall in richtiger Reihenfolge",
+     "op": "ausführen"
+    },
+    "th": [
+     "selbst",
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den drei Bildkarten als Spickzettel",
+     "erw": "und spricht den Notruf mit allen Angaben"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Fünf Bilder, eine Gefahr",
+    "min": 12,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Brainstorming",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Hängt die fünf Gefahrenbilder an die Tafel und schweigt kurz.\nFragt: „Was passiert gleich? Wo ist es gefährlich?“\nErklärt: „Strom aus der Steckdose und aus Leitungen kann töten.“ und schreibt den Satz an.\nBittet: „Erzählt keine Erlebnisse, wenn ihr nicht wollt. Wir schauen auf die Bilder.“",
+    "kinder": "Zeigen und benennen: „Der Föhn ist beim Wasser“, „Der Drachen fliegt an der Leitung“, „Das Kabel ist kaputt“, „Die Gabel steckt fast drin“, „Das Häuschen hat ein Warnschild“.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Gefahrenbilder"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die Bilder bieten Situationen, ohne dass ein Kind Privates erzählen muss. Die Gefahr wird zuerst gesehen, dann benannt."
+   },
+   {
+    "phase": "Warum ist das gefährlich?",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Gibt jeder Gruppe ein Gefahrenbild.\nFragt: „Was ist gefährlich? Was tun wir stattdessen?“\nHilft mit den Sätzen aus der Lehrernotiz und sammelt je Gruppe ein „Nie …, weil …“ an der Tafel.",
+    "kinder": "Sprechen erst zu zweit, dann in der Gruppe.\nSagen zum Beispiel: „Nie den Föhn an die Badewanne, weil Wasser und Strom gefährlich sind.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Gefahrenbilder"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Lehrkraftnotiz zu den Gefahren"
+     }
+    ],
+    "kommentar": "Die Begründung wird einmal gemeinsam gebildet. Sie ist das Muster, das auf den Schildern wiederkehrt."
+   },
+   {
+    "phase": "Zeichen, die sofort sprechen",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Zeigt das Warndreieck mit Blitz und den roten Verbotskreis.\nFragt: „Was versteht man, ohne zu lesen?“\nSammelt: Form, Farbe, ein einziges Bild.\nZeigt die zwei leeren Vorlagen: „Gelbes Dreieck warnt. Roter Kreis mit Strich verbietet.“",
+    "kinder": "Beschreiben: „Gelb ist auffällig“, „Der Strich heißt nein“, „Nur ein Bild“.\nWählen in Gedanken: Warnen oder verbieten?",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Zeichenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die Kinder lernen Gestaltungsregeln an echten Zeichen und wenden sie danach an, statt nur ein Bild auszumalen."
+   },
+   {
+    "phase": "Bewegungspause: Stopp oder los",
+    "min": 4,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Bewegungspause",
+     "Lernspiel"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Ruft Sätze, die Kinder zeigen Stopp oder Daumen hoch: „Föhn neben der vollen Badewanne“, „Mit trockenen Händen das Licht anschalten“, „Am kaputten Kabel ziehen“, „Drachen auf der freien Wiese ohne Leitung“.",
+    "kinder": "Stehen, klatschen bei sicher, strecken die Hand zum Stopp bei Gefahr.",
+    "medien": [],
+    "kommentar": "Schnelle Entscheidungen festigen das Unterscheiden und lockern vor der Gestaltungszeit."
+   },
+   {
+    "phase": "Schilderwerkstatt",
+    "min": 22,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Lernwerkstatt",
+     "Schreiben"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Verteilt jede der fünf Gefahren an zwei Paare, die zwei übrigen Paare bekommen die Knopfzelle. Gibt je eine Vorlage und einen Bogen A4 zum Aufkleben.\nSagt: „Ein großes Bild, keine Wörter im Schild. Den Satz schreibt ihr darunter.“\nHängt den Satzanfang an und geht herum: „Sieht man die Gefahr ohne Satz? Was braucht euer Bild noch?“\nNach 18 Minuten: Sätze prüfen lassen.",
+    "kinder": "Wählen Warnen oder Verbieten, malen groß in die Vorlage.\nKleben sie auf den Bogen und schreiben „Nie …, weil …“ darunter.\nWer fertig ist, malt dieselbe Gefahr als Erinnerungsbild für zu Hause.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Schildvorlagen"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar Filzstifte, 1 Bogen A4"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Lehrkraftnotiz zu den Gefahren"
+     }
+    ],
+    "kommentar": "Das Schild zwingt, die Gefahr auf ein Bild zu verdichten. Der Satz hält die Begründung fest.",
+    "auftrag": [
+     "22 Minuten",
+     "Gestaltet ein Warnschild mit Satz.",
+     "Zu zweit, abwechselnd malen und schreiben",
+     "Satzanfang „Nie …, weil …“, Beispielschild",
+     "Fertig, wenn Bild und Satz da sind",
+     "Selbst den Satz vorlesen",
+     "Schild"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Malt auf die Vorlage, spricht den Satz und schreibt nur „Nie“ und das wichtigste Wort, das die Lehrkraft vorschreibt."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Gestaltet ein Schild zur Gefahr Knopfzelle und erklärt, warum auch leere gefährlich sind."
+     }
+    ]
+   },
+   {
+    "phase": "Schilder-Probe",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Galeriegang",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Lässt alle Schilder aufhängen, der Satz wird nach hinten umgeknickt.\nJedes Paar geht zu drei Schildern und rät: „Welche Gefahr?“\nFragt am Ende: „Bei welchem Schild habt ihr sofort verstanden? Was half?“",
+    "kinder": "Raten, klappen den Satz hoch und prüfen.\nSagen freundlich: „Ich sah nur eine Gabel, vielleicht noch den Strich.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Klebestreifen, die Schilder"
+     }
+    ],
+    "kommentar": "Erst die Probe an fremden Augen zeigt, ob das Bild verständlich ist. Die Autoren erfahren den Wert einer klaren Zeichnung.",
+    "auftrag": [
+     "12 Minuten",
+     "Ratet die Gefahr auf drei Schildern.",
+     "Zu zweit im Uhrzeigersinn",
+     "Satz zum Aufklappen",
+     "Fertig, wenn drei Schilder geraten sind",
+     "Satz hochklappen",
+     "Galeriegang"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zeigt auf das Bild und nennt, was es sieht."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Sagt zu jedem Schild eine Verbesserung."
+     }
+    ]
+   },
+   {
+    "phase": "Notfall: Nicht anfassen, Hilfe holen",
+    "min": 10,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Rollenspiel",
+     "Vormachen"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Macht mit einem Kind vor: Ein Kind liegt still neben einem Kabel ohne Stecker, ein zweites bleibt auf Abstand und ruft.\nZeigt die drei Karten: „Nicht anfassen. Erwachsene rufen. 112.“\nErklärt: „Den Strom schaltet ein Erwachsener ab.“\nLässt zu dritt spielen und den Notruf mit Wo, Was, Wer, Wie viele sprechen.",
+    "kinder": "Spielen reihum: Finder, Erwachsener, verletzte Person.\nSagen: „Ich bin in der Schule. Ein Kind hat einen Stromunfall.“\nBleiben beim Liegenden auf Abstand.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Notfallkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Kabelstück ohne Stecker"
+     }
+    ],
+    "kommentar": "Das Handeln wird geübt, ohne Strom zu berühren. Die feste Reihenfolge hilft in Aufregung.",
+    "auftrag": [
+     "10 Minuten",
+     "Spielt den Notfall.",
+     "Zu dritt, Rollen wechseln",
+     "Drei Bildkarten",
+     "Fertig, wenn jedes Kind einmal gerufen hat",
+     "Ein Trio zeigt es vor",
+     "Rollenspiel"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Ruft die Erwachsenen und zeigt auf die Karte „nicht anfassen“."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Spricht den Notruf 112 und antwortet auf Rückfragen."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Was nehme ich mit?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Zeigt drei Schilder: „Was rätst du zu Hause?“\nFragt: „Und wenn etwas passiert: Was tust du zuerst?“\nBetont: „Nach jedem Stromunfall geht man zum Arzt, auch wenn nichts wehtut.“\nDaumenprobe zum Kinderziel und Versprechen: „Ich hole Hilfe und fasse nichts an.“",
+    "kinder": "Nennen je einen Rat: „Föhn weg vom Wasser.“\nSagen: „Nicht anfassen und jemanden rufen.“\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "die Schilder"
+     }
+    ],
+    "kommentar": "Die Kinder geben ihr Wissen in eigene Worte zurück. Der Hinweis auf den Arztbesuch ergänzt die Schritte."
+   }
+  ],
+  "material": "12 Sätze Filzstifte, je Paar (12 Paare) 1 Bogen A4 und Klebestreifen\n1 Kabelstück ohne Stecker für das Rollenspiel\nJe Gruppe: 1 Gefahrenbild, 1 Satz Notfallkarten je Dreiergruppe (8 Sätze)\nZeichenkarten, Schildvorlagen, Lehrkraftnotiz\nFür die Reserve: 12 Zettel",
+  "notizen": "Plan B\n– Zeit knapp: Probe nur mit zwei Schildern, Sätze vorlesen.\n– Ein Kind erzählt von einem Unfall: freundlich zuhören, nicht vertiefen, später allein ansprechen.\nErwartetes Ergebnis\n– Je Paar ein Schild mit einem Satz. Zum Beispiel: Nie am kaputten Kabel ziehen, weil man den Draht berühren kann.\nSicherheit\n– Keine Steckdosen, Geräte oder Batterien im Unterricht anfassen lassen. Das Kabelstück hat keinen Stecker.\n– Nur die Lehrkraft zeigt echte Zeichen am Haus.\nOrganisation\n– Schilder danach im Schulhaus oder zu Hause aufhängen.",
+  "sachanalyse": "Gefahren zu Hause\n– Feuchte Haut setzt dem Strom weniger Widerstand entgegen als trockene, darum Elektrogeräte nie mit nassen Händen anfassen [[dshweb]]\n– Geräte nie in die Nähe von Wasser bringen und keine mit beschädigtem Kabel oder Gehäuse benutzen [[dshweb]]\n– Nie etwas in die Steckdose stecken [[vdekind]]\nGefahren draußen\n– Zu Strommasten und Trafohäusern Abstand halten [[dshbro 5]]\n– Drachen nie in der Nähe von Ober- und Hochspannungsleitungen steigen lassen [[dbsich]]\n– An Bahn-Oberleitungen kann der Strom schon bei 1,5 Metern Abstand überspringen [[dbstrom]]\nWenn etwas passiert\n– Beim Stromunfall nicht selbst in den Stromkreis geraten, 112 rufen und den Strom unterbrechen [[drkstrom]] [[bioegstrom]]\n– Nach jedem Stromunfall ist ein Arztbesuch nötig [[dshbro 5]]\n– Verschluckte Knopfzellen können schwer verätzen, auch leere gehören außer Reichweite [[bfrknopf]]",
+  "lernvoraussetzungen": "Die Kinder kennen Steckdosen, Föhn und Kabel aus dem Alltag. Sie können kurze Sätze schreiben und zu zweit etwas malen. Regeln werden gern von Erwachsenen übernommen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Alltagsgegenstände auf Bildern benennen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "einen kurzen Satz mit Satzanfang schreiben",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "Rückmeldungen freundlich geben und annehmen",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Ein kaputtes Kabel ist nur dann gefährlich, wenn man es in die Steckdose steckt."
+    },
+    {
+     "t": "Wenn jemand einen Schlag bekommt, zieht man ihn schnell weg."
+    },
+    {
+     "t": "Leere Batterien sind ungefährlich."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Vorlage mit Zeichenform und vorgeschriebenem Stichwort",
+     "art": "diff"
+    },
+    {
+     "t": "Schild zur Knopfzelle mit Begründung für sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Satzanfang „Nie …, weil …“ sichtbar lassen",
+     "art": "sprache"
+    },
+    {
+     "t": "Belastende Erlebnisse auffangen, ohne nachzufragen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Gefahrenbilder, Zeichenkarten, Schildvorlagen und Notfallkarten drucken",
+    "tage": 2
+   },
+   {
+    "t": "Ein Kabelstück ohne Stecker bereitlegen und die Sätze der Lehrernotiz lesen",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Gefahrenbilder",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "Föhn an der Badewanne",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 140' width='200' height='140' fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M20 85 h100 v12 q0 25 -25 25 h-50 q-25 0 -25 -25z M20 85 v-30 h16'/><path d='M30 100 q10 -6 20 0 t20 0 t20 0 t18 0'/><path d='M135 30 h45 v24 h-45 l-12 -4 v-16z M160 54 l8 28 h14 l-6 -28 M175 80 q15 30 -5 45'/></svg>"
+     },
+     {
+      "v": "Drachen an der Leitung",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 140' width='200' height='140' fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M60 10 l30 30 l-30 38 l-30 -38z M60 10 v68 M30 40 h60 M60 78 q20 20 40 40'/><path d='M10 62 h185 M10 75 h185 M165 40 v95 M148 62 h34'/></svg>"
+     },
+     {
+      "v": "Kaputtes Kabel",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 140' width='200' height='140' fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M15 70 h60 M125 70 h35'/><path d='M75 70 l14 -10 M75 70 h18 M75 70 l14 10 M125 70 l-14 -10 M125 70 h-18 M125 70 l-14 10' stroke='%23c0392b'/><rect x='160' y='55' width='25' height='30' rx='5'/><path d='M185 63 h12 M185 77 h12'/><path d='M100 25 v18 M80 33 l10 14 M120 33 l-10 14'/></svg>"
+     },
+     {
+      "v": "Gabel an der Steckdose",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 140' width='200' height='140' fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='95' y='30' width='80' height='80' rx='10'/><circle cx='135' cy='70' r='28'/><circle cx='123' cy='70' r='4' fill='%23222'/><circle cx='147' cy='70' r='4' fill='%23222'/><path d='M10 70 h80 M90 70 h25 M90 62 h25 M90 78 h25 M90 62 v16'/></svg>"
+     },
+     {
+      "v": "Trafohäuschen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 140' width='200' height='140' fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M35 135 v-95 l65 -30 l65 30 v95z M80 135 v-48 h40 v48'/><g transform='translate(64,20) scale(0.36)'><path d='M100 10 L190 165 H10 Z' fill='%23f4c20d' stroke-width='8'/><path d='M106 60 l-20 34 h13 l-8 30 l26 -40 h-14 l9 -24z' fill='%23222'/></g></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Zeichenkarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Warnung: Vorsicht, Strom!",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 140' width='200' height='140' fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M100 8 L180 132 H20 Z' fill='%23f4c20d' stroke-width='6'/><path d='M108 50 l-20 34 h13 l-8 30 l26 -40 h-14 l9 -24z' fill='%23222'/></svg>"
+     },
+     {
+      "v": "Verbot: Das darf man nicht.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 140' width='200' height='140' fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='100' cy='70' r='60' stroke='%23c62828' stroke-width='14'/><path d='M58 28 L142 112' stroke='%23c62828' stroke-width='14'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Schildvorlagen",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Nie …, weil …",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 140' width='200' height='140' fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M100 6 L192 134 H8 Z' stroke-width='5'/></svg>"
+     },
+     {
+      "v": "Nie …, weil … ",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 140' width='200' height='140' fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='100' cy='70' r='62' stroke-width='5'/><path d='M56 26 L144 114' stroke-width='5'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Lehrkraftnotiz zu den Gefahren",
+    "art": "text",
+    "text": "Föhn an der Badewanne: Nie den Föhn an das Wasser, weil Wasser und Strom zusammen lebensgefährlich sind.\nDrachen: Nie an Stromleitungen steigen lassen, weil der Strom überspringen kann. Hängt er fest, Leine loslassen und Erwachsene holen.\nKaputtes Kabel: Nie anfassen oder benutzen, weil man an den blanken Draht kommen kann.\nGabel an der Steckdose: Nie etwas hineinstecken, weil der Strom durch den Körper fließen kann.\nTrafohäuschen: Nie hineingehen oder klettern, weil dort sehr starker Strom ist.\nKnopfzelle (Erweitert): Nie in den Mund, weil sie im Hals schwer verätzen kann, auch wenn sie leer scheint."
+   },
+   {
+    "id": "k5",
+    "name": "Notfallkarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 8,
+    "liste": [
+     {
+      "v": "Nicht anfassen",
+      "r": "",
+      "bild": "zeichen:nein"
+     },
+     {
+      "v": "Erwachsene rufen",
+      "r": "",
+      "bild": "zeichen:sprechen"
+     },
+     {
+      "v": "112 anrufen",
+      "r": "",
+      "bild": "zeichen:hoeren"
+     }
+    ]
+   },
+   {
+    "id": "k6",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Strom aus der Steckdose und aus Leitungen kann töten.\n\nWarnung: gelbes Dreieck          Verbot: roter Kreis\n\nNie …, weil …\n\nNotfall: Nicht anfassen. Erwachsene rufen. 112.\nWo? Was ist passiert? Wer ruft an? Wie viele sind verletzt? Dann warten."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Gefahren-Zettel für zu Hause",
+   "min": 6,
+   "soz": [
+    "ea"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Schreiben"
+   ],
+   "tz": [
+    1
+   ],
+   "lehrer": "Gibt jedem Kind einen Zettel: „Male eine Sache, die du zu Hause mit einem Erwachsenen anschauen willst, zum Beispiel ein Kabel. Fasse nichts an.“",
+   "kinder": "Malen und erzählen dem Partnerkind, was sie prüfen wollen: „Ob das Ladekabel heil ist.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "12 Zettel, Stifte"
+    }
+   ],
+   "kommentar": "Der Auftrag trägt die Aufmerksamkeit nach Hause, ohne dass ein Kind allein prüft. Lohnt sich, wenn die Probe früh endet."
+  },
+  "dida": {
+   "gegenwart": "Zweitklässler sind manchmal kurz allein zu Hause, föhnen sich die Haare, laden Geräte und lassen Drachen steigen. Mit diesen Dingen hantieren sie, ohne die Folgen eines Fehlers abschätzen zu können.",
+   "zukunft": "Sicherheit beim Umgang mit Strom ist die Grundlage, auf der später mit Batterien experimentiert werden darf. Auch das Gestalten eines verständlichen Zeichens und der Notruf werden wieder gebraucht.",
+   "struktur": "Gefahr entsteht, wenn Strom durch den Körper fließen kann: über Wasser, blanke Drähte, Gegenstände in der Steckdose oder Nähe zu Leitungen. Die Regeln folgen aus diesen Wegen, und im Notfall gilt zuerst der Eigenschutz.",
+   "exemplar": "Fünf Situationen stehen für die typischen Wege: Wasser, Beschädigung, Hineinstecken, Leitungen und Anlagen. Wer sie kennt, kann eine neue Lage prüfen.",
+   "zugang": "Die Bilder zeigen den Augenblick kurz vor dem Unfall und fordern zum Eingreifen heraus. Das Schild ist der Auftrag, andere zu schützen, und gibt dem Wissen einen Zweck.",
+   "bildung": "Die Kinder erfahren, dass Strom nützt und gefährdet und dass man durch Verhalten für sich und andere sorgen kann. Sie erleben sich als Menschen, die warnen und Hilfe holen können, ohne selbst Retter spielen zu müssen.",
+   "reduktion": "Gezeigt wird nur, was man tut und lässt. Stromstärke, Spannung und der Weg im Körper bleiben weg. „Strom kann töten“ wird klar gesagt, aber ohne Schilderungen. Ein Gerät abschalten ist Aufgabe von Erwachsenen, damit Kinder sich nicht in Gefahr bringen.",
+   "lernaufgabe": "„Gestaltet ein Schild, das eine andere Gruppe ohne Worte versteht, und sagt, warum man das nie tun darf.“ Die Kinder müssen die Gefahr selbst durchdenken, verdichten und an anderen prüfen.",
+   "methodik": "Erst werden Gefahren erkannt und begründet, dann die Zeichenregeln untersucht, erst dann wird gestaltet. Die Probe durch andere ersetzt das Lob der Lehrkraft. Das Rollenspiel folgt zum Schluss, weil es Ruhe und das gewonnene Wissen braucht.",
+   "diff": "Alle benennen, begründen, gestalten und spielen. Basis arbeitet auf der Vorlage mit einem Stichwort und ruft die Erwachsenen. Erweitert gestaltet ein Schild zur Knopfzelle und spricht den vollständigen Notruf. Wer nach fünf Minuten nicht begonnen hat, erhält ein Beispiel der Lehrkraft.",
+   "schwierig": "Die Schilder werden zu voll: nach dem einen Ding fragen und den Rest streichen. Ein Kind will die verletzte Person ziehen: auf die Karte „nicht anfassen“ zeigen und Erwachsene rufen lassen. Erlebnisse überfluten das Gespräch: freundlich auf die Bilder zurückführen.",
+   "momente": "Beim Begründen: Nennt das Kind eine Ursache wie Wasser oder blanken Draht? Beim Gestalten: Ist die Gefahr ohne Text erkennbar? Beim Spiel: Ruft es zuerst Hilfe, ohne anzufassen? Daran zeigt sich, ob aus Wissen Verhalten werden kann."
+  },
+  "ziele": [
+   "Der Schüler kann an fünf Gefahrenbildern mit treffenden Wörtern die Gefahr durch Strom benennen.",
+   "Der Schüler kann zu zweit auf der Schildvorlage gut erkennbar ein Warnschild mit einem „Nie …, weil …“-Satz gestalten.",
+   "Der Schüler kann in der Rateprobe ehrlich und freundlich das Schild eines anderen Paares prüfen.",
+   "Der Schüler kann im Rollenspiel zu dritt ruhig die Schritte bei einem Stromunfall in richtiger Reihenfolge ausführen."
+  ]
+ },
+ "blaetter": []
+}

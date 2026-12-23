@@ -1,0 +1,651 @@
+{
+ "thema": "sachunterricht/gewaesser",
+ "quellenThemen": [
+  "sachunterricht/teich-see",
+  "sachunterricht/wasserpflanzen"
+ ],
+ "titel": "Ein Teich in der Wanne: Was brauchen Tiere, um einzuziehen?",
+ "kurz": "Die Kinder leiten aus den Bedürfnissen der Tiere Bauteile ab, legen zwei Mini-Teiche an und übernehmen Dienste, ohne Tiere hineinzuholen.",
+ "klasse": "2",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Ein kleines Gewässer als Lebensraum anlegen, erkunden, was Tiere darin brauchen, und Verantwortung dafür übernehmen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "selbst",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-4",
+    "t": "ein Gewässer als Lebensraum erkunden"
+   }
+  },
+  "kinderziel": "Heute bauen wir einen kleinen Teich, in dem Tiere wohnen können, wenn sie wollen.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "vor der leeren Wanne am Beispiel der Libelle",
+     "mass": "passend",
+     "inhalt": "mindestens drei Dinge, die Tiere in einem Teich brauchen,",
+     "op": "nennen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit den Bildkarten Wasser, Versteck, Pflanzen und Ausstieg",
+     "erw": "ohne Karten und mit dem Unterschied zwischen flacher und tiefer Stelle"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in der Dreiergruppe",
+     "mass": "sorgfältig nach der Auftragskarte",
+     "inhalt": "den eigenen Teil des Mini-Teichs",
+     "op": "bauen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit einer Aufgabe aus zwei Schritten und Bildzeichen",
+     "erw": "mit der zusätzlichen Prüfung, ob eine Maus oder ein Käfer überall wieder herauskäme"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am fertigen Teich",
+     "mass": "mit einem Satz mit „weil“",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "welchem Tier ein Bauteil nützt und warum"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "an dem selbst gebauten Teil mit dem Satzanfang „Das hilft, weil …“",
+     "erw": "an zwei Bauteilen und im Vergleich mit einem echten Teich"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "auf dem ersten Teichbild",
+     "mass": "genau",
+     "inhalt": "Stufen, Pflanzen und Wasserstand",
+     "op": "zeichnen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "in den vorgezeichneten Umriss der Wanne mit drei Wörtern zum Abschreiben",
+     "erw": "mit eigenen Beschriftungen und dem Datum"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Verteilen der Dienste",
+     "mass": "in eigenen Worten",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum wir keine Tiere in den Teich holen"
+    },
+    "th": [
+     "selbst",
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Wir warten, weil …“",
+     "erw": "mit dem Blick darauf, was beim Fangen und Umsetzen mit den Tieren geschehen könnte"
+    }
+   }
+  ],
+  "sachanalyse": "Ein kleines stehendes Gewässer\n– Teiche sind von Menschen angelegte stehende Gewässer ohne Tiefenzone, Gartenteiche gehören dazu [[tpw 12]] [[tpw 16–18]]\n– In flachen Gewässern dringt Licht bis zum Boden, deshalb wachsen Pflanzen dort oft üppig [[tpw 17]]\n– Wasserpflanzen geben im Licht Sauerstoff ab [[tpw 13]] [[tpw 17]]\n– Flache Gewässer haben starke Temperaturschwankungen und im Sommer warmes Wasser [[tpw 17–18]]\n– Kaltes Wasser enthält mehr Sauerstoff als warmes [[tpw 6]] [[tpw 8]]\nWer am und im Wasser lebt\n– Am und im Wasser leben unter anderem Libellen, Wasserläufer, Rückenschwimmer, Stechmücken und Amphibien [[gwf 56–57]] [[gwf 60–63]] [[gwf 66–67]] [[gwf 76–77]] [[gwf 88–89]]\n– Wasserläufer werden von der Oberflächenspannung getragen [[tpw 7–8]]\n– Die meisten Amphibien verbringen ihre erste Lebensphase im Wasser [[anlkaul]] [[gwf 89]]\n– Im Uferbereich leben die meisten Pflanzen und Tiere [[gwf 72–73]]\nPflanzen für den Mini-Teich\n– Das Raue Hornblatt hat keine Wurzeln und flutet im Wasser [[tpw 260–261]]\n– Beim Europäischen Froschbiss liegen die Blätter auf der Wasseroberfläche [[tpw 262–263]] [[tpw 266–269]]\nVerantwortung und Sicherheit\n– Zu viele Nährstoffe lassen Algen stark wachsen, beim Abbau wird Sauerstoff verbraucht [[tpw 9–10]]\n– Kinder nie unbeaufsichtigt an Gewässern lassen [[tpw 46–48]]",
+  "lernvoraussetzungen": "Die Kinder kennen einen Teich oder Tümpel vom Sehen. Sie arbeiten zu dritt an einer Aufgabe, lesen kurze Sätze mit Bildzeichen und schreiben einzelne Wörter ab. Umgang mit Wasser, Steinen und Erde ist aus dem Schulgarten oder vom Spielen vertraut.",
+  "lv": {
+   "vw": [
+    {
+     "t": "eine Auftragskarte mit zwei kurzen Schritten ausführen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "Lebewesen wie Frosch, Käfer und Libelle benennen",
+     "kb": "sach",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "vorsichtig mit Pflanzen und Steinen umgehen",
+     "kb": "selbst",
+     "tz": [
+      2,
+      5
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Ein Teich braucht zuerst Fische."
+    },
+    {
+     "t": "Wenn man einen Teich baut, muss man die Tiere selbst hineinsetzen."
+    },
+    {
+     "t": "Wasser allein reicht Tieren zum Leben."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Basis mit kurzer Auftragskarte und Bildzeichen, Erweitert mit Prüfauftrag zum Ausstieg",
+     "art": "diff"
+    },
+    {
+     "t": "Vorgezeichneter Wannenumriss für das Teichbild, schnelle Kinder beschriften und vergleichen",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter Rampe, flach, tief, Versteck am Gegenstand zeigen",
+     "art": "sprache"
+    },
+    {
+     "t": "Zweite erwachsene Person für die Arbeit am Wasser einplanen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "phasen": [
+   {
+    "phase": "Einstieg: Würdest du hier wohnen?",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Stummer Impuls",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Stellt zwei leere Wannen in den Kreis, legt die Libellenkarte hinein und wartet.\nFragt: „Du bist die Libelle. Würdest du hier wohnen? Was fehlt dir?“\nLegt zu jedem Wunsch eine Wunschkarte außen an die Wanne.\nHilft nach: „Ein Frosch ist hineingehüpft. Wie kommt er wieder heraus?“\nKündigt an: „Heute bauen wir zwei kleine Teiche. Ob jemand einzieht, entscheiden die Tiere.“",
+    "kinder": "Schauen in die leeren Wannen: „Da ist gar nichts drin.“\nNennen Wünsche: „Wasser“, „Pflanzen“, „etwas zum Verstecken“, „Essen“.\nSchlagen Wege heraus vor: „Steine wie eine Treppe“, „ein Ast“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "2 leere schwarze Mörtelwannen, je 90 Liter"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Libellenkarte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Wunschkarten"
+     }
+    ],
+    "kommentar": "Die leere Wanne macht sichtbar, was einem Lebensraum fehlt. Die Kinder leiten die Bauteile aus den Bedürfnissen ab, statt sie vorgesetzt zu bekommen."
+   },
+   {
+    "phase": "Unser Bauplan",
+    "min": 10,
+    "soz": [
+     "ga"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Zeigt auf einem großen Blatt die Wanne von der Seite und zeichnet mit den Kindern ein: Kies unten, Steintreppe, flach und tief, Pflanzen.\nFragt: „Die Wände sind glatt und hoch. Braucht der Frosch auch außen eine Treppe?“\nBildet je Wanne vier Dreiergruppen: Kies, Steine, Pflanzen, Schild. Teilt die Auftragskarten aus.\nLässt jede Gruppe ihren Auftrag in einem Satz wiederholen.",
+    "kinder": "Schlagen vor, wohin die Teile kommen: „Die Treppe an den Rand.“\nErkennen: „Außen auch, sonst kommt er gar nicht rein.“\nLesen ihre Auftragskarte, suchen ihr Material zusammen und sagen: „Wir waschen den Kies.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "2 Blätter A3 mit Wannenumriss, dicke Stifte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Auftragskarten der Bauteams"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Bauplan für die Tafel"
+     }
+    ],
+    "kommentar": "Die Reihenfolge wird vor dem Bauen geklärt, denn Kies und Steine lassen sich unter Wasser schlecht umbauen. Vier kleine Aufträge je Wanne geben allen zwölf Kindern etwas zu tun."
+   },
+   {
+    "phase": "Bewegungspause: Libellenflug",
+    "min": 4,
+    "soz": [
+     "kl"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Ruft: „Libelle fliegt!“ Alle schwirren mit ausgebreiteten Armen um die Wannen, ohne anzustoßen.\nRuft: „Frosch!“ Alle hüpfen zu einem Versteck. Ruft: „Wasserläufer!“ Alle gleiten mit langen Schritten.\nEndet bei den Arbeitsplätzen der Teams.",
+    "kinder": "Bewegen sich wie die genannten Tiere und landen an ihrem Arbeitsplatz.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "freie Fläche um die Wannen"
+     }
+    ],
+    "kommentar": "Nach dem Sitzen kommt Bewegung, bevor lange gearbeitet wird. Die Tiere bleiben dabei im Kopf."
+   },
+   {
+    "phase": "Die Teiche entstehen",
+    "min": 34,
+    "soz": [
+     "ga"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Lernwerkstatt",
+     "Erkunden"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Gibt Zeichen für die vier Schritte: erst waschen und sortieren, dann Kies hinein, dann Steine, dann Pflanzen.\nBeobachtet die Gruppen und fragt am Material: „Wo kann sich hier ein Käfer verstecken? Wo ist es flach?“\nLässt zum Schluss alle Kinder nacheinander zu zweit eine Gießkanne Regenwasser langsam auf einen großen Stein gießen.\nLässt prüfen: „Kommt man von unten bis zum Rand und außen wieder hinunter?“ Ein Holzstück dient als Probetier.",
+    "kinder": "Arbeiten am eigenen Auftrag: Kies im Eimer spülen, Steine bürsten und stapeln, Pflanzen auspacken und ansehen, Schild und Messstab gestalten.\nSetzen Kies, Steine und Pflanzen in der Reihenfolge ein.\nGießen vorsichtig und sehen, wie sich das Wasser füllt.\nFühren das Holzstück über die Rampe und bessern Lücken aus.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Wanne 1 Sack Kies (25 kg), etwa 20 faustgroße und flache Steine, 2 Äste"
+     },
+     {
+      "typ": "frei",
+      "name": "je Wanne 1 Hornblatt, 1 Froschbiss, 2 Sumpf-Vergissmeinnicht im Topf"
+     },
+     {
+      "typ": "frei",
+      "name": "Regenwasser, 4 Gießkannen (5 Liter), 4 Eimer, 2 Bürsten, Arbeitshandschuhe"
+     },
+     {
+      "typ": "frei",
+      "name": "je Wanne 1 Holzstab, wasserfester Stift, 1 Brettchen für das Schild"
+     }
+    ],
+    "kommentar": "Jedes Team verantwortet ein sichtbares Teil und erlebt, wie erst das Zusammen einen Lebensraum ergibt. Die Probe mit dem Holzstück prüft den Ausstieg, bevor ein Tier ihn braucht.",
+    "auftrag": [
+     "34 Minuten",
+     "Baut euren Teil für den Teich.",
+     "In der Dreiergruppe",
+     "Auftragskarte und Bauplan",
+     "Fertig, wenn euer Teil in der Wanne oder am Schild fertig ist.",
+     "Probe mit dem Holzstück",
+     "Unser Mini-Teich"
+    ],
+    "teile": [
+     {
+      "n": "Team Kies",
+      "t": "Wäscht den Kies portionsweise im Eimer, bis das Wasser heller wird, und verteilt ihn am Wannenboden."
+     },
+     {
+      "n": "Team Steine",
+      "t": "Bürstet die Steine und baut innen und außen eine Treppe mit niedrigen Stufen. Eine Seite bleibt tief, eine wird flach."
+     },
+     {
+      "n": "Team Pflanzen",
+      "t": "Packt die Pflanzen aus, sortiert „unter Wasser, schwimmt, am Rand“ und setzt sie ein."
+     },
+     {
+      "n": "Team Schild",
+      "t": "Schreibt das Schild „Hier wohnt, wer selbst kommt.“ und markiert am Holzstab den Wasserstand."
+     },
+     {
+      "n": "Basis",
+      "t": "In jedem Team: die zwei Schritte der Karte ausführen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "In jedem Team: am Ende mit dem Holzstück prüfen, ob überall ein Weg heraus führt, und Lücken melden."
+     }
+    ]
+   },
+   {
+    "phase": "Aufräumen und Hände waschen",
+    "min": 6,
+    "soz": [
+     "ga"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Zeigt, wohin Eimer, Bürsten, Handschuhe und Töpfe kommen.\nLegt mit den Kindern das Gitter auf oder stellt die Absperrung auf.\nBegleitet das Händewaschen.",
+    "kinder": "Bringen Werkzeug zurück und waschen die Hände gründlich mit Seife.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Seife, Handtücher, stabiles Gitter oder Absperrung für 2 Wannen"
+     }
+    ],
+    "kommentar": "Zum Bauen gehört der sichere Abschluss. Die Kinder sehen, dass der Teich nur betreut offen steht."
+   },
+   {
+    "phase": "Das erste Teichbild und unsere Dienste",
+    "min": 18,
+    "soz": [
+     "ea",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Hefteintrag",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     4,
+     5
+    ],
+    "lehrer": "Lässt jedes Kind seinen Teich von der Seite zeichnen und zeigt am Bauplan, was dazugehört.\nSchreibt Wörter an: der Kies, die Treppe, die Pflanze, das Wasser.\nFragt nach etwa zwölf Minuten: „Sollen wir Frösche aus dem Park holen, damit es schneller geht?“\nStellt die Dienstkarten vor und verteilt die Dienste für die nächsten vier Wochen.",
+    "kinder": "Zeichnen Wanne, Stufen, Pflanzen und Wasserlinie und schreiben Wörter dazu.\nÜberlegen: „Nein, der Frosch soll selbst kommen.“ „Vielleicht geht er kaputt oder will gar nicht.“\nMelden sich für einen Dienst und wiederholen die Regel.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Forscherheft oder Blatt A4, Stifte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Dienstkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Regel und Wörter für die Tafel"
+     }
+    ],
+    "kommentar": "Das Bild hält den Anfang fest, an dem spätere Veränderungen gemessen werden. Die Frage nach den Fröschen prüft, ob der Gedanke des Lebensraums trägt.",
+    "auftrag": [
+     "18 Minuten",
+     "Zeichne den Teich von der Seite und beschrifte ihn.",
+     "Jedes Kind für sich, die Dienste gemeinsam",
+     "Bauplan und Wörter an der Tafel",
+     "Fertig, wenn Stufen, Pflanzen und Wasserlinie zu sehen sind.",
+     "Zeig dein Bild deinem Nachbarkind",
+     "Teichbild 1 mit Datum"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zeichnet in den vorgezeichneten Wannenumriss und schreibt drei Wörter ab."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zeichnet frei, beschriftet selbst und schreibt dazu: „Dieses Teil hilft …, weil …“."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Für wen ist das?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Kreisgespräch",
+     "Blitzlicht"
+    ],
+    "tz": [
+     3,
+     5
+    ],
+    "lehrer": "Versammelt alle um die Teiche mit den Teichbildern.\nZeigt auf ein Bauteil: „Wem nützt das und warum?“\nLegt die Libellenkarte wieder an die Wanne: „Würdest du jetzt hier wohnen?“\nFragt: „Was machst du, wenn nach zwei Wochen noch kein Tier da ist?“",
+    "kinder": "Erklären: „Die Treppe hilft dem Frosch, weil er sonst nicht herauskommt.“ „Die Pflanzen sind ein Versteck.“\nAntworten für die Libelle.\nSagen: „Wir warten und schauen weiter.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Teichbilder"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Libellenkarte"
+     }
+    ],
+    "kommentar": "Die Kinder begründen am wirklichen Gegenstand. Die letzte Frage bereitet darauf vor, dass Natur nicht auf Bestellung kommt."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Sommertag und Frosttag am Teich",
+   "min": 8,
+   "soz": [
+    "pa"
+   ],
+   "ort": "draußen",
+   "methoden": [
+    "Think-Pair-Share",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    3
+   ],
+   "lehrer": "Gibt jedem Paar eine Wetterfrage: „Die Sonne brennt eine Woche lang.“ oder „Das Wasser sinkt tief ab.“ Fragt: „Was passiert im Teich? Was könnt ihr tun?“\nSammelt die Ideen.",
+   "kinder": "Überlegen zu zweit: „Das Wasser wird warm und weniger.“ „Wir füllen Regenwasser nach.“ „Ein Teil soll Schatten haben.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Messstab am Teich"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn früh aufgeräumt ist. Die Kinder denken die Pflege voraus und begründen den halbschattigen Platz. Für das Stundenziel ist sie nicht nötig."
+  },
+  "vorher": [
+   {
+    "t": "Mit Schulleitung und Hausmeister einen halbschattigen Standplatz festlegen, der betreut ist, und die Sicherung der Wannen klären",
+    "tage": 28
+   },
+   {
+    "t": "Zwei Mörtelwannen (90 l), 50 kg Kies, Steine und Äste besorgen; Regenwasser sammeln",
+    "tage": 14
+   },
+   {
+    "t": "Zweite erwachsene Begleitperson anfragen",
+    "tage": 14
+   },
+   {
+    "t": "Heimische Wasserpflanzen in einer Gärtnerei bestellen und bis zur Stunde im Wassereimer halten",
+    "tage": 7
+   },
+   {
+    "t": "Karten drucken und schneiden, Bauplanblätter und etwa 8 Kinderblätter mit Wannenumriss vorzeichnen",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Libellenkarte",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Ich bin die Libelle. Würde ich hier wohnen?",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 80' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M60 14v60M60 30C40 8 12 14 14 24s28 12 46 10M60 30c20-22 48-16 46-6S78 36 60 34M60 40C42 34 20 46 24 54s26-2 36-12M60 40c18-6 40 6 36 14s-26-2-36-12'/><circle cx='60' cy='10' r='5'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Wunschkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Wasser",
+      "r": "",
+      "bild": "zeichen:wasser"
+     },
+     {
+      "v": "Versteck",
+      "r": "",
+      "bild": "zeichen:haus"
+     },
+     {
+      "v": "Pflanzen",
+      "r": "",
+      "bild": "zeichen:pflanze"
+     },
+     {
+      "v": "Weg hinein und heraus",
+      "r": "",
+      "bild": "zeichen:pfeil"
+     },
+     {
+      "v": "flach und tief",
+      "r": "",
+      "bild": "zeichen:messen"
+     },
+     {
+      "v": "Ruhe",
+      "r": "",
+      "bild": "zeichen:leise"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Auftragskarten der Bauteams",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "Team Kies: 1. Kies im Eimer waschen. 2. Auf dem Wannenboden verteilen.",
+      "r": "",
+      "bild": "zeichen:waschen"
+     },
+     {
+      "v": "Team Steine: 1. Steine bürsten. 2. Innen und außen eine Treppe bauen.",
+      "r": "",
+      "bild": "zeichen:stein"
+     },
+     {
+      "v": "Team Pflanzen: 1. Pflanzen sortieren. 2. Vorsichtig einsetzen.",
+      "r": "",
+      "bild": "zeichen:pflanze"
+     },
+     {
+      "v": "Team Schild: 1. Schild schreiben. 2. Wasserstand am Stab markieren.",
+      "r": "",
+      "bild": "zeichen:schreiben"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Dienstkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Wasser-Dienst: Montags auf den Stab schauen. Fehlt Wasser, Regenwasser nachgießen.",
+      "r": "",
+      "bild": "zeichen:wasser"
+     },
+     {
+      "v": "Beobachter-Dienst: Freitags still hinsehen und ein Bild malen.",
+      "r": "",
+      "bild": "zeichen:lupe"
+     },
+     {
+      "v": "Laub-Dienst: Freitags Blätter mit der Hand herausfischen und in den Kompost bringen.",
+      "r": "",
+      "bild": "zeichen:aufraeumen"
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Regel und Wörter für die Tafel",
+    "art": "text",
+    "text": "Unsere Teichregel:\nWir holen keine Tiere hinein. Wir warten, wer selbst kommt.\nWir gehen nur mit einem Erwachsenen an den Teich.\n\nder Kies    die Treppe    die Pflanze    das Wasser"
+   },
+   {
+    "id": "k6",
+    "name": "Bauplan für die Tafel",
+    "art": "text",
+    "text": "So bauen wir (Wanne von der Seite):\n1. Kies auf den Boden\n2. Steintreppe innen, eine Seite flach, eine Seite tief\n3. Steintreppe und Ast außen bis zum Rand\n4. Pflanzen: Hornblatt ins tiefe Wasser, Froschbiss obenauf, Vergissmeinnicht auf eine flache Stufe (knapp unter Wasser)\n5. Regenwasser langsam auf einen Stein gießen"
+   }
+  ],
+  "material": "2 Mörtelwannen (90 l), 2 Säcke Kies zu je 25 kg, etwa 40 Steine, 4 Äste, etwa 120 l Regenwasser\nPflanzen: 2 Hornblatt, 2 Froschbiss, 4 Sumpf-Vergissmeinnicht\n4 Eimer, 4 Gießkannen, 2 Bürsten, Arbeitshandschuhe, 2 Holzstäbe, 2 Brettchen, wasserfeste Stifte\n2 Blätter A3 mit Wannenumriss, je Kind Forscherheft oder Blatt, etwa 8 Blätter mit vorgezeichnetem Umriss, Seife, Handtücher, Gitter oder Absperrung",
+  "notizen": "Plan B\n– Regen oder Frost: Bauplan und Pflanzenkunde drinnen, gebaut wird an einem anderen Tag.\n– Keine Außenfläche: eine Wanne auf dem Hofplatz an der Hauswand im Halbschatten.\nErwartetes Ergebnis\n– Zwei Teiche mit flacher und tiefer Seite, Treppe innen und außen, drei Pflanzenarten. Tiere kommen vielleicht erst nach Wochen.\nSicherheit\n– Nur unter Aufsicht am Wasser, danach sichern. Steine knien heben, nicht werfen. Handschuhe, danach Hände waschen. Kein Wasser in den Mund.\n– Wer offene Wunden an den Händen hat, arbeitet im Schildteam.\nOrganisation\n– Volle Wannen nicht mehr verschieben. Vor den Sommerferien Wasserdienst klären.",
+  "dida": {
+   "exemplar": "Die Wanne steht für jedes kleine stehende Gewässer. An ihr zeigt sich die allgemeine Regel, dass ein Ort erst dann Lebensraum wird, wenn er das bietet, was seine Bewohner brauchen. Dieselbe Frage lässt sich später an Hecke, Wiese oder Nistkasten stellen.",
+   "gegenwart": "Kinder im zweiten Schuljahr füllen Eimer, bauen mit Steinen und sorgen gern für ein Tier. Viele sehen Teiche nur als Fläche, auf der Enten schwimmen. Mit dem eigenen Mini-Teich bekommen sie einen Ort auf dem Schulgelände, an dem sie Woche für Woche selbst nachsehen können.",
+   "zukunft": "In Klasse 3 und 4 kommen Zonen, Anpassungen und Gewässerschutz hinzu. Wer selbst erlebt hat, dass flache und tiefe Stellen, Pflanzen und Ausstiege zählen, kann später erklären, warum gerade Ufer so wertvoll sind und was Begradigungen zerstören.",
+   "struktur": "Bedürfnisse der Tiere und Eigenschaften des Ortes gehören zusammen: Pflanzen geben Versteck und im Licht Sauerstoff, flache Stellen und Steine den Weg heraus, tiefe Stellen kühleres Wasser. Der Platz entscheidet über Licht und Wärme. Fehlt ein Teil, passt der Ort für manche Tiere nicht.",
+   "zugang": "Die leere Wanne mit der Libellenkarte stellt die Frage ohne Erklärung: Würdest du hier wohnen? Die Kinder antworten aus der Sicht eines Tieres und bauen dann ihre eigene Antwort. Dass niemand die Gäste bestellen kann, bleibt als Spannung über Wochen.",
+   "bildung": "Die Kinder erfahren, dass Menschen Lebensraum schaffen, aber nicht über das Leben darin verfügen können. Sie erleben sich als jemand, dessen Arbeit anderen Lebewesen nützt und der warten und pflegen muss. Verantwortung wird zu einem Dienst, den man wirklich übernimmt.",
+   "reduktion": "Ausgewählt sind vier Bedürfnisse: Wasser, Versteck und Pflanzen, flache und tiefe Stelle, Weg hinein und heraus. Nährstoffe, Sauerstoffmengen, Nahrungsnetz und die Namen von Zonen bleiben weg. „Tiere brauchen Ausstiege“ vereinfacht, stimmt aber für die Arten, die aus der steilen Wanne sonst nicht herauskämen.",
+   "lernaufgabe": "„Baut einen Teich, in dem eine Libelle und ein Frosch wohnen wollen würden. Jedes Teil braucht einen Grund.“ Die Kinder müssen vom Bedürfnis her denken und am Ende am Bau selbst begründen. Die Frage, ob jemand kommt, beantwortet sich erst in den Wochen danach.",
+   "methodik": "Der Bauplan kommt vor dem Material, weil Steine und Kies sich unter Wasser schlecht umsetzen lassen. Zwei Wannen mit je vier Dreierteams halten die Wartezeiten klein; eine einzige große Wanne ließe die meisten zuschauen. Gezeichnet wird erst nach dem Bau, damit das Bild zeigt, was wirklich entstanden ist. Tiere werden nicht eingesetzt, weil sonst das Warten und Beobachten wegfiele.",
+   "diff": "Alle bauen an einem Teil mit und zeichnen den Teich. Basis hat eine Auftragskarte mit zwei Schritten, den Wannenumriss und drei Wörter zum Abschreiben. Erweitert prüft mit dem Holzstück die Ausstiege, zeichnet frei und begründet schriftlich. Die Lehrkraft entscheidet beim Bauplan: Wer die Bedürfnisse ohne Karten nennt, bekommt den Prüfauftrag.",
+   "schwierig": "Alle wollen gießen: Die Kannen gehen paarweise reihum, erst wenn Kies, Steine und Pflanzen liegen. Das Wasser wird sofort trüb: ansagen, dass sich der Schmutz bis zum nächsten Tag setzt. Ein Kind bringt ein Tier mit: freundlich danken und es gemeinsam dorthin zurückbringen, wo es gefunden wurde.",
+   "momente": "An der leeren Wanne: Nennt das Kind Bedürfnisse oder nur Dinge, die es selbst mag? Beim Bauen: Prüft es, ob ein Tier die Stufe schaffen kann? Beim Teichbild: Ist die Treppe außen dabei? Bei der Froschfrage zeigt sich, ob es den Teich als Angebot an die Tiere versteht."
+  },
+  "ziele": [
+   "Der Schüler kann vor der leeren Wanne am Beispiel der Libelle passend mindestens drei Dinge, die Tiere in einem Teich brauchen, nennen.",
+   "Der Schüler kann in der Dreiergruppe sorgfältig nach der Auftragskarte den eigenen Teil des Mini-Teichs bauen.",
+   "Der Schüler kann am fertigen Teich mit einem Satz mit „weil“ erklären, welchem Tier ein Bauteil nützt und warum.",
+   "Der Schüler kann auf dem ersten Teichbild genau Stufen, Pflanzen und Wasserstand zeichnen.",
+   "Der Schüler kann beim Verteilen der Dienste in eigenen Worten begründen, warum wir keine Tiere in den Teich holen."
+  ]
+ },
+ "blaetter": []
+}

@@ -1,0 +1,610 @@
+{
+ "thema": "sachunterricht/fahrrad",
+ "titel": "Wie kommt der Schwung vom Fuß zum Hinterrad?",
+ "kurz": "Die Kinder zeichnen den Antrieb aus dem Kopf, streiten über ihre Bilder und prüfen am umgedrehten Rad, was die Kette wirklich tut.",
+ "klasse": "2",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Den Antrieb eines Fahrrads zeichnen, am echten Rad überprüfen und erklären",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-11",
+    "t": "ausgewählte technische Geräte aus ihrem Alltag funktional unterscheiden,"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, wie mein Treten das Hinterrad dreht.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "auf dem Blatt mit dem Fahrradrahmen",
+     "mass": "ohne nachzuschauen",
+     "inhalt": "die eigene Vermutung zum Antrieb",
+     "op": "zeichnen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "durch Auflegen von zwei Zahnrädern und einem Wollfaden",
+     "erw": "mit einem beschrifteten Teil und einem Pfeil für die Drehrichtung"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am umgedrehten Fahrrad",
+     "mass": "in der richtigen Reihenfolge",
+     "inhalt": "den Weg der Bewegung vom Pedal bis zum Hinterrad",
+     "op": "zeigen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Finger in der Luft",
+     "erw": "mit den Wörtern Pedal, Zahnrad, Kette und Hinterrad"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "durch Zählen am markierten Reifen",
+     "mass": "genau",
+     "inhalt": "die Drehungen des Hinterrads bei einer Pedaldrehung",
+     "op": "bestimmen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "in einem Gang",
+     "erw": "in zwei Gängen und mit dem Vergleich der beiden Zahlen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit der zweiten Farbe",
+     "mass": "nachvollziehbar",
+     "inhalt": "dem Partnerkind die Verbesserung der eigenen Zeichnung",
+     "op": "erklären"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "an zwei Teilen mit „Zuerst …, dann …“",
+     "erw": "mit „weil“ und der Frage, warum die Kette hinten ziehen muss"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Das verdeckte Geheimnis",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Schiebt ein Fahrrad herein. Über Pedalen, Zahnrädern und Kette hängt ein Tuch.\nWartet. Dann: „Ihr tretet, und das Rad fährt. Was passiert unter dem Tuch?“\nSammelt Wörter, ohne sie zu bewerten, und zeichnet keine davon an.",
+    "kinder": "Schauen auf das Tuch.\nVermuten: „Da sind Pedale.“ „Da ist eine Schnur.“ „Ein Zahnrad.“\nHören einander zu.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Fahrrad mit Kettenschaltung"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Tuch"
+     }
+    ],
+    "kommentar": "Alle fahren Rad und haben das Teil unter dem Tuch hundertmal gesehen. Gerade darum merken sie, wie wenig sie es genau kennen."
+   },
+   {
+    "phase": "Ich zeichne aus dem Kopf",
+    "min": 8,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Verteilt die Blätter: „Vorne fehlt etwas. Male dazu, was dein Treten zum Hinterrad bringt. Raten ist erlaubt, Radieren nicht.“\nGeht herum und fragt: „Was dreht sich? Woran hängt es?“ Gibt keine Antwort.",
+    "kinder": "Ergänzen in Bleistift Pedale und Verbindung zu einem Rad.\nWer fertig ist, schreibt an ein Teil seinen Namen oder malt einen Pfeil, wohin es sich dreht.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Antriebsteile"
+     },
+     {
+      "typ": "frei",
+      "name": "je Basis-Kind 1 Wollfaden 40 cm, Kleber"
+     }
+    ],
+    "kommentar": "Die Zeichnung macht die eigene Vorstellung sichtbar und überprüfbar. Das Radierverbot sichert, dass später ein echter Vergleich möglich ist.",
+    "auftrag": [
+     "8 Minuten",
+     "Male, was das Hinterrad dreht.",
+     "Jedes Kind allein",
+     "Fahrradrahmen auf dem Blatt, für die Basis Teilekarten",
+     "Fertig, wenn ein Weg von den Pedalen zu einem Rad gemalt ist.",
+     "Vergleich in der Vierergruppe",
+     "Antriebszeichnung"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Blatt B mit zwei gestrichelten Kreisen: großes und kleines Zahnrad aufkleben, das Pedal ans große setzen und mit dem Wollfaden eine Kette legen und ankleben."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zeichnet auf Blatt A frei, ergänzt Pfeile für die Drehrichtung und schreibt Wörter an die Teile."
+     }
+    ]
+   },
+   {
+    "phase": "Zeichnungskonferenz: Wer hat recht?",
+    "min": 8,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Think-Pair-Share",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "„Legt eure vier Bilder nebeneinander. Was ist gleich, was ist verschieden?“\nHängt nach vier Minuten drei Bilder ohne Namen auf, mit verschiedenen Lösungen.\nSchreibt die Streitfragen an: „Geht die Kette nach vorne oder nach hinten?“ „Ein Zahnrad oder zwei?“\nLässt jede Gruppe mit Magnet für eine Antwort abstimmen.",
+    "kinder": "Zeigen und vergleichen.\nSagen: „Bei mir geht die Kette zum Vorderrad.“ „Bei uns sind zwei Zahnräder.“\nSetzen ihren Gruppenmagnet neben eine Antwort.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Streitfragen"
+     },
+     {
+      "typ": "frei",
+      "name": "3 Magnete für die Zeichnungen, 6 Gruppenmagnete"
+     }
+    ],
+    "kommentar": "Die Unterschiede zwischen den Bildern erzeugen Fragen, die nur das Rad entscheiden kann. Falsche Ideen werden nicht vorab berichtigt, sondern zum Prüfauftrag."
+   },
+   {
+    "phase": "Das Rad entscheidet",
+    "min": 11,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Vormachen",
+     "Beobachten"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Stellt das Rad auf Sattel und Lenker auf eine Decke. Sagt: „Ich drehe, ihr schaut. Finger bleiben bei euch.“\nNimmt das Tuch ab, dreht die Pedale langsam: „Verfolgt mit dem Finger in der Luft, wer wen bewegt.“\nEntscheidet die Streitfragen gemeinsam.\nZeigt das Klebeband am Hinterreifen: „Ich drehe die Pedale genau einmal. Wie oft kommt der Streifen oben vorbei?“\nSammelt Vermutungen, dreht einmal, hält die Hinterradbremse leicht angezogen.",
+    "kinder": "Fahren mit dem Finger den Weg nach: Pedal, großes Zahnrad, Kette, kleines Zahnrad, Hinterrad.\nSagen: „Die Kette geht nach hinten.“ „Vorne dreht sich nichts.“\nVermuten eine Zahl mit den Fingern und zählen laut mit.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 umgedrehtes Fahrrad"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Decke"
+     },
+     {
+      "typ": "frei",
+      "name": "auffälliges Klebeband am Hinterreifen"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Stück Kreide zum Markieren der Pedalstellung"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Erst das Zeigen ohne Wörter, dann das Benennen. Das Zählen an einer einzigen Pedaldrehung macht die Übersetzung erfahrbar, ohne Zähne und Teilen.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zählt laut mit und zeigt die Zahl der Drehungen mit den Fingern."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zählt in zwei verschiedenen Gängen, trägt beide Zahlen in die Tabelle auf Blatt A ein und sagt, in welchem Gang das Hinterrad öfter dreht."
+     }
+    ]
+   },
+   {
+    "phase": "Verbessern und erklären",
+    "min": 7,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Lässt das Rad sichtbar stehen: „Nimm die zweite Farbe. Verbessere dein Bild. Dann erklär es deinem Nachbarkind.“\nHört bei einigen Paaren zu und fragt: „Warum dreht sich das Vorderrad nicht mit?“",
+    "kinder": "Verbessern in Rot oder kleben ein zweites Fädchen richtig.\nErklären: „Ich trete. Das große Zahnrad dreht. Die Kette zieht das kleine. Das Hinterrad dreht.“\nDas andere Kind zeigt mit und fragt nach.\nSchreiben den Satz: „Neu weiß ich …“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "rote Buntstifte"
+     }
+    ],
+    "kommentar": "Die Verbesserung im selben Bild zeigt jedem Kind den eigenen Denkweg. Beim Erklären muss die Reihenfolge stimmen, sonst fällt die Lücke sofort auf.",
+    "auftrag": [
+     "7 Minuten",
+     "Verbessere dein Bild in Rot und erkläre es.",
+     "Erst allein, dann zu zweit",
+     "das Rad vorne und die Wörter an der Tafel",
+     "Fertig, wenn dein Partnerkind den Weg nachzeigen kann.",
+     "Partnerkind zeigt mit dem Finger mit",
+     "Zeichnung verbessern"
+    ]
+   },
+   {
+    "phase": "Reflexion: Was war neu?",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Hält zwei Zeichnungen eines Kindes mit dessen Erlaubnis hoch, vorher und nachher: „Was ist anders?“\nFragt: „Was treibt die Kette an, vorne oder hinten?“\nDaumenprobe: „Ich kann den Weg vom Fuß zum Hinterrad erklären.“",
+    "kinder": "Nennen den Unterschied.\nAntworten: „Hinten. Das Vorderrad rollt nur mit.“\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "2 Zeichnungen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Der Rückgriff auf die Streitfrage vom Anfang zeigt, was das Rad entschieden hat."
+   }
+  ],
+  "material": "1 Fahrrad mit Kettenschaltung und funktionierender Hinterradbremse, 1 Tuch, 1 alte Decke\nauffälliges Klebeband, Kreide, 9 Magnete\nje Kind Blatt A oder B, Bleistift, roter Buntstift\nje Basis-Kind 1 Satz Teilekarten, 1 Wollfaden von 40 cm, Kleber",
+  "notizen": "Plan B\n– Kein zweiter Gang am Rad: Erweiterte zählen bei zwei Pedaldrehungen.\n– Zeit knapp: In der Konferenz nur die Frage nach vorne oder hinten abstimmen.\nErwartetes Ergebnis\n– Pedale drehen das große Zahnrad vorne, die Kette überträgt die Drehung auf das kleine Zahnrad hinten, das Hinterrad dreht sich. Das Vorderrad wird nicht angetrieben.\n– Wie oft sich das Hinterrad dreht, hängt vom Rad und Gang ab (Probe vorher).\nSicherheit\n– Nur die Lehrkraft fasst Pedale und Bremse an. Kinder sitzen mindestens 1 Meter entfernt, Haare zusammen, keine Finger an Kette, Zahnrad oder Speichen.\nOrganisation\n– Wer kein Rad hat oder nicht fährt, kennt die Teile trotzdem am Ende: Gefragt wird nie nach dem eigenen Fahrrad.",
+  "sachanalyse": "Der Antrieb\n– Die Kette bringt die Drehung der Tretkurbel zum Zahnrad am Hinterrad [[moeller18 162, 170]]\n– Die Zahl der Zähne vorne und hinten bestimmt, wie oft sich das Hinterrad bei einer Kurbeldrehung dreht [[moeller18 162, 170]]\nVorstellungen der Kinder\n– Obwohl sie selbst fahren, lässt nur etwa ein Drittel der 8- bis 10-Jährigen in Zeichnungen ein Verständnis des Getriebes erkennen [[moeller18 162]]\n– Oft stehen Teile wie Klingel und Lampe ohne Verbindung nebeneinander [[moeller18 162]]\n– Eine typische Fehlvorstellung ist, die Kette treibe das Vorderrad an [[moeller18 163]]\n– Interesse und Erfahrung mit dem Getriebe zählen vermutlich mehr als das Alter [[moeller18 162–163]]\nLernen am Gegenstand\n– Kinder können ihre Entwürfe am echten Rad vergleichen und Widersprüche klären, später auch ein Getriebe nachbauen [[moeller18 170]]",
+  "lernvoraussetzungen": "Die Kinder kennen Fahrrad, Pedale und Räder aus eigener Erfahrung, auch wenn nicht alle selbst fahren. Sie zeichnen einfache Gegenstände und schreiben kurze Sätze mit Satzanfang. Zählen bis 100 gelingt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Räder, Pedale und Sattel am Fahrrad benennen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "Umdrehungen an einer Markierung mitzählen",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "in kurzen Sätzen mit „zuerst“ und „dann“ erzählen",
+     "kb": "sach",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Die Kette treibt das Vorderrad an.",
+     "b": [
+      "moeller18",
+      "163"
+     ]
+    },
+    {
+     "t": "Die Teile des Rads stehen ohne Verbindung nebeneinander.",
+     "b": [
+      "moeller18",
+      "162"
+     ]
+    },
+    {
+     "t": "Eine Pedaldrehung ist immer auch eine Raddrehung."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Zahnräder und Wollfaden zum Legen für Kinder, denen das freie Zeichnen schwerfällt",
+     "art": "diff"
+    },
+    {
+     "t": "Zählen in zwei Gängen für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Pedal, Zahnrad, Kette erst nach dem Zeigen am Rad an die Tafel schreiben",
+     "art": "sprache"
+    },
+    {
+     "t": "Rad und Gänge vorher ausprobieren",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann auf dem Blatt mit dem Fahrradrahmen ohne nachzuschauen die eigene Vermutung zum Antrieb zeichnen.",
+   "Der Schüler kann am umgedrehten Fahrrad in der richtigen Reihenfolge den Weg der Bewegung vom Pedal bis zum Hinterrad zeigen.",
+   "Der Schüler kann durch Zählen am markierten Reifen genau die Drehungen des Hinterrads bei einer Pedaldrehung bestimmen.",
+   "Der Schüler kann mit der zweiten Farbe nachvollziehbar dem Partnerkind die Verbesserung der eigenen Zeichnung erklären."
+  ],
+  "vorher": [
+   {
+    "t": "Ein Fahrrad mit Kettenschaltung leihen, am besten ein Kinderrad",
+    "tage": 5
+   },
+   {
+    "t": "Ausprobieren: Rad auf Sattel und Lenker stellen, Pedale langsam einmal drehen, Hinterradbremse leicht ziehen. Zwei Gänge merken, in denen sich das Hinterrad deutlich verschieden oft dreht (etwa 2 und 3 Mal).",
+    "tage": 2
+   },
+   {
+    "t": "Blatt A und B kopieren, Teilekarten drucken und ausschneiden, Wollfäden auf 40 cm schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Antrieb mit dem Tuch verdecken, Klebeband am Hinterreifen anbringen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Antriebsteile zum Aufkleben",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "basis",
+    "saetze": 7,
+    "liste": [
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'%3E%3Cpolygon points='116.0,60.0 115.8,64.4 106.5,67.4 105.7,71.0 113.3,77.3 111.7,81.4 101.9,81.4 100.1,84.6 105.3,92.9 102.6,96.4 93.3,93.3 90.6,95.8 92.9,105.3 89.3,107.7 81.4,101.9 78.0,103.5 77.3,113.3 73.1,114.5 67.4,106.5 63.7,106.9 60.0,116.0 55.6,115.8 52.6,106.5 49.0,105.7 42.7,113.3 38.6,111.7 38.6,101.9 35.4,100.1 27.1,105.3 23.6,102.6 26.7,93.3 24.2,90.6 14.7,92.9 12.3,89.3 18.1,81.4 16.5,78.0 6.7,77.3 5.5,73.1 13.5,67.4 13.1,63.7 4.0,60.0 4.2,55.6 13.5,52.6 14.3,49.0 6.7,42.7 8.3,38.6 18.1,38.6 19.9,35.4 14.7,27.1 17.4,23.6 26.7,26.7 29.4,24.2 27.1,14.7 30.7,12.3 38.6,18.1 42.0,16.5 42.7,6.7 46.9,5.5 52.6,13.5 56.3,13.1 60.0,4.0 64.4,4.2 67.4,13.5 71.0,14.3 77.3,6.7 81.4,8.3 81.4,18.1 84.6,19.9 92.9,14.7 96.4,17.4 93.3,26.7 95.8,29.4 105.3,27.1 107.7,30.7 101.9,38.6 103.5,42.0 113.3,42.7 114.5,46.9 106.5,52.6 106.9,56.3' fill='%23ddd' stroke='%23222' stroke-width='3'/%3E%3Ccircle cx='60' cy='60' r='6' fill='%23222'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'%3E%3Cpolygon points='88.0,60.0 87.7,64.4 82.4,67.3 81.0,70.7 82.7,76.5 79.8,79.8 73.8,79.0 70.7,81.0 68.7,86.6 64.4,87.7 60.0,83.5 56.3,83.2 51.3,86.6 47.3,84.9 46.2,79.0 43.4,76.6 37.3,76.5 35.1,72.7 37.6,67.3 36.8,63.7 32.0,60.0 32.3,55.6 37.6,52.7 39.0,49.3 37.3,43.5 40.2,40.2 46.2,41.0 49.3,39.0 51.3,33.4 55.6,32.3 60.0,36.5 63.7,36.8 68.7,33.4 72.7,35.1 73.8,41.0 76.6,43.4 82.7,43.5 84.9,47.3 82.4,52.7 83.2,56.3' fill='%23ddd' stroke='%23222' stroke-width='3'/%3E%3Ccircle cx='60' cy='60' r='6' fill='%23222'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'%3E%3Ccircle cx='30' cy='30' r='9' fill='%23222'/%3E%3Cpath d='M30 30L80 80' stroke='%23222' stroke-width='11' stroke-linecap='round'/%3E%3Crect x='62' y='82' width='46' height='18' rx='5' fill='%23888' stroke='%23222' stroke-width='3'/%3E%3C/svg%3E"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Streitfragen",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Geht die Kette nach vorne oder nach hinten?",
+      "r": "",
+      "bild": "zeichen:fragen"
+     },
+     {
+      "v": "Ein Zahnrad oder zwei?",
+      "r": "",
+      "bild": "zeichen:fragen"
+     },
+     {
+      "v": "Sind Kette und Pedale verbunden?",
+      "r": "",
+      "bild": "zeichen:fragen"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Wie kommt der Schwung vom Fuß zum Hinterrad?\n\nFuß tritt das Pedal\nPedal dreht das große Zahnrad\ndas große Zahnrad zieht die Kette\ndie Kette dreht das kleine Zahnrad\ndas kleine Zahnrad dreht das Hinterrad\n\nDas Vorderrad rollt nur mit."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Zähne zählen",
+   "min": 5,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Kinositz",
+   "methoden": [
+    "Beobachten",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    3
+   ],
+   "lehrer": "Zeigt mit einem Stift auf jeden Zahn des hinteren Zahnrads, dann des vorderen, bei stehendem Rad. Ein mit Kreide markierter Zahn ist der Start. Fragt: „Welches hat mehr Zähne? Was hat das mit unserer Zahl zu tun?“",
+   "kinder": "Zählen laut mit, notieren beide Zahlen auf die Rückseite des Blatts und vermuten: „Vorne sind mehr, darum dreht es hinten öfter.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "das umgedrehte Fahrrad"
+    },
+    {
+     "typ": "frei",
+     "name": "1 Stift zum Zeigen"
+    }
+   ],
+   "kommentar": "Die Zähne geben der gezählten Zahl eine sichtbare Ursache. Lohnt sich für neugierige Klassen, wenn das Verbessern zügig ging."
+  },
+  "dida": {
+   "gegenwart": "Viele Zweitklässler fahren täglich Rad, hören die Kette, sehen sie abspringen oder bekommen ölige Hosen. Dass sie vom Pedal nur zum Hinterrad läuft, haben sie vor Augen gehabt und selten bedacht.",
+   "zukunft": "Wer weiß, dass Teile eine Bewegung weitergeben, kann später Zahnräder, Seilwinde und Getriebe untersuchen. Auch die Fahrradpflege in Klasse 3 und 4 setzt voraus, die Kette als Verbindung zweier Zahnräder zu kennen.",
+   "struktur": "Eine Kette von Ursache und Wirkung: Fuß, Pedal, vorderes Zahnrad, Kette, hinteres Zahnrad, Hinterrad. Fällt ein Glied aus, bewegt sich nichts weiter. Wie oft sich das Hinterrad dreht, hängt vom Größenverhältnis der beiden Zahnräder ab.",
+   "exemplar": "Der Fahrradantrieb steht für Maschinen, die Bewegung von einer Stelle an eine andere leiten und dabei verändern, etwa der Handmixer oder die Salatschleuder. Er eignet sich, weil alle Teile offen liegen und von Hand langsam bewegt werden können.",
+   "zugang": "Das Tuch verdeckt, was alle zu kennen glauben. Die Zeichnung aus dem Kopf zeigt jedem Kind die eigene Lücke, und die verschiedenen Bilder der Nachbarn machen daraus eine Frage, die am Gegenstand entschieden wird.",
+   "bildung": "Die Kinder erfahren, dass Technik durchschaubar ist, wenn man genau hinsieht und den Weg einer Bewegung verfolgt. Bildungsziel ist das Zutrauen, Vermutungen zu zeichnen, sie am Ding zu prüfen und ohne Beschämung zu ändern.",
+   "reduktion": "Ausgewählt sind fünf Teile des Antriebs. Freilauf, Schaltwerk, Nabenschaltung und Kraft bleiben weg. Die Übersetzung erscheint nur als gezählte Zahl. „Das Zahnrad zieht die Kette“ vereinfacht richtig, denn gezogen wird am oberen Kettenstrang.",
+   "lernaufgabe": "„Male dazu, was dein Treten zum Hinterrad bringt, und prüfe dein Bild am echten Rad.“ Die Aufgabe verlangt eine eigene Festlegung, bevor es eine Antwort gibt. Dadurch schauen die Kinder beim Drehen mit einer Frage hin und nicht nur zu.",
+   "methodik": "Zeichnen steht vor dem Zeigen des Antriebs, weil sonst nur abgemalt würde. Ein einziges Rad in der Mitte genügt, da die Lehrkraft dreht und alle dieselbe Bewegung sehen. Stationen mit sechs Rädern wären bei laufender Kette nicht sicher zu betreuen.",
+   "diff": "Alle halten eine Vermutung fest, verfolgen den Weg am Rad und erklären. Basis: Blatt B mit Zahnrädern, Pedal und Wollfaden zum Kleben, Zählen in einem Gang. Erweitert: freies Zeichnen mit Pfeilen und Wörtern, Zählen in zwei Gängen mit Tabelle. Vor dem Austeilen erhält Blatt B, wer beim Zeichnen von Gegenständen Unterstützung braucht.",
+   "schwierig": "Ein Kind will nichts malen, weil es „das nicht kann“: Es zeichnet nur das, was sich beim Treten bewegt. Die Kette wird zum Vorderrad gemalt: nicht berichtigen, als Streitfrage aufnehmen. Beim Zählen läuft das Hinterrad nach: Bremse leicht anlegen und die Drehung langsam wiederholen.",
+   "momente": "In der Konferenz: Vergleicht das Kind Verbindungen oder nur das Aussehen? Beim Fingerzeigen: Läuft der Finger ohne Sprung vom Pedal bis zum Reifen? Beim roten Verbessern: Ändert es die Verbindung selbst oder nur Einzelheiten? Dort zeigt sich, ob die Wirkungskette verstanden ist."
+  }
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Antrieb A",
+   "s": {
+    "titel": "Vom Fuß zum Hinterrad",
+    "klasse": "2",
+    "lin": "2",
+    "groesse": 15
+   },
+   "bs": [
+    {
+     "typ": "aufgabe",
+     "anw": "Male dazu: Was bringt dein Treten zum Hinterrad?",
+     "z": 0
+    },
+    {
+     "typ": "bild",
+     "src": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 330'%3E%3Cg stroke='%23222' fill='none' stroke-linecap='round' stroke-linejoin='round' stroke-width='5'%3E%3Ccircle cx='130' cy='215' r='105'/%3E%3Ccircle cx='470' cy='215' r='105'/%3E%3Cpath d='M130 215L270 222L232 95L130 215M232 95L405 98M270 222L415 125M405 98L470 215M232 95L224 68M405 98L392 58L425 52'/%3E%3Cpath d='M198 66H254' stroke-width='11'/%3E%3C/g%3E%3Cg fill='%23222'%3E%3Ccircle cx='130' cy='215' r='6'/%3E%3Ccircle cx='470' cy='215' r='6'/%3E%3Ccircle cx='270' cy='222' r='6'/%3E%3C/g%3E%3C/svg%3E",
+     "ratio": 0.55,
+     "breite": 100
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Prüfe am Rad. Verbessere in Rot. Was ist neu?",
+     "z": 3,
+     "lin": "2",
+     "loesung": "Die Pedale drehen das vordere Zahnrad. Die Kette geht nach hinten und dreht das Hinterrad."
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "⭐⭐ Ich drehe die Pedale 1 Mal.",
+       "Gang A",
+       "Gang B"
+      ],
+      [
+       "So oft dreht sich das Hinterrad:",
+       "",
+       ""
+      ]
+     ],
+     "zl": 2,
+     "sp": 3,
+     "breiten": "gleich"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Antrieb B (Basis)",
+   "s": {
+    "titel": "Vom Fuß zum Hinterrad",
+    "klasse": "2",
+    "lin": "2",
+    "groesse": 15
+   },
+   "bs": [
+    {
+     "typ": "aufgabe",
+     "anw": "Klebe die Zahnräder auf die Kreise. Setze das Pedal an. Lege die Kette mit dem Faden.",
+     "z": 0
+    },
+    {
+     "typ": "bild",
+     "src": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 330'%3E%3Cg stroke='%23222' fill='none' stroke-linecap='round' stroke-linejoin='round' stroke-width='5'%3E%3Ccircle cx='130' cy='215' r='105'/%3E%3Ccircle cx='470' cy='215' r='105'/%3E%3Cpath d='M130 215L270 222L232 95L130 215M232 95L405 98M270 222L415 125M405 98L470 215M232 95L224 68M405 98L392 58L425 52'/%3E%3Cpath d='M198 66H254' stroke-width='11'/%3E%3C/g%3E%3Cg fill='%23222'%3E%3Ccircle cx='130' cy='215' r='6'/%3E%3Ccircle cx='470' cy='215' r='6'/%3E%3Ccircle cx='270' cy='222' r='6'/%3E%3C/g%3E%3Cg stroke='%23777' fill='none' stroke-width='2.5' stroke-dasharray='7 6'%3E%3Ccircle cx='270' cy='222' r='46'/%3E%3Ccircle cx='130' cy='215' r='22'/%3E%3C/g%3E%3C/svg%3E",
+     "ratio": 0.55,
+     "breite": 100
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Prüfe am Rad. Verbessere in Rot. Was ist neu?",
+     "z": 3,
+     "lin": "2",
+     "loesung": "Die Pedale drehen das vordere Zahnrad. Die Kette geht nach hinten und dreht das Hinterrad."
+    }
+   ]
+  }
+ ]
+}

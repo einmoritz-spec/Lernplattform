@@ -1,0 +1,809 @@
+{
+ "thema": "sachunterricht/tiere-winter",
+ "titel": "Einmal geweckt, zehn Tage Vorrat weg: Rechnen für den Igel",
+ "kurz": "Im Planspiel führen die Kinder das Energiekonto eines Igels an drei Orten, urteilen, welche Störungen vermeidbar sind, und gestalten ein Hinweisschild.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Die Lebensbedingungen des Igels im Winter analysieren und das Verhalten von Menschen dazu beurteilen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "selbst"
+   ],
+   "quelle": {
+    "id": "th26-s-2",
+    "t": "Lebensbedingungen ausgewählter Tiere analysieren und beurteilen."
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, warum Störungen im Winter für einen Igel gefährlich sind und was Menschen tun können.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "im Planspiel mit dem Energiekonto",
+     "mass": "Runde für Runde richtig",
+     "inhalt": "den Vorrat eines Igels",
+     "op": "berechnen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit 20 Zehnerstangen, die weggelegt werden",
+     "erw": "auch rückwärts: den nötigen Startvorrat für acht Wachtage"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an den Ergebnissen der drei Orte",
+     "mass": "mit den Zahlen aus dem Konto",
+     "inhalt": "",
+     "op": "vergleichen",
+     "nach": "an welchem Ort der Igel den Winter schafft"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satz „Hier reicht der Vorrat nicht, weil …“",
+     "erw": "mit der Zahl der Störungen, die der Vorrat höchstens aushält"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "nach dem Spiel",
+     "mass": "begründet",
+     "inhalt": "",
+     "op": "beurteilen",
+     "nach": "ob Menschen eine Störung verhindern können"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "durch Sortieren der Ereigniskarten in „verhinderbar“ und „nicht verhinderbar“",
+     "erw": "mit einer Grenze des Spiels und dem Fall des Rehs"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "für einen Weg oder den Schulgarten",
+     "mass": "mit einer Regel und einer Zahl als Grund",
+     "inhalt": "ein Hinweisschild",
+     "op": "gestalten"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit den Satzbausteinen der Karte",
+     "erw": "mit eigenem Text für Menschen, die den Igel nicht kennen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Ein Hund im Laubhaufen",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Vier Ecken"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Zeigt das Bild vom Igel im Laub und liest vor: „Ein Hund rennt vom Weg, stöbert im Laubhaufen und bellt. Der Igel darin wacht auf. Dann geht der Hund weiter.“\nFragt: „Wie schlimm ist das?“ Richtet vier Ecken ein: gar nicht, ein bisschen, ziemlich, lebensgefährlich.\nLässt je Ecke einen Grund nennen.\nStellt die Frage: „Ist ein einziges Wecken wirklich ein Problem?“ und nennt die Zahl: „Ein Tag wach kostet so viel Kraft wie zehn Tage Schlaf.“",
+    "kinder": "Wählen eine Ecke und begründen, zum Beispiel „Er schläft ja wieder ein“ oder „Er hat dann keine Kraft mehr“.\nHören die Zahl und überlegen laut, ob sie ihre Ecke wechseln.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Bild Igel im Laub"
+     },
+     {
+      "typ": "frei",
+      "name": "4 Eckenschilder"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die Kinder legen ein Urteil fest, bevor sie rechnen. Die eine Zahl macht aus einer Meinung eine nachprüfbare Frage."
+   },
+   {
+    "phase": "Das Spiel verstehen",
+    "min": 10,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Erklärt das Modell: „200 Punkte sind das Fett im Herbst. 15 Runden sind fünf Monate, jede Runde 10 Tage. Schlafen kostet 10 Punkte je Runde.“\nSagt deutlich: „Die 200 Punkte sind für das Spiel erfunden.“\nSpielt zwei Runden vor, einmal „ungestört“, einmal „warmer Tag“.\nTeilt 12 Paare ein und gibt jedem Paar einen Ort: ruhiger Garten, Waldweg oder aufgeräumter Garten.",
+    "kinder": "Rechnen die zwei Vorführrunden mit: 200 − 10 = 190, 190 − 10 − 10 = 170.\nWiederholen die Regel mit eigenen Worten.\nHolen Kartenstapel und Konto.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Spielregel"
+     }
+    ],
+    "kommentar": "Ein vorgespielter Durchgang verhindert, dass Paare die Extrapunkte anders rechnen. Die erfundene Zahl wird als solche benannt."
+   },
+   {
+    "phase": "Planspiel: Fünf Monate Winter",
+    "min": 20,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Lernspiel",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Lässt die Stapel mischen und verdeckt legen.\nHält nach Runde 5 an: „Schätzt: Reicht euer Vorrat bis Runde 15?“\nGeht herum und lässt rechnen: „Wie viel fehlt noch bis zum Frühling?“\nSammelt die Endstände an der Tafel, getrennt nach Orten.",
+    "kinder": "Ein Kind deckt auf und liest, das andere rechnet und schreibt, nach jeder Runde wird getauscht.\nSchreiben nach Runde 5 eine Schätzung an den Rand.\nSpielen bis Runde 15 oder bis der Vorrat leer ist, dann steht „leer“ mit der Rundenzahl.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Paar 1 Stapel mit 15 Ereigniskarten seines Ortes"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Stapel ruhiger Garten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Stapel Waldweg"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Stapel aufgeräumter Garten"
+     },
+     {
+      "typ": "frei",
+      "name": "für Basis-Paare je 20 Zehnerstangen"
+     }
+    ],
+    "kommentar": "Weil jeder Ort seinen festen Stapel hat, ändert das Mischen nur die Reihenfolge, nicht das Ergebnis. So hängt der Unterschied sichtbar am Ort.",
+    "auftrag": [
+     "20 Minuten",
+     "Führt das Konto eures Igels Runde für Runde.",
+     "Zu zweit, Rollen wechseln nach jeder Runde",
+     "Zehnerstangen, Spielregel auf dem Tisch",
+     "Fertig, wenn Runde 15 gerechnet oder der Vorrat leer ist.",
+     "Das Nachbarpaar desselben Ortes hat am Ende denselben Stand.",
+     "Energiekonto Seite 1"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt 20 Zehnerstangen aus und nimmt je Runde eine weg, bei Extrakarten eine oder zwei mehr."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Rechnet nach Runde 5 aus, wie viele Störungen der Vorrat noch verträgt."
+     }
+    ]
+   },
+   {
+    "phase": "Auswerten: Am Ort liegt es",
+    "min": 18,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Tafelbild entwickeln",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Vergleicht die Tafelspalten: „Ruhiger Garten 30 übrig, die anderen leer. Warum, wo doch alle mit 200 starten?“\nFragt: „Wie viele Störungen hält ein Igel aus?“ Lässt an 200 − 150 = 50 rechnen.\nLässt die Karten sortieren: „Was können Menschen verhindern?“ und rechnet für den Waldweg ohne Hund nach.\nLiest den Fall „Reh und Skifahrer“ vor: „Was ist anders als beim Igel?“",
+    "kinder": "Erklären: „Am Waldweg stört oft ein Hund.“\nRechnen: 50 Punkte reichen für 5 Tage wach.\nSortieren: Hund und Laub sind verhinderbar, warme Tage nicht.\nRechnen: Ohne Hund bleiben am Waldweg 30 Punkte.\nSagen zum Reh: „Es schläft nicht, aber die Flucht kostet viel Kraft.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "die Ereigniskarten der Paare"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Fall Reh"
+     }
+    ],
+    "kommentar": "Die zweite Rechnung ohne vermeidbare Karten zeigt, was Verhalten ändert. Das Reh prüft, ob die Einsicht über den Igel hinaus gilt."
+   },
+   {
+    "phase": "Bewegungspause: Winterschlaf",
+    "min": 4,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [],
+    "lehrer": "Spielt Winter: Bei „Ruhe“ rollen sich alle ein, bei „Hund“ springen alle auf und laufen auf der Stelle. Lässt danach die Hand aufs Herz legen.",
+    "kinder": "Rollen sich ein, springen auf und spüren den Unterschied im Puls.",
+    "medien": [],
+    "kommentar": "Der eigene Puls gibt dem Wort Kraftverbrauch eine Erfahrung, ohne den Igel nachzuahmen zu müssen."
+   },
+   {
+    "phase": "Ein Schild, das überzeugt",
+    "min": 20,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Stellt den Auftrag: „Am Waldweg oder im Schulgarten soll ein Schild stehen. Eine Regel, eine Zahl, ein Grund.“\nZeigt an der Tafel, was ein Schild lesbar macht: große Überschrift, wenige Wörter.\nLässt je zwei Paare ihre Entwürfe tauschen: „Versteht ein Spaziergänger in zehn Sekunden, was er tun soll?“",
+    "kinder": "Wählen Hund oder Laub, schreiben die Regel groß und begründen mit einer Zahl, zum Beispiel „Ein Tag wach kostet so viel wie zehn Tage Schlaf“.\nZeichnen ein Zeichen dazu, tauschen und verbessern.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Paar 1 Blatt A3, dicke Stifte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k7",
+      "name": "Satzbausteine"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Das Schild zwingt, die Erkenntnis auf eine Handlung zu verdichten und für Fremde verständlich zu begründen.",
+    "auftrag": [
+     "20 Minuten",
+     "Gestaltet ein Schild mit Regel und Zahl.",
+     "Zu zweit, dann Tausch mit einem anderen Paar",
+     "Satzbausteine, Konto",
+     "Fertig, wenn Regel, Zahl und Zeichen darauf stehen.",
+     "Das andere Paar liest zehn Sekunden und sagt die Regel.",
+     "Hinweisschild"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Setzt aus den Satzbausteinen Regel und Grund zusammen und zeichnet das Zeichen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibt Regel und Grund selbst und beantwortet auf der Rückseite, was das Spiel weglässt."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Noch einmal in die Ecken",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vier Ecken",
+     "Blitzlicht"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Liest den Satz vom Anfang noch einmal vor: „Wie schlimm ist ein Hund im Laubhaufen?“\nLässt neu in die Ecken gehen und wechseln begründen.\nFragt: „Was stimmt an unserem Spiel nicht mit dem echten Leben überein?“",
+    "kinder": "Wählen eine Ecke und begründen mit einer Zahl.\nSagen zum Beispiel „Echte Igel haben keine Punkte“ oder „Nicht jeder Hund weckt ihn für einen ganzen Tag“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "4 Eckenschilder"
+     },
+     {
+      "typ": "frei",
+      "name": "die Schilder"
+     }
+    ],
+    "kommentar": "Der Vergleich der beiden Eckenwahlen macht das Umdenken sichtbar. Die Modellkritik schützt davor, Spielzahlen für Messwerte zu halten."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Ein langer Winter",
+   "min": 8,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    1,
+    2
+   ],
+   "lehrer": "Sagt: „Dieses Jahr kommt der Frühling spät: 2 Runden mehr. Schafft es euer Igel noch? Rechnet.“",
+   "kinder": "Ziehen 2 Runden zu je 10 Punkten ab: Im ruhigen Garten bleiben 10, sonst ist der Vorrat schon leer. Besprechen, wann eine Störung jetzt zu viel wäre.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Rückseite des Energiekontos"
+    }
+   ],
+   "kommentar": "Lohnt sich für Paare, die früh fertig sind. Sie sehen, dass auch ohne Menschen eine knappe Reserve gefährlich werden kann."
+  },
+  "vorher": [
+   {
+    "t": "Drei Sorten Ereigniskarten drucken, schneiden und je Ort und Paar als Stapel in einen Umschlag legen",
+    "tage": 2
+   },
+   {
+    "t": "Vier Eckenschilder schreiben, A3-Blätter und 120 Zehnerstangen bereitlegen",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Ein Tag wach = 10 Tage Schlaf\n\n15 Runden × 10 = 150 Punkte zum Schlafen\n200 − 150 = 50 Punkte Rest\n\nRuhiger Garten: 30 übrig\nWaldweg: leer\nAufgeräumter Garten: leer\n\nVerhinderbar: Hund, Laub wegräumen\nNicht verhinderbar: warme Tage"
+   },
+   {
+    "id": "k2",
+    "name": "Spielregel",
+    "art": "text",
+    "text": "Start: 200 Punkte (erfunden für das Spiel).\nJede Runde: 10 Punkte für das Schlafen abziehen.\nSteht auf der Karte „extra“, auch diese Punkte abziehen.\nIst der Vorrat leer, bevor Runde 15 gerechnet ist, schafft der Igel den Winter nicht."
+   },
+   {
+    "id": "k3",
+    "name": "Stapel ruhiger Garten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 4,
+    "liste": [
+     {
+      "v": "ungestört: nur schlafen, sonst nichts",
+      "r": "",
+      "bild": "zeichen:leise",
+      "n": 13
+     },
+     {
+      "v": "warmer Tag: wach, 10 Punkte extra",
+      "r": "",
+      "bild": "zeichen:sonne",
+      "n": 2
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Stapel Waldweg",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 4,
+    "liste": [
+     {
+      "v": "ungestört: nur schlafen, sonst nichts",
+      "r": "",
+      "bild": "zeichen:leise",
+      "n": 9
+     },
+     {
+      "v": "warmer Tag: wach, 10 Punkte extra",
+      "r": "",
+      "bild": "zeichen:sonne",
+      "n": 2
+     },
+     {
+      "v": "Hund stöbert: wach, 10 Punkte extra",
+      "r": "",
+      "bild": "zeichen:nein",
+      "n": 4
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Stapel aufgeräumter Garten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 4,
+    "liste": [
+     {
+      "v": "ungestört: nur schlafen, sonst nichts",
+      "r": "",
+      "bild": "zeichen:leise",
+      "n": 9
+     },
+     {
+      "v": "warmer Tag: wach, 10 Punkte extra",
+      "r": "",
+      "bild": "zeichen:sonne",
+      "n": 2
+     },
+     {
+      "v": "Laub wird weggeräumt: neues Nest, 20 Punkte extra",
+      "r": "",
+      "bild": "zeichen:aufraeumen",
+      "n": 2
+     },
+     {
+      "v": "Hund stöbert: wach, 10 Punkte extra",
+      "r": "",
+      "bild": "zeichen:nein",
+      "n": 2
+     }
+    ]
+   },
+   {
+    "id": "k6",
+    "name": "Fall Reh",
+    "art": "text",
+    "text": "Ein Reh steht im Schnee. Es ist wach, bewegt sich wenig und spart Kraft. Da fahren Skifahrer abseits der Piste vorbei. Das Reh springt auf und flieht, so schnell wie im Sommer. Danach muss es mehr Nahrung suchen, und im Winter gibt es wenig davon."
+   },
+   {
+    "id": "k7",
+    "name": "Satzbausteine",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "basis",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Bitte bleibt auf dem Weg!",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Bitte Hunde an die Leine!",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Bitte lasst den Laubhaufen liegen!",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Hier schläft vielleicht ein Igel.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ein Tag wach kostet so viel wie zehn Tage Schlaf.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   }
+  ],
+  "sachanalyse": "Energie im Winter\n– Vor dem Winter frisst sich der Igel eine Fettschicht an [[wrb 277]]\n– Sein Winterschlaf kann bis zu fünf Monate dauern und hängt von der Temperatur ab [[wrb 277]]\n– Winterschläfer senken ihre Körpertemperatur drastisch [[nabuwi]]\n– Für den Igel ist errechnet, dass ein Tag bei Normaltemperatur so viel zählt wie zehn Tage Winterschlaf [[nabuwi]]\nStörungen\n– Eine Störung kann Winterschläfer ungeplant wecken und kostet Energie [[nabuwi]]\n– Aufgescheuchte Wildtiere fliehen mit voller Kraft, werden geschwächt, anfälliger für Krankheiten und müssen mehr Futter suchen [[hdw 13]]\n– Wege und Pisten nicht zu verlassen und den Hund bei sich zu halten, nimmt Rücksicht [[hdw 13]]\nHelfen\n– Ein Laubhaufen ist ein einfaches Quartier für Igel und andere Tiere [[gaf 70]]\n– Aufgenommen werden nur auffallend magere oder kranke Igel [[nabuigel]]",
+  "lernvoraussetzungen": "Die Kinder können im Zahlenraum bis 1000 sicher subtrahieren und multiplizieren, Regeln eines Spiels nachvollziehen und Meinungen begründen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "mehrschrittig subtrahieren und Ergebnisse prüfen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "eine Meinung mit einem Grund vertreten und ändern",
+     "kb": "selbst",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "Überschriften und kurze Sätze für ein Plakat formulieren",
+     "kb": "methode",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Ein Igel, der geweckt wird, schläft einfach weiter, als wäre nichts gewesen."
+    },
+    {
+     "t": "Im Winter muss man Igeln helfen, indem man sie ins Haus holt."
+    },
+    {
+     "t": "Zahlen im Spiel sind Messwerte aus der Natur."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Zehnerstangen und Satzbausteine für Paare, die beim Rechnen oder Schreiben unsicher sind",
+     "art": "diff"
+    },
+    {
+     "t": "Startvorrat für acht Wachtage und Modellkritik für schnelle Paare",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter Vorrat, Störung, verhinderbar an der Tafel",
+     "art": "sprache"
+    },
+    {
+     "t": "Stapel in Umschlägen mit dem Ortsnamen, damit nichts vertauscht wird",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "material": "Je Paar (12): 1 Stapel mit 15 Ereigniskarten im Umschlag, 1 Blatt A3, dicke Stifte, für Basis-Paare 20 Zehnerstangen\nFür alle: Bild Igel im Laub, 4 Eckenschilder\nJe Kind: Energiekonto",
+  "notizen": "Plan B\n– Zeit knapp: Jeder Ort wird nur bis Runde 10 gespielt und hochgerechnet.\n– Schild nur als Entwurf auf A4.\nErwartete Ergebnisse\n– Ruhiger Garten: 30 Punkte übrig. Waldweg: nach 210 nötigen Punkten leer. Aufgeräumter Garten: nach 230 nötigen Punkten leer.\n– Ohne vermeidbare Karten bleiben überall 30 Punkte.\n– Höchstens fünf zusätzliche Tage wach. Für acht Wachtage braucht er 230 Punkte.\nOrganisation\n– Das Ausscheiden eines Igels sachlich als Spielergebnis behandeln. Kein Paar „verliert“.\n– Kinder, die traurig sind, dürfen beim zweiten Rechnen den Igel retten.",
+  "dida": {
+   "exemplar": "Der Igel steht für Tiere, die im Winter mit einem Vorrat auskommen müssen. Die Frage, was eine Störung kostet, lässt sich auf Fledermaus, Reh oder rastende Vögel übertragen.",
+   "gegenwart": "Die Kinder sehen Igel im Herbst im Garten, gehen mit Hunden spazieren oder helfen beim Laubharken. Dass dabei jemand schlafen könnte, kommt ihnen selten in den Sinn.",
+   "zukunft": "Mit Modellen zu rechnen und ihre Grenzen zu benennen wird in den höheren Klassen überall gebraucht. Die Abwägung zwischen Ordnung im Garten und Schutz von Tieren ist eine erste ökologische Entscheidung.",
+   "struktur": "Vorrat, Verbrauch und Dauer hängen zusammen: Jede Störung erhöht den Verbrauch, während der Vorrat im Winter nicht mehr wächst. Ob eine Ursache vermeidbar ist, entscheidet, wer handeln kann.",
+   "zugang": "Der Hund im Laub ist eine kleine Szene, über die alle sofort eine Meinung haben. Die überraschende Zahl macht daraus ein Rechenproblem, das die Kinder selbst lösen können.",
+   "reduktion": "200 Punkte, feste Kosten und Ereignisse sind erfunden. Belegt sind nur das Verhältnis eines Wachtags zu zehn Schlaftagen und die mögliche Dauer von fünf Monaten. Dass eine Störung genau einen Tag wach hält, ist eine Spielregel und wird als Annahme ausgesprochen.",
+   "methodik": "Das Urteil vor dem Rechnen gibt der Stunde einen Vergleichspunkt. Drei feste Stapel statt Würfelglück machen die Orte vergleichbar. Paare statt Gruppen lassen jedes Kind rechnen. Erst das Schild fordert eine Handlung, die aus den Zahlen begründet ist.",
+   "diff": "Alle führen das Konto, vergleichen und gestalten. Basis rechnet handelnd mit Zehnerstangen und nutzt Satzbausteine. Erweitert berechnet die verbleibenden Störungen und den Startvorrat für acht Wachtage und schreibt das Schild frei. Die Lehrkraft gibt die Stangen, wenn zwei Runden falsch gerechnet sind.",
+   "schwierig": "Die Extrapunkte werden statt der Schlafpunkte abgezogen: die Regel noch einmal an einer Zeile zeigen. Kinder wollen den Igel ins Haus holen: auf die Rücksicht vor Ort lenken und sagen, dass nur kranke oder sehr magere Tiere versorgt werden. Spielzahlen werden für echt gehalten: nachfragen, was davon gemessen ist.",
+   "bildung": "Bildungsinhalt ist die Einsicht, dass menschliches Verhalten über die Lebensbedingungen eines Tieres mitentscheiden kann. Die Kinder erleben, dass sie ein Urteil ändern dürfen, wenn Zahlen dafür sprechen, und selbst Verantwortung übernehmen können.",
+   "lernaufgabe": "„Schafft euer Igel den Winter? Findet heraus, woran das liegt und was Menschen daran ändern könnten.“ Die Aufgabe verlangt mehr als Rechnen, weil nach der Ursache und nach dem eigenen Handeln gefragt wird.",
+   "momente": "Beim Spiel: Rechnet ein Kind vorausschauend, wie viel noch gebraucht wird? Beim Auswerten: Nennt es den Ort als Ursache? Beim Schild: Passt die Zahl zur Regel?"
+  },
+  "ziele": [
+   "Der Schüler kann im Planspiel mit dem Energiekonto Runde für Runde richtig den Vorrat eines Igels berechnen.",
+   "Der Schüler kann an den Ergebnissen der drei Orte mit den Zahlen aus dem Konto vergleichen, an welchem Ort der Igel den Winter schafft.",
+   "Der Schüler kann nach dem Spiel begründet beurteilen, ob Menschen eine Störung verhindern können.",
+   "Der Schüler kann für einen Weg oder den Schulgarten mit einer Regel und einer Zahl als Grund ein Hinweisschild gestalten."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Energiekonto Igel",
+   "s": {
+    "titel": "Energiekonto: Mein Igel im Winter",
+    "groesse": 13,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "typ": "text",
+     "text": "Mein Ort: …   Jede Runde kostet 10 Punkte. Extra-Karten kosten mehr.",
+     "align": "links",
+     "gr": "normal"
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Runde (10 Tage)",
+       "Karte",
+       "Ich rechne",
+       "Vorrat"
+      ],
+      [
+       "Start",
+       "",
+       "",
+       "200"
+      ],
+      [
+       "1",
+       "",
+       "",
+       ""
+      ],
+      [
+       "2",
+       "",
+       "",
+       ""
+      ],
+      [
+       "3",
+       "",
+       "",
+       ""
+      ],
+      [
+       "4",
+       "",
+       "",
+       ""
+      ],
+      [
+       "5",
+       "",
+       "",
+       ""
+      ],
+      [
+       "6",
+       "",
+       "",
+       ""
+      ],
+      [
+       "7",
+       "",
+       "",
+       ""
+      ],
+      [
+       "8",
+       "",
+       "",
+       ""
+      ],
+      [
+       "9",
+       "",
+       "",
+       ""
+      ],
+      [
+       "10",
+       "",
+       "",
+       ""
+      ],
+      [
+       "11",
+       "",
+       "",
+       ""
+      ],
+      [
+       "12",
+       "",
+       "",
+       ""
+      ],
+      [
+       "13",
+       "",
+       "",
+       ""
+      ],
+      [
+       "14",
+       "",
+       "",
+       ""
+      ],
+      [
+       "15",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 17,
+     "sp": 4,
+     "kopf": true,
+     "zh": 10,
+     "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "grau",
+     "align": "links"
+    },
+    {
+     "typ": "umbruch"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Am Ende: Wie viele Punkte hat dein Igel? Hat er den Winter geschafft?",
+     "loesung": "Ruhiger Garten: 30 Punkte, geschafft. Waldweg und aufgeräumter Garten: Der Vorrat ist vor dem Ende leer.",
+     "niveau": 0,
+     "z": 3,
+     "lin": "4"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Wie viele Tage wach hält ein Igel mit 200 Punkten aus? Rechne.",
+     "loesung": "200 − 15 × 10 = 50. 50 : 10 = 5 Tage wach.",
+     "niveau": 1,
+     "z": 4,
+     "lin": "4"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Welche Störungen können Menschen verhindern, welche nicht? Begründe.",
+     "loesung": "Verhinderbar: Hund (Leine, Weg) und Laub wegräumen (liegen lassen). Nicht verhinderbar: warme Tage, denn das Wetter macht niemand.",
+     "niveau": 0,
+     "z": 5,
+     "lin": "4"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Wie viele Punkte braucht ein Igel am Start, damit er acht Tage wach übersteht?",
+     "loesung": "150 + 8 × 10 = 230 Punkte",
+     "niveau": 3,
+     "z": 3,
+     "lin": "4"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Was lässt unser Spiel weg? Nenne zwei Dinge.",
+     "loesung": "Beispiele: Nicht jede Störung dauert gleich lang. Echte Igel haben unterschiedlich viel Fett. Krankheiten und Kälte fehlen.",
+     "niveau": 3,
+     "z": 4,
+     "lin": "4"
+    }
+   ]
+  }
+ ]
+}

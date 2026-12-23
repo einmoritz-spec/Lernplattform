@@ -1,0 +1,569 @@
+{
+ "thema": "mathe/teilbarkeit",
+ "titel": "Wann klatschen und stampfen wir gleichzeitig?",
+ "kurz": "Die Kinder klatschen und stampfen zwei Zahlenfolgen, markieren sie auf dem Streifen und sagen voraus, wann beide zusammenkommen.",
+ "klasse": "2",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "quellenThemen": [
+  "mathe/einmaleins"
+ ],
+ "plan": {
+  "grobziel": "Zahlen der Zweier- und Dreierreihe rhythmisch und auf dem Zahlenstreifen darstellen und gemeinsame Zahlen beschreiben",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode",
+    "sozial"
+   ],
+   "leitidee": "Muster, Strukturen und funktionaler Zusammenhang",
+   "quelle": {
+    "id": "th26-m-7",
+    "t": "Muster veranschaulichen/darstellen (z. B. mit Plättchen, rhythmisch)"
+   }
+  },
+  "amk": [
+   "Mathematisch darstellen",
+   "Mathematisch argumentieren"
+  ],
+  "kinderziel": "Heute finde ich Zahlen, die in zwei Reihen gleichzeitig vorkommen.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim gemeinsamen Zählen",
+     "mass": "im eigenen Takt genau",
+     "inhalt": "bei jeder zweiten oder dritten Zahl",
+     "op": "klatschen oder stampfen"
+    },
+    "th": [
+     "methode",
+     "selbst",
+     "sozial"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Zweiertakt und dem Zeigen der Zahlen an der Tafel",
+     "erw": "mit dem Dreiertakt und eigenem Mitzählen ohne Tafel"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "auf dem Zahlenstreifen bis 30",
+     "mass": "richtig",
+     "inhalt": "die Zahlen von zwei Reihen",
+     "op": "markieren"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mit mathematischen Objekten und Werkzeugen arbeiten"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "indem er zuerst Plättchen in Zweier- und Dreierschritten legt",
+     "erw": "indem er die Kreise ohne Plättchen und auch für ein eigenes Paar zieht"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an den doppelt markierten Zahlen",
+     "mass": "in einem Satz",
+     "inhalt": "",
+     "op": "beschreiben",
+     "nach": "welche Zahlen zu beiden Reihen gehören"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Bei … klatschen und stampfen wir, weil …“",
+     "erw": "mit dem Abstand zwischen den Doppelklängen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "vor dem Aufführen eines neuen Paares",
+     "mass": "mit einem Grund",
+     "inhalt": "den ersten Doppelklang",
+     "op": "vorhersagen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch argumentieren",
+     "Probleme mathematisch lösen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Paar 2 und 5",
+     "erw": "mit der Suche nach zwei Reihen, die sich zuerst bei 20 treffen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Die Klangprobe",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Lernspiel"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Klatscht leise den Takt und lässt bis 12 zählen.\nTeilt in Gruppe A und Gruppe B. Übt: A klatscht bei jeder zweiten Zahl (2, 4, 6 …).\nDann übt B: B stampft bei jeder dritten Zahl (3, 6, 9 …).\nStartet beide zusammen und zeigt dabei auf die Zahlen 1 bis 12 an der Tafel.\nFragt: „Wann war es besonders laut? Warum gerade da?“",
+    "kinder": "Zählen gemeinsam laut und langsam.\nÜben ihren Takt, erst einzeln, dann beide.\nHören bei 6 und 12 beides zugleich und rufen die Zahlen.\nVermuten: „Weil beide Gruppen dran sind.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Zahlen 1 bis 12 groß an der Tafel"
+     }
+    ],
+    "kommentar": "Der Rhythmus lässt die Doppelung hören, bevor sie gesehen wird. Das Ohr hat die Frage, die das Auge auf dem Streifen klärt."
+   },
+   {
+    "phase": "Auf dem Streifen: gelb und blau",
+    "min": 14,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Verteilt den Klangstreifen. Zeigt Streifen A: „Gelb um jede zweite Zahl, blau um jede dritte.“\nMacht bis 6 an der Tafel vor: eine Zahl hat beide Farben.\nFragt beim Herumgehen: „Zähl mir die gelben Zahlen vor. Wo kommt Blau dazu?“\nSchreibt die Doppelzahlen an und fragt: „Wann kommt nach 18 die nächste?“",
+    "kinder": "Kringeln einer zählt und zeigt, das andere malt; dann Wechsel.\nFinden 6, 12, 18, 24, 30 mit beiden Farben.\nSagen: „Immer in Sechserschritten.“\nSagen voraus: „Nach 30 kommt 36.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Buntstifte gelb und blau, je Paar 30 Plättchen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Lösung Streifen A"
+     }
+    ],
+    "kommentar": "Zwei Farben machen die Überschneidung sichtbar. Der Abstand von 6 zwischen den Doppelzahlen ist das Muster, das die Kinder später vorhersagen.",
+    "auftrag": [
+     "14 Minuten",
+     "Kreise gelb und blau ein. Finde die Zahlen mit beiden Farben.",
+     "Zu zweit, abwechselnd",
+     "Plättchen, Tafelbeispiel",
+     "Fertig, wenn alle Aufgaben zu A gelöst sind.",
+     "Paar neben euch vergleichen",
+     "Streifen A"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt zuerst Plättchen auf jede zweite und jede dritte Zahl und malt dann erst die Kreise. Dort, wo zwei Plättchen liegen, ist es doppelt."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Malt ohne Plättchen und beschreibt, wie weit die Doppelzahlen auseinander liegen."
+     }
+    ]
+   },
+   {
+    "phase": "Aufführen und prüfen",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Rollenspiel",
+     "Beobachten"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Lässt A und B noch einmal bis 30 musizieren, dazu schlägt sie den Takt.\nVorher fragt sie: „Bei welchen Zahlen wird es doppelt laut? Zeigt auf eurem Streifen mit.“\nStoppt bei 18 und lässt voraussagen.\nBestätigt am Schluss: „Die Zahlen, die in beiden Reihen sind: 6, 12, 18, 24, 30.“",
+    "kinder": "Klatschen und stampfen bis 30 im Takt, eine Person je Gruppe zählt laut.\nZeigen mit dem Finger auf dem Streifen mit.\nSagen bei 18 voraus: „Bei 24 wieder.“\nPrüfen: Die lauten Stellen sind die mit beiden Farben.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Die Aufführung prüft das Geschriebene. Wer sich beim Markieren vertan hat, hört den Unterschied."
+   },
+   {
+    "phase": "Neues Paar, neuer Klang",
+    "min": 9,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Sagt: „Wählt 2 und 5 oder 3 und 4. Erst tippen: Wo klingt es zum ersten Mal doppelt?“\nLässt tippen, bevor gekringelt wird.\nLässt jede Gruppe ihr Paar leise vorspielen.\nFragt: „War euer Tipp richtig? Woran lag es?“",
+    "kinder": "Tippen, kringeln auf Streifen B und prüfen.\nPaar 2 und 5 findet 10, 20, 30. Paar 3 und 4 findet 12 und 24.\nSpielen ihr Paar leise vor.\nSchnelle Gruppen suchen Reihen, die sich erst bei 20 treffen.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Der Tipp vor dem Kringeln zwingt, das Muster zu nutzen, statt es abzulesen.",
+    "auftrag": [
+     "9 Minuten",
+     "Tippt und prüft den ersten Doppelklang eures Paares.",
+     "In Vierergruppen mit zwei Paaren",
+     "Streifen A als Vorbild",
+     "Fertig, wenn Streifen B zeigt, wo es doppelt klingt.",
+     "Leises Vorspielen",
+     "Streifen B"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Wählt 2 und 5, legt Plättchen und kringelt danach."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Sucht zusätzlich zwei Reihen, die sich zum ersten Mal bei 20 treffen, und spielt sie vor."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Wann beide?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Smileys"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Zeigt die Tafelsätze: „2 und 3: 6, 12, 18 …“ „2 und 5: 10, 20 …“ „3 und 4: 12, 24 …“\nFragt: „Was haben die Listen gemeinsam?“\nLässt einen Satz vervollständigen: „Beide klingen bei …, weil …“\nSmileys: „Ich kann vorhersagen, wann es doppelt klingt.“",
+    "kinder": "Entdecken: „Die erste Zahl kommt immer wieder.“\nErklären: „Bei 6 ist es ein Zweier und ein Dreier.“\nMalen auf ihrem Blatt ein Gesicht.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel"
+     }
+    ],
+    "kommentar": "Der Satz hält fest, dass eine Zahl zu zwei Reihen gehören kann. Das Vergleichen der Paare zeigt, dass es nicht am Zweier und Dreier liegt."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Dreiklang",
+   "min": 6,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Halbkreis",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    1,
+    4
+   ],
+   "lehrer": "Fragt: „Eine dritte Gruppe schnipst bei jeder sechsten Zahl. Wann klingen alle drei?“\nLässt tippen und dann bis 18 musizieren.",
+   "kinder": "Tippen und spielen mit drei Klängen. Hören: Bei 6, 12, 18 klingen alle drei, weil jede Sechserzahl auch in den beiden anderen Reihen ist.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Platz im Halbkreis"
+    }
+   ],
+   "kommentar": "Die Kinder sehen, dass eine Reihe in zwei anderen enthalten sein kann. Lohnt sich, wenn das Kringeln schnell ging."
+  },
+  "material": "Je Kind 1 Klangstreifen, Buntstifte gelb und blau\nJe Paar 30 kleine Plättchen\nTafel mit Zahlen 1 bis 12\nFür die Reserve: freie Fläche im Halbkreis",
+  "notizen": "Plan B\n– Zu laut: nur leise mit zwei Fingern tippen und mit der Fußspitze stampfen.\n– Zeit knapp: Aufführen nur bis 18, Streifen B beginnen.\nErwartete Ergebnisse\n– A: beide Farben bei 6, 12, 18, 24, 30; danach 36.\n– B: 2 und 5 bei 10, 20, 30. 3 und 4 bei 12, 24.\n– 20 als erster Treffpunkt: 4 und 5 (auch 4 und 10).\nOrganisation\n– Gruppe B stampft im Sitzen, damit die Zahlen hörbar bleiben. Lautstärke vorher verabreden.",
+  "sachanalyse": "Vielfache und Reihen\n– Teiler und Vielfaches hängen zusammen: a teilt b genau dann, wenn b ein Vielfaches von a ist [[padbue15 41]]\n– Ob die Division ohne Rest aufgeht, lässt sich mit einer passenden Malaufgabe prüfen [[padbue15 17]]\n– Auf dem Zahlenstrahl sind manche Zahlen mit vielen gleich langen Sprüngen erreichbar, 11 und 13 nur in Einerschritten [[padbue15 39–43]]\n– Für die Teilbarkeit durch 6 werden die Regeln für 2 und 3 verbunden [[padbue15 120]]\nReihen verstehen\n– Multiplikation heißt, mit gleich großen Gruppen zu handeln, sie ist mehr als wiederholtes Addieren [[pkarsv 26]]\n– Die Gruppensprache, etwa „3 Vierer“, hilft, mehr als nur eine Wortfolge zu lernen [[pkarsv 44]]\n– Vor dem Aufsagen der Reihen muss die Vorstellung gleicher Gruppen angelegt sein [[pka1x1 1]]",
+  "lernvoraussetzungen": "Die Kinder zählen sicher bis 36 und kennen die ersten Malaufgaben der Zweier- und Dreierreihe. Sie können kurze Sätze lesen. Zu zweit abwechselnd arbeiten ist eingeübt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "sicher bis 30 vorwärts zählen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "Zweier- und Dreierschritte kennen",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "im gemeinsamen Takt mitmachen und warten",
+     "kb": "selbst",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "einen Zahlenstreifen der Reihe nach ablesen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Jede Zahl gehört nur zu einer Reihe."
+    },
+    {
+     "t": "Wer jede zweite Zahl klatscht, klatscht schon bei der 1."
+    },
+    {
+     "t": "Zwei Reihen treffen sich immer erst beim Ergebnis der beiden Zahlen."
+    }
+   ],
+   "kons": [
+    {
+     "art": "diff",
+     "t": "Plättchen zum Legen vor dem Kringeln für unsichere Zählende"
+    },
+    {
+     "art": "diff",
+     "t": "Treffpunkt 20 finden für schnelle Gruppen"
+    },
+    {
+     "art": "sprache",
+     "t": "Satzmuster „Bei … klingt es doppelt, weil …“"
+    },
+    {
+     "art": "orga",
+     "t": "Gruppen A und B räumlich trennen"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Streifen kopieren, Plättchen abzählen, Zahlen 1 bis 12 an die Tafel schreiben",
+    "tage": 1
+   },
+   {
+    "t": "Gelbe und blaue Stifte an jedem Platz prüfen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Lösung Streifen A",
+    "art": "text",
+    "text": "Gelb (jede 2. Zahl): 2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22, 24, 26, 28, 30\nBlau (jede 3. Zahl): 3, 6, 9, 12, 15, 18, 21, 24, 27, 30\nBeide Farben: 6, 12, 18, 24, 30"
+   }
+  ],
+  "dida": {
+   "exemplar": "Zwei gleichzeitig laufende Takte stehen für alle Muster, die sich überlagern, etwa Busse, die im 10- und 15-Minuten-Abstand fahren, oder Lichter, die verschieden blinken. Gemeinsame Vielfache werden hier ohne den Fachbegriff erlebbar.",
+   "gegenwart": "Zweitklässler kennen Klatschspiele und Abzählreime und haben eben die ersten Reihen gelernt. Der Takt gehört zu ihrem Spiel. Dass an manchen Zahlen zwei Spiele zusammentreffen, hören sie, bevor sie es rechnen können.",
+   "zukunft": "Die doppelt markierten Zahlen sind später die gemeinsamen Vielfachen, die beim Vergleichen von Brüchen und bei Teilbarkeit durch 6 gebraucht werden. Das Vorhersagen nach einem Takt übt das Arbeiten mit Mustern.",
+   "struktur": "Eine Zahl kann Glied zweier Reihen sein. Die Treffer wiederholen sich im gleichen Abstand. Der erste Treffer ist nicht immer das Produkt der beiden Zahlen, wie 4 und 10 bei 20 zeigen.",
+   "zugang": "Die lauten Stellen wecken die Frage, warum es genau dort kracht. Die Kinder kommen über Bewegung hinein, die Farben halten das Gehörte fest und erlauben das Nachschauen.",
+   "reduktion": "Nur Zahlen bis 36 und die Reihen 2, 3, 4, 5 (und 10 in der Erweiterung). Teiler, Primzahlen und der Name „kleinstes gemeinsames Vielfaches“ bleiben weg, denn die Stunde braucht nur das Erkennen der Überschneidung.",
+   "methodik": "Erst klingt das Muster, dann wird es gezeichnet, dann prüft die Aufführung das Blatt. So ist jede Darstellung an die andere gebunden. Das neue Paar kommt zuletzt, weil vorher kein Muster vorhanden ist, aus dem man tippen könnte.",
+   "diff": "Alle musizieren, kringeln und tippen. Basis: Plättchen legen vor dem Kringeln und das Paar 2 und 5. Erweitert: ohne Plättchen, Abstände beschreiben, Reihen mit Treffen bei 20 suchen. Die Lehrkraft entscheidet nach den ersten Zahlen auf Streifen A.",
+   "schwierig": "Kinder zählen beim Überspringen die Startzahl mit: beim Kringeln auf 2, 4, 6 laut mitzählen. Beide Farben verschmieren: nur Kreise, gelb innen, blau außen. Beim Klatschen kommt der Takt aus dem Tritt: langsamer zählen und auf der Tafel zeigen."
+  },
+  "ziele": [
+   "Der Schüler kann beim gemeinsamen Zählen im eigenen Takt genau bei jeder zweiten oder dritten Zahl klatschen oder stampfen.",
+   "Der Schüler kann auf dem Zahlenstreifen bis 30 richtig die Zahlen von zwei Reihen markieren.",
+   "Der Schüler kann an den doppelt markierten Zahlen in einem Satz beschreiben, welche Zahlen zu beiden Reihen gehören.",
+   "Der Schüler kann vor dem Aufführen eines neuen Paares mit einem Grund den ersten Doppelklang vorhersagen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Klangstreifen",
+   "s": {
+    "titel": "Klatschen und stampfen",
+    "klasse": "2",
+    "groesse": 15,
+    "lin": "2"
+   },
+   "bs": [
+    {
+     "typ": "text",
+     "text": "**A** Kreise gelb ein: jede zweite Zahl. Kreise blau ein: jede dritte Zahl."
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "1",
+       "2",
+       "3",
+       "4",
+       "5",
+       "6",
+       "7",
+       "8",
+       "9",
+       "10"
+      ],
+      [
+       "11",
+       "12",
+       "13",
+       "14",
+       "15",
+       "16",
+       "17",
+       "18",
+       "19",
+       "20"
+      ],
+      [
+       "21",
+       "22",
+       "23",
+       "24",
+       "25",
+       "26",
+       "27",
+       "28",
+       "29",
+       "30"
+      ]
+     ],
+     "zl": 3,
+     "sp": 10,
+     "kopf": false,
+     "zh": 10,
+     "breiten": "gleich",
+     "align": "mitte",
+     "linien": "alle",
+     "farbe": "grau"
+    },
+    {
+     "typ": "aufgabe",
+     "niveau": 1,
+     "anw": "Wo sind beide Farben? Schreibe die Zahlen auf.",
+     "z": 1,
+     "lin": "2",
+     "loesung": "6, 12, 18, 24, 30"
+    },
+    {
+     "typ": "aufgabe",
+     "niveau": 2,
+     "anw": "Nach 30 geht es weiter. Wann klingt es das nächste Mal doppelt?",
+     "z": 1,
+     "lin": "2",
+     "loesung": "bei 36"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "B: Wähle 2 und 5 oder 3 und 4. Tippe zuerst: Bei welcher Zahl klingen beide zum ersten Mal? Dann kreise unten gelb und blau ein.",
+     "z": 1,
+     "lin": "2",
+     "loesung": "2 und 5: bei 10. 3 und 4: bei 12."
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "1",
+       "2",
+       "3",
+       "4",
+       "5",
+       "6",
+       "7",
+       "8",
+       "9",
+       "10"
+      ],
+      [
+       "11",
+       "12",
+       "13",
+       "14",
+       "15",
+       "16",
+       "17",
+       "18",
+       "19",
+       "20"
+      ],
+      [
+       "21",
+       "22",
+       "23",
+       "24",
+       "25",
+       "26",
+       "27",
+       "28",
+       "29",
+       "30"
+      ]
+     ],
+     "zl": 3,
+     "sp": 10,
+     "kopf": false,
+     "zh": 10,
+     "breiten": "gleich",
+     "align": "mitte",
+     "linien": "alle",
+     "farbe": "grau"
+    },
+    {
+     "typ": "aufgabe",
+     "niveau": 3,
+     "anw": "Finde zwei Reihen, die sich zum ersten Mal bei 20 treffen.",
+     "z": 1,
+     "lin": "2",
+     "loesung": "4 und 5"
+    }
+   ]
+  }
+ ]
+}

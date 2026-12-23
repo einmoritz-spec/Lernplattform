@@ -1,0 +1,609 @@
+{
+ "thema": "mathe/schriftliche-division",
+ "titel": "144 klug zerlegen: Viele Wege zu einem Sechstel",
+ "kurz": "Jedes Kind zerlegt 144 auf seine Art, die Gruppe einigt sich im Placemat auf einen klugen Weg und überträgt ihn auf neue Zahlen.",
+ "klasse": "3",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "quellenThemen": [
+  "mathe/division"
+ ],
+ "plan": {
+  "grobziel": "Größere Zahlen beim halbschriftlichen Teilen in passende Teilstücke zerlegen und Rechenwege vergleichen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Zahl und Operation",
+   "quelle": {
+    "id": "th26-m-3",
+    "t": "Aufgaben mündlich und halbschriftlich unter Anwendung verschiedener Rechenstrategien flexibel und sicher lösen"
+   }
+  },
+  "amk": [
+   "Probleme mathematisch lösen",
+   "Mathematisch argumentieren"
+  ],
+  "kinderziel": "Heute zerlege ich große Zahlen so, dass ich leicht teilen kann.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "im eigenen Feld des Placemats",
+     "mass": "in passende Stücke der Sechserreihe",
+     "inhalt": "die Zahl 144",
+     "op": "zerlegen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "II",
+    "pk": [
+     "Probleme mathematisch lösen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit den Stückkarten 6, 12, 30, 60 und 120",
+     "erw": "mit zwei verschiedenen Zerlegungen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit dem Addieren der Teilergebnisse",
+     "mass": "vollständig und richtig",
+     "inhalt": "das Ergebnis",
+     "op": "bestimmen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "pk": [
+     "Probleme mathematisch lösen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit den Teilergebnissen unter jeder Stückkarte",
+     "erw": "mit der Probe durch Malnehmen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Vergleich in der Vierergruppe",
+     "mass": "mit den Wörtern „teilbar“ und „Stück“",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum die Zerlegung 100 + 44 nicht sofort weiterhilft"
+    },
+    "th": [
+     "sozial",
+     "sach"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch argumentieren",
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen, welches Stück nicht in die Sechserreihe passt",
+     "erw": "mit einem Vorschlag, wie man 100 + 44 doch retten kann"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an den Aufgaben 96 : 4 und 175 : 5",
+     "mass": "nach der gemeinsam gefundenen Regel",
+     "inhalt": "eigene Zerlegungen",
+     "op": "anwenden"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "pk": [
+     "Probleme mathematisch lösen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit den Stückkarten der Vierer- und Fünferreihe",
+     "erw": "bei 156 : 6 mit möglichst wenigen Schritten, auch durch Abziehen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: 144 Bälle, 6 Netze",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Erzählen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zeichnet 6 Netze an die Tafel und schreibt 144 daneben: „Der Sportverein packt 144 Tischtennisbälle gleichmäßig in 6 Netze.“\nFragt: „Eher 10 oder eher 100 in jedem Netz? Warum?“\nHält die Grenzen fest: 6 · 10 = 60 ist zu wenig, 6 · 100 = 600 ist zu viel.\nStellt die Frage der Stunde: „Wie kann man 144 so zerlegen, dass das Teilen leicht wird?“",
+    "kinder": "Lesen die Aufgabe 144 : 6 mit.\nÜberschlagen: „Mit 10 reicht es nicht, mit 100 ist es viel zu viel.“\nSchätzen zum Beispiel: „Ungefähr 20 bis 30.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Netz mit einigen Bällen als Anschauung"
+     }
+    ],
+    "kommentar": "Die Überschlagsfrage gibt jedem eine Vorstellung von der Größe des Ergebnisses, bevor gerechnet wird. So fallen spätere Irrtümer auf."
+   },
+   {
+    "phase": "Mein Feld: Mein Weg",
+    "min": 6,
+    "soz": [
+     "ea"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Placemat"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Gibt jeder Vierergruppe ein A3-Blatt mit vier Feldern und einer Mitte.\nSagt: „Jedes Kind rechnet in seinem Feld seinen eigenen Weg. Zerlege die 144 in Stücke, die man durch 6 teilen kann.“\nBeobachtet, wer welche Stücke wählt, und merkt sich drei Wege für später.\nGibt Basiskindern die Stückkarten.",
+    "kinder": "Schreiben eigene Zerlegungen, etwa 60 + 60 + 24 oder 120 + 24.\nTeilen jedes Stück durch 6 und addieren die Ergebnisse.\nLegen als Basis die Stückkarten, bis sie zusammen 144 ergeben.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Stückkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 A3-Blatt Placemat, Stifte"
+     }
+    ],
+    "kommentar": "Ohne Vorgabe zeigt jedes Kind, wie groß seine Schritte sind. Dass es allein beginnt, sorgt dafür, dass mehrere Wege auf dem Tisch liegen.",
+    "auftrag": [
+     "6 Minuten",
+     "Zerlege 144 in Stücke und teile jedes durch 6.",
+     "Jedes Kind für sich",
+     "Stückkarten, Einmaleins mit 6",
+     "Fertig, wenn die Ergebnisse zusammengezählt sind.",
+     "Mit Malnehmen prüfen: Ergebnis mal 6",
+     "Placemat, eigenes Feld"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt die Stückkarten 120, 12 und 12 oder andere zusammen und addiert die Ergebnisse, die auf den Karten stehen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Findet zwei verschiedene Zerlegungen und markiert die kürzere."
+     }
+    ]
+   },
+   {
+    "phase": "Die Mitte: Welcher Weg ist klug?",
+    "min": 9,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Placemat",
+     "Mathekonferenz"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Sagt: „Dreht das Blatt. Jedes Kind liest die anderen Wege. Dann einigt euch in der Mitte auf den klügsten.“\nStellt nach 3 Minuten an alle Gruppen die Zusatzfrage: „Ein Kind zerlegt 144 in 100 + 44. Hilft das?“\nFragt an den Tischen: „Was macht euren Weg klug: wenige Stücke oder leichte Stücke?“",
+    "kinder": "Lesen reihum, fragen nach: „Woher kommt die 4?“\nRechnen 100 : 6 und merken: Es bleibt etwas übrig.\nSchreiben in die Mitte zum Beispiel: 120 + 24, also 20 + 4 = 24, Probe 24 · 6 = 144.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "frei",
+      "name": "Placemats"
+     }
+    ],
+    "kommentar": "Der Vergleich macht die Wahl der Stücke bewusst. Der Fall 100 + 44 zeigt, dass nicht jede Zerlegung nützt, und führt zur Regel.",
+    "auftrag": [
+     "9 Minuten",
+     "Vergleicht eure Wege und schreibt den klügsten in die Mitte.",
+     "In Vierergruppen, reihum",
+     "Fragekarte „100 + 44“ an der Tafel",
+     "Fertig, wenn Weg und Probe in der Mitte stehen.",
+     "Probe: Ergebnis mal 6",
+     "Gruppenfeld"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zeigt am eigenen Feld, welche Stücke die Karten waren, und prüft, ob 44 eine Sechserzahl ist."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Sucht eine Rettung für 100 + 44, ohne neu anzufangen."
+     }
+    ]
+   },
+   {
+    "phase": "Gruppen stellen vor",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Präsentation",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     3,
+     2
+    ],
+    "lehrer": "Hängt drei Gruppenfelder auf: eines mit kleinen Stücken, eines mit 120 + 24, eines mit anderem Weg.\nFragt: „Was ist gleich, was ist verschieden?“\nSchreibt 100 + 44 an: „100 : 6 geht nicht auf. Was kann man mit den übrigen 4 machen?“\nLässt die Regel formulieren und schreibt sie an.",
+    "kinder": "Erklären ihren Weg in zwei Sätzen.\nRetten 100 + 44: „100 sind 16 Sechser und 4 übrig. 4 + 44 = 48, das sind 8 Sechser. 16 + 8 = 24.“\nSagen die Regel: „Die Stücke sollen in der Reihe sein, dann geht es leicht.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "die Placemats, Magnete"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Gleiches Ergebnis bei verschiedenen Wegen zeigt, dass man wählen darf. Die Rettung von 100 + 44 nutzt das Übrige, statt den Weg als falsch abzutun."
+   },
+   {
+    "phase": "Dieselbe Regel an neuen Zahlen",
+    "min": 9,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Zeigt die Aufgabenkarten 96 : 4 und 175 : 5.\nSagt: „Wählt eure Stücke selbst. Vergleicht mit dem Partnerkind, welche Stücke weniger Arbeit machen.“\nLegt ein Blatt mit den Lösungen verdeckt ans Pult.",
+    "kinder": "Zerlegen zum Beispiel 96 in 80 + 16 und 175 in 150 + 25.\nTeilen, addieren, prüfen mit Mal.\nVergleichen und wählen den kürzeren Weg.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Aufgabenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Stückkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "je Kind ein Heft oder Blatt, Stifte"
+     }
+    ],
+    "kommentar": "Die Regel wird an neuen Teilern erprobt. Hier zeigt sich, ob die Kinder Stücke aus der passenden Reihe wählen oder nur die Zahlen von 144 wiederholen.",
+    "auftrag": [
+     "9 Minuten",
+     "Rechne 96 : 4 und 175 : 5 mit eigenen Stücken.",
+     "Zu zweit, erst jeder allein, dann vergleichen",
+     "Stückkarten und Einmaleins-Reihe",
+     "Fertig, wenn beide Aufgaben mit Probe im Heft stehen.",
+     "Partnerkind prüft mit Malnehmen.",
+     "Aufgabenkarten"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Rechnet 96 : 4 mit den Viererkarten 4, 8, 20, 40, 80 und 175 : 5 mit den Fünferkarten 5, 10, 25, 50, 100."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Rechnet zusätzlich 156 : 6, sucht den Weg mit den wenigsten Schritten und prüft auch 180 − 24."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Stücke wählen",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Exit-Ticket",
+     "Blitzlicht"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Fragt: „Welche Stücke habt ihr zuerst gesucht? Warum?“\nLässt auf einen Zettel schreiben: „128 : 4: Ich zerlege in ___ und ___, weil ___.“\nSammelt die Zettel ein und liest zwei vor.\nFragt: „Stimmt: Es gibt nur einen richtigen Weg?“",
+    "kinder": "Nennen: „Zehnfache zuerst“ oder „Doppelte“.\nSchreiben zum Beispiel: „120 und 8, weil beide in der Viererreihe sind.“\nAntworten: „Nein, aber die Stücke müssen passen.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Zettel, Stifte"
+     }
+    ],
+    "kommentar": "Die Zettel zeigen der Lehrkraft, wer passende Stücke wählt. Die Schlussfrage hält fest, dass Freiheit und Bedingung zusammengehören."
+   }
+  ],
+  "material": "6 A3-Blätter als Placemat (vier Felder und Mitte), dicke Stifte, Magnete\n1 Netz mit einigen Bällen zum Zeigen, Klebezettel für die Reflexion, Hefte\nEin Blatt mit den Lösungen für das Pult (Tafelbildtext)",
+  "notizen": "Plan B\n– Placemat unbekannt: in Partnerarbeit zwei Wege auf ein Blatt schreiben.\n– Kinder rechnen 100 : 6 als Sackgasse: am Tafelbild die Rettung gemeinsam durchführen.\nErwartete Ergebnisse\n– 144 : 6 = 24, 96 : 4 = 24, 175 : 5 = 35, 156 : 6 = 26, 128 : 4 = 32.\n– Sechserwege: 60 + 60 + 24, 120 + 24, 60 + 84, 90 + 54.\nOrganisation\n– Gruppen mit Kindern verschiedener Stärke mischen. Jede Gruppe stellt nur auf Nachfrage vor, drei Gruppen genügen.",
+  "sachanalyse": "Frei zerlegen, dann teilen\n– Beim schrittweisen Rechnen wählt man die Teilstücke des Dividenden selbst, im schriftlichen Verfahren sind sie vorgegeben [[pkbsr 6]]\n– Am Ende werden die Teilergebnisse addiert, etwa 100 + 50 + 6 bei 624 : 4 [[pkbsmdm 6]]\n– Ein Kind rechnet 852 : 3 mit den Stücken 600, 240 und 12 [[pkemhdiv1 pkemhdiv1:1]]\nWas beim Teilen erlaubt ist\n– 48 : 8 lässt sich als 40 : 8 plus 8 : 8 rechnen, der Dividend wird zerlegt [[pka1d1 3]]\n– Den Teiler darf man beim Teilen in der Regel nicht zerlegen [[pka1d1 3]]\n– Über die Umkehrung der Malaufgabe kann man jedes Ergebnis prüfen [[pkarsv 28]]\nHilfen und Übertragung\n– Eine Liste der Vielfachen hilft beim Einstieg, ersetzt aber das Einmaleins nicht auf Dauer [[pkemhdiv2 3]]\n– Aus kleinen Aufgaben lassen sich große ableiten: 15 : 5 = 3, also 150 : 5 = 30 [[pka1d1 3]]",
+  "lernvoraussetzungen": "Die Kinder beherrschen die meisten Einmaleinsaufgaben, kennen Zehnfache und können im Zahlenraum bis 1000 addieren. Halbschriftliches Teilen ist erst begonnen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Einmaleins und Zehnfache der Reihen 4, 5 und 6 nutzen",
+     "kb": "sach",
+     "tz": [
+      1,
+      4
+     ]
+    },
+    {
+     "t": "Zahlen bis 1000 sicher addieren und zerlegen",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "in der Gruppe nacheinander erklären und zuhören",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Jede Zerlegung der Zahl hilft beim Teilen."
+    },
+    {
+     "t": "Auch den Teiler darf man zerlegen.",
+     "b": [
+      "pka1d1",
+      "3"
+     ]
+    },
+    {
+     "t": "Die Teilergebnisse werden mit den Stücken verwechselt und addiert."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Stückkarten mit Ergebnis für Kinder, denen die Reihen fehlen",
+     "art": "diff"
+    },
+    {
+     "t": "Wege mit wenigen Schritten und Abziehen für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter Stück, teilbar, Teilergebnis am Beispiel zeigen",
+     "art": "sprache"
+    },
+    {
+     "t": "Placemat-Regeln vorher an einer Gruppe vormachen",
+     "art": "methode"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "A3-Blätter mit Placemat-Feldern vorbereiten",
+    "tage": 1
+   },
+   {
+    "t": "Stückkarten und Aufgabenkarten drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Netz mit Bällen und Tafelbild vorbereiten",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Stückkarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "basis",
+    "saetze": 4,
+    "liste": [
+     {
+      "v": "6 = 6 · 1\nErgebnis 1",
+      "r": "",
+      "bild": "",
+      "n": 3
+     },
+     {
+      "v": "12 = 6 · 2\nErgebnis 2",
+      "r": "",
+      "bild": "",
+      "n": 3
+     },
+     {
+      "v": "30 = 6 · 5\nErgebnis 5",
+      "r": "",
+      "bild": "",
+      "n": 2
+     },
+     {
+      "v": "60 = 6 · 10\nErgebnis 10",
+      "r": "",
+      "bild": "",
+      "n": 3
+     },
+     {
+      "v": "120 = 6 · 20\nErgebnis 20",
+      "r": "",
+      "bild": "",
+      "n": 2
+     },
+     {
+      "v": "4 = 4 · 1\nErgebnis 1",
+      "r": "",
+      "bild": "",
+      "n": 3
+     },
+     {
+      "v": "8 = 4 · 2\nErgebnis 2",
+      "r": "",
+      "bild": "",
+      "n": 3
+     },
+     {
+      "v": "20 = 4 · 5\nErgebnis 5",
+      "r": "",
+      "bild": "",
+      "n": 2
+     },
+     {
+      "v": "40 = 4 · 10\nErgebnis 10",
+      "r": "",
+      "bild": "",
+      "n": 2
+     },
+     {
+      "v": "80 = 4 · 20\nErgebnis 20",
+      "r": "",
+      "bild": "",
+      "n": 2
+     },
+     {
+      "v": "5 = 5 · 1\nErgebnis 1",
+      "r": "",
+      "bild": "",
+      "n": 2
+     },
+     {
+      "v": "10 = 5 · 2\nErgebnis 2",
+      "r": "",
+      "bild": "",
+      "n": 2
+     },
+     {
+      "v": "25 = 5 · 5\nErgebnis 5",
+      "r": "",
+      "bild": "",
+      "n": 2
+     },
+     {
+      "v": "50 = 5 · 10\nErgebnis 10",
+      "r": "",
+      "bild": "",
+      "n": 2
+     },
+     {
+      "v": "100 = 5 · 20\nErgebnis 20",
+      "r": "",
+      "bild": "",
+      "n": 2
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Aufgabenkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "96 : 4",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "175 : 5",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "★★ 156 : 6\nwenigste Schritte",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "144 Bälle in 6 Netze: 144 : 6\n6 · 10 = 60 zu wenig, 6 · 100 = 600 zu viel.\n\n60 + 60 + 24, also 10 + 10 + 4 = 24\n120 + 24, also 20 + 4 = 24\nProbe: 24 · 6 = 144\n\n100 + 44: 100 = 16 Sechser und 4. 4 + 44 = 48 = 8 Sechser. 16 + 8 = 24.\n\nRegel: Wähle Stücke aus der Reihe deines Teilers.\n\n96 : 4 = 24 (80 + 16: 20 + 4)\n175 : 5 = 35 (150 + 25: 30 + 5)\n156 : 6 = 26 (120 + 36: 20 + 6 oder 180 − 24: 30 − 4)"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Die Zahl kommt zurück",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    2
+   ],
+   "lehrer": "Sagt: „Denkt euch eine Zahl aus, die ohne Rest durch 6 geht. Gebt nur die Stücke an. Das Partnerkind findet Zahl und Ergebnis.“",
+   "kinder": "Nennen zum Beispiel die Stücke 60 und 18. Das Partnerkind rechnet 78 und 78 : 6 = 13 und prüft mit 13 · 6.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Zettel und Stift"
+    }
+   ],
+   "kommentar": "Vom Ergebnis rückwärts denken festigt die Verbindung von Stücken und Teilergebnis. Lohnt sich, wenn ein Paar mit 175 : 5 fertig ist."
+  },
+  "dida": {
+   "gegenwart": "Dritte Klassen teilen Sportgruppen, Stifte oder Plätzchen auf, oft mit Zahlen, die über das kleine Einmaleins hinausgehen. Bisher behelfen sie sich mit Probieren oder reihum Verteilen, was bei 144 mühsam wird.",
+   "zukunft": "Das Verfahren in Klasse 4 ist eine festgelegte Form derselben Idee: Stücke, Teilergebnisse, addieren. Wer frei zerlegt hat, versteht, warum dort Hunderter, Zehner und Einer genau in dieser Reihenfolge an die Reihe kommen.",
+   "struktur": "Der Dividend darf in Summanden geteilt werden, wenn jeder einzelne durch den Teiler teilbar ist; die Teilergebnisse addieren sich. Die Wahl der Stücke ist frei, der Teiler bleibt ganz. Malnehmen prüft das Ergebnis.",
+   "exemplar": "144 : 6 steht für jede Division, die man nicht auswendig kann. Die Zahl lässt viele Wege zu, auch ungünstige, sodass Kinder die Bedingung für eine nützliche Zerlegung selbst finden können.",
+   "zugang": "Die Geschichte mit den Netzen macht das Ziel klar, die Überschlagsfrage zieht alle hinein. Weil jedes Kind zuerst sein eigenes Feld hat, gibt es verschiedene Wege, die man vergleichen will.",
+   "reduktion": "Es werden nur Aufgaben ohne Rest und mit einstelligem Teiler gerechnet. Schriftliche Notation, Stellenwertsprechweise und die Regel zum Abziehen als Verfahren bleiben weg. „Stück“ ersetzt den Ausdruck Teildividend.",
+   "methodik": "Das Placemat ordnet drei Schritte, die bei bloßer Gruppenarbeit verschwimmen: allein denken, vergleichen, einigen. Ein vorgemachter Weg an der Tafel würde die Vielfalt verhindern, aus der die Regel entsteht. Die Frage nach 100 + 44 wird absichtlich erst in der Mitte gestellt, wenn jedes Kind eigene Wege hat.",
+   "diff": "Alle zerlegen 144, vergleichen und wenden die Regel an. Basis legt mit Stückkarten, deren Teilergebnisse draufstehen. Erweitert sucht mehrere Wege, rettet 100 + 44 und probiert 156 : 6 mit Abziehen. Wer nach zwei Minuten kein Stück notiert hat, bekommt die Karten und beginnt mit 60.",
+   "schwierig": "Stücke, die nicht durch 6 gehen: am Malreihenblatt prüfen lassen. Kinder addieren die Stücke statt der Ergebnisse: beide Zeilen farbig schreiben und fragen, was in ein Netz kommt. Eine Gruppe lässt das lauteste Kind entscheiden: Reihum je ein Argument nennen lassen."
+  },
+  "ziele": [
+   "Der Schüler kann im eigenen Feld des Placemats in passende Stücke der Sechserreihe die Zahl 144 zerlegen.",
+   "Der Schüler kann mit dem Addieren der Teilergebnisse vollständig und richtig das Ergebnis bestimmen.",
+   "Der Schüler kann beim Vergleich in der Vierergruppe mit den Wörtern „teilbar“ und „Stück“ begründen, warum die Zerlegung 100 + 44 nicht sofort weiterhilft.",
+   "Der Schüler kann an den Aufgaben 96 : 4 und 175 : 5 nach der gemeinsam gefundenen Regel eigene Zerlegungen anwenden."
+  ]
+ },
+ "blaetter": []
+}

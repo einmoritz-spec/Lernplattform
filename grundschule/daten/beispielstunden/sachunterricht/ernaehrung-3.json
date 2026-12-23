@@ -1,0 +1,517 @@
+{
+ "thema": "sachunterricht/ernaehrung",
+ "titel": "Fünf Hände voll: Wie viel Obst und Gemüse passt in meinen Tag?",
+ "kurz": "Die Kinder messen mit der eigenen Hand Portionen ab, probieren ohne Zwang und verteilen an fünf Fingern Obst und Gemüse auf einen Tag.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Obst und Gemüse mit der eigenen Hand in Portionen messen und als Teil gesunden Essens beurteilen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode",
+    "selbst"
+   ],
+   "quelle": {
+    "id": "th26-s-5",
+    "t": "Lebensmittel nach Kriterien einer gesunden Ernährung beurteilen"
+   }
+  },
+  "kinderziel": "Heute messe ich mit meiner Hand, wie viel Obst und Gemüse in meinen Tag passt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Greifen in der Obstschale",
+     "mass": "passend",
+     "inhalt": "eine Portion mit der eigenen Hand",
+     "op": "abmessen"
+    },
+    "th": [
+     "methode",
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit einer großen Frucht, die die Hand allein füllt",
+     "erw": "mit vielen kleinen Stücken und dem Vergleich mit einer Erwachsenenhand"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an den fünf Fingern des Handumrisses",
+     "mass": "mit fünf verschiedenen Bildern",
+     "inhalt": "Obst und Gemüse für einen Tag",
+     "op": "darstellen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit drei Fingern und den Zeitenkarten Frühstück, Pause und Mittag",
+     "erw": "mit fünf Fingern in verschiedenen Farben und Gemüse in mindestens zwei Fingern"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am eigenen Handumriss",
+     "mass": "mit eigenen Worten",
+     "inhalt": "die fünf Hände voll Obst und Gemüse am Tag",
+     "op": "erklären"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf die Finger und Nennen der Früchte",
+     "erw": "mit einem Satz, warum eine große Hand eine größere Portion misst"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim gemeinsamen Probieren",
+     "mass": "ohne Abwerten",
+     "inhalt": "den eigenen Geschmack",
+     "op": "mitteilen"
+    },
+    "th": [
+     "selbst",
+     "sozial"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit Daumen oder „mag ich“ und „noch nicht“",
+     "erw": "mit einem Wort für den Geschmack wie süß, sauer oder saftig"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Zwei Hände greifen zu",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Stellt eine Schale mit halbierten Trauben in die Mitte. Wäscht sich sichtbar die Hände, greift eine Handvoll und legt sie auf einen Teller.\nBittet ein Kind mit gewaschenen Händen, daneben ebenfalls eine Handvoll zu legen.\nFragt: „Warum ist mein Häufchen größer?“\nSagt: „Eine Hand voll nennen wir eine Portion. Von Obst und Gemüse dürfen es am Tag fünf Hände voll sein.“ Zeigt fünf Finger und die Karte mit der Hand.\nFragt: „Misst du mit deiner Hand oder mit meiner?“",
+    "kinder": "Schauen zu und vergleichen die beiden Häufchen.\nVermuten: „Du hast eine große Hand.“\nZeigen fünf Finger und sprechen mit: „Fünf Hände voll.“\nAntworten: „Mit meiner Hand.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Schale mit halbierten Trauben, 2 Teller, Handtuch"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Merkbild fünf Hände"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Erzähltext und Ansagen"
+     }
+    ],
+    "kommentar": "Der sichtbare Unterschied zweier Häufchen macht ohne Waage klar, dass jedes Kind sein eigenes Maß bei sich trägt."
+   },
+   {
+    "phase": "Meine Hand voll",
+    "min": 10,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Vormachen",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Lässt alle Hände mit Seife waschen. Stellt jedem Tisch eine Platte mit Gurke, Möhre, Apfel, Paprika, Banane und Trauben hin.\nMacht vor: „Ich lege so viel auf meinen Teller, wie in meine eine Hand passt. Was ich angefasst habe, bleibt bei mir.“\nGeht herum und fragt: „Passt das noch in eine Hand? Was füllt die Hand ganz allein?“\nLässt zum Schluss mit dem Nachbarkind die Teller vergleichen.",
+    "kinder": "Waschen und trocknen die Hände.\nGreifen Stücke, prüfen in der offenen Hand und legen sie auf den eigenen Teller.\nSagen: „Die halbe Banane ist schon eine Hand voll.“ „Bei Trauben brauche ich viele.“\nVergleichen: „Meine Portion sieht anders aus als deine.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Tisch 1 Platte mit vorbereitetem Obst und Gemüse, je Kind 1 Teller und 1 Serviette"
+     }
+    ],
+    "kommentar": "Die Kinder messen an Stücken verschiedener Größe. So merken sie, dass eine Portion nicht eine Frucht ist, sondern das, was in die Hand passt.",
+    "auftrag": [
+     "10 Minuten",
+     "Lege eine Hand voll Obst und Gemüse auf deinen Teller.",
+     "Jedes Kind für sich am Gruppentisch",
+     "Vormachen der Lehrkraft, Merkbild an der Tafel",
+     "Fertig, wenn eine Hand voll auf dem Teller liegt.",
+     "Vergleiche mit dem Nachbarkind.",
+     "Portion mit der Hand abmessen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt eine große Frucht in die Hand, zum Beispiel eine halbe Banane oder einen Apfelschnitz mit Gurkenscheiben dazu, und zeigt: „Voll.“"
+     },
+     {
+      "n": "Erweitert",
+      "t": "Füllt die Hand mit vielen kleinen Stücken in mindestens zwei Sorten, zählt sie und vergleicht die Hand mit der Hand der Lehrkraft."
+     }
+    ]
+   },
+   {
+    "phase": "Probieren in der Runde",
+    "min": 8,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Beobachten",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Läutet die Probierrunde mit einem festen Satz ein: „Erst schauen, dann riechen, dann beißen.“\nSagt: „Niemand muss alles essen. Wer etwas nicht mag, sagt ‚noch nicht‘ und darf tauschen oder liegen lassen.“\nIsst selbst mit und fragt: „Was knackt? Was ist saftig? Was kennst du schon?“\nSagt nicht „gesund“ oder „ungesund“, sondern sammelt Geschmackswörter.",
+    "kinder": "Sprechen den Satz mit, riechen, probieren.\nSagen: „Die Paprika knackt.“ „Der Apfel ist süß.“ „Gurke noch nicht.“\nTauschen nur Stücke, die noch niemand angefasst hat, mit dem Löffel von der Platte.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "die gefüllten Teller, 1 Reststeller mit Löffel je Tisch"
+     }
+    ],
+    "kommentar": "Essen ohne Zwang und ohne Bewertung hält die Kinder offen für Neues. „Noch nicht“ lässt die Tür für ein nächstes Mal auf.",
+    "auftrag": [
+     "8 Minuten",
+     "Probiere und sage, wie es schmeckt.",
+     "In der Tischgruppe",
+     "Geschmackswörter der Lehrkraft",
+     "Fertig, wenn du ein Stück probiert oder angeschaut hast.",
+     "Daumenzeichen am Tisch",
+     "Probieren"
+    ]
+   },
+   {
+    "phase": "Fünf Finger, fünf Zeiten",
+    "min": 11,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Vormachen",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Lässt Teller wegräumen und Hände waschen.\nHängt die fünf Zeitenkarten an die Tafel und spricht sie mit den Kindern: Frühstück, Pause, Mittag, Nachmittag, Abend. Tippt je Karte an einen Finger.\nMacht vor: Hand mit gespreizten Fingern auf ein Blatt legen, umfahren, in den Daumen eine Banane malen: „Die esse ich zum Frühstück.“\nFragt einzelne Kinder: „Was kommt in deinen Pausenfinger?“",
+    "kinder": "Legen die Hand auf ein A5-Blatt und umfahren sie. Wer mag, lässt das Nachbarkind fahren.\nMalen in jeden Finger ein Obst oder Gemüse, das sie sich zu dieser Zeit vorstellen können.\nSagen: „In die Pause kommt meine Möhre.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Zeitenkarten an der Tafel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Obst- und Gemüsekarten als Malvorlage"
+     },
+     {
+      "typ": "frei",
+      "name": "je Kind 1 A5-Blatt, Buntstifte"
+     }
+    ],
+    "kommentar": "Der eigene Handumriss bindet die Zahl fünf an den Körper. Die Zeiten verteilen die fünf Portionen auf den Tag, statt sie auf einmal zu denken.",
+    "auftrag": [
+     "10 Minuten",
+     "Umfahre deine Hand und male in jeden Finger ein Obst oder Gemüse.",
+     "Jedes Kind für sich",
+     "Zeitenkarten und Bildkarten",
+     "Fertig, wenn alle Finger ein Bild haben.",
+     "Zeige und erzähle es dem Nachbarkind.",
+     "Handbild"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Hat die Zeitenkarten Frühstück, Pause und Mittag klein vor sich, malt in drei Finger je ein Bild nach den Bildkarten und zeigt, wann er es essen würde."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Malt alle fünf Finger in verschiedenen Farben mit Gemüse in mindestens zwei Fingern und schreibt, wenn möglich, den Anfangsbuchstaben unter jedes Bild."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Unsere fünf Hände",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Legt das Plakat „Unsere fünf Hände“ in die Mitte. Jedes Kind klebt seine Hand mit einem Klebestreifen auf.\nBittet drei Kinder: „Erzähle deine Hand. Wann isst du was?“\nFragt: „Wie viele Hände voll Obst und Gemüse dürfen es am Tag sein?“\nFragt: „Was hast du heute probiert? Was noch nicht?“\nDaumenprobe: „Ich weiß, wie ich eine Hand voll messe.“",
+    "kinder": "Kleben ihre Hand auf.\nZeigen Finger für Finger und nennen die Zeit und die Frucht.\nRufen: „Fünf!“ und zeigen ihre Hand.\nSagen: „Paprika noch nicht, Apfel ja.“\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 großes Plakat oder 2 Bögen Packpapier mit Überschrift, Klebeband"
+     }
+    ],
+    "kommentar": "Aus 24 Händen wird ein gemeinsames Bild, in dem jedes Kind vorkommt. Es hängt weiter im Raum und erinnert in der Frühstückspause an die fünf Hände."
+   }
+  ],
+  "material": "Für 24 Kinder: 4 Gurken, 12 Möhren, 8 Äpfel, 6 Paprika, 8 Bananen, 500 g kernlose Trauben\nLehrkraft: Brett, Messer, 6 Platten, 24 Teller, 24 Servietten, 6 Reststeller mit je 1 Löffel\nSeife, Handtücher\n24 A5-Blätter, Buntstifte, Packpapier, Klebeband",
+  "notizen": "Plan B\n– Zeit knapp: Handbild nur mit drei Fingern, die übrigen in der Frühstückspause.\n– Zu wenig Obst: Platten auf zwei Tische zusammenlegen, jedes Kind legt nacheinander.\nErwartetes Ergebnis\n– Eine halbe Banane oder ein kleiner Apfel füllt die Hand, von Trauben braucht es mehrere.\nSicherheit\n– Allergien und Unverträglichkeiten vorher abfragen, betroffene Sorten weglassen.\n– Trauben längs halbieren, Möhren in dünne Stifte, Apfel ohne Kerngehäuse.\n– Nur die Lehrkraft schneidet, vor der Stunde. Im Sitzen essen.\n– Wer krank ist, legt nur auf den eigenen Teller.",
+  "sachanalyse": "Die Hand als Maß\n– Jedes Kästchen der Ernährungspyramide steht für eine Portion, ihre Größe richtet sich nach der eigenen Hand oder nach Maßen aus dem Alltag [[epp 1]] [[mes 6]]\n– Für Obst und Gemüse sind fünf Portionen am Tag vorgesehen, die Ebene ist grün für reichlich [[epp 1]] [[mes 6]]\n– Die Portionszahlen sind Richtwerte: Ein weniger guter Tag lässt sich im Lauf der Woche ausgleichen [[epp 1]] [[mes 6]]\n– Das Entdeckerheft rät, viel Gemüse und viel Pflanzliches zu essen [[mes 6]]\nÜber den Tag verteilt\n– Zum Pyramidenfrühstück gehört Gemüse oder Obst der Saison [[mfj 15]]\n– Ein gutes Pausenbrot enthält buntes Gemüse oder Obst [[mfj 15]]\nProbieren ohne Druck\n– Unterricht knüpft an Esserfahrungen an, denn nur was Kinder kennen, können sie mögen lernen [[mfj 5]] [[mwt 3]] [[sas 6–7]]\n– „Gesund“ ist für Kinder kein Grund zum Essen; besser spricht man über Vorlieben und zeigt, wie gut es schmeckt [[mfj 5]] [[mwt 3]] [[sas 6–7]]\n– Allergien und Unverträglichkeiten werden vorher mit einem Elternbrief abgefragt [[mfj 8]]",
+  "lernvoraussetzungen": "Die Kinder kennen gängige Obst- und Gemüsesorten aus Familie und Pause und können bis 5 zählen. Lesen ist nicht nötig. Einige probieren ungern Unbekanntes.",
+  "lv": {
+   "vw": [
+    {
+     "t": "bis 5 an den Fingern zählen",
+     "kb": "methode",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "Hände waschen und am Tisch mit Essen umgehen",
+     "kb": "selbst",
+     "tz": [
+      1,
+      4
+     ]
+    },
+    {
+     "t": "Apfel, Banane, Möhre und Gurke benennen",
+     "kb": "sach",
+     "tz": [
+      2,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Eine Portion ist eine ganze Frucht."
+    },
+    {
+     "t": "Alle Menschen brauchen gleich große Portionen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Große Stücke und Zeitenkarten für Kinder mit Unterstützungsbedarf",
+     "art": "diff"
+    },
+    {
+     "t": "Vergleich der Handgrößen und Anfangsbuchstaben für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Geschmackswörter vorsprechen und wiederholen lassen",
+     "art": "sprache"
+    },
+    {
+     "t": "Allergien abfragen, Obst und Gemüse kurz vor der Stunde schneiden",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann beim Greifen in der Obstschale passend eine Portion mit der eigenen Hand abmessen.",
+   "Der Schüler kann an den fünf Fingern des Handumrisses mit fünf verschiedenen Bildern Obst und Gemüse für einen Tag darstellen.",
+   "Der Schüler kann am eigenen Handumriss mit eigenen Worten die fünf Hände voll Obst und Gemüse am Tag erklären.",
+   "Der Schüler kann beim gemeinsamen Probieren ohne Abwerten den eigenen Geschmack mitteilen."
+  ],
+  "vorher": [
+   {
+    "t": "Elternbrief: Allergien und Unverträglichkeiten abfragen",
+    "tage": 14
+   },
+   {
+    "t": "Karten drucken und schneiden, Plakat mit „Unsere fünf Hände“ beschriften",
+    "tage": 1
+   },
+   {
+    "t": "Obst und Gemüse für 24 Kinder besorgen",
+    "tage": 1
+   },
+   {
+    "t": "Alles waschen, schneiden und abgedeckt auf 6 Platten legen; Trauben längs halbieren",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Merkbild fünf Hände",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "5 Hände voll Obst und Gemüse am Tag",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><path d='M32 95 L30 76 L12 56 C8 50 15 45 20 50 L32 62 L30 24 C30 16 40 16 41 24 L44 50 L46 12 C46 4 57 4 57 12 L57 50 L62 18 C63 10 73 12 72 20 L69 54 L77 34 C80 27 89 31 86 39 L77 70 L70 95 Z' fill='none' stroke='black' stroke-width='3' stroke-linejoin='round'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Zeitenkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 7,
+    "liste": [
+     {
+      "v": "Frühstück",
+      "r": "",
+      "bild": "zeichen:haus"
+     },
+     {
+      "v": "Pause",
+      "r": "",
+      "bild": "zeichen:gruppe"
+     },
+     {
+      "v": "Mittag",
+      "r": "",
+      "bild": "zeichen:sonne"
+     },
+     {
+      "v": "Nachmittag",
+      "r": "",
+      "bild": "zeichen:bewegen"
+     },
+     {
+      "v": "Abend",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><path d='M62 12 C34 18 24 50 40 70 C52 86 74 86 86 74 C62 76 46 58 48 40 C49 26 54 18 62 12 Z' fill='none' stroke='black' stroke-width='4'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Obst- und Gemüsekarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Apfel",
+      "r": "",
+      "bild": "bilder/sachunterricht/ernaehrung/apfel.webp"
+     },
+     {
+      "v": "Banane",
+      "r": "",
+      "bild": "bilder/sachunterricht/ernaehrung/banane.webp"
+     },
+     {
+      "v": "Möhre",
+      "r": "",
+      "bild": "bilder/sachunterricht/ernaehrung/moehre.webp"
+     },
+     {
+      "v": "Gurke",
+      "r": "",
+      "bild": "bilder/sachunterricht/ernaehrung/gurke.webp"
+     },
+     {
+      "v": "Tomate",
+      "r": "",
+      "bild": "bilder/sachunterricht/ernaehrung/tomate.webp"
+     },
+     {
+      "v": "Trauben",
+      "r": "",
+      "bild": "bilder/sachunterricht/ernaehrung/traube.webp"
+     },
+     {
+      "v": "Erdbeere",
+      "r": "",
+      "bild": "bilder/sachunterricht/ernaehrung/erdbeere.webp"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Erzähltext und Ansagen",
+    "art": "text",
+    "text": "Zum Greifen: „Ich greife eine Hand voll. Jetzt du.“\nMerksatz mit fünf Fingern: „Fünf Hände voll, mit meiner Hand gemessen.“\nVor dem Probieren: „Erst schauen, dann riechen, dann beißen.“\nTischregel: „Was ich angefasst habe, bleibt bei mir.“\nProbierregel: „Ich darf ‚noch nicht‘ sagen.“"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Eine oder viele?",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    1
+   ],
+   "lehrer": "Legt jedem Paar die Obst- und Gemüsekarten verdeckt hin.\nSagt: „Zieh eine Karte. Zeig mit deiner Hand: Füllt eines davon die Hand allein oder brauchst du viele?“\nFragt danach: „Welche Karte war schwer zu entscheiden?“",
+   "kinder": "Ziehen abwechselnd, formen die Hand und sagen „eines“ oder „viele“.\nBegründen: „Eine Traube ist zu klein, ich brauche viele.“",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k3",
+     "name": "Obst- und Gemüsekarten"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Handbilder früh fertig sind. Die Kinder übertragen das Handmaß auf Früchte, die nicht auf dem Tisch lagen. Ohne die Reserve ist das Ziel trotzdem erreicht."
+  },
+  "dida": {
+   "gegenwart": "Erstklässler greifen jeden Tag in die Brotdose, an den Obstteller oder in die Schüssel beim Mittagessen. Wie viel davon genug ist, entscheiden bisher meist Erwachsene. Mit der eigenen Hand bekommen sie ein Maß, das sie immer dabeihaben.",
+   "zukunft": "Die Hand als Portionsmaß und die fünf Portionen kehren später in der Ernährungspyramide wieder, dann mit allen Ebenen. Wer heute fünf Hände auf fünf Tageszeiten verteilt hat, kann später einen Tag planen und mit anderen Lebensmittelgruppen vergleichen.",
+   "struktur": "Eine Portion hängt an der Hand, die Hand am Körper: Wer größer ist, hat eine größere Hand und damit ein größeres Maß. Die Zahl der Portionen bleibt dabei gleich. Ein großes Stück füllt die Hand allein, kleine Früchte füllen sie erst zusammen.",
+   "exemplar": "Obst und Gemüse stehen für alle Lebensmittel, die man in Portionen denken kann. An ihnen lässt sich das Handmaß besonders gut erfahren, weil sie in vielen Größen und Formen vorliegen, ohne Zubereitung probiert werden können und in der Pyramide reichlich vorkommen.",
+   "zugang": "Zwei ungleiche Häufchen aus zwei Händen werfen die Frage auf, ohne dass jemand lesen muss. Danach läuft alles über Greifen, Schmecken und Malen. Die Zahl Fünf ist an den eigenen Fingern sichtbar und wird nicht nur gesagt.",
+   "bildung": "Bildungsinhalt ist, dass der eigene Körper ein Maß liefern kann und Essen etwas ist, worüber man selbst nachdenken darf. Die Kinder erleben, dass Geschmack verschieden ist und dass man Neues probieren kann, ohne dazu gedrängt zu werden.",
+   "reduktion": "Ausgewählt ist nur eine Ebene der Pyramide, Obst und Gemüse, und nur die Regel fünf Hände am Tag. Gramm, Nährstoffe, Saft und die anderen Ebenen bleiben weg. Die Zahl ist ein Richtwert, deshalb heißt es „dürfen es sein“ und nicht „musst du essen“.",
+   "lernaufgabe": "„Lege eine Hand voll Obst und Gemüse auf deinen Teller. Und dann zeige an deiner Hand, wann du heute fünfmal zugreifen kannst.“ Die Aufgabe führt vom Greifen zum Planen: Das Kind muss selbst entscheiden, was in die Hand passt und zu welcher Zeit es passt.",
+   "methodik": "Erst wird gemessen, dann gegessen, dann erst gemalt. So steht hinter jedem Bild im Finger eine Erfahrung mit echten Stücken. Der Handumriss ersetzt einen Farbabdruck, weil 24 Kinder ohne Waschschlange sofort in die Finger malen können. Die Tischgruppe trägt das Probieren, gemalt wird allein, damit jedes Kind seinen eigenen Tag festhält.",
+   "diff": "Alle messen, probieren und gestalten ihre Hand. Basis: große Frucht in die Hand, drei Finger, Zeitenkarten und Bildkarten vor sich. Erweitert: viele kleine Stücke zählen und vergleichen, fünf Finger mit zwei Gemüsen, Anfangsbuchstaben. Die Lehrkraft entscheidet beim Legen: Wer unsicher greift, bekommt die großen Stücke und später die Karten.",
+   "schwierig": "Ein Kind versteht „eine Hand voll“ als gehäuften Berg: die offene Hand daneben halten und zurücklegen lassen, was herunterfällt, auf den eigenen Teller. Ein Kind verweigert das Probieren: nicht drängen, anschauen und riechen zählen. Ein Kind zählt Finger als fünf Früchte auf einmal: an die Zeitenkarten führen.",
+   "momente": "Beim Legen: Prüft das Kind das Stück in der offenen Hand oder nimmt es einfach viel? Beim Handbild: Ordnet es die Finger verschiedenen Zeiten zu? Beim Erzählen am Plakat: Sagt es von sich aus „meine Hand“ und „fünf“? Daran zeigt sich, ob das Maß angekommen ist."
+  }
+ },
+ "blaetter": []
+}

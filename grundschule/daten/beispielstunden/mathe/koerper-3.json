@@ -1,0 +1,669 @@
+{
+ "thema": "mathe/koerper",
+ "titel": "Bitte 12 Halme! Kantenmodelle bauen mit Bestellschein",
+ "kurz": "Die Kinder planen mit einem Bestellschein, wie viele Ecken und Kanten sie brauchen, und bauen Würfel, Quader und Pyramide als Gerüst.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Kantenmodelle von Würfel, Quader und Pyramide planen, herstellen und nach Ecken und Kanten vergleichen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Raum und Form",
+   "quelle": {
+    "id": "th26-m-17",
+    "t": "Körpermodelle herstellen (Flächen- und Kantenmodelle)"
+   }
+  },
+  "amk": [
+   "Mit mathematischen Objekten und Werkzeugen arbeiten",
+   "Mathematisch kommunizieren"
+  ],
+  "kinderziel": "Ich weiß vor dem Bauen, wie viele Ecken und Kanten mein Körper braucht.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "vor dem Bauen auf dem Bestellschein",
+     "mass": "nach Anzahl und Länge passend",
+     "inhalt": "die Kugeln und Halme für Würfel und Quader",
+     "op": "festlegen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mit mathematischen Objekten und Werkzeugen arbeiten"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Vollkörper daneben und Klebepunkten an den gezählten Kanten",
+     "erw": "ohne Vollkörper und auch für den Turm aus Würfel und Pyramide"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "nach dem eigenen Bestellschein",
+     "mass": "stabil und vollständig",
+     "inhalt": "Kantenmodelle von Würfel, Quader und Pyramide",
+     "op": "herstellen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mit mathematischen Objekten und Werkzeugen arbeiten"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "Würfel und Quader",
+     "erw": "Würfel, Quader, Pyramide und den geplanten Turm"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am fertigen Gerüst neben dem Vollkörper",
+     "mass": "mit den Wörtern Ecke, Kante und Fläche",
+     "inhalt": "Kantenmodell und Vollkörper",
+     "op": "vergleichen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen und mit dem Satzanfang „Beim Gerüst fehlen …“",
+     "erw": "mit der Erklärung, warum es für die Kugel keine Bestellung gibt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am eigenen Gerüst",
+     "mass": "in einem vollständigen Satz",
+     "inhalt": "eine Besonderheit seiner Kantenlängen",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Lückensatz an der Tafel",
+     "erw": "für Quader und Pyramide in eigenen Worten"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit dem Partnerkind",
+     "mass": "in klaren Rollen",
+     "inhalt": "den Bestellschein bei Fehlern",
+     "op": "berichtigen"
+    },
+    "th": [
+     "sozial",
+     "selbst"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "nach dem Nachzählen am Vollkörper",
+     "erw": "durch eine Begründung, welches Teil fehlt oder übrig ist"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Das verschwundene Gerüst",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Brainstorming"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Stellt ein fertiges Quader-Gerüst aus Halmen und Knete in die Mitte, zählt still bis 5 und deckt ein Tuch darüber.\nFragt: „Ihr wollt genau so eins bauen. Was müsst ihr dafür holen?“\nSammelt Zahlen an der Tafel, ohne sie zu bewerten. Fragt: „Sind alle Halme gleich lang gewesen?“\nSagt: „Heute gibt die Materialausgabe nur genau das heraus, was auf eurem Schein steht.“",
+    "kinder": "Schauen auf das Gerüst.\nSchätzen: „8 Kugeln“, „10 Halme“, „12 Halme“.\nStreiten, ob es verschiedene Längen waren.\nWiederholen die Regel der Ausgabe.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Quader-Gerüst (12 cm, 8 cm, 6 cm) und 1 Tuch"
+     }
+    ],
+    "kommentar": "Die kurze Sicht zwingt dazu, über den Aufbau nachzudenken statt abzuschauen. Die offenen Vermutungen schaffen den Grund zum Zählen."
+   },
+   {
+    "phase": "Hinführung: Ecke ist Kugel, Kante ist Halm",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Zeigt einen Holzwürfel: „Wo ist eine Ecke, wo eine Kante, wo eine Fläche?“\nSteckt vor: zwei Knetkugeln, ein Halm dazwischen. „Kugel heißt Ecke, Halm heißt Kante.“\nSchreibt den Wortspeicher an.\nErklärt den Bestellschein: erst schreiben, dann holen. Fehlt etwas oder bleibt etwas übrig, wird der Schein mit Buntstift berichtigt.",
+    "kinder": "Zeigen am Würfel und benennen.\nSprechen mit: „Ecke, Kante, Fläche“.\nErklären dem Nachbarkind, was auf dem Schein vor dem Holen stehen muss.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Holzwürfel, 2 Knetkugeln, 1 Halm"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die Übersetzung von Ecke und Kante in Material ist der Schlüssel, damit aus dem Zählen am Körper eine Bestellung wird."
+   },
+   {
+    "phase": "Erarbeitung I: Würfel bestellen und bauen",
+    "min": 17,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1,
+     2,
+     5
+    ],
+    "lehrer": "Verteilt Scheine und Tabletts, öffnet zwei Ausgabetische.\nFragt am Tisch: „Wie hast du die Kanten gezählt, ohne eine doppelt zu nehmen?“\nBei falscher Bestellung nichts verraten: „Baut, bis ihr merkt, was nicht passt.“\nStoppt nach 17 Minuten.",
+    "kinder": "Zählen am Vollkörper oder aus dem Kopf und füllen die Zeile Würfel aus.\nEin Kind holt und zählt ab, das andere prüft am Schein.\nBauen, merken Fehlendes oder Überzähliges, berichtigen den Schein.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar 1 Tablett, 8 Knetkugeln, 12 Halme zu 8 cm"
+     },
+     {
+      "typ": "frei",
+      "name": "Holzwürfel als Vollkörper, Klebepunkte"
+     }
+    ],
+    "kommentar": "Der Würfel hat nur eine Halmlänge. So kann sich das Paar ganz auf die Anzahl konzentrieren und lernt den Ablauf der Ausgabe.",
+    "auftrag": [
+     "17 Minuten",
+     "Erst den Schein ausfüllen, dann holen und bauen.",
+     "Zu zweit: eins holt, eins prüft, beim Quader wird getauscht",
+     "Vollkörper und Wortspeicher",
+     "Fertig, wenn der Würfel steht und der Schein stimmt.",
+     "Nachzählen der Ecken und Kanten am Gerüst",
+     "Würfelgerüst und Zeile Würfel"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Der Holzwürfel steht neben dem Schein. Jede gezählte Kante bekommt einen Klebepunkt, dann erst wird die Zahl eingetragen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Der Würfel wird kurz angesehen und weggestellt. Das Paar bestellt aus dem Kopf und notiert, wie es gezählt hat (zum Beispiel 4 unten, 4 oben, 4 an den Seiten)."
+     }
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Wir stehen im Quader",
+    "min": 4,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Sagt: „Unser Klassenzimmer ist fast ein Quader. Zeigt mit dem Arm eine Kante am Boden. Jetzt eine an der Decke. Jetzt eine, die senkrecht steht.“\nFragt: „Wie viele Ecken hat unser Raum?“ und lässt auf jede zeigen.",
+    "kinder": "Stehen auf, zeigen nacheinander auf Kanten und Ecken und zählen laut bis 8 und bis 12.",
+    "medien": [],
+    "kommentar": "Die Kinder bewegen sich und erleben die 4 unteren, 4 oberen und 4 senkrechten Kanten in groß. Das hilft gleich beim Quader."
+   },
+   {
+    "phase": "Erarbeitung II: Quader und Pyramide",
+    "min": 22,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Erkunden"
+    ],
+    "tz": [
+     1,
+     2,
+     5
+    ],
+    "lehrer": "Zeigt die drei Halmlängen: „Beim Quader reicht eine Zahl nicht. Wie viele von jeder Länge?“\nGibt Tipp bei Bedarf: „Folge mit dem Finger allen Kanten, die in die gleiche Richtung laufen.“\nStellt ab Minute 12 die Pyramide auf den Ausgabetisch: „Sie hat unten ein Quadrat.“\nPrüft Gerüste: stehen sie, ohne zu kippen?",
+    "kinder": "Tauschen die Rollen, bestellen 8 Kugeln und je 4 Halme von drei Längen.\nBauen, bemerken gleich lange Kanten gegenüber und berichtigen.\nBestellen 5 Kugeln und 8 Halme für die Pyramide und bauen.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar 8 Kugeln, je 4 Halme zu 12, 8 und 6 cm"
+     },
+     {
+      "typ": "frei",
+      "name": "für die Pyramide 5 Kugeln und 8 Halme zu 8 cm"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Turmkarte"
+     }
+    ],
+    "kommentar": "Drei Längen zwingen dazu, die Kanten nach Richtungen zu ordnen. Die Pyramide prüft, ob die Kinder das Zählen auf eine neue Form übertragen.",
+    "auftrag": [
+     "22 Minuten",
+     "Bestellt, baut und berichtigt Quader und Pyramide.",
+     "Zu zweit mit getauschten Rollen",
+     "Vollkörper, Fingerweg entlang der Kanten",
+     "Fertig, wenn zwei neue Gerüste stehen.",
+     "Vergleich mit dem Vollkörper",
+     "Quader- und Pyramidengerüst"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Quader mit Vollkörper und Klebepunkten. Die Pyramide nur, wenn der Quader steht."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Quader und Pyramide ohne Vollkörper. Danach die Turmkarte: Wie viele Kugeln und Halme braucht ein Würfel mit aufgesetzter Pyramide? Erst rechnen, dann aus den eigenen Gerüsten zusammensetzen."
+     }
+    ]
+   },
+   {
+    "phase": "Präsentation: Gerüst neben Körper",
+    "min": 13,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Stellt je einen Würfel, Quader und eine Pyramide als Vollkörper auf drei Stühle und lässt Gerüste danebenstellen.\nFragt: „Was ist gleich? Was fehlt dem Gerüst?“\nRollt eine Kugel: „Warum hat niemand eine Kugel bestellt?“\nLässt ein Paar den Turm zeigen: „Warum sind es nicht 13 Kugeln?“",
+    "kinder": "Stellen Gerüste dazu und zeigen Ecken und Kanten an beiden.\nSagen: „Beim Gerüst sind die Flächen leer.“\nAntworten: „Die Kugel hat keine Ecken und keine Kanten.“\nErklären den Turm: „Unten an der Pyramide sind die 4 Ecken schon da.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "3 Vollkörper, 1 Ball, Gerüste der Kinder"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Erwartete Antworten"
+     }
+    ],
+    "kommentar": "Erst der Vergleich macht sichtbar, was ein Kantenmodell zeigt und was es weglässt. Die Kugel schärft den Begriff Kante."
+   },
+   {
+    "phase": "Ergebnissicherung: Ein Satz zum Gerüst",
+    "min": 10,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Sagt: „Schau dein Gerüst an. Was ist besonders an seinen Kanten?“\nLässt mündlich zwei Beispiele sagen, dann schreiben.\nHilft mit dem Satzanfang „Beim … sind …“.",
+    "kinder": "Zeigen auf gleich lange Halme.\nSchreiben unten auf den Bestellschein, zum Beispiel: „Beim Quader sind immer 4 Kanten gleich lang.“\nLesen dem Partnerkind vor und prüfen am Gerüst.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Der eigene Satz hält die Einsicht fest, die über das Basteln hinausreicht.",
+    "auftrag": [
+     "10 Minuten",
+     "Schreibe zu einem Gerüst einen Satz über seine Kanten.",
+     "Allein, dann mit dem Partnerkind prüfen",
+     "Wortspeicher und Satzanfang",
+     "Fertig, wenn der Satz am Gerüst stimmt.",
+     "Partnerkind zeigt die Kanten nach",
+     "Merksatz auf dem Bestellschein"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Lückensatz an der Tafel abschreiben und ergänzen: „Beim Würfel sind alle ___ Kanten gleich lang.“"
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zwei eigene Sätze, zu Quader und Pyramide."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Stimmte die Bestellung?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     5
+    ],
+    "lehrer": "Hebt das Tuch vom ersten Quader: „Wer würde jetzt richtig bestellen? Sagt die Bestellung auswendig.“\nFragt: „Wo musstet ihr den Schein ändern und warum?“\nDaumenprobe zum Kinderziel.",
+    "kinder": "Sagen: „8 Kugeln und je 4 Halme von jeder Länge.“\nNennen Fehler: „Wir hatten die hinteren Kanten vergessen.“\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "das Quader-Gerüst vom Anfang"
+     }
+    ],
+    "kommentar": "Der Rückbezug zeigt jedem Kind, was es beim Anfang noch nicht wusste."
+   }
+  ],
+  "material": "Je Paar: 1 Tablett, 21 Knetkugeln (etwa 1,5 cm), 24 Papierhalme zu 8 cm, je 4 Halme zu 12 cm und 6 cm\nReserve an der Ausgabe: 20 Kugeln, 30 Halme zu 8 cm, je 8 zu 12 und 6 cm\nVollkörper: je Tischgruppe 1 Würfel und 1 Quader, 3 Pyramiden mit quadratischer Grundfläche\nKlebepunkte, Buntstifte, 1 Holzwürfel, 1 Ball, 1 Tuch, 1 Vorführ-Gerüst",
+  "notizen": "Plan B\n– Halme rutschen aus der Knete: Kugeln etwas größer rollen oder Halm 1 cm tief einstecken.\n– Zeit knapp: Pyramide nur für schnelle Paare, Vergleich dann mit Würfel und Quader.\nErwartetes Ergebnis\n– Würfel 8 Kugeln, 12 Halme zu 8 cm. Quader 8 Kugeln, je 4 Halme zu 12, 8, 6 cm. Pyramide 5 Kugeln, 8 Halme.\nOrganisation\n– Zwei Ausgabetische, je sechs Paare. Gerüste auf beschrifteten Papieren trocknen lassen.\nSicherheit\n– Halme vorher schneiden. Knete nicht in den Mund.",
+  "sachanalyse": "Körper und ihr Gerüst\n– Würfel haben 8 Ecken, 12 Kanten und 6 gleich große Quadrate als Flächen [[pkcwgws 2]]\n– Der Quader hat ebenfalls 8 Ecken und 12 Kanten, seine gegenüberliegenden Flächen sind gleich groß [[pkkoerp]]\n– Eine Pyramide mit viereckiger Grundfläche hat 5 Ecken, 8 Kanten und 5 Flächen [[bbmb5]]\nModelle selbst bauen\n– Kantenmodelle von Prisma, Quader und Pyramide lassen sich aus Knete und Zahnstochern bauen [[mrdk 91]]\n– Beim Bau eines Kantenmodells aus Papier zählen Kinder die benötigten Kanten und Flächen selbst ab [[pkcwgws pkcwgws:1]]\n– Körper selbst herstellen und vergleichen hilft, ihre Eigenschaften zu erschließen [[pkcwko]]\n– Zu jedem Körper können Kinder Ecken, Kanten, Flächen und Beispiele in einem Steckbrief notieren [[mrdk 88]]\nBilder und Sprache\n– An Körperbildern markieren Kinder Ecken rot und Kanten blau und prüfen auch bei der Kugel, ob es welche gibt [[rsg rsg:4]]\n– Die Kugel besteht aus nur einer gekrümmten Fläche [[mokoerp]]",
+  "lernvoraussetzungen": "Würfel, Quader und Kugel sind als Namen bekannt. Ecke, Kante und Fläche wurden an echten Körpern schon gezeigt. Partnerarbeit mit zwei Rollen ist eingeübt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Würfel und Quader benennen",
+     "kb": "sach",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "bis 20 sicher abzählen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "zu zweit mit festen Rollen arbeiten",
+     "kb": "selbst",
+     "tz": [
+      2,
+      5
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Kinder zählen nur die sichtbaren Kanten und vergessen die hinteren."
+    },
+    {
+     "t": "Eine Ecke und eine Kante werden verwechselt."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Vollkörper und Klebepunkte für die Basis",
+     "art": "diff"
+    },
+    {
+     "t": "Turmkarte als Zusatz für schnelle Paare",
+     "art": "diff"
+    },
+    {
+     "t": "Wortspeicher Ecke, Kante, Fläche an der Tafel",
+     "art": "sprache"
+    },
+    {
+     "t": "Halme vorschneiden, Kugeln vorrollen",
+     "art": "material"
+    },
+    {
+     "t": "Zwei Ausgabetische gegen Warteschlangen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Ein Probegerüst jeder Art bauen: Die Halme müssen in den Knetkugeln halten, der Quader darf nicht einsinken.",
+    "tage": 5
+   },
+   {
+    "t": "Halme zuschneiden: 288 Stück zu 8 cm, 48 zu 12 cm, 48 zu 6 cm und Reserve (etwa 200 Papierhalme zu 20 cm)",
+    "tage": 2
+   },
+   {
+    "t": "Etwa 270 Knetkugeln rollen und luftdicht verpacken",
+    "tage": 1
+   },
+   {
+    "t": "Zwei Ausgabetische mit sortierten Schalen aufbauen, Vorführ-Gerüst unter ein Tuch stellen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Unsere Bestellung\n\nEcke = Knetkugel\nKante = Halm\nFläche = bleibt leer\n\nErst schreiben, dann holen, dann bauen.\n\nBeim Würfel sind alle ___ Kanten gleich lang."
+   },
+   {
+    "id": "k2",
+    "name": "Turmkarte",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "erw",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Würfel und Pyramide werden ein Turm. Wie viele Kugeln und Halme braucht er? Wie viele spart ihr, wenn ihr die Gerüste zusammensetzt?",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Erwartete Antworten",
+    "art": "text",
+    "text": "Gleich: Zahl und Lage der Ecken und Kanten.\nAnders: Das Gerüst hat keine Flächen, nur ihre Ränder.\nKugel: keine Ecke, keine Kante, eine gekrümmte Fläche.\nTurm: 9 Kugeln und 16 Halme. Einzeln wären es 13 Kugeln und 20 Halme. Gespart: 4 Kugeln und 4 Halme."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Rate meine Bestellung",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    1,
+    3
+   ],
+   "lehrer": "Sagt: „Ein Kind nennt nur eine Bestellung, zum Beispiel 5 Kugeln und 8 Halme. Das andere nennt den Körper und zeigt seine Ecken am Gerüst.“\nSchärft: „Kann man auch 6 Kugeln und 9 Halme bestellen? Was könnte das werden?“",
+   "kinder": "Bestellen und raten im Wechsel.\nVermuten zur letzten Frage und zeigen mit den Händen ein Dach oder eine Säule mit dreieckigem Boden.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "die fertigen Gerüste"
+    }
+   ],
+   "kommentar": "Der Weg läuft nun rückwärts von den Zahlen zum Körper. Er lohnt sich, wenn alle Gerüste früh stehen."
+  },
+  "dida": {
+   "exemplar": "Am Gerüst zeigt sich, dass ein Körper durch Ecken und Kanten beschrieben werden kann, die in fester Beziehung stehen. Würfel, Quader und Pyramide genügen, um das Zählen einmal bei lauter gleichen, einmal bei drei verschiedenen und einmal bei schrägen Kanten zu erproben.",
+   "gegenwart": "Drittklässler kennen Klettergerüste, Zeltstangen und Regale, die nur aus Kanten und Verbindern bestehen. Wer ein Stecksystem oder ein Zelt aufbaut, fragt genau das: Wie viele Stangen welcher Länge brauche ich?",
+   "zukunft": "Kantenmodelle bereiten Schrägbilder, Netze und später die Berechnung von Kantenlängen vor. Das Planen vor dem Handeln, also Bedarf ermitteln, bestellen und prüfen, kehrt in Werkunterricht und Sachrechnen wieder.",
+   "struktur": "Jede Kante verbindet genau zwei Ecken, deshalb hängen die Zahlen zusammen und man kann nicht beliebig bestellen. Beim Quader laufen je vier Kanten in dieselbe Richtung und sind gleich lang. Sind alle drei Längen gleich, entsteht der Würfel.",
+   "zugang": "Das kurz gezeigte und dann verhüllte Gerüst macht aus einer Zählaufgabe eine Frage, die man beantworten muss, um bauen zu können. Fehler melden sich am Material selbst: Ein Halm bleibt übrig oder eine Ecke wackelt.",
+   "reduktion": "Gebaut werden nur Körper mit geraden Kanten. Netze, Flächenmodelle und Kantensummen bleiben weg. Ecke und Kugel werden gleichgesetzt, obwohl die Knetkugel selbst rund ist: Gemeint ist der Punkt, an dem die Halme zusammentreffen, und das wird am Holzwürfel gezeigt.",
+   "methodik": "Der Bestellschein steht vor dem Bauen, weil Abzählen beim Stecken sonst die Planung ersetzt. Der Würfel kommt zuerst, damit nur die Anzahl offen ist. Zu zweit prüft ein Kind das andere beim Holen. Die Bewegungspause nutzt den Klassenraum als großen Quader und liegt genau vor der Aufgabe mit den drei Richtungen.",
+   "diff": "Alle planen und bauen. Basis: Vollkörper neben dem Schein, Klebepunkte auf gezählte Kanten, Pyramide nur nach dem Quader. Erweitert: Bestellen aus dem Kopf und die Turmkarte. Die Lehrkraft entscheidet nach dem Würfelschein: Wer mehr als eine Zahl berichtigen musste, baut den Quader mit Vollkörper.",
+   "schwierig": "Hintere Kanten werden vergessen: den Körper drehen lassen und die Richtungen nacheinander abfahren. Halme verschiedener Länge werden gemischt gesteckt, das Gerüst wird schief: gegenüberliegende Kanten aneinanderhalten. Die Pyramide bekommt 4 Ecken: die Spitze anfassen lassen."
+  },
+  "ziele": [
+   "Der Schüler kann vor dem Bauen auf dem Bestellschein nach Anzahl und Länge passend die Kugeln und Halme für Würfel und Quader festlegen.",
+   "Der Schüler kann nach dem eigenen Bestellschein stabil und vollständig Kantenmodelle von Würfel, Quader und Pyramide herstellen.",
+   "Der Schüler kann am fertigen Gerüst neben dem Vollkörper mit den Wörtern Ecke, Kante und Fläche Kantenmodell und Vollkörper vergleichen.",
+   "Der Schüler kann am eigenen Gerüst in einem vollständigen Satz eine Besonderheit seiner Kantenlängen beschreiben.",
+   "Der Schüler kann mit dem Partnerkind in klaren Rollen den Bestellschein bei Fehlern berichtigen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Bestellschein",
+   "s": {
+    "titel": "Bestellschein für Kantenmodelle",
+    "groesse": 13,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "typ": "kasten",
+     "titel": "So geht es",
+     "text": "Ecke = Knetkugel · Kante = Halm\nErst den Schein ausfüllen, dann holen, dann bauen. Stimmt etwas nicht, ändert die Zahl mit Buntstift.",
+     "stil": "tipp",
+     "align": "links"
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Körper",
+       "Kugeln",
+       "Halme 12 cm",
+       "Halme 8 cm",
+       "Halme 6 cm"
+      ],
+      [
+       "Würfel",
+       "[8]",
+       "[0]",
+       "[12]",
+       "[0]"
+      ],
+      [
+       "Quader",
+       "[8]",
+       "[4]",
+       "[4]",
+       "[4]"
+      ],
+      [
+       "Pyramide",
+       "[5]",
+       "[0]",
+       "[8]",
+       "[0]"
+      ],
+      [
+       "★★★ Turm: Würfel mit Pyramide",
+       "[9]",
+       "[0]",
+       "[16]",
+       "[0]"
+      ]
+     ],
+     "zl": 5,
+     "sp": 5,
+     "kopf": true,
+     "kopfSp": true,
+     "zh": 12,
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Das mussten wir beim Bauen ändern:",
+     "loesung": "Beispiel: Beim Quader fehlten uns 2 Halme zu 6 cm.",
+     "niveau": 0,
+     "z": 1,
+     "lin": ""
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Schau dein Gerüst an. Schreibe einen Satz über seine Kanten.",
+     "loesung": "Beispiele: Beim Würfel sind alle 12 Kanten gleich lang. Beim Quader sind immer 4 Kanten gleich lang.",
+     "niveau": 1,
+     "z": 2,
+     "lin": ""
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Schreibe auch zu einem zweiten Körper einen Satz.",
+     "loesung": "Beispiel: Bei unserer Pyramide treffen sich 4 Kanten in der Spitze.",
+     "niveau": 2,
+     "z": 2,
+     "lin": ""
+    }
+   ]
+  }
+ ]
+}

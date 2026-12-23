@@ -1,0 +1,459 @@
+{
+ "thema": "mathe/zahlenraum-1000",
+ "titel": "Räum deine Hunderterplatte leer! Wer wechselt richtig?",
+ "kurz": "Die Kinder würfeln, tauschen Platte und Stangen bei der Bank und geben ab, bis nichts mehr da ist, und prüfen einen falschen Tausch.",
+ "klasse": "2",
+ "dauer": 45,
+ "funktion": "Übung",
+ "plan": {
+  "grobziel": "Beim Wegnehmen Hunderter und Zehner handelnd entbündeln und begründen, dass sich der Wert dabei nicht ändert",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Zahl und Operation",
+   "quelle": {
+    "id": "th26-m-2",
+    "t": "das dezimale Stellenwertsystem verständig nutzen (Bündelungs- und Stellenwertprinzip, Funktion der Null)"
+   }
+  },
+  "amk": [
+   "Mit mathematischen Objekten und Werkzeugen arbeiten",
+   "Mathematisch argumentieren"
+  ],
+  "kinderziel": "Ich kann eine Platte in Stangen und eine Stange in Einer tauschen, ohne dass etwas verloren geht.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "im Würfelspiel mit dem Bankkind",
+     "mass": "Stück für Stück richtig",
+     "inhalt": "die Hunderterplatte und die Zehnerstangen",
+     "op": "entbündeln"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mit mathematischen Objekten und Werkzeugen arbeiten"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit einem Würfel und fünf Zehnerstangen am Start",
+     "erw": "indem er nach dem Zug den Rest vorher voraussagt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Tauschen",
+     "mass": "mit dem Satz „Ich tausche … gegen …“",
+     "inhalt": "jeden Wechsel",
+     "op": "ankündigen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satz von der Bankkarte",
+     "erw": "und nennt dabei den alten und den neuen Aufbau, zum Beispiel 4 Zehner 2 Einer als 3 Zehner 12 Einer"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "als Bankkind",
+     "mass": "genau",
+     "inhalt": "den Wechsel und den Rest",
+     "op": "prüfen"
+    },
+    "th": [
+     "sozial",
+     "selbst"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "durch Nebeneinanderlegen von zehn Einern und einer Stange",
+     "erw": "durch eine Rechnung im Kopf"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Streitfall mit neun Einern",
+     "mass": "mit den Wörtern Zehner und Einer",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum beim Tauschen nichts verschwinden darf"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "durch Nachlegen am Material",
+     "erw": "mit einem eigenen zweiten Tauschfehler"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Keiner da zum Abgeben",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt eine Hunderterplatte in die Mitte und würfelt mit einem großen Würfel eine 4.\nSagt: „Gib mir 4 Einer.“\nWartet, bis jemand merkt, dass es keine gibt.\nFragt: „Was nun? Zerbrechen dürfen wir nicht.“\nFragt nach jedem Vorschlag: „Hast du dann noch gleich viel?“",
+    "kinder": "Schauen auf die Platte.\nRufen: „Da sind keine Einer!“\nSchlagen vor: „Die Platte in Stangen tauschen.“ „Dann eine Stange in Einer.“\nZählen die 10 Stangen nach.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Hunderterplatte, 10 Zehnerstangen, 10 Einer, 1 großer Würfel"
+     }
+    ],
+    "kommentar": "Das Problem entsteht am Material. Die Kinder verlangen selbst nach dem Tausch."
+   },
+   {
+    "phase": "Hinführung: Die Wechselbank",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Rollenspiel",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Macht mit einem Bankkind den ersten Zug zu Ende: „Ich tausche 1 Platte gegen 10 Zehner.“ Dann: „Ich tausche 1 Zehner gegen 10 Einer.“\nDie Bank legt nebeneinander und nickt erst dann.\nGibt 4 Einer ab: „Wie viel habe ich noch?“ Schreibt 100 − 4 = 96.\nErklärt Spielende und Rollen.",
+    "kinder": "Sprechen die Tauschsätze im Chor.\nBankkind legt die zehn neuen Teile auf das alte.\nZählen: „9 Zehner und 6 Einer, 96.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Spielregeln"
+     }
+    ],
+    "kommentar": "Einmal ganz vorgespielt, sind Rollen und Sätze klar. Das Aufeinanderlegen macht den gleichen Wert sichtbar."
+   },
+   {
+    "phase": "Spiel: Räum deine Platte leer",
+    "min": 16,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Lernspiel",
+     "Erkunden"
+    ],
+    "tz": [
+     1,
+     2,
+     3
+    ],
+    "lehrer": "Stellt jeder Vierergruppe Bank, drei Platten und zwei Würfel hin.\nGeht herum und fragt die Bank: „Stimmt der Tausch? Woher weißt du das?“\nStoppt nach 16 Minuten: „Wer hat den kleinsten Rest?“\nWechselt nach 8 Minuten per Gong das Bankkind.",
+    "kinder": "Würfeln, sagen den Tausch an, tauschen bei der Bank, geben die Summe ab und nennen den Rest.\nDie Bank prüft.\nWer mindestens so viel würfelt, wie noch da liegt, ist fertig.\nNach dem Gong wird ein anderes Kind zur Bank und übernimmt nichts von den Platten.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe 3 Hunderterplatten, Bank mit 30 Zehnerstangen und 60 Einern, 2 Würfel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Spielregeln"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Bankkarte"
+     }
+    ],
+    "kommentar": "Jeder Zug verlangt eine Entscheidung, ob getauscht werden muss. So wird das Entbündeln oft und mit Sinn geübt.",
+    "auftrag": [
+     "16 Minuten",
+     "Würfelt, tauscht bei der Bank und gebt ab, bis die Platte leer ist.",
+     "Zu viert: drei spielen, eins ist die Bank",
+     "Bankkarte mit den Tauschsätzen",
+     "Fertig, wenn eine Platte leer ist oder der Gong kommt.",
+     "Bank prüft jeden Tausch und Rest",
+     "Wechselspiel"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Startet mit 5 Zehnerstangen und würfelt mit einem Würfel. Vor jedem Tausch liegt die Bankkarte bereit."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Startet mit der Platte und zwei Würfeln. Sagt vor dem Wechseln den neuen Rest voraus und schreibt nach jedem Zug die Minusaufgabe auf einen Streifen."
+     }
+    ]
+   },
+   {
+    "phase": "Streitfall und Sicherung: Nur neun Einer",
+    "min": 9,
+    "soz": [
+     "kl",
+     "ea"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Hefteintrag"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Liest vor: „Tim hat 4 Zehner und 2 Einer. Für 1 Zehner bekommt er nur 9 Einer. Hat er einen Fehler gemacht?“\nLässt ein Kind vorher und nachher legen.\nFragt: „Wie viel hat er jetzt?“\nLässt danach den Wechsel als Bildstreifen ins Heft malen: Platte, 10 Stangen; Stange, 10 Einer.",
+    "kinder": "Vergleichen: vorher 42, nachher 41.\nSagen: „Ein Einer fehlt. Zehn Einer sind erst eine Stange.“\nMalen drei Bilder: Quadrat für die Platte, Striche für die Stangen, Punkte für die Einer, und schreiben „Ich tausche 1 gegen 10“.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Streitfall und Bildstreifen"
+     },
+     {
+      "typ": "frei",
+      "name": "je Kind 1 Streifen Papier, Stifte"
+     }
+    ],
+    "kommentar": "Der Fehler eines anderen lässt sich prüfen, ohne dass ein Kind bloßgestellt wird. Der Streifen hält die Regel in eigener Zeichnung fest.",
+    "auftrag": [
+     "9 Minuten",
+     "Prüft Tims Tausch und malt die Wechselregel.",
+     "Erst gemeinsam, dann allein",
+     "Material und Tafelbild",
+     "Fertig, wenn der Streifen drei Bilder hat.",
+     "Vergleich mit dem Nachbarkind",
+     "Bildstreifen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zwei Bilder: Platte zu Stangen und Stange zu Einern, mit vorgezeichneten Kästen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Dazu ein eigener falscher Tausch, den das Nachbarkind finden muss."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Gleich viel, nur anders",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Legt 3 Zehner und 12 Einer neben 4 Zehner und 2 Einer: „Wo ist mehr?“\nFragt: „Wann musstet ihr beim Spielen tauschen?“\nDaumenprobe zum Kinderziel.",
+    "kinder": "Antworten: „Gleich viel, beides ist 42.“\nSagen: „Wenn ich nicht genug Einer hatte.“\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "7 Zehnerstangen und 14 Einer"
+     }
+    ],
+    "kommentar": "Die zwei Darstellungen derselben Zahl prüfen die Kernidee ohne Spielsituation."
+   }
+  ],
+  "material": "6 Gruppen: je 3 Hunderterplatten, 30 Zehnerstangen, 60 Einerwürfel, 2 Würfel, 1 Schale als Bank\nVorn: 1 Platte, 10 Stangen, 14 Einer, 1 großer Würfel\nJe Kind: 1 Papierstreifen, Stifte",
+  "notizen": "Plan B\n– Zu wenig Dienes-Material: Stangen und Einer aus Karopapier schneiden und aufkleben, Platten als 10-mal-10-Feld.\n– Zeit knapp: Streifen nur mit zwei Bildern.\nErwartetes Ergebnis\n– In 16 Minuten kommt nicht jede Gruppe zum Ende. Dann gewinnt der kleinste Rest.\n– Tim hat 41 statt 42.\nOrganisation\n– Die Bank legt Teile in einer Schale bereit und zählt am Ende nach: 3 Platten, 30 Stangen, 60 Einer.",
+  "sachanalyse": "Bündeln und Entbündeln\n– Bündeln und Entbündeln werden handelnd ausgeführt und gesprochen, etwa beim Tausch von Stangen in eine Platte [[pkbkzl 3]]\n– Zehn Stangen bilden eine Hunderterplatte und zehn Platten einen Tausenderwürfel [[padbenz21 84–85]]\n– Handeln am Material allein reicht nicht, man muss darüber nachdenken und sprechen [[pkabk 9]]\n– Kinder sollen Anzahlen bündeln und entbündeln und das sprachlich begleiten [[pkaw100sw]]\nStolperstellen\n– Manche Kinder bündeln fehlerhaft, etwa in die falsche Richtung [[pkbor1000 4]]\n– Liegen an einer Stelle mehr als neun Teile, muss für das Zahlzeichen gebündelt werden [[pkbor1000 1]]\n– Wer unsicher ist, braucht vorab strukturiertes Material zum Zahlaufbau [[pkbkzl 2]]\nVom Material zur Schreibweise\n– Aus „6 Zehner 3 Einer“ wird erst in der Stellentafel und dann die Zahl 63, die allein von der Position der Ziffern lebt [[padbenz21 77–78]]",
+  "lernvoraussetzungen": "Zehner und Einer am Material sind bekannt, die Hunderterplatte wurde als zehn Stangen gelegt. Würfelaugen bis 12 werden addiert. Spielregeln in Vierergruppen sind geübt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Zahlen bis 100 mit Stangen und Einern legen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "zwei Würfelzahlen addieren",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "auf den eigenen Zug warten",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Beim Tauschen bekommt man mehr, weil es mehr Teile sind."
+    },
+    {
+     "t": "Eine Stange gegen weniger als zehn Einer ist auch in Ordnung."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Fünf Stangen und ein Würfel für die Basis, Vorhersagen für Erweitert",
+     "art": "diff"
+    },
+    {
+     "t": "Bankrolle und Rechenstreifen für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Satz „Ich tausche … gegen …“ auf der Bankkarte",
+     "art": "sprache"
+    },
+    {
+     "t": "Würfelmaterial je Gruppe vorsortieren",
+     "art": "material"
+    },
+    {
+     "t": "Bankwechsel per Gong",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Würfelmaterial zählen: 6 Sätze mit 3 Platten, 30 Stangen und 60 Einern, sonst aus Karton ergänzen",
+    "tage": 5
+   },
+   {
+    "t": "Karten drucken, Banken in Schalen vorsortieren",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Die Wechselbank\n\n1 Platte = 10 Stangen\n1 Stange = 10 Einer\n\n100 − 4 = 96\n\nIch tausche 1 gegen 10. Es bleibt gleich viel."
+   },
+   {
+    "id": "k2",
+    "name": "Spielregeln",
+    "art": "text",
+    "text": "1. Drei Kinder bekommen je eine Platte. Ein Kind ist die Bank.\n2. Würfle mit zwei Würfeln und zähle zusammen.\n3. Sage zuerst deinen Tausch, dann tausche bei der Bank.\n4. Gib die gewürfelte Zahl ab. Ab 10 darfst du auch 1 Stange abgeben.\n5. Sage, wie viel du noch hast. Die Bank prüft.\n6. Würfelst du mindestens so viel, wie noch daliegt, bist du fertig."
+   },
+   {
+    "id": "k3",
+    "name": "Bankkarte",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Ich tausche 1 Platte gegen 10 Zehner.",
+      "r": "",
+      "bild": "zeichen:tauschen"
+     },
+     {
+      "v": "Ich tausche 1 Zehner gegen 10 Einer.",
+      "r": "",
+      "bild": "zeichen:tauschen"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Streitfall und Bildstreifen",
+    "art": "text",
+    "text": "Tim hat 4 Zehner und 2 Einer. Er braucht mehr Einer. Er gibt 1 Zehner ab und bekommt nur 9 Einer. Hat er einen Fehler gemacht?\n\nAuflösung: Vorher 42. Nachher 3 Zehner und 11 Einer, also 41. Ein Einer fehlt.\n\nBildstreifen: Quadrat = Platte, Strich = Stange, Punkt = Einer.\nBild 1: 1 Quadrat wird zu 10 Strichen.\nBild 2: 1 Strich wird zu 10 Punkten.\nBild 3: ein eigener Zug."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Rückwärts wird vorwärts",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    2,
+    4
+   ],
+   "lehrer": "Legt 7 Zehner und 14 Einer hin: „Tauscht, bis es nicht mehr geht. Welche Zahl ist das?“\nFragt: „Warum darf man das tauschen?“",
+   "kinder": "Tauschen 10 Einer gegen 1 Stange und lesen 8 Zehner 4 Einer: 84.\nErklären: „Zehn Einer sind gleich viel wie eine Stange.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Paar 7 Stangen, 14 Einer"
+    }
+   ],
+   "kommentar": "Die Gegenrichtung zum Spiel zeigt, dass beide Tauschrichtungen zusammengehören. Lohnt sich, wenn die Bildstreifen früh fertig sind."
+  },
+  "dida": {
+   "exemplar": "Am Abbauen einer Hunderterplatte zeigt sich die Regel, die in allen Stellen gilt: Eine Einheit ist zehn der nächstkleineren wert. Wer sie hier versteht, kann sie bei Tausendern wieder benutzen.",
+   "gegenwart": "Zweitklässler wechseln im Kaufladen eine Münze in kleinere und wundern sich, dass es mehr Münzen, aber nicht mehr Geld werden. Im Spiel erleben sie dasselbe mit dem Würfelmaterial.",
+   "zukunft": "Das Entbündeln ist der Kern beim schriftlichen Subtrahieren mit Tauschen und beim halbschriftlichen Rechnen über den Zehner. Auch die Zahlen bis 1000 bauen auf dem Zehnertausch auf.",
+   "struktur": "Der Wert einer Menge hängt nicht von der Zahl der Teile ab, sondern davon, wie viel jedes Teil zählt. Platte, Stange und Einer stehen im Verhältnis eins zu zehn. Beim Wegnehmen braucht man passende Teile, sonst muss man erst entbündeln.",
+   "zugang": "Die leere Hand beim ersten Würfeln macht die Frage dringlich. Das Spiel gibt jedem Zug einen Grund, und die Bank macht das Prüfen zu einer Aufgabe, die ein Kind übernehmen kann.",
+   "reduktion": "Nur Zahlen bis 100 und nur Wegnehmen. Stellenwerttafel und schriftliche Schreibweise bleiben weg. Ab einer gewürfelten Zehn darf eine Stange abgegeben werden, was die Bündelidee stützt. Bis 1000 geht es in dieser Stunde noch nicht.",
+   "methodik": "Vom gemeinsamen ersten Zug zum Spiel, damit die Sätze vor dem Tempo gesichert sind. Drei Spielende und eine Bank halten die Wartezeit kurz. Der Streitfall folgt erst nach dem Spielen, weil die Kinder dann selbst erlebt haben, was ein falscher Tausch bedeutet.",
+   "diff": "Alle spielen und malen den Wechsel. Basis: 50 am Start, ein Würfel, Bankkarte. Erweitert: Rest voraussagen, Minusaufgabe schreiben. Die Lehrkraft entscheidet in der Hinführung: Wer die Stangen nicht sicher als Zehner liest, startet als Basis.",
+   "schwierig": "Einer werden gegen ganze Stangen verrechnet: Teile nebeneinanderlegen lassen. Die Bank gibt ungenau heraus: Teile in Zehnerreihen legen lassen, bevor sie wechseln. Zwei Würfel werden falsch addiert: Augen mit dem Finger zählen und das Bankkind nachprüfen lassen."
+  },
+  "ziele": [
+   "Der Schüler kann im Würfelspiel mit dem Bankkind Stück für Stück richtig die Hunderterplatte und die Zehnerstangen entbündeln.",
+   "Der Schüler kann beim Tauschen mit dem Satz „Ich tausche … gegen …“ jeden Wechsel ankündigen.",
+   "Der Schüler kann als Bankkind genau den Wechsel und den Rest prüfen.",
+   "Der Schüler kann am Streitfall mit neun Einern mit den Wörtern Zehner und Einer begründen, warum beim Tauschen nichts verschwinden darf."
+  ]
+ },
+ "blaetter": [],
+ "quellenThemen": [
+  "mathe/zahlenraum-100"
+ ]
+}

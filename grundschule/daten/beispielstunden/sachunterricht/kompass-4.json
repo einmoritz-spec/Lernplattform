@@ -1,0 +1,729 @@
+{
+ "thema": "sachunterricht/kompass",
+ "titel": "Schatzweg ohne „links“: Findet die andere Gruppe unsere Kiste?",
+ "kurz": "Die Kinder verstecken eine Schachtel, beschreiben den Weg nur mit festen Zeichen auf dem Schulhof und verbessern ihre Sätze nach einem Test.",
+ "klasse": "2",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "quellenThemen": [
+  "sachunterricht/plaene-karten"
+ ],
+ "plan": {
+  "grobziel": "Wege mit festen Zeichen beschreiben und in der Umgebung eigene Strategien zur Orientierung entwickeln",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th26-s-17",
+    "t": "sich mithilfe analoger und digitaler Pläne und Karten orientieren, Wege beschreiben und festgelegte Orte (z. B. Kaufhalle, Spielplatz) finden (DS)."
+   }
+  },
+  "kinderziel": "Heute schreibe ich einen Weg, den andere auch ohne mich finden.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "auf dem Schulhof",
+     "mass": "treffend",
+     "inhalt": "Zeichen, die an ihrem Platz bleiben,",
+     "op": "benennen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit den Fotokarten der Hofhälfte",
+     "erw": "mit je einem Grund, warum ein Ball oder ein Auto kein Zeichen ist"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in der Dreiergruppe",
+     "mass": "in kurzen Sätzen und ohne „links“ und „rechts“",
+     "inhalt": "einen Weg mit festen Zeichen",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit vier Fotokarten, die sie legen und sprechen, und dem Zeichenwort in jedem Feld",
+     "erw": "mit sechs Stationen und einer Skizze ohne das Versteck"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Lauf nach dem Text einer anderen Gruppe",
+     "mass": "genau",
+     "inhalt": "unklare Stellen mit einem Punkt",
+     "op": "markieren"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Stehenbleiben und Zeigen: Hier weiß ich nicht weiter",
+     "erw": "mit einem Satz, was an der Stelle fehlt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am eigenen Streifen",
+     "mass": "hilfreich",
+     "inhalt": "einen unklaren Satz",
+     "op": "verbessern"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "durch Einsetzen eines Zeichens aus den Fotokarten",
+     "erw": "durch Ergänzen von Ziel und Schrittzahl und einen zweiten Test"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Drei Kinder, ein Zettel",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Vormachen",
+     "Vorlesen"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Stellt drei Kinder auf denselben Kreidepunkt, jedes schaut in eine andere Richtung.\nLiest vor: „Geh zehn Schritte, dann links.“ Die drei gehen los, der Rest schaut zu.\nFragt, wenn sie stehen: „Alle haben richtig zugehört. Warum stehen sie an drei Stellen?“\nSagt: „Heute versteckt ihr eine Schachtel und schreibt einen Weg, der bei allen gleich ankommt. Ohne ‚links‘ und ohne ‚rechts‘.“",
+    "kinder": "Gehen genau nach dem Zettel.\nVermuten: „Sie haben verschieden geschaut.“ „Links ist bei jedem woanders.“\nWiederholen die Regel: Kein links, kein rechts.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Kreide, 1 Zettel mit „Geh zehn Schritte, dann links.“"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Vorlesetexte und Regeln"
+     }
+    ],
+    "kommentar": "Drei Ziele nach demselben Satz zeigen das Problem sofort und für alle sichtbar. Die Regel ohne links und rechts zwingt dazu, etwas anderes zum Festhalten zu suchen."
+   },
+   {
+    "phase": "Was läuft nie weg?",
+    "min": 10,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Lerngang",
+     "Brainstorming"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Geht mit der Klasse zur Hofhälfte A und dann zu B.\nFragt: „Was steht morgen noch genau hier?“ Heftet zu jedem genannten Zeichen die Fotokarte sichtbar an oder legt sie davor.\nHält einen Ball und eine Jacke hoch: „Sind das Zeichen für unseren Weg? Warum nicht?“\nLegt fest: Vier Gruppen nutzen Hälfte A, vier Gruppen Hälfte B. Jede Gruppe kennt nur ihre Partnergruppe von der anderen Hälfte.",
+    "kinder": "Zeigen und nennen: „Die Kastanie.“ „Das Tor.“ „Die Treppe.“\nBegründen: „Der Ball rollt weg.“\nMerken sich ihre Hälfte.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Fotokarten der Hofzeichen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Hofzeichen-Plan"
+     }
+    ],
+    "kommentar": "Die Kinder prüfen am Ort, was fest ist. Das gemeinsame Benennen sorgt dafür, dass später beide Gruppen dieselben Wörter benutzen."
+   },
+   {
+    "phase": "Unseren Schatzweg erfinden",
+    "min": 22,
+    "soz": [
+     "ga"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Erkunden",
+     "Schreiben"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Bildet 8 Dreiergruppen und gibt jeder eine Schatzweg-Rolle, eine Streichholzschachtel mit Gruppennummer und ihre Fotokarten.\nSagt: „Sucht zuerst einen Start und ein Versteck. Geht den Weg. Dann schreibt jedes Kind ein Feld, das vierte schreibt ihr zusammen.“\nMacht vor: „Starte an der Treppe. Stell dich mit dem Rücken zur Treppe. Geh zum Tor.“\nFragt unterwegs: „Wo steht dein Leser? Wohin schaut er?“\nAchtet darauf, dass die Schachtel sichtbar oder mit wenig Suchen erreichbar liegt.",
+    "kinder": "Gehen die Strecke ab, zählen Schritte und einigen sich auf Zeichen.\nSchreiben Satz für Satz: „Geh zur Kastanie.“ „Geh 5 Schritte zum Zaun.“\nVerstecken zuletzt die Schachtel und merken sich die Stelle.\nSchnelle Gruppen ergänzen Sätze und eine Skizze.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Fotokarten der Hofzeichen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Satzbausteine"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 Klemmbrett, 1 Streichholzschachtel, 1 Bleistift"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Gehen vor dem Schreiben gibt jedem Satz eine Erfahrung. Die Aufteilung in Felder macht den Weg überschaubar und lässt jedes Kind schreiben.",
+    "auftrag": [
+     "22 Minuten",
+     "Versteckt die Schachtel und schreibt den Weg in vier Feldern.",
+     "In der Dreiergruppe, jedes Kind schreibt ein Feld",
+     "Satzbausteine und Fotokarten",
+     "Fertig, wenn vier Felder gefüllt sind und die Schachtel liegt.",
+     "Einer liest, die anderen prüfen: Kein links oder rechts.",
+     "Schatzweg-Rolle"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt vier Fotokarten in der Reihenfolge des Weges, spricht jeden Schritt laut und schreibt in jedes Feld nur das Wort des Zeichens."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibt sechs Sätze mit Schrittzahlen und zeichnet auf der Rückseite eine Skizze mit den Zeichen, ohne das Versteck einzutragen."
+     }
+    ]
+   },
+   {
+    "phase": "Testlauf: Findet ihr unsere Kiste?",
+    "min": 20,
+    "soz": [
+     "ga"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Beobachten"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Lässt die Partnergruppen ihre Schatzweg-Rollen tauschen: 1 und 5, 2 und 6, 3 und 7, 4 und 8.\nRunde 1: Die Gruppen 1 bis 4 laufen in Hälfte B, die Gruppen 5 bis 8 gehen mit Abstand still mit. Nach zehn Minuten Runde 2 in Hälfte A.\nSagt: „Ein Kind liest, ein Kind geht genau so, wie es da steht, ein Kind klebt einen Punkt an jeden Satz, bei dem ihr rätseln müsst.“\nVerbietet Zurufe der Schreibenden: „Der Streifen muss alles allein sagen.“",
+    "kinder": "Lesen, gehen, suchen.\nKleben Punkte: „Zu welchem Zaun?“ „Wie große Schritte?“\nDie Schreibenden gehen mit, schweigen und merken sich, wo die anderen zögern.\nRufen, wenn sie die Schachtel gefunden haben, und lassen sie liegen.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe 6 Klebepunkte"
+     }
+    ],
+    "kommentar": "Fremde Leser zeigen, wo ein Satz nur für die Schreibenden klar war. Der Punkt hält die Stelle fest, ohne jemanden zu bewerten.",
+    "auftrag": [
+     "10 Minuten je Runde",
+     "Lauft genau nach dem Text der Partnergruppe.",
+     "In der Dreiergruppe mit Lesen, Gehen, Punkten",
+     "Die Fotokarten der Partnerhälfte",
+     "Fertig, wenn die Schachtel gefunden ist oder die Zeit um ist.",
+     "Punkte zeigen, wo es hakte.",
+     "Testlauf"
+    ]
+   },
+   {
+    "phase": "Verbessern und noch einmal",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Schreiben",
+     "Erkunden"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Lässt die Partnergruppen ihre Streifen mit Punkten zurückgeben und zuerst zeigen, wo es hakte.\nSagt: „Geht an die Stelle mit dem Punkt. Was müsste dort stehen?“\nHilft mit den Satzbausteinen und lässt einen zweiten Lauf an der verbesserten Stelle machen.",
+    "kinder": "Hören zu, gehen zur Stelle und ergänzen: „Geh zum Zaun beim Tor.“ „Geh 8 kleine Schritte.“\nDie Partnergruppe läuft den Teil erneut und nickt oder klebt nochmals.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Satzbausteine"
+     }
+    ],
+    "kommentar": "Die Verbesserung wird sofort erprobt. So merken die Kinder, ob ihre Änderung wirklich geholfen hat.",
+    "auftrag": [
+     "12 Minuten",
+     "Verbessert jeden Satz mit Punkt.",
+     "In der eigenen Gruppe, dann mit der Partnergruppe",
+     "Satzbausteine",
+     "Fertig, wenn jeder Punkt einen neuen Satz hat.",
+     "Die Partnergruppe läuft die Stelle noch einmal.",
+     "Verbesserter Schatzweg"
+    ]
+   },
+   {
+    "phase": "Was macht einen guten Wegsatz aus?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Sammelt drei Sätze, die geholfen haben, und schreibt sie mit Kreide auf den Hof.\nFragt: „Was steht in allen drei Sätzen?“\nHält als Regel fest: Ein Zeichen, das bleibt. Ein klares Ziel. Kein links, kein rechts.",
+    "kinder": "Nennen Sätze.\nFinden: „Überall steht ein Ding, das man sieht.“\nSprechen die Regel nach.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Kreide"
+     }
+    ],
+    "kommentar": "Aus den eigenen gelungenen Sätzen entsteht die Regel. Sie ist für die Kinder belegbar, weil sie beim Lauf geholfen hat."
+   },
+   {
+    "phase": "Reflexion: Und auf dem Meer?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Fragt: „Auf dem Meer steht kein Baum und kein Haus. Woran könnte man sich dort halten?“\nSchreibt die Vermutungen auf eine Karte: „Das schauen wir später an.“\nDaumenprobe: „Mein Weg würde auch morgen noch gelten.“\nBittet jede Gruppe, ihre Schachtel einzusammeln.",
+    "kinder": "Vermuten: „An der Sonne.“ „An Sternen.“ „Mit einem Kompass.“ „Mit dem Handy.“\nZeigen mit dem Daumen.\nHolen die Schachteln.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Meerkarte"
+     },
+     {
+      "typ": "frei",
+      "name": "1 dicker Stift"
+     }
+    ],
+    "kommentar": "Die offene Frage zeigt die Grenze der Zeichen und macht neugierig auf feste Richtungen, ohne sie schon zu erklären."
+   }
+  ],
+  "material": "Kreide, 1 Zettel für den Einstieg, 8 Streichholzschachteln mit Gruppennummer, 8 Klemmbretter, 8 Bleistifte, 48 Klebepunkte, 1 dicker Stift\nFotoapparat für die Vorbereitung",
+  "notizen": "Plan B\n– Regen: Wege in der Turnhalle oder im Schulhaus mit Türen, Treppen und Fenstern als Zeichen.\n– Zeit knapp: nur ein Testlauf, Verbessern mündlich.\nErwartete Ergebnisse\n– Sätze wie „Geh zur Kastanie.“ oder „Stell dich mit dem Rücken zum Tor.“\n– Unklar wird oft: welcher Zaun, wie große Schritte, wohin man beim Start schaut.\nSicherheit und Organisation\n– Grenzen der Hofhälften vorher zeigen, nicht zur Straße, nicht klettern, nicht in Büschen mit Dornen.\n– Treffpunktsignal vereinbaren, Aufsicht an der Grenze zwischen A und B.\n– Jede Schachtel am Ende einsammeln.\n– Wer nicht laufen kann, liest vor und klebt die Punkte.",
+  "sachanalyse": "Womit man sich zurechtfindet\n– Sonnenstand und markante Punkte sind natürliche Orientierungsmittel, Kompass und mobile Navigation technische [[lpslsa26 24]]\n– Kinder orientieren sich besser, wenn sie selbst unterwegs sind und die Karte nach dem Gelände ausrichten [[adaraum18 201]]\n– Nachts hilft der Polarstern, der sich über den Großen Wagen finden lässt [[hdast]]\n– GPS braucht die Signale von mindestens vier Satelliten [[rlpkar]]\nLandmarken und Wege\n– In einem unbekannten Raum orientiert man sich zuerst an auffälligen Gebäuden, Plätzen oder Straßen; Wissen über Wege kommt mit der Erfahrung dazu [[adaraum18 199]]\n– Im Gelände helfen Kindern vor allem Straßennamen und Landmarken [[adaraum18 201]]\n– Auch der eigene Schulweg lässt sich beschreiben und zeichnen [[prsu13 50]]\n– Orientierungsaufgaben sollen offen sein und verschiedene Wege erlauben, danach tauscht man Strategien aus [[adaraum18 200]]\n– Den Blick von oben können sich viele vorstellen, ihn zu zeichnen ist schwerer [[adaraum18 202]]",
+  "lernvoraussetzungen": "Die Kinder kennen ihren Schulhof, können bis 20 zählen und kurze Sätze mit Satzanfang schreiben. Arbeit in Dreiergruppen draußen ist mit klaren Regeln möglich.",
+  "lv": {
+   "vw": [
+    {
+     "t": "kurze Sätze mit Satzanfang schreiben",
+     "kb": "methode",
+     "tz": [
+      2,
+      4
+     ]
+    },
+    {
+     "t": "bis 20 Schritte zählen",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "sich an Regeln auf dem Hof halten",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "„Links“ ist für alle dieselbe Richtung."
+    },
+    {
+     "t": "Wenn ich den Weg kenne, versteht ihn auch jeder andere."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Fotokarten und nur das Zeichenwort für Kinder mit Schreibschwierigkeiten",
+     "art": "diff"
+    },
+    {
+     "t": "Sechs Sätze und Skizze für schnelle Gruppen",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter wie vorbei, bis zu, mit dem Rücken zu vormachen und zeigen",
+     "art": "sprache"
+    },
+    {
+     "t": "Hof vorher ablaufen und Grenzen festlegen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann auf dem Schulhof treffend Zeichen, die an ihrem Platz bleiben, benennen.",
+   "Der Schüler kann in der Dreiergruppe in kurzen Sätzen und ohne „links“ und „rechts“ einen Weg mit festen Zeichen beschreiben.",
+   "Der Schüler kann beim Lauf nach dem Text einer anderen Gruppe genau unklare Stellen mit einem Punkt markieren.",
+   "Der Schüler kann am eigenen Streifen hilfreich einen unklaren Satz verbessern."
+  ],
+  "vorher": [
+   {
+    "t": "Acht feste Zeichen auf dem Schulhof aussuchen, fotografieren und die Fotos in die Fotokarten kleben, Namen anpassen",
+    "tage": 3
+   },
+   {
+    "t": "Schatzweg-Rolle 10-mal kopieren, Satzbausteine schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Aufsicht für die zweite Hofhälfte klären, Schachteln beschriften",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Fotokarten der Hofzeichen",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 5,
+    "liste": [
+     {
+      "v": "Kastanie",
+      "r": "",
+      "bild": "malen"
+     },
+     {
+      "v": "Fahrradständer",
+      "r": "",
+      "bild": "malen"
+     },
+     {
+      "v": "Treppe",
+      "r": "",
+      "bild": "malen"
+     },
+     {
+      "v": "Tor",
+      "r": "",
+      "bild": "malen"
+     },
+     {
+      "v": "Bank",
+      "r": "",
+      "bild": "malen"
+     },
+     {
+      "v": "Klettergerüst",
+      "r": "",
+      "bild": "malen"
+     },
+     {
+      "v": "Zaun",
+      "r": "",
+      "bild": "malen"
+     },
+     {
+      "v": "Regenrohr",
+      "r": "",
+      "bild": "malen"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Satzbausteine",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 8,
+    "liste": [
+     {
+      "v": "Starte an …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Stell dich mit dem Rücken zu …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Geh zu …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Geh vorbei an …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Geh … Schritte zu …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Die Schachtel ist bei …",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Meerkarte",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Auf dem Meer: Woran könnte man sich halten?",
+      "r": "",
+      "bild": "zeichen:wasser"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Vorlesetexte und Regeln",
+    "art": "text",
+    "text": "Zettel für den Einstieg: „Geh zehn Schritte, dann links.“\n\nRegel für die Schatzwege:\n1. Kein links, kein rechts.\n2. Nenne Zeichen, die bleiben.\n3. Die Schachtel liegt so, dass niemand klettern, graben oder auf die Straße muss.\n\nBeim Testen: Lesen, gehen, Punkt kleben. Die Schreibenden sagen nichts."
+   },
+   {
+    "id": "k5",
+    "name": "Hofzeichen-Plan",
+    "art": "text",
+    "text": "Hälfte A (Gruppen 1 bis 4): Kastanie, Fahrradständer, Treppe, Tor\nHälfte B (Gruppen 5 bis 8): Bank, Klettergerüst, Zaun, Regenrohr\nPartnergruppen: 1 und 5, 2 und 6, 3 und 7, 4 und 8\n\nDie Namen an den eigenen Schulhof anpassen."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Weg aus dem Kopf",
+   "min": 10,
+   "soz": [
+    "ga"
+   ],
+   "ort": "draußen",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    2
+   ],
+   "lehrer": "Sagt: „Ein Kind denkt sich ein Zeichen und beschreibt den Weg dorthin in höchstens drei Sätzen, ohne das Zeichen zu nennen.“\nDie anderen gehen mit und raten erst am Ende.",
+   "kinder": "Beschreiben: „Geh zur Treppe. Geh vorbei am Tor. Bleib dort stehen, wo die Räder sind.“\nRaten und wechseln die Rolle.",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k2",
+     "name": "Satzbausteine"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Gruppe früh fertig verbessert hat. Das mündliche Beschreiben ohne Zielwort fordert, Zeichen genau zu wählen. Das Stundenziel ist auch ohne die Reserve erreicht."
+  },
+  "dida": {
+   "gegenwart": "Zweitklässler erklären täglich Wege, zum Spielplatz, zur Turnhalle oder zum Versteck beim Spielen, und sagen meist „da lang“. Auf dem eigenen Schulhof merken sie schnell, ob ein anderer sie versteht. Das Verstecken einer Schachtel gibt dem Erklären einen Zweck.",
+   "zukunft": "Wege mit Landmarken zu beschreiben bereitet das Lesen von Plänen und Karten vor. Die offene Frage nach dem Meer führt in Klasse 3 zu den Himmelsrichtungen, die auch ohne Zeichen gelten. Das Testen und Verbessern eines Textes wird beim Schreiben von Anleitungen wieder gebraucht.",
+   "struktur": "Ein Wegsatz braucht einen Ausgangspunkt, ein Ziel und manchmal eine Schrittzahl. „Links“ hängt an der Blickrichtung, ein Zeichen wie die Treppe nicht. Schrittzahlen hängen an der Schrittlänge. Je mehr ein Satz an festen Dingen hängt, desto weniger hängt er am Leser.",
+   "exemplar": "Der Schulhof mit acht Zeichen steht für jede Umgebung, in der man sich an Auffälligem festhält. Er eignet sich, weil jede Gruppe ihren Text in wenigen Minuten ablaufen lassen kann und die Fehler sofort sieht.",
+   "zugang": "Drei Kinder landen nach demselben Satz an drei Stellen. Das ist überraschend und nicht durch Zuhören zu lösen. Die Frage, wie ein Satz aussehen muss, damit alle ankommen, ergibt sich daraus von selbst.",
+   "bildung": "Bildungsinhalt ist, dass eine Nachricht erst gelingt, wenn jemand anderes sie ohne Rückfrage benutzen kann. Die Kinder erfahren, dass Fehler beim Test nicht Schuld des Schreibers allein sind, sondern Hinweise zum Verbessern, und dass sie ihre Umgebung selbst beschreiben können.",
+   "reduktion": "Ausgewählt sind feste Zeichen, Schrittzahlen und kurze Sätze. Himmelsrichtungen, Pläne mit Zeichen und Maßstab bleiben weg. Das Verbot von links und rechts ist eine Spielregel für diese Stunde, nicht eine Aussage, dass die Wörter falsch wären.",
+   "lernaufgabe": "„Versteckt eine Schachtel und schreibt den Weg so, dass eine andere Gruppe sie ohne ein Wort von euch findet.“ Die Aufgabe hat eine klare Probe: Findet sie, oder findet sie nicht. Sie verlangt Planen, Gehen, Schreiben und Überarbeiten.",
+   "methodik": "Der misslungene Zettel am Anfang begründet die Regel, bevor die Gruppen schreiben. Gehen kommt vor dem Schreiben, weil die Kinder sonst Wege erfinden, die es nicht gibt. Zwei Hofhälften sorgen dafür, dass niemand beim Verstecken der Partnergruppe zusehen kann. Die Punkte machen aus dem Test Überarbeitung statt Gewinnen.",
+   "diff": "Alle suchen Zeichen, testen und verbessern. Basis: vier Fotokarten legen, Schritte sprechen, nur das Zeichenwort schreiben, beim Testen zeigen. Erweitert: sechs Sätze mit Schrittzahlen und Skizze. Die Lehrkraft entscheidet beim ersten Rundgang: Wer noch kein Zeichen festgelegt hat, beginnt mit den Fotokarten.",
+   "schwierig": "Eine Gruppe schreibt doch „links“: den Satz vorlesen und von einem anders stehenden Kind ablaufen lassen. Schritte sind verschieden lang: fragen, wie groß die Schritte sein sollen, und den Zusatz „klein“ erlauben. Die Schachtel wird nicht gefunden: die Autoren zeigen den letzten Punkt, der Satz wird genau dort verbessert.",
+   "momente": "Beim Weg: Nennt das Kind ein festes Zeichen oder eine Richtung vom eigenen Körper? Beim Test: Bleibt es stehen und klebt den Punkt, statt zu raten? Beim Verbessern: Ergänzt es das fehlende Ziel? An der veränderten Zeile zeigt sich das Lernen am deutlichsten."
+  }
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Schatzweg-Rolle",
+   "s": {
+    "titel": "Unsere Schatzweg-Rolle",
+    "groesse": 15,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "titel": "Regel",
+     "text": "Kein **links**, kein **rechts**. Nenne Zeichen, die bleiben.",
+     "stil": "tipp",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "text": "Male zu jedem Feld dein Zeichen.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "zellen": [
+      [
+       "Feld 1",
+       "Feld 2",
+       "Feld 3",
+       "Feld 4"
+      ],
+      [
+       "",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 2,
+     "sp": 4,
+     "kopf": true,
+     "zh": 26,
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Feld 1: Wo geht es los? Starte an …",
+     "loesung": "Beispiel: Starte an der Treppe.",
+     "niveau": 0,
+     "z": 1,
+     "lin": "2",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Feld 2: Geh zu …",
+     "loesung": "Beispiel: Geh zum Tor.",
+     "niveau": 0,
+     "z": 1,
+     "lin": "2",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Feld 3: Geh … Schritte zu …",
+     "loesung": "Beispiel: Geh 5 Schritte zur Kastanie.",
+     "niveau": 0,
+     "z": 1,
+     "lin": "2",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Feld 4: Die Schachtel ist …",
+     "loesung": "Beispiel: Die Schachtel ist hinter dem dicken Stamm.",
+     "niveau": 0,
+     "z": 1,
+     "lin": "2",
+     "typ": "aufgabe"
+    },
+    {
+     "art": "linie",
+     "typ": "umbruch"
+    },
+    {
+     "text": "Für Schnelle: Feld 5 und 6 und eine Skizze",
+     "stufe": "2",
+     "align": "links",
+     "typ": "ueberschrift"
+    },
+    {
+     "anw": "Feld 5:",
+     "loesung": "Beispiel: Geh vorbei an der Bank.",
+     "niveau": 3,
+     "z": 1,
+     "lin": "2",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Feld 6:",
+     "loesung": "Beispiel: Geh 3 Schritte zum Regenrohr.",
+     "niveau": 3,
+     "z": 1,
+     "lin": "2",
+     "typ": "aufgabe"
+    },
+    {
+     "text": "Zeichne die Zeichen von oben. Zeichne das Versteck nicht ein.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "zellen": [
+      [
+       ""
+      ],
+      [
+       ""
+      ]
+     ],
+     "zl": 2,
+     "sp": 1,
+     "kopf": false,
+     "zh": 40,
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    }
+   ]
+  }
+ ]
+}

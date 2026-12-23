@@ -1,0 +1,493 @@
+{
+ "thema": "sachunterricht/kompass",
+ "titel": "Dreh dich um: Wo ist jetzt rechts, und wo ist das Fenster?",
+ "kurz": "Die Kinder drehen sich, zeigen und lotsen sich im Raum und entdecken, dass rechts und links mitwandern, feste Dinge aber an ihrem Platz bleiben.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "quellenThemen": [
+  "sachunterricht/plaene-karten"
+ ],
+ "plan": {
+  "grobziel": "Räumliche Lagebeziehungen aus verschiedenen Blickrichtungen beschreiben",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th26-s-17",
+    "t": "räumliche Lagebeziehungen aus verschiedenen Perspektiven erkennen und beschreiben (rechts, links, über, unter, vor, hinter) (DS),"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, was sich mit mir dreht und was an seinem Platz bleibt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "nach einer Vierteldrehung",
+     "mass": "richtig",
+     "inhalt": "die Lage der vier Raumzeichen mit „vor mir“, „hinter mir“, „rechts“ und „links“",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit „vor mir“ und „hinter mir“",
+     "erw": "auch mit „rechts von mir“ und „links von mir“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "bei Ansagen mit Raumzeichen und mit „rechts“",
+     "mass": "aufmerksam",
+     "inhalt": "den Unterschied zwischen festen und mitdrehenden Richtungen",
+     "op": "zeigen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf das angesagte Zeichen",
+     "erw": "durch eine Voraussage, wo das Fenster nach der Drehung sein wird"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "als Lotse für ein Partnerkind",
+     "mass": "klar und rücksichtsvoll",
+     "inhalt": "einen kurzen Weg zu einem Raumzeichen",
+     "op": "ansagen"
+    },
+    "th": [
+     "sozial",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit „Geh zum …“ und dem Namen des Zeichens",
+     "erw": "zusätzlich mit „Dreh dich nach rechts“ und einem Vergleich beider Ansagen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Richtungskreis",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum feste Dinge beim Zurechtfinden helfen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen: Das Fenster bleibt, ich drehe mich",
+     "erw": "mit einem Satz mit „weil“ und einem Beispiel für etwas Festes draußen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Wo ist denn rechts?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Stummer Impuls"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Klebt jedem Kind einen Punkt auf den rechten Handrücken.\nStellt alle in Reihen mit Blick zur Tafel: „Zeigt mit der Punkthand zur Seite. Was ist dort?“\nSagt: „Macht eine Vierteldrehung zur Punkthand.“ Macht sie mit dem Rücken zur Klasse vor.\nFragt: „Zeigt wieder nach rechts. Ist dort noch dasselbe?“\nFragt: „Ist das Fenster weggelaufen?“",
+    "kinder": "Zeigen und rufen: „Das Fenster!“\nDrehen sich.\nZeigen wieder und staunen: „Dort ist jetzt eine andere Wand.“ „Das Fenster ist jetzt vor mir.“\nAntworten: „Nein, ich habe mich gedreht.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "24 Klebepunkte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Ansagen und Sätze"
+     }
+    ],
+    "kommentar": "Alle schauen beim ersten Mal in dieselbe Richtung, darum ist „rechts“ für alle gleich. Erst die eigene Drehung bringt den Widerspruch, den die Kinder am Körper spüren."
+   },
+   {
+    "phase": "Vier feste Zeichen",
+    "min": 9,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Fragt: „Was ist an jeder Seite unseres Raumes und läuft nie weg?“ Einigt die Klasse auf Fenster, Tür, Tafel und Regal.\nTeilt vier Gruppen ein und gibt jeder ihre Seite, ein A3-Blatt und sechs kleine Malkarten.\nSagt: „Jedes Kind malt euer Ding auf seine Karte und klebt sie auf das Blatt.“\nHängt die Schilder an die vier Seiten.",
+    "kinder": "Gehen mit dem Blick ihre Seite ab.\nMalen ihr Ding, zum Beispiel das Fenster mit dem Griff, und kleben die Karte auf.\nBringen das Schild mit der Lehrkraft an die Wand und sagen: „Hier bleibt das Fenster.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Zeichenschilder"
+     },
+     {
+      "typ": "frei",
+      "name": "4 A3-Blätter, 24 Malkarten A6, Buntstifte, Klebestifte, Klebeband"
+     }
+    ],
+    "kommentar": "Wer das Schild selbst gemalt hat, merkt sich die Seite. Jedes Kind malt eine eigene Karte, so wartet niemand auf den Stift.",
+    "auftrag": [
+     "7 Minuten",
+     "Male das Ding an eurer Seite und klebe es auf.",
+     "In vier Gruppen zu sechs Kindern, jedes Kind malt eine Karte",
+     "Das Bild auf dem Zeichenschild",
+     "Fertig, wenn alle Karten auf dem Blatt kleben.",
+     "Vergleicht mit dem Ding an der Wand.",
+     "Zeichenschild"
+    ]
+   },
+   {
+    "phase": "Gedreht: Was ist jetzt hinter mir?",
+    "min": 10,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Lernspiel"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Macht mit einem Kind vor: Drehen, stehen bleiben, sagen: „Die Tür ist hinter mir.“ Das Partnerkind prüft durch Zeigen.\nZeigt die Satzkarten, eine Figur von oben mit Nase und ein schwarzer Punkt: „vor mir“, „hinter mir“, „rechts von mir“, „links von mir“ und spricht sie vor.\nSpielt nach fünf Minuten „Standfest“: Alle stehen verschieden. Ruft abwechselnd „rechts!“ und „Fenster!“.\nFragt nach jeder Runde: „Haben alle in dieselbe Richtung gezeigt?“",
+    "kinder": "Drehen sich nacheinander, sagen den Satz, das Partnerkind nickt oder zeigt um.\nZeigen beim Spiel und sehen: Bei „rechts!“ zeigen die Arme durcheinander, bei „Fenster!“ alle zum selben Ort.\nSagen: „Fenster ist für alle gleich.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Satzkarten"
+     }
+    ],
+    "kommentar": "Zu zweit handelt jedes Kind mehrmals. Das Durcheinander der Arme bei „rechts“ und die Einigkeit bei „Fenster“ sind sofort zu sehen und brauchen keine Erklärung.",
+    "auftrag": [
+     "5 Minuten zu zweit, 5 Minuten alle",
+     "Dreh dich und sage, wo die Tür ist.",
+     "Mit dem Partnerkind",
+     "Satzkarten und Zeichenschilder",
+     "Fertig, wenn jedes Kind viermal dran war.",
+     "Das Partnerkind zeigt mit.",
+     "Drehspiel und Standfest"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Dreht sich um eine Vierteldrehung und sagt nur „vor mir“ und „hinter mir“, das Zeichen wählt es selbst."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Sagt vor der Drehung voraus, ob das Fenster danach rechts, links oder hinten ist, und prüft nach dem Drehen."
+     }
+    ]
+   },
+   {
+    "phase": "Lotsen mit zwei Arten von Rufen",
+    "min": 10,
+    "soz": [
+     "pa"
+    ],
+    "ort": "im Schulhaus",
+    "methoden": [
+     "Rollenspiel",
+     "Erkunden"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Räumt mit der Klasse einen Platz in der Mitte frei oder geht in den Flur mit vier Schildern.\nTeilt in Lotsenpaare. Sechs Paare gehen, sechs Paare schauen zu und halten Abstand.\nRunde 1: „Ruft nur feste Zeichen: Geh zur Tafel.“ Runde 2: „Ruft nur: Geh vor, dreh dich nach rechts, stopp.“\nLässt nach drei Minuten tauschen.\nFragt: „Was war leichter? Wann hat dein Kind sich vertan?“",
+    "kinder": "Gehen langsam, mit offenen Augen, und tun nur, was der Lotse sagt.\nZuschauende heben die Hand, wenn ein Kind falsch abbiegt.\nSagen: „Bei ‚Tafel‘ wusste ich sofort, wohin. Bei ‚rechts‘ musste ich überlegen.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Lotsenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Zeichenschilder an den Wänden"
+     }
+    ],
+    "kommentar": "Der Vergleich beider Arten zu rufen an demselben Weg zeigt, was feste Zeichen leisten. Die Zuschauenden prüfen mit und warten nicht untätig.",
+    "auftrag": [
+     "4 Minuten je Hälfte",
+     "Lotse dein Kind zu einem Zeichen.",
+     "Zu zweit, eine Hälfte geht, die andere prüft",
+     "Lotsenkarten mit Bildzeichen",
+     "Fertig, wenn jedes Paar beide Arten ausprobiert hat.",
+     "Die Zuschauenden heben die Hand.",
+     "Lotsenspiel"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Lotst nur mit „Geh zum …“ und dem Namen eines Zeichens, das Partnerkind wiederholt das Wort."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Lotst den Weg erst mit Zeichen, dann mit „rechts“ und „links“ aus der Sicht des gehenden Kindes und sagt, welche Ansage sicherer war."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Was bleibt stehen?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Legt die vier Schilder in die Mitte, jedes zu seiner Wand, zu einem Richtungskreis. Setzt ein Kuscheltier in die Mitte.\nDreht das Tier: „Wo ist jetzt rechts von ihm? Wo ist das Fenster?“\nFragt: „Draußen gibt es keine Tafel. Was bleibt dort immer stehen?“\nSagt: „Später lernt ihr Richtungen kennen, die überall gleich bleiben.“\nDaumenprobe: „Ich weiß, warum das Fenster mir beim Finden hilft.“",
+    "kinder": "Zeigen mit den Händen und sagen: „Rechts wandert mit dem Tier. Das Fenster bleibt.“\nNennen: „Ein Baum.“ „Die Kirche.“ „Unser Haus.“\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Kuscheltier, die 4 Zeichenschilder"
+     }
+    ],
+    "kommentar": "Die Schilder am Boden sind eine Verkleinerung des Raumes. Das Tier erlaubt, von außen auf das Drehen zu schauen, und die Frage nach draußen trägt den Gedanken weiter."
+   }
+  ],
+  "material": "24 Klebepunkte, 4 A3-Blätter, 24 Malkarten A6, Buntstifte, Klebestifte, Klebeband, 1 Kuscheltier\nFür die Reserve: je Paar 1 Spielfigur",
+  "notizen": "Plan B\n– Zeit knapp: Schilder vorher aufhängen und nur vom Kind benennen lassen.\n– Liegt das Fenster links statt rechts, wird zur anderen Hand gedreht und entsprechend gefragt.\n– Raum zu eng: Lotsen im Flur, die Schilder mit Klebeband anbringen.\n– Kein Regal an der vierten Wand: Garderobe oder Waschbecken nehmen, Karte selbst malen.\nErwartetes Ergebnis\n– Nach der Vierteldrehung nach rechts ist das, was rechts war, vor einem.\nSicherheit\n– Gehen statt laufen, Augen beim Lotsen offen, freie Fläche ohne Stühle.\n– Kinder nicht festhalten oder schieben.\n– Wer nicht gehen mag oder kann, lotst oder prüft im Sitzen.",
+  "sachanalyse": "Feste Punkte als Hilfe\n– Sonnenstand und markante Punkte sind natürliche Orientierungsmittel, Kompass und mobile Navigation technische [[lpslsa26 24]]\n– Kinder orientieren sich besser, wenn sie ihre Karte nach dem Gelände ausrichten und selbst unterwegs sind [[adaraum18 201]]\n– Nachts hilft der Polarstern, Norden zu finden [[hdast]]\n– Die Sonne geht im Osten auf und im Westen unter [[rlpkar]]\n– Am genauesten richtet man eine Karte mit dem Kompass nach der Umgebung aus [[spein]]\nWie Kinder sich zurechtfinden\n– In einem unbekannten Raum orientiert man sich zuerst an Landmarken, also an auffälligen Dingen [[adaraum18 199]]\n– Karten lernen Kinder schrittweise lesen, zuerst am Schulzimmer, dann am Schulhaus und Schulgelände [[adaraum18 206]]\n– Himmelsrichtungen und Landmarken helfen, die eigene Umgebung zu beschreiben [[prsu13 50]]",
+  "lernvoraussetzungen": "Die Kinder kennen die Wörter vorn und hinten aus dem Alltag, rechts und links sind oft noch unsicher. Sie können zu zweit kurze Ansagen befolgen. Lesen ist nicht nötig.",
+  "lv": {
+   "vw": [
+    {
+     "t": "auf Ansage drehen und stehen bleiben",
+     "kb": "methode",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "einem Partnerkind zuhören und folgen",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "vorn und hinten unterscheiden",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Rechts ist immer dort, wo es gerade eben war."
+    },
+    {
+     "t": "Die Dinge im Raum wandern, wenn ich mich drehe."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Klebepunkt auf der rechten Hand, Start mit „vor“ und „hinter“",
+     "art": "diff"
+    },
+    {
+     "t": "Voraussagen vor der Drehung für sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Lagewörter mit Bewegung vorsprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Fläche freiräumen, Flur vorher klären",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann nach einer Vierteldrehung richtig die Lage der vier Raumzeichen mit „vor mir“, „hinter mir“, „rechts“ und „links“ beschreiben.",
+   "Der Schüler kann bei Ansagen mit Raumzeichen und mit „rechts“ aufmerksam den Unterschied zwischen festen und mitdrehenden Richtungen zeigen.",
+   "Der Schüler kann als Lotse für ein Partnerkind klar und rücksichtsvoll einen kurzen Weg zu einem Raumzeichen ansagen.",
+   "Der Schüler kann am Richtungskreis mit eigenen Worten erklären, warum feste Dinge beim Zurechtfinden helfen."
+  ],
+  "vorher": [
+   {
+    "t": "Zeichenschilder und Lotsenkarten drucken, Malkarten A6 schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Prüfen, was an den vier Wänden fest ist, und bei Bedarf Regal durch Garderobe ersetzen",
+    "tage": 1
+   },
+   {
+    "t": "Freie Fläche oder Flur für das Lotsen klären",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Zeichenschilder",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Fenster",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><g fill='none' stroke='black' stroke-width='4'><rect x='18' y='18' width='64' height='64'/><path d='M50 18V82M18 50H82'/></g></svg>"
+     },
+     {
+      "v": "Tür",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><g fill='none' stroke='black' stroke-width='4'><rect x='28' y='10' width='44' height='82'/><circle cx='62' cy='52' r='4'/></g></svg>"
+     },
+     {
+      "v": "Tafel",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><g fill='none' stroke='black' stroke-width='4'><rect x='10' y='22' width='80' height='46'/><path d='M18 76H82'/></g></svg>"
+     },
+     {
+      "v": "Regal",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><g fill='none' stroke='black' stroke-width='4'><rect x='16' y='12' width='68' height='76'/><path d='M16 38H84M16 63H84M28 20V38M36 22V38M60 48V63M50 71V88'/></g></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Satzkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "vor mir",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><g fill='none' stroke='black' stroke-width='4'><circle cx='50' cy='50' r='15'/><path d='M43 37L50 26L57 37'/><circle cx='50' cy='14' r='9' fill='black'/></g></svg>"
+     },
+     {
+      "v": "hinter mir",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><g fill='none' stroke='black' stroke-width='4'><circle cx='50' cy='50' r='15'/><path d='M43 37L50 26L57 37'/><circle cx='50' cy='86' r='9' fill='black'/></g></svg>"
+     },
+     {
+      "v": "rechts von mir",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><g fill='none' stroke='black' stroke-width='4'><circle cx='50' cy='50' r='15'/><path d='M43 37L50 26L57 37'/><circle cx='86' cy='50' r='9' fill='black'/></g></svg>"
+     },
+     {
+      "v": "links von mir",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><g fill='none' stroke='black' stroke-width='4'><circle cx='50' cy='50' r='15'/><path d='M43 37L50 26L57 37'/><circle cx='14' cy='50' r='9' fill='black'/></g></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Lotsenkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Geh zu: Fenster, Tür, Tafel, Regal",
+      "r": "",
+      "bild": "zeichen:haus"
+     },
+     {
+      "v": "Geh vor, dreh dich nach rechts, stopp",
+      "r": "",
+      "bild": "zeichen:bewegen"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Ansagen und Sätze",
+    "art": "text",
+    "text": "Beim Start: „Zeigt mit der Punkthand zur Seite. Was ist dort?“\nDrehung: „Eine Vierteldrehung zur Punkthand. Füße drehen, nicht laufen.“\nBeim Drehspiel: „Die Tür ist jetzt hinter mir.“\nRufe für Standfest: rechts, Fenster, links, Tür, rechts, Tafel\nMerksatz: „Ich drehe mich, rechts und links drehen mit. Das Fenster bleibt.“"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Wo steht das Tier?",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    1
+   ],
+   "lehrer": "Gibt jedem Paar eine Spielfigur. Sagt: „Ein Kind stellt die Figur auf den Tisch und sagt: Sie schaut zur Tür. Das andere zeigt, was rechts von der Figur ist.“\nLässt wechseln.",
+   "kinder": "Stellen die Figur, zeigen und prüfen, indem sie sich selbst in ihre Richtung drehen.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Paar 1 Spielfigur mit erkennbarem Gesicht"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn das Lotsen früh endet. Sich in eine Figur zu versetzen ist der nächste Schritt nach dem eigenen Drehen. Für das Stundenziel ist sie nicht nötig."
+  },
+  "dida": {
+   "gegenwart": "Jeden Tag hören Erstklässler „stell dich rechts an“ oder „das liegt links von dir“ und zeigen oft in die falsche Richtung. Gleichzeitig finden sie ihren Platz, die Tür und die Garderobe mühelos. Beides zusammenzubringen hilft im Klassenraum und auf dem Schulweg.",
+   "zukunft": "Wer weiß, dass „rechts“ mitwandert und das Fenster bleibt, hat die Voraussetzung dafür, in Klasse 3 Himmelsrichtungen als feste Richtungen zu verstehen. Auch Pläne und Wege lesen beruht darauf, die eigene Blickrichtung von den Dingen zu trennen.",
+   "struktur": "Zwei Arten, Orte zu benennen, stehen nebeneinander: vom Körper aus und von festen Dingen aus. Die erste hängt von der Blickrichtung ab, die zweite nicht. Eine Drehung ändert daher die Wörter „rechts“ und „links“ für ein Ding, aber nicht seinen Platz.",
+   "exemplar": "Der Klassenraum mit vier Seiten steht für jeden Ort, an dem man sich an etwas Unverrückbarem festhalten kann. Fenster und Tür sind dafür geeignet, weil alle Kinder sie jederzeit sehen und anfassen können.",
+   "zugang": "Die eigene Vierteldrehung macht „rechts“ plötzlich zu etwas anderem. Dieser Widerspruch ist körperlich spürbar und weckt die Frage, was nun gilt. Mit dem Klebepunkt haben auch unsichere Kinder ihre rechte Hand vor Augen.",
+   "bildung": "Bildungsinhalt ist, dass eine Angabe davon abhängen kann, wer sie macht und wohin er schaut. Die Kinder erfahren, dass Verständigen gelingt, wenn man sich auf etwas einigt, das alle gleich sehen.",
+   "reduktion": "Ausgewählt sind nur vier Lagewörter, eine Vierteldrehung und vier Zeichen im Raum. Himmelsrichtungen, Kompass, Sonne und Plan bleiben weg. Dass Fenster und Tür auch zu Bezugspunkten anderer Menschen werden können, ohne sich zu bewegen, genügt als Vereinfachung.",
+   "lernaufgabe": "„Dreh dich. Was ist jetzt hinter dir, und was ist noch an seinem Platz?“ Die Frage lässt jedes Kind am eigenen Körper prüfen und führt über das Vergleichen mit dem Partner zu der Einsicht, dass feste Dinge für alle gleich liegen.",
+   "methodik": "Zuerst schauen alle in eine Richtung, damit das spätere Durcheinander auffällt. Die Schilder entstehen vor dem Spiel, weil die Kinder sie dann sicher erkennen. Beim Lotsen bleiben die Augen offen, damit nicht Angst, sondern die Ansage über den Weg entscheidet. Die Halbierung in Gehende und Prüfende hält den Raum überschaubar.",
+   "diff": "Alle drehen, zeigen und lotsen. Basis: „vor mir“ und „hinter mir“, Lotsen nur mit festen Zeichen. Erweitert: alle vier Lagewörter, Voraussage vor der Drehung, beide Lotsenarten im Vergleich. Die Lehrkraft schaut beim ersten Paardurchgang: Wer zögert, bleibt bei zwei Lagewörtern.",
+   "schwierig": "Kinder drehen halb oder zweimal: an einem Klebestreifen am Boden ausrichten lassen. Rechts und links werden verwechselt: auf den Klebepunkt zeigen. Ein Kind sagt „Das Fenster ist jetzt woanders“: gemeinsam hingehen und anfassen.",
+   "momente": "Beim Drehspiel: Sucht das Kind die Tür mit den Augen oder sagt es die alte Antwort? Beim Standfest: Merkt es von sich aus, dass die Arme durcheinandergehen? Beim Richtungskreis: Trennt es, was mit dem Tier wandert und was liegen bleibt?"
+  }
+ },
+ "blaetter": []
+}

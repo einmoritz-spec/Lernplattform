@@ -1,0 +1,704 @@
+{
+ "thema": "sachunterricht/fische",
+ "titel": "Ei in der Muschel, Papa am Nest: Die Kinderstuben der Fische",
+ "kurz": "Die Kinder lesen, wie vier Fische ihre Eier schützen, malen Bildfolgen und erzählen sie im Erzähltheater.",
+ "klasse": "2",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "An vier Fischarten beschreiben, wie ihr Leben als Ei und Larve beginnt und wie die Eier geschützt werden",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-4",
+    "t": "ausgewählte Lebewesen in und an Gewässern in verschiedenen Entwicklungsstadien klassifizieren"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, wo Fische ihre Eier verstecken und wer auf sie aufpasst.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit der Geschichtenkarte der Gruppe",
+     "mass": "richtig",
+     "inhalt": "den Ort der Eier bei einer Fischart",
+     "op": "nennen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit den drei Bildkarten in der richtigen Reihenfolge",
+     "erw": "mit dem Fachwort „Laich“ in einem ganzen Satz"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in einem eigenen Bild",
+     "mass": "passend zur Geschichtenkarte",
+     "inhalt": "eine Station aus der Kinderstube des Fisches",
+     "op": "darstellen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit der passenden Bildkarte als Vorlage und dem abgeschriebenen Satz",
+     "erw": "mit eigenem Satz in der Ich-Form"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Erzähltheater mit dem eigenen Bild",
+     "mass": "laut und in verständlichen Sätzen",
+     "inhalt": "den Lebensanfang der Fischart",
+     "op": "erzählen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit einem Satz von der Bildkarte",
+     "erw": "aus der Sicht des Fisches"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an den Bildern aller vier Arten",
+     "mass": "mit einem Satz mit „aber“",
+     "inhalt": "zwei Fischarten beim Schutz der Eier",
+     "op": "vergleichen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Bei beiden …“ oder durch Zeigen auf zwei ähnliche Verstecke",
+     "erw": "und dabei erklären, welches Versteck dem eigenen Vorschlag gleicht"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Wohin mit dem winzigen Ei?",
+    "min": 12,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Erzählen",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Gibt jedem Kind eine Linse auf die Hand und wartet.\nSagt: „Stell dir vor, das ist dein Ei. Du schwimmst im Bach. Viele Tiere würden es fressen. Wo versteckst du es?“\nLässt erst mit dem Nachbarn flüstern, dann sammeln, schreibt jede Idee mit kleiner Zeichnung an.\nSagt: „Fische haben genau dieses Problem. Ihre Eier heißen Laich. Heute erfahrt ihr, wie vier Fische es lösen.“",
+    "kinder": "Betrachten die Linse.\nFlüstern Ideen.\nNennen: „Unter einem Stein.“ „In einer Höhle.“ „Ich passe selbst auf.“\nSprechen nach: „Laich.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "24 Linsen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die Linse macht die Größe eines Fischeis fühlbar. Die eigenen Verstecke stehen an der Tafel und werden am Ende zum Maßstab für den Vergleich."
+   },
+   {
+    "phase": "Vier Fischfamilien: Wir lesen",
+    "min": 15,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Textarbeit",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Bildet 8 Dreiergruppen und gibt jeder eine Geschichtenkarte, je zwei Gruppen dieselbe Art.\nSagt: „Jedes Kind liest reihum einen Satz. Dann beantwortet ihr die drei Fragen auf den Streifen.“\nGeht herum, liest bei Bedarf mit und erklärt „Mulde“ mit einer Handbewegung und „Legeröhre“ mit einem Strohhalm.\nFragt: „Wo sind bei euch die Eier?“",
+    "kinder": "Lesen reihum.\nBeantworten die Fragen mündlich: „Die Eier sind in der Muschel.“\nZeigen die Stelle auf der Karte, wo es steht.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Geschichtenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Fragenstreifen"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Strohhalm"
+     }
+    ],
+    "kommentar": "Jede Gruppe wird Expertin für genau eine Art, so hat später jedes Kind etwas zu erzählen, das die anderen noch nicht kennen.",
+    "auftrag": [
+     "15 Minuten",
+     "Lest die Karte und beantwortet die drei Fragen.",
+     "In der Dreiergruppe, reihum",
+     "Die Lehrkraft liest mit, Bildkarten für die Basis",
+     "Fertig, wenn jedes Kind eine Frage beantworten kann.",
+     "Die Gruppe fragt sich gegenseitig ab",
+     "Geschichtenkarte und Fragenstreifen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Bekommt zusätzlich die drei Bildkarten der Art, legt sie beim Lesen in die richtige Reihenfolge und spricht zu jeder einen Satz."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Liest ohne Bilder, legt die Karte dann um und erzählt die Geschichte aus dem Kopf, zum Beispiel als Fisch mit den Satzanfängen."
+     }
+    ]
+   },
+   {
+    "phase": "Kinderstuben malen",
+    "min": 22,
+    "soz": [
+     "ga",
+     "ea"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Schreiben"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Gibt jeder Gruppe drei Blätter A3 quer und verteilt: „Ein Kind malt, wo die Eier sind. Eines malt, wer oder was schützt. Eines malt, was schlüpft.“\nZeigt am Muster: „Groß malen, mit dicken Stiften, man sieht es von hinten.“\nBittet um einen Satz unter jedes Bild, auf einen Streifen.\nPrüft an jedem Tisch: „Steht das so auf eurer Karte?“",
+    "kinder": "Teilen die Bilder auf.\nMalen groß und deutlich.\nSchreiben einen kurzen Satz, zum Beispiel: „Der Vater bewacht das Nest.“\nVergleichen ihr Bild mit der Karte.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "24 Blätter A3, dicke Stifte und Wachsmalstifte, 30 Papierstreifen"
+     },
+     {
+      "typ": "karten",
+      "ref": "b1",
+      "name": "Bildkarten Stichling"
+     },
+     {
+      "typ": "karten",
+      "ref": "b2",
+      "name": "Bildkarten Bachforelle"
+     },
+     {
+      "typ": "karten",
+      "ref": "b3",
+      "name": "Bildkarten Bitterling"
+     },
+     {
+      "typ": "karten",
+      "ref": "b4",
+      "name": "Bildkarten Rotauge"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Satzanfänge"
+     }
+    ],
+    "kommentar": "Ein Bild je Kind sorgt dafür, dass alle zeichnen und niemand zuschaut. Die Rückfrage an die Karte hält die Bilder sachlich richtig.",
+    "auftrag": [
+     "22 Minuten",
+     "Male dein Bild groß und schreibe einen Satz dazu.",
+     "Jedes Kind sein Bild, in der Gruppe abgesprochen",
+     "Geschichtenkarte, Bildkarten, Satzanfänge",
+     "Fertig, wenn Bild und Satz auf dem Blatt sind.",
+     "Die Gruppe prüft mit der Karte",
+     "Drei Bilder für das Erzähltheater"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Malt das Bild mit der passenden Bildkarte daneben und schreibt den Satz von der Karte ab."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibt einen eigenen Satz in der Ich-Form und malt, wenn Zeit bleibt, ein viertes Bild: Was könnte den Eiern gefährlich werden?"
+     }
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Zickzack wie der Stichling",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "im Schulhaus",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Geht mit den Kindern in den Flur oder an eine freie Stelle.\nSagt an: „Stichling: im Zickzack. Bachforelle: mit der Hüfte eine Mulde schlagen. Bitterling: ganz vorsichtig an die Muschel. Rotauge: sich an die Pflanze strecken.“",
+    "kinder": "Machen die Bewegungen nach und raten am Ende, welche zu welcher Art gehört.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "freie Fläche"
+     }
+    ],
+    "kommentar": "Die Bewegungen verbinden jede Art mit einem Bild im Körper und lösen nach dem langen Sitzen."
+   },
+   {
+    "phase": "Probe fürs Erzähltheater",
+    "min": 8,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Präsentation"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Legt fest: Gruppe 1 jeder Art erzählt am Theater, Gruppe 2 ergänzt danach mit ihren Bildern.\nSagt: „Legt die Bilder in die richtige Reihenfolge. Übt: Jedes Kind erzählt zu seinem Bild.“\nHört bei den Gruppen kurz zu und gibt einen Tipp: „Schau zu den Zuhörern.“",
+    "kinder": "Ordnen die drei Bilder.\nSprechen ihren Satz zwei Mal.\nGruppe 2 sucht, was auf ihren Bildern anders zu sehen ist.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "die gemalten Bilder"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Fragenstreifen"
+     }
+    ],
+    "kommentar": "Das Üben in der kleinen Gruppe nimmt die Angst vor dem Sprechen. Auch die zweiten Gruppen haben eine klare Aufgabe.",
+    "auftrag": [
+     "8 Minuten",
+     "Übt euren Vortrag in der richtigen Reihenfolge.",
+     "In der Dreiergruppe",
+     "Fragenstreifen als Spickzettel",
+     "Fertig, wenn jedes Kind ohne Ablesen einen Satz sagt.",
+     "Ein Kind hört zu und zeigt Daumen",
+     "Vortrag am Erzähltheater"
+    ]
+   },
+   {
+    "phase": "Erzähltheater: Vier Kinderstuben",
+    "min": 18,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Erzählen"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Stellt das Erzähltheater auf, die Bilder liegen bereit.\nSagt vor jeder Art die Ratefrage von der Karte.\nLässt Gruppe 1 erzählen, danach Gruppe 2 ihre Bilder daneben halten und ergänzen.\nFragt die Zuhörer: „Hat jemand Wache gehalten? Woran habt ihr es gehört?“\nSchreibt ein Wort zum Versteck an die Tafel.",
+    "kinder": "Raten mit dem Daumen.\nHören zu.\nErzählen: „Ich bin der Vater Stichling. Ich baue ein Nest.“\nAntworten: „Beim Bitterling schützt die Muschel die Eier.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Erzähltheater oder Karton mit Rahmen"
+     },
+     {
+      "typ": "frei",
+      "name": "die gemalten Bilder"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Ratefrage und Überraschung"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die Ratefrage gibt den Zuhörern einen Grund hinzuhören. Vier kurze Vorträge zu je vier Minuten bleiben überschaubar."
+   },
+   {
+    "phase": "Reflexion: Welches Versteck ist wie unseres?",
+    "min": 10,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Zeigt auf die Ideen vom Anfang und legt je ein Bild der vier Arten darunter.\nFragt: „Welcher Fisch hatte eine Idee wie ihr?“\nLässt zu zweit zwei Arten vergleichen: „Sag einen Satz mit aber.“\nSagt: „Eure Bilder und Karten schenken wir der Klasse nebenan.“\nDaumenprobe: „Ich kann erzählen, wie ein Fisch seine Eier schützt.“",
+    "kinder": "Ordnen zu: „Unter dem Stein ist wie der Kies bei der Forelle.“\nSagen: „Der Stichling passt auf, aber das Rotauge nicht.“\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "frei",
+      "name": "die gemalten Bilder"
+     }
+    ],
+    "kommentar": "Der Rückbezug zeigt den Kindern, dass ihre eigenen Ideen in der Natur vorkommen. Der Satz mit „aber“ verlangt den Vergleich."
+   }
+  ],
+  "material": "24 Linsen\n24 Blätter A3, dicke Stifte, Wachsmalstifte, 30 Papierstreifen\n1 Erzähltheater (Kamishibai) oder ein Karton mit Rahmen\n1 Strohhalm",
+  "notizen": "Plan B\n– Lesen dauert zu lange: Die Lehrkraft liest die Karte am Tisch vor, die Gruppe wiederholt je einen Satz.\n– Zeit knapp: je Art nur die erste Gruppe vortragen, die zweite legt ihre Bilder daneben.\nErwartete Ergebnisse\n– Stichling: Nest, Vater wacht. Bachforelle: Kiesmulde. Bitterling: Muschel. Rotauge: Wasserpflanzen.\nOrganisation\n– Gruppen vorab bilden, in jeder ein sicheres Lesekind.\n– Bilder mit Namen versehen und als Satz mit den Geschichtenkarten aufbewahren.",
+  "sachanalyse": "Nest und Wache\n– Beim Dreistachligen Stichling baut das Männchen ein Nest am Boden, tanzt im Zickzack und bewacht Nest und Junge [[tpw 138–147]]\n– Moderlieschen und Groppe bewachen ihre Eier und fächeln ihnen frisches Wasser zu [[tpw 138–147]]\nVerstecke\n– Weibliche Bachforellen schlagen mit dem Schwanz Mulden in den Kies, die Larven bleiben etwa 20 Tage zwischen den Steinen [[tpw 130–131]]\n– Der Bitterling legt die Eier mit einer Legeröhre in den Kiemenraum von Muscheln, die Jungfische verlassen sie nach 4 bis 5 Wochen [[tpw 138–139]]\n– Das Rotauge legt klebrige Eier an Wasserpflanzen ab [[tpw 136–139]]\nAndere Wege\n– Die Aalmutter bringt 30 bis 400 voll entwickelte Junge zur Welt [[tpw 146–147]]\n– Der Steinbutt legt bis zu 15 Millionen Eier [[tpw 150–151]]\n– Barben ziehen zum Laichen in Scharen flussaufwärts und laichen über flachen Kiesstrecken [[tpw 134–135]]",
+  "lernvoraussetzungen": "Die Kinder lesen kurze Sätze, teils langsam. Sie können in einer Dreiergruppe nach Anweisung reihum arbeiten und kurze Sätze schreiben.",
+  "lv": {
+   "vw": [
+    {
+     "t": "kurze Sätze lesen und wiedergeben",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "wissen, dass viele Tiere aus Eiern schlüpfen",
+     "kb": "sach",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "in der Gruppe abwechseln",
+     "kb": "selbst",
+     "tz": [
+      2,
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Alle Fische legen ihre Eier einfach ab und schwimmen weg."
+    },
+    {
+     "t": "Fischbabys sehen sofort aus wie kleine Erwachsene."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Bildkarten zum Ordnen und Sätze zum Abschreiben",
+     "art": "diff"
+    },
+    {
+     "t": "Erzählen als Fisch und Vergleich mit zweiter Art",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter Laich, Larve, Mulde, Legeröhre mit Gesten",
+     "art": "sprache"
+    },
+    {
+     "t": "Karten und Bildkarten vorab schneiden, Gruppen festlegen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Erzähltheater besorgen oder einen Karton mit Ausschnitt bauen",
+    "tage": 7
+   },
+   {
+    "t": "Geschichtenkarten, Fragenstreifen, Satzanfänge und Bildkarten drucken und schneiden",
+    "tage": 2
+   },
+   {
+    "t": "8 Dreiergruppen festlegen und die Arten zuteilen",
+    "tage": 1
+   },
+   {
+    "t": "Linsen abzählen, A3-Blätter und Stifte auf die Gruppentische legen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Geschichtenkarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "Stichling: Der Vater baut am Boden ein Nest. Er tanzt im Zickzack vor dem Weibchen. Das Weibchen legt die Eier in das Nest. Der Vater bewacht die Eier. Er bewacht auch die Jungen.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Bachforelle: Die Mutter schlägt mit dem Schwanz eine Mulde in den Kies. Dort legt sie die Eier ab. Aus den Eiern schlüpfen Larven. Die Larven bleiben etwa 20 Tage zwischen den Steinen. Dort sind sie versteckt.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Bitterling: Die Mutter hat eine lange Legeröhre. Damit legt sie ihre Eier in eine Muschel. Dort sind die Eier geschützt. Nach 4 bis 5 Wochen verlassen die kleinen Fische die Muschel.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Rotauge: Die Rotaugen legen klebrige Eier. Die Eier bleiben an Wasserpflanzen hängen. Aus jedem Ei schlüpft eine winzige Larve. Die Eltern kümmern sich nicht um die Jungen.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Fragenstreifen",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 8,
+    "liste": [
+     {
+      "v": "Wo sind die Eier?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Wer passt auf?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Was passiert dann?",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Satzanfänge",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "erw",
+    "saetze": 4,
+    "liste": [
+     {
+      "v": "Ich bin ein …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Meine Eier sind …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Bei mir passt … auf.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Bei dir … aber bei mir …",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "b1",
+    "name": "Bildkarten Stichling",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "basis",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "Der Vater baut ein Nest.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 130' fill='none' stroke='black' stroke-width='3' stroke-linejoin='round' stroke-linecap='round'><path d='M5 122 L195 122'/><path d='M68 122 C70 88 130 88 132 122 Z M78 114 L104 100 M94 116 L120 104 M82 104 L112 116'/><circle cx='102' cy='110' r='7' fill='black'/><g transform='translate(160 75) scale(0.9 0.9)' stroke-width='3.3'><path d='M-30 0 C-18 -18 12 -18 24 -2 L40 -14 L36 0 L40 14 L24 2 C12 18 -18 18 -30 0 Z'/><circle cx='-18' cy='-4' r='3' fill='black'/></g></svg>"
+     },
+     {
+      "v": "Der Vater bewacht die Eier.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 130' fill='none' stroke='black' stroke-width='3' stroke-linejoin='round' stroke-linecap='round'><path d='M5 122 L195 122'/><path d='M38 122 C40 88 100 88 102 122 Z M48 114 L74 100 M64 116 L90 104 M52 104 L82 116'/><circle cx='72' cy='110' r='7' fill='black'/><circle cx='52' cy='112' r='4'/><circle cx='62' cy='116' r='4'/><circle cx='86' cy='115' r='4'/><g transform='translate(140 90) scale(1.3 1.3)' stroke-width='2.3'><path d='M-30 0 C-18 -18 12 -18 24 -2 L40 -14 L36 0 L40 14 L24 2 C12 18 -18 18 -30 0 Z'/><circle cx='-18' cy='-4' r='3' fill='black'/></g><path d='M172 30 L172 55 M172 66 L172 68' stroke-width='6'/></svg>"
+     },
+     {
+      "v": "Die Jungen schlüpfen.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 130' fill='none' stroke='black' stroke-width='3' stroke-linejoin='round' stroke-linecap='round'><path d='M5 122 L195 122'/><path d='M68 122 C70 88 130 88 132 122 Z M78 114 L104 100 M94 116 L120 104 M82 104 L112 116'/><circle cx='102' cy='110' r='7' fill='black'/><g transform='translate(40 60) scale(1)' stroke-width='2.5'><path d='M-10 0 C-4 -6 8 -3 24 0 C8 3 -4 6 -10 0 Z'/><circle cx='-6' cy='-1' r='1.5' fill='black'/><circle cx='1' cy='8' r='5'/></g><g transform='translate(95 40) scale(1)' stroke-width='2.5'><path d='M-10 0 C-4 -6 8 -3 24 0 C8 3 -4 6 -10 0 Z'/><circle cx='-6' cy='-1' r='1.5' fill='black'/><circle cx='1' cy='8' r='5'/></g><g transform='translate(150 70) scale(1)' stroke-width='2.5'><path d='M-10 0 C-4 -6 8 -3 24 0 C8 3 -4 6 -10 0 Z'/><circle cx='-6' cy='-1' r='1.5' fill='black'/><circle cx='1' cy='8' r='5'/></g><g transform='translate(160 35) scale(1)' stroke-width='2.5'><path d='M-10 0 C-4 -6 8 -3 24 0 C8 3 -4 6 -10 0 Z'/><circle cx='-6' cy='-1' r='1.5' fill='black'/><circle cx='1' cy='8' r='5'/></g></svg>"
+     }
+    ]
+   },
+   {
+    "id": "b2",
+    "name": "Bildkarten Bachforelle",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "basis",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "Die Mutter macht eine Mulde.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 130' fill='none' stroke='black' stroke-width='3' stroke-linejoin='round' stroke-linecap='round'><path d='M5 95 L60 95 C75 125 125 125 140 95 L195 95'/><ellipse cx='25' cy='112' rx='17' ry='10'/><ellipse cx='175' cy='112' rx='17' ry='10'/><circle cx='88' cy='108' r='4'/><circle cx='100' cy='112' r='4'/><circle cx='112' cy='108' r='4'/><circle cx='100' cy='101' r='4'/><g transform='translate(105 55) scale(1.4 1.4)' stroke-width='2.1'><path d='M-30 0 C-18 -18 12 -18 24 -2 L40 -14 L36 0 L40 14 L24 2 C12 18 -18 18 -30 0 Z'/><circle cx='-18' cy='-4' r='3' fill='black'/></g></svg>"
+     },
+     {
+      "v": "Die Eier liegen im Kies.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 130' fill='none' stroke='black' stroke-width='3' stroke-linejoin='round' stroke-linecap='round'><ellipse cx='40' cy='108' rx='17' ry='10'/><ellipse cx='75' cy='115' rx='17' ry='10'/><ellipse cx='115' cy='112' rx='17' ry='10'/><ellipse cx='155' cy='108' rx='17' ry='10'/><ellipse cx='92' cy='90' rx='22' ry='12'/><ellipse cx='130' cy='86' rx='20' ry='11'/><circle cx='72' cy='95' r='4'/><circle cx='98' cy='108' r='4'/><circle cx='135' cy='102' r='4'/><circle cx='112' cy='97' r='4'/><g transform='translate(60 40) scale(0.9 0.9)' stroke-width='3.3'><path d='M-30 0 C-18 -18 12 -18 24 -2 L40 -14 L36 0 L40 14 L24 2 C12 18 -18 18 -30 0 Z'/><circle cx='-18' cy='-4' r='3' fill='black'/></g></svg>"
+     },
+     {
+      "v": "Die Larven bleiben zwischen den Steinen.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 130' fill='none' stroke='black' stroke-width='3' stroke-linejoin='round' stroke-linecap='round'><ellipse cx='30' cy='105' rx='26' ry='16'/><ellipse cx='100' cy='112' rx='30' ry='16'/><ellipse cx='170' cy='104' rx='24' ry='17'/><g transform='translate(58 90) scale(1)' stroke-width='2.5'><path d='M-10 0 C-4 -6 8 -3 24 0 C8 3 -4 6 -10 0 Z'/><circle cx='-6' cy='-1' r='1.5' fill='black'/><circle cx='1' cy='8' r='5'/></g><g transform='translate(130 95) scale(1)' stroke-width='2.5'><path d='M-10 0 C-4 -6 8 -3 24 0 C8 3 -4 6 -10 0 Z'/><circle cx='-6' cy='-1' r='1.5' fill='black'/><circle cx='1' cy='8' r='5'/></g><g transform='translate(95 70) scale(1)' stroke-width='2.5'><path d='M-10 0 C-4 -6 8 -3 24 0 C8 3 -4 6 -10 0 Z'/><circle cx='-6' cy='-1' r='1.5' fill='black'/><circle cx='1' cy='8' r='5'/></g></svg>"
+     }
+    ]
+   },
+   {
+    "id": "b3",
+    "name": "Bildkarten Bitterling",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "basis",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "Die Mutter legt Eier in eine Muschel.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 130' fill='none' stroke='black' stroke-width='3' stroke-linejoin='round' stroke-linecap='round'><path d='M5 122 L195 122'/><path d='M35 105 C45 65 115 65 125 105 C100 119 60 119 35 105 Z M35 105 L125 105'/><g transform='translate(140 45) scale(1.2 1.2)' stroke-width='2.5'><path d='M-30 0 C-18 -18 12 -18 24 -2 L40 -14 L36 0 L40 14 L24 2 C12 18 -18 18 -30 0 Z'/><circle cx='-18' cy='-4' r='3' fill='black'/></g><path d='M140 62 C138 85 112 70 96 88'/></svg>"
+     },
+     {
+      "v": "Die Eier sind in der Muschel.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 130' fill='none' stroke='black' stroke-width='3' stroke-linejoin='round' stroke-linecap='round'><path d='M5 122 L195 122'/><path d='M55 100 C65 60 135 60 145 100 C120 114 80 114 55 100 Z M55 100 L145 100'/><circle cx='80' cy='92' r='4'/><circle cx='92' cy='88' r='4'/><circle cx='104' cy='93' r='4'/><circle cx='116' cy='89' r='4'/><circle cx='98' cy='101' r='4'/><circle cx='86' cy='101' r='4'/><path d='M62 62 L75 76 M100 52 L100 70 M138 62 L125 76'/></svg>"
+     },
+     {
+      "v": "Die Jungen verlassen die Muschel.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 130' fill='none' stroke='black' stroke-width='3' stroke-linejoin='round' stroke-linecap='round'><path d='M5 122 L195 122'/><path d='M25 105 C35 65 105 65 115 105 C90 119 50 119 25 105 Z M25 105 L115 105'/><g transform='translate(105 55) scale(-0.5 0.5)' stroke-width='6.0'><path d='M-30 0 C-18 -18 12 -18 24 -2 L40 -14 L36 0 L40 14 L24 2 C12 18 -18 18 -30 0 Z'/><circle cx='-18' cy='-4' r='3' fill='black'/></g><g transform='translate(150 40) scale(-0.5 0.5)' stroke-width='6.0'><path d='M-30 0 C-18 -18 12 -18 24 -2 L40 -14 L36 0 L40 14 L24 2 C12 18 -18 18 -30 0 Z'/><circle cx='-18' cy='-4' r='3' fill='black'/></g><g transform='translate(170 85) scale(-0.5 0.5)' stroke-width='6.0'><path d='M-30 0 C-18 -18 12 -18 24 -2 L40 -14 L36 0 L40 14 L24 2 C12 18 -18 18 -30 0 Z'/><circle cx='-18' cy='-4' r='3' fill='black'/></g></svg>"
+     }
+    ]
+   },
+   {
+    "id": "b4",
+    "name": "Bildkarten Rotauge",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "basis",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "Die Fische sind bei den Pflanzen.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 130' fill='none' stroke='black' stroke-width='3' stroke-linejoin='round' stroke-linecap='round'><path d='M5 122 L195 122'/><path d='M40 128 C26 100 54 80 40 55 C30 40 44 28 40 18 M40 95 L58 80 M40 70 L23 56 M40 45 L54 34'/><path d='M165 128 C151 100 179 80 165 55 C155 40 169 28 165 18 M165 95 L183 80 M165 70 L148 56 M165 45 L179 34'/><g transform='translate(100 65) scale(1.4 1.4)' stroke-width='2.1'><path d='M-30 0 C-18 -18 12 -18 24 -2 L40 -14 L36 0 L40 14 L24 2 C12 18 -18 18 -30 0 Z'/><circle cx='-18' cy='-4' r='3' fill='black'/></g></svg>"
+     },
+     {
+      "v": "Die Eier kleben an den Pflanzen.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 130' fill='none' stroke='black' stroke-width='3' stroke-linejoin='round' stroke-linecap='round'><path d='M5 122 L195 122'/><path d='M100 128 C86 100 114 80 100 55 C90 40 104 28 100 18 M100 95 L118 80 M100 70 L83 56 M100 45 L114 34'/><circle cx='108' cy='82' r='4'/><circle cx='116' cy='78' r='4'/><circle cx='88' cy='62' r='4'/><circle cx='82' cy='56' r='4'/><circle cx='108' cy='42' r='4'/><circle cx='115' cy='36' r='4'/><circle cx='96' cy='28' r='4'/><circle cx='104' cy='52' r='4'/></svg>"
+     },
+     {
+      "v": "Die Larven schlüpfen.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 130' fill='none' stroke='black' stroke-width='3' stroke-linejoin='round' stroke-linecap='round'><path d='M5 122 L195 122'/><path d='M40 128 C26 100 54 80 40 55 C30 40 44 28 40 18 M40 95 L58 80 M40 70 L23 56 M40 45 L54 34'/><path d='M165 128 C151 100 179 80 165 55 C155 40 169 28 165 18 M165 95 L183 80 M165 70 L148 56 M165 45 L179 34'/><g transform='translate(90 40) scale(1)' stroke-width='2.5'><path d='M-10 0 C-4 -6 8 -3 24 0 C8 3 -4 6 -10 0 Z'/><circle cx='-6' cy='-1' r='1.5' fill='black'/><circle cx='1' cy='8' r='5'/></g><g transform='translate(110 75) scale(1)' stroke-width='2.5'><path d='M-10 0 C-4 -6 8 -3 24 0 C8 3 -4 6 -10 0 Z'/><circle cx='-6' cy='-1' r='1.5' fill='black'/><circle cx='1' cy='8' r='5'/></g><g transform='translate(78 100) scale(1)' stroke-width='2.5'><path d='M-10 0 C-4 -6 8 -3 24 0 C8 3 -4 6 -10 0 Z'/><circle cx='-6' cy='-1' r='1.5' fill='black'/><circle cx='1' cy='8' r='5'/></g><g transform='translate(135 100) scale(1)' stroke-width='2.5'><path d='M-10 0 C-4 -6 8 -3 24 0 C8 3 -4 6 -10 0 Z'/><circle cx='-6' cy='-1' r='1.5' fill='black'/><circle cx='1' cy='8' r='5'/></g></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Wo sind die Eier? Wer passt auf?\n\nUnsere Verstecke: (Ideen der Kinder, je ein Wort mit Bild)\n\nStichling: im Nest, der Vater passt auf\nBachforelle: im Kies\nBitterling: in der Muschel\nRotauge: an den Pflanzen\n\nDie Eier der Fische heißen Laich."
+   },
+   {
+    "id": "k5",
+    "name": "Ratefrage und Überraschung",
+    "art": "text",
+    "text": "Vor jedem Vortrag:\n„Glaubt ihr, hier hält jemand Wache? Daumen hoch für Ja, Daumen runter für Nein.“\nAuflösung: Beim Stichling wacht der Vater. Bei den anderen Geschichten steht kein Wächter auf der Karte, dort schützen Kies, Muschel oder Pflanzen.\n\nÜberraschung (Reserve):\n„Es gibt einen Fisch, der gar keine Eier ablegt. Die Aalmutter bringt fertige kleine Fische zur Welt, 30 bis 400 auf einmal.“"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Ein Fisch ganz ohne Eiablage",
+   "min": 6,
+   "soz": [
+    "pa",
+    "kl"
+   ],
+   "ort": "Halbkreis",
+   "methoden": [
+    "Unterrichtsgespräch",
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    4
+   ],
+   "lehrer": "Liest die Überraschung von der Karte vor.\nFragt: „Wo ist hier das Versteck? Ist das besser oder schlechter als eine Muschel?“\nErgänzt: „Der Steinbutt macht es anders und legt bis zu 15 Millionen Eier. Warum wohl so viele?“",
+   "kinder": "Überlegen zu zweit.\nSagen: „Die Mutter ist selbst das Versteck.“ „Wenn viele gefressen werden, bleiben noch welche übrig.“",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k5",
+     "name": "Ratefrage und Überraschung"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Vorträge schnell gehen: Die Kinder prüfen ihre Vorstellung von Versteck und Wache an zwei Sonderfällen. Ohne die Reserve ist das Ziel erreicht."
+  },
+  "dida": {
+   "gegenwart": "Zweitklässler kennen Eier vor allem vom Huhn und Babys, um die sich Eltern kümmern. Dass auch ein Fisch aus einem Ei kommt und manche Fischeltern sich gar nicht kümmern, fragt an dieser Gewissheit.",
+   "zukunft": "Ei, Larve, Jungtier sind die ersten Stationen eines Lebenslaufs. Darauf bauen später die Entwicklung von Frosch und Schmetterling und die Frage auf, warum Gewässer mit Kies, Pflanzen und Muscheln geschützt werden müssen.",
+   "struktur": "Eier sind klein und gefährdet. Darauf antworten die Arten verschieden: durch Wache, durch ein Versteck oder durch sehr viele Eier. Diese eine Beziehung zwischen Gefahr und Schutz ordnet die vier Geschichten.",
+   "exemplar": "Stichling, Bachforelle, Bitterling und Rotauge stehen für vier deutlich verschiedene Lösungen: Nest mit Wache, Kiesmulde, fremdes Gehäuse, Pflanzen. Mehr Arten würden verwirren, weniger ließen keinen Vergleich zu.",
+   "zugang": "Die eigene Linse in der Hand und die Frage nach dem Versteck machen das Problem erfahrbar, bevor ein Text gelesen wird. Das Erzähltheater gibt dem Gelesenen ein Publikum.",
+   "bildung": "Die Kinder erfahren, dass Lebewesen ganz unterschiedlich für ihren Nachwuchs sorgen und dass jeder Weg an einen Ort im Gewässer gebunden ist. Über sich selbst erfahren sie, dass sie etwas verstehen und anderen weitergeben können.",
+   "reduktion": "Befruchtung, Paarung und die Dauer bis zum Schlüpfen bleiben weg. „Die Eltern kümmern sich nicht“ ist für das Rotauge verkürzt, trifft aber den Unterschied zum Stichling. Beim Bitterling wird nur gesagt, dass die Muschel schützt.",
+   "lernaufgabe": "„Erzählt an drei eigenen Bildern, wie euer Fisch sein Leben beginnt: Wo ist das Ei, wer schützt, was schlüpft?“ Die drei Fragen zwingen zum genauen Lesen, das Vortragen zum Verstehen.",
+   "methodik": "Die eigene Idee kommt vor dem Text, damit Lesen eine Antwort sucht. Zwei Gruppen je Art geben Sicherheit beim Vortrag und eine zweite Sicht. Ein Arbeitsblatt würde alle dasselbe ausfüllen lassen, die Bildfolge verlangt dagegen eine Aufteilung.",
+   "diff": "Alle lesen, malen und erzählen. Basis: Bildkarten zum Ordnen, ein Satz zum Abschreiben, ein Satz beim Vortrag. Erweitert: freies Nacherzählen in der Ich-Form, eigener Satz und Vergleich. Entschieden wird nach dem ersten Lesedurchgang.",
+   "schwierig": "Die Wörter „Legeröhre“ und „Mulde“ bremsen: mit Strohhalm und Handbewegung erklären. Ein Kind malt große Fischbabys wie Erwachsene: auf die winzige Larve zeigen. Beim Vortragen bleibt jemand stumm: den Satzstreifen vorlesen lassen.",
+   "momente": "Beim Lesen: Zeigt das Kind die Textstelle zur Antwort? Beim Malen: Ist das Ei klein und am richtigen Ort? Beim Vergleich: Nennt es wirklich einen Unterschied oder nur zwei Namen?"
+  },
+  "ziele": [
+   "Der Schüler kann mit der Geschichtenkarte der Gruppe richtig den Ort der Eier bei einer Fischart nennen.",
+   "Der Schüler kann in einem eigenen Bild passend zur Geschichtenkarte eine Station aus der Kinderstube des Fisches darstellen.",
+   "Der Schüler kann am Erzähltheater mit dem eigenen Bild laut und in verständlichen Sätzen den Lebensanfang der Fischart erzählen.",
+   "Der Schüler kann an den Bildern aller vier Arten mit einem Satz mit „aber“ zwei Fischarten beim Schutz der Eier vergleichen."
+  ]
+ },
+ "blaetter": []
+}

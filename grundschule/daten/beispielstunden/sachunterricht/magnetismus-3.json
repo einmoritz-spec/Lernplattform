@@ -1,0 +1,524 @@
+{
+ "thema": "sachunterricht/magnetismus",
+ "titel": "Der Zug, der nicht kuppeln will",
+ "kurz": "Die Kinder probieren alle Wagenenden aus, markieren sie blau und gelb und bauen mit der Regel einen langen Klassenzug.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Mit Versuchen an Magnetwagen erforschen, wann zwei Magnete sich anziehen und wann sie sich wegschieben",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-8",
+    "t": "physikalische und chemische Phänomene mit Hilfe von Versuchen und Experimenten erforschen in Bezug auf Magnetismus"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, wann zwei Wagen zusammenhalten.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit zwei Magnetwagen zu zweit",
+     "mass": "an allen Enden",
+     "inhalt": "das Anziehen und Wegschieben",
+     "op": "erproben"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "durch Drehen eines Wagens, bis er hält",
+     "erw": "mit dem Schieben eines Wagens ohne Berührung"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Prüfwagen des Tisches",
+     "mass": "richtig",
+     "inhalt": "jedes Wagenende mit einem blauen oder gelben Punkt",
+     "op": "kennzeichnen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit einem Wagen und zwei Enden",
+     "erw": "mit zwei Wagen und der Kontrolle durch Zusammenschieben"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "vor dem Zusammenschieben",
+     "mass": "an den Farbpunkten",
+     "inhalt": "",
+     "op": "voraussagen",
+     "nach": "ob zwei Enden zusammenhalten oder sich wegschieben"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen mit den Händen: zusammen oder auseinander",
+     "erw": "mit dem Satz „Sie halten, weil Blau an Gelb kommt“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Bau des Klassenzugs",
+     "mass": "zügig und vorsichtig",
+     "inhalt": "den eigenen Wagen passend",
+     "op": "ankuppeln"
+    },
+    "th": [
+     "selbst",
+     "sozial"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "nach Zuruf der Farbe durch das vorige Kind",
+     "erw": "und erklärt einem anderen Kind, warum sein Wagen nicht hält"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Der Zug streikt",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vormachen",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Schiebt zwei Holzwagen aufeinander zu: Sie schnappen zusammen. Trennt sie, dreht einen um und schiebt wieder: Der andere läuft weg.\nSagt: „Der Zug will nicht kuppeln. Warum nur manchmal?“\nLässt vermuten und fragt: „Habt ihr so etwas schon gefühlt?“\nZeigt die Auftragskarten und die Regel: Wagen bleiben auf dem Boden oder Tisch, nichts in den Mund.",
+    "kinder": "Rufen: „Er haut ab!“\nVermuten: „Er ist kaputt“, „Falsch herum“, „Da sind Magnete drin“.\nWiederholen die Regel und nennen das Wort Magnet.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "2 Holzwagen mit Magnetkupplung"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Auftragskarten"
+     }
+    ],
+    "kommentar": "Der unerwartete Rückzug ist sofort sichtbar und macht die Frage nach dem Umdrehen nahe."
+   },
+   {
+    "phase": "Fühlen: Ziehen oder Drücken?",
+    "min": 9,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Erkunden",
+     "Versuch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Gibt jedem Paar zwei Wagen und jedem Tisch ein Paar große Stabmagnete mit abgeklebten Enden.\nSagt: „Probiert alle Enden. Was spüren eure Hände?“\nMacht vor: Stabmagnete langsam aufeinander zu, nicht knallen lassen.\nGeht herum und fragt: „Zieht es oder drückt es? Was passiert, wenn du drehst?“",
+    "kinder": "Schieben Ende an Ende, drehen, probieren erneut.\nDrücken die Stabmagnete gegeneinander und sagen: „Da ist etwas Unsichtbares dazwischen.“\nSagen „hält“ oder „schiebt weg“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Paar 2 Holzwagen mit Magneten an beiden Enden"
+     },
+     {
+      "typ": "frei",
+      "name": "je Tisch 2 große Stabmagnete"
+     }
+    ],
+    "kommentar": "Das Drücken in der Hand liefert die Erfahrung, dass Magnete sich auch wegschieben, noch bevor ein Wort dafür nötig ist.",
+    "auftrag": [
+     "9 Minuten",
+     "Probiert alle Enden aus.",
+     "Zu zweit, jedes Kind führt einen Wagen",
+     "Vorgemachtes Drehen",
+     "Fertig, wenn ihr jedes Ende einmal probiert habt",
+     "Zeigen: zusammen oder auseinander",
+     "Wagen und Stabmagnete"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Hält einen Wagen fest, das Partnerkind schiebt den anderen heran und dreht ihn, bis er hält."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schiebt den zweiten Wagen, ohne ihn zu berühren, bis zur Klebestreifenlinie, die 20 cm entfernt liegt."
+     }
+    ]
+   },
+   {
+    "phase": "Prüfwagen: Blau oder Gelb?",
+    "min": 11,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch",
+     "Beobachten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Klebt in jeder Vierergruppe den Prüfwagen mit Klebeband fest, sein Prüfende zeigt zur Gruppe.\nMacht vor: Ein Ende langsam heranschieben. Wird es geholt, kommt ein blauer Punkt darauf. Läuft es weg, ein gelber.\nVerteilt je Tisch acht blaue und acht gelbe Punkte.\nFragt am Ende: „Was passiert, wenn Blau auf Gelb trifft? Und Blau auf Blau?“ und malt beides an die Tafel.",
+    "kinder": "Prüfen reihum: ein Kind hält den Wagen, das nächste klebt.\nStellen fest: Ein Wagen hat ein blaues und ein gelbes Ende.\nProbieren zwei eigene Wagen aus und rufen: „Blau an Gelb hält, gleich schiebt weg.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Tisch 1 Prüfwagen, Klebeband, 8 blaue und 8 gelbe Klebepunkte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tafelbild Wagenregel"
+     }
+    ],
+    "kommentar": "Die Farbe macht aus einem Gefühl ein Merkmal, das bleibt. Dass alle sechs Prüfwagen dasselbe Ende zeigen, sorgt dafür, dass die Farben im ganzen Raum passen.",
+    "auftrag": [
+     "11 Minuten",
+     "Gebt jedem Ende seinen Punkt.",
+     "In der Vierergruppe reihum",
+     "Bildkarte mit blauem und gelbem Punkt",
+     "Fertig, wenn alle vier Wagen zwei Punkte haben",
+     "Zwei eigene Wagen zusammenschieben",
+     "Prüfen und Kleben"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Prüft die zwei Enden eines Wagens, ein Partnerkind hält den Prüfwagen fest."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Sagt vor jedem Zusammenschieben eigener Wagen: „Sie halten“ oder „Sie schieben weg“, und prüft dann."
+     }
+    ]
+   },
+   {
+    "phase": "Unser Klassenzug",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Lernspiel"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Stellt die Lok mit gelbem Ende nach hinten auf den Boden.\nRuft ein Kind nach dem anderen: „Welche Farbe muss nach vorn?“\nLässt das Kind zuerst sagen, dann ankuppeln. Hält nach fünf Wagen an und dreht einen heimlich um: „Wo ist der Fehler?“",
+    "kinder": "Sagen: „Blau nach vorn“, und kuppeln den Wagen an.\nBemerken den umgedrehten Wagen, weil er sich nicht anhängen lässt, und drehen ihn um.\nBestaunen den langen Zug.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Lok, 24 markierte Wagen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tafelbild Wagenregel"
+     }
+    ],
+    "kommentar": "Jeder Wagen ist eine eigene Entscheidung nach der Regel. Der versteckte Fehler zeigt, dass alle mitdenken."
+   },
+   {
+    "phase": "Magnetkinder",
+    "min": 4,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Bewegungspause",
+     "Rollenspiel"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Gibt jedem Kind vorn eine gelbe und hinten eine blaue Karte mit Wäscheklammer.\nRuft zwei Kinder: „Geht langsam aufeinander zu. Haltet ihr euch oder geht ihr zurück?“\nLässt eines sich umdrehen und wiederholt. Danach probieren alle zu dritt.",
+    "kinder": "Stehen sich gegenüber, sehen Gelb und Gelb und weichen zurück.\nDreht sich eines um, fassen sie sich an den Schultern.\nRufen: „Blau und Gelb halten!“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Farbschilder für Kinder"
+     },
+     {
+      "typ": "frei",
+      "name": "48 Wäscheklammern"
+     }
+    ],
+    "kommentar": "Als Magnet hat jedes Kind zwei Enden am eigenen Körper. So wird klar, dass nicht der Wagen, sondern das Ende zählt."
+   },
+   {
+    "phase": "Reflexion: Warum hielt er nicht?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Holt die zwei Wagen vom Anfang und klebt Punkte darauf: „Warum lief er weg?“\nZeigt zwei Enden und lässt vor dem Schieben zeigen: Hände zusammen oder auseinander (dreimal: Blau-Gelb, Gelb-Gelb, Blau-Blau).\nSpricht vor: „Verschiedene Farben halten, gleiche schieben weg.“\nSchiebt die Stabmagnete ohne Punkte heran: „Können wir auch hier Punkte kleben?“\nDaumenprobe zum Kinderziel.",
+    "kinder": "Antworten: „Weil Gelb an Gelb war.“\nZeigen die Hände vor jedem Versuch und sehen, ob es stimmt.\nSprechen den Satz nach und schlagen vor, die Stabmagnete am Prüfwagen zu prüfen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "2 Wagen vom Einstieg, 2 Stabmagnete"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tafelbild Wagenregel"
+     }
+    ],
+    "kommentar": "Die drei Voraussagen zeigen der Lehrkraft, ob die Regel sitzt. Die Frage nach den Stabmagneten überträgt das Verfahren auf neue Magnete."
+   }
+  ],
+  "material": "Je Paar (12 Paare): 2 Holzwagen mit fest eingebauten Magneten an beiden Enden\nJe Tisch (6 Tische): 1 Prüfwagen mit markiertem Prüfende, 2 große Stabmagnete mit abgeklebten Enden, 8 blaue und 8 gelbe Klebepunkte, Klebeband\nZusätzlich: 1 Lok, 2 Wagen für die Lehrkraft, 24 gelbe und 24 blaue Farbschilder, 48 Wäscheklammern, Kreppband für eine Linie je Tisch\nFür die Reserve: 6 Schachteln als Bahnhöfe",
+  "notizen": "Plan B\n– Nicht genug Wagen: Vierergruppen mit vier Wagen, die Paare wechseln sich ab.\n– Ein Wagen hat zweimal dieselbe Farbe: als Rätselwagen zur Seite stellen und in der Reflexion zeigen.\nErwartetes Ergebnis\n– Jeder Wagen bekommt ein blaues und ein gelbes Ende. Blau an Gelb hält, gleiche Farben schieben weg.\nSicherheit\n– Nur fest verbaute große Magnete, keine losen Kleinmagnete. Jeden Wagen vorher auf lockere Teile prüfen.\n– Magnete nicht an Mund, Geräte oder Karten mit Magnetstreifen halten. Stabmagnete nicht aufeinander schlagen.\nOrganisation\n– Wagen nach der Stunde in eine Kiste, Anzahl zählen.",
+  "sachanalyse": "Zwei Enden, zwei Pole\n– Magnete haben Nord- und Südpol: Gleiche Pole stoßen sich ab, ungleiche ziehen sich an [[leipm]]\n– Nähert man Enden anderer Magnete einem festen Pol, zeigt Anziehen oder Abstoßen, welche Enden gleiche Pole sind [[moelmg 135]]\n– Enden, die dabei dieselbe Farbmarke bekommen, sind gleiche Pole [[moelmg 135]]\nWas ein Magnet noch kann\n– Magnete wirken schon aus der Entfernung [[moelmg 18]]\n– Liegen ein Magnet und ein Eisenstab als T, wirkt nichts, wenn der Magnet mit seiner Mitte berührt wird [[hart13 10–11]]\n– Ein frei drehbarer Magnet pendelt, bis ein Ende nach Norden und das andere nach Süden zeigt [[moelmg 306]]\nIm Alltag und beim Aufbewahren\n– Magnete stecken in Spielzeug und in Verschlüssen an Taschen, Türen und Schmuck [[moelmg 15]]\n– Man bewahrt Magnete so auf, dass sich die Pole anziehen, oder weit genug auseinander [[moelmg 57]]\n– Verschluckte kleine, starke Magnete können schwer verletzen [[bauaa]]",
+  "lernvoraussetzungen": "Die Kinder kennen Spielzeugeisenbahnen und Magnete am Kühlschrank oder an der Tafel. Sie können zu zweit mit Gegenständen umgehen und Farben benennen. Lesen ist nicht nötig.",
+  "lv": {
+   "vw": [
+    {
+     "t": "die Farben Blau und Gelb sicher unterscheiden",
+     "kb": "sach",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "Dinge vorsichtig halten und heranschieben",
+     "kb": "methode",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "sich mit dem Partnerkind abwechseln",
+     "kb": "selbst",
+     "tz": [
+      1,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Magnete ziehen sich immer an."
+    },
+    {
+     "t": "Ein Wagen, der wegläuft, ist kaputt."
+    },
+    {
+     "t": "Magnete wirken nur, wenn sie sich berühren."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Drehen als Hilfe und Partnerkind hält den Prüfwagen",
+     "art": "diff"
+    },
+    {
+     "t": "Voraussagen und Schieben ohne Berührung für sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter hält und schiebt weg mit Handzeichen sprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Wagen rechtzeitig ausleihen und jeden einzeln prüfen",
+     "art": "material"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Bei Eltern und Hort 34 Holzwagen mit Magnetkupplung und 1 Lok ausleihen (32 gebraucht, 2 als Ersatz)",
+    "tage": 21
+   },
+   {
+    "t": "Jeden Wagen prüfen: Die Magnete sitzen fest, drehen sich nicht mit und die beiden Enden verhalten sich am selben Testende verschieden",
+    "tage": 4
+   },
+   {
+    "t": "Sechs Prüfwagen mit einem Mutterwagen abgleichen, sodass alle das gleiche Prüfende zeigen, und dieses mit Klebeband kennzeichnen",
+    "tage": 3
+   },
+   {
+    "t": "An der Lok mit einem Prüfwagen das hintere Ende bestimmen und gelb markieren, sodass ein blaues Wagenende daran hält",
+    "tage": 1
+   },
+   {
+    "t": "Stabmagnet-Enden abkleben, Punkte abzählen, Farbschilder drucken und schneiden",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Auftragskarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "schauen",
+      "r": "",
+      "bild": "zeichen:schauen"
+     },
+     {
+      "v": "zu zweit",
+      "r": "",
+      "bild": "zeichen:zuzweit"
+     },
+     {
+      "v": "leise",
+      "r": "",
+      "bild": "zeichen:leise"
+     },
+     {
+      "v": "aufräumen",
+      "r": "",
+      "bild": "zeichen:aufraeumen"
+     },
+     {
+      "v": "nicht in den Mund",
+      "r": "",
+      "bild": "zeichen:nein"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Tafelbild Wagenregel",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Blau und Gelb: hält",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 268 130' width='268' height='130' fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='8' y='40' width='84' height='50' rx='6'/><circle cx='28' cy='100' r='11'/><circle cx='72' cy='100' r='11'/><rect x='176' y='40' width='84' height='50' rx='6'/><circle cx='196' cy='100' r='11'/><circle cx='240' cy='100' r='11'/><circle cx='108' cy='65' r='15' fill='%231e63c9'/><circle cx='160' cy='65' r='15' fill='%23f4c20d'/></svg>"
+     },
+     {
+      "v": "Gelb und Gelb: schiebt weg",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 268 130' width='268' height='130' fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='8' y='40' width='84' height='50' rx='6'/><circle cx='28' cy='100' r='11'/><circle cx='72' cy='100' r='11'/><rect x='176' y='40' width='84' height='50' rx='6'/><circle cx='196' cy='100' r='11'/><circle cx='240' cy='100' r='11'/><circle cx='108' cy='65' r='15' fill='%23f4c20d'/><circle cx='160' cy='65' r='15' fill='%23f4c20d'/></svg>"
+     },
+     {
+      "v": "Blau und Blau: schiebt weg",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 268 130' width='268' height='130' fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='8' y='40' width='84' height='50' rx='6'/><circle cx='28' cy='100' r='11'/><circle cx='72' cy='100' r='11'/><rect x='176' y='40' width='84' height='50' rx='6'/><circle cx='196' cy='100' r='11'/><circle cx='240' cy='100' r='11'/><circle cx='108' cy='65' r='15' fill='%231e63c9'/><circle cx='160' cy='65' r='15' fill='%231e63c9'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Farbschilder für Kinder",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 24,
+    "liste": [
+     {
+      "v": "vorn: Gelb",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 140' width='200' height='140' fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='10' y='10' width='180' height='120' rx='12' fill='%23f4c20d'/></svg>"
+     },
+     {
+      "v": "hinten: Blau",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 140' width='200' height='140' fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='10' y='10' width='180' height='120' rx='12' fill='%231e63c9'/></svg>"
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Einfahrt in den Bahnhof",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    1,
+    3
+   ],
+   "lehrer": "Stellt je Tisch eine Schachtel als Bahnhof 30 cm entfernt auf: „Schiebt euren Wagen hinein, ohne ihn zu berühren. Welches Ende braucht ihr vorn am Schubwagen?“",
+   "kinder": "Halten einen zweiten Wagen mit gleicher Farbe an das hintere Ende und schieben den ersten berührungslos in die Schachtel.\nErklären: „Gelb an Gelb schiebt.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Tisch 1 Schachtel"
+    }
+   ],
+   "kommentar": "Die Regel wird zum Werkzeug: Abstoßen ist nützlich. Lohnt sich, wenn der Klassenzug schnell steht."
+  },
+  "dida": {
+   "gegenwart": "Viele Kinder haben eine Holzeisenbahn gespielt und erlebt, dass ein Wagen manchmal nicht ankuppelt. Meist haben sie ihn einfach umgedreht, ohne zu fragen, warum das hilft.",
+   "zukunft": "Die Farbmarkierung ist die Vorstufe zu Nord- und Südpol, die in höheren Klassen benannt werden. Auf dem Markieren und Voraussagen bauen später Kompass und geplante Versuche auf.",
+   "struktur": "Nicht der Magnet als Ganzes entscheidet, sondern die Kombination zweier Enden. Zwei verschiedene ziehen sich an, zwei gleiche schieben sich weg. Dreht man einen Magneten, wechselt das Ergebnis.",
+   "exemplar": "Die Kupplung der Holzbahn zeigt das Verhalten aller Dauermagnete mit zwei Polen. Weil die Wagen leicht rollen, wird das Abstoßen sichtbar, das bei schweren Dingen kaum auffällt.",
+   "zugang": "Der Wagen, der davonläuft, widerspricht der Erwartung, dass Magnete immer anziehen. Das Problem lässt sich anfassen, ohne ein Wort zu lesen.",
+   "bildung": "Die Kinder erfahren, dass sich eine unsichtbare Kraft verlässlich verhält und man sie mit einer Regel vorhersagen kann. Sie erleben sich als Entdecker, die durch eigenes Probieren eine Regel finden, die für alle Wagen gilt.",
+   "reduktion": "Ausgewählt ist nur Magnet trifft Magnet. Die Namen Nord- und Südpol, die Stoffe, die angezogen werden, und die Wirkung durch Gegenstände bleiben weg. Die Farben Blau und Gelb stehen für die zwei Pole und sind damit eine zulässige Vereinfachung.",
+   "lernaufgabe": "„Der Zug will nicht kuppeln. Findet heraus, welche Enden zusammenpassen, und baut unseren Klassenzug.“ Das gemeinsame Produkt gibt jedem Ende eine Bedeutung, und die Regel wird sofort gebraucht.",
+   "methodik": "Zuerst wird ohne Regel gespürt, dann mit dem Prüfwagen geordnet: So entsteht die Farbe als Antwort auf eine erlebte Schwierigkeit. Die festgeklebten Prüfwagen liefern allen denselben Bezug. Klassenzug und Körperspiel wenden die Regel in zwei verschiedenen Formen an.",
+   "diff": "Alle probieren, markieren und kuppeln. Basis dreht den Wagen, bis er hält, und zeigt mit den Händen. Erweitert sagt voraus und schiebt ohne Berührung. Wenn ein Paar nach zwei Minuten nur ein Ende probiert, hält die Lehrkraft einen Wagen und lässt das Kind drehen.",
+   "schwierig": "Manche schieben so heftig, dass das Abstoßen nicht auffällt: langsam bis zur Berührung zählen lassen. Kinder meinen, der ganze Wagen sei „der gute“: dasselbe Fahrzeug einmal drehen lassen. Beim Klassenzug wird geraten: erst Farbe sagen, dann ankuppeln.",
+   "momente": "Beim Fühlen: Dreht das Kind von selbst, wenn etwas drückt? Beim Zug: Nennt es vor dem Kuppeln die richtige Farbe? In der Reflexion: Passen Handzeichen und Regel, auch bei Blau und Blau? Das zeigt, ob mehr als ein auswendiger Satz gelernt wurde."
+  },
+  "ziele": [
+   "Der Schüler kann mit zwei Magnetwagen zu zweit an allen Enden das Anziehen und Wegschieben erproben.",
+   "Der Schüler kann am Prüfwagen des Tisches richtig jedes Wagenende mit einem blauen oder gelben Punkt kennzeichnen.",
+   "Der Schüler kann vor dem Zusammenschieben an den Farbpunkten voraussagen, ob zwei Enden zusammenhalten oder sich wegschieben.",
+   "Der Schüler kann beim Bau des Klassenzugs zügig und vorsichtig den eigenen Wagen passend ankuppeln."
+  ]
+ },
+ "blaetter": []
+}

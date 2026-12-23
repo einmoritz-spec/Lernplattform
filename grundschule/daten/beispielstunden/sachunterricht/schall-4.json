@@ -1,0 +1,772 @@
+{
+ "thema": "sachunterricht/schall",
+ "titel": "Wie laut ist unsere Schule? Messen, urteilen, leiser machen",
+ "kurz": "Die Kinder schätzen und messen den Lärm an vier Orten, färben einen Lärmplan, prüfen eine Maßnahme und wählen drei Vorschläge für die Schulleitung.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Maßnahmen zum Lärmschutz an der eigenen Schule aus Messwerten ableiten und begründen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode",
+    "selbst"
+   ],
+   "quelle": {
+    "id": "th26-s-5",
+    "t": "Maßnahmen zur gesunden Lebensweise ableiten in Bezug auf"
+   }
+  },
+  "kinderziel": "Heute messe ich, wie laut es bei uns ist, und finde etwas, das es leiser macht.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit der Messapp der Gruppe",
+     "mass": "nach vereinbarten Messregeln",
+     "inhalt": "an vier Orten dreimal den Schallpegel",
+     "op": "messen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "einen Ort mit Hilfe der Regelkarte und der Ansage der Gruppe",
+     "erw": "alle vier Orte und dazu den mittleren Wert als Ergebnis"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit der Farbregel der Klasse",
+     "mass": "richtig",
+     "inhalt": "die gemessenen Werte in den Schulplan",
+     "op": "einordnen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Färben eines Ortes nach der Farbtabelle",
+     "erw": "mit dem Satz, was 20 dB mehr für das Ohr bedeuten"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "für den lautesten Ort",
+     "mass": "nachvollziehbar",
+     "inhalt": "eine Maßnahme",
+     "op": "begründen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "durch Auswählen einer Maßnahmenkarte mit einem Satz mit „weil“",
+     "erw": "mit der Einordnung nach Quelle, Ohr oder Ruhepause und dem Vergleich vorher und nachher"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in der Lärmkonferenz",
+     "mass": "sachlich",
+     "inhalt": "über drei Vorschläge für die Schulleitung",
+     "op": "abstimmen"
+    },
+    "th": [
+     "sozial",
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit einer Stimme und einem genannten Grund",
+     "erw": "mit einem Einwand, ob der Vorschlag wirklich umsetzbar ist"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Wo ist es am lautesten?",
+    "min": 10,
+    "soz": [
+     "kl",
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Think-Pair-Share",
+     "Stummer Impuls"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Legt vier Ortskarten aus: Klassenraum bei Stillarbeit, Flur in der Pause, Speiseraum beim Essen, Turnhalle beim Sport.\nSagt: „Ordnet in der Gruppe vom leisesten zum lautesten Ort. Tragt Plätze 1 bis 4 ins Protokoll ein.“\nSammelt die Reihenfolgen an der Tafel und fragt: „Wie könnten wir prüfen, wer recht hat?“",
+    "kinder": "Ordnen die Karten, streiten kurz und tragen die Plätze ein.\nSchlagen vor: „Messen.“ „Mit einer App.“ „Mit einem Messgerät.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Ortskarten"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Die Schätzung macht neugierig auf die Zahl und gibt später etwas zum Vergleichen. Sie zeigt auch, dass Ohren unterschiedlich urteilen."
+   },
+   {
+    "phase": "Dezibel und Messregeln",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Schreibt „Dezibel, dB“ an die Tafel und zeigt an der App einmal eine Messung im leisen Raum.\nErklärt mit dem Tafelbild: „10 dB mehr klingt für uns etwa doppelt so laut. Wer oft ab etwa 80 bis 85 dB hört, riskiert das Gehör.“\nVereinbart die Farbregel der Klasse: grün unter 60, gelb 60 bis 79, rot ab 80.\nZeigt die Messregeln: Gerät auf Brusthöhe, alle still, keine Aufnahme, dreimal 10 Sekunden messen, mittleren Wert nehmen.\nÜbt an drei Werten wie 62, 71, 65: „Welcher steht in der Mitte?“",
+    "kinder": "Wiederholen die Regeln.\nOrdnen: 62, 65, 71 und nennen 65 als mittleren Wert.\nVermuten: „Dann ist 70 viel lauter als 60.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Messregeln"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild und Richtwerte"
+     }
+    ],
+    "kommentar": "Wer vor dem Messen weiß, was die Zahl bedeutet und wie gemessen wird, kann die Werte später deuten und vertraut ihnen nicht blind."
+   },
+   {
+    "phase": "Messgang durch die Schule",
+    "min": 22,
+    "soz": [
+     "ga"
+    ],
+    "ort": "im Schulhaus",
+    "methoden": [
+     "Erkunden",
+     "Beobachten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Geht mit der Klasse leise zu den vier Orten in der vereinbarten Reihenfolge. Jede Gruppe stellt sich an einen eigenen Platz.\nGibt ein Handzeichen für „Messen, alle still“.\nPrüft, dass niemand in das Mikrofon spricht oder pustet und dass keine Aufnahmen laufen.\nFragt am Ort: „Was hört ihr? Was zeigt die Zahl? Passt das zusammen?“\nBricht ab, falls an einem Ort Sorge entsteht, etwa bei Unwohlsein.",
+    "kinder": "Stellen die App an, messen dreimal, lesen die Zahl ab und tragen sie ein.\nWechseln bei jedem Ort das messende Kind.\nSagen leise: „Die Zahl springt. Wir nehmen die mittlere.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Messregeln"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 Tablet mit Messapp"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Der Gang an echte Orte gibt den Zahlen Bedeutung. Rollen wechseln von Ort zu Ort, sodass jedes Kind einmal misst, abliest und schreibt.",
+    "auftrag": [
+     "22 Minuten",
+     "Messt an jedem Ort dreimal und schreibt die mittlere Zahl auf.",
+     "In der Vierergruppe, Rollen wechseln je Ort",
+     "Regelkarte, App, Lehrkraft",
+     "Fertig, wenn vier mittlere Werte im Protokoll stehen.",
+     "Ein zweites Kind liest die Werte nach.",
+     "Messprotokoll"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Nimmt an jedem Ort die Regelkarte mit, liest beim ersten Ort die Zahl ab und trägt sie ein."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Misst an allen Orten, bestimmt den mittleren Wert und notiert, was man dabei hört."
+     }
+    ]
+   },
+   {
+    "phase": "Auswerten: Farben in den Plan",
+    "min": 10,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Lässt die mittleren Werte in den Schulplan eintragen und färben.\nSammelt an der Tafel alle Werte je Ort.\nFragt: „Warum haben Gruppen verschiedene Zahlen? Sind das Fehler?“\nVergleicht mit den Schätzungen vom Anfang.",
+    "kinder": "Färben nach der Regel.\nVermuten: „Die Geräte sind verschieden.“ „Es war gerade jemand lauter.“\nSagen: „Wir hatten den Flur unterschätzt.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe Buntstifte in Grün, Gelb, Rot"
+     }
+    ],
+    "kommentar": "Die Farben verdichten viele Zahlen zu einem Bild. Die Streuung zwischen den Gruppen zeigt ehrlich, dass App-Werte ungefähr sind.",
+    "auftrag": [
+     "10 Minuten",
+     "Tragt die Werte in den Plan ein und färbt die Orte.",
+     "In der Gruppe",
+     "Farbregel an der Tafel",
+     "Fertig, wenn jeder Ort eine Farbe hat.",
+     "Vergleicht mit eurer Schätzung.",
+     "Lärmplan"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Färbt einen Ort nach der Farbtabelle und zeigt, wo er auf der Skala liegt."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Löst die Sternaufgabe zu 60 und 80 dB und erklärt sie der Gruppe."
+     }
+    ]
+   },
+   {
+    "phase": "Leiser machen und prüfen",
+    "min": 20,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Lernwerkstatt",
+     "Versuch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Fragt: „An welchem roten oder gelben Ort können wir etwas ändern?“\nGibt jeder Gruppe 8 Minuten für eine Maßnahme und die Maßnahmenkarten.\nTestet danach eine Gruppe nach der anderen, je etwa 2 Minuten: vorher messen, Maßnahme ausführen, noch einmal messen, etwa Stühle mit und ohne Filz schieben oder sprechen und flüstern.\nOrdnet mit den Kindern jede Maßnahme zu: Quelle, Ohr oder Ruhepause.",
+    "kinder": "Wählen eine Karte oder erfinden selbst.\nSchreiben Ort, Idee und Grund auf.\nTesten: eine Gruppe handelt, eine misst, die anderen schweigen.\nSagen: „Mit Filz war es leiser.“ oder „Hier hat es nichts gebracht.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Maßnahmenkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "8 Filzgleiter oder Filzstücke, 1 Stuhl, Klebeband"
+     }
+    ],
+    "kommentar": "Vorher und nachher zu messen macht aus einer Idee eine geprüfte Idee. Auch ein Ergebnis ohne Wirkung ist eine wertvolle Erkenntnis.",
+    "auftrag": [
+     "20 Minuten",
+     "Findet eine Maßnahme und prüft sie, wenn das geht.",
+     "In der Vierergruppe, beim Testen die ganze Klasse",
+     "Maßnahmenkarten, Messapp",
+     "Fertig, wenn Ort, Idee und Grund auf dem Blatt stehen.",
+     "Andere Gruppen hören zu und fragen nach.",
+     "Lärm-Maßnahme"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Wählt eine Maßnahmenkarte, sagt mit „weil“ warum und hilft beim Testen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Erfindet eine eigene Maßnahme, ordnet sie nach Quelle, Ohr oder Pause und prüft sie mit Vorher-Nachher-Wert."
+     }
+    ]
+   },
+   {
+    "phase": "Lärmkonferenz: Drei Vorschläge",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Lässt je Gruppe in 45 Sekunden Ort, Maßnahme und Ergebnis nennen.\nFragt nach jedem: „Was kostet es, und wer müsste mitmachen?“\nLässt jedes Kind drei Klebepunkte vergeben und hält die drei Vorschläge auf einem Bogen für die Schulleitung fest.",
+    "kinder": "Stellen vor, fragen nach und widersprechen mit Grund.\nVergeben Punkte.\nFormulieren gemeinsam den Vorschlag: „Wir bitten um …, weil …“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Plakat für die Schulleitung, 72 Klebepunkte"
+     }
+    ],
+    "kommentar": "Die Frage nach Aufwand und Mitmachenden prüft, ob ein Vorschlag auch im Schulalltag bestehen kann."
+   },
+   {
+    "phase": "Reflexion: Was nehme ich mit?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Exit-Ticket"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Zeigt die Rangfolge vom Anfang neben dem Lärmplan.\nFragt: „Wo lag eure Schätzung richtig, wo nicht?“\nGibt jedem einen Zettel: „Schreibe eine Sache, die du selbst leiser machen kannst, und warum.“\nSagt: „Auch Pausen ohne Lärm helfen den Ohren.“",
+    "kinder": "Vergleichen und berichten.\nSchreiben: „Ich rücke den Stuhl leise, weil die anderen sich sonst schlecht konzentrieren.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "24 Zettel"
+     }
+    ],
+    "kommentar": "Jedes Kind nimmt eine eigene Handlung mit. So bleibt der Lärmschutz nicht nur Aufgabe der Schulleitung."
+   }
+  ],
+  "material": "6 Tablets mit Messapp (oder 3, dann teilen sich zwei Gruppen eines), 8 Filzstücke, 1 Stuhl, Klebeband, Buntstifte, 1 Plakat, 72 Klebepunkte, 24 Zettel, 1 Kapselgehörschutz als Angebot\nFür die Reserve: 1 Maßband",
+  "notizen": "Plan B\n– Speiseraum oder Turnhalle leer: stattdessen im Klassenraum Stillarbeit, Gruppengespräch und alle gleichzeitig reden messen.\n– Keine Tablets: ein Gerät der Lehrkraft, die Gruppen lesen abwechselnd ab.\nErwartete Ergebnisse\n– Stillarbeit am niedrigsten, Pause und Turnhalle meist höher. Zahlen hängen vom Gerät und Moment ab.\nSicherheit und Organisation\n– Keine absichtlich lauten Geräusche, niemals nah am Ohr. Niemand brüllt, um Werte zu erzeugen.\n– Kinder mit Hörgerät oder Geräuschempfindlichkeit dürfen Gehörschutz tragen oder am Protokoll arbeiten.\n– Messapps ohne Aufnahme und ohne Fotos der Kinder verwenden.\n– Zu den Orten geht die Klasse gemeinsam, Absprachen mit Sport und Küche vorher.",
+  "sachanalyse": "Was Lärm ist und wie man ihn misst\n– Lärm ist Schall, der stört, belastet oder krank machen kann; ob man etwas als Lärm empfindet, hängt auch von Tätigkeit und Vorliebe ab [[kintsch 21–22]]\n– Lautstärke hängt davon ab, wie stark etwas schwingt, der Pegel wird in Dezibel angegeben [[kintsch 12, 26]]\n– 10 dB mehr empfinden wir ungefähr als doppelt so laut [[kintsch 22]]\n– In Klassenräumen wurden bei Stillarbeit etwa 50 dB gemessen, bei Gruppenarbeit 70 bis 75 dB, in Pausen drinnen öfter über 85 dB [[kintsch 23]]\nWarum Lärm schadet\n– Häufiger Lärm ab etwa 80 bis 85 dB erhöht das Risiko für Schwerhörigkeit [[iqlae]]\n– Ab etwa 120 bis 140 dB schmerzt es, solche Geräusche können das Gehör sofort schädigen [[iqlae]]\n– Abgebrochene Härchen in der Hörschnecke wachsen nicht nach; Lärm macht unkonzentriert und stresst [[kintsch 23]]\nSich schützen\n– An der Quelle: leiser drehen oder sprechen, Maschinen dämmen [[kintsch 24]]\n– Am Ohr: Abstand, Ohrstöpsel, Kapselgehörschutz [[kintsch 24]]\n– Ohren brauchen Ruhepausen, auch im Schulalltag [[kintsch 24]]",
+  "lernvoraussetzungen": "Die Kinder kennen laute und leise Orte ihrer Schule, können Zahlen bis 100 vergleichen und Tabellen lesen. Das Arbeiten mit Tablets ist angebahnt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Zahlen bis 140 ordnen und den mittleren Wert finden",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "ein Tablet bedienen und Werte notieren",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "leise sein und eine Rolle übernehmen",
+     "kb": "selbst",
+     "tz": [
+      1,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Laut ist, was man nicht mag."
+    },
+    {
+     "t": "Ein kleiner Unterschied in Dezibel klingt auch nur wenig anders."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Maßnahmenkarten und ein Ort für Kinder, die Unterstützung brauchen",
+     "art": "diff"
+    },
+    {
+     "t": "Vorher-Nachher-Test und Einordnung für schnelle Gruppen",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter Dezibel, Quelle, Pause an der Tafel sichtbar halten",
+     "art": "sprache"
+    },
+    {
+     "t": "Messorte, Zeiten und Geräte vorher testen und absprechen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann mit der Messapp der Gruppe nach vereinbarten Messregeln an vier Orten dreimal den Schallpegel messen.",
+   "Der Schüler kann mit der Farbregel der Klasse richtig die gemessenen Werte in den Schulplan einordnen.",
+   "Der Schüler kann für den lautesten Ort nachvollziehbar eine Maßnahme begründen.",
+   "Der Schüler kann in der Lärmkonferenz sachlich über drei Vorschläge für die Schulleitung abstimmen."
+  ],
+  "vorher": [
+   {
+    "t": "Schulleitung informieren und fragen, ob die Vorschläge besprochen werden",
+    "tage": 14
+   },
+   {
+    "t": "Unterrichtszeit so legen, dass Pause, Essen und Sportunterricht erreichbar sind, mit Sport und Küche absprechen",
+    "tage": 7
+   },
+   {
+    "t": "Messapp auf allen Tablets testen: zeigt sie den Pegel an, ohne aufzunehmen? Akku laden",
+    "tage": 3
+   },
+   {
+    "t": "Messprotokoll 24-mal kopieren, Karten drucken und schneiden",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Ortskarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Klassenraum bei Stillarbeit",
+      "r": "",
+      "bild": "zeichen:leise"
+     },
+     {
+      "v": "Flur in der Pause",
+      "r": "",
+      "bild": "zeichen:bewegen"
+     },
+     {
+      "v": "Speiseraum beim Essen",
+      "r": "",
+      "bild": "zeichen:essen"
+     },
+     {
+      "v": "Turnhalle beim Sport",
+      "r": "",
+      "bild": "zeichen:klatschen"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Messregeln",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Gerät auf Brusthöhe halten",
+      "r": "",
+      "bild": "zeichen:messen"
+     },
+     {
+      "v": "Alle sind still",
+      "r": "",
+      "bild": "zeichen:leise"
+     },
+     {
+      "v": "Keine Aufnahmen, nur die Zahl",
+      "r": "",
+      "bild": "zeichen:nein"
+     },
+     {
+      "v": "Dreimal 10 Sekunden, mittlere Zahl",
+      "r": "",
+      "bild": "punkte:3"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Maßnahmenkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Filz unter die Stuhlbeine",
+      "r": "",
+      "bild": "zeichen:bauen"
+     },
+     {
+      "v": "Flüsterzeit bei Stillarbeit",
+      "r": "",
+      "bild": "zeichen:leise"
+     },
+     {
+      "v": "Stopp-Zeichen, wenn es zu laut wird",
+      "r": "",
+      "bild": "zeichen:warten"
+     },
+     {
+      "v": "Ruheecke für eine Pause",
+      "r": "",
+      "bild": "zeichen:haus"
+     },
+     {
+      "v": "Weiter weg von der lauten Stelle sitzen",
+      "r": "",
+      "bild": "zeichen:pfeil"
+     },
+     {
+      "v": "Gehörschutz bei sehr lauter Arbeit",
+      "r": "",
+      "bild": "zeichen:ja"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Tafelbild und Richtwerte",
+    "art": "text",
+    "text": "Lärm ist Schall, der stört, belastet oder krank machen kann.\nSchallpegel in Dezibel (dB)\n10 dB mehr klingt etwa doppelt so laut.\nOft ab etwa 80 bis 85 dB: Gefahr für das Gehör.\n\nUnsere Farbregel\ngrün: unter 60 dB\ngelb: 60 bis 79 dB\nrot: ab 80 dB\n\nSchutz: an der Quelle, am Ohr, durch Ruhepausen"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Flüster-Experiment",
+   "min": 8,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Versuch"
+   ],
+   "tz": [
+    1,
+    3
+   ],
+   "lehrer": "Sagt: „Lest einen Satz zuerst normal, dann flüsternd vor. Messt beide Male aus demselben Abstand von etwa einem Meter.“\nFragt: „Wie groß ist der Unterschied? Was heißt das für eine Flüsterzeit?“",
+   "kinder": "Lesen, messen, vergleichen.\nSagen: „Flüstern zeigt weniger dB. Darum hilft die Flüsterzeit.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Gruppe Tablet mit Messapp, 1 Maßband"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Tests schnell durch sind. Die Kinder halten den Abstand gleich und prüfen eine Maßnahme an sich selbst. Für das Stundenziel ist sie nicht nötig."
+  },
+  "dida": {
+   "gegenwart": "Viertklässler erleben den Lärm in Pause, Speiseraum und Turnhalle täglich und sagen selbst, dass es „nervt“. Viele tragen Kopfhörer. Mit einem Messwert können sie über Lautstärke reden, statt nur über ihr Gefühl, und erleben, dass sie etwas ändern dürfen.",
+   "zukunft": "Messen, einen mittleren Wert bilden, Daten in einen Plan bringen und Maßnahmen prüfen, wird in späteren Projekten zu Verkehr, Wetter oder Energie gebraucht. Das Schützen der Ohren bleibt eine Aufgabe fürs ganze Leben.",
+   "struktur": "Die Lautstärke hängt davon ab, wie stark die Quelle schwingt und wie weit man entfernt ist. Die Dezibel-Skala ist nicht linear: 10 dB mehr klingt etwa doppelt so laut. Für die Gefahr zählt, wie laut und wie oft man Lärm hört. Darum gibt es drei Angriffspunkte: Quelle, Ohr und Pause.",
+   "exemplar": "Die eigene Schule steht für jeden Ort, an dem viele Menschen Geräusche machen. Die vier Orte zeigen verschiedene Ursachen: Stimmen, Schritte, Geschirr und Ball. Daran lässt sich überlegen, wo an anderen Orten Lärm entsteht.",
+   "zugang": "Die Schätzung der Rangfolge führt zum Widerspruch zwischen den Gruppen. Die Zahl aus der App klärt ihn teilweise, und dass Werte schwanken, wirft die nächste Frage auf. Die Maßnahme gibt der Messung ein Ziel.",
+   "bildung": "Bildungsinhalt ist, dass Lärm eine messbare, gestaltbare Sache ist und die eigene Gesundheit mit dem Verhalten aller zusammenhängt. Die Kinder erfahren, dass sie mit Daten und Gründen Vorschläge machen können, über die Erwachsene entscheiden.",
+   "reduktion": "Ausgewählt sind Dezibel als Zahl, die Verdopplungsregel, die Schwelle und drei Schutzwege. Logarithmus, Frequenzgewichtung und Dauer der Belastung bleiben weg oder werden nur genannt. App-Werte sind ungefähr, die Reihenfolge der Orte bleibt trotzdem aussagekräftig. Die Farbgrenze 60 ist eine Vereinbarung der Klasse.",
+   "lernaufgabe": "„Messt, wo unsere Schule laut ist, und schlagt für den lautesten Ort etwas vor, das wirklich hilft.“ Die Aufgabe führt vom Schätzen über das Messen zum Handeln und zwingt, Vorschläge zu begründen und zu prüfen.",
+   "methodik": "Erst schätzen, dann messen: So hat die Zahl eine Frage, auf die sie antwortet. Die Messregeln werden vor dem Gang geübt, weil sie unterwegs nicht mehr erklärt werden können. Getestet wird nacheinander, sonst übertönen sich die Gruppen. Die Konferenz mit Punkten schließt mit einer Entscheidung, die an die Schulleitung geht.",
+   "diff": "Alle schätzen, messen, färben und schlagen vor. Basis: ein Ort, Farbtabelle, Maßnahmenkarte mit „weil“. Erweitert: alle Orte mit mittlerem Wert, Deutung von 60 und 80 dB, Einordnung nach Quelle, Ohr und Pause mit Vorher-Nachher-Wert. Die Lehrkraft entscheidet nach dem ersten Messort, wer mit Regelkarte weitermacht.",
+   "schwierig": "Ein Kind denkt, 80 dB sei nur wenig mehr als 60 dB: auf die Verdopplung zurückführen und an Beispielen vormachen. Werte schwanken stark: mittleren Wert nehmen und Messregeln prüfen. Ein Kind reagiert empfindlich auf Lärm: Kapselgehörschutz anbieten, Messen aus Abstand, Rolle als Protokollant mit Sicht auf die App.",
+   "momente": "Beim Messen: Wartet das Kind auf Ruhe, bevor es abliest? Beim Färben: Ordnet es die Werte nach der Regel? Beim Vorschlag: Begründet es mit Quelle, Abstand oder Pause und prüft es die Wirkung, oder nennt es nur einen Wunsch?"
+  }
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Messprotokoll mit Schulplan",
+   "s": {
+    "titel": "Messprotokoll: Wie laut ist unsere Schule?",
+    "groesse": 13,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "titel": "Messregeln",
+     "text": "Alle still. Gerät auf Brusthöhe. Keine Aufnahmen. Dreimal messen und die **mittlere** Zahl nehmen.",
+     "stil": "tipp",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "zellen": [
+      [
+       "Ort",
+       "Platz (1 = am leisesten)",
+       "1. Wert",
+       "2. Wert",
+       "3. Wert",
+       "mittlerer Wert"
+      ],
+      [
+       "Klassenraum",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Flur",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Speiseraum",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Turnhalle",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 5,
+     "sp": 6,
+     "kopf": true,
+     "kopfSp": true,
+     "zh": 12,
+     "align": "links",
+     "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "text": "**Unser Lärmplan:** Schreibt die mittlere Zahl in den Raum und färbt ihn: grün unter 60, gelb 60 bis 79, rot ab 80.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "zellen": [
+      [
+       "Klassenraum\n\n……… dB",
+       "Flur\n\n……… dB"
+      ],
+      [
+       "Speiseraum\n\n……… dB",
+       "Turnhalle\n\n……… dB"
+      ]
+     ],
+     "zl": 2,
+     "sp": 2,
+     "kopf": false,
+     "kopfSp": false,
+     "zh": 30,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Um wie viel lauter klingen 80 dB als 60 dB? Erkläre.",
+     "loesung": "Etwa viermal so laut. 10 dB mehr klingt etwa doppelt so laut, 20 dB mehr also zweimal verdoppelt.",
+     "niveau": 2,
+     "z": 3,
+     "lin": "4",
+     "typ": "aufgabe"
+    },
+    {
+     "art": "linie",
+     "typ": "umbruch"
+    },
+    {
+     "text": "Unsere Maßnahme",
+     "stufe": "2",
+     "align": "links",
+     "typ": "ueberschrift"
+    },
+    {
+     "anw": "Ort und Maßnahme. Wir schlagen vor, …, weil …",
+     "loesung": "Beispiel: Im Klassenraum kleben wir Filz unter die Stühle, weil das Schieben dann leiser ist.",
+     "niveau": 1,
+     "z": 5,
+     "lin": "4",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Test",
+       "vorher (dB)",
+       "nachher (dB)"
+      ],
+      [
+       "Unser Wert",
+       "",
+       ""
+      ]
+     ],
+     "zl": 2,
+     "sp": 3,
+     "kopf": true,
+     "kopfSp": true,
+     "zh": 14,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Wo setzt eure Maßnahme an: an der Quelle, am Ohr oder durch eine Ruhepause? Begründe.",
+     "loesung": "Beispiel: An der Quelle, denn der Filz macht das Geräusch selbst leiser.",
+     "niveau": 3,
+     "z": 4,
+     "lin": "4",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Was kostet es, und wer muss mitmachen?",
+     "loesung": "Beispiel: Filzstücke kosten wenig, alle Kinder müssten ihren Stuhl behalten.",
+     "niveau": 0,
+     "z": 3,
+     "lin": "4",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

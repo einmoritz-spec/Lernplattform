@@ -1,0 +1,721 @@
+{
+ "thema": "sachunterricht/lebensgeschichte",
+ "titel": "Alle Steine getauscht: Bist du noch das Baby von damals?",
+ "kurz": "Nach dem Umbau eines Steinhauses prüfen die Kinder mit Gegenbeispielen, was an ihnen gleich bleibt, obwohl sie sich verändern.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Am eigenen Lebenslauf Veränderung und Gleichbleiben untersuchen und Antworten auf die Frage nach dem Selbst mit Gründen und Gegenbeispielen prüfen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "selbst",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th26-s-12",
+    "t": "den Unterschied zwischen linearen Zeitabläufen (z. B. das eigene Leben) und zyklischen Zeitabläufen (z. B. Tag und Nacht, Jahreszeitenwechsel) verstehen,"
+   }
+  },
+  "kinderziel": "Heute denke ich darüber nach, was an mir gleich bleibt, obwohl ich mich verändere.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am eigenen Leben",
+     "mass": "an mindestens drei Beispielen",
+     "inhalt": "Verändertes und Gebliebenes seit der Babyzeit",
+     "op": "benennen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit den Bildkarten „wächst“ und „bleibt“",
+     "erw": "mit dem Zusatz, was sich davon noch zurückdrehen ließe"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit den Prüffragen in der Gruppe",
+     "mass": "begründet",
+     "inhalt": "einen Vorschlag für das Bleibende mit einem Gegenbeispiel",
+     "op": "prüfen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit einer vorgegebenen Gegenbeispielkarte",
+     "erw": "mit einem selbst erfundenen Fall"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "im Gespräch mit dem Redestein",
+     "mass": "respektvoll und mit „weil“",
+     "inhalt": "zu dem Beitrag eines anderen Kindes",
+     "op": "zustimmen oder widersprechen"
+    },
+    "th": [
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den Satzanfängen auf der Karte",
+     "erw": "mit einer Nachfrage, die den Vorschlag des anderen schärft"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in zwei Sätzen im Heft",
+     "mass": "ehrlich",
+     "inhalt": "eine eigene Antwort und eine offene Frage",
+     "op": "festhalten"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit „Ich bin noch ich, weil …“ und „Ich frage mich …“",
+     "erw": "mit einer Einschränkung wie „Das gilt nur, wenn …“"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Das Haus wird umgebaut",
+    "min": 12,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vormachen",
+     "Philosophisches Gespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Stellt eine Wand aus 12 gelben Klemmbausteinen in die Mitte: „Das ist mein Haus.“\nTauscht Stein für Stein gegen rote und legt die alten in eine Schachtel. Nach jedem dritten Stein: „Ist es noch mein Haus?“\nBaut zum Schluss aus den alten Steinen daneben die gelbe Wand wieder auf und fragt: „Welches ist jetzt das alte Haus?“\nSagt: „So ähnlich geht es euch. Seit ihr Baby wart, hat sich fast alles verändert. Seid ihr noch dieselben?“",
+    "kinder": "Verfolgen den Umbau.\nStreiten: „Ab der Hälfte ist es ein neues Haus.“ „Nein, es steht am selben Platz.“\nAntworten auf die letzte Frage: „Das gelbe, weil es die alten Steine sind.“ „Das rote, weil immer jemand darin gewohnt hat.“\nStellen erste Fragen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "12 gelbe und 12 rote Klemmbausteine gleicher Form"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Schachtel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Die große Frage"
+     }
+    ],
+    "kommentar": "Am Haus lässt sich ohne Scham streiten. Die zwei Wände zeigen, dass „gleich“ zweierlei heißen kann, bevor die Frage auf die Kinder selbst übergeht."
+   },
+   {
+    "phase": "Anders und gleich geblieben",
+    "min": 12,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zeichnet zwei Spalten an die Tafel: „anders“ und „geblieben“.\nSagt: „Denk an dich als Baby. Du musst dich nicht erinnern, du darfst überlegen. Schreib nur, was du zeigen magst.“\nImpulse: „Körper? Können? Was du magst? Wie du denkst?“\nFragt am Ende: „Welches Anders kann man zurückdrehen wie das Haus? Welches nie?“",
+    "kinder": "Schreiben ins Heft, mindestens drei Dinge je Spalte.\nBeispiele: anders: Größe, Zähne, ich kann lesen; geblieben: Augenfarbe, Name.\nUnterstreichen, was sich nicht zurückdrehen lässt, etwa das Alter.\nWer fertig ist, ergänzt, was sich jedes Jahr wiederholt, etwa den Geburtstag.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "wächst und bleibt"
+     },
+     {
+      "typ": "frei",
+      "name": "Hefte"
+     }
+    ],
+    "kommentar": "Die Liste liefert das Material für die Prüfung. Der Vergleich mit dem umbaubaren Haus macht deutlich, dass die eigene Zeit nur in eine Richtung läuft.",
+    "auftrag": [
+     "12 Minuten",
+     "Schreib auf, was anders ist und was geblieben ist.",
+     "Jedes Kind für sich",
+     "Impulswörter an der Tafel",
+     "Fertig, wenn in jeder Spalte drei Dinge stehen.",
+     "Unterstreichen, was nicht zurückgeht",
+     "Zwei-Spalten-Seite"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt die Bildkarten „wächst“ und „bleibt“ aus, ordnet sechs Beispielkarten zu und schreibt zu jeder Seite ein eigenes Wort."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibt frei und ergänzt eine dritte Spalte „ist wiedergekommen“ mit Beispielen, die sich wiederholen."
+     }
+    ]
+   },
+   {
+    "phase": "Prüfstand: Was macht mich aus?",
+    "min": 22,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Lernwerkstatt",
+     "Philosophisches Gespräch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Teilt jeder Vierergruppe zwei Vorschlagskarten und die Rollenkarten aus: zwei Gruppen Name und Aussehen, zwei Erinnerungen und Menschen, zwei Körper und ganze Geschichte.\nLiest die Prüffragen vor und spielt eine Prüfung vor: „Vorschlag: Mein Name. Gegenbeispiel: Menschen können ihren Namen ändern. Sind sie dann andere?“\nGeht herum und fragt: „Fällt dir ein Mensch ein, bei dem das nicht stimmt?“\nSorgt dafür, dass Zweifel erlaubt sind: „Keiner muss gewinnen.“",
+    "kinder": "Prüfen ihre zwei Vorschläge nacheinander.\nSagen: „Aussehen reicht nicht, ich sehe ganz anders aus als mit drei.“ „Erinnerungen? An die Babyzeit habe ich keine.“\nHalten fest: hält, hält nicht oder unklar, immer mit Grund.\nSchreiben die stärkste Frage auf einen Zettel.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Vorschlagskarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Prüffragen und Satzanfänge"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Gegenbeispiele"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Rollenkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 A3-Blatt mit den Spalten hält, hält nicht, unklar"
+     }
+    ],
+    "kommentar": "Ein Vorschlag wird nicht nach Gefallen beurteilt, sondern an einem Fall, in dem er versagt. Das ist der Kern des Nachdenkens in dieser Stunde.",
+    "auftrag": [
+     "22 Minuten",
+     "Prüft zwei Vorschläge: Gibt es einen Fall, bei dem er nicht stimmt?",
+     "In der Vierergruppe mit Rollen",
+     "Prüffragen und Gegenbeispielkarten",
+     "Fertig, wenn zu beiden Karten hält, hält nicht oder unklar mit Grund steht.",
+     "Die Gruppe liest ihr Urteil laut vor",
+     "Prüfblatt"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Prüft mit den Karten „Name“ und „Aussehen“ und darf eine fertige Gegenbeispielkarte dazulegen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Prüft „Erinnerungen“ und „Menschen“ oder „Körper“ und „ganze Geschichte“ und erfindet selbst einen Fall, etwa jemanden, der alle Erinnerungen verliert."
+     }
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Stelle dich dazu",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "im Schulhaus",
+    "methoden": [
+     "Vier Ecken"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Hängt in vier Ecken „Körper“, „Erinnerungen“, „Menschen um mich“ und „meine ganze Geschichte“.\nSagt: „Geh dorthin, wo du das Bleibende am ehesten siehst. Du darfst später wechseln.“\nFragt in jeder Ecke ein Kind nach einem Satz.",
+    "kinder": "Gehen in eine Ecke, tauschen sich mit den Nächststehenden aus und nennen einen Grund.\nWer unsicher ist, stellt sich in die Mitte und sagt, warum.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k7",
+      "name": "Ecken-Schilder"
+     }
+    ],
+    "kommentar": "Nach langem Sitzen gehen die Kinder. Die Standorte zeigen sichtbar, dass es mehrere vertretbare Antworten gibt."
+   },
+   {
+    "phase": "Gesprächskreis mit dem Redestein",
+    "min": 19,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Philosophisches Gespräch"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Gibt den Stein an ein Kind: „Wer ihn hat, spricht. Danach antwortest du zuerst auf das Gehörte.“\nImpulse nur bei Stocken: „Was wäre, wenn sich alles an dir veränderte, aber jeden Tag ein bisschen?“ „Ändern sich auch deine Gedanken und Gefühle?“\nSchreibt Argumente und offene Fragen auf das Denkplakat, ohne eine Antwort zu küren.",
+    "kinder": "Beginnen mit „Ich stimme zu, weil …“ oder „Ich widerspreche, weil …“.\nNennen Gegenbeispiele aus der Gruppe.\nMelden sich auch für: „Ich bin noch unsicher, weil …“\nSehen, wie ihr Argument aufs Plakat kommt.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Redestein"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Plakat mit den Feldern dafür, dagegen, offen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Prüffragen und Satzanfänge"
+     }
+    ],
+    "kommentar": "Die Regel, zuerst auf das Gehörte zu antworten, verbindet die Beiträge. Das Plakat bewahrt die offenen Fragen als Ergebnis.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Darf die Satzanfangskarte in der Hand halten und auch nur zustimmen mit einem Grund."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Fasst nach dem ersten Drittel zusammen, worin sich zwei Sprecher unterscheiden, und fragt nach."
+     }
+    ]
+   },
+   {
+    "phase": "Mein Satz für mich",
+    "min": 10,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Schreibt an die Tafel: „Ich bin noch ich, weil … Ich bin nicht sicher, ob …“\nSagt: „Dein Satz darf anders sein als der deines Nachbarn. Wenn du magst, schreib dazu, was nie zurückgeht.“\nLiest nichts vor, was das Kind nicht selbst vorlesen will.",
+    "kinder": "Schreiben ihre zwei Sätze.\nPrüfen still: Steht ein Grund dabei?\nWer fertig ist, schreibt einen Fall auf, der den eigenen Satz ins Wanken bringt.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Hefte"
+     }
+    ],
+    "kommentar": "Jedes Kind legt sich nach dem Streit selbst fest und darf den Zweifel mitschreiben.",
+    "auftrag": [
+     "10 Minuten",
+     "Schreib, warum du noch du bist und worin du unsicher bist.",
+     "Allein",
+     "Satzanfänge an der Tafel",
+     "Fertig, wenn beide Sätze mit Grund dastehen.",
+     "Selbstprüfung: Steht ein weil da?",
+     "Heftsatz"
+    ]
+   },
+   {
+    "phase": "Reflexion: Was nehmen wir mit?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Zeigt noch einmal beide Wände: „Was ist bei euch anders als beim Haus?“\nFragt: „Wer hat seine Meinung geändert oder ein neues Argument gehört?“\nDaumenprobe: „Ich kann erklären, warum eine Antwort hier schwer ist.“",
+    "kinder": "Antworten: „Bei mir geht nichts zurück.“ „Ich bin immer weitergewachsen, niemand hat mich ausgetauscht.“\nNennen ein Argument, das sie überzeugt hat.\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "die beiden Wände"
+     },
+     {
+      "typ": "frei",
+      "name": "das Denkplakat"
+     }
+    ],
+    "kommentar": "Der Rückgriff auf das Haus trennt Umbau und Lebensgeschichte und würdigt den Wechsel der Meinung als Ergebnis des Denkens."
+   }
+  ],
+  "material": "24 Klemmbausteine gleicher Form (12 gelb, 12 rot), 1 Schachtel\n6 A3-Prüfblätter, 6 Sätze der Karten, 1 Redestein, 1 Plakat mit drei Feldern, 4 Ecken-Schilder\nHefte, Stifte",
+  "notizen": "Plan B\n– Gespräch stockt: eine Gegenbeispielkarte in die Mitte legen und fragen, ob sie zum Vorschlag passt.\n– Zeit knapp: Vier Ecken kürzen, gleich in den Kreis.\nErwartetes Ergebnis\n– Keine richtige Lösung. Gut ist: Jeder Vorschlag hat einen Fall, der ihn anzweifelt. Viele Kinder nennen den zusammenhängenden Lebenslauf.\n– Kein Körperteil wird als „ausgetauscht“ behauptet; Haare, Nägel und Milchzähne wachsen nach oder werden ersetzt.\nSensibel\n– Demenz, Unfall, Adoption und Namenswechsel können Kinder persönlich betreffen. Niemand muss von sich erzählen. Der Verlust von Erinnerungen wird sachlich und kurz besprochen; bei Trauer anschließend das Gespräch anbieten.",
+  "sachanalyse": "Veränderung und Person\n– Obwohl wir uns verändern, bleiben wir dieselbe Person, und man kann fragen, was anders wird und was bleibt [[taenzer14 107]]\n– Manches wiederholt sich wie Tag, Nacht und Jahreszeiten, das Älterwerden dagegen nicht [[taenzer14 109, 122]]\n– Die Lebensgeschichte zeigt, dass Zeit nur vorwärts läuft [[taenzer14 110]]\n– Wachstum ist ein Merkmal aller Lebewesen [[taenzer14 109]]\nGemeinsam nachdenken\n– Woran man merkt, dass man noch man selbst ist, ist eine Frage zum gemeinsamen Nachdenken [[taenzer14 121, 126]]\n– Dazu passt die Frage, ob neben dem Körper auch Denken und Fühlen wachsen [[taenzer14 121, 126]]\nErinnern und Wissen\n– Vergangenes erschließt sich nur aus Spuren, das Bild bleibt unvollständig [[taenzer14 124]]\n– Was ein Kind versteht, hängt vor allem von Wissen und Erlebtem ab [[taenzer14 114]]",
+  "lernvoraussetzungen": "Die Kinder schreiben Sätze mit Begründung, hören anderen zu und kennen Gesprächsregeln. Sie wissen, dass Menschen wachsen und älter werden. Philosophische Gespräche müssen nicht geübt sein.",
+  "lv": {
+   "vw": [
+    {
+     "t": "eine Meinung mit „weil“ begründen",
+     "kb": "methode",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "Veränderungen am eigenen Körper und Können nennen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "einen Widerspruch annehmen, ohne ihn als Angriff zu verstehen",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Ich bin derselbe, weil ich meinen Namen habe."
+    },
+    {
+     "t": "Wenn sich genug verändert, ist man jemand anderes."
+    },
+    {
+     "t": "Bei solchen Fragen gibt es eine richtige Antwort, die die Lehrkraft kennt."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Bildkarten, Satzanfänge und fertige Gegenbeispiele für zurückhaltende Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "eigene Fälle und Zusammenfassen für Schnelle",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter Gegenbeispiel und Argument am ersten Fall erklären",
+     "art": "sprache"
+    },
+    {
+     "t": "Redestein und Regel zum Anknüpfen",
+     "art": "methode"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann am eigenen Leben an mindestens drei Beispielen Verändertes und Gebliebenes seit der Babyzeit benennen.",
+   "Der Schüler kann mit den Prüffragen in der Gruppe begründet einen Vorschlag für das Bleibende mit einem Gegenbeispiel prüfen.",
+   "Der Schüler kann im Gespräch mit dem Redestein respektvoll und mit „weil“ zu dem Beitrag eines anderen Kindes zustimmen oder widersprechen.",
+   "Der Schüler kann in zwei Sätzen im Heft ehrlich eine eigene Antwort und eine offene Frage festhalten."
+  ],
+  "vorher": [
+   {
+    "t": "Zwei Wände aus 12 gleichen Steinen probeweise umbauen: Der Tausch soll in etwa 3 Minuten gelingen",
+    "tage": 3
+   },
+   {
+    "t": "Karten und Ecken-Schilder drucken und schneiden, Plakat und Prüfblätter vorbereiten",
+    "tage": 1
+   },
+   {
+    "t": "Eltern informieren, falls ein Kind gerade einen Verlust oder Demenz in der Familie erlebt, und Absprache treffen",
+    "tage": 5
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Die große Frage",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Seid ihr noch dieselben wie als Baby?",
+      "r": "",
+      "bild": "zeichen:fragen"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "wächst und bleibt",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "basis",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "wächst",
+      "r": "",
+      "bild": "zeichen:pflanze"
+     },
+     {
+      "v": "bleibt",
+      "r": "",
+      "bild": "zeichen:stein"
+     },
+     {
+      "v": "Körpergröße",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Augenfarbe",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Zähne",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Vorname",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "was ich kann",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "mein Geburtstag",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Vorschlagskarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "Das Bleibende ist mein Name.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Das Bleibende ist mein Aussehen.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Das Bleibende sind meine Erinnerungen.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Das Bleibende sind die Menschen, die mich kennen.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Das Bleibende ist mein Körper.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Das Bleibende ist, dass alles nacheinander mit mir geschehen ist.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Prüffragen und Satzanfänge",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Gibt es einen Fall, in dem das nicht stimmt?",
+      "r": "",
+      "bild": "zeichen:lupe"
+     },
+     {
+      "v": "Ich stimme zu, weil …",
+      "r": "",
+      "bild": "zeichen:gut"
+     },
+     {
+      "v": "Ich widerspreche, weil …",
+      "r": "",
+      "bild": "zeichen:schlecht"
+     },
+     {
+      "v": "Ich bin unsicher, weil …",
+      "r": "",
+      "bild": "zeichen:fragen"
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Gegenbeispiele",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "Ein Mensch heiratet und heißt jetzt anders.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Mit zehn sieht man anders aus als mit einem Jahr.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "An die eigene Geburt erinnert sich niemand.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Wer umzieht, trifft Menschen, die ihn als Baby nicht kannten.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ein Zahn fällt aus und ein neuer wächst.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k6",
+    "name": "Rollenkarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Ich lese den Vorschlag vor.",
+      "r": "",
+      "bild": "zeichen:lesen"
+     },
+     {
+      "v": "Ich suche den Gegenfall.",
+      "r": "",
+      "bild": "zeichen:lupe"
+     },
+     {
+      "v": "Ich schreibe das Urteil auf.",
+      "r": "",
+      "bild": "zeichen:schreiben"
+     },
+     {
+      "v": "Ich achte auf die Zeit.",
+      "r": "",
+      "bild": "zeichen:warten"
+     }
+    ]
+   },
+   {
+    "id": "k7",
+    "name": "Ecken-Schilder",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Körper",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Erinnerungen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Menschen um mich",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "meine ganze Geschichte",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Der Brief von früher",
+   "min": 8,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Partnerinterview"
+   ],
+   "tz": [
+    1,
+    4
+   ],
+   "lehrer": "Fragt: „Stell dir vor, du triffst dich selbst mit drei Jahren. Was würde das kleine Kind an dir wiedererkennen?“ Ein Kind spielt das Dreijährige, das andere antwortet, dann wird gewechselt.",
+   "kinder": "Fragen als kleines Kind „Magst du noch Pfützen?“ und antworten als sie selbst. Nennen am Schluss je eine Sache, die erkennbar geblieben ist.",
+   "medien": [],
+   "kommentar": "Der Rollentausch macht die Frage persönlich, ohne dass Erlebnisse erzählt werden müssen. Lohnt sich, wenn der Gesprächskreis früh zum Ende kommt."
+  },
+  "dida": {
+   "gegenwart": "Mit neun und zehn Jahren erleben die Kinder, dass sie Spiele von früher „babyisch“ finden, dass Freundschaften wechseln und der Körper sich verändert. Die Frage, ob sie noch dieselben sind, stellt sich ihnen ohne Anlass von außen.",
+   "zukunft": "Wer Behauptungen an Fällen prüft, kann später in Ethik, Geschichte und Naturwissenschaft mit Gegenbeispielen arbeiten. Die Frage nach der eigenen Person kehrt in Pubertät und Berufswahl zurück, nun mit geübten Mitteln.",
+   "struktur": "Drei Begriffe stehen gegeneinander: gleiche Teile, gleiche Form und eine durchgehende Geschichte. Am Haus fallen sie auseinander. Beim Menschen ändert sich viel und allmählich, doch nichts läuft zurück, und jedes Stadium schließt an das vorige an.",
+   "exemplar": "Die Frage, was an mir bleibt, steht für jedes Ding, das sich wandelt und seinen Namen behält, etwa eine Schule mit neuen Kindern oder ein Verein. An ihr lernen die Kinder, einen Begriff durch Fälle zu schärfen.",
+   "zugang": "Der Umbau geschieht vor den Augen und lässt sich nicht übersehen. Die wieder aufgebaute alte Wand verdoppelt das Haus und macht den Streit unvermeidlich. Erst dann wird die Frage auf die Kinder selbst übertragen.",
+   "bildung": "Die Kinder erfahren, dass es Fragen gibt, die nicht durch Nachschlagen erledigt werden, und dass ihr Denken darin zählt. Bildungsziel ist, sich als veränderliche und dennoch zusammenhängende Person zu begreifen und Unsicherheit auszuhalten.",
+   "reduktion": "Weggelassen sind Gehirn, Zellerneuerung und die Philosophiegeschichte, auch das bekannte Schiff als Beispiel. Vorgeschlagen werden fünf, sechs Antworten. Es wird nicht behauptet, der Körper tausche alle Teile aus, sodass das Hausbeispiel nur ein Denkbild ist.",
+   "lernaufgabe": "„Prüft: Gibt es einen Fall, in dem euer Vorschlag für das Bleibende nicht stimmt?“ Die Aufgabe verlangt, die eigene Lieblingsantwort anzugreifen. Das zwingt zu neuen Beispielen und führt zu Fragen, die die Kinder selbst weiterverfolgen wollen.",
+   "methodik": "Zuerst schreibt jedes Kind für sich, damit nicht die schnellsten Sprecher den Inhalt setzen. Die Kleingruppe prüft Karten, weil ein fremder Vorschlag leichter anzugreifen ist als die eigene Ansicht. Die Bewegungspause verbindet Gruppenarbeit und Kreis inhaltlich.",
+   "diff": "Alle vergleichen, prüfen, sprechen und halten einen Satz fest. Basis: Bildkarten, zwei anschauliche Vorschläge, fertige Gegenfälle und Satzanfänge in der Hand. Erweitert: eigener Gegenfall zu den schwierigeren Karten und das Zusammenfassen im Kreis. Entschieden wird beim Aufschreiben: Wer nichts findet, erhält die Basiskarten.",
+   "schwierig": "Die Gruppe sagt nur „ist doch klar“: einen Gegenfall hinlegen und nachfragen, ob er zutrifft. Ein Kind wird persönlich, etwa über eine erkrankte Großmutter: ruhig anerkennen, nicht vertiefen, später allein sprechen. Alle wollen eine Lösung von der Lehrkraft: offen sagen, dass sie auch überlegt.",
+   "momente": "In der Gruppe: Sucht ein Kind von sich aus einen Fall, der gegen die eigene Meinung spricht? Im Kreis: Knüpft es an den Vorredner an oder wiederholt es sich? Im Heft: Steht ein Grund und eine ehrliche Unsicherheit da? Daran wird sichtbar, ob das Prüfen gelernt wurde."
+  }
+ },
+ "blaetter": []
+}

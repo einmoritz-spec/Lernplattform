@@ -1,0 +1,695 @@
+{
+ "thema": "sachunterricht/frueher-heute",
+ "titel": "Stell dich genau dorthin: Unser Ort auf alten und neuen Fotos",
+ "kurz": "Die Gruppen suchen den Standpunkt eines alten Fotos, fotografieren neu und trennen, was sie sehen, was sie vermuten und wen sie fragen könnten.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Die Geschichte des Wohnortes durch den Vergleich alter und neuer Fotos vom selben Standpunkt erkunden und Unterschiede darstellen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-13",
+    "t": "die Geschichte des Wohnortes erkunden und Unterschiede zwischen Vergangenheit und Gegenwart darstellen (KB)."
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, was sich an einem Ort in unserer Nähe verändert hat und was geblieben ist.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "vor Ort mit dem alten Foto in der Gruppe",
+     "mass": "möglichst genau",
+     "inhalt": "den Standpunkt, von dem das Foto aufgenommen wurde,",
+     "op": "aufsuchen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit zwei vorher eingekreisten Erkennungszeichen",
+     "erw": "mit zwei selbst gewählten Zeichen, die hintereinander liegen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Bildpaar aus altem und neuem Foto",
+     "mass": "mit mindestens je einem Beispiel",
+     "inhalt": "Gebliebenes, Neues und Verschwundenes",
+     "op": "benennen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "durch Einkreisen in Grün und Rot",
+     "erw": "in der Tabelle mit je zwei Beispielen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "auf dem Spurenbogen",
+     "mass": "klar getrennt",
+     "inhalt": "Beobachtungen und Vermutungen zu einer Veränderung",
+     "op": "unterscheiden"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit den Satzanfängen „Ich sehe …“ und „Ich vermute …“",
+     "erw": "mit einer Begründung, warum das Foto allein die Ursache nicht zeigt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "zu einer eigenen Vermutung",
+     "mass": "gezielt",
+     "inhalt": "eine Frage und eine Person oder Stelle zum Nachprüfen",
+     "op": "nennen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit der Auswahlliste von Fragewegen",
+     "erw": "mit zwei Fragewegen und dem, was jeder davon wissen kann"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Ist das wirklich hier?",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Beobachten",
+     "Brainstorming"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Zeigt das Vorführfoto groß, ohne etwas zu sagen.\nFragt: „Was siehst du?“ und danach: „Wo könnte das sein?“\nHält beides auseinander: Schreibt die Antworten an die Tafel in zwei Spalten „Das sehe ich“ und „Das vermute ich“.\nStellt die Forscherfrage: „Was ist geblieben, was ist neu, was ist weg?“\nNennt das Ziel: „Heute stellt ihr euch dorthin, wo der Fotograf stand.“",
+    "kinder": "Nennen Gebäude, Fenster, Wege, Kleidung.\nVermuten zum Beispiel „Das ist die Kirche bei uns“ oder „Da gab es noch keine Autos“.\nPrüfen mit der Lehrkraft, in welche Spalte ein Satz gehört.\nLesen die Forscherfrage.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 altes Foto aus dem Ort, groß gezeigt"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die zwei Spalten gleich zu Beginn legen die Unterscheidung an, die später bei den eigenen Bildpaaren trägt."
+   },
+   {
+    "phase": "Spurensuche im alten Foto",
+    "min": 9,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Brainstorming",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Teilt 6 Gruppen ein. Gibt jeder ein altes Foto (drei Standorte, jeder doppelt) und eine Lupe.\nSagt: „Sucht zwei Dinge, die wohl heute noch stehen. Nehmt Dinge, die fest sind.“\nZeigt an einem Beispiel: Steht der Turm genau über dem Dachfirst, so wissen wir, wo wir stehen müssen.\nVerteilt die Rollen und geht mit den Gruppen die Verkehrsregeln durch.",
+    "kinder": "Betrachten das Foto mit der Lupe.\nWählen zwei feste Dinge, zum Beispiel Turm und Dachgiebel, und kreisen sie ein.\nVerteilen die Rollen: Fotohalter, Standpunktsucher, Kamera, Protokoll.\nWiederholen die Regeln.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 Kopie eines alten Fotos auf A4, 1 Lupe, 1 Klemmbrett"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Rollenkarten"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Wer die festen Zeichen vor dem Losgehen kennt, sucht draußen gezielt statt zu rätseln. Die Rollen geben jedem Kind eine Aufgabe.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Die Lehrkraft kreist mit der Gruppe zwei Zeichen ein und zeigt auf dem Foto, was davor und was dahinter liegt."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Wählt die zwei Zeichen allein und sagt voraus, wie sie aussehen, wenn man zu weit links steht."
+     }
+    ]
+   },
+   {
+    "phase": "Lerngang: Dorthin, wo der Fotograf stand",
+    "min": 30,
+    "soz": [
+     "ga"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Lerngang",
+     "Erkunden"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Führt mit der Begleitperson die Klasse zum Platz und zeigt die Grenzen mit Kreide oder Hütchen.\nLässt die Gruppen ihren Standpunkt suchen, je drei Gruppen bei einer Begleitperson.\nFragt: „Passt der Turm zum Giebel? Einen Schritt nach links, was ändert sich?“\nVergleicht mit den beiden Gruppen mit gleichem Foto die Standpunkte.\nAchtet darauf, dass keine Personen auf die neuen Bilder kommen.",
+    "kinder": "Halten das alte Foto hoch und bewegen sich, bis die Zeichen wieder gleich liegen.\nDie Kamerarolle fotografiert, die anderen prüfen das Bild auf dem Tablet.\nMarkieren auf dem Klemmbrett, wo sie standen.\nKreisen auf der Fotokopie ein, was noch da ist (grün) und was fehlt (rot).\nDie Gruppen mit gleichem Foto zeigen sich ihre Standpunkte.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 Tablet oder Kamera"
+     },
+     {
+      "typ": "frei",
+      "name": "Kreide oder Hütchen"
+     },
+     {
+      "typ": "frei",
+      "name": "grüne und rote Stifte"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Den Standpunkt zu finden verlangt genaues Vergleichen und erklärt, warum ein Bildpaar nur vom selben Ort aus etwas beweist.",
+    "auftrag": [
+     "30 Minuten mit Weg",
+     "Findet den Standpunkt und fotografiert von dort neu.",
+     "In der Vierergruppe mit festen Rollen",
+     "Zwei eingekreiste Zeichen, Begleitperson",
+     "Fertig, wenn das neue Foto die Zeichen an gleicher Stelle zeigt.",
+     "Vergleich mit der Gruppe mit demselben Foto",
+     "Neues Foto und markierte Fotokopie"
+    ]
+   },
+   {
+    "phase": "Vergleichen: Geblieben, neu, weg",
+    "min": 15,
+    "soz": [
+     "ga",
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Lässt je Gruppe Fotokopie und Tablet nebeneinander legen.\nSagt: „Geht das neue Bild Feld für Feld durch: oben, Mitte, unten.“\nFragt an den Tischen: „Sieht man das, oder denkst du es dir?“\nLässt die Gruppen mit demselben Foto ihre Listen vergleichen.",
+    "kinder": "Vergleichen und tragen in die Tabelle ein, zum Beispiel „geblieben: Kirchturm“, „neu: Parkplatz“, „weg: Baum“.\nMarkieren jeden Eintrag, den nur ein Kind gesehen hat, und prüfen ihn zu zweit.\nVergleichen mit der Partnergruppe und ergänzen.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "die neuen Fotos auf den Tablets"
+     },
+     {
+      "typ": "frei",
+      "name": "die markierten Fotokopien"
+     }
+    ],
+    "kommentar": "Das Raster oben, Mitte, unten verhindert, dass nur das Auffälligste genannt wird.",
+    "auftrag": [
+     "15 Minuten",
+     "Vergleicht altes und neues Foto und tragt ein.",
+     "Erst in der Gruppe, dann mit der Partnergruppe",
+     "Tabelle auf dem Spurenbogen, Lupe",
+     "Fertig, wenn in jeder Spalte mindestens ein Eintrag steht.",
+     "Partnergruppe mit demselben Foto",
+     "Spurenbogen Seite 1"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Kreist auf der Fotokopie grün und rot ein und schreibt je ein Wort in die Spalten."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Sucht zwei Einträge je Spalte und schreibt dazu, woran man sie im Bild erkennt."
+     }
+    ]
+   },
+   {
+    "phase": "Schnell, langsam, warum?",
+    "min": 10,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Fragt: „Welche Veränderung ging wohl schnell, welche langsam?“\nFragt weiter: „Warum ist das so? Zeigt das Foto den Grund?“\nZeigt die Fragewege auf der Karte und erklärt, dass jeder nur manches weiß.",
+    "kinder": "Wählen eine Veränderung und schreiben: „Ich sehe … Ich vermute …“.\nBesprechen zu zweit, warum das Foto den Grund nicht zeigt.\nSchreiben eine Frage auf und wählen, wen sie fragen könnten, zum Beispiel ältere Nachbarn, Gemeindearchiv, Ortschronik.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Fragewege"
+     }
+    ],
+    "kommentar": "Die Kinder merken, dass ein Bildpaar Veränderungen zeigt, aber nicht erklärt. Erst daraus entsteht eine historische Frage.",
+    "auftrag": [
+     "10 Minuten",
+     "Schreibt eine Vermutung und eine Frage auf.",
+     "Allein, dann zu zweit",
+     "Satzanfänge auf dem Bogen, Fragewege-Karte",
+     "Fertig, wenn eine Frage mit Ansprechperson notiert ist.",
+     "Partnerkind liest die Frage und sagt, ob sie klar ist.",
+     "Spurenbogen Seite 2"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Wählt eine Vermutung aus den Beispielen der Karte und schreibt dazu eine Frage."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Nennt zwei Fragewege und sagt, was der eine wissen kann und der andere nicht."
+     }
+    ]
+   },
+   {
+    "phase": "Ausstellung der Bildpaare",
+    "min": 8,
+    "soz": [
+     "ga"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Galeriegang"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Legt mit den Gruppen Fotokopie, Tablet und Spurenbogen aus und klebt die Standpunkte auf den Ortsplan.\nLässt die Gruppen im Uhrzeigersinn gehen, je 2 Minuten: „Findet einen Eintrag, den ihr auch bei euch hättet.“",
+    "kinder": "Stellen aus, markieren den Standpunkt auf dem Plan.\nGehen drei Stationen weiter, vergleichen die Listen und legen bei einer Frage einen Zettel hin.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 einfacher Ortsplan mit dem Platz, groß, 6 Klebepunkte"
+     },
+     {
+      "typ": "frei",
+      "name": "Fotokopien und Tablets"
+     },
+     {
+      "typ": "frei",
+      "name": "Klebezettel"
+     }
+    ],
+    "kommentar": "Weil zwei Gruppen dasselbe Foto hatten, werden Unterschiede in den Listen sichtbar und zum Anlass, noch einmal hinzuschauen."
+   },
+   {
+    "phase": "Reflexion: Was wissen wir jetzt?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Exit-Ticket"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Zeigt das Tafelbild vom Anfang: „Was steht jetzt bei ‚Das sehe ich‘, was bei ‚Das vermute ich‘?“\nFragt: „Was kann ein Foto nicht erzählen?“\nLässt jedes Kind eine Frage auf einen Zettel schreiben und sammelt sie in der Fragenbox für Gespräche mit älteren Menschen.",
+    "kinder": "Ordnen Aussagen aus der Ausstellung den Spalten zu.\nSagen: „Warum der Baum weg ist, sieht man nicht.“\nSchreiben eine Frage auf den Zettel und legen ihn in die Box.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Fragenbox, 24 Zettel"
+     }
+    ],
+    "kommentar": "Der Rückbezug auf die zwei Spalten prüft, ob die Trennung von Sehen und Vermuten trägt. Die Fragenbox hält die Arbeit für später offen."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Blick in die Zukunft",
+   "min": 8,
+   "soz": [
+    "ea"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Schreiben"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "Sagt: „Stell dir ein Foto von genau diesem Standpunkt in 50 Jahren vor. Was wird geblieben sein, was weg? Begründe mit etwas, das du heute gesehen hast.“",
+   "kinder": "Zeichnen oder schreiben zwei Vermutungen und begründen sie, zum Beispiel „Die Kirche bleibt, sie steht schon auf dem alten Foto“.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Rückseite des Spurenbogens"
+    }
+   ],
+   "kommentar": "Lohnt sich für schnelle Gruppen nach dem Vergleich. Die Kinder wenden an, was sie über Bleiben und Verschwinden beobachtet haben."
+  },
+  "vorher": [
+   {
+    "t": "Drei alte Fotos von einem Platz in Sichtweite der Schule besorgen (Gemeindearchiv, Ortschronik, Heimatverein, Familien) und klären, ob sie im Unterricht kopiert werden dürfen",
+    "tage": 28
+   },
+   {
+    "t": "Die drei Standpunkte selbst ablaufen: Jeder muss gefahrlos, abseits der Fahrbahn und in höchstens 5 Minuten erreichbar sein",
+    "tage": 7
+   },
+   {
+    "t": "Zweite Begleitperson und Genehmigung für den Lerngang einholen, Eltern informieren",
+    "tage": 7
+   },
+   {
+    "t": "6 Fotokopien auf A4 drucken, Tablets laden, Ortsplan vorbereiten",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Unser Ort früher und heute\n\nWas ist geblieben? Was ist neu? Was ist weg?\n\nLinke Spalte: Das sehe ich\nRechte Spalte: Das vermute ich"
+   },
+   {
+    "id": "k2",
+    "name": "Rollenkarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Fotohalter: hält das alte Foto hoch",
+      "r": "",
+      "bild": "zeichen:schauen"
+     },
+     {
+      "v": "Standpunktsucher: geht Schritt für Schritt",
+      "r": "",
+      "bild": "zeichen:bewegen"
+     },
+     {
+      "v": "Kamera: fotografiert ohne Personen",
+      "r": "",
+      "bild": "zeichen:lupe"
+     },
+     {
+      "v": "Protokoll: kreist ein und schreibt",
+      "r": "",
+      "bild": "zeichen:schreiben"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Fragewege",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Ältere Nachbarn oder Großeltern: Was haben sie selbst gesehen?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ortschronik oder Heimatverein: Was wurde aufgeschrieben?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Gemeindearchiv: Gibt es Pläne, Briefe oder weitere Fotos?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Beispiele für Vermutungen: Der Baum wurde für einen Weg gefällt. Das Haus wurde neu gestrichen.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   }
+  ],
+  "sachanalyse": "Wandel an einem Ort\n– Mit Bildpaaren vom selben Ort lässt sich fragen, was blieb, was anders wurde und wie rasch das geschah [[krautter16 122]]\n– Wandel und Kontinuität sind zwei Seiten derselben Vorstellung von Geschichte [[prsu13 58]]\n– Wer zwei Zeitpunkte vergleicht, fragt anschließend nach den Ursachen [[prsu13 59]]\n– Spuren in der Umgebung sind etwa Denkmäler, Gebäude, Karten und Museen [[lpslsa26 29]]\n– Die Geschichte des eigenen Wohnorts eignet sich für selbst gestellte Fragen und für das Zurückverfolgen einer Entwicklung [[lpslsa26 29]]\nQuellen und ihre Grenzen\n– Fotos aus der Zeit selbst gehören zu den Quellen, ein heute gemachtes Buch oder ein Film über damals zu den Darstellungen [[prsu13 59]]\n– Eine Quelle wird zuerst aus der Zeit heraus gelesen, in der sie entstand [[prsu13 60]]\nWas Kinder mitbringen\n– Viele meinen, eine Quelle zeige unmittelbar, wie es damals war [[kuebler18 243]]\n– Abstände in der Zeit sind für Kinder schwer einzuschätzen [[kuebler18 242]]\n– Geschichten aus der näheren Umgebung helfen beim Verstehen [[kuebler18 245]]",
+  "lernvoraussetzungen": "Die Kinder kennen den Platz vom Sehen, können sich im Straßenraum an vereinbarte Regeln halten und in Gruppen mit Rollen arbeiten. Ein Tablet zum Fotografieren haben sie schon bedient.",
+  "lv": {
+   "vw": [
+    {
+     "t": "sich bei einem Unterrichtsgang an Verkehrsregeln halten",
+     "kb": "selbst",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "Bilder genau betrachten und Einzelheiten benennen",
+     "kb": "methode",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "den Unterschied zwischen Sehen und Denken an Beispielen erfahren haben",
+     "kb": "sach",
+     "tz": [
+      3,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Ein altes Foto zeigt genau, wie es früher überall war.",
+     "b": [
+      "kuebler18",
+      "243"
+     ]
+    },
+    {
+     "t": "Was auf dem Foto fehlt, gab es früher nicht."
+    },
+    {
+     "t": "Alles Alte ist schon sehr lange her.",
+     "b": [
+      "kuebler18",
+      "242"
+     ]
+    }
+   ],
+   "kons": [
+    {
+     "t": "Vorher eingekreiste Zeichen und Satzanfänge für unsichere Gruppen",
+     "art": "diff"
+    },
+    {
+     "t": "Begründen der Zeichenwahl und zwei Fragewege für sichere Gruppen",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter „geblieben“, „neu“, „weg“, „Ursache“ an die Tafel",
+     "art": "sprache"
+    },
+    {
+     "t": "Für Regen einen Ersatztag für den Lerngang festlegen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "material": "Je Gruppe (6): 1 Fotokopie eines alten Fotos (A4), 1 Tablet oder Kamera, 1 Lupe, 1 Klemmbrett, grüner und roter Stift\nJe Kind: Spurenbogen\nFür alle: Vorführfoto groß, Ortsplan des Platzes, 6 Klebepunkte, Kreide oder Hütchen, Fragenbox, Zettel, Klebezettel",
+  "notizen": "Plan B\n– Keine alten Ortsfotos: Fotos vom Schulhaus oder Schulhof aus der Schulchronik nehmen.\n– Regen: Einstieg und Spurensuche jetzt, Lerngang an einem anderen Tag.\n– Keine Tablets: Die Lehrkraft fotografiert für jede Gruppe und druckt später.\nErwartete Ergebnisse\n– Hängen von den Fotos ab. Jede Spalte hat mindestens einen Eintrag, „weg“ kann auch „nichts gefunden“ heißen, wenn die Gruppe das begründet.\nSicherheit\n– Gehweg nicht verlassen, Fahrbahn nur gemeinsam mit Erwachsenen queren. Beim Rückwärtsgehen mit dem Foto hält ein Kind die Schulter fest und schaut.\n– Keine Personen und Autokennzeichen fotografieren.",
+  "dida": {
+   "exemplar": "Ein Platz in Sichtweite der Schule steht für jeden Ort, an dem sich Geschichte ablesen lässt. Die Arbeit mit zwei Bildern vom selben Standpunkt lässt sich auf Straßen, Gebäude und später auf Karten verschiedener Jahre übertragen.",
+   "gegenwart": "Die Kinder gehen an diesem Platz vielleicht täglich vorbei und halten ihn für immer gleich. Der Vergleich macht aus dem vertrauten Ort eine Frage: Stand das schon immer so?",
+   "zukunft": "Sehen und Vermuten zu trennen ist die Grundlage für jeden späteren Umgang mit Quellen. Aus den gesammelten Fragen lässt sich ein Gespräch mit älteren Menschen oder ein Besuch im Archiv entwickeln.",
+   "struktur": "Ein Vergleich ist nur gültig, wenn Ort und Blickrichtung gleich sind. Erst dann bedeutet ein Unterschied im Bild eine Veränderung am Ort. Die Ursache bleibt außerhalb des Bildes und braucht eine zweite Quelle.",
+   "zugang": "Die Suche nach dem Standpunkt ist eine körperliche Knobelaufgabe mit sofortiger Rückmeldung: Die Zeichen passen oder sie passen nicht. Das gibt auch Kindern, die wenig lesen, einen starken Einstieg.",
+   "reduktion": "Ausgewählt ist ein Zeitvergleich mit zwei Punkten. Jahreszahlen, Epochen und die Ortsgeschichte im Ganzen bleiben weg. Dass ein Foto nur einen Ausschnitt und einen Augenblick zeigt, wird nicht als Theorie behandelt, sondern an dem erlebt, was man nicht sieht.",
+   "methodik": "Die Zeichen werden drinnen gewählt und draußen erprobt, damit der Lerngang nicht zum Spaziergang wird. Zwei Gruppen je Foto erlauben eine Kontrolle ohne Lehrerurteil. Verglichen wird erst am Platz im Klassenraum, weil dort Ruhe zum genauen Hinsehen ist. Die neuen Bilder bleiben auf den Tablets, so entfällt das Drucken.",
+   "diff": "Alle suchen den Standpunkt und füllen den Spurenbogen. Basis arbeitet mit vorher eingekreisten Zeichen, Grün und Rot auf der Kopie und Satzanfängen. Erweitert wählt die Zeichen selbst, begründet jeden Eintrag und vergleicht zwei Fragewege. Die Lehrkraft entscheidet bei der Spurensuche, wer die Zeichen gemeinsam einkreist.",
+   "schwierig": "Eine Gruppe stellt sich nah an das Haus und nicht an den Standpunkt: auf die Abstände zwischen zwei Dingen hinweisen. Vermutungen werden als Tatsache notiert: fragen, wo man das im Foto sieht. Auf dem Weg wird gerannt: Gruppe bei der Begleitperson lassen, bis die Regel wiederholt ist.",
+   "bildung": "Bildungsinhalt ist die Erfahrung, dass die eigene Umgebung geworden ist und sich weiter ändert. Die Kinder erleben, dass sie selbst Fragen an diese Geschichte stellen und Belege dafür sammeln können.",
+   "lernaufgabe": "„Stellt euch genau dorthin, wo der Fotograf stand. Was ist geblieben, was ist neu, was ist weg, und wen könntet ihr nach dem Warum fragen?“ Die Aufgabe beginnt mit dem Körper und endet bei einer offenen Frage, die nur das eigene Weiterforschen klärt.",
+   "momente": "Beim Standpunktsuchen: Nutzt die Gruppe zwei Zeichen zum Anpeilen? Beim Eintragen: Kann ein Kind den Finger auf die Stelle legen? In der Reflexion: Stellt es eine Frage, die ein Foto nicht beantwortet?"
+  },
+  "ziele": [
+   "Der Schüler kann vor Ort mit dem alten Foto in der Gruppe möglichst genau den Standpunkt, von dem das Foto aufgenommen wurde, aufsuchen.",
+   "Der Schüler kann am Bildpaar aus altem und neuem Foto mit mindestens je einem Beispiel Gebliebenes, Neues und Verschwundenes benennen.",
+   "Der Schüler kann auf dem Spurenbogen klar getrennt Beobachtungen und Vermutungen zu einer Veränderung unterscheiden.",
+   "Der Schüler kann zu einer eigenen Vermutung gezielt eine Frage und eine Person oder Stelle zum Nachprüfen nennen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Spurenbogen",
+   "s": {
+    "titel": "Spurenbogen: Dorthin, wo der Fotograf stand",
+    "groesse": 13,
+    "lin": "4",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Unsere Gruppe",
+       "Unser Foto zeigt",
+       "Zwei feste Zeichen"
+      ],
+      [
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 2,
+     "sp": 3,
+     "kopf": true,
+     "zh": 18,
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "align": "links"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Stellt euch so, dass die zwei Zeichen wieder wie auf dem alten Foto liegen. Zeichnet euren Standpunkt: Wo sind die zwei Zeichen, wo steht ihr?",
+     "loesung": "Skizze mit Standpunkt (x) und den zwei Zeichen, je nach Ort verschieden.",
+     "niveau": 0,
+     "z": 7,
+     "lin": "0"
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "geblieben",
+       "neu",
+       "weg"
+      ],
+      [
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 4,
+     "sp": 3,
+     "kopf": true,
+     "zh": 22,
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "gruen",
+     "align": "links"
+    },
+    {
+     "typ": "umbruch"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "★ Wähle eine Veränderung. Ich sehe …  Ich vermute …",
+     "loesung": "Beispiel: Ich sehe, dass dort heute ein Parkplatz ist. Ich vermute, dass man mehr Platz für Autos brauchte.",
+     "niveau": 0,
+     "z": 5,
+     "lin": "4"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Meine Frage, die das Foto nicht beantwortet:",
+     "loesung": "Beispiel: Wann wurde der Parkplatz gebaut?",
+     "niveau": 0,
+     "z": 3,
+     "lin": "4"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Diese Person oder Stelle könnte es wissen:",
+     "loesung": "Beispiel: Eine ältere Nachbarin, die Ortschronik oder das Gemeindearchiv.",
+     "niveau": 0,
+     "z": 2,
+     "lin": "4"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "★★ Nenne einen zweiten Weg. Was kann er wissen, was der erste nicht weiß?",
+     "loesung": "Beispiel: In der Chronik steht das Baujahr. Die Nachbarin weiß, wie es sich dort anfühlte.",
+     "niveau": 0,
+     "z": 4,
+     "lin": "4"
+    }
+   ]
+  }
+ ]
+}

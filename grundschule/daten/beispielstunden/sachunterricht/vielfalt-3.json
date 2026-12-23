@@ -1,0 +1,493 @@
+{
+ "thema": "sachunterricht/vielfalt",
+ "titel": "Merhaba, Dzień dobry, Hallo: Unsere Tür grüßt auf viele Arten",
+ "kurz": "Die Kinder hören und sprechen fünf Grüße, fragen einander, wie sie begrüßt werden möchten, und gestalten eine Begrüßungstür.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Verschiedene Sprachen und Zeichen des Grüßens wahrnehmen und im respektvollen Umgang miteinander anwenden",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th26-s-27",
+    "t": "die Vielfalt kultureller Traditionen, Werte und Weltanschauungen wahrnehmen,"
+   }
+  },
+  "kinderziel": "Heute lerne ich neue Grüße kennen und frage andere, wie sie begrüßt werden möchten.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "im Klatschrhythmus",
+     "mass": "mutig",
+     "inhalt": "mehrere Grüße aus verschiedenen Sprachen",
+     "op": "nachsprechen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit zwei Grüßen, immer im Chor",
+     "erw": "mit allen fünf Grüßen und einer Zuordnung zu einer Sprache"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "im Doppelkreis",
+     "mass": "höflich",
+     "inhalt": "das Gegenüber nach dem gewünschten Gruß",
+     "op": "fragen"
+    },
+    "th": [
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit der Frage zum Nachsprechen und den Zeichenkarten",
+     "erw": "mit der Frage in eigenen Worten und drei Gesten zur Wahl"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "auf der eigenen Karte",
+     "mass": "deutlich",
+     "inhalt": "den eigenen Wunschgruß",
+     "op": "zeichnen"
+    },
+    "th": [
+     "selbst",
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "durch Ausmalen oder Umranden einer Zeichenvorlage",
+     "erw": "mit einem eigenen Zeichen und dem Namen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "im Schlusskreis",
+     "mass": "an einem Beispiel",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "dass Menschen verschieden grüßen und jedes Kind sagen darf, ob es berührt werden möchte"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf zwei Zeichen mit „Beide sind ein Gruß“",
+     "erw": "mit dem Zusammenhang zwischen Wunsch des anderen und Respekt"
+    }
+   }
+  ],
+  "sachanalyse": "Verschieden und gleich viel wert\n– Menschen unterscheiden sich unter anderem in Sprache, Herkunft, Religion und Familienform [[lpslsa26 28]]\n– Kinder wachsen heute in einer vielfältigen Gesellschaft auf [[lpslsa26 28]]\n– Respekt, Wertschätzung und Minderheitenschutz gehören zum demokratischen Zusammenleben [[lpslsa26 28]]\n– Die Würde jedes Menschen ist unantastbar [[gg13]]\n– Vor dem Gesetz sind alle Menschen gleich [[gg3]]\nWie Kinder Unterschiede erleben\n– Unterschiede nehmen Grundschulkinder eher über konkrete Menschen und Erfahrungen wahr als über Begriffe [[helbling18 301]]\n– Angehörigen anderer Religionen gegenüber sind Kinder meist aufgeschlossen [[helbling18 302]]\n– Religion wird manchmal mit Sprache oder Nationalität verwechselt [[helbling18 302]]\nDazugehören\n– Vorurteile sind vorschnelle, feste Urteile über Menschen, weil sie zu einer Gruppe gehören [[hlvor]]\n– Inklusion heißt, dass alle dazugehören können [[hlink]]",
+  "lernvoraussetzungen": "Die Kinder kennen „Hallo“ und „Guten Morgen“ und haben eigene Begrüßungsrituale zu Hause. Sie klatschen im gemeinsamen Takt und warten im Kreis. Lesen und Schreiben sind nicht nötig.",
+  "lv": {
+   "vw": [
+    {
+     "t": "ein Wort nachsprechen und im Takt klatschen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "eine kurze Frage an ein anderes Kind richten",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "ein einfaches Zeichen malen",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Ein Wort, das ich nicht kenne, klingt lustig."
+    },
+    {
+     "t": "Wer anders grüßt, kann kein Deutsch.",
+     "b": [
+      "helbling18",
+      "302"
+     ]
+    },
+    {
+     "t": "Jede Umarmung ist nett gemeint und darum immer erlaubt."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Basis grüßt mit einem Zeichen, Erweitert merkt sich drei Grüße und ordnet sie zu",
+     "art": "diff"
+    },
+    {
+     "t": "Kein Kind muss eine Sprache vertreten; Aussprachehilfe nur, wenn es selbst mag",
+     "art": "diff"
+    },
+    {
+     "t": "Grüße vorher üben und langsam, deutlich vorsprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Doppelkreis vorher in der Halle oder mit Klebebandpunkten markieren",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "phasen": [
+   {
+    "phase": "Einstieg: Der stumme Morgen",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vormachen",
+     "Stummer Impuls"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Kommt herein, sagt nichts und begrüßt drei Kinder nur mit Zeichen: winken, nicken, lächeln.\nFragt: „Was habe ich gemacht? Woher wusstet ihr das?“\nZeigt eine leere Tür auf Papier: „Unsere Tür soll alle so grüßen, wie sie es mögen.“",
+    "kinder": "Beobachten und raten: „Sie haben Hallo gesagt, ohne Worte.“\nMachen die Zeichen nach.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Plakatpapier als „Tür“, Kreppband"
+     }
+    ],
+    "kommentar": "Grüßen ohne Worte zeigt sofort, dass ein Gruß mehr ist als ein bestimmtes Wort. Die leere Tür gibt der Stunde ein Ziel."
+   },
+   {
+    "phase": "Fünf Grüße im Takt",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Singen und Musizieren",
+     "Vormachen"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt nacheinander die Grußkarten in die Mitte und spricht jeden Gruß zweimal vor: Hallo, Merhaba, Dzień dobry, Marhaba, Buongiorno.\nFragt: „Wer hat das schon einmal gehört? Zeigt es mit dem Daumen.“\nLädt ein: „Wer mag, sagt uns einen Gruß, den er von zu Hause kennt.“ Nimmt auch Dialekt auf.\nKlatscht vor: klatsch, klatsch, Gruß. Die Klasse spricht im Takt.",
+    "kinder": "Hören zu und zeigen, was sie kennen.\nNennen eigene Grüße, zum Beispiel „Tschüssi“, „Tach“, „Salam“, wenn sie mögen.\nSprechen jeden Gruß im Takt nach. Ein Kind, das einen Gruß kennt, darf ihn vormachen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Grußkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Aussprache und Sprachen"
+     }
+    ],
+    "kommentar": "Rhythmus und Chor nehmen die Scheu vor fremden Lauten. Niemand wird als Vertreter einer Sprache ausgewählt, die Beiträge sind freiwillig."
+   },
+   {
+    "phase": "Wie möchtest du begrüßt werden?",
+    "min": 11,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kugellager"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Stellt zwei Kreise gegenüber auf, innen und außen.\nZeigt die Zeichenkarten: Winken, Nicken, Lächeln, Faust an Faust, ohne Anfassen. Macht alle vor.\nMacht mit einem Kind vor: „Wie möchtest du begrüßt werden?“ Das Kind zeigt auf eine Karte, dann grüßt man so und sagt dazu einen der Grüße.\nGibt ein Zeichen zum Wechseln; der Außenkreis rückt einen Platz weiter. Macht vier Runden.",
+    "kinder": "Fragen das Gegenüber und warten auf die Antwort.\nGrüßen in der gewünschten Art und sagen ein Grußwort.\nSagen auch Nein: „Lieber ohne Anfassen.“\nRücken beim Zeichen weiter.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Zeichenkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "Klebebandpunkte für die Kreise, Klangstab"
+     }
+    ],
+    "kommentar": "Vier Partner in kurzer Zeit geben viele echte Versuche. Die Frage übt Respekt, weil die Antwort gilt, auch wenn man selbst etwas anderes mag.",
+    "auftrag": [
+     "11 Minuten",
+     "Frage, wie dein Gegenüber begrüßt werden möchte, und grüße so.",
+     "Im Doppelkreis, immer zu zweit",
+     "Zeichenkarten in der Mitte",
+     "Fertig, wenn du vier Kinder begrüßt hast.",
+     "Zeichen mit dem Daumen, ob es sich gut angefühlt hat",
+     "Grüßen im Kugellager"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Spricht die Frage mit der Lehrkraft oder dem Nachbarn nach und zeigt auf eine der fünf Karten."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Fragt selbstständig, bietet drei Gesten zur Wahl an und verwendet jedes Mal ein anderes Grußwort."
+     }
+    ]
+   },
+   {
+    "phase": "Mein Zeichen für die Tür",
+    "min": 10,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Gibt jedem Kind eine leere Karte: „Male, wie du morgen begrüßt werden möchtest.“\nZeigt drei Beispiele: Hand, lachendes Gesicht, zwei Figuren mit Abstand.\nSchreibt auf Wunsch den Namen an den Rand.",
+    "kinder": "Malen ihr Zeichen und setzen den Namen oder ein Namenszeichen dazu.\nWer fertig ist, malt ein zweites Zeichen für einen Tag, an dem man keine Lust auf Nähe hat.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Malkarten für die Tür"
+     },
+     {
+      "typ": "frei",
+      "name": "Buntstifte, Scheren sind nicht nötig"
+     }
+    ],
+    "kommentar": "Jedes Kind entscheidet in Ruhe für sich. Das Bild ersetzt Schrift und macht den Wunsch für andere sichtbar.",
+    "auftrag": [
+     "10 Minuten",
+     "Male dein Zeichen für die Begrüßungstür.",
+     "Jedes Kind für sich",
+     "Die Zeichenkarten als Vorbild",
+     "Fertig, wenn man dein Zeichen erkennen kann.",
+     "Zeig es deinem Nachbarkind",
+     "Malkarte"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Malt eine vorgezeichnete Hand oder ein Gesicht aus und umrandet sie."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Erfindet ein eigenes Zeichen und erklärt dem Nachbarkind, was es bedeutet."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Unsere Tür grüßt",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Präsentation"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Befestigt die Zeichenkarten in der Mitte der Papiertür, rundherum die gemalten Karten der Kinder.\nZeigt auf zwei Zeichen: „Welches ist der richtige Gruß?“\nFragt: „Was mache ich, wenn jemand nicht berührt werden will?“\nErklärt den Türdienst: „Morgen steht ein Kind an der Tür. Du zeigst auf ein Zeichen und wirst so begrüßt.“\nVerabschiedet mit einem Gruß aus der Stunde.",
+    "kinder": "Antworten: „Beide sind richtig, es kommt darauf an, was der andere mag.“\nSagen: „Dann winke ich nur.“\nProbieren an der Tür den Gruß ihrer Wahl.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Papiertür, Kreppband, gemalte Karten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Zeichenkarten"
+     }
+    ],
+    "kommentar": "Die Tür wird am nächsten Morgen benutzt und hält so die Stunde in Gebrauch. Die Frage nach dem richtigen Gruß führt zum Kern."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Wer bin ich beim Grüßen?",
+   "min": 5,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Sitzkreis",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    2,
+    4
+   ],
+   "lehrer": "Nennt nacheinander drei Situationen, „Oma am Bahnhof“, „ein neues Kind in der Klasse“, „ein Freund, der traurig ist“: „Welchen Gruß würdest du anbieten? Und wie fragst du?“",
+   "kinder": "Spielen zu zweit die Begrüßung vor und fragen zuerst.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "die drei Situationen aus dem Lehrerimpuls"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn das Malen schnell geht. Die Kinder merken, dass der passende Gruß von Person und Lage abhängt und dass Fragen immer geht. Für das Ziel ist sie nicht nötig."
+  },
+  "vorher": [
+   {
+    "t": "Die fünf Grüße aussprechen üben, mit Eltern oder Kolleginnen prüfen und Kinder der Klasse nur nach Absprache mit den Eltern um Sprachbeiträge bitten",
+    "tage": 7
+   },
+   {
+    "t": "Plakatpapier als Tür anbringen, Karten drucken und schneiden",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Grußkarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Hallo",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 80' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='60' cy='40' r='16'/><path d='M60 6v10M60 64v10M26 40h10M84 40h10M36 16l7 7M77 57l7 7M84 16l-7 7M43 57l-7 7'/></svg>"
+     },
+     {
+      "v": "Merhaba",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 80' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M60 8l9 22 24 2-18 16 6 24-21-13-21 13 6-24-18-16 24-2z'/></svg>"
+     },
+     {
+      "v": "Dzień dobry",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 80' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='60' cy='40' r='9'/><circle cx='60' cy='18' r='13'/><circle cx='82' cy='40' r='13'/><circle cx='60' cy='62' r='13'/><circle cx='38' cy='40' r='13'/></svg>"
+     },
+     {
+      "v": "Marhaba",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 80' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M22 40l38-30 38 30M32 34v36h56V34M52 70V50h16v20'/></svg>"
+     },
+     {
+      "v": "Buongiorno",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 80' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M10 30q12-14 25 0t25 0 25 0 25 0M10 56q12-14 25 0t25 0 25 0 25 0'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Zeichenkarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Winken",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 80' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M40 74L28 50c-4-8 6-12 10-4l6 8V16c0-8 10-8 10 0v22-28c0-8 10-8 10 0v28-22c0-8 10-8 10 0v22-14c0-8 10-8 10 0v28c0 14-8 22-12 22z'/><path d='M100 14q10 10 0 22M110 8q14 18 0 36M20 14q-10 10 0 22'/></svg>"
+     },
+     {
+      "v": "Nicken",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 80' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='54' cy='40' r='28'/><path d='M44 34h2M62 34h2M46 52q8 6 16 0'/><path d='M100 16v48M92 24l8-10 8 10M92 56l8 10 8-10'/></svg>"
+     },
+     {
+      "v": "Lächeln",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 80' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='60' cy='40' r='34'/><path d='M48 30h2M70 30h2M42 48q18 22 36 0z'/></svg>"
+     },
+     {
+      "v": "Faust an Faust",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 80' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M10 28h30q8 0 8 8v16q0 8-8 8H10M110 28H80q-8 0-8 8v16q0 8 8 8h30'/><path d='M60 14v10M50 18l5 8M70 18l-5 8'/></svg>"
+     },
+     {
+      "v": "Ohne Anfassen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 80' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='30' cy='22' r='12'/><path d='M14 72q0-30 16-30t16 30'/><circle cx='90' cy='22' r='12'/><path d='M74 72q0-30 16-30t16 30'/><path d='M60 14v54' stroke-dasharray='6 8'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Malkarten für die Tür",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "So begrüße mich:",
+      "r": "",
+      "bild": "malen",
+      "n": 24
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Aussprache und Sprachen",
+    "art": "text",
+    "text": "Hallo: Deutsch\nMerhaba (MER-ha-ba): Türkisch\nDzień dobry (dschenj DOB-ry): Polnisch, „guten Tag“\nMarhaba (MAR-ha-ba): Arabisch\nBuongiorno (buon-DSCHOR-no): Italienisch, „guten Tag“\n\nLangsam vorsprechen. Wer die Sprache kennt, darf verbessern."
+   }
+  ],
+  "material": "1 großes Plakatpapier als Tür, Kreppband, Buntstifte, 1 Klangstab, Klebebandpunkte",
+  "notizen": "Plan B\n– Kein Platz für den Doppelkreis: zu zweit an den Tischen, Partner wechseln durch Weiterrücken.\n– Niemand trägt einen eigenen Gruß bei: die Lehrkraft nennt einen Dialektgruß aus der Region.\nErwartetes Ergebnis\n– Jedes Kind hat vier Kinder begrüßt und ein eigenes Zeichen auf einer Karte.\nSicherheit\n– Kein Kind wird zu einer Berührung gedrängt. Auch die Lehrkraft fragt vorher.\nOrganisation\n– Türdienst wechselt täglich, ein Name an der Tür zeigt ihn.\n– Fehlt morgen die Zeit, grüßt der Türdienst nur die ersten sechs Kinder, am Folgetag die nächsten.",
+  "dida": {
+   "exemplar": "Am Grüßen lässt sich zeigen, wie Menschen dasselbe Anliegen auf verschiedene Weise ausdrücken. Die Einsicht, dass ein anderer Weg nicht falscher ist und dass man nachfragt, trägt auch bei Essen, Festen oder Kleidung. Sie ist am Gruß täglich überprüfbar.",
+   "gegenwart": "Jedes Kind wird morgens begrüßt, manche mit Umarmung, manche mit Handschlag, manche ungern mit Berührung. In vielen Klassen sind zu Hause mehrere Sprachen oder Dialekte zu hören. Dass man fragen darf und Nein sagen darf, erleben Erstklässler oft noch nicht selbstverständlich.",
+   "zukunft": "Wer früh erfährt, dass Sprachen und Gewohnheiten verschieden und gleich viel wert sind, hat eine Grundlage für die spätere Auseinandersetzung mit Vorurteilen und mit Religionen. Die Frage nach dem eigenen Wunsch bereitet Regeln zum Umgang mit Grenzen vor.",
+   "struktur": "Ein Gruß besteht aus Absicht, Wort oder Zeichen und der Reaktion des Gegenübers. Wort und Zeichen wechseln je nach Sprache, Familie und Situation, die Absicht bleibt. Ob ein Gruß freundlich ankommt, entscheidet die Person, die ihn empfängt.",
+   "zugang": "Der stumme Morgen überrascht und wirft die Frage auf, was ohne Worte verstanden wird. Der Klatschrhythmus macht fremde Laute körperlich leicht. Die Tür, an der morgen wirklich gegrüßt wird, gibt dem Lernen einen Zweck, den Sechsjährige verstehen.",
+   "bildung": "Die Kinder erfahren, dass ihre gewohnte Art zu grüßen nur eine von vielen ist und dass andere ihre ebenso selbstverständlich finden. Sie erleben sich als jemand, dessen Wunsch zählt und der den Wunsch anderer berücksichtigen kann.",
+   "reduktion": "Gewählt sind fünf Grußwörter und fünf Zeichen. Länder, Religionen und Bräuche bleiben weg, weil Sechsjährige Sprache leicht mit Land oder Religion verwechseln. Dass Grüße je nach Tageszeit oder Höflichkeit wechseln, wird nicht behandelt. Die Sprachen werden nur benannt, nicht erklärt.",
+   "lernaufgabe": "„Finde heraus, wie jedes Kind begrüßt werden möchte, und grüße so. Zeige unserer Tür, wie man dich begrüßen soll.“ Die Aufgabe verlangt zu fragen statt anzunehmen und eine eigene Entscheidung zu treffen. Was man selbst gewählt hat, probiert man am nächsten Tag an der Tür aus.",
+   "methodik": "Zuerst hören und gemeinsam sprechen, dann erst einander begrüßen: Ohne den Chor würden viele Kinder die neuen Wörter nicht wagen. Der Doppelkreis statt eines Gesprächs im Kreis, weil dort jedes Kind handelt und nicht nur zwei reden. Gemalt wird nach dem Ausprobieren, damit die Wahl auf Erfahrung beruht.",
+   "diff": "Alle sprechen, begrüßen und malen. Basis spricht im Chor, nutzt die Karten zum Zeigen und malt eine Vorlage aus. Erweitert fragt frei, bietet Gesten an und erklärt ein eigenes Zeichen. Die Lehrkraft entscheidet im Doppelkreis: Wer ohne Vorsagen fragt, bekommt den Auftrag, die Gesten zur Wahl zu stellen.",
+   "schwierig": "Gelächter über einen fremden Klang: den Gruß ruhig gemeinsam wiederholen und sagen, dass er für jemanden ganz normal klingt. Ein Kind will niemanden begrüßen: die Rolle des Zeigers an der Zeichenkarte anbieten. Eine Berührung gegen den Wunsch: sofort stoppen und die Frage erneut stellen.",
+   "momente": "Beim Takt: Traut sich das Kind mitzusprechen? Im Doppelkreis: Wartet es die Antwort ab, bevor es grüßt? Beim Malen: Wählt es wirklich, was es mag, oder kopiert es den Nachbarn? Bei der Schlussfrage zeigt sich, ob „richtig“ für ihn vom Gegenüber abhängt."
+  },
+  "ziele": [
+   "Der Schüler kann im Klatschrhythmus mutig mehrere Grüße aus verschiedenen Sprachen nachsprechen.",
+   "Der Schüler kann im Doppelkreis höflich das Gegenüber nach dem gewünschten Gruß fragen.",
+   "Der Schüler kann auf der eigenen Karte deutlich den eigenen Wunschgruß zeichnen.",
+   "Der Schüler kann im Schlusskreis an einem Beispiel erklären, dass Menschen verschieden grüßen und jedes Kind sagen darf, ob es berührt werden möchte."
+  ]
+ },
+ "blaetter": []
+}

@@ -1,0 +1,493 @@
+{
+ "thema": "deutsch/schreibprozess",
+ "titel": "Bau meinen Turm nach! Wann versteht man meinen Bauplan?",
+ "kurz": "Die Kinder zeichnen ihren Turm als Bauplan, lassen ein Partnerkind danach bauen und verbessern, was noch fehlt.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "quellenThemen": [
+  "deutsch/beschreiben"
+ ],
+ "plan": {
+  "grobziel": "Eine Zeichnung für ein anderes Kind verständlich gestalten und nach der Probe verbessern",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Schreiben",
+   "quelle": {
+    "id": "th26-d-10",
+    "t": "auf Verständlichkeit prüfen"
+   }
+  },
+  "grobziel2": "Mit anderen über die Wirkung des eigenen Plans sprechen",
+  "grobMeta2": {
+   "th": [
+    "sozial",
+    "selbst"
+   ],
+   "kb": "Sprechen",
+   "quelle": {
+    "id": "th26-d-10",
+    "t": "über ihre Texte und deren Wirkung sprechen"
+   }
+  },
+  "kinderziel": "Heute zeichne ich einen Plan, nach dem ein anderes Kind meinen Turm bauen kann.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Buntstiften",
+     "mass": "farbrichtig und in der richtigen Reihenfolge",
+     "inhalt": "den eigenen Turm als Bauplan",
+     "op": "zeichnen"
+    },
+    "th": [
+     "methode",
+     "sach"
+    ],
+    "ab": "II",
+    "kb": "Schreiben",
+    "diff": {
+     "an": true,
+     "basis": "mit drei Steinen in drei Farben",
+     "erw": "mit acht Steinen auch nebeneinander und mit Zahlen für die Baureihenfolge"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Vergleichen von Turm und Nachbau",
+     "mass": "genau mit dem Finger und in Worten",
+     "inhalt": "die Stelle, an der sich beide unterscheiden,",
+     "op": "zeigen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Zeigen und einem Wort wie „oben“ oder „blau“",
+     "erw": "mit einem Satz, was im Plan gefehlt hat"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach der Probe",
+     "mass": "gezielt",
+     "inhalt": "den Plan an der falschen Stelle",
+     "op": "ergänzen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "kb": "Schreiben",
+    "diff": {
+     "an": true,
+     "basis": "durch Übermalen einer falschen Farbe",
+     "erw": "mit einem zusätzlichen Zeichen, das die Verwechslung verhindert"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Partnerarbeit",
+     "mass": "freundlich und abwartend",
+     "inhalt": "dem Partnerkind ohne Vorsagen beim Bauen",
+     "op": "zuschauen"
+    },
+    "th": [
+     "sozial",
+     "selbst"
+    ],
+    "ab": "I",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "mit einer Stopp-Karte vor dem Mund als Zeichen",
+     "erw": "mit einer Rückmeldung nach dem Bauen: „Das hat gut geklappt“"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Zwei Türme aus einem Plan",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vormachen",
+     "Stummer Impuls"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Zeigt einen Turm aus drei Kästchen nur mit Bleistift gezeichnet. Legt rote, blaue und gelbe Steine daneben.\nBittet zwei Kinder, hinter je einem Sichtschutz nach dem Plan zu bauen.\nStellt beide Türme nebeneinander. Sind sie zufällig gleich, baut selbst eine dritte Reihenfolge. Wartet und fragt: „Beide haben den Plan befolgt. Was ist passiert?“\nSagt das Ziel: „Heute zeichnet ihr Pläne, nach denen ein anderes Kind genau euren Turm bauen kann.“",
+    "kinder": "Zwei Kinder bauen. Die anderen warten gespannt.\nSehen: Die Farben liegen verschieden.\nSagen zum Beispiel: „Da ist keine Farbe im Plan.“ „Er wusste nicht, was unten ist.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Plan ohne Farben"
+     },
+     {
+      "typ": "frei",
+      "name": "6 Steine (je 2 rot, blau, gelb), 2 Sichtschutzmappen"
+     }
+    ],
+    "kommentar": "Das Ergebnis zeigt ohne Erklärung, dass ein Plan für den Leser etwas enthalten muss. Das Problem gehört sofort den Kindern.",
+    "kommentarAp": "Zwei Kinder dürfen vormachen, die anderen sehen zu. Keiner hat etwas falsch gemacht, der Plan war es."
+   },
+   {
+    "phase": "Turm bauen und Plan zeichnen",
+    "min": 12,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Sagt: „Die meisten bauen mit fünf Steinen.“ Macht es an einem eigenen Turm vor: baut, stellt ihn vor das Blatt und zeichnet von unten nach oben.\nZeigt die Auftragskarten: bauen, malen, verstecken.\nGeht herum, fragt: „Was ist ganz unten? Ist die Farbe richtig?“",
+    "kinder": "Bauen mit ihren Steinen einen Turm.\nZeichnen den Turm mit Buntstiften, Stein für Stein von unten.\nStellen den Turm hinter die Mappe.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Auftragskarten"
+     },
+     {
+      "typ": "frei",
+      "name": "je Kind 2 gleiche Tüten mit Steinen, 1 Blatt, Buntstifte, 1 Mappe als Sichtschutz"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tüten-Inhalt"
+     }
+    ],
+    "kommentar": "Das Zeichnen nach dem Bauen macht aus der eigenen Kenntnis eine Mitteilung. Die kleine Steinzahl hält den Plan überschaubar.",
+    "kommentarAp": "Jedes Kind baut und zeichnet im eigenen Tempo und hat am Ende einen sichtbaren Turm.",
+    "auftrag": [
+     "12 Minuten",
+     "Baue einen Turm und male den Plan dazu.",
+     "Allein",
+     "Vorbild an der Tafel",
+     "Fertig, wenn der Turm verdeckt ist und der Plan alle Steine zeigt.",
+     "Blick der Lehrkraft",
+     "Turm und Bauplan"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Baut mit drei Steinen in drei Farben übereinander."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Baut mit acht Steinen nebeneinander und übereinander und darf die Reihenfolge mit Zahlen zeigen."
+     }
+    ]
+   },
+   {
+    "phase": "Bauen nach deinem Plan",
+    "min": 10,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Lernspiel",
+     "Beobachten"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Sagt: „Tauscht die Pläne und die zweite Tüte. Das Kind, dem der Plan gehört, schaut zu und sagt nichts.“\nZeigt die Stopp-Karte vor dem Mund.\nLässt erst bauen, dann gemeinsam den Turm aufdecken.\nFragt: „Zeig mit dem Finger, wo es anders ist.“",
+    "kinder": "Ein Kind baut nach dem Plan, das andere wartet. Dann wird getauscht.\nDecken den ersten Turm auf und stellen beide nebeneinander.\nZeigen die Stelle und sagen: „Hier oben ist rot, nicht gelb.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Auftragskarten"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar die Pläne und die Tauschtüten"
+     }
+    ],
+    "kommentar": "Der Nachbau ist die ehrliche Rückmeldung eines Lesers. Das Schweigen des Plan-Kindes zwingt den Plan, allein zu sprechen.",
+    "kommentarAp": "Zu zweit mit klaren Rollen, die wechseln. Das Zeigen erspart lange Sätze.",
+    "auftrag": [
+     "10 Minuten",
+     "Baue nach dem Plan des anderen Kindes.",
+     "Zu zweit, erst ein Kind, dann das andere",
+     "Tauschtüte, Plan",
+     "Fertig, wenn beide Türme verglichen sind.",
+     "Beide Türme nebeneinander",
+     "Nachbau nach Plan"
+    ]
+   },
+   {
+    "phase": "Meinen Plan verbessern",
+    "min": 7,
+    "soz": [
+     "pa",
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Fragt: „Was muss in deinen Plan, damit es beim nächsten Kind klappt?“\nZeigt an einem Beispiel: eine Zahl unten, eine zweite Farbe übermalen.\nLässt den Nachbau wieder in die Tüte räumen. Ein Kind vom Nachbarpaar baut dann nach dem verbesserten Plan.\nSammelt die Pläne für die Bauecke ein.",
+    "kinder": "Malen nach, zeichnen Zahlen oder einen Strich „unten“.\nLassen ein Kind vom Nachbarpaar noch einmal schauen oder bauen.\nSagen: „Jetzt ist es richtig.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Buntstifte, die Pläne, die Tüten"
+     },
+     {
+      "typ": "frei",
+      "name": "Magnete an der Tafel oder Wäscheleine für die Bauecke"
+     }
+    ],
+    "kommentar": "Die Änderung hat einen Anlass aus der Probe und wird sofort wieder geprüft. So erfahren die Kinder, dass Überarbeiten dem Leser hilft.",
+    "kommentarAp": "Verbessern ist kein Zeichen für Schwäche. Alle Pläne kommen in die Bauecke.",
+    "auftrag": [
+     "7 Minuten",
+     "Verbessere deinen Plan.",
+     "Zu zweit",
+     "Buntstifte, Nachbarpaar",
+     "Fertig, wenn die falsche Stelle geändert ist.",
+     "Nachbarkind baut noch einmal",
+     "Verbesserter Plan"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Übermalt die falsche Farbe oder setzt einen Punkt unten."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibt das Wort „unten“ oder Zahlen in den Plan und lässt ein neues Kind danach bauen."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Was braucht ein Plan?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Legt einen Plan vor und nach der Änderung nebeneinander und fragt: „Was war vorher schwer?“\nHält an der Tafel drei Zeichen fest: Farbe, unten, Anzahl.\nDaumenprobe: „Mein Plan hat dem anderen Kind geholfen.“\nSagt: „Die Pläne hängen ab morgen in der Bauecke.“",
+    "kinder": "Erzählen: „Ich wusste nicht, was unten ist.“\nZeigen auf ihre Änderung.\nGeben das Daumenzeichen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "2 Pläne, Tafel"
+     }
+    ],
+    "kommentar": "Die Kinder benennen selbst, was ein verständlicher Plan braucht. Das Tafelbild hält es als Regel für die Bauecke fest.",
+    "kommentarAp": "Ein guter Abschluss mit Ausblick: Der eigene Plan wird wirklich genutzt."
+   }
+  ],
+  "material": "Je Kind 2 gleiche Tüten mit je 5 Steinen (Basis 3, Erweitert 8), 1 A5-Blatt mit einem Strich unten als Boden, Buntstifte in den Steinfarben, 1 Mappe als Sichtschutz\n1 Plan ohne Farben, 6 Vormachsteine, Magnete oder Wäscheleine",
+  "notizen": "Plan B\n– Nicht genug gleiche Steine: ein Kind baut, das andere zeichnet, dann gemeinsam vergleichen; in der zweiten Runde wechseln.\n– Zeit knapp: nur ein Tausch, die Verbesserung mit Bildzeichen.\nErwartete Ergebnisse\n– Häufige Fehler: Farbe fehlt, unten und oben vertauscht, zwei Steine zu einem verschmolzen.\nOrganisation\n– Tüten vorher zählen und mit Namen versehen.\nSicherheit\n– Keine Steine in den Mund. Kleine Teile nach der Stunde vollzählig einsammeln.",
+  "sachanalyse": "Für jemanden aufschreiben\n– Geschriebenes entsteht langsamer und überlegter als Gesprochenes, man kann darüber nachdenken und es ändern [[kmkdp22 13]]\n– Beim Planen denkt man an die Leser und klärt, wozu man schreibt [[kmkdp22 14–15]]\n– Ein Entwurf ist der erste Stand und wird überarbeitet [[kmkdp22 16]]\n– Verständlichkeit und der Blick auf die Leser gehören zu den Prüfkriterien [[lpdlsa26 27]]\n– Was geprüft wird, hängt von der Textart ab [[kmkdp22 15]]\nAnleiten und Beschreiben\n– Auch eine Bastel- oder Spielanleitung gehört zum Darstellen [[lpdlsa26 18]]\n– Vertauschte Schritte können eine Anleitung falsch machen [[lhvor]]\n– Bei einem Gegenstand werden Form und Farbe genau angegeben [[dudauf]]",
+  "lernvoraussetzungen": "Die Kinder können einen kleinen Turm aus Steinen bauen, Farben benennen und einfache Formen zeichnen. Lesen ist nicht nötig.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Farben richtig benennen und auswählen",
+     "kb": "sach",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "unten, oben und daneben unterscheiden",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "abwarten, bis man an der Reihe ist",
+     "kb": "selbst",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Manche Kinder meinen, das Partnerkind wisse doch, was sie meinen, weil sie selbst den Turm kennen."
+    },
+    {
+     "t": "Manche zeichnen die Steine nebeneinander, obwohl sie übereinander stehen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Drei Steine für unsichere Kinder, acht für sichere",
+     "art": "diff"
+    },
+    {
+     "t": "Zahlen und Wortkarte „unten“ als Zusatz",
+     "art": "diff"
+    },
+    {
+     "t": "„unten“, „oben“, „neben“ mit Handzeichen sprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Steine vorher in Tüten abzählen",
+     "art": "material"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "48 Tüten mit Steinen füllen, je Kind zwei gleiche",
+    "tage": 2
+   },
+   {
+    "t": "Plan ohne Farben zeichnen und Auftragskarten drucken",
+    "tage": 1
+   },
+   {
+    "t": "Selbst ausprobieren: Ein Turm aus 5 Steinen muss in 5 Minuten zu zeichnen sein",
+    "tage": 2
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Plan ohne Farben",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Plan",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='3'><path d='M10 92 H90'/><rect x='35' y='68' width='30' height='24'/><rect x='35' y='44' width='30' height='24'/><rect x='35' y='20' width='30' height='24'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Auftragskarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "bauen",
+      "r": "",
+      "bild": "zeichen:bauen"
+     },
+     {
+      "v": "malen",
+      "r": "",
+      "bild": "zeichen:malen"
+     },
+     {
+      "v": "tauschen",
+      "r": "",
+      "bild": "zeichen:tauschen"
+     },
+     {
+      "v": "leise sein und warten",
+      "r": "",
+      "bild": "zeichen:leise"
+     },
+     {
+      "v": "vergleichen",
+      "r": "",
+      "bild": "zeichen:schauen"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Tüten-Inhalt",
+    "art": "text",
+    "text": "Basis: je Tüte 1 roter, 1 blauer, 1 gelber Stein, alle gleich groß.\nAlle anderen: je Tüte 5 Steine (2 rot, 2 blau, 1 gelb, gleich groß).\nErweitert: je Tüte 8 Steine, davon 2 doppelt so lange.\nJedes Kind bekommt zwei Tüten mit genau gleichem Inhalt. Die zweite geht an das Partnerkind."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Turm nach Ansage",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    2,
+    4
+   ],
+   "lehrer": "Sagt: „Diesmal ohne Plan: Du sagst einen Stein nach dem anderen an, dein Partnerkind baut.“\nFragt danach: „Was war beim Sagen leichter, was beim Zeichnen?“",
+   "kinder": "Sagen an: „Unten ein roter Stein“, das Partnerkind baut.\nVergleichen: „Beim Sagen kann man fragen, beim Plan nicht.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "die Tüten der Partnerarbeit"
+    }
+   ],
+   "kommentar": "Der Unterschied zwischen Sprechen und Aufzeichnen wird erlebbar. Lohnt sich bei frühen Pärchen. Das Stundenziel ist auch ohne die Reserve erreicht."
+  },
+  "dida": {
+   "exemplar": "Der Turmplan steht für jede Mitteilung, die ohne den Absender verstanden werden muss: die Wegskizze, die Spielregel, später der Brief und der Bericht. Wer einmal erlebt, dass der Leser nicht nachfragen kann, schreibt anders.",
+   "gegenwart": "Die Kinder bauen täglich in der Bauecke und zeigen anderen, wie etwas geht, meist mit Worten und Fingern. Ein Plan, nach dem die Freundin morgen allein bauen kann, gibt ihrem Zeichnen einen Zweck.",
+   "zukunft": "Ab Klasse 2 schreiben sie Sätze für Leser. Der Weg Planen, Probieren, Verbessern, den sie hier mit Bildern gehen, ist der Weg jedes späteren Textes, bis zu Anleitungen und Schreibkonferenzen.",
+   "struktur": "Der Plan muss Farbe, Ort und Reihenfolge festhalten. Fehlt eines, wird der Nachbau anders. Was im Kopf des Zeichners selbstverständlich ist, steht nicht automatisch auf dem Blatt. Der Leser macht diese Lücke sichtbar.",
+   "zugang": "Zwei verschiedene Türme aus demselben Plan sind eine kleine Überraschung, die jedes Kind ohne Worte versteht. Dass das Ergebnis anfassbar ist, lässt auch Kinder ohne Schrift sofort prüfen.",
+   "reduktion": "Ausgewählt ist das Verständlichmachen durch Zeichnung. Schrift, Fachbegriffe und Perspektivzeichnung bleiben weg, die Türme werden von vorn gesehen. Zahlen und Wörter sind nur Zusatz. Dass Pläne in der Technik Maße brauchen, ist hier nicht nötig.",
+   "methodik": "Erst der misslungene Plan als gemeinsames Problem, dann das eigene Bauen und Zeichnen, dann das Lesen durch ein anderes Kind. Umgekehrt wüssten die Kinder nicht, wozu Genauigkeit nötig ist. Die zweite Tüte ist nötig, damit der Turm als Vergleich stehen bleibt.",
+   "diff": "Alle bauen, zeichnen, tauschen und verbessern. Basis hat drei Steine, die sich nur in der Farbe unterscheiden. Erweitert baut mit acht Steinen und nutzt Zahlen oder ein Wort. Entschieden wird beim Zeichnen: Wer nach drei Minuten nur den ersten Stein hat, bekommt die Tüte mit drei Steinen.",
+   "schwierig": "Das Plan-Kind sagt vor: die Stopp-Karte zeigen und erst nach dem Bauen reden. Ein Turm fällt um: Plan behalten und neu bauen. Ein Kind ist enttäuscht, dass der Nachbau falsch ist: den Plan loben und fragen, was man ergänzen könnte."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können mit Buntstiften farbrichtig und in der richtigen Reihenfolge den eigenen Turm als Bauplan zeichnen.",
+   "Die Schülerinnen und Schüler können beim Vergleichen von Turm und Nachbau genau mit dem Finger und in Worten die Stelle, an der sich beide unterscheiden, zeigen.",
+   "Die Schülerinnen und Schüler können nach der Probe gezielt den Plan an der falschen Stelle ergänzen.",
+   "Die Schülerinnen und Schüler können in der Partnerarbeit freundlich und abwartend dem Partnerkind ohne Vorsagen beim Bauen zuschauen."
+  ]
+ },
+ "blaetter": []
+}

@@ -1,0 +1,494 @@
+{
+ "thema": "deutsch/literarisches-gespraech",
+ "titel": "Ein roter Stiefel vor der Tür und niemand weiß, warum",
+ "kurz": "Die Kinder hören eine Geschichte mit offenen Fragen, malen still ihre Idee und sprechen im Kreis, ohne dass eine Antwort gewinnt.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "kinderziel": "Ich sage, was ich mir zu der Geschichte denke, und höre, was die anderen denken.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach zweimaligem Hören der Geschichte vom Stiefel",
+     "mass": "ohne Sorge vor Fehlern",
+     "inhalt": "ein eigenes Bild zu einer Idee oder Frage",
+     "op": "malen"
+    },
+    "th": [
+     "selbst",
+     "sach"
+    ],
+    "ab": "I",
+    "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+    "diff": {
+     "an": true,
+     "basis": "mit einem Gegenstand oder einer Person aus der Geschichte",
+     "erw": "mit etwas, das nicht erzählt wurde, aber zur Geschichte passen könnte"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der ersten Runde mit dem eigenen Bild",
+     "mass": "hörbar",
+     "inhalt": "ein Wort oder einen Satz zur Geschichte",
+     "op": "sagen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "mit einem Wort beim Zeigen auf das Bild",
+     "erw": "mit einem Satz, der mit „Ich denke …“ oder „Ich frage mich …“ beginnt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "im Gespräch mit den Bildern in der Mitte",
+     "mass": "mit Blick zum Kind",
+     "inhalt": "auf den Gedanken eines anderen Kindes",
+     "op": "antworten"
+    },
+    "th": [
+     "sozial",
+     "sach"
+    ],
+    "ab": "II",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "mit „Bei mir auch“ oder „Bei mir anders“",
+     "erw": "mit dem Anschluss an ein anderes Bild und dem, was in der Geschichte dazu passt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Ende am Bodenbild",
+     "mass": "mit eigenen Worten",
+     "inhalt": "zwei verschiedene Gedanken zum Stiefel nebeneinander",
+     "op": "stehen lassen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+    "diff": {
+     "an": true,
+     "basis": "durch das Legen des eigenen Steins zu einem Bild, das noch eine Frage offen lässt",
+     "erw": "durch den Satz „Beides kann sein, weil …“"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Ein einzelner Stiefel",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Stellt einen roten Stiefel in die Kreismitte und setzt sich schweigend dazu.\nSagt nach einer Weile: „Ein Wort zum Stiefel darf jeder sagen, der mag.“\nZeigt die Zeichen: Hand aufs Ohr heißt „ich höre zu“, Hand in die Mitte heißt „ich will etwas sagen“.\nKündigt an: „Heute gibt es kein richtig und kein falsch. Wir rätseln zusammen.“",
+    "kinder": "Schauen den Stiefel an.\nSagen: „Rot.“ „Einer fehlt.“ „Ein Gummistiefel.“\nMachen die beiden Zeichen nach.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 roter Gummistiefel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Zeichen für das Gespräch"
+     }
+    ],
+    "kommentar": "Der einzelne Stiefel weckt Fragen, bevor ein Wort vorgelesen ist.",
+    "kommentarAp": "Die Zeichen geben Sicherheit: Wer zuhört, ist genauso dabei wie jemand, der spricht."
+   },
+   {
+    "phase": "Zweimal hören",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vorlesen",
+     "Erzählen"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Liest die Geschichte langsam, mit Pausen nach „Nur einer“ und „keine einzige Spur“.\nSagt nur: „Ich lese noch einmal. Macht die Augen zu, wenn ihr möchtet, und seht, was passiert.“\nLiest ein zweites Mal und erklärt kein Wort vorab. Fragt ein Kind nach, erklärt sie kurz.",
+    "kinder": "Hören zu, manche mit geschlossenen Augen.\nZeigen beim zweiten Hören mit der Hand, wenn sie etwas seltsam finden.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Geschichte vom Stiefel"
+     }
+    ],
+    "kommentar": "Das zweite Hören lässt Stellen auffallen, die beim ersten Mal untergingen.",
+    "kommentarAp": "Kein Kind muss schon etwas sagen. Das Zuhören selbst ist der erste Beitrag."
+   },
+   {
+    "phase": "Stummes Malen: Was geht dir durch den Kopf?",
+    "min": 8,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Sagt: „Male, was dir durch den Kopf geht. Ganz still, ohne zu fragen, was die anderen malen.“\nZeigt das Zeichen „leise“ und stellt den Stiefel so, dass alle ihn sehen.\nMalt selbst ein Bild mit.\nFragt leise bei einzelnen: „Was passiert auf deinem Bild?“",
+    "kinder": "Malen mit Wachsmalstiften auf ein A5-Blatt: zum Beispiel Oma, eine Feder, einen Riesen, die Nacht.\nSprechen nicht über die Bilder.\nWer früh fertig ist, malt eine Sache dazu, die niemand gesehen hat.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Kind 1 A5-Blatt, Wachsmalstifte, Klemmbrett"
+     },
+     {
+      "typ": "frei",
+      "name": "1 roter Gummistiefel"
+     }
+    ],
+    "kommentar": "Ohne Sprechen kommt jedes Kind zu einer eigenen Idee, bevor die schnellen Sprecher die Richtung vorgeben.",
+    "kommentarAp": "Das Malen ist eine Ruheinsel nach dem Zuhören. Es gibt kein schönes oder hässliches Bild.",
+    "auftrag": [
+     "8 Minuten",
+     "Male, was dir zur Geschichte durch den Kopf geht",
+     "Jedes Kind allein, ganz still",
+     "Der Stiefel in der Mitte",
+     "Auf dem Blatt ist etwas zu erkennen",
+     "Das Kind zeigt es im Kreis",
+     "Bild zum Stiefel"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Malen eine Sache oder Person aus der Geschichte, etwa den Stiefel, Oma oder den Schnee."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Malen, was nicht erzählt wurde, zum Beispiel wer den Stiefel gedreht hat oder wohin er gehört."
+     }
+    ]
+   },
+   {
+    "phase": "Erste Runde: Bild in die Mitte",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Erzählkreis",
+     "Blitzlicht"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Sagt: „Jedes Kind legt sein Bild in den Kreis und sagt ein Wort oder einen Satz. Ihr müsst nichts begründen.“\nBeginnt selbst: „Ich denke an die Spuren. Die fehlen mir.“\nLegt Bilder, die zum Gleichen passen, nah zusammen. Fragt zwischendurch nicht nach richtig oder falsch.\nSchreibt je Gruppe ein Wort auf eine Karte dazu.",
+    "kinder": "Legen reihum ihr Bild in die Mitte und sagen zum Beispiel „Schnee“ oder „Ich frage mich, wer da war“.\nWer nichts sagen mag, legt das Bild hin und zeigt darauf.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Kinderbilder, Zettel und Stift für Stichwörter"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Satzanfänge"
+     }
+    ],
+    "kommentar": "Jede Idee liegt sichtbar da und bleibt, auch wenn das Gespräch weitergeht.",
+    "kommentarAp": "Die Lehrkraft spricht mit und zählt als eine Stimme von vielen. So wird aus Abfragen ein Gespräch."
+   },
+   {
+    "phase": "Offenes Gespräch: Wer hat den Stiefel gedreht?",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Philosophisches Gespräch",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Zeigt zwei Bilder, die verschieden denken: „Hier denkt jemand an einen Riesen, hier an ein Tier. Was meint ihr?“\nStellt eine Frage, wenn es stockt: „Ich frage mich, warum der Stiefel warm ist.“ oder „Was meint Oma mit ‚noch gebraucht‘?“\nBittet um Anschluss: „Zu wem passt dein Gedanke?“\nEntscheidet nie, welche Idee richtig ist. Wiederholt leise: „Kann sein.“",
+    "kinder": "Antworten aufeinander: „Bei mir auch, aber …“, „Bei mir anders.“\nZeigen Bilder und erinnern Stellen: „Da waren keine Spuren, dann ist er geflogen!“\nManche flüstern zuerst mit dem Nachbarn.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Bodenbild aus den Kinderbildern"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Satzanfänge"
+     }
+    ],
+    "kommentar": "Die Bilder halten die verschiedenen Deutungen gleichzeitig fest, so müssen die Kinder sich nicht einigen.",
+    "kommentarAp": "Ein kurzes Flüstern mit dem Nachbarkind holt auch die Stillen ins Gespräch.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zeigen auf ein Bild und sagen „Bei mir auch“ oder „Bei mir anders“."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Nennen das Kind, an dessen Idee sie anschließen, und was in der Geschichte dazu passt, etwa die fehlenden Spuren."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Was bleibt offen?",
+    "min": 7,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Kündigt an: „Gleich ist das Gespräch zu Ende.“\nSagt: „Flüstert dem Nachbarn: ‚Ich denke jetzt …‘ oder ‚Ich frage mich noch …‘.“\nJedes Kind legt dann einen Stein auf das Bild, über das es noch nachdenkt. Sagt: „Beide dürfen bleiben.“\nLiest drei Stichwortkarten vor und sagt: „Ich frage mich immer noch, wer ihn gedreht hat.“\nDaumenprobe: „Ich habe jemandem zugehört, der anders denkt.“",
+    "kinder": "Flüstern zu zweit.\nLegen ihren Stein auf ein Bild.\nZwei bis drei Kinder sagen: „Ich denke jetzt, es war der Wind. Und Ole denkt, es war ein Tier.“\nZeigen den Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "24 Steine, Bodenbild"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Satzanfänge"
+     }
+    ],
+    "kommentar": "Die Steine zeigen, welche Ideen die Kinder weiter beschäftigen, ohne eine zu küren.",
+    "kommentarAp": "Flüstern zu zweit sorgt dafür, dass am Ende alle 24 einmal gesprochen haben."
+   }
+  ],
+  "material": "Lehrkraft: 1 roter Gummistiefel, Zettel und dicker Stift\nJe Kind: 1 A5-Blatt, Wachsmalstifte, Klemmbrett, 1 Stein",
+  "notizen": "Plan B\n– Das Gespräch stockt: Zwei Bilder nebeneinanderlegen und fragen, worin sie sich unterscheiden.\n– Die Gruppe wird unruhig: Zurück zum Flüstern zu zweit, dann weiter.\nErwartetes Ergebnis\n– Ein Bodenbild mit vielen Ideen, darunter Fragen. Keine gemeinsame Lösung.\nOrganisation\n– Stiefel vorher abwischen.\n– Die Bilder nach der Stunde unsortiert im Klassenraum aushängen, damit das Rätseln weitergehen kann.\n– Berichtet ein Kind von eigenem Kummer, freundlich annehmen und später allein mit ihm sprechen.",
+  "sachanalyse": "Das Gespräch über Literatur\n– Lehrkraft und Kinder suchen gemeinsam nach Sinn, statt eine vorher festgelegte Deutung zu erarbeiten [[ohlsen17 28]]\n– Verstehen ist ein Gespräch, das nie ganz zu Ende kommt und „kein endgültiges Wort“ kennt [[steinb10 2]]\nText und Rahmen\n– Für den Anfang eignen sich mehrdeutige, nicht zu schwierige Geschichten mit Leerstellen und offenem Ende [[ohlsen17 28]]\n– Im Sitzkreis sehen einander alle, auch abwegig wirkende Deutungen werden interessiert aufgegriffen und Schweigen ist erlaubt [[steinb10 7]]\nAblauf und Einführen\n– Die erste Runde gibt allen, auch der Lehrkraft, Raum für einen kurzen Beitrag [[steinb10 8]]\n– In der Schlussrunde kommen noch einmal alle zu Wort, offene Fragen dürfen bleiben [[steinb10 9]]\n– Wer das Gespräch neu einführt, kann vorher mit stummem Malen das Zuhören üben [[ohlsen17 28–29]]\n– Gedanken der ersten Runde auf Karten in der Mitte dienen später als Gesprächseinstieg [[ohlsen17 28]]",
+  "lernvoraussetzungen": "Die Kinder können kurzen vorgelesenen Geschichten folgen und kennen den Sitzkreis. Sie malen mit Wachsstiften. Sprechen in der großen Runde fällt manchen noch schwer. Lesen und Schreiben sind nicht nötig.",
+  "lv": {
+   "vw": [
+    {
+     "t": "einer kurzen Geschichte zuhören",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "im Kreis abwechselnd sprechen und warten",
+     "kb": "selbst",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "etwas zu einer Idee malen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Kinder suchen die eine richtige Antwort und schauen dabei zur Lehrkraft."
+    },
+    {
+     "t": "Manche Kinder wiederholen nur, was das Nachbarkind gesagt hat."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Zeigen und ein Wort genügen für stille Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Anschließen mit Begründung für sprachstarke Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Satzanfänge „Ich denke …“ und „Ich frage mich …“ mit Handzeichen",
+     "art": "sprache"
+    },
+    {
+     "t": "Stiefel, Blätter und Steine vorher im Kreis ablegen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Geschichte zweimal laut lesen üben und die Pausen festlegen",
+    "tage": 1
+   },
+   {
+    "t": "Roten Gummistiefel besorgen oder ausleihen, 24 kleine Steine sammeln",
+    "tage": 7
+   },
+   {
+    "t": "Karten ausschneiden, A5-Blätter auf Klemmbretter legen",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Geschichte vom Stiefel",
+    "art": "text",
+    "text": "Der rote Stiefel\n\nMira macht am Morgen die Haustür auf.\nDraußen liegt Schnee.\nVor der Tür steht ein Stiefel. Nur einer. Er ist rot.\nMira fasst hinein. Innen ist er warm.\nSie schaut in den Schnee. Er ist ganz glatt.\nDa ist keine einzige Spur.\n„Oma, da steht ein Stiefel“, ruft Mira.\nOma schaut lange hin. Dann sagt sie leise:\n„Lass ihn stehen. Vielleicht wird er noch gebraucht.“\nAm nächsten Morgen steht der Stiefel noch da.\nAber jetzt zeigt er in die andere Richtung."
+   },
+   {
+    "id": "k2",
+    "name": "Zeichen für das Gespräch",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Ich höre zu",
+      "r": "",
+      "bild": "zeichen:hoeren"
+     },
+     {
+      "v": "Ich möchte etwas sagen",
+      "r": "",
+      "bild": "zeichen:sprechen"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Satzanfänge",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Ich denke …",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200' width='200' height='200' fill='none' stroke='%23222' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M70 20 H130 V118 C150 128 178 138 180 160 V178 H70 Z' fill='%23d9362b'/%3E%3Cpath d='M70 38 H130 M70 178 H180' stroke-width='8'/%3E%3Cpath d='M20 180 H60 M30 165 H50 M35 195 H190'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Ich frage mich …",
+      "r": "",
+      "bild": "zeichen:fragen"
+     },
+     {
+      "v": "Bei mir auch",
+      "r": "",
+      "bild": "zeichen:ja"
+     },
+     {
+      "v": "Bei mir anders",
+      "r": "",
+      "bild": "zeichen:tauschen"
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Der Stiefel spricht",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "Sitzkreis",
+   "methoden": [
+    "Rollenspiel"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "Sagt: „Stellt euch vor, der Stiefel kann reden. Ein Kind ist der Stiefel, eines ist Mira. Mira fragt, der Stiefel antwortet.“\nMacht einmal vor: „Wo ist dein Bruder?“ „Der ist noch unterwegs.“",
+   "kinder": "Spielen zu zweit. Mira fragt: „Warum bist du warm?“\nDer Stiefel antwortet mit einer eigenen Idee. Danach wird getauscht.\nZwei Paare zeigen ihr Spiel.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "1 roter Gummistiefel"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn das Gespräch früh ausklingt. Im Spiel erfinden die Kinder Antworten, ohne sie für richtig halten zu müssen. Das Ziel ist auch ohne die Reserve erreicht."
+  },
+  "dida": {
+   "exemplar": "Der rote Stiefel steht für alle Texte mit Leerstellen: Etwas ist da, und niemand sagt, warum. An ihm erfahren die Kinder, dass eine Geschichte Platz für eigene Gedanken lässt, so wie später Märchen, Gedichte und Bilderbücher.",
+   "gegenwart": "Verlorene Handschuhe und einzelne Stiefel sehen Erstklässler im Winter am Zaun und an der Garderobe. Sie stellen dazu ohne Aufforderung Vermutungen an. Die Geschichte nimmt diese Lust am Rätseln auf.",
+   "zukunft": "Wer früh erlebt, dass zwei Deutungen gleichzeitig gelten dürfen, liest später genauer und hält offene Schlüsse aus. Auch das Anschließen an andere Beiträge wird im Klassenrat und in jedem Unterrichtsgespräch gebraucht.",
+   "struktur": "Die Geschichte gibt Hinweise, die einander zu widersprechen scheinen: warm, aber keine Spur, abgestellt, aber gedreht. Aus diesen Brüchen entstehen die Deutungen, und jede lässt sich an einem Hinweis prüfen, ohne dass sie alle erklären muss.",
+   "zugang": "Der echte Stiefel macht die Geschichte greifbar, und die glatte Schneefläche lässt sich leicht vorstellen. Das stumme Malen holt auch Kinder ab, deren Wörter langsamer sind als ihre Bilder.",
+   "reduktion": "Die Geschichte ist kurz, mit einfachen Wörtern und drei rätselhaften Stellen. Begriffe wie Leerstelle oder Deutung fallen nicht. Es wird weder analysiert noch am Ende gelöst, denn für dieses Alter zählt, eine Idee zu haben und eine andere stehen zu lassen.",
+   "methodik": "Erst hören, dann stumm malen, dann reden: Die eigene Idee ist gesichert, bevor die anderen hörbar werden. Der Sitzkreis statt Tischgruppen, weil die Lehrkraft in Klasse 1 das Gespräch tragen muss. Die Bilder ersetzen die Gedankenkarten, die nicht gelesen werden könnten, und das Flüstern am Schluss spart eine lange Reihumrunde.",
+   "diff": "Alle hören, malen und legen ihr Bild in die Mitte. Basis sagt ein Wort, malt etwas aus der Geschichte und antwortet mit „Bei mir auch“. Erweitert malt etwas Nichterzähltes und begründet mit einer Textstelle. Die Lehrkraft entscheidet am Bild: Hat ein Kind schon eine eigene Idee gemalt, bekommt es im Gespräch die Frage nach dem Warum.",
+   "schwierig": "Ein Kind ruft „Ich weiß die Lösung!“: freundlich sagen, dass es eine Idee von vielen ist, und nach einer zweiten fragen. Alle malen dasselbe: in der ersten Runde nach etwas fragen, das noch niemand gemalt hat. Das Gespräch kippt zu eigenen Stiefel-Erlebnissen: annehmen und mit „Und bei Mira?“ zur Geschichte zurückführen."
+  },
+  "grobziel": "In einem Gesprächskreis respektvoll zuhören und an Beiträge anderer Kinder anschließen",
+  "grobMeta": {
+   "th": [
+    "sozial",
+    "selbst"
+   ],
+   "kb": "Sprechen",
+   "quelle": {
+    "id": "th26-d-2",
+    "t": "eine respektvolle und von Toleranz geprägte Gesprächskultur gestalten"
+   }
+  },
+  "grobziel2": "Zu einer vorgelesenen Geschichte eigene Gedanken im Gespräch äußern und verschiedene Deutungen nebeneinander stehen lassen",
+  "grobMeta2": {
+   "th": [
+    "sach"
+   ],
+   "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+   "quelle": {
+    "id": "lsa-d12-erschliessen",
+    "t": "zu Texten in unterschiedlicher medialer Form eigene Gedanken im Gespräch formulieren"
+   }
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können nach zweimaligem Hören der Geschichte vom Stiefel ohne Sorge vor Fehlern ein eigenes Bild zu einer Idee oder Frage malen.",
+   "Die Schülerinnen und Schüler können in der ersten Runde mit dem eigenen Bild hörbar ein Wort oder einen Satz zur Geschichte sagen.",
+   "Die Schülerinnen und Schüler können im Gespräch mit den Bildern in der Mitte mit Blick zum Kind auf den Gedanken eines anderen Kindes antworten.",
+   "Die Schülerinnen und Schüler können am Ende am Bodenbild mit eigenen Worten zwei verschiedene Gedanken zum Stiefel nebeneinander stehen lassen."
+  ]
+ },
+ "blaetter": []
+}

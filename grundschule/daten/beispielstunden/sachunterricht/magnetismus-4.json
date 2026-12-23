@@ -1,0 +1,645 @@
+{
+ "thema": "sachunterricht/magnetismus",
+ "quellenThemen": [
+  "sachunterricht/strom"
+ ],
+ "titel": "Ein Magnet mit Ausschalter: Baut den Schrottkran",
+ "kurz": "Die Kinder wickeln einen Elektromagneten, testen fair 20, 40 und 60 Windungen und bauen damit einen Kran, der greift und loslässt.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "In der Gruppe einen Elektromagneten bauen, fair prüfen und zur Lösung eines technischen Auftrags nutzen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th26-s-8",
+    "t": "unter Anleitung Beobachtungen, Versuche und Experimente planen und durchführen"
+   }
+  },
+  "kinderziel": "Heute baue ich einen Magneten, den ich an- und ausschalten und stärker machen kann.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "zu viert mit Draht, Eisennagel, Batterie und Taster",
+     "mass": "funktionsfähig",
+     "inhalt": "einen Elektromagneten",
+     "op": "bauen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "nach der Bildanleitung Schritt für Schritt",
+     "erw": "und zusätzlich mit einer selbst geplanten Änderung am Aufbau"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in drei Messdurchgängen mit 20, 40 und 60 Windungen",
+     "mass": "sorgfältig",
+     "inhalt": "die Anzahl der gehobenen Büroklammern",
+     "op": "zählen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Zählen und Eintragen in die vorbereitete Tabelle",
+     "erw": "und bestimmt den mittleren Wert jeder Zeile"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "anhand der eigenen Messwerte",
+     "mass": "mit einem „je … desto“-Satz",
+     "inhalt": "den Zusammenhang zwischen Windungen und Stärke",
+     "op": "formulieren"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Je mehr Windungen, desto …“",
+     "erw": "und begründet, warum nur die Windungszahl verändert werden durfte"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am fertigen Kran",
+     "mass": "mit Begründung",
+     "inhalt": "Vorteile eines abschaltbaren Magneten gegenüber einem Dauermagneten",
+     "op": "beurteilen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "an der Aufgabe, Klammern wieder loszulassen",
+     "erw": "auch für einen Fall, in dem ein Dauermagnet besser ist"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Der Auftrag: Schrott greifen und loslassen",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Legt einen Haufen Büroklammern als „Schrottplatz“ und eine Kiste hin. Hebt die Klammern mit einem Kühlschrankmagneten über die Kiste.\nSagt: „Und jetzt loslassen.“ Wartet, bis die Kinder das Abzupfen merken.\nFragt: „Was müsste dieser Magnet können?“\nZeigt ein Foto oder beschreibt: „Schrottkräne heben mit Magneten, die man ausschalten kann.“\nNennt den Auftrag und hängt die Rollenkarten auf.",
+    "kinder": "Beobachten und sagen: „Die gehen nicht wieder ab.“\nFordern: „Er muss sich ausschalten lassen.“\nVermuten: „Mit Strom.“\nWählen in der Vierergruppe ihre Rolle.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Kühlschrankmagnet, 1 Schale Büroklammern, 1 Kiste"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Rollenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Sicherheitsregeln"
+     }
+    ],
+    "kommentar": "Das Scheitern beim Loslassen erzeugt die Anforderung selbst. Danach ist der Schalter eine Lösung und keine Vorschrift."
+   },
+   {
+    "phase": "Wickeln und anschließen",
+    "min": 15,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Vormachen",
+     "Versuch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Macht vor: 3 Meter isolierter Draht, etwa 30 cm Ende frei lassen, 20 Mal eng und immer in dieselbe Richtung um den Nagel.\nZeigt den Bauplan und erklärt: „Ein Ende an die Batterie, das andere über den Taster.“\nWiederholt die Regel: „Taster höchstens fünf Sekunden. Wird etwas warm, loslassen.“\nPrüft jeden Aufbau vor dem ersten Drücken.\nFragt: „Was passiert, wenn ihr loslasst?“",
+    "kinder": "Teilen die Rollen: eines hält den Nagel, eines wickelt, eines schließt an, eines liest die Anleitung.\nDrücken, tauchen die Spitze in die Klammern und heben.\nRufen: „Es geht!“ und sehen, dass die Klammern beim Loslassen fallen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 Eisennagel, 3 m isolierter Draht, 1 Flachbatterie 4,5 V, 1 Taster, 2 Verbindungsleitungen"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Lehrkraftnotiz Aufbau"
+     }
+    ],
+    "kommentar": "Erst funktioniert das Gerät, dann wird gemessen. Die feste Drahtlänge ist Voraussetzung für den Vergleich im nächsten Schritt.",
+    "auftrag": [
+     "15 Minuten",
+     "Baut euren Schalt-Magneten.",
+     "Zu viert mit Rollen",
+     "Bauplan auf dem Blatt, Lehrkraft prüft",
+     "Fertig, wenn Klammern hängen und wieder fallen",
+     "Die Lehrkraft schaut den Aufbau an",
+     "Elektromagnet"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Wickelt nach der Bildanleitung, je fünf Windungen werden mit einem Strich gezählt."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Überlegt schon beim Bauen, was man noch verändern könnte: Nagel, Stab aus Holz, Draht."
+     }
+    ]
+   },
+   {
+    "phase": "Fairer Test: Mehr Windungen, mehr Kraft?",
+    "min": 22,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Fragt: „Macht mehr Draht um den Nagel den Magneten stärker? Vermutet.“\nKlärt: „Was bleibt gleich?“ (Nagel, Draht, Batterie, Art des Hebens) „Was ändert sich?“ (nur die Windungen)\nGibt das Messverfahren vor: Spitze in den Haufen, 3 Sekunden drücken, hochheben, über das Blatt halten, loslassen, zählen. Dreimal je Windungszahl.\nGeht herum: „Liegt der restliche Draht noch dran? Er bleibt.“",
+    "kinder": "Schreiben die Vermutung auf.\nMessen mit 20 Windungen, wickeln auf 40 und 60 weiter, ohne den Draht zu kürzen.\nTragen ein, ordnen die drei Werte jeder Zeile und kreisen den mittleren ein.\nSchreiben den „je … desto“-Satz.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 Schale mit 50 gleichen Büroklammern"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Drei Messungen zeigen, dass Ergebnisse schwanken. Der mittlere Wert macht die Gruppenergebnisse ohne Rechnen vergleichbar.",
+    "auftrag": [
+     "22 Minuten",
+     "Messt mit 20, 40 und 60 Windungen.",
+     "Zu viert, Rollen wechseln nach jeder Zeile",
+     "Tabelle auf dem Blatt",
+     "Fertig, wenn neun Zahlen und ein Satz dastehen",
+     "Mittlere Werte an der Tafel vergleichen",
+     "Windungstest"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zählt die Klammern, trägt sie ein und ergänzt den Satzanfang."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Plant eine zweite Frage auf dem Blatt: Eisennagel oder Holzstab, mit Vermutung, und prüft sie nur mit einer einzigen Änderung."
+     }
+    ]
+   },
+   {
+    "phase": "Der Kran entsteht",
+    "min": 22,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Lernwerkstatt"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Sagt: „Euer Kran muss Schrott von der Halde in die Kiste bringen, 20 Zentimeter weiter. Der Magnet hängt an einem Arm.“\nVerteilt Karton, Stab und Schnur und zeigt die Grundidee: Stab über den Kartonrand, Nagel am Ende herabhängen lassen, Drähte locker.\nBegleitet: „Wo zieht der Draht? Wie dreht ihr den Arm, ohne die Batterie mitzuschleppen?“\nFragt: „Wie viele Windungen nehmt ihr, und warum?“",
+    "kinder": "Befestigen Stab und Nagel, führen die Leitungen zurück zur Batterie.\nProben, merken, dass der Arm kippt oder der Draht zieht, und verbessern.\nEntscheiden sich für 40 oder 60 Windungen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 Schuhkarton, 1 Holzstab 30 cm, Schnur, Klebeband, 2 Deckel als Halde und Kiste"
+     }
+    ],
+    "kommentar": "Der Kran stellt neue Anforderungen an Halt und Leitungen. Die Gruppe muss die Messung für eine Entscheidung nutzen.",
+    "auftrag": [
+     "22 Minuten",
+     "Baut den Kran und bringt Klammern in die Kiste.",
+     "Zu viert, jede Rolle hat eine Aufgabe",
+     "Bauplan, Beispiel an der Tafel",
+     "Fertig, wenn zweimal Klammern in der Kiste landen",
+     "Eine Probefahrt vor der Lehrkraft",
+     "Kranbau"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Befestigt Stab und Nagel nach dem gezeigten Muster und übernimmt die Bedienung am Taster."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Baut eine Drehung oder eine Kurbel ein und überlegt, wie man mit weniger Fahrten auskommt."
+     }
+    ]
+   },
+   {
+    "phase": "Kranprobe vor Publikum",
+    "min": 11,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Stellt die Probe: „Eine Minute Zeit. Wie viele Klammern bringt ihr in die Kiste? Jeder Tastendruck höchstens fünf Sekunden.“\nLässt drei Gruppen vorführen, die anderen zählen mit.\nFragt jede: „Was habt ihr verbessert?“",
+    "kinder": "Führen vor, zählen laut und berichten: „Der Arm ist gekippt, dann haben wir Gewichte hinten reingelegt.“\nVergleichen die Zahlen.",
+    "medien": [
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     },
+     {
+      "typ": "frei",
+      "name": "3 fertige Kräne"
+     }
+    ],
+    "kommentar": "Die Vorführung macht Verbesserungen sichtbar und würdigt Lösungswege, nicht nur die höchste Zahl."
+   },
+   {
+    "phase": "Reflexion: Wann lohnt sich der Ausschalter?",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Stellt Tafelbild und drei mittlere Werte zusammen: „Was gilt?“\nZeigt die Fallkarten und lässt je Fall entscheiden: Schalt-Magnet oder Dauermagnet?\nFragt: „Was kostet der Schalt-Magnet, was der Dauermagnet nicht braucht?“\nDaumenprobe zum Kinderziel.",
+    "kinder": "Sagen: „Je mehr Windungen, desto mehr Klammern.“\nEntscheiden und begründen: „Am Kühlschrank soll er ohne Strom halten.“\nAntworten: „Strom aus der Batterie.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Fallkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Lehrkraftnotiz Aufbau"
+     }
+    ],
+    "kommentar": "Die Fälle verlangen ein Abwägen. So wird aus dem gebauten Gerät ein Urteil darüber, wann Technik passt."
+   }
+  ],
+  "material": "Je Gruppe (6 Gruppen): 1 Eisennagel etwa 10 cm, 3 m isolierter Schaltdraht (0,5 mm) mit abisolierten Enden, 1 Flachbatterie 4,5 V, 1 Taster, 2 Leitungen mit Krokodilklemmen, 50 gleiche Büroklammern, 1 Schuhkarton, 1 Holzstab, Schnur, Klebeband, 2 Deckel, 1 Holzstab für Erweitert\nLehrkraft: 1 Kühlschrankmagnet, 1 Kiste, 3 Ersatzbatterien, 1 Ersatzdraht\nFür die Reserve: je Gruppe 1 Kompass",
+  "notizen": "Plan B\n– Gerät hebt nichts: Klemmen, abisolierte Enden und Batterie nacheinander prüfen, Wickelrichtung ansehen.\n– Zeit knapp: nur 20 und 60 Windungen messen.\nErwartetes Ergebnis\n– Mit mehr Windungen hängen mehr Klammern. Zahlen schwanken zwischen Gruppen. Manchmal bleibt nach dem Loslassen eine Klammer hängen, weil der Nagel etwas magnetisch bleibt.\nSicherheit\n– Nur Flachbatterien, nie Akkus oder Steckdose. Taster höchstens 5 Sekunden, dazwischen Pause. Heißes sofort loslassen und melden.\n– Nach dem Unterricht Leitungen von den Batterien trennen.\nOrganisation\n– Material je Gruppe in eine Kiste, Draht nach dem Test nicht abschneiden.",
+  "sachanalyse": "Strom macht einen Magneten\n– Ein Elektromagnet ist eine Spule, durch die Strom fließt, ein Eisenkern verstärkt ihn deutlich, ohne Strom verschwindet die Wirkung fast ganz [[leiel]]\n– Schrottkräne arbeiten mit Elektromagneten [[moelmg 57]]\n– Magnete ziehen Eisen, Nickel, Kobalt und Dinge an, die diese Stoffe enthalten [[leiin]]\n– Eisenstücke kann man durch Bestreichen magnetisieren, Hitze und Erschütterung schwächen das wieder [[leiem]]\n– In der Technik stecken Magnete in Generatoren, Elektromotoren und Lautsprechern [[moelmg 15]]\n– Kupfer und Aluminium werden nicht angezogen [[moelmg 32–33]]\nFair prüfen und sicher arbeiten\n– Beim Verändern eines Stromkreises verändert man immer nur eine Sache [[hart13 13]]\n– Bei einem Kurzschluss kann sich die Batterie stark erhitzen [[leikurz]]\n– Batterien nie öffnen oder erhitzen, beschädigte Teile aussortieren [[scilu 1]]\n– Strom aus der Steckdose darf nie für Experimente dienen [[bfstrom]]",
+  "lernvoraussetzungen": "Die Kinder kennen den einfachen Stromkreis aus Batterie, Leitung und Schalter oder haben ihn gesehen. Sie kennen Dauermagnete und können Werte in eine Tabelle eintragen und vergleichen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "einen einfachen Stromkreis mit Schalter schließen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "Versuchsergebnisse in eine Tabelle eintragen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "in der Gruppe Rollen übernehmen und wechseln",
+     "kb": "selbst",
+     "tz": [
+      1
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Ein Magnet ist immer ein fertiger Gegenstand, man kann keinen herstellen."
+    },
+    {
+     "t": "Der Strom fließt durch den Nagel und macht ihn deshalb magnetisch."
+    },
+    {
+     "t": "Magnete ziehen alle Metalle an, also auch den Kupferdraht."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Bildanleitung mit Zählstrichen und vorbereitete Tabelle",
+     "art": "diff"
+    },
+    {
+     "t": "Zweiter fairer Test als Erweiterung für sichere Gruppen",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter Spule, Windung und Kern am Gerät zeigen",
+     "art": "sprache"
+    },
+    {
+     "t": "Jeden Aufbau vor dem ersten Drücken prüfen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Einen Probeaufbau mit genau diesen Teilen testen: Bei 20 Windungen muss mindestens eine Klammer hängen, bei 60 deutlich mehr, Draht und Batterie werden bei 5 Sekunden nur handwarm",
+    "tage": 10
+   },
+   {
+    "t": "Draht, Nägel, Flachbatterien und Taster besorgen, Drahtenden je 2 cm abisolieren",
+    "tage": 7
+   },
+   {
+    "t": "6 Materialkisten packen, Büroklammern zählen, Blatt kopieren",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Rollenkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Wickeln: eng und in eine Richtung",
+      "r": "",
+      "bild": "zeichen:bauen"
+     },
+     {
+      "v": "Anschließen und Taster drücken, höchstens 5 Sekunden",
+      "r": "",
+      "bild": "zeichen:warten"
+     },
+     {
+      "v": "Klammern zählen",
+      "r": "",
+      "bild": "zeichen:messen"
+     },
+     {
+      "v": "Tabelle führen und Regeln vorlesen",
+      "r": "",
+      "bild": "zeichen:schreiben"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Sicherheitsregeln",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Nur diese Batterie. Nie die Steckdose.",
+      "r": "",
+      "bild": "zeichen:nein"
+     },
+     {
+      "v": "Höchstens 5 Sekunden drücken, dann Pause.",
+      "r": "",
+      "bild": "zeichen:warten"
+     },
+     {
+      "v": "Wird etwas warm: loslassen und melden.",
+      "r": "",
+      "bild": "zeichen:sprechen"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Lehrkraftnotiz Aufbau",
+    "art": "text",
+    "text": "Aufbau\n1. 3 m Draht, 30 cm Ende frei lassen.\n2. 20 Windungen eng nebeneinander um den Nagel, Spitze bleibt frei.\n3. Ein Ende mit Klemme an einen Batteriepol.\n4. Anderes Ende an den Taster, vom Taster eine Leitung an den zweiten Pol.\n5. Später auf 40 und 60 Windungen weiterwickeln, in derselben Richtung. Draht nie kürzen.\n\nTafelbild\nWindungen    mittlerer Wert\n20\n40\n60\nJe mehr Windungen, desto mehr Büroklammern hält der Magnet.\nOhne Strom ist er fast kein Magnet mehr."
+   },
+   {
+    "id": "k4",
+    "name": "Fallkarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Zettel soll tagelang am Kühlschrank halten",
+      "r": "",
+      "bild": "zeichen:warten"
+     },
+     {
+      "v": "Kran soll Eisenschrott greifen und wieder loslassen",
+      "r": "",
+      "bild": "zeichen:tauschen"
+     },
+     {
+      "v": "Schranktür soll von selbst zubleiben",
+      "r": "",
+      "bild": "zeichen:haus"
+     },
+     {
+      "v": "Auf einer Insel ohne Strom: Nadeln aus dem Teppich holen",
+      "r": "",
+      "bild": "zeichen:fragen"
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Der Kompass verrät den Strom",
+   "min": 6,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Versuch",
+    "Beobachten"
+   ],
+   "tz": [
+    3
+   ],
+   "lehrer": "Gibt je Gruppe einen Kompass: „Haltet ihn neben den Nagel. Drückt drei Sekunden. Was macht die Nadel? Tauscht dann die Drähte an der Batterie.“",
+   "kinder": "Sehen die Nadel ausschlagen und nach dem Tausch in die andere Richtung.\nVermuten: „Der Magnet hat auch zwei Seiten, und die hängen von der Stromrichtung ab.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Gruppe 1 Kompass"
+    }
+   ],
+   "kommentar": "Der Elektromagnet bekommt wie jeder Magnet Pole. Lohnt sich für Gruppen, die den Kran früh fertig haben."
+  },
+  "dida": {
+   "gegenwart": "Kinder kennen Magnete vom Kühlschrank und von Verschlüssen, die immer halten. Dass Geräte Magnete ein- und ausschalten, begegnet ihnen täglich, ohne dass sie es sehen.",
+   "zukunft": "Spule und Eisenkern sind die Grundlage für Motor, Klingel und Lautsprecher. Das Verändern nur einer Größe ist der Kern jedes späteren Experimentierens in den Naturwissenschaften.",
+   "struktur": "Die Kraft hängt vom Strom, von der Windungszahl und vom Kern ab. Ohne Strom fehlt sie fast ganz. Windungen und gehobene Klammern wachsen gemeinsam, solange alles andere gleich bleibt.",
+   "exemplar": "Der Schrottkran steht für Technik, die eine Naturerscheinung steuerbar macht. An ihm lässt sich zeigen, dass ein Gerät Anforderungen erfüllt, die ein natürlicher Gegenstand nicht erfüllt.",
+   "zugang": "Die Klammern, die am Kühlschrankmagneten kleben bleiben, stellen das Problem vor Augen. Die Lösung entsteht unter den eigenen Händen und ist an der Zahl der Klammern prüfbar.",
+   "bildung": "Die Kinder erfahren, dass man eine Naturkraft erzeugen, dosieren und abschalten kann. Sie erleben sich als Gruppe, die messen, entscheiden und eine Konstruktion nach einem Misserfolg verbessern kann.",
+   "reduktion": "Ausgewählt sind Windungszahl, Schalten und Kern. Feldlinien, Stromstärke und Widerstand bleiben weg. Dass mehr Windungen bei gleichem Draht stärker machen, ist für diesen Aufbau richtig. Weil der Draht immer gleich lang ist, bleibt der Strom ungefähr gleich.",
+   "lernaufgabe": "„Baut einen Kran, der Schrott greift und über der Kiste wieder fallen lässt. Findet heraus, wie ihr seinen Magneten stärker macht.“ Der Auftrag verbindet Forschen und Konstruieren und lässt mehrere Bauweisen zu.",
+   "methodik": "Erst wird das Gerät zum Funktionieren gebracht, dann fair geprüft und erst danach konstruiert, weil die Messung die Entscheidung für den Kran liefert. Vierergruppen mit festen Rollen sichern, dass alle handeln. Die Fallkarten am Schluss verlangen Urteile statt Wiederholung.",
+   "diff": "Alle bauen, messen und konstruieren. Basis folgt der Bildanleitung, zählt in Fünferstrichen und bedient den Kran. Erweitert plant einen zweiten Test und baut eine Drehung ein. Gruppen, deren Gerät nach sechs Minuten nichts hebt, prüfen mit der Lehrkraft die Klemmen.",
+   "schwierig": "Drahtlänge wird gekürzt: vorher klarstellen und die Reste am Nagel vorbeiführen lassen. Der Taster wird lange gehalten: ein Kind zählt laut bis drei. Gleiche Werte bei 40 und 60: Batterie tauschen und Messung wiederholen, denn sie wird bei vielen Versuchen schwächer.",
+   "momente": "Beim Planen: Nennt jemand, was gleich bleiben muss? Beim Messen: Wird eine abweichende Zahl erneut geprüft? Beim Kranbau: Nutzt die Gruppe ihre Tabelle für die Windungszahl? Die Fallkarten zeigen, ob das Ausschalten als Vorteil begründet wird."
+  },
+  "ziele": [
+   "Der Schüler kann zu viert mit Draht, Eisennagel, Batterie und Taster funktionsfähig einen Elektromagneten bauen.",
+   "Der Schüler kann in drei Messdurchgängen mit 20, 40 und 60 Windungen sorgfältig die Anzahl der gehobenen Büroklammern zählen.",
+   "Der Schüler kann anhand der eigenen Messwerte mit einem „je … desto“-Satz den Zusammenhang zwischen Windungen und Stärke formulieren.",
+   "Der Schüler kann am fertigen Kran mit Begründung Vorteile eines abschaltbaren Magneten gegenüber einem Dauermagneten beurteilen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Testprotokoll",
+   "s": {
+    "titel": "Unser Schalt-Magnet",
+    "groesse": 13,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 360 240' width='360' height='240' fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='20' y='150' width='110' height='60' rx='6'/><text x='75' y='186' text-anchor='middle' font-family='sans-serif' font-size='15' fill='%23222' stroke='none'>4,5 V</text><path d='M50 150 v-24 M100 150 v-24'/><path d='M120 62 h200 l14 8 l-14 8 h-200 z M120 54 v32' /><path d='M150 52 q10 18 0 36' stroke='%23c0392b'/><path d='M166 52 q10 18 0 36' stroke='%23c0392b'/><path d='M182 52 q10 18 0 36' stroke='%23c0392b'/><path d='M198 52 q10 18 0 36' stroke='%23c0392b'/><path d='M214 52 q10 18 0 36' stroke='%23c0392b'/><path d='M230 52 q10 18 0 36' stroke='%23c0392b'/><path d='M246 52 q10 18 0 36' stroke='%23c0392b'/><path d='M262 52 q10 18 0 36' stroke='%23c0392b'/><path d='M278 52 q10 18 0 36' stroke='%23c0392b'/><path d='M50 126 V64 Q70 40 150 52'/><path d='M278 88 q30 40 40 92 h-62'/><circle cx='210' cy='180' r='5' fill='%23222'/><circle cx='256' cy='180' r='5' fill='%23222'/><path d='M210 180 L250 158'/><path d='M205 180 H150 V126 H100'/><text x='250' y='36' text-anchor='middle' font-family='sans-serif' font-size='15' fill='%23222' stroke='none'>Eisennagel mit Spule</text><text x='236' y='214' text-anchor='middle' font-family='sans-serif' font-size='15' fill='%23222' stroke='none'>Taster (offen)</text><text x='75' y='232' text-anchor='middle' font-family='sans-serif' font-size='15' fill='%23222' stroke='none'>Flachbatterie</text></svg>",
+     "breite": 52,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "Bauplan: Der Taster schließt den Stromkreis.",
+     "typ": "bild",
+     "ratio": 0.6666666666666666
+    },
+    {
+     "anw": "Vermutung: Was passiert mit der Kraft, wenn ihr öfter wickelt?",
+     "loesung": "Beispiel: Der Magnet wird stärker.",
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Windungen",
+       "1. Messung",
+       "2. Messung",
+       "3. Messung",
+       "mittlerer Wert"
+      ],
+      [
+       "20",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "40",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "60",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 4,
+     "sp": 5,
+     "kopf": true,
+     "kopfSp": true,
+     "zh": 9,
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Ordnet die drei Zahlen jeder Zeile der Größe nach. Die mittlere ist euer mittlerer Wert. Schreibt den Satz: Je mehr Windungen, desto …",
+     "loesung": "Je mehr Windungen, desto mehr Büroklammern hält der Magnet.",
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Zweiter Test: Verändert nur eine Sache (zum Beispiel Holzstab statt Nagel). Was vermutet und was seht ihr?",
+     "loesung": "Beispiel: Mit Holzstab hängen keine oder kaum Klammern. Der Eisenkern macht den Magneten viel stärker.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

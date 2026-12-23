@@ -1,0 +1,576 @@
+{
+ "thema": "deutsch/literarisches-lernen",
+ "titel": "„Ist mir doch egal!“ Standbilder zeigen, was Ida wirklich fühlt",
+ "kurz": "Die Kinder bauen Standbilder zu Idas Abschied, sprechen die Gedanken der Figuren und belegen sie mit Sätzen aus dem Text.",
+ "klasse": "3",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "In einer Geschichte Reden und Handeln einer Figur von ihren Gedanken und Gefühlen unterscheiden und die Deutung mit Textstellen begründen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+   "quelle": {
+    "id": "th26-d-textwissen",
+    "t": "Fachbegriffe in der Auseinandersetzung mit Texten und Medien verwenden"
+   }
+  },
+  "grobziel2": "Textaussagen beim Lesen mit Stellen belegen",
+  "grobMeta2": {
+   "th": [
+    "methode"
+   ],
+   "kb": "Lesen",
+   "quelle": {
+    "id": "th10-d-6",
+    "t": "Aussagen mit Textstellen belegen,"
+   }
+  },
+  "kinderziel": "Heute finden wir heraus, was Ida sagt und was sie in Wirklichkeit fühlt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an einer Textstelle",
+     "mass": "passend",
+     "inhalt": "die Gedanken einer Figur",
+     "op": "formulieren"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+    "diff": {
+     "an": true,
+     "basis": "mit den Gefühlskarten und dem Satzanfang „Ich bin …, weil …“",
+     "erw": "ohne Karten und mit zwei Gefühlen, die gleichzeitig da sind"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Vierergruppe",
+     "mass": "mit Mimik und Körperhaltung",
+     "inhalt": "eine Textstelle als Standbild",
+     "op": "darstellen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+    "diff": {
+     "an": true,
+     "basis": "als Figur, die von zwei Bauleitern geformt wird",
+     "erw": "als Bauleitung, die jede Haltung mit einem Wort aus dem Text begründet"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "auf dem Blatt",
+     "mass": "mit einem Satz aus der Geschichte",
+     "inhalt": "den Unterschied zwischen Gesagtem und Gedachtem",
+     "op": "belegen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "III",
+    "kb": "Lesen",
+    "diff": {
+     "an": true,
+     "basis": "mit den Zeilennummern und dem schon eingetragenen Gesagten",
+     "erw": "mit selbst gewählter Stelle für Lena und deren Wandel"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "im Abschlussgespräch",
+     "mass": "an Beispielen",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum jemand das Gegenteil von dem sagen kann, was er fühlt"
+    },
+    "th": [
+     "selbst",
+     "sach"
+    ],
+    "ab": "III",
+    "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+    "diff": {
+     "an": true,
+     "basis": "mit einem Beispiel aus der Geschichte",
+     "erw": "mit dem Vergleich beider Figuren"
+    }
+   }
+  ],
+  "vorher": [
+   {
+    "t": "Text und Arbeitsblatt kopieren, Stellenkarten und Gefühlskarten ausschneiden",
+    "tage": 2
+   },
+   {
+    "t": "Die Geschichte einmal laut lesen und die Pausen nach „Babys“ und nach „geht“ einüben",
+    "tage": 1
+   },
+   {
+    "t": "Ein geknüpftes oder gedrehtes Armband aus Garn bereitlegen",
+    "tage": 1
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Hinführung: Ein Armband",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Brainstorming"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Legt ein geknüpftes Armband auf ein Tuch und wartet.\nFragt: „Wofür könnte jemand so etwas knüpfen?“\nSagt: „Heute hört ihr von Ida und Lena. Achtet darauf, was die beiden sagen und was sie tun.“",
+    "kinder": "Vermuten: „Für eine Freundin.“, „Zum Geburtstag.“, „Zum Abschied.“\nNennen, woran man merkt, dass ein Geschenk wichtig ist.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Armband aus Garn"
+     }
+    ],
+    "kommentar": "Ein echter Gegenstand weckt Vermutungen und gibt dem Text einen Anker. Die Hörfrage lenkt von Beginn an auf den Unterschied von Sagen und Tun.",
+    "kommentarAp": "Der stille Anfang lädt alle zum Vermuten ein. Jede Idee wird ohne Bewertung gehört."
+   },
+   {
+    "phase": "Die Geschichte hören",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vorlesen",
+     "Blitzlicht"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Liest „Idas Abschied“ langsam vor und macht Pausen nach „Babys“ und nach „Sie dreht sich nicht um“.\nFragt nach dem Vorlesen: „Mag Ida Lena? Daumen hoch, quer oder runter.“\nNotiert die Zahl jeder Meinung an der Tafel.\nSagt: „Das prüfen wir mit dem Text.“",
+    "kinder": "Hören zu und reagieren leise bei „Babys“.\nStimmen mit dem Daumen ab und nennen kurze Gründe: „Sie ist gemein.“, „Sie nimmt es aber mit.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Das erste Urteil ist schnell und wird sichtbar festgehalten. Am Ende kann jedes Kind merken, ob sich seine Meinung geändert hat.",
+    "kommentarAp": "Die Meinung zeigen, ohne sprechen zu müssen, senkt die Schwelle. Alle Urteile bleiben gleich gültig, bis der Text geprüft ist."
+   },
+   {
+    "phase": "Standbilder bauen",
+    "min": 9,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Standbild",
+     "Textarbeit"
+    ],
+    "tz": [
+     2,
+     1
+    ],
+    "lehrer": "Bildet sechs Vierergruppen. Jede bekommt eine Stellenkarte: A Geschenk, B Stein, C Auto, je zweimal.\nSagt: „Zwei sind Figuren, zwei bauen. Fragt euch: Wie steht Ida? Wohin schaut sie? Welches Wort sagt euch das?“\nGeht herum und fragt: „Was zeigt die Hand? Was das Gesicht?“",
+    "kinder": "Lesen ihre Stelle noch einmal und unterstreichen ein wichtiges Wort.\nZwei Kinder werden zu Figuren (Ida und Lena, bei C Ida und Mama), zwei stellen Kopf, Arme und Blick ein.\nProben das Einfrieren: auf drei still stehen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Stellenkarten"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Die Kinder übersetzen Wörter in Haltungen und entscheiden dabei, was die Figur fühlt, auch wenn sie es nicht sagt.",
+    "kommentarAp": "Bauleiter fassen Figuren nur an, wenn diese einverstanden sind, sonst zeigen sie es vor. So fühlt sich niemand bedrängt.",
+    "auftrag": [
+     "9 Minuten",
+     "lesen, bauen, proben",
+     "zu viert",
+     "Stellenkarte mit dem Textausschnitt",
+     "Das Bild steht still und alle wissen ihre Rolle",
+     "Die Bauleiter schauen von vorn auf das Bild",
+     "Baut ein Standbild zu eurer Stelle."
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Figur sein: nimmt die Haltung an, die die Bauleiter zeigen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Bauleitung: stellt Haltung und Blick ein und nennt zu jeder Entscheidung ein Wort aus dem Text."
+     }
+    ]
+   },
+   {
+    "phase": "Gedankenstimmen",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Standbild",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1,
+     2,
+     4
+    ],
+    "lehrer": "Ruft nacheinander je eine Gruppe zu A, B und C nach vorn. Die Figuren frieren ein.\nBerührt eine Figur an der Schulter: „Was denkt sie jetzt? Sprich einen Satz mit ich.“\nLässt die Klasse prüfen: „Welcher Satz aus dem Text passt dazu?“\nHolt die zweite Gruppe derselben Stelle dazu: „Habt ihr es anders gebaut? Warum?“\nZählt zum Schluss erneut mit dem Daumen: „Mag Ida Lena?“",
+    "kinder": "Figuren sprechen Gedanken, zum Beispiel: „Wenn ich es nehme, muss ich weinen.“\nKlasse belegt: „In ihrer Faust hält sie das Armband fest.“\nZweite Gruppen beschreiben ihren Unterschied.\nStimmen noch einmal ab und vergleichen mit der ersten Zahl.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Gefühlskarten"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel"
+     }
+    ],
+    "kommentar": "Das Tippen auf die Schulter trennt das Gesagte vom Gedachten sichtbar. Die Frage nach dem Textsatz verhindert freies Ausdenken.",
+    "kommentarAp": "Wer keinen Gedanken weiß, darf den Satzanfang von der Gefühlskarte nehmen oder an die Gruppe abgeben. Niemand wird bloßgestellt."
+   },
+   {
+    "phase": "Sagen und Denken schriftlich",
+    "min": 9,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Schreiben"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Sagt: „Auf dem Blatt steht, was Ida sagt oder tut. Schreibt, was sie dabei denkt oder fühlt.“\nZeigt die erste Zeile und lässt ein Kind laut einen Vorschlag machen.\nGibt Kindern mit Mühe die Gefühlskarten.\nHört bei einigen nach: „Welche Zeile im Text zeigt das?“",
+    "kinder": "Füllen die Tabelle aus und schreiben zum Beispiel „Ich will nicht weinen.“\nTragen zu jeder Stelle die Zeilennummer ein.\nBearbeiten die Sternaufgaben zu Lena.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Gefühlskarten"
+     }
+    ],
+    "kommentar": "Nach dem Spielen hat jedes Kind Bilder und Sätze im Kopf und muss nun selbst entscheiden. Die Schriftform hält die Deutung fest.",
+    "kommentarAp": "Die Einzelarbeit ist nach viel Bewegung eine ruhige Zeit. Unterschiedliche Antworten sind ausdrücklich erwünscht.",
+    "auftrag": [
+     "9 Minuten",
+     "schreiben",
+     "allein",
+     "Gefühlskarten und Zeilennummern",
+     "Alle Zeilen der Tabelle haben einen Gedanken",
+     "Sitznachbar liest eine Zeile und nennt die Textstelle",
+     "Schreibt, was Ida wirklich denkt."
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Gefühlskarten neben dem Blatt, die Zeilen der Tabelle mit „Ich bin …, weil …“."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zusätzlich die Aufgaben mit zwei und drei Sternen zu Lena."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Warum das Gegenteil?",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Fragt: „Warum sagt jemand das Gegenteil von dem, was er fühlt?“\nLässt eine Antwort an Ida festmachen, eine an Lena.\nSagt: „Ihr müsst nichts von euch erzählen. Ihr dürft aber eine Figur aus einem Buch nennen.“\nFragt: „Ändert sich eure Meinung vom Anfang?“",
+    "kinder": "Überlegen: „Damit man nicht weint.“, „Weil es weh tut.“, „Damit die andere nicht merkt, wie wichtig sie ist.“\nVergleichen mit Lena, die rot wird und still bleibt.\nZeigen mit dem Daumen, ob sich die Meinung geändert hat.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel mit der ersten Abstimmung"
+     }
+    ],
+    "kommentar": "Die Frage führt vom Einzelfall zur Einsicht und lässt mehrere Antworten gelten. Der Vergleich mit der ersten Abstimmung zeigt Umdenken.",
+    "kommentarAp": "Das Gespräch braucht keine privaten Beispiele. Jede Begründung zählt."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Ein Brief von Ida",
+   "min": 6,
+   "soz": [
+    "ea"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Schreiben"
+   ],
+   "tz": [
+    1,
+    3
+   ],
+   "lehrer": "Sagt: „Ida sitzt im Auto und hat einen Zettel. Was würde sie Lena schreiben, wenn sie sich traut? Drei Sätze.“",
+   "kinder": "Schreiben auf die Rückseite, zum Beispiel: „Liebe Lena, ich habe das Band nicht weggeworfen.“\nLesen freiwillig vor.",
+   "medien": [
+    {
+     "typ": "blatt",
+     "ref": "b1"
+    }
+   ],
+   "kommentar": "Lohnt sich für schnelle Gruppen und Kinder. Der Brief macht aus dem Gedachten einen ehrlichen Satz und zeigt den Abstand zum Gesagten."
+  },
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Stellenkarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "A Das Geschenk\nLena: „Ich hab was für dich.“\nIda schaut nur kurz hin. „Das ist was für Babys“, sagt sie."
+     },
+     {
+      "v": "B Der Stein\nLena wird rot. Ida kickt einen Stein gegen die Mauer. Dann stopft sie das Armband in die Tasche und geht."
+     },
+     {
+      "v": "C Das Auto\nDas Haus wird kleiner. „Alles gut?“, fragt Mama. „Ist mir doch egal“, sagt Ida. In ihrer Faust hält sie das Armband fest."
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Gefühlskarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "basis",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "traurig"
+     },
+     {
+      "v": "wütend"
+     },
+     {
+      "v": "verlegen"
+     },
+     {
+      "v": "enttäuscht"
+     },
+     {
+      "v": "einsam"
+     },
+     {
+      "v": "ängstlich"
+     },
+     {
+      "v": "Ich bin …, weil …"
+     }
+    ]
+   }
+  ],
+  "sachanalyse": "Innen und außen\n– Wer eine Figur nachvollzieht, muss vor allem ihr Inneres mit ihrem äußeren Handeln zusammenbringen [[spin06ll 9–10]]\n– Anfangs verstehen Kinder Texte meist aus der Sicht nur einer Figur, später setzen sie Figuren zueinander in Beziehung [[spin06ll 9–10]]\n– Beim Nachvollziehen wechseln Nähe und Abstand: Man findet Eigenes wieder und erlebt die Figur zugleich als fremd [[spin06ll 9–10]]\nZusammenhänge im Text\n– Manches versteht man erst, wenn man mehrere Textstellen verbindet [[spin06ll 10]]\n– Was im Alltag zufällig wäre, gewinnt im Text Bedeutung [[spin06ll 10]]\nDarstellen und Deuten\n– Gestik, Bild und Szene sind Wege, Eindrücke zu verarbeiten [[duncker99 12–15]]\n– Zu den Fähigkeiten im Literaturunterricht gehören das szenische Gestalten und das Aushalten von Mehrdeutigkeit [[zabka24 1–3]]\n– Literatur gibt heute Anlass, über sich und andere nachzudenken, statt Vorbilder zu liefern [[zabka24 3–4]]\n– Methoden brauchen ein klares Ziel, sonst wird aus dem Spielen bloßes Tun [[spin06ll 15–16]]",
+  "material": "1 Armband aus Garn, Tafel, je Kind Bleistift, Platz für sechs Standbilder",
+  "notizen": "Plan B\n– Standbilder sind zu unruhig: Nur drei Gruppen bauen vorn, die anderen beschreiben die Haltung am Platz.\n– Zeit knapp: Nur Stelle A und C, die Tabellenzeile B zu Hause oder am nächsten Tag.\nErwartete Ergebnisse\n– A: Ida will nicht zeigen, wie sehr sie sich freut oder wie traurig sie ist.\n– B: Der Stein steht für Wut oder Kummer, sie dreht sich nicht um, damit Lena keine Tränen sieht.\n– C: Die Faust zeigt, dass ihr das Band wichtig ist, obwohl sie „egal“ sagt.\nSicherheit\n– Beim Stein kickt niemand wirklich; nur die Bewegung zeigen.\n– Berühren nur an der Schulter und nur mit Einverständnis.",
+  "lernvoraussetzungen": "Die Kinder lesen kurze erzählende Texte selbstständig, können in Gruppen Rollen verteilen und eine Meinung mit einem Satz begründen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "einen kurzen Text sinnverstehend hören und lesen",
+     "kb": "sach",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "in der Gruppe Rollen absprechen und einfrieren",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "einzelne Wörter im Text wiederfinden",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Kinder verstehen die Geschichte zunächst nur aus der Sicht einer Figur, etwa Lenas: Ida ist gemein.",
+     "b": [
+      "spin06ll",
+      "9–10"
+     ]
+    },
+    {
+     "t": "Manche Kinder nehmen „Ist mir doch egal“ wörtlich."
+    }
+   ],
+   "kons": [
+    {
+     "art": "diff",
+     "t": "Gefühlskarten und Satzanfang für Kinder, die schwer formulieren"
+    },
+    {
+     "art": "diff",
+     "t": "Bauleitung und Sternaufgaben für sichere Leserinnen und Leser"
+    },
+    {
+     "art": "sprache",
+     "t": "Wörter wie „verlegen“ an einer Haltung zeigen"
+    },
+    {
+     "art": "orga",
+     "t": "Plätze für die sechs Gruppen vorher festlegen"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "dida": {
+   "exemplar": "Idas Satz „Ist mir doch egal“ steht für die vielen Stellen in Geschichten, an denen Figuren anders reden, als sie fühlen. Wer hier gelernt hat, Handlungen wie die geballte Faust gegen die Worte zu halten, kann auch beim nächsten Buch nach dem Inneren fragen.",
+   "gegenwart": "Abschiede, Umzüge und Sätze wie „Mir doch egal“ kennen Kinder dieses Alters, ob aus dem eigenen Erleben oder von anderen. Auch Freundschaftsbänder sind ihnen vertraut. Die Geschichte bietet einen Ort, darüber zu sprechen, ohne selbst betroffen zu wirken.",
+   "zukunft": "In Klasse 4 deuten die Kinder Figuren und Handlungen und belegen Deutungen mit Textstellen. Dafür ist der Schritt vom Gesagten zum Gemeinten die Grundlage. Auch Gespräche über Streit und Versöhnung profitieren davon.",
+   "struktur": "Drei Ebenen stehen gegeneinander: was Ida sagt, was sie tut und was in ihr vorgeht. Die Handlungen sind die Brücke vom Außen zum Innen. Dazu kommt Lena, die denselben Augenblick ganz anders erlebt, weil sie nur das Sagen sieht.",
+   "zugang": "Die Kinder bauen die Szene mit dem eigenen Körper nach und müssen dafür Blick und Hände festlegen. Dabei wird fragwürdig, warum Ida etwas tut, das zu ihren Worten nicht passt. Die zweite Abstimmung macht den Wandel im Urteil spürbar.",
+   "reduktion": "Der Text ist kurz, hat zwei Figuren und drei Stellen. Ursachen des Umzugs und eine Versöhnung bleiben offen, damit das Innere nicht von außen erklärt wird. Die Lehre wird nicht festgelegt. Die Faust bleibt mehrdeutig, auch Wut auf sich selbst ist eine tragfähige Deutung.",
+   "methodik": "Vorlesen vor dem Selberlesen gibt allen denselben ersten Eindruck. Standbilder kommen vor dem Schreiben, weil die Haltung zu Gedanken führt, die sich dann leichter formulieren lassen. Jede Stelle wird doppelt gebaut, damit Unterschiede sichtbar werden. Ein bloßes Unterrichtsgespräch würde nur wenige Kinder erreichen.",
+   "diff": "Alle bauen und schreiben zu Ida. Basis: Figur sein, Gefühlskarten, Satzanfang. Erweitert: Bauleitung mit Textwort, zwei Sternaufgaben zu Lenas Wandel. Die Lehrkraft vergibt die Bauleitung an Kinder, die die Stellenkarte ohne Hilfe lesen, und entscheidet bei der Einzelarbeit nach dem ersten Satz, wer Karten braucht.",
+   "schwierig": "„Ida ist einfach böse“: auf die Faust zeigen und fragen, warum man Unwichtiges so fest hält. Kinder spielen albern: auf drei einfrieren und erneut beginnen. Gedanken werden zu langen Erzählungen: nur ein Satz mit „ich“."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können an einer Textstelle passend die Gedanken einer Figur formulieren.",
+   "Die Schülerinnen und Schüler können in der Vierergruppe mit Mimik und Körperhaltung eine Textstelle als Standbild darstellen.",
+   "Die Schülerinnen und Schüler können auf dem Blatt mit einem Satz aus der Geschichte den Unterschied zwischen Gesagtem und Gedachtem belegen.",
+   "Die Schülerinnen und Schüler können im Abschlussgespräch an Beispielen begründen, warum jemand das Gegenteil von dem sagen kann, was er fühlt."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Idas Abschied: sagen und denken",
+   "s": {
+    "titel": "Idas Abschied",
+    "groesse": 13,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "typ": "lesetext",
+     "anw": "Lies die Geschichte. Die Zahlen am Rand helfen dir beim Belegen.",
+     "text": "eigen",
+     "titel": "Idas Abschied",
+     "eigenText": "Morgen zieht Ida weg. Am Nachmittag treffen sich Ida und Lena zum letzten Mal an der Mauer.\n\nLena hält die Hände hinter dem Rücken. „Ich hab was für dich“, sagt sie. Es ist ein Armband aus blauem und gelbem Garn. Sie hat drei Abende daran geknüpft.\n\nIda schaut nur kurz hin. „Das ist was für Babys“, sagt sie.\n\nLena wird rot. Ida kickt einen Stein gegen die Mauer. Noch einen. Dann nimmt sie das Armband, stopft es in die Jackentasche und geht. Sie dreht sich nicht um.\n\nLena bleibt stehen, bis Ida um die Ecke ist.\n\nAm nächsten Morgen sitzt Ida im Auto. Das Haus wird kleiner. Mama fragt: „Alles gut?“\n\n„Ist mir doch egal“, sagt Ida und schaut aus dem Fenster. In ihrer Faust hält sie das Armband so fest, dass die Fingernägel in die Haut drücken.",
+     "eigenFragen": "★ Welcher Satz zeigt, dass Ida das Armband nicht egal ist? Schreibe ihn auf. = In ihrer Faust hält sie das Armband so fest, dass die Fingernägel in die Haut drücken.",
+     "nummern": true,
+     "niveaus": [
+      "1"
+     ],
+     "zeilen": 2,
+     "lin": "3"
+    },
+    {
+     "typ": "umbruch"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Schreibe die Zeile auf und was Ida dabei denkt oder fühlt.",
+     "z": 0
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Ida sagt oder tut",
+       "Zeile",
+       "Ida denkt oder fühlt"
+      ],
+      [
+       "„Das ist was für Babys.“",
+       "[5]",
+       "[Ich will nicht weinen.]"
+      ],
+      [
+       "Sie kickt Steine und dreht sich nicht um.",
+       "[6 und 7]",
+       "[Ich bin so traurig.]"
+      ],
+      [
+       "„Ist mir doch egal.“",
+       "[10]",
+       "[Ich vermisse Lena.]"
+      ]
+     ],
+     "zl": 4,
+     "sp": 3,
+     "kopf": true,
+     "zh": 18,
+     "breiten": "inhalt",
+     "senk": "mitte"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Was denkt Lena, als Ida geht? Schreibe einen Satz in der Ich-Form.",
+     "z": 2,
+     "niveau": 2,
+     "loesung": "Zum Beispiel: Ich glaube, ich bin ihr ganz egal."
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Stell dir vor, Lena sieht im Auto Idas Faust. Was denkt sie jetzt? Was ist anders als vorher?",
+     "z": 3,
+     "niveau": 3,
+     "loesung": "Zum Beispiel: Vorher dachte ich, ich bin ihr egal. Jetzt weiß ich, dass sie traurig ist."
+    }
+   ]
+  }
+ ]
+}

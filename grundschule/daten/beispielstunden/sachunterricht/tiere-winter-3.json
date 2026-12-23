@@ -1,0 +1,797 @@
+{
+ "thema": "sachunterricht/tiere-winter",
+ "titel": "Welche Maus kühlt zuerst aus? Fell, Federn und Laub im Test",
+ "kurz": "Die Gruppen planen einen fairen Versuch mit warmen Gläschen, messen nach dem Frieren und erklären, was Fell, Federn und Laub mit Luft zu tun haben.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Mit einem fairen Versuch untersuchen, wie Fell, Federn und Laub die Wärme eines Körpers zurückhalten",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-8",
+    "t": "unter Anleitung Beobachtungen, Versuche und Experimente planen und durchführen"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, welche Hülle eine kleine Maus am besten warm hält und warum.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit den Planungskarten in der Gruppe",
+     "mass": "vollständig",
+     "inhalt": "die Bedingungen eines fairen Vergleichs",
+     "op": "festlegen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Auswählen der Karten „gleich“ und „verschieden“",
+     "erw": "mit einer Begründung, warum auch die nackte Maus eine Tüte bekommt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit dem Thermometer",
+     "mass": "sorgfältig",
+     "inhalt": "die Temperaturen der Gläschen und ihre Unterschiede",
+     "op": "ermitteln"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "bei den vier trockenen Mäusen mit der Rechenhilfe",
+     "erw": "auch bei der nassen Maus"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an den Messwerten der Gruppe",
+     "mass": "in ganzen Sätzen",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "dass eine Hülle mit viel festgehaltener Luft die Wärme länger beim Körper hält"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satz „Am wärmsten blieb …, weil … Luft …“",
+     "erw": "zusätzlich für die nasse Maus, warum Deckhaar und Deckfedern wichtig sind"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Beispiel der eigenen Winterjacke",
+     "mass": "mit passenden Wörtern",
+     "inhalt": "die Schichten eines Winterfells oder Gefieders",
+     "op": "vergleichen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den Bildwörtern außen und innen",
+     "erw": "mit den Wörtern Deckhaar, Unterwolle, Daunen und Deckfedern"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Die aufgeplusterte Amsel",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Erzählen",
+     "Brainstorming"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Zeigt das Bild der Amsel und erzählt: „Heute früh sind es draußen nur wenige Grad. Die Amsel sitzt ganz rund und dick auf dem Zaun, als hätte sie zwei Nummern größer angezogen.“\nFragt: „Wozu macht sie das?“\nSammelt Vermutungen an der Tafel.\nStellt die Forscherfrage: „Welche Hülle hält eine kleine Maus am besten warm?“ Zeigt die Gläschen mit warmem Wasser: „Das sind unsere Mäuse.“",
+    "kinder": "Vermuten: „Sie friert“, „Sie macht sich groß“, „Da ist Luft zwischen den Federn“.\nLesen die Forscherfrage und nennen Hüllen, die sie prüfen wollen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Bild Amsel"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Gläschen mit Wasser"
+     }
+    ],
+    "kommentar": "Die Beobachtung aus dem Alltag wird zu einer prüfbaren Frage. Das Gläschen ersetzt ein Tier, an dem man nicht messen darf."
+   },
+   {
+    "phase": "Versuch planen: Was muss gleich sein?",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Think-Pair-Share",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Teilt 6 Vierergruppen ein und gibt die Planungskarten aus.\nSagt: „Legt jede Karte nach gleich oder verschieden. Überlegt dann: Was passiert, wenn eine Maus mehr Wasser bekommt?“\nZeigt die Tüten: „Watte, Federn, Laub. Was bekommt die nackte Maus?“\nHält die Regel an der Tafel fest: Nur die Füllung ist verschieden.",
+    "kinder": "Legen die Karten in zwei Häufchen.\nBegründen: „Mehr Wasser bleibt länger warm, dann ist der Vergleich unfair.“\nSchlagen vor: „Die nackte Maus bekommt auch eine Tüte, aber leer.“\nTragen ihre Vermutung in die Tabelle ein.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Planungskarten"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die Kinder finden selbst, dass nur eines verändert werden darf. Die leere Tüte zeigt, dass es um die Füllung geht, nicht um die Tüte.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Ordnet die Karten in gleich und verschieden und sagt zu einer Karte, warum."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Begründet, warum auch die nackte Maus eine Tüte bekommt und warum alle am selben Platz stehen."
+     }
+    ]
+   },
+   {
+    "phase": "Mäuse einpacken und messen",
+    "min": 10,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Füllt selbst jedes Gläschen mit 100 ml warmem Wasser (etwa 40 °C) und erinnert: „Nicht heißer als Badewasser.“\nZeigt, wie man das Thermometer hineinhält, wartet, bis die Zahl ruht, und abliest.\nGeht herum, prüft gleiche Mengen und festen Deckel.",
+    "kinder": "Schrauben die Deckel zu, stecken jedes Gläschen in die Tüte mit seiner Füllung und binden das Gummiband.\nMessen jede Maus und tragen den Startwert ein.\nStellen alle Mäuse nebeneinander draußen auf den Boden, die Lehrkraft notiert die Uhrzeit.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe 4 Gläschen (100 ml) mit Schraubdeckel, 4 Gefrierbeutel, Watte, Federn, trockenes Laub, 4 Gummiringe, 1 Thermometer"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Thermoskanne mit warmem Wasser, 1 Messbecher"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Gleiche Mengen und Startwerte sind hier kein Vorsatz, sondern werden gemessen und aufgeschrieben.",
+    "auftrag": [
+     "10 Minuten",
+     "Packt eure Mäuse ein und messt den Start.",
+     "In der Vierergruppe: Einpacken, Messen, Ablesen, Eintragen",
+     "Messregel an der Tafel, Lehrkraft",
+     "Fertig, wenn alle Startwerte stehen.",
+     "Zwei Kinder lesen jeden Wert ab.",
+     "Versuch Winterfell, Startmessung"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Vier Mäuse: leere Tüte, Watte, Federn, Laub."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Packt zusätzlich eine fünfte Maus in nasse Watte, gleich viel wie bei der trockenen."
+     }
+    ]
+   },
+   {
+    "phase": "Während die Mäuse frieren: Forschen an der Jacke",
+    "min": 27,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Lernwerkstatt",
+     "Bewegungspause"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Legt je Gruppe eine Winterjacke, Daunen, eine feste Feder und ein Stück Kunstfell aus.\nSagt: „Findet die Schichten. Was liegt außen, was innen?“\nVerteilt den Infotext und hilft beim Lesen.\nUnterbricht nach 15 Minuten für 4 Minuten „Kuschelwärme“: erst einzeln stehen, dann dicht zusammen wie Mäuse im Nest.",
+    "kinder": "Befühlen Jacke, Federn und Fell, pusten darauf und vergleichen.\nLesen den Text, beschriften eine Zeichnung außen und innen.\nStehen erst einzeln, dann dicht beieinander und sagen, was sie spüren.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 Winterjacke, 1 Handvoll Daunenfedern, 2 Deckfedern, 1 Stück Kunstfell, 1 Lupe"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Infotext Fell und Federn"
+     },
+     {
+      "typ": "frei",
+      "name": "je Kind 1 Zettel für die Zeichnung"
+     }
+    ],
+    "kommentar": "Die Wartezeit wird zum zweiten Zugang: Was der Versuch misst, lässt sich an der Jacke sehen und fühlen.",
+    "auftrag": [
+     "27 Minuten",
+     "Sucht die Schichten in Jacke, Feder und Fell.",
+     "In der Vierergruppe",
+     "Infotext, Lupe",
+     "Fertig, wenn die Zeichnung beschriftet ist.",
+     "Partnerkind prüft außen und innen.",
+     "Forschen an der Jacke"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zeichnet die Jacke mit „außen“ und „innen“ und zeigt, wo Luft sitzt."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Beschriftet mit Deckhaar, Unterwolle, Daunen und Deckfedern und erklärt, was die äußere Schicht tut."
+     }
+    ]
+   },
+   {
+    "phase": "Nachmessen",
+    "min": 8,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch",
+     "Beobachten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Holt mit den Gruppen die Mäuse herein und erinnert: „Erst die leere Tüte, dann die anderen, ohne lange zu warten.“\nLässt die Unterschiede rechnen und kontrollieren.",
+    "kinder": "Messen zügig, tragen die Endwerte ein und rechnen Start minus Ende.\nVergleichen mit der Vermutung.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "die Gläschen"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Thermometer je Gruppe"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Die Reihenfolge ist für alle Gruppen gleich, damit die Werte vergleichbar bleiben."
+   },
+   {
+    "phase": "Auswerten: Was hält die Wärme?",
+    "min": 17,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Lässt die Säulen im Diagramm ausmalen.\nSammelt die Werte aller Gruppen an der Tafel: „Was ist bei allen gleich, wo gibt es Unterschiede?“\nFragt: „Watte, Federn, Laub sind nicht warm. Woher kommt dann die Wärme?“\nEntwickelt den Forschersatz: Die Wärme kommt vom warmen Wasser, die Hülle hält Luft fest und lässt die Wärme langsamer weg.",
+    "kinder": "Malen je Maus eine Säule, lesen ihre Werte vor.\nSagen: „Die nackte Maus ist am kältesten.“\nAntworten: „Die Wärme ist vom Wasser. Die Hülle hält Luft fest.“\nSchreiben den Forschersatz.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Erst die Zahlen aller Gruppen zeigen, dass das Ergebnis nicht Zufall ist. Die Frage nach der Herkunft der Wärme räumt die Idee ab, Fell heize.",
+    "auftrag": [
+     "17 Minuten",
+     "Malt die Säulen und schreibt den Forschersatz.",
+     "Allein, dann in der Gruppe vergleichen",
+     "Satzanfang auf dem Bogen",
+     "Fertig, wenn Säulen und Satz da sind.",
+     "Vergleich mit den Gruppenwerten an der Tafel",
+     "Protokoll Seite 2"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Malt vier Säulen und ergänzt den Satzanfang."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Malt auch die nasse Maus und erklärt den Unterschied mit dem Deckhaar."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Zurück zur Amsel",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Zeigt wieder die Amsel: „Warum plustert sie sich auf?“\nFragt: „Was haben unsere Mäuse, was die Amsel hat? Was fehlt ihnen?“\nFragt: „War unser Vergleich fair?“\nDaumenprobe: „Ich kann erklären, warum Fell und Federn wärmen.“",
+    "kinder": "Erklären: „Zwischen den Federn ist dann mehr Luft.“\nSagen: „Die Maus frisst nichts und macht keine eigene Wärme.“\nNennen eine Störung im Versuch, zum Beispiel „Ein Gläschen stand in der Sonne“.\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Bild Amsel"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Die Übertragung auf die Amsel prüft, ob die Erklärung trägt. Die Grenze des Modells wird mitgenannt."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Ein Winterfell entwerfen",
+   "min": 10,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    3,
+    4
+   ],
+   "lehrer": "Sagt: „Eure Maus lebt an einem nassen, windigen Platz. Zeichnet ihre Hülle mit zwei Schichten und erklärt jede.“",
+   "kinder": "Zeichnen und beschriften: außen etwas gegen Wind und Wasser, innen etwas Luftiges. Erklären dem Partnerpaar.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Rückseite des Zettels, Stifte"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn das Auswerten schnell geht. Die Kinder wenden an, was sie über Luft und Nässe gefunden haben, auf eine neue Lage."
+  },
+  "vorher": [
+   {
+    "t": "Probeversuch draußen mit dem eigenen Material: Nach 27 Minuten muss die leere Tüte mindestens 4 Grad mehr verloren haben als die Watte, sonst Gläschen kleiner wählen oder länger warten",
+    "tage": 3
+   },
+   {
+    "t": "30 gleiche Gläschen (etwa 100 ml) mit Deckel, 6 Thermometer, Watte, Federn, trockenes Laub und Gefrierbeutel besorgen",
+    "tage": 7
+   },
+   {
+    "t": "Wetter prüfen: Über 10 °C die Mäuse in Kühltaschen mit Kühlakkus stellen",
+    "tage": 1
+   },
+   {
+    "t": "Thermoskanne mit etwa 40 °C warmem Wasser füllen, Tüten vorfüllen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Welche Hülle hält eine Maus am besten warm?\n\nNur die Füllung ist verschieden.\nGleich: Gläschen, Wassermenge, Start, Platz, Zeit\n\nMessen: Start minus Ende = so viel kälter\n\nForschersatz: Die Hülle hält Luft fest. Darum geht die Wärme langsamer weg."
+   },
+   {
+    "id": "k2",
+    "name": "Planungskarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Größe des Gläschens",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Wassermenge",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Temperatur am Start",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Platz draußen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Zeit im Freien",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Füllung der Tüte",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Infotext Fell und Federn",
+    "art": "text",
+    "text": "Vögel bekommen im Winter ein dichteres Federkleid, viele Säugetiere ein dickes Winterfell.\nNah am Körper liegen feine Haare (Unterwolle) oder Daunen. Dazwischen ist viel Luft.\nDie Körperwärme wärmt diese Luft. Fell und Federn halten sie fest, damit der Wind sie nicht wegweht.\nDarüber liegen Deckhaar oder Deckfedern. Sie schützen.\nGute Winterjacken sind ähnlich gebaut: außen fest gegen Wind und Wasser, innen leicht und voller Luft."
+   }
+  ],
+  "sachanalyse": "Wärme halten\n– Der menschliche Körper hat ungefähr 37 °C, verliert er zu viel Wärme, ist das gefährlich [[hdw 2]]\n– Viele Säugetiere bekommen ein dickes Winterfell, Vögel ein dichteres Federkleid [[hdw 3]]\n– Die Luft zwischen Haaren oder Federn wird vom Körper gewärmt und festgehalten, so wird wenig Wärme abgegeben [[hdw 3]]\n– Daunen und Unterwolle liegen nah am Körper, Deckfedern und Deckhaar schützen darüber [[hdw 4]]\n– Winterjacken sind ähnlich in Schichten gebaut [[hdw 4]]\nDer Vergleich im Versuch\n– Zwei kleine Gefäße mit warmem, nicht heißem Wasser stellen Mäuse dar, eine bekommt ein Fell, beide liegen eine halbe bis ganze Stunde im Freien [[hdw 16]] [[hdw 17]] [[hdw 18]]\n– Die unverpackte Maus gleicht sich etwa der Umgebung an, die verpackte kühlt nur wenig ab [[hdw 20]]\nTiere im Winter\n– Vögel, die bleiben, gehen aufgeplustert auf Futtersuche [[wrb 260]]\n– Auch winteraktive Tiere bewegen sich weniger und bleiben oft in Unterschlüpfen [[wrb 265]]",
+  "lernvoraussetzungen": "Die Kinder können Zahlen bis 100 subtrahieren, ein Thermometer mit Anzeige ablesen, in Vierergruppen mit Rollen arbeiten und kurze Sachtexte lesen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Temperaturen an einer Anzeige ablesen und in Tabellen eintragen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "Unterschiede zweier Zahlen bis 100 berechnen",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "eine Vermutung aussprechen und am Ergebnis prüfen",
+     "kb": "methode",
+     "tz": [
+      1,
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Fell und Federn machen warm, weil sie selbst Wärme erzeugen."
+    },
+    {
+     "t": "Eine dicke Jacke wärmt nur durch ihr Gewicht."
+    },
+    {
+     "t": "Kälte kriecht von außen in die Maus hinein."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Satzanfang, Rechenhilfe und vier Mäuse für unsichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Nasse Maus und Deckhaar-Erklärung für schnelle Gruppen",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter Fell, Federn, Luft, Wärme an der Tafel sammeln",
+     "art": "sprache"
+    },
+    {
+     "t": "Federn nur in geschlossenen Tüten, Kinder mit Allergie bekommen Watte und Laub",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "material": "Je Gruppe (6): 4 Gläschen mit Deckel (5 für schnelle Gruppen), 5 Gefrierbeutel, Watte, Federn, trockenes Laub, Gummiringe, 1 Thermometer, 1 Winterjacke, Daunenfedern, 2 Deckfedern, Kunstfell, 1 Lupe\nFür alle: 1 Thermoskanne, 1 Messbecher, 1 Bild Amsel, Handtücher, ggf. Kühltaschen",
+  "notizen": "Plan B\n– Regen: Mäuse unter dem Vordach aufstellen, alle gleich.\n– Zeit knapp: Jacke nur 15 Minuten, dann Infotext gemeinsam.\nErwartete Ergebnisse\n– Die leere Tüte kühlt am stärksten ab. Die Reihenfolge von Watte, Federn und Laub ist offen und hängt davon ab, wie dick gefüllt wurde.\n– Nasse Watte kühlt stärker ab als trockene.\nSicherheit\n– Wasser höchstens 45 °C, die Lehrkraft füllt ein. Gläser vorsichtig tragen, Scherben nur von Erwachsenen aufsammeln.\n– Laub ohne Dornen und Tierkot. Hände waschen.\n– Allergien gegen Federn vorher klären.",
+  "dida": {
+   "exemplar": "Das eingepackte Gläschen steht für jeden warmen Körper, der in Kälte Wärme verliert. An ihm lässt sich die Wirkung von Luft in Hüllen zeigen, die auch bei Jacke, Schlafsack, Nest und Hausdämmung wirkt.",
+   "gegenwart": "Die Kinder ziehen sich bei Kälte dicker an und kennen das Gefühl, dass eine nasse Jacke nicht mehr wärmt. Die aufgeplusterten Vögel am Futterhaus haben viele gesehen, ohne eine Erklärung dafür.",
+   "zukunft": "Der faire Vergleich mit nur einer Veränderung ist die Grundform jedes späteren Experiments. Wärmedämmung kehrt beim Thema Energie und Ressourcen wieder.",
+   "struktur": "Die Wärme stammt vom Körper, hier vom Wasser. Die Hülle gibt nichts hinzu, sie verlangsamt den Verlust durch festgehaltene Luft. Nässe verdrängt Luft, darum verliert sie ihre Wirkung.",
+   "zugang": "Aus der Amsel wird eine Frage, die man im Gläschen messen kann. Die Kinder legen sich mit einem Rangplatz fest und wollen wissen, ob sie recht hatten.",
+   "reduktion": "Weggelassen sind Wärmeleitung, Strahlung und Stoffwechsel. „Die Hülle hält Luft fest“ erklärt den größten Teil des Effekts. Das Gläschen ist kein Tier: Es erzeugt keine Wärme und frisst nichts. Diese Grenze wird am Schluss ausgesprochen.",
+   "methodik": "Die Planung kommt vor dem Material, sonst wird nach Gefühl eingepackt. Die Wartezeit trägt die Jackenforschung, die dieselbe Sache ohne Thermometer zeigt. Gruppenwerte an der Tafel ersetzen eine zweite Messreihe. Gläschen statt Vorführversuch geben jeder Gruppe eigene Zahlen.",
+   "diff": "Alle planen, messen und erklären. Basis hat vier Mäuse, Zuordnungskarten und Satzanfang. Erweitert packt die nasse Maus, begründet die leere Tüte und erklärt Deckhaar. Die Lehrkraft gibt die fünfte Maus nach dem ersten richtig eingetragenen Startwert.",
+   "schwierig": "Eine Gruppe füllt verschieden viel Wasser ein: am Messbecher nachfüllen lassen, bevor gemessen wird. Ein Ergebnis passt nicht: nach Deckel, Platz und Füllmenge fragen, nichts streichen. „Die Watte macht warm“: ein leeres Gläschen mit kaltem Wasser in Watte legen und am Ende messen lassen.",
+   "bildung": "Bildungsinhalt ist die Einsicht, dass Lebewesen sich durch Körperbau an Kälte anpassen und dass man solche Wirkungen prüfen kann. Die Kinder erleben, dass ein Ergebnis nur zählt, wenn der Vergleich fair war.",
+   "lernaufgabe": "„Welche Hülle hält eure Maus am besten warm? Plant den Versuch so, dass niemand sagen kann, er war unfair.“ Der zweite Satz bringt die Kinder dazu, selbst nach Bedingungen zu suchen.",
+   "momente": "Beim Planen: Schlägt ein Kind von selbst eine gleiche Bedingung vor? Beim Messen: Liest es erst ab, wenn die Zahl ruht? Beim Erklären: Nennt es Luft oder sagt es nur „warm“?"
+  },
+  "ziele": [
+   "Der Schüler kann mit den Planungskarten in der Gruppe vollständig die Bedingungen eines fairen Vergleichs festlegen.",
+   "Der Schüler kann mit dem Thermometer sorgfältig die Temperaturen der Gläschen und ihre Unterschiede ermitteln.",
+   "Der Schüler kann an den Messwerten der Gruppe in ganzen Sätzen erklären, dass eine Hülle mit viel festgehaltener Luft die Wärme länger beim Körper hält.",
+   "Der Schüler kann am Beispiel der eigenen Winterjacke mit passenden Wörtern die Schichten eines Winterfells oder Gefieders vergleichen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Versuchsprotokoll Mäuse",
+   "s": {
+    "titel": "Protokoll: Welche Maus kühlt zuerst aus?",
+    "groesse": 13,
+    "lin": "4",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "typ": "aufgabe",
+     "anw": "Gleich bei allen Mäusen ist:",
+     "loesung": "Gläschen, Wassermenge, Starttemperatur, Platz und Zeit",
+     "niveau": 0,
+     "z": 3,
+     "lin": "4"
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Maus",
+       "Meine Vermutung: Platz 1 bis 4",
+       "Start in °C",
+       "Nach dem Frieren in °C",
+       "Unterschied in Grad"
+      ],
+      [
+       "nackt (leere Tüte)",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Watte",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Federn",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Laub",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "★★ nasse Watte",
+       "–",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 6,
+     "sp": 5,
+     "kopf": true,
+     "zh": 14,
+     "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "grau",
+     "align": "links"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Rechne: Start minus Nach dem Frieren ist der Unterschied. Beispiel: 40 − 28 = 12",
+     "loesung": "Die Werte hängen von der Messung ab.",
+     "niveau": 0,
+     "z": 3,
+     "lin": "4"
+    },
+    {
+     "typ": "umbruch"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Male die Säulen. Ein Kästchen steht für 2 Grad.",
+     "loesung": "Die nackte Maus hat die höchste Säule.",
+     "niveau": 0,
+     "z": 1,
+     "lin": "0"
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Grad kälter",
+       "nackt",
+       "Watte",
+       "Federn",
+       "Laub",
+       "★★ nass"
+      ],
+      [
+       "24",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "22",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "20",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "18",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "16",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "14",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "12",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "10",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "8",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "6",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "4",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "2",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 13,
+     "sp": 6,
+     "kopf": true,
+     "zh": 8,
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "align": "links"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Am wärmsten blieb die Maus mit …, weil … Luft …",
+     "loesung": "Beispiel: Am wärmsten blieb die Maus mit Watte, weil die Watte viel Luft festhält. So geht die Wärme langsamer weg.",
+     "niveau": 0,
+     "z": 4,
+     "lin": "4"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "★★ Die nasse Maus wurde …, weil … Darum brauchen Tiere …",
+     "loesung": "Beispiel: Sie wurde viel kälter, weil Wasser die Luft verdrängt. Darum brauchen Tiere Deckhaar oder Deckfedern, die innen alles trocken halten.",
+     "niveau": 0,
+     "z": 4,
+     "lin": "4"
+    }
+   ]
+  }
+ ]
+}

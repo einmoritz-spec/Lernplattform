@@ -1,0 +1,642 @@
+{
+ "thema": "mathe/sachaufgaben",
+ "titel": "Wie alt ist der Busfahrer? Fragen, die man nicht ausrechnen kann",
+ "kurz": "Die Kinder prüfen, ob sich eine Frage durch Rechnen, durch Nachsehen oder gar nicht beantworten lässt, und erfinden selbst solche Fragen.",
+ "klasse": "2",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Fragen zu Sachsituationen danach unterscheiden, ob sie durch Rechnen, durch Nachsehen oder gar nicht zu beantworten sind",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Zahl und Operation",
+   "quelle": {
+    "id": "th26-m-4",
+    "t": "die Beziehung zwischen der Sache und der/den Rechenoperation(en) erkennen, beschreiben und beim Rechnen nutzen"
+   }
+  },
+  "amk": [
+   "Mathematisch argumentieren",
+   "Mathematisch modellieren"
+  ],
+  "kinderziel": "Ich prüfe zuerst die Frage: Kann ich rechnen, muss ich nachsehen oder weiß es keiner?",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Ecken-Spiel",
+     "mass": "durch die Wahl einer Ecke",
+     "inhalt": "die Art einer Frage",
+     "op": "bestimmen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "nachdem das Partnerkind die Frage wiederholt hat",
+     "erw": "und bei Zweifel eine andere Ecke mit Grund verteidigen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in kurzen Satz-und-Frage-Texten",
+     "mass": "vollständig",
+     "inhalt": "die nicht gebrauchten Angaben",
+     "op": "durchstreichen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch modellieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "bei zwei Texten mit gelegten Plättchen",
+     "erw": "bei allen Texten und mit der Rechnung am Rand"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "zum Bild vom Teich",
+     "mass": "in ganzen Fragesätzen",
+     "inhalt": "je eine Frage für jede Ecke",
+     "op": "formulieren"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch modellieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Wie viele …?“",
+     "erw": "auch eine Trickfrage und eine Frage mit zwei Rechenschritten"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an der Busfahrerfrage",
+     "mass": "durch eine passende Angabe",
+     "inhalt": "eine unlösbare Frage lösbar",
+     "op": "machen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit der angefangenen Angabe „Letztes Jahr war er …“",
+     "erw": "mit zwei eigenen Angaben"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "im Gespräch mit dem Partnerkind",
+     "mass": "mit dem Wort „weil“",
+     "inhalt": "die eigene Entscheidung",
+     "op": "begründen"
+    },
+    "th": [
+     "sozial",
+     "sach"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf die Stelle im Text",
+     "erw": "durch eine Antwort auf den Einwand des Partnerkinds"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Wie alt ist der Busfahrer?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Erzählen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Erzählt ruhig: „Im Bus sitzen 12 Kinder und 3 Erwachsene. Wie alt ist der Busfahrer?“\nSammelt Antworten an der Tafel, ohne zu werten.\nFragt ein Kind mit „15“: „Wie bist du darauf gekommen?“\nFragt: „Was haben die 12 und die 3 mit seinem Alter zu tun?“\nSagt: „Heute prüfen wir zuerst die Frage und rechnen erst danach.“",
+    "kinder": "Rufen Zahlen: „15“, „9“, „40“.\nErklären: „Ich habe 12 und 3 zusammengerechnet.“\nStutzen: „Die Kinder sagen nichts über den Fahrer.“\nWiederholen den Plan für heute.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die meisten rechnen erst einmal mit den Zahlen, die da sind. Diesen Moment zu erleben, gibt der Stunde ihren Anlass."
+   },
+   {
+    "phase": "Drei Ecken: Rechnen, nachsehen, weiß keiner",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "im Schulhaus",
+    "methoden": [
+     "Vier Ecken",
+     "Lernspiel"
+    ],
+    "tz": [
+     1,
+     5
+    ],
+    "lehrer": "Hängt drei Schilder in drei Ecken und erklärt jedes mit einem Beispiel.\nZeigt das Spielplatzbild und liest: „Auf dem Spielplatz sind 8 Kinder. 3 schaukeln.“\nLiest nacheinander fünf Fragen. Nach jeder: „Geht in eure Ecke. Warum?“\nBei Streit: „Zeigt am Bild oder im Satz, woran ihr das seht.“",
+    "kinder": "Schauen auf das Bild, gehen in eine Ecke.\nBegründen zum Beispiel: „Ich rechne, weil man die anderen Kinder nicht sieht.“\nWechseln die Ecke, wenn ein Grund sie überzeugt.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Eckenschilder"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Spielplatzbild"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Fragen für die Ecken"
+     }
+    ],
+    "kommentar": "Der Weg in die Ecke zwingt jedes Kind zu einer Entscheidung. Das Bild verdeckt fünf Kinder, deshalb hilft dort nur Rechnen.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Ein Partnerkind wiederholt die Frage leise, dann gehen beide."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Wer anders steht als die meisten, erklärt seinen Grund zuerst."
+     }
+    ]
+   },
+   {
+    "phase": "Paararbeit: Sechs Fragen prüfen",
+    "min": 11,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2,
+     5
+    ],
+    "lehrer": "Verteilt Blatt 1 und liest Text A laut: „Lest, kreuzt an, streicht, was ihr nicht braucht.“\nMacht an Text A das Streichen vor: „Tom ist 8 Jahre alt“ braucht die Frage nicht.\nFragt bei Paaren: „Welche Zahl gehört zur Frage?“",
+    "kinder": "Lesen abwechselnd einen Text vor.\nEntscheiden gemeinsam, kreuzen an, streichen.\nLegen die Zahlen mit Plättchen, wenn sie unsicher sind.\nRechnen bei A und D das Ergebnis.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar 20 Plättchen"
+     }
+    ],
+    "kommentar": "Kurze Texte mit je einer überflüssigen oder fehlenden Angabe lenken den Blick auf den Zusammenhang von Sache und Frage.",
+    "auftrag": [
+     "11 Minuten",
+     "Kreuzt bei jedem Text an, streicht, was die Frage nicht braucht.",
+     "Zu zweit, abwechselnd vorlesen",
+     "Plättchen, Eckenschilder",
+     "Fertig, wenn sechs Kreuze gesetzt sind.",
+     "Vergleich mit dem Nachbarpaar",
+     "Blatt 1"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Die Texte werden vom Partnerkind vorgelesen. A und D werden mit Plättchen gelegt."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibt bei A und D die Rechnung an den Rand und ändert Text C so, dass man rechnen kann."
+     }
+    ]
+   },
+   {
+    "phase": "Fragenwerkstatt am Teich",
+    "min": 9,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Zeigt das Teichbild: „9 Enten wohnen hier. Wie viele seht ihr?“\nSagt: „Schreibt zu jeder Ecke eine Frage.“\nSammelt Satzanfänge: „Wie viele …?“, „Welche …?“, „Wie heißt …?“\nPrüft bei jedem Paar eine Frage: „Probiert: Wohin würdet ihr laufen?“",
+    "kinder": "Zählen 5 sichtbare Enten.\nDenken allein kurz nach, einigen sich und schreiben drei Fragen.\nTauschen die Blätter mit dem Nachbarpaar und ordnen dessen Fragen mündlich ein.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Erwartete Ergebnisse"
+     }
+    ],
+    "kommentar": "Wer selbst eine Frage für „weiß keiner“ erfindet, hat verstanden, dass Zahlen allein keine Antwort erzwingen.",
+    "auftrag": [
+     "9 Minuten",
+     "Schreibt zum Teich drei Fragen, für jede Ecke eine.",
+     "Erst allein überlegen, dann zu zweit",
+     "Satzanfänge an der Tafel",
+     "Fertig, wenn drei Fragen stehen.",
+     "Nachbarpaar ordnet die Fragen zu",
+     "Aufgaben auf Blatt 1"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Eine Frage zum Rechnen und eine zum Nachsehen, mit dem Satzanfang „Wie viele …?“."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Dazu eine Trickfrage, die nach Rechnen aussieht, und eine Frage mit zwei Rechenschritten."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Den Busfahrer retten",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4,
+     5
+    ],
+    "lehrer": "Liest noch einmal die Busfahrerfrage: „In welche Ecke gehört sie?“\nFragt: „Was müsste man dazu erzählen, damit wir rechnen können?“\nSchreibt an: „Letztes Jahr war er 40 Jahre alt.“\nKlebt ein Plakat „Kann ich das rechnen?“ auf, jedes Paar sagt eine Frage, drei werden angeklebt.\nDaumenprobe zum Kinderziel.",
+    "kinder": "Gehen in Gedanken in die Ecke „weiß keiner“.\nSchlagen Angaben vor: „Wie alt er letztes Jahr war.“\nRechnen 40 + 1 = 41.\nNennen ihre Fragen und zeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "frei",
+      "name": "Plakat mit drei Spalten"
+     }
+    ],
+    "kommentar": "Eine Angabe macht aus derselben Frage eine lösbare. Das zeigt, dass es auf den Zusammenhang ankommt und nicht auf die Frage allein."
+   }
+  ],
+  "material": "3 Eckenschilder, je Paar 20 Plättchen, Plakat mit den Spalten rechnen, nachsehen, weiß keiner, Klebeband",
+  "notizen": "Plan B\n– Kein Platz für drei Ecken: Die Kinder zeigen 1, 2 oder 3 Finger.\n– Zeit knapp: am Teich nur zwei Fragen.\nErwartetes Ergebnis\n– A rechnen (12), B nachsehen, C weiß keiner, D rechnen (14), E nachsehen, F weiß keiner.\nOrganisation\n– Vor dem Ecken-Spiel Wege freiräumen. Gehen, nicht rennen.",
+  "sachanalyse": "Fragen und Angaben\n– Gute Sachaufgaben dürfen unterbestimmt oder überbestimmt sein, damit Kinder das Wichtige selbst einholen oder herausfiltern [[pkdsach 2]]\n– Bei Fragen lässt sich prüfen, ob der Text sie beantworten kann und ob dafür gerechnet werden muss [[pkdausfhinw 2]]\n– Aussagen auf ihre Bedeutung prüfen und Unwichtiges streichen hilft beim Erfassen [[pkdausfhinw 2]]\n– Kapitänsaufgaben ohne passende Angaben wirken gegen das Festhängen an Zahlen [[pkdwerfassen]] [[pkdbearb 3]]\nTypische Schwierigkeiten\n– Manche Kinder verknüpfen die Zahlen mit der gerade geübten Rechenart [[pkdbearb 1]]\n– Lange oder fremde Sachverhalte erschweren das Lösen [[pkdbearb 1]]\nTexte erschließen\n– Beim Lesen helfen Fragen zum Text und das Entwickeln eigener Fragen [[pkdbearb 3]]",
+  "lernvoraussetzungen": "Kurze Sätze werden gelesen, Plus und Minus bis 20 gerechnet. Fragesätze mit „Wie viele“ sind bekannt. Arbeiten zu zweit nach Schritten ist geübt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "kurze Sätze selbstständig lesen",
+     "kb": "methode",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "Plus und Minus bis 20 rechnen",
+     "kb": "sach",
+     "tz": [
+      2,
+      4
+     ]
+    },
+    {
+     "t": "die eigene Meinung mit „weil“ sagen",
+     "kb": "sach",
+     "tz": [
+      1,
+      5
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Wenn Zahlen dastehen, muss man damit rechnen.",
+     "b": [
+      "pkdbearb",
+      1
+     ]
+    },
+    {
+     "t": "Jede Frage in der Mathestunde hat eine Zahl als Antwort."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Vorlesen und Plättchen für die Basis, Trickfrage für Erweitert",
+     "art": "diff"
+    },
+    {
+     "t": "Zusatz zu Text C für schnelle Paare",
+     "art": "diff"
+    },
+    {
+     "t": "Satzanfänge für Fragen und Begründungen",
+     "art": "sprache"
+    },
+    {
+     "t": "Eckenschilder mit Bildzeichen",
+     "art": "material"
+    },
+    {
+     "t": "Bewegungswege vorher freiräumen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Eckenschilder, Spielplatzbild und Fragen drucken, Blatt 1 für 12 Paare kopieren",
+    "tage": 1
+   },
+   {
+    "t": "Plakat mit drei Spalten anlegen und Plätze für die drei Ecken festlegen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Kann ich das rechnen?\n\nrechnen          nachsehen          weiß keiner\n\nWie alt ist der Busfahrer?\nLetztes Jahr war er 40 Jahre alt.\n40 + 1 = 41"
+   },
+   {
+    "id": "k2",
+    "name": "Eckenschilder",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "rechnen: Die Zahlen helfen mir",
+      "r": "",
+      "bild": "zeichen:schreiben"
+     },
+     {
+      "v": "nachsehen: Ich schaue nach oder frage",
+      "r": "",
+      "bild": "zeichen:lupe"
+     },
+     {
+      "v": "weiß keiner: Das steht nirgends",
+      "r": "",
+      "bild": "zeichen:fragen"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Spielplatzbild",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Auf dem Spielplatz sind 8 Kinder. 3 schaukeln.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 180' width='400' height='180' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round'><path d='M10 140 L30 10 H190 L210 140'/><path d='M41 12 L41 80 M69 12 L69 80'/><circle cx='55' cy='48' r='8'/><path d='M55 56 v18 M55 62 l-10 8 M55 62 l10 8 M55 74 h12 v14 M55 74 h-12 v14 M39 80 h32'/><path d='M96 12 L96 80 M124 12 L124 80'/><circle cx='110' cy='48' r='8'/><path d='M110 56 v18 M110 62 l-10 8 M110 62 l10 8 M110 74 h12 v14 M110 74 h-12 v14 M94 80 h32'/><path d='M151 12 L151 80 M179 12 L179 80'/><circle cx='165' cy='48' r='8'/><path d='M165 56 v18 M165 62 l-10 8 M165 62 l10 8 M165 74 h12 v14 M165 74 h-12 v14 M149 80 h32'/><path d='M230 70 L270 40 L310 70 Z M236 70 V140 H304 V70 M258 140 V100 H282 V140'/><circle cx='345' cy='60' r='30'/><path d='M340 90 V140 M350 90 V140'/><path d='M5 140 H395'/><ellipse cx='30' cy='160' rx='18' ry='9'/><circle cx='50' cy='150' r='7'/><path d='M18 168 v8 M26 169 v8 M36 169 v8 M42 168 v8 M13 158 l-8 -7'/><circle cx='72' cy='170' r='7'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Fragen für die Ecken",
+    "art": "text",
+    "text": "1. Wie viele Kinder schaukeln nicht? (rechnen: 8 − 3 = 5)\n2. Hat der Hund einen Ball? (nachsehen)\n3. Wie heißt das Kind auf der linken Schaukel? (weiß keiner)\n4. 2 Kinder gehen nach Hause. Wie viele bleiben? (rechnen: 8 − 2 = 6)\n5. Wie viele Bäume sind auf dem Bild? (nachsehen)"
+   },
+   {
+    "id": "k5",
+    "name": "Erwartete Ergebnisse",
+    "art": "text",
+    "text": "Blatt 1 streichen: bei A „Tom ist 8 Jahre alt“, bei D „Die Dose ist rot“.\n\nTeich, mögliche Fragen:\nrechnen: Wie viele Enten sind im Schilf? 9 − 5 = 4\nnachsehen: Wie viele Kolben hat das Schilf?\nweiß keiner: Wie alt ist die kleinste Ente?\nzwei Schritte: 2 Enten fliegen weg. Wie viele sind noch am Teich? 9 − 2 = 7\n\nText C umgeändert: Wie viele Tiere hat der Bauer? 10 + 2 = 12"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Frage sucht Angabe",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    4
+   ],
+   "lehrer": "Schreibt an: „Wie viele Eier hat Oma noch?“\nSagt: „Welche zwei Angaben fehlen? Erfindet sie und rechnet.“\nFragt: „Geht es auch mit nur einer Angabe?“",
+   "kinder": "Erfinden zum Beispiel: „Sie hatte 10 Eier. 4 sind im Kuchen.“\nRechnen 6 und merken, dass eine Angabe allein nicht reicht.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Tafel"
+    }
+   ],
+   "kommentar": "Die Frage ist vorgegeben, die Angaben fehlen ganz. Das ist schwerer als beim Busfahrer und lohnt sich für die letzten Minuten."
+  },
+  "dida": {
+   "exemplar": "Der Busfahrer steht für alle Aufgaben, bei denen Zahlen dastehen, die zur Frage nicht gehören. Die drei Ecken geben eine Prüffrage, die sich auf jede Sachaufgabe legen lässt: Woher soll die Antwort kommen?",
+   "gegenwart": "Zweitklässler bekommen viele Fragen, auf die verschiedene Wege führen: Wie viele Kinder fehlen heute? Welcher Tag ist morgen? Wie alt ist die Nachbarin? Nicht alles davon lässt sich ausrechnen.",
+   "zukunft": "Später müssen aus Texten, Tabellen und Schaubildern die passenden Angaben ausgewählt und fehlende beschafft werden. Wer früh fragt, ob eine Rechnung überhaupt helfen kann, prüft auch Ergebnisse eher auf Sinn.",
+   "struktur": "Eine Rechnung beantwortet eine Frage nur, wenn die Angaben mit dem Gefragten zusammenhängen. Fehlt dieser Zusammenhang, bleibt die Zahl ohne Bedeutung. Überflüssige Angaben ändern am Ergebnis nichts, fehlende machen es unmöglich.",
+   "zugang": "Die absurde Busfahrerfrage reizt zum Widerspruch, sobald ein Kind seine Rechnung erklärt. Das Laufen in die Ecken gibt auch leisen Kindern eine sichtbare Stimme, bevor sie begründen.",
+   "reduktion": "Nur drei Antwortwege, Zahlen bis 20, höchstens eine überflüssige Angabe je Text. Dass man manches schätzen oder messen kann, bleibt außen vor. „Weiß keiner“ meint: Aus diesem Text und bei uns lässt es sich nicht herausfinden.",
+   "methodik": "Zuerst das Gespräch ohne Blatt, damit die Rechenreflexe sichtbar werden. Dann das Ecken-Spiel mit der ganzen Klasse, um die drei Begriffe zu klären, und erst danach die Paararbeit. Eigene Fragen kommen zuletzt, weil sie die Begriffe voraussetzen.",
+   "diff": "Alle prüfen dieselben sechs Texte. Basis: vorgelesen bekommen, mit Plättchen legen, zwei Fragen am Teich. Erweitert: Rechnung an den Rand, Text C umbauen, Trickfrage und zwei Schritte. Die Lehrkraft entscheidet im Ecken-Spiel: Wer nur den anderen nachläuft, arbeitet mit Vorlesen.",
+   "schwierig": "Ein Kind rechnet doch beim Bauern 10 + 2: nachfragen, was die 12 bedeuten soll. Nachsehen und rechnen werden vermischt, weil man auch zählen kann: beim Zählen am Bild gilt nachsehen. Paare streichen wichtige Zahlen: die Frage laut lesen und jede Zahl daran prüfen."
+  },
+  "ziele": [
+   "Der Schüler kann beim Ecken-Spiel durch die Wahl einer Ecke die Art einer Frage bestimmen.",
+   "Der Schüler kann in kurzen Satz-und-Frage-Texten vollständig die nicht gebrauchten Angaben durchstreichen.",
+   "Der Schüler kann zum Bild vom Teich in ganzen Fragesätzen je eine Frage für jede Ecke formulieren.",
+   "Der Schüler kann an der Busfahrerfrage durch eine passende Angabe eine unlösbare Frage lösbar machen.",
+   "Der Schüler kann im Gespräch mit dem Partnerkind mit dem Wort „weil“ die eigene Entscheidung begründen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Fragen prüfen",
+   "s": {
+    "titel": "Kann ich das rechnen?",
+    "groesse": 15,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "typ": "text",
+     "text": "Kreuze an. Streiche, was du nicht brauchst.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Text",
+       "rechnen",
+       "nachsehen",
+       "weiß keiner"
+      ],
+      [
+       "A  Tom hat 7 Murmeln. Tom ist 8 Jahre alt. Er bekommt 5 dazu. Wie viele Murmeln hat er jetzt?",
+       "[×]",
+       "",
+       ""
+      ],
+      [
+       "B  Wir haben eine Tafel. Wie viele Fenster hat unser Klassenzimmer?",
+       "",
+       "[×]",
+       ""
+      ],
+      [
+       "C  Ein Bauer hat 10 Schafe und 2 Hunde. Wie heißt der Bauer?",
+       "",
+       "",
+       "[×]"
+      ],
+      [
+       "D  In der Dose sind 20 Kekse. Die Dose ist rot. 6 Kekse werden gegessen. Wie viele sind noch da?",
+       "[×]",
+       "",
+       ""
+      ],
+      [
+       "E  Heute ist ein Schultag. Welches Datum ist heute?",
+       "",
+       "[×]",
+       ""
+      ],
+      [
+       "F  Paul hat 6 Stifte und 2 Hefte. Was hat Paul zum Frühstück gegessen?",
+       "",
+       "",
+       "[×]"
+      ]
+     ],
+     "zl": 7,
+     "sp": 4,
+     "kopf": true,
+     "zh": 14,
+     "align": "links",
+     "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "grau"
+    },
+    {
+     "typ": "umbruch"
+    },
+    {
+     "typ": "text",
+     "text": "Am Teich wohnen 9 Enten. Die anderen sind im Schilf.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false
+    },
+    {
+     "typ": "bild",
+     "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 180' width='400' height='180' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round'><ellipse cx='200' cy='100' rx='190' ry='70'/><ellipse cx='60' cy='90' rx='18' ry='10'/><circle cx='77' cy='77' r='7'/><path d='M83 75 l9 2 l-9 3'/><ellipse cx='120' cy='120' rx='18' ry='10'/><circle cx='137' cy='107' r='7'/><path d='M143 105 l9 2 l-9 3'/><ellipse cx='130' cy='70' rx='18' ry='10'/><circle cx='147' cy='57' r='7'/><path d='M153 55 l9 2 l-9 3'/><ellipse cx='190' cy='100' rx='18' ry='10'/><circle cx='207' cy='87' r='7'/><path d='M213 85 l9 2 l-9 3'/><ellipse cx='230' cy='135' rx='18' ry='10'/><circle cx='247' cy='122' r='7'/><path d='M253 120 l9 2 l-9 3'/><path d='M282 140 q4 -40 0 -80'/><ellipse cx='282' cy='56' rx='4' ry='12' fill='black'/><path d='M296 140 q4 -40 0 -80'/><ellipse cx='296' cy='56' rx='4' ry='12' fill='black'/><path d='M310 140 q4 -40 0 -80'/><ellipse cx='310' cy='56' rx='4' ry='12' fill='black'/><path d='M324 140 q4 -40 0 -80'/><ellipse cx='324' cy='56' rx='4' ry='12' fill='black'/><path d='M338 140 q4 -40 0 -80'/><ellipse cx='338' cy='56' rx='4' ry='12' fill='black'/><path d='M352 140 q4 -40 0 -80'/><ellipse cx='352' cy='56' rx='4' ry='12' fill='black'/><path d='M270 140 q50 20 95 -10'/></svg>",
+     "ratio": 0.45,
+     "breite": 70,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": ""
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Eine Frage zum Rechnen:",
+     "loesung": "Wie viele Enten sind im Schilf?",
+     "niveau": 1,
+     "z": 1,
+     "lin": ""
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Eine Frage zum Nachsehen:",
+     "loesung": "Wie viele Kolben hat das Schilf?",
+     "niveau": 1,
+     "z": 1,
+     "lin": ""
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Eine Frage, die keiner weiß:",
+     "loesung": "Wie alt ist die kleinste Ente?",
+     "niveau": 2,
+     "z": 1,
+     "lin": ""
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Deine Trickfrage:",
+     "loesung": "Zum Beispiel: 9 Enten und 1 Frosch: Wie alt ist der Frosch?",
+     "niveau": 3,
+     "z": 1,
+     "lin": ""
+    }
+   ]
+  }
+ ]
+}

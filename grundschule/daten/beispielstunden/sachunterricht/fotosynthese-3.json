@@ -1,0 +1,573 @@
+{
+ "thema": "sachunterricht/fotosynthese",
+ "quellenThemen": [
+  "sachunterricht/pflanzen-wachstum"
+ ],
+ "titel": "Gelb aus dem Schrank: Können wir die Kresse retten?",
+ "kurz": "Die Kinder vergleichen Kresse vom Fenster und aus dem Schrank, stellen die gelbe ans Licht und malen an drei Tagen, was sich ändert.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "An Kresse beobachten und in Bildern festhalten, dass eine Pflanze zum Grünwerden Licht braucht",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-2",
+    "t": "den Lebenszyklus ausgewählter Tiere und Pflanzen beobachten und dokumentieren"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, was die Kresse ohne Licht nicht kann.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an je einer Schale vom Fenster und aus dem Schrank",
+     "mass": "genau",
+     "inhalt": "die beiden Kressen nach Farbe und Länge",
+     "op": "vergleichen"
+    },
+    "th": [
+     "methode",
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den Wörtern „gelb“, „grün“, „lang“, „kurz“",
+     "erw": "mit einem Steckwürfelturm, um den Unterschied zu messen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "vor dem Umstellen",
+     "mass": "mit einer Bildkarte oder einem Satz",
+     "inhalt": "eine Rettung für die gelbe Kresse",
+     "op": "vorschlagen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf eines der vier Rettungsbilder",
+     "erw": "mit einem Plan, wie man Licht und Wärme getrennt prüft"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "auf dem Bilderprotokoll",
+     "mass": "farbrichtig",
+     "inhalt": "den Zustand der Kresse am ersten Tag",
+     "op": "dokumentieren"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit Gelb und Grün in vorgezeichneten Schalen",
+     "erw": "und zusätzlich mit seiner Vermutung für den dritten Tag"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "nach dem Vergleich der Schalen",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "dass die Kresse zum Grünwerden Licht braucht"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Ohne Licht wird die Kresse …“",
+     "erw": "an einem neuen Beispiel wie der Kartoffel im dunklen Karton"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Zwei Schalen, ein Rätsel",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Deckt zuerst nur die grüne Schale auf: „Das ist Kresse. Was seht ihr?“\nDeckt dann die gelbe Schale daneben auf und wartet.\nErzählt: „Ich habe beide am selben Tag gesät. Beide haben gleich viel Wasser bekommen. Eine stand am Fenster, eine im dunklen Schrank. Welche ist welche?“\nLegt zu jeder Schale die Ortskarte, sobald die Kinder begründet haben.",
+    "kinder": "Beschreiben: „grün“, „steht gerade“, „kurz“.\nStaunen und vergleichen: „Die ist gelb“, „Die ist ganz lang“, „Die kippt um“.\nVermuten, welche Schale im Schrank stand, und zeigen auf die Ortskarte.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je 1 Schale grüne und gelbe Kresse unter einem Tuch"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Ortskarten Fenster und Schrank"
+     }
+    ],
+    "kommentar": "Nacheinander aufgedeckt wird die gelbe Schale zur Überraschung. Weil Saat und Wasser gleich waren, bleibt nur der Ort als Unterschied."
+   },
+   {
+    "phase": "Genau hinschauen: Was ist anders?",
+    "min": 10,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Beobachten",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Gibt jeder Vierergruppe eine grüne und eine gelbe Schale und 12 Steckwürfel.\nSagt mit Zeichen: „Erst schauen. Dann vorsichtig mit einem Finger streicheln. Dann messen: Baut zu jeder Kresse einen Turm, der so hoch ist wie sie.“\nGeht herum: „Welche Farbe? Welcher Turm ist höher? Welche steht fester?“\nHält am Ende zwei Türme nebeneinander.",
+    "kinder": "Schauen, streicheln leicht und sagen reihum je ein Wort.\nStellen die Würfel neben die Schale, nicht hinein, und bauen zwei Türme.\nZeigen: „Der Turm von der gelben ist höher.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 grüne und 1 gelbe Kresseschale, 12 Steckwürfel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Vergleichswörter"
+     }
+    ],
+    "kommentar": "Die Türme machen „länger“ sichtbar, ohne dass ein Lineal nötig ist. Dass die längere Pflanze die schwächere ist, widerspricht der Erwartung und muss besprochen werden.",
+    "auftrag": [
+     "10 Minuten",
+     "Vergleicht Farbe, Länge und Stehen.",
+     "In der Vierergruppe, jedes Kind sagt ein Wort",
+     "Vergleichswörter mit Bild",
+     "Fertig, wenn zwei Türme stehen",
+     "Türme zeigen",
+     "Kressevergleich"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zeigt die gelbe und die grüne Kresse, legt die Wortkarten „gelb“ oder „grün“ dazu und baut mit einem Partnerkind die Türme."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zählt die Würfel beider Türme und sagt, um wie viele Würfel ein Turm höher ist."
+     }
+    ]
+   },
+   {
+    "phase": "Rettung für die gelbe Kresse",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Brainstorming",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Fragt: „Die gelbe Kresse sieht schwach aus. Kann man sie retten?“\nSammelt Ideen und hängt die vier Rettungsbilder auf: mehr gießen, ans Fenster, wärmer stellen, nichts tun.\nLässt jedes Kind mit einem Klebepunkt wählen.\nSagt: „Wir probieren ‚ans Fenster‘ aus. Eine gelbe Schale bleibt im Schrank. Wozu wohl?“\nStellt mit einem Kind die gelben Schalen ans Fenster und eine zurück.",
+    "kinder": "Nennen Ideen: „Gießen“, „In die Sonne“, „Zudecken“.\nKleben einen Punkt und begründen, wenn sie mögen.\nVermuten: „Damit wir sehen, ob es vom Fenster kommt.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Rettungsbilder"
+     },
+     {
+      "typ": "frei",
+      "name": "24 Klebepunkte"
+     }
+    ],
+    "kommentar": "Jedes Kind legt sich vor dem Ergebnis fest. Die zurückbleibende Schale zeigt später, dass nicht das Warten allein geholfen hat.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Klebt den Punkt auf ein Bild und zeigt dazu auf Fenster oder Gießkanne."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Überlegt zu zweit mit zwei Bechern und einem Karton, wie man prüft, ob die Wärme schuld war: beide Becher warm, einer unter den Karton."
+     }
+    ]
+   },
+   {
+    "phase": "Wir sind Keimlinge",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Bewegungspause",
+     "Rollenspiel"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Dunkelt den Raum etwas ab, sagt: „Ihr seid Samen in der Erde.“\nHält die Taschenlampe weit oben, nie in die Augen: „Hier ist ein kleines Licht. Macht euch lang und dünn, sucht es!“\nMacht alle Fenster hell: „Jetzt ist es überall hell. Steht fest auf beiden Füßen und breitet die Blätter aus.“\nFragt: „Wie fühlt sich lang und wackelig an?“",
+    "kinder": "Hocken klein, strecken sich wackelnd auf Zehenspitzen zum Licht.\nStellen sich breit hin und öffnen die Arme wie große Blätter.\nSagen: „Im Dunkeln war ich lang, im Hellen stehe ich fest.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Taschenlampe"
+     },
+     {
+      "typ": "frei",
+      "name": "Vorhänge oder Rollos"
+     }
+    ],
+    "kommentar": "Die Kinder spüren im eigenen Körper den Unterschied zwischen Strecken und festem Stehen. So bleibt, warum die gelbe Kresse lang ist: Sie sucht Licht."
+   },
+   {
+    "phase": "Mein Bilderprotokoll: Tag eins",
+    "min": 5,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Zeigt das Blatt und malt am großen Beispiel vor: „Oben malst du, wie die Kressen heute aussehen. Unten nur das erste Feld mit einem Punkt.“\nStellt Gelb und Grün bereit: „Male so, wie du es wirklich siehst.“\nSammelt die Blätter für morgen ein.",
+    "kinder": "Malen oben die Kresse am Fenster grün und die aus dem Schrank gelb.\nMalen unten das Feld „heute“ aus, die Schalen stehen dabei sichtbar am Platz.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Buntstifte in Gelb und Grün"
+     }
+    ],
+    "kommentar": "Gemalt wird nach der echten Schale. Die zwei leeren Felder machen klar, dass die Beobachtung weitergeht.",
+    "auftrag": [
+     "5 Minuten",
+     "Male die Kresse so, wie sie heute aussieht.",
+     "Jedes Kind für sich",
+     "Die echte Schale auf dem Tisch",
+     "Fertig, wenn oben und im ersten Feld Farbe ist",
+     "Mit der Schale vergleichen",
+     "Bilderprotokoll"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Malt in die vorgezeichneten Schalen nur die Farben Gelb und Grün."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Malt zusätzlich mit Bleistift neben das dritte Feld einen kleinen Farbpunkt: So wird es übermorgen sein."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Was braucht die Kresse?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Zeigt noch einmal beide Schalen vom Anfang: „Was hatte die grüne, was der gelben fehlte?“\nSpricht den Satz vor und lässt nachsprechen: „Ohne Licht wird die Kresse gelb und lang.“\nHolt eine Kartoffel aus dem dunklen Karton: „Was seht ihr? Passt das dazu?“\nDaumenprobe zum Kinderziel und Ausblick: „Morgen schauen wir wieder auf die Fensterschalen.“",
+    "kinder": "Antworten: „Licht.“ Oder: „Die Sonne am Fenster.“\nSprechen den Satz nach und setzen „weil es dunkel war“ dazu.\nBeschreiben den blassen, langen Trieb der Kartoffel.\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je 1 grüne und gelbe Schale"
+     },
+     {
+      "typ": "frei",
+      "name": "1 im Dunkeln ausgetriebene Kartoffel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild und Ablauf der Folgetage"
+     }
+    ],
+    "kommentar": "Die Kartoffel prüft, ob die Kinder mehr als die Kresse verstanden haben. Der Ausblick hält die Vermutung offen, bis die Farbe sich wirklich ändert."
+   }
+  ],
+  "material": "Je Gruppe (6 Gruppen): 1 Schale grüne und 1 Schale gelbe Kresse, 12 Steckwürfel\nZusätzlich: je 1 große Vorführschale grün und gelb, 1 Tuch, 1 Kartoffel mit langem hellem Trieb, 1 Taschenlampe, 24 Klebepunkte\nJe Kind: Bilderprotokoll, Buntstifte in Gelb und Grün\nFür Erweitert: 2 Becher mit Watte und Kresse, 1 Schuhkarton\nFür die Reserve: die Zimmerpflanzen im Raum",
+  "notizen": "Plan B\n– Kresse noch nicht deutlich verschieden: einen Tag später durchführen, nicht mit Fotos ersetzen.\n– Kein Abdunkeln möglich: Keimlingsspiel im Hellen, die Lampe zeigt nur die Richtung.\nFolgetage (je 3 Minuten)\n– Morgen und übermorgen Schalen vergleichen, ein Feld ausmalen. Die Fensterschalen werden meist in ein bis zwei Tagen grün, die Schrankschale bleibt gelb.\nSicherheit\n– Kresse nicht essen, Schalen mit Schimmel wegwerfen, nach dem Anfassen Hände waschen.\n– Mit der Lampe nie in die Augen leuchten.",
+  "sachanalyse": "Ohne Licht gewachsen\n– Im Dunkeln verlängern sich die Sprossabschnitte stark, so nutzt die Pflanze ihre Baustoffe, um möglichst schnell ans Licht zu kommen [[spetio]]\n– Eine Kartoffel treibt im Dauerdunkel einen farblosen, langen Spross [[spetio]]\n– Licht liefert die Energie, das Blattgrün spielt eine zentrale Rolle und färbt die Blätter grün [[wb 24]]\n– Ein Keimling baut Wurzel, Sprossachse und Blätter zuerst aus dem Vorrat im Samen [[lkb 33]]\nBedingungen beim Ansetzen\n– Zum Keimen brauchen die meisten Samen Wasser, eine passende Temperatur und Luftsauerstoff [[lkb 32]]\n– Für das Wachstum im Zimmer ist vor allem viel Licht nötig [[lkb 34]]\n– Auch bei gutem Licht werden Zimmerpflanzen wegen der hohen Temperaturen oft lang und wackelig [[lkb 34]]\nWas Kinder mitbringen\n– Manche Kinder nennen Pflanzen tote Lebewesen und trauen ihnen kaum Aktivität zu [[schrenk18 95]]",
+  "lernvoraussetzungen": "Die Kinder kennen Grün und Gelb und haben Pflanzen schon gegossen. Sie können etwas mit Würfeln nachbauen und in vorgezeichnete Formen malen. Lesen ist nicht nötig.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Farben benennen und zwei Dinge nach lang und kurz vergleichen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "eine Idee äußern oder durch Zeigen wählen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "mit Pflanzen behutsam umgehen",
+     "kb": "selbst",
+     "tz": [
+      1,
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Eine Pflanze braucht nur Wasser, dann geht es ihr gut."
+    },
+    {
+     "t": "Die längere Pflanze ist die gesündere."
+    },
+    {
+     "t": "Pflanzen tun nichts, sie sind nur da.",
+     "b": [
+      "schrenk18",
+      "95"
+     ]
+    }
+   ],
+   "kons": [
+    {
+     "t": "Wortkarten mit Farbfeld und Steckwürfel als Hilfe beim Vergleichen",
+     "art": "diff"
+    },
+    {
+     "t": "Wärmeprobe planen für Kinder, die schon sicher vergleichen",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter gelb, grün, lang, dünn beim Handeln wiederholen",
+     "art": "sprache"
+    },
+    {
+     "t": "Aussaat eine Woche vorher und Zeitfenster an zwei Folgetagen einplanen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "14 flache Schalen mit feuchter Watte gleich dicht mit Kresse besäen, 7 ans Fenster und 7 in einen dunklen Schrank stellen",
+    "tage": 7
+   },
+   {
+    "t": "Eine Kartoffel in einen geschlossenen Karton legen, damit sie einen hellen Trieb bildet",
+    "tage": 28
+   },
+   {
+    "t": "Alle Schalen täglich gleich feucht halten und prüfen: Die Schrankkresse muss deutlich gelb und länger sein",
+    "tage": 2
+   },
+   {
+    "t": "Bilderprotokoll kopieren, Karten drucken und schneiden",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Ortskarten Fenster und Schrank",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "am Fenster",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 60' width='200' height='60' fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M70 8 h60 v44 h-60 z M100 8 v44 M70 30 h60'/><circle cx='150' cy='18' r='9'/><path d='M150 3 v3 M165 18 h-3 M161 7 l-3 3 M161 29 l-3 -3'/></svg>"
+     },
+     {
+      "v": "im Schrank",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 60' width='200' height='60' fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M70 8 h60 v44 h-60 z M100 8 v44'/><circle cx='93' cy='30' r='2.5'/><circle cx='107' cy='30' r='2.5'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Vergleichswörter",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "gelb",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 140' width='200' height='140' fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='100' cy='70' r='50' fill='%23fdd835'/></svg>"
+     },
+     {
+      "v": "grün",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 140' width='200' height='140' fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='100' cy='70' r='50' fill='%2366bb6a'/></svg>"
+     },
+     {
+      "v": "lang",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 140' width='200' height='140' fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M100 15 v110' stroke-width='14'/></svg>"
+     },
+     {
+      "v": "kurz",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 140' width='200' height='140' fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M100 90 v35' stroke-width='14'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Rettungsbilder",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "mehr gießen",
+      "r": "",
+      "bild": "zeichen:wasser"
+     },
+     {
+      "v": "ans Fenster",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 60' width='200' height='60' fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M70 8 h60 v44 h-60 z M100 8 v44 M70 30 h60'/><circle cx='150' cy='18' r='9'/><path d='M150 3 v3 M165 18 h-3 M161 7 l-3 3 M161 29 l-3 -3'/></svg>"
+     },
+     {
+      "v": "wärmer stellen",
+      "r": "",
+      "bild": "zeichen:sonne"
+     },
+     {
+      "v": "nichts tun",
+      "r": "",
+      "bild": "zeichen:warten"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Tafelbild und Ablauf der Folgetage",
+    "art": "text",
+    "text": "Tafelbild\nLicht: grün, kurz, steht fest\nDunkel: gelb, lang, kippt\n\nSatz zum Sprechen\nOhne Licht wird die Kresse gelb und lang.\n\nMorgen und übermorgen (je 3 Minuten)\n1. Alle schauen die Fensterschalen und die Schrankschale an.\n2. Frage: Was hat sich verändert?\n3. Jedes Kind malt das Feld mit zwei oder drei Punkten.\n4. Am dritten Tag: Stimmte dein Punkt vom ersten Tag?"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Haben unsere Zimmerpflanzen genug Licht?",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Erkunden"
+   ],
+   "tz": [
+    4
+   ],
+   "lehrer": "Schickt die Paare zu den Zimmerpflanzen im Raum: „Steht sie hell oder dunkel? Ist sie grün? Zeigt mit dem Daumen.“\nFragt: „Wohin würdet ihr eine neue Pflanze stellen? Warum?“",
+   "kinder": "Schauen, ob die Pflanze nah am Fenster steht, und zeigen Daumen hoch oder runter.\nSagen: „Ans Fenster, da ist es hell.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Zimmerpflanzen im Raum"
+    }
+   ],
+   "kommentar": "Die Kinder wenden den Satz auf ihre eigene Umgebung an. Lohnt sich, wenn das Protokoll schnell fertig ist."
+  },
+  "dida": {
+   "gegenwart": "Kinder der ersten Klasse sehen Pflanzen auf der Fensterbank, im Garten und unter Steinen. Dass Gras unter einer liegen gebliebenen Kiste hell wird, haben viele schon gesehen, ohne nach dem Grund zu fragen.",
+   "zukunft": "Auf dem Satz, dass eine grüne Pflanze Licht braucht, baut später die Frage auf, wovon die Pflanze lebt. Auch das Vergleichen zweier Ansätze, bei denen nur eines anders ist, kehrt in jedem Versuch wieder.",
+   "struktur": "Gleiche Samen und gleiches Wasser, aber verschiedenes Licht führen zu zwei verschiedenen Pflanzen. Farbe und Wuchs hängen zusammen: Ohne Licht bleibt die Kresse gelb und streckt sich, mit Licht wird sie grün und steht fest.",
+   "exemplar": "Kresse steht für grüne Pflanzen, weil sie in wenigen Tagen keimt und auf Licht rasch sichtbar antwortet. Die Kartoffel am Ende zeigt, dass das Beobachtete nicht nur für diese eine Art gilt.",
+   "zugang": "Zwei Schalen, die am selben Tag gesät wurden, sehen völlig verschieden aus. Dieser Widerspruch braucht kein Lesen und kein Vorwissen, und die Frage nach der Rettung macht aus dem Staunen ein eigenes Anliegen.",
+   "bildung": "Die Kinder erfahren, dass ein Lebewesen auf seine Umgebung antwortet und dass man die Ursache finden kann, wenn man nur eine Sache ändert. Sie erleben, dass sie selbst etwas für eine Pflanze tun und das Ergebnis abwarten können.",
+   "reduktion": "Ausgewählt ist nur der Zusammenhang von Licht und Grünwerden. Nahrung, Sauerstoff und das Wort Fotosynthese bleiben weg, weil Erstklässler sie nicht sehen können. „Die Kresse braucht Licht, um grün zu werden“ ist vereinfacht, aber richtig. Dass Wärme den Wuchs mitbestimmt, erfahren nur die Kinder, die es prüfen wollen.",
+   "lernaufgabe": "„Die gelbe Kresse sieht schwach aus. Kann man sie retten? Sag, was du tun würdest, und schau an drei Tagen nach.“ Die Aufgabe verlangt eine eigene Vermutung, ein Handeln und das geduldige Prüfen am Lebenden.",
+   "methodik": "Erst wird verglichen, dann über Rettung nachgedacht, weil man nur retten will, was man als anders erkannt hat. Echte Schalen in jeder Gruppe ersetzen ein Foto, da Länge und Stehfestigkeit gefühlt und gemessen werden. Das Spiel liegt vor dem Malen und gibt nach dem langen Sitzen Bewegung.",
+   "diff": "Alle vergleichen, wählen eine Rettung und malen das Protokoll. Basis hat Wortkarten mit Farbfeld und Bild, zeigt und spricht einzelne Wörter. Erweitert zählt die Würfel und plant mit zwei Bechern die Wärmeprobe. Wer beim Turmbau schon nach zwei Minuten fertig ist, bekommt die Zählfrage.",
+   "schwierig": "Manche halten die lange Kresse für die gesunde: beide Schalen sanft schräg halten und schauen, welche stehen bleibt. Andere sagen „Sie hat Durst“: an das gleiche Wasser erinnern und die Watte fühlen lassen. Wenn morgen noch nichts grün ist, gemeinsam warten und das Feld trotzdem ehrlich gelb malen.",
+   "momente": "Beim Turmbau: Misst das Kind wirklich an der Pflanze? Bei den Punkten: Folgt es der Mehrheit oder begründet es? Beim Kartoffeltrieb: Sagt es von sich aus „Die war im Dunkeln“? Das zeigt die Übertragung am deutlichsten."
+  },
+  "ziele": [
+   "Der Schüler kann an je einer Schale vom Fenster und aus dem Schrank genau die beiden Kressen nach Farbe und Länge vergleichen.",
+   "Der Schüler kann vor dem Umstellen mit einer Bildkarte oder einem Satz eine Rettung für die gelbe Kresse vorschlagen.",
+   "Der Schüler kann auf dem Bilderprotokoll farbrichtig den Zustand der Kresse am ersten Tag dokumentieren.",
+   "Der Schüler kann nach dem Vergleich der Schalen mit eigenen Worten erklären, dass die Kresse zum Grünwerden Licht braucht."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Bilderprotokoll",
+   "s": {
+    "titel": "Meine Kresse",
+    "groesse": 16,
+    "lin": "1",
+    "klasse": "1"
+   },
+   "bs": [
+    {
+     "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 520 272' width='520' height='272' fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='8' y='6' width='240' height='260' rx='10' stroke-width='2'/><rect x='272' y='6' width='240' height='260' rx='10' stroke-width='2'/><g transform='translate(28,8)'><path d='M70 8 h60 v44 h-60 z M100 8 v44 M70 30 h60'/><circle cx='150' cy='18' r='9'/><path d='M150 3 v3 M165 18 h-3 M161 7 l-3 3 M161 29 l-3 -3'/></g><g transform='translate(292,8)'><path d='M70 8 h60 v44 h-60 z M100 8 v44'/><circle cx='93' cy='30' r='2.5'/><circle cx='107' cy='30' r='2.5'/></g><path d='M96 200 Q96 184.0 96 168' stroke='%23222'/><ellipse cx='89' cy='166' rx='7' ry='4.55' fill='none' stroke='%23222' stroke-width='2'/><ellipse cx='103' cy='166' rx='7' ry='4.55' fill='none' stroke='%23222' stroke-width='2'/><path d='M117 200 Q117 184.0 117 168' stroke='%23222'/><ellipse cx='110' cy='166' rx='7' ry='4.55' fill='none' stroke='%23222' stroke-width='2'/><ellipse cx='124' cy='166' rx='7' ry='4.55' fill='none' stroke='%23222' stroke-width='2'/><path d='M139 200 Q139 184.0 139 168' stroke='%23222'/><ellipse cx='132' cy='166' rx='7' ry='4.55' fill='none' stroke='%23222' stroke-width='2'/><ellipse cx='146' cy='166' rx='7' ry='4.55' fill='none' stroke='%23222' stroke-width='2'/><path d='M160 200 Q160 184.0 160 168' stroke='%23222'/><ellipse cx='153' cy='166' rx='7' ry='4.55' fill='none' stroke='%23222' stroke-width='2'/><ellipse cx='167' cy='166' rx='7' ry='4.55' fill='none' stroke='%23222' stroke-width='2'/><path d='M84 200 h88 l-8 16 h-72 z'/><path d='M360 200 Q364 164.0 356 128' stroke='%23222'/><ellipse cx='351' cy='126' rx='5' ry='3.25' fill='none' stroke='%23222' stroke-width='2'/><ellipse cx='361' cy='126' rx='5' ry='3.25' fill='none' stroke='%23222' stroke-width='2'/><path d='M381 200 Q377 164.0 385 128' stroke='%23222'/><ellipse cx='380' cy='126' rx='5' ry='3.25' fill='none' stroke='%23222' stroke-width='2'/><ellipse cx='390' cy='126' rx='5' ry='3.25' fill='none' stroke='%23222' stroke-width='2'/><path d='M403 200 Q407 164.0 399 128' stroke='%23222'/><ellipse cx='394' cy='126' rx='5' ry='3.25' fill='none' stroke='%23222' stroke-width='2'/><ellipse cx='404' cy='126' rx='5' ry='3.25' fill='none' stroke='%23222' stroke-width='2'/><path d='M424 200 Q420 164.0 428 128' stroke='%23222'/><ellipse cx='423' cy='126' rx='5' ry='3.25' fill='none' stroke='%23222' stroke-width='2'/><ellipse cx='433' cy='126' rx='5' ry='3.25' fill='none' stroke='%23222' stroke-width='2'/><path d='M348 200 h88 l-8 16 h-72 z'/><text x='128' y='248' text-anchor='middle' font-family='sans-serif' font-size='15' fill='%23222' stroke='none'>Fenster</text><text x='392' y='248' text-anchor='middle' font-family='sans-serif' font-size='15' fill='%23222' stroke='none'>Schrank</text></svg>",
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild",
+     "ratio": 0.5230769230769231
+    },
+    {
+     "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 520 272' width='520' height='272' fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='8' y='6' width='160' height='260' rx='10' stroke-width='2'/><circle cx='88' cy='28' r='7' fill='%23222'/><text x='88' y='58' text-anchor='middle' font-family='sans-serif' font-size='17' fill='%23222' stroke='none'>heute</text><path d='M56 220 Q60 184.0 52 148' stroke='%23222'/><ellipse cx='47' cy='146' rx='5' ry='3.25' fill='none' stroke='%23222' stroke-width='2'/><ellipse cx='57' cy='146' rx='5' ry='3.25' fill='none' stroke='%23222' stroke-width='2'/><path d='M77 220 Q73 184.0 81 148' stroke='%23222'/><ellipse cx='76' cy='146' rx='5' ry='3.25' fill='none' stroke='%23222' stroke-width='2'/><ellipse cx='86' cy='146' rx='5' ry='3.25' fill='none' stroke='%23222' stroke-width='2'/><path d='M99 220 Q103 184.0 95 148' stroke='%23222'/><ellipse cx='90' cy='146' rx='5' ry='3.25' fill='none' stroke='%23222' stroke-width='2'/><ellipse cx='100' cy='146' rx='5' ry='3.25' fill='none' stroke='%23222' stroke-width='2'/><path d='M120 220 Q116 184.0 124 148' stroke='%23222'/><ellipse cx='119' cy='146' rx='5' ry='3.25' fill='none' stroke='%23222' stroke-width='2'/><ellipse cx='129' cy='146' rx='5' ry='3.25' fill='none' stroke='%23222' stroke-width='2'/><path d='M44 220 h88 l-8 16 h-72 z'/><rect x='180' y='6' width='160' height='260' rx='10' stroke-width='2'/><circle cx='249' cy='28' r='7' fill='%23222'/><circle cx='271' cy='28' r='7' fill='%23222'/><text x='260' y='58' text-anchor='middle' font-family='sans-serif' font-size='17' fill='%23222' stroke='none'>morgen</text><path d='M228 220 Q232 184.0 224 148' stroke='%23222'/><ellipse cx='219' cy='146' rx='5' ry='3.25' fill='none' stroke='%23222' stroke-width='2'/><ellipse cx='229' cy='146' rx='5' ry='3.25' fill='none' stroke='%23222' stroke-width='2'/><path d='M249 220 Q245 184.0 253 148' stroke='%23222'/><ellipse cx='248' cy='146' rx='5' ry='3.25' fill='none' stroke='%23222' stroke-width='2'/><ellipse cx='258' cy='146' rx='5' ry='3.25' fill='none' stroke='%23222' stroke-width='2'/><path d='M271 220 Q275 184.0 267 148' stroke='%23222'/><ellipse cx='262' cy='146' rx='5' ry='3.25' fill='none' stroke='%23222' stroke-width='2'/><ellipse cx='272' cy='146' rx='5' ry='3.25' fill='none' stroke='%23222' stroke-width='2'/><path d='M292 220 Q288 184.0 296 148' stroke='%23222'/><ellipse cx='291' cy='146' rx='5' ry='3.25' fill='none' stroke='%23222' stroke-width='2'/><ellipse cx='301' cy='146' rx='5' ry='3.25' fill='none' stroke='%23222' stroke-width='2'/><path d='M216 220 h88 l-8 16 h-72 z'/><rect x='352' y='6' width='160' height='260' rx='10' stroke-width='2'/><circle cx='410' cy='28' r='7' fill='%23222'/><circle cx='432' cy='28' r='7' fill='%23222'/><circle cx='454' cy='28' r='7' fill='%23222'/><text x='432' y='58' text-anchor='middle' font-family='sans-serif' font-size='17' fill='%23222' stroke='none'>übermorgen</text><path d='M400 220 Q404 184.0 396 148' stroke='%23222'/><ellipse cx='391' cy='146' rx='5' ry='3.25' fill='none' stroke='%23222' stroke-width='2'/><ellipse cx='401' cy='146' rx='5' ry='3.25' fill='none' stroke='%23222' stroke-width='2'/><path d='M421 220 Q417 184.0 425 148' stroke='%23222'/><ellipse cx='420' cy='146' rx='5' ry='3.25' fill='none' stroke='%23222' stroke-width='2'/><ellipse cx='430' cy='146' rx='5' ry='3.25' fill='none' stroke='%23222' stroke-width='2'/><path d='M443 220 Q447 184.0 439 148' stroke='%23222'/><ellipse cx='434' cy='146' rx='5' ry='3.25' fill='none' stroke='%23222' stroke-width='2'/><ellipse cx='444' cy='146' rx='5' ry='3.25' fill='none' stroke='%23222' stroke-width='2'/><path d='M464 220 Q460 184.0 468 148' stroke='%23222'/><ellipse cx='463' cy='146' rx='5' ry='3.25' fill='none' stroke='%23222' stroke-width='2'/><ellipse cx='473' cy='146' rx='5' ry='3.25' fill='none' stroke='%23222' stroke-width='2'/><path d='M388 220 h88 l-8 16 h-72 z'/></svg>",
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild",
+     "ratio": 0.5230769230769231
+    }
+   ]
+  }
+ ]
+}

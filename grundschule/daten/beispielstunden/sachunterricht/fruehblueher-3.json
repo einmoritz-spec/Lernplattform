@@ -1,0 +1,731 @@
+{
+ "thema": "sachunterricht/fruehblueher",
+ "titel": "Zwiebel, Knolle, Erdspross: Drei Vorratslager im Schnitt",
+ "kurz": "Die Kinder untersuchen Schnittflächen, vergleichen drei Speicherorgane und bauen einen Ja-Nein-Schlüssel, den sie an unbekannten Funden prüfen.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Speicherorgane von Pflanzen untersuchen und als Vorsorge für das neue Wachstum deuten",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-2",
+    "t": "den Lebenszyklus ausgewählter Tiere und Pflanzen beobachten und dokumentieren"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, wie Zwiebel, Knolle und Erdspross gebaut sind und was sie gemeinsam haben.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an den halbierten Speicherorganen",
+     "mass": "genau",
+     "inhalt": "den Bau der Schnittfläche",
+     "op": "untersuchen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit Lupe und den drei Musterkarten zum Danebenlegen",
+     "erw": "mit Lupe und eigener Beschreibung ohne Musterkarten"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit der Vergleichstabelle",
+     "mass": "richtig",
+     "inhalt": "Zwiebel, Knolle und Erdspross nach zwei Merkmalen",
+     "op": "unterscheiden"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Zuordnen der Schnittbilder zu den drei Musterkarten",
+     "erw": "mit einem dritten Merkmal, nämlich was verdickt ist"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "aus Ja-Nein-Fragen",
+     "mass": "in eindeutiger Reihenfolge",
+     "inhalt": "einen Bestimmungsschlüssel",
+     "op": "erstellen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit zwei vorbereiteten Fragekarten, die in die richtige Reihenfolge gelegt werden",
+     "erw": "mit selbst formulierten Fragen und einer Probe an sechs unbekannten Funden"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am fertigen Schlüssel",
+     "mass": "mit dem Wort Vorrat",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum drei verschieden gebaute Teile dieselbe Aufgabe haben"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Alle drei speichern …“",
+     "erw": "mit dem Vergleich zu Kartoffel und Ingwer, die keine Frühblüher sind"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Was gehört zusammen?",
+    "min": 10,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Stellt jeder Gruppe einen Teller mit vier ganzen Dingen hin: Küchenzwiebel, Kartoffel, Stück Ingwer, Krokusknolle. Sagt nur: „Was gehört zusammen? Legt Häufchen und findet einen Grund.“\nSchreibt je Gruppe den Grund in zwei Wörtern an die Tafel, ohne zu bewerten.\nZeigt das Bild einer blühenden Krokuswiese und fragt: „Woher nimmt so eine Pflanze im März ihre Kraft, wenn sie noch kaum grün ist?“\nHält die Frage fest: „Was steckt innen, und wozu?“",
+    "kinder": "Fassen an, sortieren und streiten freundlich: „Die zwei sind rund“, „Das ist zum Essen“, „Die haben Wurzeln“.\nNennen ihre Ordnung mit Grund.\nVermuten: „Da ist etwas drin“, „Die Pflanze hat gesammelt“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 Teller mit Küchenzwiebel, Kartoffel, Ingwerstück, Krokusknolle"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die äußere Ordnung der Kinder ist meist nach Form oder Essbarkeit. Erst wenn sie nicht trägt, lohnt der Blick ins Innere."
+   },
+   {
+    "phase": "Forschen an den Schnittflächen",
+    "min": 22,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden",
+     "Beobachten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt jeder Gruppe die vorbereiteten Hälften dazu und zeigt an der Zwiebel: „Erst mit den Augen, dann mit der Lupe. Schneiden tue nur ich.“\nStellt drei Leitfragen: „Liegt etwas in Schichten? Oder ist es durch und durch gleich? Wie lag es wohl in der Erde?“\nGeht herum und lässt beschreiben statt benennen: „Sag, was deine Lupe sieht.“\nSammelt nach 14 Minuten die Funde an der Tafel.",
+    "kinder": "Betrachten die Hälften, ziehen an der Zwiebel eine Schale ab, fühlen Kartoffel und Krokusknolle.\nZeichnen vier Schnittflächen ins Blatt.\nSagen zum Beispiel: „Bei der Zwiebel sind Ringe“, „Die Kartoffel ist innen ganz gleich“, „Beim Ingwer sind Äste nebeneinander“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe halbierte Proben, 2 Lupen, Küchenpapier"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Zeichnen zwingt zum genauen Hinsehen. Wer eine Ringform malt, hat den Unterschied schon gefunden, bevor ein Fachwort fällt.",
+    "auftrag": [
+     "14 Minuten",
+     "Schaut mit der Lupe auf die vier Schnittflächen und zeichnet sie.",
+     "In der Vierergruppe, jedes Kind zeichnet selbst",
+     "Musterkarten, Lehrkraft",
+     "Fertig, wenn vier Felder gefüllt sind.",
+     "Vergleicht eure Zeichnungen in der Gruppe",
+     "Aufgabe 1 auf dem Blatt"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt neben jede Probe die passende Musterkarte (Ringe, durchgehend, waagerecht) und zeichnet dann ab."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Beschreibt jede Schnittfläche zusätzlich mit zwei eigenen Wörtern unter der Zeichnung."
+     }
+    ]
+   },
+   {
+    "phase": "Die Funde bekommen Namen",
+    "min": 12,
+    "soz": [
+     "kl",
+     "ga"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Tafelbild entwickeln",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Heftet die drei Musterkarten an und daneben die Wortkarten: „Zwiebel“, „Knolle“, „Erdspross“. Lässt ein Kind sagen, welche Karte zu welchem Fund passt.\nErklärt am Original: „Die Schichten der Zwiebel heißen Zwiebelschuppen. Es sind dicke Blätter. Unten sitzt die Zwiebelscheibe mit den Wurzeln, in der Mitte die Sprossknospe.“\nSagt zur Knolle und zum Erdspross: „Hier ist der Spross selbst dick geworden. Beim Erdspross wächst er waagerecht.“\nLässt die Vergleichstabelle ausfüllen.",
+    "kinder": "Ordnen Namen und Fund zu, zeigen Zwiebelscheibe und Knospe an der eigenen Hälfte.\nFüllen die Tabelle in der Gruppe aus und vergleichen mit der Nachbargruppe.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Musterkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Wortkarten"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Die Begriffe kommen an Dinge, die die Kinder schon in der Hand hatten. So bleiben Zwiebelschuppe und Erdspross keine leeren Wörter."
+   },
+   {
+    "phase": "Kurz bewegen",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [],
+    "lehrer": "Ruft nacheinander: „Zwiebel!“ (Kinder rollen sich klein zusammen), „Knolle!“ (Arme zu einem Ball), „Erdspross!“ (Arme waagerecht ausstrecken). Wird langsam schneller.",
+    "kinder": "Machen die Formen mit dem Körper und atmen am Ende im Sitzen aus.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "freier Platz neben den Tischen"
+     }
+    ],
+    "kommentar": "Die drei Formen prägen sich mit dem Körper ein, und die Augen dürfen vor dem Denken am Schlüssel ausruhen."
+   },
+   {
+    "phase": "Wir bauen den Bestimmungsschlüssel",
+    "min": 18,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Stellt das Problem: „Ein fremdes Kind hat so ein Ding in der Hand und kennt unsere Namen nicht. Es darf nur mit Ja oder Nein antworten.“\nZeigt eine schlechte Frage: „Ist es schön?“ und lässt sagen, warum sie nicht hilft.\nGibt jedem Paar zwei Minuten eine eigene erste Frage zu finden, dann einigt sich die Gruppe.\nPrüft an den Tischen mit der Ingwerprobe: „Führt euer Weg wirklich zum Erdspross?“",
+    "kinder": "Schlagen Fragen vor, zum Beispiel „Hat es Ringe?“, „Liegt es wie ein Ast?“.\nLegen die Fragen in eine Reihenfolge, testen sie an allen vier Proben und streichen Fragen, bei denen zwei Kinder verschieden antworten.\nÜbertragen die beste Reihenfolge ins Blatt.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Fragekarten"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Eine Frage taugt nur, wenn alle dasselbe antworten. An dieser Probe müssen die Kinder ihre Merkmale schärfen.",
+    "auftrag": [
+     "18 Minuten",
+     "Baut zwei Ja-Nein-Fragen, mit denen man die drei Lager findet.",
+     "Erst zu zweit, dann in der Vierergruppe",
+     "Fragekarten, Musterkarten",
+     "Fertig, wenn jede Probe bei genau einem Namen endet.",
+     "Zweite Gruppe testet euren Weg",
+     "Aufgabe 3 auf dem Blatt"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Bekommt zwei fertige Fragekarten und legt sie in die richtige Reihenfolge, dann geht die Gruppe jede Probe damit durch."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Formuliert die Fragen selbst und sucht zu jeder Frage eine Probe, die mit Ja und eine, die mit Nein antwortet."
+     }
+    ]
+   },
+   {
+    "phase": "Härtetest mit unbekannten Funden",
+    "min": 15,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Lernspiel",
+     "Selbstkontrolle"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Gibt jeder Gruppe die sechs Fundkarten mit Zeichnungen von unter der Erde. Sagt: „Geht jeden Fund nur mit eurem Schlüssel durch. Dreht die Karte erst danach um.“\nErklärt zuvor: „Manche dieser Pflanzen sind giftig. Deshalb sehen wir nur Bilder.“\nFragt nach: „An welcher Frage ist es gescheitert? Ändert ihr die Frage oder war es ein Lesefehler?“",
+    "kinder": "Bestimmen reihum je einen Fund, ein Kind stellt die Fragen, ein anderes antwortet.\nDrehen die Karte um und vergleichen.\nBegründen bei Abweichung, zum Beispiel beim Scharbockskraut: „Viele kleine Knollen, keine Ringe.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Fundkarten"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Erst an unbekannten Beispielen zeigt sich, ob der Schlüssel trägt oder nur die vier Küchenproben beschreibt.",
+    "auftrag": [
+     "12 Minuten",
+     "Bestimmt sechs Funde nur mit eurem Schlüssel.",
+     "In der Vierergruppe, Rollen wandern",
+     "Rückseite der Fundkarten",
+     "Fertig, wenn alle sechs Karten auf dem richtigen Lager liegen.",
+     "Karte umdrehen und vergleichen",
+     "Fundkarten"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Sortiert die Fundkarten zuerst neben die drei Musterkarten und prüft dann mit einer Frage."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Geht den ganzen Schlüssel durch und erklärt, warum bei Tulpe und Krokus der erste Schritt verschieden ausgeht."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Drei Bauweisen, eine Aufgabe",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Exit-Ticket"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Zeigt auf die Frage vom Anfang: „Was steckt innen, und wozu?“\nFragt: „Was haben Zwiebel, Knolle und Erdspross gemeinsam, obwohl sie so anders aussehen?“\nErgänzt: „Beim Austreiben im Frühjahr wird der Vorrat verbraucht. Bis zum Sommer legt die Pflanze neuen an.“\nGibt jedem Kind einen Zettel: „Alle drei … Deshalb …“",
+    "kinder": "Antworten: „Alle drei speichern Vorrat für das Austreiben.“\nSchreiben den Satz auf den Zettel und legen ihn in die Schachtel.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "frei",
+      "name": "24 kleine Zettel, 1 Schachtel"
+     }
+    ],
+    "kommentar": "Der Satz fasst Verschiedenheit und Gemeinsamkeit in einem Zug. Aus den Zetteln liest die Lehrkraft, wer die Funktion verstanden hat."
+   }
+  ],
+  "material": "Je Gruppe (6 Gruppen): 1 Küchenzwiebel, 1 Kartoffel, 1 Stück Ingwer, 2 Krokusknollen ganz und halbiert, 1 Teller, 2 Lupen, Küchenpapier\nLehrkraft: Messer, Schneidebrett, Bild einer blühenden Krokuswiese, 4 Magnete\nJe Kind: 1 Zettel für den Schluss\nFür die Reserve: die Musterkarten",
+  "notizen": "Plan B\n– Keine Krokusknollen: Topfkrokus austopfen oder die Fundkarte mit Zeichnung nutzen.\n– Zeit knapp: Härtetest mit drei Karten (Tulpe, Krokus, Buschwindröschen).\nErwartete Ergebnisse\n– Schlüssel: Schichten? Ja: Zwiebel. Nein: waagerecht? Ja: Erdspross, nein: Knolle.\n– Tabelle: Zwiebel Blätter, Knolle und Erdspross Spross.\nSicherheit\n– Nur die Lehrkraft schneidet. Nichts in den Mund, nach dem Anfassen Hände waschen.\n– Maiglöckchen nur als Bild. Bei Hautreizung durch Zwiebelschalen Probe wechseln.",
+  "sachanalyse": "Speicher für den Frühling\n– Frühblüher haben im Jahr zuvor Vorräte in einem Organ unter der Erde angelegt, damit sie nach dem Winter rasch blühen können [[bgbm 5]]\n– Jeder Frühblüher hat eine Zwiebel, eine oder mehrere Knollen oder einen Erdspross, und alle drei speichern Energie [[bgbm 5]]\n– Zwiebel: Tulpe, Schneeglöckchen, Blaustern; Knolle: Krokus, Scharbockskraut; Erdspross: Buschwindröschen, Maiglöckchen [[bgbm 5]]\n– Küchenzwiebel, Kartoffel und Ingwer sind Beispiele aus der Küche und keine Frühblüher [[bgbm 5]]\nDrei Bauweisen\n– Die Zwiebelschuppen sind fleischige unterirdische Blätter, die unten an der flachen Zwiebelscheibe sitzen [[bgbm 6]]\n– Eine Knolle ist ein unterirdischer, verdickter Spross [[bgbm 6]]\n– Der Erdspross (Rhizom) wächst waagerecht in der Erde, kann knollig verdickt sein und bildet Wurzeln [[bgbm 6]]\n– Beim Austreiben schrumpft das alte Speicherorgan, bis zum Sommer entsteht ein neues [[bgbm 6]]\nSchutz\n– Wild lebende Märzenbecher und Leberblümchen sind besonders geschützt [[bartschv]]",
+  "lernvoraussetzungen": "Die Kinder kennen die Teile einer Pflanze (Wurzel, Stängel, Blatt, Blüte), können mit der Lupe betrachten und kurze Sätze schreiben. Den Unterschied zwischen Frühling und Winter haben sie erlebt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "die Pflanzenteile Wurzel, Spross, Blatt benennen",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "mit der Lupe betrachten und Gesehenes zeichnen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "in der Gruppe Vorschläge abwägen und sich einigen",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Alles unter der Erde ist eine Wurzel."
+    },
+    {
+     "t": "Die Pflanze holt ihre Nahrung nur mit den Wurzeln aus dem Boden."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Musterkarten und fertige Fragen für Kinder, die noch keine Merkmale finden",
+     "art": "diff"
+    },
+    {
+     "t": "Eigene Fragen und Begründung zu Küchenpflanzen für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter Schuppe, Scheibe, Spross am Original sprechen lassen",
+     "art": "sprache"
+    },
+    {
+     "t": "Alle Proben vor der Stunde halbieren und auf Tellern verteilen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann an den halbierten Speicherorganen genau den Bau der Schnittfläche untersuchen.",
+   "Der Schüler kann mit der Vergleichstabelle richtig Zwiebel, Knolle und Erdspross nach zwei Merkmalen unterscheiden.",
+   "Der Schüler kann aus Ja-Nein-Fragen in eindeutiger Reihenfolge einen Bestimmungsschlüssel erstellen.",
+   "Der Schüler kann am fertigen Schlüssel mit dem Wort Vorrat erklären, warum drei verschieden gebaute Teile dieselbe Aufgabe haben."
+  ],
+  "vorher": [
+   {
+    "t": "Krokusknollen kaufen (Herbst) oder Krokusse im Topf besorgen und kühl lagern",
+    "tage": 56
+   },
+   {
+    "t": "Musterkarten, Wortkarten, Fragekarten und Fundkarten drucken und schneiden",
+    "tage": 2
+   },
+   {
+    "t": "Küchenzwiebeln, Kartoffeln und Ingwer besorgen",
+    "tage": 1
+   },
+   {
+    "t": "Proben halbieren und mit feuchtem Küchenpapier abgedeckt auf Teller legen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Musterkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Schichten ineinander",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M50 12 C30 34 14 46 14 64 C14 82 30 90 50 90 C70 90 86 82 86 64 C86 46 70 34 50 12Z'/><path d='M50 28 C38 42 28 52 28 64 C28 76 38 82 50 82 C62 82 72 76 72 64 C72 52 62 42 50 28Z'/><path d='M50 46 C44 54 40 58 40 65 C40 71 45 74 50 74 C55 74 60 71 60 65 C60 58 56 54 50 46Z'/><path d='M38 90 l-4 8 M50 90 v9 M62 90 l4 8'/></svg>"
+     },
+     {
+      "v": "innen durch und durch gleich",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M22 62 C20 40 34 30 50 30 C68 30 82 42 80 62 C78 80 66 86 50 86 C34 86 23 80 22 62Z'/><path d='M50 30 C46 20 48 14 50 8 C54 14 55 20 50 30'/><path d='M38 86 l-3 10 M50 86 v11 M62 86 l3 10'/><path d='M40 54 h2 M58 66 h2 M46 72 h2 M62 50 h2'/></svg>"
+     },
+     {
+      "v": "waagerecht wie ein Ast",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M6 52 C16 42 30 46 40 48 C52 50 60 40 72 44 C84 47 94 46 94 56 C92 66 80 62 70 62 C58 62 52 72 40 68 C28 62 14 68 6 62 Z'/><path d='M36 47 L32 24 M74 44 L78 20'/><path d='M14 65 l-3 16 M30 66 v18 M46 70 l3 16 M62 63 l-2 18 M80 62 l4 16'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Wortkarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Zwiebel",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M50 12 C30 34 14 46 14 64 C14 82 30 90 50 90 C70 90 86 82 86 64 C86 46 70 34 50 12Z'/><path d='M50 28 C38 42 28 52 28 64 C28 76 38 82 50 82 C62 82 72 76 72 64 C72 52 62 42 50 28Z'/><path d='M50 46 C44 54 40 58 40 65 C40 71 45 74 50 74 C55 74 60 71 60 65 C60 58 56 54 50 46Z'/><path d='M38 90 l-4 8 M50 90 v9 M62 90 l4 8'/></svg>"
+     },
+     {
+      "v": "Knolle",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M22 62 C20 40 34 30 50 30 C68 30 82 42 80 62 C78 80 66 86 50 86 C34 86 23 80 22 62Z'/><path d='M50 30 C46 20 48 14 50 8 C54 14 55 20 50 30'/><path d='M38 86 l-3 10 M50 86 v11 M62 86 l3 10'/><path d='M40 54 h2 M58 66 h2 M46 72 h2 M62 50 h2'/></svg>"
+     },
+     {
+      "v": "Erdspross",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M6 52 C16 42 30 46 40 48 C52 50 60 40 72 44 C84 47 94 46 94 56 C92 66 80 62 70 62 C58 62 52 72 40 68 C28 62 14 68 6 62 Z'/><path d='M36 47 L32 24 M74 44 L78 20'/><path d='M14 65 l-3 16 M30 66 v18 M46 70 l3 16 M62 63 l-2 18 M80 62 l4 16'/></svg>"
+     },
+     {
+      "v": "Zwiebelschuppe",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Zwiebelscheibe",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Sprossknospe",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Fragekarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "basis",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Siehst du Schichten ineinander?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Wächst es waagerecht und verzweigt?",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Was steckt innen, und wozu?\n\nZwiebel: dicke Blätter in Schichten\nKnolle: dicker Spross, innen gleich\nErdspross: dicker Spross, waagerecht\n\nAlle drei speichern Vorrat für das Austreiben im Frühjahr."
+   },
+   {
+    "id": "k5",
+    "name": "Fundkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Tulpe",
+      "r": "Zwiebel",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M50 12 C30 34 14 46 14 64 C14 82 30 90 50 90 C70 90 86 82 86 64 C86 46 70 34 50 12Z'/><path d='M50 28 C38 42 28 52 28 64 C28 76 38 82 50 82 C62 82 72 76 72 64 C72 52 62 42 50 28Z'/><path d='M50 46 C44 54 40 58 40 65 C40 71 45 74 50 74 C55 74 60 71 60 65 C60 58 56 54 50 46Z'/><path d='M38 90 l-4 8 M50 90 v9 M62 90 l4 8'/></svg>"
+     },
+     {
+      "v": "Blaustern",
+      "r": "Zwiebel",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M50 12 C30 34 14 46 14 64 C14 82 30 90 50 90 C70 90 86 82 86 64 C86 46 70 34 50 12Z'/><path d='M50 28 C38 42 28 52 28 64 C28 76 38 82 50 82 C62 82 72 76 72 64 C72 52 62 42 50 28Z'/><path d='M50 46 C44 54 40 58 40 65 C40 71 45 74 50 74 C55 74 60 71 60 65 C60 58 56 54 50 46Z'/><path d='M38 90 l-4 8 M50 90 v9 M62 90 l4 8'/></svg>"
+     },
+     {
+      "v": "Krokus",
+      "r": "Knolle",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M22 62 C20 40 34 30 50 30 C68 30 82 42 80 62 C78 80 66 86 50 86 C34 86 23 80 22 62Z'/><path d='M50 30 C46 20 48 14 50 8 C54 14 55 20 50 30'/><path d='M38 86 l-3 10 M50 86 v11 M62 86 l3 10'/><path d='M40 54 h2 M58 66 h2 M46 72 h2 M62 50 h2'/></svg>"
+     },
+     {
+      "v": "Scharbockskraut",
+      "r": "Knolle (viele kleine)",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M50 24 C46 16 48 10 50 6'/><path d='M50 24 C36 40 24 62 24 78 C24 90 36 90 40 78 L50 24 Z'/><path d='M50 24 C50 44 44 70 48 86 C52 96 62 90 60 78 L50 24Z'/><path d='M50 24 C62 36 76 56 78 72 C80 86 68 86 64 72 L50 24Z'/></svg>"
+     },
+     {
+      "v": "Buschwindröschen",
+      "r": "Erdspross",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M6 52 C16 42 30 46 40 48 C52 50 60 40 72 44 C84 47 94 46 94 56 C92 66 80 62 70 62 C58 62 52 72 40 68 C28 62 14 68 6 62 Z'/><path d='M36 47 L32 24 M74 44 L78 20'/><path d='M14 65 l-3 16 M30 66 v18 M46 70 l3 16 M62 63 l-2 18 M80 62 l4 16'/></svg>"
+     },
+     {
+      "v": "Maiglöckchen (giftig)",
+      "r": "Erdspross",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M6 52 C16 42 30 46 40 48 C52 50 60 40 72 44 C84 47 94 46 94 56 C92 66 80 62 70 62 C58 62 52 72 40 68 C28 62 14 68 6 62 Z'/><path d='M36 47 L32 24 M74 44 L78 20'/><path d='M14 65 l-3 16 M30 66 v18 M46 70 l3 16 M62 63 l-2 18 M80 62 l4 16'/></svg>"
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Wer bin ich unter der Erde?",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Partnerinterview"
+   ],
+   "tz": [
+    2,
+    4
+   ],
+   "lehrer": "Sagt: „Ein Kind denkt sich Zwiebel, Knolle oder Erdspross. Das andere darf nur Ja-Nein-Fragen stellen. Höchstens drei.“\nFragt danach: „Welche Frage hat am meisten verraten?“",
+   "kinder": "Fragen und antworten abwechselnd, zum Beispiel „Habe ich Schichten?“.\nBegründen, warum eine Frage viel verrät und eine andere nichts.",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k1",
+     "name": "Musterkarten"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn der Härtetest früh fertig ist. Die Kinder wenden den Schlüssel im Kopf an und merken, welche Merkmale wirklich trennen."
+  },
+  "dida": {
+   "exemplar": "Zwiebel, Knolle und Erdspross zeigen an drei Bauplänen, dass in der Natur sehr verschiedene Teile denselben Zweck erfüllen können. Wer das an diesen Speicherorganen begreift, kann später auch Flügel, Flossen oder Blattformen auf ihre Aufgabe hin befragen.",
+   "gegenwart": "Zwiebeln, Kartoffeln und Ingwer liegen in vielen Küchen, Krokusse blühen auf Schulwiesen und in Vorgärten. Die Kinder kennen die Dinge als Essen oder Blumen, haben sie aber selten als Teile einer Pflanze betrachtet, die für das nächste Jahr vorsorgt.",
+   "zukunft": "Bauen die Kinder heute einen Schlüssel aus zwei Fragen, lesen sie später Bestimmungsbücher für Bäume, Tiere oder Pilze mit Verständnis. Der Gedanke, dass Pflanzen Stoffe speichern, führt weiter zur Frage, womit und wann sie diese Stoffe herstellen.",
+   "struktur": "Bau und Aufgabe sind zu trennen: Der Bau unterscheidet sich (verdickte Blätter, verdickter Spross, waagerechter Spross), die Aufgabe ist gleich (Vorrat halten und beim Austreiben verbrauchen). Der Bestimmungsschlüssel ordnet die Verschiedenheit, die Schlussrunde führt die Gemeinsamkeit zusammen.",
+   "zugang": "Die Kinder beginnen mit Dingen aus der Küche und sortieren sie, bevor sie schneiden sehen. Ihre äußerliche Ordnung nach Form oder Essbarkeit trägt nicht weit, und so entsteht von selbst die Frage, was innen steckt.",
+   "reduktion": "Ausgewählt sind drei Typen. Dass die Kartoffel genauer eine Sprossknolle ist und andere Knollen aus Wurzeln entstehen können, bleibt weg. „Knolle: dicker Spross, innen gleich“ reicht für diese Vergleiche und widerspricht keinem späteren Wissen. Scharbockskraut bleibt Knolle ohne Unterscheidung nach Herkunft.",
+   "lernaufgabe": "„Baut Ja-Nein-Fragen, mit denen auch ein fremdes Kind jedes Vorratslager richtig findet.“ Die Aufgabe hat einen Adressaten, der unsere Wörter nicht kennt. Darum müssen die Kinder Merkmale so genau benennen, dass niemand verschieden antwortet, und sie können ihr Ergebnis an Unbekanntem selbst prüfen.",
+   "bildung": "Die Kinder erfahren, dass Pflanzen vorsorgen und dass man Ordnung in die Vielfalt bringt, indem man Merkmale auswählt. Sie erleben, dass eine eigene Ordnung gelten darf, solange andere mit ihr zum selben Ergebnis kommen.",
+   "methodik": "Erst sortieren die Kinder ungeschnitten, dann sehen sie die Hälften und erst danach fallen die Fachwörter. Der Schlüssel kommt nach dem Vergleich, weil Fragen Merkmale brauchen. Die Proben werden in Gruppen untersucht, damit vier Augenpaare streiten können. Ein fertiger Schlüssel zum Ablesen wäre schneller, würde aber das Auswählen der Merkmale ersparen.",
+   "diff": "Alle untersuchen, vergleichen und bestimmen. Basis hat die drei Musterkarten neben den Proben und zwei fertige Fragekarten, die nur noch geordnet werden. Erweitert formuliert die Fragen selbst und begründet am Ende, warum Kartoffel und Ingwer keine Frühblüher sind. Wer nach fünf Minuten an den Tischen noch keine Merkmale nennt, bekommt die Musterkarten dazu.",
+   "schwierig": "Kinder nennen den Ingwer eine Wurzel: an den Ansatzstellen neuer Triebe zeigen und sagen, dass es ein Spross ist, der waagerecht wächst. Die Krokusknolle wird für eine Zwiebel gehalten: beide Hälften nebeneinander legen und Ringe suchen lassen. Eine Frage wird verschieden beantwortet: nicht entscheiden, sondern die Gruppe die Frage schärfen lassen.",
+   "momente": "Beim Zeichnen: Entstehen in der Zwiebel Ringe und in der Kartoffel eine gleichmäßige Fläche? Beim Schlüssel: Streicht die Gruppe eine Frage, weil zwei Kinder verschieden antworten? Beim Härtetest: Begründet ein Kind mit einem Merkmal oder mit dem Namen der Pflanze? Der Zettel zeigt, ob das Wort Vorrat fällt."
+  }
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Vorratslager im Schnitt",
+   "s": {
+    "titel": "Drei Vorratslager im Schnitt",
+    "klasse": "3",
+    "lin": "3",
+    "groesse": 13
+   },
+   "bs": [
+    {
+     "typ": "aufgabe",
+     "anw": "Schau mit der Lupe auf die Schnittflächen. Zeichne, was du siehst.",
+     "z": 0
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Küchenzwiebel",
+       "Kartoffel",
+       "Ingwer",
+       "Krokus"
+      ]
+     ],
+     "zl": 1,
+     "sp": 4,
+     "kopf": false,
+     "zh": 32,
+     "senk": "oben",
+     "align": "mitte"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Vergleicht in der Gruppe und füllt die Tabelle aus.",
+     "z": 0
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Merkmal",
+       "Zwiebel",
+       "Knolle",
+       "Erdspross"
+      ],
+      [
+       "Schichten?",
+       "[ja]",
+       "[nein]",
+       "[nein]"
+      ],
+      [
+       "Form und Lage",
+       "[rund, steht]",
+       "[dick, rundlich]",
+       "[waagerecht]"
+      ],
+      [
+       "Was ist verdickt?",
+       "[Blätter]",
+       "[der Spross]",
+       "[der Spross]"
+      ]
+     ],
+     "zl": 4,
+     "sp": 4,
+     "kopf": true,
+     "kopfSp": true,
+     "zh": 10
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Baut euren Schlüssel. Schreibt in jede Lücke den passenden Namen.",
+     "z": 0
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Frage",
+       "Antwort Ja",
+       "Antwort Nein"
+      ],
+      [
+       "1. Siehst du Schichten ineinander?",
+       "[Zwiebel]",
+       "weiter zu Frage 2"
+      ],
+      [
+       "2. Wächst es waagerecht und verzweigt?",
+       "[Erdspross]",
+       "[Knolle]"
+      ]
+     ],
+     "zl": 3,
+     "sp": 3,
+     "kopf": true,
+     "zh": 10,
+     "breiten": "inhalt"
+    },
+    {
+     "typ": "aufgabe",
+     "niveau": 1,
+     "anw": "Schreibe für den Krokus den Weg durch den Schlüssel auf.",
+     "z": 1,
+     "loesung": "Nein, nein: Knolle."
+    },
+    {
+     "typ": "aufgabe",
+     "niveau": 3,
+     "anw": "Ingwer und Kartoffel speichern auch. Warum sind sie keine Frühblüher?",
+     "z": 2,
+     "loesung": "Sie treiben bei uns nicht schon im zeitigen Frühjahr aus und blühen dann."
+    }
+   ]
+  }
+ ]
+}

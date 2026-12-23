@@ -1,0 +1,541 @@
+{
+ "thema": "sachunterricht/lebensmittel-wertschaetzen",
+ "titel": "Krumme Möhre, lachendes Brot: Gemüse mit Gesicht",
+ "kurz": "Die Kinder kosten blind gerade und krumme Möhren, legen Gemüsegesichter und üben: erst wenig nehmen, Reste retten.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Am krummen und schrumpeligen Gemüse Maßnahmen gegen Lebensmittelabfall verstehen und beim Essen anwenden",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "selbst"
+   ],
+   "quelle": {
+    "id": "th26-s-9",
+    "t": "Maßnahmen zur Abfallvermeidung in ihrer Bedeutung verstehen und anwenden."
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, ob krummes Gemüse schmeckt, und nehme nur so viel, wie ich essen mag.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Kosten mit geschlossenen Augen",
+     "mass": "mit eigenen Worten",
+     "inhalt": "den Geschmack der geraden und der krummen Möhre",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den Wörtern „süß“, „knackig“ oder „gleich“",
+     "erw": "mit einem Satz, der beide Stücke vergleicht"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Gruppentisch",
+     "mass": "sauber und vorsichtig",
+     "inhalt": "aus krummem Gemüse ein Gesicht auf ein Brot",
+     "op": "legen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit fertig geschnittenen Stücken und zwei genannten Sorten",
+     "erw": "mit selbst geschnittenen weichen Stücken und einer Entscheidung, was an einer Druckstelle wegkommt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Nehmen von Brot und Gemüse",
+     "mass": "mit Bedacht",
+     "inhalt": "erst eine kleine Portion",
+     "op": "wählen"
+    },
+    "th": [
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Bild „Erst klein, dann Nachschlag“",
+     "erw": "und dem Nachbarkind erklären, warum er nachholt oder nicht"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "im Abschlusskreis",
+     "mass": "in eigenen Worten",
+     "inhalt": "an einem krummen oder schrumpeligen Stück",
+     "op": "begründen",
+     "nach": "warum es nicht in den Eimer gehört"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Das kann man essen, weil …“",
+     "erw": "auch den Unterschied zu einer angeschimmelten Stelle"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Zwei Möhren",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Beobachten",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt eine gerade und eine krumme Möhre auf ein Tuch und wartet.\nFragt: „Was fällt euch auf?“\nFragt weiter: „Du darfst eine mit nach Hause nehmen. Welche?“ Lässt jedes Kind seinen Stein zur Karte legen und zählt die Steine laut mit.\nSagt: „Und welche schmeckt besser? Das finden wir heraus.“ Nennt das Ziel: „Heute testen wir krummes Gemüse und machen daraus etwas zu essen.“",
+    "kinder": "Schauen und sagen: „Die ist krumm“, „Die sieht komisch aus“.\nLegen ihren Stein auf die Karte „gerade“ oder „krumm“ und zählen mit.\nVermuten: „Die gerade schmeckt besser“, „Bestimmt gleich“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 gerade und 1 krumme Möhre, gleiche Sorte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Abstimmkarten gerade und krumm"
+     },
+     {
+      "typ": "frei",
+      "name": "24 Muggelsteine"
+     }
+    ],
+    "kommentar": "Die eigene Wahl macht sichtbar, dass viele nach dem Aussehen greifen. Daran kann das Kosten später rütteln."
+   },
+   {
+    "phase": "Blind kosten: Schmeckt man das Krumme?",
+    "min": 8,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Versuch",
+     "Partnerinterview"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Lässt alle die Hände waschen, die noch nicht gewaschen haben, mit Feuchttuch nachhelfen.\nTeilt je Paar zwei Servietten mit je einer Scheibe gerade und einer Scheibe krumm aus. Erklärt: „Ein Kind schließt die Augen, das andere reicht erst ein Stück, dann das zweite.“\nFragt danach: „Hast du geschmeckt, welches krumm war?“",
+    "kinder": "Ein Kind kostet mit geschlossenen Augen, das andere merkt sich, welches Stück zuerst kam. Dann tauschen sie.\nSagen: „Beide süß“, „Ich habe es nicht gemerkt“ oder „Das erste war saftiger“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "48 dünne Möhrenscheiben (24 gerade, 24 krumm) auf zwei beschrifteten Tellern"
+     },
+     {
+      "typ": "frei",
+      "name": "24 Servietten"
+     }
+    ],
+    "kommentar": "Ohne Augen fällt das Aussehen als Urteil weg. Jedes Ergebnis zählt, auch ein gespürter Unterschied.",
+    "auftrag": [
+     "6 Minuten",
+     "Koste mit geschlossenen Augen beide Scheiben.",
+     "Zu zweit, dann tauschen",
+     "Lehrkraft, Fragen der Lehrkraft",
+     "Fertig, wenn beide gekostet haben.",
+     "Zeigt mit dem Daumen, ob ihr einen Unterschied gemerkt habt.",
+     "Blindkosten mit Möhrenscheiben"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Sagt zu jedem Stück ein Wort, etwa „süß“ oder „knackig“."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Vergleicht in einem Satz, etwa „Das erste war saftiger als das zweite“, und sagt, ob das an der Form liegt."
+     }
+    ]
+   },
+   {
+    "phase": "Waschen und Regeln",
+    "min": 4,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Vormachen"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Schickt zuerst Tisch 1 bis 3, dann 4 bis 6 zum Waschbecken.\nZeigt den Wartenden den Krallengriff: Fingerspitzen nach innen, Daumen dahinter.\nZeigt das Regelbild: „Erst klein nehmen, dann Nachschlag holen.“",
+    "kinder": "Waschen die Hände mit Seife und setzen sich an die Gruppentische.\nÜben am Platz den Krallengriff auf dem Tisch ohne Messer.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Seife, Handtücher"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Auftragsbilder"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Klassenregel"
+     }
+    ],
+    "kommentar": "Die Regeln werden gezeigt, bevor Essen und Messer auf dem Tisch liegen."
+   },
+   {
+    "phase": "Gemüsegesichter legen",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Vormachen"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Stellt jeder Gruppe das Tablett hin. Legt selbst auf einem halben Brot ein Gesicht vor und sagt dabei die Sorten.\nGeht herum: „Wie heißt das? Was ist daran krumm oder schrumpelig?“\nZeigt an einer Druckstelle: „Weich und braun nach einem Stoß: das schneide ich weg. Pelzig oder schimmlig: gar nicht anfassen, mir zeigen.“",
+    "kinder": "Jedes Kind nimmt ein halbes Brot, streicht Frischkäse und legt Augen, Nase und Mund.\nNennen die Sorten: „Das ist Gurke.“\nWer fertig ist, räumt das Brettchen weg und stellt sein Gesicht in die Tischmitte zum Anschauen. Erst dann wird gemeinsam gegessen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 Tablett mit 4 halben Broten, Frischkäse, halbe krumme Gurke, 1 krumme Möhre in Scheiben, 1 schrumpeliger Apfel in Vierteln, 4 Tischmesser, 4 Brettchen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Gemüsekarten"
+     }
+    ],
+    "kommentar": "Wer selbst belegt, fasst das Gemüse an und nimmt seine Form als Vorteil wahr: Aus Kurven werden Münder und Augenbrauen.",
+    "auftrag": [
+     "12 Minuten",
+     "Lege ein Gesicht auf dein Brot.",
+     "In der Vierergruppe, jeder sein Brot",
+     "Gemüsekarten, Vorbild, Lehrkraft",
+     "Fertig, wenn Augen und Mund liegen.",
+     "Nachbarkind nennt zwei Sorten auf deinem Brot.",
+     "Gemüsegesicht"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Belegt mit fertig geschnittenen Stücken. Nimmt zwei Gemüsekarten und nennt die Sorten auf seinem Brot."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schneidet Gurke und Apfel selbst mit Krallengriff. Zeigt an einer Druckstelle, was wegkommt, und isst den Rest."
+     }
+    ]
+   },
+   {
+    "phase": "Essen, nachholen und Reste retten",
+    "min": 7,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Beobachten"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Stellt den Nachschlagteller auf: „Wer noch Hunger hat, holt ein halbes Brot.“\nFragt während des Essens: „Schmeckt das krumme Gemüse?“\nZeigt am Ende die Dose: „Was übrig ist, kommt hier hinein. Wann essen wir das?“ Lässt Schalen und Kerngehäuse in den Biomüll bringen und die Tische abwischen.",
+    "kinder": "Essen ihr Gesicht. Manche holen nach, andere sagen: „Ich bin satt.“\nPacken die übrigen Stücke in die Dose und verabreden die Pause.\nRäumen auf und wischen den Tisch.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Nachschlag: 12 halbe Brote, 1 verschließbare Dose, Biomüll, Lappen"
+     }
+    ],
+    "kommentar": "Der Rest wird sichtbar weiterverwendet. So erleben die Kinder, dass Aufheben eine echte Möglichkeit ist und niemand aufessen muss."
+   },
+   {
+    "phase": "Reflexion: Kommt es in den Eimer?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Zeigt noch einmal die krumme Möhre, dann einen schrumpeligen Apfel: „Eimer oder essen? Warum?“\nFragt: „Was machst du, wenn du nur wenig Hunger hast?“\nWiederholt: „Krumm heißt nicht schlecht.“\nDaumenprobe: „Beim nächsten Mal nehme ich erst wenig.“",
+    "kinder": "Antworten: „Essen, der schmeckt noch“, „Die Möhre ist nur krumm“.\nSagen: „Erst wenig nehmen, dann noch holen.“\nSprechen den Satz nach und zeigen den Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 krumme Möhre, 1 schrumpeliger Apfel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Klassenregel"
+     }
+    ],
+    "kommentar": "Die beiden Gegenstände vom Anfang führen zum Urteil zurück, diesmal mit eigener Erfahrung."
+   }
+  ],
+  "material": "Zum Kosten: 1 gerade und 1 krumme Möhre gleicher Sorte, 48 dünne Scheiben, 2 Teller, 24 Servietten\nZum Belegen (6 Gruppen): 18 Scheiben Brot, 400 g Frischkäse, 3 krumme Gurken, 6 krumme Möhren, 6 schrumpelige Äpfel, 6 Tabletts, 24 Tischmesser ohne Spitze, 24 Brettchen, 24 Teller, 6 Löffel\nAußerdem: Seife, Handtücher, 1 verschließbare Dose, Biomüll, Lappen, 24 Muggelsteine, 1 Apfel und 1 Möhre für den Schluss, 6 Stoffbeutel",
+  "notizen": "Plan B\n– Kein Frischkäse erlaubt: pflanzlicher Aufstrich oder Gesicht direkt auf dem Teller.\n– Zu wenig Zeit: Das Kosten nur mit einem Kind je Paar.\nErwartete Ergebnisse\n– Viele wählen zuerst die gerade Möhre. Beim Blindkosten erkennen die meisten die krumme nicht sicher; ein anderes Ergebnis ist möglich und darf stehen bleiben.\nSicherheit\n– Allergien und Unverträglichkeiten vorher erfragen.\n– Nur Tischmesser ohne Spitze, Möhren schneidet die Lehrkraft.\n– Angeschimmeltes vorher aussortieren; die Kinder bekommen nur Druckstellen und Schrumpel.\n– Niemand muss kosten.",
+  "sachanalyse": "Aussehen und Geschmack\n– Eine krumme Möhre oder ein Apfel mit Verwachsungen ist genauso gut wie ein makelloses Stück [[mlr 5]]\n– Vom Aussehen lässt sich nicht auf den Geschmack schließen [[mlr 4]]\n– Auch Früchte mit uneinheitlicher Form und Größe sind wertvolle Lebensmittel [[laf 75]]\nWarum Retten zählt\n– In Lebensmitteln stecken Wasser, Energie, gesunder Boden und die Arbeit vieler Menschen [[zgt 4]]\n– Kleine Portionen nehmen und lieber Nachschlag holen verringert Abfall [[zgt 4]][[zgt 8]]\n– Obst, das nicht mehr ganz schön ist, lässt sich noch als Obstsalat oder Smoothie verwenden [[zgt 4]][[zgt 8]]\nSo gelingt das Kosten\n– Kinder sollen viel selbst machen und ohne vorschnelle Wertung probieren dürfen [[mlr 3]]\n– Beim Probieren ist auf Hygiene zu achten [[mlr 5]]",
+  "lernvoraussetzungen": "Die Kinder kennen Möhre, Gurke und Apfel und haben schon Brote belegt. Sie können Hände waschen und einen Löffel oder ein Tischmesser halten, unterschiedlich geschickt. Lesen ist nicht nötig.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Obst und Gemüse benennen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "mit dem Tischmesser weiche Lebensmittel zerteilen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "warten, bis alle fertig sind",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Krummes Gemüse schmeckt schlechter."
+    },
+    {
+     "t": "Ein schrumpeliger Apfel ist verdorben."
+    },
+    {
+     "t": "Was auf dem Teller liegt, muss man nehmen, auch wenn man nicht mehr mag."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Fertige Stücke und Bildkarten für Kinder, die noch nicht schneiden",
+     "art": "diff"
+    },
+    {
+     "t": "Selbst schneiden und Druckstelle beurteilen für geschickte Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Sortennamen mit Bildkarte und Gegenstand zusammen sprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Allergien über die Eltern abfragen und Helfer für das Waschen einplanen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Eltern nach Allergien und Unverträglichkeiten fragen",
+    "tage": 10
+   },
+   {
+    "t": "Krumme Gurken, Möhren und schrumpelige Äpfel beim Markt oder aus dem Garten erbitten",
+    "tage": 5
+   },
+   {
+    "t": "Probekosten: gerade und krumme Möhre aus demselben Bund, beide müssen frisch und knackig sein",
+    "tage": 1
+   },
+   {
+    "t": "Gemüse waschen, Möhrenscheiben schneiden und kühl in Dosen stellen, Karten drucken",
+    "tage": 0
+   },
+   {
+    "t": "Tabletts je Tisch richten und jedes Stück auf Schimmel prüfen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Abstimmkarten gerade und krumm",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "gerade",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' width='400' height='400' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M40 30h20L52 92h-4z'/%3E%3Cpath d='M46 30L38 10M50 30V8M54 30l8-20M42 48h9M50 62h6M44 74h5'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "krumm",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' width='400' height='400' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M36 28h24c6 30-4 56-36 66c18-20 22-40 12-66z'/%3E%3Cpath d='M44 28L36 8M48 28V6M52 28l8-20M40 48h10M46 62h9M34 80h7'/%3E%3C/svg%3E"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Gemüsekarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "basis",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Möhre",
+      "r": "",
+      "bild": "bilder/sachunterricht/ernaehrung/moehre.webp"
+     },
+     {
+      "v": "Gurke",
+      "r": "",
+      "bild": "bilder/sachunterricht/ernaehrung/gurke.webp"
+     },
+     {
+      "v": "Apfel",
+      "r": "",
+      "bild": "bilder/sachunterricht/ernaehrung/apfel.webp"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Auftragsbilder",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Hände waschen",
+      "r": "",
+      "bild": "zeichen:waschen"
+     },
+     {
+      "v": "Gesicht legen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' width='400' height='400' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='10' y='14' width='80' height='74' rx='16'/%3E%3Ccircle cx='34' cy='40' r='9'/%3E%3Ccircle cx='66' cy='40' r='9'/%3E%3Cpath d='M50 46l-6 18h10z'/%3E%3Cpath d='M28 70q22 18 44 0'/%3E%3Cpath d='M22 22l8 6M42 18l4 8M62 18l-2 8M78 24l-8 6'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Essen",
+      "r": "",
+      "bild": "zeichen:essen"
+     },
+     {
+      "v": "Aufräumen",
+      "r": "",
+      "bild": "zeichen:aufraeumen"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Klassenregel",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Erst klein, dann Nachschlag",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 110 100' width='440' height='400' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='30' cy='56' r='24'/%3E%3Crect x='22' y='50' width='16' height='12' rx='3'/%3E%3Cpath d='M58 56h14M66 48l8 8-8 8'/%3E%3Ccircle cx='86' cy='56' r='12'/%3E%3Cpath d='M80 56h12M86 50v12'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Reste in die Dose",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' width='400' height='400' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='16' y='40' width='68' height='44' rx='10'/%3E%3Cpath d='M12 40h76M20 40V30h60v10M40 62h20'/%3E%3C/svg%3E"
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Gemüse fühlen und raten",
+   "min": 5,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    4
+   ],
+   "lehrer": "Legt je Gruppe ein krummes Stück Gemüse in einen Stoffbeutel: „Fühle und sage, was es ist. Darf man es noch essen?“",
+   "kinder": "Fühlen reihum, raten die Sorte und sagen mit Grund, ob das krumme Stück essbar ist.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Gruppe 1 Stoffbeutel mit 1 gewaschenen krummen Möhre oder Gurke"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn früh gegessen ist. Die Kinder merken, dass auch eine seltsame Form dieselbe Sorte bleibt."
+  },
+  "dida": {
+   "exemplar": "Die krumme Möhre steht für alle Lebensmittel, die nur wegen ihres Aussehens aussortiert werden. An ihr lernen die Kinder, ein erstes Urteil am Gegenstand zu prüfen, bevor etwas weggeworfen wird. Das lässt sich auf den fleckigen Apfel oder die kleine Kartoffel übertragen.",
+   "gegenwart": "Sechsjährige kennen das Pausenbrot, das halb zurückkommt, und sagen schnell „Das sieht komisch aus“. Sie entscheiden jeden Tag, was sie nehmen und was liegen bleibt. Genau an dieser Stelle setzt die Stunde an, ohne ein Kind für seine Dose zu bewerten.",
+   "zukunft": "Aus der Erfahrung, dass Aussehen und Güte verschiedene Dinge sind, wachsen später das Prüfen mit allen Sinnen und die Frage nach den Daten auf Packungen. Die Regel mit der kleinen Portion kann beim Schulfrühstück weiter gelten.",
+   "struktur": "Abfall entsteht, wenn jemand nach dem Aussehen aussortiert oder mehr nimmt, als er isst. Beides ist eine Entscheidung. Wer kostet, bevor er urteilt, und erst wenig nimmt, verändert beide. Die Dose zeigt den dritten Weg: aufheben statt wegwerfen.",
+   "zugang": "Zwei Möhren nebeneinander lösen ohne Erklärung eine Wahl aus. Das Kosten mit geschlossenen Augen macht die Wahl fragwürdig. Das Gesicht auf dem Brot gibt den krummen Formen einen Vorzug, sodass die Kinder sie freiwillig in die Hand nehmen.",
+   "reduktion": "Ausgewählt sind Aussehen und Portion. Haltbarkeitsdaten, Lagerung, Zahlen zum Abfall und der Weg vom Feld bleiben weg. Dass nicht jede braune Stelle harmlos ist, erscheint nur als klare Grenze: Schimmeliges zeigt man einem Erwachsenen und isst es nicht.",
+   "methodik": "Erst vermuten, dann kosten, dann selbst zubereiten: Das Urteil wird geprüft, bevor gehandelt wird. Zubereiten am Tisch ist einem Sortieren von Bildkarten vorzuziehen, weil Erstklässler Form und Geschmack nur am echten Gemüse erfahren. Gegessen wird gemeinsam, damit niemand zu kurz kommt.",
+   "diff": "Alle kosten, belegen und nehmen ihre Portion selbst. Basis hat fertige Stücke und die Gemüsekarten. Erweitert hat ein Messer, ganze Gurkenstücke und einen Apfel mit Druckstelle. Entschieden wird beim Waschen: Wer den Krallengriff sicher zeigt, darf schneiden.",
+   "schwierig": "Ein Kind will nicht kosten: Es darf riechen und fühlen und bleibt Partner. Ein Kind nimmt sofort viel: ruhig auf das Regelbild zeigen und den Rest liegen lassen. Jemand sagt „Igitt, die ist hässlich“: fragen, ob hässlich schon schlecht schmeckt, und probieren lassen.",
+   "bildung": "Die Kinder erfahren, dass Essen aus der Natur nicht genormt wächst und trotzdem gut ist. Sie erleben, dass sie selbst etwas retten können, mit den Händen und durch eine kleine Entscheidung am Teller.",
+   "lernaufgabe": "„Schmeckt man das Krumme? Teste es und mach dann aus krummem Gemüse ein Gesicht, das du ganz aufisst.“ Die Aufgabe beginnt mit einer echten Frage, deren Antwort die Kinder selbst schmecken, und endet in einer Handlung, die Rettung bedeutet.",
+   "momente": "Beim zweiten Urteil über die Möhre: Stützt das Kind sich auf das Kosten oder noch auf das Aussehen? Beim Nehmen: Greift es erst zu wenig? Bei der Dose: Schlägt ein Kind selbst vor, wann die Reste gegessen werden?"
+  },
+  "ziele": [
+   "Der Schüler kann beim Kosten mit geschlossenen Augen mit eigenen Worten den Geschmack der geraden und der krummen Möhre beschreiben.",
+   "Der Schüler kann am Gruppentisch sauber und vorsichtig aus krummem Gemüse ein Gesicht auf ein Brot legen.",
+   "Der Schüler kann beim Nehmen von Brot und Gemüse mit Bedacht erst eine kleine Portion wählen.",
+   "Der Schüler kann im Abschlusskreis in eigenen Worten an einem krummen oder schrumpeligen Stück begründen, warum es nicht in den Eimer gehört."
+  ]
+ },
+ "blaetter": []
+}

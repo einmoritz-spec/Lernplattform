@@ -1,0 +1,535 @@
+{
+ "thema": "mathe/teilbarkeit",
+ "titel": "Findet jeder einen Partner? Gerade Zahlen in der Turnhalle",
+ "kurz": "Die Kinder bilden Paare beim Trommelspiel, bauen Zweiertürme und entdecken, dass gerade und ungerade Zahlen sich abwechseln.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "quellenThemen": [
+  "mathe/zahlen-bis-20"
+ ],
+ "plan": {
+  "grobziel": "Anzahlen bis 12 durch Bilden von Paaren untersuchen und als gerade oder ungerade beschreiben",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode",
+    "sozial"
+   ],
+   "leitidee": "Zahl und Operation",
+   "quelle": {
+    "id": "th26-m-2",
+    "t": "Zahleigenschaften (z. B. gerade/ungerade) sowie Zahlbeziehungen (z. B. durch Zerlegen einer Menge in Teilmengen) beschreiben"
+   }
+  },
+  "amk": [
+   "Mathematisch argumentieren",
+   "Mathematisch darstellen"
+  ],
+  "kinderziel": "Heute finde ich heraus, bei welchen Zahlen jeder einen Partner findet.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in der Spielgruppe durch Bilden von Paaren",
+     "mass": "richtig",
+     "inhalt": "das Ergebnis „alle haben einen Partner“ oder „eins bleibt allein“",
+     "op": "ermitteln"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mit mathematischen Objekten und Werkzeugen arbeiten"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit den Gruppen zu 6 und 8 Kindern",
+     "erw": "mit den Gruppen zu 9 und 10 Kindern und als Prüfer"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Steckwürfeln",
+     "mass": "in Zweierreihen",
+     "inhalt": "Zahlen bis 10",
+     "op": "legen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit den Zahlen bis 8 und dem Zählen in Zweierschritten",
+     "erw": "mit den Zahlen 9 bis 12 und dem Zusammenstecken zweier ungerader Türme"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an der Zahlenleine",
+     "mass": "mit den Wörtern „gerade“ und „ungerade“",
+     "inhalt": "die Zahlen von 1 bis 10",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch argumentieren",
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "indem er auf den Turm ohne und mit einzelnem Würfel zeigt",
+     "erw": "mit dem Muster, das sich abwechselt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an der Zahlenleine mit Zeigen",
+     "mass": "nachvollziehbar",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum bei der 11 eins allein bleibt"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "indem er den einzelnen Würfel an einer 7 zeigt und sagt, dass er keinen Partner hat",
+     "erw": "mit der Vorhersage, was bei 13 passiert"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Wer geht mit wem?",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Erzählen",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Erzählt: „Fünf Kinder wollen zum Tanz. Zum Tanzen braucht man immer zwei. Kann jedes mittanzen?“\nLässt fünf Kinder in die Mitte kommen und Paare bilden.\nFragt: „Was ist passiert?“ Zeigt auf das Kind ohne Partner: „Eins bleibt allein. Wie fühlt sich das an, und was können wir tun?“\nSagt: „Heute prüfen wir viele Zahlen: Finden alle einen Partner?“\nZeigt die Zeichenkarten: Beide Arme hoch heißt „alle haben Partner“. Ein Arm zeigt auf das Kind heißt „eins allein“.",
+    "kinder": "Vermuten: „Nein, einer fehlt.“\nStellen sich zu zweit nebeneinander, ein Kind bleibt übrig.\nSchlagen vor: „Noch ein Kind dazuholen“ oder „Zu dritt tanzen“.\nProben die beiden Zeichen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Zeichenkarten"
+     }
+    ],
+    "kommentar": "Die Zahl 5 steht als Kinder im Raum. Das übrig gebliebene Kind macht das Ungerade für alle sichtbar, bevor das Wort fällt."
+   },
+   {
+    "phase": "Stopp und Paare",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "im Schulhaus",
+    "methoden": [
+     "Lernspiel",
+     "Erkunden"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Spielt die Trommel. Die Kinder gehen. Beim Schlag zeigt sie eine Zahlkarte.\nRunden in dieser Reihenfolge: 6, 7, 8, 9, 10.\nWer keine volle Gruppe findet, wird Prüfer und zählt bei einer Gruppe nach.\nNach jedem Stopp: „Bildet Paare. Zeigt euer Zeichen.“\nHängt die Zahlkarte links („alle haben Partner“) oder rechts („eins allein“) an die Tafel und spricht: „6 ist gerade. 7 ist ungerade.“",
+    "kinder": "Gehen zur Trommel.\nFinden sich beim Stopp zu Gruppen in der Zahl der Karte.\nPrüfer zählen mit dem Finger nach.\nStellen sich zu Paaren, zeigen Arme hoch oder auf das einzelne Kind.\nSprechen „gerade“ oder „ungerade“ nach.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Zahlkarten fürs Spiel"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Trommel oder Tamburin, freie Fläche"
+     }
+    ],
+    "kommentar": "Jedes Kind ist selbst ein Teil der Anzahl und erlebt die Paare. Die Prüferrolle verhindert, dass Übriggebliebene nur zusehen.",
+    "auftrag": [
+     "12 Minuten",
+     "Geht zur Trommel. Beim Stopp die Gruppe bilden und Paare machen.",
+     "In Gruppen, danach zu zweit",
+     "Zahlkarte mit Punkten, Prüfer",
+     "Fertig, wenn jede Gruppe ihr Zeichen zeigt.",
+     "Prüfer zählen nach",
+     "Stopp und Paare"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Wer noch unsicher zählt, stellt sich zu einem sicheren Partner und zählt mit dem Finger mit."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Prüfer sagen vor dem Paarbilden voraus, ob jemand übrig bleiben wird."
+     }
+    ]
+   },
+   {
+    "phase": "Zweiertürme bauen",
+    "min": 12,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Zeigt am Stuhlkreis: „Immer zwei Würfel nebeneinander, Stockwerk auf Stockwerk. Ein einzelner kommt oben drauf.“ Baut die 5.\nTeilt in zwei Halbklassen mit je sechs Paaren. Jedes Paar bekommt zwei Punktkarten: in jeder Halbklasse 1 und 8, 2 und 7, 3 und 6, 4 und 5, 9 und 11, 10 und 12.\nGeht herum: „Hat jeder Würfel einen Nachbarn?“\nStellt für schnelle Paare die Frage: „Was passiert, wenn man zwei Türme mit einem einzelnen Würfel zusammenschiebt?“",
+    "kinder": "Zählen die Punkte, bauen den Turm Stockwerk für Stockwerk.\nEin Kind reicht die Würfel, das andere steckt, beim zweiten Turm tauschen sie.\nZählen in Zweierschritten: „2, 4, 6“.\nSchnelle Paare bauen 3 und 5 und schieben sie zusammen: „Jetzt haben die zwei Einzelnen sich gefunden!“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Punktkarten für die Türme"
+     },
+     {
+      "typ": "frei",
+      "name": "Steckwürfel, je Halbklasse 100 Stück"
+     }
+    ],
+    "kommentar": "Der Turm zeigt die Paare dauerhaft. Der einzelne Würfel oben ist auf einen Blick zu sehen, ohne dass gezählt werden muss.",
+    "auftrag": [
+     "12 Minuten",
+     "Baut zu euren Karten Türme aus Zweier-Stockwerken.",
+     "Zu zweit, abwechselnd stecken",
+     "Vorgemachter Turm zur 5",
+     "Fertig, wenn beide Türme stehen.",
+     "Nachbarpaar zählt nach",
+     "Zweiertürme"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Die Paare mit den Karten bis 8 bauen mit echten Würfeln und zählen in Zweierschritten mit."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Die Paare mit 9 bis 12 bauen danach 3 und 5, schieben sie zusammen und sagen vorher, ob jetzt jemand allein bleibt."
+     }
+    ]
+   },
+   {
+    "phase": "Die Zahlenleine",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Stummer Impuls"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Legt zwei Seile auf den Boden, eines je Halbklasse. Lässt die Türme in der Reihenfolge 1 bis 10 dahinter stellen, die Karte davor.\nSchweigt kurz und zeigt abwechselnd auf 1, 2, 3, 4.\nFragt: „Was fällt euch auf?“\nLegt auf jeden Turm mit Einzelwürfel einen roten Punkt. Fragt: „Wie heißen die Zahlen ohne Punkt?“",
+    "kinder": "Stellen die Türme an ihre Stelle.\nEntdecken: „Immer abwechselnd: rot, nichts, rot, nichts.“\nNennen: „2, 4, 6, 8, 10 sind gerade. 1, 3, 5, 7, 9 sind ungerade.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "2 Seile, Türme, rote Punkte"
+     }
+    ],
+    "kommentar": "Die Ordnung nach der Größe lässt den Wechsel sichtbar werden. Die roten Punkte heben die eine Eigenschaft hervor, ohne eine Regel vorwegzunehmen."
+   },
+   {
+    "phase": "Reflexion: Was ist mit 11?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Think-Pair-Share",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Zeigt auf das Ende der Leine: „Die 11 fehlt noch. Allein denken: Bleibt jemand allein?“\nLässt zu zweit erzählen und zeigen.\nHolt den 11er-Turm der schnellen Paare: „Schaut hin. Wer hat recht?“\nFragt: „Und die 12?“\nDaumenprobe: „Ich weiß, was gerade und ungerade heißt.“",
+    "kinder": "Denken, flüstern mit dem Nachbarkind: „Ungerade, weil nach 10 wieder rot kommt.“\nZeigen den einzelnen Würfel: „Der hat keinen Partner.“\nSagen bei 12: „Gerade, alle haben Partner.“\nZeigen den Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Türme 11 und 12, Zahlenleine"
+     }
+    ],
+    "kommentar": "Die Vorhersage für die nächste Zahl verlangt, das Muster anzuwenden statt Gesehenes aufzusagen."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Unsere Klasse",
+   "min": 5,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Halbkreis",
+   "methoden": [
+    "Lernspiel",
+    "Beobachten"
+   ],
+   "tz": [
+    1,
+    4
+   ],
+   "lehrer": "Fragt: „Wir gehen gleich in Zweierreihe. Findet jedes Kind aus unserer Klasse heute einen Partner?“\nLässt vermuten, dann die Zweierreihe bilden.\nFragt: „Und wenn ich mich dazustelle?“",
+   "kinder": "Zeigen mit dem Daumen ihre Vermutung.\nStellen sich zu zweit an und prüfen.\nSagen: „Jetzt ist es anders herum.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Platz für eine Zweierreihe"
+    }
+   ],
+   "kommentar": "Die Kinder wenden die Frage auf die eigene Klasse an und erleben, dass eins dazu aus gerade ungerade macht. Lohnt sich vor dem Gang in die Pause."
+  },
+  "material": "1 Trommel oder Tamburin, freie Fläche\nSteckwürfel: 200 Stück (je Halbklasse 100)\n2 Seile von etwa 3 m Länge\n10 rote Klebepunkte je Halbklasse\nTafel für die zwei Seiten „alle haben Partner“ und „eins allein“",
+  "notizen": "Plan B\n– Kein Platz: Das Spiel im Stuhlkreis mit Aufstehen und Nebeneinanderstellen durchführen.\n– Zeit knapp: Runden 8 und 10 weglassen, 9 behalten.\n– Weniger als 24 Kinder: Prüferzahl ändert sich, die Ergebnisse gerade und ungerade bleiben gleich.\nErwartetes Ergebnis\n– Gerade: 2, 4, 6, 8, 10, 12. Ungerade: 1, 3, 5, 7, 9, 11. Zwei ungerade Türme zusammen ergeben einen geraden (3 + 5 = 8).\nSicherheit\n– Gehen statt rennen. Niemand wird als „übrig“ bezeichnet, das Kind ohne Partner ist Prüfer oder Zeigekind.",
+  "sachanalyse": "Teilen ohne Rest\n– Eine Menge in Päckchen zu verteilen gelingt nur manchmal vollständig: Fünfernetze lassen bei 18 Walnüssen 3 übrig [[padbue15 16–17]]\n– Ob eine Zahl aufgeht, lässt sich als Frage nach dem Rest oder nach einer Malaufgabe stellen [[padbue15 17]]\n– Aus Sicht der Vielfachen ist 3 Teiler von 12, weil 12 ein Vielfaches von 3 ist [[padbue15 41]]\n– Später hilft die letzte Ziffer: Sie zeigt die Teilbarkeit durch 2, weil 10 durch 2 teilbar ist [[padbue15 109–113, 116]]\nAnzahlen sehen und zählen\n– Beim Abzählen bekommt jedes Ding genau ein Zahlwort, das letzte nennt die Anzahl [[pkazlh 1]]\n– Zählen in Zweierschritten gehört zu den wichtigen Zählfertigkeiten [[pkazlh 1]]\n– Strukturen helfen, größere Anzahlen ohne Abzählen zu erfassen [[pkarsv 22]]\n– Handeln am Material kann allmählich durch Vorstellen abgelöst werden [[pkarsv 50–51]]",
+  "lernvoraussetzungen": "Die Kinder zählen sicher bis 12 und können eine Zahl als Anzahl darstellen. Lesen ist nicht nötig. Sich zu zweit aufstellen und im Raum auf ein Signal hin stehen bleiben ist eingeübt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "bis 12 zählen und Anzahlen Punktbildern zuordnen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "Steckwürfel zusammenstecken",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "auf ein Signal stehen bleiben und sich friedlich zu Gruppen finden",
+     "kb": "selbst",
+     "tz": [
+      1
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Große Zahlen sind gerade, kleine sind ungerade."
+    },
+    {
+     "t": "Wenn jemand allein bleibt, hat er sich nicht schnell genug bewegt."
+    },
+    {
+     "t": "Zwei Türme mit einem Einzelnen ergeben wieder einen Einzelnen."
+    }
+   ],
+   "kons": [
+    {
+     "art": "diff",
+     "t": "Bauen nur bis 8 mit sichtbaren Würfeln für Kinder, die noch zählend unterwegs sind"
+    },
+    {
+     "art": "diff",
+     "t": "Zusammenschieben zweier ungerader Türme und Vorhersage für schnelle Paare"
+    },
+    {
+     "art": "sprache",
+     "t": "„gerade“, „ungerade“, „Partner“, „allein“ mit Geste sprechen"
+    },
+    {
+     "art": "orga",
+     "t": "Würfel in zwei Kisten vorsortieren, Fläche räumen"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Sporthalle oder Flur mit freier Fläche klären, Trommel holen",
+    "tage": 2
+   },
+   {
+    "t": "Karten drucken und schneiden, Würfel in zwei Kisten sortieren, Seile und Punkte bereitlegen",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Zeichenkarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "alle haben Partner",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 80'><circle cx='46' cy='18' r='9' fill='none' stroke='%23111' stroke-width='3'/><path d='M46 27V52M46 52L37 72M46 52L55 72M35 40H57' fill='none' stroke='%23111' stroke-width='3'/><circle cx='74' cy='18' r='9' fill='none' stroke='%23111' stroke-width='3'/><path d='M74 27V52M74 52L65 72M74 52L83 72M63 40H85' fill='none' stroke='%23111' stroke-width='3'/></svg>"
+     },
+     {
+      "v": "eins allein",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 80'><circle cx='24' cy='18' r='9' fill='none' stroke='%23111' stroke-width='3'/><path d='M24 27V52M24 52L15 72M24 52L33 72M13 40H35' fill='none' stroke='%23111' stroke-width='3'/><circle cx='50' cy='18' r='9' fill='none' stroke='%23111' stroke-width='3'/><path d='M50 27V52M50 52L41 72M50 52L59 72M39 40H61' fill='none' stroke='%23111' stroke-width='3'/><circle cx='96' cy='18' r='9' fill='none' stroke='%23111' stroke-width='3'/><path d='M96 27V52M96 52L87 72M96 52L105 72M85 40H107' fill='none' stroke='%23111' stroke-width='3'/><circle cx='96' cy='42' r='22' fill='none' stroke='%23d9402f' stroke-width='4'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Zahlkarten fürs Spiel",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "6",
+      "r": "",
+      "bild": "punkte:6"
+     },
+     {
+      "v": "7",
+      "r": "",
+      "bild": "punkte:7"
+     },
+     {
+      "v": "8",
+      "r": "",
+      "bild": "punkte:8"
+     },
+     {
+      "v": "9",
+      "r": "",
+      "bild": "punkte:9"
+     },
+     {
+      "v": "10",
+      "r": "",
+      "bild": "punkte:10"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Punktkarten für die Türme",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "1",
+      "r": "",
+      "bild": "punkte:1"
+     },
+     {
+      "v": "2",
+      "r": "",
+      "bild": "punkte:2"
+     },
+     {
+      "v": "3",
+      "r": "",
+      "bild": "punkte:3"
+     },
+     {
+      "v": "4",
+      "r": "",
+      "bild": "punkte:4"
+     },
+     {
+      "v": "5",
+      "r": "",
+      "bild": "punkte:5"
+     },
+     {
+      "v": "6",
+      "r": "",
+      "bild": "punkte:6"
+     },
+     {
+      "v": "7",
+      "r": "",
+      "bild": "punkte:7"
+     },
+     {
+      "v": "8",
+      "r": "",
+      "bild": "punkte:8"
+     },
+     {
+      "v": "9",
+      "r": "",
+      "bild": "punkte:9"
+     },
+     {
+      "v": "10",
+      "r": "",
+      "bild": "punkte:10"
+     },
+     {
+      "v": "11",
+      "r": "",
+      "bild": "punkte:11"
+     },
+     {
+      "v": "12",
+      "r": "",
+      "bild": "punkte:12"
+     }
+    ]
+   }
+  ],
+  "dida": {
+   "exemplar": "Paare bilden steht für jede Frage, ob sich eine Menge in gleich große Teile ohne Rest zerlegen lässt. Mit zwei Teilen je Paar ist es der einfachste Fall, an dem Kinder erleben, dass Zahlen Eigenschaften haben, die man handelnd prüfen kann.",
+   "gegenwart": "Erstklässler stellen sich in Zweierreihen an, teilen Spielkarten zu zweit auf und merken sofort, wenn einer übrig bleibt. Gerade und ungerade sind für sie bisher ein Ärgernis, noch keine Eigenschaft von Zahlen.",
+   "zukunft": "Aus dem Wechsel an der Leine wird die Zweierreihe des Einmaleins. In Klasse 4 lernen die Kinder, warum die letzte Ziffer bei der Teilbarkeit durch 2 entscheidet, und dafür brauchen sie die hier gewonnene Vorstellung von Zweiern und dem einen, der übrig ist.",
+   "struktur": "Jede Anzahl lässt sich in Zweier legen und hat entweder keinen oder genau einen Würfel übrig. Von Zahl zu Zahl wechselt dieser Zustand, weil ein Würfel dazukommt. Zwei Einzelne zusammen bilden ein neues Paar.",
+   "zugang": "Der Tanz mit fünf Kindern macht das Problem körperlich und emotional spürbar. Die Kinder sind selbst die Zählobjekte. Erst danach liegt dieselbe Beobachtung in Würfeln vor, die man ansehen und nebeneinanderstellen kann.",
+   "reduktion": "Nur der Teiler 2 und Anzahlen bis 12. Die Null, die Teilbarkeit größerer Zahlen und die Regel zur letzten Ziffer fehlen. Die Wörter gerade und ungerade werden an der Handlung eingeführt, nicht definiert.",
+   "methodik": "Erst der Körper, dann der Würfel, dann die Leine. Die Reihenfolge führt von einzelnen Spielrunden zu einer geordneten Darstellung, an der erst das Muster entsteht. Ein Arbeitsblatt mit Ankreuzen wäre zu früh, weil die Kinder noch nicht sicher lesen und die Paare selbst bilden sollen.",
+   "diff": "Alle spielen, bauen und entdecken. Basis baut bis 8 und zählt in Zweierschritten. Erweitert baut 9 bis 12, verbindet zwei ungerade Türme und sagt vorher, was passiert. Die Lehrkraft gibt die Karten beim Verteilen, nachdem sie im Spiel die sicheren Zähler gesehen hat.",
+   "schwierig": "Manche halten das Kind ohne Partner für das „falsche“: Die Lehrkraft sagt, dass es die Zahl ist, die nicht aufgeht. Beim Turmbau werden Würfel schief gesteckt: Stockwerk für Stockwerk mit Zeigen prüfen. Bei der 11 wird geraten: an der Leine den Wechsel bis 10 nachfahren lassen."
+  },
+  "ziele": [
+   "Der Schüler kann in der Spielgruppe durch Bilden von Paaren richtig das Ergebnis „alle haben einen Partner“ oder „eins bleibt allein“ ermitteln.",
+   "Der Schüler kann mit Steckwürfeln in Zweierreihen Zahlen bis 10 legen.",
+   "Der Schüler kann an der Zahlenleine mit den Wörtern „gerade“ und „ungerade“ die Zahlen von 1 bis 10 beschreiben.",
+   "Der Schüler kann an der Zahlenleine mit Zeigen nachvollziehbar begründen, warum bei der 11 eins allein bleibt."
+  ]
+ },
+ "blaetter": []
+}

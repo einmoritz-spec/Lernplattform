@@ -1,0 +1,530 @@
+{
+ "thema": "deutsch/fabeln-sagen",
+ "quellenThemen": [
+  "deutsch/literarisches-lernen"
+ ],
+ "titel": "Schnabel zu, Rabe! Ein Schattenspiel mit einem schlauen Fuchs",
+ "kurz": "Hinter dem Tuch spielen die Kinder, wie der Fuchs den Raben mit schönen Worten hereinlegt, und überlegen, was sie sich davon merken.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Eine gehörte Fabel mit Schattenfiguren und Geräuschen szenisch darstellen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Zuhören",
+   "quelle": {
+    "id": "th26-d-6",
+    "t": "den Hörtext passend illustrieren, mit passenden Geräuschen ausstatten, szenisch darstellen"
+   }
+  },
+  "grobziel2": "Eine Rolle im Schattenspiel mit Figur und Stimme gestalten",
+  "grobMeta2": {
+   "th": [
+    "methode",
+    "sozial"
+   ],
+   "kb": "Sprechen",
+   "quelle": {
+    "id": "th26-d-2",
+    "t": "Rollen im szenischen Spiel gestalten"
+   }
+  },
+  "kinderziel": "Heute finden wir heraus, was der Fuchs wirklich will, und spielen es mit Schatten.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach der erzählten Fabel",
+     "mass": "mit eigenen Worten",
+     "inhalt": "den Trick des Fuchses",
+     "op": "erklären"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "kb": "Zuhören",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf Fuchs und Käse und den Satz „Er will den Käse.“",
+     "erw": "mit einem Satz mit „damit“: „Er lobt den Raben, damit er den Schnabel aufmacht.“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "hinter dem Schattentuch",
+     "mass": "gut hörbar",
+     "inhalt": "eine Rolle mit Figur und Stimme",
+     "op": "darstellen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "mit dem festen Satz „Sing doch für mich!“ oder dem Ruf „Krah!“ oder einem Geräusch",
+     "erw": "mit einem neuen Ende, in dem der Rabe den Trick bemerkt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Dreiergruppe",
+     "mass": "in der richtigen Reihenfolge",
+     "inhalt": "die Fabel als Schattenspiel",
+     "op": "vorführen"
+    },
+    "th": [
+     "sozial",
+     "methode"
+    ],
+    "ab": "I",
+    "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+    "diff": {
+     "an": true,
+     "basis": "mit den drei Bildern vom Ablauf als Stütze auf dem Tisch",
+     "erw": "ohne Bildkarten und mit einem selbst gespielten Schluss"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an Beispielen aus dem Alltag",
+     "mass": "in einem Satz",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "wann man bei schönen Worten kurz nachdenken sollte"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+    "diff": {
+     "an": true,
+     "basis": "durch Daumenzeichen und ein Wort wie „Trick“ oder „nett“",
+     "erw": "mit einem Satz, warum nicht jedes Lob ein Trick ist"
+    }
+   }
+  ],
+  "vorher": [
+   {
+    "t": "Die Figuren von den Figurenkarten ausschneiden, auf Pappe kleben und an Eisstiele oder Pappstreifen kleben (9 Sätze)",
+    "tage": 2
+   },
+   {
+    "t": "Schattentuch aufhängen und mit der LED-Lampe im leicht abgedunkelten Raum ausprobieren: Die Schatten müssen von der anderen Seite scharf zu sehen sein",
+    "tage": 1
+   },
+   {
+    "t": "Die Fabel zweimal laut mit den Figuren hinter dem Tuch üben",
+    "tage": 1
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Zwei Schatten am Tuch",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Stummer Impuls",
+     "Rollenspiel",
+     "Erzählen"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Schaltet hinter dem Tuch die Lampe an und führt ohne Worte erst den Raben mit dem Käse, dann den Fuchs ins Licht.\nWartet, dann: „Wer ist das? Was hat der Vogel im Schnabel?“\nKlärt die Namen Rabe und Fuchs und sagt das Ziel: „Heute finden wir heraus, was der Fuchs wirklich will.“\nErzählt den ersten Teil (Karte „Erzähltext“) und bewegt dazu die Figuren.\nStoppt bei „Sing doch für mich!“ und hält beide Schatten still.",
+    "kinder": "Schauen still und raten dann: „Ein Hund!“, „Ein Fuchs!“, „Ein Vogel mit Käse!“\nSprechen die Namen nach.\nHören zu und verfolgen die Schatten.\nRufen leise, was gleich passieren könnte.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Schattentuch mit LED-Lampe"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Figuren (Satz der Lehrkraft)"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Erzähltext"
+     }
+    ],
+    "kommentar": "Die Schatten ohne Worte lassen die Kinder die Figuren selbst benennen. Der Halt vor dem Singen macht die Entscheidung des Raben zur offenen Frage.",
+    "kommentarAp": "Das dunkle Tuch und das Licht sind ein ruhiges Ritual, das alle gleichzeitig anspricht. Niemand muss dafür lesen."
+   },
+   {
+    "phase": "Rat an den Raben",
+    "min": 6,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Think-Pair-Share",
+     "Erzählen"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Fragt: „Der Rabe hat den Käse im Schnabel. Was rätst du ihm?“ Zeigt dazu die Hand als Schnabel: auf oder zu.\nLässt kurz zu zweit flüstern, dann rufen drei Kinder ihren Rat hinter das Tuch.\nErzählt das Ende: Der Rabe macht „Krah!“, der Käse fällt, der Fuchs läuft mit ihm davon.\nFragt: „Was wollte der Fuchs die ganze Zeit? Warum hat er so nette Sachen gesagt?“\nFragt weiter: „Können Füchse in echt reden?“",
+    "kinder": "Halten die Schnabel-Hand auf oder zu und flüstern dem Nachbarn ihren Rat.\nRufen: „Nicht singen!“, „Iss erst auf!“\nHören das Ende, einige rufen „Oh nein!“\nAntworten: „Den Käse!“, „Damit der Rabe den Mund aufmacht.“\nSagen: „Nein, nur in Geschichten.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Schattentuch mit LED-Lampe"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Figuren (Satz der Lehrkraft)"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Erzähltext"
+     }
+    ],
+    "kommentar": "Der Rat zwingt zum Mitdenken, bevor das Ende kommt. Die Frage nach dem echten Fuchs trennt Geschichte und Wirklichkeit, ohne die Spielfreude zu stören.",
+    "kommentarAp": "Alle haben mit der Hand eine Antwort, auch wer nicht gern vor allen spricht. Die Rufe hinter das Tuch machen Spaß und geben ein Gefühl von Mitwirkung."
+   },
+   {
+    "phase": "So guckt man, so klingt man",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Rollenspiel"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Macht vor, wie der stolze Rabe steht: Brust raus, Kinn hoch. Alle machen mit.\nSpricht mit süßer Stimme: „Du bist so schön! Sing doch für mich!“ Fragt: „Klingt das ehrlich?“\nSpricht den Satz einmal normal und lässt vergleichen.\nÜbt das „Krah!“ erst leise, dann laut.\nSammelt Geräusche für Wind, Schritte und den fallenden Käse.",
+    "kinder": "Stehen auf und stolzieren am Platz.\nSprechen den Fuchssatz süß und schmeichelnd nach und beschreiben: „Der säuselt so.“\nKrähen leise und laut.\nMachen „Hui“ für den Wind, klopfen leise auf die Knie für Schritte und rufen „Plumps!“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Spielplan"
+     }
+    ],
+    "kommentar": "Stimme und Haltung zeigen, was die Figur fühlt und will. Erst wer den süßen Ton hört, merkt, dass der Fuchs etwas vorhat.",
+    "kommentarAp": "Alle bewegen sich gemeinsam, so fällt niemandem das Vormachen schwer. Das Aufstehen ist zugleich eine kleine Bewegungspause."
+   },
+   {
+    "phase": "Gruppenprobe an den Tischen",
+    "min": 10,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Rollenspiel"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Bildet 8 Dreiergruppen und gibt jeder einen Figurensatz und drei Rollenkarten. Legt die Bildkarten zum Ablauf dazu.\nSagt: „Verteilt die Rollen. Spielt einmal am Tisch. Dann tauschen Fuchs und Rabe.“\nGibt Gruppen mit sicherem Ablauf die Stern-Karte: „Findet ein Ende, in dem der Rabe den Trick merkt.“\nGeht herum und fragt: „Wie klingt dein Fuchs? Was macht der Rabe mit dem Käse?“",
+    "kinder": "Ziehen oder wählen eine Rollenkarte: Fuchs, Rabe oder Geräusche. Das Geräuschekind führt auch den Käse.\nSpielen am Tisch, Figur knapp über der Tischkante.\nTauschen Rabe und Fuchs und spielen noch einmal.\nStern-Gruppen erfinden das neue Ende, zum Beispiel: Der Rabe legt den Käse erst ab und singt dann.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Figurensätze der Gruppen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Rollenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Ablaufbilder"
+     }
+    ],
+    "kommentar": "Am Tisch üben alle acht Gruppen gleichzeitig, ohne am Tuch Schlange zu stehen. Der Rollentausch lässt jedes Kind den Fuchs oder den Raben von innen erleben.",
+    "kommentarAp": "In der Dreiergruppe traut sich auch ein stilles Kind zu sprechen. Jede Rolle hat eine eigene Aufgabe, so steht niemand daneben.",
+    "auftrag": [
+     "10 Minuten",
+     "Rollen spielen und tauschen",
+     "zu dritt",
+     "Ablaufbilder und Rollenkarten",
+     "Ihr könnt ohne Stocken bis zum Käse spielen",
+     "Die Lehrkraft schaut bei jeder Gruppe einmal zu",
+     "Spielt die Fabel vom Fuchs und vom Raben."
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Fester Satz „Sing doch für mich!“, Ruf „Krah!“ oder ein Geräusch. Die Ablaufbilder liegen in der Mitte."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Mit Stern-Karte: ein neues Ende spielen, in dem der Rabe den Trick merkt, und sagen, woran."
+     }
+    ]
+   },
+   {
+    "phase": "Vorhang auf: Wir führen vor",
+    "min": 8,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Präsentation",
+     "Rollenspiel"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Ruft die Gruppen nacheinander hinter das Tuch. Die Ablaufbilder liegen für die Spielenden bereit.\nGibt dem Publikum einen Auftrag: „Legt den Finger auf die Nase, wenn der Fuchs schmeichelt.“\nFragt nach den Stern-Enden kurz: „Woran hat dein Rabe den Trick gemerkt?“\nHält jedes Spiel knapp, etwa 45 Sekunden. Klatscht mit allen.",
+    "kinder": "Spielen zu dritt hinter dem Tuch.\nSchauen zu und legen beim Schmeicheln den Finger an die Nase.\nStern-Gruppen erklären: „Er will nur meinen Käse, das merke ich.“\nKlatschen und wechseln zügig.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Schattentuch mit LED-Lampe"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Figurensätze der Gruppen"
+     }
+    ],
+    "kommentar": "Der Finger auf der Nase lenkt das Zuhören auf genau den Satz, um den es geht. So schauen auch die wartenden Gruppen mit einer Aufgabe zu.",
+    "kommentarAp": "Hinter dem Tuch sieht niemand das Gesicht der Spielenden, das nimmt die Scheu. Der Applaus gehört jeder Gruppe."
+   },
+   {
+    "phase": "Reflexion: Nette Worte, echt oder Trick?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Zeigt die Schnabel-Hand: „Was sagt ihr dem Raben für das nächste Mal?“\nNennt zwei Sätze, die Kinder zeigen Daumen hoch für „echt nett“ oder Daumen quer für „Vorsicht“: „Oma sagt: Dein Bild ist schön.“ und „Du bist der Beste! Gibst du mir deine Kekse?“\nFragt: „Ist jedes nette Wort ein Trick? Warum nicht?“\nLädt ein: „Hat jemand schon einmal etwas Nettes gesagt, um etwas zu bekommen? Du darfst auch ein Beispiel erfinden.“\nFasst zusammen: „Nette Worte sind schön. Wenn jemand dafür etwas will: erst denken, dann Schnabel auf.“",
+    "kinder": "Raten: „Erst essen!“, „Nicht alles glauben!“\nZeigen den Daumen und sagen dazu, warum.\nMeinen: „Oma will nichts von mir.“, „Der andere will die Kekse.“\nErzählen freiwillig oder erfinden ein Beispiel.\nSprechen den Merksatz mit der Schnabel-Hand nach.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Figuren Fuchs und Rabe"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Spielplan"
+     }
+    ],
+    "kommentar": "Die zwei Beispiele prüfen, ob die Lehre immer gilt. So wird aus der Fabel kein Misstrauen gegen jedes Lob.",
+    "kommentarAp": "Niemand muss Eigenes erzählen. Der Sitzkreis mit den beiden Figuren schließt die Stunde ruhig ab."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Wer redet hier wie ein Mensch?",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Rollenspiel"
+   ],
+   "tz": [
+    2,
+    4
+   ],
+   "lehrer": "Sagt: „Sucht euch ein anderes Tier. Es will vom Nachbarn etwas haben. Was sagt es, damit es klappt?“\nHört zwei Paare an und fragt: „War das ehrlich gebeten oder geschmeichelt?“",
+   "kinder": "Spielen zum Beispiel eine Katze, die der Maus schöne Ohren nachsagt, um an ihr Brot zu kommen.\nUrteilen: „Geschmeichelt!“ oder „Ehrlich gefragt.“",
+   "medien": [],
+   "kommentar": "Lohnt sich, wenn die Aufführungen schnell gehen. Die Kinder übertragen den Trick auf neue Figuren und unterscheiden ihn von einer ehrlichen Bitte."
+  },
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Schattenfiguren zum Ausschneiden",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 9,
+    "liste": [
+     {
+      "v": "Fuchs",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'><g fill='black'><path d='M60 165 C20 175 5 140 18 108 C24 92 40 88 36 72 C62 92 62 120 52 135 C50 145 62 150 75 148 Z'/><path d='M70 170 C60 130 80 95 118 92 L150 100 C155 125 140 140 138 170 L150 170 L150 180 L122 180 L118 148 L100 170 L105 180 L70 180 Z'/><path d='M112 100 L112 40 L128 62 L146 60 L162 36 L165 72 L196 92 L165 104 C150 114 120 116 112 100 Z'/></g><circle cx='150' cy='80' r='4' fill='white'/></svg>"
+     },
+     {
+      "v": "Rabe",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'><g fill='black'><path d='M20 150 L60 118 C62 90 90 78 120 82 C122 50 160 40 172 66 L198 58 L175 76 L196 88 L170 86 C172 130 145 155 105 150 L78 140 L40 165 Z'/><path d='M100 148 L96 182 L82 186 L112 186 L104 182 L109 148 Z M125 145 L128 182 L114 186 L146 186 L136 182 L134 144 Z'/></g><circle cx='153' cy='66' r='5' fill='white'/></svg>"
+     },
+     {
+      "v": "Käse",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'><path d='M20 120 L180 70 L180 150 L20 160 Z' fill='black'/><g fill='white'><circle cx='70' cy='135' r='10'/><circle cx='120' cy='118' r='13'/><circle cx='155' cy='135' r='7'/></g></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Rollenkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 8,
+    "liste": [
+     {
+      "v": "Fuchs: „Sing doch für mich!“",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'><g fill='black'><path d='M60 165 C20 175 5 140 18 108 C24 92 40 88 36 72 C62 92 62 120 52 135 C50 145 62 150 75 148 Z'/><path d='M70 170 C60 130 80 95 118 92 L150 100 C155 125 140 140 138 170 L150 170 L150 180 L122 180 L118 148 L100 170 L105 180 L70 180 Z'/><path d='M112 100 L112 40 L128 62 L146 60 L162 36 L165 72 L196 92 L165 104 C150 114 120 116 112 100 Z'/></g><circle cx='150' cy='80' r='4' fill='white'/></svg>"
+     },
+     {
+      "v": "Rabe: „Krah!“",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'><g fill='black'><path d='M20 150 L60 118 C62 90 90 78 120 82 C122 50 160 40 172 66 L198 58 L175 76 L196 88 L170 86 C172 130 145 155 105 150 L78 140 L40 165 Z'/><path d='M100 148 L96 182 L82 186 L112 186 L104 182 L109 148 Z M125 145 L128 182 L114 186 L146 186 L136 182 L134 144 Z'/></g><circle cx='153' cy='66' r='5' fill='white'/></svg>"
+     },
+     {
+      "v": "Geräusche und Käse",
+      "bild": "zeichen:hoeren"
+     },
+     {
+      "v": "★ Neues Ende: Der Rabe merkt den Trick.",
+      "bild": "zeichen:fragen"
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Ablaufbilder",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 8,
+    "liste": [
+     {
+      "v": "1 Der Rabe hat den Käse.",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'><g fill='black'><path d='M20 150 L60 118 C62 90 90 78 120 82 C122 50 160 40 172 66 L198 58 L175 76 L196 88 L170 86 C172 130 145 155 105 150 L78 140 L40 165 Z'/><path d='M100 148 L96 182 L82 186 L112 186 L104 182 L109 148 Z M125 145 L128 182 L114 186 L146 186 L136 182 L134 144 Z'/></g><circle cx='153' cy='66' r='5' fill='white'/></svg>"
+     },
+     {
+      "v": "2 Der Fuchs lobt den Raben.",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'><g fill='black'><path d='M60 165 C20 175 5 140 18 108 C24 92 40 88 36 72 C62 92 62 120 52 135 C50 145 62 150 75 148 Z'/><path d='M70 170 C60 130 80 95 118 92 L150 100 C155 125 140 140 138 170 L150 170 L150 180 L122 180 L118 148 L100 170 L105 180 L70 180 Z'/><path d='M112 100 L112 40 L128 62 L146 60 L162 36 L165 72 L196 92 L165 104 C150 114 120 116 112 100 Z'/></g><circle cx='150' cy='80' r='4' fill='white'/></svg>"
+     },
+     {
+      "v": "3 „Krah!“ Der Käse fällt.",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'><path d='M20 120 L180 70 L180 150 L20 160 Z' fill='black'/><g fill='white'><circle cx='70' cy='135' r='10'/><circle cx='120' cy='118' r='13'/><circle cx='155' cy='135' r='7'/></g></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Erzähltext",
+    "art": "text",
+    "text": "Erster Teil (bis zum Halt):\nOben auf einem Ast sitzt der Rabe. Im Schnabel hält er ein großes Stück Käse.\nDa kommt der Fuchs vorbei. Er schnuppert. Er hat Hunger.\n„Guten Tag, lieber Rabe!“, sagt der Fuchs. „Wie schön deine Federn glänzen!“\nDer Rabe hebt den Kopf.\n„Und wie groß du bist! So einen prächtigen Vogel habe ich noch nie gesehen.“\nDer Rabe plustert sich auf.\n„Bestimmt kannst du auch wunderschön singen. Sing doch für mich!“\n\nHIER STOPPEN.\n\nZweiter Teil:\nDer Rabe ist so stolz. Er macht den Schnabel weit auf. „Krah!“\nPlumps! Der Käse fällt herunter.\nDer Fuchs schnappt ihn und läuft davon.\n„Danke für den Käse!“, ruft er. Der Rabe schaut ihm lange nach."
+   },
+   {
+    "id": "k4",
+    "name": "Spielplan und Tafelbild",
+    "art": "text",
+    "text": "An der Tafel drei Zeichen nebeneinander: Rabe mit Käse, Fuchs mit offenem Maul, Käse am Boden.\nDarunter ein Schnabel zu und der Merksatz: Erst denken, dann Schnabel auf.\n\nSätze zum Nachsprechen:\nFuchs: „Du bist so schön! Sing doch für mich!“\nRabe: „Krah!“\nGeräusche: Wind „Hui“, Schritte leise klopfen, Käse „Plumps!“\n\nNeues Ende (Beispiel):\nDer Rabe legt den Käse auf den Ast, stellt einen Fuß darauf und singt: „Krah! Und der Käse bleibt bei mir.“"
+   }
+  ],
+  "sachanalyse": "Was eine Fabel ausmacht\n– Die Figuren der Fabel sind Tiere, die sprechen und sich wie Menschen benehmen [[khm 62, 65–66]]\n– Eine Fabel ist sehr kurz und hält etwas zum Lernen bereit [[khm 62, 65–66]]\n– Jedes Fabeltier hat eine feste Eigenschaft, der Fuchs etwa gilt als schlau [[lfbfab]]\n– Die Gattung ist sehr alt: Schon vor über 2500 Jahren wurden Fabeln erzählt [[khm 63]]\nFuchs und Rabe\n– Von „Der Fuchs und der Rabe“ gibt es eine Fassung Lessings, in der das Fleisch des Raben vergiftet ist [[spin06hpo 248]]\n– Lessing wollte, dass Schüler nach alten Vorbildern eigene Fabeln erfinden [[spin06hpo 248]]\nSpielen und Verstehen\n– Tierfiguren eignen sich, um Erfundenes und Wirkliches zu unterscheiden, denn im Rollenspiel kennen Kinder das Erfinden schon [[spin06ll 10–11]]\n– Den Begriff einer Gattung bauen Kinder an typischen Beispielen auf, nicht an auswendig gelernten Merkmalen [[spin06ll 13]]\n– Gestik, Bild und Szene sind Wege, eine Erfahrung mit anderen zu teilen [[duncker99 16–17]]",
+  "material": "1 Schattentuch (weißes Laken) mit Leine oder zwei Ständern, 1 LED-Lampe, Verdunkelung nur leicht\nEisstiele oder Pappstreifen (27), Pappe, Klebestifte, Klebeband zum Befestigen des Lampenkabels",
+  "notizen": "Plan B\n– Kein Tuch oder zu hell: Die Figuren vor einer hellen Wand oder als Stabpuppen über einer umgekippten Tischplatte spielen.\n– Zeit knapp: Nur vier Gruppen führen vor, die anderen spielen an ihrem Tisch ein zweites Mal für eine Nachbargruppe.\nErwartete Ergebnisse\n– Der Fuchs lobt, damit der Rabe den Schnabel öffnet und den Käse verliert.\n– Neue Enden: Käse ablegen, nicht antworten, erst aufessen.\nSicherheit\n– Lampenkabel festkleben, nur LED verwenden, nicht in die Lampe schauen.\n– Stäbe nicht ins Gesicht halten, keine spitzen Holzspieße.\nOrganisation\n– Gruppen vorher festlegen, Figurensätze in 9 Umschläge packen (einer für die Lehrkraft).",
+  "lernvoraussetzungen": "Die Kinder können einer kurzen Erzählung zuhören, sich in einer Kleingruppe auf Rollen einigen und einzelne Sätze nachsprechen. Lesen ist nicht nötig, die Karten tragen Bilder.",
+  "lv": {
+   "vw": [
+    {
+     "t": "einer kurzen Geschichte zuhören und die Reihenfolge behalten",
+     "kb": "sach",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "eine Rolle übernehmen und auf den Einsatz warten",
+     "kb": "selbst",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "eine Figur so führen, dass die anderen sie sehen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Manche Kinder nehmen an, der Fuchs finde den Raben wirklich schön."
+    },
+    {
+     "t": "Die Lehre wird als Nacherzählung genannt: „Der Käse ist runtergefallen.“"
+    }
+   ],
+   "kons": [
+    {
+     "art": "diff",
+     "t": "Ablaufbilder und feste Sätze für Kinder, die noch nicht frei sprechen"
+    },
+    {
+     "art": "diff",
+     "t": "Stern-Karte mit dem Auftrag zu einem neuen Ende für sichere Gruppen"
+    },
+    {
+     "art": "sprache",
+     "t": "„schmeicheln“ vormachen und mit „ganz süß reden, um etwas zu bekommen“ erklären"
+    },
+    {
+     "art": "orga",
+     "t": "Spielreihenfolge an der Tafel mit Zahlen festlegen"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "dida": {
+   "exemplar": "An Fuchs und Rabe lässt sich zeigen, was viele Fabeln tun: Tiere reden wie Menschen, einer macht einen Fehler, und wer zuhört, kann daraus etwas für sich mitnehmen. Der Trick mit dem Lob ist so deutlich, dass Erstklässler ihn in einem einzigen Spiel durchschauen.",
+   "gegenwart": "Schmeicheln kennen die Kinder vom Pausenhof: „Du bist mein bester Freund, gibst du mir dein Brot?“ Auch Geschwister und Erwachsene bitten manchmal erst nett, bevor sie etwas wollen. Die Fabel gibt ihnen Figuren, über die sie sprechen können, ohne von sich erzählen zu müssen.",
+   "zukunft": "Ab Klasse 3 werden Fabeln gelesen, ihre Lehre wird formuliert und eigene werden geschrieben. Wer jetzt erlebt hat, dass Tiere in diesen Geschichten für Menschen stehen, hat dafür ein Ankerbeispiel. Das Unterscheiden von ehrlich und berechnend hilft auch beim Umgang mit Werbung.",
+   "struktur": "Die Fabel hängt an einer Kette: Der Fuchs will den Käse, deshalb lobt er. Das Lob macht den Raben stolz, der Stolz öffnet den Schnabel, und der Käse fällt. Absicht und Worte stimmen nicht überein. Genau diese Lücke macht die Geschichte spannend und lehrreich.",
+   "zugang": "Schatten hinter einem Tuch zeigen nur das Wichtigste: zwei Tiere und einen Käse. Die Kinder raten, wer da ist, und geben dem Raben einen Rat, bevor das Ende kommt. Dadurch wird die Frage, was der Fuchs will, zu ihrer eigenen.",
+   "reduktion": "Erzählt wird eine eigene, sehr kurze Fassung mit drei Figurenteilen. Herkunft, Dichter und der Begriff „Gattung“ bleiben weg, ebenso Lessings Wendung mit dem vergifteten Fleisch. Die Lehre wird als Alltagssatz gefasst: Erst denken, wenn jemand für nette Worte etwas will. Das vereinfacht, bleibt aber richtig, weil die zweite Beispielfrage echtes Lob ausdrücklich gelten lässt.",
+   "methodik": "Erst erzählt die Lehrkraft, dann üben alle gemeinsam Stimme und Haltung, erst danach spielen die Gruppen. So haben alle ein Vorbild, ohne es auswendig zu kopieren. Die Proben am Tisch vermeiden acht Gruppen, die vor einem Tuch warten. Ein Schattenspiel statt einer Verkleidung lenkt den Blick auf Figur und Stimme und schützt scheue Kinder.",
+   "diff": "Alle spielen mit und überlegen, was der Fuchs will. Basis: feste Sätze oder Geräusche, dazu die Ablaufbilder. Erweitert: die Stern-Karte mit dem Auftrag zu einem neuen Ende, in dem der Rabe den Trick merkt. Die Lehrkraft gibt sie den Gruppen, die beim ersten Durchgang ohne Stocken bis zum Käse kommen.",
+   "schwierig": "Kinder halten die Figur so tief, dass kein Schatten entsteht: ein Klebestreifen am Tuch markiert die Spielhöhe. Der Fuchs wird brüllend gespielt: noch einmal die süße Stimme vormachen. „Die Lehre ist, der Käse fällt“: nachfragen, was der Rabe nächstes Mal tun sollte."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können nach der erzählten Fabel mit eigenen Worten den Trick des Fuchses erklären.",
+   "Die Schülerinnen und Schüler können hinter dem Schattentuch gut hörbar eine Rolle mit Figur und Stimme darstellen.",
+   "Die Schülerinnen und Schüler können in der Dreiergruppe in der richtigen Reihenfolge die Fabel als Schattenspiel vorführen.",
+   "Die Schülerinnen und Schüler können an Beispielen aus dem Alltag in einem Satz begründen, wann man bei schönen Worten kurz nachdenken sollte."
+  ]
+ },
+ "blaetter": []
+}

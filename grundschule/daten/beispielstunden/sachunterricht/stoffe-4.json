@@ -1,0 +1,801 @@
+{
+ "thema": "sachunterricht/stoffe",
+ "quellenThemen": [
+  "sachunterricht/muell"
+ ],
+ "titel": "Holz, Metall oder Plastik? Unser Warentest für das Festbesteck",
+ "kurz": "Prüfteams gewichten Kriterien, testen drei Löffel, rechnen Punkte und begründen ihre Empfehlung für das Schulfest.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Materialien nach Eigenschaften und Folgen für die Umwelt prüfen, gewichten und ein begründetes Urteil fällen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode",
+    "selbst"
+   ],
+   "quelle": {
+    "id": "th26-s-9",
+    "t": "die Bedeutung natürlicher Ressourcen als Lebensgrundlage für alle Lebewesen an ausgewählten Beispielen verstehen"
+   }
+  },
+  "kinderziel": "Wir testen drei Löffel und sagen, welcher für unser Fest am besten ist und warum.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an den drei Löffeln nach den Testkarten",
+     "mass": "fair und bei allen auf gleiche Weise",
+     "inhalt": "die Haltbarkeit und die Sauberkeit",
+     "op": "prüfen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit der Testkarte Schritt für Schritt",
+     "erw": "und dabei begründen, warum alle Löffel gleich behandelt werden müssen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Hilfe der Infokarten",
+     "mass": "sachlich richtig",
+     "inhalt": "für jeden Löffel Rohstoff, Müll und Arbeit",
+     "op": "benennen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit je einem Stichwort pro Löffel",
+     "erw": "mit einem Vergleich, etwa „wächst nach, aber wird zu Müll“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit den eigenen Gewichten",
+     "mass": "rechnerisch richtig",
+     "inhalt": "die Punktzahl jedes Löffels",
+     "op": "berechnen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit drei Kriterien, von denen eines doppelt zählt",
+     "erw": "mit fünf Kriterien und einer zweiten Gewichtung"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "im Testurteil des Teams",
+     "mass": "nachvollziehbar",
+     "inhalt": "eine Empfehlung für das Schulfest",
+     "op": "begründen",
+     "indem": "die wichtigsten Kriterien nennt"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Uns war wichtig, dass …“",
+     "erw": "und dabei eine Bedingung nennen, unter der ein anderer Löffel gewinnt"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: 100 Löffel für das Fest",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Legt die drei Löffel auf ein Tuch und liest den Auftrag vor.\nLässt jedes Kind mit einem Klebepunkt spontan wählen.\nFragt: „Wer hat recht? Woran könnten wir das messen?“\nNennt das Ziel: „Ihr schreibt ein Testurteil, das man nachprüfen kann.“",
+    "kinder": "Betrachten die Löffel, ohne sie zu biegen.\nKleben einen Punkt.\nSagen: „Holz, weil es aus der Natur kommt.“ „Metall, weil es nicht kaputtgeht.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "3 Löffel, 1 Tuch, 24 Klebepunkte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k0",
+      "name": "Auftrag zum Anfang"
+     }
+    ],
+    "kommentar": "Die spontane Wahl zeigt verschiedene Maßstäbe, ohne dass jemand unrecht hat. Sie wird am Ende wieder aufgegriffen."
+   },
+   {
+    "phase": "Was ist uns wichtig? Gewichte festlegen",
+    "min": 14,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Brainstorming",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Sammelt zuerst Kriterien der Kinder, ordnet sie den Kriterienkarten A bis E zu und notiert weitere, etwa den Preis, für später.\nErklärt Punkte und Gewicht am Tafelbild.\nSagt: „Jedes Team legt jetzt fest, wie wichtig jedes Kriterium ist: 1, 2 oder 3. Danach wird nichts mehr geändert.“\nFragt: „Warum vor dem Test?“",
+    "kinder": "Nennen Kriterien: „Er darf nicht brechen.“ „Kein Müll.“\nBesprechen im Team und schreiben die Gewichte in den Testbogen.\nSagen: „Sonst machen wir die Gewichte so, dass unser Liebling gewinnt.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Kriterienkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     }
+    ],
+    "kommentar": "Wer vor den Ergebnissen gewichtet, kann das Urteil nicht nachträglich hinbiegen. Das trennt Werte von Messungen.",
+    "auftrag": [
+     "5 Minuten im Team",
+     "Legt für jedes Kriterium ein Gewicht fest.",
+     "In der Vierergruppe",
+     "Kriterienkarten, Tafelbild",
+     "Fertig, wenn jedes Kriterium eine Zahl hat.",
+     "Das Team nennt für die höchste Zahl einen Grund",
+     "Gewichte im Testbogen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Arbeitet auf dem Testbogen Basis mit drei Kriterien und wählt eines, das doppelt zählt."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Arbeitet mit allen fünf Kriterien und Gewichten von 1 bis 3."
+     }
+    ]
+   },
+   {
+    "phase": "Prüflabor",
+    "min": 32,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch",
+     "Beobachten"
+    ],
+    "tz": [
+     1,
+     2,
+     3
+    ],
+    "lehrer": "Gibt jedem Team ein Tablett und die Rollenkarten.\nErinnert: „Zuerst je einen Löffel in den Saft. Währenddessen biegt ihr die anderen. Schutzbrille auf.“\nGeht herum und fragt: „Behandelt ihr alle Löffel gleich? Wie lange liegt jeder im Saft?“\nLässt bei Müll, Rohstoff und Arbeit die Punkte mit einem Satz begründen.",
+    "kinder": "Legen je einen Löffel jeder Sorte in den Saft und stellen den Timer.\nBiegen im Beutel, streichen Tomatenmark auf und spülen.\nLesen die Infokarten und vergeben Punkte.\nRechnen Punkte mal Gewicht und prüfen die Summe zu zweit.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Testkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Infokarten Löffel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Rollenkarten"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "je Team: 2 Holz-, 2 Edelstahl-, 2 Kunststofflöffel, 1 Becher Apfelsaft, Tomatenmark, Wasserschüssel, 1 Gefrierbeutel, 4 Schutzbrillen, Lappen"
+     }
+    ],
+    "kommentar": "Messen und Lesen liefern Gründe aus verschiedenen Quellen. Die lange Saftzeit läuft neben den anderen Prüfungen, niemand wartet.",
+    "auftrag": [
+     "32 Minuten",
+     "Testet, lest, vergebt Punkte und rechnet.",
+     "In der Vierergruppe mit Rollen",
+     "Testkarten, Infokarten, Lehrkraft",
+     "Fertig, wenn jede Zeile des Testbogens eine Rechnung hat und die Summen stehen.",
+     "Zwei Kinder rechnen jede Summe nach",
+     "Testbogen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Prüft A und B und liest zu C die Infokarten. Vergibt Punkte, rechnet das doppelte Kriterium zweimal."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Bearbeitet alle fünf Kriterien und rechnet danach mit geänderten Gewichten noch einmal."
+     }
+    ]
+   },
+   {
+    "phase": "Das Testurteil",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Schreiben"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Lässt das Urteil auf den Bogen schreiben und anschließend als Aushang auf ein Blatt A4 übertragen.\nFragt: „Welche Zahl hat entschieden? Was war euch wichtig?“\nBittet die Erweitert-Teams: „Wann würde ein anderer Löffel gewinnen?“",
+    "kinder": "Vergleichen die Summen.\nSchreiben: „Wir empfehlen … Uns war wichtig, dass …“\nPrüfen, ob das Urteil zu den Zahlen passt.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "6 Blätter A4 für den Aushang"
+     }
+    ],
+    "kommentar": "Der Aushang richtet sich an andere, deshalb muss der Maßstab genannt werden.",
+    "auftrag": [
+     "12 Minuten",
+     "Schreibt euer Testurteil und den Aushang.",
+     "In der Vierergruppe",
+     "Satzanfänge im Bogen",
+     "Fertig, wenn Löffel, Zahl und wichtigstes Kriterium genannt sind.",
+     "Ein anderes Team prüft in der nächsten Phase",
+     "Aushang"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Schreibt zwei Sätze mit den Satzanfängen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Ergänzt eine Bedingung, unter der ein anderer Löffel gewinnt, und rechnet sie nach."
+     }
+    ]
+   },
+   {
+    "phase": "Warum andere Sieger?",
+    "min": 12,
+    "soz": [
+     "kl"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Galeriegang",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Hängt alle Aushänge auf und lässt die Teams je einen anderen lesen.\nFragt: „Haben alle denselben Sieger? Woran liegt es, wenn nicht?“\nRechnet an der Tafel dasselbe Testergebnis einmal mit anderen Gewichten durch.\nFragt: „Ist ein Urteil darum falsch?“",
+    "kinder": "Lesen und vergleichen.\nSagen: „Die haben den Müll dreifach gezählt.“ „Bei denen war das Spülen wichtig.“\nRechnen mit und erkennen den neuen Sieger.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "die Aushänge, Klebeband"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Lösungen und Rechenbeispiel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Der direkte Vergleich macht sichtbar, dass die Messungen ähnlich sind, die Gewichte aber nicht."
+   },
+   {
+    "phase": "Reflexion: Noch einmal wählen",
+    "min": 10,
+    "soz": [
+     "ea",
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Zeigt die Klebepunkte vom Anfang: „Würdest du heute anders wählen? Warum?“\nFragt: „Was musst du fragen, wenn dir jemand sagt, etwas sei das Beste?“\nDaumenprobe: „Ich kann erklären, wie unser Urteil zustande kam.“\nReicht die Aushänge an den Elternbeirat weiter.",
+    "kinder": "Antworten: „Ich bleibe bei Holz, aber ich weiß jetzt, was der Nachteil ist.“\nSagen: „Was war dir wichtig?“\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Klebepunkte vom Anfang"
+     }
+    ],
+    "kommentar": "Die Rückschau verlangt nicht, die Meinung zu ändern, sondern sie zu begründen."
+   }
+  ],
+  "material": "Vorführen: je 1 Holz-, Edelstahl- und Mehrweg-Kunststofflöffel, Tuch, 24 Klebepunkte\nje Team (6): 2 flache Holzlöffel, 2 Teelöffel aus Edelstahl, 2 Mehrweg-Kunststofflöffel, 1 großer Becher mit Apfelsaft, 2 Teelöffel Tomatenmark in einem Schälchen, Schüssel mit Wasser, 1 Gefrierbeutel, 4 Schutzbrillen, Lappen, Timer\n6 Blätter A4 für den Aushang, Klebeband\nFür die Reserve: nichts zusätzlich",
+  "notizen": "Plan B\n– Holzlöffel zu stabil oder Kunststoff splittert: Punkte so vergeben, wie es wirklich ausgeht, die Rechnung bleibt gleich.\n– Zeit knapp: Saft nur 5 Minuten, Aushang später.\n– Kein Edelstahl da: Löffel aus der Schulküche leihen.\nErwartete Ergebnisse\n– Meist hält Edelstahl am besten. Je nach Gewicht liegt Edelstahl oder Holz vorn, Kunststoff oft dazwischen.\nSicherheit\n– Biegen nur im Beutel und mit Schutzbrille. Splitter sammelt die Lehrkraft ein.\n– Nichts kosten, die Testlöffel nicht in den Mund.\nOrganisation\n– Gebrauchte Holzlöffel entsorgen, die anderen spülen.",
+  "sachanalyse": "Material und Zweck\n– Die Eigenschaften machen ein Material für einen Zweck geeignet [[lpslsa26 18]]\n– Kinder bewerten Materialien auch nach Gesundheit und nachhaltiger Verwendung [[lpslsa26 18]]\nEigenschaften prüfen\n– Die Festigkeit gibt an, was ein Werkstoff aushält, ohne zu brechen [[dmwerk]]\n– Elastisch heißt, dass ein Stoff nach dem Verformen wieder seine alte Form annimmt [[dmwerk]]\nHerkunft und Abfall\n– Kunststoffe gibt es in der Natur nicht, fast alle werden aus Erdöl hergestellt und zersetzen sich kaum [[klxkunst]]\n– Mehrweg statt Einweg gehört zu den Tipps, um Abfall zu vermeiden [[ubaah]]\n– Die Reihenfolge im Umgang mit Müll lautet: vermeiden, wiederverwenden, recyceln, anders verwerten, beseitigen [[bmugsa]]",
+  "lernvoraussetzungen": "Die Kinder multiplizieren kleine Zahlen und addieren sicher, lesen kurze Infotexte und können in einer Gruppe mit verteilten Rollen arbeiten.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Eigenschaften von Materialien mit Wörtern beschreiben",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "Punkte mal Gewicht rechnen und addieren",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "eine Meinung mit Grund äußern und andere aushalten",
+     "kb": "selbst",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Das Material aus der Natur ist immer das beste."
+    },
+    {
+     "t": "Es gibt genau einen richtigen Sieger, wenn man genau testet."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Testbogen Basis mit drei Kriterien und doppelter Gewichtung",
+     "art": "diff"
+    },
+    {
+     "t": "Zweite Rechnung und Bedingung für einen anderen Sieger",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter Kriterium, Gewicht, Rohstoff an der Tafel erklären",
+     "art": "sprache"
+    },
+    {
+     "t": "Tests vorher durchführen, Allergien auf Saft und Tomate erfragen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Löffel besorgen und Edelstahllöffel aus der Schulküche zusagen lassen",
+    "tage": 10
+   },
+   {
+    "t": "Alle Tests mit je einem Löffel ausprobieren: Der Holzlöffel muss sich anders verhalten als die anderen, sonst weitere Sorte wählen.",
+    "tage": 5
+   },
+   {
+    "t": "Karten drucken und schneiden, Testbögen kopieren (4 Teams Bogen 1, 2 Teams Basis)",
+    "tage": 2
+   },
+   {
+    "t": "Tabletts je Team packen",
+    "tage": 1
+   },
+   {
+    "t": "Saft, Tomatenmark und Wasser verteilen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k0",
+    "name": "Auftrag zum Anfang",
+    "art": "text",
+    "text": "„Beim Schulfest gibt es Eis und Obstsalat. Dafür brauchen wir 100 Löffel. Der Elternbeirat fragt euch: Welchen sollen wir nehmen?“\n\nDrei Muster liegen bereit: ein Holzlöffel zum Wegwerfen, ein Löffel aus Edelstahl und ein fester Kunststofflöffel zum Spülen und Wiederverwenden.\n\nZur Info: Plastikbesteck zum Wegwerfen darf in der EU seit 2021 nicht mehr neu verkauft werden."
+   },
+   {
+    "id": "k1",
+    "name": "Testkarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "A Hält er? Löffel in den Beutel. Mit beiden Daumen langsam biegen, nicht reißen. 3: ganz und wie vorher. 2: ganz, aber krumm. 1: gebrochen oder gesplittert.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "B Bleibt er sauber? Erst 10 Minuten in Saft. Dann Tomatenmark darauf, eine Minute warten, nur mit Wasser und Finger spülen. 3: wie neu. 2: etwas Farbe bleibt. 1: rau, weich oder stark verfärbt.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Infokarten Löffel",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Holzlöffel: Er ist aus Holz. Bäume wachsen nach. Nach dem Fest wird er weggeworfen, 100 Löffel werden 100 Stück Müll. Er muss nicht gespült werden.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Edelstahllöffel: Er ist aus Eisen und anderen Metallen. Sie kommen aus der Erde und wachsen nicht nach. Er hält viele Jahre und kann eingeschmolzen werden. Er muss gespült werden.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Mehrweg-Kunststofflöffel: Er wird aus Erdöl gemacht. Erdöl wächst nicht nach. Man kann ihn viele Male benutzen. Weggeworfen verrottet er kaum. Er muss gespült werden.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Kriterienkarten",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "A Hält er?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "B Bleibt er sauber?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "C Macht er wenig Müll?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "D Wächst sein Rohstoff nach?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "E Macht er nach dem Fest wenig Arbeit?",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Rollenkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Prüfer: Du biegst und spülst.",
+      "r": "",
+      "bild": "zeichen:lupe"
+     },
+     {
+      "v": "Zeitwächter: Du achtest auf 10 Minuten Saft.",
+      "r": "",
+      "bild": "zeichen:warten"
+     },
+     {
+      "v": "Vorleser: Du liest die Infokarten vor.",
+      "r": "",
+      "bild": "zeichen:lesen"
+     },
+     {
+      "v": "Schreiber: Du trägst Punkte ein und rechnest.",
+      "r": "",
+      "bild": "zeichen:schreiben"
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Lösungen und Rechenbeispiel",
+    "art": "text",
+    "text": "Punkte zu C bis E aus den Infokarten:\nC wenig Müll: Holz 1, Edelstahl 3, Kunststoff 3\nD Rohstoff wächst nach: Holz 3, Edelstahl 1, Kunststoff 1\nE wenig Arbeit: Holz 3, Edelstahl 1, Kunststoff 1\nA und B entscheidet der eigene Test.\n\nBeispiel bei A: Holz 1, Edelstahl 3, Kunststoff 2 und B: Holz 1, Edelstahl 3, Kunststoff 2.\nAlle Gewichte 1: Holz 9, Edelstahl 11, Kunststoff 9.\nD und E dreifach: Holz 21, Edelstahl 15, Kunststoff 13."
+   },
+   {
+    "id": "k6",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Welcher Löffel für das Fest?\n\nPunkte: 1 bis 3, wie gut der Löffel ist\nGewicht: 1 bis 3, wie wichtig es uns ist\nPunkte mal Gewicht, dann alles addieren\n\nAndere Gewichte, anderer Sieger. Darum gehört zum Urteil immer: Was war uns wichtig?"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Und der Preis?",
+   "min": 8,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Aufgaben bearbeiten"
+   ],
+   "tz": [
+    3,
+    4
+   ],
+   "lehrer": "Schreibt angenommene Preise für 100 Löffel an: Holz 5 Euro, Kunststoff 20 Euro, Edelstahl 80 Euro, und sagt, dass sie erfunden sind.\nFragt: „Was passiert mit eurem Sieger, wenn der Preis als sechstes Kriterium dazukommt? Und wenn die Schule 20 Feste feiert?“",
+   "kinder": "Vergeben Preispunkte, legen ein Gewicht fest und rechnen die Summe neu.\nÜberlegen: „Holz kostet dann 20 mal 5, also 100 Euro. Edelstahl kaufen wir nur einmal für 80 Euro.“",
+   "medien": [
+    {
+     "typ": "blatt",
+     "ref": "b1"
+    }
+   ],
+   "kommentar": "Lohnt sich für schnelle Teams: ein neues Kriterium und der Blick auf viele Feste stellen das eigene Urteil auf die Probe. Für das Stundenziel ist sie nicht nötig."
+  },
+  "dida": {
+   "gegenwart": "Viertklässler erleben beim Schulfest, beim Picknick und in der Eisdiele, dass es verschiedene Löffel gibt, und hören Sätze wie „Holz ist besser als Plastik“. Selbst geprüft haben sie das selten.",
+   "zukunft": "Kriterien festlegen, gewichten und Ergebnisse offenlegen braucht man später bei jedem Vergleich, vom Kauf bis zur Abstimmung im Ort. Auch Rohstoffe und Kreisläufe werden in höheren Klassen vertieft.",
+   "struktur": "Ein Urteil setzt sich aus zwei Dingen zusammen: wie gut ein Material in jedem Punkt ist und wie wichtig der Punkt ist. Die Punkte kommen aus Test und Information, das Gewicht aus einer Entscheidung. Ändert sich nur das Gewicht, kann der Sieger wechseln.",
+   "exemplar": "Am Löffel lassen sich Festigkeit, Sauberkeit, Herkunft und Abfall zugleich prüfen. Dieselbe Rechnung passt auf Becher, Taschen oder Verpackungen.",
+   "zugang": "Der echte Auftrag für das eigene Fest und drei Löffel zum Anfassen machen die Frage dringlich. Die spontane Wahl vor dem Test liefert etwas, das man später überprüfen kann.",
+   "bildung": "Die Kinder erfahren, dass gute Entscheidungen Gründe und Werte brauchen und dass Menschen mit anderen Werten zu anderen Urteilen kommen können. Sie erleben, dass ihr Urteil für andere Folgen haben kann.",
+   "reduktion": "Herstellung, Transport und Spülmittel bleiben weitgehend weg. Die Punkte für Müll und Rohstoff sind grobe Vereinfachungen und werden als Urteil aus Informationen behandelt. Preise bleiben für die Reserve.",
+   "lernaufgabe": "„Welchen Löffel soll der Elternbeirat für das Fest nehmen? Testet, rechnet und schreibt, was euch wichtig war.“ Die Aufgabe hat keine vorgegebene Antwort, aber eine nachprüfbare Begründung.",
+   "methodik": "Die Gewichte stehen vor den Tests, damit die Kinder nicht rückwärts rechnen. Alle Teams testen alles selbst statt an Stationen zu wandern, so bleiben Material und Zahlen beieinander. Ein Lehrervortrag über Umweltfolgen würde das Urteil vorwegnehmen.",
+   "diff": "Alle testen, gewichten und urteilen. Basis: drei Kriterien auf eigenem Bogen, eines zählt doppelt. Erweitert: fünf Kriterien, Gewichte bis 3, zweite Rechnung und Bedingung. Entschieden wird nach dem Stand im Rechnen: wer beim Einmaleins unsicher ist, arbeitet auf dem Basisbogen.",
+   "schwierig": "Ein Team will Gewichte nachträglich ändern: an die Abmachung erinnern und die zweite Rechnung als Aufgabe geben. Punkte und Gewicht werden verwechselt: am Tafelbild beide Fragen stellen. „Holz gewinnt, weil es Natur ist“: auf die Müllzahl zeigen.",
+   "momente": "Beim Gewichten: Nennt das Kind einen Grund für die 3? Beim Testen: Behandelt es alle Löffel gleich? Beim Urteil: Nennt es den Maßstab mit? Beim Vergleich: Kann es erklären, warum ein anderes Team anders entschied?"
+  },
+  "ziele": [
+   "Der Schüler kann an den drei Löffeln nach den Testkarten fair und bei allen auf gleiche Weise die Haltbarkeit und die Sauberkeit prüfen.",
+   "Der Schüler kann mit Hilfe der Infokarten sachlich richtig für jeden Löffel Rohstoff, Müll und Arbeit benennen.",
+   "Der Schüler kann mit den eigenen Gewichten rechnerisch richtig die Punktzahl jedes Löffels berechnen.",
+   "Der Schüler kann im Testurteil des Teams nachvollziehbar eine Empfehlung für das Schulfest begründen, indem er die wichtigsten Kriterien nennt."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Testbogen",
+   "s": {
+    "titel": "Testbogen: Welcher Löffel?",
+    "groesse": 13,
+    "lin": "5",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "typ": "text",
+     "text": "Erst das Gewicht (1, 2 oder 3) festlegen. Dann testen und lesen. In jedes Feld: **Punkte · Gewicht = Ergebnis**.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Kriterium",
+       "Gewicht",
+       "Holz",
+       "Edelstahl",
+       "Kunststoff"
+      ],
+      [
+       "A Hält",
+       "[2]",
+       "[1 · 2 = 2]",
+       "[3 · 2 = 6]",
+       "[2 · 2 = 4]"
+      ],
+      [
+       "B Bleibt sauber",
+       "[1]",
+       "[1 · 1 = 1]",
+       "[3 · 1 = 3]",
+       "[2 · 1 = 2]"
+      ],
+      [
+       "C Wenig Müll",
+       "[3]",
+       "[1 · 3 = 3]",
+       "[3 · 3 = 9]",
+       "[3 · 3 = 9]"
+      ],
+      [
+       "D Wächst nach",
+       "[1]",
+       "[3 · 1 = 3]",
+       "[1 · 1 = 1]",
+       "[1 · 1 = 1]"
+      ],
+      [
+       "E Wenig Arbeit",
+       "[1]",
+       "[3 · 1 = 3]",
+       "[1 · 1 = 1]",
+       "[1 · 1 = 1]"
+      ],
+      [
+       "Summe",
+       "",
+       "[12]",
+       "[20]",
+       "[17]"
+      ]
+     ],
+     "zl": 7,
+     "sp": 5,
+     "kopf": true,
+     "kopfSp": true,
+     "zh": 12,
+     "align": "links",
+     "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "grau"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Unser Testurteil: Wir empfehlen … Uns war wichtig, dass …",
+     "loesung": "Zum Beispiel: Wir empfehlen den Edelstahllöffel mit 20 Punkten. Uns war wichtig, dass wenig Müll entsteht und der Löffel hält.",
+     "niveau": 0,
+     "z": 3,
+     "lin": "5"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Ändert die Gewichte so, dass ein anderer Löffel vorne liegt. Rechnet neu und schreibt, wann das sinnvoll wäre.",
+     "loesung": "Zum Beispiel D und E mit 3, alle anderen mit 1: Holz 21, Edelstahl 15, Kunststoff 13. Sinnvoll, wenn niemand spülen kann und der Rohstoff nachwachsen soll.",
+     "niveau": 3,
+     "z": 4,
+     "lin": "5"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Testbogen Basis",
+   "s": {
+    "titel": "Testbogen Basis: Welcher Löffel?",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "typ": "text",
+     "text": "Prüft drei Dinge. Gebt jedem Löffel 1, 2 oder 3 Punkte. **Ein** Kriterium zählt doppelt: Kreist es ein und rechnet dort die Punkte mal 2.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Kriterium",
+       "Holz",
+       "Edelstahl",
+       "Kunststoff"
+      ],
+      [
+       "A Hält",
+       "[1]",
+       "[3]",
+       "[2]"
+      ],
+      [
+       "B Bleibt sauber",
+       "[1]",
+       "[3]",
+       "[2]"
+      ],
+      [
+       "C Wenig Müll",
+       "[1 · 2 = 2]",
+       "[3 · 2 = 6]",
+       "[3 · 2 = 6]"
+      ],
+      [
+       "Summe",
+       "[4]",
+       "[12]",
+       "[10]"
+      ]
+     ],
+     "zl": 5,
+     "sp": 4,
+     "kopf": true,
+     "kopfSp": true,
+     "zh": 12,
+     "align": "links",
+     "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "grau"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Wir empfehlen … Uns war wichtig, dass …",
+     "loesung": "Zum Beispiel: Wir empfehlen den Edelstahllöffel. Uns war wichtig, dass wenig Müll entsteht.",
+     "niveau": 0,
+     "z": 5,
+     "lin": "5"
+    }
+   ]
+  }
+ ]
+}

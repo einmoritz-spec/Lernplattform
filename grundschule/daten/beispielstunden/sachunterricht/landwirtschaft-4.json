@@ -1,0 +1,634 @@
+{
+ "thema": "sachunterricht/landwirtschaft",
+ "quellenThemen": [
+  "sachunterricht/milch"
+ ],
+ "titel": "Was macht die Bäuerin im Januar? Ein Jahr auf dem Hof",
+ "kurz": "Die Kinder legen Arbeiten in den Jahreskreis, bauen eine drehbare Hof-Jahresuhr und klären, ob die Bäuerin im Januar Ferien hat.",
+ "klasse": "2",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Den Jahreslauf auf dem Bauernhof als wiederkehrenden Rhythmus erkunden und von den täglichen Arbeiten unterscheiden",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-12",
+    "t": "periodisch wiederholende Rhythmen der Zeit erkennen (Tagesstruktur, Wechsel von Tag und Nacht, Jahreszeiten)"
+   }
+  },
+  "kinderziel": "Heute baue ich eine Uhr, die zeigt, was auf dem Bauernhof durch das ganze Jahr geschieht.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit den Arbeitskarten in der Gruppe",
+     "mass": "nachvollziehbar",
+     "inhalt": "die Feldarbeiten den Jahreszeiten",
+     "op": "zuordnen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den Karten, die ein Bildzeichen tragen, und Hilfe beim Lesen",
+     "erw": "mit allen Karten und einem Grund bei strittigen Karten"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Jahreskreis aus Tüchern",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "beschreiben",
+     "nach": "dass die Arbeiten jedes Jahr wiederkehren"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den Satzanfängen „Im … wird …“ und „Danach kommt …“",
+     "erw": "am Weg des Wintergetreides über den Jahreswechsel"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Legen der Karten",
+     "mass": "richtig",
+     "inhalt": "Arbeiten an jedem Tag von Arbeiten einer Jahreszeit",
+     "op": "unterscheiden"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den Wörtern „jeden Tag“ und „einmal im Jahr“",
+     "erw": "mit eigenen weiteren Beispielen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Schere, Stiften und Musterklammer",
+     "mass": "sorgfältig",
+     "inhalt": "eine drehbare Hof-Jahresuhr",
+     "op": "bauen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit vier Bildkarten zum Aufkleben",
+     "erw": "mit eigenen Bildern und Wörtern in allen vier Feldern"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Januar auf der eigenen Jahresuhr",
+     "mass": "nachvollziehbar",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum die Bäuerin auch im Winter keine Ferien hat"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Die Bäuerin hat keine Ferien, weil …“",
+     "erw": "mit den täglichen Arbeiten und dem Wintergetreide, das auf dem Feld steht"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Ein Stiefel voll Erde",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Brainstorming"
+    ],
+    "tz": [
+     5
+    ],
+    "lehrer": "Stellt einen Gummistiefel mit Erde in die Mitte und legt ein Kalenderblatt „Januar“ daneben. Wartet.\nLiest dann: „Draußen ist es kalt. Nichts wächst. Hat die Bäuerin jetzt Ferien?“\nLässt mit „Ja“ oder „Nein“ aufstellen und schreibt Gründe als Stichwörter an die Tafel.\nSagt: „Wir bauen eine Uhr für das Bauernjahr. Am Ende antworten wir noch einmal.“",
+    "kinder": "Beschreiben, was sie sehen.\nStellen sich zu „Ja“ oder „Nein“ und begründen, zum Beispiel „Im Winter liegt Schnee“ oder „Die Tiere müssen fressen“.\nSehen ihre Stichwörter an der Tafel.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Gummistiefel mit Erde, Kalenderblatt „Januar“"
+     }
+    ],
+    "kommentar": "Die Ferienfrage ist für Kinder nah und lässt sich ehrlich mit Ja oder Nein beantworten. Die Gründe bleiben stehen und werden am Ende geprüft."
+   },
+   {
+    "phase": "Arbeitskarten: Wann ist was?",
+    "min": 20,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Textarbeit",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Gibt jeder Gruppe die zwölf Arbeitskarten, vier farbige Blätter (Winter, Frühling, Sommer, Herbst) und ein weißes Blatt „jeden Tag“.\nMacht an einer Karte vor: „Lesen. Sagen, wann. Hinlegen.“\nGeht herum und fragt: „Woran habt ihr das gemerkt?“\nLässt nach 15 Minuten die Rückseiten umdrehen und vergleichen.",
+    "kinder": "Lesen abwechselnd eine Karte laut vor.\nEinigen sich und legen sie auf ein Blatt. Über die Karten mit den Kühen streiten sie vielleicht: nur im Frühling oder jeden Tag?\nLegen strittige Karten in die Mitte.\nDrehen um und sprechen über Abweichungen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Arbeitskarten"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe 4 farbige und 1 weißes A4-Blatt"
+     }
+    ],
+    "kommentar": "Reihum vorlesen und gemeinsam entscheiden lässt auch langsame Leser mitarbeiten. Der Streit um tägliche Arbeiten bereitet die Mitte der Jahresuhr vor.",
+    "auftrag": [
+     "20 Minuten",
+     "Legt jede Karte auf die Jahreszeit oder auf „jeden Tag“.",
+     "In der Vierergruppe, reihum vorlesen",
+     "Rückseite der Karte, Nachbarkind",
+     "Fertig, wenn alle Karten liegen.",
+     "Karten umdrehen und vergleichen",
+     "Arbeitskarten legen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Die Karten mit Bildzeichen lesen und das Bild beschreiben. Ein Lesepartner hilft."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Bei jeder strittigen Karte einen Grund sagen und eine weitere tägliche Arbeit erfinden."
+     }
+    ]
+   },
+   {
+    "phase": "Der große Jahreskreis",
+    "min": 12,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Tafelbild entwickeln",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Legt vier Tücher im Kreis und lässt ein Kind die Runde gehen: „Winter, Frühling, Sommer, Herbst und dann?“\nLässt jede Gruppe eine Karte auf ein Tuch legen und begründen.\nFragt bei „Wintergetreide säen“: „Gesät im Herbst. Wann wird geerntet?“\nLegt tägliche Karten in die Mitte: „Die drehen sich nie weg.“\nFragt: „Wo steht die Ernte im nächsten Jahr?“",
+    "kinder": "Gehen mit und sagen am Ende „Wieder Winter!“\nLegen Karten auf die Tücher.\nVerfolgen mit dem Finger den Weg vom Säen im Herbst über den Winter zur Ernte im Sommer.\nAntworten: „Wieder im Sommer, jedes Jahr.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "4 farbige Tücher"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Arbeitskarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Sätze für den Jahreskreis"
+     }
+    ],
+    "kommentar": "Der Kreis am Boden hat keinen Anfang und kein Ende. Der Weg des Wintergetreides verbindet zwei Kalenderjahre und zeigt, warum die Arbeit immer weitergeht."
+   },
+   {
+    "phase": "Bewegungspause: Durch das Bauernjahr",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Ruft Jahreszeiten auf und macht die Bewegung vor: Säen (Körner streuen), Raps (groß werden), Ernten (Arme schwingen wie eine Maschine), Winter (Hände reiben). Ruft am Ende zweimal „Winter“ hintereinander und lacht mit.",
+    "kinder": "Spielen mit und rufen selbst die nächste Jahreszeit. Merken beim Durchlaufen: Nach dem Winter beginnt alles von vorn.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "freie Fläche"
+     }
+    ],
+    "kommentar": "Körper und Reihenfolge werden zusammen gelernt, und alle brauchen nach dem Lesen Bewegung."
+   },
+   {
+    "phase": "Die Hof-Jahresuhr bauen",
+    "min": 28,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     4,
+     3
+    ],
+    "lehrer": "Zeigt das fertige Muster. Erklärt: große Scheibe schneiden, kleine Scheibe schneiden, malen, dann mit der Klammer verbinden.\nSchreibt die vier Schritte an die Tafel.\nSticht mit der Lochzange oder Prickelnadel die Mitte vor.\nGeht herum und fragt: „Was passiert auf deinem Feld im Herbst?“",
+    "kinder": "Schneiden beide Scheiben aus.\nMalen in jedes Feld eine Feldarbeit und in die Mitte zwei tägliche Arbeiten.\nStecken die Klammer durch beide Mittelpunkte und drehen probeweise.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Meine Hof-Jahresuhr"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Bildkarten zum Aufkleben"
+     },
+     {
+      "typ": "frei",
+      "name": "je Kind 1 Musterklammer, Schere, Buntstifte, Kleber; Prickelnadel mit Unterlage"
+     }
+    ],
+    "kommentar": "Jedes Kind entscheidet selbst, welche Arbeit in welches Feld kommt, und hat dafür die Karten auf den Tüchern zum Nachsehen.",
+    "auftrag": [
+     "28 Minuten",
+     "Schneide, male und verbinde deine Jahresuhr.",
+     "Jedes Kind für sich, Nachbarn helfen",
+     "Muster, Karten auf den Tüchern, Schrittfolge an der Tafel",
+     "Fertig, wenn die Scheibe sich dreht und alle Felder gefüllt sind.",
+     "Partner prüft die vier Felder",
+     "Hof-Jahresuhr basteln"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Vier Bildkarten ausschneiden und auf die passenden Jahreszeiten kleben. In die Mitte zwei Bilder malen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Selbst malen und beschriften. Danach auf Seite 2 aufschreiben, warum Winterweizen schon im Herbst gesät wird."
+     }
+    ]
+   },
+   {
+    "phase": "Dreh und erzähl",
+    "min": 7,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Lerntempoduett"
+    ],
+    "tz": [
+     2,
+     5
+    ],
+    "lehrer": "Sagt: „Wer fertig ist, sucht sich einen Partner, der auch fertig ist.“ Spielregel: Ein Kind nennt einen Monat, das andere dreht die Uhr und erzählt.\nHilft beim Lesen der Monatsnamen.",
+    "kinder": "Treffen sich am vereinbarten Platz.\nDrehen auf den Monat und sagen: „Im Oktober wird … und jeden Tag …“\nTauschen die Rollen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "die fertigen Jahresuhren"
+     }
+    ],
+    "kommentar": "Wer früher fertig ist, hat sofort eine sinnvolle Aufgabe. Beim Erzählen wird die Scheibe zum Werkzeug."
+   },
+   {
+    "phase": "Reflexion: Hat die Bäuerin Ferien?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     5,
+     2
+    ],
+    "lehrer": "Stellt den Stiefel wieder in die Mitte: „Dreht auf Januar. Was tun die Bäuerin und der Bauer?“\nLiest die Gründe vom Anfang vor und lässt sie prüfen.\nLässt jedes Kind einen Satz mit „weil“ sagen.\nFragt: „Was geschieht nach dem Dezember?“",
+    "kinder": "Drehen auf Januar und zeigen die Mitte.\nSagen: „Sie hat keine Ferien, weil die Kühe jeden Tag Futter brauchen.“\nÄndern vielleicht ihre Meinung.\nAntworten: „Wieder Januar, dann geht es von vorn.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Stiefel, Jahresuhren, Tafel mit den Gründen"
+     }
+    ],
+    "kommentar": "Die Antwort wird mit dem eigenen Produkt begründet. Wer seine Meinung ändert, hat einen Beleg dafür in der Hand."
+   }
+  ],
+  "material": "1 Gummistiefel mit Erde, 1 Kalenderblatt „Januar“\nJe Gruppe (6): 4 farbige Blätter (Winter, Frühling, Sommer, Herbst) und 1 weißes Blatt „jeden Tag“\n4 Tücher in vier Farben\nJe Kind: das Blatt (beide Seiten auf festem Papier, einseitig gedruckt), 1 Musterklammer, Schere, Buntstifte, Kleber\nLehrkraft: 1 fertiges Muster, Prickelnadel mit Unterlage\nFür die Reserve: die Jahresuhren, 1 Kalender",
+  "notizen": "Plan B\n– Zeit knapp: nur die große Scheibe ausmalen, die kleine Scheibe und das Basteln zu Hause oder in der nächsten Stunde.\n– Schneiden dauert: Kreise vorher grob vorschneiden.\nErwartete Ergebnisse\n– Winter: Maschinen reparieren, Wintergetreide wartet im Frost. Frühling: Sommergetreide säen, Raps blüht, frisches Gras. Sommer: Heu, Getreide ernten. Herbst: Wintergetreide säen, Zuckerrüben ernten.\n– Jeden Tag: füttern und tränken, melken, Eier einsammeln, ausmisten.\n– Die Wiese wird auch schon im Frühling gemäht; das gilt ebenfalls.\nSicherheit\n– Die Prickelnadel führt nur die Lehrkraft oder ein Kind mit Unterlage am Platz. Klammern flach umbiegen.",
+  "sachanalyse": "Säen und Ernten\n– Sommergetreide wird erst ab dem Frühjahr gesät, Wintergetreide schon ab September des Vorjahres [[laf 11]]\n– Wintergetreide braucht eine Frostperiode, um im nächsten Jahr Blüten und Samen zu bilden [[laf 11]]\n– Winter- und Sommergetreide werden beide ab Juli reif und geerntet [[laf 11]]\n– Wichtige Sommerformen sind Hafer, Sommergerste und Körnermais [[laf 11]]\n– Wegen der längeren Wachstumszeit bringt Wintergetreide mehr Ertrag [[laf 11]]\n– Im April und Mai blüht der Raps gelb, seine Samen liefern Öl [[laf 21]]\nWiese und Tiere\n– Die Wiese wird etwa für Heu gemäht, oder die Tiere grasen selbst auf der Weide [[laf 24]]\n– Kühe bekommen vom Frühling bis zum Herbst frisches Grünfutter [[mfj 23]]\n– Eine Kuh trinkt an jedem Tag 80 bis 120 Liter Wasser [[mfj 23]]",
+  "lernvoraussetzungen": "Die Kinder kennen die vier Jahreszeiten und einige Monatsnamen. Kurze Sätze lesen sie mit etwas Hilfe. Schneiden an einer Linie und Kleben gelingen. Arbeit zu viert ist bekannt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "die vier Jahreszeiten in der Reihenfolge nennen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "kurze Sätze mit Hilfe lesen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "an einer Kreislinie schneiden",
+     "kb": "selbst",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Im Winter gibt es auf dem Bauernhof nichts zu tun."
+    },
+    {
+     "t": "Ein Feld wird im Frühling besät und im Herbst geerntet, immer."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Bildzeichen auf den Karten und vier Bildkarten zum Kleben für unsichere Leser",
+     "art": "diff"
+    },
+    {
+     "t": "Begründung zum Winterweizen für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter säen, ernten, jeden Tag an der Tafel mit Gesten",
+     "art": "sprache"
+    },
+    {
+     "t": "Blätter auf festem Papier und Mittelpunkte vorstechen",
+     "art": "material"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Ein Muster der Jahresuhr selbst bauen und prüfen, ob sich die Scheibe gut dreht",
+    "tage": 4
+   },
+   {
+    "t": "Das Blatt auf festes Papier (mindestens 160 g) einseitig kopieren, Karten drucken und schneiden",
+    "tage": 2
+   },
+   {
+    "t": "Gummistiefel mit Erde, 4 Tücher und Musterklammern bereitlegen",
+    "tage": 1
+   },
+   {
+    "t": "Die Sätze für den Jahreskreis an die Tafel schreiben",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Arbeitskarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Die Bäuerin repariert die Maschinen.",
+      "r": "Winter",
+      "bild": "zeichen:bauen"
+     },
+     {
+      "v": "Das Wintergetreide steht im Feld und bekommt Frost.",
+      "r": "Winter",
+      "bild": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cg fill='none' stroke='%231e2633' stroke-width='2.5' stroke-linejoin='round' stroke-linecap='round'%3E%3Cpath d='M32 6v52M10 19l44 26M54 19L10 45M24 10l8 8 8-8M24 54l8-8 8 8'/%3E%3C/g%3E%3C/svg%3E"
+     },
+     {
+      "v": "Die Bäuerin sät Sommergetreide, zum Beispiel Hafer.",
+      "r": "Frühling",
+      "bild": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cg fill='none' stroke='%231e2633' stroke-width='2.5' stroke-linejoin='round' stroke-linecap='round'%3E%3Cpath d='M8 50h48M16 50l4-6M30 50l2-8M44 50l-2-6'/%3E%3Ccircle cx='20' cy='16' r='3'/%3E%3Ccircle cx='34' cy='24' r='3'/%3E%3Ccircle cx='46' cy='14' r='3'/%3E%3Ccircle cx='24' cy='32' r='3'/%3E%3C/g%3E%3C/svg%3E"
+     },
+     {
+      "v": "Der Raps blüht gelb.",
+      "r": "Frühling",
+      "bild": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cg fill='none' stroke='%231e2633' stroke-width='2.5' stroke-linejoin='round' stroke-linecap='round'%3E%3Ccircle cx='32' cy='22' r='6'/%3E%3Ccircle cx='32' cy='8' r='6'/%3E%3Ccircle cx='46' cy='22' r='6'/%3E%3Ccircle cx='32' cy='36' r='6'/%3E%3Ccircle cx='18' cy='22' r='6'/%3E%3Cpath d='M32 42v18M32 52l12-6'/%3E%3C/g%3E%3C/svg%3E"
+     },
+     {
+      "v": "Die Kühe fressen wieder frisches Gras.",
+      "r": "Frühling",
+      "bild": "zeichen:pflanze"
+     },
+     {
+      "v": "Die Wiese wird gemäht. Das Gras trocknet zu Heu.",
+      "r": "Sommer",
+      "bild": "zeichen:sonne"
+     },
+     {
+      "v": "Das Getreide wird geerntet.",
+      "r": "Sommer",
+      "bild": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cg fill='none' stroke='%231e2633' stroke-width='2.5' stroke-linejoin='round' stroke-linecap='round'%3E%3Cpath d='M32 60V14'/%3E%3Cpath d='M32 22c-10-2-12-8-12-12 8 0 12 4 12 12zM32 22c10-2 12-8 12-12-8 0-12 4-12 12z'/%3E%3Cpath d='M32 34c-10-2-12-8-12-12 8 0 12 4 12 12zM32 34c10-2 12-8 12-12-8 0-12 4-12 12z'/%3E%3Cpath d='M32 46c-10-2-12-8-12-12 8 0 12 4 12 12zM32 46c10-2 12-8 12-12-8 0-12 4-12 12z'/%3E%3C/g%3E%3C/svg%3E"
+     },
+     {
+      "v": "Die Bäuerin sät das Wintergetreide.",
+      "r": "Herbst",
+      "bild": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cg fill='none' stroke='%231e2633' stroke-width='2.5' stroke-linejoin='round' stroke-linecap='round'%3E%3Cpath d='M8 50h48M16 50l4-6M30 50l2-8M44 50l-2-6'/%3E%3Ccircle cx='20' cy='16' r='3'/%3E%3Ccircle cx='34' cy='24' r='3'/%3E%3Ccircle cx='46' cy='14' r='3'/%3E%3Ccircle cx='24' cy='32' r='3'/%3E%3C/g%3E%3C/svg%3E"
+     },
+     {
+      "v": "Die Zuckerrüben werden geerntet.",
+      "r": "Herbst",
+      "bild": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cg fill='none' stroke='%231e2633' stroke-width='2.5' stroke-linejoin='round' stroke-linecap='round'%3E%3Cpath d='M32 58c-14-8-18-18-14-28 4-8 24-8 28 0 4 10 0 20-14 28zM32 22c-4-10-12-14-18-14 2 10 8 14 18 14zM32 22c2-12 10-18 20-18 0 12-8 18-20 18z'/%3E%3C/g%3E%3C/svg%3E"
+     },
+     {
+      "v": "Die Kühe bekommen Futter und Wasser.",
+      "r": "jeden Tag",
+      "bild": "zeichen:wasser"
+     },
+     {
+      "v": "Die Kühe werden gemolken.",
+      "r": "jeden Tag",
+      "bild": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cg fill='none' stroke='%231e2633' stroke-width='2.5' stroke-linejoin='round' stroke-linecap='round'%3E%3Cpath d='M16 22h32l-4 34H20zM16 22c4-16 28-16 32 0'/%3E%3C/g%3E%3C/svg%3E"
+     },
+     {
+      "v": "Die Eier werden eingesammelt.",
+      "r": "jeden Tag",
+      "bild": "zeichen:holen"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Bildkarten zum Aufkleben",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "basis",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Frost",
+      "r": "",
+      "bild": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cg fill='none' stroke='%231e2633' stroke-width='2.5' stroke-linejoin='round' stroke-linecap='round'%3E%3Cpath d='M32 6v52M10 19l44 26M54 19L10 45M24 10l8 8 8-8M24 54l8-8 8 8'/%3E%3C/g%3E%3C/svg%3E"
+     },
+     {
+      "v": "säen",
+      "r": "",
+      "bild": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cg fill='none' stroke='%231e2633' stroke-width='2.5' stroke-linejoin='round' stroke-linecap='round'%3E%3Cpath d='M8 50h48M16 50l4-6M30 50l2-8M44 50l-2-6'/%3E%3Ccircle cx='20' cy='16' r='3'/%3E%3Ccircle cx='34' cy='24' r='3'/%3E%3Ccircle cx='46' cy='14' r='3'/%3E%3Ccircle cx='24' cy='32' r='3'/%3E%3C/g%3E%3C/svg%3E"
+     },
+     {
+      "v": "ernten",
+      "r": "",
+      "bild": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cg fill='none' stroke='%231e2633' stroke-width='2.5' stroke-linejoin='round' stroke-linecap='round'%3E%3Cpath d='M32 60V14'/%3E%3Cpath d='M32 22c-10-2-12-8-12-12 8 0 12 4 12 12zM32 22c10-2 12-8 12-12-8 0-12 4-12 12z'/%3E%3Cpath d='M32 34c-10-2-12-8-12-12 8 0 12 4 12 12zM32 34c10-2 12-8 12-12-8 0-12 4-12 12z'/%3E%3Cpath d='M32 46c-10-2-12-8-12-12 8 0 12 4 12 12zM32 46c10-2 12-8 12-12-8 0-12 4-12 12z'/%3E%3C/g%3E%3C/svg%3E"
+     },
+     {
+      "v": "Rüben ernten",
+      "r": "",
+      "bild": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cg fill='none' stroke='%231e2633' stroke-width='2.5' stroke-linejoin='round' stroke-linecap='round'%3E%3Cpath d='M32 58c-14-8-18-18-14-28 4-8 24-8 28 0 4 10 0 20-14 28zM32 22c-4-10-12-14-18-14 2 10 8 14 18 14zM32 22c2-12 10-18 20-18 0 12-8 18-20 18z'/%3E%3C/g%3E%3C/svg%3E"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Sätze für den Jahreskreis",
+    "art": "text",
+    "text": "Winter, Frühling, Sommer, Herbst. Und dann wieder Winter.\nIm Herbst wird gesät, im Sommer des nächsten Jahres wird geerntet.\nJeden Tag: füttern, tränken, melken, Eier holen.\nFür die Kinder: „Im … wird …“  „Danach kommt …“  „Jeden Tag …“"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Geburtstag im Bauernjahr",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Partnerinterview"
+   ],
+   "tz": [
+    2
+   ],
+   "lehrer": "Fragt: „Wann hat jemand Geburtstag, den du kennst, oder dein Lieblingsfest? Dreh deine Uhr auf diesen Monat. Was geschieht dann auf dem Hof?“\nNiemand muss einen Geburtstag nennen, ein Monat genügt.",
+   "kinder": "Nennen einen Monat, drehen und erzählen dem Partner: „Im August wird geerntet.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "die Jahresuhren, 1 Kalender mit Monatsnamen"
+    }
+   ],
+   "kommentar": "Die Uhr wird mit dem eigenen Zeitgefühl verbunden und noch einmal über Monate statt Jahreszeiten genutzt. Sie lohnt sich, wenn die Klasse früh fertig ist. Ohne sie ist das Ziel erreicht."
+  },
+  "dida": {
+   "gegenwart": "Den Wechsel der Jahreszeiten erleben die Kinder an Kleidung, Ferien und Festen. Dass auf den Feldern zu jeder Zeit etwas anderes geschieht, sehen sie aus dem Bus oder beim Spaziergang, ohne es zuordnen zu können. Tiere, die jeden Tag versorgt werden müssen, kennen manche vom eigenen Haustier.",
+   "zukunft": "Kreisläufe wie das Bauernjahr begegnen später beim Pflanzenwachstum, beim Wasser und beim Zeitbegriff der zyklischen und linearen Zeit. Auch die Frage, warum manches Obst nur zu bestimmten Zeiten reif ist, baut darauf auf. Die Drehscheibe lässt sich bei Saisonthemen wiederverwenden.",
+   "struktur": "Zwei Zeitordnungen stehen nebeneinander: Feldarbeiten folgen dem Lauf des Jahres und hängen von Wachstum und Wetter ab, die Versorgung der Tiere folgt dem Tag und hängt vom Bedürfnis der Tiere ab. Beide wiederholen sich, die erste nach einem Jahr, die zweite nach einem Tag.",
+   "exemplar": "Der Bauernhof steht für Lebenszusammenhänge, in denen Menschen sich nach Jahreszeit und Lebewesen richten müssen, so wie im Schulgarten oder bei der Forstarbeit. Er zeigt den Jahreskreis an sichtbaren Tätigkeiten und lässt sich in zwei Rhythmen zerlegen.",
+   "zugang": "Der Stiefel mit Erde im Januar stellt eine Frage, die Kinder sofort beantworten zu können glauben. Die Ferienfrage macht neugierig auf das, was man nicht sieht. Karten mit kurzen Sätzen und Bildzeichen, Tücher zum Laufen und eine eigene Uhr geben drei Zugänge zum selben Kreis.",
+   "bildung": "Die Kinder erfahren, dass die Arbeit für unser Essen an Natur und Zeit gebunden ist und keine Pause kennt, weil Lebewesen nicht warten. Über sich selbst erfahren sie, dass sie Zeit ordnen und darstellen können und mit einem eigenen Werkzeug eine Meinung begründen.",
+   "reduktion": "Vier Jahreszeiten ersetzen die genauen Termine, die je nach Wetter und Sorte schwanken. Ausgewählt sind wenige Arbeiten, die sicher in eine Zeit gehören. Weinbau, Gemüse, Obst und Düngen bleiben weg. Dass die Wiese mehrmals gemäht wird, wird nur auf Nachfrage gesagt.",
+   "lernaufgabe": "„Baue eine Uhr, mit der du zeigen kannst, was auf dem Hof geschieht, und beantworte damit: Hat die Bäuerin im Januar Ferien?“ Jedes Kind muss auswählen, was in welches Feld und in die Mitte gehört, und kann sich dabei auf die eigenen Entscheidungen stützen.",
+   "methodik": "Die Karten werden erst in Gruppen gelegt und dann auf dem Boden zusammengeführt, weil der Kreis beim Gehen erlebbar wird, bevor er als Scheibe gebaut wird. Die Bewegungspause übt die Reihenfolge. Eine Zeitleiste wurde verworfen, weil sie ein Ende hätte und die Wiederkehr verdecken würde.",
+   "diff": "Alle legen die Karten und bauen die Uhr. Basis hat Karten mit Bildzeichen, liest mit einem Partner und klebt vier Bildkarten ein. Erweitert begründet strittige Karten, malt und beschriftet selbst und schreibt die Sache mit dem Frost auf. Entschieden wird an der Gruppe: Wer die Karten fließend liest, bekommt das Erweiterte.",
+   "schwierig": "Kinder ordnen „Kühe fressen“ einer Jahreszeit zu: fragen, ob die Kuh im Winter nichts frisst. Sie glauben, Säen sei immer im Frühling: den Weg des Wintergetreides über die Tücher zeigen. Beim Basteln wird die kleine Scheibe auf den Rand der großen geklebt: an das Muster halten und die Klammer erklären.",
+   "momente": "Beim Legen zeigt sich, ob ein Kind Jahreszeit und jeden Tag trennt. Im Kreis wird hörbar, ob es „wieder“ oder „von vorn“ sagt. Beim Bauen zeigt die Verteilung der Bilder die Zuordnung. In der Reflexion macht der „weil“-Satz sichtbar, ob es mit dem Tagesrhythmus begründet."
+  },
+  "ziele": [
+   "Der Schüler kann mit den Arbeitskarten in der Gruppe nachvollziehbar die Feldarbeiten den Jahreszeiten zuordnen.",
+   "Der Schüler kann am Jahreskreis aus Tüchern mit eigenen Worten beschreiben, dass die Arbeiten jedes Jahr wiederkehren.",
+   "Der Schüler kann beim Legen der Karten richtig Arbeiten an jedem Tag von Arbeiten einer Jahreszeit unterscheiden.",
+   "Der Schüler kann mit Schere, Stiften und Musterklammer sorgfältig eine drehbare Hof-Jahresuhr bauen.",
+   "Der Schüler kann am Januar auf der eigenen Jahresuhr nachvollziehbar begründen, warum die Bäuerin auch im Winter keine Ferien hat."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Meine Hof-Jahresuhr",
+   "s": {
+    "titel": "Meine Hof-Jahresuhr",
+    "groesse": 15,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "typ": "text",
+     "text": "Schneide die große Scheibe aus. Male in jedes Feld eine Arbeit auf dem Feld. Drehe dabei das Blatt."
+    },
+    {
+     "typ": "bild",
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 600' width='600' height='600' font-family='sans-serif' text-anchor='middle'%3E%3Ccircle cx='300' cy='300' r='295' fill='none' stroke='%231e2633' stroke-width='3'/%3E%3Ccircle cx='300' cy='300' r='118' fill='none' stroke='%231e2633' stroke-width='1.5' stroke-dasharray='7 7'/%3E%3Cpath d='M383.4 216.6L508.6 91.4' fill='none' stroke='%231e2633' stroke-width='3'/%3E%3Cpath d='M383.4 383.4L508.6 508.6' fill='none' stroke='%231e2633' stroke-width='3'/%3E%3Cpath d='M216.6 383.4L91.4 508.6' fill='none' stroke='%231e2633' stroke-width='3'/%3E%3Cpath d='M216.6 216.6L91.4 91.4' fill='none' stroke='%231e2633' stroke-width='3'/%3E%3Cg transform='rotate(0 300 300)' fill='%231e2633'%3E%3Ctext x='300' y='50' font-size='30' font-weight='bold'%3EWinter%3C/text%3E%3Ctext x='300' y='74' font-size='16'%3EDezember %C2%B7 Januar %C2%B7 Februar%3C/text%3E%3C/g%3E%3Cg transform='rotate(90 300 300)' fill='%231e2633'%3E%3Ctext x='300' y='50' font-size='30' font-weight='bold'%3EFr%C3%BChling%3C/text%3E%3Ctext x='300' y='74' font-size='16'%3EM%C3%A4rz %C2%B7 April %C2%B7 Mai%3C/text%3E%3C/g%3E%3Cg transform='rotate(180 300 300)' fill='%231e2633'%3E%3Ctext x='300' y='50' font-size='30' font-weight='bold'%3ESommer%3C/text%3E%3Ctext x='300' y='74' font-size='16'%3EJuni %C2%B7 Juli %C2%B7 August%3C/text%3E%3C/g%3E%3Cg transform='rotate(270 300 300)' fill='%231e2633'%3E%3Ctext x='300' y='50' font-size='30' font-weight='bold'%3EHerbst%3C/text%3E%3Ctext x='300' y='74' font-size='16'%3ESeptember %C2%B7 Oktober %C2%B7 November%3C/text%3E%3C/g%3E%3Cpath d='M290 300h20M300 290v20' stroke='%231e2633' stroke-width='2'/%3E%3C/svg%3E",
+     "ratio": 1,
+     "breite": 100,
+     "align": "mitte"
+    },
+    {
+     "typ": "umbruch"
+    },
+    {
+     "typ": "text",
+     "text": "Schneide die kleine Scheibe mit dem Pfeil aus. Male zwei Arbeiten, die man jeden Tag macht."
+    },
+    {
+     "typ": "bild",
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 300' width='600' height='300' font-family='sans-serif' text-anchor='middle'%3E%3Cpath d='M270 62L300 14L330 62' fill='none' stroke='%231e2633' stroke-width='3' stroke-linejoin='round'/%3E%3Ccircle cx='300' cy='175' r='117' fill='none' stroke='%231e2633' stroke-width='3'/%3E%3Cg fill='%231e2633'%3E%3Ctext x='300' y='88' font-size='18'%3Ejetzt%3C/text%3E%3Ctext x='300' y='128' font-size='28' font-weight='bold'%3EJeden Tag%3C/text%3E%3C/g%3E%3Cpath d='M300 195v95' fill='none' stroke='%231e2633' stroke-width='1.5'/%3E%3Cpath d='M290 170h20M300 160v20' stroke='%231e2633' stroke-width='2'/%3E%3C/svg%3E",
+     "ratio": 0.5,
+     "breite": 100,
+     "align": "mitte"
+    },
+    {
+     "typ": "text",
+     "text": "Lege die kleine Scheibe auf die große. Stecke die Klammer durch beide Kreuze. Halte die kleine Scheibe fest und drehe die große."
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Warum wird der Winterweizen schon im Herbst gesät?",
+     "loesung": "Er braucht Frost. Nur dann bildet er im nächsten Jahr Blüten und Körner.",
+     "niveau": 3,
+     "z": 3
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,746 @@
+{
+ "thema": "sachunterricht/vielfalt",
+ "titel": "Alle haben gelacht. Wer hätte Jonas helfen können?",
+ "kurz": "Die Kinder unterscheiden Streit und Mobbing, stellen eine erfundene Szene als Standbild, geben den Figuren Gedanken und verändern eine Rolle.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Ausgrenzung über längere Zeit am Beispiel einer erfundenen Gruppe beurteilen und Schritte dagegen entwickeln und erproben",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "sozial",
+    "selbst"
+   ],
+   "quelle": {
+    "id": "th26-s-27",
+    "t": "Formen der Diskriminierung in ihrem Nahraum erkennen und Möglichkeiten eines angemessenen Umgangs mit diesen entwickeln und anwenden, (DB)"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, wer etwas ändern kann, wenn eine Person immer wieder geärgert wird.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an der Geschichte und an den Fallkarten",
+     "mass": "mit mindestens einem Merkmal",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum eine Situation Mobbing ist oder ein einzelner Streit"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den Merkkarten „immer wieder“, „gegen dieselbe Person“, „tut weh“",
+     "erw": "an einem Grenzfall, bei dem ein Merkmal fehlt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "im Standbild",
+     "mass": "mit Haltung, Blick und Abstand",
+     "inhalt": "die Beteiligten einer Situation",
+     "op": "darstellen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit einer Rollenkarte mit Haltungshinweis",
+     "erw": "mit einer eigenen Deutung der Haltung und als Regie der Gruppe"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am stehenden Bild",
+     "mass": "aus der Rolle heraus",
+     "inhalt": "Gedanken einer beteiligten Figur in Ich-Sätzen",
+     "op": "formulieren"
+    },
+    "th": [
+     "sozial",
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit Satzanfängen wie „Ich denke …“",
+     "erw": "mit zwei Gedanken derselben Figur, die sich widersprechen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "für eine Figur",
+     "mass": "realistisch und ohne Gewalt",
+     "inhalt": "einen Schritt, der die Lage verändert,",
+     "op": "entwickeln"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit den Hilfekarten zur Auswahl",
+     "erw": "mit der Begründung, warum derselbe Schritt für manche Figuren schwerer ist"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "auf der eigenen Karte",
+     "mass": "ehrlich",
+     "inhalt": "einen machbaren Schritt und eine Vertrauensperson",
+     "op": "festhalten"
+    },
+    "th": [
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit einem Satz von der Hilfekarte",
+     "erw": "mit eigenem Satz und der Überlegung, was ihn schwer machen könnte"
+    }
+   }
+  ],
+  "sachanalyse": "Mobbing und Ausgrenzung\n– Mobbing heißt, dass jemand über längere Zeit von einer oder mehreren Personen schikaniert, ausgegrenzt oder verletzt wird [[hlmob]]\n– Zu Formen von Ausgrenzung und Gewalt gehören auch sprachliche Diskriminierung und Rassismus [[lpslsa26 28]]\n– Kinder sollen erproben, wie man Ausgrenzung vorbeugt und eingreift [[lpslsa26 28]]\nWerte, die dagegen stehen\n– Die Würde jedes Menschen ist unantastbar [[gg13]]\n– Gleichheit, Respekt, Solidarität und Wertschätzung gehören zum demokratischen Zusammenleben [[lpslsa26 28]]\n– Niemand darf wegen seiner Behinderung benachteiligt werden [[gg3]]\nDazugehören\n– Inklusion heißt, dass alle dazugehören können und niemand benachteiligt wird [[hlink]]\n– Vorurteile sind vorschnelle, feste Urteile über Menschen ohne Prüfung [[hlvor]]",
+  "lernvoraussetzungen": "Die Kinder können eine vorgelesene Geschichte nacherzählen, kennen Streit und Versöhnung aus dem Alltag und halten Gesprächsregeln ein. Sie haben erste Erfahrung mit dem Darstellen durch Körperhaltung. Eigene Erlebnisse müssen nicht erzählt werden.",
+  "lv": {
+   "vw": [
+    {
+     "t": "die Perspektive einer anderen Figur in Worte fassen",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "eine Haltung still einnehmen und halten",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "Argumente austauschen, ohne Personen anzugreifen",
+     "kb": "selbst",
+     "tz": [
+      1,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "„Das war doch nur Spaß.“"
+    },
+    {
+     "t": "Wer nur zusieht, hat damit nichts zu tun."
+    },
+    {
+     "t": "Hilfe holen ist Petzen."
+    },
+    {
+     "t": "Wegschauen ist sicher, weil ich sonst selbst dran bin."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Basis mit Rollen- und Hilfekarten, Erweitert mit Regie und Begründung",
+     "art": "diff"
+    },
+    {
+     "t": "Zusätzliche Fallkarte mit Grenzfall für schnelle Gruppen",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter Mobbing, Zuschauende, Vertrauensperson an der Tafel klären",
+     "art": "sprache"
+    },
+    {
+     "t": "Schulsozialarbeit oder Vertrauensperson vorab informieren, Namen in der Geschichte an die Klasse anpassen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "phasen": [
+   {
+    "phase": "Einstieg: War doch nur Spaß?",
+    "min": 12,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vorlesen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Stellt einen leeren Stuhl mit einem Turnbeutel in die Mitte und liest „Der Turnbeutel“ vor.\nSagt vorher: „Die Geschichte ist erfunden. Niemand muss von sich erzählen.“\nFragt: „Tim sagt: War doch nur Spaß. Lacht Jonas mit?“\nKlärt: „Streit kann einmal passieren. Hier geht es seit drei Wochen gegen dieselbe Person. Das heißt Mobbing.“\nFragt: „Wer ist alles beteiligt?“ und sammelt Namen auf einem Plakat.",
+    "kinder": "Hören zu und schauen auf den Stuhl.\nAntworten: „Jonas lacht nicht, also ist es kein Spaß.“\nNennen Beteiligte: Tim, die zwei Lachenden, Ela, vielleicht auch die Erwachsenen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Stuhl, 1 Turnbeutel, 1 Plakat"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Geschichte „Der Turnbeutel“"
+     }
+    ],
+    "kommentar": "Der leere Stuhl zeigt, wer fehlt, ohne jemanden in diese Rolle zu drängen. Die Frage nach dem Lachen macht „Spaß“ überprüfbar."
+   },
+   {
+    "phase": "Streit oder Mobbing?",
+    "min": 12,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Think-Pair-Share",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Gibt jedem Paar die Fallkarten und die drei Merkkarten.\nSagt: „Sortiert: Streit, Mobbing oder noch unklar. Jedes Mal nennt ihr das Merkmal.“\nLässt nach der Sortierung zwei Paare vergleichen und greift den Grenzfall auf.",
+    "kinder": "Lesen die Fälle und sortieren sie.\nBegründen: „Fall 2 ist Streit, weil es nur einmal war.“\nDiskutieren den Grenzfall und sagen, was sie noch wissen müssten.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Fallkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Merkkarten"
+     }
+    ],
+    "kommentar": "Das Sortieren schärft den Unterschied an Merkmalen statt am Gefühl. Ein offener Fall zeigt, dass man manchmal nachfragen muss.",
+    "auftrag": [
+     "12 Minuten",
+     "Sortiert die Fälle nach Streit, Mobbing und unklar.",
+     "Zu zweit",
+     "Die drei Merkkarten",
+     "Fertig, wenn jede Karte mit Begründung liegt.",
+     "Vergleich mit dem Nachbarpaar",
+     "Fallkarten sortieren"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt die Merkkarten neben jede Fallkarte, die passt, und entscheidet dann."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Bearbeitet den Grenzfall und schreibt auf, was man fragen müsste."
+     }
+    ]
+   },
+   {
+    "phase": "Wir bauen das Bild",
+    "min": 14,
+    "soz": [
+     "ga"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Standbild"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Teilt 4 Gruppen zu 6 Kindern ein und zeigt: Jonas ist der Stuhl mit Turnbeutel.\nErklärt die Regeln: „Niemand berührt jemanden ohne Frage. Keiner spielt Jonas. Bei Stopp löst sich das Bild. Wer nicht spielen will, führt Regie oder beobachtet.“\nGibt die Rollenkarten aus und lässt die Gruppen still aufbauen.\nLässt jedes Bild 10 Sekunden stehen und beschreiben, erst was man sieht, dann was man vermutet.",
+    "kinder": "Wählen eine Rolle und stellen Tim, die Lachenden und Ela um den Stuhl auf.\nHalten die Haltung still.\nBeschreiben die fremden Bilder: „Ela dreht sich weg und schaut auf den Boden.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "4 Stühle mit Turnbeuteln"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Rollenkarten Standbild"
+     }
+    ],
+    "kommentar": "Im Standbild wird sichtbar, dass auch Zusehende Teil der Szene sind. Die Trennung von Sehen und Vermuten schützt vor Zuschreibungen.",
+    "auftrag": [
+     "14 Minuten",
+     "Baut das Bild: Wer steht wie um den Stuhl?",
+     "In der Sechsergruppe",
+     "Rollenkarten und Stopp-Regel",
+     "Fertig, wenn alle Figuren still stehen.",
+     "Die andere Gruppe beschreibt, was sie sieht",
+     "Standbild „Turnbeutel“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Nimmt eine Rollenkarte mit Haltungshinweis und hält die Haltung."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Führt Regie: stellt die Abstände und Blicke ein und begründet sie."
+     }
+    ]
+   },
+   {
+    "phase": "Abschütteln",
+    "min": 3,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Sagt: „Schüttelt die Rolle ab. Ich bin wieder ich und heiße …“\nMacht Ausschütteln, Strecken und dreimal tief atmen vor.",
+    "kinder": "Schütteln Arme und Beine, sagen leise ihren eigenen Namen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "freie Fläche"
+     }
+    ],
+    "kommentar": "Das Ritual trennt Rolle und Person. So bleibt kein Kind als Tim oder als Lacher zurück."
+   },
+   {
+    "phase": "Was denkt die Figur?",
+    "min": 14,
+    "soz": [
+     "ga"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Rollenspiel",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Lässt jede Gruppe ihr Bild noch einmal stellen.\nZeigt: Zuschauende stellen sich neben eine Figur, fragen „Was denkst du gerade?“, die Figur antwortet mit „Ich …“.\nGeht von Gruppe zu Gruppe und hält Sätze am Plakat fest.\nFragt zum Schluss: „Welcher Gedanke macht es schwer zu helfen?“",
+    "kinder": "Fragen die Figuren und antworten in Ich-Sätzen: „Wenn ich was sage, bin ich der Nächste.“ „Alle lachen, dann lache ich auch.“\nNennen, was Ela hindert.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Satzanfänge für Gedanken"
+     },
+     {
+      "typ": "frei",
+      "name": "Plakat, dicke Stifte"
+     }
+    ],
+    "kommentar": "Die Gedanken machen verständlich, warum Menschen mitmachen, ohne es zu entschuldigen. An diesen Hindernissen setzt die Veränderung an.",
+    "auftrag": [
+     "14 Minuten",
+     "Gebt jeder Figur eine Stimme.",
+     "In den Standbildgruppen",
+     "Satzanfänge",
+     "Fertig, wenn jede Figur einen Gedanken gesagt hat.",
+     "Gedanken am Plakat",
+     "Gedankenfragen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Antwortet mit einem Satzanfang von der Karte oder fragt die Figur."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Sagt zwei Gedanken, die sich widersprechen, und erklärt, welcher gewinnt."
+     }
+    ]
+   },
+   {
+    "phase": "Eine Figur ändert sich",
+    "min": 16,
+    "soz": [
+     "ga"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Standbild",
+     "Präsentation"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Sagt: „Ändert genau eine Figur. Ohne Gewalt. Was tut sie und was sagt sie?“ Zeigt die Hilfekarten.\nLässt die Gruppen zuerst sprechen, dann neu stellen.\nPräsentiert Vorher und Nachher nacheinander und fragt: „Was ist jetzt für Jonas anders? Ist das für die Figur leicht?“\nKlärt: „Hilfe holen ist kein Petzen. Petzen will jemandem schaden, Hilfe holen will jemanden schützen.“",
+    "kinder": "Beraten: „Ela könnte sich zum Stuhl stellen.“ „Ein Lacher hört auf zu lachen und sagt: Lass das.“\nBauen das neue Bild und zeigen es.\nVergleichen und wägen ab: „Ela hat Angst, dann geht sie besser zur Lehrerin.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Hilfekarten"
+     },
+     {
+      "typ": "frei",
+      "name": "Plakat mit den Gedanken"
+     }
+    ],
+    "kommentar": "Nur eine Änderung zeigt, wie viel ein einzelner Schritt bewirkt. Der Vergleich mit dem Vorher macht die Wirkung prüfbar.",
+    "auftrag": [
+     "16 Minuten",
+     "Ändert eine Figur und zeigt das neue Bild.",
+     "In den Gruppen",
+     "Hilfekarten",
+     "Fertig, wenn Vorher und Nachher gezeigt sind.",
+     "Die Zuschauenden benennen den Unterschied",
+     "Nachher-Bild"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Wählt eine Hilfekarte und führt den Schritt aus."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Begründet, warum der Schritt für die Lachenden leichter oder schwerer ist als für Ela."
+     }
+    ]
+   },
+   {
+    "phase": "Das kann ich tun",
+    "min": 9,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben"
+    ],
+    "tz": [
+     5
+    ],
+    "lehrer": "Gibt jedem Kind eine Karte: „Ein Schritt, den ich mir zutraue, und eine Person, zu der ich gehen kann.“\nNennt Beispiele für Personen: Lehrkraft, Schulsozialarbeit, Eltern, ältere Geschwister.\nSagt: „Die Karte gehört dir. Niemand muss sie zeigen.“ Lädt zum vertraulichen Gespräch ein.",
+    "kinder": "Schreiben ihren Schritt und eine Person auf.\nStecken die Karte in die Federtasche.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k7",
+      "name": "Karte „Das kann ich tun“"
+     }
+    ],
+    "kommentar": "Im Stillen entscheidet jedes Kind, was für es selbst möglich ist. Die Vertraulichkeit schützt Kinder, die betroffen sein könnten.",
+    "auftrag": [
+     "9 Minuten",
+     "Schreibe einen Schritt und eine Person auf.",
+     "Jedes Kind für sich",
+     "Hilfekarten an der Tafel",
+     "Fertig, wenn beide Zeilen gefüllt sind.",
+     "Freiwillig zeigen, sonst einstecken",
+     "Meine Karte"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Schreibt einen Satz von der Hilfekarte ab und eine Person dazu."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibt eigene Worte und was den Schritt schwer machen könnte."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Wer kann etwas ändern?",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Zielscheibe"
+    ],
+    "tz": [
+     1,
+     4,
+     5
+    ],
+    "lehrer": "Zeigt auf den leeren Stuhl: „Wer kann in unserer Geschichte etwas ändern?“\nFragt: „Ist es Spaß, wenn nur einer nicht lacht?“\nLässt auf der Zielscheibe einschätzen: „Ich weiß, was ich tun kann.“\nNennt die Vertrauensperson der Schule und wann man sie erreicht.",
+    "kinder": "Antworten: „Alle: die Lachenden, Ela, auch Tim und Erwachsene.“\nBegründen am Beispiel.\nKleben ihren Punkt auf die Zielscheibe.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Zielscheibe auf Plakat, 24 Klebepunkte, Stuhl mit Turnbeutel"
+     }
+    ],
+    "kommentar": "Der Blick zurück auf den leeren Stuhl zeigt, dass jede Rolle Einfluss hat. Die Vertrauensperson macht Hilfe greifbar."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Der Satz danach",
+   "min": 8,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Partnerinterview"
+   ],
+   "tz": [
+    4
+   ],
+   "lehrer": "Fragt: „Es ist der Morgen danach. Was sagt Ela zu Jonas, wenn niemand zuhört?“\nLässt die Paare den Satz ausprobieren und prüfen: „Würdest du das gern hören?“",
+   "kinder": "Erproben zu zweit Sätze wie „Das war nicht in Ordnung. Willst du bei uns sitzen?“ und verbessern sie.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Stuhl mit Turnbeutel als Jonas"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Präsentation zügig war. Die Kinder üben Zuwendung nach dem Ereignis, die leichter fällt als Eingreifen. Das Stundenziel ist auch ohne sie erreicht."
+  },
+  "vorher": [
+   {
+    "t": "Schulsozialarbeit oder Vertrauensperson über die Stunde informieren und Sprechzeit erfragen",
+    "tage": 7
+   },
+   {
+    "t": "Prüfen, ob Namen der Geschichte in der Klasse vorkommen oder die Geschichte zu nah an einem wirklichen Fall ist, dann ändern",
+    "tage": 3
+   },
+   {
+    "t": "Karten drucken und schneiden, Plakat und Zielscheibe vorbereiten",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Geschichte „Der Turnbeutel“",
+    "art": "text",
+    "text": "Seit drei Wochen ist Jonas’ Turnbeutel vor dem Sport oft weg.\nAm ersten Mal lag er unter der Bank. Tim sagte: „Such doch!“\nSeit letzter Woche passiert es fast jedes Mal. Heute hängt der Beutel oben am Fenstergriff.\nTim ruft: „Na, Jonas, spring mal!“ Mia und Ben lachen. Jonas sagt nichts und wird rot.\nEla steht daneben. Sie bindet lange ihren Schuh und schaut nicht hin.\nTim sagt später: „War doch nur Spaß.“"
+   },
+   {
+    "id": "k2",
+    "name": "Fallkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Fall 1: Seit zwei Wochen darf Nele nie mitspielen. Immer dieselben drei Kinder sagen: „Du nicht.“",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Fall 2: Ali und Paul streiten heute über einen Ball. Beide schreien. Danach spielen sie zusammen.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Fall 3: In der Klassengruppe schreiben Kinder seit Tagen gemeine Sätze über Lina. Viele lesen mit und schweigen.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Fall 4: Sara lacht, als Tom seine Brille putzt und dabei den Stift fallen lässt. Tom lacht mit.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Grenzfall 5: Jemand nimmt Finn zum ersten Mal das Heft weg und wirft es auf den Schrank. Alle lachen.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Merkkarten",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "immer wieder",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "gegen dieselbe Person",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "die Person leidet",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Rollenkarten Standbild",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 4,
+    "liste": [
+     {
+      "v": "Tim: steht nah am Stuhl, zeigt nach oben, schaut zu den anderen.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Mia: steht hinter Tim, lacht, hält sich die Hand vor den Mund.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ben: steht daneben und lacht, schaut zu Tim.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ela: kniet ein Stück entfernt am Schuh, schaut weg.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Regie: schaut das Bild von allen Seiten an und verändert Abstände.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Beobachtung: beschreibt nur, was man sieht.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Satzanfänge für Gedanken",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "basis",
+    "saetze": 4,
+    "liste": [
+     {
+      "v": "Ich denke gerade …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ich habe Angst, dass …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ich mache mit, weil …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ich würde gern …",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k6",
+    "name": "Hilfekarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 4,
+    "liste": [
+     {
+      "v": "Ich stelle mich neben Jonas.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ich sage: „Lass das! Das ist nicht lustig.“",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ich lache nicht mit und gehe weg zu Jonas.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ich hole eine erwachsene Person.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ich frage Jonas später: „Wie geht es dir? Soll ich mitkommen?“",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k7",
+    "name": "Karte „Das kann ich tun“",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Ins Feld: Das kann ich tun. Zu dieser Person gehe ich.",
+      "r": "",
+      "bild": "malen",
+      "n": 24
+     }
+    ]
+   }
+  ],
+  "material": "4 Stühle mit je 1 Turnbeutel, 2 Plakate, dicke Stifte, 24 Klebepunkte für die Zielscheibe",
+  "notizen": "Plan B\n– Die Gruppe ist unruhig: nur ein Standbild im Kreis mit Freiwilligen, die anderen sind Beobachtende.\n– Ein Kind berichtet von eigenem Erleben: freundlich stoppen, „Darüber sprechen wir in Ruhe zu zweit“, und zeitnah nachgehen.\nErwartetes Ergebnis\n– Fall 1 und 3 Mobbing, Fall 2 Streit, Fall 4 gemeinsamer Spaß, Fall 5 noch unklar, weil „immer wieder“ fehlt, aber sofort ernst nehmen.\nSicherheit\n– Keine Berührungen im Standbild ohne Zustimmung, Stopp-Regel. Niemand spielt die betroffene Person.\nOrganisation\n– Gruppen vorher nach Vertrautheit mischen, Kinder mit aktuellem Konflikt nicht zusammen.",
+  "dida": {
+   "exemplar": "Die Turnbeutelszene steht für Ausgrenzung, die aus kleinen, scheinbar harmlosen Handlungen besteht und durch Publikum erhalten wird. Dieselben Rollen finden sich auf dem Pausenhof, im Bus oder in Chatgruppen. Wer sie einmal unterscheiden kann, sieht auch dort, wer etwas ändern könnte.",
+   "gegenwart": "Drittklässler erleben Spott, Verstecken von Sachen und Ausschließen vom Spiel. Viele waren schon Zuschauende und wussten nicht, was sie tun sollten. Die Grenze zwischen Spaß und Verletzung ist in diesem Alter ständig Gegenstand von Streit.",
+   "zukunft": "In höheren Klassen und in digitalen Gruppen werden Zuschauende noch einflussreicher. Wer früh geübt hat, Gedanken der Beteiligten zu benennen und einen kleinen Schritt zu wählen, kann Zivilcourage aufbauen und weiß, dass Hilfe holen dazugehört.",
+   "struktur": "Die Person, die anfängt, die Lachenden, die Wegschauenden und die betroffene Person stehen in einem Geflecht: Lachen ermutigt, Wegschauen lässt geschehen, Eingreifen verschiebt die Kräfte. Entscheidend sind Wiederholung und Richtung gegen dieselbe Person, nicht die einzelne Handlung.",
+   "zugang": "Der leere Stuhl mit dem Turnbeutel macht die Abwesenheit spürbar. Im Standbild erleben die Kinder Abstand und Blickrichtung am eigenen Körper und sehen, dass Wegschauen eine Haltung ist. Die Gedankenfrage bringt zur Sprache, was sonst unsichtbar bleibt.",
+   "bildung": "Die Kinder erfahren, dass Gemeinschaft von dem gemacht wird, was jede und jeder tut oder lässt. Sie erleben sich als Menschen mit Einfluss, auch wenn sie nicht angefangen haben, und als solche, die sich Hilfe holen dürfen, wenn ein Schritt allein zu schwer ist.",
+   "reduktion": "Gezeigt wird ein erfundener Fall mit fünf Rollen und wenigen Handlungen. Ursachen bei dem, der anfängt, Gruppendynamik über Monate, Cybermobbing und Rechtsfragen bleiben weg. „Immer wieder gegen dieselbe Person“ vereinfacht die Definition, ist aber für Kinder die entscheidende Unterscheidung vom Streit.",
+   "lernaufgabe": "„Verändert genau eine Figur, sodass es für Jonas anders wird. Zeigt, was sie tut und sagt, und prüft, wie schwer das für sie ist.“ Die Aufgabe hat mehrere Lösungen, verlangt Begründung und führt vom Verstehen der Lage zum eigenen Handeln.",
+   "methodik": "Die Fallkarten klären vor dem Spielen den Begriff, damit im Bild nicht jeder Streit als Mobbing gilt. Das Standbild hält eine Szene an, sodass man sie in Ruhe lesen kann; ein Rollenspiel mit Dialog würde die Kinder ins Nachspielen der Gemeinheit ziehen. Die betroffene Person wird bewusst nicht gespielt. Die eigene Karte bleibt privat.",
+   "diff": "Alle sortieren, stellen dar und finden einen Schritt. Basis hat Merk-, Rollen- und Hilfekarten und Satzanfänge. Erweitert bearbeitet den Grenzfall, führt Regie und begründet, warum ein Schritt verschieden schwer ist. Die Lehrkraft teilt nach dem Sortieren zu: Wer die Merkmale selbst nennt, übernimmt die Regie.",
+   "schwierig": "Gelächter beim Darstellen der Lachenden: kurz stoppen und fragen, wie es für den Stuhl wäre. Vorschläge mit Gewalt: die Regel nennen und fragen, was danach passiert. Ein Kind sagt, das mache man bei uns auch: nicht vor der Klasse vertiefen, sondern zusagen, dass danach darüber gesprochen wird, und es wirklich tun.",
+   "momente": "Beim Sortieren: Nennt das Kind ein Merkmal oder nur „gemein“? Im Standbild: Stellt es Blick und Abstand passend ein? Bei den Gedanken: Kann es Gründe für das Wegschauen nennen, ohne sie gutzuheißen? Beim veränderten Bild zeigt sich, ob der Schritt für die Figur machbar ist."
+  },
+  "ziele": [
+   "Der Schüler kann an der Geschichte und an den Fallkarten mit mindestens einem Merkmal begründen, warum eine Situation Mobbing ist oder ein einzelner Streit.",
+   "Der Schüler kann im Standbild mit Haltung, Blick und Abstand die Beteiligten einer Situation darstellen.",
+   "Der Schüler kann am stehenden Bild aus der Rolle heraus Gedanken einer beteiligten Figur in Ich-Sätzen formulieren.",
+   "Der Schüler kann für eine Figur realistisch und ohne Gewalt einen Schritt, der die Lage verändert, entwickeln.",
+   "Der Schüler kann auf der eigenen Karte ehrlich einen machbaren Schritt und eine Vertrauensperson festhalten."
+  ]
+ },
+ "blaetter": []
+}

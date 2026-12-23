@@ -1,0 +1,643 @@
+{
+ "thema": "deutsch/maerchen",
+ "titel": "Wortbruch und trotzdem ein Prinz? Ist der Froschkönig gerecht?",
+ "kurz": "Die Kinder streiten begründet über das Ende des Froschkönigs und schreiben eine Richtigstellung aus der Sicht einer Figur.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "quellenThemen": [
+  "deutsch/literarisches-lernen",
+  "deutsch/literarisches-gespraech"
+ ],
+ "plan": {
+  "grobziel": "Zu einem Märchen begründet Stellung nehmen und dabei auf Textstellen Bezug nehmen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "sozial"
+   ],
+   "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+   "quelle": {
+    "id": "th26-d-mediennutzen",
+    "t": "eigene Gedanken und Meinungen zu Texten und Medien entwickeln und äußern"
+   }
+  },
+  "grobziel2": "Einen Text aus der Sicht einer Figur in einer passenden Absicht schreiben",
+  "grobMeta2": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Schreiben",
+   "quelle": {
+    "id": "th26-d-10",
+    "t": "unter Berücksichtigung der Textabsicht formulieren"
+   }
+  },
+  "kinderziel": "Heute prüfe ich, ob es im Froschkönig gerecht zugeht, und lasse eine Figur antworten.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach dem Vorlesen bis zum Wurf",
+     "mass": "in einem eigenen Satz",
+     "inhalt": "ein erstes Urteil über die Königstochter",
+     "op": "formulieren"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "II",
+    "kb": "Zuhören",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Sie hat … verdient, weil …“",
+     "erw": "mit einer Begründung, die eine Stelle nennt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "im Gespräch im Stuhlkreis",
+     "mass": "mit Bezug auf eine Textstelle",
+     "inhalt": "ein Urteil über Versprechen und Gerechtigkeit",
+     "op": "begründen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "III",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "mit den Satzanfängen an der Tafel und den Stellenkarten",
+     "erw": "mit einem Gegenbeispiel aus einem anderen Märchen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Richtigstellung",
+     "mass": "aus der Sicht einer Figur und mit einer Stelle belegt",
+     "inhalt": "das Geschehen",
+     "op": "umdeuten"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "III",
+    "kb": "Schreiben",
+    "diff": {
+     "an": true,
+     "basis": "mit Satzanfängen und einer vorgegebenen Stelle",
+     "erw": "mit einem Einwand einer anderen Figur und der Antwort darauf"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Zuhören der vorgelesenen Texte",
+     "mass": "begründet",
+     "inhalt": "das, was aus dem Märchen stammt und was neu erfunden ist,",
+     "op": "unterscheiden"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+    "diff": {
+     "an": true,
+     "basis": "mit den Stellenkarten zum Hochheben",
+     "erw": "mit dem Hinweis, ob das Neue zur Figur passt"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Versprochen ist versprochen?",
+    "min": 8,
+    "soz": [
+     "kl",
+     "ea"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Brainstorming",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Schreibt an die Tafel: „Versprochen ist versprochen.“\nFragt: „Stimmt das immer? Ihr müsst nichts Eigenes erzählen. Denkt euch Fälle aus.“\nGibt das Beispiel: Ein Kind verspricht im Schreck, sein Fahrrad zu verschenken.\nSammelt Fälle für „ja“ und „nein“ in zwei Spalten und lässt sie stehen.\nNennt das Ziel: „Heute prüfen wir an einem Märchen, ob es darin gerecht zugeht.“",
+    "kinder": "Sagen zum Beispiel: „Wenn man es nicht kann, nicht.“ „Sonst glaubt einem keiner mehr.“\nErfinden Fälle und ordnen sie den Spalten zu.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel mit zwei Spalten"
+     }
+    ],
+    "kommentar": "Die Kinder halten ihre Maßstäbe fest, bevor die Geschichte kommt. Später können sie prüfen, ob sie dabei bleiben.",
+    "kommentarAp": "Ausgedachte Fälle schützen Privates. So kann jeder mitreden, ohne von sich zu erzählen."
+   },
+   {
+    "phase": "Vorlesen bis zum Wurf",
+    "min": 15,
+    "soz": [
+     "kl",
+     "ea"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vorlesen",
+     "Schreiben"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Liest den ersten Teil des Froschkönigs vor und macht am Wurf an die Wand Halt.\nFragt nicht sofort, sondern gibt jedem einen Zettel: „Was hat die Königstochter jetzt verdient? Schreibe einen Satz.“\nSammelt die Zettel ungelesen in eine Schachtel.\nLiest den Schluss vor und wartet eine halbe Minute.",
+    "kinder": "Hören zu.\nSchreiben allein einen Satz, zum Beispiel: „Sie muss bestraft werden, weil sie ihr Wort gebrochen hat.“\nHören den Schluss und reagieren: „Sie wird belohnt!“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Froschkönig, Teil 1 und 2"
+     },
+     {
+      "typ": "frei",
+      "name": "24 Zettel, 1 Schachtel"
+     }
+    ],
+    "kommentar": "Das Urteil wird vor dem Ende festgehalten. Der Schluss widerspricht der Erwartung vieler Kinder und macht die Gerechtigkeitsfrage von selbst dringlich.",
+    "kommentarAp": "Stilles Schreiben gibt auch den Zurückhaltenden eine Stimme, bevor die Lauten reden."
+   },
+   {
+    "phase": "Gespräch im Stuhlkreis",
+    "min": 20,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Philosophisches Gespräch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Erklärt den Redestein: „Wer ihn hat, spricht. Wer ihn möchte, hebt die offene Hand.“\nErste Runde: Jeder kann eine Stelle nennen, die ihn ärgert oder wundert. Bringt selbst eine eigene Frage ein.\nStellt nacheinander drei Fragen: „Muss man ein Versprechen halten, das man aus Not gegeben hat?“, „Warum wird sie belohnt?“, „War der Frosch fair?“\nSpiegelt und verbindet Beiträge: „Du sagst …, Mara hatte gesagt …“\nFragt nach Stellen und erinnert an Frau Holle: „Dort wird Faulheit bestraft. Ist es hier anders?“\nBeendet mit einer kurzen Schlussrunde.",
+    "kinder": "Legen die Stellenkarten vor sich und zeigen auf die Nummer.\nSagen: „Sie war erschrocken, das Versprechen war nicht richtig.“ „Ohne Versprechen hätte er nicht geholfen.“\nWidersprechen sich und bleiben bei den Argumenten.\nNennen in der Schlussrunde in einem Satz ihre Meinung oder eine offene Frage.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Redestein"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Stellenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Satzanfänge an der Tafel"
+     }
+    ],
+    "kommentar": "Die Stellenkarten halten das Gespräch am Text. Die Fragen haben keine richtige Antwort, darum lohnt es sich, Gründe zu prüfen statt Recht zu bekommen.",
+    "kommentarAp": "Der Kreis macht alle sichtbar. Die offene Frage am Ende gilt als Ergebnis und nimmt Druck.",
+    "auftrag": [
+     "20 Minuten",
+     "Besprecht, ob es im Märchen gerecht zugeht.",
+     "Alle im Stuhlkreis, Redestein",
+     "Stellenkarten, Satzanfänge",
+     "Fertig nach der Schlussrunde.",
+     "Jeder sagt einen Satz oder eine offene Frage",
+     "Gespräch „Versprochen ist versprochen?“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Hält eine Stellenkarte und nutzt den Satzanfang „Ich finde das ungerecht, weil …“."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Bringt ein Gegenbeispiel aus einem anderen Märchen oder erklärt, warum Märchen auch Wünsche erzählen dürfen, die nicht gerecht sind."
+     }
+    ]
+   },
+   {
+    "phase": "Vier Ecken: Wer war unfair?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "im Schulhaus",
+    "methoden": [
+     "Vier Ecken"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Hängt in jede Ecke ein Schild: Frosch, Königstochter, König, keiner.\nSagt: „Geht in die Ecke, die ihr jetzt wählt. Wer umzieht, sagt, welches Argument ihn überzeugt hat.“\nLässt nach zwei Runden fragen: „Wer ist gewechselt?“",
+    "kinder": "Stehen auf und wählen eine Ecke.\nNennen in der Ecke einen Grund.\nWechseln, wenn ein Argument sie überzeugt, und sagen, welches.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Eckenschilder"
+     }
+    ],
+    "kommentar": "Die Bewegung macht Meinungen sichtbar und erlaubt, sie zu ändern. Wechseln zählt als Stärke.",
+    "kommentarAp": "Kurze Pause vom Sitzen. Jeder zeigt eine Position, ohne vor allen reden zu müssen."
+   },
+   {
+    "phase": "So war es wirklich: Richtigstellung",
+    "min": 22,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Teilt das Blatt aus: „Figuren dürfen sich wehren. Schreibt ihre Richtigstellung.“\nZeigt an der Tafel den Anfang: „So war es wirklich: Ich, der Frosch, …“\nGeht herum und fragt: „Wo steht das im Märchen?“, „Was würde die Königstochter dazu sagen?“\nHilft Kindern, die nicht anfangen, mit der Stellenkarte.",
+    "kinder": "Wählen eine Figur und kreisen sie ein.\nSchreiben aus Ich-Sicht, nennen eine Stelle und urteilen am Ende.\nPrüfen am Ende: Ich-Sicht, Stelle, „weil“.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Meine Richtigstellung"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Satzanfänge an der Tafel"
+     }
+    ],
+    "kommentar": "Aus dem Gespräch wird ein eigener Text mit Position. Die Stelle zwingt dazu, die neue Sicht aus dem Märchen heraus zu begründen.",
+    "kommentarAp": "Jedes Kind wählt die Figur, die ihm liegt. Die Lehrkraft bestärkt auch ungewöhnliche Sichtweisen.",
+    "auftrag": [
+     "22 Minuten",
+     "Schreibe die Richtigstellung einer Figur.",
+     "Allein",
+     "Satzanfänge, Stellen auf dem Blatt",
+     "Fertig, wenn eine Stelle und dein Urteil drinstehen.",
+     "Prüfen: Ich-Sicht, Stelle, „weil“",
+     "Blatt „Meine Richtigstellung“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Nutzt die Satzanfänge und die Stelle 2 oder 3 vom Blatt."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibt zusätzlich den Einwand einer anderen Figur und antwortet darauf."
+     }
+    ]
+   },
+   {
+    "phase": "Autorenlesung mit Prüfblick",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Bittet drei Kinder mit verschiedenen Figuren vorzulesen.\nVerteilt die Stellenkarten: „Hört ihr eine Stelle aus dem Märchen, haltet sie hoch.“\nFragt nach jedem Text: „Was war aus dem Märchen, was ist neu? Passt das Neue zur Figur?“",
+    "kinder": "Lesen vor oder lassen vorlesen.\nHeben die Karten bei bekannten Stellen.\nSagen: „Dass der Frosch Angst hatte, ist neu, aber es passt.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Stellenkarten"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Richtigstellungen"
+     }
+    ],
+    "kommentar": "Die Zuhörer lernen, zwischen dem Text und der Erfindung zu unterscheiden, ohne die Erfindung abzuwerten.",
+    "kommentarAp": "Vorlesen ist freiwillig. Wer nicht möchte, gibt den Text der Lehrkraft."
+   },
+   {
+    "phase": "Reflexion: Und wenn du die Zettel liest?",
+    "min": 8,
+    "soz": [
+     "kl",
+     "ea"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Exit-Ticket"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Gibt jedem seinen Zettel vom Anfang zurück: „Lies ihn. Würdest du ihn noch so schreiben?“\nBittet darum, auf die Rückseite zu schreiben: „Ja, weil …“ oder „Nein, jetzt denke ich …“\nFragt: „Muss ein Märchen gerecht sein?“",
+    "kinder": "Lesen ihren ersten Satz und vergleichen.\nSchreiben eine kurze Ergänzung.\nSagen: „Ein Märchen darf auch wünschen lassen, was nicht fair ist.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "die 24 Zettel"
+     }
+    ],
+    "kommentar": "Der Vergleich mit dem eigenen ersten Urteil macht sichtbar, ob und warum sich die Meinung geändert hat.",
+    "kommentarAp": "Niemand muss seine Änderung vorlesen. Das Behalten der Meinung ist genauso gut wie das Ändern."
+   }
+  ],
+  "material": "24 Zettel, 1 Schachtel, 1 Redestein, Tafel, Schreibzeug\nFür die Reserve: nichts Zusätzliches",
+  "notizen": "Plan B\n– Gespräch läuft nicht an: erst zu zweit zwei Minuten austauschen, dann Kreis.\n– Zeit knapp: Vier Ecken streichen, Position mit Handzeichen.\nErwartete Ergebnisse\n– Pro Versprechen: Ohne Zusage keine Hilfe. Contra: Aus Not und ohne Ernst gegeben.\n– Zur Belohnung: Der Wurf befreit den Prinzen, das Märchen rechnet nicht wie ein Richter.\n– Heinrich kann über Treue sprechen.\nSicherheit und Organisation\n– Der Wurf ist im Spiel nie nachzumachen.\n– Kein Kind muss eigene gebrochene Versprechen erzählen.",
+  "sachanalyse": "Märchen und Gerechtigkeit\n– Ob es im Märchen immer gerecht zugeht, sollte man erst in Klasse 4 fragen, Parodien wie Nöstlingers Richtigstellung werfen die Frage auf [[richter05 122–123]]\n– Märchen erzählen von Grundsituationen, Wünschen und Ängsten und vom Vertrauen in die eigene Kraft [[richter05 115–116]]\n– Was ein Originalmärchen ausmacht, zeigt nur der ungekürzte Text, nicht der Trickfilm [[richter05 115–116]]\n– Märchen sind ausgedachte Erzählungen mit Zauberdingen und Wundern [[khm 62]]\nUrteilen im Literaturgespräch\n– Literatur gilt heute nicht mehr als Werteerziehung mit Vorbildern, sondern als Anlass, über sich und andere nachzudenken [[zabka24 3–4]]\n– Beim Lesen wechseln Identifikation mit einer Figur und Abgrenzung von ihr [[spin06ll 9–10]]\n– Erörtern heißt, mehrere Deutungen zu prüfen, ohne die Mehrdeutigkeit aufzulösen [[spin06ll 13]]\n– Ein Literaturgespräch sucht gemeinsam nach Sinnmöglichkeiten statt nach einer geschlossenen Deutung [[steinb10 9]]",
+  "lernvoraussetzungen": "Die Kinder können einer längeren Erzählung folgen, einen Sitzkreis mit Gesprächsregeln halten und einen zusammenhängenden Text in der Ich-Form schreiben.",
+  "lv": {
+   "vw": [
+    {
+     "t": "eine Meinung mit „weil“ begründen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "andere ausreden lassen und anknüpfen",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "in der Ich-Form erzählen",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Im Märchen bekommt jeder, was er verdient, also muss die Königstochter gut gewesen sein."
+    },
+    {
+     "t": "Wer anders urteilt als die Mehrheit, hat unrecht."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Satzanfänge und Stellenkarten für Kinder, die schwer ins Sprechen kommen",
+     "art": "diff"
+    },
+    {
+     "t": "Einwand einer zweiten Figur für starke Schreiber",
+     "art": "diff"
+    },
+    {
+     "t": "„verwünschen“, „Geselle“ und „hernach“ beim Vorlesen erklären",
+     "art": "sprache"
+    },
+    {
+     "t": "Redestein und Regeln vor dem Gespräch klären",
+     "art": "methode"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Text zweimal laut lesen üben und die Stoppstelle markieren",
+    "tage": 1
+   },
+   {
+    "t": "Blätter, Stellenkarten, Eckenschilder und Satzanfänge drucken",
+    "tage": 1
+   },
+   {
+    "t": "Stuhlkreis im Raum oder Gruppenraum einplanen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Froschkönig, Teil 1 und 2",
+    "art": "text",
+    "text": "Teil 1 (bis zum Wurf)\nEs war einmal ein König, dessen jüngste Tochter gern mit einer goldenen Kugel spielte. Eines Tages fiel die Kugel in einen tiefen Brunnen, und sie weinte. Da streckte ein Frosch den Kopf aus dem Wasser und fragte, was er bekomme, wenn er die Kugel heraufhole. Sie bot ihm Kleider, Perlen und Edelsteine an. Er wollte nichts davon. Er wollte ihr Spielkamerad sein, neben ihr am Tisch sitzen, von ihrem goldenen Teller essen, aus ihrem Becher trinken und in ihrem Bett schlafen. Sie versprach alles und dachte bei sich: Er sitzt ja im Wasser und quakt und kann keines Menschen Freund sein. Der Frosch holte die Kugel, und die Königstochter lief damit davon.\nAm nächsten Tag klopfte es. Vor der Tür saß der Frosch. Die Königstochter schlug die Tür zu. Als der König hörte, was geschehen war, sagte er: „Was du versprochen hast, das musst du auch halten.“ Der Frosch aß mit von ihrem Teller, und ihr blieb jeder Bissen im Hals stecken. Dann wollte er in ihr Bett. Sie weinte, denn sie ekelte sich. Der König wurde zornig: „Wer dir geholfen hat, als du in der Not warst, den sollst du hernach nicht verachten.“ Da packte sie den Frosch mit zwei Fingern, trug ihn hinauf und setzte ihn in eine Ecke. Er aber kroch heran und sagte, er sei müde und wolle so gut schlafen wie sie, sonst sage er es ihrem Vater. Da wurde sie bitterböse, hob ihn auf und warf ihn mit aller Kraft an die Wand.\n\nTeil 2 (nach dem Zettelschreiben)\nAls er herabfiel, war er kein Frosch mehr, sondern ein Königssohn mit schönen, freundlichen Augen. Eine böse Hexe hatte ihn verwünscht, erzählte er, und nur die Königstochter habe ihn aus dem Brunnen erlösen können. Er wurde nach dem Willen ihres Vaters ihr lieber Geselle und Gemahl. Am nächsten Morgen kam ein Wagen, um die beiden in sein Reich zu holen. Hinten stand sein treuer Diener, der eiserne Heinrich. Der hatte sich vor Kummer über die Verwünschung drei eiserne Bänder um sein Herz legen lassen. Unterwegs krachte es, und der Königssohn rief: „Heinrich, der Wagen bricht!“ Heinrich antwortete, es sei nicht der Wagen, sondern ein Band von seinem Herzen. So sprangen alle drei Bänder, weil sein Herr erlöst und glücklich war."
+   },
+   {
+    "id": "k2",
+    "name": "Eckenschilder",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Der Frosch war unfair.",
+      "r": "",
+      "bild": "zeichen:fragen"
+     },
+     {
+      "v": "Die Königstochter war unfair.",
+      "r": "",
+      "bild": "zeichen:fragen"
+     },
+     {
+      "v": "Der König war unfair.",
+      "r": "",
+      "bild": "zeichen:fragen"
+     },
+     {
+      "v": "Keiner war unfair.",
+      "r": "",
+      "bild": "zeichen:fragen"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Stellenkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "1: „Er kann keines Menschen Freund sein“, denkt sie und verspricht alles.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "2: König: „Was du versprochen hast, das musst du auch halten.“",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "3: König: „Wer dir geholfen hat, als du in der Not warst, den sollst du hernach nicht verachten.“",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "4: Der Frosch droht, es dem Vater zu sagen.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "5: Sie wirft ihn an die Wand, er wird ein Königssohn.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Satzanfänge an der Tafel",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Ich finde das gerecht, weil …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ich finde das ungerecht, weil …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Im Märchen steht, dass …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ich sehe das anders als …, weil …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ich frage mich noch, ob …",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Ein neuer Schluss?",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "Fragt: „Erfindet einen Schluss, in dem es gerechter zugeht. Was ginge dabei verloren?“ Lässt zwei Paare berichten.",
+   "kinder": "Entwerfen zu zweit mündlich einen Schluss, zum Beispiel: Sie hält ihr Versprechen und der Zauber bricht.\nSagen, was am alten Schluss spannender war.",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k3",
+     "name": "Stellenkarten"
+    }
+   ],
+   "kommentar": "Der Vergleich zeigt, dass Gerechtigkeit und Spannung nicht dasselbe sind. Lohnt sich, wenn die Texte früh fertig sind. Ohne die Reserve bleibt das Stundenziel erreicht."
+  },
+  "dida": {
+   "exemplar": "Am Froschkönig zeigt sich, dass Erzählungen nicht immer so urteilen wie wir. Die Fähigkeit, eine Geschichte nach Gerechtigkeit zu befragen, Gründe zu nennen und eine andere Sicht einzunehmen, trägt auch zu Fabeln, Sagen und Kinderbüchern.",
+   "gegenwart": "Viertklässler streiten auf dem Schulhof darüber, was fair ist und was man halten muss. Hier können sie diesen Streit führen, ohne dass es um eine Person in der Klasse geht. Die Geschichte liefert die Fälle.",
+   "zukunft": "Belegen, Perspektive wechseln und ein Urteil begründen sind Grundformen, die beim Argumentieren in den weiterführenden Schulen wiederkehren. Auch Parodien und Gegenfassungen werden so verständlich.",
+   "struktur": "Die Handlung reiht Versprechen, Verweigerung, Zwang und Wurf aneinander, am Ende steht Erlösung. Die Frage nach Gerechtigkeit hängt davon ab, wessen Sicht man nimmt und ob man die Not und den Befehl des Königs berücksichtigt. Der Schluss belohnt nicht nach Verdienst.",
+   "zugang": "Das Anhalten vor der Wand erzeugt eine Erwartung, die der Schluss enttäuscht. Aus dieser Irritation entstehen die Fragen. Die vier Ecken machen die Positionen im Raum sichtbar, die Richtigstellung erlaubt, sie in der Rolle zu erproben.",
+   "reduktion": "Ausgewählt sind Versprechen und Belohnung. Herkunft, Symbol des Brunnens und die Rolle des eisernen Heinrich im Ganzen treten zurück. Gerechtigkeit wird nicht definiert, sondern an Fällen geprüft. Die Nacherzählung kürzt den Grimm-Text, die zwei Königssätze bleiben wörtlich nah.",
+   "methodik": "Erst das stille Urteil, dann der Schluss, dann das Gespräch. So bleibt der erste Gedanke nicht von den Lauten überdeckt. Das Gespräch geht dem Schreiben voraus, weil Gründe und Gegengründe den Stoff für die Richtigstellung liefern. Die Reflexion holt den ersten Zettel zurück.",
+   "diff": "Alle urteilen, sprechen oder zeigen und schreiben. Basis hat Stellenkarten, Satzanfänge und eine vorgegebene Stelle. Erweitert bringt Gegenbeispiele, schreibt einen Einwand und antwortet. Entschieden wird im Gespräch: Wer sich noch nicht geäußert hat, bekommt eine Stellenkarte und darf sie vorlesen.",
+   "schwierig": "Das Gespräch wird zur Abstimmung „richtig oder falsch“: auf eine Stelle zeigen und fragen, warum. Ein Kind erzählt von sich: freundlich danken und zum Märchen zurückführen. Die Richtigstellung wiederholt nur die Handlung: fragen, was die Figur gedacht hat und was sie ärgert."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können nach dem Vorlesen bis zum Wurf in einem eigenen Satz ein erstes Urteil über die Königstochter formulieren.",
+   "Die Schülerinnen und Schüler können im Gespräch im Stuhlkreis mit Bezug auf eine Textstelle ein Urteil über Versprechen und Gerechtigkeit begründen.",
+   "Die Schülerinnen und Schüler können in der Richtigstellung aus der Sicht einer Figur und mit einer Stelle belegt das Geschehen umdeuten.",
+   "Die Schülerinnen und Schüler können beim Zuhören der vorgelesenen Texte begründet das, was aus dem Märchen stammt und was neu erfunden ist, unterscheiden."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Meine Richtigstellung",
+   "s": {
+    "titel": "Meine Richtigstellung",
+    "klasse": "4",
+    "lin": "4",
+    "groesse": 13
+   },
+   "bs": [
+    {
+     "typ": "kasten",
+     "titel": "Stellen aus dem Märchen (nacherzählt)",
+     "text": "1  „Sie versprach alles und dachte: Er kann keines Menschen Freund sein.“\n2  Der König: „Was du versprochen hast, das musst du auch halten.“\n3  Der König: „Wer dir geholfen hat, als du in der Not warst, den sollst du hernach nicht verachten.“\n4  Der Frosch: Er sage es ihrem Vater, wenn sie ihn nicht schlafen lässt.\n5  Sie warf ihn mit aller Kraft an die Wand, und er war ein Königssohn.",
+     "stil": "rahmen"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Du bist der Frosch, die Königstochter, der König oder der eiserne Heinrich. Kreise deine Figur ein.",
+     "z": 0
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Frosch",
+       "Königstochter",
+       "König",
+       "Eiserner Heinrich"
+      ]
+     ],
+     "zl": 1,
+     "sp": 4,
+     "kopf": false,
+     "align": "mitte",
+     "zh": 10
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Schreibe „So war es wirklich: …“ aus der Sicht deiner Figur. Nenne mindestens eine Stelle (Nummer) und sage am Ende, was du gerecht oder ungerecht findest. Prüfe dann: Ich-Sicht, Stelle, „weil“.",
+     "z": 8,
+     "lin": "4",
+     "niveau": 1
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Zusatz: Schreibe, was eine andere Figur dagegen sagen würde, und antworte darauf.",
+     "z": 3,
+     "lin": "4",
+     "niveau": 3,
+     "loesung": "Zum Beispiel: Die Königstochter sagt, sie habe aus Not versprochen. Der Frosch antwortet, ohne sein Versprechen hätte er nicht geholfen (Stelle 1)."
+    }
+   ]
+  }
+ ]
+}

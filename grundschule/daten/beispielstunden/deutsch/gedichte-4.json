@@ -1,0 +1,621 @@
+{
+ "thema": "deutsch/gedichte",
+ "titel": "Drei Spatzen im Haselstrauch ziehen in ein Riesenbuch ein",
+ "kurz": "Fünf Gruppen machen aus Morgensterns Gedicht je eine Buchseite und prüfen, ob ihr Bild seine Strophe zeigt, ohne die nächste zu verraten.",
+ "klasse": "2",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Die Strophen eines Gedichts durch eigene Bilder erschließen und dabei genau auf den Text achten",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Lesen",
+   "quelle": {
+    "id": "th10-d-6",
+    "t": "Texte illustrieren,"
+   }
+  },
+  "grobziel2": "Ein kurzes Gedicht gemeinsam auswendig vortragen und dabei mit Bildern präsentieren",
+  "grobMeta2": {
+   "th": [
+    "sozial",
+    "selbst"
+   ],
+   "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+   "quelle": {
+    "id": "th26-d-praesentieren",
+    "t": "einen selbst gewählten, altersgerechten Text nach Vorbereitung auswendig vortragen (z. B. Reim, Gedicht, Dialog)"
+   }
+  },
+  "kinderziel": "Heute machen wir aus einem Gedicht ein großes Buch, bei dem jedes Bild genau seine Strophe zeigt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an den zwei Zeilen der eigenen Strophe",
+     "mass": "vollständig",
+     "inhalt": "das, was auf der Buchseite zu sehen sein muss,",
+     "op": "benennen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "kb": "Lesen",
+    "diff": {
+     "an": true,
+     "basis": "mit den Fragen „Wer? Was tun sie? Wie ist das Wetter?“",
+     "erw": "mit einer Trennung in „muss drauf“ und „darf dazu“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit gerissenem Papier und Stiften",
+     "mass": "passend zum Text",
+     "inhalt": "eine Doppelseite",
+     "op": "gestalten"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+    "diff": {
+     "an": true,
+     "basis": "durch Reißen und Kleben eines Spatzen oder des Schnees",
+     "erw": "mit einer Entscheidung, wie nah man die Spatzen zeigt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Raten vor einem fremden Bild",
+     "mass": "mit einem Hinweis aus dem Bild",
+     "inhalt": "die Wahl der Strophe",
+     "op": "begründen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "kb": "Lesen",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Ich sehe …, also ist es die Strophe …“",
+     "erw": "mit dem Vergleich zu einer Strophe, die es nicht sein kann, und dem Grund"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim gemeinsamen Vorlesen am fertigen Wandbuch",
+     "mass": "deutlich und im Takt",
+     "inhalt": "die Zeilen der eigenen Strophe auswendig",
+     "op": "sprechen"
+    },
+    "th": [
+     "selbst"
+    ],
+    "ab": "I",
+    "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+    "diff": {
+     "an": true,
+     "basis": "mit einer Zeile und dem Zeilenstreifen als Stütze",
+     "erw": "mit beiden Zeilen und Pause vor dem Umblättern"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Das Buch ohne Bilder",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Vorlesen",
+     "Brainstorming"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Liest „Die drei Spatzen“ langsam vor, die Kinder haben die Augen geschlossen. Liest ein zweites Mal.\nFragt: „Was hast du gesehen?“ und sammelt ohne Bewertung.\nLegt fünf leere Bögen in einer Reihe auf den Boden und dazu eine eigene schnelle Zeichnung von drei Vögeln auf einem Zweig.\nFragt: „Zu welcher Strophe passt dieses Bild?“ Wartet, bis die Kinder merken, dass es zu mehreren passt.\nStellt das Ziel: „Wir machen ein Riesenbuch. Jedes Bild soll genau seine Strophe zeigen und die nächste noch nicht verraten.“",
+    "kinder": "Hören mit geschlossenen Augen.\nErzählen: „Schnee“, „drei Vögel“, „sie kuscheln“.\nVergleichen die Zeichnung mit dem Gedicht: „Das kann der Anfang sein oder das Ende.“\nWiederholen mit eigenen Worten, was jedes Bild können muss.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Gedicht zum Vorlesen"
+     },
+     {
+      "typ": "frei",
+      "name": "5 Bögen Tonpapier DIN A2, hellblau"
+     },
+     {
+      "typ": "frei",
+      "name": "1 einfache Zeichnung: drei Vögel auf einem Zweig"
+     }
+    ],
+    "kommentar": "Die mehrdeutige Zeichnung zeigt das Problem, bevor gestaltet wird. So bekommt die genaue Lektüre der eigenen Strophe einen Zweck.",
+    "kommentarAp": "Die geschlossenen Augen schützen die ersten Vorstellungen vor dem Vergleich. Jede Nennung zählt, das lädt zum Mitreden ein."
+   },
+   {
+    "phase": "Unsere Strophe unter der Lupe",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Textarbeit",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Bildet fünf Gruppen und gibt jeder ihren Strophenstreifen und ein A4-Blatt, in der Mitte geknickt: links „muss drauf“, rechts „darf dazu“. Zeigt nur die beiden Wörter und je ein Zeichen.\nMacht an der ersten Zeile vor: „Haselstrauch: muss drauf. Sonne: darf nicht, davon steht nichts da.“\nGeht zu den Gruppen, lässt die Zeilen vorlesen und fragt: „Wo steht das?“\nKlärt bei Bedarf „Gepoch“ als Klopfen und „niemand nicht“ als „wirklich niemand“.",
+    "kinder": "Lesen die zwei Zeilen reihum.\nSammeln und zeichnen links, was zu sehen sein muss, rechts, was sie sich dazudenken.\nZeigen auf das Wort im Streifen, wenn sie gefragt werden, zum Beispiel: „‚Augen zu‘, darum müssen die Augen geschlossen sein.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Strophenstreifen"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 A4-Blatt, gefaltet"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Lösungen: Was muss auf jede Seite"
+     }
+    ],
+    "kommentar": "Die Zweiteilung trennt, was der Text sagt, von dem, was die Fantasie ergänzt. Das ist die Grundlage für das spätere Begründen.",
+    "kommentarAp": "In Gruppen von vier bis fünf kann jedes Kind eine Zeile oder ein Wort beitragen.",
+    "auftrag": [
+     "12 Minuten",
+     "Klärt, was auf eure Seite muss und was dazu darf.",
+     "In der Gruppe",
+     "Strophenstreifen, Fragen: Wer? Was? Wetter?",
+     "Fertig, wenn links mindestens drei Dinge stehen.",
+     "Lehrkraft fragt: Wo steht das?",
+     "Zettel „muss drauf, darf dazu“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Liest eine Zeile vor und malt links die Dinge, die im Text vorkommen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibt die Wörter zu den Bildern und entscheidet bei Streit, ob etwas im Text steht."
+     }
+    ]
+   },
+   {
+    "phase": "So sehen unsere Spatzen aus",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Fragt: „Fünf Gruppen, fünf Seiten: Woran erkennt man Erich, Franz und Hans auf jeder Seite wieder?“\nHält die Körperschablone hoch, reißt einen braunen Körper und zeigt, wie man ihn klebt.\nLässt die Klasse ein Zeichen je Spatz festlegen und hängt die Regelkarten an die Tafel.\nKlärt: „Rechts und links ist immer so, wie wir das Bild sehen.“\nFragt: „Wenn auf Seite drei die Augen zu sind, was gilt dann auf Seite vier?“",
+    "kinder": "Schlagen Zeichen vor, zum Beispiel roter Schal, blaue Feder, gelber Fleck.\nStimmen ab und zeigen auf das Bild an der Tafel.\nÜberlegen: „Die Augen bleiben zu und der Schnee bleibt liegen.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Schablonen: Spatzenkörper aus Karton"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Regeln für alle Seiten"
+     },
+     {
+      "typ": "frei",
+      "name": "braunes Papier, Kleber"
+     }
+    ],
+    "kommentar": "Gemeinsame Regeln machen aus fünf Bildern ein Buch. Dass Schnee und geschlossene Augen bleiben, folgt aus der Reihenfolge der Strophen.",
+    "kommentarAp": "Die Klasse trifft die Entscheidungen selbst. Das macht alle zu Mitautoren des ganzen Buchs, nicht nur einer Seite."
+   },
+   {
+    "phase": "Werkstatt: Wir bauen die Doppelseiten",
+    "min": 30,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Lernwerkstatt",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2,
+     1
+    ],
+    "lehrer": "Verteilt Materialkisten und lässt die Gruppen die fünf Rollen nehmen.\nErinnert: „Die Zeilen kommen erst später unter das Bild.“\nRuft nach 15 Minuten kurz Stopp: „Legt den Zettel neben die Seite: Ist alles von links da?“\nGeht herum und stellt Fragen: „Wie nah stehen eure Spatzen?“, „Sieht man, ob die Augen offen sind?“\nGibt schnellen Gruppen die Aufgabe für Titelseite und Rückseite.",
+    "kinder": "Verteilen die Rollen: Erich, Franz, Hans, Strauch, Himmel und Schnee.\nReißen, kleben und malen. Ein Kind hält den Zettel neben das Bild und hakt ab.\nPrüfen beim Stopp, was fehlt, und ergänzen.\nSchnelle Gruppen gestalten ein Titelbild mit den Wörtern „Die drei Spatzen“ und „Christian Morgenstern“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 Bogen A2, braunes, weißes und farbiges Papier, Kleber, Wachsmalstifte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Regeln für alle Seiten"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die Rollen sorgen dafür, dass an jedem Bild fünf Hände gleichzeitig arbeiten. Der Zwischenstopp fängt fehlende Dinge auf, solange sie noch geklebt werden können.",
+    "kommentarAp": "Praktisches Tun und kleine Gespräche am Tisch. Alle sehen ihren Anteil im Ergebnis.",
+    "auftrag": [
+     "30 Minuten",
+     "Gestaltet eure Doppelseite.",
+     "In der Gruppe, jedes Kind hat eine Rolle",
+     "Regelkarten, Zettel „muss drauf“",
+     "Fertig, wenn alles von links auf der Seite ist.",
+     "Zettel abhaken",
+     "Doppelseite zur Strophe"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Reißt und klebt einen Spatzen oder die Schneeflocken."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Übernimmt Strauch oder Himmel, hakt den Zettel ab und entscheidet mit der Gruppe, wie nah die Spatzen zu sehen sind."
+     }
+    ]
+   },
+   {
+    "phase": "Ratemuseum: Welche Strophe ist das?",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Galeriegang",
+     "Lernspiel"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Legt die fünf Seiten ohne Zeilen und in gemischter Reihenfolge auf die Tische, jede mit einem Symbol (Kreis, Stern, Dreieck, Haus, Wolke).\nErklärt: „Jede Gruppe besucht zwei fremde Seiten, je fünf Minuten. Sagt: Ich sehe …, also Strophe …. Legt den passenden Streifen verdeckt daneben.“\nGibt jeder Gruppe einen Satz Strophenstreifen.\nRuft zum Schluss die Urhebergruppen an ihre Seiten: „Dreht die Streifen um.“",
+    "kinder": "Gehen zu zwei Bildern, sammeln Hinweise und einigen sich, zum Beispiel: „Die Augen sind zu und es schneit noch nicht dicht. Das ist Strophe drei.“\nLegen den Streifen verdeckt daneben.\nDecken an der eigenen Seite auf und lesen, was die Gäste geraten haben.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Strophenstreifen"
+     },
+     {
+      "typ": "frei",
+      "name": "5 Symbolzettel"
+     }
+    ],
+    "kommentar": "Das Raten ist die ehrliche Prüfung: Nur was im Bild steht, kann die fremde Gruppe sehen. Ohne Zeilen zählt allein das Bild.",
+    "kommentarAp": "Die Rückmeldung kommt von anderen Kindern und ist an ein Spiel gebunden. So fällt Kritik leichter.",
+    "auftrag": [
+     "12 Minuten",
+     "Ratet bei zwei fremden Bildern die Strophe.",
+     "In der Gruppe, zwei Stationen",
+     "Satzanfang „Ich sehe …, also …“",
+     "Fertig, wenn zwei Streifen verdeckt liegen.",
+     "Urhebergruppe deckt auf",
+     "Ratemuseum"
+    ]
+   },
+   {
+    "phase": "Nachbessern und Zeilen ankleben",
+    "min": 10,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Fragt: „Wurde eure Strophe erraten? Wenn nicht: Welches Ding im Bild hat gefehlt oder war zu viel?“\nGibt den Gruppen fünf Minuten zum Ändern.\nVerteilt die Strophenstreifen zum Aufkleben unter das Bild.\nÜbt mit jeder Gruppe kurz: „Wer spricht welche Zeile?“",
+    "kinder": "Vergleichen die Tipps der Gäste mit dem Zettel.\nÄndern zum Beispiel: Augen zukleben, Schnee ergänzen, Schnee von Seite eins abdecken.\nKleben die Zeilen auf und verabreden, wer spricht.\nRäumen Papierreste weg.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Restpapier, Kleber"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Strophenstreifen"
+     }
+    ],
+    "kommentar": "Geändert wird gezielt an dem, was die Rateprobe gezeigt hat. Erst danach kommt der Text dazu, weil er vorher das Raten erübrigt hätte.",
+    "kommentarAp": "Auch eine falsch geratene Seite ist kein Misserfolg, sondern zeigt, woran noch gearbeitet wird.",
+    "auftrag": [
+     "10 Minuten",
+     "Bessert nach und klebt die Zeilen auf.",
+     "In der Gruppe",
+     "Tipps der Gäste, Zettel",
+     "Fertig, wenn Zeilen kleben und Sprecher verteilt sind.",
+     "Kurze Sprechprobe mit der Lehrkraft",
+     "Überarbeitete Doppelseite"
+    ]
+   },
+   {
+    "phase": "Reflexion: Wir blättern unser Buch",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     4,
+     3
+    ],
+    "lehrer": "Hängt die Seiten in der Reihenfolge des Gedichts auf und verdeckt jede mit einem Tuch oder Packpapier.\nDeckt Seite für Seite auf, während die Gruppe ihre Zeilen spricht.\nFragt: „Auf welcher Seite habt ihr gestaunt? Was hat ein Bild noch nicht verraten?“\nFragt: „Was hast du in deinem Kopf anders gesehen als auf der Wand?“",
+    "kinder": "Sprechen ihre Zeilen auswendig oder mit Streifen.\nAntworten: „Auf der ersten Seite schneit es noch nicht, darum war ich gespannt.“\nSagen zum Beispiel: „Ich hatte mir größere Spatzen vorgestellt. Beides geht.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "5 Tücher oder Bögen Packpapier, Klebeband"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Gedicht zum Vorlesen"
+     }
+    ],
+    "kommentar": "Das Aufdecken im Sprechen lässt die Kinder erleben, wie Bild und Zeile zusammen erzählen. Die letzte Frage hält offen, dass andere Vorstellungen auch gelten.",
+    "kommentarAp": "Der gemeinsame Vortrag ist der Höhepunkt. Jede Gruppe steht einmal im Mittelpunkt, ohne dass jemand allein sprechen muss."
+   }
+  ],
+  "material": "5 Bögen Tonpapier DIN A2 (hellblau) und 2 Ersatzbögen, braunes, schwarzes, weißes und buntes Papier, 5 Klebestifte, 5 Kisten Wachsmalstifte\n5 Spatzenschablonen aus Karton (etwa 12 cm hoch), 5 A4-Blätter, 5 Symbolzettel, 5 Tücher oder Packpapier, Klebeband, 1 Zeichnung: drei Vögel auf einem Zweig\nFür die Reserve: 12 A5-Blätter",
+  "notizen": "Plan B\n– Weniger Zeit: Titelseite weglassen, Ratemuseum mit nur einer Station.\n– Kein A2: je Seite zwei A3-Bögen aneinanderkleben.\nErwartete Ergebnisse\n– Strophe 1: kein Schnee, Augen offen. Strophe 2: Namen erkennbar, Augen noch offen. Ab Strophe 3: Schnee und Augen zu. Strophe 4: Hans in der Mitte, alle dicht. Strophe 5: Zeichen für klopfende Herzen.\nOrganisation\n– Zeilen erst nach dem Ratemuseum aufkleben.\nSicherheit\n– Reißen statt Schneiden. Nasse Kleberkappen sofort schließen.",
+  "sachanalyse": "Gedicht und Bild\n– In einem Bilderbuch zu einem einzigen Gedicht wird das Bild zur Deutung des Textes [[zoehrer21 20–21]]\n– Bilder können offene Stellen eindeutig machen oder die Pointe vorwegnehmen [[zoehrer21 20–21]]\n– Wie die Verse auf die Seiten verteilt werden, wirkt mit, und das Umblättern kann das Tempo bremsen [[zoehrer21 21]]\n– Im Zusammenspiel von Bild und Text soll die Offenheit des Gedichts erhalten bleiben [[zoehrer21 21–22]]\nBau des Gedichts\n– Ein Gedicht ist meist in Verse und Strophen gegliedert und arbeitet mit sprachlichen Bildern [[lhged]]\n– Ein Vers ist eine Zeile, eine Strophe ein Abschnitt aus mehreren Versen [[dudlyr]]\nKinder und Lyrik\n– Zu einem Gedicht kann man pro Zeile ein Lieblingswort einkreisen und ein Bild darum malen [[karst21 28–29]]\n– An Gedichten erleben Kinder, dass ein Text verschieden gelesen werden kann [[ajum21 4]]\n– Gedichte sollen gelesen, gehört und erlebt werden und nicht nur Schreibmuster sein [[ajum21 5]]",
+  "lernvoraussetzungen": "Die Kinder können zwei kurze Zeilen mit Hilfe lesen, Papier reißen und kleben und in einer kleinen Gruppe eine Aufgabe übernehmen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "kurze Sätze sinnverstehend lesen",
+     "kb": "sach",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "Rollen in der Gruppe einhalten",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "Papier reißen und aufkleben",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Manche Kinder malen alles, was sie vom ganzen Gedicht im Kopf haben, auf die erste Seite."
+    },
+    {
+     "t": "Manche meinen, ein schönes Bild sei automatisch auch ein passendes Bild."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Fragen „Wer? Was? Wetter?“ als Karten für unsichere Leser",
+     "art": "diff"
+    },
+    {
+     "t": "Schreiben der Wörter und Titelseite für schnelle Gruppen",
+     "art": "diff"
+    },
+    {
+     "t": "Gepoch, Haselstrauch und „niemand nicht“ mit Gesten und Bildern erklären",
+     "art": "sprache"
+    },
+    {
+     "t": "Materialkisten vorher packen",
+     "art": "material"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Spatzenschablonen ausschneiden und die einfache Vogelzeichnung anfertigen",
+    "tage": 2
+   },
+   {
+    "t": "Materialkisten für fünf Gruppen packen, braunes Papier besorgen",
+    "tage": 2
+   },
+   {
+    "t": "Strophenstreifen und Regelkarten drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Gedicht laut vorlesen üben",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Gedicht zum Vorlesen",
+    "art": "text",
+    "text": "Christian Morgenstern: Die drei Spatzen\n\nIn einem leeren Haselstrauch,\nda sitzen drei Spatzen, Bauch an Bauch.\n\nDer Erich rechts und links der Franz\nund mittendrin der freche Hans.\n\nSie haben die Augen zu, ganz zu,\nund obendrüber, da schneit es, hu!\n\nSie rücken zusammen dicht an dicht,\nso warm wie der Hans hat’s niemand nicht.\n\nSie hör’n alle drei ihrer Herzlein Gepoch.\nUnd wenn sie nicht weg sind, so sitzen sie noch."
+   },
+   {
+    "id": "k2",
+    "name": "Strophenstreifen",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "In einem leeren Haselstrauch,",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "da sitzen drei Spatzen, Bauch an Bauch.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Der Erich rechts und links der Franz",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "und mittendrin der freche Hans.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Sie haben die Augen zu, ganz zu,",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "und obendrüber, da schneit es, hu!",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Sie rücken zusammen dicht an dicht,",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "so warm wie der Hans hat’s niemand nicht.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Sie hör’n alle drei ihrer Herzlein Gepoch.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Und wenn sie nicht weg sind, so sitzen sie noch.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Lösungen: Was muss auf jede Seite",
+    "art": "text",
+    "text": "Strophe 1: Strauch ohne Blätter, drei Spatzen Bauch an Bauch. Kein Schnee, Augen offen.\nStrophe 2: Erich rechts, Franz links, Hans in der Mitte. Jeder an seinem Zeichen zu erkennen.\nStrophe 3: Augen aller drei zu, Schnee fällt von oben.\nStrophe 4: Spatzen ganz dicht, Hans in der Mitte hat es warm. Augen zu, Schnee bleibt.\nStrophe 5: Herzen klopfen (kleine Herzen oder Bögen an der Brust). Sie sitzen still.\nDarf dazu: Himmel, Wolken, weitere Zweige. Nichts, was dem Text widerspricht."
+   },
+   {
+    "id": "k4",
+    "name": "Regeln für alle Seiten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Erich sitzt rechts, Franz links, Hans in der Mitte, so wie wir schauen.",
+      "r": "",
+      "bild": "zeichen:schauen"
+     },
+     {
+      "v": "Jeder Spatz hat sein Zeichen. Es ist auf jeder Seite gleich.",
+      "r": "",
+      "bild": "zeichen:ja"
+     },
+     {
+      "v": "Augen zu und Schnee bleiben, wenn sie einmal da sind.",
+      "r": "",
+      "bild": "zeichen:pfeil"
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Die sechste Seite",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Think-Pair-Share",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    1,
+    3
+   ],
+   "lehrer": "Fragt: „Und wenn sie nicht weg sind … Was wäre auf einer sechsten Seite?“ Gibt jedem Paar ein kleines Blatt.\nFragt danach: „Steht das im Gedicht, oder denkst du es dir aus?“",
+   "kinder": "Zeichnen zu zweit eine sechste Seite, zum Beispiel: die Spatzen fliegen weg oder sitzen eingeschneit.\nSagen: „Das steht nicht da. Das habe ich mir ausgedacht.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "12 Blätter A5, Buntstifte"
+    }
+   ],
+   "kommentar": "Das offene Ende lädt zum Weiterdenken ein und übt die Unterscheidung von Text und Fantasie noch einmal. Lohnt sich, wenn die Seiten früh fertig sind. Ohne die Reserve ist das Ziel erreicht."
+  },
+  "dida": {
+   "exemplar": "Morgensterns Spatzengedicht zeigt in fünf kurzen Strophen, dass ein Gedicht Augenblick für Augenblick erzählt und jede Strophe etwas Neues bringt. Diese Einsicht lässt sich auf jedes strophische Gedicht übertragen, auch auf Lieder und Balladen.",
+   "gegenwart": "Die Kinder kennen Bilderbücher, in denen Bild und Text zusammen erzählen, und das Zusammenrücken bei Kälte aus dem eigenen Winter. Selbst ein Buch zu machen, das andere lesen sollen, ist für sie ein ernster und anschaulicher Auftrag.",
+   "zukunft": "Genaues Lesen auf Hinweise braucht jedes spätere Leseverstehen. Die Unterscheidung zwischen dem, was da steht, und dem, was man sich dazudenkt, trägt das Begründen mit Textstellen in Klasse 3 und 4.",
+   "struktur": "Die Strophen bauen aufeinander auf: erst der Strauch, dann die Namen, dann Schnee und geschlossene Augen, dann die Nähe, zuletzt das Herzklopfen. Was einmal eingetreten ist, gilt auf den folgenden Seiten weiter. Jedes Bild hängt so am Text davor und darf nichts von später vorwegnehmen.",
+   "zugang": "Die mehrdeutige Vogelzeichnung macht fragwürdig, ob ein hübsches Bild reicht. Das große Format und das gerissene Papier geben jedem Kind eine Aufgabe, die auch ohne Zeichentalent gelingt. Das Ratemuseum macht sichtbar, ob das Bild wirklich spricht.",
+   "reduktion": "Ausgewählt ist das Verhältnis zwischen Strophe und Bild. Reimschema, Versmaß und die Deutung von Hans’ Frechheit bleiben weg. Dass Bilder offene Stellen festlegen, wird nicht abstrakt besprochen, sondern am Unterschied zwischen „muss“ und „darf“ erfahren.",
+   "methodik": "Die Zeilen werden gelesen, bevor gestaltet wird, damit das Bild auf den Text antwortet. Die gemeinsamen Spatzenregeln kommen dazwischen, sonst wäre das Buch nicht zusammenhängend. Die Zeilen werden erst nach dem Raten geklebt, weil sie sonst die Prüfung verraten. Gearbeitet wird in Gruppen an einer Seite, weil fünf Seiten ein Ganzes ergeben.",
+   "diff": "Alle lesen ihre Strophe, kleben mit und sprechen beim Aufdecken. Basis übernimmt Spatz oder Schnee und eine Zeile. Erweitert führt den Zettel, entscheidet über die Nähe und begründet beim Raten auch, welche Strophe es nicht sein kann. Entschieden wird beim ersten Gruppenbesuch: Wer die Zeile nicht lesen kann, bekommt sie vorgesprochen und malt mit.",
+   "schwierig": "Schnee erscheint schon auf der ersten Seite: die Zeilen 1 und 2 noch einmal lesen und fragen, wo Schnee steht. Rechts und links werden vertauscht: die Regelkarte hochhalten und vom Betrachter aus zeigen. Eine Gruppe streitet um die Zeichen: Die Regel der Klasse gilt, neue Ideen kommen auf die Titelseite."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können an den zwei Zeilen der eigenen Strophe vollständig das, was auf der Buchseite zu sehen sein muss, benennen.",
+   "Die Schülerinnen und Schüler können mit gerissenem Papier und Stiften passend zum Text eine Doppelseite gestalten.",
+   "Die Schülerinnen und Schüler können beim Raten vor einem fremden Bild mit einem Hinweis aus dem Bild die Wahl der Strophe begründen.",
+   "Die Schülerinnen und Schüler können beim gemeinsamen Vorlesen am fertigen Wandbuch deutlich und im Takt die Zeilen der eigenen Strophe auswendig sprechen."
+  ]
+ },
+ "blaetter": []
+}

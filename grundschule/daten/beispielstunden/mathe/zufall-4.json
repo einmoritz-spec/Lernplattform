@@ -1,0 +1,626 @@
+{
+ "thema": "mathe/zufall",
+ "titel": "Hilft Pusten? Wir testen Würfeltricks",
+ "kurz": "Paare würfeln mit und ohne Trick, bauen aus ihren Sechsen Türme und antworten einem Kind, das die 6 für besonders selten hält.",
+ "klasse": "2",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Würfeltricks mit Zufallsexperimenten prüfen, die Ergebnisse in Strichlisten erfassen und beschreiben",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Daten und Zufall",
+   "quelle": {
+    "id": "th26-m-22",
+    "t": "einfache Zufallsexperimente (z. B. Würfeln, Münzwurf) durchführen und die Ergebnisse beschreiben"
+   }
+  },
+  "amk": [
+   "Mathematisch argumentieren",
+   "Mathematisch darstellen"
+  ],
+  "kinderziel": "Heute prüfe ich, ob ein Trick dem Würfel hilft.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit einem Würfel und dem Becher zu zweit",
+     "mass": "vollständig und ehrlich",
+     "inhalt": "30 Würfe in einer Strichliste",
+     "op": "festhalten"
+    },
+    "th": [
+     "methode",
+     "sozial",
+     "selbst"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit nur zwei Zeilen „Sechs“ und „keine Sechs“",
+     "erw": "mit allen sechs Zahlen und der Kontrolle, dass es 30 Striche sind"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an den vier Sechser-Türmen",
+     "mass": "mit den Wörtern „mehr“, „weniger“ und „ungefähr gleich“",
+     "inhalt": "die Würfeltricks",
+     "op": "vergleichen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "durch Danebenstellen der Türme",
+     "erw": "mit einer Vorhersage für viel mehr Würfe"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Blick auf die vielen Würfe der Klasse",
+     "mass": "mit einem Grund",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum ein Trick den Würfel nicht lenkt"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Ein Trick hilft nicht, weil …“",
+     "erw": "mit dem Unterschied zwischen wenigen und vielen Würfen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in einem kurzen Brief an ein Kind",
+     "mass": "in eigenen Worten",
+     "inhalt": "den Irrtum, die 6 käme fast nie,",
+     "op": "richtigstellen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch argumentieren",
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang und dem eigenen Ergebnis",
+     "erw": "mit dem Ergebnis der ganzen Klasse"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Wie bekommt man eine Sechs?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Stummer Impuls"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt einen großen Würfel in die Mitte: „Beim Spiel braucht ihr eine Sechs. Was macht ihr, damit sie kommt?“\nSammelt Tricks an der Tafel: pusten, Augen zu, lieb zureden, fest werfen.\nLässt abstimmen: „Wer glaubt, dass Pusten hilft?“\nSagt: „Heute prüft ihr das wie Forscher: mit vielen Würfen und Strichlisten.“",
+    "kinder": "Nennen ihre Tricks und machen sie mit einer Hand vor.\nMelden sich, ob sie daran glauben.\nWiederholen das Ziel: „Wir prüfen, ob ein Trick hilft.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 großer Würfel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Trickkarten"
+     }
+    ],
+    "kommentar": "Die Kinder bringen ihren Glauben selbst mit, die Abstimmung hält ihn fest. So lohnt sich das Prüfen, weil ein Ergebnis die eigene Meinung berührt."
+   },
+   {
+    "phase": "Trick-Test zu zweit",
+    "min": 14,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Versuch",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Teilt 12 Paare ein und gibt je drei Paaren dieselbe Trickkarte: Pusten, Augen zu, Lieb zureden, Ohne Trick.\nMacht vor: Becher schütteln, auf die Unterlage kippen, ein Strich. Nach 15 Würfen wird gewechselt.\nSagt: „Auch langweilige Zahlen kommen ehrlich in die Liste.“\nGeht herum und fragt: „Wie viele Striche habt ihr schon?“",
+    "kinder": "Ein Kind wendet den Trick an und würfelt, das andere streicht an, nach 15 Würfen Tausch.\nZählen am Ende die Striche je Zahl und prüfen, ob es zusammen 30 sind.\nRufen mit ihrer Sechser-Zahl ab: „Wir haben 6 Sechsen.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Trickkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar 1 Würfel, 1 Becher, 1 weiche Unterlage"
+     }
+    ],
+    "kommentar": "30 Würfe pro Paar sind in dieser Zeit zu schaffen und ergeben mit zwölf Paaren genug Ergebnisse. Vier feste Tricks erlauben einen fairen Vergleich mit gleich vielen Würfen.",
+    "auftrag": [
+     "14 Minuten",
+     "Würfelt 30-mal mit eurem Trick und führt die Strichliste.",
+     "Zu zweit, Wechsel nach 15 Würfen",
+     "Trickkarte, Nachbarpaar",
+     "Fertig, wenn 30 Striche stehen.",
+     "Striche zusammenzählen: Es müssen 30 sein.",
+     "Trick-Test"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zwei Kinder mit dem Blatt „Sechs oder nicht“ streichen nur „Sechs“ oder „keine Sechs“ an."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Alle sechs Zahlen und vor dem Zählen ein Tipp: Welche Zahl hat die meisten Striche?"
+     }
+    ]
+   },
+   {
+    "phase": "Die Sechser-Türme",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Tafelbild entwickeln",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Legt vier Schilder auf den Boden. Jedes Paar baut aus Steckwürfeln einen Turm, ein Würfel je Sechs, und steckt ihn an den Turm seines Tricks.\nFragt: „Welcher Turm ist höher? Reicht das, um zu sagen, dass der Trick hilft?“\nLässt die drei Paare je Trick ihre Zahlen nennen und schreibt sie an.\nTrägt für die Paare mit allen Zahlen die Striche in die Klassentabelle ein.",
+    "kinder": "Bauen und stecken die Türme zusammen.\nVergleichen: „Ungefähr gleich“ oder „Pusten ist ein bisschen höher.“\nMerken: Die drei Paare mit demselben Trick haben ganz verschiedene Zahlen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Rund 80 Steckwürfel, 4 Bodenschilder"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Trickkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tafelbild mit Klassentabelle"
+     }
+    ],
+    "kommentar": "Die Türme lassen sich ohne Rechnen vergleichen. Die großen Unterschiede zwischen Paaren mit gleichem Trick bereiten den Gedanken vor, dass wenige Würfe stark schwanken."
+   },
+   {
+    "phase": "Lena schreiben",
+    "min": 7,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Schreiben"
+    ],
+    "tz": [
+     4,
+     3
+    ],
+    "lehrer": "Zeigt eine Klassentabelle: „Seht, wie oft jede Zahl kam.“\nLiest vor: Lena sagt: „Die 6 kommt fast nie.“\nFragt: „Stimmt das? Schreibt ihr eine Antwort.“\nHilft mit Satzanfängen und lässt die Kinder auf die Tabelle zeigen.",
+    "kinder": "Schreiben ein bis drei Sätze, etwa: „Liebe Lena, die 6 kommt so oft wie die anderen. Bei uns kam sie 48-mal.“\nLesen die Antwort leise vor.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tafelbild mit Klassentabelle"
+     }
+    ],
+    "kommentar": "Lenas Satz greift einen häufigen Irrtum auf, den die Klassentabelle widerlegen kann. Schreiben zwingt jedes Kind, das Ergebnis selbst zu deuten.",
+    "auftrag": [
+     "7 Minuten",
+     "Schreibe Lena, ob die 6 wirklich selten ist.",
+     "Jedes Kind für sich",
+     "Satzanfang an der Tafel, Klassentabelle",
+     "Fertig, wenn ein Grund dasteht.",
+     "Dem Nachbarkind vorlesen",
+     "Brief an Lena"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Beginnt mit „Liebe Lena, die 6 …“ und setzt die eigene Sechser-Zahl ein."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Nennt auch, wie oft die 1 bis 5 in der Klasse kamen."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Hilft Pusten?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Liest zwei Briefe vor und zeigt die Abstimmung vom Anfang: „Wer denkt jetzt noch, Pusten hilft?“\nSagt: „Ein Paar hatte 9 Sechsen. Beweist das den Trick?“\nSchreibt den Forschersatz: „Kein Trick hilft. Jede Zahl kann kommen. Den nächsten Wurf kennt niemand.“\nDaumenprobe: „Ich kann erklären, warum wenige Würfe nicht reichen.“",
+    "kinder": "Hören die Briefe und sagen, ob sie ihre Meinung geändert haben.\nSagen: „Bei nur 30 Würfen kann auch Zufall viele Sechsen bringen.“\nSprechen den Satz nach und zeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tafelbild mit Klassentabelle"
+     }
+    ],
+    "kommentar": "Der Rückblick auf die Abstimmung zeigt, wie Daten eine Meinung ändern dürfen. Die Frage nach 9 Sechsen trennt das einzelne Ergebnis vom Gesamtbild."
+   }
+  ],
+  "material": "1 großer Würfel zum Zeigen\nJe Paar: 1 Würfel, 1 Becher, 1 Filzunterlage oder Heft\nRund 80 Steckwürfel, 4 Bodenschilder (Trickkarten), eine Uhr",
+  "notizen": "Plan B\n– Ein Trickturm ist deutlich höher: nicht wegerklären. „Würfelt noch einmal 30-mal mit diesem Trick“ und in der nächsten Stunde vergleichen.\n– Keine Steckwürfel: je Sechs ein Kästchen auf Karopapier ausmalen und nebeneinanderlegen.\nErwartete Ergebnisse\n– Je Paar etwa 5 Sechsen, einzelne Paare können 1 oder 10 haben. Je Trick zusammen etwa 15.\n– Klassentabelle bei 10 Paaren mit allen Zahlen (300 Würfe): jede Zahl etwa 50, Abweichungen von 10 sind normal.\nOrganisation\n– Basispaare zählen nur Sechsen. In die Klassentabelle kommen nur die Paare mit allen Zahlen.\n– Würfeln nur aus dem Becher auf der Unterlage, das dämpft den Lärm.\nSicherheit\n– Pusten in die eigene Hand, nicht auf den Würfel anderer. Würfel nicht in den Mund.",
+  "sachanalyse": "Ein Würfel, sechs Zahlen\n– Ein Würfel ist gleichmäßig gebaut, deshalb hat jede seiner sechs Zahlen dieselbe Chance [[pkdglueck 1]]\n– Ob man beim Brettspiel erst bei einer 6 oder bei einer anderen Zahl loslegen darf, macht für die Chance keinen Unterschied [[pkddhwbasis 2]]\n– Auch eine berechnete Chance sagt nicht vorher, was beim nächsten Versuch kommt [[pkdfm16 32]]\nWas Kinder glauben\n– Manche Kinder meinen, Augen schließen, gutes Zureden oder schnelles Würfeln lenke den Würfel [[pkddhwbasis 3]]\n– Weil man beim Brettspiel lange auf die 6 wartet, halten viele sie für seltener [[pkddhwbasis 3]]\nViele Würfe zählen\n– Bei wenigen Versuchen schwanken die Ergebnisse stark, mit vielen werden Regelmäßigkeiten deutlich [[pkdfm16 29–31]]\n– Zum Versuch gehören 30 Würfe mit Strichliste, deren Ergebnisse in der Klasse zusammengetragen werden [[pkdgsup1 1–2]] [[pkdgsab1 pkdgsab1:1]]",
+  "lernvoraussetzungen": "Die Kinder kennen den Würfel, können Strichlisten mit Fünferbündeln führen oder üben sie kurz, zählen bis 100 und schreiben kurze Sätze.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Würfelbilder sofort erkennen und Striche setzen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "zu zweit die Rollen wechseln",
+     "kb": "selbst",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "einen kurzen Satz mit „weil“ sprechen",
+     "kb": "methode",
+     "tz": [
+      3,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Wer die Augen schließt oder gut zuredet, lenkt den Würfel.",
+     "b": [
+      "pkddhwbasis",
+      "3"
+     ]
+    },
+    {
+     "t": "Die 6 ist seltener als die anderen Zahlen.",
+     "b": [
+      "pkddhwbasis",
+      "3"
+     ]
+    },
+    {
+     "t": "Nach dreißig Würfen weiß man Bescheid.",
+     "b": [
+      "pkddhwbasis",
+      "3"
+     ]
+    }
+   ],
+   "kons": [
+    {
+     "t": "Zwei Zeilen „Sechs“ und „keine Sechs“ für Basispaare",
+     "art": "diff"
+    },
+    {
+     "t": "Vorhersage zu viel mehr Würfen für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Strichbündel am Beispiel zeigen",
+     "art": "material"
+    },
+    {
+     "t": "Satzanfänge für den Brief anschreiben",
+     "art": "sprache"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Würfel, Becher und Steckwürfel zählen; Würfel prüfen, ob sie gleichmäßig und ohne Macken sind",
+    "tage": 3
+   },
+   {
+    "t": "Blätter kopieren und Trickkarten drucken",
+    "tage": 1
+   },
+   {
+    "t": "Klassentabelle an die Tafel zeichnen und Unterlagen verteilen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Trickkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 3,
+    "liste": [
+     {
+      "v": "Pusten in die eigene Hand",
+      "r": "",
+      "bild": "zeichen:wind"
+     },
+     {
+      "v": "Augen zu",
+      "r": "",
+      "bild": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' width='100' height='100'%3E%3Ccircle cx='50' cy='50' r='44' fill='none' stroke='black' stroke-width='6'/%3E%3Cpath d='M22 40Q33 52 44 40M56 40Q67 52 78 40M35 70H65' fill='none' stroke='black' stroke-width='6' stroke-linecap='round'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Lieb zureden",
+      "r": "",
+      "bild": "zeichen:sprechen"
+     },
+     {
+      "v": "Ohne Trick",
+      "r": "",
+      "bild": "zeichen:nein"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Tafelbild mit Klassentabelle",
+    "art": "text",
+    "text": "Hilft ein Trick?\n\nSechsen aus 90 Würfen je Trick\nPusten: __   Augen zu: __\nLieb zureden: __   Ohne Trick: __\n\nKlassentabelle: Striche aller Paare mit allen Zahlen\n1: __  2: __  3: __  4: __  5: __  6: __\n\nSatzanfang: Liebe Lena, die 6 …\n\nForschersatz: Kein Trick hilft. Jede Zahl kann kommen. Den nächsten Wurf kennt niemand."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Trick gegen Trick",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Versuch"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "Sagt: „Erfindet einen eigenen Trick und sagt vorher, wie viele Sechsen bei 12 Würfen kommen.“",
+   "kinder": "Würfeln 12-mal, vergleichen Vorhersage und Ergebnis und sagen, ob der Trick gewirkt hat.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Paar 1 Würfel und Becher, ein Zettel"
+    }
+   ],
+   "kommentar": "Die Kinder erleben noch einmal, dass auch eine gute Vorhersage oft nicht eintrifft. Lohnt sich, wenn die Strichlisten schnell fertig sind."
+  },
+  "dida": {
+   "gegenwart": "Beim Brettspiel pusten viele Zweitklässler auf den Würfel oder rufen ihre Wunschzahl. Sie meinen es halb im Spaß und halb ernst, und gerade deshalb lohnt es, nachzuprüfen.",
+   "zukunft": "Vermutungen durch Versuche und Listen prüfen ist die Grundform, auf der später Häufigkeitstabellen, Diagramme und Wahrscheinlichkeiten aufbauen. Auch das Misstrauen gegen ein einzelnes Ergebnis wird weiter gebraucht.",
+   "struktur": "Die Form des Würfels bestimmt die Chancen, Wünsche ändern daran nichts. Ein einzelner Wurf ist offen; erst viele Würfe zeigen ein gleichmäßiges Bild, und auch dieses nur ungefähr. Wenige Würfe können stark täuschen.",
+   "exemplar": "Die Würfeltricks stehen für alle Glücksbringer und Rituale vor Zufallsereignissen. Am Würfel lässt sich das in einer Stunde prüfen, weil ein Versuch wenige Sekunden dauert und das Ergebnis eindeutig abzulesen ist.",
+   "zugang": "Die eigene Abstimmung macht die Frage persönlich. Die Strichliste ist eine Arbeit, die jedes Kind leisten kann, und die Türme übersetzen Zahlen in Höhen, die man sofort vergleicht.",
+   "reduktion": "Es gibt nur einen Würfel und die Frage, ob ein Trick hilft. Brüche, Prozente und das Rechnen mit Chancen bleiben weg. „Ungefähr gleich“ wird nicht an eine feste Grenze gebunden. Dass 360 Würfe keinen Beweis, sondern ein starkes Anzeichen liefern, sagt die Lehrkraft offen.",
+   "methodik": "Feste Tricks statt freier Wahl ermöglichen gleich große Vergleichsgruppen. Die Arbeit zu zweit teilt Würfeln und Streichen, so ist kein Kind untätig. Erst die Türme, dann die Klassentabelle: die Kinder sehen erst die Schwankung zwischen Paaren und danach das Gesamtbild. Ein Brief statt eines Lückentextes zeigt, ob das Ergebnis verstanden ist.",
+   "diff": "Alle würfeln, bauen Türme und schreiben an Lena. Basis streicht nur Sechs oder nicht an und beginnt den Brief mit Satzanfang. Erweitert führt alle sechs Zahlen und begründet mit der Klassentabelle. Wer die ersten fünf Würfe nicht richtig einträgt, wechselt auf das Basisblatt.",
+   "schwierig": "Paare würfeln weiter, bis eine Sechs kommt: nach genau 30 Würfen Stopp, Würfe vorher mit Fingern zählen lassen. Ein Paar mit vielen Sechsen hält den Trick für bewiesen: nach den anderen Paaren mit demselben Trick fragen. Ein Kind ist enttäuscht, dass sein Trick versagt: würdigen, dass es ehrlich geprüft hat."
+  },
+  "ziele": [
+   "Der Schüler kann mit einem Würfel und dem Becher zu zweit vollständig und ehrlich 30 Würfe in einer Strichliste festhalten.",
+   "Der Schüler kann an den vier Sechser-Türmen mit den Wörtern „mehr“, „weniger“ und „ungefähr gleich“ die Würfeltricks vergleichen.",
+   "Der Schüler kann mit Blick auf die vielen Würfe der Klasse mit einem Grund begründen, warum ein Trick den Würfel nicht lenkt.",
+   "Der Schüler kann in einem kurzen Brief an ein Kind in eigenen Worten den Irrtum, die 6 käme fast nie, richtigstellen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Trick-Test",
+   "s": {
+    "titel": "Hilft dein Trick?",
+    "groesse": 15,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "typ": "aufgabe",
+     "anw": "Unser Trick:",
+     "loesung": "Zum Beispiel: Pusten.",
+     "niveau": 0,
+     "z": 1,
+     "lin": ""
+    },
+    {
+     "typ": "text",
+     "text": "Würfle 30-mal. Mache für jeden Wurf einen Strich."
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Zahl",
+       "Striche",
+       "Anzahl"
+      ],
+      [
+       "1",
+       "",
+       ""
+      ],
+      [
+       "2",
+       "",
+       ""
+      ],
+      [
+       "3",
+       "",
+       ""
+      ],
+      [
+       "4",
+       "",
+       ""
+      ],
+      [
+       "5",
+       "",
+       ""
+      ],
+      [
+       "6",
+       "",
+       ""
+      ]
+     ],
+     "zl": 7,
+     "sp": 3,
+     "kopf": true,
+     "zh": 11,
+     "breiten": "gleich",
+     "linien": "alle",
+     "align": "links",
+     "farbe": "grau"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Lena sagt: „Die 6 kommt fast nie.“ Stimmt das? Schreibe ihr.",
+     "loesung": "Liebe Lena, das stimmt nicht. Die 6 kommt so oft wie die anderen.",
+     "niveau": 2,
+     "z": 4,
+     "lin": ""
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Sechs oder nicht",
+   "s": {
+    "titel": "Sechs oder nicht?",
+    "groesse": 16,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "typ": "aufgabe",
+     "anw": "Unser Trick:",
+     "loesung": "Zum Beispiel: Augen zu.",
+     "niveau": 0,
+     "z": 1,
+     "lin": ""
+    },
+    {
+     "typ": "text",
+     "text": "Würfle 30-mal. Ein Strich bei Sechs oder bei keine Sechs."
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Wurf",
+       "Striche",
+       "Anzahl"
+      ],
+      [
+       "Sechs",
+       "",
+       ""
+      ],
+      [
+       "keine Sechs",
+       "",
+       ""
+      ]
+     ],
+     "zl": 3,
+     "sp": 3,
+     "kopf": true,
+     "zh": 32,
+     "breiten": "gleich",
+     "linien": "alle",
+     "align": "links",
+     "farbe": "grau"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Schreibe Lena: Die 6 …",
+     "loesung": "Liebe Lena, die 6 kommt auch. Bei uns kam sie 5-mal.",
+     "niveau": 1,
+     "z": 3,
+     "lin": ""
+    }
+   ]
+  }
+ ]
+}

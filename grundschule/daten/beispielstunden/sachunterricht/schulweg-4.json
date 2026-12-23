@@ -1,0 +1,722 @@
+{
+ "thema": "sachunterricht/schulweg",
+ "titel": "Abfahrt 7:20 Uhr zu Fuß: Wir planen einen Laufbus",
+ "kurz": "Die Kinder werten Zahlen aus, streiten über Elterntaxis und planen mit Haltestellen, Zeiten und Regeln einen Laufbus als Vorschlag.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Einen Vorschlag für sicherere Schulwege erarbeiten, begründen und anderen vorstellen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th26-s-20",
+    "t": "Vorschläge erarbeiten, um zukunftsträchtige Verkehrslösungen zu entwickeln und in der Öffentlichkeit (Klassen- und Schulgemeinschaft, Stadtteil, Gemeinde, usw.) vorzustellen und zu vertreten (DS, DB)."
+   }
+  },
+  "kinderziel": "Heute plane ich mit meiner Gruppe einen Laufbus und erkläre, warum er helfen kann.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Säulendiagramm",
+     "mass": "richtig",
+     "inhalt": "die Anzahlen der genannten Verkehrsmittel",
+     "op": "vergleichen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeichnen der Säulen und Ablesen der größten",
+     "erw": "mit der Rechnung, was sich durch den Laufbus ändert"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in der Pro-und-Kontra-Runde",
+     "mass": "mit einem nachvollziehbaren Argument",
+     "inhalt": "eine Position zum Autofahren bis vor das Tor",
+     "op": "vertreten"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit einem Argument von der Karte",
+     "erw": "mit einer Antwort auf die Gegenseite und einem Lösungsvorschlag"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "für drei Haltestellen",
+     "mass": "durch Rückwärtsrechnen von der Ankunftszeit",
+     "inhalt": "die Abfahrtszeiten",
+     "op": "berechnen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "an der Zahlenuhr in Fünfer- und Einerschritten",
+     "erw": "zusätzlich für die Elternhaltestelle"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "im Planungsbüro",
+     "mass": "gemeinsam und begründet",
+     "inhalt": "sichere Haltestellen und Busregeln",
+     "op": "festlegen"
+    },
+    "th": [
+     "sach",
+     "sozial",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit zwei Regeln von den Beispielen an der Tafel",
+     "erw": "mit Begründung zu jeder Regel und zu den ungeeigneten Orten"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Gedränge vor dem Tor",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Erzählen",
+     "Brainstorming"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Erzählt: „7:40 Uhr vor einer Schule: Autos halten in zweiter Reihe, Türen gehen auf, ein Kind will über die Straße.“\nFragt: „Was ist hier schwierig? Wer sieht wen?“\nLässt alle in eine Dose einen Zettel werfen: „Wie bist du heute gekommen?“ Zählt laut und macht eine Strichliste.\nStellt die Leitfrage an die Tafel: „Wie wird es vor der Schule übersichtlicher?“",
+    "kinder": "Beschreiben die Szene und nennen Gefahren: verdeckte Sicht, Gedränge.\nWerfen den Zettel ein und zählen mit.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "24 Zettel, 1 Dose"
+     }
+    ],
+    "kommentar": "Die eigene Zahl macht die Frage zur Sache der Klasse. Das anonyme Zählen verhindert, dass Kinder ihre Familie verteidigen müssen."
+   },
+   {
+    "phase": "Zahlen lesen: die Kastanienschule",
+    "min": 16,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Teilt Blatt 1 aus: „Wir arbeiten mit Zahlen einer erfundenen Schule, damit alle dieselben haben.“\nLässt das Diagramm zeichnen und vergleichen.\nFragt: „Wie viele kommen mit dem Auto? Und welche Gründe könnte es geben?“\nStoppt Schuldzuweisungen: „Wir suchen Gründe, keine Schuldigen.“",
+    "kinder": "Zeichnen die Säulen, rechnen und schreiben Gründe.\nVergleichen mit der eigenen Strichliste: „Bei uns kommen mehr zu Fuß.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Das Zeichnen zwingt, jede Zahl ernst zu nehmen. Die Gründe öffnen den Blick für Lösungen, die nicht nur aus Verboten bestehen.",
+    "auftrag": [
+     "16 Minuten",
+     "Zeichnet das Diagramm, rechnet und findet Gründe.",
+     "Erst allein, dann zu zweit prüfen",
+     "Blatt 1, Lehrkraft",
+     "Fertig, wenn alle Säulen stehen und zwei Gründe notiert sind.",
+     "Partnerkind zählt die Säulen nach",
+     "Blatt „Wie kommen Kinder zur Schule?“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zeichnet die vier Säulen und rechnet, wie viele nicht Auto fahren."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Rechnet zusätzlich, was sich mit sechs Laufbus-Kindern ändert."
+     }
+    ]
+   },
+   {
+    "phase": "Zwei Reihen: Sollen Autos noch vor das Tor?",
+    "min": 12,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Rollenspiel",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Stellt zwei Reihen auf und liest den Satz: „Eltern sollen nicht mehr bis vor das Tor fahren.“\nReihe 1 sammelt dafür, Reihe 2 dagegen; gibt Basiskarten an wer sie braucht.\nLässt abwechselnd ein Argument sagen. Wechselt nach 5 Minuten die Seiten.\nFragt: „Welches Argument hat dich nachdenklich gemacht?“",
+    "kinder": "Nennen Gründe: „Man sieht besser.“ „Aber manche wohnen weit weg.“\nWechseln die Seite und suchen nun Gegengründe.\nNennen ein Argument, das sie überzeugt hat.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Argumente Pro"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Argumente Kontra"
+     }
+    ],
+    "kommentar": "Der Seitenwechsel verlangt, die andere Sicht auszuhalten. Daraus wird klar, dass eine Lösung für weite Wege gebraucht wird.",
+    "auftrag": [
+     "12 Minuten",
+     "Sammelt Gründe und hört die Gegenseite.",
+     "Zwei Reihen gegenüber",
+     "Argumentkarten",
+     "Fertig, wenn jede Seite drei Gründe genannt hat.",
+     "Die Lehrkraft schreibt sie in zwei Spalten",
+     "Pro und Kontra"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Liest ein Argument von der Karte vor."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Antwortet auf das Argument der Gegenseite und schlägt eine Lösung vor, die beide berücksichtigt."
+     }
+    ]
+   },
+   {
+    "phase": "Planungsbüro: Unser Laufbus",
+    "min": 30,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Vormachen"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Zeigt: „Ein Laufbus ist eine Gruppe, die zu festen Zeiten zu Fuß geht. Haltestellen sind Treffpunkte.“\nMacht an der Zahlenuhr vor: „7:45 minus 7 Minuten: erst 5, dann noch 2.“\nTeilt Blatt 2 und Rollenkarten aus.\nFragt an den Tischen: „Wo kann man sicher warten? Was tut ihr, wenn jemand fehlt?“\nGibt Gruppen mit fertigem Fahrplan die Elternhaltestelle.",
+    "kinder": "Wählen Haltestellen, begründen, rechnen die Abfahrten rückwärts und schreiben Regeln.\nPrüfen den Fahrplan, indem sie vom Brunnen vorwärts rechnen.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Rollenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Elternhaltestelle"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 Zahlenuhr"
+     }
+    ],
+    "kommentar": "Rückwärtsrechnen von der Ankunft ist echte Planung, das Vorwärtsrechnen prüft sie. Die Rollen verteilen Rechnen, Begründen und Schreiben, ohne jemanden auszuschließen.",
+    "auftrag": [
+     "30 Minuten",
+     "Plant Haltestellen, Zeiten und Regeln.",
+     "Vierergruppen mit Rollen",
+     "Zahlenuhr, Plan, Rollenkarten",
+     "Fertig, wenn drei Abfahrtszeiten und vier Regeln stehen.",
+     "Vorwärts rechnen: kommt ihr um 7:45 Uhr an?",
+     "Blatt „Unser Laufbus-Fahrplan“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Rechnet an der Zahlenuhr erst in Fünferschritten, dann in Einern zurück."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Plant zusätzlich die Elternhaltestelle am Sportplatz und prüft die Zeit für die Kinder dort."
+     }
+    ]
+   },
+   {
+    "phase": "Fahrpläne vorstellen",
+    "min": 14,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Lässt drei Gruppen ihren Fahrplan zeigen, die anderen prüfen als Eltern: „Ist der Warteplatz sicher? Stimmt die Zeit?“\nSammelt die vier Regeln an der Tafel.\nSagt: „Das ist ein Vorschlag. Haltestellen für unseren Ort legen wir erst nach einer Probefahrt mit Erwachsenen fest.“\nFragt: „Wer könnte beim Elternabend davon berichten?“",
+    "kinder": "Stellen vor, fragen nach und einigen sich auf die Klassenregeln.\nMelden sich für den Bericht beim Elternabend.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Prüfen als Eltern zeigt, ob der Plan auch Außenstehende überzeugt. Der Hinweis auf die Probefahrt hält Wunsch und Verantwortung auseinander.",
+    "auftrag": [
+     "14 Minuten",
+     "Stellt euren Fahrplan vor und beantwortet Fragen.",
+     "Drei Gruppen vor der Klasse",
+     "Blatt 2, Zahlenuhr",
+     "Fertig, wenn die Klassenregeln stehen.",
+     "Die Klasse stimmt über die Regeln ab",
+     "Vorschlag „So geht unser Laufbus“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Nennt eine Haltestelle und ihre Abfahrtszeit."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Verteidigt die Wahl gegen Nachfragen und erklärt die Elternhaltestelle."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Was ändert der Laufbus?",
+    "min": 8,
+    "soz": [
+     "kl",
+     "ea"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Zielscheibe"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Fragt: „Was wird vor der Schule besser, was bleibt schwierig?“\nLässt jedes Kind einen Stein auf die Zielscheibe legen: „Ich kann einen Laufbus erklären.“\nBittet: „Sag einen Grund, der dich heute überrascht hat.“",
+    "kinder": "Nennen: „Weniger Autos, aber manche können nicht mitgehen.“\nLegen Steine und erklären kurz.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Zielscheibe aus drei Ringen, 24 Steine"
+     }
+    ],
+    "kommentar": "Die Frage nach dem, was schwierig bleibt, verhindert das Bild einer fertigen Lösung und hält die Probefahrt offen."
+   }
+  ],
+  "material": "24 Zettel, 1 Dose, Lineale und Stifte\n6 Zahlenuhren (Lernuhren)\nZielscheibe aus drei Ringen, 24 Steine",
+  "notizen": "Plan B\n– Zeit knapp: Nur zwei Gruppen stellen vor, die anderen Pläne werden ausgehängt.\n– Keine Zahlenuhr: Die Zeiten auf einem Zahlenstrahl in Minuten rückwärts gehen.\nErwartete Ergebnisse\n– 7:20, 7:28, 7:38 Uhr; Elternhaltestelle 7:32 Uhr. 33 Kinder kommen ohne Auto.\nSicherheit\n– Der Laufbus ist ein Vorschlag. Ohne Erwachsene und ohne Zustimmung der Eltern geht niemand los.\n– Probefahrt nur mit Begleitung.\nOrganisation\n– Niemand muss erzählen, warum die eigene Familie fährt.",
+  "sachanalyse": "Elterntaxi und Alternativen\n– Fahren viele Eltern ihre Kinder, gibt es Gedränge vor der Schule [[adacnrw]]\n– Nach genügend Übung selbst gehen oder gemeinsam in einem Laufbus sind bessere Wege [[adasw]]\n– Ein Schulwegplan zeigt sichere Übergänge, der kürzeste Weg ist nicht immer der sicherste [[dguvsw]]\nGesehen werden und aufmerksam sein\n– Helle Kleidung und im Dunkeln Reflektoren sorgen dafür, dass Kinder rechtzeitig gesehen werden [[dguvsw]]\n– Kinder lassen sich durch Freunde, Träume und Spiel leicht ablenken [[dvrkv]]\n– Handy und Musik bleiben auf dem Weg in der Tasche [[ssw22]]\nFahrzeuge an der Schule\n– Je größer ein Fahrzeug, desto größer ist der Bereich, den die Fahrenden nicht sehen [[dguvtw]]\n– Wer rechts neben einem Fahrzeug steht oder fährt, wird nicht gesehen [[vmsra]]",
+  "lernvoraussetzungen": "Die Kinder lesen Uhrzeiten, rechnen Minuten in Schritten, zeichnen einfache Säulendiagramme und haben schon eigene Meinungen begründet. Sie arbeiten in Gruppen mit verteilten Rollen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Uhrzeiten lesen und Zeitspannen berechnen",
+     "kb": "sach",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "Säulendiagramme lesen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "Argumente hören und darauf antworten",
+     "kb": "selbst",
+     "tz": [
+      2,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Mit dem Auto ist ein Kind am sichersten."
+    },
+    {
+     "t": "Nur die Eltern anderer Kinder verursachen das Gedränge."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Argumentkarten und Zahlenuhr für Unsichere",
+     "art": "diff"
+    },
+    {
+     "t": "Elternhaltestelle für schnelle Gruppen",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter Laufbus, Haltestelle, Ankunft, Abfahrt klären",
+     "art": "sprache"
+    },
+    {
+     "t": "Zahlenuhren und Blätter bereitlegen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Schulleitung informieren, dass die Klasse einen Laufbus vorschlagen will",
+    "tage": 7
+   },
+   {
+    "t": "Zahlenuhren ausleihen, Blätter 1 und 2 für jedes Kind kopieren",
+    "tage": 1
+   },
+   {
+    "t": "Argument-, Rollen- und Zusatzkarten drucken und schneiden",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Argumente für die erste Reihe (Pro)",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "basis",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "Weniger Autos vor dem Tor: Man sieht besser.",
+      "r": "",
+      "bild": "zeichen:ja"
+     },
+     {
+      "v": "Kinder üben, selbst zu gehen.",
+      "r": "",
+      "bild": "zeichen:ja"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Argumente für die zweite Reihe (Kontra)",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "basis",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "Manche wohnen weit weg und brauchen das Auto.",
+      "r": "",
+      "bild": "zeichen:nein"
+     },
+     {
+      "v": "Eltern müssen früh zur Arbeit.",
+      "r": "",
+      "bild": "zeichen:nein"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Rollen im Planungsbüro",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Karte: Du zeigst die Haltestellen und begründest.",
+      "r": "",
+      "bild": "zeichen:lupe"
+     },
+     {
+      "v": "Uhr: Du stellst die Zahlenuhr und rechnest rückwärts.",
+      "r": "",
+      "bild": "zeichen:messen"
+     },
+     {
+      "v": "Regeln: Du schreibst die Busregeln auf.",
+      "r": "",
+      "bild": "zeichen:schreiben"
+     },
+     {
+      "v": "Sprecher: Du stellst den Fahrplan vor.",
+      "r": "",
+      "bild": "zeichen:sprechen"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Elternhaltestelle",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "erw",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Am Sportplatz wohnen Kinder mit weitem Weg. Von dort sind es 6 Minuten zu Fuß bis zur Post. Plant: Wann müssen sie losgehen?",
+      "r": "",
+      "bild": "zeichen:fragen"
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Tafelbild, Lösungen, Elternvorschlag",
+    "art": "text",
+    "text": "Fahrplan vom Übungsplan (Ankunft 7:45 Uhr)\nBrunnen ab 7:20 Uhr, Spielplatz ab 7:28 Uhr, Post ab 7:38 Uhr, Schule an 7:45 Uhr.\nElternhaltestelle Sportplatz: 7:38 minus 6 Minuten = 7:32 Uhr losgehen.\nUngeeignet: Kreuzung (schmaler Rand, viel Verkehr) und Tankstelle (Ein- und Ausfahrten).\n\nBusregeln (Vorschlag)\n1. Ein Erwachsener geht vorn, ein Erwachsener geht hinten.\n2. Wir warten an der Haltestelle höchstens 1 Minute.\n3. Das Handy bleibt in der Tasche.\n4. Im Winter tragen alle Reflektoren.\n\nAn die Eltern: Die Klasse schlägt einen Laufbus vor. Haltestellen und Zeiten prüfen wir zusammen bei einer Probefahrt mit Erwachsenen."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Brief an die Eltern",
+   "min": 10,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Schreiben"
+   ],
+   "tz": [
+    2,
+    4
+   ],
+   "lehrer": "Sagt: „Die letzte Aufgabe auf Blatt 2 ist für schnelle Büros: Überzeugt die Eltern. Nehmt den Einwand ‚Dafür habe ich keine Zeit‘ ernst.“",
+   "kinder": "Schreiben gemeinsam die Antwort und üben, sie vorzulesen.",
+   "medien": [
+    {
+     "typ": "blatt",
+     "ref": "b2"
+    }
+   ],
+   "kommentar": "Die Gründe werden an ein echtes Gegenüber gerichtet. Lohnt sich, wenn die Fahrpläne früh stehen."
+  },
+  "dida": {
+   "gegenwart": "Viertklässler erleben morgens volle Gehwege, haltende Autos und Eile. Manche gehen selbst, manche werden gebracht, einige würden gern selbst gehen und dürfen noch nicht.",
+   "zukunft": "Bald steht der Weg zur weiterführenden Schule an, oft mit Bus oder Rad. Wer Fahrzeiten rückwärts rechnet und Vorschläge begründet, kann eigene Wege planen und bei Entscheidungen in der Gemeinde mitreden.",
+   "struktur": "Viele Autos erzeugen Gedränge und schlechte Sicht. Ein Laufbus ändert das nur, wenn Haltestellen sicher, Zeiten verlässlich und Zuständigkeiten klar sind. Zeit und Ort hängen voneinander ab.",
+   "exemplar": "Der Laufbus steht für gemeinsame Lösungen, die nur durch Absprachen funktionieren. An ihm lernen die Kinder, wie man Daten, Gründe und Regeln zu einem Vorschlag verbindet.",
+   "zugang": "Die Szene vor dem Tor kennen alle. Eine Befragung in der Klasse macht sie persönlich, erfundene Zahlen machen sie vergleichbar, ohne eine Familie bloßzustellen.",
+   "bildung": "Die Kinder erfahren, dass man den öffentlichen Raum vor der Schule mitgestalten kann und dass eine Lösung viele Interessen berücksichtigen muss. Sie erleben sich als Menschen, die Erwachsenen mit Gründen etwas vorschlagen.",
+   "reduktion": "Ausgewählt ist ein Laufbus mit drei Haltestellen und festen Gehzeiten auf einem Übungsplan. Versicherung, Aufsichtsrecht und Umweltwerte bleiben weg. Das ist vertretbar, weil diese Fragen die Eltern und Schule klären müssen und die Probefahrt sie anstößt.",
+   "lernaufgabe": "„Plant einen Laufbus, bei dem jedes Kind um 7:45 Uhr sicher an der Schule ist, und erklärt den Eltern, warum sie mitmachen sollten.“ Die Aufgabe verbindet Rechnen, Begründen und Verantwortung und führt zur Frage, wo man sicher warten kann.",
+   "methodik": "Zuerst Daten, dann Streitfrage, dann Planung. Die Debatte vor der Planung bringt die Einwände ans Licht, die der Plan beantworten muss. Die erfundenen Zahlen sorgen für gleiche Voraussetzungen, die eigene Strichliste für den Bezug zur Klasse.",
+   "diff": "Alle zeichnen, streiten, rechnen und stellen vor. Basis nutzt Argumentkarten und die Zahlenuhr in Fünferschritten, Erweitert die Elternhaltestelle. Die Lehrkraft gibt die Zusatzkarte, wenn drei Abfahrten richtig stehen.",
+   "schwierig": "Kinder addieren statt abzuziehen: an der Uhr vom Ankommen rückwärts gehen und dann vorwärts prüfen. Ein Kind verteidigt das Elterntaxi aus eigener Erfahrung: Gründe würdigen. Die Gruppe wählt die Tankstelle wegen der Nähe: nach dem Warteplatz fragen.",
+   "momente": "Beim Diagramm: Liest das Kind Zahlen oder rät es nach Höhe? Beim Streit: Antwortet es auf die Gegenseite oder wiederholt es? Beim Planen: Prüft es vorwärts, ob der Fahrplan aufgeht? Daran wird sichtbar, ob Rechnen und Urteilen zusammenkommen."
+  },
+  "ziele": [
+   "Der Schüler kann am Säulendiagramm richtig die Anzahlen der genannten Verkehrsmittel vergleichen.",
+   "Der Schüler kann in der Pro-und-Kontra-Runde mit einem nachvollziehbaren Argument eine Position zum Autofahren bis vor das Tor vertreten.",
+   "Der Schüler kann für drei Haltestellen durch Rückwärtsrechnen von der Ankunftszeit die Abfahrtszeiten berechnen.",
+   "Der Schüler kann im Planungsbüro gemeinsam und begründet sichere Haltestellen und Busregeln festlegen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Wie kommen Kinder zur Schule?",
+   "s": {
+    "titel": "Wie kommen Kinder zur Schule?",
+    "groesse": 13,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "typ": "daten",
+     "anw": "Zeichne ein Säulendiagramm. Die Zahlen stammen von 48 Kindern der erfundenen Kastanienschule.",
+     "modus": "diagramm",
+     "eigenAn": true,
+     "kat": [
+      "zu Fuß",
+      "Fahrrad",
+      "Bus",
+      "Auto"
+     ],
+     "werte": [
+      18,
+      9,
+      6,
+      15
+     ],
+     "eigDaten": "zu Fuß 18\nFahrrad 9\nBus 6\nAuto 15",
+     "eigFrage": "Wie bist du heute gekommen?",
+     "eigWer": "Kinder",
+     "thema": "weg",
+     "kategorien": 4,
+     "max": 20,
+     "fragen": false
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Wie viele Kinder kommen nicht mit dem Auto? Rechne.",
+     "loesung": "48 − 15 = 33 Kinder.",
+     "niveau": 1,
+     "z": 1,
+     "lin": "4"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Nenne zwei Gründe, warum Eltern ein Kind mit dem Auto bringen.",
+     "loesung": "Zum Beispiel: weiter Weg, früher Arbeitsbeginn, Regen, schweres Gepäck.",
+     "niveau": 2,
+     "z": 2,
+     "lin": "4"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Stell dir vor, 6 Kinder aus der Auto-Gruppe gehen mit dem Laufbus. Wie viele fahren dann noch Auto?",
+     "loesung": "15 − 6 = 9 Kinder. Dann gehen 24 Kinder zu Fuß.",
+     "niveau": 3,
+     "z": 1,
+     "lin": "4"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Unser Laufbus-Fahrplan",
+   "s": {
+    "titel": "Unser Laufbus-Fahrplan",
+    "groesse": 13,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "typ": "bild",
+     "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 260' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><g stroke-width='2'><path d='M70 60H180L245 120H320L355 180M180 60L245 25H320M225 101L150 185'/><text x='250' y='48' font-family='sans-serif' font-size='12' font-weight='bold' text-anchor='middle' fill='black' stroke='none'>3 min</text><text x='160' y='150' font-family='sans-serif' font-size='12' font-weight='bold' text-anchor='middle' fill='black' stroke='none'>4 min</text><rect x='59' y='49' width='22' height='22' fill='white'/><text x='70' y='65' font-family='sans-serif' font-size='13' font-weight='bold' text-anchor='middle' fill='black' stroke='none'>1</text><text x='70' y='22' font-family='sans-serif' font-size='12' font-weight='bold' text-anchor='middle' fill='black' stroke='none'>Brunnen</text><text x='70' y='37' font-family='sans-serif' font-size='10' font-weight='normal' text-anchor='middle' fill='black' stroke='none'>Platz neben dem Gehweg</text><rect x='169' y='49' width='22' height='22' fill='white'/><text x='180' y='65' font-family='sans-serif' font-size='13' font-weight='bold' text-anchor='middle' fill='black' stroke='none'>2</text><text x='145' y='90' font-family='sans-serif' font-size='12' font-weight='bold' text-anchor='middle' fill='black' stroke='none'>Spielplatz</text><text x='145' y='105' font-family='sans-serif' font-size='10' font-weight='normal' text-anchor='middle' fill='black' stroke='none'>Bank hinter dem Zaun</text><rect x='309' y='14' width='22' height='22' fill='white'/><text x='320' y='30' font-family='sans-serif' font-size='13' font-weight='bold' text-anchor='middle' fill='black' stroke='none'>3</text><text x='320' y='53' font-family='sans-serif' font-size='12' font-weight='bold' text-anchor='middle' fill='black' stroke='none'>Kreuzung</text><text x='320' y='68' font-family='sans-serif' font-size='10' font-weight='normal' text-anchor='middle' fill='black' stroke='none'>schmaler Rand, viel Verkehr</text><rect x='139' y='174' width='22' height='22' fill='white'/><text x='150' y='190' font-family='sans-serif' font-size='13' font-weight='bold' text-anchor='middle' fill='black' stroke='none'>4</text><text x='150' y='213' font-family='sans-serif' font-size='12' font-weight='bold' text-anchor='middle' fill='black' stroke='none'>Tankstelle</text><text x='150' y='228' font-family='sans-serif' font-size='10' font-weight='normal' text-anchor='middle' fill='black' stroke='none'>Autos fahren ein und aus</text><rect x='257' y='109' width='22' height='22' fill='white'/><text x='268' y='125' font-family='sans-serif' font-size='13' font-weight='bold' text-anchor='middle' fill='black' stroke='none'>5</text><text x='268' y='148' font-family='sans-serif' font-size='12' font-weight='bold' text-anchor='middle' fill='black' stroke='none'>Post</text><text x='268' y='163' font-family='sans-serif' font-size='10' font-weight='normal' text-anchor='middle' fill='black' stroke='none'>sehr breiter Gehweg</text><rect x='325' y='180' width='65' height='30' fill='white'/><text x='357' y='200' font-family='sans-serif' font-size='13' font-weight='bold' text-anchor='middle' fill='black' stroke='none'>Schule</text><text x='125' y='52' font-family='sans-serif' font-size='12' font-weight='bold' text-anchor='middle' fill='black' stroke='none'>8 min</text><text x='238' y='88' font-family='sans-serif' font-size='12' font-weight='bold' text-anchor='middle' fill='black' stroke='none'>10 min</text><text x='362' y='145' font-family='sans-serif' font-size='12' font-weight='bold' text-anchor='middle' fill='black' stroke='none'>7 min</text><text x='8' y='250' font-family='sans-serif' font-size='12' font-weight='normal' text-anchor='start' fill='black' stroke='none'>Zahlen an den Linien: Gehzeit zu Fuß.</text></g></svg>",
+     "ratio": 0.65,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": true,
+     "unter": ""
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Wählt drei sichere Haltestellen und begründet, welche zwei Orte nicht passen.",
+     "loesung": "Brunnen, Spielplatz, Post. Die Kreuzung ist zu eng, an der Tankstelle fahren Autos ein und aus.",
+     "niveau": 1,
+     "z": 3,
+     "lin": "4"
+    },
+    {
+     "typ": "tabelle",
+     "anw": "Tragt eure Haltestellen ein. Ankunft an der Schule ist 7:45 Uhr. Rechnet rückwärts.",
+     "zellen": [
+      [
+       "Haltestelle",
+       "Gehzeit bis zum nächsten Ort",
+       "Abfahrt"
+      ],
+      [
+       "[Brunnen]",
+       "[8 Minuten]",
+       "[7:20 Uhr]"
+      ],
+      [
+       "[Spielplatz]",
+       "[10 Minuten]",
+       "[7:28 Uhr]"
+      ],
+      [
+       "[Post]",
+       "[7 Minuten]",
+       "[7:38 Uhr]"
+      ],
+      [
+       "Schule",
+       "",
+       "Ankunft 7:45 Uhr"
+      ]
+     ],
+     "zl": 5,
+     "sp": 3,
+     "kopf": true,
+     "zh": 10,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Schreibt vier Regeln für euren Bus.",
+     "loesung": "Zum Beispiel: Vorn und hinten geht je ein Erwachsener. Wir warten höchstens 1 Minute. Das Handy bleibt in der Tasche. Im Winter tragen wir Reflektoren.",
+     "niveau": 0,
+     "z": 5,
+     "lin": "4"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Elternhaltestelle am Sportplatz: 6 Minuten zu Fuß bis zur Post. Wann gehen die Kinder dort los? Rechne.",
+     "loesung": "7:38 Uhr − 6 Minuten = 7:32 Uhr.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "4"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Prüft: Rechnet vom Brunnen vorwärts. Wann seid ihr an der Schule?",
+     "loesung": "7:20 Uhr + 8 + 10 + 7 Minuten = 7:45 Uhr.",
+     "niveau": 2,
+     "z": 2,
+     "lin": "4"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Schreibt an die Eltern: Warum lohnt sich der Laufbus? Antwortet auch auf den Satz „Dafür habe ich keine Zeit“.",
+     "loesung": "Zum Beispiel: Vor dem Tor wird es übersichtlicher und wir üben, selbst zu gehen. Wenn sich die Eltern abwechseln, begleitet jedes Elternteil nur ab und zu.",
+     "niveau": 0,
+     "z": 7,
+     "lin": "4"
+    }
+   ]
+  }
+ ]
+}

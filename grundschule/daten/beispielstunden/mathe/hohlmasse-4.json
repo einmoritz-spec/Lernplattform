@@ -1,0 +1,582 @@
+{
+ "thema": "mathe/hohlmasse",
+ "titel": "Gleich viel Saft, auch wenn’s anders aussieht? Wir zeigen es",
+ "kurz": "Die Kinder prüfen durch Zurückschütten und am schrägen Glas, ob sich Wasser ändert, und führen es der Klasse 1 vor.",
+ "klasse": "2",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "An Umschütt- und Kippversuchen prüfen, ob sich eine Wassermenge ändert, und das Ergebnis anderen begründen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode",
+    "sozial"
+   ],
+   "leitidee": "Größen und Messen",
+   "quelle": {
+    "id": "th26-m-12",
+    "t": "das Grundprinzip des Messens anwenden"
+   }
+  },
+  "amk": [
+   "Mathematisch argumentieren",
+   "Mathematisch kommunizieren"
+  ],
+  "kinderziel": "Heute beweisen wir, dass beim Umschütten kein Wasser dazukommt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "vor dem Zurückschütten durch die Wahl eines Stellplatzes",
+     "mass": "mit einem Grund",
+     "inhalt": "das Gefäß mit dem meisten Wasser",
+     "op": "vermuten"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Zeigen auf das Gefäß und dem Satzanfang „Ich glaube …“",
+     "erw": "mit einem „weil“-Satz zu einem anderen Stellplatz"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "durch Zurückschütten bis zum Gummiband",
+     "mass": "genau",
+     "inhalt": "die Wassermenge nach dem Umschütten",
+     "op": "prüfen"
+    },
+    "th": [
+     "sach",
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mit mathematischen Objekten und Werkzeugen arbeiten"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit zwei gleichen Gläsern, einem breiten Gefäß und einem Trichter",
+     "erw": "mit drei verschieden geformten Gefäßen nacheinander"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Kippversuch",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "dass ein gleich hoher Wasserstand im schrägen Glas nicht gleich viel Wasser bedeutet"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch argumentieren",
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "indem er auf den Wasserstand vor und nach dem Zurückstellen zeigt",
+     "erw": "mit den Wörtern „hoch“, „schräg“ und „gleich viel“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in der Vorführung für die Klasse 1 in der eigenen Rolle",
+     "mass": "verständlich",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum die Menge beim Umschütten gleich bleibt"
+    },
+    "th": [
+     "sach",
+     "selbst",
+     "sozial"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch argumentieren",
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "in der Rolle des Gießers mit dem Satz „Es kam nichts dazu und nichts weg.“",
+     "erw": "in der Rolle des Erklärers mit einer selbst erfundenen Täuschung"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Wer hat jetzt mehr?",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Vier Ecken"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Gießt in zwei gleiche Gläser blaues und rotes Wasser bis zum Gummiband. Fragt: „Gleich viel?“ Die Klasse bestätigt.\nSchüttet das rote Wasser langsam in eine breite flache Schale. Sagt nichts.\nZeigt auf drei Plätze mit Karten: „Blau hat mehr“, „Rot hat mehr“, „gleich viel“. „Stellt euch dorthin, wo ihr denkt.“\nFragt an jedem Platz zwei Kinder: „Warum?“ Bewertet nicht.\nSagt das Ziel: „Heute beweisen wir es. Und dann zeigen wir es der Klasse 1.“",
+    "kinder": "Vergleichen die Gläser auf Augenhöhe.\nStellen sich zu einer Karte.\nBegründen, zum Beispiel: „Im Glas ist es höher.“ „Es ist doch dasselbe Wasser.“ „Die Schale ist größer.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "2 gleiche Gläser mit Gummiband, 1 breite Schale, blaues und rotes Wasser"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Stellplatzkarten"
+     }
+    ],
+    "kommentar": "Alle drei Antworten haben im Raum einen Ort. So wird der Streit sichtbar, den das Forschen entscheiden muss."
+   },
+   {
+    "phase": "Forschen 1: Zurückschütten",
+    "min": 16,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch",
+     "Beobachten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Gibt jeder Gruppe das Forschertablett und die Ablaufkarte.\nMacht nur eines vor: Trichter aufsetzen, langsam über der Wanne gießen.\nSagt: „Erst vermuten. Dann umschütten. Dann zurückschütten. Was zeigt das Gummiband?“\nFragt am Tisch: „Was hat sich geändert? Was ist gleich geblieben?“\nBei verschüttetem Wasser: „Nachfüllen bis zum Band, noch einmal.“",
+    "kinder": "Füllen zwei Gläser bis zum Gummiband.\nSchütten ein Glas in die breite Schale, vergleichen und vermuten.\nSchütten zurück und sehen: Das Wasser steht wieder am Band.\nWiederholen mit dem schmalen hohen Gefäß, jedes Kind gießt einmal.\nSagen: „Die Form hat sich geändert. Die Menge nicht.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Ablaufkarte"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 Forschertablett"
+     }
+    ],
+    "kommentar": "Das Zurückschütten ist ein Beweis, den Siebenjährige selbst führen können: Das Gummiband zeigt, ob etwas fehlt. Beim mehrfachen Gießen kommt jedes Kind dran.",
+    "auftrag": [
+     "16 Minuten",
+     "Schüttet um und wieder zurück. Schaut auf das Band.",
+     "In der Vierergruppe, reihum gießen",
+     "Ablaufkarte mit Bildern, Lehrkraft",
+     "Fertig, wenn jedes Kind einmal gegossen hat.",
+     "Das Gummiband",
+     "Versuch Zurückschütten"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Die Gruppe schüttet nur in die breite Schale und in das hohe Gefäß und sagt bei jedem Schritt den Satz der Ablaufkarte."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zusätzlich die Extrakiste: dasselbe Wasser nacheinander durch drei verschiedene Gefäße schicken und dann zurück ins Glas."
+     }
+    ]
+   },
+   {
+    "phase": "Forschen 2: Das schräge Glas",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Stellt jeder Gruppe zwei gleiche Gläser vor den Pappstreifen mit der dicken Linie (5 cm über dem Tisch). Lehnt ein Glas schräg an den Bauklotz.\nSagt: „Füllt beide genau bis zur Linie. Wo ist mehr Wasser? Erst zeigen, dann prüfen.“\nWartet auf alle Vermutungen. „Stellt das schräge Glas gerade hin.“\nFragt: „Was seht ihr? Warum hat uns die Linie getäuscht?“",
+    "kinder": "Halten das schräge Glas am Bauklotz fest, füllen mit dem Löffel bis zur Linie.\nZeigen mit dem Finger auf ihre Vermutung.\nStellen das Glas gerade und sehen: Jetzt steht das Wasser tiefer als im anderen.\nSagen: „Im schrägen Glas war weniger, auch wenn es gleich hoch aussah.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe 2 gleiche Gläser, 1 Bauklotz, 1 Pappstreifen mit Linie, 1 Löffel"
+     }
+    ],
+    "kommentar": "Hier bleibt nicht die Höhe gleich, obwohl sie gleich aussah. Das trennt die Menge endgültig vom bloßen Höhenvergleich und bereitet den Satz für die Gäste vor.",
+    "auftrag": [
+     "12 Minuten",
+     "Füllt bis zur Linie. Vermutet. Stellt gerade.",
+     "In der Vierergruppe",
+     "Pappstreifen mit Linie, Lehrkraft",
+     "Fertig, wenn das schräge Glas wieder gerade steht.",
+     "Beide Wasserstände vergleichen",
+     "Versuch schräges Glas"
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Umschütt-Körper",
+    "min": 4,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Ruft: „Wasser im hohen Glas!“ und macht sich lang und dünn. „Wasser in der Schale!“ und macht sich flach und breit. „Zurückgeschüttet!“\nFragt zum Schluss: „Ist von euch etwas dazugekommen?“",
+    "kinder": "Strecken sich, werden breit und wieder gerade.\nRufen: „Nein! Wir sind gleich viel.“",
+    "medien": [],
+    "kommentar": "Die Bewegung wiederholt den Kern mit dem Körper: Die Form ändert sich, das Kind bleibt dasselbe."
+   },
+   {
+    "phase": "Wir üben die Vorführung",
+    "min": 18,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Rollenspiel",
+     "Vormachen"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Sagt: „Gleich kommen Erstklässler. Sie lesen noch nicht. Ihr zeigt und sprecht.“\nVerteilt die Rollenkarten. Macht den Ablauf einmal mit einer Gruppe vor.\nÜbt mit den Gruppen die leise, langsame Sprache. Fragt die Erklärer: „Woran sieht ein Kind, dass nichts fehlt?“",
+    "kinder": "Nehmen die Rollen Frager, Gießer, Zeiger und Erklärer.\nSpielen den Versuch zweimal durch, beim zweiten Mal mit anderen Rollen.\nErklären mit dem Satz von der Karte: „Es kam nichts dazu und nichts weg.“\nFüllen am Ende alle Gläser wieder bis zum Band.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Rollenkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "Forschertabletts"
+     }
+    ],
+    "kommentar": "Wer etwas einem Jüngeren zeigen soll, muss es so sagen, dass es verstanden wird. Die festen Rollen geben auch stillen Kindern einen klaren Beitrag.",
+    "auftrag": [
+     "18 Minuten",
+     "Übt euren Versuch mit allen vier Rollen.",
+     "In der Vierergruppe",
+     "Rollenkarten",
+     "Fertig, wenn ihr zweimal ohne Hilfe gespielt habt.",
+     "Lehrkraft schaut einmal zu",
+     "Vorführung"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zeigt Versuch 1 mit der breiten Schale und das Zurückschütten. Die Rollenkarten tragen den ganzen Satz."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Erfindet mit drei Gefäßen aus der Extrakiste eine eigene Täuschung und erklärt sie im Anschluss an Versuch 1."
+     }
+    ]
+   },
+   {
+    "phase": "Die Klasse 1 ist zu Gast",
+    "min": 20,
+    "soz": [
+     "ga"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Präsentation",
+     "Partnerinterview"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Begrüßt die Gäste und teilt sie auf sechs Tische auf (je etwa vier).\nStartet Runde 1 (8 Minuten), dann klingelt sie: Die Erstklässler gehen einen Tisch weiter. Runde 2 (8 Minuten).\nHört an den Tischen zu und notiert gute Sätze für die Reflexion.\nSorgt dafür, dass nach jeder Runde bis zum Band nachgefüllt wird.",
+    "kinder": "Frager: „Wo ist mehr?“ Die Gäste zeigen.\nGießer schüttet um und zurück, Zeiger zeigt auf das Band, Erklärer begründet.\nHören die Vermutungen der Gäste an, ohne sie auszulachen.\nWechseln zwischen den Runden die Rollen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Rollenkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "6 Forschertabletts, Glöckchen"
+     }
+    ],
+    "kommentar": "Zwei Runden geben jeder Gruppe eine zweite Chance. Die Fragen der Gäste zeigen, ob die Erklärung trägt.",
+    "auftrag": [
+     "20 Minuten",
+     "Zeigt den Gästen euren Versuch zweimal.",
+     "In der Gruppe, Gäste zu viert",
+     "Rollenkarten",
+     "Fertig, wenn beide Runden vorbei sind.",
+     "Die Gäste sagen, was sie gesehen haben",
+     "Vorführung für die Klasse 1"
+    ]
+   },
+   {
+    "phase": "Reflexion: Was haben die Gäste gedacht?",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Fragt: „Was haben die Erstklässler vermutet? Womit habt ihr sie überzeugt?“\nLiest notierte Sätze vor.\nStellt noch einmal die Gläser vom Anfang hin: „Stellt euch wieder an einen Platz.“\nFragt: „Und das schräge Glas, was habt ihr daraus gelernt?“\nDaumenprobe: „Ich kann erklären, warum beim Umschütten nichts dazukommt.“",
+    "kinder": "Berichten von Gästen: „Ein Kind hat gedacht, in der Schale ist mehr.“\nStellen sich meist zu „gleich viel“ und begründen mit Zurückschütten.\nSagen: „Gleich hoch ist nicht immer gleich viel.“\nZeigen den Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "die Gläser vom Einstieg"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Stellplatzkarten"
+     }
+    ],
+    "kommentar": "Die erneute Aufstellung macht sichtbar, wer seine Vermutung geändert hat. Die Gästesätze lassen die Kinder ihr eigenes Erklären prüfen."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Wer hat nur halb so viel?",
+   "min": 7,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Versuch",
+    "Partnerkontrolle"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "Hat in drei verschieden geformte Gefäße Wasser gefüllt: in zwei je ein volles Messglas, in eines nur ein halbes. Sagt: „In einem ist weniger. In welchem? Zeigt darauf und sagt, wie ihr es beweisen könnt.“\nLässt nacheinander alle drei in das Messglas zurückschütten.",
+   "kinder": "Beraten zu zweit, zeigen auf ein Gefäß und schlagen vor: „Zurückschütten ins gleiche Glas.“\nPrüfen: Zweimal wird das Glas voll, einmal nur halb.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "3 verschieden geformte Gefäße, 1 Messglas, Wasser"
+    }
+   ],
+   "kommentar": "Die Kinder wählen selbst das Zurückschütten als Beweis und nutzen dafür ein gemeinsames Glas. Lohnt sich, wenn die Gäste früh gehen."
+  },
+  "material": "Je Gruppe (6): Forschertablett mit Wanne, 2 gleiche durchsichtige Gläser aus Kunststoff (Durchmesser etwa 7 cm) mit je 1 Gummiband, 1 breite flache Schale, 1 schmales hohes Gefäß, 1 Trichter, 1 Krug mit gefärbtem Wasser, 1 Bauklotz, 1 Pappstreifen mit dicker Linie 5 cm über dem Tisch, 1 Esslöffel, 1 Lappen\nJe Gruppe: Extrakiste mit 3 verschiedenen durchsichtigen Gefäßen\nLehrkraft: 2 gleiche Gläser, 1 breite Schale, blaue und rote Lebensmittelfarbe, Glöckchen",
+  "notizen": "Plan B\n– Keine Klasse 1 möglich: Gruppen 1 bis 3 zeigen den Gruppen 4 bis 6, dann Wechsel.\n– Zeit knapp: nur eine Gästerunde, Reflexion bleibt.\nErwartetes Ergebnis\n– Nach dem Zurückschütten steht das Wasser wieder am Band. Ein fehlender Tropfen ist verschüttet, nicht verschwunden.\n– Schräges Glas: Gerade gestellt steht das Wasser tiefer als im anderen.\nSicherheit\n– Nur Kunststoffgefäße. Gefärbtes Wasser nicht trinken. Nasse Stellen sofort wischen.\nOrganisation\n– Gäste stehen oder sitzen nur auf einer Seite des Tisches.",
+  "sachanalyse": "Der Umschüttversuch\n– Zwei gleiche Gefäße mit gleich viel Wasser werden in ein schmales und ein breites Gefäß umgefüllt, gefragt wird, wo mehr ist [[pkepkums 1]]\n– Erst äußern mehrere Kinder Vermutungen, dann prüfen Gruppen es selbst, so oft wie nötig [[pkepkums 1]]\n– Wer die Gefäße gegenüberstellt und den Vorgang umkehrt, hat ein Argument [[pkepkums 1]]\nDas gekippte Gefäß\n– Steht in einem gekippten und einem geraden gleichen Gefäß das Wasser gleich hoch, ist nach der Menge zu fragen, das Zurückkippen klärt es [[pkepkums 1]]\n– Manche Kinder richten sich dabei allein nach der Höhe [[pkepkums 1–2]]\nAnwenden\n– Danach lässt sich an gezeichneten Gefäßen gedanklich entscheiden, in welchen gleich viel Wasser ist [[pkepkums 1]]\n– Messungen mit Gefäßen sind nie ganz genau [[pkepkmk]]",
+  "lernvoraussetzungen": "Die Kinder haben Flüssigkeiten umgefüllt und kennen voll, leer, mehr und weniger. Kurze Sätze können sie lesen. Gießen mit Trichter und eine Rolle in der Gruppe halten gelingt mit klaren Karten.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Wasser mit dem Trichter in ein Gefäß gießen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "vor einem Versuch eine Vermutung äußern",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "mit kurzen Sätzen einem anderen Kind etwas erklären",
+     "kb": "selbst",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Im schmalen Gefäß ist mehr, weil das Wasser höher steht.",
+     "b": [
+      "pkepkums",
+      "1"
+     ]
+    },
+    {
+     "t": "Beim schrägen Glas zählt nur die Höhe des Wassers.",
+     "b": [
+      "pkepkums",
+      "1–2"
+     ]
+    }
+   ],
+   "kons": [
+    {
+     "art": "diff",
+     "t": "Ablaufkarte mit Sätzen und nur zwei Gefäße für Gruppen, die Sicherheit brauchen"
+    },
+    {
+     "art": "diff",
+     "t": "Extrakiste mit drei Gefäßen für schnelle Gruppen"
+    },
+    {
+     "art": "sprache",
+     "t": "Satz „Es kam nichts dazu und nichts weg.“ gemeinsam üben"
+    },
+    {
+     "art": "orga",
+     "t": "Klasse 1 vorher einladen, Kippversuch ausprobieren"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Mit der Lehrkraft der Klasse 1 Zeit und Raum für etwa 25 Minuten absprechen",
+    "tage": 7
+   },
+   {
+    "t": "Schrägen Versuch ausprobieren: Glas am Bauklotz kippen (etwa 30 Grad), bis 5 cm füllen. Gerade gestellt muss der Stand sichtbar tiefer sein, mindestens 1 cm.",
+    "tage": 3
+   },
+   {
+    "t": "Forschertabletts, Gummibänder, Pappstreifen mit Linie und Karten vorbereiten",
+    "tage": 1
+   },
+   {
+    "t": "Wasser färben, Krüge füllen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Stellplatzkarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Blau hat mehr.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Rot hat mehr.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Gleich viel.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Ablaufkarte",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "1 Fülle zwei Gläser bis zum Band.",
+      "r": "",
+      "bild": "zeichen:wasser"
+     },
+     {
+      "v": "2 Schütte ein Glas um. Wo ist mehr?",
+      "r": "",
+      "bild": "zeichen:fragen"
+     },
+     {
+      "v": "3 Schütte zurück.",
+      "r": "",
+      "bild": "zeichen:tauschen"
+     },
+     {
+      "v": "4 Schau auf das Band.",
+      "r": "",
+      "bild": "zeichen:schauen"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Rollenkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Frager: „Schau her. Wo ist mehr Wasser?“",
+      "r": "",
+      "bild": "zeichen:fragen"
+     },
+     {
+      "v": "Gießer: „Ich schütte um und zurück.“",
+      "r": "",
+      "bild": "zeichen:wasser"
+     },
+     {
+      "v": "Zeiger: „Schau auf das Band.“",
+      "r": "",
+      "bild": "zeichen:schauen"
+     },
+     {
+      "v": "Erklärer: „Es kam nichts dazu und nichts weg.“",
+      "r": "",
+      "bild": "zeichen:sprechen"
+     }
+    ]
+   }
+  ],
+  "dida": {
+   "exemplar": "Das Umschütten steht für jede Veränderung, bei der sich nur die Form ändert: Knete wird zur Schlange, eine Kette wird auseinandergezogen. Wer beim Wasser gelernt hat, nach dem Dazu und Weg zu fragen, hat ein Werkzeug für alle diese Fälle.",
+   "gegenwart": "Zweitklässler teilen Saft unter Geschwistern auf und streiten, wenn die Gläser verschieden aussehen. Viele glauben ihrem Auge und dem höheren Stand. Der Versuch gibt ihnen ein Mittel, den Streit selbst zu klären, ohne dass ein Erwachsener entscheidet.",
+   "zukunft": "Nur wenn eine Menge gleich bleibt, ist es sinnvoll, sie mit Bechern auszuzählen und später in Liter und Milliliter zu messen. Das Begründen mit Umkehren kehrt bei Plus und Minus als Umkehraufgabe wieder.",
+   "struktur": "Die Menge hängt nicht von der Form ab. Gleich viel plus nichts dazu und nichts weg bleibt gleich viel. Höhe allein sagt nichts, solange Breite oder Neigung verschieden sind. Das Zurückschütten verbindet Ausgang und Ende und macht die Gleichheit prüfbar.",
+   "zugang": "Die Aufstellung an drei Plätzen macht jedes Kind zum Beteiligten des Streits. Blau und Rot halten die Gläser auseinander. Der Auftrag, Erstklässler zu überzeugen, gibt dem Erklären einen Adressaten, der wirklich nichts weiß.",
+   "reduktion": "Gemessen wird nicht, es gibt keine Milliliter. Verdunsten und das Wasser, das im Gefäß haften bleibt, werden nicht behandelt. „Gleich viel“ heißt hier: wieder bis zum Band. Kleine Abweichungen durch Tropfen werden als verschüttet benannt.",
+   "methodik": "Erst das eigene Gießen, dann der schräge Versuch, weil erst die Sicherheit über die gleiche Menge die Täuschung durch die Höhe lesbar macht. Das Üben mit Rollen kommt nach dem Forschen, damit nur vorgeführt wird, was verstanden ist. Die echten Gäste ersetzen ein Plakat, das niemand braucht.",
+   "diff": "Alle gießen, prüfen und führen vor. Basis: zwei Gefäßformen und Karten mit ganzem Satz. Erweitert: Extrakiste, drei Gefäße nacheinander und eine selbst erfundene Täuschung. Die Lehrkraft entscheidet beim ersten Versuch, welche Gruppe die Kiste bekommt.",
+   "schwierig": "Beim Zurückschütten fehlt Wasser: Die Kinder suchen die Tropfen in der Wanne, nachfüllen, wiederholen. Ein Kind behauptet trotz Band „Jetzt ist mehr“: fragen, ob jemand etwas dazugegossen hat, und es selbst zurückschütten lassen. Gäste sind unruhig: Zeiger lädt sie zum Fingerzeigen ein."
+  },
+  "ziele": [
+   "Der Schüler kann vor dem Zurückschütten durch die Wahl eines Stellplatzes mit einem Grund das Gefäß mit dem meisten Wasser vermuten.",
+   "Der Schüler kann durch Zurückschütten bis zum Gummiband genau die Wassermenge nach dem Umschütten prüfen.",
+   "Der Schüler kann am Kippversuch mit eigenen Worten erklären, dass ein gleich hoher Wasserstand im schrägen Glas nicht gleich viel Wasser bedeutet.",
+   "Der Schüler kann in der Vorführung für die Klasse 1 in der eigenen Rolle verständlich begründen, warum die Menge beim Umschütten gleich bleibt."
+  ]
+ },
+ "blaetter": []
+}

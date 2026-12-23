@@ -1,0 +1,559 @@
+{
+ "thema": "sachunterricht/milch",
+ "titel": "Weiß, weich, löchrig: Wer gehört zur Milchfamilie?",
+ "kurz": "Die Kinder untersuchen fünf Milchprodukte mit ihren Sinnen, raten mit geschlossenen Augen und legen die Milchfamilie um eine Flasche.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Mit den Sinnen untersuchen und beschreiben, wie verschieden Lebensmittel aus Milch aussehen, riechen, sich anfühlen und schmecken",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th15-s-2",
+    "t": "die Sinnesleistungen mit Hilfe von Versuchen wahrnehmen und beschreiben"
+   }
+  },
+  "kinderziel": "Heute finde ich mit Augen, Nase, Fingern und Zunge heraus, wer alles zur Milchfamilie gehört.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an den fünf Proben nacheinander",
+     "mass": "in der Reihenfolge Sehen, Riechen, Fühlen, Kosten",
+     "inhalt": "Milch und Milchprodukte",
+     "op": "untersuchen"
+    },
+    "th": [
+     "methode",
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit den vier Sinneszeichen zum Zeigen",
+     "erw": "mit einem Vergleich zweier Proben"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit den Wortkarten und ihren Gesten",
+     "mass": "passend",
+     "inhalt": "eine Eigenschaft jeder Probe",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Geste oder ein Wort",
+     "erw": "mit zwei Wörtern, sodass das Partnerkind die Probe errät"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Familienbild mit den Verpackungen",
+     "mass": "mit Begründung",
+     "inhalt": "Lebensmittel aus Milch von einem Getränk ohne Milch",
+     "op": "unterscheiden"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf die Verpackung",
+     "erw": "mit einem Satz mit „weil“ zum Gast ohne Milch"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Probieren",
+     "mass": "rücksichtsvoll",
+     "inhalt": "die Probierregeln",
+     "op": "einhalten"
+    },
+    "th": [
+     "selbst",
+     "sozial"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit der Regel „Ich sage nicht igitt“",
+     "erw": "mit Erinnern an alle drei Regeln in der eigenen Gruppe"
+    }
+   }
+  ],
+  "sachanalyse": "Aus Milch wird vieles\n– In der Molkerei entstehen aus Milch unter anderem Butter, Sahne, Joghurt und Quark [[mfj 23]]\n– Für Joghurt nimmt man Milchsäurebakterien, für Käse Labenzyme [[mfj 27]] [[mfj 47]]\n– Speisequark ist ein Frischkäse, also ein Käse ohne Reifung [[mfj 9]]\n– Beim langen Schütteln von Sahne trennt sich Butter von der Buttermilch [[mfj 37]]\n– Milchsäurebakterien dicken die Milch an, der Joghurt wird leicht säuerlich [[lef 45]]\n– Weltweit gibt es etwa 4000 Käsesorten [[lef 45]]\nMit allen Sinnen probieren\n– Beim Probieren gelten Regeln: in Ruhe kosten, nichts vorher verraten, keine abfälligen Bemerkungen [[mfj 21]]\n– Ob etwas schmeckt, wird erst nach allen Sinneseindrücken gefragt, dabei gibt es kein Richtig oder Falsch [[mfj 21]]\nGesundheit und Hygiene\n– Allergien und Unverträglichkeiten werden vorher über einen Elternbrief geklärt [[mfj 5]]\n– Bei Laktoseintoleranz werden Schnittkäse und Joghurt meist gut vertragen [[mfj 5]]\n– Vor dem Essen Hände gründlich waschen und Milchprodukte gut kühlen [[mfj 35]]\n– Milch liefert Eiweiß für die Muskeln und Kalzium für die Knochen [[mfj 44]]",
+  "lernvoraussetzungen": "Die Kinder kennen Milch und einige Milchprodukte aus dem Alltag, viele unter Markennamen. Sie waschen ihre Hände selbstständig und warten auf ein Zeichen. Lesen ist nicht nötig, alle Wörter werden gesprochen und mit einer Geste gezeigt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Hände gründlich waschen",
+     "kb": "selbst",
+     "tz": [
+      4
+     ]
+    },
+    {
+     "t": "die Sinne Sehen, Riechen, Fühlen, Schmecken an sich kennen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "auf ein gemeinsames Zeichen warten",
+     "kb": "selbst",
+     "tz": [
+      1,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Butter und Käse haben mit Milch nichts zu tun, weil sie anders aussehen."
+    },
+    {
+     "t": "Alles Weiße ist Milch."
+    },
+    {
+     "t": "Was ich nicht mag, darf ich „eklig“ nennen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Basis probiert, was es mag, und zeigt; Erweitert beschreibt als Rätsel",
+     "art": "diff"
+    },
+    {
+     "t": "Wer nichts davon essen darf oder will, untersucht mit Augen und Nase und legt das Familienbild mit",
+     "art": "diff"
+    },
+    {
+     "t": "Eigenschaftswörter immer mit Geste und am Lebensmittel sprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Tabletts vorher portionieren und bis zum Einsatz kühlen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "phasen": [
+   {
+    "phase": "Einstieg: Ist da Milch drin?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Schüttet schweigend einen Beutel leerer, sauberer Verpackungen in die Mitte.\nSagt: „Nimm eine, die du kennst. Was war darin?“ Nimmt selbst eine Flasche.\nFragt: „Wo ist Milch drin?“ Legt unsichere Verpackungen an den Rand.\nZeigt die Milchflasche: „Heute prüfen wir, wer zur Milchfamilie gehört. Unsere Sinne helfen.“",
+    "kinder": "Nehmen reihum eine Verpackung und nennen den Inhalt: „Joghurt“, „Käse“, „den esse ich immer“.\nVermuten: „Butter ist aus Fett“, „Käse ist aus Milch“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "12 bis 15 leere, ausgespülte Verpackungen: Milch, Joghurt, Quark, Käse, Butter, Apfelsaft"
+     }
+    ],
+    "kommentar": "Bekannte Verpackungen holen jedes Kind ab. Die strittigen Stücke am Rand werden zur offenen Frage."
+   },
+   {
+    "phase": "Saubere Hände, faire Probierer",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vormachen"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Zeigt die vier Sinneskarten und macht zu jeder die Geste.\nNennt drei Regeln und hebt dazu die Finger: „Wir warten auf das Zeichen. Wir probieren, was wir dürfen und mögen. Niemand sagt igitt.“\nFragt: „Was kannst du sagen statt igitt?“\nSchickt tischweise zum Händewaschen.",
+    "kinder": "Machen die Gesten mit.\nSchlagen vor: „Das mag ich nicht so“, „Für mich sauer“.\nWaschen die Hände und setzen sich an den Tisch.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Sinneskarten"
+     },
+     {
+      "typ": "frei",
+      "name": "Waschbecken, Seife, Papiertücher"
+     }
+    ],
+    "kommentar": "Die Regeln werden geklärt, bevor etwas auf dem Tisch steht. Ein Ersatzsatz für „igitt“ hilft mehr als ein Verbot."
+   },
+   {
+    "phase": "Sehen, riechen, fühlen, kosten",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden",
+     "Beobachten"
+    ],
+    "tz": [
+     1,
+     2,
+     4
+    ],
+    "lehrer": "Legt auf jeden Tisch die fünf Bildkarten.\nStellt je Tisch ein Tablett hin und deckt nur eine Probe auf: erst Milch, dann Joghurt, Quark, Käse, Butter auf Brot.\nFührt jede Probe mit den Sinneskarten: „Schau. Rieche. Tippe mit dem Löffel oder Finger. Jetzt koste.“\nFragt nach jeder Probe: „Welches Wort passt?“ und hebt die Wortkarte mit Geste: weich, fest, cremig, sauer, mild.\nSagt: „Von jeder Probe bleibt ein kleiner Rest.“",
+    "kinder": "Untersuchen die Probe in der Reihenfolge der Karten.\nSprechen zum Beispiel: „Der Quark ist weich“, „Der Joghurt ist sauer“, „Der Käse ist fest“, und machen die Geste.\nLassen einen Rest für das Rätsel.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Tisch ein Tablett: je Kind 1 Becherchen Milch, je 1 Löffel Joghurt und Quark, 1 Käsewürfel, 1 Stückchen Brot mit Butter"
+     },
+     {
+      "typ": "frei",
+      "name": "je Kind 1 Teller, 3 kleine Löffel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Wortkarten mit Geste"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Sinneskarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Bildkarten der fünf Proben"
+     }
+    ],
+    "kommentar": "Gleiche Reihenfolge bei jeder Probe macht Unterschiede vergleichbar. Die Geste hält das Wort fest, auch wenn ein Kind noch wenig Deutsch spricht.",
+    "auftrag": [
+     "12 Minuten",
+     "Schau, rieche, fühle und koste jede Probe.",
+     "Am Gruppentisch, jedes Kind vom eigenen Teller",
+     "Die vier Sinneskarten",
+     "Fertig, wenn zu jeder Probe ein Wort gesagt ist.",
+     "Alle zeigen die Geste",
+     "Unsere Milchprobe"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Probiert, was es mag, und zeigt zum Wort die Geste."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Sagt zu zwei Proben, was gleich und was verschieden ist."
+     }
+    ]
+   },
+   {
+    "phase": "Augen zu: Wer bist du?",
+    "min": 6,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Lernspiel",
+     "Partnerinterview"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Macht mit einem Kind vor: Augen zu, das Partnerkind dreht den eigenen Teller, ein Rest wird mit dem Löffel erfühlt und gekostet.\nSagt: „Rate mit zwei Wörtern: weich und sauer. Dann nenne den Namen.“\nNach drei Minuten: „Tauscht.“ Geht herum und hört zu.",
+    "kinder": "Ein Kind schließt die Augen und kostet vom eigenen Teller.\nBeschreibt und rät: „Fest und mild. Das ist Käse!“\nDas Partnerkind nickt oder hilft, dann wird getauscht.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "die Teller mit den Resten"
+     }
+    ],
+    "kommentar": "Ohne Augen muss das Wort die Probe tragen. Jedes Kind ist gleich oft Rater und Helfer.",
+    "auftrag": [
+     "6 Minuten",
+     "Koste mit geschlossenen Augen und rate.",
+     "Zu zweit, nur vom eigenen Teller",
+     "Die Wortkarten auf dem Tisch",
+     "Fertig, wenn beide zweimal geraten haben.",
+     "Das Partnerkind sagt „stimmt“",
+     "Augen-zu-Rätsel"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Kostet und zeigt danach auf die passende Bildkarte."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Beschreibt mit zwei Wörtern, das Partnerkind errät die Probe, ohne gekostet zu haben."
+     }
+    ]
+   },
+   {
+    "phase": "Die Milchfamilie am Boden",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Präsentation"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Stellt die Milchflasche in die Mitte: „Legt die Familie um die Milch. Wer gehört dazu?“\nStellt den Apfelsaft dazu und fragt: „Gehört der auch dazu?“\nErzählt kurz: „Aus Milch macht man Joghurt und Quark. Aus der Sahne der Milch wird Butter. Aus Milch wird auch Käse.“\nGibt jedem Kind einen Muggelstein: „Lege ihn zu dem, was dir am besten geschmeckt hat.“",
+    "kinder": "Legen reihum Verpackungen um die Flasche und sagen: „Der Quark gehört zur Milch.“\nSchicken den Saft weg: „Da ist keine Milch drin, der ist aus Äpfeln.“\nLegen ihren Stein.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Verpackungen, 1 Milchflasche, 24 Muggelsteine"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Schild Milchfamilie und Gast"
+     }
+    ],
+    "kommentar": "Das Bild ordnet die Erlebnisse unter einem Oberbegriff. Der Gast zwingt zu einer Begründung, warum etwas nicht dazugehört."
+   },
+   {
+    "phase": "Reflexion: Unser Familienfoto",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     2,
+     3,
+     4
+    ],
+    "lehrer": "Zeigt auf das Bild: „Was hast du über die Milchfamilie herausgefunden?“\nMacht eine Geste vor, etwa „sauer“, und fragt: „Zu wem passt sie?“\nDaumenprobe: „Wir haben fair probiert.“\nFotografiert das Familienbild für die Klassenwand.",
+    "kinder": "Erzählen: „Alle sind aus Milch, aber sie schmecken verschieden.“\nOrdnen Gesten den Verpackungen zu.\nZeigen mit dem Daumen und nennen ein Beispiel.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Familienbild, Kamera"
+     }
+    ],
+    "kommentar": "Die Gesten rufen die Sinneswörter noch einmal ab. Das Foto macht das Ergebnis haltbar, obwohl niemand etwas aufschreibt."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Milchverstecke",
+   "min": 5,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Sitzkreis",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    3
+   ],
+   "lehrer": "Nennt Speisen, die Kinder stehen bei Milch auf und bleiben sonst sitzen: Kakao, Tomate, Pudding, gekochtes Ei, Milchreis, Apfel, Kräuterquark.\nFragt zweimal: „Wo steckt die Milch?“",
+   "kinder": "Stehen auf oder bleiben sitzen und erklären: „Im Pudding ist Milch.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Liste der sieben Speisen"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn das Familienbild schnell liegt. Die Kinder erkennen Milch auch dort, wo man sie nicht sieht. Das Stundenziel ist ohne sie erreicht."
+  },
+  "vorher": [
+   {
+    "t": "Elternbrief zu Allergien, Unverträglichkeiten und Speisegeboten verschicken und auswerten, passende Alternativen besorgen",
+    "tage": 14
+   },
+   {
+    "t": "Kinder um leere, ausgespülte Verpackungen bitten; eine eigene Reserve sammeln",
+    "tage": 7
+   },
+   {
+    "t": "Milch (1 l), Naturjoghurt (500 g), Speisequark (500 g), Schnittkäse (250 g), Butter und Brot einkaufen und kühlen",
+    "tage": 1
+   },
+   {
+    "t": "Tabletts je Tisch mit sauberem Besteck portionieren und bis zur Probe in den Kühlschrank stellen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Sinneskarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Schauen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 80' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M8 40q52-44 104 0-52 44-104 0z'/><circle cx='60' cy='40' r='12'/></svg>"
+     },
+     {
+      "v": "Riechen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 80' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M62 8c0 20-22 40-20 50s14 6 18 6 8 8 18 2 2-18-4-20'/></svg>"
+     },
+     {
+      "v": "Fühlen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 80' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M40 74L24 48c-4-8 6-12 10-4l6 8V14c0-8 11-8 11 0v24-30c0-8 11-8 11 0v30-24c0-8 11-8 11 0v30-18c0-8 11-8 11 0v30c0 14-8 18-12 18z'/></svg>"
+     },
+     {
+      "v": "Kosten",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 80' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M12 36q24-22 48-8 24-14 48 8-48 48-96 0z'/><path d='M12 36q48 14 96 0'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Wortkarten mit Geste",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "weich (Finger drücken sanft)",
+      "r": "",
+      "bild": "zeichen:fuehlen"
+     },
+     {
+      "v": "fest (Faust)",
+      "r": "",
+      "bild": "zeichen:klopfen"
+     },
+     {
+      "v": "cremig (über den Handrücken streichen)",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 80' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M10 30q14-16 28 0t28 0 28 0 16 0'/><path d='M10 52q14-16 28 0t28 0 28 0 16 0'/></svg>"
+     },
+     {
+      "v": "sauer (Mund spitzen)",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 80' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M14 40q14-28 46-28t46 28q-14 28-46 28T14 40z'/><path d='M14 40H6M106 40h8M40 40h40M60 22v36'/></svg>"
+     },
+     {
+      "v": "mild (Hand auf den Bauch)",
+      "r": "",
+      "bild": "zeichen:gut"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Schild Milchfamilie und Gast",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Milchfamilie",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 80' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M42 10h36l-4 62H46z'/><path d='M44 30h32'/></svg>"
+     },
+     {
+      "v": "Gast ohne Milch",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 80' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M20 16h34v10l6 10v38H14V36l6-10z'/><circle cx='88' cy='52' r='20'/><path d='M88 32q0-12 10-16M88 32q-8-8-14-4'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Bildkarten der fünf Proben",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Milch",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 80' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M42 10h36l-4 62H46z'/><path d='M44 30h32'/></svg>"
+     },
+     {
+      "v": "Joghurt",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 80' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M32 30h56l-8 42H40z'/><path d='M28 30h64'/><path d='M70 30l18-24'/><ellipse cx='94' cy='8' rx='8' ry='5'/></svg>"
+     },
+     {
+      "v": "Quark",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 80' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M26 36h68l-8 34H34z'/><path d='M26 36q10-14 20-4t18-8 30 12'/></svg>"
+     },
+     {
+      "v": "Käse",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 80' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M14 56l78-36 14 18v30H14z'/><path d='M14 56h92'/><circle cx='42' cy='62' r='3'/><circle cx='72' cy='62' r='4'/><circle cx='86' cy='42' r='3'/></svg>"
+     },
+     {
+      "v": "Butter",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 80' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M20 40h64v30H20z'/><path d='M20 40l16-14h64L84 40M84 70l16-14V26'/></svg>"
+     }
+    ]
+   }
+  ],
+  "material": "12 bis 15 leere Verpackungen, 1 Milchflasche, 1 Flasche Apfelsaft, 24 Muggelsteine, Kamera\nFür 24 Kinder: 1 l Milch, 500 g Naturjoghurt, 500 g Speisequark, 250 g Schnittkäse, 250 g Butter, 6 Scheiben Brot, Alternativen für Kinder mit Unverträglichkeit\n6 Tabletts, 24 Teller, 72 kleine Löffel, 24 Becherchen, Seife, Papiertücher, Wischlappen",
+  "notizen": "Plan B\n– Kein Lebensmitteleinkauf möglich: nur Milch, Joghurt und Käse probieren, Butter und Quark an der Verpackung besprechen.\n– Unruhe beim Probieren: Tablett zudecken, erst weiter, wenn alle die Regel zeigen.\nErwartetes Ergebnis\n– Alle fünf Proben gehören zur Milchfamilie, der Apfelsaft ist Gast.\nSicherheit\n– Nur Proben, die laut Elternrückmeldung erlaubt sind; Alternative mit eigenem Teller und Namen. Hände waschen, jedes Kind nur vom eigenen Teller, niemand füttert. Reste nach der Stunde entsorgen, Gekühltes nicht zurückstellen.\nOrganisation\n– Die Bildkarten aus k4 liegen auf den Tischen neben den Proben.",
+  "dida": {
+   "exemplar": "An der Milch erleben die Kinder, dass ein einziger Rohstoff durch Verarbeitung sehr verschiedene Lebensmittel ergibt. Dieses Muster kehrt bei Getreide, Äpfeln oder Kartoffeln wieder. Wer es kennt, fragt bei einem Lebensmittel, woraus es gemacht ist, und urteilt nicht nur nach dem Aussehen.",
+   "gegenwart": "Joghurt, Käse und Butterbrot liegen in vielen Brotdosen, oft unter Namen aus der Werbung. Sechsjährige wissen selten, dass dahinter dieselbe Milch steht. Sie haben klare Vorlieben und reagieren auf Fremdes schnell mit Ablehnung, woran sich faires Probieren üben lässt.",
+   "zukunft": "Das Untersuchen mit mehreren Sinnen und in fester Reihenfolge ist die erste Form des Beobachtens, die bei Versuchen wieder gebraucht wird. Der Oberbegriff Milchprodukt trägt später die Ernährungspyramide, den Weg von der Kuh in die Molkerei und das Herstellen von Quark.",
+   "struktur": "Aus Milch entstehen durch unterschiedliche Verarbeitung Joghurt, Quark, Käse und Butter. Aussehen, Geruch, Festigkeit und Geschmack ändern sich, die Herkunft bleibt. Die Sinne liefern die Unterschiede, das Wissen über die Herstellung stiftet die Verwandtschaft.",
+   "zugang": "Die ausgeschütteten Verpackungen sind aus dem eigenen Kühlschrank bekannt und werfen sofort die Frage auf, was darin steckt. Gekostet wird in kleinen Portionen mit allen Sinnen. Das Augen-zu-Rätsel macht aus dem Probieren ein Spiel, das Wörter verlangt.",
+   "bildung": "Die Kinder erfahren, dass ihr eigener Körper mit Augen, Nase, Haut und Zunge Auskunft über Dinge gibt und dass verschiedene Menschen verschieden schmecken. Sie lernen, etwas Ungewohntes zu prüfen, bevor sie urteilen, und das Urteil anderer stehen zu lassen.",
+   "reduktion": "Fünf Proben stehen für die Vielfalt, Sauermilchgetränke, Frischkäsesorten und Sahne bleiben weg. Wie genau Bakterien oder Lab wirken, wird nicht erklärt. „Aus der Sahne der Milch wird Butter“ genügt und ist richtig. Gesundheitswerte und Zucker sind Thema anderer Stunden.",
+   "lernaufgabe": "„Finde mit deinen Sinnen heraus, was die Familienmitglieder unterscheidet, und entscheide, wer dazugehört.“ Die Kinder sammeln Unterschiede und müssen sie dann mit einer Gemeinsamkeit zusammenbringen. Der Apfelsaft als Gast verlangt, die Zugehörigkeit zu begründen.",
+   "methodik": "Alle probieren zur gleichen Zeit dieselbe Probe; bei freiem Kosten würde ein Kind mit allem beginnen und die Wörter gingen im Durcheinander unter. Die Gruppentische ersparen langes Anstehen, weil die Tabletts fertig sind. Erst nach dem Kosten wird die Familie gelegt, damit die Verwandtschaft eine Überraschung über erlebte Unterschiede ist.",
+   "diff": "Alle untersuchen, raten und legen. Basis zeigt Gesten, probiert nach Wahl und zeigt auf Bildkarte oder Verpackung. Erweitert vergleicht zwei Proben und stellt mit zwei Wörtern ein Rätsel. Die Lehrkraft entscheidet während der Proben: Wer von sich aus ganze Sätze bildet, bekommt beim Rätsel die Beschreiberrolle.",
+   "schwierig": "Ein Kind ruft „igitt“: ruhig den Ersatzsatz „Ich mag es nicht so“ sagen lassen. Ein Kind will nichts kosten: riechen und fühlen lassen, nie drängen. „Butter ist keine Milch, sie ist gelb“: auf die Sahne verweisen, die aus Milch kommt, und die Verpackung am Rand noch einmal aufnehmen.",
+   "momente": "Beim Kosten: Wartet das Kind die Reihenfolge ab und findet ein passendes Wort? Beim Rätsel: Reicht seine Beschreibung dem Partnerkind? Am Familienbild: Begründet es den Saft mit der Herkunft oder nur mit der Farbe? Daran zeigt sich, ob „aus Milch“ verstanden ist."
+  },
+  "ziele": [
+   "Der Schüler kann an den fünf Proben nacheinander in der Reihenfolge Sehen, Riechen, Fühlen, Kosten Milch und Milchprodukte untersuchen.",
+   "Der Schüler kann mit den Wortkarten und ihren Gesten passend eine Eigenschaft jeder Probe beschreiben.",
+   "Der Schüler kann am Familienbild mit den Verpackungen mit Begründung Lebensmittel aus Milch von einem Getränk ohne Milch unterscheiden.",
+   "Der Schüler kann beim Probieren rücksichtsvoll die Probierregeln einhalten."
+  ]
+ },
+ "blaetter": []
+}

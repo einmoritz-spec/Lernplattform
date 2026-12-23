@@ -1,0 +1,515 @@
+{
+ "thema": "deutsch/satzzeichen",
+ "titel": "Ein Löffel? Ein Löffel. Hört ihr den Unterschied?",
+ "kurz": "Beim Fühlsack-Raten und im Echo-Spiel hören die Kinder, wie eine Frage klingt, und legen zu jedem Satz Punkt oder Fragezeichen.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Frage und Aussage an der Stimme unterscheiden und ihnen Fragezeichen oder Punkt zuordnen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Sprache und Sprachgebrauch untersuchen",
+   "quelle": {
+    "id": "th26-d-experimentieren",
+    "t": "die Wirkung von Satzzeichen auf Bedeutung und Betonung erfassen (Prosodie)"
+   }
+  },
+  "grobziel2": "Beim Zuhören aus dem Klang der Stimme erschließen, ob jemand fragt oder etwas sagt",
+  "grobMeta2": {
+   "th": [
+    "methode",
+    "sozial"
+   ],
+   "kb": "Zuhören",
+   "quelle": {
+    "id": "th26-d-6",
+    "t": "Mimik, Gestik und stimmliche Gestaltung deuten"
+   }
+  },
+  "kinderziel": "Heute hören wir, ob jemand fragt oder etwas sagt, und finden dafür zwei Zeichen.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Hören kurzer Sätze",
+     "mass": "sicher",
+     "inhalt": "Frage und Aussage",
+     "op": "unterscheiden"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "kb": "Zuhören",
+    "diff": {
+     "an": true,
+     "basis": "durch Schulterzucken bei der Frage und Stillsitzen bei der Aussage",
+     "erw": "auch bei Sätzen mit gleichen Wörtern hintereinander ohne Gesichtsausdruck der Lehrkraft"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Fühlsack-Spiel",
+     "mass": "mit passender Stimme",
+     "inhalt": "eine Ja-Nein-Frage und eine Antwort",
+     "op": "sprechen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "mit den Fragen „Ist es …?“ vom Satzanfang und der Antwort „Ja, es ist …“",
+     "erw": "mit eigenen Fragen ohne Satzanfang und mit ganzen Antwortsätzen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "zu einem gehörten Satz",
+     "mass": "richtig",
+     "inhalt": "die Karte mit Punkt oder Fragezeichen",
+     "op": "zuordnen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf eine von zwei Zeichenkarten",
+     "erw": "auch mit der dritten Karte „!“ und durch Schreiben des Zeichens in die Luft und ins Heft"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am gemeinsamen Plakat",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "woran man eine Frage beim Hören erkennt"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "durch Vorsprechen eines Beispiels mit gehobener oder gesenkter Stimme",
+     "erw": "an zwei gleichen Wortfolgen mit verschiedener Bedeutung"
+    }
+   }
+  ],
+  "vorher": [
+   {
+    "t": "Zeichenkarten drucken und ausschneiden, 8 Stoffsäckchen füllen: für die Gruppen Löffel, Zapfen, Schwamm, Ball, Baustein, Stein, für den Kreis Schlüssel und Walnuss",
+    "tage": 2
+   },
+   {
+    "t": "Das Echo-Spiel laut üben: Aussage mit sinkender, Frage mit steigender Stimme",
+    "tage": 1
+   },
+   {
+    "t": "Plakat mit zwei Hälften vorbereiten: links „.“, rechts „?“",
+    "tage": 1
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Derselbe Satz, zwei Gesichter",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Vormachen"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Hält stumm die Karten „.“ und „?“ hoch.\nSagt zu einem Kind mit sinkender Stimme: „Du hast einen Hund.“ und dann mit steigender: „Du hast einen Hund?“\nFragt: „War das beides gleich?“\nZeigt die Bewegung: bei der Aussage still sitzen, bei der Frage die Schultern heben.\nSpricht sechs Sätze von der Karte „Echo-Sätze“ und lässt reagieren. Sagt: „Heute werden eure Ohren zu Zeichen-Spürern.“",
+    "kinder": "Schauen und raten: „Das ist ein Punkt!“\nSagen: „Nein, beim zweiten will sie es wissen.“\nMachen die Bewegung mit und heben die Schultern, wenn die Stimme nach oben geht.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Große Zeichen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Echo-Sätze"
+     }
+    ],
+    "kommentar": "Gleiche Wörter, verschiedene Stimme: So hängt der Unterschied nur am Klang. Die Bewegung macht sichtbar, wer ihn hört.",
+    "kommentarAp": "Alle reagieren mit dem Körper gleichzeitig, niemand muss vorn etwas sagen. Ein Lachen beim Hundesatz gehört dazu."
+   },
+   {
+    "phase": "Was steckt im Sack? Wir fragen gemeinsam",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Lernspiel",
+     "Vormachen"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Legt die zwei Zeichenkarten in die Mitte. Gibt einem Kind ein Säckchen: „Fühle, aber sag nicht, was es ist.“\nMacht eine Frage vor und tippt dabei auf „?“: „Ist es weich?“ Die Antwort bekommt „.“: „Nein, es ist hart.“\nLässt weitere Kinder fragen und antworten, jedes Mal mit Tippen.\nSagt: „Nur Fragen, auf die man mit Ja oder Nein antwortet.“\nDas fühlende Kind zieht den Gegenstand heraus, wenn er erraten ist.",
+    "kinder": "Ein Kind fühlt. Die anderen fragen: „Ist es rund?“, „Ist es aus Holz?“\nDas fühlende Kind antwortet im ganzen Satz: „Ja, es ist rund.“\nTippen beim Sprechen auf die passende Karte.\nStaunen, wenn der Gegenstand herauskommt.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Große Zeichen"
+     },
+     {
+      "typ": "frei",
+      "name": "2 eigene Säckchen für den Kreis (Schlüssel, Walnuss)"
+     }
+    ],
+    "kommentar": "Das Tippen verbindet jede Äußerung sofort mit einem Zeichen. Ja-Nein-Fragen sind gewählt, weil bei ihnen die Stimme am deutlichsten steigt.",
+    "kommentarAp": "Das Geheimnis im Sack hält alle bei der Sache. Fragen dürfen alle, auch wenn sie ganz kurz sind."
+   },
+   {
+    "phase": "Fühlsäcke in Vierergruppen",
+    "min": 10,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Lernspiel",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Gibt jeder Gruppe ein Säckchen und je eine Karte „.“ und „?“.\nSagt: „Ein Kind fühlt, die anderen fragen. Wer spricht, legt erst die passende Karte auf den Tisch.“\nLässt nach jeder Runde die Säcke im Kreis weitergeben, ein neues Kind fühlt.\nHört bei jeder Gruppe zu und spricht einen Satz falsch nach: „So?“",
+    "kinder": "Fühlen blind, fragen und antworten.\nLegen vor dem Sprechen die Karte hin und prüfen mit den Ohren: „Das war eine Frage, nimm das Fragezeichen.“\nZeigen am Ende den Gegenstand, geben den Sack weiter.\nJedes Kind fühlt einmal.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "6 Säckchen mit Gegenständen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Zeichenkarten für die Tische"
+     }
+    ],
+    "kommentar": "Die Karte vor dem Satz zwingt zum Nachdenken, bevor gesprochen wird. Die Gruppe prüft mit den Ohren und korrigiert sich selbst.",
+    "kommentarAp": "In der Vierergruppe kommt jedes Kind oft zu Wort, auch ein leises. Das Weitergeben ist ein klares Ritual.",
+    "auftrag": [
+     "10 Minuten",
+     "fühlen, fragen, antworten",
+     "zu viert",
+     "Zeichenkarten und Satzanfang „Ist es …?“",
+     "Jedes Kind hat einmal gefühlt",
+     "Gruppe prüft mit den Ohren die Karte",
+     "Ratet, was im Sack ist."
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Fragt mit dem Satzanfang „Ist es …?“ und legt dazu die Karte „?“. Beim Antworten legt es die Karte „.“."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Stellt eigene Fragen und prüft, ob die Karte der anderen zur Stimme passt."
+     }
+    ]
+   },
+   {
+    "phase": "Echo-Spiel mit Bewegung",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Lernspiel",
+     "Bewegungspause"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Spricht Sätze von der Karte und lässt sie als Echo wiederholen: „Es schneit.“ / „Es schneit?“\nBei der Frage stehen die Kinder auf die Zehenspitzen, beim Punkt gehen sie in die Knie.\nGibt den sicheren Kindern die Karte „!“: „Und wie klingt das? Es schneit!“\nRuft zum Schluss ein Kind nach vorn, das ansagt.",
+    "kinder": "Sprechen das Echo mit derselben Stimme nach.\nRecken sich bei der Frage, gehen beim Punkt in die Knie.\nSichere Kinder halten die Karte „!“ und rufen begeistert.\nEin Kind wird Ansager.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Echo-Sätze"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Ausrufezeichen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Große Zeichen"
+     }
+    ],
+    "kommentar": "Nachsprechen übt die Stimmführung, ohne dass man lesen muss. Das Ausrufezeichen ergänzt für Sichere die dritte Satzart.",
+    "kommentarAp": "Nach dem Sitzen kommt Bewegung. Mitzumachen ist möglich, auch ohne laut zu sprechen."
+   },
+   {
+    "phase": "Unser Zeichen-Plakat",
+    "min": 7,
+    "soz": [
+     "ea",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben",
+     "Präsentation"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Gibt jedem Kind einen kleinen Zettel: „Male etwas aus dem Sack oder etwas anderes.“\nFragt: „Sagst du etwas darüber, oder fragst du? Klebe dein Bild auf die passende Seite.“\nLässt drei Kinder ihr Bild zeigen und den Satz sprechen.\nWer fertig ist, malt das Zeichen dazu.",
+    "kinder": "Malen ein Ding, zum Beispiel einen Zapfen.\nEntscheiden sich und kleben: „Ein Zapfen.“ links oder „Ein Zapfen?“ rechts.\nSprechen ihren Satz vor.\nSchnelle Kinder schreiben „.“ oder „?“ daneben.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Plakat mit zwei Hälften und kleine Zettel"
+     },
+     {
+      "typ": "frei",
+      "name": "Klebstoff und Buntstifte"
+     }
+    ],
+    "kommentar": "Jedes Kind trifft eine eigene Entscheidung und kann sie vorsprechen. Das Plakat sichert die beiden Zeichen mit Bildern.",
+    "kommentarAp": "Jedes Bild hängt, das gibt ein gemeinsames Ergebnis. Wer mag, spricht, die anderen hängen still auf.",
+    "auftrag": [
+     "7 Minuten",
+     "malen und aufkleben",
+     "allein",
+     "Zeichenkarten als Vorbild",
+     "Bild klebt auf einer Plakatseite",
+     "Kind spricht seinen Satz passend vor",
+     "Male etwas und ordne es dem Zeichen zu."
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Malen und das Bild auf die Seite kleben, deren Satz die Lehrkraft vorspricht."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Das Zeichen selbst danebenschreiben, bei Zeit zwei Bilder: eines je Seite."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Woran hört man die Frage?",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Zeigt das Plakat und sagt: „Ein Ball.“ und „Ein Ball?“ Fragt: „Wie habt ihr gemerkt, welche Frage war?“\nLässt ein Kind selbst beides sprechen und die anderen zeigen die Karte.\nFragt: „Und wenn man es liest, wo sieht man es dann?“\nSagt: „Wenn ihr das Fragezeichen seht, geht die Stimme bei Ja-Nein-Fragen nach oben.“\nDaumenprobe: „Ich konnte die Frage hören.“",
+    "kinder": "Sagen: „Am Schluss ging die Stimme hoch.“\nSprechen beides und lassen raten.\nZeigen auf die Zeichen am Ende: „Da hinten steht das Zeichen.“\nZeigen den Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Plakat mit zwei Hälften"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Große Zeichen"
+     }
+    ],
+    "kommentar": "Der Schluss holt die Regel über das Ohr zurück zum Zeichen in der Schrift. Die Regel wird nur für Ja-Nein-Fragen behauptet.",
+    "kommentarAp": "Die Daumenprobe erlaubt ein ehrliches „noch nicht“ ohne Worte."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Frage oder Ausruf?",
+   "min": 4,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    1,
+    2
+   ],
+   "lehrer": "Sagt: „Flüstert eurem Nachbarn ein Wort als Frage, dann als Ausruf: Eis? Eis! Der andere zeigt, was er gehört hat.“",
+   "kinder": "Flüstern abwechselnd „Eis?“ und „Eis!“, auch mit „Mama“ oder „Pause“.\nZeigen die Schultern hoch oder die Faust nach vorn.",
+   "medien": [],
+   "kommentar": "Lohnt sich, wenn die Gruppen schnell fertig sind. Das Spiel mit nur einem Wort zeigt, dass die Stimme auch ohne ganzen Satz die Bedeutung ändert."
+  },
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Große Zeichen",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Punkt",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'><circle cx='100' cy='150' r='26' fill='black'/></svg>"
+     },
+     {
+      "v": "Fragezeichen",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'><path d='M55 62 C55 8 150 8 150 62 C150 100 102 98 102 135' fill='none' stroke='black' stroke-width='26' stroke-linecap='round'/><circle cx='102' cy='175' r='17' fill='black'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Zeichenkarten für die Tische",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'><circle cx='100' cy='150' r='26' fill='black'/></svg>"
+     },
+     {
+      "v": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'><path d='M55 62 C55 8 150 8 150 62 C150 100 102 98 102 135' fill='none' stroke='black' stroke-width='26' stroke-linecap='round'/><circle cx='102' cy='175' r='17' fill='black'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Ausrufezeichen",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "erw",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'><path d='M100 20 L100 125' stroke='black' stroke-width='28' stroke-linecap='round'/><circle cx='100' cy='175' r='18' fill='black'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Echo-Sätze",
+    "art": "text",
+    "text": "Aussage: Stimme geht am Ende nach unten. Frage: Stimme geht nach oben.\n\n1. Du hast einen Hund. / Du hast einen Hund?\n2. Es schneit. / Es schneit?\n3. Ein Löffel. / Ein Löffel?\n4. Wir gehen raus. / Wir gehen raus?\n5. Mia malt. / Mia malt?\n6. Die Suppe ist heiß. / Die Suppe ist heiß?\n\nFür die Karte „!“ (kräftig): Es schneit! Ein Löffel! Wir gehen raus!"
+   }
+  ],
+  "sachanalyse": "Zeichen am Satzende\n– Der Aussagesatz schließt mit einem Punkt, die Stimme geht am Ende nach unten [[gsg 106, 107]]\n– Bei Fragen, die man mit Ja oder Nein beantwortet, geht die Stimme vor allem nach oben, bei W-Fragen sinkt sie meist [[gramintk]] [[gsg 108, 109]]\n– Das Fragezeichen kann aus einem wie eine Aussage gebauten Satz eine Frage machen [[grampunkt]] [[betzdroll20 138–139]]\n– Ein Ausrufezeichen gibt einer Äußerung Nachdruck [[grampunkt]] [[betzdroll20 138–139]]\nWozu Zeichen dienen\n– Satzzeichen machen beim Lesen sichtbar, wo ein Satz endet und welche Satzart vorliegt [[hgr 10]]\n– Satzschlusszeichen gehören zu dem, was in der Grundschule vor allem gelernt wird [[hgr 11]]\n– Auch eine Äußerung ohne vollständigen Satzbau kann mit einem Punkt abgeschlossen werden [[grampunkt]]",
+  "material": "8 Stoffsäckchen mit je einem Gegenstand (Löffel, Zapfen, Schwamm, Ball, Baustein, Stein, Schlüssel, Walnuss), 1 Plakat mit zwei Hälften, 24 kleine Zettel, Buntstifte, Klebstoff",
+  "notizen": "Plan B\n– Gruppen kommen nicht zurecht: Alle spielen weiter im Sitzkreis, die Lehrkraft legt die Karte.\n– Zeit knapp: Das Plakat wird nur mit den Kindern beklebt, die schon fertig sind, der Rest folgt am nächsten Tag.\nErwartete Ergebnisse\n– Frage: Stimme geht am Ende nach oben, Zeichen „?“. Aussage: Stimme geht nach unten, Zeichen „.“.\nSicherheit\n– Keine spitzen Gegenstände in die Säckchen, Löffel aus Holz. Vor der Walnuss nach Nussallergien fragen, sonst einen Korken nehmen.\n– Zapfen und Stein nicht werfen.\nOrganisation\n– Säcke nummerieren, im Uhrzeigersinn weitergeben.\n– Stimme der Lehrkraft beim Vorsprechen ohne Gesichtsmimik halten, damit die Kinder hören.",
+  "lernvoraussetzungen": "Die Kinder können kurze Sätze nachsprechen, zuhören und reihum an der Reihe warten. Lesen und Schreiben sind nicht nötig.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Sätze deutlich nachsprechen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "eine Frage an andere stellen und auf die Antwort warten",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "Zeichen auf Karten wiedererkennen",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Manche Kinder heben die Stimme auch bei Aussagen, wenn sie unsicher sind."
+    },
+    {
+     "t": "Manche Kinder halten jede Frage für einen Satz mit „wo“ oder „was“."
+    }
+   ],
+   "kons": [
+    {
+     "art": "diff",
+     "t": "Satzanfang „Ist es …?“ und Bewegung als Hilfe"
+    },
+    {
+     "art": "diff",
+     "t": "Karte „!“ und Schreiben des Zeichens für sichere Kinder"
+    },
+    {
+     "art": "sprache",
+     "t": "Für Kinder mit Deutsch als Zweitsprache die Sätze mehrfach vorsprechen"
+    },
+    {
+     "art": "material",
+     "t": "Säckchen aus Stoff, damit man nichts sieht"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "dida": {
+   "exemplar": "Punkt und Fragezeichen stehen für alle Satzzeichen, die etwas über die Absicht eines Satzes verraten. An zwei gleichen Wörtern mit anderer Stimme erleben die Kinder, dass Zeichen nicht Schmuck sind, sondern etwas Gehörtes festhalten.",
+   "gegenwart": "„Du hast Hunger?“ oder „Gehen wir raus?“ hören die Kinder ständig und antworten richtig darauf, ohne die Regel zu kennen. Beim ersten eigenen Schreiben in diesem Schuljahr setzen sie am Ende oft gar nichts, weil ihnen der Zweck noch nicht klar ist.",
+   "zukunft": "In Klasse 2 setzen die Kinder beim Schreiben Punkt und Fragezeichen, ab Klasse 3 kommen wörtliche Rede und Komma dazu. Wer früh verbindet, dass Zeichen den Klang zeigen, liest später auch betont vor und prüft eigene Texte mit dem Ohr.",
+   "struktur": "Die Stimme, die Absicht und das Zeichen hängen zusammen: Wer etwas wissen will, hebt die Stimme und in der Schrift steht „?“. Wer etwas feststellt, senkt sie und setzt „.“. Die Wörter allein entscheiden das nicht.",
+   "zugang": "Gleiche Sätze in zwei Stimmen überraschen und lassen die Kinder sofort mitmachen. Der Fühlsack gibt echten Grund zu fragen: Die Antwort wird gebraucht. Das Ja-Nein-Raten erzeugt viele kurze Fragen und Antworten.",
+   "reduktion": "Nur Fragen, auf die man mit Ja oder Nein antwortet, werden mit der steigenden Stimme verbunden, denn W-Fragen klingen meist anders. Ausrufe stehen nur als Angebot für Sichere. Lesen und Rechtschreibung bleiben außen vor. Die Vereinfachung bleibt richtig, weil kein Satz behauptet, jede Frage steige an.",
+   "methodik": "Erst gemeinsam hören, dann im Kreis fragen, dann in Gruppen selbst entscheiden und zuletzt ein Bild zuordnen. So wächst die Eigenverantwortung schrittweise. Die Karte liegt vor dem Sprechen, damit die Kinder das Zeichen bewusst wählen, statt es nachträglich zu raten. Ein Arbeitsblatt zum Ankreuzen würde das Hören ersetzen.",
+   "diff": "Alle hören, fragen und kleben. Basis: Satzanfang, Zeigen auf zwei Karten, Bewegung. Erweitert: eigene Fragen, Karte „!“, Zeichen selbst schreiben. Die Lehrkraft entscheidet beim Fühlsack: Wer ohne Satzanfang fragt und die Karte richtig legt, erhält die Karte „!“.",
+   "schwierig": "Die Stimme geht bei Aussagen mit: noch einmal leise in die Knie gehen und nachsprechen. Ein Kind fragt mit „Was“: freundlich eine Ja-Nein-Frage daraus machen. Die Gruppe legt immer „?“: die Antwortsätze extra mit der Punktkarte markieren."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können beim Hören kurzer Sätze sicher Frage und Aussage unterscheiden.",
+   "Die Schülerinnen und Schüler können beim Fühlsack-Spiel mit passender Stimme eine Ja-Nein-Frage und eine Antwort sprechen.",
+   "Die Schülerinnen und Schüler können zu einem gehörten Satz richtig die Karte mit Punkt oder Fragezeichen zuordnen.",
+   "Die Schülerinnen und Schüler können am gemeinsamen Plakat mit eigenen Worten erklären, woran man eine Frage beim Hören erkennt."
+  ]
+ },
+ "blaetter": []
+}

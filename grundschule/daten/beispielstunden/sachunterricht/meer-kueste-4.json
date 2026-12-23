@@ -1,0 +1,617 @@
+{
+ "thema": "sachunterricht/meer-kueste",
+ "titel": "Reisebüro Meer: Nordsee oder Ostsee für Familie Kaya?",
+ "kurz": "Als Reisebüro beraten die Kinder Familien: Wo kommt und geht das Wasser, wo ist es wenig salzig, und welches Meer passt zu welchem Wunsch?",
+ "klasse": "2",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Nordsee und Ostsee als zwei verschiedene Gewässer an Ebbe und Flut und am Salzgehalt unterscheiden",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-4",
+    "t": "Gewässerarten unterscheiden"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, was Nordsee und Ostsee unterscheidet, und rate einer Familie, wohin sie fahren kann.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "auf der Deutschlandkarte",
+     "mass": "richtig",
+     "inhalt": "die Nordsee und die Ostsee",
+     "op": "zeigen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit den Farbpunkten auf der Karte",
+     "erw": "mit dem Weg von unserem Ort zu beiden Meeren"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "im Spiel mit dem blauen Tuch",
+     "mass": "in der richtigen Reihenfolge",
+     "inhalt": "das Kommen und Gehen des Wassers bei Ebbe und Flut",
+     "op": "darstellen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "als Teil der Gruppe, die das Tuch bewegt",
+     "erw": "als Ansagerin oder Ansager mit den Wörtern Ebbe und Flut"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit den Bildkarten des eigenen Teams",
+     "mass": "mindestens an einem Merkmal",
+     "inhalt": "den Unterschied zwischen Nordsee und Ostsee",
+     "op": "erklären"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit der eigenen Bildkarte und dem Satz „Bei uns …“",
+     "erw": "mit zwei Merkmalen im Vergleich beider Meere"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "als Reisebüro im Beratungsgespräch",
+     "mass": "mit einem „weil“-Satz",
+     "inhalt": "einer Familie ein passendes Meer",
+     "op": "empfehlen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "bei einem Wunsch auf der Wunschkarte",
+     "erw": "bei zwei Wünschen, die nicht zusammenpassen, und mit der Uhrzeit aus dem Gezeitenplan"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Wo ist das Meer hin?",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vorlesen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Liest den Brief von Familie Kaya vor.\nFragt: „Kann ein Meer weg sein?“ Sammelt Vermutungen.\nZeigt auf der Deutschlandkarte die beiden blauen Flächen im Norden, nennt Nordsee und Ostsee und klebt je einen Punkt auf.\nSagt: „Ihr seid heute Reisebüro. Ihr müsst herausfinden, an welchem Meer das Wasser wegläuft.“",
+    "kinder": "Hören zu und vermuten, zum Beispiel „Jemand hat es ausgetrunken“, „Der Wind hat es weggeschoben“, „Es kommt wieder“.\nZeigen beide Meere und den eigenen Ort.\nWiederholen den Auftrag.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Brief von Familie Kaya"
+     },
+     {
+      "typ": "frei",
+      "name": "Deutschlandkarte, 2 Klebepunkte"
+     }
+    ],
+    "kommentar": "Der Brief stellt eine echte Frage und macht die Kinder zu Fachleuten, die antworten müssen. Die Karte gibt den Meeren einen Platz."
+   },
+   {
+    "phase": "Ebbe und Flut mit dem großen Tuch",
+    "min": 12,
+    "soz": [
+     "kl"
+    ],
+    "ort": "im Schulhaus",
+    "methoden": [
+     "Rollenspiel",
+     "Vormachen"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Legt im Flur ein blaues Tuch als Meer und eine Bank als Land aus.\nSagt: „Ebbe: Das Wasser geht. Das dauert ungefähr sechs Stunden.“ Sechs Kinder ziehen das Tuch langsam zurück und zählen bis 6.\n„Flut: Das Wasser kommt wieder, wieder ungefähr sechs Stunden.“\nStellt danach eine Kinderfigur ins Watt: „Was muss sie tun, bevor das Wasser kommt?“\nErklärt: „Dahinter steckt vor allem der Mond. Er zieht am Wasser.“",
+    "kinder": "Ziehen das Tuch zurück und wieder vor und zählen.\nDie Hälfte beobachtet vom Land aus, dann wird getauscht.\nSagen: „Zurückgehen, bevor das Wasser kommt.“\nSprechen mit: „Ebbe geht, Flut kommt.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 großes blaues Tuch, 1 Bank"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Kinderfigur"
+     }
+    ],
+    "kommentar": "Die langsame Bewegung macht einen Vorgang sichtbar, den man nicht in einem Bild sehen kann. Das Zählen erinnert an die lange Dauer."
+   },
+   {
+    "phase": "Expertenteams: Was gibt es an unserem Meer?",
+    "min": 18,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Gruppenpuzzle"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Bildet 6 Teams: 3 Teams Nordsee, 3 Teams Ostsee. Gibt jedem Team seine vier Karten, jedes Kind eine.\nLässt jede Karte dreimal leise lesen und einmal dem Team erklären.\nTauscht dann: Je zwei Kinder eines Nordseeteams gehen zu einem Ostseeteam und umgekehrt: „Erzählt euch, was anders ist.“\nGeht herum und fragt: „Gibt es das bei euch auch?“",
+    "kinder": "Lesen ihre Karte, erklären sie dem Team.\nBesuchen ein anderes Team, erzählen „Bei uns …“ und hören zu.\nZurück im Team sagen sie, was sie gehört haben: „Bei der Ostsee bleibt das Wasser fast gleich hoch.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Nordsee-Karten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Ostsee-Karten"
+     }
+    ],
+    "kommentar": "Jedes Kind hat eine Karte, die nur es selbst erklären kann. Der Wechsel zwingt zum Vergleich, nicht nur zum Aufzählen.",
+    "auftrag": [
+     "18 Minuten",
+     "Lest eure Karte und erzählt sie weiter.",
+     "Erst im Team, dann im Besuch",
+     "Bildkarte mit kurzen Sätzen",
+     "Fertig, wenn jedes Kind einen Unterschied nennen kann.",
+     "Im Stammteam erzählen die Besucher, was sie gehört haben.",
+     "Meer-Karten"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Hat eine Karte mit einem Satz und zeigt beim Erzählen auf das Bild."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Vergleicht eine Nordsee- mit der passenden Ostsee-Karte: Was ist gleich, was anders?"
+     }
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Welches Meer?",
+    "min": 4,
+    "soz": [
+     "kl"
+    ],
+    "ort": "im Schulhaus",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Ruft Merkmale: „Das Wasser geht weit weg“, „Kaum Salz im Vergleich“, „Kreidefelsen“, „Watt“.\nLinke Seite ist Nordsee, rechte Ostsee.",
+    "kinder": "Laufen zur passenden Seite und rufen den Namen des Meeres.",
+    "medien": [],
+    "kommentar": "Die Kinder wiederholen die Merkmale mit dem ganzen Körper und kommen aus dem Sitzen."
+   },
+   {
+    "phase": "Im Reisebüro: Wir beraten",
+    "min": 18,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Rollenspiel",
+     "Partnerinterview"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Stellt drei Tische als Reisebüros auf. Macht eine Beratung mit einem Kind vor: „Was wünschen Sie?“ … „Dann rate ich Ihnen …, weil …“.\nTeilt die Teams: Drei sind zuerst Büro, drei Familien mit Wunschkarte. Jedes Büro hat je einen Satz Nordsee- und Ostsee-Karten.\nTauscht nach 8 Minuten die Rollen.\nReicht schnellen Büros den Gezeitenplan: „Wann darf die Familie mit der Wattführung los?“",
+    "kinder": "Als Familie lesen sie ihren Wunsch vor und fragen nach.\nAls Büro suchen sie die passende Meerkarte, raten und begründen: „Fahren Sie an die Ostsee, weil das Wasser dort fast immer da ist.“\nErweitert lesen den Gezeitenplan: „Um 14 Uhr ist das Wasser weg. Die Führung startet um 12 Uhr.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Wunschkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Gezeitenplan"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Nordsee-Karten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Ostsee-Karten"
+     }
+    ],
+    "kommentar": "Beim Beraten müssen die Kinder ein Merkmal zu einem Wunsch in Beziehung setzen. Das ist mehr als Wiedergeben.",
+    "auftrag": [
+     "18 Minuten",
+     "Hört den Wunsch, ratet ein Meer und sagt weil.",
+     "Im Team, Büro und Familie wechseln",
+     "Meerkarten, Satzanfang auf der Wunschkarte",
+     "Fertig, wenn jedes Büro zwei Familien beraten hat.",
+     "Die Familie sagt, ob der Rat zum Wunsch passt.",
+     "Beratungen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Berät Familien mit einem Wunsch und legt die passende Meerkarte dazu."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Berät eine Familie mit zwei Wünschen, die nicht zusammenpassen, und liest den Gezeitenplan."
+     }
+    ]
+   },
+   {
+    "phase": "Unser Prospekt",
+    "min": 18,
+    "soz": [
+     "ga",
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Gibt jedem Team ein A3-Blatt, dreimal gefaltet: Titel, „Das gibt es bei uns“, „Unser Rat“.\nZeigt: Zwei Kinder malen, eines klebt die Karten auf, eines schreibt den Ratschlag.\nErinnert an die Regel für das Watt: „Nur mit Gezeitenplan und Wattführung.“",
+    "kinder": "Falten, malen und kleben die Karten auf.\nSchreiben einen Satz: „Fahren Sie an die …, weil …“.\nNordseeteams schreiben die Wattregel dazu.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Team 1 Blatt A3, Kleber, Buntstifte"
+     },
+     {
+      "typ": "frei",
+      "name": "die Meerkarten des Teams"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Wattregel und Satzanfang"
+     }
+    ],
+    "kommentar": "Im Prospekt wird das Gelernte für andere festgehalten. Ein Satz mit „weil“ sichert, dass die Empfehlung begründet bleibt.",
+    "auftrag": [
+     "18 Minuten",
+     "Gestaltet euren Prospekt mit Bildern und einem Rat.",
+     "In der Teamgruppe mit festen Aufgaben",
+     "Satzanfang auf der Karte, Wattregel",
+     "Fertig, wenn Titel, Bilder und Rat stehen.",
+     "Ein Nachbarteam liest den Rat vor und sagt, ob der Grund passt.",
+     "Prospekt"
+    ]
+   },
+   {
+    "phase": "Reflexion: Was raten wir Familie Kaya?",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     3,
+     4
+    ],
+    "lehrer": "Liest den Brief noch einmal: „Wohin fährt Familie Kaya?“\nZeigt die beiden Punkte auf der Karte und lässt zwei Büros ihren Rat vorstellen.\nFragt: „Was hat sich an eurer Vermutung vom Anfang geändert?“\nDaumenprobe: „Ich kann einen Unterschied zwischen Nordsee und Ostsee nennen.“",
+    "kinder": "Zeigen die Meere und stellen ihren Rat vor.\nSagen: „Das Meer ist nicht weg. Es kommt wieder.“\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Brief von Familie Kaya"
+     },
+     {
+      "typ": "frei",
+      "name": "die Prospekte"
+     },
+     {
+      "typ": "frei",
+      "name": "Deutschlandkarte"
+     }
+    ],
+    "kommentar": "Der Rückbezug auf den Brief zeigt den Kindern, dass sie die Anfangsfrage jetzt beantworten können."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Eine Postkarte zurück",
+   "min": 8,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Schreiben",
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    3,
+    4
+   ],
+   "lehrer": "Sagt: „Familie Kaya ist angekommen. Schreibt ihnen eine Postkarte: Woran merkst du, dass du an diesem Meer bist?“",
+   "kinder": "Schreiben zu zweit ein bis zwei Sätze und malen ein Merkmal, zum Beispiel Watt oder Kreidefelsen.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Paar 1 Karteikarte A6 und Stifte"
+    }
+   ],
+   "kommentar": "Lohnt sich für schnelle Teams nach dem Prospekt. Die Kinder wechseln die Sicht vom Berater zum Reisenden."
+  },
+  "vorher": [
+   {
+    "t": "Deutschlandkarte, blaues Tuch von etwa 2 mal 3 Metern und eine Bank besorgen",
+    "tage": 7
+   },
+   {
+    "t": "Karten drucken und schneiden, A3-Blätter falten",
+    "tage": 1
+   },
+   {
+    "t": "Flur oder Halle für das Tuchspiel klären",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Brief von Familie Kaya",
+    "art": "text",
+    "text": "Liebes Reisebüro,\nim letzten Sommer waren wir am Meer. Mina holte ein Eis. Als sie zurückkam, war das Wasser weg! Nur nasser Sand war da.\nDieses Jahr wollen wir wieder ans Meer. Wir wissen nur nicht, an welches.\nBitte helft uns!\nFamilie Kaya"
+   },
+   {
+    "id": "k2",
+    "name": "Nordsee-Karten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 3,
+    "liste": [
+     {
+      "v": "Ebbe und Flut: Das Wasser geht zurück und kommt wieder.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='3' stroke-linejoin='round' stroke-linecap='round'><path d='M5 40q11-14 22 0t22 0 22 0 22 0M5 62q11-14 22 0t22 0 22 0 22 0'/></svg>"
+     },
+     {
+      "v": "Sehr salzig: Das Wasser schmeckt stark nach Salz.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='3' stroke-linejoin='round' stroke-linecap='round'><path d='M30 30h40l6 55H24zM34 30V18h32v12'/><circle cx='42' cy='55' r='2'/><circle cx='56' cy='48' r='2'/><circle cx='60' cy='68' r='2'/><circle cx='40' cy='72' r='2'/><circle cx='50' cy='62' r='2'/></svg>"
+     },
+     {
+      "v": "Watt: Bei Ebbe liegt der Meeresboden frei.",
+      "r": "",
+      "bild": "bilder/sachunterricht/gewaesser-tpw/meer-kueste/wattwurm-spuren.webp"
+     },
+     {
+      "v": "Helgoland: eine Insel mit roten Felsen im Meer.",
+      "r": "",
+      "bild": "bilder/sachunterricht/gewaesser-tpw/meer-kueste/lange-anna.webp"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Ostsee-Karten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 3,
+    "liste": [
+     {
+      "v": "Das Wasser bleibt fast immer gleich hoch.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='3' stroke-linejoin='round' stroke-linecap='round'><path d='M5 40q11-14 22 0t22 0 22 0 22 0M5 62q11-14 22 0t22 0 22 0 22 0'/></svg>"
+     },
+     {
+      "v": "Wenig salzig: viel weniger Salz als die Nordsee.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='3' stroke-linejoin='round' stroke-linecap='round'><path d='M30 30h40l6 55H24zM34 30V18h32v12'/><circle cx='42' cy='55' r='2'/><circle cx='56' cy='48' r='2'/><circle cx='60' cy='68' r='2'/><circle cx='40' cy='72' r='2'/><circle cx='50' cy='62' r='2'/></svg>"
+     },
+     {
+      "v": "Sandstrand: An vielen Stellen liegt heller Sand.",
+      "r": "",
+      "bild": "bilder/sachunterricht/gewaesser-tpw/meer-kueste/sandstrand-ruegen.webp"
+     },
+     {
+      "v": "Rügen: eine Insel mit weißen Kreidefelsen.",
+      "r": "",
+      "bild": "bilder/sachunterricht/gewaesser-tpw/meer-kueste/kreidekueste-jasmund.webp"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Wunschkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Wir wollen im Watt laufen. Wohin? Büro: „Ich rate Ihnen …, weil …“",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Unser Kind will immer baden können, ohne auf das Wasser zu warten.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Mir brennt Salzwasser in den Augen. Ich möchte wenig Salz.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ich will rote Felsen mitten im Meer sehen.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ich will weiße Kreidefelsen sehen.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Zwei Wünsche: Wir wollen im Watt laufen, aber wenig Salz im Wasser.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Gezeitenplan",
+    "art": "text",
+    "text": "Ein Tag an der Nordsee (vereinfacht)\n\n 8 Uhr   Hochwasser: Das Wasser ist da.\n14 Uhr   Niedrigwasser: Das Wasser ist weit weg.\n20 Uhr   Hochwasser: Das Wasser ist wieder da.\n\nDie Wattführung startet 2 Stunden vor Niedrigwasser.\nWann geht es los?\n\nLösung für die Lehrkraft: 12 Uhr."
+   },
+   {
+    "id": "k6",
+    "name": "Wattregel und Satzanfang",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Ins Watt nur mit Gezeitenplan und Wattführung. Nie allein!",
+      "r": "",
+      "bild": "zeichen:nein"
+     },
+     {
+      "v": "Fahren Sie an die …, weil …",
+      "r": "",
+      "bild": "zeichen:schreiben"
+     }
+    ]
+   }
+  ],
+  "sachanalyse": "Zwei Meere\n– Die Nordsee ist über eine breite Öffnung und den Ärmelkanal mit dem Atlantik verbunden, die Ostsee ist ringsum von Festland umgeben [[tpw 34–36]]\n– Die Nordsee hat rund 3,5 % Salz, um Rügen sind es nur 0,8 bis 1 % [[tpw 34–36]]\n– Starke Gezeiten prägen die Nordsee, an der Ostsee sind sie kaum zu merken [[tpw 34–36]]\n– Die Ostsee hat im Süden auch Sandküsten und die Kreideküste auf Rügen [[tpw 34–36]]\nEbbe und Flut\n– Etwa sechs Stunden zieht sich das Wasser zurück, etwa sechs Stunden steigt es wieder, vor allem wegen der Anziehung des Mondes [[nlpgez]] [[gwf 43]]\n– Ebbe und Flut bezeichnen Zeiträume, die Wasserstände heißen Niedrigwasser und Hochwasser [[tpw 35]]\nKüste und Sicherheit\n– In Deutschland gibt es an der Nordsee eine Felsküste nur auf Helgoland [[tpw 34–36]]\n– Als gute Startzeit für eine Wattwanderung gilt etwa zwei Stunden vor Niedrigwasser, nie bei steigendem Wasser [[tpw 52]]\n– Ins Watt geht man nicht allein, und Führungen kennen die gefährlichen Stellen [[tpw 52]]",
+  "lernvoraussetzungen": "Die Kinder können kurze Sätze lesen und schreiben, eine Karte als Bild von oben betrachten und im Team Aufgaben übernehmen. Meererfahrung ist nicht nötig.",
+  "lv": {
+   "vw": [
+    {
+     "t": "kurze Sätze selbst lesen und weitererzählen",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "Uhrzeiten zur vollen Stunde lesen",
+     "kb": "sach",
+     "tz": [
+      4
+     ]
+    },
+    {
+     "t": "in der Gruppe Rollen annehmen und wechseln",
+     "kb": "selbst",
+     "tz": [
+      2,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Ebbe und Flut werden mit Wind oder Wellen erklärt."
+    },
+    {
+     "t": "Nordsee und Ostsee sind dasselbe Meer."
+    },
+    {
+     "t": "Ebbe heißt, das Wasser ist ganz weg."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Kurze Karten und Satzanfang für Kinder, die noch langsam lesen",
+     "art": "diff"
+    },
+    {
+     "t": "Widersprüchliche Wünsche und Gezeitenplan für sichere Leserinnen und Leser",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter Ebbe, Flut, Watt, salzig beim Handeln sprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Teams vorher einteilen, damit in jedem ein sicher lesendes Kind sitzt",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "material": "Deutschlandkarte, 2 Klebepunkte, 1 blaues Tuch, 1 Bank, 1 Kinderfigur\nJe Team (6): 1 Blatt A3, Kleber, Buntstifte\nFür die Reserve: 12 Karteikarten A6",
+  "notizen": "Plan B\n– Zeit knapp: Prospekt nur mit Titel und Rat, ohne Malen.\n– Kein Flur: Tuch auf dem Boden zwischen den Tischen.\nErwartete Ratschläge\n– Watt laufen und rote Felsen: Nordsee. Immer baden, wenig Salz, weiße Kreidefelsen: Ostsee.\n– Zwei Wünsche: Beides geht an einem Ort nicht. Gut sind ein Kompromiss oder zwei Reisen.\nSicherheit und Organisation\n– Beim Tuchspiel Schuhe anlassen und nicht auf das Tuch treten.\n– Seehunde und Muscheln gibt es an beiden Meeren. Wenn Kinder das fragen, so bestätigen.",
+  "dida": {
+   "exemplar": "Nordsee und Ostsee zeigen, dass zwei Gewässer mit demselben Namen „Meer“ sehr verschieden sein können. Vergleichen nach wenigen Merkmalen lässt sich auf Teich und Bach oder auf zwei Landschaften übertragen.",
+   "gegenwart": "Viele Kinder waren an einem Meer oder kennen es aus Geschichten und Bildern. Dass das Wasser an einem Strand verschwinden kann, überrascht alle, die nur Badesee oder Freibad kennen.",
+   "zukunft": "Ebbe und Flut, Salz und Küstenformen werden in Klasse 3 und 4 beim Watt, beim Küstenschutz und auf der Karte wieder gebraucht.",
+   "struktur": "Die Lage zum offenen Ozean hängt mit Salz und Gezeiten zusammen: Die Nordsee ist offen, salzig und bewegt, die Ostsee fast eingeschlossen und süßer. Aus den Gezeiten folgen Watt und Zeitplanung.",
+   "zugang": "Der Brief mit dem verschwundenen Meer ist ein Rätsel, das Kinder beantworten wollen. Rolle, Karte und Tuch geben drei Zugänge: hören, sehen, sich bewegen.",
+   "reduktion": "Ausgewählt sind Ebbe und Flut, Salzgehalt und je zwei Küstenbilder. Tidenhub, Springflut, Bodden und Zahlen zum Salz bleiben weg. „Wenig salzig“ ersetzt die Prozentwerte, „Der Mond zieht am Wasser“ die ganze Erklärung der Flutberge. Beides ist vereinfacht, aber nicht falsch.",
+   "methodik": "Zuerst wird das Phänomen gespielt, dann verglichen und erst beim Beraten angewandt. Ein Arbeitsblatt zum Ankreuzen würde nur Wissen abfragen. Vier Karten je Team geben jedem Kind eine eigene Aufgabe, der Besuch verlangt Zuhören. Das Reisebüro braucht einen Grund, sonst hat die Familie nichts davon.",
+   "diff": "Alle erklären eine Karte und beraten. Basis hat eine Karte mit einem Satz und berät Familien mit einem Wunsch. Erweitert vergleicht Kartenpaare, bekommt die Familie mit zwei Wünschen und den Gezeitenplan. Die Lehrkraft gibt den Plan an ein Büro, das zwei Familien sicher beraten hat.",
+   "schwierig": "„Der Wind schiebt das Wasser weg“: an das Spiel erinnern und sagen, dass es jeden Tag zweimal geschieht. Ein Kind nennt Ebbe den niedrigsten Stand: zeigen, dass Ebbe das Weggehen ist. Büros raten ohne Grund: die Familie fragt „Warum?“ und nimmt den Rat erst mit Grund an.",
+   "bildung": "Bildungsinhalt ist die Einsicht, dass Orte sich nach ihren Naturbedingungen unterscheiden und dass man Entscheidungen auf Wissen gründen kann. Die Kinder erleben, dass ihr Wissen anderen hilft, auch bei der Sicherheit.",
+   "lernaufgabe": "„Familie Kaya will ans Meer. Findet heraus, was Nordsee und Ostsee unterscheidet, und ratet ihr eines, mit einem Grund.“ Die Aufgabe hat einen Empfänger, und zu jedem Wunsch muss ein Merkmal gesucht werden.",
+   "momente": "Im Spiel: Zieht ein Kind das Tuch beim richtigen Wort? Im Besuch: Nennt es einen Unterschied und nicht nur ein Bild? Beim Beraten: Passt der Grund zum Wunsch?"
+  },
+  "ziele": [
+   "Der Schüler kann auf der Deutschlandkarte richtig die Nordsee und die Ostsee zeigen.",
+   "Der Schüler kann im Spiel mit dem blauen Tuch in der richtigen Reihenfolge das Kommen und Gehen des Wassers bei Ebbe und Flut darstellen.",
+   "Der Schüler kann mit den Bildkarten des eigenen Teams mindestens an einem Merkmal den Unterschied zwischen Nordsee und Ostsee erklären.",
+   "Der Schüler kann als Reisebüro im Beratungsgespräch mit einem „weil“-Satz einer Familie ein passendes Meer empfehlen."
+  ]
+ },
+ "blaetter": []
+}

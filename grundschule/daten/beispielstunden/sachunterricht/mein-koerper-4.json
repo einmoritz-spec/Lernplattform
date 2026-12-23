@@ -1,0 +1,825 @@
+{
+ "thema": "sachunterricht/mein-koerper",
+ "titel": "Dein Bild gehört dir: Nein sagen im Klassenchat",
+ "kurz": "Die Kinder antworten still auf einen erfundenen Klassenchat, prüfen die Wirkung ihrer Nachrichten, wechseln die Rolle und entwickeln Chatregeln und einen Notfallweg.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "quellenThemen": [
+  "sachunterricht/internet"
+ ],
+ "plan": {
+  "grobziel": "Aus einem erfundenen Fall im Klassenchat Maßnahmen ableiten, die Grenzen und psychische Gesundheit schützen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "sozial",
+    "selbst"
+   ],
+   "quelle": {
+    "id": "th26-s-5",
+    "t": "Maßnahmen zur gesunden Lebensweise ableiten"
+   }
+  },
+  "kinderziel": "Heute lerne ich, was ich tun kann, wenn ein Foto ohne ein Ja verschickt wird.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "im stummen Schreibgespräch",
+     "mass": "mit eigenen Worten",
+     "inhalt": "eine Antwort auf den erfundenen Chat",
+     "op": "formulieren"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Auswählen einer Antwortkarte",
+     "erw": "mit einer eigenen Nachricht an Tom"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an den Antworten auf dem Gruppenblatt",
+     "mass": "mit einem Grund",
+     "inhalt": "schädliche, wirkungslose und hilfreiche Nachrichten",
+     "op": "unterscheiden"
+    },
+    "th": [
+     "methode",
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit den vorbereiteten Antwortkarten",
+     "erw": "mit selbst geschriebenen Antworten"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "aus der Sicht von Ali, der Zuschauenden oder Tom",
+     "mass": "passend zur Rolle",
+     "inhalt": "mindestens zwei sinnvolle Schritte",
+     "op": "nennen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den Handlungskarten",
+     "erw": "mit einer Begründung, warum ein Schritt zuerst kommt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "für den Klassenchat",
+     "mass": "in einem klaren Satz",
+     "inhalt": "eine Regel zum Weiterschicken von Bildern",
+     "op": "formulieren"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Ergänzen des Satzes „Ohne …“",
+     "erw": "mit Ausnahme und Folge"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "auf dem eigenen Notfallweg",
+     "mass": "in vier Schritten",
+     "inhalt": "den Weg zur Hilfe",
+     "op": "darstellen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "durch Aufkleben der Handlungskarten",
+     "erw": "mit einem Satz, warum die Schuld nicht beim Kind liegt"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Ein Foto in der Klassengruppe",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt die Regel fest: „Wir sprechen nur über erfundene Kinder. Niemand muss etwas von sich erzählen.“\nZeigt den Chat auf einem großen Blatt und liest ihn mit ruhiger Stimme.\nFragt: „Wie geht es wohl Ali?“ und sammelt Gefühlswörter.\nNennt das Ziel: „Heute klärt ihr, was jetzt hilft und welche Regel gelten soll.“",
+    "kinder": "Lesen mit und schweigen kurz.\nSagen: „peinlich“, „traurig“, „wütend“, „er will, dass es weg ist“.\nVermuten: „Das darf man nicht weiterschicken.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Chat"
+     }
+    ],
+    "kommentar": "Ein erfundener, gut nachvollziehbarer Fall erlaubt klare Urteile, ohne dass jemand Eigenes preisgeben muss."
+   },
+   {
+    "phase": "Stummes Schreibgespräch",
+    "min": 15,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Placemat"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Gibt jeder Gruppe ein A3-Blatt mit dem Chat und lässt reihum antworten, ohne zu sprechen.\nLässt nach 6 Minuten die Blätter im Uhrzeigersinn weiterwandern.\nLiest mit und greift ein, wenn jemand beleidigend schreibt: „Das passt nicht ins Gespräch. Streich es durch.“",
+    "kinder": "Schreiben eine Nachricht, die sie in die Gruppe schicken würden.\nLesen die Antworten der anderen und schreiben einen zweiten Beitrag darunter.\nSchweigen dabei.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "6 A3-Blätter mit dem aufgeschriebenen Chat, Stifte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Chat"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Antwortkarten"
+     }
+    ],
+    "kommentar": "Schreiben lässt auch stille Kinder zu Wort kommen und macht die Antworten prüfbar.",
+    "auftrag": [
+     "15 Minuten",
+     "Antwortet im Chat, ohne zu sprechen.",
+     "In Vierergruppen",
+     "Antwortkarten",
+     "Fertig, wenn jedes Kind zweimal geschrieben hat.",
+     "Die Blätter werden in der nächsten Phase geprüft",
+     "Papier-Chat"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Wählt eine Antwortkarte, klebt oder legt sie aufs Blatt und schreibt ein Wort dazu."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibt eine eigene Nachricht und antwortet auf eine fremde."
+     }
+    ]
+   },
+   {
+    "phase": "Hilft das? Antworten prüfen",
+    "min": 12,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Think-Pair-Share",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Zeichnet drei Zeichen an: minus, null, plus.\nLässt die Gruppen jede Antwort auf dem Blatt kennzeichnen und eine strittige auswählen.\nFragt: „Was passiert mit Ali, wenn das alle lesen?“\nSchreibt die Zeichen zu den Beispielen an die Tafel.",
+    "kinder": "Lesen Antwort für Antwort und setzen minus, null oder plus.\nBegründen: „Das macht es schlimmer, weil noch mehr Leute es sehen.“\nStellen die strittige Antwort vor.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Erwartungen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Am eigenen Text sehen die Kinder, dass gut gemeinte Antworten schaden können. Die drei Zeichen geben dem Urteil ein Kriterium.",
+    "auftrag": [
+     "12 Minuten",
+     "Prüft jede Antwort und kennzeichnet sie.",
+     "In Vierergruppen",
+     "Die drei Zeichen an der Tafel",
+     "Fertig, wenn alle Antworten ein Zeichen haben.",
+     "Zwei Gruppen stellen je eine strittige Antwort vor",
+     "Papier-Chat"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Prüft die Antwortkarten und sagt: „hilft, weil …“."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Prüft auch die selbst geschriebenen Antworten und macht aus einer Minus-Antwort eine Plus-Antwort."
+     }
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Stopp-Haltung",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Ruft „Stopp“: alle strecken die Hand aus und stehen fest.\nRuft „Weiter“: alle gehen auf der Stelle.\nWechselt mehrmals, am Ende mit leisem „Stopp“.",
+    "kinder": "Zeigen die Stopp-Haltung mit fester Stimme.\nAtmen aus und setzen sich.",
+    "medien": [],
+    "kommentar": "Die klare Haltung ist eine Vorübung für das Stopp-Sagen. Nach dem Schreiben braucht der Körper Bewegung."
+   },
+   {
+    "phase": "Drei Rollen, drei Wege",
+    "min": 15,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Rollenspiel",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Verteilt die Rollen: je zwei Gruppen Ali, Zuschauende, Tom.\nGibt die Handlungskarten: „Legt die Schritte in eine Reihenfolge.“\nSagt: „Screenshot heißt Beweis für Erwachsene, nicht weiterschicken.“\nLässt je eine Gruppe pro Rolle vorstellen.",
+    "kinder": "Wählen Schritte aus und ordnen sie.\nSpielen kurz vor: Ali holt Hilfe, ein Zuschauer steht bei.\nFragen nach: „Und wenn Tom nicht löscht?“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Rollenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Handlungskarten"
+     }
+    ],
+    "kommentar": "Aus jeder Rolle entsteht eine andere Verantwortung. So wird sichtbar, dass auch Zuschauende handeln können.",
+    "auftrag": [
+     "15 Minuten",
+     "Legt Schritte für eure Rolle und spielt sie kurz.",
+     "In Vierergruppen",
+     "Handlungskarten und Rollenkarte",
+     "Fertig, wenn zwei Schritte in einer Reihenfolge liegen.",
+     "Eine Gruppe je Rolle zeigt, die andere ergänzt",
+     "Rollenkarte"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Wählt zwei passende Karten und spielt die Rolle der Zuschauenden oder Alis mit Satzanfang „Ich …“."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Spielt Tom und überlegt, was er sagen kann, damit Ali sich wieder sicher fühlt."
+     }
+    ]
+   },
+   {
+    "phase": "Unsere Chatregeln",
+    "min": 12,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Lässt jede Gruppe eine Regel auf einen Streifen schreiben.\nHängt die Regeln auf, fasst gleiche zusammen und lässt jedes Kind zwei Punkte vergeben.\nSchreibt die drei beliebtesten Regeln auf und ergänzt, falls nötig, „Ohne Ja kein Weiterschicken.“",
+    "kinder": "Formulieren eine Regel in einem Satz.\nVergleichen und punkten.\nStimmen der Klassenregel zu oder bringen Änderungen ein.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Streifenpapier, 48 Klebepunkte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Selbst formulierte Regeln werden eher eingehalten. Das Punkten gibt jedem Kind eine Stimme.",
+    "auftrag": [
+     "12 Minuten",
+     "Schreibt eine Regel und einigt euch in der Klasse.",
+     "In Vierergruppen, dann alle",
+     "Tafelbild",
+     "Fertig, wenn drei Regeln feststehen.",
+     "Die Klasse stimmt ab",
+     "Regelstreifen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Ergänzt den Satz „Ohne … schicken wir kein …“."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Fügt hinzu, was passiert, wenn jemand die Regel bricht."
+     }
+    ]
+   },
+   {
+    "phase": "Mein Notfallweg",
+    "min": 15,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     1,
+     5
+    ],
+    "lehrer": "Verteilt das Blatt und erklärt die vier Schritte.\nErinnert an 116 111 und die Ansprechperson der Schule.\nGeht herum und hört zu, ohne die Blätter einzusammeln.",
+    "kinder": "Kreuzen an, begründen und schreiben die Nachricht an Tom.\nTragen ihren Notfallweg in die vier Schritte ein.\nZeigen dem Nachbarkind, wer in Schritt 4 steht, wenn sie mögen.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Blatt"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Handlungskarten"
+     }
+    ],
+    "kommentar": "Jedes Kind sichert die Klassenergebnisse für sich. Der eigene Weg ist im Ernstfall greifbar.",
+    "auftrag": [
+     "15 Minuten",
+     "Beantworte die Aufgaben und male deinen Notfallweg.",
+     "Allein",
+     "Handlungskarten und Tafelbild",
+     "Fertig, wenn vier Schritte stehen.",
+     "Vergleich mit dem Nachbarkind",
+     "Blatt, Seite 1 und 2"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Klebt vier Handlungskarten in die Schritte und kreuzt die hilfreichen Antworten an."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibt den Weg selbst und begründet, warum die Schuld nicht beim Kind liegt."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Wessen Bild?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4,
+     5
+    ],
+    "lehrer": "Zeigt den Chat noch einmal: „Was würdet ihr jetzt schreiben?“\nFragt: „Wer ist schuld, wenn Alis Foto weitergeschickt wird?“\nDaumenprobe: „Ich weiß, wen ich hole.“ Sagt die Ansprechperson.",
+    "kinder": "Antworten mit einem Satz.\nSagen: „Wer es schickt, nicht Ali.“\nZeigen den Daumen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Chat"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Der Rückblick auf den Anfang zeigt, was sich im Urteil verändert hat."
+   }
+  ],
+  "material": "6 A3-Blätter, Stifte, Streifenpapier, 48 Klebepunkte\nName und Raum der Ansprechperson an der Schule",
+  "notizen": "Plan B\n– Zeit knapp: Rollen nur mündlich, je Rolle eine Gruppe vorstellen.\n– Wird ein echter Fall erwähnt: nicht in der Klasse klären, sondern danach vertraulich; Schulsozialarbeit einbeziehen.\nErwartetes Ergebnis\n– Hilfreich: klar Stopp sagen, nicht weiterleiten, Erwachsene holen. Schädlich: weiterschicken, beleidigen.\nSicherheit\n– Nur erfundene Kinder, niemand muss Erlebtes berichten.\n– Kein Foto zeigen oder machen. Messenger haben Altersgrenzen, die Nutzung wird nicht vorausgesetzt.\nOrganisation\n– Beleidigungen auf dem Papier durchstreichen lassen und die Blätter am Ende wegräumen.",
+  "sachanalyse": "Grenzen und Verantwortung\n– Kinder handeln selbstbestimmt, grenzen sich gegen Ungewolltes ab und wehren sich [[lpslsa26 23]]\n– Auch ein komisches Gefühl ist ein Hinweis, dem Kinder trauen dürfen [[nwheft2]]\n– Wer sich Hilfe holt, petzt nicht [[nwheft2]]\n– Bei Unangenehmem liegt die Verantwortung beim Täter oder bei der Täterin, nie beim Kind [[nwheft2]]\n– Trotzdem suchen viele betroffene Kinder die Schuld bei sich [[nwheft2]]\n– Unter 116 111 erreichen Kinder kostenlos und ohne Namen die Nummer gegen Kummer [[ngk]]\nBilder und Chats\n– Bilder einer Person darf man nur mit ihrer Zustimmung veröffentlichen [[bsicy]]\n– Beleidigungen und bloßstellende Fotos verbreiten sich in Chats schnell und bleiben gespeichert [[bsicy]]\n– Cybermobbing hört zu Hause nicht auf, weil das Handy es mitbringt [[iabcy]]\n– Betroffene sollen nicht zurückbeleidigen, Screenshots sichern, blockieren, melden und mit Erwachsenen sprechen [[ksmobb]]\n– WhatsApp ist für Kinder unter 13 Jahren nicht erlaubt [[iabwa]]",
+  "lernvoraussetzungen": "Viele Kinder haben Erfahrungen mit Nachrichten und Fotos, manche nicht. Vorausgesetzt wird nur, dass sie den Ablauf eines Chats lesen können. Sie begründen kurz und arbeiten in Gruppen mit Regeln.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Gefühle anderer beschreiben",
+     "kb": "selbst",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "kurze Texte lesen und schriftlich antworten",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "im stillen Gespräch auf andere eingehen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Wer ein Foto nur weiterschickt, tut nichts Schlimmes."
+    },
+    {
+     "t": "Wenn mein Bild verschickt wird, bin ich selbst schuld.",
+     "b": [
+      "nwheft2"
+     ]
+    },
+    {
+     "t": "Hilfe holen ist Petzen.",
+     "b": [
+      "nwheft2"
+     ]
+    }
+   ],
+   "kons": [
+    {
+     "t": "Antwort- und Handlungskarten für Kinder, die beim Schreiben Hilfe brauchen",
+     "art": "diff"
+    },
+    {
+     "t": "Eigene Nachrichten und Tom-Rolle für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter Zustimmung, Screenshot, blockieren erklären",
+     "art": "sprache"
+    },
+    {
+     "t": "Ansprechperson und Meldeweg vorher klären",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Ansprechperson, Meldeweg und Elterninformation klären",
+    "tage": 14
+   },
+   {
+    "t": "Chat auf 6 A3-Blätter schreiben, Karten drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Prüfen, ob der erfundene Name Ali oder Tom in der Klasse vorkommt, dann ersetzen",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Der erfundene Chat",
+    "art": "text",
+    "text": "Schreibe auf jedes große Blatt:\n\nKlassengruppe 4b (erfunden)\nTom: [Foto: Ali mit verschmiertem Eis im Gesicht]\nTom: HAHA, schaut euch Ali an. Weiterleiten!\nMia: lol\nJo: Voll eklig\nAli ist auch in der Gruppe und liest mit."
+   },
+   {
+    "id": "k2",
+    "name": "Antwortkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "basis",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Mia: Ich schick das gleich an meine Cousine.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Jo: Ist mir egal, ich mach nichts.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Lea: Tom, lösch das bitte. Ali hat nicht Ja gesagt.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ben: Tom, du bist so blöd!",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Nina (an Ali): Ich bin auf deiner Seite. Wir sagen es Frau Kurz.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Kim: Cooles Foto!",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Rollenkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Ali: Dein Foto steht im Chat. Was kannst du tun? Was hilft dir?",
+      "r": "",
+      "bild": "zeichen:fragen"
+     },
+     {
+      "v": "Zuschauende: Ihr seht das Foto. Was könnt ihr tun? Was solltet ihr lassen?",
+      "r": "",
+      "bild": "zeichen:schauen"
+     },
+     {
+      "v": "Tom: Du hast das Foto eingestellt. Was kannst du jetzt wiedergutmachen?",
+      "r": "",
+      "bild": "zeichen:pfeil"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Handlungskarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Nicht zurückbeleidigen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Screenshot als Beweis, nicht weiterschicken",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Die Person blockieren",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Es der Plattform melden",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Erwachsene oder Freunde holen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Nummer gegen Kummer 116 111",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Das Foto löschen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Sich entschuldigen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ali fragen, was er braucht",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Erwartungen und Regeln",
+    "art": "text",
+    "text": "Antwortkarten:\nMacht es schlimmer: Mia (weiterschicken), Ben (beleidigen), Kim.\nÄndert wenig: Jo.\nHilft: Lea, Nina.\n\nMögliche Regeln:\nOhne Ja wird kein Foto von anderen geschickt.\nWas verletzt, wird nicht weitergeleitet.\nWer so etwas sieht, holt Hilfe.\n\nAli: nicht zurückbeleidigen, Screenshot, blockieren, melden, Erwachsene, 116 111.\nZuschauende: nicht weiterleiten, Ali beistehen, Erwachsene holen.\nTom: Foto löschen, entschuldigen, nicht wieder tun."
+   },
+   {
+    "id": "k6",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Dein Bild gehört dir\n\nOhne Ja wird nichts weitergeschickt.\nPassiert es trotzdem, liegt die Schuld nicht bei dir.\n\nmacht es schlimmer (-)    ändert nichts (0)    hilft (+)\n\nRecht am eigenen Bild: Fotos einer Person nur mit ihrer Zustimmung veröffentlichen."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Was, wenn es ein Witz war?",
+   "min": 8,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    2,
+    4
+   ],
+   "lehrer": "Sagt: „Tom schreibt: War doch nur Spaß! Überlegt zu zweit, was ihr antwortet.“",
+   "kinder": "Prüfen, ob der Spaß für Ali auch Spaß ist, und formulieren eine Antwort: „Spaß ist es nur, wenn alle lachen können.“",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k6",
+     "name": "Tafelbild"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Regeln früh feststehen. Sie übt die häufigste Ausrede und vertieft die Regel. Für das Stundenziel ist sie nicht nötig."
+  },
+  "dida": {
+   "gegenwart": "Viele Viertklässler sind in Klassengruppen oder wollen dorthin. Ein peinliches Foto ist schnell gemacht, und die Versuchung, es weiterzuschicken, ist groß. Auch Kinder ohne Gerät erleben, dass über andere geredet wird.",
+   "zukunft": "Mit eigenen Geräten und neuen Plattformen wird die Zustimmung zu Bildern immer wichtiger. Die Frage „Darf ich das schicken?“ und der Weg zur Hilfe werden später bei Online-Spielen und in Messengern gebraucht.",
+   "struktur": "Ein Bild gehört einer Person, die Zustimmung entscheidet, und jede Weiterleitung verbreitet es weiter. Es gibt drei Rollen mit verschiedenen Möglichkeiten: betroffen sein, zuschauen und auslösen. Verantwortung liegt bei dem, der schickt.",
+   "exemplar": "Das Eisfoto steht für alle Lagen, in denen jemand im Netz bloßgestellt wird. Die Kinder üben, eine Nachricht nach ihrer Wirkung zu beurteilen und zur Hilfe zu gehen.",
+   "zugang": "Der stumme Papier-Chat fühlt sich wie eine echte Gruppe an, bleibt aber langsam genug zum Nachdenken. Die eigenen Antworten werden anschließend selbst zum Material.",
+   "bildung": "Die Kinder erfahren, dass Grenzen auch für Bilder und Nachrichten gelten und dass Zuschauen eine Entscheidung ist. Sie erleben sich als Menschen, die einer betroffenen Person beistehen können, ohne selbst zum Angreifer zu werden.",
+   "reduktion": "Ausgewählt ist ein harmlos wirkender, aber kränkender Fall. Strafrecht, Nacktbilder, Algorithmen und Passwörter bleiben weg. „Schuld nicht bei dir“ ist als Kinderregel richtig, weil die Verantwortung beim Schicken liegt.",
+   "lernaufgabe": "„Im Klassenchat steht ein Foto von Ali. Was tut ihr, damit es nicht schlimmer wird, und welche Regel soll gelten?“ Die Aufgabe fordert eigene Antworten, deren Wirkung dann gemeinsam geprüft wird.",
+   "methodik": "Erst reagieren, dann prüfen, dann Rollen wechseln, erst danach Regeln. So entstehen Regeln aus erlebten Folgen und nicht als Vorschrift. Ein Gespräch im Plenum wäre zu schnell und gäbe nur wenigen Kindern eine Stimme.",
+   "diff": "Alle antworten, prüfen und erhalten einen Notfallweg. Basis: Antwort- und Handlungskarten, Satzanfang, Kleben. Erweitert: eigene Nachricht an Tom, Tom-Rolle, Regel mit Folge. Entschieden wird beim Schreibgespräch: Wer nach zwei Minuten noch leer ist, bekommt eine Antwortkarte.",
+   "schwierig": "Die Gruppe will lachen oder weiter beleidigen: Frage nach Alis Gefühl und Durchstreichen. Ein Kind sagt „Ali sollte sich nicht so anstellen“: Zustimmung als Regel erklären. Ein Kind berichtet Eigenes: danken, stoppen und vertraulich weiterführen.",
+   "momente": "Beim Schreiben: Richtet sich die Nachricht gegen die Tat statt gegen Tom? Beim Prüfen: Nennt das Kind die Folge für Ali? Beim Rollenwechsel: Sieht es Handlungsmöglichkeiten für Zuschauende? Auf dem Notfallweg: Steht eine erreichbare Person da?"
+  },
+  "ziele": [
+   "Der Schüler kann im stummen Schreibgespräch mit eigenen Worten eine Antwort auf den erfundenen Chat formulieren.",
+   "Der Schüler kann an den Antworten auf dem Gruppenblatt mit einem Grund schädliche, wirkungslose und hilfreiche Nachrichten unterscheiden.",
+   "Der Schüler kann aus der Sicht von Ali, der Zuschauenden oder Tom passend zur Rolle mindestens zwei sinnvolle Schritte nennen.",
+   "Der Schüler kann für den Klassenchat in einem klaren Satz eine Regel zum Weiterschicken von Bildern formulieren.",
+   "Der Schüler kann auf dem eigenen Notfallweg in vier Schritten den Weg zur Hilfe darstellen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Grenzen im Klassenchat",
+   "s": {
+    "titel": "Grenzen im Klassenchat",
+    "groesse": 13,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "typ": "kasten",
+     "titel": "Der Chat (erfunden)",
+     "text": "Klassengruppe 4b (erfunden)\nTom: [Foto: Ali mit verschmiertem Eis im Gesicht]\nTom: HAHA, schaut euch Ali an. Weiterleiten!\nMia: lol\nJo: Voll eklig\nAli ist auch in der Gruppe und liest mit.",
+     "stil": "rahmen"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Kreuze die Antworten an, die Ali helfen.",
+     "niveau": 1,
+     "z": 0,
+     "loesung": "",
+     "lin": ""
+    },
+    {
+     "typ": "auswahl",
+     "anw": "",
+     "text": "Welche Antworten helfen Ali?\n+ Tom, lösch das bitte. Ali hat nicht Ja gesagt.\n- Tom, du bist so blöd!\n+ Ali, ich bin auf deiner Seite. Wir sagen es einem Erwachsenen.\n- Ich schick das gleich weiter.",
+     "nebeneinander": false
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Begründe eine der Antworten.",
+     "niveau": 1,
+     "z": 3,
+     "loesung": "Zum Beispiel: Sie stoppt das Weiterschicken, ohne jemanden zu beleidigen.",
+     "lin": ""
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Schreibe Tom eine Nachricht. Sie sagt klar Stopp und stellt ihn nicht bloß.",
+     "niveau": 3,
+     "z": 4,
+     "loesung": "Zum Beispiel: Tom, bitte lösch das Foto. Ali hat nicht Ja gesagt. Ich finde es nicht okay, es weiterzuschicken.",
+     "lin": ""
+    },
+    {
+     "typ": "umbruch"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Mein Notfallweg: Was tue ich, wenn ein Bild von mir ohne mein Ja im Chat landet?",
+     "niveau": 0,
+     "z": 0,
+     "loesung": "",
+     "lin": ""
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Schritt",
+       "Das tue ich"
+      ],
+      [
+       "1 Zuerst",
+       ""
+      ],
+      [
+       "2 Beweis sichern",
+       ""
+      ],
+      [
+       "3 Im Chat",
+       ""
+      ],
+      [
+       "4 Wer hilft mir?",
+       ""
+      ]
+     ],
+     "zl": 5,
+     "sp": 2,
+     "kopf": true,
+     "zh": 22,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "kopfSp": true
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Warum liegt die Schuld nicht bei dem Kind auf dem Foto?",
+     "niveau": 2,
+     "z": 4,
+     "loesung": "Weil das Kind nicht zugestimmt hat. Verantwortlich ist, wer das Foto ohne Ja schickt oder weiterleitet.",
+     "lin": ""
+    },
+    {
+     "typ": "text",
+     "text": "Kostenlose Beratung: Nummer gegen Kummer 116 111.",
+     "align": "mitte",
+     "gr": "normal"
+    }
+   ]
+  }
+ ]
+}

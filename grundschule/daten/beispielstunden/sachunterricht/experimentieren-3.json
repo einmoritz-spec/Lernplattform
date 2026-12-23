@@ -1,0 +1,541 @@
+{
+ "thema": "sachunterricht/experimentieren",
+ "titel": "Ein Tropfen geht noch! Wie viel Wasser hält eine Münze aus?",
+ "kurz": "Die Kinder vermuten mit einem Würfelturm, tropfen Wasser auf eine Münze und vergleichen, was sie gedacht und was sie gesehen haben.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Beim Experimentieren zu zweit zusammenarbeiten und eine eigene Vermutung durch Ausprobieren überprüfen",
+  "grobMeta": {
+   "th": [
+    "methode",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th15-s-13",
+    "t": "beim Experimentieren kooperativ arbeiten"
+   }
+  },
+  "kinderziel": "Heute sage ich, was ich glaube. Dann probiere ich es aus und schaue genau.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "vor dem ersten Versuch",
+     "mass": "mit einem Turm aus Steckwürfeln",
+     "inhalt": "die Zahl der Tropfen auf einer Münze",
+     "op": "vermuten"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit einem Turm, der nur nach Gefühl hoch oder niedrig gebaut ist",
+     "erw": "mit einem Turm und einer genannten Zahl"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Pipette und Münze im Wechsel mit dem Partnerkind",
+     "mass": "behutsam",
+     "inhalt": "den Tropfenversuch",
+     "op": "durchführen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit der Regel „ein Tropfen, ein Würfel“",
+     "erw": "mit genauem Blick auf den Rand, um den letzten Tropfen vor dem Überlaufen zu finden"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an den beiden Türmen",
+     "mass": "mit „höher“, „niedriger“ oder „gleich“",
+     "inhalt": "Vermutung und Ergebnis",
+     "op": "vergleichen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Nebeneinanderstellen und Zeigen auf eine Bildkarte",
+     "erw": "mit Zehnerstangen und der Zahl der Tropfen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "im Abschlusskreis",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "beschreiben",
+     "nach": "was er beim Ausprobieren Neues über das Wasser auf der Münze gesehen hat"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Ich habe gedacht …, ich habe gesehen …“",
+     "erw": "mit einer neuen Frage, die er als Nächstes ausprobieren möchte"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Eine Münze, ein Tropfen",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Vormachen"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt eine 1-Cent-Münze auf ein weißes Tuch in die Mitte und hält eine Pipette daneben. Schweigt.\nSetzt einen einzigen Tropfen auf die Münze und lässt jedes Kind nah schauen.\nFragt: „Passt noch ein Tropfen darauf? Und noch einer?“\nSagt: „Nicht rufen. Denk dir aus, wie viele es werden.“\nHängt die vier Ablaufkarten auf und spricht mit: „Ich glaube. Ich probiere. Ich schaue. Ich vergleiche.“",
+    "kinder": "Schauen und sagen, was sie sehen, etwa „Ein Punkt“, „Der Tropfen ist rund“.\nÜberlegen still und zeigen mit den Händen „wenig“ oder „viel“.\nSprechen die vier Schritte nach und machen zu jedem eine Geste: Finger an die Stirn, drücken, Augen groß, zwei Hände nebeneinander.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Münze (1 Cent), 1 Pipette, 1 Becher Wasser, weißes Tuch"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Ablaufkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Das sagt die Lehrkraft"
+     }
+    ],
+    "kommentar": "Der eine Tropfen zeigt, worum es geht, ohne die Antwort zu verraten. Die vier Gesten geben Kindern, die nicht lesen, den Ablauf in die Hand."
+   },
+   {
+    "phase": "Ich glaube: der rote Turm",
+    "min": 5,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Stellt jedem Paar die Karte „gedacht“ und die roten Würfel hin.\nSagt: „Jeder Würfel ist ein Tropfen. Wie viele Tropfen hält eure Münze? Erst denkt jeder still. Dann baut ihr einen Turm zusammen.“\nVersichert: „Niemand weiß es vorher. Jeder Turm ist gut.“\nWer mehr als 20 glaubt, bekommt weitere rote Würfel.",
+    "kinder": "Überlegen zuerst allein, dann zu zweit: „Ich glaube fünf.“ „Ich glaube mehr.“\nEinigen sich und stellen ihren roten Turm auf die Karte „gedacht“.\nLassen den Turm ab jetzt stehen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Standkarten „gedacht“ und „gesehen“"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar rote Steckwürfel"
+     }
+    ],
+    "kommentar": "Die Vermutung steht als Turm auf dem Tisch, bevor jemand tropft. Sie lässt sich später nicht mehr unbemerkt ändern.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Den Turm nach Gefühl bauen und auf die Karte stellen. Zählen ist nicht nötig."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Die Würfel im Turm zählen und dem Nachbarpaar die Zahl sagen."
+     }
+    ]
+   },
+   {
+    "phase": "Tropfen lernen",
+    "min": 5,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Vormachen"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Macht langsam vor: Pipette über dem Becher drücken, ins Wasser tauchen, loslassen. Dann über der Folie ganz wenig drücken.\nZählt laut mit: „Ein Tropfen. Noch ein Tropfen.“\nZeigt, wie das zweite Kind die Becher hält und den Tisch nicht anstößt.\nTauscht nach zwei Minuten mit dem Gong die Pipette.",
+    "kinder": "Tropfen auf die Folie und versuchen, jeden Tropfen einzeln zu setzen.\nWechseln beim Gong, sodass jedes Kind getropft hat.\nWischen die Folie mit dem Tuch trocken.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Paar 1 Pipette, 1 Becher Wasser, 1 Prospekthülle, 1 Küchentuch"
+     },
+     {
+      "typ": "frei",
+      "name": "Gong"
+     }
+    ],
+    "kommentar": "Ohne Übung spritzt aus der Pipette ein Strahl, und der Versuch misst nur die Ungeschicklichkeit. Geübt wird auf Folie, nicht auf der Münze, damit die Vermutung offen bleibt."
+   },
+   {
+    "phase": "Ich probiere: Tropfen und stecken",
+    "min": 9,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Legt jedem Paar die trockene Münze hin und stellt die Karte „gesehen“ daneben.\nSagt die Regel: „Ein Tropfen, ein blauer Würfel. Erst wenn der Würfel steckt, kommt der nächste Tropfen. Läuft das Wasser über, ist Schluss. Dieser Tropfen bekommt keinen Würfel.“\nGeht herum, kniet sich auf Tischhöhe und fragt leise: „Wie sieht das Wasser jetzt von der Seite aus?“",
+    "kinder": "Ein Kind tropft, das andere steckt für jeden Tropfen einen blauen Würfel.\nHalten an, wenn das Wasser vom Rand läuft.\nStellen den blauen Turm auf die Karte „gesehen“.\nSagen zum Beispiel: „Das Wasser ist wie ein Berg.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Paar 1 Münze, 1 Pipette, Wasser, blaue Steckwürfel, Tuch"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Standkarte „gesehen“"
+     }
+    ],
+    "kommentar": "Jeder Würfel wird im selben Moment gesteckt wie der Tropfen fällt. So entsteht das Ergebnis Stück für Stück, ohne dass gezählt oder geschrieben werden muss.",
+    "auftrag": [
+     "9 Minuten",
+     "Tropft auf die Münze und steckt für jeden Tropfen einen Würfel.",
+     "Zu zweit: Tropfkind und Würfelkind",
+     "Ablaufkarten an der Tafel, Lehrkraft",
+     "Fertig, wenn das Wasser vom Rand läuft.",
+     "Turm auf die Karte „gesehen“ stellen",
+     "Versuch „Tropfen auf der Münze“"
+    ]
+   },
+   {
+    "phase": "Ich vergleiche: höher, niedriger, gleich",
+    "min": 6,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Legt jedem Paar die drei Vergleichskarten hin.\nSagt: „Stellt die Türme nebeneinander auf den Tisch. Welche Karte passt? Legt sie davor.“\nFragt reihum: „Bei wem ist der blaue Turm höher? Bei wem niedriger?“\nSagt jedes Mal: „Du hast etwas entdeckt.“ Lobt niemanden fürs richtige Raten.",
+    "kinder": "Stellen die Türme mit dem Boden auf den Tisch und vergleichen.\nLegen die passende Karte davor und sagen: „Der blaue ist höher.“\nStaunen, wie weit die Türme manchmal auseinander sind.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Vergleichskarten"
+     },
+     {
+      "typ": "frei",
+      "name": "die beiden Türme jedes Paares"
+     }
+    ],
+    "kommentar": "Gleicher Boden und Turm neben Turm machen den Unterschied auf einen Blick sichtbar. Dass auch weit danebenliegende Türme gelobt werden, nimmt die Angst vor dem falschen Raten.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Die beiden Türme nebeneinanderstellen und auf die passende Vergleichskarte zeigen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Beide Türme in Zehnerstangen und Einzelne brechen, die Zahlen sagen und den Unterschied zeigen."
+     }
+    ]
+   },
+   {
+    "phase": "Noch einmal, Rollen getauscht",
+    "min": 6,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch",
+     "Beobachten"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Sagt: „Trocknet die Münze ganz ab. Jetzt tropft das andere Kind. Kommt wieder dasselbe heraus? Zeigt es mit dem Daumen.“\nLässt danach ein halbes Blatt verteilen: „Malt die volle Münze von der Seite.“\nFragt einzelne Paare: „Was war diesmal gleich? Was war anders?“",
+    "kinder": "Vermuten mit dem Daumen: gleich oder anders.\nTrocknen die Münze, tauschen die Rollen und bauen einen Turm in einer dritten Farbe.\nMalen die Münze mit dem Wasserberg.\nSagen zum Beispiel: „Fast gleich, aber zwei Würfel mehr.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Paar Steckwürfel in der dritten Farbe, 1 halbes A4-Blatt, Stift"
+     }
+    ],
+    "kommentar": "Erst beim zweiten Mal tropft auch das andere Kind auf die Münze. Die Zahlen sind selten genau gleich, doch meist ähnlich, und darüber lohnt sich das Gespräch."
+   },
+   {
+    "phase": "Reflexion: Was weiß ich jetzt?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Lässt einige Paare ihre Türme und Bilder in die Mitte stellen.\nZeigt noch einmal auf die Münze vom Anfang: „Was hast du gedacht? Was hast du gesehen?“\nSagt: „Manche haben anders gedacht. War das schlimm?“\nFragt: „Was möchtest du als Nächstes ausprobieren?“ und sammelt die Fragen an der Tafel als Bilder.\nDaumenprobe: „Ich kann vermuten und nachsehen.“",
+    "kinder": "Zeigen auf ihre Türme und sprechen: „Ich habe gedacht fünf, ich habe viel mehr gesehen.“\nAntworten: „Nein, jetzt weiß ich es.“\nNennen Fragen, etwa „Passen auf eine große Münze mehr?“ oder „Geht das mit Saft?“\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Türme, Zeichnungen, Münze"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Der Rückblick auf den ersten Turm macht den eigenen Lernschritt sichtbar. Die Fragen der Kinder zeigen, dass ein Versuch die nächste Frage öffnet."
+   }
+  ],
+  "material": "Je Paar (12 Paare): 1 saubere 1-Cent-Münze, 1 Pipette aus Kunststoff, 1 Becher halb voll Wasser, 1 Prospekthülle, 1 Küchentuch, 20 rote, 25 blaue und 25 gelbe Steckwürfel, 1 halbes A4-Blatt, 1 Stift\nLehrkraft: 1 weißes Tuch, 1 Münze, 1 Pipette, 1 Becher, Gong, 1 Wischtuch\nFür die Reserve: je Paar 1 2-Euro-Münze (auch Spielgeld aus Metall)",
+  "notizen": "Plan B\n– Zu wenig Würfel: je Tropfen ein Plättchen in eine Reihe legen, rot für gedacht, blau für gesehen.\n– Pipetten fehlen: Trinkhalme, oben mit dem Finger zuhalten. Vorher selbst üben.\n– Zeit knapp: das Malen weglassen.\nErwartetes Ergebnis\n– Auf die Münze passen meist viel mehr Tropfen, als die Kinder glauben. Das Wasser steht als Berg über dem Rand.\n– Die Zahlen schwanken zwischen den Paaren und auch beim zweiten Versuch.\nSicherheit\n– Münzen nicht in den Mund. Am Ende zählen.\n– Mit der Pipette nicht auf andere spritzen. Verschüttetes Wasser sofort wischen.",
+  "sachanalyse": "Versuch und Vermutung\n– Beim Versuche durchführen folgen Kinder vorgegebenen Schritten. „Was vermutest du?“ wird erst gefragt, wenn sie wissen, was sie tun sollen [[hart13 5–6]]\n– Versuche können mit einem verblüffenden Phänomen zum Fragen und Weiterforschen anregen [[hart13 5–6]]\n– Theorie und Beleg zu unterscheiden gelingt Kindern ab etwa vier Jahren, wenn der Versuch einfach ist und gleiches Vorgehen das gleiche Ergebnis liefert [[leuch17 49–50]]\n– Ab Klasse 1 können Kinder ihre Annahmen grundsätzlich prüfbar machen [[sodkoe11 31–32]]\n– Bildlich dargestellte Ergebnisse halfen in einer Studie, Vorüberzeugungen zu überwinden [[sodkoe11 32]]\nWas Kindern schwerfällt\n– Ergebnisse, die der eigenen Vorstellung widersprechen, werden oft gar nicht bemerkt [[sodkoe11 22]]\n– Gerade unsichere Kinder erleben sich beim Experimentieren leicht als hilflos [[langesch17 29]]\n– Dass andere nicht dasselbe wissen wie sie selbst, verstehen die meisten Kinder erst mit sechs bis sieben Jahren [[leuch17 47–48]]",
+  "lernvoraussetzungen": "Die Kinder haben schon mit Wasser gespielt und kennen Tropfen aus dem Alltag. Vergleichen nach Höhe gelingt. Lesen und Schreiben sind nicht nötig. Mit Steckwürfeln haben sie bereits gebaut.",
+  "lv": {
+   "vw": [
+    {
+     "t": "zwei Türme nach der Höhe vergleichen",
+     "kb": "sach",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "zu zweit abwechseln und warten",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "eine Vermutung äußern, ohne die Antwort zu kennen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Auf eine kleine Münze passt nur ein Tropfen oder ganz wenige."
+    },
+    {
+     "t": "Wer anders geraten hat, hat etwas falsch gemacht."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Turm nach Gefühl und Bildkarten für Kinder, die noch nicht sicher zählen",
+     "art": "diff"
+    },
+    {
+     "t": "Zehnerstangen und neue Fragen für schnelle Paare",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter höher, niedriger, gleich beim Zeigen mitsprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Pipettieren vor dem Versuch üben",
+     "art": "methode"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Mit den Münzen und Pipetten der Klasse ausprobieren: Auf der trockenen Münze sollen etwa 8 bis 30 Tropfen Platz haben, ehe das Wasser überläuft. Sonst andere Pipetten nehmen.",
+    "tage": 5
+   },
+   {
+    "t": "12 Pipetten, 12 Münzen und Steckwürfel in drei Farben bereitlegen, Münzen mit Spülmittel waschen, klar spülen und trocknen",
+    "tage": 2
+   },
+   {
+    "t": "Ablaufkarten, Standkarten und Vergleichskarten drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Tische abwischen und Becher erst kurz vor der Stunde halb mit Wasser füllen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Standkarten gedacht und gesehen",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "gedacht",
+      "r": "",
+      "bild": "zeichen:fragen"
+     },
+     {
+      "v": "gesehen",
+      "r": "",
+      "bild": "zeichen:schauen"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Ablaufkarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Ich glaube.",
+      "r": "",
+      "bild": "zeichen:fragen"
+     },
+     {
+      "v": "Ich probiere.",
+      "r": "",
+      "bild": "zeichen:wasser"
+     },
+     {
+      "v": "Ich schaue.",
+      "r": "",
+      "bild": "zeichen:lupe"
+     },
+     {
+      "v": "Ich vergleiche.",
+      "r": "",
+      "bild": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cg fill='none' stroke='%231e2633' stroke-width='2.5' stroke-linejoin='round' stroke-linecap='round'%3E%3Cpath d='M6 57h52'/%3E%3Crect x='14' y='48' width='12' height='8'/%3E%3Crect x='14' y='40' width='12' height='8'/%3E%3Crect x='14' y='32' width='12' height='8'/%3E%3Crect x='14' y='24' width='12' height='8'/%3E%3Crect x='38' y='48' width='12' height='8'/%3E%3Crect x='38' y='40' width='12' height='8'/%3E%3Crect x='38' y='32' width='12' height='8'/%3E%3Crect x='38' y='24' width='12' height='8'/%3E%3C/g%3E%3C/svg%3E"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Vergleichskarten (links rot, rechts blau)",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "höher",
+      "r": "",
+      "bild": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cg fill='none' stroke='%231e2633' stroke-width='2.5' stroke-linejoin='round' stroke-linecap='round'%3E%3Cpath d='M6 57h52'/%3E%3Crect x='14' y='48' width='12' height='8'/%3E%3Crect x='14' y='40' width='12' height='8'/%3E%3Crect x='38' y='48' width='12' height='8'/%3E%3Crect x='38' y='40' width='12' height='8'/%3E%3Crect x='38' y='32' width='12' height='8'/%3E%3Crect x='38' y='24' width='12' height='8'/%3E%3Crect x='38' y='16' width='12' height='8'/%3E%3C/g%3E%3C/svg%3E"
+     },
+     {
+      "v": "gleich",
+      "r": "",
+      "bild": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cg fill='none' stroke='%231e2633' stroke-width='2.5' stroke-linejoin='round' stroke-linecap='round'%3E%3Cpath d='M6 57h52'/%3E%3Crect x='14' y='48' width='12' height='8'/%3E%3Crect x='14' y='40' width='12' height='8'/%3E%3Crect x='14' y='32' width='12' height='8'/%3E%3Crect x='14' y='24' width='12' height='8'/%3E%3Crect x='38' y='48' width='12' height='8'/%3E%3Crect x='38' y='40' width='12' height='8'/%3E%3Crect x='38' y='32' width='12' height='8'/%3E%3Crect x='38' y='24' width='12' height='8'/%3E%3C/g%3E%3C/svg%3E"
+     },
+     {
+      "v": "niedriger",
+      "r": "",
+      "bild": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cg fill='none' stroke='%231e2633' stroke-width='2.5' stroke-linejoin='round' stroke-linecap='round'%3E%3Cpath d='M6 57h52'/%3E%3Crect x='14' y='48' width='12' height='8'/%3E%3Crect x='14' y='40' width='12' height='8'/%3E%3Crect x='14' y='32' width='12' height='8'/%3E%3Crect x='14' y='24' width='12' height='8'/%3E%3Crect x='14' y='16' width='12' height='8'/%3E%3Crect x='38' y='48' width='12' height='8'/%3E%3Crect x='38' y='40' width='12' height='8'/%3E%3C/g%3E%3C/svg%3E"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Das sagt die Lehrkraft",
+    "art": "text",
+    "text": "Einstieg\n„Ich habe eine Münze und Wasser. Ein Tropfen liegt schon darauf. Passt noch einer darauf? Und noch einer? Niemand muss es wissen. Du darfst vermuten.“\n\nSo wird getropft\n1. Drücken.\n2. Ins Wasser tauchen.\n3. Loslassen.\n4. Über der Münze ganz sachte drücken.\n\nVersuchsregel\n„Ein Tropfen, ein Würfel. Läuft das Wasser über, ist Schluss.“"
+   },
+   {
+    "id": "k5",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Überschrift: eine gemalte Münze mit Tropfen und einem Fragezeichen.\nDarunter die vier Ablaufkarten von oben nach unten:\nIch glaube. Ich probiere. Ich schaue. Ich vergleiche.\n\nUnsere neuen Fragen (als kleine Bilder):\ngroße Münze?  Saft?  Löffel?"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: die große Münze",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Versuch"
+   ],
+   "tz": [
+    1,
+    3
+   ],
+   "lehrer": "Lässt die alten Türme abbauen, legt jedem Paar eine 2-Euro-Münze hin und sagt: „Passen hier mehr, weniger oder gleich viele Tropfen? Baut zuerst euren roten Turm, dann probiert.“\nFragt: „Hat dir der erste Versuch beim Raten geholfen?“",
+   "kinder": "Vermuten neu und bauen dazu einen Turm, tropfen und stecken, vergleichen mit dem Turm der kleinen Münze.\nSagen: „Ich habe höher gebaut, weil die Münze größer ist.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Paar 1 2-Euro-Münze, Steckwürfel"
+    }
+   ],
+   "kommentar": "Die zweite Vermutung kann jetzt auf Erfahrung bauen. Sie lohnt sich, wenn die Paare nach dem Malen noch Zeit und Lust haben. Ohne sie ist das Ziel erreicht."
+  },
+  "dida": {
+   "gegenwart": "Tropfen sehen Erstklässler jeden Tag: am Wasserhahn, an der Scheibe, auf der Jacke. Dass Wasser auf einer Münze einen Berg bildet, haben die meisten noch nie bewusst beobachtet. Die Münze kennen sie vom Bezahlen, Tropfen setzen können sie selbst.",
+   "zukunft": "Vermuten, probieren, schauen, vergleichen ist der Grundgang jedes späteren Versuchs, ob beim Schwimmen, beim Magneten oder beim Wachsen der Bohne. Wer in Klasse 1 erlebt, dass eine falsche Vermutung weiterhilft, traut sich in Klasse 3, einen eigenen Versuch zu planen.",
+   "struktur": "Die Stunde hat drei Glieder, die aufeinander bezogen sind: die Vermutung als roter Turm, das Ergebnis als blauer Turm und der Vergleich beider. Ohne die vorher gebaute Vermutung wäre der blaue Turm nur eine Zahl. Erst der Unterschied zwischen beiden macht daraus eine Entdeckung.",
+   "exemplar": "Der Tropfenberg steht für alle Erscheinungen, bei denen das Ergebnis anders ausfällt als erwartet und deshalb zum Weiterfragen reizt. Er eignet sich, weil er in zwei Minuten gelingt, kaum etwas kostet und von jedem Paar selbst wiederholt werden kann.",
+   "zugang": "Der einzelne Tropfen auf der kleinen Münze wirft die Frage von selbst auf: Wie viele noch? Kinder antworten mit Würfeln statt mit Zahlwörtern und kommen so ohne Lesen und sicheres Zählen hinein. Das Überlaufen beendet den Versuch für alle sichtbar.",
+   "bildung": "Die Kinder erfahren, dass man nicht alles raten muss, sondern nachsehen kann, und dass die Sache entscheidet, nicht das lauteste Kind. Über sich selbst erfahren sie, dass sie etwas vermuten dürfen, ohne ausgelacht zu werden, und dass ihre Meinung sich ändern darf.",
+   "reduktion": "Ausgewählt ist allein der Schritt vom Vermuten zum Nachsehen. Warum das Wasser einen Berg bildet, wird nicht erklärt und kein Fachwort dafür genannt. Die Zahlen bleiben als Turm ungezählt. Dass Tropfen verschieden groß sind und Ergebnisse schwanken, wird nur als „fast gleich“ besprochen.",
+   "lernaufgabe": "„Wie viele Tropfen hält deine Münze? Baue zuerst, was du glaubst, und dann, was du siehst.“ Die Aufgabe hat eine offene Zahl, die niemand kennt, auch nicht durch Fragen beim Nachbarn. Das Kind muss sich festlegen, handeln, genau hinschauen und zum eigenen Turm Stellung nehmen.",
+   "methodik": "Zuerst wird vermutet, dann das Tropfen auf Folie geübt und erst danach gemessen. So bleibt die Vermutung unbeeinflusst und der Versuch misst nicht die Ungeschicklichkeit. Partnerarbeit mit festen Rollen ersetzt Gruppen, weil zu viert nur ein Kind tropfen könnte. Würfel ersetzen eine Strichliste, die Erstklässler neben dem Tropfen nicht führen können.",
+   "diff": "Alle vermuten, tropfen und vergleichen. Basis baut den Turm nach Gefühl und zeigt auf eine der drei Vergleichskarten mit Bild. Erweitert zählt in Zehnerstangen, sagt den Unterschied und nennt eine neue Frage. Entschieden wird beim ersten Turm: Wer nicht sicher über zehn zählt, bleibt beim Zeigen.",
+   "schwierig": "Ein Paar drückt zu fest und das Wasser läuft sofort weg: Münze trocknen, neu beginnen und gemeinsam sachte drücken. Ein Kind baut seinen roten Turm nachträglich um: freundlich an die Karte erinnern, der erste Turm bleibt stehen. Das zweite Ergebnis ist ganz anders: fragen, ob die Münze trocken war und wie groß die Tropfen waren.",
+   "momente": "Beim Turmbauen zeigt sich, ob ein Kind eine eigene Vermutung wagt oder beim Nachbarn abschaut. Beim Tropfen wird sichtbar, ob es wartet, bis der Würfel steckt. Beim Vergleich ist zu hören, ob es „höher“ und „niedriger“ richtig auf die Türme bezieht. Im Kreis zeigt der Satz „Ich habe gedacht …, ich habe gesehen …“ den Lernschritt."
+  },
+  "ziele": [
+   "Der Schüler kann vor dem ersten Versuch mit einem Turm aus Steckwürfeln die Zahl der Tropfen auf einer Münze vermuten.",
+   "Der Schüler kann mit Pipette und Münze im Wechsel mit dem Partnerkind behutsam den Tropfenversuch durchführen.",
+   "Der Schüler kann an den beiden Türmen mit „höher“, „niedriger“ oder „gleich“ Vermutung und Ergebnis vergleichen.",
+   "Der Schüler kann im Abschlusskreis mit eigenen Worten beschreiben, was er beim Ausprobieren Neues über das Wasser auf der Münze gesehen hat."
+  ]
+ },
+ "blaetter": []
+}

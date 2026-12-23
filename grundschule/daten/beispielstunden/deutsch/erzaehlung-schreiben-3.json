@@ -1,0 +1,600 @@
+{
+ "thema": "deutsch/erzaehlung-schreiben",
+ "titel": "Eimer um! Was war davor, was kommt danach?",
+ "kurz": "Zu einem umgekippten Eimer spielen, malen und erzählen die Kinder in einem Faltbuch mit drei Seiten, was davor war und was danach kommt.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "kinderziel": "Ich erzähle mit drei Bildern, was davor war, was jetzt ist und was danach kommt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "zum Bild vom umgekippten Eimer",
+     "mass": "nachvollziehbar",
+     "inhalt": "eine Idee, was davor passiert ist,",
+     "op": "darstellen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "II",
+    "kb": "Schreiben",
+    "diff": {
+     "an": true,
+     "basis": "durch eine Pantomime mit dem Partnerkind, ein Wort genügt",
+     "erw": "durch eine Pantomime und einen Satz, der zu Eimer, Pfützen und Spuren passt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in drei Feldern des Faltbuchs",
+     "mass": "in der richtigen Reihenfolge",
+     "inhalt": "das Davor und das Danach",
+     "op": "zeichnen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "kb": "Schreiben",
+    "diff": {
+     "an": true,
+     "basis": "mit je einer ausgewählten und eingeklebten Bildkarte für das Davor und das Danach",
+     "erw": "mit zwei eigenen Zeichnungen, in denen etwas aus dem Eimerbild wiederkehrt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "zu den eigenen Bildern",
+     "mass": "so weit wie möglich selbstständig",
+     "inhalt": "Wörter oder kurze Sätze",
+     "op": "verschriften"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "kb": "Schreiben",
+    "diff": {
+     "an": true,
+     "basis": "als ein lautgetreues Wort oder einen diktierten Satz",
+     "erw": "als je einen Satz zu jeder Seite mit „Zuerst“, „Dann“ und „Zum Schluss“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit dem eigenen Faltbuch",
+     "mass": "zusammenhängend",
+     "inhalt": "einem Partnerkind die Geschichte vom Davor bis zum Danach",
+     "op": "erzählen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Finger von Bild zu Bild und je einem Satz",
+     "erw": "mit den drei Satzanfängen und einer Antwort auf eine Nachfrage"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Nur ein Bild",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Stellt in die Mitte einen umgekippten Eimer, gießt etwas Wasser daneben und legt vier Papier-Pfoten als Spur. Legt den Finger an die Lippen und wartet.\nNach einer halben Minute: „Was siehst du? Sag nur, was wirklich da ist.“\nFragt dann: „Und was glaubst du? Was ist vorher passiert?“ Zeigt dabei die Hand nach hinten über die Schulter als Zeichen für „davor“.\nZeigt die Hand nach vorn: „Davor, jetzt, danach. Heute macht jedes Kind daraus ein Buch mit drei Seiten.“",
+    "kinder": "Schauen still.\nNennen: „Ein Eimer.“ „Wasser.“ „Pfoten.“\nVermuten: „Ein Hund ist dagegen gerannt.“ „Jemand wollte putzen.“\nMachen die beiden Handzeichen mit: hinten ist davor, vorn ist danach.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Eimer, 1 Becher Wasser, 4 Pfoten aus braunem Papier, 1 Lappen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Zeichen für davor, jetzt, danach"
+     }
+    ],
+    "kommentar": "Die Trennung von Sehen und Vermuten zeigt, dass das Davor nicht im Bild ist und erfunden werden darf.",
+    "kommentarAp": "Das Rätsel im Kreis zieht alle hinein, auch ohne Wörter. Jede Vermutung wird freundlich angenommen."
+   },
+   {
+    "phase": "Davor spielen: ohne Worte",
+    "min": 6,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Rollenspiel",
+     "Vormachen"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Macht selbst ein Davor vor, ohne zu sprechen: schleichen, an der Leine ziehen, stolpern.\nSagt: „Ihr seid dran. Überlegt zu zweit und spielt, was davor war. Ohne Worte, ohne Berühren.“\nGibt zwei Minuten und lässt dann drei Paare nacheinander spielen. Die anderen raten.\nFragt nach jedem Spiel: „Passt das zu den Pfoten und zum Wasser?“",
+    "kinder": "Schauen zu und raten.\nDenken sich zu zweit ein Davor aus und üben es am Platz im Halbkreis.\nDrei Paare spielen, die anderen rufen nach dem Spiel: „Die Katze wollte trinken!“\nPrüfen mit Daumen, ob es zum Bild passt.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Eimerbild aus dem Einstieg bleibt stehen"
+     }
+    ],
+    "kommentar": "Im Spiel bekommt die Vermutung eine Handlung mit Anfang und Ende. Das hilft später beim Zeichnen.",
+    "kommentarAp": "Alle Paare spielen gleichzeitig, niemand muss warten. Vor der Klasse spielt nur, wer möchte.",
+    "auftrag": [
+     "6 Minuten",
+     "Ohne Worte spielen, was davor war",
+     "Zu zweit",
+     "Die Lehrkraft macht es vor",
+     "Ihr habt ein Spiel mit Anfang und Ende",
+     "Drei Paare zeigen, die Klasse rät",
+     "Pantomime „Davor“"
+    ]
+   },
+   {
+    "phase": "Unser Faltbuch: davor und danach malen",
+    "min": 12,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Schreiben"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Zeigt einen fertig gefalteten Streifen: „Hier in der Mitte ist schon der Eimer. Ein Punkt heißt davor, drei Punkte heißen danach.“\nFaltet vor: erst an der einen gestrichelten Linie nach hinten, dann an der anderen nach vorn.\nSagt: „Male erst Seite eins, dann Seite drei. Die Linien unten bleiben noch frei.“\nLegt Basis-Kindern die Bildkarten vor: „Such eine für davor und eine für danach.“\nFragt beim Herumgehen: „Zeig mir, was du aus dem Eimerbild wieder gemalt hast.“",
+    "kinder": "Schneiden den Streifen an der Außenlinie aus und falten ihn.\nMalen links das Davor und rechts das Danach, mit Bleistift oder wenigen Farben.\nMurmeln dazu, was auf ihrem Bild geschieht.\nWer früh fertig ist, malt eine Kleinigkeit dazu, die man beim Erzählen nennen kann.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Bildkarten davor und danach"
+     },
+     {
+      "typ": "frei",
+      "name": "Scheren, Kleber, Buntstifte"
+     }
+    ],
+    "kommentar": "Das feste Mittelbild verbindet alle Geschichten. Offen bleiben genau die zwei Stellen, die das Kind selbst erfinden muss.",
+    "kommentarAp": "Beim Malen darf leise gesprochen werden. So entsteht die Geschichte nebenbei und ohne Druck.",
+    "auftrag": [
+     "12 Minuten",
+     "Falte den Streifen und male davor und danach",
+     "Jedes Kind allein, leise",
+     "Bildkarten, Punkte über den Feldern",
+     "Feld eins und Feld drei sind gefüllt",
+     "Zeig dem Nachbarkind Feld eins",
+     "Faltbuch „Eimer um!“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Wählt aus den Bildkarten je eine für davor und danach, legt erst beide an den Streifen, erklärt sie mit einem Wort und klebt sie ein."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Malt beide Felder selbst. In jedem Bild kommt etwas wieder, das auch beim Eimer ist, zum Beispiel die Pfoten oder das Wasser."
+     }
+    ]
+   },
+   {
+    "phase": "Ein Wort unter jedes Bild",
+    "min": 7,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Klatscht das Ruhezeichen. Schreibt „PLATSCH“ an und spricht es langsam mit: „Ich höre P, L, A …“\nSagt: „Schreib zu deinen Bildern auf die Linien, was man hören oder sehen kann. Ein Wort ist schon viel.“\nSetzt sich zu den Basis-Kindern, nimmt ihre Sätze auf und schreibt je Kind einen diktierten Satz.\nGibt schnellen Kindern die drei Wortkarten „Zuerst“, „Dann“, „Zum Schluss“.",
+    "kinder": "Sprechen ihr Wort leise in Lauten und schreiben es mit der Anlauttabelle, zum Beispiel „HUNT“, „NAS“, „LAPN“.\nBasis-Kinder diktieren einen Satz und fahren beim Vorlesen mit dem Finger mit.\nSchnelle Kinder schreiben Sätze: „Zuerst rent der Hunt.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Satzanfänge Zuerst, Dann, Zum Schluss"
+     },
+     {
+      "typ": "frei",
+      "name": "Anlauttabelle der Klasse, Bleistifte"
+     }
+    ],
+    "kommentar": "Lautgetreue Schreibungen bleiben stehen, denn hier geht es um die Idee und ihre Reihenfolge.",
+    "kommentarAp": "Das Diktat gibt Kindern, die noch nicht schreiben, einen eigenen Satz in ihrem Buch.",
+    "auftrag": [
+     "7 Minuten",
+     "Schreib ein Wort oder einen Satz zu jedem Bild",
+     "Jedes Kind allein, leise",
+     "Anlauttabelle, Lehrkraft",
+     "Unter Feld eins und drei steht etwas",
+     "Lies dein Wort mit dem Finger",
+     "Wörter im Faltbuch"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Schreibt ein Wort, das zum Bild passt, oder diktiert der Lehrkraft einen Satz."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibt zu allen drei Feldern einen Satz und beginnt mit „Zuerst“, „Dann“ und „Zum Schluss“."
+     }
+    ]
+   },
+   {
+    "phase": "Erzählpaare: Seite für Seite",
+    "min": 6,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Erzählkreis",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Zeigt am eigenen Buch: nur eine Seite ist offen, erzählen, dann weiterklappen.\nSagt: „Ein Kind erzählt, eines hört zu und zeigt am Ende mit den Fingern: eins, zwei, drei. Hast du alle drei Teile gehört?“\nSchlägt nach drei Minuten den Gong zum Tausch.\nHört bei zwei, drei Paaren zu und merkt sich eine gelungene Stelle.",
+    "kinder": "Setzen sich zu zweit Knie an Knie.\nKlappen ihr Buch Seite für Seite auf und erzählen: „Zuerst …“\nDas zuhörende Kind hebt für jeden gehörten Teil einen Finger und fragt, wenn etwas fehlt: „Und dann?“\nTauschen beim Gong.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Gong"
+     }
+    ],
+    "kommentar": "Beim Klappen wird die Reihenfolge körperlich: Jede Seite ist ein Teil der Geschichte.",
+    "kommentarAp": "Vor nur einem Kind zu erzählen, ist leichter als vor allen. Jedes Kind kommt zu Wort.",
+    "auftrag": [
+     "6 Minuten",
+     "Erzähl deine Geschichte Seite für Seite",
+     "Zu zweit, erst ein Kind, dann das andere",
+     "Die drei Punkte, die Satzanfänge",
+     "Beide haben einmal erzählt",
+     "Das Zuhörkind zeigt die gehörten Teile mit Fingern",
+     "Erzählen mit dem Faltbuch"
+    ]
+   },
+   {
+    "phase": "Reflexion: Gleicher Eimer, viele Geschichten",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Stellt den Eimer wieder in die Mitte. Bittet drei Kinder, ihr Buch Seite für Seite zu zeigen.\nFragt nach jedem: „Was war davor? Was kam danach?“\nLegt die Bücher aufgeklappt um den Eimer: „Der Eimer ist überall gleich. Was ist verschieden?“\nDaumenprobe: „Ich kann erzählen, was davor war und was danach kommt.“",
+    "kinder": "Drei Kinder erzählen, die anderen machen dazu das Handzeichen davor oder danach.\nStellen fest: „Bei Ali war es die Katze, bei mir der Wind.“\n„Bei allen war der Eimer in der Mitte.“\nZeigen den Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Eimer, Faltbücher"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Zeichen für davor, jetzt, danach"
+     }
+    ],
+    "kommentar": "Der Vergleich zeigt, dass eine Geschichte aus drei Stellen besteht und jede frei gefüllt werden kann.",
+    "kommentarAp": "Jedes Buch liegt sichtbar im Kreis. So zählt jede Geschichte, auch wenn nur drei vorgelesen werden."
+   }
+  ],
+  "material": "Lehrkraft: 1 kleiner Eimer, 1 Becher Wasser, 4 Pfoten aus braunem Papier, 1 Lappen, 1 gefalteter Musterstreifen, Gong\nJe Kind: 1 Faltbuch-Blatt, Schere, Kleber, Bleistift, Buntstifte, Anlauttabelle der Klasse",
+  "notizen": "Plan B\n– Falten gelingt nicht: Den Streifen ungefaltet lassen, beim Erzählen zwei Felder mit den Händen abdecken.\n– Wenig Zeit: Unter jedes Bild nur ein Wort, Sätze erzählen die Kinder mündlich.\nErwartetes Ergebnis\n– Drei Felder in der Reihenfolge davor, jetzt, danach, mit mindestens einem Wort.\nOrganisation\n– Wasser erst im Kreis eingießen und gleich nach dem Einstieg aufwischen, damit niemand ausrutscht.\n– Streifen für Kinder mit Schneideproblemen vorher ausschneiden.",
+  "sachanalyse": "Eine Geschichte hat Teile\n– Erzählungen gliedern sich in Einleitung, Hauptteil und Schluss [[lpdth26 28]]\n– Bevor geschrieben wird, machen Kinder den Aufbau sichtbar [[lpdlsa26 27]]\n– Die Fragen nach dem Jetzt, dem Davor und dem Danach helfen, der Reihe nach zu erzählen [[zbt zbt:1]]\n– Zu einem Bild lässt sich eine Bildfolge mit Vorher und Nachher anlegen, zu der gemalt, erzählt und geschrieben wird [[sks 76]]\nAnlässe zum Erzählen und Schreiben\n– Bilder, Erlebtes, Erdachtes und Gehörtes können Schreibanlässe sein [[lpdth26 21]]\n– Kinder schreiben Erdachtes ebenso wie Erlebtes auf, auch Gedanken und Gefühle [[kmkdp22 15]]\nWas Kinder am Ende von Klasse 1 zeigen\n– Erfundene Geschichten entwickeln sich deutlich rascher als Erlebniserzählungen [[dehn15 17–18]]\n– Zu einem Erlebnis schreiben viele nur ein einziges Ereignis auf, zu einem Bilderbuch dagegen ganze Geschichten mit Wendepunkt [[dehn15 17–18]]\n– Beim ersten Ansehen eines Bildes dürfen Kinder tastend sprechen, mit „vielleicht“ und „ich glaub“ [[eder17 19]]",
+  "lernvoraussetzungen": "Die Kinder können zu einem Bild mündlich etwas sagen und kennen die Anlauttabelle. Sie schreiben erste Wörter lautgetreu oder noch gar nicht. Falten und Schneiden entlang einer geraden Linie werden mit Hilfe gekonnt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "ein Bild beschreiben und eine Vermutung äußern",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "mit der Anlauttabelle ein kurzes Wort lautgetreu schreiben",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "einem Partnerkind zuhören und abwechseln",
+     "kb": "selbst",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Kinder beschreiben nur, was auf dem Bild ist, und erfinden kein Davor."
+    },
+    {
+     "t": "Zu einem eigenen Ereignis wird oft nur ein einziger Moment festgehalten.",
+     "b": [
+      "dehn15",
+      "17–18"
+     ]
+    }
+   ],
+   "kons": [
+    {
+     "t": "Bildkarten zum Auswählen und Diktat für Kinder, die noch nicht schreiben",
+     "art": "diff"
+    },
+    {
+     "t": "Drei Sätze mit Satzanfängen für schreibstarke Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "„Davor“ und „danach“ mit festen Handzeichen verbinden",
+     "art": "sprache"
+    },
+    {
+     "t": "Faltstreifen und Eimerszene vorab einmal selbst erproben",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Eimer, 4 Papierpfoten und Lappen bereitlegen und einen Musterstreifen ausschneiden, falten und bemalen",
+    "tage": 1
+   },
+   {
+    "t": "Faltbuch-Blatt 24-mal drucken (und 2 als Reserve), Bildkarten knapp am Bild ausschneiden (sie müssen in ein Feld des Streifens passen), Satzanfänge ausschneiden",
+    "tage": 1
+   },
+   {
+    "t": "Becher mit etwas Wasser füllen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Bildkarten davor und danach",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "basis",
+    "saetze": 3,
+    "liste": [
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 170 160' width='170' height='160' fill='none' stroke='%23222' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cg transform='translate(5 5) scale(1)'%3E%3Cpath d='M40 70 H120 V110 H40 Z' fill='%23e8c39e'/%3E%3Ccircle cx='132' cy='58' r='26' fill='%23e8c39e'/%3E%3Cpath d='M118 40 L108 68 M146 40 L156 68'/%3E%3Ccircle cx='126' cy='54' r='3' fill='%23222'/%3E%3Ccircle cx='142' cy='54' r='3' fill='%23222'/%3E%3Ccircle cx='135' cy='68' r='5' fill='%23222'/%3E%3Cpath d='M50 110 V140 M70 110 V140 M100 110 V140 M115 110 V140'/%3E%3Cpath d='M40 76 C15 70 12 45 24 35'/%3E%3C/g%3E%3Cpath d='M5 60 h25 M0 90 h30 M5 120 h25'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 170 160' width='170' height='160' fill='none' stroke='%23222' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cg transform='translate(0 5) scale(1)'%3E%3Cpath d='M40 80 C40 60 110 60 110 80 V115 H40 Z' fill='%23f5b041'/%3E%3Ccircle cx='125' cy='62' r='24' fill='%23f5b041'/%3E%3Cpath d='M106 48 L108 22 L124 40 M128 39 L145 22 L145 50'/%3E%3Ccircle cx='118' cy='60' r='3' fill='%23222'/%3E%3Ccircle cx='134' cy='60' r='3' fill='%23222'/%3E%3Cpath d='M112 70 L90 68 M140 70 L162 68 M50 115 V140 M75 115 V140 M100 115 V140 M40 90 C10 90 8 50 30 40'/%3E%3C/g%3E%3Cpath d='M140 90 h25 l-4 45 h-17 Z' fill='%23aed6f1'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 170 160' width='170' height='160' fill='none' stroke='%23222' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cg transform='translate(0 5) scale(1)'%3E%3Ccircle cx='80' cy='35' r='22' fill='%23fdebd0'/%3E%3Cpath d='M80 57 V105 M80 70 L48 92 M80 70 L112 92 M80 105 L58 145 M80 105 L102 145'/%3E%3Ccircle cx='72' cy='32' r='3' fill='%23222'/%3E%3Ccircle cx='88' cy='32' r='3' fill='%23222'/%3E%3Cpath d='M72 44 Q80 50 88 44'/%3E%3Ccircle cx='132' cy='125' r='18' fill='%23e74c3c'/%3E%3C/g%3E%3C/svg%3E"
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 170 160' width='170' height='160' fill='none' stroke='%23222' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M10 40 H105 C130 40 130 12 108 16 M20 72 H140 C170 72 168 108 142 102 M10 104 H90 C112 104 112 132 92 130'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 170 160' width='170' height='160' fill='none' stroke='%23222' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cg transform='translate(-20 5) scale(1)'%3E%3Ccircle cx='80' cy='35' r='22' fill='%23fdebd0'/%3E%3Cpath d='M80 57 V105 M80 70 L48 92 M80 70 L112 92 M80 105 L58 145 M80 105 L102 145'/%3E%3Ccircle cx='72' cy='32' r='3' fill='%23222'/%3E%3Ccircle cx='88' cy='32' r='3' fill='%23222'/%3E%3Cpath d='M72 44 Q80 50 88 44'/%3E%3C/g%3E%3Cpath d='M95 120 L150 112 L158 140 L103 148 Z' fill='%23f9e79f'/%3E%3Cpath d='M40 140 Q60 128 80 140 M45 155 Q65 145 85 155' stroke='%232e86c1'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 170 160' width='170' height='160' fill='none' stroke='%23222' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 90 H150 L138 140 H32 Z' fill='%23d6eaf8'/%3E%3Ccircle cx='85' cy='72' r='22' fill='%23e8c39e'/%3E%3Ccircle cx='78' cy='68' r='3' fill='%23222'/%3E%3Ccircle cx='94' cy='68' r='3' fill='%23222'/%3E%3Ccircle cx='40' cy='70' r='8'/%3E%3Ccircle cx='55' cy='55' r='6'/%3E%3Ccircle cx='130' cy='65' r='9'/%3E%3Cpath d='M45 140 L40 152 M128 140 L133 152'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 170 160' width='170' height='160' fill='none' stroke='%23222' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 100 H150 L135 148 H35 Z' fill='%23d7b98e'/%3E%3Cg transform='translate(12 0) scale(0.9)'%3E%3Cpath d='M40 80 C40 60 110 60 110 80 V115 H40 Z' fill='%23f5b041'/%3E%3Ccircle cx='125' cy='62' r='24' fill='%23f5b041'/%3E%3Cpath d='M106 48 L108 22 L124 40 M128 39 L145 22 L145 50'/%3E%3Ccircle cx='118' cy='60' r='3' fill='%23222'/%3E%3Ccircle cx='134' cy='60' r='3' fill='%23222'/%3E%3Cpath d='M112 70 L90 68 M140 70 L162 68 M50 115 V140 M75 115 V140 M100 115 V140 M40 90 C10 90 8 50 30 40'/%3E%3C/g%3E%3Cpath d='M118 25 h22 l-22 22 h22 M145 5 h14 l-14 14 h14'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 170 160' width='170' height='160' fill='none' stroke='%23222' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cg transform='translate(-20 5) scale(1)'%3E%3Ccircle cx='80' cy='35' r='22' fill='%23fdebd0'/%3E%3Cpath d='M80 57 V105 M80 70 L48 92 M80 70 L112 92 M80 105 L58 145 M80 105 L102 145'/%3E%3Ccircle cx='72' cy='32' r='3' fill='%23222'/%3E%3Ccircle cx='88' cy='32' r='3' fill='%23222'/%3E%3Cpath d='M72 44 Q80 50 88 44'/%3E%3C/g%3E%3Cpath d='M92 74 L132 82' stroke-width='5'/%3E%3Cpath d='M108 95 C112 74 148 74 152 95 M108 95 L116 140 H144 L152 95 Z' fill='%23d5dbdb'/%3E%3Cpath d='M112 100 H148' stroke='%232e86c1' stroke-width='8'/%3E%3C/svg%3E"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Satzanfänge",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "erw",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Zuerst …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Dann …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Zum Schluss …",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Zeichen für davor, jetzt, danach",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "davor",
+      "r": "",
+      "bild": "punkte:1"
+     },
+     {
+      "v": "jetzt",
+      "r": "",
+      "bild": "punkte:2"
+     },
+     {
+      "v": "danach",
+      "r": "",
+      "bild": "punkte:3"
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Vertauschte Seiten",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Lernspiel",
+    "Erzählkreis"
+   ],
+   "tz": [
+    2,
+    4
+   ],
+   "lehrer": "Faltet ihr Buch so, dass Seite drei vor Seite eins liegt, und erzählt: „Der Hund wird gewaschen. Der Eimer fällt. Der Hund rennt los.“ Fragt: „Stimmt das so?“\nLässt die Paare es mit ihren Büchern ausprobieren: Das Zuhörkind deckt die Punkte zu und sagt die richtige Reihenfolge.",
+   "kinder": "Lachen und widersprechen: „Erst rennt der Hund!“\nZerlegen ihr Buch nicht, sondern zeigen mit dem Finger in falscher Reihenfolge und lassen das andere Kind ordnen.",
+   "medien": [
+    {
+     "typ": "blatt",
+     "ref": "b1"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Paare früh fertig erzählt haben. Am vertauschten Buch wird hörbar, was die Reihenfolge leistet. Das Ziel ist auch ohne die Reserve erreicht."
+  },
+  "dida": {
+   "exemplar": "Der umgekippte Eimer steht für jeden Moment, dem man ansieht, dass etwas geschehen ist: die zerbrochene Tasse, die offene Tür, die Spur im Sand. An ihm lernen die Kinder, dass eine Geschichte mehr ist als das, was man gerade sieht.",
+   "gegenwart": "Umgestoßene Becher, verschütteter Saft und Pfoten auf dem Boden kennen Erstklässler von zu Hause, und die erste Frage ist immer, wer das war. Diese Lust am Erklären wird hier zum Erzählen genutzt, ohne dass ein Kind Privates preisgeben muss.",
+   "zukunft": "Aus davor, jetzt und danach werden später Einleitung, Höhepunkt und Schluss. Wer früh erlebt hat, dass man eine Geschichte vor dem Schreiben in Teilen planen kann, braucht den Schreibplan in Klasse 2 und 3 nicht als Fremdkörper zu lernen.",
+   "struktur": "Die drei Teile hängen zeitlich und ursächlich zusammen: Das Davor muss erklären, warum der Eimer liegt, das Danach muss auf ihn antworten. Ein beliebiges Bild an den Rändern ergibt keine Geschichte, darum wird geprüft, ob etwas aus der Mitte wiederkehrt.",
+   "zugang": "Ein echter Eimer mit Wasser und Spuren ist fragwürdig, weil das Wichtigste fehlt: der Täter. Die Pantomime macht das Unsichtbare spielbar, und das Falten gibt jedem Teil einen eigenen Ort.",
+   "reduktion": "Ausgewählt ist allein die Reihenfolge von drei Momenten. Spannung, wörtliche Rede, Überschrift und Zeitform bleiben weg, weil Kinder in Klasse 1 daran das Erzählen verlieren würden. Dass eine Geschichte oft mehr als drei Schritte hat, bleibt vorerst unerwähnt. Die Dreiteilung ist als Grundform trotzdem richtig.",
+   "methodik": "Zuerst wird gespielt und erst dann gezeichnet, damit jedes Kind schon eine Idee hat, wenn der Streifen vor ihm liegt. Gemalt wird vor dem Schreiben, weil die meisten Kinder ihr Bild sicherer planen als einen Satz. Erzählt wird zu zweit statt reihum im Kreis: So spricht jedes Kind, und niemand sitzt zwanzig Minuten als Publikum. Das Mittelbild ist vorgedruckt, um Zeit für die eigenen Teile zu gewinnen.",
+   "diff": "Alle falten, füllen Davor und Danach und erzählen zu zweit. Basis hat fertige Bildkarten in der Hand und diktiert einen Satz oder schreibt ein Wort. Erweitert malt selbst, greift etwas aus dem Eimerbild auf und schreibt mit „Zuerst“, „Dann“, „Zum Schluss“. Die Lehrkraft gibt die Bildkarten, wenn ein Kind nach zwei Minuten das Feld noch leer ansieht.",
+   "schwierig": "Kinder malen den Eimer noch einmal: auf die Handzeichen verweisen und fragen, was war, als er noch stand. Alle übernehmen den Hund aus dem ersten Vorschlag: nach weiteren Tätern fragen, etwa Wind, Kind oder Ball. Ein Kind will nicht schreiben, weil es Fehler fürchtet: ein Wort als Geheimschrift der Laute loben und stehen lassen."
+  },
+  "grobziel": "Eigene Schreibideen zu einem Bild entwickeln und nach davor, jetzt und danach geordnet festhalten",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Schreiben",
+   "quelle": {
+    "id": "th26-d-10",
+    "t": "erste eigene Schreibideen entwickeln"
+   }
+  },
+  "grobziel2": "Mit Bildern als Erzählhilfe eine kurze Geschichte zusammenhängend erzählen",
+  "grobMeta2": {
+   "th": [
+    "sach",
+    "sozial"
+   ],
+   "kb": "Sprechen",
+   "quelle": {
+    "id": "th26-d-2",
+    "t": "visuelle Erzählhilfen nutzen"
+   }
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können zum Bild vom umgekippten Eimer nachvollziehbar eine Idee, was davor passiert ist, darstellen.",
+   "Die Schülerinnen und Schüler können in drei Feldern des Faltbuchs in der richtigen Reihenfolge das Davor und das Danach zeichnen.",
+   "Die Schülerinnen und Schüler können zu den eigenen Bildern so weit wie möglich selbstständig Wörter oder kurze Sätze verschriften.",
+   "Die Schülerinnen und Schüler können mit dem eigenen Faltbuch zusammenhängend einem Partnerkind die Geschichte vom Davor bis zum Danach erzählen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Faltbuch „Eimer um!“",
+   "s": {
+    "titel": "Eimer um!",
+    "klasse": "1",
+    "lin": "1",
+    "groesse": 16
+   },
+   "bs": [
+    {
+     "typ": "bild",
+     "src": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1010 1240' width='1010' height='1240' fill='none' stroke='%23222' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M10 90 H340 V1225 H10 Z' stroke-width='4'/%3E%3Ccircle cx='175' cy='48' r='17' fill='%23222'/%3E%3Cpath d='M35 1080 H315 M35 1180 H315' stroke='%23888' stroke-width='3'/%3E%3Cpath d='M340 90 H670 V1225 H340 Z' stroke-width='4'/%3E%3Ccircle cx='475' cy='48' r='17' fill='%23222'/%3E%3Ccircle cx='535' cy='48' r='17' fill='%23222'/%3E%3Cpath d='M365 1080 H645 M365 1180 H645' stroke='%23888' stroke-width='3'/%3E%3Cg transform='translate(378 450) scale(1.05)'%3E%3Cpath d='M30 120 L150 95 L165 185 L45 215 Z' fill='%23d5dbdb'/%3E%3Cpath d='M150 95 C175 110 185 160 165 185'/%3E%3Cpath d='M30 120 C10 140 20 200 45 215 C65 195 55 135 30 120 Z' fill='%23aab7b8'/%3E%3Cpath d='M60 105 C85 40 150 40 148 96'/%3E%3Cpath d='M20 222 C-10 250 40 268 90 258 C150 272 200 250 180 230 C150 208 120 232 90 222 C60 212 40 208 20 222 Z' fill='%23aed6f1'/%3E%3Cg transform='translate(200 240) scale(1)'%3E%3Cpath d='M0 16 C-12 12 -14 -2 0 -4 C14 -2 12 12 0 16 Z' fill='%23777'/%3E%3Ccircle cx='-15' cy='-8' r='5' fill='%23777'/%3E%3Ccircle cx='-5' cy='-17' r='5' fill='%23777'/%3E%3Ccircle cx='7' cy='-16' r='5' fill='%23777'/%3E%3Ccircle cx='16' cy='-6' r='5' fill='%23777'/%3E%3C/g%3E%3Cg transform='translate(232 215) scale(1)'%3E%3Cpath d='M0 16 C-12 12 -14 -2 0 -4 C14 -2 12 12 0 16 Z' fill='%23777'/%3E%3Ccircle cx='-15' cy='-8' r='5' fill='%23777'/%3E%3Ccircle cx='-5' cy='-17' r='5' fill='%23777'/%3E%3Ccircle cx='7' cy='-16' r='5' fill='%23777'/%3E%3Ccircle cx='16' cy='-6' r='5' fill='%23777'/%3E%3C/g%3E%3Cg transform='translate(225 170) scale(1)'%3E%3Cpath d='M0 16 C-12 12 -14 -2 0 -4 C14 -2 12 12 0 16 Z' fill='%23777'/%3E%3Ccircle cx='-15' cy='-8' r='5' fill='%23777'/%3E%3Ccircle cx='-5' cy='-17' r='5' fill='%23777'/%3E%3Ccircle cx='7' cy='-16' r='5' fill='%23777'/%3E%3Ccircle cx='16' cy='-6' r='5' fill='%23777'/%3E%3C/g%3E%3Cg transform='translate(258 148) scale(1)'%3E%3Cpath d='M0 16 C-12 12 -14 -2 0 -4 C14 -2 12 12 0 16 Z' fill='%23777'/%3E%3Ccircle cx='-15' cy='-8' r='5' fill='%23777'/%3E%3Ccircle cx='-5' cy='-17' r='5' fill='%23777'/%3E%3Ccircle cx='7' cy='-16' r='5' fill='%23777'/%3E%3Ccircle cx='16' cy='-6' r='5' fill='%23777'/%3E%3C/g%3E%3C/g%3E%3Cpath d='M670 90 H1000 V1225 H670 Z' stroke-width='4'/%3E%3Ccircle cx='775' cy='48' r='17' fill='%23222'/%3E%3Ccircle cx='835' cy='48' r='17' fill='%23222'/%3E%3Ccircle cx='895' cy='48' r='17' fill='%23222'/%3E%3Cpath d='M695 1080 H975 M695 1180 H975' stroke='%23888' stroke-width='3'/%3E%3Cpath d='M340 10 V1240 M670 10 V1240' stroke-dasharray='14 14' stroke='%23666'/%3E%3C/svg%3E",
+     "ratio": 1.228,
+     "breite": 100
+    }
+   ]
+  }
+ ],
+ "quellenThemen": [
+  "deutsch/erzaehlen"
+ ]
+}

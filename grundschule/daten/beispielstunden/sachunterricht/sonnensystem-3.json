@@ -1,0 +1,592 @@
+{
+ "thema": "sachunterricht/sonnensystem",
+ "titel": "Woher hat der Mond sein Licht?",
+ "kurz": "In der Dunkelkiste entdecken die Kinder, was selbst leuchtet und was nur angeleuchtet wird, und übertragen das auf den Mond.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Am Wechsel von Tag und Nacht die Sonne als selbst leuchtend und den Mond als angeleuchtet unterscheiden",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-12",
+    "t": "periodisch wiederholende Rhythmen der Zeit erkennen (Tagesstruktur, Wechsel von Tag und Nacht, Jahreszeiten)"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, woher der Mond sein Licht hat.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an der Dunkelkiste",
+     "mass": "genau",
+     "inhalt": "die Dinge, die er ohne und mit Taschenlampe sieht,",
+     "op": "nennen"
+    },
+    "th": [
+     "methode",
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf die drei Bildkarten",
+     "erw": "mit einem Satz, der beide Blicke vergleicht"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an den Bildkarten der Vierergruppe",
+     "mass": "richtig",
+     "inhalt": "Dinge, die selbst leuchten oder angeleuchtet werden,",
+     "op": "ordnen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den drei Dingen aus der Kiste",
+     "erw": "mit allen acht Karten und einer Begründung bei Löffel oder Reflektor"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Taschenlampe und Ball",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "dass der Mond sein Licht von der Sonne bekommt"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satz „Die Sonne macht den Mond hell.“",
+     "erw": "mit einer Vorführung, warum der Mond nachts hell sein kann, obwohl wir die Sonne nicht sehen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "im Gesprächskreis",
+     "mass": "offen für andere Meinungen",
+     "inhalt": "seine Idee zum Mondlicht am Ende",
+     "op": "überdenken"
+    },
+    "th": [
+     "selbst",
+     "sozial"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "durch erneutes Legen seines Steins",
+     "erw": "mit dem Grund, warum er bei der Idee bleibt oder sie ändert"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Ist der Mond eine Lampe?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Philosophisches Gespräch",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Legt das große Mondbild in die Mitte des abgedunkelten Raumes und wartet.\nFragt: „Ist der Mond eine Lampe?“ Gibt Zeit zum stillen Überlegen.\nLässt jedes Kind seinen Stein auf „Ja“ oder „Nein“ legen.\nGibt den Redestein: „Woher weißt du das?“ Jede Idee zählt, keine wird verbessert.\nSagt das Ziel: „Heute prüfen wir das im Dunkeln.“",
+    "kinder": "Schauen das Bild an.\nLegen ihren Stein auf Ja oder Nein.\nErzählen: „Er leuchtet nachts, also ist er eine Lampe“, „Der hat doch keinen Stecker“, „Die Sonne hilft ihm“.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Mondbild"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Ja und Nein"
+     },
+     {
+      "typ": "frei",
+      "name": "24 Muggelsteine, 1 Redestein"
+     }
+    ],
+    "kommentar": "Die Vermutung jedes Kindes liegt sichtbar im Kreis. Nach der Kiste hat jedes etwas, mit dem es vergleichen kann."
+   },
+   {
+    "phase": "Blick in die Dunkelkiste",
+    "min": 11,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden",
+     "Beobachten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Stellt jeder Gruppe eine geschlossene Kiste mit zugeklappter Deckelöffnung hin: „Drinnen sind drei Dinge. Was siehst du?“\nAlle vier Kinder schauen nacheinander durch das Guckloch.\nNach der ersten Runde: „Jetzt öffnet die Klappe. Ein Kind leuchtet mit der Taschenlampe hinein.“\nFragt: „Was ist neu da? War es vorher weg?“\nErinnert: „Nie in die Taschenlampe schauen.“",
+    "kinder": "Halten die Hände um das Auge und schauen. Sagen: „Ich sehe nur einen kleinen Punkt.“\nLeuchten durch die Klappe und schauen wieder: „Da ist ein Ball!“, „Und ein Löffel!“\nStellen fest: „Die waren die ganze Zeit drin.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 Dunkelkiste mit LED-Teelicht, weißem Ball und Löffel, 1 Taschenlampe"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Derselbe Inhalt, einmal ohne und einmal mit fremdem Licht: Der Unterschied liegt allein an der Lampe. Das Teelicht sieht man beide Male.",
+    "auftrag": [
+     "11 Minuten",
+     "Schaut in die Kiste, erst ohne, dann mit Taschenlampe.",
+     "In der Vierergruppe, jeder schaut zweimal",
+     "Lehrkraft, drei Bildkarten",
+     "Fertig, wenn jeder zweimal geschaut hat.",
+     "Zeigt auf die Bildkarte von dem, was ihr zuerst gesehen habt.",
+     "Dunkelkiste"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zeigt nach jedem Blick auf die Bildkarten der gesehenen Dinge."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Sagt nach dem zweiten Blick einen Vergleichssatz: „Ohne Lampe sah ich …, mit Lampe …“"
+     }
+    ]
+   },
+   {
+    "phase": "Wer leuchtet selbst?",
+    "min": 9,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Gibt jeder Gruppe die acht Bildkarten und ein Blatt mit zwei Seiten: „leuchtet selbst“ und „wird angeleuchtet“, je mit Bildzeichen.\nFragt an den Tischen: „Glänzt der Löffel oder leuchtet er? Was passiert im Dunkeln?“\nLässt jede Gruppe eine große Karte auf das Klassenbild kleben und sagen, warum dort.",
+    "kinder": "Legen die Karten auf eine der beiden Seiten und streiten beim Löffel und beim Reflektor.\nPrüfen Zweifel mit der Kiste: „Ohne Licht sehe ich den Löffel nicht.“\nKleben ihre Karte auf das Klassenbild und begründen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Dinge zum Ordnen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Zwei Seiten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Große Karten für das Klassenbild"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Plakat in zwei Hälften, Klebeband"
+     }
+    ],
+    "kommentar": "Glänzen und Leuchten werden getrennt. Erst mit dieser Unterscheidung lässt sich sagen, was für den Mond gilt.",
+    "auftrag": [
+     "9 Minuten",
+     "Legt jede Karte auf die richtige Seite.",
+     "In der Vierergruppe, jeder legt zwei Karten",
+     "Bildzeichen auf den Seiten, Dunkelkiste",
+     "Fertig, wenn alle Karten liegen.",
+     "Klebt eine Karte auf das Klassenbild.",
+     "Karten „Leuchtet selbst?“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt zuerst die drei Dinge aus der Kiste: Teelicht, Ball, Löffel."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Legt Mond und Reflektor und begründet, warum der Mond nicht zu den Lampen gehört."
+     }
+    ]
+   },
+   {
+    "phase": "Woher kommt das Mondlicht?",
+    "min": 10,
+    "soz": [
+     "kl",
+     "ea"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Stellt ein Kind mit starker Taschenlampe als Sonne auf, ein Kind mit dem weißen Ball als Mond, ein Kind als Erde in die Mitte. Sonne und Mond stehen auf verschiedenen Seiten der Erde.\nLeuchtet auf den Ball: „Wer ist die Lampe, wer ist der Ball?“\nDreht die Erde mit dem Rücken zur Sonne: „Sieht die Erde jetzt die Sonne? Sieht sie den Mond?“ Der Ball wird hoch gehalten, sodass das Licht über den Kopf der Erde hinweg auf ihn fällt.\nLässt danach jedes Kind malen: Sonne, Mond und den Weg des Lichts.",
+    "kinder": "Schauen zu und antworten: „Die Sonne ist die Lampe.“\nBeobachten: „Die Erde sieht die Sonne nicht, aber der Ball ist hell.“\nMalen gelbe Sonne, Mond und einen Pfeil von der Sonne zum Mond. Manche malen ein Haus auf die dunkle Erde dazu.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 starke Taschenlampe, 1 weißer Ball auf einem Stab, Raum abgedunkelt"
+     },
+     {
+      "typ": "frei",
+      "name": "24 Blätter A5 mit vorgemalter Erde in der Mitte, Buntstifte"
+     }
+    ],
+    "kommentar": "Die Kinder sehen den Ball hell, obwohl die Lampe selbst hinter dem Kopf der Erde verschwindet. Das Bild hält den Weg des Lichts fest.",
+    "auftrag": [
+     "5 Minuten",
+     "Male Sonne, Mond und den Weg des Lichts.",
+     "Jedes Kind für sich",
+     "Die drei Kinder als Sonne, Erde und Mond bleiben stehen",
+     "Fertig, wenn ein Pfeil von der Sonne zum Mond zeigt.",
+     "Zeig deinem Nachbarkind den Pfeil.",
+     "Bild vom Mondlicht"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Malt Sonne und Mond auf das Blatt mit vorgemalter Erde und zieht den Pfeil."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Führt mit zwei Partnern vor, wo die Sonne stehen kann, wenn bei uns Nacht ist, und malt dazu die dunkle Seite der Erde."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Nochmal gefragt",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4,
+     3
+    ],
+    "lehrer": "Legt Mondbild und Stein-Karten wieder in die Mitte: „Ist der Mond eine Lampe?“\nLässt jedes Kind den Stein neu legen und fragt drei Kinder, die umlegen: „Was hat dich überzeugt?“\nSagt gemeinsam mit den Kindern den Satz: „Die Sonne leuchtet selbst. Der Mond wird angeleuchtet.“\nBlick nach Hause: „Schaut den Mond an, aber nie in die Sonne.“",
+    "kinder": "Legen den Stein neu und begründen: „Ohne Sonne wäre er dunkel wie der Ball.“\nSprechen den Satz mit Handzeichen: Faust öffnen für die Sonne, offene Hand zeigen für den Mond.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Mondbild"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Ja und Nein"
+     }
+    ],
+    "kommentar": "Umlegen ist erlaubt und erwünscht. So wird aus der Behauptung eine Überzeugung, die auf Gesehenem beruht."
+   }
+  ],
+  "material": "Je Gruppe (6 Gruppen): 1 Schuhkarton, innen schwarz, mit Guckloch an der Schmalseite und Klappe im Deckel, 1 LED-Teelicht in einem schwarzen Papierröllchen, 1 Tischtennisball, 1 Löffel, 1 Taschenlampe\nFür vorne: 1 starke Taschenlampe, 1 weißer Ball auf einem Stab, 1 Plakat in zwei Hälften, Klebeband\nJe Kind: 1 Blatt A5 mit vorgemalter Erde, Buntstifte, 1 Muggelstein; 1 Redestein\nVerdunkelung",
+  "notizen": "Plan B\n– Raum nicht dunkel genug: Die Kisten unter den Tisch stellen und ein Tuch über Kopf und Kiste legen.\n– Zu wenige Kisten: Drei Kisten, die anderen Gruppen ordnen inzwischen die Karten.\nErwartete Ergebnisse\n– Ohne Lampe ist nur der Lichtpunkt zu sehen, mit Lampe auch Ball und Löffel.\n– Selbst: Sonne, Taschenlampe, Kerze, Teelicht. Angeleuchtet: Mond, Ball, Löffel, Reflektor.\nSicherheit\n– Nie in die Sonne schauen, auch nicht kurz. Nicht in die Taschenlampe leuchten.\n– Nur LED-Licht in den Kisten, keine Flamme.\nOrganisation\n– Kinder mit Angst im Dunkeln sitzen neben der Lehrkraft, ein Fensterstreifen bleibt offen.",
+  "sachanalyse": "Sonne und Mond\n– Die Sonne ist ein Stern, acht Planeten umkreisen sie [[hdaso]]\n– Der Mond erzeugt kein eigenes Licht, er wirft das Licht der Sonne zurück, deshalb sieht man Mondphasen [[wisag]]\n– Er braucht für eine Runde um die Erde etwa 27 bis 29 Tage [[wisag]]\n– Bei einer Mondfinsternis liegt der Mond im Schatten der Erde [[wisag]]\nTag und Nacht\n– Die der Sonne zugewandte Erdhälfte hat Tag, die abgewandte Nacht [[dlrerm]]\nWas Kinder mitbringen\n– Manche denken, der Mond leuchte selbst; in einer US-Befragung kreuzte das etwa jede zehnte Person an [[schubert18 141]]\n– Erstklässler erklären die wechselnde Mondgestalt teils mit Wolken, die ihn verdecken [[schubert18 141]]\n– Auch von der Gestalt der Erde haben Kinder sehr verschiedene Bilder, von der Scheibe bis zur Kugel [[schubert18 140]]",
+  "lernvoraussetzungen": "Die Kinder haben den Mond schon gesehen und wissen, dass eine Taschenlampe Licht macht. Sie können warten, bis sie an der Reihe sind. Lesen ist nicht nötig.",
+  "lv": {
+   "vw": [
+    {
+     "t": "hell und dunkel beschreiben",
+     "kb": "sach",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "durch ein kleines Loch mit einem Auge schauen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "eine eigene Meinung äußern",
+     "kb": "selbst",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Der Mond leuchtet selbst."
+    },
+    {
+     "t": "Der Mond ist nur nachts am Himmel."
+    },
+    {
+     "t": "Was ich im Dunkeln nicht sehe, ist nicht da."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Bildkarten zum Zeigen und drei Dinge aus der Kiste für Kinder mit wenig Sprache",
+     "art": "diff"
+    },
+    {
+     "t": "Vorführung mit Sonne, Erde und Mond für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "leuchtet und wird angeleuchtet mit Handzeichen stützen",
+     "art": "sprache"
+    },
+    {
+     "t": "Kisten vorher bauen und im verdunkelten Raum prüfen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "6 Schuhkartons innen schwarz bekleben, Guckloch und Deckelklappe schneiden, Ritzen mit Klebeband schließen",
+    "tage": 5
+   },
+   {
+    "t": "Jede Kiste im abgedunkelten Raum prüfen: Mit geschlossener Klappe darf man nur den Lichtpunkt sehen, mit Taschenlampe Ball und Löffel deutlich",
+    "tage": 3
+   },
+   {
+    "t": "Karten drucken und schneiden, Blätter mit Erde vorzeichnen",
+    "tage": 1
+   },
+   {
+    "t": "Batterien der Teelichter und Taschenlampen prüfen, Verdunkelung testen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Mondbild",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "der Mond",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' width='400' height='400' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='50' cy='50' r='40'/%3E%3Ccircle cx='36' cy='36' r='8'/%3E%3Ccircle cx='62' cy='56' r='11'/%3E%3Ccircle cx='40' cy='68' r='5'/%3E%3Ccircle cx='66' cy='30' r='4'/%3E%3C/svg%3E"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Ja und Nein",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Ja",
+      "r": "",
+      "bild": "zeichen:ja"
+     },
+     {
+      "v": "Nein",
+      "r": "",
+      "bild": "zeichen:nein"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Dinge zum Ordnen",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Teelicht",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' width='400' height='400' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='30' y='56' width='40' height='30' rx='6'/%3E%3Cpath d='M50 56c-8-2-8-12 0-22c8 10 8 20 0 22zM28 30l-10-8M72 30l10-8M50 22V10'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Ball",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' width='400' height='400' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='50' cy='50' r='30'/%3E%3Cpath d='M62 34q10 8 8 22'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Löffel",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' width='400' height='400' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cellipse cx='50' cy='28' rx='16' ry='22'/%3E%3Cpath d='M46 50l-3 42h14l-3-42'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Sonne",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' width='400' height='400' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='50' cy='50' r='22'/%3E%3Cpath d='M50 8L50 20'/%3E%3Cpath d='M50 80L50 92'/%3E%3Cpath d='M8 50L20 50'/%3E%3Cpath d='M80 50L92 50'/%3E%3Cpath d='M20 20L29 29'/%3E%3Cpath d='M71 71L80 80'/%3E%3Cpath d='M80 20L71 29'/%3E%3Cpath d='M29 71L20 80'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Taschenlampe",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' width='400' height='400' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M14 40h38v22H14zM52 40l16-10v42L52 62M76 40l14-8M78 51h16M76 62l14 8'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Kerze",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' width='400' height='400' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M38 92h24V50H38zM50 50v-6'/%3E%3Cpath d='M50 42c-10-2-10-14 0-28c10 14 10 26 0 28z'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Reflektor",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' width='400' height='400' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='20' y='32' width='60' height='36' rx='10'/%3E%3Cpath d='M32 32v36M44 32v36M56 32v36M68 32v36'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Mond",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' width='400' height='400' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='50' cy='50' r='40'/%3E%3Ccircle cx='36' cy='36' r='8'/%3E%3Ccircle cx='62' cy='56' r='11'/%3E%3Ccircle cx='40' cy='68' r='5'/%3E%3Ccircle cx='66' cy='30' r='4'/%3E%3C/svg%3E"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Zwei Seiten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "leuchtet selbst",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' width='400' height='400' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='50' cy='50' r='18'/%3E%3Cpath d='M50 14v10M50 76v10M14 50h10M76 50h10M24 24l8 8M68 68l8 8M76 24l-8 8M32 68l-8 8'/%3E%3Ccircle cx='50' cy='50' r='7' fill='black'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "wird angeleuchtet",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' width='400' height='400' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='68' cy='52' r='20'/%3E%3Cpath d='M8 30l34 16M8 52h34M8 74l34-16'/%3E%3Cpath d='M36 40l8 6-9 3M36 46l8 6-8 6M36 68l8-10-9-1'/%3E%3C/svg%3E"
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Große Karten für das Klassenbild",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Sonne",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' width='400' height='400' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='50' cy='50' r='22'/%3E%3Cpath d='M50 8L50 20'/%3E%3Cpath d='M50 80L50 92'/%3E%3Cpath d='M8 50L20 50'/%3E%3Cpath d='M80 50L92 50'/%3E%3Cpath d='M20 20L29 29'/%3E%3Cpath d='M71 71L80 80'/%3E%3Cpath d='M80 20L71 29'/%3E%3Cpath d='M29 71L20 80'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Mond",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' width='400' height='400' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='50' cy='50' r='40'/%3E%3Ccircle cx='36' cy='36' r='8'/%3E%3Ccircle cx='62' cy='56' r='11'/%3E%3Ccircle cx='40' cy='68' r='5'/%3E%3Ccircle cx='66' cy='30' r='4'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Taschenlampe",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' width='400' height='400' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M14 40h38v22H14zM52 40l16-10v42L52 62M76 40l14-8M78 51h16M76 62l14 8'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Ball",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' width='400' height='400' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='50' cy='50' r='30'/%3E%3Cpath d='M62 34q10 8 8 22'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Kerze",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' width='400' height='400' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M38 92h24V50H38zM50 50v-6'/%3E%3Cpath d='M50 42c-10-2-10-14 0-28c10 14 10 26 0 28z'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Löffel",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' width='400' height='400' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cellipse cx='50' cy='28' rx='16' ry='22'/%3E%3Cpath d='M46 50l-3 42h14l-3-42'/%3E%3C/svg%3E"
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Der Reflektor am Ranzen",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Versuch"
+   ],
+   "tz": [
+    2
+   ],
+   "lehrer": "Gibt jedem Paar einen Reflektor und eine Taschenlampe. Fragt: „Leuchtet er im Dunkeln selbst? Warum hilft er trotzdem auf der Straße?“",
+   "kinder": "Prüfen den Reflektor unter dem Tisch ohne und mit Licht. Sagen: „Er ist nur hell, wenn ein Licht ihn trifft, zum Beispiel vom Auto.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Paar 1 Reflektor, 1 Taschenlampe"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Bilder früh fertig sind. Die Unterscheidung bekommt einen Nutzen für den Schulweg."
+  },
+  "dida": {
+   "exemplar": "Am Mond lernen die Kinder eine Unterscheidung, die für viele Dinge gilt: Manches sendet selbst Licht aus, anderes sieht man nur, weil es Licht zurückwirft. Planeten am Himmel, Verkehrsschilder und der Reflektor am Ranzen lassen sich damit befragen.",
+   "gegenwart": "Erstklässler sehen den Mond auf dem Weg ins Bett oder morgens auf dem Schulweg und sprechen ihm oft eigenes Leuchten zu. Im Winter gehen sie im Dunkeln zur Schule und erleben, dass helle Streifen an der Jacke erst im Scheinwerferlicht auffallen.",
+   "zukunft": "Dass der Mond von der Sonne beleuchtet wird, ist die Grundlage dafür, später Mondphasen und Finsternisse zu verstehen. Das Sehen durch zurückgeworfenes Licht wird im Sachunterricht bei Licht und Schatten wieder aufgegriffen.",
+   "struktur": "Sichtbar wird etwas, wenn es selbst Licht aussendet oder wenn fremdes Licht es trifft und in unser Auge kommt. Für den Mond gilt das Zweite. Deshalb hängt sein Leuchten von der Sonne ab, auch wenn wir sie gerade nicht sehen.",
+   "zugang": "Die Frage nach der Lampe fordert jedes Kind zu einer Meinung heraus. Die Dunkelkiste macht das Unsichtbare erlebbar: Ball und Löffel sind da und doch nicht zu sehen. Das ist überraschend und lässt die Kinder selbst nach der Ursache suchen.",
+   "reduktion": "Weggelassen sind Mondphasen, Drehung der Erde und die Entfernungen. Gesagt wird „der Mond wird angeleuchtet“ statt Reflexion. Dass der Mond auch am Tag zu sehen ist, darf vorkommen, wird aber nicht erklärt. Die Vorführung zeigt nur, dass Sonnenlicht an der Erde vorbei zum Mond gelangen kann.",
+   "methodik": "Erst die Meinung, dann die Kiste, dann das Ordnen, zuletzt das große Modell: Die Erfahrung im Kleinen geht voraus, damit das Weltall nicht nur erzählt wird. Ein Film zeigt die Antwort sofort und nimmt das Staunen. Gemalt wird zuletzt, weil der Pfeil eine gesehene Beziehung ordnet.",
+   "diff": "Alle schauen, ordnen, malen und überdenken ihre Meinung. Basis hat drei Bildkarten aus der Kiste und das Blatt mit vorgemalter Erde. Erweitert hat alle acht Karten und führt das Modell mit Partnern vor. Entschieden wird nach dem Kistenblick: Wer den Vergleich selbst formuliert, übernimmt die Vorführung.",
+   "schwierig": "Kinder sehen ohne Lampe doch Umrisse: Ritzen suchen und gemeinsam schließen, dann erneut schauen. Jemand sagt, der Löffel leuchte, weil er glänzt: in der Kiste ohne Lampe prüfen lassen. Ein Kind hält den Mond nachts für eine Lampe: Stein liegen lassen und am Ende neu fragen.",
+   "bildung": "Die Kinder erfahren, dass Sehen nicht dasselbe ist wie Leuchten und dass man eine Meinung über den Himmel mit einem kleinen Modell prüfen kann. Sie erleben, dass eine geänderte Meinung ein Gewinn ist.",
+   "lernaufgabe": "„Ist der Mond eine Lampe? Schau in die Kiste und entscheide.“ Die Aufgabe verbindet eine alltägliche Beobachtung mit einer Prüfung, die die Kinder selbst durchführen. Die Antwort müssen sie aus dem Vergleich zweier Blicke ziehen.",
+   "momente": "Beim zweiten Blick: Sagt ein Kind, die Dinge seien vorher schon da gewesen? Beim Ordnen: Legt es den Löffel mit Begründung auf die Seite „angeleuchtet“? In der Reflexion: Nennt es beim Umlegen die Sonne als Quelle?"
+  },
+  "ziele": [
+   "Der Schüler kann an der Dunkelkiste genau die Dinge, die er ohne und mit Taschenlampe sieht, nennen.",
+   "Der Schüler kann an den Bildkarten der Vierergruppe richtig Dinge, die selbst leuchten oder angeleuchtet werden, ordnen.",
+   "Der Schüler kann mit Taschenlampe und Ball mit eigenen Worten erklären, dass der Mond sein Licht von der Sonne bekommt.",
+   "Der Schüler kann im Gesprächskreis offen für andere Meinungen seine Idee zum Mondlicht am Ende überdenken."
+  ]
+ },
+ "blaetter": []
+}

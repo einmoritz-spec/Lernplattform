@@ -1,0 +1,744 @@
+{
+ "thema": "sachunterricht/medien-nutzung",
+ "titel": "Ein Flur, drei Meldungen: Was lässt das Foto weg?",
+ "kurz": "Redaktionen fotografieren eine gestellte Ecke, schreiben mit geheimem Auftrag, und die Leser raten die Absicht und prüfen, was fehlt.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Meldungen selbst herstellen und prüfen und dabei Auswahl und Absicht medialer Darstellungen reflektieren",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode",
+    "selbst"
+   ],
+   "quelle": {
+    "id": "th26-s-11",
+    "t": "Auswirkungen digitaler und computerbasierter Technik auf Alltag, Umwelt und Zusammenleben reflektieren."
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, was eine Meldung auswählt und was sie bei mir erreichen will.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an der gestellten Szene",
+     "mass": "mit zwei unterschiedlichen Ausschnitten",
+     "inhalt": "dieselbe Sache",
+     "op": "fotografieren"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Rahmen aus Pappe zum Suchen des Ausschnitts",
+     "erw": "mit einer Begründung, welcher Ausschnitt welchen Eindruck macht"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in der Redaktion",
+     "mass": "passend zu einem geheimen Auftrag",
+     "inhalt": "eine Meldung mit Überschrift und drei Sätzen",
+     "op": "verfassen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit ausgewählter Überschrift aus den Vorschlägen und drei kurzen Sätzen",
+     "erw": "mit eigener Überschrift und einem bewusst gewählten Wort, das Stimmung macht"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an fremden Meldungen",
+     "mass": "mit einem Beleg aus dem Text",
+     "inhalt": "die Absicht",
+     "op": "bestimmen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den drei Absichtskarten als Auswahl",
+     "erw": "mit einem Vergleich zweier Meldungen mit demselben Auftrag"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Ende der Werkstatt",
+     "mass": "in eigenen Worten",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum jede Meldung etwas auswählt und etwas weglässt"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Das Foto zeigt nicht …“",
+     "erw": "an einer selbst geschriebenen fairen Fassung, die trotzdem auswählt"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Zwei Fotos, ein Flur",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Präsentation",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Zeigt zuerst nur das Nahfoto der gestellten Ecke (Papier neben umgekipptem Korb) und fragt: „Wie sieht es in unserem Schulhaus aus?“\nSammelt die Antworten an der Tafel.\nZeigt dann das Übersichtsfoto derselben Ecke mit aufgeräumtem Flur.\nFragt: „Haben die Fotos gelogen?“ und lässt kurz streiten.\nStellt die Frage der Stunde: „Was macht eine Redaktion mit dem, was sie sieht?“",
+    "kinder": "Urteilen nach dem ersten Foto („Ganz schön unordentlich!“) und ändern beim zweiten („Ach, nur eine Ecke!“).\nStreiten: „Gelogen nicht, aber nicht alles gezeigt.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "2 eigene Fotos der Ecke, Beamer"
+     }
+    ],
+    "kommentar": "Die Kinder erleben an sich selbst, wie ein Ausschnitt ihr Urteil lenkt. Erst danach lohnt der Blick auf die Absicht."
+   },
+   {
+    "phase": "Drei Absichten",
+    "min": 8,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Think-Pair-Share",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Heftet die Absichtskarten an: informieren, unterhalten, werben.\nSagt: „Sucht zu zweit ein Beispiel aus Zeitung, Fernsehen oder Plakat.“\nErgänzt: „Manches will auch überzeugen oder sogar täuschen.“\nErklärt: „Ihr seid gleich Redaktionen. Euer Auftrag ist geheim.“",
+    "kinder": "Nennen zum Beispiel Wetterbericht, Witzsendung, Plakat für ein Spielzeug und ordnen sie zu.\nÜberlegen, woran man Werbung oft erkennt: „Ausrufe“, „Jetzt!“, „Endlich!“.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Absichtskarten"
+     }
+    ],
+    "kommentar": "Die Begriffe liegen bereit, bevor geschrieben wird, damit jede Gruppe weiß, was ihr Auftrag verlangt."
+   },
+   {
+    "phase": "Fotografieren mit Absicht",
+    "min": 14,
+    "soz": [
+     "ga"
+    ],
+    "ort": "im Schulhaus",
+    "methoden": [
+     "Erkunden",
+     "Vormachen"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zeigt mit dem Papprahmen: „Ich kann nah herangehen oder weit zurücktreten.“\nNennt die Regeln: Nur Dinge fotografieren, keine Gesichter, keine Namensschilder.\nVerteilt Auftragskarten verdeckt, je zwei Redaktionen an eine Szene, und gibt Rollen aus.\nFragt an den Szenen: „Was soll man sehen, was lieber nicht?“",
+    "kinder": "Lesen ihren geheimen Auftrag leise.\nProbieren mit dem Rahmen Ausschnitte, fotografieren zwei Fotos, ein nahes und ein weites.\nWählen ein Foto für die Meldung aus.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Auftragskarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Rollenkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "6 Tablets oder Kameras, 6 Papprahmen, 3 gestellte Szenen im Flur"
+     }
+    ],
+    "kommentar": "Zwei Bilder zur selben Sache machen den Ausschnitt zu einer Entscheidung. Der geheime Auftrag gibt ihr eine Richtung.",
+    "auftrag": [
+     "12 Minuten",
+     "Macht zwei Fotos, ein nahes und ein weites, und wählt eines passend zum Auftrag.",
+     "In der Redaktion zu viert mit Rollen",
+     "Papprahmen, Auftragskarte",
+     "Fertig, wenn ein Foto gewählt und begründet ist.",
+     "Die Chefredaktion fragt: Passt das zum Auftrag?",
+     "Foto für die Meldung"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Sucht den Ausschnitt mit dem Papprahmen und wählt aus den beiden Fotos das passende."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Fotografiert selbst und sagt, welches Gefühl jedes Bild auslöst."
+     }
+    ]
+   },
+   {
+    "phase": "Redaktionssitzung",
+    "min": 22,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Schreiben",
+     "Mathekonferenz"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Erinnert: „Eine Überschrift, drei Sätze, passend zum Auftrag. Erfinden darf man nichts, aber auswählen und betonen.“\nMacht an der Tafel vor: „Ein Korb liegt um.“ oder „Schon wieder liegt ein Korb um!“\nSchickt die Redaktionen an die Arbeit und fragt: „Welches Wort macht Stimmung?“\nErinnert an das Knicken: Alles unter der Linie bleibt geheim.",
+    "kinder": "Beraten, schreiben, streichen.\nDie Chefredaktion liest laut vor, die Gegenprüfung fragt: „Stimmt das am Foto?“\nNotieren Absicht, Ausschnitt, Weggelassenes und verräterisches Wort unter der Knicklinie.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Auftragskarten"
+     }
+    ],
+    "kommentar": "Wer selbst ein Wort wählt, merkt, dass „Korb“ und „Chaos“ nicht dasselbe tun. Die Wahrheitsprüfung trennt Auswählen vom Erfinden.",
+    "auftrag": [
+     "22 Minuten",
+     "Schreibt eure Meldung und haltet fest, was ihr weglasst.",
+     "In der Redaktion zu viert",
+     "Auftragskarte mit Vorschlägen, Tafelbeispiel",
+     "Fertig, wenn Überschrift, drei Sätze und die Notiz unten da sind.",
+     "Gegenprüfung: Stimmt jeder Satz?",
+     "Redaktionsblatt"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Wählt eine Überschrift von der Auftragskarte, begründet die Wahl und schreibt einen der drei Sätze."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibt zusätzlich auf dem Prüfblatt Aufgabe 3 eine faire Fassung und erklärt, was auch sie weglässt."
+     }
+    ]
+   },
+   {
+    "phase": "Atempause",
+    "min": 4,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [],
+    "lehrer": "Sagt: „Zeigt mit dem Körper: informieren (ruhig stehen), unterhalten (lachen und wackeln), werben (beide Arme hoch).“ Ruft die drei Wörter gemischt.",
+    "kinder": "Bewegen sich passend und setzen sich beim letzten Wort.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "freier Platz"
+     }
+    ],
+    "kommentar": "Die kurze Pause macht den Kopf frei für das Prüfen fremder Texte."
+   },
+   {
+    "phase": "Die Leser raten",
+    "min": 16,
+    "soz": [
+     "ga"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Galeriegang",
+     "Lernspiel"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Legt jedes Redaktionsblatt, unten geknickt, mit dem Foto auf dem Tablet an einen Tisch.\nSagt: „Geht in eurer Gruppe reihum, drei Minuten je Tisch. Entscheidet: I, U oder W. Sucht das verräterische Wort.“\nStellt den Timer und beobachtet, wo Gruppen streiten.\nLöst am Ende auf: Jede Redaktion klappt ihr Blatt auf.",
+    "kinder": "Lesen, betrachten, entscheiden, tragen ins Prüfblatt ein und suchen Belege im Text.\nVergleichen nach der Auflösung: „Wir dachten W, es war U, weil …“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Absichtskarten"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Fremde Meldungen ohne Kenntnis des Auftrags zwingen zum Belegen. Irrtümer sind hier der Lernstoff.",
+    "auftrag": [
+     "16 Minuten",
+     "Ratet die Absicht jeder Meldung und findet das verräterische Wort.",
+     "In der Redaktion, Tisch für Tisch",
+     "Absichtskarten",
+     "Fertig, wenn fünf Zeilen ausgefüllt sind.",
+     "Die Redaktion klappt ihr Blatt auf",
+     "Leser-Prüfblatt"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Entscheidet mit den drei Absichtskarten und zeigt ein Wort im Text."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Vergleicht die zwei Meldungen mit gleichem Auftrag und nennt den Unterschied."
+     }
+    ]
+   },
+   {
+    "phase": "Unsere Prüfliste",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Brainstorming"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Fragt: „Welche Fragen haben beim Raten geholfen?“\nSchreibt die Fragen mit und ordnet sie.\nFragt nach: „Was hat jede einzelne Meldung weggelassen?“",
+    "kinder": "Nennen: „Wer sagt das?“, „Was sieht man nicht?“, „Was will es von mir?“, „Welches Wort macht Stimmung?“\nSchreiben drei Fragen ins Prüfblatt.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die Liste entsteht aus den eigenen Treffern und Irrtümern und lässt sich beim nächsten Plakat oder Video gleich nutzen."
+   },
+   {
+    "phase": "Reflexion: Und unser Flur?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Exit-Ticket"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Zeigt noch einmal das Nahfoto: „Was würde eure Prüfliste hierzu fragen?“\nFragt: „Kann eine Meldung alles zeigen?“\nErinnert: „Eure Fotos zeigen nur Dinge. Wenn wir fotografieren, fragen wir bei Menschen vorher.“\nGibt Zettel: „Eine Meldung wählt aus, weil …“",
+    "kinder": "Wenden eine Frage an, antworten: „Nie alles, immer nur ein Teil.“\nSchreiben den Satz und legen ihn in die Schachtel.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Nahfoto, 24 Zettel, 1 Schachtel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Der Rückbezug auf das erste Bild zeigt den Lernweg: Aus dem schnellen Urteil ist eine Rückfrage geworden."
+   }
+  ],
+  "material": "Je Redaktion (6): 1 Tablet oder Kamera, 1 Papprahmen (A5 mit Fenster)\n3 Szenen im Flur: je 1 umgekippter Papierkorb mit sauberen Papierkugeln, ordentliche Umgebung\nLehrkraft: Beamer, 2 eigene Fotos der Szene, Zettel und Schachtel\nJe Redaktion 1 Redaktionsblatt, je Kind 1 Prüfblatt",
+  "notizen": "Plan B\n– Keine Tablets: Die Redaktionen zeichnen zwei Ausschnitte auf A5 mit dem Papprahmen.\n– Flur belegt: Die Szenen auf Tischen in der Klasse aufbauen.\nErwartete Ergebnisse\n– Informierende Meldungen nennen Ort und Gegenstand, werbende fordern etwas, unterhaltende erzählen.\n– Die Prüffragen: Wer sagt das? Was sehe ich nicht? Was will es von mir?\nSicherheit und Organisation\n– Nur Dinge fotografieren, keine Gesichter, keine Namen. Alle Fotos nach der Stunde löschen.\n– Papier muss sauber sein, kein echter Müll. Die Szenen nach der Stunde wegräumen.",
+  "sachanalyse": "Was Medien tun\n– Nachrichten, Informationen, Bilder und Filme werden über Medien verbreitet [[bpbmed]]\n– Massenmedien wie Fernsehen und Zeitung erreichen sehr viele Menschen [[bpbmed]]\nAbsichten erkennen\n– Beiträge können informieren, unterhalten, bilden, werben, überzeugen oder auch manipulieren [[lpsth15 25]]\nSelbst gestalten\n– Zur Medienkompetenz gehören Medienkunde, Medienkritik, Mediennutzung und eigenes Gestalten [[bpbmko]] [[lpsth15 25]]\n– Kinder können eine Klassenzeitung, eine Fotoausstellung oder ein Interview selbst herstellen [[bpbmko]] [[lpsth15 25]]\nEigene Werke und fremde\n– Fremde Fotos und Texte nutzt man nicht einfach, weil sie jemandem als Urheber gehören [[iabc25 26]]",
+  "lernvoraussetzungen": "Die Kinder können kurze Texte schreiben, ein Tablet oder eine Kamera mit Hilfe bedienen und in der Gruppe Rollen übernehmen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "mit Tablet oder Kamera ein Foto aufnehmen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "drei Sätze zu einem Bild formulieren",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "in der Gruppe eine Rolle ausfüllen und andere ausreden lassen",
+     "kb": "selbst",
+     "tz": [
+      2,
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Ein Foto zeigt immer, wie es wirklich ist."
+    },
+    {
+     "t": "Werbung erkennt man sofort."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Papprahmen, Überschriftvorschläge und Absichtskarten als Hilfe",
+     "art": "diff"
+    },
+    {
+     "t": "Faire Fassung und Vergleich gleicher Aufträge für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Geheimer Auftrag und Knicklinie, damit das Raten echt bleibt",
+     "art": "methode"
+    },
+    {
+     "t": "Drei Szenen und Tablets vorbereiten, Fotos nach der Stunde löschen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann an der gestellten Szene mit zwei unterschiedlichen Ausschnitten dieselbe Sache fotografieren.",
+   "Der Schüler kann in der Redaktion passend zu einem geheimen Auftrag eine Meldung mit Überschrift und drei Sätzen verfassen.",
+   "Der Schüler kann an fremden Meldungen mit einem Beleg aus dem Text die Absicht bestimmen.",
+   "Der Schüler kann am Ende der Werkstatt in eigenen Worten erklären, warum jede Meldung etwas auswählt und etwas weglässt."
+  ],
+  "vorher": [
+   {
+    "t": "6 Tablets oder Kameras reservieren und Speicher leeren",
+    "tage": 3
+   },
+   {
+    "t": "Auftragskarten, Rollenkarten und Absichtskarten drucken und schneiden",
+    "tage": 2
+   },
+   {
+    "t": "Zwei eigene Fotos der gestellten Ecke machen (nah und weit) und auf den Beamer legen",
+    "tage": 1
+   },
+   {
+    "t": "Drei Szenen im Flur aufbauen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Auftragskarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Redaktion 1, informieren: Sagt, was passiert ist, ohne zu übertreiben. Vorschläge: „Korb im Flur umgekippt“ oder „Papier neben der Bank“",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Redaktion 2, unterhalten: Macht eine lustige Geschichte daraus. Vorschläge: „Papierkugeln auf Ausflug“ oder „Der Korb hat Bauchweh“",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Redaktion 3, werben: Werbt für einen Korb mit Deckel. Vorschläge: „Endlich ein Deckel!“ oder „Schluss mit dem Chaos!“",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Redaktion 4, informieren: Sagt, was passiert ist, ohne zu übertreiben. Vorschläge: „Korb im Flur umgekippt“ oder „Papier neben der Bank“",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Redaktion 5, unterhalten: Macht eine lustige Geschichte daraus. Vorschläge: „Papierkugeln auf Ausflug“ oder „Der Korb hat Bauchweh“",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Redaktion 6, werben: Werbt für einen Korb mit Deckel. Vorschläge: „Endlich ein Deckel!“ oder „Schluss mit dem Chaos!“",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Rollenkarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Fotografie: macht die Fotos",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Schreiben: schreibt auf",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Chefredaktion: liest vor und entscheidet",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Gegenprüfung: Stimmt das am Foto?",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Absichtskarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "informieren: Was ist passiert?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "unterhalten: Das macht Spaß!",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "werben: Das sollst du wollen!",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Was macht eine Redaktion mit dem, was sie sieht?\n\nSie wählt: Ausschnitt, Wörter, Überschrift.\nSie will: informieren, unterhalten oder werben.\n\nPrüffragen:\nWer sagt das?\nWas sehe ich nicht?\nWas will es von mir?\nWelches Wort macht Stimmung?"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Ein Wort tauschen",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    3
+   ],
+   "lehrer": "Schreibt an: „Schon wieder liegt der Korb um!“ und sagt: „Tauscht zu zweit genau zwei Wörter, sodass der Satz nur noch informiert.“",
+   "kinder": "Streichen „schon wieder“ und das Ausrufezeichen und schreiben zum Beispiel „Im Flur liegt ein Korb um.“\nErklären, was sich am Eindruck ändert.",
+   "medien": [],
+   "kommentar": "Lohnt sich, wenn die Gruppen früh mit dem Raten fertig sind. Sie verfeinert das Belegen der Absicht am einzelnen Wort."
+  },
+  "dida": {
+   "exemplar": "Die Papierecke steht für jede Nachricht, die aus einer Wirklichkeit einen Teil herausgreift. Am kleinen, überschaubaren Fall wird sichtbar, was auch bei großen Meldungen geschieht: Ausschnitt, Wörter und Überschrift sind Entscheidungen.",
+   "gegenwart": "Viertklässler sehen Plakate, Videos und Nachrichten und hören Erwachsene darüber reden. Viele haben selbst schon Fotos verschickt. Sie wissen aber selten, wie viel ein Bild weglässt und wie ein einzelnes Wort ein Urteil vorbereitet.",
+   "zukunft": "Wer heute fragt, was nicht zu sehen ist und wer etwas sagt, hat ein Werkzeug für das Prüfen von Nachrichten, Werbung und Beiträgen im Netz. Die Prüfliste kann im Unterricht und in der Klassenzeitung weiterverwendet werden.",
+   "struktur": "Eine Sache, eine Absicht, mehrere Entscheidungen: Ausschnitt, Wörter, Überschrift. Jede Entscheidung wirkt auf das Urteil der Lesenden. Auswählen ist unvermeidlich, erfinden aber eine andere Sache. Diese Unterscheidung trägt die Stunde.",
+   "zugang": "Zwei Fotos derselben Ecke lösen zuerst ein falsches Urteil aus. Die Kinder ärgern sich freundlich über sich selbst und fragen, wie das geschehen konnte. Aus dem Ärger wird der Auftrag, es selbst zu versuchen.",
+   "reduktion": "Nur Foto und drei Sätze, keine Videos, keine Schnitte und keine Algorithmen. „Manipulation“ kommt als Grenze vor, wird aber nicht untersucht. Die drei Absichten sind vereinfacht, denn echte Beiträge mischen sie oft. Gerade das sagt die Auflösung, wenn eine Gruppe zwischen zwei Buchstaben schwankt.",
+   "lernaufgabe": "„Macht aus derselben Ecke eine Meldung, die euren geheimen Auftrag erfüllt, ohne etwas zu erfinden.“ Die Grenze gegen das Erfinden macht die Aufgabe schwer und ehrlich. Wer sie löst, muss auswählen, und genau das wird später bei den fremden Meldungen gesucht.",
+   "bildung": "Die Kinder erfahren, dass Berichte über die Welt von Menschen gestaltet sind und dass sie selbst Verantwortung tragen, wenn sie berichten. Sie üben, zu prüfen, ohne alles zu bezweifeln, und zu fragen, bevor sie urteilen.",
+   "methodik": "Zuerst wird das Urteil erlebt, dann werden die Absichten benannt, dann wird gemacht und zuletzt geprüft. Die geheimen Aufträge geben dem Raten einen Grund. Die Arbeit zu viert verteilt Fotografie, Schrift, Entscheidung und Kontrolle. Eine fertige Zeitung zu analysieren wäre schneller, aber die Entscheidungen blieben unsichtbar.",
+   "diff": "Alle fotografieren, schreiben und prüfen. Basis nutzt den Papprahmen und die Überschriftvorschläge und entscheidet mit Absichtskarten. Erweitert schreibt eine faire Fassung und vergleicht gleiche Aufträge. Wer in der Redaktion nach einigen Minuten nicht zu Wort kommt, bekommt die Gegenprüfung.",
+   "schwierig": "Gruppen erfinden Dinge, die nicht zu sehen sind: am Foto prüfen lassen. Alles Falsche wird Werbung genannt: nach dem Kaufen oder Wollen fragen. Kinder meinen, ein Foto sei immer wahr: die beiden Einstiegsfotos noch einmal nebeneinander legen.",
+   "momente": "Beim Fotografieren: Entscheidet die Gruppe mit einem Grund zwischen nah und weit? Beim Schreiben: Streitet sie über ein einzelnes Wort? Beim Raten: Zeigt ein Kind auf das Wort, das seine Entscheidung trägt? Beim Zettel: Nennt es die Auswahl oder nur „weil es so ist“?"
+  }
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Redaktionsblatt",
+   "s": {
+    "titel": "Unsere Meldung",
+    "klasse": "4",
+    "lin": "4",
+    "groesse": 13
+   },
+   "bs": [
+    {
+     "typ": "aufgabe",
+     "anw": "Schreibt eure Nummer und eine Überschrift.",
+     "z": 1
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Schreibt drei Sätze zu eurem Foto.",
+     "z": 6
+    },
+    {
+     "typ": "kasten",
+     "titel": "Hier nach hinten knicken",
+     "text": "Alles darunter lesen die anderen nicht. Legt euer Foto auf dem Tablet neben das Blatt.",
+     "stil": "strich"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Unsere Absicht war:",
+     "z": 1
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Das zeigt unser Ausschnitt:",
+     "z": 2
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Das haben wir weggelassen:",
+     "z": 2
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Dieses Wort verrät uns:",
+     "z": 1
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Leser-Prüfblatt",
+   "s": {
+    "titel": "Leser prüfen die Meldungen",
+    "klasse": "4",
+    "lin": "4",
+    "groesse": 13
+   },
+   "bs": [
+    {
+     "typ": "aufgabe",
+     "anw": "Lies jede Meldung. Absicht: I (informieren), U (unterhalten) oder W (werben). Die Zeile deiner Redaktion bleibt leer.",
+     "z": 0
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Nr.",
+       "I, U oder W",
+       "Verräterisches Wort",
+       "Was sehe ich nicht?"
+      ],
+      [
+       "1",
+       "",
+       "",
+       ""
+      ],
+      [
+       "2",
+       "",
+       "",
+       ""
+      ],
+      [
+       "3",
+       "",
+       "",
+       ""
+      ],
+      [
+       "4",
+       "",
+       "",
+       ""
+      ],
+      [
+       "5",
+       "",
+       "",
+       ""
+      ],
+      [
+       "6",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 7,
+     "sp": 4,
+     "kopf": true,
+     "zh": 10,
+     "breiten": "inhalt"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Unsere Prüfliste: Schreibe drei Fragen, die ein Leser stellen kann.",
+     "z": 3,
+     "loesung": "Wer sagt das? Was sehe ich nicht? Was will es von mir?"
+    },
+    {
+     "typ": "aufgabe",
+     "niveau": 3,
+     "anw": "Schreibe zum Foto eine möglichst faire Meldung in zwei Sätzen. Warum wählt auch sie etwas aus?",
+     "z": 4,
+     "loesung": "Im Flur liegen Papierkugeln neben einem umgekippten Korb. Der übrige Flur ist aufgeräumt. Auch sie wählt aus, denn sie sagt nicht alles, zum Beispiel nicht, wie es dazu kam."
+    }
+   ]
+  }
+ ]
+}

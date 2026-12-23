@@ -1,0 +1,467 @@
+{
+ "thema": "deutsch/literarisches-gespraech",
+ "titel": "„knig“ und „knag“: Was erzählen sich zwei alte Wurzeln?",
+ "kurz": "Die Kinder wundern sich über Morgensterns Wurzelgespräch, lesen Stellen vor, legen Fragekarten in die Mitte und suchen Deutungen für zwei Rätselwörter.",
+ "klasse": "2",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "kinderziel": "Ich sage, was ich an dem Gedicht komisch finde, und wir rätseln zusammen.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "vom Textblatt nach dem Vortrag",
+     "mass": "deutlich",
+     "inhalt": "eine selbst gewählte Zeile oder ein Wort",
+     "op": "vorlesen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Finger unter der gewählten Stelle und bei Bedarf mit Vorsprechen durch das Nachbarkind",
+     "erw": "mit einer Stimme, die zur Zeile passt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "im Gespräch zu den Fragekarten",
+     "mass": "ohne Scheu",
+     "inhalt": "eine Frage oder ein Nichtverstehen zum Gedicht",
+     "op": "äußern"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "II",
+    "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Zeigen auf die rätselhafte Stelle und „Hier verstehe ich nicht …“",
+     "erw": "mit einer eigenen Frage, die mit „Warum“ beginnt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "im offenen Gespräch",
+     "mass": "mit einer Stelle aus dem Gedicht",
+     "inhalt": "eine Vermutung zu „knig“ und „knag“",
+     "op": "begründen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "III",
+    "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf die Zeile, an die die Vermutung denkt",
+     "erw": "durch „weil im Gedicht steht …“ und die Antwort auf die Vermutung eines anderen Kindes"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Schlussrunde",
+     "mass": "aufmerksam",
+     "inhalt": "einen Gedanken eines anderen Kindes",
+     "op": "wiedergeben"
+    },
+    "th": [
+     "sozial"
+    ],
+    "ab": "II",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Tom hat gesagt …“",
+     "erw": "mit dem Zusatz, ob es zustimmt oder anders denkt"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Gong und Gesprächskreis",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Stummer Impuls"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Schlägt den Gong und wartet, bis es still ist.\nZeigt die drei Regelkarten: zuhören, nacheinander reden, jede Idee ist willkommen. Fragt: „Was braucht ihr, damit ihr euch trauen könnt?“\nSagt: „Heute hören wir ein Gedicht, über das man sich wundern darf.“\nBestimmt ein Helferkind, das später den Zapfen auf die Frage legt, über die gesprochen wird.",
+    "kinder": "Werden still.\nNennen: „Nicht auslachen.“ „Ausreden lassen.“\nDas Helferkind nimmt den Zapfen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Regeln"
+     },
+     {
+      "typ": "frei",
+      "name": "Gong, 1 Tannenzapfen"
+     }
+    ],
+    "kommentar": "Ein festes Anfangszeichen und drei Regeln geben dem Gespräch einen Rahmen, in dem Vermutungen gewagt werden.",
+    "kommentarAp": "Das Amt des Helferkindes hebt ein Kind hervor, ohne es zum Vorsprechen zu zwingen."
+   },
+   {
+    "phase": "Gedicht des Tages",
+    "min": 8,
+    "soz": [
+     "kl",
+     "ea"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vorlesen",
+     "Textarbeit"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Trägt das Gedicht frei und ruhig vor. Klärt nichts.\nTeilt die Blätter mit den acht Zeilen aus und trägt es ein zweites Mal vor, die Kinder fahren mit dem Finger mit.\nSagt: „Lies leise. Such ein Wort oder eine Zeile, die dir gefällt oder komisch ist. Leg den Finger darauf.“",
+    "kinder": "Hören zu.\nLesen leise mit und suchen eine Stelle.\nLegen den Finger darauf, manche lachen bei „knig“ und „knag“.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Die Kinder haben den Wortlaut vor sich und können immer wieder dorthin zurück.",
+    "kommentarAp": "Jedes Kind wählt selbst, das gibt Sicherheit vor der ersten Runde.",
+    "auftrag": [
+     "8 Minuten",
+     "Such eine Stelle, die gefällt oder komisch ist",
+     "Jedes Kind allein, leise",
+     "Das Blatt mit dem Gedicht",
+     "Der Finger liegt auf einer Stelle",
+     "Gleich liest jedes Kind seine Stelle",
+     "Gedicht „Die zwei Wurzeln“"
+    ]
+   },
+   {
+    "phase": "Erste Runde: Meine Stelle",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Erzählkreis",
+     "Blitzlicht"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Sagt: „Reihum liest jedes Kind sein Wort oder seine Zeile. Ohne zu erklären.“\nBeginnt selbst: „Mir bleibt ‚groß und alt‘ im Ohr.“\nWiederholt leise, was gelesen wird, und zeigt „knig“ oder „knag“ an, wenn es genannt wird.\nWer nicht lesen mag, zeigt die Stelle und die Lehrkraft liest sie.",
+    "kinder": "Lesen nacheinander je eine Zeile oder ein Wort.\nHören, wie oft dieselbe Stelle gewählt wird.\nManche sagen: „knig“, andere „strickt wohl Strümpfe“.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Die Stelle ist vorgesprochen, bevor sie gedeutet wird. So kommt jedes Kind vor dem Gespräch einmal zu Wort.",
+    "kommentarAp": "Ohne Begründungspflicht traut sich auch ein stilles Kind. Kein Beitrag wird bewertet.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Liest ein Wort vor oder zeigt darauf und spricht es nach."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Liest eine ganze Zeile so vor, dass man hört, ob sie ernst, leise oder lustig klingt."
+     }
+    ]
+   },
+   {
+    "phase": "Offenes Gespräch: Fragen auf den Teppich",
+    "min": 14,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Philosophisches Gespräch",
+     "Kreisgespräch",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Legt zwei Fragekarten in die Mitte: „Können Wurzeln reden?“ und „Warum strickt das Eichhorn?“ Fragt: „Was wundert euch noch?“ und schreibt neue Fragen auf leere Karten.\nDas Helferkind legt den Zapfen auf die Karte, über die gesprochen wird.\nFragt nach: „An welcher Zeile merkst du das?“ Lässt kurz mit dem Nachbarn flüstern, wenn es still wird.\nBittet in der Mitte: „Sagt knig und knag. Wie klingt die eine, wie die andere? Was könnten sie meinen?“",
+    "kinder": "Stellen Fragen: „Was sind Wipfel?“ „Stricken Eichhörnchen wirklich?“\nSprechen „knig“ hoch und spitz, „knag“ tief und knarrend.\nVermuten: „knig heißt Ja.“ „knag ist wie Knacken im Holz.“\nAntworten aufeinander: „Ich denke anders, weil …“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Fragekarten"
+     },
+     {
+      "typ": "frei",
+      "name": "Leere Karten, dicker Stift, Tannenzapfen"
+     }
+    ],
+    "kommentar": "Die Fragekarten halten sichtbar fest, was offen ist, und lassen jedes Kind wählen, woran es anknüpft.",
+    "kommentarAp": "Das Flüstern zu zweit und die verstellten Stimmen öffnen auch Kinder, die sich in der großen Runde schwertun.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zeigt auf eine Karte oder eine Zeile und spricht „knig“ oder „knag“ nach."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Begründet eine Vermutung mit einer Zeile und antwortet auf ein anderes Kind."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Schlussrunde und Wurzelvortrag",
+    "min": 10,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Erzählkreis",
+     "Vorlesen",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Sagt: „Reihum ein Satz: Ich nehme mit … oder Jemand hat gesagt …“\nBittet zwei Freiwillige, die letzten beiden Zeilen als Wurzeln zu sprechen, Rücken an Rücken.\nSchlägt den Gong zum Ende und fragt: „Was hat uns beim Zuhören gut gelungen?“\nFotografiert den Fragenteppich und legt ihn in die Leseecke.",
+    "kinder": "Nennen je einen Gedanken: „Lina meint, die Wurzeln reden über den Wind.“\nZwei Kinder sprechen „knig“ und „knag“.\nZeigen mit dem Daumen, ob sie jemanden verstanden haben.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Fragenteppich, Gong, Fotoapparat oder Tablet"
+     }
+    ],
+    "kommentar": "Der Rückblick zeigt, dass Fragen offenbleiben dürfen und dass das Gespräch trotzdem weitergebracht hat.",
+    "kommentarAp": "Alle kommen noch einmal zu Wort. Der gemeinsame Abschluss rundet das Gespräch für alle erkennbar ab."
+   }
+  ],
+  "material": "Lehrkraft: Gong, 1 Tannenzapfen, 10 leere Karten, dicker Stift\nJe Kind: Textblatt mit dem Gedicht (Blatt „Gedicht zum Mitlesen“, zum Lesen, ohne Aufgabe)",
+  "notizen": "Plan B\n– Niemand spricht: Die Lehrkraft fragt eine eigene Frage und lässt zu zweit flüstern.\n– Zu unruhig: Die Kinder lesen die Stelle noch einmal leise.\nErwartetes Ergebnis\n– Ein Fragenteppich mit mindestens vier Karten. Niemand legt eine richtige Lösung fest.\nHinweise\n– Fragt ein Kind nach „Wipfel“ oder „droben“, kurz erklären: Baumspitzen, oben. Vorab wird nichts erklärt.\n– Gesprächsstörungen mit dem Verweis auf die Regelkarten beenden.\nOrganisation\n– Das Gedichtblatt ist nur zum Lesen da, keine Aufgabe.",
+  "sachanalyse": "Sprechen über ein Gedicht\n– Das Heidelberger Modell ist ein erprobter Weg, Gespräche über Literatur zu planen, zu leiten und auszuwerten [[steinb10 2]]\n– Im Lyrikgespräch eröffnet ein Gong, dann trägt die Lehrkraft frei vor, und jedes Kind überlegt, was gefällt, stört oder unverständlich ist [[karst21 30]]\n– Die erste Runde geht reihum, die Stelle wird vorgelesen, in der Schlussrunde sagt jedes Kind noch etwas [[karst21 30]]\nWas Kinder dabei lernen\n– Sie üben, Irritation und Nicht-Verstehen auszusprechen und auszuhalten [[steinb10 4–6]]\n– Sie sprechen die Sprache des Textes nach und denken so über sie nach [[steinb10 4–6]]\n– Sichtweisen werden aufeinander bezogen, verschiedene dürfen nebeneinander stehen [[spin10 202]]\nRolle der Lehrkraft\n– Die Leitung moderiert, bindet Zurückhaltende ein und hält sich mit eigenen Beiträgen zurück [[spin10 203]]\n– Impulse knüpfen an das Gesagte an, zum Beispiel mit der Bitte um eine Begründung am Text [[zabka22 156–157]]",
+  "lernvoraussetzungen": "Die Kinder können kurze Zeilen lesen, manche noch langsam. Sie kennen den Sitzkreis und melden sich. Fragen zu stellen, ohne die Antwort zu wissen, sind viele noch nicht gewohnt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "kurze Zeilen lesen oder nachsprechen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "eine Frage in einem Satz stellen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "im Kreis abwarten und zuhören",
+     "kb": "selbst",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Kinder meinen, ein Gedicht müsse einen eindeutigen Sinn haben, und geben auf, wenn sie ihn nicht finden."
+    },
+    {
+     "t": "Unsinnswörter werden nur belacht und nicht weiter befragt."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Zeigen und Nachsprechen für schwache Leser",
+     "art": "diff"
+    },
+    {
+     "t": "Begründung mit Zeile und Antwort auf andere für starke",
+     "art": "diff"
+    },
+    {
+     "t": "Satzanfänge „Ich frage mich …“ und „Ich denke, weil …“ sichtbar machen",
+     "art": "sprache"
+    },
+    {
+     "t": "Gedichtblätter und Karten vor der Stunde bereitlegen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Gedicht mehrmals laut lesen und so gut kennen, dass es frei vorgetragen werden kann",
+    "tage": 2
+   },
+   {
+    "t": "Gedichtblatt 24-mal kopieren, Karten ausschneiden, leere Karten und Zapfen bereitlegen",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k2",
+    "name": "Regeln",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Wir hören zu.",
+      "r": "",
+      "bild": "zeichen:hoeren"
+     },
+     {
+      "v": "Wir reden nacheinander.",
+      "r": "",
+      "bild": "zeichen:warten"
+     },
+     {
+      "v": "Jede Idee ist willkommen.",
+      "r": "",
+      "bild": "zeichen:ja"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Fragekarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Können Wurzeln reden?",
+      "r": "",
+      "bild": "zeichen:sprechen"
+     },
+     {
+      "v": "Warum strickt das Eichhorn?",
+      "r": "",
+      "bild": "zeichen:fragen"
+     },
+     {
+      "v": "Was heißt knig? Was heißt knag?",
+      "r": "",
+      "bild": "zeichen:hoeren"
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Wurzeltheater",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "Sitzkreis",
+   "methoden": [
+    "Rollenspiel"
+   ],
+   "tz": [
+    1,
+    3
+   ],
+   "lehrer": "Sagt: „Ihr seid die zwei Wurzeln. Sagt nur knig und knag, aber so, dass man merkt, worum es geht: freuen, streiten, flüstern.“\nLässt ein Paar vorspielen und die anderen raten.",
+   "kinder": "Sprechen abwechselnd „knig“ und „knag“ mit verschiedener Stimme und Haltung.\nDie Zuschauer raten: „Die streiten!“ Sie sagen, woran sie es hören.",
+   "medien": [
+    {
+     "typ": "blatt",
+     "ref": "b1"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn das Gespräch früh ausklingt. Die Kinder erproben, dass die Stimme den Sinn eines rätselhaften Wortes mitbestimmt. Das Ziel ist auch ohne die Reserve erreicht."
+  },
+  "dida": {
+   "exemplar": "Morgensterns Wurzelgespräch steht für Gedichte, die zum Wundern einladen: ein klarer Ort, klare Figuren und in der letzten Strophe zwei Wörter, die es nicht gibt. An ihm lernen die Kinder, dass Nichtverstehen kein Versagen ist, sondern ein Gesprächsanfang.",
+   "gegenwart": "Zweitklässler erfinden selbst Geheimsprachen, lachen über Quatschwörter und geben Tieren und Bäumen eine Stimme. Der Wald und das Eichhörnchen sind ihnen vertraut, die Sprache der Wurzeln ist es nicht.",
+   "zukunft": "Am Gedicht üben die Kinder, eine Vermutung an einer Textstelle zu zeigen. Dieselbe Haltung brauchen sie später bei Fabeln und schwierigeren Gedichten und in jeder Diskussion, in der es nicht eine einzige Antwort gibt.",
+   "struktur": "Drei Strophenpaare bauen aufeinander auf: Wer redet, worüber, wer dabei sitzt. Das vierte überrascht mit dem Inhalt der Rede, die nur aus Klang besteht. Deutungen von „knig“ und „knag“ hängen daran, was vorher im Wald erzählt wurde.",
+   "zugang": "Die verstellten Stimmen machen die Wurzeln hörbar, die Fragekarten machen das Rätseln sichtbar. Das kurze Reimgedicht lässt sich nach zweimaligem Hören fast mitsprechen.",
+   "reduktion": "Ausgewählt ist das Rätselwort als Kern. Reim, Vers und Strophe werden nicht benannt, Morgensterns Sprachspiele nicht erklärt. Worterklärungen folgen nur auf Nachfrage. Dass Gedichte auch eine Form haben, bleibt für eine spätere Stunde.",
+   "methodik": "Vortrag vor Blatt: So hören alle zuerst den Klang und lesen erst dann. Die erste Runde ohne Begründung sichert jedem Kind einen Beitrag, bevor das offene Gespräch beginnt. Fragekarten statt Tafelanschrieb, weil sie in der Mitte bleiben und neu gelegt werden können. Das Helferkind zeigt den Gesprächsfaden, damit die Lehrkraft weniger lenken muss.",
+   "diff": "Alle hören, wählen eine Stelle und kommen reihum zu Wort. Basis zeigt und spricht nach. Erweitert liest eine ganze Zeile, begründet eine Vermutung am Text und antwortet auf andere. Die Lehrkraft entscheidet in der ersten Runde: Wer die Zeile flüssig liest, wird im Gespräch nach dem Warum gefragt.",
+   "schwierig": "Die Kinder fragen „Was ist richtig?“: sagen, dass auch die Lehrkraft es nicht sicher weiß, und nach einer zweiten Idee fragen. Alle lachen über „knig knag“: mitlachen, dann nach dem Klang fragen. Nur drei Kinder sprechen: Flüstern zu zweit und das Helferkind um eine neue Karte bitten."
+  },
+  "grobziel": "Stellen aus einem Gedicht vortragen und in einem Gespräch eigene Auffassungen verständlich äußern",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "sozial"
+   ],
+   "kb": "Sprechen",
+   "quelle": {
+    "id": "th26-d-2",
+    "t": "eigene Anliegen und Auffassungen argumentativ vertreten"
+   }
+  },
+  "grobziel2": "Ein Gedicht im Gespräch erschließen und Fragen und Vermutungen an Textstellen knüpfen",
+  "grobMeta2": {
+   "th": [
+    "sach"
+   ],
+   "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+   "quelle": {
+    "id": "lsa-d12-erschliessen",
+    "t": "zu Texten in unterschiedlicher medialer Form eigene Gedanken im Gespräch formulieren"
+   }
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können vom Textblatt nach dem Vortrag deutlich eine selbst gewählte Zeile oder ein Wort vorlesen.",
+   "Die Schülerinnen und Schüler können im Gespräch zu den Fragekarten ohne Scheu eine Frage oder ein Nichtverstehen zum Gedicht äußern.",
+   "Die Schülerinnen und Schüler können im offenen Gespräch mit einer Stelle aus dem Gedicht eine Vermutung zu „knig“ und „knag“ begründen.",
+   "Die Schülerinnen und Schüler können in der Schlussrunde aufmerksam einen Gedanken eines anderen Kindes wiedergeben."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Gedicht zum Mitlesen",
+   "s": {
+    "titel": "Die zwei Wurzeln",
+    "klasse": "2",
+    "lin": "2",
+    "groesse": 16
+   },
+   "bs": [
+    {
+     "typ": "text",
+     "text": "von Christian Morgenstern\n\n\nZwei Tannenwurzeln groß und alt\nunterhalten sich im Wald.\n\nWas droben in den Wipfeln rauscht,\ndas wird hier unten ausgetauscht.\n\nEin altes Eichhorn sitzt dabei\nund strickt wohl Strümpfe für die zwei.\n\nDie eine sagt: knig. Die andre sagt: knag.\nDas ist genug für einen Tag.",
+     "gr": "riesig"
+    }
+   ]
+  }
+ ]
+}

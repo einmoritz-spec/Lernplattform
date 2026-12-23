@@ -1,0 +1,724 @@
+{
+ "thema": "mathe/kombinatorik",
+ "titel": "12 Knäckebrote und keines doppelt: Unser Buffet als Baum",
+ "kurz": "Die Kinder finden alle Brote aus 2 Broten, 3 Aufstrichen und 2 Gemüsen, legen sie ans Ende eines großen Baums und erweitern ihn.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Kombinatorische Aufgaben mit drei Wahlschritten mit Material und Baumdiagramm lösen und begründen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Daten und Zufall",
+   "quelle": {
+    "id": "th26-m-21",
+    "t": "kombinatorische Fragestellungen durch heuristisches Vorgehen (z. B. Probieren) und mit Hilfsmitteln (z. B. Material, Baumdiagramm) bearbeiten"
+   }
+  },
+  "amk": [
+   "Probleme mathematisch lösen",
+   "Mathematisch darstellen"
+  ],
+  "kinderziel": "Heute finde ich alle Brotsorten und zeige mit einem Baum, warum es genau so viele sind.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit leeren Brotzetteln in der Vierergruppe",
+     "mass": "ohne Doppelte",
+     "inhalt": "verschiedene Brote aus Brot, Aufstrich und Gemüse",
+     "op": "zusammenstellen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "I",
+    "pk": [
+     "Probleme mathematisch lösen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "zuerst nur mit Brot und Aufstrich, also sechs Sorten",
+     "erw": "mit einer Ordnung, an der man Lücken sofort sieht"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Klebebandbaum auf den Tischen",
+     "mass": "Ast für Ast von der Wurzel bis zum Ende",
+     "inhalt": "den Weg eines Brotes",
+     "op": "ablesen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Finger auf dem Ast",
+     "erw": "mit der Vorhersage, welche Sorte am Nachbarende liegt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit dem Baumdiagramm",
+     "mass": "mit den Wörtern „jeder Ast“ und „mal“",
+     "inhalt": "die Rechnung 2 · 3 · 2 = 12",
+     "op": "begründen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "pk": [
+     "Probleme mathematisch lösen",
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "durch Zählen der Äste Stufe für Stufe",
+     "erw": "für ein Buffet mit drei Gemüsesorten"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Belegen der Brote mit dem Partnerkind",
+     "mass": "nach der gelesenen Reihenfolge und hygienisch",
+     "inhalt": "die eigene Sorte",
+     "op": "zubereiten"
+    },
+    "th": [
+     "methode",
+     "selbst",
+     "sozial"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit Bildzetteln für die drei Schritte",
+     "erw": "mit dem Vorlesen des Weges für das Partnerkind"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "auf dem Arbeitsblatt",
+     "mass": "mit einer Rechnung und einem Satz",
+     "inhalt": "",
+     "op": "vergleichen",
+     "nach": "ob ein neues Brot oder ein neuer Aufstrich mehr Sorten bringt"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "pk": [
+     "Probleme mathematisch lösen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "am gezeichneten Teilbaum nur mit der Tomate",
+     "erw": "mit einem eigenen Buffet für 24 Sorten"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Wie viele Brote sind das?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Brainstorming"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Stellt wortlos die Zutaten auf: helles und dunkles Knäckebrot, Frischkäse, Butter, Kräuterquark, Gurke, Paprika.\nErklärt die Buffetregel: „Auf jedes Brot kommen genau ein Aufstrich und ein Gemüse.“\nFragt: „Wie viele verschiedene Brote kann unsere Küche anbieten? Schreib deinen Tipp auf einen Zettel.“\nPinnt die Zettel nach der Größe an und fragt: „Wie könnten wir herausfinden, wer recht hat?“\nZiel an die Tafel: „Heute finden wir alle Brotsorten und können zeigen, warum es genau so viele sind.“",
+    "kinder": "Benennen die Zutaten und wiederholen die Regel.\nSchreiben eine Zahl, oft 7 (alles zusammengezählt), 6 oder 12.\nVergleichen die Tipps und schlagen vor: „Alle aufschreiben“, „Alle machen.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Packung helles und 1 Packung dunkles Knäckebrot, Frischkäse, Butter, Kräuterquark, 1 Gurke, 2 Paprika"
+     },
+     {
+      "typ": "frei",
+      "name": "Notizzettel, Magnete"
+     }
+    ],
+    "kommentar": "Die Tipps liegen weit auseinander und wollen geprüft werden. Wer 7 schreibt, hat die Zutaten addiert; diese Idee darf stehen bleiben, bis die Gruppen sie selbst widerlegen."
+   },
+   {
+    "phase": "Die Küche notiert alle Sorten",
+    "min": 18,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Verteilt je Gruppe einen Stapel Brotzettel und sagt: „Ein Zettel, ein Brot. Findet alle. Legt sie so, dass man sieht, ob eines fehlt.“\nSchreibt die Kürzel an: h/d für das Brot, F/B/Q für den Aufstrich, G/P für das Gemüse.\nFragt an den Tischen: „Zeig mir alle mit Butter. Sind das alle?“\nBittet nach 12 Minuten jede Gruppe, ihre Ordnung in einem Satz zu erklären: „Wir haben zuerst nach … sortiert.“",
+    "kinder": "Schreiben je Brot einen Zettel und vergleichen ihn mit den liegenden.\nSortieren zum Beispiel erst nach dem Brot, dann nach dem Aufstrich.\nZählen und melden: „Bei uns sind es zwölf“ oder entdecken noch eine Lücke: „Dunkel mit Butter gibt es nur einmal!“\nFormulieren ihren Ordnungssatz.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Brotzettel"
+     }
+    ],
+    "kommentar": "Mehr Zettel als nötig verhindern, dass der Vorrat die Anzahl verrät. Die Forderung nach sichtbaren Lücken führt von selbst zum Gruppieren, aus dem gleich der Baum wird.",
+    "auftrag": [
+     "18 Minuten",
+     "Findet alle Brote und ordnet die Zettel.",
+     "In Vierergruppen: zwei schreiben, zwei prüfen, nach 9 Minuten tauschen",
+     "Kürzel an der Tafel, Zutaten auf dem Lehrertisch",
+     "Fertig, wenn die Ordnung keine Lücke zeigt.",
+     "Nachbargruppe sucht eine Lücke oder ein Doppel.",
+     "Alle Brotsorten"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Beginnt nur mit Brot und Aufstrich (sechs Zettel). Sind die vollständig, bekommt jeder Zettel ein Gemüse, und es wird nachgesehen, was noch fehlt."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Findet alle Sorten und erklärt schriftlich, wie viele Zettel zu einem Brot und zu einem Aufstrich gehören."
+     }
+    ]
+   },
+   {
+    "phase": "Aus den Zetteln wird ein Baum",
+    "min": 15,
+    "soz": [
+     "kl",
+     "ga"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Tafelbild entwickeln",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Stellt Tische zu einer langen Reihe. Klebt mit den Kindern vom Startpunkt zwei Äste für die Brote und legt die Schilder darauf.\nFragt: „Wir sind beim hellen Brot. Was kann jetzt kommen?“ Lässt je drei Äste kleben, danach je zwei.\nLegt an jedes Ende eine Nummer von 1 bis 12.\nFragt: „Wo liegt euer Zettel ‚dunkel, Quark, Gurke‘?“ und „Warum sind es 12 Enden? Zeigt die Rechnung am Baum.“\nSchickt während des Klebens jeweils vier Kinder zum Händewaschen.",
+    "kinder": "Kleben Äste, legen Wortschilder darauf und zählen nach jeder Stufe die Enden: 2, 6, 12.\nLegen ihre Zettel ans passende Ende und merken Doppelte.\nErklären: „Aus jedem Brot gehen drei Äste, aus jedem davon zwei. Also 2 · 3 · 2.“\nWaschen nacheinander die Hände.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "2 Rollen Kreppband, 6 Tische in einer Reihe"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Astschilder"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Endnummern"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Der Baum liegt groß im Raum, und jedes Kind kann ihn abschreiten. Die Enden je Stufe zu zählen, macht das Malnehmen als Verzweigen sichtbar."
+   },
+   {
+    "phase": "Jedes Paar baut sein Brot",
+    "min": 18,
+    "soz": [
+     "pa"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Gibt jedem Paar eine Nummer von 1 bis 12.\nSagt: „Geht am Baum von der Wurzel zu eurer Nummer und lest die drei Zutaten ab. Erst dann streicht ihr.“\nPrüft vor dem Belegen mit einem Blick: „Lies mir deinen Weg vor.“\nLässt das fertige Brot auf einem Teller ans Ende des Astes legen und fragt am Ende: „Ist irgendwo ein Ende leer oder doppelt?“",
+    "kinder": "Lesen zu zweit den Weg ab, etwa „dunkel, Butter, Paprika“.\nEin Kind streicht, das andere legt das Gemüse auf, beim Gemüse wechseln sie.\nStellen den Teller ans Ende und kontrollieren die Nachbarenden.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "12 Teller, 12 Buttermesser, die Zutaten an 3 Aufstrich-Stationen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Endnummern"
+     }
+    ],
+    "kommentar": "Wer den Weg ablesen kann, hat den Baum verstanden. Die zwölf Brote auf zwölf Enden machen Vollständigkeit essbar und auf einen Blick prüfbar.",
+    "auftrag": [
+     "18 Minuten",
+     "Lest euren Weg und baut genau dieses Brot.",
+     "Zu zweit, jedes Kind fasst nur das eigene Werkzeug an",
+     "Baumschilder, Lehrkraft schneidet Gemüse vor",
+     "Fertig, wenn euer Teller am richtigen Ende steht.",
+     "Nachbarpaar liest den Weg nach.",
+     "Unser Buffet"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Sucht den Weg mit dem Finger am Kreppband und nimmt drei Wortschilder als Merkzettel mit zur Station."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Sagt vorher, welches Brot neben dem eigenen liegt, und prüft die Vorhersage."
+     }
+    ]
+   },
+   {
+    "phase": "Und wenn die Tomate dazukommt?",
+    "min": 22,
+    "soz": [
+     "ea",
+     "pa",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Think-Pair-Share",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     3,
+     5
+    ],
+    "lehrer": "Zeigt eine Tomate und sagt: „Ab morgen gibt es auch Tomate. Die Regel bleibt. Zeigt erst am Baum, wo neue Äste wachsen.“\nLegt mit den Kindern an einem Aufstrichast ein drittes Ende an und fragt: „An wie vielen Stellen passiert das?“\nTeilt das Blatt aus: erst allein, dann zu zweit.\nSammelt: „Neues Brot oder neuer Aufstrich: Was bringt mehr?“ und lässt am Baum mit Kreppstreifen zeigen.",
+    "kinder": "Zeigen die sechs Stellen und rechnen 2 · 3 · 3 = 18.\nZeichnen den Teilbaum, rechnen, vergleichen mit dem Partnerkind.\nBegründen: „Ein neues Brot bekommt den ganzen Ast mit 6 Enden, ein neuer Aufstrich nur 2 Enden an jedem Brot, zusammen 4.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tomaten-Schilder"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Tomate"
+     }
+    ],
+    "kommentar": "Die Frage verlangt, die Struktur zu verändern statt neu zu zählen. Der Vergleich von Brot und Aufstrich zeigt, dass es darauf ankommt, auf welcher Stufe etwas dazukommt.",
+    "auftrag": [
+     "22 Minuten",
+     "Bearbeite das Blatt: Tomate, neues Brot oder Aufstrich, 24 Sorten.",
+     "Erst allein, dann zu zweit",
+     "Der Baum auf den Tischen, die Rechnung an der Tafel",
+     "Fertig, wenn Aufgabe 1 bis 3 gelöst sind.",
+     "Lösungsblatt am Pult, dann Partnervergleich",
+     "Blatt „Neue Sorten“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zeichnet in Aufgabe 1 an den gedruckten Aufstrich-Ästen die drei Gemüse ein und zählt. Legt für Aufgabe 3 Brotzettel dazu."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Löst alle vier Aufgaben ohne Zettel und erklärt ein zweites Buffet mit 24 Sorten."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Kosten und zurückschauen",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Zielscheibe"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Lässt jedes Paar sein Brot teilen und essen.\nStellt die Zettel mit den Tipps vom Anfang daneben: „Welcher Tipp stimmt? Wie hätte man ihn vorher ausrechnen können?“\nFragt: „Wo hat dir der Baum geholfen? Wann würdest du lieber eine Liste schreiben?“\nZielscheibe: „Ich kann an einem Baum erklären, warum es 12 sind.“",
+    "kinder": "Essen und vergleichen die Tipps mit 12.\nErklären: „Zwei Brote, bei jedem sechs Möglichkeiten.“\nNennen Vor- und Nachteile: Baum zeigt alles, braucht aber Platz.\nKleben einen Punkt auf die Zielscheibe.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "die Tippzettel, eine Zielscheibe auf Plakat, Klebepunkte"
+     }
+    ],
+    "kommentar": "Das Essen ist das Ende eines Arbeitsweges. Der Blick auf die ersten Tipps zeigt den Lernzuwachs, die Frage nach der Liste hält die Darstellungen vergleichbar."
+   }
+  ],
+  "material": "Zutaten: je 8 Scheiben helles und dunkles Knäckebrot (4 als Ersatz), 200 g Frischkäse, 125 g weiche Butter, 250 g Kräuterquark, 1 Gurke, 2 Paprika (in Scheiben geschnitten), 1 Tomate zum Zeigen\nKüche: 12 Teller, 12 Buttermesser, 3 Schüsselchen, Küchentücher, Seife\nRaum: 6 Tische in einer Reihe, 2 Rollen Kreppband\n1 Zielscheibe, Klebepunkte, Notizzettel",
+  "notizen": "Plan B\n– Lebensmittel nicht möglich: 12 Brote aus Tonpapier belegen, der Baum bleibt gleich.\n– Kein Platz für die Tischreihe: Baum auf Packpapier am Boden kleben, die Teller bleiben auf den Tischen.\nErwartete Ergebnisse\n– 2 · 3 · 2 = 12; mit Tomate 2 · 3 · 3 = 18; drittes Brot 18, vierter Aufstrich 16.\nSicherheit und Hygiene\n– Allergien und Unverträglichkeiten vorher erfragen, glutenfreies Knäckebrot und laktosefreien Ersatz bereithalten.\n– Hände waschen, Arbeitsflächen abwischen, nur stumpfe Messer. Gemüse schneidet die Lehrkraft.\n– Milchprodukte bis zum Streichen kühl stellen, Reste wegwerfen.",
+  "sachanalyse": "Die Aufgabe hinter dem Buffet\n– Kombinatorische Aufgaben fragen nach der Zahl aller Möglichkeiten, die aus einzelnen Teilen erst zusammengesetzt werden müssen [[pkdfm16 24]]\n– Bei drei Jeans und fünf T-Shirts führt die Rechnung 3 · 5 = 15 zur Anzahl der Paare [[pkdfm16 25]]\n– Auch eine Torte aus drei Etagen in drei Sorten ist eine solche Aufgabe mit mehreren Stufen [[pkdpikotorte pkdpikotorte:1]]\nDarstellen und ordnen\n– Tabelle, Auflistung, Baumdiagramm und Wegediagramm sind neben der Rechnung mögliche Wege [[pkdfm16 25]]\n– Legen, Zeichnen und Baumdiagramm werden im Unterricht nebeneinandergestellt und verglichen [[pkdwkombi]]\n– Kinder ordnen oft auf eigene Art, etwa indem sie einen Fall aus dem vorigen ableiten [[pkdzzbasis 2]]\n– Eine geordnet geschriebene Liste hilft, keinen Fall zu übersehen [[pkdzzbasis 2]]\nSchwierigkeiten und nächste Schritte\n– Häufig wird etwas doppelt gezählt, oder die Begründung, dass alles gefunden ist, fehlt [[pkdgsup2 2]]\n– Ein gefundenes Vorgehen soll auf eine veränderte Aufgabe übertragen werden [[pkdwkombi]]",
+  "lernvoraussetzungen": "Die Kinder beherrschen das Malnehmen im kleinen Einmaleins, kennen die Zutaten und können zu viert arbeiten. Ein Baumdiagramm ist noch nicht nötig.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Malaufgaben als gleich große Gruppen deuten",
+     "kb": "sach",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "in der Gruppe Zettel vergleichen und Absprachen treffen",
+     "kb": "selbst",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "mit dem Messer streichen und sauber arbeiten",
+     "kb": "methode",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Man rechnet 2 + 3 + 2 und kommt auf 7 Brote."
+    },
+    {
+     "t": "Manche Kombination wird doppelt aufgeschrieben, andere fehlen.",
+     "b": [
+      "pkdgsup2",
+      "2"
+     ]
+    },
+    {
+     "t": "Ein neuer Aufstrich bringt nur ein neues Brot."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Start mit zwei Stufen und Wortschilder als Merkzettel für unsichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "weitere Buffets und Vorhersagen für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter Ast, Ende, Stufe am Baum zeigen und sprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Allergien klären und Küchenregeln besprechen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Eltern nach Allergien und Unverträglichkeiten fragen und Zutaten planen",
+    "tage": 14
+   },
+   {
+    "t": "Brotzettel, Schilder und Blatt drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Zutaten einkaufen",
+    "tage": 1
+   },
+   {
+    "t": "Gemüse waschen und in Scheiben schneiden, Butter weich werden lassen",
+    "tage": 0
+   },
+   {
+    "t": "Tischreihe stellen und Teller bereitlegen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Brotzettel",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Brot:\nAufstrich:\nGemüse:",
+      "r": "",
+      "bild": "",
+      "n": 18
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Astschilder",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "helles Brot",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "dunkles Brot",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Frischkäse",
+      "r": "",
+      "bild": "",
+      "n": 2
+     },
+     {
+      "v": "Butter",
+      "r": "",
+      "bild": "",
+      "n": 2
+     },
+     {
+      "v": "Kräuterquark",
+      "r": "",
+      "bild": "",
+      "n": 2
+     },
+     {
+      "v": "Gurke",
+      "r": "",
+      "bild": "",
+      "n": 6
+     },
+     {
+      "v": "Paprika",
+      "r": "",
+      "bild": "",
+      "n": 6
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Endnummern",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "1",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "2",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "3",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "4",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "5",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "6",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "7",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "8",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "9",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "10",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "11",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "12",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Tomaten-Schilder",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Tomate",
+      "r": "",
+      "bild": "",
+      "n": 6
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Unser Buffet\n\n1 Brot · 1 Aufstrich · 1 Gemüse\n\nBrot: h hell, d dunkel\nAufstrich: F Frischkäse, B Butter, Q Kräuterquark\nGemüse: G Gurke, P Paprika\n\nStufe 1: 2 Äste\nStufe 2: 2 · 3 = 6 Äste\nStufe 3: 2 · 3 · 2 = 12 Enden"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Der Baum wird umgebaut",
+   "min": 8,
+   "soz": [
+    "ga"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Aufgaben bearbeiten"
+   ],
+   "tz": [
+    3
+   ],
+   "lehrer": "Fragt: „Was passiert, wenn der Baum beim Gemüse beginnt und das Brot zuletzt kommt? Zeichnet ihn und vergleicht die Enden.“",
+   "kinder": "Zeichnen den Baum mit Gurke und Paprika an der Wurzel und zählen 2, 6, 12.\nStellen fest, dass sich die Äste anders verzweigen, die Zahl der Enden aber gleich bleibt.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Gruppe 1 A3-Blatt und Stifte"
+    }
+   ],
+   "kommentar": "Die Reihenfolge der Stufen ist frei, das Produkt bleibt. Das stützt das Rechnen und lohnt sich für Gruppen, die vor dem Essen fertig sind."
+  },
+  "dida": {
+   "gegenwart": "Am Frühstückstisch, beim Schulfest oder am Eisstand wählen die Kinder ständig aus mehreren Gruppen aus. Dass daraus sehr viele verschiedene Zusammenstellungen werden, überrascht sie meist, weil sie nur die Zutaten zählen.",
+   "zukunft": "Das Baumdiagramm trägt weiter: in Klasse 4 für längere Wahlketten, später für Wahrscheinlichkeiten bei zwei Versuchen. Die Einsicht, dass sich Anzahlen je Stufe vervielfachen, ist dafür die Grundlage.",
+   "struktur": "Jede Wahl ist eine Stufe, und jede Möglichkeit der vorigen Stufe verzweigt sich gleich oft. Deshalb werden die Anzahlen malgenommen. Eine Zutat auf der ersten Stufe zieht einen ganzen Teilbaum nach sich, auf der letzten Stufe nur ein Ende je Ast.",
+   "exemplar": "Das Buffet steht für alle Situationen, in denen nacheinander aus getrennten Gruppen gewählt wird, etwa Kleidung oder Menüs. Drei Stufen mit kleinen Anzahlen sind noch vollständig zu legen und zugleich groß genug, dass eine Ordnung nötig wird.",
+   "zugang": "Die Kinder sehen die Zutaten und tippen, bevor sie rechnen. Die Frage, wer recht hat, lässt sich nicht durch Meinung klären. Das Brot, das sie später selbst essen, gibt jeder einzelnen Möglichkeit Gewicht.",
+   "reduktion": "Gewählt wird genau ein Teil je Gruppe, Doppelbeläge und das Weglassen kommen nicht vor. Die Äste heißen Äste und Enden, Fachwörter wie Variation bleiben weg. Malnehmen mit drei Faktoren wird an den Stufen des Baums gerechnet, nicht als Formel eingeführt.",
+   "methodik": "Die Gruppen ordnen zuerst selbst mit losen Zetteln, erst dann entsteht der Baum. So beantwortet er ein Ordnungsproblem, das die Kinder gerade hatten. Ein fertiges Schema an der Tafel würde dieses Problem überspringen. Der begehbare Baum erlaubt, Wege mit dem ganzen Körper zu lesen, und die Brote prüfen ihn.",
+   "diff": "Alle suchen Sorten, lesen am Baum und streichen ein Brot. Basis beginnt mit zwei Stufen, nimmt Wortschilder mit und zeichnet nur die letzten Äste. Erweitert erklärt Anzahlen ohne Zettel und entwirft Buffets mit 24 Sorten. Wer nach der halben Zeit weniger als vier Zettel hat, erhält den Basisstart.",
+   "schwierig": "Die Zutaten werden addiert: an drei Zetteln zeigen, dass ein Brot immer drei Angaben braucht. Gruppen finden elf und sind zufrieden: nach Broten sortieren und beide Stapel vergleichen. Beim Tomaten-Ast wird nur ein Ende ergänzt: fragen, bei welchen Aufstrichen Tomate auch möglich ist."
+  },
+  "ziele": [
+   "Der Schüler kann mit leeren Brotzetteln in der Vierergruppe ohne Doppelte verschiedene Brote aus Brot, Aufstrich und Gemüse zusammenstellen.",
+   "Der Schüler kann am Klebebandbaum auf den Tischen Ast für Ast von der Wurzel bis zum Ende den Weg eines Brotes ablesen.",
+   "Der Schüler kann mit dem Baumdiagramm mit den Wörtern „jeder Ast“ und „mal“ die Rechnung 2 · 3 · 2 = 12 begründen.",
+   "Der Schüler kann beim Belegen der Brote mit dem Partnerkind nach der gelesenen Reihenfolge und hygienisch die eigene Sorte zubereiten.",
+   "Der Schüler kann auf dem Arbeitsblatt mit einer Rechnung und einem Satz vergleichen, ob ein neues Brot oder ein neuer Aufstrich mehr Sorten bringt."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Neue Sorten",
+   "s": {
+    "titel": "Neue Sorten für unser Buffet",
+    "groesse": 13,
+    "lin": "4",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "typ": "aufgabe",
+     "anw": "Jetzt gibt es auch Tomate. Zeichne an jeden Aufstrich alle Äste für das Gemüse.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": ""
+    },
+    {
+     "typ": "bild",
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 660 310' width='660' height='310'%3E%3Crect x='255.0' y='6' width='150' height='34' rx='6' fill='white' stroke='black' stroke-width='2'/%3E%3Ctext x='330' y='29.3' font-family='sans-serif' font-size='18' text-anchor='middle'%3Ehelles Brot%3C/text%3E%3Cline x1='330' y1='40' x2='110' y2='90' stroke='black' stroke-width='2'/%3E%3Crect x='35.0' y='90' width='150' height='34' rx='6' fill='white' stroke='black' stroke-width='2'/%3E%3Ctext x='110' y='113.3' font-family='sans-serif' font-size='18' text-anchor='middle'%3EFrischk%C3%A4se%3C/text%3E%3Cline x1='330' y1='40' x2='330' y2='90' stroke='black' stroke-width='2'/%3E%3Crect x='255.0' y='90' width='150' height='34' rx='6' fill='white' stroke='black' stroke-width='2'/%3E%3Ctext x='330' y='113.3' font-family='sans-serif' font-size='18' text-anchor='middle'%3EButter%3C/text%3E%3Cline x1='330' y1='40' x2='550' y2='90' stroke='black' stroke-width='2'/%3E%3Crect x='475.0' y='90' width='150' height='34' rx='6' fill='white' stroke='black' stroke-width='2'/%3E%3Ctext x='550' y='113.3' font-family='sans-serif' font-size='18' text-anchor='middle'%3EKr%C3%A4uterquark%3C/text%3E%3C/svg%3E",
+     "ratio": 0.47,
+     "breite": 100
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Für das dunkle Brot sieht der Baum genauso aus. Wie viele Sorten sind es zusammen? Rechne.",
+     "loesung": "Je Aufstrich 3 Äste: G, P, T. 2 · 3 · 3 = 18 Sorten.",
+     "niveau": 1,
+     "z": 2,
+     "lin": ""
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Ohne Tomate: Was bringt mehr Sorten, Vollkornbrot als drittes Brot oder Hummus als vierter Aufstrich? Rechne beides und begründe.",
+     "loesung": "Brot: 3 · 3 · 2 = 18. Aufstrich: 2 · 4 · 2 = 16. Das Brot bringt 6 neue Enden, der Aufstrich nur 4.",
+     "niveau": 2,
+     "z": 4,
+     "lin": ""
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Erfinde ein Buffet mit genau 24 Sorten. Schreibe die Rechnung auf.",
+     "loesung": "Zum Beispiel 2 Brote, 4 Aufstriche, 3 Gemüse: 2 · 4 · 3 = 24.",
+     "niveau": 3,
+     "z": 3,
+     "lin": ""
+    }
+   ]
+  }
+ ]
+}
