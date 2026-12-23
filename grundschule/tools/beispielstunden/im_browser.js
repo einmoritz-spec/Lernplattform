@@ -130,6 +130,7 @@ window.BSP = (() => {
     const lv = pl.lv || {}; F(lv.vw?.length >= 2 && lv.vw.every(x => voll(x.t) && x.tz?.length), "lv.vw: mindestens 2 Voraussetzungen, je mit tz"); F(lv.vst?.length >= 1, "lv.vst: mindestens eine erwartete Vorstellung oder Schwierigkeit");
     for (const x of lv.vst || []) if (x.b) F([...erlaubt].some(m => m === [x.b[0], x.b[1]].filter(Boolean).join(" ")), `lv.vst: Quelle ${x.b} steht nicht auf der Themenseite`);
     F(lv.kons?.filter(x => x.art === "diff").length >= 2, "lv.kons: mindestens 2 Folgen mit art „diff“"); for (const x of lv.kons || []) F(["diff", "sprache", "material", "methode", "orga"].includes(x.art), `lv.kons: art „${x.art}“ ungültig`);
+    for (const x of pl.lv?.vw || []) F(!x.kb || ["sach", "methode", "selbst"].includes(x.kb), `lv.vw: kb „${x.kb}“ gibt es nicht (sach, methode, selbst)`);
     F(/Differenzierung/.test(pl.notizen || ""), "notizen: Abschnitt „Differenzierung“ fehlt"); F(voll(pl.material), "material fehlt"); F(voll(pl.lernvoraussetzungen), "lernvoraussetzungen fehlen");
     /* Arbeitsblätter */
     F(weitere || (b.blaetter || []).length >= 1, "kein Arbeitsblatt");

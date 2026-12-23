@@ -43,7 +43,7 @@ function docxText(b) {
         if (r.n !== b.blaetter.length) f.push(`${r.n} statt ${b.blaetter.length} Blätter`);
         for (const k of ["vorher", "karten"]) if ((p[k] || []).length !== (b.plan[k] || []).length) f.push(`${k}: ${(p[k] || []).length} statt ${(b.plan[k] || []).length}`);
         const kid = new Set((p.karten || []).map(y => y.id)), tot = p.phasen.flatMap(y => y.medien || []).filter(m => m.typ === "karten" && !kid.has(m.ref)); if (tot.length) f.push("Karten im Verlauf fehlen: " + tot.map(m => m.name));
-        b.plan.phasen.forEach((y, i) => { if ((y.teile || []).length !== (p.phasen[i]?.teile || []).length) f.push("Gruppen fehlen in: " + y.name); if (!y.auftrag !== !p.phasen[i]?.auftrag) f.push("Arbeitsauftrag fehlt in: " + y.name); });
+        b.plan.phasen.forEach((y, i) => { if ((y.teile || []).length !== (p.phasen[i]?.teile || []).length) f.push("Gruppen fehlen in: " + y.phase); if ((y.auftrag || []).filter(Boolean).length !== (p.phasen[i]?.auftrag || []).filter(Boolean).length) f.push("Arbeitsauftrag fehlt in: " + y.phase); });
         for (const k of ["notizen", "material", "ziel"]) if (b.plan[k] && !p[k]) f.push(k + " leer");
         if (!p.spalten?.kommentar) f.push("Kommentarspalte ausgeblendet");
         if (r.fehlt.length) f.push("Blatt im Verlauf fehlt: " + r.fehlt);
@@ -54,7 +54,7 @@ function docxText(b) {
         const sa = b.plan.sachanalyse.split("\n").filter(y => /^–/.test(y)).map(y => y.replace(/^–\s*/, "").replace(/\s*\[\[.*/, "").replace(/\*/g, "").slice(0, 45)); for (const y of sa) if (!x.includes(y)) f.push("Sachanalyse fehlt im Entwurf: " + y);
         if (!/Literatur|Quellen/.test(x)) f.push("Literaturverzeichnis fehlt");
         f.push(...skript);
-      } catch (e) { f.push(String(e).split("\n")[0]); }
+      } catch (e) { f.push(String(e.stack || e).split("\n").slice(0, 3).join(" ")); }
       f.length ? schlecht.push(`${t}: ${f.slice(0, 4).join(" · ")}`) : gut++;
     }
   }));
