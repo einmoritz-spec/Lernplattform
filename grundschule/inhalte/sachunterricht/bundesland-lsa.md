@@ -65,8 +65,6 @@ Sachsen-Anhalt gibt es seit **1990** wieder. Zu DDR-Zeiten war es ab 1952 in die
 - **Vom Tagebau zum See:** Die Kinder vermuten, wie der Geiseltalsee entstanden ist, und ordnen Bilder zu Braunkohle, Flutung und Badesee. [[lsawill 32]]
 - **Der Luchs kehrt zurück:** Eine Zeitleiste von der Ausrottung bis zur Auswilderung legen und besprechen, was der Luchs zum Leben braucht. [[pwharz 1]]
 - **Himmelsscheibe von Nebra:** Sonne, Mond und Sterne auf dem Bild suchen, dann eine eigene Scheibe aus dunklem Karton und Goldpapier gestalten. Das Original liegt im Landesmuseum in Halle. [[lmhim 1]]
-- **Bauhaus-Werkstatt:** Ein Bild oder Muster nur aus Kreis, Quadrat und Dreieck gestalten und das Bauhaus in Dessau auf der Karte zeigen. [[ohne Beleg]]
-- **Ausflug mit Forscherauftrag:** Landtag in Magdeburg, Harz, Wittenberg oder ein Rübenfeld in der Börde. Vorher sammelt die Klasse Fragen, danach entsteht ein Steckbrief des Ortes. [[ohne Beleg]]
 
 ## Spiele und Methoden
 - **Memory: Sehenswürdigkeiten.**

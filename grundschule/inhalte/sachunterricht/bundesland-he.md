@@ -64,7 +64,6 @@ Kinder vergleichen Hessen mit ihrem Heimatort, Thüringen und Sachsen-Anhalt: Gr
 - **Hauptstadt oder größte Stadt?** Die Kinder tippen zuerst, welche Stadt die Landeshauptstadt ist, und prüfen dann mit Karte und Einwohnerzahlen. [[hlt24 1]]
 - **Auf den Spuren der Brüder Grimm:** Hanau, Steinau, Kassel und die Sababurg auf der Karte suchen [[khp26 1]] und zu jedem Ort ein Märchen oder eine Szene aus dem Leben der Brüder gestalten.
 - **Mitmach-Museum:** Im Mathematikum in Gießen und im Wortreich in Bad Hersfeld probieren Kinder selbst aus. [[khp26 1]] Zurück in der Klasse stellt jede Gruppe eine Station vor.
-- **Steckbrief des eigenen Landkreises:** Lage, größte Stadt, Fluss, Berg und eine Besonderheit. Die Steckbriefe hängen rund um die Landeskarte. [[ohne Beleg]]
 - **Vom Apfel zum Saft:** Äpfel pressen und kosten, dazu die Wetterau mit ihren Obstwiesen auf der Karte zeigen. [[khp26 1]]
 
 ## Spiele und Methoden

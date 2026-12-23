@@ -55,9 +55,6 @@ Kinder mögen, was „wahr“ ist oder sein könnte: Ihr Weltwissen und ihre Erf
 
 ## Differenzierung
 - **Hilfen:** kurze realistische Bilderbücher oder vorgelesene Auszüge, Satzanfänge wie „Ich hätte auch …“ und „Ich würde nie …“. [[kruse12 6]]
-- **Fördern:** eine Figur malen und zwei Dinge dazuschreiben, die sie fühlt oder denkt. [[ohne Beleg]]
-- **Fordern:** dieselbe Szene aus Sicht einer anderen Figur erzählen. [[ohne Beleg]]
-- **Hinweis:** Bei Themen wie Trennung oder Tod kann ein Kind selbst betroffen sein. Niemand muss von sich erzählen. [[ohne Beleg]]
 
 ## Wortschatz
 ### Realistisch und fantastisch

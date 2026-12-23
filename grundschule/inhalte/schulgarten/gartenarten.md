@@ -85,7 +85,6 @@ Egal ob als Nutzgarten oder doch lieber als Ruheoase – rund 35 Millionen Mensc
 
 - **Geländeplan mit fünf Räumen:** Auf einem Plan des Schulgeländes färben die Kinder ein, wo gespielt, geredet, etwas getan, Natur erlebt und mit den Sinnen entdeckt wird. Welcher Raum fehlt? [[lkb 18–19]]
 - **Wunschgelände:** Wünsche sammeln und nach Räumen ordnen. Besprechen, warum Spiel- und Ruheräume getrennt liegen sollen, zum Beispiel durch Hecke oder Mauer. [[lkb 19]]
-- **Gartenarten vergleichen:** Mit den Bildern Schrebergarten, Gemeinschaftsgarten, Kräutergarten, Dachgarten und Bauerngarten vergleichen: Wer gärtnert dort, was wächst, wie viel Platz braucht es? [[ohne Beleg]]
 - **Tue Gutes und rede darüber:** Die Klasse kündigt ihre Pflanzaktion mit Plakat oder Einladung an und feiert die Einweihung. [[lkb 18]]
 
 ## Differenzierung

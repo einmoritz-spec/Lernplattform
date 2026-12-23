@@ -108,7 +108,6 @@ In der Schweiz und in Liechtenstein kann man immer *ss* schreiben (*Straße – 
 - **Bienen-s oder Schlangen-s:** Die Kinder prüfen, ob sie das summende stimmhafte s vom zischenden stimmlosen unterscheiden. Danach bekommen sie passendes Übungsmaterial. [[betzdroll20 70]]
 - **Hörbeispiele:** Aufnahmen machen auf die beiden s-Laute aufmerksam; auch Kinder, die selbst nicht unterscheiden, können sich das ß dann an der Schrift erklären. [[betzdroll20 70–71]]
 - **Rechtschreibgespräch:** In der Gruppe wird über richtig und falsch geschriebene Wörter gesprochen und begründet, warum man sie so schreibt. [[mueller14 11]]
-- **Drei Häuser:** Wortkarten in die Häuser s, ss und ß sortieren und jede Entscheidung mit einer verlängerten Form begründen. [[ohne Beleg]]
 
 ## Differenzierung
 - **Hilfen:** Regelkarte, Ersatzprobe auf Karte, Beispiele mit Verlängerung.
