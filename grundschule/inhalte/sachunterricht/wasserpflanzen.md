@@ -5,13 +5,18 @@ klassen: 3, 4
 kurz: Von der Erle am Ufer bis zur Alge im tiefen Wasser: Pflanzenzonen, Anpassungen, Giftpflanzen und eingeschleppte Arten an Teich, Bach und Moor.
 lehrplan: lsa-s34-vielfalt, he-s-natur, th15-s-6, pr-nawi-tb4, pr-nawi-tb5, pr-geo-tb2, pr-ls-nawi34
 bild: sachunterricht/gewaesser-tpw/wasserpflanzen/pflanzenzonen-teich.webp
-buch: tpw 15–16, 47, 244–305 | gwf 61
+buch: tpw 15–16, 47, 244–305 | gwf 61 | spwapfl 1 | spschwb 1 | bartgw 1 | bnatsg44 1
 schlagworte: Wasserpflanzen, Ufer, Schilf, Röhricht, Seggen, Seerose, Teichrose, Schwimmblattpflanze, Unterwasserpflanze, Laichkraut, Wasserlinse, Wasserpest, Erle, Weide, Moor, Torfmoos, Quellmoos, Alge, Armleuchteralge, Wasserschierling, Giftpflanze, Springkraut, Kalmus, Brunnenkresse, Pflanzenzonen
 feld: wasser
 ---
 ## Sachinfo
+### Was sind Wasserpflanzen?
+**Wasserpflanzen** (**Hydrophyten**) sind mit bloßem Auge sichtbare Pflanzen, die zeitweise oder dauerhaft im Wasser leben. Dazu gehören ganz untergetauchte Arten, Pflanzen mit Schwimmblättern und frei schwimmende Arten; **Amphiphyten** sind nur bei hohem Wasserstand untergetaucht. [[spwapfl 1]] Daneben behandelt diese Seite auch die Pflanzen an Ufer und Moor.
+
 ### Warum Wasserpflanzen wichtig sind
 Pflanzennährstoffe wie Nitrate und Phosphate sind die Voraussetzung dafür, dass Wasserpflanzen wachsen; die Pflanzen sind die erste Nahrungsebene für alle Wassertiere. [[tpw 9–10]] Im See erzeugen höhere Wasserpflanzen und das pflanzliche Plankton (Algen) in der lichtdurchfluteten oberen Schicht mit Hilfe von Licht organische Substanz. Sie sind die Grundlage der Nahrungsketten. [[tpw 13]] [[tpw 15]]
+
+Wasserpflanzen tragen außerdem indirekt zur **Selbstreinigung** der Gewässer bei und zeigen als **Bioindikatoren** die Wasserqualität an. Viele Arten sind durch Gewässerausbau und Verschmutzung gefährdet. [[spwapfl 1]]
 
 In flachen Weihern und Teichen reicht das Licht bis zum Boden; der Pflanzenwuchs ist dort oft besonders üppig, manchmal ist der ganze Boden bedeckt. Tagsüber geben die Pflanzen viel Sauerstoff ab, nachts verbrauchen sie ihn durch die Atmung, dann kann der Sauerstoff knapp werden. [[tpw 17–18]]
 
@@ -79,7 +84,7 @@ Pflanzen, deren Blätter auf der Wasseroberfläche liegen:
 - [[art Krebsschere]]: im Sommer frei schwimmend, im Winter im Schlamm wurzelnd; steife, stachelige Blätter. [[tpw 268–269]]
 
 ### Unterwasserpflanzen
-Pflanzen, die ganz unter Wasser leben (die Blüten ragen oft aus dem Wasser):
+Pflanzen, die ganz unter Wasser leben (die Blüten ragen oft aus dem Wasser): [[tpw 256–261]]
 - [[art Durchwachsenes Laichkraut]]: nur Unterwasserblätter, Blütenähre über dem Wasser. [[art Krauses Laichkraut]]: in vielen Gewässern wichtiger Sauerstofflieferant. [[tpw 256–257]]
 - [[art Raues Hornblatt]]: ohne Wurzeln, flutend. [[art Quirlblättriges Tausendblatt]]: Blätter wie Kämme, bildet Winterknospen (das ähnliche Ährige Tausendblatt hat 4-zählige Quirle, dieses meist 5-zählige). [[tpw 260–261]]
 - [[art Großes Nixenkraut]]: Bestäubung unter Wasser. [[tpw 258–259]]
@@ -117,6 +122,15 @@ Viele Blumen am Wasser sind wichtige Nahrung für Insekten: [[art Blut-Weiderich
 
 **Ordnung im Buch:** Die Blumen im Pflanzenkapitel sind nach fünf Blütenfarben sortiert: grün-unscheinbar, weiß, gelb, rot, blau-violett. Im Arten-Browser kann man nach Blütenfarbe filtern. [[tpw 1]]
 
+### Bau und Leben im Wasser
+Im Wasser gelten andere Bedingungen als an Land, und der Bau der Wasserpflanzen passt dazu: [[spwapfl 1]]
+
+- **Luftgewebe (Aerenchym):** Große Zwischenzellräume erhöhen den Auftrieb und unterstützen den Gasaustausch. [[spwapfl 1]]
+- **Dünne Außenhaut und große Oberfläche:** Die äußeren Zellwände und die **Cuticula** (Wachshaut) sind dünn, die Blätter oft bandförmig oder stark zerschlitzt. [[spwapfl 1]]
+- **Wenig Festigungsgewebe:** Triebe und Blattstiele sind meist schwach gefestigt; das Festigungsgewebe liegt eher in der Mitte, was in strömendem Wasser von Vorteil ist. [[spwapfl 1]]
+- **Schwimmblätter** liegen mit der Blattfläche auf dem Wasserspiegel und tragen ihre **Spaltöffnungen** (Poren für den Gasaustausch) auf der Oberseite. [[spschwb 1]]
+- **Winterknospen:** Große Knospen lösen sich von der Pflanze, überdauern am Gewässergrund und treiben im Frühjahr schnell wieder aus. [[spwapfl 1]]
+
 ### Anpassungen – was das Buch bei Arten nennt
 | Anpassung | Beispiel |
 |---|---|
@@ -132,8 +146,6 @@ Viele Blumen am Wasser sind wichtige Nahrung für Insekten: [[art Blut-Weiderich
 | **Bestäubung unter Wasser** | Großes Nixenkraut |
 [[tpw 244–297]]
 
-Hinweis: Aussagen zu Luftgewebe in Stängeln oder zur Gasaufnahme der Schwimmblätter stehen nicht im Buch und sind hier bewusst weggelassen.
-
 ### Giftpflanzen – Achtung
 > **Achtung giftig:** Der [[art Wasserschierling]] ist hochgiftig; schon der Verzehr weniger Gramm kann tödlich sein. Er hat große, mehrfach gefiederte Blätter, weiße Blüten in Dolden und riecht nach Sellerie; er steht meist im Wasser, an Ufern stehender und langsam fließender Gewässer und in Sumpfwiesen. [[tpw 276–277]]
 
@@ -146,7 +158,7 @@ Weitere Angaben zu Giftigkeit im Buch:
 Brunnenkresse, Bachbunge und Bitteres Schaumkraut gelten im Buch als Wildgemüse bzw. enthalten Vitamin C; aus Wasser-Minze lässt sich Tee machen. [[tpw 270–271]] [[tpw 288–291]]
 
 ### Geschützte Pflanzen
-Viele Pflanzen der Gewässer stehen unter Naturschutz. Das Buch nennt als Beispiele Schwertlilien, Weiße Seerose, Teichrose, Seekanne, Wassernuss, Krebsschere, Wasserfeder, Kalmus, Fieberklee, Wasser-Lobelie, Sumpf-Herzblatt und Schwimmfarn; sie sind streng geschützt und dürfen nicht gepflückt oder zerstört werden. Pflanzen lassen sich meist bestimmen, ohne sie auszureißen. [[tpw 47]]
+Viele Pflanzen der Gewässer stehen unter Artenschutz. Die Bundesartenschutzverordnung unterscheidet **besonders geschützte** und, als kleineren Teil davon mit zusätzlichem Schutz, **streng geschützte** Arten. Besonders geschützt sind unter anderem die Schwertlilien, Weiße Seerose, Gelbe Teichrose, Seekanne, Wassernuss, Krebsschere, Wasserfeder, Fieberklee, Sumpf-Herzblatt und Schwimmfarn. Die Wasser-Lobelie und die Kleine Teichrose sind zusätzlich streng geschützt. [[bartgw 1]] Wild lebende Pflanzen besonders geschützter Arten dürfen nicht aus der Natur entnommen, beschädigt oder zerstört werden, auch ihre Standorte nicht. [[bnatsg44 1]] Pflanzen lassen sich meist bestimmen, ohne sie auszureißen. [[tpw 47]]
 
 ### Eingeschleppte Pflanzen
 | Pflanze | Herkunft und Besonderheit |

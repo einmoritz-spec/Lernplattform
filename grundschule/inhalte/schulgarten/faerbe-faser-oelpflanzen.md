@@ -6,12 +6,14 @@ kurz: Mit Pflanzen färben, Fasern aus Brennnesseln gewinnen und Öl aus Samen: 
 lehrplan: th26-sg-4, th10-sg-2, pr-nawi-tb5, pr-ne
 bild: schulgarten/faerben.svg
 laender: th
-buch: lkb 105–107 | mat 4.27 | risu 30–31
+buch: lkb 105–107 | mat 4.27 | risu 30–31 | dmanilin 1 | ubafaser 41, 65, 65–66 | ubaklh 23
 schlagworte: Färbepflanzen, Naturfarben, Färben, Beizen, Flotte, Färberröte, Krapp, Saflor, Färberwaid, Färbergarten, Faserpflanzen, Brennnessel, Fasernessel, Saat-Lein, Ölpflanzen, Sonnenblume, Raps, Olive, Fettfleckprobe, Wolle, Baumwolle
 ---
 ## Sachinfo
 ### Färben mit Pflanzenfarben [[lkb 105]]
 Das Färben mit Pflanzenfarben ist **so alt wie die Menschheit**. Blüten und Früchte, aber auch Wurzeln, Stängel, Rinde und Blätter enthalten **Farbstoffe und Pigmente** in unterschiedlicher Zusammensetzung. Es können ganz unterschiedliche Farbtöne gewonnen werden, je nachdem, welcher Stoff und welches Farbbad (**Flotte**) verwendet wird.
+
+Bis ins 19. Jahrhundert stellte man Farben aus pflanzlichen Rohstoffen, vor allem **Indigo** und **Krapp**, sowie aus Mineralien her. 1856 gelang William Henry Perkin der erste synthetische **Teerfarbstoff** (ursprünglich Anilinfarbe genannt), und Indigo und Krapp verloren schnell an Bedeutung. Die billig herzustellenden Teerfarben machten farbige Kleidung, die vorher der Oberschicht vorbehalten war, für die breite Bevölkerung erschwinglich. [[dmanilin 1]]
 
 ### Färbepflanzen anbauen
 Der Anbau von Färbepflanzen ist eine **anspruchsvolle Aufgabe**. [[lkb 105]]
@@ -40,6 +42,8 @@ Baumwolle, Wolle und Seide eignen sich unterschiedlich gut zum Färben.
 - **Wolle und Seide** sind Fasern tierischen Ursprungs und aus **Eiweiß** aufgebaut.
 - In der Regel werden Stoffe vor dem Färben **vorbehandelt (gebeizt)**, damit die Färbung von Dauer ist.
 
+- Nach dem Teil der Pflanze unterscheidet man **Samenfasern** wie Baumwolle und **Bastfasern** wie Flachs, Hanf und Nessel. [[ubafaser 41, 65]]
+
 ### Ein einfaches Färbeverfahren [[lkb 106]]
 Zum Färben von **100 g Stoff** werden etwa **400 g Pflanzenteile** benötigt.
 1. Die Pflanzenteile zerkleinern und **über Nacht in Wasser einweichen**.
@@ -60,6 +64,10 @@ Die meisten heute genutzten Faserpflanzen wie Baumwolle können **bei uns nicht 
 - **Hanf** scheidet im Schulgarten aus gesetzlichen Gründen aus, obwohl er als Faserhanf landwirtschaftlich angebaut wird. [[lkb 106]]
 - **Saat-Lein** (Linum usitatissimum) hat in letzter Zeit wieder an Bedeutung gewonnen. Er ist aber schwierig zu verarbeiten und eignet sich im Schulgarten in erster Linie als **Blickfang**. [[lkb 106–107]]
 - Im schulischen Bereich kann die **Große Brennnessel** (Urtica dioica) für die Fasergewinnung verwendet werden. Aus einer besonderen Zuchtform, der **Fasernessel**, wird noch heute Nesselgewebe hergestellt. [[mat 4.27]]
+
+**Bastfasern** muss man nach der Ernte vom inneren Stängel und von der äußeren Schale trennen. Dieser **Aufschluss** geschieht mechanisch, chemisch, biologisch oder mit Dampf. Bei der **Wasserröste** und der **Tauröste** wirken Mikroorganismen und Feuchtigkeit auf die Stängel ein und entfernen die Pektine und Hemicellulosen, die die Faserbündel umgeben. [[ubafaser 65–66]]
+- **Leinen** aus Flachs wirkt kühlend, ist wenig anfällig gegen Schmutz und Bakterien, aber wenig scheuerfest. Der Anbau braucht weniger Wasser und Dünger als der von Baumwolle, die Verarbeitung dagegen viel Energie. [[ubaklh 23]]
+- Beim Anbau von **Nesseln** sind chemische Pflanzenschutzmittel nicht nötig, weil bisher keine Schadorganismen beobachtet wurden. Hohe Fasererträge setzen humose, nährstoffreiche Böden voraus. [[ubafaser 65]]
 
 ### Ölpflanzen [[lkb 107]]
 Samen oder Früchte vieler Kulturpflanzen werden zur Ölproduktion verwendet, zum Beispiel von **Saat-Lein, Sonnenblume, Raps, Färberdistel (Saflor), Walnuss und Olive**.

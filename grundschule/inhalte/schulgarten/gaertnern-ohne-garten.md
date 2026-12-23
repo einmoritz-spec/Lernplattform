@@ -6,7 +6,7 @@ kurz: Pflanzgefäße von XS bis XL, Hochbeete, Kartoffeln im Eimer, Kübelpflanz
 lehrplan: th26-sg-2, th26-sg-4, th10-sg-6, pr-nawi-tb4
 bild: schulgarten/gemuesebeet.svg
 laender: th
-buch: lkb 69–76 | mat 2.1, 2.2, 2.3, 2.4, 2.5 | gaf 29, 37, 42–43, 51 | risu 47–48 | fuchs22 10–12
+buch: lkb 69–76 | mat 2.1, 2.2, 2.3, 2.4, 2.5 | gaf 29, 37, 42–43, 51 | risu 47–48 | fuchs22 10–12 | ubapak 3
 schlagworte: Urban Gardening, Pflanzgefäße, Hochbeet, Kistengarten, Kübelpflanzen, Kartoffel im Eimer, Autoreifen, Pflanzquadrate, Square Gardening, Container, Gießen, Bewässerung, Staunässe, Drainage, Fensterbank, Gurke, Radieschen, Mini-Hochbeet, Tischbeet, Rollibeet, Rollstuhl, unterfahrbar
 ---
 ## Sachinfo
@@ -80,12 +80,12 @@ Klassische Kübelpflanzen stammen aus wärmeren Regionen, in denen Frost die Aus
 Auch **einheimische Gehölze** lassen sich in Kübeln halten: Obstbäume, Beerenobst, Wein und Nadelgehölze. Sie bleiben im Winter draußen, der **Wurzelbereich** wird aber mit Vlies oder Laub vor strengem Frost geschützt. Geeignet sind Gefäße der Größe M, die zu zweit mit einer stabilen Sackkarre zu bewegen sind. Kräuter und einjährige Gemüse- oder Zierpflanzen können in Gefäßen jeder Form wachsen. Für die Anzahl pro Fläche gelten ähnliche Überlegungen wie beim Square Gardening. [[mat 2.5]]
 
 ### Kartoffel im Eimer, im Sack oder im Autoreifen
-Im Beet pflanzt man Kartoffeln mit etwa 70 cm Reihenabstand und 30 cm Abstand in der Reihe, 10 cm tief, und **häufelt** sie an: Erde wird über den Pflanzen angehäuft, damit sich mehr Knollen bilden und kein **Licht** an sie kommt. Licht macht Knollen **grün und giftig**. In Gefäßen ab 10 l geht es auch: [[lkb 74]]
+Im Beet pflanzt man Kartoffeln mit etwa 70 cm Reihenabstand und 30 cm Abstand in der Reihe, 10 cm tief, und **häufelt** sie an: Erde wird über den Pflanzen angehäuft, damit sich mehr Knollen bilden und kein **Licht** an sie kommt. Licht macht Knollen **grün und giftig**. Der Giftstoff heißt **Solanin**; deshalb werden Kartoffeln auch nach der Ernte dunkel gelagert. [[lkb 50]] In Gefäßen ab 10 l geht es auch: [[lkb 74]]
 1. 15 cm hoch gut gedüngte Erde einfüllen, mittig die **Setzkartoffel** pflanzen, Erde feucht halten. [[lkb 74]]
 2. Wenn der Trieb etwa **10 cm** hoch ist (nach etwa drei Wochen), am endgültigen Standort mit **mindestens halbem Tag Sonne** Erde auffüllen, bis die obersten Blätter gerade herausschauen. [[lkb 74]]
 3. Noch einmal Erde nachfüllen, bis fingerbreit unter den Gefäßrand, wenn die Triebe über den Rand wachsen. [[lkb 74]]
 - **Reissack:** Der Rand wird nach außen umgekrempelt, bis der Sack nur noch etwa 15 cm hoch ist, mit Pflanzsubstrat befüllt und eine Setzkartoffel hineingepflanzt. Ist die Pflanze etwa 10 cm gewachsen, trägt man den Sack vorsichtig an seinen endgültigen Standort. Dort wird der Rand bis in Höhe der Blätter hochgerollt und Erde aufgefüllt, bis zu zweimal. In den Prinzessinnengärten gibt es sogar eine eigene Sorte „Kreuzberger Sack“, die dort beste Erträge bringt. [[lkb 74]]
-- **Autoreifen:** Ein Reifen liegt direkt am endgültigen Standort, wird mit Erde gefüllt und mit bis zu drei Kartoffeln bepflanzt. Ein weiterer Reifen darauf schafft Platz für mehr Erde. [[lkb 74]]
+- **Autoreifen:** Ein Reifen liegt direkt am endgültigen Standort, wird mit Erde gefüllt und mit bis zu drei Kartoffeln bepflanzt. Ein weiterer Reifen darauf schafft Platz für mehr Erde. [[lkb 74]] Das Umweltbundesamt weist allerdings darauf hin, dass Reifen aus der Zeit bis Anfang 2010 und Recyclingprodukte daraus krebserregende **polyzyklische aromatische Kohlenwasserstoffe (PAK)** enthalten können; Haut- und Mundkontakt mit möglicherweise belasteten Reifen soll man vermeiden (Stand 2010). [[ubapak 3]]
 - **Tipps für den Unterricht:** Im März frühe Pflanzkartoffeln mit etwa 90 Tagen Kulturdauer besorgen, zum Beispiel Erstling, Christa oder Gloria. Weil sie meist schon kurze Triebe haben, vermuten die Kinder, dass daraus eine Pflanze wachsen kann. Die Kinder zeichnen die Kartoffel mit Augen und Trieben, beschriften ein Schild mit Namen, Datum und Sorte (so ist der Ausgangspunkt dokumentiert), legen die Kartoffeln auf die folierten Schildchen auf der Fensterbank und lassen sie bis zum Pflanztermin im April **vortreiben**. Beim Auspflanzen (Triebe nach oben) markieren die Schilder in Haltern die Pflanzen bis zur Ernte vor den Sommerferien. [[lkb 75]] [[mat 2.2]]
 - **Varianten:** bis zu drei Kartoffeln pro Gefäß, verschiedene Sorten, eine späte Sorte im Mai pflanzen und nach den Sommerferien ernten. Beim **PotatoPot®** kann man den Knollen beim Wachsen „zusehen“: Der Innentopf mit Erde und Knollen lässt sich herausnehmen. [[lkb 75]]
 

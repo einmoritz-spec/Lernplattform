@@ -5,15 +5,24 @@ klassen: 3, 4
 kurz: Vom Korn zum Brot, von der Knolle auf den Teller – Anbau, Herkunft und Verarbeitung.
 lehrplan: lsa-s12-tiere, lsa-s34-konsum, he-s-natur, th26-s-2, th15-s-6, pr-nawi-tb4, pr-nawi-tb5, pr-ne
 bild: sachunterricht/getreide.svg
-buch: mhf 2, 4–7 | laf 8–23, 50–75 | lef 14–35 | bfrsol 1–2 | lkb 53, 73 | gaf 76 | mgt 4, 6 | mfj 8, 35 | spstae 1
+buch: mhf 2, 4–7 | laf 8–23, 50–75 | lef 14–35 | bfrsol 1–2 | lkb 39, 47–48, 50–53, 73, 156, 183 | gaf 76 | mgt 2, 4, 6 | mfj 8, 35 | spstae 1 | lsawill 16
 schlagworte: Getreide, Weizen, Roggen, Gerste, Hafer, Mais, Korn, Mehl, Brot, Mühle, Kartoffel, Knolle, Ernte, Landwirtschaft, Saatgut, regional, saisonal, Hülsenfrüchte, Linsen, Bohnen, Erbsen, Kichererbsen, Sojabohnen, Erdnüsse
 ---
 ## Sachinfo
 ### Von der Pflanze zur Nahrung
 Neben dem Getreide gibt es noch andere **Nutzpflanzen**, die wichtig sind für die Versorgung der Menschen und der Tiere. Aus den Pflanzen vom Feld entstehen Lebensmittel, Futter oder Rohstoffe für die Industrie. [[laf 16]] Pflanzen wie Raps oder Mais dienen als Nahrungsmittel, als Futtermittel für Tiere oder als Energielieferant. [[laf 21]]
 
+### Von der Wildpflanze zur Nutzpflanze
+Nutzpflanzen haben Eigenschaften, die Menschen ausgewählt haben. Wahrscheinlich wählten schon die ersten sesshaften Bauern gezielt Pflanzen mit erwünschten Merkmalen aus, säten ihre Samen wieder aus und wiederholten das über viele Generationen. Diese **Auslese** ist der Anfang der **Züchtung**. So stammen alle Kohlsorten, etwa Kohlrabi, Brokkoli und Rosenkohl, von einer unscheinbaren Wildpflanze ab, dem **Klippenkohl**. [[lkb 51]] Diese ersten Bauern lebten vor etwa 10 000 Jahren in der Jungsteinzeit. [[lkb 183]]
+
+Eine Sorte, deren Nachkommen bei Fortpflanzung untereinander wieder dieselben Eigenschaften haben, heißt **samenfest**. Mit der industriellen Revolution wurde die Saatgutzüchtung zu einem eigenen Beruf. [[lkb 51]] Bei **F1-Sorten** (Hybridsorten) werden zwei Elternsorten gekreuzt. Die Nachkommen sind oft deutlich ertragreicher, ihr Saatgut muss aber immer wieder neu gekauft werden. [[lkb 50]] [[lkb 52]] Viele alte Sorten sind aus dem Anbau weitgehend verschwunden, weil ihr Saatgut ohne Zulassung nicht gehandelt werden darf. Vereine und Initiativen bemühen sich um ihre Erhaltung. [[lkb 52]]
+
+Viele bei uns fest eingebürgerte Kulturpflanzen wie Kartoffel, Mais und Tomate stammen von anderen Kontinenten. [[lkb 156]]
+
 ### Getreide
 Getreide gehören zu den **Süßgräsern**; sie speichern Stärke in ihren Samen, den Körnern: Weizen, Roggen, Gerste, Hafer, Reis, Mais und verschiedene Hirse-Arten. [[spstae 1]]
+
+Alle Getreidekörner sind gleich aufgebaut: Sie bestehen aus dem **Keimling**, dem **Mehlkörper** und der **Schale**. Werden alle essbaren Teile des Korns verwendet, spricht man von **Vollkorn**. [[mgt 2]]
 
 Die wichtigsten Arten in der Landfibel:
 - **Weichweizen:** Haupterntezeit Juli bis August; meist ohne Grannen (sortenabhängig); Verwendung: Brot, Gebäck, Grieß, Futtermittel. Kreuzungen aus Weizen und Roggen heißen Triticale. [[laf 8]]
@@ -51,10 +60,14 @@ Der Verzehr von grünen, keimenden oder beschädigten Kartoffeln kann zu Vergift
 ### Gemüse vom Feld [[laf 50, 53, 62, 64–65]]
 Bunt und gesund: Gemüse wächst in Deutschland zumeist im Freiland. Hier nimmt es zwar nur knapp ein Prozent der gesamten Ackerfläche ein. Doch die Vielfalt ist groß und reicht vom Spargel bis zum Kohl. Rund ein Prozent des in Deutschland angebauten Gemüses wird in Gewächshäusern angebaut. Hier regeln Landwirtinnen und Landwirte das Klima, sodass die Ernte planbarer ist.
 
+Nach dem Teil der Pflanze, der gegessen wird, unterscheidet man **Wurzel-, Spross-, Blatt- und Fruchtgemüse**. [[lkb 47]] Blattgemüse sind zum Beispiel Kopfsalat, Feldsalat und Spinat, Fruchtgemüse zum Beispiel Tomaten, Paprika, Gurken und Zucchini. [[lkb 48]]
+
 Kohl enthält viel Vitamin C, egal welcher Teil verzehrt wird: beim Rotkohl und Wirsing die Blätter, beim Brokkoli und Blumenkohl die Blütenstände und beim Kohlrabi die verdickte Sprossachse. Frisch vom Feld kommt der heimische Salat zwischen April und Dezember. Um ganzjährig frischen Salat zu haben, wird er zusätzlich unter Glas im Gewächshaus gezogen. Salat ist nicht nur ein sehr empfindliches Gemüse, sondern beginnt auch schnell zu welken. Deshalb wird jeder Salat noch von Hand geerntet.
 
 ### Pflanzenschutz und Fruchtfolge
 Pflanzen brauchen Schutz: Sie können etwa durch Pilze, Bakterien oder Viren erkranken, von Insekten gefressen oder durch andere Pflanzen verdrängt werden. Deshalb ist Pflanzenschutz wichtig. Er sichert unsere Ernten. Aber Pflanzenschutzmittel können auch negative Auswirkungen auf die Umwelt haben. Werden beispielsweise jedes Jahr andere Pflanzen angebaut, fehlt den auf bestimmte Pflanzen spezialisierten Schaderregern über mehrere Jahre ihr Lebensraum. Manchmal gibt es auch andere Tiere, die Schaderreger verdrängen können, sogenannte Nützlinge. Tomaten und Gurken im Gewächshaus können durch Schlupfwespen geschützt werden, die die Schädlinge fressen. [[laf 55]]
+
+Wird immer dieselbe Art auf derselben Fläche angebaut (**Monokultur**), entzieht sie dem Boden immer die gleichen Stoffe, und der Boden ermüdet. [[lkb 39]]
 
 Wenn man beim Anbau die richtige Fruchtfolge berücksichtigt, werden Nähr- und Mineralstoffe des Bodens optimal genutzt. Der Boden wird weniger ausgelaugt, benötigt weniger Dünger und ist vor Erosionen geschützt. Daher ist es wichtig, auf die richtige Fruchtfolge, also die zeitliche Aufeinanderfolge verschiedener Kulturpflanzen auf einem Feld, zu achten. [[laf 57]]
 
@@ -78,10 +91,12 @@ Fruchtfliegen sind geschickte Obsteinbrecher. Der Geruch süßer Früchte zieht 
 ### Regional und saisonal [[laf 73]]
 Erdbeeren sind für viele ein typisches Symbol für den Sommer. Doch auch alle anderen Gemüse- und Obstarten haben jahreszeitlich bedingte Erntezeiten und sind in bestimmten Monaten besonders reichlich verfügbar. Darauf zu achten bringt Vorteile: Wer nach dem Saisonkalender kauft, bekommt Frisches und in der Regel regional Gewachsenes. Kurze Transportwege und kurze Lagerzeiten schonen Umwelt und Klima. Dazu kommt: Der Kauf von regionalem Gemüse und Obst hilft heimischen Betrieben. Mehr: [Saison, Region und Klima](#/thema/sachunterricht/saison-region).
 
-> Sachsen-Anhalt hat mit der Magdeburger Börde besonders fruchtbare Böden für Weizen und Zuckerrüben.
+> Die Magdeburger Börde in Sachsen-Anhalt ist für ihre fruchtbaren Böden bekannt. [[lsawill 16]]
 
 ### Hülsenfrüchte [[mhf 2, 6, 9]]
 Zu den **Hülsenfrüchten** gehören zum Beispiel Bohnen, Gartenbohnen, Sojabohnen, Kichererbsen, Linsen, Schälerbsen und Erdnüsse. In vielen Ländern sind sie Grundnahrungsmittel: Sie sättigen, liefern viel Eiweiß und haben positive Effekte auf die Gesundheit. Die Deutsche Gesellschaft für Ernährung (DGE) empfiehlt mindestens **eine Portion pro Woche** – gerne mehr. Hülsenfrüchte haben im Schnitt eine deutlich bessere Klimabilanz als tierische Lebensmittel, besonders wenn sie Fleisch ersetzen. Die meisten Menschen in Deutschland essen zu wenig davon, unter anderem wegen geschmacklicher Vorbehalte und fehlendem Wissen über die Zubereitung.
+Pflanzen wie Bohnen und Erbsen kommen ohne Stickstoffdünger aus, weil sie mithilfe von **Knöllchenbakterien** Stickstoff aus der Luft binden können. [[lkb 39]]
+
 - **Getrocknete Hülsenfrüchte immer kochen**, viele vorher einweichen; aus Dose oder Glas sind sie direkt essbar.
 - Im Schulgarten eignen sich **Buschbohnen, dicke Bohnen, Erbsen und Stangenbohnen**. Vorher klären: Wer hilft? Wo ist der beste Standort? Wer gießt in den Sommerferien? Was passiert mit der Ernte?
 - Mehr zum Getreide als Lebensmittel: [Getreide und Brot](#/thema/sachunterricht/getreide-brot).
@@ -454,6 +469,10 @@ Hülsenfrüchte benennen [[mat mhf:2]]; Kurzfilme zum Anbau von Linse („Gibt e
 
 ## Wortschatz
 ### Nutzpflanzen und Getreide
+- die Züchtung: Menschen wählen Pflanzen mit erwünschten Eigenschaften aus und vermehren sie weiter [[lkb 51]]
+- der Keimling: Teil des Getreidekorns neben Mehlkörper und Schale [[mgt 2]]
+- der Mehlkörper: Teil des Getreidekorns neben Keimling und Schale [[mgt 2]]
+- das Vollkorn: Getreide, bei dem alle essbaren Teile des Korns verwendet werden [[mgt 2]]
 - die Nutzpflanze: Pflanze vom Feld, aus der Lebensmittel, Futter oder Rohstoffe für die Industrie entstehen [[laf 16]]
 - das Futtermittel: Pflanze wie Raps oder Mais, die Tieren als Nahrung dient [[laf 21]]
 - das Getreide: Süßgräser, die Stärke in ihren Samen, den Körnern, speichern, z. B. Weizen, Roggen, Gerste, Hafer, Reis, Mais [[spstae 1]]

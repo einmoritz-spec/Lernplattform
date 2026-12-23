@@ -5,7 +5,7 @@ klassen: 1, 2, 3, 4
 kurz: Werkraumordnung, Arbeitsplatz einrichten, Werkzeuge sicher tragen und benutzen, aufräumen.
 lehrplan: th26-we-g3, th26-we-3, th26-we-6, th26-we-9, th26-we-12, th26-we-15, th10-we-g1, th10-we-g3, pr-te-dah3, pr-te-tb2, pr-ls-te12
 bild: werken/werkraum.svg
-buch: swk 20, 23, 28, 30–31, 35–36, 40–43 | oot 6, 17, 19, 21, 23, 33, 47–50 | risu 1, 11, 14, 30, 46 | kmbwte 1, 2, 3 | dguvbo 1 | ukbdok 1
+buch: swk 20, 23, 28, 30–31, 35–36, 40–43 | oot 6, 17, 19, 21, 23, 33, 47–50 | risu 1, 11, 14, 30, 46 | kmbwte 1, 2, 3 | dguvbo 1 | ukbdok 1 | sgbsieben 1 | dguvholz 1 | dguvwr 1
 laender: th
 schlagworte: Werkraum, Werkraumordnung, Sicherheit, Arbeitsschutz, Unfall, Schutzbrille, Haare, Schmuck, Arbeitsplatz, Aufräumen, Erste Hilfe, Werkzeugwand, Einweisung
 ---
@@ -16,6 +16,9 @@ Das Erkennen von Verantwortung für die eigene Gesundheit und Sicherheit ist ein
 Es sei darauf hingewiesen, dass die vorgegebenen Sicherheitsbestimmungen der Deutschen Gesetzlichen Unfallversicherung sowie der Kultusministerkonferenz auch bei der Umsetzung der dargestellten Beispiele in der Handreichung einzuhalten sind.
 
 Die Handreichung (2013) verweist auf die KMK-Richtlinien zur Sicherheit im Unterricht in der Fassung von 2003. Aktuell ist die **Richtlinie zur Sicherheit im Unterricht (RiSU)** in der Fassung vom 21.09.2023 [[risu 1]]; zu einzelnen ihrer Vorgaben sind unterschiedliche Positionierungen in den Ländern nicht auszuschließen, Ergänzungen der Länder dürfen die Empfehlungen aber nicht konterkarieren. [[risu 11]] Bis einschließlich Jahrgangsstufe 4 dürfen Schülerinnen und Schüler nur Tätigkeiten mit geringer Gefährdung verrichten. [[risu 30]]
+
+### Gefährdung und Schutz
+Eine **Gefährdungsbeurteilung** ist die „systematische Ermittlung und Bewertung relevanter Gefährdungen“, um Maßnahmen für Sicherheit und Gesundheit festzulegen. [[risu 12]] Für die Maßnahmen gilt das **STOP-Prinzip**, zugleich ihre Rangfolge: erst **Substitution** (Gefahr ersetzen), dann **technische**, dann **organisatorische** und zuletzt **personenbezogene** Maßnahmen wie Schutzausrüstung. [[risu 13]] Schülerinnen und Schüler sind während des Schulbesuchs gesetzlich unfallversichert. [[sgbsieben 1]]
 
 ### Die Werkraumordnung [[swk 36]]
 Die Werkraumordnung der Handreichung stammt vom Plakat „Die Werkraumordnung“ der Deutschen Gesetzlichen Unfallversicherung (DGUV).
@@ -83,6 +86,8 @@ WICHTIG: Erziehungsberechtigte über die Werkraumordnung informieren.
 ### Weitere Regeln
 Lange Haare, Kordeln und lockerer Schmuck dürfen sich nicht in Maschinen verfangen: **Schmuck und Schals ablegen**, Kordeln sichern, **Haare zusammenbinden** oder mit Haarnetz sichern. Holzstaub wird aufgesaugt, nur Späne und grobe Stücke werden gekehrt. [[kmbwte 2, 3]] Staubablagerungen dürfen nicht abgeblasen oder aufgekehrt werden. [[risu 46]]
 
+**Holzstaub** ist mehr als Schmutz: Er kann Brände und Explosionen verursachen und Allergien auslösen, die Feinstäube einiger Hölzer sind als krebserzeugend eingestuft. Deshalb wird möglichst exakt gesägt und geraspelt, damit wenig geschliffen werden muss; Staub wird nicht weggeblasen und Schleifpapier nicht ausgeklopft, und Fegen mit dem Besen ist verboten. [[dguvholz 1]]
+
 An der Bohrmaschine gilt: **Schutzbrille** tragen, anliegende Kleidung tragen und lange Haare zusammenbinden, **keine Handschuhe** und keine Accessoires tragen, einen Bohrfutterschutz nutzen; Bohrspäne nur bei **stillstehender Bohrspindel mit einem Staubsauger** entfernen. [[dguvbo 1]]
 
 ### Der Werkraum als Lernort
@@ -90,10 +95,9 @@ Die Geräte zur Brandbekämpfung und Ersten Hilfe (funktionstüchtiger Feuerlös
 
 ### Sicher mit Werkzeugen umgehen
 - Spitze und scharfe Werkzeuge **mit der Spitze nach unten** tragen und **mit dem Griff voran** übergeben. [[kmbwte 3]]
-- Scheren geschlossen und mit dem Griff voran weitergeben.
-- **Werkstück einspannen** (Schraubstock, Schraubzwinge, Sägelade), damit die Hände frei und aus der Schnittrichtung sind.
-- Immer **vom Körper weg** schneiden, feilen und raspeln; die haltende Hand liegt hinter dem Werkzeug.
-- Werkzeuge nach Gebrauch zurück an ihren Platz, scharfe Werkzeuge nie im Werkstück stecken lassen.
+- Material und Werkstücke zur Bearbeitung **sorgfältig einspannen**. [[dguvwr 1]] Beim Bohren wird das Werkstück gegen Mitdrehen gesichert, zum Beispiel im Maschinenschraubstock. [[dguvbo 1]]
+- Vor Arbeitsbeginn den Zustand der Werkzeuge prüfen und Schäden sofort der Lehrkraft melden. [[dguvwr 1]]
+- Werkzeuge nach Gebrauch gereinigt an ihren Platz zurücklegen. [[oot 33]]
 
 ### Wenn doch etwas passiert
 Bei kleineren Unfällen reicht es aus, Grund, Hergang und Art der Verletzungen in einem **Verbandbuch** oder Verbandblock festzuhalten; diese Dokumentation kann später ein wichtiger Hinweis auf den Unfallzusammenhang sein. [[ukbdok 1]]

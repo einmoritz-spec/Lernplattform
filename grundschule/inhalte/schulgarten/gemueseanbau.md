@@ -6,7 +6,7 @@ kurz: Beete anlegen, Mischkultur und Fruchtfolge planen, Gemüse pflegen und ric
 lehrplan: th26-sg-4, th10-sg-2, pr-nawi-tb4, pr-nawi-tb5, pr-ges
 bild: schulgarten/gemuesebeet.svg
 laender: th
-buch: lkb 37–47, 67–68 | mat 1.12, 1.14, 1.15, 4.23 | gaf 14–19 | splsk 1
+buch: lkb 37–47, 67–68 | mat 1.12, 1.14, 1.15, 4.23 | gaf 14–19 | splsk 1 | dguvpfl 35, 8
 schlagworte: Gemüse, Beet, Beetplan, Radieschen, Möhre, Salat, Kohlrabi, Bohne, Erbse, Kartoffel, Tomate, Kürbis, Zucchini, gießen, hacken, jäten, mulchen, Mischkultur, Fruchtfolge, Starkzehrer, Mittelzehrer, Schwachzehrer, ausgeizen, Schnecken, Pflegeplan, Tropfbewässerung, Regenwasser
 ---
 ## Sachinfo
@@ -33,7 +33,7 @@ Der Boden wird schon vor der Bepflanzung gelockert (Gabelspaten, Sauzahn; die Ha
 - **Arbeitsweise:** von hinten nach vorne und vom Weg aus, damit die gelockerte Erde nicht gleich wieder festgetreten wird.
 
 ### Stark-, Mittel- und Schwachzehrer [[lkb 39]]
-Nutzpflanzen werden nach ihrem Mineralstoffbedarf eingeteilt. Die Einteilung ist grob, die Übergänge fließen, und je nach Quelle weicht sie ab. Während der Wachstumszeit gibt es je nach Bedarf weitere Düngergaben (**Kopfdüngung**).
+Nutzpflanzen werden nach ihrem Mineralstoffbedarf eingeteilt. Die Einteilung ist grob, die Übergänge fließen, und je nach Quelle weicht sie ab. Während der Wachstumszeit gibt es je nach Bedarf weitere Düngergaben (**Kopfdüngung**). Gedüngt wird, weil mit der Ernte Mineralstoffe vom Beet getragen werden; der Kompost gibt sie nur teilweise zurück. [[lkb 59]] Am wichtigsten sind Verbindungen von Stickstoff, Phosphor und Kalium. [[lkb 61]]
 
 | Starkzehrer | Mittelzehrer | Schwachzehrer |
 |---|---|---|
@@ -188,6 +188,16 @@ Bei der Ernte ist es sinnvoll, zwischen **Wurzel-, Spross-, Blatt- und Fruchtgem
 - **Wurzel- und Sprossgemüse:** Rettich, Radieschen, Sellerie oder Karotten; die Grabegabel hilft beim Lockern, danach lässt es sich leicht aus der Erde ziehen.
 - **Blattgemüse:** Kopfsalat, Feldsalat, Spinat, Rucola oder Kresse werden über der Erde abgeschnitten; ähnlich werden Weißkohl, Rotkohl und Kohlrabi geerntet.
 - **Fruchtgemüse:** Zucchini, Zuckermais, Paprika, Aubergine, Tomaten, Zuckererbsen, Bohnen und Gurken; weil die Früchte nacheinander reif werden, wird mehrfach geerntet.
+
+### Lagern und Haltbarmachen
+Kürbisse, Karotten, Sellerie und Rote Bete werden vor dem ersten Frost geerntet. Feldsalat, Pastinaken, Lauch und Rosenkohl sind **winterhart** und können im Beet bleiben. [[lkb 49]] Wurzelgemüse übersteht den Winter in feuchtem Sand an einem kühlen, frostfreien Ort. Eingelagert wird nur unverletztes Gemüse, und Faulendes wird sofort aussortiert, damit es nichts ansteckt. [[lkb 49–50]]
+
+### Was man nicht roh oder grün essen darf
+- **Bohnen:** Rohe Samen und Hülsen enthalten den Giftstoff **Phasin**, der Übelkeit, Erbrechen und Krämpfe auslösen kann. Er ist ein Eiweiß und wird durch Kochen zerstört, durch Trocknen aber nicht. [[dguvpfl 35]]
+- **Grüne Tomaten und Kartoffeln:** Unreife, grüne Tomaten enthalten wie die Kartoffelpflanze das Nervengift **Solanin**, das in der Tomate erst mit der Reife abgebaut wird. [[dguvpfl 8]] Kartoffeln werden dunkel gelagert, weil sie sonst grün und giftig werden. [[lkb 50]]
+
+### Vom Wildkraut zur Sorte
+Viele Gemüse sind durch **Züchtung** aus Wildpflanzen entstanden. Alle Kohlsorten wie Kohlrabi, Brokkoli und Rosenkohl gehen auf den **Wildkohl** (Klippenkohl) der Atlantikküste zurück. Vermutlich wählten schon die ersten sesshaften Bauern Pflanzen mit erwünschten Eigenschaften aus und säten nur deren Samen wieder aus; durch mehrfache **Auslese** entstanden so neue Formen. Bereits die Römer kannten verschiedene Kohlsorten. [[lkb 51]]
 
 ### Beet ist nicht gleich Beet
 Wo ziehe ich mein Gemüse vor und wie sorge ich trotz mäßigen Bodens für eine üppige Ernte? Alles eine Frage des richtigen Beets. [[gaf 18]]

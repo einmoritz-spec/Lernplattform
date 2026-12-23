@@ -6,18 +6,23 @@ kurz: Totholz, Teich, Hecke, Trockenmauer und Kalkschotterbeet: Lebensräume anl
 lehrplan: th26-sg-8, th10-sg-4, pr-nawi-tb5
 bild: schulgarten/lebensraeume.svg
 laender: th
-buch: lkb 78–90 | mat 3.5, 3.6 | gaf 70–71 | bfn731 26, 547
+buch: lkb 78–90 | mat 3.5, 3.6 | gaf 70–71 | bfn731 26, 547 | ubabtp 1 | bfngru 4 | dguvau 35
 schlagworte: Biotop, Lebensraum, Totholz, Holzbiene, Gartenteich, Schulteich, Folienteich, Flachwasserzone, Sumpfzone, Teichtiere, Teichpflanzen, Libelle, Exuvie, Hecke, Wildobst, Trockenmauer, Zimbelkraut, Eidechse, Kalkschotterbeet, Blumenwiese, Extremstandort
 ---
 ## Sachinfo
 ### Biotope im Schulgarten [[lkb 78]]
 Neben dem klassischen Arbeitsgarten werden **sekundäre, vom Menschen gestaltete Lebensräume** geschaffen. Sie bieten Platz für Pflanzengemeinschaften und Tiere. Traditionell heißen sie **„Biotope“**, ökologisch gesehen sind es **kleine Ökosysteme**, die den Kindern **authentische Naturerfahrungen** ermöglichen. Im Vordergrund stehen Anlage, Erhalt und Erkundung der Lebensbedingungen.
+Fachlich ist ein **Biotop** ein einheitlicher, gegen die Umgebung abgegrenzter Lebensraum, in dem bestimmte Gemeinschaften von Tier- und Pflanzenarten leben. [[ubabtp 1]] Biotop mit seinen unbelebten (**abiotischen**) Bedingungen und die Lebensgemeinschaft (**Biozönose**) bilden zusammen ein **Ökosystem**, in dem sich die Faktoren wechselseitig beeinflussen: Pflanzen bauen als **Produzenten** Biomasse auf, **Konsumenten** fressen sie oder einander, **Destruenten** bauen abgestorbenes Material wieder zu Mineralstoffen ab. [[lkb 133]]
 - Beispiele: Landschaftshecken und Gehölzgruppen, **Feuchtbiotope** (Teiche, Bachläufe), **Trockenmauern** und Kies- oder Sandstandorte als **Trockenbiotope**, Streuobstwiesen, artenreiche Heuwiesen und Ruderal- oder Sukzessionsflächen als Beobachtungs- und Experimentierräume.
 - Biotope werden meist am **Rand des Schulgeländes** angelegt, wo weniger Betrieb herrscht. Sie brauchen **verantwortliche Pflege** und Respekt vor den Lebewesen.
 - Anlage, Pflege und Nutzung sind ein **langfristiger Prozess**, denn meist herrschen nicht von vornherein die passenden Standortbedingungen (Beispiel: artenreiche Wiese). Man braucht Fachwissen, Geduld, Ausdauer und eine pflegerische Grundhaltung.
 
+### Sukzession und Pflege [[lkb 133]]
+Ein Garten bleibt nicht, wie er angelegt wurde. Ohne regelmäßige Eingriffe entwickelt sich die Vegetation weiter (**Sukzession**), in Mitteleuropa bis zum Wald als Endstadium (**Klimax**). Pflege heißt deshalb, bestimmte Pflanzen und Tiere zu fördern oder zurückzudrängen und Boden, Wasserhaushalt und Struktur gezielt zu beeinflussen, damit der gewünschte Lebensraum erhalten bleibt.
+
 ### Vom Rasen zur Blumenwiese [[lkb 78]]
 Es genügt nicht, das häufige Mähen einzustellen: Im Boden sind noch so viele Mineralstoffe, dass zunächst **Löwenzahn und Gräser** dominieren. Artenreiche Wiesen entwickeln sich nur auf **nährstoffarmen Böden**.
+Das zeigt sich im Grünland: Wenig gedüngtes und selten geschnittenes **Extensivgrünland** ist meist artenreicher, häufiges Mähen und hohe Düngergaben führen zu artenarmen Beständen. [[bfngru 4]]
 - Der Boden muss **abgemagert** werden: durch konsequente **Mahd zweimal im Jahr**, bei der das **Heu entfernt** wird. Es kann mehr als 10 Jahre dauern, bis die Artenvielfalt merklich steigt.
 - Oder man entfernt den mineralstoffreichen Oberboden, bringt eventuell „mageres“ Substrat aus und sät eine **standortgerechte Wildwiesenmischung** aus.
 - Viele Handelsmischungen setzen auf ein buntes erstes Jahr mit **einjährigen Erstbesiedlern** wie Klatschmohn, die später wieder verschwinden. Besser ist ausgewähltes Saatgut von Wildpflanzengärtnereien; für die regionale Artenvielfalt eignet sich auch **Heudrusch** (zusammengekehrtes Saatgut leer gewordener Heulager) von ansässigen Bauernhöfen.
@@ -36,6 +41,7 @@ Ein naturnah angelegter Teich ist ein beliebter Platz zum Verweilen. Wasser wirk
 
 ### Planung und Bau des Teichs
 - **Lage:** am Rand des Schulgeländes, abseits von Verkehrswegen und Spielbereichen. Zum Weg hin kommt ein **Geländer oder eine Absperrung**, dazu eine **Flachwasserzone**, die mindestens einen Meter ins Gewässer reicht. Für Amphibien sollte der Teich so liegen, dass sie ohne Straße zu- und abwandern können. [[lkb 80]]
+- **Wassertiefe und Ertrinkungsschutz:** Die gesetzliche Unfallversicherung empfiehlt für Schule und Hort höchstens **40 cm** Wassertiefe. Größere Tiefen bis 1,20 m verlangen besondere Schutzmaßnahmen, etwa eine mindestens 1 m breite, höchstens 40 cm tiefe Flachwasserzone mit anschließendem stabilem Teichgitter oder Zäune und Geländer an Ufern ohne Flachwasser. [[dguvau 35]] Ein Teich mit den ökologisch günstigen 70 bis 100 cm Tiefe braucht also diese Sicherungen.
 - **Sonne:** mindestens den halben Tag. Sonst kümmern die Pflanzen und blühen nicht. **Bäume und Großsträucher** in direkter Nachbarschaft sind kritisch: Schatten, Wurzeln, Laub. Wird das tote Laub abgebaut, entsteht **Sauerstoffmangel** am Grund, im schlimmsten Fall **kippt** das Gewässer um. [[lkb 80]]
 - **Größe und Tiefe:** mindestens **30 m²** (ca. 6 × 5 m), damit sich die Zonen von der Flachwasserzone bis zur Tiefenzone anlegen lassen. Größere Teiche sind leichter zu pflegen und verlanden nicht gleich. Die **Mindesttiefe ist 70 cm**, damit auch in harten Wintern unter dem Eis ein Rückzugsraum bleibt. **Tiefer als 100 cm** sollte ein Schulteich aus Sicherheitsgründen nicht sein. [[lkb 80]]
 - **Aushub:** Die Böschung ist höchstens **30° steil**, damit das Substrat nicht abrutscht. Der Teichrand liegt überall gleich hoch, das prüft man zum Beispiel mit einer Schlauchwaage. Mit dem Aushub lässt sich an anderer Stelle ein Hügel formen. [[lkb 81]]

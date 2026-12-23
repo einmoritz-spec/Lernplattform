@@ -6,16 +6,23 @@ kurz: Biologischer Pflanzenschutz, Nützlinge fördern, Wildbienen, Insekten erf
 lehrplan: th26-sg-8, th10-sg-4, pr-nawi-tb5
 bild: schulgarten/nuetzlinge.svg
 laender: th
-buch: lkb 64–67, 120–127 | mat 3.1, 3.2, 3.3, 3.4, 3.7, 3.8, 3.9, 3.10, 3.11, 3.12, 5.5 | gaf 52–61, 66–79 | lflsf 1
+buch: lkb 64–67, 120–127 | mat 3.1, 3.2, 3.3, 3.4, 3.7, 3.8, 3.9, 3.10, 3.11, 3.12, 5.5 | gaf 52–61, 66–79 | lflsf 1 | jkinutz 1 | nabunutz 1 | nabumk 1 | ubaips 1 | ubabiene 1 | nabuins 1 | bfp 17 | nabunist 1
 schlagworte: Nützlinge, Schädlinge, biologischer Pflanzenschutz, Marienkäfer, Blattlaus, Florfliege, Ohrwurm, Spinnen, Wildbienen, Nisthilfe, Insektenhotel, Ameisenlöwe, Kescher, Barberfalle, Neozoen, Honigbiene, Artenschutz, Strukturvielfalt, Blühstreifen, Biotop, Totholz, Nistkasten, Gleichgewicht
 ---
 ## Sachinfo
+### Was Nützlinge sind und wie sie wirken
+**Nützlinge** sind die natürlichen Feinde vieler Schädlinge an Pflanzen. Sie fressen die Schädlinge, saugen sie aus oder vermehren sich in ihnen. [[jkinutz 1]]
+- **Räuber** fressen ihre Beute oder saugen sie aus. Ein Siebenpunkt-Marienkäfer frisst täglich 100 bis 150 Blattläuse, eine Larve bis zur Verpuppung noch einmal 400 bis 600. Die Larven der **Florfliegen** fressen Blattläuse, auch Spinnmilben, Thripse und Raupen stehen auf dem Speiseplan der Florfliegen. **Laufkäfer** jagen nachts Schneckeneier, Kartoffelkäferlarven, Drahtwürmer, Läuse und Milben. [[nabunutz 1]] Die Angaben zur Fraßleistung schwanken: Die Gartenfibel nennt für den Marienkäfer im Durchschnitt 50 Blattläuse am Tag. [[gaf 77]]
+- **Parasitierende** Nützlinge wie die **Schlupfwespen** entwickeln sich in ihrem Wirt und begrenzen so dessen Bestand. Die Arten sind auf verschiedene Schädlinge spezialisiert, etwa auf Blattläuse, Minierfliegen oder Apfelwickler. Die erwachsenen Tiere leben fast ausschließlich von Nektar und brauchen deshalb ein reiches Blütenangebot, besonders Doldenblütler. [[nabunutz 1]]
+- Nützlinge bleiben nur, wo sie Nahrung finden. Ein gewisser Besatz an Läusen ist normal und für das Überleben der Marienkäfer notwendig. Chemische Gifte schädigen die Nützlinge häufig direkt oder entziehen ihnen die Nahrungsgrundlage. [[nabumk 1]]
+
 ### Warum biologischer Pflanzenschutz? [[lkb 64–65]]
 „Schädlinge“, „Krankheitserreger“ und „Unkräuter“ gehören schon immer zu den Unbilden, mit denen sich Gärtner auseinandersetzen müssen. Früher halfen **Fruchtfolgen, Mischkulturen und Brachejahre**, in denen sich der Boden erholen konnte und Schädlinge „verhungerten“.
 - Mit künstlichen Düngern und **synthetischen Pflanzenschutzmitteln** setzten sich stark verkürzte Fruchtfolgen durch. **Monokulturen** fördern pflanzenfressende (phytophage) Insekten, pilzliche Parasiten und mikrobielle Krankheitserreger, die dann mit Insektiziden, Fungiziden und Bakteriziden, allgemein **Bioziden**, bekämpft werden müssen, damit es nicht zu Massenvermehrung und totalen Ernteausfällen kommt.
 - Biozide oder ihre Abbauprodukte reichern sich in Pflanzen, Boden und **Nahrungskette** an und werden in die Gewässer ausgewaschen.
 - Sie schädigen auch **Nützlinge**, z. B. räuberische Arten und Bestäuber. Fungizide treffen nicht nur krankheitserregende Pilze, sondern auch **Bodenpilze**, die für die Bodenfruchtbarkeit wichtig sind. Die Tätigkeit der **Destruenten** im Boden wird gestört.
 - Dazu kommen mögliche Schäden für den Menschen bei der Anwendung und durch Giftstoffe in der Nahrung. Viele Pestizide haben ein erhebliches Gefahrenpotenzial.
+- Zwischen dem vorbeugenden Spritzen nach Plan und dem völligen Verzicht steht der **integrierte Pflanzenschutz**: Er kombiniert biologische, biotechnische, züchterische sowie anbau- und kulturtechnische Maßnahmen und beschränkt chemische Pflanzenschutzmittel auf das notwendige Maß, um den Befall unter der wirtschaftlichen **Schadschwelle** zu halten. [[ubaips 1]] Der biologische Garten- und Landbau geht weiter und verzichtet auf Biozide und synthetische Dünger. [[lkb 65–67]]
 
 ### Geschlossene Stoffkreisläufe
 Natürliche Ökosysteme haben weitgehend **geschlossene Stoffkreisläufe**. Synthetische Dünger und Pestizide unterbrechen diese Stoffströme, deshalb müssen sie immer wieder angewendet werden. Im biologischen Garten- und Landbau werden die Kreisläufe erhalten, und nur die durch die Ernte entnommenen Mineralstoffe werden durch Düngung ausgeglichen. Man greift steuernd in das Vorkommen von Wildpflanzen und tierischen Nahrungskonkurrenten ein, aber **ohne Biozide und synthetische Dünger**. Der Anteil des Bioanbaus in Deutschland lag 2014 bei ca. 6,3 % der Anbaufläche. In Schulgärten soll nach den Richtlinien des **biologischen Gartenbaus** gearbeitet werden. [[lkb 65–67]]
@@ -57,6 +64,9 @@ Tiere werden oft in **Nützlinge oder Schädlinge** eingeteilt. Das ist **einsei
 ### Der Ameisenlöwe [[lkb 120–121]]
 An regengeschützten, sandigen Stellen sieht man oft **Trichter** im Boden. Bei längerem Beobachten sieht man: Fällt ein Insekt hinein, rutscht der Sand nach und aus der Trichtermitte wird weiterer Sand nach ihm geworfen. Am Trichtergrund wird es von **Zangen** ergriffen und ausgesaugt. Dort sitzt vergraben die Larve der **Ameisenjungfer**, der **Ameisenlöwe**. Nach der Mahlzeit schleudert er die leere Hülle des Opfers nach außen. Solche Beobachtungen sind in vielen Gärten möglich, wenn man die Spuren deuten kann. Besonders lohnend sind auch **bodenbrütende Wildbienen und Wespen**: Nestbau, Eintragen der Beute und die bei kolonielebenden Arten häufigen Parasiten bieten Ansätze für kleine Studien.
 
+### Der Marienkäfer im Jahreslauf [[nabumk 1]]
+In Deutschland leben rund 80 Marienkäferarten. Die gelben Eier werden im Frühjahr an Zweigen oder Blattunterseiten abgelegt, nach etwa einer Woche schlüpfen die Larven. Sie häuten sich mehrmals und verpuppen sich nach einigen Wochen; die frisch geschlüpften Käfer sind zunächst ganz gelb und färben sich beim Aushärten der Flügeldecken aus. Bei Gefahr scheiden sie ein gelbliches, für Ameisen giftiges Sekret aus, mit dem sie die Ameisen abwehren, die ihre Blattläuse verteidigen. Den Winter überstehen die Käfer in **Winterstarre**, oft zu Hunderten in Laubhaufen, Baumstümpfen oder Mauerspalten; Glycerin und Zucker im Körper wirken als Frostschutz.
+
 ### Insekten fangen und untersuchen [[lkb 121]]
 Viele Tiere leben versteckt und sind gut getarnt. Deshalb braucht man im Garten eine **Grundausstattung** an Fanggeräten und Untersuchungshilfen.
 | Wen will man fangen? | Gerät |
@@ -67,10 +77,14 @@ Viele Tiere leben versteckt und sind gut getarnt. Deshalb braucht man im Garten 
 | nachtaktive Insekten | **Lichtfalle** |
 | Insekten mit speziellen Nahrungsansprüchen | **Köder** |
 
+Beim Fangen gilt das Artenschutzrecht: Alle Wildbienenarten sind nach der Bundesartenschutzverordnung **besonders geschützt**. Sie dürfen nicht gefangen, verletzt oder getötet und ihre Nester nicht zerstört werden. [[ubabiene 1]]
+
 ### Neue Tiere im Garten
 Viele Nutz- und Zierpflanzen stammen aus anderen Regionen, deshalb findet man auch neu eingewanderte Tiere. Ein Beispiel ist die **Kirschessigfliege** aus Ostasien. Sie wurde erst im Spätsommer 2011 in Deutschland nachgewiesen und verursachte schon 2014 große Ernteeinbußen. Zu Beginn einer Besiedlung kommt es oft zu einer **Massenentwicklung**, weil Parasiten und Krankheiten noch fehlen. Mit der Klimaerwärmung können immer mehr wärmeliebende Arten aus dem Mittelmeergebiet einwandern. [[lkb 122]]
 - Tiere, die erst durch den Menschen bei uns eingeführt oder eingeschleppt wurden, heißen **Neozoen**. Der Fachbegriff gilt für Arten, die seit 1492 mit Hilfe des Menschen in ein neues Gebiet gelangt sind und dort neue Populationen aufgebaut haben. [[lkb 123]]
 - Häufige Neozoen im Garten: **Asiatischer Marienkäfer**, **Büffelzikade**, **Kartoffelkäfer**. [[lkb 124]]
+
+- Der **Asiatische Marienkäfer** (Harlekin, *Harmonia axyridis*) wurde zur biologischen Schädlingsbekämpfung gezüchtet, gelangte ins Freie und ist mancherorts häufiger als die einheimischen Arten. Er frisst neben Blattläusen auch die Larven anderer Marienkäfer. [[nabumk 1]] Der NABU rät vom Aussetzen gekaufter Nützlinge im Garten ab, weil es oft gebietsfremde Arten sind. [[nabunutz 1]] In großen Gewächshäusern und Spezialkulturen werden gekaufte Nützlinge dagegen seit vielen Jahren eingesetzt. [[jkinutz 1]]
 
 ### Sprachecke: Gartentiere [[lkb 124]]
 Gärten sind eine uralte Landnutzungsform und boten schon immer vielen Tieren Lebensraum. Das zeigt sich in den Namen (lat. *hortus* = Garten): Gartengrasmücke, Gartenrotschwanz, Gartenbaumläufer, Gartenschläfer, Gartenschnirkelschnecke, Gartenhaarmücke, Gartenlaubkäfer, Graue Gartenwanze, Gartenkreuzspinne, Gartenlaufkäfer, Gartenspitzmaus, Garten-Wolfsspinne; auch die wissenschaftlichen Namen enthalten oft *hortus* (z. B. *Cepaea hortensis*, *Carabus hortensis*).
@@ -98,6 +112,8 @@ Schulgärten sind besonders in Städten wichtig für die **biologische Vielfalt*
 - Das **Umfeld** des Gartens muss mitgedacht werden: Ein Amphibiengewässer für wandernde Arten wie Erdkröte oder Grasfrosch auf einem Gelände, das rundum von viel befahrenen Straßen umgeben ist, ergibt wenig Sinn. Grenzt die Schule an Grünflächen, kann ein Teich zur **Biotopvernetzung** beitragen.
 - Nisthilfen für Fledermäuse, Vögel und Insekten helfen nur, wenn das Umfeld Nahrung und Lebensraum bietet – Vogelnistkästen in völlig versiegelter Innenstadt versprechen wenig Erfolg. Ein Schulgelände kann Teil eines Vogelreviers sein oder als Trittstein zwei Biotope verbinden; bei genug Strukturvielfalt wird ein Schulgarten zur Initialzelle für Lebensraum in dicht besiedelten Gebieten.
 
+- Wie dringlich der Schutz ist, zeigt die **Krefelder Studie**: In den untersuchten Schutzgebieten ging die Biomasse der Fluginsekten in 27 Jahren um mehr als 75 Prozent zurück. [[nabuins 1]]
+
 ### Maßnahmen für den Artenschutz [[lkb 126–127]]
 - Strukturvielfalt in allen Bereichen erhöhen
 - Wildbienennisthilfen (dezentral verteilt) und Unterschlupf für Nutzinsekten, Nistkästen für Vögel, Fledermauskästen
@@ -120,10 +136,11 @@ Im halb zersetzten Komposthaufen und im Waldboden mit Herbstlaub leben viele Tie
 
 ### Nisthilfen für Wildbienen bauen [[mat 3.7]]
 Eine Nisthilfe aus **Hartholz** (Klotz ca. 30 × 15 × 10 cm oder Baumscheibe 8–10 cm dick) wird mit **Bohrern von 2 bis 10 mm** angebohrt, damit viele Wildbienenarten einziehen. Die Gänge dürfen das Holz **nicht durchstoßen**. Danach klopft man Späne und Bohrmehl heraus und hängt die Nisthilfe **sonnig und wackelfrei** auf. Dabei tragen alle Schutzbrille und Schutzhandschuhe.
+- Nisthilfen nützen nur Wildbienen, die in Hohlräumen nisten; etwa drei Viertel der Arten nisten im Boden. [[bfp 17]] Günstig sind entrindetes Hartholz, am besten ins **Längsholz** gebohrt, weil so weniger Risse entstehen, mit 3 bis 8 mm weiten, glatten Gängen. Ungeeignet sind Glasröhrchen, in denen die Brut verpilzen kann, und Loch- oder Hohlziegel, die nicht besiedelt werden. Markhaltige Stängel stellt man senkrecht auf, nicht waagerecht gebündelt. [[nabunist 1]]
 - Ein **Wildbienenhaus** vereint Nisthilfen aus verschiedenen Materialien: Bambusstäbe, Riedgras, angebohrte Holzklötze, Tonziegel, Lehm, Löss. Die Teile sitzen fest, der Standort ist geschützt. [[mat 3.8]]
 - In der **Beobachtungskiste** erlauben Glasröhren Einblicke in die Kinderstube der Wildbienen. Die Kiste muss außer zum Beobachten immer geschlossen sein und darf nicht überhitzen. Glas nur mit Hilfe eines Erwachsenen schneiden. [[mat 3.9]]
 - Beobachtungsfragen am Nest: Wie viele Arten? Welche Art bevorzugt welchen Röhrendurchmesser? Wie lange dauert eine Brutröhre? Welches Material wird eingetragen? Gibt es Parasiten am Eingang? Wildbienen am Nest zu beobachten ist ungefährlich, **solange man sie nicht anfasst**. [[mat 3.10]]
-- Größere Wildbienen kann man mit einem **Zeichenrohr** und Farbpunkten markieren (nur im Schatten, kurz gefangen halten, Flügel nicht verschmieren). [[mat 3.11]]
+- Größere Wildbienen kann man mit einem **Zeichenrohr** und Farbpunkten markieren (nur im Schatten, kurz gefangen halten, Flügel nicht verschmieren). [[mat 3.11]] Dafür müsste man die Tiere fangen, was bei den besonders geschützten Wildbienen nicht erlaubt ist. [[ubabiene 1]]
 - Wildbienen lassen sich **dressieren**: Mit Dressurhölzern und Masken in verschiedenen Farben und Formen prüft man, was sie unterscheiden können. [[mat 3.12]]
 
 ### Hilfsmittel: Insektenkescher [[mat 3.4]]

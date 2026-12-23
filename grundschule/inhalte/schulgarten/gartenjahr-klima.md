@@ -6,13 +6,13 @@ kurz: Arbeiten im Jahreslauf, Wetter beobachten, Wasser sparen und Folgen des Kl
 lehrplan: th26-sg-4, th26-sg-8, th10-sg-2, th10-sg-4, pr-geo-tb1, pr-nawi-tb5
 bild: schulgarten/gartenjahr.svg
 laender: th
-buch: lkb 147, 159–162, 183–188 | mat 6.1, 4.7 | gaf 3, 40–43, 48–51 | lanuvns 2 | nabkg 1
+buch: lkb 147, 159–162, 183–188 | mat 6.1, 4.7 | gaf 3, 40–43, 48–51 | lanuvns 2 | nabkg 1 | dwdjz 1 | taenzer14 164 | dwdeis 1 | ubaphen 1 | dguvau 35 | ubathe 1 | dwdsf 1
 schlagworte: Gartenjahr, Jahreszeiten, Frühling, Sommer, Herbst, Winter, Arbeitskalender, Frost, Eisheilige, Wetter, Regenmesser, Gießen, Regenwasser, Wasser sparen, Mulchen, Klimawandel, Trockenheit, Hitze
 ---
 ## Sachinfo
 ### Tag und Jahr: zeitliche Rhythmen [[lkb 160]]
 Als Bewohner der Nordhalbkugel erleben wir den **Sonnenaufgang im Osten**, den Höchststand der Sonne mittags im **Süden** und den Sonnenuntergang im **Westen**. Der **Tageslauf** entsteht durch die **Drehung der Erde um die eigene Achse**: Auf der sonnenzugewandten Seite ist Tag, auf der abgewandten Nacht. Im Garten gibt es Tagesrhythmen, zum Beispiel im Gesang der Vögel (Vogeluhr), bei Blättern (Schlafbewegungen) und Blüten (Blumenuhr) sowie im Pollen- und Nektarangebot und bei den Blütenbesuchern.
-Der **Jahreslauf** entsteht, weil die Erde eine **Kreisbahn um die Sonne** beschreibt und dabei etwa **365-mal** um ihre eigene, **geneigte Achse** rotiert. Mittags steht die Sonne bei uns zur **Sommersonnenwende am 21. Juni** am höchsten und zur **Wintersonnenwende am 21. Dezember** am niedrigsten. Dann steht die Sonne nur sehr flach und wenige Stunden am Himmel. Nach einem vollen Umlauf beginnt ein neues Jahr mit Frühling, Sommer, Herbst und Winter und den wiederkehrenden Tätigkeiten im Garten. Der Schulgarten ist ein sehr guter Ort, um zeitliche Zyklen bewusst wahrzunehmen. [[lkb 159]]
+Der **Jahreslauf** entsteht, weil die Erde eine **Kreisbahn um die Sonne** beschreibt und dabei etwa **365-mal** um ihre eigene, **geneigte Achse** rotiert. Genau genommen ist die Bahn eine **Ellipse**. Die Jahreszeiten entstehen aber nicht durch den wechselnden Abstand zur Sonne, der nur eine untergeordnete Rolle spielt, sondern durch die um **23,5°** geneigte Erdachse: Ein halbes Jahr ist die Nordhalbkugel der Sonne zugewandt, das andere die Südhalbkugel. [[dwdjz 1]] Im Winter treffen die Strahlen flacher auf und erreichen uns täglich etwa 8 Stunden kürzer als im Sommer; deshalb ist es kälter, obwohl die Erde der Sonne dann sogar etwas näher ist. [[taenzer14 164]] Mittags steht die Sonne bei uns zur **Sommersonnenwende am 21. Juni** am höchsten und zur **Wintersonnenwende am 21. Dezember** am niedrigsten. Dann steht die Sonne nur sehr flach und wenige Stunden am Himmel. Nach einem vollen Umlauf beginnt ein neues Jahr mit Frühling, Sommer, Herbst und Winter und den wiederkehrenden Tätigkeiten im Garten. Der Schulgarten ist ein sehr guter Ort, um zeitliche Zyklen bewusst wahrzunehmen. [[lkb 159]]
 
 ### Der Lerngartenkalender: Jahreslauf im Garten [[mat 6.1]]
 Das Material 6.1 hat für jeden Monat Spalten für **Beobachtungen** und **Arbeiten im Garten**, jeweils mit Platz für eigene Eintragungen.
@@ -35,6 +35,7 @@ Das Material 6.1 hat für jeden Monat Spalten für **Beobachtungen** und **Arbei
 - 1. März bis 30. September: **Schutzzeit** für Hecken, Wallhecken, Gebüsche, Röhricht und Schilf
 - 20. März: Frühlingsanfang, 21. Juni: Sommeranfang, 22./23. September: Herbstanfang, 21./22. Dezember: Winteranfang
 - **Eisheilige:** 11. Mai Mamertus, 12. Mai Pankratius, 13. Mai Servatius, 14. Mai Bonifatius, 15. Mai Kalte Sophie. Merksatz: **Pflanze nie vor der Kalten Sophie!** Ab Mitte Mai können alle Pflanzen, die keinen Frost vertragen, gesät oder ausgepflanzt werden.
+- **Was an den Eisheiligen dran ist:** Kalte Nächte im Mai sind möglich, eine statistisch auffällige Häufung genau an diesen Tagen findet sich in den Wetterdaten aber nicht; die Wahrscheinlichkeit für Frost nimmt im Lauf des Mai allmählich ab. Die Namenstage stammen zudem aus dem julianischen Kalender. [[dwdeis 1]] Entscheidend ist deshalb die Wettervorhersage, der Merksatz bleibt eine Faustregel.
 - 4.–20. Juni: **Schafskälte** (Kälteeinbruch Anfang Juni)
 - 24. Juni: Johannistag, 1. Sonntag im Oktober: Erntedankfest, 31. Oktober: Halloween, 1. November: Allerheiligen, 4. Dezember: Barbaratag
 
@@ -71,6 +72,8 @@ Das Jahr lässt sich auch an **Zeigerpflanzen** ablesen; der Lerngartenkalender 
 
 Die Jahresuhr des Deutschen Wetterdienstes ordnet die phänologischen Jahreszeiten im Durchschnitt so ein: Vorfrühling – Haselblüte, Erstfrühling – Forsythienblüte, Vollfrühling – Apfelblüte (frühe Sorten), Frühsommer – Blüte des Schwarzen Holunders, Hochsommer – Blüte der Sommerlinde, Spätsommer – Fruchtreife früher Apfelsorten, Frühherbst – Früchte des Schwarzen Holunders, Vollherbst – Früchte der Stiel-Eiche, Spätherbst – Laubverfärbung der Stiel-Eiche, Winter – Blattfall der Stiel-Eiche. Die phänologischen Jahreszeiten können erheblich von den kalendarischen abweichen; sie treten von Süden nach Norden und vom Flachland ins Gebirge später ein, oft um mehrere Wochen, und schwanken von Jahr zu Jahr. [[lkb 147]]
 
+**Phänologie** ist die Beobachtung, wann Entwicklungsvorgänge wie Austrieb, Blüte, Fruchtreife und Laubfall einsetzen; das hängt vor allem von Temperatur und Wasserversorgung ab. Die Daten zeigen den Klimawandel: Die **Vegetationsperiode** hat in Deutschland seit 1961 im Trend um mehr als 26 Tage zugenommen und erreichte 2024 mit rund 248 Tagen einen Höchstwert. [[ubaphen 1]]
+
 ### Entwicklungszyklen [[lkb 160–161]]
 Der Jahreskreis beruht auf der Kreisbewegung der Erde um die Sonne. Bei Pflanzen und Tieren wird der Kreislauf **modellhaft** verwendet: der **Entwicklungszyklus** (life cycle). Das Konzept hat sich in der Wissenschaft vom Leben bewährt.
 - **Pflanzen:** Man beginnt beim **Samen**. Er keimt, die Keimpflanze wächst heran, die Pflanze bildet Blüten mit männlichen und/oder weiblichen Organen. Durch **Befruchtung** entstehen wieder Samen, eingeschlossen in einer **Frucht**. Nach dem Freisetzen beginnt der Kreislauf von vorn. [[mat 4.7]]
@@ -84,8 +87,8 @@ Wasser **verdunstet** über offenen Wasserflächen und feuchten Böden (**Evapor
 
 ### Wasser sparen im Schulgarten
 Es gibt drei Bereiche, in denen man den Wasserkreislauf positiv beeinflussen kann: [[lkb 161]]
-- **Verdunstung mindern:** Tropfbewässerung statt Sprenger, nur am Morgen und nicht bei praller Sonne gießen, hacken, mulchen. [[lkb 161]]
-- **Regenwasser sammeln** (Sicherheitshinweise beachten): Gartenhütte mit Dachrinne und Tonne, Fallrohr des Schulgebäudes mit einem „Wasserdieb“, Zisterne und Gartenwassersystem. [[lkb 162]]
+- **Verdunstung mindern:** Tropfbewässerung statt Sprenger, nur am Morgen und nicht bei praller Sonne gießen, hacken, mulchen. [[lkb 161]] Hacken wirkt, weil es die Verbindungen und tiefen Spalten eines verkrusteten lehmigen Bodens zu den unteren Schichten unterbricht, aus denen sonst viel Wasser verdunstet; zugleich kommt Luft an die Wurzeln („Einmal Hacken ist so wichtig wie dreimal Gießen“). [[lkb 45]]
+- **Regenwasser sammeln** (Sicherheitshinweise beachten): Gartenhütte mit Dachrinne und Tonne, Fallrohr des Schulgebäudes mit einem „Wasserdieb“, Zisterne und Gartenwassersystem. [[lkb 162]] Regentonnen erhalten einen Deckel, den Kinder nicht entfernen können, und stehen sicher; entnommen wird über Hahn oder Schlauch. [[dguvau 35]]
 - **Versiegelung vermeiden:** Wege mit wassergebundenem Belag, Versickerungsflächen schaffen, Dachflächen begrünen. [[lkb 162]]
 
 ### Stoffkreisläufe im Garten [[lkb 162]]
@@ -96,6 +99,8 @@ Wetter und Klima wirken sich unmittelbar auf die abiotischen Faktoren (Licht, Wa
 
 ### Klimawandel im Garten
 Auch im Garten zeigt sich der Klimawandel: Sommer sind heiß und trocken oder sehr nass, Winter mild, dazu kommen Stürme. Es helfen Humus und Kompost, die Wasser im Boden speichern, Mulch und Gründüngung, gesammeltes und versickerndes Regenwasser, standortangepasste Pflanzen, Mischkultur und Schatten durch Bäume und Sträucher. [[nabkg 1]]
+
+Ursache des Klimawandels ist der zusätzliche, vom Menschen verursachte **Treibhauseffekt**: Treibhausgase wie Kohlenstoffdioxid lassen Sonnenstrahlung weitgehend durch, halten aber einen Teil der Wärmestrahlung zurück; seit der Industrialisierung steigt ihre Konzentration. [[ubathe 1]] Mildere Frühjahre bedeuten nicht weniger Frostschäden. Weil Pflanzen früher austreiben und blühen, hat das **Spätfrostrisiko** vielerorts zugenommen: Die Apfelblüte begann 1991 bis 2020 im Deutschlandmittel am 26. April, 12 Tage früher als 1961 bis 1990. [[dwdsf 1]]
 
 ### Was mache ich im Winter?
 - **Gemüsebeet planen:** Die ruhige Jahreszeit kann gut dazu genutzt werden, sich zu überlegen, welches Beet im kommenden Jahr mit welcher Gemüsesorte bepflanzt wird. [[gaf 40]]

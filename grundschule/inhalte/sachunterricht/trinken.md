@@ -5,7 +5,7 @@ klassen: 1, 2, 3, 4
 kurz: Warum Trinken wichtig ist, Leitungs- und Mineralwasser, Zucker in Getränken, Schorle und Verpackungen.
 lehrplan: lsa-s12-koerper, lsa-s34-mensch, he-s-natur, th15-s-2, pr-ges, pr-ls-ges
 bild: sachunterricht/trinken.svg
-buch: cdl 1–2 | mwt 2–7 | sas 10–11 | lef 36–40 | mfj 8, 35
+buch: cdl 1–2 | mwt 2–7 | sas 10–11 | lef 36–40 | mfj 8, 35 | iqblut 1 | iqnier 1 | iqharn 1 | iqdarm 1 | dgeempf 1 | ubatw 8, 10-11, 20, 21, 45 | ubahahn 1
 schlagworte: Trinken, Wasser, Leitungswasser, Trinkwasser, Mineralwasser, Kohlensäure, Durst, Durstlöscher, Schorle, Saftschorle, Limonade, Zucker, Zuckerwürfel, Süß-Sauer-Trick, Einweg, Mehrweg, Trinkflasche, Wasserwerk, Grundwasser
 ---
 ## Sachinfo
@@ -17,6 +17,9 @@ Getränke sollen den Durst löschen und den Körper mit **Wasser** versorgen –
 - **Limonaden, Fruchtsaftgetränke und andere zuckergesüßte Getränke** sind keine Durstlöscher. In der Ernährungspyramide zählen sie zu den Süßigkeiten in der Spitze. Auch Getränke „mit weniger Zucker“ sind oft noch zu süß.
 - Zu **jeder Mahlzeit** gehört ein energiefreies Getränk – beim Klassenfrühstück, beim Mittagessen und zwischendurch.
 - In der Ernährungspyramide gibt es **sechs Getränkebausteine** am Tag. [[sas 10]]
+
+### Wasser im Körper
+Das Blutplasma, die Flüssigkeit des Blutes, besteht zu über 90 % aus Wasser. [[iqblut 1]] Die **Nieren** regeln den Flüssigkeitshaushalt: Sie halten Wasser zurück oder scheiden vermehrt Wasser mit dem Urin aus. Halten sie Wasser zurück, nehmen Blutmenge und Blutdruck zu, scheiden sie mehr aus, sinken beide. [[iqnier 1]] Am Tag filtern sie etwa 1700 Liter Blut; dabei entstehen rund 170 Liter Primärharn, eine Vorstufe des Urins. Etwa 99 % der Flüssigkeit holen die Nierenzellen wieder zurück. [[iqharn 1]] Auch bei der Verdauung wird Wasser zurückgewonnen: Dünn- und Dickdarm entziehen dem Nahrungsbrei Flüssigkeit. [[iqdarm 1]] Gesunden Erwachsenen empfiehlt die DGE rund 1,5 Liter Getränke am Tag (Stand 2024). [[dgeempf 1]]
 
 ### Zucker in Getränken
 Limonaden, Eistees, Fruchtsäfte und Energydrinks enthalten sehr viel Zucker. Der Konsum zuckerhaltiger Getränke im Kindes- und Jugendalter gilt als wesentlicher Risikofaktor für Übergewicht, Diabetes, Herzerkrankungen und Karies. Daher ist es wichtig, Kindern leckere Alternativen aufzuzeigen. [[mwt 2]] Viel Zucker gewöhnt Kinder außerdem an den süßen Geschmack, sodass sie immer Süßeres wünschen; wer weniger Zucker isst, nimmt Süße mit der Zeit wieder stärker wahr. [[cdl 1]]
@@ -32,6 +35,10 @@ Limonaden, Eistees, Fruchtsäfte und Energydrinks enthalten sehr viel Zucker. De
 
 ![Woher kommt unser Trinkwasser? (Grafik: Arnout van Son, BLE, CC BY-NC-SA 4.0){ganz}](sachunterricht/trinken/trinkwasser.webp)
 ![Woher kommt unser Mineralwasser? (Grafik: Arnout van Son, BLE, CC BY-NC-SA 4.0){ganz}](sachunterricht/trinken/mineralwasser.webp)
+
+In Deutschland stammen 70 % des Trinkwassers aus Grund- und Quellwasser, die übrigen 30 % vor allem aus Talsperren, Flusswasser und Uferfiltrat. [[ubatw 8]] Mehrere Hürden schützen es (**Multibarrierenprinzip**): Schutzvorschriften in Trinkwasserschutzgebieten, die Aufbereitung im Wasserwerk, ein gepflegtes Leitungsnetz und eine fachgerechte Installation im Haus. [[ubatw 10-11]]
+
+Die **Trinkwasserverordnung** verlangt, dass Trinkwasser rein und genusstauglich ist und keine Krankheitserreger oder Stoffe in gesundheitsschädlichen Konzentrationen enthält. Bis zum Wasserzähler ist der Wasserversorger verantwortlich, danach der Eigentümer des Gebäudes. [[ubatw 20]] Die Gesundheitsämter überwachen die Wasserversorger. [[ubatw 21]] Wasser, das vier Stunden oder länger in der Leitung gestanden hat, sollte man ablaufen lassen, bis es kühler ist, weil sich Stoffe aus den Leitungen darin angereichert haben können. [[ubatw 45]] Bleileitungen mussten bis zum 12. Januar 2026 entfernt oder stillgelegt werden. [[ubahahn 1]]
 
 ### Wasser und Saft in der Leckerfibel [[lef 36, 38, 40]]
 Wasser ist der Ursprung allen Lebens. Da der Körper zu einem Großteil aus Flüssigkeit besteht, ist sie in Form von Wasser oder ungesüßten Getränken für uns überlebenswichtig. Ohne sie trocknen wir aus. Deshalb können wir nur drei Tage lang überleben, ohne zu trinken. Ohne Essen halten wir es dagegen bis zu drei Wochen und länger aus. Wenn wir zu wenig trinken, schlägt unser Körper schnell Alarm: Wir bekommen Kopfweh und können uns schlecht konzentrieren. Fit bleiben Kinder zwischen vier und zwölf Jahren mit etwa einem Liter Flüssigkeit über Getränke am Tag. Wasser löscht aber nicht nur Durst. Es enthält auch Mineralstoffe wie Kalzium und Magnesium. Sie sind gut für die Knochen und Muskeln. [[lef 37]]
@@ -122,6 +129,7 @@ Die Leckerfibel nennt hierzu keine Hygiene- oder Allergiehinweise. Für die Prax
 
 ## Wortschatz
 ### Trinken und Durstlöscher
+- die Niere: Organ, das regelt, wie viel Wasser der Körper behält oder mit dem Urin ausscheidet [[iqnier 1]]
 - der Durstlöscher: Getränk, das den Durst löscht und den Körper mit Wasser versorgt – nicht mit Nährstoffen und Energie; ideal sind Trinkwasser, Mineralwasser und ungesüßte Tees [[cdl 1]]
 - das Trinkwasser: ideales Getränk; Leitungswasser ist fast überall in bester Qualität verfügbar, preiswert und klimafreundlich [[cdl 1]]
 - das Leitungswasser: Trinkwasser aus der Leitung; spart Transport und Verpackung [[cdl 1]]

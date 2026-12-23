@@ -6,7 +6,7 @@ kurz: Was ein Samen zum Keimen braucht, wie man richtig sät und Pflanzen vorzie
 lehrplan: th26-sg-4, th10-sg-2, pr-nawi-tb4, pr-nawi-tb5, pr-nawi-dah2
 bild: schulgarten/keimung.svg
 laender: th
-buch: lkb 32–36 | mat 1.10–1.11, 5.1–5.3 | gaf 18, 41, 43
+buch: lkb 32–36 | mat 1.10–1.11, 5.1–5.3 | gaf 18, 41, 43 | spsruhe 1 | dwdlex 1
 schlagworte: Samen, Saatgut, Keimung, Keimling, Keimblätter, Aussaat, Saattiefe, Reihensaat, Breitsaat, Vorziehen, Pikieren, Lichtkeimer, Dunkelkeimer, Kresse, Bohne
 ---
 ## Sachinfo
@@ -14,7 +14,11 @@ schlagworte: Samen, Saatgut, Keimung, Keimling, Keimblätter, Aussaat, Saattiefe
 Viele Sommerblumen und Gemüsearten sind **einjährig**: Sie durchlaufen in einer Gartensaison den ganzen Weg vom Samen über Blüte und Frucht zum reifen Samen und werden jedes Jahr neu ausgesät. Den Aussaatzeitpunkt wählt man nach dem gewünschten Blüh- oder Erntezeitpunkt; die Kulturdauer steht auf der **Samentüte**. Meist beginnt man im Februar und März, damit vor den Sommerferien geerntet werden kann.
 
 ### Keimung [[lkb 32–33]]
-Der trockene Samen enthält den pflanzlichen Embryo im Zustand ruhenden Lebens. Für die meisten Pflanzen braucht er zum Keimen **Wasser**, eine bestimmte **Temperatur** und **Luftsauerstoff**. Es gibt **Wärme- und Kältekeimer** sowie **Licht- und Dunkelkeimer**; Angaben dazu stehen auf den Samentüten oder lassen sich mit den Stichworten „Aussaat“ oder „Keimbedingungen“ und dem Pflanzennamen im Internet finden. Lichtkeimer wie Basilikum, Sellerie oder Männertreu bleiben unbedeckt, alle anderen werden etwa fingerdick mit Erde bedeckt, größere Samen noch etwas tiefer. Aus dem Nährstoffvorrat im Samen bilden sich zuerst die Grundorgane: **Wurzel**, dann **Sprossachse**, dann **Blätter**. Erst danach ernährt sich die Pflanze selbst durch Fotosynthese (**Autotrophie**). Samen haben ein „Verfallsdatum“, das selten mit dem Aufdruck auf der Tüte übereinstimmt.
+Der trockene Samen enthält den pflanzlichen Embryo im Zustand ruhenden Lebens. Für die meisten Pflanzen braucht er zum Keimen **Wasser**, eine bestimmte **Temperatur** und **Luftsauerstoff**. Es gibt **Wärme- und Kältekeimer** sowie **Licht- und Dunkelkeimer**; Angaben dazu stehen auf den Samentüten oder lassen sich mit den Stichworten „Aussaat“ oder „Keimbedingungen“ und dem Pflanzennamen im Internet finden. Lichtkeimer wie Basilikum, Sellerie oder Männertreu bleiben unbedeckt, alle anderen werden etwa fingerdick mit Erde bedeckt, größere Samen noch etwas tiefer. Aus dem Nährstoffvorrat im Samen bilden sich zuerst die Grundorgane: **Wurzel**, dann **Sprossachse**, dann **Blätter**. Erst danach ernährt sich die Pflanze selbst durch Fotosynthese (**Autotrophie**). Samen haben ein „Verfallsdatum“, das selten mit dem Aufdruck auf der Tüte übereinstimmt. Die **Keimschutzpackung**, in der Saatgut verkauft wird, verhindert den Gasaustausch, sodass die Samen in der Regel länger keimfähig bleiben. [[lkb 53]]
+
+Äußerlich beginnt die Keimung so: Der Samen nimmt Wasser auf, die **Keimwurzel** durchbricht die Samenschale, und die Keimpflanze entwickelt sich. [[lkb 51]]
+
+Viele Samen keimen nicht sofort, auch wenn die Bedingungen günstig sind. Diese **Samenruhe** ist ein Zustand mit sehr wenig Wasser und kaum Stoffwechsel, in dem Samen Kälte und Hitze gut überstehen. Ursachen können ein noch unreifer Embryo, keimhemmende Stoffe oder eine für Wasser oder Sauerstoff undurchlässige Samenschale sein. Beendet wird die Ruhe je nach Art zum Beispiel durch eine Kälteperiode im gequollenen Zustand (**Stratifikation**) oder durch Licht. [[spsruhe 1]] Auch Pflanzenhormone beeinflussen die Samenruhe und das Keimverhalten. [[lkb 146]]
 
 ### Keimprobe [[lkb 33]]
 10 Samen in ein mit Zellstoff ausgelegtes Schälchen legen, beschriften (Datum, Art), den Zellstoff gut befeuchten (Samen liegen im, nicht unter Wasser). Dunkelkeimer ins Dunkle, sonst an einen mäßig hellen Ort bei Zimmertemperatur. Nach ein bis zwei Wochen das Ergebnis notieren, z. B. 9/10. Keimt das Saatgut schlecht, wird dichter gesät oder neues besorgt.
@@ -31,7 +35,7 @@ Im Klassenzimmer lassen sich Keimung und Wachstum direkt beobachten und dokument
 - **Abhärten:** vier bis acht Wochen vor dem Auspflanzen (ab 15. Mai) an einen frostfreien, vor direkter Sonne geschützten Ort stellen. [[lkb 35]]
 
 ### Aussaat im Freiland
-Kälteunempfindliche Pflanzen wie Radieschen können schon im März direkt ins Freiland, frostempfindliche erst ab 15. Mai (Eisheilige). Mit Frühbeet, Gewächshaus, Vlies oder Folie geht es früher. Aussaattechnik und Abstände zwischen den Reihen bzw. Pflanzen stehen auf der Samentüte. Größere Samen deckt man mit so viel Erde zu, wie sie dick sind; kleinere sät man besser 1–2 cm tief, damit sie nicht so schnell austrocknen. Angießen mit der Brause, damit die Samen nicht verschwemmen, danach ein **wetterfestes Schild** mit Datum – so erkennt man die Aussaat, gießt sie regelmäßig und unterscheidet die Keimlinge von Wildkräutern; weil die Arten unterschiedlich schnell keimen, hilft das Datum, die Übersicht zu behalten und gegebenenfalls neu zu säen. Zugespitzte Kunststoffschildchen vom stumpfen Ende her mit mittelhartem Bleistift beschriften, damit die Schrift beim Einstecken lesbar bleibt; Bleistift ist wetterbeständig und lässt sich mit Radiergummi, Scheuermittel oder feuchtem Sand entfernen, so kann man die Schildchen mehrfach verwenden. [[lkb 35]]
+Kälteunempfindliche Pflanzen wie Radieschen können schon im März direkt ins Freiland, frostempfindliche erst ab 15. Mai (Eisheilige). Als **Eisheilige** gelten die Tage vom 11. bis 15. Mai, an denen noch Kälteeinbrüche mit Frost möglich sind. In Norddeutschland gelten der 11. bis 13. Mai als Eisheilige, im Süden und Südosten der 12. bis 15. Mai. Der Termin ist eine Erfahrungsregel und keine Garantie; in den letzten Jahren begann die Vegetation früher, sodass sich die Eisheiligen weniger auswirkten. [[dwdlex 1]] Mit Frühbeet, Gewächshaus, Vlies oder Folie geht es früher. Aussaattechnik und Abstände zwischen den Reihen bzw. Pflanzen stehen auf der Samentüte. Größere Samen deckt man mit so viel Erde zu, wie sie dick sind; kleinere sät man besser 1–2 cm tief, damit sie nicht so schnell austrocknen. Angießen mit der Brause, damit die Samen nicht verschwemmen, danach ein **wetterfestes Schild** mit Datum – so erkennt man die Aussaat, gießt sie regelmäßig und unterscheidet die Keimlinge von Wildkräutern; weil die Arten unterschiedlich schnell keimen, hilft das Datum, die Übersicht zu behalten und gegebenenfalls neu zu säen. Zugespitzte Kunststoffschildchen vom stumpfen Ende her mit mittelhartem Bleistift beschriften, damit die Schrift beim Einstecken lesbar bleibt; Bleistift ist wetterbeständig und lässt sich mit Radiergummi, Scheuermittel oder feuchtem Sand entfernen, so kann man die Schildchen mehrfach verwenden. [[lkb 35]]
 
 | Technik | So geht es |
 |---|---|
@@ -48,6 +52,11 @@ Ende Februar, Anfang März ist es an der Zeit, mit der Anzucht von Tomaten, Zucc
 
 ### Aufbau eines Samens
 Jeder Same enthält einen Embryo (ein Pflanzenkind), einen Nährstoffvorrat und eine Samenschale, die aus den Hüllen der Samenanlage gebildet wurde. [[lkb 50–51]]
+
+### Samenfeste Sorten und F1-Saatgut
+Eine Sorte ist **samenfest**, wenn aus ihren Samen wieder Pflanzen mit denselben Sorteneigenschaften entstehen, sofern sie sich untereinander fortpflanzen. [[lkb 51]] **F1-Sorten** (Hybridsorten) sind dagegen Kreuzungen aus zwei verschiedenen Elternsorten. Sie sind oft deutlich wüchsiger und ertragreicher als beide Eltern, doch aus ihren Früchten lässt sich kein brauchbares Saatgut gewinnen, weil die Nachkommen andere Eigenschaften zeigen. [[lkb 52]]
+
+Wer eigenes Saatgut ernten will, baut deshalb von jeder Art nur eine samenfeste Sorte an, damit keine unbestimmten Kreuzungen entstehen, lässt die Früchte ausreifen und bewahrt die trockenen Samen beschriftet, kühl, trocken und vor Tieren geschützt auf. [[lkb 52]]
 
 ## Typische Fehler
 - Samen zu tief säen – die Keimpflanze schafft es nicht bis zur Oberfläche; zu flach gesät trocknet sie leicht aus [[mat 5.2]].

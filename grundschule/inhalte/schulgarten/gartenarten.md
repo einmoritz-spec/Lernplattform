@@ -6,7 +6,7 @@ kurz: Wozu ein Schulgarten dienen kann: Erholung, Erfahrung, Lernen, Arbeiten, E
 lehrplan: th26-sg-2, th10-sg-6, pr-geo-tb2, pr-hist-tb3
 bild: schulgarten/gartenarten.svg
 laender: th
-buch: lkb 11–19 | gaf 6–8 | lkb 18–19
+buch: lkb 11–19 | gaf 6–8 | lkb 18–19 | bkleing 1 | nabugart 1
 schlagworte: Schulgarten, Arbeitsgarten, Ertragsgarten, Liefergarten, Lehrgarten, Erholungsraum, Erfahrungsraum, Schulbiotop, Schulgartenbewegung, Lerngarten, Kleingarten, Nutzgarten, Ziergarten, Gartenarten
 ---
 ## Sachinfo
@@ -63,7 +63,15 @@ Der Ökologische Lerngarten der Pädagogischen Hochschule Karlsruhe ist ein **Mo
 ### Welcher Gartentyp soll es sein? [[gaf 6–8]]
 Die Gartenfibel zeigt auf einer Doppelseite diese Gartentypen: **Schrebergarten & Nutzgarten**, **Gemeinschaftsgarten & Urban Gardening**, **Kräutergarten**, **Balkongarten & Dachgarten** sowie **Hausgarten & Bauerngarten**.
 
-Egal ob als Nutzgarten oder doch lieber als Ruheoase – rund 35 Millionen Menschen besitzen hierzulande einen eigenen Garten.
+Nach dem Zweck lassen sich zwei Grundformen unterscheiden: Im **Nutzgarten** werden Obst und Gemüse angebaut, der **Ziergarten** lädt zu Muße und Entspannung ein. [[lkb 177]]
+
+Ein **Kleingarten**, auch Schrebergarten genannt, ist rechtlich genau bestimmt. Nach dem Bundeskleingartengesetz dient er der nicht erwerbsmäßigen gärtnerischen Nutzung, vor allem dem Anbau von Gartenerzeugnissen für den Eigenbedarf und der Erholung. Er liegt in einer Anlage mit mehreren Einzelgärten und gemeinschaftlichen Einrichtungen wie Wegen, Spielflächen oder Vereinshäusern. Ein Garten, den der Eigentümer auf seinem eigenen Grundstück nutzt, ist deshalb kein Kleingarten. [[bkleing 1]]
+
+Gärten sind zugleich **Kulturleistungen**: An einem Bauerngarten, einem Ziergarten oder einem Schrebergarten lässt sich ablesen, welches Verhältnis Menschen zur Natur haben. [[lkb 177]]
+
+Egal ob als Nutzgarten oder doch lieber als Ruheoase – rund 35 Millionen Menschen besitzen hierzulande einen eigenen Garten. [[gaf 8]]
+
+Ökologisch betrachtet ist ein Garten ein **Mosaik aus kleinen Lebensräumen** wie offenem Boden, Wiese, Beeten, Hecken, Totholz, Kompost und Wasserstellen. Von dieser Vielfalt hängt ab, wie artenreich er ist. Naturnahe Gärten sind außerdem **Trittsteinbiotope**: kleine Lebensräume, die Tieren und Pflanzen als Zwischenstationen helfen, Entfernungen zwischen größeren Lebensräumen zu überbrücken. [[nabugart 1]]
 
 ## Typische Fehler
 - Ein Schulgarten sei nur ein Gemüsegarten. Er kann auch Erholungsraum, Lehrgarten, Lebensraum und Ertragsgarten sein. [[lkb 11–18]]

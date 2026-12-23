@@ -6,7 +6,7 @@ kurz: Wie Pflanzen nach oben kommen: Kletterstrategien, Wandbegrünung, Bohnenti
 lehrplan: th26-sg-2, th26-sg-4, pr-nawi-tb4, pr-nawi-tb5
 bild: schulgarten/klettern.svg
 laender: th
-buch: lkb 107–110 | mat 4.23, 4.24, 4.25 | splbr 1 | risu 47–48
+buch: lkb 107–110 | mat 4.23, 4.24, 4.25 | splbr 1 | risu 47–48 | kill09 102 | nbfassad 1 | nbwand 1
 schlagworte: Kletterpflanzen, Kletterstrategien, Winder, Schlinger, Ranke, Haftwurzel, Haftscheibe, Spreizklimmer, Spaltenkletterer, Efeu, Hopfen, Bohne, Wandbegrünung, Bohnentipi, Rosenbogen, Rankgerüst, Spalier, Thigmonastie, Kletterhilfe
 ---
 ## Sachinfo
@@ -15,6 +15,9 @@ Kletterpflanzen erobern mit ihrer Überlebensstrategie **vertikale Strukturen** 
 - Sie nutzen verschiedene **Kletterstrategien** und wachsen in der Regel sehr schnell.
 - Sie haben ein besonders günstiges Verhältnis von **Materialeinsatz und Ertrag**: Sie nutzen vorhandene Strukturen und müssen deutlich **weniger Festigungsgewebe** bilden als zum Beispiel Gehölze. Dabei erreichen sie ähnliche Höhen.
 - Interessant ist die **Vielfalt der Strategien** und der Abwandlungen der Grundorgane für das Klettern. Das macht sie für Beobachtungen und Erkundungen besonders lohnend.
+
+
+Kletterpflanzen heißen auch **Lianen**. Sie streben zum Licht und nutzen dafür verschiedene Mechanismen: **Schlingpflanzen** wie Bohne, Hopfen und Winde finden mit Windebewegungen Halt an benachbarten Stützen. **Rankenpflanzen** haben Sprossachsen (Wein) oder Blätter (Erbse, Wicke, Waldrebe) zu Ranken umgewandelt. **Wurzelkletterer** wie der Efeu bilden an ihren Zweigen Haftwurzeln aus. [[kill09 102]]
 
 ### Strategien und Beispiele [[lkb 110]]
 Tab. 20 im Buch ordnet Arten nach ihrer Strategie. Kletterhilfe: G = Gerüst/Pergola, Se = Seil/Draht, St = Stange, Z = Zaun, Pf = andere Pflanzen; Status: W = Wildpflanze, N = Nutzpflanze, Z = Zierpflanze.
@@ -69,6 +72,12 @@ Das Buch zeigt Beispiele für Kletterstrategien:
 - **Haftscheiben** (Jungfernrebe).
 - **Stachel als Spreizklimmorgan** (Kletterrose).
 - **Spaltenkletterer** (Zimbelkraut) und Wandbegrünung an einem **Spalier** (Weinrebe). [[lkb 109]]
+
+### Wandbegrünung
+Begrünte Fassaden sind keine neue Erfindung: Schon im Mittelalter nutzte man die Wärme der Klostermauern für den Weinanbau, und Hopfen, Wildrosen, Spalierobst und Geißblatt wurden an Gebäuden gezogen. [[nbfassad 1]]
+- **Selbstklimmer** wachsen nicht in die Mauer ein, sondern halten sich mit Haftscheiben, Haftwurzeln, Klimmhaaren oder Saugnäpfen an kleinsten Unebenheiten fest. Nach Angaben des NABU schädigt keine der bei uns üblichen Kletterpflanzenarten Putz und Mauerwerk. [[nbwand 1]]
+- **Kühlung:** Das Grün beschattet die Fassade und reflektiert Sonnenlicht, und das über die Blätter verdunstende Wasser kühlt die Luft. [[nbfassad 1]] Bewachsene Wände erwärmen sich im Sommer höchstens auf 30 °C, ungeschützte oft bis auf 60 °C. Im Winter bleiben laubgeschützte Wände etwa 5 Grad wärmer als kahle. [[nbwand 1]]
+- **Lebensraum:** An einer begrünten Fassade halten sich zwei- bis fünfmal mehr Vögel auf als an einer kahlen; Insekten finden Pollen, Nektar und Verstecke. Bisher gibt es dazu allerdings erst wenige Studien. [[nbfassad 1]]
 
 ### Beobachten und erkunden [[lkb 108]]
 Kletterpflanzen eignen sich besonders, um **pflanzliche Bewegungen (Thigmonastie)** zu beobachten.
@@ -138,6 +147,7 @@ Stangen im Kreis aufstellen, Bohnen säen und beobachten, wie sie sich an den St
 
 ## Wortschatz
 ### Klettern und Kletterorgane
+- die Schlingpflanze: findet mit Windebewegungen Halt an Stützen, z. B. Bohne, Hopfen und Winde [[kill09 102]]
 - die Kletterpflanze: erobert mit ihrer Überlebensstrategie vertikale Strukturen und kann kahle Wände lebendig werden lassen [[lkb 107]]
 - der Lichtjäger: Ökologisch gesehen sind Kletterpflanzen sehr effektive „Lichtjäger“ [[lkb 107]]
 - die Kletterstrategie: Kletterpflanzen nutzen verschiedene Kletterstrategien und wachsen in der Regel sehr schnell [[lkb 107]]

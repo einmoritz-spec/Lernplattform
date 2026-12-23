@@ -6,10 +6,15 @@ kurz: Obstbäume pflanzen, schneiden und ernten, Beerenobst anbauen, Sorten verk
 lehrplan: th26-sg-4, th10-sg-2, pr-nawi-tb4, pr-ges
 bild: schulgarten/apfelbaum.svg
 laender: th
-buch: lkb 97–105 | mat 4.15, 4.16, 4.17, 4.18, 4.25 | gaf 20–23, 34–37 | slkern 1
+buch: lkb 97–105 | mat 4.15, 4.16, 4.17, 4.18, 4.25 | gaf 20–23, 34–37 | slkern 1 | oss 1, 3 | nbgehoel 1 | nbobsts 1 | nbstreu 1 | bfnbiot 1 | akl 15
 schlagworte: Obst, Apfel, Birne, Kirsche, Obstbaum, Hochstamm, Spindel, Unterlage, Veredelungsstelle, Pflanzschnitt, Erziehungsschnitt, Befruchtersorte, Fremdbestäubung, Sortenverkostung, Erdbeere, Himbeere, Brombeere, Johannisbeere, Stachelbeere, Beerenobst, Vitamin C, Streuobst, Obstbaumschnitt
 ---
 ## Sachinfo
+### Was ist Obst?
+Als **Obst** bezeichnet man die essbaren Früchte oder Samen von Pflanzen. Man teilt es in **Kernobst, Steinobst, Beerenobst, Schalenobst** sowie Exoten und Zitrusfrüchte ein. [[oss 1]]
+
+Der Apfel ist **Kernobst**. Er wächst aus der Blüte heraus, deren Rest an der Frucht noch zu erkennen ist. Das **Kerngehäuse** hat fünf Kammern mit den Kernen, die der Fortpflanzung dienen. Das Fruchtfleisch umhüllt es als zusätzlicher Schutz, die Schale schützt vor dem Austrocknen. [[oss 3]]
+
 ### Obstbäume und Schule [[lkb 97–98]]
 Für Unterricht, der auf Authentizität und Anschauung setzt, für naturwissenschaftliche Arbeitsweisen und für fächerübergreifende Projekte gibt es **kaum etwas Besseres als Obstbäume**; sind sie gut erreichbar, führt kein Weg an ihnen vorbei. Kinder mögen sie wegen der Früchte. Das motiviert für viele Vorhaben in verschiedenen Fächern. Häufig setzt eine Abschlussklasse einen **Jahrgangsbaum** auf das Schulgelände, meist einen Obstbaum – wie Herr von Ribbeck sorgt sie so für nachfolgende Generationen vor. Je nach Absicht und Platz pflanzt man Hochstämme (auf einer Obstwiese) oder Spindeln, und zwar bewährte, robuste, schulgeeignete Sorten, die zum Klima am Standort passen.
 - Tafeläpfel werden vermarktet oder im Schulkiosk als kostenlose Ergänzung zum Pausenbrot angeboten.
@@ -70,6 +75,8 @@ Pflanzzeit ist in der Regel der **Herbst**. Die Bäume bilden vor dem Austrieb i
 
 ### Obstbäume schneiden
 Nach dem Pflanzschnitt wird die Krone in den nächsten Jahren aufgebaut: vor jedem Laubaustrieb ein **Erziehungsschnitt**, später ein **Ertragsschnitt**. Gute Anleitungen gibt es in Fachbüchern, oder man sucht fachmännische Unterstützung. [[lkb 100]]
+
+**Warum schneiden?** Licht und Luft sollen jede Stelle der Krone erreichen: Feuchtigkeit trocknet dann schneller ab und die Früchte reifen gut. Ein guter Kronenaufbau lässt den Baum die Früchte tragen, ohne zu brechen; Bruchstellen wären Eintrittspforten für Pilze, Bakterien und Viren. [[nbgehoel 1]] Unterbleibt beim jungen Hochstamm der Schnitt, trägt er unter Umständen früher, kümmert aber im Wachstum und vergreist vorzeitig. Bewährt hat sich die **Pyramidenkrone** aus der Stammverlängerung und vier bis fünf Leitästen, an denen Seitenäste und Fruchtholz sitzen. [[nbobsts 1]] Kirschen schneidet man nach der Ernte. [[nbgehoel 1]]
 
 Geschnitten wird im Spätwinter oder Vorfrühling bei Temperaturen über 4 °C. [[mat 4.17]]
 - Beim Schnitt muss man in die Zukunft schauen: An waagerechten oder leicht aufwärts wachsenden einjährigen Zweigen entstehen Kurztriebe, an deren Enden sich ab Sommer die Blütenknospen für das nächste Frühjahr bilden. Bis dort Äpfel hängen, dauert es etwa 1½ Jahre. [[mat 4.17]]
@@ -144,6 +151,13 @@ Ein ordentlicher Obstbaum sollte in keinem Garten fehlen. [[gaf 36]]
 **Essbarer Sichtschutz:** Viele Obstbäume brauchen Platz. Doch was tun, wenn es im heimischen Garten genau daran mangelt? Wer dennoch eine große Pflanzenvielfalt unterbringen will, sollte auf Säulenobst zurückgreifen. Kennzeichnend ist eine schlanke und aufrechte Wuchsform. Zudem fehlt die Krone. Aufgrund der begrenzten Größe ist der Ertrag in der Regel zwar geringer als bei einem „normalen“ Obstbaum, zum Naschen reicht es aber allemal. Neuere Züchtungen lassen sich übrigens auch in Kübeln kultivieren, sodass sie selbst für Terrassen und Balkone geeignet sind. [[gaf 37]]
 
 **Die wilde Verwandtschaft:** Neben den „klassischen“ Obstarten wie Apfel, Birne oder Zwetschge gibt es eine Vielzahl von Pflanzen mit genießbaren Früchten, die als „Wildobst“ bezeichnet werden. Für den Garten können diese Arten dennoch sehr interessant sein. Zum einen sind sie, wie etwa die Felsenbirne oder Apfelbeere, schön anzuschauen, zum anderen sind sie eine äußerst wertvolle Nahrungsquelle für Wildbienen und Insekten. Im Herbst und Winter stellen sie mit ihren Früchten zudem eine wichtige Nahrungsquelle für heimische Vogelarten dar. [[gaf 35]]
+
+### Streuobstwiesen
+**Streuobstwiesen** sind eine umweltverträgliche Form des Obstbaus mit hochstämmigen Bäumen. Auf einem Hektar stehen höchstens 100 Bäume, auf einer Plantage mehrere Tausend. Die Fläche wird doppelt genutzt: oben für Obst, unten als Mähwiese oder Weide. [[nbstreu 1]]
+- In den Streuobstbeständen Deutschlands kommen über 6.000 Tier-, Pflanzen- und Pilzarten vor, darunter Steinkauz, Wendehals und Grünspecht. Höhlen und Totholz alter Bäume, verschiedene Altersstufen und extensiv genutzte Wiesen schaffen viele Kleinlebensräume. [[nbstreu 1]]
+- Sie bewahren alte Obstsorten und damit genetische Vielfalt, die auch für die Anpassung an den Klimawandel wichtig ist. [[nbstreu 1]]
+- Seit den 1950er Jahren ist ihre Fläche in Deutschland um über 80 Prozent zurückgegangen, unter anderem durch Bebauung; heute sind es schätzungsweise 250.000 bis 300.000 Hektar. [[nbstreu 1]]
+- Das Bundesnaturschutzgesetz zählt Streuobstwiesen zu den gesetzlich geschützten Biotopen (§ 30). [[bfnbiot 1]] Der NABU kritisiert, dass eine 2021 eingeführte Klausel den Ländern Abweichungen erlaubt. [[nbstreu 1]]
 
 ## Steckbriefe
 :::steckbrief Johannisbeere [[gaf 20–21]]
@@ -315,6 +329,8 @@ Vier Sorten mit je sechs Pflanzen anbauen und im nächsten Jahr nach Geschmack, 
 
 ## Wortschatz
 ### Obstbäume
+- das Kernobst: Obstgruppe, zu der der Apfel gehört; sein Kerngehäuse hat fünf Kammern mit Kernen [[oss 3]]
+- die Streuobstwiese: Wiese mit locker stehenden hochstämmigen Obstbäumen [[nbstreu 1]]
 - die Obstwiese: Hochstämme werden bevorzugt dort gepflanzt [[lkb 97–98]]
 - der Spindelbusch: bis 3 m hoher Obstbaum auf schwach wachsender Unterlage; erste Erträge kommen 2 bis 3 Jahre nach der Pflanzung [[lkb 98]]
 - der Hochstamm: steht auf stark wachsender Unterlage; die erste, bescheidene Ernte kommt frühestens nach 10 Jahren [[lkb 97–98]]

@@ -6,7 +6,7 @@ kurz: Richtig ernten, lagern, trocknen und aus der Ernte Speisen zubereiten.
 lehrplan: th26-sg-6, th10-sg-2, pr-ges, pr-ne, pr-nawi-tb5
 bild: schulgarten/ernte.svg
 laender: th
-buch: lkb 47–50, 166–168 | mat 4.6, 4.10, 4.11, 4.13, 4.18, 4.19, 4.20, 4.21, 4.22, 4.28, 5.4 | mfj 16
+buch: lkb 47–50, 166–168 | mat 4.6, 4.10, 4.11, 4.13, 4.18, 4.19, 4.20, 4.21, 4.22, 4.28, 5.4 | mfj 16 | gaf 15 | lef 19, 21 | bfrsol 1 | zgt 8 | nbdoerr 1 | oss 3
 schlagworte: Ernte, Erntezeit, Erntetermin, lagern, überwintern, trocknen, Apfelringe, Apfelkompott, einkochen, Flammkuchen, Holzbackofen, Brötchen, Vitamin C, Solanin, Saisonkalender, nachhaltig, Gemüse waschen
 ---
 ## Sachinfo
@@ -46,6 +46,9 @@ Es kommt auf den richtigen Reifezustand an. Die Früchte werden nacheinander rei
 - **Zuckererbsen, Bohnen, Gurken, Zucchini** erntet man **unreif und fleischig**, solange die Samen noch klein sind. Zucchini sind etwa **einen Tag nach der Blüte** am besten und werden dann schnell größer und weniger lecker.
 - Regelmäßiges Ernten unreifer Früchte regt neue **Blüten und weitere Früchte** an.
 
+- Schmecken Zucchini, Gurken oder Kürbisse **bitter**, ist Vorsicht geboten: Sie können den Giftstoff **Cucurbitacin** enthalten, der Speichelfluss, Durchfall und Erbrechen auslösen kann. [[gaf 15]]
+- Rohe **Bohnen** enthalten den Giftstoff **Phasin**, der beim Kochen zerstört wird. [[lef 19]]
+
 ### Samen ernten
 - Auf die **unreifen, noch weichen Samen** kommt es bei Zuckermais, Feuerbohnen, Puffbohnen und Schal- oder Markerbsen an; sie werden mit **sauberen Händen „gepuhlt“**. [[lkb 48]]
 - **Reife Samen** erntet man für die Aussaat im nächsten Jahr, was nur bei **samenfesten Sorten** sinnvoll ist (siehe Saatgut und Vermehrung). [[lkb 49]]
@@ -64,12 +67,22 @@ Es kommt auf den richtigen Reifezustand an. Die Früchte werden nacheinander rei
 - Gelagert wird nur **unverletztes, einwandfreies** Gemüse. Die Vorräte regelmäßig kontrollieren und **faulige Stücke sofort aussortieren**, damit sie anderes nicht anstecken. [[lkb 50]]
 - **Scharfe Paprika** lassen sich zu Ketten auffädeln und **luftig trocknen**; **Kürbisse** sind dekorativ und lagern gut. [[lkb 49]]
 
+Der Giftstoff in grünen Kartoffeln gehört zu den **Glykoalkaloiden** (vor allem α-Solanin und α-Chaconin), mit denen die Pflanze Schädlinge und Krankheitserreger abwehrt. Das Bundesinstitut für Risikobewertung rät, Kartoffeln kühl, dunkel und trocken zu lagern, grüne Stellen und Keime großzügig zu entfernen und keimende oder mehrfach grün gefleckte Knollen nicht zu essen. Kleine Kinder sollten keine ungeschälten Kartoffeln essen. [[bfrsol 1]]
+
+### Reifen, Verderben, Haltbarmachen
+- Tomaten und Äpfel geben das Gas **Ethylen** ab. Es lässt Obst und Gemüse in ihrer Nähe schneller reifen und schließlich verderben. Man bewahrt sie deshalb getrennt auf; nur Unreifes legt man dazu. [[lef 21]]
+- **Schimmelpilze** bilden Pilzgifte (**Mykotoxine**), die sich im ganzen Lebensmittel ausbreiten können. Verschimmeltes wird deshalb meist weggeworfen; bei Hartkäse lässt sich leichter Befall großzügig wegschneiden. [[zgt 8]]
+- Beim **Dörren** verdunstet Wasser, und der Gehalt an Fruchtzucker steigt, was vor Bakterien und Schimmelpilzen schützt. Etwa die Hälfte des Vitamin C geht dabei verloren. Schon im Mittelalter trocknete man Obst in der Sonne, um es im Winter zu essen. [[nbdoerr 1]]
+- Zur Dörrtemperatur gibt es unterschiedliche Angaben: Der NABU hält unter 50 °C für ideal [[nbdoerr 1]], die Anleitung unten arbeitet mit 80 °C. [[mat 4.18]]
+
 ### Apfelringe herstellen [[mat 4.18]]
 Überschüsse und Äpfel mit kleinen Faulstellen (großzügig ausschneiden) werden zu Apfelringen. **Trocken gelagert mindestens ein Jahr haltbar.**
 - Schälen, angefaulte Stellen entfernen, Kerngehäuse ausstechen, **etwa 5 mm dicke Ringe** schneiden und in **Zitronensaft** tauchen. Dicht an dicht auf Backpapier legen.
 - Im Backofen bei **80 °C Heißluft etwa 90 Minuten** dörren, zwischendurch wenden, **Tür einen Spalt offen** lassen, damit die Feuchtigkeit abzieht.
 - Vor dem Verpacken prüfen: Die Ringe sollen **fest und kross** sein. Erst bei einem Wassergehalt **deutlich unter 50 %** haben Pilze und Bakterien keine Chance. In **dicht schließende Dosen oder Gläser** füllen (Vorratsschädlinge wie Mehlmotten).
 - Anregungen: verschiedene Apfelsorten vergleichen (z. B. „Schöner aus Boskoop“), ohne Zitronensaft, mit Schale, auch Zwetschgen und Birnen trocknen.
+
+Angeschnittene Äpfel werden braun, weil beim Schneiden Zellen zerstört werden und deren **Polyphenole** mit dem Luftsauerstoff braune Farbstoffe (Melanine) bilden. Zitronensäure oder Vitamin C halten die Reaktion auf, weil sie anstelle der Polyphenole oxidiert werden. [[oss 3]]
 
 ### Apfelkompott kochen [[mat 4.19]]
 Für angeschlagene, nicht lagerfähige Äpfel. Zutaten für 1 kg Äpfel: 25 g Butter, 100 g Zucker, 250 ml Wasser, 1 Zimtstange, 1 Sternanis.

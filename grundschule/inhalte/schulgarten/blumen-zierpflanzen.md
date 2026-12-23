@@ -6,13 +6,13 @@ kurz: Blumenbeete und Rabatten planen: Sommerblumen, Zweijährige, Stauden und Z
 lehrplan: th26-sg-2, th26-sg-4, th10-sg-6, pr-nawi-tb4
 bild: schulgarten/blumen.svg
 laender: th
-buch: lkb 54, 109–115 | mat 1.13 | gaf 10–13, 30–33
+buch: lkb 54, 109–115 | mat 1.13 | gaf 10–13, 30–33 | nbbiene 1 | nbfrueh 1
 schlagworte: Blumen, Zierpflanzen, Rabatte, Sommerblumen, einjährig, zweijährig, Staude, Zwiebel, Knolle, Tulpe, Narzisse, Krokus, Dahlie, Sonnenblume, Ringelblume, Kapuzinerkresse, Löwenmäulchen, Tastpflanze, Duftpflanze, Trockenblume, Schnittblume, ungefüllt, Vorkultur, Samentüte
 ---
 ## Sachinfo
 ### Blumenbeete und Rabatten
 Wie in alten Bauerngärten blühen im Schulgarten vielgestaltige **Sommerblumen und Stauden** die ganze Saison hindurch. Sie stehen in Zierpflanzenbeeten oder umranden als **Rabatten** die Nutzpflanzenbeete. [[lkb 109]]
-- Die Vielfalt der Pflanzen lockt eine Vielfalt von Tieren an: Blüten sind **Nahrungsquelle für Bestäuber**.
+- Die Vielfalt der Pflanzen lockt eine Vielfalt von Tieren an: Blüten sind **Nahrungsquelle für Bestäuber**. [[lkb 109]]
 - Rabattenpflanzen, die bestimmte Schädlinge anlocken, **lenken** diese von den Nutzpflanzenbeeten **ab**. [[lkb 109]]
 - Bei der Bepflanzung berücksichtigt man **Blütenfarbe, Blütezeit, Wuchshöhe** und die **Lebensdauer** der Pflanzen, denn manche müssen jedes Jahr neu ausgesät werden. Die Lebensdauer reicht von einjährigen Sommerblumen über Zweijährige bis zu mehrjährigen Stauden, zu denen auch Zwiebel- und Knollenpflanzen gehören. [[lkb 111]]
 
@@ -24,6 +24,8 @@ Im naturnahen Garten bevorzugt man **ungefüllte Sorten**, da **gefüllte keinen
 - **Trockenblumen** für dekorative Sträuße, z. B. Strandflieder oder Strohblumen.
 - **Tast- oder Duftpflanzen**, z. B. Woll-Ziest und Muskateller-Salbei.
 - Pflanzen mit **interessanten Namen** wie „Jungfer im Grünen“ oder Indianernessel.
+
+Bei **gefüllten Blüten** sind durch Züchtung die Staubblätter zu Blütenblättern geworden. Sie bieten nur noch Farbe; Bienen finden darin weder Pollen noch Nektar. [[nbbiene 1]]
 
 ### Einjährige Sommerblumen [[lkb 111–113]]
 Sie durchlaufen **Keimung, Blüte und Samenbildung innerhalb eines Gartenjahres** und sterben dann ab. Sie müssen jedes Jahr neu ausgesät werden, es sei denn, sie vermehren sich selbst wie die Ringelblumen.
@@ -41,6 +43,8 @@ Stauden wachsen **jahrelang am gleichen Standort**. Auch hier regt das Entfernen
 
 ### Zwiebeln und Knollen
 Manche Pflanzen besitzen **Speicherorgane** wie Zwiebeln oder Knollen, mit denen sie im Boden überwintern. Damit die **Frühblüher** früh blühen und eine erste Nahrungsquelle für Insekten darstellen, werden sie schon **im Herbst** in die Erde gesteckt. [[lkb 113–114]]
+- Pflanzen mit unterirdischen Speicher- und Erneuerungsorganen heißen **Geophyten** (Erdpflanzen). In Zwiebeln, Knollen oder Wurzelstöcken haben sie in der vorigen Vegetationsperiode Nährstoffe gesammelt, vor allem Stärke. Damit treiben sie im Frühling rasch aus und bilden Blätter. Bevor die oberirdischen Teile absterben, füllen sie die Speicher erneut. [[nbfrueh 1]]
+- Die Frühblüher des Laubwalds nutzen so die Zeit, bevor die Bäume Laub tragen: Vor der Laubentfaltung gelangt rund die Hälfte des Sonnenlichts bis zur Krautschicht, später ist es unter dem Blätterdach zu dunkel für viele von ihnen. [[nbfrueh 1]]
 - **Sommerblühende** Zwiebel- oder Knollenpflanzen wie **Dahlien** überstehen den Winter im Freiland nicht. Sie werden **Anfang Mai gepflanzt**, vorher einige Stunden in Wasser gelegt, nach dem Abblühen im Herbst **ausgegraben** und an einem kühlen, aber frostfreien Ort aufbewahrt. Dahlien sind hervorragende Schnittblumen. [[lkb 114]]
 - Winterharte Zwiebelpflanzen mit Pflanzzeit im Herbst: Armenische Traubenhyazinthe, Märzenbecher, Kaiserkrone, Frühlings-Krokus, Gelbe Narzisse (Osterglocke), Kleines Schneeglöckchen und Gesners Tulpe (Tabelle unten). [[lkb 115]]
 
@@ -49,6 +53,8 @@ Die meisten Frühblüher wie Tulpen, Narzissen oder Traubenhyazinthen lassen sic
 
 ### Auswahl für den Schulgarten
 Die Tabellen nennen für den Schulgarten besonders geeignete Arten und Sorten. Verwendung: S = Schnittblume, D = Duftpflanze, T = Tastpflanze, Tr = zum Trocknen; Monate in römischen Ziffern. Rosen und Zwergsträucher, die ebenfalls für Rabatten geeignet sind, behandelt das Buch hier nicht. [[lkb 111]]
+
+Sehr giftig sind auch Eisenhut, Roter Fingerhut und Maiglöckchen. [[gaf 24–25]]
 
 **Einjährige Sommerblumen** [[lkb 112]]
 
