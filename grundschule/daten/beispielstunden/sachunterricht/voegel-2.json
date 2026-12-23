@@ -1,0 +1,459 @@
+{
+ "thema": "sachunterricht/voegel",
+ "titel": "Bumm! Warum fliegen Vögel gegen unser Fenster?",
+ "kurz": "Die Kinder prüfen die Fenster der Schule, testen Schutzmuster und bitten die Schulleitung mit Begründung um Streifen am gefährlichsten Fenster.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Gefahren für Vögel an der eigenen Schule untersuchen und Maßnahmen zum verantwortungsvollen Umgang ableiten",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode",
+    "selbst"
+   ],
+   "quelle": {
+    "id": "th26-s-2",
+    "t": "Maßnahmen zur artgerechten Haltung und zum verantwortungsvollen Umgang ableiten,"
+   }
+  },
+  "kinderziel": "Heute finden wir heraus, welches Fenster für Vögel gefährlich ist, und tun etwas dagegen.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit der Fensterkarte an den Scheiben der Schule",
+     "mass": "sorgfältig",
+     "inhalt": "drei Merkmale gefährlicher Fenster",
+     "op": "prüfen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit der Ampelkarte und je einem Kreuz oder Strich",
+     "erw": "mit einer Skizze und dem Grund für die Ampelfarbe"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Beispiel einer spiegelnden Scheibe",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum ein Vogel das Glas nicht als Hindernis bemerkt"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satz „Der Vogel sieht …, aber da ist …“",
+     "erw": "mit dem Unterschied zwischen Spiegeln und Durchsicht"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Vergleich der drei Probescheiben",
+     "mass": "nachvollziehbar",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum dichte Streifen besser schützen als eine einzelne Greifvogel-Figur"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit den Bildern „viel freie Fläche“ und „wenig freie Fläche“",
+     "erw": "mit geordneten Argumentkarten"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "gemeinsam mit der Klasse für das gefährlichste Fenster",
+     "mass": "mit einer Begründung",
+     "inhalt": "einen Antrag an die Schulleitung",
+     "op": "formulieren"
+    },
+    "th": [
+     "selbst",
+     "sozial"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Wir bitten um Streifen, weil …“",
+     "erw": "mit den Belegen aus der Fensterkarte und einem Gegenargument"
+    },
+    "quelle": {
+     "id": "th26-s-2",
+     "t": "Maßnahmen zur artgerechten Haltung und zum verantwortungsvollen Umgang ableiten,"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Was sieht der Vogel?",
+    "min": 10,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Stummer Impuls",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Zeigt ein selbst aufgenommenes Foto eines Schulfensters, in dem sich ein Baum oder Himmel spiegelt.\nSagt: „Stell dir vor, du bist eine Amsel und fliegst darauf zu. Was siehst du?“\nFragt nach: „Was ist wirklich dort?“\nSagt, dass viele Vögel an Glasscheiben sterben, und schreibt die Frage an: Welches Fenster an unserer Schule ist gefährlich, und was hilft?",
+    "kinder": "Betrachten das Foto.\nAntworten nach der Partnerzeit: „Einen Baum“, „Da kann ich landen“.\nErklären: „In echt ist da Glas.“\nLesen die Frage und vermuten, welches Fenster es sein könnte.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Foto eines spiegelnden Fensters, Beamer"
+     }
+    ],
+    "kommentar": "Der Wechsel in die Sicht des Vogels macht verständlich, dass das Problem im Sehen liegt und nicht an der Unachtsamkeit des Tieres."
+   },
+   {
+    "phase": "Prüfzeichen üben",
+    "min": 8,
+    "soz": [
+     "kl",
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zeigt am Klassenfenster die drei Merkmale: spiegelt, man schaut hindurch bis ins Grüne oder durch zwei Fenster, Bäume oder Sträucher davor.\nErklärt die Ampel: kein Kreuz grün, ein Kreuz gelb, zwei oder drei Kreuze rot.\nPrüft das Klassenfenster gemeinsam und trägt Nummer 0 ein.\nVerteilt Rollen: Schauen, Kreuzen, Zählen der Kreuze, auf alle achten. Jede Gruppe bekommt eine erwachsene Begleitung oder bleibt im Blick der Lehrkraft.",
+    "kinder": "Nennen, was sie im Fenster sehen.\nWiederholen die Ampelregel.\nEntscheiden gemeinsam über das Klassenfenster.\nNehmen eine Rolle.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "3 Klebepunktfarben je Gruppe"
+     }
+    ],
+    "kommentar": "Am gemeinsamen Beispiel werden die Zeichen festgelegt, damit die Gruppen draußen nach dem gleichen Maß urteilen."
+   },
+   {
+    "phase": "Fenster-Spurensuche",
+    "min": 20,
+    "soz": [
+     "ga"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Erkunden",
+     "Beobachten"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Weist jeder der sechs Gruppen zwei bis drei Fenster mit Nummer zu (Lageplan).\nSagt: „Ihr bleibt auf dem Schulgelände und zusammen. Nichts anfassen, was tot ist. Ruft mich dann.“\nGeht von Gruppe zu Gruppe und fragt: „Von wo aus spiegelt es? Geh zwei Schritte zur Seite.“\nHolt nach 15 Minuten alle mit dem Pfiff zurück.",
+    "kinder": "Suchen ihre Fenster.\nSchauen aus zwei Richtungen, kreuzen an und vergeben die Ampelfarbe.\nEntdecken zum Beispiel, dass dasselbe Fenster nur von der Seite spiegelt.\nKommen zurück und kleben den Punkt auf den großen Lageplan.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe Klemmbrett, Stift, Lageplan mit Fensternummern"
+     },
+     {
+      "typ": "frei",
+      "name": "Trillerpfeife"
+     }
+    ],
+    "kommentar": "Die Kinder erheben eigene Daten am echten Ort. Die wechselnde Blickrichtung zeigt, dass Spiegelungen von Standort und Licht abhängen.",
+    "auftrag": [
+     "20 Minuten",
+     "Prüft eure Fenster und gebt jedem eine Ampelfarbe.",
+     "In der Gruppe mit vier Rollen",
+     "Fensterkarte, Lageplan",
+     "Fertig, wenn alle zugeteilten Fenster eine Farbe haben.",
+     "Vergleicht euren Punkt mit der Zeile auf der Karte.",
+     "Fensterkarte"
+    ]
+   },
+   {
+    "phase": "Muster testen",
+    "min": 17,
+    "soz": [
+     "kl",
+     "ga"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Versuch",
+     "Beobachten"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Zeigt drei vorbereitete Scheiben: A leer, B mit einer schwarzen Greifvogel-Figur in der Mitte, C mit dichten Streifen.\nLässt je eine Gruppe aus 5 Metern (Klebestrich) schauen und fragt: „Wo seht ihr sofort, dass da etwas ist?“\nGibt jedem Paar einen Pappvogel in Handgröße: „Halte ihn an die Scheibe. Wo passt er noch hin, ohne die Muster zu berühren?“\nKlärt: „Eine einzelne Figur nützt nichts. Streifen über die ganze Scheibe helfen.“\nLässt Erweitert die Argumentkarten ordnen, Basis die Bilder zuordnen.",
+    "kinder": "Schauen vom Strich aus und melden leise.\nVergleichen: „Bei B sehe ich nur die Figur, daneben ist alles leer.“\nProbieren mit dem Pappvogel und zählen die Stellen.\nBegründen: „Bei C ist fast keine Lücke.“\nOrdnen Karten oder Bilder.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "3 Scheiben (Erdgeschossfenster oder Bilderrahmen mit Scheibe aus Kunststoff), Malerkrepp, Greifvogel-Figur, 12 Pappvögel, Argumentkarten, 2 Bilder"
+     }
+    ],
+    "kommentar": "Unser Blick aus der Entfernung zeigt nur, wie auffällig ein Muster ist. Ob es Vögeln hilft, sagen die Fachquellen. Der Pappvogel macht die freie Fläche neben der einzelnen Figur greifbar.",
+    "auftrag": [
+     "14 Minuten",
+     "Testet die drei Scheiben und begründet, welches Muster schützt.",
+     "Zu zweit, dann in der Gruppe",
+     "Pappvogel, Argumentkarten oder Bilder",
+     "Fertig, wenn ihr einen Grund mit „weil“ sagen könnt.",
+     "Sagt euren Grund einer anderen Gruppe.",
+     "Scheibentest"
+    ]
+   },
+   {
+    "phase": "Streifen kleben und Antrag schreiben",
+    "min": 25,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Lernwerkstatt",
+     "Schreiben"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Wertet den Lageplan aus: „Welches rote Fenster sollen wir zuerst sicher machen?“ Lässt bei Gleichstand abstimmen.\nTeilt die Klasse: drei Gruppen kleben Probestreifen aus Malerkrepp auf Folien in Fenstergröße oder auf ein erreichbares Fenster, drei Gruppen schreiben Antragsteile.\nGibt den Schreibgruppen je einen Teil: Was wir geprüft haben, warum Streifen, Unsere Bitte.\nWechselt nach zwölf Minuten: Die Schreibgruppen prüfen die Streifen und kleben Lücken zu, die Klebegruppen lesen die Antragsteile und ergänzen einen Grund.\nSchreibt den Antrag aus den Teilen auf ein Plakat und lässt ihn vorlesen.",
+    "kinder": "Wählen ein Fenster und begründen mit den Kreuzen.\nKleben Streifen von Rand zu Rand, oder formulieren zwei Sätze.\nMessen mit der Hand: höchstens eine Handbreit Lücke.\nPrüfen beim Wechsel und verbessern.\nHören den fertigen Antrag und unterschreiben, wenn sie möchten.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Lageplan, Malerkrepp, Klarsichtfolien, Scheren, 1 Plakat, 3 Schreibstreifen"
+     }
+    ],
+    "kommentar": "Aus der Untersuchung wird eine Handlung mit Adressat. Die Begründung muss so klar sein, dass auch jemand sie versteht, der nicht dabei war.",
+    "auftrag": [
+     "24 Minuten",
+     "Gestaltet Streifen oder schreibt einen Teil des Antrags, dann wechselt.",
+     "In der Gruppe",
+     "Fensterkarte, Argumentkarten, Satzanfänge",
+     "Fertig, wenn Streifen kleben oder zwei Sätze stehen.",
+     "Eine andere Gruppe liest oder prüft mit.",
+     "Markiertes Fenster und Antrag"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Zielscheibe"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Fragt: „Jemand sagt: Ein Greifvogel-Aufkleber reicht. Was antwortet ihr?“\nFragt: „Wo könnt ihr zu Hause auf Scheiben achten?“\nLässt auf der Zielscheibe einen Punkt kleben: „Ich kann erklären, warum Vögel gegen Glas fliegen.“\nNennt den nächsten Schritt: Der Antrag geht diese Woche an die Schulleitung.",
+    "kinder": "Widersprechen mit Grund: „Daneben ist noch alles frei.“\nNennen Terrassentür oder Wintergarten.\nKleben ihren Punkt.\nHören, wer den Antrag überbringt.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Zielscheibe, Klebepunkte"
+     }
+    ],
+    "kommentar": "Der Einwand überträgt das Gelernte auf eine verbreitete, scheinbar gute Lösung und zeigt, ob der Grund verstanden ist."
+   }
+  ],
+  "material": "Blatt „Fensterkarte“: 1 je Gruppe (6) und 1 zum Zeigen; je Gruppe Klemmbrett, Stift, 3 Klebepunktfarben (grün, gelb, rot)\nLageplan der Schule mit nummerierten Fenstern, groß und 6 kleine Kopien; ein selbst aufgenommenes Foto eines spiegelnden Schulfensters\n3 Probescheiben: A leer, B eine schwarze Greifvogel-Figur (etwa 15 cm), C senkrechte Streifen aus Malerkrepp mit höchstens einer Handbreit Abstand über die ganze Fläche\n12 Pappvögel (8 cm), 2 Bilder „viel freie Fläche“ (eine Figur) und „wenig freie Fläche“ (Streifen), 6 Sätze Argumentkarten, Malerkrepp, Klarsichtfolien, Scheren, Plakat, 3 Schreibstreifen, Zielscheibe, Trillerpfeife, Beamer\nArgumentkarten: „Vögel erkennen Glas nicht als Hindernis.“ „Unser Fenster spiegelt Bäume.“ „Eine einzelne Figur nützt nichts.“ „Streifen auf der Scheibe helfen.“ „Vor unserem Fenster stehen Sträucher.“ „Streifen stören die Aussicht.“ (Gegenargument)\nVorher: Fenster auswählen und nummerieren, Weg prüfen, Begleitperson anfragen, Schulleitung und Hausmeister informieren.",
+  "notizen": "Didaktischer Schwerpunkt\n– Kern: Vögel erkennen Glas nicht als Hindernis, und wir können die Gefahr verringern.\n– Körperbau, Schnäbel und Futter sind nicht Thema.\n– Ein Aufkleber in der Mitte ist eine naheliegende, aber falsche Lösung.\n\nLösungen und Erwartungen\n– Probescheiben: C ist am deutlichsten und lässt kaum Platz. B zeigt nur die Figur.\n– Reihenfolge der Argumente (Vorschlag): Glas nicht erkannt, unser Fenster spiegelt, einzelne Figur nützt nichts, Streifen helfen. Die Aussicht-Karte wird beantwortet: „Schmale Streifen lassen Licht durch.“\n– Die Karte zu den Sträuchern gehört zum zweiten Argument.\n\nAntrag (Gerüst)\n– „Liebe Schulleitung, wir haben die Fenster unserer Schule geprüft.“\n– „Fenster Nummer … ist gefährlich, weil …“\n– „Vögel erkennen Glas nicht als Hindernis. Streifen helfen, eine einzelne Figur nicht.“\n– „Wir bitten um Streifen an diesem Fenster. Klasse 4…“\n\nDifferenzierung\n– Basis: Ampelkarte mit Kreuzen, Bilder zum Scheibentest, Satzanfang „Wir bitten um Streifen, weil …“; klebt Streifen.\n– Erweitert: Skizze auf der Fensterkarte, Argumentkarten ordnen, Gegenargument im Antrag beantworten.\n– Alle prüfen, testen und wechseln einmal die Station.\n\nSicherheit\n– Auf dem Schulgelände bleiben, nicht klettern, keine Kinder an höhere Fenster. Nur erreichbare Scheiben im Erdgeschoss bekleben, außen nur durch die Lehrkraft.\n– Tote oder verletzte Vögel nicht anfassen, sofort die Lehrkraft rufen.\n– Scheren sitzend benutzen. Nester und Brutstellen nicht stören [[anlvoe 6]].\n\nHinweis zum Abstand\n– Die Handbreit ist ein Startwert für die Probe. Vor dem dauerhaften Anbringen die Empfehlung eines Naturschutzverbands nachlesen.\n– Außen angebrachte Muster wirken gegen Spiegelungen in der Regel besser.\n\nWenn die Zeit knapp wird\n– Nur zwei Fenster je Gruppe prüfen.\n– Den Antrag gemeinsam an der Tafel diktieren, Streifen später kleben.",
+  "sachanalyse": "Glas als Gefahr\n– Viele Vögel sterben an Glasscheiben, weil sie Glas nicht als Hindernis erkennen [[nabzu]]\n– In Bayern steht mehr als die Hälfte der Vogelarten auf der Roten Liste, Gefahren sind unter anderem Glasscheiben, Insektengifte und Katzen [[anlvoe 4, 13, 19]]\n\nWas schützt\n– Streifen auf Glasscheiben helfen, Greifvogel-Silhouetten nützen nichts [[anlvoe 4, 13, 17]]\n– Zum Vogelschutz gehören auch Lebensräume erhalten, auf Insektengifte verzichten und Nistkästen aufhängen [[anlvoe 4, 13, 17]]\n– Auch naturnahe Gärten mit vielen Blüten und Beeren helfen [[anlvoe 4]]\n\nRechtlicher Schutz und Arten\n– Alle europäischen Vogelarten sind besonders geschützt, ihre Nester dürfen nicht entnommen oder zerstört werden [[anlvoe 6]]\n– Der Haussperling lebt gesellig in der Nähe von Menschen [[klxsperl]]\n– Blaumeise und Kohlmeise brüten in Höhlen und nehmen auch Nistkästen an [[klxmeise]]",
+  "lernvoraussetzungen": "Die Kinder kennen einige Vögel aus Schulhof und Garten und haben vielleicht schon einen Anflug an ein Fenster erlebt. Mit Karte und Lageplan zu arbeiten ist in Gruppen bekannt, ein Antrag an eine Person ist neu.",
+  "lv": {
+   "vw": [
+    {
+     "t": "auf einem Lageplan ein Fenster finden",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "Merkmale ankreuzen und zusammenzählen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "in Gruppen auf dem Schulgelände Regeln einhalten",
+     "kb": "selbst",
+     "tz": [
+      1,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Vögel sehen das Glas und passen nur nicht auf."
+    },
+    {
+     "t": "Ein Greifvogel-Aufkleber verscheucht alle Vögel."
+    },
+    {
+     "t": "Durch saubere Fenster passiert weniger."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Ampelkarte und Bilder für Kinder, die wenig schreiben",
+     "art": "diff"
+    },
+    {
+     "t": "Argumentkarten mit Gegenargument für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter spiegeln, Durchsicht, Silhouette mit Beispiel am Fenster zeigen",
+     "art": "sprache"
+    },
+    {
+     "t": "Probescheiben vorher bekleben, Weg und Begleitung klären",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann mit der Fensterkarte an den Scheiben der Schule sorgfältig drei Merkmale gefährlicher Fenster prüfen.",
+   "Der Schüler kann am Beispiel einer spiegelnden Scheibe mit eigenen Worten erklären, warum ein Vogel das Glas nicht als Hindernis bemerkt.",
+   "Der Schüler kann am Vergleich der drei Probescheiben nachvollziehbar begründen, warum dichte Streifen besser schützen als eine einzelne Greifvogel-Figur.",
+   "Der Schüler kann gemeinsam mit der Klasse für das gefährlichste Fenster mit einer Begründung einen Antrag an die Schulleitung formulieren."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Fensterkarte",
+   "s": {
+    "titel": "Fensterkarte: Gefahr für Vögel?",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "typ": "kasten",
+     "titel": "So gibst du die Ampelfarbe",
+     "text": "Kreuze an, was stimmt. **0 Kreuze:** grün. **1 Kreuz:** gelb. **2 oder 3 Kreuze:** rot.",
+     "stil": "info"
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Fenster Nr.",
+       "spiegelt",
+       "man schaut hindurch",
+       "Bäume oder Sträucher davor",
+       "Ampel"
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 6,
+     "sp": 5,
+     "kopf": true,
+     "zh": 14,
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Unser gefährlichstes Fenster ist Nummer … Schreibe, warum.",
+     "loesung": "Beispiel: Nummer 4, weil sich die Hecke darin spiegelt und Sträucher davor stehen.",
+     "niveau": 1,
+     "z": 2,
+     "lin": ""
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Jemand klebt nur eine Greifvogel-Figur auf. Warum reicht das nicht?",
+     "loesung": "Eine einzelne Figur nützt nichts. Daneben ist die Scheibe noch frei und spiegelt weiter. Streifen auf der ganzen Scheibe helfen.",
+     "niveau": 3,
+     "z": 3,
+     "lin": ""
+    }
+   ]
+  }
+ ]
+}

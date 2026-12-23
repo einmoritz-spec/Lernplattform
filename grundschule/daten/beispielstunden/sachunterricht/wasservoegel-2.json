@@ -1,0 +1,391 @@
+{
+ "thema": "sachunterricht/wasservoegel",
+ "titel": "Ein Nest, das nicht untergeht: Baumeister gesucht",
+ "kurz": "Die Kinder bauen in Gruppen die Nester von sechs Wasservögeln, prüfen sie mit Wellen, Wackeln und Suchen und stellen sie am Ufer-Tuch aus.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Ausgewählte Wasservögel in Bezug auf ihre Fortpflanzung beschreiben",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th15-s-4",
+    "t": "ausgewählte Vögel beschreiben in Bezug auf"
+   }
+  },
+  "kinderziel": "Heute bauen wir Nester für Wasservögel und testen, ob sie halten.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit der Vogelkarte",
+     "mass": "richtig",
+     "inhalt": "den Bauplatz eines Wasservogels",
+     "op": "nennen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "für den eigenen Vogel der Gruppe",
+     "erw": "für alle sechs Vögel im Vergleich"
+    },
+    "quelle": {
+     "id": "th15-s-4",
+     "t": "ausgewählte Vögel beschreiben in Bezug auf"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Naturmaterial in der Gruppe",
+     "mass": "nach den Angaben der Karte",
+     "inhalt": "ein Nestmodell",
+     "op": "bauen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "ein Boden- oder Schwimmnest mit Foto",
+     "erw": "ein aufgehängtes Halmnest oder eine Brutröhre mit Maß"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Test des Nestes",
+     "mass": "als Vermutung",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum der Bauplatz die Eier schützen könnte"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Unser Nest hält, weil …“",
+     "erw": "mit dem Vergleich, wovor der eigene und ein anderer Bauplatz schützen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Beispiel eines Nestes am Teich",
+     "mass": "mit eigenen Worten",
+     "inhalt": "zwei Regeln zum Schutz brütender Vögel",
+     "op": "nennen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den Bildern leise und Abstand",
+     "erw": "mit einem Satz, warum Stören schadet"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Wohin mit dem Ei?",
+    "min": 8,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt ein blaues Tuch (See), ein braunes Tuch (Ufer) und eine Kiste mit Sandwand aus. Legt wortlos ein Knet-Ei in die Mitte.\nFragt: „Du bist ein Wasservogel. Wo legst du dein Ei ab? Denk kurz nach, dann sag es deinem Nachbarn.“\nSammelt Orte und fragt zu jedem: „Was könnte dem Ei dort passieren?“\nKündigt an: „Heute seid ihr Nestbaumeister für sechs Vögel und testet eure Nester.“",
+    "kinder": "Sehen die Tücher an und vermuten.\nZeigen auf eine Stelle und erzählen: „Ich lege es ins Schilf.“\nNennen Gefahren: „Wasser kommt.“ „Ein Fuchs sieht es.“\nHören den Auftrag.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "blaues Tuch, braunes Tuch, Kiste mit feuchtem Sand, ein Knet-Ei"
+     }
+    ],
+    "kommentar": "Die offene Frage holt Vermutungen über Wasser und Feinde hervor, an denen die Bauten später geprüft werden."
+   },
+   {
+    "phase": "Karte lesen und planen",
+    "min": 10,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Textarbeit",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Teilt sechs Vierergruppen ein und gibt jeder eine Vogelkarte (Texte in den Notizen) und ein Foto.\nVergibt: Basis Haubentaucher, Blässhuhn, Flussregenpfeifer, Höckerschwan; Erweitert Teichrohrsänger und Eisvogel.\nLässt jede Gruppe zwei Fragen klären: „Wo baut unser Vogel? Was braucht sein Nest, damit es den Test besteht?“\nVerteilt die Aufgaben Vorlesen, Material holen, Bauen, Prüfen.",
+    "kinder": "Lesen die Karte reihum.\nSehen sich das Foto an.\nAntworten etwa: „Auf dem Wasser. Es darf nicht untergehen.“\nHolen ihr Material.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "sechs Vogelkarten, Fotos aus der App, Materialtabletts"
+     }
+    ],
+    "kommentar": "Erst den Bauplatz klären, dann bauen. So wird die Karte zur Anleitung und nicht nur vorgelesen."
+   },
+   {
+    "phase": "Nester bauen",
+    "min": 30,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Verteilt Material und zeigt kurz, wie man ein Büschel Stroh mit Bast zusammenbindet.\nGeht von Gruppe zu Gruppe und fragt: „Wo steht euer Nest später? Was passiert, wenn Wasser steigt?“\nErinnert die Gruppen Teichrohrsänger und Eisvogel an ihr Maß und gibt Maßbänder.\nKündigt 8 Minuten vor Schluss die Prüfung an.",
+    "kinder": "Binden, flechten, stecken und formen nach der Karte.\nÜberlegen und ändern ihr Nest: „Wir machen den Rand höher.“\nMessen die Röhre oder die Halme und vergleichen mit der Karte.\nLegen zwei bis drei Knet-Eier ins Nest und räumen Reste weg. Wer früher fertig ist, malt das Vogelschild.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe Material laut Karte, Stroh, Bast, Zweige, Knete"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Beim Bauen müssen die Kinder Ort, Form und Material zusammendenken. Die Probleme, die auftreten, machen die Besonderheit des Nestes erfahrbar.",
+    "auftrag": [
+     "30 Minuten",
+     "Baut das Nest eures Vogels.",
+     "Vierergruppe mit Aufgaben",
+     "Vogelkarte, Foto, Lehrkraft",
+     "Fertig, wenn das Nest steht und die Eier darin liegen.",
+     "Prüft mit dem Test auf eurer Karte.",
+     "Nest und Vogelschild"
+    ]
+   },
+   {
+    "phase": "Nestprüfung",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Versuch",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Stellt Wanne mit Wasser für die Haubentaucher an einen eigenen Tisch.\nOrdnet Prüfpaare zu: Haubentaucher mit Blässhuhn, Teichrohrsänger mit Flussregenpfeifer, Höckerschwan mit Eisvogel.\nErklärt: Die Gastgruppe liest den Test, macht ihn vor, die andere Gruppe beobachtet; nach 5 Minuten Wechsel.\nFragt bei Scheitern: „Was würdet ihr ändern?“ und lässt kurz nachbessern.",
+    "kinder": "Gehen zu ihrer Partnergruppe.\nMachen Wellen, wackeln an den Halmen, suchen aus drei Schritten, legen die Gruppe in den Ring.\nMelden: „Die Eier rollen runter.“ oder „Wir haben die Kiesel-Eier kaum gefunden.“\nBessern nach.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Wanne, Handtuch, Maßband"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die Tests machen aus einem Bastelergebnis eine Prüfung: Hält das Nest, was der Bauplatz verlangt? Partnergruppen sorgen für einen fremden Blick.",
+    "auftrag": [
+     "2 mal 5 Minuten",
+     "Prüft das Nest eurer Partnergruppe.",
+     "Zwei Vierergruppen",
+     "Testzeile auf der Vogelkarte",
+     "Fertig, wenn beide Nester getestet sind.",
+     "Sagt, ob der Test bestanden ist, und einen Tipp.",
+     "Nestprüfung"
+    ]
+   },
+   {
+    "phase": "Ausstellung am Ufer",
+    "min": 18,
+    "soz": [
+     "kl",
+     "ga"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1,
+     2,
+     3
+    ],
+    "lehrer": "Legt das blaue und das braune Tuch als Landschaft aus, mit Sandkiste als Steilufer.\nLässt jede Gruppe ihr Nest an die passende Stelle stellen und in zwei Sätzen vorstellen: „Unser Vogel baut …, weil oder damit …“\nFragt nach jeder Gruppe: „Wovor ist dieses Nest wohl geschützt? Wovor nicht?“\nVergleicht zum Schluss: „Welche zwei Nester liegen ganz verschieden?“",
+    "kinder": "Stellen ihr Nest hin und erklären: „Unser Haubentauchernest schwimmt auf dem Wasser.“\nZuhörende stellen eine Frage.\nVermuten: „Die Röhre ist hoch über dem Wasser.“ „Bei Hochwasser kann es trotzdem nass werden.“\nVergleichen etwa Röhre und Kiesbett.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "die sechs Nester, Tücher, Sandkiste, Vogelschilder"
+     }
+    ],
+    "kommentar": "In der gemeinsamen Landschaft werden die Bauplätze nebeneinander sichtbar. Die Vermutungen zum Schutz werden als Vermutungen benannt."
+   },
+   {
+    "phase": "Forscherheft: Sechs Bauplätze",
+    "min": 4,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Hefteintrag"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Schreibt die sechs Vögel an und lässt jedes Kind drei Vögel mit ihrem Bauplatz ins Heft schreiben.\nHilft mit den Wortkarten.",
+    "kinder": "Schreiben etwa „Haubentaucher: auf dem Wasser. Eisvogel: in der Röhre.“\nWer schnell ist, schreibt alle sechs.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel, Wortkarten, Hefte"
+     }
+    ],
+    "kommentar": "Drei Bauplätze im eigenen Heft sichern für jedes Kind, dass Wasservögel an ganz verschiedenen Orten brüten.",
+    "auftrag": [
+     "4 Minuten",
+     "Schreibe zu drei Vögeln den Bauplatz auf.",
+     "Allein",
+     "Tafel, Wortkarten",
+     "Fertig, wenn drei Vögel mit Ort im Heft stehen.",
+     "Vergleiche mit den Vogelschildern.",
+     "Forscherheft"
+    ]
+   },
+   {
+    "phase": "Reflexion: Leise am Ufer",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Exit-Ticket"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Erzählt: „Du entdeckst am Teich ein Nest im Schilf. Was tust du?“\nSammelt Regeln und schreibt drei auf ein Schild an der Ausstellung.\nGibt jedem Kind einen kleinen Zettel: „Male oder schreibe deine wichtigste Regel.“\nFragt: „Warum haben wir Knet-Eier und kein echtes Nest aus der Natur geholt?“",
+    "kinder": "Antworten: „Ich gehe nicht näher.“\nFormulieren: „Abstand halten. Leise sein. Mit dem Fernglas schauen.“\nFüllen den Zettel aus und kleben ihn zum Nest.\nErklären: „Sonst stört man die Vögel und die Eier werden vielleicht nicht ausgebrütet.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Schild, Zettel, Stifte"
+     }
+    ],
+    "kommentar": "Die Regeln knüpfen an das eigene gebaute Nest an: Wer weiß, wie viel Arbeit und wie versteckt ein Nest ist, versteht, warum man Abstand hält."
+   }
+  ],
+  "material": "Für alle: blaues Tuch, braunes Tuch, Kiste mit feuchtem Sand als Steilufer, trockenes Stroh oder Schilfmatte vom Baumarkt, Bast, trockene Zweige, Knete (für etwa 20 kleine Eier), Scheren, Handtücher\nHaubentaucher: Wanne mit Wasser, trockene Halme, Bast. Teichrohrsänger: Kiste mit Sand, 3 Stöcke als Halme (etwa 40 cm), Bast, Gras\nBlässhuhn: flache Kiste, Halme zum Aufstellen in Knete, Zweige. Flussregenpfeifer: Tablett mit Kies\nHöckerschwan: viele Zweige, Maßband, freier Platz für einen Ring von 2 m. Eisvogel: 4 bis 6 Papprollen, Klebeband, kleine Schachtel als Nistkammer, Maßband, Sandkiste\n6 Vogelkarten (Texte in den Notizen), 6 Fotos aus den Bildern zum Thema, 6 leere Vogelschilder, Stifte, Wortkarten Schilf, Ufer, Wasser, Kies, Röhre, Zettel, Fernglas zum Zeigen\nVorher ausprobieren: Das Strohfloß muss mit drei haselnussgroßen Knet-Eiern mindestens 5 Minuten schwimmen",
+  "notizen": "Didaktischer Schwerpunkt\n– Brüten ist der Kern, nicht die Futtersuche. Die Modelle sind vereinfacht, echte Nester sehen anders aus.\n– Welchen Schutz ein Bauplatz bietet, ist in dieser Stunde eine Vermutung der Kinder, die man an Modellen überlegt.\nVogelkarten (Text und Test)\n– Haubentaucher: „Ich lege meine Eier in ein Nest, das auf dem Wasser schwimmt.“ Test: Nest in die Wanne, leichte Wellen. Bleiben die Eier trocken liegen?\n– Teichrohrsänger: „Ich hänge mein Nest an Schilfhalme.“ Test: Halme sanft schütteln. Bleiben die Eier drin?\n– Blässhuhn: „Ich verstecke mein Nest zwischen Uferpflanzen.“ Test: Aus drei Schritten schauen. Sieht man die Eier?\n– Flussregenpfeifer: „Ich baue kein Nest. Meine Eier liegen zwischen Kieseln.“ Test: Färbt die Eier mit Knete wie Kiesel. Findet die andere Gruppe sie aus drei Schritten?\n– Höckerschwan: „Mein Nest am Boden am Ufer kann 2 Meter breit sein.“ Test: Messt den Ring. Wie viele Kinder passen hinein?\n– Eisvogel: „Ich grabe eine Röhre in ein steiles Ufer, 50 bis 90 Zentimeter lang, hinten ist die Nistkammer.“ Test: Röhre mindestens 50 cm in der Sandkiste, Öffnung hoch über dem Wassertuch. Kommt ein Kinderarm bis zur Kammer?\nTafelbild\n– Überschrift: Wo brüten Wasservögel?\n– Auf dem Wasser: Haubentaucher. Im Schilf: Teichrohrsänger. Versteckt am Ufer: Blässhuhn. Zwischen Kieseln: Flussregenpfeifer. Groß am Ufer: Höckerschwan. In der Röhre: Eisvogel.\n– Am Nest: Abstand, leise, nichts anfassen.\nDifferenzierung\n– Basis: Boden- und Schwimmnester mit Foto, Satzanfang beim Vorstellen.\n– Erweitert: Halmnest und Brutröhre mit Maßen, dazu der Vergleich, wovor die Bauplätze schützen.\nSicherheit\n– Nur gekauftes oder trockenes Material, nichts Lebendes aus dem Schilf und keine echten Nester, Federn oder Eier.\n– Heu vermeiden, falls Kinder Heuschnupfen haben. Nach dem Bauen Hände waschen.\n– Wasser sofort aufwischen.\nWenn die Zeit knapp wird\n– Die Partnerprüfung entfällt, jede Gruppe zeigt ihren Test bei der Ausstellung.",
+  "sachanalyse": "Bauplätze der Nester\n– Haubentaucher legen die Eier in ein schwimmendes Nest [[tpw 78–79]]\n– Teichrohrsänger verankern ihr Nest an Schilfhalmen [[tpw 114–117]]\n– Das Blässhuhn brütet versteckt in der Ufervegetation [[tpw 88–89]]\n– Der Flussregenpfeifer baut kein Nest, seine Eier liegen zwischen Kieseln [[tpw 90–93]]\n– Der Höckerschwan baut am Ufer ein Bodennest, das bis zu 2 m groß ist [[tpw 64–65]]\n– Der Eisvogel gräbt in Steilufern eine 50 bis 90 cm lange Brutröhre [[tpw 112–113]]\nSchutz und Gefahren\n– Die Wasserralle schützt ihr Nest mit einem haubenartigen Dach aus Pflanzen [[tpw 88–89]]\n– Beim Eisvogel führen strenge Winter und Hochwasser in der Brutzeit zu starken Verlusten [[tpw 112–113]]\n– Wer Wasservögel an ihren Nestern stört, gefährdet den Bruterfolg [[tpw 48]] [[tpw 51–52]]",
+  "lernvoraussetzungen": "Die Kinder haben Enten und Schwäne am Wasser gesehen und wissen, dass Vögel Eier legen. Dass es schwimmende, hängende oder in Ufer gegrabene Nester gibt, kennen viele nicht. Bauen in Gruppen ist bekannt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "wissen, dass Vögel Eier legen und bebrüten",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "eine kurze Karte lesen und danach bauen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "in der Gruppe Aufgaben teilen",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "leise beobachten und Abstand halten",
+     "kb": "selbst",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Alle Vögel bauen ihr Nest auf Bäumen."
+    },
+    {
+     "t": "Ein Nest ist immer eine runde Schale aus Zweigen."
+    },
+    {
+     "t": "Ein Nest auf dem Wasser geht sofort unter."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Teichrohrsänger und Eisvogel nur an sichere Gruppen",
+     "art": "diff"
+    },
+    {
+     "t": "Foto und Satzanfang für Basisgruppen",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter Schilf, Ufer, Kies, Röhre am Modell zeigen",
+     "art": "sprache"
+    },
+    {
+     "t": "Material je Gruppe vorher auf Tabletts legen und das Floß testen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann mit der Vogelkarte richtig den Bauplatz eines Wasservogels nennen.",
+   "Der Schüler kann mit Naturmaterial in der Gruppe nach den Angaben der Karte ein Nestmodell bauen.",
+   "Der Schüler kann beim Test des Nestes als Vermutung begründen, warum der Bauplatz die Eier schützen könnte.",
+   "Der Schüler kann am Beispiel eines Nestes am Teich mit eigenen Worten zwei Regeln zum Schutz brütender Vögel nennen."
+  ]
+ },
+ "blaetter": []
+}

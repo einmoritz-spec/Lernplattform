@@ -1,0 +1,400 @@
+{
+ "thema": "sachunterricht/nahrungskette",
+ "titel": "Unter dem Laub: die stille Müllabfuhr der Natur",
+ "kurz": "Draußen verfolgen die Kinder, wie Laub zerfällt, finden Zersetzer und schließen die Nahrungskette mit Fundstücken zum Kreislauf.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Beziehungen zwischen Lebewesen und abgestorbenem Material erkunden und als Kreislauf darstellen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-3",
+    "t": "Beziehungen zwischen Lebewesen im Ökosystem Wald erkennen und darstellen"
+   }
+  },
+  "kinderziel": "Heute finden wir heraus, was mit einem Blatt passiert, wenn es niemand mehr frisst, solange es lebt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Fundstücken aus der Laubschicht",
+     "mass": "nachvollziehbar",
+     "inhalt": "Blätter vom frischen Laub bis zu den Krümeln",
+     "op": "ordnen"
+    },
+    "th": [
+     "methode",
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit drei Stufen: ganz, angefressen, nur noch Gerippe oder Krümel",
+     "erw": "mit mindestens fünf Stufen und einem Merkmal je Stufe"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Becherlupe, Pinsel und Tierkarten",
+     "mass": "behutsam",
+     "inhalt": "Kleintiere in der Laubschicht",
+     "op": "bestimmen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "durch Vergleichen mit dem Bild auf der Tierkarte und Zählen der Beine",
+     "erw": "mit der Angabe, ob das Tier Totes frisst oder andere Tiere jagt"
+    },
+    "quelle": {
+     "id": "th26-s-3",
+     "t": "den Wald als Lebensraum erkunden"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am eigenen Kreislaufbild aus Fundstücken und Karten",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "wie aus einem toten Blatt etwas wird, das Pflanzen wieder aufnehmen können"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den Satzstreifen am Kreis",
+     "erw": "ohne Satzstreifen und mit dem Wort Mineralstoffe"
+    },
+    "quelle": {
+     "id": "th26-s-3",
+     "t": "Beziehungen zwischen Lebewesen im Ökosystem Wald erkennen und darstellen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Vergleich von Nahrungskette und Kreislauf",
+     "mass": "mit einem Beispiel",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "was ohne Zersetzer geschehen würde"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Ohne Zersetzer würde …“",
+     "erw": "mit dem Unterschied zwischen Kette und Kreislauf und den Folgen für die Pflanzen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Die Kette hört auf",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Vormachen"
+    ],
+    "tz": [],
+    "lehrer": "Versammelt die Klasse an einer Hecke oder unter Bäumen. Legt mit Karten die Kette Blatt, Raupe, Singvogel auf ein Tuch.\nHält ein ganzes und ein zerfressenes altes Blatt daneben.\nFragt: „Dieses Blatt hat niemand gefressen, solange es grün war. Im Herbst ist es gefallen. Hört die Kette hier auf?“\nFragt: „Wo ist das Laub vom vorletzten Jahr?“\nSammelt Vermutungen und schreibt die Forscherfrage auf eine Tafel: Wer räumt hier auf?",
+    "kinder": "Lesen die Kette mit „wird gefressen von“.\nBetrachten die zwei Blätter.\nVermuten, zum Beispiel „weggeweht“, „verfault“, „Tiere fressen es“, „es wird zu Erde“.\nLesen die Forscherfrage.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Kartensatz Blatt, Raupe, Singvogel; 2 Vergleichsblätter; Tuch; kleine Tafel"
+     }
+    ],
+    "kommentar": "Die bekannte Nahrungskette stößt an eine Grenze: Was nicht lebend gefressen wird, verschwindet trotzdem. Das macht die Suche nach den Zersetzern zu einer echten Frage."
+   },
+   {
+    "phase": "Laubschichten erforschen",
+    "min": 18,
+    "soz": [
+     "ga"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Erkunden",
+     "Beobachten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zeigt an einer Stelle, wie man die Schichten mit den Fingern vorsichtig abhebt, und nennt die Grenzen des Forschungsgebiets.\nSagt: „Legt von oben nach unten: Was oben lag, kommt links aufs Tuch.“\nFragt an den Gruppen: „Woran erkennst du, dass dieses Blatt älter ist?“ und „Wohin ist der fehlende Teil gekommen?“",
+    "kinder": "Heben in ihrem Feld Schicht für Schicht ab und legen die Funde in eine Reihe auf das weiße Tuch.\nBeschreiben: „Oben sind die Blätter ganz, unten sind Löcher, ganz unten ist dunkle Erde.“\nLegen Zahlenkärtchen an die Stufen.\nKleine Tiere bleiben zunächst in der Schale.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe: weißes Tuch, Schale, Stufenkärtchen 1 bis 5"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die Reihe von oben nach unten zeigt den Abbau als Vorgang, den ein einzelnes Blatt in einer Stunde nicht zeigen kann. Auf dem weißen Tuch werden auch feine Reste sichtbar.",
+    "auftrag": [
+     "18 Minuten",
+     "Legt die Funde von frisch bis krümelig.",
+     "In der Vierergruppe: zwei heben ab, zwei legen, dann tauschen",
+     "Stufenkärtchen, Forscherkarte",
+     "Fertig, wenn jede Stufe mindestens ein Fundstück hat.",
+     "Zeigt der Nachbargruppe eure Reihe, sie sagt, ob die Folge passt.",
+     "Laubschichten ordnen"
+    ]
+   },
+   {
+    "phase": "Wer wohnt im Laub?",
+    "min": 20,
+    "soz": [
+     "ga"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Erkunden",
+     "Recherche"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Macht vor: Tier mit dem Pinsel in die Becherlupe schieben, nie mit den Fingern greifen, Becher in den Schatten.\nVerteilt je Gruppe die Tierkarten.\nFragt: „Was frisst dieses Tier, laut Karte?“ und „Wer könnte dieses Tier fressen?“\nRegt an: „Legt von einem toten Blatt aus eine neue Kette.“",
+    "kinder": "Suchen in der Schale und in der untersten Schicht, setzen höchstens drei Tiere in Becherlupen.\nVergleichen mit den Tierkarten, zählen Beine.\nLegen eine Kette, zum Beispiel totes Blatt, Assel, Spinne.\nWer kein Tier findet, sucht Spuren: Löcher, Fraßränder, weiße Pilzfäden.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe: 3 Becherlupen, 2 Pinsel, 1 Satz Tierkarten"
+     }
+    ],
+    "kommentar": "Die Kinder sehen die Zersetzer selbst und erfahren, dass auch am toten Blatt eine Nahrungskette beginnt. Die Karten liefern, was man in wenigen Minuten nicht beobachten kann, nämlich die Nahrung.",
+    "auftrag": [
+     "20 Minuten",
+     "Fangt behutsam Tiere, bestimmt sie und legt eine Kette.",
+     "In der Gruppe, jedes Kind nimmt einmal den Pinsel",
+     "Tierkarten mit Bild, Beinzahl und Nahrung",
+     "Fertig, wenn mindestens ein Tier oder eine Spur bestimmt ist und eine Kette liegt.",
+     "Lest die Kette mit „wird gefressen von“.",
+     "Bodentiere und neue Kette"
+    ]
+   },
+   {
+    "phase": "Tiere zurück, Hände waschen",
+    "min": 7,
+    "soz": [
+     "ga"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Sagt an: „Jedes Tier kommt dorthin zurück, wo es war. Die Blätter decken es wieder zu. Zwei Fundstücke behaltet ihr für den Kreis.“\nKontrolliert die Becher und schickt die Gruppen nacheinander zum Händewaschen.",
+    "kinder": "Setzen die Tiere zurück und decken die Stelle zu.\nWählen zwei Fundstücke aus.\nSäubern Becher und Pinsel und waschen die Hände mit Seife.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Wasser, Seife, Handtücher oder der Waschraum"
+     }
+    ],
+    "kommentar": "Das sorgsame Zurücksetzen gehört zum Forschen an Lebewesen. Der Weg zum Waschraum bringt zugleich Bewegung vor der Gesprächsarbeit."
+   },
+   {
+    "phase": "Vom toten Blatt zurück zur Pflanze",
+    "min": 15,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Tafelbild entwickeln",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Zieht mit Kreide einen großen Kreis mit Pfeilen. Legt die Stationskarten ungeordnet daneben.\nErklärt: „Was die Tiere zerkleinert haben, bauen Pilze und Bakterien weiter ab, zu Kohlenstoffdioxid, Wasser und Mineralstoffen. Die kleinsten von ihnen sieht man nicht.“\nFragt: „Wer braucht Wasser und Mineralstoffe?“\nLässt jede Gruppe ein bis zwei Fundstücke an die passende Stelle legen.\nFragt: „Woher kommt die Kraft, die alles antreibt?“ und legt eine Sonne in die Mitte.",
+    "kinder": "Ordnen als Klasse die sechs Stationskarten am Kreis.\nAntworten: „Der Baum braucht sie. Dann wachsen neue Blätter.“\nLegen Fundstücke dazu: frisches Blatt, angefressenes Blatt, Krümel.\nNennen: „die Sonne“.\nStellen die Satzstreifen an die Pfeile.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Kreide, 6 Stationskarten, 4 Satzstreifen, Sonnenkarte, Fundstücke"
+     }
+    ],
+    "kommentar": "Aus Fundstücken und Karten wird ein Bild, in dem sich die Kette schließt. Pilze und Bakterien kommen als Karte hinzu, weil die Kinder sie nicht wie die Tiere sehen können.",
+    "auftrag": [
+     "15 Minuten",
+     "Legt Karten und Fundstücke zu einem Kreislauf.",
+     "Alle gemeinsam, jede Gruppe legt ihre Funde",
+     "Kreidekreis mit Pfeilen, Satzstreifen",
+     "Fertig, wenn der Kreis keine Lücke hat.",
+     "Ein Kind geht den Kreis ab und liest, die Klasse prüft.",
+     "Kreislaufbild aus Fundstücken"
+    ]
+   },
+   {
+    "phase": "Und ohne Zersetzer?",
+    "min": 12,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Think-Pair-Share",
+     "Rollenspiel"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Gibt jedem Paar 2 Minuten: „Erklärt euch den Kreis, jeder die Hälfte.“\nNimmt dann die Karten „Bodentiere“ und „Pilze und Bakterien“ vom Kreis.\nFragt: „Stellt euch viele Jahre ohne sie vor. Was liegt hier? Was fehlt den Pflanzen?“\nFragt: „Was ist der Unterschied zwischen unserer ersten Kette und diesem Kreis?“",
+    "kinder": "Erklären zu zweit den Kreis.\nVermuten: „Das Laub stapelt sich.“, „Die Mineralstoffe bleiben in den Blättern stecken.“, „Den Pflanzen fehlt Nachschub.“\nVergleichen: „Die Kette hat ein Ende, beim Kreis geht es weiter.“\nSagen den Satz „Ohne Zersetzer würde …“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Kreislaufbild am Boden"
+     }
+    ],
+    "kommentar": "Das Wegnehmen der Karten macht die Aufgabe der Zersetzer begreifbar. Weil niemand den Versuch durchführen kann, bleiben die Antworten ausdrücklich Vermutungen mit Begründung.",
+    "auftrag": [
+     "12 Minuten",
+     "Erklärt den Kreis und überlegt, was ohne Zersetzer geschähe.",
+     "Zu zweit, dann alle",
+     "Kreislaufbild, Satzanfang „Ohne Zersetzer würde …“",
+     "Fertig, wenn du einen Satz mit Begründung sagen kannst.",
+     "Das Partnerkind prüft: Ist ein Grund dabei?",
+     "Erklären und begründen"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Zeigt wieder auf die Tafel mit der Forscherfrage: „Wer räumt hier auf?“\nFragt: „Jemand will jedes Jahr alles Laub unter der Hecke wegfegen. Was sagst du ihm?“\nLässt mit dem Daumen einschätzen: „Ich kann erklären, warum aus der Kette ein Kreis wird.“\nFotografiert das Bild am Boden.",
+    "kinder": "Antworten: „Asseln, Würmer, Pilze und Bakterien.“\nRaten: „Unter der Hecke soll etwas liegen bleiben, sonst fehlt den Tieren Nahrung und dem Boden Nachschub.“\nSchätzen sich ein.\nBetrachten noch einmal das Kreisbild.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Forscherfrage, Kamera der Schule"
+     }
+    ],
+    "kommentar": "Die Laubfrage überträgt das Gelernte auf eine Entscheidung im eigenen Umfeld. Das Foto sichert das Bodenbild für das Heft oder den Klassenraum."
+   }
+  ],
+  "material": "Je Gruppe (6 Gruppen): 1 weißes Tuch oder Bettlakenstück, 1 helle Schale, 3 Becherlupen, 2 weiche Pinsel, Stufenkärtchen 1 bis 5 (Basis nur 1 bis 3 mit „ganz“, „angefressen“, „Gerippe oder Krümel“), 1 Forscherkarte, 1 Satz Tierkarten\nTierkarten (mit Foto oder Skizze aus einem Bestimmungsbuch):\n– „Assel: 14 Beine. Frisst abgestorbene Pflanzen.“\n– „Regenwurm: keine Beine. Zieht Blätter in den Boden und frisst sie.“\n– „Tausendfüßer: an den meisten Körperringen 4 Beine. Frisst vor allem abgestorbene Pflanzen.“\n– „Schnecke: keine Beine. Frisst lebende und abgestorbene Pflanzen.“\n– „Spinne: 8 Beine. Jagt andere Tiere.“\n– „Hundertfüßer: an jedem Körperring 2 Beine. Jagt andere Tiere.“\n– „Unbekannt: Zeichne oder beschreibe es.“\nForscherkarte Basis: „Ordnet in 3 Stufen. Sucht das Tier auf der Karte.“ Erweitert: „Ordnet in 5 Stufen und nennt je ein Merkmal. Sagt bei jedem Tier: Frisst es Totes oder jagt es? Überlegt: Was ist in der Kette anders als im Kreis?“\nKreis: Kreide; 6 Stationskarten „Pflanze mit grünen Blättern“, „Blatt fällt ab“, „Bodentiere zerkleinern“, „Pilze und Bakterien bauen ab“, „Kohlenstoffdioxid, Wasser, Mineralstoffe“, „Pflanze nimmt sie auf“; 1 Sonnenkarte\n4 Satzstreifen (Basis): „Das Blatt fällt auf den Boden.“, „Tiere fressen und zerkleinern es.“, „Pilze und Bakterien bauen die Reste ab.“, „Die Pflanze nimmt Wasser und Mineralstoffe wieder auf.“\nAußerdem: Kartensatz „Blatt, Raupe, Singvogel“, 2 Vergleichsblätter, kleine Tafel, Kamera, Seife und Handtücher, Erste-Hilfe-Tasche",
+  "notizen": "Didaktischer Schwerpunkt\n– Nicht wer wen frisst, sondern was mit Abgestorbenem geschieht: Die Kette wird zum Kreislauf.\n– Tiere zerkleinern, Pilze und Bakterien bauen weiter ab. Pflanzen nehmen Wasser und Mineralstoffe auf, sie fressen keine Erde.\n– Schnecken fressen auch lebende Pflanzen. Ein Tier kann also in zwei Ketten vorkommen.\nDifferenzierung\n– Basis: drei Stufen, Tiere über das Bild finden, Satzstreifen am Kreis, Satzanfang.\n– Erweitert: fünf Stufen mit Merkmalen, Fresser und Jäger unterscheiden, Kette und Kreis vergleichen.\n– Alle heben ab, fangen, legen und erklären.\nSicherheit\n– Stelle vorher prüfen: keine Scherben, Spritzen, Hundekot oder Giftpflanzen.\n– Keine Pilze anfassen oder in den Mund nehmen. Hände nicht ins Gesicht, danach gründlich waschen. Kinder mit offenen Wunden tragen Handschuhe.\n– Nach dem Lerngang auf Zecken hinweisen und die Eltern informieren.\n– Tiere nur mit dem Pinsel bewegen, in den Schatten stellen und zurücksetzen.\nVorbereitung\n– Eine Stelle mit altem Laub unter Hecke oder Bäumen suchen und je Gruppe ein Feld abstecken. Selbst nachsehen, ob Schichten und Tiere zu finden sind, am besten nach feuchtem Wetter.\n– Bei Regen oder ohne passende Stelle: je Gruppe einen Eimer Laubstreu in den Raum holen und danach zurückbringen.\n– Falls die Klasse schon Waldboden untersucht hat, den Einstieg kurz halten und die neue Kette am toten Blatt betonen.\nWenn die Zeit knapp wird\n– Nur drei Stufen legen. „Und ohne Zersetzer?“ als Gespräch ohne Partnerphase.",
+  "sachanalyse": "Abbauen\n– Pflanzliche und tierische Abfälle werden von Tieren zerkleinert [[lkb 133]]\n– Bakterien und Pilze bauen sie zu Kohlenstoffdioxid, Wasser und Mineralstoffen ab [[lkb 133]]\n– Destruenten sind abbauende Organismen, die sich von abgestorbener Substanz ernähren [[lkb 133]]\n– Zersetzer verwandeln abgestorbene Substanz wieder in die Ausgangsbestandteile zurück [[sglnk]]\n– Manche Nahrungsketten beginnen nicht bei einer lebenden Pflanze, sondern beim abgestorbenen Bestandsabfall [[sknn]]\n\nDer Kreislauf und sein Antrieb\n– Pflanzen bauen mit Sonnenenergie aus Wasser und Kohlenstoffdioxid Biomasse auf [[lkb 133]]\n– Betrieben wird das System durch die Energie der Sonne [[lkb 133]]\n\nBeispiele draußen\n– Die Spanische Wegschnecke trägt als Pflanzenfresserin wesentlich zur Humusbildung bei [[gaf 55]]\n– Spinnen und Laufkäfer ernähren sich räuberisch von anderen Tieren [[lkb 133]]\n– In modrigen Stämmen finden Salamander und Kröte Unterschlupf [[wf 53]]",
+  "lernvoraussetzungen": "Die Kinder können eine Nahrungskette legen und den Pfeil als „wird gefressen von“ lesen. Sie wissen, dass Pflanzen Licht und Wasser brauchen. Regeln für das Arbeiten im Freien sind besprochen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "eine Nahrungskette in der richtigen Leserichtung legen",
+     "kb": "sach",
+     "tz": [
+      3,
+      4
+     ]
+    },
+    {
+     "t": "Funde nach einem Merkmal ordnen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "mit kleinen Tieren behutsam umgehen",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "in der Vierergruppe im Freien zusammenarbeiten",
+     "kb": "selbst",
+     "tz": [
+      1,
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Das alte Laub wird weggeweht oder verschwindet von allein."
+    },
+    {
+     "t": "Eine Nahrungskette endet beim letzten Räuber."
+    },
+    {
+     "t": "Pflanzen fressen Erde."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Drei oder fünf Stufen beim Ordnen anbieten",
+     "art": "diff"
+    },
+    {
+     "t": "Forscherkarte mit Zusatzfragen für schnelle Gruppen",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter Zersetzer und Mineralstoffe am Kreis erklären",
+     "art": "sprache"
+    },
+    {
+     "t": "Becherlupen, Pinsel und helle Tücher je Gruppe",
+     "art": "material"
+    },
+    {
+     "t": "Forschungsfelder vorher prüfen und abstecken",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann mit Fundstücken aus der Laubschicht nachvollziehbar Blätter vom frischen Laub bis zu den Krümeln ordnen.",
+   "Der Schüler kann mit Becherlupe, Pinsel und Tierkarten behutsam Kleintiere in der Laubschicht bestimmen.",
+   "Der Schüler kann am eigenen Kreislaufbild aus Fundstücken und Karten mit eigenen Worten erklären, wie aus einem toten Blatt etwas wird, das Pflanzen wieder aufnehmen können.",
+   "Der Schüler kann am Vergleich von Nahrungskette und Kreislauf mit einem Beispiel begründen, was ohne Zersetzer geschehen würde."
+  ]
+ },
+ "blaetter": []
+}

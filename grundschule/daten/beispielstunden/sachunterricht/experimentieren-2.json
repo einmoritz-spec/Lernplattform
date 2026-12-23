@@ -1,0 +1,327 @@
+{
+ "thema": "sachunterricht/experimentieren",
+ "titel": "Die verschlossene Kiste: Forschen, ohne hineinzusehen",
+ "kurz": "Die Kinder kippen, horchen und stochern, zeichnen ein Modell vom Inneren einer Kiste und überarbeiten es, ohne sie je zu öffnen.",
+ "klasse": "3",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Zum unsichtbaren Inneren einer Kiste ein Modell zeichnen und es nach neuen Beobachtungen überarbeiten",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "pr-nawi-dah1",
+    "t": "erste Modellvorstellungen von Naturphänomenen aufbauen (z.B. Naturphänomene in einfachen Prinzipmodellen wiedererkennen) sowie den interpretativen Charakter von Wissen und Modellen (als keine 1:1 Abbilder der Realität) erkennen"
+   }
+  },
+  "kinderziel": "Heute finden wir heraus, wie eine Kiste innen aussieht, ohne sie zu öffnen.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Kippen und Horchen an der verschlossenen Kiste",
+     "mass": "nachvollziehbar",
+     "inhalt": "eine erste Vermutung über ihr Inneres",
+     "op": "zeichnen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Blick von oben als vorgezeichnetem Rahmen und dem Satz „Hier stößt die Murmel an.“",
+     "erw": "mit zwei verschiedenen Entwürfen, die beide zu den Geräuschen passen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit den Marken des Stabes",
+     "mass": "folgerichtig",
+     "inhalt": "die eigene Modellzeichnung",
+     "op": "überarbeiten"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit der Bildkarte als Vergleich und einem Kreuz für jede Stabmarke",
+     "erw": "mit einer Vorhersage zum Stabtest, bevor gestochert wird"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "im Vergleich mit der Partnergruppe",
+     "mass": "mit einer Beobachtung als Beleg",
+     "inhalt": "ein gemeinsames Modell",
+     "op": "begründen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Wir haben gehört, dass …“",
+     "erw": "mit dem Ergebnis, das gegen das eigene Modell spräche"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Beispiel der ungeöffneten Kiste",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum ein Modell gut passen und trotzdem falsch sein kann"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Ganz sicher sind wir nicht, weil …“",
+     "erw": "mit einem weiteren Beispiel, bei dem man nicht hineinschauen kann"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Das Geheimnis",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [],
+    "lehrer": "Kippt wortlos die zugeklebte Vorführschachtel langsam hin und her. Man hört die Murmel rollen und anstoßen.\nFragt: „Was ist da drin?“ Und weiter: „Wie sieht sie innen wohl aus?“\nSagt: „Diese Kisten werden nicht geöffnet, auch nicht am Ende. Wie können wir trotzdem etwas herausfinden?“\nSchreibt an: Wie sieht die Kiste innen aus?",
+    "kinder": "Horchen mit geschlossenen Augen.\nVermuten: „Eine Kugel.“ „Da ist etwas im Weg, sie klackt früher.“\nSchlagen vor: kippen, horchen, schütteln.\nLesen die Forscherfrage.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "zugeklebte Vorführschachtel mit Murmel und zwei kurzen Wänden"
+     }
+    ],
+    "kommentar": "Das Verbot zu öffnen ist kein Trick, sondern der Kern: Die Kinder müssen aus Hinweisen schließen, so wie Forschende, die etwas nicht direkt sehen können."
+   },
+   {
+    "phase": "Erste Vermutung",
+    "min": 10,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden",
+     "Schreiben"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Gibt jeder Gruppe eine Kiste und ein Blatt, auf dem der Umriss der Kiste und die Löcher L und R schon gezeichnet sind. Die Löcher sind noch zugeklebt.\nZeigt: Die Kiste bleibt flach und wird sanft gekippt, ein Ohr nah heran.\nSagt: „Zeichnet mit Bleistift, was ihr von oben sehen würdet. Radiert später nichts weg.“\nLegt nach 4 Minuten die Bildkarte zu den Gruppen, die noch keine Idee haben.",
+    "kinder": "Geben die Kiste reihum weiter. Jedes Kind kippt einmal und sagt, was es hört.\nFragen sich: „Rollt die Murmel überall durch? Wo stoppt sie?“\nZeichnen ihre Vermutung. Wer nicht zeichnet, kippt zur Kontrolle noch einmal.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe eine Kiste und ein Umrissblatt, Bleistift, Bildkarte als Hilfe"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die erste Zeichnung wird festgehalten, bevor neue Hinweise kommen. Nur so sehen die Kinder später, was sich geändert hat.",
+    "auftrag": [
+     "8 Minuten",
+     "Kippt die Kiste, horcht und zeichnet eure Vermutung.",
+     "In der Vierergruppe, die Kiste geht reihum",
+     "Umriss auf dem Blatt, Bildkarte",
+     "Fertig, wenn ihr eine Zeichnung habt und jeder sie erklären kann.",
+     "Kippt noch einmal: Passt die Zeichnung zum Klang?",
+     "Erste Vermutung"
+    ]
+   },
+   {
+    "phase": "Neuer Hinweis: der Stab",
+    "min": 10,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch",
+     "Beobachten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Zeigt an der Vorführschachtel: Bleistift unter die hintere Kante, die Murmel rollt nach vorn. Stab ins Loch schieben, bis er anstößt, mit zwei Fingern am Loch festhalten, herausziehen.\nZeigt: Den Stab auf das Blatt legen, die Finger an den Rand bei diesem Loch, an der Spitze ein Kreuz machen.\nVerteilt die Stäbe und erlaubt, das Klebeband über den Löchern zu lösen.\nFragt an den Tischen: „Passt das Kreuz zu eurer Zeichnung? Was müsst ihr ändern?“",
+    "kinder": "Stochern durch L und dann durch R, je ein anderes Kind.\nÜbertragen beide Marken als Kreuze auf das Blatt.\nÄndern die Zeichnung mit Rotstift. Das Alte bleibt sichtbar.\nKippen noch einmal und prüfen, ob die neue Zeichnung auch zum Rollen passt.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe ein stumpfer Holzstab, ein Bleistift als Unterlage, Rotstift, Testkarte für Erweitert"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Ein Hinweis, der nicht zur Zeichnung passt, zwingt zum Umdenken. Die Kinder ändern ihr Modell, statt die Beobachtung passend zu reden.",
+    "auftrag": [
+     "8 Minuten",
+     "Stochert durch beide Löcher und verbessert eure Zeichnung mit Rot.",
+     "In der Vierergruppe, zwei stochern, zwei zeichnen, dann Tausch",
+     "Vorgemachte Schritte, Testkarte",
+     "Fertig, wenn zwei Kreuze auf dem Blatt sind und die Zeichnung dazu passt.",
+     "Stochert ein zweites Mal: Trifft der Stab wieder am Kreuz an?",
+     "Überarbeitete Modellzeichnung"
+    ]
+   },
+   {
+    "phase": "Modellkonferenz",
+    "min": 11,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Mathekonferenz",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Ruft die Gruppen mit derselben Kistennummer zusammen: 1 mit 1, 2 mit 2, 3 mit 3.\nSagt: „Legt eure Blätter nebeneinander. Was ist gleich, was ist anders? Einigt euch auf ein Modell und nennt einen Beleg.“\nGibt jeder Runde ein neues Umrissblatt. Bei Streit: „Welcher Test könnte entscheiden?“\nLässt jede Runde in einer Minute ihr Modell zeigen. Bewertet es nicht als richtig oder falsch.",
+    "kinder": "Vergleichen die Zeichnungen und zeigen mit dem Finger auf Unterschiede.\nPrüfen strittige Stellen noch einmal mit Kippen oder Stab.\nZeichnen das gemeinsame Modell. Kinder aus beiden Gruppen stellen es vor: „Wir glauben, da ist eine Wand, weil der Stab von beiden Seiten nach der Hälfte anstößt.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Konferenz beide Kisten, ein neues Umrissblatt, ein dicker Stift"
+     }
+    ],
+    "kommentar": "Zwei Gruppen mit gleicher Kiste haben verschiedene Blickwinkel. Beim Zusammenführen müssen sie begründen, welches Merkmal bleibt.",
+    "auftrag": [
+     "8 Minuten",
+     "Vergleicht eure Modelle und zeichnet ein gemeinsames.",
+     "Zwei Gruppen mit derselben Nummer",
+     "Beide Zeichnungen, Kisten, Stab",
+     "Fertig, wenn ein Modell da ist und ihr einen Beleg nennen könnt.",
+     "Prüft: Erklärt das Modell, was ihr gehört und was ihr gestochert habt?",
+     "Gemeinsames Modell"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Hängt die drei gemeinsamen Modelle in die Mitte.\nFragt: „Wie sicher seid ihr?“ Daumen hoch, quer oder runter.\nFragt: „Ist euer Modell die Kiste in klein?“ Und: „Was müsste passieren, damit ihr es ändert?“\nFragt: „Wo muss jemand etwas herausfinden, ohne hineinzusehen?“ Hilfe: „Denkt an den Kinderarzt.“\nSchreibt über die Modelle: Unser Modell passt zu dem, was wir beobachtet haben. Neue Beobachtungen können es ändern.",
+    "kinder": "Zeigen ihre Einschätzung.\nAntworten: „Nein, die Farbe und die Dicke der Wand wissen wir nicht.“ „Wenn der Stab woanders anstößt.“\nNennen Beispiele: „Der Arzt horcht an der Brust.“ „Man klopft an die Wand.“\nLesen den Satz gemeinsam.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "drei Konferenzblätter, Tafel"
+     }
+    ],
+    "kommentar": "Die Kisten bleiben zu. Die offene Frage zeigt, dass Wissen gut begründet sein kann, ohne endgültig zu sein."
+   }
+  ],
+  "material": "6 gleiche flache Pappschachteln mit Deckel (innen etwa 20 mal 14 cm, 3 bis 5 cm hoch), beschriftet 1, 1, 2, 2, 3, 3, rundum zugeklebt; dazu 1 Vorführschachtel\nIn jeder: 1 Murmel (etwa 1,5 cm). Innenbau aus Pappstreifen in voller Innenhöhe, fest geklebt (Maße in den Notizen)\nBei allen 7 Schachteln in der Mitte jeder kurzen Seite ein Loch (5 mm), mit L und R beschriftet, mit Klebeband verschlossen\nJe Gruppe: 1 Umrissblatt A4 (Kistenboden in Originalgröße, L und R markiert), 1 stumpfer Holzstab (22 cm, 3 bis 4 mm dick), 2 Bleistifte, 1 Rotstift\nFür die drei Konferenzen: je 1 weiteres Umrissblatt, 1 dicker Stift\nBasis: 6 Bildkarten (je Gruppe 1) mit vier kleinen Draufsichten: eine gerade Wand in der Mitte, eine schräge Wand in einer Ecke, ein runder Klotz in der Mitte, zwei kurze Wände; darunter „Wir haben gehört, dass …“ und „Ganz sicher sind wir nicht, weil …“\nErweitert: 6 Testkarten: „Habt ihr zwei Ideen? Sagt vor dem Stochern: Wo stößt der Stab bei Idee A an, wo bei Idee B? Welches Ergebnis spräche gegen euch?“\nVorher ausprobieren: Murmel rollt überall frei, klemmt nicht und kommt nicht unter den Wänden durch; der Stab stößt an den angegebenen Stellen an.",
+  "notizen": "Didaktischer Schwerpunkt\n– Ein Modell entsteht aus Beobachtungen und wird bei neuen Beobachtungen geändert. Es geht nicht darum, richtig zu raten.\n– Die Kisten werden nicht geöffnet. Auch Sie bestätigen kein Modell. Heben Sie die Kisten auf, falls Kinder später weiter testen wollen.\n– „Wir glauben“ und „weil“ sind die wichtigsten Wörter der Stunde.\nBau der Kisten (Blick von oben, lange Seite vorn)\n– Kiste 1: gerader Streifen, 9 cm, von der Mitte der Rückwand nach vorn. Vorn bleiben 5 cm frei. Stab: von L und von R je 10 cm.\n– Kiste 2: schräger Streifen, 14 cm, von der Mitte der Rückwand zur rechten Seitenwand, dort 10 cm von hinten. Stab: von L 17 cm, von R 3 cm.\n– Kiste 3: Stück einer Papprolle (etwa 4,5 cm breit) stehend in der Mitte. Stab: von L und von R je etwa 8 cm.\n– Vorführschachtel, ebenfalls mit zwei Löchern: zwei Streifen von 8 cm, einer von hinten bei 7 cm, einer von vorn bei 13 cm, gemessen von links.\n– Kiste 2: Die Murmel kommt in den großen Teil, nicht in die abgetrennte Ecke. Die Papprolle in Kiste 3 reicht bis zum Deckel.\n– Die Löcher liegen 7 cm von der Rückwand. Vor dem Stochern liegt die Murmel vorn, sonst schiebt der Stab sie weg.\nDenkhilfe zum Stab (nur für Sie)\n– Kiste 1: Beide Stablängen ergeben zusammen die ganze Breite. Das Hindernis ist dünn.\n– Kiste 3: Zusammen nur etwa 16 cm. In der Mitte ist etwas etwa 4 cm breit.\nTafelbild\n– Wie sieht die Kiste innen aus?\n– beobachten, zeichnen, neu beobachten, ändern\n– Unser Modell passt zu dem, was wir beobachtet haben. Neue Beobachtungen können es ändern.\nDifferenzierung\n– Basis: Bildkarte nach der ersten eigenen Idee, vorgezeichneter Umriss, Satzanfänge.\n– Erweitert: Testkarte, Vorhersage vor dem Stochern, Gegenergebnis nennen.\n– Alle kippen, stochern und zeichnen. Die Karte liegt in der Gruppe, ein Kind ist dafür zuständig.\n– Schnelle Gruppen schreiben zu jedem Strich der Zeichnung, woher sie ihn wissen: gehört oder gestochert.\nSicherheit\n– Gestochert wird nur im Sitzen und nur in die Löcher der Kiste. Der Stab zeigt nie auf ein Kind und wird danach auf den Tisch gelegt.\n– Stabenden vorher rund schleifen.\nWenn die Zeit knapp wird\n– Nur ein Loch freigeben oder in der Konferenz ohne neues Blatt die bessere Zeichnung nachbessern.\n– Der Satz zur Reflexion bleibt.",
+  "sachanalyse": "Was ein Modell ist\n– Ein Modell stellt etwas vereinfacht dar, um einen Zusammenhang zu zeigen, zu erklären oder vorherzusagen. Eine genaue Kopie ist es nie [[langesch17 26–27]]\n– Es muss zu den Beobachtungen passen und kann sich ändern, wenn neue dazukommen [[langesch17 26–27]]\n– Zu einem Phänomen kann es mehrere brauchbare Modelle geben [[langesch17 26–27]]\n– Modelle können auch zeigen, was man nicht sieht [[langesch17 32, 34]]\nArbeiten mit Modellen\n– Erst wird die eigene Erklärung aufgezeichnet, nach der Beobachtung wird die Zeichnung verglichen und überarbeitet [[langesch17 32–35]]\n– Aus mehreren Zeichnungen lassen sich die besten Merkmale zu einem gemeinsamen Modell verbinden [[langesch17 32–35]]\n– Erprobt ist das in Klasse 4, möglich auch schon am Ende von Klasse 3 [[langesch17 31]]\n– Die Kinder brauchen Unterstützung und Zeit, über das Vorgehen selbst zu sprechen [[langesch17 29–30]]\n– Ein Modell wird leicht für eine verkleinerte Kopie der Wirklichkeit gehalten [[langesch17 29]]\nWie Wissen entsteht\n– Jedes naturwissenschaftliche Wissen hat Bedingungen und Grenzen [[gryg08 33]]\n– Forschende arbeiten zusammen, deuten verschieden und entwickeln Ideen gemeinsam weiter [[gryg08 33]]",
+  "lernvoraussetzungen": "Die Kinder können nach Gehör Richtungen und Anstöße unterscheiden und eine einfache Ansicht von oben zeichnen. Aus Versuchen kennen sie das Vermuten und Beobachten. Ein Modell als begründete, veränderbare Vorstellung haben die meisten noch nicht bewusst gebildet.",
+  "lv": {
+   "vw": [
+    {
+     "t": "einen Gegenstand einfach von oben zeichnen",
+     "kb": "methode",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "eine Vermutung mit „weil“ begründen",
+     "kb": "sach",
+     "tz": [
+      3,
+      4
+     ]
+    },
+    {
+     "t": "einer anderen Gruppe zuhören und Unterschiede benennen",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Ein Modell ist eine verkleinerte Kopie der Wirklichkeit."
+    },
+    {
+     "t": "Wissen kann man nur, wenn man es gesehen hat."
+    },
+    {
+     "t": "Wer seine Zeichnung ändert, hat vorher einen Fehler gemacht."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Bildkarte mit vier Innenbauten erst nach der ersten eigenen Idee geben",
+     "art": "diff"
+    },
+    {
+     "t": "Testkarte für Gruppen mit zwei Ideen",
+     "art": "diff"
+    },
+    {
+     "t": "Satzanfänge mit „weil“ an der Tafel",
+     "art": "sprache"
+    },
+    {
+     "t": "Kisten vorher bauen und mit Murmel und Stab erproben",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann beim Kippen und Horchen an der verschlossenen Kiste nachvollziehbar eine erste Vermutung über ihr Inneres zeichnen.",
+   "Der Schüler kann mit den Marken des Stabes folgerichtig die eigene Modellzeichnung überarbeiten.",
+   "Der Schüler kann im Vergleich mit der Partnergruppe mit einer Beobachtung als Beleg ein gemeinsames Modell begründen.",
+   "Der Schüler kann am Beispiel der ungeöffneten Kiste mit eigenen Worten erklären, warum ein Modell gut passen und trotzdem falsch sein kann."
+  ]
+ },
+ "blaetter": []
+}

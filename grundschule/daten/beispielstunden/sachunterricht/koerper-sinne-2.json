@@ -1,0 +1,351 @@
+{
+ "thema": "sachunterricht/koerper-sinne",
+ "titel": "Geschummelt, Gehirn! Unser Museum der Täuschungen",
+ "kurz": "Die Kinder führen als Museumsführer Täuschungen für Auge, Ohr und Hand vor, prüfen nach und entdecken, dass das Gehirn mitdeutet.",
+ "klasse": "2",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "An Sinnestäuschungen erfahren und beschreiben, dass erst das Gehirn aus den Meldungen der Sinne eine Wahrnehmung macht",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-1",
+    "t": "die Leistungsfähigkeit der menschlichen Sinne anhand von Versuchen erfahren und deren Bedeutung erfassen."
+   }
+  },
+  "kinderziel": "Heute bauen wir ein Museum und finden heraus, wie unser Gehirn sich irren kann.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an den Ausstellungsstücken mit Vergleichen, Messen oder Hinschauen",
+     "mass": "sorgfältig",
+     "inhalt": "den ersten Eindruck",
+     "op": "überprüfen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit Stücken, bei denen man sofort nachprüfen kann (Bögen, Pfeilstreifen)",
+     "erw": "mit einer eigenen Vermutung, warum der Eindruck trotz Prüfung bleibt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "als Museumsführer zu zweit",
+     "mass": "verständlich",
+     "inhalt": "ein Ausstellungsstück in drei Schritten",
+     "op": "vorführen"
+    },
+    "th": [
+     "methode",
+     "sozial",
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit der Führerkarte: zeigen, raten lassen, nachprüfen",
+     "erw": "mit der Zusatzfrage „Was hat dein Gehirn hier geraten?“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Beispiel eines Ausstellungsstücks",
+     "mass": "in einem Satz",
+     "inhalt": "",
+     "op": "beschreiben",
+     "nach": "dass erst das Gehirn aus den Meldungen der Sinne etwas macht"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Mein Gehirn hat gedacht, …“",
+     "erw": "mit den Wörtern Sinnesorgan, Meldung und Gehirn"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "im Gesprächskreis mit einem eigenen Erlebnis aus dem Museum",
+     "mass": "nachvollziehbar",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum der erste Eindruck täuschen kann"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Zeigen auf das Stück und dem Satz „Zuerst dachte ich …“",
+     "erw": "mit einem zweiten Beispiel aus dem Alltag, etwa einem falsch gedeuteten Geräusch"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Ankommen: Was siehst du?",
+    "min": 10,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Think-Pair-Share",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Zeigt wortlos das Plakat mit der weißen Vase auf schwarzem Grund.\nSagt: „Flüstere deinem Partnerkind, was du siehst.“\nSammelt: Vase oder zwei Gesichter. Fährt mit dem Finger die Gesichter nach, bis alle sie finden.\nFragt: „Hat sich das Bild verändert? Was hat sich dann verändert?“\nKündigt an: „Heute eröffnen wir ein Museum der Täuschungen. Ihr seid die Führer.“",
+    "kinder": "Schauen still.\nFlüstern: „Eine Vase.“ „Zwei, die sich anschauen.“\nZeigen Nase, Mund und Kinn am Bild.\nÜberlegen: „Das Bild ist gleich. In meinem Kopf ist es anders.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Plakat „Vase oder Gesichter“"
+     }
+    ],
+    "kommentar": "Am selben Bild sehen Kinder Verschiedenes. Damit ist sofort fraglich, dass die Augen die Welt einfach so zeigen, wie sie ist."
+   },
+   {
+    "phase": "Ausstellung aufbauen",
+    "min": 22,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Lernwerkstatt",
+     "Versuch"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Gibt jeder Vierergruppe eine Kiste mit Führerkarte und Material. Stücke 1 und 2 gehen an Gruppen, die eine klare Hilfe brauchen.\nLiest jede Führerkarte am Tisch mit der Gruppe einmal.\nSagt: „Probiert zuerst selbst aus. Dann übt zu zweit die Führung: zeigen, raten lassen, nachprüfen.“\nFragt an den Tischen: „Was denkt ein Besucher? Wie beweist du ihm, was wirklich stimmt?“\nLässt ein Museumsschild schreiben: Name des Stücks und „Achtung, Gehirn!“.",
+    "kinder": "Lesen die Karte und probieren das Stück aus.\nÜben die Führung in zwei Paaren, das andere Paar spielt Besucher.\nMalen das Schild. Wer fertig ist, übt die Führung mit verstellter Museumsstimme.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "6 Stationskisten, Führerkarten, Schilder, Stifte"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Wer führen will, muss das Stück erst selbst durchschauen. Das zweimalige Üben im Team gibt auch zurückhaltenden Kindern sichere Sätze.",
+    "auftrag": [
+     "20 Minuten",
+     "Probiert euer Stück aus, übt die Führung und malt das Schild.",
+     "In der Vierergruppe, je zwei führen gemeinsam",
+     "Führerkarte, Besuch der Lehrkraft",
+     "Fertig, wenn beide Paare die Führung einmal ganz gezeigt haben und das Schild steht.",
+     "Das andere Paar sagt: Habe ich geraten und nachgeprüft?",
+     "Ausstellungsstück mit Schild"
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Gehirn-Befehl",
+    "min": 4,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [],
+    "lehrer": "Sagt: „Ich sage, was ihr tun sollt, und zeige manchmal etwas anderes. Macht, was ich sage.“\nRuft zum Beispiel „Nase“ und tippt dabei ans Ohr. Wird nach und nach schneller.",
+    "kinder": "Stehen auf und tippen auf den genannten Körperteil.\nLachen, wenn die Augen sie in die Irre führen.",
+    "medien": [],
+    "kommentar": "Die Kinder bewegen sich und erleben nebenbei, dass Ohr und Auge verschiedene Meldungen liefern können."
+   },
+   {
+    "phase": "Museumsgang",
+    "min": 34,
+    "soz": [
+     "pa",
+     "ga"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Galeriegang",
+     "Rollenspiel"
+    ],
+    "tz": [
+     1,
+     2,
+     3
+    ],
+    "lehrer": "Teilt jede Gruppe in Paar A und Paar B. Zuerst führt A, B besucht.\nErklärt den Weg: Jedes Besucherpaar beginnt beim nächsthöheren Stück und geht im Kreis, 5 Stücke, je 3 Minuten.\nGibt das Wechselzeichen. Nach 15 Minuten tauschen A und B.\nBesucht die Stationen und fragt Besucher: „Was dachtest du zuerst? Was hast du geprüft?“",
+    "kinder": "Führen: „Was glaubst du?“ Dann: „Jetzt prüf nach.“\nBesucher raten laut, prüfen und staunen.\nFührer setzen das Stück für das nächste Paar auf Anfang.\nNach dem Tausch führt Paar B, Paar A besucht.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "die 6 Ausstellungsstücke, für jedes Besucherkind ein eigenes Blatt für die Papierrolle"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Sechs Besucherpaare an sechs Stücken: Niemand steht an. Jedes Kind führt und besucht, und der Satz „Jetzt prüf nach“ macht das Überprüfen zur Regel.",
+    "auftrag": [
+     "2 mal 15 Minuten",
+     "Führt euer Stück vor und besucht danach die anderen.",
+     "Zu zweit, erst führen, dann besuchen",
+     "Führerkarte, Wechselzeichen",
+     "Fertig, wenn ihr fünf Stücke besucht habt.",
+     "Besucher prüfen selbst nach und sagen, ob sie sich geirrt haben.",
+     "Museumsgang"
+    ]
+   },
+   {
+    "phase": "Gesprächskreis: Wer hat sich geirrt?",
+    "min": 12,
+    "soz": [
+     "kl",
+     "ea"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Tafelbild entwickeln",
+     "Hefteintrag"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Legt Jastrow-Bögen und Vase in die Mitte. Fragt: „Wer hat sich geirrt: das Auge oder das Gehirn?“\nFragt nach: „Die Bögen sind gleich groß. Das Auge hat sie beide gemeldet. Wer hat entschieden, dass einer größer ist?“\nFragt beim Geräuschetheater: „Das Ohr hat ein Rascheln gehört. Wer hat ‚Feuer‘ daraus gemacht?“\nZeichnet das Tafelbild: Sinnesorgan, Pfeil als gemalte Linie, Gehirn.\nLässt jedes Kind den Satz und eine kleine Zeichnung ins Heft schreiben.",
+    "kinder": "Vermuten: „Das Auge.“ „Nein, im Kopf.“\nBegründen: „Das Auge sieht nur. Das Gehirn sagt, was es ist.“\nErzählen: „Ich dachte, es regnet, dabei war es Reis.“\nSchreiben ins Heft, wer schnell fertig ist, zeichnet sein Lieblingsstück.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel, Hefte, Stücke 1 und 3"
+     }
+    ],
+    "kommentar": "Die Frage „Auge oder Gehirn“ verlangt eine Begründung an einem erlebten Fall. Der Ort der Wahrnehmung, den Kinder oft übersehen, wird so ausdrücklich benannt.",
+    "auftrag": [
+     "5 Minuten für den Eintrag",
+     "Schreibe den Merksatz und zeichne ein Stück dazu.",
+     "Allein",
+     "Tafelbild",
+     "Fertig, wenn Satz und Bild im Heft stehen.",
+     "Zeige dem Nachbarkind, wo in deinem Bild das Gehirn mitgemacht hat.",
+     "Hefteintrag „Achtung, Gehirn!“"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Fragt: „Wann wirst du heute noch einmal nachprüfen, bevor du etwas glaubst?“\nLiest drei Sätze vor, Daumen hoch für stimmt: „Die Augen zeigen alles genau so, wie es ist.“ „Das Gehirn kann raten.“ „Nachprüfen hilft.“\nLässt reihum sagen: „Am meisten getäuscht hat mich …“\nSagt: „Auch Erwachsene fallen auf diese Stücke herein.“",
+    "kinder": "Nennen Beispiele: „Wenn ich nachts im Zimmer etwas sehe.“\nZeigen runter, hoch, hoch und erklären den ersten.\nSagen ihr Stück oder geben weiter.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "die sechs Stücke, Tafelbild"
+     }
+    ],
+    "kommentar": "Die Kinder übertragen die Erfahrung auf den Alltag. Dass auch Erwachsene getäuscht werden, nimmt dem Irrtum die Peinlichkeit."
+   }
+  ],
+  "material": "Plakat „Vase oder Gesichter“: weißes A3 längs falten, am offenen Rand ein Gesicht im Profil zeichnen (Stirn, Nase, Mund, Kinn; Nase zeigt zum Falz), ausschneiden. Das Faltstück aufgeklappt ist die Vase, auf schwarzen Karton kleben.\n6 Stationskisten, je mit Führerkarte und leerem Schild:\n– 1 Zwei Bögen: zwei deckungsgleiche gebogene Stücke aus Tonkarton (Außenkreis 15 cm, Innenkreis 10 cm Radius, etwa ein Fünftel des Rings), gleiche Farbe\n– 2 Pfeilstreifen: zwei weiße Blätter mit je einer 20 cm langen dicken Linie, einmal mit Spitzen <–> , einmal >–< (Flügel 5 cm), dazu ein leerer Papierstreifen von 20 cm\n– 3 Ente oder Hase: ein großes selbst gezeichnetes Bild (Beschreibung in den Notizen)\n– 4 Geräuschetheater: Sichtwand aus Karton, Reis, Metallschüssel, Butterbrotpapier, zwei Joghurtbecher\n– 5 Loch in der Hand: 24 Blätter A5\n– 6 Aus eins wird zwei: eine Holzperle (etwa 2 cm) in einem flachen Schälchen\nFührerkarten: Basis bei Stück 1 und 2; bei allen Stücken auf der Rückseite die Chefführer-Frage „Was hat dein Gehirn hier geraten?“ für Erweitert\nAußerdem: Stifte, Hefte, Timer\nVorher ausprobieren: Alle sechs Täuschungen mit zwei Erwachsenen testen; beim Geräuschetheater klingen Reis wie Regen und Papier wie Feuer.",
+  "notizen": "Didaktischer Schwerpunkt\n– Die Sinnesorgane melden, das Gehirn macht daraus, was wir wahrnehmen. Nicht: Welcher Sinn kann was.\n– Sagen Sie nicht „Die Augen lügen“. Das Auge meldet, das Gehirn deutet.\n– Kinder dürfen sich täuschen lassen, obwohl sie die Lösung kennen. Das ist das Verblüffende.\nFührerkarten (wörtlich abschreiben)\n– 1 „Lege die Bögen übereinander, links bündig, mit etwas Abstand, beide nach oben gewölbt. Frag: Welcher ist größer? Dann: Leg sie aufeinander.“\n– 2 „Frag: Welche Linie ist länger? Dann: Leg den Streifen an beide Linien.“\n– 3 „Frag: Welches Tier ist das? Dann: Findest du auch ein anderes? Zeig Schnabel oder Ohren.“\n– 4 „Der Besucher schließt die Augen oder du machst das Geräusch hinter der Wand. Frag: Was ist das? Dann: Schau nach.“ (Reis in die Schüssel rieseln, Papier knüllen, Becher im Takt klopfen)\n– 5 „Roll dein Blatt zum Rohr. Halte es ans rechte Auge. Halte die linke Hand mit der Innenfläche zu dir neben das Rohr. Lass beide Augen offen und schau weit weg. Was siehst du in der Hand? Dann: Mach das rechte Auge zu.“\n– 6 „Kreuze Zeige- und Mittelfinger. Augen zu. Rolle die Perle mit den gekreuzten Fingerspitzen. Wie viele spürst du? Dann: Augen auf.“\nEnte oder Hase\n– Ein querliegendes Oval als Kopf, links daran zwei lange schmale Blätter übereinander, in der Kopfmitte ein Punkt als Auge, rechts eine kleine Kerbe als Maul.\n– Blick nach links: Die Blätter sind der Entenschnabel. Blick nach rechts: Sie sind Hasenohren.\nTafelbild\n– Achtung, Gehirn!\n– Auge, Ohr, Haut: melden. Eine Linie führt zum Gehirn: macht daraus, was ich wahrnehme.\n– Merksatz: Die Sinne melden. Mein Gehirn macht etwas daraus. Dabei kann es sich irren.\nDifferenzierung\n– Basis: Stücke 1 und 2 führen, Karte mit drei Schritten, Satzanfänge.\n– Erweitert: Chefführer-Frage beantworten und am Geräuschetheater ein eigenes Geräuschrätsel erfinden.\n– Wer beim Besuch etwas nicht wahrnimmt (zum Beispiel wegen einer Sehschwäche), sagt das einfach. Jede Antwort ist richtig beschrieben.\nSicherheit\n– Jedes Kind nimmt ein eigenes Blatt für das Rohr. Mit dem Rohr niemanden ans Auge stoßen.\n– Die Perle bleibt im Schälchen und kommt nicht in den Mund. Geräusche leise, nicht direkt am Ohr.\nWenn die Zeit knapp wird\n– Beim Museumsgang je Runde nur vier Stücke, dafür den Gesprächskreis behalten.\n– Den Hefteintrag auf den Merksatz kürzen.",
+  "sachanalyse": "Wahrnehmen ist Deuten\n– Derselbe Reiz wird nicht immer gleich gedeutet [[boeschl18 123]]\n– Ein bekanntes Kippbild zeigt je nach Deutung eine Hexe oder eine Dame mit Hut, nie beides zugleich [[boeschl18 123]]\n– Nur ein Bruchteil der Signale gelangt ins Bewusstsein [[boeschl18 123]]\n– Reichen die Daten der Sinnesorgane nicht aus, ergänzt das Gehirn sie aus der Erfahrung und kann sich irren, etwa bei optischen Täuschungen [[dgillu]]\n– Das Ohr wandelt Schallwellen in Impulse um, erst das Gehirn erkennt darin Sprache, Musik oder ein Klingeln [[iqohr]]\nVorstellungen der Kinder\n– Verbreitet ist die Annahme, die Sinne zeigten die Welt so, wie sie wirklich ist [[boeschl18 128]]\n– Das Gehirn wird als Ort der Wahrnehmung meist übersehen [[boeschl18 128]]\n– Auch dem Ohr schreiben jüngere Kinder eine aktive Rolle zu [[boeschl18 128]]\nFolgerung für den Unterricht\n– Optische Täuschungen eignen sich, um die Rolle des Gehirns zu besprechen [[boeschl18 134]]",
+  "lernvoraussetzungen": "Die Kinder können die Sinnesorgane benennen und kurze Anweisungen von einer Karte oder nach Vorlesen ausführen. Dass das Gehirn an der Wahrnehmung beteiligt ist, ist vielen noch nicht bewusst.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Augen, Ohren und Haut als Sinnesorgane benennen",
+     "kb": "sach",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "zu zweit etwas vorführen und dabei abwechselnd sprechen",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "zwei Längen durch Anlegen vergleichen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Die Augen zeigen alles so, wie es wirklich ist."
+    },
+    {
+     "t": "Das Sehen passiert nur im Auge."
+    },
+    {
+     "t": "Wer sich täuschen lässt, hat nicht richtig hingeschaut."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Führerkarten am Tisch vorlesen und Stücke mit sofortigem Beweis an unsichere Gruppen geben",
+     "art": "diff"
+    },
+    {
+     "t": "Chefführer-Frage und eigenes Geräuschrätsel für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Satzanfänge „Zuerst dachte ich …“ und „Mein Gehirn hat …“ aufhängen",
+     "art": "sprache"
+    },
+    {
+     "t": "Kisten fertig gepackt bereitstellen und alle Stücke testen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann an den Ausstellungsstücken mit Vergleichen, Messen oder Hinschauen sorgfältig den ersten Eindruck überprüfen.",
+   "Der Schüler kann als Museumsführer zu zweit verständlich ein Ausstellungsstück in drei Schritten vorführen.",
+   "Der Schüler kann am Beispiel eines Ausstellungsstücks in einem Satz beschreiben, dass erst das Gehirn aus den Meldungen der Sinne etwas macht.",
+   "Der Schüler kann im Gesprächskreis mit einem eigenen Erlebnis aus dem Museum nachvollziehbar begründen, warum der erste Eindruck täuschen kann."
+  ]
+ },
+ "blaetter": []
+}

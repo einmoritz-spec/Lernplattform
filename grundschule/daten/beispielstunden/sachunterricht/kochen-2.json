@@ -1,0 +1,419 @@
+{
+ "thema": "sachunterricht/kochen",
+ "titel": "Messer rechts, Gabel links: Heute öffnet unser Klassenrestaurant",
+ "kurz": "Die Kinder decken Tische, falten Servietten und sind abwechselnd Gast und Bedienung. Am Ende wählen sie drei Tischregeln, die ihnen gutgetan haben.",
+ "klasse": "2",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Maßnahmen zur gesunden Lebensweise beim gemeinsamen Essen ableiten und nennen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "sozial",
+    "selbst"
+   ],
+   "quelle": {
+    "id": "th15-s-2",
+    "t": "Maßnahmen zur gesunden Lebensweise ableiten und nennen"
+   }
+  },
+  "kinderziel": "Heute decken wir den Tisch und essen so, dass sich alle wohlfühlen.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "nach dem Spiel mit „Herrn Grummel“",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum eine Tischregel dafür sorgt, dass sich alle wohlfühlen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Ich fühle mich nicht wohl, wenn …“",
+     "erw": "mit einer Regel und der Begründung „damit …“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Teller, Becher, Besteck und Serviette",
+     "mass": "an der richtigen Stelle",
+     "inhalt": "ein Gedeck",
+     "op": "auflegen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "auf dem Tischset mit aufgemalten Umrissen",
+     "erw": "ohne Umrisse und mit gefaltetem Dreieck"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "als Gast und als Bedienung",
+     "mass": "aufmerksam",
+     "inhalt": "die vereinbarten Tischregeln",
+     "op": "anwenden"
+    },
+    "th": [
+     "sozial",
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem festen Begrüßungssatz und einem Gast",
+     "erw": "als Restaurantleitung, die nachfragt, was am Tisch gut war"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in der Tischgruppe",
+     "mass": "zuverlässig",
+     "inhalt": "eine Aufräumaufgabe",
+     "op": "übernehmen"
+    },
+    "th": [
+     "selbst",
+     "sozial"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit einer festen Aufgabe wie Besteck sammeln",
+     "erw": "mit der Kontrolle, ob am Tisch noch etwas liegt"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Ein schwieriger Gast",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Rollenspiel",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Sitzt als „Herr Grummel“ an einem gedeckten Tisch vor der Klasse, ein Kind sitzt daneben. Spielt die Szene aus den Notizen: über den Tisch greifen, mit vollem Mund reden, meckern.\nLegt die Verkleidung ab und fragt: „Wie hat sich dein Platz neben Herrn Grummel angefühlt?“ und zur Klasse: „Was hat gestört?“\nFragt: „Was wünscht ihr euch stattdessen?“ und notiert Stichworte.\nVerkündet: „Heute öffnet unser Klassenrestaurant. Alle sollen sich darin wohlfühlen.“",
+    "kinder": "Schauen zu, lachen und rufen vielleicht „Nein!“.\nDas Kind sagt: „Er hat mir mein Brot weggestoßen.“ Die anderen: „Er schmatzt.“ „Er sagt, alles ist eklig.“\nWünschen: „Fragen, bevor man etwas nimmt.“ „Nichts Gemeines über das Essen sagen.“\nFreuen sich und hören den Plan.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "ein gedeckter Tisch, Hut oder Schal für „Herrn Grummel“, Brot, Teller"
+     }
+    ],
+    "kommentar": "Störendes Verhalten wird an einer Spielfigur erlebt, kein Kind muss sich angesprochen fühlen. Aus dem Ärger entstehen die Wünsche, die später Regeln werden."
+   },
+   {
+    "phase": "Tisch decken lernen",
+    "min": 20,
+    "soz": [
+     "kl",
+     "ea"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Vormachen",
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Deckt am Lehrtisch ein Gedeck langsam vor und spricht dazu: „Teller in die Mitte, Messer rechts, Gabel links, Becher rechts oben.“ Zeigt: Die Schneide vom Messer schaut zum Teller.\nTeilt Tischsets und Geschirr aus. Kinder mit Basis-Set erhalten das Set mit Umrissen.\nZeigt das Falten: Serviette in der Mitte zum Rechteck und noch einmal zum Quadrat falten, für Schnelle die Ecke zum Dreieck umklappen. Die Serviette liegt links neben der Gabel.\nRuft „Augen zu“, vertauscht am Vorführtisch zwei Dinge und fragt: „Was ist falsch?“ Lässt dann die Nachbarkinder gegenseitig prüfen.",
+    "kinder": "Schauen zu und zeigen mit der rechten und linken Hand mit.\nDecken ihren Platz.\nFalten ihre Serviette und legen sie hin.\nFinden den Fehler: „Die Gabel liegt rechts.“ Prüfen beim Nachbarkind jedes Teil und helfen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Kind Tischset, Teller, Becher, Messer, Gabel, Serviette"
+     }
+    ],
+    "kommentar": "Jedes Kind deckt selbst, bevor es als Bedienung für andere deckt. Die Rechts-links-Ordnung wird über die eigene Hand gesichert.",
+    "auftrag": [
+     "12 Minuten",
+     "Decke deinen Platz und falte eine Serviette.",
+     "Allein, dann prüft das Nachbarkind",
+     "Vorführgedeck, Basis-Set mit Umrissen",
+     "Fertig, wenn alle fünf Teile richtig liegen.",
+     "Das Nachbarkind zeigt und benennt jedes Teil.",
+     "Mein Gedeck"
+    ]
+   },
+   {
+    "phase": "Restaurant vorbereiten",
+    "min": 8,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Sammelt die Übungsgedecke auf zwei Tabletttischen ein, je 12 Sets für jede Runde.\nLässt alle gründlich Hände waschen und erinnert: „Finger weg von den Messerklingen und vom Essen der anderen.“\nTeilt die sechs Tische in Gäste (1, 3, 5) und Bedienung (2, 4, 6). Je Bedienung gehört genau ein Gast.\nGibt den drei Restaurantleitungen die Leitungskarte und übt den Satz „Guten Appetit“.",
+    "kinder": "Bringen ihr Gedeck zurück.\nWaschen Hände und trocknen ab.\nSuchen ihren Gast oder ihre Bedienung.\nLesen die Leitungskarte und üben den Satz.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tabletts mit zweimal 12 Gedecken, Leitungskarten, Seife, Tücher"
+     }
+    ],
+    "kommentar": "Feste Zweierzuordnung verhindert Gedränge und Warten. Händewaschen gehört zum Essen dazu."
+   },
+   {
+    "phase": "Restaurant: erste Runde",
+    "min": 15,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Rollenspiel"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Stellt 3 Minuten zum Eindecken auf den Timer.\nLässt die Bedienungen ihre Gäste begrüßen und an den Platz führen.\nBringt selbst Obstschnitze an die Tische; die Gäste legen ihr eigenes Pausenbrot auf den Teller.\nBeobachtet still und notiert gelungene Momente für die Reflexion.",
+    "kinder": "Bedienungen decken für ihren Gast.\nSagen: „Herzlich willkommen, hier ist dein Platz.“ und schenken Wasser ein.\nGäste warten, bis alle am Tisch ihr Essen haben, essen, erzählen, bedienen sich nicht aus fremden Dosen.\nDie Restaurantleitung fragt am Ende: „Was war schön an diesem Tisch?“ Gäste legen das Besteck nebeneinander auf den Teller, Bedienungen räumen ab.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gast ein Gedeck, Wasserkrüge, Obstschnitze, eigenes Pausenbrot"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Im Spiel werden die Wünsche aus dem Einstieg zu Handlungen. Die Gäste erleben, wie angenehm Aufmerksamkeit ist, und bedienen gleich selbst.",
+    "auftrag": [
+     "15 Minuten",
+     "Bedient euren Gast oder genießt als Gast.",
+     "Bedienung und Gast zu zweit am Gruppentisch",
+     "Gedeck am Vorführtisch, Leitungskarte",
+     "Fertig, wenn abgeräumt und der Platz sauber ist.",
+     "Gast und Bedienung sagen einander eine Sache, die gut war.",
+     "Restaurantrunde 1"
+    ]
+   },
+   {
+    "phase": "Restaurant: zweite Runde",
+    "min": 15,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Rollenspiel"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Sagt den Rollentausch an und zeigt auf das zweite Tablett.\nStellt 3 Minuten zum Eindecken auf den Timer.\nBringt Obst und erinnert die neuen Gäste an ihr Brot.\nFlüstert Leitungen mit Sternchen die Frage zu: „Isst man bei euch zu Hause manchmal anders? Magst du erzählen?“",
+    "kinder": "Wechseln die Rollen; die alten Gäste binden die Serviettenschürze um.\nDecken mit frischem Geschirr.\nEssen, warten aufeinander und erzählen.\nWer mag, erzählt, etwa: „Bei meiner Oma essen wir mit den Händen.“ Die anderen hören zu, ohne zu bewerten. Zum Schluss Besteck ablegen und abräumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "zweites Tablett mit 12 Gedecken, Wasser, Obstschnitze, eigenes Pausenbrot"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Jedes Kind ist einmal in jeder Rolle. Die freiwillige Frage zeigt, dass Tischsitten verschieden sein können, ohne dass eine falsch ist.",
+    "auftrag": [
+     "15 Minuten",
+     "Bedient euren Gast oder genießt als Gast.",
+     "Bedienung und Gast zu zweit am Gruppentisch",
+     "Gedeck am Vorführtisch, Leitungskarte",
+     "Fertig, wenn abgeräumt und der Platz sauber ist.",
+     "Gast und Bedienung sagen einander eine Sache, die gut war.",
+     "Restaurantrunde 2"
+    ]
+   },
+   {
+    "phase": "Unsere drei Tischregeln",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Legt die acht Regelkarten in die Mitte und liest sie vor.\nGibt jedem Kind drei Klebepunkte: „Welche Regeln haben dir heute geholfen, dich wohlzufühlen?“\nZählt die Punkte, klebt die drei Sieger auf die große Speisekarte und lässt die Restaurantleitung eine Regel begründen.",
+    "kinder": "Hören zu.\nKleben je einen Punkt auf drei Karten.\nZählen mit. Leitung: „Wir warten, bis alle haben, damit keiner zuschauen muss.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "acht Regelkarten, 72 Klebepunkte, Plakat „Speisekarte“"
+     }
+    ],
+    "kommentar": "Die Regeln werden aus dem eigenen Erleben ausgewählt und nicht vorgegeben. Drei Regeln lassen sich behalten."
+   },
+   {
+    "phase": "Gemeinsam abräumen",
+    "min": 6,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Verteilt an jeden Tisch eine Aufgabe: Geschirr stapeln, Besteck sammeln, Tische wischen, Abfall trennen, Sets und Servietten, Stühle stellen.",
+    "kinder": "Erledigen ihre Aufgabe zu viert und helfen, wenn sie fertig sind.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Geschirrkiste, Lappen, Abfalleimer"
+     }
+    ],
+    "kommentar": "Zum gemeinsamen Essen gehört auch, die Arbeit gemeinsam zu beenden.",
+    "auftrag": [
+     "6 Minuten",
+     "Erledigt eure Aufräumaufgabe.",
+     "Tischgruppe",
+     "Aufgabenschild auf dem Tisch",
+     "Fertig, wenn der Tisch sauber und leer ist.",
+     "Schaut gemeinsam unter Tisch und Stühle.",
+     "Abräumen"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Smileys"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Setzt sich noch einmal als Herr Grummel hin: „Ich will wiederkommen. Was muss ich lernen?“\nFragt: „Wann hast du dich heute wohlgefühlt?“\nLässt mit den drei Smileys zeigen: „Zu Hause decke ich den Tisch mit.“\nBerichtet zwei beobachtete schöne Momente.",
+    "kinder": "Raten Herrn Grummel: „Nicht über den Tisch greifen, frag lieber.“\nSagen etwa: „Als mir Wasser eingeschenkt wurde.“\nZeigen ein Smiley.\nHören zu.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Smileykarten"
+     }
+    ],
+    "kommentar": "Die Ratschläge an die Figur zeigen, welche Regeln die Kinder verstanden haben und selbst formulieren."
+   }
+  ],
+  "material": "Je Kind: 1 Tischset (Papier A3; für Basis mit aufgemalten Umrissen von Teller, Becher, Messer, Gabel und Serviette, etwa 12 Stück)\n24 Gedecke (Teller, Becher, Tafelmesser mit runder Spitze, Gabel), auf zwei Tabletts zu je 12 geteilt; 48 Servietten aus Papier (24 zum Üben, 24 frische)\n6 Wasserkrüge, 24 Becher (im Gedeck), Trinkwasser\nObst: 6 Äpfel und 4 Bananen, vorher gewaschen und von Erwachsenen geschnitten; dazu das eigene Pausenbrot jedes Kindes (einige Reservebrote)\n12 Schürzen oder Servietten als Zeichen für die Bedienung, 3 Leitungskarten, Hut oder Schal für „Herrn Grummel“, ein Stück Brot\n8 Regelkarten (A5) mit kleinem Bild, 72 Klebepunkte, 1 Plakat „Speisekarte“, Smileykarten, Geschirrkiste, 6 Lappen, Abfalleimer\nVorher: Allergien und Unverträglichkeiten klären, Eltern um Pausenbrot bitten",
+  "notizen": "Didaktischer Schwerpunkt\n– Es geht um das Miteinander am Tisch, nicht um Zubereiten oder Schneiden.\n– Regeln sind kein Benimmunterricht: Jede Regel wird daran gemessen, ob sich andere dadurch wohlfühlen.\n– Tischsitten sind verschieden. „Messer rechts, Gabel links“ ist unsere Ordnung für heute, keine Bewertung anderer Familien.\nText zum Vorspielen (Herr Grummel)\n– „Endlich Essen!“ Greift quer über den Teller des Kindes nach dem Brot.\n– Beißt ab und redet mit vollem Mund: „Mmpf, bei mir zu Hause, mmpf …“\n– Schiebt den Teller weg: „Bäh, das sieht ja eklig aus!“\nRegelkarten\n– 1 Wir helfen beim Tischdecken. – 2 Wir warten, bis alle etwas haben.\n– 3 Wir reden nicht mit vollem Mund. – 4 Wir greifen nicht über den Tisch.\n– 5 Wir niesen in die Armbeuge und drehen uns weg. – 6 Wir meckern nicht über das Essen.\n– 7 Wir stehen erst auf, wenn alle fertig sind. – 8 Wir helfen beim Abräumen.\nLeitungskarte\n– „Sage am Anfang: Guten Appetit! Frage am Ende: Was war schön an diesem Tisch?“ Mit Sternchen: „Nenne eine Regel und warum sie hilft.“\nTafelbild\n– Plakat: Speisekarte der guten Tischregeln, darunter die drei gewählten Karten. Daneben die Skizze: Gabel, Teller, Messer, Becher rechts oben.\nDifferenzierung\n– Basis: Tischset mit Umrissen, Serviette nur zum Rechteck gefaltet, ein fester Begrüßungssatz.\n– Erweitert: Set ohne Umrisse, Dreieck falten, Restaurantleitung mit Begründung.\nSicherheit\n– Nur Tafelmesser ohne scharfe Spitze. Äpfel schneiden Erwachsene.\n– Jedes Kind isst sein eigenes Brot; Obst nur nach Klärung der Allergien. Nichts von anderen probieren, ohne dass die Lehrkraft es erlaubt.\n– Hände vor dem Essen waschen. Verschüttetes Wasser sofort aufwischen.\n– Kein Kind wird wegen seines Essens oder seiner Art zu essen kommentiert.\nWenn die Zeit knapp wird\n– Nur eine Restaurantrunde mit Gästen an allen Tischen, die Bedienung übernehmen sechs Kinder. Die zweite Runde folgt beim nächsten Frühstück.",
+  "sachanalyse": "Gemeinsam am Tisch\n– Zu Kater Cooks Regeln gehören: nicht mit vollem Mund sprechen, nicht übers Essen meckern, gern lustige Sachen erzählen [[fdk 25]]\n– Erst aufstehen, wenn alle fertig sind, und sich zum Niesen abwenden, in die Armbeuge [[fdk 25]]\n– Essen soll Spaß machen und in guter Stimmung stattfinden [[fdk 20]]\nTisch decken\n– Beim Tischdecken liegt das Messer rechts, die Gabel links [[fdk 26]]\n– Auch das Ablegen des Bestecks beim Sattsein und das Falten einer Serviette gehören dazu [[fdk 26]]\n– Zu den Regeln gehört auch, Reste nicht einfach wegzuwerfen [[fdk 25]]\nOrganisation und Vielfalt\n– Zu einer Kochstunde gehören: den Essplatz einrichten, gemeinsam essen und aufräumen [[mfj 34]]\n– Gewohnheiten aller Kinder einbeziehen und die Kinder am Aufräumen beteiligen [[mfj 35]]\n– Vor dem Essen gründlich die Hände waschen, auch zwischen den Fingern [[fdk 10]]",
+  "lernvoraussetzungen": "Die Kinder essen täglich mit anderen und kennen Regeln von zu Hause, die verschieden sein können. Rechts und links sind vielen noch nicht ganz sicher. Spielen in Rollen ist bekannt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "rechte und linke Hand unterscheiden",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "einen kurzen Satz freundlich zu anderen sprechen",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "Geschirr vorsichtig tragen",
+     "kb": "methode",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "sagen, was angenehm und was unangenehm ist",
+     "kb": "selbst",
+     "tz": [
+      1
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Tischregeln sind nur dafür da, dass die Erwachsenen zufrieden sind."
+    },
+    {
+     "t": "So wie bei uns zu Hause isst man überall, alles andere ist falsch."
+    },
+    {
+     "t": "Es ist egal, wo das Besteck liegt."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Tischsets mit Umrissen für Kinder mit Unsicherheit",
+     "art": "diff"
+    },
+    {
+     "t": "Restaurantleitung für Kinder, die schon sicher decken",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter Teller, Becher, Messer, Gabel, Serviette am Vorführgedeck beschriften",
+     "art": "sprache"
+    },
+    {
+     "t": "Geschirr in zwei Tabletts vorbereiten, eine zweite erwachsene Person fürs Obst",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann nach dem Spiel mit „Herrn Grummel“ mit eigenen Worten erklären, warum eine Tischregel dafür sorgt, dass sich alle wohlfühlen.",
+   "Der Schüler kann mit Teller, Becher, Besteck und Serviette an der richtigen Stelle ein Gedeck auflegen.",
+   "Der Schüler kann als Gast und als Bedienung aufmerksam die vereinbarten Tischregeln anwenden.",
+   "Der Schüler kann in der Tischgruppe zuverlässig eine Aufräumaufgabe übernehmen."
+  ]
+ },
+ "blaetter": []
+}

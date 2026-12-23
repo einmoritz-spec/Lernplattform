@@ -1,0 +1,533 @@
+{
+ "thema": "mathe/symmetrie",
+ "titel": "Dreht sich und passt wieder: Windräder auf dem Prüfstand",
+ "kurz": "Die Kinder machen Drehprobe und Spiegelprobe, entdecken Figuren, die sich drehen, aber nicht spiegeln lassen, und bauen ein Windrad.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Figuren mit Drehprobe und Spiegelprobe untersuchen und Drehsymmetrie von Achsensymmetrie unterscheiden",
+  "amk": [
+   "Mathematisch argumentieren",
+   "Mit mathematischen Objekten und Werkzeugen arbeiten"
+  ],
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Raum und Form",
+   "quelle": {
+    "id": "th26-m-18",
+    "t": "geometrische Abbildungen in Mustern (z. B. in Bandornamenten) erkennen und beschreiben (z.B. Spiegelung, Verschiebung)"
+   }
+  },
+  "kinderziel": "Heute finden wir heraus, welche Figuren beim Drehen wieder passen, und bauen ein Windrad.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Transparentpapier und Bleistiftspitze im Drehpunkt",
+     "mass": "genau",
+     "inhalt": "wie oft eine Figur in einer Runde auf sich passt,",
+     "op": "bestimmen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "bei den Figuren A, B und C mit farbig markierter Stelle",
+     "erw": "bei allen sechs Figuren mit der Größe der einzelnen Drehung als Teil der Runde"
+    },
+    "pk": [
+     "Mit mathematischen Objekten und Werkzeugen arbeiten"
+    ]
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "nach Drehprobe und Spiegelprobe",
+     "mass": "richtig",
+     "inhalt": "Figuren in die Gruppen drehen, spiegeln, beides und keins",
+     "op": "einordnen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den Figuren A, B und C und den Gruppenschildern",
+     "erw": "mit allen sechs Figuren und einer selbst erfundenen Figur"
+    },
+    "pk": [
+     "Mit mathematischen Objekten und Werkzeugen arbeiten",
+     "Mathematisch argumentieren"
+    ]
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Beispiel des Windrads",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum eine drehsymmetrische Figur keine Spiegelachse haben muss"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satz „Es passt beim Drehen, aber beim Falten …“",
+     "erw": "mit den Wörtern Drehpunkt, Vierteldrehung und Spiegelachse"
+    },
+    "pk": [
+     "Mathematisch argumentieren"
+    ]
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "aus einem Quadrat nach der Vorlage",
+     "mass": "sorgfältig",
+     "inhalt": "ein drehsymmetrisches Windrad",
+     "op": "bauen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit farbig markiertem Flügel und der Vorlage zum Abschauen",
+     "erw": "mit einem eigenen Farbmuster, das beim Vierteldrehen wieder passt"
+    },
+    "pk": [
+     "Mit mathematischen Objekten und Werkzeugen arbeiten"
+    ]
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 8,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Erkunden",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Gibt jedem Paar die ausgeschnittene Windradfigur und sagt: „Sieht die nicht schön regelmäßig aus? Findet die Spiegelachse.“\nWartet, bis die Paare mehrere Faltungen probiert haben.\nFragt: „Keine Faltung passt. Warum wirkt die Figur trotzdem so ordentlich?“\nHält die Forscherfrage fest: Gibt es außer dem Spiegeln noch etwas, bei dem eine Figur wieder passt?",
+    "kinder": "Falten die Figur längs, quer und schräg und halten sie gegen das Licht.\nStellen fest: „Die Hälften liegen nie genau aufeinander.“\nVermuten: „Alle vier Flügel sind gleich.“ Manche drehen die Figur schon.\nLesen die Forscherfrage.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "12 ausgeschnittene Windradfiguren (Figur A, größer kopiert)"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel"
+     }
+    ],
+    "kommentar": "Die Erwartung „regelmäßig heißt spiegelbar“ wird enttäuscht. Daraus entsteht die Frage nach einer zweiten Art, wie eine Figur mit sich zur Deckung kommen kann."
+   },
+   {
+    "phase": "Die Drehprobe kennenlernen",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Paust Figur A groß auf Transparentpapier und macht oben an beiden Blättern einen Startstrich.\nHält eine Bleistiftspitze auf den roten Punkt: „Das ist der Drehpunkt.“ Dreht langsam.\nSagt: „Ruft ‚passt‘, sobald die Linien wieder genau aufeinanderliegen.“ Zählt mit, bis die Startstriche wieder zusammen sind.\nFragt: „Zählt die letzte Stelle am Start mit?“ und legt fest: ja.",
+    "kinder": "Sehen zu.\nSprechen über den Drehpunkt: „Der bleibt am Platz.“\nRufen viermal „passt“.\nAntworten: „Dort passt sie ja wirklich, also mitzählen.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "große Figur A, Transparentpapier, dicker Stift, Bleistift"
+     }
+    ],
+    "kommentar": "Die Zählregel muss vorher klar sein, sonst werden drei statt vier Stellungen gezählt. Der Startstrich macht sichtbar, wann die Runde voll ist."
+   },
+   {
+    "phase": "Prüfstand",
+    "min": 22,
+    "soz": [
+     "pa",
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Verteilt Prüfbogen, Transparentpapier und je Tisch zwei Spiegel.\nErklärt: „Ein Kind hält die Bleistiftspitze auf den Punkt, eines dreht. Dann Spiegelprobe: Zeigt der Spiegel auf einer Linie die ganze Figur wie vorher?“\nFragt am Tisch: „Wo war dein Start? Hast du die letzte Stelle mitgezählt?“\nFragt bei D: „Die Flügel sind alle gleich. Warum findet der Spiegel trotzdem keine Achse?“\nGibt Schnellen den Auftrag: eine Figur zeichnen, die genau dreimal oder sechsmal passt.",
+    "kinder": "Bereiten eine Ecke Transparentpapier je Figur vor.\nPausen den Umriss, setzen den Startstrich, drehen und zählen, dann stellen sie den Spiegel an.\nZeigen den Startstrich und zählen noch einmal.\nAntworten: „Die Flügel biegen alle zur selben Seite. Im Spiegel biegen sie andersherum.“\nTragen ein, vergleichen zu viert und erfinden Figuren.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Kind 2 Blätter Transparentpapier, je Tisch 2 Spiegel"
+     }
+    ],
+    "kommentar": "Zwei Proben an denselben Figuren halten die beiden Abbildungen auseinander. Die sechs Figuren decken alle vier Fälle ab, mit drei Zählzahlen für die Entdeckung.",
+    "auftrag": [
+     "22 Minuten",
+     "Macht bei jeder Figur die Drehprobe und die Spiegelprobe und tragt ein.",
+     "Zu zweit, danach Vergleich zu viert",
+     "Vorgemachte Drehprobe, Spiegel, roter Drehpunkt",
+     "Fertig, wenn die Tabelle für A bis F ausgefüllt ist.",
+     "Vergleicht mit dem anderen Paar am Tisch und prüft Unterschiede gemeinsam nach.",
+     "Prüfbogen"
+    ]
+   },
+   {
+    "phase": "Auswertung",
+    "min": 12,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Legt vier Schilder aus: drehen, spiegeln, beides, keins. Lässt die großen Figuren zuordnen und begründen.\nFragt: „E passt auch einmal in der Runde. Ist E drehsymmetrisch?“\nFührt das Wort drehsymmetrisch ein: passt schon nach einem Teil der Runde wieder.\nFragt: „A passt viermal. Wie weit habt ihr jedes Mal gedreht?“\nSchreibt den Merksatz an: Drehsymmetrisch heißt nicht automatisch achsensymmetrisch.",
+    "kinder": "Ordnen zu: A und D drehen, B spiegeln, C und F beides, E keins.\nAntworten: „Nein, das passt nur, wenn man ganz herumgedreht hat.“\nSprechen das Wort und zeigen an A eine Teildrehung.\nZeigen: „Jedes Mal ein Viertel der Runde.“ Bei D ein Drittel.\nLesen den Satz und nennen A als Beispiel.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "sechs große Figuren, vier Schilder, Tafel"
+     }
+    ],
+    "kommentar": "Figur E klärt die Grenze des Begriffs: Die volle Runde zählt nicht. Die Gruppe „drehen“ belegt den Merksatz mit zwei Beispielen."
+   },
+   {
+    "phase": "Windradbau",
+    "min": 22,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Vormachen",
+     "Lernwerkstatt"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Zeigt jeden Schritt am großen Modell: ausschneiden, Flügel farbig anmalen, die gestrichelten Linien nur so weit einschneiden, wie sie gehen, Löcher stechen.\nBiegt jede Ecke mit Punkt zur Mitte, ohne zu knicken, und steckt die Musterklammer durch.\nFragt: „Warum nehmen wir immer die Ecke mit dem Punkt?“\nHilft beim Aufstecken auf den Strohhalm: Die Klammer bleibt locker.",
+    "kinder": "Schneiden das Quadrat aus und malen alle vier Flügel gleich an, ein Flügel bekommt zusätzlich ein Zeichen.\nSchneiden ein, stechen auf der Unterlage, biegen die Ecken zur Mitte.\nAntworten: „Dann sehen alle vier Flügel gleich aus.“\nStecken die Klammer durch den Strohhalm und pusten zur Probe. Wer fertig ist, hilft dem Nachbarkind durch Zeigen.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "Scheren, Buntstifte, Prickelnadeln mit Unterlage, Musterklammern, vorgelochte Strohhalme"
+     }
+    ],
+    "kommentar": "Beim Bauen wird die Drehsymmetrie hergestellt: Viermal derselbe Schritt, jeweils um eine Vierteldrehung weiter. Die Farbe soll diese Regel sichtbar mitmachen."
+   },
+   {
+    "phase": "Lauftest und Prüfausweis",
+    "min": 10,
+    "soz": [
+     "pa"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Versuch",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     1,
+     3,
+     4
+    ],
+    "lehrer": "Geht mit der Klasse auf den Hof: „Lauft ein Stück mit dem Windrad vor euch, nur in der markierten Bahn.“\nSagt: „Jetzt steht still. Dreht das Rad langsam mit der Hand: Wann sieht es wieder gleich aus? Das Zeichen auf einem Flügel hilft nur beim Zählen.“\nLässt den Prüfausweis ausfüllen und vom Partnerkind nachprüfen.",
+    "kinder": "Laufen mit dem Windrad und beobachten, ob es sich dreht.\nZählen viermal in einer Runde.\nFüllen den Ausweis aus und prüfen gegenseitig mit dem Spiegel.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Windräder, Spiegel, Stifte, Klemmbretter"
+     }
+    ],
+    "kommentar": "Das eigene Produkt wird mit denselben Proben geprüft wie die Figuren. Im Lauf verschwimmen die vier Flügel, im Stand lässt sich zählen."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Exit-Ticket"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Zeigt ein neues Bild, etwa ein Rad mit fünf gleichen Speichen: „Wie oft passt es? Hat es eine Spiegelachse?“\nFragt: „Was sagst du einem Kind, das meint: Was sich drehen lässt, lässt sich auch falten?“\nFragt: „Wo habt ihr schon einmal etwas gesehen, das beim Drehen wieder passt?“\nLässt auf einen Zettel zeichnen: eine Figur zu „drehen“ oder „spiegeln“ mit Schild.",
+    "kinder": "Sagen: „Fünfmal. Falten geht bei geraden Speichen auch.“\nAntworten: „Nein, mein Windrad passt viermal, hat aber keine Spiegelachse.“\nNennen etwa Räder, Propeller, Blüten.\nZeichnen und beschriften ihren Zettel und geben ihn ab.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Bild eines Rads mit fünf geraden Speichen, kleine Zettel"
+     }
+    ],
+    "kommentar": "Das Speichenrad hat beides und verhindert die neue Übergeneralisierung „drehen heißt ohne Achse“. Die Zettel zeigen, wer die Gruppen sicher trennt."
+   }
+  ],
+  "material": "Lehrkraft: Figuren A bis F groß (A3, aus dem Blatt vergrößert), Schilder „drehen“, „spiegeln“, „beides“, „keins“, Transparentpapier, dicker Stift, 1 fertiges großes Windrad, Bild eines Rads mit 5 geraden Speichen\nJe Paar: 1 ausgeschnittene Windradfigur (Figur A, etwa handgroß)\nJe Tischgruppe: 2 Spiegel aus Kunststoff\nJe Kind: Blatt „Prüfbogen“, 2 Blätter Transparentpapier, Blatt „Mein Windrad“ (auf festeres Papier kopieren), Schere, Buntstifte, Prickelnadel mit Unterlage, 1 Musterklammer, 1 Papierstrohhalm (vorher unten ein Loch gestochen), 1 kleiner Zettel\nFür den Hof: Klemmbretter, markierte Laufbahn",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine neue Deckabbildung: das Drehen. Verschiebung und Punktspiegelung als Begriff bleiben außen vor.\n– Gezählt wird, wie oft die Figur in einer ganzen Runde passt, die Endstellung eingeschlossen. Einmal heißt: nicht drehsymmetrisch.\n– Grad werden nicht verlangt. „Ein Viertel der Runde“ genügt.\nLösungen\n– A Windrad: 4 mal, keine Achse, drehen\n– B Schmetterling: 1 mal, Achse ja, spiegeln\n– C Schneestern: 6 mal, Achsen ja, beides\n– D Propeller: 3 mal, keine Achse, drehen\n– E Haus: 1 mal, keine Achse, keins\n– F Kleeblatt: 3 mal, Achsen ja, beides\nVorbereitung\n– Ein Windrad selbst bauen: Dreht es sich beim Laufen nicht, die Klammer lockern oder eine Perle zwischen Rad und Halm setzen.\n– Prüfen, ob die Linien durch das Transparentpapier gut zu sehen sind.\nTafelbild\n– Überschrift: Was passt beim Drehen wieder?\n– Vier Spalten: drehen (A, D), spiegeln (B), beides (C, F), keins (E)\n– Merksatz: Drehsymmetrisch heißt nicht automatisch achsensymmetrisch.\nDifferenzierung\n– Basis: Figuren A, B und C prüfen, eine Stelle der abgepausten Figur farbig markieren, Begründung mit Satzanfang.\n– Erweitert: alle sechs Figuren, Teil der Runde angeben, eigene Figuren für dreimal oder sechsmal, mit und ohne Achse.\n– Alle drehen, spiegeln und bauen ein Windrad.\nSicherheit\n– Prickelnadeln nur auf der Unterlage benutzen und sofort zurücklegen.\n– Mit Schere und Nadel wird nicht gelaufen. Auf dem Hof das Windrad am langen Arm halten, der Halm nicht zum Gesicht, Abstand in der Bahn.\nWenn die Zeit knapp wird\n– Am Prüfstand nur A, B, C und D. Das Anmalen entfällt, ein Zeichen auf einem Flügel genügt.",
+  "sachanalyse": "Drehsymmetrie\n– Eine Figur ist drehsymmetrisch, wenn sie nach einer Drehung um einen bestimmten Winkel wieder genauso aussieht, gedreht wird um den Drehpunkt [[siemsym1 3–4]]\n– Ein Propeller mit vier Flügeln passt schon nach einer Vierteldrehung wieder auf sich, sein Drehpunkt ist die Nabe [[siemsym1 3–4]]\n– Das vierflügelige Windrad vom Geobrett passt nach jeder Vierteldrehung, hat aber keine Spiegelachse [[siemsym5 2, 6]]\n– Der kleinste Drehwinkel ist ein ganzzahliger Teil der vollen Runde, bei fünf Speichen sind es 72 Grad [[pkcsy2 2]]\nDeckabbildungen\n– Grundtypen der Symmetrieabbildungen sind Spiegelung, Drehung und Verschiebung [[pkcsy2 1]]\n– Bei begrenzten Figuren können nur Spiegelungen und Drehungen die Figur mit sich zur Deckung bringen [[pkcsy2 1]]\nNatur und Alltag\n– Die meisten Schneekristalle sind sechseckig und haben sechs Arme, nicht acht [[srfschnee]]\n– Symmetrie auf dem Schulweg kann Spiegelung, Drehung oder Verschiebung sein, die Kinder erklären, welche Art sie gefunden haben [[siemsym1 5]]\n– Die Untersuchungen sollen sich nicht auf die Achsensymmetrie beschränken [[pkcsy1 2–3]]",
+  "lernvoraussetzungen": "Die Kinder können achsensymmetrische Figuren durch Falten oder mit dem Spiegel prüfen und kennen das Wort Spiegelachse. Sie zeichnen Umrisse nach und schneiden sicher. Drehsymmetrie ist noch nicht eingeführt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "eine Spiegelachse durch Falten oder mit dem Spiegel prüfen",
+     "kb": "sach",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "einen Umriss auf Transparentpapier nachzeichnen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "mit dem Partnerkind eine Handlung abstimmen",
+     "kb": "selbst",
+     "tz": [
+      1,
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Eine regelmäßig aussehende Figur hat immer eine Spiegelachse."
+    },
+    {
+     "t": "Was sich drehen lässt, ist auch spiegelbar."
+    },
+    {
+     "t": "Jede Figur ist drehsymmetrisch, weil sie nach einer ganzen Runde wieder passt."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Basis prüft A bis C mit markierter Stelle",
+     "art": "diff"
+    },
+    {
+     "t": "eigene Figuren für Schnelle",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter Drehpunkt, Runde, drehsymmetrisch, Spiegelachse an der Tafel",
+     "art": "sprache"
+    },
+    {
+     "t": "Strohhalme vorher lochen und ein Windrad probebauen",
+     "art": "material"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann mit Transparentpapier und Bleistiftspitze im Drehpunkt genau wie oft eine Figur in einer Runde auf sich passt, bestimmen.",
+   "Der Schüler kann nach Drehprobe und Spiegelprobe richtig Figuren in die Gruppen drehen, spiegeln, beides und keins einordnen.",
+   "Der Schüler kann am Beispiel des Windrads mit eigenen Worten begründen, warum eine drehsymmetrische Figur keine Spiegelachse haben muss.",
+   "Der Schüler kann aus einem Quadrat nach der Vorlage sorgfältig ein drehsymmetrisches Windrad bauen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Prüfbogen",
+   "s": {
+    "titel": "Prüfbogen: Drehen oder spiegeln?",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "typ": "text",
+     "text": "**Drehprobe:** Pause den Umriss ab. Halte die Bleistiftspitze auf den roten Punkt und drehe. Wie oft passt es in einer Runde?"
+    },
+    {
+     "typ": "bild",
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='720' viewBox='0 0 600 720'%3E%3Crect x='0' y='0' width='300' height='240' fill='none' stroke='%23999999' stroke-width='1.5'/%3E%3Ctext x='12' y='34' font-family='sans-serif' font-size='28' font-weight='bold'%3EA%3C/text%3E%3Cg transform='translate(150 122)'%3E%3Cg transform='rotate(0)'%3E%3Cpath d='M0 0 L0 -100 L56 -56 Z' fill='%23eeeeee' stroke='%23111111' stroke-width='3' stroke-linejoin='round'/%3E%3C/g%3E%3Cg transform='rotate(90)'%3E%3Cpath d='M0 0 L0 -100 L56 -56 Z' fill='%23eeeeee' stroke='%23111111' stroke-width='3' stroke-linejoin='round'/%3E%3C/g%3E%3Cg transform='rotate(180)'%3E%3Cpath d='M0 0 L0 -100 L56 -56 Z' fill='%23eeeeee' stroke='%23111111' stroke-width='3' stroke-linejoin='round'/%3E%3C/g%3E%3Cg transform='rotate(270)'%3E%3Cpath d='M0 0 L0 -100 L56 -56 Z' fill='%23eeeeee' stroke='%23111111' stroke-width='3' stroke-linejoin='round'/%3E%3C/g%3E%3Ccircle r='6' fill='%23d00000'/%3E%3C/g%3E%3Crect x='300' y='0' width='300' height='240' fill='none' stroke='%23999999' stroke-width='1.5'/%3E%3Ctext x='312' y='34' font-family='sans-serif' font-size='28' font-weight='bold'%3EB%3C/text%3E%3Cg transform='translate(450 122)'%3E%3Cpath d='M0 -50 C30 -110 110 -105 105 -55 C102 -20 50 -5 0 -5 Z' fill='%23eeeeee' stroke='%23111111' stroke-width='3' stroke-linejoin='round'/%3E%3Cpath d='M0 -50 C-30 -110 -110 -105 -105 -55 C-102 -20 -50 -5 0 -5 Z' fill='%23eeeeee' stroke='%23111111' stroke-width='3' stroke-linejoin='round'/%3E%3Cpath d='M0 0 C40 0 80 25 65 60 C50 90 10 70 0 35 Z' fill='%23eeeeee' stroke='%23111111' stroke-width='3' stroke-linejoin='round'/%3E%3Cpath d='M0 0 C-40 0 -80 25 -65 60 C-50 90 -10 70 0 35 Z' fill='%23eeeeee' stroke='%23111111' stroke-width='3' stroke-linejoin='round'/%3E%3Cpath d='M-7 -55 Q0 -68 7 -55 L7 55 Q0 68 -7 55 Z' fill='%23eeeeee' stroke='%23111111' stroke-width='3' stroke-linejoin='round'/%3E%3Cpath d='M-3 -62 L-25 -95 M3 -62 L25 -95' fill='%23eeeeee' stroke='%23111111' stroke-width='3' stroke-linejoin='round'/%3E%3Ccircle r='6' fill='%23d00000'/%3E%3C/g%3E%3Crect x='0' y='240' width='300' height='240' fill='none' stroke='%23999999' stroke-width='1.5'/%3E%3Ctext x='12' y='274' font-family='sans-serif' font-size='28' font-weight='bold'%3EC%3C/text%3E%3Cg transform='translate(150 362)'%3E%3Cg transform='rotate(0)'%3E%3Cpath d='M0 0 L0 -102 M0 -62 L-24 -86 M0 -62 L24 -86 M0 -32 L-16 -48 M0 -32 L16 -48' fill='none' stroke='%23111111' stroke-width='5' stroke-linecap='round'/%3E%3C/g%3E%3Cg transform='rotate(60)'%3E%3Cpath d='M0 0 L0 -102 M0 -62 L-24 -86 M0 -62 L24 -86 M0 -32 L-16 -48 M0 -32 L16 -48' fill='none' stroke='%23111111' stroke-width='5' stroke-linecap='round'/%3E%3C/g%3E%3Cg transform='rotate(120)'%3E%3Cpath d='M0 0 L0 -102 M0 -62 L-24 -86 M0 -62 L24 -86 M0 -32 L-16 -48 M0 -32 L16 -48' fill='none' stroke='%23111111' stroke-width='5' stroke-linecap='round'/%3E%3C/g%3E%3Cg transform='rotate(180)'%3E%3Cpath d='M0 0 L0 -102 M0 -62 L-24 -86 M0 -62 L24 -86 M0 -32 L-16 -48 M0 -32 L16 -48' fill='none' stroke='%23111111' stroke-width='5' stroke-linecap='round'/%3E%3C/g%3E%3Cg transform='rotate(240)'%3E%3Cpath d='M0 0 L0 -102 M0 -62 L-24 -86 M0 -62 L24 -86 M0 -32 L-16 -48 M0 -32 L16 -48' fill='none' stroke='%23111111' stroke-width='5' stroke-linecap='round'/%3E%3C/g%3E%3Cg transform='rotate(300)'%3E%3Cpath d='M0 0 L0 -102 M0 -62 L-24 -86 M0 -62 L24 -86 M0 -32 L-16 -48 M0 -32 L16 -48' fill='none' stroke='%23111111' stroke-width='5' stroke-linecap='round'/%3E%3C/g%3E%3Ccircle r='6' fill='%23d00000'/%3E%3C/g%3E%3Crect x='300' y='240' width='300' height='240' fill='none' stroke='%23999999' stroke-width='1.5'/%3E%3Ctext x='312' y='274' font-family='sans-serif' font-size='28' font-weight='bold'%3ED%3C/text%3E%3Cg transform='translate(450 362)'%3E%3Cg transform='rotate(0)'%3E%3Cpath d='M0 0 C48 -22 68 -80 10 -105 C2 -70 -8 -35 0 0 Z' fill='%23eeeeee' stroke='%23111111' stroke-width='3' stroke-linejoin='round'/%3E%3C/g%3E%3Cg transform='rotate(120)'%3E%3Cpath d='M0 0 C48 -22 68 -80 10 -105 C2 -70 -8 -35 0 0 Z' fill='%23eeeeee' stroke='%23111111' stroke-width='3' stroke-linejoin='round'/%3E%3C/g%3E%3Cg transform='rotate(240)'%3E%3Cpath d='M0 0 C48 -22 68 -80 10 -105 C2 -70 -8 -35 0 0 Z' fill='%23eeeeee' stroke='%23111111' stroke-width='3' stroke-linejoin='round'/%3E%3C/g%3E%3Ccircle r='6' fill='%23d00000'/%3E%3C/g%3E%3Crect x='0' y='480' width='300' height='240' fill='none' stroke='%23999999' stroke-width='1.5'/%3E%3Ctext x='12' y='514' font-family='sans-serif' font-size='28' font-weight='bold'%3EE%3C/text%3E%3Cg transform='translate(150 602)'%3E%3Cpath d='M-75 -10 L0 -80 L75 -10 L75 85 L-75 85 Z' fill='%23eeeeee' stroke='%23111111' stroke-width='3' stroke-linejoin='round'/%3E%3Cpath d='M-55 -29 L-55 -75 L-33 -75 L-33 -49' fill='%23eeeeee' stroke='%23111111' stroke-width='3' stroke-linejoin='round'/%3E%3Cpath d='M20 85 L20 30 L55 30 L55 85' fill='%23eeeeee' stroke='%23111111' stroke-width='3' stroke-linejoin='round'/%3E%3Ccircle r='6' fill='%23d00000'/%3E%3C/g%3E%3Crect x='300' y='480' width='300' height='240' fill='none' stroke='%23999999' stroke-width='1.5'/%3E%3Ctext x='312' y='514' font-family='sans-serif' font-size='28' font-weight='bold'%3EF%3C/text%3E%3Cg transform='translate(450 602)'%3E%3Cg transform='rotate(0)'%3E%3Cpath d='M0 0 C-20 -28 -68 -52 -50 -86 C-36 -110 -8 -102 0 -80 C8 -102 36 -110 50 -86 C68 -52 20 -28 0 0 Z' fill='%23eeeeee' stroke='%23111111' stroke-width='3' stroke-linejoin='round'/%3E%3C/g%3E%3Cg transform='rotate(120)'%3E%3Cpath d='M0 0 C-20 -28 -68 -52 -50 -86 C-36 -110 -8 -102 0 -80 C8 -102 36 -110 50 -86 C68 -52 20 -28 0 0 Z' fill='%23eeeeee' stroke='%23111111' stroke-width='3' stroke-linejoin='round'/%3E%3C/g%3E%3Cg transform='rotate(240)'%3E%3Cpath d='M0 0 C-20 -28 -68 -52 -50 -86 C-36 -110 -8 -102 0 -80 C8 -102 36 -110 50 -86 C68 -52 20 -28 0 0 Z' fill='%23eeeeee' stroke='%23111111' stroke-width='3' stroke-linejoin='round'/%3E%3C/g%3E%3Ccircle r='6' fill='%23d00000'/%3E%3C/g%3E%3C/svg%3E",
+     "ratio": 1.2,
+     "breite": 82
+    },
+    {
+     "typ": "umbruch"
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Figur",
+       "passt … mal",
+       "Spiegelachse?",
+       "Gruppe"
+      ],
+      [
+       "A",
+       "[4]",
+       "[nein]",
+       "[drehen]"
+      ],
+      [
+       "B",
+       "[1]",
+       "[ja]",
+       "[spiegeln]"
+      ],
+      [
+       "C",
+       "[6]",
+       "[ja]",
+       "[beides]"
+      ],
+      [
+       "D",
+       "[3]",
+       "[nein]",
+       "[drehen]"
+      ],
+      [
+       "E",
+       "[1]",
+       "[nein]",
+       "[keins]"
+      ],
+      [
+       "F",
+       "[3]",
+       "[ja]",
+       "[beides]"
+      ]
+     ],
+     "zl": 7,
+     "sp": 4,
+     "kopf": true,
+     "kopfSp": true,
+     "zh": 10,
+     "align": "mitte"
+    },
+    {
+     "typ": "kasten",
+     "titel": "Gruppen",
+     "text": "drehen · spiegeln · beides · keins. Drehen zählt nur, wenn die Figur **mindestens 2 mal** passt.",
+     "stil": "tipp"
+    },
+    {
+     "typ": "ueberschrift",
+     "text": "Prüfausweis für mein Windrad"
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "passt in einer Runde",
+       "Spiegelachse?",
+       "drehsymmetrisch?"
+      ],
+      [
+       "[4] mal",
+       "[nein]",
+       "[ja]"
+      ]
+     ],
+     "zl": 2,
+     "sp": 3,
+     "kopf": true,
+     "zh": 12,
+     "align": "mitte"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Mein Windrad hat keine Spiegelachse und ist trotzdem regelmäßig, weil …",
+     "loesung": "… es nach jeder Vierteldrehung wieder genauso aussieht. Beim Falten liegen die Flügel aber nicht aufeinander.",
+     "z": 3
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Für Profis: Zeichne eine eigene Figur, die genau 3 mal oder 6 mal passt. Hat sie eine Spiegelachse?",
+     "loesung": "Zum Beispiel ein Stern mit 6 gleichen Zacken (mit Achsen) oder 3 gleiche schiefe Fähnchen (ohne Achse).",
+     "niveau": 3,
+     "z": 5
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Mein Windrad",
+   "s": {
+    "titel": "Mein Windrad",
+    "groesse": 13
+   },
+   "bs": [
+    {
+     "typ": "kasten",
+     "titel": "So geht es",
+     "text": "1. Male alle vier Flügel gleich an.\n2. Schneide das Quadrat aus.\n3. Schneide die gestrichelten Linien ein, nicht weiter.\n4. Stich durch die fünf schwarzen Punkte.\n5. Biege jede Ecke mit Punkt zur Mitte. Nicht knicken!\n6. Stecke die Klammer durch alle Löcher und den Strohhalm.",
+     "stil": "info"
+    },
+    {
+     "typ": "bild",
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='400' viewBox='0 0 400 400'%3E%3Crect x='2' y='2' width='396' height='396' fill='none' stroke='%23111111' stroke-width='3'/%3E%3Cg transform='rotate(0 200 200)'%3E%3Cpath d='M2 2 L132 132' stroke='%23111111' stroke-width='3' stroke-dasharray='11 8' fill='none'/%3E%3Ccircle cx='48' cy='20' r='8' fill='%23111111'/%3E%3C/g%3E%3Cg transform='rotate(90 200 200)'%3E%3Cpath d='M2 2 L132 132' stroke='%23111111' stroke-width='3' stroke-dasharray='11 8' fill='none'/%3E%3Ccircle cx='48' cy='20' r='8' fill='%23111111'/%3E%3C/g%3E%3Cg transform='rotate(180 200 200)'%3E%3Cpath d='M2 2 L132 132' stroke='%23111111' stroke-width='3' stroke-dasharray='11 8' fill='none'/%3E%3Ccircle cx='48' cy='20' r='8' fill='%23111111'/%3E%3C/g%3E%3Cg transform='rotate(270 200 200)'%3E%3Cpath d='M2 2 L132 132' stroke='%23111111' stroke-width='3' stroke-dasharray='11 8' fill='none'/%3E%3Ccircle cx='48' cy='20' r='8' fill='%23111111'/%3E%3C/g%3E%3Ccircle cx='200' cy='200' r='8' fill='%23111111'/%3E%3C/svg%3E",
+     "ratio": 1,
+     "breite": 72
+    }
+   ]
+  }
+ ]
+}

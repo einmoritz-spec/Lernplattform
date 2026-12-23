@@ -1,0 +1,526 @@
+{
+ "thema": "sachunterricht/ernaehrung",
+ "titel": "Das Zuckermuseum: Was steckt wirklich in unseren Getränken?",
+ "kurz": "Die Kinder bauen den Zucker aus Getränken mit Würfeln auf, stellen ihn mit Schildern aus und wählen ein Getränk für den Alltag.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Getränke mit Hilfe der Zuckerangaben vergleichen und Maßnahmen zur gesunden Ernährung beschreiben",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th15-s-2",
+    "t": "Maßnahmen zur gesunden Ernährung beschreiben"
+   }
+  },
+  "kinderziel": "Heute machen wir unsichtbaren Zucker sichtbar und bauen daraus ein Museum.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit einem Übungsetikett und der Umrechnungsleiste",
+     "mass": "richtig",
+     "inhalt": "den Zucker einer Flasche mit Würfelzucker",
+     "op": "darstellen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Flaschenzettel, auf dem die Gramm für die ganze Flasche stehen",
+     "erw": "mit eigener Rechnung von 100 ml auf 500 ml"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "auf dem Museumsschild",
+     "mass": "in einem verständlichen Satz",
+     "inhalt": "das untersuchte Getränk",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „In dieser Flasche stecken …“",
+     "erw": "mit einer Erklärung, warum „100 Prozent Frucht“ nicht zuckerfrei heißt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Museumsrundgang",
+     "mass": "mit Hilfe der Würfeltürme",
+     "inhalt": "die Vermutung der Gruppe mit den Ergebnissen",
+     "op": "vergleichen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Markieren der größten und der kleinsten Würfelzahl",
+     "erw": "mit dem Vergleich von Fruchtanteil und Würfelzahl bei zwei Getränken"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Ende der Stunde",
+     "mass": "mit einem Grund",
+     "inhalt": "ein Getränk für den Alltag",
+     "op": "auswählen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Bei Durst nehme ich …, weil …“",
+     "erw": "mit dem Vergleich der Würfelzahl von Saft und Schorle"
+    },
+    "quelle": {
+     "id": "th15-s-2",
+     "t": "Maßnahmen zur gesunden Ernährung beschreiben"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Museum noch geschlossen",
+    "min": 10,
+    "soz": [
+     "kl",
+     "ga"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Erzählen",
+     "Brainstorming"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Stellt sieben Flaschen in eine Reihe, die Etiketten sind mit Papier umwickelt, außen steht nur der Name.\nSagt: „Heute Nachmittag soll hier ein Museum stehen. Es zeigt etwas, das man in der Flasche nicht sieht.“\nFragt: „Was könnte das sein?“ Führt auf den Zucker hin und legt einen Würfel (3 g) daneben.\nGibt jeder Gruppe sieben Namenskärtchen: „Legt sie von wenig Zucker bis viel Zucker. Die Reihe bleibt liegen, sie ist eure Vermutung.“",
+    "kinder": "Lesen die Namen und vermuten, zum Beispiel „Zucker“, „Saft“, „Sprudel“.\nOrdnen in der Gruppe die Kärtchen und nennen einen Grund, zum Beispiel „Saft ist aus Obst, der hat wenig“.\nLassen die Reihe am Tischrand liegen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "sieben umwickelte Flaschen, ein Zuckerwürfel, 6 Sätze Namenskärtchen"
+     }
+    ],
+    "kommentar": "Die Vermutung liegt sichtbar auf dem Tisch. Saft wird oft für ein Getränk gehalten, das man reichlich trinken kann [[cdl 1]]. Die eigene Reihe macht den späteren Vergleich persönlich."
+   },
+   {
+    "phase": "Forschen: Würfeltürme bauen",
+    "min": 20,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Gibt jeder Gruppe eine Flasche mit Übungsetikett (ausgewickelt), einen Teller mit Würfeln und eine Umrechnungsleiste.\nZeigt an der Tafel: „Ein Würfel wiegt 3 Gramm. 5 Würfel sind 15 Gramm.“ Baut einen Fünferturm vor.\nSagt: „Findet die Zeile ‚davon Zucker‘. Sie gilt für 100 Milliliter. In der Flasche sind 500 Milliliter.“\nFragt beim Herumgehen: „Wie oft passen 100 Milliliter in eure Flasche?“\nSchnelle Gruppen: „Füllt 100 ml Wasser in den Becher. Wie viele Würfel gehören zu diesem Schluck?“",
+    "kinder": "Verteilen die Rollen Etikettleser, Rechner, Turmbauer, Prüfer.\nLesen den Zucker ab, zum Beispiel „9 Gramm in 100 Milliliter“.\nRechnen „5 mal 9 sind 45 Gramm“ oder lesen die Gramm auf dem Flaschenzettel ab.\nBauen Türme zu je 5 Würfeln neben die Flasche, zum Beispiel drei Türme für 15 Würfel.\nDer Prüfer zählt nach: „5, 10, 15.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe: Flasche mit Übungsetikett, Umrechnungsleiste, Teller, Würfelzucker, Messbecher; für Basis der Flaschenzettel"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Aus einer Zahl auf der Packung wird eine Menge, die man sehen kann. Fünfertürme halten das Zählen übersichtlich und stehen sicher.",
+    "auftrag": [
+     "20 Minuten",
+     "Lest das Etikett und baut den Zucker eurer Flasche mit Würfeln auf.",
+     "In der Vierergruppe mit vier Rollen",
+     "Umrechnungsleiste, Fünferturm an der Tafel, Flaschenzettel",
+     "Fertig, wenn die Türme stehen und der Prüfer gezählt hat.",
+     "Würfelzahl mal 3 ergibt die Gramm der ganzen Flasche.",
+     "Würfeltürme neben der Flasche"
+    ]
+   },
+   {
+    "phase": "Museumsschild schreiben",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Schreiben"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Zeigt das Blatt „Museumsschild“: „Besucher lesen nur euer Schild. Sie müssen alles verstehen.“\nFragt die Gruppen mit Saft: „Auf eurem Etikett steht 100 Prozent Frucht und ohne Zuckerzusatz. Woher kommt dann der Zucker?“\nLiest mit diesen Gruppen den Infokasten in den Notizen vor.\nPrüft, ob Würfelzahl auf dem Schild und im Turm übereinstimmen.",
+    "kinder": "Füllen gemeinsam das Schild aus, ein Kind schreibt, die anderen diktieren und prüfen.\nFormulieren den Satz, zum Beispiel „In dieser Flasche stecken 15 Würfel Zucker, obwohl man keinen sieht.“\nErklären etwa: „Der Zucker war schon in den Trauben.“\nStellen Schild, Flasche und Türme als Ausstellungsstück auf.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Stifte"
+     }
+    ],
+    "kommentar": "Ein Schild für Besucher verlangt, das Ergebnis knapp und vollständig zu sagen. Die Frage nach dem Saft klärt, dass „ohne Zuckerzusatz“ nicht „ohne Zucker“ bedeutet.",
+    "auftrag": [
+     "12 Minuten",
+     "Schreibt das Schild für euer Ausstellungsstück.",
+     "In der Gruppe",
+     "Satzanfang auf dem Blatt, Infokasten zum Saft",
+     "Fertig, wenn alle Felder ausgefüllt sind.",
+     "Ein Kind liest das Schild laut, die anderen vergleichen mit Etikett und Turm.",
+     "Blatt „Museumsschild“"
+    ]
+   },
+   {
+    "phase": "Bewegungspause",
+    "min": 3,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [],
+    "lehrer": "Ruft „Turm“ (ganz groß machen), „Würfel“ (klein in die Hocke) und „Wasser“ (weiche Wellen mit den Armen).",
+    "kinder": "Bewegen sich passend zum Wort, ohne an die Tische zu stoßen.",
+    "medien": [],
+    "kommentar": "Nach dem genauen Zählen und Schreiben lockert die Pause, bevor die Kinder durch den Raum gehen."
+   },
+   {
+    "phase": "Museumsrundgang",
+    "min": 16,
+    "soz": [
+     "pa",
+     "ga"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Galeriegang",
+     "Präsentation"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Stellt als siebtes Ausstellungsstück das Mineralwasser mit leerem Teller auf und enthüllt sein Etikett.\nTeilt jede Gruppe: „Zwei führen durch eure Ausstellung, zwei besuchen. Nach 6 Minuten wird getauscht.“\nGibt das Blatt „Mein Museumsrundgang“ aus und stellt den Timer.\nRuft die Gruppen danach an ihre Vermutungsreihe: „Legt sie jetzt richtig. Welche Karte musste weit wandern?“",
+    "kinder": "Führen Besucher: „Unser Getränk ist …, in der Flasche stecken … Würfel.“\nBesuchen die anderen Stücke und das Wasser, tragen die Würfelzahlen ein und kreisen Überraschungen ein.\nOrdnen die Namenskärtchen neu und zeigen die größte Verschiebung.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "sieben Ausstellungsstücke, Namenskärtchen"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Jede Person ist einmal Führerin oder Führer und einmal Gast. So erklärt jedes Kind sein Ergebnis selbst und sammelt die anderen Werte.",
+    "auftrag": [
+     "2 mal 6 Minuten und 4 Minuten Umlegen",
+     "Führe durch eure Ausstellung oder besuche die anderen.",
+     "Zu zweit, dann Tausch",
+     "Schilder, Blatt, Timer",
+     "Fertig, wenn alle sieben Zeilen ausgefüllt sind.",
+     "Vergleicht eure Zahlen mit den Türmen und legt die Vermutungsreihe neu.",
+     "Blatt „Mein Museumsrundgang“"
+    ]
+   },
+   {
+    "phase": "Probierecke: Schorle mischen",
+    "min": 19,
+    "soz": [
+     "ga",
+     "ea"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Vormachen",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Lässt Hände waschen und räumt die Zuckerwürfel in eine Dose.\nZeigt: „1 Teil Saft und 3 Teile Wasser. Für eure Gruppe: 100 Milliliter Apfelsaft und 300 Milliliter Leitungswasser.“\nFragt: „Im Apfelsaft-Schild stehen 9 Gramm in 100 Milliliter. Wie viele Würfel sind in eurem Krug?“\n„Wie viele wären es bei 400 Millilitern reinem Saft?“\nFragt jedes Kind nach seinem Alltagsgetränk, ohne eine Wahl zu bewerten.",
+    "kinder": "Messen ab, gießen in den Krug und verteilen 100 Milliliter in jeden eigenen Becher.\nProbieren, wenn sie möchten, und beschreiben den Geschmack.\nRechnen: „3 Würfel im Krug, bei reinem Saft wären es 12.“\nSchreiben unten auf das Rundgang-Blatt ihr Getränk mit Grund und räumen auf.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe: Krug, Messbecher, 100 ml Apfelsaft, 300 ml Leitungswasser, vier Becher"
+     }
+    ],
+    "kommentar": "Die Schorle zeigt eine Handlung, die die Kinder selbst ausführen können. Mit Wasser gemischter Saft wird als Durstlöscher empfohlen [[cdl 1]].",
+    "auftrag": [
+     "19 Minuten",
+     "Mischt eine Schorle, probiert und wähle dein Alltagsgetränk.",
+     "Mischen in der Gruppe, Wählen allein",
+     "Vormachen, Würfelzahlen aus dem Museum",
+     "Fertig, wenn dein Satz auf dem Blatt steht und der Tisch sauber ist.",
+     "Lies deinen Satz dem Nachbarkind vor, es prüft, ob ein Grund dabei ist.",
+     "Schorle und Satz auf dem Rundgang-Blatt"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     2,
+     3,
+     4
+    ],
+    "lehrer": "Stellt die Traubensaft-Türme neben die Limonaden-Türme und fragt: „Was sagst du jemandem, der meint: Saft hat keinen Zucker?“\nFragt: „Man sieht den Zucker nicht. Wo findest du ihn?“\nLässt reihum oder freiwillig beenden: „Mich hat überrascht …“\nDaumenprobe: „Ich kann auf einer Packung nachsehen, wie viel Zucker drin ist.“",
+    "kinder": "Antworten etwa: „Im Traubensaft sind 25 Würfel, der Zucker kommt aus den Früchten.“\nNennen die Nährwerttabelle und die Zeile „davon Zucker“.\nSagen ihren Satz oder geben weiter.\nZeigen ihre Einschätzung mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "zwei Ausstellungsstücke"
+     }
+    ],
+    "kommentar": "Der direkte Vergleich der Türme bündelt die Einsicht und prüft, ob die Kinder sie auf eine neue Aussage anwenden. Niemand muss sagen, was zu Hause getrunken wird."
+   }
+  ],
+  "material": "7 leere, saubere 500-ml-Plastikflaschen mit selbst geschriebenen Übungsetiketten; Papier zum Umwickeln\nEtiketten (Name, Fruchtanteil, „davon Zucker je 100 ml“):\n– Mineralwasser, 0 %, 0 g (Stück der Lehrkraft, mit leerem Teller)\n– Zitronen-Eistee, 0 %, 3 g · Apfelschorle, 60 %, 6 g · Limonade, 0 %, 9 g\n– Apfelsaft, 100 %, ohne Zuckerzusatz, 9 g · Kirsch-Fruchtsaftgetränk, 10 %, 12 g\n– Traubensaft, 100 %, ohne Zuckerzusatz, 15 g\nBasis, je Gruppe ein Flaschenzettel „In der ganzen Flasche: … g“: Eistee 15, Schorle 30, Limonade 45, Apfelsaft 45, Fruchtsaftgetränk 60, Traubensaft 75\nUmrechnungsleiste, 6-mal: 3 g = 1 Würfel · 15 g = 5 · 30 g = 10 · 45 g = 15 · 60 g = 20 · 75 g = 25\n1 Packung Würfelzucker (mindestens 100 Stück zu 3 g), 6 Teller, 1 Dose\n6 Sätze Namenskärtchen mit den sieben Getränkenamen\nJe Gruppe 1 Blatt „Museumsschild“, je Kind 1 Blatt „Mein Museumsrundgang“, Stifte, Timer\nProbierecke: 1 l Apfelsaft, Leitungswasser, 6 Krüge, 6 Messbecher, 24 Becher, Lappen",
+  "notizen": "Didaktischer Schwerpunkt\n– Auch ein Getränk ohne zugesetzten Zucker kann viel Zucker enthalten. Die Zeile „davon Zucker“ macht das vergleichbar.\n– Die Etiketten sind Übungsetiketten mit gerundeten Werten, damit die Rechnung aufgeht. Echte Flaschen weichen ab. Sagen Sie das den Kindern.\n– Kein Getränk wird verboten, niemand berichtet, was zu Hause getrunken wird.\n– Zur Stunde „Getränke unter der Lupe“ im Thema Trinken: Wurde sie gehalten, ist die Würfelumrechnung bekannt und die Forschungsphase geht schneller.\nErwartete Ergebnisse\n– Würfel je Flasche: Wasser 0, Eistee 5, Schorle 10, Limonade 15, Apfelsaft 15, Fruchtsaftgetränk 20, Traubensaft 25.\n– Zusammen 90 Würfel. Überraschungen: Apfelsaft wie Limonade, Traubensaft am meisten.\nInfokasten zum Saft (vorlesen)\n– „100 Prozent Frucht heißt: Es ist nur Saft aus Früchten in der Flasche. Zucker wurde nicht dazugegeben. Aber das Obst bringt eigenen Zucker mit.“\nDifferenzierung\n– Basis: Flaschenzettel mit den Gramm der ganzen Flasche und Leiste, dann nur Türme bauen und zählen; im Rundgang größte und kleinste Zahl markieren.\n– Erweitert: ohne Flaschenzettel von 100 ml auf 500 ml rechnen; auf dem Schild „100 Prozent Frucht“ erklären oder zwei Getränke nach Fruchtanteil und Würfeln vergleichen.\n– Gruppen mit Traubensaft, Apfelsaft und Fruchtsaftgetränk eignen sich für starke Rechner.\nSicherheit\n– Vor der Stunde Allergien und Unverträglichkeiten beim Elternhaus abfragen. Probieren ist freiwillig.\n– Würfelzucker ist Anschauung und wird nicht gegessen. Vor dem Mischen Hände waschen, jedes Kind nur aus seinem Becher.\n– Nur Plastikflaschen verwenden, Verschüttetes sofort aufwischen.\nWenn die Zeit knapp wird\n– Die Lehrkraft mischt die Schorle in einem großen Krug. Die Bewegungspause bleibt kurz.",
+  "sachanalyse": "Was in Getränken steckt\n– Mindestfruchtanteil laut Leckerfibel: Limonade 0 %, Fruchtsaftgetränk 6 %, Fruchtnektar 25 %, Fruchtsaft 100 % [[lef 40]]\n– Bei Fruchtnektar hängt der Mindestanteil von der Frucht ab, bei Äpfeln und Birnen sind es 50 % [[frsaftv5]]\n– „100 Prozent Frucht“ bedeutet nicht zuckerfrei: Ohne zugesetzten Zucker kann der natürliche Fruchtzuckergehalt hoch sein [[lef 39]]\n– Saft mischt man am besten mit Wasser zur Schorle [[lef 39]]\nZucker einschätzen\n– Bei süßen Getränken nimmt man leicht zu viel Zucker auf, weil sie kaum satt machen [[lef 59]]\n– Zu viel Zucker kann krank machen und den Zähnen schaden [[lef 59]]\n– Die Nährwerttabelle zeigt, wie viel Zucker ein Lebensmittel enthält [[lef 59]]\n– Saft gilt vielen als gesundes Getränk für große Mengen, er ist aber nur als Schorle (1 : 3) ein Durstlöscher [[cdl 1]]\n– Fruchtsaftgetränke und Milchmischgetränke enthalten oft viel Zucker und gelten trotzdem als gesund [[mfj 19, 29]] [[sas 22]]",
+  "lernvoraussetzungen": "Die Kinder können im kleinen Einmaleins mit 3 und 5 rechnen und kennen Gramm und Milliliter aus dem Unterricht oder vom Messen. Das Lesen einer Nährwertangabe ist für viele neu und wird an einem Beispiel gezeigt. Arbeiten mit Rollen in Vierergruppen ist bekannt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "in Fünferschritten zählen und mit 5 malnehmen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "in einem Text eine bestimmte Zeile finden",
+     "kb": "methode",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "in der Gruppe eine Rolle übernehmen",
+     "kb": "selbst",
+     "tz": [
+      1,
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Saft ist gesund und enthält kaum Zucker, weil er aus Obst gemacht ist.",
+     "b": [
+      "cdl",
+      "1"
+     ]
+    },
+    {
+     "t": "Wo man keinen Zucker sieht, ist auch keiner drin."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Flaschenzettel und Umrechnungsleiste für die Basis bereitlegen",
+     "art": "diff"
+    },
+    {
+     "t": "Zusatzfrage zum Schluck von 100 ml für schnelle Gruppen",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter Milliliter, Gramm, Fruchtanteil und davon Zucker an die Tafel hängen",
+     "art": "sprache"
+    },
+    {
+     "t": "Etiketten vorher schreiben und Flaschen umwickeln",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann mit einem Übungsetikett und der Umrechnungsleiste richtig den Zucker einer Flasche mit Würfelzucker darstellen.",
+   "Der Schüler kann auf dem Museumsschild in einem verständlichen Satz das untersuchte Getränk beschreiben.",
+   "Der Schüler kann beim Museumsrundgang mit Hilfe der Würfeltürme die Vermutung der Gruppe mit den Ergebnissen vergleichen.",
+   "Der Schüler kann am Ende der Stunde mit einem Grund ein Getränk für den Alltag auswählen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Museumsschild",
+   "s": {
+    "titel": "Zuckermuseum: unser Ausstellungsstück",
+    "groesse": 14,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Getränk",
+       ""
+      ],
+      [
+       "Fruchtanteil",
+       ""
+      ],
+      [
+       "Zucker in 100 ml (g)",
+       ""
+      ],
+      [
+       "Zucker in der Flasche (g)",
+       ""
+      ],
+      [
+       "So viele Würfel",
+       ""
+      ]
+     ],
+     "zl": 5,
+     "sp": 2,
+     "kopf": false,
+     "kopfSp": true,
+     "breiten": "gleich",
+     "zh": 22
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Unser Satz für die Besucher: In dieser Flasche stecken …",
+     "loesung": "Beispiel: In dieser Flasche stecken 25 Würfel Zucker, obwohl kein Zucker zugesetzt wurde.",
+     "z": 4
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Für Profis: Warum heißt „100 Prozent Frucht“ nicht „ohne Zucker“?",
+     "loesung": "Das Obst bringt seinen eigenen Zucker mit.",
+     "niveau": 3,
+     "z": 3
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Mein Museumsrundgang",
+   "s": {
+    "titel": "Mein Museumsrundgang",
+    "groesse": 14,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "typ": "text",
+     "text": "Schreibe zu jedem Getränk die Zahl der Würfel auf. Kreise ein, was dich überrascht."
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Getränk",
+       "Würfel Zucker"
+      ],
+      [
+       "Mineralwasser",
+       "[0]"
+      ],
+      [
+       "Zitronen-Eistee",
+       "[5]"
+      ],
+      [
+       "Apfelschorle",
+       "[10]"
+      ],
+      [
+       "Limonade",
+       "[15]"
+      ],
+      [
+       "Apfelsaft",
+       "[15]"
+      ],
+      [
+       "Kirsch-Fruchtsaftgetränk",
+       "[20]"
+      ],
+      [
+       "Traubensaft",
+       "[25]"
+      ]
+     ],
+     "zl": 8,
+     "sp": 2,
+     "kopf": true,
+     "kopfSp": true,
+     "breiten": "gleich",
+     "zh": 14
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Unser Schorle-Krug: Wie viele Würfel Zucker sind in 100 ml Apfelsaft?",
+     "loesung": "3 Würfel (9 g)",
+     "niveau": 1,
+     "z": 1
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Bei Durst nehme ich …, weil …",
+     "loesung": "Beispiel: Bei Durst nehme ich Wasser, weil darin kein Zucker ist.",
+     "z": 3
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,523 @@
+{
+ "thema": "sachunterricht/obst-gemuese",
+ "titel": "Brauner Apfel, böser Apfel? Die Forscherkonferenz",
+ "kurz": "Die Kinder prüfen in einem fairen Versuch, was angeschnittene Äpfel braun macht und was hilft, und schauen dabei in den Apfel hinein.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Den Apfel als Teil einer Pflanze untersuchen und Veränderungen am angeschnittenen Apfel in einem Versuch erforschen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "pr-nawi-tb4",
+    "t": "morphologische Merkmale von Pflanzen (Teile der Pflanze) und Tieren (Körperbau) untersuchen, benennen, beschreiben und vergleichen"
+   }
+  },
+  "kinderziel": "Heute forschen wir, warum Apfelstücke braun werden und was dagegen hilft.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Versuch mit vier gleichen Apfelstücken",
+     "mass": "mit nur einem Unterschied zwischen den Stücken",
+     "inhalt": "einen fairen Versuch",
+     "op": "aufbauen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Paar „offen“ und „Zitronensaft“ und den Farbkarten",
+     "erw": "mit dem Paar „Folie“ und „Wasser“ und einer zweiten Apfelsorte"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "nach der Wartezeit am eigenen Protokoll",
+     "mass": "genau",
+     "inhalt": "die Farbe der Stücke mit der Vermutung",
+     "op": "vergleichen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den drei Farbkarten hell, gelblich, braun",
+     "erw": "mit eigenen Farbwörtern und einer Erklärung bei Überraschungen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in der Forscherkonferenz am Protokoll",
+     "mass": "mit eigenen Worten",
+     "inhalt": "die Braunfärbung angeschnittener Äpfel",
+     "op": "erklären"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit den Wortkarten „Luft“ und „Zitronensaft“ und dem Satz „Der Apfel wird braun, weil …“",
+     "erw": "mit Zusammenhang von verletzten Zellen, Stoffen im Apfel und Sauerstoff"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Ende auf der Brotdosen-Karte",
+     "mass": "passend und essbar",
+     "inhalt": "einen Tipp gegen braune Apfelstücke",
+     "op": "formulieren"
+    },
+    "th": [
+     "selbst",
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit Zeichnung und einem Wort",
+     "erw": "mit Tipp, Grund und dem Hinweis, dass braune Stücke noch schmecken"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Brainstorming"
+    ],
+    "tz": [],
+    "lehrer": "Stellt eine offene Brotdose mit zwei Tellern daneben in die Mitte: auf einem ein Apfelstück, das vor einer Stunde geschnitten wurde, auf dem anderen ein frisches, gerade aufgeschnittenes.\nFragt: „Welches würdest du essen? Warum?“\nSagt: „Lina macht morgens ihren Apfel fertig. Mittags sieht er so aus. Was ist passiert?“\nSchreibt die Forscherfrage an: Warum werden Apfelstücke braun und was hilft dagegen?",
+    "kinder": "Schauen die Stücke an.\nAntworten: „Das helle.“ „Das braune ist alt.“\nVermuten: „Die Luft.“ „Der Saft ist weg.“ „Es ist schlecht geworden.“\nLesen die Forscherfrage.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Brotdose, zwei Apfelstücke auf Tellern"
+     }
+    ],
+    "kommentar": "Die Brotdose ist eine bekannte Alltagslage. Die Vermutung „schlecht geworden“ wird bewusst stehen gelassen, damit die Kinder sie am Ende selbst prüfen."
+   },
+   {
+    "phase": "Versuch planen",
+    "min": 14,
+    "soz": [
+     "kl",
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt vier Dinge auf den Tisch: leere Teller, Zitronensaft, Frischhaltefolie, Becher mit Wasser. Fragt: „Wie können wir herausfinden, was hilft?“\nFragt nach: „Wenn ein Stück groß und eines klein ist, woran liegt dann der Unterschied?“\nHält die Regel fest: Gleicher Apfel, gleich große Stücke, gleiche Zeit, nur eine Sache anders.\nVerteilt die Protokolle und lässt jedes Kind zu seinem Stück vermuten: hell, gelblich oder braun.",
+    "kinder": "Schlagen vor: „Eins offen lassen, eins mit Zitrone.“\nAntworten: „Dann weiß man es nicht.“\nWiederholen die Regel und bilden in der Gruppe zwei Paare.\nKreuzen die Vermutungen an. Das stärkere Paar übernimmt Folie und Wasser.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Teller, Zitronensaft, Folie, Wasserbecher"
+     }
+    ],
+    "kommentar": "Die Kinder begründen den fairen Vergleich selbst. Die Vermutung vor dem Ansetzen macht die spätere Überraschung sichtbar."
+   },
+   {
+    "phase": "Versuch ansetzen",
+    "min": 10,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Vormachen",
+     "Versuch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zeigt Händewaschen und den Krallengriff. Halbiert selbst jeden Apfel, die Hälften gehen mit der Schnittfläche nach unten an die Gruppen.\nLässt in jedem Paar ein Kind die Hälfte in zwei Viertel teilen, das andere richtet Teller und Becher, sodass jedes Kind ein Viertel hat.\nGibt jedem Kind seinen Platz: A offen, B mit Zitronensaft bepinselt, C Folie fest auf die Schnittfläche, D Schnittfläche nach unten im Wasserbecher.\nSchreibt die Startzeit an die Tafel. Erweitert-Paare legen zusätzlich ein Viertel der zweiten Sorte offen dazu.",
+    "kinder": "Waschen die Hände.\nLegen die Hälfte flach aufs Brett und schneiden mit der Krallenhand.\nBereiten ihr Stück vor und kleben den Buchstaben an den Teller oder Becher.\nLesen die Uhrzeit ab und tragen sie ins Protokoll ein. Dann räumen sie Messer weg.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 Apfel, Brett, Kindermesser, 2 Teller, Becher, Zitronensaft, Pinsel, Folie, Buchstabenzettel"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Jedes Kind hat ein Stück und eine Bedingung. Alle Stücke stammen aus einem Apfel und starten gleichzeitig, das macht den Vergleich fair.",
+    "auftrag": [
+     "10 Minuten",
+     "Bereitet euer Apfelstück vor.",
+     "Jedes Kind für sein Stück, in der Vierergruppe",
+     "Aufbau als Skizze an der Tafel, Buchstabenzettel",
+     "Fertig, wenn vier Stücke mit Buchstaben bereitstehen und die Startzeit notiert ist.",
+     "Gruppe prüft: Ist bei jedem nur eine Sache anders?",
+     "Versuchsaufbau"
+    ]
+   },
+   {
+    "phase": "Der Apfel von innen",
+    "min": 18,
+    "soz": [
+     "ga",
+     "ea"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Beobachten",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Legt jeder Gruppe eine quer und eine längs geschnittene Apfelhälfte auf einen Teller.\nFragt: „Was seht ihr im Querschnitt? Wie viele Kammern?“\nLiest die Erklärungen vor: Stiel, Kerne, Kerngehäuse, Fruchtfleisch, Schale, Blütenrest.\nFragt: „Welcher Teil schützt den Apfel vor dem Austrocknen? Was passiert wohl beim Schneiden mit dem Fruchtfleisch?“",
+    "kinder": "Betrachten beide Hälften, ohne zu probieren.\nZählen die fünf Kammern und finden Kerne.\nBeschriften die Zeichnung auf dem Blatt.\nAntworten: „Die Schale.“ Vermuten: „Es geht kaputt.“\nWer früher fertig ist, zeichnet den Querschnitt mit den fünf Kammern ins Heft.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "quer und längs halbierte Äpfel"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Die Wartezeit wird genutzt: Am aufgeschnittenen Apfel sehen die Kinder, dass beim Schneiden das Fruchtfleisch verletzt wird. Das braucht die Erklärung später."
+   },
+   {
+    "phase": "Bewegungspause",
+    "min": 3,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [],
+    "lehrer": "Ruft Apfelteile: „Stiel!“ Arme hoch. „Schale!“ sich selbst umarmen. „Kern!“ ganz klein machen.",
+    "kinder": "Bewegen sich passend mit.",
+    "medien": [],
+    "kommentar": "Ein kurzer Wechsel zwischen zwei Sitzphasen, der die neuen Wörter wiederholt."
+   },
+   {
+    "phase": "Forscherkonferenz",
+    "min": 20,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Versuch",
+     "Mathekonferenz"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Lässt die Gruppen die Stücke nebeneinanderlegen, Folie ab, Wasserstück herausnehmen und abtupfen. Nennt die Endzeit.\nLässt die Farbe mit den Farbkarten ankreuzen, erst jedes Kind für sein Stück, dann alle vergleichen.\nTrägt die Ergebnisse aller Gruppen in die Tafeltabelle ein und fragt bei Unterschieden: „Was war anders?“\nFragt: „Was fehlt dem Stück mit Folie oder unter Wasser?“ und gibt die Erklärung in Kindersprache: Beim Schneiden gehen Zellen kaputt. Stoffe im Apfel treffen auf Sauerstoff aus der Luft und werden braun. Zitronensäure und Vitamin C halten das auf.",
+    "kinder": "Legen nach dem Alphabet: A, B, C, D.\nKreuzen an und sagen, ob die Vermutung stimmte.\nVergleichen: „Bei uns ist C auch braun. Die Folie war locker.“ „Unsere zweite Sorte ist kaum braun.“\nErklären mit eigenen Worten: „Das Stück braucht Luft, um braun zu werden. Zitrone bremst.“\nSchreiben den Satz „Der Apfel wird braun, weil …“.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafeltabelle, Farbkarten"
+     }
+    ],
+    "kommentar": "Widersprüche zwischen Gruppen sind kein Fehler, sondern werden durch Nachsehen geklärt: Lag die Folie auf, wie alt ist der Apfel, war es dieselbe Sorte? Erst dann folgt die Erklärung.",
+    "auftrag": [
+     "20 Minuten",
+     "Vergleicht die Farben und erklärt sie.",
+     "In der Gruppe, dann alle",
+     "Farbkarten, Wortkarten „Luft“ und „Zitronensaft“",
+     "Fertig, wenn alle vier Farben angekreuzt sind und der Satz steht.",
+     "Vergleicht mit der Nachbargruppe.",
+     "Forscherprotokoll"
+    ]
+   },
+   {
+    "phase": "Brotdosen-Tipp und Probe",
+    "min": 9,
+    "soz": [
+     "ea",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben",
+     "Beobachten"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Holt die vorbereiteten Stücke aus der Küche (vor einer Stunde geschnitten, abgedeckt, noch nicht angefasst) und frische Stücke.\nLädt ein: „Wer mag, probiert blind eines. Sagt danach, ob ihr den Unterschied schmeckt.“ Niemand muss.\nLässt jedes Kind den Brotdosen-Tipp auf dem Blatt schreiben oder zeichnen.\nFragt: „Muss das braune Stück in den Müll?“",
+    "kinder": "Probieren mit geschlossenen Augen mit einem sauberen Zahnstocher, wer mag.\nBeschreiben: „Schmeckt fast gleich.“\nSchreiben den Tipp, zum Beispiel „Ein paar Tropfen Zitronensaft“.\nAntworten: „Nein, man kann es essen.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Stücke auf zwei Tellern, Zahnstocher"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Die Probe klärt die Vermutung vom Anfang. Gegessen wird nur, was sauber vorbereitet wurde, nicht die Versuchsstücke."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Exit-Ticket"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Stellt die beiden Teller vom Anfang hin und fragt: „Was weißt du jetzt über das braune Stück?“\nFragt: „Was war wichtig, damit unser Versuch fair war?“\nSammelt die Tipps und lässt jedes Kind einen nennen.",
+    "kinder": "Antworten: „Es ist nicht schlecht, es ist an der Luft braun geworden.“\nAntworten: „Gleiche Stücke, gleiche Zeit.“\nNennen ihren Tipp und nehmen die Karte mit nach Hause.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "beide Teller"
+     }
+    ],
+    "kommentar": "Der Rückbezug auf die erste Vermutung zeigt, was sich geändert hat, und die Fairness-Frage sichert die Methode."
+   }
+  ],
+  "material": "Je Gruppe (6 Gruppen): 1 Apfel für den Versuch (dieselbe Sorte für alle), zum Ansehen 1 quer und 1 längs halbierte Apfelhälfte (dafür für die ganze Klasse 3 Äpfel quer und 3 Äpfel längs halbieren), Brett, 2 Kindermesser, feuchtes Tuch, 3 Teller, 1 durchsichtiger Becher mit Wasser, Zitronensaft in einer kleinen Schale, Pinsel, Frischhaltefolie, Zettel A bis D\nErweitert-Paare: zusätzlich 1 Viertel einer zweiten Sorte (Elstar oder Braeburn) und Zettel E\nBasis-Paare: 3 Farbkarten hell, gelblich, braun\nBlatt „Forscherprotokoll“ je Kind, 2 Wortkarten „Luft“ und „Zitronensaft“, Tafeltabelle (Gruppen 1 bis 6, Stücke A bis E)\nFür die Probe: je Kind ein sauberes kleines Stück braun und hell, Zahnstocher\nVorher: Allergien und Unverträglichkeiten (Apfel, Zitrone) bei den Eltern abfragen. Versuch einmal ausprobieren: Das offene Stück A muss nach 30 Minuten deutlich brauner sein als B. Wird es nicht braun, eine andere Apfelsorte nehmen.",
+  "notizen": "Didaktischer Schwerpunkt\n– Die eine Einsicht: Angeschnittene Äpfel werden an der Luft braun, Zitronensaft bremst das, und braune Stücke kann man essen.\n– Sinnetest und krumme Formen waren in der ersten Stunde, hier geht es um eine Ursache und den fairen Vergleich.\nDie Stücke\n– A offen (Vergleichsstück), B Zitronensaft, C Folie fest angedrückt, D Schnittfläche nach unten im Wasser, E zweite Sorte offen.\n– Alle außer D liegen mit der Schnittfläche nach oben. Zwischen Ansetzen und Auswerten liegen rund 30 Minuten.\nErwartete Ergebnisse\n– A wird braun, B bleibt heller. C und D hängen davon ab, wie gut die Luft abgehalten wurde: vorher ausprobieren, keine Ergebnisse versprechen.\n– E mit Elstar oder Braeburn färbt sich nur sehr langsam.\nLösungen zum Blatt\n– Beschriftung nach der Abbildung im Blatt: Stiel, Kerne, Kerngehäuse, Fruchtfleisch, Schale, Blütenrest.\nDifferenzierung\n– Basis: Stücke A und B, Farbkarten, Satzanfang, Tipp als Zeichnung.\n– Erweitert: Stücke C, D und E, Sternaufgabe zur Luft und zur Sorte, Tipp mit Grund.\n– Je zwei Kinder teilen eine Hälfte, die anderen beiden bereiten Zitrone, Folie und Wasser vor. Alle vermuten, beobachten und dürfen probieren.\nSicherheit\n– Hände waschen. Krallengriff zeigen, Messer bleiben auf dem Brett und werden sofort nach dem Schneiden eingesammelt.\n– Äpfel halbiert die Lehrkraft. Versuchsstücke werden nicht gegessen. Niemand muss probieren.\n– Allergien vorher abfragen.\nWenn die Zeit knapp wird\n– Den Apfel von innen kürzen: nur beschriften, nicht zeichnen. Die Blindprobe entfällt und wird in der Pause angeboten.",
+  "sachanalyse": "Warum Apfelstücke braun werden\n– Beim Anschneiden werden Zellen des Fruchtfleisches zerstört, die Polyphenole reagieren mit dem Sauerstoff der Luft zu braunen Farbstoffen [[oss 2]]\n– Zitronensäure oder Vitamin C halten die Reaktion auf [[oss 2]]\n– Wie schnell ein Apfel braun wird, hängt von Enzymen, Vitamin C und Polyphenolen ab, Elstar oder Braeburn verfärben sich sehr langsam [[oss 2]]\n– Braune Stücke schmecken trotzdem und gehören nicht in die Tonne [[oss 2]]\nEin Apfel von innen\n– Der Apfel wächst aus der Blüte heraus, den Blütenrest erkennt man noch [[oss 3]]\n– Im Inneren entstehen die Kerne, das Kerngehäuse hat fünf Kammern [[oss 3]]\n– Die Schale schützt vor dem Austrocknen, der Stiel verbindet den Apfel mit dem Baum [[oss 3]]\n– Der Apfel gehört zum Kernobst [[oss 1, 3]]\nVorbereitung in der Küche\n– Das Lebensmittel liegt beim Schneiden auf dem Brett, ein feuchtes Tuch darunter verhindert das Wegrutschen [[mot 2]] [[sas 13]]\n– Vor Praxisphasen Allergien und Unverträglichkeiten per Elternbrief abfragen [[mfj 8]]",
+  "lernvoraussetzungen": "Die Kinder kennen braune Apfelstücke aus der Brotdose und können mit dem Messer unter Anleitung schneiden. Einen Versuch, in dem nur eine Sache verändert wird, haben viele noch nicht bewusst geplant.",
+  "lv": {
+   "vw": [
+    {
+     "t": "mit dem Krallengriff schneiden",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "eine Vermutung festlegen und später prüfen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "Farben mit Wörtern wie hell und braun beschreiben",
+     "kb": "sach",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "in der Gruppe Aufgaben teilen",
+     "kb": "selbst",
+     "tz": [
+      1,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Braune Apfelstücke sind schlecht und gehören in den Müll."
+    },
+    {
+     "t": "Der Apfel wird braun, weil er alt ist oder austrocknet."
+    },
+    {
+     "t": "Die Zitrone färbt den Apfel weiß."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Paare mit unterschiedlichen Stücken und Farbkarten einteilen",
+     "art": "diff"
+    },
+    {
+     "t": "Zweite Sorte und Sternaufgabe für schnelle Paare",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter Fruchtfleisch, Schale, Sauerstoff und Zitronensaft sichtbar aufhängen",
+     "art": "sprache"
+    },
+    {
+     "t": "Versuch mit derselben Apfelsorte vorher testen",
+     "art": "material"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann beim Versuch mit vier gleichen Apfelstücken mit nur einem Unterschied zwischen den Stücken einen fairen Versuch aufbauen.",
+   "Der Schüler kann nach der Wartezeit am eigenen Protokoll genau die Farbe der Stücke mit der Vermutung vergleichen.",
+   "Der Schüler kann in der Forscherkonferenz am Protokoll mit eigenen Worten die Braunfärbung angeschnittener Äpfel erklären.",
+   "Der Schüler kann am Ende auf der Brotdosen-Karte passend und essbar einen Tipp gegen braune Apfelstücke formulieren."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Forscherprotokoll Apfel",
+   "s": {
+    "titel": "Forscherprotokoll: Der braune Apfel",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Stück",
+       "Ich vermute",
+       "Nachher ist es"
+      ],
+      [
+       "A offen",
+       "hell   gelblich   braun",
+       "hell   gelblich   braun"
+      ],
+      [
+       "B Zitronensaft",
+       "hell   gelblich   braun",
+       "hell   gelblich   braun"
+      ],
+      [
+       "C Folie",
+       "hell   gelblich   braun",
+       "hell   gelblich   braun"
+      ],
+      [
+       "D unter Wasser",
+       "hell   gelblich   braun",
+       "hell   gelblich   braun"
+      ],
+      [
+       "E zweite Sorte ★★",
+       "hell   gelblich   braun",
+       "hell   gelblich   braun"
+      ]
+     ],
+     "zl": 6,
+     "sp": 3,
+     "kopf": true,
+     "kopfSp": true,
+     "zh": 17,
+     "align": "mitte",
+     "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "grau"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Der Apfel wird braun, weil …",
+     "loesung": "… beim Schneiden Zellen kaputtgehen und Stoffe im Apfel auf den Sauerstoff der Luft treffen.",
+     "niveau": 1,
+     "z": 4,
+     "lin": ""
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Warum blieb ein Stück heller als das andere? Denke an die Luft und an die Sorte.",
+     "loesung": "Zum Beispiel: Die Folie hält die Luft ab. Manche Sorten werden nur sehr langsam braun.",
+     "niveau": 2,
+     "z": 4,
+     "lin": ""
+    },
+    {
+     "typ": "umbruch"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Der Apfel von innen: Zeige mit Strichen und schreibe an: Stiel, Kern, Kerngehäuse, Fruchtfleisch, Schale, Blütenrest.",
+     "loesung": "Stiel oben, Kerne in der Mitte, Kerngehäuse um die Kerne, Fruchtfleisch außen herum, Schale ganz außen, Blütenrest unten.",
+     "niveau": 0,
+     "z": 0,
+     "lin": ""
+    },
+    {
+     "typ": "bild",
+     "src": "bilder/sachunterricht/obst-gemuese/apfel-innen.webp",
+     "breite": 68,
+     "align": "mitte"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Zeichne den Apfel quer durchgeschnitten. Wie viele Kammern hat er?",
+     "loesung": "Fünf Kammern, sie liegen wie ein Stern.",
+     "niveau": 0,
+     "z": 0,
+     "lin": ""
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       ""
+      ]
+     ],
+     "zl": 1,
+     "sp": 1,
+     "kopf": false,
+     "zh": 52,
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Mein Tipp für die Brotdose (schreibe oder zeichne):",
+     "loesung": "Zum Beispiel: Träufle ein bisschen Zitronensaft auf die Schnittfläche.",
+     "niveau": 0,
+     "z": 3,
+     "lin": ""
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,361 @@
+{
+ "thema": "sachunterricht/kleintiere-im-wasser",
+ "titel": "Festhalten! Knettiere im Test gegen die Strömung",
+ "kurz": "Die Kinder bauen Knettiere nach echten Vorbildern, testen sie in der Regenrinne und erklären, wie Bachtiere in der Strömung bleiben.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "An einem Modell beschreiben, wie Kleintiere an das Leben im strömenden Bach angepasst sind",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "pr-nawi-tb5",
+    "t": "beschreiben, in welcher Weise Pflanzen und Tiere mit ihrer Umgebung in enger Beziehung stehen und in welcher Weise Anpassungsvorgänge stattgefunden haben"
+   }
+  },
+  "kinderziel": "Heute bauen wir ein Tier, das die Strömung nicht wegspült.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Beispiel der Knetkugel in der Rinne",
+     "mass": "mit einem Grund",
+     "inhalt": "eine Vermutung zum Liegenbleiben",
+     "op": "äußern"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Mein Tier bleibt liegen, wenn …“",
+     "erw": "mit dem Vergleich zweier Formen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in der Testrinne mit immer gleich viel Wasser",
+     "mass": "nacheinander mindestens dreimal",
+     "inhalt": "das eigene Knettier",
+     "op": "erproben"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Nachbau eines Merkmals von der Vorbildkarte",
+     "erw": "mit zwei Tieren, die sich in genau einem Merkmal unterscheiden"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an einem echten Vorbild",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "wie sich ein Bachtier gegen die Strömung hält"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satz „So wie … halte ich mich mit … fest“",
+     "erw": "mit einer Erklärung, warum ihr Vergleich nur ein Merkmal prüft"
+    },
+    "quelle": {
+     "id": "pr-nawi-tb5",
+     "t": "beschreiben, in welcher Weise Pflanzen und Tiere mit ihrer Umgebung in enger Beziehung stehen und in welcher Weise Anpassungsvorgänge stattgefunden haben"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit den sechs Vorbildkarten",
+     "mass": "richtig",
+     "inhalt": "die Bachtiere nach ihrem Trick",
+     "op": "ordnen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit den drei Überschriften Form, Festhalten und Versteck",
+     "erw": "mit einer Begründung, wo ein Tier zu zwei Überschriften passt"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Weggespült",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt eine Knetkugel oben in die schräge Rinne, stellt einen Eimer darunter und gießt 1 Liter Wasser darüber.\nFragt: „Im Bach fließt das Wasser den ganzen Tag. Unten im Bach leben trotzdem kleine Tiere. Wie schaffen sie es, dort zu bleiben?“\nSchreibt die Forscherfrage an: Wie hält sich ein Tier in der Strömung? Sammelt Vermutungen an der Tafel.\nNennt das Ziel: „Ihr baut ein Strömungstier und testet es, bis es liegen bleibt.“",
+    "kinder": "Beobachten, wie die Kugel wegrollt.\nVermuten, zum Beispiel „Die Tiere halten sich fest“, „Sie sind unter Steinen“, „Sie sind ganz flach“.\nSprechen die Forscherfrage mit.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Testrinne, Messbecher, 2 Eimer, eine Knetkugel"
+     }
+    ],
+    "kommentar": "Das Wegrollen erzeugt das Problem, das die ganze Stunde trägt. Viele wirbellose Kleintiere leben im Bach am Grund [[tpw 10]]."
+   },
+   {
+    "phase": "Vorbild wählen und planen",
+    "min": 10,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Zeigt die Spielregeln an der Tafel: gleich viel Knete (40 g), Start an der Linie, 1 Liter, gemessen in Streifen.\nGibt jedem Paar eine Vorbildkarte A bis F und liest sie bei Bedarf vor.\nGibt den Erweitert-Paaren zusätzlich die Vergleichskarte.\nFragt: „Was macht euer Vorbild? Wie könnt ihr das aus Knete, Steinchen oder Faden nachmachen?“",
+    "kinder": "Lesen die Karte zu zweit.\nZeichnen ihr Tier auf das Forscherkärtchen und schreiben den Trick dazu, zum Beispiel „ganz flach“.\nSagen ihre Vermutung: „Unser Tier bleibt liegen, weil es flach ist.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Paar 1 Vorbildkarte und 1 Forscherkärtchen; Vergleichskarte"
+     }
+    ],
+    "kommentar": "Jedes Paar startet mit einem Merkmal aus der Natur. So wird nicht blind geknetet, und die Vermutung ist vor dem Test festgelegt.",
+    "auftrag": [
+     "10 Minuten",
+     "Lest die Karte, plant euer Tier und zeichnet es.",
+     "Zu zweit",
+     "Vorbildkarte, Regeln an der Tafel",
+     "Fertig, wenn Zeichnung und Vermutung auf dem Kärtchen stehen.",
+     "Erzählt dem Nachbarpaar euren Plan in einem Satz.",
+     "Forscherkärtchen"
+    ]
+   },
+   {
+    "phase": "Bauen",
+    "min": 12,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Lernwerkstatt"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Teilt Knete (40 g), dazu je nach Karte Steinchen oder Faden aus.\nErinnert: „Erst nach dem Plan bauen. Die Knete wird nicht an den Tisch geschmiert.“\nLässt schon fertige Paare ihr Tier am Tisch mit einem Partner erklären.",
+    "kinder": "Bauen ihr Tier: flach, mit Steinchen beschwert, mit festem Fuß oder mit Faden.\nErweitert-Paare formen zwei Tiere, die sich nur in einem Merkmal unterscheiden.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Knete, Steinchen, Fäden, Unterlagen"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Beim Formen entscheiden die Paare, welches Merkmal sichtbar werden soll. Gleich viel Knete macht die Tiere vergleichbar.",
+    "auftrag": [
+     "12 Minuten",
+     "Baut euer Strömungstier nach eurem Plan.",
+     "Zu zweit",
+     "Vorbildkarte, Zeichnung",
+     "Fertig, wenn das Tier gebaut ist und zum Plan passt.",
+     "Vergleicht mit eurer Zeichnung: Ist der Trick zu sehen?",
+     "Ein Strömungstier aus Knete"
+    ]
+   },
+   {
+    "phase": "Testen und verbessern",
+    "min": 28,
+    "soz": [
+     "ga"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Versuch",
+     "Beobachten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Schickt je vier Paare an eine der drei Rinnen: Zwei Paare testen, zwei verbessern am Tisch daneben, nach jedem Test wird getauscht.\nZeigt einmal den Ablauf: Tier auf die Startlinie, Wasserkind gießt in einem Zug, Messkind zählt die Streifen.\nFragt: „Was hat sich geändert, seit dem ersten Test? Nur eine Sache oder zwei?“\nLässt nach jedem Durchgang die Rollen wechseln und sorgt dafür, dass jedes Paar dreimal testet.\nLegt für die dritte Runde Kiesel in die Rinne: „Probiert das Versteck.“",
+    "kinder": "Testen der Reihe nach, lesen die Streifen ab und tragen sie auf dem Kärtchen ein.\nVerbessern zwischen den Tests, zum Beispiel noch flacher drücken oder ein Steinchen dazu.\nSetzen das Tier auch hinter den Kiesel und vergleichen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "3 Testrinnen, je 2 Eimer und Messbecher, Handtücher, Kiesel"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Testen, verändern, erneut testen: Die Kinder sehen die Wirkung einzelner Merkmale. Im Strömungsschatten hinter Steinen ist die Strömung deutlich schwächer [[tpw 29]].",
+    "auftrag": [
+     "28 Minuten, pro Paar 3 Tests",
+     "Testet, verbessert und testet noch einmal.",
+     "Zwei Paare an der Rinne, zwei verbessern, dann Wechsel",
+     "Tafel mit Ablauf, Vorbildkarte",
+     "Fertig, wenn drei Ergebnisse auf dem Kärtchen stehen.",
+     "Vergleicht den ersten mit dem letzten Test.",
+     "Forscherkärtchen mit drei Ergebnissen"
+    ]
+   },
+   {
+    "phase": "Rinnenschau: Wer macht es wie?",
+    "min": 22,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Präsentation",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Teilt die Rinnen in zwei Runden: Je zwei Paare zeigen, zwei schauen zu, dann umgekehrt (je 5 Minuten).\nGibt die Besucherfrage: „Welches echte Tier macht es genauso?“\nVersammelt danach alle vor der Tafel mit den Spalten Form und Gewicht, Festhalten, Versteck.\nLässt die sechs großen Vorbildkarten zuordnen und Gründe nennen. Fragt: „Kann ein Tier mehr als einen Trick haben?“",
+    "kinder": "Zeigen ihr Tier und erklären: „So wie der Egel halte ich mich mit Saugnäpfen fest.“\nRaten das Vorbild der anderen.\nOrdnen die Karten, zum Beispiel Aderhaft unter Form, Egel unter Festhalten, Lücken zwischen Geröll unter Versteck.\nBegründen Zweifelsfälle, zum Beispiel „Der Aderhaft ist flach und bleibt nah am Stein.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Rinnen mit Tieren, Forscherkärtchen, 6 große Vorbildkarten, Magnete"
+     }
+    ],
+    "kommentar": "Die Kinder übertragen ihr Modell auf die Natur. Das Ordnen zeigt, dass verschiedene Bauweisen dieselbe Aufgabe lösen.",
+    "auftrag": [
+     "2 mal 5 Minuten zeigen, dann gemeinsam ordnen",
+     "Zeige dein Tier und errate das Vorbild der anderen.",
+     "Zwei Paare zeigen, zwei schauen zu, dann alle",
+     "Forscherkärtchen, Vorbildkarten",
+     "Fertig, wenn alle Paare gezeigt haben und die Karten hängen.",
+     "Die Zuschauenden sagen, ob der Trick zum Vorbild passt.",
+     "Kärtchen und Tafelbild"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Legt Knete wieder als Kugel hin und fragt: „Was müsste diese Kugel lernen, damit sie bleibt?“\nFragt: „Ist unser Knettier ein echtes Tier? Was konnte unser Modell nicht zeigen?“\nLässt den Daumen zeigen: „Ich kann an einem Tier erklären, wie es sich in der Strömung hält.“",
+    "kinder": "Nennen Tricks: flach, schwer, festhalten, verstecken.\nÜberlegen: „Es lebt nicht“, „Knete klebt anders als ein Saugnapf.“\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "die Knetkugel vom Anfang, Tafelbild"
+     }
+    ],
+    "kommentar": "Der Rückbezug schließt den Kreis. Die Frage nach den Grenzen des Modells verhindert, dass Knete und Tier gleichgesetzt werden."
+   }
+  ],
+  "material": "3 Testrinnen (Stück Dachrinne, etwa 1 m), oben auf 2 Büchern; 6 Eimer, 3 Messbecher (1 l), 6 Handtücher, Lappen\nAn jeder Rinne außen: Startlinie 30 cm unter dem oberen Ende, ab dort Klebestreifen alle 10 cm mit 1, 2, 3 …\nKnete: 12 Stücke zu 40 g, dazu 6 für die Erweitert-Paare, 2 für die Lehrkraft; 40 Steinchen (etwa 1 cm), 12 Fäden (20 cm), Klebeband, 6 große Kiesel\nJe Paar: 1 Forscherkärtchen (A5: „Unser Tier“, „Unser Trick“, „Test 1, 2, 3: … Streifen“, „Vorbild“)\n12 Vorbildkarten A6 (je 2) und 6 große für die Tafel, mit einfacher Skizze:\n– A Aderhaft (Eintagsfliegenlarve): „Ich bin ganz flach. Die Strömung drückt mich an den Stein.“\n– B Köcherfliegenlarve: „Ich baue Steinchen in meinen Köcher ein. Das macht mich schwer.“\n– C Egel: „Ich halte mich mit Saugnäpfen fest.“\n– D Puppe der Kriebelmücke: „Ich bin am Untergrund festgesponnen.“\n– E Flussnapfschnecke: „Mit meiner klebrigen Sohle sauge ich mich am Stein fest.“\n– F Strudelwurm unter dem Stein: „Unter Steinen ist die Strömung schwächer. Dort verstecke ich mich.“\nVergleichskarte (Erweitert, 6-mal): „Baut zwei Tiere. Ändert nur eine Sache. Welches rutscht weiter? Warum ist der Vergleich fair?“\nTafel: Regeln, drei Spalten „Form und Gewicht“, „Festhalten“, „Versteck“, Magnete; Timer",
+  "notizen": "Didaktischer Schwerpunkt\n– Verschiedene Bauweisen lösen dasselbe Problem: nicht weggespült werden.\n– Atmung und Wasserhaut bleiben außen vor.\nSpielregeln (an die Tafel)\n– Jedes Tier bekommt 40 g Knete. Steinchen und Faden dürfen dazu.\n– Flache Tiere nur auflegen. Festhalte-Tiere (C, E) dürfen mit zwei Fingern drücken und bis drei zählen. Faden-Tiere (D) kleben das Fadenende am Rand fest.\n– Start an der Linie, 1 Liter in einem Zug vom oberen Ende, gezählt wird: bleibt liegen (0) oder Streifen.\n– Versteck: großer Kiesel in die Rinne, Tier dahinter (flussabwärts).\nAblauf an der Rinne\n– Testende zwei Paare: ein Kind gießt, eines zählt, zwei setzen und notieren; bei jedem Besuch eine Rolle weiter. Die anderen zwei Paare verbessern. Wasser aus dem unteren Eimer wiederverwenden.\nVorher ausprobieren\n– Mit Ihrer Knete und Rinne: Eine Kugel muss wegrollen oder weit rutschen, ein 1 cm dicker Fladen deutlich kürzer. Sonst Neigung ändern (ein Buch mehr oder weniger).\n– Knete kann auf nasser Rinne unterschiedlich haften. Prüfen Sie, ob das Drücken einen Unterschied macht.\nDifferenzierung\n– Basis: eine Vorbildkarte nachbauen, ein Merkmal, Satzanfang auf der Tafel.\n– Erweitert: Vergleichskarte und zwei Tiere, ein Merkmal geändert; erklären, warum der Vergleich fair ist.\nSicherheit\n– Verschüttetes Wasser sofort aufwischen, Rinnen auf den Boden oder nach draußen. Rinnenkanten prüfen, Grate abkleben.\n– Keine lebenden Tiere verwenden.\nWenn die Zeit knapp wird\n– Jedes Paar testet nur zweimal, die Rinnenschau läuft in einer Runde.",
+  "sachanalyse": "Leben in der Strömung\n– Im Bach können Tiere leicht mitgerissen werden, Tiere und Pflanzen müssen sich ständig mit der Strömung auseinandersetzen [[tpw 10]]\n– Viele wirbellose Kleintiere leben am Gewässergrund, im freien Wasser kommen nur gute Schwimmer wie Fische zurecht [[tpw 10]]\n– Nach unten und zu den Rändern hin wird die Strömung schwächer [[tpw 29]]\nSich halten\n– Unter Steinen, zwischen Pflanzenpolstern und in Lücken im Geröll ist die Strömung deutlich schwächer [[tpw 29]]\n– Strudelwürmer und die Flussnapfschnecke haben klebrige Schleimsohlen, Egel Saugnäpfe, Kriebelmückenlarven Haftscheiben [[tpw 29]]\n– Köcherfliegenlarven der Gattung Silo beschweren ihren Köcher mit Steinchen [[tpw 29]]\n– Puppen der Kriebelmücken sind am Untergrund befestigt [[tpw 29]]\n– Ein flacher Körper wie beim Aderhaft wird an die Unterlage gedrückt und bleibt in der strömungsarmen Grenzschicht [[tpw 29]]\nLarven unter Steinen\n– Wer im Bach Steine umdreht, findet Larven von Eintags-, Stein- und Köcherfliegen [[tpw 210–211]] [[tpw 222–223]] [[tpw 238–241]]",
+  "lernvoraussetzungen": "Die Kinder wissen aus Erfahrung, dass fließendes Wasser leichte Dinge mitnimmt. Manche Tiernamen sind neu und werden mit Bild eingeführt. Partnerarbeit und Regeln beim Arbeiten mit Wasser sind bekannt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "eine Vermutung äußern und am Versuch prüfen",
+     "kb": "methode",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "einen kurzen Text zu zweit lesen",
+     "kb": "sach",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "zu viert abwechselnd Aufgaben übernehmen",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Tiere im Bach schwimmen einfach gegen das Wasser an, wenn sie dort bleiben wollen."
+    },
+    {
+     "t": "Je größer und dicker ein Tier ist, desto besser bleibt es liegen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Vorbildkarten mit Skizze und Vergleichskarte bereitlegen",
+     "art": "diff"
+    },
+    {
+     "t": "Lesestarke Kinder lesen die Karte vor, Bilder stützen",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter Strömung, flach, beschweren, festhalten an die Tafel hängen",
+     "art": "sprache"
+    },
+    {
+     "t": "Rinnen vorher aufbauen und jede Regel selbst testen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann am Beispiel der Knetkugel in der Rinne mit einem Grund eine Vermutung zum Liegenbleiben äußern.",
+   "Der Schüler kann in der Testrinne mit immer gleich viel Wasser nacheinander mindestens dreimal das eigene Knettier erproben.",
+   "Der Schüler kann an einem echten Vorbild mit eigenen Worten erklären, wie sich ein Bachtier gegen die Strömung hält.",
+   "Der Schüler kann mit den sechs Vorbildkarten richtig die Bachtiere nach ihrem Trick ordnen."
+  ]
+ },
+ "blaetter": []
+}

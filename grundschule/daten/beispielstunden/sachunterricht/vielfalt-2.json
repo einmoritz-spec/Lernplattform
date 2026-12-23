@@ -1,0 +1,328 @@
+{
+ "thema": "sachunterricht/vielfalt",
+ "titel": "Drei Kinder, drei Kisten, ein Zaun: Was ist gerecht?",
+ "kurz": "Die Kinder verteilen Kisten am Zaun, streiten im Kreis über „gerecht“ und übertragen die Frage auf Hilfen in der Schule.",
+ "klasse": "2",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Vorstellungen über ein gerechtes Miteinander im eigenen Nahraum entwickeln und begründet vertreten",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "sozial",
+    "selbst"
+   ],
+   "quelle": {
+    "id": "th26-s-27",
+    "t": "Vorstellungen über ein gelingendes Miteinander im eigenen Nahraum entwickeln"
+   }
+  },
+  "kinderziel": "Heute denken wir darüber nach, was gerecht ist, wenn alle mitmachen wollen.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit dem Legebild aus Zaun, Figuren und Kisten",
+     "mass": "passend zum Bedarf der Figuren",
+     "inhalt": "die drei Kisten",
+     "op": "verteilen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "durch Ausprobieren und Nachsehen, wessen Augen über dem Zaun sind",
+     "erw": "mit dem Vergleich zur Verteilung „jedem eine Kiste“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "im Kreisgespräch",
+     "mass": "in verständlichen Sätzen",
+     "inhalt": "die eigene Meinung zur Verteilung",
+     "op": "begründen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen an den Figuren und den Satzanfang „Ich finde das gerecht, weil …“",
+     "erw": "mit dem Eingehen auf den Grund eines anderen Kindes"
+    },
+    "quelle": {
+     "id": "th26-s-27",
+     "t": "respektvoll und wertschätzend mit anderen Menschen umgehen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an einem Beispiel aus der Schule",
+     "mass": "in eigenen Worten",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum eine Hilfe für ein Kind nicht unfair für die anderen ist"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satz „… braucht das, damit … mitmachen kann“",
+     "erw": "mit einem Gegenbeispiel, bei dem alle das Gleiche bekommen sollen"
+    },
+    "quelle": {
+     "id": "th26-s-27",
+     "t": "Vorstellungen über ein gelingendes Miteinander im eigenen Nahraum entwickeln"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "auf einer eigenen Gedankenkarte",
+     "mass": "mit Wort oder Bild",
+     "inhalt": "einen Satz „Gerecht ist, wenn …“",
+     "op": "ergänzen"
+    },
+    "th": [
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch ein Bild oder ein Wort aus dem Wortspeicher",
+     "erw": "durch einen ganzen Satz, in dem „gleich“ oder „brauchen“ vorkommt"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Die Frage am Zaun",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Erzählen",
+     "Vormachen"
+    ],
+    "tz": [],
+    "lehrer": "Stellt den großen Zaun aus Karton und drei Figuren in die Mitte, die kleine hinten dem Zaun so, dass man sie kaum sieht.\nErzählt „Am Zirkuszaun“ (Notizen).\nPrüft mit den Kindern: „Wessen Augen schauen über den Zaun?“\nLegt drei gleiche Kisten daneben und sagt: „Es gibt genau drei. Verteilt sie noch nicht laut. Denkt nach.“",
+    "kinder": "Hören zu.\nStellen fest: „Tarek sieht schon, Jette und Nuri nicht.“\nÜberlegen still, wohin sie die Kisten stellen würden.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Zaun aus Karton (30 cm), 3 Pappfiguren (40, 30, 20 cm), 3 gleich große Kisten (je 10 cm)"
+     }
+    ],
+    "kommentar": "Die Geschichte macht aus der abstrakten Frage nach Gerechtigkeit ein Problem, das man sehen und anfassen kann. Die Denkzeit verhindert, dass die schnellste Stimme die Lösung vorgibt."
+   },
+   {
+    "phase": "Kisten verteilen",
+    "min": 8,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Think-Pair-Share",
+     "Erkunden"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Verteilt je Paar ein Legeblatt mit Boden und Zaunlinie, drei Figurenstreifen und drei Kistenkärtchen.\nSagt: „Legt die Kisten so, wie ihr es gerecht findet. Merkt euch euren Grund.“\nFragt an den Tischen: „Wer kann jetzt zuschauen?“\nGibt schnellen Paaren die Zusatzkarte.",
+    "kinder": "Legen Kistenkärtchen unter die Figuren und schieben die Figuren nach oben.\nProbieren auch „jedem eine“ aus und sehen: Nuri schaut noch nicht drüber.\nEinigen sich oder halten zwei Meinungen fest.\nMit Zusatzkarte: finden heraus, ob es noch eine andere Lösung gibt, bei der alle sehen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "12 Legeblätter mit 36 Figurenstreifen und 36 Kistenkärtchen, Zusatzkarten"
+     }
+    ],
+    "kommentar": "Jedes Paar handelt selbst, statt einem Modell zuzusehen. Die Zahlen sind so gewählt, dass nur die Verteilung nach Bedarf alle sehen lässt, „jedem eine“ aber trotzdem gerecht klingt. Daraus entsteht die Streitfrage.",
+    "auftrag": [
+     "8 Minuten",
+     "Verteile die drei Kisten so, wie du es gerecht findest.",
+     "Zu zweit",
+     "Legeblatt, Figuren, Kisten, Zaunlinie",
+     "Fertig, wenn ihr einen Grund nennen könnt.",
+     "Prüft: Wessen Augen sind über der Zaunlinie?",
+     "Kisten legen"
+    ]
+   },
+   {
+    "phase": "Was ist gerecht?",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Lässt ein Paar „jedem eine Kiste“ und ein Paar die andere Lösung an den großen Figuren zeigen.\nGibt den Redestein und fragt: „Welche Verteilung findest du gerecht? Warum?“\nFragt nach: „Tarek bekommt keine Kiste. Ist das für ihn schlimm?“ und „Alle bekommen eine. Ist das nicht gerecht?“\nSagt: „Man darf seine Meinung ändern. Wer hat das getan?“\nSchreibt die Gründe in Stichworten auf.",
+    "kinder": "Sprechen, wenn sie den Redestein haben, und geben ihn weiter.\nBegründen zum Beispiel: „Jedem eine ist gerecht, weil keiner mehr hat.“ oder „Nuri braucht zwei, sonst sieht sie nichts.“\nAntworten: „Tarek sieht auch so. Er verliert nichts.“\nÄndern vielleicht ihre Meinung und sagen, was sie überzeugt hat.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "große Figuren, Kisten, Redestein, Plakat"
+     }
+    ],
+    "kommentar": "Beide Antworten bekommen Platz und werden an derselben Probe gemessen. So erarbeiten die Kinder selbst den Unterschied zwischen dem Gleichen und dem, was zum Mitmachen nötig ist."
+   },
+   {
+    "phase": "Ist das unfair? Fälle spielen",
+    "min": 11,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Rollenspiel"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Bildet 8 Gruppen zu dritt und gibt jeder eine Fallkarte (A bis D, jede zweimal).\nMacht am Kistenbild vor: „Ich bin neidisch: Warum bekommt Nuri zwei?“ Lässt ein Kind antworten.\nNennt die drei Rollen: Kind mit Hilfe, Kind, das fragt, Kind, das erklärt.\nBittet nach 6 Minuten die zwei Gruppen mit demselben Fall, sich ihr Spiel zu zeigen.",
+    "kinder": "Lesen oder hören die Fallkarte und verteilen die Rollen.\nSpielen: „Das ist unfair, ich will auch eine Rampe!“ und antworten „Ole braucht sie, damit er hineinkommt. Du kommst auch so hinein.“\nTauschen die Rollen.\nZeigen ihr Spiel der zweiten Gruppe und prüfen, ob ein Grund genannt wird.\nWer fertig ist, liest die Zusatzfrage.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "8 Fallkarten (4 Fälle doppelt)"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die Frage „Ist das unfair?“ stellen Kinder wirklich. Im Spiel dürfen sie den Ärger aussprechen und zugleich die Antwort finden. Erfundene Personen schützen Kinder der Klasse.",
+    "auftrag": [
+     "11 Minuten",
+     "Spielt die Frage und die Antwort zu eurem Fall.",
+     "Zu dritt, jedes Kind einmal in der Erklärer-Rolle",
+     "Fallkarte mit Bild, Satzanfang „… braucht das, damit …“",
+     "Fertig, wenn jedes Kind einmal erklärt hat.",
+     "Die zweite Gruppe prüft: Kam ein Grund vor?",
+     "Rollenspiel zum Fall"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "ea",
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Exit-Ticket",
+     "Blitzlicht"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Zeigt auf das Kistenbild und verteilt Gedankenkarten: „Gerecht ist, wenn …“\nSagt: „Schreibt oder malt. Es gibt nicht nur eine richtige Antwort.“\nLegt die Karten in der Mitte zu einem Gedankenbild um die Figuren.\nLiest einige vor und fragt: „Welcher Gedanke ist neu für dich?“",
+    "kinder": "Ergänzen den Satz allein.\nLegen ihre Karte ins Gedankenbild, zum Beispiel „… alle mitmachen können“ oder „… jeder gleich viel bekommt“.\nNennen einen Gedanken, der neu ist.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "24 Gedankenkarten, großes Plakat"
+     }
+    ],
+    "kommentar": "Jedes Kind kommt zu einem eigenen Urteil und darf auch bei „gleich viel“ bleiben. Das Gedankenbild hält die Vielfalt der Antworten fest und kann in späteren Stunden ergänzt werden."
+   }
+  ],
+  "material": "Lehrkraft: Zaun aus Karton (30 cm hoch), 3 Pappfiguren mit Augen oben (Tarek 40 cm, Jette 30 cm, Nuri 20 cm), 3 Kisten oder Schuhkartons (je 10 cm hoch), Redestein, Plakat\nJe Paar (12): 1 Legeblatt A4 mit Bodenlinie unten und Zaunlinie genau 6 cm darüber; 3 Figurenstreifen mit Augen ganz oben (Tarek 8 cm, Jette 6 cm, Nuri 4 cm); 3 Kistenkärtchen 2 mal 2 cm\nZusatzkarte (Erweitert): „Gibt es noch eine Verteilung, bei der alle zuschauen können? Und wann sollen alle genau das Gleiche bekommen?“\n8 Fallkarten, jeder Fall zweimal, mit kleiner Zeichnung:\n– A: „Ole sitzt im Rollstuhl. An der Treppe zur Turnhalle wird eine Rampe gebaut.“\n– B: „Kim sieht die Tafel nur unscharf. Kim bekommt eine Brille und einen Platz vorn.“\n– C: „Samiras Arm ist im Gips. Sie bekommt beim Schreiben mehr Zeit.“\n– D: „Deniz ist neu und spricht noch wenig Deutsch. Er bekommt Bildkarten.“\nJede Fallkarte unten: „… braucht das, damit … mitmachen kann.“\n24 Gedankenkarten „Gerecht ist, wenn …“; Wortspeicher an der Tafel: gleich, brauchen, mitmachen, teilen, helfen, alle\nBasis: Legeblatt, Fallkarte mit Bild, Satzanfänge. Erweitert: zusätzlich die Zusatzkarte.",
+  "notizen": "Didaktischer Schwerpunkt\n– Gleich behandeln und gerecht behandeln sind nicht immer dasselbe: Manche brauchen etwas anderes, um mitmachen zu können.\n– Offenes Nachdenken: „Jedem eine“ nicht als dumm abtun. Es ist oft richtig, zum Beispiel bei der Stimme bei einer Abstimmung.\nText zum Vorlesen: Am Zirkuszaun\n– „Heute probt der Zirkus auf der Wiese. Ringsum steht ein Bretterzaun. Tarek, Jette und Nuri wollen zuschauen. Tarek ist groß und schaut schon drüber. Jette sieht nur Bretter. Nuri sieht auch nur Bretter, und zwar viel weiter unten. Am Zaun liegen drei Kisten.“\nLösung des Legebilds\n– Jedem eine Kiste: Tarek und Jette sehen, Nuri nicht.\n– Tarek keine, Jette eine, Nuri zwei: Alle sehen. Mit drei Kisten ist das die einzige Verteilung, bei der alle sehen.\n– Gleich hoch wie der Zaun heißt: Die Augen sind noch verdeckt.\nMögliche Antworten zu den Gegenbeispielen\n– Alle bekommen dasselbe: jede Stimme bei der Klassenwahl, die Einladung zum Ausflug, die Zeit in der Hofpause.\nDifferenzierung\n– Basis: mit Figuren zeigen statt erklären, Satzanfang, Gedankenkarte malen.\n– Erweitert: Zusatzkarte, im Gespräch auf den Grund eines anderen Kindes antworten, Gegenbeispiel.\nSensibler Umgang\n– Keine Kinder der Klasse als Beispiel nennen. Berichte über eigene Hilfen sind freiwillig.\n– Kommt ein Kind mit Brille oder Gips vor, wählt es seine Rolle selbst.\n– Ablehnende Sätze wie „Das ist trotzdem unfair“ ernst nehmen und nach dem Grund fragen.\nWenn die Zeit knapp wird\n– Das Zeigen vor der zweiten Gruppe entfällt. Die Gedankenkarten werden nur gemalt oder mit einem Wort beschriftet.",
+  "sachanalyse": "Dazugehören\n– Inklusion heißt, dass alle dazugehören können [[hlink]]\n– Niemand soll in Schule, Arbeit oder Freizeit benachteiligt sein [[hlink]]\n– In der Schule lernen Kinder mit und ohne Behinderung gemeinsam in einer Klasse [[bpbau]]\n\nBarrierefreiheit\n– Menschen mit Behinderung sollen Gebäude, Verkehrsmittel, Geräte und Informationen ohne besondere Erschwernis und grundsätzlich ohne fremde Hilfe nutzen können [[bgg4]]\n– Hilfsmittel dürfen sie dabei benutzen [[bgg4]]\n\nWerte und Rechte\n– Niemand darf wegen seiner Behinderung benachteiligt werden [[gg3]]\n– Die Würde jedes Menschen ist unantastbar [[gg13]]\n– Gleichheit, Respekt und Solidarität gehören zu den Werten demokratischen Zusammenlebens [[lpslsa26 28]]",
+  "lernvoraussetzungen": "Die Kinder kennen aus dem Alltag Streit darüber, ob etwas gerecht ist, etwa beim Teilen. Sie haben Gesprächsregeln im Kreis angebahnt und können zu zweit etwas ausprobieren.",
+  "lv": {
+   "vw": [
+    {
+     "t": "eine Meinung mit „weil“ begründen",
+     "kb": "sach",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "beim Redestein warten und zuhören",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "zu zweit etwas legen und vergleichen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "eine kurze Rolle spielen",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Gerecht ist nur, wenn alle genau gleich viel bekommen."
+    },
+    {
+     "t": "Wer eine besondere Hilfe bekommt, wird bevorzugt."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Legeblätter, damit jedes Paar selbst verteilen kann",
+     "art": "diff"
+    },
+    {
+     "t": "Zusatzkarte mit Gegenbeispiel für schnelle Paare",
+     "art": "diff"
+    },
+    {
+     "t": "Satzanfänge und Wortspeicher sichtbar aufhängen",
+     "art": "sprache"
+    },
+    {
+     "t": "Figuren und Kisten maßgenau zuschneiden und vorher ausprobieren",
+     "art": "material"
+    },
+    {
+     "t": "Gruppen zu dritt vorher überlegen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann mit dem Legebild aus Zaun, Figuren und Kisten passend zum Bedarf der Figuren die drei Kisten verteilen.",
+   "Der Schüler kann im Kreisgespräch in verständlichen Sätzen die eigene Meinung zur Verteilung begründen.",
+   "Der Schüler kann an einem Beispiel aus der Schule in eigenen Worten erklären, warum eine Hilfe für ein Kind nicht unfair für die anderen ist.",
+   "Der Schüler kann auf einer eigenen Gedankenkarte mit Wort oder Bild einen Satz „Gerecht ist, wenn …“ ergänzen."
+  ]
+ },
+ "blaetter": []
+}

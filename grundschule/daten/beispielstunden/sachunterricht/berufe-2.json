@@ -1,0 +1,464 @@
+{
+ "thema": "sachunterricht/berufe",
+ "titel": "Reporter im Schulhaus: Was muss man in diesem Beruf können?",
+ "kurz": "Die Kinder befragen zwei Berufstätige aus der Schule, gestalten Berufe-Plakate und prüfen ihre Bilder von Männer- und Frauenberufen.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "ausgewählte berufliche Tätigkeiten durch eine Befragung nach Aufgaben, Anforderungen und Belastungen untersuchen und Geschlechtervorstellungen reflektieren",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode",
+    "selbst",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th26-s-28",
+    "t": "ausgewählte berufliche Tätigkeiten anhand sozioökonomischer Kriterien und Maßstäbe (z. B. Anforderungen, Belastungen, Verdienst) untersuchen und bewerten,"
+   }
+  },
+  "kinderziel": "Heute fragen wir als Reporter nach, was man in zwei Berufen tut und können muss.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit der Fragekarte der Gruppe",
+     "mass": "höflich und deutlich",
+     "inhalt": "eine vorbereitete Frage an eine berufstätige Person",
+     "op": "stellen"
+    },
+    "th": [
+     "methode",
+     "sozial",
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit der Fragekarte, auf der die ganze Frage zum Ablesen steht",
+     "erw": "mit der Frage und einer eigenen Nachfrage, die an die Antwort anknüpft"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit dem Interviewbogen",
+     "mass": "knapp",
+     "inhalt": "die Antworten von zwei Personen in Stichworten oder Zeichnungen",
+     "op": "festhalten"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit je einer Zeichnung oder einem Wort vom Wortstreifen",
+     "erw": "mit eigenen Stichworten und dem Vergleich beider Berufe im Sternfeld"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Plakatteil der Gruppe",
+     "mass": "sachlich richtig",
+     "inhalt": "Aufgaben, Arbeitsmittel oder nötiges Können eines Berufs",
+     "op": "darstellen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit einem gezeichneten und beschrifteten Kärtchen",
+     "erw": "mit einem Kärtchen mit ganzem Satz zum Warum, zum Beispiel wozu man dieses Können braucht"
+    },
+    "quelle": {
+     "id": "th26-s-28",
+     "t": "ausgewählte berufliche Tätigkeiten anhand sozioökonomischer Kriterien und Maßstäbe (z. B. Anforderungen, Belastungen, Verdienst) untersuchen und bewerten,"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "vor den Anfangsbildern",
+     "mass": "mit einem Beispiel aus Befragung oder Alltag",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum ein Beruf nicht davon abhängt, ob man ein Mädchen oder ein Junge ist"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Das kann jeder lernen, der …“",
+     "erw": "mit einem eigenen „weil“-Satz und einem Gegenbeispiel zu „Das ist ein Männerberuf“ oder „Frauenberuf“"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Bilder im Kopf",
+    "min": 10,
+    "soz": [
+     "ea",
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Gibt jedem Kind einen Zettel (A6) und sagt ohne Vorgespräch nur eins von beiden: linke Raumhälfte „Male: Jemand repariert eine Heizung“, rechte „Male: Jemand pflegt einen kranken Menschen“. Stoppt nach 3 Minuten.\nLegt drei Schilder aus: „Frau“, „Mann“, „nicht zu erkennen“. Lässt die Bilder dazulegen und zählen, für beide Aufgaben getrennt.\nFragt: „Was fällt euch auf? Warum habt ihr die Person so gemalt?“ Bewertet kein Bild und nimmt jedes Ergebnis, wie es ist.\nFragt: „Wer kann so einen Beruf lernen? Wie finden wir das heraus?“ Kündigt die zwei Gäste und das Berufe-Plakat an und hängt die Bilder an die Tafel.",
+    "kinder": "Malen schnell eine Person, ohne sich abzusprechen.\nLegen ihr Bild zum passenden Schild und zählen mit.\nAntworten zum Beispiel „Bei uns macht das mein Onkel“, „Ich kenne eine Ärztin“.\nVermuten und schlagen vor: „Wir fragen jemanden, der arbeitet.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Kind ein Zettel A6, Stifte, drei Schilder, Magnete"
+     }
+    ],
+    "kommentar": "Die Kinder legen ihre eigene Vorstellung offen, bevor jemand über Männer- und Frauenberufe spricht. Die Bilder bleiben hängen und werden am Ende neu betrachtet."
+   },
+   {
+    "phase": "Fragen proben",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Rollenspiel"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Stellt die Gäste vor, ohne schon alles zu verraten, zum Beispiel Hausmeisterin und Küchenkraft. Verteilt den Interviewbogen und je Gruppe eine der sechs Fragekarten.\nFragt: „Wonach fragen wir nicht?“ Ergänzt: nicht nach Geld, Alter oder Familie. „Niemand muss antworten.“\nMacht vor, wie eine Frage klingt: ansehen, laut sprechen, „Sie“ sagen, am Ende „Danke“.\nLässt in der Gruppe die Rollen verteilen und zweimal proben. Ein Kind spielt den Gast und darf sich eine Antwort ausdenken, das Schreibkind übt ein Stichwort.",
+    "kinder": "Lesen den Bogen und ihre Fragekarte.\nNennen Tabus, zum Beispiel „Nicht fragen, wie viel man verdient“.\nHören und schauen zu.\nLegen fest: Kind 1 fragt Gast A, Kind 2 fragt Gast B, Kind 3 stellt jeweils die Nachfrage, Kind 4 sagt Danke. Proben ihre Frage.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "6 Fragekarten, Wortstreifen"
+     }
+    ],
+    "kommentar": "Jede Gruppe verantwortet genau eine Frage. Das Proben nimmt die Scheu vor Erwachsenen, und die Tabus schützen die Gäste.",
+    "auftrag": [
+     "12 Minuten",
+     "Verteilt die Rollen und übt eure Frage zweimal.",
+     "In der Vierergruppe",
+     "Fragekarte, Vormachen",
+     "Fertig, wenn Kind 1 und Kind 2 die Frage flüssig sagen.",
+     "Kind 4 prüft: Blick, Lautstärke, „Sie“.",
+     "Gruppenfrage"
+    ]
+   },
+   {
+    "phase": "Befragung der Gäste",
+    "min": 24,
+    "soz": [
+     "kl",
+     "ga"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Begrüßt Gast A, hängt den Namen an und stellt den Timer auf 11 Minuten.\nRuft die Gruppen 1 bis 6 nacheinander auf. Lässt nach jeder Antwort eine halbe Minute zum Notieren und sagt an, in welche Zeile sie gehört.\nBittet den Gast, ein Arbeitsmittel zu zeigen.\nVerabschiedet Gast A, 2 Minuten Wechsel. Dann dieselben sechs Fragen an Gast B (11 Minuten).",
+    "kinder": "Schreiben den Namen in die Kopfzeile.\nDie aufgerufene Gruppe fragt und stellt eine Nachfrage. Alle notieren je Antwort ein Stichwort oder eine kleine Zeichnung in ihre Zeile.\nSehen sich das Arbeitsmittel an und fragen, falls Zeit ist.\nErgänzen Lücken mit dem Nachbarkind und befragen Gast B.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "zwei Gäste mit je einem Arbeitsmittel"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Echte Personen liefern Antworten, die kein Buch kennt. Weil alle mitschreiben, hört auch die Gruppe zu, die gerade nicht fragt. Gleiche Fragen an beide machen die Berufe vergleichbar.",
+    "auftrag": [
+     "2 mal 11 Minuten",
+     "Stellt eure Frage und notiert alle Antworten.",
+     "Als Klasse, jede Gruppe fragt einmal je Gast",
+     "Fragekarte, Wortstreifen, Zeichnen erlaubt",
+     "Fertig, wenn in jeder Zeile etwas steht.",
+     "Vergleicht in den Wechselminuten mit dem Nachbarkind.",
+     "Interviewbogen"
+    ]
+   },
+   {
+    "phase": "Bewegungspause",
+    "min": 3,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [],
+    "lehrer": "Sagt an: „Spielt stumm eine Tätigkeit, die ihr eben gehört habt.“ Lässt drei Kinder raten.",
+    "kinder": "Stehen auf, spielen pantomimisch, zum Beispiel Kehren oder Umrühren, und raten.",
+    "medien": [],
+    "kommentar": "Bewegung nach langem Zuhören, die nebenbei die gehörten Tätigkeiten wiederholt."
+   },
+   {
+    "phase": "Plakatwerkstatt",
+    "min": 22,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Lernwerkstatt"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Verteilt die Teile: Gruppen 1 bis 3 arbeiten zu Gast A, Gruppen 4 bis 6 zu Gast B. Je Beruf: „Das sind die Aufgaben“, „Damit arbeitet man“, „Das muss man können“.\nVerteilt je Gruppe ein A3-Blatt mit dieser Überschrift und je Kind ein Kärtchen A6.\nFragt beim Herumgehen: „Woher wisst ihr das?“ und „Braucht man dafür Kraft, Geduld, Rechnen oder Freundlichkeit?“\nWer sein Kärtchen fertig hat, löst die Sternaufgabe unten auf dem Bogen: die beiden Berufe vergleichen.",
+    "kinder": "Lesen die passenden Zeilen im Bogen: Aufgaben (morgens, zusammen), Arbeitsmittel (Womit, anstrengend), Können (können, werden).\nJedes Kind zeichnet und beschriftet ein eigenes Kärtchen, alle vier werden vorher abgesprochen und dann aufgeklebt.\nZeigen auf eine Zeile im Bogen: „Das hat der Gast gesagt.“\nWer früh fertig ist, schreibt den Vergleich auf den Bogen. Am Ende übt die Gruppe, wer welches Kärtchen erklärt.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe A3-Blatt, 4 Kärtchen, Kleber, Stifte"
+     }
+    ],
+    "kommentar": "Die Stichworte werden geordnet: Aufgaben, Arbeitsmittel und Können werden unterschieden. Ein Kärtchen je Kind sorgt dafür, dass niemand nur zuschaut.",
+    "auftrag": [
+     "22 Minuten",
+     "Gestaltet euren Plakatteil.",
+     "In der Vierergruppe, jedes Kind ein Kärtchen",
+     "Interviewbogen, Wortstreifen",
+     "Fertig, wenn vier Kärtchen beschriftet aufgeklebt sind.",
+     "Prüft: Steht jedes Kärtchen so in einem eurer Bögen?",
+     "Plakatteil"
+    ]
+   },
+   {
+    "phase": "Plakate vorstellen",
+    "min": 11,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Legt die drei Teile zu Gast A zu einem Plakat zusammen, dann die zu Gast B.\nLässt jede Gruppe 1 Minute 30 vorstellen.\nFragt nach jedem Plakat: „Was ist in beiden Berufen wichtig? Was ist verschieden?“",
+    "kinder": "Halten ihr Teil an die richtige Stelle.\nJedes Kind erklärt sein Kärtchen mit einem Satz.\nVergleichen zum Beispiel „Beide fangen früh an“, „Nur in der Küche braucht man große Töpfe“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "die sechs Plakatteile, Klebeband"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Erst das ganze Plakat zeigt, dass zu einem Beruf Tätigkeiten, Arbeitsmittel und Fähigkeiten zusammengehören. Die Vergleichsfrage bereitet das Urteil vor."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Zeigt auf die Anfangsbilder und die Plakate. Fragt: „Kann diesen Beruf jeder lernen, der es will und übt? Schaut auf ‚Das muss man können‘. Steht da ‚Mann‘ oder ‚Frau‘?“\nGibt 1 Minute zum Besprechen und lässt Gründe nennen.\nFragt: „Reicht Wollen allein?“\nDaumenprobe: „Würdet ihr euer erstes Bild heute anders malen? Ihr dürft, müsst aber nicht.“ Kündigt an, dass die Gäste die Plakate als Dank bekommen.",
+    "kinder": "Lesen die Kärtchen noch einmal.\nSprechen zu zweit und begründen: „Das kann jeder lernen, der gut zuhört und übt.“\nAntworten: „Nein, man muss auch üben und eine Ausbildung machen.“\nZeigen den Daumen, wer mag, sagt warum.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Anfangsbilder, beide Plakate"
+     }
+    ],
+    "kommentar": "Das Urteil stützt sich auf gesammelte Anforderungen statt auf Gewohnheit. Die Nachfrage zum Wollen weitet den Blick auf Lernen und Ausbildung."
+   }
+  ],
+  "material": "Zwei Gäste aus der Schule (zum Beispiel Hausmeisterei, Sekretariat, Küche), jeder mit einem Arbeitsmittel, je 11 Minuten\nJe Kind: Interviewbogen, 1 Zettel A6 zum Malen, 1 Kärtchen A6 fürs Plakat, Stifte\nJe Gruppe (6): 1 Fragekarte, 1 A3-Blatt, Kleber\nFragekarten: 1 „Was tun Sie morgens als Erstes?“ · 2 „Womit arbeiten Sie?“ · 3 „Was muss man in Ihrem Beruf gut können?“ · 4 „Was ist an Ihrer Arbeit anstrengend?“ · 5 „Wie haben Sie Ihren Beruf gelernt?“ · 6 „Mit wem arbeiten Sie zusammen?“\nWortstreifen (Basis, je Gruppe 1): aufschließen, putzen, kochen, telefonieren, Computer, Schlüssel, Topf, Werkzeug, rechnen, zuhören, Geduld, Kraft, früh, laut, Ausbildung, Team\nNachfragekarte (Erweitert, je Gruppe 1): „Können Sie ein Beispiel erzählen?“ · „Was passiert, wenn das einmal nicht klappt?“ · „Wann haben Sie das gelernt?“\nLehrkraft: Schilder „Frau“, „Mann“, „nicht zu erkennen“, 6 Überschriften für die A3-Blätter, Magnete, Klebeband, Timer",
+  "notizen": "Didaktischer Schwerpunkt\n– Hinter einem Beruf stehen Aufgaben, Arbeitsmittel und Fähigkeiten, die man lernen kann. Daran wird die Vorstellung von Männer- und Frauenberufen geprüft.\n– Haus- und Familienarbeit war Thema der ersten Stunde, Ehrenamt und Arbeitslosigkeit folgen eigens.\nVorher klären\n– Zwei Gäste und deren Zeiten absprechen, Schulleitung informieren. Die sechs Fragen vorab geben. Gäste nicht danach auswählen, was sie „beweisen“ sollen.\n– Keine Fragen nach Verdienst, Alter oder Familie. Fragt ein Kind nach dem Geld, freundlich erklären: Das ist privat.\n– Fällt ein Gast aus, übernimmt die Lehrkraft Gast B und wird zu ihrem eigenen Beruf befragt.\n– Berufe der Eltern nicht abfragen oder bewerten. Kein Foto ohne Einwilligung.\nMalauftrag und Auswertung\n– Die Aufgabe wörtlich so stellen, ohne „ein Mann“ oder „eine Frau“ zu sagen.\n– Das Ergebnis ist offen. Sind alle Bilder gemischt, fragen: „Woher kennt ihr das? Gibt es auch Leute, die anders denken?“\nTafel\n– Forscherfrage: Was muss man in einem Beruf können, und wer kann das lernen?\n– Merksatz: Jeder Beruf hat Aufgaben, Arbeitsmittel und Können. Lernen kann man ihn als Frau und als Mann.\nDifferenzierung\n– Basis: Fragekarte ablesen (Kind 1 oder 2), Wortstreifen zum Abschreiben, Zeichnen statt Schreiben, Satzanfang „Das kann jeder lernen, der …“.\n– Erweitert: Nachfragekarte und die Rolle der Nachfrage (Kind 3), Sternfeld zum Vergleich, Kärtchen mit „weil“-Satz.\n– Alle fragen, notieren und kleben ein eigenes Kärtchen.\nSicherheit\n– Mitgebrachtes Werkzeug zeigt nur der Gast. Scharfe oder elektrische Geräte bleiben bei ihm.\nWenn die Zeit knapp wird\n– Jeder Gast bekommt nur die Fragen 1 bis 4, beim Plakat reichen Zeichnung und ein Wort.",
+  "sachanalyse": "Berufe beschreiben\n– Kinder beschreiben Arbeitsplätze und Berufe nach Merkmalen, die sie auswählen [[prsu13 36]]\n– Mögliche Merkmale sind das nötige Können, die Belastung durch die Arbeitszeit und der Verdienst [[lpsth26 33]]\n– Ausgangspunkt sind Berufe aus dem Alltag der Kinder [[lpslsa26 19]]\nBerufe stehen offen\n– Berufe sind für alle offen, Kinder denken über Vorstellungen von „Männer-“ und „Frauenberufen“ nach [[lpsth26 34]]\n– Solche Zuschreibungen begegnen Kindern im Alltag und in Medien [[lpslsa26 23]]\nWas Kinder mitbringen\n– Viele Kinder wissen schon einiges über die Tätigkeiten in ihrem Traumberuf, und die meisten rechnen nicht mehr mit einem einzigen Beruf fürs Leben [[gafner18 183–184]]\n– In derselben Studie träumten Mädchen, anders als Jungen, auch von geschlechtsuntypischen Berufen wie Feuerwehrfrau [[gafner18 184]]\n– In Befragungen italienischer Kinder hing die Berufswahl für viele im frühen Schulalter allein am Wollen, nicht an Leistung oder Abschlüssen [[gafner18 180]]",
+  "lernvoraussetzungen": "Die Kinder kennen Berufe aus ihrem Alltag und wissen, dass Menschen dafür verschiedene Dinge tun. Das Arbeiten in Vierergruppen mit Rollen und das Notieren einzelner Wörter sind bekannt. Ein Gespräch mit fremden Erwachsenen vor der Klasse ist für manche ungewohnt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "eine Frage deutlich stellen und eine Antwort abwarten",
+     "kb": "selbst",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "beim Zuhören ein einzelnes Stichwort notieren",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "einige Berufe und typische Tätigkeiten aus dem Alltag nennen",
+     "kb": "sach",
+     "tz": [
+      3,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Bestimmte Berufe sind nur etwas für Männer oder nur für Frauen."
+    },
+    {
+     "t": "Wenn man einen Beruf will, kann man ihn auch ausüben.",
+     "b": [
+      "gafner18",
+      "180"
+     ]
+    }
+   ],
+   "kons": [
+    {
+     "t": "Fragekarte zum Ablesen und Wortstreifen für Kinder mit wenig Schreibsicherheit",
+     "art": "diff"
+    },
+    {
+     "t": "Nachfragekarte und Vergleichsfeld für sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Zeichnen ist beim Notieren ausdrücklich erlaubt",
+     "art": "sprache"
+    },
+    {
+     "t": "Gäste und Zeiten vorab absprechen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann mit der Fragekarte der Gruppe höflich und deutlich eine vorbereitete Frage an eine berufstätige Person stellen.",
+   "Der Schüler kann mit dem Interviewbogen knapp die Antworten von zwei Personen in Stichworten oder Zeichnungen festhalten.",
+   "Der Schüler kann am Plakatteil der Gruppe sachlich richtig Aufgaben, Arbeitsmittel oder nötiges Können eines Berufs darstellen.",
+   "Der Schüler kann vor den Anfangsbildern mit einem Beispiel aus Befragung oder Alltag begründen, warum ein Beruf nicht davon abhängt, ob man ein Mädchen oder ein Junge ist."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Interviewbogen Berufe",
+   "s": {
+    "titel": "Wir befragen zwei Berufe",
+    "groesse": 14,
+    "lin": "3"
+   },
+   "bs": [
+    {
+     "typ": "text",
+     "text": "Notiere zu jeder Antwort **ein Wort** oder male ein kleines Bild."
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Frage",
+       "Gast A:",
+       "Gast B:"
+      ],
+      [
+       "1 Was tun Sie morgens als Erstes?",
+       "",
+       ""
+      ],
+      [
+       "2 Womit arbeiten Sie?",
+       "",
+       ""
+      ],
+      [
+       "3 Was muss man gut können?",
+       "",
+       ""
+      ],
+      [
+       "4 Was ist anstrengend?",
+       "",
+       ""
+      ],
+      [
+       "5 Wie haben Sie den Beruf gelernt?",
+       "",
+       ""
+      ],
+      [
+       "6 Mit wem arbeiten Sie zusammen?",
+       "",
+       ""
+      ]
+     ],
+     "zl": 7,
+     "sp": 3,
+     "kopf": true,
+     "kopfSp": true,
+     "zh": 23,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Vergleiche: Was ist in beiden Berufen gleich, was ist verschieden?",
+     "loesung": "Offen, je nach Gästen. Zum Beispiel: Beide arbeiten mit anderen zusammen. Nur ein Gast braucht Werkzeug zum Reparieren.",
+     "niveau": 3,
+     "z": 3,
+     "lin": ""
+    }
+   ]
+  }
+ ]
+}

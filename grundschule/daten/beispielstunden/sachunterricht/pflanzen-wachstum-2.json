@@ -1,0 +1,323 @@
+{
+ "thema": "sachunterricht/pflanzen-wachstum",
+ "titel": "Ohne Erde, ohne Licht: Keimt die Bohne trotzdem?",
+ "kurz": "Die Kinder prüfen mit Vergleichsbechern, was eine Bohne zum Keimen braucht, und widersprechen der Puppe Frieda.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Lebensbedingungen von Pflanzen mit einem Vergleichsversuch erkunden",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-2",
+    "t": "verschiedene standortspezifische Lebensbedingungen von Tieren und Pflanzen erkunden"
+   }
+  },
+  "kinderziel": "Heute prüfen wir, was eine Bohne zum Keimen wirklich braucht.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "bei Friedas Behauptung",
+     "mass": "mit Daumen und einem Grund",
+     "inhalt": "eine Vermutung zum Keimen",
+     "op": "äußern"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Ich denke, …, weil …“",
+     "erw": "mit einem Vorschlag, wie man die Vermutung prüfen kann"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in der Vierergruppe mit zwei Bechern",
+     "mass": "sorgfältig nach den Bildschritten",
+     "inhalt": "Bohnen für einen Vergleich",
+     "op": "ansetzen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Vergleich nass und trocken oder Watte und Erde",
+     "erw": "mit dem Vergleich hell und dunkel, warm und kalt oder Luft und unter Wasser"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "auf dem Bildprotokoll",
+     "mass": "richtig",
+     "inhalt": "den einen Unterschied zwischen den beiden Bechern",
+     "op": "darstellen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit aufgeklebten Bildkarten",
+     "erw": "mit eigener Zeichnung und dem Satz, was gleich bleibt"
+    },
+    "quelle": {
+     "id": "th26-s-2",
+     "t": "verschiedene standortspezifische Lebensbedingungen von Tieren und Pflanzen erkunden"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an den vorbereiteten Bechern",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum eine Bohne zum Keimen am Anfang keine Erde und kein Licht braucht"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satz „Die Bohne keimt ohne Erde, weil …“",
+     "erw": "mit einer Erklärung zu Erde und zu Licht"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Frieda ist sich sicher",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Rollenspiel",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Lässt die Handpuppe Frieda eine Bohne zeigen: „Ohne Erde wächst gar nichts! Und im Dunkeln erst recht nicht!“\nFragt: „Hat Frieda recht? Zeigt es mit dem Daumen und sagt mir, warum.“\nLegt Watte, Erde, Wasser und einen Karton dazu: „Wie können wir das herausfinden?“\nSchreibt die Frage mit Bildern an: Was braucht die Bohne zum Keimen?",
+    "kinder": "Hören Frieda zu und zeigen Daumen hoch, quer oder runter.\nBegründen, zum Beispiel „In der Erde sind die Nährstoffe“, „Sie braucht Sonne“.\nSchlagen vor: „Wir probieren es ohne Erde aus.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Handpuppe, Bohne, Watte, Erde, Wasser, Karton"
+     }
+    ],
+    "kommentar": "Eine Figur spricht die verbreitete Vorstellung aus, sodass kein Kind sie als eigene verteidigen muss. Viele Kinder meinen, die Pflanze hole ihre Nahrung aus dem Boden [[schrenk18 96]]."
+   },
+   {
+    "phase": "Becher ansetzen",
+    "min": 18,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Vormachen",
+     "Versuch"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Zeigt an zwei Bechern A und B: „Beide sind gleich. Nur eine Sache ist anders.“\nGibt jeder Gruppe Becher, je 3 Bohnen und ihre Gruppenkarte mit Bild (siehe Notizen).\nMacht vor: Watte oder Erde hinein, Bohnen an die Becherwand, damit man sie sieht, A und B bekommen gleich viel Wasser, wenn sie nass sein sollen.\nVerteilt das Bildprotokoll und die Bildkarten. Fragt: „Was ist bei A und B gleich? Was ist anders?“\nHilft beim Gießen. Lässt jedes Kind ankreuzen, was es denkt.",
+    "kinder": "Teilen die Aufgaben: Watte, Bohnen, Wasser, Platz suchen.\nLegen je 3 Bohnen in A und B und machen nass oder lassen trocken.\nKleben oder zeichnen auf dem Protokoll, was in A und was in B ist, und kreuzen ihre Vermutung an.\nStellen die Becher an ihren Platz: Regal, Karton oder Kühlschrank.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe 2 Becher, 6 Bohnen, Watte oder Erde, Messlöffel, Gruppenkarte"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Jede Gruppe verändert nur eine Sache, so kann man später sagen, woran es lag. Drei Bohnen je Becher fangen einen Samen ab, der nicht keimt.",
+    "auftrag": [
+     "18 Minuten",
+     "Setzt eure zwei Becher an und malt oder klebt, was anders ist.",
+     "In der Vierergruppe, ankreuzen allein",
+     "Gruppenkarte mit Bild, Bildschritte an der Tafel",
+     "Fertig, wenn die Becher stehen und dein Protokoll angekreuzt ist.",
+     "Zeige dem Nachbarkind, was bei A und B verschieden ist.",
+     "Zwei Becher und dein Bildprotokoll"
+    ]
+   },
+   {
+    "phase": "Forscherkreis",
+    "min": 11,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Lässt jede Gruppe mit ihren Bechern kommen: „Was ist gleich? Was ist anders?“\nLegt die Wortkarten „gleich“ und „anders“ in die Mitte.\nFragt bei Bedarf: „Warum darf nicht auch das Wasser anders sein?“\nMalt den Termin „in einer Woche“ mit einer Lupe in den Kalender.",
+    "kinder": "Zeigen ihre Becher und sagen zum Beispiel „Beide haben Watte. A ist nass, B ist trocken.“\nHören zu und vermuten mit dem Daumen, welcher Becher keimt.\nErklären etwa: „Sonst wissen wir nicht, woran es lag.“\nVerabreden, in einer Woche nachzusehen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Becher aller Gruppen, Wortkarten, Kalender"
+     }
+    ],
+    "kommentar": "Das Sprechen über gleich und anders macht den fairen Vergleich bewusst. Der Termin zeigt, dass Keimen Zeit braucht."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Beobachten",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Zeigt die zwei Becher, die vor einer Woche im Dunkeln angesetzt wurden: C nasse Watte, D trockene Watte.\nFragt: „Was seht ihr? War hier Erde? War hier Licht?“\nFragt: „Woher nimmt die Bohne, was sie zum Wachsen braucht?“ Öffnet eine gequollene Bohne.\nLässt die Klasse Frieda antworten. Sagt: „Später, mit Blättern, braucht die Pflanze Licht.“",
+    "kinder": "Sehen die Wurzel bei C und keine bei D.\nSagen: „Keine Erde, kein Licht, trotzdem gekeimt. Aber Wasser hat sie gebraucht.“\nVermuten „Es ist in der Bohne drin“ und schauen in die Bohne.\nAntworten Frieda: „Zum Keimen braucht die Bohne keine Erde, weil sie einen Vorrat hat.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "vorbereitete Becher C und D, eine gequollene Bohne, Lupe, Handpuppe"
+     }
+    ],
+    "kommentar": "Die vorbereiteten Becher liefern sofort ein Ergebnis, die eigenen folgen nach einer Woche. Der Vorrat im Samen erklärt den Befund: Er reicht, bis die Pflanze sich selbst ernährt [[lkb 33]]."
+   }
+  ],
+  "material": "Für 6 Gruppen: 12 klare Plastikbecher mit A und B, 36 Gartenbohnen (getrocknet, unbehandelt), Watte, etwas Erde, Wasser in 6 Kännchen, 6 Esslöffel, 2 Kartons, Platz im Kühlschrank\nJe Kind: Blatt „Bildprotokoll“ mit Bildkarten zum Ausschneiden (Basis: aufkleben, Erweitert: selbst zeichnen), Schere, Kleber, Stift\n6 Gruppenkarten (je A und B):\n– Gruppe 1 und 2 (Basis): A Watte nass · B Watte trocken\n– Gruppe 3 (Basis): A nasse Watte · B feuchte Erde\n– Gruppe 4 (Erweitert): A nass, offen auf dem Tisch · B nass, unter dem Karton daneben\n– Gruppe 5 (Erweitert): A nass, im Karton im Zimmer · B nass, im Kühlschrank\n– Gruppe 6 (Erweitert): A nasse Watte · B Bohnen ganz unter Wasser\nEine Woche vorher: Becher C (nasse Watte) und D (trockene Watte) mit je 3 Bohnen in einen Karton stellen, C feucht halten; eine Bohne über Nacht einweichen\nTafel, Bildschritte: 1 Watte oder Erde in den Becher, 2 drei Bohnen an die Wand, 3 Wasser (wenn nass), 4 an den Platz stellen\nHandpuppe „Frieda“, Wortkarten „gleich“ und „anders“, Kalender, Lupe, Timer",
+  "notizen": "Didaktischer Schwerpunkt\n– Zum Keimen braucht die Bohne Wasser, Wärme und Luft. Erde und Licht braucht sie dafür noch nicht.\n– Nicht sagen „Pflanzen brauchen keine Erde und kein Licht“. Das gilt nur für den Anfang.\n– Wurde „Wann wacht der Samen auf?“ (Schulgarten) schon gehalten, richtet sich der Blick hier auf Erde und Licht.\nVorher ausprobieren\n– C muss nach einer Woche eine Wurzel zeigen, D nicht. Sonst früher ansetzen oder neue Bohnen nehmen.\n– Becher B der Gruppe 6 (unter Wasser) sollte nicht oder viel schlechter keimen. Ergebnis offen annehmen und, falls doch eine Wurzel kommt, mit A vergleichen.\nNach einer Woche (10 Minuten)\n– Jede Gruppe sieht nach, kreuzt in „Ich sehe“ an und sagt, ob die Vermutung stimmte. Nasse Becher zwischendurch nachfeuchten.\n– Erwartet: A keimt überall. B keimt bei Erde und im Karton auch; trocken und Kühlschrank nicht; unter Wasser meist nicht.\nDifferenzierung\n– Basis: sichtbarer Unterschied, Bildkarten aufkleben, Satzanfang.\n– Erweitert: Licht, Wärme oder Luft prüfen, selbst zeichnen und sagen, was gleich bleibt.\nSicherheit\n– Rohe Bohnen nicht in den Mund nehmen, sie sind roh giftig. Danach Hände waschen, bei Erde auf Allergien achten.\n– Schimmelige Becher verschlossen wegwerfen.\nWenn die Zeit knapp wird\n– Watte und Wasser vorher in die Becher geben, die Kinder legen nur die Bohnen.",
+  "sachanalyse": "Was der Samen braucht\n– Damit die Keimung beginnt, braucht es günstige Bedingungen: für die meisten Pflanzen Wasser, eine bestimmte Temperatur und Luftsauerstoff [[lkb 32]]\n– Ob ein Samen warm oder kalt keimt und wie tief er liegen muss, steht auf der Samentüte [[lkb 32]]\n– Der Vorrat im Samen lässt Wurzel, Stängel und Blätter wachsen, bevor die Pflanze sich durch Fotosynthese selbst ernährt [[lkb 33]]\nErde und Keimprobe\n– Aussaaterde hält die Keimpflanze fest und versorgt sie mit Wasser [[lkb 33]]\n– Bei einer Keimprobe liegen die Samen im, aber nicht unter Wasser [[lkb 33]]\n– Größere Samen bedeckt man mit so viel Erde, wie sie selbst dick sind [[lkb 33, 35–36]]\n– Während der Keimung darf das Substrat nicht austrocknen [[lkb 33, 35–36]]\nVorstellungen\n– Kinder nehmen oft an, die Pflanze sauge ihre Nahrung über die Wurzeln aus dem Boden [[schrenk18 96]]",
+  "lernvoraussetzungen": "Die Kinder haben Samen und Pflanzen schon gesehen. Faire Vergleiche und das Ankreuzen auf einem Protokoll sind für viele neu und werden vorgemacht. Lesen ist nicht nötig, Bilder tragen die Aufgaben.",
+  "lv": {
+   "vw": [
+    {
+     "t": "die Wörter nass, trocken, hell, dunkel, warm und kalt verwenden",
+     "kb": "sach",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "in eine vorgegebene Zeichnung etwas malen oder kleben",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "sich in der Gruppe die Aufgaben teilen",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Ohne Erde kann nichts wachsen."
+    },
+    {
+     "t": "Die Pflanze bekommt ihre Nahrung aus der Erde.",
+     "b": [
+      "schrenk18",
+      "96"
+     ]
+    }
+   ],
+   "kons": [
+    {
+     "t": "Bildkarten zum Aufkleben für die Basis",
+     "art": "diff"
+    },
+    {
+     "t": "Vergleiche zu Licht, Wärme und Luft für schnelle Gruppen",
+     "art": "diff"
+    },
+    {
+     "t": "Jedes neue Wort mit Geste und Bild einführen",
+     "art": "sprache"
+    },
+    {
+     "t": "Becher C und D eine Woche vorher ansetzen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann bei Friedas Behauptung mit Daumen und einem Grund eine Vermutung zum Keimen äußern.",
+   "Der Schüler kann in der Vierergruppe mit zwei Bechern sorgfältig nach den Bildschritten Bohnen für einen Vergleich ansetzen.",
+   "Der Schüler kann auf dem Bildprotokoll richtig den einen Unterschied zwischen den beiden Bechern darstellen.",
+   "Der Schüler kann an den vorbereiteten Bechern mit eigenen Worten erklären, warum eine Bohne zum Keimen am Anfang keine Erde und kein Licht braucht."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Bildprotokoll",
+   "s": {
+    "titel": "Keimt die Bohne?",
+    "groesse": 16,
+    "lin": "2"
+   },
+   "bs": [
+    {
+     "typ": "text",
+     "text": "Male in jeden Becher, was darin ist. Kreuze an.",
+     "gr": "gross"
+    },
+    {
+     "typ": "bild",
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20600%20600%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Ctext%20x%3D%22145%22%20y%3D%2240%22%20font-size%3D%2234%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20font-family%3D%22Andika%2C%20sans-serif%22%20fill%3D%22%23222%22%3EA%3C/text%3E%3Cpath%20d%3D%22M60%2055%20L230%2055%20L210%20280%20L80%20280%20Z%22%20fill%3D%22none%22%20stroke%3D%22%23333%22%20stroke-width%3D%223%22/%3E%3Ctext%20x%3D%22145%22%20y%3D%22325%22%20font-size%3D%2224%22%20text-anchor%3D%22middle%22%20font-family%3D%22Andika%2C%20sans-serif%22%20fill%3D%22%23222%22%3EIch%20denke%3A%3C/text%3E%3Ccircle%20cx%3D%2285%22%20cy%3D%22365%22%20r%3D%2218%22%20fill%3D%22none%22%20stroke%3D%22%23333%22%20stroke-width%3D%223%22/%3E%3Ctext%20x%3D%22110%22%20y%3D%22373%22%20font-size%3D%2222%22%20font-family%3D%22Andika%2C%20sans-serif%22%20fill%3D%22%23222%22%3Ekeimt%3C/text%3E%3Ccircle%20cx%3D%2285%22%20cy%3D%22415%22%20r%3D%2218%22%20fill%3D%22none%22%20stroke%3D%22%23333%22%20stroke-width%3D%223%22/%3E%3Ctext%20x%3D%22110%22%20y%3D%22423%22%20font-size%3D%2222%22%20font-family%3D%22Andika%2C%20sans-serif%22%20fill%3D%22%23222%22%3Ekeimt%20nicht%3C/text%3E%3Ctext%20x%3D%22145%22%20y%3D%22465%22%20font-size%3D%2224%22%20text-anchor%3D%22middle%22%20font-family%3D%22Andika%2C%20sans-serif%22%20fill%3D%22%23222%22%3EIch%20sehe%3A%3C/text%3E%3Ccircle%20cx%3D%2285%22%20cy%3D%22505%22%20r%3D%2218%22%20fill%3D%22none%22%20stroke%3D%22%23333%22%20stroke-width%3D%223%22/%3E%3Ctext%20x%3D%22110%22%20y%3D%22513%22%20font-size%3D%2222%22%20font-family%3D%22Andika%2C%20sans-serif%22%20fill%3D%22%23222%22%3Ekeimt%3C/text%3E%3Ccircle%20cx%3D%2285%22%20cy%3D%22555%22%20r%3D%2218%22%20fill%3D%22none%22%20stroke%3D%22%23333%22%20stroke-width%3D%223%22/%3E%3Ctext%20x%3D%22110%22%20y%3D%22563%22%20font-size%3D%2222%22%20font-family%3D%22Andika%2C%20sans-serif%22%20fill%3D%22%23222%22%3Ekeimt%20nicht%3C/text%3E%3Ctext%20x%3D%22455%22%20y%3D%2240%22%20font-size%3D%2234%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20font-family%3D%22Andika%2C%20sans-serif%22%20fill%3D%22%23222%22%3EB%3C/text%3E%3Cpath%20d%3D%22M370%2055%20L540%2055%20L520%20280%20L390%20280%20Z%22%20fill%3D%22none%22%20stroke%3D%22%23333%22%20stroke-width%3D%223%22/%3E%3Ctext%20x%3D%22455%22%20y%3D%22325%22%20font-size%3D%2224%22%20text-anchor%3D%22middle%22%20font-family%3D%22Andika%2C%20sans-serif%22%20fill%3D%22%23222%22%3EIch%20denke%3A%3C/text%3E%3Ccircle%20cx%3D%22395%22%20cy%3D%22365%22%20r%3D%2218%22%20fill%3D%22none%22%20stroke%3D%22%23333%22%20stroke-width%3D%223%22/%3E%3Ctext%20x%3D%22420%22%20y%3D%22373%22%20font-size%3D%2222%22%20font-family%3D%22Andika%2C%20sans-serif%22%20fill%3D%22%23222%22%3Ekeimt%3C/text%3E%3Ccircle%20cx%3D%22395%22%20cy%3D%22415%22%20r%3D%2218%22%20fill%3D%22none%22%20stroke%3D%22%23333%22%20stroke-width%3D%223%22/%3E%3Ctext%20x%3D%22420%22%20y%3D%22423%22%20font-size%3D%2222%22%20font-family%3D%22Andika%2C%20sans-serif%22%20fill%3D%22%23222%22%3Ekeimt%20nicht%3C/text%3E%3Ctext%20x%3D%22455%22%20y%3D%22465%22%20font-size%3D%2224%22%20text-anchor%3D%22middle%22%20font-family%3D%22Andika%2C%20sans-serif%22%20fill%3D%22%23222%22%3EIch%20sehe%3A%3C/text%3E%3Ccircle%20cx%3D%22395%22%20cy%3D%22505%22%20r%3D%2218%22%20fill%3D%22none%22%20stroke%3D%22%23333%22%20stroke-width%3D%223%22/%3E%3Ctext%20x%3D%22420%22%20y%3D%22513%22%20font-size%3D%2222%22%20font-family%3D%22Andika%2C%20sans-serif%22%20fill%3D%22%23222%22%3Ekeimt%3C/text%3E%3Ccircle%20cx%3D%22395%22%20cy%3D%22555%22%20r%3D%2218%22%20fill%3D%22none%22%20stroke%3D%22%23333%22%20stroke-width%3D%223%22/%3E%3Ctext%20x%3D%22420%22%20y%3D%22563%22%20font-size%3D%2222%22%20font-family%3D%22Andika%2C%20sans-serif%22%20fill%3D%22%23222%22%3Ekeimt%20nicht%3C/text%3E%3C/svg%3E",
+     "ratio": 1,
+     "breite": 82,
+     "align": "mitte"
+    },
+    {
+     "typ": "text",
+     "text": "✂ Zum Aufkleben in deine Becher:"
+    },
+    {
+     "typ": "bild",
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20900%20150%22%20width%3D%22900%22%20height%3D%22150%22%3E%3Crect%20x%3D%225%22%20y%3D%225%22%20width%3D%22135%22%20height%3D%22140%22%20fill%3D%22none%22%20stroke%3D%22%23555%22%20stroke-width%3D%222%22%20stroke-dasharray%3D%228%206%22/%3E%3Cpath%20d%3D%22M72%2022%20C100%2062%20105%2075%2095%2090%20C83%20108%2061%20108%2049%2090%20C39%2075%2044%2062%2072%2022%20Z%22%20fill%3D%22%239cc9ee%22%20stroke%3D%22%23245%22%20stroke-width%3D%223%22/%3E%3Ctext%20x%3D%2272%22%20y%3D%22132%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20font-family%3D%22Andika%2C%20sans-serif%22%20fill%3D%22%23222%22%3Enass%3C/text%3E%3Crect%20x%3D%22155%22%20y%3D%225%22%20width%3D%22135%22%20height%3D%22140%22%20fill%3D%22none%22%20stroke%3D%22%23555%22%20stroke-width%3D%222%22%20stroke-dasharray%3D%228%206%22/%3E%3Cpath%20d%3D%22M222%2022%20C250%2062%20255%2075%20245%2090%20C233%20108%20211%20108%20199%2090%20C189%2075%20194%2062%20222%2022%20Z%22%20fill%3D%22%239cc9ee%22%20stroke%3D%22%23245%22%20stroke-width%3D%223%22/%3E%3Ctext%20x%3D%22222%22%20y%3D%22132%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20font-family%3D%22Andika%2C%20sans-serif%22%20fill%3D%22%23222%22%3Enass%3C/text%3E%3Crect%20x%3D%22305%22%20y%3D%225%22%20width%3D%22135%22%20height%3D%22140%22%20fill%3D%22none%22%20stroke%3D%22%23555%22%20stroke-width%3D%222%22%20stroke-dasharray%3D%228%206%22/%3E%3Cpath%20d%3D%22M372%2022%20C400%2062%20405%2075%20395%2090%20C383%20108%20361%20108%20349%2090%20C339%2075%20344%2062%20372%2022%20Z%22%20fill%3D%22%239cc9ee%22%20stroke%3D%22%23245%22%20stroke-width%3D%223%22/%3E%3Cpath%20d%3D%22M340%2025%20L410%20100%22%20stroke%3D%22%23b00%22%20stroke-width%3D%227%22/%3E%3Ctext%20x%3D%22372%22%20y%3D%22132%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20font-family%3D%22Andika%2C%20sans-serif%22%20fill%3D%22%23222%22%3Etrocken%3C/text%3E%3Crect%20x%3D%22455%22%20y%3D%225%22%20width%3D%22135%22%20height%3D%22140%22%20fill%3D%22none%22%20stroke%3D%22%23555%22%20stroke-width%3D%222%22%20stroke-dasharray%3D%228%206%22/%3E%3Ccircle%20cx%3D%22500%22%20cy%3D%2270%22%20r%3D%2222%22%20fill%3D%22%23fff%22%20stroke%3D%22%23555%22%20stroke-width%3D%222%22/%3E%3Ccircle%20cx%3D%22525%22%20cy%3D%2255%22%20r%3D%2222%22%20fill%3D%22%23fff%22%20stroke%3D%22%23555%22%20stroke-width%3D%222%22/%3E%3Ccircle%20cx%3D%22550%22%20cy%3D%2272%22%20r%3D%2222%22%20fill%3D%22%23fff%22%20stroke%3D%22%23555%22%20stroke-width%3D%222%22/%3E%3Ccircle%20cx%3D%22523%22%20cy%3D%2282%22%20r%3D%2222%22%20fill%3D%22%23fff%22%20stroke%3D%22%23555%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22522%22%20y%3D%22132%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20font-family%3D%22Andika%2C%20sans-serif%22%20fill%3D%22%23222%22%3EWatte%3C/text%3E%3Crect%20x%3D%22605%22%20y%3D%225%22%20width%3D%22135%22%20height%3D%22140%22%20fill%3D%22none%22%20stroke%3D%22%23555%22%20stroke-width%3D%222%22%20stroke-dasharray%3D%228%206%22/%3E%3Ccircle%20cx%3D%22650%22%20cy%3D%2270%22%20r%3D%2222%22%20fill%3D%22%23fff%22%20stroke%3D%22%23555%22%20stroke-width%3D%222%22/%3E%3Ccircle%20cx%3D%22675%22%20cy%3D%2255%22%20r%3D%2222%22%20fill%3D%22%23fff%22%20stroke%3D%22%23555%22%20stroke-width%3D%222%22/%3E%3Ccircle%20cx%3D%22700%22%20cy%3D%2272%22%20r%3D%2222%22%20fill%3D%22%23fff%22%20stroke%3D%22%23555%22%20stroke-width%3D%222%22/%3E%3Ccircle%20cx%3D%22673%22%20cy%3D%2282%22%20r%3D%2222%22%20fill%3D%22%23fff%22%20stroke%3D%22%23555%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22672%22%20y%3D%22132%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20font-family%3D%22Andika%2C%20sans-serif%22%20fill%3D%22%23222%22%3EWatte%3C/text%3E%3Crect%20x%3D%22755%22%20y%3D%225%22%20width%3D%22135%22%20height%3D%22140%22%20fill%3D%22none%22%20stroke%3D%22%23555%22%20stroke-width%3D%222%22%20stroke-dasharray%3D%228%206%22/%3E%3Cpath%20d%3D%22M775%20100%20Q822%2030%20870%20100%20Z%22%20fill%3D%22%239b7653%22%20stroke%3D%22%23432%22%20stroke-width%3D%223%22/%3E%3Ctext%20x%3D%22822%22%20y%3D%22132%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20font-family%3D%22Andika%2C%20sans-serif%22%20fill%3D%22%23222%22%3EErde%3C/text%3E%3C/svg%3E",
+     "ratio": 0.1667,
+     "breite": 100,
+     "align": "mitte"
+    }
+   ]
+  }
+ ]
+}

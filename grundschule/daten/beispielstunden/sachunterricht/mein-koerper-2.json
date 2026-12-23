@@ -1,0 +1,327 @@
+{
+ "thema": "sachunterricht/mein-koerper",
+ "titel": "Mika gibt nicht auf, bis jemand zuhört",
+ "kurz": "Die Kinder begleiten Mika durch eine Fortsetzungsgeschichte und üben, mit einem klaren Satz Hilfe zu holen, auch beim zweiten und dritten Versuch.",
+ "klasse": "3",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Hilfemöglichkeiten benennen und Schritte beschreiben, mit denen Kinder sich bei belastenden Geheimnissen Hilfe holen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "selbst",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "pr-ges",
+    "t": "Bedingungen sexueller Gewalt sowie Formen der Prävention beschreiben und Hilfemöglichkeiten benennen"
+   }
+  },
+  "kinderziel": "Heute üben wir mit Mika, wie man Hilfe holt und nicht aufgibt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "zu Mikas Lage im Gespräch mit dem Partnerkind",
+     "mass": "verständlich",
+     "inhalt": "einen ersten Satz, mit dem man um Hilfe bitten kann,",
+     "op": "formulieren"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit der Satzkarte „Ich brauche Hilfe.“",
+     "erw": "mit einem Satz für das Kinder- und Jugendtelefon oder einer kurzen Nachricht an eine Vertrauensperson"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Bodenweg",
+     "mass": "in der richtigen Reihenfolge",
+     "inhalt": "",
+     "op": "beschreiben",
+     "nach": "was Mika tut, wenn eine Person nicht zuhört"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den Stationskarten zum Zeigen und Legen",
+     "erw": "mit einem Vorschlag, wie der Satz beim nächsten Versuch noch genauer wird"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Hilfe der Personenkarten",
+     "mass": "sicher",
+     "inhalt": "mindestens zwei Personen oder Stellen, die bei Sorgen helfen können,",
+     "op": "benennen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit den Personenkarten mit Bild",
+     "erw": "mit einer Stelle außerhalb von Familie und Schule und ihrer Nummer"
+    },
+    "quelle": {
+     "id": "pr-ges",
+     "t": "Bedingungen sexueller Gewalt sowie Formen der Prävention beschreiben und Hilfemöglichkeiten benennen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Ende der Geschichte",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum Mika keine Schuld hat und so lange fragen darf, bis jemand hilft"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Mika darf weiterfragen, weil …“",
+     "erw": "mit zwei Gründen: zur Schuld und zum Unterschied zwischen Petzen und Hilfeholen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Die Geschichte beginnt",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vorlesen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [],
+    "lehrer": "Setzt die Regel: „Wir sprechen über Mika. Niemand muss etwas von sich erzählen. Wer eine Pause braucht, darf an die Seite.“\nLiest Teil 1 vor und legt die Karte „Komisches Gefühl“ an den Anfang des Weges.\nFragt: „Woran merkt Mika, dass etwas nicht stimmt? Muss man so ein Geheimnis behalten?“",
+    "kinder": "Hören die Regel.\nHören zu.\nAntworten: „Der Bauch drückt.“ „Nein, weil es Mika schlecht geht.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Teil 1, Stationskarte „Komisches Gefühl“"
+     }
+    ],
+    "kommentar": "Die Figur schafft Abstand. Kinder können über Gefühl und Geheimnis sprechen, ohne sich selbst zu zeigen."
+   },
+   {
+    "phase": "Mikas erster Satz",
+    "min": 7,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Fragt: „Zu wem kann Mika gehen?“ und legt die genannten Personenkarten aus, fehlende ergänzt sie.\nGibt den Auftrag: „Findet zu zweit den ersten Satz, mit dem Mika anfangen kann.“ Gibt Basis-Paaren die Satzkarte, Erweitert-Paaren die Telefonkarte.\nHört vier Sätze an und schreibt einen an die Tafel.",
+    "kinder": "Nennen Personen, auch außerhalb der Familie.\nFlüstern und proben ihren Satz, zum Beispiel „Ich muss dir etwas sagen, es geht mir nicht gut.“\nSprechen ihren Satz, wer mag.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Personenkarten, Satzkarte, Telefonkarte, Tafel"
+     }
+    ],
+    "kommentar": "Der Anfang ist oft das Schwerste. Ein fertiger Satz im Kopf senkt die Hürde.",
+    "auftrag": [
+     "3 Minuten",
+     "Findet Mikas ersten Satz und sagt ihn euch gegenseitig.",
+     "Zu zweit",
+     "Satzkarte oder Telefonkarte, Personenkarten",
+     "Fertig, wenn beide den Satz sagen können.",
+     "Jedes Kind spricht ihn einmal dem anderen vor.",
+     "Mikas erster Satz"
+    ]
+   },
+   {
+    "phase": "Niemand hört zu? Weiter!",
+    "min": 15,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Erzählen",
+     "Rollenspiel"
+    ],
+    "tz": [
+     1,
+     2,
+     3
+    ],
+    "lehrer": "Liest Teil 2 vor (Tante Ola hat keine Zeit). Fragt: „Ist Mika schuld, dass Tante Ola nicht zuhört? Und jetzt?“\nLässt ein Kind die nächste Stationskarte legen und die Paare Mikas Satz deutlicher sagen.\nLiest Teil 3 vor („Ist nicht so schlimm“). Fragt: „Hat Trainer Brandt recht?“\nLässt wieder die nächste Station legen. Alle Paare sagen den Satz noch deutlicher und ergänzen: „Es ist für mich schlimm.“\nLiest Teil 4 vor und legt „Jemand hört zu“ und „Mir wird geholfen“.",
+    "kinder": "Antworten: „Nein, Tante Ola hat gerade zu tun.“ „Mika fragt eine andere Person.“\nLegen die Karte an den Weg. Ein Kind jedes Paares spricht als Mika, das andere ist die erwachsene Person.\nWidersprechen: „Für Mika ist es schlimm.“\nTauschen die Rollen, sprechen lauter und langsamer, sehen das Gegenüber an.\nAtmen auf und zeigen mit dem Finger den ganzen Weg nach.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Teil 2 bis 4, Bodenweg mit fünf Stationskarten"
+     }
+    ],
+    "kommentar": "Zweimal scheitern und weitermachen ist der Kern der Stunde. Das Sprechen im Paar übt, hartnäckig zu bleiben, ohne eine bedrohliche Szene nachzuspielen.",
+    "auftrag": [
+     "Nach jedem Erzählteil 1 Minute",
+     "Sagt Mikas Satz deutlicher.",
+     "Zu zweit, Rollen wechseln",
+     "Satzkarte, Tafelsatz",
+     "Fertig, wenn beide einmal Mika waren.",
+     "Das Gegenüber sagt: „Ich habe dich gehört“ oder „Sag es noch einmal“.",
+     "Mikas Hilfesatz"
+    ]
+   },
+   {
+    "phase": "Mein Blatt für Mikas Weg",
+    "min": 7,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Verteilt gefaltete A5-Zettel: „Malt zwei Stationen von Mikas Weg, die ihr euch merken wollt. Schreibt einen Satz dazu. Der Zettel gehört euch.“\nSchreibt 116 111 an die Tafel und sagt: „Das Kinder- und Jugendtelefon kostet nichts, und du musst deinen Namen nicht sagen.“\nGeht leise herum, liest nur, wenn ein Kind es möchte.",
+    "kinder": "Malen still zwei Stationen und schreiben Mikas Satz.\nSchreiben die Nummer auf den Zettel, wenn sie mögen.\nWer früher fertig ist, malt innen eigene Helferpersonen. Niemand muss das zeigen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "A5-Zettel, Stifte, Tafel"
+     }
+    ],
+    "kommentar": "Jedes Kind nimmt etwas mit, das es später ansehen kann. Das stille Arbeiten schützt Kinder, die das Thema selbst betrifft.",
+    "auftrag": [
+     "7 Minuten",
+     "Malt zwei Stationen und schreibt Mikas Satz.",
+     "Allein",
+     "Bodenweg, Tafel",
+     "Fertig, wenn zwei Stationen und ein Satz auf dem Zettel sind.",
+     "Jedes Kind prüft selbst, es wird nichts eingesammelt.",
+     "Mein Zettel zu Mikas Weg"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Fragt: „Mika hat zweimal kein Gehör gefunden. War Mika schuld? War es Petzen?“\nLässt reihum beenden, wer mag: „Mika darf weiterfragen, weil …“\nDaumenprobe zu Mika: „Gibt es noch eine Person, wenn die erste nicht zuhört?“\nSagt: „Wenn ihr mit mir allein sprechen wollt, bin ich nach der Stunde und in der Pause am Lehrertisch. In unserer Schule hilft auch …“ (Namen nennen).",
+    "kinder": "Antworten: „Nein, Schuld hat Mika nicht.“ „Hilfe holen ist kein Petzen.“\nSprechen den Satz oder geben weiter.\nZeigen den Daumen und nennen eine Person.\nHören zu.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Bodenweg"
+     }
+    ],
+    "kommentar": "Die Begründung sichert die Botschaft. Das Gesprächsangebot mit Ort und Name macht den gelernten Weg sofort begehbar."
+   }
+  ],
+  "material": "5 große Stationskarten für den Bodenweg: „Komisches Gefühl“ · „Ich sage es einer Person“ · „Ich frage die nächste Person“ · „Jemand hört zu“ · „Mir wird geholfen“\nPersonenkarten mit einfacher Zeichnung: Mama, Papa, Oma, Opa, Tante, Onkel, Lehrerin, Lehrer, Schulsozialarbeit, Erzieherin, Trainer, Nachbarin, Kinder- und Jugendtelefon 116 111\nBasis (je Paar, das sie braucht): Satzkarte „Ich brauche Hilfe.“ und die Personenkarten zum Daraufzeigen\nErweitert (je Paar): Telefonkarte „Ruf bei 116 111 an: Womit fängst du an? Oder schreibe einer Vertrauensperson zwei Sätze.“\nJe Kind 1 Zettel A5, Stifte\nGeschichte (in den Notizen)",
+  "notizen": "Didaktischer Schwerpunkt\n– Nicht das Nein in der Situation (erste Stunde), sondern das Hilfeholen danach, auch wenn es nicht sofort klappt.\nText zum Vorlesen\n– Teil 1: „Seit drei Wochen nimmt ein großes Kind aus der vierten Klasse Mika jeden Tag die Tauschkarten ab. Dabei sagt es: ‚Das ist unser Geheimnis. Wenn du petzt, spielt keiner mehr mit dir.‘ Mika hat ein komisches Gefühl. Der Bauch drückt, und Mika mag nicht mehr in die Pause.“\n– Teil 2: „Am Nachmittag geht Mika zu Tante Ola und sagt den ersten Satz. Tante Ola rührt im Topf und telefoniert. ‚Jetzt nicht, Schatz‘, sagt sie. Mika geht ins Zimmer.“\n– Teil 3: „Am nächsten Tag versucht Mika es beim Fußball. Trainer Brandt hört kurz zu und sagt: ‚Ach, das ist doch nicht so schlimm. Vertragt euch.‘ Der Bauch drückt noch mehr.“\n– Teil 4: „In der Schule bleibt Mika nach dem Unterricht bei Frau Nowak stehen. Sie setzt sich hin, sieht Mika an und lässt Mika ausreden. ‚Gut, dass du es sagst‘, sagt sie. ‚Du bist nicht schuld. Ich kümmere mich darum.‘“\nSätze für die Tafel\n– Ich muss dir etwas sagen.\n– Bitte hör mir zu, es ist für mich schlimm.\n– Hilfe holen ist kein Petzen. Schuld hat nie das Kind.\nSchutz\n– Eltern vorher informieren, zuständige Ansprechperson und Beratungsstelle klären, eine zweite erwachsene Person ist von Vorteil.\n– Nichts aus dem eigenen Leben abfragen. Beginnt ein Kind zu erzählen, freundlich unterbrechen: „Das ist wichtig, ich höre dir nachher in Ruhe zu.“ Dieses Versprechen noch am selben Tag einlösen.\n– Bei Verdacht ruhig bleiben, mit offenen Fragen sprechen, ohne zu drängen, mitschreiben, Fachberatung einbeziehen, niemanden selbst zur Rede stellen. Bei akuter Gefahr Polizei rufen.\n– Nicht versprechen, ein Geheimnis für sich zu behalten.\nDifferenzierung\n– Basis: Satzkarte und Personenkarten, Satz nachsprechen, Zettel mit Bildern ohne Text.\n– Erweitert: Telefonkarte mit eigenem Anfang oder Nachricht, beim zweiten und dritten Versuch den Satz genauer machen.\n– Alle hören die ganze Geschichte, sprechen als Mika und erhalten einen Zettel.\nWenn die Zeit knapp wird\n– Teil 3 wird nur erzählt, der Satz danach gemeinsam im Chor gesprochen.",
+  "sachanalyse": "Botschaften, die Kinder stärken\n– Hilfe holen ist kein Petzen [[nwheft2]]\n– Die Botschaft lautet: Ich hole mir Hilfe, bis mir jemand glaubt [[nwheft2]]\n– Kinder dürfen ihren Gefühlen trauen, auch den komischen [[nwheft2]]\n– „Mein Körper gehört mir“ ist eine der Kernbotschaften [[nwheft2]]\nVerantwortung und Anlaufstellen\n– Bei Unangenehmem trägt allein der Täter oder die Täterin die Verantwortung, nie das Kind [[nwheft2]]\n– Die Nummer gegen Kummer 116 111 ist anonym und kostenlos [[ngk]]",
+  "lernvoraussetzungen": "Die Kinder können angenehme und unangenehme Gefühle benennen und kennen einige Erwachsene, die für sie da sind. Zuhören im Sitzkreis und kurzes Sprechen im Paar sind bekannt. Wie man weitermacht, wenn jemand nicht zuhört, ist für viele nicht geklärt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "ein Gefühl mit einem Wort beschreiben",
+     "kb": "selbst",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "einer vorgelesenen Geschichte folgen und die Reihenfolge wiedergeben",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "Erwachsene aus Familie und Schule benennen",
+     "kb": "sach",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Ein Geheimnis muss man immer für sich behalten."
+    },
+    {
+     "t": "Wer Hilfe holt, petzt."
+    },
+    {
+     "t": "Wenn eine erwachsene Person nicht zuhört, kann man nichts mehr tun."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Satzkarte und Personenkarten für Kinder, die schwer ins Sprechen kommen",
+     "art": "diff"
+    },
+    {
+     "t": "Telefonkarte mit eigenem Gesprächsanfang für sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Hilfesätze sichtbar an die Tafel schreiben",
+     "art": "sprache"
+    },
+    {
+     "t": "Ansprechperson und Vorgehen vor der Stunde klären",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann zu Mikas Lage im Gespräch mit dem Partnerkind verständlich einen ersten Satz, mit dem man um Hilfe bitten kann, formulieren.",
+   "Der Schüler kann am Bodenweg in der richtigen Reihenfolge beschreiben, was Mika tut, wenn eine Person nicht zuhört.",
+   "Der Schüler kann mit Hilfe der Personenkarten sicher mindestens zwei Personen oder Stellen, die bei Sorgen helfen können, benennen.",
+   "Der Schüler kann am Ende der Geschichte mit eigenen Worten begründen, warum Mika keine Schuld hat und so lange fragen darf, bis jemand hilft."
+  ]
+ },
+ "blaetter": []
+}

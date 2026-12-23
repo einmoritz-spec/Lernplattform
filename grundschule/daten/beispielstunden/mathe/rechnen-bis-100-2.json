@@ -1,0 +1,322 @@
+{
+ "thema": "mathe/rechnen-bis-100",
+ "titel": "Die Zehnerbank hat geöffnet: Von 100 herunterwürfeln",
+ "kurz": "Beim Würfelspiel mit Zehnerstangen tauschen die Kinder an der Bank und finden eine Regel für Minusaufgaben, bei denen die Einer nicht reichen.",
+ "klasse": "2",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Minusaufgaben mit Zehnerübergang am Zehnermaterial handelnd lösen und als Rechnung aufschreiben",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Zahl und Operation",
+   "quelle": {
+    "id": "th26-m-3",
+    "t": "Darstellungswechsel vornehmen (z. B. von einer Handlungssituation in eine bildhafte Darstellung oder symbolische Notation und umgekehrt)"
+   }
+  },
+  "amk": [
+   "Mathematisch darstellen",
+   "Mathematisch kommunizieren"
+  ],
+  "kinderziel": "Heute lernen wir: Reichen die Einer nicht, tauschen wir einen Zehner in zehn Einer.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Zehnerstangen und Einerwürfeln",
+     "mass": "richtig",
+     "inhalt": "gewürfelte Zahlen von höchstens 12",
+     "op": "wegnehmen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit einem Würfel und der Stellentafel",
+     "erw": "mit zwei Würfeln und einer Ansage vor jedem Legen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "nach jedem Zug",
+     "mass": "passend zum Material",
+     "inhalt": "eine Minusaufgabe",
+     "op": "aufschreiben"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Vordruck „__ − __ = __“ im Protokoll",
+     "erw": "mit dem Rechenstrich, der die Schritte zeigt"
+    },
+    "quelle": {
+     "id": "th26-m-3",
+     "t": "Darstellungswechsel vornehmen (z. B. von einer Handlungssituation in eine bildhafte Darstellung oder symbolische Notation und umgekehrt)"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an der Rechnung 52 − 27 = 35",
+     "mass": "mit Hilfe des Materials",
+     "inhalt": "den Fehler",
+     "op": "berichtigen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "indem er 52 legt und die 7 Einer wegzunehmen versucht",
+     "erw": "mit einer Erklärung, welche Zahlen vertauscht wurden"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Ende des Spiels",
+     "mass": "in eigenen Worten",
+     "inhalt": "eine Tauschregel",
+     "op": "formulieren"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit den Wortkarten „Einer“, „reichen nicht“, „Zehner“, „tauschen“",
+     "erw": "mit einem Beispiel, bei dem nicht getauscht werden muss"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Die Bank öffnet",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt 5 Zehnerstangen und 2 Einerwürfel auf ein Tuch: „Wie viel liegt hier?“\nSagt: „Ich muss 7 abgeben. Aber ich sehe nur 2 Einer. Was kann ich tun?“\nSammelt Ideen und lässt eine am Material ausprobieren.\nStellt die Schachtel „Zehnerbank“ dazu: „Die Bank nimmt 1 Stange und gibt 10 Einer.“ Legt die 10 Einer neben die Stange zum Vergleich.\nSpielt mit einem Kind zwei Züge vor und schreibt: 52 − 7 = 45.",
+    "kinder": "Zählen: „52, fünf Zehner und zwei Einer.“\nSchlagen vor: „Eine Stange kaputt machen“, „3 zurückgeben“.\nTauschen eine Stange und sehen: 4 Zehner und 12 Einer sind immer noch 52.\nNehmen 7 weg und lesen: 45.\nEin Kind würfelt, ein Kind ist die Bank.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tuch, 10 Zehnerstangen, 30 Einerwürfel, 2 Augenwürfel, Schachtel mit Schild „Zehnerbank“"
+     }
+    ],
+    "kommentar": "Die Aufgabe geht ohne Tausch nicht auf. So brauchen die Kinder die Bank, bevor sie eine Regel hören. Der Vergleich von Stange und zehn Einern zeigt, dass sich beim Tauschen der Wert nicht ändert."
+   },
+   {
+    "phase": "Spielzeit an der Zehnerbank",
+    "min": 18,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Lernspiel",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Teilt Spielkisten aus: „Ihr beginnt mit 10 Zehnerstangen. Würfelt, rechnet die Augen zusammen und nehmt so viel weg.“\nSchreibt an: „Würfeln, ansagen, wegnehmen, aufschreiben, wechseln.“\nGeht herum und fragt: „Reichen deine Einer? Woran siehst du das?“\nGreift ein, wenn Stangen ohne Tausch zurückgegeben werden: „Leg zehn Einer an die Stange. Was bleibt bei dir?“\nStellt 2 Minuten vor Ende den Timer und lässt den letzten Zug aufschreiben.",
+    "kinder": "Ein Kind würfelt und nimmt weg, das andere führt die Bank und schreibt ins Protokoll, dann Wechsel.\nSagen vor dem Wegnehmen: „Ich muss tauschen“ oder „Es reicht“.\nSchreiben zum Beispiel: 100 − 8 = 92 T (T für getauscht), 92 − 2 = 90.\nSpielen, bis die gewürfelte Zahl größer ist als der Rest, notieren den Rest und beginnen neu.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Paar: 10 Zehnerstangen, 30 Einerwürfel in einer Bankschachtel, 2 Augenwürfel, Protokollblatt"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Weil Kind A und Kind B die Rollen nach jedem Zug wechseln, handelt jedes Kind selbst und prüft als Bank den Tausch des anderen. Das Protokoll verbindet Handlung und Rechnung [[pkaw100hs]] [[pkaw100ha]].",
+    "auftrag": [
+     "18 Minuten",
+     "Würfelt und nehmt die Augenzahl von euren Stangen und Einern weg.",
+     "Zu zweit, ein Kind handelt, eines ist die Bank, nach jedem Zug Wechsel",
+     "Zehnerbank, Tafelfolge „Würfeln, ansagen, wegnehmen, aufschreiben, wechseln“",
+     "Fertig, wenn die gewürfelte Zahl größer ist als euer Rest. Dann neues Spiel.",
+     "Die Bank zählt nach: Liegt so viel da, wie im Protokoll steht?",
+     "Spielprotokoll"
+    ]
+   },
+   {
+    "phase": "Jules Rechnung prüfen",
+    "min": 10,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Think-Pair-Share",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Schreibt an: „Jule rechnet 52 − 27 = 35.“ Sagt: „Prüft mit eurem Material.“\nFragt: „Wie ist Jule wohl auf 35 gekommen?“\nLässt ein Paar am Tuch vorführen und fragt: „Wann braucht ihr die Bank?“\nSchreibt die Regel aus den Worten der Kinder an, zum Beispiel: „Reichen die Einer nicht, tausche ich 1 Zehner in 10 Einer.“\nZeichnet daneben den Rechenstrich: 52 − 20 = 32, 32 − 7 = 25.",
+    "kinder": "Legen 52, nehmen 2 Stangen weg und wollen 7 Einer nehmen: nur 2 da.\nTauschen und erhalten 25.\nErklären: „Jule hat bei den Einern 7 minus 2 gerechnet, also umgedreht.“\nFormulieren die Regel und schreiben sie unter ihr Protokoll.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Material, Tafel, Protokollblatt"
+     }
+    ],
+    "kommentar": "Der Fehler, die kleinere von der größeren Ziffer abzuziehen, wird am Material widerlegt [[pkahsh 5–7]]. Die Regel entsteht aus dem eigenen Spielen und wird deshalb in den Worten der Kinder festgehalten.",
+    "auftrag": [
+     "4 Minuten",
+     "Legt 52, nehmt 27 weg und vergleicht mit Jule.",
+     "Zu zweit",
+     "Zehnerbank und Zehnerstangen",
+     "Fertig, wenn ihr sagen könnt, wo Jule sich geirrt hat.",
+     "Ein anderes Paar zählt euren Rest nach.",
+     "Regelsatz unter dem Protokoll"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl",
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Zeigt nacheinander Karten: 63 − 5, 48 − 6, 40 − 3, 75 − 12, 31 − 12.\nFragt bei jeder: „Bank oder keine Bank? Daumen hoch, wenn ihr tauschen müsst. Warum?“\nLässt bei 31 − 12 ein Kind am Material zeigen.\nSchließt: „Sagt einen Satz: An der Bank habe ich gemerkt …“",
+    "kinder": "Zeigen Daumen: hoch, unten, hoch, unten, hoch.\nBegründen: „3 Einer sind weniger als 5“, „40 hat gar keine Einer“.\nZeigen: 31 wird zu 2 Zehnern und 11 Einern, weg 12, übrig 19.\nSagen ihren Satz oder geben weiter.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Karten 63 − 5, 48 − 6, 40 − 3, 75 − 12, 31 − 12, Material"
+     }
+    ],
+    "kommentar": "Die Kinder entscheiden vor dem Rechnen nur nach den Einern. Das zeigt, wer die Regel anwenden kann, ohne alles auszulegen."
+   }
+  ],
+  "material": "Je Paar (12 Paare): 10 Zehnerstangen, 30 Einerwürfel in einer Schachtel mit der Aufschrift „Bank“, 2 Augenwürfel, 1 Protokollblatt (liniert, Name oben)\nZusammen 120 Zehnerstangen und 360 Einerwürfel, dazu ein Satz für vorn. Fehlen Stangen, Streifen aus Kästchenpapier mit 1 mal 10 Kästchen und einzelne Kästchen schneiden\nBasis-Paare: nur 1 Augenwürfel und eine Stellentafel (Blatt quer, linke Spalte „Zehner“, rechte „Einer“), im Protokoll je Zeile „__ − __ = __“\nErweitert-Paare: 2 Augenwürfel, Protokoll mit einem Rechenstrich zu jedem dritten Zug\nKarten für die Reflexion, groß: 63 − 5, 48 − 6, 40 − 3, 75 − 12, 31 − 12\nWortkarten für die Tafel: „Einer“, „reichen nicht“, „Zehner“, „tauschen“\nTuch, Schachtel mit Schild „Zehnerbank“, Timer",
+  "notizen": "Didaktischer Schwerpunkt\n– Nur eine Sache: Reichen die Einer nicht, wird ein Zehner in zehn Einer getauscht. Die Ziffern werden nie umgedreht.\n– Getauscht wird immer Stange gegen zehn Einzelne, die Menge bleibt dabei gleich.\nSpielregeln zum Vorlesen\n– „Ihr habt zusammen 100. Ein Kind würfelt mit beiden Würfeln und zählt die Augen zusammen.“\n– „Es sagt: Ich muss tauschen. Oder: Es reicht. Dann nimmt es so viele Einer weg.“\n– „Bei 10, 11 oder 12 darf es eine ganze Stange nehmen und den Rest als Einer.“\n– „Die Bank tauscht, passt auf und schreibt die Rechnung. Wurde getauscht, malt sie ein T dahinter.“\n– „Danach wechselt ihr. Ist die gewürfelte Zahl größer als euer Rest, ist das Spiel zu Ende.“\nLösungen\n– 63 − 5 = 58 (tauschen), 48 − 6 = 42, 40 − 3 = 37 (tauschen), 75 − 12 = 63, 31 − 12 = 19 (tauschen).\n– Jule: richtig ist 25. Sie hat 5 − 2 = 3 und 7 − 2 = 5 gerechnet.\nDifferenzierung\n– Basis: ein Würfel, Stellentafel zum Ablegen, Vordruck im Protokoll. Höchstens 6 werden weggenommen.\n– Erweitert: zwei Würfel, vor dem Legen ansagen und begründen, jeden dritten Zug am Rechenstrich schrittweise zeigen, etwa 45 − 12 = 45 − 10 − 2.\n– Mit dem Basis-Würfel dauert ein Spiel länger. Niemand muss bis zum Ende kommen.\nSicherheit\n– Einerwürfel sind klein: nicht in den Mund, heruntergefallene gleich aufheben.\nWenn die Zeit knapp wird\n– Die Spielzeit auf 14 Minuten kürzen, in der Reflexion nur 63 − 5, 48 − 6 und 31 − 12.",
+  "sachanalyse": "Minusrechnen im Hunderterraum\n– Sicheres Rechnen im Hunderterraum soll auf einer Grundlage aus Verstehen und Vernetzen wachsen [[pkarsv 40]]\n– Beim schrittweisen Minusrechnen wird die abzuziehende Zahl zerlegt und nacheinander weggenommen [[pkahah 1]] [[pkahsh 1]]\n– Beim stellenweisen Minusrechnen gibt es Probleme, wenn eine Stelle oben kleiner ist als unten [[pkahah 1]] [[pkahsh 1]]\nSchwierigkeiten\n– Der Stellenwertübergang und Teilaufgaben mit negativem Ergebnis, der Größer-minus-kleiner-Fehler, machen Schwierigkeiten [[pkahsh 5–7]]\n– Rechenfehler in Teilschritten hängen auch damit zusammen, dass das kleine Minus noch nicht automatisiert ist [[pkahsh 4]]\nMaterial und Sprache\n– Die Kinder sollen Rechenwege verschieden darstellen und beschreiben, etwa mit Würfelmaterial und am Rechenstrich [[pkaw100hs]] [[pkaw100ha]]\n– Wörter wie Einer, Zehner und zerlegen werden gemeinsam erarbeitet und in einem Sprachspeicher festgehalten [[pkahas pkahas:1]]\n– Beobachtet wird, ob ein Kind auch dann zurechtkommt, wenn die Einer im Subtrahenden größer sind als im Minuenden [[pkarsv 41, 43]]",
+  "lernvoraussetzungen": "Die Kinder stellen Zahlen bis 100 mit Zehnern und Einern dar und wissen, dass zehn Einer ein Zehner sind. Einstellige Minusaufgaben bis 20 rechnen sie meist sicher. Das Tauschen beim Wegnehmen am Material ist für viele neu.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Zahlen bis 100 mit Zehnerstangen und Einerwürfeln legen",
+     "kb": "sach",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "zwei Augenzahlen bis 6 zusammenzählen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "eine Minusaufgabe mit Ergebnis aufschreiben",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "sich beim Spielen abwechseln",
+     "kb": "selbst",
+     "tz": [
+      1,
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Bei den Einern wird die kleinere Zahl von der größeren abgezogen, egal wo sie steht.",
+     "b": [
+      "pkahsh",
+      "5–7"
+     ]
+    },
+    {
+     "t": "Beim Tauschen bekommt man mehr, weil dann viele Würfel daliegen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Stellentafel und ein Würfel für unsichere Paare",
+     "art": "diff"
+    },
+    {
+     "t": "Ansage und Rechenstrich für schnelle Paare",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter Zehner, Einer, tauschen und reichen an der Tafel",
+     "art": "sprache"
+    },
+    {
+     "t": "Spielkisten vor der Stunde abgezählt auf die Plätze stellen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann mit Zehnerstangen und Einerwürfeln richtig gewürfelte Zahlen von höchstens 12 wegnehmen.",
+   "Der Schüler kann nach jedem Zug passend zum Material eine Minusaufgabe aufschreiben.",
+   "Der Schüler kann an der Rechnung 52 − 27 = 35 mit Hilfe des Materials den Fehler berichtigen.",
+   "Der Schüler kann am Ende des Spiels in eigenen Worten eine Tauschregel formulieren."
+  ]
+ },
+ "blaetter": []
+}
