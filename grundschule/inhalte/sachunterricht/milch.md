@@ -30,7 +30,7 @@ Vom Kuhstall bis ins Geschäft sind viele Arbeitsschritte nötig: Die Kuh muss j
 - je nach Milchleistung **1 bis 8 kg Kraftfutter** (1 bis 8 Pakete Mehl), [[mfj 23]]
 - vom Frühling bis Herbst frisches Grünfutter. [[mfj 23]]
 
-Milch und Milchprodukte sind vergleichsweise klimabelastend; Käse verursacht zum Beispiel ähnlich hohe Treibhausgasemissionen wie Geflügel- und Schweinefleisch. [[ubaklern 1]]
+Milch und Milchprodukte sind besonders klimabelastend; Käse verursacht zum Beispiel ähnlich hohe Treibhausgasemissionen wie Geflügel- und Schweinefleisch. [[ubaklern 1]]
 
 ### Kleines Milchlexikon [[mfj 23]]
 | Milchsorte | Erklärung |
@@ -62,7 +62,7 @@ Die Vielfalt ist groß: Bei Trinkmilch gibt es vier Fettgehaltsstufen und drei V
 
 **Butter:** In Sahne sind Fettkügelchen mit einer dünnen Eiweißhülle fein im Wasser verteilt (Öl-in-Wasser-Emulsion). Beim Schütteln platzt die Hülle, die Fettteilchen lagern sich zusammen und schließen Luft ein: Zuerst entsteht steife Schlagsahne. Wird weitergeschüttelt, entweicht die Luft wieder, die Fettteilchen lagern sich dichter zusammen und der wässrige Anteil trennt sich ab: Butter, eine Wasser-in-Öl-Emulsion. Übrig bleibt Buttermilch. [[mfj 37]]
 
-**Warum Milch gerinnt:** Der Hauptbestandteil des Eiweißes der Kuhmilch ist **Kasein**. [[dwkas 1]] Beim Gerinnen wird eine Flüssigkeit wie Milch flockig, klumpig oder fest. [[dwger 1]] Das lässt sich auf zwei Wegen erreichen: durch Säure, etwa Zitronensäure oder die Säure von Milchsäurebakterien, oder durch **Lab**. [[mfj 9]] [[mfj 27]] Milchsäurebakterien verwandeln Zucker in Milchsäure (dasselbe geschieht beim Sauerkraut) [[laf 61]], deshalb schmeckt Joghurt leicht säuerlich. [[lef 45]] Lab ist ein Enzym aus dem Magen des Kalbes; das Handelsprodukt wird aus zerkleinerten Labmägen gewonnen. [[dwlab 1]]
+**Warum Milch gerinnt:** Der Hauptbestandteil des Eiweißes der Kuhmilch ist **Kasein**. [[dwkas 1]] Beim Gerinnen wird eine Flüssigkeit wie Milch flockig, klumpig oder fest. [[dwger 1]] Das lässt sich auf zwei Wegen erreichen: durch Säure, etwa Zitronensäure oder die Säure von Milchsäurebakterien, oder durch **Lab**. [[mfj 9]] [[mfj 27]] Milchsäurebakterien verwandeln Zucker in Milchsäure (dasselbe geschieht beim Sauerkraut) [[laf 61]], deshalb schmeckt Joghurt leicht säuerlich. [[lef 45]] Das Lab stammt aus dem Magen des Kalbes, wo es die Milch gerinnen lässt; als Handelsprodukt wird es aus zerkleinerten Labmägen gewonnen. [[dwlab 1]]
 
 ### Zucker in Milchprodukten [[mfj 29]]
 Süße Milchprodukte wie Fruchtjoghurt, Pudding-Dessert, Obstquark und Milchmischgetränke enthalten **9 bis 18 % Zucker** – pro Becher oder Glas etwa **5 bis 7 Zuckerwürfel**. Auf der Verpackung stehen verschiedene Zuckerarten, zum Beispiel Milchzucker (Laktose), Traubenzucker (Dextrose), Fruchtzucker (Fruktose) und Kristallzucker (Saccharose). **Milchzucker** steckt von Natur aus in der Milch (rund 4,8 g in 100 ml) – man schmeckt ihn kaum. Um mit Kindermilchsnacks 200 ml Milch aufzunehmen, müsste man etwa 20 Stück essen – mit je nach Produkt rund 75 Würfeln Zucker und 160 g Fett. Fertige Fruchtjoghurts enthalten meist wenig Frucht, dafür viel Zucker und Aromen. [[mfj 20]]

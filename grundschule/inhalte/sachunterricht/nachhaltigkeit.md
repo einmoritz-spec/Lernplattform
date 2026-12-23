@@ -5,7 +5,7 @@ klassen: 3, 4
 kurz: Was nachhaltig bedeutet, die 17 Ziele der Vereinten Nationen und wie Kinder über Zukunftsfragen nachdenken.
 lehrplan: lsa-s34-konsum, he-s-gesellschaft, he-s-beurteilen, th26-s-26, pr-ne, pr-sowi-tb3, pr-geo-tb2
 bild: sachunterricht/nachhaltigkeit.svg
-buch: wulfgr20 7, 18, 23, 26, 27 | wulfzi20 35–40, 43–46 | adaerde18 218, 219 | ueko14 1 | unsdg25 1
+buch: wulfgr20 7, 18, 23, 26, 27 | wulfzi20 35–40, 43–46 | adaerde18 218, 219 | ueko14 1 | unsdg25 1 | pufenh 100, 105, 107 | bpbpb 1 | bpbsdgd 1 | bpbdns 1
 schlagworte: Nachhaltigkeit, nachhaltig, 17 Ziele, SDG, Agenda 2030, BNE, Bildung für nachhaltige Entwicklung, Zukunft, Umwelt, Gerechtigkeit, Vereinte Nationen, Eine Welt
 ---
 ## Sachinfo
@@ -23,6 +23,18 @@ Der Fachbegriff lautet **nachhaltige Entwicklung** (englisch sustainable develop
 
 Was in einem Bereich geschieht, wirkt auf die anderen. Fachleute nennen diese Vernetzung **Retinität**, vom lateinischen Wort für Netz. Auch Orte hängen zusammen: Was wir hier tun, hat Folgen anderswo, und umgekehrt. Gerechtigkeit meint zweierlei, nämlich zwischen den Menschen heute und denen, die nach uns kommen, und zwischen reichen und armen Teilen der Welt. [[wulfzi20 36]] Die Fachsprache nennt die erste **intergenerationale**, die zweite **intragenerationale** Gerechtigkeit. [[wulfgr20 12]]
 
+Statt von „Säulen“ sprechen Fachleute inzwischen häufiger von **Dimensionen**, weil die drei Bereiche nicht nebeneinander stehen, sondern ineinandergreifen. [[pufenh 100]]
+
+### Starke und schwache Nachhaltigkeit
+Umstritten ist, ob sich verbrauchte Natur (das **Naturkapital**) durch Güter ersetzen lässt, die Menschen geschaffen haben, etwa Maschinen und Gebäude (**Sachkapital**). Die Positionen bilden eine Spanne: [[pufenh 105]]
+- **Schwache Nachhaltigkeit** stammt aus der neoklassischen Wirtschaftswissenschaft. Sie stellt den Menschen und seine Bedürfnisse in den Mittelpunkt, setzt auf Wirtschaftswachstum und hält Naturkapital für durch Sachkapital ersetzbar. [[pufenh 105]]
+- **Starke Nachhaltigkeit** wird von der ökologischen Ökonomie vertreten. Der Schutz und Erhalt der Ökosysteme ist danach unter allen Umständen zu gewährleisten und geht jeder Nutzenrechnung voraus. Ihre Vertreter setzen auf Vorbeugung statt auf nachträgliche Reparatur. [[pufenh 107]]
+
+Die beiden Extreme gelten auch als einseitig, weil sie den mehrdimensionalen Charakter des Leitbilds verkennen. [[pufenh 105]]
+
+### Planetare Grenzen
+Das Konzept der **planetaren Grenzen** (planetary boundaries) wurde 2009 von einer Forschungsgruppe um Johan Rockström veröffentlicht. Es beschreibt einen „sicheren Handlungsraum“ für die Menschheit: Die vergleichsweise stabilen Umweltbedingungen der bisherigen Nacheiszeit (**Holozän**), in denen sich die Zivilisationen entwickelt haben, sollen nicht verlassen werden. Als Grenzen gelten zum Beispiel der Klimawandel, der Verlust der biologischen Vielfalt und der Eingriff in den Stickstoffkreislauf; schon 2009 galten diese drei als überschritten. [[bpbpb 1]]
+
 ### Wege zur Nachhaltigkeit: vier Strategien
 Umgesetzt werden soll nachhaltige Entwicklung durch Strategien, die ökologische, wirtschaftliche und gesellschaftliche Aspekte verbinden: [[wulfgr20 13]]
 - **Effizienz:** Rohstoffe werden ergiebiger genutzt, zum Beispiel durch bessere Technik und Logistik. [[wulfgr20 13]]
@@ -33,12 +45,12 @@ Umgesetzt werden soll nachhaltige Entwicklung durch Strategien, die ökologische
 Die Strategien ergänzen sich. Nach einer viel zitierten Einschätzung bleibt ein Gewinn an Effizienz ohne Richtung, wenn keine Suffizienz hinzukommt. [[wulfgr20 13]]
 
 ### Wie die Idee entstand
-Umwelt schützende Aktivitäten gibt es seit mehreren Jahrhunderten, systematisch betrieben werden Natur- und Umweltschutz aber erst seit dem 20. Jahrhundert. Das Wort stammt aus der **Forstwirtschaft**: Hans Carl von Carlowitz forderte 1713 in seiner „Sylvicultura oeconomica“ eine „nachhaltende Nutzung“ der Wälder. [[ueko14 1]] In den 1960er Jahren machten das Buch „Silent Spring“ von Rachel Carson sowie verschmutzte Luft, Flüsse und Seen die Kosten des Wohlstands bewusst. [[wulfgr20 5]] Anfang der 1970er Jahre wies der Bericht an den Club of Rome („Die Grenzen des Wachstums“) auf Zusammenhänge zwischen Bevölkerungswachstum, Nahrungsmittelproduktion, Kapitalzuwachs, Rohstoffverbrauch und Umweltverschmutzung hin. [[wulfgr20 6]]
+Das Wort stammt aus der **Forstwirtschaft**: Hans Carl von Carlowitz forderte 1713 in seiner „Sylvicultura oeconomica“ eine „nachhaltende Nutzung“ der Wälder. [[ueko14 1]] Umwelt schützende Aktivitäten gibt es zwar seit mehreren Jahrhunderten, systematisch betrieben werden Natur- und Umweltschutz aber erst seit dem 20. Jahrhundert. [[wulfgr20 5]] In den 1960er Jahren machten das Buch „Silent Spring“ von Rachel Carson sowie verschmutzte Luft, Flüsse und Seen die Kosten des Wohlstands bewusst. [[wulfgr20 5]] Anfang der 1970er Jahre wies der Bericht an den Club of Rome („Die Grenzen des Wachstums“) auf Zusammenhänge zwischen Bevölkerungswachstum, Nahrungsmittelproduktion, Kapitalzuwachs, Rohstoffverbrauch und Umweltverschmutzung hin. [[wulfgr20 6]]
 
 - **1972:** In Stockholm findet die erste Weltkonferenz der Vereinten Nationen zur Umwelt des Menschen statt. [[wulfgr20 6]]
 - **1987:** Der Brundtland-Bericht der Vereinten Nationen macht den Gedanken der nachhaltigen Entwicklung bekannt. [[wulfzi20 35]]
-- **1992:** In Rio de Janeiro beraten Vertreterinnen und Vertreter aus 178 Ländern über Umwelt und Entwicklung. [[wulfgr20 7]] Ergebnisse sind unter anderem das Aktionsprogramm **Agenda 21**, die Rio-Deklaration mit dem Vorsorge- und dem Verursacherprinzip und eine Walderklärung. [[wulfgr20 7]] Zwei völkerrechtlich verbindliche Abkommen zum Klima und zur biologischen Vielfalt wurden dort unterzeichnet. [[wulfgr20 7–8]]
-- **2015:** In New York beschließen die Vereinten Nationen die **Agenda 2030** mit 17 Zielen. Alle Staaten sollen dazu beitragen, arme wie reiche, und niemand soll zurückgelassen werden. [[wulfzi20 37]]
+- **1992:** In Rio de Janeiro beraten Vertreterinnen und Vertreter aus 178 Ländern über Umwelt und Entwicklung. [[wulfgr20 7]] Ergebnisse sind unter anderem das Aktionsprogramm **Agenda 21**, die Rio-Deklaration mit dem Vorsorge- und dem Verursacherprinzip und eine Walderklärung. [[wulfgr20 7]] Außerdem wurden zwei völkerrechtlich verbindliche Abkommen zum Klima und zur biologischen Vielfalt vereinbart, die kurz zuvor ausgehandelt worden waren. [[wulfgr20 7–8]]
+- **2015:** In New York beschließen die Vereinten Nationen die **Agenda 2030** mit 17 Zielen. Alle Staaten sollen dazu beitragen, arme wie reiche, und niemand soll zurückgelassen werden. [[wulfzi20 37]] Die Agenda ist rechtlich nicht bindend; sie dient Politik, Wirtschaft und Gesellschaft als Orientierungsrahmen. [[bpbsdgd 1]]
 
 ### Die 17 Ziele in einfachen Worten [[wulfzi20 39]]
 | Nr. | Ziel | Passendes Thema |
@@ -61,9 +73,10 @@ Umwelt schützende Aktivitäten gibt es seit mehreren Jahrhunderten, systematisc
 | 16 | Frieden und Recht für alle | [Klassengemeinschaft](#/thema/sachunterricht/klassengemeinschaft) |
 | 17 | Alle Länder arbeiten zusammen | [Vielfalt](#/thema/sachunterricht/vielfalt) |
 
-Zu den 17 Zielen gehören 169 Unterziele. [[wulfzi20 38]] **Stand 2025:** Nach dem Bericht der Vereinten Nationen sind nur 35 Prozent der Ziele auf dem richtigen Weg oder machen mäßige Fortschritte, fast die Hälfte kommt zu langsam voran, und bei 18 Prozent gibt es sogar Rückschritte. [[unsdg25 1]]
+Fünf Wörter fassen die Ziele zusammen: Menschen, Planet, Wohlstand, Frieden und Partnerschaft. [[wulfzi20 37–38]] Zu den 17 Zielen gehören 169 Unterziele. [[wulfzi20 38]] **Stand 2025:** Nach dem Bericht der Vereinten Nationen sind nur 35 Prozent der Ziele auf dem richtigen Weg oder machen mäßige Fortschritte, fast die Hälfte kommt zu langsam voran, und bei 18 Prozent gibt es sogar Rückschritte. [[unsdg25 1]]
 
-Fünf Wörter fassen sie zusammen: Menschen, Planet, Wohlstand, Frieden und Partnerschaft. [[wulfzi20 37–38]]
+### Die Deutsche Nachhaltigkeitsstrategie
+Die Bundesregierung beschloss 2002 eine nationale Nachhaltigkeitsstrategie und entwickelt sie seither weiter. Seit der Neuauflage von 2016 orientiert sich die **Deutsche Nachhaltigkeitsstrategie** an der Agenda 2030 und setzt deren Ziele auf nationaler Ebene um. Fortschritte werden an Indikatoren mit festen Zielwerten und Zieljahren gemessen; nach dem Stand von 2024 sind es 75 Indikatoren. [[bpbdns 1]]
 
 ### Kontrovers und ohne erhobenen Zeigefinger
 Bei Fragen der Nachhaltigkeit widersprechen sich Interessen, und einfache Lösungen gibt es kaum. Gerade darüber zu sprechen, lohnt sich. [[wulfgr20 23]] Den einen richtigen nachhaltigen Lebensstil gibt es nicht. [[wulfgr20 18]]

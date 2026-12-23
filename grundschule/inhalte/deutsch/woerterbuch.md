@@ -6,7 +6,7 @@ kurz: Nach dem Abc ordnen, Wörter nachschlagen, Grundformen finden, digitale W�
 lehrplan: lsa-d12-strukturen, lsa-d34-rs, lsa-d34-strukturen, he-d-schreibnormen, th26-d-11, th26-d-betrachten, th10-d-8, kmk-d-sc2, kmk-d-su2
 bild: deutsch/woerterbuch.svg
 werkzeug: abc
-buch: gwb 3–7, 204–205 | ssf 44–58 | dwdswb 1 | dwdslem 1 | gramlexw 1 | dwdsabc 1 | rdrreg 31, 16, 17, 18 | dwdsdwb 1 | dwdswbs 1
+buch: gwb 3–7, 204–205 | ssf 44–58 | dwdswb 1 | dwdslem 1 | gramlexw 1 | dwdsabc 1 | rdrreg 31, 16, 17, 18 | dwdsdwb 1 | dwdswbs 1 | brekle05 1
 schlagworte: Alphabet, Abc, nachschlagen, Wörterbuch, Grundform, Leitwort, Haupteintrag, Nebeneintrag, Grundstufe, zerlegen, alphabetisch ordnen, Wörterliste, Duden
 ---
 ## Sachinfo
@@ -16,7 +16,7 @@ Ein **Wörterbuch** ist ein gedrucktes oder elektronisch veröffentlichtes Nachs
 Ein Stichwort heißt auch **Lemma**. [[dwdslem 1]] Es steht für ein **Lexem**, also für ein Wort mit allen seinen Formen, und wird nach Konventionen angesetzt: Nomen stehen im Nominativ Singular, Verben im Infinitiv. [[gramlexw 1]] Wer eine gebeugte Form wie *lief* oder *Äpfel* sucht, muss deshalb zuerst die Grundform (*laufen, Apfel*) bilden. [[gramlexw 1]] [[gwb 5–6]]
 
 ### Das Alphabet
-Das **Alphabet** ist die festgelegte Abfolge der Buchstaben einer Sprache. Das Wort ist aus den Namen der ersten beiden griechischen Buchstaben, *alpha* und *beta*, gebildet. Die Griechen hatten die Buchstabenschrift durch Vermittlung der Phönizier aus dem Semitischen übernommen. [[dwdsabc 1]] Zum deutschen Alphabet gehören die Buchstaben *a* bis *z*, die Umlaute *ä, ö, ü* und das *ß*, jeweils auch als Großbuchstaben. Im Amtlichen Regelwerk werden *ä, ö, ü* zusammen mit *a, o, u* eingeordnet und *ß* nach *ss*. [[rdrreg 31]] Alphabetisch ordnen heißt, zuerst nach dem ersten Buchstaben zu ordnen und bei Gleichheit nach dem zweiten, dritten und den folgenden. [[gwb 5]]
+Das **Alphabet** ist die festgelegte Abfolge der Buchstaben einer Sprache. Das Wort ist aus den Namen der ersten beiden griechischen Buchstaben, *alpha* und *beta*, gebildet. Die Griechen hatten die Buchstabenschrift durch Vermittlung der Phönizier aus dem Semitischen übernommen. [[dwdsabc 1]] Die Griechen übernahmen das phönizische Alphabet um 800 v. Chr. und deuteten Zeichen für Konsonanten, die ihre Sprache nicht kannte, zu Vokalzeichen um. Von Griechen in Unteritalien gelangte es zu den Etruskern und den Römern. [[brekle05 1]] Zum deutschen Alphabet gehören die Buchstaben *a* bis *z*, die Umlaute *ä, ö, ü* und das *ß*, jeweils auch als Großbuchstaben. Im Amtlichen Regelwerk werden *ä, ö, ü* zusammen mit *a, o, u* eingeordnet und *ß* nach *ss*. [[rdrreg 31]] Alphabetisch ordnen heißt, zuerst nach dem ersten Buchstaben zu ordnen und bei Gleichheit nach dem zweiten, dritten und den folgenden. [[gwb 5]]
 
 ### Wörterbücher sind nützlich
 > Nachschlagen im Wörterbuch hilft mir, wenn ich unsicher bin, wie ein Wort geschrieben wird. [[ssf 44]]

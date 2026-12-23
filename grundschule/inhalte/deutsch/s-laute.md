@@ -48,7 +48,7 @@ Als **Auslautverhärtung** werden am Wort- oder Silbenende stimmlos gesprochene 
 
 Das morphematische Prinzip besteht darin, dass Morpheme, die kleinsten bedeutungstragenden Einheiten der Sprache, stets gleich geschrieben werden, damit Leserinnen und Leser die Bedeutung schnell erfassen können. Deshalb schreibt man *Los* mit s wie in *Lose*. [[hgr 10]]
 
-Auch bei *ss* und *ß* hilft das Verlängern: *Fluss – Flüsse* (kurzer Vokal → ss), *Fuß – Füße* (langer Vokal → ß). Nach langem Vokal oder Diphthong wird ß geschrieben, wenn im Wortstamm kein weiterer Konsonant folgt. [[rdrreg 34, 48]]
+Auch bei *ss* und *ß* hilft das Verlängern: *Fluss – Flüsse* (kurzer Vokal → ss), *Fuß – Füße* (langer Vokal → ß). Nach langem Vokal oder Diphthong wird ß geschrieben, wenn im Wortstamm kein weiterer Konsonant folgt. Kein ß steht dagegen in Wörtern mit Auslautverhärtung wie *Haus, Maus* und *Preis* (*Häuser, Mäuse, Preise*) und als Ausnahme in *aus*. [[rdrreg 48]]
 
 Bei einsilbigen Wörtern entscheidet die zweisilbige Form: *Gras* hat s wegen *Gräser*, *Kloß* hat ß wegen *Klöße*. Am Wort allein hört man den Unterschied nicht. [[betzdroll20 71]]
 
@@ -136,7 +136,7 @@ In der Schweiz und in Liechtenstein kann man immer *ss* schreiben (*Straße – 
 - das Silbengelenk: ein Konsonant, der zu zwei Silben gehört und doppelt geschrieben wird (wis-sen) [[betzdroll20 69]]
 - das morphematische Prinzip: Morpheme werden stets gleich geschrieben, damit die Bedeutung schnell erfasst wird; deshalb schreibt man Los mit s [[hgr 10]]
 - das Morphem: kleinste bedeutungstragende Einheit der Sprache [[hgr 10]]
-- verlängern: auch bei ss und ß hilfreich (Fluss – Flüsse, Fuß – Füße) [[rdrreg 34, 48]]
+- verlängern: auch bei ss und ß hilfreich (Fluss – Flüsse, Fuß – Füße) [[rdrreg 48]] [[betzdroll20 71]]
 ### das oder dass?
 - der Artikel: das ist der bestimmte Artikel (das Hemd) [[gsg 20]]
 - das Demonstrativpronomen: hinweisendes Fürwort; zeigt auf etwas oder weist auf etwas Gesagtes hin [[gsg 58, 61]]

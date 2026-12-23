@@ -27,14 +27,14 @@ Ein großer Müllbeutel wiegt fast nichts, hält Sachen bei Regen trocken und ei
 ### Verhaltensregeln am Wasser
 - **Abstand halten:** An kleineren Gewässern lassen sich Tiere und Pflanzen meist besonders gut beobachten – aber die Tiere haben dort oft nur wenig Rückzugsmöglichkeiten. Deshalb immer genug Abstand lassen. [[tpw 46]]
 - **In Schutzgebieten** dürfen die markierten Wege in der Regel nicht verlassen werden. Pflanzen pflücken und Tiere stören ist verboten. [[tpw 46]]
-- **Artenschutz gilt überall:** Auch außerhalb von Schutzgebieten ist es verboten, wild lebende Tiere der **besonders geschützten** Arten zu fangen, zu verletzen oder zu töten und ihre Entwicklungsformen (etwa Laich und Larven) aus der Natur zu entnehmen. Pflanzen dieser Arten dürfen nicht entnommen, beschädigt oder zerstört werden. [[bnatsg44 1]] **Streng geschützt** ist nur ein Teil dieser Arten. [[bartgw 1]]
+- **Artenschutz gilt überall:** Auch außerhalb von Schutzgebieten ist es verboten, wild lebende Tiere der **besonders geschützten** Arten zu fangen, zu verletzen oder zu töten und ihre Entwicklungsformen (etwa Laich und Larven) aus der Natur zu entnehmen. Pflanzen dieser Arten dürfen nicht entnommen, beschädigt oder zerstört werden. [[bnatsg44 1]] **Streng geschützt** ist nur ein Teil dieser Arten. [[bartgw 1]] Streng geschützte Tiere und europäische Vogelarten dürfen außerdem in empfindlichen Zeiten wie Fortpflanzung, Aufzucht, Mauser, Überwinterung und Wanderung nicht erheblich gestört werden. [[bnatsg44 1]]
 - **Gute Stellen** sind flache Ufer, an denen man sich auch mit Kindern gefahrlos aufhalten kann. [[tpw 46]]
 - **Erst ruhig werden:** Nicht gleich ins Wasser stürmen, sondern einige Minuten still am Ufer sitzen und die Umgebung beobachten – dann kommen die ersten Entdeckungen. [[tpw 46]]
 - **Ins Wasser** gehen am besten mit Stiefeln oder wasserfesten Sandalen. In Fließgewässern und am Meer nur an seichten Stellen ohne starke Strömung. Selbst kleine Bäche können nach heftigem Regen sehr schnell ansteigen und reißend werden. [[tpw 46]]
 - **Strömung nie unterschätzen** (Schwimmen, Schnorcheln, Tauchen); gebadet wird nur an dafür ausgewiesenen Plätzen. [[tpw 47]]
 - **An der Nordsee** auf die Gezeiten achten; im Watt nur mit zertifizierten Führern wandern (mehr unten). [[tpw 47]]
 - **Kinder nie unbeaufsichtigt** an Gewässern spielen lassen: Sie können die Gefahren oft noch nicht richtig einschätzen. [[tpw 47]]
-- **Wasservögel niemals an ihren Nestern stören** – sonst kann die Brut misslingen. [[tpw 46–48]] [[tpw 48]]
+- **Wasservögel niemals an ihren Nestern stören** – sonst kann die Brut misslingen. [[tpw 48]]
 
 Gegen Mückenstiche helfen lange Kleidung und für Kinder geeignete Schutzmittel. [[gwf 77]]
 
@@ -54,7 +54,7 @@ Wassertiere sind meist weich und verletzlich und verdienen Respekt. So geht es: 
 4. Die Schale in den Schatten stellen, damit sich das Wasser nicht zu sehr erwärmt; Gefäße nie in die pralle Sonne. [[tpw 48]]
 5. Die Tiere nur **kurze Zeit** beobachten, auf genug Wasser achten und sie am **Fangort** wieder freilassen. [[tpw 48]]
 
-Alle heimischen Amphibien (Frösche, Kröten, Salamander, Lurche) und alle Libellenarten stehen unter Naturschutz: aus sicherer Entfernung mit dem Fernglas beobachten. [[tpw 48]]
+Alle heimischen Amphibien (Frösche, Kröten, Salamander, Lurche) und alle Libellenarten stehen unter Naturschutz: aus sicherer Entfernung mit dem Fernglas beobachten. [[tpw 48]] Beim Fangen von Wassertieren gehören deshalb Libellenlarven, Kaulquappen und Molche nicht in den Kescher: Auch die Entwicklungsformen besonders geschützter Arten dürfen nicht aus der Natur entnommen werden. [[bnatsg44 1]] [[tpw 48]]
 
 ### Tümpeln: Kleintiere im Bach, Tümpel, Teich und Weiher
 - **Im Bach:** Wer Steine umdreht, merkt: Im Wasser wimmelt es von Leben. **Insektenlarven** (Köcherfliegen-, Eintagsfliegen-, Steinfliegenlarven), **Flohkrebse, Schnecken und Egel** werden ständig von der Strömung bedroht und leben deshalb meist auf der Unterseite von Steinen, zwischen Pflanzenpolstern oder in den Lücken zwischen den Geröllen. [[tpw 49]]

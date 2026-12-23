@@ -52,16 +52,16 @@ Alle drei sind Nagetiere (der Bisam ist eine Wühlmaus), haben Schwimmhäute an 
 | Nahrung | Pflanzen | Wasser- und Sumpfpflanzen, im Winter auch Muscheln und Schnecken | nur Pflanzen, am liebsten im Wasser |
 | Besonderes | „Flussbaumeister“, Dämme, fällt Bäume | keine Ratte; Name nach dem Moschusgeruch; kein Winterschlaf | lange Grannenhaare im Fell, orangerote Nagezähne, gespaltene Oberlippe; gibt es auch als Albinos |
 
-Bisam und Nutria sind **vom Menschen eingeführte Tierarten**: Sie stammen nicht aus Europa und leben erst seit einiger Zeit bei uns. [[tpw 56–57]] Solche Arten heißen **Neozoen**; breiten sie sich stark aus und schaden sie der heimischen Natur, gelten sie als **invasiv**. Bisam (seit 2017) und Nutria (seit 2016) stehen auf der Liste invasiver Arten der EU. [[nabuunio 1]] Der Bisam breitete sich nach der Aussetzung bei Prag und durch Tiere, die aus Pelzfarmen entkamen, in Europa aus. Er kann durch Fraß das Röhricht und Wasserpflanzen schädigen und im Winter bedrohte Muschelbestände wie die der Flussperlmuschel gefährden. Zum Schutz von Ufern und Hochwasserschutzanlagen wird er seit dem Ersten Weltkrieg bekämpft. [[bfnbisam 2–3]]
+Bisam und Nutria sind **vom Menschen eingeführte Tierarten**: Sie stammen nicht aus Europa und leben erst seit einiger Zeit bei uns. [[tpw 56–57]] Solche Arten heißen **Neozoen**; breiten sie sich stark aus und schaden sie der heimischen Natur, gelten sie als **invasiv**. Bisam (seit 2017) und Nutria (seit 2016) stehen auf der Liste invasiver Arten der EU. [[nabuunio 1]] Der Bisam breitete sich nach der Aussetzung bei Prag und durch Tiere, die aus Pelzfarmen entkamen, in Europa aus. Er kann durch Fraß das Röhricht und Wasserpflanzen schädigen und im Winter bedrohte Muschelbestände wie die der Flussperlmuschel gefährden. Seine umfangreichen Erdbauten können Ufer und Deiche unterspülen und zum Einsturz bringen; auch deshalb wird er seit dem Ersten Weltkrieg bekämpft. [[bfnbisam 2–3]]
 
 > Merke: Nur Kopf sichtbar = Biber. Kopf, Rücken und Schwanz = Nutria. Ganzer Rücken = Bisam.
 
 ### Fischotter
-Der Fischotter ist ein 60–95 cm langes, kurzbeiniges **Marder**-Tier mit dichtem dunkelbraunem Fell, bis zu 55 cm langem, spitz zulaufendem Schwanz und Schwimmhäuten zwischen den Zehen. Er lebt in fischreichen, sauberen und strukturreichen Still- und Fließgewässern.
+Der Fischotter ist ein 60–95 cm langes, kurzbeiniges **Marder**-Tier mit dichtem dunkelbraunem Fell, bis zu 55 cm langem, spitz zulaufendem Schwanz und Schwimmhäuten zwischen den Zehen. Er lebt in fischreichen, sauberen und strukturreichen Still- und Fließgewässern. [[tpw 60–61]]
 - Er ist ein geschickter Fischjäger, jagt **auf Sicht** und frisst außerdem Krebse, Muscheln, Nagetiere, Amphibien, Insekten und Wasservögel.
 - Bei Tauchgängen bleibt er bis zu 8 Minuten unter Wasser.
 - Wohnhöhlen gräbt er in die Uferböschung. Er lebt einzeln, paarweise oder im Familienverband (dämmerungs- und nachtaktiv).
-- Die Reviere der Männchen können sich über 20 km Ufer erstrecken. Größere Fische frisst er an Land.
+- Die Reviere der Männchen können sich über 20 km Ufer erstrecken. Größere Fische frisst er an Land. [[tpw 60–61]]
 - **Gefährdung:** Die aktuelle Rote Liste Deutschlands stuft ihn als **gefährdet** ein (Stand 2020). Er verschwand in weiten Teilen Deutschlands durch Bejagung, Gewässerverschmutzung und die Zerschneidung der Landschaft. Seit die Jagd eingestellt ist und die Gewässer sauberer sind, erholen sich die Bestände langsam. Heute bedrohen ihn vor allem zerschnittene Lebensräume, der Straßen- und Bahnverkehr und das Ertrinken in Fischreusen; er braucht reich gegliederte, störungsarme Ufer und große Reviere. [[bfnlutra 1]]
 
 ### Wasserspitzmaus

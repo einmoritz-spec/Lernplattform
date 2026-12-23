@@ -37,7 +37,7 @@ Im handlungs- und produktionsorientierten Literaturunterricht lesen und analysie
 - **Menzel:** operative Verfahren – Lücken ergänzen, veränderte Texte wiederherstellen; gern als „Werkstatt“.
 - **Spinner:** die Rolle der Vorstellungskraft und das Verstehen des Fremden.
 - **Fingerhut:** Produktion mit Analyse verbinden, damit Texte nicht vereinnahmt werden und ihre Fremdheit bewusst wird.
-- Auch die **szenische Interpretation** gehört zu diesem Ansatz. → [Szenisches Spiel](#/thema/deutsch/szenisches-spiel)
+- Auch die **szenische Interpretation** gehört zu diesem Ansatz.
 
 ### Was kritisch gesehen wird [[spin06hpo 255–257]]
 - **Beliebigkeit:** In der Praxis werden die Verfahren teils ohne Blick auf Text und Ziel eingesetzt.
@@ -71,7 +71,8 @@ Literatur weckt innere Bilder und Klänge – „Kino im Kopf“. Bildnerische u
 Die **szenische Interpretation** erschließt Texte durch Darstellen. Geprägt hat sie vor allem Ingo Scheller, der Anregungen aus dem Psychodrama von Moreno, dem Theater der Unterdrückten von Boal, der Einfühlungstechnik Stanislawskis und dem epischen Theater Brechts verarbeitet hat. [[spin10 231]]
 - Ein **Standbild** stellt eine Textstelle unbewegt und stumm nach, als hätte ein Fotograf in diesem Augenblick ein Bild gemacht. [[spin10 231–232]]
 - Eine **Statue** ist dem Standbild verwandt, aber stärker symbolisch: Sie löst sich von der einzelnen Textstelle und zielt auf eine Gesamtaussage, etwa auf die Beziehungen der Figuren. [[spin10 232]]
-- **Schatten- und Puppenspiel** entlasten davon, den eigenen Körper zur Schau stellen zu müssen. [[spin10 231]]
+
+Von ihr zu unterscheiden ist das darstellende Spiel, das auf eine Aufführung zielt; dazu gehören zum Beispiel Schatten- und Puppenspiel. [[spin10 230–231]] → [Szenisches Spiel](#/thema/deutsch/szenisches-spiel)
 
 ### Verfahren im Überblick
 | Zugang | Beispiele |
@@ -110,7 +111,7 @@ Die **szenische Interpretation** erschließt Texte durch Darstellen. Geprägt ha
 - der handelnde Umgang mit Texten: für alle Formen geläufiger Ausdruck [[spin06hpo 247]]
 - die Rezeptionsästhetik: Wer liest, schafft den Sinn mit – der Text ist wie eine Partitur, die erst in der Vorstellung erklingt [[spin06hpo 250]]
 - die Reformpädagogik: betonte das Schöpferische im Kind und kritisierte das Frage-Antwort-Spiel der Lehrerfrage [[spin06hpo 249]]
-- die szenische Interpretation: gehört zu diesem Ansatz [[spin06hpo 254–255]]
+- die szenische Interpretation: erschließt Texte durch Darstellen [[spin10 231]]
 - das Standbild: unbewegte, stumme Darstellung einer Textstelle mit dem eigenen Körper [[spin10 231–232]]
 - die Gemachtheit von Texten: Wer weggelassene Wörter einsetzt oder aus einer anderen Perspektive umschreibt, kommt ihr auf die Spur [[spin06hpo 252–253]]
 ### Operative Verfahren
