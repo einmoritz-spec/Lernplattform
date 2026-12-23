@@ -37,7 +37,7 @@ Ein Feuer erkennt man an drei Erscheinungsformen:
 Die Menschen haben diese Erscheinungsformen genutzt (Licht, Wärme, Kochen, Schutz vor Tieren), das Feuer bringt aber auch Gefahren: **Feuer als Freund und Feind**.
 
 ### Mensch und Feuer
-Die kontrollierte Nutzung des Feuers war entscheidend für die Entwicklung des Menschen. Der bislang älteste direkte Nachweis ist nach einem Bericht von 2012 eine etwa eine Million Jahre alte Feuerstelle in der Wonderwerk-Höhle in Südafrika. Ob die Urmenschen das Feuer dort selbst entzünden konnten, ist nicht belegt; bei solchen Funden muss auch ein natürlicher Waldbrand als Quelle bedacht werden. [[beck12 1]]
+Die kontrollierte Nutzung des Feuers war entscheidend für die Entwicklung des Menschen. Der bislang älteste direkte Nachweis ist nach einem Bericht von 2012 eine etwa eine Million Jahre alte Feuerstelle in der Wonderwerk-Höhle in Südafrika. Weil die Stelle tief in der Höhle liegt, schließen die Forscher eine natürliche Brandursache aus. Hinweise darauf, dass die Urmenschen das Feuer selbst entzündet hatten, fanden sie aber nicht. [[beck12 1]]
 
 ### Was brennt?
 Wie leicht etwas brennt, hängt vom Stoff und von seiner Form ab: Ein **dicker Holzklotz** lässt sich mit einem Streichholz nicht anzünden, **Holzspäne** oder ein dünner Holzstab schon, ein **Kieselstein** gar nicht. Der dicke Holzklotz brennt erst, wenn genügend Wärme zur Verfügung gestellt wird (Lehrerversuch mit dem Bunsenbrenner). [[lfr 41–42]]
@@ -54,16 +54,18 @@ Nimmt man eine der drei Grundvoraussetzungen einer Verbrennung weg, geht das Feu
 
 Mit dem Verbrennungsdreieck aus dem Materialkoffer lässt sich das zeigen: Nimmt man einen Schenkel weg, bricht das Dreieck laut krachend in sich zusammen – das Feuer ist gelöscht. [[lfr 44]]
 
+**Löschpulver** wirkt, indem die Pulverwolke chemisch in den Verbrennungsvorgang eingreift. ABC-Pulver eignet sich für Flammen- und Glutbrände, BC-Pulver nur für Flammenbrände. [[dguv205 43]] Das Kohlendioxid aus dem Feuerlöscher erstickt, weil es den Luftsauerstoff über dem Brandgut verdrängt; in kleinen, engen Räumen kann sein Einsatz für Menschen lebensgefährlich sein. [[dguv205 43]]
+
 **Kohlenstoffdioxid** löscht eine Kerzenflamme, weil es die Luft verdrängt; es entsteht z. B., wenn Natron mit Essig oder eine Brausetablette mit Wasser reagiert, und ist auch in der Kohlensäure des Mineralwassers enthalten (dort ist die Wirkung am schwächsten). [[lfr 53–55]]
 
 Die Feuerwehr wählt das Löschmittel danach, was brennt: **Wasser** (z. B. brennendes Holz), **Schaum oder Pulver** (z. B. brennendes Benzin), bei Elektroanlagen meist **Löschgas (Kohlendioxid)**, um weitere Kurzschlüsse oder ein zu starkes Verschmutzen der Anlagen zu vermeiden. [[lfr 163]]
 
-Nach **Brandklassen** wird eingeteilt, was brennt. Danach richtet sich das Löschmittel, denn ein Löschmittel für alle Brände gibt es nicht. [[dguv205 41]] Die Klassen nach der Norm DIN EN 2: [[dguv205 14]]
+Nach **Brandklassen** wird eingeteilt, was brennt. Danach richtet sich das Löschmittel, denn ein Löschmittel für alle Brände gibt es nicht. [[dguv205 42]] Die Klassen nach der Norm DIN EN 2: [[dguv205 14]]
 
 | Klasse | brennender Stoff | Beispiele |
 |---|---|---|
 | A | feste Stoffe, meist organisch, die unter Glutbildung brennen | Holz, Papier, Stroh, Textilien |
-| B | flüssige oder flüssig werdende Stoffe | Benzin, Öle, Lacke, viele Kunststoffe |
+| B | flüssige oder flüssig werdende Stoffe | Benzin, Öle, Lacke, Harze, Wachse |
 | C | Gase | Methan, Propan, Wasserstoff, Erdgas |
 | D | Metalle | Aluminium, Magnesium, Lithium |
 | F | Speiseöle und -fette in Frittier- und Fettbackgeräten | Frittierfett |

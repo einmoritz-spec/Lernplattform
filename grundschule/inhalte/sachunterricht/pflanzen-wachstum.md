@@ -5,7 +5,7 @@ klassen: 1, 2
 kurz: Wurzel, Stängel, Blatt, Blüte – und was Pflanzen zum Wachsen brauchen.
 lehrplan: lsa-s12-tiere, he-s-natur, th26-s-2, th15-s-5, th15-s-6, he-s-dokumentieren, he-s-erkunden, pr-nawi-tb4, pr-nawi-tb5, pr-nawi-dah2, pr-ls-nawi12
 bild: sachunterricht/keimling.svg
-buch: lkb 21, 32–36, 62, 133 | splgo 1 | skblu 1 | schrenk18 95–97 | spwur 1 | spwtr 1 | wb 12, 24, 24–25 | spkeim 1 | spwz 1
+buch: lkb 21, 32–36, 62, 133 | splgo 1 | skblu 1 | schrenk18 95–97 | spwur 1 | spwtr 1 | wb 12, 24, 24–25 | spkeim 1 | spwz 1 | ubastom 14
 schlagworte: Pflanze, Fotosynthese, Photosynthese, Wurzel, Stängel, Blatt, Blüte, Samen, keimen, Keimversuch, Kresse, Bohne, Wasser, Licht, Wärme, Wachstumsprotokoll
 ---
 ## Sachinfo
@@ -14,12 +14,12 @@ Alle Sprosspflanzen haben drei **Grundorgane**: Wurzel, Sprossachse (Stängel) u
 - **Wurzel:** verankert die Pflanze im Boden und nimmt Wasser und Nährstoffe auf. Sie trägt **Wurzelhaare**, schlauchförmig ausgewachsene Zellen ihrer äußeren Zellschicht; die Wurzelspitze ist durch eine **Wurzelhaube** geschützt. [[spwur 1]]
 - **Stängel:** enthält die Leitungsbahnen, in denen das Wasser von der Wurzel nach oben gelangt. [[spwtr 1]]
 - **Blätter:** In ihnen findet die [Fotosynthese](#/thema/sachunterricht/fotosynthese) statt, bei der Kohlenhydrate entstehen. [[wb 12]]
-- **Blüte:** dient der Fortpflanzung; aus ihr gehen nach Bestäubung und Befruchtung Samen und Frucht hervor. [[lkb 50–51]]
+- **Blüte:** Aus ihr gehen nach Bestäubung und Befruchtung Samen und Frucht hervor. [[lkb 50–51]]
 
 Kinder zeichnen und beschriften Pflanzen und erkennen, wie die Teile zusammenarbeiten.
 
 ### Wassertransport und Stoffleitung
-Wasser bewegt sich aus dem Boden durch die Pflanze bis in die Atmosphäre. Angetrieben wird dieser Strom vor allem durch die **Transpiration**, die Verdunstung an den Blättern: Sie übt eine Saugwirkung aus. Fällt sie weg, sorgt der **Wurzeldruck** für den Transport. Die längste Strecke legt das Wasser im **Xylem** (Holzteil der Leitbündel) zurück. Dass die Wassersäule dabei nicht abreißt, liegt wesentlich am Zusammenhalt der Wassermoleküle (**Kohäsion**). [[spwtr 1]] Mit dem Wasserstrom gelangen die von den Wurzeln aufgenommenen Nährstoffe bis in die Krone eines Baumes. [[wb 12]] Die in den Blättern erzeugten Zuckerverbindungen werden über die Leitungsbahnen dorthin transportiert, wo die Pflanze sie zum Wachsen braucht. [[wb 24]] Auf der Blattunterseite liegen beim Eichenblatt wie bei anderen Baumblättern tausende kleiner **Spaltöffnungen**, die sich öffnen und schließen können. [[wb 24–25]]
+Wasser bewegt sich aus dem Boden durch die Pflanze bis in die Atmosphäre. Angetrieben wird dieser Strom vor allem durch die **Transpiration**, die Verdunstung an den Blättern: Sie übt eine Saugwirkung aus. Fällt sie weg, sorgt der **Wurzeldruck** für den Transport. Die längste Strecke legt das Wasser im **Xylem** (Holzteil der Leitbündel) zurück. Dass die Wassersäule dabei nicht abreißt, liegt wesentlich am Zusammenhalt der Wassermoleküle (**Kohäsion**). [[spwtr 1]] Mit dem Wasserstrom gelangen die von den Wurzeln aufgenommenen Nährstoffe bis in die Krone eines Baumes. [[wb 12]] Die in den Blättern erzeugten Zuckerverbindungen werden über die Leitungsbahnen dorthin transportiert, wo die Pflanze sie zum Wachsen braucht. [[wb 24]] Auf der Unterseite der Blätter von Bäumen wie der Eiche liegen tausende kleiner **Spaltöffnungen**, die sich öffnen und schließen können. [[wb 24–25]] Über ihre Öffnungsweite regelt die Pflanze die Verdunstung und zugleich die Aufnahme von Kohlenstoffdioxid aus der Luft. Verengt sie die Öffnungen bei Trockenheit, spart sie Wasser, nimmt aber auch weniger Kohlenstoffdioxid für die Fotosynthese auf. [[ubastom 14]]
 
 ### Was Pflanzen zum Wachsen brauchen
 Pflanzen bauen mit Hilfe der Sonnenenergie aus **Wasser und Kohlenstoffdioxid** Biomasse auf ([Fotosynthese](#/thema/sachunterricht/fotosynthese)). [[lkb 133]] Aus dem Boden kommen außerdem die **Mineralstoffe**, die die Pflanze zum Wachsen braucht und in wassergelöster Form aufnimmt. Gärtner nennen sie Pflanzennährstoffe; es sind nicht dieselben Stoffe wie in der menschlichen Ernährung, denn Kohlenhydrate, Eiweiße und Fette stellt die Pflanze mit Hilfe der Fotosynthese selbst her. Die wichtigsten sind Verbindungen von **Stickstoff, Phosphor und Kalium** (NPK). [[lkb 61]] Stickstoff dient zur Bildung von Aminosäuren, Phosphor ist ein Baustein der Erbsubstanz, Kalium wirkt bei Transportvorgängen mit, Magnesium wird für die Fotosynthese gebraucht und Calcium für die Zellwände. [[lkb 62]]
@@ -29,7 +29,7 @@ Viele der im Schulgarten angezogenen Sommerblumen und Gemüsearten sind **einjä
 
 Ein Same besteht aus dem **Embryo**, einem Nährstoffvorrat und der **Samenschale**. [[lkb 51]] Der trockene Samen enthält den pflanzlichen Embryo im Zustand ruhenden Lebens. Damit die **Keimung** in Gang kommt, müssen günstige Bedingungen geschaffen werden. Dies sind für die meisten Pflanzen **Wasser, eine bestimmte Temperatur und Luftsauerstoff**. Angaben zur Temperatur (**Wärme- oder Kältekeimer**) sowie zur Bedeckung der Samen mit Erde (**Licht- oder Dunkelkeimer**) finden sich auf den Samentüten. [[lkb 32]]
 
-Die Keimung beginnt damit, dass der Samen Wasser aufnimmt und **quillt**; der dabei entstehende Druck sprengt die Samenschale. Die Reservestoffe werden mobilisiert, und vom Embryo streckt sich zuerst die **Keimwurzel**, die der Schwerkraft folgend in den Boden wächst. Bei der **oberirdischen (epigäischen) Keimung** hebt der gestreckte unterste Sprossabschnitt die Keimblätter aus der Erde, bei der **unterirdischen (hypogäischen) Keimung** bleiben sie mit der Samenschale im Boden. Manche Samen brauchen zum Quellen noch eine weitere Bedingung, etwa Licht oder eine Kälteperiode. [[spkeim 1]]
+Die Keimung beginnt damit, dass der Samen Wasser aufnimmt und **quillt**; der dabei entstehende Druck sprengt die Samenschale. Die Reservestoffe werden mobilisiert, und vom Embryo streckt sich zuerst die **Keimwurzel**, die der Schwerkraft folgend in den Boden wächst. Bei der **oberirdischen (epigäischen) Keimung** hebt der gestreckte unterste Sprossabschnitt die Keimblätter aus der Erde, bei der **unterirdischen (hypogäischen) Keimung** bleiben sie mit der Samenschale im Boden. Manche Samen brauchen zum Keimen zusätzlich eine weitere Bedingung, etwa Licht oder Kälte. [[spkeim 1]]
 
 Der **Nährstoffvorrat im Samen** ermöglicht nach der Keimung die Ausbildung der Grundorgane (**zuerst Wurzel, dann Sprossachse und schließlich Blätter**), bevor die Pflanze beginnt, sich durch Fotosynthese selbst zu ernähren. Die Aussaaterde dient den Keimpflanzen zur Verankerung und Wasserversorgung. Weist sie nur wenige Mineralstoffe auf, bildet die Pflanze auf der „Suche“ danach vermehrt Wurzeln; ist sie gut gedüngt, bildet sie weniger Wurzeln, was zu geringerer Standfestigkeit führen kann. [[lkb 33]]
 
@@ -110,7 +110,7 @@ Um die Vorteile des Pikierens für das Pflanzenwachstum zu verdeutlichen, könne
 - die Frucht: entsteht nach der Bestäubung und enthält Samen, die verbreitet werden [[splgo 1]]
 - die Bestäubung: Pollen wird durch Tiere oder den Wind auf die Narbe einer Blüte getragen [[lkb 50]]
 ### Was Pflanzen brauchen
-- die Spaltöffnung: kleine Öffnung an der Blattunterseite, die sich öffnen und schließen kann [[wb 24–25]]
+- die Spaltöffnung: kleine Öffnung an der Blattunterseite, die sich öffnen und schließen kann [[wb 24–25]]; durch sie verdunstet Wasser und gelangt Kohlenstoffdioxid ins Blatt [[ubastom 14]]
 - die Fotosynthese: Pflanzen bauen mit Hilfe der Sonnenenergie aus Wasser und Kohlenstoffdioxid Biomasse auf [[lkb 133]]
 - die Biomasse: wird von der Pflanze aus Wasser und Kohlenstoffdioxid aufgebaut [[lkb 133]]
 - der Mineralstoff: kommt aus dem Boden und wird von der Pflanze zum Wachsen gebraucht [[lkb 62]]

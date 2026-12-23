@@ -5,7 +5,7 @@ klassen: 1, 2
 kurz: Winterschlaf, Winterruhe, Winterstarre und Winteraktivität – wie Tiere den Winter überstehen.
 lehrplan: lsa-s12-tiere, he-s-natur, th26-s-2, th15-s-4, pr-nawi-tb4, pr-nawi-tb5, pr-geo-tb1
 bild: sachunterricht/igel.svg
-buch: hdw 2–21 | wrb 210–211, 217–220, 243, 260, 264–267, 276–279, 283, 286, 289 | gaf 51, 69–70 | dwsmaul 1 | nabuwi 1 | nabueh 1 | nabuigel 1 | nabuente 1 | skwisch 1 | dtblig 306, 307, 308 | spwist 1 | lfuadv 1 | tpw 14
+buch: hdw 2–21 | wrb 210–211, 217–220, 243, 260, 264–267, 276–279, 283, 286, 289 | gaf 51, 69–70 | dwsmaul 1 | nabuwi 1 | nabueh 1 | nabuigel 1 | nabuente 1 | skwisch 1 | dtblig 306, 307, 308 | spwist 1 | lfuadv 1 | tpw 14 | bfncast 1 | nabubib 1 | nabuwint 1
 schlagworte: Winterschlaf, Winterruhe, Winterstarre, winteraktiv, Igel, Siebenschläfer, Haselmaus, Fledermaus, Eichhörnchen, Kobel, Dachs, Fuchs, Feldhase, Weinbergschnecke, Frosch, Eidechse, Zugvögel, Fell, Vorrat
 ---
 ## Sachinfo
@@ -21,10 +21,14 @@ An unbefiederten Körperteilen sparen Wasservögel Wärme durch einen **Gegenstr
 ### Fünf Überwinterungsstrategien [[hdw 11–12]]
 In der kalten Jahreszeit verändern viele Tiere nicht nur ihr Aussehen, sondern auch ihr **Verhalten**. Es gibt fünf verschiedene Überwinterungsstrategien: [[hdw 5]]
 1. **Winterschlaf:** Der Igel frisst im Herbst besonders viel und bekommt eine Fettschicht, die gut isoliert. Bevor der Winter richtig beginnt, schlüpft er unter einen dicken Laubhaufen und schläft dort, bis es wieder wärmer wird. – *Igel, Fledermaus, Siebenschläfer, Murmeltier, Haselmaus* [[hdw 6]]
-2. **Winterruhe:** Eichhörnchen sammeln im Herbst Nüsse und Tannenzapfen und legen versteckte Vorräte an. Sie richten sich ein gut gepolstertes Nest im Baum ein und decken sich mit ihrem buschigen Schwanz zu. Anders als Winterschläfer wachen sie ab und zu auf, um von ihren Vorräten zu fressen oder neue Nahrung zu suchen. – *Eichhörnchen, Dachs, Waschbär, Biber* [[hdw 7]]
+2. **Winterruhe:** Eichhörnchen sammeln im Herbst Nüsse und Tannenzapfen und legen versteckte Vorräte an. Sie richten sich ein gut gepolstertes Nest im Baum ein und decken sich mit ihrem buschigen Schwanz zu. Anders als Winterschläfer wachen sie ab und zu auf, um von ihren Vorräten zu fressen oder neue Nahrung zu suchen. – *Eichhörnchen, Dachs, Waschbär* [[hdw 7]]
 3. **Aktiv im Winter:** Wildschweine bleiben den ganzen Winter wach und bekommen ein besonders dichtes Winterfell. Auch sie sparen Energie und bewegen sich weniger: Das Herz schlägt langsamer, und sie fressen nur noch etwa die Hälfte. – *Wildschwein, Hirsch, Reh, Fuchs, Maus, Hase, Standvögel (z. B. Amseln, Meisen, Spatzen)* [[hdw 8]]
 4. **Winterstarre:** Die Körpertemperatur **wechselwarmer** Tiere passt sich an die Außentemperatur an. Wird es kalt, fallen sie in eine Winterstarre, die man leicht mit einem toten Tier verwechseln könnte. Atmung, Herzschlag, Stoffwechsel und Energieverbrauch sind ganz stark heruntergefahren. Sie verbringen den Winter regungslos im Schutz vor Frost in Baumstämmen, Erdlöchern, Spalten oder wie der Frosch im Schlamm. Manche haben eine Art Frostschutzmittel im Blut. – *Frösche, Kröten, Eidechsen, Insekten* [[hdw 9]]
 5. **Zugvögel:** Wenn zum Winter hin die Nahrung knapp wird, starten sie in den Süden und überwintern in wärmeren Gebieten wie Südeuropa oder Afrika. Manche Arten starten schon im August, andere erst im Oktober oder noch später; zwischen März und Mai kommen sie zurück in ihre Brutgebiete. – *Storch, Schwalbe, Kuckuck, Star, Kranich, Nachtigall, Feldlerche* [[hdw 10]]
+
+Der **Biber** wird gelegentlich zur Winterruhe gezählt, er ist aber auch im Winter aktiv. Er frisst sich Winterspeck an und legt in der Nähe seines Baus Äste als Vorrat unter Wasser ab [[bfncast 1]], in der kargen Jahreszeit lebt er von Rinde, Knospen und Zweigen der Laubbäume, und seine Paarungszeit liegt im Winter, von Januar bis März. [[nabubib 1]]
+
+Die Grenze zwischen Bleiben und Wegziehen ist bei Vögeln nicht scharf: **Standvögel** wie der Haussperling bleiben das ganze Jahr, **Strichvögel** wie Meisen und Finken weichen ungünstigem Wetter nur kleinräumig aus, und bei **Teilziehern** wie Amsel und Rotkehlchen zieht nur ein Teil der Tiere fort. [[nabuwint 1]]
 
 Hinweis: Die Quelle zählt auch den **Maulwurf** zur Winterruhe und **Fische** zur Winterstarre; beide sind hier nicht aufgeführt. Der Maulwurf sammelt als Vorbereitung auf den Winter Nahrung in Vorratskammern – Regenwürmer, die er durch einen Biss lähmt – und gräbt seine Gänge bei Frost noch tiefer. [[dwsmaul 1]]
 

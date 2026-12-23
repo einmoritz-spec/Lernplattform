@@ -5,18 +5,18 @@ klassen: 1, 2
 kurz: Gräser, Wiesenblumen, Insekten und Kleintiere – die Wiese als Lebensgemeinschaft.
 lehrplan: lsa-s34-vielfalt, he-s-natur, th26-s-2, th15-s-6, pr-nawi-tb4, pr-nawi-tb5
 bild: sachunterricht/wiese.svg
-buch: bfp 15 | lkb 12, 78, 127, 133 | nlgazk 1 | kill09 98–102 | hewies 2–3 | lnvbr 10–11 | laf 30 | blaseio15 82 | spwie 1 | spsue 1 | spint 1 | ubagru 1 | spast 1
+buch: bfp 15 | lkb 12, 78, 127, 133 | nlgazk 1 | kill09 98–102 | hewies 2–3 | lnvbr 10–11 | laf 30 | blaseio15 82 | spwie 1 | spsue 1 | spint 1 | ubagru 1 | spast 1 | nabumahd 1
 schlagworte: Wiese, Gräser, Löwenzahn, Gänseblümchen, Klee, Margerite, Insekten, Heuschrecke, Schmetterling, Regenwurm, Mähen, Blühwiese, Becherlupe
 ---
 ## Sachinfo
 ### Was ist eine Wiese?
-Eine **Wiese** ist eine natürliche oder vom Menschen geschaffene Vegetationsform aus meist ausdauernden Gräsern und niedrigen krautigen Pflanzen. Vom Menschen bedingte Wiesen sind **Ersatzgesellschaften**: Sie sind an die Stelle der ursprünglichen Vegetation, vor allem des Waldes, getreten. Daneben gibt es natürliche **Urwiesen**, etwa oberhalb der Waldgrenze in den Alpen. Genutzte Wiesen werden ein- bis viermal im Jahr gemäht, um Heu als Viehfutter zu gewinnen, und mehr oder weniger stark gedüngt. [[spwie 1]] Wiesen gehören zum **Grünland**: Auf der Wiese werden Gräser, Kräuter und Hülsenfrüchte gemäht, auf der **Weide** grasen die Tiere selbst. [[laf 24]] Grünland macht mit 4,7 Millionen Hektar über ein Viertel der landwirtschaftlichen Nutzfläche Deutschlands aus. Es dient vor allem als Futterfläche, bietet vielen Arten Lebensraum, und seine Böden speichern Kohlenstoff. [[laf 25]]
+Eine **Wiese** ist eine natürliche oder vom Menschen geschaffene Vegetationsform aus meist ausdauernden Gräsern und niedrigen krautigen Pflanzen. Vom Menschen bedingte Wiesen sind **Ersatzgesellschaften**: Sie sind an die Stelle der ursprünglichen Vegetation, vor allem des Waldes, getreten. Daneben gibt es natürliche **Urwiesen**, etwa oberhalb der Waldgrenze in den Alpen. Genutzte Wiesen werden ein- bis viermal im Jahr gemäht, um Heu als Viehfutter zu gewinnen, und mehr oder weniger stark gedüngt. [[spwie 1]] Wiesen gehören zum **Grünland**: Auf der Wiese werden Gräser, Kräuter und Hülsenfrüchte gemäht, auf der **Weide** grasen die Tiere selbst. [[laf 24]] Grünland dient vor allem als Futterfläche für Rinder. [[laf 25]]
 
 ### Pflanzen der Wiese
 Typische Wiesenpflanzen sind Gräser wie Rotschwingel, Deutsches Weidelgras und Wiesenrispe, Hülsenfrüchte wie Rotklee und Luzerne sowie Kräuter wie der Löwenzahn. [[laf 24–25]] Gräser sind **Blütenpflanzen**. Die Süßgräser haben meist zwittrige Blüten, die der Wind bestäubt. Sie stehen in **Ährchen**, und ihr Halm ist rund, meist hohl und an den **Knoten** verdickt. [[spsue 1]] Bei Gräsern streckt sich der Halm auch an der Basis der Abschnitte zwischen den Knoten: Diese Wachstumszonen liegen zwischen bereits ausgewachsenen Bereichen (**interkalares Wachstum**). [[spint 1]]
 
 ### Lebensraum Wiese
-Artenreiche Wiesen entwickeln sich nur auf **nährstoffarmen Böden**; auf mineralstoffreichem Boden dominieren Löwenzahn und Gräser. [[lkb 78]] Ohne Eingriffe des Menschen stünde am Ende der natürlichen Entwicklung (Sukzession) in Mitteleuropa ein Wald. [[lkb 133]] Auf einer artenreichen Wiese wachsen Pflanzen wie Flockenblume, Schafgarbe oder Wilde Möhre; Insekten finden dort fast das ganze Jahr über Nahrung – vorausgesetzt, es wird selten und nicht alles auf einmal gemäht. [[bfp 15]]
+Artenreiche Wiesen entwickeln sich nur auf **nährstoffarmen Böden**; auf mineralstoffreichem Boden dominieren Löwenzahn und Gräser. [[lkb 78]] Ohne Eingriffe des Menschen stünde am Ende der natürlichen Entwicklung (Sukzession) in Mitteleuropa ein Wald. [[lkb 133]] Auf einer artenreichen Wiese wachsen Pflanzen wie Flockenblume, Schafgarbe oder Wilde Möhre; Insekten finden dort fast das ganze Jahr über Nahrung – vorausgesetzt, es wird selten und nicht alles auf einmal gemäht. [[bfp 15]] Beim abschnittsweisen Mähen (**Mosaikmahd**) können Wildbienen, Käfer und Schmetterlinge auf noch stehende Flächen ausweichen. Ungemähte **Altgrasstreifen** bieten Zuflucht, und eine Schnitthöhe von etwa zehn Zentimetern schont Insekten. [[nabumahd 1]]
 
 ### Stockwerke der Wiese
 Eine Wiese hat **Stockwerke** mit eigenen Bewohnern. Unten ist es relativ feucht und dunkel, oben bei gutem Wetter sonnig und warm: [[hewies 2–3]]
@@ -52,7 +52,7 @@ Biotope wie **Streuobstwiesen** und **artenreiche Heuwiesen** ermöglichen Schü
 Zu den Maßnahmen für mehr Vielfalt im Garten gehört die **Anlage einer ein- bis zweischürigen (ein- bis zweimal im Jahr gemähten) Blumenwiese**. Im Bereich „Kulturlandschaft“ des Schulgartens gehört das **Wiesenmähen** zu den Pflegemaßnahmen. [[lkb 127]]
 
 ### Blühender Rasen und artenreiche Wiese [[bfp 15]]
-Ein Rasen mit Krokussen, Gänseblümchen, Klee und Löwenzahn ernährt Bienen; noch besser ist eine artenreiche Wiese mit Flockenblume, Schafgarbe und Wilder Möhre – vorausgesetzt, sie wird selten und nicht auf einmal gemäht.
+Ein Rasen mit Krokussen, Gänseblümchen, Klee und Löwenzahn ernährt Bienen; noch besser ist eine artenreiche Wiese.
 
 ## Typische Fehler
 - Gräser werden nicht als Blütenpflanzen erkannt.

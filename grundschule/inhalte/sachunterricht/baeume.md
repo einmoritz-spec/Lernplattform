@@ -5,7 +5,7 @@ klassen: 1, 2, 3, 4
 kurz: Laub- und Nadelbäume erkennen, Blätter und Früchte sammeln, Bäume im Jahreslauf.
 lehrplan: lsa-s12-tiere, he-s-natur, th26-s-3, th15-s-5, pr-nawi-tb4, pr-nawi-tb5, pr-ls-nawi12
 bild: sachunterricht/baum.svg
-buch: wf 12–43, 31, 80–81, 8 | wb 7–9, 12–13, 17–27, 30–39, 46–51, 62–67, 74–81, 7–78 | wfe 8–44 | tiw 12–15 | mat wbp:1, wbp:2, wbp:3, wbp:4, wbp:5, wbp:6 | bwi22 6 | thbwipm 1 | schrenk18 89, 94, 96 | sdwkast 1 | spbaum 1 | spstr 1 | spkam 1 | spwtr 1 | nabuhf 1 | spnack 1
+buch: wf 12–43, 31, 80–81, 8 | wb 7–9, 12–13, 17–27, 30–39, 46–51, 62–67, 74–81, 7–78 | wfe 8–44 | tiw 12–15 | mat wbp:1, wbp:2, wbp:3, wbp:4, wbp:5, wbp:6 | bwi22 6 | thbwipm 1 | schrenk18 89, 94, 96 | sdwkast 1 | spbaum 1 | spstr 1 | spkam 1 | spwtr 1 | nabuhf 1 | spnack 1 | lkb 87
 schlagworte: Laubbaum, Nadelbaum, Strauch, Eiche, Buche, Ahorn, Linde, Kastanie, Fichte, Kiefer, Tanne, Lärche, Blätter, Früchte, Jahreslauf, Herbarium, Baumbestimmung
 ---
 ## Sachinfo
@@ -23,7 +23,7 @@ Ein **Baum** ist eine hohe Holzpflanze, die meist über 3 m hoch wird und in der
 - **Laubbäume** haben Blätter, die sie meist im Herbst abwerfen [[wb 12]]: Eiche, Buche, Ahorn, Linde, Birke, Rosskastanie.
 - **Nadelbäume** haben Nadeln und Zapfen [[wb 38]] und sind meist **immergrün**: Fichte, Kiefer, Tanne. Ausnahme: Als einziger heimischer Nadelbaum wirft die **Lärche** im Winter ihre Nadeln ab. [[wf 39]]
 
-Botanisch gehören die Nadelbäume zu den **Nacktsamern**: Ihre Samenanlagen liegen frei auf den Samen tragenden Blattorganen und sind nicht von ihnen eingeschlossen. [[spnack 1]]
+Botanisch gehören die Nadelbäume zu den **Nacktsamern**: Ihre Samenanlagen liegen frei auf den Samen tragenden Blattorganen und sind nicht von ihnen eingeschlossen. [[spnack 1]] Nicht alle tragen Zapfen wie Fichte oder Kiefer: Die Eibe umgibt ihren Samen mit einem roten **Samenmantel**. Sie ist zweihäusig und bis auf diesen Mantel in allen Teilen sehr giftig. [[lkb 87]]
 
 ### Bäume im Jahreslauf [[wb 12–13, 38, 51]]
 Frühling: Knospen und Blüten; Sommer: Laub und Früchte; Herbst: Laubfärbung und Laubfall; Winter: Knospen für das nächste Jahr sind schon da.
@@ -76,7 +76,7 @@ Das Begleitheft zur Posterserie „Unsere Waldbäume“ (Stand 2019) beschreibt 
 **Jahresringe als Kalender:** Weil jedes Jahr ein Ring dazukommt und breite und schmale Ringe sich mit dem Wetter abwechseln, lässt sich mit Ringfolgen alter Hölzer bestimmen, wann ein Holz gewachsen ist (**Dendrochronologie**).
 
 ### Wuchs und Leben
-Ein Baum wächst **jährlich** in Länge und Dicke. Im Frühjahr bildet er helles, großes **Frühholz**, zum Herbst hin dunkles, schmales **Spätholz**: Ein **Jahresring** zeigt ein Jahr. An den Jahresringen lässt sich ablesen, wie alt der Baum wurde und wie er gelebt hat: Breite Ringe bedeuten ein gutes Jahr, schmale Ringe magere Jahre mit Trockenheit oder Schädlingen [[wf 31]]. Bäume geben durch **Fotosynthese** **Sauerstoff** ab, binden **Kohlenstoffdioxid**, spenden Schatten und sind Lebensraum.
+Ein Baum wächst **jährlich** in Länge und Dicke. Im Frühjahr bildet er helles, großes **Frühholz**, zum Herbst hin dunkles, schmales **Spätholz**: Ein **Jahresring** zeigt ein Jahr. An den Jahresringen lässt sich ablesen, wie alt der Baum wurde und wie er gelebt hat: Breite Ringe bedeuten ein gutes Jahr, schmale Ringe magere Jahre mit Trockenheit oder Schädlingen [[wf 31]]. Bäume geben durch **Fotosynthese** **Sauerstoff** ab, binden **Kohlenstoffdioxid**, spenden Schatten und sind Lebensraum. [[wf 79, 82]]
 
 ### Wie alt werden Bäume? [[wb 80–81]]
 Sehr alte Bäume sind Ausnahmen: Der älteste Baum Deutschlands soll die Tanzlinde in Schenklengsfeld (Hessen) mit rund 1.120 Jahren sein. Im Wirtschaftswald werden die meisten Bäume geerntet, lange bevor sie an Altersschwäche sterben. Schon als Keimling ist die Konkurrenz groß: In einer Buchen-Naturverjüngung überleben im Durchschnitt nur drei von 10.000 Sämlingen die ersten 50 Jahre.
@@ -351,11 +351,11 @@ Eine Plastiktüte über einen belaubten Zweig stülpen und zubinden (am Baum ode
 - gefiedert: Blattform der Eberesche [[wb 17–18, 51]]
 - ganzrandig: Blattrand ohne Einschnitte, z. B. bei der Rotbuche [[wb 17–18, 51]]
 - die Rinde: äußere Schicht des Stammes; zur Bestimmung nutzt man sie: Birke weiß, Buche glatt und grau, Eiche rissig [[wb 17–18, 51]]
-- die Frucht: Merkmal zum Bestimmen: Eichel, Buchecker, Ahorn-„Nase“, Kastanie, Zapfen [[wb 17–18, 51]]
+- die Frucht: Merkmal zum Bestimmen: Eichel, Buchecker, Ahorn-„Nase“, Kastanie [[wb 17–18, 51]]
 - die Eichel: Frucht der Eiche [[wb 17–18, 51]]
 - die Buchecker: Frucht der Rotbuche, roh leicht giftig [[wb 17–18, 51]]
 - die Flügelfrucht: Frucht des Bergahorns, auch „Nase“ genannt [[wb 17–18, 51]]
-- der Zapfen: Frucht der Nadelbäume; bei der Fichte hängend, bei der Tanne aufrecht [[wf 28–29]]
+- der Zapfen: Samenstand vieler Nadelbäume; bei der Fichte hängend, bei der Tanne aufrecht [[wf 28–29]]
 ### Baum im Jahreslauf
 - die Knospe: wird schon im Spätsommer angelegt; im Frühjahr pumpt der Baum nur noch Wasser hinein [[wb 12–13, 38, 51]]
 - der Laubfall: Abwerfen der Blätter im Herbst; ein Trenngewebe am Blattstiel schließt vorher die Leitungsbahnen [[wb 12–13, 38, 51]]
@@ -363,7 +363,7 @@ Eine Plastiktüte über einen belaubten Zweig stülpen und zubinden (am Baum ode
 - das Blattgrün: Farbstoff der Blätter, der vor dem Laubfall abgebaut wird [[wb 12–13, 38, 51]]
 - die Nadel: schmales Blatt der Nadelbäume mit dickem Wachsüberzug, fester Haut und versenkten Spaltöffnungen [[wb 12–13, 38, 51]]
 - die Spaltöffnung: Öffnung in der Nadel, durch die kaum Wasser verloren geht [[wb 12–13, 38, 51]]
-- die Fotosynthese: Vorgang, bei dem Bäume Sauerstoff abgeben und Kohlenstoffdioxid binden [[wf 31]]
+- die Fotosynthese: Vorgang, bei dem Bäume Sauerstoff abgeben und Kohlenstoffdioxid binden [[wf 79]]
 - der Frühblüher: Pflanze, die das Licht im Buchenwald nutzt, bevor sich das Laubdach im Mai schließt [[wb 12–13, 38, 51]]
 ### Wuchs und Alter
 - der Jahresring: zeigt ein Jahr Wachstum; breite Ringe bedeuten ein gutes Jahr, schmale Ringe magere Jahre [[wf 31]]
