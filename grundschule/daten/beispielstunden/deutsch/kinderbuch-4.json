@@ -1,0 +1,473 @@
+{
+ "thema": "deutsch/kinderbuch",
+ "titel": "Für wen ist dieses Buch? Empfehlungszettel fürs Klassenregal",
+ "kurz": "Im Kugellager prüfen die Kinder, zu wem ihr Buch passt, schreiben Empfehlungszettel und leihen sich damit neue Bücher aus.",
+ "klasse": "2",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Ein bekanntes Buch so empfehlen, dass andere wissen, ob es zu ihnen passt",
+  "grobMeta": {
+   "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+   "th": [
+    "sach"
+   ],
+   "quelle": {
+    "id": "th26-d-praesentieren",
+    "t": "ein Kinder- oder Sachbuch auswählen und unter Verwendung geeigneter analoger oder digitaler Präsentationsformen adressatengerecht vorstellen"
+   }
+  },
+  "grobziel2": "Leseerfahrungen in kurzen Sätzen aufschreiben",
+  "grobMeta2": {
+   "kb": "Schreiben",
+   "th": [
+    "sach",
+    "selbst"
+   ],
+   "quelle": {
+    "id": "th26-d-mediennutzen",
+    "t": "eigene Lese- und Medienerfahrungen beschreiben"
+   }
+  },
+  "kinderziel": "Heute schreibe ich auf, für wen mein Buch ist.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "im Kugellager auf die Frage der Partnerin oder des Partners",
+     "mass": "mit einem Grund",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "ob das eigene Buch passt"
+    },
+    "kb": "Sprechen",
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "sagt „passt“ oder „passt nicht“ und zeigt eine Seite",
+     "erw": "nennt zwei Gründe aus dem Buch"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "auf dem Empfehlungszettel",
+     "mass": "in verständlichen Sätzen",
+     "inhalt": "eine Empfehlung mit passender Lesergruppe und bester Stelle",
+     "op": "aufschreiben"
+    },
+    "kb": "Schreiben",
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "kreuzt an und ergänzt den Satz „Für alle, die … mögen.“",
+     "erw": "schreibt zusätzlich, für wen das Buch nichts ist"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Büchertausch mit Hilfe der Zettel",
+     "mass": "passend zu den eigenen Vorlieben",
+     "inhalt": "ein Buch",
+     "op": "auswählen"
+    },
+    "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+    "th": [
+     "selbst",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "sucht nach dem angekreuzten Wort",
+     "erw": "vergleicht zwei Zettel und begründet die Wahl"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Meine liebste Seite",
+    "min": 7,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Vormachen",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zeigt ein eigenes Buch, schlägt die liebste Seite auf und sagt: „Das mag ich, weil es zum Lachen ist. Für wen wäre es?“\nSagt: „Sucht in eurem Buch die liebste Seite. Legt einen Zettelstreifen hinein.“\nGeht zu Kindern, die nicht wählen können: „Welches Bild gefällt dir?“",
+    "kinder": "Hören zu und raten, wem das Buch gefallen könnte.\nBlättern und legen ihren Zettelstreifen hinein.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "ein Buch je Kind (mitgebracht oder aus der Klassenbücherei)"
+     },
+     {
+      "typ": "frei",
+      "name": "Zettelstreifen"
+     }
+    ],
+    "kommentar": "Die eigene liebste Seite liefert den Stoff für Gespräch und Zettel.",
+    "kommentarAp": "Wer kein Buch hat, wählt aus der Klassenbücherei, ohne dass es auffällt."
+   },
+   {
+    "phase": "Kugellager: Passt mein Buch zu dir?",
+    "min": 12,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kugellager"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Bildet Innenkreis und Außenkreis mit je 12 Kindern.\nSagt: „Außen fragt, innen antwortet und zeigt die liebste Seite.“\nLässt zwei Runden sprechen. Nach jeder Runde: „Außen rückt einen Platz weiter.“\nTauscht dann: Jetzt fragt der Innenkreis, zwei Runden.\nFragt kurz: „Wer hat ein Buch gehört, das er lesen will?“",
+    "kinder": "Außen liest die Fragekarte vor.\nInnen antwortet: „Mein Buch passt, weil da ein Hund ist.“\nRücken weiter und tauschen die Rollen.\nMerken sich Buchtitel, die sie reizen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Fragekarten für den Außenkreis"
+     },
+     {
+      "typ": "frei",
+      "name": "die Bücher"
+     },
+     {
+      "typ": "frei",
+      "name": "Gong"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Viermal sprechen und viermal hören in zwölf Minuten. Die Frage nach Vorlieben lenkt den Blick auf künftige Lesende.",
+    "kommentarAp": "Der Rollentausch sorgt dafür, dass alle ihr Buch vorstellen.",
+    "auftrag": [
+     "12 Minuten",
+     "Frage dein Gegenüber und sage, ob dein Buch passt.",
+     "Zu zweit im Kugellager",
+     "Fragekarte mit Antwortsatz",
+     "Fertig, wenn jeder zweimal gefragt und zweimal geantwortet hat.",
+     "Handzeichen: Buch gehört, das mich reizt",
+     "Kugellager mit dem eigenen Buch"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Antwortet mit „passt“ oder „passt nicht“ und zeigt eine Seite."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Nennt zwei Gründe und fragt nach: „Magst du auch …?“"
+     }
+    ]
+   },
+   {
+    "phase": "Empfehlungszettel schreiben",
+    "min": 13,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben",
+     "Selbstkontrolle"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Liest die Teile des Zettels vor und zeigt das Tafelbild.\nSagt: „Schreibe mindestens einen Satz. Verrate das Ende nicht.“\nHilft beim Schreiben des Titels: „Schreib ihn vom Deckel ab.“\nBittet zum Schluss: „Lies deinen Satz leise. Fehlt ein Wort?“",
+    "kinder": "Schreiben den Titel vom Buch ab.\nKreuzen an und ergänzen die Satzanfänge.\nLesen ihre Sätze leise und bessern nach.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "frei",
+      "name": "Stifte"
+     }
+    ],
+    "kommentar": "Die Satzanfänge entlasten das Schreiben, lassen aber den Inhalt frei.",
+    "kommentarAp": "Fertige Kinder malen ein kleines Bild zum Buch an den Rand.",
+    "auftrag": [
+     "13 Minuten",
+     "Schreibe einen Empfehlungszettel für dein Buch.",
+     "Allein, Hilfe vom Nachbarkind beim Titel",
+     "Satzanfänge, Wörter an der Tafel",
+     "Fertig, wenn Titel, Kreuz und ein Satz da sind.",
+     "Selbst leise lesen",
+     "Empfehlungszettel"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Aufgabe 1 (Titel), ankreuzen und Aufgabe 2 (Für alle, die … mögen)."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zusätzlich Aufgabe 3 (was am besten ist) und Aufgabe 4 (für wen das Buch nichts ist)."
+     }
+    ]
+   },
+   {
+    "phase": "Büchertausch mit Zettel",
+    "min": 5,
+    "soz": [
+     "ea"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Erkunden"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Lässt alle Bücher mit eingestecktem Zettel auf die Tische legen.\nSagt: „Geht herum. Lest Zettel. Nimm ein Buch, das zu dir passt. Nicht dein eigenes.“\nLegt an vier Tischen die Ausleihliste aus und hilft beim Eintragen.",
+    "kinder": "Gehen leise herum und lesen die Zettel.\nWählen ein Buch und schreiben Titel und eigenen Namen in die Liste.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Ausleihliste"
+     }
+    ],
+    "kommentar": "Die Zettel werden sofort gebraucht. Das Schreiben hat damit eine echte Leserin oder einen echten Leser.",
+    "kommentarAp": "Jede und jeder verlässt die Stunde mit einem neuen Buch.",
+    "auftrag": [
+     "5 Minuten",
+     "Suche ein Buch, das zu dir passt.",
+     "Allein",
+     "Kreuz und Satz auf dem Zettel",
+     "Fertig, wenn dein Buch in der Liste steht.",
+     "Die Lehrkraft schaut auf die Liste.",
+     "Bücher mit Zetteln"
+    ]
+   },
+   {
+    "phase": "Reflexion: Welcher Zettel hat überzeugt?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Fragt: „Welcher Zettel hat dich zum Buch gezogen? Warum?“\nLiest zwei Zettel vor: „Was macht diesen Satz gut?“\nFragt: „Was hilft mehr: ‚schön‘ oder ‚Für alle, die Hunde mögen‘?“\nSagt: „Die Zettel bleiben im Buch. In einer Woche sagen wir, ob er gestimmt hat.“",
+    "kinder": "Antworten: „Weil da Hunde stehen.“\nVergleichen: „Mit Hunde weiß ich, ob es für mich ist.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "die Bücher mit Zetteln"
+     }
+    ],
+    "kommentar": "Der Vergleich zeigt, warum „schön“ allein nicht hilft. Die Rückmeldung nach dem Lesen macht den Zettel überprüfbar.",
+    "kommentarAp": "Gelobt wird der hilfreiche Satz, nicht die schönste Schrift."
+   }
+  ],
+  "material": "Je Kind: 1 bekanntes Buch, 1 Zettelstreifen, Stifte\nEinige Bücher aus der Klassenbücherei als Ersatz\nGong",
+  "notizen": "Didaktischer Schwerpunkt\n– Kern: Eine Empfehlung nennt, wem ein Buch gefallen wird und warum. „Schön“ reicht nicht.\n– Der Zettel bleibt im Buch und wird beim Ausleihen gebraucht.\nDifferenzierung\n– Basis: ankreuzen und ein Satz.\n– Erweitert: auch das Beste und für wen das Buch nichts ist.\nWorauf zu achten ist\n– Kein Kind muss ein eigenes Buch mitbringen. Die Klassenbücherei liegt bereit.\n– Bei 23 oder 25 Kindern fragt ein Paar im Außenkreis gemeinsam.\nPlan B\n– Ist der Platz für zwei Kreise zu klein, stehen sich zwei Reihen gegenüber, eine Reihe rückt weiter.\nFrühe Kinder\n– Malen ein Bild zum Buch oder schreiben einen zweiten Zettel für ein anderes Buch.\nWenn die Zeit knapp wird\n– Beim Kugellager je eine Runde pro Seite, beim Tausch nur das Nehmen, die Liste nachher.",
+  "sachanalyse": "Empfehlen als Leseanimation\n– Buchempfehlungen zu schreiben und auszutauschen, ist ein bekannter Weg der Leseanimation [[spin10 192]]\n– Ziel solcher Angebote ist Lust am Lesen und eine Lesekultur an der Schule [[spin10 191]]\n– Im Lesetagebuch kann festgehalten werden, wem man ein Buch empfehlen würde [[spin10 193–194]]\n– Vorgegebene Blätter bergen die Gefahr, dass Lesen zum Abarbeiten wird [[spin10 195]]\nLesende Kinder\n– Kinder berichten über ihre Leseerfahrungen und stellen ein gewähltes Buch vor [[kmkdp22 18–19]]\n– Wer liest, vergleicht Gelesenes mit den eigenen Erfahrungen [[lpdth26 25]]\n– Gespräche über Gelesenes gehören zu dem, was das Lesenlernen stärkt [[lpdth26 23]]\n– Für manche, die wenig lesen, sind Hörbücher ein Weg zum Buch [[spin10 192]]",
+  "lernvoraussetzungen": "Die Kinder kennen ein Buch gut genug, um eine liebste Seite zu finden. Sie schreiben einfache Sätze mit Satzanfang. Das Kugellager ist erklärt oder wird kurz geprobt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "einen Satz mit vorgegebenem Anfang schreiben",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "einem anderen Kind zuhören und antworten",
+     "kb": "selbst",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "ein Buch gut kennen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Ein gutes Buch gefällt allen."
+    },
+    {
+     "t": "Empfehlen heißt, die ganze Geschichte zu erzählen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Ankreuzen und ein Satz für Kinder, denen Schreiben schwerfällt",
+     "art": "diff"
+    },
+    {
+     "t": "Gegenbeispiel „Nichts für …“ für sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Satzanfänge an Tafel und Karte",
+     "art": "sprache"
+    },
+    {
+     "t": "Ersatzbücher und Kreisplatz vorbereiten",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können im Kugellager auf die Frage der Partnerin oder des Partners mit einem Grund erklären, ob das eigene Buch passt.",
+   "Die Schülerinnen und Schüler können auf dem Empfehlungszettel in verständlichen Sätzen eine Empfehlung mit passender Lesergruppe und bester Stelle aufschreiben.",
+   "Die Schülerinnen und Schüler können beim Büchertausch mit Hilfe der Zettel passend zu den eigenen Vorlieben ein Buch auswählen."
+  ],
+  "vorher": [
+   {
+    "t": "Eltern informieren: Jedes Kind darf ein bekanntes Buch mitbringen, das es für eine Woche verleihen möchte",
+    "tage": 7
+   },
+   {
+    "t": "Zettelstreifen schneiden, Fragekarten drucken, Ersatzbücher aus der Klassenbücherei bereitlegen",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Fragekarten für den Außenkreis",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Frage: Was magst du lieber, Tiere, Grusel oder Witze?\nDann: Magst du viele Bilder?\nAntwort: Mein Buch passt, weil … / Mein Buch passt nicht, weil …",
+      "r": "",
+      "bild": "zeichen:fragen"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Ausleihliste",
+    "art": "text",
+    "text": "Buch | gehört | ausgeliehen von | zurück am\n\n(für jedes Buch eine Zeile, viermal ausdrucken und an vier Tische legen)\n\nRegel: Bücher ohne Namen auf dem Deckel bekommen einen Zettel mit dem Namen. Eigene Bücher nur mit Erlaubnis der Eltern verleihen."
+   },
+   {
+    "id": "k3",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Für wen ist dieses Buch?\n\nDas steht auf dem Zettel:\n1. Buchtitel\n2. Für alle, die … mögen.\n3. Am besten ist, wie …\n\nNicht verraten: das Ende!"
+   }
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Empfehlungszettel",
+   "s": {
+    "titel": "Mein Empfehlungszettel",
+    "groesse": 15,
+    "lin": "3"
+   },
+   "bs": [
+    {
+     "typ": "aufgabe",
+     "anw": "Mein Buch heißt:",
+     "loesung": "Die kleine Hexe (Beispiel)",
+     "z": 1
+    },
+    {
+     "typ": "text",
+     "text": "Kreuze an. Mein Buch ist …"
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "zum Lachen",
+       "spannend",
+       "mit Tieren",
+       "gruselig",
+       "zum Wissen"
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 2,
+     "sp": 5,
+     "kopf": true,
+     "zh": 12,
+     "align": "mitte"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Für alle, die … mögen.",
+     "loesung": "Für alle, die Zaubern und Abenteuer mögen.",
+     "z": 2
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Am besten ist, wie … (Verrate das Ende nicht!)",
+     "loesung": "Am besten ist, wie die Hexe den Besen reitet.",
+     "z": 2,
+     "niveau": 2
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Nichts für alle, die …, weil …",
+     "loesung": "Nichts für alle, die keine Hexen mögen, weil es oft um Zauberei geht.",
+     "z": 2,
+     "niveau": 3
+    },
+    {
+     "typ": "kasten",
+     "titel": "Ins Buch",
+     "text": "Falte den Zettel in der Mitte. Stecke ihn so ins Buch, dass er oben herausschaut.",
+     "stil": "tipp"
+    }
+   ]
+  }
+ ]
+}

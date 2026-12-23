@@ -1,0 +1,529 @@
+{
+ "thema": "sachunterricht/kochen",
+ "titel": "Erst die Hände, dann der Löffel: Joghurt nach Bilderrezept",
+ "kurz": "Die Kinder ordnen fünf Rezeptbilder, waschen gründlich die Hände, rühren Fruchtjoghurt und probieren ihn mit der Chefkochprobe.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Mit sauberen Händen und nach Bildern eine gesunde Speise zubereiten",
+  "grobMeta": {
+   "th": [
+    "methode",
+    "selbst"
+   ],
+   "quelle": {
+    "id": "th15-s-2",
+    "t": "Maßnahmen zur gesunden Ernährung beschreiben"
+   }
+  },
+  "kinderziel": "Heute koche ich sauber und in der richtigen Reihenfolge.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit den fünf Rezeptbildern",
+     "mass": "in der richtigen Reihenfolge",
+     "inhalt": "den Ablauf beim Zubereiten",
+     "op": "ordnen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den großen Bildern an der Tafel zum Abschauen",
+     "erw": "aus dem Kopf, mit dem Ansagen des nächsten Schritts in der Gruppe"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "vor dem Zubereiten",
+     "mass": "gründlich",
+     "inhalt": "die Hände",
+     "op": "waschen"
+    },
+    "th": [
+     "selbst"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "nach jedem Schritt, den die Lehrkraft vormacht",
+     "erw": "selbst in der Reihenfolge des Verses, mit Nägeln und Unterarmen"
+    },
+    "quelle": {
+     "id": "th15-s-2",
+     "t": "Maßnahmen zur gesunden Lebensweise ableiten und nennen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in der Vierergruppe",
+     "mass": "mit sauberen Geräten",
+     "inhalt": "einen Fruchtjoghurt",
+     "op": "zubereiten"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Löffeln, Zerdrücken und Rühren nach Bild",
+     "erw": "zusätzlich mit dem Ansagen, wer mit dem Rühren dran ist"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Probieren mit zwei Löffeln",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum der große Löffel nicht in den Mund darf"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Vormachen und den Satz „Nur der kleine Löffel darf in den Mund.“",
+     "erw": "mit der Begründung, dass keine Spucke ins Essen kommen soll"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Die Bilder sind durcheinander",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Erzählen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt die fünf großen Rezeptbilder durcheinander in die Mitte und erzählt den Einstiegstext.\nFragt: „Was mache ich zuerst? Warum?“\nLässt ein Kind nach dem anderen ein Bild an seinen Platz legen.\nZeigt auf die Reihe und spricht mit: „Waschen, holen, zubereiten, essen, aufräumen.“",
+    "kinder": "Benennen, was sie sehen.\nSchlagen vor und begründen: „Erst Hände waschen, sonst kommt Dreck ins Essen.“\nLegen die Bilder in eine Reihe.\nSprechen die fünf Schritte mit Handbewegungen nach.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Große Rezeptbilder"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Erzähltext und Zutaten"
+     }
+    ],
+    "kommentar": "Ohne Lesen wird sofort sichtbar, dass es auf die Reihenfolge ankommt. Die Bewegungen zu den fünf Wörtern helfen beim Behalten."
+   },
+   {
+    "phase": "Startklar und Hände waschen",
+    "min": 9,
+    "soz": [
+     "kl",
+     "ga"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Vormachen",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Zeigt die Startklar-Zeichen und macht jedes vor: Haare, Ärmel, Schmuck.\nSpricht den Händewasch-Vers und macht dazu die Bewegungen trocken vor.\nSchickt die Gruppen nacheinander ans Becken; die anderen helfen sich beim Ärmelhochschieben.\nSchaut bei jedem Kind auf Daumen und Fingerzwischenräume.",
+    "kinder": "Binden Haare, schieben Ärmel hoch, legen Schmuck ab und zeigen mit dem Daumen „startklar“.\nMachen den Vers trocken mit.\nWaschen die Hände mit Seife und trocknen sie ab.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Startklar-Zeichen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Händewasch-Vers"
+     },
+     {
+      "typ": "frei",
+      "name": "Waschbecken, Seife, Papierhandtücher, Haargummis, Nagelbürsten"
+     }
+    ],
+    "kommentar": "Die Trockenübung trennt das Lernen der Bewegungen vom Gedränge am Becken. Der Vers gibt die Reihenfolge vor und sorgt dafür, dass lange genug gewaschen wird.",
+    "auftrag": [
+     "7 Minuten",
+     "Macht euch startklar und wascht gründlich die Hände.",
+     "Gruppe für Gruppe am Waschbecken",
+     "Vers und Startklar-Zeichen",
+     "Fertig, wenn die Haare fest und die Hände sauber und trocken sind.",
+     "Dein Partnerkind schaut auf Daumen und Fingernägel.",
+     "Händewaschen"
+    ]
+   },
+   {
+    "phase": "Wir rühren Fruchtjoghurt",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Vormachen",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Hängt die Rezeptbilder in der richtigen Reihenfolge an die Tafel und zeigt auf „holen“: Ein Kind je Gruppe holt das Tablett.\nMacht vor: 3 Löffel Joghurt in die Schüssel, Bananenviertel auf dem Teller mit der Gabel zerdrücken, dazugeben, Obst dazu, rühren.\nSagt: „Jeder Löffel bleibt aus dem Mund.“\nZählt mit beim Rühren: „Jedes Kind rührt zehnmal.“",
+    "kinder": "Stellen Schüssel, Teller und Besteck bereit.\nJedes Kind löffelt 3 Löffel Joghurt und zerdrückt sein Stück Banane.\nGeben ihr Obst dazu.\nRühren reihum und zählen bis zehn.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Große Rezeptbilder"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Erzähltext und Zutaten"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe: Schüssel, Esslöffel, Teller, Gabeln"
+     },
+     {
+      "typ": "frei",
+      "name": "Joghurt, Bananen, Obst"
+     }
+    ],
+    "kommentar": "Jedes Kind hat dieselben Handgriffe, niemand schaut nur zu. Weiche Zutaten brauchen kein scharfes Messer, so bleibt die Aufmerksamkeit bei Reihenfolge und Sauberkeit.",
+    "auftrag": [
+     "12 Minuten",
+     "Macht zusammen Fruchtjoghurt, Schritt für Schritt wie auf den Bildern.",
+     "In der Vierergruppe, alle nacheinander",
+     "Rezeptbilder an der Tafel, Helferkind",
+     "Fertig, wenn alle Zutaten in der Schüssel sind und jedes Kind gerührt hat.",
+     "Zeigt auf das Bild, bei dem ihr gerade seid.",
+     "Fruchtjoghurt"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Nach den Bildern an der Tafel arbeiten. Ein Helferkind oder die Lehrkraft zeigt auf das nächste Bild."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Die Rolle Ansager: vor jedem Schritt laut sagen, was jetzt kommt, ohne hinzuschauen, und das Rühren reihum verteilen. Kocht selbst genauso mit."
+     }
+    ]
+   },
+   {
+    "phase": "Probieren wie ein Koch und essen",
+    "min": 7,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Nimmt mit dem großen Löffel aus einer Schüssel und führt ihn langsam Richtung Mund: „So?“ Wartet auf den Protest.\nMacht vor: mit dem großen Löffel nehmen, auf den kleinen geben, ohne dass sie sich berühren.\nSagt: „Deine Spucke darf nicht ins Essen kommen.“\nFragt nach dem Probieren: „Fehlt noch Obst?“\nTeilt aus: Jetzt wird gegessen.",
+    "kinder": "Rufen „Nein!“ und erklären, warum.\nProbieren nacheinander mit ihrem eigenen kleinen Löffel.\nEntscheiden in der Gruppe, ob noch Obst dazu soll.\nEssen ihren Joghurt.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 großer Probierlöffel"
+     },
+     {
+      "typ": "frei",
+      "name": "24 kleine Löffel und Becher"
+     }
+    ],
+    "kommentar": "Der absichtliche Fehler der Lehrkraft lässt die Kinder die Regel selbst aussprechen. Gleich danach wird sie angewendet."
+   },
+   {
+    "phase": "Aufräumen und Rezept kleben",
+    "min": 6,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Teilt jede Gruppe: Zwei Kinder räumen ab und wischen, zwei kleben. Nach 3 Minuten ist Wechsel.\nVerteilt die Blätter mit schon zerschnittenen Bildern.\nFragt beim Kleben: „Was war bei dir zuerst?“",
+    "kinder": "Stapeln Geschirr, wischen den Tisch.\nLegen die fünf Bildchen erst in die Reihe, prüfen und kleben sie dann in die Felder.\nWechseln beim Gong.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "5 ausgeschnittene Bilder je Kind, Klebestifte"
+     },
+     {
+      "typ": "frei",
+      "name": "Spültuch, Wanne für Geschirr"
+     },
+     {
+      "typ": "frei",
+      "name": "Gong"
+     }
+    ],
+    "kommentar": "Die halben Gruppen verhindern Gedränge. Das Kleben nach dem Tun sichert die Reihenfolge und nimmt das Rezept mit nach Hause.",
+    "auftrag": [
+     "6 Minuten",
+     "Räumt auf und klebt die fünf Bilder in der richtigen Reihenfolge.",
+     "Zu zweit im Wechsel",
+     "Rezeptbilder an der Tafel",
+     "Fertig, wenn der Platz sauber ist und fünf Bilder kleben.",
+     "Erzähle deinem Partnerkind die fünf Schritte.",
+     "Bilderrezept"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Nimmt ein Bild nach dem anderen und vergleicht mit den großen Bildern an der Tafel."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Die großen Bilder werden umgedreht. Erst aus dem Kopf legen, dann aufdecken und prüfen."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Koch-Regeln weitersagen",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Hält einen großen und einen kleinen Löffel hoch: „Wer erklärt es der Handpuppe?“\nLässt drei Kinder vormachen und sprechen.\nDaumenprobe: „Ich kann meiner Familie zeigen, wie man sauber probiert.“\nSagt: „Nehmt euer Rezept mit und erzählt die fünf Schritte zu Hause.“",
+    "kinder": "Erklären der Puppe: „Nur der kleine Löffel in den Mund, sonst kommt Spucke in die Schüssel.“\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Handpuppe"
+     },
+     {
+      "typ": "frei",
+      "name": "1 großer und 1 kleiner Löffel"
+     }
+    ],
+    "kommentar": "Wer einer Puppe etwas erklärt, spricht freier als beim Antworten an die Lehrkraft. Die Regel wird zum Schluss noch einmal in Worte gefasst."
+   }
+  ],
+  "material": "Je Vierergruppe: 1 Tablett, 1 Schüssel, 1 großer Probierlöffel, 1 Esslöffel zum Schöpfen, 4 Teller, 4 Gabeln, 4 Becher, 4 kleine Löffel\nFür die Klasse: 2 kg Naturjoghurt (gekühlt), 6 reife Bananen, etwa 600 g Beeren der Jahreszeit oder Mandarinen\nSeife, Papierhandtücher, Nagelbürsten, Haargummis, saubere Tücher, Klebestifte, Handpuppe, Gong",
+  "notizen": "Didaktischer Schwerpunkt\n– Kern: Ein Rezept hat eine Reihenfolge. Gekocht wird mit sauberen Händen und ohne Spucke im Essen.\n– Die fünf Bilder tragen die ganze Stunde: ordnen, danach handeln, am Ende kleben.\nDifferenzierung\n– Basis: nach dem nächsten Bild arbeiten, Vorlage an der Tafel.\n– Erweitert: Ansager-Rolle und Ordnen aus dem Kopf. Beide kochen vollständig mit.\nSicherheit\n– Allergien und Unverträglichkeiten vorher bei den Familien erfragen, besonders Milch. Betroffene Kinder bekommen einen passenden Ersatz und eine eigene Schüssel.\n– Joghurt bis zum Kochen kühlen. Obst vorher waschen und getrennt vom ungewaschenen lagern.\n– Kinder mit Magen-Darm-Beschwerden fassen keine Lebensmittel an, sie sagen die Schritte an.\nWenn die Zeit knapp wird\n– Das Kleben in die nächste Stunde verschieben, die Bilder in einem Umschlag sammeln.\nFrüh fertig\n– Die fünf Schritte dem Nachbarkind noch einmal ohne Bilder erzählen.",
+  "sachanalyse": "Sauber anfangen\n– Vor dem Zubereiten prüft man: gesund, Schmuck ab, Haare zusammen, Ärmel hoch, Hände und Schürze sauber, Tuch bereit [[fdk 9]]\n– Zum Händewaschen gehören Seife, Handflächen, Handrücken, Fingernägel, Zwischenräume, Unterarme, Abspülen und Abtrocknen [[fdk 10]]\n– Die Waschschritte werden zuerst trocken nachgemacht und dann mit Wasser und Seife ausgeführt [[mot 3]]\nRezept und Reihenfolge\n– Ein Rezept lässt sich in fünf Teile schneiden und ordnen: Hände waschen, Geräte und Zutaten, Anleitung, gemeinsam essen, aufräumen [[mfj 13]]\n– Fast alle Milchrezepte werden kalt zubereitet und gelingen ohne Herd [[mfj 35]]\n– Frische Kiwi, Ananas und Papaya machen Milchspeisen bitter [[mfj 35]]\nProbieren und Aufräumen\n– Bei der Chefkochprobe kommt nur der kleine Löffel in den Mund, der große berührt ihn nicht [[mfj 13, 46]]\n– Zum Schluss wird Abfall entsorgt, der Platz gesäubert, das Geschirr gespült und der Lappen ausgewaschen [[fdk fdk:3]]\n– Reine Bildrezepte eignen sich zum Differenzieren [[mfj 34]]",
+  "lernvoraussetzungen": "Die Kinder haben zu Hause schon beim Essenmachen zugesehen oder geholfen und können mit Löffel und Gabel umgehen. Lesen ist nicht nötig. Händewaschen ist bekannt, die gründliche Form wird neu geübt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Löffel und Gabel sicher halten",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "in der Gruppe warten, bis man dran ist",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "die Wörter zuerst, dann und zuletzt verstehen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Hände kurz unter Wasser halten reicht."
+    },
+    {
+     "t": "Mit dem Löffel aus der Schüssel probieren ist nicht schlimm, wenn man ihn ableckt und weiterrührt."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Bildvorlage an der Tafel und Helferkind für Basis",
+     "art": "diff"
+    },
+    {
+     "t": "Ansager-Rolle und Ordnen aus dem Kopf für Erweitert",
+     "art": "diff"
+    },
+    {
+     "t": "Die fünf Schritte mit Bewegung sprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Allergien klären, Zutaten kühlen, Tabletts vorher packen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann mit den fünf Rezeptbildern in der richtigen Reihenfolge den Ablauf beim Zubereiten ordnen.",
+   "Der Schüler kann vor dem Zubereiten gründlich die Hände waschen.",
+   "Der Schüler kann in der Vierergruppe mit sauberen Geräten einen Fruchtjoghurt zubereiten.",
+   "Der Schüler kann beim Probieren mit zwei Löffeln mit eigenen Worten erklären, warum der große Löffel nicht in den Mund darf."
+  ],
+  "vorher": [
+   {
+    "t": "Familien nach Allergien und Unverträglichkeiten fragen",
+    "tage": 7
+   },
+   {
+    "t": "Joghurt, Bananen und Obst einkaufen und kühlen",
+    "tage": 1
+   },
+   {
+    "t": "Große Rezeptbilder drucken. Bei jedem Blatt den unteren Teil an der gestrichelten Linie abschneiden und in die fünf Bilder zerschneiden, je Kind in einen Umschlag",
+    "tage": 1
+   },
+   {
+    "t": "Obst waschen, Tabletts je Gruppe packen, Waschplätze mit Seife und Tüchern bestücken",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Große Rezeptbilder",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Hände waschen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200' width='200' height='200' fill='none' stroke='%23222' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M100 25q-14 22 0 26q14-4 0-26'/%3E%3Cpath d='M55 45q-10 16 0 19q10-3 0-19M145 45q-10 16 0 19q10-3 0-19'/%3E%3Cpath d='M30 170V120q0-14 11-14t11 14V95q0-10 10-10t10 10v40l18-20q10-8 16 0l-20 45q-8 20-28 20zM170 170V120q0-14-11-14t-11 14V95q0-10-10-10t-10 10v40l-18-20q-10-8-16 0l20 45q8 20 28 20z'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Sachen holen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200' width='200' height='200' fill='none' stroke='%23222' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M30 100h140l-18 70H48z'/%3E%3Cpath d='M55 100q0-60 45-60t45 60'/%3E%3Cpath d='M55 92q20-40 55-48q-5 30-55 48'/%3E%3Crect x='118' y='62' width='28' height='36'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Zubereiten",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200' width='200' height='200' fill='none' stroke='%23222' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M30 100h140q-8 75-70 75t-70-75z'/%3E%3Cpath d='M110 110L150 30'/%3E%3Cellipse cx='154' cy='24' rx='12' ry='18'/%3E%3Cpath d='M60 122q25 18 55 0'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Essen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200' width='200' height='200' fill='none' stroke='%23222' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='100' cy='90' r='65'/%3E%3Ccircle cx='78' cy='72' r='5' fill='%23222'/%3E%3Ccircle cx='122' cy='72' r='5' fill='%23222'/%3E%3Cpath d='M75 112q25 25 50 0'/%3E%3Cpath d='M118 118l55 55'/%3E%3Cellipse cx='112' cy='114' rx='16' ry='9' transform='rotate(45 112 114)'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Aufräumen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200' width='200' height='200' fill='none' stroke='%23222' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='78' cy='115' r='55'/%3E%3Ccircle cx='78' cy='115' r='30'/%3E%3Crect x='110' y='45' width='75' height='45' rx='10'/%3E%3Cpath d='M118 58h58M118 72h58'/%3E%3Ccircle cx='148' cy='118' r='7'/%3E%3Ccircle cx='165' cy='138' r='10'/%3E%3Ccircle cx='143' cy='148' r='5'/%3E%3C/svg%3E"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Händewasch-Vers",
+    "art": "text",
+    "text": "Nass und Seife, das ist fein,\noben, unten, Finger rein,\nNägel, Daumen, Arm dabei,\nspülen, trocknen, eins, zwei, drei."
+   },
+   {
+    "id": "k3",
+    "name": "Startklar-Zeichen",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Haare zusammen",
+      "r": "",
+      "bild": "zeichen:ja"
+     },
+     {
+      "v": "Ärmel hoch",
+      "r": "",
+      "bild": "zeichen:ja"
+     },
+     {
+      "v": "Ringe und Armbänder ab",
+      "r": "",
+      "bild": "zeichen:ja"
+     },
+     {
+      "v": "Hände gewaschen",
+      "r": "",
+      "bild": "zeichen:waschen"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Erzähltext und Zutaten",
+    "art": "text",
+    "text": "Zum Einstieg: „Ich wollte heute Fruchtjoghurt machen. Ich habe alle Bilder aus meinem Rezeptbuch fallen lassen. Jetzt liegen sie durcheinander. Was mache ich zuerst?“\n\nJe Vierergruppe in die Gruppenschüssel:\n12 Esslöffel Naturjoghurt (jedes Kind 3)\n1 reife Banane (jedes Kind zerdrückt ein Viertel)\n1 Schälchen Beeren der Jahreszeit oder Mandarinenstücke (jedes Kind gibt ein paar dazu)\nKeine frische Kiwi, Ananas oder Papaya, keine rohen Tiefkühlbeeren.\nRichtige Reihenfolge: Hände waschen, Sachen holen, zubereiten, essen, aufräumen."
+   }
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Mein Bilderrezept",
+   "s": {
+    "titel": "Mein Joghurt-Rezept",
+    "groesse": 15
+   },
+   "bs": [
+    {
+     "anw": "",
+     "src": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1000 830' width='1000' height='830' fill='none' stroke='%23222' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cg%3E%3Crect x='15' y='30' width='186' height='186' stroke-width='3'/%3E%3Ccircle cx='108' cy='245' r='8' fill='%23222' stroke='none'/%3E%3Crect x='211' y='30' width='186' height='186' stroke-width='3'/%3E%3Ccircle cx='293' cy='245' r='8' fill='%23222' stroke='none'/%3E%3Ccircle cx='315' cy='245' r='8' fill='%23222' stroke='none'/%3E%3Crect x='407' y='30' width='186' height='186' stroke-width='3'/%3E%3Ccircle cx='478' cy='245' r='8' fill='%23222' stroke='none'/%3E%3Ccircle cx='500' cy='245' r='8' fill='%23222' stroke='none'/%3E%3Ccircle cx='522' cy='245' r='8' fill='%23222' stroke='none'/%3E%3Crect x='603' y='30' width='186' height='186' stroke-width='3'/%3E%3Ccircle cx='663' cy='245' r='8' fill='%23222' stroke='none'/%3E%3Ccircle cx='685' cy='245' r='8' fill='%23222' stroke='none'/%3E%3Ccircle cx='707' cy='245' r='8' fill='%23222' stroke='none'/%3E%3Ccircle cx='729' cy='245' r='8' fill='%23222' stroke='none'/%3E%3Crect x='799' y='30' width='186' height='186' stroke-width='3'/%3E%3Ccircle cx='848' cy='245' r='8' fill='%23222' stroke='none'/%3E%3Ccircle cx='870' cy='245' r='8' fill='%23222' stroke='none'/%3E%3Ccircle cx='892' cy='245' r='8' fill='%23222' stroke='none'/%3E%3Ccircle cx='914' cy='245' r='8' fill='%23222' stroke='none'/%3E%3Ccircle cx='936' cy='245' r='8' fill='%23222' stroke='none'/%3E%3Cpath d='M10 320H990' stroke-dasharray='18 14' stroke-width='3'/%3E%3Cpath d='M20 300l26 26M46 300l-26 26' stroke-width='3'/%3E%3Crect x='110' y='380' width='186' height='186' stroke-dasharray='10 8' stroke-width='3'/%3E%3Cg transform='translate(113 383) scale(.9)'%3E%3Cpath d='M30 100h140q-8 75-70 75t-70-75z'/%3E%3Cpath d='M110 110L150 30'/%3E%3Cellipse cx='154' cy='24' rx='12' ry='18'/%3E%3Cpath d='M60 122q25 18 55 0'/%3E%3C/g%3E%3Crect x='407' y='380' width='186' height='186' stroke-dasharray='10 8' stroke-width='3'/%3E%3Cg transform='translate(410 383) scale(.9)'%3E%3Ccircle cx='78' cy='115' r='55'/%3E%3Ccircle cx='78' cy='115' r='30'/%3E%3Crect x='110' y='45' width='75' height='45' rx='10'/%3E%3Cpath d='M118 58h58M118 72h58'/%3E%3Ccircle cx='148' cy='118' r='7'/%3E%3Ccircle cx='165' cy='138' r='10'/%3E%3Ccircle cx='143' cy='148' r='5'/%3E%3C/g%3E%3Crect x='704' y='380' width='186' height='186' stroke-dasharray='10 8' stroke-width='3'/%3E%3Cg transform='translate(707 383) scale(.9)'%3E%3Cpath d='M100 25q-14 22 0 26q14-4 0-26'/%3E%3Cpath d='M55 45q-10 16 0 19q10-3 0-19M145 45q-10 16 0 19q10-3 0-19'/%3E%3Cpath d='M30 170V120q0-14 11-14t11 14V95q0-10 10-10t10 10v40l18-20q10-8 16 0l-20 45q-8 20-28 20zM170 170V120q0-14-11-14t-11 14V95q0-10-10-10t-10 10v40l-18-20q-10-8-16 0l20 45q8 20 28 20z'/%3E%3C/g%3E%3Crect x='258' y='620' width='186' height='186' stroke-dasharray='10 8' stroke-width='3'/%3E%3Cg transform='translate(261 623) scale(.9)'%3E%3Ccircle cx='100' cy='90' r='65'/%3E%3Ccircle cx='78' cy='72' r='5' fill='%23222'/%3E%3Ccircle cx='122' cy='72' r='5' fill='%23222'/%3E%3Cpath d='M75 112q25 25 50 0'/%3E%3Cpath d='M118 118l55 55'/%3E%3Cellipse cx='112' cy='114' rx='16' ry='9' transform='rotate(45 112 114)'/%3E%3C/g%3E%3Crect x='556' y='620' width='186' height='186' stroke-dasharray='10 8' stroke-width='3'/%3E%3Cg transform='translate(559 623) scale(.9)'%3E%3Cpath d='M30 100h140l-18 70H48z'/%3E%3Cpath d='M55 100q0-60 45-60t45 60'/%3E%3Cpath d='M55 92q20-40 55-48q-5 30-55 48'/%3E%3Crect x='118' y='62' width='28' height='36'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E",
+     "ratio": 0.83,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
+    }
+   ]
+  }
+ ]
+}

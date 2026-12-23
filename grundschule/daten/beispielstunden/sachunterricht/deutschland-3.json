@@ -1,0 +1,517 @@
+{
+ "thema": "sachunterricht/deutschland",
+ "titel": "Ich stehe in vier Kreisen: Haus, Ort, Thüringen, Deutschland",
+ "kurz": "Mit Seilkreisen erleben die Kinder, dass ihr Zuhause im Ort, der Ort in Thüringen und Thüringen in Deutschland liegt, und kleben ein Ringbild.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Den eigenen Wohnort als Teil von Thüringen und Deutschland wahrnehmen und sich in diesen Räumen orientieren",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-15",
+    "t": "Räume wahrnehmen und sich orientieren,"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, in welchen Kreisen ich zu Hause bin.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Stellspiel an den Seilkreisen",
+     "mass": "richtig",
+     "inhalt": "die Kreise für Haus, Ort, Thüringen und Deutschland",
+     "op": "zeigen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "zusammen mit der Gruppe und mit den Handzeichen",
+     "erw": "allein und ohne auf andere zu schauen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit der eigenen Bildkarte an den Seilkreisen",
+     "mass": "passend",
+     "inhalt": "das Bild einem Kreis",
+     "op": "zuordnen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den Karten Bett, Haustür, Schule oder Fahne",
+     "erw": "mit den Karten Nachbarstadt, Meer oder Alpen und einem Satz dazu, warum nicht in den kleineren Kreis"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit vier Papierkreisen",
+     "mass": "von groß nach klein",
+     "inhalt": "das eigene Ringbild",
+     "op": "gestalten"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit Kreisen, auf denen ein kleines Zeichen vorgezeichnet ist",
+     "erw": "ohne Vorzeichen, dazu ein eigenes Zeichen für den Ort"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am eigenen Ringbild",
+     "mass": "in eigenen Worten",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "dass der eigene Ort in Thüringen und Thüringen in Deutschland liegt"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satz „Unser Ort liegt in Thüringen.“",
+     "erw": "warum nicht jeder, der in Deutschland wohnt, auch in Thüringen wohnt"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Wo wohnst du?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Erzählkreis"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt einen Reifen in die Mitte der freien Fläche und stellt ein Kind hinein. Wartet.\nSagt: „Der Reifen ist jetzt sein Zuhause. Wo steht dieses Zuhause?“ Niemand muss sagen, wo genau er wohnt.\nLegt nacheinander drei Seile außen herum und nennt jedes Mal den Namen: unser Ort, Thüringen, ganz Deutschland. Stellt das Schild mit dem Zeichen dazu.\nMacht zu jedem Kreis ein Handzeichen vor: Dach über dem Kopf (Haus), Hände vor dem Bauch rund (Ort), Arme weit (Thüringen), Arme ganz hoch und weit (Deutschland).",
+    "kinder": "Schauen zu und raten, was der Reifen und die Seile sein können, zum Beispiel „eine Straße“, „eine Stadt“.\nSagen den Namen des Ortes. Manche sagen: „Ich wohne in einem anderen Dorf.“\nSprechen die vier Namen nach und machen die Handzeichen mit.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Gymnastikreifen, 3 lange Seile"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Kreisschilder"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Erzähltext und Rufspiel"
+     }
+    ],
+    "kommentar": "Das Ineinander wird vor den Augen aufgebaut: Jeder neue Kreis schließt den alten ein. Die Handzeichen geben allen 24 Kindern etwas zu tun."
+   },
+   {
+    "phase": "Rufspiel: Wer wohnt auch in …?",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Lernspiel",
+     "Vormachen"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Teilt die Klasse in vier Gruppen zu 6 Kindern. Gruppe 1 stellt sich in den Ortskreis.\nRuft die Fragen aus dem Rufspiel: „Wer in unserem Ort wohnt, wohnt auch in …?“ Alle antworten im Chor mit Handzeichen, die Gruppe im Kreis bleibt stehen.\nWechselt die Gruppe, bis jede einmal in einem Kreis stand.\nFragt Gruppe 4 im äußeren Ring außerhalb von Thüringen: „Ihr steht in Deutschland. Steht ihr auch in Thüringen?“",
+    "kinder": "Stellen sich in den genannten Kreis.\nRufen „Thüringen!“ oder „Deutschland!“ und zeigen das Handzeichen.\nSchauen auf ihre Füße und entdecken: „Wir sind in Deutschland, aber nicht in Thüringen.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Seilkreise"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Erzähltext und Rufspiel"
+     }
+    ],
+    "kommentar": "Am eigenen Standort merken die Kinder, dass innen immer auch außen heißt, aber nicht umgekehrt. Die Sprechrunde übt den Satzbau „… liegt in …“.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Steht mit der Gruppe im genannten Kreis und macht das Handzeichen mit."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zwei Kinder dürfen selbst eine Rufspielfrage stellen: „Wer hier steht, steht auch in …?“"
+     }
+    ]
+   },
+   {
+    "phase": "Was gehört in welchen Kreis?",
+    "min": 10,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Think-Pair-Share",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Gibt jedem Kind eine Bildkarte und liest sie ihm bei Bedarf vor.\nSagt: „Flüstere deinem Nachbarkind: Mein Bild gehört in den Kreis …, weil …“\nRuft Kreis für Kreis von innen nach außen: „Wer hat etwas für das Haus?“ Diese Kinder legen ihre Karte hinein und sagen den Namen des Kreises.\nHält bei den Alpen und beim Meer an: „Darf die Karte in den Thüringen-Kreis?“ Zeigt auf den Ring zwischen den beiden Seilen.",
+    "kinder": "Schauen ihre Karte an und besprechen sie zu zweit.\nLegen die Karte in den Ring und sagen zum Beispiel: „Die Schule gehört in unseren Ort.“\nErklären: „Die Alpen sind in Deutschland, aber nicht in Thüringen.“\nPrüfen die Karten der anderen mit Daumen hoch oder runter.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Bildkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "Seilkreise"
+     }
+    ],
+    "kommentar": "Jedes Kind hat eine Karte und entscheidet selbst. Meer und Alpen liegen bewusst im äußeren Ring: Daran zeigt sich, ob der Gedanke „in Deutschland, aber nicht in Thüringen“ angekommen ist.",
+    "auftrag": [
+     "10 Minuten",
+     "Lege dein Bild in den Kreis, in den es gehört.",
+     "Zuerst zu zweit, dann alle zusammen",
+     "Handzeichen, Kreisschilder",
+     "Fertig, wenn dein Bild liegt und du den Kreis genannt hast.",
+     "Alle zeigen mit dem Daumen.",
+     "Bildkarte"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Karten Bett, Haustür, Schule, Rathaus oder Fahne. Legen und den Kreis nennen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Karten Nachbarstadt, Thüringen, Meer oder Alpen. Legen und sagen, warum die Karte nicht weiter innen liegt."
+     }
+    ]
+   },
+   {
+    "phase": "Mein Ringbild",
+    "min": 10,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Vormachen",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Zeigt: Der größte Kreis liegt unten, die kleineren werden so darauf geklebt, dass alle am unteren Rand zusammenstoßen. So bleibt oben bei jedem Kreis ein Streifen frei.\nSagt: „In jeden Streifen malst du ein Zeichen: Haus, Turm für den Ort, grünes Herz für Thüringen, Fahne für Deutschland.“\nHängt die Zeichen als Schilder an die Tafel.\nHilft beim Kleben und fragt einzelne Kinder: „Welcher Kreis ist in welchem?“",
+    "kinder": "Ordnen die vier Kreise nach der Größe.\nKleben sie aufeinander, unten bündig.\nMalen vier Zeichen.\nWer fertig ist, malt in den Ortsstreifen etwas, das es im eigenen Ort gibt.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Kind 4 Papierkreise, Kleber, Buntstifte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Zeichenschilder"
+     }
+    ],
+    "kommentar": "Das Ringbild hält das Stellspiel flach auf dem Papier fest. Die Größen der Kreise machen das Ineinander sichtbar, ohne dass eine Karte gelesen werden muss.",
+    "auftrag": [
+     "10 Minuten",
+     "Klebe die Kreise von groß nach klein und male in jeden ein Zeichen.",
+     "Jedes Kind für sich",
+     "Zeichenschilder an der Tafel",
+     "Fertig, wenn vier Kreise kleben und vier Zeichen zu sehen sind.",
+     "Fahre mit dem Finger von innen nach außen.",
+     "Ringbild"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Kreise mit vorgezeichnetem Zeichen (mit Bleistift): nur nachfahren und ausmalen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Leere Kreise: alle Zeichen selbst zeichnen, für den Ort etwas Eigenes (Kirche, Brunnen, Spielplatz)."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Rätsel im Kreis",
+    "min": 8,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Lässt die Kinder zu zweit ihr Ringbild zeigen: „Ich wohne in …, das liegt in Thüringen, Thüringen liegt in Deutschland.“\nStellt Rätsel: „Wer in unserem Ort wohnt, wohnt auch in Thüringen. Stimmt das?“ „Wer in Deutschland wohnt, wohnt auch in Thüringen. Stimmt das?“\nFragt: „Wer kennt jemanden, der in Deutschland, aber nicht in Thüringen wohnt?“ Niemand muss antworten.\nSammelt die Bilder ein oder hängt sie auf.",
+    "kinder": "Sprechen zu zweit den Dreischritt und fahren dabei am Bild entlang.\nZeigen Daumen hoch beim ersten, Daumen runter beim zweiten Rätsel und erklären: „Manche wohnen in einem anderen Bundesland.“\nErzählen, wenn sie mögen, von Verwandten oder Urlauben.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "die Ringbilder"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Erzähltext und Rufspiel"
+     }
+    ],
+    "kommentar": "Die beiden Rätsel prüfen die Richtung der Zugehörigkeit. Orte von Verwandten und Urlauben dürfen dazukommen und werden mit dem eigenen Ring verbunden."
+   }
+  ],
+  "sachanalyse": "Räume, die ineinanderliegen\n– Deutschland ist ein Bundesstaat: Seine 16 Länder bilden gemeinsam die Bundesrepublik [[bpbbl]]\n– Thüringen ist eines dieser Länder und nennt sich Freistaat, alle 16 Länder sind gleichberechtigt [[bpbbl]]\n– Die Landeshauptstadt von Thüringen ist Erfurt [[hdk 1]]\nDeutschland als Ganzes\n– Deutschland liegt in der Mitte Europas, mit Nordsee und Ostsee im Norden und den Alpen im Süden [[tudgeo]]\n– Rundherum grenzen neun Nachbarländer an [[tudgeo]]\n– Die Bundesflagge hat die Farben Schwarz, Rot und Gold [[gg22]]\nWas Kinder mitbringen\n– Kinder kennen vom eigenen Land oft nur einzelne Orte, etwa von Verwandten oder aus dem Urlaub, und diese sind noch wenig verbunden [[adaerde18 224]]",
+  "material": "1 Gymnastikreifen, 3 Seile (etwa 6 m, 10 m und 14 m) oder Kreppband, freie Fläche von etwa 6 mal 6 m (Mehrzweckraum, Turnhalle oder Klassenraum mit Tischen an der Wand)\nJe Kind: 4 Papierkreise (Durchmesser 20, 15, 10 und 5 cm, jede Größe in eigener Farbe), Kleber, Buntstifte\nFür Basis: 6 Sätze Kreise mit vorgezeichneten Zeichen",
+  "notizen": "Didaktischer Schwerpunkt\n– Kern ist das Ineinander: Haus im Ort, Ort in Thüringen, Thüringen in Deutschland. Hauptstädte, Flüsse und Länderumrisse kommen nicht vor.\n– Die Kreise zeigen nur, was in was liegt. Sie zeigen nicht die wahre Größe oder Lage. Sagt ein Kind das, loben und auf die Karte verweisen, die es später kennenlernt.\n– An den Schulort anpassen: Liegt die Schule in Erfurt, heißt der Ortskreis „Erfurt“, die Nachbarstadt ist zum Beispiel Weimar. Die Nachbarstadt muss in Thüringen liegen.\n– Wohnen Kinder in einem anderen Ort, bekommt dieser ein eigenes kleines Seil im Thüringen-Kreis.\n– Hat ein Kind zwei Zuhause, sucht es sich für heute eines aus.\nDifferenzierung\n– Basis: Karten aus dem eigenen Alltag, vorgezeichnete Kreise, Satz nachsprechen.\n– Erweitert: Karten aus der weiteren Welt, eigene Rufspielfragen, Begründung im Rätsel.\n– Alle stellen sich in die Kreise, legen eine Karte und kleben ein Bild.\nWenn die Zeit knapp wird\n– Im Ringbild nur Haus und Fahne malen, die anderen Zeichen später.",
+  "lernvoraussetzungen": "Die Kinder kennen den Namen ihres Ortes oder hören ihn in dieser Stunde sicher. Lesen ist nicht nötig. Kleben und einfaches Zeichnen gelingen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "den Namen des Schulortes nennen oder nachsprechen",
+     "kb": "sach",
+     "tz": [
+      1,
+      4
+     ]
+    },
+    {
+     "t": "in und außerhalb eines Seils unterscheiden",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "einem Partnerkind kurz zuhören",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Deutschland und unser Ort sind zwei getrennte Orte, die nebeneinander liegen."
+    },
+    {
+     "t": "Thüringen ist eine Stadt."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Vorgezeichnete Kreise für Kinder mit wenig Sicherheit beim Zeichnen",
+     "art": "diff"
+    },
+    {
+     "t": "Begründungskarten für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Den Satzbau „… liegt in …“ oft sprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Freie Fläche vorher sichern und Seile auslegen üben",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Freie Fläche oder Turnhalle für die Stunde buchen und probieren, ob die vier Kreise hineinpassen",
+    "tage": 7
+   },
+   {
+    "t": "Je Kind 4 Papierkreise in vier Farben schneiden (20, 15, 10, 5 cm), für 6 Kinder die Zeichen mit Bleistift vorzeichnen",
+    "tage": 2
+   },
+   {
+    "t": "Bildkarten, Kreisschilder und Zeichenschilder drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Namen des Schulortes und einer Nachbarstadt in das Rufspiel eintragen",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Bildkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Mein Bett",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" fill=\"none\" stroke=\"%23222\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"%3E%3Cpath d=\"M10 80V35M10 60h80v20M90 60v-8a10 10 0 0 0-10-10H40v18\"/%3E%3Ccircle cx=\"25\" cy=\"50\" r=\"8\"/%3E%3C/svg%3E",
+      "n": 3
+     },
+     {
+      "v": "Meine Haustür",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" fill=\"none\" stroke=\"%23222\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"%3E%3Cpath d=\"M20 55 50 28l30 27M28 50v35h44V50M44 85V64h13v21\"/%3E%3C/svg%3E",
+      "n": 3
+     },
+     {
+      "v": "Unsere Schule",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" fill=\"none\" stroke=\"%23222\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"%3E%3Cpath d=\"M10 85V45h80v40zM35 45 50 20l15 25M50 20v-10l14 5-14 5M42 85V65h16v20M20 55h10v10H20zM70 55h10v10H70z\"/%3E%3C/svg%3E",
+      "n": 3
+     },
+     {
+      "v": "Das Rathaus im Ort",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" fill=\"none\" stroke=\"%23222\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"%3E%3Cpath d=\"M15 85V40h70v45zM38 40V15h24v25M38 15l12-10 12 10M45 85V68h10v17M25 52v10M75 52v10\"/%3E%3Ccircle cx=\"50\" cy=\"28\" r=\"7\"/%3E%3C/svg%3E",
+      "n": 3
+     },
+     {
+      "v": "Die Nachbarstadt",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" fill=\"none\" stroke=\"%23222\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"%3E%3Cpath d=\"M8 80V55l14-12 14 12v25zM62 80V40l8-25 8 25v40M36 88h60M44 70h12M50 64l6 6-6 6\"/%3E%3C/svg%3E",
+      "n": 3
+     },
+     {
+      "v": "Ganz Thüringen: das grüne Herz",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" fill=\"none\" stroke=\"%23222\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"%3E%3Cpath fill=\"%233a8f3a\" d=\"M50 85C20 65 10 50 10 34c0-20 30-25 40-5 10-20 40-15 40 5 0 16-10 31-40 51z\"/%3E%3C/svg%3E",
+      "n": 3
+     },
+     {
+      "v": "Das Meer",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" fill=\"none\" stroke=\"%23222\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"%3E%3Cpath d=\"M8 55q10-10 21 0t21 0 21 0 21 0M8 70q10-10 21 0t21 0 21 0 21 0M40 40h28l-6 10H46zM53 40V15l16 20H53\"/%3E%3C/svg%3E",
+      "n": 2
+     },
+     {
+      "v": "Die Alpen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" fill=\"none\" stroke=\"%23222\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"%3E%3Cpath d=\"M5 85 35 25l16 30 14-40 30 70zM27 41l8 6 7-5M58 34l7 6 9-5\"/%3E%3C/svg%3E",
+      "n": 2
+     },
+     {
+      "v": "Die Fahne von Deutschland",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" fill=\"none\" stroke=\"%23222\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"%3E%3Cpath d=\"M22 92V10\"/%3E%3Crect x=\"24\" y=\"14\" width=\"56\" height=\"16\" fill=\"%23222\"/%3E%3Crect x=\"24\" y=\"30\" width=\"56\" height=\"16\" fill=\"%23c22\"/%3E%3Crect x=\"24\" y=\"46\" width=\"56\" height=\"16\" fill=\"%23e8b400\"/%3E%3C/svg%3E",
+      "n": 2
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Kreisschilder",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Mein Zuhause",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" fill=\"none\" stroke=\"%23222\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"%3E%3Cpath d=\"M20 55 50 28l30 27M28 50v35h44V50M44 85V64h13v21\"/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Unser Ort",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" fill=\"none\" stroke=\"%23222\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"%3E%3Cpath d=\"M15 85V40h70v45zM38 40V15h24v25M38 15l12-10 12 10M45 85V68h10v17M25 52v10M75 52v10\"/%3E%3Ccircle cx=\"50\" cy=\"28\" r=\"7\"/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Thüringen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" fill=\"none\" stroke=\"%23222\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"%3E%3Cpath fill=\"%233a8f3a\" d=\"M50 85C20 65 10 50 10 34c0-20 30-25 40-5 10-20 40-15 40 5 0 16-10 31-40 51z\"/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Deutschland",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" fill=\"none\" stroke=\"%23222\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"%3E%3Cpath d=\"M22 92V10\"/%3E%3Crect x=\"24\" y=\"14\" width=\"56\" height=\"16\" fill=\"%23222\"/%3E%3Crect x=\"24\" y=\"30\" width=\"56\" height=\"16\" fill=\"%23c22\"/%3E%3Crect x=\"24\" y=\"46\" width=\"56\" height=\"16\" fill=\"%23e8b400\"/%3E%3C/svg%3E"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Zeichenschilder",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Haus",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" fill=\"none\" stroke=\"%23222\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"%3E%3Cpath d=\"M20 55 50 28l30 27M28 50v35h44V50M44 85V64h13v21\"/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Ort",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" fill=\"none\" stroke=\"%23222\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"%3E%3Cpath d=\"M15 85V40h70v45zM38 40V15h24v25M38 15l12-10 12 10M45 85V68h10v17M25 52v10M75 52v10\"/%3E%3Ccircle cx=\"50\" cy=\"28\" r=\"7\"/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Thüringen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" fill=\"none\" stroke=\"%23222\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"%3E%3Cpath fill=\"%233a8f3a\" d=\"M50 85C20 65 10 50 10 34c0-20 30-25 40-5 10-20 40-15 40 5 0 16-10 31-40 51z\"/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Deutschland",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" fill=\"none\" stroke=\"%23222\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"%3E%3Cpath d=\"M22 92V10\"/%3E%3Crect x=\"24\" y=\"14\" width=\"56\" height=\"16\" fill=\"%23222\"/%3E%3Crect x=\"24\" y=\"30\" width=\"56\" height=\"16\" fill=\"%23c22\"/%3E%3Crect x=\"24\" y=\"46\" width=\"56\" height=\"16\" fill=\"%23e8b400\"/%3E%3C/svg%3E"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Erzähltext und Rufspiel",
+    "art": "text",
+    "text": "Einstieg:\n„Hier steht ein Kind in seinem Zuhause. Aber das Zuhause schwebt nicht in der Luft. Es steht in einem Ort. Der Ort liegt in Thüringen. Und Thüringen liegt in Deutschland.“\n\nRufspiel (Ortsname einsetzen):\n„Wer in unserem Haus wohnt, wohnt auch in …?“ (unserem Ort)\n„Wer in unserem Ort wohnt, wohnt auch in …?“ (Thüringen)\n„Wer in Thüringen wohnt, wohnt auch in …?“ (Deutschland)\n„Wer in Erfurt wohnt, wohnt auch in …?“ (Thüringen)\n\nRätsel:\n„Wer in unserem Ort wohnt, wohnt auch in Thüringen.“ (stimmt)\n„Wer in Deutschland wohnt, wohnt auch in Thüringen.“ (stimmt nicht)"
+   }
+  ],
+  "ziele": [
+   "Der Schüler kann beim Stellspiel an den Seilkreisen richtig die Kreise für Haus, Ort, Thüringen und Deutschland zeigen.",
+   "Der Schüler kann mit der eigenen Bildkarte an den Seilkreisen passend das Bild einem Kreis zuordnen.",
+   "Der Schüler kann mit vier Papierkreisen von groß nach klein das eigene Ringbild gestalten.",
+   "Der Schüler kann am eigenen Ringbild in eigenen Worten erklären, dass der eigene Ort in Thüringen und Thüringen in Deutschland liegt."
+  ]
+ },
+ "blaetter": []
+}

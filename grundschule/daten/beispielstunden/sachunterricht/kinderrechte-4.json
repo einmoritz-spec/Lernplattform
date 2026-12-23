@@ -1,0 +1,540 @@
+{
+ "thema": "sachunterricht/kinderrechte",
+ "titel": "Wir bauen Spiele um, bis alle mitspielen können",
+ "kurz": "Die Kinder spielen bekannte Spiele, finden die Regel, die jemanden ausschließt, ändern sie, testen sie und sammeln alles in einer Kartei.",
+ "klasse": "2",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Das Recht zu spielen an einer Alltagssituation untersuchen und eine Regel so ändern, dass alle mitmachen können",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-22",
+    "t": "ausgewählte Rechte in konkreten Alltagssituationen analysieren und Begrenzungen und Kollisionen zwischen einzelnen Rechten reflektieren."
+   }
+  },
+  "kinderziel": "Heute ändere ich eine Spielregel, damit alle mitspielen können.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an ihrem Spiel und der Figurenkarte",
+     "mass": "genau",
+     "inhalt": "",
+     "op": "beschreiben",
+     "nach": "welche Regel die Figur ausschließt"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satz „… kann nicht gut mitspielen, weil …“",
+     "erw": "mit dem Grund an der Spielregel"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in der Vierergruppe",
+     "mass": "fair und mit Rücksicht auf alle",
+     "inhalt": "eine Spielregel",
+     "op": "abwandeln"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "aus zwei vorgeschlagenen Änderungen",
+     "erw": "mit einer eigenen Änderung, die für alle vier Figuren passt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "nach der Testrunde",
+     "mass": "ehrlich",
+     "inhalt": "die neue Regel",
+     "op": "prüfen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den Fragen „Macht es Spaß? Kann die Figur mitmachen?“",
+     "erw": "zusätzlich mit allen vier Figurenkarten"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "auf der Karteikarte",
+     "mass": "verständlich in einem Satz",
+     "inhalt": "die neue Regel",
+     "op": "begründen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Damit … mitspielen kann, …“",
+     "erw": "mit dem Recht zu spielen und dem Recht mitzubestimmen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Pech oder Recht?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Erzählen",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Liest die Geschichte vom Pausenhof vor.\nFragt: „Haben die vier einfach Pech?“\nLegt die Karte „Recht zu spielen“ in die Mitte und liest sie vor.\nFragt: „Wenn alle spielen dürfen: Wer muss etwas ändern, das Kind oder die Regel?“\nKündigt an: „Ihr werdet Spiele-Erfinder.“",
+    "kinder": "Hören zu.\nAntworten: „Nein, das ist gemein.“, „Die müssen halt üben.“\nHören und wiederholen den Satz.\nÜberlegen: „Vielleicht die Regel.“\nFreuen sich auf die Werkstatt.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Geschichte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Rechtekarten"
+     }
+    ],
+    "kommentar": "Die Figuren sind erfunden. So wird über Ausschluss gesprochen, ohne ein Kind der Klasse vorzuführen."
+   },
+   {
+    "phase": "Wie geht das Spiel heute?",
+    "min": 7,
+    "soz": [
+     "ga"
+    ],
+    "ort": "im Schulhaus",
+    "methoden": [
+     "Vormachen",
+     "Lernspiel"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zeigt die vier Spielkarten und teilt sechs Gruppen ein: Fangen 1, Kegeln 2, Ballzuwerfen 2, Koffer packen 1.\nGibt die Figurenkarten so aus: Fangen Tom, Kegeln Noor und Tom, Ballzuwerfen Noor und Jule, Koffer packen Ela.\nErinnert: „Beim Fangen wird nur gegangen.“\nFragt nach zwei Minuten: „Wo käme eure Figur nicht mit? Zeigt auf die Regel.“",
+    "kinder": "Lesen ihre Spielkarte.\nLesen die Figurenkarte vor.\nSpielen eine Runde nach der alten Regel.\nAntworten etwa „Beim Kegeln kann Noor nicht weit genug werfen.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Spielkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Figurenkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "2 Kegelspiele mit Softbällen"
+     },
+     {
+      "typ": "frei",
+      "name": "2 weiche Bälle"
+     }
+    ],
+    "kommentar": "Erst die alte Regel zu erleben, zeigt das Problem am eigenen Körper.",
+    "auftrag": [
+     "7 Minuten",
+     "Spielt euer Spiel und sucht die schwierige Stelle.",
+     "Vierergruppe",
+     "Spielkarte, Figurenkarte",
+     "Fertig, wenn ihr die schwierige Regel nennen könnt.",
+     "Alle in der Gruppe zeigen auf dieselbe Regel.",
+     "Spiel nach alter Regel"
+    ]
+   },
+   {
+    "phase": "Umbauen und testen",
+    "min": 15,
+    "soz": [
+     "ga"
+    ],
+    "ort": "im Schulhaus",
+    "methoden": [
+     "Erkunden",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Sagt: „Ändert genau eine Regel. Dann spielt ihr zur Probe.“\nVerteilt die Änderungskarten an die Basisgruppen.\nFragt beim Rundgang: „Macht es allen noch Spaß? Kann eure Figur mitmachen?“\nNach acht Minuten: Figurenanwalt wechselt, die Gruppe testet nach.\nRuft bei Streit: „Stimmt ab, jede Stimme zählt.“",
+    "kinder": "Überlegen, was sie ändern.\nLesen die beiden Vorschläge und wählen.\nSpielen die neue Regel und antworten: „Ja, weil …“ oder „Noch nicht, weil …“.\nBessern nach.\nStimmen ab.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Änderungskarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Figurenkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "Stuhl, Pappe als Rampe, Klebeband"
+     }
+    ],
+    "kommentar": "Wer die Regel selbst ändert und testet, erlebt Mitbestimmung. Der Figurenanwalt sorgt dafür, dass die Figur beim Testen nicht vergessen wird.",
+    "auftrag": [
+     "15 Minuten",
+     "Ändert eine Regel und testet sie.",
+     "Vierergruppe, ein Kind ist Figurenanwalt und wechselt",
+     "Änderungskarten, Prüffragen an der Tafel",
+     "Fertig, wenn ihr eine Regel zweimal getestet habt.",
+     "Prüffragen: Macht es Spaß? Kann die Figur mitmachen?",
+     "Spielewerkstatt"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Wählt aus zwei Änderungskarten eine, testet sie und beantwortet die zwei Prüffragen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Erfindet selbst eine Änderung, die für alle vier Figuren passt, ohne dass eine Sonderregel nötig ist, und legt zum Testen alle vier Karten hin."
+     },
+     {
+      "n": "Figurenanwalt",
+      "t": "Spielt mit, achtet auf die Figurenkarte und sagt nach der Runde, ob die Figur mitmachen konnte."
+     }
+    ]
+   },
+   {
+    "phase": "Unsere Spielekartei",
+    "min": 9,
+    "soz": [
+     "pa",
+     "ga"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Verteilt die leeren Karteikarten: eine je Gruppe.\nZeigt das Muster: „Damit Ela mitspielen kann, zeigen wir die Wörter mit den Händen.“\nSagt: „Wer schnell ist, malt die Regel dazu.“\nLiest beim Rundgang mit und hilft beim Schreiben.",
+    "kinder": "Nehmen die Karte.\nHören das Muster.\nÜberlegen gemeinsam den Satz, ein Kind schreibt, die anderen sagen an oder malen.\nLesen den Satz der Gruppe vor.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Karteikarten für die Spielekartei"
+     }
+    ],
+    "kommentar": "Der feste Satzanfang bündelt Regel und Grund in einem Satz und hält das Ergebnis für die Klasse fest.",
+    "auftrag": [
+     "9 Minuten",
+     "Schreibt eure Regel auf die Karteikarte.",
+     "Vierergruppe: ein Kind schreibt, eines malt, zwei sagen an",
+     "Satzanfang auf der Karte",
+     "Fertig, wenn Satz und Bild da sind.",
+     "Lest den Satz leise vor, alle nicken.",
+     "Karteikarte"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Vervollständigt „Damit … mitspielen kann, …“ und malt."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibt dahinter einen zweiten Satz mit „weil“ und dem Recht zu spielen oder mitzubestimmen."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Kann das jeder?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Präsentation",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4,
+     3
+    ],
+    "lehrer": "Lässt jede Gruppe ihre Karte in einem Satz vorstellen.\nFragt: „Welche Regel hilft mehreren Figuren auf einmal?“\nFragt: „Wer darf beim Ändern einer Spielregel mitreden?“\nDaumenprobe: „Ich kann eine Regel ändern, damit alle mitspielen.“\nLegt die Karten in eine Kiste: „Die nächste Pause probiert ihr eine Regel aus.“",
+    "kinder": "Stellen ihre Regel vor.\nVergleichen und nennen Beispiele wie „Nur gehen“.\nAntworten „Alle, die mitspielen.“\nZeigen mit dem Daumen.\nFreuen sich auf die Pause.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Kiste für die Kartei"
+     }
+    ],
+    "kommentar": "Der Vergleich zeigt, dass manche Änderungen vielen helfen. Die Kartei verbindet die Stunde mit der echten Pause."
+   }
+  ],
+  "material": "2 Kegelspiele aus Plastik mit weichen Bällen, 2 weiche Bälle\n1 Stuhl, 2 Stück Pappe für eine Rampe, Klebeband\nRaum mit Platz: Aula, Turnhalle oder Schulhof",
+  "notizen": "Didaktischer Schwerpunkt\n– Alle Kinder haben das Recht zu spielen. Regeln kann man ändern, Kinder dürfen dabei mitbestimmen.\n– Kein Kind spielt eine Behinderung nach. Die Figur liegt als Karte bei der Gruppe.\nDifferenzierung\n– Basis: zwei Änderungen zur Wahl, Prüffragen.\n– Erweitert: eigene Änderung für alle vier Figuren, Begründung mit einem Recht.\nSicherheit\n– Fangen nur im Gehen, weiche Bälle, genug Abstand zwischen den Gruppen.\nFrühe Kinder\n– Legen eine zweite Figurenkarte dazu und prüfen, ob die neue Regel auch für sie passt.\nWenn die Zeit knapp wird\n– Karteikarte nur mit Satz, Malen später.",
+  "sachanalyse": "Die Rechte hinter dem Spiel\n– Alle Kinder haben die gleichen Rechte, kein Kind darf benachteiligt werden [[mkr 2]]\n– Kinder haben das Recht, zu spielen und sich zu erholen [[mkr 2]]\n– Kinder dürfen bei allem, was sie betrifft, mitbestimmen und sagen, was sie denken [[mkr 2]]\n– Kinder mit Behinderung haben das Recht auf besondere Fürsorge, damit sie aktiv am Leben teilnehmen können [[mkr 2]]\nRechte im Alltag\n– Kinderrechte wirken erst, wenn sie selbstverständlich zum Alltag gehören [[mkr 4]]\n– Erwachsene sind dafür verantwortlich, dass Kinder ihre Rechte kennen und leben können [[mkr 2]]\nGerechtigkeit\n– Schon kleine Kinder haben ein Gefühl dafür, was gerecht ist [[biethand18 284]]\n– Befragte Kinder von 6 bis 11 Jahren wollten meist gleich viel für alle, oft aber nur auf Gegenseitigkeit [[biethand18 285]]",
+  "lernvoraussetzungen": "Die Kinder kennen die Spiele Fangen und Kegeln und lesen kurze Sätze. Sie können in der Gruppe eine Regel besprechen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "eine kurze Spielregel lesen und befolgen",
+     "kb": "methode",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "sich in der Gruppe einigen",
+     "kb": "selbst",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "die Rechte als etwas für alle Kinder verstehen",
+     "kb": "sach",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Wer nicht mitspielen kann, hat eben Pech."
+    },
+    {
+     "t": "Fair ist nur, wenn alle genau dasselbe machen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Zwei fertige Änderungen zur Wahl für Kinder mit Unterstützungsbedarf",
+     "art": "diff"
+    },
+    {
+     "t": "Eigene Änderung und Prüfung aller Figuren für schnelle Gruppen",
+     "art": "diff"
+    },
+    {
+     "t": "Gesten für Kinder, die noch wenig Deutsch sprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Spielfelder mit Klebeband vorher markieren",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann an ihrem Spiel und der Figurenkarte genau beschreiben, welche Regel die Figur ausschließt.",
+   "Der Schüler kann in der Vierergruppe fair und mit Rücksicht auf alle eine Spielregel abwandeln.",
+   "Der Schüler kann nach der Testrunde ehrlich die neue Regel prüfen.",
+   "Der Schüler kann auf der Karteikarte verständlich in einem Satz die neue Regel begründen."
+  ],
+  "vorher": [
+   {
+    "t": "Raum mit Platz buchen oder Schulhof nutzen",
+    "tage": 3
+   },
+   {
+    "t": "Karten drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Kegel, Bälle, Pappe und Klebeband bereitlegen, Spielfelder markieren",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Geschichte",
+    "art": "text",
+    "text": "Auf dem Pausenhof spielen alle Fangen.\nNoor sitzt im Rollstuhl und schaut zu. Die anderen rennen.\nEla ist neu. Sie versteht noch kein Deutsch.\nTom ist der Kleinste. Ihn fängt man immer zuerst.\nJule sieht schlecht. Den Ball erkennt sie erst spät.\nAlle vier wollen mitspielen. Haben sie Pech oder ein Recht?"
+   },
+   {
+    "id": "k2",
+    "name": "Rechtekarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Alle Kinder haben das Recht zu spielen.",
+      "r": "",
+      "bild": "zeichen:ja"
+     },
+     {
+      "v": "Kinder dürfen mitbestimmen.",
+      "r": "",
+      "bild": "zeichen:sprechen"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Spielkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "Fangen: Ein Kind fängt. Wen es berührt, der fängt.",
+      "r": "",
+      "bild": "zeichen:bewegen"
+     },
+     {
+      "v": "Kegeln: Rollt den Ball vom Strich. Wer mehr Kegel trifft, gewinnt.",
+      "r": "",
+      "bild": "zeichen:ja"
+     },
+     {
+      "v": "Ballzuwerfen: Werft den Ball schnell weiter. Wer ihn fallen lässt, scheidet aus.",
+      "r": "",
+      "bild": "zeichen:gruppe"
+     },
+     {
+      "v": "Koffer packen: „Ich packe ein …“ Jedes Kind sagt alles nach und ein neues Wort.",
+      "r": "",
+      "bild": "zeichen:sprechen"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Figurenkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Noor sitzt im Rollstuhl.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ela versteht noch kein Deutsch.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Tom ist der Kleinste.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Jule sieht schlecht.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Änderungskarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "basis",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Fangen: Alle gehen nur.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Fangen: Es gibt ein Ruheplatz-Feld, wo man nicht gefangen wird.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Kegeln: Wer will, rollt den Ball über eine Pappe.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Kegeln: Der Strich darf näher sein.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ballzuwerfen: Rollen statt werfen.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ballzuwerfen: Vor dem Wurf den Namen rufen.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Koffer packen: Zu jedem Wort eine Geste machen.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Koffer packen: Ein Bild statt eines Wortes zeigen.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k6",
+    "name": "Karteikarten für die Spielekartei",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Damit ____ mitspielen kann,",
+      "r": "",
+      "bild": "malen"
+     }
+    ]
+   }
+  ]
+ },
+ "blaetter": []
+}

@@ -1,0 +1,492 @@
+{
+ "thema": "deutsch/wortfamilien",
+ "titel": "Baumhaus oder Hausbaum? Aus zwei Wörtern wird eins",
+ "kurz": "Die Kinder setzen Dinge und Bilder zu neuen Wörtern zusammen, tauschen die Teile und malen, was dann gemeint ist.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Möglichkeiten der Wortbildung durch Zusammensetzen spielerisch entdecken",
+  "grobMeta": {
+   "kb": "Sprache und Sprachgebrauch untersuchen",
+   "th": [
+    "sach"
+   ],
+   "quelle": {
+    "id": "th26-d-experimentieren",
+    "t": "Möglichkeiten der Wortbildung entdecken"
+   }
+  },
+  "grobziel2": "Die Bedeutung zusammengesetzter Wörter mit eigenen Worten beschreiben",
+  "grobMeta2": {
+   "kb": "Sprechen",
+   "th": [
+    "sach",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th26-d-2",
+    "t": "einfache Sachverhalte beschreiben"
+   }
+  },
+  "kinderziel": "Heute baue ich aus zwei Wörtern ein neues.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Dingen oder Bildkarten",
+     "mass": "richtig",
+     "inhalt": "aus zwei Wörtern ein neues Wort",
+     "op": "bilden"
+    },
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "legt zwei Bildkarten zusammen und klatscht das Wort",
+     "erw": "baut ein Wort aus drei Teilen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an den Bildern von Baumhaus und Hausbaum",
+     "mass": "sicher",
+     "inhalt": "das Wort, das sagt, was es ist,",
+     "op": "bestimmen"
+    },
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "zeigt auf Haus oder Baum",
+     "erw": "sagt den Satz „Ein Baumhaus ist ein Haus.“ auch mit eigenen Wörtern"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Malen eines Wortpaares zu zweit",
+     "mass": "erkennbar",
+     "inhalt": "den Unterschied zwischen beiden Wörtern",
+     "op": "darstellen"
+    },
+    "kb": "Sprechen",
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "malt ein Bild und sagt das Wort",
+     "erw": "malt beide Bilder und erklärt den Unterschied"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Ausstellung",
+     "mass": "in einem ganzen Satz",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "was das neue Wort bedeutet"
+    },
+    "kb": "Sprechen",
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "sagt „Das ist ein …“ und das Wort",
+     "erw": "begründet mit dem letzten Wort, warum es so heißt"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Rätsel mit echten Dingen",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Lernspiel"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt einen Handschuh, eine Zahnbürste und einen Apfel neben ein Bild vom Baum in die Mitte, zunächst einzeln: eine Hand heben, dann den Schuh.\nFragt: „Hand und Schuh. Welches Wort wird daraus?“\nZeigt dann den Handschuh.\nMacht so weiter mit Zahn und Bürste und mit Apfel und Baum.\nKlatscht mit allen die Silben.",
+    "kinder": "Raten: „Handschuh!“ „Zahnbürste!“ „Apfelbaum!“\nKlatschen und sprechen mit.\nNennen selbst ein Wort aus zwei Wörtern.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Handschuh, 1 Schuh, 1 Zahnbürste, 1 Bild eines Zahns, 1 Apfel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Bildkarten zum Zusammenlegen"
+     }
+    ],
+    "kommentar": "Die echten Dinge zeigen, dass aus zwei Wörtern ein drittes entsteht, das etwas Eigenes meint.",
+    "kommentarAp": "Rätseln macht alle zu Entdeckern. Jedes Wort wird mitgeklatscht."
+   },
+   {
+    "phase": "Baumhaus oder Hausbaum?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Beobachten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Hängt beide Rätselbilder an die Tafel.\nSagt nacheinander „Baumhaus“ und „Hausbaum“: „Zeigt darauf.“\nFragt: „Ist ein Baumhaus ein Haus oder ein Baum? Woran hörst du das?“\nSchreibt die zwei Gleichungen an und kreist das letzte Wort ein.\nSpricht mit allen: „Das letzte Wort sagt, was es ist.“",
+    "kinder": "Zeigen auf das passende Bild.\nAntworten: „Ein Baumhaus ist ein Haus.“ „Der Hausbaum steht beim Haus.“\nSprechen den Satz.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Zwei große Rätselbilder"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Das Tauschen der Teile macht die Regel sichtbar: Nur das letzte Wort ändert, was gemeint ist.",
+    "kommentarAp": "Zeigen statt Melden gibt allen eine Antwort."
+   },
+   {
+    "phase": "Werkstatt: Zwei Wörter, zwei Bilder",
+    "min": 12,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Faltet ein Blatt in zwei Hälften und zeigt am Muster: links Hausboot, rechts Boothaus.\nGibt jedem Paar eine Wortkarte und liest beide Wörter vor.\nSagt: „Erst überlegen: Was ist es? Dann malen.“\nLiest Erklärungen erst vor, wenn ein Paar nicht weiterkommt.\nGeht herum und fragt: „Ist das ein Boot oder ein Haus?“",
+    "kinder": "Sprechen über ihre zwei Wörter.\nJedes Kind malt eine Hälfte und sagt, was es malt.\nTauschen die Hälften zum Vergleich.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Wortpaare zum Malen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Vorlesetext zu den Wortpaaren"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Bildkarten zum Zusammenlegen"
+     },
+     {
+      "typ": "frei",
+      "name": "12 gefaltete Blätter A4, Buntstifte"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Beim Malen muss entschieden werden, was das Ding ist. Zwölf Paare bearbeiten sechs Wortpaare, so gibt es je zwei Lösungen zum Vergleichen.",
+    "kommentarAp": "Jedes Kind hat eine eigene Hälfte und ist verantwortlich.",
+    "auftrag": [
+     "12 Minuten",
+     "Male zu deinen zwei Wörtern zwei Bilder.",
+     "Zu zweit, jedes Kind eine Hälfte",
+     "Muster an der Tafel, Lehrkraft liest vor",
+     "Fertig, wenn auf beiden Hälften ein Bild ist.",
+     "Du sagst dem anderen Kind dein Wort.",
+     "Klappbild"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt zuerst zwei Bildkarten zusammen (zum Beispiel Vogel und Nest), klatscht das Wort und malt eine Hälfte."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Baut mit den Karten ein Wort aus drei Teilen, zum Beispiel Apfelbaumhaus, und erklärt, was es jetzt ist. Malt dazu ein Bild."
+     }
+    ]
+   },
+   {
+    "phase": "Museumsrunde: Sag, was du siehst",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Galeriegang"
+    ],
+    "tz": [
+     4,
+     3
+    ],
+    "lehrer": "Lässt die Bilder liegen. Die Hälfte der Paare bleibt, die andere geht herum, nach 4 Minuten Wechsel.\nSagt: „Schaut ein Bild an und sagt das Wort. Das Kind, das gemalt hat, nickt oder verbessert.“\nHört bei einzelnen Paaren zu.",
+    "kinder": "Besuchen zwei bis drei Bilder.\nSagen: „Das ist ein Boothaus, ein Haus für Boote.“\nMalende nicken oder verbessern.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "die Klappbilder"
+     },
+     {
+      "typ": "frei",
+      "name": "Gong"
+     }
+    ],
+    "kommentar": "Die Besuchenden entschlüsseln das Bild über das Wort. Dabei wird die Regel angewendet.",
+    "kommentarAp": "Halbierte Gruppen halten den Raum ruhig und geben allen eine Rolle."
+   },
+   {
+    "phase": "Reflexion: Was ist es?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Fragt: „Schuhhaus: Ist das ein Schuh oder ein Haus?“, ebenso „Spielball“ und „Ringfinger“.\nErfindet zum Spaß: „Eisgeburtstag. Was könnte das sein?“\nLässt ein Kind den Merksatz sagen.\nDaumenprobe: „Ich finde das Wort, das sagt, was es ist.“",
+    "kinder": "Antworten: „Ein Haus.“ „Ein Ball.“ „Ein Finger.“\nSchlagen vor: „Ein Geburtstag mit ganz viel Eis.“\nSagen: „Das letzte Wort sagt, was es ist.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die neue Zusammensetzung zeigt, ob die Regel auch auf unbekannte Wörter übertragen wird.",
+    "kommentarAp": "Das Erfinderwort lässt die Stunde fröhlich enden."
+   }
+  ],
+  "material": "1 Handschuh, 1 Schuh, 1 Zahnbürste, 1 Bild eines Zahns, 1 Apfel\nJe Paar: 1 gefaltetes A4-Blatt, Buntstifte\nGong",
+  "notizen": "Didaktischer Schwerpunkt\n– Kern: Zwei Wörter ergeben ein neues, und das letzte sagt, was es ist.\n– Fachwörter wie Grundwort sind nicht nötig. Wortstamm und Nachsilben kommen nicht vor.\nDifferenzierung\n– Basis: Bildkarten zusammenlegen, klatschen, eine Hälfte malen.\n– Erweitert: dreiteiliges Wort, Begründung.\nWorauf zu achten ist\n– Bei „Fingerring“ und „Ringfinger“ zeigt ein Kind am eigenen Finger.\n– Manche Wörter brauchen ein Zwischenstück, zum Beispiel Blumentopf. Das muss nicht erklärt werden.\n– „Schuhhaus“ kann ein Haus in Schuhform sein. Beide Deutungen gelten, solange es ein Haus ist.\nPlan B\n– Ohne Gegenstände werden die Bildkarten an der Tafel zusammengeschoben.\nFrühe Paare\n– Erfinden ein Unsinnwort und malen es auf die Rückseite.\nWenn die Zeit knapp wird\n– Museumsrunde auf drei Bilder, die vorgezeigt werden.",
+  "sachanalyse": "Wie Wörter entstehen\n– Neue Wörter entstehen aus vorhandenen, etwa durch Zusammensetzen [[gsg 72]]\n– In einer Zusammensetzung werden selbstständige Wörter verbunden, auch verschiedene Wortarten [[gsg 74]]\nDas letzte Wort bestimmt\n– Das Grundwort steht hinten und legt die Wortart fest [[gsg 75]]\n– Bei Nomen legt das Grundwort auch Artikel und Mehrzahl fest [[gsg 75]]\n– Das erste Wort beschreibt das Grundwort genauer [[gsg 75]]\nKleine Veränderungen\n– Manchmal kommt ein Fugenzeichen dazwischen wie in Sonnenschein [[gsg 76]]\n– Beim Zusammensetzen mit einem Verb fällt die Endung weg, wie bei Fahrbahn [[gsg 77]]\nSpielen mit Wörtern\n– Kinder können nach Vorgaben neue, auch unsinnige Wörter erfinden [[mmg 9]]",
+  "lernvoraussetzungen": "Die Kinder kennen die Dinge auf den Karten und können Wörter in Silben klatschen. Sie arbeiten zu zweit und malen. Lesen wird nicht vorausgesetzt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Wörter in Silben klatschen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "Gegenstände benennen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "zu zweit ein Blatt teilen",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Baumhaus und Hausbaum meinen dasselbe."
+    },
+    {
+     "t": "Das erste Wort sagt, was es ist."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Bildkarten als Hilfe für Kinder mit kleinem Wortschatz",
+     "art": "diff"
+    },
+    {
+     "t": "Dreiteilige Wörter für sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Satzmuster „Ein Baumhaus ist ein Haus.“ mit allen sprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Wortpaare den Paaren vorab zuteilen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können mit Dingen oder Bildkarten richtig aus zwei Wörtern ein neues Wort bilden.",
+   "Die Schülerinnen und Schüler können an den Bildern von Baumhaus und Hausbaum sicher das Wort, das sagt, was es ist, bestimmen.",
+   "Die Schülerinnen und Schüler können beim Malen eines Wortpaares zu zweit erkennbar den Unterschied zwischen beiden Wörtern darstellen.",
+   "Die Schülerinnen und Schüler können in der Ausstellung in einem ganzen Satz erklären, was das neue Wort bedeutet."
+  ],
+  "vorher": [
+   {
+    "t": "Handschuh, Zahnbürste und die übrigen Dinge zusammensuchen",
+    "tage": 2
+   },
+   {
+    "t": "Karten drucken und schneiden, A4-Blätter falten",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Bildkarten zum Zusammenlegen",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "basis",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Baum",
+      "r": "",
+      "bild": "bilder/deutsch/bwgs/baum.webp"
+     },
+     {
+      "v": "Haus",
+      "r": "",
+      "bild": "bilder/deutsch/bwgs/haus.webp"
+     },
+     {
+      "v": "Apfel",
+      "r": "",
+      "bild": "bilder/deutsch/bwgs/apfel.webp"
+     },
+     {
+      "v": "Kuchen",
+      "r": "",
+      "bild": "bilder/deutsch/bwgs/kuchen.webp"
+     },
+     {
+      "v": "Vogel",
+      "r": "",
+      "bild": "bilder/deutsch/bwgs/vogel.webp"
+     },
+     {
+      "v": "Nest",
+      "r": "",
+      "bild": "bilder/deutsch/bwgs/nest.webp"
+     },
+     {
+      "v": "Schlüssel",
+      "r": "",
+      "bild": "bilder/deutsch/bwgs/schluessel.webp"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Zwei große Rätselbilder",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "A",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 160' width='200' height='160'><g transform='translate(10,0) scale(1.5)'><path fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' d='M40 100 V65 M60 100 V65 M50 70 C5 80 -5 35 25 30 C25 -5 80 -5 78 28 C108 30 100 80 50 70'/></g><g transform='translate(55,45) scale(0.8)'><path fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' d='M0 30 L30 0 L60 30 M7 24 V62 H53 V24 M22 62 V42 H38 V62'/></g><path fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' d='M2 152 H200 M60 150 L75 98 M82 150 L92 98 M63 138 h20 M67 125 h18 M71 112 h18'/></svg>"
+     },
+     {
+      "v": "B",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 280 160' width='280' height='160'><g transform='translate(10,50) scale(1.6)'><path fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' d='M0 30 L30 0 L60 30 M7 24 V62 H53 V24 M22 62 V42 H38 V62'/></g><g transform='translate(115,0) scale(1.5)'><path fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' d='M40 100 V65 M60 100 V65 M50 70 C5 80 -5 35 25 30 C25 -5 80 -5 78 28 C108 30 100 80 50 70'/></g><path fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' d='M2 152 H270'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Wortpaare zum Malen",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "Hausboot / Boothaus",
+      "r": "",
+      "bild": "zeichen:malen"
+     },
+     {
+      "v": "Blumentopf / Topfblume",
+      "r": "",
+      "bild": "zeichen:malen"
+     },
+     {
+      "v": "Hausschuh / Schuhhaus",
+      "r": "",
+      "bild": "zeichen:malen"
+     },
+     {
+      "v": "Fingerring / Ringfinger",
+      "r": "",
+      "bild": "zeichen:malen"
+     },
+     {
+      "v": "Glasfenster / Fensterglas",
+      "r": "",
+      "bild": "zeichen:malen"
+     },
+     {
+      "v": "Spielball / Ballspiel",
+      "r": "",
+      "bild": "zeichen:malen"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Vorlesetext zu den Wortpaaren",
+    "art": "text",
+    "text": "Lies jedem Paar seine zwei Wörter vor.\n\nHausboot: ein Boot, auf dem man wohnt. Boothaus: ein Haus für Boote.\nBlumentopf: ein Topf für Blumen. Topfblume: eine Blume, die im Topf wächst.\nHausschuh: ein Schuh für zu Hause. Schuhhaus: ein Haus, in dem man Schuhe kauft, oder ein Haus, das wie ein Schuh aussieht.\nFingerring: ein Ring für den Finger. Ringfinger: der Finger, an dem oft der Ring steckt.\nGlasfenster: ein Fenster aus Glas. Fensterglas: das Glas für Fenster.\nSpielball: ein Ball zum Spielen. Ballspiel: ein Spiel mit dem Ball.\n\nDie Erklärungen erst sagen, wenn das Paar selbst nachgedacht hat."
+   },
+   {
+    "id": "k5",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Aus zwei wird eins\n\nBaum + Haus = Baumhaus (ein Haus)\nHaus + Baum = Hausbaum (ein Baum)\n\nDas letzte Wort sagt, was es ist."
+   }
+  ]
+ },
+ "blaetter": []
+}

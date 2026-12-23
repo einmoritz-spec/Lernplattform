@@ -1,0 +1,666 @@
+{
+ "thema": "mathe/zahlen-bis-20",
+ "titel": "Unser Quartett für die Erstklässler: Vier Gesichter einer Zahl",
+ "kurz": "Die Kinder gestalten Zahlenquartette, lassen sie testen, verbessern schwer lesbare Karten und schreiben eine Spielregel für die Klasse 1.",
+ "klasse": "2",
+ "dauer": 90,
+ "funktion": "Übung",
+ "plan": {
+  "grobziel": "Zahlen bis 20 auf verschiedene Weise darstellen, die Darstellungen aufeinander beziehen und für andere gut lesbar gestalten",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Zahl und Operation",
+   "quelle": {
+    "id": "th26-m-2",
+    "t": "Zahldarstellungen zueinander in Beziehung setzen und Darstellungswechsel vornehmen"
+   }
+  },
+  "amk": [
+   "Mathematisch darstellen",
+   "Mathematisch argumentieren"
+  ],
+  "kinderziel": "Heute baue ich Quartettkarten, auf denen man eine Zahl schnell erkennen kann.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "auf den Quartettkarten",
+     "mass": "in vier passenden Formen",
+     "inhalt": "dieselbe Anzahl",
+     "op": "darstellen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "zu Zahlen bis 10 mit Stempeln und Feldvorlagen",
+     "erw": "zu Zahlen bis 20 mit einer selbst erfundenen Darstellung"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Test einer Nachbargruppe",
+     "mass": "begründet",
+     "inhalt": "schwer lesbare Karten",
+     "op": "bestimmen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf die Stelle, an der gezählt werden musste",
+     "erw": "mit einem Grund zur Anordnung"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "nach dem Test",
+     "mass": "nachvollziehbar",
+     "inhalt": "eine Karte durch bessere Anordnung",
+     "op": "verändern"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit Fünferbündeln in Strichliste und Feld",
+     "erw": "mit Vergleich der alten und der neuen Karte"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "für Erstklässler",
+     "mass": "in höchstens drei Sätzen",
+     "inhalt": "die Spielregel des Quartetts",
+     "op": "aufschreiben"
+    },
+    "th": [
+     "sozial",
+     "methode"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "durch Ergänzen von Satzanfängen",
+     "erw": "mit einem Beispielsatz zum Fragen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Bei welcher Karte bist du sicher?",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Zeigt Karte A (13 verstreute Punkte) für 2 Sekunden, dann Karte B (13 im Zwanzigerfeld).\nFragt: „Bei welcher Karte ist ein Erstklässler sicher?“\nZeigt beide noch einmal länger: „Warum geht B schneller?“\nKündigt an: „Wir bauen ein Quartett als Geschenk für die Klasse 1.“",
+    "kinder": "Schauen still, flüstern die Zahl mit dem Nachbarkind.\nZeigen mit den Fingern auf A oder B.\nErklären: „Oben eine volle Reihe, dann 3.“\nStellen Fragen zum Geschenk.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Musterkarten zur 13"
+     }
+    ],
+    "kommentar": "Der Vergleich macht ein Gütekriterium sichtbar, bevor gestaltet wird: Die Anzahl soll ohne Abzählen erkennbar sein."
+   },
+   {
+    "phase": "Die vier Gesichter einer Zahl",
+    "min": 25,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Vormachen"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zeigt an der Tafel zur 14 die vier Arten: Feld, Würfel, Striche, Zahl mit Wort.\nGibt jeder Gruppe Zahlenzettel und 12 Blankokarten: „Jedes Kind macht eine Art, für alle drei Zahlen.“\nGeht herum und fragt: „Wie viele siehst du, ohne zu zählen?“",
+    "kinder": "Verteilen die vier Arten in der Gruppe und schreiben die Zahl auf die Linie jeder Karte.\nMalen zu ihren drei Zahlen je eine Karte.\nVergleichen: „Passen alle vier zur 14?“\nBei Fertigen: kontrollieren die Karten der anderen mit einer eigenen Zählung.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Blankokarten für die Quartette"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Zahlenzettel für die Gruppen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Lösungen und Beispiele"
+     },
+     {
+      "typ": "frei",
+      "name": "Punktstempel, Würfel, Zwanzigerfeld-Schablonen"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Jedes Kind ist für eine Darstellung zuständig, so entstehen alle vier und niemand wartet. Das Vergleichen am Ende vernetzt die Arten.",
+    "auftrag": [
+     "25 Minuten",
+     "Macht zu drei Zahlen je vier Karten.",
+     "Vierergruppe, jedes Kind eine Art",
+     "Zwanzigerfeld-Schablone, Würfel, Stempel",
+     "Fertig, wenn 12 Karten auf dem Tisch liegen.",
+     "Gemeinsam Zahl für Zahl prüfen",
+     "Quartettkarten"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Gruppen 1 und 2 mit Zahlen bis 10, Stempeln für Punkte und vorgedruckten Feldern."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Gruppen 3 bis 6 mit Zahlen bis 20. Wer fertig ist, erfindet eine vierte Art, etwa „2 weniger als 16“, als Zusatzkarte."
+     }
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Zahlen mit dem Körper",
+    "min": 4,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Ruft Zahlen zwischen 11 und 20: „Zehn als Stampfer, der Rest als Klatschen.“",
+    "kinder": "Stampfen einmal fest für die Zehn und klatschen die Einer: bei 14 ein Stampfer und viermal Klatschen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "freie Fläche"
+     }
+    ],
+    "kommentar": "Die Zerlegung in Zehn und Rest wird mit dem Körper wiederholt, nach dem langen Sitzen."
+   },
+   {
+    "phase": "Testgruppe: Wo zählt man zu lange?",
+    "min": 14,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Partnerkontrolle",
+     "Beobachten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Setzt je zwei Gruppen zusammen: „Die Testgruppe schaut jede Karte 2 Sekunden an und nennt die Zahl.“\nSagt: „Wo ihr lange zählt oder falsch liegt, kommt eine Büroklammer dran.“\nFragt: „Was war an der Karte schwer?“",
+    "kinder": "Die Baugruppe zeigt Karte für Karte, die Testgruppe nennt die Zahl.\nKlammern an die schwierigen Karten.\nBenennen den Grund: „Die Striche waren ohne Fünfer.“\nTauschen die Rollen nach 7 Minuten.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe 12 eigene Karten, 6 Büroklammern"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die fremden Augen zeigen, was die Gestaltenden übersehen. Die Klammer macht die Kritik sichtbar, ohne jemanden zu bewerten.",
+    "auftrag": [
+     "14 Minuten, dann Wechsel",
+     "Testet die Karten der Nachbargruppe.",
+     "Zwei Gruppen zusammen",
+     "Bogen mit den Feldern zum Eintragen",
+     "Fertig, wenn alle 12 Karten getestet sind.",
+     "Ihr schreibt die schwierigen Karten auf den Bogen.",
+     "Testbogen Teil 1"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Die Testkinder schauen 3 Sekunden und dürfen mit dem Finger auf die Gruppen zeigen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Die Testkinder begründen zu jeder Klammer, woran es lag."
+     }
+    ]
+   },
+   {
+    "phase": "Karten verbessern",
+    "min": 15,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Sammelt zwei Klammerkarten an der Tafel und fragt: „Wie machen wir sie besser?“ Schreibt die Regeln an.\nGibt Ersatzkarten aus und lässt nur die geklammerten neu malen.\nFragt: „Was hast du geändert?“",
+    "kinder": "Vergleichen alte und neue Karte.\nMalen Karten neu: Fünferbündel, volle Zehnerreihe, Würfelbilder nebeneinander.\nKinder ohne Klammer schreiben Zahlwörter schöner oder prüfen die Karten anderer.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Blankokarten für die Quartette"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Überarbeiten statt neu beginnen. Die Regeln kommen aus den eigenen Fehlern und gelten auch für künftige Darstellungen."
+   },
+   {
+    "phase": "Spielregel schreiben und Proberunde",
+    "min": 14,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Schreiben",
+     "Lernspiel"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Zeigt die Spielregel-Karte als Beispiel und deckt sie wieder ab: „Schreibt euch Regeln, die ein Erstklässler versteht.“\nLässt nach 8 Minuten eine Probepartie spielen.\nFragt: „An welcher Stelle wart ihr unsicher?“",
+    "kinder": "Schreiben drei Sätze auf den Bogen.\nMischen ihre 12 Karten, verteilen je 3 und spielen eine Runde.\nÄndern einen Satz, wenn die Regel nicht klar war.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Spielregel für die Klasse 1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe 12 eigene Karten"
+     }
+    ],
+    "kommentar": "Wer die Regel für Jüngere schreibt, muss sie selbst verstehen. Die Proberunde zeigt Lücken sofort.",
+    "auftrag": [
+     "14 Minuten",
+     "Schreibt die Spielregel und spielt eine Runde.",
+     "Vierergruppe",
+     "Satzanfänge auf dem Bogen",
+     "Fertig, wenn die Regel dasteht und eine Runde gespielt ist.",
+     "Lest die Regel und spielt danach.",
+     "Testbogen Teil 2"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Satzanfänge ergänzen: Alle Karten … Wer dran ist, fragt … Vier Karten zur gleichen Zahl …"
+     },
+     {
+      "n": "Erweitert",
+      "t": "Regel frei schreiben, dazu einen Beispielsatz zum Fragen."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Das Geschenk",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Smileys"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Legt die Karten einer Gruppe in die Mitte: „Woran erkennt ein Erstklässler die 17 sofort?“\nSammelt drei Gütekriterien von der Tafel noch einmal.\nLässt Smiley-Karten zeigen: „Ich kann eine Zahl so darstellen, dass man sie schnell sieht.“\nPackt die Spiele in Umschläge für die Klasse 1.",
+    "kinder": "Zeigen auf eine Zehnerreihe oder Fünferbündel.\nNennen die Kriterien.\nZeigen einen Smiley.\nPacken die 12 Karten und die Regel ein.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "6 Umschläge"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Das Verpacken gibt dem Arbeiten ein Ziel und eine Kontrolle: Vollständig sind 12 Karten und eine Regel."
+   }
+  ],
+  "material": "Je Gruppe: Punktstempel, 4 Würfel zum Anschauen, Zwanzigerfeld-Schablonen, Buntstifte, 6 Büroklammern\nErsatzkarten aus dem Kartendruck, 6 Umschläge, 6 Testbögen",
+  "notizen": "Didaktischer Schwerpunkt\n– Kern: Eine gute Darstellung zeigt die Anzahl geordnet. Sie braucht Zehner und Fünfer.\n– Kein neuer Zahlenraum: Die Kinder dürfen Darstellungen für Jüngere prüfen und damit vertiefen.\nDifferenzierung\n– Basis: Zahlen bis 10, Stempel und Felder. Erweitert: Zahlen bis 20 und eine eigene vierte Art.\n– Alle testen, verbessern und spielen.\nWenn die Zeit knapp wird\n– Jede Gruppe macht nur zwei Quartette, die Regel wird mündlich erklärt.\nFrüh fertig\n– Karten zu einer weiteren Zahl machen oder die Regel auf schöne Blätter abschreiben.",
+  "sachanalyse": "Darstellungen verbinden\n– Darstellungen sind nicht streng nacheinander zu durchlaufen, sondern immer wieder wechselseitig zu vernetzen [[pkarsv 20]]\n– Wichtig sind Wechsel von einer Darstellungsform in eine andere und zurück, etwa ein Bild zu einer Zahl malen [[pkazwf pkazwf:1]]\n– Zahlen lassen sich durch Handlungen, Bilder, Sprache und Symbole zeigen [[pkarsv 20]]\nSchnell sehen\n– Größere Anzahlen kann man quasi-simultan bestimmen, indem man sie in Untergruppen gliedert [[pkarsv 22]]\n– Fünfer- und Zehnerstrukturen erleichtern das [[pkarsv 22]]\n– Auch Würfelbilder helfen, Anzahlen in Gruppen zu erfassen [[pkazsh 1]]\nSpielen mit Zahlen\n– Beim Zahlenquartett ordnen Kinder Darstellungen einer Zahl zu und spielen nach Quartettregeln [[pkarsv 21]]\n– Ein Unterrichtsziel ist, Zahlen auf verschiedene, zunehmend strukturierte Weise darzustellen [[pkaw20zd]]",
+  "lernvoraussetzungen": "Die Kinder kennen Zahlen bis 20 sicher, wissen, wie ein Zwanzigerfeld aufgebaut ist, und schreiben kurze Sätze.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Zahlen bis 20 lesen, schreiben und im Feld legen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "Würfelbilder ohne Zählen erkennen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "einer Gruppe Rückmeldung geben und annehmen",
+     "kb": "selbst",
+     "tz": [
+      2,
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Eine Karte ist gut, wenn alle Punkte drauf sind, egal wie sie liegen."
+    },
+    {
+     "t": "Die 17 ist durch Zahl und Ziffern schon eindeutig, also braucht man kein Bild."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Zahlen bis 10, Stempel und Felder für die Basis",
+     "art": "diff"
+    },
+    {
+     "t": "eigene vierte Darstellung für die Schnellen",
+     "art": "diff"
+    },
+    {
+     "t": "Satzanfänge für die Spielregel",
+     "art": "sprache"
+    },
+    {
+     "t": "Blankokarten und Zahlenzettel vorbereiten",
+     "art": "material"
+    },
+    {
+     "t": "Testgruppen vorher festlegen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Musterkarten, Blankokarten und Zahlenzettel drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Stempel und Zwanzigerfeld-Schablonen bereitlegen",
+    "tage": 1
+   },
+   {
+    "t": "Klasse 1 fragen, wann die Spiele übergeben werden",
+    "tage": 3
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Musterkarten zur 13",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Karte A",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 96 64' fill='%231e2633'><circle cx='46' cy='14' r='3.4'/><circle cx='55' cy='46' r='3.4'/><circle cx='11' cy='9' r='3.4'/><circle cx='73' cy='11' r='3.4'/><circle cx='12' cy='37' r='3.4'/><circle cx='32' cy='7' r='3.4'/><circle cx='58' cy='9' r='3.4'/><circle cx='75' cy='32' r='3.4'/><circle cx='12' cy='57' r='3.4'/><circle cx='33' cy='45' r='3.4'/><circle cx='85' cy='42' r='3.4'/><circle cx='22' cy='23' r='3.4'/><circle cx='76' cy='57' r='3.4'/></svg>"
+     },
+     {
+      "v": "Karte B",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 96 64' fill='%231e2633'><circle cx='9' cy='27' r='3.4'/><circle cx='17' cy='27' r='3.4'/><circle cx='25' cy='27' r='3.4'/><circle cx='33' cy='27' r='3.4'/><circle cx='41' cy='27' r='3.4'/><circle cx='55' cy='27' r='3.4'/><circle cx='63' cy='27' r='3.4'/><circle cx='71' cy='27' r='3.4'/><circle cx='79' cy='27' r='3.4'/><circle cx='87' cy='27' r='3.4'/><circle cx='9' cy='37' r='3.4'/><circle cx='17' cy='37' r='3.4'/><circle cx='25' cy='37' r='3.4'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Blankokarten für die Quartette",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 8,
+    "liste": [
+     {
+      "v": "Zwanzigerfeld zur Zahl ____",
+      "r": "",
+      "bild": "malen",
+      "n": 3
+     },
+     {
+      "v": "Würfelbilder zur Zahl ____",
+      "r": "",
+      "bild": "malen",
+      "n": 3
+     },
+     {
+      "v": "Striche zur Zahl ____",
+      "r": "",
+      "bild": "malen",
+      "n": 3
+     },
+     {
+      "v": "Zahl und Wort zur Zahl ____",
+      "r": "",
+      "bild": "malen",
+      "n": 3
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Zahlenzettel für die Gruppen",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Gruppe 1 (Basis): 6, 8, 10",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Gruppe 2 (Basis): 5, 7, 9",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Gruppe 3: 9, 14, 17",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Gruppe 4: 11, 13, 16",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Gruppe 5: 12, 15, 18",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Gruppe 6: 14, 19, 20",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Spielregel für die Klasse 1",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "1. Alle Karten mischen und verteilen.\n2. Frage ein Kind: „Hast du eine Karte mit 14?“ Ja: Du bekommst sie und fragst weiter. Nein: Das Kind ist dran.\n3. Hast du vier Karten zu einer Zahl? Lege sie ab.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Unsere Quartettkarte ist gut, wenn\n– ein Erstklässler die Zahl schnell sieht,\n– nichts abgezählt werden muss,\n– sie nur zu einer Zahl passt.\n\n17: Zehnerreihe voll + 7 · Würfel 6 + 6 + 5 · Striche: 3 Fünferbündel und 2 · 17 siebzehn"
+   },
+   {
+    "id": "k6",
+    "name": "Lösungen und Beispiele",
+    "art": "text",
+    "text": "Ein Fünferbündel sind 4 Striche mit einem Querstrich.\n6: Feld 5 + 1 · Würfel 6 · Striche: 1 Fünferbündel und 1 · 6 sechs\n8: Feld 5 + 3 · Würfel 4 + 4 · Striche: 1 Fünferbündel und 3\n10: Zehnerreihe voll · Würfel 5 + 5 · Striche: 2 Fünferbündel\n14: Zehnerreihe + 4 · Würfel 6 + 6 + 2\n19: Zehnerreihe + 9 · Würfel 6 + 6 + 6 + 1\n20: zwei volle Reihen · Würfel 5 + 5 + 5 + 5\n„2 weniger als 16“ ist eindeutig 14, „die Zahl zwischen 13 und 15“ auch."
+   }
+  ],
+  "ziele": [
+   "Der Schüler kann auf den Quartettkarten in vier passenden Formen dieselbe Anzahl darstellen.",
+   "Der Schüler kann beim Test einer Nachbargruppe begründet schwer lesbare Karten bestimmen.",
+   "Der Schüler kann nach dem Test nachvollziehbar eine Karte durch bessere Anordnung verändern.",
+   "Der Schüler kann für Erstklässler in höchstens drei Sätzen die Spielregel des Quartetts aufschreiben."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Testbogen und Spielregel",
+   "s": {
+    "titel": "Unser Quartett im Test",
+    "groesse": 15,
+    "lin": "3"
+   },
+   "bs": [
+    {
+     "typ": "text",
+     "text": "**Teil 1: Diese Karten waren schwer.**"
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Zahl und Art",
+       "Das war schwer",
+       "So machen wir es besser"
+      ],
+      [
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 5,
+     "sp": 3,
+     "kopf": true,
+     "zh": 22
+    },
+    {
+     "typ": "text",
+     "text": "**Teil 2: Unsere Spielregel**"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Schreibt drei Sätze für ein Kind aus der Klasse 1.",
+     "loesung": "Alle Karten mischen und verteilen.\nFrage ein Kind nach einer Zahl. Hat es die Karte, bekommst du sie.\nLege vier Karten zur gleichen Zahl ab.",
+     "z": 5,
+     "niveau": 0,
+     "lin": "3"
+    }
+   ]
+  }
+ ]
+}

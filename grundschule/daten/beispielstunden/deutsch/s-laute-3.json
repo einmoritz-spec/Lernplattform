@@ -1,0 +1,519 @@
+{
+ "thema": "deutsch/s-laute",
+ "titel": "Biene oder Schlange? Wie das s in Rose und Maus klingt",
+ "kurz": "Die Kinder spüren summendes und zischendes s, zeigen mit dem Körper, wo es im Wort steckt, und hängen Bilder an Klang-Wäscheleinen.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Laute in gesprochenen Wörtern erfassen und ihre Stellung im Wort bestimmen",
+  "grobMeta": {
+   "kb": "Zuhören",
+   "th": [
+    "sach"
+   ],
+   "quelle": {
+    "id": "th26-d-5",
+    "t": "die Stellung der Laute im Wort lokalisieren"
+   }
+  },
+  "grobziel2": "Über Wörter und ihren Klang sprechen",
+  "grobMeta2": {
+   "kb": "Sprechen",
+   "th": [
+    "sozial",
+    "selbst"
+   ],
+   "quelle": {
+    "id": "th26-d-3",
+    "t": "sich aktiv an Gesprächen beteiligen"
+   }
+  },
+  "kinderziel": "Heute höre ich, wo das s steckt und ob es summt oder zischt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Summen und Zischen mit der Hand am Hals",
+     "mass": "aufmerksam",
+     "inhalt": "den Unterschied zwischen summendem und zischendem s",
+     "op": "spüren"
+    },
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "spürt, ob es kribbelt, und zeigt Biene oder Schlange",
+     "erw": "spürt und hört den Unterschied und sagt, wann es kribbelt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Hören vorgesprochener Wörter",
+     "mass": "sicher",
+     "inhalt": "die Stelle des s am Anfang, in der Mitte oder am Ende des Wortes",
+     "op": "zeigen"
+    },
+    "kb": "Zuhören",
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "zeigt nur vorn oder hinten und merkt, wenn kein s da ist",
+     "erw": "zeigt auch die Mitte"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an der Wäscheleine mit dem Partnerkind",
+     "mass": "deutlich sprechend",
+     "inhalt": "das Wort auf der Bildkarte dem richtigen Platz",
+     "op": "zuordnen"
+    },
+    "kb": "Zuhören",
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "hängt Karten mit s vorn, hinten oder ohne s auf",
+     "erw": "hängt Karten mit s in der Mitte auf und sortiert nach Summen und Zischen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Vergleich zweier Aussprachen eines Wortes",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "beschreiben",
+     "nach": "dass ein Wort bei verschiedenen Menschen verschieden klingen kann"
+    },
+    "kb": "Sprechen",
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "sagt „Ich höre Biene“ oder „Ich höre Schlange“",
+     "erw": "erklärt, warum Kinder ein Wort verschieden sprechen dürfen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Biene und Schlange",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vormachen",
+     "Erkunden"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt die Hand an den Hals und summt wie eine Biene: „ssss“. Dann zischt sie wie eine Schlange.\nFragt: „Was merkt eure Hand?“\nLässt alle beides nachmachen, erst laut, dann geflüstert.\nZeigt die zwei Gesten: Flügel schlagen (Biene), Arm schlängeln (Schlange).\nSagt: „Heute suchen wir das s in Wörtern.“",
+    "kinder": "Summen und zischen mit der Hand am Hals.\nSagen: „Bei der Biene kribbelt es.“\nMachen die Gesten mit.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "ohne Material"
+     }
+    ],
+    "kommentar": "Das Spüren am Kehlkopf gibt den Lauten etwas Greifbares, bevor sie in Wörtern stecken.",
+    "kommentarAp": "Die Tiere machen Lust, sich zu trauen. Alle summen gleichzeitig, keiner steht allein da."
+   },
+   {
+    "phase": "Hörspiel mit Armen",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Lernspiel"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Liest die Wörter aus Spiel 1 einzeln, spricht das s deutlich.\nNach jedem: „Biene, Schlange oder gar kein s?“\nWiederholt ein unsicheres Wort langsam und gedehnt.\nFragt bei „Maus“: „Hört ihr das s am Anfang oder am Ende?“",
+    "kinder": "Hören und zeigen die Geste.\nBei Wörtern ohne s bleiben die Arme still.\nSagen: „Am Ende.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Wörter für die Hörspiele"
+     }
+    ],
+    "kommentar": "Jedes Kind antwortet auf jedes Wort mit dem Körper, die Lehrkraft sieht sofort, wer noch rät.",
+    "kommentarAp": "Gemeinsames Antworten nimmt die Angst, falsch zu liegen.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zeigt nur, ob ein s da ist (Arme) oder keines (Arme still)."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zeigt Biene oder Schlange und nennt ein eigenes Wort mit s."
+     }
+    ]
+   },
+   {
+    "phase": "Wo steckt das s? Der Körperzug",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Lernspiel"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Hängt die Lok, den Wagen und den letzten Wagen an die Tafel.\nZeigt am Wort Sonne: „Das s ist ganz vorn“, fasst an den Kopf. Dose: Bauch. Maus: Füße.\nSpricht die Wörter aus Spiel 2 gedehnt, immer dreimal hören: „Kopf, Bauch oder Füße?“\nLässt danach einzelne Kinder ein Wort vorsprechen.",
+    "kinder": "Stehen auf.\nFassen an Kopf, Bauch oder Füße.\nSprechen Wörter nach und hören selbst hin.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Schilder für die Wäscheleinen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Wörter für die Hörspiele"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die drei Körperorte machen die Lautstellung sichtbar und bewegen alle 24 Kinder zugleich, statt dass nur eines springt.",
+    "kommentarAp": "Aufstehen nach dem Sitzkreis löst die Konzentration.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zeigt nur Kopf (vorn) oder Füße (hinten). Bei der Mitte schaut es zu."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zeigt auch den Bauch und erklärt: „Vorher und nachher ist noch etwas.“"
+     }
+    ]
+   },
+   {
+    "phase": "Klang-Wäscheleinen",
+    "min": 11,
+    "soz": [
+     "pa"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     3,
+     1
+    ],
+    "lehrer": "Spannt drei Leinen in drei Ecken mit den Schildern vorn, mitten, hinten und legt einen Korb „kein s“ dazu.\nGibt jedem Paar zwei Karten.\nMacht vor: Wort sagen, lauschen, zum Nachbarpaar gehen, vorsprechen, aufhängen.\nGeht herum und fragt: „Sag es noch einmal. Wo steckt das s?“",
+    "kinder": "Benennen die Karte, lauschen und zeigen den Körperort.\nSprechen das Wort dem Nachbarpaar vor.\nHängen die Karte auf oder legen sie in den Korb.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Bildkarten Basis"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Bildkarten Erweitert"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Schilder für die Wäscheleinen"
+     },
+     {
+      "typ": "frei",
+      "name": "3 Leinen, Wäscheklammern, 1 Korb"
+     },
+     {
+      "typ": "frei",
+      "name": "gelbe und grüne Klammern (Erweitert)"
+     }
+    ],
+    "kommentar": "Das Vorsprechen für ein anderes Paar ist die Kontrolle: Wer das Wort hört, prüft die Stelle mit.",
+    "kommentarAp": "Jedes Paar ist in Bewegung und hat eine feste Aufgabe.",
+    "auftrag": [
+     "11 Minuten",
+     "Sprecht das Wort, hört das s und hängt die Karte an die richtige Leine.",
+     "Zu zweit, Kontrolle mit dem Nachbarpaar",
+     "Schilder an den Leinen, Körperzug",
+     "Fertig, wenn eure zwei Karten hängen. Dann holt ihr neue.",
+     "Ein Nachbarpaar hört zu und nickt oder fragt nach.",
+     "Bildkarten"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Bekommt Karten mit s vorn oder hinten oder ohne s (Ball, Baum)."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Bekommt Karten mit s in der Mitte und klemmt eine gelbe Klammer für Summen oder eine grüne für Zischen dazu. Dann nennt es ein weiteres Wort mit s in der Mitte."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Klingt es überall gleich?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4,
+     2
+    ],
+    "lehrer": "Spricht „Sonne“ einmal summend, einmal zischend: „Ist das dasselbe Wort?“\nFragt: „Wie sagt ihr es? Und wie sagt es eure Oma oder ein Nachbar?“ Niemand muss etwas erzählen.\nErklärt: „Manche Menschen summen das s, manche nicht. Beides ist in Ordnung.“\nDaumenprobe: „Ich höre, wo das s steckt.“\nNennt drei Wörter zum Zeigen: Salat, Vase, Haus.",
+    "kinder": "Hören beide Fassungen und sagen „Biene“ oder „Schlange“.\nProbieren das Wort aus.\nZeigen Kopf, Bauch, Füße.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "ohne Material"
+     }
+    ],
+    "kommentar": "Die verschiedene Aussprache wird benannt, damit niemand sein Sprechen für falsch hält. Die drei Wörter zeigen, was jedes Kind mitnimmt.",
+    "kommentarAp": "Die Stunde endet bei etwas, das alle können: hinhören."
+   }
+  ],
+  "material": "3 Leinen oder Schnüre, etwa 40 Wäscheklammern, davon je 8 gelbe und grüne\n1 Korb für die Karten ohne s",
+  "notizen": "Didaktischer Schwerpunkt\n– Kern: Ich höre, ob ein s vorn, in der Mitte oder hinten steckt. Summen und Zischen ist die Zugabe.\n– Buchstaben s, ss, ß und Rechtschreibregeln kommen nicht vor.\nAussprache\n– Sprich selbst deutlich: summend am Anfang und in der Mitte, zischend am Ende.\n– Manche Kinder summen nie. Sie machen bei der Stelle mit, nicht beim Unterschied.\nDifferenzierung\n– Basis: Ob und wo vorn oder hinten.\n– Erweitert: Mitte, Summen oder Zischen mit Klammer, eigene Wörter.\nHinweise\n– „Nest“ und „Kiste“ haben das s in der Mitte und zischen. Das ist eine gute Entdeckung.\n– Nimm keine Wörter mit sp, st am Anfang oder mit z: Dort klingt es anders.\nPlan B\n– Ist kein Platz für drei Leinen, liegen drei Tücher mit den Schildern auf dem Boden.\nFrühe Paare\n– Holen zwei neue Karten oder suchen Dinge im Raum mit s.\nWenn die Zeit knapp wird\n– Jedes Paar hängt nur eine Karte, das Vorsprechen bleibt.",
+  "sachanalyse": "Summen und Zischen\n– Stimmhafte Laute spürt man als Vibration am Kehlkopf [[hgr 54]]\n– Beim Flüstern verschwindet die Stimmhaftigkeit bei allen Mitlauten [[hgr 54]]\n– Kinder prüfen spielerisch mit Bienen-s und Schlangen-s, ob sie den Unterschied hören [[betzdroll20 70]]\n– Hörbeispiele machen auf die beiden s-Laute aufmerksam [[betzdroll20 70–71]]\nNicht überall gleich\n– Nicht alle Sprechenden kennen ein stimmhaftes s [[betzdroll20 67, 70]]\n– Am Wortanfang ist das s in der Mitte und im Norden fast immer stimmhaft oder weich, südlich überwiegt stimmlos [[aadgsanl]]\n– Am Ende eines Wortes wird das s stimmlos gesprochen, auch wenn es in der Mehrzahl summt [[hgr 53]]\n– Ob ein einzelnes Kind die beiden Laute unterscheidet, muss man prüfen [[bwrsr]] [[betzdroll20 70]]",
+  "lernvoraussetzungen": "Die Kinder kennen erste Laute und Anlaute und können ein Wort gedehnt nachsprechen. Lesen und Schreiben sind nicht nötig. Arbeit zu zweit und ein Lauf zu Ecken sind eingeübt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Anlaute heraushören",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "zu zweit eine Aufgabe erledigen",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "ein Wort gedehnt nachsprechen",
+     "kb": "methode",
+     "tz": [
+      1,
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Das s kann nur am Anfang stehen."
+    },
+    {
+     "t": "Wer zischt, sagt das Wort falsch."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Karten mit s vorn oder hinten und ohne s für Kinder, die noch unsicher hören",
+     "art": "diff"
+    },
+    {
+     "t": "Mitte und Summen für sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Vorn, mitten, hinten mit Kopf, Bauch, Füße verbinden",
+     "art": "sprache"
+    },
+    {
+     "t": "Leinen und Korb vor der Stunde aufbauen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können beim Summen und Zischen mit der Hand am Hals aufmerksam den Unterschied zwischen summendem und zischendem s spüren.",
+   "Die Schülerinnen und Schüler können beim Hören vorgesprochener Wörter sicher die Stelle des s am Anfang, in der Mitte oder am Ende des Wortes zeigen.",
+   "Die Schülerinnen und Schüler können an der Wäscheleine mit dem Partnerkind deutlich sprechend das Wort auf der Bildkarte dem richtigen Platz zuordnen.",
+   "Die Schülerinnen und Schüler können beim Vergleich zweier Aussprachen eines Wortes mit eigenen Worten beschreiben, dass ein Wort bei verschiedenen Menschen verschieden klingen kann."
+  ],
+  "vorher": [
+   {
+    "t": "Bildkarten und Schilder drucken und schneiden, Klammern abzählen",
+    "tage": 1
+   },
+   {
+    "t": "Drei Leinen in drei Ecken spannen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Bildkarten Basis",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "basis",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "Salat",
+      "r": "",
+      "bild": "bilder/deutsch/bwgs/salat.webp"
+     },
+     {
+      "v": "Sofa",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 140 100' width='140' height='100'><path fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' d='M20 55 V30 Q20 20 32 20 H108 Q120 20 120 30 V55 M8 50 Q8 40 18 40 Q28 40 28 50 V62 H112 V50 Q112 40 122 40 Q132 40 132 50 V80 H8 Z M70 24 V62 M20 80 v10 M120 80 v10'/></svg>"
+     },
+     {
+      "v": "Sonne",
+      "r": "",
+      "bild": "zeichen:sonne"
+     },
+     {
+      "v": "Haus",
+      "r": "",
+      "bild": "bilder/deutsch/bwgs/haus.webp"
+     },
+     {
+      "v": "Maus",
+      "r": "",
+      "bild": "bilder/sachunterricht/haustiere/farbmaus.webp"
+     },
+     {
+      "v": "Glas",
+      "r": "",
+      "bild": "bilder/deutsch/bwgs/glas.webp"
+     },
+     {
+      "v": "Ball",
+      "r": "",
+      "bild": "bilder/deutsch/bwgs/ball.webp"
+     },
+     {
+      "v": "Baum",
+      "r": "",
+      "bild": "bilder/deutsch/bwgs/baum.webp"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Bildkarten Erweitert",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "erw",
+    "saetze": 3,
+    "liste": [
+     {
+      "v": "Dose",
+      "r": "",
+      "bild": "bilder/deutsch/bwgs/dose.webp"
+     },
+     {
+      "v": "Vase",
+      "r": "",
+      "bild": "bilder/deutsch/bwgs/vase.webp"
+     },
+     {
+      "v": "Mäuse",
+      "r": "",
+      "bild": "bilder/deutsch/bwgs/maeuse.webp"
+     },
+     {
+      "v": "Nest",
+      "r": "",
+      "bild": "bilder/deutsch/bwgs/nest.webp"
+     },
+     {
+      "v": "Kiste",
+      "r": "",
+      "bild": "bilder/deutsch/bwgs/kiste.webp"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Schilder für die Wäscheleinen",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Vorn: die Lok",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 140 100' width='140' height='100'><rect fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' x='20' y='35' width='70' height='40'/><rect fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' x='90' y='15' width='40' height='60'/><circle fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' cx='40' cy='85' r='10'/><circle fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' cx='110' cy='85' r='10'/><path fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' d='M35 35 V15 h14 v20'/><path fill='%23d33' d='M5 45 h14 v20 h-14z'/></svg>"
+     },
+     {
+      "v": "Mitten: der Wagen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 140 100' width='140' height='100'><rect fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' x='20' y='25' width='100' height='50'/><path fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' d='M5 60 h15 M120 60 h15'/><circle fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' cx='45' cy='85' r='10'/><circle fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' cx='95' cy='85' r='10'/><rect fill='%23d33' x='55' y='38' width='30' height='24'/></svg>"
+     },
+     {
+      "v": "Hinten: der letzte Wagen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 140 100' width='140' height='100'><rect fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' x='20' y='25' width='100' height='50'/><path fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' d='M5 60 h15'/><circle fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' cx='45' cy='85' r='10'/><circle fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' cx='95' cy='85' r='10'/><circle fill='%23d33' cx='108' cy='50' r='9'/></svg>"
+     },
+     {
+      "v": "Kein s",
+      "r": "",
+      "bild": "zeichen:nein"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Wörter für die Hörspiele",
+    "art": "text",
+    "text": "Spiel 1: Biene oder Schlange? (Summen: Flügel schlagen. Zischen: Arm schlängeln. Kein s: Arme still.)\nSonne, Maus, Ball, Nase, Bus, Rose, Haus, Baum, Sofa, Gras\n\nSpiel 2: Wo steckt das s? (Kopf = vorn, Bauch = mitten, Füße = hinten)\nSonne, Maus, Dose, Sofa, Haus, Rose, Salat, Glas, Vase, Bus, Nase, Gras"
+   },
+   {
+    "id": "k5",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Wo steckt das s?\n\n(Lok)          (Wagen)          (letzter Wagen)\nvorn          mitten          hinten\nSonne          Dose          Maus\n\nBiene: summt          Schlange: zischt"
+   }
+  ]
+ },
+ "blaetter": []
+}

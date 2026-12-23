@@ -1,0 +1,634 @@
+{
+ "thema": "mathe/zahlenraum-100",
+ "titel": "Die verrückte Hundertertafel: Was, wenn eine Reihe nur 9 Felder hat?",
+ "kurz": "In Gruppen schreiben die Kinder Zahlentafeln mit 5, 9, 10 und 11 Feldern pro Reihe und begründen, woher die Muster kommen.",
+ "klasse": "3",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Muster in selbst geschriebenen Zahlentafeln beschreiben und mit der Reihenlänge begründen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Muster, Strukturen und funktionaler Zusammenhang",
+   "quelle": {
+    "id": "th26-m-7",
+    "t": "Muster beschreiben, begründen und selbst entwickeln"
+   }
+  },
+  "amk": [
+   "Mathematisch argumentieren",
+   "Probleme mathematisch lösen"
+  ],
+  "kinderziel": "Heute finde ich heraus, warum in der Hundertertafel nach unten immer plus 10 gilt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "im Karoheft",
+     "mass": "vollständig",
+     "inhalt": "eine Zahlentafel mit vorgegebener Reihenlänge",
+     "op": "aufschreiben"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "die Tafel mit 10 oder 9 Zahlen pro Reihe",
+     "erw": "die Tafel mit 5 oder 11 Zahlen pro Reihe"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an den vier Tafeln der Gruppe",
+     "mass": "richtig",
+     "inhalt": "die Veränderung beim Schritt nach unten und schräg",
+     "op": "bestimmen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "pk": [
+     "Probleme mathematisch lösen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "an der Zehnertafel und der Neunertafel durch Abzählen der Schritte",
+     "erw": "an allen vier Tafeln, auch für zwei Schritte nach unten"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Vergleich der vier Tafeln",
+     "mass": "mit dem Wort Reihenlänge",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum nur in der Zehnertafel die Einerziffer nach unten gleich bleibt"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Nach unten geht es um …, weil …“",
+     "erw": "mit der Erklärung, welche Schrägrichtung in der Neunertafel plus 10 ist"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "zu zwei Zahlen eines Ausschnitts",
+     "mass": "folgerichtig",
+     "inhalt": "die fehlenden Zahlen",
+     "op": "ergänzen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "pk": [
+     "Probleme mathematisch lösen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "bei einem Ausschnitt aus der Zehnertafel oder Neunertafel",
+     "erw": "bei einer unsichtbaren Tafel, deren Reihenlänge erst gefunden werden muss"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Unter der 34 steht die 43",
+    "min": 6,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Zeigt den Ausschnitt aus sechs Feldern: oben 33, 34, 35, darunter 42, 43, 44.\nSagt: „Diese Tafel ist richtig geschrieben. Wie kann das sein?“\nGibt eine halbe Minute allein, dann zu zweit.\nHält Vermutungen an der Tafel fest.",
+    "kinder": "Stutzen, weil sie 44 unter der 34 erwarten.\nVermuten zum Beispiel: „Die Reihen sind kürzer.“ „Nach unten ist es nur plus 9.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Verrückter Ausschnitt"
+     }
+    ],
+    "kommentar": "Die Abweichung von der bekannten Tafel fordert eine Erklärung heraus."
+   },
+   {
+    "phase": "Vier Tafeln entstehen",
+    "min": 8,
+    "soz": [
+     "ea",
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Verteilt in jeder Vierergruppe die Reihenlängen 5, 9, 10 und 11.\nSagt: „Schreibt die Zahlen von 1 bis 55. Zwei Kästchen für jede Zahl. Zählt bei der ersten Reihe genau.“\nHält die schnellsten Kinder an: „Prüfe die Tafel deines Nachbarkindes: letzte Zahl der zweiten Reihe?“",
+    "kinder": "Jedes Kind schreibt seine Tafel ins Karoheft.\nPrüfen an der letzten Zahl jeder Reihe: in der Neunertafel 9, 18, 27, in der Fünfertafel 5, 10, 15.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Kind Karoheft und gespitzter Bleistift"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Reihenlängen-Karten"
+     }
+    ],
+    "kommentar": "Selbst geschriebene Tafeln zeigen, wie die Reihenlänge die Plätze festlegt.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Schreibt die Zehner- oder die Neunertafel."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibt die Fünfer- oder die Elfertafel und sagt vorher, wo die 30 stehen wird."
+     }
+    ],
+    "auftrag": [
+     "8 Minuten",
+     "Schreibe die Zahlen von 1 bis 55 in deine Tafel.",
+     "Jedes Kind für sich, in der Vierergruppe",
+     "Reihenlängen-Karte",
+     "Fertig, wenn die 55 steht.",
+     "Nachbarkind prüft die Reihenenden.",
+     "Zahlentafel"
+    ]
+   },
+   {
+    "phase": "Wege forschen",
+    "min": 11,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Legt die vier Tafeln nebeneinander und zeigt auf Aufgabe 1: „Geht in jeder Tafel ein Feld in jede Richtung. Um wie viel wird die Zahl größer?“\nGeht herum und fragt: „Gilt das an jeder Stelle? Probiert es am Rand.“\nStößt an: „Wo bleibt die Einerziffer gleich?“",
+    "kinder": "Prüfen an mehreren Stellen, tragen die Schritte in die Tabelle ein.\nMerken: Am Ende der Reihe gibt es kein Feld nach rechts.\nMarkieren mit Buntstift Wege, auf denen die Einerziffer gleich bleibt.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe 2 Buntstifte"
+     }
+    ],
+    "kommentar": "Der direkte Vergleich der vier Tafeln macht die Reihenlänge zur einzigen veränderten Größe.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Vergleicht Zehner- und Neunertafel. Zählt die Schritte nach unten Zahl für Zahl ab."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Vergleicht alle vier Tafeln und untersucht in der Fünfertafel zwei Schritte nach unten."
+     }
+    ],
+    "auftrag": [
+     "11 Minuten",
+     "Findet heraus, um wie viel eine Zahl in jeder Richtung größer wird.",
+     "In der Vierergruppe",
+     "Zahlentafeln, Buntstifte",
+     "Fertig, wenn die Tabelle ausgefüllt ist.",
+     "Zwei Stellen je Zeile nachprüfen",
+     "Blatt „Tafel-Forscher“, Aufgabe 1"
+    ]
+   },
+   {
+    "phase": "Warum gerade bei 10?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Mathekonferenz",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Hängt vier Tafeln an die Wand und fragt: „In welcher Tafel stehen die Zehnerzahlen untereinander?“\nZeigt auf 34 und 44, dann auf 34 und 43: „Was ändert sich an den Zehnern, was an den Einern?“\nFragt nach dem Grund: „Woran liegt es, dass es unten plus 9 ist?“\nSchreibt den Merksatz an.",
+    "kinder": "Zeigen an der Wand, erklären mit den Reihen: „Nach unten geht man eine ganze Reihe weiter.“\nBegründen: „Eine Reihe hat 10 Zahlen, also plus 10. Das ändert nur die Zehner.“\nFinden in der Neunertafel den Weg schräg rechts unten mit plus 10.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "4 große Tafeln auf Plakatpapier"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Der Satz „eine Reihe weiter“ erklärt alle vier Tafeln mit derselben Idee.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zeigt die Schritte nach unten am Plakat und zählt mit."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Erklärt, warum die Elfertafel plus 10 schräg nach links unten hat."
+     }
+    ]
+   },
+   {
+    "phase": "Wir bauen Rätsel",
+    "min": 6,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Zeigt das Raster aus 3 mal 3 Feldern: „Trag zwei Zahlen aus deiner Tafel ein, eine unter der anderen. Lass die anderen Felder leer.“\nTauscht die Blätter zwischen den Gruppen.\nAchtet darauf, dass die Lösung im eigenen Heft nachzuschlagen ist.",
+    "kinder": "Schreiben ihr Rätsel, geben es weiter und lösen ein fremdes.\nBestimmen aus den zwei Zahlen zuerst die Reihenlänge und ergänzen dann.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Rätsel-Karten (Erweitert)"
+     }
+    ],
+    "kommentar": "Wer ein Rätsel baut, muss sich überlegen, welche zwei Zahlen die Tafel verraten.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Löst ein Rätsel aus der Zehner- oder Neunertafel."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Löst die unsichtbaren Tafeln auf den Karten und sagt die Zahl drei Felder tiefer voraus."
+     }
+    ],
+    "auftrag": [
+     "6 Minuten",
+     "Baue ein Zahlenrätsel und löse das eines anderen Kindes.",
+     "Erst allein, dann Tausch",
+     "Eigene Tafel",
+     "Fertig, wenn ein fremdes Rätsel ausgefüllt ist.",
+     "Der Rätselbauer prüft mit seiner Tafel.",
+     "Blatt „Tafel-Forscher“, Aufgabe 3"
+    ]
+   },
+   {
+    "phase": "Reflexion: Was verrät die Reihenlänge?",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Fragt: „Ich sehe nur 12 und darunter 20. Wie lang ist die Reihe?“\nBittet um den Weg: „Woran hast du es gesehen?“\nBlitzlicht: „Ein Satz: Nach unten ist es in jeder Tafel …“\nDaumenprobe: „Ich kann erklären, warum.“",
+    "kinder": "Antworten: „8, weil man eine Reihe weitergeht.“\nVervollständigen: „… so viel mehr, wie eine Reihe lang ist.“\nZeigen mit dem Daumen, ob sie die Regel erklären können.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Lösungen"
+     }
+    ],
+    "kommentar": "Eine neue Reihenlänge prüft, ob die Regel übertragen wird."
+   }
+  ],
+  "material": "je Kind Karoheft, Bleistift, 2 Buntstifte je Gruppe\n4 Plakate für die großen Tafeln (5, 9, 10, 11 Zahlen pro Reihe, 1 bis 55)\nMagnete",
+  "vorher": [
+   {
+    "t": "Vier große Tafeln von 1 bis 55 auf Plakate schreiben",
+    "tage": 2
+   },
+   {
+    "t": "Reihenlängen-Karten, Ausschnitt und Rätsel-Karten drucken",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Verrückter Ausschnitt",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 200' font-family='sans-serif' font-size='42' text-anchor='middle'%3E%3Cpath d='M0 0h300v200h-300zM0 100h300M100 0v200M200 0v200' fill='none' stroke='black' stroke-width='4'/%3E%3Ctext x='50' y='65'%3E33%3C/text%3E%3Ctext x='150' y='65'%3E34%3C/text%3E%3Ctext x='250' y='65'%3E35%3C/text%3E%3Ctext x='50' y='165'%3E42%3C/text%3E%3Ctext x='150' y='165'%3E43%3C/text%3E%3Ctext x='250' y='165'%3E44%3C/text%3E%3C/svg%3E",
+      "r": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Reihenlängen-Karten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "5 in jeder Reihe",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "9 in jeder Reihe",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "10 in jeder Reihe",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "11 in jeder Reihe",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Nach unten gehst du eine ganze Reihe weiter.\n\nReihe mit 5: plus 5\nReihe mit 9: plus 9\nReihe mit 10: plus 10\nReihe mit 11: plus 11\n\nNur bei 10 bleibt die Einerziffer gleich und die Zehnerziffer wird um 1 größer.\n\nPlus 10 in anderen Tafeln:\n5: zwei Felder nach unten\n9: schräg rechts unten\n11: schräg links unten"
+   },
+   {
+    "id": "k4",
+    "name": "Rätsel-Karten (Erweitert)",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "erw",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Unter der 17 steht die 24. Was steht drei Felder unter der 24?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Unter der 38 steht die 50. Was steht drei Felder unter der 50?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Schräg rechts unter der 15 steht die 22. Was steht drei Felder unter der 22?",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Lösungen",
+    "art": "text",
+    "text": "Rätsel 1: Reihe 7, Lösung 45.\nRätsel 2: Reihe 12, Lösung 86.\nRätsel 3: Reihe 6, Lösung 40.\nReflexion: 12 und darunter 20, Reihe 8."
+   }
+  ],
+  "sachanalyse": "Die Tafel als Arbeitsmittel\n– In der Hundertertafel führt ein Schritt nach rechts zu plus 1, nach unten zu plus 10 [[padbenz21 78–82]]\n– Sie ist abstrakter als das Hunderterfeld und wird leicht zur reinen Zähl- und Rechenhilfe [[padbenz21 78–82]]\n– Übungen zur Anordnung auf der Tafel sind allein noch keine Übungen zur Struktur der Zahlen [[padbenz21 81]]\n– Dass die untere Nachbarzahl um 10 größer ist, ist eine Darstellung einer mathematischen Beziehung [[pkabk 10]]\nStellenwert\n– Die Position einer Ziffer bestimmt ihren Stellenwert, gebündelt wird immer zu zehnt [[pkarsv 30]]\n– Die Hundertertafel ermöglicht wichtige Einsichten ins Stellenwertsystem [[pkarsv 34]]\nDarstellungen vergleichen\n– Beim Wechsel zwischen Darstellungen wird gefragt, was gleich ist, was verschieden und warum es passt [[pkarsv 32]]",
+  "lernvoraussetzungen": "Die Kinder kennen die Hundertertafel, schreiben Zahlen bis 100 sicher und können zweistellige Zahlen nach Zehnern und Einern beschreiben.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Zahlen geordnet in Reihen ins Karoheft schreiben",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "plus 9, plus 10 und plus 11 im Kopf rechnen",
+     "kb": "sach",
+     "tz": [
+      2,
+      4
+     ]
+    },
+    {
+     "t": "in der Gruppe Ergebnisse vergleichen",
+     "kb": "selbst",
+     "tz": [
+      2,
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "In jeder Zahlentafel geht es nach unten um 10 weiter."
+    },
+    {
+     "t": "Die Regel nach unten ist eine Eigenschaft der Zahlen und hat nichts mit der Reihenlänge zu tun."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Vertraute Reihenlängen und Abzählen für unsichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Unsichtbare Tafeln für sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter Reihe, Spalte, schräg und Reihenlänge an der Wand zeigen",
+     "art": "sprache"
+    },
+    {
+     "t": "Reihenlängen vorab in der Gruppe verteilen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "notizen": "Didaktischer Schwerpunkt\n– Nach unten geht man eine ganze Reihe weiter. Deshalb hängt das Muster an der Reihenlänge.\n– Die Zehnertafel passt zu Zehnern und Einern, weil beide zu zehnt bündeln.\nErwartete Tabelle\n– 5: rechts 1, unten 5, schräg rechts 6, schräg links 4. 9: 1, 9, 10, 8. 10: 1, 10, 11, 9. 11: 1, 11, 12, 10.\nSchreibfehler\n– Eine falsche Reihe verschiebt alles darunter. Deshalb die Reihenenden sofort prüfen.\nDifferenzierung\n– Basis: 10er und 9er, abzählen. Erweitert: 5er und 11er, unsichtbare Tafeln.\n– Alle schreiben eine Tafel, forschen und bauen ein Rätsel.\nFrühe Kinder\n– Eine eigene Reihenlänge wählen und vorhersagen, wo die Einerziffer gleich bleibt.\nWenn die Zeit knapp wird\n– Tafeln nur bis 33 schreiben und die Rätsel mündlich stellen.",
+  "ziele": [
+   "Der Schüler kann im Karoheft vollständig eine Zahlentafel mit vorgegebener Reihenlänge aufschreiben.",
+   "Der Schüler kann an den vier Tafeln der Gruppe richtig die Veränderung beim Schritt nach unten und schräg bestimmen.",
+   "Der Schüler kann am Vergleich der vier Tafeln mit dem Wort Reihenlänge begründen, warum nur in der Zehnertafel die Einerziffer nach unten gleich bleibt.",
+   "Der Schüler kann zu zwei Zahlen eines Ausschnitts folgerichtig die fehlenden Zahlen ergänzen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Tafel-Forscher",
+   "s": {
+    "titel": "Tafel-Forscher",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "typ": "aufgabe",
+     "anw": "Ein Feld weiter: Um wie viel wird die Zahl größer?",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "4"
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Reihenlänge",
+       "nach rechts",
+       "nach unten",
+       "schräg rechts unten",
+       "schräg links unten"
+      ],
+      [
+       "5",
+       "[+1]",
+       "[+5]",
+       "[+6]",
+       "[+4]"
+      ],
+      [
+       "9",
+       "[+1]",
+       "[+9]",
+       "[+10]",
+       "[+8]"
+      ],
+      [
+       "10",
+       "[+1]",
+       "[+10]",
+       "[+11]",
+       "[+9]"
+      ],
+      [
+       "11",
+       "[+1]",
+       "[+11]",
+       "[+12]",
+       "[+10]"
+      ]
+     ],
+     "zl": 5,
+     "sp": 5,
+     "kopf": true,
+     "zh": 8,
+     "align": "mitte"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "In welcher Tafel bleibt die Einerziffer genau nach unten gleich? Begründe mit der Reihenlänge.",
+     "loesung": "In der Zehnertafel. Nach unten geht man eine Reihe weiter, das sind 10. Plus 10 ändert nur die Zehner.",
+     "niveau": 0,
+     "z": 2,
+     "lin": "4"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Dein Rätsel: Trage zwei Zahlen aus deiner Tafel ein, eine genau unter der anderen. Die anderen Felder bleiben leer.",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "4"
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 3,
+     "sp": 3,
+     "kopf": false,
+     "zh": 10,
+     "align": "mitte"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Für Profis: Denk dir eine Tafel, in der schräg rechts unten immer plus 8 ist. Wie lang ist die Reihe? Begründe.",
+     "loesung": "Die Reihe hat 7 Zahlen. Nach unten sind es 7, nach rechts noch 1.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "4"
+    }
+   ]
+  }
+ ]
+}

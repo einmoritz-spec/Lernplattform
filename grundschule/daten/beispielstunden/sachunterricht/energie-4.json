@@ -1,0 +1,483 @@
+{
+ "thema": "sachunterricht/energie",
+ "titel": "Licht an und keiner da: Unser Sparauftrag fürs Schulhaus",
+ "kurz": "Als Energiedetektive prüfen die Kinder im Schulhaus, was unnötig an ist, gestalten Hinweisschilder und gründen ein Energieteam.",
+ "klasse": "2",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Verantwortungsbewusst zur Ressourcenschonung im Klassen- und Schulalltag beitragen",
+  "grobMeta": {
+   "th": [
+    "selbst",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th26-s-9",
+    "t": "verantwortungsbewusst zur Ressourcenschonung im Klassen- und Schulkontext beitragen"
+   }
+  },
+  "kinderziel": "Heute finden wir heraus, wo wir Strom und Wärme sparen können, ohne zu frieren.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "auf dem Lerngang mit den Detektivzetteln",
+     "mass": "mit einem passenden Grund",
+     "inhalt": "Geräte und Lampen als nötig oder unnötig eingeschaltet",
+     "op": "beurteilen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "bei klaren Fällen wie Licht im leeren Raum",
+     "erw": "auch bei kniffligen Fällen wie der dunklen Leseecke"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Papier und Stiften im Partnerteam",
+     "mass": "gut sichtbar und verständlich",
+     "inhalt": "ein Hinweisschild für eine Stelle im Schulhaus",
+     "op": "gestalten"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit einem Zeichen und zwei Wörtern von der Ideenkarte",
+     "erw": "mit einem eigenen Satz und einem Grund"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an zwei Beispielen",
+     "mass": "in eigenen Worten",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum man sparen kann, ohne zu frieren oder im Dunkeln zu sitzen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Das spart Energie, weil …“",
+     "erw": "mit einem Vergleich, wann Sparen geht und wann man Licht oder Wärme braucht"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "nach dem Dienstplan",
+     "mass": "zuverlässig",
+     "inhalt": "eine Aufgabe im Energieteam",
+     "op": "übernehmen"
+    },
+    "th": [
+     "selbst",
+     "sozial"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "gemeinsam mit dem Partnerkind nach den Zeichen auf der Liste",
+     "erw": "mit dem Zusammenzählen der Striche und einem Vorschlag für die nächste Woche"
+    },
+    "quelle": {
+     "id": "th26-s-9",
+     "t": "verantwortungsbewusst zur Ressourcenschonung im Klassen- und Schulkontext beitragen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Stopp, hier stimmt was nicht",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Rollenspiel",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Spielt ohne Ansage eine Szene: Schaltet bei Tageslicht alle Lampen an, lässt den Beamer ohne Bild laufen, kippt ein Fenster neben der aufgedrehten Heizung und sagt: „So, jetzt gehen wir in die Pause.“ Geht zur Tür.\nDreht sich um: „Wer etwas merkt, ruft Stopp.“\nLässt jede Entdeckung begründen: „Was ist daran nicht gut?“\nSchreibt an: Licht, Geräte, Heizung und Fenster. Sagt: „Das alles braucht Energie. Heute werden wir Energiedetektive in der Schule.“",
+    "kinder": "Rufen „Stopp“ und zeigen auf die Stelle.\nBegründen: „Es ist doch hell“, „Keiner guckt auf den Beamer“, „Die warme Luft geht raus“.\nDie Gerufenen schalten Licht und Beamer aus; das Fenster schließt die Lehrkraft.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Lampen, Beamer, Kippfenster und Heizung im Klassenraum"
+     }
+    ],
+    "kommentar": "Eine übertriebene Szene, die alle kennen, lässt jedes Kind etwas entdecken. Das Stopp-Rufen macht aus Zuschauern sofort Prüfer."
+   },
+   {
+    "phase": "Lerngang: Energiedetektive",
+    "min": 13,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "im Schulhaus",
+    "methoden": [
+     "Lerngang",
+     "Erkunden"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Gibt jedem Paar 3 Zettel „nötig“ und 3 Zettel „unnötig“ mit Klebestreifen.\nLegt die Regeln fest: Wir bleiben zusammen, flüstern, schalten auf dem Gang nichts selbst.\nFührt die Klasse auf fester Route: Klassenraum, Flur, Waschraum mit Vorraum. Lässt an jeder Station 2 Minuten suchen.\nFragt an jeder Station zwei Paare: „Warum habt ihr so geklebt?“ und zeigt auf einen zweifelhaften Fall: „Braucht man das wirklich nie?“",
+    "kinder": "Gehen zu zweit mit ihren Zetteln.\nSuchen an jeder Station Lampen, Geräte, Fenster und Heizkörper.\nKleben „nötig“ oder „unnötig“ daneben und flüstern sich den Grund zu.\nAntworten: „Im Waschraum ist kein Fenster, da muss Licht an sein.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Detektivzettel nötig und unnötig"
+     },
+     {
+      "typ": "frei",
+      "name": "24 Klebestreifen-Röllchen oder ablösbare Haftnotizen"
+     }
+    ],
+    "kommentar": "Am echten Ort müssen die Kinder entscheiden statt Regeln aufzusagen. Der gemeinsame Gang sichert die Aufsicht, und die Zettel zeigen, wo sich Paare uneinig sind.",
+    "auftrag": [
+     "11 Minuten",
+     "Prüft an drei Stationen, ob Licht, Geräte und Fenster gerade richtig sind, und klebt euren Zettel dazu.",
+     "Zu zweit, die Klasse bleibt zusammen",
+     "Zettel mit Haken und Kreuz, Lehrkraft",
+     "Fertig, wenn ihr an jeder Station mindestens einen Zettel geklebt habt.",
+     "An jeder Station erklären zwei Paare ihre Zettel.",
+     "Lerngang Energiedetektive"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Klare Fälle suchen: Brennt Licht, wo niemand ist? Läuft ein Gerät, das keiner nutzt?"
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zusätzlich die kniffligen Fälle von den Karten besprechen und für jeden sagen: nötig oder unnötig, weil …"
+     }
+    ]
+   },
+   {
+    "phase": "Unsere Schilder",
+    "min": 12,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Sammelt die Fundstellen an der Tafel und gibt jedem Paar eine Stelle (bei Bedarf doppelt).\nZeigt ein gutes Schild: groß, ein Zeichen, wenige Wörter.\nHängt die Ideenkarten an die Tafel.\nGeht herum und liest jedes Schild aus zwei Schritten Entfernung: „Kann ich es von hier erkennen?“\nGibt fertigen Paaren die kniffligen Fälle.",
+    "kinder": "Entscheiden zu zweit, was ihr Schild sagen soll.\nEin Kind malt das Zeichen, das andere schreibt den Satz, dann tauschen sie beim Ausmalen.\nPrüfen mit dem Nachbarpaar, ob es das Schild sofort versteht.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Schildideen als Hilfe"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Knifflige Fälle"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Lösungen zu den kniffligen Fällen"
+     },
+     {
+      "typ": "frei",
+      "name": "12 Blatt A5-Karton, dicke Stifte"
+     }
+    ],
+    "kommentar": "Ein Schild zwingt dazu, die wichtigste Handlung knapp zu sagen. Der Test aus der Entfernung gibt ein Kriterium, das Zweitklässler selbst prüfen können.",
+    "auftrag": [
+     "10 Minuten",
+     "Gestaltet ein Schild, das an eurer Stelle beim Sparen hilft.",
+     "Zu zweit",
+     "Ideenkarten an der Tafel",
+     "Fertig, wenn das Schild ein Zeichen und einen Satz hat.",
+     "Das Nachbarpaar liest es aus zwei Schritten Entfernung und sagt, was man tun soll.",
+     "Ein Hinweisschild"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Eine Ideenkarte auswählen, das Zeichen groß abmalen und zwei Wörter daraus abschreiben."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Einen eigenen Satz schreiben und darunter den Grund mit „weil“. Danach die kniffligen Fälle entscheiden."
+     }
+    ]
+   },
+   {
+    "phase": "Energieteam: Wer passt auf?",
+    "min": 4,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Zeigt den Dienstplan und die Strichliste und erklärt: „In der Hofpause und am Schluss prüft ein Paar: Licht, Geräte, Fenster. Für alles, was unnötig an war, ein Strich.“\nTrägt die Namen der Paare ein.\nMacht mit zwei Kindern einen Prüfgang von einer halben Minute vor.",
+    "kinder": "Suchen ihren Tag im Plan.\nZwei Kinder machen den Prüfgang vor und sagen laut: „Licht aus, gut. Fenster zu, gut.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Dienstplan und Strichliste"
+     }
+    ],
+    "kommentar": "Erst ein fester Plan macht aus einem guten Vorsatz eine Gewohnheit. Jedes Paar weiß, wann es dran ist."
+   },
+   {
+    "phase": "Reflexion: Sparen ohne zu frieren?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Lässt drei Paare ihr Schild zeigen und sagen, wo es hängen soll.\nFragt: „Heißt Sparen, dass wir im Dunkeln sitzen und frieren?“\nNennt einen Fall aus den kniffligen Karten und lässt entscheiden.\nDaumenprobe: „Ich weiß, was ich beim Rausgehen prüfe.“\nSagt: „In einer Woche schauen wir auf die Striche.“ Die Schilder werden danach gemeinsam aufgehängt.",
+    "kinder": "Zeigen ihre Schilder.\nAntworten: „Nein, nur ausmachen, was keiner braucht.“\nBegründen beim Fall: „Lüften ja, aber kurz.“\nZeigen mit dem Daumen und nennen drei Dinge: Licht, Geräte, Fenster.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "die 12 Schilder"
+     },
+     {
+      "typ": "frei",
+      "name": "Klebeknete"
+     }
+    ],
+    "kommentar": "Die Frage beugt dem Missverständnis vor, Sparen heiße Verzicht um jeden Preis. Der Blick auf die nächste Woche macht das Ergebnis überprüfbar."
+   }
+  ],
+  "material": "Klassenraum mit Lampen, Beamer oder Computer, Kippfenster und Heizung\n12 Blatt A5-Karton, dicke Filzstifte, Klebeknete oder Malerkrepp\nAblösbare Haftstreifen für 72 Detektivzettel",
+  "notizen": "Didaktischer Schwerpunkt\n– Kern: Strom und Wärme kann man sparen, ohne zu frieren oder im Dunkeln zu sitzen, wenn jemand darauf achtet.\n– Beurteilt wird immer die Lage: Wer braucht das gerade?\nDifferenzierung\n– Basis: klare Fälle, Schild mit Zeichen und zwei Wörtern.\n– Erweitert: knifflige Fälle mit Begründung, eigener Satz mit „weil“.\nSicherheit\n– Kinder betätigen nur Lichtschalter und Gerätetasten im Klassenraum. Keine Stecker ziehen, Fenster und Thermostat bedient die Lehrkraft.\n– Schilder nicht an Heizkörper, Lampen oder Fluchtzeichen hängen.\nDie Woche danach\n– Schilder aufhängen und am Freitag die Striche mit dem Zählteam vergleichen: An welchem Tag und wobei gab es die meisten? Kein Kind wird für Striche verantwortlich gemacht.\n– Nach außen nur ansagen, was beobachtet wurde. Wie viel Strom gespart ist, lässt sich so nicht messen.\nWenn die Zeit knapp wird\n– Den Waschraum beim Lerngang weglassen.",
+  "sachanalyse": "Im Schulalltag sparen\n– Licht ausschalten und Geräte ganz ausschalten statt sie im Stand-by zu lassen spart Energie [[vzstrom]]\n– Kurz lüften und die Heizung herunterdrehen spart ebenfalls Energie [[uiukw]]\n– LED-Lampen brauchen bis zu 90 Prozent weniger Strom als Glühlampen [[vzstrom]]\n– Wer Wäsche an der Luft trocknet, spart Energie [[vzgeld]]\nWoher Strom und Wärme kommen\n– Lampen wandeln elektrische Energie in Licht und Wärme um [[leies]]\n– Wird Kohle, Erdgas oder Mineralöl zu Strom und Wärme, entstehen Treibhausgase, vor allem Kohlendioxid [[uiuhg]]\n– Auch Solarzellen und Windräder brauchen Rohstoffe, darum bleibt Sparen wichtig [[haase20 135–136]]\nSparen als Gewohnheit\n– Als Energiedetektive suchen Kinder Stellen wie unnötiges Licht oder ein offenes Fenster bei laufender Heizung [[haase20 137]]\n– Ein wechselndes Energieteam achtet danach regelmäßig darauf und berichtet [[haase20 137]]\n– Gewohnte Sätze wie „Energie sparen“ dürfen die Kinder benutzen und nach und nach erweitern [[hadenfeldt18 113]]",
+  "lernvoraussetzungen": "Die Kinder kennen Lichtschalter, Geräte und Heizung aus dem Alltag und haben schon gehört, dass man Strom sparen soll. Sie können zu zweit arbeiten und kurze Sätze schreiben. Ein Gang durchs Schulhaus braucht bekannte Gehregeln.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Lampen, Geräte und Heizkörper im Raum benennen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "beim Gang durchs Haus leise in der Gruppe bleiben",
+     "kb": "selbst",
+     "tz": [
+      1,
+      4
+     ]
+    },
+    {
+     "t": "einen kurzen Satz schreiben",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Sparen heißt, dass man alles ausmachen muss, auch wenn man es gerade braucht."
+    },
+    {
+     "t": "Ein Gerät mit schwarzem Bildschirm ist aus und braucht keinen Strom."
+    },
+    {
+     "t": "Strom kommt aus der Steckdose und geht nicht aus."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Ideenkarten mit Zeichen für Kinder, die noch mühsam schreiben",
+     "art": "diff"
+    },
+    {
+     "t": "Knifflige Fälle für schnelle Paare",
+     "art": "diff"
+    },
+    {
+     "t": "Satzanfang „Das ist unnötig, weil …“ vorsprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Route, Aufsicht und Ausgangszeit mit den Nachbarklassen absprechen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann auf dem Lerngang mit den Detektivzetteln mit einem passenden Grund Geräte und Lampen als nötig oder unnötig eingeschaltet beurteilen.",
+   "Der Schüler kann mit Papier und Stiften im Partnerteam gut sichtbar und verständlich ein Hinweisschild für eine Stelle im Schulhaus gestalten.",
+   "Der Schüler kann an zwei Beispielen in eigenen Worten erklären, warum man sparen kann, ohne zu frieren oder im Dunkeln zu sitzen.",
+   "Der Schüler kann nach dem Dienstplan zuverlässig eine Aufgabe im Energieteam übernehmen."
+  ],
+  "vorher": [
+   {
+    "t": "Route festlegen und prüfen, wo dort Lampen, Fenster, Geräte und Heizkörper sind; Schulleitung und Nachbarklassen wegen des Gangs informieren",
+    "tage": 3
+   },
+   {
+    "t": "Detektivzettel, Ideenkarten und Dienstplan drucken und schneiden, Haftstreifen ankleben",
+    "tage": 1
+   },
+   {
+    "t": "Vor der Stunde im Flur und Waschraum je ein Licht brennen lassen und prüfen, ob Heizung und Beamer für die Einstiegsszene bereit sind",
+    "tage": 0
+   },
+   {
+    "t": "Nach einer Woche die Strichliste mit dem Zählteam auswerten",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Detektivzettel nötig und unnötig",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "nötig",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200' width='200' height='200' fill='none' stroke='%23222' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='30' y='20' width='140' height='150' rx='8'/%3E%3Cpath d='M60 100l28 30 52-65' stroke='%231e8449' stroke-width='12'/%3E%3C/svg%3E",
+      "n": 3
+     },
+     {
+      "v": "unnötig",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200' width='200' height='200' fill='none' stroke='%23222' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='30' y='20' width='140' height='150' rx='8'/%3E%3Cpath d='M65 60L135 130M135 60L65 130' stroke='%23c0392b' stroke-width='12'/%3E%3C/svg%3E",
+      "n": 3
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Schildideen als Hilfe",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Letzter macht das Licht aus!",
+      "r": "",
+      "bild": "zeichen:gut"
+     },
+     {
+      "v": "Hell draußen? Licht aus!",
+      "r": "",
+      "bild": "zeichen:sonne"
+     },
+     {
+      "v": "Kurz und weit lüften!",
+      "r": "",
+      "bild": "zeichen:wind"
+     },
+     {
+      "v": "Fenster auf? Sag es, damit die Heizung zugedreht wird.",
+      "r": "",
+      "bild": "zeichen:sprechen"
+     },
+     {
+      "v": "Ganz ausschalten, nicht nur schlafen schicken!",
+      "r": "",
+      "bild": "zeichen:gut"
+     },
+     {
+      "v": "Dunkel hier? Licht an. Beim Gehen aus!",
+      "r": "",
+      "bild": "zeichen:fragen"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Knifflige Fälle",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "erw",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "Die Sonne scheint. In der Leseecke hinten ist es trotzdem dunkel. Licht an?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Draußen ist es hell. Im Waschraum gibt es kein Fenster. Licht an?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Alle gehen zur Pause. Draußen ist ein grauer Tag. Licht an lassen?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Es ist kalt, die Heizung läuft. Die Luft ist stickig. Fenster auf?",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Dienstplan und Strichliste",
+    "art": "text",
+    "text": "Unser Energieteam (jeden Tag zwei Paare)\nMontag: Hofpause Paar 1, Schulschluss Paar 2\nDienstag: Hofpause Paar 3, Schulschluss Paar 4\nMittwoch: Hofpause Paar 5, Schulschluss Paar 6\nDonnerstag: Hofpause Paar 7, Schulschluss Paar 8\nFreitag: Hofpause Paar 9, Schulschluss Paar 10\nPaar 11 und 12: Zählteam, rechnet am Freitag die Striche zusammen.\n\nStrichliste: Ein Strich für jede Sache, die unnötig an war.\nMontag:      Licht ____   Geräte ____   Fenster auf bei Heizung ____\nDienstag:      Licht ____   Geräte ____   Fenster ____\nMittwoch:      Licht ____   Geräte ____   Fenster ____\nDonnerstag:      Licht ____   Geräte ____   Fenster ____\nFreitag:      Licht ____   Geräte ____   Fenster ____\n\nDie Fenster schließt die Lehrkraft. Das Team sagt nur Bescheid."
+   },
+   {
+    "id": "k5",
+    "name": "Lösungen zu den kniffligen Fällen",
+    "art": "text",
+    "text": "Leseecke: Licht an ist in Ordnung, wenn man dort sonst schlecht sieht. Oder die Leseecke ans Fenster stellen.\nWaschraum ohne Fenster: Licht an, solange jemand drin ist. Beim Gehen aus.\nPause am grauen Tag: Licht aus, denn niemand braucht es.\nStickige Luft: Ja, lüften ist nötig. Heizung zudrehen, Fenster kurz und weit öffnen, dann wieder schließen."
+   }
+  ]
+ },
+ "blaetter": []
+}

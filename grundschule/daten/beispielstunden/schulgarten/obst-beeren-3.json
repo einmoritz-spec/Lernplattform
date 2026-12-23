@@ -1,0 +1,407 @@
+{
+ "thema": "schulgarten/obst-beeren",
+ "titel": "Rot, gelb, sauer, süß: Welcher Apfel ist unser Liebling?",
+ "kurz": "Die Kinder kosten drei Apfelsorten, zeigen den Geschmack mit Gesichtern und bauen aus Würfeln ein Bild ihrer Lieblingssorte.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Drei Apfelsorten beim Kosten benennen und eigene Geschmacksvorlieben ausdrücken",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "selbst"
+   ],
+   "quelle": {
+    "id": "th26-sg-6",
+    "t": "unterschiedliche Sorten einer Gemüse- oder Obstart benennen und Geschmacksvorlieben entwickeln (z. B. Verkostung von Apfelsorten)"
+   }
+  },
+  "kinderziel": "Heute koste ich drei Äpfel und finde meinen Liebling.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an drei Äpfeln",
+     "mass": "mit zwei Wörtern",
+     "inhalt": "Form und Farbe",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen und ein Farbwort",
+     "erw": "mit Farbe, Größe und Flecken"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Kosten der drei Schnitze",
+     "mass": "mit einer passenden Gesichtskarte",
+     "inhalt": "den Geschmack",
+     "op": "benennen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den Karten „süß“ und „sauer“",
+     "erw": "mit zwei Wörtern, die ein anderes Kind den richtigen Teller erraten lassen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an den drei Würfeltürmen",
+     "mass": "richtig",
+     "inhalt": "den beliebtesten Apfel der Klasse",
+     "op": "ablesen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf den höchsten Turm",
+     "erw": "durch den Vergleich „wie viele mehr“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Luft und am Zweig",
+     "mass": "vorsichtig",
+     "inhalt": "das Pflücken eines Apfels",
+     "op": "vormachen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "gleichzeitig mit der Lehrkraft",
+     "erw": "mit den Wörtern „anheben, drehen, Zweig festhalten“"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Drei Äpfel stellen sich vor",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Erzählen",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Setzt drei Äpfel auf je ein Tuch mit den Punktekarten 1, 2, 3.\nSpricht für sie: „Guten Tag, ich bin Apfel eins. Bin ich wie die anderen?“\nFragt: „Was siehst du? Was ist anders?“\nSagt: „Sie heißen alle Apfel und haben doch eigene Namen. Die bleiben noch geheim.“",
+    "kinder": "Schauen und vergleichen: „Der ist rot.“, „Der hat gelbe Stellen.“, „Der ist kleiner.“\nFühlen reihum an der Schale.\nRaten, ob sie gleich schmecken.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je 1 Apfel Topaz, Pinova, Elstar; 3 Tücher"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tellerzahlen"
+     }
+    ],
+    "kommentar": "Die Äpfel sprechen: So schauen die Kinder genau hin, bevor es ums Essen geht."
+   },
+   {
+    "phase": "Gesichter für den Geschmack",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vormachen",
+     "Lernspiel"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Zeigt Karte für Karte, spricht das Wort und macht das Gesicht vor: süß, sauer, saftig, knackig.\nSpielt: „Ich denke an eine Zitrone.“ Alle zeigen Gesicht und Karte.\nWeitere Beispiele: Honig, Wassermelone, Möhre.\nBittet in der Zeit die Helferin, die Äpfel zu achteln und auf die Teller zu legen.",
+    "kinder": "Sprechen die Wörter und spielen die Gesichter.\nZeigen zu jedem Beispiel auf eine Karte: Zitrone sauer, Honig süß, Melone saftig, Möhre knackig.\nNennen eigene Beispiele.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Geschmacksgesichter"
+     }
+    ],
+    "kommentar": "Wort, Bild und Gesicht zusammen geben allen Kindern eine Sprache für den Geschmack, auch ohne viel Deutsch."
+   },
+   {
+    "phase": "Kosten wie die Profis",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden",
+     "Partnerinterview"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Lässt Hände waschen. Jeder Tisch hat drei Teller 1, 2, 3 und die Gesichterkarten.\nSagt: „Alle nehmen einen Schnitz von Teller 1. Erst riechen, dann beißen, lange kauen, dann auf die Karte zeigen.“\nSchlägt vor Teller 2 und 3 die Klangschale. Dazwischen ein Schluck Wasser.\nFragt: „Welcher war saftig?“",
+    "kinder": "Riechen, kosten und zeigen auf eine Karte.\nSagen dem Partnerkind: „Teller 2 ist sauer.“\nTrinken Wasser und warten auf den Klang.\nMerken sich ihren Liebling.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Geschmacksgesichter"
+     },
+     {
+      "typ": "frei",
+      "name": "je Tisch 3 nummerierte Teller mit je 4 Schnitzen, je Kind 1 Becher Wasser, 1 Klangschale"
+     }
+    ],
+    "kommentar": "Alle kosten gleichzeitig denselben Teller. So bleibt der Vergleich geordnet und die Nummern verhindern, dass der bekannte Name entscheidet.",
+    "auftrag": [
+     "10 Minuten",
+     "Koste drei Äpfel und zeige auf ein Gesicht.",
+     "Am Gruppentisch, mit dem Partnerkind sprechen",
+     "Gesichterkarten auf dem Tisch",
+     "Fertig, wenn du alle drei gekostet hast.",
+     "Partnerkind hört deinen Liebling",
+     "Apfelprobe"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zeigt nach jedem Teller auf „süß“ oder „sauer“."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Beschreibt heimlich einen Teller mit zwei Wörtern, das Partnerkind rät die Nummer."
+     },
+     {
+      "n": "Früher fertig",
+      "t": "Legt die Apfelreste in die Schale und malt das Gesicht zum Liebling auf einen Zettel."
+     }
+    ]
+   },
+   {
+    "phase": "Unser Würfelturm",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Präsentation"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Stellt die drei Punktekarten nebeneinander.\nSagt: „Nimm einen Würfel. Stecke ihn auf den Turm von deinem Liebling.“ Ruft Tisch für Tisch.\nStellt die Türme nebeneinander: „Welcher ist am höchsten? Wie viele mehr?“\nZählt mit allen, legt Zehnerstangen daneben, wenn ein Turm höher als zehn ist.",
+    "kinder": "Stecken der Reihe nach einen Würfel auf.\nVergleichen und zählen: „Turm 2 hat drei mehr.“\nBei Gleichstand: „Beide sind beliebt.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tellerzahlen"
+     },
+     {
+      "typ": "frei",
+      "name": "24 Steckwürfel in einer Farbe"
+     }
+    ],
+    "kommentar": "Jeder Würfel ist ein Kind. Das Säulenbild entsteht vor den Augen aller und wird durch Zählen gelesen."
+   },
+   {
+    "phase": "Reflexion: Namen und Pflücken",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Lüftet das Geheimnis: Namensschilder hinter die Zahlen. Alle sprechen die Namen und klatschen die Silben.\nFragt: „Welchen Apfel soll die Schulküche öfter kaufen?“\nZeigt am Zweig: Eine Hand hält den Zweig, die andere hebt den Apfel an und dreht ihn zur Seite. Nicht reißen.\nDaumenprobe: „Ich kann sagen, wie mein Apfel schmeckt.“",
+    "kinder": "Sprechen und klatschen: To-paz, Pi-no-va, Els-tar.\nZeigen auf den höchsten Turm.\nPflücken in der Luft mit, drei Kinder machen es am Zweig vor.\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Zweig mit angebundenem Apfel oder ein Apfelbaum, 3 Namensschilder"
+     }
+    ],
+    "kommentar": "Erst am Ende kommen die Namen, so hängt an jedem Namen ein Geschmack. Die Pflückbewegung verbindet die Probe mit dem Baum."
+   }
+  ],
+  "material": "Äpfel: je 4 Stück Topaz, Pinova und Elstar, dazu je 1 Vorzeigeapfel (oder drei andere Sorten aus der Region)\n18 Teller (je Tisch 3), 24 Becher Wasser, 1 Schneidebrett, 1 Messer (nur Erwachsene)\n24 Steckwürfel, 3 Tücher, 3 Namensschilder, Klangschale, 1 Zweig mit Apfel, 1 Schale für Reste, einige Zettel und Stifte",
+  "notizen": "Didaktischer Schwerpunkt\n– Kern: Apfel ist nicht gleich Apfel. Sorten sehen verschieden aus und schmecken verschieden.\n– Jede Vorliebe gilt. Kein Apfel ist der richtige.\nDifferenzierung\n– Basis: zwei Gesichtskarten, zeigen statt sprechen.\n– Erweitert: Ratespiel mit zwei Wörtern, „wie viele mehr“.\n– Alle kosten, stecken einen Würfel und pflücken mit.\nSicherheit\n– Vorher Allergien erfragen. Kinder mit Apfelallergie riechen, beschreiben die Schale und setzen den Würfel nach Aussehen.\n– Hände waschen, Äpfel abspülen, nur Erwachsene schneiden. Nie beim Gehen essen.\nWenn die Zeit knapp wird\n– Nur zwei Sorten kosten, die Pflückbewegung machen alle nur in der Luft.\nPlan B\n– Ohne Helferin die Äpfel erst beim Händewaschen achteln, damit sie nicht lange braun werden.",
+  "sachanalyse": "Sorten vergleichen\n– Bei einer Apfelverkostung werden die Sorten mit Nummern gekennzeichnet, angesehen und gekostet, die Namen kommen danach [[lkbm 4.15]]\n– Eine Verkostung hilft, gemeinsam eine Sorte für den Garten auszuwählen [[lkbm 4.15]]\n– Topaz ist ab September reif zum Genießen, Pinova ab Oktober, beide halten sich bis in den Januar [[lkb 100]]\n– Beide Sorten werden wenig von Pilzkrankheiten befallen [[lkb 100]]\nErnten und aufbewahren\n– Zum Pflücken drückt man den Apfel vorsichtig zur Seite oder nach oben und hält mit der anderen Hand den Zweig [[lkb 100]]\n– Reißt der Fruchtstiel aus, können Schäden entstehen, die bald zu Fäulnis führen [[slkern]]\n– Fäulnis geht von einem Apfel auf die anderen über [[lkb 100]]\n– Beeren enthalten viel mehr Vitamin C als Äpfel und Birnen [[lkb 101–102]]",
+  "lernvoraussetzungen": "Die Kinder kennen Äpfel als Obst und können Farben benennen. Lesen ist nicht nötig. Zählen bis 20 gelingt mit Hilfe.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Farben benennen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "probieren, warten und nichts schlechtmachen, was andere mögen",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "Dinge abzählen",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Alle Äpfel schmecken gleich."
+    },
+    {
+     "t": "Die rote Farbe zeigt, dass ein Apfel süß ist."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Zwei Gesichtskarten und Zeigen für Kinder mit wenig Sprache",
+     "art": "diff"
+    },
+    {
+     "t": "Ratespiel und Turmvergleich für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Geschmackswörter mit Gesicht einführen und oft wiederholen",
+     "art": "sprache"
+    },
+    {
+     "t": "Wasser zwischen den Proben bereitstellen",
+     "art": "material"
+    },
+    {
+     "t": "Gemeinsames Kosten auf Klang",
+     "art": "methode"
+    },
+    {
+     "t": "Helferin zum Schneiden anfragen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können an drei Äpfeln mit zwei Wörtern Form und Farbe beschreiben.",
+   "Die Schülerinnen und Schüler können beim Kosten der drei Schnitze mit einer passenden Gesichtskarte den Geschmack benennen.",
+   "Die Schülerinnen und Schüler können an den drei Würfeltürmen richtig den beliebtesten Apfel der Klasse ablesen.",
+   "Die Schülerinnen und Schüler können in der Luft und am Zweig vorsichtig das Pflücken eines Apfels vormachen."
+  ],
+  "vorher": [
+   {
+    "t": "Eltern nach Apfelallergien fragen und eine helfende Person zum Schneiden suchen",
+    "tage": 7
+   },
+   {
+    "t": "Drei gut unterscheidbare Sorten besorgen und selbst kosten",
+    "tage": 3
+   },
+   {
+    "t": "Karten drucken, Namensschilder schreiben, Apfel an den Zweig binden",
+    "tage": 1
+   },
+   {
+    "t": "Äpfel abspülen, Teller mit 1, 2 und 3 Punkten beschriften und auf die Tische stellen, Wasser einschenken",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Geschmacksgesichter",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 7,
+    "liste": [
+     {
+      "v": "süß",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='3' stroke-linecap='round'%3E%3Ccircle cx='50' cy='50' r='40'/%3E%3Ccircle cx='36' cy='40' r='3'/%3E%3Ccircle cx='64' cy='40' r='3'/%3E%3Cpath d='M30 60q20 22 40 0'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "sauer",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='3' stroke-linecap='round'%3E%3Ccircle cx='50' cy='50' r='40'/%3E%3Cpath d='M28 34l14 6-14 6M72 34l-14 6 14 6M34 70l8-7 8 7 8-7 8 7'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "saftig",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='3' stroke-linecap='round'%3E%3Ccircle cx='50' cy='50' r='40'/%3E%3Ccircle cx='36' cy='40' r='3'/%3E%3Ccircle cx='64' cy='40' r='3'/%3E%3Cpath d='M32 60q18 16 36 0M66 66q10 12 3 17q-8 0-3-17'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "knackig",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='3' stroke-linecap='round'%3E%3Ccircle cx='50' cy='50' r='40'/%3E%3Ccircle cx='36' cy='40' r='3'/%3E%3Ccircle cx='64' cy='40' r='3'/%3E%3Cpath d='M30 58h40v14H30zM43 58v14M57 58v14M6 20l8 6M94 20l-8 6'/%3E%3C/svg%3E"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Tellerzahlen",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "1",
+      "r": "",
+      "bild": "punkte:1"
+     },
+     {
+      "v": "2",
+      "r": "",
+      "bild": "punkte:2"
+     },
+     {
+      "v": "3",
+      "r": "",
+      "bild": "punkte:3"
+     }
+    ]
+   }
+  ]
+ },
+ "blaetter": []
+}

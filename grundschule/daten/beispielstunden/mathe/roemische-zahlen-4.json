@@ -1,0 +1,535 @@
+{
+ "thema": "mathe/roemische-zahlen",
+ "titel": "Post aus Ägypten: Darf man Zahlzeichen durcheinanderwerfen?",
+ "kurz": "Mit Bügeln, Strichen und einem Schüttelversuch finden die Kinder heraus, dass bei unseren Ziffern der Platz zählt und 34 nicht 43 ist.",
+ "klasse": "2",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "quellenThemen": [
+  "mathe/zahlenraum-100"
+ ],
+ "plan": {
+  "grobziel": "Zahlen mit Bügeln und Strichen und mit Ziffern darstellen und die beiden Schreibweisen vergleichen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Zahl und Operation",
+   "quelle": {
+    "id": "th26-m-2",
+    "t": "Zahldarstellungen zueinander in Beziehung setzen und Darstellungswechsel vornehmen"
+   }
+  },
+  "amk": [
+   "Mathematisch darstellen",
+   "Mathematisch argumentieren"
+  ],
+  "kinderziel": "Heute finde ich heraus, warum bei unseren Zahlen der Platz wichtig ist.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "auf der Tontafel mit Hilfe von Zehnerstangen und Würfeln",
+     "mass": "richtig",
+     "inhalt": "Zahlen aus Bügeln und Strichen",
+     "op": "lesen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "durch Tauschen jeder Stange gegen einen Bügel",
+     "erw": "ohne Material, auch mit einem Zeichen für 100"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in Knete",
+     "mass": "sorgfältig",
+     "inhalt": "eine zweistellige Zahl mit Bügeln und Strichen",
+     "op": "darstellen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "zuerst mit Zehnerstangen und Würfeln legen, dann ritzen",
+     "erw": "als Zahlenrätsel für das Partnerkind, auch mit 105"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Schüttelversuch",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum 34 und 43 bei unseren Ziffern verschiedene Zahlen sind"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf den Platz der Zehner und Einer",
+     "erw": "mit dem Satz, was bei den Zeichen gezählt wird und bei den Ziffern der Platz sagt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Beispiel der Zahl 99",
+     "mass": "begründet",
+     "inhalt": "die beiden Schreibweisen",
+     "op": "vergleichen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "durch Legen aller Zeichen und Zählen",
+     "erw": "mit einem Vorteil und einem Nachteil jeder Schreibweise"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Post aus Ägypten",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vorlesen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Öffnet ein Paket und legt eine Tontafel mit 3 Bügeln und 4 Strichen in die Mitte.\nLiest den Begleitbrief vor und wartet.\nFragt: „Was könnte das Zeichen mit dem Bogen bedeuten? Was der Strich?“\nLegt 3 Zehnerstangen und 4 Würfel daneben: „Passt das zusammen?“",
+    "kinder": "Vermuten: „Eins, zwei, drei …“ „Der Strich ist eins.“ „Der Bügel ist zehn.“\nOrdnen jedem Bügel eine Stange und jedem Strich einen Würfel zu.\nLesen: „34.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Begleitbrief"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tontafel zum Entziffern"
+     },
+     {
+      "typ": "frei",
+      "name": "3 Zehnerstangen, 4 Einerwürfel"
+     }
+    ],
+    "kommentar": "Die Kinder knacken die Zeichen selbst. Das Zehnermaterial prüft die Vermutung."
+   },
+   {
+    "phase": "Tontafeln schreiben und entziffern",
+    "min": 13,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Lernspiel"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Zeigt, wie man mit dem Stäbchen Bügel und Striche in Knete ritzt.\nSagt: „Zieh eine Zahlenkarte, verdeckt. Ritze die Zahl. Dein Partnerkind liest sie und schreibt sie mit unseren Ziffern.“\nWer mag, darf auch eine eigene Zahl nehmen, zum Beispiel sein Alter.\nGeht herum und fragt: „Wo sind die Zehner? Muss der Bügel vorn stehen?“",
+    "kinder": "Ritzen abwechselnd Zahlen in Knete.\nLesen die Tafel des anderen Kindes, legen bei Bedarf nach und schreiben die Zahl auf einen Zettel.\nVergleichen mit der Zahlenkarte.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Kind Knete, 1 Holzstäbchen, 2 Zettel; je Paar Zehnerstangen und Würfel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Zahlenkarten (Basis)"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Zahlenkarten (Erweitert)"
+     }
+    ],
+    "kommentar": "Schreiben und Lesen im Wechsel übt den Weg zwischen beiden Darstellungen in beide Richtungen.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zahl zuerst mit Zehnerstangen und Würfeln legen, dann jede Stange als Bügel und jeden Würfel als Strich ritzen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Karten bis 99 direkt ritzen. Für 100 ein Zeichen erfinden, 105 damit ritzen und erklären, wofür wir die 0 brauchen."
+     }
+    ],
+    "auftrag": [
+     "13 Minuten",
+     "Ritzt Zahlen als Bügel und Striche und entziffert sie.",
+     "Zu zweit, abwechselnd",
+     "Zahlenkarten, Zehnerstangen und Würfel",
+     "Fertig, wenn jedes Kind zwei Zahlen geritzt und zwei gelesen hat.",
+     "Vergleich mit der Zahlenkarte",
+     "Tontafeln"
+    ]
+   },
+   {
+    "phase": "Der Schüttelversuch",
+    "min": 10,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Legt 34 mit Zeichenkärtchen, schüttelt sie im Becher und kippt sie wild aus: „Welche Zahl ist es jetzt?“\nLässt die Paare dasselbe mit ihren Zeichen tun, dann mit den Ziffernkarten 3 und 4.\nFragt: „Was bleibt gleich? Was ändert sich?“\nSchreibt 34 und 43 untereinander und legt darunter die passenden Stangen.",
+    "kinder": "Schütteln die Zeichen und zählen nach: immer 34.\nSchütteln die Ziffern und erhalten 34 oder 43.\nSagen: „Bei den Zeichen zählt man nur. Bei den Ziffern kommt es auf den Platz an.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Zeichen- und Ziffernkärtchen"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar 1 Becher"
+     }
+    ],
+    "kommentar": "Derselbe Versuch mit beiden Schreibweisen zeigt den Unterschied am eigenen Tun.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Kärtchen schütteln, dann die Bügel zu den Stangen legen und zählen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Vorher vorhersagen, was passiert, und danach begründen, warum die Bügel nicht wandern müssen."
+     }
+    ],
+    "auftrag": [
+     "6 Minuten",
+     "Schüttelt erst die Zeichen, dann die Ziffern, und lest jedes Mal die Zahl.",
+     "Zu zweit",
+     "Stangen und Würfel",
+     "Fertig, wenn beide Versuche dreimal gemacht sind.",
+     "Im Kreis berichten",
+     "Schüttelversuch"
+    ]
+   },
+   {
+    "phase": "Schreibwettfrage: 99",
+    "min": 6,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Fragt: „Wie viele Zeichen braucht man für 99 auf Ägyptisch? Wie viele bei uns? Schätzt erst.“\nLässt je zwei Paare 9 Bügel und 9 Striche zusammenlegen.\nFragt: „Was ist praktisch an den Bügeln, was an unseren Ziffern?“",
+    "kinder": "Schätzen, legen und zählen: 18 Zeichen gegen 2 Ziffern.\nSagen: „Die Zeichen kann man leicht lesen, aber sie dauern lange.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Zeichen- und Ziffernkärtchen"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel"
+     }
+    ],
+    "kommentar": "An einer großen Zahl wird sichtbar, warum der Stellenwert Schreibarbeit spart."
+   },
+   {
+    "phase": "Reflexion: Unser Platz-Satz",
+    "min": 8,
+    "soz": [
+     "ea",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Exit-Ticket",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Malt 7 Bügel und 2 Striche durcheinander an die Tafel: „Schreib die Zahl mit Ziffern auf einen Zettel.“\nSammelt ein und fragt: „Darf man Ziffern auch durcheinanderwerfen? Warum nicht?“\nSchreibt den Satz der Kinder an: „Bei uns sagt der Platz, was die Ziffer wert ist.“",
+    "kinder": "Schreiben 72.\nBegründen: „Sonst wird aus 72 die 27. Das sind nicht gleich viele.“\nLesen den Satz gemeinsam.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "frei",
+      "name": "Zettel"
+     }
+    ],
+    "kommentar": "Der Zettel zeigt, ob das Kind die Zahl trotz falscher Reihenfolge nach Werten liest."
+   }
+  ],
+  "material": "1 Paket, 1 Tontafel oder die Karte „Tontafel“, 3 Zehnerstangen und 4 Würfel für den Kreis\nje Kind Knete, Unterlage, 1 Holzstäbchen, 3 Zettel\nje Paar 9 Zehnerstangen, 9 Einerwürfel, 1 Becher",
+  "vorher": [
+   {
+    "t": "Zahlenkarten, Zeichen- und Ziffernkärtchen drucken und in Umschläge je Paar legen",
+    "tage": 2
+   },
+   {
+    "t": "Eine Tontafel aus Salzteig mit 3 Bügeln und 4 Strichen ritzen oder die Karte drucken",
+    "tage": 2
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Begleitbrief",
+    "art": "text",
+    "text": "Liebe Klasse,\nvor mehr als tausend Jahren schrieben die Menschen in Ägypten Zahlen mit kleinen Bildern.\nHier ist so eine Tafel. Sie zeigt, wie viele Körbe mit Feigen im Lager stehen.\nKönnt ihr sie lesen?"
+   },
+   {
+    "id": "k2",
+    "name": "Tontafel zum Entziffern",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 440 260' width='440' height='260' fill='none' stroke='black' stroke-width='9' stroke-linecap='round'%3E%3Crect x='6' y='6' width='428' height='248' rx='30' stroke-width='5'/%3E%3Cpath d='M40 170V110a27 27 0 0 1 54 0V170'/%3E%3Cpath d='M115 170V110a27 27 0 0 1 54 0V170'/%3E%3Cpath d='M190 170V110a27 27 0 0 1 54 0V170'/%3E%3Cpath d='M295 85V170'/%3E%3Cpath d='M325 85V170'/%3E%3Cpath d='M355 85V170'/%3E%3Cpath d='M385 85V170'/%3E%3C/svg%3E",
+      "r": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Zahlenkarten (Basis)",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "basis",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "13",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "21",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "34",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "40",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "52",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "26",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Zahlenkarten (Erweitert)",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "erw",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "48",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "67",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "70",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "89",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "99",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "105",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Zeichen- und Ziffernkärtchen",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' width='100' height='100'%3E%3Cpath d='M20 85V45a30 30 0 0 1 60 0V85' fill='none' stroke='black' stroke-width='11' stroke-linecap='round'/%3E%3C/svg%3E",
+      "n": 9,
+      "r": ""
+     },
+     {
+      "v": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' width='100' height='100'%3E%3Cpath d='M50 15V85' stroke='black' stroke-width='11' stroke-linecap='round'/%3E%3C/svg%3E",
+      "n": 9,
+      "r": ""
+     },
+     {
+      "v": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' width='100' height='100'%3E%3Ctext x='50' y='80' font-family='sans-serif' font-size='88' font-weight='bold' text-anchor='middle'%3E3%3C/text%3E%3C/svg%3E",
+      "r": ""
+     },
+     {
+      "v": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' width='100' height='100'%3E%3Ctext x='50' y='80' font-family='sans-serif' font-size='88' font-weight='bold' text-anchor='middle'%3E4%3C/text%3E%3C/svg%3E",
+      "r": ""
+     }
+    ]
+   },
+   {
+    "id": "k6",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "34 = 3 Bügel und 4 Striche\nReihenfolge egal: Es wird gezählt.\n\n34 ist nicht 43.\nBei uns sagt der Platz, was die Ziffer wert ist.\n\n99: 18 Zeichen oder 2 Ziffern\n\nExit-Aufgabe: 7 Bügel und 2 Striche, Lösung 72."
+   }
+  ],
+  "sachanalyse": "Zeichen für Zahlen in Ägypten\n– Für 1, 10, 100 und 1000 gab es eigene Bildzeichen, für die Eins den Strich und für die Zehn den Bügel [[mactaeg]] [[maaaeg]]\n– Ein Zeichen wurde ein- bis neunmal wiederholt, geordnet nach fallendem Wert [[mactaeg]] [[maaaeg]]\n– Das ist ein Additionssystem ohne Stellenwert [[mactaeg]] [[maaaeg]]\n– Der Vergleich mit einem solchen System hilft, unser Stellenwertsystem besser zu verstehen [[maaaeg]]\nUnsere Ziffern\n– Die Position einer Ziffer bestimmt ihren Stellenwert, die Werte steigen von rechts nach links [[pkarsv 30]]\n– Die Ziffer selbst gibt an, wie viele Bündel einer Stelle es sind [[pkarsv 30]]\n– Als unsere Ziffern neu waren, fielen vor allem der Stellenwert und die Null schwer [[adfrz]]\n– Die Null steht für nichts, kann aber den Wert einer Ziffer verzehnfachen [[adfrz]]",
+  "lernvoraussetzungen": "Die Kinder lesen und schreiben Zahlen bis 100 und kennen Zehnerstangen und Einerwürfel.",
+  "lv": {
+   "vw": [
+    {
+     "t": "eine zweistellige Zahl mit Zehnern und Einern legen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "Zehner und Einer einer Zahl benennen",
+     "kb": "sach",
+     "tz": [
+      3,
+      4
+     ]
+    },
+    {
+     "t": "zu zweit abwechselnd arbeiten",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Der Bügel muss immer links stehen, sonst ist es eine andere Zahl."
+    },
+    {
+     "t": "34 und 43 sind dasselbe, weil dieselben Ziffern darin vorkommen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Legen vor dem Ritzen für unsichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Zeichen für 100 und die Frage nach der Null für sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter Zeichen, Ziffer und Platz am Material klären",
+     "art": "sprache"
+    },
+    {
+     "t": "Knete und Kärtchen in Schalen je Paar bereitlegen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "notizen": "Didaktischer Schwerpunkt\n– Bei Bügel und Strich zählt, wie viele Zeichen da sind. Bei unseren Ziffern zählt auch der Platz.\n– Die ägyptischen Zeichen sind nur der Spiegel. Keine römischen Zahlen, keine weiteren Zeichen lernen.\nZur Ordnung\n– Die Ägypter schrieben geordnet, größere Zeichen zuerst. Zum Lesen braucht man die Ordnung aber nicht. Beides darf gesagt werden.\n– Der Brief ist eine erfundene Geschichte.\nLösungen\n– Tafel: 34. 99: 9 Bügel und 9 Striche. 105: das eigene Hunderterzeichen und 5 Striche, bei uns braucht die leere Zehnerstelle die 0.\nDifferenzierung\n– Basis: erst legen, dann ritzen, Stange gegen Bügel.\n– Erweitert: bis 99 und 105. Alle schütteln, schätzen und schreiben den Zettel.\nSicherheit\n– Nichts in den Mund, Stäbchen stumpf. Hände waschen.\nFrühe Paare\n– Ein Rätsel für ein anderes Paar ritzen: die Zahl mit genau 10 Zeichen, die am größten ist. Lösung 91.\nWenn die Zeit knapp wird\n– Die 99 nur an der Tafel zeigen.",
+  "ziele": [
+   "Der Schüler kann auf der Tontafel mit Hilfe von Zehnerstangen und Würfeln richtig Zahlen aus Bügeln und Strichen lesen.",
+   "Der Schüler kann in Knete sorgfältig eine zweistellige Zahl mit Bügeln und Strichen darstellen.",
+   "Der Schüler kann am Schüttelversuch mit eigenen Worten erklären, warum 34 und 43 bei unseren Ziffern verschiedene Zahlen sind.",
+   "Der Schüler kann am Beispiel der Zahl 99 begründet die beiden Schreibweisen vergleichen."
+  ]
+ },
+ "blaetter": []
+}

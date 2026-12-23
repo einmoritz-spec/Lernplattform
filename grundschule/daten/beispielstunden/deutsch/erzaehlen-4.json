@@ -1,0 +1,551 @@
+{
+ "thema": "deutsch/erzaehlen",
+ "titel": "Erzählcafé: Geschichten, die in keinem Buch stehen",
+ "kurz": "Aus einer erfragten Begebenheit werden drei Erzählbilder, eine Probe und ein Auftritt mit Stimme, Blick und Pause vor Gästen.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Übung",
+ "plan": {
+  "grobziel": "Eine erfragte Begebenheit mit bewusst gestalteter Stimme, mit Blick und Pausen frei vor Gästen erzählen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "selbst"
+   ],
+   "kb": "Sprechen",
+   "quelle": {
+    "id": "th26-d-2",
+    "t": "ihr Sprechen bewusst gestalten"
+   }
+  },
+  "grobziel2": "Geschichten anderer aufmerksam anhören und dazu eigene Erinnerungen und Eindrücke mitteilen",
+  "grobMeta2": {
+   "th": [
+    "sozial",
+    "methode"
+   ],
+   "kb": "Zuhören",
+   "quelle": {
+    "id": "th26-d-6",
+    "t": "in verschiedenen, überschaubaren Hörsituationen aktiv und sinnverstehend zuhören"
+   }
+  },
+  "kinderziel": "Ich mache aus einer gehörten Geschichte meine eigene und erzähle sie Gästen.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit drei selbst gemalten Erzählbildern",
+     "mass": "ohne abzulesen",
+     "inhalt": "eine erfragte Begebenheit",
+     "op": "erzählen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "mit fest geübtem erstem und letztem Satz",
+     "erw": "in der Ich-Form der Person, die die Begebenheit erlebt hat"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an der selbst gewählten Höhepunktstelle",
+     "mass": "deutlich hörbar",
+     "inhalt": "die Stimme, eine Pause und den Blick",
+     "op": "einsetzen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "II",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "mit einer Pause vor dem Höhepunktsatz und einem Blick in die Runde",
+     "erw": "mit wechselndem Tempo, wörtlicher Rede und passender Mimik"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Probe zu dritt",
+     "mass": "mit einem Lob und einem Tipp",
+     "inhalt": "Rückmeldung zu Stimme und Blick",
+     "op": "geben"
+    },
+    "th": [
+     "sozial",
+     "methode"
+    ],
+    "ab": "III",
+    "kb": "Zuhören",
+    "diff": {
+     "an": true,
+     "basis": "mit den Satzanfängen der Beobachtungskarte",
+     "erw": "mit Verweis auf eine bestimmte Stelle der Erzählung"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "im Erzählcafé",
+     "mass": "höflich und zum Gehörten passend",
+     "inhalt": "eine eigene Erinnerung oder einen Eindruck",
+     "op": "mitteilen"
+    },
+    "th": [
+     "sozial",
+     "sach"
+    ],
+    "ab": "II",
+    "kb": "Zuhören",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Das erinnert mich an …“",
+     "erw": "als Gastgeber und dabei zur nächsten Geschichte überleiten"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Aktivierungsphase: Zweimal dieselbe Geschichte",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Erzählt die Begebenheit „Die Gans am Gartentor“ zuerst leiernd, mit Blick auf den Boden und ohne Pause.\nErzählt sie gleich noch einmal lebendig: Blick in die Runde, leise am Tor, Pause vor „Und dann“.\nFragt: „Es waren dieselben Wörter. Was war anders?“ Lässt erst still denken, dann zu zweit flüstern.\nHält an der Tafel fest: Stimme, Blick, Pause.\nKündigt an: „Am Ende erzählt ihr in unserem Erzählcafé.“",
+    "kinder": "Hören beide Fassungen.\nDenken nach, flüstern zu zweit und vergleichen: „Beim zweiten Mal hast du uns angeschaut.“, „Vor dem Schluss war es still, da wollte ich wissen, was kommt.“\nNennen Stimme, Blick und Pause.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Die Gans am Gartentor"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Gleicher Wortlaut, andere Wirkung: So wird sichtbar, dass Gestaltung zum Erzählen gehört und lernbar ist.",
+    "kommentarAp": "Die Lehrkraft erzählt etwas Eigenes und macht sich selbst zum ersten Gast. Das lädt ein."
+   },
+   {
+    "phase": "Planungsphase: Meine drei Erzählbilder",
+    "min": 15,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Vormachen",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Zeigt am eigenen Beispiel drei Bilder ohne Schrift: Tor, fauchende Gans, ich auf der Mauer.\nSagt: „Jede Karte ein Bild: Anfang, Höhepunkt, Ende. Strichmännchen reichen.“\nLegt mit einem roten Punkt fest, wo die Pause kommt.\nGeht herum, fragt: „Welcher Moment ist der spannendste?“",
+    "kinder": "Schauen auf ihre Interviewnotizen.\nMalen drei Bilder und setzen einen roten Punkt vor die Höhepunktstelle.\nLegen die Notizen danach weg.\nWer fertig ist, erzählt die Bilder leise sich selbst.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Erzählbilder-Karten"
+     },
+     {
+      "typ": "frei",
+      "name": "Interviewzettel, Buntstifte, rote Klebepunkte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Frag nach: Interviewkarte"
+     }
+    ],
+    "kommentar": "Bilder statt Text verhindern das Aufsagen. Das Kind muss die Sätze beim Erzählen selbst bilden und macht die Geschichte so zu seiner eigenen.",
+    "kommentarAp": "Wer zu Hause nichts erfragen konnte, wählt eine Begebenheit eines Erwachsenen der Schule. Niemand steht ohne Stoff da.",
+    "auftrag": [
+     "15 Minuten",
+     "Male Anfang, Höhepunkt und Ende und setze die Pause.",
+     "Allein",
+     "Interviewzettel, Beispielbilder",
+     "Fertig, wenn drei Bilder und ein roter Punkt da sind.",
+     "Kurzer Blick der Lehrkraft",
+     "Drei Erzählbilder"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Übt den ersten und letzten Satz, bis beide ohne Stocken gelingen, und schreibt sie klein auf die Rückseite der Karten."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Überlegt, wie die Geschichte aus der Sicht der erlebenden Person in Ich-Form klingt."
+     }
+    ]
+   },
+   {
+    "phase": "Probephase: Erzählen, hören, Tipp",
+    "min": 20,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erzählen",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     1,
+     2,
+     3
+    ],
+    "lehrer": "Bildet 8 Dreiergruppen mit drei Rollen: Erzählen, Stimme hören, Blick sehen.\nSagt: „Drei Runden zu 6 Minuten: 3 Minuten erzählen, 2 Minuten Lob und Tipp, 1 Minute Höhepunkt noch einmal.“\nStellt den Timer und wechselt die Rollen.\nHört in den Gruppen mit und macht leises Erzählen vor, wenn es laut wird.",
+    "kinder": "Erzählen mit ihren drei Bildern.\nHören und schauen mit der Beobachtungskarte.\nSagen: „Gelobt: Deine Pause war gut. Tipp: Schau öfter hoch.“\nWiederholen die Höhepunktstelle und probieren den Tipp aus.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Beobachtungskarten"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     },
+     {
+      "typ": "frei",
+      "name": "Erzählbilder"
+     }
+    ],
+    "kommentar": "Ein Lob und ein Tipp zu nur zwei Dingen halten die Rückmeldung handhabbar. Die sofortige Wiederholung macht sie wirksam.",
+    "kommentarAp": "Die kleine Gruppe ist der geschützte Übungsraum vor dem Auftritt.",
+    "auftrag": [
+     "20 Minuten",
+     "Erzähle, hör die Rückmeldung und probiere den Höhepunkt neu.",
+     "In der Dreiergruppe mit wechselnden Rollen",
+     "Beobachtungskarten",
+     "Fertig nach drei Runden.",
+     "Die Gruppe sagt, ob der Tipp gelungen ist",
+     "Probe fürs Erzählcafé"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Darf die Bilder beim Erzählen vor sich liegen lassen und beginnt mit dem geübten Satz."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Erzählt in Ich-Form, baut wörtliche Rede ein und benennt in der Rückmeldung die genaue Stelle."
+     }
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Café aufbauen",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [],
+    "lehrer": "Gibt Aufträge: Tische zu 6 Café-Tischen stellen, Tischschild, Karaffe Wasser und Becher.\nRuft die Gäste herein und begrüßt sie.",
+    "kinder": "Rücken Tische, decken ein, holen Gäste an der Tür ab.\nStrecken sich und atmen dreimal tief.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tischschilder 1 bis 6, Wasser, Becher"
+     }
+    ],
+    "kommentar": "Kurze Bewegung vor dem Auftritt und ein echter Rahmen für echte Zuhörer.",
+    "kommentarAp": "Wer Gäste empfängt, gibt dem Anlass Gewicht."
+   },
+   {
+    "phase": "Erzählphase: Unser Erzählcafé",
+    "min": 30,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erzählen",
+     "Erzählkreis"
+    ],
+    "tz": [
+     1,
+     2,
+     4
+    ],
+    "lehrer": "Erklärt: „An jedem Tisch sitzen vier Kinder. In Runde A erzählen die beiden mit den Zahlen 1 und 2, die 3 und 4 gehen als Gäste zum nächsten Tisch. Nach 13 Minuten tauschen wir.“\nVerteilt die Gäste an die Tische. Sind weniger als sechs Erwachsene da, hat eben ein Tisch nur Kindergäste.\nGibt ein leises Zeichen zum Wechsel nach jeder Geschichte.\nHört zu und greift nur ein, wenn jemand stockt: „Schau auf dein nächstes Bild.“",
+    "kinder": "Erzählen nacheinander, je etwa 3 Minuten.\nZuhörende Kinder und Gäste sagen danach, woran sie sich erinnert fühlen.\nTauschen nach Runde A die Rollen: Erzählende werden zu Gästen.\nWer früher fertig ist, fragt den Gast: „Haben Sie so etwas auch erlebt?“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Gastgeberkarte"
+     },
+     {
+      "typ": "frei",
+      "name": "Erzählbilder, Wasser"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Echte Zuhörer geben dem Erzählen einen Anlass. Die Gegenerinnerung zeigt, dass die Geschichte angekommen ist.",
+    "kommentarAp": "Alle erzählen am kleinen Tisch statt vor der ganzen Klasse. Die Gäste erleben die Kinder als Gastgeber.",
+    "auftrag": [
+     "30 Minuten",
+     "Erzähle deine Geschichte und höre als Gast die anderen.",
+     "An Café-Tischen mit vier Kindern und Gästen",
+     "Erzählbilder, Satzanfänge an der Tafel",
+     "Fertig, wenn jedes Kind einmal erzählt und zweimal zugehört hat.",
+     "Gäste sagen, was sie behalten haben",
+     "Erzählcafé"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Erzählt mit den drei Bildern auf dem Tisch. Als Gast genügt „Das erinnert mich an …“."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Erzählt in Ich-Form. Ein Kind je Tisch ist zusätzlich Gastgeber und leitet mit der Karte zur nächsten Geschichte über."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Was nehmen wir mit?",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Zielscheibe"
+    ],
+    "tz": [
+     2,
+     3,
+     4
+    ],
+    "lehrer": "Bittet zwei Gäste, je eine Sache zu nennen, die sie behalten haben.\nFragt die Kinder: „Wann war es an eurem Tisch ganz still? Was hat die Erzählerin oder der Erzähler da gemacht?“\nLässt auf der Zielscheibe kleben: Ich habe meine Pause gehalten. Ich habe die Gäste angeschaut.\nDankt den Gästen.",
+    "kinder": "Hören die Gäste.\nBerichten: „Bei Mia war es still, weil sie ganz leise geworden ist.“\nKleben zwei Punkte auf die Zielscheibe.\nVerabschieden die Gäste.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Plakat mit Zielscheibe, Klebepunkte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die Rückschau verbindet die Wirkung (Stille, Nachfragen) wieder mit Stimme, Blick und Pause.",
+    "kommentarAp": "Der Dank und die Stimmen der Gäste schließen den Anlass wertschätzend ab."
+   }
+  ],
+  "material": "Je Kind: Interviewzettel (Hausaufgabe), Buntstifte, 1 roter Klebepunkt und 2 Punkte für die Zielscheibe\n6 Tische mit Tischschild 1 bis 6, Wasser, 40 Becher\nTimer, leiser Gong, Plakat mit Zielscheibe (zwei Felder)",
+  "notizen": "Didaktischer Schwerpunkt\n– Aus Gehörtem wird Eigenes, wenn das Kind auswählt, den Höhepunkt setzt und mit Stimme, Blick und Pause erzählt statt aufzusagen.\n– Die Geschichten werden nirgends ausgeschrieben. Die drei Bilder sind Gedächtnisstütze, kein Text.\nDifferenzierung\n– Basis: fest geübter Anfangs- und Schlusssatz, Bilder liegen beim Erzählen vor dem Kind.\n– Erweitert: Ich-Form, wörtliche Rede, Gastgeberamt mit Überleitungen.\n– Kinder mit wenig Deutsch dürfen die Begebenheit in der Familiensprache erfragen und auf Deutsch mit den Bildern kurz erzählen.\nBefragen und Weitererzählen\n– Weitererzählt wird nur, was die befragte Person erlaubt. Erfundenes ist in Ordnung, wenn es niemanden bloßstellt.\n– Die Lehrkraft sieht die Interviewzettel vorher durch und spricht heikle Themen mit dem Kind allein an.\nWenn die Zeit knapp wird\n– Probe nur zwei Runden je Gruppe und im Café nur eine Runde mit je einem Kind als Erzähler pro Tisch, die anderen erzählen in der nächsten Stunde.",
+  "sachanalyse": "Nacherzählen und gestalten\n– Nacherzählen wurde kritisiert, wenn es nur Wiedergabe sein soll und die eigene Beteiligung ausschließt [[spin10 199]]\n– Wer von einer Geschichte berührt ist, hat oft das Bedürfnis, sie zu erzählen [[spin10 199]]\n– Eine lustige Geschichte klingt anders als eine unheimliche, Stimme, Blick und Pausen tragen die Wirkung [[spin10 200]]\n– Verkleidung kann helfen, in die Rolle des Erzählens zu finden [[spin10 200]]\nWorauf Erzählen beruht\n– Erfahrungshaftigkeit meint, in eine erzählte Welt einzutauchen, als wäre es die eigene [[dehn15 12–13]]\n– Beim Vergleichen „Das ist wie …, das ist anders als …“ wird der Vorrat an Geschichten bewusst [[dehn15 14–17]]\n– Die Höhepunkterzählung wird in der Schule oft in fünf Stufen beschrieben, von der Orientierung bis zur Coda [[dehn15 15–16]]\n– Erzählen braucht eine echte Situation statt eines bloßen Rituals [[dehn15 14]]\nDie Rolle der Erwachsenen\n– Die Fantasie braucht wie ein Muskel Training, innere Bilder werden zu Worten, Gestik und Mimik [[wardetzky09 322–323]]\n– Erzählen gehört als tägliche Erfahrung in die Grundschule, Lehrkräfte sollten gut erzählen können [[wardetzky09 320–321]]",
+  "lernvoraussetzungen": "Die Kinder haben zu Hause oder bei einem Erwachsenen eine kurze Begebenheit erfragt und in Stichwörtern notiert. Sie kennen Lob und Tipp aus Gesprächen und können zu dritt mit Rollen arbeiten.",
+  "lv": {
+   "vw": [
+    {
+     "t": "eine Begebenheit erfragen und in Stichwörtern notieren",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "vor zwei anderen Kindern zusammenhängend sprechen",
+     "kb": "selbst",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "freundlich und genau Rückmeldung geben",
+     "kb": "sach",
+     "tz": [
+      3,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Gut erzählen heißt, den Text auswendig zu können."
+    },
+    {
+     "t": "Laut und schnell ist am besten."
+    },
+    {
+     "t": "Eine gehörte Geschichte darf nicht anders erzählt werden."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Feste Anfangs- und Schlusssätze für unsichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Ich-Form und Gastgeberamt für sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Gäste zwei Wochen vorher einladen, Interviewauftrag eine Woche vorher geben",
+     "art": "orga"
+    },
+    {
+     "t": "Satzanfänge für Rückmeldung und Gegenerinnerung sichtbar",
+     "art": "sprache"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Gäste einladen: Eltern, Großeltern, Menschen aus der Nachbarschaft oder der Schule",
+    "tage": 14
+   },
+   {
+    "t": "Interviewkarte austeilen und als Hausaufgabe eine Begebenheit erfragen lassen",
+    "tage": 7
+   },
+   {
+    "t": "Interviewzettel durchsehen und für Kinder ohne Begebenheit eine Person an der Schule bitten",
+    "tage": 1
+   },
+   {
+    "t": "Karten drucken und schneiden, Zielscheibe auf ein Plakat malen",
+    "tage": 1
+   },
+   {
+    "t": "Wasser und Becher bereitstellen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Die Gans am Gartentor",
+    "art": "text",
+    "text": "Als ich sieben war, sollte ich bei Frau Krause nebenan Eier holen.\nHinter ihrem Tor stand ihre Gans. Ich dachte: Die schläft.\nIch drückte ganz langsam die Klinke herunter.\nUnd dann (Pause) riss sie die Augen auf und fauchte: „Chhhh!“\nIch bin auf die Mauer geklettert und habe gerufen, bis Frau Krause kam.\nSie hat gelacht. Die Eier habe ich trotzdem bekommen."
+   },
+   {
+    "id": "k2",
+    "name": "Erzählbilder-Karten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 24,
+    "liste": [
+     {
+      "v": "Anfang",
+      "r": "",
+      "bild": "malen"
+     },
+     {
+      "v": "Höhepunkt",
+      "r": "",
+      "bild": "malen"
+     },
+     {
+      "v": "Ende",
+      "r": "",
+      "bild": "malen"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Frag nach: Interviewkarte",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 24,
+    "liste": [
+     {
+      "v": "Frag nach: Wann und wo war das? Wer war dabei? Was ist passiert? Was war am spannendsten? Darf ich das weitererzählen?",
+      "r": "",
+      "bild": "zeichen:fragen"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Beobachtungskarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 8,
+    "liste": [
+     {
+      "v": "Stimme: laut und leise? Wo war die Pause? Mir gefiel, wie … Probier noch …",
+      "r": "",
+      "bild": "zeichen:hoeren"
+     },
+     {
+      "v": "Blick: Hat uns das Kind angeschaut? Mir gefiel, dass du … Probier noch …",
+      "r": "",
+      "bild": "zeichen:schauen"
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "So wird eine Geschichte meine Geschichte:\nStimme: leise, laut, schnell, langsam\nBlick: in die Runde schauen\nPause: vor dem spannendsten Satz\n\nDas erinnert mich an …\nMir gefiel, wie …\nProbier noch …"
+   },
+   {
+    "id": "k6",
+    "name": "Gastgeberkarte",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "erw",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Danke für die Geschichte von … Wer möchte dazu etwas erzählen? Als Nächstes hören wir …",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   }
+  ],
+  "ziele": [
+   "Die Schülerinnen und Schüler können mit drei selbst gemalten Erzählbildern ohne abzulesen eine erfragte Begebenheit erzählen.",
+   "Die Schülerinnen und Schüler können an der selbst gewählten Höhepunktstelle deutlich hörbar die Stimme, eine Pause und den Blick einsetzen.",
+   "Die Schülerinnen und Schüler können in der Probe zu dritt mit einem Lob und einem Tipp Rückmeldung zu Stimme und Blick geben.",
+   "Die Schülerinnen und Schüler können im Erzählcafé höflich und zum Gehörten passend eine eigene Erinnerung oder einen Eindruck mitteilen."
+  ]
+ },
+ "blaetter": []
+}

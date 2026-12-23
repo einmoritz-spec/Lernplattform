@@ -1,0 +1,627 @@
+{
+ "thema": "mathe/zahlen-bis-20",
+ "titel": "Die 12 ist nicht immer zwölf Dinge: Zahlen auf Spurensuche",
+ "kurz": "Die Kinder suchen Zahlen im Schulhaus, sortieren sie nach Bedeutung und prüfen, bei welchen Rechnen Sinn ergibt.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "die Bedeutung von Zahlen bis 20 in der Umwelt unterscheiden und beurteilen, wann Rechnen damit sinnvoll ist",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Zahl und Operation",
+   "quelle": {
+    "id": "th26-m-4",
+    "t": "die Beziehung zwischen der Sache und der/den Rechenoperation(en) erkennen, beschreiben und beim Rechnen nutzen"
+   }
+  },
+  "amk": [
+   "Mathematisch kommunizieren",
+   "Mathematisch argumentieren"
+  ],
+  "kinderziel": "Heute finde ich heraus, was eine Zahl sagt, und wann es Sinn ergibt, damit zu rechnen.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an gefundenen Zahlen im Schulhaus",
+     "mass": "mit passender Frage",
+     "inhalt": "die Bedeutung der Zahl",
+     "op": "bestimmen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch modellieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "an den Zuordnungskarten nach „Wie viele?“ und „Welche Nummer?“",
+     "erw": "auch bei Funden, die zu zwei Fragen passen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "im Sortiergespräch",
+     "mass": "nachvollziehbar",
+     "inhalt": "das Zusammengehören gleicher Funde",
+     "op": "begründen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf die Sortierfrage und ein Beispiel",
+     "erw": "mit dem Vergleich zweier Funde mit derselben Zahl"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "bei sechs Rechnungen",
+     "mass": "mit Begründung",
+     "inhalt": "die Sinnhaftigkeit",
+     "op": "beurteilen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "bei Anzahlen mit gelegten Plättchen",
+     "erw": "bei Plätzen und Anzahlen und mit einer eigenen Quatschrechnung"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "für die Ausstellung",
+     "mass": "in einem klaren Satz",
+     "inhalt": "die Regel zu einer Zahlengruppe",
+     "op": "aufschreiben"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Diese Zahlen sagen …“",
+     "erw": "mit einem Beispiel für sinnvolles und unsinniges Rechnen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Bus 12 und Bus 8",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Brainstorming",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Schreibt das Rätsel an die Tafel und wartet.\nSammelt Vermutungen mit Daumen: „Ja, nein, unsicher.“\nFragt: „Was ist die 12 am Bus? Und die 12 in ‚12 Stifte‘?“\nKündigt an: „Zahlen bis 20 haben viele Leben. Wir suchen sie im Schulhaus.“",
+    "kinder": "Lesen, überlegen allein, tauschen mit dem Nachbarkind.\nZeigen Daumen.\nVermuten: „Die Zahl am Bus ist wie ein Name.“\nHören den Suchauftrag.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Rätsel und Tafelbild"
+     }
+    ],
+    "kommentar": "Die Frage ist bewusst falsch gestellt. Die Kinder müssen überlegen, was eine Zahl hier bedeutet, bevor sie rechnen."
+   },
+   {
+    "phase": "Zahlenjagd im Schulhaus",
+    "min": 20,
+    "soz": [
+     "ga"
+    ],
+    "ort": "im Schulhaus",
+    "methoden": [
+     "Lerngang",
+     "Beobachten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Liest die Lerngang-Regeln vor, zeigt den Bereich und gibt jeder Dreiergruppe eine Schreibunterlage mit 8 Fundzetteln.\nSagt: „Findet Zahlen bis 20. Zeichnet Zahl und Umgebung, schreibt den Ort.“\nSteht an einem festen Punkt, sieht den Bereich und berät bei zweifelhaften Funden.\nRuft nach 17 Minuten zurück.",
+    "kinder": "Gehen zu dritt: Ein Kind sucht, eines zeichnet, eines schreibt den Ort. Nach jedem Fund wechseln die Aufgaben.\nFinden zum Beispiel Raumnummern, Stufen, Haken, Uhrzahlen, Preisschilder, Hausnummer, Seitenzahlen.\nZählen Stufen oder Fenster und notieren die Anzahl.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Fundzettel für den Lerngang"
+     },
+     {
+      "typ": "karten",
+      "ref": "k7",
+      "name": "Regeln für den Lerngang"
+     },
+     {
+      "typ": "frei",
+      "name": "8 Schreibunterlagen, Bleistifte"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Echte Funde bringen verschiedene Bedeutungen zusammen. Das Zeichnen verlangt, die Umgebung mitzudenken, denn ohne sie ist die Zahl stumm.",
+    "auftrag": [
+     "20 Minuten",
+     "Sucht Zahlen bis 20 und zeichnet sie mit Ort.",
+     "Dreiergruppe",
+     "Fundzettel, Regeln",
+     "Fertig, wenn mindestens 6 Zettel gefüllt sind.",
+     "Jeder Zettel hat Zahl und Ort.",
+     "Fundzettel"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Die Kinder suchen mit ihrer Gruppe und haben die Zuordnungskarten als Beispiele dabei. Eines ist fürs Zählen zuständig."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Die Kinder suchen auch Zahlen, bei denen man streiten kann, etwa die Uhr oder eine Klasse 3a, und merken sie vor."
+     }
+    ]
+   },
+   {
+    "phase": "Erst sortieren, dann benennen",
+    "min": 16,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Lässt die Gruppen ihre Zettel ohne Vorgabe sortieren.\nFragt: „Was haben die auf diesem Haufen gemeinsam? Nach welcher Frage habt ihr sortiert?“\nSammelt die Fragen der Kinder und hängt erst dann die Sortierschilder auf.\nBittet jede Gruppe, je einen Fund an das passende Schild zu kleben.",
+    "kinder": "Legen Haufen und erklären sie sich.\nFormulieren Fragen: „Wie viele sind das?“, „Der wievielte?“, „Das ist nur eine Nummer.“\nHängen Zettel unter die Schilder und streiten bei unklaren.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Fundzettel für den Lerngang"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Sortierschilder"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Zuordnungskarten Basis"
+     },
+     {
+      "typ": "frei",
+      "name": "Klebeband oder Magnete"
+     }
+    ],
+    "kommentar": "Erst die eigene Ordnung, dann die Fachfragen. So werden die Sortierfragen als Antwort auf ein Problem erlebt.",
+    "auftrag": [
+     "16 Minuten",
+     "Sortiert die Funde und hängt sie unter die Schilder.",
+     "Dreiergruppe",
+     "Sortierschilder und Zuordnungskarten",
+     "Fertig, wenn jeder Zettel unter einem Schild hängt oder als Streitfall daneben liegt.",
+     "Die Nachbargruppe schaut.",
+     "Sortierwand"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Ordnet zuerst die Zuordnungskarten unter „Wie viele?“ und „Welche Nummer?“ und hängt dann eigene Funde dazu."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Sucht Funde, die zu zwei Schildern passen, und verteidigt die Wahl vor der Nachbargruppe."
+     }
+    ]
+   },
+   {
+    "phase": "Sinn oder Quatsch?",
+    "min": 18,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Teilt jeder Gruppe die sechs Rechenzettel aus: „Legt sie auf ‚sinnvoll‘ oder ‚Quatsch‘ und begründet.“\nGeht herum und lässt bei Stufen und Cent mit Plättchen nachlegen.\nBespricht im Plenum die zwei Plätze-Aufgaben: „Warum geht die eine und die andere nicht?“",
+    "kinder": "Rechnen jede Aufgabe und entscheiden.\nProbieren mit Plättchen oder gehen im Raum zwei Plätze weiter.\nBegründen: „Raum 7 und Raum 5 ergeben keinen Raum.“\nErfinden eine eigene Quatschrechnung.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Rechenzettel: Sinn oder Quatsch?"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Lösungen zu den Rechenzetteln"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe 25 Plättchen"
+     }
+    ],
+    "kommentar": "Die Entscheidung zeigt, dass eine Rechnung zur Sache passen muss. Die beiden Platz-Aufgaben verhindern eine zu einfache Regel.",
+    "auftrag": [
+     "18 Minuten",
+     "Entscheidet: Sinn oder Quatsch? Begründet.",
+     "Dreiergruppe",
+     "Plättchen",
+     "Fertig, wenn alle sechs Zettel liegen und ihr eine eigene Aufgabe habt.",
+     "Begründung im Plenum",
+     "Rechenzettel"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Beginnt mit Stufen und Cent und legt sie mit Plättchen nach."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Erfindet je eine sinnvolle und eine unsinnige Aufgabe zu einem eigenen Fund."
+     }
+    ]
+   },
+   {
+    "phase": "Ausstellung „Die vielen Leben der Zahlen“",
+    "min": 18,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Schreiben",
+     "Galeriegang"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Gibt jeder Gruppe ein Sortierschild und ein halbes Plakat: „Schreibt darunter, was diese Zahlen sagen, und klebt drei Funde dazu.“\nVerteilt die Aufgaben: Mehrere Gruppen teilen sich eine Frage, je Frage mindestens ein Plakat.\nStartet nach 10 Minuten einen Rundgang mit Auftrag: „Findet einen Fund, bei dem ihr anderer Meinung seid.“",
+    "kinder": "Schreiben einen Satz mit Beispiel und Regel zum Rechnen.\nKleben Funde auf.\nGehen herum, prüfen die Plakate und kleben Fragezettel an Streitfälle.\nAntworten am eigenen Plakat.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "8 halbe Plakate, Kleber, Haftzettel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Rätsel und Tafelbild"
+     }
+    ],
+    "kommentar": "Der Satz verlangt, die Gruppe in eigene Worte zu fassen. Der Rundgang bringt die Gruppen über Streitfälle ins Gespräch.",
+    "auftrag": [
+     "18 Minuten",
+     "Schreibt das Schild und baut euer Plakat, dann schaut ihr die anderen an.",
+     "Dreiergruppe",
+     "Satzanfang „Diese Zahlen sagen …“",
+     "Fertig, wenn euer Plakat einen Satz und drei Funde hat.",
+     "Die anderen Gruppen prüfen beim Rundgang.",
+     "Plakat"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Schreibt den Satz mit dem Anfang „Diese Zahlen sagen …“ und wählt die Funde."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibt zusätzlich, ob man damit rechnen darf, mit Beispiel."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Und Bus 20?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Blitzlicht"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Kehrt zum Rätsel zurück: „Gibt es Bus 20 aus Bus 12 und Bus 8?“\nLässt den Merksatz formulieren und schreibt ihn an.\nBlitzlicht: „Eine Zahl, die ich jetzt anders sehe.“",
+    "kinder": "Antworten: „Nein, Nummern sind Namen.“\nFormulieren gemeinsam den Merksatz.\nNennen je eine Zahl und ihre Bedeutung.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Rätsel und Tafelbild"
+     }
+    ],
+    "kommentar": "Der Rückgriff schließt den Bogen. Der Merksatz bleibt bei Anzahl, Maß, Platz und Nummer genau und nicht zu knapp."
+   }
+  ],
+  "material": "8 Schreibunterlagen und Bleistifte, 8 halbe Plakate, Klebestifte, Haftzettel, Klebeband oder Magnete, je Gruppe 25 Plättchen\nBei Bedarf ein Schulgerät für Fotos, ohne Menschen aufzunehmen",
+  "notizen": "Didaktischer Schwerpunkt\n– Kern: Die gleiche Zahl kann Anzahl, Platz, Maß oder Name sein. Rechnen passt nicht zu jedem.\n– Die Fachwörter sind nicht nötig. Die Kinder sortieren nach Fragen.\n– Kein neues Rechnen, sondern Urteilen über Sinn.\nDifferenzierung\n– Basis: Zuordnungskarten und zwei Fragen. Erweitert: Streitfälle und eigene Rechnungen.\n– Alle suchen, sortieren und urteilen.\nSicherheit\n– Nur im vereinbarten Bereich, auf Treppen gehen und am Geländer halten, nicht rennen.\nWenn die Zeit knapp wird\n– Nur drei Fundorte je Gruppe und kein Rundgang.\nFrüh fertig\n– Weitere Funde mit derselben Zahl und anderer Bedeutung suchen.",
+  "sachanalyse": "Zahlen haben viele Bedeutungen\n– Die Frage „Wie viele?“ gehört zum Kardinalzahlaspekt, etwa „Malin hat 4 Stifte“ [[pkarsv 18]]\n– Die Frage „Das wievielte?“ gehört zur Ordnungszahl, etwa das siebte Plättchen [[pkarsv 18]]\n– Die Frage „Wie groß oder schwer?“ gehört zum Maßzahlaspekt, etwa ein Ei für 20 Cent [[pkarsv 18]]\n– Die Frage „Welche Nummer?“ gehört zum Codierungszahlaspekt, etwa eine Postleitzahl [[pkarsv 18]]\n– Beim Rechenzahlaspekt wird nach dem Ergebnis gefragt [[pkarsv 18]]\nAnzahl und Reihe\n– Kinder erfassen Zahlen als Anzahlen und als Positionen in einer Reihe [[pkabk 5]]\n– Beim Ordnen wird die Rangstufe in der Zahlwortreihe verglichen [[pkazoh 1]]",
+  "lernvoraussetzungen": "Die Kinder kennen die Zahlen bis 20 und Ordnungszahlen wie erster und zweiter, arbeiten in Dreiergruppen und kennen die Regeln im Schulhaus.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Zahlen bis 20 sicher lesen und schreiben",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "Gegenstände genau abzählen",
+     "kb": "sach",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "Regeln im Schulhaus einhalten",
+     "kb": "selbst",
+     "tz": [
+      1
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Jede Zahl kann man addieren, egal wofür sie steht."
+    },
+    {
+     "t": "Eine größere Nummer ist mehr, zum Beispiel ist Raum 14 größer als Raum 5."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Zuordnungskarten und nur zwei Sortierfragen für die Basis",
+     "art": "diff"
+    },
+    {
+     "t": "Streitfälle und eigene Rechnungen für die Schnellen",
+     "art": "diff"
+    },
+    {
+     "t": "die Sortierfragen als feste Sprachmuster",
+     "art": "sprache"
+    },
+    {
+     "t": "Lerngang mit Schulleitung und Nachbarklassen absprechen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Bereich im Schulhaus ansehen und prüfen, welche Zahlen bis 20 dort zu finden sind, mindestens 15 verschiedene",
+    "tage": 3
+   },
+   {
+    "t": "Nachbarklassen über den Lerngang informieren",
+    "tage": 1
+   },
+   {
+    "t": "Fundzettel, Karten und Schilder drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Schreibunterlagen und Plättchen bereitlegen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Fundzettel für den Lerngang",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 8,
+    "liste": [
+     {
+      "v": "Zahl: ____   Wo: ________",
+      "r": "",
+      "bild": "malen",
+      "n": 8
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Zuordnungskarten Basis",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "basis",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "Im Korb liegen 8 Bälle.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Wir fahren mit dem Bus Nummer 8.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Die Treppe hat 14 Stufen.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Die Klasse ist im Raum 14.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "In der Dose stecken 5 Stifte.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Im Haus Nummer 5 wohnt jemand.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "11 Kinder sind in der Mannschaft.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Auf dem Trikot steht die 11.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Sortierschilder",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Wie viele?\nzum Beispiel 12 Kinder",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Das wievielte?\nzum Beispiel der 3. Haken",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Wie viel oder wie groß? (Maß)\nzum Beispiel 20 Cent",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Welche Nummer?\nzum Beispiel Bus 12",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Rechenzettel: Sinn oder Quatsch?",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 8,
+    "liste": [
+     {
+      "v": "7 Stufen und noch 5 Stufen. Zusammen 12?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Raum 7 plus Raum 5 gleich Raum 12?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Du stehst am 3. Platz und gehst 2 Plätze weiter. Bist du am 5. Platz?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Der 3. Haken plus der 2. Haken gleich der 5. Haken?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "20 Cent und noch 5 Cent. Zusammen 25 Cent?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Bus 12 minus Bus 8 gleich Bus 4?",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Rätsel und Tafelbild",
+    "art": "text",
+    "text": "Rätsel: „Bus 12 und Bus 8: Ist das zusammen Bus 20?“\n\nDie vielen Leben der Zahlen bis 20\nWie viele? | Das wievielte? | Wie viel? | Welche Nummer?\n\nUnser Merksatz:\nMit Anzahlen und Maßen darf man rechnen. Mit Nummern nicht. Bei Plätzen kommt es darauf an: „3. Platz und 2 weiter“ geht."
+   },
+   {
+    "id": "k6",
+    "name": "Lösungen zu den Rechenzetteln",
+    "art": "text",
+    "text": "Stufen: sinnvoll (Anzahlen).\nRäume: Quatsch, die Nummern sind nur Namen.\n3. Platz und 2 weiter: sinnvoll (ein Platz und eine Anzahl).\nHaken plus Haken: Quatsch, zwei Plätze ergeben zusammen keinen neuen Platz.\nCent: sinnvoll (Maß).\nBus: Quatsch, Busnummern sind nur Namen.\nZuordnung Basis: Wie viele: 8 Bälle, 14 Stufen, 5 Stifte, 11 Kinder. Welche Nummer: Bus 8, Raum 14, Haus 5, Trikot 11."
+   },
+   {
+    "id": "k7",
+    "name": "Regeln für den Lerngang",
+    "art": "text",
+    "text": "Wir gehen zu dritt und bleiben im vereinbarten Bereich.\nWir sind leise, denn in anderen Räumen wird gelernt.\nWir zeichnen die Zahl und schreiben den Ort dazu. Wir fotografieren keine Menschen.\nBeim Zeichen zur Rückkehr gehen wir sofort zurück."
+   }
+  ],
+  "ziele": [
+   "Der Schüler kann an gefundenen Zahlen im Schulhaus mit passender Frage die Bedeutung der Zahl bestimmen.",
+   "Der Schüler kann im Sortiergespräch nachvollziehbar das Zusammengehören gleicher Funde begründen.",
+   "Der Schüler kann bei sechs Rechnungen mit Begründung die Sinnhaftigkeit beurteilen.",
+   "Der Schüler kann für die Ausstellung in einem klaren Satz die Regel zu einer Zahlengruppe aufschreiben."
+  ]
+ },
+ "blaetter": []
+}

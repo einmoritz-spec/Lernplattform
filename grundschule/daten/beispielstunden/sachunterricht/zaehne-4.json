@@ -1,0 +1,775 @@
+{
+ "thema": "sachunterricht/zaehne",
+ "titel": "Wann wackelt was? Wir erforschen den Zahnwechsel an der Schule",
+ "kurz": "Die Kinder befragen ohne Namen vier Jahrgänge, zeichnen Säulendiagramme und erklären den neuen Erstklässlern, warum Milchzähne ausfallen.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Die Veränderung des Gebisses beim Wachsen mit eigenen Daten beschreiben und erklären",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-1",
+    "t": "Fortpflanzung, Wachstum und Veränderung des Menschen in verschiedenen Lebensabschnitten (von Geburt bis Tod) erklären"
+   }
+  },
+  "kinderziel": "Heute erforschen wir, wann Zähne wackeln, und erklären es den neuen Erstklässlern.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "für die Befragung",
+     "mass": "eindeutig und ohne Namen",
+     "inhalt": "zwei Fragen zum Zahnwechsel",
+     "op": "planen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Fragezettel als Muster",
+     "erw": "mit einer Überlegung, welche Antworten unsicher sein können"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit den Zetteln eines Jahrgangs",
+     "mass": "vollständig",
+     "inhalt": "ein Säulendiagramm",
+     "op": "erstellen"
+    },
+    "th": [
+     "methode",
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit der Strichliste und dem Ausmalen eines Kästchens je Kind",
+     "erw": "mit dem Vergleich der vier Jahrgänge an der Tafel"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am eigenen Diagramm",
+     "mass": "vorsichtig",
+     "inhalt": "die Aussage „Der Zahnwechsel beginnt mit etwa 6 Jahren“",
+     "op": "prüfen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Zeigen, wie viele Erstklässler schon Zähne verloren haben",
+     "erw": "mit einer Grenze der Umfrage"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit dem Kieferbild",
+     "mass": "in eigenen Worten",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum die Milchzähne ausfallen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den Wörtern Krone, Wurzel, bleibender Zahn",
+     "erw": "mit der Aufgabe der Milchzähne als Platzhalter"
+    },
+    "quelle": {
+     "id": "th26-s-1",
+     "t": "Fortpflanzung, Wachstum und Veränderung des Menschen in verschiedenen Lebensabschnitten (von Geburt bis Tod) erklären"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: 20 oder 32?",
+    "min": 10,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Schreibt „20“ und „32“ groß an die Tafel: „Beide Zahlen gehören zu den Zähnen eines Menschen. Wie kann das sein?“\nGibt 1 Minute zum Murmeln.\nSammelt Erklärungen und hält Fragen fest, zum Beispiel: „Wann fängt das Wackeln an?“\nKündigt an: „Wir fragen an unserer Schule nach und machen am Ende eine Seite für die neuen Erstklässler.“",
+    "kinder": "Überlegen zu zweit.\nSagen: „Erst Milchzähne, dann die richtigen.“\nStellen Fragen: „Verlieren alle gleich viele?“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel"
+     }
+    ],
+    "kommentar": "Die zwei Zahlen wirken wie ein Widerspruch und führen zur Veränderung im Leben. Die eigenen Fragen geben der Erhebung ihren Zweck."
+   },
+   {
+    "phase": "Wir planen die Befragung",
+    "min": 10,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Brainstorming",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Bildet 8 Gruppen zu dritt, je zwei für Klasse 1, 2, 3 und 4.\nFragt: „Was müssen wir wissen? Zwei Fragen reichen.“\nLegt den Fragezettel daneben und prüft mit den Kindern: „Kann man die Frage falsch verstehen? Braucht es einen Namen?“\nVereinbart die Regeln: freiwillig, ohne Namen, Zettel gefaltet in die Kiste, niemand wird angeschaut oder ausgelacht.\nLässt die Gruppen üben, wie sie sich vorstellen.",
+    "kinder": "Sammeln Fragen und streichen überflüssige.\nSchlagen Antworten vor, zum Beispiel „Wir zählen nur ausgefallene Zähne“.\nÜben ihren Satz: „Wir erforschen den Zahnwechsel. Wollt ihr mitmachen?“\nVerteilen die Rollen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Fragezettel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Rollen und Sätze"
+     }
+    ],
+    "kommentar": "Wer die Fragen selbst prüft, versteht später die Grenzen der Daten.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Übt den Vorstellungssatz und verteilt die Zettel."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Prüft die Fragen: Wo kann jemand nur schätzen?"
+     }
+    ]
+   },
+   {
+    "phase": "Befragen in den Klassen",
+    "min": 15,
+    "soz": [
+     "ga"
+    ],
+    "ort": "im Schulhaus",
+    "methoden": [
+     "Interview",
+     "Lerngang"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Schickt je zwei Gruppen in eine Klasse, dort betreut die Lehrkraft der Klasse. Die Gruppen für Klasse 4 befragen die eigene Klasse.\nSagt: „Nach 10 Minuten seid ihr zurück. Jede Gruppe bringt ihre Kiste.“\nBleibt im eigenen Raum und hilft den beiden Gruppen für Klasse 4.",
+    "kinder": "Stellen sich vor, verteilen Zettel und erklären die Frage.\nHelfen den Jüngeren beim Zählen, ohne in den Mund zu fassen.\nSammeln die gefalteten Zettel ein und zählen sie.\nDie Gruppen aus der eigenen Klasse legen danach die Stifte und Blätter für alle bereit.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "8 Kisten oder Umschläge, je Klasse 1 Handspiegel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Ersatzdaten für den Notfall"
+     }
+    ],
+    "kommentar": "Echte Daten von anderen Kindern machen das Auswerten wichtig. Die Klassenzugehörigkeit steht auf der Kiste, nicht auf dem Zettel.",
+    "auftrag": [
+     "15 Minuten",
+     "Befragt die Kinder ohne Namen und bringt die Zettel zurück.",
+     "In der Gruppe zu dritt",
+     "Rollenkarte und Mustersatz",
+     "Alle, die wollten, haben einen Zettel in der Kiste.",
+     "Ihr zählt die Zettel.",
+     "Befragung"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Verteilt und sammelt die Zettel."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Spricht den Vorstellungssatz und klärt Rückfragen."
+     }
+    ]
+   },
+   {
+    "phase": "Auswerten: Ein Diagramm je Jahrgang",
+    "min": 18,
+    "soz": [
+     "ga",
+     "ea"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Setzt die zwei Gruppen eines Jahrgangs zusammen, also 4 Teams zu je 6 Kindern.\nMacht an der Tafel einen Strich für einen Zettel vor.\nSagt: „Einer liest vor, alle stricheln. Dann malt jedes Kind das Diagramm.“\nTrägt nach 12 Minuten von jedem Team die häufigste Spalte und den kleinsten und größten Wert in eine Tafeltabelle ein.\nFragt: „Warum haben nicht alle in einer Klasse gleich viele verloren?“",
+    "kinder": "Lesen vor, stricheln, zählen und prüfen die Summe mit der Zahl der Zettel.\nMalen das Säulendiagramm.\nNennen häufigste Spalte, kleinsten und größten Wert.\nVergleichen die vier Jahrgänge: „Bei Klasse 3 mehr als bei Klasse 1.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Zettel, Buntstifte, Tafel"
+     }
+    ],
+    "kommentar": "Spalte und Spannweite zeigen beides: Im Ganzen verlieren Ältere mehr Zähne, einzelne Kinder sind früher oder später dran.",
+    "auftrag": [
+     "18 Minuten",
+     "Zählt die Zettel aus und zeichnet das Säulendiagramm.",
+     "Team zu sechst, Diagramm allein",
+     "Die Strichliste",
+     "Die Anzahlen ergeben zusammen die Zahl der Zettel.",
+     "Ihr zählt gemeinsam nach.",
+     "Blatt „Unsere Zahnwechsel-Daten“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Strichelt mit und malt das Diagramm, ein Kästchen je Kind."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Rechnet die Summe nach und bearbeitet Aufgabe 4 mit drei Sternen."
+     }
+    ]
+   },
+   {
+    "phase": "Warum wackelt der Zahn?",
+    "min": 12,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Lehrervortrag",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Zeigt das Bild vom Blatt „Dein Gebiss wächst um“ groß über die Dokumentenkamera oder zeichnet es an die Tafel: „Unter dem Milchzahn liegt schon der neue.“\nErzählt: „Zähne wachsen nicht mit. Der Kiefer wird größer, ein neues, größeres Gebiss mit 32 Zähnen, ohne Weisheitszähne 28, ersetzt nach und nach die 20 Milchzähne. Die Wurzel des Milchzahns löst sich auf, er wackelt und fällt aus.“\nFragt: „Warum ist es gut, wenn Milchzähne nicht zu früh fehlen?“\nErgänzt: „Sie halten den Platz frei.“",
+    "kinder": "Hören zu und zeigen am Bild Krone und Wurzel.\nVergleichen: „Darum ist der ausgefallene Milchzahn so kurz.“\nVermuten: „Damit die anderen nicht zusammenrücken.“\nBeantworten die Frage vom Anfang: 20 Milchzähne, dann 32 oder 28.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "Dokumentenkamera oder Tafel"
+     }
+    ],
+    "kommentar": "Nach den eigenen Daten hat die Erklärung einen Anlass: Warum passiert, was die Diagramme zeigen?"
+   },
+   {
+    "phase": "Unsere Erklärseite für die neuen Erstklässler",
+    "min": 17,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     4,
+     3
+    ],
+    "lehrer": "Stellt die Aufgabe: „Schreibt so, dass ein Erstklässler es beim Vorlesen versteht.“\nGibt Basis- und Erweitert-Aufgaben nach den Sternen.\nHilft beim Kürzen: „Ein Satz, ein Gedanke.“\nLässt am Ende Partnerkinder vorlesen und eine Verbesserung nennen.",
+    "kinder": "Beschriften das Kieferbild.\nSchreiben kurze Sätze zum Zahnwechsel.\nLesen sich vor und verbessern.\nMalen bei Bedarf ein fröhliches Lückengesicht.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     }
+    ],
+    "kommentar": "Für Jüngere zu schreiben zwingt dazu, die Erklärung wirklich zu verstehen.",
+    "auftrag": [
+     "17 Minuten",
+     "Beschrifte das Bild und erkläre in kurzen Sätzen.",
+     "Allein, dann zu zweit",
+     "Das Kieferbild an der Tafel",
+     "Ein Erstklässler könnte deine Sätze verstehen.",
+     "Das Partnerkind liest vor.",
+     "Blatt „Dein Gebiss wächst um“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Beschriftet Krone, Wurzel und bleibenden Zahn und schreibt einen Satz."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Erklärt den Platzhalter und schreibt auf, was die Umfrage ergeben hat."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Was wissen wir, was nicht?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Exit-Ticket"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Legt die vier Diagramme in die Mitte: „Was können wir jetzt sicher sagen?“\nFragt: „Was kann unsere Umfrage nicht zeigen?“\nTeilt Haftzettel aus: „Eine Sache, die ich einem Erstklässler sagen würde.“",
+    "kinder": "Sagen: „Ältere haben meist mehr Zähne verloren.“\nNennen Grenzen: „Manche haben sich nicht genau erinnert.“ „Wir haben nur unsere Schule gefragt.“\nSchreiben einen Zettel und kleben ihn an die Tür.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Haftzettel, die Diagramme"
+     }
+    ],
+    "kommentar": "Die Grenzen der Daten gehören zum Ergebnis."
+   }
+  ],
+  "material": "8 Kisten oder Umschläge, beschriftet mit der Klasse\n4 Handspiegel, Buntstifte, Haftzettel\nTafel mit Tabelle: Klasse, häufigste Spalte, kleinster Wert, größter Wert",
+  "notizen": "Didaktischer Schwerpunkt\n– Kern: Zähne wachsen nicht mit. Darum ersetzt ab etwa 6 Jahren nach und nach ein größeres Gebiss das Milchgebiss.\n– Die Umfrage ist Anlass zum Vergleichen, kein Beweis. Ein Diagramm zeigt Unterschiede, die Erklärung kommt aus Quellenwissen.\nSchutz der Kinder\n– Freiwillig, ohne Namen, niemand schaut anderen in den Mund. Auch in der eigenen Klasse wird nur ausgewertet, nicht verglichen.\nBeim Zählen\n– Nur ausgefallene Zähne zählen. Neue Backenzähne ganz hinten kommen dazu, ohne dass ein Milchzahn ausfällt.\nDifferenzierung\n– Basis: stricheln, ausmalen, Bild beschriften.\n– Erweitert: Vergleich der Jahrgänge, Grenzen der Umfrage, Platzhalter.\nMehr als 14 Kinder in einer Spalte\n– Am Rand ein zweites Kästchenband ergänzen. Das Raster reicht bis 14.\nFrühe Kinder\n– Die Erklärseite ausgestalten oder sie einem Partnerkind vorlesen und kürzen.\nWenn die Zeit knapp wird\n– Jedes Team wertet aus, das Diagramm zeichnet nur ein Kind groß. Erklärseite zu Hause beenden.",
+  "sachanalyse": "Zahnwechsel\n– Ab etwa 6 Jahren beginnt der Zahnwechsel, weil Zähne nicht mitwachsen [[iqgeb]]\n– Die Wurzeln der Milchzähne lösen sich allmählich auf, sie fallen aus und die bleibenden Zähne rücken nach [[kzgeb]]\n– Milchzähne halten den bleibenden Zähnen den Platz frei [[kgmil]]\nZwei Gebisse\n– Das Milchgebiss besteht aus 20 Zähnen [[kzgeb]]\n– Zum bleibenden Gebiss gehören 32 Zähne mit den vier Weisheitszähnen, ohne sie 28 [[iqgeb]]\nTeile eines Zahns\n– Sichtbar ist die Krone, die Wurzel steckt im Kieferknochen [[iqzah]]\n– Zwischen Krone und Wurzel liegt der Zahnhals [[pdmil]]\nForschen am Gebiss\n– Zähne zählen mit dem Taschenspiegel und Milchzähne und bleibende Zähne in eine Tabelle eintragen, am besten zu zweit [[bzgm18 7]]",
+  "lernvoraussetzungen": "Die Kinder kennen den Zahnwechsel aus eigener Erfahrung, führen Strichlisten, lesen einfache Säulendiagramme und schreiben zusammenhängende Sätze.",
+  "lv": {
+   "vw": [
+    {
+     "t": "eine Strichliste führen und in Fünfern zählen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "ein Säulendiagramm lesen",
+     "kb": "methode",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "Jüngere freundlich ansprechen",
+     "kb": "selbst",
+     "tz": [
+      1
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Alle Kinder bekommen mit 6 Jahren die ersten Lücken."
+    },
+    {
+     "t": "Milchzähne muss man nicht pflegen, sie fallen sowieso aus."
+    },
+    {
+     "t": "Zähne wachsen mit wie Arme und Beine."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Strichliste, Kästchen und Wortkarten",
+     "art": "diff"
+    },
+    {
+     "t": "Vergleich, Grenzen und Platzhalter",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter Krone, Wurzel, bleibend, Spannweite",
+     "art": "sprache"
+    },
+    {
+     "t": "Besuche mit den Klassen und der Schulleitung absprechen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann für die Befragung eindeutig und ohne Namen zwei Fragen zum Zahnwechsel planen.",
+   "Der Schüler kann mit den Zetteln eines Jahrgangs vollständig ein Säulendiagramm erstellen.",
+   "Der Schüler kann am eigenen Diagramm vorsichtig die Aussage „Der Zahnwechsel beginnt mit etwa 6 Jahren“ prüfen.",
+   "Der Schüler kann mit dem Kieferbild in eigenen Worten erklären, warum die Milchzähne ausfallen."
+  ],
+  "vorher": [
+   {
+    "t": "Schulleitung informieren und mit je einer Klasse 1, 2 und 3 ein Zeitfenster für den Besuch vereinbaren",
+    "tage": 10
+   },
+   {
+    "t": "Fragezettel, Rollenkarten und Blätter drucken",
+    "tage": 1
+   },
+   {
+    "t": "Kisten mit der Klassenstufe beschriften",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Fragezettel",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 13,
+    "liste": [
+     {
+      "v": "Ich bin ___ Jahre alt. Ich habe schon ___ Milchzähne verloren. Kein Name! Schätzen ist erlaubt.",
+      "r": "",
+      "bild": "",
+      "n": 8
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Rollen und Sätze",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 8,
+    "liste": [
+     {
+      "v": "Sprechen: „Wir erforschen den Zahnwechsel. Wollt ihr mitmachen? Es geht ohne Namen.“",
+      "r": "",
+      "bild": "zeichen:sprechen"
+     },
+     {
+      "v": "Verteilen: Jedes Kind, das will, bekommt einen Zettel.",
+      "r": "",
+      "bild": "zeichen:holen"
+     },
+     {
+      "v": "Sammeln: Gefaltete Zettel in die Kiste, dann zählen.",
+      "r": "",
+      "bild": "zeichen:aufraeumen"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Ersatzdaten, wenn nicht befragt werden kann",
+    "art": "text",
+    "text": "Diese Zahlen sind erfunden und dienen nur zum Üben. Den Kindern so sagen.\nVerlorene Milchzähne je Kind:\nKlasse 1: 0, 0, 0, 1, 2, 2, 3, 4, 4, 5, 6, 0\nKlasse 2: 3, 4, 5, 6, 6, 7, 8, 8, 8, 9, 2, 10\nKlasse 3: 6, 7, 8, 8, 9, 10, 10, 11, 11, 12, 5, 13\nKlasse 4: 8, 9, 10, 11, 12, 12, 12, 13, 14, 16, 7, 18"
+   }
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Unsere Zahnwechsel-Daten",
+   "s": {
+    "titel": "Unsere Zahnwechsel-Daten",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "typ": "aufgabe",
+     "anw": "Unser Jahrgang ist Klasse … . Zählt aus: Wie viele Milchzähne haben die Kinder schon verloren?",
+     "loesung": "Die Anzahlen ergeben zusammen die Zahl der Zettel.",
+     "niveau": 1,
+     "z": 0,
+     "lin": ""
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Zähne",
+       "0",
+       "1 bis 4",
+       "5 bis 8",
+       "9 bis 12",
+       "13 bis 20"
+      ],
+      [
+       "Striche",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Anzahl",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 3,
+     "sp": 6,
+     "kopf": true,
+     "zh": 30,
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "kopfSp": true
+    },
+    {
+     "typ": "umbruch"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Male das Säulendiagramm: ein Kästchen für jedes Kind.",
+     "loesung": "So viele Kästchen je Spalte wie in der Zeile „Anzahl“.",
+     "niveau": 1,
+     "z": 0,
+     "lin": ""
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Kinder",
+       "0",
+       "1 bis 4",
+       "5 bis 8",
+       "9 bis 12",
+       "13 bis 20"
+      ],
+      [
+       "14",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "13",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "12",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "11",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "10",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "9",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "8",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "7",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "6",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "5",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "4",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "3",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "2",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "1",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 15,
+     "sp": 6,
+     "kopf": true,
+     "zh": 6,
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "kopfSp": true
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Welche Spalte ist am höchsten? Was ist der kleinste und der größte Wert?",
+     "loesung": "Hängt von euren Zetteln ab.",
+     "niveau": 2,
+     "z": 2,
+     "lin": "4"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Passen eure Daten und die der anderen Klassen zu dem Satz „Der Zahnwechsel beginnt mit etwa 6 Jahren“? Was kann die Umfrage nicht zeigen?",
+     "loesung": "Beispiel: Viele Erstklässler haben schon Zähne verloren, das passt. Wann genau es bei jedem anfing, zeigt die Umfrage nicht.",
+     "niveau": 3,
+     "z": 4,
+     "lin": "4"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Dein Gebiss wächst um",
+   "s": {
+    "titel": "Dein Gebiss wächst um",
+    "groesse": 14,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "typ": "text",
+     "text": "Hallo, neues Schulkind! Bei dir wackelt bald etwas. Hier erklären wir dir, warum.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false
+    },
+    {
+     "typ": "bild",
+     "src": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20200%20160%27%20fill%3D%27none%27%20stroke%3D%27%231f2533%27%20stroke-width%3D%271.6%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Cpath%20d%3D%27M58%2030Q68%2018%2080%2027Q92%2018%20102%2030Q108%2048%2098%2062H62Q52%2048%2058%2030Z%27%2F%3E%3Cpath%20d%3D%27M64%2062L66%2076L73%2066L80%2073L87%2066L94%2076L96%2062%27%2F%3E%3Cpath%20stroke-dasharray%3D%275%204%27%20d%3D%27M20%2062H140%27%2F%3E%3Cpath%20d%3D%27M62%2092Q70%2082%2080%2089Q90%2082%2098%2092Q104%20108%2094%20122L90%20144Q85%20152%2083%20142L80%20126L77%20142Q75%20152%2070%20144L66%20122Q56%20108%2062%2092Z%27%2F%3E%3Cpath%20d%3D%27M108%2036H185M58%2072H10M106%20108H185%27%2F%3E%3C%2Fsvg%3E",
+     "ratio": 0.8,
+     "breite": 60,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "gestrichelt: Zahnfleisch"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Schreibe an die drei Linien: Krone, Wurzel, bleibender Zahn.",
+     "loesung": "Oben: Krone des Milchzahns. Mitte: seine Wurzel. Unten: bleibender Zahn.",
+     "niveau": 1,
+     "z": 0,
+     "lin": ""
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Erkläre: Warum fällt ein Milchzahn aus?",
+     "loesung": "Zähne wachsen nicht mit. Die Wurzel des Milchzahns löst sich auf, und der bleibende Zahn rückt nach.",
+     "niveau": 2,
+     "z": 2,
+     "lin": "4"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Warum soll man auch Milchzähne gut pflegen?",
+     "loesung": "Sie halten den Platz für die bleibenden Zähne frei.",
+     "niveau": 2,
+     "z": 2,
+     "lin": "4"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Das haben wir an unserer Schule herausgefunden:",
+     "loesung": "Beispiel: In den höheren Klassen haben die Kinder meist mehr Zähne verloren. Nicht bei allen gleich viele.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "4"
+    }
+   ]
+  }
+ ]
+}

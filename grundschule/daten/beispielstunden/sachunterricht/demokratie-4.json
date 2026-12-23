@@ -1,0 +1,540 @@
+{
+ "thema": "sachunterricht/demokratie",
+ "titel": "Ich, wir oder der Gemeinderat: Wer darf das bestimmen?",
+ "kurz": "Die Kinder sortieren Alltagsfragen nach ich, Klasse, Erwachsene und Gemeinde und beraten knifflige Fälle, in denen mehrere mitreden dürfen.",
+ "klasse": "2",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "An Beispielen die Bedeutung von Ämtern und gemeinsamen Entscheidungen in Klasse und Gemeinde verstehen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th26-s-24",
+    "t": "am Beispiel ausgewählter Ämter und Funktionen der Klasse, der Schule und der Gemeinde deren Bedeutung für soziales Zusammenleben verstehen"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, was ich bestimme, was wir bestimmen und was andere bestimmen.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit den sechs Sortierkarten und der Vierfeldermatte",
+     "mass": "mit einem Grund",
+     "inhalt": "alltägliche Fragen den vier Feldern",
+     "op": "zuordnen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den Bildern auf den Karten und dem Satz „Das bestimmt …, weil …“",
+     "erw": "mit einem eigenen Beispiel je Feld"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an einer Streitkarte",
+     "mass": "rücksichtsvoll",
+     "inhalt": "",
+     "op": "beraten",
+     "nach": "wer bei dieser Frage mitreden darf und wer am Ende entscheidet"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit der Frage „Wer ist davon betroffen?“",
+     "erw": "mit der Unterscheidung, wer mitreden und wer entscheiden darf"
+    },
+    "quelle": {
+     "id": "th26-s-22",
+     "t": "Grenzen der Artikulation und der Durchsetzung individueller Interessen erkennen und anerkennen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit der eigenen Bildkarte",
+     "mass": "passend",
+     "inhalt": "eine Entscheidung aus dem eigenen Leben",
+     "op": "einordnen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit einer Karte zu „ich“ oder „unsere Klasse“",
+     "erw": "mit einer Karte zur Gemeinde"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am fertigen Plakat",
+     "mass": "mit eigenen Worten",
+     "inhalt": "eine Stelle in Klasse oder Gemeinde",
+     "op": "nennen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf „Klassensprecherin“ oder „Gemeinderat“ und Nachsprechen",
+     "erw": "mit dem Weg, wie ein Wunsch dorthin kommt"
+    },
+    "quelle": {
+     "id": "th26-s-24",
+     "t": "am Beispiel ausgewählter Ämter und Funktionen der Klasse, der Schule und der Gemeinde deren Bedeutung für soziales Zusammenleben verstehen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Wer darf das?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Stummer Impuls"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Fragt: „Was malst du heute Nachmittag, wenn du Zeit hast? Wer bestimmt das?“\nFragt: „Darf ich bestimmen, was du malst?“ Lässt kurz begründen.\nLegt vier Reifen mit den großen Feldkarten aus und liest vor: „ich“, „unsere Klasse“, „Erwachsene“, „Gemeinde“.\nErklärt: „Die Gemeinde ist unser Ort mit allen, die hier wohnen. Dort entscheiden gewählte Leute, der Gemeinderat und die Bürgermeisterin oder der Bürgermeister.“",
+    "kinder": "Antworten: „Ich male ein Pferd.“ „Das bestimme ich.“\nRufen nicht einfach „Nein“, sondern sagen: „Nein, weil es mein Bild ist.“\nZeigen beim Vorlesen auf das passende Feld.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "4 Gymnastikreifen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Feldkarten für die Reifen"
+     }
+    ],
+    "kommentar": "Die eigene Zeichnung ist ein Fall, bei dem alle sicher sind. Von dort aus werden die schwierigeren Felder eingeführt."
+   },
+   {
+    "phase": "Zu zweit sortieren",
+    "min": 11,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Teilt jedem Paar eine Matte aus vier kleinen Feldkarten und die sechs Sortierkarten aus.\nMacht eine Karte vor: „Meine Lieblingsfarbe. Ich lege sie zu ‚ich‘, weil nur ich weiß, was mir gefällt.“\nSagt: „Abwechselnd: Einer legt und sagt ‚weil‘, der andere nickt oder fragt nach.“\nLässt am Ende zwei Paare tauschen und vergleichen.",
+    "kinder": "Legen abwechselnd die Karten in die vier Felder und begründen.\nVergleichen mit dem Nachbarpaar und klären Unterschiede.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Feldkarten für die Matten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Sortierkarten"
+     }
+    ],
+    "kommentar": "Zu zweit muss jedes Kind sprechen. Sechs Karten reichen, damit Zeit für das Warum bleibt.",
+    "auftrag": [
+     "11 Minuten",
+     "Legt jede Karte in ein Feld und sagt warum.",
+     "Zu zweit, immer abwechselnd",
+     "Die Bilder auf den Karten",
+     "Alle sechs Karten liegen.",
+     "Ihr vergleicht mit dem Paar neben euch.",
+     "Sortieren: Wer bestimmt das?"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Sortiert die sechs Karten mit den Bildern und sagt je Karte „Das bestimmt …“."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Sortiert die sechs Karten, begründet und erfindet zu zwei Feldern je ein neues Beispiel."
+     }
+    ]
+   },
+   {
+    "phase": "Streitkarten in der Mitte",
+    "min": 10,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Setzt je zwei Paare zusammen (6 Gruppen) und gibt jeder Gruppe eine Streitkarte: Sitzplatz, Haarschnitt oder Klassentier.\nSagt: „Diese Karte passt nicht einfach in ein Feld. Ihr dürft sie auf die Linie zwischen zwei Felder legen.“\nSchreibt drei Fragen an und liest sie vor: „Wen betrifft es? Wer darf mitreden? Wer entscheidet am Ende?“\nRuft nach 6 Minuten im Kreis die drei Karten auf; je zwei Gruppen mit derselben Karte berichten.",
+    "kinder": "Lesen ihre Karte und beraten die drei Fragen.\nLegen die Karte zwischen zwei Felder.\nBerichten, zum Beispiel: „Beim Haarschnitt darf ich mitreden, meine Eltern auch.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Streitkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Lösungen"
+     }
+    ],
+    "kommentar": "An den Grenzfällen zeigt sich, dass Mitreden und Entscheiden zweierlei sind. Halb und halb ist eine richtige Antwort, wenn sie begründet wird.",
+    "auftrag": [
+     "10 Minuten",
+     "Beratet: Wer darf mitreden, wer entscheidet?",
+     "Zu viert",
+     "Die drei Fragen an der Tafel",
+     "Eure Karte liegt und ihr habt einen „weil“-Satz.",
+     "Ihr vergleicht mit der anderen Gruppe mit derselben Karte.",
+     "Die Streitkarte"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Liest mit die Karte und beantwortet „Wen betrifft es?“."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Erklärt, wer mitreden darf, auch ohne zu entscheiden, und berichtet in der Runde."
+     }
+    ]
+   },
+   {
+    "phase": "Meine eigene Karte",
+    "min": 9,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Gibt jedem Kind eine leere Karte: „Male etwas aus deinem Leben, über das jemand bestimmt. Schreibe ein oder zwei Wörter dazu.“\nLegt ein großes Plakat mit vier Feldern aus, Überschrift „Wer bestimmt?“.\nFragt an den Gemeindekarten: „Wem könnten wir unseren Wunsch sagen?“\nKlebt mit den Kindern die Karten auf.",
+    "kinder": "Malen und beschriften ihre Karte.\nKleben sie in ein Feld und sagen dem Nachbarkind, warum.\nSchlagen vor: „der Bürgermeisterin“, „dem Gemeinderat“, „wir schreiben einen Brief“.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Leere Karten"
+     },
+     {
+      "typ": "frei",
+      "name": "Plakat mit vier Feldern, Klebestifte"
+     }
+    ],
+    "kommentar": "Mit dem eigenen Beispiel überträgt jedes Kind die vier Felder auf sein Leben. Das Plakat hält den Ertrag sichtbar fest.",
+    "auftrag": [
+     "9 Minuten",
+     "Male eine Karte und klebe sie in das passende Feld.",
+     "Allein",
+     "Die vier Felder auf dem Plakat",
+     "Deine Karte klebt und hat ein bis zwei Wörter.",
+     "Du erklärst sie dem Nachbarkind.",
+     "Meine eigene Karte"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Malt etwas, das es selbst oder die Klasse bestimmt."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Malt einen Wunsch für den Ort, klebt ihn zur Gemeinde und überlegt, wem man ihn sagen kann."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Mitreden oder entscheiden",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4,
+     2
+    ],
+    "lehrer": "Zeigt das Plakat und fragt: „Wo steht viel, wo wenig?“\nFragt: „Wer spricht in unserer Schule für die Klasse?“ und „Wer entscheidet über die neue Rutsche?“\nFragt: „Wo würdest du gern mehr mitreden?“\nDaumenprobe: „Ich kann sagen, wer das bestimmt.“",
+    "kinder": "Vergleichen die Felder.\nNennen: „Die Klassensprecherin.“ „Der Gemeinderat.“\nSagen einen Wunsch: „Beim Ausflug.“\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Plakat"
+     }
+    ],
+    "kommentar": "Zum Schluss werden die Stellen mit Namen genannt. Die Frage nach dem Mitreden hält offen, dass Grenzen besprochen werden dürfen."
+   }
+  ],
+  "material": "4 Gymnastikreifen, Tafel\n1 großes Plakat (A1) mit vier Feldern und der Überschrift „Wer bestimmt?“\nBuntstifte, 24 Klebestifte oder 1 je Paar",
+  "notizen": "Didaktischer Schwerpunkt\n– Kern: Manches entscheide ich allein, manches die Klasse, manches Erwachsene, manches gewählte Leute in der Gemeinde.\n– Die Felder sind kein Gesetzbuch. Wichtig ist das Warum: Wen betrifft es?\n– Familien regeln vieles verschieden. Keine Antwort über das Zuhause bewerten, niemand muss davon erzählen.\nDifferenzierung\n– Basis: sechs Bildkarten sortieren, eine einfache eigene Karte.\n– Erweitert: Streitkarte begründen und vortragen, Gemeindekarte.\n– Die Streitkarte beraten alle gemeinsam, die Rollen sind verschieden schwer.\nHäufige Stolperstelle\n– „Die Chefin der Schule bestimmt alles.“ Fragen: „Darf sie bestimmen, was dir schmeckt?“\nFrühe Kinder\n– Beim Sortieren: neue Beispiele erfinden. Beim Plakat: eine zweite Karte.\nWenn die Zeit knapp wird\n– Nur die Streitkarte Klassentier gemeinsam im Kreis beraten.",
+  "sachanalyse": "Entscheiden in der Gemeinde\n– In der Gemeinde gibt es den Gemeinderat oder Stadtrat, im Landkreis den Kreistag [[bpbkw]]\n– Dazu gehört eine Bürgermeisterin oder ein Bürgermeister [[bpbep]]\n– Bei Kommunalwahlen dürfen in Thüringen schon 16-Jährige wählen (Stand 2021) [[bpbw16]]\nEntscheiden in der Schule\n– Klassensprecherinnen und Klassensprecher vertreten die Klassen im Schülerrat [[lpslsa26 28]]\n– An der Klassensprecherwahl lernen Kinder die Grundprinzipien einer demokratischen Wahl kennen [[lpslsa26 28]]\nGrößere Ebenen\n– Das Land ist zum Beispiel für Schulen und Polizei zuständig [[bpbbl]]\n– Den Bundestag wählt das Volk, er entscheidet über wichtige Fragen [[bpbep]]\nGrenzen\n– Die Meinung frei sagen dürfen alle, aber niemanden beleidigen [[hlmei]]\n– Bei Abstimmungen wird gemacht, was die Mehrheit entscheidet [[hldir]]",
+  "lernvoraussetzungen": "Die Kinder lesen kurze Wörter und Sätze und arbeiten zu zweit. Klassensprecher oder Klassenämter sind aus dem Alltag bekannt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "kurze Kartentexte lesen",
+     "kb": "methode",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "zu zweit abwechselnd arbeiten",
+     "kb": "selbst",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "wissen, dass Erwachsene zu Hause und in der Schule manches entscheiden",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Entweder bestimme ich oder die Erwachsenen, dazwischen gibt es nichts."
+    },
+    {
+     "t": "Die Bürgermeisterin bestimmt alles im Ort allein."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Bildkarten und Satzmuster als Hilfe",
+     "art": "diff"
+    },
+    {
+     "t": "Streitkarten und eigene Beispiele für Schnelle",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter Gemeinde, Gemeinderat, Bürgermeisterin klären",
+     "art": "sprache"
+    },
+    {
+     "t": "Vierfelderplakat als Ertrag aufhängen",
+     "art": "material"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann mit den sechs Sortierkarten und der Vierfeldermatte mit einem Grund alltägliche Fragen den vier Feldern zuordnen.",
+   "Der Schüler kann an einer Streitkarte rücksichtsvoll beraten, wer bei dieser Frage mitreden darf und wer am Ende entscheidet.",
+   "Der Schüler kann mit der eigenen Bildkarte passend eine Entscheidung aus dem eigenen Leben einordnen.",
+   "Der Schüler kann am fertigen Plakat mit eigenen Worten eine Stelle in Klasse oder Gemeinde nennen."
+  ],
+  "vorher": [
+   {
+    "t": "Namen der Klassensprecherin oder des Klassensprechers und der Bürgermeisterin oder des Bürgermeisters bereitlegen",
+    "tage": 3
+   },
+   {
+    "t": "Karten drucken und schneiden, für jedes Paar ein Kuvert",
+    "tage": 1
+   },
+   {
+    "t": "Plakat mit vier Feldern vorbereiten",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Feldkarten für die Reifen",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "ich",
+      "r": "",
+      "bild": "zeichen:allein"
+     },
+     {
+      "v": "unsere Klasse",
+      "r": "",
+      "bild": "zeichen:gruppe"
+     },
+     {
+      "v": "Erwachsene",
+      "r": "",
+      "bild": "zeichen:haus"
+     },
+     {
+      "v": "Gemeinde: unser Ort",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20100%20100%27%20fill%3D%27none%27%20stroke%3D%27%231f2533%27%20stroke-width%3D%274%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Cpath%20d%3D%27M20%2085V25M38%2085V25M20%2040H38M20%2055H38M20%2070H38M38%2028C55%2030%2062%2080%2092%2082M10%2090H95%27%2F%3E%3C%2Fsvg%3E"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Feldkarten für die Matten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "ich",
+      "r": "",
+      "bild": "zeichen:allein"
+     },
+     {
+      "v": "unsere Klasse",
+      "r": "",
+      "bild": "zeichen:gruppe"
+     },
+     {
+      "v": "Erwachsene",
+      "r": "",
+      "bild": "zeichen:haus"
+     },
+     {
+      "v": "Gemeinde: unser Ort",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20100%20100%27%20fill%3D%27none%27%20stroke%3D%27%231f2533%27%20stroke-width%3D%274%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Cpath%20d%3D%27M20%2085V25M38%2085V25M20%2040H38M20%2055H38M20%2070H38M38%2028C55%2030%2062%2080%2092%2082M10%2090H95%27%2F%3E%3C%2Fsvg%3E"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Sortierkarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Meine Lieblingsfarbe",
+      "r": "",
+      "bild": "zeichen:gut"
+     },
+     {
+      "v": "Was ich in freier Zeit male",
+      "r": "",
+      "bild": "zeichen:malen"
+     },
+     {
+      "v": "Unser Spiel in der Klassenstunde",
+      "r": "",
+      "bild": "zeichen:klatschen"
+     },
+     {
+      "v": "Braucht die Klasse einen Gießdienst?",
+      "r": "",
+      "bild": "zeichen:wasser"
+     },
+     {
+      "v": "Wann ich ins Bett gehe",
+      "r": "",
+      "bild": "zeichen:leise"
+     },
+     {
+      "v": "Eine neue Rutsche im Park",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20100%20100%27%20fill%3D%27none%27%20stroke%3D%27%231f2533%27%20stroke-width%3D%274%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Cpath%20d%3D%27M20%2085V25M38%2085V25M20%2040H38M20%2055H38M20%2070H38M38%2028C55%2030%2062%2080%2092%2082M10%2090H95%27%2F%3E%3C%2Fsvg%3E"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Streitkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "Wo sitze ich im Klassenzimmer?",
+      "r": "",
+      "bild": "zeichen:fragen"
+     },
+     {
+      "v": "Wie werden meine Haare geschnitten?",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20100%20100%27%20fill%3D%27none%27%20stroke%3D%27%231f2533%27%20stroke-width%3D%274%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Ccircle%20cx%3D%2750%27%20cy%3D%2755%27%20r%3D%2728%27%2F%3E%3Ccircle%20cx%3D%2740%27%20cy%3D%2752%27%20r%3D%272%27%2F%3E%3Ccircle%20cx%3D%2760%27%20cy%3D%2752%27%20r%3D%272%27%2F%3E%3Cpath%20d%3D%27M40%2068Q50%2075%2060%2068M24%2048Q28%2018%2050%2022Q74%2018%2076%2048M38%2028L42%2040M55%2025L55%2040%27%2F%3E%3C%2Fsvg%3E"
+     },
+     {
+      "v": "Bekommt unsere Klasse ein Tier?",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20100%20100%27%20fill%3D%27none%27%20stroke%3D%27%231f2533%27%20stroke-width%3D%274%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Cpath%20d%3D%27M18%2050Q45%2020%2072%2050Q45%2080%2018%2050ZM72%2050L90%2034V66Z%27%2F%3E%3Ccircle%20cx%3D%2732%27%20cy%3D%2746%27%20r%3D%273%27%2F%3E%3C%2Fsvg%3E"
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Leere Karten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 24,
+    "liste": [
+     {
+      "v": "",
+      "r": "",
+      "bild": "malen"
+     }
+    ]
+   },
+   {
+    "id": "k6",
+    "name": "Lösungen und Gesprächshilfen",
+    "art": "text",
+    "text": "Sortierkarten\nich: Lieblingsfarbe, Malen in freier Zeit\nunsere Klasse: Spiel in der Klassenstunde, Gießdienst\nErwachsene: Bettzeit\nGemeinde: Rutsche im Park. Der Park gehört allen im Ort, darum entscheiden gewählte Leute.\n\nStreitkarten\nSitzplatz: Ich darf einen Wunsch sagen. Die Lehrkraft entscheidet, weil alle gut lernen sollen.\nHaarschnitt: Ich rede mit. Die Eltern haben ein Wort mit, auch das Alter zählt. Halb und halb ist richtig.\nKlassentier: Die Klasse kann es sich wünschen. Schulleitung und Eltern müssen zustimmen, auch wegen Allergien. Das Tier braucht Pflege in den Ferien."
+   }
+  ]
+ },
+ "blaetter": []
+}

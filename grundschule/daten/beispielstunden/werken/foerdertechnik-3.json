@@ -1,0 +1,497 @@
+{
+ "thema": "werken/foerdertechnik",
+ "titel": "Hoch, runter, Stopp! Wir dirigieren den Kran",
+ "kurz": "Die Kinder vereinbaren vier Handzeichen, heben als Kran, Einweiser und Aufpasser kleine Lasten und rufen Stopp, sobald etwas unter die Last gerät.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Die Aufgabe eines Krans beschreiben und sich beim Heben von Lasten nach vereinbarten Zeichen sicher verhalten",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th26-we-11",
+    "t": "die Aufgabe und Einsatzmöglichkeiten einfacher technischer Realobjekte beschreiben"
+   }
+  },
+  "kinderziel": "Heute zeige ich dem Kran mit meinen Händen, was er tun soll, und ich passe auf.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Bild eines Krans",
+     "mass": "mit eigenen Worten",
+     "inhalt": "die Aufgabe des Krans",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "daw": "erkunden",
+    "diff": {
+     "an": true,
+     "basis": "mit Zeigen auf Haken und Last und einzelnen Wörtern",
+     "erw": "mit einem ganzen Satz und einem Beispiel von einer Baustelle"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Dreiergruppe",
+     "mass": "deutlich",
+     "inhalt": "die vereinbarten Handzeichen für hoch, runter und Stopp",
+     "op": "zeigen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "daw": "ausfuehren",
+    "diff": {
+     "an": true,
+     "basis": "mit drei Zeichenkarten in der Hand",
+     "erw": "ohne Karten und zusätzlich mit dem Zeichen für drehen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "als Kran",
+     "mass": "ohne zu sprechen und genau nach den Zeichen",
+     "inhalt": "eine Last vom Lager zum Haus",
+     "op": "bewegen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "II",
+    "daw": "ausfuehren",
+    "diff": {
+     "an": true,
+     "basis": "mit den Zeichen hoch, runter und Stopp",
+     "erw": "mit allen vier Zeichen bis in das markierte Feld"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an der Teppich-Baustelle bei Gefahr unter der Last",
+     "mass": "sofort und laut",
+     "inhalt": "den Kran",
+     "op": "stoppen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "III",
+    "daw": "ausfuehren",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Ruf „Stopp“",
+     "erw": "mit dem Ruf „Stopp“ und dem Satz, warum es gefährlich ist"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Wer sagt dem Kran Bescheid?",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Erzählen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Erzählt: „Gestern stand ich vor einer Baustelle. Ganz oben saß jemand in einem Häuschen und hob Steine, ohne sie anzufassen.“\nZeigt das Kranbild und fragt: „Was kann diese Maschine?“ Lässt Haken, Last und hohe Kabine zeigen.\nErklärt: „Die Person im Kran sitzt ganz oben. Sie bekommt Anweisungen über Funk und mit Handzeichen.“\nFragt: „Warum reicht es nicht, von unten leise etwas zu sagen?“",
+    "kinder": "Schauen und erzählen von Baustellen.\nSagen: „Der Kran hebt Steine“ oder „Er trägt schwere Sachen nach oben“.\nZeigen Haken und Kabine.\nVermuten: „Sie hört uns nicht“, „Es ist zu laut“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Bild eines Turmdrehkrans, am Beamer oder als Ausdruck"
+     },
+     {
+      "typ": "thema",
+      "ref": "werken/foerdertechnik?abschnitt=ideen",
+      "name": "Anregungen zur Baustellen-Beobachtung"
+     }
+    ],
+    "kommentar": "Die Frage nach der hohen Kabine macht klar, warum Zeichen gebraucht werden. So bekommt das folgende Üben einen Zweck."
+   },
+   {
+    "phase": "Unsere vier Kranzeichen",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Brainstorming",
+     "Vormachen"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Sagt: „Wir brauchen Zeichen ohne Worte. Wie zeigst du ‚hoch‘?“\nLässt drei Vorschläge vormachen und alle nachmachen. Die Klasse einigt sich durch Mitmachen.\nEbenso bei „runter“, „drehen“ und „Stopp“.\nRuft dann nur noch die Wörter, später zeigt sie stumm und alle sind Kran.",
+    "kinder": "Erfinden Zeichen und machen sie vor.\nProbieren alle Vorschläge aus und zeigen mit dem Daumen, welches man gut sieht.\nHeben, senken und drehen als Kran ihre Arme nach den stummen Zeichen.\nBei Stopp stehen alle still.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Zeichen-Vorschläge und Tafelbild"
+     }
+    ],
+    "kommentar": "Selbst vereinbarte Zeichen werden besser behalten. Alle Zeichen müssen sich deutlich unterscheiden, sonst gibt es später Verwechslungen."
+   },
+   {
+    "phase": "Drei Berufe auf der Baustelle",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Rollenspiel"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Spielt mit zwei Kindern vor: eines ist Kran und hält die Pappröhre, eines ist Einweiser, die Lehrkraft ist Aufpasser.\nHängt als Aufpasser die Schlaufe der Schachtel in den Haken, solange der unten liegt.\nStellt beim Heben die Figur „Pia“ unter die Last und ruft: „Stopp!“\nZeigt die drei Rollenkarten.",
+    "kinder": "Schauen zu.\nRufen mit, wenn Pia unter der Last steht.\nSagen die Aufgaben nach: „Der Kran schaut auf den Einweiser.“\n„Der Aufpasser passt auf die Menschen auf.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Kran (Pappröhre, Schnur, Haken), 1 Schachtel mit Schlaufe, 1 Spielfigur"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Rollenkarten"
+     }
+    ],
+    "kommentar": "Die Rollen werden vorgemacht, nicht erklärt. Die Figur unter der Last zeigt die Gefahr, ohne dass ein Kind sie erleben muss."
+   },
+   {
+    "phase": "Auf der Teppich-Baustelle",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Rollenspiel",
+     "Lernspiel"
+    ],
+    "tz": [
+     2,
+     3,
+     4
+    ],
+    "lehrer": "Schickt die Dreiergruppen an ihre Baustellen mit Lager (Tuch) und Bauplatz (Blatt).\nSchlägt nach je 4 Minuten den Gong: „Rollen weitergeben.“\nGeht als Baustellenbesuch herum und stellt ab und zu eine Figur unter eine hängende Last.\nLobt, wer sofort stoppt. Fragt: „Woher wusste dein Kran, was er tun soll?“",
+    "kinder": "Aufpasser hängt die Schlaufe ein, Einweiser zeigt, Kran hebt, dreht und setzt ab, ohne zu sprechen.\nAlle rufen „Stopp“, wenn eine Figur, eine Hand oder ein Fuß unter der Last ist.\nWechseln beim Gong die Karten: Kran wird Einweiser, Einweiser wird Aufpasser, Aufpasser wird Kran.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 Kran, 3 Schachteln mit Schlaufe, 1 Tuch, 1 Blatt als Bauplatz"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Rollenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Zeichenkarten Basis"
+     },
+     {
+      "typ": "frei",
+      "name": "8 Spielfiguren, Gong"
+     }
+    ],
+    "kommentar": "Drei Durchgänge geben jedem Kind jede Rolle. Die stumme Kranrolle zwingt den Einweiser, deutlich zu zeigen.",
+    "auftrag": [
+     "12 Minuten, alle 4 Minuten Rollen wechseln",
+     "Der Kran tut nur, was der Einweiser zeigt. Der Aufpasser passt auf.",
+     "Zu dritt an eurer Baustelle",
+     "Rollenkarten und Zeichenkarten",
+     "Fertig, wenn jede Rolle einmal eine Schachtel zum Bauplatz gebracht hat.",
+     "Die Schachtel steht auf dem Bauplatz",
+     "Teppich-Baustelle mit Kran"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Als Einweiser die Zeichenkarten hoch, runter und Stopp hochhalten oder das Zeichen machen. Zum Drehen zeigt er einfach auf den Bauplatz. Der Bauplatz ist das ganze Blatt."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Als Einweiser nur mit den Händen und auch mit dem Drehzeichen lotsen. Die Schachtel muss in das aufgemalte Feld in der Mitte des Blattes."
+     }
+    ]
+   },
+   {
+    "phase": "Unsere Zeichen für die Wand",
+    "min": 6,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Sammelt die Krane ein.\nTeilt jedem Kind eine leere Karte mit einem der vier Wörter aus und liest das Wort vor.\nSagt: „Male ein Strichmännchen, das dein Zeichen macht. Die Arme sind das Wichtigste.“\nHilft mit: „Zeig mir erst dein Zeichen, dann male es.“",
+    "kinder": "Machen ihr Zeichen mit dem eigenen Körper vor.\nMalen ein Strichmännchen mit deutlichen Armen.\nZeigen die Karte einem Nachbarkind, das das Zeichen nachmacht.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Malkarten zu den vier Zeichen"
+     },
+     {
+      "typ": "frei",
+      "name": "Buntstifte"
+     }
+    ],
+    "kommentar": "Das Malen hält die Vereinbarung fest, ohne dass Schreiben nötig ist. Die Karten hängen später an der Wand.",
+    "auftrag": [
+     "5 Minuten",
+     "Male, wie man dein Zeichen macht.",
+     "Jedes Kind für sich",
+     "Vormachen am eigenen Körper",
+     "Fertig, wenn man die Arme gut sieht.",
+     "Das Nachbarkind errät das Zeichen",
+     "Zeichenkarte der Klasse"
+    ]
+   },
+   {
+    "phase": "Reflexion: Kein Spielplatz",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Lässt vier gut erkennbare Karten auswählen und hängt sie nebeneinander.\nZeigt stumm auf eine Karte, alle machen das Zeichen.\nFragt: „Wann habt ihr Stopp gerufen? Warum darf niemand unter der Last stehen?“\nZeigt das Kranbild: „Was macht der Kran auf einer Baustelle?“\nSagt: „Eine Baustelle ist kein Spielplatz.“ Daumenprobe: „Ich weiß, was ich an einer Baustelle tue.“",
+    "kinder": "Machen die Zeichen.\nErzählen: „Pia stand drunter. Die Schachtel hätte auf sie fallen können.“\nSagen: „Der Kran hebt schwere Sachen an eine andere Stelle.“\nSprechen den Satz nach und sagen: „Ich bleibe vor dem Zaun.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "gemalte Zeichenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "frei",
+      "name": "Kranbild vom Einstieg"
+     }
+    ],
+    "kommentar": "Der Schluss überträgt das Spiel auf den echten Schulweg: Zeichen gibt es für die Fachleute, Kinder halten Abstand."
+   }
+  ],
+  "material": "Für 8 Gruppen je: 1 Pappröhre (etwa 40 cm) mit 40 cm Schnur und Haken aus gebogenem Pfeifenputzer, 3 kleine leere Schachteln mit Schlaufe, 1 Tuch als Lager, 1 Blatt A4 als Bauplatz mit einem aufgemalten Feld, 1 Spielfigur\nAußerdem: Bild eines Turmdrehkrans, Gong, Buntstifte",
+  "notizen": "Didaktischer Schwerpunkt\n– Kern: Wer den Kran bedient, achtet auf vereinbarte Zeichen. Unter einer hängenden Last steht niemand.\n– Die Kinder bauen nichts. Sie erleben die Zusammenarbeit zwischen Kranfahrerin und Einweiser.\n– Echte Kranzeichen sind fest geregelt. Unsere Zeichen gelten nur für unser Spiel, das wird so gesagt.\nDifferenzierung\n– Basis: drei Zeichen mit Karten in der Hand, zum Drehen nur zeigen, das ganze Blatt ist Bauplatz.\n– Erweitert: vier Zeichen ohne Karten, Ziel ist das kleine Feld.\n– Jedes Kind ist einmal Kran, Einweiser und Aufpasser.\nSicherheit\n– Nur leichte, leere Schachteln heben. Der Kran hält die Röhre höchstens auf Bauchhöhe und schlägt niemanden damit.\n– Die Enden des Pfeifenputzers umbiegen, damit nichts sticht. Die Schnur kommt nicht um den Hals.\nFrühe Gruppen\n– Sie bauen mit den drei Schachteln einen kleinen Turm. Er darf nur mit dem Kran gestapelt werden.\nWenn die Zeit knapp wird\n– Jede Karte wird nur angefangen und später fertig gemalt. Die Reflexion bleibt.",
+  "sachanalyse": "Was ein Kran tut\n– Ein Turmdrehkran hebt frei hängende Lasten und bewegt sie in eine oder mehrere Richtungen [[dguvtk]]\n– Er gehört zu den Modellen von Fördermitteln, wie auch Seilwinde, Bauaufzug und Seilbahn [[lpwe10 23]]\n– Eine Winde wickelt mit einem Motor das Stahlseil auf und ab [[vdikran]]\n– Ein Drehkranz sorgt dafür, dass der Kran rundherum schwenken kann [[tuvkran]]\nZusammenarbeit auf der Baustelle\n– Wer den Kran führt, sitzt hoch oben in einer verglasten Kabine und muss schwindelfrei sein [[vdikran]]\n– Anweisungen kommen dort über Funk und Handzeichen [[vdikran]]\nSicherheit\n– Unter schwebenden Lasten ist der Aufenthalt verboten [[bglast]]\n– Kinder sollen die Gefahren an Kranen kennen und sich auf Bauplätzen danach richten [[lpwe10 24]]\n– Eine Baustelle ist kein Ort zum Spielen [[ukbau]]\n– Zum Arbeitsschutz auf Baustellen gehören Helm und Sicherheitsschuhe [[dguvabr]]",
+  "lernvoraussetzungen": "Die Kinder kennen Baustellen aus ihrer Umgebung und können Bewegungen nachmachen. Sie spielen in kleinen Gruppen mit wechselnden Rollen, wenn die Rollen vorgemacht und mit Zeichen gezeigt werden. Lesen und Schreiben sind nicht nötig.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Bewegungen genau nachahmen",
+     "kb": "methode",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "die Wörter hoch, runter, drehen und Stopp verstehen",
+     "kb": "sach",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "in der Dreiergruppe Rollen annehmen und weitergeben",
+     "kb": "selbst",
+     "tz": [
+      3,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Die Person im Kran sieht und hört alles und braucht keine Hilfe."
+    },
+    {
+     "t": "Unter einer Last kann man schnell durchlaufen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Zeichenkarten mit Pfeilen für Kinder, die sich die Zeichen noch nicht merken",
+     "art": "diff"
+    },
+    {
+     "t": "Viertes Zeichen und kleines Zielfeld für sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Die Zeichenwörter immer mit Bewegung sprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Baustellen vor dem Stuhlkreis mit Klebeband abgrenzen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Pappröhren sammeln (lange Küchenrollen oder Versandrohre)",
+    "tage": 14
+   },
+   {
+    "t": "8 Krane, 24 Schachteln mit Schlaufe und 8 Bauplatzblätter herstellen",
+    "tage": 2
+   },
+   {
+    "t": "Mit einem Kran ausprobieren: Der Haken muss die Schlaufe greifen, ohne dass ein Kind die Hand darunter halten muss.",
+    "tage": 2
+   },
+   {
+    "t": "Rollen- und Zeichenkarten drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Kranbild bereitlegen und 8 Baustellen im Raum markieren",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Rollenkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 8,
+    "liste": [
+     {
+      "v": "Kran",
+      "r": "",
+      "bild": "zeichen:bauen"
+     },
+     {
+      "v": "Einweiser",
+      "r": "",
+      "bild": "zeichen:bewegen"
+     },
+     {
+      "v": "Aufpasser",
+      "r": "",
+      "bild": "zeichen:schauen"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Zeichenkarten Basis",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "basis",
+    "saetze": 8,
+    "liste": [
+     {
+      "v": "hoch",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' width='100' height='100'%3E%3Cg fill='none' stroke='black' stroke-width='8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M50 90V15M25 40L50 12L75 40'/%3E%3C/g%3E%3C/svg%3E"
+     },
+     {
+      "v": "runter",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' width='100' height='100'%3E%3Cg fill='none' stroke='black' stroke-width='8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M50 10V85M25 60L50 88L75 60'/%3E%3C/g%3E%3C/svg%3E"
+     },
+     {
+      "v": "Stopp",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' width='100' height='100'%3E%3Cg fill='none' stroke='black' stroke-width='8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M33 8H67L92 33V67L67 92H33L8 67V33ZM28 50H72'/%3E%3C/g%3E%3C/svg%3E"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Malkarten zu den vier Zeichen",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "hoch",
+      "r": "",
+      "bild": "malen"
+     },
+     {
+      "v": "runter",
+      "r": "",
+      "bild": "malen"
+     },
+     {
+      "v": "drehen",
+      "r": "",
+      "bild": "malen"
+     },
+     {
+      "v": "Stopp",
+      "r": "",
+      "bild": "malen"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Zeichen-Vorschläge und Tafelbild",
+    "art": "text",
+    "text": "Vorschläge, falls die Klasse keine Idee hat:\nhoch: Zeigefinger zeigt nach oben und kreist\nrunter: Zeigefinger zeigt nach unten und kreist\ndrehen: ein Arm zeigt in die Richtung\nStopp: beide Arme seitlich ausstrecken und stillhalten\n\nTafelbild:\nUnsere Kranzeichen\n(vier gemalte Karten der Kinder zu hoch, runter, drehen und Stopp)\nUnter der Last steht niemand.\nEine Baustelle ist kein Spielplatz."
+   }
+  ],
+  "ziele": [
+   "Die Schülerinnen und Schüler können am Bild eines Krans mit eigenen Worten die Aufgabe des Krans beschreiben.",
+   "Die Schülerinnen und Schüler können in der Dreiergruppe deutlich die vereinbarten Handzeichen für hoch, runter und Stopp zeigen.",
+   "Die Schülerinnen und Schüler können als Kran ohne zu sprechen und genau nach den Zeichen eine Last vom Lager zum Haus bewegen.",
+   "Die Schülerinnen und Schüler können an der Teppich-Baustelle bei Gefahr unter der Last sofort und laut den Kran stoppen."
+  ]
+ },
+ "blaetter": []
+}

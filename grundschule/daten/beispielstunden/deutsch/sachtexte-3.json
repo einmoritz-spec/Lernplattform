@@ -1,0 +1,439 @@
+{
+"thema": "deutsch/sachtexte",
+"titel": "Schilder sprechen ohne Worte: ein Lerngang durchs Schulhaus",
+"kurz": "Die Kinder suchen im Schulhaus Zeichen, sortieren ihre Botschaften und erfinden ein fehlendes Schild, das andere ohne Erklärung verstehen.",
+"klasse": "1",
+"dauer": 45,
+"funktion": "Einführung",
+"plan": {
+"grobziel": "Zeichen und Schilder in der Schule wiedererkennen und ihre Bedeutung deuten",
+"grobMeta": {
+"th": [
+"sach",
+"methode"
+],
+"kb": "Lesen",
+"quelle": {
+"id": "th26-d-14",
+"t": "Zeichen und Schrift in der eigenen Umgebung wiedererkennen und ein Symbolverständnis entwickeln"
+}
+},
+"grobziel2": "Zu einem Zeichen mit eigenen Worten beschreiben, was es mitteilt",
+"grobMeta2": {
+"th": [
+"sach",
+"sozial"
+],
+"kb": "Sprechen",
+"quelle": {
+"id": "th26-d-2",
+"t": "einfache Sachverhalte beschreiben"
+}
+},
+"kinderziel": "Heute lese ich Schilder ohne Buchstaben und male selbst eines.",
+"zieleMeta": [
+{
+"teile": {
+"subj": "Die Schülerinnen und Schüler",
+"bed": "auf dem Weg durch das Schulhaus",
+"mass": "genau",
+"inhalt": "ein Zeichen mit seinem Bild und seiner Form",
+"op": "abzeichnen"
+},
+"th": [
+"sach",
+"methode"
+],
+"ab": "I",
+"kb": "Lesen",
+"diff": {
+"an": true,
+"basis": "mit Klemmbrett direkt vor dem Schild, ein Zeichen",
+"erw": "zusätzlich mit den richtigen Farben und der Form"
+}
+},
+{
+"teile": {
+"subj": "Die Schülerinnen und Schüler",
+"bed": "beim Vorstellen im Kreis",
+"mass": "verständlich",
+"inhalt": "die Botschaft des gefundenen Zeichens",
+"op": "erklären"
+},
+"th": [
+"sach"
+],
+"ab": "II",
+"kb": "Sprechen",
+"diff": {
+"an": true,
+"basis": "mit einem Wort oder durch Vormachen",
+"erw": "mit einem ganzen Satz und dem Hinweis auf Farbe oder Form"
+}
+},
+{
+"teile": {
+"subj": "Die Schülerinnen und Schüler",
+"bed": "mit den zwei Tüchern",
+"mass": "begründet",
+"inhalt": "die Zeichen nach „sagt, wo etwas ist“ und „sagt, was ich tun oder lassen soll“",
+"op": "sortieren"
+},
+"th": [
+"sach",
+"methode"
+],
+"ab": "II",
+"kb": "Lesen",
+"diff": {
+"an": true,
+"basis": "nachdem die Klasse ein Beispiel gemeinsam gelegt hat",
+"erw": "und bei einem Zweifelsfall beide Seiten abwägen"
+}
+},
+{
+"teile": {
+"subj": "Die Schülerinnen und Schüler",
+"bed": "an einem Ort, an dem ein Schild fehlt,",
+"mass": "ohne Buchstaben",
+"inhalt": "ein eigenes Zeichen",
+"op": "gestalten"
+},
+"th": [
+"sach",
+"selbst"
+],
+"ab": "III",
+"kb": "Lesen",
+"diff": {
+"an": true,
+"basis": "mit einer Ortskarte und einem Bild",
+"erw": "mit passender Farbe und Form, etwa einem roten Ring für Verbot"
+}
+}
+],
+"phasen": [
+{
+"phase": "Aktivierungsphase: Schilder ohne Wörter",
+"min": 7,
+"soz": [
+"kl"
+],
+"ort": "Kinositz",
+"methoden": [
+"Stummer Impuls",
+"Unterrichtsgespräch"
+],
+"tz": [
+2
+],
+"lehrer": "Zeigt nacheinander die vier großen Schilderkarten und schweigt jeweils.\nFragt: „Was sagt dir dieses Schild?“\nFragt nach: „Woher weißt du das? Es steht doch nichts da.“\nSagt: „Heute suchen wir Schilder, die ohne Wörter mit uns sprechen.“",
+"kinder": "Rufen nach dem Aufruf: „Da ist das Klo!“, „Da geht es raus, wenn es brennt.“\nZeigen auf das Bild: „Da rennt einer.“, „Der Strich heißt nein.“",
+"medien": [
+{
+"typ": "karten",
+"ref": "k1",
+"name": "Große Schilderkarten"
+}
+],
+"kommentar": "Bekannte Zeichen holen Vorwissen ab. Die Nachfrage lenkt den Blick auf Bild, Farbe und Form.",
+"kommentarAp": "Alle können sofort mitreden. Kinder mit wenig Deutsch kennen viele Zeichen von zu Hause."
+},
+{
+"phase": "Erarbeitung: Lerngang auf Schildersuche",
+"min": 12,
+"soz": [
+"pa"
+],
+"ort": "im Schulhaus",
+"methoden": [
+"Lerngang",
+"Beobachten"
+],
+"tz": [
+1
+],
+"lehrer": "Vereinbart das Flüsterzeichen und bildet Paare. „Die Klasse bleibt zusammen. Wenn ich die Hand hebe, seid ihr still.“\nGeht den vorher festgelegten Weg mit drei Halten.\nAn jedem Halt: „Schaut euch um. Findet ihr ein Zeichen?“\nErinnert: „Jedes Paar malt ein Schild. Ein Kind malt, eines prüft, dann beide vergleichen.“",
+"kinder": "Suchen leise an den Wänden und Türen und zeigen mit dem Finger.\nWählen ein Zeichen und malen es auf die Karte.\nPrüfen: „Der Pfeil zeigt zur anderen Seite.“",
+"medien": [
+{
+"typ": "frei",
+"name": "12 Klemmbretter, 12 Karten A5, Buntstifte"
+}
+],
+"kommentar": "Die Zeichen werden an ihrem echten Ort gesehen. So ist klar, für wen und wozu sie dort hängen.",
+"kommentarAp": "Der Gang bringt Bewegung. Feste Paare und Haltepunkte geben Sicherheit.",
+"auftrag": [
+"12 Minuten",
+"Finde ein Zeichen und male es ab.",
+"Zu zweit",
+"Partnerkind, genaues Hinsehen",
+"Fertig, wenn euer Zeichen auf der Karte ist.",
+"Haltet die Karte neben das Schild und vergleicht.",
+"Lerngang: ein Zeichen suchen"
+],
+"teile": [
+{
+"n": "Basis",
+"t": "Ein großes Zeichen mit wenigen Teilen wählen und abmalen."
+},
+{
+"n": "Erweitert",
+"t": "Zeichen mit Farben abmalen und sich merken, ob es rund, eckig oder durchgestrichen ist."
+}
+]
+},
+{
+"phase": "Verstehensphase: Was will das Zeichen?",
+"min": 9,
+"soz": [
+"kl"
+],
+"ort": "Sitzkreis",
+"methoden": [
+"Kreisgespräch",
+"Präsentation"
+],
+"tz": [
+2,
+3
+],
+"lehrer": "Legt ein blaues und ein gelbes Tuch aus: „Blau: Das Zeichen sagt, wo etwas ist. Gelb: Es sagt, was ich tun oder lassen soll.“\nLegt die Karte WC als Beispiel auf Blau.\nLässt jedes Paar in einem Satz vorstellen und legen.\nFragt beim Notausgang: „Wo oder was tun?“",
+"kinder": "Zeigen ihre Karte: „Das ist der Feuerlöscher. Der ist hier.“\nLegen auf ein Tuch.\nÜberlegen beim Notausgang: „Er zeigt, wo man raus kann.“ Und: „Wenn es brennt, soll ich dahin.“",
+"medien": [
+{
+"typ": "frei",
+"name": "1 blaues und 1 gelbes Tuch, gemalte Karten"
+},
+{
+"typ": "karten",
+"ref": "k1",
+"name": "Große Schilderkarten"
+}
+],
+"kommentar": "Das Sortieren macht aus vielen Einzelzeichen zwei Arten von Information. Zweifelsfälle zwingen zum Begründen.",
+"kommentarAp": "Zwölf kurze Beiträge: Jedes Paar kommt dran, keines redet lange."
+},
+{
+"phase": "Anwendung: Unser Schild, das fehlt",
+"min": 10,
+"soz": [
+"pa"
+],
+"ort": "am Platz",
+"methoden": [
+"Aufgaben bearbeiten",
+"Partnerinterview"
+],
+"tz": [
+4
+],
+"lehrer": "Zeigt die Ortskarten: Leseecke, Waschbecken, Garderobe, Blumentopf. „Hier fehlt ein Schild. Malt eines, ganz ohne Buchstaben.“\nZeigt nach 6 Minuten an: „Jetzt kommt der Test. Zeigt euer Schild einem anderen Paar und sagt nichts.“\nFragt: „Haben sie es erraten? Was ändert ihr?“",
+"kinder": "Wählen einen Ort und überlegen: „In der Leseecke soll man leise sein.“\nMalen groß mit dickem Stift.\nDas andere Paar rät. Wird es falsch verstanden, ändern sie, zum Beispiel: Finger vor den Mund dazu.",
+"medien": [
+{
+"typ": "karten",
+"ref": "k2",
+"name": "Ortskarten für das eigene Schild"
+},
+{
+"typ": "frei",
+"name": "12 Karten A5, dicke Stifte, Klebestreifen"
+}
+],
+"kommentar": "Der Test ohne Worte ist der Maßstab: Ein Zeichen ist gut, wenn andere es ohne Erklärung verstehen.",
+"kommentarAp": "Beim Raten erleben die Kinder eine echte Rückmeldung von Gleichaltrigen. Ändern gehört dazu.",
+"auftrag": [
+"10 Minuten",
+"Malt ein Schild, das man ohne Wörter versteht.",
+"Zu zweit, dann Test mit einem anderen Paar",
+"Ortskarten, die großen Schilder",
+"Fertig, wenn das andere Paar richtig geraten hat.",
+"Ratetest",
+"Unser Schild"
+],
+"teile": [
+{
+"n": "Basis",
+"t": "Zieht eine Ortskarte und malt, was man dort tun soll."
+},
+{
+"n": "Erweitert",
+"t": "Setzt Farbe und Form ein: roter Ring mit Strich heißt verboten, blauer Kreis heißt du musst."
+}
+]
+},
+{
+"phase": "Reflexion: Unsere Schilder ziehen ein",
+"min": 7,
+"soz": [
+"kl"
+],
+"ort": "im Schulhaus",
+"methoden": [
+"Präsentation",
+"Daumenprobe"
+],
+"tz": [
+2,
+4
+],
+"lehrer": "Geht mit der Klasse zu zwei oder drei Orten im Klassenraum und lässt Schilder aufhängen.\nFragt: „Was sagt dieses Schild?“\nFragt: „Wann ist ein Schild gut?“\nDaumenprobe: „Ich kann ein Schild erklären.“",
+"kinder": "Kleben die Schilder an ihre Orte.\nDie Klasse rät die Botschaft.\nAntworten: „Wenn man es gleich versteht.“, „Wenn das Bild groß ist.“",
+"medien": [
+{
+"typ": "frei",
+"name": "eigene Schilder, Klebestreifen"
+}
+],
+"kommentar": "Die Schilder werden benutzt und bleiben. Die Frage nach der Güte fasst die Einsicht in Kinderworte.",
+"kommentarAp": "Das Aufhängen zeigt allen: Unsere Arbeit gehört zum Klassenraum."
+}
+],
+"material": "12 Klemmbretter, 24 unlinierte Karten A5, Buntstifte, dicke Filzstifte, Klebestreifen\n1 blaues und 1 gelbes Tuch",
+"notizen": "Didaktischer Schwerpunkt\n– Ein Zeichen gibt eine Information, die man ansehen, verstehen und befolgen kann. Gelesen werden hier Bild, Farbe und Form.\n– Nicht jedes Schild im Haus muss erklärt werden. Unbekannte Zeichen sammeln und kurz sagen.\nDifferenzierung\n– Basis: ein einfaches Zeichen abmalen und mit einem Wort deuten.\n– Erweitert: Farbe und Form erklären und im eigenen Schild einsetzen.\nSicherheit\n– Die Klasse bleibt beim Lerngang zusammen. Amtliche Schilder nicht berühren, abnehmen oder überkleben.\n– Eigene Schilder nie neben Rettungszeichen und nie in deren Grün.\nWenn die Zeit knapp wird\n– Lerngang mit zwei Halten. Aufhängen am nächsten Tag.\nFrüh fertig\n– Ein zweites Zeichen auf die Rückseite malen.",
+"sachanalyse": "Zeichen als Teil der Sachtexte\n– Man unterscheidet informierende, instruierende und regulierende Texte, zum Beispiel Klassenregeln [[kmkdp22 18]]\n– Auch Schaubild und Tabelle zählen zu den Sachtexten [[lpdlsa26 20]]\n– Kinder entnehmen auch Darstellungen ohne fortlaufenden Text Informationen, etwa einer Karte [[kmkdp22 19]]\nOrientieren und Weitergeben\n– Abbildungen helfen Kindern, sich zu orientieren [[lpdlsa26 28]]\n– Vor dem Lesen erfassen Kinder Bilder und formulieren Erwartungen [[lpdth26 25]]\n– Inhalte lassen sich in eine andere Form überführen [[lpdlsa26 30]]\n– Kinder prüfen, wie verlässlich eine Information ist [[lpdlsa26 29]]",
+"lernvoraussetzungen": "Die Kinder kennen einige Zeichen aus Alltag und Verkehr und bewegen sich im Schulhaus nach vereinbarten Regeln. Lesen ist nicht nötig. Abmalen gelingt unterschiedlich genau.",
+"lv": {
+"vw": [
+{
+"t": "sich im Schulhaus leise in der Gruppe bewegen",
+"kb": "selbst",
+"tz": [
+1
+]
+},
+{
+"t": "ein Bild mit Worten oder Gesten deuten",
+"kb": "sach",
+"tz": [
+2,
+3
+]
+},
+{
+"t": "einfache Formen zeichnen",
+"kb": "methode",
+"tz": [
+1,
+4
+]
+}
+],
+"vst": [
+{
+"t": "Ein Schild braucht Wörter, sonst versteht man es nicht."
+},
+{
+"t": "Rot heißt immer Feuer."
+},
+{
+"t": "Was ich selbst gemalt habe, versteht jeder."
+}
+],
+"kons": [
+{
+"t": "Basis wählt ein Zeichen mit wenigen Teilen",
+"art": "diff"
+},
+{
+"t": "Sichere nutzen Farbe und Form als Code",
+"art": "diff"
+},
+{
+"t": "Satzmuster „Das Schild sagt, dass …“ vorsprechen",
+"art": "sprache"
+},
+{
+"t": "Weg mit drei Halten vorher ablaufen",
+"art": "orga"
+}
+],
+"er": [],
+"erT": ""
+},
+"vorher": [
+{
+"t": "Weg im Schulhaus ablaufen und drei Halte mit mindestens je vier Zeichen festlegen, zum Beispiel WC, Rettungsweg, Feuerlöscher.",
+"tage": 3
+},
+{
+"t": "Schulleitung oder Hausmeister über den Lerngang informieren.",
+"tage": 2
+},
+{
+"t": "Große Schilderkarten drucken (möglichst farbig) und Ortskarten schneiden.",
+"tage": 1
+}
+],
+"karten": [
+{
+"id": "k1",
+"name": "Große Schilderkarten",
+"art": "karten",
+"gr": "gross",
+"stufe": "",
+"saetze": 1,
+"liste": [
+{
+"v": "Toilette",
+"r": "",
+"bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 220 220' width='220' height='220'><rect x='5' y='5' width='210' height='210' rx='14' fill='white' stroke='black' stroke-width='6'/><circle cx='65' cy='55' r='18' fill='black'/><rect x='47' y='78' width='36' height='57' fill='black'/><path d='M55 135V178M75 135V178' stroke='black' stroke-width='10'/><circle cx='155' cy='55' r='18' fill='black'/><path d='M155 78L125 135H185Z' fill='black'/><path d='M145 135V178M165 135V178' stroke='black' stroke-width='10'/><path d='M110 35V190' stroke='black' stroke-width='6'/></svg>"
+},
+{
+"v": "Notausgang",
+"r": "",
+"bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 200' width='300' height='200'><rect x='5' y='5' width='290' height='190' rx='10' fill='%231a7f37'/><rect x='200' y='35' width='65' height='130' fill='white'/><circle cx='120' cy='50' r='17' fill='white'/><path d='M115 72L95 118L60 128M95 118L130 140L125 175M108 85L145 100L170 90M108 85L75 80' stroke='white' stroke-width='14' fill='none' stroke-linecap='round'/></svg>"
+},
+{
+"v": "Fußgängerüberweg",
+"r": "",
+"bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 220 220' width='220' height='220'><rect x='5' y='5' width='210' height='210' rx='14' fill='%230a58ca'/><path d='M110 25L200 180H20Z' fill='white'/><circle cx='118' cy='75' r='12'/><path d='M114 90L102 125L80 150M102 125L128 150M112 98L140 115M112 98L90 112' stroke='black' stroke-width='10' fill='none'/><path d='M50 172h22M90 172h22M130 172h22' stroke='black' stroke-width='10'/></svg>"
+},
+{
+"v": "Trinken verboten",
+"r": "",
+"bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 220 220' width='220' height='220'><circle cx='110' cy='110' r='95' fill='white' stroke='%23c1121f' stroke-width='22'/><rect x='65' y='95' width='65' height='62' fill='black'/><path d='M130 105q32 0 32 22t-32 22' stroke='black' stroke-width='11' fill='none'/><path d='M43 43L177 177' stroke='%23c1121f' stroke-width='22'/></svg>"
+}
+]
+},
+{
+"id": "k2",
+"name": "Ortskarten für das eigene Schild",
+"art": "karten",
+"gr": "mittel",
+"stufe": "",
+"saetze": 3,
+"liste": [
+{
+"v": "Leseecke: leise sein",
+"r": "",
+"bild": "zeichen:leise"
+},
+{
+"v": "Waschbecken: Hände waschen",
+"r": "",
+"bild": "zeichen:waschen"
+},
+{
+"v": "Garderobe: aufräumen",
+"r": "",
+"bild": "zeichen:aufraeumen"
+},
+{
+"v": "Blumentopf: gießen",
+"r": "",
+"bild": "zeichen:pflanze"
+}
+]
+}
+],
+"ziele": [
+"Die Schülerinnen und Schüler können auf dem Weg durch das Schulhaus genau ein Zeichen mit seinem Bild und seiner Form abzeichnen.",
+"Die Schülerinnen und Schüler können beim Vorstellen im Kreis verständlich die Botschaft des gefundenen Zeichens erklären.",
+"Die Schülerinnen und Schüler können mit den zwei Tüchern begründet die Zeichen nach „sagt, wo etwas ist“ und „sagt, was ich tun oder lassen soll“ sortieren.",
+"Die Schülerinnen und Schüler können an einem Ort, an dem ein Schild fehlt, ohne Buchstaben ein eigenes Zeichen gestalten."
+]
+},
+"blaetter": []
+}

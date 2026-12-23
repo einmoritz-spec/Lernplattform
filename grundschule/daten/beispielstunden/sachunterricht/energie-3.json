@@ -1,0 +1,501 @@
+{
+ "thema": "sachunterricht/energie",
+ "titel": "Wer hat das bewegt? Sonne, Wind und Wasser am Werk",
+ "kurz": "An drei Stationen erleben die Kinder, dass Wind, Wasser und Sonne drehen, schieben und wärmen, und finden Beispiele von draußen.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Wirkungen von Sonne, Wind und Wasser mit Versuchen erforschen und im Alltag wiedererkennen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-8",
+    "t": "ausgewählte naturwissenschaftliche Phänomene im Alltag wiedererkennen"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, was Sonne, Wind und Wasser tun können.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an drei Forscherstationen",
+     "mass": "sorgsam",
+     "inhalt": "die Wirkungen von Wind, Wasser und Sonne",
+     "op": "ausprobieren"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "durch Mitmachen und Zeigen, was sich bewegt",
+     "erw": "mit einem zweiten Versuch, bei dem das Rad schneller wird"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "auf dem Bildblatt",
+     "mass": "nach jeder Station",
+     "inhalt": "mit Kreisen die beobachtete Wirkung",
+     "op": "markieren"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit einem Kreis je Station",
+     "erw": "mit allen passenden Kreisen je Station"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Ende der Forscherrunde",
+     "mass": "in einem ganzen Satz",
+     "inhalt": "",
+     "op": "beschreiben",
+     "nach": "was Sonne, Wind oder Wasser tun können"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Der Wind kann …“",
+     "erw": "mit einem Satz mit „je … desto“ zum eigenen Versuch"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "bei den Draußen-Sätzen",
+     "mass": "durch Gehen in die passende Ecke",
+     "inhalt": "einer Alltagsbeobachtung Sonne, Wind oder Wasser",
+     "op": "zuordnen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Blick auf die Bildzeichen an den Ecken",
+     "erw": "mit einer Begründung oder einem eigenen Beispiel"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Das Windrad steht still",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Hält ein fertiges Windrädchen ganz ruhig in die Mitte und wartet.\nFragt: „Es soll sich drehen. Du darfst es nicht anfassen. Wie machst du das?“\nLässt drei Vorschläge vormachen.\nSagt: „Etwas hat das Rad bewegt, ohne Hände. Heute suchen wir, wer so etwas kann: Sonne, Wind und Wasser.“ Zeigt die drei Eckenschilder.",
+    "kinder": "Schauen und überlegen.\nSchlagen vor: „Pusten“, „Damit rennen“, „Das Fenster aufmachen“.\nProbieren vor: Ein Kind pustet, eines fächelt, eines läuft zwei Schritte.\nSprechen die drei Wörter Sonne, Wind, Wasser nach und zeigen auf die Schilder.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Windrädchen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Eckenschilder"
+     }
+    ],
+    "kommentar": "Das stillstehende Rad stellt ohne Worte eine Aufgabe. Die Kinder merken: Damit sich etwas ändert, muss etwas auf das Rad wirken."
+   },
+   {
+    "phase": "Forscherregeln und Vormachen",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Zeigt an einem Tisch jede Station in einer halben Minute: durch den eigenen Trinkhalm gegen das Rad pusten und den Ball anfächeln; Wasser langsam über das Wasserrad gießen; den Solarpropeller ins Licht halten und mit Pappe abdecken.\nZeigt auf dem Bildblatt die drei Zeichen: Kreis-Pfeil heißt „dreht“, Pfeil mit Kiste heißt „schiebt“, Thermometer heißt „wärmt“.\nMalt vor, wie man einen Kreis ausmalt: „Nur, was du selbst gesehen oder gefühlt hast.“\nNennt drei Regeln: Lampe nicht anfassen. Wasser bleibt in der Wanne. Beim Gong Hände auf den Rücken.",
+    "kinder": "Schauen zu und machen die drei Zeichen mit den Händen nach: drehen, schieben, wärmen.\nWiederholen die Regeln im Chor.\nGehen mit ihrer Vierergruppe und ihrem Blatt zur ersten Station.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Vorführmaterial einer Station"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Stationsschilder"
+     }
+    ],
+    "kommentar": "Kinder ohne Lesen brauchen jede Station einmal gesehen. Die drei Handzeichen machen die Spalten des Blattes verständlich."
+   },
+   {
+    "phase": "Drei Forscherstationen",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Erkunden",
+     "Versuch",
+     "Stationenlernen"
+    ],
+    "tz": [
+     1,
+     2,
+     3
+    ],
+    "lehrer": "Stellt den Timer auf 4 Minuten je Station und schlägt beim Wechsel den Gong: „Erst ausmalen, dann weiter.“\nBleibt vor allem am Wassertisch und am Lampentisch.\nFragt: „Was bewegt sich? Wer hat es bewegt?“ und „Was passiert, wenn die Pappe davor ist?“\nLässt am Sonnentisch die Handrücken auf das schwarze und das weiße Papier legen: „Wo ist es wärmer?“",
+    "kinder": "Probieren zu viert, jedes Kind kommt an jeder Station dran.\nWind: Mit dem eigenen Trinkhalm gegen ein Windrädchen pusten, dann reihum den Ball mit dem Pappfächer anschieben.\nWasser: Reihum gießen, während die anderen Rad und Korken beobachten.\nSonne: Propeller ins Licht halten, abdecken, wieder aufdecken. Papiere befühlen.\nMalen am Ende jeder Station auf dem eigenen Blatt die passenden Kreise aus.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "6 Stationstische (jede Station zweimal)"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Schneller-Karte"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     },
+     {
+      "typ": "frei",
+      "name": "Gong"
+     }
+    ],
+    "kommentar": "Jede Station gibt es zweimal, so arbeiten immer nur vier Kinder an einem Tisch. Das Ausmalen direkt nach dem Versuch hält fest, was sonst bis zum Schluss vergessen wäre.",
+    "auftrag": [
+     "12 Minuten",
+     "Probiert aus, was Wind, Wasser und Sonne tun können, und malt die Kreise aus.",
+     "In der Vierergruppe, an jeder Station reihum",
+     "Stationsschild, Zeichen auf dem Blatt, Lehrkraft",
+     "Fertig, wenn auf deinem Blatt alle drei Reihen einen ausgemalten Kreis haben.",
+     "Vergleiche deine Kreise mit dem Kind neben dir.",
+     "Drei Stationen: Wind, Wasser, Sonne"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "An jeder Station zeigen, was sich bewegt, und den einen wichtigsten Kreis ausmalen: Wind dreht, Wasser schiebt, Sonne wärmt."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Alle passenden Kreise ausmalen und mit der Schneller-Karte probieren: stärker oder sanfter pusten, mehr oder weniger gießen, näher ans Licht. Dazu „Je …, desto …“ sagen."
+     }
+    ]
+   },
+   {
+    "phase": "Wo passiert das draußen?",
+    "min": 12,
+    "soz": [
+     "kl",
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Tafelbild entwickeln",
+     "Vier Ecken",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Sammelt an der Tafel: „Was kann die Sonne? Was kann der Wind? Was kann das Wasser?“ Setzt Kreuze ins Tafelbild.\nStellt die Eckenschilder auf und liest die Draußen-Sätze vor: „Wer hat hier etwas getan? Geh in die Ecke.“\nFragt in jeder Runde ein Kind: „Woran merkst du das?“\nSetzt alle wieder: „Male in das große Feld, wo du Sonne, Wind oder Wasser schon einmal am Werk gesehen hast.“",
+    "kinder": "Nennen ihre Beobachtungen: „Die Sonne macht warm“, „Der Wind schiebt den Ball“.\nGehen bei jedem Satz in eine Ecke und erklären mit einem Wort oder einem Satz.\nMalen im Feld unten auf dem Blatt ein eigenes Beispiel.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Eckenschilder"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Draußen-Sätze zum Vorlesen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild und Lösung"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Buntstifte"
+     }
+    ],
+    "kommentar": "Die Übertragung auf bekannte Bilder zeigt, dass die Versuche etwas mit draußen zu tun haben. Das Gehen in die Ecken bringt nach dem Stehen an den Tischen Bewegung mit Entscheidung.",
+    "auftrag": [
+     "5 Minuten",
+     "Male, wo draußen Sonne, Wind oder Wasser etwas tut.",
+     "Jedes Kind für sich",
+     "Tafelbild, Eckenschilder",
+     "Fertig, wenn man im Bild sieht, was sich bewegt oder warm wird.",
+     "Zeige und erzähle es deinem Nachbarkind.",
+     "Bild im großen Feld"
+    ]
+   },
+   {
+    "phase": "Reflexion: Wer kann was?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Hält wieder das Windrädchen hoch: „Wer alles hätte es drehen können?“\nZeigt nacheinander die drei Schilder und lässt Kinder den Satz vollenden: „Die Sonne kann …“\nLegt zwei gemalte Bilder in die Mitte und fragt: „Wer war hier am Werk?“\nDaumenprobe: „Ich kann sagen, was der Wind tun kann.“\nSagt: „Menschen nutzen diese drei auch, um Strom zu machen.“",
+    "kinder": "Antworten: „Der Wind.“ „Das Wasser vielleicht auch.“\nSprechen ganze Sätze: „Die Sonne kann wärmen.“\nErraten aus den Bildern, wer etwas getan hat.\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Windrädchen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Eckenschilder"
+     },
+     {
+      "typ": "frei",
+      "name": "2 Kinderbilder vom Blatt"
+     }
+    ],
+    "kommentar": "Die Frage vom Anfang hat jetzt mehrere Antworten. Die Daumenprobe zeigt, wer das Beschreiben noch einmal braucht."
+   }
+  ],
+  "material": "Windstation, zweimal: je 4 Windrädchen, 1 Pappfächer, 1 Tischtennisball, Kreppband als Startlinie und Bande aus 2 Büchern\nWasserstation, zweimal: je 1 große Wanne, 1 Wasserrad (Korken, Holzspieß, 4 Flügel aus einem Joghurtbecher), 1 Korken zum Schieben, 2 kleine Kannen, 1 Liter Wasser, 2 Handtücher\nSonnenstation, zweimal: je 1 Solarzelle mit Motor und Propeller, 1 Stück Pappe zum Abdecken, 1 schwarzer und 1 weißer Tonkarton, bei Wolken 1 starke Lampe\nAußerdem 1 Windrädchen zum Zeigen, 24 Trinkhalme (jedes Kind behält seinen), Gong, Buntstifte, je Kind 1 Blatt",
+  "notizen": "Didaktischer Schwerpunkt\n– Kern: Sonne, Wind und Wasser können etwas verändern. Sie wärmen, drehen und schieben.\n– Das Wort Energie muss nicht fallen. Gesammelt werden Erfahrungen, auf denen der Begriff später aufbaut.\n– Die Zeile Sonne ist die schwierigste: Der Propeller dreht sich erst über die Solarzelle. Das Wort „Strom“ reicht als Erklärung.\nDifferenzierung\n– Basis: zeigen, was sich bewegt, ein Kreis je Station, Satzanfang.\n– Erweitert: alle Kreise, Schneller-Karte mit „je … desto“.\nSicherheit\n– Lampen schaltet nur die Lehrkraft, niemand fasst sie an. Nicht in die Sonne schauen.\n– Verschüttetes Wasser sofort wischen. Kabel abkleben.\nWenn die Zeit knapp wird\n– Nur fünf Draußen-Sätze lesen, das Bild später malen.\nFrüh fertig\n– An der Station noch einmal ausprobieren, was das Rad zum Stehen bringt.",
+  "sachanalyse": "Wer etwas tun kann\n– Sonne, Wind und Wasser zählen zu den erneuerbaren Energiequellen, die sich nicht erschöpfen [[uiukw]]\n– Zu dieser Gruppe gehören auch Biomasse und Erdwärme [[uiukw]]\n– Die Sonne wird mit Solarzellen und mit Sonnenkollektoren genutzt [[uiukw]]\n– Der Wind bewegt große Anlagen, die Strom erzeugen [[uiuerz]]\n– Wasserkraftwerke stehen zum Beispiel an Talsperren [[uiukw]]\nWas hinter den Versuchen steht\n– Energie lässt sich als Fähigkeit beschreiben, etwas zu verändern, etwa ein Stück Knete zu verformen [[hadenfeldt18 109–110]]\n– Bei jeder Erscheinung hilft die Frage, wo sich gerade etwas verändert [[hadenfeldt18 113]]\nWas Kinder mitbringen\n– Manche Kinder verbinden Energie nur mit Lebewesen, etwa mit „ich bin voller Energie“ [[hadenfeldt18 111]]\n– Am Anfang der Grundschulzeit meint Energie für viele ein Aktivsein oder einen Vorrat in Batterien [[hadenfeldt18 111]]",
+  "lernvoraussetzungen": "Die Kinder kennen Sonne, Wind und Wasser aus dem Alltag und wissen, wie man pustet und gießt. Lesen ist nicht nötig, die Zeichen auf dem Blatt werden gezeigt. Stationen mit Gong sind eingeübt oder werden vorher kurz erklärt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "in einer kleinen Gruppe abwechseln",
+     "kb": "selbst",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "auf dem Blatt in der richtigen Reihe ein Zeichen ausmalen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "die Wörter drehen, schieben und warm verstehen",
+     "kb": "sach",
+     "tz": [
+      3,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Der Wind kommt nur aus dem Fenster oder aus den Bäumen, Pusten ist kein Wind."
+    },
+    {
+     "t": "Die Sonne kann nur hell und warm machen, aber nichts bewegen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Kindern mit wenig Deutsch die drei Wirkungen mit Handzeichen anbieten",
+     "art": "sprache"
+    },
+    {
+     "t": "Basis mit einem Kreis je Station, Erweitert mit allen Kreisen und Schneller-Karte",
+     "art": "diff"
+    },
+    {
+     "t": "Zurückhaltende Kinder im Kreis nur zeigen lassen",
+     "art": "diff"
+    },
+    {
+     "t": "Jede Station zweimal aufbauen und die Gruppen vorher festlegen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann an drei Forscherstationen sorgsam die Wirkungen von Wind, Wasser und Sonne ausprobieren.",
+   "Der Schüler kann auf dem Bildblatt nach jeder Station mit Kreisen die beobachtete Wirkung markieren.",
+   "Der Schüler kann am Ende der Forscherrunde in einem ganzen Satz beschreiben, was Sonne, Wind oder Wasser tun können.",
+   "Der Schüler kann bei den Draußen-Sätzen durch Gehen in die passende Ecke einer Alltagsbeobachtung Sonne, Wind oder Wasser zuordnen."
+  ],
+  "vorher": [
+   {
+    "t": "Wasserräder basteln und über der Wanne prüfen: Jedes muss sich drehen, wenn man aus etwa 10 cm Höhe langsam aus der kleinen Kanne gießt. Der Korken muss beim Gießen in der schräg gestellten Wanne wegrutschen.",
+    "tage": 3
+   },
+   {
+    "t": "Solarpropeller und Lampe prüfen: Der Propeller muss unter der Lampe laufen und mit Pappe davor stehen bleiben. Viele LED-Lampen sind dafür zu schwach.",
+    "tage": 3
+   },
+   {
+    "t": "Schwarzes und weißes Papier 10 Minuten in Sonne oder Lampenlicht legen und fühlen: Der Unterschied muss mit dem Handrücken spürbar sein, sonst dunklen und hellen Stoff probieren.",
+    "tage": 3
+   },
+   {
+    "t": "Windrädchen besorgen oder falten, Schilder drucken",
+    "tage": 1
+   },
+   {
+    "t": "Stationen aufbauen, eine Kante jeder Wasserwanne mit einem Holzklotz anheben, Lampen 10 Minuten vorher einschalten",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Eckenschilder",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Sonne",
+      "r": "",
+      "bild": "zeichen:sonne"
+     },
+     {
+      "v": "Wind",
+      "r": "",
+      "bild": "zeichen:wind"
+     },
+     {
+      "v": "Wasser",
+      "r": "",
+      "bild": "zeichen:wasser"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Stationsschilder",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "Sonne",
+      "r": "",
+      "bild": "zeichen:sonne"
+     },
+     {
+      "v": "Wind",
+      "r": "",
+      "bild": "zeichen:wind"
+     },
+     {
+      "v": "Wasser",
+      "r": "",
+      "bild": "zeichen:wasser"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Schneller-Karte",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "erw",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Schneller? Probiere! Je …, desto …",
+      "r": "",
+      "bild": "zeichen:fragen"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Draußen-Sätze zum Vorlesen",
+    "art": "text",
+    "text": "1. Die Wäsche flattert auf der Leine und wird trocken. (Wind, auch Sonne)\n2. Ein Drachen steigt hoch in die Luft. (Wind)\n3. Ein Stein auf dem Schulhof ist ganz warm. (Sonne)\n4. Ein Blatt treibt den Bach hinunter. (Wasser)\n5. Ein großes Mühlrad dreht sich im Bach. (Wasser)\n6. Ein Segelboot fährt über den See. (Wind)\n7. Die Schokolade in der Tasche auf der Fensterbank wird weich. (Sonne)\n8. Ein großes Windrad auf dem Feld dreht sich. (Wind)"
+   },
+   {
+    "id": "k5",
+    "name": "Tafelbild und Lösung",
+    "art": "text",
+    "text": "Wer kann was?\nSonne: dreht (Propeller), wärmt\nWind: dreht, schiebt\nWasser: dreht, schiebt\n\nDie Sonne dreht hier den Propeller, weil die Solarzelle aus ihrem Licht Strom macht.\n\nSatz zum Nachsprechen: Die Sonne kann wärmen. Der Wind kann drehen. Das Wasser kann schieben."
+   }
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Forscherblatt: Wer kann was?",
+   "s": {
+    "titel": "Wer kann was?",
+    "groesse": 15
+   },
+   "bs": [
+    {
+     "anw": "",
+     "src": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1000 1250' width='1000' height='1250' fill='none' stroke='%23222' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cg%3E%3Cpath d='M10 10H990'/%3E%3Cpath d='M10 180H990'/%3E%3Cpath d='M10 370H990'/%3E%3Cpath d='M10 560H990'/%3E%3Cpath d='M10 750H990'/%3E%3Cpath d='M10 10V750'/%3E%3Cpath d='M250 10V750'/%3E%3Cpath d='M500 10V750'/%3E%3Cpath d='M750 10V750'/%3E%3Cpath d='M990 10V750'/%3E%3Cpath d='M420 95a45 45 0 1 1-20-37'/%3E%3Cpath d='M383 43l22 14-20 18'/%3E%3Crect x='630' y='67' width='50' height='56'/%3E%3Cpath d='M560 95H620M600 77L620 95L600 113'/%3E%3Cpath d='M861 95V35a14 14 0 0 1 28 0V95a28 28 0 1 1-28 0Z'/%3E%3Ccircle cx='875' cy='118' r='15' fill='%23c0392b'/%3E%3Cpath d='M875 110V55' stroke='%23c0392b' stroke-width='9'/%3E%3Ccircle cx='130' cy='275' r='38' fill='%23f4d03f'/%3E%3Cpath d='M130 227L130 207'/%3E%3Cpath d='M130 323L130 343'/%3E%3Cpath d='M178 275L198 275'/%3E%3Cpath d='M82 275L62 275'/%3E%3Cpath d='M164 309L178 323'/%3E%3Cpath d='M96 309L82 323'/%3E%3Cpath d='M164 241L178 227'/%3E%3Cpath d='M96 241L82 227'/%3E%3Cpath d='M50 440H150c35 0 35-45 0-35M50 470H175c35 0 35 45 0 35M50 500H125'/%3E%3Cpath d='M130 595C105 635 85 660 85 680a45 40 0 0 0 90 0C175 660 155 635 130 595Z' fill='%23aed6f1'/%3E%3Ccircle cx='375' cy='275' r='42' stroke='%23999'/%3E%3Ccircle cx='625' cy='275' r='42' stroke='%23999'/%3E%3Ccircle cx='875' cy='275' r='42' stroke='%23999'/%3E%3Ccircle cx='375' cy='465' r='42' stroke='%23999'/%3E%3Ccircle cx='625' cy='465' r='42' stroke='%23999'/%3E%3Ccircle cx='875' cy='465' r='42' stroke='%23999'/%3E%3Ccircle cx='375' cy='655' r='42' stroke='%23999'/%3E%3Ccircle cx='625' cy='655' r='42' stroke='%23999'/%3E%3Ccircle cx='875' cy='655' r='42' stroke='%23999'/%3E%3Crect x='10' y='800' width='980' height='440' rx='30' stroke-dasharray='14 12'/%3E%3Ccircle cx='80' cy='870' r='30'/%3E%3Cpath d='M62 868q18-24 36 0q-18 24-36 0'/%3E%3Ccircle cx='80' cy='868' r='6' fill='%23222'/%3E%3C/g%3E%3C/svg%3E",
+     "ratio": 1.25,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
+    }
+   ]
+  }
+ ]
+}

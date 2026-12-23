@@ -1,0 +1,631 @@
+{
+ "thema": "sachunterricht/kleintiere-im-wasser",
+ "titel": "Warum geht der Wasserläufer nicht unter?",
+ "kurz": "Die Kinder legen eine Büroklammer auf das Wasser, bauen ein Drahttier, das oben stehen bleibt, und sehen, was ein Tropfen Spülmittel anrichtet.",
+ "klasse": "2",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Mit Versuchen Vermutungen dazu überprüfen, was auf dem Wasser getragen wird und was untergeht",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-8",
+    "t": "mit Hilfe von Versuchen Vermutungen zum Schwimmen, Schweben und Sinken unterschiedlicher Stoffe überprüfen,"
+   }
+  },
+  "kinderziel": "Heute erforschen wir, warum der Wasserläufer auf dem Wasser laufen kann.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Foto des Wasserläufers",
+     "mass": "mit einem Satz",
+     "inhalt": "eine Vermutung",
+     "op": "äußern",
+     "nach": "warum er nicht untergeht"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Ankreuzen einer von drei Antworten",
+     "erw": "mit einem eigenen Grund zur angekreuzten Antwort"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Schale, Gabel und Büroklammer",
+     "mass": "vorsichtig",
+     "inhalt": "die Delle im Wasser unter der Büroklammer",
+     "op": "zeichnen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "von der Seite mit Wasserlinie und Klammer",
+     "erw": "mit einem Satz dazu, wie sich Hineinwerfen und Auflegen unterscheiden"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "aus Blumendraht",
+     "mass": "sorgfältig",
+     "inhalt": "ein Tier mit sechs flachen Füßen, das auf dem Wasser stehen bleibt,",
+     "op": "bauen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit einem vorgebogenen Tier zum Nachbauen",
+     "erw": "mit langen und kurzen Füßen im Vergleich und mit Reiskörnern als Last"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit den Tierkarten",
+     "mass": "richtig",
+     "inhalt": "die Tiere nach Laufen, Schwimmen und Hängen an der Wasseroberfläche",
+     "op": "ordnen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit vier Karten und den Bildzeichen der Felder",
+     "erw": "mit allen sechs Karten und einem Satz je Feld"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "nach dem Versuch mit Spülmittel",
+     "mass": "in zwei Sätzen",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum Seifenwasser für Tiere auf dem Wasser gefährlich ist"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Mit Spülmittel …“",
+     "erw": "mit einer Regel für Menschen am Teich"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Ein Tier, das auf dem Wasser steht",
+    "min": 10,
+    "soz": [
+     "kl",
+     "ea"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zeigt das große Foto vom Wasserläufer und wartet.\nLegt einen kleinen Stein auf eine Schale Wasser: Er sinkt. Fragt: „Der Wasserläufer ist auch schwerer als Luft. Warum geht er nicht unter?“ Erst denken, dann dem Nachbarkind sagen.\nTeilt das Blatt aus, liest Aufgabe 1 vor und erklärt: „Eine Vermutung darf falsch sein. Wir prüfen sie.“",
+    "kinder": "Beschreiben das Foto: „lange Beine“, „er steht auf dem Wasser“, „da sind Kreise“.\nVermuten und kreuzen an.\nZwei oder drei Kinder sagen ihren Grund.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Foto Wasserläufer"
+     },
+     {
+      "typ": "frei",
+      "name": "Schale mit Wasser, kleiner Stein"
+     }
+    ],
+    "kommentar": "Der sinkende Stein macht den Widerspruch sichtbar. Jedes Kind legt sich vor dem Versuch auf eine Vermutung fest.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Ankreuzen und auf das Foto zeigen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Ankreuzen und dazu einen Grund sagen."
+     }
+    ]
+   },
+   {
+    "phase": "Die Büroklammer: fallen oder liegen?",
+    "min": 18,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch",
+     "Beobachten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Verteilt je Gruppe eine Schale, 6 Büroklammern, 1 Gabel und ein Tuch. Lässt alle die Hände an einem trockenen Tuch abwischen.\nMacht vor: Klammer hineinfallen lassen. Dann: Klammer quer auf die Gabel legen, Gabel langsam ins Wasser senken und waagerecht wegziehen.\nSagt: „Bückt euch und schaut von der Seite und gegen das Licht.“\nFragt an den Tischen: „Was macht das Wasser unter der Klammer?“\nLässt Aufgabe 2 zeichnen.",
+    "kinder": "Werfen zuerst eine Klammer hinein: Sie sinkt.\nLegen abwechselnd mit der Gabel eine Klammer auf, bis sie liegen bleibt. Fallen lassen und Üben ist erlaubt.\nBeschreiben: „Das Wasser biegt sich“, „Da ist eine Kuhle“.\nZeichnen die Delle in die Schale auf dem Blatt.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe: Schale, 6 Büroklammern, Gabel, Tuch"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Reihenfolge am Tisch"
+     }
+    ],
+    "kommentar": "Dieselbe Klammer sinkt oder liegt, nur die Art des Auflegens ändert sich. So kann es nicht am Gewicht allein liegen. Die Delle ist die sichtbare Spur der Wasserhaut.",
+    "auftrag": [
+     "18 Minuten",
+     "Legt eine Büroklammer so auf das Wasser, dass sie nicht untergeht.",
+     "In der Vierergruppe, die Gabel wandert reihum",
+     "Die Vormachgriffe, das Tuch",
+     "Fertig, wenn jedes Kind einmal aufgelegt und die Delle gezeichnet hat.",
+     "Zeigt eurer Nachbargruppe die Delle.",
+     "Versuch Büroklammer"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legen die Klammer auf, die Gabel hält zuerst ein anderes Kind mit, dann zeichnen sie die Delle."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Versuchen es mit einer zweiten Klammer daneben und beschreiben, wie sich die Dellen treffen."
+     }
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Wasserläufer",
+    "min": 4,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [],
+    "lehrer": "Ruft: „Auf dem Teich!“ Zeigt: Arme und Beine weit zur Seite, ganz leise gleiten. „Ein Stein!“ Alle ducken sich.\nWechselt dreimal.",
+    "kinder": "Gleiten breit und leise wie auf Glatteis, ducken sich bei „Stein“.",
+    "medien": [],
+    "kommentar": "Die Kinder spüren mit dem Körper, dass Beine weit auseinander stehen, und bewegen sich vor dem Bauen."
+   },
+   {
+    "phase": "Tüfteln: Mein Drahtläufer",
+    "min": 24,
+    "soz": [
+     "ea",
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Lernwerkstatt",
+     "Versuch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Zeigt ein fertiges Tier: drei Drähte in der Mitte verdreht, sechs Beine, jeder Fuß flach umgebogen.\nGibt jedem Kind 3 Drahtstücke zu je 10 cm, die schon zugeschnitten sind.\nSagt: „Ein Tier steht noch nicht? Schaut: Sind alle Füße flach und gleich hoch?“\nLässt an der Gruppenschale testen, immer mit Gabel aufsetzen.\nFragt: „Was hast du verbessert?“",
+    "kinder": "Verdrehen die Drähte, spreizen die Beine und biegen die Füße flach.\nSetzen das Tier mit der Gabel auf, sehen es stehen oder einknicken.\nVerbessern die Füße und testen erneut.\nWer fertig ist, hilft oder testet die Last.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Kind 3 Stück Blumendraht zu 10 cm, je Gruppe Schale, Gabel, Tuch"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Bauanleitung"
+     },
+     {
+      "typ": "frei",
+      "name": "Reiskörner, kleine Papierstücke"
+     }
+    ],
+    "kommentar": "Die Kinder wenden an, was die Klammer gezeigt hat: flach und breit aufsetzen. Verbessern ist Teil des Forschens, kein Misserfolg.",
+    "auftrag": [
+     "24 Minuten",
+     "Baue ein Tier mit sechs Beinen, das auf dem Wasser steht.",
+     "Jedes Kind baut eins, die Gruppe teilt sich die Schale",
+     "Fertiges Tier zum Anschauen, Bauanleitung",
+     "Fertig, wenn dein Tier so lange steht, wie man bis 10 zählt.",
+     "Ein Nachbarkind zählt laut mit.",
+     "Drahtwasserläufer"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Biegen ein vorgebogenes Tier nach: nur die Füße flach drücken, aufsetzen und beschreiben."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Bauen ein zweites Tier mit sehr kurzen Füßen, legen auf beide Reiskörner auf ein Papierstückchen und vergleichen."
+     }
+    ]
+   },
+   {
+    "phase": "Ein Tropfen Spülmittel",
+    "min": 10,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     5
+    ],
+    "lehrer": "Geht von Gruppe zu Gruppe, wenn alle Tiere und Klammern auf dem Wasser liegen. Gibt einen Tropfen Spülmittel an den Rand der Schale.\nSagt vorher: „Vermutet: Was passiert gleich?“\nFragt: „Was hat sich verändert? Was heißt das für Seife im Teich?“\nSammelt die Schalen ein. Sie dürfen nicht weiterbenutzt werden.",
+    "kinder": "Vermuten: „Sie fahren weg“, „Sie gehen unter“.\nBeobachten: Tiere und Klammern rutschen zur Seite und sinken.\nAntworten: „Das Spülmittel macht die Haut schwach.“\nSchreiben Aufgabe 4 auf dem Blatt.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Spülmittel, Tropfflasche"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Ein einziger Tropfen zerstört, was die Gruppe gebaut hat. Das macht die Verantwortung für Gewässer greifbar, ohne mahnen zu müssen.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Sagen, was sie gesehen haben, und schreiben Aufgabe 4 mit einem Stern."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreiben Aufgabe 4 und die Regel für den Teich in Aufgabe 5."
+     }
+    ]
+   },
+   {
+    "phase": "Wer lebt an der Wasserhaut?",
+    "min": 16,
+    "soz": [
+     "ga",
+     "ea"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Gibt je Gruppe die sechs Tierkarten und drei Feldkarten.\nLiest zu jedem Tier einen Satz vom Vorlesezettel vor.\nFragt: „Wohin gehört die Mückenlarve? Ist sie oben drauf oder unten dran?“\nLässt Aufgabe 3 ausfüllen und bespricht sie an der Tafel.",
+    "kinder": "Hören zu und legen die Karten in die drei Felder.\nBegründen: „Die Mückenlarve hängt unten.“\nFüllen die Lücken im Blatt aus.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tierkarten und Felder"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Sätze zu den Tieren"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Die Kinder erweitern den Befund auf andere Lebewesen. Die drei Felder zeigen, dass die Wasserhaut von oben und von unten genutzt wird.",
+    "auftrag": [
+     "16 Minuten",
+     "Ordnet die Tiere und füllt die Lücken aus.",
+     "In der Vierergruppe, dann allein",
+     "Feldkarten mit Bildzeichen, Wörter im Wortkasten",
+     "Fertig, wenn alle Karten liegen und die Lücken gefüllt sind.",
+     "Vergleicht mit dem Tafelbild.",
+     "Karten und Aufgabe 3"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Vier Karten: Wasserläufer, Wasserlinse, Mückenlarve, Rückenschwimmer."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Alle sechs Karten und zu jedem Feld ein Satz."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Stimmt die Vermutung?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Zielscheibe"
+    ],
+    "tz": [
+     1,
+     5
+    ],
+    "lehrer": "Zeigt wieder das Foto: „Warum geht er nicht unter? Sprich den Satz mit ‚weil‘.“\nVergleicht mit den Kreuzen vom Anfang.\nFragt: „Was tust du, wenn du am Teich Seife dabei hast?“\nLässt auf der Zielscheibe einen Punkt setzen: „Ich kann erklären, warum der Wasserläufer oben bleibt.“",
+    "kinder": "Antworten: „Weil das Wasser oben eine Art Haut hat und er seine Beine breit aufsetzt.“\nSagen, ob ihr Kreuz passte.\nNennen: „Keine Seife in den Teich.“\nSetzen ihren Punkt.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Foto Wasserläufer"
+     },
+     {
+      "typ": "frei",
+      "name": "Zielscheibe an der Tafel"
+     }
+    ],
+    "kommentar": "Der Rückgriff auf die Vermutung zeigt den Lernweg. Härchen an den Beinen ergänzt die Lehrkraft als zweiten Grund."
+   }
+  ],
+  "sachanalyse": "Die Haut auf dem Wasser\n– Wassermoleküle ziehen sich an und bilden oben eine dünne, dehnbare Schicht, die Oberflächenspannung [[tpw 7]]\n– Sie kann Wasserläufer und Wasserlinsen tragen und Larven von Stechmücken festhalten [[tpw 7]]\n– Die Gemeinschaft an der Oberfläche heißt Neuston: Wasserläufer und Jagdspinne laufen darauf, Taumelkäfer und Wasserlinsen schwimmen [[tpw 15]] [[tpw 210–211]] [[tpw 240–241]]\n– Larven der Stechmücken hängen an der Oberfläche, Rückenschwimmer hängen darunter [[tpw 15]] [[tpw 210–211]] [[tpw 240–241]]\nWie sich die Tiere halten\n– Der Wasserläufer hat Härchen an Beinen und Körper, die Wasser abstoßen, und bewegt sich ruckartig [[tpw 224–225]] [[tpw 240–241]]\n– Bei der Jagdspinne sind die Fußglieder dicht behaart, darum sinkt sie nicht ein [[tpw 224–225]] [[tpw 240–241]]\nBeobachten und schützen\n– Wer Tiere beobachtet, setzt sie kurz in eine flache Schale und lässt sie am Fangort wieder frei [[tpw 47–49]]",
+  "material": "Je Gruppe (6 Gruppen): flache Schale (mindestens 20 cm, nur mit klarem Wasser gespült), 6 Büroklammern, 1 Gabel, 1 Tuch\nJe Kind: 3 Stück Blumendraht (etwa 0,35 mm dick, 10 cm lang)\nDazu: 6 vorgebogene Drahttiere, 1 Becher Reis, kleine Papierstücke (1 mal 1 cm), Spülmittel in einer Tropfflasche, Eimer und Wasserkrug, 1 kleiner Stein, Zielscheibe",
+  "notizen": "Didaktischer Schwerpunkt\n– Kern: Wasser hat oben eine Art Haut, breit und flach aufgesetzt trägt sie Leichtes. Kein Teilchenmodell, „Oberflächenspannung“ nennt nur die Lehrkraft, wenn ein Kind fragt.\n– „Leicht“ allein reicht nicht: Dieselbe Klammer sinkt, wenn sie hineinfällt.\nDifferenzierung\n– Basis: ankreuzen, Delle zeichnen, vorgebogenes Tier, vier Karten.\n– Erweitert: Grund zur Vermutung, zwei Klammern, Lastversuch mit zwei Fußlängen, Regel für den Teich.\n– Alle legen die Klammer auf und setzen ein Tier aufs Wasser.\nSicherheit\n– Drahtenden zur Schlaufe biegen, nicht in die Augen halten. Verschüttetes Wasser sofort wischen.\n– Reiskörner nicht in den Mund nehmen.\nWenn die Zeit knapp wird\n– Spülmittel nur an einer Schale vorführen, Kartenordnen an der Tafel gemeinsam.\nPlan B\n– Steht kein Drahttier, liegt die Büroklammer als Ersatz auf dem Wasser und wird beschrieben.",
+  "lernvoraussetzungen": "Die Kinder können kurze Sätze lesen und schreiben, mit einer Gabel etwas behutsam absetzen und in Vierergruppen arbeiten. Dass Wasser eine Art Haut hat, haben die meisten noch nicht bewusst gesehen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "eine Vermutung ankreuzen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "in der Gruppe abwechselnd arbeiten",
+     "kb": "selbst",
+     "tz": [
+      2,
+      4
+     ]
+    },
+    {
+     "t": "Draht biegen und drehen",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Der Wasserläufer geht nicht unter, weil er ganz leicht ist."
+    },
+    {
+     "t": "Der Wasserläufer ist eine Spinne."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Vorgebogene Tiere und vier Karten für Kinder mit wenig Feingefühl",
+     "art": "diff"
+    },
+    {
+     "t": "Lastversuch und Regelsatz für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter Delle, Wasserhaut, sinken, tragen an der Tafel",
+     "art": "sprache"
+    },
+    {
+     "t": "Schalen nur ohne Spülmittel spülen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Alles einmal ausprobieren: Die Klammer muss mit der Gabel liegen bleiben, das Drahttier mit flachen Füßen stehen, ein Tropfen Spülmittel muss beides bewegen oder sinken lassen. Sonst dünneren Draht nehmen",
+    "tage": 7
+   },
+   {
+    "t": "Draht in Stücke zu 10 cm schneiden, 6 Tiere vorbiegen",
+    "tage": 2
+   },
+   {
+    "t": "Schalen ohne Spülmittel mit klarem Wasser gründlich ausspülen, Karten drucken, Blatt kopieren",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Foto Wasserläufer",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Der Wasserläufer",
+      "r": "",
+      "bild": "bilder/sachunterricht/gewaesser-tpw/kleintiere-im-wasser/wasserlaeufer.webp"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Tierkarten und Felder",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Wasserläufer",
+      "r": "",
+      "bild": "bilder/sachunterricht/gewaesser-tpw/kleintiere-im-wasser/wasserlaeufer.webp"
+     },
+     {
+      "v": "Jagdspinne",
+      "r": "",
+      "bild": "bilder/sachunterricht/tpw/wirbellose/gerandete-jagdspinne.webp"
+     },
+     {
+      "v": "Taumelkäfer",
+      "r": "",
+      "bild": "bilder/sachunterricht/tpw/wirbellose/gewoehnlicher-taumelkaefer.webp"
+     },
+     {
+      "v": "Wasserlinse",
+      "r": "",
+      "bild": "bilder/sachunterricht/tpw/pflanzen/kleine-wasserlinse.webp"
+     },
+     {
+      "v": "Mückenlarve",
+      "r": "",
+      "bild": "bilder/schulgarten/teich/muecklarve.webp"
+     },
+     {
+      "v": "Rückenschwimmer",
+      "r": "",
+      "bild": "bilder/sachunterricht/gewaesser/rueckenschwimmer.webp"
+     },
+     {
+      "v": "läuft oben",
+      "r": "",
+      "bild": "zeichen:bewegen"
+     },
+     {
+      "v": "schwimmt oben",
+      "r": "",
+      "bild": "zeichen:wasser"
+     },
+     {
+      "v": "hängt unten",
+      "r": "",
+      "bild": "zeichen:warten"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Reihenfolge am Tisch",
+    "art": "text",
+    "text": "1. Hände trocken machen.\n2. Eine Klammer ins Wasser fallen lassen.\n3. Neue Klammer quer auf die Gabel legen.\n4. Gabel langsam senken, dann flach wegziehen.\n5. Von der Seite schauen.\n6. Nächstes Kind."
+   },
+   {
+    "id": "k4",
+    "name": "Sätze zu den Tieren",
+    "art": "text",
+    "text": "Wasserläufer: „Ich laufe mit langen Beinen auf dem Wasser und bin eine Wanze, keine Spinne.“\nJagdspinne: „Meine Füße sind dicht behaart, ich laufe oben.“\nTaumelkäfer: „Ich schwimme auf der Oberfläche.“\nWasserlinse: „Ich bin eine kleine Pflanze und schwimme oben.“\nMückenlarve: „Ich hänge unten an der Wasserhaut.“\nRückenschwimmer: „Ich halte mich direkt unter der Oberfläche auf, auf dem Rücken.“"
+   },
+   {
+    "id": "k5",
+    "name": "Bauanleitung",
+    "art": "text",
+    "text": "1. Drei Drähte in der Mitte einmal fest umeinander drehen.\n2. Sechs Beine weit auseinander biegen.\n3. Jeden Fuß ein Stück flach zur Seite biegen, etwa so lang wie dein Daumennagel.\n4. Alle Füße müssen gleich hoch sein: Stelle das Tier auf den Tisch.\n5. Mit der Gabel vorsichtig aufs Wasser setzen."
+   }
+  ],
+  "ziele": [
+   "Der Schüler kann am Foto des Wasserläufers mit einem Satz eine Vermutung äußern, warum er nicht untergeht.",
+   "Der Schüler kann mit Schale, Gabel und Büroklammer vorsichtig die Delle im Wasser unter der Büroklammer zeichnen.",
+   "Der Schüler kann aus Blumendraht sorgfältig ein Tier mit sechs flachen Füßen, das auf dem Wasser stehen bleibt, bauen.",
+   "Der Schüler kann mit den Tierkarten richtig die Tiere nach Laufen, Schwimmen und Hängen an der Wasseroberfläche ordnen.",
+   "Der Schüler kann nach dem Versuch mit Spülmittel in zwei Sätzen erklären, warum Seifenwasser für Tiere auf dem Wasser gefährlich ist."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Forscherblatt Wasserläufer",
+   "s": {
+    "titel": "Wer läuft auf dem Wasser?",
+    "groesse": 15,
+    "lin": "2"
+   },
+   "bs": [
+    {
+     "typ": "auswahl",
+     "anw": "Warum geht der Wasserläufer nicht unter? Kreuze deine Vermutung an.",
+     "text": "Meine Vermutung:\n- Er ist leichter als Luft.\n+ Oben hat das Wasser eine Art Haut.\n- Er paddelt immer ganz schnell.",
+     "nebeneinander": false
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Male die Büroklammer und das Wasser darunter, so wie du es von der Seite siehst.",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0
+    },
+    {
+     "typ": "bild",
+     "src": "data:image/svg+xml;utf8,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 140\" fill=\"none\" stroke=\"%23222\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"%3E%3Cpath d=\"M20 30v75q0 25 30 25h200q30 0 30-25V30\"/%3E%3Cpath d=\"M22 70h256\" stroke-dasharray=\"6 8\" stroke=\"%23888\" stroke-width=\"2\"/%3E%3C/svg%3E",
+     "ratio": 0.467,
+     "breite": 46
+    },
+    {
+     "typ": "lueckentext",
+     "anw": "Setze die Wörter ein.",
+     "text": "Der Wasserläufer [läuft] auf dem Wasser. Die Wasserlinse [schwimmt] oben. Die Mückenlarve [hängt] unten am Wasser.",
+     "speicher": true
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Was hat das Spülmittel gemacht?",
+     "loesung": "Sie schwächt die Haut.",
+     "niveau": 1,
+     "z": 1
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Warum ist Seife im Teich gefährlich? Schreibe eine Regel dazu.",
+     "loesung": "Keine Seife in den Teich.",
+     "niveau": 3,
+     "z": 1
+    }
+   ]
+  }
+ ]
+}

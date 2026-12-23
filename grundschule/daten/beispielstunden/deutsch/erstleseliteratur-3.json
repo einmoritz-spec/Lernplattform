@@ -1,0 +1,722 @@
+{
+ "thema": "deutsch/erstleseliteratur",
+ "titel": "„1. Lesestufe“: Stimmt das? Bücher auf dem Prüftisch",
+ "kurz": "Die Kinder prüfen Erstlesebücher an Wörtern, Sätzen, Zeilen und Bildern und füllen begründet drei Lesekisten für die erste Klasse.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Erstlesebücher nach geprüften Merkmalen auswählen und die Auswahl begründen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+   "quelle": {
+    "id": "th26-d-medienangebot",
+    "t": "altersgemäße Literatur und andere Medienangebote auswählen"
+   }
+  },
+  "grobziel2": "Aussagen über einen Text an Textstellen belegen",
+  "grobMeta2": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Lesen",
+   "quelle": {
+    "id": "th10-d-6",
+    "t": "Aussagen mit Textstellen belegen"
+   }
+  },
+  "kinderziel": "Heute prüfe ich, ob ein Buch wirklich leicht ist, und kann es an einer Stelle zeigen.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Vergleich zweier Mustertexte",
+     "mass": "an mindestens zwei Merkmalen",
+     "inhalt": "den Unterschied in der Lesbarkeit",
+     "op": "benennen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "kb": "Lesen",
+    "diff": {
+     "an": true,
+     "basis": "an den Merkmalen Wortlänge und Satzlänge",
+     "erw": "zusätzlich am Zeilenende und an der Wiederholung"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an einer markierten Doppelseite",
+     "mass": "sorgfältig zählend",
+     "inhalt": "die Stolperstellen eines Erstlesebuchs",
+     "op": "ermitteln"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "kb": "Lesen",
+    "diff": {
+     "an": true,
+     "basis": "mit den drei Zählfragen zu Wort, Satz und Zeile",
+     "erw": "mit den Fragen zu Wiederholung, Bildern und Aufgabenseiten"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "bei abweichenden Ergebnissen",
+     "mass": "an der Textstelle",
+     "inhalt": "die eigene Bewertung",
+     "op": "belegen"
+    },
+    "th": [
+     "sozial",
+     "methode"
+    ],
+    "ab": "III",
+    "kb": "Lesen",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen und Vorlesen der Stelle",
+     "erw": "mit einer Begründung, warum die Stelle Anfängern hilft oder sie bremst"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "für Kinder der ersten Klasse",
+     "mass": "mit einem geprüften Merkmal als Grund",
+     "inhalt": "eine Bücherkiste",
+     "op": "empfehlen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+    "diff": {
+     "an": true,
+     "basis": "mit den Satzanfängen auf dem Empfehlungsstreifen",
+     "erw": "mit zwei Gründen, davon einer zu Bildern oder Aufgaben"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Gleicher Aufdruck, gleich leicht?",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Blitzlicht"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt zwei Bücher mit dem Aufdruck „1. Lesestufe“ oder „Erstleser“ nebeneinander und wartet.\nFragt: „Beide sind für den Anfang. Welches ist leichter? Zeigt mit dem Arm darauf.“ Zählt die Stimmen und schreibt sie an.\nZeigt von jedem Buch eine Seite groß: „Was seht ihr, was das Lesen leicht oder schwer macht?“ Sammelt Vermutungen an der Tafel.\nSagt: „Heute seid ihr die Prüfstelle. Am Ende stellt ihr drei Kisten für die erste Klasse zusammen.“",
+    "kinder": "Betrachten Titel, Bild und Dicke.\nZeigen auf ein Buch und begründen: „Das ist dünner“ oder „Da sind große Bilder“.\nNennen Vermutungen: „kurze Wörter“, „wenig Text“, „große Schrift“.\nHören den Auftrag.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "2 Erstlesebücher mit „1. Lesestufe“ oder ähnlichem Aufdruck, möglichst aus zwei Verlagen"
+     },
+     {
+      "typ": "frei",
+      "name": "Dokumentenkamera"
+     }
+    ],
+    "kommentar": "Der Aufdruck verspricht Gleichheit. Die Abstimmung legt Vermutungen offen, die später am Text geprüft werden.",
+    "kommentarAp": "Alle dürfen ohne Risiko tippen. Der Prüfauftrag für Jüngere gibt der Arbeit einen echten Zweck."
+   },
+   {
+    "phase": "Prüffragen an zwei Mustertexten",
+    "min": 15,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Gibt jedem Paar die Mustertexte und zeigt sie groß: „Beide erzählen von Bo und seinem Ball. Lest leise. Wo stolpert ihr?“\nMacht an B vor: unterstreicht das längste Wort und klatscht seine Silben („Lieb-lings-quiet-sche-ball“, fünf). Lässt den längsten Satz zählen.\nLässt Paare die Zeilenenden prüfen: „Gehört zusammen, was in der Zeile steht?“\nPrüft gemeinsam A, trägt in die Tafeltabelle ein und erklärt die Kistenregel.",
+    "kinder": "Lesen beide Texte leise und zeigen auf Stolperstellen.\nKlatschen die Silben mit und zählen die Wörter: In B hat der einzige Satz 35 Wörter.\nFinden zu zweit Zeilen in B, die mitten im Sinn abbrechen, zum Beispiel nach „in dem“ oder „er auf“.\nStellen fest: A hat keine Stolperstelle, B hat vier.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b3"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tafeltabelle und Kistenregel"
+     }
+    ],
+    "kommentar": "Zwei selbst geschriebene Texte mit gleichem Inhalt machen jedes Merkmal eindeutig sichtbar. An echten Büchern wäre das beim ersten Mal unklar.",
+    "kommentarAp": "Das gemeinsame Klatschen bringt Bewegung ins Zählen. Die Paarfrage bringt auch stille Kinder ins Sprechen."
+   },
+   {
+    "phase": "Prüfstelle: Erste Prüfung",
+    "min": 22,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Textarbeit",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Bildet 6 Vierergruppen und gibt jeder ein Buch mit Klebezettel auf einer Doppelseite sowie Bogen A und Bogen B.\nSagt: „Paar A prüft Wörter, Sätze und Zeilen. Paar B prüft Wiederholung, Bilder und Aufgaben. Dann legt ihr alles zusammen und zählt die Stolperstellen.“\nGeht herum und fragt: „Zeigt mir die Zeile. Warum passt sie?“\nSagt nach 16 Minuten: „Jetzt das Urteil. Die Kiste bleibt noch geheim: Bogen B umdrehen.“",
+    "kinder": "Sehen das Buch kurz an und lesen die markierte Doppelseite reihum laut, leise am Tisch.\nArbeiten zu zweit an ihrem Bogen, zählen und schreiben Beispiele auf.\nZeigen sich die Stellen, zählen die „ja“ zusammen und nennen die Kiste.\nDrehen Bogen B um.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "6 Erstlesebücher mit markierter Doppelseite"
+     }
+    ],
+    "kommentar": "Geteilte Prüffragen halten die Aufgabe überschaubar. Das Urteil braucht beide Bögen, darum ist jedes Paar nötig.",
+    "kommentarAp": "Vierergruppen mit klarem Paarauftrag vermeiden, dass nur ein Kind liest und schreibt.",
+    "auftrag": [
+     "22 Minuten",
+     "Prüft die markierte Doppelseite und vergebt eine Kiste.",
+     "Vierergruppe aus Paar A und Paar B",
+     "Mustertexte an der Tafel, Kistenregel auf dem Bogen",
+     "Fertig, wenn beide Bögen ausgefüllt sind und die Kiste feststeht.",
+     "Ihr zeigt euch zu jedem „ja“ die Stelle.",
+     "Prüfbogen A oder B"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Paar A prüft mit Bogen A: längstes Wort, längster Satz, Zeilen mit Strichliste. Nur die markierte Doppelseite."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Paar B prüft mit Bogen B Wiederholung und Bilder und danach die Aufgabenseiten des Buches, falls es welche gibt."
+     }
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Sinnschritte gehen",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Spricht Sätze in Sinnschritten: „Bo sucht / seinen Ball / im großen Korb.“ Die Kinder machen je Schritt einen Schritt am Platz.\nSpricht dann absichtlich falsch: „Bo sucht seinen / Ball im / großen Korb.“",
+    "kinder": "Gehen mit und klatschen, wenn die Pause falsch sitzt.",
+    "medien": [],
+    "kommentar": "Der Körper spürt, was eine sinnvolle Zeile ist. Das hilft bei der zweiten Prüfung.",
+    "kommentarAp": "Kurzes Aufstehen nach langer Lesearbeit, alle machen gleichzeitig mit."
+   },
+   {
+    "phase": "Zweitprüfung: Stimmt das Urteil?",
+    "min": 15,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Partnerkontrolle",
+     "Textarbeit"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Lässt jede Gruppe Buch und Klebezettel an die nächste Gruppe weitergeben, die Bögen bleiben verdeckt liegen. Teilt neue Bögen A und B aus.\nSagt: „Prüft dieselbe Doppelseite. Tauscht die Paare: Wer A hatte, nimmt B.“\nLässt nach 9 Minuten die Bögen nebeneinanderlegen: „Wo seid ihr euch nicht einig? Sucht die Stelle und lest sie vor.“\nSchreibt offene Streitfälle an die Tafel.",
+    "kinder": "Prüfen dasselbe Buch neu.\nVergleichen ihre Bögen mit denen der ersten Gruppe.\nZählen bei Unterschieden gemeinsam nach und belegen: „Hier endet die Zeile nach ‚in dem‘.“\nEinigen sich auf eine Kiste oder notieren, worüber sie streiten.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     }
+    ],
+    "kommentar": "Unabhängiges Zweitprüfen zeigt, dass ein Urteil überprüfbar ist. Beim Zählen lassen sich Unterschiede klären, bei den Bildern darf es zwei Meinungen geben.",
+    "kommentarAp": "Der Rollentausch der Paare gibt allen Kindern beide Blickwinkel. Widerspruch ist erwünscht und wird sachlich an der Stelle geklärt.",
+    "auftrag": [
+     "15 Minuten",
+     "Prüft dasselbe Buch und vergleicht mit der ersten Gruppe.",
+     "Vierergruppe, die Paare tauschen den Bogen",
+     "Die Stelle im Buch, Mustertexte",
+     "Fertig, wenn ihr eine gemeinsame Kiste habt oder euren Streit aufgeschrieben habt.",
+     "Vergleich der beiden Bogensätze",
+     "Zweitprüfung"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Kinder, die bei den Zählfragen Hilfe brauchen, bleiben auch beim Tausch bei Bogen A und bekommen die Silbenklatschprobe als Hilfe."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Leiten das Vergleichen: Sie fragen zu jedem Unterschied nach der Stelle und halten fest, ob gezählt oder gemeint wurde."
+     }
+    ]
+   },
+   {
+    "phase": "Drei Kisten für die erste Klasse",
+    "min": 15,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Schreiben"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Stellt drei Kisten mit den Schildern auf und gibt jeder Gruppe einen Empfehlungsstreifen.\nSagt: „Schreibt an ein Kind in Klasse 1: welche Kiste und warum.“\nLässt jede Gruppe Buch und Streifen vorstellen: eine Stelle vorlesen, Grund nennen, einlegen.\nFragt bei Bedarf: „Gilt euer Grund für das ganze Buch oder nur für die Seite?“",
+    "kinder": "Füllen den Streifen in einfachen Sätzen aus.\nStellen ihr Buch in höchstens einer Minute vor und legen es in eine Kiste.\nHören zu und dürfen nachfragen: „Wo habt ihr das gesehen?“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Kistenschilder"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Empfehlungsstreifen"
+     }
+    ],
+    "kommentar": "Aus Zählergebnissen wird eine Empfehlung an wirkliche Leser. Die Nachfrage erinnert daran, dass nur eine Doppelseite geprüft wurde.",
+    "kommentarAp": "Jede Gruppe zeigt ihr Ergebnis. Die Kisten machen die Arbeit sichtbar und nutzbar.",
+    "auftrag": [
+     "15 Minuten",
+     "Schreibt den Streifen und stellt euer Buch vor.",
+     "Vierergruppe",
+     "Satzanfänge auf dem Streifen",
+     "Fertig, wenn das Buch mit Streifen in einer Kiste liegt.",
+     "Nachfragen der Klasse",
+     "Empfehlungsstreifen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Liest die ausgewählte Stelle vor und legt das Buch in die Kiste."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibt den zweiten Grund auf den Streifen und beantwortet die Nachfragen."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Was verrät der Aufdruck?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Zeigt die Stimmen vom Anfang: „Wer würde heute anders tippen? Warum?“\nFragt: „Zwei Bücher haben denselben Aufdruck. Liegen sie in derselben Kiste?“\nFragt: „Was prüft ihr beim nächsten Buch zuerst?“\nLässt mit dem Daumen zeigen: „Ich kann an einer Stelle zeigen, warum ein Buch leicht oder schwer ist.“",
+    "kinder": "Vergleichen ihre Vermutung mit dem Ergebnis.\nLesen an den Kisten ab, ob gleiche Aufdrucke getrennt liegen, und erklären: „Jeder Verlag macht seine eigenen Stufen.“\nNennen ein Prüfmerkmal.\nSchätzen sich mit dem Daumen ein.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tafeltabelle und Kistenregel"
+     }
+    ],
+    "kommentar": "Die Rückkehr zur Abstimmung zeigt den Lernweg. Der Aufdruck wird als erster Hinweis eingeordnet, nicht als Beweis.",
+    "kommentarAp": "Wer sich geirrt hat, wird für das Umdenken gelobt. Das stärkt die Haltung des Prüfens."
+   }
+  ],
+  "material": "6 Erstlesebücher mit Aufdruck „1. Lesestufe“ oder ähnlich, aus mindestens zwei Verlagen, je eine Textdoppelseite mit Klebezettel markiert\nJe Gruppe 2 Bögen A und 2 Bögen B (je 12 Kopien)\n12 Kopien der Mustertexte (je Paar eine)\n3 Kisten, Stifte, Dokumentenkamera, Klebeband für die Schilder",
+  "notizen": "Didaktischer Schwerpunkt\n– Kern: Ob ein Erstlesebuch leicht ist, zeigt der Text, nicht der Aufdruck.\n– Die Grenzen bei 4 Silben, 9 Wörtern und 2 Zeilen sind eine Klassenregel zum Vergleichen, keine wissenschaftlichen Werte. Das den Kindern so sagen.\n– Geprüft wird nur eine Doppelseite. Die Empfehlung ist ein begründeter erster Eindruck.\nDifferenzierung\n– Basis: Zählfragen mit Strichliste auf Bogen A. Erweitert: Wiederholung, Bilder und Aufgabenseiten auf Bogen B, Leitung des Vergleichs.\n– Schnelle Gruppen lesen sich die Doppelseite vor und prüfen eine zweite Seite: Gilt das Urteil auch dort?\nWenn die Zeit knapp wird\n– Zweitprüfung nur mit Frage 2 und 3. Die Vorstellung der Bücher auf zwei Sätze begrenzen.\nWenn Bücher fehlen\n– 3 Bücher reichen: Je zwei Gruppen prüfen dasselbe Buch gleichzeitig und vergleichen danach.",
+  "sachanalyse": "Was ein Erstlesebuch leisten soll\n– Erstleseliteratur muss didaktischen und literarischen Ansprüchen zugleich genügen [[nefzer15 26]]\n– Empfehlenswert sind Bücher, die das Lesenlernen unterstützen und gern gelesen werden [[nefzer15 26]]\n– Jedes Erstlesebuch ist Teamarbeit von Autorin, Illustrator und Lektorat [[nefzer15 26]]\nAufdruck und Lesestufe\n– Was bei einem Verlag „1. Lesestufe“ heißt, ist beim anderen schon „Lesestufe 3“ [[nefzer15 26]]\n– Eine Angabe wie „ab 6“ grenzt Kinder aus, die später eingeschult werden oder in anderem Tempo lesen lernen [[nefzer15 26]]\nWorauf die Prüfung achtet\n– Conrady prüft Erstlesetexte in den drei Bereichen Inhalt, Sprache und Schriftbild [[conrady98 6–11]]\n– Nur angedeutete Nebenfiguren und unpassende Bilder bremsen das Lesen [[conrady98 6–8]]\n– Zu kleine Schrift bremst, weil sich die Buchstaben schlecht unterscheiden lassen [[conrady98 9–11]]\n– Bei Aufgaben im Buch zählen klare Trennung vom Lesetext, klare Sprache und gleiche Schriftgröße [[nefzer15 26]]",
+  "lernvoraussetzungen": "Die Kinder lesen kurze Texte selbstständig, gliedern Wörter in Silben und kennen Satzgrenzen. Arbeiten in Vierergruppen mit zwei Paaren ist ihnen bekannt. Eine Strichliste führen sie sicher.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Wörter in Silben gliedern",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "Sätze an Satzzeichen erkennen und Wörter zählen",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "sachlich widersprechen und dabei zuhören",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Große Schrift oder ein Aufdruck „1. Lesestufe“ heißt automatisch leicht."
+    },
+    {
+     "t": "Ein dünnes Buch ist leicht."
+    },
+    {
+     "t": "Bei Streit hat die erste Gruppe recht."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Bogen A mit drei Zählfragen für Kinder, die eine klare Schrittfolge brauchen",
+     "art": "diff"
+    },
+    {
+     "t": "Bogen B mit offeneren Urteilsfragen und Aufgabenseiten",
+     "art": "diff"
+    },
+    {
+     "t": "Bücher ausleihen und Doppelseiten markieren",
+     "art": "orga"
+    },
+    {
+     "t": "Stolperstelle, Zeile und Sinnschritt am Mustertext klären",
+     "art": "sprache"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "6 Erstlesebücher aus der Schul- oder Stadtbücherei ausleihen, mindestens zwei Verlage",
+    "tage": 14
+   },
+   {
+    "t": "In jedem Buch eine Textdoppelseite mit Klebezettel markieren und selbst einmal prüfen",
+    "tage": 2
+   },
+   {
+    "t": "Prüfbögen A und B und die Mustertexte je 12-mal kopieren, Schilder und Streifen drucken",
+    "tage": 1
+   },
+   {
+    "t": "3 Kisten bereitstellen",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k2",
+    "name": "Tafeltabelle und Kistenregel",
+    "art": "text",
+    "text": "Prüffrage | Text A | Text B\nLängstes Wort | einen (2 Silben) | Lieblingsquietscheball (5 Silben)\nLängster Satz | 5 Wörter | 35 Wörter\nZeilen mitten im Sinn | keine | mehrere\nWiederholung | ja: „Nein, kein Ball.“ | nein\nStolperstellen | 0 | 4\n\nBilder prüfen wir erst an den Büchern.\n\nKISTENREGEL\n0 oder 1 Stolperstelle: schon allein\n2 oder 3 Stolperstellen: für Lesefüchse\n4 oder 5 Stolperstellen: mit Vorleser"
+   },
+   {
+    "id": "k3",
+    "name": "Kistenschilder",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "schon allein",
+      "bild": "zeichen:allein",
+      "r": ""
+     },
+     {
+      "v": "für Lesefüchse",
+      "bild": "zeichen:lupe",
+      "r": ""
+     },
+     {
+      "v": "mit Vorleser",
+      "bild": "zeichen:zuzweit",
+      "r": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Empfehlungsstreifen",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 8,
+    "liste": [
+     {
+      "v": "Buch: ____________\nKiste: ____________\nDu kannst es so lesen, weil ____________\nUnd weil ____________",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   }
+  ],
+  "ziele": [
+   "Die Schülerinnen und Schüler können beim Vergleich zweier Mustertexte an mindestens zwei Merkmalen den Unterschied in der Lesbarkeit benennen.",
+   "Die Schülerinnen und Schüler können an einer markierten Doppelseite sorgfältig zählend die Stolperstellen eines Erstlesebuchs ermitteln.",
+   "Die Schülerinnen und Schüler können bei abweichenden Ergebnissen an der Textstelle die eigene Bewertung belegen.",
+   "Die Schülerinnen und Schüler können für Kinder der ersten Klasse mit einem geprüften Merkmal als Grund eine Bücherkiste empfehlen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Prüfbogen A",
+   "s": {
+    "titel": "Prüfbogen A: Wörter, Sätze, Zeilen",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "typ": "text",
+     "text": "Buch: ………………………………   Seiten: …………",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Prüffrage",
+       "Das haben wir gefunden",
+       "Stolpert?"
+      ],
+      [
+       "1. **Längstes Wort:** Schreibt es auf und klatscht die Silben. Stolpert ab 4 Silben.",
+       "",
+       "ja / nein"
+      ],
+      [
+       "2. **Längster Satz:** Wie viele Wörter hat er? Stolpert ab 9 Wörtern.",
+       "",
+       "ja / nein"
+      ],
+      [
+       "3. **Zeilen:** Macht je Zeile einen Strich. Stolpert ab 2 Zeilen, die mitten im Sinn enden.",
+       "passt:\nstolpert:",
+       "ja / nein"
+      ]
+     ],
+     "zl": 4,
+     "sp": 3,
+     "kopf": true,
+     "zh": 26,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Schreibt eine Zeile ab, die gut oder schlecht endet. Warum?",
+     "loesung": "Beispiel: „Bo sucht seinen“ endet schlecht, denn „seinen Ball“ gehört zusammen.",
+     "niveau": 0,
+     "z": 3,
+     "lin": ""
+    },
+    {
+     "typ": "kasten",
+     "titel": "Am Ende",
+     "text": "Unsere Stolperstellen (ja) auf Bogen A: …………\n**Kistenregel** (unsere Klassenregel): 0 oder 1 Stolperstelle: schon allein. 2 oder 3: für Lesefüchse. 4 oder 5: mit Vorleser.",
+     "stil": "tipp",
+     "align": "links"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Prüfbogen B",
+   "s": {
+    "titel": "Prüfbogen B: Wiederholung, Bilder, Aufgaben",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "typ": "text",
+     "text": "Buch: ………………………………   Seiten: …………",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Prüffrage",
+       "Das haben wir gefunden",
+       "Stolpert?"
+      ],
+      [
+       "4. **Wiederholung:** Kommt ein Satz oder Satzanfang mehrmals? Stolpert, wenn nichts wiederkommt.",
+       "",
+       "ja / nein"
+      ],
+      [
+       "5. **Bilder:** Zeigen sie, was im Text steht? Stolpert, wenn sie nicht helfen.",
+       "",
+       "ja / nein"
+      ]
+     ],
+     "zl": 3,
+     "sp": 3,
+     "kopf": true,
+     "zh": 22,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau"
+    },
+    {
+     "typ": "text",
+     "text": "**Extra:** Hat das Buch Aufgaben? Dann kreuzt an. ☐ Es hat keine Aufgaben.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Aufgaben im Buch",
+       "ja",
+       "nein"
+      ],
+      [
+       "Sie stehen getrennt vom Lesetext.",
+       "",
+       ""
+      ],
+      [
+       "Die Geschichte bleibt die Hauptsache.",
+       "",
+       ""
+      ],
+      [
+       "Man versteht sofort, was zu tun ist.",
+       "",
+       ""
+      ],
+      [
+       "Die Schrift ist so groß wie in der Geschichte.",
+       "",
+       ""
+      ]
+     ],
+     "zl": 5,
+     "sp": 3,
+     "kopf": true,
+     "zh": 9,
+     "align": "links",
+     "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "grau"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Stolperstellen auf Bogen A und B zusammen: ………… Unsere Kiste und ein Grund:",
+     "loesung": "Beispiel: 1 Stolperstelle. Schon allein, weil die Sätze kurz sind und „Nein, kein Ball“ wiederkommt.",
+     "niveau": 0,
+     "z": 3,
+     "lin": ""
+    },
+    {
+     "typ": "kasten",
+     "titel": "Kistenregel",
+     "text": "Unsere Klassenregel: 0 oder 1 Stolperstelle: schon allein. 2 oder 3: für Lesefüchse. 4 oder 5: mit Vorleser.",
+     "stil": "tipp",
+     "align": "links"
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "name": "Mustertexte A und B",
+   "s": {
+    "titel": "Zwei Texte über Bo",
+    "groesse": 14,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "typ": "ueberschrift",
+     "text": "Text A",
+     "stufe": "2",
+     "align": "links"
+    },
+    {
+     "typ": "text",
+     "text": "Pia hat einen Hund.\nDer Hund heißt Bo.\nBo sucht den Ball.\nIst der Ball im Korb?\nNein, kein Ball.\nIst der Ball im Bett?\nNein, kein Ball.\nWuff! Da ist er!\nBo sitzt auf dem Ball.",
+     "align": "links",
+     "gr": "gross",
+     "zeilenNr": false
+    },
+    {
+     "typ": "ueberschrift",
+     "text": "Text B",
+     "stufe": "2",
+     "align": "links"
+    },
+    {
+     "typ": "text",
+     "text": "Nachdem Pias kleiner Hundewelpe\nBo seinen Lieblingsquietscheball\nverloren hatte, suchte er ihn\naufgeregt im Wohnzimmer, in dem\nüberall die noch nicht ausgepackten\nUmzugskartons herumstanden, bis er\nschließlich bemerkte, dass er auf\ndem Ball gesessen hatte.",
+     "align": "links",
+     "gr": "gross",
+     "zeilenNr": false
+    }
+   ]
+  }
+ ]
+}

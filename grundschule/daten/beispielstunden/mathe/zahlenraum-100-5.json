@@ -1,0 +1,651 @@
+{
+ "thema": "mathe/zahlenraum-100",
+ "titel": "Nur eine Hand zum Zählen: Wie sähe dann die 47 aus?",
+ "kurz": "Die Kinder bündeln zu fünft statt zu zehnt, übersetzen Zahlen in Handzahlen und finden die Regel, die hinter beiden Schreibweisen steckt.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Das Bündelungs- und Stellenwertprinzip im Vergleich mit Fünferbündeln beschreiben und begründen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Zahl und Operation",
+   "quelle": {
+    "id": "th26-m-2",
+    "t": "das dezimale Stellenwertsystem verständig nutzen (Bündelungs- und Stellenwertprinzip, Funktion der Null)"
+   }
+  },
+  "amk": [
+   "Mathematisch argumentieren",
+   "Mathematisch darstellen"
+  ],
+  "kinderziel": "Heute finde ich heraus, wie man Zahlen schreibt, wenn man immer nur fünf bündelt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Stäbchen und Gummiringen",
+     "mass": "vollständig",
+     "inhalt": "eine Menge in Bündel zu fünf und fünfundzwanzig",
+     "op": "ordnen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "eine Menge bis 24 in Fünferbündel und einzelne",
+     "erw": "47 Stäbchen bis zum großen Bündel, mit Vorhersage vorab"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Hilfe der Stellentafel 25, 5, 1",
+     "mass": "richtig",
+     "inhalt": "Zahlen zwischen Zehnerzahlen und Handzahlen",
+     "op": "übersetzen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "Zahlen bis 24 in zwei Spalten",
+     "erw": "Zahlen bis 100 in drei Spalten und Rechnungen wie 34 plus 3 in Handzahlen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Beispiel der Handzahl 400",
+     "mass": "mit den Wörtern Bündel und Stelle",
+     "inhalt": "die Bedeutung der Nullen",
+     "op": "erklären"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "an der Stellentafel mit leeren Spalten",
+     "erw": "mit dem Vergleich zur 100 in unserer Schreibweise"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Vergleich der beiden Schreibweisen",
+     "mass": "gemeinsam in der Gruppe",
+     "inhalt": "die Regel, die in beiden gilt,",
+     "op": "formulieren"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „In beiden Schriften bündelt man …“",
+     "erw": "mit einer Regel für Bündel jeder Größe und einem Beispiel mit Dreierbündeln"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Nur eine Hand",
+    "min": 10,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Erzählen",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Hält eine Hand hoch: „Stellt euch vor, die Menschen hätten beim Zählen nur an eine Hand gedacht. Wann wäre Schluss mit den Einern?“\nLegt 13 Stäbchen ungeordnet hin: „Wie würden diese Menschen bündeln? Und wie schreiben?“\nLässt Paare beraten und eine Schreibweise vorschlagen.",
+    "kinder": "Überlegen: „Bei fünf.“\nBündeln zwei Fünfer, drei bleiben.\nSchlagen „23“ vor und erklären: „Zwei Päckchen und drei.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "13 Stäbchen, 2 Gummiringe"
+     }
+    ],
+    "kommentar": "Die Kinder erfinden die Schreibweise selbst. 23 meint hier 13, das macht neugierig."
+   },
+   {
+    "phase": "47 Stäbchen nach Handregel",
+    "min": 18,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Gibt jeder Vierergruppe 47 Stäbchen und Gummiringe: „Bündelt immer fünf. Was passiert, wenn ihr fünf Bündel habt?“\nBittet um eine Vorhersage, bevor gebündelt wird.\nFragt: „Darf in einer Spalte eine 5 stehen? Warum nicht?“",
+    "kinder": "Sagen voraus, wie viele Bündel entstehen.\nBündeln 9 Fünfer und 2 einzelne, fassen 5 Fünfer zu einem großen Bündel.\nNotieren: 1 großes, 4 Fünfer, 2 Einer.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe 47 Stäbchen, 12 Gummiringe"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Rollenkarten"
+     }
+    ],
+    "kommentar": "Das zweite Bündeln ist die entscheidende Stelle: Bündel werden wieder gebündelt.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt zuerst 24 Stäbchen und bündelt sie. Danach hilft ihr beim Nachzählen der 47."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Sagt vor dem Bündeln, was bei 47 entsteht, und prüft. Überlegt, wann ein vierter Platz nötig wäre."
+     }
+    ],
+    "auftrag": [
+     "18 Minuten",
+     "Bündelt die Stäbchen immer zu fünf, auch die Bündel.",
+     "In der Vierergruppe mit Rollen",
+     "Rollenkarten",
+     "Fertig, wenn kein Stapel mehr fünf gleiche Dinge hat.",
+     "Eine zweite Person zählt alle Stäbchen nach.",
+     "Bündelauftrag"
+    ]
+   },
+   {
+    "phase": "Die Stellentafel der Hand",
+    "min": 12,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Zeichnet eine Tafel mit den Spalten 25, 5 und 1 und lässt eine Gruppe ihre 47 einlegen.\nSchreibt 142 darunter und daneben 47: „Ist das falsch?“\nLegt 25 und 100 nach Handregel: „Wo bleiben Spalten leer? Was schreiben wir?“",
+    "kinder": "Legen 1 großes Bündel, 4 Fünfer, 2 Einer.\nSagen: „Die Zahl ist gleich viel, nur anders geschrieben.“\nLesen 25 als 100 und 100 als 400 und erklären die Nullen: „Da liegt nichts, der Platz bleibt.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "frei",
+      "name": "Stäbchenbündel"
+     }
+    ],
+    "kommentar": "Null, Spalte und Bündelgröße werden an demselben Material geklärt."
+   },
+   {
+    "phase": "Bewegungspause: Menschenbündel",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Ruft: „Immer fünf Kinder halten sich an den Händen.“\nZählt mit der Klasse, was übrig bleibt, und stellt sich bei Bedarf selbst dazu.\nRuft: „Fünf Fünfer bilden einen Kreis.“",
+    "kinder": "Bilden Fünfergruppen, bei 24 Kindern vier Gruppen und vier einzelne: „44“.\nMit der Lehrkraft werden es fünf Gruppen, also ein großes Bündel: „100“.",
+    "medien": [],
+    "kommentar": "Kinder werden selbst Bündel und spüren den Übergang zum großen Bündel."
+   },
+   {
+    "phase": "Unser Übersetzungsbuch",
+    "min": 25,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Schreiben"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Zeigt das gefaltete Heftchen: vorne der Titel, Seite 2 „Zehnerzahl wird Handzahl“, Seite 3 „Handzahl wird Zehnerzahl“, hinten „Unsere Regel“.\nVerteilt Zahlenkarten und Bündelkarten: „Legt, dann schreibt. Partner prüft.“\nGeht herum und fragt: „Was steht in der Spalte mit 25? Was zeigt die Null?“",
+    "kinder": "Ziehen Karten, legen die Zahl mit den Bündelkarten, tragen beide Schreibweisen ein und prüfen gegenseitig.\nSpäter übersetzen sie zurück: 42 ist 22, 132 ist 42, 203 ist 53.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Kind 1 gefaltetes A4-Blatt"
+     },
+     {
+      "typ": "karten",
+      "ref": "k7",
+      "name": "Bündelkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Zahlenkarten (Basis)"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Zahlenkarten (Weiter)"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Rechenkarten (Erweitert)"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Lösungen"
+     }
+    ],
+    "kommentar": "Beide Richtungen im Heft zeigen, ob die Stellen wirklich verstanden sind.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Karten bis 24, mit Bündelkarten legen, in zwei Spalten (5 und 1) eintragen, dann eine Zahl zurückübersetzen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Karten bis 100 mit drei Spalten. Dann Rechenkarten in Handzahlen rechnen und am Material erklären, wann gebündelt wird."
+     }
+    ],
+    "auftrag": [
+     "25 Minuten",
+     "Übersetzt Zahlen in die andere Schreibweise und zurück.",
+     "Zu zweit, legen und prüfen abwechseln",
+     "Bündelkarten, Tafelbild",
+     "Fertig, wenn Seite 2 vier Zahlen und Seite 3 zwei Zahlen hat.",
+     "Partnerkontrolle, dann Lösungsblatt der Lehrkraft",
+     "Übersetzungsbuch"
+    ]
+   },
+   {
+    "phase": "Was ist gleich, was anders?",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Mathekonferenz"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Gibt jeder Gruppe zwei Fragen: „Welche Ziffern gibt es in jeder Schrift? Welche Regel gilt in beiden?“\nBittet um eine Regel für die hintere Seite des Buches.\nSammelt die Sätze und lässt die Gruppen prüfen: „Gilt euer Satz auch bei Dreierbündeln?“",
+    "kinder": "Vergleichen die Ziffern 0 bis 9 und 0 bis 4.\nEinigen sich auf eine Regel, zum Beispiel: „Ist ein Platz voll, wird gebündelt und eine Stelle weiter links gezählt.“\nSchreiben den Satz ins Buch.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "frei",
+      "name": "die Übersetzungsbücher"
+     }
+    ],
+    "kommentar": "Der Blick auf die Gemeinsamkeit führt zurück zum Zehnersystem.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Nennt die Ziffern beider Schriften und zeigt an den Bündeln, wann ein Platz voll ist."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Legt 10 Stäbchen nach Dreierbündeln (101) und prüft die Regel daran."
+     }
+    ],
+    "auftrag": [
+     "12 Minuten",
+     "Findet die Regel, die in beiden Schriften gilt.",
+     "In der Vierergruppe",
+     "Bücher, Tafelbild",
+     "Fertig, wenn ein gemeinsamer Satz im Buch steht.",
+     "Eine Gruppe liest vor, die andere prüft mit einem Beispiel.",
+     "Vergleich"
+    ]
+   },
+   {
+    "phase": "Reflexion: Und bei uns?",
+    "min": 8,
+    "soz": [
+     "ea",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Exit-Ticket",
+     "Blitzlicht"
+    ],
+    "tz": [
+     2,
+     3,
+     4
+    ],
+    "lehrer": "Diktiert: „Schreibe 27 als Handzahl und erkläre die Null.“\nFragt danach: „Was hat euch die Handschrift über unsere Zahlen verraten?“\nLässt drei Kinder je einen Satz sagen.",
+    "kinder": "Schreiben 102: „1 großes Bündel, kein Fünfer, 2 Einer.“\nSagen zum Beispiel: „Unsere Zehn ist nur eine von vielen Möglichkeiten.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Kind 1 Zettel"
+     }
+    ],
+    "kommentar": "Der Zettel mit der Null in der Mitte zeigt, wer die Stellen verstanden hat."
+   }
+  ],
+  "material": "je Vierergruppe 47 Stäbchen und 12 Gummiringe, insgesamt 300 Stäbchen\n13 Stäbchen und 2 Ringe für den Einstieg\nje Kind 1 A4-Blatt, 1 Zettel",
+  "vorher": [
+   {
+    "t": "300 Stäbchen und Gummiringe in Beutel zu 47 abzählen",
+    "tage": 2
+   },
+   {
+    "t": "Zahlen- und Rechenkarten, Rollenkarten drucken und schneiden",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k7",
+    "name": "Bündelkarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200' width='200' height='200'%3E%3Cpath d='M2 2h196v196h-196z' fill='none' stroke='black' stroke-width='3'/%3E%3Cpath d='M20 20h0M60 20h0M100 20h0M140 20h0M180 20h0M20 60h0M60 60h0M100 60h0M140 60h0M180 60h0M20 100h0M60 100h0M100 100h0M140 100h0M180 100h0M20 140h0M60 140h0M100 140h0M140 140h0M180 140h0M20 180h0M60 180h0M100 180h0M140 180h0M180 180h0' stroke='black' stroke-width='28' stroke-linecap='round'/%3E%3C/svg%3E",
+      "n": 4,
+      "r": ""
+     },
+     {
+      "v": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200' width='200' height='200'%3E%3Cpath d='M2 80h196v40h-196z' fill='none' stroke='black' stroke-width='3'/%3E%3Cpath d='M20 100h0M60 100h0M100 100h0M140 100h0M180 100h0' stroke='black' stroke-width='28' stroke-linecap='round'/%3E%3C/svg%3E",
+      "n": 6,
+      "r": ""
+     },
+     {
+      "v": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200' width='200' height='200'%3E%3Cpath d='M100 100h0' stroke='black' stroke-width='28' stroke-linecap='round'/%3E%3C/svg%3E",
+      "n": 8,
+      "r": ""
+     }
+    ]
+   },
+   {
+    "id": "k1",
+    "name": "Rollenkarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Bündeln",
+      "bild": "zeichen:bauen",
+      "r": ""
+     },
+     {
+      "v": "Nachzählen",
+      "bild": "zeichen:schauen",
+      "r": ""
+     },
+     {
+      "v": "Aufschreiben",
+      "bild": "zeichen:schreiben",
+      "r": ""
+     },
+     {
+      "v": "Vorhersagen und prüfen",
+      "bild": "zeichen:fragen",
+      "r": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Zehnerzahlen: Spalten 100, 10, 1. Ziffern 0 bis 9.\nHandzahlen: Spalten 25, 5, 1. Ziffern 0 bis 4.\n\n13 = 23\n47 = 142 (1 mal 25, 4 mal 5, 2 mal 1)\n25 = 100\n100 = 400\n\nIst ein Platz voll, wird gebündelt."
+   },
+   {
+    "id": "k3",
+    "name": "Zahlenkarten (Basis)",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "basis",
+    "saetze": 4,
+    "liste": [
+     {
+      "v": "7",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "12",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "18",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "21",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "24",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Zahlenkarten (Weiter)",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "25",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "31",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "38",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "50",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "77",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "99",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "100",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Handzahl 42",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Handzahl 132",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Handzahl 203",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Rechenkarten (Erweitert)",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "erw",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Handzahlen: 34 + 3 = ?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Handzahlen: 44 + 1 = ?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Handzahlen: 143 + 12 = ?",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k6",
+    "name": "Lösungen",
+    "art": "text",
+    "text": "Zehnerzahl zu Handzahl:\n7 = 12, 12 = 22, 18 = 33, 21 = 41, 24 = 44\n25 = 100, 31 = 111, 38 = 123, 50 = 200, 77 = 302, 99 = 344, 100 = 400\n\nHandzahl zu Zehnerzahl:\n42 = 22, 132 = 42, 203 = 53\n\nRechnen in Handzahlen:\n34 + 3 = 42 (19 + 3 = 22)\n44 + 1 = 100 (24 + 1 = 25)\n143 + 12 = 210 (48 + 7 = 55)"
+   }
+  ],
+  "sachanalyse": "Bündeln und Stellen\n– Gebündelt wird fortgesetzt, bis kein neues Bündel mehr voll wird, umgekehrt kann entbündelt werden [[pkarsv 30]]\n– Die Position einer Ziffer gibt die Bündeleinheit an, die Ziffer die Anzahl dieser Bündel [[pkarsv 30]]\n– Anfangs können auch Zweier-, Dreier- oder Sechserbündel genutzt werden [[padbenz21 75–76]]\n– Die Schreibweise führt von der Angabe der Bündel zur reinen Ziffernfolge, die erst durch die Stellenabmachung lesbar ist [[padbenz21 77–78]]\nNull und Sprechen\n– Ein Ziel ist, unbesetzte Stellen und die Rolle der Null erklären zu können [[pkaw100sw]]\n– Handeln am Material reicht allein nicht, darüber muss gemeinsam nachgedacht und gesprochen werden [[pkabk 9]]\nDarstellungen vernetzen\n– Beim Übersetzen zwischen Darstellungen wird gefragt, warum es passt und was gleich oder verschieden ist [[pkarsv 32]]",
+  "lernvoraussetzungen": "Die Kinder kennen die Stellenwerttafel, bündeln sicher zu zehnt und rechnen im Zahlenraum bis 100.",
+  "lv": {
+   "vw": [
+    {
+     "t": "eine Zahl in Hunderter, Zehner und Einer zerlegen",
+     "kb": "sach",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "in der Gruppe Aufgaben verteilen",
+     "kb": "selbst",
+     "tz": [
+      1,
+      4
+     ]
+    },
+    {
+     "t": "Ergebnisse gegenseitig prüfen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "142 bedeutet in jeder Schrift einhundertzweiundvierzig."
+    },
+    {
+     "t": "Die Null kann man weglassen, weil sie nichts bedeutet."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Kleine Zahlen und zwei Spalten für unsichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Rechnen in Handzahlen und Dreierbündel für sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Handzahlen ziffernweise sprechen: eins, vier, zwei",
+     "art": "sprache"
+    },
+    {
+     "t": "Stäbchen vorab zählen und Bündel wiederverwenden",
+     "art": "material"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "notizen": "Didaktischer Schwerpunkt\n– Jede Stellenschreibweise folgt derselben Regel. Die Größe der Bündel ist frei gewählt.\n– Handzahlen werden Ziffer für Ziffer gesprochen. „Hundertzweiundvierzig“ wäre irreführend.\nMaterial\n– Die fertigen Bündel aus der zweiten Phase bleiben als Anschauung liegen.\n– In der Partnerarbeit ersetzen Punktkarten die Bündel, sonst bräuchte jedes Paar über 100 Stäbchen.\nDifferenzierung\n– Basis: bis 24, zwei Spalten. Erweitert: bis 100, rechnen, Dreierbündel.\n– Alle bündeln, übersetzen und formulieren die Regel mit.\nSicherheit\n– Stäbchen nicht zum Stechen oder Werfen nutzen, Stäbchenspitzen abrunden.\n– Beim Menschenbündeln Platz schaffen, niemanden ziehen.\nFrühe Paare\n– Die größte Zahl mit drei Handzahl-Stellen suchen: 444, das sind 124.\nWenn die Zeit knapp wird\n– Die Rechenkarten weglassen, die Konferenz auf die Ziffern beschränken.",
+  "ziele": [
+   "Der Schüler kann mit Stäbchen und Gummiringen vollständig eine Menge in Bündel zu fünf und fünfundzwanzig ordnen.",
+   "Der Schüler kann mit Hilfe der Stellentafel 25, 5, 1 richtig Zahlen zwischen Zehnerzahlen und Handzahlen übersetzen.",
+   "Der Schüler kann am Beispiel der Handzahl 400 mit den Wörtern Bündel und Stelle die Bedeutung der Nullen erklären.",
+   "Der Schüler kann am Vergleich der beiden Schreibweisen gemeinsam in der Gruppe die Regel, die in beiden gilt, formulieren."
+  ]
+ },
+ "blaetter": []
+}

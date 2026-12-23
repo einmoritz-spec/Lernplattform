@@ -1,0 +1,556 @@
+{
+ "thema": "sachunterricht/erfindungen",
+ "titel": "Der Bücherberg muss umziehen: Geht es mit Rädern leichter?",
+ "kurz": "Die Kinder ziehen eine schwere Bücherkiste ohne Rollen, auf Stäben und auf Rädern und erfinden Räder für eine eigene schwere Sache.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "quellenThemen": [
+  "werken/fahrzeugbau"
+ ],
+ "plan": {
+  "grobziel": "Alltagsdinge mit und ohne Räder durch Ausprobieren unterscheiden und den Nutzen des Rades beschreiben",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-11",
+    "t": "ausgewählte technische Geräte aus ihrem Alltag funktional unterscheiden"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, warum Räder so praktisch sind.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an der Bücherkiste seiner Gruppe",
+     "mass": "mit Daumenzeichen und den Wörtern „schwer“ und „leicht“",
+     "inhalt": "das Ziehen mit und ohne Rollen",
+     "op": "vergleichen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit Daumenzeichen und dem Zeigen der gebrauchten Finger",
+     "erw": "mit einem Satz wie „Ohne Rollen brauchte ich mehr Finger.“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Ziehen über die Rollstäbe",
+     "mass": "zuverlässig und mit den Fingern an den Stabenden",
+     "inhalt": "die hinten frei gewordene Rolle",
+     "op": "nach vorn legen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "auf Zuruf der Gruppe „Rolle!“",
+     "erw": "selbstständig und rechtzeitig, bevor die Kiste vorn abkippt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an Kiste, Rollstäben und Rollbrett",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "dass etwas Schweres auf Rädern leichter zu bewegen ist"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Mit Rädern …“",
+     "erw": "warum man Rollen nachlegen muss, Räder an der Achse aber mitfahren"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "auf einem leeren Blatt",
+     "mass": "passend und erkennbar",
+     "inhalt": "eine schwere Sache mit neu erfundenen Rädern",
+     "op": "zeichnen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Ergänzen von Rädern an einer selbst gezeichneten Kiste oder Sache",
+     "erw": "mit Rädern, Achse und einem Zugseil oder Griff, dazu mündlich begründet"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Die Bücher müssen umziehen",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Erzählen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Stellt die volle Kiste in die Kreismitte und liest den Erzähltext vor.\nLässt zwei Kinder kurz an einem Griff anheben, nur eine Handbreit: „Wie fühlt sich das an?“\nFragt: „Tragen darf niemand allein. Wie kommt die Kiste in die Leseecke?“\nZeigt ein Springseil: „Das probieren wir zuerst.“",
+    "kinder": "Heben an und sagen: „Schwer!“\nSchlagen vor: „Schieben“, „Ziehen“, „Alle zusammen“, „Ein Wagen“.\nMachen die Ideen mit den Händen vor.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Kiste mit etwa 10 Büchern"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Springseil"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Erzähltext"
+     }
+    ],
+    "kommentar": "Das Heben macht das Problem am eigenen Körper spürbar. Die Ideen bleiben offen, der Wagen darf schon genannt werden."
+   },
+   {
+    "phase": "Ziehen ohne Rollen: Wie viele Finger?",
+    "min": 8,
+    "soz": [
+     "ga"
+    ],
+    "ort": "im Schulhaus",
+    "methoden": [
+     "Vormachen",
+     "Erkunden"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Macht an einer Bahn vor: Seilschlaufe um einen Finger, langsam bis zum zweiten Klebestreifen ziehen. „Tut es weh oder geht es nicht, nimm einen Finger dazu.“\nZeigt die drei Daumenzeichen: runter für schwer, quer für mittel, hoch für leicht.\nGeht von Bahn zu Bahn: „Wie viele Finger? Zeig sie mir.“",
+    "kinder": "Ziehen nacheinander die Kiste von Strich zu Strich. Die anderen gehen daneben mit und zählen die Finger.\nZeigen danach ihre Finger und den Daumen, zum Beispiel vier Finger, Daumen runter.\nSagen: „Das bremst.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe Kiste, Springseil, Bahn von 2 m mit 2 Klebestreifen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Rollenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Daumenzeichen"
+     }
+    ],
+    "kommentar": "Die Zahl der Finger gibt Erstklässlern ein eigenes, zählbares Maß. Ohne diese Erfahrung wäre der spätere Vergleich nur eine Behauptung.",
+    "auftrag": [
+     "8 Minuten",
+     "Zieh die Kiste langsam bis zum Strich. Zähl deine Finger.",
+     "In der Vierergruppe, nacheinander",
+     "Vormachen der Lehrkraft",
+     "Fertig, wenn jedes Kind einmal gezogen hat.",
+     "Finger und Daumen zeigen",
+     "Ziehprobe ohne Rollen"
+    ]
+   },
+   {
+    "phase": "Rollen drunter!",
+    "min": 11,
+    "soz": [
+     "ga"
+    ],
+    "ort": "im Schulhaus",
+    "methoden": [
+     "Vormachen",
+     "Versuch"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Legt vier Gymnastikstäbe quer in eine Bahn. Zwei Kinder heben die Kiste gemeinsam darauf.\nZieht langsam und hält an, wenn hinten ein Stab frei wird: „Was nun?“\nZeigt die Fingerregel: Stäbe nur an den Enden anfassen.\nFragt an den Bahnen: „Wie viele Finger brauchst du jetzt?“",
+    "kinder": "Schlagen vor: „Den Stab wieder nach vorn!“\nEin Kind zieht, eines holt den freien Stab, eines legt ihn vorn hin, eines schaut und ruft „Rolle!“. Nach jeder Bahn wechseln die Rollen.\nRufen: „Ein Finger reicht!“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe 4 Gymnastikstäbe"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Rollenkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Spielzeugauto je Gruppe für Erweitert"
+     }
+    ],
+    "kommentar": "Das Nachlegen ist mühsam. Genau diese Mühe bereitet die Frage vor, warum Räder an einer Achse so praktisch sind.",
+    "auftrag": [
+     "11 Minuten",
+     "Zieht die Kiste auf den Stäben. Legt den freien Stab wieder nach vorn.",
+     "In der Vierergruppe mit vier Rollenkarten",
+     "Vormachen der Lehrkraft, Rollenkarten",
+     "Fertig, wenn jedes Kind einmal gezogen hat.",
+     "Finger zeigen und mit vorher vergleichen",
+     "Ziehprobe mit Rollen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zieht und zeigt danach mit den Fingern, wie es ohne und mit Rollen ging."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Bekommt das Spielzeugauto und sucht nach dem eigenen Zug: Warum muss man bei den Stäben nachlegen, beim Auto nicht? Zeigt, was die Räder festhält."
+     }
+    ]
+   },
+   {
+    "phase": "Räder, die mitfahren",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Stellt die Kiste auf das Rollbrett. Aus jeder Gruppe zieht ein Kind ein kurzes Stück mit einem Finger.\nFragt: „Was muss jetzt niemand mehr tun?“\nLässt ein Erweitert-Kind am Auto die Achse zeigen: „Die Stange hält die Räder. So fahren sie mit.“\nLegt die Räderbilder und den Schlitten aus: „Wo helfen Räder? Was hat keine?“\nSagt: „Schon vor sehr langer Zeit haben Menschen Wagen mit Rädern gebaut.“",
+    "kinder": "Ziehen und staunen.\nAntworten: „Keine Stäbe holen!“\nZeigen am Auto auf die Achse.\nSortieren: Räder haben Einkaufswagen, Sackkarre, Kinderwagen, Roller, Dreirad. Der Schlitten hat keine.\nSagen: „Mit Rädern geht es leichter.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Rollbrett"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Spielzeugauto"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Räderbilder"
+     }
+    ],
+    "kommentar": "Rollbrett und Stäbe stehen direkt nebeneinander. So wird sichtbar, was die Achse verbessert. Der Schlitten hält die Unterscheidung scharf."
+   },
+   {
+    "phase": "Was braucht Räder?",
+    "min": 7,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Sagt: „Such dir eine schwere Sache ohne Räder. Male sie und gib ihr Räder.“\nNennt als Hilfe: Schultasche, Wäschekorb, Blumentopf, Sofa.\nMacht zwei Fotos: eine Kiste auf dem Boden und eine auf dem Rollbrett, ohne Gesichter.\nFragt einzelne Kinder: „Warum gerade diese Sache?“",
+    "kinder": "Malen ihre Sache und setzen Räder darunter.\nErklären leise: „Der Blumentopf ist schwer. Mit Rädern kann Oma ihn ziehen.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Kind 1 Blatt und Stifte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Räderbilder"
+     },
+     {
+      "typ": "frei",
+      "name": "Kamera für zwei Fotos"
+     }
+    ],
+    "kommentar": "Jedes Kind überträgt die Erfahrung auf ein eigenes Beispiel und wird selbst zur Erfinderin oder zum Erfinder.",
+    "auftrag": [
+     "7 Minuten",
+     "Male eine schwere Sache und gib ihr Räder.",
+     "Jedes Kind für sich",
+     "Räderbilder, Beispiele der Lehrkraft",
+     "Fertig, wenn deine Sache mindestens zwei Räder hat.",
+     "Zeig dein Bild deinem Nachbarkind",
+     "Zeichnung „Meine Räder-Erfindung“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Malt die Sache und klebt oder malt zwei Kreise als Räder darunter. Sagt dazu ein Wort."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zeichnet auch die Achse und einen Griff oder ein Seil und sagt, wer damit was bewegt."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Ab in die Leseecke",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Lässt zwei Kinder die Bücher auf dem Rollbrett in die Leseecke fahren.\nFragt: „Wie war es ohne Rollen? Wie mit Stäben? Wie mit Rädern?“\nLegt die drei Daumenkarten unter drei Zeichnungen an der Tafel.\nSchreibt den Satz an und liest ihn vor: „Mit Rädern geht es leichter.“\nFragt: „Wo hast du heute Morgen Räder benutzt?“",
+    "kinder": "Schauen zu.\nZeigen Daumen runter, hoch, hoch und erzählen: „Bei den Stäben musste man holen.“\nSprechen den Satz nach und klatschen die Silben von „Rä-der“.\nNennen: Fahrrad, Roller, Bus, Ranzenwagen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Daumenzeichen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "frei",
+      "name": "Rollbrett mit Kiste"
+     }
+    ],
+    "kommentar": "Der echte Umzug schließt die Geschichte ab. Die drei Wege stehen noch einmal nebeneinander und werden in einem Satz gesichert."
+   }
+  ],
+  "material": "Je Gruppe (6 Gruppen): 1 stabile Klappkiste mit Grifflöchern und etwa 10 Büchern, 1 Springseil, 4 gleich dicke Gymnastikstäbe, 1 Spielzeugauto mit sichtbaren Achsen\nIm Flur oder freien Raum: 6 Bahnen von 2 m, Kreppband\nLehrkraft: 1 Rollbrett, 1 Kamera\nJe Kind: 1 Blatt A4, Buntstifte",
+  "notizen": "Didaktischer Schwerpunkt\n– Die Kinder spüren den Unterschied selbst. Das Wort „Reibung“ muss nicht fallen.\n– Das Rad ist eine Erfindung, die Menschen die Arbeit leichter macht.\nDifferenzierung\n– Basis: Finger zählen, Daumen zeigen, Räder an eine Sache malen.\n– Erweitert: am Spielzeugauto die Achse finden und mit den Stäben vergleichen, in der Zeichnung Achse und Griff ergänzen.\n– Alle ziehen, holen und legen.\nWenn etwas anders läuft\n– Ist der Boden sehr glatt, ist der Unterschied klein. Dann mehr Bücher laden, aber nur so viele, dass zwei Kinder die Kiste anheben können.\n– Frühe Gruppen ziehen die Bahn rückwärts noch einmal.\nSicherheit\n– Langsam ziehen, niemand setzt oder stellt sich auf Kiste oder Rollbrett.\n– Stäbe nur an den Enden anfassen, keine Finger unter die Kiste. Lose Stäbe liegen nie im Gehweg und kommen nach der Probe sofort zurück.\n– Die Kiste immer zu zweit anheben.\nWenn die Zeit knapp wird\n– Das Zeichnen verkürzen, die Sache nur benennen und später malen.",
+  "sachanalyse": "Das Rad und seine Vorläufer\n– Das Rad ist seit dem 4. Jahrtausend v. Chr. bekannt und machte den Transport mit dem Wagen möglich [[lmhbc]] [[dpbrad]]\n– Liegt eine Kiste auf Rollen, lässt sie sich viel leichter bewegen als beim Schieben über den Boden [[moelkg 40–41]]\n– Weil Rollen ständig wieder nach vorn müssen, war das Rad an der Achse ein großer Fortschritt [[moelkg 41–42]]\nRäder im Alltag\n– Auch Einkaufswagen, Sackkarre, Kinderwagen, Tretroller und Dreirad sind Fahrzeuge [[lpwe10 21]]\n– Karl von Drais fuhr 1817 erstmals mit seiner Laufmaschine, aus der das Fahrrad wurde [[spfahr]]\n– Carl Benz baute 1886 das erste funktionsfähige Automobil mit Verbrennungsmotor [[dmben]]\nWas Erfindungen verändern\n– Erfindungen verändern, wie Menschen leben, arbeiten und reisen [[lpslsa26 30]]\n– Sie machen Arbeit und Transport leichter [[prsu13 68]]\n– Fahrzeuge brauchen aber Energie, das kann die Umwelt belasten [[prsu13 68]]",
+  "lernvoraussetzungen": "Die Kinder kennen Fahrzeuge aus ihrem Alltag und haben schon etwas geschoben oder gezogen. Sie können einfache mündliche Aufträge mit Zeichen befolgen. Lesen ist nicht nötig.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Gegenstände benennen und zeigen, ob etwas schwer ist",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "in einer Vierergruppe abwechseln",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "einfache Formen wie Kreise und Vierecke zeichnen",
+     "kb": "methode",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Schwere Dinge kann man nur mit viel Kraft oder durch Tragen bewegen."
+    },
+    {
+     "t": "Räder sind nur an Autos und Fahrrädern."
+    },
+    {
+     "t": "Die Stäbe unter der Kiste fahren mit wie Räder."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Rollenkarten mit Bildzeichen geben jedem Kind eine Aufgabe",
+     "art": "diff"
+    },
+    {
+     "t": "Achse am Spielzeugauto für schnelle Denkerinnen und Denker",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter schwer, leicht, Rolle, Rad beim Handeln sprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Kisten, Seile, Stäbe und Bahnen vor der Stunde bereitstellen",
+     "art": "material"
+    },
+    {
+     "t": "Bei wenig Platz je zwei Gruppen nacheinander auf einer Bahn",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann an der Bücherkiste seiner Gruppe mit Daumenzeichen und den Wörtern „schwer“ und „leicht“ das Ziehen mit und ohne Rollen vergleichen.",
+   "Der Schüler kann beim Ziehen über die Rollstäbe zuverlässig und mit den Fingern an den Stabenden die hinten frei gewordene Rolle nach vorn legen.",
+   "Der Schüler kann an Kiste, Rollstäben und Rollbrett mit eigenen Worten erklären, dass etwas Schweres auf Rädern leichter zu bewegen ist.",
+   "Der Schüler kann auf einem leeren Blatt passend und erkennbar eine schwere Sache mit neu erfundenen Rädern zeichnen."
+  ],
+  "vorher": [
+   {
+    "t": "Gymnastikstäbe, Springseile und ein Rollbrett aus der Turnhalle ausleihen",
+    "tage": 7
+   },
+   {
+    "t": "Probelauf mit einer vollen Kiste auf dem vorgesehenen Boden: Ohne Stäbe muss das Ziehen mit einem Finger deutlich schwerer sein als mit Stäben",
+    "tage": 3
+   },
+   {
+    "t": "Rollenkarten, Räderbilder und Daumenzeichen drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "6 Bahnen mit Kreppband kleben und die Kisten packen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Erzähltext",
+    "art": "text",
+    "text": "Seht euch diese Kiste an. Darin liegen unsere Bücher.\nSie sollen in die Leseecke. Aber die Kiste ist schwer.\nKein Kind darf sie allein tragen, sonst tut der Rücken weh.\nWer hat eine Idee, wie die Bücher trotzdem umziehen können?"
+   },
+   {
+    "id": "k2",
+    "name": "Rollenkarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Ziehen",
+      "r": "",
+      "bild": "zeichen:bewegen"
+     },
+     {
+      "v": "Stab holen",
+      "r": "",
+      "bild": "zeichen:holen"
+     },
+     {
+      "v": "Stab vorn hinlegen",
+      "r": "",
+      "bild": "zeichen:bauen"
+     },
+     {
+      "v": "Schauen und „Rolle!“ rufen",
+      "r": "",
+      "bild": "zeichen:schauen"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Räderbilder",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Einkaufswagen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 80' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M10 15h12l12 40h45l10-30H28'/><path d='M45 25v30M62 25v30'/><circle cx='40' cy='68' r='7'/><circle cx='40' cy='68' r='2' fill='black'/><circle cx='74' cy='68' r='7'/><circle cx='74' cy='68' r='2' fill='black'/></svg>"
+     },
+     {
+      "v": "Sackkarre",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 80' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M20 8h12v60h40'/><rect x='38' y='22' width='30' height='22'/><rect x='38' y='44' width='30' height='22'/><circle cx='30' cy='68' r='9'/><circle cx='30' cy='68' r='2' fill='black'/></svg>"
+     },
+     {
+      "v": "Kinderwagen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 80' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M20 30h55c0 18-10 26-28 26S20 48 20 30z'/><path d='M50 30V10c14 0 25 8 25 20M20 30L10 14H4'/><path d='M35 55l-5 8M60 55l8 8'/><circle cx='28' cy='70' r='7'/><circle cx='28' cy='70' r='2' fill='black'/><circle cx='70' cy='70' r='7'/><circle cx='70' cy='70' r='2' fill='black'/></svg>"
+     },
+     {
+      "v": "Tretroller",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 80' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M22 68h46M68 68L58 12M50 12h18'/><circle cx='18' cy='68' r='9'/><circle cx='18' cy='68' r='2' fill='black'/><circle cx='78' cy='68' r='9'/><circle cx='78' cy='68' r='2' fill='black'/></svg>"
+     },
+     {
+      "v": "Dreirad",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 80' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M30 58h35M30 58l14-28h18M62 30l12 28M40 28h12'/><circle cx='74' cy='58' r='16'/><circle cx='74' cy='58' r='2' fill='black'/><circle cx='30' cy='66' r='9'/><circle cx='30' cy='66' r='2' fill='black'/><circle cx='48' cy='66' r='9'/><circle cx='48' cy='66' r='2' fill='black'/></svg>"
+     },
+     {
+      "v": "Fahrrad",
+      "r": "",
+      "bild": "bilder/sachunterricht/fahrrad.svg"
+     },
+     {
+      "v": "Schlitten",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 80' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M15 62h60c14 0 14-16 6-18M22 40h52M28 40v22M66 40v22'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Daumenzeichen",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "schwer: Daumen runter",
+      "r": "",
+      "bild": "zeichen:schlecht"
+     },
+     {
+      "v": "mittel: Daumen quer",
+      "r": "",
+      "bild": "zeichen:pfeil"
+     },
+     {
+      "v": "leicht: Daumen hoch",
+      "r": "",
+      "bild": "zeichen:gut"
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Die Bücher ziehen um\n\nohne Rollen: Daumen runter\nauf Stäben: Daumen hoch, aber Stäbe holen\nauf Rädern: Daumen hoch\n\nMit Rädern geht es leichter."
+   }
+  ]
+ },
+ "blaetter": []
+}

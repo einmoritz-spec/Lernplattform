@@ -1,0 +1,415 @@
+{
+ "thema": "schulgarten/gartenjahr-klima",
+ "titel": "Sonne, Wind und Tropfen: Unsere Wetteruhr für den Garten",
+ "kurz": "Die Kinder spüren das Wetter draußen, prüfen die Erde mit dem Finger, bauen eine Wetteruhr und entscheiden, ob gegossen wird.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Wettererscheinungen im Garten mit den Sinnen beschreiben und eine Gießentscheidung ableiten",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-sg-8",
+    "t": "vielfältige Sinneserfahrungen im Garten (insbesondere riechen und schmecken) machen und unterschiedliche Wettererscheinungen beschreiben"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, wie das Wetter ist und ob die Pflanzen Wasser brauchen.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach Geräuschen mit den Wetterkarten",
+     "mass": "richtig",
+     "inhalt": "Regen, Wind und Stille",
+     "op": "unterscheiden"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit drei Karten zur Auswahl",
+     "erw": "mit einem eigenen Geräusch für die anderen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "draußen mit Augen, Ohren und Haut",
+     "mass": "in einem passenden Wetterwort",
+     "inhalt": "das Wetter von heute",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Zeigen einer Karte und einem Wort",
+     "erw": "mit einem ganzen Satz über Himmel und Wind"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit dem Finger am Beet",
+     "mass": "sorgfältig",
+     "inhalt": "die Feuchte der Erde",
+     "op": "prüfen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den Wörtern „nass“ oder „trocken“",
+     "erw": "mit einem Vergleich von zwei Stellen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an der Wetteruhr",
+     "mass": "mit einem Grund",
+     "inhalt": "die Entscheidung für oder gegen das Gießen",
+     "op": "treffen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "durch Anklammern der Kanne oder Nicken",
+     "erw": "mit einem Satz mit „weil“ zu einem erzählten Gestern"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Hör mal, welches Wetter",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Lernspiel",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt die Wetterkarten in die Mitte. Alle schließen die Augen.\nMacht Geräusche: mit den Fingerspitzen auf den Tisch trommeln (Regen), langgezogen pusten (Wind), gar nichts (Sonne oder Schnee).\nSagt: „Zeig auf die Karte. Woran hast du es gehört?“\nFragt: „Und welches Wetter ist jetzt draußen? Wir gehen nachsehen.“",
+    "kinder": "Lauschen mit geschlossenen Augen und zeigen auf eine Karte.\nSagen: „Das klopft wie Regen.“\nMerken, dass Sonne und Schnee leise sind und man sie nicht hören kann.\nVermuten das Wetter draußen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Wetterkarten"
+     }
+    ],
+    "kommentar": "Das Spiel weckt die Wetterwörter. Die stille Sonne zeigt, dass Ohren allein nicht reichen und man auch sehen und fühlen muss."
+   },
+   {
+    "phase": "Eine Minute Wetter-Forscher",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Beobachten",
+     "Blitzlicht"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Gibt jedem Kind einen Streifen Kreppband.\nSagt: „Eine Minute still. Halte dein Band hoch, spür deinen Handrücken, schau zum Himmel. Nie in die Sonne schauen.“\nStoppt mit dem Klatschen und fragt reihum: „Ein Wort für das Wetter.“\nWiederholt die Wörter und hält die passende Karte hoch.",
+    "kinder": "Halten das Band in die Luft und schauen, ob es sich bewegt.\nSpüren warm oder kalt.\nSagen ein Wort: „warm“, „kühl“, „windig“, „grau“, „blau“, „nass“, „trocken“.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Wetterkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "24 Streifen Kreppband, je etwa 30 cm"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die Stille bündelt die Sinne. Ein Wort je Kind hält die Runde kurz und gibt jedem eine Stimme."
+   },
+   {
+    "phase": "Fingerprobe am Beet",
+    "min": 6,
+    "soz": [
+     "pa"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Vormachen",
+     "Erkunden"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Macht vor: Finger bis zum ersten Knick in die Erde stecken, herausziehen, anschauen.\nSagt: „Klebt Erde dran und sie ist dunkel, ist sie feucht. Rieselt sie hell ab, ist sie trocken.“\nFragt jedes Paar: „Feucht oder trocken?“",
+    "kinder": "Stecken nebeneinander den Finger in die Erde und zeigen ihn dem Partnerkind.\nSagen „feucht“ oder „trocken“.\nStreifen die Erde ab, waschen die Hände beim Hineingehen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "markierte Stelle im Beet für 12 Paare, Eimer mit Wasser und Handtuch"
+     }
+    ],
+    "kommentar": "Der Finger zeigt, was man oben nicht sieht: Unter einer trockenen Kruste kann die Erde noch feucht sein."
+   },
+   {
+    "phase": "Unsere Wetteruhr entsteht",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Gibt jeder der fünf Gruppen ein großes Tortenstück aus Pappe und eine Wetterkarte.\nSagt: „Jedes Kind malt ein Zeichen zu eurem Wetter auf einen kleinen Zettel und klebt es auf euer Stück.“\nLegt die fünf Stücke zum Kreis zusammen, klebt sie auf eine Pappscheibe und befestigt den Zeiger mit der Klammer.",
+    "kinder": "Malen je ein Zeichen: Tropfen, Sonne, Wolke, wehendes Band, Schneeflocke.\nKleben die Zettel auf das Stück und bringen es zur Mitte.\nSagen: „Unser Feld ist der Regen.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Wetterkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "5 Tortenstücke (Fünftel eines Kreises, 70 cm Durchmesser), 1 Pappscheibe, Zeiger, 1 Musterbeutelklammer"
+     },
+     {
+      "typ": "frei",
+      "name": "je Kind 1 Zettel etwa 7 x 7 cm, Stifte, Kleber"
+     }
+    ],
+    "kommentar": "Jedes Kind trägt ein eigenes Zeichen bei. Die Uhr gehört damit allen und wird eher weitergeführt.",
+    "auftrag": [
+     "9 Minuten",
+     "Male ein Zeichen für euer Wetter und klebe es auf.",
+     "In der Gruppe, jedes Kind ein Zettel",
+     "Wetterkarte der Gruppe als Vorlage",
+     "Fertig, wenn alle Zettel kleben.",
+     "Alle zeigen auf ihr Zeichen",
+     "Feld der Wetteruhr"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Malt das Zeichen nach der Karte."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Malt zum Zeichen, was man bei diesem Wetter im Garten sieht, zum Beispiel eine Pfütze auf dem Beet."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Gießen oder nicht?",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Ein Kind stellt den Zeiger auf das Wetter von heute und sagt es.\nFragt: „Unsere Erde war … Brauchen die Pflanzen heute Wasser?“ Entscheidet mit Daumen. Ein Kind klammert die Kannen-Karte an oder legt sie weg.\nErzählt: „Stellt euch vor, gestern hat es den ganzen Tag geregnet, heute scheint die Sonne.“\nBestimmt den Wetterdienst für morgen (zwei Kinder).",
+    "kinder": "Stellen den Zeiger und sagen das Wetter.\nZeigen mit dem Daumen: gießen oder nicht.\nBegründen: „Nicht gießen, weil die Erde noch nass ist.“\nMerken sich den Wetterdienst.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Gießzeichen"
+     },
+     {
+      "typ": "frei",
+      "name": "Wetteruhr, 1 Wäscheklammer, 1 Gießkanne"
+     }
+    ],
+    "kommentar": "Die Entscheidung macht aus dem Beschreiben eine Gartenhandlung. Das erzählte Gestern zeigt, dass die Sonne allein nicht entscheidet.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zeigt mit Daumen und klammert die Kanne an."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Begründet für das erzählte Gestern mit „weil“."
+     }
+    ]
+   }
+  ],
+  "material": "5 Tortenstücke aus Pappe (Fünftel eines Kreises mit 70 cm Durchmesser), 1 Pappscheibe, 1 Zeiger aus Pappe, 1 Musterbeutelklammer, 1 Wäscheklammer\nJe Kind: 1 Zettel 7 x 7 cm, Stifte, Kleber, 1 Streifen Kreppband (30 cm)\nDraußen: markierte Stelle am Beet, Eimer mit Wasser, Handtuch, 1 Gießkanne",
+  "notizen": "Didaktischer Schwerpunkt\n– Kern: Wetter nimmt man mit Augen, Ohren und Haut wahr. Es entscheidet mit, ob die Pflanzen heute Wasser brauchen.\n– Keine Jahreszeiten, keine Messwerte, keine Zahlen.\nDifferenzierung\n– Basis: Karte zeigen und ein Wort sagen, Feuchte mit „nass“ oder „trocken“.\n– Erweitert: eigenes Geräusch, ganze Sätze, Begründung mit „weil“.\n– Alle gehen hinaus, prüfen die Erde und bauen mit.\nSicherheit\n– Nie direkt in die Sonne schauen. Bei Gewitter bleibt die Klasse drinnen.\n– Nur an der markierten Stelle in die Erde greifen. Kleine Wunden vorher abkleben, danach Hände waschen.\nWenn die Zeit knapp wird\n– Die Lehrkraft klebt die Zeichen in einer späteren Freiarbeit mit den Kindern auf, die Uhr wird mit den fünf Karten gelegt.\nPlan B\n– Bei Dauerregen am offenen Fenster beobachten und die Fingerprobe in zwei Schalen (gegossen, trocken) machen.\nWeiterführen\n– Jeden Morgen stellt der Wetterdienst den Zeiger. Gegossen wird am Morgen, wenn die Erde trocken ist.",
+  "sachanalyse": "Wetter und Pflanzen\n– Wetter und Klima wirken direkt auf Licht, Wasser und Wärme und damit auf Blüte und Entwicklung der Pflanzen [[lanuvns]] [[lkb 147]]\n– Wasser verdunstet über offenem Wasser und feuchtem Boden [[lkb 161]]\n– Kühlt feuchte Luft ab, entstehen Wolken und Niederschlag [[lkb 161]]\nGießen und sparen\n– Gegossen wird am besten am Morgen und nicht in der prallen Sonne [[lkb 161]]\n– Ein Mulch aus Rasenschnitt hält das Wasser länger im Boden [[gaf 48]]\n– Wann im Garten was zu tun ist, richtet sich auch nach dem Wetter [[lkb 185]]\nGarten im Wandel\n– Im Garten zeigt sich der Klimawandel an heißen trockenen oder sehr nassen Sommern, milden Wintern und Stürmen [[nabkg]]\n– Der Schulgarten eignet sich gut, um Abläufe in der Zeit bewusst wahrzunehmen [[lkb 159]]",
+  "lernvoraussetzungen": "Die Kinder kennen die Wörter Sonne, Regen und Wind und haben draußen schon Wetter erlebt. Lesen und Schreiben sind nicht nötig.",
+  "lv": {
+   "vw": [
+    {
+     "t": "still werden und eine Minute lauschen",
+     "kb": "selbst",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "Wetterwörter wie warm, kalt, nass verwenden",
+     "kb": "sach",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "zu zweit an einer Stelle arbeiten",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Wenn die Sonne scheint, muss man immer gießen."
+    },
+    {
+     "t": "Ist die Erde oben hell, ist sie überall trocken."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Bildkarten und Einwortantworten für Kinder mit wenig Sprache",
+     "art": "diff"
+    },
+    {
+     "t": "Begründen mit „weil“ für sprachlich sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Wetterwörter mit Geste einführen und wiederholen",
+     "art": "sprache"
+    },
+    {
+     "t": "Zwei Schalen mit Erde als Ersatz bei Regen",
+     "art": "material"
+    },
+    {
+     "t": "Kurze Phasen mit Wechsel zwischen drinnen und draußen",
+     "art": "methode"
+    },
+    {
+     "t": "Weg nach draußen und Händewaschen vorher besprechen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können nach Geräuschen mit den Wetterkarten richtig Regen, Wind und Stille unterscheiden.",
+   "Die Schülerinnen und Schüler können draußen mit Augen, Ohren und Haut in einem passenden Wetterwort das Wetter von heute beschreiben.",
+   "Die Schülerinnen und Schüler können mit dem Finger am Beet sorgfältig die Feuchte der Erde prüfen.",
+   "Die Schülerinnen und Schüler können an der Wetteruhr mit einem Grund die Entscheidung für oder gegen das Gießen treffen."
+  ],
+  "vorher": [
+   {
+    "t": "Tortenstücke, Scheibe und Zeiger aus Pappe schneiden",
+    "tage": 7
+   },
+   {
+    "t": "Wetterkarten und Gießzeichen drucken und schneiden, Zettel und Kreppbandstreifen vorbereiten",
+    "tage": 1
+   },
+   {
+    "t": "Stelle am Beet markieren, Wettervorhersage ansehen, Eimer mit Wasser und Handtuch bereitstellen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Wetterkarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Sonne",
+      "r": "",
+      "bild": "zeichen:sonne"
+     },
+     {
+      "v": "Wolken",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='3' stroke-linecap='round'%3E%3Cpath d='M25 68h52a15 15 0 0 0 0-30 22 22 0 0 0-42-6 18 18 0 0 0-10 36z'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Regen",
+      "r": "",
+      "bild": "zeichen:wasser"
+     },
+     {
+      "v": "Wind",
+      "r": "",
+      "bild": "zeichen:wind"
+     },
+     {
+      "v": "Schnee",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='3' stroke-linecap='round'%3E%3Cpath d='M50 12v76M17 31l66 38M17 69l66-38M42 18l8 8 8-8M42 82l8-8 8 8'/%3E%3C/svg%3E"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Gießzeichen",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Gießen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='3' stroke-linecap='round'%3E%3Cpath d='M28 42h38v40H28zM66 52l24-18M84 30l12 9M28 50C8 50 8 74 28 72M36 42c2-16 22-16 24 0'/%3E%3C/svg%3E"
+     }
+    ]
+   }
+  ]
+ },
+ "blaetter": []
+}

@@ -1,0 +1,490 @@
+{
+ "thema": "schulgarten/faerbe-faser-oelpflanzen",
+ "titel": "Ein Armband aus Brennnesseln, ganz ohne Brennen",
+ "kurz": "Die Kinder lösen Fasern aus trockenen Brennnesselstängeln, drehen daraus eine Schnur, prüfen ihre Stärke und knoten ein Armband.",
+ "klasse": "2",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Aus Brennnesselstängeln Fasern gewinnen und mit diesem Naturmaterial ein Armband gestalten",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-sg-6",
+    "t": "mit Naturmaterial gärtnerisch gestalten (z. B. Naturmandalas, Erntedankkorb, Gestecke, Pflanzendruck, Ostergras, Kresse-Ei)"
+   }
+  },
+  "kinderziel": "Heute hole ich Fäden aus einer Brennnessel und drehe mir ein Armband.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an Wollfaden, Stoffrest und trockenem Stängel",
+     "mass": "durch Fühlen und Zupfen",
+     "inhalt": "die Stelle, an der ein Faden steckt,",
+     "op": "zeigen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit Zeigen und dem Satz „Hier ist ein Faden.“",
+     "erw": "mit dem Sortieren nach Pflanze oder Tier"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Handschuhen und Rundholz",
+     "mass": "sorgsam",
+     "inhalt": "lange Faserstreifen aus einem Brennnesselstängel",
+     "op": "lösen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "an einem vorgequetschten Stängel mit Bildkarte",
+     "erw": "an einem zweiten Stängel mit möglichst langen Streifen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "zu zweit oder am Klemmbrett",
+     "mass": "gleichmäßig",
+     "inhalt": "aus den Fasern eine gedrehte Schnur",
+     "op": "herstellen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "am Klemmbrett, das ein Ende festhält",
+     "erw": "mit dem Partnerkind, zwei Schnüre nacheinander"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach der Zugprobe",
+     "mass": "in einem Satz mit „weil“",
+     "inhalt": "den Unterschied zwischen dünner Faser und Schnur",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Die Schnur hält mehr, weil …“",
+     "erw": "mit einer vorher geäußerten und dann geprüften Vermutung zu einer doppelt so dicken Schnur"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Wo steckt ein Faden?",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Erkunden",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Gibt drei Körbchen herum: Wollfaden, Stoffrest aus Leinen oder Baumwolle mit Fransenkante, trockener Brennnesselstängel ohne Blätter (nur mit Handschuh).\nFragt: „In welchem steckt ein Faden?“\nLässt am Stoffrest einen Faden herausziehen.\nErzählt: „Wolle kommt vom Schaf. Dieser Stoff kommt aus einer Pflanze. Und der Stängel war eine Brennnessel. Ich glaube, da ist etwas für ein Armband drin.“",
+    "kinder": "Fühlen, zupfen und vermuten.\nZiehen Fäden aus dem Stoffrest.\nÄußern zum Beispiel: „Im Stängel ist doch Holz.“, „Brennnesseln brennen!“\nBeantworten: „Wie könnte man an den Faden kommen?“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "3 Körbchen: Wollfäden, Stoffreste, 3 trockene Stängel mit Handschuh"
+     }
+    ],
+    "kommentar": "Der Zweifel am Stängel trägt durch die Stunde. Der bekannte Faden im Stoff zeigt, wonach die Kinder suchen."
+   },
+   {
+    "phase": "Den Stängel weich klopfen und öffnen",
+    "min": 14,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Vormachen",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Zeigt Regel und Schritte: Handschuhe an, Stängel auf die Zeitung, mit dem Rundholz von unten nach oben flach rollen und drücken, nicht schlagen.\nÖffnet den flachen Stängel mit dem Daumennagel längs und klappt ihn auf.\nFragt beim Rundgang: „Was ist außen? Was ist innen?“",
+    "kinder": "Rollen abwechselnd: ein Kind drückt, das andere dreht den Stängel weiter.\nÖffnen ihren Stängel längs.\nBeschreiben: außen eine dünne grüne oder braune Haut, innen helles, hartes Holz.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Schrittkarten Faser"
+     },
+     {
+      "typ": "frei",
+      "name": "je Kind Handschuhe und 1 Stängel, je Paar 1 Rundholz, Zeitung"
+     }
+    ],
+    "kommentar": "Rollen statt Schlagen schont die Fasern und bleibt in der Lautstärke erträglich.",
+    "auftrag": [
+     "14 Minuten",
+     "Rolle deinen Stängel flach und öffne ihn längs.",
+     "Zu zweit, jedes Kind an seinem Stängel",
+     "Schrittkarten mit Bildern",
+     "Fertig, wenn dein Stängel offen liegt.",
+     "Partnerkind schaut, ob er der Länge nach offen ist",
+     "Brennnesselstängel öffnen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Die Lehrkraft hat den Stängel schon angequetscht. Das Kind rollt nach und öffnet ihn an der angefangenen Stelle."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Rollt den ganzen Stängel selbst und versucht, ihn in einem Zug zu öffnen."
+     }
+    ]
+   },
+   {
+    "phase": "Holz heraus, Faser behalten",
+    "min": 18,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Vormachen",
+     "Beobachten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Macht vor: Das Holz in kurzen Stücken nach innen knicken und herausheben. Die Haut bleibt als langer Streifen übrig.\nFeuchtet die Streifen mit dem nassen Lappen an.\nSammelt kurz: „Wessen Streifen ist am längsten?“ Legt ihn an das Lineal.",
+    "kinder": "Knicken alle paar Zentimeter, brechen das Holz heraus und ziehen die Streifen ab.\nTeilen breite Streifen in zwei schmale.\nLegen die Streifen nebeneinander auf den feuchten Lappen. Wer früh fertig ist, hilft dem Partnerkind beim Halten.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Schrittkarten Faser"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar 1 feuchter Lappen, 1 Lineal, Schale für Holzreste"
+     }
+    ],
+    "kommentar": "Kurze Knickstellen verhindern, dass der Faserstreifen reißt. Anfeuchten macht ihn biegsam zum Drehen."
+   },
+   {
+    "phase": "Die Schnur dreht sich selbst",
+    "min": 22,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Vormachen",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Legt 3 bis 4 schmale Streifen zum Bündel (etwa 60 cm) und knotet beide Enden.\nZeigt mit einem Kind: Jedes fasst ein Ende. Beide drehen aus ihrer Sicht nach rechts, wie beim Aufziehen. Das Bündel bleibt gespannt.\nSagt: „Dreht, bis es sich beim Lockerlassen kringeln will.“\nDann nimmt ein Kind beide Enden fest zusammen, das andere fasst die Mitte, zieht sie straff und lässt los. Staunen, dann die Enden verknoten.",
+    "kinder": "Bündeln und knoten.\nDrehen zu zweit, prüfen durch kurzes Lockerlassen.\nLegen die Enden zusammen, lassen die Mitte los und beobachten, wie sich die beiden Hälften umeinander wickeln.\nFertigen so eine Schnur für jedes der beiden Kinder.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Schrittkarten Schnur"
+     },
+     {
+      "typ": "frei",
+      "name": "Faserstreifen, je Paar 1 Klemmbrett"
+     }
+    ],
+    "kommentar": "Beim Zusammenlegen drehen sich beide Hälften gegeneinander und halten sich gegenseitig fest. Die Kinder sehen das, bevor man es erklärt.",
+    "auftrag": [
+     "22 Minuten",
+     "Dreht aus euren Fasern zwei Schnüre.",
+     "Zu zweit, erst Schnur für das eine, dann für das andere Kind",
+     "Schrittkarten, Lehrkraft zeigt am Tisch",
+     "Fertig, wenn zwei Schnüre nicht mehr aufgehen.",
+     "Schnur kurz schütteln: Sie bleibt gedreht",
+     "Schnur aus Brennnesselfasern"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Ein Ende klemmt im Klemmbrett, das Kind dreht allein. Zum Zusammenlegen hilft das Partnerkind."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Dreht mit dem Partnerkind und legt aus übrigen Streifen oder einem Reservestängel noch eine Schnur aus doppelt so vielen Streifen an. Sie kommt in die Zugprobe."
+     }
+    ]
+   },
+   {
+    "phase": "Zugprobe mit Eimerchen",
+    "min": 10,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch",
+     "Beobachten"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Gibt jeder Sechsergruppe ein Eimerchen und ein Handtuch. Zeigt: Faser durch den Henkel fädeln, ein Kind hält beide Enden fest in der Faust, das Eimerchen schwebt eine Handbreit über dem Tisch.\nFragt: „Was reißt zuerst: eine dünne Faser oder die Schnur?“\nLässt einzeln Kastanien hineinlegen und mitzählen. Schreibt die Zahlen an.",
+    "kinder": "Vermuten mit Daumen.\nPrüfen erst eine Faser so dünn wie ein Nähfaden, dann eine Schnur und legen nacheinander Kastanien ein.\nZählen laut, bis es reißt oder der Eimer voll ist, und vergleichen die Zahlen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Sechsergruppe 1 Eimerchen mit Henkel, Kastanien oder Steine, 1 Handtuch"
+     }
+    ],
+    "kommentar": "Die Schnur wird nur durchgefädelt und bleibt für das Armband heil. Gleicher Eimer, gleiche Kastanien: Nur die Schnur ändert sich. So wird die Behauptung, Drehen mache stark, geprüft.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt die Kastanien ein und zählt."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Sagt vorher eine Zahl für die doppelt so dicke Schnur und prüft sie."
+     }
+    ]
+   },
+   {
+    "phase": "Armband knoten und aufräumen",
+    "min": 8,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Zeigt an der Tafel: Schnur ums Handgelenk, ein Finger Platz, doppelter Knoten.\nVerteilt Aufräumämter: Holzreste in den Kompost, Zeitung falten, Handschuhe sammeln.",
+    "kinder": "Knoten dem Partnerkind das Armband locker um.\nRäumen nach Amt auf und waschen die Hände.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Schere (nur Lehrkraft), Eimer für Holzreste"
+     }
+    ],
+    "kommentar": "Das Produkt am Handgelenk macht das Ergebnis mitnehmbar. Ein Finger Platz verhindert, dass es einschneidet."
+   },
+   {
+    "phase": "Reflexion: Vom Stängel zum Faden",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Blitzlicht"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Legt Stängel, Fasern, Schnur und Armband in eine Reihe und lässt Kinder sie ordnen und benennen.\nFragt: „Warum hält die Schnur mehr als eine dünne Faser?“\nZeigt noch einmal den Stoffrest: „Was weißt du jetzt über ihn?“",
+    "kinder": "Ordnen die vier Dinge.\nSagen: „Weil viele Fasern zusammen ziehen.“, „Weil sie umeinander gedreht sind.“\nVergleichen: „Im Stoff sind auch gedrehte Fäden.“\nSagen ein Wort, wie sich das Drehen angefühlt hat.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Stängel, Faserstreifen, 1 Schnur, 1 Armband, 1 Stoffrest"
+     }
+    ],
+    "kommentar": "Die Reihe sichert den Weg von der Pflanze zum Gegenstand und führt zurück zur Einstiegsfrage."
+   }
+  ],
+  "material": "Je Kind: 1 Paar Gartenhandschuhe in Kindergröße, 1 trockener Brennnesselstängel (mindestens 80 cm), Reserve 16 Stängel\nJe Paar: 1 Rundholz (Besenstielstück, 30 cm), 1 feuchter Lappen, Zeitung, 1 Klemmbrett, 1 Lineal\nJe Sechsergruppe: 1 Eimerchen mit Henkel, etwa 80 Kastanien oder kleine Steine, 1 Handtuch\nEinstieg: Wollfäden, Stoffreste aus Leinen oder Baumwolle",
+  "notizen": "Didaktischer Schwerpunkt\n– Kern: In manchen Stängeln stecken lange Fasern. Gedreht werden sie zu einer festen Schnur.\n– Die Fasergewinnung bleibt rein mechanisch. Kochen und Laugen kommen nicht vor.\nDifferenzierung\n– Basis: angequetschter Stängel, Klemmbrett als dritte Hand.\n– Erweitert: ganzer Stängel, doppelt dicke Schnur mit Vorhersage.\n– Alle lösen Fasern, drehen und tragen ein Armband.\nSicherheit\n– Handschuhe bis zum Ende der Faserarbeit. Auch trockene Stängel können noch pieksen.\n– Keine Natronlauge, keine Soda, kein Topf. Die Schere führt nur die Lehrkraft.\n– Beim Zugversuch bleiben Füße und Hände weg vom Raum unter dem Eimer. Der Eimer schwebt höchstens eine Handbreit über dem Tisch mit dem Handtuch.\n– Rundhölzer werden gerollt, nie geschwungen.\nWenn die Zeit knapp wird\n– Nur eine Schnur je Paar. Die Zugprobe macht die Lehrkraft vorn für alle.\nPlan B\n– Reißen die Streifen ständig, mit vorbereiteten Faserbündeln weiterarbeiten. Halten sie beim Zugversuch alle, statt Kastanien zu zweit vorsichtig ziehen und vergleichen.\nFrühe Kinder\n– Aus den Reststreifen eine kleine Schnur für ein Lesezeichen drehen.",
+  "sachanalyse": "Fasern aus Pflanzen\n– Für die Fasergewinnung in der Schule kann man die Große Brennnessel (Urtica dioica) verwenden [[lkbm 4.27]]\n– Aus einer Zuchtform, der Fasernessel, wird noch heute Nesselgewebe hergestellt [[lkbm 4.27]]\n– Leinen, Nessel und Baumwolle sind Stoffe aus pflanzlicher Zellulose [[lkb 106]]\n– Wolle und Seide kommen dagegen von Tieren und bestehen aus Eiweiß [[lkb 106]]\nAndere Faserpflanzen\n– Baumwolle und die meisten anderen genutzten Faserpflanzen wachsen bei uns nicht [[lkb 106]]\n– Hanf darf aus gesetzlichen Gründen nicht in den Schulgarten [[lkb 106]]\n– Lein lässt sich nur mit Mühe zu Fasern verarbeiten und dient im Schulgarten vor allem als Blickfang [[lkb 106–107]]\nSicherheit\n– Das chemische Aufschließen mit Lauge verlangt Schutzbrille, Schutzkleidung und Handschuhe [[lkbm 4.27]]\n– Ätzende Stoffe sind bis Klasse 4 für Kinder ausgeschlossen [[risu]]",
+  "lernvoraussetzungen": "Die Kinder können kurze Sätze lesen, mit Partner arbeiten und kennen die Brennnessel als Pflanze, die brennt. Knoten gelingen mit Hilfe.",
+  "lv": {
+   "vw": [
+    {
+     "t": "einfache Knoten binden oder mit Hilfe binden",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "zu zweit absprechen, wer hält und wer dreht",
+     "kb": "selbst",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "Fühlwörter wie hart, weich, rau verwenden",
+     "kb": "sach",
+     "tz": [
+      1,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "In einem Stängel ist nur Holz, Fäden gibt es nur bei Wolle."
+    },
+    {
+     "t": "Eine dicke Schnur ist fest, weil sie dick ist, das Drehen ist egal."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Angequetschter Stängel und Klemmbrett für Kinder mit Unterstützungsbedarf",
+     "art": "diff"
+    },
+    {
+     "t": "Doppelt dicke Schnur mit Vorhersage für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter Stängel, Faser, Schnur beim Handeln sprechen und anschreiben",
+     "art": "sprache"
+    },
+    {
+     "t": "Stängel früh genug ernten und trocknen, Reserve bereithalten",
+     "art": "material"
+    },
+    {
+     "t": "Jeden Schritt erst vormachen, dann die Karte hängen lassen",
+     "art": "methode"
+    },
+    {
+     "t": "Eine helfende erwachsene Person für das Knoten anfragen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können an Wollfaden, Stoffrest und trockenem Stängel durch Fühlen und Zupfen die Stelle, an der ein Faden steckt, zeigen.",
+   "Die Schülerinnen und Schüler können mit Handschuhen und Rundholz sorgsam lange Faserstreifen aus einem Brennnesselstängel lösen.",
+   "Die Schülerinnen und Schüler können zu zweit oder am Klemmbrett gleichmäßig aus den Fasern eine gedrehte Schnur herstellen.",
+   "Die Schülerinnen und Schüler können nach der Zugprobe in einem Satz mit „weil“ den Unterschied zwischen dünner Faser und Schnur beschreiben."
+  ],
+  "vorher": [
+   {
+    "t": "Lange Brennnesselstängel (mindestens 80 cm) im Spätsommer oder Herbst mit Handschuhen schneiden, Blätter abstreifen, luftig trocknen",
+    "tage": 28
+   },
+   {
+    "t": "Selbst einen Stängel aufarbeiten, eine Schnur drehen und die Zugprobe machen: Eine dünne Faser muss vor dem vollen Eimer reißen, die Schnur muss deutlich mehr halten. Klappt das nicht, schwerere Gewichte wählen.",
+    "tage": 7
+   },
+   {
+    "t": "Gartenhandschuhe in Kindergröße sammeln, Eltern nach Brennnesselallergien fragen",
+    "tage": 7
+   },
+   {
+    "t": "Stängel für die Basis-Kinder mit dem Rundholz anquetschen, Schrittkarten drucken",
+    "tage": 1
+   },
+   {
+    "t": "Eimerchen und Kastanien je Gruppe bereitstellen, Lappen anfeuchten",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Schrittkarten Faser",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "1 Handschuhe an",
+      "r": "",
+      "bild": "zeichen:fuehlen"
+     },
+     {
+      "v": "2 Stängel flach rollen",
+      "r": "",
+      "bild": "zeichen:bewegen"
+     },
+     {
+      "v": "3 Längs öffnen",
+      "r": "",
+      "bild": "bilder/schulgarten/fibel/brennnessel.webp"
+     },
+     {
+      "v": "4 Holz knicken und herausheben. Streifen abziehen.",
+      "r": "",
+      "bild": "zeichen:pflanze"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Schrittkarten Schnur",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "1 Streifen bündeln, beide Enden knoten",
+      "r": "",
+      "bild": "zeichen:bauen"
+     },
+     {
+      "v": "2 Jedes Kind dreht sein Ende nach rechts",
+      "r": "",
+      "bild": "zeichen:zuzweit"
+     },
+     {
+      "v": "3 Mitte halten, Enden zusammen",
+      "r": "",
+      "bild": "zeichen:tauschen"
+     },
+     {
+      "v": "4 Loslassen. Enden verknoten.",
+      "r": "",
+      "bild": "zeichen:gut"
+     }
+    ]
+   }
+  ]
+ },
+ "blaetter": []
+}

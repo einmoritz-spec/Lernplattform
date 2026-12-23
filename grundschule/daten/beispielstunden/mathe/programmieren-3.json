@@ -1,0 +1,548 @@
+{
+ "thema": "mathe/programmieren",
+ "titel": "Erst Seife, dann Wasser? Unsere Bilderanleitung fürs Waschbecken",
+ "kurz": "Die Kinder ordnen Bildkarten zum Händewaschen, spielen die Anleitung eines anderen Paares genau nach und prüfen, was getauscht werden darf.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "die Schritte eines Alltagsablaufs nach mündlicher Anweisung in eine Reihenfolge legen und genau ausführen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Raum und Form",
+   "quelle": {
+    "id": "th26-m-16",
+    "t": "Objekte nach mündlicher Anweisung anordnen"
+   }
+  },
+  "amk": [
+   "Mathematisch kommunizieren",
+   "Mathematisch darstellen"
+  ],
+  "kinderziel": "Heute lege ich die Schritte so, dass jemand anderes genau danach die Hände waschen kann.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit den Bildkarten",
+     "mass": "in einer sinnvollen Reihenfolge",
+     "inhalt": "die Schritte des Händewaschens",
+     "op": "legen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit vier Karten",
+     "erw": "mit allen acht Karten"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Becken beim Trockenspiel",
+     "mass": "genau nach den Karten",
+     "inhalt": "eine Anleitung eines anderen Paares",
+     "op": "ausführen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit Vorlesen des Kartenwortes durch das Partnerkind",
+     "erw": "und zeigen, wo ein Schritt fehlt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an zwei Schritten der eigenen Folge",
+     "mass": "mit den Wörtern „vorher“ oder „nachher“",
+     "inhalt": "das Tauschen",
+     "op": "begründen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit den Fingern „erst, dann, zuletzt“",
+     "erw": "ob Tauschen geht und was dann passiert"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "auf der freien Karte",
+     "mass": "mit einem Bild",
+     "inhalt": "einen fehlenden Schritt",
+     "op": "ergänzen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen am eigenen Arm, wo der Schritt hingehört",
+     "erw": "durch Malen und Einordnen an die richtige Stelle"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Die falsche Waschmaschine",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vormachen",
+     "Stummer Impuls"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Stellt Waschschüssel, Wasserkrug, Seife und Handtuch in die Mitte und legt die großen Karten in falscher Reihenfolge in eine Reihe.\nLiest den Erzähltext und macht Karte für Karte nach, ohne zu lachen.\nWenn die Kinder rufen, bleibt sie mit Seifenhänden stehen: „Was habe ich falsch gemacht? Ich habe doch genau das gemacht, was da liegt.“",
+    "kinder": "Schauen zu und lachen.\nRufen: „Erst muss Wasser!“ „Du kannst nicht abspülen, der Hahn ist zu!“\nZeigen auf die Karte, die an die falsche Stelle gekommen ist.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Waschkarten groß für den Kreis"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Erzähltext für den Einstieg"
+     },
+     {
+      "typ": "frei",
+      "name": "Waschschüssel, Krug mit Wasser, Flüssigseife, Handtuch"
+     }
+    ],
+    "kommentar": "Der Fehler liegt sichtbar in der Reihenfolge, nicht in der Person. So wird klar, dass eine Anleitung genau befolgt wird."
+   },
+   {
+    "phase": "Unsere Reihenfolge legen",
+    "min": 10,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Gibt jedem Paar einen Umschlag mit den Karten ohne „Ärmel hoch“.\nSagt: „Legt von links nach rechts. Sprecht dabei: erst, dann, zuletzt.“\nGeht herum und lässt Paare mit dem Finger über die Reihe fahren.\nFragt: „Was kommt ganz am Anfang?“",
+    "kinder": "Legen die Bilder in eine Reihe und sprechen die Schritte.\nZeigen mit dem Finger und sagen: „Erst Hahn auf, dann nass.“\nPaare mit freier Zeit legen die Jackenkarten.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Waschkarten für die Paare"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Jackenkarten zum Weiterdenken"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die Bildzeichen tragen die Bedeutung, sodass niemand lesen muss. Die Sprechformel verbindet die Reihenfolge mit Wörtern.",
+    "auftrag": [
+     "10 Minuten",
+     "Legt die Bilder in eine gute Reihenfolge.",
+     "Zu zweit",
+     "Die Bilder und die Wörter erst, dann, zuletzt",
+     "Fertig, wenn alle Karten liegen und ihr sie ansagen könnt.",
+     "Mit dem Finger einmal mitlesen",
+     "Waschkarten legen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Vier Karten: Hände nass, Seife, abspülen, abtrocknen. Dazu die Finger zeigen: erst, dann, zuletzt."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Alle sieben Karten ohne „Ärmel hoch“. Wer fertig ist, legt die Jackenkarten."
+     }
+    ]
+   },
+   {
+    "phase": "Tauschprobe: Ich tue, was du sagst",
+    "min": 10,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Rollenspiel",
+     "Beobachten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Setzt je zwei Paare zusammen: „Ein Paar sagt die Schritte an. Das andere Paar wäscht in der Luft genau das und nichts anderes.“\nMacht mit einem Paar einen Schritt vor.\nNach vier Minuten: „Tauschen.“\nFragt: „War etwas vergessen? Was war es?“",
+    "kinder": "Ein Paar zeigt auf jede Karte und sagt den Schritt.\nDas andere Paar spielt trocken: dreht den Hahn auf, reibt die Seife.\nRufen: „Da fehlt Hahn zu!“\nVerbessern ihre Reihe.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Waschkarten für die Paare"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Alle spielen, keines wartet lange. Ein fehlender Schritt fällt beim Nachmachen auf, nicht beim Ansehen.",
+    "auftrag": [
+     "2 Runden zu je 4 Minuten",
+     "Sagt an und macht genau nach.",
+     "Zwei Paare zusammen",
+     "Die Karten",
+     "Fertig, wenn beide Paare einmal angesagt und einmal gespielt haben.",
+     "Das spielende Paar zeigt, was fehlt.",
+     "Tauschprobe"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Sagen mit den vier Karten an und spielen nach."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Sagen alle Karten an und lassen beim zweiten Mal heimlich eine weg, das andere Paar findet sie."
+     }
+    ]
+   },
+   {
+    "phase": "Darf man tauschen? Und was fehlt?",
+    "min": 10,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Versuch",
+     "Tafelbild entwickeln",
+     "Vormachen"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Macht zwei Schritte mit Wasser vor: erst Seife, dann nass; danach erst nass, dann Seife. Fragt: „Geht beides?“\nLegt „abtrocknen“ vor „abspülen“: „Und das?“\nHält die leere Karte hoch: „Vor dem Waschen machen wir noch etwas. Zeigt es an euch.“\nGibt jedem Paar die Karte zum Malen und einen Papierstreifen zum Aufkleben.",
+    "kinder": "Beobachten und vergleichen den Schaum.\nSagen: „Vorher nass geht gut.“ „Abtrocknen kommt erst nachher.“\nSchieben die Ärmel hoch.\nMalen die Ärmelkarte, legen sie an den Anfang und kleben die Reihe auf den Streifen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Waschkarten für die Paare"
+     },
+     {
+      "typ": "frei",
+      "name": "12 Papierstreifen 15 × 90 cm, Klebestifte, Buntstifte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild und Lösung"
+     }
+    ],
+    "kommentar": "Nicht jeder Schritt ist fest. Der Vergleich zeigt, dass man manches tauschen darf und anderes nicht."
+   },
+   {
+    "phase": "Reflexion: Unser Schild am Becken",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Wählt mit den Kindern einen Streifen aus und hängt ihn ans Waschbecken.\nBittet zwei Kinder, einmal genau danach die Hände zu waschen, alle anderen lesen mit den Bildern mit.\nFragt: „Was passiert, wenn man die Reihenfolge ändert?“\nDaumenprobe: „Ich kann erklären, was zuerst kommt.“",
+    "kinder": "Wählen einen Streifen.\nSehen zu und sagen die Schritte mit.\nAntworten: „Dann klappt es nicht.“ „Seifenhände am Handtuch.“\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "ausgewählter Papierstreifen, Klebeband"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild und Lösung"
+     }
+    ],
+    "kommentar": "Die Anleitung bekommt einen echten Ort und wird später beim Waschen wieder gebraucht."
+   }
+  ],
+  "material": "1 Waschschüssel, 1 Krug mit lauwarmem Wasser, Flüssigseife, 2 Handtücher, 1 Waschbecken mit Platz für den Streifen\n12 Umschläge (je Paar) mit den Waschkarten, 12 Papierstreifen 15 × 90 cm, Klebestifte, Buntstifte, Klebeband",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine Anleitung ist eine Folge von Schritten: Was zuerst kommt, ändert das Ergebnis, und es darf keiner fehlen.\n– Fachwörter wie Algorithmus sind hier nicht nötig. Die Kinder sagen Schritt, erst, dann, zuletzt.\nDifferenzierung\n– Basis: vier Karten und „erst, dann, zuletzt“ mit den Fingern. Erweitert: eine Karte weglassen lassen, Jackenkarten.\n– Alle spielen und sagen an.\nSicherheit\n– Nasse Stellen am Boden sofort wischen. Seife nicht in Augen oder Mund.\n– Kinder mit empfindlicher Haut spielen trocken oder waschen nur mit Wasser.\nWenn die Zeit knapp wird\n– Die Streifen erst am Folgetag kleben, heute nur eine Reihe an der Tafel legen.",
+  "sachanalyse": "Schritt für Schritt\n– Eine ausführbare Vorschrift aus eindeutigen Schritten führt nach endlicher Zeit zu einem Ergebnis, das ist ein Algorithmus [[giprim]]\n– Spielregeln und Bauanleitungen sind Algorithmen aus dem Alltag der Kinder [[giprim]]\n– Beim Abarbeiten werden Anweisungen nacheinander ausgeführt [[pkedform 5]]\nAnschluss an den Alltag\n– Wenn Kinder erste Erfahrungen mit Algorithmen mit dem Alltag verknüpfen, kann das eine Grundlage für formalere Algorithmen sein [[pkdinfsteck 1]]\n– Als Einstieg bietet sich ein Ablauf aus dem Alltag an [[pkdinfsteck 1]]\n– Auch tägliche Rituale in der Schule lassen sich als Folge von Anweisungen darstellen [[pkedform 7]]",
+  "lernvoraussetzungen": "Die Kinder waschen sich im Schulalltag die Hände und folgen kurzen mündlichen Aufträgen. Lesen wird nicht vorausgesetzt, die Karten werden vorgelesen und haben Bilder.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Bilder nebeneinander von links nach rechts legen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "einem Partnerkind zuhören und nachmachen",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "die Wörter erst, dann, zuletzt verstehen",
+     "kb": "sach",
+     "tz": [
+      1,
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Die Reihenfolge ist egal, weil man alles irgendwann macht."
+    },
+    {
+     "t": "Beim Vorspielen ergänzt man stillschweigend, was fehlt."
+    }
+   ],
+   "kons": [
+    {
+     "t": "vier Karten und Finger für Kinder mit wenig Sprache",
+     "art": "diff"
+    },
+    {
+     "t": "weggelassene Karte und zweiter Ablauf für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Schritte beim Zeigen mitsprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Karten vorher in Umschläge sortieren",
+     "art": "material"
+    },
+    {
+     "t": "Wasser nur am Lehrerplatz",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Waschkarten und Jackenkarten drucken, schneiden und in 12 Umschläge sortieren",
+    "tage": 1
+   },
+   {
+    "t": "Papierstreifen 15 × 90 cm zuschneiden",
+    "tage": 1
+   },
+   {
+    "t": "Waschschüssel, Krug und Handtuch bereitstellen, falsche Reihenfolge einmal durchspielen und ausprobieren, wie die Flüssigseife auf trockenen und auf nassen Händen schäumt",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Waschkarten für die Paare",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Ärmel hoch",
+      "r": "",
+      "bild": "malen"
+     },
+     {
+      "v": "Hahn auf",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><g fill='none' stroke='%231e2633' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M10 14h22c8 0 10 4 10 12h-8c0-4-2-5-6-5H10z'/><path d='M22 14V7M15 7h14'/><path d='M36 33c-2 3-3 4-3 6a3 3 0 0 0 6 0c0-2-1-3-3-6z'/><path d='M42 44c-2 3-3 4-3 6a3 3 0 0 0 6 0c0-2-1-3-3-6z'/><path d='M30 46c-2 3-3 4-3 6a3 3 0 0 0 6 0c0-2-1-3-3-6z'/></g></svg>"
+     },
+     {
+      "v": "Hände nass",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><g fill='none' stroke='%231e2633' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M32 6c-3 5-5 7-5 9a5 5 0 0 0 10 0c0-2-2-4-5-9z'/><path transform='translate(8 16) scale(.75)' d='M22 58V50C14 44 10 36 14 34c3-1 6 3 8 6V18c0-5 7-5 7 0v14V13c0-5 7-5 7 0v19V16c0-5 7-5 7 0v18V23c0-5 7-5 7 0v20c0 8-3 11-5 15z'/></g></svg>"
+     },
+     {
+      "v": "Seife",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><g fill='none' stroke='%231e2633' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><rect x='12' y='30' width='40' height='22' rx='10'/><circle cx='20' cy='18' r='6'/><circle cx='34' cy='12' r='4'/><circle cx='44' cy='22' r='7'/></g></svg>"
+     },
+     {
+      "v": "reiben",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><g fill='none' stroke='%231e2633' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path transform='translate(0 20) scale(.62) rotate(25 32 32)' d='M22 58V50C14 44 10 36 14 34c3-1 6 3 8 6V18c0-5 7-5 7 0v14V13c0-5 7-5 7 0v19V16c0-5 7-5 7 0v18V23c0-5 7-5 7 0v20c0 8-3 11-5 15z'/><path transform='translate(64 20) scale(-.62 .62) rotate(25 32 32)' d='M22 58V50C14 44 10 36 14 34c3-1 6 3 8 6V18c0-5 7-5 7 0v14V13c0-5 7-5 7 0v19V16c0-5 7-5 7 0v18V23c0-5 7-5 7 0v20c0 8-3 11-5 15z'/><path d='M18 12h28M18 12l5-5M18 12l5 5M46 12l-5-5M46 12l-5 5'/></g></svg>"
+     },
+     {
+      "v": "abspülen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><g fill='none' stroke='%231e2633' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M10 14h22c8 0 10 4 10 12h-8c0-4-2-5-6-5H10z'/><path d='M22 14V7M15 7h14'/><path d='M36 33c-2 3-3 4-3 6a3 3 0 0 0 6 0c0-2-1-3-3-6z'/><path d='M42 44c-2 3-3 4-3 6a3 3 0 0 0 6 0c0-2-1-3-3-6z'/><path d='M14 58c6-10 14-10 20-6s14 4 20-4'/></g></svg>"
+     },
+     {
+      "v": "Hahn zu",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><g fill='none' stroke='%231e2633' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M10 14h22c8 0 10 4 10 12h-8c0-4-2-5-6-5H10z'/><path d='M22 14V7M15 7h14'/><path d='M28 36l20 20M48 36l-20 20'/></g></svg>"
+     },
+     {
+      "v": "abtrocknen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><g fill='none' stroke='%231e2633' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M14 10h36M20 10v40h24V10M20 42h24M24 50v6M32 50v6M40 50v6'/></g></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Waschkarten groß für den Kreis",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Ärmel hoch",
+      "r": "",
+      "bild": "malen"
+     },
+     {
+      "v": "Hahn auf",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><g fill='none' stroke='%231e2633' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M10 14h22c8 0 10 4 10 12h-8c0-4-2-5-6-5H10z'/><path d='M22 14V7M15 7h14'/><path d='M36 33c-2 3-3 4-3 6a3 3 0 0 0 6 0c0-2-1-3-3-6z'/><path d='M42 44c-2 3-3 4-3 6a3 3 0 0 0 6 0c0-2-1-3-3-6z'/><path d='M30 46c-2 3-3 4-3 6a3 3 0 0 0 6 0c0-2-1-3-3-6z'/></g></svg>"
+     },
+     {
+      "v": "Hände nass",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><g fill='none' stroke='%231e2633' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M32 6c-3 5-5 7-5 9a5 5 0 0 0 10 0c0-2-2-4-5-9z'/><path transform='translate(8 16) scale(.75)' d='M22 58V50C14 44 10 36 14 34c3-1 6 3 8 6V18c0-5 7-5 7 0v14V13c0-5 7-5 7 0v19V16c0-5 7-5 7 0v18V23c0-5 7-5 7 0v20c0 8-3 11-5 15z'/></g></svg>"
+     },
+     {
+      "v": "Seife",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><g fill='none' stroke='%231e2633' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><rect x='12' y='30' width='40' height='22' rx='10'/><circle cx='20' cy='18' r='6'/><circle cx='34' cy='12' r='4'/><circle cx='44' cy='22' r='7'/></g></svg>"
+     },
+     {
+      "v": "reiben",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><g fill='none' stroke='%231e2633' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path transform='translate(0 20) scale(.62) rotate(25 32 32)' d='M22 58V50C14 44 10 36 14 34c3-1 6 3 8 6V18c0-5 7-5 7 0v14V13c0-5 7-5 7 0v19V16c0-5 7-5 7 0v18V23c0-5 7-5 7 0v20c0 8-3 11-5 15z'/><path transform='translate(64 20) scale(-.62 .62) rotate(25 32 32)' d='M22 58V50C14 44 10 36 14 34c3-1 6 3 8 6V18c0-5 7-5 7 0v14V13c0-5 7-5 7 0v19V16c0-5 7-5 7 0v18V23c0-5 7-5 7 0v20c0 8-3 11-5 15z'/><path d='M18 12h28M18 12l5-5M18 12l5 5M46 12l-5-5M46 12l-5 5'/></g></svg>"
+     },
+     {
+      "v": "abspülen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><g fill='none' stroke='%231e2633' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M10 14h22c8 0 10 4 10 12h-8c0-4-2-5-6-5H10z'/><path d='M22 14V7M15 7h14'/><path d='M36 33c-2 3-3 4-3 6a3 3 0 0 0 6 0c0-2-1-3-3-6z'/><path d='M42 44c-2 3-3 4-3 6a3 3 0 0 0 6 0c0-2-1-3-3-6z'/><path d='M14 58c6-10 14-10 20-6s14 4 20-4'/></g></svg>"
+     },
+     {
+      "v": "Hahn zu",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><g fill='none' stroke='%231e2633' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M10 14h22c8 0 10 4 10 12h-8c0-4-2-5-6-5H10z'/><path d='M22 14V7M15 7h14'/><path d='M28 36l20 20M48 36l-20 20'/></g></svg>"
+     },
+     {
+      "v": "abtrocknen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><g fill='none' stroke='%231e2633' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M14 10h36M20 10v40h24V10M20 42h24M24 50v6M32 50v6M40 50v6'/></g></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Jackenkarten zum Weiterdenken",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "erw",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Jacke nehmen",
+      "r": "",
+      "bild": "malen"
+     },
+     {
+      "v": "Arme in die Ärmel",
+      "r": "",
+      "bild": "malen"
+     },
+     {
+      "v": "Reißverschluss zu",
+      "r": "",
+      "bild": "malen"
+     },
+     {
+      "v": "fertig",
+      "r": "",
+      "bild": "zeichen:gut"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Erzähltext für den Einstieg",
+    "art": "text",
+    "text": "„Heute bin ich eine Waschmaschine für Hände. Ich mache genau das, was auf den Karten steht, und genau in dieser Reihenfolge.“\nFalsche Reihenfolge zum Vormachen: abtrocknen, Hahn auf, Seife, Hände nass, reiben, Hahn zu, abspülen.\nDie Lehrkraft macht jeden Schritt wirklich: Sie trocknet trockene Hände, gibt Seife auf die trockene Hand, will am Ende bei zugedrehtem Hahn abspülen und hält die Seifenhände ratlos hoch."
+   },
+   {
+    "id": "k5",
+    "name": "Tafelbild und Lösung",
+    "art": "text",
+    "text": "So waschen wir die Hände:\nÄrmel hoch, Hahn auf, Hände nass, (Hahn zu), Seife, reiben, (Hahn auf), abspülen, Hahn zu, abtrocknen.\n\nBasisfolge mit vier Karten: Hände nass, Seife, abspülen, abtrocknen.\nTauschen geht bei „Hahn zu“ und „Hahn auf“ rund um das Reiben. „abtrocknen“ darf nie vor „abspülen“ stehen."
+   }
+  ],
+  "ziele": [
+   "Der Schüler kann mit den Bildkarten in einer sinnvollen Reihenfolge die Schritte des Händewaschens legen.",
+   "Der Schüler kann am Becken beim Trockenspiel genau nach den Karten eine Anleitung eines anderen Paares ausführen.",
+   "Der Schüler kann an zwei Schritten der eigenen Folge mit den Wörtern „vorher“ oder „nachher“ das Tauschen begründen.",
+   "Der Schüler kann auf der freien Karte mit einem Bild einen fehlenden Schritt ergänzen."
+  ]
+ },
+ "blaetter": []
+}

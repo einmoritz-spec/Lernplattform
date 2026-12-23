@@ -1,0 +1,440 @@
+{
+ "thema": "deutsch/szenisches-spiel",
+ "titel": "Hau ruck! Die ganze Klasse zieht an der Riesenrübe",
+ "kurz": "Die Kinder spielen das Märchen vom Rübchen als Kettenspiel, warten auf ihren Einsatz und geben ihrer Figur Stimme und Bewegung.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Im szenischen Spiel eine Rolle mit Stimme und Bewegung gestalten",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Sprechen",
+   "quelle": {
+    "id": "th26-d-2",
+    "t": "Rollen im szenischen Spiel gestalten"
+   }
+  },
+  "grobziel2": "Eine Geschichte mit Gestik und Mimik wirksam szenisch umsetzen",
+  "grobMeta2": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+   "quelle": {
+    "id": "th26-d-praesentieren",
+    "t": "Texte szenisch umsetzen und mit Hilfe von Gestik und Mimik wirksam gestalten"
+   }
+  },
+  "kinderziel": "Heute warte ich auf meinen Einsatz und spiele meine Figur mit Stimme und Körper.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Kettenspiel",
+     "mass": "zum richtigen Zeitpunkt",
+     "inhalt": "den eigenen Einsatz",
+     "op": "übernehmen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "II",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "beim Hören des eigenen Figurennamens",
+     "erw": "auch als Opa, der zusätzlich Anfang und Ende erzählt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Spielen in der Gruppe",
+     "mass": "erkennbar",
+     "inhalt": "ihre Figur mit Stimme und Bewegung",
+     "op": "darstellen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "als Hund, Katze oder Maus mit Ruf und Zieh-Bewegung",
+     "erw": "als Opa oder Oma mit veränderter Stimme und Körperhaltung"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Kehrreim",
+     "mass": "gemeinsam und deutlich",
+     "inhalt": "den Ruf „Hau ruck, hau ruck!“",
+     "op": "sprechen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "I",
+    "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+    "diff": {
+     "an": true,
+     "basis": "im Chor mit den anderen",
+     "erw": "auch lauter oder leiser, wie es die Stelle braucht"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Zuschauen",
+     "mass": "mit einem Merkmal",
+     "inhalt": "eine gespielte Figur an Stimme oder Bewegung",
+     "op": "beschreiben"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "III",
+    "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf die passende Bildkarte und ein Wort",
+     "erw": "mit einem Satz mit „weil“"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Die Rübe steckt",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Erzählen",
+     "Vormachen"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Legt eine Beutel-Rübe in die Mitte: „Schaut, Opa hat etwas gepflanzt.“\nErzählt die Geschichte frei oder nach dem Text „Die Riesenrübe“ und zeigt bei jeder neuen Figur die Bildkarte.\nMacht die Zieh-Bewegung vor und spricht: „Hau ruck, hau ruck! Die Rübe steckt!“\nLässt die Kinder im Sitzen mitmachen.\nFragt am Ende: „Wer hat der Maus gerufen?“",
+    "kinder": "Sehen die Beutel-Rübe und die Bildkarten.\nHören zu und rufen beim Kehrreim im Chor mit.\nZiehen im Sitzen, ohne aufzustehen.\nAntworten: „Die Katze.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Text: Die Riesenrübe"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Bildkette-Karten"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Beutel mit Kissen und grünem Tuch als Rübe"
+     }
+    ],
+    "kommentar": "Der wiederkehrende Ablauf erschließt den Inhalt ohne Lesen. Jedes Kind lernt den Kehrreim sofort.",
+    "kommentarAp": "Alle sind vom ersten Moment an beteiligt. Der gemeinsame Ruf schafft Vertrautheit."
+   },
+   {
+    "phase": "Wie klingt die Maus?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Rollenspiel",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Sagt: „Wir probieren die Stimmen zusammen. Ich zeige eine Karte, ihr ruft wie diese Figur.“\nZeigt nacheinander Opa, Oma, Enkelin, Hund, Katze, Maus.\nFragt: „Ist Opa müde oder frisch? Wie steht er?“\nÄndert: „Die Maus ist ganz klein. Wie zieht sie?“",
+    "kinder": "Rufen im Chor: Opa tief und langsam, Oma warm, Enkelin fröhlich, Hund „Wuff!“, Katze „Miau!“, Maus leises „Piep!“.\nProbieren dazu Haltungen im Stehen.\nBeschreiben: „Opa hält sich den Rücken.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Bildkette-Karten"
+     }
+    ],
+    "kommentar": "Das Erproben im Chor nimmt Hemmungen, bevor jemand allein spricht. Stimme und Haltung gehören zusammen.",
+    "kommentarAp": "Mitmachen ohne Publikum. Auch leise Kinder trauen sich im Chor."
+   },
+   {
+    "phase": "Vier Gruppen proben",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Rollenspiel",
+     "Vormachen"
+    ],
+    "tz": [
+     1,
+     2,
+     3
+    ],
+    "lehrer": "Bildet 4 Gruppen zu 6 Kindern, hängt jedem die Bildkarte um den Hals.\nMacht mit einer Gruppe den Ablauf vor: „Wer seinen Namen hört, kommt und legt die Hände ganz leicht auf die Schultern davor.“\nSagt die Regel: „Nur so tun. Niemand zieht wirklich.“\nGeht von Gruppe zu Gruppe und fragt: „Wer kommt nach dir?“\nRuft „Stopp“ und lässt die Plätze noch einmal aufstellen.",
+    "kinder": "Stellen sich in ihrer Reihe auf.\nSpielen die Geschichte zweimal: Opa zieht, ruft Oma, Oma ruft die Enkelin, bis die Maus kommt.\nMachen mit dem Kehrreim die Zieh-Bewegung.\nBeim „Plopp!“ machen alle einen Schritt zurück und gehen in die Hocke.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Bildkette-Karten"
+     },
+     {
+      "typ": "frei",
+      "name": "4 Beutel-Rüben"
+     },
+     {
+      "typ": "frei",
+      "name": "24 Wäschebänder oder Wollfäden für die Bildketten"
+     }
+    ],
+    "kommentar": "Die Kette gibt die Reihenfolge vor. So bleibt die Aufmerksamkeit bei Einsatz, Stimme und Bewegung.",
+    "kommentarAp": "Kleine Gruppen sichern viele Spielzeiten. Der Schritt zurück beendet die Spannung ohne Umfallen.",
+    "auftrag": [
+     "12 Minuten",
+     "Spielt „Die Riesenrübe“.",
+     "Sechser-Gruppe, jeder eine Figur",
+     "Bildkarten, die Lehrkraft ruft bei Bedarf den nächsten Namen",
+     "Fertig, wenn ihr die Geschichte zweimal gespielt habt.",
+     "Die Lehrkraft schaut zu",
+     "Rübenspiel"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Hund, Katze und Maus: Tierruf und Zieh-Bewegung, beim eigenen Namen kommen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Opa beginnt und beendet mit einem Satz: „Opa hat eine Rübe gepflanzt.“ und „Jetzt gibt es Rübensuppe!“ Danach darf er sich eine neue Figur ausdenken, zum Beispiel den Frosch, mit eigenem Ruf."
+     }
+    ]
+   },
+   {
+    "phase": "Aufführung: Ich höre, wer du bist",
+    "min": 9,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Beobachten"
+    ],
+    "tz": [
+     2,
+     3,
+     4
+    ],
+    "lehrer": "Sagt: „Jede Gruppe spielt einmal. Die Zuschauer schließen beim ersten Rufen die Augen.“\nBeginnt mit der Gruppe 1, dann 2, 3 und 4.\nFragt nach jeder Gruppe: „Welche Figur habt ihr an der Stimme erkannt?“\nHält Zeit: etwa zwei Minuten je Gruppe mit Frage.",
+    "kinder": "Spielen nacheinander.\nZuschauende schauen leise zu, beim Ruf der Figur mit geschlossenen Augen.\nZeigen auf die passende Bildkarte: „Das war die Maus, weil sie so leise war.“\nRufen den Kehrreim mit.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Bildkette-Karten"
+     },
+     {
+      "typ": "frei",
+      "name": "4 Beutel-Rüben"
+     }
+    ],
+    "kommentar": "Das Zuhören mit geschlossenen Augen macht den Ton der Figur zum Beobachtungsmerkmal.",
+    "kommentarAp": "Alle vier Gruppen treten auf. Der Beifall nach jeder Szene gilt allen.",
+    "auftrag": [
+     "9 Minuten",
+     "Spielt vor und erratet die Stimmen.",
+     "Eine Gruppe spielt, die anderen schauen zu",
+     "Augen zu beim Rufen, Bildkarten am Boden",
+     "Fertig, wenn alle vier Gruppen gespielt haben.",
+     "Ich zeige auf die Karte der erkannten Figur",
+     "Aufführung und Stimmenraten"
+    ]
+   },
+   {
+    "phase": "Reflexion: Wie war es als Figur?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Fragt: „Wann wusstest du, dass du dran bist?“\nFragt: „Was hast du mit deiner Stimme gemacht?“\nLässt mit dem Daumen zeigen: „Ich habe auf meinen Einsatz gewartet.“\nSagt: „Vielleicht spielen wir es den Vorschulkindern vor.“",
+    "kinder": "Antworten: „Als ich meinen Namen gehört habe.“\nMachen ihre Stimme noch einmal vor.\nZeigen den Daumen.\nFreuen sich auf die Vorführung.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Bildkette-Karten"
+     }
+    ],
+    "kommentar": "Die Frage nach dem Einsatz hält den Lerngewinn in Kindersprache fest.",
+    "kommentarAp": "Die Aussicht auf echtes Publikum stärkt den Stolz."
+   }
+  ],
+  "material": "4 Beutel mit Kissen und grünem Tuch als Rübe\n24 Wäschebänder oder Wollfäden für die Bildketten, Locher\nFreier Platz für vier Spielecken",
+  "notizen": "Didaktischer Schwerpunkt\n– Kern: In einer Rolle warte ich auf meinen Einsatz und spreche und bewege mich wie meine Figur.\n– Lesen ist nicht nötig. Die Bilder auf den Ketten zeigen die Figuren.\nDifferenzierung\n– Basis: Tierrolle mit Laut und Ziehbewegung. Erweitert: Opa erzählt Anfang und Ende und erfindet bei Zeit eine neue Figur.\n– Jedes Kind spielt und spricht. Wer nicht allein rufen will, ruft mit einem Partnerkind.\nGruppen mit weniger als 6 Kindern\n– Die Lehrkraft spielt Opa oder ein Kind spielt Katze und Maus nacheinander. Bei 25 Kindern gibt es eine zweite Maus.\nSicherheit\n– Nur so tun, als ob gezogen wird. Hände liegen leicht auf den Schultern. Beim „Plopp!“ einen Schritt zurück und in die Hocke, niemand lässt sich fallen.\nWenn die Zeit knapp wird\n– Nur zwei Gruppen führen vor, die anderen zeigen den Kehrreim im Chor.",
+  "sachanalyse": "Spiel als Sprachlernen\n– Für Klasse 1/2 gehört es zum szenischen Spiel, sich in eine Rolle hineinzuversetzen und sie zu gestalten [[sks 14]]\n– Zum darstellenden Spiel gehören das Lernen und Spielen von Rollen und das Stegreifspiel [[spin10 230]]\n– Darstellendes Spiel zielt auf eine Aufführung, die Grenze zur szenischen Interpretation ist fließend [[spin10 230]]\nZugänge zur Rolle\n– Haltungen, Gänge und Sprechweisen lassen sich erproben, im Chor fällt das gerade Jüngeren leichter [[spin10 231–235]]\n– Gestik und Mimik passend einzusetzen ist ein Förderziel der Pantomime [[sks 73]]\nMut und Hilfen\n– Kindern mit wenig Zutrauen helfen angepasste Anforderungen und Hilfen, die sie selbst wählen können [[sks 57]]\n– Erzählungen lassen sich zum szenischen Spiel erweitern [[sks 41]]",
+  "lernvoraussetzungen": "Die Kinder hören einer kurzen Erzählung zu, kennen einen Wechselruf im Chor und können sich in einer Reihe aufstellen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "eine kurze Geschichte hörend verfolgen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "auf ein Signal in der Gruppe reagieren",
+     "kb": "selbst",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "die eigene Stimme laut und leise verändern",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Theater heißt, alle reden gleichzeitig."
+    },
+    {
+     "t": "Wer nicht vorne steht, ist nicht dran."
+    },
+    {
+     "t": "Ziehen muss richtig kräftig sein."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Tierrollen mit kurzem Laut für sprachlich unsichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Erzählsätze für sichere Sprecher",
+     "art": "diff"
+    },
+    {
+     "t": "Figurennamen mit Bildkarten einführen",
+     "art": "sprache"
+    },
+    {
+     "t": "Vier Spielecken vorbereiten und Gruppen festlegen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "4 Rüben aus Kissen, Beutel und grünem Tuch bauen",
+    "tage": 3
+   },
+   {
+    "t": "Bildkarten 4-mal drucken, lochen und an Bänder binden",
+    "tage": 1
+   },
+   {
+    "t": "Text „Die Riesenrübe“ zweimal laut lesen, damit frei erzählt werden kann",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Bildkette-Karten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 4,
+    "liste": [
+     {
+      "v": "Opa",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cg fill='none' stroke='%231e2633' stroke-width='3' stroke-linecap='round'%3E%3Ccircle cx='50' cy='55' r='30'/%3E%3Ccircle cx='39' cy='50' r='2'/%3E%3Ccircle cx='61' cy='50' r='2'/%3E%3Cpath d='M40 68 q10 8 20 0'/%3E%3Ccircle cx='39' cy='50' r='8'/%3E%3Ccircle cx='61' cy='50' r='8'/%3E%3Cpath d='M47 50 h6'/%3E%3Cpath d='M22 42 q28 -30 56 0'/%3E%3Cpath d='M37 63 q13 -7 26 0'/%3E%3C/g%3E%3C/svg%3E",
+      "r": ""
+     },
+     {
+      "v": "Oma",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cg fill='none' stroke='%231e2633' stroke-width='3' stroke-linecap='round'%3E%3Ccircle cx='50' cy='55' r='30'/%3E%3Ccircle cx='39' cy='50' r='2'/%3E%3Ccircle cx='61' cy='50' r='2'/%3E%3Cpath d='M40 68 q10 8 20 0'/%3E%3Ccircle cx='39' cy='50' r='8'/%3E%3Ccircle cx='61' cy='50' r='8'/%3E%3Cpath d='M47 50 h6'/%3E%3Ccircle cx='50' cy='15' r='11'/%3E%3Cpath d='M21 52 q4 -30 29 -27 q25 -3 29 27'/%3E%3C/g%3E%3C/svg%3E",
+      "r": ""
+     },
+     {
+      "v": "Enkelin",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cg fill='none' stroke='%231e2633' stroke-width='3' stroke-linecap='round'%3E%3Ccircle cx='50' cy='55' r='30'/%3E%3Ccircle cx='39' cy='50' r='2'/%3E%3Ccircle cx='61' cy='50' r='2'/%3E%3Cpath d='M40 68 q10 8 20 0'/%3E%3Cpath d='M22 45 q28 -35 56 0'/%3E%3Cpath d='M22 45 q-16 8 -10 28'/%3E%3Cpath d='M78 45 q16 8 10 28'/%3E%3Ccircle cx='13' cy='75' r='4'/%3E%3Ccircle cx='87' cy='75' r='4'/%3E%3C/g%3E%3C/svg%3E",
+      "r": ""
+     },
+     {
+      "v": "Hund",
+      "bild": "bilder/sachunterricht/haustiere/hund-freundlich.webp",
+      "r": ""
+     },
+     {
+      "v": "Katze",
+      "bild": "bilder/sachunterricht/haustiere/hauskatze.webp",
+      "r": ""
+     },
+     {
+      "v": "Maus",
+      "bild": "bilder/sachunterricht/haustiere/farbmaus.webp",
+      "r": ""
+     },
+     {
+      "v": "Rübe",
+      "bild": "bilder/sachunterricht/landwirtschaft/zuckerruebe.webp",
+      "r": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Text: Die Riesenrübe",
+    "art": "text",
+    "text": "Die Riesenrübe (nach dem russischen Märchen vom Rübchen)\n\nOpa hat eine Rübe gepflanzt. Die Rübe wächst und wächst. Nun ist sie riesig.\nOpa zieht: Hau ruck, hau ruck! Die Rübe steckt!\nOpa ruft: „Oma, hilf mir!“ Oma zieht am Opa. Hau ruck, hau ruck! Die Rübe steckt!\nOma ruft: „Enkelin, hilf uns!“ Hau ruck, hau ruck! Die Rübe steckt!\nDie Enkelin ruft: „Hund, hilf uns!“ Wuff! Hau ruck, hau ruck! Die Rübe steckt!\nDer Hund ruft: „Katze, hilf uns!“ Miau! Hau ruck, hau ruck! Die Rübe steckt!\nDie Katze ruft: „Maus, hilf uns!“ Piep! Alle ziehen:\nHau ruck, hau ruck! PLOPP! Die Rübe ist draußen!"
+   }
+  ],
+  "ziele": [
+   "Die Schülerinnen und Schüler können beim Kettenspiel zum richtigen Zeitpunkt den eigenen Einsatz übernehmen.",
+   "Die Schülerinnen und Schüler können beim Spielen in der Gruppe erkennbar ihre Figur mit Stimme und Bewegung darstellen.",
+   "Die Schülerinnen und Schüler können beim Kehrreim gemeinsam und deutlich den Ruf „Hau ruck, hau ruck!“ sprechen.",
+   "Die Schülerinnen und Schüler können beim Zuschauen mit einem Merkmal eine gespielte Figur an Stimme oder Bewegung beschreiben."
+  ]
+ },
+ "blaetter": []
+}

@@ -1,0 +1,423 @@
+{
+ "thema": "werken/roboterspiel-algorithmen",
+ "titel": "Mein Roboter geht erst los, wenn ich ihm auf den Kopf tippe",
+ "kurz": "Die Kinder steuern ein Partnerkind mit drei Tasten am Körper zu einem versteckten Stein und merken: Ein Roboter tut nur, was eingetippt wird.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Die Bewegung eines „Roboters“ durch einfache Anweisungen steuern",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-we-17",
+    "t": "durch einfache Anweisungen die Bewegung eines"
+   }
+  },
+  "kinderziel": "Heute steuere ich einen Roboter mit drei Tasten zum Stein.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "als Roboter",
+     "mass": "genau und erst nach einem Tipp",
+     "inhalt": "jeden Befehl",
+     "op": "ausführen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "daw": "erkundenT",
+    "diff": {
+     "an": true,
+     "basis": "mit der Taste Kopf und einer Drehtaste",
+     "erw": "mit drei oder mehr Befehlen, die er sich merkt und dann nacheinander läuft"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "als Steuerkind",
+     "mass": "Befehl für Befehl",
+     "inhalt": "den Roboter zum Becher mit dem Stein",
+     "op": "steuern"
+    },
+    "th": [
+     "sach",
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "daw": "konstruieren",
+    "diff": {
+     "an": true,
+     "basis": "auf einem geraden Weg oder einem Weg mit einer Drehung",
+     "erw": "auf einem Weg mit mehreren Befehlen, die vor dem Start alle getippt werden"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach einem falschen Weg",
+     "mass": "ohne das andere Kind zu beschimpfen",
+     "inhalt": "",
+     "op": "unterscheiden",
+     "nach": "ob falsch getippt oder falsch ausgeführt wurde"
+    },
+    "th": [
+     "methode",
+     "sozial",
+     "selbst"
+    ],
+    "ab": "III",
+    "daw": "praesentierenT",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf „Tipp“ oder „Roboter“",
+     "erw": "mit einem Satz, welcher Befehl falsch war und wie er richtig heißt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Beispiel des Spiels",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "dass ein Roboter nichts von selbst tut"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "daw": "praesentierenT",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Ein Roboter geht nur, wenn …“",
+     "erw": "mit einem Gerät von zu Hause, das auf einen Knopf wartet"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Der sture Roboter",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Rollenspiel",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Stellt sich steif hin: „Ich bin ein Roboter. Ich möchte zur Tür.“\nBleibt stehen, auch wenn die Kinder rufen und winken. Sagt nichts.\nTritt kurz aus der Rolle: „Warum gehe ich nicht? Probiert etwas anderes.“\nGeht genau einen Schritt, sobald ein Kind auf den Kopf tippt, und bleibt wieder stehen.\nSagt das Ziel: „Heute steuert ihr einen Roboter zu einem versteckten Stein.“",
+    "kinder": "Rufen „Geh!“, „Lauf!“ und wundern sich.\nProbieren: schieben, winken, klatschen, tippen.\nEntdecken: „Nur beim Tippen auf den Kopf geht er“ und „Nur einen Schritt“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "eine freie Fläche vor dem Halbkreis"
+     }
+    ],
+    "kommentar": "Das hartnäckige Stehenbleiben überrascht und bringt die Kinder zum Ausprobieren. Sie finden selbst, dass nur die Eingabe zählt."
+   },
+   {
+    "phase": "Die drei Tasten",
+    "min": 8,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Vormachen",
+     "Lernspiel"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Malt auf der großen Tastenkarte vor allen den Kopf gelb, die rechte Schulter rot und die linke blau. Bindet einem Kind ein rotes Band an die eine, ein blaues an die andere Schulter.\nVerabredet: „Kopf: ein großer Schritt vor. Rote Schulter: Dreh dich auf der Stelle zur roten Seite. Blaue Schulter: zur blauen Seite.“\nLässt die Kinder ihren Befehlsausweis anmalen: eine Schulter rot, die andere blau, den Kopf gelb.\nÜbt ohne Bänder mit: „Tippe, warte, dann tippe wieder.“",
+    "kinder": "Sprechen die drei Befehle nach und zeigen dabei auf Kopf und Schultern.\nMalen die Tasten auf dem Ausweis an: rot auf der rechten Seite, blau auf der linken.\nProbieren zu zweit je einen Tipp aus: Das eine tippt, das andere dreht sich ein Viertel.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Befehlsausweis"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tastenkarte groß"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar 1 rotes und 1 blaues Band, Buntstifte"
+     }
+    ],
+    "kommentar": "Farben ersetzen die Wörter links und rechts. Der Ausweis bleibt als Gedächtnisstütze und als Ergebnis."
+   },
+   {
+    "phase": "Probelauf: Drehen ohne Laufen",
+    "min": 8,
+    "soz": [
+     "ga"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Vormachen",
+     "Versuch"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Führt an einem Feld vor: Nach der Drehung steht der Roboter noch im selben Feld.\nStellt Vierergruppen an die Raster: ein Roboter, ein Steuerkind, zwei Prüfkinder.\nLässt jedes Kind einmal Roboter sein: „Tipp, warten, ausführen.“\nFragt an jedem Raster: „In welchem Feld bist du nach dem Drehen?“",
+    "kinder": "Tippen und führen abwechselnd aus.\nPrüfkinder stoppen, wenn der Roboter beim Drehen einen Schritt macht.\nZeigen mit dem Finger das Feld, in dem der Roboter steht.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "6 Raster aus Kreppband (3 × 3 Felder, je 40 cm)"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 rotes und 1 blaues Band"
+     }
+    ],
+    "kommentar": "Wer beim Drehen weiterläuft, lernt den Unterschied jetzt, noch ohne Ziel und ohne Ärger."
+   },
+   {
+    "phase": "Schatzsuche mit dem Roboter",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Lernspiel",
+     "Rollenspiel"
+    ],
+    "tz": [
+     1,
+     2,
+     3
+    ],
+    "lehrer": "Gibt jeder Gruppe 4 Becher, 1 Stein und die Rasterkarten.\nErklärt: Ein Prüfkind zieht eine Karte, legt den Stein unter den passenden Becher und zeigt die Karte nur dem Steuerkind. Der Roboter schaut weg.\nDas Steuerkind geht hinter dem Roboter mit und tippt. Am Becher: „Heb ihn hoch.“\nBeim Gong wechseln die Rollen reihum, bis jedes Kind Roboter und Steuerkind war.\nBleibt stumm, wenn etwas schiefgeht, und fragt: „War es der Tipp oder das Ausführen?“",
+    "kinder": "Stellen den Roboter in das Startfeld unten in der Mitte, mit Blick ins Raster.\nTippen Befehl für Befehl, der Roboter führt aus und wartet.\nRufen bei einem Irrtum „Stopp“, gehen zum Start zurück und versuchen es neu.\nWechseln beim Gong die Rollen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe 4 Becher, 1 Stein, 6 Raster"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Rasterkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "Gong"
+     }
+    ],
+    "kommentar": "Nur das Steuerkind kennt das Ziel, also muss der Roboter wirklich nur den Tipps folgen. Die kurzen Runden geben jedem Kind beide Rollen.",
+    "auftrag": [
+     "12 Minuten, je Rolle etwa 3 Minuten",
+     "Tippe deinen Roboter zum Stein.",
+     "In der Vierergruppe, Rollen wechseln beim Gong",
+     "Befehlsausweis, Rasterkarte, Prüfkinder",
+     "Fertig, wenn jedes Kind Roboter und Steuerkind war",
+     "Stein unter dem Becher gefunden",
+     "Schatzsuche"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zieht Karten 1 und 2: geradeaus oder mit einer Drehung. Tippt einen Befehl, wartet, tippt den nächsten."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zieht Karten 3 und 4 und tippt erst alle Befehle hintereinander. Der Roboter merkt sie sich und läuft dann los."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Warum ist er falsch gelaufen?",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Spielt mit einem Kind einen falschen Lauf nach: Das Steuerkind tippt die blaue Schulter, der Roboter dreht zur roten.\nFragt: „War es der Tipp oder der Roboter?“\nTippt selbst zweimal falsch ein Ziel an: „Ich habe mich vertippt. Was tut der Roboter?“\nFragt: „Was hat zu Hause Knöpfe und wartet, bis du drückst?“\nDaumenprobe: „Ich kann einem Roboter Schritt für Schritt sagen, was er tun soll.“",
+    "kinder": "Sehen den Lauf und sagen: „Der Roboter hat falsch gedreht.“\nErklären: „Er tut, was man tippt, auch wenn es falsch ist.“\nNennen Fernbedienung, Mikrowelle, Waschmaschine, Aufzug.\nZeigen mit dem Daumen und stecken den Ausweis ein.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Befehlsausweis"
+     }
+    ],
+    "kommentar": "Die Trennung von Eingabe und Ausführung ist der erste Schritt zur Fehlersuche. Das Gespräch gibt niemandem die Schuld."
+   }
+  ],
+  "material": "6 Raster aus Kreppband am Boden, 3 × 3 Felder, jedes Feld 40 × 40 cm, Startfeld unten in der Mitte\nJe Gruppe (6 Gruppen): 4 Becher (nicht durchsichtig), 1 Stein, 1 rotes und 1 blaues Band\n24 Befehlsausweise, gelbe, rote und blaue Buntstifte, 1 Gong",
+  "notizen": "Didaktischer Schwerpunkt\n– Kern: Ein Roboter tut genau, was eingegeben wird, einen Befehl nach dem anderen, und nichts von selbst.\n– Keine Befehlskarten, keine Schleifen, kein Lesen.\nSo liegen Raster und Becher\n– Der Roboter startet unten in der Mitte und schaut ins Raster.\n– Becher: 1 oben Mitte, 2 rechts in der mittleren Reihe, 3 oben links, 4 oben rechts.\n– Wege: 1 = Kopf, Kopf. 2 = Kopf, rot, Kopf. 3 = Kopf, Kopf, blau, Kopf. 4 = Kopf, Kopf, rot, Kopf. Andere richtige Wege gelten auch.\n– Rot ist immer die rechte, blau die linke Schulter.\nDifferenzierung\n– Basis: Becher 1 und 2, nach jedem Befehl wartet das Steuerkind.\n– Erweitert: Becher 3 und 4, alle Befehle vorher tippen.\n– Jedes Kind ist einmal Roboter und einmal Steuerkind.\nSicherheit\n– Nur sacht tippen, nicht schlagen oder schubsen. Becher stehen am Feldrand, Stühle und Taschen weg.\n– Wer nicht berührt werden mag, lässt sich auf den Befehlsausweis tippen, den der Roboter vor sich hält.\nWenn die Zeit knapp wird\n– Der Probelauf entfällt bis auf die Frage nach dem Drehen.\nWer früher fertig ist\n– Ein Prüfkind legt den Stein neu und spielt eine zweite Runde mit einem Weg nach Wahl.",
+  "sachanalyse": "Roboter steuern\n– Kinder lenken die Bewegung eines „Roboters“ mit einfachen Anweisungen [[lpwe26 20]]\n– Der Roboter kennt nur wenige Befehle [[csukr]]\n– Beim Drehen bleibt er auf seinem Feld, erst der nächste Schritt bringt ihn weiter [[csukr]]\n– Befehlssymbole auf den Schultern lassen ein Kind eintippen und das andere nur ausführen [[wwubee]]\nStolpersteine\n– Drehen wird leicht mit einem Schritt zur Seite verwechselt [[ttsbee]]\n– Links und rechts als Befehle sind für manche jüngeren Kinder noch zu schwer [[dtmrob]]\n– Farbmarken am Roboter können die Richtungswörter vorerst ersetzen [[dtmrob]]\n– Wer aus der eigenen Sicht statt aus der des Roboters denkt, lenkt ihn falsch [[wwumuell]]\nEinstieg leicht machen\n– Liegen Start und Ziel nah beieinander, bleibt das Programm kurz [[dtmrob]]",
+  "lernvoraussetzungen": "Die Kinder kennen die Farben Rot und Blau und können Kopf und Schultern zeigen. Lesen und die Wörter links und rechts sind nicht nötig. Sie können abwechselnd spielen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Kopf, Schulter und zwei Farben sicher benennen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "sich eine Vierteldrehung auf der Stelle drehen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "sacht berühren und berührt werden dürfen oder das sagen",
+     "kb": "selbst",
+     "tz": [
+      2,
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Der Roboter weiß selbst, wohin er will."
+    },
+    {
+     "t": "Drehen heißt einen Schritt zur Seite gehen.",
+     "b": [
+      "ttsbee"
+     ]
+    }
+   ],
+   "kons": [
+    {
+     "t": "Kurze Wege und Befehl für Befehl für Kinder mit Unterstützungsbedarf",
+     "art": "diff"
+    },
+    {
+     "t": "Befehlsfolge im Voraus tippen für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter Kopf, rot, blau beim Tippen mitsprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Raster vor der Stunde kleben, Platz schaffen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Raum oder Schulflur mit Platz für 6 Raster von 1,20 m klären",
+    "tage": 5
+   },
+   {
+    "t": "Befehlsausweise, Tastenkarte und Rasterkarten drucken",
+    "tage": 1
+   },
+   {
+    "t": "6 Raster aus Kreppband kleben, Becher und Bänder bereitlegen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Befehlsausweis",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 24,
+    "liste": [
+     {
+      "v": "Mein Befehlsausweis",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='%231e2633' stroke-width='3' stroke-linejoin='round' stroke-linecap='round'><circle cx='50' cy='28' r='20'/><path d='M8 92V66c0-12 10-16 22-16h40c12 0 22 4 22 16v26'/><circle cx='50' cy='28' r='7'/><circle cx='22' cy='66' r='9'/><circle cx='78' cy='66' r='9'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Tastenkarte groß",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Kopf: vor. Schultern: drehen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='%231e2633' stroke-width='3' stroke-linejoin='round' stroke-linecap='round'><circle cx='50' cy='28' r='20'/><path d='M8 92V66c0-12 10-16 22-16h40c12 0 22 4 22 16v26'/><circle cx='50' cy='28' r='7'/><circle cx='22' cy='66' r='9'/><circle cx='78' cy='66' r='9'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Rasterkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "1",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='%231e2633' stroke-width='3' stroke-linejoin='round' stroke-linecap='round'><path d='M5 5h90v90H5zM35 5v90M65 5v90M5 35h90M5 65h90'/><path d='M50 70l10 18H40z' fill='%231e2633'/><circle cx='50' cy='20' r='9'/><circle cx='50' cy='20' r='6' fill='%231e2633'/><circle cx='80' cy='50' r='9'/><circle cx='20' cy='20' r='9'/><circle cx='80' cy='20' r='9'/></svg>"
+     },
+     {
+      "v": "2",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='%231e2633' stroke-width='3' stroke-linejoin='round' stroke-linecap='round'><path d='M5 5h90v90H5zM35 5v90M65 5v90M5 35h90M5 65h90'/><path d='M50 70l10 18H40z' fill='%231e2633'/><circle cx='50' cy='20' r='9'/><circle cx='80' cy='50' r='9'/><circle cx='80' cy='50' r='6' fill='%231e2633'/><circle cx='20' cy='20' r='9'/><circle cx='80' cy='20' r='9'/></svg>"
+     },
+     {
+      "v": "3",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='%231e2633' stroke-width='3' stroke-linejoin='round' stroke-linecap='round'><path d='M5 5h90v90H5zM35 5v90M65 5v90M5 35h90M5 65h90'/><path d='M50 70l10 18H40z' fill='%231e2633'/><circle cx='50' cy='20' r='9'/><circle cx='80' cy='50' r='9'/><circle cx='20' cy='20' r='9'/><circle cx='20' cy='20' r='6' fill='%231e2633'/><circle cx='80' cy='20' r='9'/></svg>"
+     },
+     {
+      "v": "4",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='%231e2633' stroke-width='3' stroke-linejoin='round' stroke-linecap='round'><path d='M5 5h90v90H5zM35 5v90M65 5v90M5 35h90M5 65h90'/><path d='M50 70l10 18H40z' fill='%231e2633'/><circle cx='50' cy='20' r='9'/><circle cx='80' cy='50' r='9'/><circle cx='20' cy='20' r='9'/><circle cx='80' cy='20' r='9'/><circle cx='80' cy='20' r='6' fill='%231e2633'/></svg>"
+     }
+    ]
+   }
+  ],
+  "ziele": [
+   "Die Schülerinnen und Schüler können als Roboter genau und erst nach einem Tipp jeden Befehl ausführen.",
+   "Die Schülerinnen und Schüler können als Steuerkind Befehl für Befehl den Roboter zum Becher mit dem Stein steuern.",
+   "Die Schülerinnen und Schüler können nach einem falschen Weg ohne das andere Kind zu beschimpfen unterscheiden, ob falsch getippt oder falsch ausgeführt wurde.",
+   "Die Schülerinnen und Schüler können am Beispiel des Spiels mit eigenen Worten erklären, dass ein Roboter nichts von selbst tut."
+  ]
+ },
+ "blaetter": []
+}

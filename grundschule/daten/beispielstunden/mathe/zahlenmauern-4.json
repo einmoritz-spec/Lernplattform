@@ -1,0 +1,662 @@
+{
+ "thema": "mathe/zahlenmauern",
+ "titel": "Warum steht in der Mitte immer die 10? Forschen am Zahlengitter",
+ "kurz": "Die Kinder suchen alle Gitter zur Zielzahl 20, ordnen sie an der Leine und begründen mit roten und blauen Tüten, warum die Muster immer gelten.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Muster in Zahlengittern entdecken, systematisch alle Lösungen finden und allgemein begründen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Muster, Strukturen und funktionaler Zusammenhang",
+   "quelle": {
+    "id": "th26-m-7",
+    "t": "Muster beschreiben, begründen und selbst entwickeln"
+   }
+  },
+  "amk": [
+   "Probleme mathematisch lösen",
+   "Mathematisch argumentieren"
+  ],
+  "kinderziel": "Heute finde ich heraus, warum in allen Gittern etwas gleich bleibt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Zahlengitter mit Startzahl 0",
+     "mass": "möglichst vollständig und geordnet",
+     "inhalt": "alle Pluszahlpaare zur Zielzahl 20",
+     "op": "finden"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "II",
+    "pk": [
+     "Probleme mathematisch lösen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit Plättchen in zwei Farben, ein Paar nach dem anderen",
+     "erw": "mit einer Begründung, warum es genau elf sind"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an der geordneten Gitterwand",
+     "mass": "mit den Wörtern Mittelzahl, Diagonale und Zielzahl",
+     "inhalt": "Muster über alle Gitter",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "an der Mittelzahl, mit dem Satz „In allen Gittern ist die Mitte …“",
+     "erw": "an beiden Diagonalen und den Randzahlen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit roten und blauen Tüten",
+     "mass": "ohne bestimmte Zahlen",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum die Mittelzahl immer die Hälfte der Zielzahl ist"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "für die Mitte: eine rote und eine blaue Tüte sind halb so viel wie zwei und zwei",
+     "erw": "auch für die beiden Diagonalen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "im Forscherbericht",
+     "mass": "mit Begründung",
+     "inhalt": "die Mittelzahl und eine Diagonale zur Zielzahl 100",
+     "op": "vorhersagen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "III",
+    "pk": [
+     "Probleme mathematisch lösen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "die Mittelzahl mit Hilfe der Tüten",
+     "erw": "zusätzlich, ob die Zielzahl 21 bei Start 0 oder bei Start 1 möglich ist"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Ein Gitter mit Regeln",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Tafelbild entwickeln",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zeichnet ein leeres Gitter mit 9 Feldern an. Schreibt 0 links oben, „+ 3“ darüber und „+ 7“ an die Seite.\n„Nach rechts immer plus 3, nach unten immer plus 7. Wer füllt das nächste Feld?“\nBenennt Startzahl, Pluszahl, Mittelzahl und Zielzahl an den Feldern.\nFragt: „Unten rechts steht 20. Gibt es noch andere Pluszahlen, die auch auf 20 führen? Wie viele?“\nSammelt Schätzungen als Forscherfrage.",
+    "kinder": "Kommen nacheinander an die Tafel und füllen: 0, 3, 6, dann 7, 10, 13, dann 14, 17, 20.\nSchätzen, zum Beispiel „zwei“ oder „ganz viele“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafelgitter"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Wortspeicher und Lösungen"
+     }
+    ],
+    "kommentar": "Ein gemeinsames Beispiel klärt die Regeln. Die offene Zahl der Lösungen gibt der Forschung ein Ziel."
+   },
+   {
+    "phase": "Forschen: Alle Gitter zur 20",
+    "min": 20,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Erkunden",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Gibt jedem Paar leere Gitterkarten und das Blatt 1: „Findet alle Pluszahlpaare für die Zielzahl 20. Auf jede Karte kommt ein Gitter.“\nLegt Plättchen in zwei Farben für die Paare bereit, die sie brauchen.\nFragt nach 10 Minuten: „Wie geht ihr vor? Woher wisst ihr, ob eines fehlt?“\nLässt das Vorgehen auf dem Blatt notieren.",
+    "kinder": "Probieren, finden Tauschpaare wie 3 und 7, 7 und 3.\nMerken, dass eine Pluszahl um 1 größer und die andere um 1 kleiner werden kann.\nFüllen Gitterkarten aus und schreiben in einem Satz auf, wie sie gesucht haben.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Gitterkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "je Basis-Paar 40 Plättchen in zwei Farben"
+     }
+    ],
+    "kommentar": "Eigenes Suchen bringt verschiedene Strategien hervor, die später an der Wand verglichen werden.",
+    "auftrag": [
+     "20 Minuten",
+     "Findet alle Gitter mit Start 0 und Ziel 20.",
+     "Zu zweit, abwechselnd rechnen und prüfen",
+     "Plättchen, Wortspeicher",
+     "Fertig, wenn ihr begründen könnt, ob eines fehlt.",
+     "Jede Zielzahl zweimal prüfen: über rechts und über unten",
+     "Blatt 1 und Gitterkarten"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt auf ein Gitter je Pluszahl Plättchen in einer Farbe und schreibt jedes Paar auf eine Karte."
+     },
+     {
+      "n": "Die meisten",
+      "t": "Suchen alle Paare und ordnen ihre Karten."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Begründen die Zahl der Paare und suchen alle für Zielzahl 22."
+     }
+    ]
+   },
+   {
+    "phase": "Die Gitterwand",
+    "min": 15,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Spannt eine Leine und ruft auf: „Wer hat das Gitter mit + 0 nach rechts?“, dann + 1 und so weiter bis + 10. Doppelte kommen dahinter.\n„Sind das alle? Woran seht ihr es?“\n„Vergleicht die Felder von Gitter zu Gitter. Was ändert sich, was bleibt?“\nMarkiert die Entdeckungen der Kinder mit farbiger Kreide an einem Tafelgitter.",
+    "kinder": "Hängen die Karten geordnet mit Klammern auf.\nSagen: „Rechts wird es immer 1 mehr, unten 1 weniger.“\nEntdecken: Mitte immer 10, jede Diagonale 30, die Ecken sind gerade Zahlen.\nBegründen: „Von 0 bis 10 sind es 11 Möglichkeiten.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Wäscheleine, 11 Klammern"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "ausgefüllte Gitterkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Wortspeicher und Lösungen"
+     }
+    ],
+    "kommentar": "Erst die Ordnung macht die Vollständigkeit prüfbar und die festen Zahlen sichtbar."
+   },
+   {
+    "phase": "Bewegungspause",
+    "min": 4,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [],
+    "lehrer": "„Ich sage eine Pluszahl nach rechts. Ihr ergänzt zur 10: So oft klatscht ihr.“ Nennt 7, 2, 10 und 5.",
+    "kinder": "Klatschen 3, 8, 0 und 5 Mal.",
+    "medien": [],
+    "kommentar": "Bewegt und übt nebenbei die Paare zur 10."
+   },
+   {
+    "phase": "Die Tütenprobe",
+    "min": 18,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden",
+     "Mathekonferenz"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Zeigt eine rote Tütenkarte: „Darin ist die Pluszahl nach rechts. Wir wissen nicht, wie viel. In jeder roten Tüte ist gleich viel. Blau ist die Pluszahl nach unten.“\nVerteilt je Gruppe ein großes Gitter aus 9 Blättern und die Tütenkarten.\n„Legt in jedes Feld die Tüten, die bis dahin dazugekommen sind. Warum ist die Mitte die Hälfte vom Ziel?“\nFragt bei schnellen Gruppen: „Zählt die Tüten auf beiden Diagonalen.“",
+    "kinder": "Legen: oben nichts, eine rote, zwei rote; in der zweiten Zeile eine blaue dazu; unten zwei blaue.\nSehen: Mitte 1 rot und 1 blau, Ziel 2 rot und 2 blau.\nSagen: „Das Ziel ist zweimal die Mitte.“\nZählen auf jeder Diagonale 3 rote und 3 blaue Tüten.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Rote Tüten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Blaue Tüten"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe 9 weiße A4-Blätter"
+     }
+    ],
+    "kommentar": "Die Tüte steht für jede beliebige Zahl. Damit wird aus der Beobachtung an elf Gittern eine Begründung für alle.",
+    "auftrag": [
+     "18 Minuten",
+     "Legt das Gitter mit Tüten und erklärt, warum die Mitte die Hälfte vom Ziel ist.",
+     "In der Vierergruppe: zwei legen, eins prüft, eins erklärt",
+     "Wortspeicher, Beispielgitter mit 3 und 7",
+     "Fertig, wenn jedes Kind den Grund einmal gesagt hat.",
+     "Probe: in jede rote Tüte 3, in jede blaue 7",
+     "Gitter mit Tüten"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt die Tüten erst zum Gitter mit 3 und 7 und vergleicht Mitte und Ziel."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Erklärt auch, warum beide Diagonalen gleich viel ergeben."
+     }
+    ]
+   },
+   {
+    "phase": "Forscherbericht",
+    "min": 15,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Teilt Blatt 2 aus: „Schreibt, was ihr entdeckt habt und warum es immer gilt. Dann sagt ihr voraus, was beim Ziel 100 in der Mitte steht.“\nGibt Satzanfänge: „Die Mitte ist immer …, weil …“\nSieht bei den Vorhersagen zu und lässt an einem Gitter prüfen.",
+    "kinder": "Schreiben den Bericht mit einer Tütenzeichnung.\nSagen die Mittelzahl 50 und die Diagonale 150 voraus und prüfen mit einem selbst gewählten Paar.\nManche untersuchen die Zielzahl 21.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     }
+    ],
+    "kommentar": "Jedes Kind muss die Begründung selbst formulieren. Die Zielzahl 100 lässt sich nicht mehr durch Abschauen der Karten lösen.",
+    "auftrag": [
+     "15 Minuten",
+     "Schreibe deinen Forscherbericht und sage das Gitter zur 100 voraus.",
+     "Allein",
+     "Tütenbild, Satzanfänge, Gitterwand",
+     "Fertig, wenn Entdeckung, Grund und Vorhersage dastehen.",
+     "Vorhersage an einem eigenen Gitter prüfen",
+     "Blatt 2"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Aufgaben 1 bis 3, die Begründung darf eine beschriftete Tütenzeichnung sein."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zusätzlich Aufgabe 4 zu ungeraden Zielzahlen und anderem Start."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4,
+     3
+    ],
+    "lehrer": "Fragt: „Ziel 100: Was steht in der Mitte, und warum seid ihr euch sicher, ohne alle Gitter zu rechnen?“\nLässt ein Kind sein Prüfgitter anzeichnen.\nBlitzlicht: „Überzeugt hat mich …“\nDaumenprobe: „Ich kann erklären, warum es für alle Pluszahlen gilt.“",
+    "kinder": "Antworten: „50, weil das Ziel zweimal die Mitte ist.“\nZeichnen ein Gitter, zum Beispiel mit 20 und 30.\nNennen Beispielrechnung oder Tüten und begründen ihre Wahl.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "ein Forscherbericht unter der Kamera"
+     }
+    ],
+    "kommentar": "Die Frage nach der Sicherheit trennt Beispiele von Begründung."
+   }
+  ],
+  "material": "Je Gruppe: 9 weiße A4-Blätter als großes Gitter\nJe Basis-Paar 40 Plättchen in zwei Farben\nWäscheleine, 11 Klammern, farbige Kreide, Dokumentenkamera",
+  "notizen": "Didaktischer Schwerpunkt\n– Kern ist der Schritt vom Muster an Beispielen zur Begründung für alle Zahlen. Die Tüte vertritt eine beliebige Zahl.\n– Die Begründung mit Buchstaben ist nicht verlangt.\nDifferenzierung\n– Basis: Plättchen, Tüten zuerst am Zahlenbeispiel, Zeichnung als Begründung.\n– Erweitert: Vollständigkeit begründen, Zielzahl 22, ungerade Zielzahlen und anderer Start.\n– Alle legen Tüten und begründen die Mitte.\nPlan B und frühe Kinder\n– Ohne rotes und blaues Papier genügen die Muster auf den Karten: Streifen und Punkte.\n– Wer früh fertig ist, gibt zwei Felder eines Gitters vor und lässt den Nachbarn den Rest finden.\nWenn die Zeit knapp wird\n– Die Vorhersage zur 100 wandert in die Reflexion, Aufgabe 4 entfällt.",
+  "sachanalyse": "Aufbau und Auftrag\n– Im Zahlengitter steht links oben die Startzahl, nach rechts wird die obere, nach unten die linke Pluszahl addiert [[selter04 3]]\n– Gleiche Pluszahlen und die 0 sind erlaubt [[selter04 3]]\n– Ein Forscherauftrag verlangt möglichst viele Paare zur Zielzahl 20 samt Bericht über das Vorgehen [[selter04 4–5]]\nWas Kinder tun und finden\n– Manche probieren ungeordnet, andere nutzen Tauschpaare, zerlegen die Mittelzahl oder verändern die Pluszahlen gegensinnig [[selter04 4–5]]\n– Beim geordneten Aufhängen zeigt sich: Die Mittelzahl ist stets 10 und jede Diagonale ergibt 30 [[selter04 6]]\n– Rechts oben, links unten und rechts unten stehen immer gerade Zahlen [[selter04 6]]\nBegründung und Weiterführung\n– Mit den Pluszahlen a und b ergeben die Diagonalen 3a + 3b, die Eckzahlen 2a, 2b und 2a + 2b [[selter04 7]]\n– Weiterforschen lässt sich an anderen Zielzahlen und Startzahlen oder an größeren Gittern [[selter04 4, 8]]",
+  "lernvoraussetzungen": "Die Kinder addieren sicher im Zahlenraum bis 100, kennen gerade und ungerade Zahlen und haben schon Muster in Aufgabenfolgen beschrieben. Das Zahlengitter ist neu.",
+  "lv": {
+   "vw": [
+    {
+     "t": "sicher im Zahlenraum bis 100 addieren",
+     "kb": "sach",
+     "tz": [
+      1,
+      4
+     ]
+    },
+    {
+     "t": "Zahlen in zwei Teile zerlegen und geordnet aufschreiben",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "eine Vermutung mit „weil“ begründen",
+     "kb": "sach",
+     "tz": [
+      2,
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Wenn es bei allen ausprobierten Gittern stimmt, ist es damit bewiesen."
+    },
+    {
+     "t": "Die Pluszahlen 3 und 7 und die Pluszahlen 7 und 3 ergeben dasselbe Gitter."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Plättchen und Zahlenbeispiel vor der allgemeinen Tüte",
+     "art": "diff"
+    },
+    {
+     "t": "Ungerade Zielzahlen und anderer Start für sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Wortspeicher Startzahl, Pluszahl, Mittelzahl, Diagonale",
+     "art": "sprache"
+    },
+    {
+     "t": "Leine vorher spannen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann am Zahlengitter mit Startzahl 0 möglichst vollständig und geordnet alle Pluszahlpaare zur Zielzahl 20 finden.",
+   "Der Schüler kann an der geordneten Gitterwand mit den Wörtern Mittelzahl, Diagonale und Zielzahl Muster über alle Gitter beschreiben.",
+   "Der Schüler kann mit roten und blauen Tüten ohne bestimmte Zahlen begründen, warum die Mittelzahl immer die Hälfte der Zielzahl ist.",
+   "Der Schüler kann im Forscherbericht mit Begründung die Mittelzahl und eine Diagonale zur Zielzahl 100 vorhersagen."
+  ],
+  "vorher": [
+   {
+    "t": "Gitterkarten und Tütenkarten drucken, die roten Tüten auf rotes und die blauen auf blaues Papier, und schneiden",
+    "tage": 2
+   },
+   {
+    "t": "Blatt 1 und Blatt 2 kopieren",
+    "tage": 1
+   },
+   {
+    "t": "Wäscheleine spannen und Klammern bereitlegen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Gitterkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 17,
+    "liste": [
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 260 185'><rect x='62' y='43' width='52' height='36' fill='white' stroke='black' stroke-width='2'/><rect x='130' y='43' width='52' height='36' fill='white' stroke='black' stroke-width='2'/><rect x='198' y='43' width='52' height='36' fill='white' stroke='black' stroke-width='2'/><rect x='62' y='91' width='52' height='36' fill='white' stroke='black' stroke-width='2'/><rect x='130' y='91' width='52' height='36' fill='white' stroke='black' stroke-width='2'/><rect x='198' y='91' width='52' height='36' fill='white' stroke='black' stroke-width='2'/><rect x='62' y='139' width='52' height='36' fill='white' stroke='black' stroke-width='2'/><rect x='130' y='139' width='52' height='36' fill='white' stroke='black' stroke-width='2'/><rect x='198' y='139' width='52' height='36' fill='white' stroke='black' stroke-width='2'/><path d='M114 61h16M182 61h16' stroke='black' stroke-width='1.5'/><path d='M114 109h16M182 109h16' stroke='black' stroke-width='1.5'/><path d='M114 157h16M182 157h16' stroke='black' stroke-width='1.5'/><path d='M88 79v12M88 127v12' stroke='black' stroke-width='1.5'/><path d='M156 79v12M156 127v12' stroke='black' stroke-width='1.5'/><path d='M224 79v12M224 127v12' stroke='black' stroke-width='1.5'/><rect x='128' y='3' width='56' height='30' rx='6' fill='white' stroke='black' stroke-width='2'/><text x='142' y='24' font-size='18' font-family='sans-serif' text-anchor='middle'>+</text><rect x='2' y='91' width='52' height='30' rx='6' fill='white' stroke='black' stroke-width='2'/><text x='14' y='112' font-size='18' font-family='sans-serif' text-anchor='middle'>+</text><text x='88' y='67' font-size='18' font-family='sans-serif' text-anchor='middle'>0</text><text x='224' y='163' font-size='18' font-family='sans-serif' text-anchor='middle'>20</text></svg>",
+      "n": 8
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Rote Tüten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "rot: plus nach rechts",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 96'><path d='M20 30L80 30L92 92L8 92Z' fill='white' stroke='black' stroke-width='3'/><path d='M32 30C30 4 70 4 68 30' fill='none' stroke='black' stroke-width='3'/><path d='M36 40L28 84' stroke='black' stroke-width='5'/><path d='M52 40L44 84' stroke='black' stroke-width='5'/><path d='M68 40L60 84' stroke='black' stroke-width='5'/></svg>",
+      "n": 9
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Blaue Tüten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "blau: plus nach unten",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 96'><path d='M20 30L80 30L92 92L8 92Z' fill='white' stroke='black' stroke-width='3'/><path d='M32 30C30 4 70 4 68 30' fill='none' stroke='black' stroke-width='3'/><circle cx='36' cy='48' r='5' fill='black'/><circle cx='64' cy='48' r='5' fill='black'/><circle cx='50' cy='64' r='5' fill='black'/><circle cx='32' cy='78' r='5' fill='black'/><circle cx='68' cy='78' r='5' fill='black'/></svg>",
+      "n": 9
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Wortspeicher und Lösungen",
+    "art": "text",
+    "text": "Startzahl (links oben), Pluszahl, Mittelzahl (Mitte), Zielzahl (rechts unten), Randzahlen, Diagonale\n\nBeispiel + 3 nach rechts, + 7 nach unten:\n0, 3, 6\n7, 10, 13\n14, 17, 20\n\nElf Paare (rechts, unten): 0 und 10, 1 und 9, 2 und 8, 3 und 7, 4 und 6, 5 und 5, 6 und 4, 7 und 3, 8 und 2, 9 und 1, 10 und 0.\n\nImmer gleich: Mittelzahl 10, jede Diagonale 30. Rechts oben, links unten und rechts unten stehen gerade Zahlen.\n\nTüten (r rot, b blau):\n0, r, r r\nb, r b, r r b\nb b, r b b, r r b b\nMitte r b, Ziel zweimal r b. Diagonalen: je 3 r und 3 b.\n\nZiel 100: Mittelzahl 50, Diagonale 150. Ziel 22: zwölf Paare, Mittelzahl 11."
+   }
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Forscherblatt: Alle Gitter zur 20",
+   "s": {
+    "titel": "Alle Gitter zur 20",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "typ": "kasten",
+     "titel": "So geht das Zahlengitter",
+     "text": "Links oben steht die Startzahl 0. Nach rechts rechnest du immer die obere Pluszahl dazu, nach unten immer die linke. Rechts unten steht die Zielzahl 20.",
+     "stil": "info"
+    },
+    {
+     "typ": "zahlengitter",
+     "anw": "Finde zu jedem Gitter andere Pluszahlen, sodass unten rechts 20 steht.",
+     "aufbau": "ziel",
+     "ziel": 20,
+     "n": 4,
+     "items": [
+      {
+       "g": [
+        0,
+        1,
+        2,
+        9,
+        10,
+        11,
+        18,
+        19,
+        20,
+        1,
+        9
+       ],
+       "sicht": [
+        0,
+        8
+       ]
+      },
+      {
+       "g": [
+        0,
+        4,
+        8,
+        6,
+        10,
+        14,
+        12,
+        16,
+        20,
+        4,
+        6
+       ],
+       "sicht": [
+        0,
+        8
+       ]
+      },
+      {
+       "g": [
+        0,
+        5,
+        10,
+        5,
+        10,
+        15,
+        10,
+        15,
+        20,
+        5,
+        5
+       ],
+       "sicht": [
+        0,
+        8
+       ]
+      },
+      {
+       "g": [
+        0,
+        8,
+        16,
+        2,
+        10,
+        18,
+        4,
+        12,
+        20,
+        8,
+        2
+       ],
+       "sicht": [
+        0,
+        8
+       ]
+      }
+     ]
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "So haben wir gesucht:",
+     "loesung": "Zum Beispiel: Wir haben mit 0 und 10 angefangen. Dann wird die eine Pluszahl immer 1 größer und die andere 1 kleiner.",
+     "z": 3
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Wie viele Paare habt ihr? Fehlt noch eines? Begründe.",
+     "loesung": "11 Paare. Die erste Pluszahl kann 0 bis 10 sein, die zweite ergänzt zu 10.",
+     "z": 3
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Forscherbericht",
+   "s": {
+    "titel": "Unser Forscherbericht",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "typ": "aufgabe",
+     "anw": "Das haben wir an der Gitterwand entdeckt:",
+     "loesung": "Die Mittelzahl ist immer 10. Jede Diagonale ergibt 30.",
+     "z": 3
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Warum ist die Mitte immer die Hälfte der Zielzahl? Zeichne Tüten und erkläre.",
+     "loesung": "In der Mitte liegen eine rote und eine blaue Tüte. Im Ziel liegen zwei rote und zwei blaue. Das Ziel ist also zweimal die Mitte.",
+     "z": 6
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Zielzahl 100: Sage Mittelzahl und Diagonale voraus. Prüfe mit einem eigenen Gitter.",
+     "loesung": "Mittelzahl 50, Diagonale 150. Zum Beispiel + 20 und + 30: 0, 20, 40 / 30, 50, 70 / 60, 80, 100.",
+     "z": 6
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Kann die Zielzahl 21 herauskommen, wenn der Start 0 ist? Und wenn der Start 1 ist? Begründe.",
+     "loesung": "Mit Start 0 nicht: Jede Pluszahl kommt zweimal dazu, das gibt immer eine gerade Zahl. Mit Start 1 geht es, zum Beispiel + 4 und + 6.",
+     "niveau": 3,
+     "z": 5
+    }
+   ]
+  }
+ ]
+}

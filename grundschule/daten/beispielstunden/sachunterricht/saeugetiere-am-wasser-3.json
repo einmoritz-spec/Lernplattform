@@ -1,0 +1,482 @@
+{
+ "thema": "sachunterricht/saeugetiere-am-wasser",
+ "titel": "Paddelhände: Warum haben Biber Haut zwischen den Zehen?",
+ "kurz": "Die Kinder schieben Wasser mit und ohne „Schwimmhaut“, sortieren Tiere nach ihren Füßen und stempeln zwei Füße im Vergleich.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "An Versuchen und Bildern Tiere nach dem Bau ihrer Füße unterscheiden",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-2",
+    "t": "verschiedene Tier- und Pflanzenarten der Schul- oder Wohnumgebung unterscheiden"
+   }
+  },
+  "kinderziel": "Heute spüre ich, warum Haut zwischen den Zehen beim Schwimmen hilft.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an der Wanne mit und ohne Gefrierbeutel",
+     "mass": "vorsichtig und genau",
+     "inhalt": "den Druck des Wassers auf die Hand",
+     "op": "vergleichen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den Wörtern „leicht“ und „schwer“",
+     "erw": "mit dem Zählen der Züge und einem Vergleich der beiden Zahlen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Ende des Versuchs",
+     "mass": "mit Worten oder der Hand",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum Haut zwischen den Zehen beim Schwimmen hilft"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf die Haut zwischen den Zehen",
+     "erw": "auch für die Schwimmborsten der Wasserspitzmaus, geprüft mit dem Pinsel"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit den Tierkarten",
+     "mass": "richtig",
+     "inhalt": "Tiere mit Schwimmhäuten von anders gebauten Tieren",
+     "op": "unterscheiden"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den drei Tieren Biber, Nutria und Fischotter auf der einen Seite",
+     "erw": "mit Seehund und Wasserspitzmaus und ihrer Besonderheit"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Fingerfarbe",
+     "mass": "sorgfältig",
+     "inhalt": "einen Fuß ohne und einen Fuß mit Schwimmhaut",
+     "op": "stempeln"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "nach den vorgezeichneten Kreisen",
+     "erw": "frei, mit einem gesprochenen Satz zum Unterschied"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Wer schwimmt öfter?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Legt die zwei großen Fußbilder in die Mitte, ohne Namen zu sagen.\nFragt: „Was ist gleich? Was ist anders?“\nNennt dann: Biberfuß und Katzenpfote. Fragt: „Wer von beiden schwimmt öfter? Woran siehst du das?“\nSchreibt nichts an, hält die Vermutungen mit Stein oder Muschel auf dem Bild fest.",
+    "kinder": "Schauen und beschreiben: „Beide haben Zehen“, „Da ist was dazwischen“.\nVermuten: „Der Biber, weil er Haut hat.“\nLegen ihren Stein auf ein Bild.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Zwei Füße im Vergleich"
+     },
+     {
+      "typ": "frei",
+      "name": "24 kleine Steine"
+     }
+    ],
+    "kommentar": "Der Vergleich zweier Bilder braucht kein Lesen. Jedes Kind legt sich mit dem Stein fest und hat damit etwas zu prüfen."
+   },
+   {
+    "phase": "Paddelhand oder Fingerhand?",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Vormachen",
+     "Versuch"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Macht vor: Hand mit gespreizten Fingern ins Wasser und langsam schieben. Dann die Hand in den Gefrierbeutel, Finger spreizen, wieder schieben.\nFragt: „Was spürst du?“\nStartet das Wettpaddeln: Der Korken liegt an einem Ende, die Hand schiebt das Wasser dahinter. „Zählt die Züge, bis er drüben ist.“\nHilft beim Überziehen und fragt: „Warum braucht die Tütenhand weniger Züge?“",
+    "kinder": "Schieben nacheinander erst ohne, dann mit Beutel und sagen „leicht“ oder „schwer“.\nPaddeln den Korken: ein Kind paddelt, eines zählt laut, zwei schauen. Dann wird gewechselt.\nZeigen mit den Fingern die Zahl der Züge und vergleichen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "6 Wannen mit lauwarmem Wasser, 6 Korken"
+     },
+     {
+      "typ": "frei",
+      "name": "24 Gefrierbeutel und lose Haargummis"
+     },
+     {
+      "typ": "frei",
+      "name": "12 Handtücher"
+     }
+    ],
+    "kommentar": "Der Unterschied ist am eigenen Körper zu spüren. Das Zählen macht aus dem Gefühl eine Beobachtung, die man vergleichen kann.",
+    "auftrag": [
+     "12 Minuten",
+     "Schiebt Wasser mit der Fingerhand und mit der Tütenhand und bringt den Korken hinüber.",
+     "Zu viert, jedes Kind kommt dran",
+     "Vormachen der Lehrkraft, Handzeichen",
+     "Fertig, wenn jedes Kind beide Hände ausprobiert hat.",
+     "Zeigt mit den Fingern, wie viele Züge ihr gebraucht habt.",
+     "Versuch Paddelhand"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Fühlen und vergleichen: Wo ist es schwer, wo leicht? Sagen, mit welcher Hand mehr Wasser mitkommt."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Züge zählen und vergleichen. Danach einen Löffelstiel und einen Borstenpinsel durchs Wasser ziehen und sagen, was mehr Wasser schiebt."
+     }
+    ]
+   },
+   {
+    "phase": "Wer hat was am Fuß?",
+    "min": 9,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Verteilt je Gruppe die fünf Tierkarten und die zwei Feldschilder.\nSagt die Tiernamen vor und zeigt bei jedem die Füße am Körper mit der eigenen Hand.\nErzählt zu jedem Tier einen Satz: „Der Biber hat Haut zwischen den Zehen an den Hinterfüßen. Die Nutria auch. Der Fischotter auch. Der Seehund hat Flossen. Die Wasserspitzmaus hat steife Haare, die Borsten.“\nLässt legen und fragt: „Warum liegt der Seehund dort?“",
+    "kinder": "Sprechen die Tiernamen nach.\nLegen die Karten unter die zwei Schilder und begründen mit der Hand.\nMalen mit dem Finger in die Luft, wie eine Flosse aussieht.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tierkarten zum Sortieren"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Sortierfelder"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Lösung und Forschersätze"
+     }
+    ],
+    "kommentar": "Nicht jedes Wassertier hat Schwimmhäute. Das Sortieren zeigt, dass es verschiedene Lösungen für dasselbe Ziel gibt: breit und gut im Wasser.",
+    "auftrag": [
+     "6 Minuten",
+     "Legt die Tiere unter „Schwimmhäute“ oder „Anders gebaut“.",
+     "In der Vierergruppe, jedes Kind legt mindestens eine Karte",
+     "Vorgesprochene Sätze, Tierbilder",
+     "Fertig, wenn alle fünf Karten liegen.",
+     "Vergleicht mit der Gruppe nebenan.",
+     "Tierkarten sortieren"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Die drei Tiere mit Schwimmhäuten zuerst unter das Fußschild legen: Biber, Nutria, Fischotter."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Seehund und Wasserspitzmaus legen und sagen, womit sie paddeln."
+     }
+    ]
+   },
+   {
+    "phase": "Unser Stempelbild",
+    "min": 9,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Zeigt das gefaltete Blatt: links ohne Schwimmhaut, rechts mit.\nMacht vor: vier Fingerkuppen für die Zehen, dann rechts fünf und die Haut dazwischen mit dem Finger ausmalen.\nGeht herum und fragt: „Welcher Fuß ist zum Schwimmen?“",
+    "kinder": "Stempeln links eine Pfote ohne Haut.\nStempeln rechts einen Fuß und malen die Haut dazwischen aus.\nErzählen ihrem Nachbarkind, welcher Fuß der Biberfuß ist.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Kind 1 gefaltetes A4-Blatt"
+     },
+     {
+      "typ": "frei",
+      "name": "abwaschbare Fingerfarbe, Lappen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Zwei Füße im Vergleich"
+     }
+    ],
+    "kommentar": "Das Stempeln hält die Einsicht ohne Schreiben fest. Die Haut selbst auszumalen lenkt den Blick genau auf das Merkmal.",
+    "auftrag": [
+     "8 Minuten",
+     "Stempelt zwei Füße, einen ohne und einen mit Schwimmhaut.",
+     "Jedes Kind für sich",
+     "Große Fußbilder an der Tafel",
+     "Fertig, wenn beide Füße auf dem Blatt sind.",
+     "Erkläre deinem Nachbarkind den Unterschied.",
+     "Stempelbild"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Das Blatt hat kleine vorgezeichnete Kreise für die Zehen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Ohne Vorlage stempeln und dazu einen Satz sagen oder ein Wort schreiben."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Paddelfuß",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Legt die Fußbilder wieder in die Mitte: „Wer schwimmt öfter? Was sagst du jetzt?“\nFragt: „Was hat eure Hand im Beutel gespürt?“\nZeigt eine Kinderschwimmflosse: „Warum sieht sie so aus?“\nDaumenprobe: „Ich kann erklären, was Schwimmhäute tun.“",
+    "kinder": "Beantworten die Frage und nehmen ihren Stein zurück.\nSagen: „Mit der Haut ist der Fuß wie ein Paddel.“\nÜbertragen: „Die Flosse macht den Fuß auch breit.“\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Zwei Füße im Vergleich"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Kinderschwimmflosse"
+     }
+    ],
+    "kommentar": "Die Flosse zeigt, dass Menschen dasselbe Prinzip nutzen. Der Stein vom Anfang macht den Lernzuwachs sichtbar."
+   }
+  ],
+  "material": "Je Vierergruppe: 1 Wanne oder große Auflaufform (halb voll, lauwarm), 1 Korken, 4 Gefrierbeutel (3 Liter), 4 weiche Haargummis, 2 Handtücher, 1 Löffel, 1 Borstenpinsel\nJe Kind: 1 gefaltetes A4-Blatt, 1 Stein\nFür die Klasse: abwaschbare Fingerfarbe, Lappen, 1 Kinderschwimmflosse",
+  "notizen": "Didaktischer Schwerpunkt\n– Kern: Die Haut zwischen den Zehen macht den Fuß breit wie ein Paddel. Damit kommt ein Tier im Wasser gut voran.\n– Damm, Burg und Spurensuche bleiben außen vor, es geht um ein einziges Körpermerkmal.\n– Die Tütenhand ist ein Modell. Sagen: „Die Tüte macht es so ähnlich wie die Haut beim Biber.“\nDifferenzierung\n– Basis: leicht und schwer vergleichen, drei Tiere zuordnen, Stempeln nach Kreisen.\n– Erweitert: Züge zählen, Pinseltest, Flossen und Borsten erklären.\nSicherheit\n– Beutel nie über Kopf oder Gesicht, sie werden gezählt und eingesammelt. Haargummi nur locker.\n– Ärmel hoch, verschüttetes Wasser sofort wischen. Kinder mit Pflaster oder gereizter Haut tragen den Beutel an der anderen Hand.\nPlan B\n– Bewegt sich der Korken bei manchen Gruppen kaum, zählt nur das Gefühl: leicht oder schwer.\nWenn die Zeit knapp wird\n– Nur drei Tierkarten sortieren.",
+  "sachanalyse": "Füße und Flossen\n– Biber, Bisam und Nutria haben Schwimmhäute an den Hinterfüßen [[tpw 56–63]]\n– Beim Fischotter sitzen Schwimmhäute zwischen den Zehen [[tpw 56–63]]\n– Die Wasserspitzmaus hat Schwimmborsten an der Unterseite des Schwanzes und an den Hinterfüßen [[tpw 58–59]]\n– Beim Seehund sind die Gliedmaßen zu Flossen umgeformt [[tpw 56–63]]\n– Der Schweinswal hat einen stromlinienförmigen Körper [[tpw 56–63]]\nSchwimmen und Tauchen\n– Fast alle Säugetiere am Wasser schwimmen und tauchen gut, die Wasserfledermaus jagt dagegen fliegend dicht darüber [[tpw 56–63]]\n– Die Schermaus nutzt beim Schwimmen alle vier Füße und beim Tauchen nur die Hinterfüße [[tpw 58–59]]\n– Der Biber schwimmt und taucht gut, sein breiter flacher Schwanz heißt Kelle [[tpw 56–57]]",
+  "lernvoraussetzungen": "Die Kinder haben schon im Wasser geplanscht oder sind geschwommen und kennen Katzen oder Hunde. Die Tiernamen sind zum Teil neu. Lesen ist nicht nötig.",
+  "lv": {
+   "vw": [
+    {
+     "t": "mit Wasser und Material vorsichtig umgehen",
+     "kb": "selbst",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "bis 20 zählen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "Bilder nach einem Merkmal ordnen",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Zum Schwimmen braucht man nur Beine, die Füße sind egal."
+    },
+    {
+     "t": "Alle Tiere im Wasser haben Schwimmhäute."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Fühlwörter leicht und schwer mit Handzeichen für Basis",
+     "art": "diff"
+    },
+    {
+     "t": "Züge zählen und Pinseltest für Erweitert",
+     "art": "diff"
+    },
+    {
+     "t": "Tiernamen mit Bild vorsprechen und nachsprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Wannen auf Handtücher stellen, Ersatzkleidung bereithalten",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann an der Wanne mit und ohne Gefrierbeutel vorsichtig und genau den Druck des Wassers auf die Hand vergleichen.",
+   "Der Schüler kann am Ende des Versuchs mit Worten oder der Hand erklären, warum Haut zwischen den Zehen beim Schwimmen hilft.",
+   "Der Schüler kann mit den Tierkarten richtig Tiere mit Schwimmhäuten von anders gebauten Tieren unterscheiden.",
+   "Der Schüler kann mit Fingerfarbe sorgfältig einen Fuß ohne und einen Fuß mit Schwimmhaut stempeln."
+  ],
+  "vorher": [
+   {
+    "t": "Wettpaddeln selbst ausprobieren: Mit dem Beutel muss der Korken mit deutlich weniger Zügen ankommen oder sich spürbar mehr Wasser schieben lassen. Sonst breitere Beutel nehmen.",
+    "tage": 3
+   },
+   {
+    "t": "Fingerfarbe, Beutel, Haargummis und eine Schwimmflosse besorgen",
+    "tage": 3
+   },
+   {
+    "t": "Fuß- und Tierkarten drucken und schneiden, Blätter falten, für Basis Zehenkreise vorzeichnen",
+    "tage": 1
+   },
+   {
+    "t": "Wannen füllen und auf Handtücher stellen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Zwei Füße im Vergleich",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Biber: Hinterfuß",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200' width='200' height='200' fill='none' stroke='%23222' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M82 188C76 140 40 112 18 62Q46 70 56 32Q76 60 100 16Q124 60 144 32Q154 70 182 62C160 112 124 140 118 188Z' fill='%23d7b899'/%3E%3Cpath d='M97 165Q60 115 22 66M98 160Q70 95 57 38M100 158V24M102 160Q130 95 143 38M103 165Q140 115 178 66'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Katze: Pfote",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200' width='200' height='200' fill='none' stroke='%23222' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M60 185V140Q30 125 45 100Q70 80 100 82Q130 80 155 100Q170 125 140 140V185' fill='%23ddd'/%3E%3Cellipse cx='48' cy='70' rx='17' ry='23' fill='%23ddd' transform='rotate(-20 48 70)'/%3E%3Cellipse cx='82' cy='45' rx='17' ry='24' fill='%23ddd'/%3E%3Cellipse cx='122' cy='45' rx='17' ry='24' fill='%23ddd'/%3E%3Cellipse cx='154' cy='70' rx='17' ry='23' fill='%23ddd' transform='rotate(20 154 70)'/%3E%3C/svg%3E"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Tierkarten zum Sortieren",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Biber",
+      "r": "",
+      "bild": "bilder/sachunterricht/tpw/saeugetiere/biber-b.webp"
+     },
+     {
+      "v": "Nutria",
+      "r": "",
+      "bild": "bilder/sachunterricht/tpw/saeugetiere/nutria.webp"
+     },
+     {
+      "v": "Fischotter",
+      "r": "",
+      "bild": "bilder/sachunterricht/tpw/saeugetiere/fischotter.webp"
+     },
+     {
+      "v": "Seehund",
+      "r": "",
+      "bild": "bilder/sachunterricht/tpw/saeugetiere/seehund.webp"
+     },
+     {
+      "v": "Wasserspitzmaus",
+      "r": "",
+      "bild": "bilder/sachunterricht/tpw/saeugetiere/wasserspitzmaus.webp"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Sortierfelder",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Schwimmhäute",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200' width='200' height='200' fill='none' stroke='%23222' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M82 188C76 140 40 112 18 62Q46 70 56 32Q76 60 100 16Q124 60 144 32Q154 70 182 62C160 112 124 140 118 188Z' fill='%23d7b899'/%3E%3Cpath d='M97 165Q60 115 22 66M98 160Q70 95 57 38M100 158V24M102 160Q130 95 143 38M103 165Q140 115 178 66'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Anders gebaut",
+      "r": "",
+      "bild": "zeichen:fragen"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Lösung und Forschersätze",
+    "art": "text",
+    "text": "Schwimmhäute: Biber, Nutria, Fischotter\nAnders gebaut: Seehund (Flossen), Wasserspitzmaus (steife Haare, die Schwimmborsten)\n\nForschersätze:\n„Mit der Tüte schiebt meine Hand mehr Wasser.“\n„Die Haut zwischen den Zehen macht den Fuß breit, wie ein Paddel.“"
+   }
+  ]
+ },
+ "blaetter": []
+}

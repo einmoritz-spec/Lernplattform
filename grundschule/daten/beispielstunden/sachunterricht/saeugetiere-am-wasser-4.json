@@ -1,0 +1,647 @@
+{
+ "thema": "sachunterricht/saeugetiere-am-wasser",
+ "titel": "Ein Seehundbaby heult am Strand: Nicht anfassen! Was dann?",
+ "kurz": "Die Kinder lernen, warum ein Heuler ruft, spielen am Seil-Strand das richtige Verhalten und gestalten ein Schild für andere.",
+ "klasse": "2",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Verantwortungsbewusstsein für das eigene Verhalten am Gewässer entwickeln",
+  "grobMeta": {
+   "th": [
+    "selbst",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th26-s-4",
+    "t": "Verantwortungsbewusstsein für das eigene Verhalten an und in Gewässern entwickeln (BNE)"
+   }
+  },
+  "kinderziel": "Heute lerne ich, wie ich einem Seehundbaby richtig helfe.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit den Wissenskarten",
+     "mass": "in einem Satz",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum ein junger Seehund heult"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Der Heuler heult, weil …“",
+     "erw": "und dazu sagen, wann die Jungen geboren werden"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "im Rollenspiel am Seil-Strand",
+     "mass": "ruhig und sicher",
+     "inhalt": "das richtige Verhalten bei einem Heuler",
+     "op": "zeigen"
+    },
+    "th": [
+     "selbst",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den Richtig-oder-falsch-Bildern als Stütze",
+     "erw": "auch mit einem Anruf, der sagt, wo der Heuler liegt"
+    },
+    "quelle": {
+     "id": "th26-s-4",
+     "t": "Verantwortungsbewusstsein für das eigene Verhalten an und in Gewässern entwickeln (BNE)"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "auf dem Strandschild",
+     "mass": "mit Zeichnung und kurzen Sätzen",
+     "inhalt": "zwei Regeln zum Umgang mit einem Heuler",
+     "op": "darstellen"
+    },
+    "th": [
+     "methode",
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit einem Verbotszeichen und abgeschriebenen Wörtern",
+     "erw": "mit eigenen Sätzen und einer Begründung mit „weil“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Test des Schildes",
+     "mass": "mit einem eigenen Satz",
+     "inhalt": "die Wirkung des Nachbarschildes",
+     "op": "prüfen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen, was verstanden wurde",
+     "erw": "mit einem genauen Verbesserungsvorschlag"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Da heult jemand",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Erzählen",
+     "Blitzlicht"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Liest das Hörbild vor und zeigt dann das Foto vom Seehund.\nFragt: „Würdest du hingehen? Was würdest du tun?“\nSammelt die Antworten auf zwei Zettelseiten: „Ich gehe hin“ und „Ich bleibe weg“. Bewertet noch nichts.\nSchreibt die Frage an: Wie helfen wir einem jungen Seehund richtig?",
+    "kinder": "Hören zu und heulen leise mit.\nSagen: „Ich würde es streicheln“, „Ich hole Wasser“, „Vielleicht kommt die Mama“.\nOrdnen ihre Meinung einer Seite zu.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Hörbild zum Vorlesen"
+     },
+     {
+      "typ": "frei",
+      "name": "Foto vom Seehund aus den Wissenskarten"
+     },
+     {
+      "typ": "frei",
+      "name": "2 Zettelseiten an der Tafel"
+     }
+    ],
+    "kommentar": "Die Kinder wollen helfen. Dieser Wunsch wird ernst genommen und später mit der richtigen Hilfe verbunden."
+   },
+   {
+    "phase": "Wissen holen und messen",
+    "min": 15,
+    "soz": [
+     "pa",
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Textarbeit",
+     "Erkunden"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Gibt jedem Paar die drei Wissenskarten: „Lest abwechselnd einen Satz.“\nStellt dann in den Vierergruppen die Aufgabe: „Legt zwei Meterlineale hintereinander. Wie lang wird ein Seehund? Legt euch daneben.“\nFragt: „Warum heult das Junge? Was tut die Mutter?“\nSchreibt die drei Regeln an die Tafel: weit weg, nicht anfassen, Hund an die Leine, Hilfe rufen.",
+    "kinder": "Lesen zu zweit und erzählen dem Partner, was sie erfahren haben.\nMessen in der Gruppe: zwei Lineale ergeben 2 Meter, fast so lang kann ein Seehund werden.\nSehen: Der Seehund ist länger als sie selbst.\nBeantworten die Frage.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Wissenskarten"
+     },
+     {
+      "typ": "frei",
+      "name": "12 Meterlineale"
+     }
+    ],
+    "kommentar": "Das Messen am eigenen Körper zeigt, wie groß das Tier wird, das zuerst niedlich wirkt. Kurze Sätze in Partnerarbeit entlasten das Lesen.",
+    "auftrag": [
+     "13 Minuten",
+     "Lest die Karten, findet die Antwort und messt die Länge eines Seehunds.",
+     "Erst zu zweit, dann in der Vierergruppe",
+     "Karten mit Bildzeichen, Lehrkraft",
+     "Fertig, wenn ihr sagen könnt, warum der Heuler heult, und ein Kind neben den Linealen lag.",
+     "Erzählt es der Nachbargruppe.",
+     "Wissenskarten und Messen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Die erste und dritte Karte lesen, die Lehrkraft oder das Partnerkind liest mit."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Alle drei Karten lesen und sagen, wann die Jungen geboren werden und wer gerufen wird."
+     }
+    ]
+   },
+   {
+    "phase": "Am Seil-Strand",
+    "min": 20,
+    "soz": [
+     "ga"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Rollenspiel",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Bildet 4 Gruppen zu 6 und verteilt die Rollen. Legt zwei Seile als Strand.\nLässt jede Gruppe erst die falsche Szene spielen. Beim „Stopp!“ frieren alle ein: „Was war falsch?“\nDann die richtige Szene. Zeigt, wie weit „weit“ ist: 10 große Schritte im Spiel.\nSagt dazu: „Am echten Strand bleibt ihr noch viel weiter weg.“\nZwei Gruppen spielen, zwei schauen mit den Regeln zu, dann Wechsel.",
+    "kinder": "Spielen mit ihrer Rolle: Der Heuler heult, Kind und Erwachsene kommen an.\nDie Stopp-Ruferin ruft, alle stoppen und sagen, was falsch war.\nSpielen richtig: Abstand, Hund an der kurzen Leine, die erwachsene Person „ruft an“ und sagt, wo das Tier liegt.\nDie Beobachtenden prüfen die drei Regeln.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Rollenkarten Strand"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Richtig-oder-falsch-Bilder"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Lösungen"
+     },
+     {
+      "typ": "frei",
+      "name": "2 Seile, 2 Matten, 2 Stoffhunde mit Leine, 2 Spieltelefone"
+     }
+    ],
+    "kommentar": "Im Spiel wird aus dem Wunsch zu helfen eine Handlung: stoppen, weggehen, Erwachsene holen. Die falsche Szene zuerst macht die Regel nötig.",
+    "auftrag": [
+     "20 Minuten",
+     "Spielt erst falsch, ruft Stopp und spielt dann richtig.",
+     "In der Sechsergruppe, jedes Kind eine Rolle",
+     "Regeln an der Tafel, Rollenkarten",
+     "Fertig, wenn eure Gruppe einmal richtig gespielt hat.",
+     "Die Beobachtenden sagen: eingehalten oder nicht.",
+     "Spiel am Seil-Strand"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Vor dem Spiel die sechs Bilder in „richtig“ und „falsch“ legen. Im Spiel Rolle als Kind, Hundehalter oder Heuler."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Rolle als Erwachsene, Stopp-Ruf oder Beobachter. Beim Anruf genau sagen, wo der Heuler liegt."
+     }
+    ]
+   },
+   {
+    "phase": "Bewegungspause",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [],
+    "lehrer": "Sagt an: „Ihr seid Seehunde. Klatscht mit den Flossen, dreht den Kopf und schaut euch um. Jetzt taucht ihr ab: ganz klein machen. Zum Schluss ruht ihr auf der Sandbank aus.“",
+    "kinder": "Bewegen sich an ihrem Platz wie Seehunde und werden am Ende still.",
+    "medien": [],
+    "kommentar": "Nach dem Spiel kommt die Gruppe mit einer kurzen, klaren Bewegung zur Ruhe, bevor am Schild gearbeitet wird."
+   },
+   {
+    "phase": "Schilderwerkstatt",
+    "min": 22,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Schreiben"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Fragt: „Wer am Strand entlanggeht, liest im Vorbeigehen. Was muss er auf eurem Schild sofort sehen?“\nVerteilt an jedes Paar ein Schildblatt.\nHilft beim Zeichnen eines Verbotszeichens und fragt: „Welche Regel ist die wichtigste?“\nGibt Erweitert-Paaren die Nasenlöcher-Karten: „Wer ist wer?“",
+    "kinder": "Planen zu zweit, welche zwei Regeln auf ihr Schild kommen.\nZeichnen im Rahmen und schreiben darunter.\nLesen sich ihr Schild laut vor und verbessern.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Nasenlöcher-Karten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Richtig-oder-falsch-Bilder"
+     },
+     {
+      "typ": "frei",
+      "name": "Buntstifte, dicke Filzstifte"
+     }
+    ],
+    "kommentar": "Ein Schild zwingt zur Auswahl und zum klaren Satz. So wird aus der gespielten Regel eine Botschaft für andere.",
+    "auftrag": [
+     "20 Minuten",
+     "Malt und schreibt ein Schild, das anderen sagt, was sie am Strand tun sollen.",
+     "Zu zweit, ein Kind malt, eines schreibt, dann Wechsel",
+     "Regeln an der Tafel, Bilder, Wörter",
+     "Fertig, wenn zwei Regeln als Bild oder Satz auf dem Schild stehen.",
+     "Lest euer Schild laut und prüft: Verstehen es andere?",
+     "Strandschild"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Ein großes Verbotszeichen malen und die Wörter „Nicht anfassen!“ und „Hund an die Leine!“ abschreiben."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zwei eigene Sätze schreiben und jeden mit „weil“ begründen. Auf der Rückseite Seehund und Kegelrobbe an den Nasen zeichnen."
+     }
+    ]
+   },
+   {
+    "phase": "Schildertest",
+    "min": 10,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Partnerkontrolle",
+     "Präsentation"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Lässt jedes Paar sein Schild an ein Nachbarpaar geben: „Sagt nichts dazu.“\nFragt: „Was sollst du laut Schild tun?“\nGibt 3 Minuten zum Verbessern.",
+    "kinder": "Erklären das fremde Schild in eigenen Worten.\nDie Schildmacher hören zu und vergleichen mit ihrer Absicht.\nVerbessern, was unklar war.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "die Schilder"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Wenn andere das Schild falsch verstehen, merkt man, was fehlt. Die Rückmeldung betrifft das Schild und nicht die Kinder.",
+    "auftrag": [
+     "8 Minuten",
+     "Erklärt das Schild eines anderen Paares und verbessert danach euer eigenes.",
+     "Zwei Paare zusammen",
+     "Frage: Was sollst du tun?",
+     "Fertig, wenn jedes Schild einmal erklärt wurde.",
+     "Die Schildmacher vergleichen mit ihrer Absicht.",
+     "Schildertest"
+    ]
+   },
+   {
+    "phase": "Reflexion: Hilfe durch Abstand",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Holt die zwei Zettelseiten vom Anfang: „Wohin gehört ihr jetzt?“\nFragt: „Ist Weggehen auch Helfen?“\nHängt drei Schilder an die Wand.\nDaumenprobe: „Ich weiß, was ich tue, wenn ich einen Heuler sehe.“",
+    "kinder": "Antworten: „Ich gehe weg und hole einen Erwachsenen.“\nBegründen: „Sonst kommt die Mutter vielleicht nicht zurück.“\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "die Schilder"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Lösungen"
+     }
+    ],
+    "kommentar": "Die Frage vom Anfang zeigt, dass sich die Meinung ändern darf. Helfen heißt hier Zurückhaltung."
+   }
+  ],
+  "material": "Für die Klasse: 12 Meterlineale, 2 Seile, 2 Matten, 2 Stoffhunde mit Leine, 2 Spieltelefone oder Bauklötze\nJe Paar: 1 Blatt „Unser Strandschild“, Buntstifte, dicker Filzstift\nTafel oder Plakat mit zwei Spalten „Ich gehe hin“ und „Ich bleibe weg“, Haftzettel",
+  "notizen": "Didaktischer Schwerpunkt\n– Kern: Einem jungen Seehund hilft man, indem man Abstand hält, Hunde fernhält und Erwachsene Fachleute rufen lässt.\n– Es geht um die Meeresküste und das eigene Verhalten. Biber, Ufer und Binnengewässer kommen nicht vor.\nDifferenzierung\n– Basis: Bilder sortieren, Verbotszeichen und Wörter abschreiben.\n– Erweitert: alle Karten, Anruf, „weil“-Begründung, Nasenlöcher.\nSensibel\n– Kinder, die Angst haben, ein Tier alleinzulassen, bekommen die Zusage: Erwachsene holen Hilfe, das Tier wird nicht vergessen.\nSicherheit\n– Seile flach auslegen, Matten gegen Rutschen sichern. Niemand trägt oder zieht ein anderes Kind.\nWenn die Zeit knapp wird\n– Den Schildertest nur mit einem Paar vorführen, die übrigen Schilder später.\nFrüh fertig\n– Ein zweites Schild für den Schulflur malen.",
+  "sachanalyse": "Der Heuler\n– Im Frühling kommen im Wattenmeer tausende Seehundjunge zur Welt [[tpw 62–63]]\n– Die Jungen rufen heulend, wenn sie ihre Mutter suchen, darum heißen sie Heuler [[tpw 62–63]]\nRichtig helfen\n– Bei einem jungen Seehund am Strand hält man großen Abstand, fasst ihn nicht an und hält Hunde fern [[shseeh]]\n– Benachrichtigt werden Seehundjäger, eine Seehundstation oder die Polizei [[shseeh]]\nSeehund und Kegelrobbe\n– Der Seehund ist 100 bis 190 Zentimeter lang, grau bis gelblich, mit kleinem Kopf und V-förmigen Nasenlöchern [[tpw 62–63]]\n– Er ruht oft in großen Gruppen auf Sandbänken [[tpw 62–63]]\n– Die Kegelrobbe wird bis 260 Zentimeter lang, hat parallele Nasenlöcher und ist das größte Raubtier Deutschlands [[tpw 62–63]]\n– Junge Kegelrobben haben langes weißes Fell und kommen im Winter zur Welt [[tpw 62–63]]",
+  "lernvoraussetzungen": "Die Kinder haben Seehunde vielleicht im Zoo, in Bildern oder im Urlaub gesehen und wollen Tieren helfen. Kurze Sätze lesen und schreiben gelingt überwiegend. Rollenspiele mit Stopp-Regel werden kurz erklärt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "kurze Sätze lesen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "in einer Gruppe eine Rolle übernehmen und auf Stopp reagieren",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "einen kurzen Satz schreiben",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Ein Tierbaby allein ist verlassen und braucht mich."
+    },
+    {
+     "t": "Streicheln ist Liebsein und hilft dem Tier."
+    },
+    {
+     "t": "Ein Seehund gehört ins Wasser, also muss man ihn hineintragen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Bilder und Partnerlesen für Basis",
+     "art": "diff"
+    },
+    {
+     "t": "Anruf, Begründung und Nasenlöcher für Erweitert",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter Heuler, Abstand, anfassen, Leine mit Bild an die Tafel",
+     "art": "sprache"
+    },
+    {
+     "t": "Spielfläche frei räumen, Rollenkarten in Umschläge sortieren",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann mit den Wissenskarten in einem Satz erklären, warum ein junger Seehund heult.",
+   "Der Schüler kann im Rollenspiel am Seil-Strand ruhig und sicher das richtige Verhalten bei einem Heuler zeigen.",
+   "Der Schüler kann auf dem Strandschild mit Zeichnung und kurzen Sätzen zwei Regeln zum Umgang mit einem Heuler darstellen.",
+   "Der Schüler kann beim Test des Schildes mit einem eigenen Satz die Wirkung des Nachbarschildes prüfen."
+  ],
+  "vorher": [
+   {
+    "t": "Wissens-, Rollen-, Bild- und Nasenlöcher-Karten drucken und schneiden",
+    "tage": 2
+   },
+   {
+    "t": "Seile, Matten, Stoffhunde, Lineale und Spieltelefone besorgen",
+    "tage": 2
+   },
+   {
+    "t": "Spielfläche für zwei Strände planen und prüfen, ob sie frei ist",
+    "tage": 1
+   },
+   {
+    "t": "Blätter je Paar kopieren und Zettelspalten an die Tafel schreiben",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Hörbild zum Vorlesen",
+    "art": "text",
+    "text": "(leise, dann lauter heulen: „Huuu, huuu, huuu“)\n„Stell dir vor: Du gehst am Strand spazieren. Der Wind weht. Da hörst du etwas. Es klingt, als ob jemand weint. Hinter einem Haufen Seegras liegt ein kleines Tier mit großen Augen. Es schaut dich an und heult.“\nDann das Foto zeigen und fragen: „Würdest du hingehen?“"
+   },
+   {
+    "id": "k2",
+    "name": "Wissenskarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Im Frühling werden im Wattenmeer viele Seehunde geboren. Ein Junges heult, wenn es seine Mutter sucht. Darum heißt es Heuler.",
+      "r": "",
+      "bild": "bilder/sachunterricht/tpw/saeugetiere/seehund.webp"
+     },
+     {
+      "v": "Ein erwachsener Seehund ist 1 Meter bis fast 2 Meter lang. Er ruht oft in Gruppen auf Sandbänken.",
+      "r": "",
+      "bild": "zeichen:messen"
+     },
+     {
+      "v": "Liegt ein junger Seehund am Strand: Bleib weit weg. Fass ihn nicht an. Halte Hunde fern. Erwachsene rufen die Seehundstation, den Seehundjäger oder die Polizei.",
+      "r": "",
+      "bild": "zeichen:nein"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Rollenkarten Strand",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 4,
+    "liste": [
+     {
+      "v": "Heuler: liegt auf der Matte und heult leise",
+      "r": "",
+      "bild": "zeichen:sprechen"
+     },
+     {
+      "v": "Kind am Strand: entdeckt den Heuler",
+      "r": "",
+      "bild": "zeichen:schauen"
+     },
+     {
+      "v": "Erwachsene Person: ruft mit dem Spieltelefon Hilfe",
+      "r": "",
+      "bild": "zeichen:sprechen"
+     },
+     {
+      "v": "Hundehalter: führt den Stoffhund",
+      "r": "",
+      "bild": "zeichen:holen"
+     },
+     {
+      "v": "Stopp-Ruf: ruft „Stopp!“, wenn etwas falsch ist",
+      "r": "",
+      "bild": "zeichen:nein"
+     },
+     {
+      "v": "Beobachter: prüft mit den drei Regeln: weit weg, nicht anfassen, Hund an die Leine",
+      "r": "",
+      "bild": "zeichen:lupe"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Richtig-oder-falsch-Bilder",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "basis",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Weit weg stehen und leise sein",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 200' width='300' height='200' fill='none' stroke='%23222' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cg transform='translate(10 130) scale(1)'%3E%3Cpath d='M0 30Q5 0 35 2Q50 4 55 18Q75 20 95 35L112 25L108 45Q70 55 20 48Q0 45 0 30Z' fill='%23bbb'/%3E%3Ccircle cx='18' cy='18' r='3' fill='%23222'/%3E%3C/g%3E%3Ccircle cx='260' cy='70' r='14'/%3E%3Cpath d='M260 84V132M260 132L242 170M260 132L278 170M238 105H282'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Den Heuler streicheln",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 200' width='300' height='200' fill='none' stroke='%23222' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cg transform='translate(60 130) scale(1)'%3E%3Cpath d='M0 30Q5 0 35 2Q50 4 55 18Q75 20 95 35L112 25L108 45Q70 55 20 48Q0 45 0 30Z' fill='%23bbb'/%3E%3Ccircle cx='18' cy='18' r='3' fill='%23222'/%3E%3C/g%3E%3Ccircle cx='195' cy='70' r='14'/%3E%3Cpath d='M195 84V132M195 132L177 170M195 132L213 170M173 105H217'/%3E%3Cpath d='M175 105L95 140'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Den Hund an die Leine nehmen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 200' width='300' height='200' fill='none' stroke='%23222' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cg transform='translate(5 130) scale(1)'%3E%3Cpath d='M0 30Q5 0 35 2Q50 4 55 18Q75 20 95 35L112 25L108 45Q70 55 20 48Q0 45 0 30Z' fill='%23bbb'/%3E%3Ccircle cx='18' cy='18' r='3' fill='%23222'/%3E%3C/g%3E%3Ccircle cx='215' cy='60' r='14'/%3E%3Cpath d='M215 74V122M215 122L197 160M215 122L233 160M193 95H237'/%3E%3Cpath d='M125 130h50v24h-50zM133 154v20M167 154v20M175 130l14-16l12 10l-12 12M125 130l-12-12' fill='%23d7b899'/%3E%3Cpath d='M193 95L175 120'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Den Hund frei hinlaufen lassen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 200' width='300' height='200' fill='none' stroke='%23222' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cg transform='translate(60 130) scale(1)'%3E%3Cpath d='M0 30Q5 0 35 2Q50 4 55 18Q75 20 95 35L112 25L108 45Q70 55 20 48Q0 45 0 30Z' fill='%23bbb'/%3E%3Ccircle cx='18' cy='18' r='3' fill='%23222'/%3E%3C/g%3E%3Cpath d='M195 120h50v24h-50zM203 144v20M237 144v20M245 120l14-16l12 10l-12 12M195 120l-12-12' fill='%23d7b899'/%3E%3Ccircle cx='265' cy='30' r='14'/%3E%3Cpath d='M265 44V92M265 92L247 130M265 92L283 130M243 65H287'/%3E%3Cpath d='M190 140h-20m8-8l-8 8l8 8'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Eine erwachsene Person ruft Hilfe",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 200' width='300' height='200' fill='none' stroke='%23222' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cg transform='translate(10 130) scale(1)'%3E%3Cpath d='M0 30Q5 0 35 2Q50 4 55 18Q75 20 95 35L112 25L108 45Q70 55 20 48Q0 45 0 30Z' fill='%23bbb'/%3E%3Ccircle cx='18' cy='18' r='3' fill='%23222'/%3E%3C/g%3E%3Ccircle cx='230' cy='70' r='14'/%3E%3Cpath d='M230 84V132M230 132L212 170M230 132L248 170M208 105H252'/%3E%3Crect x='244' y='62' width='14' height='30' rx='3' fill='%23222'/%3E%3Cpath d='M270 55q12 20 0 40M283 45q20 30 0 62'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Den Heuler ins Wasser tragen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 200' width='300' height='200' fill='none' stroke='%23222' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='90' cy='45' r='14'/%3E%3Cpath d='M90 59V107M90 107L72 145M90 107L108 145M68 80H112'/%3E%3Cg transform='translate(80 62) scale(0.8)'%3E%3Cpath d='M0 30Q5 0 35 2Q50 4 55 18Q75 20 95 35L112 25L108 45Q70 55 20 48Q0 45 0 30Z' fill='%23bbb'/%3E%3Ccircle cx='18' cy='18' r='3' fill='%23222'/%3E%3C/g%3E%3Cpath d='M10 170q20-15 40 0t40 0t40 0t40 0t40 0t40 0t40 0'/%3E%3C/svg%3E"
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Nasenlöcher-Karten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "erw",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Seehund: Nasenlöcher wie ein V",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200' width='200' height='200' fill='none' stroke='%23222' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='100' cy='100' r='88' fill='%23ddd'/%3E%3Ccircle cx='65' cy='75' r='9' fill='%23222'/%3E%3Ccircle cx='135' cy='75' r='9' fill='%23222'/%3E%3Cpath d='M82 115L94 138M118 115L106 138' stroke-width='8'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Kegelrobbe: Nasenlöcher nebeneinander, gerade",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200' width='200' height='200' fill='none' stroke='%23222' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='100' cy='100' r='88' fill='%23ddd'/%3E%3Ccircle cx='65' cy='75' r='9' fill='%23222'/%3E%3Ccircle cx='135' cy='75' r='9' fill='%23222'/%3E%3Cpath d='M86 112V142M114 112V142' stroke-width='8'/%3E%3C/svg%3E"
+     }
+    ]
+   },
+   {
+    "id": "k6",
+    "name": "Lösungen",
+    "art": "text",
+    "text": "Richtig: Weit weg stehen. Hund an die Leine. Eine erwachsene Person ruft Hilfe.\nFalsch: Streicheln. Hund frei laufen lassen. Ins Wasser tragen.\n\nBegründungen zum Weitergeben:\nBleib weit weg, weil das Junge auf seine Mutter wartet und Ruhe braucht.\nFass es nicht an, weil es ein wildes Tier ist.\nNimm den Hund an die Leine, weil er das Junge erschrecken oder verletzen kann.\nRuft Hilfe, weil Fachleute wissen, was zu tun ist."
+   }
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Unser Strandschild",
+   "s": {
+    "titel": "Unser Strandschild",
+    "groesse": 15,
+    "lin": "2"
+   },
+   "bs": [
+    {
+     "typ": "bild",
+     "src": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1000 480' width='1000' height='480' fill='none' stroke='%23222' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='5' y='5' width='990' height='470' rx='40' stroke-width='10'/%3E%3Cpath d='M40 430q40-30 80 0t80 0t80 0t80 0' stroke-width='5'/%3E%3C/svg%3E",
+     "ratio": 0.48,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "anw": "Male in das Schild."
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Schreibe zwei Regeln unter dein Schild.",
+     "loesung": "Bleib weit weg. Nimm den Hund an die Leine.",
+     "z": 2,
+     "lin": "3"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Warum? Begründe eine Regel mit weil.",
+     "loesung": "Bleib weit weg, weil das Junge auf seine Mutter wartet.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "3"
+    }
+   ]
+  }
+ ]
+}

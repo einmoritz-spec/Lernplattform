@@ -1,0 +1,818 @@
+{
+ "thema": "mathe/geld",
+ "titel": "60 Euro fürs Klassenfest: Was kommt auf den Tisch, was fliegt raus?",
+ "kurz": "Die Klasse plant in Gruppen einen Einkauf mit festem Budget, überschlägt, rechnet genau, begründet Verzichte und stimmt über den Plan ab.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "mit einem festen Budget von 60 Euro einen Einkauf für ein Klassenfest überschlagen, berechnen und die Auswahl begründen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Größen und Messen",
+   "quelle": {
+    "id": "th26-m-13",
+    "t": "mit Größen in Sach- und Problemaufgaben rechnen"
+   }
+  },
+  "amk": [
+   "Mathematisch modellieren",
+   "Mathematisch argumentieren"
+  ],
+  "kinderziel": "Heute plane ich mit meiner Gruppe ein Fest mit 60 Euro und kann erklären, was wir streichen.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "auf dem Sortierbogen",
+     "mass": "mit mindestens einem Grund",
+     "inhalt": "Wünsche für das Fest in „brauchen wir“, „wäre schön“ und „muss nicht sein“",
+     "op": "einteilen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "an den Posten auf den Karten",
+     "erw": "und erklären, warum ein Posten bei anderen Kindern anders liegen darf"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit der Preisliste",
+     "mass": "zuerst ungefähr, dann genau",
+     "inhalt": "die Kosten eines Einkaufs für 24 Kinder",
+     "op": "berechnen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch modellieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit gerundeten Klassenpreisen und Spielgeld",
+     "erw": "mit Packungsgrößen und dem Preis je Kind"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "im Planungsrat",
+     "mass": "nachvollziehbar",
+     "inhalt": "den Verzicht auf einen Posten",
+     "op": "begründen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Wir verzichten auf …, weil …“",
+     "erw": "mit einem Vergleich zweier Angebote"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "bei einer Preisänderung",
+     "mass": "rechnerisch richtig",
+     "inhalt": "den Einkaufsplan",
+     "op": "anpassen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "III",
+    "pk": [
+     "Probleme mathematisch lösen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "durch Tauschen eines Postens",
+     "erw": "durch Berechnen der Mehrkosten und eines neuen Rests"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Die Wunschliste",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Brainstorming",
+     "Stummer Impuls"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt 60 € Spielgeld in die Mitte: „Das ist alles, was wir für unser Klassenfest haben.“\nSammelt Wünsche der Kinder an der Tafel und ergänzt aus der Liste, bis sie lang ist.\nFragt: „Schätzt ungefähr: Passt das alles?“\nZeigt dann die Regeln an der Tafel.",
+    "kinder": "Betrachten das Geld und nennen Wünsche.\nSchätzen: „Niemals, allein das Deko-Set kostet viel.“ „Vielleicht knapp.“\nStellen Fragen zu den Regeln: „Muss Eis sein?“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Wunschliste und Tafelbild"
+     },
+     {
+      "typ": "frei",
+      "name": "Spielgeld 60 €"
+     }
+    ],
+    "kommentar": "Ein kleines Budget und eine lange Liste machen das Auswählen zum eigentlichen Problem. Geschätzt wird, bevor Preise sichtbar sind."
+   },
+   {
+    "phase": "Erst allein: Was muss sein?",
+    "min": 8,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Teilt den Bogen aus: „Nur Seite 1. Lies die Preise und schreibe jede Nummer in eine der drei Spalten.“\nGeht herum, fragt: „Warum brauchen wir das wirklich?“",
+    "kinder": "Lesen die Preisliste und schreiben die Nummern in die Spalten.\nÜberlegen einen Grund für eine Sache.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Alle haben vor der Gruppe eine eigene Meinung, so bestimmt später nicht das lauteste Kind.",
+    "auftrag": [
+     "8 Minuten",
+     "Sortiere die Nummern der Preisliste.",
+     "Allein",
+     "Preisliste auf Seite 1",
+     "Fertig, wenn jede Nummer in einer Spalte steht.",
+     "Vergleich in der Gruppe",
+     "Bogen Seite 1"
+    ]
+   },
+   {
+    "phase": "Planungsrat in den Gruppen",
+    "min": 28,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Think-Pair-Share",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1,
+     2,
+     3
+    ],
+    "lehrer": "Bildet 6 Vierergruppen mit den Rollen Sprechen, Rechnen, Prüfen, Zeit.\nSagt: „Einigt euch auf das Nötige, dann überschlagt, dann rechnet genau. Ihr braucht 12 Liter zu trinken, Saft und Wasser zusammen.“\nStoppt nach 8 Minuten: „Hält euer Überschlag die 60 € aus?“\nBerät Gruppen, die überziehen, mit der Frage: „Was streicht ihr zuerst?“",
+    "kinder": "Vergleichen ihre Sortierung und einigen sich auf Posten.\nRechnen aus, wie viele Packungen für 24 Kinder nötig sind, runden und addieren.\nRechnen genau, prüfen die Summe und tragen den Rest ein.\nSchreiben, worauf sie verzichten.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Postenkarten Basis"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Zusatzfragen Erweitert"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Lösungen für die Lehrkraft"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe Spielgeld 60 €, 6 Taschenrechner zur Kontrolle"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Der Überschlag kommt vor der genauen Rechnung und bleibt als Kontrolle sichtbar. Das Rechnen mit Packungen verlangt, erst die Zahl der Kinder zu bedenken.",
+    "auftrag": [
+     "28 Minuten",
+     "Plant einen Einkauf bis 60 €.",
+     "Vierergruppe mit Rollen",
+     "Preisliste, Spielgeld, Taschenrechner nur zum Prüfen",
+     "Fertig, wenn Summe, Rest und Verzicht eingetragen sind.",
+     "Prüfer rechnet die Summe nach.",
+     "Einkaufsplan auf Seite 2"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Gruppe verteilt 60 € Spielgeld auf Postenkarten mit fertigen Klassenpreisen. Sie legt Geld auf jede Karte, bis 60 € fast verbraucht sind, und trägt nur „ungefähr“ ein."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Gruppe rechnet mit Packungspreisen überschlagen und genau und löst danach die Zusatzfragen zu Packungsgrößen, Selbermachen und Preis je Kind."
+     }
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Preisreise",
+    "min": 4,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Ruft Preise: „1,29 €!“, „4,98 €!“, „2,99 €!“ Die Kinder rufen den gerundeten Preis und machen so viele Kniebeugen wie Euro, höchstens fünf.",
+    "kinder": "Runden laut: „1 Euro“, „5 Euro“, „3 Euro“, und bewegen sich.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Preisliste als Spickzettel"
+     }
+    ],
+    "kommentar": "Bewegung nach langer Rechenarbeit, das Runden bleibt dabei im Kopf."
+   },
+   {
+    "phase": "Rat der Klasse",
+    "min": 18,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Lässt jede Gruppe in 2 Minuten Plan, Rest und Verzicht vorstellen und schreibt die Summen an.\nFragt nach jedem Vortrag: „Bekommt jedes Kind zu trinken und zu essen? Ist der Rest richtig?“\nVerteilt je Kind 1 Klebepunkt: „Nicht für die eigene Gruppe. Welcher Plan erfüllt die Regeln am besten?“\nZählt die Punkte und fragt bei Gleichstand nach den Regeln.",
+    "kinder": "Stellen den Plan vor, die anderen prüfen mit den Regeln.\nStellen Nachfragen: „Warum kein Eis?“\nKleben den Punkt und nennen dazu einen Grund.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Wunschliste und Tafelbild"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "6 Gruppenplakate mit Summe und Rest, 24 Klebepunkte"
+     }
+    ],
+    "kommentar": "Ohne Regeln würde nach Geschmack gewählt. Die Regeln machen die Abstimmung zu einem Urteil."
+   },
+   {
+    "phase": "Was wäre, wenn?",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Nimmt den gewählten Plan und liest die Preiskarte vor.\nFragt: „Reicht das Geld noch? Was ändert ihr?“\nSammelt Lösungen und streicht oder ersetzt an der Tafel.",
+    "kinder": "Rechnen mit ihrer Gruppe die Mehrkosten.\nSchlagen vor: „Vom Rest bezahlen“, „Ein Saft weniger“, „Ballons weg“.\nÜberprüfen den neuen Plan an den Regeln.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Preiskarte für „Was wäre, wenn?“"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Preise sind nicht fest. Wer mit dem Rest rechnet, lernt, einen Puffer einzuplanen."
+   },
+   {
+    "phase": "Reflexion: Unser Beschluss",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Liest den beschlossenen Plan vor.\nFragt: „Was war beim Entscheiden schwieriger als beim Rechnen?“\nDaumenprobe: „Ich kann bei einem Preis sagen, ob ich ihn mir leisten kann.“\nBittet um einen Satz: „Beim nächsten Einkauf achte ich auf …“",
+    "kinder": "Hören den Beschluss.\nBerichten: „Das Streichen.“ „Sich zu einigen.“\nZeigen den Daumen und sagen einen Satz, zum Beispiel „auf die Menge in der Packung“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel mit Beschluss"
+     }
+    ],
+    "kommentar": "Die Kinder halten fest, worauf sie beim Vergleichen achten. Dass das Einigen schwer war, darf stehen bleiben."
+   }
+  ],
+  "material": "24 Arbeitsbögen (je 2 Seiten)\n60 € Spielgeld zum Vorzeigen und je Gruppe 60 € (6 Sätze)\n6 Taschenrechner, 6 Plakate A3, Stifte, 24 Klebepunkte\nTafel mit Wunschliste und Regeln",
+  "notizen": "Didaktischer Schwerpunkt\n– Kern: Ein Budget verlangt eine Entscheidung. Nötiges kommt vor Schönem, und erst dann wird gerechnet.\n– Überschlag vor genauer Rechnung. Aufrunden schützt davor, das Geld zu überschreiten.\n– Preise sind erfunden und nicht echte Ladenpreise. Wer vor Ort prüft, darf die Liste ändern.\nDifferenzierung\n– Basis: Postenkarten mit aufgerundeten Klassenpreisen und Spielgeld. Erweitert: Packungsgrößen, Selbermachen, Preis je Kind.\n– Alle stimmen im Rat mit ab.\n– Keine Frage nach Taschengeld oder Geld in der Familie.\nWenn die Zeit knapp wird\n– Nur drei Gruppen stellen vor, die anderen hängen ihr Plakat aus.\nFrüh fertig\n– Zweiten Plan mit 45 € schreiben.",
+  "sachanalyse": "Verantwortlich wählen\n– Schon in der Grundschule sollen Kinder Planungskompetenz aufbauen und kritisches Konsumverhalten entwickeln [[pkdfrivergl 1]]\n– Ziel ist auch, Preisangebote vergleichend zu bewerten [[pkdfrivergl 1]]\n– Viertklässler haben oft Vorstellungen von angemessenen Preisen, etwa für einige Lebensmittel [[pkdfrivergl 3]]\n– Kinder kennen Werbung und Lockangebote aus ihrer Erfahrung [[pkdfrivergl 3]]\nPreise und Mengen\n– Der Preis einer Ware kann je nach Geschäft, Zeit und Packungsgröße verschieden sein [[pkemige1]]\n– Ware und Preis verhalten sich wegen Mengenrabatt nur selten proportional [[pkemige1]]\n– Bei Einkaufssituationen lassen sich Preise vergleichen und Gesamtpreise überschlagen [[pkdwrechnen]]\nBudgetieren\n– Als Aufgabe eignet sich, mit einem festen Budget auszuwählen und die Summe zu berechnen [[gvs gvs:5]]\n– Dabei lässt sich fragen, was wichtig und was unwichtig ist [[gvs gvs:6]]",
+  "lernvoraussetzungen": "Die Kinder rechnen Kommabeträge mit zwei Stellen, addieren mehrere Geldbeträge und kennen das Runden auf ganze Euro. Gruppenarbeit mit Rollen ist bekannt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Geldbeträge auf ganze Euro runden",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "mehrere Beträge mit Komma addieren",
+     "kb": "sach",
+     "tz": [
+      2,
+      4
+     ]
+    },
+    {
+     "t": "in der Gruppe eine gemeinsame Entscheidung aushandeln",
+     "kb": "selbst",
+     "tz": [
+      1,
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Was man gern hätte, gehört auch zu dem, was man braucht."
+    },
+    {
+     "t": "Eine größere Packung ist immer günstiger."
+    },
+    {
+     "t": "Ein Stück reicht für alle, ohne die Anzahl der Kinder zu bedenken."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Postenkarten mit Klassenpreisen für unsichere Rechner",
+     "art": "diff"
+    },
+    {
+     "t": "Zusatzfragen zu Packungsgrößen für starke Rechner",
+     "art": "diff"
+    },
+    {
+     "t": "Satzanfang „Wir verzichten auf …, weil …“",
+     "art": "sprache"
+    },
+    {
+     "t": "Spielgeld und Bögen vorher je Gruppe in eine Mappe legen",
+     "art": "material"
+    },
+    {
+     "t": "Rollen in der Gruppe vor dem Start festlegen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Preisliste ansehen und bei Bedarf Preise aus dem Ort übernehmen, dann Lösungen nachrechnen",
+    "tage": 3
+   },
+   {
+    "t": "24 Bögen kopieren",
+    "tage": 1
+   },
+   {
+    "t": "Postenkarten und Zusatzfragen drucken und schneiden, Spielgeld sortieren",
+    "tage": 1
+   },
+   {
+    "t": "Wunschliste und Regeln an die Tafel schreiben",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Postenkarten Basis",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "basis",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "Saft, 6 Liter: 8 €",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Wasser, 6 Liter: 2 €",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "24 Brötchen: 11 €",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Frischkäse für alle: 4 €",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Gemüse für alle: 8 €",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "12 Äpfel, halbiert: 5 €",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "24 Äpfel: 10 €",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Kuchen gekauft: 10 €",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Kuchen selbst gebacken: 6 €",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Eis für alle: 12 €",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Becher: 2 €",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Servietten: 2 €",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Luftballons: 3 €",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Deko-Set: 15 €",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Girlanden basteln: 3 €",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Zusatzfragen Erweitert",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "erw",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "Saft: 1 Liter kostet 1,29 €. Ein Sechserpack mit 6 kleinen Packungen zu je 0,2 Liter kostet 1,99 €. Was ist günstiger? Rechne für 6 Liter.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Kuchen: Wie viel spart ihr, wenn ihr 24 Stücke selbst backt statt kauft?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Teilt eure Summe durch 24. Wie viel kostet das Fest ungefähr für jedes Kind?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Brötchen einzeln kosten 45 ct. Lohnt sich der Beutel mit 10 Stück für 3,50 €?",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Wunschliste und Tafelbild",
+    "art": "text",
+    "text": "Wunschliste (Tafel): Saft, Wasser, Brötchen mit Frischkäse, Gemüse, Äpfel, Kuchen, Eis, Becher, Servietten, Luftballons, Deko-Set, Girlanden\n\nUnsere Regeln für das Fest\n1. Höchstens 60 €.\n2. Jedes Kind bekommt etwas zu trinken und zu essen.\n3. Etwas für die Stimmung darf dabei sein.\n4. Der Rest wird genannt.\n\nSo rechnen wir: erst ungefähr (Überschlag), dann genau."
+   },
+   {
+    "id": "k4",
+    "name": "Preiskarte für „Was wäre, wenn?“",
+    "art": "text",
+    "text": "„Der Saft ist teurer geworden: 1,49 € statt 1,29 €. Ihr kauft 6 Packungen. Reicht euer Geld noch?“\nMehrkosten: 6 mal 20 ct = 1,20 €. Hat der Plan eine andere Zahl an Packungen, wird mit dieser Zahl gerechnet.\n„Die Luftballons sind ausverkauft.“ Womit ersetzt ihr sie?"
+   },
+   {
+    "id": "k5",
+    "name": "Lösungen für die Lehrkraft",
+    "art": "text",
+    "text": "Alles auf einmal (6 Saft, 4 Wasser, 3 Beutel Brötchen, 2 Frischkäse, Gemüse, 2 mal Äpfel, 2 gekaufte Kuchen, 3 Packungen Eis, Becher, Servietten, Ballons, Deko-Set) kostet 84,56 €.\nBeispielplan: Saft 6 · 1,29 = 7,74 · Wasser 4 · 0,49 = 1,96 · Brötchen 3 · 3,50 = 10,50 · Frischkäse 2 · 1,99 = 3,98 · Gemüse 7,90 · Äpfel (12, halbiert) 4,98 · Kuchen selbst 5,60 · Becher 1,49 · Servietten 1,19 · Krepppapier 2,25 · Ballons 2,99\nSumme 50,58 €, Rest 9,42 €. Eis für alle (3 Packungen, 11,97 €) passt nicht mehr dazu.\nSaft 6 Liter: 1-Liter-Packungen 7,74 €. Ein Sechserpack enthält 1,2 Liter, also 5 Sechserpacks = 9,95 €. Die Literpackung ist günstiger.\nKuchen: 2 · 4,99 = 9,98 €, selbst 5,60 €, gespart 4,38 €.\nBrötchen: 10 einzeln 4,50 €, der Beutel spart 1 €."
+   }
+  ],
+  "ziele": [
+   "Der Schüler kann auf dem Sortierbogen mit mindestens einem Grund Wünsche für das Fest in „brauchen wir“, „wäre schön“ und „muss nicht sein“ einteilen.",
+   "Der Schüler kann mit der Preisliste zuerst ungefähr, dann genau die Kosten eines Einkaufs für 24 Kinder berechnen.",
+   "Der Schüler kann im Planungsrat nachvollziehbar den Verzicht auf einen Posten begründen.",
+   "Der Schüler kann bei einer Preisänderung rechnerisch richtig den Einkaufsplan anpassen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Einkaufsplan",
+   "s": {
+    "titel": "60 Euro fürs Klassenfest",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "typ": "text",
+     "text": "Unser Klassenfest: **60 €** für **24 Kinder**. Jedes Kind bekommt zu essen und etwa einen halben Liter zu trinken, zusammen **12 Liter**."
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Nr.",
+       "Was?",
+       "Preis"
+      ],
+      [
+       "1",
+       "Apfelsaft, 1-Liter-Packung",
+       "1,29 €"
+      ],
+      [
+       "2",
+       "Mineralwasser, 1,5 Liter",
+       "0,49 €"
+      ],
+      [
+       "3",
+       "Brötchen, 10 Stück",
+       "3,50 €"
+      ],
+      [
+       "4",
+       "Frischkäse für 12 Brötchen",
+       "1,99 €"
+      ],
+      [
+       "5",
+       "Gemüse (Gurken, Möhren, Paprika) für alle",
+       "7,90 €"
+      ],
+      [
+       "6",
+       "Äpfel, 12 Stück",
+       "4,98 €"
+      ],
+      [
+       "7",
+       "Kuchen gekauft, 12 Stücke",
+       "4,99 €"
+      ],
+      [
+       "8",
+       "Zutaten für 24 Stücke Kuchen, selbst gebacken",
+       "5,60 €"
+      ],
+      [
+       "9",
+       "Eis am Stiel, 10 Stück",
+       "3,99 €"
+      ],
+      [
+       "10",
+       "Becher, 50 Stück",
+       "1,49 €"
+      ],
+      [
+       "11",
+       "Servietten, 1 Packung",
+       "1,19 €"
+      ],
+      [
+       "12",
+       "Luftballons, 20 Stück",
+       "2,99 €"
+      ],
+      [
+       "13",
+       "Deko-Set",
+       "14,90 €"
+      ],
+      [
+       "14",
+       "Krepppapier für Girlanden, 3 Rollen",
+       "2,25 €"
+      ]
+     ],
+     "zl": 15,
+     "sp": 3,
+     "kopf": true,
+     "breiten": "inhalt",
+     "zh": 0
+    },
+    {
+     "typ": "ueberschrift",
+     "text": "Erst allein: Schreibe die Nummern in eine Spalte",
+     "stufe": "3"
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Das brauchen wir",
+       "Das wäre schön",
+       "Das muss nicht sein"
+      ],
+      [
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 2,
+     "sp": 3,
+     "kopf": true,
+     "zh": 18
+    },
+    {
+     "typ": "umbruch"
+    },
+    {
+     "typ": "ueberschrift",
+     "text": "Unser Einkaufsplan",
+     "stufe": "2"
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Posten",
+       "Wie viele Packungen?",
+       "ungefähr (€)",
+       "genau (€)"
+      ],
+      [
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Summe",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Rest von 60 €",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 13,
+     "sp": 4,
+     "kopf": true,
+     "kopfSp": true,
+     "zh": 13
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Darauf verzichten wir, und das ist der Grund:",
+     "loesung": "Beispiel: Wir verzichten auf das Deko-Set, weil es viel kostet und Girlanden aus Krepppapier auch schön sind.",
+     "z": 3,
+     "niveau": 0
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Mit dem Rest machen wir das:",
+     "loesung": "Beispiel: Wir geben ihn zurück in die Klassenkasse.",
+     "z": 2,
+     "niveau": 0
+    }
+   ]
+  }
+ ]
+}

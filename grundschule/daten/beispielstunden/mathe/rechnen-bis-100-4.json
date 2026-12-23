@@ -1,0 +1,513 @@
+{
+ "thema": "mathe/rechnen-bis-100",
+ "titel": "Rechenweg-Beratung: Welche Aufgabe braucht welchen Trick?",
+ "kurz": "Als Beratungsteams entscheiden die Kinder, bei welchen Zahlen Hilfsaufgabe, schrittweise, stellenweise oder Ergänzen lohnt, und begründen es.",
+ "klasse": "3",
+ "dauer": 45,
+ "funktion": "Übung",
+ "plan": {
+  "grobziel": "Rechenwege zu Plus- und Minusaufgaben bis 100 nach den Zahlen auswählen, vergleichen und bewerten",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode",
+    "sozial"
+   ],
+   "leitidee": "Zahl und Operation",
+   "quelle": {
+    "id": "th26-m-3",
+    "t": "verschiedene Rechenwege beschreiben, vergleichen und bewerten"
+   }
+  },
+  "amk": [
+   "Mathematisch argumentieren",
+   "Mathematisch kommunizieren"
+  ],
+  "kinderziel": "Heute schaue ich die Zahlen an und entscheide, welcher Weg sich lohnt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an den Zahlen von Aufgaben",
+     "mass": "ohne vorheriges Ausrechnen",
+     "inhalt": "Merkmale wie „nah am Zehner“ oder „Zahlen liegen nah beieinander“",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit den Wortkarten aus dem Wortspeicher",
+     "erw": "mit einer eigenen Formulierung und einem Beispiel"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Beratungstisch",
+     "mass": "begründet",
+     "inhalt": "lohnende Aufgabenkarten für den eigenen Rechenweg",
+     "op": "auswählen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit den ersten sechs Karten und der Beispielkarte am Rechenstrich",
+     "erw": "mit allen zwölf Karten und den Streitfällen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "auf dem Beipackzettel",
+     "mass": "passend",
+     "inhalt": "eigene Aufgaben zu einem Rechenweg",
+     "op": "erfinden"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "je eine Aufgabe, die gut passt, und eine, die schlecht passt",
+     "erw": "dazu eine Aufgabe, bei der drei Wege gleich gut sind"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "bei einem Streitfall",
+     "mass": "sachlich und mit Rechenstrich",
+     "inhalt": "zwei Rechenwege",
+     "op": "vergleichen"
+    },
+    "th": [
+     "sozial",
+     "sach"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Mein Weg hat weniger Schritte, weil …“",
+     "erw": "mit einem Gegenbeispiel, bei dem der andere Weg besser ist"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Nicht rechnen, nur schauen",
+    "min": 8,
+    "soz": [
+     "ea",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Stummer Impuls",
+     "Brainstorming"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Schreibt 47 + 29, 52 + 36 und 71 − 68 an: „Rechnet noch nicht. Was fällt euch an den Zahlen auf?“\nGibt 30 Sekunden allein, dann eine Minute zu zweit.\nSammelt Merkmale und schreibt sie als Wortspeicher an: nah am Zehner, ohne neuen Zehner, liegen nah beieinander.\nFragt: „Was heißt es, wenn ein Rechenweg geschickt ist?“",
+    "kinder": "Schauen allein, dann sprechen sie zu zweit.\nNennen: „29 ist fast 30.“ „Bei 52 + 36 geht kein Zehner über.“ „71 und 68 liegen ganz nah.“\nAntworten: „Wenn man wenige Schritte braucht und sich nicht vertut.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die Aufgaben werden nicht gerechnet. So lenkt der Blick auf die Zahlen, die den Weg bestimmen."
+   },
+   {
+    "phase": "Vier Beratungen: Lohnt sich unser Weg?",
+    "min": 15,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Schreiben"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Bildet acht Dreiergruppen, je zwei beraten zu Hilfsaufgabe, schrittweise, stellenweise und ergänzen.\nErklärt: „Ihr seid eine Beratung. Legt jede Karte zu ‚hier helfen wir gern‘ oder ‚lieber woanders‘. Dann schreibt euren Beipackzettel.“\nGeht herum und fragt: „Wie viele Schritte braucht ihr? Wo stolpert man?“\nBei Minusaufgaben in der Stellenweise-Gruppe: „Was passiert mit den Einern bei 92 − 47?“",
+    "kinder": "Prüfen jede Karte, rechnen nur bei Zweifel zur Probe.\nSortieren die Karten auf zwei Stapel und begründen: „63 − 28 hilft gut, weil 28 fast 30 ist.“\nSchreiben auf den Beipackzettel: hilft gut bei …, hilft schlecht bei …, und je eine eigene Aufgabe.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 Satz Aufgabenkarten, 1 Beispielkarte, 1 Beipackzettel (halbes A4-Blatt), Stifte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Aufgabenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Beispielkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Stapelschilder"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Beipackzettel-Vorlage"
+     }
+    ],
+    "kommentar": "Jede Gruppe vertritt nur einen Weg und muss ihn verteidigen oder abgeben. Das macht Eignung sichtbar, ohne dass jedes Kind alle Wege rechnet.",
+    "auftrag": [
+     "15 Minuten",
+     "Sortiert die Karten und schreibt euren Beipackzettel.",
+     "In der Dreiergruppe: eine liest vor, eine rechnet zur Probe, eine schreibt",
+     "Beispielkarte, Wortspeicher",
+     "Fertig, wenn alle Karten liegen und zwei eigene Aufgaben stehen.",
+     "Vergleich mit der zweiten Gruppe des gleichen Weges",
+     "Beratung zum Rechenweg"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Je Weg eine Gruppe, also vier Gruppen, beginnt mit den ersten sechs Karten und der Beispielkarte. Sie legen nur ‚gern‘ oder ‚lieber woanders‘ und nennen ein Merkmal."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Vier Gruppen prüfen alle zwölf Karten und suchen zusätzlich eine Aufgabe, bei der drei Wege gleich gut sind."
+     }
+    ]
+   },
+   {
+    "phase": "Streitfälle: 64 − 39 und 85 − 43",
+    "min": 8,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Mathekonferenz",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Setzt je zwei Gruppen mit verschiedenen Wegen zusammen: „Jede Seite rechnet den Fall auf ihre Art am Rechenstrich. Welcher Weg ist hier besser? Warum?“\nFragt an den Tischen: „Wie viele Sprünge? Wo kann man sich vertun?“\nLässt ein Paar von Wegen an der Tafel zeigen.",
+    "kinder": "Zeichnen beide Wege auf einen Bogen.\nVergleichen: „Bei 64 − 39 sind es bei der Hilfsaufgabe zwei Sprünge: 40 zurück, 1 vor.“ „Bei 85 − 43 geht stellenweise schnell, weil 5 größer als 3 ist.“\nEinigen sich oder halten beide Wege fest.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Tisch 1 A3-Bogen, 2 Filzstifte"
+     }
+    ],
+    "kommentar": "Zwei Zahlenpaare, bei denen verschiedene Wege vorn liegen. Im direkten Vergleich wird aus Vorliebe ein Argument.",
+    "auftrag": [
+     "8 Minuten",
+     "Rechnet beide Streitfälle auf zwei Wegen und entscheidet.",
+     "Zwei Gruppen gemeinsam",
+     "Rechenstrich auf dem Bogen",
+     "Fertig, wenn ihr zu jedem Fall einen Grund sagen könnt.",
+     "Die andere Gruppe prüft das Ergebnis",
+     "Streitfälle"
+    ]
+   },
+   {
+    "phase": "Patienten holen Rat",
+    "min": 7,
+    "soz": [
+     "ga"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Partnerinterview",
+     "Selbstkontrolle"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Schickt von jeder Gruppe ein Kind als Patient zu einer anderen Beratung: „Bring eine eigene Aufgabe mit und hol dir Rat.“\nGibt nach 3 Minuten das Zeichen zum Wechsel des Patienten.\nFragt Patienten: „Hat der Rat bei deiner Aufgabe gestimmt?“",
+    "kinder": "Stellen ihre Aufgabe vor.\nDie Beratung liest ihren Zettel und sagt „Bei uns richtig“ oder „Geh lieber zu …“.\nDie Patienten rechnen zur Probe und kehren zurück.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Beipackzettel-Vorlage"
+     }
+    ],
+    "kommentar": "Die Beratung muss ihr Urteil auf eine neue Aufgabe übertragen, die sie nicht kennt. Das prüft, ob das Merkmal verstanden ist.",
+    "auftrag": [
+     "7 Minuten",
+     "Holt euch Rat zu einer eigenen Aufgabe und probiert ihn aus.",
+     "Ein Kind wandert, zwei beraten",
+     "Beipackzettel",
+     "Fertig, wenn zwei Patienten beraten sind.",
+     "Patient rechnet nach",
+     "Sprechstunde"
+    ]
+   },
+   {
+    "phase": "Reflexion: Was sagen dir die Zahlen?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Hält nacheinander drei Karten hoch: 98 − 95, 36 + 49, 45 + 23. „Welche Beratung würdest du schicken? Sag zuerst, was du siehst.“\nFragt: „Gibt es eine Aufgabe, bei der alle Wege gleich gut sind?“\nLässt mit dem Daumen zeigen: „Ich schaue jetzt erst die Zahlen an.“",
+    "kinder": "Antworten: „98 − 95: ergänzen, weil sie nah beieinander liegen.“ „36 + 49: Hilfsaufgabe.“ „45 + 23: stellenweise.“\nSuchen ein Beispiel und zeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Drei Aufgaben ohne Rechnen zeigen, ob der Blick auf die Zahlen vor dem Weg steht."
+   }
+  ],
+  "material": "8 Dreiergruppen: je 1 Satz Aufgabenkarten, 1 Beispielkarte, 1 Beipackzettel, 2 Stapelschilder, Stifte\n4 A3-Bögen und 8 Filzstifte für die Streitfälle",
+  "notizen": "Didaktischer Schwerpunkt\n– Kern: Erst die Zahlen ansehen, dann den Weg wählen. Die Ergebnisse sind zweitrangig.\n– Ergänzen ist nur bei Minus möglich. Diese Entdeckung darf die Ergänzen-Gruppe selbst machen.\n– Die Wege sind aus Klasse 2 bekannt. Neu ist das Bewerten.\nErwartete Zuordnung (Vorschlag, andere Begründungen gelten)\n– Hilfsaufgabe: 46 + 29, 57 + 19, 63 − 28, 65 + 28. Ergänzen: 71 − 68, 83 − 79, 54 − 49.\n– Stellenweise: 52 + 36, 34 + 25, 78 − 35, 38 + 45. Schrittweise: fast immer möglich, besonders bei 92 − 47.\nDifferenzierung\n– Basis: sechs Karten und Beispielkarte, ein Merkmal nennen.\n– Erweitert: alle zwölf Karten, eine Aufgabe mit drei gleich guten Wegen, Gegenbeispiel beim Streitfall.\nWenn die Zeit knapp wird\n– Nur den Streitfall 64 − 39 führen, die Sprechstunde auf einen Patienten kürzen.\nWenn Gruppen früher fertig sind\n– Sie erfinden eine Aufgabe, bei der stellenweise in die Falle führt.",
+  "sachanalyse": "Auswählen statt nur rechnen\n– Zahlen- und Aufgabenblick heißt, zu entscheiden, ob sich eine Strategie für die Zahlen einer Aufgabe eignet [[pkarsv 42]]\n– Aufgaben können nach ihrer Eignung für Strategien sortiert werden, ohne sie auszurechnen [[pkarsv 42]]\n– Aufgaben werden den Strategien begründet zugeordnet, zunächst ohne sie auszurechnen [[pkahap 4]]\nDie Hauptstrategien\n– Beim halbschriftlichen Rechnen wird eine Aufgabe in leichtere Teilaufgaben zerlegt, ohne dass ein Weg vorgeschrieben ist [[pkahah 1]] [[pkahsh 1]]\n– Liegen Minuend und Subtrahend nah beieinander, ist additives Ergänzen einfacher [[pkahah 1]] [[pkahsh 1]]\n– Beim stellenweisen Minusrechnen gibt es Probleme, wenn eine Stelle im Minuenden kleiner ist als im Subtrahenden [[pkahah 1]] [[pkahsh 1]]\nGespräch und Unterschiede\n– In der Mathekonferenz werden Vor- und Nachteile verschiedener Rechenwege besprochen [[pkarsv 43]] [[pkahap 2]]\n– Die Kinder sollen vorteilhafte Rechenwege auswählen und das begründen [[pkaw100hs]] [[pkaw100ha]]\n– Mit angepasstem Zahlraum lässt sich diese Arbeit auch im 3. Schuljahr führen [[pkahap 1]]",
+  "lernvoraussetzungen": "Die Kinder kennen Hilfsaufgabe, schrittweises und stellenweises Rechnen und das Ergänzen aus dem Unterricht. Sie addieren und subtrahieren bis 100 mündlich oder mit Notizen und zeichnen am Rechenstrich.",
+  "lv": {
+   "vw": [
+    {
+     "t": "die vier Rechenwege an einem Beispiel wiedererkennen",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "Sprünge am Rechenstrich zeichnen",
+     "kb": "methode",
+     "tz": [
+      4
+     ]
+    },
+    {
+     "t": "zu dritt eine Aufgabe verteilen und zuhören",
+     "kb": "selbst",
+     "tz": [
+      3,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Ein Weg ist immer der beste, egal welche Zahlen."
+    },
+    {
+     "t": "Bei Minus darf man die kleinere Ziffer einfach von der größeren abziehen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Sechs Karten und Beispielkarte für die Basis",
+     "art": "diff"
+    },
+    {
+     "t": "Alle zwölf Karten, Dreifachaufgabe und Falle für schnelle Gruppen",
+     "art": "diff"
+    },
+    {
+     "t": "Wortspeicher nah am Zehner, nah beieinander, ohne neuen Zehner an der Tafel",
+     "art": "sprache"
+    },
+    {
+     "t": "Gruppen vorab einteilen und Karten je Gruppe in einen Umschlag legen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann an den Zahlen von Aufgaben ohne vorheriges Ausrechnen Merkmale wie „nah am Zehner“ oder „Zahlen liegen nah beieinander“ beschreiben.",
+   "Der Schüler kann am Beratungstisch begründet lohnende Aufgabenkarten für den eigenen Rechenweg auswählen.",
+   "Der Schüler kann auf dem Beipackzettel passend eigene Aufgaben zu einem Rechenweg erfinden.",
+   "Der Schüler kann bei einem Streitfall sachlich und mit Rechenstrich zwei Rechenwege vergleichen."
+  ],
+  "vorher": [
+   {
+    "t": "Karten drucken, schneiden und je Gruppe in einen Umschlag legen, die Beipackzettel-Vorlage 8-mal ausdrucken",
+    "tage": 1
+   },
+   {
+    "t": "8 Dreiergruppen und die Zuordnung zu den vier Wegen festlegen",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Aufgabenkarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 8,
+    "liste": [
+     {
+      "v": "46 + 29",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "52 + 36",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "71 − 68",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "38 + 45",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "63 − 28",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "83 − 79",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "57 + 19",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "34 + 25",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "92 − 47",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "78 − 35",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "54 − 49",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "65 + 28",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Beispielkarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "basis",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "Hilfsaufgabe: 39 + 26. Erst 40 + 26 = 66, dann 1 zurück: 65",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Schrittweise: 39 + 26. Erst 39 + 20 = 59, dann 59 + 6 = 65",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Stellenweise: 39 + 26. 30 + 20 = 50 und 9 + 6 = 15, zusammen 65",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ergänzen: 62 − 58. Von 58 bis 60 sind es 2, bis 62 noch 2. Also 4",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Stapelschilder",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 8,
+    "liste": [
+     {
+      "v": "Hier helfen wir gern",
+      "r": "",
+      "bild": "zeichen:gut"
+     },
+     {
+      "v": "Lieber woanders",
+      "r": "",
+      "bild": "zeichen:schlecht"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Beipackzettel-Vorlage",
+    "art": "text",
+    "text": "Beipackzettel: Unser Weg heißt ______\n\nHilft gut bei:\n\n\n\nHilft schlecht bei:\n\n\n\nDarauf muss man achten:\n\n\n\nUnsere gute Aufgabe:\n\n\nUnsere schlechte Aufgabe:\n\n"
+   },
+   {
+    "id": "k5",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Nicht rechnen, erst schauen\n\nWortspeicher: nah am Zehner · ohne neuen Zehner · nah beieinander · Einer oben kleiner\n\nStreitfälle: 64 − 39 = 25 · 85 − 43 = 42"
+   }
+  ]
+ },
+ "blaetter": []
+}

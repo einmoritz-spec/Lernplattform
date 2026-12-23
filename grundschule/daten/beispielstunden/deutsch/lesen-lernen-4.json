@@ -1,0 +1,627 @@
+{
+ "thema": "deutsch/lesen-lernen",
+ "titel": "Nicht vorsagen! Wir werden Lesehelfer für Klasse 1",
+ "kurz": "Die Kinder erleben guten und schlechten Lesebeistand, stellen Lesehefte mit Sinnfragen her und üben das Helfen an Spiegelschrift.",
+ "klasse": "3",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Ein Lautleseverfahren mit einem Lesepartner anwenden",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Lesen",
+   "quelle": {
+    "id": "th26-d-14",
+    "t": "Lautleseverfahren nutzen und anwenden"
+   }
+  },
+  "grobziel2": "Zu Lesebeiträgen gezielt und freundlich Rückmeldung geben",
+  "grobMeta2": {
+   "th": [
+    "sozial",
+    "methode"
+   ],
+   "kb": "Sprechen",
+   "quelle": {
+    "id": "th26-d-2",
+    "t": "gezielt Rückmeldungen zu Redebeiträgen geben"
+   }
+  },
+  "kinderziel": "Heute lerne ich, wie ich einem Kind beim Lesen helfe, ohne vorzusagen.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Vergleich zweier gespielter Lesehelfer",
+     "mass": "mit einem Beispiel",
+     "inhalt": "hilfreiches und störendes Verhalten",
+     "op": "benennen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "mit Daumen hoch oder runter und einem Stichwort",
+     "erw": "mit der Begründung, was das Verhalten beim Lesen auslöst"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit der Helferkarte",
+     "mass": "geduldig",
+     "inhalt": "ein stockend lesendes Kind",
+     "op": "unterstützen"
+    },
+    "th": [
+     "sozial",
+     "methode"
+    ],
+    "ab": "II",
+    "kb": "Lesen",
+    "diff": {
+     "an": true,
+     "basis": "mit den fünf Bildkarten auf dem Tisch",
+     "erw": "ohne Karte und passend zur Stolperstelle"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "zu den Sätzen eines Leseheftchens",
+     "mass": "passend",
+     "inhalt": "je eine Frage nach dem Sinn",
+     "op": "formulieren"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "kb": "Lesen",
+    "diff": {
+     "an": true,
+     "basis": "zu drei kurzen Sätzen mit den Fragewörtern „Wer“ und „Was“",
+     "erw": "zu zwei Heftchen, mit Entscheidung, welches Kind welches bekommt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach der Leseprobe",
+     "mass": "mit einem konkreten Beispiel",
+     "inhalt": "ihrem Partnerkind eine Rückmeldung",
+     "op": "geben"
+    },
+    "th": [
+     "sozial",
+     "selbst"
+    ],
+    "ab": "III",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Gut war, dass du …“",
+     "erw": "mit dem Lob und einem Tipp für das nächste Mal"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Zwei Helfer, ein Leseproblem",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Rollenspiel",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Spielt eine stockende Leserin mit dem Satz „Die Ente taucht.“ und bittet ein Kind als Helfer, erst mit dem Rollenzettel 1: ungeduldig.\nWiederholt mit einem zweiten Kind und Rollenzettel 2: geduldig.\nFragt: „Wie ging es mir beim ersten Helfer, wie beim zweiten? Was genau hat geholfen?“\nSagt: „Bald sollt ihr Kindern aus Klasse 1 beim Lesen helfen. Das will gelernt sein.“",
+    "kinder": "Sehen zu: Ein Kind sagt „Schneller!“ und liest alles vor, das andere wartet und zeigt mit dem Finger.\nBeschreiben: „Beim ersten hat sie gar nicht mehr selbst gelesen.“\nNennen Hilfen: „Warten“, „Zeigen“, „Nachfragen“.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Rollenzettel für die zwei Helfer"
+     }
+    ],
+    "kommentar": "Der Gegensatz macht sichtbar, dass Vorsagen das Lesen abschneidet. Die Kinder gewinnen die Regeln aus dem Erlebten.",
+    "kommentarAp": "Die Lehrkraft spielt selbst die Schwache. Niemand aus der Klasse steht als schlechter Leser da."
+   },
+   {
+    "phase": "Die fünf Helferregeln",
+    "min": 7,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Tafelbild entwickeln",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Lässt Paare überlegen: „Welche Regeln braucht ein guter Helfer?“\nSammelt und ordnet sie zu fünf Regeln und hängt die Bildkarten dazu.\nSpielt: Ein Kind liest „Koffer“ statt „Gepäck“: „Muss ich das verbessern?“\nErklärt: „Manchmal passt der Sinn. Dann liest das Kind weiter.“",
+    "kinder": "Tauschen sich zu zweit aus und nennen Regeln.\nOrdnen ihre Ideen den fünf Karten zu.\nÜberlegen am Koffer-Beispiel und unterscheiden, ob der Sinn noch stimmt.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Helferregeln"
+     }
+    ],
+    "kommentar": "Die Regeln werden aus Beobachtungen gebaut und nicht diktiert. Der Verleser ohne Sinnverlust bewahrt vor Besserwisserei.",
+    "kommentarAp": "Alle tragen zuerst mit der Partnerin oder dem Partner bei. So kommen auch Zurückhaltende zu Wort."
+   },
+   {
+    "phase": "Lesehefte für die Kleinen",
+    "min": 12,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Schreiben"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Teilt die Blätter aus: „Lest jeden Satz selbst. Schreibt darunter eine Frage, an der man merkt, ob das Kind ihn verstanden hat.“\nMacht vor: Satz „Die Ente taucht.“ Frage: „Wer taucht?“\nGeht herum: „Kann man deine Frage nur mit dem Satz beantworten?“\nLässt danach entlang der Linien schneiden und heften.",
+    "kinder": "Lesen die bunt markierten Sätze silbenweise.\nSchreiben zu jedem Satz eine Frage.\nSchneiden die Streifen und heften sie mit einem Titelzettel zu einem Heftchen.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "Scheren, Hefter"
+     }
+    ],
+    "kommentar": "Wer eine Sinnfrage schreibt, muss den Satz selbst verstanden haben. Die Silbenfarben sind schon gedruckt, damit die Zeit für das Fragen bleibt.",
+    "kommentarAp": "Das Heft ist ein Geschenk für Jüngere und gibt dem Schreiben einen Adressaten.",
+    "auftrag": [
+     "12 Minuten",
+     "Stellt ein Leseheftchen mit Fragen her.",
+     "Jedes Kind für sich, Fragen dürfen zu zweit geprüft werden",
+     "Beispielfrage „Wer taucht?“, Fragewörter an der Tafel",
+     "Fertig, wenn jeder Satz eine Frage hat und das Heft zusammenhält.",
+     "Partnerkind beantwortet eine Frage",
+     "Leseheft 1 oder 2"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Blatt „Leseheft 1“: drei kurze Sätze, je eine Frage mit „Wer“ oder „Was“."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Blatt „Leseheft 1“ und „Leseheft 2“: sechs Sätze, dazu entscheiden, welches Heft zu welchem Kind passt."
+     }
+    ]
+   },
+   {
+    "phase": "Probelauf: Jetzt wird wirklich gestockt",
+    "min": 10,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Rollenspiel",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Verteilt die Spiegelschrift-Karten, Schrift zum lesenden Kind, Klartext zum Helfer.\nSagt: „Ein Kind liest, das andere hilft nach den Regeln. Nach einem Satz tauschen. Am Ende sagt ihr: Gut war, dass du …“\nBeobachtet: Wird zu schnell vorgesagt? Hält sich an die Wartezeit?\nRuft nach 8 Minuten zum Stopp.",
+    "kinder": "Lesen die gespiegelten Sätze mühsam und echt stockend.\nWarten, zeigen mit dem Finger, fragen nach.\nTauschen nach jedem Satz die Rollen.\nGeben eine kurze Rückmeldung.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Spiegelschrift-Karten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Helferregeln"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Rückmeldekarte"
+     }
+    ],
+    "kommentar": "Die Spiegelschrift erzeugt ein echtes Stocken. So wird Helfen geübt, ohne jemanden als schwach darzustellen.",
+    "kommentarAp": "Die Paare arbeiten ohne Publikum. Fehler beim Helfen sind erlaubt, sie kommen in der Reflexion zur Sprache.",
+    "auftrag": [
+     "10 Minuten",
+     "Helft eurem Partnerkind beim Lesen und tauscht.",
+     "Zu zweit",
+     "Helferregeln auf dem Tisch",
+     "Fertig, wenn jedes Kind zweimal Leser und zweimal Helfer war.",
+     "Rückmeldung „Gut war, dass du …“",
+     "Leseprobe"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Nutzt die fünf Bildkarten und zeigt vor jeder Hilfe auf die passende Regel."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Probiert ohne Karten und erklärt dem Partnerkind, warum es so geholfen hat."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Was nehmen wir mit nach Klasse 1?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Fragt: „Welche Regel war am schwersten einzuhalten?“\nFragt: „Wann habt ihr gemerkt, dass eure Hilfe zu schnell kam?“\nVerabredet den Besuch in Klasse 1: Wer liest mit wem, welches Heft passt?\nSagt: „Legt eure Hefte in die Besuchskiste.“",
+    "kinder": "Nennen Regeln: „Warten ist schwer.“\nBerichten aus der Probe.\nWählen Heft 1 oder 2 für ein Patenkind und begründen.\nLegen die Hefte ab.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Helferregeln"
+     },
+     {
+      "typ": "frei",
+      "name": "Kiste für die Hefte"
+     }
+    ],
+    "kommentar": "Die ehrliche Selbsteinschätzung zum Vorsagen bereitet den echten Besuch besser vor als jedes Lob.",
+    "kommentarAp": "Der bevorstehende Besuch macht die Stunde bedeutsam und gibt Vorfreude."
+   }
+  ],
+  "material": "Je Kind 1 Schere, 3 Hefter zum Teilen, 1 Kiste für die Hefte\nJe Paar 1 Spiegelschrift-Karte zum Start, danach wird reihum getauscht",
+  "notizen": "Didaktischer Schwerpunkt\n– Kern: Leseanfängern hilft, wer Zeit lässt, die Silben zeigt, nach dem Sinn fragt und nicht jeden Verleser verbessert.\n– Das Stocken im Probelauf ist nur gespielt schwer. Sagen, dass echte Erstklässler noch mehr Zeit brauchen.\nDifferenzierung\n– Basis: Helferregeln als Bildkarten, Leseheft 1. Erweitert: ohne Karten, beide Hefte und Zuordnung zu einem Kind.\n– Alle sind einmal Leser und einmal Helfer.\nSchnelle Paare\n– Sie lesen weitere Karten oder erfinden zu ihrem Heft eine vierte Seite.\nBesuch in Klasse 1\n– Kurz halten (etwa 15 Minuten), Kinder der Klasse 1 wählen, ob sie laut lesen. Nur das Üben zählt, keine Noten.\nWenn die Zeit knapp wird\n– Heften erst in der nächsten freien Lesezeit, Reflexion auf zwei Fragen beschränken.",
+  "sachanalyse": "Was beim Erlesen passiert\n– Wörter werden entweder Buchstabe für Buchstabe erlesen oder als Sichtwort direkt erkannt [[scheer06 515]]\n– Beim Sprechen verschmelzen Laute, einzeln Gelautetes ergibt noch nicht von selbst das Wort [[schnitzler13 14]]\n– Vom ungewohnten Klang der Lautfolge muss das Kind zu einem bekannten Wort finden [[senbjs05 13]]\n– Ob ein Kind wirklich liest, zeigt sich an unbekannten Wörtern, geübte Wörter täuschen [[valt97 84]]\nWie man hilft\n– Silbenmarkierungen erleichtern das Lesen [[sks 35]]\n– Auch wenn ein Wort erlesen ist, lohnt die Frage nach dem Sinn [[schruender13 50]]\n– Ein Verleser, der den Sinn erhält, muss nicht sofort berichtigt werden [[schruender13 53]]\nWen Förderung erreicht\n– Schwache Leser behalten oft schon die ersten Buchstaben eines Wortes nicht [[schruender13 47]]",
+  "lernvoraussetzungen": "Die Kinder lesen kurze Sätze sicher, gliedern Wörter in Silben und arbeiten zu zweit. Sie haben erlebt, dass Lesen am Anfang Mühe macht.",
+  "lv": {
+   "vw": [
+    {
+     "t": "kurze Sätze flüssig erlesen",
+     "kb": "sach",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "freundliche Rückmeldung in einem Satz geben",
+     "kb": "selbst",
+     "tz": [
+      4
+     ]
+    },
+    {
+     "t": "sich an verabredete Regeln halten",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Helfen heißt, das Wort schnell vorzusagen."
+    },
+    {
+     "t": "Jeder Fehler muss sofort verbessert werden."
+    },
+    {
+     "t": "Wer langsam liest, strengt sich nicht an."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Bildkarten für Kinder, die sich Regeln schwer merken",
+     "art": "diff"
+    },
+    {
+     "t": "zweites Heft mit längeren Sätzen für sichere Leser",
+     "art": "diff"
+    },
+    {
+     "t": "Fragewörter Wer, Was, Wo an die Tafel",
+     "art": "sprache"
+    },
+    {
+     "t": "Besuch in Klasse 1 absprechen, Paare festlegen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Die Lehrkraft einer ersten Klasse nach einem Besuchstermin fragen",
+    "tage": 7
+   },
+   {
+    "t": "Spiegelschrift-Karten und Helferregeln drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Leseheft 1 (24-mal) und Leseheft 2 (12-mal) kopieren",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Spiegelschrift-Karten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 2,
+    "liste": [
+     {
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 420 132'%3E%3Cg transform='translate(420 0) scale(-1 1)' font-family='sans-serif' font-size='44' fill='%23000'%3E%3Ctext x='210' y='54' text-anchor='middle'%3EDer Hase%3C/text%3E%3Ctext x='210' y='110' text-anchor='middle'%3Ehoppelt.%3C/text%3E%3C/g%3E%3C/svg%3E",
+      "r": "Der Hase hoppelt.",
+      "v": ""
+     },
+     {
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 420 132'%3E%3Cg transform='translate(420 0) scale(-1 1)' font-family='sans-serif' font-size='44' fill='%23000'%3E%3Ctext x='210' y='54' text-anchor='middle'%3EOma backt%3C/text%3E%3Ctext x='210' y='110' text-anchor='middle'%3EBrot.%3C/text%3E%3C/g%3E%3C/svg%3E",
+      "r": "Oma backt Brot.",
+      "v": ""
+     },
+     {
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 420 132'%3E%3Cg transform='translate(420 0) scale(-1 1)' font-family='sans-serif' font-size='44' fill='%23000'%3E%3Ctext x='210' y='54' text-anchor='middle'%3EIm Nest%3C/text%3E%3Ctext x='210' y='110' text-anchor='middle'%3Esind Eier.%3C/text%3E%3C/g%3E%3C/svg%3E",
+      "r": "Im Nest sind Eier.",
+      "v": ""
+     },
+     {
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 420 132'%3E%3Cg transform='translate(420 0) scale(-1 1)' font-family='sans-serif' font-size='44' fill='%23000'%3E%3Ctext x='210' y='54' text-anchor='middle'%3EBen hat%3C/text%3E%3Ctext x='210' y='110' text-anchor='middle'%3Eeinen Hut.%3C/text%3E%3C/g%3E%3C/svg%3E",
+      "r": "Ben hat einen Hut.",
+      "v": ""
+     },
+     {
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 420 132'%3E%3Cg transform='translate(420 0) scale(-1 1)' font-family='sans-serif' font-size='44' fill='%23000'%3E%3Ctext x='210' y='54' text-anchor='middle'%3EDie Ente%3C/text%3E%3Ctext x='210' y='110' text-anchor='middle'%3Etaucht.%3C/text%3E%3C/g%3E%3C/svg%3E",
+      "r": "Die Ente taucht.",
+      "v": ""
+     },
+     {
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 420 132'%3E%3Cg transform='translate(420 0) scale(-1 1)' font-family='sans-serif' font-size='44' fill='%23000'%3E%3Ctext x='210' y='54' text-anchor='middle'%3EEin Igel%3C/text%3E%3Ctext x='210' y='110' text-anchor='middle'%3Esucht Laub.%3C/text%3E%3C/g%3E%3C/svg%3E",
+      "r": "Ein Igel sucht Laub.",
+      "v": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Helferregeln",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "1. Warte. Zähle leise bis 5.",
+      "bild": "zeichen:warten",
+      "r": ""
+     },
+     {
+      "v": "2. Zeige mit dem Finger unter die Silbe.",
+      "bild": "zeichen:pfeil",
+      "r": ""
+     },
+     {
+      "v": "3. Sag: Lies noch mal den Anfang.",
+      "bild": "zeichen:sprechen",
+      "r": ""
+     },
+     {
+      "v": "4. Frag: Was passiert da?",
+      "bild": "zeichen:fragen",
+      "r": ""
+     },
+     {
+      "v": "5. Lobe, was genau gut war.",
+      "bild": "zeichen:gut",
+      "r": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Rückmeldekarte",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Gut war, dass du …\nEin Tipp für das nächste Mal: …",
+      "bild": "zeichen:gut",
+      "r": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Rollenzettel für die zwei Helfer",
+    "art": "text",
+    "text": "Satz für die Lehrkraft (stockend gelesen): Die En… te … tau… cht.\n\nZettel 1, ungeduldiger Helfer: Du sagst „Schneller!“ Nach zwei Sekunden liest du das Wort selbst vor.\n\nZettel 2, geduldiger Helfer: Du wartest und zählst leise bis 5. Du zeigst mit dem Finger unter die Silbe. Du sagst: „Lies noch mal den Anfang.“ Du lobst: „Die Silbe En hast du sicher gelesen.“\n\nVerleser-Beispiel: Im Satz steht „Gepäck“, das Kind liest „Koffer“. Der Sinn bleibt, man muss nicht sofort verbessern."
+   }
+  ],
+  "ziele": [
+   "Die Schülerinnen und Schüler können beim Vergleich zweier gespielter Lesehelfer mit einem Beispiel hilfreiches und störendes Verhalten benennen.",
+   "Die Schülerinnen und Schüler können mit der Helferkarte geduldig ein stockend lesendes Kind unterstützen.",
+   "Die Schülerinnen und Schüler können zu den Sätzen eines Leseheftchens passend je eine Frage nach dem Sinn formulieren.",
+   "Die Schülerinnen und Schüler können nach der Leseprobe mit einem konkreten Beispiel ihrem Partnerkind eine Rückmeldung geben."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Leseheft 1",
+   "s": {
+    "titel": "Leseheft 1: Tom und das Boot",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "typ": "silben",
+     "anw": "Seite 1: Lies in Silben.",
+     "text": "Tom malt ein Boot.",
+     "art": "farbig",
+     "gr": "riesig"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Meine Frage dazu:",
+     "loesung": "Was malt Tom?",
+     "niveau": 0,
+     "z": 2,
+     "lin": ""
+    },
+    {
+     "typ": "linie"
+    },
+    {
+     "typ": "silben",
+     "anw": "Seite 2: Lies in Silben.",
+     "text": "Das Boot ist rot.",
+     "art": "farbig",
+     "gr": "riesig"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Meine Frage dazu:",
+     "loesung": "Welche Farbe hat das Boot?",
+     "niveau": 0,
+     "z": 2,
+     "lin": ""
+    },
+    {
+     "typ": "linie"
+    },
+    {
+     "typ": "silben",
+     "anw": "Seite 3: Lies in Silben.",
+     "text": "Tom ruft: A|hoi!",
+     "art": "farbig",
+     "gr": "riesig"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Meine Frage dazu:",
+     "loesung": "Was ruft Tom?",
+     "niveau": 0,
+     "z": 2,
+     "lin": ""
+    },
+    {
+     "typ": "kasten",
+     "titel": "Fertig?",
+     "text": "Schneidet an den Linien, legt die Seiten übereinander und heftet sie zusammen.",
+     "stil": "tipp",
+     "align": "links"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Leseheft 2",
+   "s": {
+    "titel": "Leseheft 2: Linas Schal",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "typ": "silben",
+     "anw": "Seite 1: Lies in Silben.",
+     "text": "Li|na sucht ih|ren Schal.",
+     "art": "farbig",
+     "gr": "riesig"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Meine Frage dazu:",
+     "loesung": "Was sucht Lina?",
+     "niveau": 0,
+     "z": 2,
+     "lin": ""
+    },
+    {
+     "typ": "linie"
+    },
+    {
+     "typ": "silben",
+     "anw": "Seite 2: Lies in Silben.",
+     "text": "Er liegt un|ter dem So|fa.",
+     "art": "farbig",
+     "gr": "riesig"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Meine Frage dazu:",
+     "loesung": "Wo liegt der Schal?",
+     "niveau": 0,
+     "z": 2,
+     "lin": ""
+    },
+    {
+     "typ": "linie"
+    },
+    {
+     "typ": "silben",
+     "anw": "Seite 3: Lies in Silben.",
+     "text": "Dort schläft auch der Ka|ter.",
+     "art": "farbig",
+     "gr": "riesig"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Meine Frage dazu:",
+     "loesung": "Wer schläft unter dem Sofa?",
+     "niveau": 0,
+     "z": 2,
+     "lin": ""
+    },
+    {
+     "typ": "kasten",
+     "titel": "Fertig?",
+     "text": "Für welches Kind ist Heft 1, für welches Heft 2? Entscheidet und heftet.",
+     "stil": "tipp",
+     "align": "links"
+    }
+   ]
+  }
+ ]
+}

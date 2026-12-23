@@ -1,0 +1,512 @@
+{
+ "thema": "deutsch/satzarten",
+ "titel": "Roboter Rudi: Fragst du, erzählst du oder bittest du?",
+ "kurz": "Als Roboter erleben die Kinder, dass ein Satz erzählen, fragen oder bitten will, basteln eine Fernbedienung mit drei Tasten und spielen zu dritt.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Sätze nach der Absicht des Sprechers unterscheiden",
+  "grobMeta": {
+   "th": [
+    "sach"
+   ],
+   "kb": "Sprache und Sprachgebrauch untersuchen",
+   "quelle": {
+    "id": "th10-d-10",
+    "t": "den Satz als Sinneinheit erkennen und Satzarten unterscheiden"
+   }
+  },
+  "grobziel2": "Im Rollenspiel gezielt erzählen, fragen und bitten und passend darauf reagieren",
+  "grobMeta2": {
+   "th": [
+    "sach",
+    "sozial"
+   ],
+   "kb": "Sprechen",
+   "quelle": {
+    "id": "th10-d-10",
+    "t": "über Sprache angeleitet nachdenken und in vorgegebenen Sprachhandlungssituationen anwenden"
+   }
+  },
+  "kinderziel": "Heute höre ich, ob jemand mir erzählt, mich fragt oder mich um etwas bittet.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Zuhören",
+     "mass": "richtig",
+     "inhalt": "die passende Taste zu Erzählen, Fragen oder Bitten",
+     "op": "zeigen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "zu klar gesprochenen Sätzen mit Vorbild",
+     "erw": "auch zu höflichen Bitten und erklärt die Wahl"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "zu einer Bildkarte",
+     "mass": "deutlich",
+     "inhalt": "einen Satz zum Erzählen, Fragen oder Bitten",
+     "op": "sprechen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "mit einem Satzanfang wie „Ich habe …“ oder „Gib mir …“",
+     "erw": "zu einem Bild alle drei Sätze nacheinander"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "als Roboter Rudi",
+     "mass": "rücksichtsvoll",
+     "inhalt": "auf den Satz des Partnerkindes",
+     "op": "reagieren"
+    },
+    "th": [
+     "sozial",
+     "selbst"
+    ],
+    "ab": "II",
+    "kb": "Zuhören",
+    "diff": {
+     "an": true,
+     "basis": "mit Blick auf die gedrückte Taste",
+     "erw": "ohne Blick auf die Taste und mit einer Rückfrage"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an einem Kniffelsatz",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "was der Sprecher damit will"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf eine Taste",
+     "erw": "mit „weil“ und einem zweiten Beispiel"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Aktivierungs- und Hinführungsphase: Roboter Rudi",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Rollenspiel",
+     "Stummer Impuls"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Setzt sich selbst ein Stirnband mit zwei Antennen auf: „Ich bin Roboter Rudi. Ich tue genau, was eure Sätze wollen.“\nLässt ein Kind sagen: „Mein Hund heißt Flocke.“ und nickt nur.\nLässt fragen: „Heißt dein Hund Flocke?“ und antwortet: „Nein, ich habe keinen Hund.“\nLässt bitten: „Streichle den Hund!“ und streichelt den Stoffhund.\nFragt: „Was hat Rudi gemerkt? Warum macht er etwas anderes?“",
+    "kinder": "Sprechen die Sätze nach.\nLachen, wenn Rudi nickt, antwortet oder streichelt.\nVermuten: „Beim Fragen antwortet er.“ „Beim Bitten macht er was.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Stirnband mit Antennen, 1 Stoffhund"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Sätze für Rudi"
+     }
+    ],
+    "kommentar": "Die Reaktion des Roboters zeigt, dass jeder Satz etwas vom Gegenüber will. So wird die Absicht ohne Fachwörter erlebbar.",
+    "kommentarAp": "Die Lehrkraft macht sich selbst zum Roboter. Das nimmt die Scheu vor dem Vorspielen."
+   },
+   {
+    "phase": "Erarbeitungsphase: Was tut Rudi wohl?",
+    "min": 8,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zeigt die drei Tastenkarten: Ohr (Erzählen: Rudi nickt), Fragezeichen (Fragen: Rudi antwortet), Hand (Bitten: Rudi macht es).\nLiest Sätze vor. Vor jedem Satz sagt Rudi noch nichts.\nSagt: „Flüstert mit eurem Nachbarn: Welche Taste? Was tut Rudi gleich?“\nLässt Rudi dann wirklich reagieren. Fragt: „Woran hast du es gehört?“",
+    "kinder": "Flüstern zu zweit und zeigen die Taste.\nSagen: „Er fragt, weil die Stimme nach oben geht.“ „‚Bitte‘ heißt, er soll etwas tun.“\nPrüfen an Rudis Reaktion.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Große Tastenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Sätze für Rudi"
+     }
+    ],
+    "kommentar": "Erst vermuten, dann prüfen. Die Stimme hilft beim Erkennen, entscheidend bleibt, was der Sprecher will.",
+    "kommentarAp": "Zu zweit flüstern gibt allen Zeit zum Denken.",
+    "auftrag": [
+     "6 Minuten",
+     "Sag voraus, was Rudi tut.",
+     "Zu zweit flüstern, dann alle",
+     "Die drei Tastenkarten",
+     "Fertig, wenn alle sechs Sätze geraten sind.",
+     "Rudi reagiert und zeigt, ob es stimmt.",
+     "Was tut Rudi wohl?"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zeigt nur auf die passende Taste."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Sagt zusätzlich, woran es die Absicht gehört hat."
+     }
+    ]
+   },
+   {
+    "phase": "Arbeitsphase: Unsere Fernbedienung",
+    "min": 9,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Verteilt je Kind einen Pappstreifen und drei Tastenkärtchen.\nSagt: „Klebt Ohr, Fragezeichen und Hand in einer Reihe. Jede Taste in einer eigenen Farbe anmalen.“\nGeht herum und fragt: „Wann drückst du diese Taste?“\nSpricht Sätze vor, die Kinder drücken auf ihrem Streifen.",
+    "kinder": "Kleben die drei Kärtchen auf und malen sie an.\nDrücken beim Vorsprechen mit dem Finger die passende Taste.\nSprechen das Fachwort nach, wenn sie möchten: erzählen, fragen, bitten.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tastenkärtchen"
+     },
+     {
+      "typ": "frei",
+      "name": "Pappstreifen, Klebestifte, Buntstifte"
+     }
+    ],
+    "kommentar": "Die eigene Fernbedienung hält die Absichten fest. Jedes Kind kann gleichzeitig antworten.",
+    "kommentarAp": "Die Bastelzeit ist ruhig und gibt Kindern, die viel Sprechen brauchen, Zeit zum Nachfragen.",
+    "auftrag": [
+     "9 Minuten",
+     "Klebe und male deine drei Tasten.",
+     "Jedes Kind für sich",
+     "Musterstreifen an der Tafel",
+     "Fertig, wenn drei Tasten kleben.",
+     "Drücke beim Vorsprechen.",
+     "Fernbedienung"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Klebt die Kärtchen in der Reihenfolge des Musterstreifens."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Erfindet zu jeder Taste leise einen eigenen Satz und flüstert ihn dem Nachbarkind."
+     }
+    ]
+   },
+   {
+    "phase": "Anwendungsphase: Sprechen, drücken, reagieren",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Rollenspiel",
+     "Lernspiel"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Bildet acht Dreiergruppen und legt je Gruppe die Bildkarten verdeckt hin.\nZeigt die Rollen mit zwei Kindern: Sprecher zieht eine Karte und sagt einen Satz, Drücker drückt die Taste, Rudi reagiert.\nRegel: „Rudi macht nur, was niemandem wehtut oder peinlich ist. Er darf immer ‚Stopp‘ sagen.“\nWechselt die Rollen nach jeder Karte im Uhrzeigersinn.\nGeht herum und fragt: „Was wolltest du mit dem Satz?“",
+    "kinder": "Ziehen eine Karte, zum Beispiel Ball, und sagen: „Gib mir bitte den Ball.“\nDrücken die Hand-Taste, Rudi reicht den gemalten Ball.\nTauschen die Rollen.\nSagen dem Drücker, ob er richtig lag.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Bildkarten zum Sprechen"
+     },
+     {
+      "typ": "frei",
+      "name": "Fernbedienungen der Kinder, je Gruppe ein Stirnband aus Papier"
+     }
+    ],
+    "kommentar": "Jedes Kind spricht, hört und handelt. Die Rückmeldung kommt sofort, weil der Sprecher selbst weiß, was er wollte.",
+    "kommentarAp": "Die feste Reihenfolge der Rollen verhindert Streit. Die Stopp-Regel schützt Rudi.",
+    "auftrag": [
+     "12 Minuten",
+     "Sprich, drück und reagiere wie Rudi.",
+     "In der Dreiergruppe, Rollen wechseln",
+     "Bildkarten, Satzanfänge von der Lehrkraft",
+     "Fertig, wenn jedes Kind jede Rolle einmal hatte.",
+     "Der Sprecher sagt, ob die Taste passt.",
+     "Roboterspiel"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Sagt zuerst einen Satz mit Satzanfang: „Ich habe …“, „Hast du …?“ oder „Gib mir …“."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Bildet zu einer Karte alle drei Sätze und erklärt, wie sich die Stimme ändert."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Der Kniffelsatz",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Fragt ein Kind: „Kannst du hüpfen?“ und wartet, ob es antwortet oder hüpft.\nFragt: „Wollte ich eine Antwort oder wollte ich, dass du hüpfst? Wie kann Rudi es wissen?“\nLässt „Kannst du bitte hüpfen?“ vergleichen.\nDaumenprobe: „Ich höre, ob jemand erzählt, fragt oder bittet.“",
+    "kinder": "Überlegen und sagen: „Du hast gefragt.“ „Vielleicht sollst du hüpfen.“\nMerken: „Mit ‚bitte‘ ist es eine Bitte.“ „Sonst muss Rudi nachfragen.“\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Große Tastenkarten"
+     }
+    ],
+    "kommentar": "Ein Satz in Fragenform kann eine Bitte meinen. Die Kinder erfahren, dass Nachfragen klug ist, ohne eine Regel zu brauchen.",
+    "kommentarAp": "Beide Antworten sind erlaubt. Das Gespräch zeigt, dass Missverstehen normal ist."
+   }
+  ],
+  "material": "1 Stirnband mit Antennen für die Lehrkraft, 8 Papierstirnbänder für die Rudis, 1 Stoffhund\nJe Kind: 1 Pappstreifen (etwa 6 × 20 cm), Klebestift, Buntstifte\n1 fertiger Musterstreifen",
+  "notizen": "Didaktischer Schwerpunkt\n– Kern: Mit einem Satz will ich etwas: erzählen, fragen oder bitten. Der andere reagiert verschieden.\n– Fachwörter und Satzzeichen werden nicht gefordert.\n– Die Stimme ist eine Hilfe, aber nicht alles. Bei Fragen mit „Wer“ oder „Was“ geht sie oft nicht hoch.\nDifferenzierung\n– Basis: Satzanfänge, Taste nur zeigen.\n– Erweitert: alle drei Sätze zu einer Karte, Stimme erklären, Kniffelsatz mit „weil“.\nWenn die Zeit knapp wird\n– Tasten nur mit Bleistift anmalen. Im Spiel zwei Runden je Kind.\nSicherheit\n– Rudi führt nur harmlose Bitten aus. Keine Bitten zum Anfassen anderer Kinder, zum Klettern oder Rennen.",
+  "sachanalyse": "Was Sätze wollen\n– Mit Sätzen will man Verschiedenes, etwa erzählen, fragen, bitten, auffordern oder rufen [[gsg 106]]\n– Was man mitteilt oder feststellt, steht meist in einem Aussagesatz, er ist der häufigste [[gsg 107]]\n– Wer fragt, will etwas erfahren, was er noch nicht weiß [[gsg 108]]\n– Eine Aufforderung spricht jemanden direkt an und kann Bitte, Befehl oder Wunsch sein [[gsg 112]]\nHören und antworten\n– Am Ende eines Aussagesatzes geht die Stimme nach unten [[gsg 107]]\n– Am Ende einer Frage geht die Stimme nach oben [[gsg 109]]\n– Steht das Verb in der Frage vorn, antwortet man mit Ja, Nein oder auch vielleicht [[gsg 108]]\n– Auf eine Frage mit Fragewort reicht ein Wort, oder man antwortet mit einem Satz [[gsg 109]]\n– Laut Sätze bilden und ihre Art bestimmen lassen, Unsinnssätze machen dabei Spaß [[mmg 10]]",
+  "lernvoraussetzungen": "Die Kinder sprechen in kurzen Sätzen, hören im Kreis zu und haben schon mit Klebstoff gearbeitet. Lesen und Schreiben sind nicht nötig.",
+  "lv": {
+   "vw": [
+    {
+     "t": "einem Satz aufmerksam zuhören",
+     "kb": "selbst",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "einen kurzen Satz selbst sprechen",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "Rollen in einer Gruppe wechseln",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Jede Bitte beginnt mit „bitte“."
+    },
+    {
+     "t": "Ein Satz mit „du“ ist immer eine Frage."
+    },
+    {
+     "t": "Auf eine höfliche Frage muss man nur mit Ja antworten."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Satzanfänge und Vorbild für Basis",
+     "art": "diff"
+    },
+    {
+     "t": "Alle drei Sätze zu einem Bild für Erweitert",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter erzählen, fragen, bitten mit Gesten verbinden",
+     "art": "sprache"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können beim Zuhören richtig die passende Taste zu Erzählen, Fragen oder Bitten zeigen.",
+   "Die Schülerinnen und Schüler können zu einer Bildkarte deutlich einen Satz zum Erzählen, Fragen oder Bitten sprechen.",
+   "Die Schülerinnen und Schüler können als Roboter Rudi rücksichtsvoll auf den Satz des Partnerkindes reagieren.",
+   "Die Schülerinnen und Schüler können an einem Kniffelsatz mit eigenen Worten erklären, was der Sprecher damit will."
+  ],
+  "vorher": [
+   {
+    "t": "Stirnbänder und Pappstreifen zuschneiden",
+    "tage": 2
+   },
+   {
+    "t": "Tastenkärtchen und Bildkarten drucken und schneiden, je Gruppe ein Satz Bildkarten",
+    "tage": 1
+   },
+   {
+    "t": "Einen Musterstreifen kleben",
+    "tage": 1
+   },
+   {
+    "t": "Stoffhund bereitlegen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Große Tastenkarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "erzählen",
+      "r": "",
+      "bild": "zeichen:hoeren"
+     },
+     {
+      "v": "fragen",
+      "r": "",
+      "bild": "zeichen:fragen"
+     },
+     {
+      "v": "bitten",
+      "r": "",
+      "bild": "zeichen:fuehlen"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Tastenkärtchen für die Fernbedienung",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 25,
+    "liste": [
+     {
+      "v": "",
+      "r": "",
+      "bild": "zeichen:hoeren"
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "zeichen:fragen"
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "zeichen:fuehlen"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Sätze für Rudi",
+    "art": "text",
+    "text": "Einstieg:\nMein Hund heißt Flocke. (Rudi nickt)\nHeißt dein Hund Flocke? (Rudi antwortet)\nStreichle den Hund! (Rudi streichelt)\n\nVoraussagen:\n1. Ich habe heute Apfelsaft getrunken. (erzählen)\n2. Magst du Äpfel? (fragen)\n3. Gib mir bitte den Stift. (bitten)\n4. Wo ist mein Schuh? (fragen)\n5. Draußen regnet es. (erzählen)\n6. Mach bitte die Tür zu. (bitten)\n\nSatzanfänge für das Spiel:\nIch habe … / Hast du …? / Gib mir bitte …"
+   },
+   {
+    "id": "k4",
+    "name": "Bildkarten zum Sprechen",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 8,
+    "liste": [
+     {
+      "v": "Ball",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><g fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='50' cy='55' r='35'/><path d='M15 55h70M50 20q-30 35 0 70M50 20q30 35 0 70'/></g></svg>"
+     },
+     {
+      "v": "Buch",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><g fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M50 28C38 18 22 18 10 24v56c12-6 28-6 40 4 12-10 28-10 40-4V24C78 18 62 18 50 28v56'/></g></svg>"
+     },
+     {
+      "v": "Stift",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><g fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M18 82l6-22 46-46 16 16-46 46zM24 60l16 16M62 22l16 16'/></g></svg>"
+     },
+     {
+      "v": "Stuhl",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><g fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M28 10v80M28 54h44v36M28 14h8v40M36 72h36'/></g></svg>"
+     },
+     {
+      "v": "Apfel",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><g fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M50 34C36 22 14 30 16 54c2 26 20 40 34 32 14 8 32-6 34-32 2-24-20-32-34-20zM50 34V18M50 24q12-14 22-8-8 14-22 8'/></g></svg>"
+     },
+     {
+      "v": "Tür",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><g fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='28' y='10' width='44' height='80'/><circle cx='62' cy='52' r='3'/><path d='M16 90h68'/></g></svg>"
+     },
+     {
+      "v": "Hund",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><g fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M22 46L12 40V26l14 6h16l8 14h26l12-14 2 16-8 10v36H72V68H44v20H34V54zM24 40h1'/></g></svg>"
+     },
+     {
+      "v": "Mütze",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><g fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M18 70c0-30 12-46 32-46s32 16 32 46zM18 70h64v14H18z'/><circle cx='50' cy='16' r='8'/></g></svg>"
+     }
+    ]
+   }
+  ]
+ },
+ "blaetter": []
+}

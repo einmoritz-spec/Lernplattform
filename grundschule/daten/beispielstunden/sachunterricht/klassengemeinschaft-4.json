@@ -1,0 +1,650 @@
+{
+ "thema": "sachunterricht/klassengemeinschaft",
+ "titel": "Ist unser Dienstplan eigentlich gerecht?",
+ "kurz": "Die Kinder untersuchen Dienste nach Zeit, Mühe und Können, schreiben Stellenanzeigen und beschließen in einer Konferenz einen neuen Plan auf Probe.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Die Verantwortung für gemeinsame Dienste in der Klasse prüfen und ihre Verteilung neu gestalten",
+  "grobMeta": {
+   "th": [
+    "sozial",
+    "selbst",
+    "sach"
+   ],
+   "quelle": {
+    "id": "th26-s-24",
+    "t": "die eigene Verantwortung für gemeinsame Aufgaben in der Klasse und Schule reflektieren und Bereitschaft entwickeln, sich aktiv an der Gestaltung des sozialen und gesellschaftlichen Zusammenlebens zu beteiligen"
+   }
+  },
+  "kinderziel": "Heute prüfen wir unseren Dienstplan und machen ihn gerechter.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in der Tabelle des Blattes",
+     "mass": "rechnerisch richtig",
+     "inhalt": "Zeit, Mühe und Können zweier Klassendienste",
+     "op": "untersuchen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Rechenweg Minuten mal Tage",
+     "erw": "mit der Summe aller Wochenminuten der Klasse"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "für einen Dienst",
+     "mass": "so genau, dass ein anderes Kind ihn übernehmen kann,",
+     "inhalt": "eine Stellenanzeige",
+     "op": "verfassen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den Satzanfängen der Vorlage",
+     "erw": "mit einem ehrlichen Satz dazu, was an dem Dienst mühsam ist"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in der Klassenkonferenz",
+     "mass": "mit mindestens einem der drei Prüfsteine",
+     "inhalt": "ein Verfahren zum Verteilen der Dienste",
+     "op": "bewerten"
+    },
+    "th": [
+     "sozial",
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit der Karte zu einem Verfahren und dem Satz „Das ist gerecht, weil …“",
+     "erw": "mit einem Nachteil des eigenen Vorschlags und einem Ausgleich dafür"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Beschluss des neuen Plans",
+     "mass": "verbindlich",
+     "inhalt": "die Verantwortung für den eigenen Dienst",
+     "op": "übernehmen"
+    },
+    "th": [
+     "selbst",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Übergabezettel in der Hand",
+     "erw": "mit dem Vorschlag, woran man beim Prüftermin den Erfolg sieht"
+    },
+    "quelle": {
+     "id": "th26-s-24",
+     "t": "die eigene Verantwortung für gemeinsame Aufgaben in der Klasse und Schule reflektieren und Bereitschaft entwickeln, sich aktiv an der Gestaltung des sozialen und gesellschaftlichen Zusammenlebens zu beteiligen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Unser Dienstplan auf dem Prüfstand",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Brainstorming"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Hängt den jetzigen Dienstplan als 12 Dienstkarten an die Tafel. Wartet.\nSagt: „Alle haben einen Dienst. Ist das schon gerecht?“\nTeilt je Kind drei Klebepunkte aus: grün für beliebt, rot für lästig, gelb für überflüssig. Fehlende Dienste kommen auf einen Haftzettel. Ruft gruppenweise auf.\nZeigt das Punktbild und fragt: „Was fällt auf? Woran würdet ihr Gerechtigkeit messen?“\nHält drei Prüfsteine fest: Zeit und Mühe, Können, Wünsche.",
+    "kinder": "Vermuten: „Ja, jeder hat einen.“ „Nein, Fegen dauert viel länger.“\nKleben ihre Punkte, nie mehr als einen je Karte.\nBeschreiben das Bild: „Austeilen ist beliebt, Fegen ist lästig.“\nNennen Maßstäbe: „wie lange es dauert“, „ob man es kann“, „ob man es mag“.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Dienstkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "72 Klebepunkte in drei Farben, Haftzettel"
+     }
+    ],
+    "kommentar": "Das Punktbild macht sichtbar, dass „jeder hat einen“ noch nicht gerecht ist. Die Prüfsteine kommen von den Kindern und gelten bis zum Ende."
+   },
+   {
+    "phase": "Dienste untersuchen",
+    "min": 18,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Bildet 6 Gruppen zu viert. Jede Gruppe zieht zwei Dienstkarten.\nRechnet ein Beispiel an der Tafel: „Tafeldienst: 4 Minuten an einem Tag, 5 Tage, 4 mal 5 sind 20 Minuten in der Woche.“\nSagt: „Schätzt ehrlich. Wer den Dienst schon hatte, berichtet. Wenn ihr uneinig seid, spielt ihn mit der Stoppuhr kurz durch.“\nSammelt nach 14 Minuten die Wochenminuten aller 12 Dienste in eine Tafeltabelle.",
+    "kinder": "Lesen ihre Karten.\nBefragen Kinder, die den Dienst kennen, messen oder spielen kurze Handgriffe nach.\nTragen in die Tabelle ein und rechnen.\nSagen ihre Zahlen für die Tafel an und streiten, wenn etwas nicht passt.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "6 Stoppuhren"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Zahlen ersetzen das Gefühl „Ich habe immer das Schlimmste“. Die Kinder merken, dass Schätzungen begründet werden müssen.",
+    "auftrag": [
+     "14 Minuten",
+     "Untersucht eure zwei Dienste und füllt die Tabelle aus.",
+     "In der Gruppe zu viert",
+     "Das Rechenbeispiel an der Tafel",
+     "Beide Zeilen sind ausgefüllt.",
+     "Ihr sagt eure Wochenminuten an.",
+     "Die Tabelle auf dem Blatt"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Misst mit der Stoppuhr, liest die Zeit vor und rechnet Minuten mal Tage."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Prüft die Rechnung und zählt nach dem Sammeln alle 12 Wochenminuten zusammen (Blatt, Aufgabe 2 mit drei Sternen)."
+     }
+    ]
+   },
+   {
+    "phase": "Stellenanzeigen und Übergabezettel",
+    "min": 17,
+    "soz": [
+     "pa",
+     "ea"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Schreiben",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Zeigt das Muster an der Tafel: „Gesucht: … / Zeit in der Woche / Mühe / Du solltest … / Das Schöne daran“.\nSagt: „Jedes Paar schreibt für einen Dienst eine Anzeige auf ein A4-Blatt. Ehrlich, nicht nur Werbung.“\nTeilt danach die Arbeit auf dem Blatt zu: Aufgabe 1 oder Aufgabe 2.\nLiest mit Paaren quer: „Könnte ein neues Kind den Dienst jetzt machen?“",
+    "kinder": "Schreiben zu zweit die Anzeige.\nLassen sie vom anderen Paar gegenlesen.\nSchreiben allein den Übergabezettel oder rechnen den Ausgleich.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Anzeigenmuster"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "12 Blätter A4, dicke Stifte"
+     }
+    ],
+    "kommentar": "Die Anzeige verlangt, den Dienst aus der Sicht eines Neuen zu beschreiben. Der Übergabezettel sichert, dass Verantwortung weitergegeben werden kann.",
+    "auftrag": [
+     "17 Minuten",
+     "Schreibt eine Stellenanzeige und bearbeitet dann euren Blatt-Teil.",
+     "Anzeige zu zweit, Blatt allein",
+     "Das Muster an der Tafel",
+     "Die Anzeige hat alle fünf Zeilen.",
+     "Das andere Paar der Gruppe liest gegen.",
+     "Anzeige und Blatt"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Schreibt Aufgabe 1: den Übergabezettel mit nummerierten Schritten und dem Wortspeicher."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Bearbeitet Aufgabe 2: vergleicht die Wochenminuten und schlägt einen Ausgleich vor."
+     }
+    ]
+   },
+   {
+    "phase": "Stellenbörse mit Beinen",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Galeriegang",
+     "Bewegungspause"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Lässt die 12 Anzeigen an die Wände hängen.\nSagt: „Geht auf Zehenspitzen durch die Börse. Lest mindestens vier Anzeigen. Bei welcher habt ihr eine Frage? Klebt einen Haftzettel dazu.“\nRuft am Ende zwei Fragen auf, die die Schreibenden sofort beantworten.",
+    "kinder": "Gehen umher, lesen und kleben Fragen an.\nMerken sich zwei Dienste, die sie gern hätten.\nBeantworten die Fragen zu ihrer Anzeige.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Klebeband, Haftzettel"
+     }
+    ],
+    "kommentar": "Die Börse bringt Bewegung und gibt allen die Informationen, die sie für die Wahl brauchen."
+   },
+   {
+    "phase": "Konferenz: Wie verteilen wir?",
+    "min": 16,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Stellt vier Verfahren vor: Los, Wunsch, Reihum, Bewerbung.\nGibt jeder Gruppe eine Verfahrenskarte (zwei Gruppen dieselbe: Wunsch und Reihum): „Prüft mit den drei Prüfsteinen. Ein Vorteil, ein Nachteil.“ 4 Minuten.\nSetzt zwei Kinder als Leitung ein und gibt ihnen den Ablaufzettel.\nStellt nur Rückfragen, etwa: „Was passiert mit einem Kind, dessen Verfahren verliert?“\nLässt vor der Abstimmung jedes Kind Aufgabe 3 auf dem Blatt beantworten.\nLässt zum Schluss abstimmen, bei Gleichstand eine Stichwahl.",
+    "kinder": "Prüfen in der Gruppe ihr Verfahren.\nTragen Vorteil und Nachteil vor.\nDie Leitung ruft auf und fasst zusammen.\nSchlagen Mischungen vor, zum Beispiel: Wunsch zuerst, bei Gedränge das Los.\nSchreiben ihre eigene Begründung auf.\nStimmen ab.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Verfahrenskarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Ablauf für die Leitung"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Erst prüfen, dann abstimmen. So geht es um Gründe und nicht darum, wer die meisten Freunde hat.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Liest die Verfahrenskarte vor und sagt, was daran gerecht ist."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Nennt den Nachteil, schlägt einen Ausgleich vor oder leitet die Konferenz."
+     }
+    ]
+   },
+   {
+    "phase": "Der neue Plan auf Probe",
+    "min": 14,
+    "soz": [
+     "ea",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     4,
+     1
+    ],
+    "lehrer": "Führt das beschlossene Verfahren durch (Anleitung je Verfahren auf dem Zettel).\nLegt die Vorschläge zum Ausgleich vor und lässt kurz darüber entscheiden.\nTrägt die Namen auf dem Plakat „Dienste für drei Wochen“ ein.\nSchreibt den Prüftermin im Klassenrat groß darunter.\nLässt jeden Übergabezettel an das neue Dienstkind weitergeben.",
+    "kinder": "Ziehen Lose, nennen Wünsche oder bewerben sich, je nach Beschluss.\nPrüfen den Ausgleichsvorschlag.\nSehen ihren Namen auf dem Plan.\nLesen den Übergabezettel und fragen nach.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Plakat mit 12 Zeilen, 24 Lose oder Wunschzettel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Anleitung je Verfahren"
+     }
+    ],
+    "kommentar": "Der Plan gilt nur auf Probe. Das macht den Beschluss leichter und das Prüfen selbstverständlich."
+   },
+   {
+    "phase": "Reflexion: Ist es jetzt gerecht?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Zielscheibe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Zeigt Punktbild und neuen Plan nebeneinander.\nFragt: „Was ist jetzt gerechter als vorher? Was noch nicht?“\nZielscheibe: „Ich weiß, was ich zu tun habe.“ und „Ich finde das Verfahren fair.“\nFragt: „Woran merken wir in drei Wochen, ob es klappt?“",
+    "kinder": "Vergleichen: „Der lange Dienst wechselt jetzt.“\nBenennen Offenes.\nKleben zwei Punkte auf die Zielscheibe.\nNennen Merkmale: „Die Pflanzen sind nicht vertrocknet.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Plakat Zielscheibe, Klebepunkte"
+     }
+    ],
+    "kommentar": "Offene Ungerechtigkeiten werden nicht weggeredet, sondern für den Prüftermin notiert."
+   }
+  ],
+  "material": "72 Klebepunkte (je Kind 3 in drei Farben) und weitere für die Zielscheibe, Haftzettel, Klebeband\n6 Stoppuhren, 12 Blätter A4, dicke Stifte\nPlakat „Dienste für drei Wochen“ mit 12 Zeilen, Plakat Zielscheibe\n24 Lose oder Wunschzettel, Becher",
+  "notizen": "Didaktischer Schwerpunkt\n– Kern: Gerecht verteilt heißt nicht nur, dass jeder etwas hat. Zeit, Mühe, Können und Wünsche zählen.\n– Die Klasse darf wirklich entscheiden. Vorher überlegen, was nicht verhandelbar ist, und es offen sagen.\nZahlen\n– 12 Dienste mit je 2 Kindern ergeben 24 Plätze. Bei anderer Kinderzahl Dienste dreifach oder einfach besetzen.\n– Jedes Kind eines Paares hat die volle Wochenzeit.\nDifferenzierung\n– Basis: messen und rechnen mit zwei Zahlen, Übergabezettel mit Wortspeicher.\n– Erweitert: Summe aller Dienste, Ausgleich, Leitung der Konferenz.\nHeikle Punkte\n– Punkte gelten Diensten, nie Kindern. Kein Kind wird dafür beschämt, dass sein Dienst oft liegen blieb.\nFrühe Kinder\n– Eine zweite Anzeige für einen fehlenden Dienst schreiben.\nWenn die Zeit knapp wird\n– Die Börse auf 4 Minuten kürzen. Der Plan kann am nächsten Tag eingetragen werden.\nPrüftermin\n– In drei Wochen im Klassenrat: Was klappt, was ändern wir?",
+  "sachanalyse": "Dienste und Verantwortung\n– Klassendienste verteilen und übernehmen die Kinder selbst [[lpslsa26 19]]\n– Zum Leben in der Schulgemeinschaft gehören Rechte und Pflichten [[lpslsa26 19]]\n– Verantwortung und Solidarität lassen sich an der eigenen Klasse erklären [[lpslsa26 28]]\nVerschiedene Wünsche\n– Konflikte gelten in der gewaltfreien Kommunikation als Chance, eine Lösung zu finden, die für alle passt [[langwoj20 176]]\n– Eine Bitte ist machbar und positiv formuliert, und das andere Kind darf Nein sagen [[langwoj20 178–179]]\nGemeinsam beschließen\n– Was bei einer Abstimmung die Mehrheit entscheidet, wird gemacht [[hldir]]\n– Wichtige Entscheidungen dürfen berechtigte Interessen von Minderheiten nicht übergehen [[hldekl]]\n– Ein Kompromiss verlangt von allen, ein Stück zurückzustecken [[bpbkom]]",
+  "lernvoraussetzungen": "Die Kinder kennen die Klassendienste aus eigener Erfahrung, rechnen kleine Malaufgaben sicher und schreiben kurze Texte selbst. Abstimmen ist bekannt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Malaufgaben im kleinen Einmaleins rechnen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "eine Anleitung in Schritten aufschreiben",
+     "kb": "methode",
+     "tz": [
+      2,
+      4
+     ]
+    },
+    {
+     "t": "in der Gruppe eine gemeinsame Antwort finden",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Gerecht ist, wenn alle genau einen Dienst haben."
+    },
+    {
+     "t": "Wer am lautesten sagt, was er will, bekommt den Dienst."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Wortspeicher und Rechenweg als Hilfe",
+     "art": "diff"
+    },
+    {
+     "t": "Summe, Ausgleich und Konferenzleitung für Starke",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter Verfahren, Verantwortung, Ausgleich klären",
+     "art": "sprache"
+    },
+    {
+     "t": "Den eigenen Dienstplan vorher auf Karten übertragen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann in der Tabelle des Blattes rechnerisch richtig Zeit, Mühe und Können zweier Klassendienste untersuchen.",
+   "Der Schüler kann für einen Dienst so genau, dass ein anderes Kind ihn übernehmen kann, eine Stellenanzeige verfassen.",
+   "Der Schüler kann in der Klassenkonferenz mit mindestens einem der drei Prüfsteine ein Verfahren zum Verteilen der Dienste bewerten.",
+   "Der Schüler kann beim Beschluss des neuen Plans verbindlich die Verantwortung für den eigenen Dienst übernehmen."
+  ],
+  "vorher": [
+   {
+    "t": "Den eigenen Dienstplan auf die Dienstkarten übertragen und nicht vorhandene Dienste austauschen",
+    "tage": 3
+   },
+   {
+    "t": "Klären, was nicht zur Wahl steht, zum Beispiel Aufsichtsfragen oder Leitern benutzen",
+    "tage": 3
+   },
+   {
+    "t": "Karten drucken, Plakate zeichnen, Klebepunkte zählen",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Dienstkarten (an den eigenen Plan anpassen)",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Tafel wischen",
+      "r": "",
+      "bild": "zeichen:aufraeumen"
+     },
+     {
+      "v": "Blumen gießen",
+      "r": "",
+      "bild": "zeichen:wasser"
+     },
+     {
+      "v": "Hefte austeilen",
+      "r": "",
+      "bild": "zeichen:holen"
+     },
+     {
+      "v": "Fegen",
+      "r": "",
+      "bild": "zeichen:aufraeumen"
+     },
+     {
+      "v": "Lüften",
+      "r": "",
+      "bild": "zeichen:wind"
+     },
+     {
+      "v": "Kalender und Datum",
+      "r": "",
+      "bild": "zeichen:schreiben"
+     },
+     {
+      "v": "Bücherecke ordnen",
+      "r": "",
+      "bild": "zeichen:lesen"
+     },
+     {
+      "v": "Altpapier wegbringen",
+      "r": "",
+      "bild": "zeichen:holen"
+     },
+     {
+      "v": "Frühstück und Milch",
+      "r": "",
+      "bild": "zeichen:essen"
+     },
+     {
+      "v": "Pausenkiste betreuen",
+      "r": "",
+      "bild": "zeichen:bewegen"
+     },
+     {
+      "v": "Garderobe prüfen",
+      "r": "",
+      "bild": "zeichen:haus"
+     },
+     {
+      "v": "Lerngeräte aufladen",
+      "r": "",
+      "bild": "zeichen:kleben"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Verfahrenskarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Los: Jeder Name liegt im Becher. Wer gezogen wird, bekommt den nächsten Dienst.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Wunsch: Jedes Kind schreibt zwei Wünsche. Wollen zu viele dasselbe, entscheidet das Los.",
+      "r": "",
+      "bild": "",
+      "n": 2
+     },
+     {
+      "v": "Reihum: Alle rücken nach drei Wochen einen Dienst weiter.",
+      "r": "",
+      "bild": "",
+      "n": 2
+     },
+     {
+      "v": "Bewerbung: Wer einen Dienst möchte, sagt, warum er ihn gut machen kann.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Ist unser Dienstplan gerecht?\nPrüfsteine: Zeit und Mühe, Können, Wünsche\n\nBeispiel: Tafeldienst 4 Minuten an einem Tag, 5 Tage in der Woche\n4 · 5 = 20 Minuten in der Woche\n\nDienst | Minuten in der Woche | Mühe 1 bis 3\n(12 Zeilen)\nMühe 1 = leicht, 2 = mittel, 3 = anstrengend"
+   },
+   {
+    "id": "k4",
+    "name": "Anzeigenmuster",
+    "art": "text",
+    "text": "Gesucht: … dienst\nZeit in der Woche: … Minuten\nMühe: 1, 2 oder 3\nDu solltest … können.\nDas Schöne daran: …"
+   },
+   {
+    "id": "k5",
+    "name": "Ablauf für Leitung und Verteilung",
+    "art": "text",
+    "text": "Konferenz\n1. „Gruppe …, welches Verfahren habt ihr geprüft?“\n2. „Was ist gut daran? Was ist schwierig?“\n3. „Hat jemand eine Ergänzung?“\n4. „Wir stimmen ab. Jedes Kind hat eine Stimme.“\n\nVerteilen nach Beschluss\nLos: 12 Dienstnamen doppelt auf 24 Zettel, jedes Kind zieht einen.\nWunsch: Zettel mit 1. und 2. Wunsch einsammeln, bei mehr als zwei Kindern je Dienst losen.\nReihum: Liste der Paare, jedes Paar rückt nach drei Wochen eine Zeile weiter.\nBewerbung: Je Dienst sagen Bewerbende einen Satz, die Klasse wählt; wer leer ausgeht, wählt zuerst aus den freien Diensten."
+   }
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Dienste-Werkstatt",
+   "s": {
+    "titel": "Unsere Dienste-Werkstatt",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "typ": "text",
+     "text": "**Unsere zwei Dienste.** Mühe: 1 = leicht, 2 = mittel, 3 = anstrengend.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Dienst",
+       "Minuten an einem Tag",
+       "Tage in der Woche",
+       "Minuten in der Woche",
+       "Mühe",
+       "Das muss man können"
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 3,
+     "sp": 6,
+     "kopf": true,
+     "zh": 15,
+     "align": "links",
+     "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "grau"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "**Übergabezettel:** Schreibe die Schritte für einen Dienst mit Nummern auf. Wörter: zuerst, dann, danach, zum Schluss, holen, wischen, prüfen, wegräumen.",
+     "loesung": "Beispiel Gießdienst: 1. Zuerst die Kanne füllen. 2. Dann die Erde mit dem Finger prüfen. 3. Danach nur trockene Töpfe gießen. 4. Zum Schluss die Kanne wegräumen.",
+     "niveau": 1,
+     "z": 4,
+     "lin": "4"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "**Ausgleich:** Zähle die Wochenminuten aller Dienste an der Tafel zusammen. Jeden Dienst machen 2 Kinder. Wer hat viel zu tun, wer wenig? Mache einen Vorschlag.",
+     "loesung": "Beispiel: Fegen dauert 50 Minuten, Kalender nur 10 Minuten. Nach der Hälfte der drei Wochen tauschen beide Paare.",
+     "niveau": 3,
+     "z": 4,
+     "lin": "4"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "**Für die Konferenz:** Welches Verfahren findest du gerecht? Begründe mit einem Prüfstein.",
+     "loesung": "Beispiel: Wunsch mit Los, weil Wünsche zählen und bei Gedränge alle die gleiche Chance haben.",
+     "niveau": 0,
+     "z": 2,
+     "lin": "4"
+    }
+   ]
+  }
+ ],
+ "quellenThemen": [
+  "sachunterricht/demokratie"
+ ]
+}

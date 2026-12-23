@@ -1,0 +1,473 @@
+{
+ "thema": "mathe/zahlenraum-100",
+ "titel": "Neunundzwanzig, und dann? Unser Zählrap bis 100",
+ "kurz": "Mit Klatschen, Springen und Zehnerkarten entdecken die Kinder die Ordnung der Zahlwörter und rappen gemeinsam bis 100.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Übung",
+ "quellenThemen": [
+  "mathe/zahlen-bis-20"
+ ],
+ "plan": {
+  "grobziel": "Die Zahlwortreihe bis 100 im Sprechrhythmus nutzen und den Wechsel zum nächsten Zehner sicher sprechen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Zahl und Operation",
+   "quelle": {
+    "id": "th26-m-2",
+    "t": "Zahlen vergleichen, der Größe nach ordnen und Nachbarzahlen bestimmen"
+   }
+  },
+  "amk": [
+   "Mathematisch kommunizieren",
+   "Mathematisch argumentieren"
+  ],
+  "kinderziel": "Heute rappe ich bis 100 und weiß, was nach der Neun kommt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "im Sprechgesang",
+     "mass": "in der richtigen Reihenfolge",
+     "inhalt": "die Zahlwörter bis 100",
+     "op": "mitsprechen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "beim Zehnerwort laut, die übrigen Wörter im Chor mit Klatschen",
+     "erw": "auch beim Einsteigen an einer beliebigen Zahl"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "nach einer Zahl mit neun",
+     "mass": "sicher",
+     "inhalt": "das nächste Zehnerwort",
+     "op": "nennen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit Blick auf die Zehnerkarten",
+     "erw": "rückwärts über einen Zehner hinweg"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in der Dreiergruppe",
+     "mass": "im gemeinsamen Takt",
+     "inhalt": "die Zahlwörter des eigenen Zehners",
+     "op": "vortragen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit Klatschen auf jede Zahl und der Zehnerkarte in der Hand",
+     "erw": "als Vorsprecherin oder Vorsprecher der Gruppe"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Fehlerrap",
+     "mass": "aufmerksam",
+     "inhalt": "einen falschen Zehnerwechsel",
+     "op": "berichtigen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "durch Stampfen und Zeigen auf die richtige Zehnerkarte",
+     "erw": "durch Vorsprechen der richtigen Stelle mit drei Zahlen davor"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Neunundzwanzig, und dann?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Schlägt leise einen Takt und zählt von 1 an, lädt mit der Hand zum Mitsprechen ein.\nHört nach 29 mitten im Schwung auf und hält die Hand hoch.\nFragt: „Wie geht es weiter? Woher wisst ihr das?“\nSammelt Antworten, ohne zu verbessern.",
+    "kinder": "Sprechen mit, so weit sie können.\nRufen „dreißig“, manche auch „zwanzigzehn“.\nErklären, zum Beispiel: „Nach neun kommt ein neues Wort.“ „Bei zwanzig war es auch so.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Klanghölzer oder Trommel"
+     }
+    ],
+    "kommentar": "Die Pause nach 29 macht den Zehnerwechsel zur Frage. Falsche Vorschläge zeigen, wie Kinder die Reihe bauen."
+   },
+   {
+    "phase": "Schenkel klatschen, Zehner springen",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Bewegungspause"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Macht vor: Bei jeder Zahl auf die Oberschenkel klatschen, beim neuen Zehner aufspringen und ihn laut rufen.\nBeginnt bei 20 und geht bis 40, dann von 60 bis 80.\nFragt: „Welche Wörter hören wir in jedem Zehner wieder?“",
+    "kinder": "Klatschen und sprechen: „einundzwanzig … neunundzwanzig“, springen und rufen „DREISSIG!“\nEntdecken: „Eins, zwei, drei kommen immer wieder.“ „Erst die Eins, dann das Zehnerwort.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "freier Platz vor den Stühlen"
+     }
+    ],
+    "kommentar": "Rhythmus und Sprung trennen die wiederkehrenden Einer vom neuen Zehnerwort.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Klatscht bei jeder Zahl mit und springt beim Zehnerwort."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Spricht vor und gibt den Zehner für die nächste Runde an, zum Beispiel „los bei 57“."
+     }
+    ],
+    "auftrag": [
+     "9 Minuten",
+     "Klatscht jede Zahl und springt beim neuen Zehner.",
+     "Die ganze Klasse",
+     "Lehrkraft spricht den Takt",
+     "Fertig, wenn alle zwei Runden geschafft sind.",
+     "Am Sprung im richtigen Moment zu sehen",
+     "Zählrap mit Sprung"
+    ]
+   },
+   {
+    "phase": "Zehn Kinder, zehn Zehner",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Verteilt zehn Karten mit 1 bis 10 Zehnerstreifen und ruft die Kinder einzeln nach vorn.\nSagt: „Du rufst dein Zehnerwort. Alle anderen füllen die Zahlen dazwischen.“\nMischt die Karten: „Stellt euch richtig auf. Wer hat mehr Streifen?“",
+    "kinder": "Stellen sich mit den Karten von wenig nach viel auf.\nRufen „zwanzig“, die Klasse spricht „einundzwanzig … neunundzwanzig“, dann ruft die nächste Karte.\nSagen: „Nach sechzig kommt siebzig, weil es sieben Streifen sind.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Zehnerkarten"
+     }
+    ],
+    "kommentar": "Die Streifen geben jedem Zehnerwort einen festen Platz, ohne dass Ziffern nötig sind.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Hält eine Zehnerkarte und ruft an der richtigen Stelle sein Wort."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zählt rückwärts über einen Zehner, zum Beispiel von 62 bis 58 und von 41 bis 38."
+     }
+    ]
+   },
+   {
+    "phase": "Fehlerohr: Hier stimmt etwas nicht",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Lernspiel"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Sagt: „Jetzt rappe ich. Hört ihr einen Fehler, stampft ihr.“\nSpricht die vier Fehlerzeilen nacheinander und dazwischen eine richtige.\nBittet nach jedem Stampfen: „Wie muss es heißen? Sag die letzten drei Zahlen noch einmal.“",
+    "kinder": "Hören gespannt zu und stampfen beim Fehler.\nVerbessern: „Nach neununddreißig kommt vierzig, nicht dreißig.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Fehlerrap"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Zehnerkarten"
+     }
+    ],
+    "kommentar": "Fremde Fehler schärfen das Ohr für die Stelle, an der die meisten stolpern."
+   },
+   {
+    "phase": "Gruppen üben ihren Zehner",
+    "min": 6,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Bildet 8 Dreiergruppen und gibt jeder die Karte eines Zehners von 20 bis 90.\nSagt: „Übt euren Zehner, bis er im Takt sitzt. Er endet mit der Neun.“\nHört bei jeder Gruppe kurz zu und gibt den Takt.",
+    "kinder": "Üben ihre zehn Zahlwörter dreimal mit Klatschen.\nEinigen sich, wer die Karte hält und wer anzählt.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Zehnerkarten"
+     }
+    ],
+    "kommentar": "Jede Gruppe wird für ein Stück der Reihe verantwortlich. Alle sprechen, niemand wartet.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Klatscht jede Zahl mit und spricht das Zehnerwort als Anfang laut."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zählt die Gruppe an und hilft, wenn jemand stockt."
+     }
+    ],
+    "auftrag": [
+     "6 Minuten",
+     "Übt euren Zehner im Takt.",
+     "In der Dreiergruppe",
+     "Zehnerkarte mit Streifen, Lehrkraft gibt den Takt",
+     "Fertig, wenn ihr dreimal ohne Stocken durchkommt.",
+     "Die Lehrkraft hört einmal zu.",
+     "Zählrap üben"
+    ]
+   },
+   {
+    "phase": "Reflexion: Unser Zählrap bis HUNDERT",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Präsentation",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     3,
+     4
+    ],
+    "lehrer": "Startet die Aufnahme. Alle sprechen 1 bis 19, dann Gruppe für Gruppe von 20 bis 99, zum Schluss alle „HUNDERT“.\nSpielt den Rap vor und fragt: „An welcher Stelle mussten wir gut aufpassen?“\nFragt: „Was kommt nach neunundsiebzig?“ Daumenprobe: „Ich kann nach der Neun weiterzählen.“",
+    "kinder": "Sprechen ihren Zehner und geben den Takt an die nächste Gruppe weiter.\nHören die Aufnahme und nennen die Übergänge.\nAntworten: „Achtzig.“ Zeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Aufnahmegerät oder Tablet mit Lautsprecher"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Zehnerkarten"
+     }
+    ],
+    "kommentar": "Das gemeinsame Ergebnis gibt dem Üben ein Ziel. Die Schlussfrage zeigt, ob der Wechsel auch ohne Rap gelingt."
+   }
+  ],
+  "material": "1 Klangholzpaar oder eine Trommel\n1 Aufnahmegerät oder Tablet mit Lautsprecher\nfreier Platz zum Aufstehen und Springen",
+  "vorher": [
+   {
+    "t": "Zehnerkarten und Fehlerrap drucken",
+    "tage": 1
+   },
+   {
+    "t": "Aufnahmegerät ausprobieren, Aufnahmen bleiben in der Klasse",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Zehnerkarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 420 200'%3E%3Cpath d='M23 10v180' stroke='black' stroke-width='22' stroke-dasharray='16 2'/%3E%3C/svg%3E",
+      "r": ""
+     },
+     {
+      "v": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 420 200'%3E%3Cpath d='M23 10v180M63 10v180' stroke='black' stroke-width='22' stroke-dasharray='16 2'/%3E%3C/svg%3E",
+      "r": ""
+     },
+     {
+      "v": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 420 200'%3E%3Cpath d='M23 10v180M63 10v180M103 10v180' stroke='black' stroke-width='22' stroke-dasharray='16 2'/%3E%3C/svg%3E",
+      "r": ""
+     },
+     {
+      "v": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 420 200'%3E%3Cpath d='M23 10v180M63 10v180M103 10v180M143 10v180' stroke='black' stroke-width='22' stroke-dasharray='16 2'/%3E%3C/svg%3E",
+      "r": ""
+     },
+     {
+      "v": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 420 200'%3E%3Cpath d='M23 10v180M63 10v180M103 10v180M143 10v180M183 10v180' stroke='black' stroke-width='22' stroke-dasharray='16 2'/%3E%3C/svg%3E",
+      "r": ""
+     },
+     {
+      "v": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 420 200'%3E%3Cpath d='M23 10v180M63 10v180M103 10v180M143 10v180M183 10v180M233 10v180' stroke='black' stroke-width='22' stroke-dasharray='16 2'/%3E%3C/svg%3E",
+      "r": ""
+     },
+     {
+      "v": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 420 200'%3E%3Cpath d='M23 10v180M63 10v180M103 10v180M143 10v180M183 10v180M233 10v180M273 10v180' stroke='black' stroke-width='22' stroke-dasharray='16 2'/%3E%3C/svg%3E",
+      "r": ""
+     },
+     {
+      "v": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 420 200'%3E%3Cpath d='M23 10v180M63 10v180M103 10v180M143 10v180M183 10v180M233 10v180M273 10v180M313 10v180' stroke='black' stroke-width='22' stroke-dasharray='16 2'/%3E%3C/svg%3E",
+      "r": ""
+     },
+     {
+      "v": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 420 200'%3E%3Cpath d='M23 10v180M63 10v180M103 10v180M143 10v180M183 10v180M233 10v180M273 10v180M313 10v180M353 10v180' stroke='black' stroke-width='22' stroke-dasharray='16 2'/%3E%3C/svg%3E",
+      "r": ""
+     },
+     {
+      "v": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 420 200'%3E%3Cpath d='M23 10v180M63 10v180M103 10v180M143 10v180M183 10v180M233 10v180M273 10v180M313 10v180M353 10v180M393 10v180' stroke='black' stroke-width='22' stroke-dasharray='16 2'/%3E%3C/svg%3E",
+      "r": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Fehlerrap",
+    "art": "text",
+    "text": "Zeile 1 (Fehler): sechsunddreißig, siebenunddreißig, achtunddreißig, neununddreißig, dreißig\nRichtig: vierzig\n\nZeile 2 (richtig): siebenundvierzig, achtundvierzig, neunundvierzig, fünfzig\n\nZeile 3 (Fehler): siebenundfünfzig, achtundfünfzig, neunundfünfzig, fünfzig\nRichtig: sechzig\n\nZeile 4 (Fehler): achtundsechzig, neunundsechzig, sechzig\nRichtig: siebzig\n\nZeile 5 (Fehler): achtundachtzig, neunundachtzig, hundert\nRichtig: neunzig"
+   }
+  ],
+  "sachanalyse": "Die Zahlwortreihe\n– Zum Zählen gehört, die Zahlwortreihe zu beherrschen, auch vorwärts und rückwärts von beliebigen Zahlen aus [[pkazlh 1]]\n– Am Anfang steht das rhythmische Zählen mit seinem wiederkehrenden, rituellen Klang [[gallin12 10–11]]\n– Die Zahlen bilden eine Reihe, für die Ordnung der Zahlen ist das sichere Aufsagen zentral [[pkarsv 18]]\nDeutsche Zahlwörter\n– Bei den meisten zweistelligen Zahlen hört man zuerst den Einer, dann den Zehner [[padbenz21 82]]\n– Dreißig und siebzig weichen vom Muster ab, sie heißen nicht dreizig oder siebenzig [[pkarsv 32]]\n– Die unregelmäßigen Wörter werden ausdrücklich angesprochen [[pkabk 9]]\nZiele\n– Kinder sollen die Zahlen von 1 bis 100 in der richtigen Reihenfolge benennen können [[pkaw100zv]]\n– Vorwärts und rückwärts zählen setzt voraus, die Abfolge und den Aufbau mit Zehnern zu kennen [[pka100s pka100s:1]]",
+  "lernvoraussetzungen": "Die Kinder zählen sicher bis 20 und sprechen in der Gruppe im Takt mit. Manche zählen schon weiter.",
+  "lv": {
+   "vw": [
+    {
+     "t": "die Zahlwortreihe bis 20 aufsagen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "in der Gruppe im Takt sprechen",
+     "kb": "methode",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "warten, bis die eigene Stelle kommt",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Nach neunundzwanzig heißt es zwanzigzehn."
+    },
+    {
+     "t": "Nach neununddreißig beginnt man wieder bei dreißig."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Feste Aufgabe mit Zehnerwort und Klatschen für unsichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Einsteigen und Rückwärtszählen für sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Zehnerwörter deutlich vorsprechen, andere Sprachen dürfen genannt werden",
+     "art": "sprache"
+    },
+    {
+     "t": "Platz zum Springen schaffen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "notizen": "Didaktischer Schwerpunkt\n– Eins bis Neun kehren in jedem Zehner wieder. Nach der Neun kommt ein neues Zehnerwort.\n– Es geht nur um das Sprechen und Hören. Ziffern, Bündeln und Stellenwerte kommen heute nicht vor.\nZu den Streifenkarten\n– Die Streifen sind nur ein Platzhalter für „mehr“. Wer nach Kästchen fragt, darf sie zählen.\nTakt\n– Langsam beginnen. Lange Wörter wie siebenundsiebzig brauchen einen ganzen Schlag.\nDifferenzierung\n– Basis: Zehnerwort rufen und klatschen. Erweitert: an beliebiger Stelle einsteigen, rückwärts, anzählen.\n– Alle sprechen den ganzen Rap mit.\nSicherheit\n– Vor dem Springen Stühle wegschieben, auf Abstand achten.\nAufnahme\n– Nur Stimmen, keine Namen, nach dem Anhören in der Klasse löschen.\nWenn die Zeit knapp wird\n– Ohne Aufnahme nur die Zehnerwechsel als Staffel sprechen.",
+  "ziele": [
+   "Der Schüler kann im Sprechgesang in der richtigen Reihenfolge die Zahlwörter bis 100 mitsprechen.",
+   "Der Schüler kann nach einer Zahl mit neun sicher das nächste Zehnerwort nennen.",
+   "Der Schüler kann in der Dreiergruppe im gemeinsamen Takt die Zahlwörter des eigenen Zehners vortragen.",
+   "Der Schüler kann beim Fehlerrap aufmerksam einen falschen Zehnerwechsel berichtigen."
+  ]
+ },
+ "blaetter": []
+}

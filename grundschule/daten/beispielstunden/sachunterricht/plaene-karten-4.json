@@ -1,0 +1,669 @@
+{
+ "thema": "sachunterricht/plaene-karten",
+ "titel": "Grün ist kein Wald! Wir schneiden einen Berg in Farbschichten",
+ "kurz": "Die Kinder formen einen Berg, zerschneiden ihn in Höhenschichten, färben daraus eine Karte und prüfen damit, was Grün in Thüringen bedeutet.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Aufbau und Nutzen der physischen Karte verstehen und ihre Höhenfarben richtig lesen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-17",
+    "t": "Aufbau und Nutzen verschiedener (digitaler und analoger) Karten verstehen und vergleichen"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, was die Farben auf einer Karte wirklich bedeuten.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am eigenen Modellberg",
+     "mass": "sorgfältig",
+     "inhalt": "eine Höhenfarbenkarte aus vier Schichten",
+     "op": "herstellen"
+    },
+    "th": [
+     "methode",
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit der Vorlage aus drei Ringen und der Legende",
+     "erw": "mit allen vier Schichten und einer selbst geschriebenen Legende"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an der Farbkarte einer anderen Gruppe",
+     "mass": "mit einem Grund",
+     "inhalt": "steile und flache Seiten",
+     "op": "bestimmen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf hoch und tief",
+     "erw": "mit der Erklärung über die Breite der Farbstreifen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an der Karte von Thüringen",
+     "mass": "richtig",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum die Farben die Höhe und nicht den Bewuchs zeigen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satz „Grün heißt hier tief“",
+     "erw": "mit einem weiteren Beispiel für eine Farbe, die nichts über den Bewuchs sagt"
+    },
+    "quelle": {
+     "id": "th26-s-17",
+     "t": "Aufbau und Nutzen verschiedener (digitaler und analoger) Karten verstehen und vergleichen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in der Gruppe",
+     "mass": "rücksichtsvoll und zuverlässig",
+     "inhalt": "eine eigene Aufgabe beim Schneiden und Umfahren",
+     "op": "ausführen"
+    },
+    "th": [
+     "selbst",
+     "sozial"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "beim Halten eines Turms und beim Umfahren der untersten Schicht",
+     "erw": "beim Führen des Fadens und beim Ausrichten der Schichten an den Lochpunkten"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Wo ist hier Wald?",
+    "min": 10,
+    "soz": [
+     "kl",
+     "ea"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Stummer Impuls",
+     "Brainstorming"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Zeigt die physische Karte von Thüringen ohne Worte.\nFragt: „Wo ist hier Wald? Zeigt mit dem Finger in die Luft.“\nLässt jedes Kind seine Vermutung allein in Aufgabe 1 aufschreiben: „Was bedeutet Grün?“\nSammelt Vermutungen und hält eine Strichliste an der Tafel. Löst nicht auf: „Wir bauen uns eine solche Karte selbst.“",
+    "kinder": "Betrachten die Karte.\nZeigen oft auf die grünen Flächen.\nSchreiben ihre Vermutung auf.\nSagen: „Grün ist Wiese“, „Grün ist Wald“, „Vielleicht etwas anderes“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "physische Wandkarte oder projizierte Karte von Thüringen"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Die falsche Lesart wird offen geäußert und aufgeschrieben. Nur so merken die Kinder später, dass sich ihre Idee geändert hat."
+   },
+   {
+    "phase": "Wir formen einen Berg",
+    "min": 14,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Bildet 6 Gruppen zu viert, teilt Salzteig auf Pappe aus und verteilt die Rollenkarten.\nSagt: „Formt einen Berg, etwa 8 Zentimeter hoch, mit einer steilen und einer flachen Seite. Oben eine flache Kuppe.“\nZeigt, wie man das Lineal senkrecht daneben hält.\nLässt zwei Spieße senkrecht durch die Kuppe bis auf die Pappe stechen, etwa 2 Zentimeter auseinander, und wieder herausziehen.",
+    "kinder": "Kneten den Berg, messen die Höhe und bessern nach.\nMachen eine Seite steil und eine flach.\nStechen die zwei Löcher und ziehen die Spieße wieder heraus.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "6 Portionen Salzteig oder Knete, Pappen, Lineale, 12 Schaschlikspieße"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Rollenkarten"
+     }
+    ],
+    "kommentar": "Die Löcher sind der Trick: An ihnen lassen sich die Schichten später genau übereinander ausrichten.",
+    "auftrag": [
+     "14 Minuten",
+     "Formt einen Berg, 8 Zentimeter hoch, eine Seite steil, eine flach.",
+     "In der Gruppe zu viert",
+     "Lineal und Rollenkarten",
+     "Der Berg ist hoch genug und hat zwei Löcher.",
+     "Ihr messt die Höhe nach.",
+     "Der Modellberg"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Misst mit dem Lineal und glättet die flache Seite."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Achtet auf den Unterschied der Seiten und sticht die Spieße senkrecht ein."
+     }
+    ]
+   },
+   {
+    "phase": "Schneiden und umfahren",
+    "min": 16,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Vormachen",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Macht vor: Zwei Kinder stellen links und rechts je einen Turm aus 3 Steckwürfeln auf. Der Faden liegt straff auf beiden Türmen und wird waagerecht durch den Berg gezogen. Dann mit 2 und mit 1 Würfel.\nZeigt: Die unterste Schicht auf Papier legen, umfahren, die zwei Lochpunkte durch die Löcher markieren. Jede nächste Schicht mit ihren Löchern auf die Punkte legen und umfahren.\nGeht herum und fragt: „Wo liegen die Linien eng, wo weit?“",
+    "kinder": "Schneiden drei Mal mit Faden und Türmen.\nUmfahren abwechselnd: Jedes Kind eine Schicht.\nPrüfen, ob die Lochpunkte unter den Löchern liegen.\nBemerken: „Auf der steilen Seite sind die Linien ganz nah.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe: Faden oder Zahnseide, 6 Steckwürfel mit etwa 2 cm Kante, 1 Blatt A3, Bleistift"
+     }
+    ],
+    "kommentar": "Aus dem Körper wird Schritt für Schritt eine Fläche. Jede Linie verbindet Stellen, die gleich hoch sind.",
+    "auftrag": [
+     "16 Minuten",
+     "Schneidet den Berg in vier Schichten und umfahrt jede.",
+     "In der Gruppe zu viert",
+     "Würfeltürme und Lochpunkte",
+     "Auf dem Papier liegen vier Ringe ineinander.",
+     "Ihr legt die Schichten wieder aufeinander.",
+     "Vier Ringe auf A3"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Hält einen Turm und umfährt die unterste, größte Schicht."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Führt den Faden und richtet die oberen Schichten an den Lochpunkten aus."
+     }
+    ]
+   },
+   {
+    "phase": "Hände waschen und strecken",
+    "min": 4,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Schickt je zwei Gruppen zum Waschen, die anderen machen „Berg und Tal“: bei „Gipfel“ auf die Zehenspitzen, bei „Tal“ in die Hocke, bei „Hang“ schräg stellen.",
+    "kinder": "Waschen die Hände.\nBewegen sich zu den Ansagen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Waschbecken"
+     }
+    ],
+    "kommentar": "Die Pause trennt das Kneten vom sauberen Zeichnen und lockert."
+   },
+   {
+    "phase": "Aus Ringen wird eine Farbkarte",
+    "min": 14,
+    "soz": [
+     "ga",
+     "ea"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Schreibt die Legende an: 0 bis 2 cm grün, 2 bis 4 cm gelb, 4 bis 6 cm hellbraun, 6 bis 8 cm dunkelbraun.\nSagt: „Auf dem A3-Blatt malt jedes Kind eine Schicht, von unten nach oben. Danach zeichnet jedes Kind die Karte klein auf sein Blatt.“\nGibt Kindern, die beim Abzeichnen hängen, das Blatt „Berg in drei Farben“.",
+    "kinder": "Färben die Flächen zwischen den Linien.\nÜbertragen die Ringe auf ihr Blatt, malen aus und markieren H und T.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "grüne, gelbe, hellbraune, dunkelbraune Stifte"
+     }
+    ],
+    "kommentar": "Die Farbregel wird selbst angewendet. Damit ist klar, dass die Farbe aus der Höhe kommt: Am Modell wächst nichts.",
+    "auftrag": [
+     "14 Minuten",
+     "Malt die Gruppenkarte aus, zeichne dann deine eigene.",
+     "Erst zusammen, dann allein",
+     "Die Legende an der Tafel",
+     "Deine Karte ist bunt und hat H und T.",
+     "Vergleich mit der Gruppenkarte",
+     "Aufgabe 2 auf dem Blatt"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Färbt auf dem Blatt „Berg in drei Farben“ die drei Ringe grün, gelb und braun nach der Legende und zeigt hoch und tief."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zeichnet alle vier Ringe selbst ab und schreibt die Höhen an die Legende."
+     }
+    ]
+   },
+   {
+    "phase": "Berge lesen",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Gruppentausch",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Lässt die A3-Karten an die Partnergruppe geben, die Berge bleiben stehen.\nSagt: „Sagt nur aus der Karte: Wo ist der Berg steil, wo flach? Legt einen Würfel auf die steile Seite.“\nLässt danach an den Tisch mit dem Modell gehen und prüfen.\nFragt: „Woran habt ihr es gesehen?“ und hält an der Tafel fest: Schmale Farbstreifen, dicht beieinander: steil.",
+    "kinder": "Lesen die fremde Karte und legen den Würfel.\nPrüfen am wieder zusammengesetzten Modell.\nBegründen: „Hier sind die Streifen schmal.“\nSchreiben Aufgabe 3.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "A3-Karten, Modellberge, 6 Würfel"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Die Karte muss ohne Modell verstanden werden. Die Prüfung am Berg gibt sofort eine Rückmeldung.",
+    "auftrag": [
+     "12 Minuten",
+     "Lest aus der Karte, wo es steil und flach ist, und prüft am Modell.",
+     "Gruppe mit Partnergruppe",
+     "Die Legende",
+     "Euer Würfel liegt richtig und ihr kennt den Grund.",
+     "Ihr prüft am Berg.",
+     "Aufgabe 3"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zeigt auf der Karte die höchste und die tiefste Stelle."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Erklärt mit den Streifen, warum die Seite steil ist."
+     }
+    ]
+   },
+   {
+    "phase": "Zurück nach Thüringen",
+    "min": 12,
+    "soz": [
+     "kl",
+     "ea"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Recherche"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Zeigt wieder die Karte und liest mit den Kindern die Legende in Metern.\nLässt das Thüringer Becken und den Thüringer Wald suchen: „Welches liegt höher?“\nBlendet daneben ein Satellitenbild ein: „Was wächst dort wirklich?“\nFragt: „Warum ist der Thüringer Wald auf der Karte braun?“\nGibt Zeit für Aufgabe 4 und 5.",
+    "kinder": "Finden: Das Becken ist grün oder gelb, der Thüringer Wald braun.\nSehen auf dem Bild Felder und Orte im Becken, dunklen Wald auf dem Gebirge.\nStaunen: „Der Wald ist braun!“\nPrüfen ihre Vermutung und suchen ein weiteres Beispiel auf der Karte.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "physische Karte, Satellitenbild (vorher geöffnet), Atlanten"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Lösungen und Hinweise"
+     }
+    ],
+    "kommentar": "Der braune Wald ist der stärkste Gegenbeweis zur ersten Vermutung. Die Regel aus dem Modell erklärt die echte Karte.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zeigt auf der Karte ein tiefes und ein hohes Gebiet und sagt die Farbe."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Sucht im Atlas eine grüne Fläche mit einer großen Stadt und erklärt sie."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Was sagt die Farbe?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Zeigt die Strichliste vom Anfang: „Was würdet ihr jetzt sagen?“\nFragt: „Was zeigt unsere Karte nicht?“\nDaumenprobe: „Ich kann erklären, was Grün auf dieser Karte bedeutet.“",
+    "kinder": "Vergleichen mit der ersten Vermutung.\nNennen: „Bäume, Häuser, Straßen sieht man an der Farbe nicht.“\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel"
+     }
+    ],
+    "kommentar": "Die Grenze der Farbe wird ausgesprochen: Für Wald, Häuser und Wege braucht es andere Zeichen."
+   }
+  ],
+  "material": "6 Portionen Salzteig (je 300 g Mehl, 150 g Salz, etwa 150 ml Wasser) oder je 600 g Knete\nJe Gruppe: Pappe, Lineal, 2 Schaschlikspieße, Faden oder Zahnseide, 6 Steckwürfel (Kante etwa 2 cm), 1 Blatt A3\nStifte in Grün, Gelb, Hellbraun, Dunkelbraun\nPhysische Karte von Thüringen, Satellitenbild, Atlanten",
+  "notizen": "Didaktischer Schwerpunkt\n– Kern: Auf der physischen Karte zeigen die Farben die Höhe, nicht den Bewuchs.\n– Die Kinder leiten die Farbregel am eigenen Modell her und prüfen damit die echte Karte.\nModell und Wirklichkeit\n– Am Berg zählt die Höhe in Zentimetern, auf der Karte die Höhe über dem Meer in Metern.\n– Farbstufen heißen auf jedem Atlas etwas anders. Die Legende des eigenen Atlas vorlesen.\nDifferenzierung\n– Basis: Blatt „Berg in drei Farben“, hoch und tief zeigen.\n– Erweitert: vier Ringe, Höhen beschriften, Aufgabe 5 mit drei Sternen.\nSicherheit\n– Salzteig nicht essen. Spieße nur zum Stechen, danach gleich in die Schale. Bei Mehlstauballergie Knete nehmen.\nWenn es nicht klappt\n– Verrutscht eine Schicht, an den Lochpunkten neu ausrichten. Bleibt die Zeit knapp, nur zwei Schnitte.\nFrühe Kinder\n– Auf der Karte weitere braune Gebiete suchen.",
+  "sachanalyse": "Höhenfarben\n– Farben auf physischen Karten zeigen die Höhe [[spphy]]\n– Grün steht für Tiefland, Gelb und Braun für Hügelland und Gebirge, Blau für Meeresflächen [[spekthoehe]]\n– Selbst tief gelegene Wüsten sind auf solchen Karten grün [[adaraum18 205]]\nKarte als Modell\n– Eine Karte zeigt einen Teil der Erde verkleinert, vereinfacht und mit Zeichen [[spkar]]\n– Neben dem Kartenbild sind Titel, Legende und Maßstab am wichtigsten [[spleg]]\n– Zu den Karten, die Kinder kennenlernen, gehören Reliefmodell und physische Karte [[lpslsa26 24]]\nWas Kindern schwerfällt\n– Höhenlinien, Maßstab und Entfernungen sind auch am Ende der Klasse 6 für viele noch schwierig [[adaraum18 204]]\n– Auf dem Luftbild erkennt man Gebäude besser, auf der Karte Straßen, Bahnlinien und Gewässer [[adaraum18 205]]",
+  "lernvoraussetzungen": "Die Kinder kennen Pläne und eine Legende, messen mit dem Lineal in Zentimetern und haben Atlas oder Wandkarte schon gesehen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "mit dem Lineal in Zentimetern messen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "in einer Legende nachschlagen",
+     "kb": "methode",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "Aufgaben in der Gruppe aufteilen",
+     "kb": "selbst",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Grün auf der Karte bedeutet Wiese oder Wald."
+    },
+    {
+     "t": "Eine Karte zeigt alles so, wie es aussieht."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Zweites Blatt mit drei vorgezeichneten Ringen und Legende",
+     "art": "diff"
+    },
+    {
+     "t": "Vier Ringe, Höhenangaben und Atlasaufgabe",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter Schicht, Höhe, Tiefland, Gebirge",
+     "art": "sprache"
+    },
+    {
+     "t": "Salzteig und Würfel vorher ausprobieren",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann am eigenen Modellberg sorgfältig eine Höhenfarbenkarte aus vier Schichten herstellen.",
+   "Der Schüler kann an der Farbkarte einer anderen Gruppe mit einem Grund steile und flache Seiten bestimmen.",
+   "Der Schüler kann an der Karte von Thüringen richtig begründen, warum die Farben die Höhe und nicht den Bewuchs zeigen.",
+   "Der Schüler kann in der Gruppe rücksichtsvoll und zuverlässig eine eigene Aufgabe beim Schneiden und Umfahren ausführen."
+  ],
+  "vorher": [
+   {
+    "t": "Einen Probeberg bauen und zerschneiden: Der Faden muss sauber durch den Teig gehen, die Schichten dürfen sich nicht verformen",
+    "tage": 4
+   },
+   {
+    "t": "Salzteig für 6 Gruppen kneten und luftdicht verpackt kühl stellen",
+    "tage": 1
+   },
+   {
+    "t": "Satellitenbild von Thüringen öffnen oder ausdrucken und Karte bereitlegen",
+    "tage": 1
+   },
+   {
+    "t": "Rollenkarten und beide Blätter drucken",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k2",
+    "name": "Rollenkarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "messen",
+      "r": "",
+      "bild": "zeichen:messen"
+     },
+     {
+      "v": "formen",
+      "r": "",
+      "bild": "zeichen:bauen"
+     },
+     {
+      "v": "Faden führen",
+      "r": "",
+      "bild": "zeichen:schneiden"
+     },
+     {
+      "v": "Schichten ausrichten",
+      "r": "",
+      "bild": "zeichen:schauen"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Lösungen und Hinweise",
+    "art": "text",
+    "text": "Aufgabe 1: Vermutungen offen lassen.\nAufgabe 3: Die Streifen sind dort schmal und liegen dicht zusammen.\nAufgabe 4: Grün zeigt nur, dass das Land tief liegt. Was dort wächst oder steht, zeigt die Farbe nicht.\nThüringen: Das Thüringer Becken liegt viel tiefer als der Thüringer Wald, je nach Atlas ist es grün oder gelb. Dort gibt es viele Felder und Orte. Der Thüringer Wald ist ein bewaldetes Gebirge und trotzdem braun.\nWeiteres Beispiel: Auch Wüsten im Tiefland sind auf solchen Karten grün."
+   }
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Berg und Farbkarte",
+   "s": {
+    "titel": "Mein Berg in Farbschichten",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "typ": "aufgabe",
+     "anw": "Meine Vermutung: Was bedeutet Grün auf der Karte von Thüringen?",
+     "loesung": "Offen, zum Beispiel: Grün ist Wald.",
+     "niveau": 0,
+     "z": 1,
+     "lin": "4"
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Höhe am Modell",
+       "0 bis 2 cm",
+       "2 bis 4 cm",
+       "4 bis 6 cm",
+       "6 bis 8 cm"
+      ],
+      [
+       "Farbe",
+       "grün",
+       "gelb",
+       "hellbraun",
+       "dunkelbraun"
+      ]
+     ],
+     "zl": 2,
+     "sp": 5,
+     "kopf": true,
+     "zh": 8,
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "kopfSp": true
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Zeichne deine Berg-Karte von oben in das Feld. Male sie aus. Schreibe H an die höchste und T an eine tiefe Stelle.",
+     "loesung": "Ringe ineinander, außen grün, innen dunkelbraun.",
+     "niveau": 1,
+     "z": 0,
+     "lin": ""
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       ""
+      ]
+     ],
+     "zl": 1,
+     "sp": 1,
+     "kopf": false,
+     "zh": 40,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Woran siehst du auf einer Farbkarte, wo der Berg steil ist?",
+     "loesung": "Die Farbstreifen sind dort schmal und liegen dicht zusammen.",
+     "niveau": 2,
+     "z": 2,
+     "lin": "4"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Warum kann eine grüne Fläche auf der Karte ein Acker oder eine Stadt sein?",
+     "loesung": "Grün zeigt nur, dass das Land tief liegt, nicht, was dort wächst oder steht.",
+     "niveau": 2,
+     "z": 2,
+     "lin": "4"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Suche im Atlas ein grünes Gebiet, in dem eine große Stadt liegt. Schreibe die Stadt auf und erkläre.",
+     "loesung": "Zum Beispiel Leipzig oder Berlin: Die Stadt liegt im Tiefland. Grün zeigt nur die Höhe, nicht die Häuser.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "4"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Berg in drei Farben",
+   "s": {
+    "titel": "Berg in drei Farben",
+    "groesse": 14,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "typ": "aufgabe",
+     "anw": "Male den Berg an: außen grün (tief), in der Mitte gelb, innen braun (hoch).",
+     "loesung": "Außen grün, Mitte gelb, innen braun.",
+     "niveau": 1,
+     "z": 0,
+     "lin": ""
+    },
+    {
+     "typ": "bild",
+     "src": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20100%20100%27%20fill%3D%27none%27%20stroke%3D%27%231f2533%27%20stroke-width%3D%271.6%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Cpath%20d%3D%27M8%2052C6%2025%2028%208%2052%2012C74%2015%2094%2030%2092%2052C92%2078%2066%2094%2042%2090C20%2086%2010%2074%208%2052Z%27%2F%3E%3Cpath%20d%3D%27M22%2052C22%2034%2036%2024%2052%2026C68%2027%2080%2036%2084%2048C84%2062%2066%2074%2046%2072C30%2070%2022%2064%2022%2052Z%27%2F%3E%3Cpath%20d%3D%27M52%2046C55%2038%2068%2036%2076%2042C80%2048%2076%2056%2066%2058C57%2059%2050%2054%2052%2046Z%27%2F%3E%3C%2Fsvg%3E",
+     "ratio": 1,
+     "breite": 95,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": ""
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Schreibe H an die höchste Stelle und T an eine tiefe Stelle. Kreise die steile Seite ein.",
+     "loesung": "H innen, T außen. Steil ist die rechte Seite, dort liegen die Linien dicht zusammen.",
+     "niveau": 1,
+     "z": 0,
+     "lin": ""
+    }
+   ]
+  }
+ ]
+}

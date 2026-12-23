@@ -1,0 +1,656 @@
+{
+ "thema": "deutsch/s-laute",
+ "titel": "Die ß-Straße: ein Buchstabe, mit dem kein Wort anfängt",
+ "kurz": "Die Kinder suchen das ß, bauen zwölf Worthäuser zu einer Straße und tragen die Wörter im Kopf an ihren Platz.",
+ "klasse": "2",
+ "dauer": 90,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Häufige Wörter mit ß als Merkwörter richtig abschreiben und schreiben",
+  "grobMeta": {
+   "kb": "Schreiben",
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-d-11",
+    "t": "Wörter, Wortgruppen, Sätze und Texte richtig abschreiben"
+   }
+  },
+  "grobziel2": "Buchstaben genau ansehen und ihre Stelle im Wort untersuchen",
+  "grobMeta2": {
+   "kb": "Sprache und Sprachgebrauch untersuchen",
+   "th": [
+    "sach"
+   ],
+   "quelle": {
+    "id": "th26-d-betrachten",
+    "t": "Buchstaben visuell analysieren"
+   }
+  },
+  "kinderziel": "Heute lerne ich Wörter mit ß und merke sie mir.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in Schildern, Prospekten und auf den Häusern",
+     "mass": "aufmerksam",
+     "inhalt": "das ß",
+     "op": "finden"
+    },
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "kreist das ß ein und zählt die Funde",
+     "erw": "prüft, ob es irgendwo am Wortanfang steht, und berichtet"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Bauen des Worthauses zu zweit",
+     "mass": "sorgfältig",
+     "inhalt": "ein ß-Wort",
+     "op": "abschreiben"
+    },
+    "kb": "Schreiben",
+    "th": [
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "schreibt das Wort von der Wortkarte und legt es mit Knete",
+     "erw": "schreibt das Wort und klebt Anbauten mit verwandten Wörtern dazu"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Straßenlauf",
+     "mass": "fehlerfrei",
+     "inhalt": "mehrere Wörter mit ß aus dem Gedächtnis",
+     "op": "aufschreiben"
+    },
+    "kb": "Schreiben",
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "schreibt vier Wörter, das Blatt darf zum Haus mitgehen",
+     "erw": "schreibt mindestens acht Wörter ohne Vorlage"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Beispiel eigener Wörter",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "dass das ß nie am Wortanfang steht und häufige ß-Wörter Merkwörter sind"
+    },
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "sagt „Das ß steht nie am Anfang“ und zeigt es an einem Haus",
+     "erw": "nennt auch ein Merkverfahren und sagt, warum es hilft"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Wo wohnt das ß?",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Brainstorming",
+     "Erkunden"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Zeigt ein ß groß an der Tafel: „Kennt ihr diesen Buchstaben?“\nGibt je Gruppe alte Prospekte und Zeitungen: „Kreist jedes ß ein.“\nFragt nach 6 Minuten: „Steht irgendwo eines ganz vorn?“\nHält fest: „Vorn steht nie ein ß.“\nSagt: „Heute bauen wir eine Straße, in der die ß-Wörter wohnen.“",
+    "kinder": "Suchen und kreisen das ß ein.\nVergleichen ihre Funde: „Straße, Fuß, weiß.“\nStellen fest: „Keines vorn.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "alte Prospekte und Zeitungen"
+     },
+     {
+      "typ": "frei",
+      "name": "rote Stifte"
+     }
+    ],
+    "kommentar": "Die Kinder sehen selbst, dass das ß nur innen oder am Ende steht. Die Regel wird aus Funden gewonnen.",
+    "kommentarAp": "Jedes Kind findet schnell etwas. Das macht sicher."
+   },
+   {
+    "phase": "Das ß mit Hand und Körper",
+    "min": 12,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Vormachen",
+     "Lerntempoduett"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Schreibt ein großes ß an die Tafel und spricht den Weg mit.\nLässt alle es groß in die Luft schreiben, dann auf den Rücken des Partners.\nStellt ß und B nebeneinander: „Was ist anders?“\nVerteilt Knete und lässt ein ß formen.",
+    "kinder": "Schreiben in die Luft und auf den Rücken, der Partner rät.\nBeschreiben: „Das B steht gerade, beim ß ist unten etwas offen.“\nFormen ein ß aus Knete.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Knete je Paar"
+     }
+    ],
+    "kommentar": "Sehen, Spüren und Formen sichern die Gestalt und halten das ß vom B fern.",
+    "kommentarAp": "Zu zweit berührt man sich nur am Rücken, wenn beide es möchten."
+   },
+   {
+    "phase": "Jedes Wort bekommt ein Haus",
+    "min": 22,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Lernwerkstatt",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Gibt jedem Paar eine Wortkarte und ein A4-Blatt.\nZeigt das Muster: Ecken oben schräg wegschneiden, Wort dick aufs Dach, Bild ins Fenster.\nKontrolliert jedes Wort, bevor mit Filzstift geschrieben wird.\nNummeriert die fertigen Häuser 1 bis 12 und hängt sie an die Wände.",
+    "kinder": "Schneiden das Dach.\nEin Kind schreibt mit Bleistift vor, das andere vergleicht mit der Karte.\nZiehen das Wort mit Filzstift nach und malen ein Fensterbild.\nKleben Anbauten an.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Wortkarten für die Häuser"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "So bauen wir das Haus"
+     },
+     {
+      "typ": "frei",
+      "name": "12 Blätter A4 in Farbe, Scheren, Kleber, Filzstifte"
+     },
+     {
+      "typ": "frei",
+      "name": "Knete"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Das Wort steht groß an einem festen Ort und bekommt ein Bild. So wird aus dem Merkwort etwas, das man wiederfinden kann.",
+    "kommentarAp": "Beide Kinder haben Handlungen: schreiben, prüfen, schneiden, malen.",
+    "auftrag": [
+     "22 Minuten",
+     "Baut ein Haus für euer Wort.",
+     "Zu zweit",
+     "Musterhaus, Wortkarte",
+     "Fertig, wenn das Wort richtig auf dem Dach steht und das Fenster ein Bild hat.",
+     "Die Lehrkraft schaut vor dem Filzstift.",
+     "Worthaus"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Schreibt das Wort von der Karte ab und legt es zusätzlich mit Knete."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibt verwandte Wörter auf kleine Zettel und klebt sie als Anbauten ans Haus, zum Beispiel Füße und Fußball. Die Wörter prüft die Lehrkraft."
+     }
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Straße laufen",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [],
+    "lehrer": "Ruft ein ß-Wort: „Bei ‚Fuß‘ hüpft ihr, bei ‚groß‘ streckt ihr euch, bei ‚draußen‘ zeigt ihr zum Fenster, bei ‚Spaß‘ lacht ihr lautlos.“",
+    "kinder": "Führen die Bewegungen aus.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "ohne Material"
+     }
+    ],
+    "kommentar": "Eine Pause vor dem Gedächtnislauf, die die Wörter noch einmal hörbar macht.",
+    "kommentarAp": "Lautlos lachen hält den Raum ruhig."
+   },
+   {
+    "phase": "Straßenlauf: Wörter im Kopf tragen",
+    "min": 22,
+    "soz": [
+     "ea"
+    ],
+    "ort": "im Schulhaus",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Selbstkontrolle"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Verteilt den Straßenbogen und zeigt den Weg: hingehen, ansehen, merken, abdecken im Kopf, am Platz schreiben, zurück, vergleichen.\nSagt: „Langsam gehen. An jedem Haus höchstens vier Kinder.“\nHilft bei Fehlern: „Schau noch einmal. Welcher Buchstabe ist anders?“",
+    "kinder": "Gehen zu Häusern, merken sich das Wort, schreiben am Platz zur Nummer.\nGehen zurück, vergleichen und haken ab.\nWer viele hat, schreibt den Unsinnsatz.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "12 Worthäuser an den Wänden"
+     },
+     {
+      "typ": "frei",
+      "name": "Bleistifte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Lösung Anbauten und Unsinnsätze"
+     }
+    ],
+    "kommentar": "Der Weg zwischen Ansehen und Schreiben erzwingt, das ganze Wort zu behalten, statt Buchstabe für Buchstabe abzumalen.",
+    "kommentarAp": "Jedes Kind wählt Tempo und Reihenfolge selbst.",
+    "auftrag": [
+     "22 Minuten",
+     "Trage die Wörter aus den Häusern in deinem Kopf an den Platz und schreibe sie.",
+     "Allein",
+     "Häuser stehen bereit, Bewegung erlaubt",
+     "Fertig, wenn alle Häuser abgehakt sind oder die Zeit um ist.",
+     "Selbst am Haus vergleichen",
+     "Straßenbogen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Sucht sich vier Häuser aus, nimmt den Bogen mit und schreibt direkt ab. Dann legt es eines mit Knete."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibt aus dem Kopf, mindestens acht Wörter, dazu die Unsinnsätze."
+     }
+    ]
+   },
+   {
+    "phase": "Unsinnsätze vorlesen",
+    "min": 9,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Lerntempoduett",
+     "Vorlesen"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Setzt Paare, die fertig sind, zusammen: „Lest euch eure Unsinnsätze vor. Diktiert dem anderen ein Wort.“\nLässt drei Sätze vorlesen.\nSchreibt einen davon an die Tafel und lässt die ß-Wörter einkreisen.",
+    "kinder": "Lesen Sätze vor, diktieren und prüfen.\nKreisen an der Tafel die ß-Wörter ein.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die Wörter kehren in Sätzen und im Partnerdiktat wieder. Wiederholen festigt Merkwörter.",
+    "kommentarAp": "Lachen über Unsinn ist erlaubt."
+   },
+   {
+    "phase": "Reflexion: Wie merke ich es mir?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Zielscheibe"
+    ],
+    "tz": [
+     4,
+     1
+    ],
+    "lehrer": "Fragt: „Welches Wort kannst du jetzt schon? Wie hast du es dir gemerkt?“\nFragt: „Wo steht das ß nie?“\nZeigt eine Zielscheibe: „Klebe deinen Punkt: Wie sicher bist du?“\nSagt: „Die Straße bleibt hängen. Morgen besuchen wir sie wieder.“",
+    "kinder": "Nennen ein Wort und ihren Weg: „Ich habe es in die Luft geschrieben.“\nAntworten: „Nie am Anfang.“\nKleben den Punkt.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Zielscheibe an der Tafel, Klebepunkte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Das Sprechen über den eigenen Merkweg macht Strategien für andere nutzbar.",
+    "kommentarAp": "Jeder Punkt zählt, auch wenn er außen klebt."
+   }
+  ],
+  "material": "Je Paar: 1 Blatt A4 in Farbe, Schere, Kleber, Filzstift, Knete, kleine Zettel\nJe Gruppe: alte Prospekte und Zeitungen, rote Stifte\nKlebeband, Klebepunkte, Zielscheibe an der Tafel\nJe Kind: Straßenbogen, Bleistift",
+  "notizen": "Didaktischer Schwerpunkt\n– Kern: Das ß steht nie am Wortanfang. Häufige ß-Wörter lerne ich als Merkwörter.\n– Die Regel zum langen Selbstlaut und das Verlängern werden heute nicht erarbeitet.\nGroßschreibung\n– Auf Schildern in Großbuchstaben steht oft SS (STRASSE) oder das große ẞ. Wenn Kinder das finden, benenne es kurz.\nDifferenzierung\n– Basis: abschreiben, Knete, vier Wörter.\n– Erweitert: Anbauten, acht Wörter aus dem Kopf, Unsinnsätze.\nWorauf zu achten ist\n– Kontrolliere jedes Haus vor dem Aufhängen. Ein falsches Wort würde beim Lauf abgeschrieben.\n– „gießen“ hat die Form „gegossen“ mit ss. Das ist eine Entdeckung, kein Fehler.\nPlan B\n– Geht das Schulhaus nicht, hängen die Häuser an den vier Wänden des Zimmers.\nFrühe Paare\n– Malen Straßenschild und Hausnummer, helfen beim Zählen der ß-Funde.\nWenn die Zeit knapp wird\n– Anbauten entfallen, der Lauf wird auf zehn Minuten verkürzt.",
+  "sachanalyse": "Das ß in deutschen Wörtern\n– ß steht für das scharfe s nach langem Vokal und Doppellaut [[hgr 9]]\n– Beispiele aus einem Grundwortschatz: draußen, Fuß, gießen, groß, grüßen, heißen, Spaß, Straße, süß, weiß [[hgr 49]]\n– Gruß, Fuß, Gras und Glas merkt sich, wer die beiden s-Laute nicht unterscheidet [[bwrsr]] [[betzdroll20 70]]\n– In der Schweiz schreibt man statt ß immer ss [[rdrreg]]\nMerkwörter üben\n– Merkwörter lernt man durch genaues Ansehen, richtiges Abschreiben, Aufschreiben aus dem Kopf und Kontrollieren [[ssf 34]]\n– Zwischen Lesen und Schreiben soll eine Pause liegen, damit das Wort behalten und nicht abgemalt wird [[kleinschm13 41–42]]\n– Kinder verwechseln s und ß, etwa Strase [[betzdroll20 160]]\n– Ein Kind aus Klasse 3 schreibt jeden s-Laut mit einfachem s, auch in drausen [[betzdroll20 66–67]]",
+  "lernvoraussetzungen": "Die Kinder schreiben Druck- oder Schreibschrift und können kurze Wörter abschreiben. Sie arbeiten zu zweit und haben das Gehen im Klassenzimmer geübt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "kurze Wörter richtig abschreiben",
+     "kb": "methode",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "schneiden und kleben",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "Buchstaben in Wörtern wiederfinden",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Das ß ist ein B."
+    },
+    {
+     "t": "Das ß kann am Wortanfang stehen."
+    },
+    {
+     "t": "ß und ss sind dasselbe."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Abschreiben mit Vorlage und Knete für Kinder mit Schwierigkeiten",
+     "art": "diff"
+    },
+    {
+     "t": "Anbauten und Schreiben aus dem Kopf für sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Musterhaus und Wortkarten bereitlegen",
+     "art": "material"
+    },
+    {
+     "t": "Plätze für 12 Häuser im Voraus markieren",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können in Schildern, Prospekten und auf den Häusern aufmerksam das ß finden.",
+   "Die Schülerinnen und Schüler können beim Bauen des Worthauses zu zweit sorgfältig ein ß-Wort abschreiben.",
+   "Die Schülerinnen und Schüler können beim Straßenlauf fehlerfrei mehrere Wörter mit ß aus dem Gedächtnis aufschreiben.",
+   "Die Schülerinnen und Schüler können am Beispiel eigener Wörter mit eigenen Worten erklären, dass das ß nie am Wortanfang steht und häufige ß-Wörter Merkwörter sind."
+  ],
+  "vorher": [
+   {
+    "t": "Alte Prospekte und Zeitungen sammeln, prüfen, ob darin ß-Wörter stehen",
+    "tage": 3
+   },
+   {
+    "t": "Wortkarten und Bauanleitung drucken, ein Musterhaus bauen, Knete bereitstellen",
+    "tage": 1
+   },
+   {
+    "t": "Zwölf Plätze für die Häuser markieren",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Wortkarten für die Häuser",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Fuß",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Gruß",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "groß",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "weiß",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "süß",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Spaß",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "draußen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "gießen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "heißen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "grüßen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Straße",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Kloß",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "So bauen wir das Haus",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Dach schneiden, Wort groß aufs Dach, ins Fenster ein Bild malen.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 140 140' width='140' height='140'><path fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' d='M10 60 L70 12 L130 60 M20 54 V128 H120 V54'/><rect fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' x='52' y='80' width='36' height='30'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Lösung Anbauten und Unsinnsätze",
+    "art": "text",
+    "text": "Anbauten mit ß (Beispiele):\nFuß: Füße, Fußball          Gruß: Grüße\ngroß: größer, Großvater          weiß: weißer\nsüß: süßer, Süßigkeit          Spaß: Späße, spaßig\ndraußen: außen, Draußenspiel          gießen: Gießkanne, er gießt\nheißen: er heißt          grüßen: er grüßt\nStraße: Straßen, Straßenbahn          Kloß: Klöße\n\nAchtung: gießen, aber gegossen. Dort steht ss. Wer das findet, hat gut geschaut.\n\nUnsinnsätze (Beispiele):\nEin großer Fuß geht auf der Straße.\nEin süßer Kloß hat draußen Spaß."
+   },
+   {
+    "id": "k4",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Die ß-Straße\n\nDas ß steht nie am Anfang.\n\nFuß  Gruß  groß  weiß  süß  Spaß\ndraußen  gießen  heißen  grüßen  Straße  Kloß\n\nMerken: Ansehen, abdecken, schreiben, vergleichen."
+   }
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Mein Straßenbogen",
+   "s": {
+    "titel": "Mein Straßenbogen",
+    "groesse": 15,
+    "lin": "3"
+   },
+   "bs": [
+    {
+     "typ": "text",
+     "text": "Schau dir ein Haus an. Merke dir das Wort. Geh an deinen Platz und schreibe es zur Hausnummer. Dann geh zurück und vergleiche."
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Nr.",
+       "Mein Wort",
+       "gut",
+       "Nr.",
+       "Mein Wort",
+       "gut"
+      ],
+      [
+       "1",
+       "",
+       "",
+       "7",
+       "",
+       ""
+      ],
+      [
+       "2",
+       "",
+       "",
+       "8",
+       "",
+       ""
+      ],
+      [
+       "3",
+       "",
+       "",
+       "9",
+       "",
+       ""
+      ],
+      [
+       "4",
+       "",
+       "",
+       "10",
+       "",
+       ""
+      ],
+      [
+       "5",
+       "",
+       "",
+       "11",
+       "",
+       ""
+      ],
+      [
+       "6",
+       "",
+       "",
+       "12",
+       "",
+       ""
+      ]
+     ],
+     "zl": 7,
+     "sp": 6,
+     "kopf": true,
+     "zh": 14,
+     "breiten": "inhalt",
+     "align": "mitte"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Schreibe einen Unsinnsatz mit zwei ß-Wörtern.",
+     "loesung": "Ein großer Fuß geht auf der Straße.",
+     "z": 2,
+     "niveau": 2
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Schreibe noch einen mit drei ß-Wörtern.",
+     "loesung": "Ein süßer Kloß hat draußen Spaß.",
+     "z": 2,
+     "niveau": 3
+    }
+   ]
+  }
+ ],
+ "quellenThemen": [
+  "deutsch/rechtschreibstrategien"
+ ]
+}

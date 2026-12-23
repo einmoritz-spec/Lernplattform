@@ -1,0 +1,702 @@
+{
+ "thema": "sachunterricht/koerper-sinne",
+ "titel": "Schilder, die man mit den Fingerspitzen lesen kann",
+ "kurz": "Die Kinder entschlüsseln Blindenschrift, bauen tastbare Schilder, prüfen sie mit den Fingern und suchen im Schulhaus, wo Hilfen fehlen.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Körperliche Unterschiede wahrnehmen und aus ihnen Bedürfnisse für die Gestaltung der Schule ableiten",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th26-s-1",
+    "t": "körperliche Unterschiede wahrnehmen und daraus resultierende Bedürfnisse im Alltagshandeln erkennen (DB)"
+   }
+  },
+  "kinderziel": "Heute baue ich ein Schild, das man mit den Fingern lesen kann.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit der Alphabetkarte",
+     "mass": "richtig",
+     "inhalt": "ein Wort und den eigenen Vornamen in Punktschrift",
+     "op": "entschlüsseln und schreiben"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "Buchstabe für Buchstabe mit Zeigen auf der Alphabetkarte",
+     "erw": "auch ein fremdes Wort nur durch Tasten"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "für das Schild der Gruppe",
+     "mass": "sorgfältig nach der Setzkarte",
+     "inhalt": "einen Buchstaben aus Tastpunkten",
+     "op": "kleben"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit einem Buchstaben, dessen Punkte vorgezeichnet werden",
+     "erw": "mit dem längeren Wort und der Prüfung aller Buchstaben"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "nach der Tastprobe mit großen und kleinen Punkten",
+     "mass": "mit eigener Erfahrung",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum echte Blindenschrift viel Übung braucht"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Kleine Punkte sind schwer, weil …“",
+     "erw": "mit der Ähnlichkeit mancher Zeichen wie E und I"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an Orten im Schulhaus",
+     "mass": "nachvollziehbar aus der Sicht der Nutzenden",
+     "inhalt": "eine Hilfe für Menschen, die schlecht sehen oder hören,",
+     "op": "vorschlagen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit Auswahl aus den Hilfebildern Tonsignal, Leitlinie und Geländer",
+     "erw": "mit Begründung und einer Grenze des Vorschlags"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Lesen ohne hinzusehen",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Erkunden",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zeigt einen Stoffbeutel mit zwei Karten: auf beiden steht dasselbe Wort, eine mit Filzstift, eine mit Tastpunkten. Die Karten bleiben im Beutel.\nLässt drei Kinder nacheinander beide Karten im Beutel abtasten: „Welche kannst du lesen, ohne hinzusehen?“\nZieht die Punktkarte heraus: „Was könnte das sein?“\nErzählt: „Menschen, die nicht sehen, lesen mit den Fingerspitzen. Diese Schrift heißt Blindenschrift oder Braille.“\nStellt die Frage an die Tafel: „Wie machen wir unsere Schule für Fingerspitzen lesbar?“",
+    "kinder": "Tasten und beschreiben: „Die eine Karte ist glatt, auf der anderen sind Punkte.“\nVermuten: „Das ist eine Geheimschrift“, „Das gibt es auf Verpackungen“.\nSagen, dass die Filzstiftschrift mit den Fingern nicht zu lesen ist.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Stoffbeutel, 2 Karten mit dem Wort HUT"
+     }
+    ],
+    "kommentar": "Die gedruckte Karte versagt für die Finger. Das Bedürfnis nach einer anderen Schrift wird so erlebt, bevor es erklärt wird."
+   },
+   {
+    "phase": "Der Punktecode",
+    "min": 16,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Vormachen",
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zeigt einen 6er-Eierkarton längs: „Sechs Plätze, zwei Spalten. Links 1, 2, 3, rechts 4, 5, 6.“ Legt Kugeln für B hinein.\nVerteilt das Blatt und die Muggelsteine.\nSagt: „Erst das Wort entschlüsseln, dann den Vornamen ausmalen. Bei mehr als sechs Buchstaben reichen die ersten sechs.“\nKontrolliert bei jedem Paar einen Buchstaben: „Welche Plätze sind besetzt?“",
+    "kinder": "Entschlüsseln BUS mit der Alphabetkarte.\nMalen die Punkte ihres Vornamens aus. Das Partnerkind liest mit der Alphabetkarte zurück.\nLegen den ersten Buchstaben mit Muggelsteinen auf den Tisch.\nSagen zum Beispiel: „Mein L sind drei Punkte untereinander.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Eierkarton mit 6 Mulden und 6 Kugeln"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar 8 Muggelsteine"
+     }
+    ],
+    "kommentar": "Der Eierkarton macht die Anordnung groß und begreifbar. Der eigene Name gibt dem Code sofort Bedeutung, und das Zurücklesen prüft ihn.",
+    "auftrag": [
+     "16 Minuten",
+     "Entschlüsselt das Wort und schreibt euren Vornamen in Punktschrift.",
+     "Zu zweit",
+     "Alphabetkarte auf dem Blatt",
+     "Fertig, wenn das Partnerkind euren Namen richtig zurücklesen kann.",
+     "Partnerkontrolle",
+     "Blatt Seite 1, „Wort“ und „Name“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Entschlüsselt BUS mit dem Finger auf der Alphabetkarte und malt die ersten drei Buchstaben des Namens."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibt den ganzen Namen, legt dem Partnerkind ein geheimes Wort mit Muggelsteinen und lässt es raten."
+     }
+    ]
+   },
+   {
+    "phase": "Die Tastprobe",
+    "min": 12,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Versuch",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Verteilt je Paar die Karte „groß“ mit Tastpuffern und die Karte „klein“ mit durchgedrückten Pünktchen, beide verdeckt.\nSagt: „Augen zu. Zähle die Punkte. Das Partnerkind schaut und sagt richtig oder falsch.“\nBetont: „Augen schließen zeigt nur, wie fein die Finger sein müssen. So fühlt es sich nicht an, blind zu leben.“\nFragt: „Welche Karte war leichter? Warum lernt man echte Blindenschrift nicht an einem Nachmittag?“\nZeigt eine leere Arzneischachtel mit Punktschrift zum Vergleich.",
+    "kinder": "Tasten erst groß, dann klein, und tragen ins Blatt ein.\nStellen fest: „Die kleinen Punkte verschwimmen.“\nBegründen: „Die Zeichen sehen ähnlich aus, E und I sind gespiegelt.“ „Die Finger müssen üben.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar 1 Tastkarte groß und 1 Tastkarte klein"
+     },
+     {
+      "typ": "frei",
+      "name": "leere Arzneischachteln mit Punktschrift"
+     }
+    ],
+    "kommentar": "Der Vergleich zeigt, dass Tasten eine Fertigkeit ist. Der Satz zum Augenschließen beugt der Vorstellung vor, Blindsein sei mit ein paar Sekunden nachzuempfinden.",
+    "auftrag": [
+     "12 Minuten",
+     "Ertastet mit geschlossenen Augen die Punkte.",
+     "Zu zweit im Wechsel",
+     "Alphabetkarte, Partnerkind",
+     "Fertig, wenn beide Karten von beiden getastet sind.",
+     "Partnerkind prüft mit offenen Augen",
+     "Blatt Seite 2, „Tastprobe“ und Frage 1"
+    ]
+   },
+   {
+    "phase": "Die Schild-Werkstatt",
+    "min": 22,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Lernwerkstatt"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Bildet 6 Vierergruppen und gibt jeder verdeckt eine Wortkarte.\nMacht an einer Setzkarte vor: Ecke mit dem schwarzen Dreieck oben rechts, Plätze mit Bleistift markieren, Puffer genau daraufdrücken.\nSagt: „Jedes Kind setzt einen Buchstaben. Danach klebt ihr die Karten in Lesereihenfolge auf den Streifen.“\nPrüft vor dem Aufkleben: „Wo ist oben? Lest mir die Plätze vor.“",
+    "kinder": "Lesen ihr Wort leise und verraten es nicht.\nSetzen je einen Buchstaben, prüfen sich mit der Alphabetkarte.\nKleben die Setzkarten nebeneinander auf den Streifen und schneiden oben rechts die Ecke ab.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Wortkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Setzkarten"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Tastpuffer, Pappstreifen, Klebestifte, Scheren"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Lösungen"
+     }
+    ],
+    "kommentar": "Jedes Kind verantwortet ein Zeichen, das Schild gelingt nur gemeinsam. Die abgeschnittene Ecke löst ein echtes Gestaltungsproblem: Wo ist oben?",
+    "auftrag": [
+     "22 Minuten",
+     "Macht aus eurem Wort ein Tastschild.",
+     "Vierergruppe, ein Buchstabe je Kind",
+     "Setzkarte, Alphabetkarte",
+     "Fertig, wenn alle Buchstaben geprüft aufgeklebt sind und die Ecke fehlt.",
+     "Kind gegenüber liest die Plätze vor",
+     "Tastschild"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Setzt den Anfangsbuchstaben. Ein Gruppenkind zeigt ihn vorher auf der Alphabetkarte, die Plätze werden mit Bleistift markiert."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Setzt bei BALL und OBST einen schweren Buchstaben. Bei Wörtern mit drei Buchstaben prüft das vierte Kind alle Zeichen und schneidet die Ecke ab."
+     }
+    ]
+   },
+   {
+    "phase": "Tastprüfung",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Gruppentausch",
+     "Selbstkontrolle"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Lässt die Schilder unter einem Tuch an die nächste Gruppe weitergeben.\nSagt: „Hand unter das Tuch, Augen auf die Alphabetkarte. Sagt die Plätze an, Buchstabe für Buchstabe.“\nLässt am Ende aufdecken und vergleichen.\nFragt bei Fehlern: „Lag es am Tasten oder am Kleben?“",
+    "kinder": "Tasten das fremde Schild und nennen die Plätze.\nSuchen den Buchstaben auf der Karte und raten das Wort.\nDecken auf und melden der Gruppe: „Euer L konnten wir gut fühlen, beim O war ein Punkt zu nah.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 Tuch"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Erst die fremden Finger zeigen, ob das Schild brauchbar ist. Die Rückmeldung richtet sich an die Gestaltung, nicht an die Personen.",
+    "auftrag": [
+     "12 Minuten",
+     "Lest das Schild der anderen Gruppe nur mit den Fingern.",
+     "Vierergruppe, reihum",
+     "Alphabetkarte",
+     "Fertig, wenn ein Wort genannt und aufgedeckt ist.",
+     "Aufdecken",
+     "Fremdes Tastschild"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Ertastet den ersten Buchstaben und findet ihn auf der Alphabetkarte."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Entschlüsselt das ganze Wort nur nach Tasten und Alphabetkarte."
+     }
+    ]
+   },
+   {
+    "phase": "Rundgang: Wo fehlt Hilfe?",
+    "min": 10,
+    "soz": [
+     "kl",
+     "ga"
+    ],
+    "ort": "im Schulhaus",
+    "methoden": [
+     "Lerngang",
+     "Beobachten"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Geht mit der Klasse zu vier Orten: Klassentür, Treppe, Toiletten, Tür zum Hof.\nLegt an jedem Ort ein Schild an und fragt: „Wo müsste es hängen, damit man es findet?“\nFragt: „Was hilft hier schon? Geländer, Klingel, Leitlinie, Tonsignal?“ „Was fehlt jemandem, der schlecht sieht oder hört?“",
+    "kinder": "Suchen eine Höhe, die für Kinderhände passt.\nNennen: „Das Geländer hilft.“ „Die Glasscheibe sieht man schlecht.“ „Die Klingel hört nicht jeder, ein Blinklicht wäre gut.“\nNotieren je Gruppe zwei Orte auf dem Blatt.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "die 6 Tastschilder, Kreppband"
+     }
+    ],
+    "kommentar": "Am echten Ort wird aus dem Schild eine Frage der Gestaltung. Hören kommt dazu, damit nicht nur an Sehen gedacht wird.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zeigt, wo das Schild hängen soll, und wählt eine Hilfe aus Tonsignal, Leitlinie oder Geländer."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Begründet den Vorschlag und nennt, wem er trotzdem nicht hilft."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Was braucht es, damit alle mitkommen?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Zielscheibe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Fragt: „Was war beim Lesen mit den Fingern schwerer, als ihr dachtet?“\nFragt: „Ein Schild in Blindenschrift hängt an der Tür. Reicht das?“\nHält fest: „Andere Sinne können helfen, wenn die Umgebung dafür gestaltet ist.“\nZielscheibe: „Ich kann ein kurzes Wort in Punktschrift lesen.“",
+    "kinder": "Antworten: „Man muss erst wissen, wo das Schild ist.“ „Leitlinien führen zur Tür.“\nSetzen ihren Punkt auf die Zielscheibe.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die Grenze des Schildes führt zurück zum Kern: Ein Hilfsmittel allein genügt nicht, die ganze Umgebung zählt."
+   }
+  ],
+  "material": "1 Stoffbeutel mit 2 Karten (HUT mit Filzstift, HUT in Tastpunkten)\n1 Eierkarton mit 6 Mulden und 6 Kugeln, je Paar 8 Muggelsteine\nJe Paar: 1 Tastkarte groß (L, A, B aus Tastpuffern), 1 Tastkarte klein (D, E, N, von hinten mit leerem Kugelschreiber durchgedrückt, Punktabstand etwa 3 mm)\nEtwa 150 selbstklebende Tastpuffer (8 bis 10 mm), 6 Pappstreifen (40 cm mal 8 cm), Klebestifte, Scheren, 6 Tücher, Kreppband\nEinige leere Arzneischachteln mit Punktschrift, ohne Inhalt und Beipackzettel",
+  "notizen": "Didaktischer Schwerpunkt\n– Nicht das Spiel „blind sein“, sondern Gestalten für andere. Die Prüfung durch fremde Finger ist der Maßstab.\n– Wir schreiben Buchstabe für Buchstabe. Die volle deutsche Blindenschrift hat zusätzlich Zeichen für Lautgruppen wie „sch“ und „ei“, darauf nur bei Nachfrage hinweisen.\nDifferenzierung\n– Basis: einzelne Buchstaben nach Karte zuordnen und kleben.\n– Erweitert: fremdes Wort nur durch Tasten, Grenzen der Hilfen begründen.\n– Alle setzen, tasten und schlagen etwas vor.\nSensibel\n– Hat ein Kind eine Seh- oder Hörbeeinträchtigung, vorher mit ihm und den Eltern absprechen, ob es etwas zeigen möchte. Niemand muss.\n– Die Augen schließt nur, wer mag. Sonst reicht die Hand unter dem Tuch.\nWenn die Zeit knapp wird\n– Den Rundgang auf zwei Orte kürzen, die Tastprüfung bleibt.",
+  "sachanalyse": "Sinne und Hilfen\n– Blinde Menschen nutzen etwa Langstock, Führhund, Leitlinien im Boden, Ampeln mit Ton, Hörbücher und Bücher in Blindenschrift [[gvblind]]\n– Zum Tasten gehört als Sinnesorgan die Haut [[dgsoma]]\n– Sinneszellen leiten Reize über Nerven zum Gehirn, dort entsteht die Wahrnehmung [[iqohr]]\n– Sinne arbeiten oft zusammen [[gigleich]] [[ods 10]]\n– Sensoren in Muskeln und Gelenken melden Haltung und Bewegung, das heißt Körpersinn [[dgsechs]]\nWarum Gestaltung zählt\n– Menschen verlassen sich am stärksten auf das Sehen, das Hören steht an zweiter Stelle [[bzgm22 3]]\n– Nur ein kleiner Teil der Signale wird bewusst [[boeschl18 123]]\n– Mit Fühlkarten lässt sich Größe und Länge ohne Hinsehen ertasten [[bzgm22 11]]",
+  "lernvoraussetzungen": "Die Kinder können Buchstaben sicher unterscheiden, kurze Texte lesen und in der Gruppe Schritte absprechen. Erfahrungen mit Blindenschrift werden nicht vorausgesetzt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Plätze in einem Raster nach Zahlen finden",
+     "kb": "methode",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "mit Schere und Klebstoff genau arbeiten",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "die eigenen Sinne benennen",
+     "kb": "sach",
+     "tz": [
+      3,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Blindenschrift ist eine Geheimschrift, die man mit den Augen liest."
+    },
+    {
+     "t": "Wer blind ist, hört und tastet von selbst viel besser."
+    },
+    {
+     "t": "Ein Schild in Blindenschrift genügt, damit jemand sich zurechtfindet."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Markierte Plätze und Anfangsbuchstabe als Basis",
+     "art": "diff"
+    },
+    {
+     "t": "Geheimes Wort und Grenzen der Vorschläge für Erweitert",
+     "art": "diff"
+    },
+    {
+     "t": "Fachwörter Braille, Leitlinie, Tonsignal mit Gesten einführen",
+     "art": "sprache"
+    },
+    {
+     "t": "Puffer je Gruppe auf einem Teller abzählen",
+     "art": "material"
+    },
+    {
+     "t": "Rundgangsorte vorher ablaufen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann mit der Alphabetkarte richtig ein Wort und den eigenen Vornamen in Punktschrift entschlüsseln und schreiben.",
+   "Der Schüler kann für das Schild der Gruppe sorgfältig nach der Setzkarte einen Buchstaben aus Tastpunkten kleben.",
+   "Der Schüler kann nach der Tastprobe mit großen und kleinen Punkten mit eigener Erfahrung erklären, warum echte Blindenschrift viel Übung braucht.",
+   "Der Schüler kann an Orten im Schulhaus nachvollziehbar aus der Sicht der Nutzenden eine Hilfe für Menschen, die schlecht sehen oder hören, vorschlagen."
+  ],
+  "vorher": [
+   {
+    "t": "Tastpuffer, Muggelsteine und leere Arzneischachteln mit Punktschrift besorgen",
+    "tage": 14
+   },
+   {
+    "t": "12 Tastkarten groß und 12 klein herstellen und mit geschlossenen Augen ausprobieren: Die kleinen Punkte müssen spürbar sein",
+    "tage": 3
+   },
+   {
+    "t": "Blatt doppelseitig kopieren, Wortkarten und 30 Setzkarten drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Wege und vier Orte für den Rundgang festlegen und Treppenaufsicht klären",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Wortkarten für die Gruppen",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "HOF",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "KLO",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "TOR",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "MAL",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "BALL",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "OBST",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Setzkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 30,
+    "liste": [
+     {
+      "v": "Setzkarte",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 80' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='36' cy='15' r='9' stroke='gray' stroke-width='1'/><text x='36' y='18' font-size='9' fill='gray' stroke='none' text-anchor='middle'>1</text><circle cx='36' cy='40' r='9' stroke='gray' stroke-width='1'/><text x='36' y='43' font-size='9' fill='gray' stroke='none' text-anchor='middle'>2</text><circle cx='36' cy='65' r='9' stroke='gray' stroke-width='1'/><text x='36' y='68' font-size='9' fill='gray' stroke='none' text-anchor='middle'>3</text><circle cx='64' cy='15' r='9' stroke='gray' stroke-width='1'/><text x='64' y='18' font-size='9' fill='gray' stroke='none' text-anchor='middle'>4</text><circle cx='64' cy='40' r='9' stroke='gray' stroke-width='1'/><text x='64' y='43' font-size='9' fill='gray' stroke='none' text-anchor='middle'>5</text><circle cx='64' cy='65' r='9' stroke='gray' stroke-width='1'/><text x='64' y='68' font-size='9' fill='gray' stroke='none' text-anchor='middle'>6</text><path d='M86 4h10v10z' fill='black'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Lesen mit den Fingerspitzen\n6 Plätze: links 1, 2, 3, rechts 4, 5, 6\nHilfen: Langstock, Führhund, Leitlinien, Ampel mit Ton, Hörbuch, Blindenschrift\nAndere Sinne helfen, wenn die Umgebung dafür gestaltet ist."
+   },
+   {
+    "id": "k4",
+    "name": "Lösungen für die Lehrkraft",
+    "art": "text",
+    "text": "Wort auf dem Blatt: BUS (B: 1, 2. U: 1, 3, 6. S: 2, 3, 4)\nGruppenwörter:\nHOF  H 125, O 135, F 124\nKLO  K 13, L 123, O 135\nTOR  T 2345, O 135, R 1235\nMAL  M 134, A 1, L 123\nBALL  B 12, A 1, L 123, L 123\nOBST  O 135, B 12, S 234, T 2345\nDie Zahlen nennen die besetzten Plätze.\nTastkarte groß: L A B, 6 Punkte. Tastkarte klein: D E N, 9 Punkte.\nTasttest im Beutel: HUT (125, 136, 2345)."
+   }
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Forscherheft Punktschrift",
+   "s": {
+    "titel": "Lesen mit den Fingerspitzen",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "typ": "text",
+     "text": "**Alphabetkarte** (schwarz = Punkt). Die Plätze heißen links 1, 2, 3 und rechts 4, 5, 6.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false
+    },
+    {
+     "typ": "bild",
+     "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 490 168' font-family='sans-serif'><g font-size='19' font-weight='bold'><text x='3' y='31'>A</text><text x='57' y='31'>B</text><text x='111' y='31'>C</text><text x='165' y='31'>D</text><text x='219' y='31'>E</text><text x='273' y='31'>F</text><text x='327' y='31'>G</text><text x='381' y='31'>H</text><text x='435' y='31'>I</text><text x='3' y='87'>J</text><text x='57' y='87'>K</text><text x='111' y='87'>L</text><text x='165' y='87'>M</text><text x='219' y='87'>N</text><text x='273' y='87'>O</text><text x='327' y='87'>P</text><text x='381' y='87'>Q</text><text x='435' y='87'>R</text><text x='3' y='143'>S</text><text x='57' y='143'>T</text><text x='111' y='143'>U</text><text x='165' y='143'>V</text><text x='219' y='143'>W</text><text x='273' y='143'>X</text><text x='327' y='143'>Y</text><text x='381' y='143'>Z</text></g><path d='M31 14h0M85 14h0M85 25h0M139 14h0M150 14h0M193 14h0M204 14h0M204 25h0M247 14h0M258 25h0M301 14h0M301 25h0M312 14h0M355 14h0M355 25h0M366 14h0M366 25h0M409 14h0M409 25h0M420 25h0M463 25h0M474 14h0M31 81h0M42 70h0M42 81h0M85 70h0M85 92h0M139 70h0M139 81h0M139 92h0M193 70h0M193 92h0M204 70h0M247 70h0M247 92h0M258 70h0M258 81h0M301 70h0M301 92h0M312 81h0M355 70h0M355 81h0M355 92h0M366 70h0M409 70h0M409 81h0M409 92h0M420 70h0M420 81h0M463 70h0M463 81h0M463 92h0M474 81h0M31 137h0M31 148h0M42 126h0M85 137h0M85 148h0M96 126h0M96 137h0M139 126h0M139 148h0M150 148h0M193 126h0M193 137h0M193 148h0M204 148h0M247 137h0M258 126h0M258 137h0M258 148h0M301 126h0M301 148h0M312 126h0M312 148h0M355 126h0M355 148h0M366 126h0M366 137h0M366 148h0M409 126h0M409 148h0M420 137h0M420 148h0' stroke='black' stroke-width='8' stroke-linecap='round'/><path d='M31 25h0M31 36h0M42 14h0M42 25h0M42 36h0M85 36h0M96 14h0M96 25h0M96 36h0M139 25h0M139 36h0M150 25h0M150 36h0M193 25h0M193 36h0M204 36h0M247 25h0M247 36h0M258 14h0M258 36h0M301 36h0M312 25h0M312 36h0M355 36h0M366 36h0M409 36h0M420 14h0M420 36h0M463 14h0M463 36h0M474 25h0M474 36h0M31 70h0M31 92h0M42 92h0M85 81h0M96 70h0M96 81h0M96 92h0M150 70h0M150 81h0M150 92h0M193 81h0M204 81h0M204 92h0M247 81h0M258 92h0M301 81h0M312 70h0M312 92h0M366 81h0M366 92h0M420 92h0M474 70h0M474 92h0M31 126h0M42 137h0M42 148h0M85 126h0M96 148h0M139 137h0M150 126h0M150 137h0M204 126h0M204 137h0M247 126h0M247 148h0M301 137h0M312 137h0M355 137h0M409 137h0M420 126h0' stroke='gainsboro' stroke-width='5' stroke-linecap='round'/></svg>",
+     "ratio": 0.343,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": ""
+    },
+    {
+     "typ": "text",
+     "text": "**Wort:** Welches Wort steht hier? Schreibe in die Kästchen.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false
+    },
+    {
+     "typ": "bild",
+     "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 96' font-family='sans-serif'><path d='M4 2h44v52h-44zM10 62h32v30h-32zM64 2h44v52h-44zM70 62h32v30h-32zM124 2h44v52h-44zM130 62h32v30h-32z' fill='none' stroke='black'/><path d='M19 14h0M19 28h0M79 14h0M79 42h0M93 42h0M139 28h0M139 42h0M153 14h0' stroke='black' stroke-width='10' stroke-linecap='round'/><path d='M19 42h0M33 14h0M33 28h0M33 42h0M79 28h0M93 14h0M93 28h0M139 14h0M153 28h0M153 42h0' stroke='gainsboro' stroke-width='6' stroke-linecap='round'/></svg>",
+     "ratio": 0.533,
+     "breite": 38,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": ""
+    },
+    {
+     "typ": "text",
+     "text": "**Name:** Schreibe deinen Vornamen: Male die Punkte aus und schreibe den Buchstaben darunter.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false
+    },
+    {
+     "typ": "bild",
+     "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 360 96' font-family='sans-serif'><path d='M4 2h44v52h-44zM10 62h32v30h-32zM64 2h44v52h-44zM70 62h32v30h-32zM124 2h44v52h-44zM130 62h32v30h-32zM184 2h44v52h-44zM190 62h32v30h-32zM244 2h44v52h-44zM250 62h32v30h-32zM304 2h44v52h-44zM310 62h32v30h-32z' fill='none' stroke='black'/><path d='M18 12h0M18 28h0M18 44h0M34 12h0M34 28h0M34 44h0M78 12h0M78 28h0M78 44h0M94 12h0M94 28h0M94 44h0M138 12h0M138 28h0M138 44h0M154 12h0M154 28h0M154 44h0M198 12h0M198 28h0M198 44h0M214 12h0M214 28h0M214 44h0M258 12h0M258 28h0M258 44h0M274 12h0M274 28h0M274 44h0M318 12h0M318 28h0M318 44h0M334 12h0M334 28h0M334 44h0' stroke='gray' stroke-width='12' stroke-linecap='round'/><path d='M18 12h0M18 28h0M18 44h0M34 12h0M34 28h0M34 44h0M78 12h0M78 28h0M78 44h0M94 12h0M94 28h0M94 44h0M138 12h0M138 28h0M138 44h0M154 12h0M154 28h0M154 44h0M198 12h0M198 28h0M198 44h0M214 12h0M214 28h0M214 44h0M258 12h0M258 28h0M258 44h0M274 12h0M274 28h0M274 44h0M318 12h0M318 28h0M318 44h0M334 12h0M334 28h0M334 44h0' stroke='white' stroke-width='10' stroke-linecap='round'/></svg>",
+     "ratio": 0.267,
+     "breite": 85,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": ""
+    },
+    {
+     "typ": "umbruch"
+    },
+    {
+     "typ": "text",
+     "text": "**Tastprobe:** Wie viele Punkte hast du richtig gezählt?",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Karte",
+       "Punkte auf der Karte",
+       "Ich habe gezählt"
+      ],
+      [
+       "groß",
+       "",
+       ""
+      ],
+      [
+       "klein",
+       "",
+       ""
+      ]
+     ],
+     "zl": 3,
+     "sp": 3,
+     "kopf": true,
+     "zh": 10,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Warum braucht echte Blindenschrift viel Übung?",
+     "loesung": "Beispiel: Die Punkte sind sehr klein und liegen eng. Viele Zeichen sehen ähnlich aus, zum Beispiel E und I.",
+     "niveau": 0,
+     "z": 3,
+     "lin": ""
+    },
+    {
+     "typ": "text",
+     "text": "**Rundgang:** Schreibt zwei Orte auf.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Ort",
+       "Das hilft schon",
+       "Das fehlt noch"
+      ],
+      [
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 3,
+     "sp": 3,
+     "kopf": true,
+     "zh": 16,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Für Profis: Wem hilft euer Vorschlag nicht? Begründe.",
+     "loesung": "Beispiel: Ein Tonsignal hilft nicht, wenn jemand schlecht hört. Dann braucht es zusätzlich ein Licht.",
+     "niveau": 3,
+     "z": 2,
+     "lin": ""
+    }
+   ]
+  }
+ ]
+}

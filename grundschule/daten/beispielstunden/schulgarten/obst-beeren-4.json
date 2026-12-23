@@ -1,0 +1,494 @@
+{
+ "thema": "schulgarten/obst-beeren",
+ "titel": "Der Ast mit dem roten Faden: Was wird aus der Apfelblüte?",
+ "kurz": "Die Kinder markieren einen blühenden Zweig, zählen und zeichnen Blüten und wetten, wie viele Früchte daraus werden.",
+ "klasse": "2",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "quellenThemen": [
+  "schulgarten/gartenjahr-klima"
+ ],
+ "plan": {
+  "grobziel": "Die Entwicklung von der Blüte zur Frucht an einem eigenen Zweig beobachten und zeichnen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-sg-4",
+    "t": "die Pflanzenentwicklung beobachten und zeichnen"
+   }
+  },
+  "kinderziel": "Heute suche ich mir einen Ast aus und finde heraus, wie viele Blüten er hat.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an Apfel und Blütenzweig",
+     "mass": "mit einem Satz",
+     "inhalt": "eine Vermutung zum Zusammenhang",
+     "op": "äußern"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Aus der Blüte …“",
+     "erw": "mit einem Grund aus eigener Beobachtung"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am markierten Zweig",
+     "mass": "sorgfältig",
+     "inhalt": "die Blüten",
+     "op": "zählen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit Strichen in Fünferbündeln",
+     "erw": "an zwei Zweigen, einem sonnigen und einem schattigen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "im Heft „Unser Ast“",
+     "mass": "genau",
+     "inhalt": "eine Blüte",
+     "op": "zeichnen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "groß mit den Blütenblättern und der Mitte",
+     "erw": "zusätzlich mit Knospe oder Blatt daneben"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit dem Wettzettel für Juni und September",
+     "mass": "mit einem Grund",
+     "inhalt": "die Zahl der Früchte",
+     "op": "vorhersagen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satz „Ich glaube, es sind … Früchte.“",
+     "erw": "mit dem Vergleich von zwei Zweigen und „weil“"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Was haben die beiden gemeinsam?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Brainstorming",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt einen Apfel und ein Foto eines blühenden Apfelzweigs nebeneinander.\nFragt: „Was haben die beiden miteinander zu tun?“\nSchreibt die Vermutungen als kleine Skizzen an die Tafel: Blüte, Fragezeichen, Apfel.\nSagt: „Das können wir nicht heute sehen. Aber wir können einen Ast über Monate besuchen.“",
+    "kinder": "Vermuten: „Aus der Blüte wird ein Apfel.“, „Die Bienen kommen dorthin.“, „Erst sind die Blätter da.“\nÜberlegen, wie man das prüfen kann: „Wir schauen immer wieder hin.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Apfel, Foto oder Zweig mit Apfelblüten"
+     }
+    ],
+    "kommentar": "Die Frage lässt sich heute nicht beantworten. Das begründet die lange Beobachtung."
+   },
+   {
+    "phase": "Unser Ast bekommt ein Zeichen",
+    "min": 10,
+    "soz": [
+     "pa"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Vormachen",
+     "Erkunden"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Sammelt die Klasse am Baum und zeigt die Regeln: nur ansehen, nichts abreißen, Bienen in Ruhe lassen.\nMacht vor: Wollfaden locker um den Zweig, ein Finger passt darunter.\nWeist jedem Paar einen blühenden Zweig in Augenhöhe zu und hängt ein Kärtchen mit der Paarnummer daran.",
+    "kinder": "Sprechen die drei Regeln nach.\nBinden zu zweit: Ein Kind hält, eines knotet.\nPrüfen mit dem Finger, ob der Faden locker sitzt.\nMerken sich ihre Nummer.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "12 Wollfäden (30 cm), 12 Nummernschilder, Apfelbäume oder Johannisbeersträucher in Blüte"
+     }
+    ],
+    "kommentar": "Der eigene Faden macht aus einem Baum einen eigenen Ast. Locker gebunden wächst der Zweig ungestört."
+   },
+   {
+    "phase": "Zählen und zeichnen am Ast",
+    "min": 12,
+    "soz": [
+     "pa"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Beobachten",
+     "Schreiben"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Sagt: „Zählt alle Blüten vom Faden bis zur Spitze. Ein Kind zeigt, eines macht Striche. Dann tauscht ihr.“\nZeigt, wie man eine Blüte groß zeichnet: erst die Mitte, dann die Blätter rundherum.\nGeht von Paar zu Paar und fragt: „Wie viele Blütenblätter hat deine Blüte?“\nBei Bienenbesuch: „Still stehen und zuschauen.“",
+    "kinder": "Zählen zu zweit und notieren Striche in Fünferbündeln.\nZeichnen jede und jeder eine Blüte in sein Heft.\nZählen die Blütenblätter.\nBeobachten Bienen mit Abstand.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Kind Klemmbrett und Bleistift, Lupen"
+     }
+    ],
+    "kommentar": "Zählen mit Zeigen verhindert, dass Blüten doppelt gezählt werden. Die Zeichnung zwingt zum genauen Hinsehen.",
+    "auftrag": [
+     "12 Minuten",
+     "Zählt die Blüten am Faden und zeichne eine Blüte groß.",
+     "Zu zweit, jedes Kind sein eigenes Heft",
+     "Strichliste, Lupe",
+     "Fertig, wenn Zahl und Zeichnung im Heft stehen.",
+     "Partnerkind zählt noch einmal nach",
+     "Heft „Unser Ast“, Seite 1"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zählt mit Strichen und zeichnet eine Blüte groß."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zählt zusätzlich an einem zweiten Zweig, der mehr oder weniger Sonne bekommt, und notiert beide Zahlen."
+     }
+    ]
+   },
+   {
+    "phase": "Eintrag und Wette",
+    "min": 7,
+    "soz": [
+     "pa",
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Hefteintrag",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Schreibt das Datum an die Tafel und den Satz „An unserem Ast sind … Blüten.“\nGibt jedem Paar einen Wettzettel: „Wie viele Früchte hängen im Juni und im September an eurem Ast?“\nSammelt die Zettel in einem Umschlag, klebt ihn zu und trägt mit den Kindern beide Besuchstage in den Klassenkalender ein.",
+    "kinder": "Schreiben Datum, Zahl und Satz.\nEinigen sich auf zwei Zahlen und nennen einen Grund.\nSchreiben die Zahlen auf den Wettzettel und stecken ihn in den Umschlag.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Wettzettel"
+     },
+     {
+      "typ": "frei",
+      "name": "1 großer Umschlag, Klassenkalender"
+     }
+    ],
+    "kommentar": "Die verschlossene Wette macht neugierig auf den nächsten Besuch. Erst dann wird verglichen.",
+    "auftrag": [
+     "7 Minuten",
+     "Schreibe den Satz und wettet über die Früchte.",
+     "Zu zweit ein Wettzettel",
+     "Satz an der Tafel",
+     "Fertig, wenn der Zettel im Umschlag ist.",
+     "Satz mit dem Partnerkind lesen",
+     "Heft und Wettzettel"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Schreibt die Zahl in den Satz und auf den Zettel."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Begründet: „An dem sonnigen Zweig hängen mehr, weil …“"
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Was wird aus dem Ast?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Blitzlicht"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Kommt zu den Skizzen an der Tafel zurück: „Was wissen wir schon, was müssen wir abwarten?“\nLässt drei Paare Blütenzahl und Wette ohne Geheimnis erzählen: nur, ob sie viele oder wenige erwarten.\nFragt: „Was kann bis September passieren?“\nSagt: „Im Juni öffnen wir den Umschlag noch nicht, wir zählen und vergleichen erst im September.“",
+    "kinder": "Sagen: „Wir wissen, wie viele Blüten da sind.“, „Ob Äpfel kommen, sehen wir später.“\nVermuten: „Wind, Frost, Vögel, zu wenige Bienen.“\nNennen ein Wort dazu, worauf sie beim nächsten Besuch achten.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafelskizzen, Umschlag"
+     }
+    ],
+    "kommentar": "Die Trennung von Wissen und Vermuten ist der Ertrag der Stunde. Die offenen Gründe geben den Besuchen ein Ziel."
+   }
+  ],
+  "material": "1 Apfel, 1 Foto oder Zweig mit Blüten, 12 rote Wollfäden (30 cm), 12 Nummernschilder\nJe Kind: Klemmbrett, Bleistift; je Paar: 1 Lupe\nApfelbäume oder Johannisbeersträucher mit mindestens 12 blühenden Zweigen in Augenhöhe, 1 Umschlag, Klassenkalender",
+  "notizen": "Didaktischer Schwerpunkt\n– Kern: Aus einer Blüte kann im Lauf des Jahres eine Frucht werden. Ob das bei jeder geschieht, zeigt erst die Beobachtung.\n– Heute wird nichts erklärt, was die Kinder noch sehen können.\nDifferenzierung\n– Basis: ein Zweig, Striche, große Zeichnung, Satz mit Zahl.\n– Erweitert: zweiter Zweig mit Lichtvergleich und Begründung der Wette.\n– Alle binden, zählen, zeichnen und wetten.\nSicherheit\n– Vorher nach Allergien gegen Insektenstiche fragen und Notfallplan klären. Bienen nicht anfassen und nicht verscheuchen.\n– Nicht auf Bäume oder Bänke klettern.\nWenn die Zeit knapp wird\n– Die Zeichnung wird am Platz nach dem Gedächtnis mit dem Foto beendet.\nPlan B\n– Ohne Obstbaum in der Nähe Johannisbeeren im Kübel oder Schulgarten nehmen.\nWeiterführen\n– Im Juni und im September je zehn Minuten am Ast: zählen, zeichnen, eintragen. Heft doppelseitig drucken.",
+  "sachanalyse": "Blüte und Frucht\n– In einer Baumpatenschaft werden markierte Knospen wiederholt beobachtet, gezeichnet oder fotografiert [[lkb 149]]\n– Die Obstbäume blühen im April nacheinander, der Apfel gehört zu den letzten [[lkbm 6.1]]\n– Äpfel brauchen den Pollen einer anderen Pflanze, sonst entstehen keine Früchte [[lkb 99]]\n– Meist stehen im Umkreis von 300 m weitere Apfelbäume [[lkb 99]]\nBäume und Sträucher an der Schule\n– Ein Bäumchen auf schwach wachsender Unterlage blüht vielleicht schon ein Jahr nach der Pflanzung und lässt sich leicht beobachten [[lkb 98]]\n– Johannisbeeren reifen etwa um den 24. Juni, im Norden und in höheren Lagen später [[lkb 105]]\n– Eine erste Ernte wird gefeiert, auch ein kleiner Ertrag reicht zum Kosten [[lkb 100]]",
+  "lernvoraussetzungen": "Die Kinder kennen Äpfel und Blüten, können bis 100 zählen und einen kurzen Satz schreiben. Sie arbeiten zu zweit.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Dinge in Fünferbündeln zählen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "zu zweit abwechselnd zeigen und notieren",
+     "kb": "selbst",
+     "tz": [
+      2,
+      4
+     ]
+    },
+    {
+     "t": "Wörter wie Blüte, Zweig, Frucht kennen",
+     "kb": "sach",
+     "tz": [
+      1,
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Aus jeder Blüte wird ein Apfel."
+    },
+    {
+     "t": "Äpfel wachsen ohne Blüte am Baum."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Ein Zweig und Satzmuster für Kinder mit Unterstützungsbedarf",
+     "art": "diff"
+    },
+    {
+     "t": "Zweiter Zweig und Begründung für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Satz „An unserem Ast sind … Blüten“ sichtbar lassen",
+     "art": "sprache"
+    },
+    {
+     "t": "Heft doppelseitig und auf festem Papier drucken",
+     "art": "material"
+    },
+    {
+     "t": "Regeln am Baum gemeinsam sprechen",
+     "art": "methode"
+    },
+    {
+     "t": "Blütezeit beobachten und die Stunde danach legen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können an Apfel und Blütenzweig mit einem Satz eine Vermutung zum Zusammenhang äußern.",
+   "Die Schülerinnen und Schüler können am markierten Zweig sorgfältig die Blüten zählen.",
+   "Die Schülerinnen und Schüler können im Heft „Unser Ast“ genau eine Blüte zeichnen.",
+   "Die Schülerinnen und Schüler können mit dem Wettzettel für Juni und September mit einem Grund die Zahl der Früchte vorhersagen."
+  ],
+  "vorher": [
+   {
+    "t": "Bäume und Sträucher ansehen und Zweige in Augenhöhe wählen, Eltern nach Insektengiftallergien fragen",
+    "tage": 14
+   },
+   {
+    "t": "Blühstand prüfen, die Stunde bei voller Blüte halten",
+    "tage": 3
+   },
+   {
+    "t": "Heft doppelseitig drucken, Wettzettel schneiden, Wollfäden und Nummern vorbereiten",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Wettzettel",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Ast Nummer ____   Im Juni: ____ Früchte. Im September: ____ Früchte.",
+      "r": "",
+      "bild": "zeichen:fragen"
+     }
+    ]
+   }
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Heft Unser Ast",
+   "s": {
+    "titel": "Unser Ast",
+    "groesse": 15,
+    "lin": "2"
+   },
+   "bs": [
+    {
+     "typ": "text",
+     "text": "Unser Ast hat die Nummer …………"
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Unsere Striche:"
+      ]
+     ],
+     "zl": 1,
+     "sp": 1,
+     "kopf": false,
+     "zh": 22,
+     "align": "links",
+     "senk": "oben"
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Meine Blüte, groß gezeichnet:"
+      ]
+     ],
+     "zl": 1,
+     "sp": 1,
+     "kopf": false,
+     "zh": 52,
+     "align": "links",
+     "senk": "oben"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Schreibe den Satz: An unserem Ast sind … Blüten.",
+     "loesung": "Beispiel: An unserem Ast sind 23 Blüten.",
+     "z": 2,
+     "lin": "2"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Zähle an einem zweiten Ast. Wo scheint mehr Sonne? Schreibe beide Zahlen.",
+     "loesung": "Beispiel: Sonne 23 Blüten, Schatten 15 Blüten.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "2"
+    },
+    {
+     "typ": "umbruch"
+    },
+    {
+     "typ": "text",
+     "text": "**Im Juni**   Datum: ……………………"
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "So sieht unser Ast aus:"
+      ]
+     ],
+     "zl": 1,
+     "sp": 1,
+     "kopf": false,
+     "zh": 40,
+     "align": "links",
+     "senk": "oben"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Wie viele kleine Früchte zählst du?",
+     "loesung": "Die Zahl vom eigenen Ast",
+     "z": 2,
+     "lin": "2"
+    },
+    {
+     "typ": "text",
+     "text": "**Im September**   Datum: ……………………"
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "So sieht unser Ast aus:"
+      ]
+     ],
+     "zl": 1,
+     "sp": 1,
+     "kopf": false,
+     "zh": 40,
+     "align": "links",
+     "senk": "oben"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Wie viele Früchte hängen noch da? Stimmt eure Wette?",
+     "loesung": "Die Zahl vom eigenen Ast und ja oder nein",
+     "z": 3,
+     "lin": "2"
+    }
+   ]
+  }
+ ]
+}

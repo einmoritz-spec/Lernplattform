@@ -1,0 +1,679 @@
+{
+ "thema": "sachunterricht/zaehne",
+ "titel": "Ei im Essig: Schützt Zahnpasta wirklich vor Säure?",
+ "kurz": "Die Kinder testen an der Eierschale, ob Zahnpasta vor Säure schützt, erklären den Weg zum Loch im Zahn und prüfen die Grenzen des Modells.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "An einem Modellversuch erklären, warum Zähneputzen mit Fluorid-Zahnpasta die Zähne gesund hält",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-5",
+    "t": "die Bedeutung der Körperhygiene für die Gesunderhaltung erklären"
+   }
+  },
+  "kinderziel": "Heute teste ich, ob Zahnpasta vor Säure schützt, und erkläre, wie ein Loch entsteht.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "vor dem Versuch",
+     "mass": "mit einem Grund",
+     "inhalt": "das Ergebnis für beide Eihälften",
+     "op": "vermuten"
+    },
+    "th": [
+     "methode",
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "durch Ankreuzen einer Vermutung",
+     "erw": "mit dem Bezug auf Säure und Schutz"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Ei-Versuch in der Gruppe",
+     "mass": "genau und vergleichend",
+     "inhalt": "die Bläschen an beiden Eihälften",
+     "op": "beobachten"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit einer Zeichnung beider Hälften",
+     "erw": "mit einer Beschreibung in Sätzen und der Zeit, wann die Bläschen beginnen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit den fünf Ursachenkarten",
+     "mass": "in der richtigen Reihenfolge",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "wie durch Belag, Bakterien und Zucker ein Loch im Zahn entsteht"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den Karten in der Hand",
+     "erw": "ohne Karten mit dem Wort „entkalkt“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "im Vergleich von Ei und Zahn",
+     "mass": "kritisch",
+     "inhalt": "Grenzen des Modellversuchs",
+     "op": "benennen"
+    },
+    "th": [
+     "methode",
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit einem Unterschied, den man sehen kann",
+     "erw": "mit der Erklärung, warum eine Hälfte ohne Zahnpasta bleiben muss und was der Versuch nicht zeigt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "für den eigenen Tag",
+     "mass": "mit Begründung aus dem Versuch",
+     "inhalt": "eine Zahnregel",
+     "op": "ableiten"
+    },
+    "th": [
+     "selbst",
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit einem Satzanfang „Ich putze …, weil …“",
+     "erw": "mit einer Regel für die Zeit nach saurem Essen"
+    },
+    "quelle": {
+     "id": "th26-s-5",
+     "t": "die Bedeutung der Körperhygiene für die Gesunderhaltung erklären"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Das Härteste und das Loch",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Brainstorming"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zeigt ein gekochtes weißes Ei neben dem Bild eines Zahns und wartet.\nSagt: „Der Zahnschmelz ist das Härteste in eurem Körper. Wie kann er trotzdem ein Loch bekommen?“ Sammelt Ideen an der Tafel.\nSagt: „Die Schale vom Ei enthält Kalk. Essig ist eine Säure. Zahnschmelz ist etwas anderes als Eierschale, aber Säure kann auch ihn angreifen. Wir testen an der Schale, ob Zahnpasta schützt.“\nVerteilt das Protokoll.",
+    "kinder": "Beschreiben Ei und Zahn: „Beide sind hart und weiß.“\nVermuten: „Zucker“, „Bakterien“, „nicht geputzt“.\nHören die Forscherfrage und lesen sie auf dem Protokoll.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 gekochtes weißes Ei, Zahnbild"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Der Widerspruch zwischen „sehr hart“ und „Loch“ gibt dem Versuch eine echte Frage."
+   },
+   {
+    "phase": "Vermuten und bestreichen",
+    "min": 8,
+    "soz": [
+     "ea",
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch",
+     "Vormachen"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Lässt jedes Kind still ankreuzen und einen Grund nennen.\nBildet 6 Gruppen zu viert mit Rollenkarten.\nMacht vor: Ei mit Bleistiftstrich der Länge nach teilen, eine Hälfte dick mit Zahnpasta bestreichen, die andere nicht berühren, in die Schale legen.\nSagt: „Nicht essen. Hände danach waschen.“",
+    "kinder": "Kreuzen an und flüstern dem Nachbarkind ihren Grund.\nZeichnen den Strich, bestreichen eine Hälfte und legen das Ei ab.\nWaschen die Hände.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 hart gekochtes weißes Ei, Schale, Fluorid-Zahnpasta, Bleistift"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Rollenkarten"
+     }
+    ],
+    "kommentar": "Nur eine Sache ist verschieden: die Zahnpasta. Die unbehandelte Hälfte liegt am selben Ei, damit der Vergleich fair ist.",
+    "auftrag": [
+     "8 Minuten",
+     "Teilt das Ei mit einem Strich und bestreicht nur eine Hälfte.",
+     "In der Gruppe zu viert",
+     "Das Vormachen und die Rollenkarten",
+     "Eine Hälfte ist ganz bedeckt, die andere sauber.",
+     "Ihr zeigt mir euer Ei.",
+     "Ei vorbereiten"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zeichnet den Strich und bestreicht mit dem Finger oder Spatel."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Achtet darauf, dass die andere Hälfte sauber bleibt, und merkt sich die Uhrzeit."
+     }
+    ]
+   },
+   {
+    "phase": "Während wir warten: Der Weg zum Loch",
+    "min": 16,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Gibt jeder Gruppe die Ursachenkarten: „Ordnet: Was passiert zuerst, was danach?“\nLässt nach 6 Minuten eine Gruppe legen und begründen.\nZeichnet an die Tafel einen Zahn mit Schmelz und erklärt: „Bakterien im Belag machen aus Zucker Säure. Die Säure holt Kalk aus dem Schmelz. Der Schmelz wächst nicht nach.“\nLässt den Lückentext ausfüllen.",
+    "kinder": "Ordnen die Karten und begründen.\nVergleichen mit der Tafel.\nFüllen Aufgabe 2 aus.\nFragen nach: „Darum soll man putzen?“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Ursachenkarten"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Timer, Tafel"
+     }
+    ],
+    "kommentar": "Die Wartezeit wird zur Erklärzeit. Die Kette zeigt, warum Belag entfernt und Säure ferngehalten werden muss.",
+    "auftrag": [
+     "6 Minuten",
+     "Ordnet die Karten in die richtige Reihenfolge.",
+     "In der Gruppe zu viert",
+     "Die Bilder auf den Karten",
+     "Alle fünf Karten liegen in einer Reihe.",
+     "Ihr erzählt die Reihe laut.",
+     "Ursachenkette"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt die Karten und liest sie laut vor."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Erklärt die Kette ohne Karten und benutzt das Wort „entkalkt“."
+     }
+    ]
+   },
+   {
+    "phase": "Abspülen, in Essig legen, hinschauen",
+    "min": 18,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch",
+     "Beobachten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Lässt je ein Kind das Ei unter dem Wasserhahn vorsichtig abspülen, ohne die freie Hälfte zu rubbeln.\nGibt jeder Gruppe das Glas mit Essig und sagt: „Legt das Ei ganz hinein. Schaut sofort und nach 2 und 5 Minuten. Nicht rühren, nicht schütteln.“\nFragt: „Wo seht ihr mehr Bläschen? Wann fing es an?“\nLässt das Ei nach 5 Minuten mit dem Löffel herausholen.",
+    "kinder": "Spülen, legen das Ei ins Glas und beobachten von oben und von der Seite.\nZeichnen die Bläschen in beide Eihälften.\nSchreiben ihre Beobachtung.\nHolen das Ei mit dem Löffel heraus und spülen es ab.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 Glas mit etwa 250 ml Speiseessig (5 Prozent), Löffel, Küchenpapier, Lupe"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Die Bläschen zeigen, dass Säure an der Schale arbeitet. Gezeichnet wird, was zu sehen ist, auch wenn es nicht zur Vermutung passt.",
+    "auftrag": [
+     "18 Minuten",
+     "Spült ab, legt das Ei in Essig, schaut und zeichnet.",
+     "In der Gruppe zu viert",
+     "Die Uhr und die Lupe",
+     "Beide Eihälften auf dem Blatt sind gezeichnet und ein Satz steht da.",
+     "Ihr vergleicht eure Zeichnungen.",
+     "Aufgabe 3 und 4"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zeichnet die Bläschen an beiden Hälften."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Notiert, nach welcher Zeit wo Bläschen kamen, und beschreibt den Unterschied in zwei Sätzen."
+     }
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Säureangriff",
+    "min": 4,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Ruft „Belag“ (mit den Fingern über den Arm krabbeln), „Zahnbürste“ (kräftig wischen), „Säure“ (sich klein machen).",
+    "kinder": "Bewegen sich zu den drei Wörtern.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "kein Material"
+     }
+    ],
+    "kommentar": "Kurze Entlastung nach dem genauen Hinschauen."
+   },
+   {
+    "phase": "Ist das Ei ein Zahn?",
+    "min": 15,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Stellt die Gläser nebeneinander und sammelt die Beobachtungen: „An welcher Hälfte waren mehr Bläschen?“ Nimmt auch abweichende Ergebnisse auf und fragt, woran es liegen kann.\nZeichnet zwei Spalten „gleich“ und „anders“ und fragt: „Was ist beim Ei wie beim Zahn, was nicht?“\nFragt: „Warum durfte eine Hälfte keine Zahnpasta bekommen?“ und „Wissen wir jetzt, dass es das Fluorid war?“",
+    "kinder": "Berichten ihre Beobachtung.\nSagen: „Gleich: hart, Säure greift an. Anders: kein Belag, Essig wirkt nicht wie ein Frühstück, Schale ist kein Schmelz.“\nBegründen die freie Hälfte: „Sonst sieht man den Unterschied nicht.“\nÜberlegen: Vielleicht schützt auch einfach die Schicht.\nSchreiben Aufgabe 5 und 6.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Gläser, Tafel"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Lösungen und Tafelbild"
+     }
+    ],
+    "kommentar": "Ein Modell zeigt nur einen Teil. Wer die Grenze benennt, lernt, was der Versuch belegt und was man aus anderem Wissen nimmt.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Nennt einen Unterschied zwischen Ei und Zahn."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Erklärt die freie Hälfte und plant eine neue Frage, zum Beispiel mit Creme statt Zahnpasta."
+     }
+    ]
+   },
+   {
+    "phase": "Meine Zahnregel",
+    "min": 11,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     5
+    ],
+    "lehrer": "Ergänzt Wissen, das der Versuch nicht zeigt: „Mindestens zweimal am Tag mit Fluorid-Zahnpasta putzen und wenig Süßes. Nach saurem Essen oder Trinken 30 Minuten warten.“\nSagt: „Schreibe eine Regel für deinen Tag mit ‚weil‘.“\nLässt das Partnerkind prüfen: Passt das Weil zur Regel?",
+    "kinder": "Schreiben eine Regel, zum Beispiel: „Ich putze abends nach dem Essen, weil der Belag sonst Säure macht.“\nLesen vor und prüfen.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Die Regel verbindet den Versuch mit dem Alltag. Die Wartezeit nach Saurem überrascht viele und wird begründet besprochen.",
+    "auftrag": [
+     "11 Minuten",
+     "Schreibe eine Zahnregel mit „weil“.",
+     "Allein, dann zu zweit",
+     "Die Tafel",
+     "Deine Regel hat ein „weil“.",
+     "Das Partnerkind prüft.",
+     "Aufgabe 7"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Ergänzt „Ich putze …, weil …“."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibt eine Regel für die Zeit nach saurem Essen mit Begründung."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Was wissen wir jetzt?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3,
+     5
+    ],
+    "lehrer": "Zeigt wieder das Ei vom Anfang: „Wie kann das Härteste ein Loch bekommen?“\nFragt: „Was würdest du jemandem sagen, der meint, Milchzähne braucht man nicht zu putzen?“\nDaumenprobe: „Ich kann erklären, wie ein Loch entsteht.“",
+    "kinder": "Antworten mit der Kette Belag, Bakterien, Zucker, Säure.\nSagen: „Auch Milchzähne können ein Loch bekommen, und sie halten den Platz frei.“\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Ei, Tafelbild"
+     }
+    ],
+    "kommentar": "Die Eingangsfrage wird mit eigenen Worten beantwortet."
+   }
+  ],
+  "material": "8 hart gekochte weiße Eier (6 und 2 Ersatz), abgekühlt\nJe Gruppe: 1 Tube oder Klecks Fluorid-Zahnpasta ohne Calciumcarbonat, Schale, Glas mit etwa 250 ml Speiseessig (5 Prozent), Löffel, Küchenpapier, Lupe, Bleistift\nZahnbild, Timer, Waschbecken",
+  "notizen": "Didaktischer Schwerpunkt\n– Kern: Säure greift harte Stoffe an, Putzen mit Fluorid-Zahnpasta schützt. Der Versuch zeigt das an einem Modell und hat Grenzen.\n– Fluorid als Schutz ist Wissen aus Quellen, nicht Ergebnis dieses Versuchs.\nDifferenzierung\n– Basis: Vermutung ankreuzen, Karten ordnen, beide Hälften zeichnen.\n– Erweitert: Beschreibung mit Zeit, Grenzen des Versuchs, neue Forschungsfrage.\nSicherheit\n– Keine Essigessenz, nur Speiseessig. Nichts vom Versuch essen. Essig nicht ins Gesicht, bei Spritzern im Auge sofort mit Wasser spülen.\n– Kinder mit Ei-Allergie fassen das Ei nicht an und übernehmen Uhr und Protokoll.\nWenn das Ergebnis nicht eindeutig ist\n– Nicht umdeuten. Fragen: War die Paste dick genug? Wurde sie ganz abgespült? Wurde die freie Hälfte berührt?\n– Vergleich mit dem Vorführei aus dem Probelauf, als Foto.\nFrühe Kinder\n– Mit der Lupe die Schale vor und nach dem Essig vergleichen und beschreiben.\nWenn die Zeit knapp wird\n– Zahnregel mündlich, Aufgabe 6 weglassen.",
+  "sachanalyse": "Wie ein Loch entsteht\n– Bakterien im Zahnbelag machen aus Zucker Säure, die den Zahn angreift [[iqkar]]\n– Entscheidend für Karies sind bakterienreiche Beläge, die Säure entkalkt den Zahn [[skkar]]\n– Der Zahnschmelz ist der härteste Stoff im Körper und wächst nicht nach [[kzbau]]\n– Unter dem Schmelz liegt das knochenähnliche Zahnbein, innen das Zahnmark mit Nerven [[iqzah]]\nVersuch mit dem Ei\n– Eine mit Fluorid-Zahnpasta eingeriebene Eihälfte wartet 15 Minuten, wird abgewaschen und kommt 5 Minuten in Essig, vorher wird vermutet [[mes 18]]\nSchutz\n– Mindestens zweimal täglich mit Fluorid-Zahnpasta putzen und wenig Süßes essen [[iqkar]]\n– Mit den ersten bleibenden Zähnen passt Junior- oder Erwachsenenzahnpasta [[bzflu]]\n– Nach sauren Lebensmitteln wartet man 30 Minuten mit dem Putzen [[bzgm18 4]]",
+  "lernvoraussetzungen": "Die Kinder putzen ihre Zähne und kennen das Wort Karies teilweise. Sie können Vermutungen ankreuzen, in Gruppen arbeiten und kurze Beobachtungen aufschreiben.",
+  "lv": {
+   "vw": [
+    {
+     "t": "eine Vermutung aufschreiben oder ankreuzen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "genau beobachten und zeichnen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "in Gruppen Aufgaben verteilen",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Karies kommt direkt vom Zucker."
+    },
+    {
+     "t": "Zahnschmelz ist so hart, dass ihm nichts schadet."
+    },
+    {
+     "t": "Der Versuch beweist, wie es im Mund ist."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Ankreuzen, Zeichnen, Karten in der Hand",
+     "art": "diff"
+    },
+    {
+     "t": "Grenzen des Modells und Folgefrage",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter Belag, Säure, entkalken, Modell",
+     "art": "sprache"
+    },
+    {
+     "t": "Versuch mit genau dieser Paste vorher ausprobieren",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann vor dem Versuch mit einem Grund das Ergebnis für beide Eihälften vermuten.",
+   "Der Schüler kann beim Ei-Versuch in der Gruppe genau und vergleichend die Bläschen an beiden Eihälften beobachten.",
+   "Der Schüler kann mit den fünf Ursachenkarten in der richtigen Reihenfolge erklären, wie durch Belag, Bakterien und Zucker ein Loch im Zahn entsteht.",
+   "Der Schüler kann im Vergleich von Ei und Zahn kritisch Grenzen des Modellversuchs benennen.",
+   "Der Schüler kann für den eigenen Tag mit Begründung aus dem Versuch eine Zahnregel ableiten."
+  ],
+  "vorher": [
+   {
+    "t": "Versuch mit genau dieser Zahnpasta und diesem Essig durchführen: Die freie Hälfte muss in den ersten 5 Minuten deutlich mehr Bläschen zeigen. Ein Foto davon machen.",
+    "tage": 5
+   },
+   {
+    "t": "Zutatenliste prüfen: Zahnpasta mit Fluorid und ohne Calciumcarbonat, weil dieses selbst im Essig sprudelt",
+    "tage": 6
+   },
+   {
+    "t": "Nach Ei-Allergien fragen",
+    "tage": 3
+   },
+   {
+    "t": "Eier hart kochen und abkühlen lassen, Gläser und Essig bereitstellen",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Rollenkarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Strich zeichnen",
+      "r": "",
+      "bild": "zeichen:schreiben"
+     },
+     {
+      "v": "bestreichen",
+      "r": "",
+      "bild": "zeichen:kleben"
+     },
+     {
+      "v": "abspülen",
+      "r": "",
+      "bild": "zeichen:waschen"
+     },
+     {
+      "v": "Uhr und Lupe",
+      "r": "",
+      "bild": "zeichen:lupe"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Ursachenkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Belag auf dem Zahn",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20100%20100%27%20fill%3D%27none%27%20stroke%3D%27%231f2533%27%20stroke-width%3D%271.4%27%3E%3Cpath%20d%3D%27M25%2020Q35%2010%2050%2020Q65%2010%2075%2020Q85%2035%2072%2055L68%2088Q62%2095%2058%2082L52%2062H48L42%2082Q38%2095%2032%2088L28%2055Q15%2035%2025%2020Z%27%20stroke-width%3D%273%27%2F%3E%3Cg%20fill%3D%27%231f2533%27%3E%3Ccircle%20cx%3D%2736%27%20cy%3D%2728%27%20r%3D%273%27%2F%3E%3Ccircle%20cx%3D%2750%27%20cy%3D%2733%27%20r%3D%273%27%2F%3E%3Ccircle%20cx%3D%2764%27%20cy%3D%2728%27%20r%3D%273%27%2F%3E%3Ccircle%20cx%3D%2744%27%20cy%3D%2742%27%20r%3D%273%27%2F%3E%3Ccircle%20cx%3D%2758%27%20cy%3D%2743%27%20r%3D%273%27%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E"
+     },
+     {
+      "v": "Bakterien im Belag",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20100%20100%27%20fill%3D%27none%27%20stroke%3D%27%231f2533%27%20stroke-width%3D%271.4%27%3E%3Cellipse%20cx%3D%2735%27%20cy%3D%2730%27%20rx%3D%2714%27%20ry%3D%278%27%20stroke-width%3D%273%27%2F%3E%3Cpath%20stroke-width%3D%272%27%20d%3D%27M21%2030l-7%205M49%2030l7%20-5%27%2F%3E%3Cellipse%20cx%3D%2765%27%20cy%3D%2755%27%20rx%3D%2714%27%20ry%3D%278%27%20stroke-width%3D%273%27%2F%3E%3Cpath%20stroke-width%3D%272%27%20d%3D%27M51%2055l-7%205M79%2055l7%20-5%27%2F%3E%3Cellipse%20cx%3D%2735%27%20cy%3D%2775%27%20rx%3D%2714%27%20ry%3D%278%27%20stroke-width%3D%273%27%2F%3E%3Cpath%20stroke-width%3D%272%27%20d%3D%27M21%2075l-7%205M49%2075l7%20-5%27%2F%3E%3C%2Fsvg%3E"
+     },
+     {
+      "v": "Zucker kommt dazu",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20100%20100%27%20fill%3D%27none%27%20stroke%3D%27%231f2533%27%20stroke-width%3D%271.4%27%3E%3Cpath%20stroke-width%3D%273%27%20d%3D%27M25%2040L45%2028H78V62L58%2076H25ZM25%2040H58V76M58%2040L78%2028%27%2F%3E%3C%2Fsvg%3E"
+     },
+     {
+      "v": "Säure entsteht",
+      "r": "",
+      "bild": "zeichen:wasser"
+     },
+     {
+      "v": "Der Schmelz wird entkalkt: Loch",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20100%20100%27%20fill%3D%27none%27%20stroke%3D%27%231f2533%27%20stroke-width%3D%271.4%27%3E%3Cpath%20d%3D%27M25%2020Q35%2010%2050%2020Q65%2010%2075%2020Q85%2035%2072%2055L68%2088Q62%2095%2058%2082L52%2062H48L42%2082Q38%2095%2032%2088L28%2055Q15%2035%2025%2020Z%27%20stroke-width%3D%273%27%2F%3E%3Ccircle%20cx%3D%2750%27%20cy%3D%2735%27%20r%3D%279%27%20fill%3D%27%231f2533%27%2F%3E%3C%2Fsvg%3E"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Lösungen und Tafelbild",
+    "art": "text",
+    "text": "Tafelbild: Belag + Bakterien + Zucker → Säure → Zahnschmelz wird entkalkt\nDagegen: mit Fluorid-Zahnpasta putzen, wenig Süßes\n\ngleich: hart und hell, Säure greift an\nanders: Eierschale ist kein Zahnschmelz, auf dem Ei leben keine Bakterien im Belag, Essig wirkt nicht wie Essen im Mund, das Ei liegt 5 Minuten ganz in der Säure\n\nOb es genau das Fluorid war, zeigt der Versuch nicht. Die Paste kann auch als Schicht abhalten."
+   }
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Forscherprotokoll",
+   "s": {
+    "titel": "Forscherprotokoll: Ei im Essig",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "typ": "text",
+     "text": "**Forscherfrage:** Schützt Zahnpasta die Eierschale vor Essig?",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false
+    },
+    {
+     "typ": "auswahl",
+     "anw": "Meine Vermutung: Was passiert im Essig?",
+     "text": "Kreuze an.\n- An beiden Hälften gibt es gleich viele Bläschen.\n+ An der Hälfte mit Zahnpasta gibt es weniger Bläschen.\n- Es passiert gar nichts.",
+     "nebeneinander": false
+    },
+    {
+     "typ": "lueckentext",
+     "anw": "Der Weg zum Loch",
+     "text": "Auf dem Zahn liegt [Belag]. Darin leben [Bakterien]. Sie machen aus [Zucker] eine [Säure]. Die Säure greift den [Zahnschmelz] an.",
+     "speicher": true,
+     "laenge": "gleich"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Zeichne die Bläschen in beide Hälften.",
+     "loesung": "Meist links weniger Bläschen als rechts.",
+     "niveau": 1,
+     "z": 0,
+     "lin": ""
+    },
+    {
+     "typ": "bild",
+     "src": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20200%20100%27%20fill%3D%27none%27%20stroke%3D%27%231f2533%27%20stroke-width%3D%271.4%27%3E%3Cpath%20d%3D%27M100%206C132%206%20148%2040%20148%2060C148%2082%20128%2096%20100%2096C72%2096%2052%2082%2052%2060C52%2040%2068%206%20100%206Z%27%2F%3E%3Cpath%20stroke-dasharray%3D%274%203%27%20d%3D%27M100%206V96%27%2F%3E%3C%2Fsvg%3E",
+     "ratio": 0.5,
+     "breite": 70,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "linke Hälfte: mit Zahnpasta, rechte Hälfte: ohne Zahnpasta"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Das habe ich gesehen:",
+     "loesung": "Beispiel: An der Hälfte ohne Zahnpasta stiegen mehr Bläschen auf.",
+     "niveau": 0,
+     "z": 2,
+     "lin": "4"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Was ist beim Ei anders als beim Zahn?",
+     "loesung": "Beispiel: Die Eierschale ist kein Zahnschmelz und auf ihr sitzt kein Belag mit Bakterien.",
+     "niveau": 2,
+     "z": 4,
+     "lin": "4"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Warum braucht der Versuch eine Hälfte ohne Zahnpasta? Was möchtest du als Nächstes prüfen?",
+     "loesung": "Nur so sieht man den Unterschied. Nächste Frage zum Beispiel: Schützt auch eine andere Creme?",
+     "niveau": 3,
+     "z": 5,
+     "lin": "4"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Meine Zahnregel mit „weil“:",
+     "loesung": "Beispiel: Ich putze abends, weil Bakterien im Belag aus Zucker Säure machen.",
+     "niveau": 0,
+     "z": 4,
+     "lin": "4"
+    }
+   ]
+  }
+ ]
+}

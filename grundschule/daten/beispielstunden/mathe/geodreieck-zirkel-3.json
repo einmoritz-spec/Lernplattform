@@ -1,0 +1,460 @@
+{
+ "thema": "mathe/geodreieck-zirkel",
+ "titel": "Schnurgerade oder wackelkrumm? Wir malen Fensterbilder",
+ "kurz": "Von der straffen Schnur zum Lineal: Die Kinder üben den Spinnengriff und verbinden Zeichen zu einem bunten Fensterbild aus geraden Linien.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Linien frei Hand und mit dem Lineal zeichnen und gerade von krummen Linien unterscheiden",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Raum und Form",
+   "quelle": {
+    "id": "th26-m-17",
+    "t": "Strecken, Flächen, ebene Figuren und Muster frei Hand sowie mit Hilfsmitteln zeichnen (u. a. mit Lineal, Geodreieck, Zirkel, Schablone, auf Rasterpapier), mit digitalen Mathematikwerkzeugen darstellen und passend bezeichnen"
+   }
+  },
+  "amk": [
+   "Mit mathematischen Objekten und Werkzeugen arbeiten",
+   "Mathematisch kommunizieren"
+  ],
+  "kinderziel": "Heute lerne ich, wie meine Linie schnurgerade wird.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an der Schnur und an zwei Spuren auf dem Boden",
+     "mass": "sicher",
+     "inhalt": "gerade und krumme Linien",
+     "op": "unterscheiden"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen und mit den Wörtern „gerade“ und „krumm“",
+     "erw": "mit einem Beispiel aus dem Klassenraum für jede der beiden Linienarten"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "zwischen zwei Punkten",
+     "mass": "mit festgehaltenem Lineal",
+     "inhalt": "gerade Linien",
+     "op": "zeichnen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mit mathematischen Objekten und Werkzeugen arbeiten"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Griff-Lineal drei Linien zwischen weit entfernten Punkten",
+     "erw": "sechs Linien und danach im leeren Fenster eigene Linien, sodass ein Dreieck und ein Viereck entstehen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Vergleich seiner beiden Probelinien",
+     "mass": "mit eigenen Worten oder durch Vormachen",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum die Linie mit dem Lineal gerade wird"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "durch Vormachen der Spinnenhand mit dem Satzanfang „Der Stift fährt …“",
+     "erw": "mit einem Satz, warum das Lineal nicht wackeln darf"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Die müde und die wache Schnur",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Erzählen",
+     "Vormachen"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Lässt zwei Kinder eine 3 m lange Schnur locker halten, sodass sie in Bögen auf dem Boden liegt: „Die Schnur ist müde. Wie sieht sie aus?“\nSagt „Jetzt wacht sie auf!“, die beiden ziehen sie straff. „Und jetzt?“ Führt die Wörter „krumm“ und „gerade“ mit Handzeichen ein: Schlangenarm und gestreckter Arm.\nZeigt auf die zwei Klebebandspuren am Boden: „Geht in zwei Reihen. Eine Reihe läuft die gerade Spur, eine die krumme. Dann tauscht ihr.“\nAlle zeichnen zum Schluss eine gerade und eine krumme Linie groß in die Luft.",
+    "kinder": "Beschreiben die Schnur, zum Beispiel „wie eine Schlange“, „ganz glatt“.\nSprechen „krumm“ und „gerade“ mit dem Handzeichen nach.\nBalancieren in zwei Reihen zu je 12 nacheinander über die Spuren und tauschen.\nZeichnen in die Luft und sitzen wieder.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Schnur, 3 m"
+     },
+     {
+      "typ": "frei",
+      "name": "Kreppband: eine gerade und eine krumme Spur, je 3 m"
+     }
+    ],
+    "kommentar": "Gerade und krumm werden zuerst mit dem ganzen Körper erlebt. Zwei Reihen verhindern langes Warten."
+   },
+   {
+    "phase": "Frei Hand und mit Lineal",
+    "min": 8,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Verteilt die Probekarten. Zeigt auf die obere Reihe: „Zwei Punkte. Fahr ohne Lineal mit dem Bleistift von Punkt zu Punkt.“\nZeigt das Lineal: „Unten darf dir das Lineal helfen. Probier es so, wie du denkst.“\nHält zwei Karten hoch: „Schau deine zwei Linien an. Welche ist gerade?“\nFragt: „Warum wird eine Linie krumm? Was macht das Lineal anders?“",
+    "kinder": "Zeichnen oben frei Hand, unten mit dem Lineal.\nVergleichen mit dem Nachbarkind und zeigen die geradere Linie.\nVermuten: „Meine Hand wackelt“, „Am Lineal kann der Stift nicht weg“, „Mein Lineal ist verrutscht.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Probekarten"
+     },
+     {
+      "typ": "frei",
+      "name": "je Kind 1 Bleistift und 1 Lineal"
+     }
+    ],
+    "kommentar": "Der eigene erste Versuch zeigt, wo es hakt, etwa beim Verrutschen. Daraus entsteht der Bedarf für den richtigen Griff.",
+    "auftrag": [
+     "5 Minuten",
+     "Zeichne oben ohne und unten mit Lineal von Punkt zu Punkt.",
+     "Jedes Kind für sich",
+     "Die Lehrkraft macht den Anfang groß an der Tafel vor",
+     "Fertig, wenn zwei Linien da sind.",
+     "Zeig beide Linien deinem Nachbarkind",
+     "Probekarte"
+    ]
+   },
+   {
+    "phase": "Die Lineal-Spinne",
+    "min": 8,
+    "soz": [
+     "kl",
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Vormachen",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Macht am Tafellineal oder unter der Kamera vor: „Meine Hand wird eine Spinne. Die Beine sind weit auseinander, der Körper sitzt in der Mitte vom Lineal.“\nSpricht den Spruch: „Spinne drauf, Stift dran, los!“\nLässt trocken üben: Spinne drücken, das Nachbarkind zieht sacht am Lineal.\nLässt auf der Rückseite der Probekarte zwei Punkte setzen und verbinden. Geht zuerst zu den Kindern, bei denen das Lineal rutscht.",
+    "kinder": "Spreizen die Finger auf dem Lineal und sprechen mit.\nPrüfen zu zweit: Hält die Spinne fest, wenn man sacht zieht?\nSetzen zwei Punkte, legen das Lineal an, lehnen den Stift an die Kante und ziehen die Linie.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Zeichenschritte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Probekarten, Rückseite"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafellineal oder Kamera"
+     }
+    ],
+    "kommentar": "Das Festhalten mit der freien Hand ist die eigentliche Schwierigkeit. Bild und Spruch machen den Griff merkbar.",
+    "auftrag": [
+     "5 Minuten",
+     "Halte das Lineal mit der Spinne und verbinde deine zwei Punkte.",
+     "Zu zweit, erst zieht eins, dann prüft das andere",
+     "Zeichenschritte an der Tafel",
+     "Fertig, wenn das Lineal nicht rutscht und die Linie an beiden Punkten ankommt.",
+     "Nachbarkind zieht sacht am Lineal",
+     "Spinnengriff"
+    ]
+   },
+   {
+    "phase": "Unser Fensterbild",
+    "min": 12,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Freiarbeit"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Zeigt eine Fensterkarte groß: „Am Rand warten Zeichen. Gleiche Zeichen sind Freunde. Verbinde sie mit dem Lineal.“\nZeigt an einem Paar: beide suchen, Lineal anlegen, Spinne, Stift.\nSagt: „Wenn alle Linien da sind, malst du die Felder bunt. Nimm für Nachbarfelder verschiedene Farben.“\nSetzt sich zu drei bis vier unsicheren Kindern und hält bei Bedarf das Lineal mit.",
+    "kinder": "Suchen die Zeichenpaare und zeigen sie mit zwei Fingern.\nVerbinden Paar für Paar mit dem Lineal.\nMalen die entstandenen Felder aus.\nSchreiben ihren Namen oder ihr Zeichen auf die Rückseite.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Fensterkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Fensterkarten Basis"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Leeres Fenster Erweitert"
+     },
+     {
+      "typ": "frei",
+      "name": "Buntstifte, 6 Griff-Lineale"
+     }
+    ],
+    "kommentar": "Die Zeichen am Rand geben Start und Ziel vor, so kann jedes Kind selbst prüfen, ob die Linie ankommt. Das Ausmalen fängt unterschiedliches Tempo auf.",
+    "auftrag": [
+     "12 Minuten",
+     "Verbinde gleiche Zeichen mit dem Lineal und male die Felder an.",
+     "Jedes Kind für sich",
+     "Zeichenschritte an der Tafel, Griff-Lineal",
+     "Fertig, wenn alle Zeichen einen Freund haben und die Felder bunt sind.",
+     "Jede Linie mit dem Finger nachfahren: Kommt sie an?",
+     "Fensterbild"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Fensterkarte mit 3 Zeichenpaaren und Griff-Lineal. Die Linien liegen weit auseinander."
+     },
+     {
+      "n": "Die meisten",
+      "t": "Fensterkarte mit 6 Zeichenpaaren."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Fensterkarte mit 6 Paaren, danach ein leeres Fenster: eigene Linien ziehen, sodass ein Dreieck und ein Viereck entstehen, und beide dick umfahren."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Kanten finden",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Präsentation",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Lässt die Fensterbilder in die Kreismitte legen: „Such dir ein Bild, das nicht deins ist. Fahr eine Linie mit dem Finger nach.“\nFragt: „Woher weißt du, dass sie gerade ist?“\n„Zeig mir im Raum eine gerade Kante und etwas Krummes.“\nHält eine krumme und eine gerade Linie hoch: „Welche habe ich mit Lineal gezeichnet? Was habe ich dabei mit der anderen Hand gemacht?“\nDaumenprobe: „Meine Spinne hält das Lineal fest.“",
+    "kinder": "Holen reihum ein Bild in vier Sechsergruppen und fahren eine Linie nach.\nAntworten: „Sie hat keine Kurven“, „Wie die straffe Schnur.“\nZeigen auf Tischkante, Fensterrahmen, Tafelrand, dann auf Uhr oder Tasche.\nMachen die Spinnenhand vor und zeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "die fertigen Fensterbilder"
+     }
+    ],
+    "kommentar": "Die Wörter gerade und krumm wandern vom Blatt in den Raum. Die Daumenprobe zeigt, wer den Griff noch üben muss."
+   }
+  ],
+  "material": "1 Schnur (3 m), Kreppband für zwei Bodenspuren\nJe Kind: Bleistift, Lineal (17 oder 30 cm), Buntstifte\n6 Lineale mit Griff (Basis), zum Beispiel ein Lineal mit fest aufgeklebtem Korken\nTafellineal oder Dokumentenkamera",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine gerade Linie entsteht, weil der Stift an einer festgehaltenen Kante fährt. Mehr soll heute nicht dazukommen: kein Messen, keine Fachbegriffe wie Strecke.\n– Frei Hand zu zeichnen ist nicht falsch. Es wird anders gebraucht, etwa zum Skizzieren.\nDifferenzierung\n– Basis: 3 weit auseinanderliegende Paare und Griff-Lineal.\n– Erweitert: 6 Paare und dazu das leere Fenster für ein eigenes Dreieck und Viereck.\nPlan B und frühe Kinder\n– Rutschen viele Lineale: unter jedes Lineal zwei Streifen Kreppband kleben, dann haftet es besser.\n– Wer früh fertig ist, dreht die Fensterkarte um, setzt selbst zwei Punktpaare und verbindet sie für das Nachbarkind.\nWenn die Zeit knapp wird\n– Die Felder nur teilweise ausmalen. Alle Linien zeichnen ist wichtiger.",
+  "sachanalyse": "Linien und Zeichnen\n– Zum Zeichnen gehört neben dem genauen Arbeiten mit Geräten auch das Zeichnen aus freier Hand, das oft Skizzieren heißt [[pkepkze]]\n– Kinder sollen lernen, dass eine Freihandzeichnung als Skizze taugt, für genaue Zeichnungen aber Geräte nötig sind [[pkepkze]]\n– Mit Lineal und Geodreieck gelingen ganz gerade Linien [[pkepkze]]\nDer Griff als Lernprozess\n– Die Hand, die nicht schreibt, muss das Gerät so halten, dass die andere zeichnen kann [[pkepkze]]\n– Der Umgang mit Zeichengeräten ist ein Lernprozess, anfänglicher Frust ist dabei normal [[pkepkze]]\nStufen zum Zeichnen\n– Hilfsmittel werden gestuft: erst freie Hand und Gitterpapier, Schablonen und Lineal, später Geodreieck und Zirkel [[pkcwze]]\n– Linien, Figuren und Muster sollen aus freier Hand und mit Hilfsmitteln gezeichnet werden [[pkcwze]]\n– Zeichnen kann geometrische Begriffe und die Raumvorstellung mit aufbauen [[pkepkze]]",
+  "lernvoraussetzungen": "Die Kinder halten einen Stift sicher, finden gleiche Zeichen und können einer vorgemachten Handlung folgen. Lesen ist nicht nötig. Das Lineal kennen viele nur vom Sehen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "gleiche Zeichen erkennen und zuordnen",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "einen Bleistift führen und an einem Punkt anhalten",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "eine vorgemachte Handhaltung nachahmen",
+     "kb": "selbst",
+     "tz": [
+      2,
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Das Lineal macht die Linie von allein gerade, auch wenn es nur locker aufliegt."
+    },
+    {
+     "t": "Gerade heißt nur waagerecht, eine schräge Linie gilt als krumm."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Griff-Lineal und weniger Punktpaare für Kinder mit feinmotorischem Förderbedarf",
+     "art": "diff"
+    },
+    {
+     "t": "Leeres Fenster mit eigener Planung für sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "„gerade“ und „krumm“ immer mit Handzeichen sprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Lineale vorher auf glatte, unbeschädigte Kanten prüfen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann an der Schnur und an zwei Spuren auf dem Boden sicher gerade und krumme Linien unterscheiden.",
+   "Der Schüler kann zwischen zwei Punkten mit festgehaltenem Lineal gerade Linien zeichnen.",
+   "Der Schüler kann beim Vergleich seiner beiden Probelinien mit eigenen Worten oder durch Vormachen erklären, warum die Linie mit dem Lineal gerade wird."
+  ],
+  "vorher": [
+   {
+    "t": "Probekarten, Fensterkarten und leere Fenster drucken und schneiden, am besten auf festem Papier",
+    "tage": 2
+   },
+   {
+    "t": "6 Griff-Lineale basteln und alle Lineale auf glatte Kanten prüfen",
+    "tage": 1
+   },
+   {
+    "t": "Zwei Kreppbandspuren von je 3 m auf den Boden kleben, eine gerade und eine in Bögen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Probekarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 24,
+    "liste": [
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 190 136'><rect x='1' y='1' width='188' height='134' fill='none' stroke='black' stroke-width='1' stroke-dasharray='4 4'/><circle cx='20' cy='32' r='6' fill='black'/><circle cx='170' cy='32' r='6' fill='black'/><path d='M10 68L180 68' stroke='black' stroke-width='1'/><circle cx='20' cy='104' r='5.5' fill='white' stroke='black' stroke-width='2'/><circle cx='170' cy='104' r='5.5' fill='white' stroke='black' stroke-width='2'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Zeichenschritte",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "1. Punkte suchen",
+      "r": "",
+      "bild": "zeichen:lupe"
+     },
+     {
+      "v": "2. Spinne auf das Lineal",
+      "r": "",
+      "bild": "zeichen:fuehlen"
+     },
+     {
+      "v": "3. Stift an die Kante",
+      "r": "",
+      "bild": "zeichen:schreiben"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Fensterkarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 18,
+    "liste": [
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 170'><rect x='2' y='2' width='236' height='166' fill='none' stroke='black' stroke-width='3'/><circle cx='15' cy='45' r='6' fill='black'/><circle cx='225' cy='70' r='6' fill='black'/><circle cx='15' cy='125' r='5.5' fill='white' stroke='black' stroke-width='2'/><circle cx='225' cy='105' r='5.5' fill='white' stroke='black' stroke-width='2'/><rect x='50' y='10' width='11' height='11' fill='black'/><rect x='80' y='150' width='11' height='11' fill='black'/><rect x='180' y='10' width='11' height='11' fill='white' stroke='black' stroke-width='2'/><rect x='145' y='150' width='11' height='11' fill='white' stroke='black' stroke-width='2'/><path d='M15 83L22 96L8 96Z' fill='black'/><path d='M120 148L127 161L113 161Z' fill='black'/><path d='M109 9L121 21M121 9L109 21' stroke='black' stroke-width='3'/><path d='M219 134L231 146M231 134L219 146' stroke='black' stroke-width='3'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Fensterkarten Basis",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "basis",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 170'><rect x='2' y='2' width='236' height='166' fill='none' stroke='black' stroke-width='3'/><circle cx='15' cy='45' r='6' fill='black'/><circle cx='225' cy='70' r='6' fill='black'/><circle cx='15' cy='125' r='5.5' fill='white' stroke='black' stroke-width='2'/><circle cx='225' cy='105' r='5.5' fill='white' stroke='black' stroke-width='2'/><rect x='50' y='10' width='11' height='11' fill='black'/><rect x='80' y='150' width='11' height='11' fill='black'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Leeres Fenster Erweitert",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "erw",
+    "saetze": 8,
+    "liste": [
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 170'><rect x='2' y='2' width='236' height='166' fill='none' stroke='black' stroke-width='3'/></svg>"
+     }
+    ]
+   }
+  ]
+ },
+ "blaetter": []
+}

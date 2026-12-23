@@ -1,0 +1,609 @@
+{
+ "thema": "werken/filzen",
+ "titel": "Geschrumpft! Unser Becherteppich aus Wolle",
+ "kurz": "Die Kinder filzen aus drei Lagen Wolle einen Untersetzer mit Motiv und messen mit dem Lineal, wie viel kleiner er geworden ist.",
+ "klasse": "2",
+ "dauer": 90,
+ "funktion": "Übung",
+ "plan": {
+  "grobziel": "Eine einfache bildhafte Fläche aus farbiger Wolle nass filzen und die Veränderung durch Messen nachweisen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-we-5",
+    "t": "~ das Trocken- oder Nassfilzen einer bildhaften Fläche oder eines einfachen Grundkörpers,"
+   }
+  },
+  "kinderziel": "Heute filze ich einen Becherteppich und messe, wie viel kleiner er wird.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Belegen der Fläche auf der Noppenfolie",
+     "mass": "gleichmäßig und ohne Löcher",
+     "inhalt": "drei Lagen Wollflöckchen über Kreuz",
+     "op": "legen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "I",
+    "daw": "ausfuehren",
+    "diff": {
+     "an": true,
+     "basis": "mit drei abgeteilten Wollhäufchen und der Legekarte mit Pfeilen",
+     "erw": "und die Wolle für die drei Lagen selbst einteilen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Seifenwasser, Gaze und den Händen",
+     "mass": "erst sanft und dann kräftig",
+     "inhalt": "eine feste Filzfläche mit Motiv",
+     "op": "herstellen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "daw": "ausfuehren",
+    "diff": {
+     "an": true,
+     "basis": "mit einem großen Motiv aus einer Form",
+     "erw": "mit einem eigenen Motiv aus zwei Farben"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit dem Lineal",
+     "mass": "auf ganze Zentimeter genau",
+     "inhalt": "die Seitenlänge des Filzes vor und nach dem Filzen",
+     "op": "messen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "I",
+    "daw": "praesentieren",
+    "diff": {
+     "an": true,
+     "basis": "an zwei Seiten des Quadrats",
+     "erw": "an allen vier Seiten, nachdem sie das Ergebnis vorher geschätzt haben"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit den eigenen Messzahlen",
+     "mass": "in einem Satz",
+     "inhalt": "",
+     "op": "beschreiben",
+     "nach": "wie sich die Fläche beim Filzen verändert hat"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "daw": "praesentieren",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satz „Mein Filz ist … Zentimeter kleiner.“",
+     "erw": "mit einer Vermutung, warum die Fläche kleiner wird"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Die geschrumpfte Socke",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Beobachten",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Legt zwei gleich gekaufte Wollsocken in die Mitte, eine davon heiß gewaschen. Wartet.\nFragt: „Die waren einmal ganz gleich. Was ist passiert?“\nGibt beide herum: „Fühlt und vergleicht.“\nHält die Aufgabe hoch: „Heute lassen wir Wolle mit Absicht schrumpfen. Jedes Kind filzt einen Becherteppich.“\nZeigt das Quadrat auf dem Blatt und fragt: „Wird dein Teppich am Ende genauso groß sein?“",
+    "kinder": "Vergleichen und vermuten: „Die ist kleiner“, „Die ist zu heiß gewaschen worden“, „Sie ist ganz hart und dick.“\nFühlen beide Socken.\nVermuten mit Daumen: größer, gleich oder kleiner.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "2 gleiche Wollsocken, eine heiß gewaschen"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Die Socke ist ein Alltagsrätsel und zeigt das Schrumpfen, bevor es selbst erlebt wird. Die Vermutung gibt dem späteren Messen ein Ziel."
+   },
+   {
+    "phase": "So geht es: Vormachen",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Legt die Schrittkarten an die Tafel und macht an einer kleinen Probe jeden Schritt vor: zupfen, längs legen, quer legen, längs legen, Motiv, Gaze, tropfen, streicheln.\nZupft dabei absichtlich eine zu dicke Flocke und fragt: „Was passiert wohl mit so einem Klumpen?“\nZeigt ein dünnes Loch im Licht: „Siehst du durch? Dann fehlt Wolle.“\nVereinbart das Zeichen für Stopp: eine erhobene Hand.",
+    "kinder": "Sehen zu und sprechen die Schritte mit.\nSagen: „Dünn zupfen, sonst wird es ein Knubbel.“\nPrüfen das Loch gegen das Fenster.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Schrittkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "Vorführmaterial: Noppenfolie, Wolle, Gaze, Sprühflasche"
+     }
+    ],
+    "kommentar": "Nassfilzen misslingt oft schon beim Legen. Das Vormachen zeigt den Fehler, bevor er passiert."
+   },
+   {
+    "phase": "Legen: dünn und über Kreuz",
+    "min": 18,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Lässt zuerst mit dem Lineal eine Seite des Quadrats messen und auf Seite 2 in die Spalte „vorher“ schreiben. Seite 2 bleibt trocken am Rand liegen.\nSagt: „Das Blatt kommt in die Hülle. Darauf legt ihr die Noppenfolie mit den vier Ecken genau auf das Quadrat.“\nGeht herum und hält Folie gegen das Licht: „Wo schimmert es noch durch?“\nBittet die Partnerkinder, sich nach jeder Lage gegenseitig anzusehen.",
+    "kinder": "Messen die Seite und schreiben 16 cm in die Tabelle.\nZupfen dünne Flöckchen und legen Lage 1 längs, Lage 2 quer, Lage 3 längs, bis zum Rand des Quadrats.\nLegen das Motiv obenauf.\nZeigen dem Partnerkind die Fläche: „Hast du Löcher gesehen?“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Legekarte"
+     },
+     {
+      "typ": "frei",
+      "name": "je Kind Noppenfolie 30 mal 30 cm, Klarsichthülle, etwa 10 g Wolle und Wollreste für das Motiv"
+     }
+    ],
+    "kommentar": "Die drei Richtungen lassen die Fasern aller Lagen ineinandergreifen. Das Partnerkind sieht Lücken, die man selbst übersieht.",
+    "auftrag": [
+     "18 Minuten",
+     "Miss das Quadrat und lege drei Lagen Wolle über Kreuz.",
+     "Jedes Kind für sich, das Partnerkind kontrolliert",
+     "Legekarte, Schrittkarten",
+     "Fertig, wenn man nirgends durchsieht und das Motiv liegt.",
+     "Partnerkind hält die Folie gegen das Licht",
+     "Schritte 1 bis 4 auf den Karten"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Bekommt die Wolle schon in drei Häufchen, eines für jede Lage, und legt nach der Legekarte mit den Pfeilen. Das Motiv ist eine große Form, zum Beispiel Sonne oder Herz."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Teilt die Wolle selbst ein, legt ein Motiv aus zwei Farben und schätzt auf dem Blatt, wie lang die Seite am Ende ist."
+     }
+    ]
+   },
+   {
+    "phase": "Filzen: streicheln, reiben, rollen",
+    "min": 25,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Gießt warmes Seifenwasser in die Sprühflaschen und gibt je Paar eine aus.\nSagt: „Gaze darauf. Jetzt tropfen, bis alles nass ist, dann flach drücken.“\nFührt nacheinander drei Stationen im Takt: 3 Minuten streicheln, 6 Minuten kräftig reiben, dann die Folie um ein Rundholz aufrollen und rollen.\nZählt mit: „50 Mal vor und zurück. Dann die Matte drehen, neu einrollen und wieder 50.“ Vier Seiten insgesamt.\nPrüft bei jedem Paar die Fingerprobe.",
+    "kinder": "Halten sich gegenseitig die Gaze fest und sprühen.\nStreicheln erst ganz sanft, dann reiben sie fester.\nRollen und zählen laut in Zehnern, drehen die Matte viermal.\nZupfen mit zwei Fingern an der Fläche: Geht eine Faser ab, rollen sie weiter.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Schrittkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "Sprühflaschen mit warmem Seifenwasser, Gaze, Handtücher, je Kind ein Rundholz oder Rohrstück"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Erst sanft, damit nichts verrutscht, dann kräftig. Das Zählen beim Rollen macht die Ausdauer sichtbar und übt nebenbei das Zählen in Zehnern.",
+    "auftrag": [
+     "25 Minuten",
+     "Filze deine Wolle zu einer festen Fläche.",
+     "Zu zweit, jedes Kind filzt sein eigenes Stück",
+     "Schrittkarten, Timer, Lehrkraft",
+     "Fertig, wenn sich keine Faser mehr abzupfen lässt.",
+     "Fingerprobe mit dem Partnerkind",
+     "Schritte 5 bis 8 auf den Karten"
+    ]
+   },
+   {
+    "phase": "Ausspülen und nachmessen",
+    "min": 12,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Beobachten",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Stellt zwei Eimer bereit, warm und kalt: „Spüle deinen Filz abwechselnd, bis kein Schaum mehr kommt.“\nZeigt das Ausdrücken im Handtuch und das Glattziehen.\nSagt: „Lege deinen Filz auf das Quadrat in der Hülle, in die linke obere Ecke. Miss Breite und Höhe.“\nHilft beim Ablesen: „Wo fängt dein Lineal an? Bei der Null.“",
+    "kinder": "Spülen, drücken im Handtuch aus und ziehen den Filz glatt.\nLegen ihn auf die Umrisslinie und sehen den Streifen, der frei bleibt.\nMessen und tragen die Zahlen ein, rechnen 16 minus die neue Länge.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "2 Eimer mit warmem und kaltem Wasser je Tischgruppe, Lineale"
+     }
+    ],
+    "kommentar": "Der freie Streifen neben dem Filz macht das Schrumpfen ohne Zahlen sichtbar. Die Zahlen machen es dann vergleichbar.",
+    "auftrag": [
+     "12 Minuten",
+     "Spüle den Filz und miss ihn nach.",
+     "Jedes Kind für sich, gespült wird zu zweit",
+     "Umrisslinie auf dem Blatt, Lineal",
+     "Fertig, wenn die Zahlen im Blatt stehen.",
+     "Partnerkind misst eine Seite nach",
+     "Messtabelle auf Seite 2"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Misst zwei Seiten, eine nach rechts und eine nach unten, und ergänzt den Satz auf dem Blatt."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Misst alle vier Seiten, vergleicht mit der Schätzung und schreibt eine Vermutung auf, warum der Filz kleiner ist."
+     }
+    ]
+   },
+   {
+    "phase": "Aufräumen",
+    "min": 8,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [],
+    "lehrer": "Verteilt Aufgaben je Tisch: Eimer leeren, Folien und Gaze ausspülen, Boden wischen, Filze mit Namensschild zum Trocknen auslegen.\nKontrolliert den Boden auf nasse Stellen.",
+    "kinder": "Übernehmen ihre Aufgabe.\nLegen den Filz mit Namensschild auf ein trockenes Handtuch.\nWaschen und trocknen die Hände.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Lappen, Eimer, Namensschilder, trockene Handtücher"
+     }
+    ],
+    "kommentar": "Feste Aufgaben je Tisch verhindern Gedränge am Waschbecken und nasse Stellen auf dem Boden."
+   },
+   {
+    "phase": "Reflexion: Wie viel kleiner?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Tafelbild entwickeln",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Schreibt die Zahlen „kleiner um 2, 3, 4, 5 cm“ an und lässt jedes Kind einen Strich bei seiner Zahl machen.\nFragt: „War deine Vermutung richtig? Und warum ist der Filz kleiner und dicker?“\nZeigt noch einmal die Socke: „Was ist hier passiert?“",
+    "kinder": "Machen ihren Strich.\nSagen: „Mein Filz ist 4 cm kleiner“ und „Die Fasern haben sich zusammengezogen und verhakt.“\nÜbertragen: „Die Socke ist auch verfilzt.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel mit Strichliste"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die Strichliste zeigt, dass alle Filze kleiner geworden sind, nur unterschiedlich stark. Die Socke schließt den Bogen."
+   }
+  ],
+  "material": "Je Kind: Noppenfolie 30 mal 30 cm, Gaze oder Tüll 30 mal 30 cm, Klarsichthülle, 2 Handtücher, Rundholz oder Rohrstück etwa 35 cm, etwa 10 g Märchenwolle zum Filzen und kleine Wollreste in Farben für das Motiv\nJe Paar: Sprühflasche, Lineal mit Zentimeterteilung\nJe Tischgruppe: 2 Eimer (warm, kalt), Lappen, Timer\nSeife: mild, zum Beispiel Olivenseife, gelöst in etwa 3 Litern handwarmem Wasser für die ganze Klasse\nGummihandschuhe für empfindliche Haut, Namensschilder, 2 Wollsocken, Vorführmaterial",
+  "notizen": "Didaktischer Schwerpunkt\n– Kern: Nasse Wolle wird durch Reiben zu einer festen Fläche und dabei kleiner.\n– Das Messen dient dem Beweis. Die Fläche wird nicht berechnet.\nDifferenzierung\n– Basis: abgeteilte Wollhäufchen, Legekarte, große Form, zwei Seiten messen.\n– Erweitert: eigenes Motiv aus zwei Farben, Schätzung, vier Seiten, Vermutung zur Ursache.\n– Alle legen, filzen und messen selbst.\nSicherheit\n– Wasser nur handwarm, mit der Hand prüfen. Seifenwasser nicht in Augen und Mund.\n– Bei Allergien oder wunder Haut Handschuhe. Nasse Stellen sofort wischen.\nBeim Messen\n– Der Rand von Filz ist wellig. Gemessen wird in der Mitte jeder Seite, auf ganze Zentimeter.\n– Zieht jemand den Filz stark in die Länge, ist das Maß größer. Alle ziehen nur sanft glatt.\nFrühe Kinder\n– Zweite kleine Probe aus Resten filzen oder dem Nachbartisch beim Zählen helfen.\nWenn die Zeit knapp wird\n– Nur zwei Seiten messen, die Strichliste entfällt, stattdessen zeigen alle mit den Fingern.",
+  "sachanalyse": "Wie Filz entsteht\n– Erst Feuchtigkeit, Wärme und Reiben zusammen verbinden die Haare von Tieren so, dass man sie nicht mehr entwirren kann [[lwlfilz]]\n– Wolle ist schon von selbst kraus [[spkraus]]\n– Schafwolle wird dafür am häufigsten genommen [[lwlfilz]]\nEine Fläche nass filzen\n– Arbeitsplatz mit Handtuch und Noppenfolie herrichten [[oot 34]]\n– Die Wolle wird in Flocken gezupft, die auf die Folie fallen [[oot 34]]\n– Die Fasern werden mit Seifenlauge besprüht und unter Noppenfolie erst kreisend gestreichelt, dann mit wachsender Kraft bearbeitet [[oot 34]]\n– Am Ende wird die Fläche mit klarem Wasser ausgespült [[oot 34]]\n– Nach dem Trocknen kann die Filzfläche zu einem Gebrauchsgegenstand werden [[oot 34]]\nMit allen Sinnen\n– Wollfasern lassen sich sehen, fühlen und riechen [[oot 34]]\n– In der 2. Schulstufe werden Materialien durch Betrachten und Fühlen erkundet, etwa der Weg vom Schaf zur Wolle [[oot 18]]",
+  "lernvoraussetzungen": "Die Kinder können mit dem Lineal auf ganze Zentimeter messen und zwei Zahlen bis 20 abziehen. Nach Schrittkarten mit Bildzeichen und kurzen Sätzen können sie arbeiten. Wolle haben sie schon angefasst.",
+  "lv": {
+   "vw": [
+    {
+     "t": "mit dem Lineal von der Null aus messen",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "Wörter wie längs und quer verstehen und zeigen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "zu zweit Material teilen und sich abwechseln",
+     "kb": "selbst",
+     "tz": [
+      1,
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Wolle bleibt beim Nasswerden genauso groß."
+    },
+    {
+     "t": "Festes Reiben von Anfang an macht den Filz schneller fertig."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Abgeteilte Wollhäufchen und Legekarte für Kinder, die viel Halt brauchen",
+     "art": "diff"
+    },
+    {
+     "t": "Schätzen und vier Seiten messen für sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter längs, quer, streicheln, reiben mit Handbewegung einführen",
+     "art": "sprache"
+    },
+    {
+     "t": "Wolle und Wasser vorher portionieren",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Selbst ein Probestück aus 16 mal 16 cm filzen: Die Seite muss danach deutlich kürzer sein, etwa 11 bis 13 cm, sonst mehr walken.",
+    "tage": 7
+   },
+   {
+    "t": "Eine reine Wollsocke ohne Waschschutz bei 60 Grad waschen und prüfen, ob sie sichtbar kleiner ist. Sonst ein geschrumpftes Teil aus Wolle mitbringen.",
+    "tage": 7
+   },
+   {
+    "t": "Nach Seifenallergien und Hautproblemen fragen",
+    "tage": 7
+   },
+   {
+    "t": "Blatt einseitig in Originalgröße drucken (ohne ‚An Seite anpassen‘), das Quadrat mit dem Lineal prüfen: 16 cm.",
+    "tage": 1
+   },
+   {
+    "t": "Je Kind 10 g Wolle abwiegen, für Basis in drei Häufchen teilen, Noppenfolie und Gaze zuschneiden",
+    "tage": 1
+   },
+   {
+    "t": "Seifenwasser ansetzen und warm in die Sprühflaschen füllen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Schrittkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 3,
+    "liste": [
+     {
+      "v": "1 Zupfen: dünne Flöckchen",
+      "r": "",
+      "bild": "zeichen:fuehlen"
+     },
+     {
+      "v": "2 Legen: längs",
+      "r": "",
+      "bild": "zeichen:pfeil"
+     },
+     {
+      "v": "3 Legen: quer, dann wieder längs",
+      "r": "",
+      "bild": "zeichen:pfeil"
+     },
+     {
+      "v": "4 Motiv obenauf",
+      "r": "",
+      "bild": "zeichen:malen"
+     },
+     {
+      "v": "5 Gaze darauf, Seifenwasser tropfen",
+      "r": "",
+      "bild": "zeichen:wasser"
+     },
+     {
+      "v": "6 Sanft streicheln, dann reiben",
+      "r": "",
+      "bild": "zeichen:fuehlen"
+     },
+     {
+      "v": "7 Rollen und zählen, viermal drehen",
+      "r": "",
+      "bild": "zeichen:bewegen"
+     },
+     {
+      "v": "8 Fingerprobe und ausspülen",
+      "r": "",
+      "bild": "zeichen:waschen"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Legekarte für drei Lagen",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "basis",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Lage 1: alle Flöckchen von links nach rechts",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' width='100' height='100'%3E%3Cg stroke='%23333' stroke-width='5' fill='none'%3E%3Cpath d='M10 25h75l-12-9m12 9l-12 9'/%3E%3Cpath d='M10 55h75l-12-9m12 9l-12 9'/%3E%3Cpath d='M10 85h75l-12-9m12 9l-12 9'/%3E%3C/g%3E%3C/svg%3E"
+     },
+     {
+      "v": "Lage 2: alle Flöckchen von oben nach unten",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' width='100' height='100'%3E%3Cg stroke='%23333' stroke-width='5' fill='none'%3E%3Cpath d='M25 10v75l-9-12m9 12l9-12'/%3E%3Cpath d='M55 10v75l-9-12m9 12l9-12'/%3E%3Cpath d='M85 10v75l-9-12m9 12l9-12'/%3E%3C/g%3E%3C/svg%3E"
+     },
+     {
+      "v": "Lage 3: wieder von links nach rechts",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' width='100' height='100'%3E%3Cg stroke='%23333' stroke-width='5' fill='none'%3E%3Cpath d='M10 25h75l-12-9m12 9l-12 9'/%3E%3Cpath d='M10 55h75l-12-9m12 9l-12 9'/%3E%3Cpath d='M10 85h75l-12-9m12 9l-12 9'/%3E%3C/g%3E%3C/svg%3E"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Unser Becherteppich\nWolle + warmes Seifenwasser + Reiben = Filz\nDer Filz ist kleiner als vorher.\nkleiner um   2 cm    3 cm    4 cm    5 cm\nStriche:"
+   }
+  ],
+  "ziele": [
+   "Die Schülerinnen und Schüler können beim Belegen der Fläche auf der Noppenfolie gleichmäßig und ohne Löcher drei Lagen Wollflöckchen über Kreuz legen.",
+   "Die Schülerinnen und Schüler können mit Seifenwasser, Gaze und den Händen erst sanft und dann kräftig eine feste Filzfläche mit Motiv herstellen.",
+   "Die Schülerinnen und Schüler können mit dem Lineal auf ganze Zentimeter genau die Seitenlänge des Filzes vor und nach dem Filzen messen.",
+   "Die Schülerinnen und Schüler können mit den eigenen Messzahlen in einem Satz beschreiben, wie sich die Fläche beim Filzen verändert hat."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Becherteppich messen",
+   "s": {
+    "titel": "Mein Becherteppich",
+    "groesse": 15,
+    "lin": "2"
+   },
+   "bs": [
+    {
+     "typ": "bild",
+     "src": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 182 162' width='182' height='162'%3E%3Crect x='11' y='1' width='160' height='160' fill='none' stroke='%23222' stroke-width='0.8' stroke-dasharray='5 3'/%3E%3Ctext x='91' y='78' font-family='sans-serif' font-size='9' text-anchor='middle' fill='%23888'%3EHier liegt deine Wolle.%3C/text%3E%3Ctext x='91' y='92' font-family='sans-serif' font-size='9' text-anchor='middle' fill='%23888'%3EJede Seite ist 16 cm lang.%3C/text%3E%3C/svg%3E",
+     "ratio": 0.8901,
+     "breite": 100
+    },
+    {
+     "typ": "umbruch"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Miss deinen Filz. Schreibe die Zahlen auf.",
+     "z": 0
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Seite",
+       "vorher",
+       "nachher",
+       "kleiner um"
+      ],
+      [
+       "nach rechts",
+       "",
+       "",
+       ""
+      ],
+      [
+       "nach unten",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 3,
+     "sp": 4,
+     "kopf": true,
+     "zh": 14
+    },
+    {
+     "typ": "lueckentext",
+     "anw": "Mein Satz:",
+     "text": "Mein Filz ist jetzt [3] cm kleiner.",
+     "speicher": false
+    },
+    {
+     "typ": "aufgabe",
+     "niveau": 3,
+     "anw": "Schätze vor dem Filzen: Wie viele Zentimeter ist eine Seite am Ende lang?",
+     "z": 1,
+     "lin": "2"
+    },
+    {
+     "typ": "aufgabe",
+     "niveau": 3,
+     "anw": "Miss auch die anderen zwei Seiten. Warum ist der Filz kleiner? Ich vermute:",
+     "loesung": "Zum Beispiel: Die Fasern haben sich verhakt und enger zusammengezogen.",
+     "z": 3,
+     "lin": "2"
+    },
+    {
+     "typ": "selbst",
+     "text": "So gut ist mein Teppich gelungen:",
+     "art": "smileys"
+    }
+   ]
+  }
+ ]
+}

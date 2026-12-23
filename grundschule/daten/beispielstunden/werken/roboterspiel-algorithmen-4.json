@@ -1,0 +1,699 @@
+{
+ "thema": "werken/roboterspiel-algorithmen",
+ "titel": "Unschlagbar mit Plan: Ein Flussdiagramm gewinnt das Steinespiel",
+ "kurz": "Die Kinder entdecken die Gewinnstrategie eines Steinespiels, schreiben sie als Flussdiagramm auf und lassen fremde Kinder sie ohne Nachdenken ausführen.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Eine Spielstrategie als Algorithmus mit Schleife und Bedingung im Flussdiagramm darstellen und prüfen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-we-17",
+    "t": "zur Visualisierung von Abläufen Hilfsmittel wie Flussdiagramme nutzen."
+   }
+  },
+  "kinderziel": "Heute schreibe ich ein Programm, mit dem jeder das Steinespiel gewinnt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "durch Spielen mit 3 bis 6 Steinen",
+     "mass": "zu zweit planvoll",
+     "inhalt": "die Verlustzahlen",
+     "op": "herausfinden"
+    },
+    "th": [
+     "sach",
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "daw": "erkundenT",
+    "diff": {
+     "an": true,
+     "basis": "mit Steinen in Dreierhäufchen zum Mitlegen",
+     "erw": "für die Regel „1 bis 3 Steine“ mit einer Vorhersage für 12 Steine"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Oval, Rechteck, Raute und Pfeilen",
+     "mass": "eindeutig",
+     "inhalt": "die Gewinnstrategie als Flussdiagramm",
+     "op": "darstellen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "daw": "konstruieren",
+    "diff": {
+     "an": true,
+     "basis": "durch Ordnen fertiger Symbolkarten",
+     "erw": "als eigenes Diagramm für die Regel „1 bis 3 Steine“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "im Turnier mit einem fremden Kind",
+     "mass": "genau an der fehlerhaften Stelle",
+     "inhalt": "das eigene Programm",
+     "op": "verbessern"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "II",
+    "daw": "konstruieren",
+    "diff": {
+     "an": true,
+     "basis": "durch Tauschen einer falschen Symbolkarte",
+     "erw": "mit der Begründung, bei welcher Steinzahl der Fehler wirkt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am fertigen Diagramm",
+     "mass": "mit den Verlustzahlen",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum der Papiercomputer immer gewinnt"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "daw": "praesentierenT",
+    "diff": {
+     "an": true,
+     "basis": "mit den drei Häufchen aus je drei Steinen",
+     "erw": "für beide Regeln mit der Summe aus beiden Zügen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Spiel mit dem Papiercomputer",
+     "mass": "richtig",
+     "inhalt": "Eingabe, Verarbeitung und Ausgabe",
+     "op": "zuordnen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "daw": "praesentierenT",
+    "diff": {
+     "an": true,
+     "basis": "mit drei Wortkarten am gelegten Diagramm",
+     "erw": "mit einem weiteren Beispiel aus dem Alltag"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Dreimal verloren",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Lernspiel",
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt 10 große Steine unter die Dokumentenkamera und erklärt nur die Regel.\nSpielt nacheinander gegen drei Kinder, beginnt jedes Mal und nimmt 1. Danach immer so viele, dass mit dem Zug des Kindes zusammen 3 verschwinden.\nSagt nichts zur Strategie. Fragt: „Habe ich Glück gehabt?“\nNennt die Werkaufgabe: „Ihr baut einen Computer aus Papier, der genauso gewinnt. Wer ihn bedient, muss nicht nachdenken.“",
+    "kinder": "Spielen gegen die Lehrkraft und verlieren.\nVermuten: „Sie fängt an“, „Sie rechnet“, „Am Ende bleiben immer drei“.\nFormulieren die Frage: „Wie gewinnt man sicher?“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "10 große Spielsteine, Dokumentenkamera"
+     }
+    ],
+    "kommentar": "Das dreimalige Verlieren weckt den Ehrgeiz. Es ist fair, weil die Kinder die Strategie selbst finden werden."
+   },
+   {
+    "phase": "Forschen: Von hinten anfangen",
+    "min": 18,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden",
+     "Aufgaben bearbeiten",
+     "Mathekonferenz"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Gibt jedem Paar 10 Steine und die Spielkarte.\nSagt: „10 ist zu viel zum Überblicken. Spielt mit 3, dann mit 4, 5, 6. Wer dran ist: kann er sicher gewinnen?“\nFragt beim Herumgehen: „Zeig mir bei 3 beide Züge. Was passiert?“ und „Wie viele willst du bei 4 liegen lassen?“\nNach zehn Minuten: Vierergruppen vergleichen und sagen 7, 8, 9 und 10 voraus, dann prüfen.",
+    "kinder": "Spielen kleine Spiele, probieren jeden Zug und tragen ja oder nein ein.\nEntdecken: „Bei 3 verliere ich immer.“ „Ich muss dem anderen 3 lassen.“\nSagen voraus: „Bei 9 verliert, wer dran ist“ und prüfen am Tisch.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Spielkarte, Tabelle"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar 10 Steine"
+     }
+    ],
+    "kommentar": "Kleine Zahlen lassen sich vollständig durchprobieren. Von dort aus wird die Regel begründbar, statt geraten zu werden.",
+    "auftrag": [
+     "18 Minuten",
+     "Findet heraus, bei welchen Steinzahlen ihr sicher gewinnt.",
+     "Zu zweit, nach zehn Minuten zu viert",
+     "Steine zum Mitlegen, Tabelle",
+     "Fertig, wenn die Tabelle bis 9 gefüllt ist",
+     "Vergleich in der Vierergruppe, Probe am Tisch",
+     "Verlustzahlen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt die Steine in Dreierhäufchen und spielt jede Zahl zweimal."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Sagt nach 6 voraus, was bei 12 gilt, und beginnt mit der Regel „1 bis 3 Steine“."
+     }
+    ]
+   },
+   {
+    "phase": "Das Programm: Flussdiagramm legen und aufschreiben",
+    "min": 22,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Vormachen",
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Zeigt an drei Karten: Oval für Start und Ende, Rechteck für eine Anweisung, Raute für eine Frage. Erklärt den Rückpfeil: Er heißt „wiederhole“.\nStellt die Bedingung: „Nichts darf man sich dazudenken. Wer die Karte liest, rechnet nicht.“\nLässt ① bis ④ eintragen und das Paar einmal selbst danach spielen.\nFragt: „Was tut dein Computer, wenn der Gegner 2 nimmt?“",
+    "kinder": "Füllen das Diagramm aus und spielen es durch: Ein Kind liest, das andere nimmt genau die genannten Steine.\nPrüfen beide Wege der Raute.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Spielkarte, Flussdiagramm"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Symbolkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die Raute zwingt dazu, beide Möglichkeiten des Gegners zu bedenken. Der Selbsttest deckt Lücken auf, bevor Fremde spielen.",
+    "auftrag": [
+     "22 Minuten",
+     "Schreibt ein Programm, das immer gewinnt.",
+     "Zu zweit, erst legen oder füllen, dann selbst testen",
+     "Tafelbild mit den Zeichen, Steine",
+     "Fertig, wenn beide Wege der Raute einmal gespielt sind",
+     "Probespiel im Paar",
+     "Papiercomputer"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Ordnet die fertigen Symbolkarten zum Diagramm, schiebt beim Lesen Steine weg und überträgt dann ① bis ④."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Füllt ① bis ④ aus und entwirft auf Seite 2 das Programm für „1 bis 3 Steine“."
+     }
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Wir sind das Programm",
+    "min": 4,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Ruft: „Oval“ (Arme rund über dem Kopf), „Rechteck“ (Arme eckig), „Raute“ (Hände und Füße zur Spitze). Wird schneller.",
+    "kinder": "Stehen auf und formen die Zeichen mit dem Körper.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Freiraum am Platz"
+     }
+    ],
+    "kommentar": "Lockert nach langem Sitzen und festigt die drei Zeichen."
+   },
+   {
+    "phase": "Turnier: Nur die Karte entscheidet",
+    "min": 20,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Lernspiel",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Stellt je zwei Paare zusammen und verteilt die Rollen: Ein Kind von Paar B ist Computer und führt nur die Karte von Paar A aus. Ein Kind von Paar A spielt gegen ihn. Die beiden anderen prüfen: Finger auf dem Diagramm, Steine zählen.\n„Der Computer beginnt. Er darf nichts ergänzen und nichts verbessern.“\nNach zwei Spielen tauschen die Paare. Verliert eine Karte, wird die Stelle mit Bleistift markiert, geändert und neu getestet.\nPaare mit unschlagbarer Karte wechseln den Gegner.",
+    "kinder": "Spielen, führen die Karte wörtlich aus und protokollieren.\nVersuchen, die fremde Karte mit anderen Zügen zu schlagen.\nSuchen bei einer Niederlage gemeinsam die Stelle und bessern aus.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Spielkarte, Turnierprotokoll"
+     },
+     {
+      "typ": "frei",
+      "name": "je Vierergruppe 10 Steine"
+     }
+    ],
+    "kommentar": "Ein fremdes Kind deckt jede Ungenauigkeit auf. Der Fehler gehört zum Programm, nicht zur Person.",
+    "auftrag": [
+     "20 Minuten",
+     "Testet die fremde Karte und verbessert eure.",
+     "Zwei Paare, vier feste Rollen",
+     "Turnierprotokoll",
+     "Fertig nach vier Spielen und einer geprüften Änderung oder Bestätigung",
+     "Die Karte gewinnt gegen jeden Zug",
+     "Turnier"
+    ]
+   },
+   {
+    "phase": "Ist der Papiercomputer schlau?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     4,
+     5
+    ],
+    "lehrer": "Hält eine Karte hoch: „Sie hat jedes Spiel gewonnen. Ist das Papier schlau?“\nFragt: „Wer hat sich das Gewinnen ausgedacht?“\nSchreibt Eingabe, Verarbeitung, Ausgabe an: „Was ist in unserem Spiel was?“\nFragt nach echten Geräten: „Wo entscheidet eine Maschine nach Wenn-dann?“",
+    "kinder": "Urteilen mit Grund: „Nein, sie tut nur, was da steht“, „Schlau waren wir beim Ausdenken“.\nOrdnen zu: Zug des Gegners ist die Eingabe, die Frage in der Raute die Verarbeitung, die genommenen Steine die Ausgabe.\nNennen zum Beispiel eine Automatiktür.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Das Gespräch trennt die Leistung der Kinder vom bloßen Ausführen. So bekommt das EVA-Prinzip einen erlebten Inhalt.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt die drei Wortkarten an die passenden Stellen des gelegten Diagramms."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Nennt ein Gerät mit Eingabe, Verarbeitung und Ausgabe und begründet die Zuordnung."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Warum immer drei?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Präsentation",
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Legt 10 Steine in die Mitte: einen einzeln, dann drei Häufchen zu drei. „Erklärt damit euer Programm.“\nLässt ein Profi-Paar die neuen Verlustzahlen nennen: „Was ändert sich, was bleibt?“\nBlitzlicht: „Unser Fehler war …“\nDaumenprobe: „Ich kann eine Strategie so aufschreiben, dass andere sie ohne mich ausführen.“",
+    "kinder": "Erklären an den Häufchen: „Erst nehme ich 1, dann wird jedes Häufchen zusammen leer.“\nProfis: „Jetzt sind es Vierer.“\nNennen einen eigenen Fehler und zeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "10 große Spielsteine"
+     }
+    ],
+    "kommentar": "Das Legen macht die Begründung sichtbar. Wer beim Schreiben noch unsicher war, kann hier am Material folgen."
+   }
+  ],
+  "material": "10 große Steine für die Vorführung, Dokumentenkamera\n12 Paare: je 10 Muggelsteine oder Knöpfe, 1 Bleistift\n6 Sätze Symbolkarten in Umschlägen (für Basispaare, Ersatz für andere)\nTafel für Zeichen und EVA",
+  "notizen": "Didaktischer Schwerpunkt\n– Kern: Eine Strategie ist ein Algorithmus, wenn sie so eindeutig aufgeschrieben ist, dass jemand ohne Nachdenken damit gewinnt.\n– Gewinnen ist nur die Probe. Gearbeitet wird an Eindeutigkeit, Bedingung und Schleife.\nWarum es klappt\n– Der Computer beginnt und nimmt 1, es bleiben 9. Danach verschwinden je Runde 3 Steine: 6, 3, 0.\n– Bei 1 bis 3 Steinen nimmt er zuerst 2 (es bleiben 8), dann 4 minus die Zahl des Gegners.\nDifferenzierung\n– Basis: Dreierhäufchen, fertige Symbolkarten ordnen.\n– Erweitert: Regel „1 bis 3 Steine“, eigenes Diagramm, Vorhersage für 12.\n– Alle spielen, führen aus und prüfen.\nHilfe bei Stillstand\n– „Spielt mit 3 Steinen. Probiert beide Züge.“ Die Lösung wird nicht verraten.\nWenn die Zeit knapp wird\n– Turnier mit zwei statt vier Spielen. Das EVA-Gespräch auf drei Fragen kürzen.\nWer früher fertig ist\n– Prüft, was mit 11 oder 12 Steinen geschieht: Wer sollte beginnen?",
+  "sachanalyse": "Algorithmus\n– Eine Vorschrift heißt Algorithmus, wenn jeder Schritt eindeutig ist und nach endlich vielen Schritten ein Ergebnis da ist [[giprim]]\n– Spielregeln sind Algorithmen, die Kinder schon kennen [[giprim]]\nBausteine des Programms\n– Eine Schleife lässt Anweisungen mehrmals nacheinander ausführen [[pkedform 5]]\n– Eine Anweisung mit Bedingung wird nur ausgeführt, wenn die Bedingung zutrifft [[orwiki]]\n– Im Flussdiagramm steht die Ellipse für Anfang und Ende, das Rechteck für eine Anweisung und die Raute für eine Entscheidung [[inffluss]]\n– Pfeile verbinden die Zeichen in der richtigen Reihenfolge [[inffluss]]\nPrüfen und Einordnen\n– Fehler lassen sich suchen, indem man bis zum ersten falschen Schritt geht, ändert und erneut testet [[csukr]]\n– Geräte arbeiten nach dem Prinzip Eingabe, Verarbeitung, Ausgabe [[lpwe26 20]]",
+  "lernvoraussetzungen": "Die Kinder kennen die Dreierreihe und halten Spielregeln ein. Sie haben schon Anweisungen nacheinander befolgt. Flussdiagramme müssen nicht bekannt sein.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Zahlen bis 12 zerlegen und die Dreier- und Viererreihe nutzen",
+     "kb": "sach",
+     "tz": [
+      1,
+      4
+     ]
+    },
+    {
+     "t": "eine Regel Schritt für Schritt befolgen",
+     "kb": "methode",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "beim Verlieren ruhig bleiben und weiterforschen",
+     "kb": "selbst",
+     "tz": [
+      1,
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Gewinnen hängt beim Steinespiel vom Glück ab."
+    },
+    {
+     "t": "Wer die meisten Steine nimmt, ist im Vorteil."
+    },
+    {
+     "t": "Der Leser der Anleitung weiß schon, was gemeint ist."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Symbolkarten und Dreierhäufchen für Kinder mit Unterstützungsbedarf",
+     "art": "diff"
+    },
+    {
+     "t": "Neue Spielregel mit eigenem Diagramm für schnelle Paare",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter Start, Anweisung, Frage, wiederhole an der Tafel",
+     "art": "sprache"
+    },
+    {
+     "t": "Symbolkarten in Umschlägen vorbereiten",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Das Spiel selbst mehrmals spielen, bis die Züge ohne Zögern sitzen",
+    "tage": 2
+   },
+   {
+    "t": "6 Sätze Symbolkarten schneiden und in Umschläge stecken",
+    "tage": 1
+   },
+   {
+    "t": "12 Säckchen mit je 10 Steinen abzählen, Spielkarte doppelseitig kopieren",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Symbolkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "basis",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Start",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='%231e2633' stroke-width='3' stroke-linejoin='round' stroke-linecap='round'><ellipse cx='50' cy='50' rx='44' ry='26'/></svg>"
+     },
+     {
+      "v": "Nimm 1 Stein.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='%231e2633' stroke-width='3' stroke-linejoin='round' stroke-linecap='round'><path d='M8 26h84v48H8z'/></svg>",
+      "n": 2
+     },
+     {
+      "v": "Der Gegner nimmt 1 oder 2 Steine.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='%231e2633' stroke-width='3' stroke-linejoin='round' stroke-linecap='round'><path d='M8 26h84v48H8z'/></svg>"
+     },
+     {
+      "v": "Nimmt der Gegner 1? ja / nein",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='%231e2633' stroke-width='3' stroke-linejoin='round' stroke-linecap='round'><path d='M50 8l44 42-44 42L6 50z'/></svg>"
+     },
+     {
+      "v": "Nimm 2 Steine.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='%231e2633' stroke-width='3' stroke-linejoin='round' stroke-linecap='round'><path d='M8 26h84v48H8z'/></svg>"
+     },
+     {
+      "v": "Liegt noch ein Stein da? ja / nein",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='%231e2633' stroke-width='3' stroke-linejoin='round' stroke-linecap='round'><path d='M50 8l44 42-44 42L6 50z'/></svg>"
+     },
+     {
+      "v": "Ende: gewonnen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='%231e2633' stroke-width='3' stroke-linejoin='round' stroke-linecap='round'><ellipse cx='50' cy='50' rx='44' ry='26'/></svg>"
+     },
+     {
+      "v": "Pfeil",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='%231e2633' stroke-width='3' stroke-linejoin='round' stroke-linecap='round'><path d='M10 50h72M66 34l18 16-18 16'/></svg>",
+      "n": 9
+     },
+     {
+      "v": "ja",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='%231e2633' stroke-width='3' stroke-linejoin='round' stroke-linecap='round'><path d='M10 50h72M66 34l18 16-18 16'/></svg>",
+      "n": 2
+     },
+     {
+      "v": "nein",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='%231e2633' stroke-width='3' stroke-linejoin='round' stroke-linecap='round'><path d='M10 50h72M66 34l18 16-18 16'/></svg>",
+      "n": 2
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Unser Papiercomputer\nOval: Start und Ende\nRechteck: Anweisung\nRaute: Frage mit ja und nein\nPfeil zurück: wiederhole\n\nEingabe: Zug des Gegners\nVerarbeitung: Frage in der Raute\nAusgabe: die genommenen Steine"
+   }
+  ],
+  "ziele": [
+   "Die Schülerinnen und Schüler können durch Spielen mit 3 bis 6 Steinen zu zweit planvoll die Verlustzahlen herausfinden.",
+   "Die Schülerinnen und Schüler können mit Oval, Rechteck, Raute und Pfeilen eindeutig die Gewinnstrategie als Flussdiagramm darstellen.",
+   "Die Schülerinnen und Schüler können im Turnier mit einem fremden Kind genau an der fehlerhaften Stelle das eigene Programm verbessern.",
+   "Die Schülerinnen und Schüler können am fertigen Diagramm mit den Verlustzahlen begründen, warum der Papiercomputer immer gewinnt.",
+   "Die Schülerinnen und Schüler können am Spiel mit dem Papiercomputer richtig Eingabe, Verarbeitung und Ausgabe zuordnen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Papiercomputer",
+   "s": {
+    "titel": "Spielkarte Papiercomputer",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "typ": "text",
+     "text": "**Regel:** 10 Steine. Abwechselnd 1 oder 2 nehmen. Wer den letzten nimmt, gewinnt.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false
+    },
+    {
+     "typ": "text",
+     "text": "**Forschen:** Du bist dran. Kannst du sicher gewinnen? Schreibe ja oder nein.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Steine",
+       "1",
+       "2",
+       "3",
+       "4",
+       "5",
+       "6",
+       "7",
+       "8",
+       "9"
+      ],
+      [
+       "sicher gewinnen?",
+       "[ja]",
+       "[ja]",
+       "[nein]",
+       "[ja]",
+       "[ja]",
+       "[nein]",
+       "[ja]",
+       "[ja]",
+       "[nein]"
+      ]
+     ],
+     "zl": 2,
+     "sp": 10,
+     "kopf": true,
+     "zh": 11,
+     "align": "mitte",
+     "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "grau",
+     "kopfSp": true
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Bei diesen Zahlen verliere ich, wenn ich dran bin und der andere gut spielt:",
+     "loesung": "3, 6, 9. Das sind die Zahlen der Dreierreihe.",
+     "niveau": 0,
+     "z": 1,
+     "lin": ""
+    },
+    {
+     "typ": "text",
+     "text": "**Programm:** Fülle ① bis ④ so aus, dass der Computer immer gewinnt. Er beginnt.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false
+    },
+    {
+     "typ": "bild",
+     "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 405' fill='none' stroke='%231e2633' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'><ellipse cx='200' cy='20' rx='55' ry='17'/><path d='M110 58h180v30H110zM110 108h180v30H110zM200 158l105 30-105 30-105-30zM20 238h150v30H20zM230 238h150v30H230zM200 290l105 30-105 30-105-30z'/><ellipse cx='200' cy='385' rx='65' ry='17'/><path d='M200 37v21M200 88v20M200 138v20M95 188v50M305 188v50M95 268v8h105v14M305 268v8H200M200 350v18M95 320H8V123h102'/><path d='M196 51l4 7 4-7M196 101l4 7 4-7M196 151l4 7 4-7M91 231l4 7 4-7M301 231l4 7 4-7M196 283l4 7 4-7M196 361l4 7 4-7M103 119l7 4-7 4'/><g fill='%231e2633' stroke='none' font-size='14' text-anchor='middle'><text x='200' y='25'>Start</text><text x='200' y='78'>%E2%91%A0 Nimm ___ Stein(e)</text><text x='200' y='128'>Der Gegner nimmt</text><text x='200' y='193'>%E2%91%A1 Nimmt er ___ %3F</text><text x='95' y='258'>%E2%91%A2 Nimm ___</text><text x='305' y='258'>%E2%91%A3 Nimm ___</text><text x='200' y='325'>Noch Steine da%3F</text><text x='200' y='390'>Gewonnen</text><text x='75' y='182'>ja</text><text x='325' y='182'>nein</text><text x='75' y='312'>ja</text><text x='222' y='363'>nein</text></g></svg>",
+     "ratio": 1.0125,
+     "breite": 62,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": ""
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Schreibe deine Einträge für ① bis ④ auf.",
+     "loesung": "① 1 Stein. ② Nimmt er 1? ③ ja: Nimm 2. ④ nein: Nimm 1.",
+     "niveau": 0,
+     "z": 2,
+     "lin": ""
+    },
+    {
+     "typ": "umbruch"
+    },
+    {
+     "typ": "text",
+     "text": "**Turnierprotokoll:** Ein fremdes Kind führt nur aus, was auf deiner Karte steht.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Spiel",
+       "Wer hat gewonnen?",
+       "An welcher Stelle hakt es?"
+      ],
+      [
+       "1",
+       "",
+       ""
+      ],
+      [
+       "2",
+       "",
+       ""
+      ],
+      [
+       "3",
+       "",
+       ""
+      ]
+     ],
+     "zl": 4,
+     "sp": 3,
+     "kopf": true,
+     "zh": 13,
+     "align": "mitte",
+     "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "grau",
+     "kopfSp": true
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Das habe ich an meiner Karte geändert:",
+     "loesung": "Beispiel: Bei ③ stand 1. Jetzt steht dort 2, damit immer 3 Steine zusammen verschwinden.",
+     "niveau": 0,
+     "z": 2,
+     "lin": ""
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Warum gewinnt die Karte immer? Erkläre mit der Zahl 3.",
+     "loesung": "Nach dem ersten Zug liegen 9 Steine. Gegner und Computer nehmen zusammen immer 3. So bleiben 6, dann 3, dann 0, und den letzten Stein nimmt der Computer.",
+     "niveau": 0,
+     "z": 3,
+     "lin": ""
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "**Für Profis:** Jetzt darf man 1, 2 oder 3 Steine nehmen. Finde die Verlustzahlen und schreibe ein neues Programm für 10 Steine.",
+     "loesung": "Verlustzahlen: 4 und 8. Programm: Nimm am Anfang 2 Steine. Wiederhole, bis kein Stein mehr da ist: Der Gegner nimmt. Nimm 4 minus seine Zahl.",
+     "niveau": 3,
+     "z": 5,
+     "lin": ""
+    }
+   ]
+  }
+ ]
+}

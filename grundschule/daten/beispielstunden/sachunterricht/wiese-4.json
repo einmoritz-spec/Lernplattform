@@ -1,0 +1,859 @@
+{
+ "thema": "sachunterricht/wiese",
+ "titel": "Nicht alles auf einmal! Euer Mähplan für ein Stück Schulwiese",
+ "kurz": "Die Kinder planen über Jahre, wann welche Hälfte einer Wiese gemäht wird, verteidigen ihren Plan und schreiben der Schulleitung.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Pflegemaßnahmen für eine artenreiche Wiese planen und gegen andere Wünsche begründen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-2",
+    "t": "Maßnahmen zur artgerechten Haltung und zum verantwortungsvollen Umgang ableiten,"
+   }
+  },
+  "kinderziel": "Heute plane ich, wie aus Rasen eine bunte Wiese werden kann.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit den Forscherkarten",
+     "mass": "richtig",
+     "inhalt": "drei Bedingungen für eine artenreiche Wiese",
+     "op": "nennen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit zwei Karten und den Wörtern mager, Heu und selten",
+     "erw": "mit eigenen Worten ohne die Karten"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "auf dem Geländeplan",
+     "mass": "nach den Regeln",
+     "inhalt": "eine Fläche in Spielrasen und zwei Wiesenhälften",
+     "op": "einteilen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den vorgegebenen Feldzahlen",
+     "erw": "mit eigener Begründung für die Lage jeder Fläche"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "für jede Wiesenhälfte",
+     "mass": "mit Blick auf Insekten und Heu",
+     "inhalt": "den Mähzeitpunkt im Jahresstreifen",
+     "op": "festlegen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Legen der Monats- und Tätigkeitskarten als großen Jahresstreifen",
+     "erw": "durch eigene Entscheidung mit zwei Gründen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in der Planungskonferenz",
+     "mass": "sachlich und mit Belegen",
+     "inhalt": "den eigenen Pflegeplan",
+     "op": "verteidigen"
+    },
+    "th": [
+     "sach",
+     "sozial",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit einem vorbereiteten Satz",
+     "erw": "auch bei unerwarteten Nachfragen, etwa warum der Erfolg erst nach Jahren sichtbar wird"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Zwei Wünsche, eine Fläche",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt zwei Sprechblasen nebeneinander und liest sie vor.\nFragt: „Was passiert mit der Fläche in fünf Jahren, wenn jeder Wunsch gewinnt?“\nSammelt Vermutungen an der Tafel unter „kurz“ und „nie mähen“.\nSagt: „Eine Fläche an unserer Schule soll bunt werden, und ihr macht den Plan.“",
+    "kinder": "Lesen mit.\nVermuten: „Kurz gemäht bleibt es Rasen“, „Nie mähen: Blumen ohne Ende.“\nErgänzen ihre Gründe.\nFreuen sich auf den Planungsauftrag.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Sprechblasen"
+     },
+     {
+      "typ": "frei",
+      "name": "Foto der Schulfläche"
+     }
+    ],
+    "kommentar": "Die beiden einfachen Lösungen werden sofort sichtbar. Die Vorhersage für fünf Jahre lenkt auf die lange Zeit."
+   },
+   {
+    "phase": "Forscherkarten lesen",
+    "min": 18,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Textarbeit",
+     "Gruppentausch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Verteilt je Gruppe die sechs Forscherkarten.\nSagt: „Sucht Antworten: Was braucht eine bunte Wiese? Was passiert, wenn niemand mäht?“\nFragt beim Rundgang: „Warum muss das Heu weg?“ und „Wie lange dauert es?“\nSammelt an der Tafel: mager, selten mähen, Heu weg, in Teilen, Geduld.\nLässt je ein Gruppenmitglied zur Nachbargruppe wechseln und berichten.",
+    "kinder": "Nehmen die Karten.\nLesen und markieren.\nAntworten: „Sonst wird der Boden zu fett“, „Mehr als zehn Jahre“.\nNennen die Wörter.\nBerichten und vergleichen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Forscherkarten"
+     }
+    ],
+    "kommentar": "Die Karten liefern die Fakten, die der Plan später braucht. Das Berichten zwingt zum Zusammenfassen in eigenen Worten.",
+    "auftrag": [
+     "18 Minuten",
+     "Findet heraus, was eine artenreiche Wiese braucht.",
+     "Vierergruppe, jedes Kind liest ein bis zwei Karten",
+     "Forscherkarten, Wörter an der Tafel",
+     "Fertig, wenn ihr drei Bedingungen nennen könnt.",
+     "Ein Kind aus der Nachbargruppe fragt nach.",
+     "Forscherkarten"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Liest die Karten 1, 2 und 5 und markiert die Wörter mager, Heu und selten."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Liest die Karten 3, 4 und 6, prüft, was für die Schulfläche gilt, und berichtet in der Nachbargruppe."
+     }
+    ]
+   },
+   {
+    "phase": "Planen: Fläche und Jahresstreifen",
+    "min": 25,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Zeigt den Plan: 24 Kästchen, eines steht für 5 mal 5 Meter.\nNennt die Regeln: mindestens 8 Kästchen Spielrasen, die übrige Wiese in zwei gleich große Hälften, jede ein- oder zweimal im Jahr gemäht, nie beide im selben Monat, Heu immer weg.\nFragt am Tisch: „Wo finden Insekten Blüten, wenn die erste Hälfte gemäht ist?“ und „Wohin mit dem Heu?“\nGibt fertigen Gruppen die Zusatzfrage nach den Jahren.",
+    "kinder": "Sehen den Plan.\nZählen die Kästchen und rechnen.\nMalen Spielrasen und Hälften in zwei Farben.\nTragen ein: „M“ für Mähen, „H“ für Heu abräumen.\nAntworten: „In der anderen Hälfte.“ „Auf den Kompost.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Monats- und Tätigkeitskarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Planregeln"
+     },
+     {
+      "typ": "frei",
+      "name": "Buntstifte"
+     }
+    ],
+    "kommentar": "Die Zahlen machen den Plan überprüfbar. Die beiden Regeln für die Hälften zwingen, an die Tiere während der Mahd zu denken.",
+    "auftrag": [
+     "25 Minuten",
+     "Plant Fläche und Mähzeiten.",
+     "Vierergruppe",
+     "Planregeln, Kästchenplan, Karten",
+     "Fertig, wenn Plan und Jahresstreifen die Regeln erfüllen.",
+     "Prüft eure Regeln Punkt für Punkt.",
+     "Pflegeplan"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt zuerst die Monatskarten in einer Reihe auf den Tisch, darunter die Tätigkeitskarten für A und B, und überträgt das Bild dann in den Jahresstreifen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibt für jede Entscheidung einen Grund und sagt, was nach einem, fünf und zehn Jahren zu erwarten ist."
+     }
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Wachsen und Mähen",
+    "min": 4,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Ruft: „Gras wächst“, „Blüten öffnen sich“, „Mähen: Hälfte A“, „Heu aufheben“.",
+    "kinder": "Strecken sich, öffnen die Arme, die eine Hälfte des Raums duckt sich, alle heben Heu auf.",
+    "medien": [],
+    "kommentar": "Die kurze Bewegung entlastet vor der Konferenz und wiederholt den Ablauf der Pflege."
+   },
+   {
+    "phase": "Planungskonferenz",
+    "min": 23,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Stellt sich als Schulleitung vor und lässt jede Gruppe in zwei Minuten ihren Plan zeigen.\nLässt eine andere Gruppe eine Nachfrage aus den Karten stellen.\nStellt bei Bedarf selbst Nachfragen: „Wohin mit dem Heu?“, „Wo blüht es im Juli?“, „Warum sehen wir im ersten Jahr so wenig?“\nSammelt die Gemeinsamkeiten und einigt sich mit der Klasse auf einen Plan.",
+    "kinder": "Stellen ihre Pläne vor.\nStellen die Nachfrage.\nAntworten mit den Karten.\nStimmen über den gemeinsamen Plan ab.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Nachfragekarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Lösung und Beispielplan"
+     }
+    ],
+    "kommentar": "Nachfragen fordern Begründungen. Die Einigung führt aus vielen Plänen einen, den die Klasse wirklich vertritt.",
+    "auftrag": [
+     "23 Minuten",
+     "Erklärt euren Plan und beantwortet Fragen.",
+     "Ganze Klasse, je Gruppe zwei Sprecher",
+     "Plan, Forscherkarten",
+     "Fertig, wenn die Klasse sich geeinigt hat.",
+     "Die Nachfragegruppe sagt, ob die Antwort passt.",
+     "Konferenz"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Erklärt ein Stück des Plans mit dem Satz „Wir mähen die Hälfte A im …, weil …“."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Antwortet auf die Nachfragen und begründet, warum man Geduld braucht."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Unser Brief",
+    "min": 10,
+    "soz": [
+     "ea",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben",
+     "Blitzlicht"
+    ],
+    "tz": [
+     4,
+     3
+    ],
+    "lehrer": "Zeigt das Briefblatt: „Schreibt an die Schulleitung, was ihr braucht.“\nFragt: „Was wirst du in fünf Jahren sehen, wenn der Plan klappt?“\nKündigt an: „Zwei Kinder geben Plan und Brief ab.“",
+    "kinder": "Schreiben den Brief.\nAntworten: „Vielleicht mehr Arten, sicher nicht gleich im ersten Sommer.“\nMelden sich als Boten.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     }
+    ],
+    "kommentar": "Der Brief macht aus der Planung eine Empfehlung, die jemand lesen wird.",
+    "auftrag": [
+     "10 Minuten",
+     "Schreib der Schulleitung deine Empfehlung.",
+     "Allein",
+     "Satzanfänge auf dem Blatt",
+     "Fertig, wenn drei Sätze dastehen.",
+     "Partnerkind liest und fragt nach.",
+     "Empfehlungsbrief"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Vervollständigt die Satzanfänge."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Erklärt zusätzlich, warum der Erfolg nicht im ersten Sommer zu sehen ist."
+     }
+    ]
+   }
+  ],
+  "material": "Je Gruppe (6 Gruppen): 1 Geländeplan auf dem Blatt, Buntstifte in Grün, Gelb, Blau, Textmarker\n1 Foto der Schulfläche, Tafel",
+  "notizen": "Didaktischer Schwerpunkt\n– Pflege dauert Jahre: seltene Mahd in Teilen, Heu weg, Geduld.\n– Zwei Wünsche (Spielen und Blühen) lassen sich räumlich trennen.\nDifferenzierung\n– Basis: zwei bis drei Karten, Legekarten, ein fester Satz. Erweitert: Begründungen, Zeithorizont, Nachfragen.\nHinweis zur Praxis\n– Ob die Fläche wirklich so gepflegt wird, entscheidet die Schulleitung. Das den Kindern ehrlich sagen.\nFrühe Kinder\n– Prüfen den Plan einer anderen Gruppe mit den Planregeln.\nWenn die Zeit knapp wird\n– Nur drei Gruppen präsentieren, die anderen ergänzen. Brief als Hausaufgabe.",
+  "sachanalyse": "Wiese pflegen\n– Artenreiche Wiesen entwickeln sich nur auf nährstoffarmen Böden [[lkb 78]]\n– Auf nährstoffreichem Boden herrschen Löwenzahn und Gräser vor [[lkb 78]]\n– Zweimal im Jahr mähen und das Heu entfernen magert den Boden aus [[lkb 78]]\n– Bis die Artenvielfalt merklich wächst, können mehr als 10 Jahre vergehen [[lkb 78]]\n– Insekten finden fast das ganze Jahr Nahrung, wenn selten und nicht alles auf einmal gemäht wird [[bfp 15]]\n– Ohne Eingriffe des Menschen stünde in Mitteleuropa am Ende ein Wald [[lkb 133]]\nIm Schulgarten\n– Eine ein- bis zweischürige Blumenwiese gehört zu den Maßnahmen für mehr Vielfalt [[lkb 127]]\n– Anlage und Pflege von Biotopen sind ein langfristiger Prozess mit Geduld und Ausdauer [[lkb 78]]\nBewohner\n– Auf Wiesen, Weiden und Äckern leben auch Feldhase, Feldmaus und Feldlerche [[laf 30]]",
+  "lernvoraussetzungen": "Die Kinder kennen die Wiese als Lebensraum, können eine Karte lesen und sicher rechnen. Sie arbeiten in Gruppen mit Arbeitsteilung.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Flächen mit Kästchen zählen und rechnen",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "Informationen aus kurzen Texten entnehmen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "eigene Entscheidungen begründen und auf Nachfragen antworten",
+     "kb": "selbst",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Wenn man nicht mehr mäht, wird die Wiese von allein bunt."
+    },
+    {
+     "t": "Mähen ist immer schlecht für Tiere."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Karten zum Legen und Satzanfänge für Kinder mit Unterstützungsbedarf",
+     "art": "diff"
+    },
+    {
+     "t": "Zeithorizonte und eigene Nachfragen für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter mager, Mahd, Heu, Hälfte an der Tafel",
+     "art": "sprache"
+    },
+    {
+     "t": "Forscherkarten vorher laminieren",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann mit den Forscherkarten richtig drei Bedingungen für eine artenreiche Wiese nennen.",
+   "Der Schüler kann auf dem Geländeplan nach den Regeln eine Fläche in Spielrasen und zwei Wiesenhälften einteilen.",
+   "Der Schüler kann für jede Wiesenhälfte mit Blick auf Insekten und Heu den Mähzeitpunkt im Jahresstreifen festlegen.",
+   "Der Schüler kann in der Planungskonferenz sachlich und mit Belegen den eigenen Pflegeplan verteidigen."
+  ],
+  "vorher": [
+   {
+    "t": "Mit Schulleitung oder Hausmeister klären, ob eine Fläche in Frage kommt und wie sie heute gepflegt wird",
+    "tage": 14
+   },
+   {
+    "t": "Foto der Fläche machen",
+    "tage": 7
+   },
+   {
+    "t": "Karten drucken und schneiden, Pläne und Brief kopieren",
+    "tage": 2
+   },
+   {
+    "t": "Planregeln an die Tafel schreiben",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Sprechblasen",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "„Jede Woche mähen, damit wir spielen können.“",
+      "r": "",
+      "bild": "zeichen:sprechen"
+     },
+     {
+      "v": "„Nie mehr mähen, dann blüht alles.“",
+      "r": "",
+      "bild": "zeichen:sprechen"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Forscherkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "1: Artenreiche Wiesen wachsen nur auf nährstoffarmem Boden. Auf nährstoffreichem Boden herrschen Löwenzahn und Gräser.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "2: Wird zweimal im Jahr gemäht und das Heu weggebracht, wird der Boden langsam magerer.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "3: Bis deutlich mehr Arten wachsen, kann es mehr als 10 Jahre dauern.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "4: Ohne Eingriffe des Menschen stünde in Mitteleuropa am Ende ein Wald.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "5: Wird selten und nicht alles auf einmal gemäht, finden Insekten fast das ganze Jahr Nahrung.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "6: Auf Wiesen leben auch Feldhase, Feldmaus und Feldlerche.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Monats- und Tätigkeitskarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "basis",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Januar",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Februar",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "März",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "April",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Mai",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Juni",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Juli",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "August",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "September",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Oktober",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "November",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Dezember",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "mähen",
+      "r": "",
+      "bild": "",
+      "n": 4
+     },
+     {
+      "v": "Heu abräumen",
+      "r": "",
+      "bild": "",
+      "n": 4
+     },
+     {
+      "v": "wachsen lassen",
+      "r": "",
+      "bild": "",
+      "n": 2
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Planregeln",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Spielrasen: mindestens 8 Kästchen.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Wiese: zwei gleich große Hälften.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Jede Hälfte 1- oder 2-mal im Jahr mähen.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Nie beide Hälften im selben Monat mähen.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Das Heu immer wegbringen.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Nachfragekarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Wohin bringt ihr das Heu?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Wo finden Insekten im Juli Blüten?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Warum mäht ihr nicht jede Woche?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Warum lasst ihr es nicht einfach wachsen?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Wie lange muss man warten?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Wo können die Kinder spielen?",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k6",
+    "name": "Lösung und Beispielplan",
+    "art": "text",
+    "text": "Beispiel: 24 Kästchen. Spielrasen 8 (an der Schulseite), Hälfte A 8, Hälfte B 8.\n1 Kästchen = 25 m², jede Fläche 200 m².\nHälfte A mähen im Juni und September, Hälfte B im Juli und Oktober, jeweils kurz danach Heu abräumen.\nHeu: Kompost oder Tierfutter, wenn jemand aus dem Ort es braucht.\nDie Monate sind ein Beispiel. Jede Gruppe darf anders planen, wenn die Regeln erfüllt sind."
+   }
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Pflegeplan",
+   "s": {
+    "titel": "Unser Pflegeplan für die Schulwiese",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "typ": "text",
+     "text": "1 Kästchen = 5 m mal 5 m. Färbt: Spielrasen grün, Wiese Hälfte A gelb, Hälfte B blau.",
+     "align": "links",
+     "gr": "normal"
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 4,
+     "sp": 6,
+     "kopf": false,
+     "zh": 18,
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Wie viele Kästchen sind Spielrasen, Hälfte A und Hälfte B? Wie viele Quadratmeter hat jede Hälfte?",
+     "loesung": "Zum Beispiel: Spielrasen 8 Kästchen, Hälfte A 8 und Hälfte B 8 Kästchen. 1 Kästchen hat 25 m², eine Hälfte 200 m².",
+     "niveau": 1,
+     "z": 2,
+     "lin": ""
+    },
+    {
+     "typ": "ueberschrift",
+     "text": "Jahresstreifen: M = mähen, H = Heu abräumen",
+     "stufe": "2",
+     "align": "links"
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "",
+       "Jan",
+       "Feb",
+       "März",
+       "Apr",
+       "Mai",
+       "Juni",
+       "Juli",
+       "Aug",
+       "Sep",
+       "Okt",
+       "Nov",
+       "Dez"
+      ],
+      [
+       "A",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "B",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 3,
+     "sp": 13,
+     "kopf": true,
+     "zh": 10,
+     "align": "mitte",
+     "breiten": "inhalt",
+     "linien": "alle"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Was blüht in Hälfte B, wenn ihr A mäht? Erklärt, wo Insekten Nahrung finden.",
+     "loesung": "In der Hälfte, die nicht gerade gemäht wurde, stehen noch Blüten.",
+     "niveau": 2,
+     "z": 2,
+     "lin": ""
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Warum ist im ersten Sommer noch wenig zu sehen?",
+     "loesung": "Der Boden muss erst magerer werden. Das kann mehr als 10 Jahre dauern.",
+     "niveau": 3,
+     "z": 2,
+     "lin": ""
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Empfehlungsbrief",
+   "s": {
+    "titel": "Brief an die Schulleitung",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "typ": "text",
+     "text": "Liebe Schulleitung,",
+     "align": "links",
+     "gr": "normal"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Wir empfehlen für die Wiese …",
+     "loesung": "Wir empfehlen, die Wiese in zwei Hälften nacheinander zu mähen und das Heu wegzubringen.",
+     "niveau": 1,
+     "z": 3,
+     "lin": ""
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Das hilft den Tieren, weil …",
+     "loesung": "In der nicht gemähten Hälfte finden Insekten weiter Nahrung.",
+     "niveau": 1,
+     "z": 3,
+     "lin": ""
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Bitte haben Sie Geduld, weil …",
+     "loesung": "Der Boden muss erst magerer werden, das kann mehr als 10 Jahre dauern.",
+     "niveau": 3,
+     "z": 4,
+     "lin": ""
+    },
+    {
+     "typ": "text",
+     "text": "Viele Grüße von der Klasse",
+     "align": "links",
+     "gr": "normal"
+    }
+   ]
+  }
+ ]
+}

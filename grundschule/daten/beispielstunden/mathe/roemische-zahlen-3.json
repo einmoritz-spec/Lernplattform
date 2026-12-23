@@ -1,0 +1,474 @@
+{
+ "thema": "mathe/roemische-zahlen",
+ "titel": "Ohne Zahlen Schafe hüten: Steine, Kerben und die schlaue Fünf",
+ "kurz": "Als Hirtinnen und Hirten merken sich die Kinder ihre Herde mit Steinen und Kerben und entdecken, warum Fünferpäckchen den Überblick erleichtern.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "quellenThemen": [
+  "mathe/zahlen-bis-20"
+ ],
+ "plan": {
+  "grobziel": "Anzahlen ohne Ziffern festhalten und als strukturierte Menge in Fünfern darstellen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Zahl und Operation",
+   "quelle": {
+    "id": "th26-m-2",
+    "t": "unterschiedliche Zahldarstellungen erfassen und Zahlen auf verschiedene Weise darstellen, z. B. als strukturierte Menge"
+   }
+  },
+  "amk": [
+   "Mathematisch darstellen",
+   "Mathematisch argumentieren"
+  ],
+  "kinderziel": "Heute merke ich mir ohne Zahlen, wie viele Schafe es sind.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Hinauslaufen der Schafe",
+     "mass": "genau",
+     "inhalt": "für jedes Schaf einen Stein",
+     "op": "hinlegen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "bei einer Herde mit 7 Schafen",
+     "erw": "bei einer Herde mit 14 Schafen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit den Steinen am Abend",
+     "mass": "handelnd",
+     "inhalt": "",
+     "op": "prüfen",
+     "nach": "ob alle Schafe zurück sind"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "Stein für Stein mit dem Finger auf dem Schaf",
+     "erw": "mit der Aussage, wie viele Schafe fehlen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "auf dem eigenen Kerbholz",
+     "mass": "ordentlich",
+     "inhalt": "eine Anzahl in Fünferbündeln",
+     "op": "darstellen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit 7 Kerben, eine Fünf und zwei einzelne",
+     "erw": "mit 14 Kerben und einem eigenen Zeichen für zwei Fünfer"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Blick auf zwei Kerbbilder",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum man Fünferbündel schneller sieht"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf die Fünf und den Satz „Hier sind fünf und vier“",
+     "erw": "mit dem Vergleich zum Abzählen Kerbe für Kerbe"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Die Hirtin, die keine Zahlen kennt",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Erzählen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Legt ein grünes Tuch als Weide und einen Kartondeckel als Stall in die Mitte, darin 7 Bausteine als Schafe.\nLiest die Geschichte vor und lässt die Schafe eins nach dem anderen hinauslaufen.\nFragt: „Lilo kann nicht zählen und keine Zahl schreiben. Wie merkt sie am Abend, ob alle da sind?“",
+    "kinder": "Hören zu und schauen den Schafen nach.\nSchlagen vor, zum Beispiel: „Sie merkt sich die Gesichter.“ „Sie legt etwas hin.“ „Sie malt Striche.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Hirtengeschichte"
+     },
+     {
+      "typ": "frei",
+      "name": "grünes Tuch, Kartondeckel, 7 Bausteine"
+     }
+    ],
+    "kommentar": "Ohne Zählwörter wird das Festhalten selbst zum Problem, das die Kinder lösen."
+   },
+   {
+    "phase": "Ein Stein für jedes Schaf",
+    "min": 12,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Rollenspiel",
+     "Erkunden"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Macht einmal mit einem Kind vor: Ein Schaf läuft hinaus, ein Stein kommt in die Schale.\nSagt am Morgen: „Alle Schafe hinaus.“ Dann: „Hirtin, Augen zu!“ Das andere Kind versteckt ein Schaf oder keines.\nAbend: „Für jedes Schaf, das heimkommt, nimmst du einen Stein heraus.“\nFragt: „Was bedeutet es, wenn ein Stein übrig bleibt?“ Dann tauschen die Rollen.",
+    "kinder": "Ein Kind lässt die Schafe laufen, das andere legt die Steine.\nDie Schafe kommen heim, je Schaf wandert ein Stein aus der Schale.\nRufen: „Ein Stein bleibt übrig, ein Schaf fehlt!“ Suchen das versteckte Schaf und tauschen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Paar: Weidepapier, Kartondeckel als Stall, 7 oder 14 Bausteine, Schale, 20 Steine"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Auftragskarten"
+     }
+    ],
+    "kommentar": "Stein und Schaf werden eins zu eins zugeordnet. So lässt sich Fehlendes finden, ohne eine Zahl zu kennen.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Herde mit 7 Schafen. Beim Heimkommen zeigt der Finger auf jedes Schaf, dann wandert ein Stein."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Herde mit 14 Schafen. Es dürfen bis zu drei Schafe fehlen. Am Ende sagen, wie viele es sind."
+     }
+    ],
+    "auftrag": [
+     "12 Minuten",
+     "Passt auf eure Herde auf und prüft mit den Steinen, ob alle da sind.",
+     "Zu zweit, erst Hirtin, dann Schafe",
+     "Auftragskarten mit Bildzeichen",
+     "Fertig, wenn jedes Kind einmal Hirtin war.",
+     "Die übrigen Steine zeigen, wie viele Schafe fehlen.",
+     "Hirtenspiel"
+    ]
+   },
+   {
+    "phase": "Blitzblick: Welche Kerben sieht man schneller?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Erklärt: „Manche Hirten ritzten Kerben in Holz.“\nZeigt das wilde Kerbbild nur zwei Atemzüge lang und dreht es um: „Wie viele? Zeigt mit den Fingern.“\nZeigt ebenso das geordnete Bild.\nHängt beide nebeneinander: „Es sind gleich viele. Warum ging es beim zweiten schneller?“",
+    "kinder": "Zeigen beim ersten Bild verschiedene Fingerzahlen, beim zweiten meist neun.\nZählen beide gemeinsam nach.\nAntworten: „Da ist ein Päckchen.“ „Vier und der Strich quer sind fünf, so wie meine Hand.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Zwei Kerbbilder"
+     }
+    ],
+    "kommentar": "Derselbe kurze Blick auf beide Bilder macht den Nutzen der Fünf erlebbar.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Auf die Fünf zeigen und eine Hand dazu hochhalten."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Erklären, wie man die vier übrigen Kerben ohne Zählen sieht."
+     }
+    ]
+   },
+   {
+    "phase": "Unser Kerbholz",
+    "min": 10,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Vormachen",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Drückt in eine Knetrolle vier Kerben und die fünfte quer darüber, spricht dabei: „Eins, zwei, drei, vier, quer!“\nSagt: „Mach ein Kerbholz für deine ganze Herde. Lass nach jedem Päckchen eine Lücke.“\nLässt am Ende das Nachbarkind ablesen und fragt: „Wie viele Päckchen? Wie viele einzelne?“",
+    "kinder": "Rollen Knete und drücken mit dem Stäbchen für jedes Schaf eine Kerbe, die fünfte quer.\nTauschen die Kerbhölzer und lesen: „Ein Päckchen und zwei.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Kind etwas Knete, 1 flaches Holzstäbchen, die eigene Herde"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Regelkarte Kerbholz"
+     }
+    ],
+    "kommentar": "Jede Kerbe gehört zu einem Schaf, das Kind hält also eine wirkliche Anzahl fest.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "7 Schafe: bei jeder Kerbe ein Schaf vom Stall auf die Weide schieben."
+     },
+     {
+      "n": "Erweitert",
+      "t": "14 Schafe: zwei Päckchen und vier. Ein eigenes Zeichen für zwei volle Päckchen erfinden und ritzen."
+     }
+    ],
+    "auftrag": [
+     "10 Minuten",
+     "Ritze für jedes Schaf eine Kerbe, die fünfte quer.",
+     "Jedes Kind für sich, dann lesen zu zweit",
+     "Regelkarte Kerbholz",
+     "Fertig, wenn jedes Schaf eine Kerbe hat.",
+     "Das Nachbarkind liest das Kerbholz ab.",
+     "Kerbholz aus Knete"
+    ]
+   },
+   {
+    "phase": "Reflexion: Striche an der Uhr",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Blitzlicht"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Zeigt das Uhrenbild: „Auch die alten Römer schrieben Striche. Wo seht ihr sie? Zählt sie bei der Vier.“\nZeigt auf V: „Für fünf hatten sie ein eigenes Zeichen.“\nLässt Erweitert-Kinder ihr Zeichen für zwei Fünfer zeigen.\nFragt: „Was würdest du der Hirtin raten?“",
+    "kinder": "Entdecken die Striche und zählen vier.\nZeigen ihre eigenen Zeichen und erklären sie.\nRaten: „Mach für jedes Schaf eine Kerbe.“ „Mach Fünferpäckchen, dann siehst du es schnell.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Uhr mit römischen Zeichen"
+     }
+    ],
+    "kommentar": "Der Ausblick zeigt, dass Menschen wirklich so dachten. Römische Schreibregeln werden nicht gelernt."
+   }
+  ],
+  "material": "1 grünes Tuch, 1 Kartondeckel und 7 Bausteine für den Kreis\nje Paar: grünes Papier, 1 Kartondeckel, 1 Schale, 20 kleine Steine\nBausteine als Schafe: 7 je Basis-Paar, 14 je Erweitert-Paar (höchstens 170)\nje Kind eine Portion Knete und 1 flaches Holzstäbchen (Eisstiel), Unterlagen",
+  "vorher": [
+   {
+    "t": "Steine sammeln und Herden zu 7 oder 14 Bausteinen in Beutel packen",
+    "tage": 2
+   },
+   {
+    "t": "Ein Kerbholz aus Knete probeweise ritzen: Die Querkerbe muss gut zu sehen sein",
+    "tage": 1
+   },
+   {
+    "t": "Kerbbilder, Auftragskarten, Regelkarten und Uhrenbild drucken",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Hirtengeschichte",
+    "art": "text",
+    "text": "Vor langer Zeit hütet Lilo die Schafe.\nZahlen schreiben kann sie nicht. Zählen hat sie auch nie gelernt.\nAm Morgen laufen die Schafe hinaus auf die Weide.\nAm Abend sollen alle wieder im Stall sein.\nWie kann Lilo merken, ob eines fehlt?"
+   },
+   {
+    "id": "k2",
+    "name": "Auftragskarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "zu zweit",
+      "bild": "zeichen:zuzweit",
+      "r": ""
+     },
+     {
+      "v": "Augen zu",
+      "bild": "zeichen:warten",
+      "r": ""
+     },
+     {
+      "v": "tauschen",
+      "bild": "zeichen:tauschen",
+      "r": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Zwei Kerbbilder",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 130' width='320' height='130' stroke='black' stroke-width='7' stroke-linecap='round'%3E%3Crect x='5' y='20' width='310' height='90' rx='30' fill='none' stroke-width='3'/%3E%3Cpath d='M34 45L40 88'/%3E%3Cpath d='M62 34L68 72'/%3E%3Cpath d='M85 55L91 96'/%3E%3Cpath d='M128 40L134 80'/%3E%3Cpath d='M150 60L156 100'/%3E%3Cpath d='M188 36L194 78'/%3E%3Cpath d='M222 52L228 94'/%3E%3Cpath d='M250 38L256 76'/%3E%3Cpath d='M284 50L290 92'/%3E%3C/svg%3E",
+      "r": ""
+     },
+     {
+      "v": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 130' width='320' height='130' stroke='black' stroke-width='7' stroke-linecap='round'%3E%3Crect x='5' y='20' width='310' height='90' rx='30' fill='none' stroke-width='3'/%3E%3Cpath d='M40 40V90'/%3E%3Cpath d='M64 40V90'/%3E%3Cpath d='M88 40V90'/%3E%3Cpath d='M112 40V90'/%3E%3Cpath d='M28 78L126 52'/%3E%3Cpath d='M190 40V90'/%3E%3Cpath d='M214 40V90'/%3E%3Cpath d='M238 40V90'/%3E%3Cpath d='M262 40V90'/%3E%3C/svg%3E",
+      "r": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Regelkarte Kerbholz",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 130' width='320' height='130' stroke='black' stroke-width='7' stroke-linecap='round'%3E%3Crect x='5' y='20' width='310' height='90' rx='30' fill='none' stroke-width='3'/%3E%3Cpath d='M40 40V90'/%3E%3Cpath d='M64 40V90'/%3E%3Cpath d='M88 40V90'/%3E%3Cpath d='M112 40V90'/%3E%3Cpath d='M28 78L126 52'/%3E%3Cpath d='M190 40V90'/%3E%3Cpath d='M214 40V90'/%3E%3Cpath d='M238 40V90'/%3E%3Cpath d='M262 40V90'/%3E%3C/svg%3E",
+      "r": ""
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Uhr mit römischen Zeichen",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 300' width='300' height='300' font-family='serif' font-size='28' text-anchor='middle'%3E%3Ccircle cx='150' cy='150' r='142' fill='none' stroke='black' stroke-width='5'/%3E%3Ctext x='206' y='63'%3EI%3C/text%3E%3Ctext x='247' y='104'%3EII%3C/text%3E%3Ctext x='262' y='160'%3EIII%3C/text%3E%3Ctext x='247' y='216'%3EIIII%3C/text%3E%3Ctext x='206' y='257'%3EV%3C/text%3E%3Ctext x='150' y='272'%3EVI%3C/text%3E%3Ctext x='94' y='257'%3EVII%3C/text%3E%3Ctext x='53' y='216'%3EVIII%3C/text%3E%3Ctext x='38' y='160'%3EIX%3C/text%3E%3Ctext x='53' y='104'%3EX%3C/text%3E%3Ctext x='94' y='63'%3EXI%3C/text%3E%3Ctext x='150' y='48'%3EXII%3C/text%3E%3Cpath d='M150 150V70M150 150H215' stroke='black' stroke-width='6'/%3E%3C/svg%3E",
+      "r": ""
+     }
+    ]
+   }
+  ],
+  "sachanalyse": "Festhalten und strukturieren\n– Beim Abzählen gehört zu jedem Ding genau ein Zahlwort, keines wird ausgelassen oder doppelt gezählt [[pkazlh 1]]\n– Material mit Fünfer- und Zehnerstruktur hilft, eine Anzahl auf den zweiten Blick zu erfassen [[pkarsv 22]]\n– Anzahlen bis 4 oder 5 erkennen Schulanfänger meist auf einen Blick [[pkarsv 22]]\nZahlzeichen früher\n– IIII entspricht dem Zählen, nämlich 1 + 1 + 1 + 1, und steht auf vielen Zifferblättern [[duhvier]]\n– Bei den Römern bedeutet I eins und V fünf [[adfrz]]\n– Ägyptische und frühe römische Zahlen sind additiv, der Platz eines Zeichens bestimmt seinen Wert nicht wie bei uns [[maaaeg]]\n– Beim Rechnen auf Linien werden 5 Steine der Einerlinie durch 1 Stein im Zwischenraum darüber ersetzt [[adfrz]]\n– Auf dem Rechenbrett konnten auch Menschen rechnen, die nicht lesen und schreiben konnten [[adfrz]]",
+  "lernvoraussetzungen": "Die Kinder zählen bis 10, manche bis 20, und legen Dinge einander zu. Lesen und Ziffernschreiben sind nicht nötig.",
+  "lv": {
+   "vw": [
+    {
+     "t": "zwei Mengen Stück für Stück einander zuordnen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "die eigene Hand als Fünf kennen",
+     "kb": "sach",
+     "tz": [
+      3,
+      4
+     ]
+    },
+    {
+     "t": "in der Rolle bleiben und tauschen",
+     "kb": "selbst",
+     "tz": [
+      1,
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Ein Stein kann auch für mehrere Schafe stehen, wenn es schnell gehen soll."
+    },
+    {
+     "t": "Die Querkerbe zählt nicht mit, sie streicht die anderen durch."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Kleine Herde und Zeigefinger beim Zuordnen für unsichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Große Herde und eigenes Zeichen für sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter gleich viele, fehlt, übrig und Päckchen beim Handeln benutzen",
+     "art": "sprache"
+    },
+    {
+     "t": "Herden vorher in Beutel abzählen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "notizen": "Didaktischer Schwerpunkt\n– Erst eins zu eins festhalten, dann in Fünfern ordnen. Beides geht ohne Ziffern.\n– Römische Zeichen sind nur Ausblick. Die Kinder lernen keine.\nErwartetes beim Blitzblick\n– Beide Bilder zeigen 9 Kerben. Das geordnete ist eine Fünf (vier und quer) und vier.\nQuerkerbe\n– Sie zählt selbst als fünftes Schaf. Deshalb beim Ritzen „quer“ als fünftes Wort mitsprechen.\nDifferenzierung\n– Basis: 7 Schafe, Finger auf jedes Schaf. Erweitert: 14 Schafe, eigenes Zeichen für zwei Päckchen.\n– Alle sind Hirtin, legen Steine und ritzen ein Kerbholz.\nSicherheit\n– Steine bleiben auf dem Tisch, nichts in den Mund. Keine Messer, nur stumpfe Stäbchen. Hände nach dem Kneten waschen.\nFrühe Kinder\n– Noch eine Runde mit zwei fehlenden Schafen oder ein Kerbholz für die Herde des Nachbarkindes.\nWenn die Zeit knapp wird\n– Jedes Kind ritzt nur ein Päckchen und zwei. Das Uhrenbild nur kurz zeigen.",
+  "ziele": [
+   "Der Schüler kann beim Hinauslaufen der Schafe genau für jedes Schaf einen Stein hinlegen.",
+   "Der Schüler kann mit den Steinen am Abend handelnd prüfen, ob alle Schafe zurück sind.",
+   "Der Schüler kann auf dem eigenen Kerbholz ordentlich eine Anzahl in Fünferbündeln darstellen.",
+   "Der Schüler kann beim Blick auf zwei Kerbbilder mit eigenen Worten begründen, warum man Fünferbündel schneller sieht."
+  ]
+ },
+ "blaetter": []
+}

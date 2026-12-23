@@ -1,0 +1,692 @@
+{
+ "thema": "sachunterricht/kochen",
+ "titel": "Das Rezept reicht für 4, hungrig sind 24",
+ "kurz": "Die Kinder rechnen ein Quarkrezept für die ganze Klasse um, planen den Einkauf, wiegen ab und prüfen beim Essen, ob es reicht.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Übung",
+ "plan": {
+  "grobziel": "Rezeptmengen für die ganze Klasse planen, abmessen und eine gesunde Speise zubereiten",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th15-s-2",
+    "t": "Maßnahmen zur gesunden Ernährung beschreiben"
+   }
+  },
+  "kinderziel": "Heute rechnen wir ein Rezept für unsere ganze Klasse um und probieren, ob es reicht.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit dem Rezept für 4",
+     "mass": "rechnerisch richtig",
+     "inhalt": "alle Zutaten für 24 Personen",
+     "op": "berechnen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit der Portionen-Hilfe und dem Rezept als sechs gleiche Portionen",
+     "erw": "zusätzlich für 30 Personen mit einem erklärten Rechenweg"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "anhand der Packungsgrößen",
+     "mass": "begründet",
+     "inhalt": "die Einkaufsmenge an Quark und Milch",
+     "op": "bestimmen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Zusammenzählen gezeichneter Becher",
+     "erw": "mit der Angabe, was übrig bleibt, und der Menge in Kilogramm oder Liter"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Küchenwaage und Messbecher",
+     "mass": "genau",
+     "inhalt": "die Zutaten für eine Gruppenportion",
+     "op": "abmessen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Partnerkind, das mitliest, was angezeigt werden soll",
+     "erw": "selbstständig, auch mit dem Abziehen des Gefäßgewichts"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in der Gruppe",
+     "mass": "sauber und verlässlich",
+     "inhalt": "beim Zubereiten und Aufräumen eine eigene Aufgabe",
+     "op": "übernehmen"
+    },
+    "th": [
+     "selbst",
+     "sozial"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit der Aufgabenkarte und klarem Handgriff",
+     "erw": "mit dem Blick darauf, wo die Gruppe noch Hilfe braucht"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Ende der Stunde",
+     "mass": "mit einem Vergleich",
+     "inhalt": "",
+     "op": "beurteilen",
+     "nach": "ob die berechnete Menge für die Klasse gereicht hat"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Die Menge war …, weil …“",
+     "erw": "mit einem Vorschlag für ein Fest mit 30 Gästen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: 4 sind nicht 24",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Brainstorming"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Hängt die Rezeptkarte an die Tafel und stellt einen Becher mit 500 g Quark daneben. Wartet.\nSagt: „Heute Mittag wollen wir alle davon essen. Wir sind 24.“\nFragt: „Schätzt: Wie viele Becher Quark brauchen wir?“ Schreibt die Schätzungen an.\nSammelt: „Was müssen wir wissen, bevor jemand einkaufen geht?“\nSchreibt die Leitfrage an: Wie wird aus einem Rezept für 4 ein Rezept für 24?",
+    "kinder": "Lesen die Karte.\nSchätzen und begründen: „Sechs, weil jeder etwas braucht.“ „Drei Becher.“\nNennen Fragen: „Wie viel Milch?“ „Wie viel kostet es?“ „Wie viel ist in einem Becher?“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Rezeptkarte für 4"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Becher Quark (500 g)"
+     }
+    ],
+    "kommentar": "Der Becher macht die Menge greifbar. Die Schätzungen bleiben stehen und werden später überprüft."
+   },
+   {
+    "phase": "Küchenkonferenz: Wir rechnen um",
+    "min": 18,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Mathekonferenz",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Teilt Blatt und Rollenkarten aus: Zuerst rechnet jedes Kind still die Spalte für 8, dann die Gruppe die für 24.\nFordert: „Sucht zwei Wege. Zum Beispiel mal 6 oder erst für 8, dann mal 3.“\nGeht herum und fragt: „Warum mal 6 und nicht plus 20?“\nLässt zwei Gruppen ihre Wege an der Tafel zeigen und füllt das Tafelbild.",
+    "kinder": "Rechnen erst allein, dann gemeinsam.\nVergleichen Wege: 250 · 6 oder 500 · 3.\nPrüfen im zweiten Weg, ob dasselbe herauskommt.\nZwei Gruppen erklären an der Tafel.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Küchenkonferenz-Rollen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Portionen-Hilfe"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Lösungen Großrezept"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Zwei Wege zum selben Ergebnis sind hier die Kontrolle. Die falsche Idee, 20 Gramm oder 20 Personen einfach dazuzuzählen, fällt beim Erklären auf.",
+    "auftrag": [
+     "15 Minuten",
+     "Rechnet das Rezept für 8 und für 24 um und erklärt zwei Wege.",
+     "Allein, dann in der Vierergruppe mit Rollen",
+     "Portionen-Hilfe, Tafel, Rollenkarten",
+     "Fertig, wenn die Tabelle voll ist und jedes Kind den Weg erklären kann.",
+     "Die Prüfrolle rechnet auf dem zweiten Weg nach.",
+     "Umrechentabelle auf dem Blatt „Großrezept“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Mit der Portionen-Hilfe arbeiten: Für 8 heißt zweimal, für 24 sechsmal. Jede Zutat mal nehmen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zwei eigene Wege finden und danach auf dem Blatt die Aufgabe für 30 Personen beginnen."
+     }
+    ]
+   },
+   {
+    "phase": "Einkaufsfrage: Was kommt in den Korb?",
+    "min": 9,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Think-Pair-Share",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Stellt die Frage: „Quark gibt es in Bechern zu 500 g, Milch in 1-Liter-Packungen. Was kaufen wir für 24? Bleibt etwas übrig?“\nZeigt einen leeren 500-g-Becher und eine leere Milchpackung.\nFragt: „Schreibt 1500 g in Kilogramm.“ und „Stimmt eure Schätzung vom Anfang?“",
+    "kinder": "Überlegen allein, besprechen zu zweit.\nRechnen: 500 + 500 + 500 = 1500 g, also 3 Becher. 1000 ml − 600 ml = 400 ml Rest.\nLösen die Einkaufsaufgabe auf dem Blatt und vergleichen mit der Schätzung.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "1 leerer Quarkbecher, 1 leere Milchpackung"
+     }
+    ],
+    "kommentar": "Packungen sind nie so groß, wie man sie gerade braucht. Das Nachdenken über Rest und Einheit macht die Rechnung zu einer echten Entscheidung.",
+    "auftrag": [
+     "7 Minuten",
+     "Bestimmt, wie viele Becher Quark und wie viel Milch die Klasse braucht.",
+     "Zuerst allein, dann zu zweit",
+     "Zeichnung der Becher, Spickzettel auf dem Blatt",
+     "Fertig, wenn Anzahl und Rest aufgeschrieben sind.",
+     "Vergleicht mit dem Nachbarpaar.",
+     "Einkaufsaufgabe auf dem Blatt"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Die Becher zeichnen und dazuschreiben: 500, 1000, 1500."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Anzahl, Rest und Menge in kg angeben, dann mit 30 Personen weiterrechnen."
+     }
+    ]
+   },
+   {
+    "phase": "Startklar",
+    "min": 8,
+    "soz": [
+     "ga"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Selbstkontrolle",
+     "Vormachen"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Lässt jede Gruppe prüfen: Haare zusammen, Schmuck ab, Ärmel hoch, Schürze, Tuch.\nSchickt die Gruppen nacheinander zum Händewaschen.\nZeigt inzwischen den Waagetrick: leere Schüssel auf die Waage, auf null stellen, dann einfüllen.",
+    "kinder": "Prüfen sich gegenseitig.\nWaschen gründlich die Hände.\nÜben an der Waage: Schüssel drauf, Nulltaste.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Seife, Handtücher, Schürzen"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Küchenwaage zum Zeigen"
+     }
+    ],
+    "kommentar": "Die Wartezeit am Becken wird für das Einweisen in die Waage genutzt. So steht niemand ohne Auftrag da."
+   },
+   {
+    "phase": "Wiegen, messen, zubereiten",
+    "min": 21,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Versuch"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Gibt Aufgaben je Gruppe: Quark wiegen, Milch messen, Obst schneiden und wiegen, Honig abmessen und rühren.\nBereitet selbst den Kiwi-Test vor: zwei Becher Quark mit etwas Milch, in einen frische Kiwi, in den anderen Banane. Beschriftet und stellt sie kühl.\nHilft beim Ablesen an Waage und Messbecher und beim Krallengriff.\nFragt: „Was zeigt die Waage? Wie viel fehlt noch bis 200 g?“",
+    "kinder": "Wiegen 250 g Quark, messen 100 ml Milch, schneiden Obst und wiegen 200 g, nehmen 1 EL Honig.\nTragen ein, was sie gewogen haben.\nRühren, probieren mit der Chefkochprobe und entscheiden, ob noch Obst oder Honig nötig ist.\nVermuten beim Kiwi-Test, was passiert.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe: Waage, Messbecher, Schüssel, Brettchen, Messer, Löffel"
+     },
+     {
+      "typ": "frei",
+      "name": "Zutaten"
+     },
+     {
+      "typ": "frei",
+      "name": "2 Testbecher"
+     }
+    ],
+    "kommentar": "Jede Gruppe stellt genau das ursprüngliche Rezept her. So wird sichtbar, dass 6 Gruppen mal 4 Portionen die 24 Portionen ergeben.",
+    "auftrag": [
+     "20 Minuten",
+     "Stellt eine Portion Obstquark für 4 her und prüft jede Menge.",
+     "Vierergruppe, jedes Kind wiegt oder misst eine Zutat",
+     "Spickzettel, Lehrkraft",
+     "Fertig, wenn alles abgemessen, verrührt und probiert ist.",
+     "Ein Partnerkind liest die Anzeige mit.",
+     "Obstquark"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Eine Zutat mit festem Partnerkind wiegen: Quark oder Milch. Die Zielzahl steht auf dem Blatt."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Obst wiegen: Stücke einzeln dazugeben, mit der Nulltaste das Gefäß abziehen und ausrechnen, wie viel noch fehlt."
+     }
+    ]
+   },
+   {
+    "phase": "Essen und Aufräumen",
+    "min": 16,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     4,
+     5
+    ],
+    "lehrer": "Lässt decken und gemeinsam essen.\nHolt nach dem Essen die zwei Testbecher und lässt freiwillig mit kleinen Löffeln probieren: „Was schmeckt anders?“\nErklärt: In frischer Kiwi steckt ein Stoff, der das Milcheiweiß spaltet. Die Speise schmeckt bitter.\nVerteilt die Aufräumaufgaben und zeigt auf den Plan: Abfall, Tisch, Spülen, Lappen.",
+    "kinder": "Decken, essen und schätzen, ob alle satt wurden.\nProbieren den Kiwi-Quark und vergleichen mit dem Bananenquark.\nErledigen ihre Aufräumaufgabe.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Becher und kleine Löffel"
+     },
+     {
+      "typ": "frei",
+      "name": "Spülschüssel, Tücher"
+     }
+    ],
+    "kommentar": "Der Test zeigt, dass es bei Rezepten auch auf die Art der Zutat ankommt und nicht nur auf die Menge.",
+    "auftrag": [
+     "15 Minuten",
+     "Esst gemeinsam, vergleicht die Testbecher und räumt auf.",
+     "Tischgruppe, jedes Kind hat eine Aufräumaufgabe",
+     "Aufräumplan an der Tafel",
+     "Fertig, wenn Tisch, Geschirr und Lappen sauber sind.",
+     "Ein Kind je Gruppe prüft den Platz mit dem Plan.",
+     "Essen und Aufräumen"
+    ]
+   },
+   {
+    "phase": "Reflexion: Hat es gereicht?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Zielscheibe"
+    ],
+    "tz": [
+     5
+    ],
+    "lehrer": "Fragt: „War für alle genug da? Was blieb übrig?“\nVergleicht mit den Schätzungen vom Anfang.\nStellt den Fall: „Beim Fest kommen 30 Gäste. Was schreibt ihr auf den Einkaufszettel?“\nLässt auf einer Zielscheibe kleben: „Ich kann ein Rezept umrechnen.“",
+    "kinder": "Begründen: „Es hat gereicht, weil jede Gruppe genau für 4 gekocht hat.“\nNennen die Mengen für 30, die schnelle Gruppen berechnet haben, oder das Vorgehen dafür.\nKleben ihren Punkt.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Lösungen Großrezept"
+     },
+     {
+      "typ": "frei",
+      "name": "Zielscheibe mit Klebepunkten"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Die Rückfrage an die Wirklichkeit prüft, ob die Rechnung stimmt. Der Fall mit 30 Gästen ist kein Vielfaches und fordert zum Weiterdenken."
+   }
+  ],
+  "material": "Für die Klasse: 3 Becher Quark zu je 500 g, 1 l Milch, etwa 1,2 kg Obst (Bananen, Äpfel, Birnen), 1 Glas Honig\nKiwi-Test: 1 kleine Kiwi, 1 halbe Banane, etwas Quark und Milch extra, 2 beschriftete Becher\nJe Gruppe: Küchenwaage (notfalls 3 Waagen im Wechsel), Messbecher, Schüssel, Brettchen, Kindermesser, feuchtes Tuch, 2 große und 4 kleine Löffel, 4 Becher\nSeife, Handtücher, Schürzen, Spültücher, Klebepunkte, Plakat mit Zielscheibe, leere Quark- und Milchpackung",
+  "notizen": "Didaktischer Schwerpunkt\n– Kern: Alle Zutaten werden mit derselben Zahl umgerechnet, die Einheit muss passen, und beim Wiegen wird geprüft.\n– Die Gruppen kochen das Rezept für 4, so ist jede Gruppenportion ein Sechstel des Großrezepts.\nDifferenzierung\n– Basis: Portionen-Hilfe, gezeichnete Becher, feste Zutat mit Partnerkind.\n– Erweitert: zweiter Rechenweg, Rezept für 30, Obst mit Nulltaste wiegen.\nSicherheit\n– Allergien und Unverträglichkeiten vorher klären (Milch, Honig, Kiwi). Niemand muss probieren.\n– Messer nur sitzend am Brett, Krallengriff, feuchtes Tuch unter das Brett, Äpfel vorher halbieren.\n– Milchprodukte bis zur Verwendung kühlen, Obst vorher waschen.\nWenn die Zeit knapp wird\n– Den Kiwi-Test nur zeigen und das Ergebnis erklären, die Aufgabe für 30 als Hausaufgabe.\nFrüh fertig\n– Einkaufszettel für 36 Personen schreiben: 2250 g Quark, 900 ml Milch, 1800 g Obst, 9 EL Honig.",
+  "sachanalyse": "Mengen und Einheiten\n– Rezepte verwenden Abkürzungen wie EL, TL, g, kg, ml und l [[fdk 14, 17]]\n– 1 Liter sind 1000 Milliliter, 1 Kilogramm sind 1000 Gramm [[fdk 14, 17]]\n– Auf einen Esslöffel passen etwa 10 Gramm [[fdk 14, 17]]\n– Beim Küche-Erforschen wiegen Kinder Lebensmittel, messen Gefäße nach und lesen Packungsangaben [[fdk 17]]\n– Mengen umzurechnen ist eine Aufgabe zum Fordern [[mfj mfj:40]]\nKochen in der Klasse\n– Frische Kiwi, Ananas und Papaya enthalten Enzyme, die Milcheiweiß spalten, die Speise wird bitter [[mfj 35]]\n– Milchprodukte werden gekühlt, ungewaschenes und gewaschenes Obst wird getrennt [[mfj 35]]\n– Beim Abschmecken wandert der Quark vom großen auf den kleinen Löffel, die Löffel berühren sich nicht [[mfj 13, 46]]\n– Eltern lassen sich gut als Helfer einbinden [[mfj 34]]\nWas Kinder gewinnen\n– Nach dem Ernährungsführerschein trauen sich 58 Prozent statt vorher 35 Prozent zu, einen Fruchtquark allein zu machen [[poetting13 243]]",
+  "lernvoraussetzungen": "Die Kinder kennen Gramm, Kilogramm, Milliliter und Liter, können dreistellige Zahlen mit einstelligen malnehmen und haben schon einmal in der Schule zubereitet oder zu Hause mitgeholfen. Messer und Waage sind eingeführt oder werden kurz vorgemacht.",
+  "lv": {
+   "vw": [
+    {
+     "t": "mit Zahlen bis 2000 rechnen und eine Zahl verdoppeln",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "Gramm in Kilogramm und Milliliter in Liter umwandeln",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "mit Kindermesser und Brett sicher umgehen",
+     "kb": "methode",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Für 24 Personen nimmt man von allem 20 mehr als für 4."
+    },
+    {
+     "t": "Man muss nur eine Zutat vervielfachen, der Rest passt schon."
+    },
+    {
+     "t": "Die Waage zeigt das Gewicht mit Schüssel, das zählt man einfach mit."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Portionen-Hilfe und gezeichnete Becher für Basis",
+     "art": "diff"
+    },
+    {
+     "t": "Rezept für 30 und zweiter Rechenweg für Erweitert",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter Zutat, Portion, abmessen und Rest an die Tafel",
+     "art": "sprache"
+    },
+    {
+     "t": "Waagen testen, Allergien klären, Kühlplatz organisieren",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann mit dem Rezept für 4 rechnerisch richtig alle Zutaten für 24 Personen berechnen.",
+   "Der Schüler kann anhand der Packungsgrößen begründet die Einkaufsmenge an Quark und Milch bestimmen.",
+   "Der Schüler kann mit Küchenwaage und Messbecher genau die Zutaten für eine Gruppenportion abmessen.",
+   "Der Schüler kann in der Gruppe sauber und verlässlich beim Zubereiten und Aufräumen eine eigene Aufgabe übernehmen.",
+   "Der Schüler kann am Ende der Stunde mit einem Vergleich beurteilen, ob die berechnete Menge für die Klasse gereicht hat."
+  ],
+  "vorher": [
+   {
+    "t": "Allergien und Unverträglichkeiten bei den Familien erfragen",
+    "tage": 7
+   },
+   {
+    "t": "Kiwi-Test zu Hause ausprobieren: Quark mit frischer Kiwi muss nach etwa 30 Minuten spürbar bitterer schmecken als der Bananenquark. Sonst länger stehen lassen oder nur erklären.",
+    "tage": 5
+   },
+   {
+    "t": "Zutaten einkaufen und kühlen, Küchenwaagen und Batterien prüfen",
+    "tage": 1
+   },
+   {
+    "t": "Blätter und Karten drucken, Gruppentabletts packen",
+    "tage": 1
+   },
+   {
+    "t": "Obst waschen, Äpfel halbieren",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Rezeptkarte für 4",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Obstquark für 4 Personen: 250 g Quark, 100 ml Milch, 200 g Obst, 1 Esslöffel Honig",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Portionen-Hilfe",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "basis",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Personen: 4, 8, 12, 16, 20, 24. So oft das Rezept: 1, 2, 3, 4, 5, 6 mal. Rechne jede Zutat mit derselben Zahl mal.",
+      "r": "",
+      "bild": "zeichen:gut"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Küchenkonferenz-Rollen",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Rechnen: rechnet laut vor und schreibt auf",
+      "r": "",
+      "bild": "zeichen:schreiben"
+     },
+     {
+      "v": "Prüfen: rechnet auf einem zweiten Weg nach",
+      "r": "",
+      "bild": "zeichen:lupe"
+     },
+     {
+      "v": "Fragen: fragt nach, bis alle den Weg erklären können",
+      "r": "",
+      "bild": "zeichen:fragen"
+     },
+     {
+      "v": "Einkauf: behält Packungsgrößen und Reste im Blick",
+      "r": "",
+      "bild": "zeichen:holen"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Lösungen Großrezept",
+    "art": "text",
+    "text": "Für 4: 250 g Quark, 100 ml Milch, 200 g Obst, 1 EL Honig\nFür 8: 500 g, 200 ml, 400 g, 2 EL\nFür 24 (6-mal): 1500 g = 1,5 kg Quark, 600 ml Milch, 1200 g = 1,2 kg Obst, 6 EL Honig\nEinkauf für 24: 3 Becher Quark zu 500 g ohne Rest, 1 l Milch mit 400 ml Rest\nFür 30 (7,5-mal): 1875 g Quark, 750 ml Milch, 1500 g Obst, 7½ EL Honig\nEinkauf für 30: 4 Becher Quark mit 125 g Rest, 1 l Milch mit 250 ml Rest"
+   },
+   {
+    "id": "k5",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Obstquark: Von 4 auf 24\n24 : 4 = 6, also alles 6-mal\n\nQuark: 250 g · 6 = ____\nMilch: 100 ml · 6 = ____\nObst: 200 g · 6 = ____\nHonig: 1 EL · 6 = ____\n\nDrei Fragen beim Umrechnen:\nWie viel mal so viele sind wir?\nHabe ich jede Zutat mit derselben Zahl gerechnet?\nPasst die Einheit?"
+   }
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Großrezept Obstquark",
+   "s": {
+    "titel": "Unser Großrezept: Obstquark",
+    "groesse": 13,
+    "lin": "4"
+   },
+   "bs": [
+    {
+     "typ": "kasten",
+     "titel": "Spickzettel",
+     "text": "1 kg = 1000 g · 1 l = 1000 ml · EL = Esslöffel · Rechne jede Zutat mit derselben Zahl.",
+     "stil": "tipp"
+    },
+    {
+     "typ": "ueberschrift",
+     "text": "1. Umrechnen",
+     "stufe": "3"
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Zutat",
+       "für 4",
+       "für 8",
+       "für 24"
+      ],
+      [
+       "Quark",
+       "250 g",
+       "[500 g]",
+       "[1500 g]"
+      ],
+      [
+       "Milch",
+       "100 ml",
+       "[200 ml]",
+       "[600 ml]"
+      ],
+      [
+       "Obst",
+       "200 g",
+       "[400 g]",
+       "[1200 g]"
+      ],
+      [
+       "Honig",
+       "1 EL",
+       "[2 EL]",
+       "[6 EL]"
+      ]
+     ],
+     "zl": 5,
+     "sp": 4,
+     "kopf": true,
+     "kopfSp": true,
+     "zh": 9
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Einkauf für 24: Quark gibt es in Bechern zu 500 g, Milch in Packungen zu 1 l. Was kaufst du? Was bleibt übrig?",
+     "loesung": "3 Becher Quark, nichts bleibt übrig. 1 l Milch, 400 ml bleiben übrig.",
+     "z": 2
+    },
+    {
+     "typ": "ueberschrift",
+     "text": "2. Unsere Gruppenportion für 4",
+     "stufe": "3"
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "Zutat",
+       "Quark",
+       "Milch",
+       "Obst",
+       "Honig"
+      ],
+      [
+       "Soll",
+       "250 g",
+       "100 ml",
+       "200 g",
+       "1 EL"
+      ],
+      [
+       "gemessen",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 3,
+     "sp": 5,
+     "kopf": true,
+     "kopfSp": true,
+     "zh": 9
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Ihr seid 30: Rechne alle vier Zutaten um und erkläre deinen Weg.",
+     "loesung": "30 = 28 + 2. 28 ist 7-mal 4, 2 ist die Hälfte von 4, also 7,5-mal: 1875 g Quark, 750 ml Milch, 1500 g Obst, 7½ EL Honig.",
+     "niveau": 3,
+     "z": 4
+    }
+   ]
+  }
+ ]
+}
