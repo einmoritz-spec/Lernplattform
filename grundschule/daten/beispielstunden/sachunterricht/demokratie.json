@@ -440,7 +440,7 @@
     },
     {
      "anw": "Prüfe jeden Fall. Schreibe ja oder nein und die fehlende Regel auf.",
-     "loesung": "1: nein, gleich. 2: nein, allgemein. 3: nein, geheim. 4: nein, frei. 5: ja, keine Regel fehlt.",
+     "loesung": "",
      "niveau": 0,
      "z": 0,
      "lin": "",
@@ -455,28 +455,28 @@
       ],
       [
        "1. Tom hat Geburtstag und bekommt zwei Stimmzettel.",
-       "",
-       ""
+       "[nein]",
+       "[gleich]"
       ],
       [
        "2. Nur wer die Hausaufgaben hat, darf wählen.",
-       "",
-       ""
+       "[nein]",
+       "[allgemein]"
       ],
       [
        "3. Alle heben die Hand. Jeder sieht, wen du wählst.",
-       "",
-       ""
+       "[nein]",
+       "[geheim]"
       ],
       [
        "4. „Wähl mich, sonst darfst du nicht mitspielen.“",
-       "",
-       ""
+       "[nein]",
+       "[frei]"
       ],
       [
        "5. Jedes Kind kreuzt allein in der Kabine an.",
-       "",
-       ""
+       "[ja]",
+       "[keine]"
       ]
      ],
      "zl": 6,

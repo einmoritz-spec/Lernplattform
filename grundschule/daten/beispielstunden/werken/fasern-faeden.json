@@ -325,9 +325,9 @@
     "kommentar": "Die Frage vom Anfang schließt den Bogen. Der Ausblick verbindet den Faden mit Stoffen, die später untersucht werden."
    }
   ],
-  "material": "Für die Lehrkraft: Märchenwolle, dickes Wollgarn, Rohwolle, vier Bildkarten (Schur, Waschen, Kardieren, Spinnen)\nJe Kind: 15 cm mehrfädiges Wollgarn, Lupe, Klebestreifen, Blätter „Vom Schaf zum Faden“ und „Faden-Forscher“, Stift\nJe Paar: Märchenwolle in schmalen Streifen, etwa 30 cm lang, Reserve für Fehlversuche, etwas Baumwollwatte als Ersatz bei Wollallergie\nVorher selbst einen Faden drehen und prüfen, ob das Garn sich leicht aufdrehen lässt.",
+  "material": "Für die Lehrkraft: Märchenwolle, dickes Wollgarn, Rohwolle, vier Bildkarten (Schur, Waschen, Kardieren, Spinnen), Wortkarten Garn, Faden, Faser\nFür die Basisfassung: je Paar ein Satz kleiner Bildkarten zum Legen, dickes Garn\nFür schnelle Paare: ein zweites, anders dickes Garn\nJe Kind: 15 cm mehrfädiges Wollgarn, Lupe, Klebestreifen, Blätter „Vom Schaf zum Faden“ und „Faden-Forscher“, Stift\nJe Paar: Märchenwolle in schmalen Streifen, etwa 30 cm lang, Reserve für Fehlversuche, etwas Baumwollwatte als Ersatz bei Wollallergie, Klebeband zum Befestigen eines Fadenendes\nVorher selbst einen Faden drehen und prüfen, ob das Garn sich leicht aufdrehen lässt.",
   "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Lose Fasern gleiten auseinander, gedrehte Fasern halten zusammen.\n– Filzen, Flechten und Weben sind andere Stunden.\n\nDifferenzierung\n– Basis: dickes Garn, vorbereitete Streifen, Bildkarten, Zeigen statt Schreiben.\n– Erweitert: zweites Garn vergleichen, zwei Fäden zur Kordel drehen.\n– Motorik: Ein Ende mit Klebeband am Tisch befestigen.\n\nSicherheit\n– Vorher nach Allergien und Unverträglichkeiten gegen Wolle fragen; Baumwollwatte als Ersatz zum Drehen anbieten.\n– Fäden nie um Hals oder Finger wickeln.\n– Nach dem Anfassen der Rohwolle Hände waschen.\n\nWenn die Zeit knapp wird\n– Rohwolle nur zeigen und das Falten zum doppelten Faden weglassen.",
-  "sachanalyse": "Vom Schaf zur Wolle\n– Wollschafe müssen mindestens einmal im Jahr geschoren werden [[lavschaf]]\n– Am besten wird zwischen Mitte Mai und Ende Juni geschoren, dann ist die Wolle bis zum Winter wieder dick genug [[bzlschaf]]\n– Rohwolle enthält neben den Fasern Wollfett (Lanolin), Wollschweiß und Schmutz [[spwolle]]\nFäden drehen und erkunden\n– In der 1. Schulstufe wird gefragt, wie sich Wolle anfühlt, aussieht und riecht und wie aus ihr ein Faden entsteht [[oot 16]]\n– Eine Lernaufgabe lässt Kinder Fasern und Fäden erkunden, indem sie Wolle zerlegen und trieseln [[oot 28]]\n– Trieseln heißt dort das Aufdrehen von Schnüren und Garnen [[oot 11]]\n– Zu den Rohstoffen gehören tierische und pflanzliche wie Schafwolle, Baumwolle und Seide [[oot 20]]\nVom Faden zum Stoff\n– Gewebte und gestrickte Flächen sind textile Flächen, die Kinder erkunden [[oot 18]]\n– In einem Gewebe verkreuzen sich Fäden rechtwinklig [[dmwebs]]\n– Die Längsfäden heißen Kette, die Querfäden Schuss [[braunsd]]\n– Nicht jeder Stoff ist gewebt [[dmwebs]]",
+  "sachanalyse": "Vom Schaf zur Wolle\n– Wollschafe müssen mindestens einmal im Jahr geschoren werden [[lavschaf]]\n– Am besten wird zwischen Mitte Mai und Ende Juni geschoren, dann ist die Wolle bis zum Winter wieder dick genug [[bzlschaf]]\n– Rohwolle enthält neben den Fasern Wollfett (Lanolin), Wollschweiß und Schmutz [[spwolle]]\nFäden drehen und erkunden\n– Eine Handreichung aus Oberösterreich lässt in der 1. Schulstufe fragen, wie sich Wolle anfühlt, aussieht und riecht und wie aus ihr ein Faden entsteht [[oot 16]]\n– Eine Lernaufgabe lässt Kinder Fasern und Fäden erkunden, indem sie Wolle zerlegen und trieseln [[oot 28]]\n– Trieseln heißt dort das Aufdrehen von Schnüren und Garnen [[oot 11]]\n– Textile Rohstoffe sind tierischer oder pflanzlicher Herkunft, zum Beispiel Schafwolle, Baumwolle und Seide [[oot 20]]\nVom Faden zum Stoff\n– Gewebte und gestrickte Flächen sind textile Flächen, die Kinder erkunden [[oot 18]]\n– In einem Gewebe verkreuzen sich Fäden rechtwinklig [[dmwebs]]\n– Die Längsfäden heißen Kette, die Querfäden Schuss [[braunsd]]\n– Nicht jeder Stoff ist gewebt [[dmwebs]]",
   "lernvoraussetzungen": "Die Kinder kennen Wolle von Kleidung und Schafe aus Bildern oder vom Bauernhof. Sie können vorsichtig mit den Fingern drehen und zu zweit arbeiten. Fachwörter wie Faser werden in der Stunde eingeführt.",
   "lv": {
    "vw": [
@@ -417,10 +417,11 @@
      "typ": "bild"
     },
     {
-     "typ": "text",
      "text": "Was passiert zuerst? Schreibe die Zahlen 1 bis 4 in die Kästen.",
      "align": "links",
-     "gr": "normal"
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
      "zellen": [
@@ -492,10 +493,11 @@
      "typ": "bild"
     },
     {
-     "typ": "text",
      "text": "**Teil 1:** Drehe dein Garn auf. Klebe auf.",
      "align": "links",
-     "gr": "normal"
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
      "zellen": [
@@ -521,10 +523,11 @@
      "typ": "tabelle"
     },
     {
-     "typ": "text",
      "text": "**Teil 2:** Ziehe vorsichtig. Was passiert?",
      "align": "links",
-     "gr": "normal"
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
      "zellen": [

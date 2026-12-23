@@ -111,7 +111,7 @@
     "kb": "Schreiben",
     "diff": {
      "an": true,
-     "basis": "mit dem Tipp, den sie auf der Konferenzkarte angekreuzt haben",
+     "basis": "mit dem Tipp, der auf der Konferenzkarte notiert ist",
      "erw": "mit zwei Änderungen, darunter das Umstellen eines Satzes, und einer Begründung"
     }
    }
@@ -241,7 +241,7 @@
     "kinder": "Stellen Tätigkeiten aus ihren Texten ohne Worte dar und lockern die Schreibhand.",
     "medien": [],
     "kommentar": "Nach langem Schreiben entlastet die Bewegung Hand und Kopf und schafft Abstand zum eigenen Text vor der Konferenz.",
-    "kommentarAp": "Die Pause bleibt freiwillig albern und kurz, sodass alle mitmachen können."
+    "kommentarAp": "Die Pause ist kurz und darf albern sein, so können alle mitmachen."
    },
    {
     "phase": "Schreibkonferenz",
@@ -258,7 +258,7 @@
      3
     ],
     "lehrer": "Bildet Dreiergruppen und verteilt die Rollen: Autorin oder Autor, Klasse-3-Kind, Reihenfolge-Prüfer.\nMacht die erste Runde kurz vor: vorlesen, Frage, Tipp.\nAchtet darauf, dass die Autorin oder der Autor selbst entscheidet, was geändert wird.",
-    "kinder": "Lesen ihren Entwurf laut vor.\nDas Klasse-3-Kind fragt, was unklar ist. Die Prüferin oder der Prüfer zählt die Schritte an den Fingern mit.\nDie Autorin oder der Autor kreuzt an, notiert einen Tipp und wechselt die Rolle.",
+    "kinder": "Lesen ihren Entwurf laut vor.\nDas Klasse-3-Kind fragt, was unklar ist. Die Prüferin oder der Prüfer zählt die Schritte an den Fingern mit.\nDie Gruppe kreuzt auf der Karte an, ein Kind notiert dort den Tipp, dann wechseln die Rollen.",
     "medien": [
      {
       "typ": "blatt",
@@ -281,7 +281,7 @@
      "Lest vor, fragt nach und gebt einen Tipp.",
      "In Dreiergruppen mit Rollen",
      "Konferenzkarte mit Satzanfängen",
-     "Fertig, wenn jedes Kind einen Tipp notiert hat.",
+     "Fertig, wenn auf jeder Karte ein Tipp steht.",
      "Die Autorin oder der Autor liest den Tipp noch einmal vor.",
      "Blatt „Unsere Schreibkonferenz“"
     ]
@@ -574,7 +574,7 @@
      "typ": "kasten"
     },
     {
-     "anw": "Prüft den Text. Kreuze an, was schon stimmt.",
+     "anw": "Prüft den Text. Kreuzt an, was schon stimmt.",
      "art": "textlupe",
      "thema": "",
      "wort": "HERBST",
@@ -583,7 +583,6 @@
      "lupe": [
       "ueberschrift",
       "reihenfolge",
-      "woerter",
       "gelesen"
      ],
      "wortspeicher": "",

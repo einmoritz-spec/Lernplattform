@@ -574,18 +574,18 @@
       ],
       [
        "A",
-       "",
-       ""
+       "[0 %]",
+       "[nein]"
       ],
       [
        "B",
-       "",
-       ""
+       "[100 %]",
+       "[ja]"
       ],
       [
        "C",
-       "",
-       ""
+       "[30 %]",
+       "[nein]"
       ]
      ],
      "zl": 4,
@@ -600,7 +600,7 @@
     },
     {
      "anw": "Welches Brot ist ein Vollkornbrot? Woran erkennst du das?",
-     "loesung": "A 0 %, nein. B 100 %, ja. C 30 %, nein. Also Brot B.",
+     "loesung": "Brot B. Nur dort sind mindestens 90 % Vollkorn.",
      "niveau": 1,
      "z": 1,
      "lin": "",

@@ -543,23 +543,23 @@
       ],
       [
        "A",
-       "",
-       ""
+       "[Ein Kabel an der Batterie ist lose.]",
+       "[Kabel wieder angeschlossen.]"
       ],
       [
        "B",
-       "",
-       ""
+       "[Die Lampe ist locker.]",
+       "[Lampe festgedreht.]"
       ],
       [
        "C",
-       "",
-       ""
+       "[Die Klemme sitzt auf der Kunststoffhülle.]",
+       "[Klemme ans blanke Metall gesetzt.]"
       ],
       [
        "D",
-       "",
-       ""
+       "[Die Batterie ist leer.]",
+       "[Batterie getauscht.]"
       ]
      ],
      "zl": 5,

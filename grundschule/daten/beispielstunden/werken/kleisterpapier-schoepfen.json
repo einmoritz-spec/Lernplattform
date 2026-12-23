@@ -352,7 +352,7 @@
     "kommentar": "Die Kinder erleben, dass sie nun selbst erklären können, was am Anfang ein Rätsel war. Der Ausblick gibt dem Bogen einen Zweck."
    }
   ],
-  "material": "Für jedes Kind: Bogen festes Zeichenpapier (etwa 120 g/m²), Probefläche, Pinsel oder Schwamm, Malkittel, Spurenkarte und Mein Plan\nFür jede Tischgruppe: dick angerührter, gequollener Tapetenkleister (Methylcellulose, ohne Kunstharzzusätze) mit Gouache oder Abtönfarbe, Kämme, Korken, Schwämme, Zeitung, Lappen, Wasserschüssel\nFür die Lehrkraft: bezogene Mappe, drei fertige Musterbogen, Trockenfläche am Boden oder auf Tischen, Gegenstände zum Legen der Schrittfolge\nVorher: Kleister rechtzeitig anrühren und quellen lassen, die Dicke an einem Probestreifen testen.",
+  "material": "Für jedes Kind: Bogen festes Zeichenpapier (etwa 120 g/m²), Probefläche, Pinsel oder Schwamm, Malkittel, Spurenkarte und Mein Plan\nFür jede Tischgruppe: dick angerührter, gequollener Tapetenkleister (Methylcellulose, ohne Kunstharzzusätze) mit Gouache oder Abtönfarbe, Kämme, Korken, Schwämme, Zeitung, Lappen, Wasserschüssel\nFür Schnelle: Bürste oder Wellpappe als fünftes Werkzeug, angefeuchtete Blätter für einen Abzug\nFür die Lehrkraft: bezogene Mappe, drei fertige Musterbogen, Trockenfläche am Boden oder auf Tischen, Gegenstände zum Legen der Schrittfolge\nVorher: Kleister rechtzeitig anrühren und quellen lassen, die Dicke an einem Probestreifen testen.",
   "notizen": "Didaktischer Schwerpunkt\n– Jedes Werkzeug hinterlässt eine eigene Spur. Wer das weiß, kann sein Muster planen.\n– Das Schöpfen von Papier gehört in eine eigene Stunde.\n\nDifferenzierung\n– Basis: eine Farbe, vorbereiteter Kleister, großflächige Muster mit den Fingern.\n– Erweitert: eine Reihe, die sich wiederholt, ein Abzug auf einem angefeuchteten Blatt oder ein selbst gebautes Musterwerkzeug.\n– Lesen: Die Sätze auf „Mein Plan“ werden vorgelesen und mit Gegenständen gestützt.\n\nSicherheit\n– Nur Kleister ohne Kunstharzzusätze. Kleister und Farbe nicht in den Mund oder in die Augen bringen.\n– Kleisterreste auf dem Boden sofort aufwischen, sonst wird es rutschig.\n\nWenn die Zeit knapp wird\n– Nur drei Werkzeuge erproben und die Aufgabe für Schnelle weglassen.",
   "sachanalyse": "Kleisterpapier\n– Kleisterpapier ist ein altes Verfahren, um farbiges Papier für Bücher, Mappen und Schachteln herzustellen [[lpwe10 11]]\n– Es dient als farbiges Bezugspapier, das Kinder mit verschiedenen Mitteln mustern [[lpwe10 11]]\nMaterial und Werkzeuge\n– Gebraucht werden dick angerührter, gequollener Tapetenkleister ohne Kunstharzzusätze, in den Farbe gemischt wird, und festes Papier [[lpwe10 11]]\n– Zum Mustern eignen sich zum Beispiel Kämme, Finger, Korken, Schwamm, Bürste und Wellpappe [[lpwe10 11]]\nArbeitsweise und Verwendung\n– Zuerst wird die Kleisterfarbe aufgetragen, dann werden Muster hineingezogen, etwa Linien mit dem Kamm oder Wolken mit dem Schwamm [[krauter20]]\n– Für einen Abzug drückt man ein angefeuchtetes Blatt leicht auf die gefärbte Fläche und zieht es wieder ab [[krauter20]]\n– Das fertige Papier trocknet flach ausgelegt [[frkleist]]\n– Es eignet sich danach zum Beispiel für Collagen, Karten, Umschläge oder Bucheinbände [[frkleist]]",
   "lernvoraussetzungen": "Die Kinder haben mit Pinsel und Farbe gemalt und kennen Kleber aus dem Alltag. Kleisterfarbe und das Mustern mit Werkzeugen sind neu. Lesen ist noch wenig geübt, darum werden Sätze vorgelesen und mit Gegenständen gestützt.",
@@ -498,7 +498,14 @@
      "anw": "Was kommt zuerst? Nummeriere.",
      "geschichte": "eigen",
      "text": "Ich lege Zeitung aus.\nIch streiche Kleisterfarbe auf.\nIch ziehe ein Muster.\nIch lege das Papier flach hin.\nIch wasche meine Hände.",
-     "typ": "ordnen"
+     "typ": "ordnen",
+     "reihe": [
+      3,
+      0,
+      4,
+      1,
+      2
+     ]
     },
     {
      "anw": "Zeichne dein Muster.",
@@ -539,8 +546,8 @@
        "Korken",
        "Kamm",
        "Korken",
-       "",
-       ""
+       "[Kamm]",
+       "[Korken]"
       ],
       [
        "",

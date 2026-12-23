@@ -460,7 +460,7 @@
      "typ": "tabelle"
     },
     {
-     "anw": "Probiere eine andere Bindung: zwei über, zwei unter. Trage zwei Reihen ein. Reihe 2 ist wieder das Gegenteil.",
+     "anw": "Probiere eine andere Bindung: zwei über, zwei unter. Reihe 1 ist vorgegeben. Trage Reihe 2 ein. Sie ist wieder das Gegenteil.",
      "loesung": "",
      "niveau": 3,
      "z": 0,
@@ -479,11 +479,11 @@
       ],
       [
        "1",
-       "[über]",
-       "[über]",
-       "[unter]",
-       "[unter]",
-       "[über]"
+       "über",
+       "über",
+       "unter",
+       "unter",
+       "über"
       ],
       [
        "2",

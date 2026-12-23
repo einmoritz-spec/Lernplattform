@@ -412,15 +412,15 @@
       ],
       [
        "Ich ziehe an Band A.",
-       ""
+       "[Er beugt sich.]"
       ],
       [
        "Ich ziehe an Band B.",
-       ""
+       "[Er streckt sich.]"
       ],
       [
        "Ich schiebe an Band A.",
-       ""
+       "[Nichts passiert.]"
       ]
      ],
      "zl": 4,
@@ -435,7 +435,7 @@
     },
     {
      "anw": "Male den Beuger rot und den Strecker blau an.",
-     "loesung": "Band A ist der Beuger (rot), Band B ist der Strecker (blau). Tabelle: Er beugt sich. Er streckt sich. Nichts passiert.",
+     "loesung": "Band A ist der Beuger (rot), Band B ist der Strecker (blau).",
      "niveau": 1,
      "z": 0,
      "lin": "",

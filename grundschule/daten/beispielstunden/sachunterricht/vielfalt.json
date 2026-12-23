@@ -325,7 +325,7 @@
    "bs": [
     {
      "anw": "Prüfe jeden Satz mit den Kinderkarten. Schreibe die Namen auf.",
-     "loesung": "1: passt Ben, Paul. Passt nicht Jonas, Emil. 2: passt Lea, Nele. Passt nicht Mia, Ayla. 3: passt Ayla. Passt nicht Mia, Emil. „Alle“ stimmt nie.",
+     "loesung": "Siehe Tabelle. „Alle“ stimmt nie.",
      "niveau": 0,
      "z": 0,
      "lin": "",
@@ -341,21 +341,21 @@
       ],
       [
        "1. Alle Jungen spielen gern Fußball.",
-       "",
-       "",
-       ""
+       "[Ben, Paul]",
+       "[Jonas, Emil]",
+       "[nein]"
       ],
       [
        "2. Alle Mädchen tanzen gern.",
-       "",
-       "",
-       ""
+       "[Lea, Nele]",
+       "[Mia, Ayla]",
+       "[nein]"
       ],
       [
        "3. Alle Kinder mit Brille lesen am liebsten.",
-       "",
-       "",
-       ""
+       "[Ayla]",
+       "[Mia, Emil]",
+       "[nein]"
       ]
      ],
      "zl": 4,

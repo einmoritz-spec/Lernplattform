@@ -114,7 +114,7 @@
     "kb": "Zuhören",
     "diff": {
      "an": true,
-     "basis": "mit der Prüfkarte zum Abhaken",
+     "basis": "mit den drei Prüffragen an der Tafel zum Abhaken",
      "erw": "mit einem Vorschlag, wo man die Antwort sicher nachprüfen kann"
     }
    }
@@ -228,7 +228,7 @@
      4
     ],
     "lehrer": "Erklärt: „Jetzt stellt ihr ein anderes Paar auf die Probe.“ Betont das Wort ÜBUNG und dass nichts verschickt wird.\nZeigt ein Beispiel für eine Schwachstelle: ein Stand von vor drei Jahren.\nSammelt nach zwölf Minuten die Blätter ein und gibt sie an ein anderes Paar.\nHört bei den Prüfgesprächen zu und fragt: „Woran habt ihr das gemerkt?“",
-    "kinder": "Erfinden zu zweit einen Treffer zum Schulfest mit genau einer Schwachstelle.\nPrüfen den Treffer eines anderen Paares mit den drei Fragen.\nSchreiben die Schwachstelle und einen Weg zum Nachprüfen auf.\nGeben Rückmeldung: „Ich habe gehört, dass ihr … Gemerkt habe ich es an …“",
+    "kinder": "Erfinden zu zweit einen Treffer zum Schulfest mit genau einer Schwachstelle.\nPrüfen den Treffer eines anderen Paares mit den drei Fragen.\nSchreiben die Schwachstelle und einen Weg zum Nachprüfen auf.\nGeben Rückmeldung: „Die Schwachstelle in eurem Treffer ist … Gemerkt haben wir es an …“",
     "medien": [
      {
       "typ": "blatt",
@@ -401,39 +401,39 @@
    },
    "bs": [
     {
-     "typ": "text",
      "text": "Heute ist der 2. Mai 2027. Mia und Ben wollen wissen: **Wann öffnet das Freibad in Sonnenbach?** Sie suchen im Internet. Die Treffer sind zum Üben erfunden.",
      "align": "links",
      "gr": "normal",
-     "zeilenNr": false
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "kasten",
      "titel": "Treffer A: ANZEIGE Planschbecken-Paradies",
      "text": "Freibad noch zu? Hol dir dein eigenes Becken! Nur heute zum halben Preis. Jetzt kaufen!\n**Von:** Laden „Planschbecken-Paradies“ · **Stand:** 1. Mai 2027",
      "stil": "rahmen",
-     "align": "links"
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "kasten",
      "titel": "Treffer B: Unsere Ausflugstipps",
      "text": "Das Freibad Sonnenbach öffnet am 1. Juni um 10 Uhr. Wir waren begeistert!\n**Von:** Familie Kunz · **Stand:** Mai 2024",
      "stil": "rahmen",
-     "align": "links"
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "kasten",
      "titel": "Treffer C: Weitergeleitete Nachricht",
      "text": "ACHTUNG!!! Das Freibad bleibt für IMMER zu!!! Schickt das sofort an alle weiter!!!\n**Von:** unbekannt · **Stand:** keine Angabe",
      "stil": "rahmen",
-     "align": "links"
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "kasten",
      "titel": "Treffer D: Stadt Sonnenbach, Bäder",
      "text": "Die Freibadsaison beginnt in diesem Jahr am 15. Mai. Geöffnet ist ab 10 Uhr.\n**Von:** Rathaus der Stadt Sonnenbach · **Stand:** 28. April 2027",
      "stil": "rahmen",
-     "align": "links"
+     "align": "links",
+     "typ": "kasten"
     }
    ]
   },
@@ -447,7 +447,6 @@
    },
    "bs": [
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Treffer",
@@ -484,35 +483,36 @@
      "sp": 4,
      "kopf": true,
      "zh": 9,
+     "align": "links",
      "breiten": "gleich",
      "linien": "alle",
      "farbe": "grau",
-     "align": "links",
+     "typ": "tabelle",
      "anw": "Prüfe jeden Treffer. Schreibe in die Tabelle."
     },
     {
-     "typ": "aufgabe",
      "anw": "Welchem Treffer glaubst du? Begründe mit zwei Angaben und nenne so deine Quelle.",
      "loesung": "Ich glaube Treffer D. Er kommt vom Rathaus und ist vom 28. April 2027, also ganz neu.",
      "niveau": 1,
      "z": 2,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "B und D nennen verschiedene Tage. Erkläre, wie das sein kann.",
      "loesung": "B ist von 2024 und deshalb veraltet. In diesem Jahr gilt der neue Termin.",
      "niveau": 2,
      "z": 2,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Treffer C sollst du weiterschicken. Was tust du? Warum?",
      "loesung": "Ich schicke ihn nicht weiter. Niemand weiß, wer das geschrieben hat. Ich prüfe beim Rathaus nach.",
      "niveau": 3,
      "z": 2,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -526,14 +526,13 @@
    },
    "bs": [
     {
-     "typ": "text",
-     "text": "Erfindet einen Treffer zur Frage: **Wann ist das Schulfest der Sonnenschule?** Baut **genau eine** Schwachstelle ein: alt, Werbung oder unbekannter Absender. Schreibt oben drüber **ÜBUNG**. Schickt nichts weiter und nehmt keine echten Namen.",
+     "text": "Erfindet einen Treffer zur Frage: **Wann ist das Schulfest der Sonnenschule?** Baut **genau eine** Schwachstelle ein: alt, Werbung oder unbekannter Absender. Schreibt oben drüber das Wort ÜBUNG. Schickt nichts weiter und nehmt keine echten Namen.",
      "align": "links",
      "gr": "normal",
-     "zeilenNr": false
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Überschrift:"
@@ -552,34 +551,35 @@
      "sp": 1,
      "kopf": false,
      "zh": 22,
+     "align": "links",
      "breiten": "gleich",
      "linien": "alle",
      "farbe": "grau",
-     "align": "links",
+     "typ": "tabelle",
      "anw": ""
     },
     {
-     "typ": "text",
      "text": "**Jetzt prüft ein anderes Paar.**",
      "align": "links",
      "gr": "normal",
-     "zeilenNr": false
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "aufgabe",
      "anw": "Wo ist die Schwachstelle? Woran merkt ihr das?",
      "loesung": "Zum Beispiel: Der Treffer ist alt. Das sieht man beim Stand.",
      "niveau": 0,
      "z": 3,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Wie könnte man die Antwort sicher herausfinden?",
      "loesung": "Zum Beispiel: auf der Seite der Schule nachsehen oder im Sekretariat fragen.",
      "niveau": 3,
      "z": 2,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

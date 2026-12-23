@@ -480,15 +480,15 @@
       ],
       [
        "Kopf: Wer? Wo?",
-       ""
+       "[z. B. Fuchs im Haus]"
       ],
       [
        "Bauch: Was passiert plötzlich?",
-       ""
+       "[z. B. ein Schlüssel im Garten]"
       ],
       [
        "Schwanz: Wie geht es aus?",
-       ""
+       "[z. B. Der Fuchs öffnet die Tür.]"
       ]
      ],
      "zl": 4,
@@ -503,7 +503,7 @@
     },
     {
      "anw": "Male in jedes Feld ein Bild.",
-     "loesung": "Zum Beispiel: Fuchs im Haus, ein Schlüssel im Garten, der Fuchs öffnet die Tür.",
+     "loesung": "Ein Beispiel steht in der Tabelle.",
      "niveau": 1,
      "z": 0,
      "lin": "",

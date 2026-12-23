@@ -225,7 +225,7 @@
      2,
      3
     ],
-    "lehrer": "Spricht „Und obendrüber, da schneit es, hu!“ frech, müde und zitternd vor und lässt raten.\nErklärt die vier Sprechzeichen am Tafelbild und legt das zweite Gedicht „Er ist’s“ dazu. Jedes Paar wählt ein Gedicht.\nGeht herum und fragt: „Warum gerade hier eine Pause?“",
+    "lehrer": "Spricht „Und obendrüber da schneit es, hu!“ frech, müde und zitternd vor und lässt raten.\nErklärt die vier Sprechzeichen am Tafelbild und legt das zweite Gedicht „Er ist’s“ dazu. Jedes Paar wählt ein Gedicht.\nGeht herum und fragt: „Warum gerade hier eine Pause?“",
     "kinder": "Probieren den Vers in verschiedenen Sprechweisen und erraten die Stimmung.\nWählen ein Gedicht, probieren Verse laut und leise aus und zeichnen ihre Zeichen ein.\nBegründen: „Hier flüstere ich, weil es schneit.“",
     "medien": [
      {
@@ -447,7 +447,7 @@
    },
    "bs": [
     {
-     "text": "In einem leeren Haselstrauch,\nda sitzen drei Spatzen, Bauch an Bauch.\n\nDer Erich rechts und links der Franz\nund mittendrin der freche Hans.\n\nSie haben die Augen zu, ganz zu,\nund obendrüber, da schneit es, hu!\n\nSie rücken zusammen dicht an dicht.\nSo warm wie der Hans hat’s niemand nicht.\n\nSie hör’n alle drei ihrer Herzlein Gepoch.\nUnd wenn sie nicht weg sind, so sitzen sie noch.\n\nChristian Morgenstern (1871–1914)",
+     "text": "In einem leeren Haselstrauch,\nda sitzen drei Spatzen, Bauch an Bauch.\n\nDer Erich rechts und links der Franz\nund mitten drin der freche Hans.\n\nSie haben die Augen zu, ganz zu,\nund obendrüber da schneit es, hu!\n\nSie rücken zusammen dicht an dicht.\nSo warm wie der Hans hat’s niemand nicht.\n\nSie hör’n alle drei ihrer Herzlein Gepoch.\nUnd wenn sie nicht weg sind, so sitzen sie noch.\n\nChristian Morgenstern (1871–1914)",
      "align": "links",
      "gr": "gross",
      "zeilenNr": false,
@@ -534,6 +534,7 @@
      "punkte": false,
      "name": true,
      "spalten": 12,
+     "titelAn": false,
      "typ": "bewertung",
      "text": "macht Pausen\nbetont wichtige Wörter\nspricht leise und laut passend\nspricht nicht zu schnell\nman spürt die Stimmung\nist gut zu verstehen"
     },

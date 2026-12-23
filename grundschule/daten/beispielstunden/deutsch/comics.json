@@ -189,7 +189,7 @@
      "Male Feld 2 und beantworte die Fragen.",
      "Zuerst allein, dann mit dem Nachbarkind",
      "Geräuschkarten an der Tafel, Satzanfang „Ich sehe …“",
-     "Fertig, wenn Feld 2 gemalt ist und Aufgabe 1 beantwortet ist.",
+     "Fertig, wenn Feld 2 gemalt ist und Aufgabe 2 beantwortet ist.",
      "Zeige deinem Nachbarkind, welche Dinge zu deinem Bild passen.",
      "Blatt „Was passiert dazwischen?“"
     ]
@@ -267,7 +267,7 @@
    }
   ],
   "material": "Blatt „Was passiert dazwischen?“ und Blatt „Die Lücke im Comic“ für jedes Kind\nDokumentenkamera, ein Blatt zum Abdecken\nKarten mit den Wörtern KLIRR, PENG, PLATSCH, KRACH\nBleistift und Buntstifte",
-  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht steht im Mittelpunkt: Zwischen zwei Bildern fehlt etwas, und beim Lesen ergänzen wir es mit den Hinweisen aus den Bildern.\n– Die Comics sind für diese Stunde gezeichnet. Sprechblasenarten und weitere Comic-Zeichen können in einer eigenen Stunde folgen.\n\nDifferenzierung\n– Erwartet: In Feld 2 fliegt der Ball in das Fenster, dazu ein Geräusch wie KLIRR.\n– Basis: Aufgaben werden vorgelesen, Antworten dürfen gemalt, gezeigt oder diktiert werden, Geräuschkarten helfen beim Schreiben.\n– Erweitert: eine zweite Möglichkeit finden und im eigenen Comic eine Lücke bauen, die mehrere Lösungen zulässt.\n– Sprache: Die Wörter Fenster, Scherben, Ballon, Kaktus, platzen und kaputt werden beim Zeigen genannt.\n\nWenn die Zeit knapp wird\n– Aufgabe 3 entfällt, in der Anschlussphase genügt ein mündliches Rätsel mit zwei Skizzen.",
+  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht steht im Mittelpunkt: Zwischen zwei Bildern fehlt etwas, und beim Lesen ergänzen wir es mit den Hinweisen aus den Bildern.\n– Die Comics sind für diese Stunde gezeichnet. Sprechblasenarten und weitere Comic-Zeichen können in einer eigenen Stunde folgen.\n\nDifferenzierung\n– Erwartet: In Feld 2 fliegt der Ball in das Fenster, dazu ein Geräusch wie KLIRR.\n– Basis: Aufgaben werden vorgelesen, Antworten dürfen gemalt, gezeigt oder diktiert werden, Geräuschkarten helfen beim Schreiben.\n– Erweitert: eine zweite Möglichkeit finden und im eigenen Comic eine Lücke bauen, die mehrere Lösungen zulässt.\n– Sprache: Die Wörter Fenster, Scherben, Ballon, Kaktus, platzen und kaputt werden beim Zeigen genannt.\n\nWenn die Zeit knapp wird\n– Aufgabe 4 auf dem Blatt „Was passiert dazwischen?“ entfällt, in der Anschlussphase genügt ein mündliches Rätsel mit zwei Skizzen.",
   "sachanalyse": "Comics als Texte\n– Comics erzählen ebenso wie Bilderbücher mit Bild und Text [[lpdlsa26 20]]\n– Solche Texte heißen auch visuell-erzählende Texte [[lpdlsa26 20]]\nText und Bild im Unterricht\n– Kinder werten aus, wie Text und Bild zusammenwirken, um eine Geschichte zu verstehen und zu deuten [[kmkdp22 18]]\n– Dieselbe Geschichte lässt sich in verschiedenen Medien vergleichen, zum Beispiel als Buch und als Film [[kmkdp22 19]]",
   "lernvoraussetzungen": "Die Kinder kennen Bildergeschichten und können zu einem Bild erzählen. Das Ergänzen eines fehlenden Moments mit Begründung wird in der Stunde Schritt für Schritt angeleitet.",
   "lv": {
@@ -349,46 +349,46 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Male in das leere Feld 2, was dazwischen passiert. Schreibe ein Geräusch dazu.",
      "loesung": "",
      "niveau": 0,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20600%20300%22%20width%3D%221200%22%20height%3D%22600%22%20fill%3D%22none%22%20stroke%3D%22%23222%22%20stroke-width%3D%222.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20font-family%3D%22sans-serif%22%3E%3Crect%20x%3D%224%22%20y%3D%224%22%20width%3D%22192%22%20height%3D%22292%22%20fill%3D%22%23fff%22/%3E%3Crect%20x%3D%224%22%20y%3D%224%22%20width%3D%2228%22%20height%3D%2226%22%20fill%3D%22%23eee%22/%3E%3Ctext%20x%3D%2218%22%20y%3D%2223%22%20font-size%3D%2218%22%20text-anchor%3D%22middle%22%20fill%3D%22%23222%22%20stroke%3D%22none%22%20font-weight%3D%22bold%22%3E1%3C/text%3E%3Cpath%20d%3D%22M100%20294%20V90%20L145%2052%20L190%2090%20V294%22%20fill%3D%22%23fff%22/%3E%3Crect%20x%3D%22114%22%20y%3D%22115%22%20width%3D%2262%22%20height%3D%2270%22%20fill%3D%22%23fff%22/%3E%3Cpath%20d%3D%22M145%20115%20v70%20M114%20150%20h62%22/%3E%3Ccircle%20cx%3D%2245%22%20cy%3D%22160%22%20r%3D%2220%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%2238%22%20cy%3D%22156%22%20r%3D%222.5%22%20fill%3D%22%23222%22/%3E%3Ccircle%20cx%3D%2252%22%20cy%3D%22156%22%20r%3D%222.5%22%20fill%3D%22%23222%22/%3E%3Cpath%20d%3D%22M37%20166%20q8%209%2016%200%22/%3E%3Cpath%20d%3D%22M29%20147%20q6%20-16%2016%20-8%20q10%20-10%2017%209%22/%3E%3Cpath%20d%3D%22M45%20180%20V225%20M45%20225%20L27%20265%20M45%20225%20L63%20265%22/%3E%3Cpath%20d%3D%22M45%20225%20L85%20240%22/%3E%3Ccircle%20cx%3D%22108%22%20cy%3D%22228%22%20r%3D%2217%22%20fill%3D%22%23fff%22/%3E%3Cpath%20d%3D%22M108%20221%20l7%205%20l-3%208%20h-8%20l-3%20-8%20z%22%20fill%3D%22%23222%22/%3E%3Cpath%20d%3D%22M62%20252%20q18%20-4%2028%20-14%20M70%20265%20q18%20-4%2030%20-18%22/%3E%3Cpath%20d%3D%22M8%20294%20H192%22/%3E%3Cpath%20d%3D%22M54%2084%20L48%20136%20L76%2084%22%20fill%3D%22%23fff%22/%3E%3Crect%20x%3D%2214.0%22%20y%3D%2250%22%20width%3D%22104%22%20height%3D%2236%22%20rx%3D%2216%22%20fill%3D%22%23fff%22/%3E%3Ctext%20x%3D%2266%22%20y%3D%2274%22%20font-size%3D%2219%22%20text-anchor%3D%22middle%22%20fill%3D%22%23222%22%20stroke%3D%22none%22%3ETooor%21%3C/text%3E%3Crect%20x%3D%22204%22%20y%3D%224%22%20width%3D%22192%22%20height%3D%22292%22%20fill%3D%22%23fff%22%20stroke-dasharray%3D%2210%207%22/%3E%3Crect%20x%3D%22204%22%20y%3D%224%22%20width%3D%2228%22%20height%3D%2226%22%20fill%3D%22%23eee%22/%3E%3Ctext%20x%3D%22218%22%20y%3D%2223%22%20font-size%3D%2218%22%20text-anchor%3D%22middle%22%20fill%3D%22%23222%22%20stroke%3D%22none%22%20font-weight%3D%22bold%22%3E2%3C/text%3E%3Crect%20x%3D%22404%22%20y%3D%224%22%20width%3D%22192%22%20height%3D%22292%22%20fill%3D%22%23fff%22/%3E%3Crect%20x%3D%22404%22%20y%3D%224%22%20width%3D%2228%22%20height%3D%2226%22%20fill%3D%22%23eee%22/%3E%3Ctext%20x%3D%22418%22%20y%3D%2223%22%20font-size%3D%2218%22%20text-anchor%3D%22middle%22%20fill%3D%22%23222%22%20stroke%3D%22none%22%20font-weight%3D%22bold%22%3E3%3C/text%3E%3Cpath%20d%3D%22M500%20294%20V90%20L545%2052%20L590%2090%20V294%22%20fill%3D%22%23fff%22/%3E%3Crect%20x%3D%22514%22%20y%3D%22115%22%20width%3D%2262%22%20height%3D%2270%22%20fill%3D%22%23fff%22/%3E%3Cpath%20d%3D%22M545%20115%20v70%20M514%20150%20h62%22/%3E%3Cpath%20d%3D%22M534%20123%20l22%204%20l-8%2014%20l20%208%20l-18%208%20l6%2018%20l-20%20-10%20l-12%2016%20l-2%20-24%20l-6%20-10%20l16%20-8%20z%22%20fill%3D%22%23999%22/%3E%3Ccircle%20cx%3D%22450%22%20cy%3D%22160%22%20r%3D%2220%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%22443%22%20cy%3D%22156%22%20r%3D%222.5%22%20fill%3D%22%23222%22/%3E%3Ccircle%20cx%3D%22457%22%20cy%3D%22156%22%20r%3D%222.5%22%20fill%3D%22%23222%22/%3E%3Cellipse%20cx%3D%22450%22%20cy%3D%22169%22%20rx%3D%225%22%20ry%3D%227%22%20fill%3D%22%23222%22/%3E%3Cpath%20d%3D%22M434%20147%20q6%20-16%2016%20-8%20q10%20-10%2017%209%22/%3E%3Cpath%20d%3D%22M450%20180%20V225%20M450%20225%20L432%20265%20M450%20225%20L468%20265%22/%3E%3Cpath%20d%3D%22M450%20193%20L424%20170%20M450%20193%20L476%20170%22/%3E%3Cpath%20d%3D%22M505%20215%20l8%2010%20l-12%203%20z%20M530%20250%20l12%204%20l-10%208%20z%20M515%20280%20l10%20-6%20l3%2010%20z%22%20fill%3D%22%23ccc%22/%3E%3Cpath%20d%3D%22M404%20294%20H596%22/%3E%3Cpath%20d%3D%22M458%2084%20L452%20136%20L480%2084%22%20fill%3D%22%23fff%22/%3E%3Crect%20x%3D%22414.0%22%20y%3D%2250%22%20width%3D%22112%22%20height%3D%2236%22%20rx%3D%2216%22%20fill%3D%22%23fff%22/%3E%3Ctext%20x%3D%22470%22%20y%3D%2274%22%20font-size%3D%2219%22%20text-anchor%3D%22middle%22%20fill%3D%22%23222%22%20stroke%3D%22none%22%3EOje%21%3C/text%3E%3C/svg%3E",
      "ratio": 0.5,
      "breite": 94,
      "align": "mitte",
      "rahmen": false,
      "unter": "",
+     "typ": "bild",
      "anw": ""
     },
     {
-     "typ": "aufgabe",
      "anw": "Was ist passiert? Schreibe einen Satz.",
      "loesung": "Der Ball ist in das Fenster geflogen.",
      "niveau": 1,
      "z": 1,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Woran merkst du das? Nenne zwei Dinge aus den Bildern.",
      "loesung": "Das Fenster ist kaputt. Überall liegen Scherben. In Bild 1 fliegt der Ball zum Fenster.",
      "niveau": 2,
      "z": 2,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Was könnte noch passiert sein? Schreibe eine zweite Idee.",
      "loesung": "Zum Beispiel: Ein Vogel hat den Ball abgelenkt.",
      "niveau": 3,
      "z": 1,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -402,49 +402,50 @@
    },
    "bs": [
     {
-     "typ": "text",
      "text": "**Zusammen:** Was fehlt in Bild 2?",
      "align": "links",
      "gr": "normal",
-     "zeilenNr": false
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20600%20300%22%20width%3D%221200%22%20height%3D%22600%22%20fill%3D%22none%22%20stroke%3D%22%23222%22%20stroke-width%3D%222.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20font-family%3D%22sans-serif%22%3E%3Crect%20x%3D%224%22%20y%3D%224%22%20width%3D%22192%22%20height%3D%22292%22%20fill%3D%22%23fff%22/%3E%3Crect%20x%3D%224%22%20y%3D%224%22%20width%3D%2228%22%20height%3D%2226%22%20fill%3D%22%23eee%22/%3E%3Ctext%20x%3D%2218%22%20y%3D%2223%22%20font-size%3D%2218%22%20text-anchor%3D%22middle%22%20fill%3D%22%23222%22%20stroke%3D%22none%22%20font-weight%3D%22bold%22%3E1%3C/text%3E%3Ccircle%20cx%3D%2255%22%20cy%3D%22150%22%20r%3D%2220%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%2248%22%20cy%3D%22146%22%20r%3D%222.5%22%20fill%3D%22%23222%22/%3E%3Ccircle%20cx%3D%2262%22%20cy%3D%22146%22%20r%3D%222.5%22%20fill%3D%22%23222%22/%3E%3Cpath%20d%3D%22M47%20156%20q8%209%2016%200%22/%3E%3Cpath%20d%3D%22M36%20143%20q-18%208%20-10%2030%20M74%20143%20q18%208%2010%2030%22%20stroke-width%3D%225%22/%3E%3Cpath%20d%3D%22M55%20170%20V215%20M55%20215%20L37%20255%20M55%20215%20L73%20255%22/%3E%3Cpath%20d%3D%22M55%20182%20L90%20165%22/%3E%3Cpath%20d%3D%22M90%20165%20C110%20140%2095%20120%20112%20108%22/%3E%3Cellipse%20cx%3D%22115%22%20cy%3D%2278%22%20rx%3D%2228%22%20ry%3D%2233%22%20fill%3D%22%23ddd%22/%3E%3Cpath%20d%3D%22M153%20268%20V196%20q11%20-18%2022%200%20V268%20Z%22%20fill%3D%22%23ccc%22/%3E%3Cpath%20d%3D%22M153%20236%20h-14%20v-22%20M175%20222%20h14%20v-20%22%20stroke-width%3D%228%22/%3E%3Cpath%20d%3D%22M153%20206%20l-9%20-5%20M175%20204%20l9%20-5%20M164%20182%20v-11%20M153%20252%20l-9%203%20M175%20248%20l9%203%22/%3E%3Cpath%20d%3D%22M140%20268%20H188%20L182%20294%20H146%20Z%22%20fill%3D%22%23fff%22/%3E%3Cpath%20d%3D%22M8%20294%20H192%22/%3E%3Cpath%20d%3D%22M70%2060%20L62%20128%20L92%2060%22%20fill%3D%22%23fff%22/%3E%3Crect%20x%3D%2217.0%22%20y%3D%2226%22%20width%3D%22130%22%20height%3D%2236%22%20rx%3D%2216%22%20fill%3D%22%23fff%22/%3E%3Ctext%20x%3D%2282%22%20y%3D%2250%22%20font-size%3D%2217%22%20text-anchor%3D%22middle%22%20fill%3D%22%23222%22%20stroke%3D%22none%22%3EMein%20Ballon%21%3C/text%3E%3Crect%20x%3D%22204%22%20y%3D%224%22%20width%3D%22192%22%20height%3D%22292%22%20fill%3D%22%23fff%22%20stroke-dasharray%3D%2210%207%22/%3E%3Crect%20x%3D%22204%22%20y%3D%224%22%20width%3D%2228%22%20height%3D%2226%22%20fill%3D%22%23eee%22/%3E%3Ctext%20x%3D%22218%22%20y%3D%2223%22%20font-size%3D%2218%22%20text-anchor%3D%22middle%22%20fill%3D%22%23222%22%20stroke%3D%22none%22%20font-weight%3D%22bold%22%3E2%3C/text%3E%3Ctext%20x%3D%22300%22%20y%3D%22185%22%20font-size%3D%2290%22%20text-anchor%3D%22middle%22%20fill%3D%22%23222%22%20stroke%3D%22none%22%20font-weight%3D%22bold%22%3E%3F%3C/text%3E%3Crect%20x%3D%22404%22%20y%3D%224%22%20width%3D%22192%22%20height%3D%22292%22%20fill%3D%22%23fff%22/%3E%3Crect%20x%3D%22404%22%20y%3D%224%22%20width%3D%2228%22%20height%3D%2226%22%20fill%3D%22%23eee%22/%3E%3Ctext%20x%3D%22418%22%20y%3D%2223%22%20font-size%3D%2218%22%20text-anchor%3D%22middle%22%20fill%3D%22%23222%22%20stroke%3D%22none%22%20font-weight%3D%22bold%22%3E3%3C/text%3E%3Ccircle%20cx%3D%22455%22%20cy%3D%22150%22%20r%3D%2220%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%22448%22%20cy%3D%22146%22%20r%3D%222.5%22%20fill%3D%22%23222%22/%3E%3Ccircle%20cx%3D%22462%22%20cy%3D%22146%22%20r%3D%222.5%22%20fill%3D%22%23222%22/%3E%3Cpath%20d%3D%22M447%20162%20q8%20-9%2016%200%22/%3E%3Cpath%20d%3D%22M436%20143%20q-18%208%20-10%2030%20M474%20143%20q18%208%2010%2030%22%20stroke-width%3D%225%22/%3E%3Cpath%20d%3D%22M455%20170%20V215%20M455%20215%20L437%20255%20M455%20215%20L473%20255%22/%3E%3Cpath%20d%3D%22M455%20182%20L490%20172%20C500%20200%20486%20225%20500%20250%22/%3E%3Cpath%20d%3D%22M553%20268%20V196%20q11%20-18%2022%200%20V268%20Z%22%20fill%3D%22%23ccc%22/%3E%3Cpath%20d%3D%22M553%20236%20h-14%20v-22%20M575%20222%20h14%20v-20%22%20stroke-width%3D%228%22/%3E%3Cpath%20d%3D%22M553%20206%20l-9%20-5%20M575%20204%20l9%20-5%20M564%20182%20v-11%20M553%20252%20l-9%203%20M575%20248%20l9%203%22/%3E%3Cpath%20d%3D%22M540%20268%20H588%20L582%20294%20H546%20Z%22%20fill%3D%22%23fff%22/%3E%3Cpath%20d%3D%22M508%20262%20l12%20-8%20l4%2012%20z%20M530%20285%20l14%20-4%20l-6%2010%20z%22%20fill%3D%22%23ddd%22/%3E%3Cpath%20d%3D%22M436%20160%20q-3%208%200%2010%20q4%20-2%200%20-10%22/%3E%3Cpath%20d%3D%22M470%2084%20L462%20126%20L492%2084%22%20fill%3D%22%23fff%22/%3E%3Crect%20x%3D%22427.0%22%20y%3D%2250%22%20width%3D%22110%22%20height%3D%2236%22%20rx%3D%2216%22%20fill%3D%22%23fff%22/%3E%3Ctext%20x%3D%22482%22%20y%3D%2274%22%20font-size%3D%2217%22%20text-anchor%3D%22middle%22%20fill%3D%22%23222%22%20stroke%3D%22none%22%3EOh%20nein%21%3C/text%3E%3C/svg%3E",
      "ratio": 0.5,
      "breite": 88,
      "align": "mitte",
      "rahmen": false,
      "unter": "",
+     "typ": "bild",
      "anw": ""
     },
     {
-     "typ": "aufgabe",
      "anw": "**Jetzt du:** Male Bild 1 und Bild 3. Feld 2 bleibt leer.",
      "loesung": "",
      "niveau": 0,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20600%20300%22%20width%3D%221200%22%20height%3D%22600%22%20fill%3D%22none%22%20stroke%3D%22%23222%22%20stroke-width%3D%222.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20font-family%3D%22sans-serif%22%3E%3Crect%20x%3D%224%22%20y%3D%224%22%20width%3D%22192%22%20height%3D%22292%22%20fill%3D%22%23fff%22/%3E%3Crect%20x%3D%224%22%20y%3D%224%22%20width%3D%2228%22%20height%3D%2226%22%20fill%3D%22%23eee%22/%3E%3Ctext%20x%3D%2218%22%20y%3D%2223%22%20font-size%3D%2218%22%20text-anchor%3D%22middle%22%20fill%3D%22%23222%22%20stroke%3D%22none%22%20font-weight%3D%22bold%22%3E1%3C/text%3E%3Crect%20x%3D%22204%22%20y%3D%224%22%20width%3D%22192%22%20height%3D%22292%22%20fill%3D%22%23fff%22%20stroke-dasharray%3D%2210%207%22/%3E%3Crect%20x%3D%22204%22%20y%3D%224%22%20width%3D%2228%22%20height%3D%2226%22%20fill%3D%22%23eee%22/%3E%3Ctext%20x%3D%22218%22%20y%3D%2223%22%20font-size%3D%2218%22%20text-anchor%3D%22middle%22%20fill%3D%22%23222%22%20stroke%3D%22none%22%20font-weight%3D%22bold%22%3E2%3C/text%3E%3Crect%20x%3D%22404%22%20y%3D%224%22%20width%3D%22192%22%20height%3D%22292%22%20fill%3D%22%23fff%22/%3E%3Crect%20x%3D%22404%22%20y%3D%224%22%20width%3D%2228%22%20height%3D%2226%22%20fill%3D%22%23eee%22/%3E%3Ctext%20x%3D%22418%22%20y%3D%2223%22%20font-size%3D%2218%22%20text-anchor%3D%22middle%22%20fill%3D%22%23222%22%20stroke%3D%22none%22%20font-weight%3D%22bold%22%3E3%3C/text%3E%3C/svg%3E",
      "ratio": 0.5,
      "breite": 88,
      "align": "mitte",
      "rahmen": false,
      "unter": "",
+     "typ": "bild",
      "anw": ""
     },
     {
-     "typ": "aufgabe",
      "anw": "Dein Nachbarkind rät: Was passiert in Bild 2?",
      "loesung": "Zum Beispiel: Das Kind ist gestolpert.",
      "niveau": 0,
      "z": 1,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }
- ]
+ ],
+ "wenigBelege": true
 }

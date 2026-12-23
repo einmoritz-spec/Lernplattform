@@ -374,7 +374,7 @@
    "bs": [
     {
      "anw": "Was ist in der Dose? Kreuze an.",
-     "loesung": "Dose 1: Brot, Milch, Getränk. Dose 2: Obst oder Gemüse, Milch, Getränk. Dose 3: Brot, Obst oder Gemüse, Milch.",
+     "loesung": "",
      "niveau": 0,
      "z": 0,
      "lin": "",
@@ -391,23 +391,23 @@
       ],
       [
        "1: Vollkornbrot, Käse, Wasser",
+       "[x]",
        "",
-       "",
-       "",
-       ""
+       "[x]",
+       "[x]"
       ],
       [
        "2: Apfel, Joghurt, Tee",
        "",
-       "",
-       "",
-       ""
+       "[x]",
+       "[x]",
+       "[x]"
       ],
       [
        "3: Brötchen, Gurke, Milch",
-       "",
-       "",
-       "",
+       "[x]",
+       "[x]",
+       "[x]",
        ""
       ]
      ],

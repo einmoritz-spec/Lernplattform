@@ -231,7 +231,7 @@
     "kommentar": "Die Frage vom Anfang wird jetzt gelöst. Beim eigenen Rätsel müssen die Kinder Merkmale auswählen, die einen Körper wirklich festlegen."
    }
   ],
-  "material": "Für den Sitzkreis: Verpackungen, Bälle, Spielwürfel, eine große Schachtel, Fühlbeutel mit einem Quader, Wortkarten Ecke, Kante, Fläche\nJe Paar: ein Holzwürfel, ein Quader mit drei verschieden großen Seiten (ohne quadratische Seite), Klebepunkte, Blankopapier, Blatt „Würfel oder Quader?“\nFür schnelle Paare: eine Pyramide mit quadratischer Grundfläche",
+  "material": "Für den Sitzkreis: Verpackungen, Bälle, Spielwürfel, eine große Schachtel, Fühlbeutel mit einem Quader, Wortkarten Ecke, Kante, Fläche mit Bild\nJe Paar: ein Holzwürfel, ein Quader mit drei verschieden großen Seiten (ohne quadratische Seite), Klebepunkte, Blankopapier, Blatt „Würfel oder Quader?“\nFür schnelle Paare: eine Pyramide mit quadratischer Grundfläche",
   "notizen": "Didaktischer Schwerpunkt\n– Würfel und Quader haben gleich viele Ecken, Kanten und Flächen. Erst die Form der Flächen trennt sie.\n– Der Würfel ist ein besonderer Quader. Das wird nur mit schnellen Kindern besprochen; „kein Würfel“ im Titel meint den Quader aus dem Beutel.\n\nDifferenzierung\n– Basis: Klebepunkte, Wortkarten mit Bild, Flächen aufeinanderlegen.\n– Erweitert: Pyramide untersuchen, Rätsel mit möglichst wenigen Hinweisen erfinden.\n– Motorik: Das Partnerkind hält den Körper beim Umfahren fest.\n\nWenn die Zeit knapp wird\n– Beim Umfahren reichen drei Flächen, die verschieden liegen (oben, vorn, an der Seite).",
   "sachanalyse": "Würfel und Quader\n– Der Würfel hat 8 Ecken, 12 Kanten und 6 gleich große quadratische Flächen [[pkcwgws 2]]\n– Auch der Quader hat 8 Ecken, 12 Kanten und 6 Flächen; sie sind Rechtecke [[pkkoerp]]\n– Beim Quader sind die gegenüberliegenden Flächen gleich groß [[pkkoerp]]\n– Dass jeder Würfel ein Quader ist, gehört zu den Beziehungen zwischen Körpern, die Kinder erklären sollen [[pkcwgk]]\nWeitere Körper\n– Die Pyramide mit viereckiger Grundfläche hat 5 Ecken, 8 Kanten und 5 Flächen, ein Viereck und vier Dreiecke [[bbmb5]]\n– Die Kugel hat nur eine gekrümmte Fläche [[mokoerp]]\n– Der Zylinder hat zwei gleiche Kreisflächen, eine gekrümmte Mantelfläche, zwei gekrümmte Kanten und keine Ecken [[pkkoerp]]\n– Der Kegel hat eine ebene und eine gekrümmte Fläche [[mokoerp]]\nHandelnd lernen\n– Kinder erschließen sich die Eigenschaften durch Herstellen, Vergleichen und Bauen; die Handlungserfahrung ist dabei zentral [[pkcwko]]\n– Würfel werden abgetastet und nachgeformt, die Begriffe Ecke, Fläche und Kante kommen in den Wortspeicher [[pkcwgws pkcwgws:1]]\n– Beim Körperrätsel werden Körper beschrieben und begründet eingeordnet [[pkcwgk]]\n– Verpackungen, Bälle und Würfel im Kreis aktivieren das Vorwissen und füllen den ersten Wortspeicher [[pkcwg1 1]]",
   "lernvoraussetzungen": "Die Kinder kennen Würfel und Schachteln aus dem Alltag, können bis 12 sicher zählen und unterscheiden Quadrat und Rechteck in Grundzügen.",
@@ -265,7 +265,7 @@
      "t": "Ecke, Kante und Fläche werden verwechselt, etwa die Kante wird als Ecke bezeichnet."
     },
     {
-     "t": "Wer gleich viele Ecken hat, ist derselbe Körper."
+     "t": "Zwei Körper mit gleich vielen Ecken sind derselbe Körper."
     },
     {
      "t": "Verdeckte Ecken und Flächen werden beim Zählen vergessen."
@@ -309,11 +309,12 @@
    },
    "bs": [
     {
-     "anw": "",
-     "typ": "text",
      "text": "Zähle an deinen Körpern und umfahre die Flächen auf einem Blatt Papier. Trage ein.",
      "align": "links",
-     "gr": "normal"
+     "gr": "normal",
+     "zeilenNr": false,
+     "anw": "",
+     "typ": "text"
     },
     {
      "zellen": [
@@ -363,8 +364,8 @@
      "typ": "aufgabe"
     },
     {
-     "anw": "Körperrätsel: Ich habe 5 Ecken und 8 Kanten. Wer bin ich?",
-     "loesung": "die Pyramide",
+     "anw": "Körperrätsel: Ich habe 6 gleiche Quadrate. Wer bin ich?",
+     "loesung": "der Würfel",
      "niveau": 2,
      "z": 1,
      "lin": "",

@@ -462,23 +462,23 @@
       ],
       [
        "Feuerwehr",
-       "",
-       ""
+       "[Keller auspumpen]",
+       "[Tiere aus Gefahr holen]"
       ],
       [
        "Polizei",
-       "",
-       ""
+       "[Gefahren abwehren]",
+       "[Menschen schützen]"
       ],
       [
        "THW",
-       "",
-       ""
+       "[mit Technik bei Katastrophen helfen]",
+       "[für sauberes Trinkwasser sorgen]"
       ],
       [
        "Rettungsdienst und DLRG",
-       "",
-       ""
+       "[Verletzte versorgen]",
+       "[Menschen aus dem Wasser retten]"
       ]
      ],
      "zl": 5,
@@ -516,33 +516,33 @@
       ],
       [
        "1 Im Keller der Bäckerei steht Wasser.",
-       "",
-       ""
+       "[Feuerwehr]",
+       "[pumpt den Keller aus]"
       ],
       [
        "2 Eine Katze sitzt auf einem Schuppen, ringsum ist Wasser.",
-       "",
-       ""
+       "[Feuerwehr]",
+       "[holt die Katze]"
       ],
       [
        "3 Ein Mann ist in den reißenden Bach gefallen.",
-       "",
-       ""
+       "[DLRG und Rettungsdienst]",
+       "[aus dem Wasser retten, dann versorgen]"
       ],
       [
        "4 Eine Frau ist auf der nassen Treppe gestürzt, ihr Bein tut sehr weh.",
-       "",
-       ""
+       "[Rettungsdienst]",
+       "[versorgt die Frau]"
       ],
       [
        "★ 5 Die Brücke ist gesperrt, aber Autos wollen trotzdem fahren.",
-       "",
-       ""
+       "[Polizei]",
+       "[sorgt dafür, dass niemand in Gefahr fährt]"
       ],
       [
        "★ 6 Das Wasser aus dem Hahn ist nicht mehr sauber.",
-       "",
-       ""
+       "[THW]",
+       "[sorgt für sauberes Trinkwasser]"
       ]
      ],
      "zl": 7,

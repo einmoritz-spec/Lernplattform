@@ -297,7 +297,7 @@
     },
     {
      "anw": "Wo ist der Bildschirm an? Schreibe die Minuten auf.",
-     "loesung": "14.00: 30. 15.00: 30. 17.00: 30. 18.30: 60.",
+     "loesung": "",
      "niveau": 0,
      "z": 0,
      "lin": "",
@@ -313,42 +313,42 @@
       [
        "14.00",
        "Mittagessen mit Tablet",
-       ""
+       "[30]"
       ],
       [
        "14.30",
        "Hausaufgaben",
-       ""
+       "[0]"
       ],
       [
        "15.00",
        "Videos schauen",
-       ""
+       "[30]"
       ],
       [
        "15.30",
        "draußen spielen",
-       ""
+       "[0]"
       ],
       [
        "17.00",
        "Spiel am Handy bis 17.30 Uhr",
-       ""
+       "[30]"
       ],
       [
        "18.00",
        "Abendessen",
-       ""
+       "[0]"
       ],
       [
        "18.30",
        "Fernsehen bis 19.30 Uhr",
-       ""
+       "[60]"
       ],
       [
        "20.00",
        "ins Bett",
-       ""
+       "[0]"
       ]
      ],
      "zl": 9,
@@ -397,7 +397,7 @@
     },
     {
      "anw": "Plane neu. Denke an die drei Regeln.",
-     "loesung": "Zum Beispiel: Video um 15 Uhr 30 Minuten, Spiel um 16 Uhr 30 Minuten.",
+     "loesung": "Ein Beispiel steht in der Tabelle: zusammen 60 Minuten.",
      "niveau": 1,
      "z": 0,
      "lin": "",
@@ -412,33 +412,33 @@
       ],
       [
        "14.00 Essen",
-       "",
-       ""
+       "[essen und reden]",
+       "[0]"
       ],
       [
        "15.00",
-       "",
-       ""
+       "[Video schauen]",
+       "[30]"
       ],
       [
        "16.00",
-       "",
-       ""
+       "[Spiel am Tablet]",
+       "[30]"
       ],
       [
        "17.00",
-       "",
-       ""
+       "[draußen spielen]",
+       "[0]"
       ],
       [
        "18.00 Essen",
-       "",
-       ""
+       "[essen]",
+       "[0]"
       ],
       [
        "19.00",
-       "",
-       ""
+       "[Buch lesen]",
+       "[0]"
       ],
       [
        "20.00",

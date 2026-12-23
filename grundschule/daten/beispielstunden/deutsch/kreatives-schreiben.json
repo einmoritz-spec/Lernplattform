@@ -180,12 +180,12 @@
     "tz": [
      2
     ],
-    "lehrer": "Liest das Stein-Rondell vor: „Mein Stein ist kalt. Er ist grau. Er hat einen weißen Streifen. Mein Stein ist kalt. Er liegt schwer in der Hand. Er klackt auf dem Tisch. Mein Stein ist kalt. Jetzt wärme ich ihn.“\nHängt die acht Zeilen als Satzstreifen auf und fragt: „Was fällt euren Ohren auf?“\nNummeriert mit den Kindern und markiert die Zeilen 1, 4 und 7.\nVertauscht zwei andere Streifen, liest neu und fragt: „Was ändert sich? Was bleibt?“\nSetzt statt „Mein Stein ist kalt.“ den Satz „Er ist grau.“ an die drei Stellen und fragt: „Welcher Satz darf bei dir dreimal klingen?“",
+    "lehrer": "Liest das Stein-Rondell vor: „Mein Stein ist kalt. Er ist grau. Er hat einen weißen Streifen. Mein Stein ist kalt. Er liegt schwer in der Hand. Er klackt auf dem Tisch. Mein Stein ist kalt. Jetzt wärme ich ihn.“\nHängt die acht Zeilen als Satzstreifen auf und fragt: „Was fällt euren Ohren auf?“\nNummeriert mit den Kindern und markiert die Zeilen 1, 4 und 7.\nVertauscht zwei andere Streifen, liest neu und fragt: „Was ändert sich? Was bleibt?“\nHängt „Er ist grau.“ an die drei Stellen (Zeile 2 wird „Mein Stein ist kalt.“) und fragt: „Welcher Satz darf bei dir dreimal klingen?“",
     "kinder": "Hören zu und sprechen den wiederkehrenden Satz leise mit.\nStellen fest: „Ein Satz kommt dreimal.“\nVergleichen die Fassungen, zum Beispiel „Jetzt ist das Grau wichtig“ oder „Der Schluss ist anders“.\nSagen, dass der wiederholte Satz besonders im Ohr bleibt.",
     "medien": [
      {
       "typ": "frei",
-      "name": "acht Satzstreifen mit dem Stein-Rondell, Magnete"
+      "name": "acht Satzstreifen mit dem Stein-Rondell, zwei zusätzliche Streifen „Er ist grau.“, Magnete"
      }
     ],
     "kommentar": "Die Kinder entdecken den Bauplan mit den Ohren, statt ihn erklärt zu bekommen. Das Umstellen zeigt, dass die Reihenfolge und die Wiederholung die Wirkung verändern. Daraus folgt die wichtigste Entscheidung beim eigenen Gedicht: Welcher Satz ist mir so wichtig, dass er wiederkommt?",
@@ -265,7 +265,7 @@
    "Die Schülerinnen und Schüler können beim Umstellen der Satzstreifen an einem Beispiel die Wirkung der wiederkehrenden ersten Zeile beschreiben.",
    "Die Schülerinnen und Schüler können mit Hilfe ihrer gesammelten Wörter nach dem Bauplan mit drei gleichen Zeilen ein eigenes Rondell schreiben."
   ],
-  "material": "Für jedes Kind: Blatt „Mein Ding“, Blatt „Mein Rondell“, ein kleiner Gegenstand (Stein, Feder, Muschel, Kastanie, Zapfen, alter Schlüssel)\nFür die Klasse: Stoffbeutel als Wundertüte, acht Satzstreifen mit dem Stein-Rondell, Magnete, ein Stuhl als Dichterstuhl, leise Instrumentalmusik\nWerkzeuge der App: Timer und Lautstärke-Anzeiger\nVorher: Satzstreifen schreiben, Gegenstände ohne scharfe Kanten auswählen",
+  "material": "Für jedes Kind: Blatt „Mein Ding“, Blatt „Mein Rondell“, ein kleiner Gegenstand (Stein, Feder, Muschel, Kastanie, Zapfen, alter Schlüssel)\nFür die Klasse: Stoffbeutel als Wundertüte, acht Satzstreifen mit dem Stein-Rondell, zwei zusätzliche Streifen „Er ist grau.“, Magnete, ein Stuhl als Dichterstuhl, leise Instrumentalmusik\nWerkzeuge der App: Timer und Lautstärke-Anzeiger\nVorher: Satzstreifen schreiben, Gegenstände ohne scharfe Kanten auswählen",
   "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht steht im Mittelpunkt: In einem Gedicht darf ein Satz wiederkommen, und dadurch wird er wichtig.\n– Das Rondell hat hier acht Zeilen. Die erste Zeile kehrt als vierte und siebte wieder. Reimen muss es sich nicht.\n\nDifferenzierung\n– Basis: Wortspeicher, Satzanfänge, sehr kurze Sätze. Die Lehrkraft schreibt auf Wunsch den Lieblingssatz vor, das Kind schreibt ihn zweimal ab.\n– Erweitert: eine Schlusszeile, die überrascht, und ein gemaltes Bild mit einem selbst erfundenen Wort.\n– Sprache: Gegenstand und Wort liegen zusammen. Wörter dürfen zuerst gesagt oder gezeigt werden.\n\nWenn die Zeit knapp wird\n– Beim Bauplan entfällt das Austauschen des wiederholten Satzes. Unfertige Rondelle werden in der nächsten freien Schreibzeit beendet.\n\nSicherheit\n– Nur saubere Gegenstände ohne scharfe Kanten verwenden. Kleine Teile bleiben auf dem Tisch.",
   "sachanalyse": "Schreiben als Spiel mit Sprache\n– Beim Schreiben gehen Kinder kreativ und gestaltend mit Sprache um [[kmkdp22 13]]\n– Texte, Bilder oder Musik können zum Schreiben anregen [[kmkdp22 15]]\nRegeln und Würdigung\n– Beim kreativen Schreiben bleiben Rechtschreib- und Grammatikregeln zunächst außen vor [[wag14]]\n– Die entstandenen Texte werden nicht benotet [[wag14]]\n– Sie werden durch eine angemessene Präsentation gewürdigt [[wag14]]\n– Ob ein Kind seinen Text vorliest, entscheidet es selbst [[wag14]]",
   "lernvoraussetzungen": "Die Kinder können kurze Sätze aufschreiben, auch wenn die Rechtschreibung noch unsicher ist. Sie kennen Wörter für Farben und Eigenschaften und können im Sitzkreis zuhören. Eine feste Gedichtform mit Wiederholung ist für viele neu.",
@@ -425,13 +425,13 @@
     {
      "anw": "Schreibe dein Rondell. Beginne mit deinem Lieblingssatz.",
      "art": "rondell",
-     "kehr": "",
      "thema": "",
      "wort": "HERBST",
      "zeilen": 8,
      "hilfen": true,
      "lupe": [],
      "wortspeicher": "",
+     "kehr": "",
      "beispiel": "Der Stein\nMein Stein ist kalt.\nEr ist grau.\nEr hat einen weißen Streifen.\nMein Stein ist kalt.\nEr liegt schwer in der Hand.\nEr klackt auf dem Tisch.\nMein Stein ist kalt.\nJetzt wärme ich ihn.",
      "lin": "2",
      "typ": "schreibplan"

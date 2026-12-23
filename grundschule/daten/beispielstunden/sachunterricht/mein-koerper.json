@@ -354,10 +354,11 @@
      "typ": "kasten"
     },
     {
-     "typ": "text",
      "text": "**Meine Helferhand:** Wer kann dir helfen? Male oder schreibe.",
      "align": "links",
-     "gr": "normal"
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
      "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20600%20440%22%20width%3D%22600%22%20height%3D%22440%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cg%20stroke%3D%22%231e2633%22%20stroke-width%3D%2254%22%20fill%3D%22none%22%3E%3Cpath%20d%3D%22M262%20375L182%20310M268%20355L222%20205M300%20345L300%20172M332%20355L378%20205M342%20388L430%20305%22/%3E%3C/g%3E%3Crect%20x%3D%22236%22%20y%3D%22300%22%20width%3D%22130%22%20height%3D%22135%22%20rx%3D%2250%22%20fill%3D%22%231e2633%22/%3E%3Cg%20stroke%3D%22%23f6d3b5%22%20stroke-width%3D%2247%22%20fill%3D%22none%22%3E%3Cpath%20d%3D%22M262%20375L182%20310M268%20355L222%20205M300%20345L300%20172M332%20355L378%20205M342%20388L430%20305%22/%3E%3C/g%3E%3Crect%20x%3D%22239%22%20y%3D%22303%22%20width%3D%22124%22%20height%3D%22129%22%20rx%3D%2247%22%20fill%3D%22%23f6d3b5%22/%3E%3Cline%20x1%3D%2269%22%20y1%3D%22205%22%20x2%3D%22182%22%20y2%3D%22305%22%20stroke%3D%22%238a94a6%22%20stroke-width%3D%222%22%20stroke-dasharray%3D%226%206%22/%3E%3Cline%20x1%3D%22133%22%20y1%3D%2283%22%20x2%3D%22222%22%20y2%3D%22200%22%20stroke%3D%22%238a94a6%22%20stroke-width%3D%222%22%20stroke-dasharray%3D%226%206%22/%3E%3Cline%20x1%3D%22297%22%20y1%3D%2259%22%20x2%3D%22300%22%20y2%3D%22170%22%20stroke%3D%22%238a94a6%22%20stroke-width%3D%222%22%20stroke-dasharray%3D%226%206%22/%3E%3Cline%20x1%3D%22461%22%20y1%3D%2283%22%20x2%3D%22378%22%20y2%3D%22200%22%20stroke%3D%22%238a94a6%22%20stroke-width%3D%222%22%20stroke-dasharray%3D%226%206%22/%3E%3Cline%20x1%3D%22531%22%20y1%3D%22245%22%20x2%3D%22430%22%20y2%3D%22300%22%20stroke%3D%22%238a94a6%22%20stroke-width%3D%222%22%20stroke-dasharray%3D%226%206%22/%3E%3Crect%20x%3D%228%22%20y%3D%22150%22%20width%3D%22122%22%20height%3D%22112%22%20rx%3D%2216%22%20fill%3D%22%23fff%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%223%22/%3E%3Crect%20x%3D%2272%22%20y%3D%2228%22%20width%3D%22122%22%20height%3D%22112%22%20rx%3D%2216%22%20fill%3D%22%23fff%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%223%22/%3E%3Crect%20x%3D%22236%22%20y%3D%224%22%20width%3D%22122%22%20height%3D%22112%22%20rx%3D%2216%22%20fill%3D%22%23fff%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%223%22/%3E%3Crect%20x%3D%22400%22%20y%3D%2228%22%20width%3D%22122%22%20height%3D%22112%22%20rx%3D%2216%22%20fill%3D%22%23fff%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%223%22/%3E%3Crect%20x%3D%22470%22%20y%3D%22190%22%20width%3D%22122%22%20height%3D%22112%22%20rx%3D%2216%22%20fill%3D%22%23fff%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%223%22/%3E%3C/svg%3E",
@@ -369,10 +370,11 @@
      "typ": "bild"
     },
     {
-     "typ": "text",
      "text": "**Nummer gegen Kummer: 116 111**",
      "align": "mitte",
-     "gr": "gross"
+     "gr": "gross",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
      "anw": "Jemand sagt zu Mika: „Das bleibt unser Geheimnis.“ Mika hat dabei ein Nein-Gefühl. Was kann Mika tun?",

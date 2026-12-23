@@ -363,7 +363,7 @@
       ],
       [
        "5 Cent",
-       "",
+       "[x]",
        "",
        ""
       ],
@@ -371,18 +371,18 @@
        "20 Cent",
        "",
        "",
-       ""
+       "[x]"
       ],
       [
        "50 Cent",
        "",
        "",
-       ""
+       "[x]"
       ],
       [
        "2 Euro",
        "",
-       "",
+       "[x]",
        ""
       ]
      ],
@@ -399,7 +399,7 @@
     },
     {
      "anw": "Prüfe deine Kreuze mit dem Magneten.",
-     "loesung": "5 Cent fest, 2 Euro wenig, 20 und 50 Cent nicht.",
+     "loesung": "",
      "niveau": 0,
      "z": 0,
      "lin": "",

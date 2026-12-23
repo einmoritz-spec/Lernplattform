@@ -367,7 +367,7 @@
     },
     {
      "anw": "Stellt jede Kreuzung nach. Füllt die Tabelle aus. A und B sind für alle.",
-     "loesung": "A: das Auto (von rechts). B: Du (Auto von links). C: das Auto (du hast Stopp). D: Du (Vorfahrtstraße).",
+     "loesung": "",
      "niveau": 1,
      "z": 0,
      "lin": "",
@@ -382,23 +382,23 @@
       ],
       [
        "A",
-       "",
-       ""
+       "[das Auto]",
+       "[Es kommt von rechts.]"
       ],
       [
        "B",
-       "",
-       ""
+       "[ich]",
+       "[Das Auto kommt von links.]"
       ],
       [
        "C",
-       "",
-       ""
+       "[das Auto]",
+       "[Ich habe ein Stoppschild.]"
       ],
       [
        "D",
-       "",
-       ""
+       "[ich]",
+       "[Ich bin auf der Vorfahrtstraße.]"
       ]
      ],
      "zl": 5,

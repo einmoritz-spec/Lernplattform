@@ -133,8 +133,8 @@
     "tz": [
      1
     ],
-    "lehrer": "Zeigt Bild, Überschriften und Tabelle, die Absätze sind abgedeckt.\nFragt: „Ich will wissen, wie viele Junge ein Meerschweinchen bekommt. Wo würdest du suchen?“\nStellt eine zweite Frage: „Welche Farbe kann das Fell haben?“\nSchreibt an die Tafel: Erst überlegen, wo es steht. Dann lesen.",
-    "kinder": "Betrachten das Bild und lesen die Überschriften.\nÜberlegen allein, dann zu zweit: „In der Tabelle, weil dort Zahlen stehen.“\nNennen für die Farbe die Überschrift „Wie sehen sie aus?“.\nWiederholen den Satz an der Tafel.",
+    "lehrer": "Zeigt Bild, Überschriften und Tabelle. Die Absätze und die Antwortspalte der Tabelle sind abgedeckt.\nFragt: „Ich will wissen, wie viele Junge ein Meerschweinchen bekommt. Wo würdest du suchen?“\nStellt eine zweite Frage: „Welche Farbe kann das Fell haben?“\nSchreibt an die Tafel: Erst überlegen, wo es steht. Dann lesen.",
+    "kinder": "Betrachten das Bild und lesen die Überschriften.\nÜberlegen allein, dann zu zweit: „In der Tabelle, weil dort Zahlen zum Nachwuchs stehen.“\nNennen für die Farbe die Überschrift „Wie sehen sie aus?“.\nWiederholen den Satz an der Tafel.",
     "medien": [
      {
       "typ": "blatt",
@@ -142,10 +142,10 @@
      },
      {
       "typ": "frei",
-      "name": "Dokumentenkamera, Absätze mit Papierstreifen abgedeckt"
+      "name": "Dokumentenkamera, Absätze und Antwortspalte mit Papierstreifen abgedeckt"
      }
     ],
-    "kommentar": "Vor dem Lesen nutzen die Kinder Überschriften und Tabelle zur Orientierung. So wird aus dem Lesen ein gezieltes Suchen. Tabellen werden häufig übersprungen, deshalb steht sie von Anfang an im Blick.",
+    "kommentar": "Vor dem Lesen nutzen die Kinder Überschriften und Tabelle zur Orientierung. So wird aus dem Lesen ein gezieltes Suchen. Manche Kinder überspringen Bilder und Darstellungen neben dem Text, deshalb steht die Tabelle von Anfang an im Blick.",
     "kommentarAp": "Vermutungen dürfen falsch sein. Die Partnerphase gibt Sicherheit vor der Antwort in der Runde."
    },
    {
@@ -265,7 +265,7 @@
     "kommentarAp": "Jedes Kind schätzt sich ein, ohne sich vor anderen rechtfertigen zu müssen."
    }
   ],
-  "material": "Blätter „Meerschweinchen“ und „Wo steht die Antwort?“ für jedes Kind\nDokumentenkamera, Papierstreifen zum Abdecken der Absätze\nTafel für die Worterklärungen Rasse und gescheckt und den Merksatz\nBleistift, Buntstifte",
+  "material": "Blätter „Meerschweinchen“ und „Wo steht die Antwort?“ für jedes Kind\nDokumentenkamera, Papierstreifen zum Abdecken der Absätze und der Antwortspalte\nTafel für die Worterklärungen Rasse und gescheckt und den Merksatz\nBleistift, Buntstifte",
   "notizen": "Didaktischer Schwerpunkt\n– Überschriften und Tabelle sagen, wo man suchen muss. Jede Antwort bekommt einen Fundort.\n– Die Zahlen zu Jungen und Tragezeit stehen nur in der Tabelle. So lässt sich die Tabelle nicht überspringen.\n\nDifferenzierung\n– Basis: Text zu zweit laut lesen, Fragen A bis C, Überschriften farbig markieren.\n– Erweitert: die Frage mit drei Sternen und eine eigene Frage, die Text und Tabelle braucht.\n– Sprache: Nagetier, Rasse, gescheckt und Jungtier werden am Bild geklärt.\n\nWenn die Zeit knapp wird\n– Die Frage für das Nachbarkind wird nur mündlich gestellt.",
   "sachanalyse": "Sachtexte und ihre Sorten\n– Man unterscheidet informierende, instruierende und regulierende Sachtexte, zum Beispiel Lexikonartikel, Spielanleitung und Klassenregeln [[kmkdp22 18]]\n– Auch Sachbuch, Steckbrief, Rezept, Schaubild und Tabelle gehören zu den Sachtexten [[lpdlsa26 20]]\nOrientieren und Entnehmen\n– Überschriften, Zwischenüberschriften, Absätze und Abbildungen helfen Kindern, sich im Text zurechtzufinden [[lpdlsa26 28]]\n– Kinder entnehmen auch Tabellen, Diagrammen und Karten Informationen [[kmkdp22 19]]\n– Nach dem Lesen beantworten sie Fragen, erstellen Schaubilder und prüfen Aussagen [[lpdth26 25]]\nNachschlagen und Weiterverwenden\n– Beim Nachschlagen hilft das Inhaltsverzeichnis [[lpdlsa26 20]]\n– Auch Glossar und Register helfen beim Nachschlagen [[lpdlsa26 29]]\n– Kinder prüfen, wie verlässlich eine Information ist [[lpdlsa26 29]]\n– Inhalte aus Sachtexten lassen sich in eine andere Textform überführen, dabei wird das Eigentum an Texten respektiert [[lpdlsa26 30]]",
   "lernvoraussetzungen": "Die Kinder lesen kurze Absätze selbstständig. Überschriften und einfache Tabellen sind ihnen begegnet. Das Angeben eines Fundorts wird am Beispiel eingeführt.",
@@ -348,62 +348,61 @@
    },
    "bs": [
     {
-     "typ": "bild",
      "src": "bilder/sachunterricht/haustiere/meerschweinchen.webp",
      "ratio": 0.7297,
      "breite": 45,
      "align": "mitte",
      "rahmen": false,
      "unter": "",
+     "typ": "bild",
      "anw": ""
     },
     {
-     "typ": "ueberschrift",
      "text": "Woher kommen sie?",
      "stufe": "3",
-     "align": "links"
+     "align": "links",
+     "typ": "ueberschrift"
     },
     {
-     "typ": "text",
-     "text": "Meerschweinchen sind Nagetiere. Sie stammen aus Südamerika. Dort werden sie schon seit Jahrhunderten als Haustiere gehalten, leben aber auch noch wild. Bei uns kennt man sie seit fast 500 Jahren als Haustiere.",
+     "text": "Meerschweinchen sind Nagetiere. Sie stammen aus Südamerika. Dort werden sie schon seit Jahrhunderten als Haustiere gehalten, und ihre wilden Verwandten leben dort noch heute frei. Bei uns kennt man sie seit fast 500 Jahren als Haustiere.",
      "align": "links",
      "gr": "normal",
-     "zeilenNr": false
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "ueberschrift",
      "text": "Wie sehen sie aus?",
      "stufe": "3",
-     "align": "links"
+     "align": "links",
+     "typ": "ueberschrift"
     },
     {
-     "typ": "text",
      "text": "Es gibt verschiedene Rassen. Sie unterscheiden sich zum Beispiel durch die Länge ihrer Haare. Manche Tiere sind einfarbig, andere gescheckt. Ihr Fell kann weiß, braun und schwarz sein.",
      "align": "links",
      "gr": "normal",
-     "zeilenNr": false
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "ueberschrift",
      "text": "Wie kommen die Jungen zur Welt?",
      "stufe": "3",
-     "align": "links"
+     "align": "links",
+     "typ": "ueberschrift"
     },
     {
-     "typ": "text",
      "text": "Meerschweinchen können das ganze Jahr über Junge bekommen. Nach der Geburt leckt die Mutter die Jungtiere sauber. Sie kommen mit Fell auf die Welt und können schon nach wenigen Stunden laufen.",
      "align": "links",
      "gr": "normal",
-     "zeilenNr": false
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "ueberschrift",
      "text": "Zahlen zum Nachwuchs",
      "stufe": "3",
-     "align": "links"
+     "align": "links",
+     "typ": "ueberschrift"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Frage",
@@ -422,18 +421,19 @@
      "sp": 2,
      "kopf": true,
      "zh": 9,
+     "align": "links",
      "breiten": "gleich",
      "linien": "alle",
      "farbe": "grau",
-     "align": "links",
+     "typ": "tabelle",
      "anw": ""
     },
     {
-     "typ": "text",
-     "text": "Quelle: Duden – Basiswissen Grundschule Deutsch",
+     "text": "Quelle: nach Duden – Basiswissen Grundschule Deutsch",
      "align": "links",
      "gr": "klein",
-     "zeilenNr": false
+     "zeilenNr": false,
+     "typ": "text"
     }
    ]
   },
@@ -447,14 +447,13 @@
    },
    "bs": [
     {
-     "typ": "text",
      "text": "Schreibe **Stichwörter**. Trage dann ein, wo du die Antwort gefunden hast: unter welcher **Überschrift** oder in der **Tabelle**.",
      "align": "links",
      "gr": "normal",
-     "zeilenNr": false
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Frage",
@@ -464,12 +463,12 @@
       [
        "A: Woher stammen Meerschweinchen?",
        "[Südamerika]",
-       "[Woher]"
+       "[Woher kommen sie?]"
       ],
       [
        "B: Welche Farben kann das Fell haben?",
        "[weiß, braun, schwarz]",
-       "[Aussehen]"
+       "[Wie sehen sie aus?]"
       ],
       [
        "C: Wie viele Junge werden meist auf einmal geboren?",
@@ -479,7 +478,7 @@
       [
        "D: Wann können die Jungen laufen?",
        "[nach wenigen Stunden]",
-       "[Jungen]"
+       "[Wie kommen die Jungen zur Welt?]"
       ],
       [
        "E: Wie lange sind die Jungen im Bauch?",
@@ -491,35 +490,36 @@
      "sp": 3,
      "kopf": true,
      "zh": 13,
+     "align": "links",
      "breiten": "gleich",
      "linien": "alle",
      "farbe": "grau",
-     "align": "links",
+     "typ": "tabelle",
      "anw": ""
     },
     {
-     "typ": "aufgabe",
      "anw": "Wann im Jahr kann ein Weibchen Junge bekommen, und wie lange dauert es bis zur Geburt? Wo stehen die beiden Antworten?",
      "loesung": "Das ganze Jahr über (Text). Etwa 2 Monate (Tabelle).",
      "niveau": 3,
      "z": 2,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe eine eigene Frage für dein Nachbarkind.",
      "loesung": "Zum Beispiel: Seit wann gibt es bei uns Meerschweinchen?",
      "niveau": 0,
      "z": 1,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Antwort deines Nachbarkindes und wo sie steht:",
      "loesung": "Seit fast 500 Jahren. Woher kommen sie?",
      "niveau": 0,
      "z": 2,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

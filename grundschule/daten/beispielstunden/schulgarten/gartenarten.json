@@ -345,38 +345,38 @@
       ],
       [
        "1 Schrebergarten",
-       "",
+       "[Haus, Rasen, Baum, Blumen]",
        "☐",
-       "☐",
-       "☐"
+       "☐ [x]",
+       "☐ [x]"
       ],
       [
        "2 Gemeinschaftsgarten",
-       "",
-       "☐",
+       "[Kisten, Gemüse, Kräuter]",
+       "☐ [x]",
        "☐",
        "☐"
       ],
       [
        "3 Dachgarten",
-       "",
+       "[Dach, Bäume]",
        "☐",
-       "☐",
-       "☐"
+       "☐ [x]",
+       "☐ [x]"
       ],
       [
        "4 Kräutergarten",
-       "",
+       "[Steine, Kräuter]",
+       "☐ [x]",
        "☐",
-       "☐",
-       "☐"
+       "☐ [x]"
       ],
       [
        "5 Bauerngarten",
-       "",
+       "[Zaun, viele Blumen]",
        "☐",
        "☐",
-       "☐"
+       "☐ [x]"
       ]
      ],
      "zl": 6,

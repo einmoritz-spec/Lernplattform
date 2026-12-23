@@ -494,11 +494,11 @@
       ],
       [
        "100 g",
-       ""
+       "[z. B. eine Tafel Schokolade]"
       ],
       [
        "1 kg",
-       ""
+       "[z. B. eine Tüte Milch]"
       ]
      ],
      "zl": 3,
@@ -528,13 +528,13 @@
       ],
       [
        "Ballon und Kartoffel",
-       "",
-       ""
+       "[Ballon]",
+       "[Kartoffel]"
       ],
       [
        "Schwamm und Stein",
-       "",
-       ""
+       "[Schwamm]",
+       "[Stein]"
       ]
      ],
      "zl": 3,
@@ -550,7 +550,7 @@
     },
     {
      "anw": "Findest du ein Paar, bei dem das Kleine schwerer ist? Schreibe es auf.",
-     "loesung": "Zum Beispiel: Der Stein ist kleiner als der Schwamm, aber schwerer. Die Kartoffel ist kleiner als der Ballon, aber schwerer.",
+     "loesung": "Zum Beispiel: der kleine Stein und der große Schwamm.",
      "niveau": 3,
      "z": 3,
      "lin": "",

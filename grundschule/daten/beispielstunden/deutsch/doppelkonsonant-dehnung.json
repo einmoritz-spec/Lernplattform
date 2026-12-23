@@ -358,7 +358,6 @@
      "typ": "aufgabe"
     },
     {
-     "anw": "Fülle die Tabelle aus.",
      "zellen": [
       [
        "Wort",
@@ -404,6 +403,7 @@
      "breiten": "gleich",
      "linien": "alle",
      "farbe": "grau",
+     "anw": "Fülle die Tabelle aus.",
      "typ": "tabelle"
     },
     {

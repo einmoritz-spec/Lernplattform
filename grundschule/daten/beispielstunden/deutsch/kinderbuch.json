@@ -507,6 +507,7 @@
      "punkte": false,
      "name": false,
      "spalten": 12,
+     "titelAn": false,
      "typ": "bewertung",
      "text": "Ich habe den Titel und die Hauptfigur erfahren.\nDie Dinge wurden gut erklärt.\nDas Vorlesen war gut zu verstehen.\nIch habe Lust auf das Buch bekommen.\nDas Ende wurde nicht verraten."
     },

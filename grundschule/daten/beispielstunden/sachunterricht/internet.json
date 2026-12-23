@@ -291,7 +291,7 @@
     },
     {
      "anw": "Prüfe die Passwörter. Schreibe ja oder nein in jedes Feld.",
-     "loesung": "1234: nein, nein, ja, nein, ja. bello: nein, nein, nein, nein, ja. Bello2016: nein, ja, ja, nein, ja. MHBw…: ja, ja, ja, ja, nein. Passwort123!: ja, ja, ja, ja, ja.",
+     "loesung": "",
      "niveau": 0,
      "z": 0,
      "lin": "",
@@ -309,43 +309,43 @@
       ],
       [
        "1234",
-       "",
-       "",
-       "",
-       "",
-       ""
+       "[nein]",
+       "[nein]",
+       "[ja]",
+       "[nein]",
+       "[ja]"
       ],
       [
        "bello",
-       "",
-       "",
-       "",
-       "",
-       ""
+       "[nein]",
+       "[nein]",
+       "[nein]",
+       "[nein]",
+       "[ja]"
       ],
       [
        "Bello2016",
-       "",
-       "",
-       "",
-       "",
-       ""
+       "[nein]",
+       "[ja]",
+       "[ja]",
+       "[nein]",
+       "[ja]"
       ],
       [
        "MHBw2019gulrB!",
-       "",
-       "",
-       "",
-       "",
-       ""
+       "[ja]",
+       "[ja]",
+       "[ja]",
+       "[ja]",
+       "[nein]"
       ],
       [
        "Passwort123!",
-       "",
-       "",
-       "",
-       "",
-       ""
+       "[ja]",
+       "[ja]",
+       "[ja]",
+       "[ja]",
+       "[ja]"
       ]
      ],
      "zl": 6,
@@ -417,18 +417,18 @@
        "12"
       ],
       [
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       ""
+       "[A]",
+       "[S]",
+       "[e]",
+       "[3]",
+       "[k]",
+       "[I]",
+       "[g]",
+       "[2]",
+       "[r]",
+       "[s]",
+       "[B]",
+       "[!]"
       ]
      ],
      "zl": 2,

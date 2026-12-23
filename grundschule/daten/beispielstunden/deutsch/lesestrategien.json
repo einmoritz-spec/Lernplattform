@@ -475,18 +475,18 @@
       ],
       [
        "2 (Wolken)",
-       "",
-       ""
+       "[Wasserdampf, Wolke]",
+       "[Kühlt der Wasserdampf ab, entsteht eine Wolke.]"
       ],
       [
        "3 (Regen)",
-       "",
-       ""
+       "[Regen, Schnee]",
+       "[Große Tröpfchen fallen als Regen oder Schnee.]"
       ],
       [
        "4 (Wege)",
-       "",
-       ""
+       "[Grundwasser, Meer]",
+       "[Das Wasser versickert oder fließt ins Meer.]"
       ]
      ],
      "zl": 4,
