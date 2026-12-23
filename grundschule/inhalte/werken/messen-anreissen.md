@@ -36,6 +36,12 @@ Mit dem **Anschlagwinkel** zuerst kleine Markierungsstriche setzen, dann den dic
 - **Winkligkeit prüfen (Lichtspaltmethode):** Anschlagwinkel an die Kante halten und gegen das Licht schauen. Ist ein Lichtspalt zu sehen, ist die Kante nicht rechtwinklig. Die beste Kante wird als **Bezugskante** gekennzeichnet.
 - **Durch Betrachten prüfen:** Oberfläche, Astlöcher, Risse, Verzug.
 
+## Typische Fehler
+- Gemessen wird ab der Kante des Lineals statt ab dem Nullpunkt. [[lihhwz 5]]
+- Der Schnitt wird schief, weil nur an einer Seite angezeichnet ist. Beim Ablängen wird an mindestens zwei Kanten angerissen. [[lihhwz 5]]
+- Der Anschlagwinkel liegt nicht an. Der dicke Schenkel muss fest an der Holzkante sitzen. [[lihhwz 5]]
+- Gesägt wird, ohne den Anriss zu prüfen. In der Handreichung folgt auf das Anreißen das Prüfen mit einer Schablone. [[swk 22]]
+
 ## Bilder
 ![Stahlmaßstab, Anschlagwinkel und Schablone](werken/messen.svg)
 ![Lichtspaltmethode](werken/lichtspalt.svg)

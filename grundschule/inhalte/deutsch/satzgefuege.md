@@ -5,8 +5,8 @@ klassen: 4
 kurz: Einfache und zusammengesetzte Sätze, Bindewörter, Relativsatz und indirekte Frage.
 lehrplan: lsa-d34-strukturen, he-d-sprachformen, th26-d-einsichten, th26-d-fachwortschatz, kmk-d-su2
 bild: deutsch/satzgefuege.svg
-buch: gsg 114–123
-schlagworte: Hauptsatz, Nebensatz, Satzgefüge, Satzreihe, Bindewort, Konjunktion, Komma, weil, dass, wenn, Relativsatz, indirekte Frage
+buch: gsg 114–123 | sks 20–21, 64, 97
+schlagworte: Hauptsatz, Nebensatz, Satzgefüge, Satzreihe, Bindewort, Konjunktion, Komma, weil, dass, wenn, Relativsatz, indirekte Frage, Konjunktion, Verbendstellung
 ---
 ## Sachinfo
 ### Einfache und zusammengesetzte Sätze [[gsg 114]]
@@ -58,10 +58,13 @@ Er wird mit denselben Fragewörtern eingeleitet wie die direkte Frage oder mit *
 | **Relativsatz** | Der Relativsatz ist ein Nebensatz. Er kann nicht alleine stehen. Er wird durch ein Relativpronomen (bezügliches Fürwort) eingeleitet. Relativpronomen sind der, die, das. | Leos Schwester holt die Zeitung, die schon im Briefkasten liegt. |
 | **Indirekter Fragesatz** | Der indirekte Fragesatz ist ein Nebensatz. Er kann nicht alleine stehen. Eingeleitet wird er mit den gleichen Fragepronomen und Fragewörtern wie der direkte Fragesatz. Am Ende eines indirekten Fragesatzes steht ein Punkt. | Einigt euch, wer den Sportteil zuerst liest. [[gsg 135]] |
 
+### Was Kinder schon können
+Einsprachige Kinder stellen das Verb zu Schulbeginn fast immer richtig: im Hauptsatz an die zweite Stelle, im Nebensatz ans Ende. Kinder, die Deutsch als Zweitsprache lernen, können zu Schulbeginn mit Nebensätzen noch Schwierigkeiten haben; man beobachtet, wie es sich entwickelt. [[sks 20]] Bleiben Nebensätze bei einsprachigen Sechsjährigen ganz aus oder steht das Verb falsch (*Wenn ich gehe heute nach Hause, dann …*), kann das auf Schwierigkeiten in der Sprachentwicklung hinweisen. [[sks 21]]
+
 ## Typische Fehler
-- Komma vor dem Nebensatz vergessen (*Ich bleibe drinnen weil es regnet.*).
-- Verbstellung aus der gesprochenen Sprache: *weil es regnet heute* statt *weil es heute regnet*.
-- Nebensatz allein als Satz geschrieben (*Weil ich müde war.*).
+- Komma vor dem Nebensatz vergessen (*Ich bleibe drinnen weil es regnet.*). Haupt- und Nebensatz werden immer durch Komma getrennt. [[gsg 123]]
+- Verbstellung aus der gesprochenen Sprache: *Ich nehme den Schirm mit, weil … es soll heute regnen.* Beim Sprechen kommt das nach *weil* und *obwohl* mit anderer Betonung vor. [[sks 97]] Im geschriebenen Nebensatz steht das Verb am Ende. [[gsg 116]]
+- Nebensatz allein als Satz geschrieben (*Weil ich müde war.*). Er ergibt nur mit einem Hauptsatz einen Sinn. [[gsg 116]]
 - *das* und *dass* verwechselt.
 
 ## Bilder
@@ -74,9 +77,16 @@ Er wird mit denselben Fragewörtern eingeleitet wie die direkte Frage oder mit *
 - **Bindewörter-Plakat:** nach Grund, Zeit, Bedingung, Gegengrund ordnen.
 - **Texte überarbeiten:** „und dann“-Ketten durch Satzgefüge ersetzen.
 
+- **Gleiches Verb, anderer Platz:** Haupt- und Nebensatz mit demselben Verb untereinanderschreiben und das Verb markieren: *Die Schulglocke **klingelt** wieder.* / *Wenn die Schulglocke wieder **klingelt**, ist die Pause zu Ende.* [[sks 64]]
+- **Fragen, die Nebensätze brauchen:** Warum-, Wann- und Wie-lange-Fragen in jedes Fach einbauen, etwa in Mathe: „Warum ist das ein Würfel?“ – „Das ist ein Würfel, weil …“ Satzanfänge hängen an der Seitentafel. [[sks 64]]
+- **Bildergeschichte mit Bindewörtern:** Beim Erzählen oder Schreiben liegen Wortkarten mit Bindewörtern bereit, die in der Geschichte vorkommen sollen. [[sks 64]]
+
 ## Spiele und Methoden
 - **Weil-Kette:** Ein Kind beginnt „Ich bin müde, weil …“, das nächste macht aus dem Nebensatz einen neuen Satz.
 - **Satz-Domino:** Hauptsatz und passenden Nebensatz verbinden.
+
+- **Platzwechsel im Stuhlkreis:** „Es wechseln alle Kinder den Platz, die heute einen Zopf haben.“ „Wenn du eine Uhr trägst, dann wechselst du den Platz.“ Zuerst spricht die Lehrkraft vor, dann übernehmen die Kinder. [[sks 64]]
+- **Stoppspiel:** Klingel, Glocke und Triangel liegen bereit. Ein Kind bestimmt: „Ihr dürft euch nicht mehr bewegen, wenn ihr die Glocke hört.“ [[sks 97]]
 
 ## Differenzierung
 - **Hilfen:** Satzmuster mit Lücken, farbige Bindewortkarten, Verb-Symbol am Satzende.

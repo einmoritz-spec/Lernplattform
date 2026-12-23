@@ -48,6 +48,12 @@ Bereits **230 Volt** Wechselspannung (Netzspannung) können tödlich sein. [[suv
 - Licht ausschalten, wenn man es nicht braucht. [[vzstrom 1]]
 - Wäsche an der Luft trocknen; bei Geräten, die man nicht nutzt, den Stecker ziehen. [[vzgeld 1]]
 
+## Typische Fehler
+- „Strom kommt aus der Steckdose.“ Er wird im Kraftwerk erzeugt und über Übertragungs- und Verteilnetze bis ins Haus geleitet. [[bmwenetz 1]]
+- Ausgeschaltet heiße, dass nichts verbraucht wird. Im Stand-by verbrauchen Geräte weiter Strom. [[vzstrom 1]]
+- Alle Kraftwerke brauchten Feuer. Wasser und Wind treiben Anlagen direkt an [[uiuerz 1]], Solarzellen wandeln die Strahlung der Sonne direkt um. [[leiee 1]]
+- Gefährlich sei nur, was man berührt. An Bahn-Oberleitungen kann der Strom schon aus 1,5 Metern überspringen. [[dbstrom 1]]
+
 ## Bilder
 ![Der Weg des Stroms vom Kraftwerk bis zur Steckdose](werken/kraftwerk.svg)
 

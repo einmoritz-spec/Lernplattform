@@ -5,8 +5,8 @@ klassen: 4
 kurz: Rauminhalte von Gefäßen vergleichen, messen und umrechnen.
 lehrplan: lsa-m34-groessen, lsa-m34-messen, he-m-groessen, th26-m-11, th26-m-12, th10-m-10, th10-m-11, kmk-m-gm1, kmk-m-gm2
 bild: mathe/messbecher.svg
-buch: pkdwgroessen 1 | pkdwmessen 1 | pkdwrechnen 1 | pkdkdsup2 1–3 | pkdkdsvol 1–2 | pkddomhohl 1–2 | pkdkdsbasis 1–2 | pkepkgv 1 | pkepkmk 1 | pkepkums 1 | pkemila5 1 | ptbsi 29, 31
-schlagworte: Liter, Milliliter, Hohlmaß, Messbecher, umfüllen, Volumen, Rauminhalt, Flüssigkeit
+buch: pkdwgroessen 1 | pkdwmessen 1 | pkdwrechnen 1 | pkdkdsup2 1–3 | pkdkdsvol 1–2 | pkddomhohl 1–2 | pkdkdsbasis 1–2 | pkepkgv 1 | pkepkmk 1 | pkepkums 1 | pkemila5 1 | ptbsi 29, 31 | pkepkmog 1–2
+schlagworte: Liter, Milliliter, Hohlmaß, Messbecher, umfüllen, Volumen, Rauminhalt, Flüssigkeit, Skala, Mogelpackung
 ---
 ## Sachinfo
 Hohlmaße beschreiben, **wie viel in ein Gefäß hineinpasst**. Die Einheiten sind **Liter (l)** und **Milliliter (ml)**: Milli bedeutet ein Tausendstel, also 1 l = 1 000 ml [[ptbsi 29]]; außerdem gilt 1 l = 1 dm³. [[ptbsi 31]]
@@ -32,6 +32,9 @@ Im Größenbereich Volumen lässt sich das Prinzip des Messens mit Messbechern a
 
 ## Typische Fehler
 - Höhere Gefäße werden automatisch für größer gehalten: Beim Umschütten in ein schmales und ein breites Gefäß werden mit hoher Wahrscheinlichkeit alle drei Möglichkeiten (im schmalen ist mehr, im breiten ist mehr, gleich viel) genannt. [[pkepkums 1]]
+- Skalen werden falsch gelesen: Viele Messbecher werden nach oben weiter. Deshalb liegen die Striche nicht gleich weit auseinander, und halb hoch heißt nicht halb voll. [[pkepkgv 1]]
+- Beim gekippten Gefäß wird nur auf die Höhe des Wassers geachtet. Zurückkippen klärt, ob es wirklich gleich viel ist. [[pkepkums 1–2]]
+- „Größere Packungen sind immer günstiger.“ Erst der Vergleich für die gleiche Menge zeigt, ob das stimmt. [[pkepkmog 1]]
 
 ## Bilder
 ![Messbecher](mathe/messbecher.svg)
@@ -48,6 +51,8 @@ Im Größenbereich Volumen lässt sich das Prinzip des Messens mit Messbechern a
 - **Umschüttversuch II:** Ein Gefäß steht auf seinem Boden, ein zweites, gleiches Gefäß wird gekippt festgehalten; in beide wird Wasser gefüllt, sodass der Wasserstand gleich hoch ist. In welchem ist mehr Wasser? Das Zurückkippen bringt die Auflösung. [[pkepkums 1]]
 - **Erkenntnisse übertragen:** Auf einem Arbeitsblatt sind aus 3 gezeichneten Gefäßen zwei auszuwählen, in denen gleich viel Wasser ist; die Erkenntnisse aus den Versuchen müssen nun gedanklich angewandt werden. [[pkepkums 1]]
 - **Eintauchexperimente** mit dem 1000er-Würfel (1 l) und dem 1er-Würfel (1 ml) aus dem Dienes-Material: Da viele Messbecher trichterförmig und daher die Skalen nicht proportional sind, ist es naheliegender, Gegenstände als Stützpunkte zu thematisieren, die von ihrer Form her eher für gedankliche Vergleiche geeignet sind. [[pkepkgv 1]]
+
+- **Mogelpackung oder Sonderangebot?** (Kl. 4): Auf einem Tisch liegen Waren mit Preisen, darunter zum Beispiel Getränke in zwei Größen. Die Kinder entwickeln einen Weg, Preise zu vergleichen, und stellen alle Mogelpackungen auf einen Extratisch. [[pkepkmog 1–2]]
 
 ## Spiele und Methoden
 - **Domino „Hohlmaße“:** Passende Karten aneinanderlegen, bis die Ziel-Karte erreicht wird. [[pkddomhohl 1]]

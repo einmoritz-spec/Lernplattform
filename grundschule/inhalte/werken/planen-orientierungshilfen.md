@@ -71,6 +71,12 @@ Vom **Verwendungszweck** ausgehend wählen die Kinder geeignetes Material aus un
 ### Die Orientierungshilfen
 In der Schuleingangsphase nutzen die Kinder Orientierungshilfen (**Original**, **Methodische Reihe** – auch digital, **Piktogramme**, **technische Skizze**) bei der Arbeitsausführung. [[lpwe26 11]] In Klassenstufe 4 nutzen sie technische Skizzen, **Stücklisten**, **Arbeitsablaufpläne** und Methodische Reihen bei der Ausführung des Arbeitsprozesses zur Information und **Selbstkontrolle**. [[lpwe26 14]]
 
+## Typische Fehler
+- Die Kinder fangen sofort an zu bauen. Vor dem Fertigen stehen Material prüfen, messen und anreißen. [[swk 22]]
+- Schritte werden vertauscht, etwa Lackieren vor dem Leimen. Der Arbeitsablaufplan zeigt die Reihenfolge. [[swk 22]]
+- Der Plan liegt nur daneben. In Klasse 4 dient er auch zur Selbstkontrolle. [[lpwe26 14]]
+- Stückliste und Arbeitsablaufplan werden verwechselt. Die eine nennt die Teile, der andere die Schritte. [[swk 22]]
+
 ## Bilder
 ![Methodische Reihe: ein Papierschiff in vier Schritten](werken/methodische-reihe.svg)
 ![Technische Skizze mit Maßen](werken/skizze.svg)

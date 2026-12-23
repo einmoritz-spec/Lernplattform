@@ -98,6 +98,13 @@ Die Geräte zur Brandbekämpfung und Ersten Hilfe (funktionstüchtiger Feuerlös
 ### Wenn doch etwas passiert
 Bei kleineren Unfällen reicht es aus, Grund, Hergang und Art der Verletzungen in einem **Verbandbuch** oder Verbandblock festzuhalten; diese Dokumentation kann später ein wichtiger Hinweis auf den Unfallzusammenhang sein. [[ukbdok 1]]
 
+## Typische Fehler
+- Beim Bohren schützten Handschuhe. An der Bohrmaschine sind sie verboten, lange Haare werden zusammengebunden. [[dguvbo 1]]
+- Holzstaub wird weggepustet oder gefegt. Er wird aufgesaugt. [[risu 46]]
+- Werkzeuge werden mit der Spitze nach vorn getragen. Die Spitze zeigt nach unten, übergeben wird mit dem Griff voran. [[kmbwte 3]]
+- Das Werkstück wird mit der Hand gehalten statt sorgfältig eingespannt. [[swk 36]]
+- Beschädigtes Werkzeug wird still zurückgelegt. Mängel werden sofort gemeldet. [[swk 36]]
+
 ## Bilder
 ![Werkraum mit Werkzeugwand](werken/werkraum.svg)
 ![Sicher arbeiten: Regeln als Piktogramme](werken/regeln.svg)

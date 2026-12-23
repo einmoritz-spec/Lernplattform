@@ -6,8 +6,8 @@ klassen: 1, 2, 3, 4
 kurz: Geschichten, die so passieren könnten – Lebenswelt wiedererkennen, Fremdes verstehen und darüber ins Gespräch kommen.
 lehrplan: lsa-d34-erschliessen, lsa-d34-textwissen, he-d-rezipieren, he-d-lesarten, th26-d-textwissen, th10-d-6, kmk-d-tm1, kmk-d-tm3
 bild: deutsch/realistische-kinderliteratur.svg
-buch: kruse12 4–7
-schlagworte: realistische Kinderliteratur, Kinderroman, problemorientierter Kinderroman, psychologischer Kinderroman, tragikomischer Kinderroman, Problembilderbuch, Lebensweltbezug, Perspektivenübernahme, Empathie, Alterität, fantastisch, Hirbel, Rico
+buch: kruse12 4–7 | spin10 193–194 | spin06ll 5
+schlagworte: realistische Kinderliteratur, Kinderroman, problemorientierter Kinderroman, psychologischer Kinderroman, tragikomischer Kinderroman, Problembilderbuch, Lebensweltbezug, Perspektivenübernahme, Empathie, Alterität, fantastisch, Hirbel, Rico, Lesetagebuch
 ---
 ## Sachinfo
 ### Was heißt „realistisch“? [[kruse12 4]]
@@ -39,9 +39,25 @@ Kinder mögen, was „wahr“ ist oder sein könnte: Ihr Weltwissen und ihre Erf
 
 ## Typische Fehler
 - Das Buch wird nur als Anlass für ein Sachgespräch über Krankheit, Behinderung oder Scheidung gelesen. [[kruse12 5]]
+- „Realistisch“ heiße „wirklich passiert“. Die Geschichte ist erfunden, sie könnte aber so geschehen. [[kruse12 4]]
+- Kinder ordnen dem Text einfach eigene Alltagserfahrungen zu, statt genau hinzusehen, wie es im Buch ist. [[spin06ll 5]]
 
 ## Bilder
 ![Realistische Kinderliteratur](deutsch/realistische-kinderliteratur.svg)
+
+## Unterrichtsideen
+- **Könnte das passieren?** Kurze Textanfänge oder Buchcover nach „könnte so passieren“ und „kann nicht passieren“ ordnen und begründen. Bei Bilderbüchern gibt es oft Mischungen, die für Gespräch sorgen. [[staiger22 18]] [[thi 222]]
+- **Wie bei mir, anders als bei mir:** Beim Vorlesen sammeln die Kinder in zwei Spalten, was sie kennen und was ihnen fremd ist. Beides hilft, die Figur zu verstehen. [[kruse12 5–6]]
+- **„Hätte ich das auch gemacht?“** An einer Konfliktstelle anhalten. Die Kinder nehmen Stellung und suchen im Text, warum die Figur so handelt. [[kruse12 6]]
+- **Lesetagebuch:** Pflicht sind Titel, Datum und mindestens drei Sätze, dazu kommen frei gewählte Aufgaben: eine Lieblingsstelle abschreiben, einen Steckbrief schreiben oder einen Plan der Orte zeichnen. [[spin10 193–194]]
+- **In der Haut der Figur:** Einen Tagebucheintrag oder Brief der Figur schreiben oder ihr selbst einen Brief schicken. [[spin10 194]]
+- **Buchempfehlung:** Überlegen, wem das Buch gefallen könnte, und dieser Person einen Brief mit der Empfehlung schreiben. [[spin10 194]]
+
+## Differenzierung
+- **Hilfen:** kurze realistische Bilderbücher oder vorgelesene Auszüge, Satzanfänge wie „Ich hätte auch …“ und „Ich würde nie …“. [[kruse12 6]]
+- **Fördern:** eine Figur malen und zwei Dinge dazuschreiben, die sie fühlt oder denkt. [[ohne Beleg]]
+- **Fordern:** dieselbe Szene aus Sicht einer anderen Figur erzählen. [[ohne Beleg]]
+- **Hinweis:** Bei Themen wie Trennung oder Tod kann ein Kind selbst betroffen sein. Niemand muss von sich erzählen. [[ohne Beleg]]
 
 ## Wortschatz
 ### Realistisch und fantastisch
