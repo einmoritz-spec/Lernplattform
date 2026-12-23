@@ -21726,27 +21726,6 @@
     "seiten": 434,
     "versatz": 8,
     "seitenkarte": {
-      "15": 21,
-      "18": 24,
-      "295": 309,
-      "296": 310,
-      "297": 311
-    },
-    "drive": "",
-    "pdf": "literatur/sachunterricht/moelmg.pdf",
-    "apa": {
-      "autoren": [
-        "Möller, K.",
-        "Bohrmann, M.",
-        "Hirschmann, A.",
-        "Wilke, T.",
-        "Wyssen, H.-P."
-      ],
-      "auflage": "3. Aufl.",
-      "verlag": "Deutsche Telekom Stiftung",
-      "url": "https://www.telekom-stiftung.de/fileadmin/media/projekte/archiv/minteinander-materialien/magnetismus/magnetismus-handbuch-primar.pdf"
-    },
-    "seitenkarte": {
       "5": 7,
       "6": 8,
       "7": 9,
@@ -21861,6 +21840,20 @@
       "413": 431,
       "414": 432,
       "415": 433
+    },
+    "drive": "",
+    "pdf": "literatur/sachunterricht/moelmg.pdf",
+    "apa": {
+      "autoren": [
+        "Möller, K.",
+        "Bohrmann, M.",
+        "Hirschmann, A.",
+        "Wilke, T.",
+        "Wyssen, H.-P."
+      ],
+      "auflage": "3. Aufl.",
+      "verlag": "Deutsche Telekom Stiftung",
+      "url": "https://www.telekom-stiftung.de/fileadmin/media/projekte/archiv/minteinander-materialien/magnetismus/magnetismus-handbuch-primar.pdf"
     }
   },
   {
@@ -24562,9 +24555,9 @@
       ],
       "zs": {
         "name": "widerstreit-sachunterricht",
-    "heft": "18"
-   },
-   "url": "https://www.widerstreit-sachunterricht.de"
+        "heft": "18"
+      },
+      "url": "https://www.widerstreit-sachunterricht.de"
     }
   },
   {
@@ -29075,6 +29068,206 @@
       ],
       "zusatz": "Masterarbeit, Universität Oldenburg, abgerufen am 22.12.2026",
       "url": "https://uol.de/fileadmin/user_upload/germanistik/personen/nanna.fuhrhop/Franke_Interpunktionserwerb_in_der_Grundschule.pdf"
+    },
+    "web": true
+  },
+  {
+    "id": "wdint",
+    "kurz": "wissen.de: Entstehung des Internets",
+    "titel": "Die Entstehung des Internets",
+    "autoren": "",
+    "verlag": "wissen.de",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://wissen.de/artikel/die-entstehung-des-internets",
+    "apa": {
+      "org": "wissen.de",
+      "url": "https://wissen.de/artikel/die-entstehung-des-internets",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "tfsmart",
+    "kurz": "Telefónica: erstes Smartphone",
+    "titel": "First smartphone in history: the origin of smartphones",
+    "autoren": "",
+    "verlag": "Telefónica",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://telefonica.com/en/communication-room/blog/first-smartphone",
+    "apa": {
+      "org": "Telefónica",
+      "url": "https://telefonica.com/en/communication-room/blog/first-smartphone",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "zeisscz",
+    "kurz": "ZEISS: Carl Zeiss",
+    "titel": "Carl Zeiss",
+    "autoren": "",
+    "verlag": "ZEISS",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.zeiss.com/corporate/en/about-zeiss/past/history/carl-zeiss.html",
+    "apa": {
+      "org": "ZEISS",
+      "url": "https://www.zeiss.com/corporate/en/about-zeiss/past/history/carl-zeiss.html",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "gmmainz",
+    "kurz": "Gutenberg-Museum Mainz",
+    "titel": "Das Gutenberg-Museum",
+    "autoren": "",
+    "verlag": "Gutenberg-Museum Mainz",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.mainz.de/microsite/gutenberg-museum/medien/bindata/texte_gutenberg_museum/GM_1300_Zeichen.pdf",
+    "apa": {
+      "org": "Gutenberg-Museum Mainz",
+      "url": "https://www.mainz.de/microsite/gutenberg-museum/medien/bindata/texte_gutenberg_museum/GM_1300_Zeichen.pdf",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "dhmbau",
+    "kurz": "LeMO: Bauhaus",
+    "titel": "Das Bauhaus",
+    "autoren": "",
+    "verlag": "Deutsches Historisches Museum (LeMO)",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.dhm.de/lemo/kapitel/weimarer-republik/kunst-und-kultur/bauhaus.html",
+    "apa": {
+      "org": "Deutsches Historisches Museum (LeMO)",
+      "url": "https://www.dhm.de/lemo/kapitel/weimarer-republik/kunst-und-kultur/bauhaus.html",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "chjz",
+    "kurz": "chemie.de: Jahrzehnt",
+    "titel": "Jahrzehnt",
+    "autoren": "",
+    "verlag": "chemie.de Lexikon",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.chemie.de/lexikon/Jahrzehnt.html",
+    "apa": {
+      "org": "chemie.de Lexikon",
+      "url": "https://www.chemie.de/lexikon/Jahrzehnt.html",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "chjh",
+    "kurz": "chemie.de: Jahrhundert",
+    "titel": "Jahrhundert",
+    "autoren": "",
+    "verlag": "chemie.de Lexikon",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.chemie.de/lexikon/Jahrhundert.html",
+    "apa": {
+      "org": "chemie.de Lexikon",
+      "url": "https://www.chemie.de/lexikon/Jahrhundert.html",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "chjt",
+    "kurz": "chemie.de: Jahrtausend",
+    "titel": "Jahrtausend",
+    "autoren": "",
+    "verlag": "chemie.de Lexikon",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.chemie.de/lexikon/Jahrtausend.html",
+    "apa": {
+      "org": "chemie.de Lexikon",
+      "url": "https://www.chemie.de/lexikon/Jahrtausend.html",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "dudchr",
+    "kurz": "Duden: Christus",
+    "titel": "Christus",
+    "autoren": "",
+    "verlag": "Duden",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.duden.de/rechtschreibung/Christus",
+    "apa": {
+      "org": "Duden",
+      "url": "https://www.duden.de/rechtschreibung/Christus",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "bpbindj",
+    "kurz": "bpb: Industrialisierung",
+    "titel": "Industrialisierung (Das junge Politik-Lexikon)",
+    "autoren": "",
+    "verlag": "Bundeszentrale für politische Bildung",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320514/industrialisierung/",
+    "apa": {
+      "org": "Bundeszentrale für politische Bildung",
+      "url": "https://www.bpb.de/kurz-knapp/lexika/das-junge-politik-lexikon/320514/industrialisierung/",
+      "ohneJahr": true
     },
     "web": true
   }
