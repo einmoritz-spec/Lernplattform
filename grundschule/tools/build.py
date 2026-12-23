@@ -964,7 +964,7 @@ WS_ART = re.compile(r"^(der|die|das)\s+(.+)$")
 
 
 def wortschatz_lesen(inhalt, pfad):
-    """## Wortschatz – Zeilen „- [der|die|das] Wort: Erklärung [[werk S.]]“, optional gegliedert mit „### Gruppe“.
+    """## Wortschatz – Zeilen „- [der|die|das] Wort: Erklärung [[werk S.]]“ oder nur „- Wort“, optional gegliedert mit „### Gruppe“.
     Zusätze hinter der Erklärung: {bild: pfad/ohne/bilder.webp} (sonst passendes Bild des Themas), {mz: Mehrzahl}.
     Artikel, Silbentrennung und Mehrzahl kommen – wenn vorhanden – aus dem Duden Grundschulwörterbuch (Beleg mit S.)."""
     out, gruppe = [], ""
@@ -973,11 +973,14 @@ def wortschatz_lesen(inhalt, pfad):
         z = z.strip()
         if z.startswith("### "):
             gruppe = z[4:].strip(); continue
-        mm = re.match(r"^-\s*(.+?):\s+(.+)$", z) or re.match(r"^-\s*([^:]+?):(.+)$", z)
+        zusaetze = " ".join(re.findall(r"\{(?:bild|mz):[^}]*\}", z))
+        nackt = re.sub(r"\s*\{(?:bild|mz):[^}]*\}", "", z)
+        mm = (re.match(r"^-\s*(.+?):\s+(.+)$", nackt) or re.match(r"^-\s*([^:]+?):(.+)$", nackt)
+              or re.match(r"^-\s*([^:\[]+?)\s*()$", nackt))      # nur das Wort: keine belegte Erklärung
         if not mm:
             if z: FEHLER.append(f"{pfad.name}: Wortschatz-Zeile nicht lesbar: {z[:50]}")
             continue
-        wort, erkl = mm.group(1).strip(), mm.group(2).strip()
+        wort, erkl = mm.group(1).strip(), (mm.group(2).strip() + " " + zusaetze).strip()
         e = {"wort": wort}
         a = WS_ART.match(wort)
         if a:

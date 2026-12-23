@@ -92,12 +92,12 @@ Auf eine frische Kartoffelscheibe einen Tropfen **Iod-Kaliumiodid-Lösung** (Apo
 - das Licht: liefert die Energie für die Fotosynthese [[wb 24]]
 - das Blattgrün: grüner Farbstoff (Chlorophyll) in den Blättern, wichtig für die Fotosynthese [[wb 24]]
 - das Chlorophyll: anderes Wort für Blattgrün [[wb 12]]
-- das Kohlenstoffdioxid: Gas aus der Luft, das durch die Spaltöffnungen ins Blatt gelangt [[ohne Beleg]]
+- das Kohlenstoffdioxid
 - die Spaltöffnung: winzige Öffnung an der Blattunterseite, die sich öffnen und schließen kann [[wb 24]]
 - der Sauerstoff: entsteht bei der Fotosynthese; wir brauchen ihn zum Atmen [[wb 25]]
 - der Zucker: entsteht bei der Fotosynthese; die Pflanze braucht ihn zum Wachsen [[wb 24]]
-- die Stärke: Vorrat in Kartoffel und Getreide, den die Pflanze aus Zucker baut [[ohne Beleg]]
-- die Wortgleichung: Wasser + Kohlenstoffdioxid → (mit Licht und Blattgrün) → Zucker + Sauerstoff [[ohne Beleg]]
+- die Stärke
+- die Wortgleichung
 - die Autotrophie: Pflanzen ernähren sich nach der Keimung durch Fotosynthese selbst [[lkb 33]]
 - die Biomasse: wird von Pflanzen mit Sonnenenergie aus Wasser und Kohlenstoffdioxid aufgebaut [[lkb 133]]
 ### Pflanze im Ökosystem

@@ -83,7 +83,7 @@ Mit dem **Anschlagwinkel** zuerst kleine Markierungsstriche setzen, dann den dic
 - der Anriss: wird mit einer Schablone geprüft [[swk 22, 31, 33]]
 - die Biegelinie: wird beim Acrylglas gemessen und angerissen; beim Biegen liegt sie auf der Außenseite [[swk 22, 31, 33]]
 - der Nullpunkt: Stelle, an der das Lineal sorgfältig angelegt wird [[lihhwz 5]]
-- die Bezugskante: gerade Kante, von der aus gemessen wird; die beste Kante wird so gekennzeichnet [[ohne Beleg]]
+- die Bezugskante
 - der rechte Winkel: wird mit dem Anschlagwinkel angerissen; dazu den dicken Schenkel an die Holzkante setzen [[lihhwz 5]]
 - prüfen: maßlich durch Messen mit dem Stahlmaßstab oder durch Betrachten [[lpwe10 10]]
-- die Lichtspaltmethode: Anschlagwinkel an die Kante halten und gegen das Licht schauen; ein Lichtspalt zeigt, dass die Kante nicht rechtwinklig ist [[ohne Beleg]]
+- die Lichtspaltmethode

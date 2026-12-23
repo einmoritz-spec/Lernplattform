@@ -320,10 +320,10 @@ Eine Plastiktüte über einen belaubten Zweig stülpen und zubinden (am Baum ode
 
 ## Wortschatz
 ### Aufbau und Gruppen
-- der Baum: hat einen Stamm, der sich oben zur Krone verzweigt [[ohne Beleg]]
-- der Stamm: Hauptteil des Baumes, der sich oben zur Krone verzweigt [[ohne Beleg]]
-- die Krone: oberer, verzweigter Teil des Baumes mit Ästen und Blättern [[ohne Beleg]]
-- der Strauch: hat mehrere gleich starke Triebe direkt am Boden (Haselnuss, Holunder) [[ohne Beleg]]
+- der Baum
+- der Stamm
+- die Krone
+- der Strauch
 - der Laubbaum: Baum mit breiten Blättern, die er meist im Herbst abwirft (Eiche, Buche, Ahorn, Linde, Birke, Rosskastanie) [[wf 12–43]]
 - der Nadelbaum: Baum mit schmalen Nadeln, meist immergrün (Fichte, Kiefer, Tanne) [[wf 12–43]]
 - immergrün: ganzjährig grün; die meisten Nadelbäume behalten ihre Nadeln [[wf 12–43]]

@@ -98,14 +98,14 @@ Einen Zollstock zum Rechteck biegen und eindrücken: Es verschiebt sich. Mit ein
 ## Wortschatz
 ### Fördermittel, Rolle und Winde
 - das Fördermittel: hebt, senkt, schwenkt oder befördert Lasten und Personen in einem begrenzten Bereich, z. B. Kran, Seilwinde, Bauaufzug, Aufzug, Seilbahn [[lpwe10 22]]
-- die Rolle: Rad mit einer Rille, in der ein Seil läuft [[ohne Beleg]]
+- die Rolle
 - die feste Rolle: auch Umlenkrolle; ändert die Richtung der Kraft, die Kraft bleibt gleich groß [[lpwe10 22]]
 - die lose Rolle: wird mit festen Rollen zum Flaschenzug kombiniert [[leisr 1]]
 - der Flaschenzug: feste und lose Rollen zusammen; man braucht weniger Kraft, muss aber mehr Seil ziehen [[leisr 1]]
 - die Seilwinde: besteht aus Trommel und Kurbel; dreht man die Kurbel, wickelt sich das Seil auf [[leiwinde 1]]
 - die Trommel: Rolle, auf die sich das Seil wickelt [[leiwinde 1]]
 - die Kurbel: je länger sie ist, desto leichter lässt sie sich drehen [[leiwell 1]]
-- das Seil: muss in der Rille geführt und gespannt sein, damit es nicht herausspringt [[ohne Beleg]]
+- das Seil
 ### Sperrvorrichtung
 - die Sperrvorrichtung: verhindert, dass die Last wieder herunterfällt, wenn man die Kurbel loslässt [[lpwe10 23]]
 - das Sperrrad: Zahnrad, in dessen Lücken die Sperrklinke greift [[wdsperr 1]]

@@ -145,10 +145,10 @@ Schnittholz wird nach dem Querschnitt unterschieden: **Brett** (8–40 mm stark,
 - die Darrdichte: Dichte des völlig trockenen Holzes [[bnwdarr 1]]
 - quellen: Unterhalb des Fasersättigungspunkts (bei den meisten Holzarten um 30 % Holzfeuchte) kann Holz quellen [[urwfho 1]]
 - schwinden: Unterhalb des Fasersättigungspunkts (bei den meisten Holzarten um 30 % Holzfeuchte) kann Holz schwinden [[urwfho 1]]
-- die Nagelprobe: Nägel mit gleich vielen Hammerschlägen in verschiedene Hölzer schlagen und die Eindringtiefe vergleichen [[ohne Beleg]]
-- die Sägeprobe: Sägezüge zählen [[ohne Beleg]]
+- die Nagelprobe
+- die Sägeprobe
 ### Holzwerkstoffe und Handelsformen
-- das Vollholz: Schnittholz aus dem Stamm [[ohne Beleg]]
+- das Vollholz
 - das Schnittholz: im Sägewerk zugeschnittenes Holz, z. B. Brett, Bohle, Kantholz oder Latte [[urwfho 1]]
 - das Furniersperrholz: mehrere Lagen Schälfurnier, deren Faserrichtung lagenweise um 90° verdreht ist; für den Werkunterricht gut geeignet [[urwfho 1]]
 - die Spanplatte: Holzwerkstoff aus kleineren, nicht ausgerichteten Spänen [[urwfho 1]]
@@ -158,5 +158,5 @@ Schnittholz wird nach dem Querschnitt unterschieden: **Brett** (8–40 mm stark,
 - die Bohle: Schnittholz, mindestens 40 mm stark und breiter als doppelt so stark [[urwfho 1]]
 - das Kantholz: Schnittholz, mindestens 60 mm breit, Höhe mindestens so groß wie die Breite [[urwfho 1]]
 - die Latte: Schnittholz, höchstens 40 mm breit und 80 mm hoch [[urwfho 1]]
-- der Tischler: auch Schreiner; Holzberuf [[ohne Beleg]]
-- der Zimmerer: Holzberuf [[ohne Beleg]]
+- der Tischler
+- der Zimmerer

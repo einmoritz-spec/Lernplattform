@@ -90,7 +90,7 @@ Mit dem Stromkreis werden Werkstücke lebendig: Beleuchtung in einer Puppenstube
 - die Leitung: Bestandteil des Stromkreises; im Schaltplan eine gerade Linie [[bfstrom 2, 3]]
 - der Verbraucher: Bestandteil des Stromkreises, z. B. Lampe, Motor oder Summer [[bfstrom 2, 3]]
 - der Schalter: unterbricht den Stromfluss [[bfstrom 2, 3]]
-- die Spannungsquelle: Batterie; im Schaltzeichen ein langer und ein kurzer Strich [[isbsz 1]], wobei der lange dünne für den Pluspol und der kurze dicke für den Minuspol steht [[ohne Beleg]]
+- die Spannungsquelle: Batterie; im Schaltzeichen ein langer und ein kurzer Strich [[isbsz 1]]
 - die Schülerstromversorgung: Flachbatterie oder zentrale Stromversorgung bis 24 Volt; sie wird ausschließlich genutzt [[swk 20, 23]]
 - der Schaltplan: wird mit Hilfe vorgegebener Bauteile erstellt [[swk 20, 23–24, 40, 43]]
 - das Schaltzeichen: Die Glühlampe ist ein Kreis mit Kreuz, der Motor ein Kreis mit M, die LED ein Dreieck mit Strich und zwei Pfeilen nach außen [[isbsz 1]]
@@ -98,12 +98,12 @@ Mit dem Stromkreis werden Werkstücke lebendig: Beleuchtung in einer Puppenstube
 ### Leiter und Nichtleiter
 - der Leiter: Metalle leiten meist den Strom [[bfstrom 4]]
 - der Nichtleiter: Kunststoff und Holz verhindern den Stromfluss [[bfstrom 4]]
-- der Isolator: Kunststoff, Holz, Glas, Papier und Textilien gehören zu den Nichtleitern [[scilu 1, 4]], ebenso Gummi und Wolle [[ohne Beleg]]; Kabel haben außen eine isolierende Hülle [[scilu 4]]
+- der Isolator: Kunststoff, Holz, Glas, Papier und Textilien gehören zu den Nichtleitern [[scilu 1, 4]]; Kabel haben außen eine isolierende Hülle [[scilu 4]]
 - die Leitfähigkeit: wird mit Leitungsdrähten, Glühlampe, Fassung und Flachbatterie getestet [[swk 23]]
 ### Schaltungen
 - die Parallelschaltung: Lämpchen nebeneinander; an jedem liegt die gleiche, volle Spannung [[leirp 1]]
 - die Reihenschaltung: Lämpchen hintereinander; dreht man eins heraus, gehen alle aus [[leirp 1]]
-- der Kurzschluss: direkte Verbindung der Pole; die Batterie kann sich stark erhitzen und sogar explodieren [[scilu 1]] oder auslaufen [[ohne Beleg]]
+- der Kurzschluss: direkte Verbindung der Pole; die Batterie kann sich stark erhitzen und sogar explodieren [[scilu 1]]
 ### Werkzeuge und Sicherheit
 - die Abisolierzange: dient zur Vorbereitung von Leitungen für die Arbeit am einfachen Stromkreis [[swk 20, 23–24, 40, 43]]
 - der Seitenschneider: dient zum Trennen von Draht, Litze etc. [[swk 20, 23–24, 40, 43]]
