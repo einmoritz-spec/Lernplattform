@@ -2,6 +2,7 @@
    Server: im Ordner des Repos  python3 -m http.server 8765      (anderer Ort: Umgebungsvariable BASIS)
    node tools/beispielstunden/werkzeug.js mappen <Ordner> [thema …]     je Thema eine .md mit Sachinfo samt Quellenmarken, Lehrplan, Vorschlägen; dazu bausteine.md
    node tools/beispielstunden/werkzeug.js pruefen <thema …|alle> [--bilder <Ordner>]
+   node tools/beispielstunden/werkzeug.js fest <thema …|alle>            zufällig Erzeugtes (Mischungen, Aufgaben) festschreiben, damit jedes Laden dasselbe Blatt ergibt; als letzten Schritt
    node tools/beispielstunden/werkzeug.js index                          daten/beispielstunden.json neu schreiben */
 const { chromium } = require("playwright"), fs = require("fs"), path = require("path");
 const WURZEL = path.resolve(__dirname, "../.."), DATEN = path.join(WURZEL, "daten/beispielstunden");
@@ -26,7 +27,7 @@ async function mappen(ordner, wahl) {
   await br.close(); console.log(`${alle.length} Mappen in ${ordner}`);
 }
 
-async function pruefen(liste, bilder) {
+async function pruefen(liste, bilder, fest) {
   const { br, g, fehler } = await seite(); let schlecht = 0;
   for (const t of liste) {
     let b; fehler.length = 0;
@@ -37,6 +38,7 @@ async function pruefen(liste, bilder) {
     const r = await g.evaluate(([t, b]) => BSP.pruefe(t, b), [t, b]).catch(e => ({ f: ["Absturz: " + e.message], w: [], svg: [] }));
     r.f.push(...fehler.map(x => "Seite: " + x)); if (r.f.length) schlecht++;
     if (r.f.length || r.w.length || liste.length < 10) console.log(`${r.f.length ? "✗" : "✓"} ${t}${r.f.map(x => "\n   FEHLER " + x).join("")}${r.w.map(x => "\n   Hinweis " + x).join("")}`);
+    if (fest && !r.f.length) { for (const x of b.blaetter) if (r.fest[x.id]) x.bs = r.fest[x.id]; fs.writeFileSync(path.join(DATEN, t + ".json"), JSON.stringify(b, null, 1) + "\n"); }
     if (bilder) for (const x of r.svg) {
       const f = path.join(bilder, `${t.replace("/", "-")}-${x.name}.png`); fs.mkdirSync(bilder, { recursive: true });
       await g.evaluate(s => { const d = document.createElement("div"); d.id = "bspBild"; d.style.cssText = "position:fixed;left:0;top:0;width:660px;background:#fff;z-index:99999"; d.innerHTML = s; document.body.append(d); d.firstElementChild.style.cssText = "width:660px;height:auto;display:block;fill:revert;stroke:revert;stroke-width:revert;stroke-linecap:revert;stroke-linejoin:revert"; }, x.svg);
@@ -55,6 +57,7 @@ function index() {
   const [was, ...a] = process.argv.slice(2), i = a.indexOf("--bilder"), bilder = i >= 0 ? a.splice(i, 2)[1] : "";
   if (was === "mappen") await mappen(a[0], a.slice(1));
   else if (was === "pruefen") await pruefen(a[0] === "alle" ? themen() : a, bilder);
+  else if (was === "fest") await pruefen(a[0] === "alle" ? themen() : a, "", true);
   else if (was === "index") index();
-  else console.log("mappen | pruefen | index");
+  else console.log("mappen | pruefen | fest | index");
 })().catch(e => { console.error(e); process.exit(1); });

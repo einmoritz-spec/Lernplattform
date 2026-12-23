@@ -61,5 +61,5 @@
 @media(max-width:560px){.pb-kopf h1{font-size:23px}.pb-seg button{min-height:40px}.pb-ziel button{width:40px;height:40px}}
 .pb-auf{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
 .pb-auf dl{display:grid;grid-template-columns:max-content 1fr;gap:3px 12px;margin:6px 0 0}
-.pb-auf dt{color:var(--leise,#6b7280);font-size:.88em}
+.pb-auf dt{color:var(--grau);font-size:.88em}
 .pb-auf dd{margin:0}

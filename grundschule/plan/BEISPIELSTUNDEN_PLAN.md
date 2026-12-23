@@ -51,7 +51,7 @@ Alle Felder wie in der Musterstunde. `plan.ziele` erzeugt das Prüfwerkzeug aus 
 - 1 bis 3 Blätter, jedes auf höchstens 2 Seiten, besser einer. Sie passen genau zu den Phasen und Teilzielen und werden in den Tätigkeiten benannt.
 - Differenzierung sichtbar im Material: Aufgaben mit `niveau` 1 bis 3 (Sterne), wo der Baustein das kann, oder zwei Blätter (Basis, Erweitert).
 - Passende Fachbausteine statt Fließtext, zuerst die Vorschläge der Mappe ansehen. Felder und Werte stehen in `bausteine.md`. Inhalte immer selbst eintragen, nie die Voreinstellung stehen lassen.
-- `s` mindestens `titel`. Klasse 1/2: `groesse` 15 bis 16. Klasse 3/4: `groesse` 13 bis 14 und `lin` „3“ oder „4“. Keine Texte, die Kinder der Klasse nicht lesen können.
+- `s` mindestens `titel`. Klasse 1/2: `groesse` 15 bis 16. Klasse 3/4: `groesse` 13 bis 14 und `lin` „3“ oder „4“; in Mathe zum Rechnen „k5“ oder „k7“. Keine Texte, die Kinder der Klasse nicht lesen können.
 - Lösungen: Bausteine erzeugen sie selbst, bei `aufgabe` gehört eine `loesung` dazu.
 - Wissensinhalte auf Blättern (Lückentexte, Richtig oder falsch) stammen ebenfalls aus der Mappe.
 - Nicht verwenden: geheimschrift, buchstabensalat, umrisse, suchsel, scheinwirklich, eigen und die in `bausteine.md` gesperrten `modus`-Werte.
@@ -60,4 +60,4 @@ Alle Felder wie in der Musterstunde. `plan.ziele` erzeugt das Prüfwerkzeug aus 
 Einfaches, klares Deutsch, ganze Sätze, keine Gedankenstriche im Satz, keine Pfeile, keine Floskeln. Deutsche Anführungszeichen „ “. Kinder statt SuS (außer in Zielen).
 
 ## Methoden der App (genau so schreiben)
-Lehrervortrag, Erzählen, Vorlesen, Vormachen, Präsentation, Unterrichtsgespräch, Kreisgespräch, Erzählkreis, Stummer Impuls, Brainstorming, Blitzlicht, Mathekonferenz, Aufgaben bearbeiten, Versuch, Beobachten, Erkunden, Recherche, Textarbeit, Schreiben, Lernspiel, Rollenspiel, Think-Pair-Share, Lerntempoduett, Partnerinterview, Kugellager, Placemat, Gruppenpuzzle, Galeriegang, Stationenlernen, Lernwerkstatt, Wochenplan, Freiarbeit, Tafelbild entwickeln, Hefteintrag, Selbstkontrolle, Partnerkontrolle, Daumenprobe, Zielscheibe, Smileys, Exit-Ticket
+Lehrervortrag, Erzählen, Vorlesen, Vormachen, Präsentation, Unterrichtsgespräch, Kreisgespräch, Erzählkreis, Stummer Impuls, Brainstorming, Blitzlicht, Mathekonferenz, Aufgaben bearbeiten, Versuch, Beobachten, Erkunden, Recherche, Textarbeit, Schreiben, Lernspiel, Rollenspiel, Think-Pair-Share, Lerntempoduett, Partnerinterview, Kugellager, Placemat, Gruppenpuzzle, Galeriegang, Stationenlernen, Lernwerkstatt, Wochenplan, Freiarbeit, Tafelbild entwickeln, Hefteintrag, Selbstkontrolle, Partnerkontrolle, Daumenprobe, Zielscheibe, Smileys, Exit-Ticket, Bewegungspause

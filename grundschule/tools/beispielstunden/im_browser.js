@@ -56,7 +56,7 @@ window.BSP = (() => {
   /* ---------- Prüfung ---------- */
   const blattDoc = x => { const d = ABSpeicher.leer(x.name); Object.assign(d.s, structuredClone(x.s || {})); d.bs = structuredClone(x.bs).map((y, i) => ({ ...y, id: "b" + i })); return d; };
   async function pruefe(k, b) {
-    const f = [], w = [], svg = [], F = (ok, t) => { if (!ok) f.push(t); }, W = (ok, t) => { if (!ok) w.push(t); };
+    const f = [], w = [], svg = [], fest = {}, F = (ok, t) => { if (!ok) f.push(t); }, W = (ok, t) => { if (!ok) w.push(t); };
     const t = await thema(k), fach = k.split("/")[0], pl = b.plan || {}, ZW = window.ZielWerkstatt, voll = s => typeof s === "string" && s.trim().length > 0;
     F(b.thema === k, "thema passt nicht zum Dateinamen"); for (const x of ["titel", "kurz", "klasse", "funktion"]) F(voll(String(b[x] ?? "")), x + " fehlt");
     W((b.kurz || "").length <= 170, "kurz ist länger als 170 Zeichen"); W((b.titel || "").length <= 70, "titel ist länger als 70 Zeichen");
@@ -118,16 +118,16 @@ window.BSP = (() => {
     for (const x of b.blaetter || []) {
       const n = `Blatt ${x.id}`; F(voll(x.name), n + ": name fehlt"); F(voll(x.s?.titel), n + ": s.titel fehlt"); const d0 = ABSpeicher.leer().s; for (const y of Object.keys(x.s || {})) F(y in d0, `${n}: Einstellung s.${y} gibt es nicht`);
       let ok = true; (x.bs || []).forEach((y, i) => { const B = AB.B[y.typ], m = `${n}, Baustein ${i + 1} (${y.typ})`; if (!B) { ok = false; f.push(m + ": gibt es nicht"); return; } F(!WEG.includes(y.typ) && !SCHWACH[y.typ]?.includes(y.modus), m + ": wird nicht mehr angeboten");
-        const da = { ...neu(y.typ), ...y }, fl = felder(B, da), erl = new Set([...Object.keys(neu(y.typ)), ...fl.map(q => q.k), "typ", "breite", "auf", "titel", "stil", "schrift", "groesse", "seed"]); for (const q of Object.keys(y)) W(erl.has(q), `${m}: Feld „${q}“ ist unbekannt`);
+        const da = { ...neu(y.typ), ...y }, fl = felder(B, da), erl = new Set([...Object.keys(neu(y.typ)), ...fl.map(q => q.k), "typ", "breite", "auf", "titel", "stil", "schrift", "groesse", "seed", "niveau", "bf", "items", "reihe", "mix", "sym"]); for (const q of Object.keys(y)) W(erl.has(q), `${m}: Feld „${q}“ ist unbekannt`);
         for (const q of fl) if (q.t === "wahl" && y[q.k] != null && Array.isArray(q.o)) F(q.o.some(o => (Array.isArray(o) ? o[0] : o?.id ?? o) === y[q.k]), `${m}: ${q.k}=${y[q.k]} ist keine gültige Option`); });
       if (!ok) continue; const d = blattDoc(x); d.bs.forEach((y, i) => { d.bs[i] = { ...neu(y.typ), ...y }; });
       try { await AB.sprachenBereit?.(d); for (const loes of [false, true]) { const L = AB.layout(d, { loes }); if (!loes) { F(L.seiten.length <= 2, `${n}: ${L.seiten.length} Seiten, höchstens 2`); const u = L.seiten.at(-1), voll = Math.max(0, ...u.stuecke.map(q => q.y + q.h)) / u.unten;
           if (L.seiten.length > 1) F(voll > .45, `${n}: die letzte Seite ist fast leer, bitte kürzen oder mehr Aufgaben (Zeilen verringern, Bausteine kürzen)`); else W(voll > .5, `${n}: das Blatt ist nur zu ${Math.round(voll * 100)} % gefüllt`);
-          for (const p of L.seiten) for (const q of p.stuecke) W(!(q.off > 0), `${n}: Baustein ${q.b.typ} wird über den Seitenrand geteilt`); } L.seiten.forEach((s, i) => { const o = AB.seiteSvg(L, s, d, { id: "p" + x.id + loes + i }); W(!/NaN|undefined/.test(o), `${n}: NaN oder undefined im Bild`); svg.push({ name: x.id + (loes ? "-loesung" : "") + (L.seiten.length > 1 ? "-" + (i + 1) : ""), svg: o }); }); } } catch (e) { f.push(`${n}: lässt sich nicht zeichnen (${e.message})`); }
+          for (const p of L.seiten) for (const q of p.stuecke) W(!(q.off > 0), `${n}: Baustein ${q.b.typ} wird über den Seitenrand geteilt`); } L.seiten.forEach((s, i) => { const o = AB.seiteSvg(L, s, d, { id: "p" + x.id + loes + i }); W(!/NaN|undefined/.test(o), `${n}: NaN oder undefined im Bild`); svg.push({ name: x.id + (loes ? "-loesung" : "") + (L.seiten.length > 1 ? "-" + (i + 1) : ""), svg: o }); }); } fest[x.id] = JSON.parse(JSON.stringify(d.bs)).map(({ id, ...r }) => r); } catch (e) { f.push(`${n}: lässt sich nicht zeichnen (${e.message})`); }
     }
     /* Laden in die Planung */
     try { const p = Object.assign(PL.neu(), await Beispielstunden.inhalt(b)); F(!/\[\[|undefined|NaN/.test(JSON.stringify([p.sachanalyse, p.notizen, p.phasen, p.lernvoraussetzungen])), "nach dem Laden bleiben Marken oder Lücken stehen"); F(p.sachanalyse.split("\n").length === pl.sachanalyse.trim().split("\n").length, "Zeilen der Sachanalyse gehen beim Laden verloren"); F(PL.verlaufTabelle(p).length > 200, "Verlaufstabelle leer"); } catch (e) { f.push("Laden in die Planung: " + e.message); }
-    return { f: f.filter(Boolean), w: w.filter(Boolean), svg };
+    return { f: f.filter(Boolean), w: w.filter(Boolean), svg, fest };
   }
   const await0 = k => { if (T.has(k)) return T.get(k); if (!PL.C.Z.index.some(t => t.fach + "/" + t.id === k)) throw 0; const r = new XMLHttpRequest(); r.open("GET", `daten/themen/${k}.json`, false); r.send(); const t = JSON.parse(r.responseText); T.set(k, t); return t; };
   return { mappe, bausteine, pruefe };
